@@ -5,1331 +5,602 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse (THG)"
 short: "THG"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20100701-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20170501/de/xml/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20170501-de-xml-6.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die technischen Handelshemmnisse
-
 946.51
+
+Bundesgesetz<br>über die technischen Handelshemmnisse
 
 (THG)
-vom 6. Oktober 1995 (Stand am 1. Juli 2010)
+
+vom 6. Oktober 1995 (Stand am 1. Mai 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten
-sowie auf die Artikel 31bis Absätze 1 und 2 und 64bis der Bundesverfassung1,
-in Anwendung des Abkommens vom 21. Juni 20012 zur Änderung des
-Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen
-Freihandelsassoziation (EFTA) und seines Anhanges H,
-in Anwendung des Abkommens vom 22. Juli 19723 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft,
-in Anwendung des WTO-Übereinkommens vom 15. April 19944 über technische
-Handelshemmnisse,
-nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 19955,6
+
+gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten <br>sowie auf die Artikel 31<sup>bis</sup> Absätze 1 und 2 und 64<sup>bis</sup> der Bundesverfassung[^1], <br>in Anwendung des Abkommens vom 21. Juni 2001[^2] zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) und seines Anhanges H, <br>in Anwendung des Abkommens vom 22. Juli 1972<sup>[^3]</sup> zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft, <br>in Anwendung des WTO-Übereinkommens vom 15. April 1994<sup>[^4]</sup> <br>über technische Handelshemmnisse, <br>nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 1995[^5],[^6]
+
 beschliesst:
 
-1. Kapitel: Zweck, Geltungsbereich und Begriffe
-Art. 1
+# 1. Kapitel: Zweck, Geltungsbereich und Begriffe
 
-Zweck und Gegenstand
+###### Art. 1 Zweck und Gegenstand
 
-1 Dieses Gesetz schafft einheitliche Grundlagen, damit im Regelungsbereich des
+<sup>1</sup> Dieses Gesetz schafft einheitliche Grundlagen, damit im Regelungsbereich des Bundes technische Handelshemmnisse vermieden, beseitigt oder abgebaut werden.
 
-Bundes technische Handelshemmnisse vermieden, beseitigt oder abgebaut werden.
-2 Es enthält insbesondere:
+<sup>2</sup>
 
-a.
+Es enthält insbesondere:
 
-Grundsätze für die Vorbereitung, den Erlass und die Änderung von technischen Vorschriften;
+- a. Grundsätze für die Vorbereitung, den Erlass und die Änderung von technischen Vorschriften;
+- b. Kompetenzen und Aufgaben des Bundesrates;
+- b<sup>bis</sup>.[^7] Vorschriften für das Inverkehrbringen von Produkten, die nach ausländischen technischen Vorschriften hergestellt worden sind;
+- c. allgemeine Rechte und Pflichten der Betroffenen sowie allgemein anwendbare Strafbestimmungen.
 
-b.
+###### Art. 2 Geltungsbereich
 
-Kompetenzen und Aufgaben des Bundesrates;
+<sup>1</sup> Dieses Gesetz gilt für alle Bereiche, in denen der Bund technische Vorschriften aufstellt.
 
-bbis.7Vorschriften für das Inverkehrbringen von Produkten, die nach ausländischen technischen Vorschriften hergestellt worden sind;
+<sup>2</sup> Es ist anwendbar, soweit nicht andere Bundesgesetze oder internationale Abkommen abweichende oder weitergehende Bestimmungen enthalten. Das Inverkehrbringen von Produkten, die nach ausländischen technischen Vorschriften hergestellt worden sind, richtet sich nach diesem Gesetz.[^8]
 
-AS 1996 1725
-1
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 54, 95 und 101 der
-BV vom 18. April 1999 (SR 101).
-2
-SR 0.632.31
-3
-SR 0.632.401
-4
-SR 0.632.20 Anhang 1A.6
-5
-BBl 1995 II 521
-6
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 883; BBl 2001 4963).
-7
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
+<sup>3</sup> Die Artikel 3 und 19 gelten, soweit nicht andere Bundesvorschriften etwas Abweichendes regeln.
 
-1
-
-946.51
-c.
-
-Aussenhandel
-
-allgemeine Rechte und Pflichten der Betroffenen sowie allgemein anwendbare Strafbestimmungen.
-
-Art. 2
-
-Geltungsbereich
-
-1 Dieses Gesetz gilt für alle Bereiche, in denen der Bund technische Vorschriften
-
-aufstellt.
-2 Es ist anwendbar, soweit nicht andere Bundesgesetze oder internationale Abkom-
-
-men abweichende oder weitergehende Bestimmungen enthalten. Das Inverkehrbringen von Produkten, die nach ausländischen technischen Vorschriften hergestellt
-worden sind, richtet sich nach diesem Gesetz.8
-3 Die Artikel 3 und 19 gelten, soweit nicht andere Bundesvorschriften etwas Abwei-
-
-chendes regeln.
-Art. 3
-
-Begriffe
+###### Art. 3 Begriffe
 
 Im Sinne dieses Gesetzes gelten als:
 
-8
+- a.
+  *technische Handelshemmnisse:*Behinderungen des grenzüberschreitenden Verkehrs von Produkten aufgrund:
+  - 1. unterschiedlicher technischer Vorschriften oder Normen,
+  - 2. der unterschiedlichen Anwendung solcher Vorschriften oder Normen oder
+  - 3. der Nichtanerkennung insbesondere von Prüfungen, Konformitätsbewertungen, Anmeldungen oder Zulassungen;
+- b.
+  *technische Vorschriften:*rechtsverbindliche Regeln, deren Einhaltung die Voraussetzung bildet, damit Produkte angeboten, in Verkehr gebracht, in Betrieb genommen, verwendet oder entsorgt werden dürfen, insbesondere Regeln hinsichtlich:
+  - 1. der Beschaffenheit, der Eigenschaften, der Verpackung, der Beschriftung oder des Konformitätszeichens von Produkten,
+  - 2. der Herstellung, des Transportes oder der Lagerung von Produkten,
+  - 3. der Prüfung, der Konformitätsbewertung, der Anmeldung, der Zulassung oder des Verfahrens zur Erlangung des Konformitätszeichens;
+- c. *technische Normen:*nicht rechtsverbindliche, durch normenschaffende Organisationen aufgestellte Regeln, Leitlinien oder Merkmale, welche insbesondere die Herstellung, die Beschaffenheit, die Eigenschaften, die Verpackung oder die Beschriftung von Produkten oder die Prüfung oder die Konformitätsbewertung betreffen;
+- d.[^9]
+  *Inverkehrbringen:* das entgeltliche oder unentgeltliche Überlassen eines Produkts, unabhängig davon, ob dieses neu, gebraucht, wiederaufbereitet oder wesentlich verändert worden ist; dem Inverkehrbringen gleichgestellt sind:
+  - 1. der gewerbliche oder berufliche Eigengebrauch eines Produkts,
+  - 2. die Verwendung oder Anwendung eines Produkts im Rahmen des Erbringens einer Dienstleistung,
+  - 3. das Bereithalten eines Produkts zur Benützung durch Dritte,
+  - 4. das Anbieten eines Produkts;
+- e.[^10] *Inbetriebnahme:*die erstmalige Verwendung eines Produkts durch Endbenutzerinnen und Endbenutzer;
+- f. *Prüfung:*der Vorgang zur Bestimmung bestimmter Merkmale eines Produkts nach einem festgelegten Verfahren;
+- g. *Konformität:*die Erfüllung technischer Vorschriften oder Normen durch das einzelne Produkt;
+- h. *Konformitätsbewertung:*die systematische Untersuchung des Ausmasses, in dem Produkte oder die Bedingungen, unter denen sie hergestellt, transportiert oder gelagert werden, technische Vorschriften oder Normen erfüllen;
+- i. *Konformitätsbescheinigung:*das von einer Konformitätsbewertungsstelle ausgestellte Dokument, mit dem die Konformität bestätigt wird;
+- k. *Konformitätserklärung:*das durch die für die Konformität verantwortliche Person ausgestellte Dokument, mit dem die Konformität erklärt wird;
+- l. *Konformitätszeichen:*das staatlich festgelegte oder anerkannte Zeichen oder die staatlich festgelegte oder anerkannte Bezeichnung, womit die Konformität angezeigt wird;
+- m. *Anmeldung:*die Hinterlegung der für das Anbieten, das Inverkehrbringen, die Inbetriebnahme oder die Verwendung von Produkten erforderlichen Unterlagen bei der zuständigen Behörde;
+- n. *Zulassung:*die Bewilligung, Produkte zum angegebenen Zweck oder unter den angegebenen Bedingungen anzubieten, in Verkehr zu bringen, in Betrieb zu nehmen oder zu verwenden;
+- o. *Akkreditierung:*die formelle Anerkennung der Kompetenz einer Stelle, bestimmte Prüfungen oder Konformitätsbewertungen durchzuführen;
+- p.[^11] *Marktüberwachung:* die hoheitliche Tätigkeit von Vollzugsorganen, mit der durchgesetzt werden soll, dass angebotene, in Verkehr gebrachte oder in Betrieb genommene Produkte den technischen Vorschriften entsprechen;
+- q.[^12] *Produktinformation:* rechtsverbindlich vorgeschriebene Angaben und Kennzeichnungen, die sich auf ein Produkt beziehen, namentlich Etikettierung, Packungsaufschriften, Beipackzettel, Gebrauchsanweisungen, Benutzerhandbücher und Sicherheitsdatenblätter.
 
-2
+# 2. Kapitel: Rechtsetzung im Bereich der technischen Vorschriften
 
-a.
+###### Art. 4 Ausgestaltung der technischen Vorschriften im Allgemeinen
 
-technische Handelshemmnisse: Behinderungen des grenzüberschreitenden
-Verkehrs von Produkten aufgrund:
-1. unterschiedlicher technischer Vorschriften oder Normen,
-2. der unterschiedlichen Anwendung solcher Vorschriften oder Normen
-oder
-3. der Nichtanerkennung insbesondere von Prüfungen, Konformitätsbewertungen, Anmeldungen oder Zulassungen;
+<sup>1</sup> Technische Vorschriften werden so ausgestaltet, dass sie sich nicht als technische Handelshemmnisse auswirken.
 
-b.
+<sup>2</sup>
 
-technische Vorschriften: rechtsverbindliche Regeln, deren Einhaltung die
-Voraussetzung bildet, damit Produkte angeboten, in Verkehr gebracht, in
-Betrieb genommen, verwendet oder entsorgt werden dürfen, insbesondere
-Regeln hinsichtlich:
-1. der Beschaffenheit, der Eigenschaften, der Verpackung, der Beschriftung oder des Konformitätszeichens von Produkten,
-2. der Herstellung, des Transportes oder der Lagerung von Produkten,
-3. der Prüfung, der Konformitätsbewertung, der Anmeldung, der Zulassung oder des Verfahrens zur Erlangung des Konformitätszeichens;
+Sie werden zu diesem Zweck auf die technischen Vorschriften der wichtigsten Handelspartner der Schweiz abgestimmt. Dabei wird darauf geachtet, dass die technischen Vorschriften:
 
-c.
+- a. möglichst einfach und transparent sind;
+- b. zu einem möglichst geringen Verwaltungs- und Vollzugsaufwand führen.
 
-technische Normen: nicht rechtsverbindliche, durch normenschaffende Organisationen aufgestellte Regeln, Leitlinien oder Merkmale, welche insbesondere die Herstellung, die Beschaffenheit, die Eigenschaften, die Verpackung oder die Beschriftung von Produkten oder die Prüfung oder die
-Konformitätsbewertung betreffen;
+<sup>3</sup>
 
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
+Abweichungen vom Grundsatz von Absatz 1 sind nur zulässig, soweit:
 
-Technische Handelshemmnisse. BG
+- a. überwiegende öffentliche Interessen sie erfordern;
+- b. sie weder ein Mittel zur willkürlichen Diskriminierung noch eine verschleierte Beschränkung des Handels darstellen;
+- c.[^13] sie verhältnismässig sind.
 
-946.51
+<sup>4</sup>
 
-d.9 Inverkehrbringen: das entgeltliche oder unentgeltliche Überlassen eines Produkts, unabhängig davon, ob dieses neu, gebraucht, wiederaufbereitet oder
-wesentlich verändert worden ist; dem Inverkehrbringen gleichgestellt sind:
-1. der gewerbliche oder berufliche Eigengebrauch eines Produkts,
-2. die Verwendung oder Anwendung eines Produkts im Rahmen des
-Erbringens einer Dienstleistung,
-3. das Bereithalten eines Produkts zur Benützung durch Dritte,
-4. das Anbieten eines Produkts;
-e.10 Inbetriebnahme: die erstmalige Verwendung eines Produkts durch Endbenutzerinnen und Endbenutzer;
-f.
+Interessen nach Absatz 3 Buchstabe a sind der Schutz:
 
-Prüfung: der Vorgang zur Bestimmung bestimmter Merkmale eines Produkts nach einem festgelegten Verfahren;
+- a. der öffentlichen Sittlichkeit, Ordnung und Sicherheit;
+- b. des Lebens und der Gesundheit von Menschen, Tieren und Pflanzen;
+- c. der natürlichen Umwelt;
+- d. der Sicherheit am Arbeitsplatz;
+- e.[^14] der Konsumentinnen und Konsumenten sowie der Lauterkeit des Handelsverkehrs;
+- f. des nationalen Kulturgutes;
+- g. des Eigentums.
 
-g.
+<sup>5</sup>
 
-Konformität: die Erfüllung technischer Vorschriften oder Normen durch das
-einzelne Produkt;
+Technische Vorschriften über Produkteanforderungen sind nach folgenden Grundsätzen auszugestalten:
 
-h.
+- a. Die technischen Vorschriften legen nur die grundlegenden Anforderungen fest; sie bestimmen insbesondere die zu erreichenden Ziele.
+- b. Das zuständige Bundesamt bezeichnet im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO) die technischen Normen, die geeignet sind, die grundlegenden Anforderungen zu konkretisieren; soweit möglich bezeichnet es international harmonisierte Normen; es veröffentlicht die bezeichneten technischen Normen mit Titel sowie Fundstelle oder Bezugsquelle im Bundesblatt.
+- c. Wird das Produkt nach bezeichneten Normen hergestellt, so wird vermutet, dass es den grundlegenden Anforderungen entspricht.[^15]
 
-Konformitätsbewertung: die systematische Untersuchung des Ausmasses, in
-dem Produkte oder die Bedingungen, unter denen sie hergestellt, transportiert oder gelagert werden, technische Vorschriften oder Normen erfüllen;
+<sup>6</sup> Eine Zulassungspflicht für ein Produkt darf nur vorgesehen werden, wenn dies für die Wahrung überwiegender öffentlicher Interessen nach Absatz 4 unerlässlich ist.[^16]
 
-i.
+###### Art. 4a[^17] Ausgestaltung der technischen Vorschriften über die Produktinformation
 
-Konformitätsbescheinigung: das von einer Konformitätsbewertungsstelle
-ausgestellte Dokument, mit dem die Konformität bestätigt wird;
+<sup>1</sup>
 
-k.
+Technische Vorschriften über die Produktinformation sind nach folgenden Grundsätzen auszugestalten:
 
-Konformitätserklärung: das durch die für die Konformität verantwortliche
-Person ausgestellte Dokument, mit dem die Konformität erklärt wird;
+- a. Die Produktinformation muss in mindestens einer schweizerischen Amtssprache abgefasst sein; Symbole dürfen verwendet werden, wenn damit eine genügende Information sichergestellt ist.
+- b. Für Warn- und Sicherheitshinweise in Textform einschliesslich der für die Sicherheit von Personen relevanten Anleitungen kann vorgesehen werden, dass sie in mehr als einer schweizerischen Amtssprache oder mindestens in der Amtssprache oder den Amtssprachen des Ortes, an dem das Produkt in Verkehr gebracht wird, abgefasst sein müssen.
 
-l.
+<sup>2</sup> Für bestimmte Produkte kann ausnahmsweise vorgesehen werden, dass die Produktinformation in einer anderen Sprache abgefasst sein darf, wenn damit genügend und unmissverständlich über das Produkt informiert wird.
 
-Konformitätszeichen: das staatlich festgelegte oder anerkannte Zeichen oder
-die staatlich festgelegte oder anerkannte Bezeichnung, womit die Konformität angezeigt wird;
+<sup>3</sup>
 
-m. Anmeldung: die Hinterlegung der für das Anbieten, das Inverkehrbringen,
-die Inbetriebnahme oder die Verwendung von Produkten erforderlichen Unterlagen bei der zuständigen Behörde;
-n.
+Für folgende importierte Produkte kann vorgesehen werden, dass eine verantwortliche Person mit Sitz oder Wohnsitz in der Schweiz angegeben wird:
 
-Zulassung: die Bewilligung, Produkte zum angegebenen Zweck oder unter
-den angegebenen Bedingungen anzubieten, in Verkehr zu bringen, in Betrieb
-zu nehmen oder zu verwenden;
+- a. Produkte, die einer Zulassungspflicht unterliegen;
+- b. anmeldepflichtige Stoffe oder meldepflichtige Stoffe und Zubereitungen nach der Chemikaliengesetzgebung;
+- c. Produkte, die einer besonderen Verbrauchssteuer unterliegen.
 
-o.
+###### Art. 5 Ausgestaltung der technischen Vorschriften über die Verfahren zum Inverkehrbringen von Produkten[^18]
 
-Akkreditierung: die formelle Anerkennung der Kompetenz einer Stelle, bestimmte Prüfungen oder Konformitätsbewertungen durchzuführen;
+<sup>1</sup>
 
-p.11 Marktüberwachung: die hoheitliche Tätigkeit von Vollzugsorganen, mit der
-durchgesetzt werden soll, dass angebotene, in Verkehr gebrachte oder in
-Betrieb genommene Produkte den technischen Vorschriften entsprechen;
+Soweit Artikel 4 nicht etwas Abweichendes erfordert, werden in der Regel:
 
-9
-10
-11
+- a. zur Konformitätsbewertung mehrere Verfahrenstypen zur Wahl gestellt, wobei mindestens bei einem dieser Verfahren die Person, welche das Produkt herstellt oder in Verkehr bringt, die Möglichkeit haben soll, die Konformitätsbewertung selbst vorzunehmen;
+- b. Prüfungen und Konformitätsbewertungen durch Dritte, soweit sie eine Voraussetzung für das Anbieten, das Inverkehrbringen, die Inbetriebnahme, die Verwendung oder die Entsorgung von Produkten bilden, als privatrechtliche Tätigkeiten vorgesehen.
 
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
+<sup>2</sup> Sind für bestimmte Produkte verschiedene Prüfungen, Konformitätsbewertungen, Anmeldungen oder Zulassungen vorgeschrieben oder mehrere Behörden zuständig, so ist sicherzustellen, dass die Verfahren und Zuständigkeiten koordiniert werden.
 
-3
+<sup>3</sup> Für Produkte, die einer Zulassungspflicht unterliegen und im Ausland nach gleichwertigen Vorschriften zugelassen sind, sind Vereinfachungen, namentlich in Bezug auf die Begutachtung, und ermässigte Gebühren vorzusehen.[^19]
 
-946.51
+###### Art. 5a[^20] Ausgestaltung der technischen Vorschriften über Einbau, Inbetriebnahme und Verwendung
 
-Aussenhandel
+Technische Vorschriften über Einbau, Inbetriebnahme und Verwendung eines Produkts dürfen keine Anforderungen enthalten, die im Widerspruch zu den Anforderungen für das Inverkehrbringen des Produkts stehen oder dessen bauliche Änderung erfordern.
 
-q.12 Produktinformation: rechtsverbindlich vorgeschriebene Angaben und Kennzeichnungen, die sich auf ein Produkt beziehen, namentlich Etikettierung,
-Packungsaufschriften, Beipackzettel, Gebrauchsanweisungen, Benutzerhandbücher und Sicherheitsdatenblätter.
-
-2. Kapitel: Rechtsetzung im Bereich der technischen Vorschriften
-Art. 4
-
-Ausgestaltung der technischen Vorschriften im Allgemeinen
-
-1 Technische Vorschriften werden so ausgestaltet, dass sie sich nicht als technische
-
-Handelshemmnisse auswirken.
-2 Sie werden zu diesem Zweck auf die technischen Vorschriften der wichtigsten
-
-Handelspartner der Schweiz abgestimmt. Dabei wird darauf geachtet, dass die technischen Vorschriften:
-a.
-
-möglichst einfach und transparent sind;
-
-b.
-
-zu einem möglichst geringen Verwaltungs- und Vollzugsaufwand führen.
-
-3 Abweichungen vom Grundsatz von Absatz 1 sind nur zulässig, soweit:
-
-a.
-
-überwiegende öffentliche Interessen sie erfordern;
-
-b.
-
-sie weder ein Mittel zur willkürlichen Diskriminierung noch eine verschleierte Beschränkung des Handels darstellen;
-
-c.13 sie verhältnismässig sind.
-4 Interessen nach Absatz 3 Buchstabe a sind der Schutz:
-
-a.
-
-der öffentlichen Sittlichkeit, Ordnung und Sicherheit;
-
-b.
-
-des Lebens und der Gesundheit von Menschen, Tieren und Pflanzen;
-
-c.
-
-der natürlichen Umwelt;
-
-d.
-
-der Sicherheit am Arbeitsplatz;
-
-e.14 der Konsumentinnen und Konsumenten sowie der Lauterkeit des Handelsverkehrs;
-f.
-
-des nationalen Kulturgutes;
-
-g.
-
-des Eigentums.
-
-5 Technische
-
-Vorschriften über Produkteanforderungen sind nach folgenden
-Grundsätzen auszugestalten:
-a.
-
-12
-13
-14
-
-4
-
-Die technischen Vorschriften legen nur die grundlegenden Anforderungen
-fest; sie bestimmen insbesondere die zu erreichenden Ziele.
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-
-Technische Handelshemmnisse. BG
-
-946.51
-
-b.
-
-Das zuständige Bundesamt bezeichnet im Einvernehmen mit dem Staatssekretariat für Wirtschaft (SECO) die technischen Normen, die geeignet sind,
-die grundlegenden Anforderungen zu konkretisieren; soweit möglich
-bezeichnet es international harmonisierte Normen; es veröffentlicht die
-bezeichneten technischen Normen mit Titel sowie Fundstelle oder Bezugsquelle im Bundesblatt.
-
-c.
-
-Wird das Produkt nach bezeichneten Normen hergestellt, so wird vermutet,
-dass es den grundlegenden Anforderungen entspricht.15
-
-6 Eine Zulassungspflicht für ein Produkt darf nur vorgesehen werden, wenn dies für
-
-die Wahrung überwiegender öffentlicher Interessen nach Absatz 4 unerlässlich ist.16
-Art. 4a17
-
-Ausgestaltung der technischen Vorschriften
-über die Produktinformation
-
-1 Technische Vorschriften über die Produktinformation sind nach folgenden Grund-
-
-sätzen auszugestalten:
-a.
-
-Die Produktinformation muss in mindestens einer schweizerischen Amtssprache abgefasst sein; Symbole dürfen verwendet werden, wenn damit eine
-genügende Information sichergestellt ist.
-
-b.
-
-Für Warn- und Sicherheitshinweise in Textform einschliesslich der für die
-Sicherheit von Personen relevanten Anleitungen kann vorgesehen werden,
-dass sie in mehr als einer schweizerischen Amtssprache oder mindestens in
-der Amtssprache oder den Amtssprachen des Ortes, an dem das Produkt in
-Verkehr gebracht wird, abgefasst sein müssen.
-
-2 Für bestimmte Produkte kann ausnahmsweise vorgesehen werden, dass die Pro-
-
-duktinformation in einer anderen Sprache abgefasst sein darf, wenn damit genügend
-und unmissverständlich über das Produkt informiert wird.
-3 Für folgende importierte Produkte kann vorgesehen werden, dass eine verantwort-
-
-liche Person mit Sitz oder Wohnsitz in der Schweiz angegeben wird:
-
-15
-16
-17
-
-a.
-
-Produkte, die einer Zulassungspflicht unterliegen;
-
-b.
-
-anmeldepflichtige Stoffe oder meldepflichtige Stoffe und Zubereitungen
-nach der Chemikaliengesetzgebung;
-
-c.
-
-Produkte, die einer besonderen Verbrauchssteuer unterliegen.
-
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-
-5
-
-946.51
-
-Aussenhandel
-
-Art. 5
-
-Ausgestaltung der technischen Vorschriften über die Verfahren
-zum Inverkehrbringen von Produkten18
-
-1 Soweit Artikel 4 nicht etwas Abweichendes erfordert, werden in der Regel:
-
-a.
-
-zur Konformitätsbewertung mehrere Verfahrenstypen zur Wahl gestellt, wobei mindestens bei einem dieser Verfahren die Person, welche das Produkt
-herstellt oder in Verkehr bringt, die Möglichkeit haben soll, die Konformitätsbewertung selbst vorzunehmen;
-
-b.
-
-Prüfungen und Konformitätsbewertungen durch Dritte, soweit sie eine Voraussetzung für das Anbieten, das Inverkehrbringen, die Inbetriebnahme, die
-Verwendung oder die Entsorgung von Produkten bilden, als privatrechtliche
-Tätigkeiten vorgesehen.
-
-2 Sind für bestimmte Produkte verschiedene Prüfungen, Konformitätsbewertungen,
-
-Anmeldungen oder Zulassungen vorgeschrieben oder mehrere Behörden zuständig,
-so ist sicherzustellen, dass die Verfahren und Zuständigkeiten koordiniert werden.
-3 Für
-
-Produkte, die einer Zulassungspflicht unterliegen und im Ausland nach
-gleichwertigen Vorschriften zugelassen sind, sind Vereinfachungen, namentlich in
-Bezug auf die Begutachtung, und ermässigte Gebühren vorzusehen.19
-
-Art. 5a20
-
-Ausgestaltung der technischen Vorschriften über Einbau,
-Inbetriebnahme und Verwendung
-
-Technische Vorschriften über Einbau, Inbetriebnahme und Verwendung eines Produkts dürfen keine Anforderungen enthalten, die im Widerspruch zu den Anforderungen für das Inverkehrbringen des Produkts stehen oder dessen bauliche Änderung
-erfordern.
-Art. 621
-
-Internationale Information und Konsultation
+###### Art. 6[^21] Internationale Information und Konsultation
 
 Im Rahmen von internationalen Abkommen werden:
 
-18
-19
-20
-21
+- a. Entwürfe von technischen Vorschriften und von Vorschriften betreffend Dienstleistungen zur Information und Konsultation unterbreitet;
+- b. Texte angenommener Vorschriften gemäss Buchstabe a mitgeteilt.
 
-6
+# 3. Kapitel: Kompetenzen und Aufgaben des Bundesrates
 
-a.
+## 1. Abschnitt: Prüfung, Konformitätsbewertung, Anmeldung, Zulassung, Konformitätszeichen
 
-Entwürfe von technischen Vorschriften und von Vorschriften betreffend
-Dienstleistungen zur Information und Konsultation unterbreitet;
+###### Art. 7 Verfahren
 
-b.
+Der Bundesrat kann Prüf‑, Konformitätsbewertungs‑, Anmelde- und Zulassungsverfahren festlegen.
 
-Texte angenommener Vorschriften gemäss Buchstabe a mitgeteilt.
+###### Art. 8 Stellen
 
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 883; BBl 2001 4963).
+Der Bundesrat kann die Anforderungen festlegen, welche Stellen erfüllen müssen, die Prüf‑, Konformitätsbewertungs‑, Anmelde- oder Zulassungsverfahren durchführen.
 
-Technische Handelshemmnisse. BG
+###### Art. 9 Konformitätszeichen
 
-946.51
+<sup>1</sup> Der Bundesrat kann Zeichen festlegen, welche die Konformität anzeigen; er kann die betreffenden Verfahren regeln.
 
-3. Kapitel: Kompetenzen und Aufgaben des Bundesrates
-1. Abschnitt:
-Prüfung, Konformitätsbewertung, Anmeldung, Zulassung,
-Konformitätszeichen
-Art. 7
+<sup>2</sup> Er kann Vorschriften erlassen, um solche Zeichen vor Verwechslung und Missbrauch zu schützen.
 
-Verfahren
+## 2. Abschnitt: Akkreditierung
 
-Der Bundesrat kann Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsverfahren festlegen.
-Art. 8
+###### Art. 10
 
-Stellen
+<sup>1</sup> Der Bundesrat schafft unter Berücksichtigung international festgelegter Anforderungen ein schweizerisches System zur Akkreditierung von Stellen, welche Produkte prüfen oder deren Konformität bewerten oder gleichartige Tätigkeiten hinsichtlich Personen, Dienstleistungen oder Verfahren wahrnehmen.
 
-Der Bundesrat kann die Anforderungen festlegen, welche Stellen erfüllen müssen,
-die Prüf-, Konformitätsbewertungs-, Anmelde- oder Zulassungsverfahren durchführen.
-Art. 9
+<sup>2</sup>
 
-Konformitätszeichen
+Er bestimmt insbesondere:
 
-1 Der Bundesrat kann Zeichen festlegen, welche die Konformität anzeigen; er kann
+- a. die Behörde, welche für die Erteilung von Akkreditierungen zuständig ist;
+- b. die Anforderungen und das Verfahren der Akkreditierung;
+- c. die Rechtsstellung akkreditierter Stellen und die Rechtswirkungen ihrer Tätigkeit.
 
-die betreffenden Verfahren regeln.
-2 Er kann Vorschriften erlassen, um solche Zeichen vor Verwechslung und Miss-
+<sup>3</sup>
 
-brauch zu schützen.
+Im Hinblick auf die Erarbeitung von Richtlinien und Empfehlungen zur Gewährleistung eines international koordinierten Vollzugs im Bereich der Akkreditierung und Konformitätsbewertung kann der Bundesrat oder eine von ihm bezeichnete Behörde:
 
-2. Abschnitt: Akkreditierung
-Art. 10
-1 Der Bundesrat schafft unter Berücksichtigung international festgelegter Anforde-
+- a. beschliessen, dass sich die Schweiz finanziell oder auf andere Weise an Aufträgen beteiligt, die internationalen Akkreditierungsgremien oder mit ihnen zusammenarbeitenden Gremien erteilt werden;
+- b. die für die Erteilung von Akkreditierungen zuständige Stelle beauftragen, die schweizerischen Interessen in den internationalen Akkreditierungsgremien wahrzunehmen.[^22]
 
-rungen ein schweizerisches System zur Akkreditierung von Stellen, welche Produkte
-prüfen oder deren Konformität bewerten oder gleichartige Tätigkeiten hinsichtlich
-Personen, Dienstleistungen oder Verfahren wahrnehmen.
-2 Er bestimmt insbesondere:
+## 3. Abschnitt: Normung
 
-a.
+###### Art. 11
 
-die Behörde, welche für die Erteilung von Akkreditierungen zuständig ist;
+Der Bundesrat oder eine von ihm bezeichnete Behörde kann im Hinblick auf die Erarbeitung technischer Normen, auf die in Vorschriften verwiesen wird oder verwiesen werden soll:[^23]
 
-b.
+- a.[^24] beschliessen, dass sich die Schweiz finanziell oder auf andere Weise an Normungsaufträgen beteiligt, die internationalen Normungsorganisationen oder anderen am Normungsprozess beteiligten Gremien erteilt werden;
+- b. nationale Normungsorganisationen beauftragen, die schweizerischen Interessen in den Lenkungsgremien internationaler Normungsorganisationen wahrzunehmen, und dafür eine Abgeltung vorsehen.
 
-die Anforderungen und das Verfahren der Akkreditierung;
+## 4. Abschnitt: Technische Vorschriften anderer Staaten
 
-c.
+###### Art. 12
 
-die Rechtsstellung akkreditierter Stellen und die Rechtswirkungen ihrer Tätigkeit.
+Verlangt ein anderer Staat für einzuführende Produkte eine Bestätigung des Ausfuhrstaates dafür, dass die technischen Vorschriften des Einfuhrstaates erfüllt sind, so kann der Bundesrat Vorschriften über die Erteilung solcher Bestätigungen erlassen.
 
-3 Im Hinblick auf die Erarbeitung von Richtlinien und Empfehlungen zur Gewähr-
+## 5. Abschnitt: Auskunftsstelle
 
-leistung eines international koordinierten Vollzugs im Bereich der Akkreditierung
-und Konformitätsbewertung kann der Bundesrat oder eine von ihm bezeichnete
-Behörde:
-a.
+###### Art. 13
 
-beschliessen, dass sich die Schweiz finanziell oder auf andere Weise an Aufträgen beteiligt, die internationalen Akkreditierungsgremien oder mit ihnen
-zusammenarbeitenden Gremien erteilt werden;
+<sup>1</sup> Der Bundesrat sorgt für die Schaffung und den Betrieb einer nationalen Auskunftsstelle für technische Vorschriften und Normen.
 
-7
+<sup>2</sup> Er kann die Schaffung und den Betrieb der Auskunftsstelle Privaten übertragen und dafür eine Abgeltung vorsehen.
 
-946.51
-b.
+## 6. Abschnitt: Internationale Abkommen
 
-Aussenhandel
+###### Art. 14 Abschluss
 
-die für die Erteilung von Akkreditierungen zuständige Stelle beauftragen, die
-schweizerischen Interessen in den internationalen Akkreditierungsgremien
-wahrzunehmen.22
+<sup>1</sup>
 
-3. Abschnitt: Normung
-Art. 11
-Der Bundesrat oder eine von ihm bezeichnete Behörde kann im Hinblick auf die
-Erarbeitung technischer Normen, auf die in Vorschriften verwiesen wird oder verwiesen werden soll:23
-a.24 beschliessen, dass sich die Schweiz finanziell oder auf andere Weise an Normungsaufträgen beteiligt, die internationalen Normungsorganisationen oder
-anderen am Normungsprozess beteiligten Gremien erteilt werden;
-b.
+Zur Vermeidung, zur Beseitigung oder zum Abbau von technischen Handelshemmnissen kann der Bundesrat internationale Abkommen schliessen, namentlich über:
 
-nationale Normungsorganisationen beauftragen, die schweizerischen Interessen in den Lenkungsgremien internationaler Normungsorganisationen wahrzunehmen, und dafür eine Abgeltung vorsehen.
+- a. die Anerkennung von Prüf‑, Konformitätsbewertungs‑, Anmelde- und Zulassungsstellen;
+- b. die Anerkennung von Prüfungen, Konformitätsbewertungen, Anmeldungen und Zulassungen;
+- c. die Anerkennung von Konformitätszeichen;
+- d. die Anerkennung von Akkreditierungssystemen und akkreditierten Stellen;
+- e.[^25] die Erteilung von Aufträgen an internationale Normungsorganisationen und Akkreditierungsgremien nach den Artikeln 10 Absatz 3 Buchstabe a und 11 Buchstabe a;
+- f. die Information und Konsultation bezüglich Vorbereitung, Erlass, Änderung und Anwendung von technischen Vorschriften oder Normen.
 
-4. Abschnitt: Technische Vorschriften anderer Staaten
-Art. 12
-Verlangt ein anderer Staat für einzuführende Produkte eine Bestätigung des Ausfuhrstaates dafür, dass die technischen Vorschriften des Einfuhrstaates erfüllt sind,
-so kann der Bundesrat Vorschriften über die Erteilung solcher Bestätigungen erlassen.
+<sup>2</sup> Der Bundesrat kann auch internationale Abkommen über die Information und Konsultation bezüglich Vorbereitung, Erlass, Änderung und Anwendung von Vorschriften oder Normen betreffend Dienstleistungen schliessen.[^26]
 
-5. Abschnitt: Auskunftsstelle
-Art. 13
-1 Der Bundesrat sorgt für die Schaffung und den Betrieb einer nationalen Auskunfts-
+<sup>3</sup> Die Absätze 1 Buchstabe f und 2 sind auch auf Vorschriften der Kantone anwendbar.[^27]
 
-stelle für technische Vorschriften und Normen.
-2 Er kann die Schaffung und den Betrieb der Auskunftsstelle Privaten übertragen
+###### Art. 15 Durchführung
 
-und dafür eine Abgeltung vorsehen.
+<sup>1</sup> Zur Durchführung von internationalen Abkommen über Gegenstände nach Artikel 14 erlässt der Bundesrat die erforderlichen Vorschriften.
 
-22
-23
-24
+<sup>2</sup> Er kann Aufgaben im Zusammenhang mit der Information und der Konsultation bezüglich Vorbereitung, Erlass und Änderung von technischen Vorschriften oder Normen sowie von Vorschriften oder Normen betreffend Dienstleistungen Privaten übertragen und dafür eine Abgeltung vorsehen.[^28]
 
-8
+## 7. Abschnitt: Gebühren
 
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
+###### Art. 16
 
-Technische Handelshemmnisse. BG
+<sup>1</sup> Stellen, welche Vollzugsaufgaben aufgrund dieses Gesetzes oder anderer Erlasse im Bereich der technischen Vorschriften wahrnehmen, können Gebühren erheben.
 
-946.51
+<sup>2</sup> Der Bundesrat erlässt die Gebührenvorschriften. …[^29]
 
-6. Abschnitt: Internationale Abkommen
-Art. 14
+# 3a. Kapitel:[^30] Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten
 
-Abschluss
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-1 Zur
+###### Art. 16a Grundsatz
 
-Vermeidung, zur Beseitigung oder zum Abbau von technischen Handelshemmnissen kann der Bundesrat internationale Abkommen schliessen, namentlich
-über:
-a.
+<sup>1</sup>
 
-die Anerkennung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen;
+Produkte dürfen in Verkehr gebracht werden, wenn sie:
 
-b.
+- a. den technischen Vorschriften der Europäischen Gemeinschaft (EG) und, bei unvollständiger oder fehlender Harmonisierung in der EG, den technischen Vorschriften eines Mitgliedstaats der EG oder des Europäischen Wirtschaftsraums (EWR) entsprechen; und
+- b. im EG- oder EWR-Mitgliedstaat nach Buchstabe a rechtmässig in Verkehr sind.
 
-die Anerkennung von Prüfungen, Konformitätsbewertungen, Anmeldungen
-und Zulassungen;
+<sup>2</sup>
 
-c.
+Absatz 1 gilt nicht für:
 
-die Anerkennung von Konformitätszeichen;
+- a. Produkte, die einer Zulassungspflicht unterliegen;
+- b. anmeldepflichtige Stoffe nach der Chemikaliengesetzgebung;
+- c. Produkte, die einer vorgängigen Einfuhrbewilligung bedürfen;
+- d. Produkte, die einem Einfuhrverbot unterliegen;
+- e. Produkte, für die der Bundesrat nach Artikel 4 Absätze 3 und 4 eine Ausnahme beschliesst.
 
-d.
+<sup>3</sup> Behindert die EG oder ein EG- oder EWR-Mitgliedstaat das Inverkehrbringen schweizerischer Produkte, die den technischen Vorschriften des Bestimmungslandes entsprechen, so kann der Bundesrat verordnen, dass Absatz 1 auf alle oder bestimmte Produkte dieses Handelspartners nicht anwendbar ist.
 
-die Anerkennung von Akkreditierungssystemen und akkreditierten Stellen;
+###### Art. 16b Massnahmen zur Verhinderung einer Diskriminierung inländischer Hersteller
 
-e.25 die Erteilung von Aufträgen an internationale Normungsorganisationen und
-Akkreditierungsgremien nach den Artikeln 10 Absatz 3 Buchstabe a und 11
-Buchstabe a;
-f.
+Hersteller in der Schweiz, die nur für den inländischen Markt produzieren, können ihre Produkte nach den technischen Vorschriften gemäss Artikel 16*a* Absatz 1 Buchstabe a in Verkehr bringen.
 
-die Information und Konsultation bezüglich Vorbereitung, Erlass, Änderung
-und Anwendung von technischen Vorschriften oder Normen.
+## 2. Abschnitt: Lebensmittel
 
-2 Der
+###### Art. 16c Bewilligungspflicht
 
-Bundesrat kann auch internationale Abkommen über die Information und
-Konsultation bezüglich Vorbereitung, Erlass, Änderung und Anwendung von Vorschriften oder Normen betreffend Dienstleistungen schliessen.26
+Das Inverkehrbringen von Lebensmitteln, für die Artikel 16*a* Absatz 1 gilt und die den schweizerischen technischen Vorschriften nicht entsprechen, bedarf einer Bewilligung des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)[^31].
 
-3 Die Absätze 1 Buchstabe f und 2 sind auch auf Vorschriften der Kantone anwend-
+###### Art. 16d Voraussetzungen und Form der Bewilligung
 
-bar.27
-Art. 15
+<sup>1</sup>
 
-Durchführung
+Das BLV erteilt die Bewilligung, wenn:
 
-1 Zur Durchführung von internationalen Abkommen über Gegenstände nach Arti-
+- a.
+  der Gesuchsteller:
+  - 1. nachweist, dass das Lebensmittel den technischen Vorschriften nach Artikel 16*a* Absatz 1 Buchstabe a entspricht, und
+  - 2. glaubhaft macht, dass das Lebensmittel in einem EG- oder EWR-Mitgliedstaat rechtmässig in Verkehr ist; und
+- b. keine überwiegenden öffentlichen Interessen nach Artikel 4 Absatz 4 Buchstaben a–e gefährdet sind.
 
-kel 14 erlässt der Bundesrat die erforderlichen Vorschriften.
-2 Er kann Aufgaben im Zusammenhang mit der Information und der Konsultation
+<sup>2</sup> Die Bewilligung wird als Allgemeinverfügung erteilt und gilt für gleichartige Lebensmittel.
 
-bezüglich Vorbereitung, Erlass und Änderung von technischen Vorschriften oder
-Normen sowie von Vorschriften oder Normen betreffend Dienstleistungen Privaten
-übertragen und dafür eine Abgeltung vorsehen.28
+<sup>3</sup> Der Gesuchsteller hat eine schweizerische Zustelladresse zu bezeichnen.
 
-25
-26
-27
-28
+<sup>4</sup> Das BLV entscheidet innert zweier Monate nach Gesuchseingang über die Bewilligung.
 
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 883; BBl 2001 4963).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 883; BBl 2001 4963).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 883; BBl 2001 4963).
+## 3. Abschnitt: Produktinformation
 
-9
+###### Art. 16e[^32]
 
-946.51
+<sup>1</sup>
 
-Aussenhandel
+Für ein Produkt, das nach diesem Kapitel in Verkehr gebracht wird, richtet sich die Produktinformation:
 
-7. Abschnitt: Gebühren
-Art. 16
-1 Stellen, welche Vollzugsaufgaben aufgrund dieses Gesetzes oder anderer Erlasse
+- a. nach den technischen Vorschriften, nach denen das Produkt hergestellt worden ist;
+- b.[^33] nach der Verpflichtung zur Angabe des Produktionslandes für Lebensmittel und Rohstoffe nach dem Lebensmittelgesetz vom 20. Juni 2014[^34];
+- c. nach Artikel 4*a*.
 
-im Bereich der technischen Vorschriften wahrnehmen, können Gebühren erheben.
-2 Der Bundesrat erlässt die Gebührenvorschriften. …29
+<sup>2</sup> Abweichend von Artikel 4*a* Absatz 1 Buchstabe b ist es zulässig, die Warn- und Sicherheitshinweise einschliesslich der für die Sicherheit von Personen relevanten Anleitungen nur in der Amtssprache oder den Amtssprachen des Ortes abzufassen, an dem das Produkt in Verkehr gebracht wird.
 
-3a. Kapitel:30
-Inverkehrbringen von nach ausländischen technischen Vorschriften
-hergestellten Produkten
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 16a
+<sup>3</sup> Die Produktinformation sowie die Aufmachung des Produkts dürfen nicht den Eindruck erwecken, dass das Produkt schweizerischen technischen Vorschriften entspricht.
 
-Grundsatz
+# 4. Kapitel: Rechte und Pflichten der Betroffenen
 
-1 Produkte dürfen in Verkehr gebracht werden, wenn sie:
+## 1. Abschnitt: Nachweis der Konformität
 
-a.
+###### Art. 17 Grundsatz
 
-den technischen Vorschriften der Europäischen Gemeinschaft (EG) und, bei
-unvollständiger oder fehlender Harmonisierung in der EG, den technischen
-Vorschriften eines Mitgliedstaats der EG oder des Europäischen Wirtschaftsraums (EWR) entsprechen; und
+<sup>1</sup> Ist der Nachweis der Konformität vorgeschrieben, so muss dieser durch diejenige Person erbracht werden können, welche das Produkt anbietet, in Verkehr bringt oder in Betrieb nimmt.
 
-b.
+<sup>2</sup>
 
-im EG- oder EWR-Mitgliedstaat nach Buchstabe a rechtmässig in Verkehr
-sind.
+Diejenige Person, welche das Produkt anbietet, in Verkehr bringt oder in Betrieb nimmt, ist aber vom Nachweis der Konformität entlastet, soweit:
 
-2 Absatz 1 gilt nicht für:
+- a. der Nachweis bei Produkten, die ohne Veränderung mehrmals in Verkehr gebracht werden, von einem vorangehenden Inverkehrbringer erbracht werden kann;
+- b. sie bei serienmässig hergestellten Produkten die Serienidentität nachweisen kann und davon ausgehen darf, dass Produkte aus derselben Serie bereits rechtmässig in Verkehr gebracht worden sind;
+- c.[^35] ein Importeur glaubhaft machen kann, dass er gleiche Produkte vom selben Hersteller in Verkehr bringt, die in der Schweiz bereits rechtmässig auf dem Markt sind.
 
-a.
+<sup>3</sup> Der Nachweis ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.[^36]
 
-Produkte, die einer Zulassungspflicht unterliegen;
+###### Art. 18 Nachweis von Prüfungen und Konformitätsbewertungen
 
-b.
+<sup>1</sup>
 
-anmeldepflichtige Stoffe nach der Chemikaliengesetzgebung;
+Ist eine Prüfung oder eine Konformitätsbewertung durch Dritte vorgeschrieben, so gilt als Nachweis hierfür der Prüfbericht oder die Konformitätsbescheinigung einer Stelle, welche für den betreffenden Fachbereich:
 
-c.
+- a. in der Schweiz akkreditiert ist;
+- b. durch die Schweiz im Rahmen eines internationalen Abkommens anerkannt ist; oder
+- c. nach schweizerischem Recht auf andere Weise ermächtigt oder anerkannt ist.
 
-Produkte, die einer vorgängigen Einfuhrbewilligung bedürfen;
+<sup>2</sup>
 
-d.
+Der Prüfbericht oder die Konformitätsbescheinigung einer ausländischen Stelle, die nicht nach Absatz 1 anerkannt ist, gilt als Nachweis, wenn glaubhaft dargelegt werden kann, dass:
 
-Produkte, die einem Einfuhrverbot unterliegen;
+- a. die angewandten Prüf- oder Konformitätsbewertungsverfahren den schweizerischen Anforderungen genügen; und
+- b. die ausländische Stelle über eine gleichwertige Qualifikation wie die in der Schweiz geforderte verfügt.
 
-e.
+<sup>3</sup> Das Bundesamt für Aussenwirtschaft[^37] kann, im Einvernehmen mit dem im betreffenden Bereich zuständigen Bundesamt, verordnen, dass Prüfberichte oder Konformitätsbescheinigungen nicht als Nachweise im Sinne von Absatz 2 gelten, wenn geeignete schweizerische Stellen oder von diesen ausgestellte Prüfberichte oder Konformitätsbescheinigungen im Staat der ausländischen Stelle nicht anerkannt werden. Dabei sind die gesamtwirtschaftlichen Interessen der Schweiz, insbesondere die aussenwirtschaftlichen, zu berücksichtigen.
 
-Produkte, für die der Bundesrat nach Artikel 4 Absätze 3 und 4 eine Ausnahme beschliesst.
+## 2. Abschnitt:[^38] Marktüberwachung
 
-3 Behindert die EG oder ein EG- oder EWR-Mitgliedstaat das Inverkehrbringen
+###### Art. 19 Befugnisse der Vollzugsorgane
 
-schweizerischer Produkte, die den technischen Vorschriften des Bestimmungslandes entsprechen, so kann der Bundesrat verordnen, dass Absatz 1 auf alle oder
-bestimmte Produkte dieses Handelspartners nicht anwendbar ist.
+<sup>1</sup> Die aufgrund der jeweiligen gesetzlichen Bestimmungen für die Marktüberwachung zuständigen Vollzugsorgane können die erforderlichen Nachweise und Informationen verlangen, Muster erheben oder anfordern, Prüfungen veranlassen und während der üblichen Arbeitszeit die Betriebs- und Geschäftsräume auskunftspflichtiger Personen betreten und besichtigen sowie die einschlägigen Unterlagen einsehen.
 
-29
-30
+<sup>2</sup> Besteht begründeter Verdacht, dass überwiegende öffentliche Interessen nach Artikel 4 Absatz 4 Buchstaben a–e unmittelbar und ernsthaft gefährdet sind, so können die Vollzugsorgane vorsorgliche Massnahmen treffen.
 
-10
+<sup>3</sup>
 
-Zweiter Satz aufgehoben durch Ziff. I des BG vom 12. Juni 2009, mit Wirkung seit
-1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
+Ist es zum Schutz überwiegender öffentlicher Interessen nach Artikel 4 Absatz 4 Buchstaben a–e erforderlich, so können sie die geeigneten Massnahmen treffen, wenn:
 
-Technische Handelshemmnisse. BG
+- a. die verlangten Nachweise, Informationen oder Muster nicht innert angemessener Frist zur Verfügung gestellt werden; oder
+- b. ein Produkt den technischen Vorschriften nicht entspricht.
 
-Art. 16b
+<sup>4</sup>
 
-946.51
+Sie können insbesondere:
 
-Massnahmen zur Verhinderung einer Diskriminierung
-inländischer Hersteller
+- a. das weitere Inverkehrbringen eines Produkts verbieten;
+- b. die Warnung vor den Gefahren eines Produkts, seine Rücknahme oder seinen Rückruf anordnen und nötigenfalls selbst vollziehen;
+- c. die Ausfuhr eines Produkts, dessen weiteres Inverkehrbringen nach Buchstabe a verboten worden ist, verbieten;
+- d. ein Produkt, von dem eine unmittelbare und ernste Gefahr ausgeht, einziehen und vernichten oder unbrauchbar machen.
 
-Hersteller in der Schweiz, die nur für den inländischen Markt produzieren, können
-ihre Produkte nach den technischen Vorschriften gemäss Artikel 16a Absatz 1
-Buchstabe a in Verkehr bringen.
+<sup>5</sup> Sie dürfen keine Massnahmen anordnen, die eine nachträgliche bauliche Änderung rechtmässig in Verkehr gebrachter Produkte erfordern würden.
 
-2. Abschnitt: Lebensmittel
-Art. 16c
+<sup>6</sup> Sie warnen die Bevölkerung vor gefährlichen Produkten, wenn der Inverkehrbringer nicht oder nicht rechtzeitig wirksame Massnahmen trifft. Sie machen ihre Informationen über die Gefährlichkeit bestimmter Produkte und über die getroffenen Massnahmen öffentlich zugänglich.
 
-Bewilligungspflicht
+<sup>7</sup> Massnahmen nach Absatz 4 werden, sofern dies zum Schutz überwiegender öffentlicher Interessen nach Artikel 4 Absatz 4 Buchstaben a–e erforderlich ist, als Allgemeinverfügung erlassen. Sie werden nach Eintritt der Rechtskraft veröffentlicht.
 
-Das Inverkehrbringen von Lebensmitteln, für die Artikel 16a Absatz 1 gilt und die
-den schweizerischen technischen Vorschriften nicht entsprechen, bedarf einer
-Bewilligung des Bundesamtes für Gesundheit (BAG).
-Art. 16d
+<sup>8</sup> Das Bundesgesetz vom 20. Dezember 1968[^39] über das Verwaltungsverfahren ist anwendbar.
 
-Voraussetzungen und Form der Bewilligung
+###### Art. 19a Mitwirkungs- und Auskunftspflicht
 
-1 Das BAG erteilt die Bewilligung, wenn:
+Die Inverkehrbringer und allfällige weitere betroffene Personen sind beim Vollzug, soweit notwendig, zur Mitwirkung verpflichtet. Sie haben insbesondere unentgeltlich den Vollzugsorganen alle erforderlichen Auskünfte zu erteilen sowie die erforderlichen Nachweise und Unterlagen herauszugeben.
 
-a.
+###### Art. 20 Marktüberwachung von nach ausländischen technischen Vorschriften hergestellten Produkten
 
-der Gesuchsteller:
-1. nachweist, dass das Lebensmittel den technischen Vorschriften nach
-Artikel 16a Absatz 1 Buchstabe a entspricht, und
-2. glaubhaft macht, dass das Lebensmittel in einem EG- oder EWR-Mitgliedstaat rechtmässig in Verkehr ist; und
+<sup>1</sup>
 
-b.
+Für die Marktüberwachung eines Produkts, das nach Artikel 16*a* Absatz 1 in Verkehr gebracht wurde, ist:
 
-keine überwiegenden öffentlichen Interessen nach Artikel 4 Absatz 4 Buchstaben a–e gefährdet sind.
+- a. nachzuweisen, dass es den technischen Vorschriften nach Artikel 16*a* Absatz 1 Buchstabe a entspricht; und
+- b. glaubhaft zu machen, dass es im betreffenden EG- oder EWR-Mitgliedstaat rechtmässig in Verkehr ist.
 
-2 Die
+<sup>2</sup> Für die Marktüberwachung eines Produktes, das nach Artikel 16*b* in Verkehr gebracht wurde, ist der Nachweis gemäss Absatz 1 Buchstabe a zu erbringen.
 
-Bewilligung wird als Allgemeinverfügung erteilt und gilt für gleichartige
-Lebensmittel.
+<sup>3</sup> Das zuständige Vollzugsorgan hat die Befugnisse nach Artikel 19 Absätze 1 und 2. Es kann verlangen, dass die benannten ausländischen Vorschriften und eine allfällige Konformitätserklärung oder -bescheinigung in einer schweizerischen Amtssprache oder in englischer Sprache vorgelegt werden.
 
-3 Der Gesuchsteller hat eine schweizerische Zustelladresse zu bezeichnen.
-4 Das BAG entscheidet innert zweier Monate nach Gesuchseingang über die Bewil-
+<sup>4</sup> Ergibt die Kontrolle, dass die Nachweispflichten nach Absatz 1 oder 2 nicht erfüllt sind oder das Produkt ein Risiko für überwiegende öffentliche Interessen im Sinne von Artikel 4 Absatz 4[^40] Buchstaben a–e darstellt, so trifft das Vollzugsorgan die geeigneten Massnahmen nach Artikel 19.
 
-ligung.
+<sup>5</sup> Hat ein kantonales Vollzugsorgan das Produkt überprüft, so kann es dem zuständigen Vollzugsorgan des Bundes Antrag auf Erlass einer Allgemeinverfügung nach Artikel 19 Absatz 7 stellen.
 
-3. Abschnitt: Produktinformation
-Art. 16e31
-1 Für ein Produkt, das nach diesem Kapitel in Verkehr gebracht wird, richtet sich die
+<sup>6</sup> Betrifft die Kontrolle nach Absatz 3 ein Lebensmittel und ist es zum Schutz der Bevölkerung erforderlich, eine Bewilligung zu widerrufen, so stellt das kantonale Vollzugsorgan dem BLV entsprechend Antrag.
 
-Produktinformation:
-a.
+###### Art. 20a Rechtspflege
 
-31
+<sup>1</sup> Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-nach den technischen Vorschriften, nach denen das Produkt hergestellt worden ist;
+<sup>2</sup> Gegen Verfügungen der Vollzugsorgane kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+<sup>3</sup> Der Wettbewerbskommission steht das Beschwerderecht gegen Allgemeinverfügungen nach den Artikeln 19 Absatz 7 und 20 zu.
 
-11
+###### Art. 20b Datenschutz
 
-946.51
+<sup>1</sup> Die Vollzugsorgane sind berechtigt, Personendaten einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen zu bearbeiten. Dabei gelten die Bestimmungen über die Beschaffung von Personendaten nach Artikel 18 des Bundesgesetzes vom 19. Juni 1992[^41] über den Datenschutz.
 
-Aussenhandel
+<sup>2</sup> Die Vollzugsorgane können die Daten elektronisch aufbewahren und, soweit für den einheitlichen Vollzug dieses Gesetzes erforderlich, untereinander austauschen.
 
-b.
+## 3. Abschnitt: Amtshilfe
 
-nach der Verpflichtung zur Angabe des Produktionslandes für Lebensmittel
-und Rohstoffe nach dem Lebensmittelgesetz vom 9. Oktober 199232;
+###### Art. 21[^42] Amtshilfe in der Schweiz
 
-c.
+Die zuständigen Behörden des Bundes und der Kantone übermitteln einander Auskünfte und Unterlagen, soweit dies für den Vollzug dieses Gesetzes oder technischer Vorschriften notwendig ist.
 
-nach Artikel 4a.
+###### Art. 22 Internationale Amtshilfe
 
-2 Abweichend von Artikel 4a Absatz 1 Buchstabe b ist es zulässig, die Warn- und
+<sup>1</sup> Die für den Vollzug oder die Aufsicht über den Vollzug technischer Vorschriften zuständige Behörde kann ausländische Behörden sowie ausländische oder internationale Institutionen, die für den Vollzug technischer Vorschriften zuständig sind, um Auskünfte und Unterlagen ersuchen.[^43]
 
-Sicherheitshinweise einschliesslich der für die Sicherheit von Personen relevanten
-Anleitungen nur in der Amtssprache oder den Amtssprachen des Ortes abzufassen,
-an dem das Produkt in Verkehr gebracht wird.
-3 Die Produktinformation sowie die Aufmachung des Produkts dürfen nicht den
+<sup>2</sup>
 
-Eindruck erwecken, dass das Produkt schweizerischen technischen Vorschriften
-entspricht.
+Sie darf ausländischen Behörden oder ausländischen oder internationalen Institutionen, die für den Vollzug technischer Vorschriften zuständig sind, Auskünfte und Unterlagen, welche nicht öffentlich zugänglich sind, übermitteln, sofern sichergestellt ist, dass:[^44]
 
-4. Kapitel: Rechte und Pflichten der Betroffenen
-1. Abschnitt: Nachweis der Konformität
-Art. 17
+- a. die ersuchenden ausländischen Behörden an das Amtsgeheimnis gebunden sind;
+- b. die ersuchenden ausländischen Behörden die erhaltenen Informationen ausschliesslich in einem Verwaltungsverfahren im Zusammenhang mit dem Vollzug von technischen Vorschriften verwenden und nicht an Dritte weiterleiten;
+- c. ausschliesslich solche Informationen mitgeteilt werden, die für den Vollzug von technischen Vorschriften notwendig sind;
+- d. keine Fabrikations- oder Geschäftsgeheimnisse offengelegt werden, es sei denn, die Übermittlung der Informationen sei erforderlich, um eine unmittelbare und ernste Gefährdung des Lebens oder der Gesundheit von Menschen, Tieren oder Pflanzen abzuwenden.
 
-Grundsatz
+<sup>3</sup> Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
 
-1 Ist der Nachweis der Konformität vorgeschrieben, so muss dieser durch diejenige
+# 5. Kapitel: Strafbestimmungen
 
-Person erbracht werden können, welche das Produkt anbietet, in Verkehr bringt oder
-in Betrieb nimmt.
-2 Diejenige Person, welche das Produkt anbietet, in Verkehr bringt oder in Betrieb
+###### Art. 23 Fälschungen
 
-nimmt, ist aber vom Nachweis der Konformität entlastet, soweit:
-a.
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:[^45]
 
-der Nachweis bei Produkten, die ohne Veränderung mehrmals in Verkehr
-gebracht werden, von einem vorangehenden Inverkehrbringer erbracht werden kann;
+- a. Akkreditierungs‑, Prüf‑, Konformitäts- oder Zulassungsbescheinigungen fälscht oder verfälscht, oder wer die Unterschrift oder das Zeichen der ausstellenden Stelle zur Herstellung solcher unechter Urkunden benutzt;
+- b. den Befund oder das Gutachten einer Person oder Stelle fälscht oder verfälscht, die das Vorliegen der Voraussetzungen für die Akkreditierung von Stellen abzuklären hat, welche Aufgaben im Bereich der Prüfung, Konformitätsbewertung oder Zulassung wahrnehmen;
+- c. die Unterschrift oder das Zeichen einer solchen Person oder Stelle zur Herstellung eines unrichtigen Befundes oder Gutachtens gebraucht;
+- d. den Befund oder das Gutachten einer Person oder Stelle fälscht oder verfälscht, die Tatsachen abzuklären hat, welche als Voraussetzungen für das Anbieten, Inverkehrbringen oder Inbetriebnehmen von Produkten wesentlich sind;
+- e. die Unterschrift oder das Zeichen einer solchen Person oder Stelle zur Herstellung eines unrichtigen Befundes oder Gutachtens gebraucht.
 
-b.
+###### Art. 24 Falschbeurkundungen
 
-sie bei serienmässig hergestellten Produkten die Serienidentität nachweisen
-kann und davon ausgehen darf, dass Produkte aus derselben Serie bereits
-rechtmässig in Verkehr gebracht worden sind;
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:[^46]
 
-c.33 ein Importeur glaubhaft machen kann, dass er gleiche Produkte vom selben
-Hersteller in Verkehr bringt, die in der Schweiz bereits rechtmässig auf dem
-Markt sind.
-3 Der Nachweis ist in einer schweizerischen Amtssprache oder in englischer Sprache
+- a. als Organ einer Akkreditierungsstelle einen unrichtigen Befund über das Vorliegen der Akkreditierungsvoraussetzungen bescheinigt;
+- b. als Organ einer Prüf‑, Konformitätsbewertungs- oder Zulassungsstelle einen unrichtigen Befund über das Vorliegen der Voraussetzungen für das Anbieten, das Inverkehrbringen oder die Inbetriebnahme von Produkten bescheinigt;
+- c. als beauftragte Person Tatsachen abklärt, die als Voraussetzungen einer Akkreditierung, Konformitätsbescheinigung oder Zulassung erheblich sind, und dabei einen unrichtigen Befund abgibt.
 
-abzufassen.34
-Art. 18
+###### Art. 25 Erschleichen falscher Beurkundungen
 
-Nachweis von Prüfungen und Konformitätsbewertungen
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer durch Täuschung bewirkt:[^47]
 
-1 Ist eine Prüfung oder eine Konformitätsbewertung durch Dritte vorgeschrieben, so
+- a. dass das Organ einer Akkreditierungsstelle eine unrichtige Akkreditierungsbescheinigung ausstellt oder dass eine Person oder Stelle, die mit der Abklärung von Tatsachen beauftragt ist, welche als Voraussetzungen einer Akkreditierung wesentlich sind, einen unrichtigen Befund oder ein unrichtiges Gutachten abgibt;
+- b. dass das Organ einer Prüf-, Konformitätsbewertungs- oder Zulassungsstelle unrichtige Berichte, Zertifikate oder andere Bescheinigungen zum Nachweis der Konformität ausstellt oder dass eine Person oder Stelle, die mit der Abklärung von Tatsachen beauftragt ist, welche als Voraussetzungen einer solchen Bescheinigung wesentlich sind, einen unrichtigen Befund oder ein unrichtiges Gutachten abgibt.
 
-gilt als Nachweis hierfür der Prüfbericht oder die Konformitätsbescheinigung einer
-Stelle, welche für den betreffenden Fachbereich:
-32
-33
-34
+###### Art. 26 Gebrauch von unechten oder unwahren Bescheinigungen
 
-12
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:[^48]
 
-SR 817.0
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
+- a. von einem Dritten hergestellte unechte oder unwahre Akkreditierungs‑, Prüf‑, Konformitäts- oder Zulassungsbescheinigungen gebraucht oder gebrauchen lässt;
+- b. auf andere Weise als nach den in Buchstabe a und in den Artikeln 23–25 aufgeführten Tatbeständen das Vorhandensein einer Akkreditierungs‑, Prüf‑, Konformitäts- oder Zulassungsbescheinigung vorgibt.
 
-Technische Handelshemmnisse. BG
-
-946.51
-
-a.
-
-in der Schweiz akkreditiert ist;
-
-b.
-
-durch die Schweiz im Rahmen eines internationalen Abkommens anerkannt
-ist; oder
-
-c.
-
-nach schweizerischem Recht auf andere Weise ermächtigt oder anerkannt
-ist.
-
-2 Der Prüfbericht oder die Konformitätsbescheinigung einer ausländischen Stelle,
-
-die nicht nach Absatz 1 anerkannt ist, gilt als Nachweis, wenn glaubhaft dargelegt
-werden kann, dass:
-a.
-
-die angewandten Prüf- oder Konformitätsbewertungsverfahren den schweizerischen Anforderungen genügen; und
-
-b.
-
-die ausländische Stelle über eine gleichwertige Qualifikation wie die in der
-Schweiz geforderte verfügt.
-
-3 Das Bundesamt für Aussenwirtschaft35 kann, im Einvernehmen mit dem im betreffenden Bereich zuständigen Bundesamt, verordnen, dass Prüfberichte oder Konformitätsbescheinigungen nicht als Nachweise im Sinne von Absatz 2 gelten, wenn
-geeignete schweizerische Stellen oder von diesen ausgestellte Prüfberichte oder
-Konformitätsbescheinigungen im Staat der ausländischen Stelle nicht anerkannt
-werden. Dabei sind die gesamtwirtschaftlichen Interessen der Schweiz, insbesondere
-die aussenwirtschaftlichen, zu berücksichtigen.
-
-2. Abschnitt:36 Marktüberwachung
-Art. 19
-
-Befugnisse der Vollzugsorgane
-
-1 Die aufgrund der jeweiligen gesetzlichen Bestimmungen für die Marktüberwa-
-
-chung zuständigen Vollzugsorgane können die erforderlichen Nachweise und Informationen verlangen, Muster erheben oder anfordern, Prüfungen veranlassen und
-während der üblichen Arbeitszeit die Betriebs- und Geschäftsräume auskunftspflichtiger Personen betreten und besichtigen sowie die einschlägigen Unterlagen
-einsehen.
-2 Besteht
-
-begründeter Verdacht, dass überwiegende öffentliche Interessen nach
-Artikel 4 Absatz 4 Buchstaben a–e unmittelbar und ernsthaft gefährdet sind, so
-können die Vollzugsorgane vorsorgliche Massnahmen treffen.
-
-3 Ist es zum Schutz überwiegender öffentlicher Interessen nach Artikel 4 Absatz 4
-
-Buchstaben a–e erforderlich, so können sie die geeigneten Massnahmen treffen,
-wenn:
-
-35
-
-36
-
-Heute: «Staatssekretariat für Wirtschaft (SECO)» (Art. 5 der Organisationsverordnung für
-das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1;
-AS 2000 187 Art. 16).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-
-13
-
-946.51
-
-Aussenhandel
-
-a.
-
-die verlangten Nachweise, Informationen oder Muster nicht innert angemessener Frist zur Verfügung gestellt werden; oder
-
-b.
-
-ein Produkt den technischen Vorschriften nicht entspricht.
-
-4 Sie können insbesondere:
-
-a.
-
-das weitere Inverkehrbringen eines Produkts verbieten;
-
-b.
-
-die Warnung vor den Gefahren eines Produkts, seine Rücknahme oder seinen Rückruf anordnen und nötigenfalls selbst vollziehen;
-
-c.
-
-die Ausfuhr eines Produkts, dessen weiteres Inverkehrbringen nach Buchstabe a verboten worden ist, verbieten;
-
-d.
-
-ein Produkt, von dem eine unmittelbare und ernste Gefahr ausgeht, einziehen
-und vernichten oder unbrauchbar machen.
-
-5 Sie dürfen keine Massnahmen anordnen, die eine nachträgliche bauliche Änderung
-
-rechtmässig in Verkehr gebrachter Produkte erfordern würden.
-6 Sie warnen die Bevölkerung vor gefährlichen Produkten, wenn der Inverkehrbrin-
-
-ger nicht oder nicht rechtzeitig wirksame Massnahmen trifft. Sie machen ihre Informationen über die Gefährlichkeit bestimmter Produkte und über die getroffenen
-Massnahmen öffentlich zugänglich.
-7 Massnahmen nach Absatz 4 werden, sofern dies zum Schutz überwiegender öf-
-
-fentlicher Interessen nach Artikel 4 Absatz 4 Buchstaben a–e erforderlich ist, als
-Allgemeinverfügung erlassen. Sie werden nach Eintritt der Rechtskraft veröffentlicht.
-8 Das Bundesgesetz vom 20. Dezember 196837 über das Verwaltungsverfahren ist
-
-anwendbar.
-Art. 19a
-
-Mitwirkungs- und Auskunftspflicht
-
-Die Inverkehrbringer und allfällige weitere betroffene Personen sind beim Vollzug,
-soweit notwendig, zur Mitwirkung verpflichtet. Sie haben insbesondere unentgeltlich den Vollzugsorganen alle erforderlichen Auskünfte zu erteilen sowie die erforderlichen Nachweise und Unterlagen herauszugeben.
-Art. 20
-
-Marktüberwachung von nach ausländischen technischen
-Vorschriften hergestellten Produkten
-
-1 Für
-
-die Marktüberwachung eines Produkts, das nach Artikel 16a Absatz 1 in
-Verkehr gebracht wurde, ist:
-
-37
-
-14
-
-a.
-
-nachzuweisen, dass es den technischen Vorschriften nach Artikel 16a
-Absatz 1 Buchstabe a entspricht; und
-
-b.
-
-glaubhaft zu machen, dass es im betreffenden EG- oder EWR-Mitgliedstaat
-rechtmässig in Verkehr ist.
-
-SR 172.021
-
-Technische Handelshemmnisse. BG
-
-946.51
-
-2 Für
-
-die Marktüberwachung eines Produktes, das nach Artikel 16b in Verkehr
-gebracht wurde, ist der Nachweis gemäss Absatz 1 Buchstabe a zu erbringen.
-
-3 Das zuständige Vollzugsorgan hat die Befugnisse nach Artikel 19 Absätze 1 und 2.
-
-Es kann verlangen, dass die benannten ausländischen Vorschriften und eine allfällige Konformitätserklärung oder -bescheinigung in einer schweizerischen Amtssprache oder in englischer Sprache vorgelegt werden.
-4 Ergibt die Kontrolle, dass die Nachweispflichten nach Absatz 1 oder 2 nicht erfüllt
-
-sind oder das Produkt ein Risiko für überwiegende öffentliche Interessen im Sinne
-von Artikel 4 Absatz 438 Buchstaben a–e darstellt, so trifft das Vollzugsorgan die
-geeigneten Massnahmen nach Artikel 19.
-5 Hat ein kantonales Vollzugsorgan das Produkt überprüft, so kann es dem zustän-
-
-digen Vollzugsorgan des Bundes Antrag auf Erlass einer Allgemeinverfügung nach
-Artikel 19 Absatz 7 stellen.
-6 Betrifft die Kontrolle nach Absatz 3 ein Lebensmittel und ist es zum Schutz der
-
-Bevölkerung erforderlich, eine Bewilligung zu widerrufen, so stellt das kantonale
-Vollzugsorgan dem BAG entsprechend Antrag.
-Art. 20a
-
-Rechtspflege
-
-1 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bun-
-
-desrechtspflege.
-2 Gegen
-
-Verfügungen der Vollzugsorgane kann beim Bundesverwaltungsgericht
-Beschwerde geführt werden.
-
-3 Der
-
-Wettbewerbskommission steht das Beschwerderecht gegen Allgemeinverfügungen nach den Artikeln 19 Absatz 7 und 20 zu.
-Art. 20b
-
-Datenschutz
-
-1 Die
-
-Vollzugsorgane sind berechtigt, Personendaten einschliesslich Daten über
-administrative und strafrechtliche Verfolgungen und Sanktionen zu bearbeiten.
-Dabei gelten die Bestimmungen über die Beschaffung von Personendaten nach
-Artikel 18 des Bundesgesetzes vom 19. Juni 199239 über den Datenschutz.
-
-2 Die Vollzugsorgane können die Daten elektronisch aufbewahren und, soweit für
-
-den einheitlichen Vollzug dieses Gesetzes erforderlich, untereinander austauschen.
-
-38
-39
-
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-SR 235.1
-
-15
-
-946.51
-
-Aussenhandel
-
-3. Abschnitt: Amtshilfe
-Art. 2140
-
-Amtshilfe in der Schweiz
-
-Die zuständigen Behörden des Bundes und der Kantone übermitteln einander Auskünfte und Unterlagen, soweit dies für den Vollzug dieses Gesetzes oder technischer
-Vorschriften notwendig ist.
-Art. 22
-
-Internationale Amtshilfe
-
-1 Die für den Vollzug oder die Aufsicht über den Vollzug technischer Vorschriften
-
-zuständige Behörde kann ausländische Behörden sowie ausländische oder internationale Institutionen, die für den Vollzug technischer Vorschriften zuständig sind,
-um Auskünfte und Unterlagen ersuchen.41
-2 Sie darf ausländischen Behörden oder ausländischen oder internationalen Instituti-
-
-onen, die für den Vollzug technischer Vorschriften zuständig sind, Auskünfte und
-Unterlagen, welche nicht öffentlich zugänglich sind, übermitteln, sofern sichergestellt ist, dass:42
-a.
-
-die ersuchenden ausländischen Behörden an das Amtsgeheimnis gebunden
-sind;
-
-b.
-
-die ersuchenden ausländischen Behörden die erhaltenen Informationen ausschliesslich in einem Verwaltungsverfahren im Zusammenhang mit dem
-Vollzug von technischen Vorschriften verwenden und nicht an Dritte weiterleiten;
-
-c.
-
-ausschliesslich solche Informationen mitgeteilt werden, die für den Vollzug
-von technischen Vorschriften notwendig sind;
-
-d.
-
-keine Fabrikations- oder Geschäftsgeheimnisse offengelegt werden, es sei
-denn, die Übermittlung der Informationen sei erforderlich, um eine unmittelbare und ernste Gefährdung des Lebens oder der Gesundheit von Menschen,
-Tieren oder Pflanzen abzuwenden.
-
-3 Die Bestimmungen über die Rechtshilfe in Strafsachen bleiben vorbehalten.
-
-40
-41
-42
-
-16
-
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-
-Technische Handelshemmnisse. BG
-
-946.51
-
-5. Kapitel: Strafbestimmungen
-Art. 23
-
-Fälschungen
-
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:43
-a.
-
-Akkreditierungs-, Prüf-, Konformitäts- oder Zulassungsbescheinigungen
-fälscht oder verfälscht, oder wer die Unterschrift oder das Zeichen der ausstellenden Stelle zur Herstellung solcher unechter Urkunden benutzt;
-
-b.
-
-den Befund oder das Gutachten einer Person oder Stelle fälscht oder verfälscht, die das Vorliegen der Voraussetzungen für die Akkreditierung von
-Stellen abzuklären hat, welche Aufgaben im Bereich der Prüfung, Konformitätsbewertung oder Zulassung wahrnehmen;
-
-c.
-
-die Unterschrift oder das Zeichen einer solchen Person oder Stelle zur Herstellung eines unrichtigen Befundes oder Gutachtens gebraucht;
-
-d.
-
-den Befund oder das Gutachten einer Person oder Stelle fälscht oder verfälscht, die Tatsachen abzuklären hat, welche als Voraussetzungen für das
-Anbieten, Inverkehrbringen oder Inbetriebnehmen von Produkten wesentlich
-sind;
-
-e.
-
-die Unterschrift oder das Zeichen einer solchen Person oder Stelle zur Herstellung eines unrichtigen Befundes oder Gutachtens gebraucht.
-
-Art. 24
-
-Falschbeurkundungen
-
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:44
-
-43
-44
-
-a.
-
-als Organ einer Akkreditierungsstelle einen unrichtigen Befund über das
-Vorliegen der Akkreditierungsvoraussetzungen bescheinigt;
-
-b.
-
-als Organ einer Prüf-, Konformitätsbewertungs- oder Zulassungsstelle einen
-unrichtigen Befund über das Vorliegen der Voraussetzungen für das Anbieten, das Inverkehrbringen oder die Inbetriebnahme von Produkten bescheinigt;
-
-c.
-
-als beauftragte Person Tatsachen abklärt, die als Voraussetzungen einer
-Akkreditierung, Konformitätsbescheinigung oder Zulassung erheblich sind,
-und dabei einen unrichtigen Befund abgibt.
-
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-
-17
-
-946.51
-
-Aussenhandel
-
-Art. 25
-
-Erschleichen falscher Beurkundungen
-
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer durch Täuschung bewirkt:45
-a.
-
-dass das Organ einer Akkreditierungsstelle eine unrichtige Akkreditierungsbescheinigung ausstellt oder dass eine Person oder Stelle, die mit der Abklärung von Tatsachen beauftragt ist, welche als Voraussetzungen einer Akkreditierung wesentlich sind, einen unrichtigen Befund oder ein unrichtiges
-Gutachten abgibt;
-
-b.
-
-dass das Organ einer Prüf-, Konformitätsbewertungs- oder Zulassungsstelle
-unrichtige Berichte, Zertifikate oder andere Bescheinigungen zum Nachweis
-der Konformität ausstellt oder dass eine Person oder Stelle, die mit der Abklärung von Tatsachen beauftragt ist, welche als Voraussetzungen einer solchen Bescheinigung wesentlich sind, einen unrichtigen Befund oder ein unrichtiges Gutachten abgibt.
-
-Art. 26
-
-Gebrauch von unechten oder unwahren Bescheinigungen
-
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:46
-a.
-
-von einem Dritten hergestellte unechte oder unwahre Akkreditierungs-,
-Prüf-, Konformitäts- oder Zulassungsbescheinigungen gebraucht oder
-gebrauchen lässt;
-
-b.
-
-auf andere Weise als nach den in Buchstabe a und in den Artikeln 23–25
-aufgeführten Tatbeständen das Vorhandensein einer Akkreditierungs-, Prüf-,
-Konformitäts- oder Zulassungsbescheinigung vorgibt.
-
-Art. 2747
-
-Ausländische Urkunden
+###### Art. 27[^49] Ausländische Urkunden
 
 Die Artikel 23–26 und 28 gelten auch für ausländische Urkunden.
-Art. 28
 
-Unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen
+###### Art. 28 Unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:48
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer zur Täuschung im Rechtsverkehr:[^50]
 
-45
-46
-47
-48
+- a. Konformitätserklärungen ausstellt oder mit einer Konformitätserklärung versehene Produkte in Verkehr bringt, ohne dass diese Produkte den technischen Vorschriften entsprechen;
+- b. Konformitätszeichen an Produkten anbringt oder Produkte mit einem Konformitätszeichen in Verkehr bringt, ohne dass diese Produkte den technischen Vorschriften entsprechen;
+- c.[^51] Erklärungen über die Konformität von Produkten mit ausländischen technischen Vorschriften ausstellt, ohne dass diese Produkte den technischen Vorschriften des betreffenden Staates entsprechen.
 
-18
-
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
-2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
-2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
-2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-
-Technische Handelshemmnisse. BG
-
-946.51
-
-a.
-
-Konformitätserklärungen ausstellt oder mit einer Konformitätserklärung versehene Produkte in Verkehr bringt, ohne dass diese Produkte den technischen Vorschriften entsprechen;
-
-b.
-
-Konformitätszeichen an Produkten anbringt oder Produkte mit einem Konformitätszeichen in Verkehr bringt, ohne dass diese Produkte den technischen Vorschriften entsprechen;
-
-c.49 Erklärungen über die Konformität von Produkten mit ausländischen technischen Vorschriften ausstellt, ohne dass diese Produkte den technischen Vorschriften des betreffenden Staates entsprechen.
-Art. 28a50
-
-Nichteinholen einer Bewilligung nach Artikel 16c
+###### Art. 28a[^52] Nichteinholen einer Bewilligung nach Artikel 16c
 
 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich:
-a.
 
-ohne eine Bewilligung nach Artikel 16c Lebensmittel, die den schweizerischen technischen Vorschriften nicht entsprechen, in der Schweiz in Verkehr
-bringt;
+- a. ohne eine Bewilligung nach Artikel 16*c* Lebensmittel, die den schweizerischen technischen Vorschriften nicht entsprechen, in der Schweiz in Verkehr bringt;
+- b. an eine Bewilligung nach Artikel 16*c* geknüpfte Bedingungen und Auflagen nicht einhält;
+- c. eine Bewilligung nach Artikel 16*c* durch falsche Angaben erschleicht, welche für die zuständige Behörde schwierig zu überprüfen sind.
 
-b.
+###### Art. 29 Unrechtmässige Vermögensvorteile
 
-an eine Bewilligung nach Artikel 16c geknüpfte Bedingungen und Auflagen
-nicht einhält;
+Vermögensvorteile, die durch strafbare Handlungen nach den Artikeln 23–28 unrechtmässig erlangt worden sind, können nach den Artikeln 69 ff. des Strafgesetzbuches[^53] eingezogen werden.[^54]
 
-c.
-
-eine Bewilligung nach Artikel 16c durch falsche Angaben erschleicht, welche für die zuständige Behörde schwierig zu überprüfen sind.
-
-Art. 29
-
-Unrechtmässige Vermögensvorteile
-
-Vermögensvorteile, die durch strafbare Handlungen nach den Artikeln 23–28 unrechtmässig erlangt worden sind, können nach den Artikeln 69 ff. des Strafgesetzbuches51 eingezogen werden.52
-Art. 30
-
-Strafverfolgung
+###### Art. 30 Strafverfolgung
 
 Die Strafverfolgung obliegt den Kantonen.
 
-49
-50
-51
-52
+# 6. Kapitel: Schlussbestimmungen
 
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-SR 311.0
-Fassung gemäss Art. 334 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
-2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+###### Art. 31[^55] Ausführungsvorschriften
 
-19
+<sup>1</sup> Der Bundesrat erlässt die Ausführungsvorschriften.
 
-946.51
+<sup>2</sup>
 
-Aussenhandel
+Die zuständigen Behörden des Bundes führen Listen:
 
-6. Kapitel: Schlussbestimmungen
-Art. 3153
+- a. der Produktegruppen und Produkte, die keinen Zugang zum schweizerischen Markt im Sinne der Artikel 16*a* Absatz 2 und 20 haben;
+- b. der rechtskräftigen Allgemeinverfügungen nach Artikel 16*d* Absatz 2.
 
-Ausführungsvorschriften
+###### Art. 32 Referendum und Inkrafttreten
 
-1 Der Bundesrat erlässt die Ausführungsvorschriften.
-2 Die zuständigen Behörden des Bundes führen Listen:
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-a.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-der Produktegruppen und Produkte, die keinen Zugang zum schweizerischen
-Markt im Sinne der Artikel 16a Absatz 2 und 20 haben;
+Datum des Inkrafttretens: 1. Juli 1996[^56]
 
-b.
-
-der rechtskräftigen Allgemeinverfügungen nach Artikel 16d Absatz 2.
-
-Art. 32
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Juli 199654
-
-53
-54
-
-20
-
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010
-(AS 2010 2617; BBl 2008 7275).
-BRB vom 17. Juni 1996
-
-Technische Handelshemmnisse. BG
-
-946.51
 Anhang
 
-Änderungen bisherigen Rechts
-…55
+# Änderungen bisherigen Rechts
 
-55
+…[^57]
 
-Die Änd. können unter AS 1996 1725 konsultiert werden.
-
-21
-
-946.51
-
-22
-
-Aussenhandel
+[^1]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 54, 95 und 101 der BV vom 18. April 1999 (SR 101).
+[^2]: SR 0.632.31
+[^3]: SR 0.632.401
+[^4]: SR 0.632.20 Anhang 1A.6
+[^5]: BBl 1995 II 521
+[^6]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002 883; BBl 2001 4963).
+[^7]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^8]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^9]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^10]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^11]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^12]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^13]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^14]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^15]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^16]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^17]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^18]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^19]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^20]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^21]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002 883; BBl 2001 4963).
+[^22]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^23]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^24]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^25]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^26]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002 883; BBl 2001 4963).
+[^27]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002 883; BBl 2001 4963).
+[^28]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2001, in Kraft seit 1. Juni 2002 (AS 2002 883; BBl 2001 4963).
+[^29]: Zweiter Satz aufgehoben durch Ziff. I des BG vom 12. Juni 2009, mit Wirkung seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^30]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^32]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^33]: Fassung gemäss Anhang Ziff. II 10 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^34]: SR 817.0
+[^35]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^36]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^37]: Heute: «Staatssekretariat für Wirtschaft (SECO)» (Art. 5 der Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1; AS 2000 187 Art. 16).
+[^38]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^39]: SR 172.021
+[^40]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
+[^41]: SR 235.1
+[^42]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^43]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^44]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^45]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^46]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^47]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^48]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^49]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^50]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^51]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^52]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^53]: SR 311.0
+[^54]: Fassung gemäss Art. 334 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^55]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^56]: BRB vom 17. Juni 1996
+[^57]: Die Änd. können unter AS 1996 1725 konsultiert werden.
