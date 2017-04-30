@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "805"
 title: "Verordnung über die universitären Medizinalberufe"
 lang: "de"
-version: "2016-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/2849/show_as_json"
+version: "2017-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/805/versions/3058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11179"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die universitären Medizinalberufe
 
-vom 28.04.2009 (Stand 01.07.2016)
+vom 28.04.2009 (Stand 01.05.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -94,7 +94,7 @@ beschliesst:
 
 ###### § 7a \* Betriebliche Voraussetzungen
 
-<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber müssen über die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufs für die Erbringung ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 über die Einrichtung von Apotheken.
+<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber müssen über das Personal und die Einrichtungen verfügen, die nach den geltenden Grundsätzen ihres Berufs für die Erbringung ihrer Leistungen erforderlich sind. Vorbehalten bleiben die Bestimmungen der Heilmittelverordnung vom 28. April 2009 über die Einrichtung von Apotheken. \*
 
 ###### § 8 Aufzeichnungspflicht
 
@@ -129,6 +129,8 @@ beschliesst:
 
 <sup>1</sup> Ärztinnen und Ärzte diagnostizieren und behandeln Krankheiten, Verletzungen und sonstige Störungen der psychischen und physischen Gesundheit von Menschen und beugen ihnen vor.
 
+<sup>2</sup> Sie dürfen Tätigkeiten an unter ihrer fachlichen Aufsicht tätige medizinische Praxisassistentinnen und -assistenten delegieren, soweit diese durch die abgeschlossene Berufsausbildung mit eidgenössischem Fähigkeitsausweis und allfällige ergänzende Sachkundenachweise dazu befähigt sind. Die Delegation hat patientenspezifisch mündlich oder schriftlich zu erfolgen, soweit die delegierte Tätigkeit nicht aus der Patientendokumentation ersichtlich ist. Die Erhebung von Befunden nach strukturierten und standardisierten Praxisvorgehensweisen ist delegierbar. Die Diagnose- und die Indikationsstellung sind in keinem Fall delegierbar. \*
+
 ###### § 12 Zahnärztinnen und -ärzte
 
 <sup>1</sup> Zahnärztinnen und -ärzte diagnostizieren und behandeln Krankheiten und Anomalien der Zähne, des Kiefers sowie der Mundhöhle und beugen ihnen vor.
@@ -155,6 +157,8 @@ beschliesst:
 - c. Arzneimittel für den eigenen Bedarf nach Formula magistralis und Formula officinalis sowie nach eigener Formel herzustellen; vorbehalten bleiben die Bewilligungen für die Herstellung und den Grosshandel gemäss der Heilmittelgesetzgebung des Bundes,
 - d. unter Einhaltung der Vorschriften der Chemikaliengesetzgebung mit Chemikalien umzugehen,
 - e. Blutentnahmen kapillar sowie klinisch-chemische und mikroskopische Untersuchungen durchzuführen, sofern ihre Fachkenntnisse sie dazu befähigen.
+
+<sup>1<sup>bis</sup></sup> Apothekerinnen und Apotheker, die über den Fähigkeitsausweis FPH «Impfen und Blutentnahme» verfügen und die damit verbundene Fortbildung nachweisen können, dürfen ohne ärztliche Verschreibung Personen über 16 Jahre, die kein besonderes Impfrisiko aufweisen, gemäss dem aktuellen schweizerischen Impfplan impfen. Folgeimpfungen dürfen mit Ausnahme der Impfungen gegen Grippe und gegen Frühsommer-Meningoenzephalitis (FSME) nur vorgenommen werden, wenn die erste Impfung durch einen Arzt oder eine Ärztin erfolgt ist. Die Impfungen sind in einer dafür geeigneten Räumlichkeit einer Apotheke durchzuführen, welche über eine Notfallausrüstung verfügt. \*
 
 <sup>2</sup> Apothekerinnen oder Apothekern, die eine Spitalapotheke leiten, ist der freie Publikumsverkauf untersagt. Im Übrigen haben sie die Befugnisse gemäss Absatz 1.
 
@@ -273,12 +277,15 @@ G 2009 89
 | § 7 | 29.10.2013 | 01.12.2013 | geändert | G 2013 570 |
 | § 7 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 7a | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 7a Abs. 1 | 11.04.2017 | 01.05.2017 | geändert | G 2017-054 |
 | § 8 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 8 Abs. 1<sup>bis</sup> | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
 | § 8 Abs. 1<sup>ter</sup> | 23.02.2016 | 01.04.2016 | eingefügt | G 2016 12 |
+| § 11 Abs. 2 | 11.04.2017 | 01.05.2017 | eingefügt | G 2017-054 |
 | § 13 Abs. 2, b. | 18.01.2011 | 01.02.2011 | geändert | G 2011 34 |
 | § 13 Abs. 2, b. | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 13 Abs. 3 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
+| § 14 Abs. 1<sup>bis</sup> | 11.04.2017 | 01.05.2017 | eingefügt | G 2017-054 |
 | § 16 | 23.02.2016 | 01.04.2016 | Titel geändert | G 2016 12 |
 | § 16 Abs. 1 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
 | § 16 Abs. 2 | 23.02.2016 | 01.04.2016 | geändert | G 2016 12 |
@@ -353,6 +360,9 @@ G 2009 89
 | 23.02.2016 | 01.04.2016 | § 18 Abs. 1, g. | eingefügt | G 2016 12 |
 | 23.02.2016 | 01.04.2016 | § 20 Abs. 1 | geändert | G 2016 12 |
 | 17.06.2016 | 01.07.2016 | § 19 Abs. 2 | geändert | G 2016 112 |
+| 11.04.2017 | 01.05.2017 | § 7a Abs. 1 | geändert | G 2017-054 |
+| 11.04.2017 | 01.05.2017 | § 11 Abs. 2 | eingefügt | G 2017-054 |
+| 11.04.2017 | 01.05.2017 | § 14 Abs. 1<sup>bis</sup> | eingefügt | G 2017-054 |
 
 [^1]: SRL Nr. 800
 [^2]: SRL Nr. 830 (G 2009 113)
