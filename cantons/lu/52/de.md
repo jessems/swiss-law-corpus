@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/53026/de"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/53028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Januar 2017)
+vom 24. September 2002 (Stand 1. Mai 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -911,7 +911,7 @@ Nr. 52
 6
 
 Schiebt die Angestellte den Anspruch auf die Mutterschaftsentschädigung gemäss Erwerbsersatzgesetz vom 25. September 19526 zufolge längeren Spitalaufenthalts des
-Neugeborenen auf, wird der besoldete Urlaub unterbrochen, und es wird für die betreffende Zeit unbesoldeter Urlaub gewährt.
+Neugeborenen auf, wird der besoldete Urlaub unterbrochen. *
 7
 
 Soweit nichts Abweichendes geregelt ist, gilt für die Anrechnung und Abtretung der
@@ -956,6 +956,9 @@ Tätigkeit beeinträchtigen können,
 d.
 die zusammen mit der Anstellung beim Gemeinwesen ein Ausmass erreichen, das
 ein Vollamt wesentlich überschreitet.
+2
+Die besonderen Bestimmungen für Richterinnen und Richter sowie Mitglieder von
+Schlichtungsbehörden bleiben vorbehalten. *
 1
 
 6
@@ -965,11 +968,6 @@ SR 834.1 (AS 2005 1429)
 Nr. 52
 
 17
-
-2
-
-Die besonderen Bestimmungen für Richterinnen und Richter sowie Mitglieder von
-Schlichtungsbehörden bleiben vorbehalten. *
 
 § 48
 
@@ -1211,7 +1209,7 @@ Dienststellen und erstinstanzliche Zivil- und Strafgerichte können von der Stel
 Departements oder der Staatskanzlei beziehungsweise des obersten Gerichtes abweichen.
 3
 
-Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlich-rechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
+Die zuständige Behörde holt vor der Begründung einer Anstellung durch öffentlichrechtlichen Vertrag die Stellungnahme der Dienststelle Personal ein.
 
 § 60
 1
@@ -1841,6 +1839,7 @@ Ingress
 § 41 Abs. 1, a.
 § 41 Abs. 2, a.
 § 44
+§ 44 Abs. 6
 § 44 Abs. 8
 § 45
 § 47 Abs. 2
@@ -1895,6 +1894,7 @@ Beschlussdatum
 01.12.2006
 01.12.2006
 07.06.2005
+04.04.2017
 15.05.2007
 15.05.2007
 14.12.2010
@@ -1949,6 +1949,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.07.2005
+01.05.2017
 01.07.2007
 01.07.2007
 01.01.2011
@@ -2000,6 +2001,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2057,6 +2059,7 @@ G 2005 412
 G 2006 377
 G 2006 377
 G 2005 127
+G 2017-053
 G 2007 57
 G 2007 57
 G 2010 358
@@ -2147,6 +2150,7 @@ Beschlussdatum
 05.07.2016
 05.07.2016
 05.07.2016
+04.04.2017
 
 Inkrafttreten
 01.01.2003
@@ -2195,12 +2199,13 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.08.2016
 01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2016
+01.05.2017
 
 Element
 Erlass
@@ -2255,6 +2260,7 @@ Anhang 2
 § 4 Abs. 1, f.
 § 4 Abs. 1, g.
 § 8b
+§ 44 Abs. 6
 
 Änderung
 Erstfassung
@@ -2309,6 +2315,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Fundstelle G
 G 2002 342
@@ -2363,6 +2370,7 @@ G 2016 118
 G 2016 118
 G 2016 118
 G 2016 118
+G 2017-053
 
 Nr. 52-A1
 
