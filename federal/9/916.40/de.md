@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Tierseuchengesetz vom 1. Juli 1966 (TSG)"
 short: "TSG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170101-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierseuchengesetz
 916.40
 
 (TSG)1
-vom 1. Juli 1966 (Stand am 1. Januar 2017)
+vom 1. Juli 1966 (Stand am 1. Mai 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 Buchstabe b
@@ -174,19 +174,19 @@ a.
 
 Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen;
 
-b.
+b.12
 
 amtlichen Tierärzten und amtlichen Fachassistenten, die Funktionen beim
-Vollzug des Lebensmittelgesetzes vom 9. Oktober 199212 wahrnehmen.
+Vollzug des Lebensmittelgesetzes vom 20. Juni 201413 wahrnehmen.
 
 2 Die Prüfungskommissionen eröffnen die Prüfungsergebnisse in Form einer Verfü-
 
-gung.13
+gung.14
 3 Der Bundesrat kann die Durchführung von Prüfungen von Personen, die bestimmte
 
 Funktionen beim Vollzug dieses Gesetzes oder des Lebensmittelgesetzes vom
-9. Oktober 1992 wahrnehmen, an die Kantone delegieren.
-Art. 414
+20. Juni 2014 wahrnehmen, an die Kantone delegieren.15
+Art. 416
 Art. 5
 
 Bieneninspektor
@@ -194,9 +194,9 @@ Bieneninspektor
 1 Die Kantone bezeichnen die Bieneninspektoren und ihre Stellvertreter und entschä-
 
 digen sie.
-2 …15
+2 …17
 
-Art. 616
+Art. 618
 Art. 7
 
 Mitwirkung von Organisationen
@@ -204,11 +204,6 @@ Mitwirkung von Organisationen
 1 Der Bundesrat und die Kantone können Organisationen zur Mitwirkung beim Voll-
 
 zug des Gesetzes und der gestützt darauf erlassenen Vorschriften heranziehen.
-2 Die Mitwirkung dieser Organisationen steht unter staatlicher Aufsicht. Die ihnen
-
-übertragenen Befugnisse und Obliegenheiten sind von der zuständigen Behörde zu
-umschreiben. Über ihre Tätigkeit im Rahmen der staatlichen Aufträge haben sie
-dieser Behörde Rechenschaft abzulegen.
 
 9
 10
@@ -218,6 +213,8 @@ dieser Behörde Rechenschaft abzulegen.
 14
 15
 16
+17
+18
 
 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBl 2006 6337).
@@ -225,9 +222,13 @@ Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
+Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft
+seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
 SR 817.0
 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
+Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft
+seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
 Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Jan. 2014
@@ -241,6 +242,11 @@ Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013
 
 Landwirtschaftliche Produktion
 
+2 Die Mitwirkung dieser Organisationen steht unter staatlicher Aufsicht. Die ihnen
+
+übertragenen Befugnisse und Obliegenheiten sind von der zuständigen Behörde zu
+umschreiben. Über ihre Tätigkeit im Rahmen der staatlichen Aufträge haben sie
+dieser Behörde Rechenschaft abzulegen.
 3 Die Verantwortlichkeit der Organe und Angestellten dieser Organisationen richtet
 
 sich nach der Bundesgesetzgebung über die Verantwortlichkeit des Bundes sowie
@@ -258,14 +264,14 @@ den Anstalten, Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren, sow
 richtlichen Polizei.
 
 III. Bekämpfungsmassnahmen
-Art. 917
+Art. 919
 
 Grundsatz
 
 Bund und Kantone treffen alle Massnahmen, die nach dem jeweiligen Stand der
 Wissenschaft und der Erfahrung angezeigt erscheinen, um das Auftreten und die
 Ausdehnung einer Tierseuche zu verhindern.
-Art. 9a18
+Art. 9a20
 
 Hochansteckende Seuchen
 
@@ -274,6 +280,11 @@ Hochansteckende Seuchen
 Seuche befallen, so müssen in der Regel alle für die Seuche empfänglichen Tiere
 dieses Bestandes unverzüglich abgetan und entsorgt werden.
 2 Der Bundesrat regelt:
+
+19
+20
+
+4
 
 a.
 
@@ -288,37 +299,29 @@ c.
 
 das Vorgehen für den Fall, dass sich die Seuche durch Abtun und Entsorgung der verseuchten Bestände nicht ausrotten lässt.
 
-Art. 10
-
-Allgemeine Bekämpfungsmassnahmen19
-
-1 Der Bundesrat regelt bei hochansteckenden und andern Seuchen die allgemeinen
-
-Bekämpfungsmassnahmen. Bei den andern Seuchen legt er zudem das Bekämp17
-18
-19
-
-4
-
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
 (AS 1995 3711; BBl 1993 I 805).
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
 (AS 1995 3711; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
-(AS 1995 3711; BBl 1993 I 805).
 
 Tierseuchengesetz
 
+Art. 10
+
 916.40
 
-fungsziel fest und berücksichtigt Kosten und Nutzen der Tierseuchenbekämpfung.
-Er regelt insbesondere:20
+Allgemeine Bekämpfungsmassnahmen21
+
+1 Der Bundesrat regelt bei hochansteckenden und andern Seuchen die allgemeinen
+
+Bekämpfungsmassnahmen. Bei den andern Seuchen legt er zudem das Bekämpfungsziel fest und berücksichtigt Kosten und Nutzen der Tierseuchenbekämpfung.
+Er regelt insbesondere:22
 1.
 
 die Behandlung der verseuchten oder seuchenverdächtigen oder ansteckungsgefährdeten Tiere;
 
-2.21 die Abschlachtung oder Tötung und Entsorgung solcher Tiere;
-3.22 die Entsorgung der Kadaver und Materialien, die Träger des Ansteckungsstoffes einer Seuche sein können;
+2.23 die Abschlachtung oder Tötung und Entsorgung solcher Tiere;
+3.24 die Entsorgung der Kadaver und Materialien, die Träger des Ansteckungsstoffes einer Seuche sein können;
 4.
 
 die Absonderung der verseuchten und seuchenverdächtigen Tiere, die Absperrung von Ställen, Gehöften, Weiden und Ortschaften für den Tierverkehr, die Desinfektion und die Einschränkung des Personen- und Warenverkehrs;
@@ -327,13 +330,10 @@ die Absonderung der verseuchten und seuchenverdächtigen Tiere, die Absperrung v
 
 die Beobachtung seuchenverdächtiger Tiere;
 
-6.23
-
-das Verbot von Märkten, Ausstellungen, Tierversteigerungen und ähnlichen
+6.25 das Verbot von Märkten, Ausstellungen, Tierversteigerungen und ähnlichen
 Veranstaltungen sowie die Einschränkung oder das Verbot des Tierverkehrs
 oder der Freilandhaltung von Tieren;
-
-7.24 die periodische Untersuchung der Tierbestände und die weiteren Massnahmen zur Gesunderhaltung der Tierbestände sowie die Erhebungen zur Erfassung der Seuchenlage;
+7.26 die periodische Untersuchung der Tierbestände und die weiteren Massnahmen zur Gesunderhaltung der Tierbestände sowie die Erhebungen zur Erfassung der Seuchenlage;
 8.
 
 die unentgeltliche Mithilfe des Tierhalters bei Bekämpfungsmassnahmen;
@@ -342,24 +342,20 @@ die unentgeltliche Mithilfe des Tierhalters bei Bekämpfungsmassnahmen;
 
 die Mitwirkung der Transportanstalten bei Bekämpfungsmassnahmen;
 
-10.25 die Zulassung und Verwendung von Desinfektionsmitteln für die Tierseuchenbekämpfung;
-11.26 die Genehmigung der nationalen Bekämpfungsprogramme von Tiergesundheitsdiensten für Seuchen, die im Rahmen des internationalen Handels mit
+10.27 die Zulassung und Verwendung von Desinfektionsmitteln für die Tierseuchenbekämpfung;
+11.28 die Genehmigung der nationalen Bekämpfungsprogramme von Tiergesundheitsdiensten für Seuchen, die im Rahmen des internationalen Handels mit
 Tieren von Bedeutung sind.
-2 Der Bund kann:
-
-a.
-
-20
 21
 22
 23
 24
 25
 26
+27
+28
 
-den Verkehr mit Tieren und Tierprodukten in einem Gebiet einschränken,
-um die übrigen Landesteile vor der Verbreitung einer Tierseuche zu bewahren;
-
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
+(AS 1995 3711; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
 (AS 1995 3711; BBl 1993 I 805).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
@@ -381,6 +377,13 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
 
 Landwirtschaftliche Produktion
 
+2 Der Bund kann:
+
+a.
+
+den Verkehr mit Tieren und Tierprodukten in einem Gebiet einschränken,
+um die übrigen Landesteile vor der Verbreitung einer Tierseuche zu bewahren;
+
 b.
 
 anordnen, dass die Massnahmen zur Ausrottung einer Tierseuche auf bestimmte Gebiete beschränkt werden, sofern die landesweite Ausrottung
@@ -388,26 +391,26 @@ kurzfristig nicht möglich ist oder nicht angestrebt wird;
 
 c.
 
-Gebiete, in denen während einer bestimmten Zeit keine Tierseuche aufgetreten ist, als seuchenfrei erklären.27
+Gebiete, in denen während einer bestimmten Zeit keine Tierseuche aufgetreten ist, als seuchenfrei erklären.29
 
 3 Der Bundesrat kann zur Verhütung von Seuchen bei der Nutztierhaltung Vor-
 
-schriften zur Betriebshygiene erlassen.28
-Art. 10a29
+schriften zur Betriebshygiene erlassen.30
+Art. 10a31
 
 Vorbereitungsmassnahmen
 
 Der Bundesrat bestimmt im Einvernehmen mit den Kantonen Zahl und Art der
 Fachleute und der Einrichtungen (Seuchenwagen, Schlacht-, Entsorgungs- und
 Desinfektionsanlagen usw.), über welche die Kantone zur Bekämpfung von hochansteckenden Tierseuchen verfügen müssen.
-Art. 10b30
+Art. 10b32
 
 Beschränkung des Verkehrs mit Lebensmitteln
 
 Der Bundesrat kann den Verkehr mit Lebensmitteln aus tierseuchenpolizeilichen
 Gründen beschränken. Er kann die Kontrolle den Organen der Lebensmittelkontrolle
 übertragen.
-Art. 1131
+Art. 1133
 
 Sorgfalts- und Meldepflicht
 
@@ -422,18 +425,14 @@ durch Tierseuchen ausgesetzt werden.
 
 nungen unverzüglich einem Tierarzt, bei Bienenseuchen dem Bieneninspektor, zu
 melden und alle Vorkehren zu treffen, um eine Übertragung auf andere Tiere zu
-verhindern. Dieser Meldepflicht unterstehen auch amtliche Fachassistenten, Metzger, das Personal von Entsorgungsbetrieben sowie die Polizei- und Zollorgane.32
-3 Für Tierärzte, Untersuchungsinstitute und Bieneninspektoren besteht eine Melde-
-
-pflicht an die zuständige kantonale Stelle, welche die Meldung an die Kantons- und
-27
-28
 
 29
-
 30
+
 31
+
 32
+33
 
 6
 
@@ -449,17 +448,19 @@ Eingefügt durch Art. 59 Ziff. 2 des Lebensmittelgesetzes, in Kraft seit 1. Juli
 (AS 1995 1469; BBl 1989 I 893).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBl 2006 6337).
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit
-1. Mai 2013 (AS 2013 907; BBl 2011 7027).
 
 Tierseuchengesetz
 
 916.40
 
+verhindern. Dieser Meldepflicht unterstehen auch amtliche Fachassistenten, Metzger, das Personal von Entsorgungsbetrieben sowie die Polizei- und Zollorgane.34
+3 Für Tierärzte, Untersuchungsinstitute und Bieneninspektoren besteht eine Melde-
+
+pflicht an die zuständige kantonale Stelle, welche die Meldung an die Kantons- und
 Gemeindebehörden weiterleitet. Tierärzte und Bieneninspektoren treffen unverzüglich alle notwendigen Massnahmen, um die Verschleppung der Seuche zu verhindern.
 
-IIIa. Tiergesundheitsdienste33
-Art. 11a34
+IIIa. Tiergesundheitsdienste35
+Art. 11a36
 Der Bundesrat kann Vorschriften erlassen über die Organisation, Durchführung und
 Finanzierung von Tiergesundheitsdiensten. Die Tierhalter, die diese Dienste in Anspruch nehmen, können zur Leistung angemessener Beiträge verpflichtet werden.
 
@@ -472,7 +473,7 @@ Verbotener Verkehr mit Tieren, Ausnahmen
 Der Verkehr mit verseuchten und seuchenverdächtigen Tieren sowie mit solchen,
 von denen nach den Umständen anzunehmen ist, dass sie Träger des Ansteckungsstoffes einer Seuche sind, ist verboten. Seuchenpolizeilich begründete Ausnahmen
 werden vom Bundesrat geregelt.
-Art. 1335
+Art. 1337
 
 Kontrolle des Tierverkehrs
 
@@ -481,28 +482,18 @@ Kontrolle des Tierverkehrs
 
 bensmittel- und der Landwirtschaftsgesetzgebung Auskunft über die Herkunft und
 den Bestimmungsort der Tiere zu erteilen.
-Art. 1436
 
-Kennzeichnung und Registrierung
-
-1 Jedes Tier der Rinder-, Schaf-, Ziegen- und Schweinegattung muss gekennzeichnet
-
-und registriert sein.
-2 Der Bund führt gestützt auf die Angaben der Kantone ein Register aller Betriebe,
-
-in denen Tiere der Rinder-, Schaf-, Ziegen- und Schweinegattung gehalten werden.
-
-33
 34
 35
 36
+37
 
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit
+1. Mai 2013 (AS 2013 907; BBl 2011 7027).
 Eingefügt durch Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977
 (AS 1977 1187; BBl 1975 II 106).
 Eingefügt durch Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977
 (AS 1977 1187; BBl 1975 II 106).
-Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
-(AS 1999 1347; BBl 1996 IV I).
 Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 (AS 1999 1347; BBl 1996 IV I).
 
@@ -512,6 +503,16 @@ Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 
 Landwirtschaftliche Produktion
 
+Art. 1438
+
+Kennzeichnung und Registrierung
+
+1 Jedes Tier der Rinder-, Schaf-, Ziegen- und Schweinegattung muss gekennzeichnet
+
+und registriert sein.
+2 Der Bund führt gestützt auf die Angaben der Kantone ein Register aller Betriebe,
+
+in denen Tiere der Rinder-, Schaf-, Ziegen- und Schweinegattung gehalten werden.
 3 Der Tierhalter muss ein Verzeichnis der in seinem Betrieb vorhandenen Tiere der
 
 Rinder-, Schaf-, Ziegen- und Schweinegattung führen. Es gibt Auskunft über alle
@@ -520,7 +521,7 @@ Bestandesveränderungen sowie die natürlichen und künstlichen Besamungen.
 
 Tiere. Er kann Ausnahmen von der Kennzeichnungs- und Registrierungspflicht
 vorsehen.
-Art. 1537
+Art. 1539
 
 Begleitdokument
 
@@ -530,7 +531,7 @@ die den Betrieb verlassen, ein Begleitdokument ausstellen. Dieses ist mit den Ti
 mitzuführen und dem neuen Tierhalter abzugeben. Beim Transport, auf Märkten und
 an Ausstellungen ist das Begleitdokument auf Verlangen den Vollzugsorganen der
 Tierseuchen-, der Lebensmittel- und der Landwirtschaftsgesetzgebung vorzuweisen.
-In den Schlachtanlagen ist es dem amtlichen Tierarzt abzugeben.38
+In den Schlachtanlagen ist es dem amtlichen Tierarzt abzugeben.40
 2 Der Bundesrat regelt Inhalt und Form des Begleitdokuments. Er kann vorsehen,
 
 dass das Begleitdokument
@@ -543,7 +544,7 @@ b.
 
 in bestimmten Fällen nicht ausgestellt oder mitgeführt werden muss.
 
-Art. 15a39
+Art. 15a41
 
 Zentrale Datenbank
 
@@ -558,37 +559,36 @@ ten Stelle zu melden.
 
 bank fest und regelt die Bedingungen für den Zugang und die Verwendung der
 Daten.
-Art. 15b40
-
-Kosten der Datenbank
-
-1 Die Kosten der Kennzeichnung und Registrierung gehen zulasten der Tierhalter.
-
-37
 38
 39
 40
+41
 
 8
 
+Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
+(AS 1999 1347; BBl 1996 IV I).
 Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 (AS 1999 1347; BBl 1996 IV I).
 Fassung des vierten Satzes gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit
 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
 Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 (AS 1999 1347; BBl 1996 IV I).
-Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
-(AS 1999 1347; BBl 1996 IV I).
 
 Tierseuchengesetz
 
+Art. 15b42
+
 916.40
 
+Kosten der Datenbank
+
+1 Die Kosten der Kennzeichnung und Registrierung gehen zulasten der Tierhalter.
 2 Die Kosten für den Aufbau der zentralen Datenbank gehen zulasten des Bundes.
 
 Die Betriebskosten werden grundsätzlich durch Gebühren der Tierhalter gedeckt.
 Der Bundesrat legt die Höhe der Gebühren fest.
-Art. 1641
+Art. 1643
 
 Erweiterter Geltungsbereich der Kontrollvorschriften
 
@@ -599,7 +599,7 @@ Art. 17
 
 Beförderung von Tieren und tierischen Stoffen
 
-1 …42
+1 …44
 2 Der Bundesrat wird über den Transport von Tieren und tierischen Stoffen sowie
 
 über die Mittel für ihre Beförderung die erforderlichen Vorschriften aufstellen.
@@ -618,18 +618,20 @@ worden sind.
 
 Absätzen 1 und 2 und in Artikel 15 gestatten; sofern andere Tiergattungen eine
 Gefahr der Übertragung von Seuchen darstellen, kann der Bundesrat die tierärztliche
-und polizeiliche Überwachung auf Märkten oder an Ausstellungen auf diese Tiergattungen ausdehnen.43
+und polizeiliche Überwachung auf Märkten oder an Ausstellungen auf diese Tiergattungen ausdehnen.45
 Art. 19
 
 Sömmerung und Winterung
 
 Der Bundesrat kann seuchenpolizeiliche Vorschriften über die Sömmerung und
 Winterung sowie über andere vorübergehende Ortsveränderungen von Tieren erlassen.
-
-41
 42
 43
+44
+45
 
+Eingefügt durch Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
+(AS 1999 1347; BBl 1996 IV I).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBl 2006 6337).
 Aufgehoben durch Ziff. I des BG vom 26. Juni 1998, mit Wirkung seit 1. Juli 1999
@@ -640,7 +642,7 @@ Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 9
 
 916.40
-Art. 2044
+Art. 2046
 
 Landwirtschaftliche Produktion
 
@@ -656,7 +658,7 @@ Vorschriften erlassen.
 
 der Tausch und die Vermittlung von Tieren der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung. Der Ankauf solcher Tiere durch Metzger zum Schlachten im
 eigenen Betrieb gilt ebenfalls als Viehhandel. Der mit dem Betrieb eines landwirtschaftlichen oder alpwirtschaftlichen Gewerbes oder mit einer Mästerei ordentlicherweise verbundene Wechsel des Viehbestandes sowie der Verkauf von selbstgezüchtetem oder selbstgemästetem Vieh fallen nicht unter den Begriff des
-Viehhandels.45
+Viehhandels.47
 3 Der Bundesrat regelt die Voraussetzungen für die Berufszulassung als Viehhändler
 
 sowie die Aufsicht über den Viehhandel.
@@ -664,11 +666,11 @@ Art. 21
 
 Hausierhandel, Wanderherden
 
-1 Der Hausierhandel mit Tieren ist verboten.46
+1 Der Hausierhandel mit Tieren ist verboten.48
 2 Der Bundesrat kann das Treiben von Wanderherden einschränkenden Bestimmun-
 
 gen unterwerfen oder verbieten.
-Art. 2247
+Art. 2249
 
 Sanitätspolizeiliche Vorschriften für Betriebe
 
@@ -682,10 +684,10 @@ Alle der Tierbeförderung dienenden Fahrzeuge, Einrichtungen und Geräte sind na
 jeder Verwendung für Tiertransporte zu reinigen und auf behördliche Anordnung
 hin zu desinfizieren.
 
-44
-45
 46
 47
+48
+49
 
 10
 
@@ -700,7 +702,7 @@ Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 
 Tierseuchengesetz
 
-Art. 2448
+Art. 2450
 
 916.40
 
@@ -713,8 +715,8 @@ fuhr von Tieren und Tierprodukten sowie von Stoffen, die Träger eines Seuchener
 
 und der Immunitätslage von Tieren oder der Quarantäne erforderlich, so kann der
 Bundesrat vorschreiben, dass die Ein-, Durch- und Ausfuhr von einer Bewilligung
-des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)49 abhängig
-gemacht werden.50
+des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)51 abhängig
+gemacht werden.52
 3 Das BLV kann zur Verhinderung einer Seuchenverschleppung:
 
 a.
@@ -732,7 +734,7 @@ Bewilligungen mit einschränkenden Bedingungen versehen oder verweigern.
 4 Das BLV bezeichnet im Einvernehmen mit der Eidgenössischen Zollverwaltung
 
 die Ein-, Durch- und Ausfuhrstellen.
-Art. 2551
+Art. 2553
 
 Amtstierärztliche Untersuchung
 
@@ -747,15 +749,15 @@ Tierprodukte sowie Stoffe, die Träger eines Seuchenerregers sein können, zurü
 
 pung verbunden, so kann die zuständige Behörde das Töten von Tieren und das
 Einziehen von Tierprodukten sowie von Stoffen, die Träger eines Seuchenerregers
-sein können, anordnen.52
-Art. 2653
-48
-49
-
+sein können, anordnen.54
+Art. 2655
 50
 51
+
 52
 53
+54
+55
 
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBl 2006 6337).
@@ -779,15 +781,15 @@ Landwirtschaftliche Produktion
 
 Immunbiologische Erzeugnisse und andere Präparate
 
-1 …54
+1 …56
 2 Der Bundesrat setzt die Bedingungen fest, unter denen Stoffe und Stoffgemische
 
 sowie einfache und zusammengesetzte Präparate angeboten oder verkauft werden
 dürfen, sofern sie zur Verhütung oder Behandlung von Tierseuchen dienen, zu deren
-Bekämpfung staatliche Massnahmen getroffen werden.55
+Bekämpfung staatliche Massnahmen getroffen werden.57
 3 Ist eine Prüfung von Erzeugnissen im Sinne von Absatz 2 vorgeschrieben, so hat
 
-der Hersteller oder Importeur deren Kosten zu tragen.56
+der Hersteller oder Importeur deren Kosten zu tragen.58
 4 Öffentliche und private Institute sowie Personen, die pathogene Mikroorganismen
 
 halten oder damit arbeiten, treffen alle Massnahmen, damit daraus keine Schäden bei
@@ -795,14 +797,14 @@ Menschen und Tieren entstehen. Für Schadenfälle sind sie haftbar.
 5 Die zuständigen kantonalen Stellen können Kontrollen vornehmen und Anordnun-
 
 gen treffen.
-Art. 2857
+Art. 2859
 Art. 29
 
 Grenzverkehr/Durchfuhr im Flugverkehr
 
 Für den Grenzverkehr und für die Durchfuhr im Flugverkehr kann der Bundesrat
 besondere, von den Artikeln 24–27 abweichende Bestimmungen aufstellen.
-Art. 3058
+Art. 3060
 
 Hundekontrolle
 
@@ -812,11 +814,11 @@ Hundekontrolle
 sorgen für die Registrierung. Die Datenbank kann auch Daten über Hunde mit
 Verhaltensstörungen und über Tierhalteverbote enthalten.
 
-54
-55
 56
 57
 58
+59
+60
 
 12
 
@@ -835,19 +837,19 @@ Tierseuchengesetz
 
 916.40
 
-V. Kosten der Tierseuchenbekämpfung59
+V. Kosten der Tierseuchenbekämpfung61
 Art. 31
 
-Kostenträger60
+Kostenträger62
 
 1 Die Kantone, in denen sich die Tiere befinden, leisten die Entschädigungen für
 
-Tierverluste und übernehmen ganz oder teilweise die Bekämpfungskosten.61
-2 …62
+Tierverluste und übernehmen ganz oder teilweise die Bekämpfungskosten.63
+2 …64
 3 Der Bund leistet die Entschädigungen für Tierverluste im Zusammenhang mit
 
-hochansteckenden Seuchen.63
-Art. 31a64
+hochansteckenden Seuchen.65
+Art. 31a66
 
 Finanzierung von Programmen zur Bekämpfung von Tierseuchen
 
@@ -869,13 +871,13 @@ Entschädigungen für Tierverluste
 
 1 Entschädigungen für Tierverluste werden geleistet für:
 
-59
-60
 61
 62
-
 63
 64
+
+65
+66
 
 a.
 
@@ -911,11 +913,11 @@ d.
 Landwirtschaftliche Produktion
 
 gesunde Tiere, die wegen eines vom zuständigen Organ der Tierseuchenpolizei angeordneten Eingriffs umstehen, geschlachtet oder abgetan
-und entsorgt werden müssen.65
+und entsorgt werden müssen.67
 
 1bis Der Bundesrat regelt, bei welchen andern Seuchen bestimmte Tierverluste von
 den Kantonen nicht entschädigt werden; er berücksichtigt dabei die Verbreitung der
-Seuche sowie das Ziel und die Möglichkeiten der Seuchenbekämpfung.66
+Seuche sowie das Ziel und die Möglichkeiten der Seuchenbekämpfung.68
 2 Leistet ein Kanton nach Massgabe der vorstehenden Bestimmungen Entschädigun-
 
 gen für Tierverluste an Tiereigentümer, die in anderen Kantonen wohnen, so steht
@@ -927,13 +929,13 @@ entscheidet der Bundesrat als einzige Instanz.
 
 stellung oder einem Markt in einem andern Kanton aufgeführt werden, so leistet der
 Wohnsitzkanton des Tiereigentümers die Entschädigung im Rahmen seiner Vorschriften.
-Art. 3367
+Art. 3369
 
 Entschädigungen in speziellenFällen
 
 1 Die Kantone können Entschädigungen leisten, auch wenn sie der Bund hiezu nicht
 
-verpflichtet. Artikel 36 ist sinngemäss anwendbar.68
+verpflichtet. Artikel 36 ist sinngemäss anwendbar.70
 2 Die Kantone können Entschädigungen an Verluste für Tiere leisten, die sich zur
 
 Sömmerung oder zu ähnlichen Zwecken mit Bewilligung des Kantonstierarztes vorübergehend im Ausland befinden und deren Eigentümer in der Schweiz Wohnsitz
@@ -951,10 +953,10 @@ nicht in allen Teilen befolgt hat.
 
 1.
 
-65
-66
 67
 68
+69
+70
 
 14
 
@@ -984,7 +986,7 @@ für Schlachttiere ausländischer Herkunft;
 
 4.
 
-…69
+…71
 
 5.
 
@@ -996,7 +998,7 @@ Schweiz befinden;
 für Nutztiere ausländischer Herkunft, die in der Schweiz wohnhaften Personen gehören, wenn nicht der Nachweis erbracht wird, dass die Ansteckung
 erst nach der Einfuhr erfolgte.
 
-3 …70
+3 …72
 
 Art. 35
 
@@ -1024,12 +1026,12 @@ mer kostenfreies Verwaltungsverfahren festzusetzen.
 
 Bedingungen die nutzbaren Teile von umgestandenen oder geschlachteten Tieren
 verwertet werden sollen.
-Art. 3771
-
-69
-70
+Art. 3773
 
 71
+72
+
+73
 
 Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
@@ -1045,7 +1047,7 @@ Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981
 
 Landwirtschaftliche Produktion
 
-Art. 3872
+Art. 3874
 
 Kürzung, Verweigerung und Rückerstattung von
 Beiträgen
@@ -1060,11 +1062,11 @@ erfüllt oder wurden Auflagen oder Bedingungen nicht eingehalten, so werden Beit
 3 Zu Unrecht bezogene Beiträge sind unabhängig von der Anwendung der Strafbe-
 
 stimmungen zurückzuerstatten oder zu verrechnen.
-Art. 39 und 4073
-Art. 4174
-Art. 4275
+Art. 39 und 4075
+Art. 4176
+Art. 4277
 
-Forschung, Diagnostik, Impfstoffe76
+Forschung, Diagnostik, Impfstoffe78
 
 1 Der Bund:
 
@@ -1072,15 +1074,15 @@ a.
 
 erforscht und beschafft die für die Anwendung dieses Gesetzes erforderlichen wissenschaftlichen Grundlagen, wobei Fachleute und Institute ausserhalb der Bundesverwaltung damit betraut werden können;
 
-b.77 betreibt für die Erforschung und Diagnostik hochansteckender Seuchen das
+b.79 betreibt für die Erforschung und Diagnostik hochansteckender Seuchen das
 Institut für Virologie und Immunologie (IVI);
 
-72
-73
 74
 75
 76
 77
+78
+79
 
 16
 
@@ -1115,9 +1117,9 @@ Tierseuchengesetz
 
 916.40
 
-f.78 kann Impfstoffe gegen Tierseuchen beschaffen und sie unentgeltlich oder
+f.80 kann Impfstoffe gegen Tierseuchen beschaffen und sie unentgeltlich oder
 verbilligt abgeben;
-g.79 kann Impfstoffbanken betreiben.
+g.81 kann Impfstoffbanken betreiben.
 2 Der Bundesrat kann dem IVI weitere Aufgaben im Zusammenhang mit der Tier-
 
 seuchenbekämpfung übertragen.
@@ -1132,9 +1134,9 @@ Die Leistungen müssen in einem engen Zusammenhang mit den Forschungsbereichen o
 b.
 
 Die Leistungen dürfen nicht unter den Gestehungskosten erbracht und nicht
-mit Erträgen aus dem Grundangebot verbilligt werden.80
+mit Erträgen aus dem Grundangebot verbilligt werden.82
 
-Art. 4381
+Art. 4383
 Art. 44
 
 Viehversicherungskassen
@@ -1146,7 +1148,7 @@ Art. 45
 
 Rückerstattung
 
-1 Zu Unrecht bezogene Entschädigungen können zurückgefordert werden.82
+1 Zu Unrecht bezogene Entschädigungen können zurückgefordert werden.84
 2 Die Rückerstattungsansprüche verjähren mit Ablauf von fünf Jahren, nachdem die
 
 zuständigen Organe vom Rechtsgrund des Anspruches Kenntnis erlangt haben,
@@ -1156,11 +1158,11 @@ Anspruch aus einer strafbaren Handlung hergeleitet, wofür das Strafrecht eine l
 
 lange der Pflichtige in der Schweiz nicht betrieben werden kann.
 
-78
-79
 80
 81
 82
+83
+84
 
 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
@@ -1179,7 +1181,7 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
 
 Landwirtschaftliche Produktion
 
-Va.83 Beiträge zur Entsorgung tierischer Nebenprodukte
+Va.85 Beiträge zur Entsorgung tierischer Nebenprodukte
 Art. 45a
 1 Im Zusammenhang mit angeordneten Entsorgungsmassnahmen in ausserordentli-
 
@@ -1199,11 +1201,11 @@ Schlachtbetrieb muss dies anhand von Verträgen und der Rechnungen der Entsorgun
 5 Die Summe der Beiträge darf die Einnahmen aus der Versteigerung der Zollkon-
 
 tingente für Schlachtvieh und Fleisch nach Artikel 48 des Landwirtschaftsgesetzes
-vom 29. April 199884 nicht übersteigen.
+vom 29. April 199886 nicht übersteigen.
 
-VI. Strafbestimmungen85
-Art. 4686
-Art. 4787
+VI. Strafbestimmungen87
+Art. 4688
+Art. 4789
 
 Übertretungen und Vergehen
 
@@ -1225,11 +1227,11 @@ einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Ve
 2 In schweren Fällen ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 3 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-83
-84
 85
 86
 87
+88
+89
 
 18
 
@@ -1245,7 +1247,7 @@ Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 
 Tierseuchengesetz
 
-Art. 4888
+Art. 4890
 
 916.40
 
@@ -1269,7 +1271,7 @@ einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Ve
 
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 5000 Franken.
 
-Art. 48a89
+Art. 48a91
 
 Widerhandlungen in Geschäftsbetrieben
 
@@ -1299,8 +1301,8 @@ Straferhöhung
 Betreibt der Täter den Viehhandel gewerbsmässig, so können die nach diesem
 Gesetz angedrohten Strafen bis auf das Doppelte erhöht werden.
 
-88
-89
+90
+91
 
 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
@@ -1316,8 +1318,8 @@ Landwirtschaftliche Produktion
 
 Vorbehalt besonderer Strafbestimmungen
 
-Die besonderen Bestimmungen des Strafgesetzbuches90 bleiben vorbehalten.
-Art. 5291
+Die besonderen Bestimmungen des Strafgesetzbuches92 bleiben vorbehalten.
+Art. 5293
 
 Strafverfolgung
 
@@ -1326,7 +1328,7 @@ Strafverfolgung
 
 fuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen
 festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz
-vom 18. März 200592 oder das Mehrwertsteuergesetz vom 12. Juni 200993 vor, so
+vom 18. März 200594 oder das Mehrwertsteuergesetz vom 12. Juni 200995 vor, so
 verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 3 Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb
 
@@ -1334,11 +1336,11 @@ der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das
 Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009
 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 4 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine
-durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 201294 über den Verkehr mit Tieren und Pflanzen geschützter
-Arten, das Tierschutzgesetz vom 16. Dezember 200595, das Zollgesetz vom 18.
-März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz
-vom 9. Oktober 199296, das Jagdgesetz vom 20. Juni 198697 oder das Bundesgesetz
-vom 21. Juni 199198 über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
+durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 201296 über den Verkehr mit Tieren und Pflanzen geschützter
+Arten, das Tierschutzgesetz vom 16. Dezember 200597, das Zollgesetz vom
+18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 201498, das Jagdgesetz vom 20. Juni 198699 oder das Bundesgesetz vom 21. Juni 1991100 über die Fischerei dar, so wird die für die schwerste
+Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht
+werden.101
 
 VII. Vollzugs-, Schluss- und Übergangsbestimmungen
 Art. 53
@@ -1347,46 +1349,45 @@ Befugnisse des Bundesrates
 
 1 Der Bundesrat erlässt zum Vollzug dieses Gesetzes die erforderlichen Vorschrif-
 
-ten.99
-
-90
-91
+ten.102
 92
 93
-94
-95
-96
-97
-98
-99
-
-20
 
 SR 311.0
 Fassung gemäss Anhang 2 des BG vom 16. März 2012 über den Verkehr mit Tieren und
 Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
+94
 SR 631.0
+95
 SR 641.20
+96
 SR 453
+97
 SR 455
+98
 SR 817.0
+99
 SR 922.0
-SR 923.0
-Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+100 SR 923.0
+101 Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft
+seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+102 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
+
+20
 
 Tierseuchengesetz
 
 916.40
 
-1bis Er regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.100
+1bis Er regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.103
 2 Der Bundesrat übt die Aufsicht aus über den Vollzug dieses Gesetzes durch die
 
 Kantone.
 3 Er kann die Kantone verpflichten, den Bund über Vollzugsmassnahmen und über
 
-Kontroll- und Untersuchungsergebnisse zu informieren.101
-Art. 53a102
+Kontroll- und Untersuchungsergebnisse zu informieren.104
+Art. 53a105
 
 Übernahme international harmonisierter Vorschriften
 und Normen
@@ -1405,7 +1406,7 @@ anwendbar erklärten Vorschriften und Normen nachzuführen.
 
 bar erklärten Vorschriften und Normen festlegen und bestimmen, dass auf eine
 Übersetzung in die Amtssprachen verzichtet wird.
-Art. 53b103
+Art. 53b106
 
 Internationale Zusammenarbeit
 
@@ -1424,17 +1425,23 @@ Vollzug
 1 Soweit dieses Gesetz oder die Vorschriften des Bundesrates keine Ausnahmen
 
 vorsehen, ist der Vollzug Sache der Kantone; für die Ein-, Durch- und Ausfuhr von
-
-100
+Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des
+Bundes.107
+103
+104
+105
+106
+107
 
 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027). Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den italienischen Text (AS 2016 689;
-BBl 2013 3729).
-101 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
-102 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
+Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
 (AS 2008 2269; BBL 2006 6337).
-103 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 
 21
@@ -1443,17 +1450,15 @@ BBl 2013 3729).
 
 Landwirtschaftliche Produktion
 
-Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des
-Bundes.104
 1bis Werden strafbare Verstösse gegen die Vorschriften dieses Gesetzes festgestellt,
-so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.105
+so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.108
 1ter In leichten Fällen kann die für den Vollzug zuständige Behörde auf eine Straf-
 
-anzeige verzichten.106
+anzeige verzichten.109
 2 Massnahmen eines Kantons, die den Verkehr mit andern Kantonen betreffen, sind
 
-nur mit Zustimmung des Eidgenössischen Departements des Innern (EDI)107 zulässig.
-Art. 54a108
+nur mit Zustimmung des Eidgenössischen Departements des Innern (EDI)110 zulässig.
+Art. 54a111
 
 Zentrales Informationssystem
 
@@ -1479,14 +1484,7 @@ nutzen.
 ten des Bundes und zu zwei Dritteln zulasten der Kantone. Die Beiträge der einzelnen Kantone berechnen sich im Verhältnis zur Anzahl Zugangsstationen.
 7 Der Bundesrat regelt:
 
-104
-105
-106
-107
-
 108
-
-22
 
 a.
 
@@ -1500,20 +1498,6 @@ Informationssystems;
 c.
 
 die Verantwortlichkeiten für die Datenbearbeitung;
-Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
-(AS 2008 2269; BBl 2006 6337).
-
-Tierseuchengesetz
-
-916.40
 
 d.
 
@@ -1523,7 +1507,22 @@ e.
 
 die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
 
+Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+109 Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+110 Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+111 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
+(AS 2008 2269; BBl 2006 6337).
+
+22
+
+Tierseuchengesetz
+
 f.
+
+916.40
 
 die Archivierung.
 
@@ -1552,28 +1551,28 @@ Artikel 27 Absatz 3 erhoben werden, sind zur Deckung der dem Bunde aus diesem
 Gesetze erwachsenden Ausgaben bestimmt.
 3 Die Kantone erheben Gebühren für die Kontrollen zur Überwachung des schweize-
 
-rischen Viehbestandes (Art. 57 Abs. 3 Bst. c), die zu Beanstandungen geführt haben.109
-Art. 56a110
+rischen Viehbestandes (Art. 57 Abs. 3 Bst. c), die zu Beanstandungen geführt haben.112
+Art. 56a113
 
 Schlachtabgabe
 
 1 Wer Tiere der Rinder-, Schaf-, Ziegen- und Schweinegattung zur Schlachtung
 
-bringt, hat für jedes Tier eine Abgabe zu entrichten.111
+bringt, hat für jedes Tier eine Abgabe zu entrichten.114
 2 Der Bundesrat legt die Abgaben unter Berücksichtigung des Schlachtwertes nach
 
 Tierkategorien abgestuft fest. Er regelt die Erhebung der Abgaben.
-3 Der Bund setzt den Ertrag aus den Abgaben für die Tierseuchenprävention ein.112
+3 Der Bund setzt den Ertrag aus den Abgaben für die Tierseuchenprävention ein.115
 
-109
+112
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4237; BBl 2002 4534).
-110 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014
+113 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014
 (AS 2008 2269, 2013 943; BBl 2006 6337).
-111 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014
+114 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 907; BBl 2011 7027).
-112 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014
+115 Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014
 (AS 2013 907; BBl 2011 7027).
 
 23
@@ -1582,7 +1581,7 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaftliche Produktion
 
-Art. 57113
+Art. 57116
 
 Befugnisse des BLV
 
@@ -1594,8 +1593,8 @@ a.
 zeitlich beschränkte Vorschriften erlassen, wenn überraschend eine bisher
 nicht geregelte Tierseuche auftritt oder auf die Schweiz überzugreifen droht;
 
-b.114 vorübergehende Massnahmen nach Artikel 10 Absatz 1 Ziffern 4 und 6 landesweit oder für bestimmte Gebiete anordnen, wenn eine hochansteckende
-Seuche auftritt oder auf die Schweiz überzugreifen droht.115
+b.117 vorübergehende Massnahmen nach Artikel 10 Absatz 1 Ziffern 4 und 6 landesweit oder für bestimmte Gebiete anordnen, wenn eine hochansteckende
+Seuche auftritt oder auf die Schweiz überzugreifen droht.118
 3 Das BLV:
 
 a.
@@ -1604,14 +1603,14 @@ nimmt die durch die internationale Zusammenarbeit bedingten Aufgaben
 wahr; es erstattet namentlich die notwendigen Meldungen, leistet Amtshilfe
 und beteiligt sich an amtlichen Inspektionen;
 
-b.116 fördert die Tierseuchenprävention; insbesondere kann es Früherkennungsund Überwachungsprogramme durchführen;
-c.117 bestimmt jährlich im Einvernehmen mit den Kantonen die Betriebe, die von
+b.119 fördert die Tierseuchenprävention; insbesondere kann es Früherkennungsund Überwachungsprogramme durchführen;
+c.120 bestimmt jährlich im Einvernehmen mit den Kantonen die Betriebe, die von
 den Kantonen im Rahmen der Überwachung des schweizerischen Viehbestandes kontrolliert werden müssen; es legt die Kriterien der Kontrolle fest
 und schreibt vor, was ihm zu melden ist.
 4 Das BLV kann die Durchführung von Früherkennungs- und Überwachungspro-
 
 grammen an Dritte übertragen. Es kann ihnen für die Erfüllung dieser Aufgabe
-Abgeltungen ausrichten.118
+Abgeltungen ausrichten.121
 Art. 58
 
 Militärische Vorschriften
@@ -1626,12 +1625,12 @@ Erlass kantonaler Vorschriften
 ordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie
 auf dem Verordnungswege erlassen.
 
-113
-114
-115
 116
 117
 118
+119
+120
+121
 
 24
 
@@ -1656,7 +1655,7 @@ Tierseuchengesetz
 
 ein Kanton die notwendigen Anordnungen nicht rechtzeitig getroffen, so
 erlässt der Bundesrat vorläufig die erforderlichen Verordnungen anstelle des Kantons.
-Art. 59a119
+Art. 59a122
 
 Ersatzvornahme
 
@@ -1666,7 +1665,7 @@ gen, die nach Bundesrecht zur Seuchenbekämpfung notwendig sind.
 2 Das BLV verfügt anstelle säumiger kantonaler Vollzugsorgane im Einzelfall die
 
 notwendigen Massnahmen.
-Art. 59b120
+Art. 59b123
 
 Einsprache
 
@@ -1676,7 +1675,7 @@ Einsprache
 gewährt werden.
 3 Die Einsprachefrist beträgt 10 Tage.
 
-Art. 60121
+Art. 60124
 
 Mitteilung
 
@@ -1688,20 +1687,20 @@ Inkraftsetzung, Aufhebung bisherigen Rechtes
 1 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 2 Auf den nämlichen Zeitpunkt sind alle diesem Gesetz widersprechenden Vorschrif-
 
-ten aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917122 betreffend die
-Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962123
+ten aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917125 betreffend die
+Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962126
 über die Bekämpfung der Rindertuberkulose.
 3 Die aufgehobenen Bestimmungen bleiben auf alle während ihrer Gültigkeitsdauer
 
 eingetretenen Tatsachen anwendbar.
-Art. 62124
+Art. 62127
 
-119
-120
-121
 122
 123
 124
+125
+126
+127
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
 (AS 1980 1776; BBl 1980 I 477).
@@ -1718,27 +1717,27 @@ Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477)
 25
 
 916.40
-Art. 62a125
+Art. 62a128
 
 Landwirtschaftliche Produktion
 
 Koordinationsbestimmung
 
-Unabhängig davon, ob das Bundesgesetz vom 16. März 2012126 über den Verkehr
+Unabhängig davon, ob das Bundesgesetz vom 16. März 2012129 über den Verkehr
 mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom
 16. März 2012 des TSG zuerst in Kraft tritt, wird Artikel 52 TSG mit Inkrafttreten
 des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie
 folgt geändert:
-…127
+…130
 Datum des Inkrafttretens:
-Art. 53 Abs. 1: 1. Jan. 1967128
-die übrigen Bestimmungen: 1. Januar 1968129
+Art. 53 Abs. 1: 1. Jan. 1967131
+die übrigen Bestimmungen: 1. Januar 1968132
 
-125
-126
-127
 128
 129
+130
+131
+132
 
 26
 

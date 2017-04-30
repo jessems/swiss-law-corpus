@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE)"
 short: "LFE"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170101-it-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20170501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle epizoozie
 916.40
 
 (LFE)
-del 1° luglio 1966 (Stato 1° gennaio 2017)
+del 1° luglio 1966 (Stato 1° maggio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 lettera b della Costituzione
@@ -172,29 +172,26 @@ a.
 alle persone che svolgono una funzione nell’ambito dell’esecuzione della
 presente legge;
 
-b.
-
-ai veterinari ufficiali e agli assistenti specializzati ufficiali che svolgono una
-funzione nell’ambito dell’esecuzione della legge del 9 ottobre 199211 sulle
+b.11 ai veterinari ufficiali e agli assistenti specializzati ufficiali che svolgono una
+funzione nell’ambito dell’esecuzione della legge del 20 giugno 201412 sulle
 derrate alimentari.
-
 2 Le
 
 commissioni d’esame notificano i risultati degli esami mediante decisione
-formale.12
+formale.13
 
 3 Il Consiglio federale può delegare ai Cantoni la competenza di organizzare gli
 
-esami per le persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge o della legge del 9 ottobre 1992 sulle derrate alimentari.
-Art. 413
+esami per le persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge o della legge del 20 giugno 2014 sulle derrate alimentari.14
+Art. 415
 Art. 5
 
 Ispettore degli apiari
 
 1 I Cantoni designano gli ispettori degli apiari e i loro supplenti e li retribuiscono.
-2 ...14
+2 ...16
 
-Art. 615
+Art. 617
 Art. 7
 
 Collaborazione di organizzazioni
@@ -202,10 +199,6 @@ Collaborazione di organizzazioni
 1 Il Consiglio federale e i Cantoni possono invitare talune organizzazioni a collabo-
 
 rare all’esecuzione della e delle prescrizioni emanate in virtù di essa.
-2 La collaborazione delle organizzazioni soggiace alla vigilanza dello Stato. Le loro
-
-competenze sono determinate dall’autorità. A questa, rendono conto della propria
-attività nell’assolvimento dei compiti loro affidati dallo Stato.
 
 8
 9
@@ -215,6 +208,8 @@ attività nell’assolvimento dei compiti loro affidati dallo Stato.
 13
 14
 15
+16
+17
 
 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008 (RU 2008 2269;
 FF 2006 5015).
@@ -222,9 +217,13 @@ Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 201
 (RU 2013 907; FF 2011 6259).
 Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
+Nuovo testo giusta il n. II 7 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in
+vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 RS 817.0
 Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
+Nuovo testo giusta il n. II 7 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in
+vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 Abrogato dal n. I della LF del 16 mar. 2012, con effetto dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
 Abrogato dal n. I della LF del 16 mar. 2012, con effetto dal 1° gen. 2014 (RU 2013 907;
@@ -238,6 +237,10 @@ FF 2011 6259).
 
 Produzione agricola
 
+2 La collaborazione delle organizzazioni soggiace alla vigilanza dello Stato. Le loro
+
+competenze sono determinate dall’autorità. A questa, rendono conto della propria
+attività nell’assolvimento dei compiti loro affidati dallo Stato.
 3 La responsabilità degli organi e degli impiegati di queste organizzazioni è retta
 
 dalla legislazione federale su la responsabilità della Confederazione, dei membri
@@ -258,13 +261,13 @@ emanate in virtù di essa.
 giudiziaria.
 
 III. Provvedimenti di lotta
-Art. 916
+Art. 918
 
 Principio
 
 La Confederazione e i Cantoni prendono i provvedimenti che, secondo la scienza e
 l’esperienza, sembrano atti a impedire l’insorgere o il diffondersi di un’epizoozia.
-Art. 9a17
+Art. 9a19
 
 Epizoozie fortemente contagiose
 
@@ -273,6 +276,11 @@ Epizoozie fortemente contagiose
 contagiosa, tutti gli animali dell’effettivo che sono sensibili all’epizoozia devono,
 per principio, essere immediatamente abbattuti e eliminati.
 2 Il Consiglio federale stabilisce:
+
+18
+19
+
+4
 
 a.
 
@@ -288,38 +296,32 @@ c.
 la procedura da seguire nel caso in cui l’epizoozia non possa essere estirpata
 con l’uccisione e l’eliminazione degli effettivi infettati.
 
-Art. 10
-
-Provvedimenti generali di lotta18
-
-1 Il Consiglio federale emana le prescrizioni generali di lotta contro le epizoozie
-
-fortemente contagiose e le altre epizoozie. Esso stabilisce inoltre l’obiettivo di lotta
-
-16
-17
-18
-
-4
-
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
 (RU 1995 3711; FF 1993 I 609).
 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995 (RU 1995 3711;
 FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
-(RU 1995 3711; FF 1993 I 609).
-
-Epizoozie. L
 
 916.40
 
-per le altre epizoozie tenendo conto dei costi e dei benefici della lotta. Esso disciplina segnatamente:19
+Epizoozie. L
+
+Art. 10
+
+Provvedimenti generali di lotta20
+
+1 Il Consiglio federale emana le prescrizioni generali di lotta contro le epizoozie
+
+fortemente contagiose e le altre epizoozie. Esso stabilisce inoltre l’obiettivo di lotta
+per le altre epizoozie tenendo conto dei costi e dei benefici della lotta. Esso disciplina segnatamente:21
 1.
 
 la cura degli animali infetti o sospetti o in pericolo di essere infettati;
 
-2.20 la macellazione o l’uccisione e l’eliminazione di questi animali;
-3.21 l’eliminazione delle carcasse e dei materiali che possono essere veicolo di
+2.22
+
+la macellazione o l’uccisione e l’eliminazione di questi animali;
+
+3.23 l’eliminazione delle carcasse e dei materiali che possono essere veicolo di
 contagio di un’epizoozia;
 4.
 
@@ -331,13 +333,10 @@ della circolazione di persone e merci;
 
 l’osservazione degli animali sospetti;
 
-6.22
-
-il divieto di fiere, mercati, esposizioni, vendite all’asta di animali e altre
+6.24 il divieto di fiere, mercati, esposizioni, vendite all’asta di animali e altre
 manifestazioni simili, come pure la limitazione o il divieto del traffico di
 animali o della detenzione di animali all’aperto;
-
-7.23 l’esame periodico degli effettivi e gli altri provvedimenti destinati a mantenerne lo stato di salute, come anche le inchieste epidemiologiche;
+7.25 l’esame periodico degli effettivi e gli altri provvedimenti destinati a mantenerne lo stato di salute, come anche le inchieste epidemiologiche;
 8.
 
 l’aiuto gratuito del detentore degli animali all’applicazione dei provvedimenti di lotta;
@@ -346,31 +345,23 @@ l’aiuto gratuito del detentore degli animali all’applicazione dei provvedime
 
 la partecipazione delle aziende di trasporto ai provvedimenti di lotta;
 
-10.24 l’omologazione e il modo d’uso dei prodotti di disinfezione utilizzati nella
+10.26 l’omologazione e il modo d’uso dei prodotti di disinfezione utilizzati nella
 lotta contro le epizoozie;
-11.25 l’approvazione dei programmi nazionali di lotta contro le epizoozie che
+11.27 l’approvazione dei programmi nazionali di lotta contro le epizoozie che
 assumono importanza in relazione con il commercio internazionale di animali, applicati nel quadro dei servizi d’igiene veterinaria.
 2 La Confederazione ha la facoltà di:
 
-19
 20
 21
 22
 23
 24
 25
+26
+27
 
-a.
-
-limitare a una regione circoscritta la circolazione di animali e di prodotti
-animali al fine di proteggere da un’epizoozia le altri parti del Paese;
-
-b.
-
-ordinare che le misure intese ad estirpare un’epizoozia siano limitate a
-determinate regioni se non sia possibile né previsto a breve termine estirpare
-un’epizoozia nell’insieme del Paese;
-
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
+(RU 1995 3711; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
 (RU 1995 3711; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
@@ -389,17 +380,29 @@ FF 1993 I 609).
 5
 
 916.40
-c.
 
 Produzione agricola
 
+a.
+
+limitare a una regione circoscritta la circolazione di animali e di prodotti
+animali al fine di proteggere da un’epizoozia le altri parti del Paese;
+
+b.
+
+ordinare che le misure intese ad estirpare un’epizoozia siano limitate a
+determinate regioni se non sia possibile né previsto a breve termine estirpare
+un’epizoozia nell’insieme del Paese;
+
+c.
+
 dichiarare indenni le regioni in cui non è stata constatata alcuna epizoozia
-durante un lasso di tempo determinato.26
+durante un lasso di tempo determinato.28
 
 3 Il Consiglio federale può emanare prescrizioni concernenti l’igiene nelle aziende
 
-per prevenire le epizoozie degli animali da reddito.27
-Art. 10a28
+per prevenire le epizoozie degli animali da reddito.29
+Art. 10a30
 
 Misure preparatorie
 
@@ -407,14 +410,14 @@ Il Consiglio federale, d’intesa con i Cantoni, stabilisce il numero e il gener
 specialisti e degli impianti (veicoli stagni, macelli, impianti di eliminazione, impianti
 di disinfezione ecc.) di cui devono disporre i Cantoni per la lotta contro le epizoozie
 fortemente contagiose.
-Art. 10b29
+Art. 10b31
 
 Limitazione del commercio delle derrate alimentari
 
 Il Consiglio federale può limitare il commercio delle derrate alimentari per motivi
 inerenti alla polizia delle epizoozie. Può affidare il controllo agli organi del controllo
 delle derrate alimentari.
-Art. 1130
+Art. 1132
 
 Obbligo di diligenza e di annuncio
 
@@ -426,19 +429,15 @@ provvedere, nell’ambito della loro attività e nella misura delle loro possibi
 
 api, all’ispettore degli apiari, la comparsa di epizoozie e i sintomi sospetti e di prendere i provvedimenti atti a impedirne la trasmissione ad altri animali. A questo
 obbligo sottostanno anche gli assistenti specializzati ufficiali, i macellai, il personale
-delle aziende di eliminazione e i funzionari di polizia e di dogana.31
-3 I veterinari, gli istituti d’analisi e gli ispettori degli apiari sono tenuti ad annunciare
-i casi al competente servizio cantonale, che trasmette l’annuncio alle autorità cantonali e comunali. I veterinari e gli ispettori degli apiari prendono immediatamente i
-provvedimenti atti a impedire la propagazione dell’epizoozia.
-
-26
-27
-
+delle aziende di eliminazione e i funzionari di polizia e di dogana.33
 28
-
 29
+
 30
+
 31
+32
+33
 
 6
 
@@ -461,7 +460,11 @@ Nuovo testo del per. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1°
 
 Epizoozie. L
 
-IIIa.32 Servizi d’igiene veterinaria
+3 I veterinari, gli istituti d’analisi e gli ispettori degli apiari sono tenuti ad annunciare
+i casi al competente servizio cantonale, che trasmette l’annuncio alle autorità cantonali e comunali. I veterinari e gli ispettori degli apiari prendono immediatamente i
+provvedimenti atti a impedire la propagazione dell’epizoozia.
+
+IIIa.34 Servizi d’igiene veterinaria
 Art. 11a
 Il Consiglio federale può emanare prescrizioni concernenti l’organizzazione,
 l’esecuzione e il finanziamento di servizi d’igiene veterinaria. I tenutari d’animali
@@ -473,7 +476,7 @@ Art. 12
 Divieto del traffico di animali; derogazioni
 
 È vietato il traffico degli animali infetti o sospetti e degli animali che, secondo le circostanze, possono essere considerati veicolo di contagio di una epizoozia. Le derogazioni compatibili con la polizia delle epizoozie sono regolate dal Consiglio federale.
-Art. 1333
+Art. 1335
 
 Controllo del traffico di animali
 
@@ -481,7 +484,7 @@ Controllo del traffico di animali
 2 Il detentore di animali ha l’obbligo di informare gli organi incaricati dell’esecuzione delle normative sulle epizoozie, sulle derrate alimentari e sull’agricoltura in
 merito alla provenienza e alla destinazione degli animali.
 
-Art. 1434
+Art. 1436
 
 Identificazione e registrazione
 
@@ -495,14 +498,10 @@ delle specie bovina, ovina, caprina e suina, fondato sui dati forniti dai Canton
 
 suina presenti nella sua azienda. In esso sono indicati tutti i cambiamenti degli
 effettivi nonché tutte le inseminazioni naturali e artificiali.
-4 Il Consiglio federale disciplina la tenuta del registro e l’identificazione degli ani-
 
-mali. Può prevedere deroghe all’obbligo di identificazione e registrazione degli
-animali.
-
-32
-33
 34
+35
+36
 
 Introdotta dal n. I della LF del 19 dic. 1975, in vigore dal 1° lug. 1977 (RU 1977 1187;
 FF 1975 II 105).
@@ -517,7 +516,11 @@ Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° lug. 199
 
 Produzione agricola
 
-Art. 1535
+4 Il Consiglio federale disciplina la tenuta del registro e l’identificazione degli ani-
+
+mali. Può prevedere deroghe all’obbligo di identificazione e registrazione degli
+animali.
+Art. 1537
 
 Certificato d’accompagnamento
 
@@ -526,7 +529,7 @@ Certificato d’accompagnamento
 detentore emette un certificato d’accompagnamento. Tale certificato segue lo spostamento dell’animale ed è consegnato al nuovo detentore. In caso di trasporto, su
 mercati e in esposizioni, il certificato d’accompagnamento va esibito, su richiesta,
 agli organi incaricati dell’esecuzione della legislazione sulle epizoozie, le derrate
-alimentari e l’agricoltura. Nei macelli va consegnato al veterinario ufficiale.36
+alimentari e l’agricoltura. Nei macelli va consegnato al veterinario ufficiale.38
 2 Il
 
 Consiglio federale disciplina il contenuto e la forma del certificato
@@ -539,7 +542,7 @@ b.
 
 in taluni casi non sia emesso o non debba seguire lo spostamento dell’animale.
 
-Art. 15a37
+Art. 15a39
 
 Banca dati centrale
 
@@ -555,7 +558,7 @@ a terzi.
 4 Il Consiglio federale stabilisce le esigenze quanto al contenuto, al funzionamento e
 
 ai requisiti della banca dati e disciplina le condizioni d’accesso ai dati e l’utilizzazione degli stessi.
-Art. 15b38
+Art. 15b40
 
 Costi della banca dati
 
@@ -566,11 +569,10 @@ detentori.
 
 costi d’esercizio sono di regola coperti dagli emolumenti versati dai detentori di
 animali. Il Consiglio federale stabilisce l’importo degli emolumenti.
-
-35
-36
 37
 38
+39
+40
 
 8
 
@@ -587,7 +589,7 @@ FF 1996 IV 1).
 
 Epizoozie. L
 
-Art. 1639
+Art. 1641
 
 Estensione del campo d’applicazione delle prescrizioni in materia di
 controllo
@@ -600,7 +602,7 @@ Art. 17
 
 Trasporto di animali e di materie animali
 
-1 …40
+1 …42
 2 Il Consiglio federale emana prescrizioni sul trasporto di animali e di materie ani-
 
 mali e sui mezzi usati a tale scopo.
@@ -617,14 +619,14 @@ quelli che il controllo veterinario di entrata non ha trovato ammalati né sospe
 3 Per le mostre locali, il Consiglio federale può consentire deroghe alle disposizioni
 
 dei capoversi 1 e 2 e dell’articolo 15, nonché estendere la sorveglianza veterinaria e
-di polizia sui mercati o esposizioni ad altre specie animali, qualora queste costituiscano un rischio di trasmissione di epizoozie.41
+di polizia sui mercati o esposizioni ad altre specie animali, qualora queste costituiscano un rischio di trasmissione di epizoozie.43
 Art. 19
 
 Alpeggio e svernamento
 
 Il Consiglio federale può emanare prescrizioni di polizia delle epizoozie per
 l’alpeggio, lo svernamento o altri spostamenti temporanei di animali.
-Art. 2042
+Art. 2044
 
 Commercio del bestiame
 
@@ -638,10 +640,10 @@ siasi compera, vendita, permuta e mediazione di carattere professionale di anima
 delle specie equina, bovina, ovina, caprina e suina. L’acquisto di tali animali da
 parte di macellai allo scopo della macellazione nella propria azienda è parimenti
 considerato commercio professionale di bestiame. Non sono considerati commercio
-39
-40
 41
 42
+43
+44
 
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008
 (RU 2008 2269; FF 2006 5015).
@@ -659,7 +661,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 Produzione agricola
 
 professionale di bestiame i cambi ordinari del bestiame nella gestione di un’azienda
-agricola, alpestre o da ingrasso come pure la vendita del proprio bestiame da allevamento o da ingrasso.43
+agricola, alpestre o da ingrasso come pure la vendita del proprio bestiame da allevamento o da ingrasso.45
 3 Il Consiglio federale disciplina le condizioni per l’esercizio della professione di
 
 commerciante di bestiame e la sorveglianza del commercio del bestiame.
@@ -667,11 +669,11 @@ Art. 21
 
 Commercio ambulante, mandre transumanti
 
-1 Il commercio ambulante di animali è vietato.44
+1 Il commercio ambulante di animali è vietato.46
 2 Il Consiglio federale può assoggettare a disposizioni restrittive la circolazione di
 
 mandre transumanti o vietarla.
-Art. 2245
+Art. 2247
 
 Prescrizioni di polizia sanitaria per le aziende
 
@@ -684,7 +686,7 @@ Pulizia e disinfezione dei veicoli
 
 I veicoli, impianti e utensili usati per il trasporto di animali sono dei veicoli puliti
 dopo ogni uso e, su ordine dell’autorità, disinfettati.
-Art. 2446
+Art. 2448
 
 Importazione, esportazione e transito
 
@@ -697,16 +699,16 @@ pure di sostanze che possono essere portatrici di agenti epizootici.
 2 Qualora sia necessario esaminare la situazione epizootica nella regione di provenienza, lo stato di salute e la resistenza immunitaria degli animali o la quarantena, il
 Consiglio federale può subordinare l’importazione, l’esportazione e il transito a
 un’autorizzazione dell’Ufficio federale della sicurezza alimentare e di veterinaria
-(USAV)47.48
+(USAV)49.50
 3 Allo scopo di evitare la propagazione di un’epizoozia, l’USAV può:
 
-43
-44
 45
 46
 47
-
 48
+49
+
+50
 
 10
 
@@ -745,7 +747,7 @@ sottoporre l’autorizzazione a condizioni restrittive o rifiutarla.
 4 L’USAV, d’intesa con l’Amministrazione federale delle dogane, designa i posti
 
 d’importazione, esportazione e transito.
-Art. 2549
+Art. 2551
 
 Visita veterinaria d’ufficio
 
@@ -760,26 +762,26 @@ epizootici sono respinti.
 
 gazione di un’epizoozia, l’autorità competente può ordinare l’uccisione di animali e
 la confisca di prodotti animali e di sostanze che possono essere portatrici di agenti
-epizootici.50
-Art. 2651
+epizootici.52
+Art. 2653
 Art. 27
 
 Prodotti immunobiologici e altri preparati
 
-1 …52
+1 …54
 2 Il Consiglio federale stabilisce le condizioni alle quali possono essere offerti in
 
-vendita o venduti sostanze o miscele e preparati semplici o composti destinati a prevenire o curare epizoozie che sono oggetto di provvedimenti statali per combatterle.53
+vendita o venduti sostanze o miscele e preparati semplici o composti destinati a prevenire o curare epizoozie che sono oggetto di provvedimenti statali per combatterle.55
 3 Se è prescritto un controllo dei prodotti nel senso del capoverso 2, le spese sono a
 
-carico del fabbricante o dell’importatore.54
+carico del fabbricante o dell’importatore.56
 
-49
-50
 51
 52
 53
 54
+55
+56
 
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008
 (RU 2008 2269; FF 2006 5015).
@@ -806,13 +808,13 @@ lavorano con essi prendono i provvedimenti per impedire qualsiasi pregiudizio ag
 uomini e agli animali. Essi sono responsabili dei danni.
 5 Gli uffici cantonali competenti possono eseguire controlli e prendere disposizioni.
 
-Art. 2855
+Art. 2857
 Art. 29
 
 Traffico di confine, transito per via aerea
 
 Circa il traffico di confine e il transito per via aerea, il Consiglio federale può emanare disposizioni deroganti agli articoli 24 a 27.
-Art. 3056
+Art. 3058
 
 Controllo dei cani
 
@@ -824,26 +826,26 @@ contrassegno.
 registrazione. La banca dati può anche contenere dati su cani che presentano disturbi
 del comportamento o su divieti di detenere animali.
 
-V. Costi della lotta contro le epizoozie57
+V. Costi della lotta contro le epizoozie59
 Art. 31
 
-Assunzione dei costi58
+Assunzione dei costi60
 
 1 I Cantoni in cui si trovano gli animali versano le indennità per perdite di animali e
 
-assumono totalmente o in parte i costi della lotta.59
-2 ...60
+assumono totalmente o in parte i costi della lotta.61
+2 ...62
 3 La Confederazione versa le indennità per perdite di animali dovute alle epizoozie
-fortemente contagiose.61
+fortemente contagiose.63
 
-55
-56
 57
 58
 59
 60
-
 61
+62
+
+63
 
 12
 
@@ -867,7 +869,7 @@ FF 1993 I 609).
 
 Epizoozie. L
 
-Art. 31a62
+Art. 31a64
 
 Finanziamento di programmi di lotta contro le epizoozie
 
@@ -908,10 +910,10 @@ d.
 
 vi sono animali sani che soccombono o devono essere macellati o uccisi e
 eliminati a seguito di un intervento ordinato dall’organo competente della
-polizia delle epizoozie.63
+polizia delle epizoozie.65
 
 1bis Il Consiglio federale determina per quali altre epizoozie talune perdite di animali
-non diano diritto a un’indennità cantonale; tiene conto a questo scopo della diffusione dell’epizoozia come pure dello scopo e delle possibilità di lotta.64
+non diano diritto a un’indennità cantonale; tiene conto a questo scopo della diffusione dell’epizoozia come pure dello scopo e delle possibilità di lotta.66
 2 Se un Cantone paga, secondo le predette disposizioni, indennità per perdita di ani-
 
 mali a proprietari domiciliati in un altro Cantone, esso ha il diritto di regresso verso
@@ -924,9 +926,9 @@ federale come istanza unica.
 fiera o a un mercato in un altro Cantone, il Cantone di domicilio del proprietario
 paga l’indennità prevista nella sua legislazione.
 
-62
-63
 64
+65
+66
 
 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
@@ -941,13 +943,13 @@ FF 1993 I 609).
 
 Produzione agricola
 
-Art. 3365
+Art. 3367
 
 Indennità in casi speciali
 
 1 I Cantoni possono versare indennità anche se queste ultime non sono previste dalla
 
-Confederazione. L’articolo 36 è applicabile per analogia.66
+Confederazione. L’articolo 36 è applicabile per analogia.68
 2 I Cantoni possono pagare indennità per la perdita di animali, che, con l’autorizza-
 
 zione del veterinario cantonale, si trovano temporaneamente all’estero, per
@@ -975,7 +977,7 @@ per gli animali di giardini zoologici, serragli e imprese simili;
 
 per gli animali da macello di provenienza estera;
 
-4.67
+4.69
 
 ...
 
@@ -990,7 +992,7 @@ per gli animali da reddito di provenienza estera, che appartengono a persone
 domiciliate in Svizzera, in quanto non sia provato che l’infezione è avvenuta
 dopo l’importazione.
 
-3 ...68
+3 ...70
 
 Art. 35
 
@@ -1006,10 +1008,10 @@ Stima degli animali, importo della indennità e utilizzazione
 
 la, una stima degli animali o degli effettivi. L’USAV emana direttive. Il Consiglio
 federale può stabilire importi massimi.
-65
-66
 67
 68
+69
+70
 
 14
 
@@ -1040,8 +1042,8 @@ il proprietario.
 4 L’USAV, d’intesa con i Cantoni, stabilisce come e a quali condizioni le parti
 
 idonee di animali morti o macellati sono utilizzabili.
-Art. 3769
-Art. 3870
+Art. 3771
+Art. 3872
 
 Riduzione, diniego e restituzione di contributi
 
@@ -1054,22 +1056,22 @@ e condizioni non sono stati rispettati, i contributi devono essere rimborsati to
 3 I contributi ricevuti a torto devono essere restituiti o compensati indipendentemen-
 
 te dall’applicazione delle disposizioni penali.
-Art. 39 e 4071
-Art. 4172
-Art. 4273
+Art. 39 e 4073
+Art. 4174
+Art. 4275
 
-Ricerca, diagnosi, vaccini74
+Ricerca, diagnosi, vaccini76
 
 1 La Confederazione:
 
 a.
 
-69
-70
 71
 72
 73
 74
+75
+76
 
 si procura per la ricerca le basi scientifiche necessarie all’applicazione della
 presente legge; può affidare simili compiti a specialisti e istituti che non fanno parte dell’amministrazione federale;
@@ -1093,7 +1095,7 @@ Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 201
 
 Produzione agricola
 
-b.75 gestisce l’Istituto di virologia e di immunologia (IVI) per fini di ricerca e di
+b.77 gestisce l’Istituto di virologia e di immunologia (IVI) per fini di ricerca e di
 diagnosi in materia di epizoozie fortemente contagiose;
 c.
 
@@ -1108,12 +1110,12 @@ e.
 
 può prescrivere determinati metodi di esame per la diagnosi di epizoozie;
 
-f.76
+f.78
 
 può procurarsi vaccini contro le epizoozie e distribuirli gratuitamente o a
 prezzo ridotto;
 
-g.77 può gestire banche di vaccini.
+g.79 può gestire banche di vaccini.
 2 Il Consiglio federale può affidare all’IVI anche altri compiti in materia di lotta
 
 contro le epizoozie.
@@ -1128,9 +1130,9 @@ i compiti d’esecuzione dell’IVI;
 b.
 
 le prestazioni devono essere fornite a un prezzo a copertura dei costi e non
-devono essere scontate mediante ricavi provenienti dall’offerta di base.78
+devono essere scontate mediante ricavi provenienti dall’offerta di base.80
 
-Art. 4379
+Art. 4381
 Art. 44
 
 Casse di assicurazione del bestiame
@@ -1138,11 +1140,11 @@ Casse di assicurazione del bestiame
 Il Consiglio federale stabilisce se e in quale misura sia permesso, nei casi di epizoozie, di completare le indennità cantonali previste nel presente capo mediante prestazioni delle casse di assicurazione del bestiame o di altri istituti assicurativi pubblici o
 privati.
 
-75
-76
 77
 78
 79
+80
+81
 
 16
 
@@ -1165,7 +1167,7 @@ Art. 45
 
 Restituzione
 
-1 Può essere chiesta la restituzione delle indennità indebitamente riscosse.80
+1 Può essere chiesta la restituzione delle indennità indebitamente riscosse.82
 2 Il diritto alla restituzione si prescrive dopo cinque anni da quando gli organi com-
 
 petenti hanno avuto conoscenza della sua causa, ma al più tardi dopo dieci anni da
@@ -1174,7 +1176,7 @@ quando il diritto è sorto. Se esse deriva da un reato, per il quale il diritto 
 
 quando il debitore non può essere oggetto di una esecuzione nella Svizzera.
 
-Va.81 Contributi per l’eliminazione dei sottoprodotti di origine animale
+Va.83 Contributi per l’eliminazione dei sottoprodotti di origine animale
 Art. 45a
 1 In relazione alle misure di eliminazione ordinate in situazioni straordinarie, la
 
@@ -1194,11 +1196,11 @@ attestarlo sulla scorta di contratti ed esibendo le fatture degli stabilimenti d
 5 La somma dei contributi non deve eccedere le entrate provenienti dalla vendita
 
 all’asta dei contingenti doganali per il bestiame da macello e per la carne ai sensi
-dell’articolo 48 della legge del 29 aprile 199882 sull’agricoltura.
+dell’articolo 48 della legge del 29 aprile 199884 sull’agricoltura.
 
-80
-81
 82
+83
+84
 
 Nuovo testo giusta il n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981
 (RU 1980 1776; FF 1980 I 469).
@@ -1212,9 +1214,9 @@ RS 910.1
 
 Produzione agricola
 
-VI. Disposizioni penali83
-Art. 4684
-Art. 4785
+VI. Disposizioni penali85
+Art. 4686
+Art. 4787
 
 Contravvenzioni e delitti
 
@@ -1237,7 +1239,7 @@ prevista nel presente articolo.
 2 Nei casi gravi, la pena è una pena detentiva sino a un anno o una pena pecuniaria.
 3 Se l’autore ha agito per negligenza, la pena è della multa.
 
-Art. 4886
+Art. 4888
 
 Contravvenzioni
 
@@ -1260,7 +1262,7 @@ prevista nel presente articolo.
 
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a 5000 franchi.
 
-Art. 48a87
+Art. 48a89
 
 Infrazioni commesse nell’azienda
 
@@ -1270,11 +1272,11 @@ una società in nome collettivo o in accomandita, di una ditta individuale o di 
 comunità di persone senza personalità giuridica o altrimenti nell’esercizio di incombenze d’affari o di servizio per terze persone, le disposizioni penali si applicano
 alle persone fisiche che l’hanno commessa.
 
-83
-84
 85
 86
 87
+88
+89
 
 18
 
@@ -1307,7 +1309,7 @@ Art. 49
 
 Pagamento delle tasse eluse
 
-L’autore88 può essere, inoltre, condannato al pagamento delle tasse eluse.
+L’autore90 può essere, inoltre, condannato al pagamento delle tasse eluse.
 Art. 50
 
 Aggravamento delle pene
@@ -1318,8 +1320,8 @@ Art. 51
 
 Riserva del Codice penale
 
-Le disposizioni speciali del Codice penale svizzero89 sono riservate.
-Art. 5290
+Le disposizioni speciali del Codice penale svizzero91 sono riservate.
+Art. 5292
 
 Perseguimento penale
 
@@ -1327,7 +1329,7 @@ Perseguimento penale
 2 L’USAV persegue e giudica le infrazioni commesse all’atto dell’importazione, del
 transito e dell’esportazione di animali e di prodotti animali accertate presso i posti
 d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge
-del 18 marzo 200591 sulle dogane o alla legge del 12 giugno 200992 sull’IVA, le
+del 18 marzo 200593 sulle dogane o alla legge del 12 giugno 200994 sull’IVA, le
 infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
 3 Se in caso di importazione, transito ed esportazione di animali e di prodotti animali
 
@@ -1335,13 +1337,13 @@ al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamen
 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale
 delle dogane.
 4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
-2 o 3 e un’infrazione alla legge federale del 16 marzo 201293 sulla circolazione delle
-88
-89
+2 o 3 e un’infrazione alla legge federale del 16 marzo 201295 sulla circolazione delle
 90
 91
 92
 93
+94
+95
 
 Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259). Di detta mod. é tenuto conto in tutto il presente testo.
@@ -1358,28 +1360,28 @@ RS 453
 
 Produzione agricola
 
-specie di fauna e di flora protette, alla legge federale del 16 dicembre 200594 sulla
+specie di fauna e di flora protette, alla legge federale del 16 dicembre 200596 sulla
 protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del
-12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199295 sulle derrate alimentari,
-alla legge del 20 giugno 198696 sulla caccia o alla legge federale del 21 giugno
-199197 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena
-comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
+12 giugno 2009 sull’IVA, alla legge del 20 giugno 201497 sulle derrate alimentari,
+alla legge del 20 giugno 198698 sulla caccia o alla legge federale del 21 giugno
+199199 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena
+comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.100
 
 VII. Disposizioni esecutive, finali e transitorie
 Art. 53
 
 Competenze del Consiglio federale
 
-1 Il Consiglio federale emana le disposizioni esecutive della presente legge.98
+1 Il Consiglio federale emana le disposizioni esecutive della presente legge.101
 1bis Il Consiglio federale disciplina la formazione e la formazione continua delle
-persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.99
+persone che svolgono funzioni nell’ambito dell’esecuzione della presente legge.102
 2 Il Consiglio federale vigila sull’esecuzione della presente legge da parte dei Canto-
 
 ni.
 3 Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle
 
-misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.100
-Art. 53a101
+misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.103
+Art. 53a104
 
 Recepimento di prescrizioni e di norme internazionali armonizzate
 
@@ -1394,35 +1396,40 @@ autorizzare l’USAV ad adeguare aspetti tecnici d’importanza minore alle pres
 
 particolare delle prescrizioni e norme dichiarate applicabili e decidere di rinunciare
 alla traduzione nelle lingue ufficiali.
-
-94
-95
 96
 97
 98
+99
+100
+101
+102
+
+103
+104
+
+20
 
 RS 455
 RS 817.0
 RS 922.0
 RS 923.0
+Nuovo testo giusta il n. II 7 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in
+vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
-99
 Introdotto dal n. I della LF del 16 mar. 2012 (RU 2013 907; FF 2011 6259). Nuovo testo
 giusta il n. 41 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1°
 gen. 2017 (RU 2016 689; FF 2013 3085).
-100 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
+Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
-101 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008 (RU 2008 2269;
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008 (RU 2008 2269;
 FF 2006 5015).
-
-20
 
 916.40
 
 Epizoozie. L
 
-Art. 53b102
+Art. 53b105
 
 Collaborazione internazionale
 
@@ -1441,16 +1448,16 @@ Esecuzione
 
 prescrizioni del Consiglio federale non prevedano deroghe; per quanto concerne
 l’importazione, il transito e l’esportazione di animali e di prodotti animali presso i
-posti d’ispezione frontalieri riconosciuti, essa spetta alla Confederazione.103
+posti d’ispezione frontalieri riconosciuti, essa spetta alla Confederazione.106
 1bis Se sono accertate violazioni delle prescrizioni della presente legge, le autorità
-competenti per l’esecuzione sporgono denuncia penale.104
+competenti per l’esecuzione sporgono denuncia penale.107
 1ter Nei casi poco gravi, l’autorità competente per l’esecuzione può rinunciare a spor-
 
-gere denuncia penale.105
+gere denuncia penale.108
 2 Nessun Cantone può prendere provvedimenti riguardanti il traffico con altri Can-
 
-toni senza il consenso del Dipartimento federale dell’interno (DFI)106.
-Art. 54a107
+toni senza il consenso del Dipartimento federale dell’interno (DFI)109.
+Art. 54a110
 
 Sistema informatico centrale
 
@@ -1468,13 +1475,13 @@ della personalità e profili aziendali.
 
 di richiamo (accesso in linea) alle autorità d’esecuzione nell’adempimento dei loro
 compiti legali.
-102
-103
-104
 105
 106
-
 107
+108
+109
+
+110
 
 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
@@ -1558,9 +1565,9 @@ destinate a coprire le spese cagionate alla Confederazione dall’applicazione d
 presente legge.
 3 I Cantoni riscuotono tasse per i controlli ai fini della sorveglianza dell’effettivo del
 
-bestiame svizzero (art. 57 cpv. 3 lett. c), i quali abbiano dato adito a contestazioni.108
+bestiame svizzero (art. 57 cpv. 3 lett. c), i quali abbiano dato adito a contestazioni.111
 
-108
+111
 
 22
 
@@ -1571,20 +1578,20 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 
 Epizoozie. L
 
-Art. 56a109
+Art. 56a112
 
 Tassa di macellazione
 
 1 Chi conduce al macello animali delle specie bovina, ovina, caprina e suina deve
 
-versare una tassa per ogni animale.110
+versare una tassa per ogni animale.113
 2 Il Consiglio federale determina le tasse tenendo conto del valore di macellazione,
 
 graduandole a seconda della categoria di animali. Disciplina la riscossione.
 3 La Confederazione utilizza il ricavato delle tasse per la prevenzione delle epizoo-
 
-zie.111
-Art. 57112
+zie.114
+Art. 57115
 
 Competenze dell’USAV
 
@@ -1597,7 +1604,7 @@ emanare prescrizioni di durata limitata nel caso in cui dovesse bruscamente
 manifestarsi o minacciasse di estendersi alla Svizzera un’epizoozia che, fino
 a quel momento, non era oggetto di un disciplinamento;
 
-b.113 ordinare provvedimenti temporanei secondo l’articolo 10 capoverso 1 numeri 4 e 6, a livello nazionale o per determinate regioni, se un’epizoozia fortemente contagiosa si manifesta o minaccia di estendersi alla Svizzera.114
+b.116 ordinare provvedimenti temporanei secondo l’articolo 10 capoverso 1 numeri 4 e 6, a livello nazionale o per determinate regioni, se un’epizoozia fortemente contagiosa si manifesta o minaccia di estendersi alla Svizzera.117
 3 L’USAV:
 
 a.
@@ -1605,20 +1612,20 @@ a.
 assume i compiti che gli incombono nel quadro della collaborazione internazionale; segnatamente si occupa di trasmettere le informazioni necessarie,
 assicura l’assistenza amministrativa e partecipa alle ispezioni ufficiali;
 
-b.115 promuove la prevenzione delle epizoozie; può in particolare attuare programmi di riconoscimento precoce e di sorveglianza delle epizoozie;
-c.116 designa ogni anno, d’intesa con i Cantoni, le aziende che devono essere da
+b.118 promuove la prevenzione delle epizoozie; può in particolare attuare programmi di riconoscimento precoce e di sorveglianza delle epizoozie;
+c.119 designa ogni anno, d’intesa con i Cantoni, le aziende che devono essere da
 questi controllate nell’ambito della sorveglianza dell’effettivo del bestiame
 svizzero; fissa i criteri del controllo e prescrive quali informazioni devono
 essergli trasmesse.
 
-109
-110
-111
 112
 113
 114
 115
 116
+117
+118
+119
 
 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° gen. 2014 (RU 2008 2269,
 2013 943; FF 2006 5815).
@@ -1644,7 +1651,7 @@ FF 2003 3930).
 Produzione agricola
 
 4 L’USAV può affidare l’attuazione di programmi di riconoscimento precoce e di
-sorveglianza a terzi. Può versar loro indennità per l’adempimento di tale compito.117
+sorveglianza a terzi. Può versar loro indennità per l’adempimento di tale compito.120
 
 Art. 58
 
@@ -1662,7 +1669,7 @@ cantonali, i Cantoni sono tenuti a emanarle e possono provvedervi per via di ord
 2 Se un Cantone non emana per tempo le disposizioni necessarie, esse saranno
 
 provvisoriamente emanate, in sua vece, dal Consiglio federale.
-Art. 59a118
+Art. 59a121
 
 Sostituzione
 
@@ -1673,7 +1680,7 @@ contro le epizoozie.
 2 L’USAV dispone, in luogo degli organi esecutivi cantonali che non vi hanno
 
 provvisto, le misure necessarie nel singolo caso.
-Art. 59b119
+Art. 59b122
 
 Opposizione
 
@@ -1683,21 +1690,21 @@ Opposizione
 domanda.
 3 Il termine di opposizione è di dieci giorni.
 
-Art. 60120
+Art. 60123
 
 Comunicazione
 
 I Cantoni comunicano le disposizioni d’esecuzione al DFI.
 
-117
+120
 
 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
-118 Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1776;
+121 Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1776;
 FF 1980 I 469).
-119 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
+122 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
-120 Nuovo testo giusta il n. II 53 della LF del 15 dic. 1989 concernente l’approvazione
+123 Nuovo testo giusta il n. II 53 della LF del 15 dic. 1989 concernente l’approvazione
 di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
 (RU 1991 362; FF 1988 II 1149).
 
@@ -1714,35 +1721,35 @@ Entrata in vigore, abrogazione del diritto precedente
 1 Il Consiglio federale stabilisce l’entrata in vigore della presente legge.
 2 Alla stessa data sono abrogate tutte le prescrizioni contrarie a essa, segnatamente la
 
-legge federale del 13 giugno 1917121 sulle misure per combattere le epizoozie e la
-legge federale del 28 settembre 1962122 concernente la lotta contro la tubercolosi dei
+legge federale del 13 giugno 1917124 sulle misure per combattere le epizoozie e la
+legge federale del 28 settembre 1962125 concernente la lotta contro la tubercolosi dei
 bovini.
 3 Le disposizioni abrogate rimangono applicabili ai fatti avvenuti durante la loro
 
 validità.
-Art. 62123
-Art. 62a124
+Art. 62126
+Art. 62a127
 
 Disposizione di coordinamento
 
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo
-2012125 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
+2012128 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
 modifica del 16 marzo 2012 della LFE, alla seconda di queste entrate in vigore o in
 caso di entrata in vigore simultanea delle due leggi, l’articolo 52 LFE sarà modificato come segue:
-...126
+...129
 Data dell’entrata in vigore:
-art. 53 cpv. 1: 1° gennaio 1967127
-le altre disposizioni: 1° gennaio 1968128
-
-121
-122
-123
+art. 53 cpv. 1: 1° gennaio 1967130
+le altre disposizioni: 1° gennaio 1968131
 
 124
 125
 126
+
 127
 128
+129
+130
+131
 
 [CS 9 264; RU 1950 II 1493 art. 12 cpv. 2 1527, 1954 455 n. I 1 857 art. 1 cpv. 1,
 1956 142 art. 1 1299, 1959 622]
