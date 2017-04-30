@@ -2,1833 +2,998 @@
 jurisdiction: "CH"
 sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
-title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
+title: "Federal Act of 4 October 1991 on the Federal Institutes of Technology (ETH Act)"
 lang: "en"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20170201/en/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20170201-en-pdf-a.pdf"
-format: "pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20170501/en/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20170501-en-xml-1.xml"
+format: "akn"
 ---
 
 414.110
-English is not an official language of the Swiss Confederation. This translation is
-provided for information purposes only and has no legal force.
 
-Federal Act
-on the Federal Institutes of Technology
-(FIT Act)
-of 4 October 1991 (Status as of 1 February 2017)
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
+
+Federal Act<br>on the Federal Institutes of Technology
+
+(ETH Act)
+
+of 4 October 1991 (Status as of 1 May 2017)
 
 The Federal Assembly of the Swiss Confederation,
-based on Articles 63a paragraph 1 and 64 paragraph 3 of the Federal Constitution1,
-and having considered the Dispatch of the Federal Council dated 14 December
-19872,3
+
+based on Articles 63*a* paragraph 1 and 64 paragraph 3 of the Federal Constitution[^1], and having considered the Dispatch of the Federal Council dated <br>14 December 1987[^2],[^3]
+
 decrees:
 
-Chapter 1
+# Chapter 1 General Provisions
 
-General Provisions
+###### Art. 1 Scope
 
-Art. 1
+<sup>1</sup>
 
-Scope
+This Act applies to the Federal Institutes of Technology Domain (ETH Domain) comprising the following:
 
-1 This Act applies to the domain of the Federal Institutes of Technology (FIT Do-
+- a. the Federal Institute of Technology Zurich (ETHZ);
+- b. the Federal Institute of Technology Lausanne (EPFL);
+- c.[^4] four research institutes (EMPA, EAWAG, PSI and WSL).
 
-main) comprising the following:
-a.
+<sup>2</sup> These institutions are subject to federal control.
 
-Federal Institute of Technology Zurich (ETHZ);
+###### Art. 2 Purpose
 
-b.
+<sup>1</sup>
 
-Federal Institute of Technology Lausanne (EPFL);
+The two federal institutes of technology and the four research institutes within the ETH Domain shall:
 
-c.4 affiliated research institutes.
-2 These institutions are subject to federal control.
+- a. educate students and specialists in scientific and technical fields and ensure continuing education and training;
+- b. expand scientific knowledge through research;
+- c. support junior scientific staff;
+- d. provide scientific and technical services;
+- e.<sup>[^5]</sup> ensure a dialogue with the public;
+- f.<sup>[^6]</sup> exploit their research findings.
 
-Art. 2
+<sup>2</sup> They shall take account of Switzerland’s needs.
 
-Purpose
+<sup>3</sup> They shall discharge their remit at an internationally recognised level and encourage international cooperation.
 
-1 The role of the two federal institutes of technology (FITs) and their affiliated
+<sup>4</sup> The guiding principles for teaching and research are respect for human dignity, responsibility in the use of natural resources and the environment together with an evaluation of the consequences of technological applications.
 
-research institutes shall be:
-a.
+###### Art. 3 Cooperation and coordination
 
-to educate students and specialists in scientific and technical fields and ensure continuing education and training;
+<sup>1</sup> The two federal institutes of technology and the four research institutes within the ETH Domain shall work with other domestic and foreign education and research institutions. They shall encourage the exchange of students and scientists and the mutual recognition of studies and qualifications.
 
-AS 1993 210
-1
-SR 101
-2
-BBl 1988 I 741
-3
-Amended by No. I of the Federal Act of 17 June 2011, in force since 15 Nov. 2011
-(AS 2011 4789; BBl 2011 757).
-4
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+<sup>2</sup> For this purpose, they may sign agreements under public and private law.
 
-1
+<sup>3</sup> They shall coordinate their activities and within the scope of federal legislation shall contribute to coordination of the Swiss higher education sector and research activities. They shall take part in the coordination of higher education policies at national level and share tasks in particularly cost-intensive areas.[^7]
 
-414.110
+<sup>4</sup> The two federal institutes of technology shall notify the Swiss Conference of Higher Education Institutions of their average teaching costs per student.[^8]
 
-Universities
+###### Art. 3a[^9] Cooperation with third parties
 
-b.
+The two federal institutes of technology and the four research institutes within the ETH Domain may set up or hold shares in companies or cooperate in other ways with third parties in pursuit of their remit within the scope of the strategic objectives set by the Federal Council for the ETH Domain and the instructions given by the ETH Board.
 
-to expand scientific knowledge through research;
+###### Art. 4[^10] Structure and autonomy of the ETH Domain
 
-c.
+<sup>1</sup> The ETH Domain shall report to the Federal Department of Economic Affairs, Education and Research (EAER)[^11]. The ETH Domain is independent in the way it regulates its affairs, subject to compliance with this Act.
 
-to foster junior scientific staff;
+<sup>2</sup> The ETH Board is the strategic management body of the ETH Domain.
 
-d.
+<sup>3</sup> The two federal institutes of technology and the four research institutes within the ETH Domain shall fulfil those responsibilities not expressly assigned to the ETH Board.
 
-to provide scientific and technical services;
+###### Art. 4a[^12] Insurance number for old-age and survivors’ insurance
 
-e.5 to ensure a dialogue with the public;
-f.6
+For the purposes of discharging their statutory responsibilities, the institutions specified in Article 1.1 may systematically use individual insurance numbers of the old-age and survivors’ insurance scheme in accordance with the provisions of the Federal Act of 20 December 1946[^13] on the Old-Age and Survivors’ Insurance.
 
-to exploit their research findings.
+# Chapter 2 Federal Institutes of Technology
 
-2 They shall take account of the needs of Switzerland.
-3 They shall discharge their remit at an internationally recognised level and encour-
+## Section 1 Status and Duties of the Federal Institutes of Technology
 
-age international cooperation.
-4 The guiding principles for teaching and research are respect for the dignity of man,
+###### Art. 5 Autonomy
 
-responsibility in the use of natural resources and the environment together with an
-evaluation of the consequences of technological applications.
-Art. 3
+<sup>1</sup> ETHZ and EPFL are autonomous public-law institutions established by the Confederation and have their own legal personality.
 
-Cooperation and coordination
+<sup>2</sup> Each is independent in the regulation and administration of its affairs. Each has equal status and the individual characteristics of each shall remain intact.
 
-1 The two FITs and their affiliated research institutes shall work with other domestic
+<sup>3</sup> They shall enjoy freedom in terms of teaching, learning and research.
 
-and foreign education and research institutions. They shall encourage the exchange
-of students and scientists and the mutual recognition of periods of study and qualifications.
-2 For this purpose, they may sign agreements under public and private law.
-3 They shall coordinate their activities and participate in efforts at a national level
+<sup>4</sup> …[^14]
 
-with regard to coordination and planning and in accordance with legislation on
-support for universities and research. They shall take part in the coordination of
-higher education policies at national level and share tasks in particularly costintensive areas.7
-4 FITs shall notify the Swiss Conference of Higher Education Institutions of their
+###### Art. 6 General objectives
 
-average teaching costs per student.8
-Art. 3a9
+The two federal institutes of technology shall prepare their students to carry out independent work using scientific methods. They shall encourage cross-disciplinary thinking, personal initiative and a willingness to continue in education and training.
 
-Cooperation with third parties
+###### Art. 7 Scientific disciplines
 
-The two FITs and their affiliated research institutes may set up or hold shares in
-companies or cooperate in other ways with third parties in order to discharge their
+<sup>1</sup> The two federal institutes of technology shall teach and conduct research in engineering sciences, natural sciences, architecture, mathematics and related disciplines.
 
-5
-6
-7
-8
-9
+<sup>2</sup> They shall integrate the humanities and social sciences into their activities.
 
-2
+<sup>3</sup> They shall encourage cross-disciplinary teaching and research.
 
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since
-1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Inserted by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since
-1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-Inserted by No. I of the Federal Act of 21 March 2003 (AS 2003 4265; BBl 2002 3465).
-Amended by No. 1.2 of the Federal Act of 17 June 2005 on the 2004 Budgetary Relief
-Programme, in force since 1 Jan. 2006 (AS 2005 5427; BBl 2005 759).
+###### Art. 8 Teaching
 
-414.110
+<sup>1</sup>
 
-ETH Act
+The two federal institutes of technology shall discharge their teaching duties in particular by:
 
-remit subject to compliance with their public service agreement and directives from
-the FIT Board.
-Art. 410
+- a.[^15] educating students in specialist studies at university level leading to academic titles;
+- b. offering the opportunity for doctorates;
+- c. providing postgraduate courses and other continuing education;
+- d. organising special courses;
+- e. offering courses for those returning to the employment market.
 
-Structure and autonomy of the FIT Domain
+<sup>2</sup> In order to do this, they shall rely in particular on the research work of the teaching staff.[^16]
 
-1 The FIT Domain shall report to the Federal Department of Economic Affairs,
+###### Art. 9 Research
 
-Education and Research (EAER)11. The FIT Domain is independent in the way it
-regulates its affairs subject to compliance with this Act.
-2 The FIT Board is the strategic management body of the FIT Domain.
-3 The two FITs and their affiliated research institutes shall fulfil those responsibili-
+<sup>1</sup>
 
-ties not expressly assigned to the FIT Board.
-Art. 4a12
+The two federal institutes of technology shall discharge their research duties by:
 
-Insurance number for old-age and survivors’ insurance
+- a. conducting scientific studies;
+- b. participating in national and international research projects.
 
-The institutions specified in Article 1.1 may use individual insurance numbers for
-the old-age and survivors’ insurance in accordance with the provisions of the Federal
-Act of 20 December 194613 on the Old-Age and Survivors’ Insurance in a systematic
-way for the purposes of discharging their statutory responsibilities.
+<sup>2</sup> They shall take account of the needs of teaching.
 
-Chapter 2
-Section 1
+###### Art. 10 Services
 
-Federal Institutes of Technology
-Status and Duties of the FITs
+<sup>1</sup> The two federal institutes of technology may take on teaching and research assignments and render other services provided they are compatible with their primary responsibilities in teaching and research.
 
-Art. 5
+<sup>2</sup> If services can be provided equally well by the private sector, the two federal institutes of technology shall not distort competition.
 
-Autonomy
+###### Art. 10a[^17] Quality assurance
 
-1 ETH Zurich and EPF Lausanne are autonomous federal institutions established
+<sup>1</sup> The two federal institutes of technology shall review the quality of teaching, research and services at regular intervals and are responsible for sustainably maintaining and improving quality.
 
-under public law and with their own legal personality.
-2 Each is independent in the regulation and administration of its affairs. Each has
+<sup>2</sup> They shall create and operate a quality assurance system under Article 27 of the Higher Education Act of 30 September 2011[^18].
 
-equal status and the individual characteristics of each shall remain intact.
-3 They shall enjoy freedom in terms of teaching, learning and research.
-4 …14
+<sup>3</sup> They shall obtain institutional accreditation.
 
-10
-11
+###### Art. 11 Social and cultural services
 
-12
+<sup>1</sup> The two federal institutes of technology shall establish social and cultural services for the benefit of their members or participate in existing services. They shall introduce measures to facilitate childcare.[^19]
 
-13
-14
+<sup>2</sup> They may grant scholarships or loans.
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Term in accordance with No I 9 of the Ordinance of 15 June 2012 (Reorganisation of the
-Departments), in force since 1. Jan. 2013 (AS 2012 3655). This amendment has been
-made throughout the text.
-Inserted by Annex No. 3 of Federal Act of 23 June 2006 (New insurance number for oldage and survivors’ insurance) in force since 1 December 2007 (AS 2007 5259;
-BBl 2006 501).
-SR 831.10
-Repealed by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+<sup>3</sup> They shall encourage university sport.[^20]
 
-3
+###### Art. 12 Languages
 
-414.110
-Art. 6
+<sup>1</sup> The two federal institutes of technology shall provide instruction in German, French and Italian and, depending on usage in teaching and research, English as well.[^21]
 
-Universities
+<sup>2</sup> The Executive Board may authorise other languages of instruction.
 
-General objectives
+<sup>3</sup> The two federal institutes of technology shall support Swiss national languages and encourage the understanding of associated cultural values.
 
-The two FITs shall equip their students to carry out independent work using scientific methods. They shall encourage cross-disciplinary thinking, personal initiative
-and a willingness to continue in education and training.
-Art. 7
+## Section 2 Federal Institutes of Technology Members and Activities
 
-Scientific disciplines
+###### Art. 13 Definition of member
 
-1 The two FITs shall teach and conduct research in engineering sciences, natural
+<sup>1</sup>
 
-sciences, architecture, mathematics and related disciplines.
-2 They shall integrate the humanities and social sciences into their activities.
-3 They shall encourage cross-disciplinary teaching and research.
+The following are members of the federal institutes of technology:
 
-Art. 8
+- a.[^22] teaching staff (full professors, associate professors, assistant professors, *Pr**i**vatdozenten*, *maîtres d’enseignement et de recherche* and lecturers);
+- b. assistants, scientific staff and doctoral students;
+- c. students and “auditors” admitted to lectures;
+- d. administrative and technical staff.
 
-Teaching
+<sup>2</sup> The ETH Board may specify other categories of teaching staff.[^23]
 
-1 The two FITs shall discharge their teaching duties in particular by:
+###### Art. 14[^24] Teaching staff
 
-a.15 educating students in specialist studies at university level leading to academic titles;
-b.
+<sup>1</sup> Teaching staff shall teach and carry out research independently and on their own authority within the scope of their teaching and research mandate.
 
-offering the opportunity for doctorates;
+<sup>2</sup> At the proposal of either of the two federal institutes of technology, the ETH Board shall appoint full and associate professors and assign their teaching and research fields.
 
-c.
+<sup>3</sup> At the proposal of either of the two federal institutes of technology, the ETH Board shall appoint assistant professors for a maximum of four years. It may reappoint them for one further period of four years. Their employment may be terminated subject to due notice.
 
-providing postgraduate courses and other continuing education;
+<sup>4</sup> The Executive Board shall award the status of *venia legendi* and appoint *maîtres d’enseignement et de recherche* and lecturers.
 
-d.
+###### Art. 15 Assistants[^25]
 
-organising special courses;
+<sup>1</sup> The Executive Board shall employ assistants to perform teaching and research duties for temporary periods. The assistants shall have the opportunity to continue their education through research or attending courses.
 
-e.
+<sup>2</sup> and <sup>3</sup>…[^26]
 
-offering courses for those returning to the employment market.
+###### Art. 16[^27] Admission
 
-2 In order to do this, they shall rely in particular on the research work of the teaching
+<sup>1</sup>
 
-staff.16
-Art. 9
+The following shall be admitted as students in the 1<sup>st</sup> semester of the Bachelor’s degree cycle:
 
-Research
+- a. those with a federal or federally recognised baccalaureate or an equivalent qualification from a Swiss or Liechtenstein baccalaureate school;
+- b. those with another qualification recognised by the Executive Board;
+- c. those with a degree from a Swiss university of applied sciences; or
+- d. those who have passed an entrance examination.
 
-1 The two FITs shall discharge their research duties by:
+<sup>2</sup>
 
-a.
+The Executive Board shall establish the admission requirements and procedure for:
 
-conducting scientific studies;
+- a. entry to a higher semester of the Bachelor’s degree cycle;
+- b. the Master’s degree cycle;
+- c. doctoral studies;
+- d. advanced studies programmes;
+- e. attendance of lectures without awarding of credits.
 
-b.
+###### Art. 16a[^28] Limits on admission[^29]
 
-participating in national and international research projects.
+<sup>1</sup> The ETH Board may, at the request of the Executive Board, limit admission to the Bachelor’s degree cycle or to the Master’s cycle for students holding foreign qualifications if there is insufficient capacity. The limits may apply to specific fields of study or to the total number of study places available at the federal institute of technology.[^30]
 
-2 They shall take account of the needs of teaching.
+<sup>2</sup> The ETH Board may, at the request of the Executive Board, impose limits on admission for all students applying for a preparatory course for a Master’s cycle in medicine.[^31]
 
-Art. 10
+<sup>3</sup> Decisions of the ETH Board are published in the Federal Gazette.
 
-Services
+<sup>4</sup> If admission is limited, then candidates shall be admitted on the basis of their aptitude.
 
-1 The two FITs may take on teaching and research assignments and render other
+<sup>5</sup> The Executive Board shall establish the admission requirements and procedure.
 
-services provided they are compatible with their primary responsibilities in teaching
-and research.
+###### Art. 17[^32] Terms of employment
 
-15
-16
+<sup>1</sup> The Federal Council shall regulate the terms of employment and occupational pension scheme of the full-time members of the ETH Board, the ETHZ President, the EPFL President and the Director of each of the four research institutes within the ETH Domain in accordance with the Federal Personnel Act of 24 March 2000[^33] and the Federal Act of 23 June 2000[^34] on the Federal Pension Fund.
 
-4
+<sup>1bis</sup> The other members of the ETH Board have a public-law contractual relationship with the Federal Government. The Federal Council determines the compensation and the other terms of the contract.[^35]
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465)
+<sup>2</sup> The terms of employment for staff are based on the Federal Personnel Act of 24 March 2000, unless otherwise stipulated in this Act.
 
-414.110
+<sup>3</sup> If required by the specific needs of teaching and research and subject to compliance with Article 6 paragraph 5 of the Federal Personnel Act of 24 March 2000, the ETH Board may issue rules under private law regulating the terms of employment of professors; these rules require the approval of the Federal Council.
 
-ETH Act
+<sup>4</sup> In exceptional and justifiable cases, the ETH Board may approve the appointment of professors above the age limit specified in Article 21 of the Federal Act of 20 December 1946[^36] on the Old-Age and Survivors’ Insurance.
 
-2 If services can be provided equally well by the private sector, the two FITs shall
+<sup>5</sup> Staff are insured with the Federal Pension Fund (PUBLICA). Within the ETH Domain, the ETH Board is the employer as defined in the PUBLICA Act of 20 December 2006[^37].[^38]
 
-not distort competition.
-Art. 10a17
+###### Art. 17a[^39] Teaching Assignments
 
-Quality assurance
+<sup>1</sup> External lecturers shall be employed on the basis of an employment contract in accordance with the Swiss Code of Obligations[^40] unless agreed otherwise.
 
-1 The two FITs shall review the quality of teaching, research and services at regular
+<sup>2</sup> The employment contract may be established for a series of fixed terms, each of limited duration. However, the total period of employment may not exceed five years. If this five-year period is exceeded, the employment contract shall be regarded as one of unlimited duration.
 
-intervals are responsible for sustainably maintaining and improving quality.
-2 They shall create and operate a quality assurance system under Article 27 of the
+<sup>3</sup> The two federal institutes of technology and the four research institutes within the ETH Domain shall regulate the remuneration payable for teaching assignments.
 
-Higher Education Act of 30 September 201118.
-3 They shall obtain institutional accreditation.
+###### Art. 17b[^41] Duration of employment
 
-Art. 11
+<sup>1</sup> Employment shall be for an unlimited duration unless a limited period is indicated on the employment contract.
 
-Social and cultural services
+<sup>2</sup>
 
-1 The two FITs shall establish social and cultural services for the benefit of their
+Limited-term employment may be renewed several times for:
 
-members or participate in existing services. They shall introduce measures to facilitate child care.19
-2 They may grant scholarships or loans.
-3 They shall encourage university sport.20
+- a. assistant professors within a maximum period of eight years;
+- b. assistants, senior assistants and other employees carrying out a similar function within a maximum period of six years; if an assistant is promoted to a senior assistant position, the years spent working as an assistant are not taken into account;
+- c. employees hired to work on teaching and research projects as well as persons hired to work on third party-funded projects, within a maximum period of nine years;
+- d. all other employees within a maximum period of five years.
 
-Art. 12
-
-Languages
-
-1 The two FITs shall provide instruction in German, French and Italian and, depend-
-
-ing on usage in teaching and research English as well.21
-2 The Executive Board may authorise other languages of instruction.
-3 The two FITs shall foster national languages and encourage the understanding of
-
-associated cultural values.
-
-Section 2
-
-FIT Members and their Activities
-
-Art. 13
-
-Definition of member
-
-1 The following are members of the FITs:
-
-a.22 teaching staff (full professors, associate professors, assistant professors, private docents, maîtres d’enseignment et de recherche and lecturers);
-17
-
-18
-19
-20
-21
-
-Inserted by No. I of the Federal Act of 21 March 2003 (AS 2003 4265; BBl 2002 3465).
-Amended by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since 1
-Jan. 2015 (AS 2014 4103; BBl 2009 4561)
-SR 414.20
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-
-5
-
-414.110
-
-Universities
-
-b.
-
-assistants, scientific staff and doctoral students;
-
-c.
-
-students and “auditors” admitted to lectures;
-
-d.
-
-administrative and technical staff.
-
-2 The FIT Board may specify other categories of teaching staff.23
-
-Art. 1424
-
-Teaching staff
-
-1 Teaching staff shall teach and carry out research independently and on their own
-
-authority within the scope of their teaching and research mandate.
-2 At the request of either of the two FITs, the FIT Board shall appoint full and asso-
-
-ciate professors and define their teaching and research fields.
-3 At the request of either of the two FITs, the FIT Board shall appoint assistant
-
-professors for a maximum of four years. It may reappointment them for one further
-period of four years. Their employment may be terminated subject to due notice.
-4 The Executive Board shall award the status of venia legendi and appoint maîtres
-
-d’enseignment et de recherche and lecturers.
-Art. 15
-
-Assistants25
-
-1 The Executive Board shall employ assistants to perform teaching and research
-
-duties for temporary periods. The assistants shall have the opportunity to continue
-their education through research or attending courses.
-2 and 3…26
-
-Art. 1627
-
-Admission
-
-1 The following shall be admitted as students in the 1st semester of the Bachelor’s
-
-degree cycle:
-
-22
-23
-24
-25
-26
-27
-
-6
-
-a.
-
-those with a federal or federally recognised baccalaureate or an equivalent
-qualification from a Swiss or Liechtenstein baccalaureate school;
-
-b.
-
-those with another qualification recognised by the Executive Board;
-
-c.
-
-those with a degree from a Swiss university of applied sciences or
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465)
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Repealed by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 15 Feb. 2013
-(AS 2013 389; BBl 2012 3099).
-
-414.110
-
-ETH Act
-
-d.
-
-those who have passed an entrance examination.
-
-2 The Executive Board shall establish the admission requirements and procedure for:
-
-a.
-
-entry to a higher semester of the Bachelor’s degree cycle;
-
-b.
-
-the Master’s degree cycle;
-
-c.
-
-doctoral studies;
-
-d.
-
-advanced studies programmes; and
-
-e.
-
-attendance of lectures without awarding of credits.
-
-Art. 16a28
-
-Limits on admission29
-
-1 The FIT Board may, at the request of the Executive Board, limit admission to the
-
-Bachelor’s degree cycle or to the Master’s cycle for students holding foreign qualifications if there is insufficient capacity.The limits may apply to specific fields of
-study or to the total number of study places available at the federal institute of technology.30
-2 The FIT Board may, at the request of the Executive Board, impose limits on admis-
-
-sion for all students applying for preparatory course for a Master’s cycle in medicine.31
-3 Decisions of the FIT Board are published in the Federal Gazette.
-4 If admission is limited, then candidates shall be admitted on the basis of their
-
-aptitude.
-5 The Executive Board shall establish the admission requirements and procedure.
-
-Art. 1732
-
-Terms of employment
-
-1 The Federal Council shall regulate the terms of employment and occupational
-
-pension scheme of full-time members of the FIT Board, the President of ETHZ, the
-President of EPFL and Directors of affiliated research institutes in accordance with
-the Federal Personnel Act of 24 March 200033 and the Federal Act of 23 June 200034
-on the Federal Pension Fund.
-
-28
-29
-30
-31
-32
-33
-34
-
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 15 Feb. 2013
-(AS 2013 389; BBl 2012 3099).
-Amended by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
-(AS 2017 151; BBl 2016 3089).
-Amended by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
-(AS 2017 151; BBl 2016 3089).
-Amended by No I of the Federal Act of 30 Sept. 2016, in force since 1 Feb. 2017
-(AS 2017 151; BBl 2016 3089).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-SR 172.220.1
-[AS 2001 707, 2004 5265, 2006 2197 Annex No 13, 2007 2821. AS 2007 2239 Art. 27].
-Now see the PUBLICA Act of 20 Dec. 2006 (SR 172.222.1).
-
-7
-
-414.110
-
-Universities
-
-2 The terms of employment for staff are based on the Federal Personnel Act of 24
-
-March 2000, unless otherwise stipulated in this Act.
-3 If required by the specific needs of teaching and research and subject to compliance
-
-with Article 6 paragraph 5 of the Federal Personnel Act of 24 March 2000, the FIT
-Board may issue rules under private law regulating the terms of employment of
-professors; these rules require the approval of the Federal Council.
-4 In exceptional and justifiable cases, the FIT Board may approve the appointment of
-
-professors above the age limit specified in Article 21 of the Federal Act of 20 December 194635on the Old-Age and Survivors’ Insurance.
-5 Staff are insured with the Federal Pension Fund (PUBLICA). Within the FIT
-
-Domain, the FIT Board is the employer as defined in the PUBLICA Act of 20 December 200636.37
-Art. 17a38
-
-Teaching Assignments
-
-1 External lecturers shall be employed on the basis of an employment contract in
-
-accordance with the Swiss Code of Obligations39 unless agreed otherwise.
-2 The employment contract may be concluded for a series of fixed terms, each of
-
-limited duration. However, the total period of employment may not exceed five
-years. If this five-year period is exceeded, the employment contract shall be regarded
-as one of unlimited duration.
-3 The two FITs and their affiliated research institutes shall regulate the remuneration
-
-payable for teaching assignments.
-Art. 17b40
-
-Duration of employment
-
-1 Employment shall be for an unlimited duration unless a limited period is indicated
-
-on the employment contract.
-2 Employment may be renewed for a limited period for:
-
-35
-36
-37
-38
-39
-40
-
-8
-
-a.
-
-assistant professors for a maximum of eight years;
-
-b.
-
-assistants, senior assistants and other employees carrying out a similar function for a maximum period of six years; if an assistant is promoted to a senior
-assistant position, the years spent working as an assistant are not taken into
-account;
-
-SR 831.10
-SR 172.222.1
-Amended by Annex No 2 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-Inserted by No. I of the Federal Act of 5 October 2007, in force since 1 Aug. 2008
-(AS 2008 431; BBl 2007 1223).
-SR 220
-Inserted by Annex No 2 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-
-414.110
-
-ETH Act
-
-c.
-
-employees hired to work on teaching and research projects as well as persons
-hired to work on third party-funded projects, for a maximum period of nine
-years;
-
-d.
-
-all other employees for a maximum period of five years.
-
-Art. 1841
-
-Scientific publications
+###### Art. 18[^42] Scientific publications
 
 Scientific publications must list all those who have made a scientific contribution.
-Art. 19
 
-Academic titles, venia legendi and certificates
+###### Art. 19 Academic titles, venia legendi and certificates
 
-1 The two FITs shall confer:
+<sup>1</sup>
 
-a.
+The two federal institutes of technology shall confer:
 
-diplomas;
+- a. *Diplome*;
+- a<sup><sub>bis</sub></sup>.[^43] Bachelor’s and Master’s degrees;
+- b. doctorates;
+- c. *venia legendi.*
 
-abis.42 bachelor and master degrees;
-b.
+<sup>2</sup> The ETH Board may create other academic titles.
 
-doctorates;
+<sup>3</sup> The two federal institutes of technology may issue references and certificates.
 
-c.
+###### Art. 20 Titular professors and honorary doctors
 
-venia legendi.
+<sup>1</sup> The ETH Board may confer the title of professor on private docents, maîtres d’enseignement et de recherche and lecturers of particular merit.[^44]
 
-2 The FIT Board may create other academic titles.
-3 The two FITs may issue references and certificates.
+<sup>2</sup> The two federal institutes of technology may confer the title of honorary doctor on persons who have rendered particular service to science.
 
-Art. 20
+## Section 3[^45] Scientific Integrity and Good Scientific Practice
 
-Titular professors and honorary doctors
+###### Art. 20a Rules, procedures and penalties
 
-1 The
+<sup>1</sup> The two federal institutes of technology and four research institutes within the ETH Domain shall establish binding rules of scientific integrity and good scientific practice for their members.
 
-FIT Board may confer the title of professor on private docents, maîtres
-d’enseignement et de recherche and lecturers of particular merit.43
+<sup>2</sup> They shall determine the procedure for suspected non-compliance with these rules
 
-2 The two FITs may confer the title of honorary doctor on persons who have ren-
+<sup>3</sup> Penalties for non-compliance with these rules are governed by the provisions of personnel law and provisions on the revocation of academic titles.
 
-dered particular service to science.
+###### Art. 20b Provision and obtaining of information
 
-Chapter 3
+<sup>1</sup>
 
-Affiliated Research Institutes
+Bodies of Swiss or foreign higher education institutions, research institutes and research funding institutions responsible for detecting and sanctioning scientific misconduct may submit a specific written request in individual cases to the ETH Board, the two federal institutes of technology and four research institutes within the ETH Domain for information on the following:
 
-Art. 21
+- a. if their members have failed to comply with the rules of scientific integrity and good scientific practice or where there is a well-founded suspicion of such a failure to comply;
+- b. the penalties imposed on the persons concerned.
 
-Autonomy and duties
+<sup>2</sup> For their part, the ETH Board, the two federal institutes of technology and four research institutes within the ETH Domain may request information from the competent institutions concerning incidences of non-compliance with these rules or a well-founded suspicion of such non-compliance by their member or members of other institutions with which they maintain or wish to enter into research partnerships.
 
-1 Research institutes are autonomous bodies of the Confederation established under
+<sup>3</sup> Information may no longer be provided or obtained five years after the ETH Board, the two federal institutes of technology or institute within the ETH Domain has become aware of a suspected non-compliance with the rules. This limitation period shall be interrupted by any investigation. The absolute limitation period is ten years.
 
-public law and with their own legal persona.
-2 They shall conduct research within their specified field and render scientific and
+###### Art. 20c Notification given to person concerned
 
-technical services.
-3 In as much as they are able, research institutes shall be available to universities for
+<sup>1</sup>
 
-the purpose of teaching and research.
-41
-42
-43
+The ETH Board, the two federal institutes of technology or the given institute within the ETH Domain shall give written notice to the person whom the information being provided or obtained concerns, at the latest when the information is provided or obtained, of the following:
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+- a. to whom the information is given or from whom it is obtained;
+- b. the purpose for which the information is provided or obtained.
 
-9
+<sup>2</sup> The ETH Board, the two federal institutes of technology or the given institute within the ETH Domain may refuse, restrict or postpone the provision of information regarding the person in question if the information could hamper criminal proceedings.
 
-414.110
-Art. 2244
+<sup>3</sup> If the reason for the refusal, restriction or postponement ceases to apply, then the person concerned must be notified immediately, unless this is not possible or only possible with undue effort.
 
-Universities
+# Chapter 3 Research Institutes within the ETH Domain
 
-Establishment and closure
+###### Art. 21 Autonomy and duties
 
-Research institutes may be established or closed by Federal Assembly ordinance.
-Art. 23
+<sup>1</sup> The four research institutes within the ETH Domain (EMPA, EAWAG, PSI and WSL) are autonomous public-law entities established by the Confederation and have their own legal personality.
 
-Applicable law
+<sup>2</sup> They shall conduct research within their specified field and provide scientific and technical services.
 
-In the absence of any separate statutory provision relating to affiliated research
-institutes, the provisions relating to the two FITs shall apply analogously.
+<sup>3</sup> To the extent of their capacities, the four research institutes within the ETH Domain shall make themselves available to higher education institutions for the purpose of teaching and research.
 
-Chapter 4
-Section 1
+###### Art. 22[^46] Establishment and closure
 
-Organisation
-FIT Board
+Research institutes within the ETH Domain may be established or closed by Federal Assembly ordinance.
 
-Art. 2445
+###### Art. 23 Applicable law
 
-Composition
+In the absence of any separate statutory provision relating to the four research institutes within the ETH Domain, the provisions relating to the two federal institutes of technology apply analogously.
 
-1 The Federal Council shall elect the following members of the FIT Board for a term
+# Chapter 4 Organisation
 
-of four years:
-a.
+## Section 1 ETH Board
 
-the President;
+###### Art. 24[^47] Composition, election and dismissal[^48]
 
-b.
+<sup>1</sup>
 
-the Vice-President;
+The Federal Council shall elect the following members of the ETH Board for a term of four years:
 
-c.
+- a. the President;
+- b. the Vice-President;
+- c. a director of a research institute within ETH Domain;
+- d. a member nominated by the ETHZ and EPFL Assemblies;
+- e. five other members.
 
-a director from a Research Institute;
+<sup>2</sup> Re-election is permitted.
 
-d.
+<sup>3</sup> The ETHZ President and the EPFL President are *ex officio*members of the ETH Board.
 
-a member nominated by the ETHZ and EPFL Senates;
+<sup>4</sup> The Federal Council may dismiss members of the ETH Board for good cause during their term of office.[^49]
 
-e.
+###### Art. 24a[^50] Committees
 
-five other members.
+The ETH Board may form committees.
 
-2 Re-election is permitted.
-3 The President of ETHZ and EPFL are ex officio members of the FIT Board.
-4 The FIT Board may set up committees.
+###### Art. 24b[^51] Duty of diligence and loyalty
 
-Art. 25
+<sup>1</sup> The members of the ETH Board shall carry out their tasks and duties with all due diligence and act in good faith to safeguard the interests of the ETH Domain.
 
-Duties
+<sup>2</sup> The ETH Board shall take organisational measures to protect the interests of the ETH Domain and prevent conflicts of interest.
 
-1 The FIT Board shall:
+###### Art. 24c[^52] Disclosure of vested interests
 
-a.
+<sup>1</sup> The members of the ETH Board shall disclose their vested interests before their election.
 
-define the strategy of the FIT Domain within the scope of its performance
-mandate;
+<sup>2</sup> They shall immediately report changes in their vested interests to the EAER and the ETH Board.
 
-b.
+<sup>3</sup> If a vested interest is incompatible with membership on the ETH Board and the member retains the vested interest, then the EAER shall submit a request to the Federal Council for dismissal of that member.
 
-represent the FIT Domain in dealings with federal authorities;
+<sup>4</sup> The ETH Board shall provide information about the vested interests of its members in its annual report.
 
-c.
+###### Art. 25 Duties
 
-issue rules and regulations on the financial control process and carry out strategic financial controls;
+<sup>1</sup>
 
-d.
+The ETH Board shall:
 
-approve the development plans for the FIT Domain and monitor their implementation;
+- a.[^53] establish the strategy of the ETH Domain within the scope of the strategic objectives of the Federal Council;
+- b. represent the ETH Domain in dealings with federal authorities;
+- c. issue rules and regulations on the control process and carry out strategic control tasks;
+- d. approve the development plans for the ETH Domain and monitor their implementation;
+- e.[^54] carry out recruitment and elections falling under its responsibility;
+- f. supervise the ETH Domain;
+- g.[^55] be responsible for coordination and planning in accordance with the Higher Education Act of 30 September 2011[^56];
+- h. issue its own rules of procedure;
+- i. discharge other tasks assigned to it by virtue of this Act.[^57]
 
-e.46 carry out recruitment and elections falling under its responsibility;
-44
-45
+<sup>2</sup> The ETH Board shall submit applications and proposals to the WBF on matters relating to the ETH Domain. If the WBF plans to deviate from proposals submitted by the ETH Board or if it presents its own proposals, it shall consult the ETH Board.
 
-10
+<sup>3</sup> The ETH Board shall inform the two federal institutes of technology and the four research institutes within the ETH Domain of issues relating to them.
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+###### Art. 26[^58] President of the ETH Board
 
-414.110
+<sup>1</sup> The President of the ETH Board shall direct the activities of the ETH Board and take decisions assigned to the President under the rules of procedure.
 
-ETH Act
+<sup>2</sup> The President shall represent the ETH Domain in its dealings with third parties.
 
-f.
+###### Art. 26a[^59] Advisory council
 
-supervise the FIT Domain;
+The ETH Board may appoint a scientific advisory council.
 
-g.47 be responsible for coordination and planning in accordance with the Higher
-Education Act of 30 September 201148;
-h.
+###### Art. 26b[^60] Staff
 
-issue its own rules of procedure;
+The ETH Board shall have its own administrative staff.
 
-i.
+## Section 2 Federal Institutes of Technology
 
-discharge other tasks assigned to it by virtue of this Act.49
+###### Art. 27 Structure
 
-2 The FIT Board shall submit applications and proposals to the WBF on matters
+<sup>1</sup> ETHZ and EPFL shall each be comprised of an Executive Board, an Assembly, central bodies and teaching and research units.
 
-relating to the FIT Domain. If the WBF plans to deviate from proposals submitted by
-the FIT Board or if it presents its own proposals, it shall consult the FIT Board.
-3 The Board shall inform the two FITs and their affiliated research institutes of issues
-relating to them.
+<sup>2</sup> The ETH Board shall define the principles governing the structure of ETHZ and EPFL.[^61]
 
-Art. 2650
+<sup>3</sup> …[^62]
 
-President of the FIT Board
+###### Art. 28[^63] ETHZ Executive Board and EPFL Executive Board
 
-1 The President of the FIT Board shall direct the activities of the FIT Board and take
+<sup>1</sup> The ETHZ President and the EPFL President shall be appointed by the Federal Council at the proposal of the ETH Board. The term of office is four years. Reappointment is possible.
 
-decisions assigned to the President under the rules of procedure.
-2 The President shall represent the FIT Domain in its dealings with third parties.
+<sup>2</sup> Appointment and non-reappointment shall take place at the discretion of the appointing authority. The decision not to reappoint must be announced four months in advance. The appointed person may under Article 14 paragraph 2 letter d of the Federal Personnel Act of 24 March 2000[^64] seek to terminate employment at the end of each month as long as the four-month period of notice is adhered to.
 
-Art. 26a51
+<sup>3</sup> The Federal Council shall regulate the requirements for payment of compensation in the case of no-fault termination of employment and in the case of termination by mutual consent.
 
-Advisory council
+<sup>4</sup> The other members of the ETHZ Executive Board and the EPFL Executive Board shall be appointed by the ETH Board. The managerial function may be formalised in a separate terminable contract addendum to an existing employment contract. The employment contract may include a provision for ordinary termination in order to ensure the continuation of functional management. Grounds for ordinary termination may also be the discontinuation of constructive cooperation with the ETHZ President and the EPFL President.
 
-The FIT Board may appoint a scientific advisory council.
-Art. 26b52
+<sup>5</sup> The ETH Board issues implementing provisions for paragraph 4. In these, it shall establish the requirements for payment of compensation in the case of no-fault termination of employment and in the case of termination by mutual consent.
 
-Staff
+<sup>6</sup> The amount of compensation shall correspond to no less than one month’s salary and no more than one year’s salary.
 
-The FIT Board shall have its own administrative staff.
+<sup>7</sup> Paragraphs 1–6 apply as appropriate for members of the management boards of research institutes.
 
-Section 2
+###### Art. 29 ETHZ President and EPFL President
 
-Federal Institutes of Technology (FITs)
+<sup>1</sup> The ETHZ President and the EPFL President have overall responsibility for management of their respective federal institute of technology. Each President shall report to the ETH Board.
 
-Art. 27
+<sup>2</sup> The ETHZ President and the EPFL President are responsible for any relevant issue not specifically assigned to another body.
 
-Structure
+###### Art. 30[^65] Conference of teaching staff
 
-1 Both ETHZ and EPFL comprises an Executive Board, a Senate, central bodies and
+<sup>1</sup> The Conference comprises teaching staff representatives. The Conference shall advise the Executive Board on issues relating to teaching staff as a whole.
 
-teaching and research units.
+<sup>2</sup> Members of teaching staff determine the election procedure and rules of procedure of the Conference.
 
-46
-47
-48
-49
-50
-51
-52
+###### Art. 31 Assemblies
 
-Amended by Annex No 2 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-Amended by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since
-1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-SR 414.20
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+<sup>1</sup> ETHZ and EPFL each have an Assembly in which all groups of members are equally represented.
 
-11
+<sup>2</sup>
 
-414.110
+The ETHZ Assembly and the EPFL Assembly are each entitled to present motions on:
 
-Universities
+- a. legislative instruments issued by the ETH Board or its subordinate bodies regarding the federal institute of technology concerned;
+- b. budgeting and planning and the creation/abolition of teaching and research units within the federal institute of technology concerned;
+- c. structural and participation issues.
 
-2 The FIT Board shall define the principles governing the structure of ETHZ and
+<sup>3</sup> The ETHZ Assembly and the EPFL Assembly shall submit comments to the ETH Board regarding the Annual Report submitted by the ETHZ President and the EPFL President; they shall furthermore monitor participation and issue their own rules of procedure. The ETH Board may issue orders granting each Assembly additional responsibilities.[^66]
 
-EPFL.53
-3 …54
+<sup>4</sup> Motions from the ETHZ or EPFL Assembly requiring a decision by a higher-level body shall be transmitted to the latter via its corresponding Executive Board. The ETHZ or EPFL Assembly may arrange for its motions to the ETH Board to be argued by a representative.
 
-Art. 2855
-1 The President of the ETHZ or EPFL is appointed by the Federal Council at the
+<sup>5</sup> Each Executive Board and the ETH Board shall take decisions of general interest to the federal institute of technology concerned after consultation with the corresponding Assembly and relevant groups of ETHZ and EPFL members.
 
-proposal of the FIT Board. The term of office is four years. Reappointment is possible.
-2 Appointment and non-reappointment take place at the discretion of the electoral
+###### Art. 32 Participation rights
 
-authority. The decision not to reappoint must be announced four months in advance.
-The appointed person may under Article 14 paragraph 2 letter d of the Federal Personnel Act of 24 March 200056 seek to terminate employment at the end of each
-month as long as the four-month period of notice is adhered to.
-3 The Federal Council regulates the requirements for payment of compensation in the
+<sup>1</sup>
 
-case of involuntary termination of employment and in the case of termination by
-mutual consent.
-4 The other members of the ETHZ Executive Board and the EPFL Executive Board
+Representatives of all groups of ETHZ or EPFL members affected by an issue shall participate in:
 
-are appointed by the FIT Board. The managerial function may be formalised in a
-separate contract to be added as a schedule to an existing employment contract. The
-employment contract may include a provision for ordinary termination in order to
-ensure the continuation of functional management. Grounds for ordinary termination
-may also be the discontinuation of constructive cooperation with the President of the
-ETHZ or EPFL.
-5 The FIT Board issues implementing provisions for paragraph 4. In these, it shall
+- a. the opinion-forming and pre-decision process, in particular with regard to issues relating to the teaching, research and planning within the federal institute of technology concerned;
+- b. decisions on issues concerning their teaching and research units.
 
-establish the requirements for payment of compensation in the case of involuntary
-termination of employment and in the case of termination by mutual consent.
-6 The amount of compensation shall correspond to no less than one month’s salary
+<sup>2</sup> Each Executive Board shall provide comprehensive information to the members of the federal institute of technology concerned. The latter together with alumni organisations may submit proposals to any body.
 
-and no more than one year’s salary.
-7 Paragraphs 1–6 apply as appropriate for members of the management boards of
+<sup>3</sup> Teaching and research units shall be run by bodies made up of representatives from the relevant groups of ETHZ and EPFL members.
 
-research institutes.
-Art. 29
+<sup>4</sup> In addition, the ETH Board shall regulate the scope of participation and its format.[^67]
 
-President of ETHZ or EPFL
+# Chapter 5[^68] Strategic Objectives and Finances[^69]
 
-1 The President of the ETHZ or EPFL has overall responsibility for management of
+###### Art. 33[^70] Strategic objectives
 
-the corresponding FIT. The President reports to the FIT Board.
+<sup>1</sup> The Federal Council shall establish the strategic objectives for the ETH domain at four-year intervals as part of the legal framework. It shall consult the ETH Board in advance.
 
-53
-54
-55
-56
+<sup>2</sup> The strategic objectives shall determine in particular the priorities of the ETH Domain in teaching, research and services and the principles under which funds are allocated to the two federal institutes of technology and the four research institutes within the ETH Domain.
 
-12
+<sup>3</sup> They shall be aligned with the federal budget both in terms of duration and content.
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Repealed by Annex No 2 of the Federal Act of 14 Dec. 2012, with effect from 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-Amended by Annex No 2 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-SR 172.220.1
+<sup>4</sup> The Federal Council may change the strategic objectives during their period of validity if there are important, unforeseeable reasons for doing so.
 
-414.110
+###### Art. 33a[^71] Implementation
 
-ETH Act
+<sup>1</sup> The ETH Board shall ensure implementation of the strategic objectives of the Federal Council.
 
-2 The President of the ETHZ or EPFL is responsible for any FIT-related issue not
+<sup>2</sup> It shall enter into four-year agreements on operational objectives with the two federal institutes of technology and the four research institutes within the ETH Domain. If there is no consensus on the content or implementation of operational objectives, then the ETH Board shall make a final decision.
 
-specifically assigned to another body.
-Art. 3057
+<sup>3</sup> It shall distribute funds allocated by the Confederation; in doing so, it shall rely in particular on the budget proposals made by the two federal institutes of technology and the four research institutes within the ETH Domain.
 
-Conference of teaching staff
+###### Art. 34[^72] Reporting
 
-1 The Conference shall comprise representatives from the teaching staff. The Confer-
+The ETH Board shall submit the following documents to the Federal Council:
 
-ence shall advise the Executive Board on issues relating to the teaching staff as a
-whole.
-2 Members of the teaching staff shall determine the election procedure and rules of
+- a. its report on achievement of strategic objectives;
+- b. its annual report;
+- c. the annual audit report;
+- d. the report of the Swiss Federal Audit Office, if the SFAO conducted an audit of the ETH Domain during the reporting year.
 
-procedure of the Conference.
-Art. 31
+###### Art. 34a Evaluation and measures
 
-FIT Senate
+The Department shall evaluate the extent to which the performance mandate has been discharged and if necessary propose appropriate measures to the Federal Council. The Department shall submit an interim report to the Federal Assembly on achieving strategic objectives together with a proposal for the next performance period.
 
-1 ETHZ and EPFL shall each have a Senate in which all groups of members are
+###### Art. 34b Financial contribution by the Confederation
 
-equally represented.
-2 The ETHZ Senate and EPFL Senate are each entitled to present motions on:
+<sup>1</sup> The Federal Council shall propose a funding limit to the Federal Assembly. This amount shall cover the operational and investment needs of the ETH Domain.
 
-a.
+<sup>2</sup> The Federal Assembly shall then determine the funding limit for the four-year period.
 
-legal instruments issued by the FIT Board or its subordinate bodies regarding
-the federal institute of technology concerned;
+<sup>3</sup> This financial contribution is independent of third-party funding secured by the two federal institutes of technology or the four research institutes within the ETH Domain, both in terms of amount and purpose.
 
-b.
+###### Art. 34b<sup>bis</sup>[^73] Transfer of use
 
-budgeting and planning and the creation/abolition of teaching and research
-units within the federal institute of technology concerned;
+<sup>1</sup> The ETH Board and, insofar as it determines, the two federal institutes of technology and four research institutes within the ETH Domain may temporarily transfer the use of real estate owned by the Confederation to third parties.
 
-c.
+<sup>2</sup> The Federal Council may waive the delivery of proceeds therefrom if these are only small and if the transfer of use serves the interest of the Confederation.
 
-structural and participation issues.
+###### Art. 34c Third-party funding
 
-3 The ETHZ Senate and the EPFL Senate shall submit comments to the FIT Board
+<sup>1</sup> The two federal institutes of technology and the four research institutes within the ETH Domain may use funds from third parties provided that that they are compatible with their remit.
 
-regarding the Annual Report submitted by the President of the federal institute of
-technology concerned; they shall furthermore monitor participation and issue their
-own rules of procedure. The FIT Board may issue orders granting each Senate additional responsibilities.58
-4 Motions from the ETHZ or EPFL Senate requiring a decision by a higher-level
+<sup>2</sup> The ETH Board shall issue rules and regulations on the management of these funds.
 
-body shall be transmitted to the latter via its corresponding Executive Board. The
-ETHZ or EPFL Senate may arrange for its motions to the FIT Board to be argued by
-a representative.
-5 Each Executive Board and the FIT Board shall take decisions of general interest to
+###### Art. 34d Fees
 
-the federal institute of technology concerned in consultation with the corresponding
-Senate and relevant groups of ETHZ and EPFL members.
-Art. 32
+<sup>1</sup> The two federal institutes of technology and the four research institutes within the ETH Domain shall charge fees for their services.
 
-Participation rights
+<sup>2</sup> Tuition for Swiss students as well as for foreign students who are resident in Switzerland shall be calculated in accordance with social equity principles.[^74]
 
-1 Representatives of all groups of ETHZ or EPFL members affected by an issue shall
+<sup>2bis</sup> Higher tuition may be set for foreign students who are resident in Switzerland for the purpose of studying or who are not resident in Switzerland; however, these may not be more than three times the tuition fees established in paragraph 2.[^75]
 
-participate in:
+<sup>3</sup> The ETH Board shall issue a schedule of fees. If it decides to increase fees, it may adopt transitional provisions to avoid economic hardship for students already enrolled.[^76]
 
-57
-58
+<sup>4</sup> For services, the two federal institutes of technology and the four research institutes within the ETH Domain shall charge fees commensurate with market rates.
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Second sentence amended by No. I of the Federal Act of 21 March 2003, in force since
-1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+###### Art. 34e Other charges
 
-13
+<sup>1</sup> The two federal institutes of technology and the four research institutes within the ETH Domain may allow member organisations to charge reasonable, socially equitable fees for services provided in the interests of the two federal institutes of technology, the four research institutes within the ETH Domain or their members. Fees shall be listed in rules approved by the two federal institutes of technology or the four research institutes within the ETH Domain as applicable.
 
-414.110
+<sup>2</sup> The two federal institutes of technology may charge students and doctoral candidates a socially equitable sum for the use of sports facilities.
 
-Universities
+###### Art. 35[^77] Budget and annual report
 
-a.
+<sup>1</sup> The ETH Board shall establish an annual budget and annual report for the ETH Domain.
 
-the opinion-forming and pre-decision process, in particular with regard to
-issues relating to the teaching, research and planning within the federal institute of technology concerned;
+<sup>2</sup>
 
-b.
+The annual report shall contain a status report and annual accounts of the ETH Domain, including:
 
-decisions on issues concerning their teaching and research units.
+- a. balance sheet;
+- b. profit and loss account;
+- c. cash flow statement;
+- d. investment appraisal;
+- e. equity statement;
+- f. annex.
 
-2 Each Executive Board shall provide comprehensive information to the members of
+<sup>3</sup> The ETH Board shall submit the revised annual report to the Federal Council for approval. At the same time, it shall submit a request for discharge and a proposal on the allocation of any surplus income.[^78]
 
-the federal institute of technology concerned. The latter together with alumni organisations may submit proposals to any body.
-3 Teaching and research units shall be run by bodies made up of representatives from
+<sup>4</sup> It shall publish the annual report after approval has been given.[^79]
 
-the relevant groups of ETHZ and EPFL members.
-4 In addition, the FIT Board shall regulate the scope of participation and its format.59
+###### Art. 35a[^80] Finance and accounting[^81]
 
-Chapter 560 Performance Mandate and Finance
-Art. 33
+<sup>1</sup> Financial reporting for the ETH Domain will provide a reliable overview of the asset, financial and income situation.
 
-Performance mandate
+<sup>2</sup> Financial reporting shall be based on the principles of materiality, completeness, clarity, consistency, presentation of figures on a gross basis and shall be drafted in accordance with generally recognised standards.
 
-1 The Federal Council shall present a four-year performance mandate for the FIT
+<sup>3</sup> The accounting principles and practices underpinning the accountancy and assessment rules must be presented in the annex of the balance sheet.
 
-Domain to the Federal Assembly for approval.
-2 The performance mandate shall define the main priorities and objectives of the FIT
+<sup>4</sup> Business accounting must be prepared in such a way as to enable ascertainment of the income and expenses for each service.
 
-Domain in the areas of teaching, research and services for the period covered by the
-performance mandate. The performance mandate shall reflect the general scientific
-strategy of the Confederation and the strategic objectives of the FIT Domain.
-3 In terms of both time and content, the performance mandate shall accord with the
+<sup>5</sup> The Federal Council may enact provisions on finance and accounting.[^82]
 
-budgets of the Confederation.
-4 The performance mandate shall specify the methods and criteria for the monitoring
+###### Art. 35a<sup>bis</sup>[^83] Internal control system and risk management
 
-of objectives and the principles under which funds are allocated to the two FITs and
-their affiliated research institutes.
-5 In the event of major unforeseeable circumstances, the Federal Council may amend
+The ETH Board, the two federal institutes of technology and four research institutes within the ETH Domain shall each operate an internal control system and a risk management system in accordance with the requirements specified by the Federal Council.
 
-the performance mandate during its validity subject to prior consultation with the
-competent legislative committees.
-Art. 33a
+###### Art. 35a<sup>ter</sup>[^84] Financial supervision
 
-Implementation
+<sup>1</sup> The ETH Board shall establish an office responsible for internal audits.[^85]
 
-The FIT Board shall conclude agreements on operational objectives with the two
-FITs and their affiliated research institutes and distribute funds allocated by the
-Confederation; in this respect, it shall rely in particular on budgets prepared by the
-two FITs and their affiliated research institutes.
+<sup>2</sup> The ETH Board shall issue rules on the exercise of financial supervision within the ETH Domain in consultation with Swiss Federal Audit Office.
 
-59
-60
+<sup>3</sup> The accounts of the ETH Domain shall be audited by the Swiss Federal Audit Office.
 
-14
+###### Art. 35a<sup>quater</sup>[^86] Treasury
 
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
+<sup>1</sup> As part of its central treasury management of the ETH Domain, the Federal Finance Administration (FFA) shall manage the group’s cash and cash equivalents received directly or indirectly from the Confederation. The other funds may be invested with the FFA.
 
-414.110
+<sup>2</sup> The FFA shall provide the ETH Domain with loans at market conditions to ensure adequate liquidity enabling the fulfilment of tasks.
 
-ETH Act
+<sup>3</sup> The FFA and the ETH Board shall agree on the details in a public contract.
 
-Art. 34
+# Chapter 6 Real Estate and Intellectual Property Rights[^87]
 
-Reporting
+###### Art. 35b[^88] Real estate
 
-1 At the end of the period covered by a performance mandate, the FIT Board shall
+<sup>1</sup> The Federal Council shall regulate the use of real estate owned by the Confederation.
 
-submit a report on its discharge to the Federal Council. This report shall require the
-approval of the Federal Assembly.
-2 Moreover, the FIT Board shall include in its annual report to the Federal Council
-an update on the discharge of its performance mandate. The Federal Council shall
-inform the Federal Assembly.
+<sup>2</sup> The ETH Board shall coordinate the management of real estate and ensure that both value and function are maintained.
 
-Art. 34a
+###### Art. 36[^89] Intellectual property rights
 
-Evaluation and measures
+<sup>1</sup> With the exception of copyright, all other rights to intellectual property created during the official duties of persons in an employment relationship as defined in Article 17 shall belong to the two federal institutes of technology and the four research institutes within the ETH Domain.
 
-The Department shall evaluate the extent to which the performance mandate has
-been discharged and if necessary propose appropriate measures to the Federal Council. The Department shall submit an interim report to the Federal Assembly on the
-discharge of the performance mandate together with a proposal for the next performance period.
-Art. 34b
+<sup>2</sup> The exclusive right to use computer programs created by persons in the course of their official duties in an employment relationship as defined in Article 17 shall rest solely with the two federal institutes of technology and the four research institutes within the ETH Domain. The two federal institutes of technology and the four research institutes within the ETH Domain may enter into binding arrangements with the holders of other categories of copyright for the assignment of those rights.
 
-Financial contribution by the Confederation
+<sup>3</sup> Persons who have created intellectual property as defined in paragraphs 1 and 2 shall be entitled to an adequate share in profits generated by its exploitation.
 
-1 The Federal Council shall propose a funding limit to the Federal Assembly. This
+<sup>4</sup> The ETH Board shall issue implementing provisions in an ordinance; it shall require the approval of the Federal Council.
 
-amount shall cover the operational and investment needs of the FIT Domain.
-2 The Federal Assembly shall then determine the funding limit for the four-year
+# Chapter 6a[^90] Data processing
 
-period.
-3 This financial contribution is independent – in both amount and purpose – of third-
+## Section 1 Personnel information and study administration systems[^91]
 
-party funding secured by the two FITs or affiliated research institutes.
-Art. 34c
+###### Art. 36a Personnel information systems
 
-Third-party funding
+<sup>1</sup> The ETH Board, the two federal institutes of technology and the four research institutes within the ETH Domain shall each maintain a personnel information system in which particularly sensitive personal data and personality profiles may also be processed. The ETH Board may delegate the processing of its data in a personnel information system to the ETHZ, the EPFL or one of the four research institutes within the ETH Domain.
 
-1 The two FITs and their affiliated research institutes may use funds from third
+<sup>2</sup>
 
-parties provided that that they are compatible with their remit.
-2 The FIT Board shall issue rules and regulations on the management of these funds.
+These personnel information systems shall be used to perform the tasks set forth in the Federal Personnel Act, in particular:
 
-Art. 34d
+- a. the administration of personal data relating to employees and management of these data;
+- b. the processing of salary data and conducting of evaluations, budget simulations and personnel cost planning;
+- c. the integration of data management in the financial and accounting management system;
+- d. the administration of relevant data for manager training and development.
 
-Fees
+<sup>3</sup>
 
-1 The two FITs and their affiliated research institutes shall charge fees for their
+The following categories of data shall be processed in personnel information systems, if required for performance of the tasks mentioned in paragraph 2 above:
 
-services.
-2 Tuition fees shall be calculated in a socially acceptable way.
-3 The FIT Board shall issue a schedule of fees.
-4 For services, the two FITs and their affiliated research institutes shall charge fees
+- a. mother tongue and date of birth;
+- b. nationality;
+- c. position and salary, number of years of experience, and non-wage benefits;
+- d. all information required to levy withholding tax;
+- e. all information required to implement the Family Allowances Act of 24 March 2006[^92];
+- f. parental leave;
+- g. public offices held and secondary employment;
+- h. any medical examinations required to ensure occupational health and safety and their results;
+- i. working hours, including all manner of absences;
+- j. behavioural and technical skills as well as training;
+- k. assessment level, based on performance assessment, as well as rating given to performance assessment;
+- l. data on personnel development, particularly manager training and development as well as assessment of potential;
+- m. arrestment of wages, divorce decrees, extracts from the criminal and debt enforcement registers, offsetting of salary payments against debts owed to employer;
+- n. reduction of working capacity;
+- o. retirement due to illness;
+- p. claims filed under social insurance legislation;
+- q. reasons for departure;
+- r. other data mentioned in the implementing provisions.
 
-compatible with market rates.
-Art. 34e
+<sup>4</sup> The ETH Board, the two federal institutes of technology and the four research institutes within the ETH Domain shall gather data on their employees. They shall be responsible for data protection and security.
 
-Other charges
+<sup>5</sup> The personnel office, the finance office and the technical support office shall each receive access within their respective institution to the personnel information system, if required for performance of their tasks.
 
-1 The two FITs and their affiliated research institutes may allow member organisa-
+<sup>6</sup>
 
-tions to charge reasonable, socially acceptable fees for services provided in the
-interests of the two FITs, their affiliated research institutes or their members. Fees
-15
+The ETH Board shall issue implementing provisions regarding:
 
-414.110
+- a. the structure and operation of the personnel information systems;
+- b. the processing of data, particularly the capture, storage, communication, archiving and destruction;
+- c. data processing permissions;
+- d. the data catalogue;
+- e. data security and data protection;
+- f. the communication of non-sensitive data from the information systems to organisations and persons outside the ETH Domain through request procedures.
 
-Universities
+###### Art. 36b Study administration systems
 
-shall be listed in rules approved by the two FITs or their affiliated research institutes
-as applicable.
-2 The two FITs may charge students and doctoral candidates a socially acceptable
+<sup>1</sup> Both the ETHZ and EPFL shall administer an information system on prospective students, undergraduate and graduate students, doctoral students and auditors in which particularly sensitive personal data and personality profiles may be processed.
 
-sum for the use of sports facilities.
-Art. 3561
+<sup>2</sup>
 
-Budget and financial statements
+These information systems shall be used for:
 
-1 The FIT Board shall establish a year budget and annual report for the federal insti-
+- a. admission of prospective students to study programmes and enrolment;
+- b. identifying students and monitoring progress in their studies;
+- c. certifying the obtaining of credits, the issuance of qualifications and the awarding of academic titles;
+- d. providing services relating to studies;
+- e. planning and generating statistics.
 
-tutes of technology domain.
-2 The annual report will contain a status report and annual accounts of the FIT Do-
+<sup>3</sup> The following data in particular shall be processed in the information systems: personal data, enrolment data, field of study, course of studies, examination results, credits, qualifications and academic titles, scholarships/grants and fees paid as well as disciplinary and other administrative procedures.
 
-main, including:
-a.
+<sup>4</sup> Data may be administered exclusively in electronic form. In this case, documents in hardcopy form are either returned or destroyed once the data has been entered into the information system.
 
-balance sheet;
+<sup>5</sup> The data contained in the information systems, if required for performance of the tasks mentioned in paragraph 2 above, may be disclosed through a request procedure. Particularly sensitive data and personality profiles may only be disclosed through a request procedure to authorised employees working for student administration within the ETHZ or EPFL.
 
-b.
+<sup>6</sup>
 
-profit and loss account;
+The ETHZ and EPFL shall issue implementing provisions on:
 
-c.
+- a. the data contained in their respective information systems;
+- b. the processing of data, particularly the capture, storage, communication, archiving and destruction;
+- c. the use of data;
+- d. data processing permissions;
+- e. access permissions within the ETHZ or EPFL;
+- f. the communication of non-sensitive data from the information systems to organisations and persons outside the ETHZ or EPFL through request procedures.
 
-cash flow statement;
+## Section 2[^93] Handling of personal data in research projects
 
-d.
+###### Art. 36c Data processing
 
-investment appraisal;
+<sup>1</sup> Within the scope of research projects, the two federal institutes of technology and the four research institutes within the ETH Domain may process personal data, including particularly sensitive personal data and personal profiles, insofar as this is required for the given research project.
 
-e.
+<sup>2</sup> In doing so, they shall ensure compliance with the provisions of the Federal Act of 19 June 1992[^94] on Data Protection.
 
-equity statement;
+###### Art. 36d Anonymisation, storage and destruction of data
 
-f.
+<sup>1</sup> The two federal institutes of technology and four research institutes within the ETH Domain shall ensure that personal data is made anonymous as soon as the purpose of data processing permits and stored for the periods specified by them.
 
-annex.
+<sup>2</sup> If anonymisation is not possible due to the purpose of the research project, personal data used in research may be stored for a maximum of 20 years.
 
-3 The FIT Board shall submit the revised annual report to the Federal Council for
+<sup>3</sup> After expiry of the maximum storage period, the data must be destroyed; the provisions of the Federal Act of 26 June 1998[^95] on Archiving shall remain reserved.
 
-approval.
-Art. 35a62
+###### Art. 36e Obligation to inform
 
-Financial reporting
+<sup>1</sup> The two federal institutes of technology and four research institutes within the ETH Domain are required to inform the persons affected regarding the collection and processing of personal data in connection with a specific research project.
 
-1 Financial reporting for the FIT Domain will provide a reliable overview of the
+<sup>2</sup> The obligation to inform shall also apply if the personal data are obtained from third parties. In this case, the two federal institutes of technology and four research institutes within the ETH Domain shall ensure that the third parties fulfil their obligation to inform. If this cannot be guaranteed, the two federal institutes of technology and four research institutes within the ETH Domain shall immediately inform the persons concerned directly.
 
-asset, financial and income situation.
-2 Financial reporting shall be based on the principles of materiality, completeness,
+# Chapter 7 Rights of Appeal and Criminal Provisions[^96]
 
-clarity, consistency, presentation of gross figures and shall be drafted in accordance
-with generally recognised standards.
-3 The accounting principles and practices underpinning the accountancy and assess-
+###### Art. 37[^97] Rights of appeal
 
-ment rules must be presented in the annex of the balance sheet.
-4 Business accounting must be prepared in such a way as to enable ascertainment of
+<sup>1</sup> The appeals procedure shall comply with the general provisions on the administration of federal justice, unless stipulated otherwise in this Act.
 
-the income and expenses for each service.
-5 The Federal Council may issue financial reporting rules.
+<sup>2</sup> The ETH Board, the two federal institutes of technology and the four research institutes within the ETH Domain shall have a right of appeal against decisions made on appeal if they ruled at first instance on the case. The ETHZ Assembly and the EPFL Assembly each have a right of appeal if the contested rulings relate to matters on which they have shared decision-making powers.
 
-Art. 35abis 63
+<sup>3</sup> Rulings issued by the two federal institutes of technology and the four research institutes within the ETH Domain may be appealed to the ETH Appeals Commission. Excluded from the foregoing are rulings that are based on the Government Liability Act of 14 March 1958[^98].[^99]
 
-Financial supervision
+<sup>4</sup> If the appeal relates to the results of examinations or doctorates, the results may not be challenged on the grounds that they are unreasonable.
 
-1 The FIT Board shall establish a finance inspectorate.
+###### Art. 37a[^100] ETH Appeals Commission
 
-61
-62
-63
+<sup>1</sup> The ETH Board shall elect the seven members of the ETH Appeals Commission, whereby at least four must be members of the ETH Domain.
 
-16
+<sup>2</sup> Each member is elected for a term of four years; re-election is permitted.
 
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
-(AS 2013 389; BBl 2012 3099).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 Jan. 2015
-(AS 2013 389; BBl 2012 3099).
-Originally Art. 35a.
+<sup>3</sup> Members shall be independent in the exercise of their duties and subject only to the rule of law.
 
-414.110
+<sup>4</sup> For administrative purposes, the Commission shall report to the ETH Board; it shall have its own secretariat.
 
-ETH Act
+<sup>5</sup> The ETH Board shall issue the rules of procedure for the Appeals Commission. In particular, the ETH Board shall regulate the jurisdiction of the Chairman in urgent cases and in cases of lesser importance, together with the formation of panels with independent decision-making powers.
 
-2 The FIT Board shall issue rules on the exercise of financial supervision within the
+###### Art. 38 Protection of titles awarded by federal institutes of technology
 
-FIT Domain in consultation with Swiss Federal Audit Office.
-3 The accounts of the FIT Domain shall be audited by the Swiss Federal Audit Of-
+<sup>1</sup>
 
-fice.
+Any person who:
 
-Chapter 6
+- a. claims to be a lecturer at a federal institute of technology without being appointed as such;
+- b. uses the title of a qualification of a federal institute of technology that has not been conferred on him or her;
+- c. uses the title of a qualification that gives the impression that it was conferred on him or her by a federal institute of technology.
 
-Real Estate and Intellectual Property Rights64
+shall be liable to a fine.[^101]
 
-Art. 35b65
+<sup>2</sup> The prosecuting authority is the canton.
 
-Real estate
+# Chapter 8[^102] Final Provisions
 
-1 The Federal Council shall regulate the use of real estate owned by the Confedera-
+## Section 1 Supervision and Implementation Provisions[^103]
 
-tion.
-2 The FIT Board shall coordinate the management of real estate and ensure that both
+###### Art. 39 …[^104]
 
-value and function are maintained.
-Art. 3666
+<sup>1</sup> The Federal Council shall exercise ultimate supervision over the two federal institutes of technology and the four research institutes within the ETH Domain.
 
-Intellectual property rights
+<sup>2</sup> The Federal Council shall issue the relevant implementation provisions. It may delegate the regulation of details to the ETH Board.
 
-1 With the exception of copyright, all other rights to intellectual property created
+<sup>3</sup> The Federal Council may enter into international treaties within the scope of this Act and approved credits.
 
-during the official duties of persons in an employment relationship as defined in
-Article 17 shall belong to the two FITs and their affiliated research institutes.
-2 The exclusive right to use computer programs created by persons in the course of
+<sup>4</sup> The Federal Council shall consult the ETH Board before issuing implementation provisions and signing agreements under international law. Personnel associations shall be consulted before service regulations are issued.
 
-their official duties in an employment relationship as defined in Article 17 shall rest
-solely with the two FITs and their affiliated research institutes. The two FITs and
-their affiliated research institutes may enter into binding arrangements with the
-holders of other categories of copyright for the assignment of those rights.
-3 Persons who have created intellectual property as defined in Clauses 1 and 2 shall
+## Section 2 Amendment of Current Legislation[^105]
 
-be entitled to an adequate share in profits generated by its exploitation.
-4 The FIT Board shall issue rules on the implementation of the above and these shall
+###### Art. 40 Repeal and amendment of current legislation[^106]
 
-require the approval of the Federal Council.
+<sup>1</sup>
 
-Chapter 6a67 Data processing
-Art. 36a
+The following are repealed:
 
-Personnel information systems
+- 1. The Federal Act of 7 February 1854[^107] on the Establishment of a Federal Polytechnic.
+- 2. The Federal Act of 11 December 1964[^108] on the responsibility for determining the payments made by the Confederation to former professors of the federal institutes of technology and their survivors.
+- 3. The Federal Decrees of 24 June 1970[^109], 20 June 1975[^110], 21 March 1980[^111] and 26 June 1985[^112] on the Federal Institutes of Technology (transitional provisions).
 
-1 The FIT Board, the two FITs and their affiliated research institutes shall each
+<sup>2</sup> The following are amended as follows:
 
-maintain a personnel information system, in which particularly sensitive personal
-64
-65
-66
-67
+…[^113]
 
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Inserted by Annex No 2 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
+## Section 3[^114] Transitional Provisions relating to the Amendment of 21 March 2003
 
-17
+###### Art. 40a Transfer to new terms of employment
 
-414.110
+The ETH Board may terminate the tenure of full and associate professors on a date to be decided by the Board and regulate their transfer to the new terms of employment. These transitional rules shall require the approval of the Federal Council.
 
-Universities
+###### Art. 40b Transfer to the Federal Pension Fund
 
-data and personality profiles may also be processed. The FIT Board may delegate the
-processing of its data in a personnel information system to the ETHZ, the EPFL or
-an affiliated research institute.
-2 These personnel information systems shall be used to perform the tasks set forth in
+<sup>1</sup> Full and associate professors appointed prior to 1 January 1995, including those already in retirement and their survivors, shall be insured with the Federal Pension Fund from the commencement date of this Act.
 
-the Federal Personnel Act, in particular:
-a.
+<sup>2</sup> Current pension payments and pensions paid to survivors shall remain unchanged. Reversionary pensions payable to survivors and adjustments for inflation shall be based on the provisions applicable to the Federal Pension Fund.
 
-the administration of personal data relating to employees and management of
-these data;
+<sup>3</sup> The Confederation shall be responsible for the mathematical reserves required to transfer the insured to the Federal Pension Fund.
 
-b.
+<sup>4</sup> The Federal Council shall determine the transfer procedure and the required mathematical reserves.
 
-the processing of salary data and conducting of evaluations, budget simulations and personnel cost planning;
+###### Art. 40c Transfer of movable property
 
-c.
+The Federal Council shall issue an ordinance indicating the date on which the ownership of movable property is transferred to the two federal institutes of technology and the four research institutes within the ETH Domain.
 
-the integration of data management in the financial and accounting management system;
+###### Art. 40d Transitional provisions on appeal procedures
 
-d.
+<sup>1</sup> The ETH Board shall issue rules of procedure for the ETH Appeals Commission within one year of the commencement date of this Act.
 
-the administration of relevant data for manger training and development.
+<sup>2</sup> Until these rules of procedure come into force, the ETH Board shall remain responsible for the appeal process specified in Article 37 paragraph 1.
 
-3 The following categories of data shall be processed in personnel information sys-
+<sup>3</sup> As soon as these rules of procedure come into force, appeals pending before the ETH Board shall be transferred to the jurisdiction of the ETH Appeals Commission.
 
-tems, if required for performance of the tasks mentioned in para. 2 above:
-a.
+## Section 3a[^115] Transitional Provisions to the Amendment of 5 October 2007
 
-mother tongue and date of birth;
+###### Art. 40e
 
-b.
+Article 17a applies to all external teaching assignments issued from 5 October 2007[^116], the date on which the Amendment to this Act comes into force. All external teaching assignments issued before 5 October 2007 must be adjusted by the start of the following semester.
 
-nationality;
+## Section 3b[^117] Transitional Provisions for 2012
 
-c.
+###### Art. 40f Funding limit in accordance with Article 34b
 
-position and salary, number of years of experience, and non-wage benefits;
+<sup>1</sup> In derogation from Article 34*b* paragraph 2, the Federal Assembly shall extend the duration of the existing funding limit for 2008–2011 by one year in order to include 2012.
 
-d.
+<sup>2</sup> The existing funding limit will be replenished in accordance with the performance mandate.
 
-all information required to apply withholding tax;
+###### Art. 40g Performance mandate in accordance with Article 33
 
-e.
+<sup>1</sup> The performance mandate for 2008–2011 in accordance with Article 33 shall be extended by one year and continues to apply in 2012.
 
-all information required to implement the Family Allowances Act of
-24 March 200668;
+<sup>2</sup> It may be amended and added to.
 
-f.
+<sup>3</sup> The agreements on operational objectives for 2008–2011 reached between the ETH Board and the two federal institutes of technology and the four research institutes within the ETH Domain on the basis of Article 33*a* shall also apply in 2012. The ETH Board may add to the agreements.
 
-parental leave;
+###### Art. 40h Election of the ETH Board in accordance with Article 24
 
-g.
+In derogation from Article 24 paragraph 1, the Federal Council shall elect the members of the ETH Board on 1 January 2012 for a five-year term of office.
 
-public offices held and secondary employment;
+## Section 3c[^118] Transitional Provision to the Amendment of 14 December 2012
 
-h.
+###### Art. 40i
 
-any medical examinations required to ensure occupational health and safety
-and their results;
+Current terms of office for other members of management boards (Art. 28 para. 4) shall end with issue of a new employment contract, but no later than one year after commencement of the amended Article 28.
 
-i.
+## Section 4 Referendum and Commencement[^119]
 
-working hours, including all manner of absences;
+###### Art. 41 …[^120]
 
-j.
+<sup>1</sup> This Act is subject to an optional referendum.
 
-behavioural and technical skills as well as training;
+<sup>2</sup> The Federal Council shall determine the commencement date.
 
-k.
+Commencement date: 1 February 1993[^121]
 
-assessment level, based on performance assessment, as well as rating given
-to performance assessment;
-
-l.
-
-data on personnel development, particularly manager training and development as well as assessment of potential;
-
-m. arrestment of wages, divorce decrees, extracts from the criminal and debt enforcement registers, offsetting of salary payments against debts owed to employer;
-
-68
-
-18
-
-n.
-
-reduction of working capacity;
-
-o.
-
-retirement due to illness;
-
-SR 836.2
-
-414.110
-
-ETH Act
-
-p.
-
-claims filed under social insurance legislation;
-
-q.
-
-reasons for departure;
-
-r.
-
-other data mentioned in the implementing provisions.
-
-4 The FIT Board, the two FITs and their affiliated research institutes shall gather data
-
-on their employees. They are responsible for data protection and security.
-5 The personnel office, the finance office and the technical support office shall each
-
-receive access within their respective institution to the personnel information system,
-if required for performance of their tasks.
-6 The FIT Board shall issue implementing provisions regarding:
-
-a.
-
-the structure and operation of the personnel information systems;
-
-b.
-
-the processing of data, particularly the capture, storage, communication, archiving and destruction;
-
-c.
-
-data processing permissions;
-
-d.
-
-the data catalogue;
-
-e.
-
-data security and data protection;
-
-f.
-
-the communication of non-sensitive data from the information systems to organisations and persons outside the FIT Domain through request procedures.
-
-Art. 36b
-
-Study administration systems
-
-1 Both the ETHZ and EPFL shall administer an information system on prospective
-
-students, undergraduate and graduate students, doctoral students and auditors in
-which particularly sensitive personal data and personality profiles may be processed.
-2 These information systems are used for:
-
-a.
-
-admission of prospective students to study programmes and enrolment;
-
-b.
-
-identifying students and monitoring progress in their studies;
-
-c.
-
-certifying the obtaining of credits, the issue of qualifications and the awarding of academic titles;
-
-d.
-
-providing services relating to studies;
-
-e.
-
-planning and generating statistics.
-
-3 The following data in particular shall be processed in the information systems:
-
-personal data, enrolment data, field of study, course of studies, examination results,
-credits, qualifications and academic titles, scholarships/grants and fees paid as well
-as disciplinary and other administrative procedures.
-4 Data may be administered exclusively in electronic form. In this case, documents in
-
-hardcopy form are either returned or destroyed once the data has been entered into
-the information system.
-5 The data contained in the information systems, if required for performance of the
-
-tasks mentioned in paragraph 2 above, may be disclosed through a request procedure. Particularly sensitive data and personality profiles may only be disclosed
-19
-
-414.110
-
-Universities
-
-through a request procedure to authorised employees working for student administration within the ETHZ or EPFL.
-6 The ETHZ and EPFL shall issue implementing provisions on:
-
-a.
-
-the data contained in their respective information systems;
-
-b.
-
-the processing of data, particularly the capture, storage, communication, archiving and destruction;
-
-c.
-
-the use of data;
-
-d.
-
-data processing permissions;
-
-e.
-
-access permissions within the ETHZ or EPFL;
-
-f.
-
-the communication of non-sensitive data from the information systems to organisations and persons outside the ETHZ or EPFL through request procedures.
-
-Chapter 7
-
-Rights of Appeal and Criminal Provisions69
-
-Art. 3770
-
-Rights of appeal
-
-1 The appeals procedure shall comply with the general provisions on the administra-
-
-tion of federal justice, unless stipulated otherwise in this Act.
-2 The FIT Board, the two FITs and their affiliated research institutes shall have a
-
-right of appeal against decisions made on appeal if they ruled at first instance on the
-case. The ETHZ Senate and the EPFL Senate each have a right of appeal if the
-contested rulings relate to matters on which they have shared decision-making powers.
-3 Rulings issued by the two FITs and their affiliated research institutes may be ap-
-
-pealed to the FIT Appeals Commission. Excluded from the foregoing are rulings that
-are based on the Government Liability Act of 14 March 195871.72
-4 If the appeal relates to the results of examinations or doctorates, the results may not
-
-be challenged on the grounds that they are unreasonable.
-
-69
-70
-71
-72
-
-20
-
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by Annex No.36 of the Administrative Court Act of 17 June 2005, in force
-since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202)
-SR 170.32
-Amended by No. II of the Federal Act of 25 Sept. 2009, in force since 1 March 2010
-(AS 2010 651 658; BBl 2009 469).
-
-414.110
-
-ETH Act
-
-Art. 37a73
-
-FIT Appeals Commission
-
-1 The FIT Board shall elect the seven members of the FIT Appeals Commission,
-
-whereby at least four must be members of the FIT Domain.
-2 Each member is elected for a term of four years; re-election is permitted.
-3 Members shall be independent in the exercise of their duties and subject only to the
-
-rule of law.
-4 For administrative purposes, the Commission shall report to the FIT Board; it shall
-
-have its own secretariat.
-5 The FIT Board shall issue the rules of procedure for the Appeals Commission. In
-
-particular, the FIT Board shall regulate the jurisdiction of the Chairman in urgent
-cases and in cases of lesser importance, together with the formation of panels with
-independent decision-making powers.
-Art. 38
-
-Protection of the «FIT» title
-
-1 Any person who:
-
-a.
-
-claims to be a lecturer of an FIT without being appointed as such;
-
-b.
-
-uses an FIT title that has not been conferred on him or her;
-
-c.
-
-uses a title that gives the impression that it was conferred on him or her by an
-FIT
-
-shall be liable to a fine.74
-2 The prosecuting authority is the canton.
-
-Chapter 875 Final Provisions
-Section 1
-Supervision and Implementation Provisions76
-Art. 39
-
-…77
-
-1 The Federal Council shall exercise ultimate supervision over the two FITs and their
-
-affiliated research institutes.
-
-73
-74
-
-75
-76
-77
-
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by Article 333 of the Swiss Criminal Code (SR 311.0) in the version of the
-Federal Act of 13 December 2002, in force since 1 Jan. 2007 (AS 2006 3459;
-BBl 1999 1979).
-Originally chapter 6
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Repealed by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-
-21
-
-414.110
-
-Universities
-
-2 The Federal Council shall issue the relevant implementation provisions. It may
-
-delegate the regulation of details to the FIT Board.
-3 The Federal Council may conclude international treaties within the scope of this
-
-Act and approved credits.
-4 The Federal Council shall consult the FIT Board before issuing implementation
-
-provisions and signing agreements under international law. Personnel associations
-shall be consulted before service regulations are issued.
-
-Section 2
-
-Amendment of Current Legislation78
-
-Art. 40
-
-Repeal and amendment of current legislation79
-
-1 The following are repealed:
-
-1.
-
-The Federal Act of 7 February 185480 on the Establishment of a Federal Polytechnic.
-
-2.
-
-The Federal Act of 11 December 196481 on the responsibility for determining the payments made by the Confederation to former professors of the federal institutes of technology and their survivors.
-
-3.
-
-The Federal Decrees of 24 June 197082, 20 June 197583, 21 March 198084
-and 26 June 198585 on the Federal Institutes of Technology (transitional provisions).
-
-2 The following are amended as follows:
-
-…86
-
-78
-79
-80
-81
-82
-83
-84
-85
-86
-
-22
-
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Amended by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-[BS 4 103; AS 1959 535, 1970 1089 Art. 17; 1979 114 Art. 70]
-[AS 1965 417]
-[AS 1970 1089, 1975 1759, 1980 886, 1991 2276]
-[AS 1975 1759]
-[AS 1980 886]
-[AS 1985 1452]
-The amendments may be consulted under AS 2003 4265.
-
-414.110
-
-ETH Act
-
-Section 387
-Transitional Provisions relating to the Amendment of 21 March 2003
-Art. 40a
-
-Transfer to new terms of employment
-
-The FIT Board may terminate the tenure of full and associate professors on a date to
-be decided by the Board and regulate their transfer to the new terms of employment.
-These transitional rules shall require the approval of the Federal Council.
-Art. 40b
-
-Transfer to the Federal Pension Fund
-
-1 Full and associate professors appointed prior to 1 January 1995, including those
-
-already in retirement and their survivors, shall be insured with the Federal Pension
-Fund from the commencement date of this Act.
-2 Current pension payments and pensions paid to survivors shall remain unchanged.
-
-Reversionary pensions payable to survivors and adjustments for inflation shall be
-based on the provisions applicable to the Federal Pension Fund.
-3 The Confederation shall be responsible for the mathematical reserves required to
-
-transfer the insured to the Federal Pension Fund.
-4 The Federal Council shall determine the transfer procedure and the required math-
-
-ematical reserves.
-Art. 40c
-
-Transfer of movable property
-
-The Federal Council shall issue an ordinance indicating the date on which the ownership of movable property is transferred to the two FITs and their affiliated research
-institutes.
-Art. 40d
-
-Transitional provisions on appeal procedures
-
-1 The FIT Board shall issue rules of procedure for the FIT Appeals Commission
-
-within one year of the commencement date of this Act.
-2 Until these rules of procedure come into force, the FIT Board shall remain respon-
-
-sible for the appeal process specified in Article 37 paragraph 1.
-3 As soon as these rules of procedure come into force, appeals pending before the
-
-FIT Board shall be transferred to the jurisdiction of the FIT Appeals Commission.
-
-87
-
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-
-23
-
-414.110
-
-Universities
-
-Section 3a88
-Transitional Provisions to the Amendment of 5 October 2007
-Art. 40e
-Article 17a applies to all external teaching assignments issued from 5 October
-200789, the date on which the Amendment to this Act comes into force. All external
-teaching assignments issued before 5 October 2007 must be adjusted by the start of
-the following semester.
-
-Section 3b90 Transitional Provisions for 2012
-Art. 40f
-
-Funding limit in accordance with Article 34b
-
-1 In derogation from Article 34b paragraph 2, the Federal Assembly shall extend the
-
-duration of the existing funding limit for 2008–2011 by one year in order to include
-2012.
-2 The existing funding limit will be replenished in accordance with the performance
-
-mandate.
-Art. 40g
-
-Performance mandate in accordance with Article 33
-
-1 The performance mandate for 2008–2011 in accordance with Article 33 shall be
-
-extended by one year and continues to apply in 2012.
-2 It may be amended and added to.
-3 The agreements on operational objectives for 2008–2011 concluded between the
-
-FIT Board and the two FITs and their affiliated research institutes on the basis of
-Article 33a shall also apply in 2012. The FIT Board may add to the agreements.
-Art. 40h
-
-Election of the FIT Board in accordance with Article 24
-
-In derogation from Article 24 paragraph 1, the Federal Council shall elect the members of the FIT Board on 1 January 2012 for a five-year term of office.
-
-88
-89
-90
-
-24
-
-Inserted by No. I of the Federal Act of 5 Oct. 2007, in force since 1 Aug. 2008
-(AS 2008 431; BBl 2007 1223).
-AS 2008 431
-Inserted by No. I of the Federal Act of 17 June 2011, in force since 15 Nov. 2011
-(AS 2011 4789; BBl 2011 757).
-
-414.110
-
-ETH Act
-
-Section 3c91
-Transitional Provision to the Amendment of 14 December 2012
-Art. 40i
-Current terms of office for other members of management boards (Art. 28 para. 4)
-shall end with issue of a new employment contract, but no later than one year after
-commencement of the amended Article 28.
-
-Section 4
-
-Referendum and Commencement92
-
-Art. 41
-
-…93
-
-1 This Act is subject to an optional referendum.
-2 The Federal Council shall determine the commencement date.
-
-Commencement date: 1 February 199394
-
-91
-92
-93
-94
-
-Inserted by Annex No 2 of the Federal Act of 14 Dec. 2012, in force since 1 July 2013
-(AS 2013 1493; BBl 2011 6703).
-Inserted by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Repealed by No. I of the Federal Act of 21 March 2003, in force since 1 Jan. 2004
-(AS 2003 4265; BBl 2002 3465).
-Federal Council Decree of 13 Jan. 1993.
-
-25
-
-414.110
-
-26
-
-Universities
+[^1]: SR 101
+[^2]: BBl 1988 I 741
+[^3]: Amended by No. I of the FA of 17 June 2011, in force since 15 Nov. 2011 (AS 2011 4789; BBl 2011 757).
+[^4]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^5]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^6]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^7]: Amended by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^8]: Inserted by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^9]: Inserted by No. I of the FA of 21 March 2003 (AS 2003 4265; BBl 2002 3465). Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^10]: Amended by No. I of the FA of 21 March 2003, in force since Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^11]: Term in accordance with No I 9 of the O of 15 June 2012 (Reorganisation of the Departments), in force since 1 Jan. 2013 (AS 2012 3655). This amendment has been made throughout the text.
+[^12]: Inserted by Annex No. 3 of Federal Act of 23 June 2006 (New insurance number for old-age and survivors’ insurance), in force since 1 December 2007 (AS 2007 5259; BBl 2006 501).
+[^13]: SR 831.10
+[^14]: Repealed by No. I of the FA of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^15]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465)
+[^16]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465)
+[^17]: Inserted by No. I of the FA of 21 March 2003 (AS 2003 4265; BBl 2002 3465). Amended by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561)
+[^18]: SR 414.20
+[^19]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^20]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^21]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^22]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^23]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^24]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465)
+[^25]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^26]: Repealed by No. I of the FA of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^27]: Amended by No I of the FA of 28 Sept. 2012, in force since 15 Feb. 2013 (AS 2013 389; BBl 2012 3099).
+[^28]: Inserted by No I of the FA of 28 Sept. 2012, in force since 15 Feb. 2013 (AS 2013 389; BBl 2012 3099).
+[^29]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 151; BBl 2016 3089).
+[^30]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 151; BBl 2016 3089).
+[^31]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 Feb. 2017 (AS 2017 151; BBl 2016 3089).
+[^32]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^33]: SR 172.220.1
+[^34]: [AS 2001 707, 2004 5265, 2006 2197 Annex No 13, 2007 2821. AS 2007 2239 Art. 27]. Now see the PUBLICA Act of 20 Dec. 2006 (SR 172.222.1).
+[^35]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^36]: SR 831.10
+[^37]: SR 172.222.1
+[^38]: Amended by Annex No 2 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^39]: Inserted by No. I of the FA of 5 Oct. 2007, in force since 1 Aug. 2008 (AS 2008 431; BBl 2007 1223).
+[^40]: SR 220
+[^41]: Inserted by Annex No 2 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^42]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^43]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^44]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^45]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^46]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^47]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^48]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^49]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^50]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^51]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^52]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^53]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^54]: Amended by Annex No 2 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^55]: Amended by Annex No II 3 of the Higher Education Act of 30 Sept. 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^56]: SR 414.20
+[^57]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^58]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^59]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^60]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^61]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^62]: Repealed by Annex No 2 of the FA of 14 Dec. 2012, with effect from 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^63]: Amended by Annex No 2 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^64]: SR 172.220.1
+[^65]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^66]: Second sentence amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^67]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^68]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^69]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^70]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^71]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^72]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^73]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^74]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^75]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^76]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^77]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015 (AS 2013 389; BBl 2012 3099).
+[^78]: Second sentence inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^79]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^80]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Jan. 2015 (AS 2013 389; BBl 2012 3099).
+[^81]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^82]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^83]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^84]: Originally: Art. 35a, then Art. 35abis.
+[^85]: Amended by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^86]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^87]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^88]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^89]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^90]: Inserted by Annex No 2 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^91]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^92]: SR 836.2
+[^93]: Inserted by No I of the FA of 30 Sept. 2016, in force since 1 May 2017 (AS 2017 151; BBl 2016 3089).
+[^94]: SR 235.1
+[^95]: SR 152.1
+[^96]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^97]: Amended by Annex No. 36 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^98]: SR 170.32
+[^99]: Amended by No. II of the FA of 25 Sept. 2009, in force since 1 March 2010 (AS 2010 651; BBl 2009 469).
+[^100]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^101]: Amended by Article 333 of the Swiss Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^102]: Originally chapter 6.
+[^103]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^104]: Repealed by No. I of the FA of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^105]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^106]: Amended by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^107]: [BS 4 103; AS 1959 535, 1970 1089 Art. 17, 1979 114 Art. 70]
+[^108]: [AS 1965 417]
+[^109]: [AS 1970 1089, 1975 1759, 1980 886, 1991 2276]
+[^110]: [AS 1975 1759]
+[^111]: [AS 1980 886]
+[^112]: [AS 1985 1452]
+[^113]: The amendments may be consulted under AS 2003 4265.
+[^114]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^115]: Inserted by No. I of the FA of 5 Oct. 2007, in force since 1 Aug. 2008 (AS 2008 431; BBl 2007 1223).
+[^116]: AS 2008 431
+[^117]: Inserted by No. I of the FA of 17 June 2011, in force since 15 Nov. 2011 (AS 2011 4789; BBl 2011 757).
+[^118]: Inserted by Annex No 2 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^119]: Inserted by No. I of the FA of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^120]: Repealed by No. I of the FA of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^121]: Federal Council Decree of 13 Jan. 1993.
