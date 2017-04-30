@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/664"
 title: "Verordnung des EJPD vom 5. Oktober 2010 über Messmittel zur Bestimmung des Alkoholgehaltes und der Alkoholmenge (Alkoholbestimmungsverordnung, AlkBestV)"
 short: "AlkBestV"
 lang: "de"
-version: "2016-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20160420/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20160420-de-pdf-a.pdf"
+version: "2017-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/664/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-664-20170501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EJPD
 über Messmittel zur Bestimmung des Alkoholgehaltes
 und der Alkoholmenge
 (Alkoholbestimmungsverordnung, AlkBestV)
-vom 5. Oktober 2010 (Stand am 20. April 2016)
+vom 5. Oktober 2010 (Stand am 1. Mai 2017)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
@@ -63,11 +63,6 @@ Massenprozent (% mass): in Prozent ausgedrücktes Verhältnis der Masse
 des reinen Alkohols in einer Alkohol-Wasser-Mischung zur Gesamtmasse
 der Mischung;
 
-c.
-
-Volumenprozent (% vol): in Prozent ausgedrücktes Verhältnis des Volumens
-des reinen Alkohols in einer Alkohol-Wasser-Mischung zum Gesamtvolumen der Mischung bei gleicher Temperatur;
-
 AS 2010 4595
 1
 SR 941.210
@@ -80,6 +75,11 @@ Fassung gemäss Ziff. I 3 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grun
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+c.
+
+Volumenprozent (% vol): in Prozent ausgedrücktes Verhältnis des Volumens
+des reinen Alkohols in einer Alkohol-Wasser-Mischung zum Gesamtvolumen der Mischung bei gleicher Temperatur;
+
 d.
 
 Alkoholgehalt: Anteil von Alkohol in einer Alkohol-Wasser-Mischung, angegeben in Massen- oder Volumenprozent;
@@ -90,7 +90,7 @@ Alkoholmenge: in Litern ausgedrücktes Volumen des reinen Alkohols in einer Alko
 
 f.
 
-nichtelektronisches Messmittel: Messmittel, das den Alkoholgehalt bei Umgebungstemperatur anzeigt;
+Alkoholometer3: Messmittel, das den Alkoholgehalt bei Umgebungstemperatur anzeigt;
 
 g.
 
@@ -98,14 +98,14 @@ elektronisches Messmittel: Messmittel, das elektronisch direkt den Alkoholgehalt
 
 Art. 4
 
-Bezugsbedingungen und Rückführbarkeit3
+Bezugsbedingungen und Rückführbarkeit4
 
 1 Die Referenztemperatur beträgt 20 °C.
 2 Die
 
 Rückführbarkeit des Alkoholgehaltes einer Alkohol-Wasser-Mischung auf
 nationale oder internationale Normale gemäss Artikel 9 der Messmittelverordnung
-erfolgt mit einer Ethanol-Wasser-Mischung.4
+erfolgt mit einer Ethanol-Wasser-Mischung.5
 
 2. Abschnitt:
 Bestimmung des Alkoholgehaltes und der Alkoholmenge
@@ -125,32 +125,31 @@ bei Referenztemperatur umzurechnen.
 2 Für
 
 die Umrechnung gelten die internationalen Alkoholtafeln nach der Norm
-OIML R 22, Ausgabe 19755.
-
-3 Das Eidgenössische Institut für Metrologie (METAS)6 publiziert die Alkoholtafeln
-in elektronischer Form.
+OIML R 22, Ausgabe 19756.
 
 3
 4
 5
-
 6
 
 2
 
+Ausdruck gemäss Ziff. I der V des EJPD vom 28. März 2017, in Kraft seit 1. Mai 2017
+(AS 2017 2621). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I 3 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 Fassung gemäss Ziff. I 3 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 Recommandation Internationale OIML R 22, Tables alcoométriques internationales,
 Edition 1975. Der Text der Norm kann in französischer oder englischer Sprache beim
 Eidgenössischen Institut für Metrologie, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.oiml.org/publications abgerufen werden.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Alkoholbestimmungsverordnung
 
-Art. 7
-
 941.210.2
+
+3 Das Eidgenössische Institut für Metrologie (METAS)7 publiziert die Alkoholtafeln
+in elektronischer Form.
+
+Art. 7
 
 Bestimmung der Alkoholmenge
 
@@ -165,26 +164,25 @@ menge berechnet werden kann.
 mittel verwendet werden, die der Messmittelverordnung unterstehen.
 4 Landwirtschaftliche Brennereien nach Artikel 3 Absatz 1 Buchstabe c der Alko-
 
-holverordnung vom 12. Mai 19997 (AlkV) können für die Bestimmung der Gesamtmasse oder des Gesamtvolumens auch Messmittel verwenden, die nicht der
+holverordnung vom 12. Mai 19998 (AlkV) können für die Bestimmung der Gesamtmasse oder des Gesamtvolumens auch Messmittel verwenden, die nicht der
 Messmittelverordnung unterstehen.
 
-3. Abschnitt: Nichtelektronische Messmittel
+3. Abschnitt: Alkoholometer
 Art. 8
 
 Grundlegende Anforderungen
 
-Nichtelektronische Messmittel müssen die grundlegenden Anforderungen nach
-Anhang 1 der Messmittelverordnung und nach Anhang 1 der vorliegenden Verordnung erfüllen.
+Alkoholometer müssen die grundlegenden Anforderungen nach Anhang 1 der
+Messmittelverordnung und nach Anhang 1 der vorliegenden Verordnung erfüllen.
 Art. 9
 
 Verfahren für das Inverkehrbringen
 
-1 Nichtelektronische Messmittel der Genauigkeitsklassen I–III bedürfen einer or-
+1 Alkoholometer der Genauigkeitsklassen I–III bedürfen einer ordentlichen Zulas-
 
-dentlichen Zulassung und einer Ersteichung nach Anhang 5 der Messmittelverordnung durch das METAS.
-2 Nichtelektronische Messmittel der Genauigkeitsklasse IV sind allgemein zugelas-
-
-sen.
+sung und einer Ersteichung nach Anhang 5 der Messmittelverordnung durch das
+METAS.
+2 Alkoholometer der Genauigkeitsklasse IV sind allgemein zugelassen.
 
 4. Abschnitt: Elektronische Messmittel
 Art. 10
@@ -193,27 +191,31 @@ Grundlegende Anforderungen
 
 Elektronische Messmittel müssen die grundlegenden Anforderungen nach Anhang 1
 der Messmittelverordnung und nach Anhang 2 der vorliegenden Verordnung erfüllen.
-Art. 11
-
-Verfahren für das Inverkehrbringen
-
-Die Konformität von elektronischen Messmitteln mit den grundlegenden Anforderungen nach Artikel 10 wird mit den folgenden Verfahren nach Anhang 2 der
-Messmittelverordnung bewertet und bescheinigt:
 
 7
 
+8
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 680.11
 
 3
 
 941.210.2
-a.
+Art. 11
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+Verfahren für das Inverkehrbringen
+
+Die Konformität von elektronischen Messmitteln mit den grundlegenden Anforderungen nach Artikel 10 wird mit den folgenden Verfahren nach Anhang 2 der
+Messmittelverordnung bewertet und bescheinigt:
+a.
+
 Bauartprüfung (Modul B); und
 
-b.8 Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
+b.9 Erklärung der Konformität mit der Bauart auf der Grundlage einer internen
 Fertigungskontrolle mit überwachten Produktprüfungen in unregelmässigen
 Abständen (Modul C2).
 Art. 12
@@ -245,7 +247,7 @@ Art. 14
 
 Änderung bisherigen Rechts
 
-…9
+…10
 Art. 15
 
 Übergangsbestimmungen
@@ -258,9 +260,8 @@ Art. 16
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
-
-8
 9
+10
 
 4
 
@@ -274,11 +275,11 @@ Alkoholbestimmungsverordnung
 Anhang 1
 (Art. 8)
 
-Spezifische Anforderungen an nichtelektronische Messmittel
+Spezifische Anforderungen an Alkoholometer
 1
 
 Genauigkeitsklassen I–III
-Es gelten die Anforderungen der Norm OIML R 44, Ausgabe 198510.
+Es gelten die Anforderungen der Norm OIML R 44, Ausgabe 198511.
 
 2
 
@@ -286,22 +287,19 @@ Genauigkeitsklasse IV
 
 2.1
 
-Nichtelektronische Messmittel der Genauigkeitsklasse IV müssen einen
-Skalenabstand von 0,5 Prozent aufweisen. Der maximal tolerierbare Fehler
-beträgt einen Skalenabstand. Der Messbereich muss den zu bestimmenden
-Alkoholgehalt enthalten.
+Alkoholometer der Genauigkeitsklasse IV müssen einen Skalenabstand von
+0,5 Prozent aufweisen. Der maximal tolerierbare Fehler beträgt einen Skalenabstand. Der Messbereich muss den zu bestimmenden Alkoholgehalt enthalten.
 
 2.2
 
 Das Thermometer muss einen Skalenabstand von maximal 1,0 °C aufweisen.
 Der maximal tolerierbare Fehler beträgt einen halben Skalenabstand.
-In nichtelektronischen Messmitteln der Genauigkeitsklasse IV darf das
-Thermometer eingebaut sein.
+In Alkoholometern der Genauigkeitsklasse IV darf das Thermometer eingebaut sein.
 
 3
 
 Anwendungsbereiche
-Nichtelektronische Messmittel müssen mindestens folgenden Genauigkeitsklassen angehören:
+Alkoholometer müssen mindestens folgenden Genauigkeitsklassen angehören:
 
 3.1
 
@@ -311,7 +309,7 @@ Anwendungsbereich
 
 Genauigkeitsklasse
 
-AlkV11
+AlkV12
 
 Klasse II
 
@@ -323,7 +321,7 @@ als 200 Liter reinen Alkohol herstellen (Art. 13 AlkV)
 
 Klasse IV
 
-Verordnung des EDI vom 23. November 200512
+Verordnung des EDI vom 23. November 200513
 über alkoholische Getränke
 
 Klasse IV
@@ -331,10 +329,10 @@ Klasse IV
 
 Die anzuwendende Messmethode wird durch das Schweizerische Lebensmittelbuch (SLMB) vorgegeben.
 
-10
-
 11
+
 12
+13
 
 Recommandation Internationale OIML R 44, Alcoomètres et aéromètres pour alcool et
 thermomètres utilisés en alcoométrie, Edition 1985. Der Text der Norm kann in französischer oder englischer Sprache beim Eidgenössischen Institut für Metrologie, 3003 Bern
@@ -349,14 +347,14 @@ AS 2013 4977]. Siehe heute: die V des EDI vom 29. Nov. 2013 (SR 817.022.110 9).
 
 Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang 2
+Anhang 214
 (Art. 10)
 
 Spezifische Anforderungen an elektronische Messmittel
 1
 
 Normen
-Für elektronische Messmittel gelten die folgenden internationalen Normen13:
+Für elektronische Messmittel gelten die folgenden internationalen Normen15:
 – EN ISO 15212-1: 1999, Dichtemessgeräte nach dem Schwingerprinzip
 Teil 1: Laborgeräte;
 – EN ISO 15121-2: 2002, Dichtemessgeräte nach dem Schwingerprinzip,
@@ -364,26 +362,96 @@ Teil 2: Prozessgeräte für homogene Flüssigkeiten.
 
 2
 
-Umrechnung der Dichte in Alkoholgehalt
-Das elektronische Messmittel muss die gemessene Dichte unter Berücksichtigung der internationalen Alkoholtafeln nach Artikel 5 Absatz 3 in den Alkoholgehalt bei Referenztemperatur umrechnen und anzeigen.
+Messbereiche
+
+2.1
+
+Der Mindestmessbereich für elektronische Messmittel beträgt:
+Messgrösse
+
+Messbereich
+
+Alkoholgehalt in Massenprozent
+
+(0 … 100) % mass
+
+Alkoholgehalt in Volumenprozent
+
+(0 … 100) % vol
+
+2.2
+
+Das elektronische Messmittel muss die gemessene Dichte unter Berücksichtigung der internationalen Alkoholtafeln nach Artikel 6 Absatz 2 in den Alkoholgehalt bei Referenztemperatur umrechnen und anzeigen.
 
 3
 
-Anwendungsbereich
-Elektronische Messmittel dürfen in denjenigen Anwendungsbereichen
-verwendet werden, in denen nichtelektronische Messmittel der Genauigkeitsklasse IV verwendet werden dürfen (Anhang 1 Ziff. 3).
+Nennbetriebsbedingungen
+Die Werte der Nennbetriebsbedingungen sind von der Herstellerin wie folgt
+anzugeben:
 
-13
+3.1
+
+Für die klimatischen und mechanischen Einflussgrössen:
+– Mindesttemperaturbereich von –10 °C bis 40 °C für die klimatische
+Umgebung;
+– mechanische Umgebungsklasse M1;
+– elektromagnetische Umgebungsklasse E1.
+
+3.2
+
+Für die Einflussgrössen der elektrischen Leistung:
+– Spannungs- und Frequenzbereich für die Wechselspannungsversorgung;
+– Grenzwerte der Gleichspannungsversorgung.
+
+14
+15
 
 6
 
+Fassung gemäss Ziff. II Abs. 1 der V des EJPD vom 28. März 2017, in Kraft seit
+1. Mai 2017 (AS 2017 2621).
 Die Normen können bei der Schweizerischen Normen-Vereinigung (SNV), Bürglistr. 29,
 8400 Winterthur, www.snv.ch bezogen oder beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen werden.
 
 Alkoholbestimmungsverordnung
 
 941.210.2
-Anhang 3
+
+3.3
+
+Für den Umgebungsdruck:
+– Mindest- und Höchstwerte des Umgebungsdrucks: pmin ≤ 860 hPa,
+pmax ≥ 1060 hPa.
+
+4
+
+Fehlergrenzen
+Unter den Nennbetriebsbedingungen nach Ziffer 3 beträgt die zulässige
+Abweichung im Messbereich maximal die von der Herstellerin angegebene
+Genauigkeit.
+
+5
+
+Anwendungsbereich
+
+5.1
+
+Elektronische Messmittel dürfen in denjenigen Anwendungsbereichen
+verwendet werden, in denen Alkoholometer der Genauigkeitsklasse IV verwendet werden dürfen (Anhang 1 Ziff. 3).
+
+5.2
+
+Elektronische Messmittel mit einer Genauigkeit ≤ 0,1 % vol oder ≤ 0,1 %
+mass dürfen in denjenigen Anwendungsbereichen verwendet werden, in denen Alkoholometer der Genauigkeitsklasse II verwendet werden dürfen
+(Anhang 1 Ziff. 3).
+
+7
+
+941.210.2
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Anhang 316
 (Art. 12)
 
 Verfahren zur Erhaltung der Messbeständigkeit
@@ -426,15 +494,20 @@ Der Vergleich erfolgt bei der typischen Einsatztemperatur des elektronischen Mes
 
 2.3
 
-Die maximal zulässige Abweichung beträgt 0,1 % vol oder 0,1 % mass.
+Die maximal zulässige Abweichung entspricht den Fehlergrenzen nach
+Anhang 2 Ziffer 4.
 
-7
+16
+
+8
+
+Bereinigt gemäss Ziff. II Abs. 2 der V des EJPD vom 28. März 2017, in Kraft seit
+1. Mai 2017 (AS 2017 2621).
+
+Alkoholbestimmungsverordnung
 
 941.210.2
-
-Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
-
-Anhang 414
+Anhang 417
 (Art. 13)
 
 Konformitätskennzeichen und zusätzliche erforderliche
@@ -465,7 +538,8 @@ eingerahmt durch ein Rechteck, wobei die Höhe des Rechtecks der Höhe des Konfo
 folgenden Aufschriften:
 1. Name der Herstellerin,
 2. Nummer des Bauartprüfzertifikats,
-3. gegebenenfalls besondere Temperaturgrenzen in der Form:
+3. Genauigkeit in % vol oder % mass,
+4. gegebenenfalls besondere Temperaturgrenzen in der Form:
 «… °C / … °C».
 
 Einrichtung zum Anbringen des Konformitätskennzeichens
@@ -474,17 +548,22 @@ lassen, ohne beschädigt zu werden, und dass die Kennzeichen und Aufschriften be
 Kennzeichen und die Aufschriften sind einander deutlich zugeordnet am
 Messmittel anzubringen.
 
+17
+
+Bereinigt gemäss Ziff. I 3 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im
+Messwesen) (AS 2012 7183) und Ziff. II Abs. 2 der V des EJPD vom 28. März 2017, in
+Kraft seit 1. Mai 2017 (AS 2017 2621).
+
+9
+
+941.210.2
+
 1.3
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Verwendung eines Kennzeichnungsschildes
 Wird ein Kennzeichnungsschild verwendet, so muss es gesichert werden
-können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden.
-Ist das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel
-angebracht werden können.
+können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden. Ist das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel angebracht werden können.
 
-14
-
-8
-
-Bereinigt gemäss Ziff. I 3 der V vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im
-Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+10
