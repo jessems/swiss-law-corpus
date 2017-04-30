@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59296/fr"
+version: "2017-05-01"
+source: "https://www.lexfind.ch/tolv/59298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11222"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ l'industrie, l'artisanat et le commerce
 
 Etat au
 er
-1 janvier 2015
+1 mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13
@@ -39,20 +39,20 @@ cantonale sur le travail.
 Sous réserve des dispositions contraires du présent règlement, il exerce les
 compétences déléguées au canton par la loi fédérale.
 
-2. Service de l'emploi4)
-Art. 25) 1Pour l'accomplissement de sa tâche, le département dispose du
-service de l'emploi (ci-après: le service).
+2. Office des relations et des conditions de travail4)
+Art. 25) 1Pour l'accomplissement de sa tâche, le département dispose de
+l'office des relations et des conditions de travail, rattaché au service de l'emploi
+(ci-après: l'ORCT).
 2
 
-Le service est chargé notamment de:
+L’ORCT est chargé notamment de:
 
 a) requérir du Secrétariat d’Etat à l’économie (seco) l'assujettissement total ou
 partiel des entreprises industrielles à la loi fédérale;
 b) se prononcer en cas de doute sur l'applicabilité de la loi fédérale à des
 entreprises non industrielles ou à certains travailleurs occupés dans une
 entreprise industrielle ou non industrielle;
-c) tenir le registre cantonal des entreprises industrielles et informer les
-communes des inscriptions qui les concernent;
+
 RLN IX 199
 1)
 RS 822.11
@@ -67,13 +67,18 @@ er
 Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
 er
-1 août 2013.
+er
+1 août 2013 et modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 5)
-Nouvelle teneur selon A du 23 juin 1986 (RLN XI 490) et A du 8 octobre 1990 (RLN XV 184
+Teneur selon A du 23 juin 1986 (RLN XI 490) et A du 8 octobre 1990 (RLN XV 184) et A du 3
+er
+mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 1
 
 811.101
+c) tenir le registre cantonal des entreprises industrielles et informer les
+communes des inscriptions qui les concernent;
 d) assurer le contrôle des entreprises assujetties à la loi fédérale;
 e) recevoir et contrôler les règlements d'entreprises et les modifications qui y
 sont apportées;
@@ -88,7 +93,7 @@ l'exploitation et, le cas échéant, reconnaître des locaux dont les plans n'on
 pas été préalablement approuvés.
 
 3. Autres services cantonaux
-Art. 36) Le service peut solliciter la collaboration des autres services de
+Art. 36) L’ORCT peut solliciter la collaboration des autres services de
 l'administration cantonale.
 
 4. Communes
@@ -100,37 +105,45 @@ transformation des entreprises industrielles
 Art. 57) 1Les demandes d'approbation des plans de construction ou de
 transformation d'installations industrielles, ainsi que les documents qui s'y
 rapportent, notamment la formule "Etat descriptif", doivent être adressées en
-deux exemplaires au service.
+deux exemplaires à l’ORCT.
 2
 
-Le service communique un double de sa décision au Conseil communal, à la
+L’ORCT communique un double de sa décision au Conseil communal, à la
 Suva et à l'Inspection fédérale du travail.
 3
 
 Aucun permis ne peut être délivré par le Conseil communal compétent en
 vertu de la législation cantonale sur les constructions, tant et aussi longtemps
-que le service n'a pas approuvé les plans conformément à la loi fédérale.
+que l’ORCT n'a pas approuvé les plans conformément à la loi fédérale.
 
 III. Autorisations d'exploiter délivrées à des entreprises industrielles
 Art. 68) 1Les demandes d'autorisation d'exploiter une entreprise industrielle
-doivent être adressées au service.
-2
-
-L'autorisation est délivrée par le service après consultation de l'Inspection
-fédérale du travail; un double de cette décision est communiqué au Conseil
-communal, à la Suva et à l'Inspection fédérale du travail.
+doivent être adressées à l’ORCT.
 
 6)
+
 7)
+
 8)
 
 2
 
-Teneur selon A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006 (FO 2006 N° 39) et A
+er
+du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 3 mai 2017 (FO 2017 N° 18) avec
+er
+effet au 1 mai 2017
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 3 mai 2017 (FO 2017 N° 18) avec
+er
+effet au 1 mai 2017
 
 811.101
+2
+
+L'autorisation est délivrée par l’ORCT après consultation de l'Inspection
+fédérale du travail; un double de cette décision est communiqué au Conseil
+communal, à la Suva et à l'Inspection fédérale du travail.
 3
 
 Tant et aussi longtemps que cette décision n'a pas été prise, aucun permis
@@ -140,7 +153,7 @@ législation cantonale sur les constructions.
 IV. Installations des entreprises non industrielles
 Art. 79) 1Toute demande de permis de construction formulée par une
 entreprise non industrielle qui est assujettie à la loi fédérale doit être transmise
-pour préavis au service:
+pour préavis à l’ORCT:
 a) par l'autorité communale si cette dernière a été dispensée par le Conseil
 d'Etat de requérir le préavis des services de l'Etat au sens de l'article 31,
 alinéa 2, de la loi sur les constructions (LConstr.), du 25 mars 199610) et de
@@ -150,7 +163,7 @@ b) par le Département du développement territorial et de l'environnement,
 dans les autres cas.
 2
 
-Pour protéger la vie et la santé des travailleurs, le service peut exiger que des
+Pour protéger la vie et la santé des travailleurs, l’ORCT peut exiger que des
 mesures soient prises en application des dispositions de la loi fédérale. Les
 remarques formulées par le service feront partie intégrante du permis de
 construire délivré par le Conseil communal.
@@ -158,7 +171,7 @@ construire délivré par le Conseil communal.
 V. Emploi de jeunes gens âgés de moins de 15 ans
 Art. 812) 1Les entreprises soumises à la loi fédérale ne peuvent employer des
 jeunes gens ou des jeunes filles âgés de moins de quinze ans sans
-l'autorisation du service.
+l'autorisation de l’ORCT.
 2
 
 Les demandes d'autorisation de cette nature doivent être présentées par
@@ -166,41 +179,43 @@ l'employeur et accompagnées du consentement écrit du détenteur de la
 puissance paternelle.
 3
 
-S'il y a lieu, le service prend l'avis des autorités scolaires.
+S'il y a lieu, l’ORCT prend l'avis des autorités scolaires.
 
 VI. Dénonciations
 Art. 913) Toute infraction à une disposition de la législation fédérale ou
-cantonale à une décision administrative s'y rapportant doit être signalée au
-service, qui décide la suite qu'il convient de lui donner.
+cantonale à une décision administrative s'y rapportant doit être signalée à
+l’ORCT, qui décide la suite qu'il convient de lui donner.
 
-VII. Recours
-Art. 1014) 1Les décisions du service peuvent faire l'objet d'un recours au
-département.
-2
-
-Les décisions du département peuvent faire l'objet d'un recours au Tribunal
-cantonal.
 9)
 
+er
+
 Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1
-décembre 2014
+er
+décembre 2014 et A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 10)
 RSN 720.0
 11)
 RSN 720.1
 12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 3 mai 2017 (FO 2017 N° 18) avec
+er
+effet au 1 mai 2017
 13)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 3 mai 2017 (FO 2017 N° 18) avec
 er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-
-er
+effet au 1 mai 2017
 
 3
 
 811.101
+VII. Recours
+Art. 1014) 1Les décisions de l’ORCT peuvent faire l'objet d'un recours au
+département.
+2
+
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives est applicable sous
@@ -290,28 +305,30 @@ Art. 1217)
 2. Texte modifié
 Art. 1318)
 
-3. Texte abrogé
-Art. 14 Le règlement d'exécution de la loi fédérale sur le travail dans
-l'industrie, l'artisanat et le commerce, du 22 avril 196619), est abrogé.
+14)
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011 et A du
+er
+3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 15)
-
 RS 822.11
+16)
 er
 Teneur selon A du 1 février 1999 (FO 1999 N° 10) et A du 17 décembre 2014 (FO 2014 N°
 er
 51) avec effet au 1 janvier 2015
 17)
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-18)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-19)
-RLN III 706
-16)
 
 4
 
 811.101
+3. Texte abrogé
+Art. 14 Le règlement d'exécution de la loi fédérale sur le travail dans
+l'industrie, l'artisanat et le commerce, du 22 avril 196619), est abrogé.
+
 4. Exécution
 Art. 15 1Le département est chargé de l'application du présent règlement, qui
 entre en vigueur le 1er avril 1983.
@@ -319,5 +336,11 @@ entre en vigueur le 1er avril 1983.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+18)
+19)
+
+Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+RLN III 706
 
 5
