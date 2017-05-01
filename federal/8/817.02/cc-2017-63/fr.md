@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20170501-fr-pdf-a.pdf"
+version: "2017-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20170502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20170502-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.02
 
 (ODAlOUs)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 2 mai 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires (LDAl)1,
@@ -2251,7 +2251,7 @@ Personne responsable
 
 1 Il y a lieu de désigner, pour chaque établissement du secteur alimentaire et du
 
-secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).
+secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).34
 2 A défaut, la sécurité des produits dans l’établissement relève de la responsabilité de
 
 la direction de l’établissement ou de l’entreprise.
@@ -2280,30 +2280,27 @@ Art. 75
 Teneur du devoir
 
 Le devoir d’autocontrôle comprend en particulier les éléments suivants:
-a.
+34
+
 32
 
-pour les établissements du secteur alimentaire:
+L’erratum du 2 mai 2017 ne concerne que le texte italien (RO 2017 2695).
 
 Denrées alimentaires et objets usuels. O
 
-1.
-2.
-3.
-4.
-5.
-6.
-
 817.02
 
-la garantie des bonnes pratiques, y compris la garantie de la protection
+a.
+
+pour les établissements du secteur alimentaire:
+1. la garantie des bonnes pratiques, y compris la garantie de la protection
 contre la tromperie,
-l’application de la méthode de l’analyse des dangers et des points de
+2. l’application de la méthode de l’analyse des dangers et des points de
 contrôle critiques (Hazard Analysis and Critical Control Point(s), système HACCP) ou de leurs principes,
-le prélèvement d’échantillons et l’analyse,
-la traçabilité,
-le retrait et le rappel,
-la documentation;
+3. le prélèvement d’échantillons et l’analyse,
+4. la traçabilité,
+5. le retrait et le rappel,
+6. la documentation;
 
 b.
 
@@ -2338,10 +2335,9 @@ Bonnes pratiques d’hygiène
 1 Les bonnes pratiques d’hygiène pour les denrées alimentaires comprennent toutes
 
 les mesures qui permettent d’exclure les effets préjudiciables sur les matières premières, les produits intermédiaires, les produits semi-finis et les produits finis. Elles
-sont régies par le Code d’usages international recommandé du Codex Alimentarius34.
+sont régies par le Code d’usages international recommandé du Codex Alimentarius35.
 2 La garantie des bonnes pratiques d’hygiène comprend notamment:
-
-34
+35
 
 www.codexalimentarius.org; Code d’usages international recommandé – principes
 généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
@@ -2507,7 +2503,7 @@ Denrées alimentaires et objets usuels
 
 a.
 
-tenir compte des codes des usages pertinents du Codex Alimentarius35;
+tenir compte des codes des usages pertinents du Codex Alimentarius36;
 
 b.
 
@@ -2539,7 +2535,7 @@ Analyses visant à détecter les agents zoonotiques
 
 Les établissements du secteur alimentaire qui procèdent eux-mêmes à des analyses
 visant à détecter des agents zoonotiques et qui font parallèlement l’objet d’un programme de surveillance au sens de l’art. 11, al. 2, de l’ordonnance du 16 décembre
-2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels36
+2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels37
 sont tenus:
 a.
 
@@ -2559,8 +2555,8 @@ Art. 83
 
 de la distribution:
 
-35
 36
+37
 
 36
 
@@ -2818,7 +2814,7 @@ Modalités d’importation
 1 Toute personne qui importe des denrées alimentaires soumises à des contrôles
 
 renforcés en vertu de l’annexe 1 ou 3 de l’ordonnance du 16 décembre 2016 sur
-l’exécution de la législation sur les denrées alimentaires (OELDAl)37 doit notifier
+l’exécution de la législation sur les denrées alimentaires (OELDAl)38 doit notifier
 par voie électronique à l’autorité compétente pour les contrôles officiels:
 a.
 
@@ -2834,13 +2830,13 @@ la nature du lot.
 Genève.
 3 Pour la notification, il y a lieu de compléter la partie I du formulaire figurant à
 
-l’annexe II du règlement (UE) no 669/200938 (document commun d’entrée; DCE) et
+l’annexe II du règlement (UE) no 669/200939 (document commun d’entrée; DCE) et
 de transmettre celui-ci à l’autorité d’exécution compétente du point d’entrée désigné,
 au moins un jour ouvrable avant l’arrivée du lot.
 4 La personne assujettie à l’obligation de déclarer ne doit déclarer les denrées ali-
 
 mentaires visées à l’al. 1 qu’après leur libération par l’OSAV en vue de la taxation
-au sens de l’art. 25 LD39.
+au sens de l’art. 25 LD40.
 5 Dans la déclaration en douane, elle doit indiquer le numéro du DCE et le montant
 
 des émoluments fixé par l’OSAV lors du contrôle.
@@ -2849,10 +2845,10 @@ des émoluments fixé par l’OSAV lors du contrôle.
 officiels:
 a.
 
-37
 38
-
 39
+
+40
 
 40
 
@@ -2889,16 +2885,16 @@ Documents requis
 1 Les denrées alimentaires soumises à des contrôles renforcés en vertu de l’art. 90,
 
 al. 1, ne peuvent être importées en Suisse que sur présentation du document correspondant à la partie II du formulaire figurant à l’annexe II du règlement (UE)
-no 669/200940, complété par l’autorité compétente.
+no 669/200941, complété par l’autorité compétente.
 2 Les échantillonnages et analyses visés dans la partie II du formulaire de l’annexe II
 
 du règlement (UE) no 669/2009 doivent être effectués conformément au règlement
-(CE) no 401/200641 ou selon des procédés équivalents.
+(CE) no 401/200642 ou selon des procédés équivalents.
 3 Les denrées alimentaires soumises à des contrôles renforcés en raison du risque
 
 élevé de contamination par les aflatoxines doivent être accompagnées non seulement
 du DCE mais aussi du certificat sanitaire et des résultats d’analyses visés à l’annexe
-II du règlement (UE) no 884/201442. Le certificat sanitaire doit être rempli, signé et
+II du règlement (UE) no 884/201443. Le certificat sanitaire doit être rempli, signé et
 vérifié par un représentant habilité de l’une des autorités compétentes visées à
 l’art. 5, par. 2, du règlement d’exécution mentionné.
 4 Le certificat d’exportation doit être rédigé dans l’une des langues officielles de la
@@ -2914,10 +2910,10 @@ Délégation de la compétence législative
 Le DFI détermine celles de ses dispositions administratives ou techniques que
 l’OSAV peut adapter régulièrement en fonction de l’évolution des connaissances
 scientifiques et techniques, et en fonction des législations adoptées par les principaux partenaires commerciaux de la Suisse.
-40
 41
-
 42
+
+43
 
 Voir note de bas de page relative à l’art. 90, al. 3.
 Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des
@@ -2958,7 +2954,7 @@ Abrogation et modification d’autres actes
 
 1 L’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets
 
-usuels43 est abrogée.
+usuels44 est abrogée.
 2 La modification d’autres actes est réglée en annexe.
 
 Art. 95
@@ -2997,7 +2993,7 @@ aux dispositions applicables à l’importation de denrées alimentaires soumise
 ordonnance s’applique à la composition, à l’étiquetage et à la publicité des denrées
 alimentaires et des objets usuels, à condition que le délai transitoire prévu à l’al. 1,
 let. a, ne s’applique pas; les denrées alimentaires et les objets usuels composés et
-43
+44
 
 42
 
@@ -3046,9 +3042,9 @@ Annexe
 
 Modification d’autres actes
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…44
+…45
 
-44
+45
 
 44
 
