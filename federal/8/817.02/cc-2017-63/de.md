@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016 (LGV)"
 short: "LGV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20170501-de-pdf-a.pdf"
+version: "2017-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20170502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-63-20170502-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Gebrauchsgegenständeverordnung
 817.02
 
 (LGV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 2. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Lebensmittelgesetz vom 20. Juni 20141 (LMG),
@@ -2164,7 +2164,7 @@ Verantwortliche Person
 1 Für jeden Lebensmittel- und jeden Gebrauchsgegenständebetrieb ist eine verant-
 
 wortliche Person mit Geschäftsadresse in der Schweiz zu bezeichnen (Art. 2 Abs. 1
-Ziff. 7).
+Ziff. 7).34
 2 Ist keine solche bestimmt, so ist für die Produktesicherheit im Betrieb die Betriebsoder Unternehmensleitung verantwortlich.
 
 Art. 74
@@ -2199,6 +2199,8 @@ Inhalt der Pflicht
 
 Die Pflicht zur Selbstkontrolle beinhaltet insbesondere:
 
+34
+
 32
 
 a.
@@ -2216,10 +2218,12 @@ b.
 
 bei Gebrauchsgegenständebetrieben:
 1. die Prüfung der Sicherheit der Gebrauchsgegenstände,
-2. bei Bedarfsgegenständen und kosmetischen Mitteln: die gute Herstellungspraxis,
+
+Die Berichtigung vom 2. Mai 2017 betrifft nur den italienischen Text (AS 2017 2695).
 
 Lebensmittel- und Gebrauchsgegenständeverordnung
 
+2.
 3.
 4.
 5.
@@ -2228,6 +2232,7 @@ c.
 
 817.02
 
+bei Bedarfsgegenständen und kosmetischen Mitteln: die gute Herstellungspraxis,
 die Probenahme und die Analyse,
 bei Bedarfsgegenständen, kosmetischen Mitteln und Spielzeug: die
 Rückverfolgbarkeit,
@@ -2250,10 +2255,10 @@ Gute Hygienepraxis
 1 Die gute Hygienepraxis bei Lebensmitteln umfasst alle Massnahmen, die eine
 
 Beeinträchtigung von Rohstoffen, Zwischenprodukten und Halbfabrikaten sowie
-Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius34.
+Endprodukten ausschliessen. Sie richtet sich nach den international gültigen Standards des Codex Alimentarius35.
 2 Zur Sicherstellung der guten Hygienepraxis gehören insbesondere:
 
-34
+35
 
 a.
 
@@ -2410,7 +2415,7 @@ erreicht werden können.
 
 a.
 
-die einschlägigen Verfahrenskodizes des Codex Alimentarius35 berücksichtigen;
+die einschlägigen Verfahrenskodizes des Codex Alimentarius36 berücksichtigen;
 
 b.
 
@@ -2420,7 +2425,7 @@ die korrekte Umsetzung der Verfahren nach Artikel 78 Absatz 1 sicherstellen.
 
 festlegen.
 
-35
+36
 
 www.codexalimentarius.org; Recommended international Code of Practice, General
 Principles of Food Hygiene 1-1969; zuletzt geändert 2003.
@@ -2451,7 +2456,7 @@ Eigene Zoonoseuntersuchungen
 
 Lebensmittelbetriebe, die selber Untersuchungen auf Zoonoseerreger durchführen,
 die auch Gegenstand eines Überwachungsprogramms im Sinne von Artikel 11
-Absatz 2 der Verordnung vom 16. Dezember 201636 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
+Absatz 2 der Verordnung vom 16. Dezember 201637 über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände sind, sind verpflichtet:
 a.
 
 Ergebnisse und isolierte Stämme während mindestens dreier Jahre aufzubewahren;
@@ -2494,7 +2499,7 @@ Spielzeug.
 
 zugsbehörde Auskunft geben können darüber:
 
-36
+37
 
 36
 
@@ -2713,7 +2718,7 @@ Einfuhrmodalitäten
 1 Wer
 
 Lebensmittel einführt, die nach Anhang 1 oder 3 der Verordnung vom
-16. Dezember 201637 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
+16. Dezember 201638 über den Vollzug der Lebensmittelgesetzgebung (LMVV)
 verstärkt kontrolliert werden, muss der für die amtliche Kontrolle zuständigen Behörde elektronisch melden:
 a.
 
@@ -2726,11 +2731,11 @@ die Art der Sendung.
 2 Einfuhren nach Absatz 1 haben über die Flughäfen Zürich oder Genf zu erfolgen.
 3 Für die Meldung ist Teil I des Formulars von Anhang II der Verordnung (EU)
 
-Nr. 669/200938 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
+Nr. 669/200939 (gemeinsames Dokument; GDE) auszufüllen und der Vollzugsbehörde des Eingangsorts mindestens einen Arbeitstag vor Ankunft der Sendung zu
 übermitteln.
 4 Die anmeldepflichtige Person darf Lebensmittel nach Absatz 1 erst nach der Frei-
 
-gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG39 anmelden.
+gabe durch das BLV zur Zollveranlagung nach Artikel 25 ZG40 anmelden.
 5 Sie muss in der Zollanmeldung die Nummer des GDE und die vom BLV anlässlich
 
 der Kontrolle festgesetzten Gebühren angeben.
@@ -2756,13 +2761,13 @@ Erforderliche Dokumente
 1 Verstärkt zu kontrollierende Lebensmittel nach Artikel 90 Absatz 1 dürfen nur
 
 dann in die Schweiz eingeführt werden, wenn das von der zuständigen Behörde in
-Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200940 ergänzte
+Teil II des Formulars von Anhang II der Verordnung (EU) Nr. 669/200941 ergänzte
 Dokument vorliegt.
-37
 38
-
 39
+
 40
+41
 
 40
 
@@ -2780,11 +2785,11 @@ Lebensmittel- und Gebrauchsgegenständeverordnung
 2 Die Probenahme und die Analyse gemäss Teil II des Formulars von Anhang II der
 
 Verordnung (EU) Nr. 669/2009 müssen nach den Bestimmungen der Verordnung
-(EG) Nr. 401/200641 oder nach gleichwertigen Verfahren vorgenommen worden
+(EG) Nr. 401/200642 oder nach gleichwertigen Verfahren vorgenommen worden
 sein.
 3 Für Lebensmittel, die wegen des Risikos einer erhöhten Aflatoxin-Kontamination
 
-verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201442 vorliegen. Die Genusstauglichkeitsbescheinigung muss
+verstärkt zu kontrollieren sind, muss nebst dem GDE eine Genusstauglichkeitsbescheinigung mit den Analyseergebnissen nach Anhang II der Durchführungsverordnung (EU) Nr. 884/201443 vorliegen. Die Genusstauglichkeitsbescheinigung muss
 von einer bevollmächtigten Person einer in Artikel 5 Absatz 2 der genannten Durchführungsverordnung aufgeführten Stelle ausgefüllt, unterzeichnet und beglaubigt
 worden sein.
 4 Die
@@ -2817,9 +2822,9 @@ eröffnet es diesen die vorgesehene Änderung. Jedes Departement kann innerhalb
 von 30 Tagen den Bundesrat zum Entscheid anrufen. Dieser entscheidet über die
 Änderung und beauftragt das EDI, die Verordnung entsprechend zu ändern.
 
-41
-
 42
+
+43
 
 Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung
 der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmittel, ABl. L 70 vom 9.3.2006, S. 12; zuletzt geändert durch
@@ -2843,7 +2848,7 @@ Aufhebung und Änderung anderer Erlasse
 1 Die
 
 Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November
-200543 wird aufgehoben.
+200544 wird aufgehoben.
 
 2 Die Änderung anderer Erlasse ist im Anhang geregelt.
 
@@ -2900,7 +2905,7 @@ Bewilligungen seien nach neuem Recht nicht mehr erforderlich.
 5 Bewilligungen, die nach bisherigem Recht unbefristet erteilt worden sind, müssen
 
 bis zum 30. April 2021 erneuert werden. Sie erlöschen, wenn bis zu diesem Zeitpunkt kein Antrag auf Erneuerung gestellt wird.
-43
+44
 
 42
 
@@ -2930,9 +2935,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…44
+…45
 
-44
+45
 
 44
 
