@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2017-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170127-fr-pdf-a.pdf"
+version: "2017-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170502-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la République islamique d’Iran
 
 946.231.143.6
 
-du 11 novembre 2015 (Etat le 27 janvier 2017)
+du 11 novembre 2015 (Etat le 2 mai 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -2360,7 +2360,8 @@ Personnes physiques visées par les sanctions financières
 
 44
 
-Cette annexe n’est pas publiée au RO (RO 2016 1477). Elle peut être commandée au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultée sur
-www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
-l’exportation et sanctions > Sanctions / Embargos.
+Cette annexe n’est pas publiée au RO (RO 2016 1477, 2017 2697). Le texte de l’annexe
+peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou
+consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique >
+Relations économiques > Contrôles à l’exportation et sanctions > Sanctions/Embargos >
+Sanctions de la Suisse.
