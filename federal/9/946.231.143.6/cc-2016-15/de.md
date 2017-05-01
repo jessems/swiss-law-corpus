@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2017-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170127-de-pdf-a.pdf"
+version: "2017-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20170502/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-15-20170502-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 11. November 2015 (Stand am 27. Januar 2017)
+vom 11. November 2015 (Stand am 2. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -157,9 +157,6 @@ der Bewilligungspflicht nach Absatz 1 Buchstabe b ausgenommen sind
 Dienstleistungen für Güter, für welche das SECO eine Bewilligung nach Absatz 3bis
 erteilt hat.8
 
-4 Sofern dies aufgrund der Resolution 2231 (2015) des UNO-Sicherheitsrats vom
-
-20. Juli 20159 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
 2
 
 3
@@ -188,6 +185,9 @@ Eingefügt durch Ziff. I der V vom 18. Mai 2016, in Kraft seit 18. Mai 2016
 
 Aussenhandel
 
+4 Sofern dies aufgrund der Resolution 2231 (2015) des UNO-Sicherheitsrats vom
+
+20. Juli 20159 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
 5 Die Ausübung einer Tätigkeit nach Absatz 1 ist dem SECO innerhalb von fünf
 
 Arbeitstagen zu melden. Das SECO meldet die Ausübung dem UNO-Sicherheitsrat
@@ -223,6 +223,11 @@ Vereinten Nationen, der Europäischen Union oder des Bundes, durch Medienvertret
 
 sischen Departements für auswärtige Angelegenheiten (EDA), Ausnahmen von den
 Verboten nach den Absätzen 1–4 bewilligen für:
+
+9
+
+4
+
 a.
 
 nichtletales militärisches Gerät, das ausschliesslich für humanitäre Zwecke
@@ -233,7 +238,15 @@ b.
 
 Jagd- und Sportwaffen sowie Munition, Zubehör und Ersatzteile dafür.
 
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet
+unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
+and Security > Security Council > Documents > Resolutions
+
+Massnahmen gegenüber der Islamischen Republik Iran. V
+
 Art. 5
+
+946.231.143.6
 
 Verbote betreffend Ausrüstung, Technologie und Software zu
 Überwachungszwecken
@@ -242,21 +255,9 @@ Verbote betreffend Ausrüstung, Technologie und Software zu
 
 Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Ausrüstung,
 Technologie und Software nach Anhang 4, die für das Überwachen und Abhören des
-
-9
-
-4
-
-Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet
-unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
-and Security > Security Council > Documents > Resolutions
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
 Internets und des Telefonverkehrs benützt werden können, an iranische Personen
 oder Organisationen oder zur Verwendung im Iran sind verboten.
+
 2 Die Erbringung von technischer Hilfe oder von Vermittlungsdiensten sowie die
 
 Gewährung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung,
@@ -291,16 +292,15 @@ folgende Güter, Technologien oder Software entwickeln oder herstellen:
 10. Dezember 200412,
 2. Güter, Technologie oder Software nach Anhang 2 Teil 1 GKV13,
 3. Güter, Technologie oder Software nach Anhang 2 Ziffer 2.
+
 2 Unternehmen nach Absatz 1 müssen für die Entgegennahme von Darlehen oder
+
 Krediten von iranischen Personen oder Organisationen eine Bewilligung einholen.
-3 Das SECO erteilt die Bewilligung sofern die Tätigkeit mit dem JCPOA14 vereinbar ist.
 
 10
 11
 12
 13
-
-14
 
 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
@@ -308,7 +308,6 @@ SR 946.202.1
 SR 732.11
 SR 946.202.1; der Inhalt von Anhang 2 GKV kann im Internet abgerufen werden unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolution 2231 (2015) enthalten. Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace and Security > Security Council > Documents > Resolutions
 
 5
 
@@ -316,6 +315,7 @@ Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolu
 
 Aussenhandel
 
+3 Das SECO erteilt die Bewilligung sofern die Tätigkeit mit dem JCPOA14 vereinbar ist.
 4 Sofern dies aufgrund der Resolution 2231 (2015) des UNO-Sicherheitsrats vom
 
 20. Juli 201515 erforderlich ist, holt das SECO die Stellungnahme des UNOSicherheitsrats oder der Gemeinsamen Kommission nach dem JCPOA ein.
@@ -347,6 +347,15 @@ Finanzdaten verwendet werden.
 
 SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter
 Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+
+14
+
+15
+
+16
+
+6
+
 a.
 
 Vermeidung von Härtefällen;
@@ -371,18 +380,7 @@ Umsetzung des JCPOA16; oder
 f.
 
 Wahrung schweizerischer Interessen.
-
-4 Das SECO bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zustän-
-
-digen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD) und,
-falls anwendbar, gemäss den massgeblichen Resolutionen des UNO-Sicherheitsrats.
-
-15
-
-16
-
-6
-
+Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolution 2231 (2015) enthalten. Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace and Security > Security Council > Documents > Resolutions
 Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen sind im Internet
 unter folgender Adresse auf Französisch oder Englisch einsehbar: www.un.org > Peace
 and Security > Security Council > Documents > Resolutions
@@ -390,9 +388,13 @@ Der Text des Gemeinsamen umfassenden Aktionsplans ist in Anhang A der UNO-Resolu
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
-Art. 8
-
 946.231.143.6
+
+4 Das SECO bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zustän-
+
+digen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD) und,
+falls anwendbar, gemäss den massgeblichen Resolutionen des UNO-Sicherheitsrats.
+Art. 8
 
 Meldepflicht für gesperrte Vermögenswerte
 
@@ -453,18 +455,17 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
+7
+
+946.231.143.6
 Art. 11
+
+Aussenhandel
 
 Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach
-7
-
-946.231.143.6
-
-Aussenhandel
-
 dieser Verordnung, nach der Verordnung vom 19. Januar 201117 über Massnahmen
 gegenüber der Islamischen Republik Iran oder nach der Verordnung vom
 14. Februar 200718 über Massnahmen gegenüber der Islamischen Republik Iran
@@ -2193,6 +2194,6 @@ die Finanzsanktionen richten
 
 42
 
-Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 1477). Er kann beim SECO,
-Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+Dieser Anhang wird in der AS nicht veröffentlicht (AS 2016 1477 2697). Er kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
 www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
