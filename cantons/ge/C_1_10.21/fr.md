@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/174881/fr"
+version: "2017-05-03"
+source: "https://www.lexfind.ch/tolv/174882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -146,11 +146,10 @@ b) du suivi collégial des élèves par les enseignants;
 c) de la gestion des ressources humaines;
 d) de la gestion administrative, financière et des services;
 e) de la gestion des relations, de la collaboration et de la communication internes et externes à l'établissement scolaire. (32)
-3 Il préside le conseil d'établissement scolaire selon le règlement sur les conseils d'établissement, du 17 décembre 2007. (32)
-4 Il peut être chargé de l’inspection des écoles privées, qui sont tenues de se conformer aux exigences prévues à l’article 2, alinéa 1, du présent règlement. Demeurent réservées les
+3 Il peut être chargé de l’inspection des écoles privées, qui sont tenues de se conformer aux exigences prévues à l’article 2, alinéa 1, du présent règlement. Demeurent réservées les
 exigences particulières des écoles privées à vocation internationale qui dispensent un ou plusieurs programmes nationaux ou internationaux compatibles avec un enseignement de
-base au sens de l’article 62 de la Constitution fédérale, du 18 avril 1999.(32)
-5 Ses attributions sont précisées dans un cahier des charges.
+base au sens de l’article 62 de la Constitution fédérale, du 18 avril 1999.(34)
+4 Ses attributions sont précisées dans un cahier des charges. (34)
 Art. 11(21) Attributions du corps enseignant
 1 Sous la responsabilité du directeur d'établissement scolaire, les membres du corps enseignant participent au fonctionnement de leur école. (32)
 2 Les attributions des membres du corps enseignant sont précisées dans des cahiers des charges spécifiques. (32)
@@ -197,8 +196,8 @@ f) contribuer au développement des compétences et à la formation des enseigna
 
 Chapitre IIIA(26) Formation professionnelle initiale
 Art. 12A(26) Formation professionnelle initiale – Enseignement général
-
 1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction
+
 publique, du 17 septembre 2015.(31)
 2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître l’équivalence d’une autre formation professionnelle.
 Art. 12B(26) Critères d’admission à la formation initiale – Niveau d’exigence en langues
@@ -273,8 +272,8 @@ Art. 21A(23) Inscriptions dans l'enseignement public en cours de scolarité obli
 1 Les élèves qui intègrent l'école primaire publique en cours de scolarité obligatoire sont en principe placés dans l'année descolarité et le type de classe qui correspondent à leur âge.
 2 En cas de doute sur la capacité de l'élève à suivre l'enseignement, la direction de l'établissement concerné peut lui imposer un examen et un temps d'essai d'une durée maximum d'un
 trimestre. S'il apparaît que l'élève n'a pas acquis les objectifs d'apprentissage requis pour l'année de scolarité correspondant à sa classe d'âge, la direction de l'établissementconcerné
-
 inscrit l'élève dans l'année immédiatement inférieure à celle qu'il devrait suivre.
+
 Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de l'élève
 
 3 Sous réserve de l'alinéa 5, la direction générale de l'enseignement obligatoire peut autoriser l'admission d'un enfant dans une année de scolarité supérieure à celle de sa classe
@@ -354,7 +353,6 @@ Art. 32 Dispenses de certaines leçons
 2 Le département peut exiger des attestations médicales et, le cas échéant, le service de santé de l'enfance et de la jeunesse (25) peut ordonner des examens complémentaires.
 Art. 32A(32) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions de la présente section, un rapport d'infraction peut être adressé par la direction de l'établissement à la direction générale de l’enseignement
-
 obligatoire, compétente pour prononcer les amendes selon l'article 39 de la loi sur l'instruction publique, du 17 septembre 2015.
 
 Section 5 Assurances et réparation de dommages causés par les enfants
@@ -528,8 +526,8 @@ concernées par les épreuves cantonales.
 Section 3(10) Apprentissages dans la vie scolaire
 Art. 44(21) Modalités d'évaluation
 Au cycle élémentaire, dès le 2 e trimestre de la 1 re année primaire, et au cycle moyen, l'évaluation des apprentissages dans la vie scolaire fait l'objet d'appréciations exprimées selon
-
 les termes de l'article 41, alinéa 3. Elle repose sur les composantes suivantes :
+
 a) la prise en charge par l'élève de son travail personnel;
 b) la qualité des relations avec les autres élèves et les adultes;
 c) le respect des règles de vie commune;
@@ -685,6 +683,7 @@ Dans le cadre de l’enseignement primaire, les autorités communales ont les co
 Application des lois et règlements
 
 a) elles doivent leur concours au département en veillant, dans la limite de leurs compétences, à l’observation des lois et règlements sur l’instruction publique et en signalant toute
+
 infraction à l’autorité scolaire;
 Locaux et mobiliers scolaires
 
@@ -833,6 +832,7 @@ n.t. : chap. I, 1, 2/1, 2/2, 2A, 3, 7, 9, 10 (note), 10/1, 10/2, 10/3, 10/4, 11/
 47/2, 47/4, 48, 50/1, 50/3, 50/4, 51/2, 51/3, 52/2, 52/3, 53/2, 54, 55/1, 55/2, 55/4, section 7 du chap. VI, 57, 59A/1, 59A/2, 59B/1, 60/2, 66, 68, 70, 71, 72/b, 72/d, 72/i, 73/2;
 a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 33. n.t. : 13
+34. a. : 10/3 (d. : 10/4-5 >> 10/3-4)
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -843,3 +843,4 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 22.06.2016 29.08.2016
 
 27.07.2016 29.08.2016
+26.04.2017 03.05.2017
