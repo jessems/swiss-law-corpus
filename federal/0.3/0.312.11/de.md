@@ -4,8 +4,8 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Änderungen des Römer Statuts vom 11. Juni 2010 des Internationalen Strafgerichtshofs betreffend das Verbrechen der Aggression"
 lang: "de"
-version: "2016-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20160910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20160910-de-pdf-a.pdf"
+version: "2017-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20170503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20170503-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20153
 Ratifikationsurkunde durch die Schweiz hinterlegt am 10. September 2015
 In Kraft getreten für die Schweiz am 10. September 2016
 
-(Stand am 10. September 2016)
+(Stand am 3. Mai 2017)
 
 Die Überprüfungskonferenz,
 unter Hinweis auf Artikel 12 Absatz 1 des Römer Statuts des Internationalen Strafgerichtshofs vom 17. Juli 19984 (Statut),
@@ -54,9 +54,8 @@ Art. 1 Abs. 1 Bst. a des BB vom 20. März 2015 (AS 2015 3823).
 4
 SR 0.312.1
 5
-Anhang II wird in der AS nicht publiziert. Der Text ist in seinen Originalsprachen
-zugänglich unter www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions
-> Conférence de révision > RC/Res.6.
+Anhang II wird in der AS nicht publiziert. Der Text ist in seinen Originalsprachen zugänglich unter www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions >
+Conférence de révision > RC/Res.6.
 
 1
 
@@ -246,7 +245,7 @@ Verhalten belangt werden, es sei denn, das Verfahren vor dem anderen Gericht:
 Verbrechen der Aggression.
 Änd. des Römer Statuts des Internationalen Strafgerichtshofs
 
-Geltungsbereich am 19. Juli 20168
+Geltungsbereich am 3. Mai 20178
 Vertragsstaaten
 
 Ratifikation
@@ -255,8 +254,10 @@ Beitritt (B)
 Inkrafttreten
 
 Andorra
+Argentinien
 Belgien
 Botsuana
+Chile
 Costa Rica
 Deutschland
 El Salvador
@@ -271,9 +272,13 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
+Niederlande
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Österreich
 Palästina
 Polen
+Portugal
 Samoa
 San Marino
 Schweiz
@@ -286,9 +291,12 @@ Uruguay
 Zypern
 
 26. September 2013
+28. April
+2017
 26. November 2013
 4. Juni
 2013
+23. September 2016
 5. Februar
 2015
 3. Juni
@@ -312,28 +320,15 @@ Zypern
 2015
 1. März
 2016
-17. Juli
-2014
-26. Juni
-2016 B
-25. September 2014
-25. September 2012
-14. November 2014
-10. September 2015
-28. April
-2014
-25. September 2013
-25. September 2014
-13. November 2012
-12. März
-2015
-26. September 2013
-25. September 2013
+23. September 2016
 
 26. September 2014
+28. April
+2018
 26. November 2014
 4. Juni
 2014
+23. September 2017
 5. Februar
 2016
 3. Juni
@@ -357,11 +352,37 @@ Zypern
 2016
 1. März
 2017
+23. September 2017
+
+23. September 2016
+17. Juli
+2014
+26. Juni
+2016 B
+25. September 2014
+11. April
+2017
+25. September 2012
+14. November 2014
+10. September 2015
+28. April
+2014
+25. September 2013
+25. September 2014
+13. November 2012
+12. März
+2015
+26. September 2013
+25. September 2013
+
+23. September 2017
 17. Juli
 2015
 26. Juni
 2017
 25. September 2015
+11. April
+2018
 25. September 2013
 14. November 2015
 10. September 2016
@@ -377,8 +398,7 @@ Zypern
 
 8
 
-AS 2015 3825, 2016 2849. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2015 3825, 2016 2849 und 2017 2893. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 

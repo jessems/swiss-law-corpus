@@ -4,8 +4,8 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Emendamenti allo Statuto di Roma dell' 11 giugno 2010 della Corte penale internazionale relativi al crimine di aggressione"
 lang: "it"
-version: "2016-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20160910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20160910-it-pdf-a.pdf"
+version: "2017-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20170503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20170503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvati dall’Assemblea federale il 20 marzo 20153
 Strumenti di ratifica depositati dalla Svizzera il 10 settembre 2015
 Entrati in vigore per la Svizzera il 10 settembre 2016
 
-(Stato 10 settembre 2016)
+(Stato 3 maggio 2017)
 
 La Conferenza di revisione,
 ricordando l’articolo 12 paragrafo 1 dello Statuto di Roma della Corte penale internazionale del 17 luglio 19984 (Statuto);
@@ -250,17 +250,19 @@ Corte solo se il procedimento di fronte all’altra giurisdizione:
 Crimine di aggressione.
 Em. allo Statuto di Roma della Corte penale internazionale
 
-Campo d’applicazione il 19 luglio 20168
+Campo d’applicazione il 3 maggio 20178
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Andorra
+Argentina
 Austria
 Belgio
 Botswana
 Ceca, Repubblica
+Cile
 Cipro
 Costa Rica
 Croazia
@@ -276,8 +278,12 @@ Lituania
 Lussemburgo
 Macedonia
 Malta
+Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Palestina
 Polonia
+Portogallo
 Samoa
 San Marino
 Slovacchia
@@ -288,10 +294,12 @@ Trinidad e Tobago
 Uruguay
 
 26 settembre
+28 aprile
 17 luglio
 26 novembre
 4 giugno
 12 marzo
+23 settembre
 25 settembre
 5 febbraio
 20 dicembre
@@ -307,8 +315,84 @@ Uruguay
 15 gennaio
 1° marzo
 30 gennaio
+23 settembre
+
+2013
+2017
+2014
+2013
+2013
+2015
+2016
+2013
+2015
+2013
+2016
+2013
+2015
+2014
+2013
+2016
+2014
+2012
+2015
+2013
+2016
+2015
+2016
+
+26 settembre
+28 aprile
+17 luglio
+26 novembre
+4 giugno
+12 marzo
+23 settembre
+25 settembre
+5 febbraio
+20 dicembre
+3 marzo
+27 marzo
+30 dicembre
+5 dicembre
+3 giugno
+17 giugno
+25 settembre
+8 maggio
+7 dicembre
+15 gennaio
+1° marzo
+30 gennaio
+23 settembre
+
+2014
+2018
+2015
+2014
+2014
+2016
+2017
+2014
+2016
+2014
+2017
+2014
+2016
+2015
+2014
+2017
+2015
+2013
+2016
+2014
+2017
+2016
+2017
+
+23 settembre
 26 giugno
 25 settembre
+11 aprile
 25 settembre
 14 novembre
 28 aprile
@@ -317,107 +401,53 @@ Uruguay
 10 settembre
 13 novembre
 26 settembre
+
+2016
+2016 A
+2014
+2017
+2012
+2014
+2014
+2013
+2014
+2015
+2012
+2013
+
+23 settembre
+26 giugno
+25 settembre
+11 aprile
+25 settembre
+14 novembre
+28 aprile
+25 settembre
+25 settembre
+10 settembre
+13 novembre
+26 settembre
+
+2017
+2017
+2015
+2018
+2013
+2015
+2015
+2014
+2015
+2016
+2013
+2014
 
 8
 
 Entrata in vigore
 
-2013
-2014
-2013
-2013
-2015
-2013
-2015
-2013
-2016
-2013
-2015
-2014
-2013
-2016
-2014
-2012
-2015
-2013
-2016
-2015
-2016 A
-2014
-2012
-2014
-2014
-2013
-2014
-2015
-2012
-2013
-
-26 settembre
-17 luglio
-26 novembre
-4 giugno
-12 marzo
-25 settembre
-5 febbraio
-20 dicembre
-3 marzo
-27 marzo
-30 dicembre
-5 dicembre
-3 giugno
-17 giugno
-25 settembre
-8 maggio
-7 dicembre
-15 gennaio
-1° marzo
-30 gennaio
-26 giugno
-25 settembre
-25 settembre
-14 novembre
-28 aprile
-25 settembre
-25 settembre
-10 settembre
-13 novembre
-26 settembre
-
-2014
-2015
-2014
-2014
-2016
-2014
-2016
-2014
-2017
-2014
-2016
-2015
-2014
-2017
-2015
-2013
-2016
-2014
-2017
-2016
-2017
-2015
-2013
-2015
-2015
-2014
-2015
-2016
-2013
-2014
-
-RU 2015 3825 e 2016 2849.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2015 3825, 2016 2849 e 2017 2893.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 7
 
