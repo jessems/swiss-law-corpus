@@ -4,8 +4,8 @@ sr: "0.312.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/644"
 title: "Amendements au Statut de Rome du 11 juin 2010 de la Cour pénale internationale relatifs au crime d'agression"
 lang: "fr"
-version: "2016-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20160910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20160910-fr-pdf-a.pdf"
+version: "2017-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/644/20170503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-644-20170503-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,15 @@ Texte original
 
 0.312.11
 
-Amendements au Statut de Rome
-de la Cour pénale internationale relatifs
-au crime d’agression
+Amendements
+au Statut de Rome de la Cour pénale internationale
+relatifs au crime d’agression
 Adoptés à Kampala le 11 juin 20101
 Approuvés par l’Assemblée fédérale le 20 mars 20152
 Instrument de ratification déposé par la Suisse le 10 septembre 2015
 Entrés en vigueur pour la Suisse le 10 septembre 2016
 
-(Etat le 10 septembre 2016)
+(Etat le 3 mai 2017)
 
 La Conférence de révision,
 rappelant le par. 1 de l’art. 12 du Statut de Rome de la Cour pénale internationale du
@@ -76,7 +76,7 @@ sept ans après le commencement par la Cour de l’exercice de sa compétence;
 L’annexe III n’est pas publiée au RO. Le texte est disponible dans ses langues originales
 sous www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions > Conférence de révision > RC/Res.6.
 
-Crime d’agression. Am. aux Statut de Rome de la Cour pénale internationale
+Crime d’agression. Am. au Statut de Rome de la Cour pénale internationale
 
 0.312.11
 Annexe I
@@ -185,15 +185,14 @@ la procédure fixée à l’art. 15, et que le Conseil de sécurité n’en ait 
 compétence à l’égard des autres crimes visés à l’art. 5.
 4
 
-Crime d’agression. Am. aux Statut de Rome de la Cour pénale internationale
+Crime d’agression. Am. au Statut de Rome de la Cour pénale internationale
 
 0.312.11
 
 4. Insérer le texte suivant après l’art. 15bis:
 Art. 15ter
 
-Exercice de la compétence à l’égard du crime d’agression
-(Renvoi par le Conseil de sécurité)
+Exercice de la compétence à l’égard du crime d’agression (Renvoi par le Conseil de sécurité)
 
 1. La Cour peut exercer sa compétence à l’égard du crime d’agression conformément au par. b) de l’art. 13, sous réserve des dispositions qui suivent.
 2. La Cour peut exercer sa compétence uniquement à l’égard de crimes d’agression
@@ -224,7 +223,7 @@ mêmes faits que si la procédure devant l’autre juridiction:
 
 Répression de certains délits
 
-Champ d’application le 19 juillet 20167
+Champ d’application le 3 mai 20177
 Etats parties
 
 Ratification
@@ -232,9 +231,11 @@ Adhésion (A)
 
 Allemagne
 Andorre
+Argentine
 Autriche
 Belgique
 Botswana
+Chili
 Chypre
 Costa Rica
 Croatie
@@ -251,7 +252,11 @@ Luxembourg
 Macédoine
 Malte
 Palestine
+Pays-Bas
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne
+Portugal
 République tchèque
 Saint-Marin
 Samoa
@@ -263,9 +268,11 @@ Uruguay
 
 3 juin
 26 septembre
+28 avril
 17 juillet
 26 novembre
 4 juin
+23 septembre
 25 septembre
 5 février
 20 décembre
@@ -282,27 +289,15 @@ Uruguay
 1er mars
 30 janvier
 26 juin
-25 septembre
-12 mars
-14 novembre
-25 septembre
-28 avril
-25 septembre
-10 septembre
-13 novembre
-26 septembre
-
-7
-
-6
-
-Entrée en vigueur
+23 septembre
 
 2013
 2013
+2017
 2014
 2013
 2013
+2016
 2013
 2015
 2013
@@ -319,21 +314,15 @@ Entrée en vigueur
 2016
 2015
 2016 A
-2014
-2015
-2014
-2012
-2014
-2013
-2015
-2012
-2013
+2016
 
 3 juin
 26 septembre
+28 avril
 17 juillet
 26 novembre
 4 juin
+23 septembre
 25 septembre
 5 février
 20 décembre
@@ -350,7 +339,36 @@ Entrée en vigueur
 1er mars
 30 janvier
 26 juin
+23 septembre
+
+2014
+2014
+2018
+2015
+2014
+2014
+2017
+2014
+2016
+2014
+2017
+2015
+2014
+2016
+2015
+2017
+2015
+2013
+2016
+2014
+2017
+2016
+2017
+2017
+
+23 septembre
 25 septembre
+11 avril
 12 mars
 14 novembre
 25 septembre
@@ -360,28 +378,33 @@ Entrée en vigueur
 13 novembre
 26 septembre
 
-2014
-2014
-2015
-2014
-2014
-2014
 2016
 2014
 2017
 2015
 2014
-2016
-2015
-2017
-2015
+2012
+2014
 2013
-2016
-2014
-2017
-2016
+2015
+2012
+2013
+
+23 septembre
+25 septembre
+11 avril
+12 mars
+14 novembre
+25 septembre
+28 avril
+25 septembre
+10 septembre
+13 novembre
+26 septembre
+
 2017
 2015
+2018
 2016
 2015
 2013
@@ -391,6 +414,12 @@ Entrée en vigueur
 2013
 2014
 
-RO 2015 3825, 2016 2849.
+7
+
+6
+
+Entrée en vigueur
+
+RO 2015 3825, 2016 2849, 2017 2893.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
