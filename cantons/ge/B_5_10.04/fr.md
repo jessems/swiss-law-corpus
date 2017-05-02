@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2016-11-16"
-source: "https://www.lexfind.ch/tolv/173816/fr"
+version: "2017-05-03"
+source: "https://www.lexfind.ch/tolv/173817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -88,16 +88,14 @@ Art. 3 (9)
 Art. 4 (26)
 Art. 5 Etat de santé
 1 Le membre du personnel doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction. (37)
-2 Les membres du corps enseignant sont soumis, avant leur engagement, à un examen médical pratiqué sous la responsabilité du médecin-conseil de l’Etat. Ils peuvent en tout temps,
-après leur engagement, être soumis à un examen semblable.(37)
-3 Le médecin-conseil remet à l’intéressé, au département, à la directrice ou au directeur intéressé ainsi qu’à la caisse de prévoyance, une attestation d’aptitude, d’aptitude sous
-conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.(37)
+2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité du service de santé du personnel de l’Etat. (48)
+3 Suite à un examen médical, le service de santé du personnel de l’Etat émet un préavis médical spécifiant, s'il y a lieu, les limitations fonctionnelles. (48)
 4 Les maladies professionnelles de caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire. (37)
 Art. 5A (43) Conditions de réputation et extrait des casiers judiciaires
 Les membres du corps enseignant doivent apporter la preuve de leur bonne réputation et fournir un extrait des casiers judiciaires avant tout engagement.
-
 Art. 6 (32) Cahiers des charges
 1 Les activités et responsabilités des membres du corps enseignant sont décrites dans des cahiers des charges.
+
 2 Ces cahiers des charges sont négociés paritairement dans le cadre de la commission définie au titre XI, articles 160 à 164.
 Art. 7 (32) Durée du travail et horaire réglementaire – Principes généraux
 1 La durée normale de travail équivaut, en moyenne, à 1 800 heures par année, ce qui correspond à 40 heures par semaine.
@@ -176,9 +174,9 @@ soit par négligence ou imprudence grave, dans l’exercice de leur activité au
 2 En cas d’action engagée par un tiers contre une maîtresse ou un maître au sujet de son activité professionnelle, l’Etat se substitue à la maîtresse ou au maître dès le moment de
 l’assignation.
 Art. 14 Responsabilité pénale
-
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
+
 Art. 14A(46)Prise en charge des frais de procédure et honoraires d'avocat
 1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
 des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
@@ -260,9 +258,9 @@ un accès à la liste des appels et à leur durée, au poste de travail informat
 général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(19)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (19)
 Art. 22 Absences
-
 1 Un membre du corps enseignant empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l’Etat.
+
 3 Un certificat médical peut être exigé.
 4 Les absences sont contrôlées par l’autorité scolaire.
 Art. 23 Interdiction d’accepter des dons
@@ -706,7 +704,7 @@ professionnelle exigée :
 1° qui est en période probatoire en vue d'une nomination;
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
-4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
+4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, dans des situations particulières justifiées. (48)
 Art. 67(27) Autorité d’engagement
 1 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale concernée. (43)
 2 L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions d’engagement (titres et taux d’activité).
@@ -1536,3 +1534,5 @@ a. : 7B/9, 7B/10
 09.11.2016 16.11.2016
 n.t. : 25/2, 33/5, 65/1, 65/4, 65/5, 65/6, 80/1, 80/4, 80/5, 80/6, 84, 97/1, 97/5, 97/6, 112/1, 112/5, 112/6, 125/2, 127/1, 127/5, 127/6, 139/2, 139/3, 141/1, 141/5, 141/6;
 a. : 1A/f, 1A/g ( d. : 1A/h >> 1A/f), 40B, 125/2 ( d. : 125/3 >> 125/2)
+48. n.t. : 5/2, 5/3, 66/4°
+26.04.2017 03.05.2017
