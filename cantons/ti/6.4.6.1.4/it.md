@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2017-03-14"
-source: "https://www.lexfind.ch/tolv/123968/it"
+version: "2017-05-03"
+source: "https://www.lexfind.ch/tolv/123973/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -667,15 +667,8 @@ DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione 
 prestazioni dei chiropratici - del 23 novembre 2016 (BU 2017, 4).
 DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Dr.ssa med.
 Simonetta Colmegna e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene
-alla
-remunerazione
-delle
-prestazioni
-ambulatoriali
-secondo
-LAMal
-presso
-la clinica psichiatrica diurna (BU 2017, 57).
+alla remunerazione delle prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica
+diurna (BU 2017, 57).
 DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Comunità familiare,
 Lugano e tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per
 pazienti dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) e/o Sevre Long
@@ -706,3 +699,13 @@ DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatr
 Orselina e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla
 remunerazione delle prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna
 (BU 2017, 133).
+DE conc. la convenzione tra l’Istituto EAHA di prevenzione e riabilitazione delle malattie vascolari
+e cardiache, Vezia e tarifsuisse, per la riabilitazione ambulatoriale in caso di diabete mellito di tipo
+II secondo il capitolo 11 dell’allegato 1 dell’Ordinanza sulle prestazioni dell’assicurazione
+obbligatoria delle cure medico-sanitarie (OPre) (BU 2017, 155).
+DE conc. la convenzione e i relativi allegati stipulati tra GSMN Ticino SA - Clinica Ars Medica,
+Gravesano e Clinica Sant’Anna, Sorengo - e gli assicuratori malattie (BU 2017, 156).
+DE conc. la convenzione sottoscritta tra l’Ente ospedaliero cantonale e tarifsuisse per la malattia
+occlusiva arteriosa periferica sintomatica, dallo stadio IIa secondo Fontaine, come previsto dal
+capitolo 11 «riabilitazione» dell’Ordinanza sulle prestazioni dell’assicurazione obbligatoria delle
+cure medico-sanitarie e dalle linee guida della Società svizzera di angiologia (BU 2017, 157).
