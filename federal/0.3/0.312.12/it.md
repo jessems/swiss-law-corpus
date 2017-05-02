@@ -4,13 +4,14 @@ sr: "0.312.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/645"
 title: "Emendamenti allo Statuto di Roma del 10 giugno 2010 della Corte penale internazionale relativi ai crimini di guerra"
 lang: "it"
-version: "2016-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20160910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-645-20160910-it-pdf-a.pdf"
+version: "2017-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20170503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-645-20170503-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.312.12
 Traduzione1
+
+0.312.12
 
 Emendamenti allo Statuto di Roma
 della Corte penale internazionale relativi
@@ -20,7 +21,7 @@ Approvati dall’Assemblea federale il 20 marzo 20153
 Strumenti di ratifica depositati dalla Svizzera il 10 settembre 2015
 Entrati in vigore per la Svizzera il 10 settembre 2016
 
-(Stato 10 settembre 2016)
+(Stato 3 maggio 2017)
 
 La Conferenza di revisione,
 visto l’articolo 123 paragrafo 1 dello Statuto di Roma della Corte penale internazionale del 17 luglio 19984 (Statuto), che prevede che sette anni dopo l’entrata in vigore
@@ -41,7 +42,8 @@ siano di ausilio alla Corte nell’interpretazione e nell’applicazione delle d
 relative ai crimini che rientrano nella sua competenza,
 tenendo debitamente conto del fatto che i crimini che consistono nell’utilizzare
 veleno o armi velenose; nell’utilizzare gas asfissianti, gas tossici o gas simili nonché
-RU 2015 3833; FF 2014 1827
+tutti i liquidi, le materie o i procedimenti analoghi; e nell’utilizzare proiettili che si
+espandono o si appiattiscono facilmente all’interno del corpo umano, quali i proiettili con l’involucro duro che non ricopre interamente la parte centrale o quelli perfoRU 2015 3833; FF 2014 1827
 1
 Dal testo originale francese.
 2
@@ -60,8 +62,7 @@ RS 0.111
 
 Repressione di taluni reati
 
-tutti i liquidi, le materie o i procedimenti analoghi; e nell’utilizzare proiettili che si
-espandono o si appiattiscono facilmente all’interno del corpo umano, quali i proiettili con l’involucro duro che non ricopre interamente la parte centrale o quelli perforati ad intaglio, rientrano già nella competenza della Corte in virtù dell’articolo 8
+rati ad intaglio, rientrano già nella competenza della Corte in virtù dell’articolo 8
 paragrafo 2 lettera b) in quanto gravi violazioni delle leggi e degli usi applicabili nei
 conflitti armati internazionali,
 considerando gli elementi dei crimini pertinenti tra gli Elementi dei crimini già
@@ -89,15 +90,13 @@ risoluzione e che devono essere aggiunti agli Elementi dei crimini.6
 
 2
 
-L’all. II non viene pubblicato nella RU. Il testo è disponibile nelle sue lingue originali su
+L’all. II non è pubblicato nella RU. Il testo è disponibile nelle sue lingue originali su
 www.icc-cpi.int > Français > Assemblée des Etats Parties > Résolutions > Conférence de
 révision > RC/Res.5.
 
-Statuto di Roma della Corte penale internazionale. Em. relativi
-ai crimini di guerra
+Crimini di guerra . Em. allo Statuto di Roma della Corte penale internazionale
 
 0.312.12
-
 Allegato I
 
 Emendamento all’articolo 8
@@ -118,12 +117,14 @@ taglio.»
 
 Repressione di taluni reati
 
-Campo d’applicazione il 18 maggio 20167
+Campo d’applicazione il 3 maggio 20177
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
+Argentina
+Cile
 Andorra
 Austria
 Belgio
@@ -145,16 +146,20 @@ Macedonia
 Malta
 Mauritius
 Norvegia
+Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Polonia
+Portogallo
 Samoa
 San Marino
 Slovacchia
 Slovenia
 Spagna
 Svizzera
-Trinidad e Tobago
-Uruguay
 
+28 aprile
+23 settembre
 26 settembre
 17 luglio
 26 novembre
@@ -176,18 +181,10 @@ Uruguay
 30 gennaio
 5 settembre
 10 giugno
-25 settembre
-25 settembre
-26 settembre
-28 aprile
-25 settembre
-25 settembre
-10 settembre
-13 novembre
-26 settembre
+23 settembre
 
-Entrata in vigore
-
+2017
+2016
 2013
 2014
 2013
@@ -209,16 +206,10 @@ Entrata in vigore
 2015
 2013
 2013
-2014
-2012
-2011
-2014
-2013
-2014
-2015
-2012
-2013
+2016
 
+28 aprile
+23 settembre
 26 settembre
 17 luglio
 26 novembre
@@ -240,44 +231,106 @@ Entrata in vigore
 30 gennaio
 5 settembre
 10 giugno
+23 settembre
+
+2018
+2017
+2014
+2015
+2014
+2014
+2016
+2014
+2016
+2014
+2017
+2014
+2016
+2016
+2014
+2015
+2013
+2016
+2014
+2017
+2016
+2014
+2014
+2017
+
+23 settembre
 25 settembre
+11 aprile
 25 settembre
 26 settembre
 28 aprile
 25 settembre
 25 settembre
 10 settembre
-13 novembre
-26 settembre
 
-2014
-2015
-2014
-2014
-2016
-2014
 2016
 2014
 2017
+2012
+2011
 2014
-2016
-2016
-2014
-2015
 2013
-2016
-2014
-2017
-2016
-2014
 2014
 2015
+
+23 settembre
+25 settembre
+11 aprile
+25 settembre
+26 settembre
+28 aprile
+25 settembre
+25 settembre
+10 settembre
+
+2017
+2015
+2018
 2013
 2012
 2015
 2014
 2015
 2016
+
+7
+
+4
+
+Entrata in vigore
+
+RU 2015 3833, 2016 1483 e 2017 2895.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+Crimini di guerra . Em. allo Statuto di Roma della Corte penale internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Trinidad e Tobago
+Uruguay
+
+13 novembre
+26 settembre
+
+0.312.12
+
+Entrata in vigore
+
+2012
+2013
+
+13 novembre
+26 settembre
+
 2013
 2014
 
@@ -287,10 +340,10 @@ possono essere consultati sul sito Internet delle Nazioni Unite: http://treaties
 ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
 internazionali, 3003 Berna.
 
-7
+5
 
-4
+0.312.12
 
-RU 2015 3833 e 2016 1483.
-Una versione del campo di applicazione aggiornata è pubblicata sul Sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+6
+
+Repressione di taluni reati
