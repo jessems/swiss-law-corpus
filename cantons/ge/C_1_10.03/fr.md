@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2016-12-28"
-source: "https://www.lexfind.ch/tolv/171221/fr"
+version: "2017-05-03"
+source: "https://www.lexfind.ch/tolv/171222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 12 janvier 2011
 (Entrée en vigueur : 20 janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 9, 10, 20, 21, 22, 24 à 36, 39, 45, 107 et 116 de la loi sur l'instruction publique, du 17 septembre 2015; (8)
+vu les articles 9, 10, 13, 20, 21, 22, 24 à 36, 39, 45, 107, 114 et 116 de la loi sur l'instruction publique, du 17 septembre 2015; (10)
 vu l'article 1 de la loi pénale genevoise, du 17 novembre 2006,
 arrête :
 
@@ -75,31 +75,51 @@ membres de la commission des documents contenant des informations sur les travau
 Art. 4 (8) Rémunération
 Les membres de la commission sont rémunérés conformément au règlement sur les commissions officielles, du 10 mars 2010.
 
-Chapitre II(8) Traitement des données
-Section 1(1) Direction des systèmes d'information et service écoles-médias
-Art. 5 (8) Mission
-1 La direction des systèmes d'information et le service écoles-médias conçoivent, proposent et mettent en œuvre la politique du département dans le domaine des systèmes
-d'information, de la documentation, des médias, de l'image et des technologies de l'information et de la communication.
-2 Dans ce cadre, la direction des systèmes d'information et le service écoles-médias ont pour missions :
-a) d'élaborer et de gérer le système d'information du département, en particulier en matière :
-1° d'informations relatives aux mineurs en âge préscolaire et scolaire, comportant notamment l'utilisation du NAVS13,
-2° d'informations nécessaires au suivi de la scolarité des élèves et des apprentis et à l'information de leurs parents,
-3° d'informations relatives au personnel enseignant et au personnel administratif et technique,
-4° d'organisation et de gestion des systèmes d'informations des établissements scolaires,
-5° d'élections des membres des conseils d'établissements;
-b) de concevoir et de mettre à disposition des degrés d'enseignement les ressources et l'expertise permettant l'intégration des technologies et du multimédia pour un usage
-pédagogique;
-c) de favoriser le développement d'un usage responsable et critique des médias et technologies de l'information dans le domaine de l'enseignement;
-d) d'assurer la formation continue des enseignants et de proposer les supports méthodologiques en matière de nouvelles technologies d'information et de la communication;
-e) d'assurer la gestion du parc informatique et le contrôle de l'utilisation des nouvelles technologies de l'information et de la communication par les élèves;
-f) de coordonner et de diffuser l'ensemble de l'information du département;
-g) de mettre à disposition des enseignants et des élèves des ressources pédagogiques;
-h) de mettre à disposition des établissements scolaires un espace de publication et de travail en ligne.
-Art. 6 (8) Communication de données
-1 La direction des systèmes d'information et le service écoles-médias sont autorisés à communiquer les données personnelles des élèves aux entités suivantes :
+Chapitre II(10) Instances participatives
+Art. 5 (10) Rôle
+Dans le but de renforcer la cohérence générale de l'action éducative menée en faveur des élèves, en promouvant la concertation avec les élèves, leur famille et/ou les autres
+partenaires de l'école, une instance participative est constituée dans chaque école ou groupement d'écoles du degré primaire ainsi que dans les établissements des degrés secondaires
+I et II.
+Art. 6 (10) Attributions
+1 Ces instances participatives sont un espace d'information, de consultation et de proposition.
+2 Elles sont informées des questions relatives aux plans d'études, aux programmes scolaires et aux moyens d'enseignement ainsi qu'aux conditions d'admission, d'orientation et de
+promotion des élèves.
+3 Elles ne sont ni informées, ni ne traitent d'aucune situation individuelle.
+4 Elles sont consultées et formulent des propositions propres à développer un climat propice à l'apprentissage des élèves et à optimiser les relations de l'école avec les familles, les
+collectivités publiques locales et les autres partenaires de l'école.
+Art. 7 (10) Composition, désignation et fonctionnement
+Les règles relatives à la composition, à la désignation et au fonctionnement des instances participatives sont fixées dans des directives ad hoc, conformément aux besoins de chaque
+degré d'enseignement.
+
+Chapitre III(10) Traitement des données
+Section 1(10) Direction de l’organisation et de la sécurité de l’information et service écoles-médias
+Art. 8 (10) Mission
+1 La mission de la direction de l’organisation et de la sécurité de l’information est définie par le règlement sur l'organisation et la gouvernance des systèmes d'information et de
+
+communication, du 26 juin 2013.
+2 Le service écoles-médias conçoit, propose et met en œuvre la politique du département dans le domaine de la documentation, des médias, de l'image et des technologies de
+l'information et de la communication pour l’enseignement et l’apprentissage.
+3 Dans ce cadre, il a pour missions :
+a) de mettre à disposition des degrés d'enseignement le support et l'expertise permettant l'intégration des technologies et du multimédia pour un usage pédagogique;
+b) d'organiser des actions d’accompagnement au changement et de formation pour les enseignants et d'autres collaborateurs du département, de formation et de prévention pour
+les élèves, et d’information pour les parents;
+c) d'assurer le perfectionnement professionnel des enseignants et de proposer les supports méthodologiques en matière de technologies et de multimédia;
+d) d'assurer la prospective pour l’usage pédagogique des médias, images et technologies de l’information et de la communication;
+e) de mettre à disposition des établissements scolaires un espace de publication et de travail en ligne;
+f) de favoriser le développement d'un usage responsable et critique des médias et des technologies de l'information dans le domaine de l'enseignement;
+g) d'assurer la gestion du parc informatique pédagogique et audiovisuel et de garantir le respect des règles d'usage des outils et services destinés à l'enseignement et à
+l'apprentissage;
+h) d'assurer la coordination de l'ensemble des intervenants techniques informatiques et audiovisuels dans les écoles;
+i) de mettre à disposition des enseignants et des élèves des ressources documentaires ou pédagogiques;
+j) de concevoir, de réaliser ou de coordonner la réalisation de moyens d'enseignement dans le domaine multimédia;
+k) d'assister et de mettre en œuvre la communication interne et externe du département;
+l) d'assurer la coordination métier du réseau des bibliothèques scolaires et l'accompagnement de celles-ci dans le domaine des technologies de l'information et de la
+communication.
+Art. 9 (10) Communication de données
+1 La direction de l’organisation et de la sécurité de l’information et le service écoles-médias sont autorisés à communiquer les données personnelles des élèves aux entités
+suivantes : (10)
 a) aux directions générales des degrés d'enseignement;
 b) aux directions des établissements et écoles;
-
 c) aux autres offices et services du département pour autant que l’accomplissement de leur mission l’exige;
 d) à la centrale de compensation du Département fédéral des finances.
 2 Ils peuvent aussi communiquer ces données aux entités ou personnes suivantes, aux conditions ci-dessous :
@@ -109,11 +129,11 @@ c) aux entreprises de formation pour leur mission d'enseignement;
 d) aux institutions parascolaires, culturelles et sportives intervenant dans les écoles ou subventionnées et offrant des prestations adaptées aux besoins et à l’âge des élèves;
 e) à des enseignants, des élèves ou anciens élèves, ou à des associations d’élèves ou leurs représentants, lorsque ceux-ci sollicitent la communication des noms et prénoms ou
 adresses d’anciens élèves à des fins commémoratives ou récréatives en lien avec la scolarité de ceux-ci.
-3 La communication de données relatives aux élèves est en outre régie par l’article 39 de la loi sur l’information du public, l’accès aux documents et la protection des données
-personnelles, du 5 octobre 2001, et par l’article 19 du règlement.
+3 La communication de données relatives aux élèves est en outre régie par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5
+octobre 2001.(10)
 
 Section 2(1) Service de la recherche en éducation
-Art. 7 (8) Mission
+Art. 10(10) Mission
 1 Le service de la recherche en éducation contribue au pilotage et au suivi du système genevois d'enseignement et de formation.
 2 Dans ce cadre, le service de la recherche en éducation a pour mission :
 a) de produire un ensemble d'indicateurs du système genevois d'enseignement et de formation;
@@ -123,7 +143,7 @@ c) d'élaborer chaque année les prévisions des effectifs scolaires et d'évalu
 d) de contribuer à l'élaboration des statistiques des ressources humaines et financières du département;
 e) de mener des projets de recherches et de procéder aux évaluations visant à approfondir la connaissance de problématiques en lien direct avec le système genevois
 d’enseignement et de formation ainsi que de participer à des recherches régionales, nationales et internationales en matière de politique éducative.
-Art. 8 (8) Communication de données
+Art. 11(10) Communication de données
 1 Le service de la recherche en éducation est autorisé à communiquer les données personnelles qu'il traite aux entités suivantes :
 a) aux directions générales, offices et services du département;
 b) à l'office cantonal de la statistique;
@@ -136,7 +156,7 @@ de ses missions légales doit survenir sous forme anonymisée. Le responsable LI
 personnelles, du 5 octobre 2001, et par l’article 19 du règlement.
 
 Section 3(1) Cloisonnement des données
-Art. 9 (8) Interdiction de transmission de certaines données
+Art. 12(10) Interdiction de transmission de certaines données
 1 Le département est tenu d'assurer le secret le plus absolu sur les informations relatives au statut d’élèves en situation irrégulière et à leur famille qu'il pourrait recueillir dans
 l'accomplissement de sa mission d'instruction scolaire, de formation professionnelle et de protection des mineurs.
 2 Il doit en particulier s'assurer que les données en sa possession ne puissent pas être utilisées, d’office ou sur demande, par un autre service de la Confédération ou du canton à des
@@ -145,25 +165,28 @@ fins de police des étrangers.
 Tous les services concernés sont alors tenus au devoir découlant de l’alinéa 2.
 4 Demeure en outre réservée l’éventuelle dénonciation pénale d'auteurs de crimes ou délits autres que les infractions à la législation fédérale et cantonale sur les étrangers.
 
-Chapitre III(8) Mises à l'amende
-Art. 10(8) Violation de la loi sur l'instruction publique et/ou de l'un de ses règlements d'application
+Chapitre IV(10) Mises à l'amende
+Art. 13(10) Violation de la loi sur l'instruction publique et/ou de l'un de ses règlements d'application
 1 Les services compétents pour prononcer les amendes prévues aux articles 39 et 45 de la loi sur l'instruction publique, du 17 septembre 2015, à l'encontre des contrevenants de plus
 de 18 ans révolus exclusivement sont les suivants :
 a) la direction générale de l'enseignement obligatoire;
 b) la direction générale de l'enseignement secondaire II;
 c) le service de l'enseignement privé. (7)
 2 Demeurent réservées les dispositions relatives à la discipline scolaire des élèves et le régime disciplinaire des membres du personnel.
-Art. 11(8) Abus de certificats et de diplômes et obtention indue de prestations financières de formation
+Art. 14(10) Abus de certificats et de diplômes et obtention indue de prestations financières de formation
 1 La direction générale de l'enseignement secondaire II est compétente pour prononcer les amendes en cas d'abus de certificats de formation générale délivrés par les
 établissementsau sens de l'article 84, alinéa 1, lettrea, de la loi sur l'instruction publique, du 17 septembre 2015, et de l'article 11 de l'accord intercantonal sur la reconnaissance des
 diplômes de fin d'études, du 18 février 1993.(7)
 2 La direction générale de l'office pour l'orientation, la formation professionnelle et continue est compétente pour prononcer les amendes conformément à l'article 29 de la loi sur les
 bourses et prêts d'études, du 17 décembre 2009.(8)
 
-Chapitre IV(8) Dispositions finales et transitoires
-Art. 12(8) Clause abrogatoire
-Le règlement d’application de certaines dispositions de la loi sur l’instruction publique, du 16 décembre 1955, est abrogé.
-Art. 13(8) Entrée en vigueur
+Chapitre V(10) Dispositions finales et transitoires
+Art. 15(10) Clause abrogatoire
+Sont abrogés :
+a) le règlement d’application de certaines dispositions de la loi sur l’instruction publique, du 16 décembre 1955;
+b) le règlement sur les conseils d’établissement, du 17 décembre 2007.
+
+Art. 16(10) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
 RSG
@@ -199,8 +222,10 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 12.10.2016
 
 21.12.2016
+26.04.2017
 
 28.12.2016
+03.05.2017
 
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
@@ -214,3 +239,5 @@ Modifications :
 n.t. : 1°cons.;
 a. : 11/2 (d. : 11/3 >> 11/2)
 9. n. : 3/7
+10. n. : (d. : chap. II-IV >> chap. III-V) chap. II, (d. : 5-13 >> 8-16) 5, 6, 7;
+n.t. : 1°cons., section 1 du chap. III, 8, 9/1 phr. 1, 9/3, 15
