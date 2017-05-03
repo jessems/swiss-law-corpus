@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170101-de-pdf-a.pdf"
+version: "2017-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen am 29. Oktober 2014
 Von der Bundesversammlung genehmigt am 18. Dezember 20152
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2017)
+(Stand am 4. Mai 2017)
 
 In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über
 Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die
@@ -100,17 +100,18 @@ b)
 der Ausdruck «zuständige Behörde» bedeutet für den jeweiligen Staat die in
 Anhang B des Amtshilfeübereinkommens aufgeführten Personen und Behörden;
 
+c)
+
+der Ausdruck «Finanzinstitut eines Staates» bedeutet für den jeweiligen
+Staat (i) ein in dem Staat ansässiges Finanzinstitut, jedoch nicht Zweignie-
+
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
-c)
-
-der Ausdruck «Finanzinstitut eines Staates» bedeutet für den jeweiligen
-Staat (i) ein in dem Staat ansässiges Finanzinstitut, jedoch nicht Zweigniederlassungen dieses Finanzinstituts, die sich ausserhalb des Staates befinden,
+derlassungen dieses Finanzinstituts, die sich ausserhalb des Staates befinden,
 und (ii) eine Zweigniederlassung eines nicht in dem Staat ansässigen Finanzinstituts, wenn diese sich in dem Staat befindet;
-
 d)
 
 der Ausdruck «meldendes Finanzinstitut» bedeutet ein Finanzinstitut eines
@@ -156,7 +157,7 @@ nach dem sonstigen Recht dieses Staates zukommt.
 
 Automatischer Informationsaustausch in Steuersachen
 
-Abschnitt 2:
+Abschnitt 2:4
 Austausch von Informationen in Bezug auf meldepflichtige Konten
 1.1 Gemäss den Artikeln 6 und 22 des Amtshilfeübereinkommens und vorbehaltlich
 der geltenden Melde- und Sorgfaltsvorschriften nach dem gemeinsamen Meldestandard wird jede zuständige Behörde die gemäss diesen Vorschriften beschafften und
@@ -168,6 +169,8 @@ Behörden werden diese Informationen nicht an die zuständigen Behörden der in
 Anhang A aufgeführten Staaten übermitteln.
 2. Die für jedes meldepflichtige Konto eines anderen Staates auszutauschenden
 Informationen sind:
+
+4
 
 4
 
@@ -206,14 +209,17 @@ und Gesamtbruttobetrag anderer Einkünfte, die mittels der auf dem
 Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto
 (oder in Bezug auf das Konto) im Laufe des Kalenderjahrs oder eines
 anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, sowie
-(2) Gesamtbruttoerlöse aus der Veräusserung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto
-gutgeschrieben wurden und für die das meldende Finanzinstitut als
+(2) Gesamtbruttoerlöse aus der Veräusserung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs oder eines anderen ge-
+
+Siehe die Notifikation der Schweiz vom 4. Mai 2017 dazu am Schluss des Textes.
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
+eigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto
+gutgeschrieben wurden und für die das meldende Finanzinstitut als
 Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter
 für den Kontoinhaber tätig war;
 f)
@@ -1065,22 +1071,20 @@ Rechtsträgers, einer internationalen Organisation oder einer Zentralbank oder e
 c) einen sonstigen Rechtsträger, bei dem ein geringes Risiko besteht, dass
 er zur Steuerhinterziehung missbraucht wird, der im Wesentlichen ähnliche Eigenschaften wie die in Unterabschnitt B Nummer 1 Buchstaben a und b genannten Rechtsträger aufweist und der nach innerstaatlichem Recht als nicht meldendes Finanzinstitut gilt, sofern sein Status
 als nicht meldendes Finanzinstitut dem Zweck des gemeinsamen Meldestandards nicht entgegensteht;
-
+d) einen ausgenommenen Organismus für gemeinsame Anlagen; oder
 23
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
-d)
 e)
-
-2.
 
 24
 
-einen ausgenommenen Organismus für gemeinsame Anlagen; oder
 einen Trust, soweit der Treuhänder des Trusts ein meldendes Finanzinstitut ist und sämtliche nach Abschnitt I zu meldenden Informationen zu sämtlichen meldepflichtigen Konten des Trusts meldet.
+
+2.
 
 Der Ausdruck «staatlicher Rechtsträger» bedeutet die Regierung eines Staates, eine Gebietskörperschaft eines Staates (wobei es sich, um Zweifel auszuräumen, unter anderen um einen Gliedstaat, eine Provinz, einen Landkreis
 oder eine Gemeinde handeln kann) oder eine Behörde oder Einrichtung, die
@@ -1104,19 +1108,19 @@ Interesse des Gemeinwohls ausgeübt werden oder sich auf die Verwaltung eines Re
 Bestimmungen gelten Einkünfte jedoch als Einkünfte, die Privatpersonen zugutekommen, wenn sie aus über einen staatlichen Rechtsträger
 ausgeübten gewerblichen Tätigkeiten, wie zum Beispiel Geschäftsbankengeschäften, stammen, bei denen Finanzdienstleistungen an Privatpersonen erbracht werden.
 
+3.
+
+Der Ausdruck «internationale Organisation» bedeutet eine internationale
+Organisation oder eine in ihrem Alleineigentum stehende Behörde oder Einrichtung. Diese Kategorie umfasst eine zwischenstaatliche Organisation
+
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
-3.
-
-Der Ausdruck «internationale Organisation» bedeutet eine internationale
-Organisation oder eine in ihrem Alleineigentum stehende Behörde oder Einrichtung. Diese Kategorie umfasst eine zwischenstaatliche Organisation
 (einschliesslich einer übernationalen Organisation), (i) die hauptsächlich aus
 Regierungen besteht, (ii) die mit dem Staat ein Sitzabkommen oder im Wesentlichen ähnliches Abkommen geschlossen hat und (iii) deren Einkünfte
 nicht Privatpersonen zugutekommen.
-
 4.
 
 Der Ausdruck «Zentralbank» bedeutet ein Institut, das per Gesetz oder staatlicher Genehmigung neben der Regierung des Staates die oberste Behörde
@@ -1145,20 +1149,17 @@ aus einem Altersvorsorgeplan an andere in Unterabschnitt B Nummern 5–7 genannt
 Nummer 17 Buchstabe a genannte Altersvorsorgekonten übertragene Ausschüttungen), andernfalls finden Sanktionen Anwendung,
 oder
 iv. die Arbeitnehmerbeiträge an den Fonds (mit Ausnahme bestimmter zugelassener Ausgleichsbeiträge) werden durch das Erwerbseinkommen des Arbeitnehmers begrenzt oder dürfen unter Anwendung der in Abschnitt VII Unterabschnitt C genannten
+Vorschriften für die Zusammenfassung von Konten und die Währungsumrechnung jährlich 50 000 US-Dollar nicht übersteigen.
 
+6.
+
+Der Ausdruck «Altersvorsorgefonds mit geringer Beteiligung» bedeutet einen Fonds zur Gewährung von Altersvorsorge- und Invaliditätsleistungen
 25
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
-Vorschriften für die Zusammenfassung von Konten und die Währungsumrechnung jährlich 50 000 US-Dollar nicht übersteigen.
-
-26
-
-6.
-
-Der Ausdruck «Altersvorsorgefonds mit geringer Beteiligung» bedeutet einen Fonds zur Gewährung von Altersvorsorge- und Invaliditätsleistungen
 sowie Leistungen im Todesfall als Gegenleistung für erbrachte Leistungen
 an Begünstigte, die derzeitige oder ehemalige Arbeitnehmer (oder von ihnen
 bestimmte Personen) eines oder mehrerer Arbeitgeber sind, sofern:
@@ -1171,6 +1172,8 @@ d) nicht im Gründungsstaat des Fonds ansässige Beteiligte auf höchstens
 20 Prozent der Vermögenswerte des Fonds Anspruch haben; und
 e) der Fonds staatlicher Regelung unterliegt und Informationen an die
 Steuerbehörden übermittelt.
+
+26
 
 7.
 
@@ -1194,17 +1197,20 @@ Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden
 Fällen die Vorschriften für die Zusammenfassung von Konten und die
 Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten.
 Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben
+im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
+
+9.
+
+Der Ausdruck «ausgenommener Organismus für gemeinsame Anlagen» bedeutet ein Investmentunternehmen, das als Organismus für gemeinsame An-
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
 
 0.653.1
 
-im Zusammenhang mit strittigen Abbuchungen, schliessen jedoch Guthaben infolge der Rückgabe von Waren ein.
-9.
-
-Der Ausdruck «ausgenommener Organismus für gemeinsame Anlagen» bedeutet ein Investmentunternehmen, das als Organismus für gemeinsame Anlagen der Aufsicht untersteht, sofern sämtliche Beteiligungen an dem Organismus für gemeinsame Anlagen von natürlichen Personen oder
-Rechtsträgern, die keine meldepflichtigen Personen sind, oder über diese gehalten werden, mit Ausnahme eines passiven NFE mit beherrschenden Personen, die meldepflichtige Personen sind.
+lagen der Aufsicht untersteht, sofern sämtliche Beteiligungen an dem Organismus für gemeinsame Anlagen von natürlichen Personen oder Rechtsträgern, die keine meldepflichtigen Personen sind, oder über diese gehalten
+werden, mit Ausnahme eines passiven NFE mit beherrschenden Personen,
+die meldepflichtige Personen sind.
 Ein Investmentunternehmen, das als Organismus für gemeinsame Anlagen
 der Aufsicht untersteht, gilt auch dann nach Unterabschnitt B Nummer 9 als
 ausgenommener Organismus für gemeinsame Anlagen, wenn der Organismus für gemeinsame Anlagen effektive Inhaberanteile ausgibt, sofern:
@@ -1217,7 +1223,6 @@ wenn diese zum Einlösen oder zu sonstiger Zahlung vorgelegt werden;
 und
 d) der Organismus für gemeinsame Anlagen über Massnahmen und Verfahren verfügt, um sicherzustellen, dass die betreffenden Anteile so
 bald wie möglich und auf jeden Fall vor dem […] eingelöst werden oder nicht mehr verkehrsfähig sind.
-
 C. Finanzkonto
 1.
 
@@ -1229,6 +1234,9 @@ Auftrag dieses Kunden (i) Anlageberatung erbringt oder (ii) Vermögenswerte verw
 b) im Fall eines nicht unter Unterabschnitt C Nummer 1 Buchstabe a beschriebenen Finanzinstituts Eigen- und Fremdkapitalbeteiligungen an
 dem Finanzinstitut, sofern die Beteiligungskategorie zur Vermeidung
 der Meldepflicht nach Abschnitt I eingeführt wurde; sowie
+c) von einem Finanzinstitut ausgestellte oder verwaltete rückkaufsfähige
+Versicherungsverträge und Rentenversicherungsverträge, mit Ausnahme von nicht mit einer Kapitalanlage verbundenen und nicht übertragbaren sofortigen Leibrenten, die auf natürliche Personen lauten und eine
+Altersvorsorge- oder Invaliditätsleistung monetisieren, die aufgrund ei-
 
 27
 
@@ -1236,12 +1244,7 @@ der Meldepflicht nach Abschnitt I eingeführt wurde; sowie
 
 Automatischer Informationsaustausch in Steuersachen
 
-c)
-
-von einem Finanzinstitut ausgestellte oder verwaltete rückkaufsfähige
-Versicherungsverträge und Rentenversicherungsverträge, mit Ausnahme von nicht mit einer Kapitalanlage verbundenen und nicht übertragbaren sofortigen Leibrenten, die auf natürliche Personen lauten und eine
-Altersvorsorge- oder Invaliditätsleistung monetisieren, die aufgrund eines Kontos erbracht wird, bei dem es sich um ein ausgenommenes Konto handelt.
-
+nes Kontos erbracht wird, bei dem es sich um ein ausgenommenes Konto handelt.
 Der Ausdruck «Finanzkonto» umfasst keine Konten, bei denen es sich um
 ausgenommene Konten handelt.
 
@@ -1283,11 +1286,6 @@ teilweise anhand der Lebenserwartung einer oder mehrerer natürlicher Personen e
 auch einen Vertrag, der nach dem Recht, den Vorschriften oder der Rechtsübung des Staates, in dem er ausgestellt wurde, als Renten- versicherungsvertrag gilt und bei dem sich der Versicherungsgeber bereit erklärt, für eine
 bestimmte Anzahl von Jahren Zahlungen zu leisten.
 
-Automatischer Informationsaustausch über Finanzkonten.
-Multilaterale Vereinb. der zuständigen Behörden
-
-0.653.1
-
 7.
 
 Der Ausdruck «rückkaufsfähiger Versicherungsvertrag» bedeutet einen Versicherungsvertrag (nicht jedoch einen Rückversicherungsvertrag zwischen
@@ -1296,6 +1294,12 @@ zwei Versicherungsgesellschaften) mit einem Barwert.
 8.
 
 Der Ausdruck «Barwert» bedeutet (i) den Betrag, zu dessen Erhalt der Versicherungsnehmer nach Rückkauf oder Kündigung des Vertrags berechtigt
+
+Automatischer Informationsaustausch über Finanzkonten.
+Multilaterale Vereinb. der zuständigen Behörden
+
+0.653.1
+
 ist (ohne Minderung wegen einer Rückkaufgebühr oder eines Policendarlehens ermittelt), oder (ii) den Betrag, den der Versicherungsnehmer im Rahmen des Vertrags oder in Bezug auf den Vertrag als Darlehen aufnehmen
 kann, je nachdem, welcher Betrag höher ist. Ungeachtet der vorstehenden
 Bestimmungen umfasst der Ausdruck «Barwert» nicht einen aufgrund eines
@@ -1315,7 +1319,6 @@ e) in Form einer Rückerstattung einer Prämienvorauszahlung oder eines
 Prämiendepots für einen Versicherungsvertrag mit mindestens jährlich
 fälliger Prämienzahlung, sofern die Höhe der Prämienvorauszahlung
 oder des Prämiendepots die nächste vertragsgemäss fällige Jahresprämie nicht übersteigt.
-
 9.
 
 Der Ausdruck «bestehendes Konto» bedeutet ein Finanzkonto, das zum […]
@@ -1327,16 +1330,16 @@ geführtes Finanzkonto, das am oder nach dem […] eröffnet wird.
 sind.
 12. Der Ausdruck «Neukonto natürlicher Personen» bedeutet ein Neukonto, dessen Inhaber eine oder mehrere natürliche Personen sind.
 13. Der Ausdruck «bestehendes Konto von Rechtsträgern» bedeutet ein bestehendes Konto, dessen Inhaber ein oder mehrere Rechtsträger sind.
+14. Der Ausdruck «Konto von geringerem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von höchstens
+1 000 000 US-Dollar zum 31. Dezember […].
+15. Der Ausdruck «Konto von hohem Wert» bedeutet ein bestehendes Konto
+natürlicher Personen mit einem Gesamtsaldo oder -wert von mehr als
 29
 
 0.653.1
 
 Automatischer Informationsaustausch in Steuersachen
 
-14. Der Ausdruck «Konto von geringerem Wert» bedeutet ein bestehendes Konto natürlicher Personen mit einem Gesamtsaldo oder -wert von höchstens
-1 000 000 US-Dollar zum 31. Dezember […].
-15. Der Ausdruck «Konto von hohem Wert» bedeutet ein bestehendes Konto
-natürlicher Personen mit einem Gesamtsaldo oder -wert von mehr als
 1 000 000 US-Dollar zum 31. Dezember […] oder 31. Dezember eines
 Folgejahres.
 16. Der Ausdruck «Neukonto von Rechtsträgern» bedeutet ein Neukonto, dessen
@@ -1365,7 +1368,10 @@ die die Voraussetzungen nach Unterabschnitt B Nummern 5–7 erfüllen,
 b) Ein Konto, das folgende Voraussetzungen erfüllt:
 i. Das Konto untersteht als Anlageinstrument für andere Zwecke als
 die Alters- vorsorge der Aufsicht und wird regelmässig an einer
-
+anerkannten Börse gehandelt oder das Konto untersteht als Sparinstrument für andere Zwecke als die Altersvorsorge der Aufsicht.
+ii. Das Konto ist steuerbegünstigt (das heisst, auf das Konto eingezahlte Beiträge, die andernfalls steuerpflichtig wären, sind von den
+Bruttoeinkünften des Kontoinhabers abziehbar oder ausgenommen
+oder werden mit einem ermässigten Steuersatz besteuert, oder die
 30
 
 Automatischer Informationsaustausch über Finanzkonten.
@@ -1373,12 +1379,11 @@ Multilaterale Vereinb. der zuständigen Behörden
 
 c)
 
+d)
+e)
+
 0.653.1
 
-anerkannten Börse gehandelt oder das Konto untersteht als Sparinstrument für andere Zwecke als die Altersvorsorge der Aufsicht.
-ii. Das Konto ist steuerbegünstigt (das heisst, auf das Konto eingezahlte Beiträge, die andernfalls steuerpflichtig wären, sind von den
-Bruttoeinkünften des Kontoinhabers abziehbar oder ausgenommen
-oder werden mit einem ermässigten Steuersatz besteuert, oder die
 mit dem Konto erzielten Kapitalerträge werden nachgelagert oder
 mit einem ermässigten Steuersatz besteuert).
 iii. Entnahmen sind an die Erfüllung bestimmter Kriterien geknüpft,
@@ -1409,27 +1414,25 @@ Vertragslaufzeit beziehungsweise -laufzeiten sowie sämtlichen vor
 Vertragsaufhebung oder -kündigung ausgezahlten Beträgen nicht
 übersteigen.
 iv. Der Inhaber des Vertrags ist kein entgeltlicher Erwerber.
-
-31
-
-0.653.1
-
-Automatischer Informationsaustausch in Steuersachen
-
-d)
-e)
-
-f)
-
-32
-
 Ein Konto, dessen ausschliesslicher Inhaber ein Nachlass ist, sofern die
 Unterlagen zu diesem Konto eine Kopie des Testaments oder der Sterbeurkunde des Verstorbenen enthalten.
 Ein Konto, das eingerichtet wird im Zusammenhang mit:
 i. einer gerichtlichen Verfügung oder einem Gerichtsurteil;
 ii. einem Verkauf, einem Tausch oder einer Vermietung eines unbeweglichen oder beweglichen Vermögensgegenstands, sofern das
 Konto folgende Voraussetzungen erfüllt:
-– Das Konto wird ausschliesslich mit einer Anzahlung, einer
+31
+
+0.653.1
+
+Automatischer Informationsaustausch in Steuersachen
+
+–
+
+f)
+
+32
+
+Das Konto wird ausschliesslich mit einer Anzahlung, einer
 Einlage in einer zur Sicherung einer unmittelbar mit der
 Transaktion verbundenen Verpflichtung angemessenen Höhe
 oder einer ähnlichen Zahlung finanziert oder mit Finanzvermögen, das im Zusammenhang mit dem Verkauf, dem
@@ -1456,6 +1459,12 @@ Ein Einlagenkonto, das folgende Voraussetzungen erfüllt:
 i. Das Konto besteht ausschliesslich, weil ein Kunde eine Zahlung
 leistet, die einen in Bezug auf eine Kreditkarte oder eine sonstige
 revolvierende Kreditfazilität fälligen Saldo übersteigt, und die
+Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen
+wird.
+ii. Spätestens ab dem […] setzt das Finanzinstitut Massnahmen und
+Verfahren um, die entweder verhindern, dass ein Kunde eine
+Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder
+sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten.
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
@@ -1464,12 +1473,6 @@ g)
 
 0.653.1
 
-Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen
-wird.
-ii. Spätestens ab dem […] setzt das Finanzinstitut Massnahmen und
-Verfahren um, die entweder verhindern, dass ein Kunde eine
-Überzahlung in Höhe von mehr als 50 000 US-Dollar leistet, oder
-sicherstellen, dass jede Überzahlung eines Kunden, die über diesem Betrag liegt, dem Kunden innerhalb von 60 Tagen zurückerstattet wird, wobei in beiden Fällen die Vorschriften für die Währungsumrechnung nach Abschnitt VII Unterabschnitt C gelten.
 Überzahlungen von Kunden in diesem Sinne umfassen nicht Guthaben im Zusammenhang mit strittigen Abbuchungen, schliessen
 jedoch Guthaben infolge der Rückgabe von Waren ein.
 Ein sonstiges Konto, bei dem ein geringes Risiko besteht, dass es zur
@@ -1508,13 +1511,6 @@ dem sich der Ort seiner tatsächlichen Geschäftsleitung befindet.
 Der Ausdruck «meldepflichtiger Staat» bedeutet einen Staat, (i) mit dem ein
 Abkommen besteht, das eine Pflicht zur Übermittlung der in Abschnitt I genannten Informationen vorsieht, und (ii) der in einer veröffentlichten Liste
 aufgeführt ist.
-33
-
-0.653.1
-
-34
-
-Automatischer Informationsaustausch in Steuersachen
 
 5.
 
@@ -1528,8 +1524,16 @@ Der Ausdruck «beherrschende Personen» bedeutet die natürlichen Personen,
 die einen Rechtsträger beherrschen. Im Fall eines Trusts bedeutet dieser
 Ausdruck den/die Treugeber, den/die Treuhänder, (gegebenenfalls) den/die
 Protektor (en), den/die Begünstigten oder Begünstigtenkategorie(n) sowie
-jede/alle sonstige(n) natürliche(n) Person(en), die den Trust tatsächlich beherrscht/beherrschen, und im Fall eines Rechtsgebildes, das kein Trust ist,
+jede/alle sonstige(n) natürliche(n) Person(en), die den Trust tatsächlich be33
+
+0.653.1
+
+Automatischer Informationsaustausch in Steuersachen
+
+herrscht/beherrschen, und im Fall eines Rechtsgebildes, das kein Trust ist,
 bedeutet dieser Ausdruck Personen in gleichwertigen oder ähnlichen Positionen. Der Ausdruck «beherrschende Personen» ist auf eine Weise auszulegen, die mit den FATF-Empfehlungen vereinbar ist.
+
+34
 
 7.
 
@@ -1563,13 +1567,18 @@ er als Anlagefonds tätig ist (oder sich als solchen bezeichnet), wie zum
 Beispiel ein Beteiligungskapitalfonds, ein Wagniskapitalfonds, ein
 Fonds für fremdfinanzierte Übernahmen («Leveraged-Buyout-Fonds»)
 oder ein Anlageinstrument, dessen Zweck darin besteht, Gesellschaften
+zu erwerben oder zu finanzieren und anschliessend Anteile an diesen
+Gesellschaften als Anlagevermögen zu halten.
+e) Der NFE betreibt noch kein Geschäft und hat auch in der Vergangenheit kein Geschäft betrieben, legt jedoch Kapital in Vermögenswerten
+an mit der Absicht, ein anderes Geschäft als das eines Finanzinstituts zu
+betreiben; der NFE fällt jedoch nach dem Tag, der auf einen Zeitraum
+von 24 Monaten nach dem Gründungsdatum des NFE folgt, nicht unter
+diese Ausnahmeregelung.
+f) Der NFE war in den vergangenen fünf Jahren kein Finanzinstitut und
+veräussert derzeit seine Vermögenswerte oder führt eine Umstrukturie-
 
 Automatischer Informationsaustausch über Finanzkonten.
 Multilaterale Vereinb. der zuständigen Behörden
-
-e)
-
-f)
 
 g)
 
@@ -1577,15 +1586,7 @@ h)
 
 0.653.1
 
-zu erwerben oder zu finanzieren und anschliessend Anteile an diesen
-Gesellschaften als Anlagevermögen zu halten.
-Der NFE betreibt noch kein Geschäft und hat auch in der Vergangenheit kein Geschäft betrieben, legt jedoch Kapital in Vermögenswerten
-an mit der Absicht, ein anderes Geschäft als das eines Finanzinstituts zu
-betreiben; der NFE fällt jedoch nach dem Tag, der auf einen Zeitraum
-von 24 Monaten nach dem Gründungsdatum des NFE folgt, nicht unter
-diese Ausnahmeregelung.
-Der NFE war in den vergangenen fünf Jahren kein Finanzinstitut und
-veräussert derzeit seine Vermögenswerte oder führt eine Umstrukturierung durch mit der Absicht, eine andere Tätigkeit als die eines Finanzinstituts fortzusetzen oder wieder aufzunehmen.
+rung durch mit der Absicht, eine andere Tätigkeit als die eines Finanzinstituts fortzusetzen oder wieder aufzunehmen.
 Die Tätigkeit des NFE besteht vorwiegend in der Finanzierung und Absicherung von Transaktionen mit oder für verbundene Rechtsträger, die
 keine Finanzinstitute sind, und er erbringt keine Finanzierungs- oder
 Absicherungsleistungen für Rechtsträger, die keine verbundenen
@@ -1605,20 +1606,10 @@ werden, ausser in Übereinstimmung mit der Ausübung der gemeinnützigen Tätigk
 Vergütung für erbrachte Leistungen oder als Zahlung in Höhe des
 Marktwerts eines vom NFE erworbenen Vermögensgegenstands.
 v. Nach dem geltenden Recht des Ansässigkeitsstaats oder den Gründungsunterlagen des NFE müssen bei seiner Abwicklung oder
-Auflösung alle seine Vermögenswerte an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt wer-
-
-35
-
-0.653.1
-
-Automatischer Informationsaustausch in Steuersachen
-
-den oder fallen der Regierung des Ansässigkeitsstaats des NFE
+Auflösung alle seine Vermögenswerte an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt werden oder fallen der Regierung des Ansässigkeitsstaats des NFE
 oder einer seiner Gebietskörperschaften anheim.
+
 E. Sonstige Begriffsbestimmungen
-
-36
-
 1.
 
 Der Ausdruck «Kontoinhaber» bedeutet die Person, die vom kontoführenden
@@ -1626,12 +1617,20 @@ Finanzinstitut als Inhaber eines Finanzkontos geführt oder identifiziert wird.
 Eine Person, die kein Finanzinstitut ist und als Vertreter, Verwahrer, Bevollmächtigter, Unterzeichner, Anlageberater oder Intermediär zugunsten
 oder für Rechnung einer anderen Person ein Finanzkonto unterhält, gilt nicht
 als Kontoinhaber im Sinne des gemeinsamen Meldestandards, stattdessen
-gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den
+gilt die andere Person als Kontoinhaber. Im Fall eines rückkaufsfähigen Ver35
+
+0.653.1
+
+Automatischer Informationsaustausch in Steuersachen
+
+sicherungsvertrags oder eines Rentenversicherungsvertrags ist der Kontoinhaber jede Person, die berechtigt ist, auf den Barwert zuzugreifen oder den
 Begünstigten des Vertrags zu ändern. Kann niemand auf den Barwert zugreifen oder den Begünstigten des Vertrags ändern, so ist der Kontoinhaber jede
 Person, die im Vertrag als Eigentümer genannt ist, und jede Person, die nach
 den Vertragsbedingungen einen unverfallbaren Zahlungsanspruch hat. Bei
 Fälligkeit eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags gilt jede Person, die vertragsgemäss einen Anspruch
 auf Erhalt einer Zahlung hat, als Kontoinhaber.
+
+36
 
 2.
 
@@ -1664,24 +1663,19 @@ staatlichen Stelle (beispielsweise einer Regierung oder einer ihrer Behörden od
 b) bei einer natürlichen Person einen von einer autorisierten staatlichen
 Stelle (beispielsweise einer Regierung oder einer ihrer Behörden oder
 einer Gemeinde) ausgestellten gültigen Ausweis, der den Namen der
-
-Automatischer Informationsaustausch über Finanzkonten.
-Multilaterale Vereinb. der zuständigen Behörden
-
-c)
-
-d)
-
-0.653.1
-
 natürlichen Person enthält und normalerweise zur Feststellung der Identität verwendet wird;
-bei einem Rechtsträger ein von einer autorisierten staatlichen Stelle
+c) bei einem Rechtsträger ein von einer autorisierten staatlichen Stelle
 (beispielsweise einer Regierung oder einer ihrer Behörden oder einer
 Gemeinde) ausgestelltes amtliches Dokument, das den Namen des
 Rechtsträgers enthält sowie entweder die Anschrift seines Hauptsitzes
 in dem Staat, in dem er ansässig zu sein behauptet, oder den Staat, in
 dem der Rechtsträger eingetragen oder gegründet wurde;
-einen geprüften Jahresabschluss, eine Kreditauskunft eines Dritten, einen Insolvenzantrag oder einen Bericht der Börsenaufsichtsbehörde.
+d) einen geprüften Jahresabschluss, eine Kreditauskunft eines Dritten, einen Insolvenzantrag oder einen Bericht der Börsenaufsichtsbehörde.
+
+Automatischer Informationsaustausch über Finanzkonten.
+Multilaterale Vereinb. der zuständigen Behörden
+
+0.653.1
 
 Abschnitt IX: Wirksame Umsetzung
 A. Ein Staat muss über entsprechende Vorschriften und Verwaltungsverfahren
@@ -1714,7 +1708,121 @@ beziehungsweise ausgenommene Konten gelten, weiterhin ein geringes Risiko besteh
 
 wirksamen Durchsetzungsbestimmungen bei Nichteinhaltung der Vorschriften.
 
+Notifikation der Schweiz vom 4. Mai 2017 nach Abschnitt 7 Absatz 1
+Buchstabe d5
+Die zuständige Behörde der Schweiz notifiziert hiermit dem Sekretariat des Koordinierungsgremiums, dass sie die in Abschnitt 2 dieser Vereinbarung festgelegten
+Informationen gemäss der Datenschutzgesetzgebung der Schweiz übermittelt, vorausgesetzt:
+
+5
+
+6
+
+–
+
+die übermittelten Informationen werden ausschliesslich für die im Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25. Januar
+1988 in der mit dem Protokoll vom 27. Mai 2010 revidierten Fassung6 und
+in der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten festgelegten Zwecke
+verwendet, für welche die Übermittlung dieser Daten vorgesehen ist. Die
+Verwendung dieser Daten zu anderen Zwecken ist nur mit vorgängiger Zustimmung der zuständigen Behörde der Schweiz möglich;
+
+–
+
+die von der zuständigen Behörde der Schweiz übermittelten Informationen
+dürfen in keinem Fall von der zuständige Behörde, welche die Informationen
+AS 2017 3533. Diese Notifikation ersetzt diejenige vom 21. Dez.2016 (in der AS nicht
+veröffentlicht) und bleibt gültig, bis das Sekretariat des Koordinierungsgremiums über eine Änderung unterrichtet wird.
+SR 0.652.1
+
 37
+
+0.653.1
+
+Automatischer Informationsaustausch in Steuersachen
+
+erhält, in Verfahren verwendet oder veröffentlicht werden, welche die Verhängung oder Vollstreckung der Todesstrafe oder eine andere schwere Verletzung der Menschenrechte wie Folter zur Folge hätten; und
+–
+
+für einen anderen als von der Schweiz oder analogieweise von der Europäischen Union7 hinsichtlich der Datenschutzregelung als angemessen erachteten Staat gelten folgende Garantien bezüglich der von der Schweiz übermittelten Personendaten:
+
+Recht auf Auskunft, Berichtigung und Löschung der Daten
+Jede natürliche Person, die ihre Identität ausweist, hat das Recht auf Auskunft über
+ihre von der zuständigen Behörde, welche die Informationen erhält, bearbeiteten
+Daten, sofern:
+–
+
+ihre Ersuchen aufgrund ihrer unzumutbaren Häufigkeit, ihrer Zahl, Wiederholung oder Systematik nicht offensichtlich missbräuchlich sind; oder
+
+–
+
+die Ersuchen das Bearbeiten der Daten, die Veranlagung, Prüfung, Erhebung
+oder Vollstreckung der Steuern durch den Staat, der die Informationen erhält, nicht gefährden.
+
+Jede natürliche Person, die ihre Identität ausweist, kann die Korrektur, die Änderung
+oder die Löschung ihrer Personendaten verlangen, wenn diese unzutreffend sind. Bei
+begründeten Zweifeln an der Rechtmässigkeit des Ersuchens kann die zuständige
+Behörde, welche die Informationen erhält, weitere Belege verlangen, bevor sie dem
+Ersuchen stattgibt.
+Informiert die zuständige Behörde der Schweiz die zuständige Behörde, welche die
+Informationen erhält, dass sie eine unzutreffende Information übermittelt hat, so
+wird diese unzutreffende Information durch die zuständige Behörde, die die Informationen erhalten hat, entsprechend korrigiert, geändert oder gelöscht.
+Die Person, deren Personendaten übermittelt werden, muss gemäss den im Recht des
+die Daten übermittelnden Staates dafür vorgesehenen Verfahren in allgemeiner
+Weise über die Sammlung dieser Daten informiert werden.
+Beschwerderecht
+Jede natürliche Person muss das Recht haben, bei Schäden aus der fehlerhaften
+Verwendung von der zuständigen Behörde der Schweiz übermittelter Personendaten
+durch die zuständige Behörde, welche die Informationen erhält, in geeigneter Weise
+Beschwerde einzulegen.
+
+7
+
+38
+
+Die Schweiz verfügt über eine Angemessenheitsentscheidung der Europäischen Kommission gemäss Artikel 25 Absatz 6 der Richtlinie 95/46/EG vom 24. Oktober 1995 des Europäischen Parlaments und des Rates zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr.
+
+Automatischer Informationsaustausch über Finanzkonten.
+Multilaterale Vereinb. der zuständigen Behörden
+
+0.653.1
+
+Datensicherheit
+Die zuständige Behörde, welche die Informationen von der zuständigen Behörde der
+Schweiz erhält, muss Massnahmen zum Schutz der übermittelten Informationen
+ergreifen, so insbesondere gegen den unbefugten Zugriff auf diese Daten sowie
+gegen jegliche unbefugte Änderung und Weitergabe dieser Daten.
+Datenaufbewahrung
+Die zuständige Behörde, welche die Informationen erhält, sorgt für die Aufbewahrung der Personendaten in einer Form, welche die Identifikation der betroffenen
+Personen nur so lange zulässt, wie es für die Zwecke, für die sie beschafft oder
+weiterbearbeitet werden, erforderlich ist.
+Begriffsbestimmungen
+Im Sinne dieser Erklärung:
+a)
+
+umfasst der Ausdruck «Personendaten» alle Informationen über eine bestimmte oder bestimmbare natürliche Person; als bestimmbar wird eine Person angesehen, die direkt oder indirekt identifiziert werden kann, insbesondere durch Zuordnung zu einer Kennnummer oder zu einem oder mehreren
+besonderen Merkmalen, die Ausdruck ihrer physischen, physiologischen,
+psychischen, wirtschaftlichen, kulturellen oder sozialen Identität sind;
+
+b)
+
+hat der Ausdruck «zuständige Behörde» die im Übereinkommen über die
+gegenseitige Amtshilfe in Steuersachen in der revidierten Fassung definierte
+und verwendete Bedeutung;
+
+c)
+
+verstehen sich die Ausdrücke «Staat» und «wirksame Vereinbarung» im
+Sinne der Definition der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten;
+und
+
+d)
+
+sind die Listen der Staaten, deren Regelung zum Schutz der Personendaten
+von der Schweiz oder der Europäischen Kommission als angemessen erachtet werden, unter folgenden Adressen abrufbar:
+www.edoeb.admin.ch/datenschutz/00626/00753/index.html
+https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/de/pid/71#a
+dequacy_decision
+
+39
 
 0.653.1
 
@@ -1726,27 +1834,27 @@ automatischen Informationsaustausch über Finanzkonten in Bezug auf die folgende
 Staaten und Gebiete gebunden, gemäss Abschnitt 7 Absatz 2.1 dieser Vereinbarung:
 Wirksam ab
 
-Australien4
-Kanada5
-Korea6
-Guernsey7
-Insel Man8
-Island9
-Japan10
-Jersey11
-Norwegen12
+Australien8
+Kanada9
+Korea10
+Guernsey11
+Insel Man12
+Island13
+Japan14
+Jersey15
+Norwegen16
 
-4
-5
-6
-7
 8
 9
 10
 11
 12
+13
+14
+15
+16
 
-38
+40
 
 1. Januar 2017
 1. Januar 2017

@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers (avec annexe)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170101-fr-pdf-a.pdf"
+version: "2017-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170504-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu le 29 octobre 2014
 Approuvé par l’Assemblée fédérale le 18 décembre 20151
 Entré en vigueur le 1er janvier 2017
 
-(Etat le 1er janvier 2017)
+(Etat le 4 mai 2017)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux
 comptes financiers (l’«Accord») sont des Parties à la Convention concernant
@@ -113,17 +113,16 @@ Ac. multilatéral entre autorités compétentes
 
 0.653.1
 
-cière non résidente de la Juridiction si cette succursale est établie dans la
-Juridiction;
+cière non résidente de la Juridiction si cette succursale est établie dans la Juridiction;
 d)
 
-l’expression «Institution financière déclarante» désigne toute Institution
-financière de la Juridiction qui n’est pas une Institution financière non déclarante;
+l’expression «Institution financière déclarante» désigne toute Institution financière de la Juridiction qui n’est pas une Institution financière non déclarante;
 
 e)
 
-l’expression «Compte déclarable» désigne un Compte financier ouvert
-auprès d’une Institution financière déclarante et qui, conformément aux procédures de diligence raisonnable prévues par la Norme commune de déclaration, a été identifié en tant que compte détenu par une ou plusieurs Personnes devant faire l’objet d’une déclaration vis-à-vis d’une autre Juridiction, ou par une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration visà-vis d’une autre Juridiction;
+l’expression «Compte déclarable» désigne un Compte financier ouvert auprès d’une Institution financière déclarante et qui, conformément aux procédures de diligence raisonnable prévues par la Norme commune de déclaration, a été identifié en tant que compte détenu par une ou plusieurs
+Personnes devant faire l’objet d’une déclaration vis-à-vis d’une autre Juridiction, ou par une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration
+vis-à-vis d’une autre Juridiction;
 
 f)
 
@@ -135,15 +134,12 @@ G20;
 g)
 
 l’expression «Secrétariat de l’Organe de coordination» désigne le Secrétariat
-de l’OCDE qui, conformément au par. 3 de l’art. 24 de la Convention,
-appuie l’organe de coordination composé de représentants des autorités
-compétentes des Parties à la Convention;
+de l’OCDE qui, conformément au par. 3 de l’art. 24 de la Convention, appuie l’organe de coordination composé de représentants des autorités compétentes des Parties à la Convention;
 
 h)
 
 l’expression «Accord qui a pris effet» signifie, pour deux Autorités compétentes quelles qu’elles soient, que les deux Autorités compétentes ont manifesté leur intention d’échanger automatiquement des renseignements l’une
-avec l’autre et ont rempli les autres conditions prévues à l’al. 2.1 de la section 7. Les Autorités compétentes pour lesquelles le présent Accord a pris
-effet sont énumérées à l’Annexe E.
+avec l’autre et ont rempli les autres conditions prévues à l’al. 2.1 de la section 7. Les Autorités compétentes pour lesquelles le présent Accord a pris effet sont énumérées à l’Annexe E.
 
 2. Tout terme en majuscule qui n’est pas défini dans le présent Accord aura le sens
 que lui attribue au moment considéré la législation de la Juridiction qui applique
@@ -154,17 +150,17 @@ différente ou si les Autorités compétentes s’entendent sur une significatio
 figurant dans la législation fiscale applicable de cette Juridiction l’emportant sur une
 définition contenue dans une autre législation de la même Juridiction.
 
-Section 2
-Echange de renseignements concernant des Comptes déclarables
-1.1 Conformément aux dispositions des art. 6 et 22 de la Convention et sous réserve
-des règles applicables en matière de déclaration et de diligence raisonnable définies
-dans la Norme commune de déclaration, chaque Autorité compétente échangera
 3
 
 0.653.1
 
 Echange automatique de renseignements en matière fiscale
 
+Section 23
+Echange de renseignements concernant des Comptes déclarables
+1.1 Conformément aux dispositions des art. 6 et 22 de la Convention et sous réserve
+des règles applicables en matière de déclaration et de diligence raisonnable définies
+dans la Norme commune de déclaration, chaque Autorité compétente échangera
 chaque année avec les autres Autorités compétentes pour lesquelles cet Accord a
 pris effet, de manière automatique, les renseignements obtenus conformément à ces
 règles et précisés dans le par. 2.
@@ -175,6 +171,8 @@ pas à l’annexe A recevront systématiquement les renseignements indiqués dan
 par. 2. Les Autorités compétentes n’enverront pas ces renseignements aux Autorités
 compétentes des Juridictions énumérées à l’annexe A.
 2. Les renseignements qui doivent être échangés, concernant chaque Compte déclarable d’une autre Juridiction, sont les suivants:
+
+3
 
 4
 
@@ -194,14 +192,12 @@ de compte);
 
 c)
 
-le nom et le numéro d’identification (éventuel) de l’Institution financière
-déclarante;
+le nom et le numéro d’identification (éventuel) de l’Institution financière déclarante;
 
 d)
 
 le solde ou la valeur portée sur le compte (y compris, dans le cas d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente, la Valeur de
-rachat) à la fin de l’année civile considérée ou d’une autre période de référence adéquate ou, si le compte a été clos au cours de 1’année ou de la
-période en question, la clôture du compte;
+rachat) à la fin de l’année civile considérée ou d’une autre période de référence adéquate ou, si le compte a été clos au cours de 1’année ou de la période en question, la clôture du compte;
 
 e)
 
@@ -211,23 +207,25 @@ le montant brut total des autres revenus produits par les actifs détenus
 sur le compte, versés ou crédités sur le compte (ou au titre du compte)
 au cours de l’année civile ou d’une autre période de référence adéquate,
 et
+
+Voir la notification de la Suisse du 4 mai 2017 à la fin du texte.
+
+Echange automatique de renseignements relatifs aux comptes financiers.
+Ac. multilatéral entre autorités compétentes
+
+0.653.1
+
 (2) le produit brut total de la vente ou du rachat d’Actifs financiers versé ou
 crédité sur le compte au cours de l’année civile ou d’une autre période
 de référence adéquate au titre de laquelle l’Institution financière déclarante a agi en tant que dépositaire, courtier, prête-nom ou représentant
 du Titulaire du compte;
-
 f)
 
 dans le cas d’un Compte de dépôt, le montant brut total des intérêts versés
 ou crédités sur le compte au cours de l’année civile ou d’une autre période
 de référence adéquate, et
 
-Echange automatique de renseignements relatifs aux comptes financiers.
-Ac. multilatéral entre autorités compétentes
-
 g)
-
-0.653.1
 
 dans le cas d’un compte qui n’est pas visé à l’alinéa 2(e) ou (f), le montant
 brut total versé au Titulaire du compte ou porté à son crédit, au cours de
@@ -255,12 +253,16 @@ Autorités compétentes et si leurs Juridictions respectives sont dotées d’un
 la portée de l’échange définie à la section 2 et aux procédures de déclaration et de
 diligence raisonnable stipulées dans la Norme commune de déclaration.
 4. Supprimé
-5. Les Autorités compétentes échangeront automatiquement les informations
-décrites à la section 2 selon le schéma de la Norme commune de déclaration en
-langage XML.
+5. Les Autorités compétentes échangeront automatiquement les informations décrites à la section 2 selon le schéma de la Norme commune de déclaration en langage XML.
 6. Les Autorités compétentes œuvreront pour et s’accorderont sur une ou plusieurs
 méthodes de transmission de données, y compris sur des normes de cryptage en vue
 de maximiser la normalisation et réduire les complexités et les coûts et les mentionneront à l’annexe B.
+
+5
+
+0.653.1
+
+Echange automatique de renseignements en matière fiscale
 
 Section 4
 Collaboration en matière d’application et de mise en œuvre de l’Accord
@@ -269,12 +271,6 @@ Autorité compétente a des raisons de croire qu’une erreur peut avoir eu pour
 Institution financière déclarante ne respecte pas les obligations déclaratives en
 vigueur et les procédures de diligence raisonnable au titre de la Norme commune de
 déclaration. L’Autorité compétente ainsi notifiée applique toutes les dispositions
-5
-
-0.653.1
-
-Echange automatique de renseignements en matière fiscale
-
 appropriées de son droit interne pour corriger ces erreurs ou remédier aux manquements décrits dans la notification.
 
 Section 5
@@ -308,7 +304,14 @@ part aux consultations, de toute mesure élaborée.
 Autorités compétentes pour lesquelles l’Accord a pris effet. Sauf disposition contraire, une telle modification prend effet le premier jour du mois suivant l’expiration
 d’une période d’un mois après la date de la dernière signature d’un tel accord écrit.
 
+6
+
+Echange automatique de renseignements relatifs aux comptes financiers.
+Ac. multilatéral entre autorités compétentes
+
 Section 7
+
+0.653.1
 
 Durée de l’Accord
 
@@ -318,18 +321,11 @@ mettre en œuvre la Norme commune de déclaration, déposer une notification au
 Secrétariat de l’Organe de coordination:
 a)
 
-6
-
 indiquant que sa Juridiction a mis en place les législations nécessaires à la
 mise en œuvre de la Norme commune de déclaration et en précisant les dates
 pertinentes concernant les Comptes préexistants, les Nouveaux comptes, et
 l’application ou l’achèvement des procédures de déclaration et de diligence
 raisonnable;
-
-Echange automatique de renseignements relatifs aux comptes financiers.
-Ac. multilatéral entre autorités compétentes
-
-0.653.1
 
 b)
 
@@ -372,6 +368,12 @@ mises à la disposition des autres signataires sur demande écrite adressée au 
 3. Une Autorité compétente peut suspendre l’échange de renseignements visé par le
 présent Accord moyennant préavis écrit adressé à une autre Autorité compétente
 indiquant que cette dernière commet ou a commis un manquement grave au présent
+7
+
+0.653.1
+
+Echange automatique de renseignements en matière fiscale
+
 Accord. Cette suspension est à effet immédiat. Aux fins du présent paragraphe,
 l’expression «manquement grave» désigne notamment le non-respect des obligations
 de confidentialité et des dispositions relatives à la protection des données du présent
@@ -382,12 +384,6 @@ commune de déclaration.
 4. Une Autorité compétente peut dénoncer sa participation au présent Accord ou
 vis-à-vis d’une certaine Autorité compétente moyennant préavis écrit adressé au
 Secrétariat de l’Organe de coordination. Cette dénonciation prend effet le premier
-7
-
-0.653.1
-
-Echange automatique de renseignements en matière fiscale
-
 jour du mois suivant l’expiration d’un délai de douze mois à compter de la date du
 préavis. En cas de dénonciation, toutes les informations déjà reçues au titre du
 présent Accord restent confidentielles et soumises aux dispositions de la Convention.
@@ -429,12 +425,10 @@ Institution:
 
 le nom, l’adresse, la ou les juridiction(s) de résidence, le ou les numéro(s)
 d’identification fiscale (NIF) et la date et le lieu de naissance (dans le cas
-d’une personne physique) de chaque Personne devant faire l’objet d’une
-déclaration qui est Titulaire de ce compte et, dans le cas d’une Entité qui est
+d’une personne physique) de chaque Personne devant faire l’objet d’une déclaration qui est Titulaire de ce compte et, dans le cas d’une Entité qui est
 Titulaire de ce compte et pour laquelle, après application des procédures de
 diligence raisonnable conformément aux sections V, VI et VII, il apparaît
-qu’une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration, le nom, l’adresse, la ou les
-juridiction(s) de résidence et le ou les NIF de cette Entité ainsi que le nom,
+qu’une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration, le nom, l’adresse, la ou les juridiction(s) de résidence et le ou les NIF de cette Entité ainsi que le nom,
 l’adresse, la ou les juridiction(s) de résidence, le ou les NIF et les date et lieu
 de naissance de chacune de ces Personnes devant faire l’objet d’une déclaration;
 
@@ -445,14 +439,12 @@ de compte);
 
 3.
 
-le nom et le numéro d’identification (éventuel) de l’Institution financière
-déclarante;
+le nom et le numéro d’identification (éventuel) de l’Institution financière déclarante;
 
 4.
 
 le solde ou la valeur portée sur le compte (y compris, dans le cas d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente, la Valeur de
-rachat) à la fin de l’année civile considérée ou d’une autre période de référence adéquate ou, si le compte a été clos au cours de l’année ou de la
-période en question, la clôture du compte;
+rachat) à la fin de l’année civile considérée ou d’une autre période de référence adéquate ou, si le compte a été clos au cours de l’année ou de la période en question, la clôture du compte;
 
 5.
 
@@ -549,11 +541,8 @@ B. Comptes de faible valeur. Les procédures suivantes s’appliquent concernant
 Comptes de faible valeur:
 1.
 
-Adresse de résidence. Si l’Institution financière déclarante a dans ses dossiers une adresse de résidence actuelle du Titulaire de compte individuel
-basée sur des Pièces justificatives, elle peut considérer ce Titulaire de
-compte comme étant résident, à des fins fiscales, de la juridiction dans
-laquelle se situe l’adresse dans le but de déterminer si ce Titulaire de compte
-est une Personne devant faire l’objet d’une déclaration.
+Adresse de résidence. Si l’Institution financière déclarante a dans ses dossiers une adresse de résidence actuelle du Titulaire de compte individuel basée sur des Pièces justificatives, elle peut considérer ce Titulaire de compte
+comme étant résident, à des fins fiscales, de la juridiction dans laquelle se situe l’adresse dans le but de déterminer si ce Titulaire de compte est une Personne devant faire l’objet d’une déclaration.
 
 2.
 
@@ -665,8 +654,7 @@ vue de déceler l’un des indices énoncés au point B 2).
 
 Recherche dans les dossiers papier. Si les bases de données de l’Institution
 financière déclarante pouvant faire l’objet de recherches par voie électronique contiennent des champs comprenant toutes les informations énoncées
-au point C 3) et permettent d’en appréhender le contenu, aucune autre
-recherche dans les dossiers papier n’est requise. Si ces bases de données ne
+au point C 3) et permettent d’en appréhender le contenu, aucune autre recherche dans les dossiers papier n’est requise. Si ces bases de données ne
 contiennent pas toutes ces informations, l’Institution financière déclarante
 est également tenue, pour un Compte de valeur élevée, d’examiner le dossier
 principal actuel du client et, dans la mesure où ces informations n’y figurent
@@ -675,31 +663,26 @@ financière déclarante au cours des cinq années précédentes en vue de recher
 a) les Pièces justificatives collectées le plus récemment concernant le
 compte;
 b) la convention ou le document d’ouverture de compte le plus récent;
-c) la documentation la plus récente obtenue par l’Institution financière
-déclarante en application des Procédures visant à identifier les clients et
-à lutter contre le blanchiment (AML/KYC) ou pour d’autres raisons
-légales;
+c) la documentation la plus récente obtenue par l’Institution financière déclarante en application des Procédures visant à identifier les clients et à
+lutter contre le blanchiment (AML/KYC) ou pour d’autres raisons légales;
 d) toute procuration ou délégation de signature en cours de validité, et
 e) tout ordre de virement permanent (sauf pour un Compte de dépôt) en
 cours de validité.
 
 3.
 
-Exception applicable dans le cas où les bases de données contiennent suffisamment d’informations. Une Institution financière déclarante n’est pas
-13
+Exception applicable dans le cas où les bases de données contiennent suffisamment d’informations. Une Institution financière déclarante n’est pas te13
 
 0.653.1
 
 Echange automatique de renseignements en matière fiscale
 
-tenue d’effectuer les recherches dans les dossiers papier énoncées au point
-C 2) si les informations de ladite institution pouvant faire l’objet de
-recherches par voie électronique comprennent les éléments suivants:
+nue d’effectuer les recherches dans les dossiers papier énoncées au point
+C 2) si les informations de ladite institution pouvant faire l’objet de recherches par voie électronique comprennent les éléments suivants:
 a) la situation du Titulaire du compte en matière de résidence;
 b) l’adresse de résidence et l’adresse postale du Titulaire du compte qui
 figurent au dossier de l’Institution financière déclarante;
-c) le(s) numéro(s) de téléphone éventuel(s) du Titulaire du compte qui
-figure(nt) au dossier de l’Institution financière déclarante;
+c) le(s) numéro(s) de téléphone éventuel(s) du Titulaire du compte qui figure(nt) au dossier de l’Institution financière déclarante;
 d) dans le cas de Comptes financiers autres que des Comptes de dépôt, un
 éventuel ordre de virement permanent depuis le compte vers un autre
 compte (y compris un compte auprès d’une autre succursale de l’Institution financière déclarante ou d’une autre Institution financière);
@@ -714,8 +697,7 @@ f) une éventuelle procuration ou délégation de signature sur le compte.
 Prise de renseignements auprès du chargé de clientèle en vue d’une connaissance réelle du compte. Outre les recherches dans les dossiers informatiques
 et papier énoncées aux points C 1) et C 2), l’Institution financière déclarante
 est tenue de considérer comme un Compte déclarable tout Compte de valeur
-élevée confié à un chargé de clientèle (y compris les éventuels Comptes
-financiers qui sont groupés avec ce Compte de valeur élevée) si ce chargé de
+élevée confié à un chargé de clientèle (y compris les éventuels Comptes financiers qui sont groupés avec ce Compte de valeur élevée) si ce chargé de
 clientèle sait que le Titulaire du compte est une Personne devant faire l’objet
 d’une déclaration.
 
@@ -724,14 +706,11 @@ d’une déclaration.
 Conséquences de la découverte d’indices
 a) Si l’examen approfondi des Comptes de valeur élevée énoncé au
 point C ne révèle aucun des indices énumérés au point B 2), et si
-l’application du point C 4) ne permet pas d’établir que le compte est
-détenu par une Personne devant faire l’objet d’une déclaration, aucune
+l’application du point C 4) ne permet pas d’établir que le compte est détenu par une Personne devant faire l’objet d’une déclaration, aucune
 nouvelle démarche n’est requise jusqu’à ce qu’un changement de circonstances intervienne qui se traduise par un ou plusieurs indices associés à ce compte.
 b) Si l’examen approfondi des Comptes de valeur élevée énoncé au
 point C révèle l’un des indices énumérés aux points B 2) a) à B 2) e),
-ou en cas de changement ultérieur de circonstances ayant pour conséquence d’associer au compte un ou plusieurs indices, l’Institution
-financière déclarante doit considérer le compte comme un Compte
-déclarable pour chacune des Juridictions soumises à déclaration pour
+ou en cas de changement ultérieur de circonstances ayant pour conséquence d’associer au compte un ou plusieurs indices, l’Institution financière déclarante doit considérer le compte comme un Compte déclarable pour chacune des Juridictions soumises à déclaration pour
 laquelle un indice est découvert, sauf si elle choisit d’appliquer le
 point B 6) et que l’une des exceptions dudit point s’applique à ce
 compte.
@@ -753,8 +732,7 @@ documenté.
 6.
 
 Si, au 31 décembre […], un Compte de personne physique préexistant n’est
-pas un Compte de valeur élevée mais le devient au dernier jour de toute
-année civile ultérieure, l’Institution financière déclarante doit appliquer à ce
+pas un Compte de valeur élevée mais le devient au dernier jour de toute année civile ultérieure, l’Institution financière déclarante doit appliquer à ce
 compte les procédures d’examen approfondi énoncées au point C durant
 l’année qui suit l’année civile au cours de laquelle le compte devient un
 Compte de valeur élevée. Si, sur la base de cet examen, il apparaît que ce
@@ -789,8 +767,7 @@ s’applique à ce compte.
 Une Institution financière déclarante est tenue de mettre en œuvre des procédures garantissant que les chargés de clientèle identifient tout changement
 de circonstances en relation avec un compte. Si, par exemple, un chargé de
 clientèle est informé que le Titulaire du compte dispose d’une nouvelle
-adresse postale dans une Juridiction soumise à déclaration, l’Institution
-financière déclarante doit considérer cette nouvelle adresse comme un changement de circonstances et, si elle choisit d’appliquer le point B 6), elle est
+adresse postale dans une Juridiction soumise à déclaration, l’Institution financière déclarante doit considérer cette nouvelle adresse comme un changement de circonstances et, si elle choisit d’appliquer le point B 6), elle est
 tenue d’obtenir les documents requis auprès du Titulaire du compte.
 
 D. L’examen des Comptes de personnes physiques préexistants doit être achevé le
@@ -868,8 +845,7 @@ déclaration:
 1.
 
 Déterminer si l’Entité est une Personne devant faire l’objet d’une déclaration.
-a) Examiner les informations obtenues à des fins réglementaires ou de
-relations avec le client [y compris les informations recueillies dans le
+a) Examiner les informations obtenues à des fins réglementaires ou de relations avec le client [y compris les informations recueillies dans le
 cadre des Procédures visant à identifier les clients et à lutter contre le
 blanchiment (AML/KYC)] afin de déterminer si ces informations indiquent que le Titulaire du compte est résident dans une Juridiction soumise à déclaration. A cette fin, le lieu de constitution ou de création ou
 une adresse dans une Juridiction soumise à déclaration font partie des
@@ -934,16 +910,14 @@ plus tard le 31 décembre […].
 2.
 
 L’examen des Comptes d’entités préexistants dont le solde ou la valeur
-agrégé n’est pas supérieur à 250 000 USD au 31 décembre […], mais est
-supérieur à ce montant au 31 décembre de toute année ultérieure doit être
+agrégé n’est pas supérieur à 250 000 USD au 31 décembre […], mais est supérieur à ce montant au 31 décembre de toute année ultérieure doit être
 achevé dans l’année civile qui suit l’année au cours de laquelle le solde ou la
 valeur agrégé du compte a été supérieur à ce montant.
 
 3.
 
 Si un changement de circonstances concernant un Compte d’entité préexistant se produit et a pour conséquence que l’Institution financière déclarante
-sait ou a tout lieu de savoir que l’autocertification ou un autre document
-associé au compte est inexact ou n’est pas fiable, cette Institution financière
+sait ou a tout lieu de savoir que l’autocertification ou un autre document associé au compte est inexact ou n’est pas fiable, cette Institution financière
 déclarante doit déterminer à nouveau le statut du compte en appliquant les
 procédures décrites au point D.
 
@@ -967,8 +941,7 @@ qui en détiennent le contrôle doivent faire l’objet d’une déclaration:
 
 Déterminer si l’Entité est une Personne devant faire l’objet d’une déclaration.
 a) Obtenir une autocertification, qui peut faire partie des documents remis
-lors de l’ouverture de compte, permettant à l’Institution financière
-déclarante de déterminer l’adresse ou les adresses de résidence du Titulaire du compte à des fins fiscales et de confirmer la vraisemblance de
+lors de l’ouverture de compte, permettant à l’Institution financière déclarante de déterminer l’adresse ou les adresses de résidence du Titulaire du compte à des fins fiscales et de confirmer la vraisemblance de
 l’autocertification en s’appuyant sur les informations obtenues dans le
 cadre de l’ouverture du compte, y compris les documents recueillis en
 application des Procédures visant à identifier les clients et à lutter
@@ -1008,8 +981,7 @@ Institution financière autre qu’une Entité d’investissement décrite à la
 section VIII point A 6) b) de qui n’est pas une Institution financière
 d’une Juridiction partenaire.
 Identifier les Personnes détenant le contrôle d’un Titulaire de compte.
-Pour déterminer quelles sont les Personnes détenant le contrôle d’un
-Titulaire de compte, une Institution financière déclarante peut se fonder
+Pour déterminer quelles sont les Personnes détenant le contrôle d’un Titulaire de compte, une Institution financière déclarante peut se fonder
 sur les informations recueillies et conservées dans le cadre des Procédures visant à identifier les clients et à lutter contre le blanchiment
 (AML/KYC).
 Déterminer si une Personne détenant le contrôle d’une ENF passive est
@@ -1069,10 +1041,10 @@ dans le présent point.
 
 3.
 
-Règle d’agrégation particulière applicable aux chargés de clientèle. Pour
-déterminer le solde ou la valeur agrégé des Comptes financiers détenus par
-une personne dans le but d’établir si un Compte financier est de valeur élevée, une Institution financière déclarante doit également agréger les soldes
-de tous les comptes lorsqu’un chargé de clientèle sait ou a tout lieu de savoir
+Règle d’agrégation particulière applicable aux chargés de clientèle. Pour déterminer le solde ou la valeur agrégé des Comptes financiers détenus par une
+personne dans le but d’établir si un Compte financier est de valeur élevée,
+une Institution financière déclarante doit également agréger les soldes de
+tous les comptes lorsqu’un chargé de clientèle sait ou a tout lieu de savoir
 que ces comptes appartiennent directement ou indirectement à la même personne ou qu’ils sont contrôlés ou ont été ouverts par la même personne (sauf
 en cas d’ouverture à titre fiduciaire).
 
@@ -1142,9 +1114,8 @@ de dépôt, un Etablissement gérant des dépôts de titres, un Organisme
 d’assurance particulier ou une Entité d’investissement décrite au point
 A 6 a).
 Une Entité est considérée comme exerçant comme activité principale une ou
-plusieurs des activités visées au point A 6 a), ou les revenus bruts d’une
-Entité proviennent principalement d’une activité d’investissement, de réinvestissement ou de négociation d’Actifs financiers aux fins du point A 6 b),
-si les revenus bruts de l’Entité générés par les activités correspondantes sont
+plusieurs des activités visées au point A 6 a), ou les revenus bruts d’une Entité proviennent principalement d’une activité d’investissement, de réinvestissement ou de négociation d’Actifs financiers aux fins du point A 6 b), si
+les revenus bruts de l’Entité générés par les activités correspondantes sont
 égaux ou supérieurs à 50 % de ses revenus bruts durant la plus courte des
 deux périodes suivantes: i) la période de trois ans se terminant le 31 décembre de l’année précédant l’année au cours de laquelle le calcul est effectué; ou ii) la période d’existence de l’Entité si celle-ci est inférieure à trois
 ans. L’expression «Entité d’investissement» exclut une Entité qui est une
@@ -1193,9 +1164,8 @@ centrale, sauf en ce qui concerne un paiement résultant d’une obligation
 détenue en lien avec une activité financière commerciale exercée par un
 Organisme d’assurance particulier, un Etablissement de dépôt ou un
 Etablissement gérant des dépôts de titres;
-b) une Caisse de retraite à large participation; une Caisse de retraite à participation étroite; un Fonds de pension d’une entité publique, d’une
-Organisation internationale ou d’une Banque centrale; ou un Emetteur
-de cartes de crédit homologué;
+b) une Caisse de retraite à large participation; une Caisse de retraite à participation étroite; un Fonds de pension d’une entité publique, d’une Organisation internationale ou d’une Banque centrale; ou un Emetteur de
+cartes de crédit homologué;
 c) toute autre Entité qui présente un faible risque d’être utilisée dans un
 but de fraude fiscale, qui affiche des caractéristiques substantiellement
 similaires à celles des Entités décrites aux points B 1 a) et B 1 b), et qui
@@ -1236,8 +1206,7 @@ entités contrôlées;
 ii) le revenu net de l’Entité est porté au crédit de son propre compte
 ou des comptes d’une ou de plusieurs Entités publiques, et aucune
 fraction de ce revenu ne peut échoir à une personne privée, et
-iii) les actifs de l’Entité reviennent à une ou à plusieurs Entités
-publiques lors de sa dissolution.
+iii) les actifs de l’Entité reviennent à une ou à plusieurs Entités publiques lors de sa dissolution.
 c) Le revenu n’échoit pas à des personnes privées si ces personnes sont les
 bénéficiaires prévus d’un programme public et si les activités couvertes
 par ce programme sont accomplies à l’intention du grand public dans
@@ -1271,10 +1240,9 @@ ou en partie par cette juridiction.
 
 L’expression «Caisse de retraite à large participation» désigne une caisse
 établie en vue de verser des prestations de retraite, d’invalidité ou de décès,
-ou une combinaison d’entre elles, à des bénéficiaires qui sont des salariés
-actuels ou d’anciens salariés (ou des personnes désignées par ces salariés)
-d’un ou de plusieurs employeurs en contrepartie de services rendus, dès lors
-que cette caisse:
+ou une combinaison d’entre elles, à des bénéficiaires qui sont des salariés actuels ou d’anciens salariés (ou des personnes désignées par ces salariés) d’un
+ou de plusieurs employeurs en contrepartie de services rendus, dès lors que
+cette caisse:
 a) n’est pas caractérisée par l’existence d’un bénéficiaire unique détenant
 un droit sur plus de 5 % des actifs de la caisse;
 b) est soumise à la réglementation publique et communique des informations aux autorités fiscales, et
@@ -1291,8 +1259,7 @@ lorsque surviennent les événements prévus en lien avec le départ
 en retraite, l’invalidité ou le décès [à l’exception des versements
 périodiques à d’autres caisses de retraite décrites aux points B(5) à
 B(7) ou aux comptes de retraite et de pension décrits au point
-C(17) a)], ou des pénalités s’appliquent aux versements ou aux
-retraits effectués avant la survenue de ces événements, ou
+C(17) a)], ou des pénalités s’appliquent aux versements ou aux retraits effectués avant la survenue de ces événements, ou
 iv) les cotisations (à l’exception de certaines cotisations de régularisation autorisées) des salariés à la caisse sont limitées par référence
 au revenu d’activité du salarié ou ne peuvent pas dépasser, annuellement, 50 000 USD, en appliquant les règles énoncées à la section VII, point C, relatives à l’agrégation des soldes de comptes et
 à la conversion monétaire.
@@ -1334,8 +1301,7 @@ Entité publique, une Organisation internationale ou une Banque centrale en
 vue de verser des prestations de retraite, d’invalidité ou de décès à des bénéficiaires ou des membres qui sont des salariés actuels ou d’anciens salariés
 (ou des personnes désignées par ces salariés), ou qui ne sont pas des salariés
 actuels ou d’anciens salariés, si les prestations versées à ces bénéficiaires ou
-membres le sont en contrepartie de services personnels rendus à l’Entité
-publique, à l’Organisation internationale ou à la Banque centrale.
+membres le sont en contrepartie de services personnels rendus à l’Entité publique, à l’Organisation internationale ou à la Banque centrale.
 
 8.
 
@@ -1348,8 +1314,7 @@ b) à compter du […] ou avant cette date, l’Institution financière met en
 œuvre des règles et des procédures visant à empêcher un client de procéder à un paiement excédentaire supérieur à 50 000 USD ou à faire en
 sorte que tout paiement excédentaire supérieur à ce montant soit remboursé au client dans un délai de 60 jours, en appliquant systématiquement les règles énoncées à la section VII, point C, concernant l’agrégation des soldes de comptes et la conversion monétaire. A cette fin, un
 excédent de paiement d’un client exclut les soldes créditeurs imputables
-à des frais contestés, mais inclut les soldes créditeurs résultant de
-retours de marchandises.
+à des frais contestés, mais inclut les soldes créditeurs résultant de retours de marchandises.
 
 9.
 
@@ -1397,8 +1362,7 @@ d’investir, de gérer ou administrer des Actifs financiers déposés au nom
 du client auprès d’une Institution financière autre que cette Entité;
 b) dans le cas d’une Institution financière non visée au point C 1 a), tout
 titre de participation ou de créance dans cette Institution financière, si la
-catégorie des titres en question a été créée afin de se soustraire aux
-déclarations prévues à la section I, et
+catégorie des titres en question a été créée afin de se soustraire aux déclarations prévues à la section I, et
 c) tout Contrat d’assurance avec valeur de rachat et tout Contrat de rente
 établi ou géré par une Institution financière autre qu’une rente viagère
 dont l’exécution est immédiate, qui est incessible et non liée à un placement, qui est versée à une personne physique et qui correspond à une
@@ -1472,8 +1436,8 @@ L’expression «Valeur de rachat» désigne la plus élevée des deux sommes
 suivantes: i) la somme que le souscripteur du contrat d’assurance est en droit
 de recevoir en cas de rachat ou de fin du contrat (calculée sans déduction des
 éventuels frais de rachat ou avances); ii) la somme que le souscripteur du
-contrat d’assurance peut emprunter en vertu du contrat ou eu égard à son
-objet. Nonobstant ce qui précède, l’expression «Valeur de rachat» ne comprend pas une somme due dans le cadre d’un Contrat d’assurance:
+contrat d’assurance peut emprunter en vertu du contrat ou eu égard à son objet. Nonobstant ce qui précède, l’expression «Valeur de rachat» ne comprend
+pas une somme due dans le cadre d’un Contrat d’assurance:
 a) uniquement en raison du décès d’une personne assurée en vertu d’un
 contrat d’assurance vie;
 b) au titre de l’indemnisation d’un dommage corporel, d’une maladie ou
@@ -1523,8 +1487,7 @@ ne dépasse pas 1 000 000 USD.
 15. L’expression «Compte de valeur élevée» désigne un Compte de personne
 physique préexistant dont le solde ou la valeur agrégé dépasse 1 000 000
 USD au 31 décembre […] ou au 31 décembre d’une année ultérieure.
-16. L’expression «Nouveau compte d’entité» désigne un Nouveau compte
-détenu par une ou plusieurs Entités.
+16. L’expression «Nouveau compte d’entité» désigne un Nouveau compte détenu par une ou plusieurs Entités.
 17. L’expression «Compte exclu» désigne les comptes suivants:
 a) un compte de retraite ou de pension qui répond aux critères suivants:
 i) le compte est réglementé en tant que compte de retraite personnel
@@ -1572,18 +1535,15 @@ taux réduit, ou l’imposition du revenu d’investissement généré par
 le compte est différée ou minorée),
 iii) les retraits sont subordonnés au respect de certains critères liés à
 l’objectif du compte d’investissement ou d’épargne (par exemple
-le versement de prestations d’éducation ou médicales), ou des
-pénalités s’appliquent aux retraits effectués avant que ces critères
-ne soient remplis, et
+le versement de prestations d’éducation ou médicales), ou des pénalités s’appliquent aux retraits effectués avant que ces critères ne
+soient remplis, et
 iv) les cotisations annuelles sont plafonnées à 50 000 USD ou moins,
 en appliquant les règles énoncées à la section VII, point C, concernant l’agrégation des soldes de comptes et la conversion monétaire.
 Un Compte financier qui, pour le reste, remplit le critère énoncé au
 point C 17) b) iv) ne peut être considéré comme n’y satisfaisant pas
 uniquement parce qu’il est susceptible de recevoir des actifs ou des
 fonds transférés d’un ou de plusieurs Comptes financiers qui répondent
-aux exigences définies au point C 17) a) ou C 17) b) ou d’un ou de
-plusieurs fonds de pension ou caisses de retraite qui répondent aux
-exigences énoncées aux points B 5) à B 7).
+aux exigences définies au point C 17) a) ou C 17) b) ou d’un ou de plusieurs fonds de pension ou caisses de retraite qui répondent aux exigences énoncées aux points B 5) à B 7).
 
 Echange automatique de renseignements relatifs aux comptes financiers.
 Ac. multilatéral entre autorités compétentes
@@ -1597,19 +1557,16 @@ e)
 
 un contrat d’assurance vie dont la période de couverture s’achève avant
 que l’assuré atteigne l’âge de 90 ans, à condition que le contrat satisfasse aux exigences suivantes:
-i) des primes périodiques, dont le montant reste constant dans la
-durée, sont dues au moins une fois par an au cours de la durée
+i) des primes périodiques, dont le montant reste constant dans la durée, sont dues au moins une fois par an au cours de la durée
 d’existence du contrat ou jusqu’à ce que l’assuré atteigne l’âge de
 90 ans, si cette période est plus courte,
 ii) il n’est pas possible pour quiconque de bénéficier des prestations
 contractuelles (par retrait, prêt ou autre) sans résilier le contrat,
 iii) la somme (autre qu’une prestation de décès) payable en cas
-d’annulation ou de résiliation du contrat ne peut pas dépasser le
-total des primes acquittées au titre du contrat, moins l’ensemble
-des frais de mortalité, de morbidité et d’exploitation (qu’ils soient
-ou non imposés) pour la période ou les périodes d’existence du
-contrat et toute somme payée avant l’annulation ou la résiliation
-du contrat, et
+d’annulation ou de résiliation du contrat ne peut pas dépasser le total des primes acquittées au titre du contrat, moins l’ensemble des
+frais de mortalité, de morbidité et d’exploitation (qu’ils soient ou
+non imposés) pour la période ou les périodes d’existence du contrat et toute somme payée avant l’annulation ou la résiliation du
+contrat, et
 iv) le contrat n’est pas conservé par un cessionnaire à titre onéreux.
 un compte qui est détenu uniquement par une succession si la documentation de ce compte comprend une copie du testament du défunt ou du
 certificat de décès;
@@ -1627,10 +1584,8 @@ bien, au vendeur de payer tout passif éventuel, ou au bailleur
 ou au locataire de prendre en charge tout dommage lié au bien
 loué selon les dispositions du bail,
 – les avoirs du compte, y compris le revenu qu’il génère, seront
-payés ou versés à l’acheteur, au vendeur, au bailleur ou au
-locataire (y compris pour couvrir ses obligations) au moment
-de la vente, de l’échange ou de la cession du bien, ou à
-l’expiration du bail,
+payés ou versés à l’acheteur, au vendeur, au bailleur ou au locataire (y compris pour couvrir ses obligations) au moment de
+la vente, de l’échange ou de la cession du bien, ou à l’expiration du bail,
 – le compte n’est pas un compte sur marge ou similaire ouvert
 en lien avec une vente ou un échange d’un Actif financier, et
 – le compte n’est pas associé à un compte décrit au point
@@ -1662,10 +1617,9 @@ ou à faire en sorte que tout paiement excédentaire supérieur à ce
 montant soit remboursé au client dans un délai de 60 jours, en appliquant systématiquement les règles énoncées à la section VII,
 point C, concernant la conversion monétaire. A cette fin, un excédent de paiement d’un client exclut les soldes créditeurs imputables à des frais contestés, mais inclut les soldes créditeurs résultant de retours de marchandises;
 tout autre compte qui présente un faible risque d’être utilisé dans un but
-de fraude fiscale, qui affiche des caractéristiques substantiellement
-similaires à celles des comptes décrits aux points C 17 a) à C 17) f) et
-qui est défini en droit interne en tant que Compte exclu, à condition que
-ce statut n’aille pas à l’encontre des objectifs de la Norme commune de
+de fraude fiscale, qui affiche des caractéristiques substantiellement similaires à celles des comptes décrits aux points C 17 a) à C 17) f) et qui
+est défini en droit interne en tant que Compte exclu, à condition que ce
+statut n’aille pas à l’encontre des objectifs de la Norme commune de
 déclaration.
 
 D. Compte déclarable
@@ -1684,8 +1638,7 @@ aux sections II à VII.
 
 L’expression «Personne devant faire l’objet d’une déclaration» désigne une
 Personne d’une Juridiction soumise à déclaration autre que: i) toute société
-dont les titres font l’objet de transactions régulières sur un ou plusieurs marchés boursiers réglementés; ii) toute société qui est une Entité liée à une
-société décrite au point i); iii) une Entité publique; iv) une Organisation internationale; v) une Banque centrale; ou vi) une Institution financière.
+dont les titres font l’objet de transactions régulières sur un ou plusieurs marchés boursiers réglementés; ii) toute société qui est une Entité liée à une société décrite au point i); iii) une Entité publique; iv) une Organisation internationale; v) une Banque centrale; ou vi) une Institution financière.
 
 3.
 
@@ -1700,8 +1653,7 @@ Ac. multilatéral entre autorités compétentes
 
 0.653.1
 
-des fins fiscales est considérée comme résidente dans la juridiction où se
-situe son siège de direction effective.
+des fins fiscales est considérée comme résidente dans la juridiction où se situe son siège de direction effective.
 4.
 
 L’expression «Juridiction soumise à déclaration» désigne une juridiction:
@@ -1727,9 +1679,8 @@ Le terme «ENF» désigne une Entité qui n’est pas une Institution financièr
 
 8.
 
-L’expression «ENF passive» désigne: i) une ENF qui n’est pas une ENF
-active; ou ii) une Entité d’investissement décrite au point A 6) b) qui n’est
-pas une Institution financière d’une Juridiction partenaire.
+L’expression «ENF passive» désigne: i) une ENF qui n’est pas une ENF active; ou ii) une Entité d’investissement décrite au point A 6) b) qui n’est pas
+une Institution financière d’une Juridiction partenaire.
 
 9.
 
@@ -1778,15 +1729,13 @@ restructuration afin de poursuivre ou de reprendre des transactions ou
 des activités qui ne sont pas celles d’une Institution financière;
 l’ENF se consacre principalement au financement d’entités liées qui ne
 sont pas des Institutions financières et à des transactions de couverture
-avec ou pour le compte de celles-ci et ne fournit pas de services de
-financement ou de couverture à des Entités qui ne sont pas des Entités
+avec ou pour le compte de celles-ci et ne fournit pas de services de financement ou de couverture à des Entités qui ne sont pas des Entités
 liées, pour autant que le groupe auquel appartiennent ces Entités liées se
 consacre principalement à une activité qui n’est pas celle d’une Institution financière, ou
 l’ENF remplit toutes les conditions suivantes:
 i) elle est établie et exploitée dans sa juridiction de résidence exclusivement à des fins religieuses, caritatives, scientifiques, artistiques, culturelles, sportives ou éducatives; ou est établie et exploitée dans sa juridiction de résidence et elle est une fédération
 professionnelle, une organisation patronale, une chambre de commerce, une organisation syndicale, agricole ou horticole, une organisation civique ou un organisme dont l’objet exclusif est de promouvoir le bien-être-social,
-ii) elle est exonérée d’impôt sur les sociétés dans sa juridiction de
-résidence,
+ii) elle est exonérée d’impôt sur les sociétés dans sa juridiction de résidence,
 iii) elle n’a aucun actionnaire ni aucun membre disposant d’un droit
 de propriété ou de jouissance sur ses recettes ou ses actifs,
 iv) le droit applicable dans la juridiction de résidence de l’ENF ou les
@@ -1871,11 +1820,10 @@ d)
 
 Section IX
 
-dans le cas d’une Entité, tout document officiel délivré par un organisme public autorisé à le faire (par exemple, un Etat, une agence de
-celui-ci ou une commune), sur lequel figurent la dénomination de
-l’Entité et l’adresse de son établissement principal dans la juridiction
-dont elle affirme être résidente ou dans la juridiction dans laquelle
-l’Entité a été constituée ou dont le droit la régit;
+dans le cas d’une Entité, tout document officiel délivré par un organisme public autorisé à le faire (par exemple, un Etat, une agence de celui-ci ou une commune), sur lequel figurent la dénomination de l’Entité
+et l’adresse de son établissement principal dans la juridiction dont elle
+affirme être résidente ou dans la juridiction dans laquelle l’Entité a été
+constituée ou dont le droit la régit;
 tout état financier vérifié, rapport de solvabilité établi par un tiers, dépôt
 de bilan ou rapport établi par l’organisme de réglementation des valeurs
 mobilières.
@@ -1890,8 +1838,7 @@ déclaration et de diligence raisonnable décrites ci-dessus, notamment:
 
 1.
 
-des règles empêchant les Institutions financières, personnes ou intermédiaires d’adopter des pratiques destinées à contourner les procédures de
-déclaration et de diligence raisonnable;
+des règles empêchant les Institutions financières, personnes ou intermédiaires d’adopter des pratiques destinées à contourner les procédures de déclaration et de diligence raisonnable;
 
 2.
 
@@ -1921,31 +1868,156 @@ Ac. multilatéral entre autorités compétentes
 
 0.653.1
 
+Notification de la Suisse du 4 mai 2017 conforme à la Section 7 (1) (d)4
+L’Autorité Compétente de la Suisse notifie par la présente au Secrétariat de l’Organe
+de coordination que, conformément à la législation en matière de protection des
+données de la Suisse, elle doit transmettre les informations présentées dans la Section 2 de cet Accord aux conditions suivantes:
+–
+
+les renseignements transmis peuvent être utilisés uniquement aux fins pour
+lesquelles la Convention du 25 janvier 1988 concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le protocole du
+27 mai 20105 et l’Accord multilatéral entre autorités compétentes concernant
+l’échange automatique de renseignements relatifs aux comptes financiers
+prévoient leur transmission. L’utilisation de telles données à d’autres fins
+n’est possible qu’après autorisation préalable de l’Autorité Compétente de la
+SUISSE;
+
+–
+
+les renseignements transmis par l’Autorité Compétente de la Suisse ne doivent en aucun cas être utilisés ou publiés par l’Autorité Compétente qui reçoit les renseignements dans des procédures qui auraient comme résultat
+l’imposition ou l’exécution de la peine de mort ou d’autres violations sévères des droits de l’homme comme la torture, et
+
+–
+
+pour une juridiction autre qu’une juridiction dont le régime de protection des
+données a été jugé comme adéquat par la Suisse ou, par analogie, par
+l’Union européenne6, les garanties suivantes sont en vigueur en ce qui concerne les données personnelles transmises par l’Autorité Compétente de la
+Suisse:
+
+Droits à l’accès, à la rectification et à l’effacement des données
+Toute personne physique, justifiant de son identité, a le droit d’accéder aux données
+la concernant traitées par l’Autorité Compétente qui reçoit les renseignements sous
+réserve que:
+
+4
+
+5
+6
+
+–
+
+les demandes de la personne physique ne soient pas manifestement abusives,
+en raison de leur fréquence déraisonnable, de leur nombre, de leur caractère
+répétitif ou systématique; ou
+
+–
+
+les demandes ne remettent pas en cause le traitement des données, l’établissement, le contrôle, la collecte ou le recouvrement de l’impôt par la juridiction qui reçoit les renseignements.
+
+RO 2017 3533; Cette notification remplace la notification du 21 déc. 2016 (non publiée)
+et reste valable jusqu’à ce que le Secrétariat de l’Organe de coordination soit avisé de
+toute modification de la présente notification.
+RS 0.652.1
+La Suisse est au bénéfice d’une décision d’adéquation de la Commission européenne
+adoptée sur la base de l’art. 25, par. 6 de la directive 95/46/CE du Parlement européen et
+du Conseil, du 24 octobre 1995, relative à la protection des personnes physiques à l’égard
+du traitement des données à caractère personnel et à la libre circulation de ces données.
+
+37
+
+0.653.1
+
+Echange automatique de renseignements en matière fiscale
+
+Toute personne physique, justifiant de son identité, peut demander à faire corriger,
+amender ou effacer des données personnelles la concernant lorsque lesdites données
+sont présentées de manière inexacte. En cas de doutes sérieux sur la légitimité de la
+demande, l’Autorité Compétente qui reçoit les renseignements est en mesure de
+solliciter de plus amples justifications avant de s’exécuter.
+Si l’Autorité Compétente de la SUISSE informe l’Autorité Compétente qui reçoit les
+renseignements qu’elle a transmis une information incorrecte, l’Autorité Compétente
+qui reçoit les renseignements doit corriger, amender ou effacer cette information
+selon le cas.
+La personne dont les données personnelles sont transmises doit être informée en
+termes généraux de la collecte de ces données selon les procédures prévues par le
+droit de la juridiction qui transmet les renseignements.
+Droit d’exercer un recours
+Toute personne physique doit avoir le droit d’exercer un recours approprié en cas de
+dommages consécutifs à une utilisation erronée par l’Autorité Compétente qui reçoit
+les renseignements des données personnelles transmises par l’Autorité Compétente
+de la Suisse.
+Sécurité des données
+L’Autorité Compétente qui reçoit les renseignements doit prendre des mesures pour
+protéger les données personnelles transmises par l’Autorité Compétente de la
+SUISSE contre, notamment, tout accès non autorisé à ces données ainsi que toute
+modification et divulgation non autorisées de ces données.
+Conservation des données
+L’Autorité Compétente qui reçoit les renseignements veille à ce que les données
+personnelles soient conservées sous un format qui permette l’identification des
+personnes concernées pendant une durée n’excédant pas celle nécessaire à la réalisation des finalités pour lesquelles elles sont collectées ou pour lesquelles elles seront
+traitées ultérieurement.
+Définitions
+Aux fins de cette déclaration:
+
+38
+
+a)
+
+le terme «données personnelles» inclut toute information concernant une
+personne physique identifiée ou identifiable; une personne identifiable est
+une personne qui peut être identifiée directement ou indirectement, en particulier par une référence à un numéro d’identification ou par un ou plusieurs
+facteurs caractéristiques de son identité physique, physiologique, mentale,
+économique, culturelle ou sociale;
+
+b)
+
+le terme «Autorité Compétente» s’entend au sens défini et utilisé dans la
+Convention concernant l’assistance administrative mutuelle en matière fiscale, dans sa version modifiée;
+
+Echange automatique de renseignements relatifs aux comptes financiers.
+Ac. multilatéral entre autorités compétentes
+
+0.653.1
+
+c)
+
+les termes «juridiction» et «accord qui a pris effet» s’entendent au sens défini dans l’Accord multilatéral entre autorités compétentes concernant
+l’échange automatique de renseignements relatifs aux comptes financiers; et
+
+d)
+
+les juridictions dont le régime sur la protection des données personnelles a
+été jugé adéquat par la SUISSE ou par la Commission européenne peuvent
+être consultées aux liens suivants:
+www.edoeb.admin.ch/datenschutz/00626/00753/index.html
+https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/
+71#adequacy_decision
+
 Champ d’application le 1er janvier 2017
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes
 financiers à l’égard des Etats et territoires suivants en vertu de la section 7, par. 2.1,
 de cet accord:
 Effectif dès le
 
-Australie3
-Canada4
-Corée5
-Guernesey6
-Ile de Man7
-Islande8
-Japon9
-Jersey10
-Norvège11
+Australie7
+Canada8
+Corée9
+Guernesey10
+Ile de Man11
+Islande12
+Japon13
+Jersey14
+Norvège15
 
-3
-4
-5
-6
 7
 8
 9
 10
 11
+12
+13
+14
+15
 
 1er janvier 2017
 1er janvier 2017
@@ -1967,10 +2039,10 @@ AF du 12 déc. 2016 (RO 2016 5317)
 AF du 12 déc. 2016 (RO 2016 5319)
 AF du 12 déc. 2016 (RO 2016 5321)
 
-37
+39
 
 0.653.1
 
-38
+40
 
 Echange automatique de renseignements en matière fiscale
