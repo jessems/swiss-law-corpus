@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accordo multilaterale del 29 ottobre 2014 tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (con all.)"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170101-it-pdf-a.pdf"
+version: "2017-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20170504/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-759-20170504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso il 29 ottobre 2014
 Approvato dall’Assemblea federale il 18 dicembre 20152
 Entrato in vigore il 1° gennaio 2017
 
-(Stato 1° gennaio 2017)
+(Stato 4 maggio 2017)
 
 Considerato che le giurisdizioni dei firmatari dell’Accordo multilaterale tra Autorità
 competenti concernente lo scambio automatico di informazioni relative a conti
@@ -1090,14 +1090,15 @@ emette Contratti di assicurazione per i quali è misurabile un valore maturato
 o Contratti di rendita o è obbligata a effettuare pagamenti in relazione a tali
 contratti.
 
-B. Istituzione finanziaria non tenuta alla comunicazione
 23
 
 0.653.1
 
-24
-
 Scambio automatico di informazioni in materia fiscale
+
+B. Istituzione finanziaria non tenuta alla comunicazione
+
+24
 
 1.
 
@@ -1752,6 +1753,125 @@ efficaci disposizioni di attuazione per affrontare i casi di non conformità.
 
 Scambio automatico di informazioni in materia fiscale
 
+Notifica della Svizzera del 4 maggio 2017 conformemente alla Sezione 7
+(1) (d)3
+Con la presente l’Autorità competente della Svizzera notifica al Segretariato
+dell’Organo di coordinamento che, conformemente alla legislazione sulla protezione
+dei dati della Svizzera, essa deve trasmettere le informazioni menzionate nella
+sezione 2 del presete Accordo alle seguenti condizioni:
+–
+
+le informazioni trasmesse possono essere utilizzate solo ai fini previsti dalla
+Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa
+in materia fiscale, emendata dal Protocollo del 27 maggio 20104, e dall’Accordo multilaterale tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari. Tali dati possono essere
+utilizzati per fini diversi soltanto previa autorizzazione dell’autorità competente della Svizzera;
+
+–
+
+l’Autorità competente che riceve le informazioni trasmesse dall’Autorità
+competente della Svizzera non deve utilizzarle o pubblicarle in nessun caso
+nel quadro di procedure che potrebbero concludersi nell’imposizione o
+nell’esecuzione della pena di morte o di altre gravi violazioni dei diritti
+dell’uomo, quali la tortura; e
+
+–
+
+in caso di Giurisdizioni il cui regime di protezione dei dati non è stato giudicato adeguato dalla Svizzera o, per analogia, dall’Unione europea5, le seguenti garanzie sono in vigore per quanto attiene ai dati personali trasmessi
+dall’Autorità competente della Svizzera:
+
+Diritto di accesso, rettifica e cancellazione dei dati
+Se provano la loro identità, le persone fisiche hanno il diritto di accedere ai loro dati
+personali trattati dall’Autorità competente che riceve le informazioni, a condizione
+che:
+–
+
+le domande di persone fisiche non siano palesemente abusive a motivo della
+loro frequenza irragionevole, del loro numero o del loro carattere ripetitivo o
+sistematico; oppure
+
+–
+
+le domande non pregiudichino il trattamento dei dati e l’accertamento, la verifica, la riscossione o il recupero delle imposte da parte della Giurisdizione
+che riceve le informazioni.
+
+Se provano la loro identità, le persone fisiche possono esigere di far rettificare,
+modificare o cancellare i loro dati personali che si rivelano inesatti. In caso vi siano
+
+3
+
+4
+5
+
+38
+
+RU 2017 3533. La presente notifica sostituisce la notifica (non pubblicata nelal RU) del
+21 dic. 2016 ed ha validità finché al Segretariato dell’Organo di coordinamento non ne
+venga notificata la modifica.
+RS 0.652.1
+La Svizzera ha ottenuto dalla Commissione europea una decisione di adeguatezza in
+ottemperanza all’articolo 25 paragrafo 6 della direttiva 95/46/CE del Parlamento europeo
+e del Consiglio, del 24 ottobre 1995, relativa alla tutela delle persone fisiche con riguardo
+al trattamento dei dati personali, nonché alla libera circolazione di tali dati.
+
+Scambio automatico di informazioni relative a conti finanziari.
+Acc. multilaterale tra autorità competenti
+
+0.653.1
+
+sospetti fondati circa la legittimità della domanda, l’Autorità competente che riceve
+le informazioni può richiedere ulteriori giustificativi prima di procedere in tal senso.
+Qualora l’Autorità competente della Svizzera informi l’Autorità competente che
+riceve le informazioni di avere trasmesso un’informazione inesatta, l’Autorità competente che riceve le informazioni rettifica, modifica oppure cancella opportunamente tale informazione.
+Le persone i cui dati personali sono trasmessi devono esse informate in termini
+generali sulla raccolta di tali dati conformemente alla procedura prevista dal diritto
+della Giurisdizione che trasmette le informazioni.
+Diritto di ricorso
+Tutte le persone fisiche devono avere il diritto di presentare un ricorso appropriato in
+caso di danni imputabili all’uso erroneo dei dati personali trasmessi dall’Autorità
+competente della Svizzera da parte dell’Autorità competente che riceve le informazioni.
+Protezione dei dati
+L’Autorità competente che riceve le informazioni è tenuta ad adottare misure per
+proteggere i dati personali trasmessi dall’Autorità competente della Svizzera, in
+particolare contro l’accesso non autorizzato ai dati nonché contro la modifica e la
+trasmissione non autorizzate di tali dati.
+Conservazione dei dati
+L’Autorità competente che riceve le informazioni provvede affinché i dati personali
+siano conservati in un formato che consenta l’identificazione delle persone interessate per una durata limitata alla realizzazione degli scopi per cui sono raccolti o trattati
+ulteriormente.
+Definizioni
+Ai fini della presente notifica:
+a)
+
+l’espressione «dati personali» comprende tutte le informazioni relative a una
+persona fisica identificata o identificabile; si considera identificabile la persona che può essere identificata, direttamente o indirettamente, in particolare
+mediante riferimento a un numero di identificazione o a uno o più elementi
+caratteristici della sua identità fisica, fisiologica, psichica, economica, culturale o sociale;
+
+b)
+
+l’espressione «Autorità competente» ha il significato definito e adottato nella
+Convenzione sulla reciproca assistenza amministrativa in materia fiscale,
+nella sua versione emendata;
+
+39
+
+0.653.1
+
+Scambio automatico di informazioni in materia fiscale
+
+c)
+
+le espressioni «Giurisdizione» e «Accordo effettivo» hanno il significato definito nell’Accordo multilaterale tra autorità competenti concernente lo
+scambio automatico di informazioni relative a conti finanziari; e
+
+d)
+
+le Giurisdizioni il cui regime di protezione dei dati è stato giudicato adeguato dalla Svizzera o dalla Commissione europea possono essere consultate ai
+seguenti indirizzi:
+www.edoeb.admin.ch/datenschutz/00626/00753/index.html?lang=it
+https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/71#ad
+equacy_decision
+
 Campo d’applicazione il 1° gennaio 2017
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità
 competenti concernente lo scambio automatico di informazioni relative a conti
@@ -1759,27 +1879,27 @@ finanziari verso gli Stati e i territori seguenti conformemente al paragrafo 2.1
 sezione 7 del presente Accordo:
 Con effetto dal
 
-Australia3
-Canada4
-Corea5
-Giappone 6
-Guernesey7
-Isola di Man 8
-Islanda 9
-Jersey 10
-Norvegia11
+Australia6
+Canada7
+Corea8
+Giappone9
+Guernesey10
+Isola di Man11
+Islanda12
+Jersey13
+Norvegia14
 
-3
-4
-5
 6
 7
 8
 9
 10
 11
+12
+13
+14
 
-38
+40
 
 1° gennaio 2017
 1° gennaio 2017
@@ -1792,11 +1912,11 @@ Norvegia11
 1° gennaio 2017
 
 DF del 31 mag. 2016 (RU 2016 4795).
-DF del 12 dic. 2016 (RU 2016 5307)
-DF del 12 dic. 2016 (RU 2016 5309)
-DF del 12 dic. 2016 (RU 2016 5317)
-DF del 12 dic. 2016 (RU 2016 5311)
-DF del 12 dic. 2016 (RU 2016 5313)
-DF del 12 dic. 2016 (RU 2016 5315)
-DF del 12 dic. 2016 (RU 2016 5319)
-DF del 12 dic. 2016 (RU 2016 5321)
+DF del 12 dic. 2016 (RU 2016 5307).
+DF del 12 dic. 2016 (RU 2016 5309).
+DF del 12 dic. 2016 (RU 2016 5317).
+DF del 12 dic. 2016 (RU 2016 5311).
+DF del 12 dic. 2016 (RU 2016 5313).
+DF del 12 dic. 2016 (RU 2016 5315).
+DF del 12 dic. 2016 (RU 2016 5319).
+DF del 12 dic. 2016 (RU 2016 5321).
