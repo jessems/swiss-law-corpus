@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione"
 lang: "it"
-version: "2014-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20140508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20140508-it-pdf-a.pdf"
+version: "2017-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20170505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20170505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,33 +20,32 @@ Approvata dall’Assemblea federale il 20 marzo 20092
 Strumento di ratifica depositato dalla Svizzera il 24 settembre 2009
 Entrata in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 8 maggio 2014)
+(Stato 5 maggio 2017)
 
 Preambolo
 Gli Stati Parte alla presente Convenzione,
 preoccupati dalla gravità dei problemi posti dalla corruzione e dalla minaccia che
 essa costituisce per la stabilità e la sicurezza delle società, minando le istituzioni ed i
-valori democratici, i valori etici e la giustizia e compromettendo lo sviluppo sostenibile e lo stato di diritto,
+valori democratici, i valori etici e la giustizia e compromettendo lo sviluppo sostenibile e lo stato di diritto;
 preoccupati anche dai nessi esistenti tra la corruzione ed altre forme di criminalità,
 in particolare la criminalità organizzata e la criminalità economica, compreso il
-riciclaggio di denaro,
+riciclaggio di denaro;
 preoccupati inoltre dai casi di corruzione relativi a considerevoli quantità di beni, i
 quali possono rappresentare una parte sostanziale delle risorse degli Stati, e che
-minacciano la stabilità politica e lo sviluppo sostenibile di tali Stati,
-convinti che la corruzione non sia più una questione locale ma un fenomeno transnazionale che colpisce tutte le società e tutte le economie, ciò che rende la cooperazione internazionale essenziale per prevenire e stroncare tale corruzione,
-convinti anche che un approccio globale e multidisciplinare sia necessario per prevenire e combattere efficacemente la corruzione,
+minacciano la stabilità politica e lo sviluppo sostenibile di tali Stati;
+convinti che la corruzione non sia più una questione locale ma un fenomeno transnazionale che colpisce tutte le società e tutte le economie, ciò che rende la cooperazione internazionale essenziale per prevenire e stroncare tale corruzione;
+convinti anche che un approccio globale e multidisciplinare sia necessario per prevenire e combattere efficacemente la corruzione;
 convinti inoltre che l’offerta di assistenza tecnica possa notevolmente contribuire a
 mettere gli Stati maggiormente in grado, anche mediante il potenziamento delle
-capacità e delle istituzioni, di prevenire e combattere efficacemente la corruzione,
+capacità e delle istituzioni, di prevenire e combattere efficacemente la corruzione;
 convinti che l’acquisizione illecita di patrimoni personali possa essere particolarmente pregiudizievole per le istituzioni democratiche, le economie nazionali e lo
-stato di diritto,
+stato di diritto;
 determinati a prevenire, individuare e scoraggiare in modo più efficace i trasferimenti internazionali di beni illecitamente acquisiti e a potenziare la cooperazione
-internazionale per il recupero dei beni,
+internazionale per il recupero dei beni;
 
 RU 2009 5467; FF 2007 6665
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2009 5465
 
@@ -58,22 +57,22 @@ Repressione di taluni reati
 
 riconoscendo i principi fondamentali del rispetto delle garanzie previste dalla legge
 nei procedimenti penali e nei procedimenti civili o amministrativi concernenti il
-riconoscimento di diritti di proprietà,
+riconoscimento di diritti di proprietà;
 avendo a mente che spetta a tutti gli Stati prevenire e sradicare la corruzione e che
 questi ultimi devono cooperare tra loro, con il sostegno e la partecipazione di
 persone e gruppi non appartenenti al settore pubblico, quali la società civile, le
 organizzazioni non governative e le comunità di persone, affinché i loro sforzi nel
-settore siano efficaci,
+settore siano efficaci;
 avendo inoltre a mente i principi di buona gestione degli affari pubblici e dei beni
-pubblici, di equità, di responsabilità e di uguaglianza dinnanzi alla legge e la necessità di salvaguardare l’integrità e di favorire la cultura del rifiuto della corruzione,
+pubblici, di equità, di responsabilità e di uguaglianza dinnanzi alla legge e la necessità di salvaguardare l’integrità e di favorire la cultura del rifiuto della corruzione;
 congratulandosi per i lavori svolti dalla Commissione per la prevenzione della
 criminalità e giustizia penale e dall’Ufficio delle Nazioni Unite contro la droga ed il
-crimine al fine di prevenire e combattere la corruzione,
+crimine al fine di prevenire e combattere la corruzione;
 ricordando i lavori svolti in tale settore da altre organizzazioni internazionali e
 regionali, in particolare le attività del Consiglio di cooperazione doganale (chiamato
 anche Organizzazione mondiale delle dogane), del Consiglio d’Europa, della Lega
 degli Stati Arabi, dell’Organizzazione per la cooperazione e lo sviluppo economico,
-dell’Organizzazione degli Stati americani, dell’Unione africana e dell’Unione europea,
+dell’Organizzazione degli Stati americani, dell’Unione africana e dell’Unione europea;
 prendendo atto con soddisfazione degli strumenti multilaterali volti a prevenire e
 combattere la corruzione, quali, tra gli altri, la Convenzione interamericana contro la
 corruzione, adottata dall’Organizzazione degli Stati americani il 29 marzo 19963, la
@@ -86,7 +85,7 @@ adottata dall’Organizzazione per la cooperazione e lo sviluppo economico il
 dei Ministri del Consiglio d’Europa il 27 gennaio 19996, la Convenzione civile sulla
 corruzione, adottata dal Comitato dei Ministri del Consiglio d’Europa il 4 novembre
 19997, e la Convenzione sulla prevenzione e la lotta alla corruzione, adottata dai
-capi di Stato e di governo dell’Unione africana il 12 luglio 2003,
+capi di Stato e di governo dell’Unione africana il 12 luglio 2003;
 rallegrandosi dell’entrata in vigore, il 29 settembre 2003, della Convenzione delle
 Nazioni Unite contro la criminalità organizzata transnazionale8,
 hanno convenuto quanto segue:
@@ -796,7 +795,7 @@ a)
 
 i)
 
-ii
+ii)
 
 b)
 
@@ -917,8 +916,8 @@ interno, al tentativo di commissione di un reato stabilito conformemente alla pr
 interno, alla preparazione di un reato stabilito conformemente alla presente Convenzione.
 Art. 28
 
-La conoscenza, l’intenzione e la motivazione in quanto elementi
-di un reato
+La conoscenza, l’intenzione e la motivazione in quanto elementi di
+un reato
 
 La conoscenza, l’intenzione o la motivazione necessarie in quanto elementi di un
 reato stabilito conformemente alla presente Convenzione possono essere dedotte da
@@ -1122,8 +1121,8 @@ il personale di detto o di detti organi dovrebbero avere la formazione e le riso
 necessarie per esercitare le loro mansioni.
 Art. 37
 
-Cooperazione con i servizi di individuazione e repressione
-della criminalità
+Cooperazione con i servizi di individuazione e repressione della
+criminalità
 
 1. Ciascuno Stato Parte prende le misure appropriate al fine di incoraggiare le
 persone che partecipano o hanno partecipato alla commissione di un reato stabilito
@@ -1725,8 +1724,8 @@ nei casi in cui tale trasferimento è ritenuto nell’interesse della corretta a
 fine di concentrare l’esercizio dell’azione penale.
 Art. 48
 
-Cooperazione tra i servizi di individuazione e repressione
-della criminalità
+Cooperazione tra i servizi di individuazione e repressione della
+criminalità
 
 1. Gli Stati Parte collaborano strettamente tra di loro, coerentemente con i rispettivi
 ordinamenti giuridici ed amministrativi nazionali, per rafforzare l’efficacia
@@ -2556,7 +2555,7 @@ governi, hanno firmato la presente Convenzione.
 
 Corruzione. Conv delle Nazioni Unite
 
-Campo d’applicazione l’8 maggio 20149
+Campo d’applicazione il 5 maggio 20179
 Stati Parte
 
 Ratifica
@@ -2582,7 +2581,9 @@ Bahrein*
 Bangladesh*
 Belarus
 Belgio*
+Belize*
 Benin
+Bhutan
 Bolivia
 Bosnia ed Erzegovina
 Botswana
@@ -2602,8 +2603,6 @@ Hong Kong
 Macao
 Cipro
 Colombia*
-Comore
-Congo (Brazzaville)
 
 25 agosto
 2008
@@ -2634,8 +2633,10 @@ Congo (Brazzaville)
 17 febbraio
 2005
 25 settembre 2008
+12 dicembre 2016 A
 14 ottobre
 2004
+21 settembre 2016
 5 dicembre 2005
 26 ottobre
 2006
@@ -2668,10 +2669,6 @@ Congo (Brazzaville)
 2009
 27 ottobre
 2006
-11 ottobre
-2012
-13 luglio
-2006 A
 
 24 settembre 2008
 24 giugno
@@ -2698,7 +2695,11 @@ Congo (Brazzaville)
 14 dicembre 2005
 25 ottobre
 2008
+11 gennaio
+2017
 14 dicembre 2005
+21 ottobre
+2016
 4 gennaio
 2006
 25 novembre 2006
@@ -2730,15 +2731,12 @@ Congo (Brazzaville)
 25 marzo
 2009
 26 novembre 2006
-10 novembre 2012
-12 agosto
-2006
 
 9
 
-RU 2009 5467, 2010 87, 2012 903, 2013 1269 e 2014 1193.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2009 5467, 2010 87, 2012 903, 2013 1269, 2014 1193 e 2017 2891.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 47
 
@@ -2753,6 +2751,8 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Comore
+Congo (Brazzaville)
 Congo (Kinshasa)
 Cook, Isole
 Corea (Sud)
@@ -2760,7 +2760,7 @@ Costa d’Avorio
 Costa Rica
 Croazia
 Cuba*
-Danimarcaa
+Danimarca a
 Dominica
 Ecuador
 Egitto
@@ -2773,12 +2773,15 @@ Filippine
 Finlandia
 Francia
 Gabon
+Gambia
 Georgia*
+Germania
 Ghana
 Giamaica
 Gibuti
 Giordania
 Grecia*
+Grenada*
 Guatemala
 Guinea
 Guinea-Bissau
@@ -2791,12 +2794,9 @@ Iran*
 Iraq
 Irlanda
 Islanda
-Israele*
-Italia
-Kazakistan*
-Kenya
-Kirghizistan
 
+11 ottobre
+13 luglio
 23 settembre
 17 ottobre
 27 marzo
@@ -2817,12 +2817,15 @@ Kirghizistan
 20 giugno
 11 luglio
 1° ottobre
+8 luglio
 4 novembre
+12 novembre
 27 giugno
 5 marzo
 20 aprile
 24 febbraio
 17 settembre
+1° aprile
 3 novembre
 29 maggio
 10 settembre
@@ -2835,16 +2838,13 @@ Kirghizistan
 17 marzo
 9 novembre
 1° marzo
-4 febbraio
-5 ottobre
-18 giugno
-9 dicembre
-16 settembre
 
 48
 
 Entrata in vigore
 
+2012
+2006 A
 2010 A
 2011
 2008
@@ -2865,12 +2865,15 @@ Entrata in vigore
 2006
 2005
 2007
+2015 A
 2008 A
+2014
 2007
 2008
 2005
 2005
 2008
+2015 A
 2006
 2013
 2007 A
@@ -2883,12 +2886,9 @@ Entrata in vigore
 2008 A
 2011
 2011 A
-2009
-2009
-2008 A
-2003
-2005
 
+10 novembre
+12 agosto
 23 ottobre
 16 novembre
 26 aprile
@@ -2909,12 +2909,15 @@ Entrata in vigore
 20 luglio
 14 dicembre
 31 ottobre
+7 agosto
 4 dicembre
+12 dicembre
 27 luglio
 4 aprile
 14 dicembre
 14 dicembre
 17 ottobre
+1° maggio
 3 dicembre
 28 giugno
 10 ottobre
@@ -2927,12 +2930,9 @@ Entrata in vigore
 16 aprile
 9 dicembre
 31 marzo
-6 marzo
-4 novembre
-17 luglio
-14 dicembre
-14 dicembre
 
+2012
+2006
 2010
 2011
 2008
@@ -2953,12 +2953,15 @@ Entrata in vigore
 2006
 2005
 2007
+2015
 2008
+2014
 2007
 2008
 2005
 2005
 2008
+2015
 2006
 2013
 2007
@@ -2971,11 +2974,6 @@ Entrata in vigore
 2008
 2011
 2011
-2009
-2009
-2008
-2005
-2005
 
 0.311.56
 
@@ -2988,8 +2986,11 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
-Entrata in vigore
-
+Israele*
+Italia
+Kazakistan*
+Kenya
+Kirghizistan
 Kiribati
 Kuwait*
 Laos
@@ -3026,14 +3027,14 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
+Nuova Zelanda b
 Oman
-Paesi Bassi** b
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Pakistan*
-Palau
-Palestina
 
+4 febbraio
+5 ottobre
+18 giugno
+9 dicembre
+16 settembre
 27 settembre
 16 febbraio
 25 settembre
@@ -3070,9 +3071,16 @@ Palestina
 11 agosto
 14 dicembre
 29 giugno
+1° dicembre
 9 gennaio
-31 ottobre
 
+Entrata in vigore
+
+2009
+2009
+2008 A
+2003
+2005
 2013 A
 2007
 2009
@@ -3109,9 +3117,14 @@ Palestina
 2008 A
 2004
 2006
+2015
 2014 A
-2006
 
+6 marzo
+4 novembre
+17 luglio
+14 dicembre
+14 dicembre
 27 ottobre
 18 marzo
 25 ottobre
@@ -3148,9 +3161,14 @@ Palestina
 10 settembre
 14 dicembre
 29 luglio
+31 dicembre
 8 febbraio
-30 novembre
 
+2009
+2009
+2008
+2005
+2005
 2013
 2007
 2009
@@ -3187,27 +3205,7 @@ Palestina
 2008
 2005
 2006
-2014
-2006
-
-10 ottobre
-31 agosto
-24 marzo
-2 aprile
-
-2010
-2007
-2009 A
-2014 A
-
-10 ottobre
-30 settembre
-23 aprile
-2 maggio
-
-2010
-2007
-2009
+2015
 2014
 
 49
@@ -3223,6 +3221,12 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Paesi Bassi** c
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Pakistan*
+Palau
+Palestina
 Panama*
 Papuasia-Nuova Guinea
 Paraguay*
@@ -3242,6 +3246,7 @@ Ruanda
 Russia*
 Salomone, Isole
 Santa Lucia
+Santa Sede*
 Sao Tomé e Principe
 Seicelle
 Senegal
@@ -3254,19 +3259,24 @@ Spagna*
 Sri Lanka
 Stati Uniti*
 Sudafrica*
+Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
-Tagikistan
-Tanzania
-Thailandia*
-Timor Est
-Togo
-Trinidad e Tobago
-Tunisia*
-Turchia
-Turkmenistan
 
+31 ottobre
+
+2006
+
+30 novembre
+
+2006
+
+10 ottobre
+31 agosto
+24 marzo
+2 aprile
 23 settembre
 16 luglio
 1° giugno
@@ -3286,6 +3296,7 @@ Turkmenistan
 9 maggio
 6 gennaio
 18 novembre
+19 settembre
 12 aprile
 16 marzo
 16 novembre
@@ -3298,23 +3309,16 @@ Turkmenistan
 31 marzo
 30 ottobre
 22 novembre
+5 settembre
+23 gennaio
 25 settembre
 24 settembre
 24 settembre
-25 settembre
-25 maggio
-1° marzo
-27 marzo
-6 luglio
-31 maggio
-23 settembre
-9 novembre
-28 marzo
 
-50
-
-Entrata in vigore
-
+2010
+2007
+2009 A
+2014 A
 2005
 2007
 2005
@@ -3334,6 +3338,7 @@ Entrata in vigore
 2006
 2012 A
 2011 A
+2016 A
 2006
 2006
 2005
@@ -3346,19 +3351,16 @@ Entrata in vigore
 2004
 2006
 2004
+2014
+2015 A
 2007
 2009
 2012
-2006 A
-2005
-2011
-2009
-2005
-2006
-2008
-2006
-2005 A
 
+10 ottobre
+30 settembre
+23 aprile
+2 maggio
 14 dicembre
 15 agosto
 14 dicembre
@@ -3378,6 +3380,7 @@ Entrata in vigore
 8 giugno
 5 febbraio
 18 dicembre
+19 ottobre
 12 maggio
 15 aprile
 16 dicembre
@@ -3390,19 +3393,16 @@ Entrata in vigore
 14 dicembre
 30 novembre
 14 dicembre
+5 ottobre
+22 febbraio
 25 ottobre
 24 ottobre
 24 ottobre
-25 ottobre
-14 dicembre
-31 marzo
-26 aprile
-14 dicembre
-30 giugno
-23 ottobre
-9 dicembre
-14 dicembre
 
+2010
+2007
+2009
+2014
 2005
 2007
 2005
@@ -3422,6 +3422,7 @@ Entrata in vigore
 2006
 2012
 2011
+2016
 2006
 2006
 2005
@@ -3434,18 +3435,15 @@ Entrata in vigore
 2005
 2006
 2005
+2014
+2015
 2007
 2009
 2012
-2006
-2005
-2011
-2009
-2005
-2006
-2008
-2006
-2005
+
+50
+
+Entrata in vigore
 
 0.311.56
 
@@ -3458,7 +3456,17 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
-Ucraina
+Tagikistan
+Tanzania
+Thailandia*
+Timor Est
+Togo
+Trinidad e Tobago
+Tunisia*
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina*
 Uganda
 Ungheria
 Unione europea*
@@ -3471,6 +3479,16 @@ Yemen*
 Zambia
 Zimbabwe
 
+25 settembre
+25 maggio
+1° marzo
+27 marzo
+6 luglio
+31 maggio
+23 settembre
+9 novembre
+28 marzo
+4 settembre
 2 dicembre
 9 settembre
 19 aprile
@@ -3484,15 +3502,18 @@ Zimbabwe
 7 dicembre
 8 marzo
 
-*
-
-**
-
-a
-b
-
 Entrata in vigore
 
+2006 A
+2005
+2011
+2009
+2005
+2006
+2008
+2006
+2005 A
+2015 A
 2009
 2004
 2005
@@ -3506,6 +3527,16 @@ Entrata in vigore
 2007
 2007
 
+25 ottobre
+14 dicembre
+31 marzo
+26 aprile
+14 dicembre
+30 giugno
+23 ottobre
+9 dicembre
+14 dicembre
+4 ottobre
 1° gennaio
 14 dicembre
 14 dicembre
@@ -3519,6 +3550,16 @@ Entrata in vigore
 6 gennaio
 7 aprile
 
+2006
+2005
+2011
+2009
+2005
+2006
+2008
+2006
+2005
+2015
 2010
 2005
 2005
@@ -3532,20 +3573,21 @@ Entrata in vigore
 2008
 2007
 
-Riserve e dichiarazioni
+* Riserve e dichiarazioni.
+** Obiezioni.
 (Gli * del campo d’applicazione di cui sopra non comprendono le dichiarazioni degli Stati
-Parte concernenti gli art. 6 par. 3, 44 par. 6 lett. a e 46 par. 13 e 14). Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-La Conv. non si applica alle Isole Faroe né alla Groenlandia.
-Per il Regno in Europa.
+Parte concernenti gli art. 6 par. 3, 44 par. 6 lett. a e 46 par. 13 e 14). Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non si applica alle Isole Faroe né alla Groenlandia.
+b La Conv. non si applica a Tokelau.
+c Per il Regno in Europa.
+
+51
+
+0.311.56
+
+Repressione di taluni reati
 
 Dichiarazioni della Svizzera
 L’autorità centrale designata dalla Svizzera per ricevere le domande di assistenza
@@ -3555,10 +3597,4 @@ domande di assistenza giudiziaria e i documenti allegati devono essere inoltrati
 Svizzera contemporaneamente alla loro traduzione certificata conforme in francese,
 tedesco o italiano, se non sono stati allestiti in una di queste lingue.
 
-51
-
-0.311.56
-
 52
-
-Repressione di taluni reati
