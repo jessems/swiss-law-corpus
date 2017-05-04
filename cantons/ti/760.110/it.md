@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/117134/it"
+version: "2017-05-05"
+source: "https://www.lexfind.ch/tolv/117140/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
 
-7.4.2.1.1
+760.110
+
 Regolamento
 della legge cantonale di applicazione alla legislazione federale
 sulla circolazione stradale
@@ -26,24 +27,19 @@ Autorità competenti
 Art. 1
 sono le autorità competenti per l’applicazione delle normative in materia di circolazione stradale e
 di tassa sul traffico pesante commisurata alle prestazioni, riservato quanto previsto ai capoversi
-1
-seguenti.
+seguenti.1
 2Il Dipartimento del territorio, Divisione delle costruzioni, è l’autorità competente per l’esecuzione
-2
-delle norme legali concernenti la segnaletica stradale.
+delle norme legali concernenti la segnaletica stradale.2
 3Il Dipartimento della sanità e della socialità, Ufficio del medico cantonale, è l’autorità competente
-3
-ad applicare quanto previsto dall’art. 4 cifre 7-8 LACS.
+ad applicare quanto previsto dall’art. 4 cifre 7-8 LACS.3
 4Il Dipartimento dell’educazione, della cultura e dello sport è l’autorità competente ad applicare, in
 collaborazione con il Dipartimento delle istituzioni e le polizie cantonale e comunali, quanto
 previsto dall’art. 4 cifra 9 LACS; esso è inoltre competente ad organizzare un’apposita scuola
-4
-professionale per maestri conducenti.
+professionale per maestri conducenti.4
 Sezione della circolazione
 Ufficio amministrativo
-5
 1La Sezione della circolazione, Ufficio amministrativo, è competente in particolare:
-Art. 2
+Art. 25
 a) a rilasciare, rifiutare, o annullare:
 1. le licenze di condurre e per allievo conducente;
 2. i permessi internazionali di condurre;
@@ -59,54 +55,49 @@ c) ad ordinare:
 articolo;
 2. un esame di conducente, in caso di dubbio sulle capacità di guida;
 d) a rilasciare, rifiutare, revocare o annullare:
-1. i permessi per la formazione di apprendisti conducenti di autocarri giusta l’art. 20 cpv. 1
-6
-OAC;
-2. …;
-1
+1.i permessi per la formazione di apprendisti conducenti di autocarri giusta l’art. 20 cpv. 1
+OAC; 6
+2.…;
 
 Cpv. modificato dal R 2.3.2004; in vigore dal 1.5.2004 - BU 2004, 145.
 Cpv. modificato dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 544.
-3
-Cpv. modificato dal DE 12.3.2002; in vigore dal 15.3.2002 - BU 2002, 76.
-4
-Cpv. modificato dal DE 9.7.2002; in vigore dal 12.7.2002 - BU 2002, 195.
-5
-Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595; precedenti modifiche: BU
+3 Cpv. modificato dal DE 12.3.2002; in vigore dal 15.3.2002 - BU 2002, 76.
+4 Cpv. modificato dal DE 9.7.2002; in vigore dal 12.7.2002 - BU 2002, 195.
+5 Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595; precedenti modifiche: BU
 2003, 120, 361; BU 2006, 175.
-6
-Cifra 1 modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+6 Cifra 1 modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+1
 2
 
-3. l’autorizzazione per la circolazione di veicoli di un’azienda senza la licenza di circolazione
+1
+
+760.110
+3.l’autorizzazione per la circolazione di veicoli di un’azienda senza la licenza di circolazione
 e targhe di controllo su brevi tratti di strada pubblica per passare da un punto all’altro della
 fabbrica o dell’officina (art. 33 cpv. 1 OAV);
-4. l’autorizzazione per le corse di prova secondo l’art. 53 LCStr sentito il parere della polizia
-7
-cantonale e dei Municipi interessati;
-5. l’autorizzazione per le manifestazioni sportive con veicoli a motore o con velocipedi su
+4.l’autorizzazione per le corse di prova secondo l’art. 53 LCStr sentito il parere della polizia
+cantonale e dei Municipi interessati;7
+5.l’autorizzazione per le manifestazioni sportive con veicoli a motore o con velocipedi su
 strade aperte al pubblico (art. 52 LCStr), come pure le gare di velocità con motoveicoli su
 prato, le gare di abilità su terreno accidentato, le gare di velocità con veicoli speciali di 250
 cmc di cilindrata al massimo (es. go-kart) e gli slalom automobilistici (art. 94 cpv. 3, 95
-8
-cpv. 3 ONC);
-6. l’autorizzazione per le gare podistiche o di velocità con animali o veicoli a trazione animale
+cpv. 3 ONC);8
+6.l’autorizzazione per le gare podistiche o di velocità con animali o veicoli a trazione animale
 su strade aperte al traffico, sentito il parere della polizia cantonale e dei Municipi
 interessati;
-7. l’autorizzazione per l’uso di altoparlanti collocati su veicoli all’arrivo di competizioni
+7.l’autorizzazione per l’uso di altoparlanti collocati su veicoli all’arrivo di competizioni
 sportive, sentito il parere dei Municipi interessati;
-8. l’autorizzazione per la posa di pubblicità su veicoli in caso di manifestazioni (art. 70
+8.l’autorizzazione per la posa di pubblicità su veicoli in caso di manifestazioni (art. 70
 OETV);
-9. …;
+9.…;
 10. i contrassegni di parcheggio per persone disabili (art. 20a cpv. 5 ONC);
+e) a mettere in vendita all’asta o a prezzi fissi determinati numeri di targa.9
 2La Sezione della circolazione può delegare ai Municipi, nell’ambito del rilascio della licenza per
 allievo conducente, la competenza a verificare e confermare l’identità del richiedente secondo l’art.
-9
-11 OAC. In tal caso i Comuni sono autorizzati a prelevare una tassa di fr. 10.--.
+11 OAC. In tal caso i Comuni sono autorizzati a prelevare una tassa di fr. 10.--.10
 Sezione della circolazione
 Ufficio tecnico
-10
-Art. 3
+Art. 311
 La Sezione della circolazione, Ufficio tecnico, è competente in particolare:
 a) ad ordinare e ad effettuare:
 1. i controlli tecnici di veicoli che precedono la prima immatricolazione;
@@ -114,8 +105,7 @@ a) ad ordinare e ad effettuare:
 riguardo;
 3. i controlli tecnici su strada in collaborazione con la polizia;
 4. gli esami per gruppi di ciclomotori (art. 92 OAC);
-11
-5. gli esami dei velocipedi (art. 18 LCStr);
+5. gli esami dei velocipedi (art. 18 LCStr);12
 6. le perizie tecniche di veicoli;
 b) ad esentare, su domanda, le aziende del ramo che hanno diritto di far uso delle approvazioni
 del tipo dall’obbligo di presentare all’esame singolo i veicoli previsti dall’art. 32 OETV;
@@ -139,22 +129,22 @@ a rilasciare, rifiutare e revocare:
 2. l’autorizzazione per organizzare corsi di formazione complementare (art. 27e OAC);
 3. l’autorizzazione per animatori di corsi di formazione complementare (art. 64a OAC);
 m) ad applicare le disposizioni previste dall’OSAS.
-Sezione della circolazione
+Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+9 Lett. introdotta dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128.
+10 Cpv. introdotto dal R 18.3.2003; in vigore dal 1.4.2003 - BU 2003, 120.
+11 Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
+12 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 7
-
-Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-9
-Cpv. introdotto dal R 18.3.2003; in vigore dal 1.4.2003 - BU 2003, 120.
-10
-Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
-11
-Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 8
 
+2
+
+760.110
+
+Sezione della circolazione
 Ufficio giuridico
-12
-Art. 4
+Art. 413
 La Sezione della circolazione, Ufficio giuridico, è competente in particolare:
 a) a pronunciare:
 1. la revoca della licenza di condurre, della licenza per allievo conducente, della licenza di
@@ -174,8 +164,7 @@ dubbi, il grado di idoneità alla guida dei conducenti o di coloro i quali richi
 di condurre;
 3. l’insegnamento delle norme della circolazione giusta l’art. 40 segg. OAC;
 4. la confisca e la distruzione degli apparecchi e dispositivi che ostacolano, perturbano e
-13
-vanificano i controlli ufficiali della circolazione stradale (art. 98a LCStr);
+vanificano i controlli ufficiali della circolazione stradale (art. 98a LCStr);14
 5. il sequestro dei documenti di cui alla lett. a) cifra 1 e 2 del presente articolo;
 c) a presentare le osservazioni alle autorità competenti in caso di ricorso;
 d) a trasmettere:
@@ -187,12 +176,10 @@ e) a richiedere agli organi di polizia complementi, supplementi d’inchiesta o 
 f) ad istruire e decidere le contravvenzioni e le denunce previste in materia di circolazione, di
 polizia ferroviaria e di durata del lavoro e del riposo dei conducenti professionali, salvo nei
 casi di competenza delle autorità giudiziarie;
-14
-g) a infliggere la multa ai contravventori del divieto giudiziale;
+g) a infliggere la multa ai contravventori del divieto giudiziale;15
 h) a vigilare sulle modalità d’insegnamento delle norme della circolazione.
 Polizia cantonale
-15
-Art. 5
+Art. 516
 La polizia cantonale è competente in particolare:
 a) ad effettuare i controlli della circolazione previsti dall’Ordinanza sul controllo della circolazione
 stradale (OCCS) e dall’Ordinanza dell’Ufficio federale delle strade concernente l’Ordinanza
@@ -204,32 +191,28 @@ trasmettere subito le licenze ed i relativi rapporti alla Sezione della circolaz
 (art. 54 LCS, art. 30 e seguenti OCCS);
 c) a rilasciare le licenze e le targhe di controllo temporanee per i veicoli a motore o i rimorchi,
 conformemente agli art. 20 e seguenti OAV nonché le licenze per i veicoli di riserva giusta gli
-16
-art. 9 e seguenti OAV;
+art. 9 e seguenti OAV;17
 d) ad accertare i fatti in caso d’infortunio trasmettendone il rapporto alle competenti autorità
 quando vi sia sospetto di reato perseguibile d’ufficio o quando una parte lo richieda,
 rispettivamente a prendere atto della rinuncia delle parti all’accertamento in assenza di motivi
 per effettuarlo d’ufficio;
-e) ad ordinare appropriati esami per l’accertamento dello stato di ebrietà secondo gli art. 55
-17
-LCStr e gli art. 10 e seguenti OCCS;
-12
-
 Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595; precedente modifica: BU
 2004, 145.
-13
-Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-14
-Lett. modificata dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 443.
-15
-Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595; precedente modifica: BU
+14 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+15 Lett. modificata dal R 9.11.2010; in vigore dal 1.1.2011 - BU 2010, 443.
+16 Art. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595; precedente modifica: BU
 2003, 361.
-16
-Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+17 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+13
 
-f)
+3
 
-a trasmettere immediatamente alle autorità giudiziarie i rapporti preliminari sui reati e sugli
+760.110
+e)
+
+ad ordinare appropriati esami per l’accertamento dello stato di ebrietà secondo gli art. 55
+LCStr e gli art. 10 e seguenti OCCS;18
+f) a trasmettere immediatamente alle autorità giudiziarie i rapporti preliminari sui reati e sugli
 infortuni della circolazione che giustificano provvedimenti di loro competenza, segnatamente
 arresti, sequestri, cauzioni, necroscopie, e a procedere alle inchieste preliminari nei limiti delle
 norme di procedura penale;
@@ -256,22 +239,16 @@ o) a comunicare, in casi urgenti, il nome dei detentori di veicoli e dei loro as
 richiedente renda verosimile un sufficiente interesse come previsto dall’art. 126 OAC;
 p) a prendere visione dell’elenco dei locatari di veicoli a motore presso i noleggiatori
 professionali secondo l’art. 70 cpv. 1 OAC;
-18
-q) a gestire i controlli della velocità mediante installazioni di controllo fisse e semistazionarie;
-19
-r) …;
+q) a gestire i controlli della velocità mediante installazioni di controllo fisse e semistazionarie;19
+r) …;20
 s) ad adottare, in virtù di leggi e decreti federali o cantonali, tutte le misure di esecuzione che
-20
-non sono espressamente attribuite ad altre autorità.
-21
-
-Corpi di polizia comunale strutturati
-1I corpi di polizia comunale strutturati svolgono le seguenti funzioni: 22
+non sono espressamente attribuite ad altre autorità.21
+Corpi di polizia comunale strutturati22
+1I corpi di polizia comunale strutturati svolgono le seguenti funzioni:23
 Art. 6
 a) effettuazione dei controlli della circolazione previsti dall’Ordinanza sul controllo della
 circolazione stradale (OCCS) e dall’Ordinanza dell’Ufficio federale delle strade concernente
-23
-l’Ordinanza sul controllo della circolazione stradale (OOCCS - USTRA);
+l’Ordinanza sul controllo della circolazione stradale (OOCCS - USTRA);24
 b) constatazione delle infrazioni alle norme della circolazione e perseguimento secondo la
 procedura disciplinare, rispettivamente denuncia alla Sezione della circolazione, Ufficio
 giuridico, se la procedura disciplinare non è applicabile o se il contravventore non ha
@@ -279,72 +256,56 @@ effettuato il pagamento nei termini di legge, come pure l’incasso dei relativi
 previsti dall’art. 17 LACS;
 c) effettuazione dell’esame preliminare dell’alito per l’accertamento dello stato di ebrietà
 rispettivamente constatazione e perseguimento dell’infrazione di guida in stato di ebrietà
-24
-semplice sino allo 0.79‰;
+semplice sino allo 0.79‰;25
 d) salvaguardia delle tracce in caso di incidenti della circolazione;
 e) constatazione di incidenti della circolazione per i quali non si procede all’accertamento dei
 fatti;
 f) accertamento dei fatti in caso di incidente con soli danni materiali;
 g) effettuazione di controlli della velocità ed accertamento delle infrazioni mediante installazioni
 di controllo mobili, sequestro delle licenze di condurre ed intimazione del divieto di circolare
-
-17
-
 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente modifica: BU 2013,
 276.
-19
-Lett. abrogata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente modifica: BU 2013,
+20 Lett. abrogata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente modifica: BU 2013,
 276.
-20
-Lett. introdotta dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 276.
-21
-Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-22
-Frase modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-23
-Lett. modificata dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
-24
-Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
+21 Lett. introdotta dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 276.
+22 Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+23 Frase modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+24 Lett. modificata dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
+25 Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
 18
+19
 
+4
+
+760.110
 su territorio svizzero. I controlli di velocità nella «zona con limite di velocità massimo di 30
-25
-km/h» e nella «zona d’incontro» sono di loro esclusiva competenza;
+km/h» e nella «zona d’incontro» sono di loro esclusiva competenza;26
 h) sequestro degli apparecchi e dispositivi che ostacolano, perturbano o rendono inefficaci i
 controlli ufficiali della circolazione stradale e loro messa a disposizione della Sezione della
 circolazione, Ufficio giuridico;
-26
 i)
-…;
-27
+…;27
 l)
-effettuazione del collaudo dei ciclomotori;
+effettuazione del collaudo dei ciclomotori;28
 m) sequestro dei ciclomotori e distruzione delle parti manomesse e non conformi alle prescrizioni
-28
-legali;
+legali;29
 n) citazione per il controllo dei veicoli in caso di difettosità minori e notificazione alla Sezione
 della circolazione, Ufficio tecnico, per l’esame successivo, di veicoli che hanno subito danni
 importanti o che presentano gravi difetti (art. 34 cpv. 1 OETV), nonché di quelli che, citati per
 difettosità minori, non sono stati presentati;
-29
-o) …;
-2…30
+o) …;30
+2…31
 Collaborazione tra organi di polizia
-31
-1La polizia cantonale garantisce il supporto e la consulenza ai corpi di polizia comunale
-Art. 6a
+Art. 6a32 1La polizia cantonale garantisce il supporto e la consulenza ai corpi di polizia comunale
 strutturati nell’ambito dei controlli di velocità, della durata del lavoro e del riposo dei conducenti
 professionali di veicoli a motore, della segnaletica e dell’educazione stradale, per assicurare
 un’applicazione armonizzata degli stessi.
 2Nell’ambito dell’applicazione del cpv. 1 la polizia cantonale può definire l’obbligatorietà dell’uso di
 strumenti o piattaforme informatiche condivise.
-32
-
-Controllo del traffico fermo e della «zona pedonale»
-33
+Controllo del traffico fermo e della «zona pedonale»33
 1Gli ausiliari di polizia adeguatamente formati sono competenti per notificare al corpo di
-Art. 7
+Art. 734
 polizia comunale strutturato da cui dipendono le denunce per infrazioni rilevate nel caso di veicoli
 in stazionamento e al segnale di prescrizione «zona pedonale». Tale facoltà non necessita di
 ulteriori formalità.
@@ -358,7 +319,7 @@ caso di veicoli in stazionamento alla Sezione della circolazione, Ufficio giurid
 4Lo svolgimento dei compiti menzionati ai cpv. 2 e 3 deve essere autorizzato dalla polizia
 cantonale che ne fissa le condizioni.
 Organi dell’amministrazione delle dogane
-1Gli organi doganali sono competenti ad effettuare i controlli previsti dall’art. 4 OCCS. 34
+1Gli organi doganali sono competenti ad effettuare i controlli previsti dall’art. 4 OCCS.35
 Art. 8
 2Essi esercitano inoltre le funzioni loro espressamente delegate dal Dipartimento delle istituzioni,
 in particolare:
@@ -367,30 +328,26 @@ perseguimento secondo la procedura disciplinare rispettivamente denuncia alla Se
 circolazione, Ufficio giuridico, se la procedura disciplinare non è applicabile o se il
 contravventore non ha effettuato il pagamento nei termini di legge, come pure l’incasso dei
 relativi depositi cauzionali previsti all’art. 17 LACS;
-25
-
 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente modifica: BU 2013,
 276.
-26
-Lett. abrogata dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 276.
-27
-Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
-28
-Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
-29
-Lett. abrogata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-30
-Cpv. abrogato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-31
-Art. introdotto dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-32
+27 Lett. abrogata dal R 11.6.2013; in vigore dal 1.7.2013 - BU 2013, 276.
+28 Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
+29 Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
+30 Lett. abrogata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+31 Cpv. abrogato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+32 Art. introdotto dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+33
 Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedente
 modifica: BU 2003, 361.
-33
-Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedenti modifiche: BU 2003,
+34 Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407; precedenti modifiche: BU 2003,
 361; BU 2009, 373; BU 2013, 276.
-34
-Cpv. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
+35 Cpv. modificato dal R 21.10.2008; in vigore dal 24.10.2008 - BU 2008, 595.
+26
+
+5
+
+760.110
+b)
 
 constatazione dei reati della circolazione stabiliti nell’atto di delega previo accordo con la
 Magistratura penale e trasmissione dei rapporti alla Sezione della circolazione, Ufficio
@@ -402,11 +359,8 @@ circolazione, Ufficio giuridico;
 e) ogni altra funzione, nei limiti della legge, se richiesta dalle circostanze.
 3La delega a svolgere i compiti previsti dal cpv. 2 deve essere richiesta dalla Direzione delle
 dogane al Dipartimento delle istituzioni, il quale ne fissa le condizioni.
-b)
-
 Incasso delle multe disciplinari e rimborsi
-35
-Art. 9
+Art. 936
 Il Dipartimento delle istituzioni può autorizzare i corpi di polizia comunale strutturati a
 trattenere l’importo delle contravvenzioni incassate in via disciplinare e corrispondere agli stessi, in
 caso di avvio della procedura ordinaria, a titolo di rimborso spese, un importo compreso tra fr. 40.–
@@ -420,65 +374,48 @@ Art. 10
 La licenza di circolazione è rilasciata alle persone morali o alle unioni di persone, solo
 se presentano l’estratto d’iscrizione nel registro di commercio o un altro atto ufficiale.
 b) stranieri
-36
-Art. 11
-La licenza di circolazione per l’immatricolazione definitiva è rilasciata ai detentori
+Art. 1137 La licenza di circolazione per l’immatricolazione definitiva è rilasciata ai detentori
 provenienti dall’estero solo se in possesso di un permesso di domicilio o di dimora annuale.
 Notifica di messa fuori circolazione
-37
-Art. 12
-Il detentore o il proprietario di un veicolo a motore deve fare annullare la licenza di
+Art. 1238 Il detentore o il proprietario di un veicolo a motore deve fare annullare la licenza di
 circolazione e l’eventuale duplicato giusta l’art. 81 cpv. 1 OAC.
 Furto e smarrimento
-38
-Art. 13
-In caso di furto e di smarrimento delle targhe, il detentore deve denunciare al più presto
+Art. 1339 In caso di furto e di smarrimento delle targhe, il detentore deve denunciare al più presto
 il fatto alla polizia cantonale.
 Formato delle targhe
 1Il formato è stabilito nei limiti previsti dalle norme federali in materia.
 Art. 14
 2Le targhe posteriori degli autoveicoli, rimorchi, veicoli da lavoro veicoli speciali, le targhe
-professionali e provvisorie sono disponibili su richiesta sia nel formato lungo (lunghezza 50 cm 39
-altezza 11 cm) sia nel formato alto (lunghezza 30 cm - altezza 16 cm).
-40
-3…
-Assegnazione targhe tramite asta
-1Determinati numeri di targa possono essere messi all’asta ed assegnati al miglior
-Art. 15
-offerente.
-2I numeri di targa così acquistati possono essere ceduti unicamente al coniuge, al partner
-41
-registrato, ai genitori e ai figli; per le persone giuridiche agli organi delle stesse.
+professionali e provvisorie sono disponibili su richiesta sia nel formato lungo (lunghezza 50 cm altezza 11 cm) sia nel formato alto (lunghezza 30 cm - altezza 16 cm).40
+3…41
+Assegnazione targhe tramite asta o a prezzo fisso42
+Art. 1543 1Determinati numeri di targa possono essere messi all’asta ed assegnati al miglior
+offerente, rispettivamente essere venduti a prezzo fisso.
+2I numeri di targa a una, due e tre cifre così acquistati possono essere ceduti unicamente al
+coniuge, al partner registrato, ai genitori e ai figli; per le persone giuridiche agli organi delle stesse.
 3La Sezione della circolazione emana apposite direttive.
-Capitolo II
-35
-
 Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-37
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-38
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-39
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-40
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
-41
-Cpv. modificato dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 702; precedente modifica: BU
-2003, 361.
+38 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+39 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+40 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+41 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+42 Nota marginale modificata dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128.
+43 Art. modificato dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128; precedenti modifiche: BU 2003,
+361; BU 2007, 702.
 36
+37
 
+6
+
+760.110
+Capitolo II
 Licenze e targhe di controllo temporanee
 Attribuzione
-42
-Art. 16
-Le licenze temporanee per i veicoli a motore o i rimorchi, ad eccezione dei veicoli
+Art. 1644 Le licenze temporanee per i veicoli a motore o i rimorchi, ad eccezione dei veicoli
 destinati all’esportazione, sono concesse conformemente all’art. 20 segg. OAV a persone con
 domicilio in Svizzera.
-43
-
-Art. 17-18 …
-
+Art. 17-18 …45
 Imposte di circolazione e tasse
 Art. 19
 L’imposta di circolazione e le tasse vengono prelevate conformemente al Regolamento
@@ -513,9 +450,7 @@ cantonale.
 Capitolo IV
 Segnaletica stradale
 In generale
-44
-1L’area del supporto e del coordinamento della Divisione delle costruzioni è
-Art. 23
+Art. 2346 1L’area del supporto e del coordinamento della Divisione delle costruzioni è
 competente:
 a) ad approvare, mediante decisione formale, la segnaletica verticale ed orizzontale sia essa
 provvisoria e definitiva, riservato l’art. 5 cifra 4 LACS;
@@ -526,15 +461,15 @@ c) a decidere sulla soppressione della segnaletica (art. 104 cpv. 1 OSStr.), ris
 d) a trattare i casi speciali previsti dagli art. 104 cpv. 5, cpv. 6, 112 OSStr., riservato l’art. 5 cifra
 4 LACS;
 e) a rilasciare le autorizzazioni scritte secondo l’art. 17 cpv. 1 OSStr.;
-
-42
-
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+46 Art. modificato dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 193.
 44
-Art. modificato dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 193.
-43
+45
 
+7
+
+760.110
 f)
 
 a decidere i provvedimenti di segnaletica necessari per la sicurezza della circolazione sulle
@@ -546,8 +481,7 @@ delimitazione ed illuminazione dei cantieri, riservato l’art. 5 cifra 4 LACS.
 2L’Area dell’esercizio e della manutenzione della Divisione delle costruzioni è competente:
 a) ad ufficializzare la segnaletica provvisoria di cantiere sulle strade nazionali;
 b) ad autorizzare la segnaletica provvisoria di cantiere sulle strade cantonali, per una durata
-45
-massima di 60 giorni, esclusa la pubblicazione delle prescrizioni.
+massima di 60 giorni, esclusa la pubblicazione delle prescrizioni.47
 Competenze del proprietario
 Art. 24
 Il proprietario della strada è competente:
@@ -561,8 +495,7 @@ Limitazione temporanea del traffico
 1Gli agenti della polizia cantonale e comunale sono competenti, in casi speciali, a
 Art. 26
 prendere le misure richieste dalle circostanze, in particolare a limitare o deviare temporaneamente
-46
-il traffico (art. 3 cpv. 6 LCStr).
+il traffico (art. 3 cpv. 6 LCStr).48
 2Le misure temporanee adottate dagli agenti di polizia che restano in vigore più di otto giorni,
 devono essere approvate dall’autorità competente.
 Posa dei segnali
@@ -572,11 +505,9 @@ I segnali soggetti a pubblicazione possono essere posati soltanto quando la deci
 Opposizioni
 1Le opposizioni di cui all’art. 106 cpv. 1 OSStr. devono essere presentate alla Divisione
 Art. 28
-47
-delle costruzioni rispettivamente ai Municipi se beneficiano della delega dipartimentale.
+delle costruzioni rispettivamente ai Municipi se beneficiano della delega dipartimentale.49
 2Contro la loro decisione è dato ricorso al Consiglio di Stato entro il termine di 30 giorni dalla
-48
-notifica.
+notifica.50
 Spese
 1Le spese per l’acquisto, la posa e la manutenzione della segnaletica verticale od
 Art. 29
@@ -589,76 +520,54 @@ proprietari.
 concernente le opere di moderazione del traffico e dei passaggi pedonali, su strade cantonali
 all’interno degli abitati, sono a carico dei comuni.
 Capitolo V
-49
-Contrassegni di parcheggio per persone disabili
+Contrassegni di parcheggio per persone disabili51
 Titolare
 1Le persone disabili e le organizzazioni che le trasportano frequentemente possono
 Art. 30
 beneficiare di facilitazioni di parcheggio. A tale scopo esse devono richiedere il rilascio
-50
-dell’apposito contrassegno di parcheggio.
-45
-
+dell’apposito contrassegno di parcheggio.52
 Cpv. introdotto dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 544.
 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+49 Cpv. modificato dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 544.
+50 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
+51 Titolo modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+52 Cpv. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 47
-Cpv. modificato dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 544.
 48
-Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
-49
-Titolo modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-50
-Cpv. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-46
 
+8
+
+760.110
 2Per
 
 persone disabili s’intendono coloro che, a causa di una netta riduzione della capacità
 deambulatoria, non possono - in modo permanente o per un periodo temporaneo di almeno sei
 mesi - spostarsi a piedi su una distanza superiore a 200 metri circa oppure necessitano per i loro
-51
-spostamenti di mezzi ausiliari speciali.
-52
-3…
-4…53
-54
-
+spostamenti di mezzi ausiliari speciali.53
+3…54
+4…55
 Art. 31
 
-…
+…56
 
 Art. 32
 
-…
-
-55
+…57
 
 Certificato medico
-56
-1Il contrassegno di parcheggio deve essere richiesto tramite istanza scritta e motivata
-Art. 33
+Art. 3358 1Il contrassegno di parcheggio deve essere richiesto tramite istanza scritta e motivata
 allegando l’apposito certificato medico compilato dopo verifica dello stato di salute.
 2Il medico cantonale preavvisa i casi dubbi e, ove necessario, stabilisce direttive per la
 compilazione del certificato medico.
-57
-
-Validità e durata
-58
-1Il contrassegno di parcheggio non è trasmissibile. Esso è valido unicamente nella
-Art. 34
+Validità e durata59
+Art. 3460 1Il contrassegno di parcheggio non è trasmissibile. Esso è valido unicamente nella
 misura in cui sia utilizzato dal disabile medesimo o nel periodo in cui egli è trasportato o
 accompagnato.
 2Il contrassegno deve essere apposto in modo ben visibile dietro il parabrezza del veicolo
 unitamente al disco orario. La sua durata è iscritta sul documento. Il periodo di durata è
-59
-determinato dalla natura dell’infermità e non supera in ogni caso i cinque anni.
-Diritti
-
-60
-61
-
-1Il contrassegno di parcheggio consente al titolare di parcheggiare:
-Art. 35
+determinato dalla natura dell’infermità e non supera in ogni caso i cinque anni.61
+Diritti62
+Art. 3563 1Il contrassegno di parcheggio consente al titolare di parcheggiare:
 a) per tre ore al massimo in aree con un segnale o una demarcazione indicante il divieto di
 parcheggio;
 b) per un tempo illimitato nei parcheggi;
@@ -666,55 +575,39 @@ c) per due ore al massimo nelle zone d’incontro, anche al di fuori delle aree 
 dagli appositi segnali o demarcazioni; nelle zone pedonali vale la stessa autorizzazione a
 condizione che siano consentite eccezioni al divieto d’accesso nella zona,
 purché non si crei pericolo o intralcio per la circolazione e non vi siano posti di parcheggio liberi
-62
-senza limiti di tempo nelle immediate vicinanze.
+senza limiti di tempo nelle immediate vicinanze.64
 2Il contrassegno non è valido nelle zone di parcheggio gestite da privati.
-63
-
-Revoca
-64
-Art. 36
+Revoca65
+Art. 3666
 
 In caso di abuso il permesso può essere revocato.
 
 Controllo tecnico
-65
-Art. 36a Se il disabile è parimenti conducente, deve presentarsi con il proprio veicolo ad un
+Art. 36a67 Se il disabile è parimenti conducente, deve presentarsi con il proprio veicolo ad un
 controllo tecnico presso la Sezione della circolazione, Ufficio tecnico, in modo da verificare
 l’adeguatezza dell’attrezzatura speciale in relazione alla sua invalidità.
-51
-
 Cpv. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 Cpv. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-53
-Cpv. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-54
-Art. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-55
-Art. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-56
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-57
-Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-58
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175; precedente modifica: BU
+55 Cpv. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+56 Art. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+57 Art. abrogato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+58 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+59 Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+60 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175; precedente modifica: BU
 2003, 361.
-59
-Cpv. modificato dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 523.
-60
-Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-61
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-62
-Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
-63
-Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-64
-Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-65
-Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
-52
+61 Cpv. modificato dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 523.
+62 Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+63 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+64 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+65 Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+66 Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+67 Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+53
+54
 
+9
+
+760.110
 Capitolo VI
 Manifestazioni sportive
 Richiesta
@@ -746,8 +639,7 @@ circolazione, Ufficio amministrativo, entro il 30 gennaio di ogni anno in modo d
 alla stessa, in collaborazione con la Federazione ciclistica ticinese ed alla polizia stradale, di
 allestire il calendario annuale ufficiale.
 2L’iscrizione nel calendario annuale ufficiale non esenta dall’obbligo di richiedere l’autorizzazione
-66
-conformemente all’art. 37 cpv. 2.
+conformemente all’art. 37 cpv. 2.68
 b) Contingente
 Art. 41
 Sulle strade pubbliche cantonali e comunali possono essere organizzate:
@@ -759,8 +651,7 @@ d) 15 gare per cicloamatori, gentlemen e similari.
 Rifiuto dell’autorizzazione
 1L’autorizzazione é rifiutata:
 Art. 42
-67
-a) se non sono ossequiate le condizioni previste dall’art. 52 cpv. 3 LCStr;
+a) se non sono ossequiate le condizioni previste dall’art. 52 cpv. 3 LCStr;69
 b) se le gare sono organizzate durante il mese di luglio e agosto su strade principali.
 2La Sezione della circolazione, Ufficio amministrativo, può concedere deroghe a quanto previsto al
 cpv. 1 lett. b) se la quasi totalità del percorso si svolge su strade secondarie e se le condizioni
@@ -776,11 +667,15 @@ Art. 44
 applicazione della legge sulle imposte e tasse di circolazione dei veicoli a motore del 1° dicembre
 1992.
 2Sono esenti da tasse le manifestazioni sportive organizzate per la categoria degli scolari.
-66
-67
+68
+69
+
+10
 
 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 Lett. modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+
+760.110
 
 Capitolo VII
 Rimozione dei veicoli per l’esecuzione del servizio
@@ -806,14 +701,9 @@ Art. 47
 concernenti gli incidenti, le violazioni alla legislazione federale sulla circolazione stradale, o
 infrazioni ad altre leggi che hanno un’influenza sull’idoneità alla guida.
 2La Sezione della circolazione trasmette al Ministero pubblico ed al Magistrato dei minorenni gli
-68
-atti di loro competenza.
-69
-
-Procedura in materia contravvenzionale
-70
-1…
-Art. 48
+atti di loro competenza.70
+Procedura in materia contravvenzionale71
+Art. 4872 1…
 2Le denunce private, pervenute alla Sezione della circolazione, Ufficio giuridico, sono trasmesse
 alla polizia cantonale per procedere all’inchiesta ed all’allestimento del relativo rapporto. La polizia
 cantonale e le polizie comunali procedono all’allestimento del rapporto in modo autonomo qualora
@@ -825,7 +715,7 @@ Procedura in materia di misure amministrative
 Art. 49
 consultare gli atti e di giustificarsi oralmente o per iscritto, nei termini stabiliti dalla Sezione della
 circolazione, Ufficio giuridico.
-2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013. 71
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.73
 Capitolo II
 Medici fiduciari e periti
 Medici fiduciari
@@ -840,20 +730,19 @@ Periti
 Art. 51
 Il Consiglio di Stato designa uno o più periti chiamati a stabilire il grado di idoneità a
 condurre dei conducenti nell’ambito di un provvedimento amministrativo di sicurezza.
-68
-
 Cpv. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 Nota marginale modificata dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+72 Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+73 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
 70
-Art. modificato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
 71
-Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
-69
+
+11
+
+760.110
 
 Procedura
-72
-Art. 52
-Per quanto riguarda la procedura, sono applicabili per analogia le norme
+Art. 5274 Per quanto riguarda la procedura, sono applicabili per analogia le norme
 sull’assunzione delle prove previste dalla legge sulla procedura amministrativa del 24 settembre
 2013.
 Indennità
@@ -869,9 +758,7 @@ TITOLO IV
 Disposizioni finali
 Art. 55
 
-73
-
-…
+…75
 
 Disposizioni abrogative
 Art. 56
@@ -881,15 +768,13 @@ formato delle targhe del 22 novembre 1994.
 Entrata in vigore
 Art. 57
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-74
-esecutivi del Cantone Ticino ed entra immediatamente in vigore.
-
+esecutivi del Cantone Ticino ed entra immediatamente in vigore.76
 Pubblicato nel BU 1999, 76.
-
-72
 
 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
 Art. abrogato dal R 8.7.2015; in vigore dal 1.9.2015 - BU 2015, 407.
+76 Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
 74
-Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
-73
+75
+
+12
