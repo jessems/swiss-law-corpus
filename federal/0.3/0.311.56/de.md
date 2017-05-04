@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2014-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20140508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20140508-de-pdf-a.pdf"
+version: "2017-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20170505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20170505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 8. Mai 2014)
+(Stand am 5. Mai 2017)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -99,7 +99,7 @@ Vgl. Corruption and Integrity Improvement Initiatives in Developing Countries
 Europarat, Abkommen no 173. SR 0.311.55
 Europarat, Abkommen no 174.
 
-Übereink. der Vereinten Nationen gegen Korruption
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
@@ -218,7 +218,7 @@ Erträge aus Straftaten, die in Übereinstimmung mit diesem Übereinkommen umsch
 
 4
 
-Übereink. der Vereinten Nationen gegen Korruption
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
@@ -318,15 +318,14 @@ Bereichen Bezug genommen werden.
 seines innerstaatlichen Rechts geeignete gesetzgeberische und verwaltungsrechtliche
 Massnahmen zu treffen, um Kriterien für die Kandidatur für ein öffentliches Amt
 und die Wahl in ein solches vorzuschreiben.
-
+3. Jeder Vertragsstaat zieht ferner in Erwägung, im Einklang mit den Zielen dieses
+Übereinkommens und in Übereinstimmung mit den wesentlichen Grundsätzen
 6
 
-Übereink. der Vereinten Nationen gegen Korruption
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
-3. Jeder Vertragsstaat zieht ferner in Erwägung, im Einklang mit den Zielen dieses
-Übereinkommens und in Übereinstimmung mit den wesentlichen Grundsätzen
 seines innerstaatlichen Rechts geeignete gesetzgeberische und verwaltungsrechtliche
 Massnahmen zu treffen, um die Finanzierung von Kandidaturen für ein öffentliches
 Wahlamt und gegebenenfalls die Finanzierung politischer Parteien transparenter zu
@@ -438,7 +437,7 @@ gegebenenfalls Abhilfemassnahmen, wenn die in diesem Absatz umschriebenen Erford
 Deutschland, Österreich: Bietern
 Deutschland, Österreich: Rechnungslegung
 
-Übereink. der Vereinten Nationen gegen Korruption
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
@@ -485,28 +484,23 @@ stärken und Gelegenheiten zur Korruption auszuschliessen. Solche Massnahmen
 können Vorschriften über das Verhalten von Richtern umfassen.
 2. In den Vertragsstaaten, in denen die Staatsanwaltschaften nicht Teil der Gerichte,
 aber in einer den Richtern ähnlichen Weise unabhängig sind, können bei den Staatsanwaltschaften Massnahmen eingeführt und angewendet werden, die dasselbe bewirken wie die nach Absatz 1 getroffenen Massnahmen.
-
-9
-
-0.311.56
 Art. 12
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Privater Sektor
 
 1. Jeder Vertragsstaat trifft in Übereinstimmung mit den wesentlichen Grundsätzen
 seines innerstaatlichen Rechts Massnahmen, um Korruption, die den privaten Sektor
+
+9
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 berührt, zu verhüten, die Grundsätze der Buchführung12 und -prüfung im privaten
 Sektor zu verstärken und gegebenenfalls für den Fall, dass diesen Massnahmen nicht
 entsprochen wird, wirksame, verhältnismässige und abschreckende zivil-, verwaltungs- oder strafrechtliche Sanktionen vorzusehen.
 2. Massnahmen zur Erreichung dieser Ziele können unter anderem darin bestehen:
-
-12
-13
-
-10
-
 a)
 
 die Zusammenarbeit zwischen Strafverfolgungsbehörden und einschlägigen
@@ -543,17 +537,23 @@ f)
 sicherzustellen, dass es in privatwirtschaftlichen Unternehmen unter Berücksichtigung ihrer Struktur und Grösse hinreichende Kontrollen durch die interne Revision gibt, die dazu beitragen, Korruptionshandlungen zu verhüten
 und aufzudecken, und dass die Konten und vorgeschriebenen Jahresabschlüsse dieser privatwirtschaftlichen Unternehmen geeigneten Buchprüfungs-13 und Bestätigungsverfahren unterliegen.
 
-Deutschland, Österreich: Rechnungslegung
-Deutschland, Österreich: Rechnungsprüfungs-
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
 3. Zur Verhütung von Korruption trifft jeder Vertragsstaat in Übereinstimmung mit
 seinen innerstaatlichen Gesetzen und sonstigen Vorschriften in Bezug auf die Führung von Büchern und Aufzeichnungen, die Offenlegung von Jahresabschlüssen und
 die Grundsätze der Buchführung14 und -prüfung die erforderlichen Massnahmen, um
 die folgenden Handlungen, wenn sie zur Begehung einer in Übereinstimmung mit
+12
+13
+14
+
+10
+
+Deutschland, Österreich: Rechnungslegung
+Deutschland, Österreich: RechnungsprüfungsDeutschland, Österreich: Rechnungslegung
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 diesem Übereinkommen umschriebenen Straftat vorgenommen werden, zu verbieten:
 a)
 
@@ -590,9 +590,6 @@ Massnahmen, um die aktive Beteiligung von Personen und Gruppen, die nicht dem
 öffentlichen Sektor angehören, wie zum Beispiel der Zivilgesellschaft, nichtstaatlicher Organisationen und Basisorganisationen, an der Verhütung und Bekämpfung
 von Korruption zu fördern und die Öffentlichkeit für das Vorhandensein, die Ursachen und die Schwere der Korruption sowie für die Gefahr, die sie darstellt, zu
 sensibilisieren. Diese Beteiligung soll gestärkt werden, indem zum Beispiel:
-
-14
-
 a)
 
 Entscheidungsprozesse transparenter gemacht werden und die Öffentlichkeit
@@ -608,19 +605,18 @@ c)
 toleriert wird, und öffentliche Aufklärungsprogramme auch im Rahmen der
 Lehrpläne an Schulen und Universitäten durchgeführt werden;
 
-Deutschland, Österreich: Rechnungslegung
-
-11
-
-0.311.56
 d)
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 die Freiheit zur Einholung, Entgegennahme, Veröffentlichung und Verbreitung von Informationen über Korruption geachtet, gefördert und geschützt
 wird. Diese Freiheit darf bestimmten Einschränkungen unterworfen sein, jedoch nur, soweit sie gesetzlich vorgesehen und notwendig sind:
 i) um die Rechte oder den guten Ruf anderer zu wahren,
 ii) um die nationale Sicherheit oder öffentliche Ordnung oder die öffentliche Gesundheit oder Moral zu schützen.
+
+11
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 2. Jeder Vertragsstaat trifft geeignete Massnahmen, um sicherzustellen, dass die in
 diesem Übereinkommen genannten zuständigen Stellen zur Korruptionsbekämpfung
@@ -651,7 +647,11 @@ Verbreitung von Informationen über mögliche Geldwäscherei20 dient.
 
 2. Die Vertragsstaaten erwägen die Ergreifung praktisch durchführbarer Massnahmen zur Aufdeckung und Überwachung grenzüberschreitender Bewegungen von
 Bargeld und in Betracht kommender handelbarer Wertpapiere unter Einhaltung von
-Sicherheitsvorkehrungen, welche die ordnungsgemässe Verwendung der Informa15
+Sicherheitsvorkehrungen, welche die ordnungsgemässe Verwendung der Informationen gewährleisten, und ohne jede Behinderung rechtmässiger Kapitalbewegungen. Unter anderem können Einzelpersonen und Unternehmen verpflichtet werden,
+grenzüberschreitende Transfers erheblicher Mengen von Bargeld und in Betracht
+kommender handelbarer Wertpapiere zu melden.
+3. Die Vertragsstaaten erwägen die Ergreifung geeigneter und praktisch durchführbarer Massnahmen, um Finanzinstitutionen einschliesslich Betreiber von Finanztransfergeschäften zu verpflichten:
+15
 16
 17
 18
@@ -667,14 +667,10 @@ Deutschland, Österreich: wirtschaftliche Eigentümer
 Deutschland, Österreich: Geldwäsche
 Deutschland, Österreich: Geldwäsche
 
-Übereink. der Vereinten Nationen gegen Korruption
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
-tionen gewährleisten, und ohne jede Behinderung rechtmässiger Kapitalbewegungen. Unter anderem können Einzelpersonen und Unternehmen verpflichtet werden,
-grenzüberschreitende Transfers erheblicher Mengen von Bargeld und in Betracht
-kommender handelbarer Wertpapiere zu melden.
-3. Die Vertragsstaaten erwägen die Ergreifung geeigneter und praktisch durchführbarer Massnahmen, um Finanzinstitutionen einschliesslich Betreiber von Finanztransfergeschäften zu verpflichten:
 a)
 
 in Formularen für den elektronischen Geldtransfer und diesbezüglichen Mitteilungen genaue und aussagekräftige Angaben über den Auftraggeber einzutragen;
@@ -699,11 +695,6 @@ Bestechung23 inländischer Amtsträger
 
 Jeder Vertragsstaat trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen, als Straftaten zu
 umschreiben:
-
-21
-22
-23
-
 a)
 
 das unmittelbare oder mittelbare Versprechen, Anbieten oder Gewähren eines ungerechtfertigten Vorteils an einen Amtsträger für diesen selbst oder
@@ -715,16 +706,7 @@ das unmittelbare oder mittelbare Fordern oder Annehmen eines ungerechtfertigten 
 Person oder Stelle als Gegenleistung dafür, dass er in Ausübung seiner
 Dienstpflichten eine Handlung vornimmt oder unterlässt.
 
-Deutschland, Österreich: Geldwäsche
-Deutschland, Österreich: Geldwäsche
-Deutschland, Österreich: Bestechung und Bestechlichkeit
-
-13
-
-0.311.56
 Art. 16
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Bestechung24 von ausländischen Amtsträgern und Amtsträgern
 internationaler Organisationen
@@ -734,6 +716,22 @@ Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen, als Straftat zu
 umschreiben: das unmittelbare oder mittelbare Versprechen, Anbieten oder Gewähren eines ungerechtfertigten Vorteils an einen ausländischen Amtsträger oder einen
 Amtsträger einer internationalen Organisation für diesen selbst oder für eine andere
 Person oder Stelle als Gegenleistung dafür, dass der Amtsträger in Ausübung seiner
+21
+22
+23
+24
+
+Deutschland, Österreich: Geldwäsche
+Deutschland, Österreich: Geldwäsche
+Deutschland, Österreich: Bestechung und Bestechlichkeit
+Deutschland, Österreich: Bestechung und Bestechlichkeit
+
+13
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Dienstpflichten eine Handlung vornimmt oder unterlässt, um im Zusammenhang mit
 Tätigkeiten im internationalen Geschäftsverkehr einen Auftrag oder einen sonstigen
 ungerechtfertigten Vorteil zu erlangen oder zu behalten.
@@ -760,31 +758,28 @@ sonstigen Massnahmen zu treffen, um folgende Handlungen, wenn vorsätzlich
 begangen, als Straftat zu umschreiben:
 a)
 
-24
-
-14
-
 das unmittelbare oder mittelbare Versprechen, Anbieten oder Gewähren eines ungerechtfertigten Vorteils an einen Amtsträger oder eine andere Person
 als Gegenleistung dafür, dass der Amtsträger oder die Person seinen oder ihren tatsächlichen oder vermuteten Einfluss missbraucht, um von einer Verwaltung oder einer Behörde des Vertragsstaats einen ungerechtfertigten Vorteil für den ursprünglichen Veranlasser der Handlung oder eine andere
 Person zu erlangen;
 
-Deutschland, Österreich: Bestechung und Bestechlichkeit
-
-Übereink. der Vereinten Nationen gegen Korruption
-
 b)
-
-Art. 19
-
-0.311.56
 
 die unmittelbare oder mittelbare Forderung oder Annahme eines ungerechtfertigten Vorteils durch einen Amtsträger oder eine andere Person für sich
 selbst oder für eine andere Person als Gegenleistung dafür, dass der Amtsträger oder die Person seinen oder ihren tatsächlichen oder vermuteten Einfluss missbraucht, um von einer Verwaltung oder einer Behörde des Vertragsstaats einen ungerechtfertigten Vorteil zu erlangen.
+
+Art. 19
+
 Missbräuchliche Wahrnehmung von Aufgaben
 
 Jeder Vertragsstaat zieht in Erwägung, die erforderlichen gesetzgeberischen und
 sonstigen Massnahmen zu treffen, um es, wenn vorsätzlich begangen, als Straftat zu
 umschreiben, wenn ein Amtsträger seine Aufgaben oder seine Stellung missbräuchlich wahrnimmt, das heisst, wenn er in Erfüllung seiner Aufgaben unter Verstoss
+14
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 gegen Gesetze eine Handlung vornimmt oder unterlässt, um für sich selbst oder für
 eine andere Person oder einen anderen Rechtsträger einen ungerechtfertigten Vorteil
 zu erlangen.
@@ -805,9 +800,6 @@ Jeder Vertragsstaat zieht in Erwägung, die erforderlichen gesetzgeberischen und
 sonstigen Massnahmen zu treffen, um folgende Handlungen, wenn sie im Rahmen
 wirtschaftlicher, finanzieller oder geschäftlicher Tätigkeiten vorsätzlich begangen
 werden, als Straftaten zu umschreiben:
-
-25
-
 a)
 
 das unmittelbare oder mittelbare Versprechen, Anbieten oder Gewähren eines
@@ -821,14 +813,7 @@ das unmittelbare oder mittelbare Fordern oder Annehmen eines ungerechtfertigten 
 leitet oder für ein solches tätig ist, für sich selbst oder für eine andere Person
 als Gegenleistung dafür, dass sie unter Verletzung ihrer Pflichten eine Handlung vornimmt oder unterlässt.
 
-Deutschland, Österreich: Bestechung und Bestechlichkeit
-
-15
-
-0.311.56
 Art. 22
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Veruntreuung von Vermögensgegenständen im privaten Sektor
 
@@ -843,6 +828,17 @@ Waschen der Erträge aus Straftaten
 
 1. Jeder Vertragsstaat trifft in Übereinstimmung mit den wesentlichen Grundsätzen
 seines innerstaatlichen Rechts die erforderlichen gesetzgeberischen und sonstigen
+
+25
+
+Deutschland, Österreich: Bestechung und Bestechlichkeit
+
+15
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen, als Straftaten
 zu umschreiben:
 a)
@@ -885,16 +881,10 @@ c)
 
 Für die Zwecke des Buchstabens b schliessen Haupttaten sowohl innerhalb
 als auch ausserhalb der Gerichtsbarkeit des betreffenden Vertragsstaats begangene Straftaten ein. Ausserhalb der Gerichtsbarkeit eines Vertragsstaats
-begangene Straftaten stellen jedoch nur dann Haupttaten dar, wenn die
-betreffende Handlung eine Straftat nach dem innerstaatlichen Recht des
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
-Staates ist, in dem sie begangen wurde, und wenn sie eine Straftat nach dem
-innerstaatlichen Recht des Vertragsstaats, der diesen Artikel anwendet, wäre,
+begangene Straftaten stellen jedoch nur dann Haupttaten dar, wenn die betreffende Handlung eine Straftat nach dem innerstaatlichen Recht des Staates
+ist, in dem sie begangen wurde, und wenn sie eine Straftat nach dem innerstaatlichen Recht des Vertragsstaats, der diesen Artikel anwendet, wäre,
 wenn sie dort begangen worden wäre.
+
 d)
 
 Jeder Vertragsstaat übermittelt dem Generalsekretär der Vereinten Nationen
@@ -906,7 +896,11 @@ e)
 Wenn die wesentlichen Grundsätze des innerstaatlichen Rechts eines Vertragsstaats dies verlangen, kann bestimmt werden, dass die in Absatz 1 aufgeführten Straftatbestände nicht auf die Personen anwendbar sind, welche
 die Haupttat begangen haben.
 
+Korruption. Übereink. der Vereinten Nationen
+
 Art. 24
+
+0.311.56
 
 Verheimlichung
 
@@ -933,12 +927,7 @@ diesem Übereinkommen umschriebenen Straftaten einen Justiz- oder Polizeibeamten
 der Vertragsstaaten, Rechtsvorschriften zu haben, die andere Kategorien von
 Angehörigen des öffentlichen Dienstes schützen, bleibt von dieser Bestimmung unberührt.
 
-17
-
-0.311.56
 Art. 26
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Verantwortlichkeit juristischer Personen
 
@@ -952,7 +941,13 @@ natürlichen Personen, welche die Straftaten begangen haben.
 4. Jeder Vertragsstaat stellt insbesondere sicher, dass juristische Personen, die nach
 diesem Artikel zur Verantwortung gezogen werden, wirksamen, angemessenen und
 abschreckenden strafrechtlichen oder nichtstrafrechtlichen Sanktionen, einschliesslich Geldsanktionen, unterliegen.
+
+17
+
+0.311.56
 Art. 27
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Beteiligung und Versuch
 
@@ -980,14 +975,7 @@ Verjährung
 Jeder Vertragsstaat bestimmt, wenn er dies für angemessen hält, in seinem innerstaatlichen Recht eine lange Verjährungsfrist für die Einleitung von Verfahren
 wegen einer in Übereinstimmung mit diesem Übereinkommen umschriebenen
 Straftat und die Verlängerung der Verjährungsfrist oder das Aussetzen der Verjährung für den Fall, dass die verdächtige Person sich der Rechtspflege entzogen hat.
-
-18
-
-Übereink. der Vereinten Nationen gegen Korruption
-
 Art. 30
-
-0.311.56
 
 Strafverfolgung, Aburteilung und Sanktionen
 
@@ -1000,6 +988,13 @@ untersuchen, zu verfolgen und gerichtlich darüber zu entscheiden, einen angemes
 3. Jeder Vertragsstaat ist bestrebt, sicherzustellen, dass eine nach seinem innerstaatlichen Recht bestehende Ermessensfreiheit hinsichtlich der Strafverfolgung von
 Personen wegen in Übereinstimmung mit diesem Übereinkommen umschriebener
 Straftaten so ausgeübt wird, dass die Massnahmen der Strafrechtspflege in Bezug
+
+18
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 auf diese Straftaten grösstmögliche Wirksamkeit erlangen, wobei der Notwendigkeit
 der Abschreckung von diesen Straftaten gebührend Rechnung zu tragen ist.
 4. Im Fall der in Übereinstimmung mit diesem Übereinkommen umschriebenen
@@ -1028,12 +1023,6 @@ b)
 von der Ausübung eines Amtes in einem ganz oder teilweise staatseigenen
 Unternehmen.
 
-19
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 8. Absatz 1 lässt die Ausübung der Disziplinargewalt der zuständigen Behörden
 gegenüber Beamten unberührt.
 9. Dieses Übereinkommen berührt nicht den Grundsatz, dass die Beschreibung der
@@ -1050,6 +1039,13 @@ Einfrieren, Beschlagnahme und Einziehung
 
 1. Jeder Vertragsstaat trifft im grösstmöglichen Umfang, den seine innerstaatliche
 Rechtsordnung zulässt, die erforderlichen Massnahmen, um die Einziehung:
+
+19
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 a)
 
 der Erträge aus Straftaten, die in Übereinstimmung mit diesem Übereinkommen umschrieben sind, oder von Vermögensgegenständen, deren Wert
@@ -1066,21 +1062,14 @@ Einfrieren oder die Beschlagnahme der in Absatz 1 genannten Gegenstände zu
 ermöglichen, damit sie gegebenenfalls eingezogen werden können.
 3. Jeder Vertragsstaat trifft in Übereinstimmung mit seinem innerstaatlichen Recht
 die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Verwaltung von eingefrorenen, beschlagnahmten oder eingezogenen Vermögensgegenständen im Sinne der Absätze 1 und 2 durch die zuständigen Behörden zu regeln.
-4. Sind diese Erträge aus Straftaten zum Teil oder ganz in andere Vermögensgegenstände umgeformt oder umgewandelt worden, so können anstelle der Erträge
-diese Vermögensgegenstände den in diesem Artikel genannten Massnahmen unterliegen.
+4. Sind diese Erträge aus Straftaten zum Teil oder ganz in andere Vermögensgegenstände umgeformt oder umgewandelt worden, so können anstelle der Erträge diese
+Vermögensgegenstände den in diesem Artikel genannten Massnahmen unterliegen.
 5. Sind diese Erträge aus Straftaten mit aus rechtmässigen Quellen erworbenen
 Vermögensgegenständen vermischt worden, so können diese Vermögensgegenstände unbeschadet der Befugnisse in Bezug auf Einfrieren oder Beschlagnahme bis
 zur Höhe des Schätzwerts der Erträge, die vermischt worden sind, eingezogen werden.
 6. Einkommen oder andere Gewinne, die aus diesen Erträgen aus Straftaten, aus
 Vermögensgegenständen, in die diese Erträge aus Straftaten umgeformt oder umgewandelt worden sind, oder aus Vermögensgegenständen, mit denen diese Erträge
 aus Straftaten vermischt worden sind, stammen, können in der gleichen Weise und
-
-20
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
 im gleichen Umfang wie die Erträge aus Straftaten den in diesem Artikel genannten
 Massnahmen unterworfen werden.
 7. Für die Zwecke dieses Artikels und des Artikels 55 erteilt jeder Vertragsstaat
@@ -1094,7 +1083,13 @@ anderen Verfahren vereinbar ist.
 Dritter beeinträchtigt.
 10. Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht eines Vertragsstaats
 und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
+20
+
+Korruption. Übereink. der Vereinten Nationen
+
 Art. 32
+
+0.311.56
 
 Zeugen-, Sachverständigen- und Opferschutz
 
@@ -1117,13 +1112,6 @@ Beweisregeln, nach denen Zeugen und Sachverständige in einer Weise aussagen kö
 
 3. Die Vertragsstaaten erwägen, mit anderen Staaten Übereinkünfte über die Umsiedlung der in Absatz 1 genannten Personen zu schliessen.
 4. Dieser Artikel findet auch auf Opfer Anwendung, sofern sie Zeugen sind.
-
-21
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 5. Jeder Vertragsstaat ermöglicht vorbehaltlich seines innerstaatlichen Rechts, dass
 die Auffassungen und Anliegen der Opfer in geeigneten Abschnitten des Strafverfahrens gegen die Täter auf eine Weise, welche die Rechte der Verteidigung nicht
 beeinträchtigt, vorgetragen und behandelt werden.
@@ -1142,10 +1130,15 @@ Folgen von Korruptionshandlungen
 Unter gebührender Berücksichtigung gutgläubig erworbener Rechte Dritter trifft
 jeder Vertragsstaat in Übereinstimmung mit den wesentlichen Grundsätzen seines
 innerstaatlichen Rechts Massnahmen zum Umgang mit den Folgen von Korruption.
-In diesem Zusammenhang können die Vertragsstaaten Korruption als einen massgeblichen Umstand in Gerichtsverfahren ansehen, welche die Annullierung oder
-Aufhebung eines Vertrags, die Rücknahme einer Genehmigung oder eines anderen
+In diesem Zusammenhang können die Vertragsstaaten Korruption als einen massgeblichen Umstand in Gerichtsverfahren ansehen, welche die Annullierung oder Aufhebung eines Vertrags, die Rücknahme einer Genehmigung oder eines anderen
 ähnlichen Rechtsakts oder die Schaffung von Abhilfe in anderer Form zur Folge hat.
+
+21
+
+0.311.56
 Art. 35
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Schadensersatz
 
@@ -1165,14 +1158,7 @@ Grundsätzen der Rechtsordnung des Vertragsstaats die nötige Unabhängigkeit zu
 gewähren, damit sie ihre Aufgaben wirksam und ohne unzulässige Einflussnahme
 wahrnehmen können. Diese Personen oder das Personal dieser Stellen sollen über
 eine für die Wahrnehmung ihrer Aufgaben angemessene Ausbildung und Ausstattung verfügen.
-
-22
-
-Übereink. der Vereinten Nationen gegen Korruption
-
 Art. 37
-
-0.311.56
 
 Zusammenarbeit mit den Strafverfolgungsbehörden
 
@@ -1195,7 +1181,14 @@ gewähren, so können die betreffenden Vertragsstaaten erwägen, im Einklang mit
 ihrem innerstaatlichen Recht Übereinkünfte über die mögliche Gewährung der in
 den Absätzen 2 und 3 beschriebenen Behandlung durch den anderen Vertragsstaat
 zu schliessen.
+
+22
+
+Korruption. Übereink. der Vereinten Nationen
+
 Art. 38
+
+0.311.56
 
 Zusammenarbeit zwischen innerstaatlichen Behörden
 
@@ -1214,12 +1207,7 @@ b)
 den betreffenden Behörden auf Ersuchen alle erforderlichen Auskünfte zu
 erteilen.
 
-23
-
-0.311.56
 Art. 39
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Zusammenarbeit zwischen innerstaatlichen Behörden
 und dem privaten Sektor
@@ -1246,7 +1234,13 @@ Jeder Vertragsstaat kann die erforderlichen gesetzgeberischen oder sonstigen Mas
 Staat zu berücksichtigen, um diese Information in Strafverfahren im Zusammenhang
 mit einer in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftat
 zu verwenden.
+
+23
+
+0.311.56
 Art. 42
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Gerichtsbarkeit
 
@@ -1264,9 +1258,6 @@ begangen wird.
 
 2. Vorbehaltlich des Artikels 4 kann ein Vertragsstaat seine Gerichtsbarkeit über
 jede dieser Straftaten auch begründen:
-
-24
-
 a)
 
 wenn die Straftat gegen einen seiner Staatsangehörigen begangen wird; oder
@@ -1275,10 +1266,6 @@ b)
 
 wenn die Straftat von einem seiner Staatsangehörigen oder von einem Staatenlosen, der seinen gewöhnlichen Aufenthalt in seinem Hoheitsgebiet hat,
 begangen wird; oder
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
 
 c)
 
@@ -1302,6 +1289,12 @@ abzustimmen.
 6. Unbeschadet der Regeln des allgemeinen Völkerrechts schliesst dieses Übereinkommen die Ausübung einer Strafgerichtsbarkeit, die von einem Vertragsstaat nach
 innerstaatlichem Recht begründet ist, nicht aus.
 
+24
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 Kapitel IV: Internationale Zusammenarbeit
 Art. 43
 
@@ -1316,13 +1309,7 @@ Strafbarkeit als Voraussetzung angesehen, so gilt diese als erfüllt, wenn die H
 nach den Rechtsvorschriften beider Vertragsstaaten eine Straftat ist, gleichviel, ob
 die Straftat nach den Rechtsvorschriften des ersuchten Vertragsstaats derselben
 Gruppe von Straftaten zugeordnet oder in derselben Weise benannt ist wie im ersuchenden Vertragsstaat.
-
-25
-
-0.311.56
 Art. 44
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Auslieferung
 
@@ -1346,6 +1333,12 @@ seinem Recht zulässig ist, keine der in Übereinstimmung mit diesem Übereinkom
 5. Erhält ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags
 abhängig macht, ein Auslieferungsersuchen von einem anderen Vertragsstaat, mit
 dem er keinen Auslieferungsvertrag hat, so kann er dieses Übereinkommen als
+25
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Rechtsgrundlage für die Auslieferung in Bezug auf die Straftaten ansehen, auf die
 dieser Artikel Anwendung findet.
 6. Ein Vertragsstaat, der die Auslieferung vom Bestehen eines Vertrags abhängig
@@ -1362,12 +1355,6 @@ falls er dieses Übereinkommen nicht als Rechtsgrundlage für die Zusammenarbeit
 
 7. Vertragsstaaten, welche die Auslieferung nicht vom Bestehen eines Vertrags
 abhängig machen, erkennen unter sich die Straftaten, auf die dieser Artikel Anwendung findet, als der Auslieferung unterliegende Straftaten an.
-26
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
 8. Die Auslieferung unterliegt den im innerstaatlichen Recht des ersuchten Vertragsstaats oder in den geltenden Auslieferungsverträgen vorgesehenen Bedingungen, unter anderem auch den Bedingungen betreffend die für die Auslieferung
 erforderliche Mindesthöhe der angedrohten Strafe und die Gründe, aus denen der
 ersuchte Vertragsstaat die Auslieferung ablehnen kann.
@@ -1386,7 +1373,13 @@ Recht dieses Vertragsstaats. Die betreffenden Vertragsstaaten arbeiten insbesond
 in das Verfahren und die Beweiserhebung betreffenden Fragen zusammen, um die
 Effizienz der Strafverfolgung zu gewährleisten.
 12. Darf ein Vertragsstaat nach seinem innerstaatlichen Recht eigene Staatsangehörige nur unter dem Vorbehalt ausliefern oder auf sonstige Art überstellen, dass die
-betreffende Person an diesen Staat rücküberstellt wird, um dort die Strafe zu verbüssen, die als Ergebnis des Gerichts- oder anderen Verfahrens verhängt wird, dessentwegen um ihre Auslieferung oder Überstellung ersucht wurde, und sind dieser
+betreffende Person an diesen Staat rücküberstellt wird, um dort die Strafe zu verbüssen, die als Ergebnis des Gerichts- oder anderen Verfahrens verhängt wird, dessent26
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
+wegen um ihre Auslieferung oder Überstellung ersucht wurde, und sind dieser
 Vertragsstaat und der um Auslieferung ersuchende Vertragsstaat mit dieser Vorgehensweise und etwaigen anderen Bedingungen, die sie für zweckmässig erachten,
 einverstanden, so gilt die Verpflichtung nach Absatz 11 mit dieser bedingten Auslieferung oder Überstellung als erfüllt.
 13. Wird die Auslieferung, um die zur Vollstreckung einer Strafe ersucht wird, mit
@@ -1399,13 +1392,6 @@ Reststrafe selbst zu vollstrecken.
 findet, ein Verfahren durchgeführt wird, wird in allen Phasen des Verfahrens eine
 gerechte Behandlung gewährleistet; dies schliesst den Genuss aller Rechte und
 Garantien nach dem innerstaatlichen Recht des Vertragsstaats, in dessen Hoheitsgebiet sie sich befindet, ein.
-
-27
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 15. Dieses Übereinkommen ist nicht so auszulegen, als verpflichte es den ersuchten
 Vertragsstaat zur Auslieferung, wenn er ernstliche Gründe für die Annahme hat,
 dass das Ersuchen gestellt worden ist, um eine Person wegen ihres Geschlechts,
@@ -1428,7 +1414,13 @@ schliessen, aufgrund deren Personen, die wegen in Übereinstimmung mit diesem
 Übereinkommen umschriebener Straftaten zu einer Freiheitsstrafe oder sonstigen
 Formen des Freiheitsentzugs verurteilt sind, in ihr Hoheitsgebiet überstellt werden,
 um dort ihre Reststrafe verbüssen zu können.
+
+27
+
+0.311.56
 Art. 46
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Rechtshilfe
 
@@ -1439,9 +1431,6 @@ auf Straftaten, für die eine juristische Person nach Artikel 26 im ersuchenden 
 Übereinkünfte des ersuchten Vertragsstaats zulassen.
 3. Um die nach diesem Artikel zu leistende Rechtshilfe kann zu folgenden Zwecken
 ersucht werden:
-
-28
-
 a)
 
 Abnahme von Zeugenaussagen oder anderen Erklärungen;
@@ -1461,10 +1450,6 @@ Untersuchung von Gegenständen und Inaugenscheinnahme von Örtlichkeiten;
 e)
 
 Überlassung von Informationen, Beweismitteln und Sachverständigengutachten;
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
 
 f)
 
@@ -1502,7 +1487,13 @@ abzuschliessen, oder den anderen Vertragsstaat dazu veranlassen könnten, ein Er
 5. Die Übermittlung von Informationen nach Absatz 4 erfolgt unbeschadet der
 Ermittlungen und des Strafverfahrens in dem Staat, dessen zuständige Behörden die
 Informationen bereitstellen. Die zuständigen Behörden, welche die Informationen
-erhalten, werden ein Ersuchen, die betreffenden Informationen – auch nur vorübergehend – vertraulich zu behandeln oder ihren Gebrauch Einschränkungen zu unterwerfen, befolgen. Dies hindert den Vertragsstaat, der die Informationen erhält,
+erhalten, werden ein Ersuchen, die betreffenden Informationen – auch nur vorübergehend – vertraulich zu behandeln oder ihren Gebrauch Einschränkungen zu unter28
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
+werfen, befolgen. Dies hindert den Vertragsstaat, der die Informationen erhält,
 jedoch nicht daran, in seinem Verfahren Informationen offen zu legen, die einen
 Beschuldigten entlasten. In diesem Fall unterrichtet er, bevor er diese Informationen
 offen legt, den Vertragsstaat, der sie übermittelt, und konsultiert diesen auf Verlangen. Ist ausnahmsweise keine vorherige Unterrichtung möglich, so setzt der Vertragsstaat, der die Informationen erhält, den übermittelnden Vertragsstaat unverzüglich von der Offenlegung in Kenntnis.
@@ -1517,13 +1508,6 @@ Vertragsstaaten nicht vereinbaren, stattdessen die Absätze 9‒29 anzuwenden. D
 Vertragsstaaten wird dringend nahe gelegt, diese Absätze anzuwenden, wenn sie die
 Zusammenarbeit erleichtern.
 8. Die Vertragsstaaten dürfen die Rechtshilfe nach diesem Artikel nicht unter Berufung auf das Bankgeheimnis verweigern.
-
-29
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 9. a)
 
 Beantwortet ein Vertragsstaat ein Rechtshilfeersuchen nach diesem Artikel,
@@ -1548,18 +1532,23 @@ oder Gerichtsverfahren in Bezug auf Straftaten nach diesem Übereinkommen ersuch
 sind:
 a)
 
-Die betreffende Person gibt in Kenntnis sämtlicher Umstände aus freien Stücken ihre Zustimmung;
-
-b)
-
-die zuständigen Behörden beider Vertragsstaaten stimmen unter den von ihnen für zweckmässig erachteten Bedingungen zu.
-
-11. Für die Zwecke des Absatzes 10 gilt Folgendes:
-
 26
 
-30
+Die betreffende Person gibt in Kenntnis sämtlicher Umstände aus freien Stücken ihre Zustimmung;
 
+Deutschland, Österreich: Vernehmung
+
+29
+
+0.311.56
+b)
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+die zuständigen Behörden beider Vertragsstaaten stimmen unter den von
+ihnen für zweckmässig erachteten Bedingungen zu.
+
+11. Für die Zwecke des Absatzes 10 gilt Folgendes:
 a)
 
 Der Vertragsstaat, dem die betreffende Person überstellt wird, ist befugt und
@@ -1567,8 +1556,7 @@ verpflichtet, die überstellte Person in Haft zu halten, sofern der Vertragsstaa
 
 b)
 
-Der Vertragsstaat, dem die betreffende Person überstellt wird, erfüllt unverzüglich seine Verpflichtung, die Person nach Massgabe einer vorherigen
-oder sonstigen Vereinbarung der zuständigen Behörden beider Vertragsstaaten in den Gewahrsam des Vertragsstaats rückzuüberstellen, von dem sie
+Der Vertragsstaat, dem die betreffende Person überstellt wird, erfüllt unverzüglich seine Verpflichtung, die Person nach Massgabe einer vorherigen oder sonstigen Vereinbarung der zuständigen Behörden beider Vertragsstaaten in den Gewahrsam des Vertragsstaats rückzuüberstellen, von dem sie
 überstellt wurde.
 
 c)
@@ -1581,12 +1569,6 @@ d)
 Der überstellten Person wird die in dem Vertragsstaat, dem sie überstellt
 wurde, verbrachte Haftzeit auf die Strafe angerechnet, die sie in dem Staat,
 vom dem sie überstellt wurde, zu verbüssen hat.
-
-Deutschland, Österreich: Vernehmung
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
 
 12. Ausser mit Zustimmung des Vertragsstaats, von dem eine Person nach den
 Absätzen 10 und 11 überstellt werden soll, darf diese Person, gleichviel, welche
@@ -1609,6 +1591,13 @@ Rechtshilfeersuchen und alle damit zusammenhängenden Mitteilungen werden den
 von den Vertragsstaaten bestimmten zentralen Behörden übermittelt. Diese Vorschrift lässt das Recht eines Vertragsstaats unberührt, zu verlangen, dass solche
 Ersuchen und Mitteilungen auf diplomatischem Weg und in dringenden Fällen,
 wenn die Vertragsstaaten dies vereinbaren, soweit es möglich ist, über die Internationale Kriminalpolizeiliche Organisation an ihn gerichtet werden.
+
+30
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 14. Ersuchen werden schriftlich oder, soweit möglich, mit jedem Mittel, mit dem
 ein Schriftstück erzeugt werden kann, in einer für den ersuchten Vertragsstaat annehmbaren Sprache und in einer Weise gestellt, die diesem Vertragsstaat die Feststellung der Echtheit erlaubt. Die für jeden Vertragsstaat annehmbare Sprache oder
 annehmbaren Sprachen werden von jedem Vertragsstaat bei der Hinterlegung seiner
@@ -1630,12 +1619,6 @@ c)
 
 eine zusammenfassende Sachverhaltsdarstellung, ausser bei Ersuchen um
 Zustellung gerichtlicher Schriftstücke;
-
-31
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 d)
 
@@ -1659,6 +1642,20 @@ falls das persönliche Erscheinen der betreffenden Person im Hoheitsgebiet des
 ersuchenden Vertragsstaats nicht möglich oder nicht wünschenswert ist. Die Vertragsstaaten können vereinbaren, dass die Einvernahme29 von einer Justizbehörde
 des ersuchenden Vertragsstaats und in Gegenwart einer Justizbehörde des ersuchten
 Vertragsstaats durchgeführt wird.
+27
+28
+29
+
+Deutschland, Österreich: vernommen
+Deutschland, Österreich: Vernehmung
+Deutschland, Österreich: Vernehmung
+
+31
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 19. Der ersuchende Vertragsstaat übermittelt oder verwendet vom ersuchten Vertragsstaat erhaltene Informationen oder Beweismittel nicht ohne dessen vorherige
 Zustimmung für andere als in dem Ersuchen bezeichnete Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren. Dieser Absatz hindert den ersuchenden
 Vertragsstaat nicht daran, in seinem Verfahren Informationen oder Beweise offen zu
@@ -1670,21 +1667,6 @@ unverzüglich von der Offenlegung in Kenntnis.
 das Ersuchen und dessen Inhalt vertraulich behandelt, soweit die Erledigung des
 Ersuchens nichts anderes gebietet. Kann der ersuchte Vertragsstaat der verlangten
 Vertraulichkeit nicht entsprechen, so setzt er den ersuchenden Vertragsstaat umgehend davon in Kenntnis.
-
-27
-28
-29
-
-32
-
-Deutschland, Österreich: vernommen
-Deutschland, Österreich: Vernehmung
-Deutschland, Österreich: Vernehmung
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
 21. Die Rechtshilfe kann verweigert werden:
 a)
 
@@ -1718,6 +1700,13 @@ Nachfragen des ersuchenden Vertragsstaats nach dem Stand des Ersuchens und dem
 Fortschritt bei seiner Bearbeitung. Der ersuchende Vertragsstaat setzt den ersuchten
 Vertragsstaat umgehend davon in Kenntnis, wenn die erbetene Rechtshilfe nicht
 mehr notwendig ist.
+
+32
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 25. Die Rechtshilfe kann vom ersuchten Vertragsstaat mit der Begründung aufgeschoben werden, dass sie laufende Ermittlungen, Strafverfolgungsmassnahmen oder
 Gerichtsverfahren beeinträchtigt.
 26. Bevor der ersuchte Vertragsstaat ein Ersuchen nach Absatz 21 ablehnt oder
@@ -1728,13 +1717,8 @@ halten.
 27. Unbeschadet der Anwendung des Absatzes 12 dürfen Zeugen, Sachverständige
 oder andere Personen, die bereit sind, auf Ersuchen des ersuchenden Vertragsstaats
 im Hoheitsgebiet des ersuchenden Vertragsstaats in einem Verfahren auszusagen
-oder bei Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren mitzuwirken, in diesem Hoheitsgebiet wegen Handlungen, Unterlassungen oder Verurteilungen aus der Zeit vor ihrer Abreise aus dem Hoheitsgebiet des ersuchten Ver33
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-tragsstaats weder verfolgt noch in Haft gehalten, bestraft oder einer sonstigen Beschränkung ihrer persönlichen Freiheit unterworfen werden. Dieses freie Geleit
+oder bei Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren mitzuwirken, in diesem Hoheitsgebiet wegen Handlungen, Unterlassungen oder Verurteilungen aus der Zeit vor ihrer Abreise aus dem Hoheitsgebiet des ersuchten Vertragsstaats weder verfolgt noch in Haft gehalten, bestraft oder einer sonstigen
+Beschränkung ihrer persönlichen Freiheit unterworfen werden. Dieses freie Geleit
 endet, wenn die Zeugen, Sachverständigen oder anderen Personen während
 15 aufeinander folgender Tage oder während einer anderen von den Vertragsstaaten
 vereinbarten Zeitspanne, nachdem ihnen amtlich mitgeteilt wurde, dass ihre Anwesenheit von den Justizbehörden nicht länger verlangt wird, die Möglichkeit gehabt
@@ -1764,7 +1748,13 @@ angemessen erachteten Bedingungen zur Verfügung stellen.
 30. Die Vertragsstaaten prüfen gegebenenfalls die Möglichkeit des Abschlusses
 zwei- oder mehrseitiger Übereinkünfte, die den Zwecken dieses Artikels dienen, ihn
 praktisch wirksam machen oder seine Bestimmungen verstärken.
+
+33
+
+0.311.56
 Art. 47
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Übertragung von Strafverfahren
 
@@ -1781,10 +1771,6 @@ Rechts- und Verwaltungsordnung eng zusammen, um die Wirksamkeit der Massnahmen d
 
 34
 
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
 a)
 
 um Nachrichtenverbindungen zwischen ihren zuständigen Behörden, Stellen
@@ -1798,8 +1784,7 @@ um bei Ermittlungen zu folgenden Fragen in Bezug auf Straftaten nach diesem Übe
 i) Identität, Aufenthaltsort und Tätigkeit von Personen, die der Beteiligung an solchen Straftaten verdächtig sind, und Aufenthaltsort anderer
 betroffener Personen,
 ii) Bewegungen der aus der Begehung solcher Straftaten stammenden Erträge oder Vermögensgegenstände,
-iii) Bewegungen von bei der Begehung solcher Straftaten verwendeten
-oder dazu bestimmten Vermögensgegenständen, Geräten oder anderen
+iii) Bewegungen von bei der Begehung solcher Straftaten verwendeten oder dazu bestimmten Vermögensgegenständen, Geräten oder anderen
 Tatwerkzeugen;
 
 c)
@@ -1819,7 +1804,11 @@ e)
 um die wirksame Koordinierung zwischen ihren zuständigen Behörden, Stellen und Ämtern zu erleichtern und den Austausch von Personal und Sachverständigen, einschliesslich – vorbehaltlich zweiseitiger Übereinkünfte
 zwischen den betreffenden Vertragsstaaten – des Einsatzes von Verbindungsbeamten, zu fördern;
 
+Korruption. Übereink. der Vereinten Nationen
+
 f)
+
+0.311.56
 
 um Informationen auszutauschen sowie Verwaltungs- und andere Massnahmen zu koordinieren, die zum Zweck der frühzeitigen Aufdeckung von
 Straftaten nach diesem Übereinkommen gegebenenfalls ergriffen werden.
@@ -1831,12 +1820,7 @@ betreffenden Vertragsstaaten keine solchen Übereinkünfte, so können sie diese
 Soweit zweckmässig, nutzen die Vertragsstaaten Übereinkünfte wie auch internationale oder regionale Organisationen in vollem Mass, um die Zusammenarbeit
 zwischen ihren Strafverfolgungsbehörden zu verstärken.
 3. Die Vertragsstaaten bemühen sich, im Rahmen ihrer Möglichkeiten zusammenzuarbeiten, um Straftaten nach diesem Übereinkommen, die mittels moderner Technologien begangen werden, zu begegnen.
-35
-
-0.311.56
 Art. 49
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Gemeinsame Ermittlungen
 
@@ -1861,6 +1845,13 @@ seinem Hoheitsgebiet zu ermöglichen und um vorzusehen, dass die daraus gewonnen
 den Vertragsstaaten nahe gelegt, falls erforderlich geeignete zwei- oder mehrseitige
 Übereinkünfte für die Anwendung solcher besonderen Ermittlungsmethoden im
 Rahmen der Zusammenarbeit auf internationaler Ebene zu schliessen. Diese Übereinkünfte werden unter uneingeschränkter Beachtung des Grundsatzes der souveränen Gleichheit der Staaten geschlossen und angewendet und streng nach den Bestimmungen dieser Übereinkünfte ausgeführt.
+
+35
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 3. In Ermangelung einer Übereinkunft nach Absatz 2 werden Entscheidungen über
 die Anwendung solcher besonderen Ermittlungsmethoden auf internationaler Ebene
 von Fall zu Fall getroffen und können, falls erforderlich, finanzielle Vereinbarungen
@@ -1868,12 +1859,6 @@ und Absprachen im Hinblick auf die Ausübung der Gerichtsbarkeit durch die betre
 4. Entscheidungen über die Anwendung der kontrollierten Lieferung auf internationaler Ebene können mit Zustimmung der betreffenden Vertragsstaaten auch Methoden umfassen, bei denen die Güter oder Geldmittel beispielsweise abgefangen und
 derart zur Weiterbeförderung freigegeben werden, dass sie entweder unangetastet
 bleiben oder ganz oder teilweise entfernt oder ersetzt werden.
-
-36
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
 
 Kapitel V: Wiedererlangung von Vermögenswerten
 Art. 51
@@ -1904,10 +1889,22 @@ Recht und geleitet durch einschlägige Initiativen regionaler, interregionaler u
 multilateraler Organisationen Folgendes gegen die Geldwäscherei31:
 a)
 
+30
+31
+
+36
+
 Er gibt Leitlinien heraus zu den Arten von natürlichen oder juristischen Personen, deren Konten von Finanzinstitutionen, die seiner Gerichtsbarkeit unterliegen, verstärkt zu überprüfen sind, zu den Arten von Konten und Transaktionen, auf die besonders zu achten ist, und zu geeigneten Massnahmen,
+
+Deutschland, Österreich: wirtschaftlichen Eigentümer
+Deutschland, Österreich: Geldwäsche
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 die bezüglich der Eröffnung und Führung solcher Konten und der Führung
 der Unterlagen zu treffen sind; und
-
 b)
 
 er teilt, wenn dies angemessen ist, Finanzinstitutionen, die seiner Gerichtsbarkeit unterliegen, auf Ersuchen eines anderen Vertragsstaats oder von sich
@@ -1918,18 +1915,6 @@ anderweitig identifiziert werden.
 3. Im Rahmen des Absatzes 2 Buchstabe a führt jeder Vertragsstaat Massnahmen
 durch, um sicherzustellen, dass seine Finanzinstitutionen über einen angemessenen
 Zeitraum geeignete Unterlagen zu Konten und Transaktionen aufbewahren, welche
-30
-31
-
-Deutschland, Österreich: wirtschaftlichen Eigentümer
-Deutschland, Österreich: Geldwäsche
-
-37
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 die in Absatz 1 genannten Personen betreffen; diese Unterlagen sollen mindestens
 Angaben zur Identität des Kunden oder der Kundin und, soweit möglich, des wirtschaftlich Berechtigten32 enthalten.
 4. Mit dem Ziel, die Übertragung von Erträgen aus Straftaten, die in Übereinstimmung mit diesem Übereinkommen umschrieben sind, zu verhüten und aufzudecken,
@@ -1952,17 +1937,22 @@ Recht die erforderlichen Massnahmen zu treffen, um bestimmte Amtsträger, die an
 einem Finanzkonto im Ausland beteiligt oder in Bezug darauf unterschriftsberechtigt
 oder anderweitig bevollmächtigt sind, zu verpflichten, diesen Umstand den zuständigen Behörden anzuzeigen und geeignete Unterlagen zu solchen Konten zu führen.
 Diese Massnahmen sehen auch angemessene Sanktionen bei Nichterfüllung vor.
+
+32
+
+Deutschland, Österreich: wirtschaftlichen Eigentümers
+
+37
+
+0.311.56
 Art. 53
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Massnahmen zur unmittelbaren Wiedererlangung
 von Vermögensgegenständen
 
 Jeder Vertragsstaat trifft in Übereinstimmung mit seinem innerstaatlichen Recht:
-
-32
-
-38
-
 a)
 
 die erforderlichen Massnahmen, damit ein anderer Vertragsstaat vor seinen
@@ -1976,25 +1966,25 @@ b)
 die erforderlichen Massnahmen, damit seine Gerichte anordnen können, dass
 diejenigen, die in Übereinstimmung mit diesem Übereinkommen umschriebene Straftaten begangen haben, einem anderen Vertragsstaat, der durch diese Straftaten geschädigt wurde, Entschädigung oder Schadensersatz zu leisten haben; und
 
-Deutschland, Österreich: wirtschaftlichen Eigentümers
-
-Übereink. der Vereinten Nationen gegen Korruption
-
 c)
-
-Art. 54
-
-0.311.56
 
 die erforderlichen Massnahmen, damit seine Gerichte oder zuständigen Behörden, wenn sie über eine Einziehung zu entscheiden haben, den Anspruch
 eines anderen Vertragsstaats als rechtmässiger Eigentümer von Vermögensgegenständen, die durch Begehung einer in Übereinstimmung mit diesem
 Übereinkommen umschriebenen Straftat erlangt wurden, anerkennen können.
+
+Art. 54
+
 Mechanismen zur Wiedererlangung von Vermögensgegenständen
 durch internationale Zusammenarbeit bei der Einziehung
 
 1. Mit dem Ziel, nach Artikel 55 Rechtshilfe in Bezug auf Vermögensgegenstände
 zu leisten, die durch Begehung einer in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftat erworben oder dafür verwendet wurden, wird jeder
 Vertragsstaat in Übereinstimmung mit seinem innerstaatlichen Recht:
+
+33
+
+38
+
 a)
 
 die erforderlichen Massnahmen treffen, damit seine zuständigen Behörden
@@ -2012,12 +2002,16 @@ c)
 erwägen, die erforderlichen Massnahmen zu treffen, damit solche Vermögensgegenstände ohne strafrechtliche Verurteilung eingezogen werden können, wenn der Täter wegen Tod, Flucht oder Abwesenheit oder in anderen
 entsprechenden Fällen nicht verfolgt werden kann.
 
+Deutschland, Österreich: Geldwäschedelikt
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 2. Mit dem Ziel, Rechtshilfe aufgrund eines Ersuchens nach Artikel 55 Absatz 2 zu
 leisten, wird jeder Vertragsstaat in Übereinstimmung mit seinem innerstaatlichen
 Recht:
 a)
-
-33
 
 die erforderlichen Massnahmen treffen, damit seine zuständigen Behörden
 Vermögensgegenstände einfrieren oder beschlagnahmen können, wenn eine
@@ -2026,21 +2020,13 @@ zuständigen Behörde eines ersuchenden Vertragsstaats vorliegt, die dem ersucht
 dass es hinreichende Gründe für die Ergreifung solcher Massnahmen gibt
 und dass in Bezug auf die Vermögensgegenstände gegebenenfalls eine Einziehungsentscheidung im Sinne des Absatzes 1 Buchstabe a ergehen wird;
 
-Deutschland, Österreich: Geldwäschedelikt
-
-39
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 b)
 
 die erforderlichen Massnahmen treffen, damit seine zuständigen Behörden
 Vermögensgegenstände einfrieren oder beschlagnahmen können, wenn ein
 Ersuchen vorliegt, das dem ersuchten Vertragsstaat einen angemessenen
-Grund zu der Annahme liefert, dass es hinreichende Gründe für die Ergreifung solcher Massnahmen gibt und dass in Bezug auf die Vermögensgegenstände gegebenenfalls eine Einziehungsentscheidung im Sinne des Absatzes 1
-Buchstabe a ergehen wird, und
+Grund zu der Annahme liefert, dass es hinreichende Gründe für die Ergreifung solcher Massnahmen gibt und dass in Bezug auf die Vermögensgegenstände gegebenenfalls eine Einziehungsentscheidung im Sinne des Absatzes
+1 Buchstabe a ergehen wird, und
 
 c)
 
@@ -2073,20 +2059,19 @@ Artikel 31 Absatz 1 bezieht, die sich im Hoheitsgebiet des ersuchten Vertragssta
 
 2. Auf Ersuchen eines anderen Vertragsstaats, der über eine in Übereinstimmung
 mit diesem Übereinkommen umschriebene Straftat Gerichtsbarkeit hat, trifft der
-ersuchte Vertragsstaat Massnahmen, um die Erträge aus Straftaten, Vermögensgegenstände, Geräte oder sonstigen Tatwerkzeuge nach Artikel 31 Absatz 1 zu
+ersuchte Vertragsstaat Massnahmen, um die Erträge aus Straftaten, Vermögens39
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+gegenstände, Geräte oder sonstigen Tatwerkzeuge nach Artikel 31 Absatz 1 zu
 ermitteln, einzufrieren oder zu beschlagnahmen, damit sie entweder aufgrund einer
 Entscheidung des ersuchenden Vertragsstaats oder, im Fall eines nach Absatz 1
 gestellten Ersuchens, aufgrund einer Entscheidung des ersuchten Vertragsstaats
 gegebenenfalls eingezogen werden können.
 3. Artikel 46 gilt sinngemäss. Neben den in Artikel 46 Absatz 15 aufgeführten
 Angaben enthalten die nach diesem Artikel gestellten Ersuchen Folgendes:
-
-40
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-0.311.56
-
 a)
 
 im Fall eines Ersuchens nach Absatz 1 Buchstabe a eine Beschreibung der
@@ -2125,17 +2110,18 @@ vom Bestehen eines einschlägigen Vertrags abhängig, so sieht er dieses Überei
 7. Die Zusammenarbeit nach diesem Artikel kann auch verweigert und vorläufige
 Massnahmen können aufgehoben werden, wenn der ersuchte Vertragsstaat nicht in
 hinreichendem Umfang und rechtzeitig Beweise erhält oder wenn die Vermögensgegenstände von geringfügigem Wert sind.
+
+40
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 8. Bevor der ersuchte Vertragsstaat eine nach diesem Artikel getroffene vorläufige
 Massnahme aufhebt, gibt er dem ersuchenden Vertragsstaat, soweit möglich, Gelegenheit, seine Gründe für eine Fortdauer der Massnahme darzulegen.
 9. Dieser Artikel darf nicht so ausgelegt werden, dass er die Rechte gutgläubiger
 Dritter beeinträchtigt.
-
-41
-
-0.311.56
 Art. 56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Besondere Zusammenarbeit
 
@@ -2157,9 +2143,6 @@ Massnahmen, damit seine zuständigen Behörden, wenn er auf Ersuchen eines ander
 Übereinkommen unter Berücksichtigung der Rechte gutgläubiger Dritter zurückgeben können.
 3. Nach den Artikeln 46 und 55 sowie den Absätzen 1 und 2 dieses Artikels geht
 der ersuchte Vertragsstaat wie folgt vor:
-
-42
-
 a)
 
 Im Fall der Veruntreuung öffentlicher Gelder oder des Waschens veruntreuter öffentlicher Gelder nach den Artikeln 17 und 23 und wenn die Einziehung nach Artikel 55 und auf der Grundlage einer im ersuchenden Vertragsstaat getroffenen endgültigen gerichtlichen Entscheidung – eine
@@ -2170,15 +2153,16 @@ b)
 Im Fall von Erträgen aus einer anderen Straftat nach diesem Übereinkommen und wenn die Einziehung nach Artikel 55 und auf der Grundlage
 einer im ersuchenden Vertragsstaat ergangenen endgültigen gerichtlichen
 Entscheidung – eine Voraussetzung, auf die der ersuchte Vertragsstaat verzichten kann – vollstreckt wurde, gibt er die eingezogenen Vermögensgegenstände an den ersuchenden Vertragsstaat zurück, wenn der ersuchende
-Vertragsstaat sein früheres Eigentum an den eingezogenen Vermögensgegenständen dem ersuchten Vertragsstaat hinreichend nachweist oder wenn
-der ersuchte Vertragsstaat den Schaden des ersuchenden Vertragsstaats als
-Grundlage für die Rückgabe der eingezogenen Vermögensgegenstände anerkennt.
-
-Übereink. der Vereinten Nationen gegen Korruption
-
-c)
+Vertragsstaat sein früheres Eigentum an den eingezogenen Vermögensge41
 
 0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+genständen dem ersuchten Vertragsstaat hinreichend nachweist oder wenn
+der ersuchte Vertragsstaat den Schaden des ersuchenden Vertragsstaats als
+Grundlage für die Rückgabe der eingezogenen Vermögensgegenstände anerkennt.
+c)
 
 In allen anderen Fällen zieht er vorrangig in Erwägung, die eingezogenen
 Vermögensgegenstände dem ersuchenden Vertragsstaat oder ihren früheren,
@@ -2222,18 +2206,18 @@ Ausbildungsprogramme für sein mit Korruptionsverhütung und -bekämpfung befass
 Folgendem befassen:
 a)
 
+42
+
 wirksame Massnahmen zur Verhütung, Aufdeckung, Untersuchung, Ahndung und Bekämpfung von Korruption einschliesslich des Einsatzes von
-Methoden zum Sammeln von Beweismitteln sowie von Ermittlungsmethoden;
 
-b)
-
-Aufbau von Kapazitäten zur Entwicklung und Planung von Antikorruptionsstrategien;
-
-43
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Methoden zum Sammeln von Beweismitteln sowie von Ermittlungsmethoden;
+b)
+
+Aufbau von Kapazitäten zur Entwicklung und Planung von Antikorruptionsstrategien;
 
 c)
 
@@ -2284,16 +2268,16 @@ Optimierung der operativen und Ausbildungstätigkeiten in internationalen und
 regionalen Organisationen wie auch im Rahmen einschlägiger zwei- und mehrseitiger Übereinkünfte.
 4. Die Vertragsstaaten erwägen, einander auf Ersuchen bei der Durchführung von
 Bewertungen, Untersuchungen und Forschungsarbeiten in Bezug auf Arten, Ursachen, Wirkungen und Kosten von Korruption in ihren jeweiligen Ländern zu unterstützen mit dem Ziel, unter Beteiligung der zuständigen Behörden und der Gesellschaft Strategien und Aktionspläne zur Korruptionsbekämpfung zu entwickeln.
-5. Um die Wiedererlangung von Erträgen aus in Übereinstimmung mit diesem
-Übereinkommen umschriebenen Straftaten zu erleichtern, können die Vertragsstaaten zusammenarbeiten, indem sie einander die Namen von Sachverständigen
-mitteilen, die bei der Erreichung dieses Ziels behilflich sein könnten.
 
-44
-
-Übereink. der Vereinten Nationen gegen Korruption
+43
 
 0.311.56
 
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+5. Um die Wiedererlangung von Erträgen aus in Übereinstimmung mit diesem
+Übereinkommen umschriebenen Straftaten zu erleichtern, können die Vertragsstaaten zusammenarbeiten, indem sie einander die Namen von Sachverständigen
+mitteilen, die bei der Erreichung dieses Ziels behilflich sein könnten.
 6. Die Vertragsstaaten erwägen, subregionale, regionale und internationale Konferenzen und Seminare zu nutzen, um die Zusammenarbeit und technische Hilfe zu
 fördern und die Erörterung der Probleme von gemeinsamem Interesse anzuregen,
 einschliesslich der besonderen Probleme und Bedürfnisse von Entwicklungsländern
@@ -2331,16 +2315,16 @@ gewährleisten.
 2. Die Vertragsstaaten unternehmen in Abstimmung untereinander sowie mit den
 internationalen und regionalen Organisationen im Rahmen ihrer Möglichkeiten
 konkrete Anstrengungen:
+44
+
+Korruption. Übereink. der Vereinten Nationen
+
+0.311.56
+
 a)
 
 um ihre Zusammenarbeit mit den Entwicklungsländern auf verschiedenen
 Ebenen mit dem Ziel zu verstärken, deren Fähigkeit zur Verhütung und Bekämpfung der Korruption zu erhöhen;
-
-45
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b)
 
@@ -2375,15 +2359,16 @@ Konferenz der Vertragsstaaten des Übereinkommens
 1. Hiermit wird eine Konferenz der Vertragsstaaten des Übereinkommens eingerichtet, um die Fähigkeit der Vertragsstaaten und die Zusammenarbeit zwischen
 ihnen zur Erreichung der in diesem Übereinkommen festgelegten Ziele zu verbessern und um seine Anwendung zu fördern und zu überprüfen.
 2. Die Konferenz der Vertragsstaaten wird vom Generalsekretär der Vereinten
-Nationen spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens einberufen.
-Danach finden ordentliche Sitzungen der Konferenz der Vertragsstaaten in Übereinstimmung mit der von ihr beschlossenen Geschäftsordnung statt.
+Nationen spätestens ein Jahr nach Inkrafttreten dieses Übereinkommens einberu-
 
-46
-
-Übereink. der Vereinten Nationen gegen Korruption
+45
 
 0.311.56
 
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+fen. Danach finden ordentliche Sitzungen der Konferenz der Vertragsstaaten in
+Übereinstimmung mit der von ihr beschlossenen Geschäftsordnung statt.
 3. Die Konferenz der Vertragsstaaten gibt sich eine Geschäftsordnung und beschliesst Regeln für den Ablauf der in diesem Artikel aufgeführten Tätigkeiten
 einschliesslich Regeln für die Zulassung und Teilnahme von Beobachtern und für
 die Finanzierung der Ausgaben für diese Tätigkeiten.
@@ -2429,14 +2414,13 @@ werden können.
 der Konferenz der Vertragsstaaten ersucht wird. Die Konferenz der Vertragsstaaten
 prüft, wie sie Informationen, unter anderem auch Informationen von Vertragsstaaten
 und zuständigen internationalen Organisationen, am wirksamsten entgegennehmen
-und daraufhin tätig werden kann. Beiträge von einschlägigen nichtstaatlichen Organisationen, die nach den von der Konferenz der Vertragsstaaten zu beschliessenden
+und daraufhin tätig werden kann. Beiträge von einschlägigen nichtstaatlichen Orga46
 
-47
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
+nisationen, die nach den von der Konferenz der Vertragsstaaten zu beschliessenden
 Verfahren ordnungsgemäss akkreditiert sind, können ebenfalls in Erwägung gezogen
 werden.
 7. Die Konferenz der Vertragsstaaten richtet, falls sie dies für erforderlich erachtet,
@@ -2481,12 +2465,11 @@ oder Anwendung dieses Übereinkommens, die nicht innerhalb einer angemessenen
 Frist durch Verhandlungen beigelegt werden kann, wird auf Verlangen eines dieser
 Vertragsstaaten einem Schiedsverfahren unterworfen. Können sich die Vertragsstaaten binnen sechs Monaten nach dem Zeitpunkt, zu dem das Schiedsverfahren verlangt worden ist, über seine Ausgestaltung nicht einigen, so kann jeder dieser Vertragsstaaten die Streitigkeit dem Internationalen Gerichtshof unterbreiten, indem er
 einen seinem Statut entsprechenden Antrag stellt.
-
-48
-
-Übereink. der Vereinten Nationen gegen Korruption
+47
 
 0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 3. Jeder Vertragsstaat kann bei der Unterzeichnung, Ratifikation, Annahme oder
 Genehmigung dieses Übereinkommens oder dem Beitritt zu diesem erklären, dass er
@@ -2521,15 +2504,14 @@ Inkrafttreten
 1. Dieses Übereinkommen tritt am 90. Tag nach Hinterlegung der 30. Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft. Für die Zwecke
 dieses Absatzes zählt eine von einer Organisation der regionalen Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von Mitgliedstaaten
 der betreffenden Organisation hinterlegten Urkunden.
+2. Für jeden Staat und jede Organisation der regionalen Wirtschaftsintegration, der
+beziehungsweise die dieses Übereinkommen nach Hinterlegung der 30. entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Übereinkommen am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde
+48
 
-49
+Korruption. Übereink. der Vereinten Nationen
 
 0.311.56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-2. Für jeden Staat und jede Organisation der regionalen Wirtschaftsintegration, der
-beziehungsweise die dieses Übereinkommen nach Hinterlegung der 30. entsprechenden Urkunde ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Übereinkommen am dreissigsten Tag nach Hinterlegung der entsprechenden Urkunde
 durch diesen Staat beziehungsweise diese Organisation oder am Tag des Inkrafttretens dieses Übereinkommens nach Absatz 1 in Kraft, je nachdem, welcher Zeitpunkt
 der spätere ist.
 Art. 69
@@ -2566,35 +2548,35 @@ Kündigung
 der Vereinten Nationen gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generalsekretär wirksam.
 2. Eine Organisation der regionalen Wirtschaftsintegration hört auf, Vertragspartei
 dieses Übereinkommens zu sein, wenn alle ihre Mitgliedstaaten es gekündigt haben.
-
-50
-
-Übereink. der Vereinten Nationen gegen Korruption
-
 Art. 71
-
-0.311.56
 
 Depositar34 und Sprachen
 
 1. Der Generalsekretär der Vereinten Nationen wird zum Depositar dieses Übereinkommens bestimmt.
+
+34
+
+Deutschland, Österreich: Verwahrer
+
+49
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich
 ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt.
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 (Es folgen die Unterschriften)
 
-34
-
-Deutschland, Österreich: Verwahrer
-
-51
+50
 
 0.311.56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Korruption. Übereink. der Vereinten Nationen
 
-Geltungsbereich am 8. Mai 201435
+Geltungsbereich am 5. Mai 201735
 Vertragsstaaten
 
 Ratifikation
@@ -2619,7 +2601,9 @@ Bahrain*
 Bangladesch*
 Belarus
 Belgien*
+Belize*
 Benin
+Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
@@ -2635,10 +2619,10 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark a
+Deutschland
 Dominica
 Dominikanische Republik
-Dschibuti
 
 25. August
 2008
@@ -2668,8 +2652,10 @@ Dschibuti
 17. Februar
 2005
 25. September 2008
+12. Dezember 2016 B
 14. Oktober
 2004
+21. September 2016
 5. Dezember 2005
 26. Oktober
 2006
@@ -2697,12 +2683,11 @@ Dschibuti
 25. Oktober
 2012
 26. Dezember 2006
+12. November 2014
 28. Mai
 2010 B
 26. Oktober
 2006
-20. April
-2005
 
 24. September 2008
 14. Dezember 2005
@@ -2727,7 +2712,11 @@ Dschibuti
 14. Dezember 2005
 25. Oktober
 2008
+11. Januar
+2017
 14. Dezember 2005
+21. Oktober
+2016
 4. Januar
 2006
 25. November 2006
@@ -2755,22 +2744,22 @@ Dschibuti
 24. November 2012
 25. Januar
 2007
+12. Dezember 2014
 27. Juni
 2010
 25. November 2006
-14. Dezember 2005
 
 35
 
-52
+AS 2009 5467, 2010 87, 2012 903, 2013 1269, 2014 1193 und 2017 2891.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
-AS 2009 5467, 2010 87, 2012 903, 2013 1269 und 2014 1193. Eine aktualisierte Fassung
-des Geltungsbereiches findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+51
 
 0.311.56
 
-Übereink. der Vereinten Nationen gegen Korruption
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -2780,6 +2769,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dschibuti
 Ecuador
 El Salvador*
 Estland
@@ -2788,14 +2778,17 @@ Fidschi
 Finnland
 Frankreich
 Gabun
+Gambia
 Georgien*
 Ghana
+Grenada*
 Griechenland*
 Guatemala
 Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien*
 Indonesien*
@@ -2819,11 +2812,9 @@ Kirgisistan
 Kiribati
 Kolumbien*
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
 
+20. April
+2005
 15. September 2005
 1. Juli
 2004
@@ -2838,9 +2829,13 @@ Kroatien
 2005
 1. Oktober
 2007
+8. Juli
+2015 B
 4. November 2008 B
 27. Juni
 2007
+1. April
+2015 B
 17. September 2008
 3. November 2006
 29. Mai
@@ -2849,6 +2844,7 @@ Kroatien
 16. April
 2008 B
 14. September 2009
+19. September 2016 B
 23. Mai
 2005
 9. Mai
@@ -2888,14 +2884,8 @@ Kroatien
 2006
 11. Oktober
 2012
-13. Juli
-2006 B
-23. September 2010 B
-27. März
-2008
-24. April
-2005
 
+14. Dezember 2005
 14. Dezember 2005
 14. Dezember 2005
 12. Mai
@@ -2908,9 +2898,13 @@ Kroatien
 14. Dezember 2005
 31. Oktober
 2007
+7. August
+2015
 4. Dezember 2008
 27. Juli
 2007
+1. Mai
+2015
 17. Oktober
 2008
 3. Dezember 2006
@@ -2922,6 +2916,8 @@ Kroatien
 2008
 14. Oktober
 2009
+19. Oktober
+2016
 14. Dezember 2005
 8. Juni
 2011
@@ -2958,19 +2954,12 @@ Kroatien
 2013
 26. November 2006
 10. November 2012
-12. August
-2006
-23. Oktober
-2010
-26. April
-2008
-14. Dezember 2005
 
-53
+52
 
 0.311.56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Korruption. Übereink. der Vereinten Nationen
 
 Vertragsstaaten
 
@@ -2980,6 +2969,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
+Kroatien
 Kuba*
 Kuwait*
 Laos*
@@ -3012,18 +3005,21 @@ Myanmar
 Namibia
 Nauru
 Nepal*
+Neuseeland b
 Nicaragua
-Niederlande** b
+Niederlande** c
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Niger
 Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan*
-Palau
 
+13. Juli
+2006 B
+23. September 2010 B
+27. März
+2008
+24. April
+2005
 9. Februar
 2007
 16. Februar
@@ -3077,11 +3073,19 @@ Palau
 2012 B
 29. März
 2011
+1. Dezember 2015
 15. Februar
 2006
 31. Oktober
 2006
 
+12. August
+2006
+23. Oktober
+2010
+26. April
+2008
+14. Dezember 2005
 11. März
 2007
 18. März
@@ -3137,6 +3141,7 @@ Palau
 2012
 28. April
 2011
+31. Dezember 2015
 17. März
 2006
 30. November 2006
@@ -3146,36 +3151,17 @@ Palau
 11. August
 2008 B
 14. Dezember 2004
-29. Juni
-2006
-9. Januar
-2014 B
-11. Januar
-2006
-31. August
-2007
-24. März
-2009 B
 
 10. Oktober
 2010
 10. September 2008
 14. Dezember 2005
-29. Juli
-2006
-8. Februar
-2014
-10. Februar
-2006
-30. September 2007
-23. April
-2009
 
-54
+53
 
 0.311.56
 
-Übereink. der Vereinten Nationen gegen Korruption
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -3185,6 +3171,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Norwegen
+Oman
+Österreich
+Pakistan*
+Palau
 Palästina
 Panama*
 Papua-Neuguinea
@@ -3214,6 +3205,8 @@ Spanien*
 Sri Lanka
 St. Lucia
 Südafrika*
+Sudan
+Südsudan
 Swasiland
 Tadschikistan
 Tansania
@@ -3221,14 +3214,17 @@ Thailand*
 Timor-Leste
 Togo
 Trinidad und Tobago
-Tschechische Republik
-Tunesien*
-Türkei
-Turkmenistan
-Uganda
-Ukraine
-Ungarn
 
+29. Juni
+2006
+9. Januar
+2014 B
+11. Januar
+2006
+31. August
+2007
+24. März
+2009 B
 2. April
 2014 B
 23. September 2005
@@ -3272,6 +3268,9 @@ Ungarn
 2004
 18. November 2011 B
 22. November 2004
+5. September 2014
+23. Januar
+2015 B
 24. September 2012
 25. September 2006 B
 25. Mai
@@ -3284,16 +3283,16 @@ Ungarn
 2005
 31. Mai
 2006
-29. November 2013
-23. September 2008
-9. November 2006
-28. März
-2005 B
-9. September 2004
-2. Dezember 2009
-19. April
-2005
 
+29. Juli
+2006
+8. Februar
+2014
+10. Februar
+2006
+30. September 2007
+23. April
+2009
 2. Mai
 2014
 14. Dezember 2005
@@ -3340,6 +3339,10 @@ Ungarn
 14. Dezember 2005
 18. Dezember 2011
 14. Dezember 2005
+5. Oktober
+2014
+22. Februar
+2015
 24. Oktober
 2012
 25. Oktober
@@ -3352,21 +3355,12 @@ Ungarn
 14. Dezember 2005
 30. Juni
 2006
-29. Dezember 2013
-23. Oktober
-2008
-9. Dezember 2006
-14. Dezember 2005
-14. Dezember 2005
-1. Januar
-2010
-14. Dezember 2005
 
-55
+54
 
 0.311.56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Korruption. Übereink. der Vereinten Nationen
 
 Vertragsstaaten
 
@@ -3376,6 +3370,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschechische Republik
+Tunesien*
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine*
+Ungarn
 Uruguay
 Usbekistan*
 Vanuatu
@@ -3391,6 +3393,16 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+29. November 2013
+23. September 2008
+9. November 2006
+28. März
+2005 B
+4. September 2015 B
+9. September 2004
+2. Dezember 2009
+19. April
+2005
 10. Januar
 2007
 29. Juli
@@ -3417,6 +3429,17 @@ Zypern
 23. Februar
 2009
 
+29. Dezember 2013
+23. Oktober
+2008
+9. Dezember 2006
+14. Dezember 2005
+4. Oktober
+2015
+14. Dezember 2005
+1. Januar
+2010
+14. Dezember 2005
 9. Februar
 2007
 28. August
@@ -3440,27 +3463,30 @@ Zypern
 25. März
 2009
 
-*
-**
-
-a
-b
-
-Vorbehalte und Erklärungen
-(Die Erklärungen der Vertragsstaaten gemäss Art. 6 Abs. 3, 44 Abs. 6 Bst. a und 46
-Abs. 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
-Einwendungen
+* Vorbehalte und Erklärungen.
+(Die Erklärungen der Vertragsstaaten gemäss Artikel 6 Absatz 3, 44 Absatz 6 Buchstabe a
+und 46 Absatz 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
+** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Die Konvention gilt nicht für die Färöer und Grönland.
-Für das Königreich in Europa.
+mit Ausnahme der Vorbehalte und Erklärungen jener der Schweiz. Die französischen und
+englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Das Übereinkommen gilt nicht für die Färöer und Grönland.
+b Das Übereinkommen gilt nicht für Tokelau.
+c Für das Königreich in Europa.
 
 Erklärungen der Schweiz
 Die Schweiz bestimmt folgende zentrale Behörde zur Entgegennahme der Rechtshilfeersuchen gemäss Artikel 46 Absatz 13 dieses Übereinkommens: Bundesamt für
 Justiz, CH-3003 Bern.
 In Anwendung von Artikel 46 Absatz 14 dieses Übereinkommens müssen die an die
 Schweiz gerichteten Rechtshilfeersuchen und die dazu gehörigen Dokumente von
+
+55
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 einer beglaubigten Übersetzung ins Deutsche, Französische oder Italienische begleitet sein, falls sie nicht in einer dieser Sprachen abgefasst sind.
 
 56

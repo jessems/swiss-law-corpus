@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convention des Nations Unies du 31 octobre 2003 contre la corruption"
 lang: "fr"
-version: "2014-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20140508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20140508-fr-pdf-a.pdf"
+version: "2017-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20170505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20170505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification déposé par la Suisse le 24 septembre 2009
 Entrée en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 8 mai 2014)
+(Etat le 5 mai 2017)
 
 Préambule
 Les Etats Parties à la présente Convention,
@@ -171,7 +171,6 @@ d)
 
 On entend par «biens» tous les types d’avoirs, corporels ou incorporels,
 meubles ou immeubles, tangibles ou intangibles, ainsi que les actes juridiques ou documents attestant la propriété de ces avoirs ou les droits y relatifs.
-
 3
 
 0.311.56
@@ -247,8 +246,8 @@ efficaces visant à prévenir la corruption.
 et mesures administratives pertinents en vue de déterminer s’ils sont adéquats pour
 prévenir et combattre la corruption.
 4. Les Etats Parties collaborent, selon qu’il convient et conformément aux principes
-fondamentaux de leur système juridique, entre eux et avec les organisations régionales et internationales compétentes pour la promotion et la mise au point des mesures
-visées dans le présent article. Dans le cadre de cette collaboration, ils peuvent participer à des programmes et projets internationaux visant à prévenir la corruption.
+fondamentaux de leur système juridique, entre eux et avec les organisations régionales et internationales compétentes pour la promotion et la mise au point des mesures visées dans le présent article. Dans le cadre de cette collaboration, ils peuvent
+participer à des programmes et projets internationaux visant à prévenir la corruption.
 Art. 6
 
 Organe ou organes de prévention de la corruption
@@ -276,17 +275,19 @@ exercer leurs fonctions, devraient leur être fournis.
 Nations Unies le nom et l’adresse de l’autorité ou des autorités susceptibles d’aider
 d’autres Etats Parties à mettre au point et à appliquer des mesures spécifiques de
 prévention de la corruption.
+Art. 7
+
+Secteur public
+
+1. Chaque Etat Partie s’efforce, s’il y a lieu et conformément aux principes fondamentaux de son système juridique, d’adopter, de maintenir et de renforcer des sys-
 
 5
 
 0.311.56
-Art. 7
 
 Répression de certains délits
 
-Secteur public
-
-1. Chaque Etat Partie s’efforce, s’il y a lieu et conformément aux principes fondamentaux de son système juridique, d’adopter, de maintenir et de renforcer des systèmes de recrutement, d’embauchage, de fidélisation, de promotion et de retraite des
+tèmes de recrutement, d’embauchage, de fidélisation, de promotion et de retraite des
 fonctionnaires et, s’il y a lieu, des autres agents publics non élus, qui:
 a)
 
@@ -307,7 +308,8 @@ d)
 favorisent l’offre de programmes d’éducation et de formation qui leur permettent de s’acquitter de leurs fonctions de manière correcte, honorable et
 adéquate et les fassent bénéficier d’une formation spécialisée appropriée qui
 les sensibilise davantage aux risques de corruption inhérents à l’exercice de
-leurs fonctions. Ces programmes peuvent faire référence aux codes ou normes de conduite applicables.
+leurs fonctions. Ces programmes peuvent faire référence aux codes ou
+normes de conduite applicables.
 
 2. Chaque Etat Partie envisage aussi d’adopter des mesures législatives et administratives appropriées, compatibles avec les objectifs de la présente Convention et
 conformes aux principes fondamentaux de son droit interne, afin d’arrêter des critères pour la candidature et l’élection à un mandat public.
@@ -331,14 +333,14 @@ pour l’exercice correct, honorable et adéquat des fonctions publiques.
 3. Aux fins de l’application des dispositions du présent article, chaque Etat Partie
 prend acte, s’il y a lieu et conformément aux principes fondamentaux de son
 système juridique, des initiatives pertinentes d’organisations régionales, interrégionales et multilatérales, telles que le Code international de conduite des agents de la
+fonction publique annexé à la résolution 51/59 de l’Assemblée générale en date du
+12 décembre 1996.
 6
 
 Corruption. Conv. des Nations Unies
 
 0.311.56
 
-fonction publique annexé à la résolution 51/59 de l’Assemblée générale en date du
-12 décembre 1996.
 4. Chaque Etat Partie envisage aussi, conformément aux principes fondamentaux de
 son droit interne, de mettre en place des mesures et des systèmes de nature à faciliter
 le signalement par les agents publics aux autorités compétentes des actes de corruption dont ils ont connaissance dans l’exercice de leurs fonctions.
@@ -355,7 +357,8 @@ Passation des marchés publics et gestion des finances publiques
 
 1. Chaque Etat Partie prend, conformément aux principes fondamentaux de son
 système juridique, les mesures nécessaires pour mettre en place des systèmes appropriés de passation des marchés publics qui soient fondés sur la transparence, la
-concurrence et des critères objectifs pour la prise des décisions et qui soient efficaces, entre autres, pour prévenir la corruption. Ces systèmes, pour l’application desquels des valeurs seuils peuvent être prises en compte, prévoient notamment:
+concurrence et des critères objectifs pour la prise des décisions et qui soient efficaces, entre autres, pour prévenir la corruption. Ces systèmes, pour l’application
+desquels des valeurs seuils peuvent être prises en compte, prévoient notamment:
 a)
 
 La diffusion publique d’informations concernant les procédures de passation
@@ -386,16 +389,16 @@ e)
 S’il y a lieu, des mesures pour réglementer les questions touchant les personnels chargés de la passation des marchés, telles que l’exigence d’une
 déclaration d’intérêt pour certains marchés publics, des procédures de sélection desdits personnels et des exigences en matière de formation.
 
+2. Chaque Etat Partie prend, conformément aux principes fondamentaux de son
+système juridique, des mesures appropriées pour promouvoir la transparence et la
+responsabilité dans la gestion des finances publiques. Ces mesures comprennent
+notamment:
 7
 
 0.311.56
 
 Répression de certains délits
 
-2. Chaque Etat Partie prend, conformément aux principes fondamentaux de son
-système juridique, des mesures appropriées pour promouvoir la transparence et la
-responsabilité dans la gestion des finances publiques. Ces mesures comprennent
-notamment:
 a)
 
 des procédures d’adoption du budget national;
@@ -457,6 +460,7 @@ mesures peuvent comprendre des règles concernant leur comportement.
 présent article peuvent être instituées et appliquées au sein des services de poursuite
 dans les Etats Parties où ceux-ci forment un corps distinct mais jouissent d’une
 indépendance semblable à celle des juges.
+
 8
 
 Corruption. Conv. des Nations Unies
@@ -483,10 +487,7 @@ b)
 la promotion de l’élaboration de normes et procédures visant à préserver
 l’intégrité des entités privées concernées, y compris de codes de conduite
 pour que les entreprises et toutes les professions concernées exercent leurs
-activités de manière correcte, honorable et adéquate, pour prévenir les
-conflits d’intérêts et pour encourager l’application de bonnes pratiques
-commerciales par les entreprises entre elles ainsi que dans leurs relations
-contractuelles avec l’Etat;
+activités de manière correcte, honorable et adéquate, pour prévenir les conflits d’intérêts et pour encourager l’application de bonnes pratiques commerciales par les entreprises entre elles ainsi que dans leurs relations contractuelles avec l’Etat;
 
 c)
 
@@ -605,7 +606,9 @@ Mesures visant à prévenir le blanchiment d’argent
 1. Chaque Etat Partie:
 a)
 
-institue un régime interne complet de réglementation et de contrôle des banques et institutions financières non bancaires, y compris des personnes physiques ou morales qui fournissent des services formels ou informels de
+institue un régime interne complet de réglementation et de contrôle des
+banques et institutions financières non bancaires, y compris des personnes
+physiques ou morales qui fournissent des services formels ou informels de
 transmission de fonds ou de valeurs ainsi que, s’il y a lieu, des autres entités
 particulièrement exposées au blanchiment d’argent, dans les limites de sa
 compétence, afin de décourager et de détecter toutes formes de blanchiment
@@ -617,10 +620,10 @@ s’assure, sans préjudice de l’art. 46 de la présente Convention, que les a
 autres chargées de la lutte contre le blanchiment d’argent (y compris, dans
 les cas où son droit interne le prévoit, les autorités judiciaires) sont en mesure de coopérer et d’échanger des informations aux niveaux national et international, dans les conditions définies par son droit interne et, à cette fin,
 envisage la création d’un service de renseignement financier faisant office
-de centre national de collecte, d’analyse et de diffusion d’informations
-concernant d’éventuelles opérations de blanchiment d’argent.
+de centre national de collecte, d’analyse et de diffusion d’informations concernant d’éventuelles opérations de blanchiment d’argent.
 
-2. Les Etats Parties envisagent de mettre en œuvre des mesures réalisables de détection et de surveillance du mouvement transfrontière d’espèces et de titres négociables appropriés, sous réserve de garanties permettant d’assurer une utilisation correcte des informations et sans entraver d’aucune façon la circulation des capitaux
+2. Les Etats Parties envisagent de mettre en œuvre des mesures réalisables de détection et de surveillance du mouvement transfrontière d’espèces et de titres négociables appropriés, sous réserve de garanties permettant d’assurer une utilisation
+correcte des informations et sans entraver d’aucune façon la circulation des capitaux
 licites. Il peut être notamment fait obligation aux particuliers et aux entreprises de
 signaler les transferts transfrontières de quantités importantes d’espèces et de titres
 négociables appropriés.
@@ -645,15 +648,14 @@ accompagnés d’informations complètes sur le donneur d’ordre.
 du présent article, et sans préjudice de tout autre article de la présente Convention,
 les Etats Parties sont invités à s’inspirer des initiatives pertinentes prises par les
 organisations régionales, interrégionales et multilatérales pour lutter contre le blanchiment d’argent.
-
+5. Les Etats Parties s’efforcent de développer et de promouvoir la coopération
+mondiale, régionale, sous-régionale et bilatérale entre les autorités judiciaires, les
 11
 
 0.311.56
 
 Répression de certains délits
 
-5. Les Etats Parties s’efforcent de développer et de promouvoir la coopération
-mondiale, régionale, sous-régionale et bilatérale entre les autorités judiciaires, les
 services de détection et de répression et les autorités de réglementation financière en
 vue de lutter contre le blanchiment d’argent.
 
@@ -693,20 +695,20 @@ organisation internationale publique, de solliciter ou d’accepter, directement
 indirectement, un avantage indu, pour lui-même ou pour une autre personne ou
 entité, afin d’accomplir ou de s’abstenir d’accomplir un acte dans l’exercice de ses
 fonctions officielles.
-
-12
-
-Corruption. Conv. des Nations Unies
-
 Art. 17
-
-0.311.56
 
 Soustraction, détournement ou autre usage illicite
 de biens par un agent public
 
 Chaque Etat Partie adopte les mesures législatives et autres nécessaires pour conférer le caractère d’infraction pénale, lorsque les actes ont été commis intentionnellement, à la soustraction, au détournement ou à un autre usage illicite, par un agent
 public, à son profit ou au profit d’une autre personne ou entité, de tous biens, de tous
+
+12
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 fonds ou valeurs publics ou privés ou de toute autre chose de valeur qui lui ont été
 remis à raison de ses fonctions.
 Art. 18
@@ -747,13 +749,7 @@ Enrichissement illicite
 Sous réserve de sa constitution et des principes fondamentaux de son système juridique, chaque Etat Partie envisage d’adopter les mesures législatives et autres nécessaires pour conférer le caractère d’infraction pénale, lorsque l’acte a été commis
 intentionnellement, à l’enrichissement illicite, c’est-à-dire une augmentation substantielle du patrimoine d’un agent public que celui-ci ne peut raisonnablement
 justifier par rapport à ses revenus légitimes.
-
-13
-
-0.311.56
 Art. 21
-
-Répression de certains délits
 
 Corruption dans le secteur privé
 
@@ -763,9 +759,15 @@ a)
 
 au fait de promettre, d’offrir ou d’accorder, directement ou indirectement, un
 avantage indu à toute personne qui dirige une entité du secteur privé ou travaille pour une telle entité, en quelque qualité que ce soit, pour elle-même ou
+
+13
+
+0.311.56
+
+Répression de certains délits
+
 pour une autre personne, afin que, en violation de ses devoirs, elle
 accomplisse ou s’abstienne d’accomplir un acte;
-
 b)
 
 au fait, pour toute personne qui dirige une entité du secteur privé ou travaille
@@ -799,12 +801,9 @@ ii)
 
 b)
 
-14
-
 à la conversion ou au transfert de biens dont celui qui s’y livre sait
 qu’ils sont le produit du crime, dans le but de dissimuler ou de déguiser
-l’origine illicite desdits biens ou d’aider toute personne qui est impliquée dans la commission de l’infraction principale à échapper aux
-conséquences juridiques de ses actes,
+l’origine illicite desdits biens ou d’aider toute personne qui est impliquée dans la commission de l’infraction principale à échapper aux conséquences juridiques de ses actes,
 à la dissimulation ou au déguisement de la nature véritable, de l’origine,
 de l’emplacement, de la disposition, du mouvement ou de la propriété
 de biens ou de droits y relatifs dont l’auteur sait qu’ils sont le produit du
@@ -815,17 +814,19 @@ i) à l’acquisition, à la détention ou à l’utilisation de biens dont celu
 les acquiert, les détient ou les utilise sait, au moment où il les reçoit,
 qu’ils sont le produit du crime,
 ii) à la participation à l’une des infractions établies conformément au présent article ou à toute association, entente, tentative ou complicité par
+fourniture d’une assistance, d’une aide ou de conseils en vue de sa
+commission.
+
+2. Aux fins de l’application du par. 1 du présent article:
+a)
+
+14
+
+chaque Etat Partie s’efforce d’appliquer le par. 1 du présent article à l’éventail le plus large d’infractions principales;
 
 Corruption. Conv. des Nations Unies
 
 0.311.56
-
-fourniture d’une assistance, d’une aide ou de conseils en vue de sa
-commission.
-2. Aux fins de l’application du par. 1 du présent article:
-a)
-
-chaque Etat Partie s’efforce d’appliquer le par. 1 du présent article à l’éventail le plus large d’infractions principales;
 
 b)
 
@@ -874,20 +875,21 @@ au fait de recourir à la force physique, à des menaces ou à l’intimidation 
 de promettre, d’offrir ou d’accorder un avantage indu pour obtenir un faux
 témoignage ou empêcher un témoignage ou la présentation d’éléments de
 preuve dans une procédure en rapport avec la commission d’infractions établies conformément à la présente Convention;
-15
 
-0.311.56
 b)
-
-Art. 26
-
-Répression de certains délits
 
 au fait de recourir à la force physique, à des menaces ou à l’intimidation
 pour empêcher un agent de la justice ou un agent des services de détection et
 de répression d’exercer les devoirs de leur charge en rapport avec la commission d’infractions établies conformément à la présente Convention. Rien
 dans le présent alinéa ne porte atteinte au droit des Etats Parties de disposer
 d’une législation destinée à protéger d’autres catégories d’agents publics.
+15
+
+0.311.56
+Art. 26
+
+Répression de certains délits
+
 Responsabilité des personnes morales
 
 1. Chaque Etat Partie adopte les mesures nécessaires, conformément à ses principes
@@ -909,8 +911,7 @@ conférer le caractère d’infraction pénale, conformément à son droit inter
 de participer à quelque titre que ce soit, par exemple comme complice, autre assistant ou instigateur, à une infraction établie conformément à la présente Convention.
 2. Chaque Etat Partie peut adopter les mesures législatives et autres nécessaires
 pour conférer le caractère d’infraction pénale, conformément à son droit interne, au
-fait de tenter de commettre une infraction établie conformément à la présente
-Convention.
+fait de tenter de commettre une infraction établie conformément à la présente Convention.
 3. Chaque Etat Partie peut adopter les mesures législatives et autres nécessaires
 pour conférer le caractère d’infraction pénale, conformément à son droit interne, au
 fait de préparer une infraction établie conformément à la présente Convention.
@@ -922,14 +923,7 @@ d’une infraction
 La connaissance, l’intention ou la motivation nécessaires en tant qu’éléments d’une
 infraction établie conformément à la présente Convention peuvent être déduites de
 circonstances factuelles objectives.
-
-16
-
-Corruption. Conv. des Nations Unies
-
 Art. 29
-
-0.311.56
 
 Prescription
 
@@ -937,7 +931,14 @@ Lorsqu’il y a lieu, chaque Etat Partie fixe, dans le cadre de son droit intern
 délai de prescription dans lequel des poursuites peuvent être engagées du chef d’une
 des infractions établies conformément à la présente Convention et fixe un délai plus
 long ou suspend la prescription lorsque l’auteur présumé de l’infraction s’est soustrait à la justice.
+
+16
+
+Corruption. Conv. des Nations Unies
+
 Art. 30
+
+0.311.56
 
 Poursuites judiciaires, jugement et sanctions
 
@@ -947,13 +948,11 @@ cette infraction.
 2. Chaque Etat Partie prend les mesures nécessaires pour établir ou maintenir,
 conformément à son système juridique et à ses principes constitutionnels, un équilibre approprié entre toutes immunités ou tous privilèges de juridiction accordés à
 ses agents publics dans l’exercice de leurs fonctions, et la possibilité, si nécessaire,
-de rechercher, de poursuivre et de juger effectivement les infractions établies
-conformément à la présente Convention.
+de rechercher, de poursuivre et de juger effectivement les infractions établies conformément à la présente Convention.
 3. Chaque Etat Partie s’efforce de faire en sorte que tout pouvoir judiciaire discrétionnaire conféré par son droit interne et afférent aux poursuites judiciaires engagées
-contre des personnes pour des infractions établies conformément à la présente
-Convention soit exercé de façon à optimiser l’efficacité des mesures de détection et
-de répression de ces infractions, compte dûment tenu de la nécessité d’exercer un
-effet dissuasif en ce qui concerne leur commission.
+contre des personnes pour des infractions établies conformément à la présente Convention soit exercé de façon à optimiser l’efficacité des mesures de détection et de
+répression de ces infractions, compte dûment tenu de la nécessité d’exercer un effet
+dissuasif en ce qui concerne leur commission.
 4. S’agissant d’infractions établies conformément à la présente Convention, chaque
 Etat Partie prend des mesures appropriées, conformément à son droit interne et
 compte dûment tenu des droits de la défense, pour faire en sorte que les conditions
@@ -973,13 +972,6 @@ d’établir des procédures permettant de déchoir, par décision de justice ou
 autre moyen approprié, pour une durée fixée par son droit interne, les personnes
 reconnues coupables d’infractions établies conformément à la présente Convention
 du droit:
-
-17
-
-0.311.56
-
-Répression de certains délits
-
 a)
 
 d’exercer une fonction publique; et
@@ -992,6 +984,12 @@ d’exercer une fonction dans une entreprise dont l’Etat est totalement ou par
 disciplinaires par les autorités compétentes à l’encontre des fonctionnaires.
 9. Aucune disposition de la présente Convention ne porte atteinte au principe selon
 lequel la définition des infractions établies conformément à celle-ci et des moyens
+17
+
+0.311.56
+
+Répression de certains délits
+
 juridiques de défense applicables ou autres principes juridiques régissant la légalité
 des incriminations relève exclusivement du droit interne d’un Etat Partie et selon
 lequel lesdites infractions sont poursuivies et punies conformément à ce droit.
@@ -1030,17 +1028,18 @@ et dans la même mesure que le produit du crime.
 Partie habilite ses tribunaux ou autres autorités compétentes à ordonner la production ou la saisie de documents bancaires, financiers ou commerciaux. Un Etat Partie
 ne peut invoquer le secret bancaire pour refuser de donner effet aux dispositions du
 présent paragraphe.
+8. Les Etats Parties peuvent envisager d’exiger que l’auteur d’une infraction établisse l’origine licite du produit présumé du crime ou d’autres biens confiscables,
+dans la mesure où cette exigence est conforme aux principes fondamentaux de leur
+droit interne et à la nature des procédures judiciaires et autres.
+9. L’interprétation des dispositions du présent article ne doit en aucun cas porter
+atteinte aux droits des tiers de bonne foi.
+
 18
 
 Corruption. Conv. des Nations Unies
 
 0.311.56
 
-8. Les Etats Parties peuvent envisager d’exiger que l’auteur d’une infraction établisse l’origine licite du produit présumé du crime ou d’autres biens confiscables, dans
-la mesure où cette exigence est conforme aux principes fondamentaux de leur droit
-interne et à la nature des procédures judiciaires et autres.
-9. L’interprétation des dispositions du présent article ne doit en aucun cas porter
-atteinte aux droits des tiers de bonne foi.
 10. Aucune disposition du présent article ne porte atteinte au principe selon lequel
 les mesures qui y sont visées sont définies et exécutées conformément aux dispositions du droit interne de chaque Etat Partie et sous réserve de celles-ci.
 Art. 32
@@ -1058,9 +1057,8 @@ a)
 
 à établir, pour la protection physique de ces personnes, des procédures visant
 notamment, selon les besoins et dans la mesure du possible, à leur fournir un
-nouveau domicile et à permettre, s’il y a lieu, que les renseignements
-concernant leur identité et le lieu où elles se trouvent ne soient pas divulgués
-ou que leur divulgation soit limitée;
+nouveau domicile et à permettre, s’il y a lieu, que les renseignements concernant leur identité et le lieu où elles se trouvent ne soient pas divulgués ou
+que leur divulgation soit limitée;
 
 b)
 
@@ -1083,13 +1081,6 @@ Protection des personnes qui communiquent des informations
 Chaque Etat Partie envisage d’incorporer dans son système juridique interne des
 mesures appropriées pour assurer la protection contre tout traitement injustifié de
 toute personne qui signale aux autorités compétentes, de bonne foi et sur la base de
-
-19
-
-0.311.56
-
-Répression de certains délits
-
 soupçons raisonnables, tous faits concernant les infractions établies conformément à
 la présente Convention.
 Art. 34
@@ -1099,6 +1090,12 @@ Conséquences d’actes de corruption
 Compte dûment tenu des droits des tiers acquis de bonne foi, chaque Etat Partie
 prend, conformément aux principes fondamentaux de son droit interne, des mesures
 pour s’attaquer aux conséquences de la corruption. Dans cette perspective, les Etats
+19
+
+0.311.56
+
+Répression de certains délits
+
 Parties peuvent considérer la corruption comme un facteur pertinent dans une procédure judiciaire pour décider l’annulation ou la rescision d’un contrat, le retrait d’une
 concession ou de tout autre acte juridique analogue ou prendre toute autre mesure
 corrective.
@@ -1137,12 +1134,6 @@ d’alléger la peine dont est passible un prévenu qui coopère de manière sub
 présente Convention.
 3. Chaque Etat Partie envisage de prévoir la possibilité, conformément aux principes fondamentaux de son droit interne, d’accorder l’immunité de poursuites à une
 personne qui coopère de manière substantielle à l’enquête ou aux poursuites relatives à une infraction établie conformément à la présente Convention.
-20
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 4. La protection de ces personnes est assurée, mutatis mutandis, comme le prévoit
 l’art. 32 de la présente Convention.
 5. Lorsqu’une personne qui est visée au par. 1 du présent article et se trouve dans un
@@ -1150,7 +1141,13 @@ Etat Partie peut apporter une coopération substantielle aux autorités compéte
 d’un autre Etat Partie, les Etats Parties concernés peuvent envisager de conclure des
 accords ou arrangements, conformément à leur droit interne, concernant l’éventuel
 octroi par l’autre Etat Partie du traitement décrit aux par. 2 et 3 du présent article.
+20
+
+Corruption. Conv. des Nations Unies
+
 Art. 38
+
+0.311.56
 
 Coopération entre autorités nationales
 
@@ -1173,10 +1170,10 @@ Coopération entre autorités nationales et secteur privé
 
 1. Chaque Etat Partie prend les mesures nécessaires pour encourager, conformément
 à son droit interne, la coopération entre les autorités nationales chargées des enquêtes et des poursuites et des entités du secteur privé, en particulier les institutions
-financières, sur des questions concernant la commission d’infractions établies
-conformément à la présente Convention.
-2. Chaque Etat Partie envisage d’encourager ses ressortissants et les autres personnes ayant leur résidence habituelle sur son territoire à signaler aux autorités nationales chargées des enquêtes et des poursuites la commission d’une infraction établie
-conformément à la présente Convention.
+financières, sur des questions concernant la commission d’infractions établies conformément à la présente Convention.
+2. Chaque Etat Partie envisage d’encourager ses ressortissants et les autres personnes ayant leur résidence habituelle sur son territoire à signaler aux autorités
+nationales chargées des enquêtes et des poursuites la commission d’une infraction
+établie conformément à la présente Convention.
 Art. 40
 
 Secret bancaire
@@ -1189,17 +1186,9 @@ Art. 41
 Antécédents judiciaires
 
 Chaque Etat Partie peut adopter les mesures législatives ou autres nécessaires pour
-tenir compte, dans les conditions et aux fins qu’il juge appropriées, de toute
-condamnation dont l’auteur présumé d’une infraction aurait antérieurement fait
-l’objet dans un autre Etat, afin d’utiliser cette information dans le cadre d’une pro-
-
-21
-
-0.311.56
-
-Répression de certains délits
-
-cédure pénale relative à une infraction établie conformément à la présente Convention.
+tenir compte, dans les conditions et aux fins qu’il juge appropriées, de toute condamnation dont l’auteur présumé d’une infraction aurait antérieurement fait l’objet
+dans un autre Etat, afin d’utiliser cette information dans le cadre d’une procédure
+pénale relative à une infraction établie conformément à la présente Convention.
 Art. 42
 
 Compétence
@@ -1211,7 +1200,12 @@ a)
 
 lorsque l’infraction est commise sur son territoire; ou
 
+21
+
+0.311.56
 b)
+
+Répression de certains délits
 
 lorsque l’infraction est commise à bord d’un navire qui bat son pavillon ou à
 bord d’un aéronef immatriculé conformément à son droit interne au moment
@@ -1253,17 +1247,10 @@ une enquête ou ont engagé des poursuites ou une procédure judiciaire concerna
 même acte, les autorités compétentes de ces Etats Parties se consultent, selon qu’il
 convient, pour coordonner leurs actions.
 6. Sans préjudice des normes du droit international général, la présente Convention
-n’exclut pas l’exercice de toute compétence pénale établie par un Etat Partie
-conformément à son droit interne.
-
-22
-
-Corruption. Conv. des Nations Unies
+n’exclut pas l’exercice de toute compétence pénale établie par un Etat Partie conformément à son droit interne.
 
 Chapitre IV
 Art. 43
-
-0.311.56
 
 Coopération internationale
 Coopération internationale
@@ -1273,6 +1260,13 @@ la présente Convention. Lorsqu’il y a lieu et conformément à leur système 
 interne, les Etats Parties envisagent de se prêter mutuellement assistance dans les
 enquêtes et les procédures concernant des affaires civiles et administratives relatives
 à la corruption.
+
+22
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 2. En matière de coopération internationale, chaque fois que la double incrimination
 est considérée comme une condition, celle-ci est réputée remplie, que la législation
 de l’Etat Partie requis qualifie ou désigne ou non l’infraction de la même manière
@@ -1307,24 +1301,23 @@ demande d’extradition d’un Etat Partie avec lequel il n’a pas conclu parei
 peut considérer la présente Convention comme la base légale de l’extradition pour
 les infractions auxquelles le présent article s’applique.
 6. Un Etat Partie qui subordonne l’extradition à l’existence d’un traité:
-23
-
-0.311.56
-
-Répression de certains délits
-
 a)
 
 au moment du dépôt de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion à la présente Convention, indique au Secrétaire
-général de l’Organisation des Nations Unies s’il considère la présente
-Convention comme la base légale pour coopérer en matière d’extradition
-avec d’autres Etats Parties; et
+général de l’Organisation des Nations Unies s’il considère la présente Convention comme la base légale pour coopérer en matière d’extradition avec
+d’autres Etats Parties; et
 
 b)
 
 s’il ne considère pas la présente Convention comme la base légale pour coopérer en matière d’extradition, s’efforce, s’il y a lieu, de conclure des traités
 d’extradition avec d’autres Etats Parties afin d’appliquer le présent article.
+
+23
+
+0.311.56
+
+Répression de certains délits
 
 7. Les Etats Parties qui ne subordonnent pas l’extradition à l’existence d’un traité
 reconnaissent entre eux aux infractions auxquelles le présent article s’applique le
@@ -1355,19 +1348,20 @@ conditions qu’ils peuvent juger appropriées, cette extradition ou remise cond
 présent article.
 13. Si l’extradition, demandée aux fins d’exécution d’une peine, est refusée parce
 que la personne faisant l’objet de cette demande est un ressortissant de l’Etat Partie
-requis, celui-ci, si son droit interne le lui permet, en conformité avec les prescrip24
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
-tions de ce droit et à la demande de l’Etat Partie requérant, envisage de faire exécuter lui-même la peine prononcée conformément au droit interne de l’Etat Partie
+requis, celui-ci, si son droit interne le lui permet, en conformité avec les prescriptions de ce droit et à la demande de l’Etat Partie requérant, envisage de faire exécuter lui-même la peine prononcée conformément au droit interne de l’Etat Partie
 requérant, ou le reliquat de cette peine.
 14. Toute personne faisant l’objet de poursuites en raison de l’une quelconque des
 infractions auxquelles le présent article s’applique se voit garantir un traitement
 équitable à tous les stades de la procédure, y compris la jouissance de tous les droits
 et de toutes les garanties prévus par le droit interne de l’Etat Partie sur le territoire
 duquel elle se trouve.
+
+24
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 15. Aucune disposition de la présente Convention ne doit être interprétée comme
 faisant obligation à l’Etat Partie requis d’extrader s’il a de sérieuses raisons de
 penser que la demande a été présentée aux fins de poursuivre ou de punir une personne en raison de son sexe, de sa race, de sa religion, de sa nationalité, de son
@@ -1407,11 +1401,6 @@ recueillir des témoignages ou des dépositions;
 b)
 
 signifier des actes judiciaires;
-25
-
-0.311.56
-
-Répression de certains délits
 
 c)
 
@@ -1431,6 +1420,11 @@ f)
 fournir des originaux ou des copies certifiées conformes de documents et
 dossiers pertinents, y compris des documents administratifs, bancaires,
 financiers ou commerciaux et des documents de société;
+25
+
+0.311.56
+
+Répression de certains délits
 
 g)
 
@@ -1455,10 +1449,10 @@ k)
 recouvrer des avoirs, conformément aux dispositions du chapitre V de la
 présente Convention.
 
-4. Sans préjudice du droit interne, les autorités compétentes d’un Etat Partie peuvent, sans demande préalable, communiquer des informations concernant des affaires pénales à une autorité compétente d’un autre Etat Partie, si elles pensent que ces
-informations pourraient aider celle-ci à entreprendre ou à mener à bien des enquêtes
-et des poursuites pénales, ou amener ce dernier Etat Partie à formuler une demande
-en vertu de la présente Convention.
+4. Sans préjudice du droit interne, les autorités compétentes d’un Etat Partie peuvent, sans demande préalable, communiquer des informations concernant des affaires pénales à une autorité compétente d’un autre Etat Partie, si elles pensent que
+ces informations pourraient aider celle-ci à entreprendre ou à mener à bien des
+enquêtes et des poursuites pénales, ou amener ce dernier Etat Partie à formuler une
+demande en vertu de la présente Convention.
 5. La communication d’informations conformément au par. 4 du présent article se
 fait sans préjudice des enquêtes et poursuites pénales dans l’Etat dont les autorités
 compétentes fournissent les informations. Les autorités compétentes qui reçoivent
@@ -1476,21 +1470,20 @@ partiellement, l’entraide judiciaire.
 traité d’entraide judiciaire. Si lesdits Etats Parties sont liés par un tel traité, les
 dispositions correspondantes de ce traité sont applicables, à moins que les Etats
 Parties ne conviennent d’appliquer à leur place les dispositions des par. 9 à 29 du
-
-26
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 présent article. Les Etats Parties sont vivement encouragés à appliquer ces paragraphes s’ils facilitent la coopération.
 8. Les Etats Parties ne peuvent invoquer le secret bancaire pour refuser l’entraide
 judiciaire prévue au présent article:
 9. a)
 
+26
+
 lorsqu’en application du présent article il répond à une demande d’aide en
 l’absence de double incrimination, un Etat Partie requis tient compte de
 l’objet de la présente Convention tel qu’énoncé à l’article premier;
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
 
 b)
 
@@ -1546,12 +1539,6 @@ il est tenu compte de la période que la personne a passée en détention dans
 l’Etat Partie vers lequel elle a été transférée aux fins du décompte de la peine
 à purger dans l’Etat Partie à partir duquel elle a été transférée.
 
-27
-
-0.311.56
-
-Répression de certains délits
-
 12. A moins que l’Etat Partie à partir duquel une personne doit être transférée en
 vertu des par. 10 et 11 du présent article ne donne son accord, ladite personne, quelle
 que soit sa nationalité, n’est pas poursuivie, détenue, punie ni soumise à d’autres
@@ -1561,6 +1548,12 @@ départ du territoire de l’Etat Partie à partir duquel elle a été transfér
 13. Chaque Etat Partie désigne une autorité centrale qui a la responsabilité et le
 pouvoir de recevoir les demandes d’entraide judiciaire et, soit de les exécuter, soit de
 les transmettre aux autorités compétentes pour exécution. Si un Etat Partie a une
+27
+
+0.311.56
+
+Répression de certains délits
+
 région ou un territoire spécial doté d’un système d’entraide judiciaire différent, il
 peut désigner une autorité centrale distincte qui aura la même fonction pour ladite
 région ou ledit territoire. Les autorités centrales assurent l’exécution ou la transmission rapide et en bonne et due forme des demandes reçues. Si l’autorité centrale
@@ -1578,12 +1571,9 @@ diplomatique et, en cas d’urgence, si les Etats Parties en conviennent, par l�
 pouvant produire un document écrit, dans une langue acceptable pour l’Etat Partie
 requis, dans des conditions permettant audit Etat Partie d’en établir l’authenticité. La
 ou les langues acceptables pour chaque Etat Partie sont notifiées au Secrétaire général de l’Organisation des Nations Unies au moment où ledit Etat Partie dépose son
-instrument de ratification, d’acceptation ou d’approbation ou d’adhésion à la présente Convention. En cas d’urgence et si les Etats Parties en conviennent, les demandes
-peuvent être faites oralement mais doivent être confirmées sans délai par écrit.
+instrument de ratification, d’acceptation ou d’approbation ou d’adhésion à la présente Convention. En cas d’urgence et si les Etats Parties en conviennent, les demandes peuvent être faites oralement mais doivent être confirmées sans délai par
+écrit.
 15. Une demande d’entraide judiciaire doit contenir les renseignements suivants:
-
-28
-
 a)
 
 la désignation de l’autorité dont émane la demande;
@@ -1612,10 +1602,6 @@ f)
 le but dans lequel le témoignage, les informations ou les mesures sont
 demandés.
 
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 16. L’Etat Partie requis peut demander un complément d’information lorsque cela
 apparaît nécessaire pour exécuter la demande conformément à son droit interne ou
 lorsque cela peut en faciliter l’exécution.
@@ -1623,6 +1609,12 @@ lorsque cela peut en faciliter l’exécution.
 requis et, dans la mesure où cela ne contrevient pas au droit interne de l’Etat Partie
 requis et lorsque cela est possible, conformément aux procédures spécifiées dans la
 demande.
+28
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 18. Lorsque cela est possible et conforme aux principes fondamentaux du droit
 interne, si une personne qui se trouve sur le territoire d’un Etat Partie doit être
 entendue comme témoin ou comme expert par les autorités judiciaires d’un autre
@@ -1662,18 +1654,11 @@ dans le cadre de sa propre compétence;
 
 d)
 
-au cas où il serait contraire au système juridique de l’Etat Partie requis
-concernant l’entraide judiciaire d’accepter la demande.
+au cas où il serait contraire au système juridique de l’Etat Partie requis concernant l’entraide judiciaire d’accepter la demande.
 
 22. Les Etats Parties ne peuvent refuser une demande d’entraide judiciaire au seul
 motif que l’infraction est considérée comme touchant aussi à des questions fiscales.
 23. Tout refus d’entraide judiciaire doit être motivé.
-29
-
-0.311.56
-
-Répression de certains délits
-
 24. L’Etat Partie requis exécute la demande d’entraide judiciaire aussi promptement
 que possible et tient compte dans toute la mesure possible de tous délais suggérés
 par l’Etat Partie requérant et qui sont motivés, de préférence dans la demande.
@@ -1681,6 +1666,12 @@ L’Etat Partie requérant peut présenter des demandes raisonnables d’informa
 l’état d’avancement des mesures prises par l’Etat Partie requis pour faire droit à sa
 demande. L’Etat Partie requis répond aux demandes raisonnables de l’Etat Partie
 requérant concernant les progrès réalisés dans l’exécution de la demande. Quand
+29
+
+0.311.56
+
+Répression de certains délits
+
 l’entraide demandée n’est plus nécessaire, l’Etat Partie requérant en informe promptement l’Etat Partie requis.
 25. L’entraide judiciaire peut être différée par l’Etat Partie requis au motif qu’elle
 entraverait une enquête, des poursuites ou une procédure judiciaire en cours.
@@ -1708,9 +1699,6 @@ ultérieurement nécessaires pour exécuter la demande, les Etats Parties se con
 pour fixer les conditions selon lesquelles la demande sera exécutée, ainsi que la
 manière dont les frais seront assumés.
 29. L’Etat Partie requis:
-
-30
-
 a)
 
 fournit à l’Etat Partie requérant copie des dossiers, documents ou renseignements administratifs en sa possession et auxquels, en vertu de son droit
@@ -1723,10 +1711,6 @@ aux conditions qu’il estime appropriées, copie de tous dossiers, documents
 ou renseignements administratifs en sa possession et auxquels, en vertu de
 son droit interne, le public n’a pas accès.
 
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 30. Les Etats Parties envisagent, s’il y a lieu, la possibilité de conclure des accords
 ou des arrangements bilatéraux ou multilatéraux qui servent les objectifs du présent
 article, mettent en pratique ses dispositions ou les renforcent.
@@ -1735,6 +1719,12 @@ Art. 47
 Transfert des procédures pénales
 
 Les Etats Parties envisagent la possibilité de se transférer mutuellement les procédures relatives à la poursuite d’une infraction établie conformément à la présente
+30
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 Convention dans les cas où ce transfert est jugé nécessaire dans l’intérêt d’une bonne
 administration de la justice et, en particulier lorsque plusieurs juridictions sont
 concernées, en vue de centraliser les poursuites.
@@ -1742,8 +1732,8 @@ Art. 48
 
 Coopération entre les services de détection et de répression
 
-1. Les Etats Parties coopèrent étroitement, conformément à leurs systèmes juridiques et administratifs respectifs, en vue de renforcer l’efficacité de la détection et de
-la répression des infractions visées par la présente Convention. En particulier, les
+1. Les Etats Parties coopèrent étroitement, conformément à leurs systèmes juridiques et administratifs respectifs, en vue de renforcer l’efficacité de la détection et
+de la répression des infractions visées par la présente Convention. En particulier, les
 Etats Parties prennent des mesures efficaces pour:
 a)
 
@@ -1781,12 +1771,7 @@ faciliter une coordination efficace entre leurs autorités, organismes et servic
 sous réserve de l’existence d’accords ou d’arrangements bilatéraux entre les
 Etats Parties concernés, le détachement d’agents de liaison;
 
-31
-
-0.311.56
 f)
-
-Répression de certains délits
 
 échanger des informations et coordonner les mesures administratives et
 autres prises, comme il convient, pour détecter au plus tôt les infractions
@@ -1797,6 +1782,12 @@ conclure des accords ou des arrangements bilatéraux ou multilatéraux prévoyan
 coopération directe entre leurs services de détection et de répression et, lorsque de
 tels accords ou arrangements existent déjà, de les modifier. En l’absence de tels
 accords ou arrangements entre les Etats Parties concernés, ces derniers peuvent se
+31
+
+0.311.56
+
+Répression de certains délits
+
 baser sur la présente Convention pour instaurer une coopération en matière de détection et de répression concernant les infractions visées par la présente Convention.
 Chaque fois que cela est approprié, les Etats Parties utilisent pleinement les accords
 ou arrangements, y compris les organisations internationales ou régionales, pour
@@ -1830,19 +1821,18 @@ admissibles devant ses tribunaux.
 Etats Parties sont encouragés à conclure, si nécessaire, des accords ou des arrangements bilatéraux ou multilatéraux appropriés pour recourir aux techniques d’enquête
 spéciales dans le cadre de la coopération internationale. Ces accords ou arrangements sont conclus et appliqués dans le plein respect du principe de l’égalité souveraine des Etats et ils sont mis en œuvre dans le strict respect des dispositions qu’ils
 contiennent.
-
-32
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 3. En l’absence d’accords ou d’arrangements visés au par. 2 du présent article, les
 décisions de recourir à des techniques d’enquête spéciales au niveau international
 sont prises au cas par cas et peuvent, si nécessaire, tenir compte d’ententes et
 d’arrangements financiers quant à l’exercice de leur compétence par les Etats Parties
 concernés.
 4. Les livraisons surveillées auxquelles il est décidé de recourir au niveau international peuvent inclure, avec le consentement des Etats Parties concernés, des méthodes telles que l’interception de marchandises ou de fonds et l’autorisation de la
+32
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 poursuite de leur acheminement, sans altération ou après soustraction ou remplacement de la totalité ou d’une partie de ces marchandises ou fonds.
 
 Chapitre V Recouvrement d’avoirs
@@ -1880,12 +1870,7 @@ d’opération auxquels elles devront prêter une attention particulière, ainsi
 les mesures à prendre concernant l’ouverture de tels comptes, leur tenue et
 l’enregistrement des opérations; et
 
-33
-
-0.311.56
 b)
-
-Répression de certains délits
 
 s’il y a lieu, notifie aux institutions financières relevant de sa juridiction, à la
 demande d’un autre Etat Partie ou de sa propre initiative, l’identité des personnes physiques ou morales dont elles devront surveiller plus strictement
@@ -1895,6 +1880,12 @@ par ailleurs identifier.
 3. Dans le contexte de l’al. a du par. 2 du présent article, chaque Etat Partie applique
 des mesures afin que ses institutions financières tiennent des états adéquats, pendant
 une durée appropriée, des comptes et opérations impliquant les personnes mentionnées au par. 1 du présent article, lesquels états devraient contenir, au minimum, des
+33
+
+0.311.56
+
+Répression de certains délits
+
 renseignements sur l’identité du client ainsi que, dans la mesure du possible, de
 l’ayant droit économique.
 4. Dans le but de prévenir et de détecter les transferts du produit d’infractions
@@ -1925,42 +1916,41 @@ Art. 53
 Mesures pour le recouvrement direct de biens
 
 Chaque Etat Partie, conformément à son droit interne:
-a)
 
 34
+
+a)
 
 prend les mesures nécessaires pour permettre à un autre Etat Partie
 d’engager devant ses tribunaux une action civile en vue de voir reconnaître
 l’existence d’un droit de propriété sur des biens acquis au moyen d’une infraction établie conformément à la présente Convention;
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
 
 b)
 
 prend les mesures nécessaires pour permettre à ses tribunaux d’ordonner aux
 auteurs d’infractions établies conformément à la présente Convention de
 verser une réparation ou des dommages-intérêts à un autre Etat Partie ayant
-subi un préjudice du fait de telles infractions; et
+subi un préjudice du fait de telles infractions, et
 
 c)
 
 prend les mesures nécessaires pour permettre à ses tribunaux ou autorités
 compétentes, lorsqu’ils doivent décider d’une confiscation, de reconnaître le
 droit de propriété légitime revendiqué par un autre Etat Partie sur des biens
-acquis au moyen d’une infraction établie conformément à la présente
-Convention.
+acquis au moyen d’une infraction établie conformément à la présente Convention.
+
+Corruption. Conv. des Nations Unies
 
 Art. 54
+
+0.311.56
 
 Mécanismes de recouvrement de biens par la coopération
 internationale aux fins de confiscation
 
 1. Afin d’assurer l’entraide judiciaire prévue à l’art. 55 de la présente Convention
 concernant les biens acquis au moyen d’une infraction établie conformément à la
-présente Convention ou utilisés pour une telle infraction, chaque Etat Partie,
-conformément à son droit interne:
+présente Convention ou utilisés pour une telle infraction, chaque Etat Partie, conformément à son droit interne:
 a)
 
 prend les mesures nécessaires pour permettre à ses autorités compétentes de
@@ -1986,8 +1976,10 @@ a)
 
 prend les mesures nécessaires pour permettre à ses autorités compétentes de
 geler ou de saisir des biens, sur décision d’un tribunal ou d’une autorité
-compétente d’un Etat Partie requérant ordonnant le gel ou la saisie, qui donne à l’Etat Partie requis un motif raisonnable de croire qu’il existe des raisons suffisantes de prendre de telles mesures et que les biens feront ultérieurement l’objet d’une ordonnance de confiscation aux fins de l’al. a du par. 1
-du présent article;
+compétente d’un Etat Partie requérant ordonnant le gel ou la saisie, qui
+donne à l’Etat Partie requis un motif raisonnable de croire qu’il existe des
+raisons suffisantes de prendre de telles mesures et que les biens feront ultérieurement l’objet d’une ordonnance de confiscation aux fins de l’al. a du
+par. 1 du présent article;
 
 b)
 
@@ -1996,24 +1988,26 @@ geler ou de saisir des biens sur la base d’une demande donnant à l’Etat Par
 un motif raisonnable de croire qu’il existe des raisons suffisantes de prendre
 de telles mesures et que les biens feront ultérieurement l’objet d’une ordonnance de confiscation aux fins de l’al. a du par. 1 du présent article; et
 
-35
-
-0.311.56
 c)
-
-Art. 55
-
-Répression de certains délits
 
 envisage de prendre des mesures supplémentaires pour permettre à ses autorités compétentes de préserver les biens en vue de leur confiscation, par
 exemple sur la base d’une arrestation ou d’une inculpation intervenue à
 l’étranger en relation avec leur acquisition.
+
+Art. 55
+
 Coopération internationale aux fins de confiscation
 
 1. Dans toute la mesure possible dans le cadre de son système juridique interne, un
 Etat Partie qui a reçu d’un autre Etat Partie ayant compétence pour connaître d’une
 infraction établie conformément à la présente Convention une demande de confiscation du produit du crime, des biens, des matériels ou autres instruments visés au
 par. 1 de l’art. 31 de la présente Convention, qui sont situés sur son territoire:
+35
+
+0.311.56
+
+Répression de certains délits
+
 a)
 
 transmet la demande à ses autorités compétentes en vue de faire prononcer
@@ -2021,11 +2015,10 @@ une décision de confiscation et, si celle-ci intervient, de la faire exécuter;
 
 b)
 
-transmet à ses autorités compétentes, afin qu’elle soit exécutée dans les limites de la demande, la décision de confiscation prise par un tribunal situé sur
-le territoire de l’Etat Partie requérant conformément au par. 1 de l’art. 31 et à
-l’al. a du par. 1 de l’art. 54 de la présente Convention, pour autant qu’elle
-porte sur le produit du crime, les biens, les matériels ou autres instruments
-visés au par. 1 de l’art. 31, qui sont situés sur son territoire.
+transmet à ses autorités compétentes, afin qu’elle soit exécutée dans les limites de la demande, la décision de confiscation prise par un tribunal situé
+sur le territoire de l’Etat Partie requérant conformément au par. 1 de l’art. 31
+et à l’al. a du par. 1 de l’art. 54 de la présente Convention, pour autant
+qu’elle porte sur le produit du crime, les biens, les matériels ou autres instruments visés au par. 1 de l’art. 31, qui sont situés sur son territoire.
 
 2. Lorsqu’une demande est faite par un autre Etat Partie qui a compétence pour
 connaître d’une infraction établie conformément à la présente Convention, l’Etat
@@ -2037,15 +2030,11 @@ du présent article, par l’Etat Partie requis.
 3. Les dispositions de l’art. 46 de la présente Convention s’appliquent mutatis
 mutandis au présent article. Outre les informations visées au par. 15 de l’art. 46, les
 demandes faites en application du présent article contiennent:
-
-36
-
 a)
 
 lorsque la demande relève de l’al. a du par. 1 du présent article, une description des biens à confisquer, y compris, dans la mesure du possible, le lieu où
 ceux-ci se trouvent et, selon qu’il convient, leur valeur estimative et un
-exposé des faits sur lesquels se fonde l’Etat Partie requérant qui soit suffisant pour permettre à l’Etat Partie requis de demander une décision de
-confiscation sur le fondement de son droit interne;
+exposé des faits sur lesquels se fonde l’Etat Partie requérant qui soit suffisant pour permettre à l’Etat Partie requis de demander une décision de confiscation sur le fondement de son droit interne;
 
 b)
 
@@ -2054,11 +2043,7 @@ légalement admissible de la décision de confiscation émanant de l’Etat Part
 informations indiquant dans quelles limites il est demandé d’exécuter la décision, une déclaration spécifiant les mesures prises par l’Etat Partie requérant pour aviser comme il convient les tiers de bonne foi et garantir une procédure régulière, et une déclaration selon laquelle la décision de confiscation
 est définitive;
 
-Corruption. Conv. des Nations Unies
-
 c)
-
-0.311.56
 
 lorsque la demande relève du par. 2 du présent article, un exposé des faits
 sur lesquels se fonde l’Etat Partie requérant et une description des mesures
@@ -2071,6 +2056,12 @@ dudit droit, et conformément à ses règles de procédure ou à tout accord ou 
 Unies une copie de ses lois et règlements qui donnent effet au présent article ainsi
 qu’une copie de toute modification ultérieurement apportée à ces lois et règlements
 ou une description de ces lois, règlements et modifications ultérieures.
+36
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 6. Si un Etat Partie décide de subordonner l’adoption des mesures visées aux par. 1
 et 2 du présent article à l’existence d’un traité en la matière, il considère la présente
 Convention comme une base conventionnelle nécessaire et suffisante.
@@ -2105,13 +2096,6 @@ dispositions de la présente Convention et à son droit interne.
 2. Chaque Etat Partie adopte, conformément aux principes fondamentaux de son
 droit interne, les mesures législatives et autres nécessaires pour permettre à ses
 autorités compétentes de restituer les biens confisqués, lorsqu’il agit à la demande
-
-37
-
-0.311.56
-
-Répression de certains délits
-
 d’un autre Etat Partie, conformément à la présente Convention, et compte tenu des
 droits des tiers de bonne foi.
 3. Conformément aux art. 46 et 55 de la présente Convention et aux par. 1 et 2 du
@@ -2127,15 +2111,20 @@ b)
 dans le cas du produit de toute autre infraction visée par la présente Convention, lorsque la confiscation a été exécutée conformément à l’art. 55 de la
 présente Convention et sur la base d’un jugement définitif dans l’Etat Partie
 requérant, exigence à laquelle il peut renoncer, restitue les biens confisqués à
+37
+
+0.311.56
+
+Répression de certains délits
+
 l’Etat Partie requérant, lorsque ce dernier fournit des preuves raisonnables de
 son droit de propriété antérieur sur lesdits biens à l’Etat Partie requis ou
 lorsque ce dernier reconnaît un préjudice à l’Etat Partie requérant comme
 base de restitution des biens confisqués;
-
 c)
 
-dans tous les autres cas, envisage à titre prioritaire de restituer les biens
-confisqués à l’Etat Partie requérant, de les restituer à ses propriétaires légitimes antérieurs ou de dédommager les victimes de l’infraction.
+dans tous les autres cas, envisage à titre prioritaire de restituer les biens confisqués à l’Etat Partie requérant, de les restituer à ses propriétaires légitimes
+antérieurs ou de dédommager les victimes de l’infraction.
 
 4. S’il y a lieu, et sauf si les Etats Parties en décident autrement, l’Etat Partie requis
 peut déduire des dépenses raisonnables encourues pour les enquêtes, poursuites ou
@@ -2161,14 +2150,8 @@ Accords et arrangements bilatéraux et multilatéraux
 Les Etats Parties envisagent de conclure des accords ou des arrangements bilatéraux
 ou multilatéraux afin de renforcer l’efficacité de la coopération internationale instaurée en application du présent chapitre de la Convention.
 
-38
-
-Corruption. Conv. des Nations Unies
-
 Chapitre VI
 Art. 60
-
-0.311.56
 
 Assistance technique et échange d’informations
 Formation et assistance technique
@@ -2176,6 +2159,9 @@ Formation et assistance technique
 1. Chaque Etat Partie établit, développe ou améliore, dans la mesure des besoins,
 des programmes de formation spécifiques à l’intention de ses personnels chargés de
 prévenir et de combattre la corruption. Ces programmes pourraient porter notamment sur ce qui suit:
+
+38
+
 a)
 
 mesures efficaces de prévention, de détection, d’investigation, de répression
@@ -2186,6 +2172,10 @@ b)
 
 renforcement des capacités d’élaboration et de planification de stratégies
 contre la corruption;
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
 
 c)
 
@@ -2232,13 +2222,6 @@ matériel et une formation dans les domaines mentionnés au par. 1 du présent a
 ainsi qu’une formation et une assistance, et l’échange mutuel de données d’expérience pertinentes et de connaissances spécialisées, ce qui facilitera la coopération
 internationale entre Etats Parties dans les domaines de l’extradition et de l’entraide
 judiciaire.
-
-39
-
-0.311.56
-
-Répression de certains délits
-
 3. Les Etats Parties renforcent, autant qu’il est nécessaire, les mesures prises pour
 optimiser les activités opérationnelles et de formation au sein des organisations
 internationales et régionales et dans le cadre des accords ou des arrangements bilatéraux et multilatéraux pertinents.
@@ -2251,6 +2234,13 @@ la corruption.
 noms d’experts susceptibles d’aider à atteindre cet objectif.
 6. Les Etats Parties envisagent de mettre à profit des conférences et séminaires
 sous-régionaux, régionaux et internationaux pour favoriser la coopération et l’assistance technique et stimuler les échanges de vues sur les problèmes communs, y
+
+39
+
+0.311.56
+
+Répression de certains délits
+
 compris les problèmes et les besoins particuliers des pays en développement et des
 pays à économie en transition.
 7. Les Etats Parties envisagent d’établir des mécanismes à caractère volontaire en
@@ -2271,16 +2261,8 @@ entre eux et par le biais d’organisations internationales et régionales, leur
 vue d’élaborer, dans la mesure du possible, des définitions, normes et méthodes
 communes, et des informations sur les pratiques les mieux à même de prévenir et de
 combattre la corruption.
-3. Chaque Etat Partie envisage d’assurer le suivi de ses politiques et mesures
-concrètes de lutte contre la corruption et d’évaluer leur mise en œuvre et leur efficacité.
-
-40
-
-Corruption. Conv. des Nations Unies
-
+3. Chaque Etat Partie envisage d’assurer le suivi de ses politiques et mesures concrètes de lutte contre la corruption et d’évaluer leur mise en œuvre et leur efficacité.
 Art. 62
-
-0.311.56
 
 Autres mesures: application de la Convention par le développement
 économique et l’assistance technique
@@ -2289,6 +2271,9 @@ Autres mesures: application de la Convention par le développement
 de la présente Convention dans la mesure du possible, par la coopération internationale, compte tenu des effets négatifs de la corruption sur la société en général et sur
 le développement durable en particulier.
 2. Les Etats Parties font des efforts concrets, dans la mesure du possible et en coordination les uns avec les autres ainsi qu’avec les organisations régionales et internationales:
+
+40
+
 a)
 
 pour développer leur coopération à différents niveaux avec les pays en développement, en vue de renforcer la capacité de ces derniers à prévenir et
@@ -2305,10 +2290,16 @@ c)
 
 pour fournir une assistance technique aux pays en développement et aux
 pays à économie en transition afin de les aider à répondre à leurs besoins aux
-fins de l’application de la présente Convention. Pour ce faire, les Etats Parties s’efforcent de verser volontairement des contributions adéquates et régulières à un compte établi à cet effet dans le cadre d’un mécanisme de financement des Nations Unies. Les Etats Parties peuvent aussi envisager en
-particulier, conformément à leur droit interne et aux dispositions de la présente Convention, de verser à ce compte un pourcentage des fonds ou de la
-valeur correspondante du produit du crime ou des biens confisqués conformément aux dispositions de la présente Convention;
+fins de l’application de la présente Convention. Pour ce faire, les Etats Par-
 
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
+ties s’efforcent de verser volontairement des contributions adéquates et régulières à un compte établi à cet effet dans le cadre d’un mécanisme de financement des Nations Unies. Les Etats Parties peuvent aussi envisager en particulier, conformément à leur droit interne et aux dispositions de la présente
+Convention, de verser à ce compte un pourcentage des fonds ou de la valeur
+correspondante du produit du crime ou des biens confisqués conformément
+aux dispositions de la présente Convention;
 d)
 
 pour encourager et amener d’autres Etats et des institutions financières,
@@ -2324,14 +2315,8 @@ multilatéraux sur l’aide matérielle et logistique, en tenant compte des arra
 financiers nécessaires pour assurer l’efficacité des moyens de coopération internationale prévus par la présente Convention et pour prévenir, détecter et combattre la
 corruption.
 
-41
-
-0.311.56
-
 Chapitre VII
 Art. 63
-
-Répression de certains délits
 
 Mécanismes d’application
 Conférence des Etats Parties à la Convention
@@ -2351,6 +2336,12 @@ a)
 elle facilite les activités menées par les Etats Parties en vertu des art. 60 et
 62 et des chap. II à V de la présente Convention, y compris en encourageant
 la mobilisation de contributions volontaires;
+
+41
+
+0.311.56
+
+Répression de certains délits
 
 b)
 
@@ -2385,13 +2376,6 @@ qu’elle peut juger nécessaires à cet égard.
 des mesures prises et des difficultés rencontrées par les Etats Parties pour appliquer
 la présente Convention en utilisant les informations que ceux-ci lui communiquent et
 par le biais des mécanismes complémentaires d’examen qu’elle pourra établir.
-
-42
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 6. Chaque Etat Partie communique à la Conférence des Etats Parties, comme celleci le requiert, des informations sur ses programmes, plans et pratiques ainsi que sur
 ses mesures législatives et administratives visant à appliquer la présente Convention.
 La Conférence des Etats Parties examine le moyen le plus efficace de recevoir des
@@ -2408,6 +2392,9 @@ Secrétariat
 1. Le Secrétaire général de l’Organisation des Nations Unies fournit les services de
 secrétariat nécessaires à la Conférence des Etats Parties à la Convention.
 2. Le secrétariat:
+
+42
+
 a)
 
 aide la Conférence des Etats Parties à réaliser les activités énoncées à
@@ -2415,11 +2402,14 @@ l’art. 63 de la présente Convention, prend des dispositions et fournit les se
 
 b)
 
-aide les Etats Parties, sur leur demande, à fournir des informations à la
-Conférence des Etats Parties comme le prévoient les par. 5 et 6 de l’art. 63
-de la présente Convention; et
+aide les Etats Parties, sur leur demande, à fournir des informations à la Conférence des Etats Parties comme le prévoient les par. 5 et 6 de l’art. 63 de la
+présente Convention; et
+
+Corruption. Conv. des Nations Unies
 
 c)
+
+0.311.56
 
 assure la coordination nécessaire avec le secrétariat des organisations régionales et internationales compétentes.
 
@@ -2442,12 +2432,6 @@ ou l’application de la présente Convention par voie de négociation.
 2. Tout différend entre deux Etats Parties ou plus concernant l’interprétation ou
 l’application de la présente Convention qui ne peut être réglé par voie de négociation
 dans un délai raisonnable est, à la demande de l’un de ces Etats Parties, soumis à
-43
-
-0.311.56
-
-Répression de certains délits
-
 l’arbitrage. Si, dans un délai de six mois à compter de la date de la demande
 d’arbitrage, les Etats Parties ne peuvent s’entendre sur l’organisation de l’arbitrage,
 l’un quelconque d’entre eux peut soumettre le différend à la Cour internationale de
@@ -2471,6 +2455,12 @@ régionales d’intégration économique à la condition qu’au moins un Etat m
 d’une telle organisation l’ait signée conformément au par. 1 du présent article.
 3. La présente Convention est soumise à ratification, acceptation ou approbation.
 Les instruments de ratification, d’acceptation ou d’approbation seront déposés
+43
+
+0.311.56
+
+Répression de certains délits
+
 auprès du Secrétaire général de l’Organisation des Nations Unies. Une organisation
 régionale d’intégration économique peut déposer son instrument de ratification,
 d’acceptation ou d’approbation si au moins un de ses Etats membres l’a fait. Dans
@@ -2493,12 +2483,6 @@ ou d’adhésion. Aux fins du présent paragraphe, aucun des instruments dépos�
 une organisation régionale d’intégration économique n’est considéré comme un
 instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de
 cette organisation.
-44
-
-Corruption. Conv. des Nations Unies
-
-0.311.56
-
 2. Pour chaque Etat ou organisation régionale d’intégration économique qui ratifiera, acceptera ou approuvera la présente Convention ou y adhérera après le dépôt du
 trentième instrument pertinent, la présente Convention entrera en vigueur le trentième jour suivant la date de dépôt de l’instrument pertinent par ledit Etat ou ladite
 organisation ou à la date à laquelle elle entre en vigueur conformément au par. 1 du
@@ -2519,7 +2503,14 @@ soit adopté, un vote à la majorité des deux tiers des Etats Parties présents
 2. Les organisations régionales d’intégration économique disposent, pour exercer,
 en vertu du présent article, leur droit de vote dans les domaines qui relèvent de leur
 compétence, d’un nombre de voix égal au nombre de leurs Etats membres Parties à
-la présente Convention. Elles n’exercent pas leur droit de vote si leurs Etats membres exercent le leur, et inversement.
+la présente Convention. Elles n’exercent pas leur droit de vote si leurs Etats
+membres exercent le leur, et inversement.
+44
+
+Corruption. Conv. des Nations Unies
+
+0.311.56
+
 3. Un amendement adopté conformément au par. 1 du présent article est soumis à
 ratification, acceptation ou approbation des Etats Parties.
 4. Un amendement adopté conformément au par. 1 du présent article entrera en
@@ -2538,13 +2529,7 @@ Dénonciation
 général.
 2. Une organisation régionale d’intégration économique cesse d’être Partie à la
 présente Convention lorsque tous ses Etats membres l’ont dénoncée.
-
-45
-
-0.311.56
 Art. 71
-
-Répression de certains délits
 
 Dépositaire et langues
 
@@ -2557,13 +2542,13 @@ En foi de quoi, les plénipotentiaires soussignés, à ce dûment autorisés par
 gouvernements respectifs, ont signé la présente Convention.
 (Suivent les signatures)
 
-46
+45
 
 0.311.56
 
-Corruption. Conv. des Nations Unies
+Répression de certains délits
 
-Champ d’application le 8 mai 20148
+Champ d’application le 5 mai 20178
 Etats parties
 
 Ratification
@@ -2575,6 +2560,7 @@ Afghanistan
 Afrique du Sud*
 Albanie
 Algérie*
+Allemagne
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
@@ -2588,7 +2574,9 @@ Bahreïn*
 Bangladesh*
 Bélarus
 Belgique*
+Belize*
 Bénin
+Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
@@ -2605,15 +2593,12 @@ Chili
 Chine*
 Hong Kong
 Macao
-Chypre
-Colombie*
-Comores
-Congo (Brazzaville)
 
 25 août
 22 novembre
 25 mai
 25 août
+12 novembre
 29 août
 21 juin
 29 avril
@@ -2627,7 +2612,9 @@ Congo (Brazzaville)
 27 février
 17 février
 25 septembre
+12 décembre
 14 octobre
+21 septembre
 5 décembre
 26 octobre
 27 juin
@@ -2644,12 +2631,10 @@ Congo (Brazzaville)
 13 janvier
 13 janvier
 13 janvier
-23 février
-27 octobre
-11 octobre
-13 juillet
 
 8
+
+46
 
 Entrée en vigueur
 
@@ -2657,6 +2642,7 @@ Entrée en vigueur
 2004
 2006
 2004
+2014
 2006
 2006 A
 2013
@@ -2670,7 +2656,9 @@ Entrée en vigueur
 2007 A
 2005
 2008
+2016 A
 2004
+2016
 2005
 2006
 2011 A
@@ -2687,15 +2675,12 @@ Entrée en vigueur
 2006
 2006
 2006
-2009
-2006
-2012
-2006 A
 
 24 septembre
 14 décembre
 24 juin
 14 décembre
+12 décembre
 28 septembre
 21 juillet
 29 mai
@@ -2709,7 +2694,9 @@ Entrée en vigueur
 29 mars
 14 décembre
 25 octobre
+11 janvier
 14 décembre
+21 octobre
 4 janvier
 25 novembre
 27 juillet
@@ -2726,15 +2713,12 @@ Entrée en vigueur
 12 février
 12 février
 12 février
-25 mars
-26 novembre
-10 novembre
-12 août
 
 2008
 2005
 2006
 2005
+2014
 2006
 2006
 2013
@@ -2748,7 +2732,9 @@ Entrée en vigueur
 2007
 2005
 2008
+2017
 2005
+2016
 2006
 2006
 2011
@@ -2765,20 +2751,14 @@ Entrée en vigueur
 2006
 2006
 2006
-2009
-2006
-2012
-2006
 
-RO 2009 5467, 2010 87, 2012 903, 2013 1269, 2014 1193.
+RO 2009 5467, 2010 87, 2012 903, 2013 1269, 2014 1193, 2017 2891.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-47
-
 0.311.56
 
-Répression de certains délits
+Corruption. Conv. des Nations Unies
 
 Etats parties
 
@@ -2787,6 +2767,10 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Chypre
+Colombie*
+Comores
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
@@ -2808,9 +2792,11 @@ Fidji
 Finlande
 France
 Gabon
+Gambie
 Géorgie*
 Ghana
 Grèce*
+Grenade*
 Guatemala
 Guinée
 Guinée-Bissau
@@ -2824,13 +2810,11 @@ Inde*
 Indonésie*
 Iran*
 Iraq
-Irlande
-Islande
-Israël*
-Italie
-Jamaïque
-Jordanie
 
+23 février
+27 octobre
+11 octobre
+13 juillet
 23 septembre
 27 mars
 21 mars
@@ -2852,9 +2836,11 @@ Jordanie
 20 juin
 11 juillet
 1er octobre
+8 juillet
 4 novembre
 27 juin
 17 septembre
+1er avril
 3 novembre
 29 mai
 10 septembre
@@ -2868,17 +2854,13 @@ Jordanie
 19 septembre
 20 avril
 17 mars
-9 novembre
-1er mars
-4 février
-5 octobre
-5 mars
-24 février
-
-48
 
 Entrée en vigueur
 
+2009
+2006
+2012
+2006 A
 2010 A
 2008
 2007
@@ -2900,9 +2882,11 @@ Entrée en vigueur
 2006
 2005
 2007
+2015 A
 2008 A
 2007
 2008
+2015 A
 2006
 2013
 2007 A
@@ -2916,13 +2900,11 @@ Entrée en vigueur
 2006
 2009
 2008 A
-2011
-2011 A
-2009
-2009
-2008
-2005
 
+25 mars
+26 novembre
+10 novembre
+12 août
 23 octobre
 26 avril
 20 avril
@@ -2944,9 +2926,11 @@ Entrée en vigueur
 20 juillet
 14 décembre
 31 octobre
+7 août
 4 décembre
 27 juillet
 17 octobre
+1er mai
 3 décembre
 28 juin
 10 octobre
@@ -2960,13 +2944,11 @@ Entrée en vigueur
 19 octobre
 20 mai
 16 avril
-9 décembre
-31 mars
-6 mars
-4 novembre
-4 avril
-14 décembre
 
+2009
+2006
+2012
+2006
 2010
 2008
 2007
@@ -2988,9 +2970,11 @@ Entrée en vigueur
 2006
 2005
 2007
+2015
 2008
 2007
 2008
+2015
 2006
 2013
 2007
@@ -3004,16 +2988,12 @@ Entrée en vigueur
 2006
 2009
 2008
-2011
-2011
-2009
-2009
-2008
-2005
+
+47
 
 0.311.56
 
-Corruption. Conv. des Nations Unies
+Répression de certains délits
 
 Etats parties
 
@@ -3022,6 +3002,12 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Irlande
+Islande
+Israël*
+Italie
+Jamaïque
+Jordanie
 Kazakhstan*
 Kenya
 Kirghizistan
@@ -3059,13 +3045,13 @@ Népal*
 Nicaragua
 Niger
 Nigéria
-Norvège
-Oman
-Ouganda
-Ouzbékistan*
-Pakistan*
-Palaos
 
+9 novembre
+1er mars
+4 février
+5 octobre
+5 mars
+24 février
 18 juin
 9 décembre
 16 septembre
@@ -3103,15 +3089,17 @@ Palaos
 15 février
 11 août
 14 décembre
-29 juin
-9 janvier
-9 septembre
-29 juillet
-31 août
-24 mars
+
+48
 
 Entrée en vigueur
 
+2011
+2011 A
+2009
+2009
+2008
+2005
 2008 A
 2003
 2005
@@ -3149,13 +3137,13 @@ Entrée en vigueur
 2006
 2008 A
 2004
-2006
-2014 A
-2004
-2008 A
-2007
-2009 A
 
+9 décembre
+31 mars
+6 mars
+4 novembre
+4 avril
+14 décembre
 17 juillet
 14 décembre
 14 décembre
@@ -3193,13 +3181,13 @@ Entrée en vigueur
 17 mars
 10 septembre
 14 décembre
-29 juillet
-8 février
-14 décembre
-28 août
-30 septembre
-23 avril
 
+2011
+2011
+2009
+2009
+2008
+2005
 2008
 2005
 2005
@@ -3237,18 +3225,10 @@ Entrée en vigueur
 2006
 2008
 2005
-2006
-2014
-2005
-2008
-2007
-2009
-
-49
 
 0.311.56
 
-Répression de certains délits
+Corruption. Conv. des Nations Unies
 
 Etats parties
 
@@ -3257,11 +3237,20 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Entrée en vigueur
+
+Norvège
+Nouvelle-Zélande b
+Oman
+Ouganda
+Ouzbékistan*
+Pakistan*
+Palaos
 Palestine
 Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay*
-Pays-Bas** b
+Pays-Bas** c
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Pérou
@@ -3280,6 +3269,7 @@ Iles Vierges britanniques
 Jersey
 Russie*
 Rwanda
+Saint-Siège*
 Sainte-Lucie
 Salomon, Iles
 Sao Tomé-et-Principe
@@ -3290,35 +3280,55 @@ Singapour*
 Sierra Leone
 Slovaquie
 Slovénie
-Sri Lanka
-Suède
-Suisse
-Swaziland
-Tadjikistan
-Tanzanie
-Thaïlande*
-Timor-Leste
-Togo
-Trinité-et-Tobago
+Soudan
+Soudan du Sud
 
+29 juin
+1er décembre
+9 janvier
+9 septembre
+29 juillet
+31 août
+24 mars
 2 avril
 23 septembre
 16 juillet
 1er juin
 31 octobre
 
+2006
+2015
+2014 A
+2004
+2008 A
+2007
+2009 A
 2014 A
 2005
 2007
 2005
 2006
 
+29 juillet
+31 décembre
+8 février
+14 décembre
+28 août
+30 septembre
+23 avril
 2 mai
 14 décembre
 15 août
 14 décembre
 30 novembre
 
+2006
+2015
+2014
+2005
+2008
+2007
+2009
 2014
 2005
 2007
@@ -3342,6 +3352,7 @@ Trinité-et-Tobago
 9 novembre
 9 mai
 4 octobre
+19 septembre
 18 novembre
 6 janvier
 12 avril
@@ -3352,16 +3363,8 @@ Trinité-et-Tobago
 30 septembre
 1er juin
 1er avril
-31 mars
-25 septembre
-24 septembre
-24 septembre
-25 septembre
-25 mai
-1er mars
-27 mars
-6 juillet
-31 mai
+5 septembre
+23 janvier
 
 2010
 2004
@@ -3380,6 +3383,7 @@ Trinité-et-Tobago
 2009
 2006
 2006
+2016 A
 2011 A
 2012 A
 2006
@@ -3390,16 +3394,8 @@ Trinité-et-Tobago
 2004
 2006
 2008 A
-2004
-2007
-2009
-2012
-2006 A
-2005
-2011
-2009
-2005
-2006
+2014
+2015 A
 
 10 octobre
 14 décembre
@@ -3418,6 +3414,7 @@ Trinité-et-Tobago
 9 novembre
 8 juin
 3 novembre
+19 octobre
 18 décembre
 5 février
 12 mai
@@ -3428,16 +3425,8 @@ Trinité-et-Tobago
 14 décembre
 1er juillet
 1er mai
-14 décembre
-25 octobre
-24 octobre
-24 octobre
-25 octobre
-14 décembre
-31 mars
-26 avril
-14 décembre
-30 juin
+5 octobre
+22 février
 
 2010
 2005
@@ -3456,6 +3445,7 @@ Trinité-et-Tobago
 2009
 2006
 2006
+2016
 2011
 2012
 2006
@@ -3466,24 +3456,14 @@ Trinité-et-Tobago
 2005
 2006
 2008
-2005
-2007
-2009
-2012
-2006
-2005
-2011
-2009
-2005
-2006
+2014
+2015
 
-50
-
-Entrée en vigueur
+49
 
 0.311.56
 
-Corruption. Conv. des Nations Unies
+Répression de certains délits
 
 Etats parties
 
@@ -3492,10 +3472,21 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Sri Lanka
+Suède
+Suisse
+Swaziland
+Tadjikistan
+Tanzanie
+Thaïlande*
+Timor-Leste
+Togo
+Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
-Ukraine
+Tuvalu
+Ukraine*
 Union européenne*
 Uruguay
 Vanuatu
@@ -3505,9 +3496,20 @@ Yémen*
 Zambie
 Zimbabwe
 
+31 mars
+25 septembre
+24 septembre
+24 septembre
+25 septembre
+25 mai
+1er mars
+27 mars
+6 juillet
+31 mai
 23 septembre
 28 mars
 9 novembre
+4 septembre
 2 décembre
 12 novembre
 10 janvier
@@ -3518,18 +3520,22 @@ Zimbabwe
 7 décembre
 8 mars
 
-*
-
-**
-
-a
-b
-
 Entrée en vigueur
 
+2004
+2007
+2009
+2012
+2006 A
+2005
+2011
+2009
+2005
+2006
 2008
 2005 A
 2006
+2015 A
 2009
 2008
 2007
@@ -3540,9 +3546,20 @@ Entrée en vigueur
 2007
 2007
 
+14 décembre
+25 octobre
+24 octobre
+24 octobre
+25 octobre
+14 décembre
+31 mars
+26 avril
+14 décembre
+30 juin
 23 octobre
 14 décembre
 9 décembre
+4 octobre
 1er janvier
 12 décembre
 9 février
@@ -3553,9 +3570,20 @@ Entrée en vigueur
 6 janvier
 7 avril
 
+2005
+2007
+2009
+2012
+2006
+2005
+2011
+2009
+2005
+2006
 2008
 2005
 2006
+2015
 2010
 2008
 2007
@@ -3566,20 +3594,15 @@ Entrée en vigueur
 2008
 2007
 
-Réserves et déclarations.
+* Réserves et déclarations.
+** Objections
 (les * du champ d’application ci-dessus ne comprennent pas les déclarations des Etats
 parties concernant l’art. 6, par. 3, l’art. 44, par. 6, al. a) et l’art. 46, par. 13 et 14).
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-Objections
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux îles Féorés et au Groenland.
-Pour le Royaume en Europe.
+Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
+Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas aux îles Féorés et au Groenland.
+b La Convention ne s’applique pas aux Tokélaou.
+c Pour le Royaume en Europe.
 
 Déclarations de la Suisse
 L’autorité centrale désignée par la Suisse pour recevoir les demandes d’entraide
@@ -3589,11 +3612,4 @@ En application de l’art. 46, par. 14, de cette convention, les demandes d’en
 judiciaire et les documents qui y sont joints doivent être adressés à la Suisse en
 même temps que leur traduction certifiée conforme en français, allemand ou italien,
 s’ils n’ont pas été établis dans l’une de ces langues.
-
-51
-
-0.311.56
-
-52
-
-Répression de certains délits
+50
