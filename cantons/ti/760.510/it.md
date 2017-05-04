@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.510"
 title: "Regolamento di applicazione della Legge sulle imposte e tasse di circolazione dei veicoli a motore"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/121056/it"
+version: "2017-05-05"
+source: "https://www.lexfind.ch/tolv/121061/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21900"
 format: "pdf"
 ---
@@ -468,9 +468,9 @@ c) Targhe
 - di targhe CC (tassa d’uso)
 30
 - di targhe depositate
-1a È possibile ottenere un numero di targa a propria scelta, se
 31
-disponibile, pagando un supplemento di fr. 100.-1b Per la ristampa urgente di una targa viene percepito un
+1a ...
+1b Per la ristampa urgente di una targa viene percepito un
 32
 supplemento di fr. 30.-1c Cessione delle targhe, all’interno della famiglia (coniugi, partner
 33
@@ -501,7 +501,7 @@ Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521; preced
 30
 Cifra modificata dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
 31
-Cifra introdotta dal R 23.12.1996; in vigore dal 1.1.1997 - BU 1996, 505.
+Cifra abrogata dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128; precedente modifica: BU 1996, 505.
 32
 Cifra modificata dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 678; precedente modifica: BU 1996,
 505.
@@ -510,19 +510,21 @@ Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521; preced
 505.
 
 Cessione delle targhe, negli altri casi supplemento di
-2. Esame e decisione concernente il sequestro di targhe
-
-120.–
-100.--
-
-d) Tassa di prima immatricolazione
 34
+1d Proroga del periodo di deposito della targa, all’anno
+35
+1e Mancato ritiro di una targa acquistata all’asta o a prezzo fisso
+2. Esame e decisione concernente il sequestro di targhe
+d) Tassa di prima immatricolazione
+36
 1. Tassa per ogni veicolo alla prima immatricolazione
 2.
 
+120.50.200.100.--
+
 30.–
 
-35
+37
 
 e) Permessi speciali
 
@@ -538,7 +540,7 @@ presenza cantieri)
 - in casi particolari e complicati, come pure per gli
 eventuali riesami tecnici in casi di permessi annuali,
 verranno fatturati i costi effettivi in base al tempo
-36
+38
 impiegato.
 2. Alla tassa base sono aggiunte in modo cumulativo
 le seguenti tasse:
@@ -551,7 +553,7 @@ le seguenti tasse:
 - per lo sbalzo posteriore
 - per il permesso festivo
 - per il permesso notturno
-37
+39
 - per le altre eccezioni non elencate
 3. Rilascio di un permesso speciale:
 - per gatto delle nevi o motoslitta
@@ -562,13 +564,13 @@ le seguenti tasse:
 emissione del duplicato durante la validità del
 permesso
 
+34
+
 Permesso Permesso
 unico Fr. duraturo
 annuale
 Fr.
 20.--
-
-80.--
 
 100.-300.--
 
@@ -576,7 +578,23 @@ Fr.
 
 40.-50.-50.-50.-100.-40.-40.-10.-20.-10.--
 
-240.-300.-300.-300.-240.-240.-60.-360.-60.-20.-20.-20.-20.--
+240.-300.-300.-300.--
+
+Cifra introdotta dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128.
+Cifra introdotta dal R 3.5.2017; in vigore dal 5.5.2017 - BU 2017, 128.
+36
+Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
+37
+Cifra abrogata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
+38
+Cifra modificata dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
+39
+Cifra modificata dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
+35
+
+80.--
+
+240.-240.-60.-360.-60.-20.-20.-20.-20.--
 
 30.--
 
@@ -584,17 +602,6 @@ b) Imprese o organizzazioni private
 Art. 7
 Nell’ambito della loro delega per gli esami successivi, le imprese o organizzazioni
 riscuotono la tassa corrispondente al genere di veicolo collaudato fissata nel presente Regolamento.
-
-34
-
-Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-Cifra abrogata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-36
-Cifra modificata dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
-37
-Cifra modificata dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
-35
-
 TITOLO III
 Disposizioni diverse
 Tasse diverse, competenza e importi
@@ -605,20 +612,20 @@ a) Maestri conducenti e scuole di guida
 
 Fr.
 
-38
+40
 
 2. Esame di controllo per maestro conducente
 3.
 
 300.--
 
-39
+41
 
 4. Omologazione di una sala di teoria
 5. Ispezione periodica o supplementare di una scuola di guida
 
 200.-fino a
-40
+42
 200.--
 
 b) Informazioni
@@ -645,10 +652,10 @@ licenza e targhe
 4. Perizia ordinata dall’autorità giudiziaria penale
 5. Dichiarazioni, autorizzazioni ed attestazioni diverse
 6. Tassa di richiamo
-41
+43
 
 7. Fotocopie diverse, per pagina
-42
+44
 8. Corsi di formazione
 
 da 50.-- a 1000.-100.--
@@ -657,37 +664,35 @@ da 50.-- a 1000.-100.--
 -.50
 da 50.-- a 1000.--
 
-43
+45
 
 Art. 8a
 Per i compiti previsti all’art. 23 del Regolamento della legge cantonale di applicazione alla
 legislazione federale sulla circolazione stradale del 2 marzo 1999, l’Area del supporto e del
 coordinamento della Divisione delle costruzioni preleva le tasse e fattura le spese seguenti:
-a) una tassa di esame da un minimo di fr. 50.-- ad un massimo di fr. 2000.-- a dipendenza della
-complessità dell’incarto;
-
-38
-
-Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
 40
-Cifra modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-41
-Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
-42
-Cifra introdotta dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
-43
-Art. introdotto dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
-39
 
+Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
+Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
+42
+Cifra modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
+43
+Cifra modificata dal R 21.12.2016; in vigore dal 1.1.2017 - BU 2016, 521.
+44
+Cifra introdotta dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
+41
+
+a)
 b)
 
+una tassa di esame da un minimo di fr. 50.-- ad un massimo di fr. 2000.-- a dipendenza della
+complessità dell’incarto;
 in alternativa alla tassa di cui alla lettera a), per casi particolarmente difficoltosi nei quali si
 rendono necessari sopralluoghi, trasferte, perizie ecc., possono essere messe a carico del
 richiedente le spese effettive in base al tempo impiegato.
 
 Tassa per mancata presentazione
-44
+46
 1Per la mancata presentazione, senza valida giustificazione, agli esami di guida ed agli
 Art. 9
 esami dei veicoli, può essere riscossa l’intera tassa dovuta.
@@ -732,14 +737,15 @@ Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e deg
 ed entra in vigore il 1° gennaio 1993.
 
 Pubblicato nel BU 1992, 407.
+45
+46
 
-44
-
+Art. introdotto dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
 Art. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
 
 ALLEGATO 1 (art. 1b)
 
-45
+47
 
 Tabella coefficienti di moltiplicazione
 CO2
@@ -760,7 +766,7 @@ Da grammi
 271
 ≥ 401
 
-45
+47
 
 CO2
 A grammi
