@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2017-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170401-fr-pdf-a.pdf"
+version: "2017-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 1er avril 2017)
+du 21 octobre 2014 (Etat le 6 mai 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -192,8 +192,8 @@ Production agricole
 Annexe12
 (art. 2, al. 1 et 2, 3, 4, 5, al. 1, 6, al. 1, et 7)
 
-Etats membres et zones concernés
-Les Etats membres de l’Union européenne et les zones considérés à risque élevé par
+États membres et zones concernés
+Les États membres de l’Union européenne et les zones considérés à risque élevé par
 rapport à l’introduction de la peste porcine africaine sont inscrits dans la décision
 d’exécution suivante:
 Acte de l’UE
@@ -207,8 +207,8 @@ Décision d’exécution 2014/709/UE de la Commission du
 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la
 peste porcine africaine dans certains États membres et abrogeant la
 décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63;
-modifiée en dernier lieu par la décision d’exécution (UE) 2017/564,
-JO L 80 du 25.3.2017, p. 35.
+modifiée en dernier lieu par la décision d’exécution (UE) 2017/767,
+JO L 114 du 3.5.2017, p. 26.
 
 1
 
@@ -216,7 +216,7 @@ Risque découlant d’une proximité relative avec la population
 de porcs sauvages contaminée par la peste porcine africaine
 
 Les zones touchées sont inscrites dans la partie I de l’annexe de la décision
-d’exécution susmentionnée et concernent les Etats membres de l’Union européenne
+d’exécution susmentionnée et concernent les États membres de l’Union européenne
 suivants:
 Estonie
 Lettonie
@@ -229,7 +229,7 @@ Risque découlant de la population de porcs sauvages contaminée
 par le virus de la peste porcine africaine
 
 Les zones touchées sont inscrites dans la partie II de l’annexe de la décision
-d’exécution susmentionnée et concernent les Etats membres de l’Union européenne
+d’exécution susmentionnée et concernent les États membres de l’Union européenne
 suivants:
 Estonie
 Lettonie
@@ -240,8 +240,8 @@ Pologne
 
 4
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 30 mars 2017, en vigueur depuis le
-1er avr. 2017 (RO 2017 2171).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 mai 2017, en vigueur depuis le
+6 mai 2017 (RO 2017 2699).
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
@@ -255,7 +255,7 @@ de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la situation épidémiologique est instable
 
 Les zones touchées sont inscrites dans la partie III de l’annexe de la décision
-d’exécution susmentionnée et concernent les Etats membres de l’Union européenne
+d’exécution susmentionnée et concernent les États membres de l’Union européenne
 suivants:
 Estonie
 Lettonie
@@ -269,7 +269,7 @@ de porcs sauvages contaminées par le virus de la peste porcine
 africaine: zones où la maladie est endémique
 
 Les zones touchées sont inscrites dans la partie IV de l’annexe de la décision
-d’exécution susmentionnée et concernent l’Etat membre de l’Union européenne
+d’exécution susmentionnée et concernent l’État membre de l’Union européenne
 suivant:
 Italie
 
