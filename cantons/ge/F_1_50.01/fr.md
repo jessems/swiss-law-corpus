@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/176215/fr"
+version: "2017-05-08"
+source: "https://www.lexfind.ch/tolv/176216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -34,8 +34,7 @@ b) l’établissement fermé de La Brenaz;
 c) l’établissement fermé de Curabilis;
 d) l’établissement ouvert avec section fermée de Villars;
 e) l’établissement ouvert Le Vallon;
-f) l’établissement ouvert de Montfleury;
-g) le centre éducatif de détention et d’observation de la Clairière.
+f) le centre éducatif de détention et d’observation de la Clairière. (1)
 3 L’établissement de détention administrative sous l’autorité de la direction générale, au sens de l’article 1, alinéa 3, de la loi, est l’établissement fermé de Favra. Le présent règlement
 s'y applique par analogie.
 4 L’établissement concordataire de détention administrative de Frambois n’est pas soumis au présent règlement.
@@ -577,10 +576,17 @@ F 1 50.01
 
 R sur l’organisation des établissements et le statut du personnel pénitentiaires
 
-Modification : néant
-
 Date d'adoption
-22.02.2017
 
 Entrée en vigueur
+
+22.02.2017
+
 01.03.2017
+
+29.03.2017
+
+08.05.2017
+
+Modification :
+1. a. : 1/2f ( d. : 1/2g >> 1/2f)
