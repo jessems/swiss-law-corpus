@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2017-04-22"
-source: "https://www.lexfind.ch/tolv/169807/fr"
+version: "2017-05-08"
+source: "https://www.lexfind.ch/tolv/169808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ c) la direction générale de l’administration fiscale cantonale, qui comprend
 4° la direction du contrôle,
 5° la direction des affaires fiscales,
 6° la direction du contrôle interne et des services généraux, (11)
-7° la direction des affaires juridiques; (18)
+7° la direction des affaires juridiques; (19)
 d) la direction générale de l’office du personnel de l’Etat, qui comprend :
 1° la direction administration et finances,
 2° la direction du développement des ressources humaines;
@@ -92,13 +92,13 @@ e) la direction générale de l’office des bâtiments, qui comprend :
 3° la direction de l’ingénierie et énergie,
 4° la direction de la gestion et valorisation,
 5° la direction pilotage et finance,
-6° la direction transversale et support; (18)
+6° la direction transversale et support; (19)
 f) l'office des poursuites, qui comprend :
 1° la direction de la préexécution,
 2° la direction des saisies et séquestres,
 3° la direction des caisses et services généraux,
 4° la direction financière et du contrôle interne,
-5° la direction juridique et de la formation; (18)
+5° la direction juridique et de la formation; (19)
 g) l'office des faillites, qui comprend :
 1° la direction de l'exécution forcée I,
 2° la direction de l'exécution forcée II,
@@ -206,9 +206,8 @@ c) l'office cantonal de la détention, auquel est rattaché le service des mesur
 8° l'établissement ouvert avec section fermée de Villars, (17)
 9° l'établissement ouvert Le Vallon, (2)
 
-10° l'établissement ouvert de Montfleury, (2)
-11° le centre éducatif de détention et d'observation de la Clairière, (2)
-12° la brigade de sécurité et des audiences; (16)
+10° le centre éducatif de détention et d'observation de la Clairière, (18)
+11° la brigade de sécurité et des audiences; (18)
 d) l'office cantonal de la population et des migrations, qui comprend :
 1° le bureau de l’intégration des étrangers,
 2° le service Suisses,
@@ -250,17 +249,17 @@ a) le secrétariat général, qui comprend :
 3° le contrôle interne,
 4° la logistique,
 5° l'organisation et la sécurité de l'information,
-6° la direction générale du projet Praille-Acacias-Vernets (PAV); (18)
+6° la direction générale du projet Praille-Acacias-Vernets (PAV); (19)
 b) l'office de l'urbanisme, qui comprend :
 1° la direction de la planification directrice cantonale et régionale,
 2° la direction du développement urbain – région rive droite,
 3° la direction du développement urbain – région rive gauche,
-4° la direction administrative et financière; (18)
+4° la direction administrative et financière; (19)
 c) l'office cantonal du logement et de la planification foncière, qui comprend :
 1° la direction immobilière,
-2° la direction locataires,(18)
+2° la direction locataires,(19)
 3° la direction de la planification et des opérations foncières,
-4° la direction administrative et juridique; (18)
+4° la direction administrative et juridique; (19)
 d) l'office cantonal de l’énergie;
 e) l'office du patrimoine et des sites,
 1° qui comprend :
@@ -275,7 +274,7 @@ f) l'office du registre foncier et de la mensuration officielle, qui comprend :
 g) l'office des autorisations de construire, qui comprend :
 1° la direction des autorisations de construire,
 2° la direction de l'inspectorat de la construction,
-3° la direction administrative et juridique. (18)
+3° la direction administrative et juridique. (19)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les fondations immobilières;
 b) les Services industriels de Genève (SIG);
@@ -306,8 +305,8 @@ d) la direction générale des véhicules, qui comprend :
 2° le service cantonal de la fourrière des véhicules; (3)
 e) la direction générale de l’environnement, qui comprend :
 1° le service de l'environnement et des risques majeurs, (1)
-
 2° le service de géologie, sols et déchets,
+
 3° le service de l’air, du bruit et des rayonnements non ionisants;
 f) la direction générale de l’eau, qui comprend :
 1° le service de la planification de l’eau,
@@ -331,7 +330,7 @@ a) le secrétariat général, qui comprend :
 – la logistique et les archives,
 – l'organisation et la sécurité de l'information,
 2° le contrôle interne,
-3° les ressources humaines; (18)
+3° les ressources humaines; (19)
 b) l’office cantonal de l’emploi, qui comprend :
 1° le service de l’office régional de placement,
 2° le service des mesures pour l’emploi,
@@ -448,9 +447,11 @@ Entrée en vigueur
 01.01.2017
 
 22.02.2017
+29.03.2017
 12.04.2017
 
 01.03.2017
+08.05.2017
 22.04.2017
 
 Modifications :
@@ -482,5 +483,6 @@ a. : 4/1g (d. : 4/1h-l >> 4/1g-k)
 n.t. : 5/1c phr. 1, 5/1f 3°;
 a. : 5/1a 8°, 5/1f 4° ( d. : 5/1f 5° >> 5/1f 4°)
 17. n.t. : 5/1c 8°
-18. n. : 3/1c 7°, 6/1a 6°;
+18. a. : 5/1c 10° (d. : 5/1c 11°-12° >> 5/1c 10°‑11°)
+19. n. : 3/1c 7°, 6/1a 6°;
 n.t. : 3/1e, 3/1f, 6/1b 4°, 6/1c 2°, 6/1c 4°, 6/1g, 8/1a
