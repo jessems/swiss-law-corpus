@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2014-07-30"
-source: "https://www.lexfind.ch/tolv/172369/fr"
+version: "2017-05-08"
+source: "https://www.lexfind.ch/tolv/172370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -34,17 +34,13 @@ matière pénale, du 27 août 2009,(2)
 arrête :
 
 Titre I Dispositions générales
-Art. 1 Champ d'application
+Art. 1 (8) Champ d'application
 Le présent règlement définit l'affectation, les formes d'exécution, les règles et les régimes applicables dans les établissements suivants (ci-après : établissements) :
-a) (6)
-b) Villars;
-c) Le Vallon;
-d) Montfleury;
-e) Favra;
-f) la Brenaz.
+a) l'établissement ouvert avec section fermée de Villars;
+b) l'établissement ouvert Le Vallon;
+c) l'établissement fermé de La Brenaz.
 Art. 2 Villars(6)
-1 L'établissement ouvert de Villars peut disposer d'une section fermée ainsi que de sections distinctes ou de secteurs aménagés, propres à garantir la mixité hommes-femmes, pour y
-accueillir :(6)
+1 L'établissement ouvert de Villars dispose d'une section fermée, ainsi que d’une section ouverte, pour y accueillir : (8)
 Affectation
 
 a) les personnes condamnées à une ou plusieurs peines privatives de liberté dont la durée totale est inférieure à 1 année ou qui doivent subir un solde de peine de moins de 6
@@ -54,8 +50,7 @@ nouvelles infractions, pour une durée maximale, en principe, de 12 mois, compre
 2 L'établissement de Villars peut également recevoir, sous réserve des priorités définies à l'alinéa 1 : (6)
 a) les personnes condamnées à des peines privatives de liberté de 3 ans au maximum;
 b) les personnes condamnées qui doivent subir un solde de peine, après imputation de la détention subie avant jugement, de moins de 3 ans;
-c) les personnes détenues au bénéfice d'une décision d'exécution anticipée et passibles d'une peine privative de liberté de moins de 3 ans;
-d) les personnes détenues avant jugement et passibles d'une peine privative de liberté de moins de 3 ans, avec l'accord des autorités judiciaires.
+c) les personnes détenues au bénéfice d'une décision d'exécution anticipée et passibles d'une peine privative de liberté de moins de 3 ans.
 3 En règle générale, la durée du séjour à l'établissement de Villars ne dépasse pas une année. (6)
 Formes d'exécution
 
@@ -63,9 +58,8 @@ Formes d'exécution
 a) l'exécution ordinaire, la semi-détention, les journées séparées, le travail externe ainsi que le travail et le logement externes;
 b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues des établissements et les personnes soumises au droit pénal militaire, si l'exécution a
 lieu en dehors du service.
-Art. 3 Le Vallon et Montfleury
-1 Les établissements ouverts du Vallon et de Montfleury peuvent disposer de sections distinctes ou de secteurs aménagés, propres à garantir la mixité hommes-femmes, pour y
-accueillir :
+Art. 3 Le Vallon (8)
+1 L’établissement ouvert Le Vallon accueille : (8)
 Affectation
 
 a) les personnes condamnées qui ont accompli, en règle générale, au moins la moitié de leur peine, s'il n'y a pas lieu de craindre qu'elles ne s'enfuient ou ne commettent de
@@ -75,42 +69,22 @@ mois après imputation de la détention subie avant jugement, s'il n'y a pas lie
 Formes d'exécution
 
 2 Ils pratiquent l'exécution sous la forme du travail externe, du travail et logement externes ainsi que de la semi-détention.
-Art. 4 Favra
-1 L'établissement fermé de Favra reçoit :
-Affectation
-
-a) les personnes condamnées à une ou plusieurs peines privatives de liberté inférieures à 3 ans;
-b) les personnes condamnées qui doivent subir un solde de peine de moins de 3 ans après imputation de la détention subie avant jugement;
-c) les personnes condamnées dont le solde de peine à exécuter est inférieur à 3 ans par rapport aux deux tiers de la peine ou à la date de fin de peine, selon l'appréciation de
-l'autorité de placement;
-d) les personnes détenues au bénéfice d'une décision d'exécution anticipée et passibles d'une peine privative de liberté de moins de 3 ans.
-2 En règle générale, la durée du séjour à l'établissement de Favra ne dépasse pas une année.
-Forme d'exécution
-
-3 L'établissement de Favra pratique :
-a) l'exécution ordinaire;
-b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues dans les établissements et les personnes soumises au droit pénal militaire, si l'exécution
-a lieu en dehors du service.
+Art. 4 (8)
 Art. 5 La Brenaz
 Affectation
 
-1 L'établissement fermé de la Brenaz reçoit les personnes condamnées à une ou plusieurs peines privatives de liberté ainsi que les personnes détenues au bénéfice d'une décision
-d'exécution anticipée pour une durée maximum, en principe, d'une année.
-2 La décision de placement des personnes détenues à la Brenaz doit être prise en conformité avec le niveau de sécurité de l'établissement.
+1 L'établissement fermé de La Brenaz reçoit les personnes condamnées à une ou plusieurs peines privatives de liberté, ainsi que les personnes détenues au bénéfice d'une décision
+d'exécution anticipée de peine privative de liberté.(8)
+2 La décision de placement des personnes détenues à La Brenaz doit être prise en conformité avec le niveau de sécurité de l'établissement.
 Forme d'exécution
 
-3 L'établissement de la Brenaz pratique :
+3 L'établissement de La Brenaz pratique :
 a) l'exécution ordinaire;
-b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues des établissements et les personnes soumises au droit pénal militaire, si l'exécution a
-lieu en dehors du service.
-Art. 6 Organisation et rattachement
-1 Pour atteindre les objectifs fixés par l'exécution de la sanction pénale, les établissements disposent d'une direction, de personnel de surveillance, social, éducatif et administratif.
-2 Les établissements peuvent également bénéficier de l'appui de personnel thérapeutique, social et médical externe.
-3 Les établissements sont placés sous l'autorité du directeur général de l'office cantonal de la détention. (4)
+b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues des établissements. (8)
+Art. 6 (8)
 Art. 7 Buts des établissements
 1 Les établissements ont notamment pour but d'améliorer le comportement de la personne détenue et de lui permettre d'établir au point de vue social et professionnel des liens
 indispensables à sa réinsertion, afin de prévenir la récidive.
-
 2 Les établissements qui pratiquent la semi-détention ont pour but de maintenir, dans la mesure du possible, les relations sociales et professionnelles de la personne détenue et de lui
 assurer un accompagnement adéquat.
 Art. 8 Plan d'exécution de la sanction pénale ou à titre anticipé
@@ -119,18 +93,22 @@ Art. 9 Autorité de placement et gestion des entrées
 1 Les autorités de placement sont désignées par les cantons auxquels incombe l'exécution du jugement ou de la décision. Le service de l'application des peines et mesures (ci-après :
 service placeur) est l'autorité de placement du canton de Genève.
 2 Les autorités de placement décident de la forme d'exécution.
-3 Le service placeur gère les entrées. (4)
+3 Le service placeur gère les entrées des personnes détenues sous l'égide des autorités genevoises. La direction de l'établissement en fait de même pour les personnes détenues sous
+l'égide des autorités d'autres cantons.(8)
 Art. 10 Informations à l'autorité de placement
 1 Le directeur de l'établissement porte à la connaissance du service placeur les informations et pièces susceptibles d'être transmises au Ministère public pour requérir une décision du
 Tribunal d'application des peines et des mesures ou pouvant justifier une modification de la forme d'exécution.(2)
 2 Le directeur de l'établissement informe également les autorités de placement des autres cantons des faits pouvant aboutir à des décisions postérieures au jugement.
-Art. 11 Ecrou
-1 Nul ne peut être placé dans un établissement s'il ne fait pas l'objet d'un ordre d'écrou délivré par l'autorité compétente.
-2 Lors de l'entrée d'une personne, une copie de l'écrou est remise au directeur de l'établissement.
-3 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des écrous.
-Art. 12 Libération
-1 A l'expiration de la validité de l'écrou, le directeur de l'établissement a l'obligation de libérer la personne détenue, à moins que celle-ci ne soit retenue pour une autre cause.
-2 Hormis le cas prévu à l'alinéa 1, la libération d'une personne détenue ne peut avoir lieu que sur l'ordre écrit et signé de l'autorité compétente.
+Art. 11(8) Titre de détention et liste des personnes détenues
+1 Nul ne peut être incarcéré s'il ne fait l'objet d'une décision exécutoire émanant d'une autorité judiciaire ou administrative compétente.
+
+2 L’établissement tient à jour la liste des personnes détenues sous forme électronique et en assure la conservation.
+3 Lors de l'entrée d'une personne détenue dans l'établissement, ainsi qu'au cours de son incarcération, le titre de détention doit se trouver en possession de l'établissement.
+4 L’établissement enregistre le titre de détention dans le dossier informatique de la personne détenue.
+Art. 12(8) Libération
+1 A l'expiration de la validité du titre de détention au sens de l'article 11, le directeur de l’établissement a l'obligation de libérer le détenu, à moins que ce dernier ne soit retenu pour une
+autre cause.
+2 En dehors des cas prévus à l'alinéa 1, la libération ne peut avoir lieu que sur ordre écrit et signé d'une autorité judiciaire ou administrative compétente.
 Art. 13 Volontaires
 1 Avec l'accord du directeur général de l'office cantonal de la détention et à titre exceptionnel, les établissements peuvent prolonger temporairement le séjour des personnes qui en font
 la demande et qui ont déjà été placées dans le cadre de l'exécution d'une sanction pénale.(4)
@@ -144,9 +122,9 @@ directeur général de l'office cantonal de la détention ou le directeur de l'�
 l'établissement.(4)
 2 Toute personne admise à pénétrer dans l'établissement doit justifier de son identité et se conformer aux prescriptions en vigueur dans l'établissement.
 Art. 16 Publicité du règlement
-1 Dans chaque chambre ou cellule, un exemplaire du présent règlement est à disposition des personnes détenues. Celui-ci est affiché dans l'établissement.
+1 Dans chaque chambre ou cellule, un exemplaire du présent règlement est à disposition des personnes détenues ou leur est remis dans une langue qu'elles comprennent. Le présent
+règlement est affiché dans l'établissement.(8)
 2 Le directeur de l'établissement informe les personnes détenues sur les adresses des sites Internet qui publient le droit positif en matière d'exécution des peines et des mesures.
-3 Les ordres de service, normes et barèmes applicables en relation avec les conditions de détention sont également portés à la connaissance des personnes détenues.
 
 Titre II Régime de la détention
 Chapitre I Autorités compétentes
@@ -173,19 +151,18 @@ Chapitre III Hygiène corporelle et nourriture
 Art. 20 Hygiène
 Les personnes détenues observent une hygiène corporelle appropriée. L'établissement y pourvoit de manière adéquate.
 Art. 21 Promenade et exercices physiques
-1 Les personnes détenues dans les établissements de Villars, Favra et la Brenaz qui exécutent leur peine sous la forme de l'exécution ordinaire bénéficient d'au moins une heure de
-promenade par jour dans les cours réservées à cet usage.(6)
+1 Les personnes détenues dans les établissements de Villars et de La Brenaz qui exécutent leur peine sous la forme de l'exécution ordinaire bénéficient d'au moins une heure de
+promenade par jour dans les cours réservées à cet usage.(8)
 2 Dans les limites déterminées, elles peuvent se livrer à des exercices physiques.
 Art. 22 Repas
 1 Les repas sont servis aux heures fixées par le directeur de l'établissement.
-2 En règle générale, il est interdit de faire venir des repas de l'extérieur, ainsi que de cuisiner en chambre ou cellule.
+2 En règle générale, il est interdit de faire venir des repas de l'extérieur. Le directeur de l’établissement peut autoriser les personnes détenues à cuisiner en cellule ou chambre. (8)
 Art. 23 Régime alimentaire
 1 La personne détenue bénéficie d'un régime alimentaire compatible avec ses convictions religieuses ou philosophiques.
 2 Un médecin prescrit, s'il y a lieu, le régime alimentaire des malades.
 
 Chapitre IV Service médical
 Art. 24 Service médical
-
 1 Sur demande, la personne détenue est autorisée à consulter un médecin. Le directeur de l'établissement peut contraindre une personne détenue à se soumettre à un contrôle médical,
 dans l'intérêt de celle-ci, des autres personnes détenues et du personnel.
 2 Les établissements bénéficient des services d'une unité mobile de médecine pénitentiaire ou d'un service médical sur site.
@@ -201,6 +178,7 @@ droit fédéral, ceux-ci sont pris en charge par le service placeur.
 Chapitre V Assistance spirituelle et sociale
 Art. 26 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée philosophique, librement et sans témoin. L'interlocuteur retenu doit être
+
 agréé par le chef du département de la sécurité et de l’économie(5) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire fixé par le directeur de l'établissement.
 Art. 27 Assistance sociale
@@ -214,18 +192,18 @@ Chapitre VI Contacts avec l'extérieur
 Art. 29 Autorisations de sortie
 Les autorisations de sortie sont octroyées conformément aux normes concordataires.
 Art. 30 Visites
-1 Les personnes détenues ont le droit de recevoir deux visiteurs dans les locaux communs, en principe deux fois par semaine aux établissements de Villars, Le Vallon et Montfleury et
-une fois par semaine aux établissements de Favra et de la Brenaz. Les visites en chambre ou en cellule sont interdites.(6)
+1 Les personnes détenues ont le droit de recevoir deux visiteurs dans les locaux communs, en principe deux fois par semaine aux établissements de Villars et Le Vallon et une fois par
+semaine à l'établissement de La Brenaz.(8) Les visites en chambre ou en cellule sont interdites. (6)
 2 Les visiteurs doivent être agréés auparavant par le directeur de l'établissement.
 3 La durée de la visite est, en principe, d'une heure.
 4 Pour le surplus, les modalités des visites sont fixées par le directeur de l'établissement.
 5 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des visites.
 Art. 31 Correspondance et colis
-1 La correspondance et les colis peuvent être ouverts par le directeur de l'établissement ou le personnel, en cas de doute quant à leur contenu.
+1 La correspondance et les colis peuvent être ouverts par le directeur de l'établissement ou, sur délégation, par les personnes désignées, en cas de doute quant à leur contenu. (8)
 2 L'examen du contenu de la correspondance et des écrits de l'avocat n'est pas permis.
 Art. 32 Téléphone
 1 Les appels téléphoniques sont autorisés pendant les heures fixées par le directeur de l'établissement. L'utilisation du téléphone portable est interdite pour les personnes détenues
-placées en exécution ordinaire.
+placées en exécution ordinaire, séjournant dans un établissement fermé.(8)
 2 En cas de nécessité ou d'abus, l'usage du téléphone peut être surveillé ou restreint par le directeur de l'établissement. L'écoute des conversations avec les avocats est interdite.
 Art. 33 Journaux
 Les personnes détenues peuvent s'abonner aux journaux et périodiques de leur choix. Dans un but éducatif, certaines publications peuvent être prohibées.
@@ -265,20 +243,21 @@ Art. 41 Activités diverses – plan d'exécution de la sanction pénale
 tout temps, d'un contrôle par le directeur de l'établissement ou le personnel.
 
 Chapitre X Discipline et sanctions
-Art. 42(4) Devoir général
+Art. 42(8) Devoir général
 Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du directeur général de l'office cantonal de la détention, ainsi que les ordres
-du directeur de l'établissement et du personnel.
+du directeur de l'établissement et du personnel pénitentiaire.
 Art. 43 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard du personnel, des autres personnes détenues et des tiers.
 Art. 44 Actes prohibés
 Il est interdit notamment :
 a) d'introduire dans l'établissement, de détenir ou de consommer de l'alcool, des stupéfiants et des médicaments, sous quelque forme que ce soit; l'article 24, alinéa 4, est
-réservé. Le directeur de l'établissement peut faire procéder aux contrôles urinaires ou sanguins nécessaires, avec le consentement de la personne concernée;
+réservé;(8)
 b) d'introduire dans l'établissement ou de détenir des armes ou autres objets dangereux;
 c) d'introduire dans l'établissement ou de détenir d'autres objets ou animaux que ceux autorisés par le directeur;
 d) de faire des inscriptions ou de fixer des images ailleurs qu'à l'emplacement prévu à cet effet, sans autorisation préalable du directeur ou du personnel;
 e) de jeter par les fenêtres un objet quelconque;
 f) de sortir des locaux de travail des outils, des ustensiles, des matériaux ou des marchandises, sans autorisation préalable du personnel;
+
 g) de sortir de l'établissement des matériaux ou des marchandises appartenant à ce dernier;
 h) d'exercer une violence physique ou verbale à l'égard du personnel, des autres personnes détenues et des tiers;
 i) de troubler l'ordre ou la tranquillité dans l'établissement ou les environs immédiats;
@@ -289,38 +268,74 @@ ou des cellules.
 2 Les personnes faisant l'objet d'une fouille corporelle ne doivent l'être que par du personnel du même sexe. Si la fouille implique un déshabillage, elle se fera en l'absence des autres
 personnes détenues.
 3 L'examen de l'intérieur du corps doit être effectué par un médecin ou un autre membre du personnel médical.
-Art. 46 Sanctions
+Art. 45A(8) Autres mesures de contrôle
+1 Le directeur de l’établissement, son suppléant et les membres du personnel pénitentiaire désignés à cet effet par une directive ou une procédure interne sont compétents pour
+ordonner à la personne détenue de se soumettre à des examens d'urine et à des tests éthylométriques, ainsi que pour effectuer ces mesures.
+2 Ces mesures de contrôle peuvent être effectuées en cas de soupçon de consommation de produits stupéfiants ou d'alcool.
+3 Elles peuvent également être effectuées en application du plan d’exécution de la sanction ou à la demande de l’autorité de placement.
+4 Des prises de sang ou des tests de salive peuvent être effectués par du personnel médical externe à l’établissement, à la demande du directeur de l’établissement, de son suppléant
+ou des membres du personnel pénitentiaire désignés à cet effet par une procédure ou une directive interne. Ces mesures de contrôle peuvent être effectuées dans les cas prévus aux
+alinéas 2 et 3.
+Art. 46(8) Sanctions
 1 Si une personne détenue enfreint le présent règlement ou contrevient au plan d'exécution de la sanction pénale, une sanction proportionnée à sa faute, ainsi qu'à la nature et à la
 gravité de l'infraction, lui est infligée.
 2 Avant le prononcé de la sanction, la personne détenue doit être informée des faits qui lui sont reprochés et être entendue. Elle peut s'exprimer oralement ou par écrit.
-3 Le directeur de l'établissement est compétent pour prononcer :
+3 Le directeur de l'établissement et son suppléant en son absence sont compétents pour prononcer :
 a) un avertissement écrit;
 b) la suppression, complète ou partielle, pour une durée maximum de 3 mois, des autorisations de sortie, des loisirs, des visites et de la possibilité de disposer des ressources
 financières;
 c) l'amende jusqu'à 1 000 F;
-d) les arrêts pour 10 jours au plus. (7)
-4 Les sanctions prévues à l'alinéa 3 peuvent être cumulées. (7)
-5 Lorsqu'il existe un cas de récusation du directeur de l'établissement au sens de l'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, le directeur général de
-l'office cantonal de la détention est compétent.(7)
-6 Il est possible de faire exécuter les arrêts dans un autre établissement. (7)
-7 Le directeur de l'établissement, sous sa responsabilité, tient à jour un registre des sanctions infligées, lequel doit être consultable en tout temps par la direction générale de l'office
-cantonal de la détention. (7)
-8 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention. (7)
+d) les arrêts pour 10 jours au plus.
+4 L'exécution de la sanction peut être prononcée avec un sursis ou un sursis partiel de 6 mois au maximum.
+5 Le sursis à l'exécution peut être révoqué lorsque la personne détenue fait l'objet d'une nouvelle sanction durant le délai d'épreuve.
+6 Lorsqu'il existe un cas de récusation du directeur de l'établissement au sens de l'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, le directeur général de
+l'office cantonal de la détention ou son suppléant est compétent.
+7 Le directeur de l’établissement peut déléguer la compétence de prononcer les sanctions prévues à l'alinéa 3 à d'autres membres du personnel gradé de l’établissement. Les
+modalités de la délégation sont prévues dans un ordre de service. Le placement d'une personne détenue en cellule forte pour une durée supérieure à 5 jours est impérativement
+prononcé par le directeur de l’établissement ou, en son absence, par son suppléant ou un membre du conseil de direction chargé de la permanence.
+8 Les sanctions prévues à l'alinéa 3 peuvent être cumulées.
+9 Il est possible de faire exécuter les arrêts dans un autre établissement.
+10 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des sanctions infligées, lequel doit être consultable en tout temps par la direction générale de l'office
+cantonal de la détention.
+11 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention.
+Art. 46A(8) Régime de sécurité renforcée
+1 Le directeur de l'établissement ou le directeur général de l'office cantonal de la détention sont compétents pour ordonner le placement de la personne détenue en régime de sécurité
+renforcée lorsque le régime normal de la détention présente des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective, des autres personnes condamnées,
+du personnel de l'établissement ou de la personne détenue.
+2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum, en fonction de la nature et de la gravité des risques; elle peut
+être renouvelée aux mêmes conditions.
+3 Les personnes condamnées doivent être entendues, oralement ou par écrit, par un membre de la direction de l'établissement ou de la direction générale de l'office cantonal de la
+détention, avant un placement en régime de sécurité renforcée.
 
 Titre III Droit de plainte et recours
 Art. 47 Observations
 1 Lorsqu'une personne détenue a une requête ou une remarque à présenter, elle s'adresse au directeur de l'établissement, verbalement ou par écrit.
 2 Si un différend subsiste, le directeur de l’établissement transmet les requêtes et remarques au directeur général de l'office cantonal de la détention. (4)
-Art. 48(4) Pétitions, plaintes et dénonciations
-En tout temps, la personne détenue peut adresser, sous pli fermé, une pétition, une plainte ou une dénonciation au directeur de l'établissement, à l'autorité de placement, au directeur
-général de l'office cantonal de la détention, au chef du département, à la commission des visiteurs officiels du Grand Conseil ou à toute autre autorité.
-Art. 49 Recours
-1 Le Ministère public et la personne condamnée peuvent recourir auprès de la chambre pénale d’appel et de révision de la Cour de justice contre les décisions prises par le directeur de
-l'établissement, le directeur général de l'office cantonal de la détention en matière d'exécution des peines et des mesures ainsi que de sanctions disciplinaires.(4)
-2 Le délai de recours est de 30 jours à partir de la notification de la décision.
-3 Toute décision indique le délai et l'autorité de recours.
-4 Le recours n'a d'effet suspensif que si le président de la chambre le décide.
-5 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables. (2)
+Art. 48(8) Dénonciation et pétition
+En général
+
+1 En tout temps, la personne détenue peut adresser, sous pli fermé, une dénonciation ou une pétition au directeur de l’établissement, à l'autorité de placement, au directeur général de
+l'office cantonal de la détention ou encore au chef du département. L'autorité saisie est compétente pour connaître de la dénonciation ou de la plainte, sous réserve des alinéas 3 et 4
+du présent article.
+2 Est réservée la possibilité de s'adresser à la commission des visiteurs officiels du Grand Conseil, aux instances de surveillance médicales, aux autorités judiciaires ou à toute autre
+autorité.
+Contre le personnel
+
+3 Le directeur de l'établissement est compétent pour connaître d'une dénonciation ou d'une pétition à l'encontre du personnel affecté à l'établissement.
+Contre le directeur de l'établissement
+
+4 Le directeur général de l'office cantonal de la détention est compétent pour connaître d'une dénonciation ou d'une pétition à l'encontre du directeur de l'établissement. A réception de
+la dénonciation ou de la pétition, le directeur de l'établissement a 20 jours pour formuler ses observations et produire toute pièce en rapport avec les faits dénoncés.
+Procédure de traitement
+
+5 L'autorité compétente établit les faits dans la mesure du nécessaire.
+6 L'autorité compétente peut refuser d'ouvrir une enquête si la dénonciation ou la pétition sont manifestement mal fondées, notamment si elles se bornent à critiquer des mesures
+d'organisation internes dictées par des impératifs organisationnels ou sécuritaires, ou si elles sont abusives. L’autorité compétente informe le dénonciateur ou les pétitionnaires de son
+refus.
+7 Le dénonciateur et les pétitionnaires n'ont pas la qualité de partie à la procédure. Néanmoins, ils sont informés par écrit des suites données à la dénonciation ou à la pétition.
+Art. 49(8) Recours
+Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute décision prise par le directeur de l'établissement, le directeur général de l'office
+cantonal de la détention ou leur suppléant délégué.
 
 Titre IV Grâce et libération conditionnelle
 Art. 50 Grâce
@@ -338,17 +353,13 @@ Art. 52 Régime concordataire
 2 Elles s'appliquent par analogie aux placements décidés par les autorités compétentes des cantons non concordataires ou dans les établissements non concordataires.
 
 Titre VI Dispositions finales et transitoires
-Art. 53(4) Instructions complémentaires et ordres de service
-1 Le directeur général de l'office cantonal de la détention édicte, sur la base du présent règlement, les instructions complémentaires nécessaires.
-2 Les ordres de service ou directives des directeurs des établissements sont soumis à l'approbation du directeur général de l'office cantonal de la détention.
-Art. 54 Clause abrogatoire
+Art. 53(8) Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement relatif aux établissements d'exécution de peines de courte durée, de fin de peine et de semi-détention, du 29 mai 1996;
 b) le règlement de la maison d'arrêt de Favra, du 15 octobre 1986.
-
-Art. 55 Entrée en vigueur
+Art. 54(8) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-Art. 56 Dispositions transitoires
+Art. 55(8) Dispositions transitoires
 Les dispositions du code pénal suisse modifiées les 13 décembre 2002 et 24 mars 2006 relatives au régime d'exécution des peines et aux droits et obligations du détenu s'appliquent
 aussi aux personnes condamnées en vertu de l'ancien droit.
 
@@ -388,8 +399,10 @@ Entrée en vigueur
 18.06.2014
 
 23.07.2014
+29.03.2017
 
 30.07.2014
+08.05.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
@@ -402,3 +415,6 @@ a. : 46/6 (d. : 46/7-9 >> 46/6-8)
 6. n.t. : 2 (note), 2/1 phr. 1, 2/2 phr. 1, 2/3, 2/4 phr. 1, 21/1, 30/1;
 a. : 1/a
 7. n.t. : 46/3d, 46/4, 46/5, 46/6, 46/7, 46/8
+8. n. : 45A, 46A;
+n.t. : 1, 2/1 phr. 1, 3 (note), 3/1 phr. 1, 5/1, 5/3b, 9/3, 11, 12, 16/1, 21/1, 22/2, 30/1 phr. 1, 31/1, 32/1 phr. 2, 42, 46, 48, 49;
+a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53 (d. : 54‑56 >> 53-55)
