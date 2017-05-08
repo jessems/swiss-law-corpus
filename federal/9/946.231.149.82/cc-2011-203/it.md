@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160304-it-pdf-a.pdf"
+version: "2017-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20170509/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20170509-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 4 marzo 2016)
+del 30 marzo 2011 (Stato 9 maggio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -359,7 +359,7 @@ Allegato 1
 Beni che possono essere utilizzati per la repressione interna
 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25
 febbraio 199813 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del
-25 giugno 199714 sul controllo dei beni a duplice impiego (OBDI).
+3 giugno 201614 sul controllo dei beni a duplice impiego (OBDI)15.
 2 I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la
 lotta antincendio:
 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a
@@ -386,29 +386,31 @@ c. nitroglicolo;
 d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
-4 I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
-dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
-fini di sicurezza e di lavoro:
+
 13
 14
+
+15
 
 6
 
 RS 514.511
-RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
-www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
-Prodotti industriali > Leggi ed elenchi dei beni).
+RS 946.202.1. L’all. 3 può essere consultato sul sito Internet seguente (SECO):
+www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli
+all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
+dei beni.
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle
+pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 
 Provvedimenti nei confronti della Libia. O
 
-4.1
-4.2
-
 946.231.149.82
 
-giubbotti antiproiettile con protezione balistica e protezione contro gli attacchi all’arma bianca;
-elmetti con protezione balistica e protezione antischegge, elmetti antisommossa, scudi antisommossa e scudi balistici.
-
+4 I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
+dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
+fini di sicurezza e di lavoro:
+4.1 giubbotti antiproiettile con protezione balistica e protezione contro gli attacchi all’arma bianca;
+4.2 elmetti con protezione balistica e protezione antischegge, elmetti antisommossa, scudi antisommossa e scudi balistici.
 5 Simulatori per l’addestramento all’uso di armi da fuoco diversi da quelli menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi informatici appositamente progettati.
 6 Apparecchiature per la visione notturna e la registrazione di immagini termiche e
 amplificatori d’immagine diversi da quelli menzionati dagli allegati 3 e 5 OBDI.
@@ -423,8 +425,8 @@ esseri umani mediante somministrazione di una sostanza chimica o di un
 gas letale;
 9.4 sistemi automatici per l’iniezione di droghe destinati all’esecuzione di esseri umani mediante somministrazione di una sostanza chimica letale.
 10 Cinture a scarica elettrica destinate alla contenzione degli esseri umani mediante
-somministrazione di scariche elettriche con tensione a vuoto superiore a 10 000
-V.
+somministrazione di scariche elettriche con tensione a vuoto superiore a
+10 000 V.
 11 Merci destinate alla contenzione degli esseri umani:
 11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione per disabili;
 11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le manette
@@ -435,8 +437,6 @@ causare dolore o sofferenze fisiche;
 (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1
 dell’allegato 5 OBDI.
 Sono esclusi i dispositivi individuali per la somministrazione di scariche elettriche che l’utente porta con sé per autodifesa.
-13 Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
-portatile per il loro rilascio:
 
 7
 
@@ -444,6 +444,8 @@ portatile per il loro rilascio:
 
 Commercio con l’estero
 
+13 Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
+portatile per il loro rilascio:
 13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante somministrazione o rilascio di una sostanza chimica paralizzante, non menzionati al
 numero 1 dell’allegato 5 OBDI.
 Sono esclusi i dispositivi portatili individuali, anche quando contengano
@@ -460,30 +462,30 @@ articoli di cui al presente elenco.
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 215
+Allegato 216
 (art. 2 cpv. 1 lett.a e b, 9a e 9b)
 
 Persone fisiche, imprese e organizzazioni soggette alle
 sanzioni finanziarie
 Nota bene
 1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato
-competente del Consiglio di sicurezza delle Nazioni Unite16.
+competente del Consiglio di sicurezza delle Nazioni Unite17.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite17.
-
-15
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite18.
 
 16
+
 17
+18
 
 Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
 (RU 2016 671).
 La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
 Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
-La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in
-formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 9
 
@@ -491,46 +493,49 @@ formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 Commercio con l’estero
 
-Allegato 318
+Allegato 319
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni interessate dalle
 sanzioni finanziarie
 
-18
+19
 
 10
 
-Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971 e 2016 477).
-È possibile ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 957 2073, 2014 541, 2015 985 2971, 2016 477 e
+2017 2805). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della
+SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.
 
 Provvedimenti nei confronti della Libia. O
 
 946.231.149.82
-Allegato 419
+Allegato 420
 (art. 4 cpv.1 e 2, 9a e 9b)
 
 Persone fisiche soggette al divieto di entrata e di transito
 Nota bene
 1. Il presente allegato corrisponde alle liste delle persone fisiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di
-sicurezza delle Nazioni Unite20.
+sicurezza delle Nazioni Unite21.
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions
-Management) il giorno feriale successivo al comunicato delle Nazioni Unite21.
-
-19
+Management) il giorno feriale successivo al comunicato delle Nazioni Unite22.
 
 20
+
 21
+22
 
 Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste
 di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016
 (RU 2016 671).
 La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary
 Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
-La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch >
+Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO,
+settore Sanzioni, Holzikofenweg 36, 3003 Berna.
 
 11
 
@@ -538,16 +543,17 @@ La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > 
 
 Commercio con l’estero
 
-Allegato 522
+Allegato 523
 (art. 4)
 
 Persone fisiche interessante dal divieto di entrata e di transito
 
-22
+23
 
 12
 
-Non pubblicato nella RU (RU 2013 255 2073, 2015 985 2971 e 2016 477). È possibile
-ordinare il testo presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 2073, 2015 985 2971, 2016 477 e 2017 2805).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
+economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+Svizzera.

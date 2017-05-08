@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160304-fr-pdf-a.pdf"
+version: "2017-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20170509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20170509-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 4 mars 2016)
+du 30 mars 2011 (Etat le 9 mai 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -365,7 +365,7 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
 du 25 février 1998 sur le matériel de guerre (OMG)13 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)14.
+l’ordonnance du 3 juin 201614 sur le contrôle des biens (OCB)15.
 
 2
 
@@ -402,12 +402,16 @@ f. 2,4,6-trinitrotoluène (TNT).
 13
 14
 
-6
-
 RS 514.511
+Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du
+18 juin 2004 sur les publications officielles (RS 170.512).
 RS 946.202.1. L’annexe 3 peut être consultée sur le site internet suivant:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels> Bases légales/listes des biens
+www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à
+l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+
+15
+
+6
 
 Mesures à l’encontre de la Libye. O
 
@@ -514,7 +518,7 @@ l’utilisation des biens cités dans la présente liste.
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
-Annexe 215
+Annexe 216
 (art. 2, al. 1, let. a et b, 9a et 9b)
 
 Personnes physiques, entreprises et entités visées par les
@@ -522,16 +526,16 @@ sanctions financières
 Remarque
 1. La présente annexe correspond aux listes des personnes physiques, entreprises et
 entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
-compétent16.
+compétent17.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies17.
-
-15
+par les Nations Unies18.
 
 16
 
 17
+
+18
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -540,9 +544,9 @@ La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/
 subsidiaires > Sanctions > Comité du Conseil concernant la Libye > Matériaux relatifs à
 la liste de sanctions.
 La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos. Une version imprimée
-de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne.
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 9
 
@@ -550,25 +554,25 @@ de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofen
 
 Commerce extérieur
 
-Annexe 318
+Annexe 319
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités visées par les
 sanctions financières
 
-18
+19
 
 10
 
 Cette annexe n’est pas publiée au RO (RO 2013 255 957 2073, 2014 541, 2015 985 2971,
-2016 477). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consultée sur www.seco.admin.ch > Thèmes > Politique économique
-extérieure > Sanctions/Embargos.
+2016 477, 2017 2805). Elle peut être commandée au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions /
+Embargos.
 
 Mesures à l’encontre de la Libye. O
 
 946.231.149.82
-Annexe 419
+Annexe 420
 (art. 4, al. 1 et 2, 9a et 9b)
 
 Personnes physiques visées par l’interdiction d’entrée et
@@ -576,16 +580,16 @@ de transit
 Remarque
 1. La présente annexe correspond aux listes des personnes physiques, entreprises et
 entités désignées par le Conseil de sécurité des Nations Unies ou par son comité
-compétent20.
+compétent21.
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données
 SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication
-par les Nations Unies21.
-
-19
+par les Nations Unies22.
 
 20
 
 21
+
+22
 
 Nouvelle teneur selon le ch. I 13 de l’O du 4 mars 2016 sur la reprise automatique des
 listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le
@@ -594,9 +598,9 @@ La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/
 subsidiaires > Sanctions > Comité du Conseil concernant la Libye > Matériaux relatifs à
 la liste de sanctions.
 La banque de données SESAM est librement accessible Internet: www.seco.admin.ch >
-Thèmes > Politique économique extérieure > Sanctions/Embargos. Une version imprimée
-de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne.
+Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
+> Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
 
 11
 
@@ -604,17 +608,17 @@ de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofen
 
 Commerce extérieur
 
-Annexe 522
+Annexe 523
 (art. 4)
 
 Personnes physiques visées par l’interdiction d’entrée et de
 transit
 
-22
+23
 
 12
 
-Cette annexe n’est pas publiée au RO (RO 2013 255 2073, 2015 985 2971, 2016 477).
-Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne
-ou consultée sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
-Sanctions/Embargos.
+Cette annexe n’est pas publiée au RO (RO 2013 255 2073, 2015 985 2971, 2016 477,
+2017 2805). Elle peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consultée sur www.seco.admin.ch > Economie extérieure et Coopération
+économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
