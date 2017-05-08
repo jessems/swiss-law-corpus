@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2016-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20160304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20160304-de-pdf-a.pdf"
+version: "2017-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20170509/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20170509-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 4. März 2016)
+vom 30. März 2011 (Stand am 9. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -362,14 +362,14 @@ Güter, die zur internen Repression verwendet werden können
 1
 
 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung
-vom 25. Februar 199813 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199714 (GKV) erfasst werden.
+vom 25. Februar 199813 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 201614 (GKV)15 erfasst werden.
 
 2
 
 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
+mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder
+geändert für die Bekämpfung von Ausschreitungen und Unruhen;
 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von Stromstössen zur Abwehr von Angreifern;
 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von Barrikaden;
 Fahrzeuge, besonders konstruiert für den Transport oder die
@@ -394,10 +394,11 @@ b.
 c.
 d.
 e.
-f.
 
 13
 14
+
+15
 
 6
 
@@ -413,19 +414,22 @@ Nitrocellulose (mit mehr als 12,5 % Stickstoff)
 Nitroglykol;
 Pentaerythrittetranitrat (PETN);
 Pikrylchlorid;
-2,4,6-Trinitrotoluol (TNT).
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
-www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
 
 Massnahmen gegenüber Libyen. V
 
-4
-4.1
-4.2
-
 946.231.149.82
+
+f.
+
+2,4,6-Trinitrotoluol (TNT).
+
+4
 
 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
 noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
@@ -433,6 +437,8 @@ wie folgt:
 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
 
+4.1
+4.2
 5
 
 Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten für
@@ -484,14 +490,15 @@ die nicht verändert wurden, um körperliche Schmerzen oder Leiden zu verursache
 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
 Elektroschock-Schilden, Elektroschockern (Paralysern) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
 die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen
-Schutz mitgeführt werden.
+
 7
 
 946.231.149.82
 
 Aussenhandel
 
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum persönlichen
+Schutz mitgeführt werden.
 13
 
 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
@@ -520,29 +527,30 @@ in dieser Liste aufgeführten Güter.
 Massnahmen gegenüber Libyen. V
 
 946.231.149.82
-Anhang 215
+Anhang 216
 (Art. 2 Abs. 1 Bst. a und b sowie Art. 9a und 9b)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzsanktionen richten
 Anmerkung
 1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
-bezeichneten natürlichen Personen, Unternehmen und Organisationen.16
+bezeichneten natürlichen Personen, Unternehmen und Organisationen.17
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
-durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.17
-
-15
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.18
 
 16
+
 17
+18
 
 Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme
 von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016
 (AS 2016 671).
 Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
-Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 9
 
@@ -550,45 +558,47 @@ SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 Aussenhandel
 
-Anhang 318
+Anhang 319
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
 gegen die sich die Finanzsanktionen richten
 
-18
+19
 
 10
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 957 2073, 2014 541,
-2015 985 2971, 2016 477). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch >
-Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+2015 985 2971, 2016 477, 2017 2805). Der Inhalt des Anhangs kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
 
 946.231.149.82
 
 Massnahmen gegenüber Libyen. V
 
-Anhang 419
+Anhang 420
 (Art. 4 Abs. 1 und 2 sowie Art. 9a und 9b)
 
 Natürliche Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
 Anmerkung
 1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen
-bezeichneten natürlichen Personen.20
+bezeichneten natürlichen Personen.21
 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung
-durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.21
+durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.22
 
-19
 20
 21
+22
 
 Fassung gemäss Ziff. I 13 der V vom 4. März 2016, in Kraft seit 4. März 2016
 (AS 2016 671).
 Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >
-Themen > Aussenwirtschaft > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen
+> Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 11
 
@@ -596,15 +606,17 @@ SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
 
 Aussenhandel
 
-Anhang 522
+Anhang 523
 (Art. 4)
 
 Natürliche Personen, gegen die sich das Ein- und
 Durchreiseverbot richtet
 
-22
+23
 
 12
 
 Dieser Anhang wird in der AS nicht veröffentlicht (AS 2013 255 2073, 2015 985 2971,
-2016 477). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+2016 477, 2017 2805). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen,
+Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
+Sanktionen/Embargos eingesehen werden.
