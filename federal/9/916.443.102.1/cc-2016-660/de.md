@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170422-de-pdf-a.pdf"
+version: "2017-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 22. April 2017)
+vom 21. November 2016 (Stand am 10. Mai 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -235,13 +235,11 @@ Betroffene Mitgliedstaaten und Gebiete
 Mitgliedstaaten der EU, in denen Schutz- und
 Überwachungszonen festgelegt sind
 
-Bulgarien
 Deutschland
 Frankreich
-Griechenland
 Italien
-Rumänien
-Tschechische Republik
+Schweden
+Slowakei
 Ungarn
 
 2
@@ -258,16 +256,14 @@ mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
-9. Februar 2017 betreffend Massnahmen zum Schutz vor
-Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
-Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/696, ABl. L 101 vom
-13.4.2017, S. 80.
+9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch
+Durchführungsbeschluss (EU) 2017/780, ABl. L 116 vom 5.5.2017,
+S. 30.
 
 15
 
-Fassung gemäss Ziff. II der V des BLV vom 20. April 2017, in Kraft seit 22. April 2017
-(AS 2017 2545).
+Fassung gemäss Ziff. I der V des BLV vom 8. Mai 2017, in Kraft seit 10. Mai 2017
+(AS 2017 2803).
 
 5
 
