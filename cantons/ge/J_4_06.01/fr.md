@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/178941/fr"
+version: "2017-05-10"
+source: "https://www.lexfind.ch/tolv/178942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -24,17 +24,22 @@ vu la loi sur le revenu déterminant unifié, du 19 mai 2005 (ci-après : la loi
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Institutions admises à utiliser le revenu déterminant unifié
-Les institutions admises à utiliser le revenu déterminant unifié pour le calcul de leurs prestations tarifaires, de leurs émoluments ou pour l’application de tarifs, au sens des articles 2,
-alinéas 2 et 3, et 12, lettre c, de la loi, sont les suivantes :
+Art. 1 (2) Institutions admises à utiliser le revenu déterminant unifié
+1 Les institutions admises à utiliser le revenu déterminant unifié pour le calcul de leurs prestations tarifaires, de leurs émoluments ou pour l'application de tarifs, au sens des articles 2,
+alinéas 2, lettre a, et 3, et 12, lettre c, de la loi, sont les suivantes :
 a) Institution de maintien, d'aide et de soins à domicile (IMAD) : application de tarifs;
-b) service des loisirs : application de tarifs; (1)
+b) service des loisirs : application de tarifs;
 c) service dentaire scolaire : application de tarifs;
 d) service de protection des mineurs : application de tarifs;
-e) service cantonal des naturalisations : calcul des émoluments;
-f) service des bourses et prêts d’études : application de l’exonération partielle des écolages aux élèves des écoles accréditées pour l’enseignement de la musique, de la
+e) service des bourses et prêts d’études : application de l’exonération partielle des écolages aux élèves des écoles accréditées pour l’enseignement de la musique, de la
 rythmique, de la danse et du théâtre;
-g) office cantonal du logement et de la planification foncière : accès à un logement subventionné et surtaxe liée à ce dernier.
+f) office cantonal du logement et de la planification foncière : accès à un logement d'utilité publique et calcul de la surtaxe liée à ce dernier.
+2 Les services de l'Etat visés à l'article 2, alinéa 2, lettre b, de la loi, sont les suivants :
+a) le service de protection de l'adulte;
+b) le service de protection des mineurs.
+3 Les fondations immobilières de droit public et leur secrétariat, respectivement visés par les articles 14A et 14F de la loi générale sur le logement et la protection des locataires, du 4
+décembre 1977, sont autorisés au sens de l'article 2, alinéa 2, lettre c, de la loi, à consulter le revenu déterminant dans le cadre de l'inscription, de la mise à jour et de la sélection des
+demandes de logement d'utilité publique.
 Art. 2 Attributions du centre de compétences du revenu déterminant unifié
 Le centre de compétences du revenu déterminant unifié assure notamment les tâches suivantes, au sens des articles 3B de la loi et 13 du règlement sur l’organisation et la
 gouvernance des systèmes d’information et de communication, du 26 juin 2013 :
@@ -61,22 +66,47 @@ Art. 4 Calcul du revenu déterminant unifié en cas de non-disponibilité des é
 a) lorsque le contribuable est assujetti à l’impôt à la source;
 b) lorsque l'administration fiscale cantonale n'a pas communiqué au centre de compétences du revenu déterminant unifié les données suffisantes pour le calcul automatique du
 revenu déterminant unifié.
-2 Pour les contribuables dont les éléments de revenus et de fortune ne sont pas disponibles au sens de l’alinéa 1, le socle du revenu déterminant unifié est calculé sur la base des
-éléments de revenus bruts retenus par l’administration fiscale cantonale, multipliés par le coefficient de 0,95. Ce coefficient est calculé par l'administration fiscale cantonale sur la base
-du revenu déterminant unifié des contribuables imposés selon le barème ordinaire. Il est révisé périodiquement.
-3 Les revenus bruts au sens de l’alinéa 2 sont les suivants :
-a) le revenu de l’activité dépendante, respectivement indépendante, y compris les prestations découlant des régimes de l’assurance-chômage, de l’assurance-maladie, de
-l’assurance-accidents et des allocations pour perte de gain;
-b) les rentes et pensions.
-Art. 5 Déductions pour lesquelles un forfait est pris en compte
-En application de l’article 5, alinéa 2, de la loi, les déductions suivantes peuvent être déterminées de manière forfaitaire :
-a) les déductions liées à l'acquisition du revenu, au sens de l’article 5, alinéa 1, lettres a, b et c, de la loi;
-b) les frais professionnels au sens de l’article 29, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, visés à l’article 5, alinéa 1, lettre d, de la loi.
-Art. 6 Actualisation du revenu déterminant unifié
-1 L’intéressé qui remplit les conditions fixées à l’article 10, alinéa 2, de la loi demande l’actualisation de son revenu déterminant unifié auprès du service qui lui a octroyé la prestation
+2 Pour les contribuables dont les éléments de revenus et de fortune ne sont pas disponibles au sens de l’alinéa 1, le coefficient appliqué aux revenus bruts est de 0,87. Ce coefficient
+est fixé par le département chargé des politiques sociales, en fonction des calculs effectués par l'administration fiscale cantonale sur la base du revenu déterminant unifié des
+contribuables imposés selon le barème ordinaire. Il est révisé périodiquement.(2)
+3 Les revenus bruts au sens de l'alinéa 2 sont les suivants :
+a) le revenu de l'activité dépendante, respectivement indépendante, y compris les prestations découlant des régimes de l'assurance-chômage, de l'assurance-maladie, de
+l'assurance-accidents, de l'assurance militaire et des allocations pour perte de gain;
+b) les rentes et pensions;
+c) les prestations versées au titre de la législation fédérale et cantonale en matière d'allocations familiales. (2)
+4 Sont déduites des revenus bruts les pensions alimentaires et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé judiciairement ou de fait, ainsi que les
+contributions d'entretien versées au partenaire ou ex-partenaire enregistré en cas de suspension de la vie commune ou de dissolution du partenariat enregistré.(2)
+5 Les éléments de fortune considérés comme n'étant pas disponibles au sens de l'alinéa 1 doivent être déclarés et justifiés par l'intéressé. (2)
+Art. 5 (2) Actualisation du revenu déterminant unifié
+1 L'intéressé qui remplit les conditions fixées à l'article 10, alinéa 2, de la loi, demande l'actualisation de son revenu déterminant unifié auprès du service qui lui a octroyé la prestation
 sociale ou du service compétent pour traiter sa nouvelle demande de prestation.
-2 Concernant l’aide sociale, l’actualisation du revenu déterminant unifié, qui intervient sur une base mensuelle au sens de l’article 21 de la loi sur l’insertion et l’aide sociale individuelle,
+2 Concernant l'aide sociale, l'actualisation du revenu déterminant unifié, qui intervient sur une base mensuelle au sens de l'article 21 de la loi sur l'insertion et l'aide sociale individuelle,
 du 22 mars 2007, est annualisée dans la base unique de données du revenu déterminant unifié.
+Art. 6 (2) Revenus et déductions sur le revenu pour lesquels un coefficient ou un forfait est pris en compte
+1 En application de l'article 4, alinéa 2, de la loi, les éléments de revenus suivants sont déterminés au moyen d'un coefficient :
+a) le rendement de la fortune mobilière visé à l'article 4, alinéa 1, lettre d, de la loi;
+b) le rendement de la fortune immobilière visé à l'article 4, alinéa 1, lettre e, de la loi.
+2 En application de l'article 5, alinéa 2, de la loi, les déductions ci-après sontdéterminées comme suit :
+Au moyen d'un coefficient
+
+a) les déductions liées à l'acquisition du revenu visées à l'article 5, alinéa 1, lettres a, b et c, de la loi;
+b) les frais professionnels, de même que les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, visés à l'article 5, alinéa 1, lettre
+d, de la loi.
+Au moyen d'un forfait
+
+c) les frais liés à un handicap visés à l'article 5, alinéa 1, lettre g, de la loi, sauf si ceux-ci ont pu être établis conformément à l'article 6A, lettre b, du présent règlement.
+3 Les coefficients et forfaits au sens des alinéas 1 et 2 sont fixés par le département chargé des politiques sociales, en fonction des calculs effectués par l'administration fiscale
+cantonale. Ils sont révisés périodiquement.
+Art. 6A (2) Période de prise en compte des éléments en cas d'actualisation
+En application de l'article 10, alinéa 4, de la loi, les éléments suivants sont actualisés sur la base de la situation au 31 décembre de l'année précédant l'actualisation :
+a) le produit de l'activité lucrative indépendante visé à l'article 4, alinéa 1, lettre b, de la loi;
+b) les frais liés à un handicap visés à l'article 5, alinéa 1, lettre g, de la loi;
+c) les frais médicaux et dentaires à charge visés à l'article 5, alinéa 1, lettre h, de la loi;
+d) les éléments de fortune immobilière et mobilière visés à l'article 6 de la loi.
+
+Art. 6B (2) Actualisation en lien avec les prestations tarifaires
+Le processus d'actualisation du revenu déterminant unifié selon l'article 10, alinéas 1 et 3, de la loi s'applique également aux prestations délivrées par les services et institutions visés à
+l'article 1, alinéa 1, lettre f, et alinéa 3, du présent règlement.
 
 Chapitre III Hiérarchie des prestations
 Art. 7 Cas particuliers
@@ -102,25 +132,36 @@ personnes intéressées.
 Art. 9 Traitement et protection des données
 Chaque service ou entité ayant accès à la base unique de données du revenu déterminant unifié au sens de l’article 2 de la loi est tenu au respect des dispositions légales en matière
 de protection des données, de secret fiscal et de communication des données liées au revenu déterminant unifié.
-
-Art. 10 Autorité sur les données
-Les services et entités intégrés au dispositif du revenu déterminant unifié au sens de l’article 13 de la loi sont responsables des données qu’ils fournissent au système d’information du
-revenu déterminant unifié, en termes de qualité, de sécurité et de collecte des données personnelles au sens des articles 36 à 38 de la loi sur l’information du public, l’accès aux
-documents et la protection des données personnelles, du 5 octobre 2001.
+Art. 9A (2) Entraide administrative
+1 En vue de prévenir des versements indus de prestations sociales, les services et institutions délivrant des prestations visées à l'article 13 de la loi, ainsi que l’office cantonal de la
+population et des migrations et l’administration fiscale cantonale en qualité de services fournisseurs de données au sens de l’article 13C de la loi, peuvent requérir entre eux, au besoin
+par voie électronique, les pièces et informations nécessaires et pertinentes pour accomplir les tâches suivantes :
+a) établir le droit aux prestations;
+b) calculer et verser les prestations;
+c) demander la restitution des prestations indûment versées et faciliter les procédures de recouvrement y relatives.
+2 Le département chargé des politiques sociales, soit pour lui la direction générale de l'action sociale, tient à jour un fichier des services et collaborateurs autorisés à consulter et
+transmettre les pièces et informations au sens de l'alinéa 1. Ce fichier est mis à jour périodiquement.
+3 Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les services et institutions visés à l'alinéa 1 peuvent s'échanger les pièces et
+informations qu'elle a fournies.
+Art. 10(2) Autorité sur les données
+Les services et entités intégrés au dispositif du revenu déterminant unifié sont responsables des données qu’ils fournissent au système d’information du revenu déterminant unifié, en
+termes de qualité, de sécurité et de collecte des données personnelles au sens des articles 36 à 38 de la loi sur l’information du public, l’accès aux documents et la protection des
+données personnelles, du 5 octobre 2001.
 Art. 11 Niveaux et modalités d’accès aux données
-1 L’accès à la base unique de données du revenu déterminant unifié comporte 3 niveaux :
+1 L'accès à la base unique de données du revenu déterminant unifié comporte 4 niveaux : (2)
 a) l’accès à un code tarifaire;
 b) l’accès au montant du revenu déterminant unifié;
-c) l’accès au détail du calcul du revenu déterminant unifié et des prestations.
+c) l'accès au détail du calcul du revenu déterminant unifié; (2)
+d) l'accès au détail des prestations sociales. (2)
 2 Les services et entités qui utilisent le revenu déterminant unifié doivent disposer de l’autorisation formelle du demandeur de la prestation ou de la personne concernée pour accéder à
 leurs données personnelles sensibles.
 Art. 12 Autorisations d’accès à la base unique de données du revenu déterminant unifié
 1 Les services et entités intégrés au dispositif du revenu déterminant unifié attribuent les droits d’accès à la base unique de données du revenu déterminant unifié. Les collaborateurs
 autorisés n’accèdent qu’aux données qui sont nécessaires à leur activité.
-2 Les services qui accordent des prestations sociales au sens de l’article 2, alinéa 1, de la loi, déterminent également le niveau d’accès selon l’article 11, alinéa 1, lettres b ou c, du
-présent règlement.
-3 Les services et entités qui utilisent le revenu déterminant unifié pour le calcul de prestations tarifaires au sens de l’article 1 du présent règlement disposent du niveau d’accès visé à
-l’article 11, alinéa 1, lettre a, du présent règlement.
+2 Les services qui accordent des prestations sociales au sens de l’article 2, alinéa 1, de la loi, ainsi que ceux visés par l'article 2, alinéa 2, lettres b et c, de la loi, déterminent le niveau
+d’accès selon l’article 11, alinéa 1, lettres b, c ou d, du présent règlement.(2)
+3 Les services et entités qui utilisent le revenu déterminant unifié pour le calcul de prestations tarifaires au sens de l’article 1, alinéa 1, lettres a à e, du présent règlement, disposent du
+niveau d’accès visé à l’article 11, alinéa 1, lettre a, du présent règlement. (2)
 4 Les collaborateurs qui ont accès à la base unique de données du revenu déterminant unifié au sens de l’article 11, alinéa 1, lettres a, b et c, du présent règlement sont tenus au secret
 fiscal et sont assermentés au sens de l’article 11, alinéas 2 et 3, de la loi de procédure fiscale, du 4 octobre 2001.
 Art. 13 Contrôle des accès à la base unique de données du revenu déterminant unifié
@@ -150,9 +191,15 @@ invalidité.
 coefficients visés à l’article 4A du règlement d’exécution de la loi déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, continuent à s'appliquer, pendant une
 période de 2 ans à compter de l'entrée en vigueur du présent règlement, de la manière suivante :
 a) pour les personnes soumises à l’impôt au barème ordinaire, le revenu déterminant est calculé sur la base du revenu brut fiscal résultant du dernier avis de taxation de
+
 l'administration fiscale cantonale, multiplié par le coefficient 0,96, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi;
 b) pour les personnes imposées à la source, le revenu déterminant est calculé sur la base du produit brut de l'activité lucrative ou du salaire brut le plus récent, multiplié par le
 coefficient 0,94, augmenté d’un quinzième de la fortune calculée en application des articles 6 et 7 de la loi.
+Modification du 3 mai 2017
+
+4 En cas de non-disponibilité des éléments de revenus et de fortune, le calcul du socle du revenu déterminant unifié pour l’année 2017, basé sur les éléments de revenus bruts retenus
+par l’administration fiscale cantonale en 2015, reste soumis aux dispositions de l’ancien droit. L’ancien droit s’applique également au calcul du socle du revenu déterminant unifié pour
+les années antérieures à 2017.(2)
 
 Annexe (Art. 8, al. 1)
 Données contenues dans la base unique de données du revenu déterminant unifié et visées à l’article 13C, alinéa 2, de la loi
@@ -184,7 +231,6 @@ numéro d’appartement
 lettre g : identifiant de la personne créé par l’office cantonal de la population et des migrations à l’usage exclusif du revenu déterminant unifié
 numéro de référence OCPM codé
 lettre h : employeur
-
 raison sociale
 enseigne
 adressage
@@ -210,11 +256,14 @@ date de fin de l’absence
 Nom de la donnée
 Année
 Identifiant assujettissement
-Date début assujettissement
+Date de début assujettissement
 Date de fin assujettissement
+Nombre de jours d'assujettissement
+Flag double assujettissement
 Identifiant dossier
 Numéro du contribuable
 Rôle (dossier IBO ou IS)
+Résidence fiscale
 Flag dossier sensible
 Numéro de taxation
 Date notification au contribuable
@@ -228,8 +277,9 @@ Date de naissance du contribuable
 Etat civil du contribuable
 Sexe du contribuable
 Numéro de référence du contribuable
-N° AVS13 contribuable
+N° AVS13 du contribuable
 Nom du contribuable à la date de l'assujettissement
+
 Prénom du contribuable à la date de l'assujettissement
 Etat civil du contribuable à la date de l'assujettissement
 Nom du conjoint
@@ -250,7 +300,7 @@ Nombre de demi-charges
 Revenu brut
 Fortune brute
 Montant du bordereau d'impôt
-Toutes les rubriques de la déclaration fiscale contenant un montant
+Toutes les rubriques de la déclaration fiscale contenant un montant (2)
 
 3) Données de prestations
 Ces données concernent les prestations visées à l’article 3, alinéa 3, de la loi.
@@ -272,8 +322,12 @@ Entrée en vigueur
 06.09.2014
 
 16.11.2016
+03.05.2017
 
 01.01.2017
+10.05.2017
 
-Modification :
+Modifications :
 1. n.t. : 1/b
+2. n. : 4/4, 4/5, 6A, 6B, 9A, 11/1d, 17/4;
+n.t. : 1, 4/2, 4/3, 5, 6, 10, 11/1 phr. 1, 11/1c, 12/2, 12/3, annexe (ch. 2)
