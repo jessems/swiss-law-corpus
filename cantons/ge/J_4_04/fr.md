@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/179030/fr"
+version: "2017-05-10"
+source: "https://www.lexfind.ch/tolv/179031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31759"
 format: "pdf"
 ---
@@ -215,10 +215,12 @@ e) le 50% du produit de l’exercice d’une activité lucrative du mineur, memb
 f) une franchise sur le revenu provenant d’une activité lucrative, variant en fonction du taux d’activité lucrative, définie par règlement du Conseil d’Etat, à titre de prestation à
 caractère incitatif.
 3 Ne sont pas prises en compte dans le calcul du revenu les déductions suivantes :
-a) les frais professionnels au sens de l’article 29, lettre a, LIPP et les frais de perfectionnement et de reconversion professionnels au sens de l’article 29, lettre b, LIPP; les frais
-justifiés par l’usage commercial et professionnel au sens de l’article 30 LIPP pour les personnes exerçant une activité lucrative indépendante;
+a) les frais professionnels au sens de l’article 29, alinéas 1 et 2, LIPP et les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris,
+au sens et dans la limite de l’article 36B LIPP; les frais justifiés par l’usage commercial et professionnel au sens de l’article 30 LIPP pour les personnes exerçant une activité
+lucrative indépendante;(14)
 b) les frais de garde des enfants au sens de l’article 35 LIPP;
-c) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP.
+c) les frais médicaux et dentaires au sens de l’article 32, lettre b, LIPP; (14)
+d) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP. (14)
 4 Sont prises en compte à titre de déductions sur le revenu la pension alimentaire effectivement versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré
 dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d’entretien versées à l’un des parents pour les enfants sur lesquels il a l’autorité parentale dans les limites et
 aux conditions fixées par règlement du Conseil d’Etat.
@@ -265,10 +267,10 @@ Art. 29 Paiements à un tiers
 1 Pour garantir unusage conforme à leur but, l’Hospice général peut payer le loyer en mains du bailleur et la prime d'assurance-maladie obligatoire en mains de l'assureur.
 2 Lorsque le bénéficiaire n'emploie pas les prestations d'aide financière pour son entretien et pour celui des personnes dont il a la charge, ou s'il est prouvé qu'il n'est pas capable de
 les affecter à ce but, l'Hospice général verse les prestations à un tiers qualifié ayant envers le bénéficiaire un devoir d'assistance ou s'occupant de ses affaires en permanence.
+
 3 Les prestations versées à un tiers ne peuvent être compensées avec des créances à l'égard du bénéficiaire. Elles doivent être utilisées exclusivement pour l'entretien du bénéficiaire
 et des personnes dont il a la charge.
 4 Le tiers qui reçoit les prestations d'aide financière doit faire rapport sur leur emploi à l'Hospice général.
-
 5 Le conjoint ou le partenaire enregistré est assimilé à un tiers.
 Art. 30 Compensation
 L'Hospice général peut compenser les sommes dues par le bénéficiaire avec des prestations d’aide financière échues qu’il est tenu de verser au sens de la présente loi, pour autant
@@ -351,10 +353,10 @@ d'aide financière sont remboursables.
 2 Il en est de même lorsque le bénéficiaire est entré en possession d'une fortune importante, a reçu un don, réalisé un gain de loterie ou d'autres revenus extraordinaires ne provenant
 pas de son travail, ou encore lorsque l'équité l'exige pour d'autres raisons.
 3 L'action en restitution se prescrit par 5 ans, à partir du jour où l'Hospice général a eu connaissance du fait qui ouvre le droit au remboursement. Le droit au remboursement s'éteint au
+
 plus tard 10 ans après la survenance du fait.
 Art. 41 Obligations des héritiers
 1 Lorsqu'une personne décède alors qu'elle est au bénéfice des prestations d'aide financière prévue par la présente loi, ses héritiers doivent rembourser les prestations dont a bénéficié
-
 le défunt à concurrence de l'actif net recueilli, avant calcul des droits de succession.
 2 Le droit de demander le remboursement se prescrit par 10 ans à partir du dernier versement de prestations d'aide financière octroyée par l'Hospice général.
 Art. 42 Remise
@@ -435,11 +437,11 @@ Art. 44 Prestations d'aide d'urgence
 comprennent :
 a) le logement dans un lieu d'hébergement collectif;
 b) la nourriture;
+
 c) la mise à disposition de vêtements et d'articles d'hygiène de base;
 d) les soins de santé indispensables;
 e) l'octroi, en cas de besoin établi, d'autres prestations de première nécessité.
 2 Le règlement d'exécution précise la nature et l'étendue des prestations d'aide d'urgence.
-
 Art. 45 Subsidiarité des prestations et procédure
 1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu.
 2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande.
@@ -520,6 +522,7 @@ prestations n'a pas duré plus de 6 mois.(6)
 prestations prévues par l'ancienne loi, dans la mesure où elles remplissent les conditions de son article 2. (6)
 5 Peuvent également bénéficier de ces prestations les personnes qui ont épuisé leurs droits aux prestations de chômage (régime fédéral et cantonal) avant l'entrée en vigueur de
 l'article 58, alinéa 2, de la présente loi, sans avoir pu déposer une demande de prestations, et qui cumulativement :
+
 a) remplissent les conditions de l'article 2 de l'ancienne loi;
 b) déposent leur demande dans un délai de 30 jours dès l'entrée en vigueur de l'article 58, alinéa 2, de la présente loi. (6)
 Droit applicable
@@ -598,6 +601,7 @@ a. : 19
 11. n.t. : 42A/2
 12. n. : 21A, 21B, 60/13, 60/14; n.t. : 21/2c
 13. a. : 4/4
+14. n. : (d. : 22/3c >> 22/3d) 22/3c; n.t. : 22/3a
 
 26.06.2008
 11.11.2008
@@ -619,6 +623,7 @@ a. : 19
 18.09.2015
 17.12.2015
 18.03.2016
+27.01.2017
 
 01.11.2012
 15.05.2014
@@ -627,3 +632,4 @@ a. : 19
 19.12.2015
 01.01.2017
 01.01.2017
+10.05.2017
