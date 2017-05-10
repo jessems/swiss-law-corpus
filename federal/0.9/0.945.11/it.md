@@ -4,8 +4,8 @@ sr: "0.945.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/70_72_14"
 title: "Convenzione del 22 novembre 1928 concernente le esposizioni internazionali (con Protocollo e Protocollo di firma)"
 lang: "it"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/70_72_14/19890801/it/pdf-a/fedlex-data-admin-ch-eli-cc-47-70_72_14-19890801-it-pdf-a.pdf"
+version: "2017-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/70_72_14/20170511/it/pdf-a/fedlex-data-admin-ch-eli-cc-47-70_72_14-20170511-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 1930
 Ratificazione depositata dalla Svizzera il 17 dicembre 19303
 Entrata in vigore per la Svizzera il 17 gennaio 1931
 
-(Stato 1° agosto 1989)
+(Stato 11 maggio 2017)
 
 I sottoscritti plenipotenziari dei Governi qui appresso enumerati, riuniti in conferenza a Parigi dal 12 al 22 novembre 1928,
 hanno, di comune accordo e con riserva della ratificazione, convenuto le
@@ -56,20 +56,23 @@ le esposizioni organizzate da un solo paese in un altro paese, su invito di
 quest’ultimo.
 
 I paesi contraenti sono d’accordo di rifiutare alle esposizioni internazionali, cui si
-applica la presente Convenzione, che non soddisfino agli obblighi che si sono preCS 14 322
+applica la presente Convenzione, che non soddisfino agli obblighi che si sono pre-
+
+CS 14 321; FF 1929 II 33 ediz. ted. 33 ediz. franc.
 1
 Dal testo originale francese.
 2
 Nel suo insieme, la presente convenzione è solamente applicabile per la Svizzera nei suoi
-rapporti con le parti contraenti che non fanno parte del protocollo d’emendamento del
-30 novembre 1972 (vedi RS 0.945.113). Vedi la lista degli stati contraenti della conv. e
-del protocollo.
+rapporti con le parti contraenti che non fanno parte del prot. d’emendamento del 30 nov.
+1972 (RS 0.945.113). Vedi la lista degli stati contraenti della conv. e del prot.
 3
 RU 47 13
 
 1
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 visti, il patronato e le sovvenzioni di Stato, nonchè tutti gli altri vantaggi previsti ai
 titoli III, IV e V qui appresso.
@@ -105,17 +108,19 @@ Le esposizioni generali sono distinte in due categorie:
 
 2
 
-Nuovo testo giusta l’art. I del prot. del 10 maggio 1948, approvato dall’Ass. fed. il
-5 dic. 1950 e in vigore per la Svizzera dal 23 aprile 1951 (RU 1952 202).
-Nuovo testo giusta l’art. I del prot. del 10 maggio 1948, approvato dall’Ass. fed. il
-5 dic. 1950 e in vigore per la Svizzera dal 23 aprile 1951 (RU 1952 202).
-Nuovo testo giusta l’art. I del prot. del 10 maggio 1948, approvato dall’Ass. fed. il
-5 dic. 1950 e in vigore per la Svizzera dal 23 aprile 1951 (RU 1952 202).
+Nuovo testo giusta l’art. I del prot. del 10 mag. 1948, approvato dall’AF il 5 dic. 1950 e in
+vigore per la Svizzera dal 23 apr. 1951 (RU 1952 207 206; FF 1950 I 753 ediz. ted. e fr.).
+Nuovo testo giusta l’art. I del prot. del 10 mag. 1948, approvato dall’AF il 5 dic. 1950 e in
+vigore per la Svizzera dal 23 apr. 1951 (RU 1952 207 206; FF 1950 I 753 ediz. ted. e fr.).
+Nuovo testo giusta l’art. I del prot. del 10 mag. 1948, approvato dall’AF il 5 dic. 1950 e in
+vigore per la Svizzera dal 23 apr. 1951 (RU 1952 207 206; FF 1950 I 753 ediz. ted. e fr.).
 Per il nuovo tenore di questo art. vedi il prot. del 16 nov. 1966 (vedi l’allegato qui
 appresso), il quale non è stato firmato da tutte le parti contraenti (vedi il campo
 d’applicazione qui appresso).
 
 Esposizioni internazionali. Conv.
+
+0.945.11
 
 Prima categoria: le esposizioni, generali che importano, per i paesi invitati, l’obbligo di costruire dei padiglioni nazionali;
 Seconda categoria: le esposizioni generali che non permettono a nessun paese invitato di costruire un padiglione.
@@ -154,7 +159,9 @@ un anno prima, per le esposizioni speciali.
 
 3
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 Nessun Governo può organizzare un’esposizione internazionale o concederle il suo
 patronato se non è stato fatto l’invito diplomatico menzionato.
@@ -193,6 +200,8 @@ liberi di non partecipare a un’esposizione organizzata in conformità delle st
 
 Esposizioni internazionali. Conv.
 
+0.945.11
+
 Art. 9
 Allorchè un paese rinunci a organizzare un’esposizione ch’esso aveva ideato e di cui
 aveva ottenuto la registrazione, l’Ufficio internazionale deciderà circa la data alla
@@ -228,14 +237,16 @@ altro paese, il quale, in questo caso dispone di un numero di voti uguale al num
 8
 9
 
-Introdotto dall’art. I del prot. del 10 maggio 1948, approvato dall’Ass. fed. il 5 dic. 1950 e
-in vigore per la Svizzera dal 23 aprile 1951 (RU 1952 202).
-Introdotto dall’art. I del prot. del 10 maggio 1948, approvato dall’Ass. fed. il 5 dic. 1950 e
-in vigore per la Svizzera dal 23 aprile 1951 (RU 1952 202).
+Introdotto dall’art. I del prot. del 10 mag. 1948, approvato dall’AF il 5 dic. 1950 e in
+vigore per la Svizzera dal 23 apr. 1951 (RU 1952 207 206; FF 1950 I 753 ediz. ted. e fr.).
+Introdotto dall’art. I del prot. del 10 mag. 1948, approvato dall’AF il 5 dic. 1950 e in
+vigore per la Svizzera dal 23 apr. 1951 (RU 1952 207 206; FF 1950 I 753 ediz. ted. e fr.).
 
 5
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 dei paesi che rappresenta. Per la validità delle deliberazioni è richiesta la presenza di
 due terzi dei paesi rappresentati nel consiglio.
@@ -290,6 +301,8 @@ Esposizioni internazionali. Conv.
 
 Titolo IV
 
+0.945.11
+
 Obblighi del paese che invita e dei paesi partecipanti
 
 Art. 15
@@ -323,7 +336,9 @@ franchigia:
 
 7
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 1.
 
@@ -390,6 +405,8 @@ con riserva delle misure di controllo allo scopo di vietarne la vendita.
 
 Esposizioni internazionali. Conv.
 
+0.945.11
+
 Art. 19
 Il regolamento di qualsiasi esposizione internazionale deve contenere una clausola
 che dia all’espositore il diritto di ritirare la sua dichiarazione di partecipazione, nel
@@ -427,7 +444,9 @@ monopoli seguenti: illuminazione, riscaldamento, sdoganamenti, manutenzione e
 
 9
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 pubblicità nell’interno dell’esposizione. In questo caso essa dovrà soddisfare alle
 condizioni seguenti:
@@ -475,6 +494,8 @@ La partecipazione a un’esposizione è libera o soggetta a permesso d’ammissi
 10
 
 Esposizioni internazionali. Conv.
+
+0.945.11
 
 La partecipazione è libera, allorchè tutti gli oggetti possono essere ammessi all’esposizione con la riserva che l’espositore abbia firmato a tempo debito la scheda di adesione e soddisfatto alle condizioni generali stabilite per questa adesione.
 La partecipazione è soggetta a previo permesso di ammissione, allorchè il regolamento generale stabilisce che gli oggetti destinati ad essere esposti debbono soddisfare a certe condizioni speciali, quali la buona fabbricazione o l’originalità.
@@ -532,7 +553,9 @@ medaglie di bronzo.
 
 11
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 Inoltre, su proposta degli espositori cui furono conferite onorificenze, o dei membri
 della giuria, possono essere concessi dei diplomi ai loro collaboratori o cooperatori.
@@ -587,6 +610,8 @@ articolo, potranno farlo ulteriormente per mezzo di notificazione scritta indi-
 
 Esposizioni internazionali. Conv.
 
+0.945.11
+
 rizzata al Governo della Repubblica francese e accompagnata dal documento
 di ratificazione.
 e)
@@ -639,7 +664,9 @@ mandato non menzionati negli strumenti di ratificazione, la Convenzione produrr�
 
 13
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 suoi effetti un mese dopo la data del ricevimento delle notificazioni previste negli
 art. 33, lett. d, 34, lett. b, 35, lett. b.
@@ -669,6 +696,8 @@ paesi rappresentati alla conferenza di Parigi.
 14
 
 Esposizioni internazionali. Conv.
+
+0.945.11
 
 Protocollo
 
@@ -706,7 +735,9 @@ ma che si limiti ad assumere ordinazioni.
 
 15
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 3° voto
 La conferenza esprime il voto che i dazi doganali non siano riscossi, durante i sei
@@ -726,6 +757,8 @@ Fatto a Parigi, il ventidue novembre millenovecentoventotto.
 16
 
 Esposizioni internazionali. Conv.
+
+0.945.11
 
 Protocollo di firma
 
@@ -763,14 +796,16 @@ bianca, del Turkmenistan e dell’Uzbekistan.
 
 11
 
-Il 5 febbraio 1951 l’Italia ha aderito all’Accordo di Madrid, riveduto a Londra il
-2 giugno 1934, concernente il divieto di false indicazioni di provenienza sulle merci
+Il 5 feb. 1951 l’Italia ha aderito all’Accordo di Madrid, riveduto a Londra il
+2 giu. 1934, concernente il divieto di false indicazioni di provenienza sulle merci
 (RS 0.232.111.12).
-Il Giappone ha firmato la Convenzione ma non l’ha ratificata.
+Il Giappone ha firmato la Conv. ma non l’ha ratificata.
 
 17
 
-Commercio
+0.945.11
+
+Promovimento del commercio
 
 In fede di che, i plenipotenziari hanno firmato il presente Protocollo.
 Fatto a Parigi, il ventidue novembre millenovecentoventotto.
@@ -779,6 +814,8 @@ Fatto a Parigi, il ventidue novembre millenovecentoventotto.
 18
 
 Esposizioni internazionali. Conv.
+
+0.945.11
 
 Protocollo12
 che modifica la Convenzione concernente
@@ -821,17 +858,16 @@ elencati,
 a. sei anni, per le esposizioni generali di prima categoria;
 b. quattro anni, per quelle di seconda categoria e di uguale caratterizzazione;
 c. due anni, per quelle di seconda categoria ma di differente caratterizzazione;
+d. due anni fra esposizioni generali di prima e di seconda categoria.
 
 RU 1967 1654; FF 1967 I 329
 RU 1967 1653
 
 19
 
-Commercio
+0.945.11
 
-d.
-
-due anni fra esposizioni generali di prima e di seconda categoria.
+Promovimento del commercio
 
 4.
 
@@ -894,6 +930,8 @@ richiedesse, un elenco dei Paesi che hanno inoltrato la suddetta notificazione.
 
 Esposizioni internazionali. Conv.
 
+0.945.11
+
 Art. 5
 Dopo l’entrata in vigore del presente protocollo, ogni adesione alla convenzione
 implica necessariamente l’adesione al medesimo.
@@ -915,272 +953,1015 @@ Fatto a Parigi, il 17 novembre 1965.
 
 21
 
-Commercio
+0.945.11
 
-Campo d’applicazione il 1° agosto 1989
+Promovimento del commercio
+
+Campo d’applicazione l’11 maggio 201714
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Afghanistan
+Albania
+Algeria
+Andorra
+Angola
+Antigua e Barbuda
+Arabia Saudita
 Argentina
-Australia*
-Austria*
-Belgio*
-Bielorussia*
-Bulgaria*
-Canada*
-Cecoslovacchia*
-Corea (Sud)
-Costarica
-Cuba
-Danimarca*
-Finlandia*
-Francia*
-Germania*
-Giappone*
-Gran Bretagna*
-con le Colonie brit. senza
-governo autonomo, i
-protettorati brit. e i territori
-sotto mandato britannico
-Grecia*
-Haiti**
-Italia**/***
-Libano**
-Marocco*
-Messico
-Monaco*
-Nicaragua
-Nigeria*
-Norvegia*
-Paesi Bassi*
-Perù
-Polonia*
-Portogallo*
-Romania*
-Russia*
-Spagna*
-Stati Uniti*
-Svezia*
-Svizzera*
-Tunisia*
-Ucraina*
+Armenia
+Austria
+Azerbaigian
+Bahama
+Bahrein
+Bangladesh
+Barbados
+Belgio
+Belize
+Benin
+Bielorussia
+Bosnia ed Erzegovina
+Brasile
+Bulgaria
+Burkina Faso
+Burundi
+Cambogia
+Camerun
+Ceca, Repubblica
+Centrafricana, Repubblica
+Ciad
+Cile
+Cina
+Hong Kong
+Macao
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea del Nord
 
-7 dicembre
-27 settembre
-15 dicembre
-15 aprile
-30 marzo
-30 marzo
-8 novembre
-1° aprile
-19 maggio
-23 novembre
-17 novembre
-26 marzo
-3 luglio
+7 giugno
+1° luglio
 17 dicembre
-17 dicembre
-8 gennaio
-2 settembre
-
-1982 A
-1973 A
-1947 A
-1931
-1960 A
-1960 A
-1957 A
-1960 A
-1987 A
-1982 A
-1982
-1932
-1937 A
-1930
-1930
-1965
-1949 A
-
-7 gennaio
-27 ottobre
-15 gennaio
-15 maggio
-30 aprile
-30 aprile
-8 dicembre
-1° maggio
-19 giugno
-23 dicembre
-17 dicembre
-26 aprile
-3 agosto
-17 gennaio
-17 gennaio
-8 febbraio
-2 ottobre
-
-1983
-1973
-1948
-1931
-1960
-1960
-1957
-1960
-1987
-1982
-1982
-1932
-1937
-1931
-1931
-1965
-1949
-
-21 gennaio
-17 giugno
-19 gennaio
-15 settembre
-14 gennaio
-7 dicembre
-29 aprile
-7 dicembre
-2 gennaio
-24 dicembre
-8 gennaio
-7 dicembre
-4 aprile
-11 gennaio
-1° aprile
-9 giugno
-3 novembre
-24 maggio
-17 dicembre
-17 dicembre
-17 dicembre
-30 marzo
-
-1933
-1949
-1931
-1947 A
-1931
-1982 A
-1958 A
-1982 A
-1963 A
-1936 A
-1951 A
-1982
-1960 A
-1932
-1960 A
-1959 A
-1971 A
-1968 A
-1930
-1930
-1930
-1960 A
-
-21 febbraio
-17 luglio
-19 febbraio
-15 ottobre
-14 febbraio
-7 gennaio
-29 maggio
-7 gennaio
-2 febbraio
-24 gennaio
-8 febbraio
-7 gennaio
-4 maggio
-11 febbraio
-1° maggio
-9 luglio
 3 dicembre
-24 giugno
-17 gennaio
-17 gennaio
-17 gennaio
-30 aprile
+25 novembre
+15 maggio
+5 novembre
+7 dicembre
+25 marzo
+8 dicembre
+19 marzo
+21 maggio
+9 novembre
+6 giugno
+26 maggio
+15 aprile
+12 maggio
+18 settembre
+30 marzo
+25 marzo
+17 maggio
+31 marzo
+25 marzo
+21 marzo
+9 aprile
+8 ottobre
+21 dicembre
+26 marzo
+24 maggio
+22 novembre
+3 maggio
+19 giugno
+15 luglio
+4 novembre
+6 giugno
+12 ottobre
+22 novembre
+28 settembre
+19 novembre
 
-1933
-1949
-1931
-1947
-1931
-1983
-1958
-1983
-1963
-1937
-1951
-1983
-1960
-1932
-1960
-1959
-1971
-1968
-1931
-1931
-1931
-1960
+14
 
 22
 
-Entrata in vigor
+Entrata in vigore
+
+2012 A
+2008 A
+1997 A
+2004 A
+2011 A
+1997 A
+2007 A
+1982 A
+2008 A
+1947 A
+2008 A
+1997
+2007
+1997 A
+1997 A
+1931
+1997
+2012 A
+1960 A
+2008
+1999 A
+1960 A
+2008 A
+2008 A
+1997 A
+2013 A
+1992 S
+2008 A
+2013 A
+2007 A
+1993 A
+1997
+2005
+1999 A
+1997
+2007 A
+2007 A
+2007 A
+2007 A
+
+7 giugno
+1° luglio
+17 dicembre
+3 dicembre
+25 novembre
+15 maggio
+5 novembre
+7 dicembre
+25 marzo
+8 gennaio
+19 marzo
+21 maggio
+9 novembre
+6 giugno
+26 maggio
+15 aprile
+12 maggio
+18 settembre
+30 aprile
+25 marzo
+17 maggio
+30 aprile
+25 marzo
+21 marzo
+9 aprile
+8 ottobre
+1° gennaio
+26 marzo
+24 maggio
+22 novembre
+3 maggio
+1° luglio
+15 agosto
+4 dicembre
+6 giugno
+12 ottobre
+22 novembre
+28 settembre
+19 novembre
+
+2012
+2008
+1997
+2004
+2011
+1997
+2007
+1982
+2008
+1948
+2008
+1997
+2007
+1997
+1997
+1931
+1997
+2012
+1960
+2008
+1999
+1960
+2008
+2008
+1997
+2013
+1993
+2008
+2013
+2007
+1993
+1997
+2005
+1999
+1997
+2007
+2007
+2007
+2007
+
+RU 2017 3253. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
+Internet del DFAE (www.dfae.admin.ch/trattati).
+
+0.945.11
 
 Esposizioni internazionali. Conv.
 
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
-Ungheria*
-Uruguay
-Venezuela
+Entrata in vigore
 
-1° aprile
-10 giugno
+Corea del Sud
+Costa d’Avorio
+Costa Rica
+Croazia
+Cuba
+Danimarca
+Dominica
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Eritrea
+Estonia
+Figi
+Filippine
+Finlandia
+Francia
+Gabon
+Gambia
+Georgia
+Germania
+Ghana
+Giappone
+Gibuti
+Giordania
+Regno Unito
+Gibilterra
+Isole Falkland
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)
+Grecia
+Grenada
+Guatemala
+Guinea
+Guinea Equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Indonesia
+Iran
+Islanda
+Israele
+
+19 maggio
+16 novembre
 23 novembre
+14 marzo
+17 novembre
+26 marzo
+5 giugno
+22 novembre
+18 maggio
+22 novembre
+20 maggio
+6 giugno
+12 marzo
+15 maggio
+8 novembre
+13 luglio
+3 luglio
+17 dicembre
+17 settembre
+22 novembre
+18 marzo
+17 dicembre
+14 novembre
+8 gennaio
+11 ottobre
+10 dicembre
+2 settembre
+15 dicembre
+15 dicembre
+15 dicembre
 
-*
-**
-***
-
-Entrata in vigor
-
-1960 A
-1983 A
+1987 A
+2007 A
 1982 A
-
-1° maggio
-10 luglio
-23 dicembre
-
-1960
-1983
+2003 A
 1982
+1932
+1997 A
+2007
+2007 A
+2007 A
+1997 A
+1997 A
+2008 A
+2009 A
+2007 A
+1993 A
+1937 A
+1930
+2007 A
+2007 A
+2008 A
+1930
+2007 A
+1965
+2007 A
+2004 A
+1949 A
+1950
+1950
+1950
 
-Questo Stato è parte al Protocollo del 10 magio 1948 e al Protocollo
-del 16 novembre 1966.
-Questo Stato è parte al Protocollo del 10 maggio 1948.
-Dichiarazione, vedere qui appresso.
+19 maggio
+16 novembre
+23 novembre
+14 marzo
+17 novembre
+26 aprile
+5 giugno
+22 novembre
+18 maggio
+22 novembre
+20 maggio
+6 giugno
+12 marzo
+15 maggio
+8 novembre
+13 luglio
+3 agosto
+17 gennaio
+17 settembre
+22 novembre
+18 marzo
+17 gennaio
+14 novembre
+8 febbraio
+11 ottobre
+10 dicembre
+2 ottobre
+15 dicembre
+15 dicembre
+15 dicembre
 
-Dichiarazione
-Italia
-L’Italia dichiara che essa si conforma al quarto voto espresso nel Protocollo allegato
-alla Convenzione concernente le esposizioni, nei limiti entro i quali le false indicazioni d’origine sono vietate dalle leggi italiane e dagli atti internazionali a cui l’Italia
-ha aderito.
+1987
+2007
+1982
+2003
+1982
+1932
+1997
+2007
+2007
+2007
+1997
+1997
+2008
+2009
+2007
+1993
+1937
+1931
+2007
+2007
+2008
+1931
+2007
+1965
+2007
+2004
+1949
+1950
+1950
+1950
 
+21 gennaio
+5 giugno
+18 ottobre
+5 novembre
+17 dicembre
+15 novembre
+26 maggio
+17 giugno
+9 novembre
+5 giugno
+14 novembre
+22 gennaio
+10 giugno
+
+1933
+1997 A
+2007 A
+2007 A
+2004 A
+2007 A
+1997 A
+1949
+2007 A
+1997 A
+2002 A
+1999 A
+1997 A
+
+21 febbraio
+5 giugno
+18 ottobre
+5 novembre
+17 dicembre
+15 novembre
+26 maggio
+17 luglio
+9 novembre
+5 giugno
+14 novembre
+22 gennaio
+10 giugno
+
+1933
+1997
+2007
+2007
+2004
+2007
+1997
+1949
+2007
+1997
+2002
+1999
+1997
 23
 
-Commercio
+0.945.11
+
+Promovimento del commercio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Italia
+Kazakistan
+Kenya
+Kirghizistan
+Kiribati
+Kosovo
+Kuwait
+Laos
+Lesotho
+Libano
+Liberia
+Libia
+Lituania
+Madagascar
+Malawi
+Malaysia
+Maldive
+Mali
+Malta
+Marocco
+Marshall, Isole
+Mauritania
+Maurizio
+Messico
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Namibia
+Nauru
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi a
+Pakistan
+Palau
+Panama
+Paraguay
+Perù
+Polonia
+
+19 gennaio
+4 giugno
+26 ottobre
+19 novembre
+18 settembre
+10 dicembre
+18 settembre
+9 maggio
+26 ottobre
+15 settembre
+22 novembre
+11 marzo
+2 febbraio
+4 giugno
+5 ottobre
+18 aprile
+9 novembre
+13 novembre
+15 marzo
+14 gennaio
+12 settembre
+22 aprile
+12 maggio
+7 dicembre
+29 aprile
+3 giugno
+16 luglio
+9 aprile
+4 giugno
+5 giugno
+19 novembre
+7 dicembre
+5 ottobre
+2 gennaio
+24 dicembre
+9 aprile
+16 gennaio
+8 gennaio
+4 giugno
+3 giugno
+16 novembre
+14 novembre
+7 dicembre
+4 aprile
 
 24
+
+Entrata in vigore
+
+1931
+1997 A
+2001 A
+2007 A
+2007 A
+2015 A
+2007 A
+1997 A
+2001 A
+1947 A
+2007 A
+2008
+2009 A
+1997 A
+2011 A
+1995 A
+2007 A
+2007 A
+2000 A
+1931
+2007 A
+2002 A
+2008 A
+1982 A
+1958 A
+1997 A
+2012 A
+2013 A
+1997 A
+1997
+2007 A
+1982 A
+2007 A
+1963 A
+1936 A
+2013 A
+1997 A
+1951 A
+2007 A
+1997 A
+2007 A
+2007 A
+1982
+1960 A
+
+19 febbraio
+4 giugno
+26 ottobre
+19 novembre
+18 settembre
+10 dicembre
+18 settembre
+9 maggio
+26 ottobre
+15 ottobre
+22 novembre
+11 marzo
+2 febbraio
+4 giugno
+5 ottobre
+18 aprile
+9 novembre
+13 novembre
+15 marzo
+14 febbraio
+12 settembre
+22 aprile
+12 maggio
+7 dicembre
+29 maggio
+3 giugno
+16 luglio
+9 aprile
+4 giugno
+5 giugno
+19 novembre
+7 dicembre
+5 ottobre
+2 febbraio
+24 gennaio
+9 aprile
+16 gennaio
+8 febbraio
+4 giugno
+3 giugno
+16 novembre
+14 novembre
+7 dicembre
+4 maggio
+
+1931
+1997
+2001
+2007
+2007
+2015
+2007
+1997
+2001
+1947
+2007
+2008
+2009
+1997
+2011
+1995
+2007
+2007
+2000
+1931
+2007
+2002
+2008
+1982
+1958
+1997
+2012
+2013
+1997
+1997
+2007
+1982
+2007
+1963
+1937
+2013
+1997
+1951
+2007
+1997
+2007
+2007
+1982
+1960
+
+0.945.11
+
+Esposizioni internazionali. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+Portogallo
+Qatar
+Regno Unito
+Falkland, Isole
+Gibilterra
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha)
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+San Marino
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
+Stati Uniti d’America
+Sudafrica
+Sudan
+Sudan del Sud
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Timor Est
+Togo
+Tonga
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+
+11 gennaio
+21 aprile
+2 settembre
+15 dicembre
+15 dicembre
+
+1932
+1997 A
+1949 A
+1950
+1950
+
+11 febbraio
+21 aprile
+2 ottobre
+15 dicembre
+15 dicembre
+
+1932
+1997
+1949
+1950
+1950
+
+15 dicembre
+1° aprile
+20 marzo
+9 giugno
+4 giugno
+13 maggio
+25 aprile
+8 novembre
+13 maggio
+5 ottobre
+5 giugno
+5 novembre
+8 gennaio
+25 marzo
+2 luglio
+12 luglio
+2 novembre
+28 marzo
+3 novembre
+13 novembre
+24 maggio
+1° settembre
+3 agosto
+28 maggio
+16 maggio
+17 dicembre
+17 dicembre
+14 novembre
+19 novembre
+11 giugno
+30 marzo
+19 novembre
+10 giugno
+19 novembre
+17 dicembre
+5 ottobre
+25 settembre
+12 settembre
+
+1950
+1960 A
+2008 A
+1959 A
+1997 A
+1997 A
+1997 A
+2007 A
+1997 A
+2004 A
+1997 A
+2007 A
+2010 A
+2008 A
+2007 A
+1993 A
+2004 A
+2013 A
+1971 A
+2007 A
+1968 A
+1993 A
+2008 A
+2013 A
+1997 A
+1930
+1930
+2007 A
+2007 A
+1997 A
+1993 A
+2007 A
+1997 A
+2007 A
+1930
+2004 A
+2012 A
+2007 A
+
+15 dicembre
+1° maggio
+20 marzo
+9 luglio
+4 giugno
+13 maggio
+25 aprile
+8 novembre
+13 maggio
+5 ottobre
+5 giugno
+5 novembre
+8 gennaio
+25 marzo
+2 luglio
+12 luglio
+2 novembre
+28 marzo
+3 dicembre
+13 novembre
+24 giugno
+1° settembre
+3 agosto
+28 maggio
+16 maggio
+17 gennaio
+17 gennaio
+14 novembre
+19 novembre
+11 giugno
+30 aprile
+19 novembre
+10 giugno
+19 novembre
+17 gennaio
+5 ottobre
+25 settembre
+12 settembre
+
+1950
+1960
+2008
+1959
+1997
+1997
+1997
+2007
+1997
+2004
+1997
+2007
+2010
+2008
+2007
+1993
+2004
+2013
+1971
+2007
+1968
+1993
+2008
+2013
+1997
+1931
+1931
+2007
+2007
+1997
+1993
+2007
+1997
+2007
+1931
+2004
+2012
+2007
+25
+
+0.945.11
+
+Promovimento del commercio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+
+30 marzo
+11 giugno
+1° aprile
+10 giugno
+2 giugno
+16 novembre
+23 novembre
+11 aprile
+5 giugno
+7 aprile
+
+a
+
+26
+
+Per il Regno in Europa.
+
+Entrata in vigore
+
+1960 A
+1997 A
+1960 A
+1983 A
+1997 A
+2007 A
+1982 A
+2003 A
+1997 A
+2015 A
+
+30 aprile
+11 giugno
+1° maggio
+10 giugno
+2 giugno
+16 novembre
+23 novembre
+11 aprile
+5 giugno
+7 aprile
+
+1960
+1997
+1960
+1983
+1997
+2007
+1982
+2003
+1997
+2015
