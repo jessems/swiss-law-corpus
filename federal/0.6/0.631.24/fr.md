@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2015-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20150812/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20150812-fr-pdf-a.pdf"
+version: "2017-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20170511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20170511-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 septembre 19941
 Instrument de ratification déposé par la Suisse le 11 mai 1995
 Entrée en vigueur pour la Suisse le 1er août 1995
 
-(Etat le 12 août 2015)
+(Etat le 11 mai 2017)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices du
@@ -42,6 +42,9 @@ des régimes douaniers, ce qui constitue Fun des objectifs essentiels du Conseil
 coopération douanière,
 décidées à faciliter l’admission temporaire par la simplification et l’harmonisation
 des procédures en poursuivant des objectifs d’ordre économique, humanitaire, culturel, social ou touristique,
+considérant que l’adoption de modèles normalisés de titres d’admission temporaire,
+en tant que documents douaniers internationaux assortis d’une garantie internationale, contribue à la facilitation de la procédure d’admission temporaire lorsqu’un
+document douanier et une garantie sont exigés,
 
 RO 1995 4685; FF 1994 II 1
 1
@@ -53,12 +56,9 @@ RO 1995 4683
 
 Régime général douanier
 
-considérant que l’adoption de modèles normalisés de titres d’admission temporaire,
-en tant que documents douaniers internationaux assortis d’une garantie internationale, contribue à la facilitation de la procédure d’admission temporaire lorsqu’un
-document douanier et une garantie sont exigés,
 sont convenues de ce qui suit:
 
-Chapitre premier
+Chapitre I
 Définitions
 
 Dispositions générales
@@ -107,15 +107,15 @@ de la présente Convention et ayant compétence pour adopter sa propre législat
 la présente Convention et pour décider, selon ses procédures internes, de
 signer, ratifier ou adhérer à la présente Convention;
 
-Admission temporaire. Conv.
-
-0.631.24
-
 f)
 
 «personne»:
 aussi bien une personne physique qu’une personne morale, à moins que le
 contexte n’en dispose autrement;
+
+Admission temporaire. Conv.
+
+0.631.24
 
 g)
 
@@ -157,6 +157,7 @@ Art. 4
 droit de subordonner l’admission temporaire des marchandises (y compris les
 moyens de transport), à la production d’un document douanier et à la constitution
 d’une garantie.
+2. Lorsqu’en application des dispositions du par. 1 ci-dessus, une garantie est exigée, les personnes qui effectuent habituellement des opérations d’admission temporaire peuvent être autorisées à constituer une garantie globale.
 
 2
 
@@ -168,7 +169,6 @@ RS 0.631.121.2
 
 Régime général douanier
 
-2. Lorsqu’en application des dispositions du par. 1 ci-dessus, une garantie est exigée, les personnes qui effectuent habituellement des opérations d’admission temporaire peuvent être autorisées à constituer une garantie globale.
 3. Sauf dispositions contraires prévues dans une Annexe, le montant de la garantie
 n’excède pas le montant des droits et taxes à l’importation dont la perception est
 suspendue.
@@ -198,14 +198,14 @@ chaque Annexe.
 2. Les autorités douanières peuvent, soit accorder un délai plus long que celui prévu
 dans chaque Annexe, soit proroger le délai initial.
 3. Lorsque les marchandises (y compris les moyens de transport), placées en admission temporaire ne peuvent être réexportées par suite d’une saisie et que cette saisie
+n’a pas été pratiquée à la requête de particuliers, l’obligation de réexportation est
+suspendue pendant la durée de la saisie.
+
 4
 
 Admission temporaire. Conv.
 
 0.631.24
-
-n’a pas été pratiquée à la requête de particuliers, l’obligation de réexportation est
-suspendue pendant la durée de la saisie.
 
 Transfert de l’admission temporaire
 Art. 8
@@ -238,14 +238,15 @@ transit douanier, en vue de leur exportation ultérieure ou de toute autre desti
 admise.
 Art. 13
 L’apurement de l’admission temporaire peut être obtenu par la mise à la consommation, lorsque les circonstances le justifient et que la législation nationale l’autorise,
+sous réserve qu’il soit satisfait aux conditions et aux formalités applicables dans ce
+cas.
+
 5
 
 0.631.24
 
 Régime général douanier
 
-sous réserve qu’il soit satisfait aux conditions et aux formalités applicables dans ce
-cas.
 Art. 14
 1. L’apurement de l’admission temporaire peut être obtenu si les marchandises (y
 compris les moyens de transport), qui ont été gravement endommagées par suite
@@ -283,12 +284,6 @@ Chaque Partie contractante réduit au minimum les formalités douanières affér
 aux facilités prévues par la présente Convention et publie, dans les plus brefs délais,
 les règlements qu’elle édicte au sujet de ces formalités.
 
-6
-
-Admission temporaire. Conv.
-
-0.631.24
-
 Autorisation préalable
 Art. 16
 1. Lorsque l’admission temporaire est subordonnée à une autorisation préalable,
@@ -296,6 +291,11 @@ celle-ci est accordée par le bureau de douane compétent dans les meilleurs dé
 possibles.
 2. Lorsque, dans des cas exceptionnels, une autorisation autre que douanière est
 exigée, elle est accordée dans les meilleurs délais possibles.
+6
+
+Admission temporaire. Conv.
+
+0.631.24
 
 Facilités minimales
 Art. 17
@@ -321,18 +321,18 @@ sur des considérations de caractère non économique telles que des considérat
 moralité ou d’ordre publics, de sécurité publique, d’hygiène ou de santé publiques
 ou sur des considérations d’ordre vétérinaire ou phytosanitaire ou relatives à la protection des espèces de faune et de flore sauvages menacées d’extinction ou se rapportant à la protection des droits d’auteur et de la propriété industrielle.
 
-7
-
-0.631.24
-
-Régime général douanier
-
 Infractions
 Art. 20
 1. Toute infraction aux dispositions de la présente Convention expose le contrevenant, sur le territoire de la Partie contractante où l’infraction a été commise, aux
 sanctions prévues par la législation de cette Partie contractante.
 2. Lorsqu’il n’est pas possible de déterminer le territoire sur lequel une irrégularité a
 été commise, elle est réputée avoir été commise sur le territoire de la Partie contractante où elle a été constatée.
+
+7
+
+0.631.24
+
+Régime général douanier
 
 Echange d’informations
 Art. 21
@@ -351,6 +351,14 @@ Art. 22
 une application uniformes ainsi que tout amendement proposé. Il décide de l’incorporation de nouvelles Annexes à la présente Convention.
 2. Les Parties contractantes sont membres du Comité de gestion. Le Comité peut
 décider que l’administration compétente de tout Membre, Etat ou territoire douanier
+visé à l’art. 24 de la présente Convention qui n’est pas Partie contractante ou les
+représentants des organisations internationales pourront, pour les questions les intéressant, assister aux sessions du Comité en qualité d’observateurs.
+3. Le Conseil fournit au Comité les services de secrétariat nécessaires.
+4. Le Comité procède, à l’occasion de chacune des sessions, à l’élection de son Président et de son Vice-Président.
+5. Les administrations compétentes des Parties contractantes communiquent au
+Conseil des propositions motivées d’amendements à la présente Convention, ainsi
+que les demandes d’inscription de questions à l’ordre du jour des sessions du Comité. Le Conseil porte ces communications à la connaissance des autorités compétentes
+
 3
 4
 
@@ -365,13 +373,6 @@ Admission temporaire. Conv.
 
 0.631.24
 
-visé à l’art. 24 de la présente Convention qui n’est pas Partie contractante ou les
-représentants des organisations internationales pourront, pour les questions les intéressant, assister aux sessions du Comité en qualité d’observateurs.
-3. Le Conseil fournit au Comité les services de secrétariat nécessaires.
-4. Le Comité procède, à l’occasion de chacune des sessions, à l’élection de son Président et de son Vice-Président.
-5. Les administrations compétentes des Parties contractantes communiquent au
-Conseil des propositions motivées d’amendements à la présente Convention, ainsi
-que les demandes d’inscription de questions à l’ordre du jour des sessions du Comité. Le Conseil porte ces communications à la connaissance des autorités compétentes
 des Parties contractantes et des membres, Etats ou territoires douaniers visés à
 l’art. 24 de la présente Convention qui ne sont pas Parties contractantes.
 6. Le Conseil convoque le Comité à une date fixée par ce dernier et également sur
@@ -398,12 +399,6 @@ Parties contractantes à la présente Convention.
 intérieur du Conseil sera applicable dans les cas appropriés, sauf si le Comité en
 décide autrement.
 
-9
-
-0.631.24
-
-Régime général douanier
-
 Règlement des différends
 Art. 23
 1. Tout différend entre deux ou plusieurs Parties contractantes en ce qui concerne
@@ -411,6 +406,12 @@ l’interprétation ou l’application de la présente Convention est réglé, a
 2. Tout différend qui n’est pas réglé par voie de négociations directes est porté par
 les Parties au différend devant le Comité de gestion qui l’examine et fait des recommandations en vue de son règlement.
 3. Les Parties au différend peuvent convenir d’avance d’accepter les recommandations du Comité de gestion.
+
+9
+
+0.631.24
+
+Régime général douanier
 
 Signature, ratification et adhésion
 Art. 24
@@ -447,12 +448,6 @@ dépositaire qu’il accepte une ou plusieurs autres Annexes.
 5. Les Parties contractantes qui acceptent toute nouvelle Annexe que le Comité de
 gestion décide d’incorporer à la présente Convention le notifient au dépositaire
 conformément au par. 4 du présent article.
-10
-
-Admission temporaire. Conv.
-
-0.631.24
-
 6. Les Parties contractantes notifient au dépositaire les conditions d’application ou
 les informations requises en vertu de l’art. 8 et de l’art. 24, par. 7 de la présente
 Convention, de l’art. 2, par. 2 et 3 de l’Annexe A, et de l’article 4 de l’Annexe E.
@@ -466,6 +461,11 @@ les questions qui relèvent de sa compétence, en son nom propre, les droits et
 s’acquitte des responsabilités que la présente Convention confère à ses membres qui
 sont Parties contractantes à la présente Convention. En pareil cas, ces Membres ne
 sont pas habilités à exercer individuellement ces droits, y compris le droit de vote.
+10
+
+Admission temporaire. Conv.
+
+0.631.24
 
 Dépositaire
 Art. 25
@@ -501,21 +501,21 @@ l’art. 24 de la présente Convention;
 – les nouvelles Annexes que le Comité de gestion décide d’incorporer à la
 Convention;
 – la date à laquelle la présente Convention et chacune de ses Annexes entrent en vigueur conformément à l’art. 26 de la présente Convention;
+– les notifications reçues conformément aux art. 24, 29, 30 et 32 de la présente Convention;
+– les dénonciations reçues conformément à l’art. 31 de la présente Convention;
+– les amendements réputés acceptés conformément à l’art. 32 de la présente
+Convention ainsi que la date de leur entrée en vigueur.
+
+3. Lorsqu’une divergence apparaît entre une Partie contractante et le dépositaire au
+sujet de l’accomplissement des fonctions de ce dernier, le dépositaire ou cette Partie
+doit porter la question à l’attention des autres Parties contractantes et des signataires
+ou, le cas échéant, au Conseil.
 
 11
 
 0.631.24
 
 Régime général douanier
-
-– les notifications reçues conformément aux art. 24, 29, 30 et 32 de la présente Convention;
-– les dénonciations reçues conformément à l’art. 31 de la présente Convention;
-– les amendements réputés acceptés conformément à l’art. 32 de la présente
-Convention ainsi que la date de leur entrée en vigueur.
-3. Lorsqu’une divergence apparaît entre une Partie contractante et le dépositaire au
-sujet de l’accomplissement des fonctions de ce dernier, le dépositaire ou cette Partie
-doit porter la question à l’attention des autres Parties contractantes et des signataires
-ou, le cas échéant, au Conseil.
 
 Entrée en vigueur
 Art. 26
@@ -543,12 +543,6 @@ Art. 27
 A l’entrée en vigueur d’une Annexe à la présente Convention comportant une disposition abrogatoire, cette Annexe abrogera et remplacera les Conventions ou les dispositions des Conventions faisant l’objet de la disposition abrogatoire, dans les relations entre les Parties contractantes ayant accepté ladite Annexe et qui sont Parties
 contractantes auxdites Conventions.
 
-12
-
-Admission temporaire. Conv.
-
-0.631.24
-
 Convention et Annexes
 Art. 28
 1. Pour l’application de la présente Convention, les Annexes en vigueur à l’égard
@@ -557,6 +551,12 @@ cette Partie contractante, toute référence à la Convention s’applique donc 
 à ces Annexes.
 2. Aux fins du vote au sein du Comité de gestion, chaque Annexe est considérée
 comme constituant une Convention distincte.
+
+12
+
+Admission temporaire. Conv.
+
+0.631.24
 
 Réserves
 Art. 29
@@ -583,11 +583,6 @@ que la présente Convention s’étend à un territoire dont les relations inter
 sont placées sous sa responsabilité, peut notifier au dépositaire, dans les conditions
 prévues à l’art. 31 de la présente Convention, que ce territoire cessera d’appliquer la
 Convention.
-13
-
-0.631.24
-
-Régime général douanier
 
 Dénonciation
 Art. 31
@@ -595,6 +590,13 @@ Art. 31
 Partie contractante peut la dénoncer à tout moment après la date de son entrée en
 vigueur, telle qu’elle est fixée à l’art. 26 de la présente Convention.
 2. La dénonciation est notifiée par un instrument écrit déposé auprès du dépositaire.
+
+13
+
+0.631.24
+
+Régime général douanier
+
 3. La dénonciation prend effet six mois après la réception de l’instrument de dénonciation par le dépositaire.
 4. Les dispositions des par. 2 et 3 du présent article sont également applicables en ce
 qui concerne les Annexes à la Convention, toute Partie contractante pouvant, à tout
@@ -624,17 +626,17 @@ demeure sans effet.
 5. Aux fins de la notification d’une objection, chaque Annexe est considérée comme
 constituant une Convention distincte.
 
+Acceptation des amendements
+Art. 33
+1. Toute Partie contractante qui ratifie la présente Convention ou y adhère est réputée avoir accepté les amendements entrés en vigueur à la date du dépôt de son instrument de ratification ou d’adhésion.
+2. Toute Partie contractante qui accepte une Annexe est réputée, sauf si elle formule
+des réserves conformément aux dispositions de l’art. 29 de la présente Convention,
 14
 
 Admission temporaire. Conv.
 
 0.631.24
 
-Acceptation des amendements
-Art. 33
-1. Toute Partie contractante qui ratifie la présente Convention ou y adhère est réputée avoir accepté les amendements entrés en vigueur à la date du dépôt de son instrument de ratification ou d’adhésion.
-2. Toute Partie contractante qui accepte une Annexe est réputée, sauf si elle formule
-des réserves conformément aux dispositions de l’art. 29 de la présente Convention,
 avoir accepté les amendements à cette Annexe entrés en vigueur à la date à laquelle
 elle notifie son acceptation au dépositaire.
 
@@ -1032,21 +1034,30 @@ The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers 297 �
 Admission temporaire. Conv.
 
 0.631.24
-Appendice II à l’Annexe A
+Appendice II à l’Annexe A7
 Appendix II to Annex A
 
-Modèle de carnet CPD
-Toutes les mentions imprimées du carnet CPD sont rédigées en français et en
-anglais.
+Modèle de Carnet CPD
+Les carnets utilisés pour les opérations CPD dans une région donnée peuvent être
+imprimés dans une combinaison d’autres langues officielles des Nations Unies, pour
+autant que l’une des deux langues soit l’anglais ou le français.
 Les dimensions du carnet CPD sont de 21 × 29,7 cm.
 L’association émettrice doit faire figurer son nom sur chacun des volets et faire
 suivre ce nom des initiales de la chaîne de garantie à laquelle elle est affiliée.
 
-Model of CPD carnet
-The CPD carnet is printed in English and French.
+Model of CPD Carnet
+Carnets used for CPD operations within a specific region may be printed in other
+combinations of United Nations official languages on the condition that one of the
+two languages is English or French.
 The size of the CPD carnet shall be 21 × 29,7 cm.
 The issuing association shall insert its name on each voucher and shall include the
 initials of the international guaranteeing chain to which it belongs.
+
+7
+
+Nouvelle teneur selon la mod. approuvée par le Comité de gestion de la Conv. le
+16 oct. 2015 et par le DFF le 2 déc. 2016, en vigueur pour la Suisse depuis le 11 mai 2017
+(RO 2017 451).
 
 25
 
@@ -1096,7 +1107,7 @@ Art. 2
 1. Bénéficient de l’admission temporaire conformément à l’art. 2 de la présente
 Convention:
 
-7
+8
 
 26
 
@@ -1104,7 +1115,7 @@ a)
 
 les marchandises destinées à être exposées ou à faire l’objet d’une démonstration à une manifestation, y compris le matériel dont il est question dans
 les Annexes de l’Accord pour l’importation d’objets de caractère éducatif,
-scientifique ou culturel, UNESCO, New York, 22 novembre 19507, et de son
+scientifique ou culturel, UNESCO, New York, 22 novembre 19508, et de son
 Protocole, Nairobi, 26 novembre 1976;
 
 b)
@@ -1246,9 +1257,9 @@ Art. 9
 A son entrée en vigueur, la présente Annexe, abrogera et remplacera conformément
 à l’art. 27 de la présente Convention, la Convention douanière relative aux facilités
 accordées pour l’importation des marchandises destinées à être présentées ou utilisées à une exposition, une foire, un congrès ou une manifestation similaire,
-Bruxelles, 8 juin 19618, dans les relations entre les Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes à ladite Convention.
+Bruxelles, 8 juin 19619, dans les relations entre les Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes à ladite Convention.
 
-8
+9
 
 RS 0.631.244.56
 
@@ -1258,7 +1269,7 @@ RS 0.631.244.56
 
 Régime général douanier
 
-Annexe B.2.9
+Annexe B.2.10
 
 Annexe relative au matériel professionnel
 Chapitre I
@@ -1297,7 +1308,7 @@ Chapitre II Champ d’application
 Art. 2
 Bénéficient de l’admission temporaire conformément à l’art. 2 de la présente Convention:
 
-9
+10
 
 30
 
@@ -1372,11 +1383,11 @@ Les appendices à la présente Annexe font partie intégrante de celle-ci.
 Art. 8
 A son entrée en vigueur, la présente Annexe abrogera et remplacera conformément à
 l’art. 27 de la présente Convention, la Convention douanière relative à l’importation
-temporaire de matériel professionnel, Bruxelles, 8 juin 196110, dans les relations
+temporaire de matériel professionnel, Bruxelles, 8 juin 196111, dans les relations
 entre les Parties contractantes ayant accepté la présente Annexe et qui sont Parties
 contractantes à ladite Convention.
 
-10
+11
 
 32
 
@@ -1697,7 +1708,7 @@ spécialisées.
 
 Régime général douanier
 
-Annexe B.3. 11
+Annexe B.3. 12
 
 Annexe relative aux conteneurs, palettes, emballages,
 échantillons et autres marchandises importées dans le cadre
@@ -1743,7 +1754,7 @@ terme «conteneur» ne comprend pas les véhicules, les accessoires ou pièces
 détachées des véhicules, les emballages ni les palettes. Les «carrosseries
 amovibles» sont assimilées aux conteneurs;
 
-11
+12
 
 38
 
@@ -1811,9 +1822,6 @@ en admission temporaire en vertu du point b) du présent article;
 39
 
 0.631.24
-
-Régime général douanier
-
 d)
 
 les palettes;
@@ -1821,6 +1829,8 @@ les palettes;
 e)
 
 les échantillons;
+
+Régime général douanier
 
 f)
 
@@ -1931,30 +1941,30 @@ A son entrée en vigueur, la présente Annexe, abrogera et remplacera, conformé
 –
 
 Convention européenne relative au régime douanier des palettes utilisées
-dans les transports internationaux, Genève, 9 décembre 196012
+dans les transports internationaux, Genève, 9 décembre 196013
 
 –
 
 Convention douanière relative à l’importation temporaire des emballages,
-Bruxelles, 6 octobre 196013
+Bruxelles, 6 octobre 196014
 
 –
 
 art. 2 à 11 et Annexes 1 (par. 1 et 2) à 3 de la Convention douanière relative
-aux conteneurs, Genève, 2 décembre 197214
+aux conteneurs, Genève, 2 décembre 197215
 
 –
 
 art. 3, 5 et 6 (1.b et 2) de la Convention internationale pour faciliter
 l’importation des échantillons commerciaux et du matériel publicitaire,
-Genève, 7 novembre 195215
+Genève, 7 novembre 195216
 dans les relations entre les Parties contractantes ayant accepté la présente Annexe et
 qui sont Parties contractantes auxdites Conventions.
 
-12
 13
 14
 15
+16
 
 42
 
@@ -2206,13 +2216,13 @@ Admission temporaire. Conv.
 
 0.631.24
 
-riel de bien-être destiné aux gens de mer, Bruxelles, 1er décembre 196416, la Convention douanière relative à l’importation temporaire de matériel scientifique,
-Bruxelles, 11 juin 196817, et la Convention douanière relative à l’importation temporaire de matériel pédagogique, Bruxelles, 8 juin 197018, dans les relations entre les
+riel de bien-être destiné aux gens de mer, Bruxelles, 1er décembre 196417, la Convention douanière relative à l’importation temporaire de matériel scientifique,
+Bruxelles, 11 juin 196818, et la Convention douanière relative à l’importation temporaire de matériel pédagogique, Bruxelles, 8 juin 197019, dans les relations entre les
 Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes auxdites Conventions.
 
-16
 17
 18
+19
 
 RS 0.631.145.273
 RS 0.631.242.011
@@ -2424,11 +2434,11 @@ Les appendices à la présente Annexe font partie intégrante de celle-ci.
 Art. 7
 A son entrée en vigueur, la présente Annexe abrogera et remplacera, conformément
 à l’art. 27 de la présente Convention, les dispositions des art. 2 et 5 de la Convention
-sur les facilités douanières en faveur du tourisme, New York, 4 juin 195419, dans les
+sur les facilités douanières en faveur du tourisme, New York, 4 juin 195420, dans les
 relations entre les Parties contractantes ayant accepté la présente Annexe et qui sont
 Parties contractantes à ladite Convention.
 
-19
+20
 
 54
 
@@ -2731,10 +2741,10 @@ Art. 7
 A son entrée en vigueur, la présente Annexe abrogera et remplacera, conformément
 à l’art. 27 de la présente Convention, le Protocole additionnel à la Convention sur les
 facilités douanières en faveur du tourisme, relatif à l’importation de documents et de
-matériel de propagande touristique, New York, 4 juin 195420, dans les relations entre
+matériel de propagande touristique, New York, 4 juin 195421, dans les relations entre
 les Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes audit Protocole.
 
-20
+21
 
 RS 0.631.250.211
 
@@ -3093,15 +3103,15 @@ de la présente Annexe.
 Art. 11
 A son entrée en vigueur, cette Annexe abrogera et remplacera, conformément à
 l’Art. 27 de la présente Convention, la Convention douanière relative à l’importation
-temporaire des véhicules routiers privés, New York, 4 juin 195421, la Convention
+temporaire des véhicules routiers privés, New York, 4 juin 195422, la Convention
 douanière relative à l’importation temporaire des véhicules routiers commerciaux,
-Genève, 18 mai 195622, et la Convention douanière relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs, Genève,
-18 mai 195623, dans les relations entre les Parties contractantes ayant accepté cette
+Genève, 18 mai 195623, et la Convention douanière relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs, Genève,
+18 mai 195624, dans les relations entre les Parties contractantes ayant accepté cette
 Annexe et qui sont Parties contractantes auxdites Conventions.
 
-21
 22
 23
+24
 
 68
 
@@ -3338,7 +3348,7 @@ Annexe, en ce qui concerne la suspension partielle des taxes à l’importation.
 
 Régime général douanier
 
-Champ d’application de la convention le 12 août 201524
+Champ d’application de la convention le 12 août 201525
 Etats parties
 
 Ratification
@@ -3424,7 +3434,7 @@ Mali*
 2 juin
 8 octobre
 
-24
+25
 
 74
 
@@ -3723,7 +3733,7 @@ a Administration des douanes
 Régime général douanier
 
 Réserves et déclarations
-Suisse25
+Suisse26
 La Suisse a accepté les annexes suivantes avec réserves:
 Annexe A
 
@@ -3773,13 +3783,13 @@ Annexe D
 relative aux animaux.
 
 La convention étend ses effets à la Principauté du Liechtenstein aussi longtemps que
-celle-ci est liée à la Confédération suisse par un traité d’union douanière26.
+celle-ci est liée à la Confédération suisse par un traité d’union douanière27.
 
-Champ d’application des annexes27 le 10 avril 2006
+Champ d’application des annexes28 le 10 avril 2006
 
-25
 26
 27
+28
 
 76
 
