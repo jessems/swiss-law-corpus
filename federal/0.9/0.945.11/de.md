@@ -4,8 +4,8 @@ sr: "0.945.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/70_72_14"
 title: "Übereinkunft vom 22. November 1928 über die internationalen Ausstellungen (mit Prot. und Zeichnungsprotokoll)"
 lang: "de"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/70_72_14/19890801/de/pdf-a/fedlex-data-admin-ch-eli-cc-47-70_72_14-19890801-de-pdf-a.pdf"
+version: "2017-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/70_72_14/20170511/de/pdf-a/fedlex-data-admin-ch-eli-cc-47-70_72_14-20170511-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 19303
 Ratifikationsurkunde von der Schweiz hinterlegt am 17. Dezember 1930
 In Kraft getreten für die Schweiz am 17. Januar 1931
 
-(Stand am 1. August 1989)
+(Stand am 11. Mai 2017)
 
 Die Unterzeichneten, Bevollmächtigte der nachstehend aufgeführten Regierungen,
 die vom 12. bis 22. November 1928 in Paris in einer Konferenz versammelt waren,
@@ -72,7 +72,7 @@ AS 47 69
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Die vertragschliessenden Länder vereinbaren, solchen internationalen Ausstellungen, die unter diese Übereinkunft fallen, aber die darin vorgesehenen Bedingungen
 nicht erfüllen, staatliche Patronate und Unterstützungen nicht zu gewähren, ebenso
@@ -160,22 +160,22 @@ Die im vorhergehenden Abschnitt vorgesehenen Fristen gelten für alle Ausstellun
 
 7
 
-Spezielle Ausstellungen gleicher Art dürfen nicht gleichzeitig auf dem
-Gebiet der Vertragsländer abgehalten werden. Für die Wiederholung in ein
-und demselben Land ist ein Zeitabstand von 5 Jahren vorgeschrieben.
-Immerhin kann das Internationale Ausstellungsbüro diese Frist ausnahmsweise bis auf minimal drei Jahre herabsetzen, wenn eine rasche Entwicklung
-dieses oder jenes Produktionszweiges es rechtfertigt. Dieselbe Fristverkürzung kann für jene Ausstellungen gewährt werden, die bereits traditionsmässig in Zeitabständen von weniger als 5 Jahren durchgeführt werden.
+Spezielle Ausstellungen gleicher Art dürfen nicht gleichzeitig auf dem Gebiet der Vertragsländer abgehalten werden. Für die Wiederholung in ein und
+demselben Land ist ein Zeitabstand von 5 Jahren vorgeschrieben. Immerhin
+kann das Internationale Ausstellungsbüro diese Frist ausnahmsweise bis auf
+minimal drei Jahre herabsetzen, wenn eine rasche Entwicklung dieses oder
+jenes Produktionszweiges es rechtfertigt. Dieselbe Fristverkürzung kann für
+jene Ausstellungen gewährt werden, die bereits traditionsmässig in Zeitabständen von weniger als 5 Jahren durchgeführt werden.
 Fassung gemäss dem ersten Art. des Prot. vom 10. Mai 1948, von der Bundesversammlung genehmigt am 5. Dez. 1950, in Kraft getreten für die Schweiz am
 23. April 1951 (AS 1952 201 200; BBl 1950 I 753)
 Für die neue Fassung dieses Artikels siehe das Prot. vom 16. Nov. 1966 (hiernach),
-welches allerdings nicht alle Mitgliedstaaten unterzeichnet haben (vergleiche den
-Geltungsbereich hiernach).
+welches allerdings nicht alle Mitgliedstaaten unterzeichnet haben (vergleiche den Geltungsbereich hiernach).
 
 3
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 –
 
@@ -184,8 +184,7 @@ in Abständen von mindestens drei Monaten stattfinden.
 
 –
 
-Die in vorliegendem Artikel erwähnten Fristen sind vom tatsächlichen
-Eröffnungstage der Ausstellung an zu rechnen.
+Die in vorliegendem Artikel erwähnten Fristen sind vom tatsächlichen Eröffnungstage der Ausstellung an zu rechnen.
 
 Art. 5
 Dasjenige Vertragsland, auf dessen Gebiet eine Ausstellung gemäss den Bestimmungen dieser Übereinkunft veranstaltet wird, muss – vorbehältlich des nachstehenden Artikels 8 – den anderen Ländern auf diplomatischem Wege eine Einladung
@@ -266,7 +265,7 @@ Wenn der Posten des Direktors frei ist, wählt der Rat des Internationalen Ausst
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Vertragsländer. Seine Amtsdauer bestimmt das interne Reglement; die Entlöhnung
 wird vom Rat auf Vorschlag der Budget-Kommission festgesetzt.8
@@ -278,8 +277,7 @@ und Ausgaben fest und prüft und genehmigt die Abrechnung.
 Art. 12
 Ohne Rücksicht auf die Zahl seiner Vertreter hat jedes Land im Rat eine Stimme.
 Jedes Land kann sich durch die Vertretung eines anderen Landes vertreten lasen, die
-in diesem Fall über so viel Stimmen verfügt, wie sie Länder vertritt. Für die
-Beschlussfähigkeit ist eine Anwesenheit von zwei Dritteln der im Rat vertretenen
+in diesem Fall über so viel Stimmen verfügt, wie sie Länder vertritt. Für die Beschlussfähigkeit ist eine Anwesenheit von zwei Dritteln der im Rat vertretenen
 Länder erforderlich.
 Beschlussfassungen erfordern die absolute Stimmenmehrheit, ausser in folgenden
 Fällen:
@@ -350,7 +348,7 @@ nationalen Abteilungen zu regeln.
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Art. 17
 In einer allgemeinen Ausstellung darf von der Verwaltung für die gedeckten und
@@ -388,16 +386,17 @@ gedient haben, für den sie normalerweise bestimmt sind.
 Die in Abs. 4 vorgesehenen Nachweise werden von dem Kommissär oder Delegierten des Landes, dem der Aussteller angehört, vorgelegt. Die Entscheidung steht der
 Verwaltung des Landes zu, in dem die Ausstellung stattfindet.
 Als Ausstellungsgegenstände im Sinne der vorstehenden Bestimmungen sind anzusehen:
-1.
 
 8
-
-Baumaterialien, auch wenn sie im Rohzustande eingeführt werden und erst
-nach dem Eintreffen im Ausstellungslande bearbeitet werden sollen;
 
 Internationale Ausstellungen. Übereink.
 
 0.945.11
+
+1.
+
+Baumaterialien, auch wenn sie im Rohzustande eingeführt werden und erst
+nach dem Eintreffen im Ausstellungslande bearbeitet werden sollen;
 
 2.
 
@@ -432,8 +431,7 @@ werden;
 
 2.
 
-Kataloge, Schriften, Anschläge und andere Veröffentlichungen mit oder
-ohne Abbildungen, wenn sie von den Austellern ausländischer Gegenstände
+Kataloge, Schriften, Anschläge und andere Veröffentlichungen mit oder ohne Abbildungen, wenn sie von den Austellern ausländischer Gegenstände
 innerhalb der Ausstellung und ausschliesslich während ihrer Dauer kostenlos
 verteilt werden.
 
@@ -454,7 +452,7 @@ unterworfen als denjenigen, die er bei unmittelbarer Einfuhr hätte entrichten m
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Art. 21
 In einer internationalen Ausstellung darf zur Kennzeichnung einer Gruppe oder
@@ -473,9 +471,7 @@ Mit Genehmigung des Kommissärs oder des Delegierten des beteiligten Landes
 kann jedoch auch ein aus einem anderen Lande stammender Gegenstand aufgenommen werden unter der Bedingung, dass er nur zur Vervollständigung der Einrichtung
 dient, dass er ohne Einfluss auf die Zuerkennung einer Auszeichnung für den
 Hauptgegenstand bleibt und dass er in diesem Zusammenhang selber keine Auszeichnung erhält.
-Als von der Industrie und Landwirtschaft eines Landes stammend gelten die
-Gegenstände, die aus seinem Boden gewonnen oder in seinem Gebiet geerntet oder
-hergestellt sind.
+Als von der Industrie und Landwirtschaft eines Landes stammend gelten die Gegenstände, die aus seinem Boden gewonnen oder in seinem Gebiet geerntet oder hergestellt sind.
 Art. 24
 Wenn nicht gegenteilige Bestimmungen in der Gesetzgebung des veranstaltenden
 Landes bestehen, darf an einer Ausstellung grundsätzlich kein Monopol irgendwelcher Art gewährt werden. Die Ausstellungsverwaltung kann jedoch, wenn sie es für
@@ -541,7 +537,7 @@ Herstellung oder Eigenart.
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 In diesem Falle müssen die Ausstellungsbestimmungen das Verfahren bekanntgeben, nach dem das veranstaltende Land die Zulassung der Gegenstände in seine
 nationale Abteilung regelt, damit sich die eingeladenen Länder danach richten
@@ -647,22 +643,20 @@ gezeichneten Protokoll bestätigt.
 d)
 
 Die Regierungen der Signatarländer, die nicht in der Lage gewesen sind, die
-Ratifikationsurkunden unter den in lit. a dieses Artikels vorgesehenen
-Bedingungen zu hinterlegen, können dies später durch eine an die französische Regierung gerichtete schriftliche Mitteilung tun, der die Ratifikationsurkunde beiliegt.
+Ratifikationsurkunden unter den in lit. a dieses Artikels vorgesehenen Bedingungen zu hinterlegen, können dies später durch eine an die französische
+Regierung gerichtete schriftliche Mitteilung tun, der die Ratifikationsurkunde beiliegt.
 
 13
 
 0.945.11
 e)
 
-Handel
+Förderung des Handels
 
 Eine beglaubigte Abschrift des Protokolls über die erste Hinterlegung der
 Ratifikationsurkunden und der im vorstehenden Absatz erwähnten Mitteilungen wird den Regierungen, die diese Übereinkunft unterzeichnet haben
 oder ihr beigetreten sind, auf diplomatischem Wege durch die französische
-Regierung unverzüglich übermittelt. In dem im vorhergehenden Absatz
-genannten Fall wird die französische Regierung gleichzeitig das Datum
-bekannt geben, an dem sie die Mitteilung erhalten hat.
+Regierung unverzüglich übermittelt. In dem im vorhergehenden Absatz genannten Fall wird die französische Regierung gleichzeitig das Datum bekannt geben, an dem sie die Mitteilung erhalten hat.
 
 Art. 34
 a) Diese Übereinkunft findet ohne weiteres nur auf das Gebiet des Mutterlandes der
@@ -724,7 +718,7 @@ auf diplomatischem Wege den Regierungen aller an der Konferenz von Paris vertret
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Protokoll
 
@@ -784,7 +778,7 @@ Geschehen zu Paris, am 22. November 1928.
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Zeichnungsprotokoll
 
@@ -835,7 +829,7 @@ Geschehen zu Paris, am 22. November 1928.
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Protokoll11
 betreffend die Änderung von Artikel 4 der Übereinkunft
@@ -905,11 +899,12 @@ allgemeinen Ausstellungen, seien sie von Ländern organisiert, die der Übereink
 
 5.
 
-Spezielle Ausstellungen gleicher Art dürfen nicht gleichzeitig auf dem
-Gebiete der Vertragsparteien abgehalten werden. Für die Wiederholung in
-ein und demselben Land ist ein Zeitabstand von 5 Jahren vorgeschrieben.
-Immerhin kann das Internationale Ausstellungsbüro diese Frist ausnahmsweise bis auf minimal 3 Jahre herabsetzen, wenn eine rasche Entwicklung
-eines bestimmten Produktionszweiges es rechtfertigt. Dieselbe Fristverkürzung kann für jene Ausstellungen gewährt werden, die bereits traditionsgemäss in Zeitabständen von weniger als 5 Jahren durchgeführt werden.
+Spezielle Ausstellungen gleicher Art dürfen nicht gleichzeitig auf dem Gebiete der Vertragsparteien abgehalten werden. Für die Wiederholung in ein
+und demselben Land ist ein Zeitabstand von 5 Jahren vorgeschrieben. Immerhin kann das Internationale Ausstellungsbüro diese Frist ausnahmsweise
+bis auf minimal 3 Jahre herabsetzen, wenn eine rasche Entwicklung eines
+bestimmten Produktionszweiges es rechtfertigt. Dieselbe Fristverkürzung
+kann für jene Ausstellungen gewährt werden, die bereits traditionsgemäss in
+Zeitabständen von weniger als 5 Jahren durchgeführt werden.
 
 6.
 
@@ -931,8 +926,7 @@ Genehmigung;
 
 b.
 
-indem sie nach der Unterzeichnung der Depositarregierung die Erfüllung
-ihrer verfassungsmässigen Verfahren notifizieren;
+indem sie nach der Unterzeichnung der Depositarregierung die Erfüllung ihrer verfassungsmässigen Verfahren notifizieren;
 
 c.
 
@@ -942,8 +936,7 @@ indem sie dem Protokoll nach dem 31. Dezember 1966 beitreten.
 den Archiven der Regierung der Französischen Republik hinterlegt.
 Art. 3
 Das vorliegende Protokoll tritt an dem Tage in Kraft, an dem zwanzig Regierungen
-unter den in Artikel 2 vorgesehenen Bedingungen Vertragsparteien desselben
-geworden sind.
+unter den in Artikel 2 vorgesehenen Bedingungen Vertragsparteien desselben geworden sind.
 Art. 4
 1. Vom 30. Juni 1966 an kann jede Regierung, die das vorliegende Protokoll unterzeichnet hat oder ihm beigetreten ist, selbst wenn das Protokoll zu diesem Zeitpunkt
 
@@ -951,7 +944,7 @@ Art. 4
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 noch nicht in Kraft getreten ist, dem Internationalen Ausstellungsbüro notifizieren,
 dass sie sich an keiner allgemeinen Ausstellung beteiligen wird, die nach Inkrafttreten des vorliegenden Protokolls nicht mehr hätte eingetragen werden können.
@@ -982,246 +975,848 @@ Paris, den 17. November 1965.
 
 Internationale Ausstellungen. Übereink.
 
-Geltungsbereich der Übereinkunft am 1. August 1989
+Geltungsbereich am 11. Mai 201713
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-Argentinien
-7. Dezember 1982 B
-Australien*
-27. September 1973 B
-Belarus*
-30. März
-1960 B
-Belgien*
-15. April
-1931
-Bulgarien*
-30. März
-1960 B
-Costa Rica
-23. November 1982 B
-Dänemark*
-26. März
-1932
-Deutschland*
-17. Dezember 1930
-Finnland*
-3. Juli
-1937 B
-Frankreich*
-17. Dezember 1930
-Griechenland*
-21. Januar
-1933
-Grossbritannien*
-(mit den britischen Kolonien
-ohne autonome Regierung,
-britischen Protektoraten und
-Mandatsgebieten)
-2. September 1949 B
-Haiti**
-17. Juni
-1949
-Italien** ***
-19. Januar
-1931
-Japan*
-8. Januar
-1965
-Kanada*
-8. November 1957 B
-Korea (Süd-)
-19. Mai
-1987 B
-Kuba
-17. November 1982
-Libanon**
-15. September 1947 B
-Marokko*
-14. Januar
-1931
-Mexiko
-7. Dezember 1982 B
-Monaco*
-29. April
-1958 B
-Nicaragua
-7. Dezember 1982 B
-Niederlande*
-8. Januar
-1951 B
-Nigeria*
-2. Januar
-1963 B
-Norwegen*
-24. Dezember 1936 B
-Österreich*
-15. Dezember 1947 B
-Peru
-7. Dezember 1982
-Polen*
-4. April
-1960 B
-Portugal*
-11. Januar
-1932
-Rumänien*
-1. April
-1960 B
-Russland*
-9. Juni
-1959 B
-Schweden*
-17. Dezember 1930
-Schweiz*
-17. Dezember 1930
-Spanien*
-3. November 1971 B
-Tschechoslowakei*
-1. April
-1960 B
-Tunesien*
-17. Dezember 1930
-Ukraine*
-30. März
-1960 B
-Ungarn*
-1. April
-1960 B
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-7. Januar
-27. Oktober
-30. April
+Afghanistan
+Ägypten
+Albanien
+Algerien
+Andorra
+Angola
+Antigua und Barbuda
+Äquatorialguinea
+Argentinien
+Armenien
+Aserbaidschan
+Bahamas
+Bahrain
+Bangladesch
+Barbados
+Belarus
+Belgien
+Belize
+Benin
+Bosnien und Herzegowina
+Brasilien
+Bulgarien
+Burkina Faso
+Burundi
+Chile
+China
+Hongkong
+Macau
+Costa Rica
+Côte d’Ivoire
+Deutschland
+Dominica
+Dominikanische Republik
+Dschibuti
+Dänemark
+Ecuador
+El Salvador
+Eritrea
+Estland
+
+7. Juni
+2012 B
+22. November 2007 B
+1. Juli
+2008 B
+17. Dezember 1997 B
+3. Dezember 2004 B
+25. November 2011 B
 15. Mai
-30. April
-23. Dezember
-26. April
-17. Januar
-3. August
-17. Januar
-21. Februar
-
-1983
-1973
-1960
+1997 B
+17. Dezember 2004 B
+7. Dezember 1982 B
+25. März
+2008 B
+19. März
+2008 B
+21. Mai
+1997
+9. November 2007
+6. Juni
+1997 B
+26. Mai
+1997 B
+30. März
+1960 B
+15. April
 1931
-1960
-1982
-1932
-1931
-1937
-1931
-1933
-
-2. Oktober
-17. Juli
-19. Februar
-8. Februar
-8. Dezember
+12. Mai
+1997
+18. September 2012 B
+25. März
+2008
+17. Mai
+1999 B
+31. März
+1960 B
+25. März
+2008 B
+21. März
+2008 B
+22. November 2007 B
+3. Mai
+1993 B
 19. Juni
-17. Dezember
-15. Oktober
-14. Februar
-7. Januar
-29. Mai
-7. Januar
-8. Februar
-2. Februar
-24. Januar
-15. Januar
-7. Januar
-4. Mai
-11. Februar
-1. Mai
-9. Juli
-17. Januar
-17. Januar
-3. Dezember
-1. Mai
-17. Januar
-30. April
-1. Mai
-
-1949
-1949
-1931
-1965
-1957
-1987
-1982
-1947
-1931
-1983
-1958
-1983
-1951
-1963
-1937
-1948
-1983
-1960
+1997
+15. Juli
+2005
+23. November 1982 B
+16. November 2007 B
+17. Dezember 1930
+5. Juni
+1997 B
+22. November 2007
+11. Oktober
+2007 B
+26. März
 1932
+18. Mai
+2007 B
+20. Mai
+1997 B
+12. März
+2008 B
+15. Mai
+2009 B
+
+7. Juni
+2012
+22. November 2007
+1. Juli
+2008
+17. Dezember 1997
+3. Dezember 2004
+25. November 2011
+15. Mai
+1997
+17. Dezember 2004
+7. Dezember 1982
+25. März
+2008
+19. März
+2008
+21. Mai
+1997
+9. November 2007
+6. Juni
+1997
+26. Mai
+1997
+30. April
 1960
-1959
+15. April
 1931
+12. Mai
+1997
+18. September 2012
+25. März
+2008
+17. Mai
+1999
+30. April
+1960
+25. März
+2008
+21. März
+2008
+22. November 2007
+3. Mai
+1993
+1. Juli
+1997
+15. August
+2005
+23. November 1982
+16. November 2007
+17. Januar
 1931
-1971
-1960
-1931
-1960
-1960
+5. Juni
+1997
+22. November 2007
+11. Oktober
+2007
+26. April
+1932
+18. Mai
+2007
+20. Mai
+1997
+12. März
+2008
+15. Mai
+2009
+
+13
+
+AS 2017 3253. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
+
 23
 
 0.945.11
 
-Handel
+Förderung des Handels
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Uruguay
-Venezuela
-Vereinigte Staaten von
-Amerika*
-
-10. Juni
-1983 B
-23. November 1982 B
-
-10. Juli
-1983
-23. Dezember 1982
-
-24. Mai
-
-24. Juni
-
-*
-**
-***
-
-1968 B
-
-1968
-
-Ist Vertragsstaat des Prot. vom 10. Mai 1948 und des Prot. vom 16. Nov. 1966.
-Ist Vertragsstaat des Prot. vom 10. Mai 1948.
-Erklärung siehe hiernach.
-
-Erklärung
+Fidschi
+Finnland
+Frankreich
+Gabun
+Gambia
+Georgien
+Ghana
+Grenada
+Griechenland
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Indonesien
+Iran
+Island
+Israel
 Italien
-Italien schliesst sich dem im Protokoll der Übereinkunft ausgedrückten vierten
-Wunsch soweit an, als die falschen Ursprungsbezeichnungen durch die italienischen
-Gesetze und die internationalen Abkommen, denen Italien beigetreten ist, verboten
-sind.
+Japan
+Jemen
+Jordanien
+Kambodscha
+Kamerun
+Kasachstan
+Katar
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
+Kosovo
+Kroatien
+Kuba
+Kuwait
+Laos
+Lesotho
+Libanon
+Liberia
+
+8. November 2007 B
+3. Juli
+1937 B
+17. Dezember 1930
+17. September 2007 B
+22. November 2007 B
+18. März
+2008 B
+14. November 2007 B
+5. Juni
+1997 B
+21. Januar
+1933
+18. Oktober
+2007 B
+5. November 2007 B
+15. November 2007 B
+26. Mai
+1997 B
+17. Juni
+1949
+9. November 2007 B
+5. Juni
+1997 B
+14. November 2002 B
+22. Januar
+1999 B
+10. Juni
+1997 B
+19. Januar
+1931
+8. Januar
+1965
+5. Juni
+1997 B
+10. Dezember 2004 B
+9. April
+1997 B
+8. Oktober
+2013 B
+4. Juni
+1997 B
+21. April
+1997 B
+26. Oktober
+2001 B
+19. November 2007 B
+18. September 2007 B
+6. Juni
+1997
+12. Oktober
+2007 B
+22. November 2007 B
+28. September 2007 B
+19. November 2007 B
+19. Mai
+1987 B
+10. Dezember 2015 B
+14. März
+2003 B
+17. November 1982
+18. September 2007 B
+9. Mai
+1997 B
+26. Oktober
+2001 B
+15. September 1947 B
+22. November 2007 B
+
+8. November 2007
+3. August
+1937
+17. Januar
+1931
+17. September 2007
+22. November 2007
+18. März
+2008
+14. November 2007
+5. Juni
+1997
+21. Februar
+1933
+18. Oktober
+2007
+5. November 2007
+15. November 2007
+26. Mai
+1997
+17. Juli
+1949
+9. November 2007
+5. Juni
+1997
+14. November 2002
+22. Januar
+1999
+10. Juni
+1997
+19. Februar
+1931
+8. Februar
+1965
+5. Juni
+1997
+10. Dezember 2004
+9. April
+1997
+8. Oktober
+2013
+4. Juni
+1997
+21. April
+1997
+26. Oktober
+2001
+19. November 2007
+18. September 2007
+6. Juni
+1997
+12. Oktober
+2007
+22. November 2007
+28. September 2007
+19. November 2007
+19. Mai
+1987
+10. Dezember 2015
+14. März
+2003
+17. November 1982
+18. September 2007
+9. Mai
+1997
+26. Oktober
+2001
+15. Oktober
+1947
+22. November 2007
 
 24
+
+0.945.11
+
+Internationale Ausstellungen. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Libyen
+Litauen
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Malta
+Marokko
+Marshallinseln
+Mauretanien
+Mauritius
+Mexiko
+Monaco
+Mongolei
+Montenegro
+Mosambik
+Namibia
+Nauru
+Nepal
+Neuseeland
+Nicaragua
+Niederlande a
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Salomoninseln
+Sambia
+Samoa
+San Marino
+Saudi-Arabien
+
+11. März
+2008
+2. Februar
+2009 B
+4. Juni
+1997 B
+5. Oktober
+2011 B
+18. April
+1995 B
+9. November 2007 B
+13. November 2007 B
+15. März
+2000 B
+14. Januar
+1931
+12. September 2007 B
+22. April
+2002 B
+12. Mai
+2008 B
+7. Dezember 1982 B
+29. April
+1958 B
+3. Juni
+1997 B
+16. Juli
+2012 B
+9. April
+2013 B
+4. Juni
+1997 B
+5. Juni
+1997
+19. November 2007 B
+9. April
+2013 B
+7. Dezember 1982 B
+8. Januar
+1951 B
+5. Oktober
+2007 B
+2. Januar
+1963 B
+24. Dezember 1936 B
+16. Januar
+1997 B
+8. Dezember 1947 B
+4. Juni
+2007 B
+3. Juni
+1997 B
+16. November 2007 B
+14. November 2007 B
+7. Dezember 1982
+13. Juli
+1993 B
+4. April
+1960 B
+11. Januar
+1932
+20. März
+2008 B
+1. April
+1960 B
+9. Juni
+1959 B
+8. November 2007 B
+7. April
+2015 B
+13. Mai
+1997 B
+5. Oktober
+2004 B
+5. November 2007 B
+
+11. März
+2008
+2. Februar
+2009
+4. Juni
+1997
+5. Oktober
+2011
+18. April
+1995
+9. November 2007
+13. November 2007
+15. März
+2000
+14. Februar
+1931
+12. September 2007
+22. April
+2002
+12. Mai
+2008
+7. Dezember 1982
+29. Mai
+1958
+3. Juni
+1997
+16. Juli
+2012
+9. April
+2013
+4. Juni
+1997
+5. Juni
+1997
+19. November 2007
+9. April
+2013
+7. Dezember 1982
+8. Februar
+1951
+5. Oktober
+2007
+2. Februar
+1963
+24. Januar
+1937
+16. Januar
+1997
+8. Januar
+1948
+4. Juni
+2007
+3. Juni
+1997
+16. November 2007
+14. November 2007
+7. Dezember 1982
+13. Juli
+1993
+4. Mai
+1960
+11. Februar
+1932
+20. März
+2008
+1. Mai
+1960
+9. Juli
+1959
+8. November 2007
+7. April
+2015
+13. Mai
+1997
+5. Oktober
+2004
+5. November 2007
+25
+
+0.945.11
+
+Förderung des Handels
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Sudan
+Suriname
+Swasiland
+Syrien
+Südafrika
+Südsudan
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
+Tonga
+Tschad
+Tschechische Republik
+Tunesien
+Turkmenistan
+Tuvalu
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Falklandinseln
+Gibraltar
+
+17. Dezember 1930
+17. Dezember 1930
+5. November 2007 B
+8. Januar
+2010 B
+5. Juni
+1997 B
+25. März
+2008 B
+12. Juli
+1993 B
+2. November 2004 B
+28. März
+2013 B
+3. November 1971 B
+13. November 2007 B
+4. Juni
+1997 B
+13. Mai
+1997 B
+25. April
+1997 B
+3. August
+2008 B
+16. Mai
+1997 B
+14. November 2007 B
+2. Juli
+2007 B
+1. September 1993 B
+28. Mai
+2013 B
+19. November 2007 B
+11. Juni
+1997 B
+30. März
+1993 B
+19. November 2007 B
+10. Juni
+1997 B
+19. November 2007 B
+24. Mai
+2013 B
+21. Dezember 1992 N
+17. Dezember 1930
+25. September 2012 B
+12. September 2007 B
+5. Oktober
+2004 B
+11. Juni
+1997 B
+30. März
+1960 B
+1. April
+1960 B
+10. Juni
+1983 B
+2. Juni
+1997 B
+16. November 2007 B
+23. November 1982 B
+6. Juni
+1997 B
+24. Mai
+1968 B
+2. September 1949 B
+15. Dezember 1950
+15. Dezember 1950
+
+17. Januar
+1931
+17. Januar
+1931
+5. November 2007
+8. Januar
+2010
+5. Juni
+1997
+25. März
+2008
+12. Juli
+1993
+2. November 2004
+28. März
+2013
+3. Dezember 1971
+13. November 2007
+4. Juni
+1997
+13. Mai
+1997
+25. April
+1997
+3. August
+2008
+16. Mai
+1997
+14. November 2007
+2. Juli
+2007
+1. September 1993
+28. Mai
+2013
+19. November 2007
+11. Juni
+1997
+30. April
+1993
+19. November 2007
+10. Juni
+1997
+19. November 2007
+24. Mai
+2013
+1. Januar
+1993
+17. Januar
+1931
+25. September 2012
+12. September 2007
+5. Oktober
+2004
+11. Juni
+1997
+30. April
+1960
+1. Mai
+1960
+10. Juni
+1983
+2. Juni
+1997
+16. November 2007
+23. November 1982
+6. Juni
+1997
+24. Juni
+1968
+2. Oktober
+1949
+15. Dezember 1950
+15. Dezember 1950
+
+26
+
+0.945.11
+
+Internationale Ausstellungen. Übereink.
+
+Vertragsstaaten
+
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Vietnam
+Zentralafrikanische Republik
+Zypern
+a
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+15. Dezember 1950
+11. April
+2003 B
+26. März
+2008 B
+4. November 1999 B
+
+15. Dezember 1950
+11. April
+2003
+26. März
+2008
+4. Dezember 1999
+
+Für das Königreich in Europa.
+
+27
+
+0.945.11
+
+28
+
+Förderung des Handels
