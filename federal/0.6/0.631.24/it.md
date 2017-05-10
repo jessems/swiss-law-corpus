@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2015-08-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20150812/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20150812-it-pdf-a.pdf"
+version: "2017-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20170511/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20170511-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 12 agosto 2015)
+(Stato 11 maggio 2017)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
@@ -61,7 +61,7 @@ internazionale, contribuisce a facilitare la procedura di ammissione temporanea
 quando siano richiesti un documento doganale e una garanzia,
 hanno convenuto quanto segue:
 
-Capitolo I
+Capitolo I:
 Disposizioni di carattere generale
 Definizioni
 Art. 1
@@ -129,7 +129,7 @@ h)
 «ratifica»:
 la ratifica vera e propria, l’accettazione o l’approvazione.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione della convenzione
 Art. 2
 1. Ogni Parte contraente s’impegna ad accordare l’ammissione temporanea, alle
@@ -150,7 +150,7 @@ b)
 di disposizioni particolari applicabili alle merci (ivi compresi i mezzi di
 trasporto), oggetto dell’allegato.
 
-Capitolo III
+Capitolo III:
 Disposizioni particolari
 Documento e garanzia
 Art. 4
@@ -279,7 +279,7 @@ dell’interessato, anche se questi giustifica, a giudizio delle autorità dogan
 distruzione o la perdita totale delle merci (ivi compresi i mezzi di trasporto) in
 seguito a incidente o a cause di forza maggiore. In tal caso, il beneficiario dell’ammissione temporanea è esentato dal pagamento dei dazi e delle tasse all’importazione.
 
-Capitolo IV
+Capitolo IV:
 Disposizioni varie
 Riduzione delle formalità
 Art. 15
@@ -343,7 +343,7 @@ Art. 21a5
 Tutte le formalità necessarie all’attuazione delle disposizioni della presente Convenzione possono essere svolte elettronicamente mediante tecniche di trattamento
 elettronico dei dati approvate dalle Parti contraenti.
 
-Capitolo V
+Capitolo V:
 Disposizioni finali
 Comitato di gestione
 Art. 22
@@ -647,7 +647,7 @@ Allegato A
 
 Allegato relativo ai titoli di ammissione temporanea
 (Carnet ATA, Carnet CPD)
-Capitolo I
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -712,7 +712,7 @@ Ammissione temporanea. Conv.
 
 0.631.24
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 1. Ciascuna Parte contraente accetta, in sostituzione dei propri documenti doganali
@@ -733,7 +733,7 @@ Art. 3
 l’appendice II.
 2. Le appendici del presente allegato ne costituiscono parte integrante.
 
-Capitolo III
+Capitolo III:
 Garanzia ed emissione dei titoli di ammissione temporanea
 Art. 4
 1. Alle condizioni e con le garanzie da essa stabilite, ciascuna Parte contraente può
@@ -782,7 +782,7 @@ Art. 7
 Il termine stabilito per la riesportazione delle merci (ivi compresi i mezzi di trasporto) importate a fronte di un titolo di ammissione temporanea non può, in alcun caso,
 superare il termine di validità del medesimo.
 
-Capitolo IV
+Capitolo IV:
 Garanzia
 Art. 8
 1. Ciascuna associazione garante garantisce all’autorità doganale della Parte contraente nel cui territorio ha sede il pagamento dell’ammontare dei dazi e delle tasse
@@ -823,7 +823,7 @@ delle somme di cui al paragrafo 1 se a quest’ultima non è stato comunicato il
 dei dazi e delle tasse all’importazione entro un anno dalla comunicazione del mancato scarico. La responsabilità dell’associazione garante in merito a queste somme
 decade se le predette informazioni non vengono fornite nel termine stabilito.
 
-Capitolo V
+Capitolo V:
 Regolarizzazione dei titoli di ammissione temporanea
 Art. 9
 I. Carnet ATA
@@ -914,7 +914,7 @@ Art. 11
 Nei casi di cui all’articolo 10, paragrafo 2 del presente allegato, l’autorità doganale
 si riserva il diritto di riscuotere una tassa di regolarizzazione.
 
-Capitolo VI
+Capitolo VI:
 Disposizioni varie
 Art. 12
 I visti dei titoli di ammissione temporanea utilizzati alle condizioni previste dal
@@ -1002,17 +1002,37 @@ lingua.
 Le dimensioni del carnet ATA sono 396 × 210 mm e quelle dei tagliandi 297 × 210
 mm.
 
+Model of ATA carnet
+The ATA carnet shall be printed in English or French and may also be printed in a
+second language.
+The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers 297 ×
+210 mm.
+
 24
 
 Ammissione temporanea. Conv.
 
 0.631.24
-Appendice II all’Allegato A
+Appendice II all’Allegato A8
 
-Modello di carnet CPD
-Il carnet CPD è redatto in francese e in inglese.
+Modello di Carnet CPD
+Il carnet utilizzato per le operazioni CPD in una regione specifica può essere stampato in una combinazione di altre lingue ufficiali delle Nazioni Unite, purché una di
+queste sia l’inglese o il francese.
 Le dimensioni del carnet CPD sono 21 × 29,7 cm.
 L’associazione emittente deve iscrivere il suo nome in ciascuno dei tagliandi, facendolo seguire dalle iniziali della catena di garanzia cui è affiliata.
+
+Model of CPD Carnet
+Carnets used for CPD operations within a specific region may be printed in other
+combinations of United Nations official languages on the condition that one of the
+two languages is English or French.
+The size of the CPD carnet shall be 21 × 29,7 cm.
+The issuing association shall insert its name on each voucher and shall include the
+initials of the international guaranteeing chain to which it belongs.
+
+8
+
+Nuovo testo giusta la mod. approvata dal Comitato di gestione della Conv. il 16 ott. 2015
+e dal DFF il 2 dic. 2016, in vigore per la Svizzera dall’11 mag. 2017 (RU 2017 451).
 
 25
 
@@ -1022,10 +1042,10 @@ Ordinamento generale delle dogane
 
 Allegato B.I.
 
-Allegato relativo alle merci destinate ad essere presentate
-o utilizzate in occasione di un’esposizione, una fiera,
-un congresso o una manifestazione analoga
-Capitolo 1
+Allegato relativo alle merci destinate ad essere presentate o
+utilizzate in occasione di un’esposizione, una fiera, un congresso
+o una manifestazione analoga
+Capitolo 1:
 Definizione
 Art. 1
 Ai fini dell’applicazione del presente allegato per « manifestazioni» si intendono:
@@ -1054,21 +1074,21 @@ le cerimonie e le manifestazioni a carattere ufficiale o commemorativo,
 escluse le esposizioni organizzate a titolo privato in negozi o locali commerciali per
 la vendita di merci estere.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 1. Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della
 presente convenzione:
 a)
 
-8
+9
 
 26
 
 le merci destinate ad essere esposte o a formare oggetto di dimostrazione nel
 corso di una manifestazione, compreso il materiale di cui agli allegati
 dell’accordo per l’importazione di oggetti a carattere educativo, scientifico o
-culturale (UNESCO, Nuova York, 22 novembre 19508 e relativo protocollo
+culturale (UNESCO, Nuova York, 22 novembre 19509 e relativo protocollo
 (Nairobi, 26 novembre 1976);
 
 RS 0.631.145.141
@@ -1104,7 +1124,7 @@ b)
 le condizioni stabilite dalla presente convenzione debbono essere soddisfatte
 a giudizio dell’autorità doganale del territorio di ammissione temporanea.
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Finché beneficiano delle agevolazioni previste dalla presente convenzione e sempre
@@ -1211,10 +1231,10 @@ Art. 9
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 per l’importazione di merci destinate a esposizioni, fiere e congressi (Bruxelles, 8
-giugno 19619 negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 196110 negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti della predetta convenzione.
 
-9
+10
 
 RS 0.631.244.56
 
@@ -1224,10 +1244,10 @@ RS 0.631.244.56
 
 Ordinamento generale delle dogane
 
-Allegato B. 2.10
+Allegato B. 2.11
 
 Allegato relativo al materiale professionale
-Capitolo I
+Capitolo I:
 Definizione
 Art. 1
 Ai fini dell’applicazione del presente allegato per «materiale professionale» si intendono:
@@ -1258,12 +1278,12 @@ questo materiale figura nell’appendice III del presente allegato;
 gli apparecchi ausiliari del materiale di cui ai paragrafi 1, 2 e 3 e i relativi
 accessori.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione:
 
-10
+11
 
 30
 
@@ -1282,7 +1302,7 @@ Ammissione temporanea. Conv.
 
 0.631.24
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 1. Per poter beneficiare delle agevolazioni accordate dal presente allegato il materiale professionale deve:
@@ -1343,18 +1363,19 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea di materiale professionale (Bruxelles, 8 giugno
-196111, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+196112, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti della predetta convenzione.
 
-11
+12
 
 32
 
 RS 0.631.244.54
 
+0.631.24
+
 Ammissione temporanea. Conv.
 
-0.631.24
 Appendice I
 
 Materiale per la stampa, la radiodiffusione e la televisione
@@ -1433,7 +1454,6 @@ apparecchi per la ripresa di immagini televisive;
 –
 
 telecinema;
-
 33
 
 0.631.24
@@ -1637,15 +1657,16 @@ apparecchi di trasmissione e di comunicazione.
 D. Materiale necessario agli esperti incaricati di combattere l’inquinamento.
 E. Strumenti e apparecchi necessari ai medici, ai chirurghi, ai veterinari, alle levatrici, nonché alle persone che esercitano professioni analoghe.
 F. Materiale necessario agli esperti di archeologia, paleontologia, geografia, zoologia, ecc.
-G. Materiale necessario agli artisti, alle compagnie teatrali e alle orchestre, quale gli
-oggetti utilizzati per la rappresentazione, gli strumenti musicali, gli scenari e i
-costumi, ecc.
+
 36
 
 Ammissione temporanea. Conv.
 
 0.631.24
 
+G. Materiale necessario agli artisti, alle compagnie teatrali e alle orchestre, quale gli
+oggetti utilizzati per la rappresentazione, gli strumenti musicali, gli scenari e i
+costumi, ecc.
 H. Materiale necessario ai conferenzieri per illustrare le conferenze.
 I. Materiale necessario in occasione di viaggi effettuati per realizzare fotografie
 (apparecchi fotografici di qualsiasi tipo, cassette, esposimetri, obiettivi, cavalletti,
@@ -1660,12 +1681,12 @@ K. Attrazioni da fiera, per quanto il funzionamento o la manutenzione di tale ma
 
 Ordinamento generale delle dogane
 
-Allegato B.3.12
+Allegato B.3.13
 
-Allegato relativo ai contenitori, alle palette, agli imballaggi,
-ai campioni e alle altre merci importate nel quadro di
+Allegato relativo ai contenitori, alle palette, agli imballaggi, ai
+campioni e alle altre merci importate nel quadro di
 un’operazione commerciale
-Capitolo I
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato si intendono per:
@@ -1699,7 +1720,7 @@ v) che è progettato in modo da essere facilmente riempito e vuotato, e
 vi) che ha un volume interno di almeno un metro cubo;
 il termine «contenitore» comprende gli accessori e l’attrezzatura del contenitore in base alla sua categoria, a condizione che siano trasportati con il contenitore. Il termine «contenitore» non comprende i veicoli, gli accessori o i
 
-12
+13
 
 38
 
@@ -1744,7 +1765,7 @@ g)
 il trasporto di merci caricate all’interno del territorio doganale di una Parte
 contraente per essere scaricate all’interno del territorio doganale della medesima Parte contraente.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della presente convenzione, le merci indicate qui di seguito e importate nel quadro di
@@ -1892,28 +1913,28 @@ conformemente all’articolo 27 della presente convenzione, le convenzioni e dis
 –
 
 convenzione europea relativa al regime doganale delle palette utilizzate per
-trasporti internazionali, Ginevra, 9 dicembre 196013;
+trasporti internazionali, Ginevra, 9 dicembre 196014;
 
 –
 
-convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196014;
+convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196015;
 
 –
 
-articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197215;
+articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197216;
 
 –
 
 articoli 3, 5 e 6 (1.b e 2) della convenzione internazionale per facilitare
 l’importazione dei campioni commerciali e del materiale pubblicitario,
-Ginevra, 7 novembre 195216,
+Ginevra, 7 novembre 195217,
 negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che
 sono Parti contraenti delle predette convenzioni.
 
-13
 14
 15
 16
+17
 
 42
 
@@ -1922,9 +1943,10 @@ RS 0.631.244.53
 RS 0.631.250.112
 RS 0.631.244.52
 
+0.631.24
+
 Ammissione temporanea. Conv.
 
-0.631.24
 Appendice I
 
 Lista delle merci conformemente all’articolo 2, lettera g)
@@ -1996,9 +2018,9 @@ Ammissione temporanea. Conv.
 0.631.24
 Allegato B.4.
 
-Allegato relativo alle merci importate
-nel quadro di un processo di fabbricazione
-Capitolo I
+Allegato relativo alle merci importate nel quadro di un processo
+di fabbricazione
+Capitolo I:
 Definizione
 Art. 1
 Ai fini dell’applicazione del presente allegato per «merci importate nel quadro di un
@@ -2014,20 +2036,20 @@ c)
 le matrici, i clichés, gli stampi, i disegni, i progetti, i modelli e altri
 oggetti simili,
 gli strumenti di misura, di controllo, di verifica ed altri oggetti simili,
-gli utensili e gli strumenti speciali,
-importati per essere utilizzati nel corso del processo di fabbricazione; e
+gli utensili e gli strumenti speciali, importati per essere utilizzati nel
+corso del processo di fabbricazione; e
 
 per «mezzi di produzione sostitutivi»:
 gli strumenti, gli apparecchi e le macchine che, in attesa della fornitura o
 della riparazione di merci simili, sono messi a disposizione di un cliente dal
 fornitore o dal riparatore, a seconda dei casi.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della presente convenzione, le merci importate nel quadro di un processo di fabbricazione.
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
@@ -2040,14 +2062,13 @@ b)
 
 la totalità o parte (secondo le disposizioni della legislazione nazionale) della
 produzione risultante dall’impiego delle merci importate nel quadro di un
+processo di fabbricazione, di cui all’articolo 1, paragrafo 1 del presente allegato, deve essere esportata dal territorio di ammissione temporanea;
 45
 
 0.631.24
+c)
 
 Ordinamento generale delle dogane
-
-processo di fabbricazione, di cui all’articolo 1, paragrafo 1 del presente allegato, deve essere esportata dal territorio di ammissione temporanea;
-c)
 
 i mezzi di produzione sostitutivi devono essere messi provvisoriamente e
 gratuitamente a disposizione della persona stabilita nel territorio di ammissione temporanea da o per iniziativa del fornitore dei mezzi di produzione la
@@ -2066,9 +2087,9 @@ Ammissione temporanea. Conv.
 0.631.24
 Allegato B.5.
 
-Allegato relativo alle merci importate
-a fini educativi, scientifici o culturali
-Capitolo I
+Allegato relativo alle merci importate a fini educativi, scientifici
+o culturali
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -2092,7 +2113,7 @@ Liste illustrative del «materiale didattico», del «materiale per il conforto 
 marittimi» e di «ogni altra merce importata nel quadro di un’attività educativa, scientifica o culturale» figurano rispettivamente nelle appendici I, II e III
 del presente allegato.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione:
@@ -2112,7 +2133,7 @@ o la riparazione del predetto materiale.
 
 Ordinamento generale delle dogane
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni accordate dal presente allegato:
@@ -2158,15 +2179,15 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato, conformemente
 all’articolo 27 della presente convenzione, abroga e sostituisce la convenzione
 doganale relativa al materiale ricreativo destinato alla gente di mare (Bruxelles,
-1° dicembre 196417, la convenzione doganale relativa all’importazione temporanea
-di materiale scientifico (Bruxelles, Il giugno 196818, e la convenzione doganale
+1° dicembre 196418, la convenzione doganale relativa all’importazione temporanea
+di materiale scientifico (Bruxelles, Il giugno 196819, e la convenzione doganale
 relativa all’importazione temporanea di materiale pedagogico (Bruxelles, 8 giugno
-197019, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+197020, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti delle predette convenzioni.
 
-17
 18
 19
+20
 
 RS 0.631.145.273
 RS 0.631.242.011
@@ -2305,9 +2326,9 @@ Ammissione temporanea. Conv.
 0.631.24
 Allegato B.6.
 
-Allegato relativo agli effetti personali dei
-viaggiatori e alle merci importate a fini sportivi
-Capitolo I
+Allegato relativo agli effetti personali dei viaggiatori e alle merci
+importate a fini sportivi
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -2333,7 +2354,7 @@ articoli sportivi e altri materiali destinati ad essere utilizzati dai viaggiato
 occasione di gare o di dimostrazioni sportive o a fini di allenamento nel territorio di ammissione temporanea. La lista illustrativa di queste merci figura
 nell’appendice II del presente allegato.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della presente convenzione, gli effetti personali e le merci importate a fini sportivi.
@@ -2344,7 +2365,7 @@ Beneficiano dell’ammissione temporanea, conformemente all’articolo 2 della p
 
 Ordinamento generale delle dogane
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
@@ -2378,9 +2399,9 @@ Art. 7
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, le disposizioni degli
 articoli da 2 a 5 della convenzione sulle facilitazioni doganali a favore del turismo,
-(Nuova York, 4 giugno 195420, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
+(Nuova York, 4 giugno 195421, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
 
-20
+21
 
 54
 
@@ -2514,11 +2535,11 @@ materiale per la ginnastica,
 
 bussole,
 
+Ammissione temporanea. Conv.
+
 –
 
 tappeti per gli sport di lotta e tatami,
-
-Ammissione temporanea. Conv.
 
 –
 
@@ -2560,21 +2581,21 @@ Ordinamento generale delle dogane
 Allegato B.7.
 
 Allegato relativo al materiale di propaganda turistica
-Capitolo I
+Capitolo I:
 Definizione
 Art. 1
 Ai fini dell’applicazione del presente allegato, per «materiale di propaganda turistica» si intendono:
 le merci aventi come scopo d’indurre il pubblico a visitare paesi stranieri, in particolare ad assistere a riunioni o a manifestazioni di carattere culturale, religioso, turistico, sportivo o professionale. Una lista illustrativa di questo materiale figura
 nell’appendice del presente allegato.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Il materiale di propaganda turistica beneficia dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione, ad eccezione del materiale di cui
 all’articolo 5 del presente allegato, per il quale è accordata la franchigia sui dazi e
 sulle tasse all’importazione.
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni concesse dal presente allegato il materiale di
@@ -2622,10 +2643,10 @@ Al momento della sua entrata in vigore il presente allegato abroga e sostituisce
 conformemente all’articolo 27 della presente convenzione, il Protocollo aggiuntivo
 alla convenzione sulle facilitazioni doganali a favore del turismo, relativo
 all’importazione di documenti e di materiale di propaganda turistica, (Nuova York, 4
-giugno 195421, negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 195422, negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti del predetto Protocollo.
 
-21
+22
 
 RS 0.631.250.211
 
@@ -2679,7 +2700,7 @@ Allegato B.8.
 
 Allegato relativo alle merci importate in regime di traffico
 frontaliero
-Capitolo I
+Capitolo I:
 Definizione
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -2707,7 +2728,7 @@ d)
 «traffico frontaliero»:
 le importazioni effettuate da frontalieri tra due zone di frontiera attigue.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione le merci importate in regime di traffico frontaliero.
@@ -2718,7 +2739,7 @@ Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della pr
 
 Ordinamento generale delle dogane
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni accordate dal presente allegato:
@@ -2763,7 +2784,7 @@ Ammissione temporanea. Conv.
 Allegato B.9.
 
 Allegato relativo alle merci importate a fini umanitari
-Capitolo I
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -2778,12 +2799,12 @@ b)
 qualsiasi merce, come veicoli o altri mezzi di trasporto, coperte, tende, case
 prefabbricate o altri generi di prima necessità, spedita per soccorrere le vittime di catastrofi naturali o di sinistri analoghi.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione le merci importate a fini umanitari.
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
@@ -2831,7 +2852,7 @@ Ammissione temporanea. Conv.
 Allegato C
 
 Allegato concernente i mezzi di trasporto
-Capitolo I
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato si intendono per:
@@ -2876,7 +2897,7 @@ nonché i serbatoi adattati ad altri sistemi di cui possono essere muniti i mezz
 
 Ordinamento generale delle dogane
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione:
@@ -2906,7 +2927,7 @@ tasse all’importazione, senza che siano soggetti ad alcuna proibizione o restr
 all’importazione sul suo territorio e che sono contenuti nei serbatoi normali del
 veicolo stradale a motore importato temporaneamente.
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 5
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
@@ -2990,22 +3011,21 @@ dell’articolo 6, per quanto riguarda i veicoli stradali a motore per uso comme
 
 c)
 
-dell’articolo 9, paragrafo 2;
-del presente allegato.
+dell’articolo 9, paragrafo 2; del presente allegato.
 
 Art. 11
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea dei veicoli stradali privati (Nuova York,
-4 giugno 195422), la convenzione doganale relativa all’importazione temporanea dei
-veicoli stradali commerciali (Ginevra, 18 maggio 195623) e la convenzione doganale
+4 giugno 195423), la convenzione doganale relativa all’importazione temporanea dei
+veicoli stradali commerciali (Ginevra, 18 maggio 195624) e la convenzione doganale
 relativa alla temporanea importazione per uso privato di aerei e delle imbarcazioni
-da diporto (Ginevra, 18 maggio 195624), negli scambi tra le Parti contraenti che
+da diporto (Ginevra, 18 maggio 195625), negli scambi tra le Parti contraenti che
 hanno accettato il presente allegato e che sono Parti contraenti delle predette convenzioni.
 
-22
 23
 24
+25
 
 68
 
@@ -3019,7 +3039,7 @@ Ammissione temporanea. Conv.
 Allegato D
 
 Allegato relativo agli animali
-Capitolo I
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -3044,13 +3064,13 @@ d)
 «traffico frontaliero»:
 le importazioni effettuate da frontalieri tra due zone di frontiera attigue.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea conformemente all’articolo 2 della presente convenzione gli animali importati per i fini elencati nell’appendice del presente
 allegato.
 
-Capitolo III
+Capitolo III:
 Disposizioni varie
 Art. 3
 Per poter beneficiare delle agevolazioni concesse dal presente allegato:
@@ -3122,9 +3142,9 @@ Ordinamento generale delle dogane
 
 Allegato E
 
-Allegato relativo alle merci importate
-in sospensione parziale dei dazi e delle tasse all’importazione
-Capitolo I
+Allegato relativo alle merci importate in sospensione parziale dei
+dazi e delle tasse all’importazione
+Capitolo I:
 Definizioni
 Art. 1
 Ai fini dell’applicazione del presente allegato, si intendono per:
@@ -3143,7 +3163,7 @@ la sospensione di parte dell’importo dei dazi e delle tasse all’importazione
 che sarebbe stato riscosso se le merci fossero state immesse in consumo il
 giorno in cui sono state vincolate al regime dell’ammissione temporanea.
 
-Capitolo II
+Capitolo II:
 Campo d’applicazione
 Art. 2
 Beneficiano dell’ammissione temporanea in sospensione parziale conformemente
@@ -3197,7 +3217,7 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale delle dogane
 
-Campo d’applicazione il 12 agosto 201525
+Campo d’applicazione il 12 agosto 201526
 Stati partecipanti
 
 Ratifica
@@ -3283,7 +3303,7 @@ Maurizio*
 8 gennaio
 7 giugno
 
-25
+26
 
 74
 
@@ -3581,10 +3601,19 @@ a Amministrazione doganale.
 Ordinamento generale delle dogane
 
 Riserve e dichiarazioni
-Svizzera26
+Svizzera27
 La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
+
+relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
+CPD).
+
 Allegato B.1
+
+relativo alle merci destinate ad essere presentate o utilizzate in
+occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
+relativo al materiale professionale.
+
 Allegato B.2
 Allegato B.3
 Allegato B.5
@@ -3595,17 +3624,11 @@ Allegato B.9
 Allegato C
 Allegato D
 
-relativo ai titoli di ammissione temporanea (Carnet ATA,
-Carnet CPD).
-relativo alle merci destinate ad essere presentate o utilizzate in
-occasione di un’esposizione, una fiera, un congresso o una
-manifestazione analoga.
-relativo al materiale professionale.
 relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
 altre merci importate nel quadro di un’operazione commerciale.
 relativo alle merci importate a fini educativi, scientifici o culturali.
-relativo agli effetti personali dei viaggiatori e alle merci importate
-a fini sportivi.
+relativo agli effetti personali dei viaggiatori e alle merci importate a
+fini sportivi.
 relativo al materiale di propaganda turistica.
 relativo alle merci importate in regime di traffico frontaliero.
 relativo alle merci importate a fini umanitari.
@@ -3613,13 +3636,13 @@ concernente i mezzi di trasporto.
 relativo agli animali.
 
 La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
-vincolato alla Confederazione Svizzera da un Trattato di unione doganale27.
+vincolato alla Confederazione Svizzera da un Trattato di unione doganale28.
 
-Campo d’applicazione degli allegati il 10 aprile 200628
+Campo d’applicazione degli allegati il 10 aprile 200629
 
-26
 27
 28
+29
 
 76
 
