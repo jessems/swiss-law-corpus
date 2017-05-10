@@ -4,8 +4,8 @@ sr: "0.945.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/70_72_14"
 title: "Convention du 22 novembre 1928 concernant les expositions internationales (avec protocole et protocole de signature)"
 lang: "fr"
-version: "1989-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/70_72_14/19890801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-70_72_14-19890801-fr-pdf-a.pdf"
+version: "2017-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/70_72_14/20170511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-70_72_14-20170511-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 19302
 Ratification déposée par la Suisse le 17 décembre 1930
 Entrée en vigueur pour la Suisse le 17 janvier 1931
 
-(Etat le 1er août 1989)
+(Etat le 11 mai 2017)
 
 Les soussignés, plénipotentiaires des gouvernements ci-après énumérés, s’étant
 réunis en conférence à Paris, du 12 au 22 novembre 1928,
@@ -42,19 +42,19 @@ dans les locaux de l’exposition.
 Ne sont pas soumises aux dispositions de ladite convention:
 1.
 
-Les expositions d’une durée de moins de trois semaines;
+les expositions d’une durée de moins de trois semaines;
 
 2.
 
-Les expositions scientifiques organisées à l’occasion de congrès internationaux, à condition que leur durée ne dépasse pas celle prévue au no 1;
+les expositions scientifiques organisées à l’occasion de congrès internationaux, à condition que leur durée ne dépasse pas celle prévue au no 1;
 
 3.
 
-Les expositions des beaux-arts;
+les expositions des beaux-arts;
 
 4.
 
-Les expositions organisées par un seul pays dans un autre pays, sur l’invitations de celui-ci.
+les expositions organisées par un seul pays dans un autre pays, sur l’invitations de celui-ci.
 
 Les pays contractants sont d’accord pour refuser aux expositions internationales qui,
 tombant sous l’application de la présente convention, ne rempliraient pas les obligaRS 14 325
@@ -69,7 +69,7 @@ RO 47 75
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 tions qui y sont prévues, le patronage et les subventions de l’Etat, ainsi que les autres
 avantages prévus aux titres III, IV et V ci-après.
@@ -103,10 +103,10 @@ de six mois de la date de fermeture de ladite Exposition.
 2
 
 Nouvelle teneur selon l’art. I du prot. du 10 mai 1948, approuvé par l’Ass. féd. le
-5 déc. 1950 et en vigueur pour la Suisse depuis le 23 avril 1951 (RO 1952 202;
+5 déc. 1950 et en vigueur pour la Suisse depuis le 23 avr. 1951 (RO 1952 202 201;
 FF 1950 I 713).
 Nouvelle teneur selon l’art. I du prot. du 10 mai 1948, approuvé par l’Ass. féd. le
-5 déc. 1950 et en vigueur pour la Suisse depuis le 23 avril 1951 (RO 1952 202;
+5 déc. 1950 et en vigueur pour la Suisse depuis le 23 avr. 1951 (RO 1952 202 201;
 FF 1950 I 713).
 
 Expositions internationales. Conv.
@@ -168,7 +168,7 @@ délai est justifié par l’évolution rapide de telle ou telle branche de la p
 tiennent déjà traditionnellement dans certains pays à un intervalle inférieur à
 cinq années.
 Nouvelle teneur selon l’art. I du prot. du 10 mai 1948, approuvé par l’Ass. féd. le
-5 déc. 1950 et en vigueur pour la Suisse depuis le 23 avril 1951 (RO 1952 202;
+5 déc. 1950 et en vigueur pour la Suisse depuis le 23 avr. 1951 (RO 1952 202 201;
 FF 1950 I 713).
 Pour la nouvelle teneur de cet article, voir l’art. 1 du prot. du 16 nov. 1966,
 publié ci-après, lequel n’est pas signé par toutes les puissances contractantes
@@ -178,7 +178,7 @@ publié ci-après, lequel n’est pas signé par toutes les puissances contracta
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 –
 
@@ -273,13 +273,13 @@ proposition de la Commission du Budget.7
 7
 
 Introduit par l’art. II du prot. du 10 mai 1948, approuvé par l’Ass féd. le 5 déc. 1950 et en
-vigueur pour la Suisse depuis le 23 avril 1951 (RO 1952 202; FF 1950 I 713).
+vigueur pour la Suisse depuis le 23 avr. 1951 (RO 1952 202 201; FF 1950 I 713).
 
 5
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Art. 11
 Le conseil d’administration est composé de membres désignés par les pays contractants à raison de un à trois par pays. Il est autorisé à s’adjoindre, à titre consultatif,
@@ -298,20 +298,19 @@ des délibérations.
 Les votes ont lieu à la majorité absolue, sauf dans les cas suivants:
 1.
 
-Etablissement du règlement;
+établissement du règlement;
 
 2.
 
-Augmentation du budget;
+augmentation du budget;
 
 3.
 
-Rejet d’une requête présentée par un pays contractant ou admission d’une
-requête lorsque plusieurs pays sont en concurrence;
+rejet d’une requête présentée par un pays contractant ou admission d’une requête lorsque plusieurs pays sont en concurrence;
 
 4.
 
-Autorisation d’une exposition générale pour une durée supérieure à six mois.
+autorisation d’une exposition générale pour une durée supérieure à six mois.
 
 Dans ces quatre cas, une majorité des deux tiers des pays représentés au bureau
 international est requise.
@@ -374,7 +373,7 @@ dans les locaux de l’exposition sans être soumis à un examen douanier à la 
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Les dispositions précédentes sont applicables sous réserve des règlements douaniers
 du pays organisateur de l’exposition.
@@ -389,12 +388,13 @@ En cas de destruction totale ou partielle des objets exposés, l’exposant bén
 la franchise:
 1.
 
-S’il justifie que les quantités non représentées ou que les objets détériorés
-ont été utilisés pour les services de l’exposition ou ne peuvent plus être vendus en raison de leur nature périssable et
+s’il justifie que les quantités non représentées ou que les objets détériorés ont
+été utilisés pour les services de l’exposition ou ne peuvent plus être vendus
+en raison de leur nature périssable, et
 
 2.
 
-Si le tarif douanier ne frappe d’aucune taxe ou droit d’entrée les objets détériorés ou inutilisables.
+si le tarif douanier ne frappe d’aucune taxe ou droit d’entrée les objets détériorés ou inutilisables.
 
 Ce bénéfice ne sera pas accordé lorsque les objets auront été livrés à la consommation à laquelle ils sont normalement destinés.
 Les justifications prévues à l’al. 4 sont présentées par le commissaire ou le délégué
@@ -402,38 +402,37 @@ du pays auquel ressortit l’exposant; la décision appartient à l’administra
 où l’exposition a lieu.
 Doivent être considérés comme objets destinés à l’exposition pour l’application des
 dispositions qui précèdent:
+1.
 
 8
 
-1.
-
-Les matériaux de construction, même s’ils sont importés à l’état de matière
+les matériaux de construction, même s’ils sont importés à l’état de matière
 première destinée à être travaillée après l’arrivée dans le pays où l’exposition
 a lieu;
 
 2.
 
-Les outils, le matériel de transport pour les travaux de l’exposition;
+les outils, le matériel de transport pour les travaux de l’exposition;
 
 3.
 
-Les objets servant à la décoration intérieure et extérieure des locaux, stands,
+les objets servant à la décoration intérieure et extérieure des locaux, stands,
 étalages des exposants;
 
 4.
 
-Les objets servant à la décoration et à l’ameublement des locaux affectés aux
+les objets servant à la décoration et à l’ameublement des locaux affectés aux
 commissaires ou délégués des pays participants, ainsi que les articles de
 bureau destinés à leur usage;
 
 5.
 
-Les objets et produits employés aux installations et au fonctionnement des
+les objets et produits employés aux installations et au fonctionnement des
 machines ou appareils exposés;
 
 6.
 
-Les échantillons nécessaires aux jurys pour l’appréciation et le jugement des
+les échantillons nécessaires aux jurys pour l’appréciation et le jugement des
 objets exposés, sous réserve de la production d’une attestation du commissaire de la section mentionnant la nature et la quantité des objets consommés.
 
 Expositions internationales. Conv.
@@ -443,12 +442,12 @@ Expositions internationales. Conv.
 En outre, sont exonérés de droits:
 1.
 
-Les catalogues, brochures et affiches officiels, illustrés ou non, publiés par
-les pays participant à l’exposition;
+les catalogues, brochures et affiches officiels, illustrés ou non, publiés par les
+pays participant à l’exposition;
 
 2.
 
-Les catalogues, brochures, affiches et toutes autres publications, illustrés ou
+les catalogues, brochures, affiches et toutes autres publications, illustrés ou
 non, distribués gratuitement par les exposants des objets étrangers dans
 l’enceinte de l’exposition et seulement pendant sa durée.
 
@@ -482,7 +481,7 @@ par le gouvernement du pays organisateur ou participant.
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Art. 23
 La section nationale d’un pays ne peut comprendre que les objets appartenant à ce
@@ -499,16 +498,16 @@ qu’il soit. Toutefois, l’administration de l’exposition pourra, si elle le
 conditions suivantes:
 1.
 
-Indiquer l’existence de ce ou ces monopoles dans le règlement de l’exposition et dans le bulletin d’adhésion à faire signer par les exposants;
+indiquer l’existence de ce ou ces monopoles dans le règlement de l’exposition et dans le bulletin d’adhésion à faire signer par les exposants;
 
 2.
 
-Assurer l’usage des services monopolisés aux exposants aux conditions
+assurer l’usage des services monopolisés aux exposants aux conditions
 habituellement appliquées dans le pays;
 
 3.
 
-Ne limiter en aucun cas les pouvoirs des commissaires dans leurs sections
+ne limiter en aucun cas les pouvoirs des commissaires dans leurs sections
 respectives.
 
 Le commissaire du pays organisateur prendra toute mesure pour que les tarifs de
@@ -573,43 +572,43 @@ solide;
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 2.
 
-Les fonctions de juré doivent être attribuées à des personnes possédant les
+les fonctions de juré doivent être attribuées à des personnes possédant les
 connaissances techniques nécessaires;
 
 3.
 
-Les jurés ne peuvent être investis de leurs fonctions qu’avec l’agrément de
+les jurés ne peuvent être investis de leurs fonctions qu’avec l’agrément de
 leur gouvernement;
 
 4.
 
-Le jury comporte trois degrés de juridiction ou instances.
+le jury comporte trois degrés de juridiction ou instances.
 
 Art. 30
 Les récompenses se divisent en cinq catégories:
 1.
 
-Grands prix;
+grands prix;
 
 2.
 
-Diplômes d’honneur;
+diplômes d’honneur;
 
 3.
 
-Médailles d’or;
+médailles d’or;
 
 4.
 
-Médailles d’argent;
+médailles d’argent;
 
 5.
 
-Médailles de bronze.
+médailles de bronze.
 
 En outre, il peut être attribué, sur la proposition des exposants récompensés ou
 membres du jury, des diplômes à leurs collaborateurs ou coopérateurs.
@@ -693,7 +692,7 @@ la présente convention, sans qu’il y ait lieu de rechercher si cette conventi
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Art. 35
 a) Après l’entrée en vigueur de la présente convention tout pays non signataire
@@ -748,7 +747,7 @@ gouvernements des pays représentés à la conférence de Paris.
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Protocole
 
@@ -808,7 +807,7 @@ Fait à Paris, le vingt-deux novembre mil neuf cent vingt-huit.
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Protocole de signature
 
@@ -863,13 +862,13 @@ Fait à Paris, le vingt-deux novembre mil neuf cent vingt-huit.
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Protocole10
 portant modification de l’art. 4 de la Convention signé à Paris
 le 22 novembre 1928 concernant les expositions internationales
 Conclu à Paris le 16 novembre 1966
-Approuvée par l’Assemblée fédérale le 19 septembre 196711
+Approuvé par l’Assemblée fédérale le 19 septembre 196711
 Date de l’entrée en vigueur: 10 novembre 1967
 
 Les Gouvernements parties au présent Protocole,
@@ -887,7 +886,7 @@ La fréquence des Expositions visées par la présente Convention est réglement
 les principes suivants:
 1.
 
-Les expositions générales sont classées en deux catégories:
+les expositions générales sont classées en deux catégories:
 Première catégorie: Les expositions générales qui entraînent pour les pays
 invités l’obligation de construire des pavillons nationaux;
 Deuxième catégorie: Les expositions générales pour lesquelles les pays invités ne sont pas autorisés à construire des pavillons nationaux.
@@ -907,8 +906,8 @@ l’autre catégorie.
 
 Lorsqu’il s’agit d’expositions générales organisées dans des pays différents,
 l’intervalle entre ces expositions est de:
-a. Six ans dans le cas d’expositions générales de première catégorie;
-b. Quatre ans dans le cas d’expositions générales de deuxième catégorie et
+a. six ans dans le cas d’expositions générales de première catégorie;
+b. quatre ans dans le cas d’expositions générales de deuxième catégorie et
 de même nature;
 
 RO 1967 1661; FF 1967 I 585
@@ -921,10 +920,10 @@ d.
 
 0.945.11
 
-Deux ans dans le cas d’expositions générales de deuxième catégorie et
+deux ans dans le cas d’expositions générales de deuxième catégorie et
 de nature différente;
-Deux ans dans le cas d’expositions générales de première catégorie et
-de deuxième catégorie.
+deux ans dans le cas d’expositions générales de première catégorie et de
+deuxième catégorie.
 
 4.
 
@@ -956,18 +955,18 @@ Art. 2
 1 Le présent Protocole sera ouvert à la signature des gouvernements parties à la
 
 Convention, à Paris, du 1er janvier 1966 au 31 décembre 1966 inclusivement. Ces
-gouvernements peuvent devenir parties au Présent Protocole,
+gouvernements peuvent devenir parties au Présent Protocole:
 a.
 
-En le signant sans réserve de ratification, acceptation ou approbation;
+en le signant sans réserve de ratification, acceptation ou approbation;
 
 b.
 
-En notifiant, après signature, au Gouvernement dépositaire l’accomplissement de leurs formalités constitutionnelles respectives;
+en notifiant, après signature, au Gouvernement dépositaire l’accomplissement de leurs formalités constitutionnelles respectives;
 
 c.
 
-En y adhérant après le 31 décembre 1966.
+en y adhérant après le 31 décembre 1966.
 
 2 Les instruments de ratification, acceptation, approbation ou adhésion seront dépo-
 
@@ -986,7 +985,7 @@ présent Protocole.
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 2 Le Bureau informera tous les gouvernements parties à la Convention de toute
 
@@ -1018,267 +1017,994 @@ Fait à Paris, le 17 novembre 1965.
 
 Expositions internationales. Conv.
 
-Champ d’application le 1er août 1989
+Champ d’application le 11 mai 201712
 Etats parties
-
-Entrée en vigueur
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Allemagne*
-17 décembre
+Afghanistan
+Afrique du Sud
+Albanie
+Algérie
+Allemagne
+Andorre
+Angola
+Antigua-et-Barbuda
+Arabie Saoudite
 Argentine
-7 décembre
-Australie*
-27 septembre
-Autriche*
-15 décembre
-Bélarus*
-30 mars
-Belgique*
-15 avril
-Bulgarie*
-30 mars
-Canada*
-8 novembre
-Corée (Sud)
-19 mai
-Costa Rica
-23 novembre
-Cuba
-17 novembre
-Danemark*
-26 mars
-Espagne*
-3 novembre
-Etats-Unis d’Amérique*
-24 mai
-Finlande*
-3 juillet
-France*
-17 décembre
-2 septembre
-Grande-Bretagne*
-avec les Colonies
-britanniques sans
-gouvernement autonome, les
-protectorats britanniques et
-les territoires sous mandat
-britannique
-Grèce*
-21 janvier
-Haïti**
-17 juin
-Hongrie*
-1er avril
-Italie** ***
-19 janvier
-Japon*
-8 janvier
-Liban**
-15 septembre
-Maroc*
-14 janvier
-Mexique
-7 décembre
-Monaco*
-29 avril
-Nicaragua
-7 décembre
-Nigéria*
-2 janvier
-Norvège*
-24 décembre
-Pays-Bas*
-8 janvier
-Pérou
-7 décembre
-Pologne*
-4 avril
-Portugal*
-11 janvier
-Roumanie*
-1er avril
-Russie*
-9 juin
-Suède*
-17 décembre
-Suisse*
-17 décembre
+Arménie
+Autriche
+Azerbaïdjan
+Bahamas
+Bahreïn
+Bangladesh
+Barbade
+Belgique
+Belize
+Bosnie et Herzégovine
+Brésil
+Bulgarie
+Burkina Faso
+Burundi
+Bélarus
+Bénin
+Cambodge
+Cameroun
+Chili
+Chine
+Hong Kong
+Macao
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 
-1930
-1982 A
-1973 A
-1947 A
-1960 A
-1931
-1960 A
-1957 A
-1987 A
-1982 A
-1982
-1932
-1971 A
-1968 A
-1937 A
-1930
-1949 A
-
-17 janvier
-7 janvier
-27 octobre
-15 janvier
-30 avril
-15 mai
-30 avril
-8 décembre
-19 juin
-23 décembre
+7 juin
+1er septembre
+1er juillet
 17 décembre
-26 avril
+17 décembre
 3 décembre
-24 juin
-3 août
-17 janvier
-2 octobre
+25 novembre
+15 mai
+5 novembre
+7 décembre
+25 mars
+8 décembre
+19 mars
+21 mai
+9 novembre
+6 juin
+26 mai
+15 avril
+12 mai
+25 mars
+17 mai
+31 mars
+25 mars
+21 mars
+30 mars
+18 septembre
+9 avril
+8 octobre
+22 novembre
+3 mai
+19 juin
+15 juillet
+4 novembre
+6 juin
+12 octobre
+22 novembre
+28 septembre
+19 novembre
 
-1931
-1983
-1973
-1948
-1960
-1931
-1960
-1957
-1987
-1982
-1982
-1932
-1971
-1968
-1937
-1931
-1949
+12
 
-1933
-1949
-1960 A
-1931
-1965
+Entrée en vigueur
+
+2012 A
+1993 A
+2008 A
+1997 A
+1930
+2004 A
+2011 A
+1997 A
+2007 A
+1982 A
+2008 A
 1947 A
+2008 A
+1997
+2007
+1997 A
+1997 A
 1931
-1982 A
-1958 A
-1982 A
-1963 A
-1936 A
-1951 A
+1997
+2008
+1999 A
+1960 A
+2008 A
+2008 A
+1960 A
+2012 A
+1997 A
+2013 A
+2007 A
+1993 A
+1997
+2005
+1999 A
+1997
+2007 A
+2007 A
+2007 A
+2007 A
+
+7 juin
+1er septembre
+1er juillet
+17 décembre
+17 janvier
+3 décembre
+25 novembre
+15 mai
+5 novembre
+7 décembre
+25 mars
+8 janvier
+19 mars
+21 mai
+9 novembre
+6 juin
+26 mai
+15 avril
+12 mai
+25 mars
+17 mai
+30 avril
+25 mars
+21 mars
+30 avril
+18 septembre
+9 avril
+8 octobre
+22 novembre
+3 mai
+1er juillet
+15 août
+4 décembre
+6 juin
+12 octobre
+22 novembre
+28 septembre
+19 novembre
+
+2012
+1993
+2008
+1997
+1931
+2004
+2011
+1997
+2007
 1982
-1960 A
-1932
-1960 A
-1959 A
-1930
-1930
+2008
+1948
+2008
+1997
+2007
+1997
+1997
+1931
+1997
+2008
+1999
+1960
+2008
+2008
+1960
+2012
+1997
+2013
+2007
+1993
+1997
+2005
+1999
+1997
+2007
+2007
+2007
+2007
 
-21 février
-17 juillet
-1er mai
-19 février
-8 février
-15 octobre
-14 février
-7 janvier
-29 mai
-7 janvier
-2 février
-24 janvier
-8 février
-7 janvier
-4 mai
-11 février
-1er mai
-9 juillet
-17 janvier
-17 janvier
+RO 2017 3253.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
-1933
-1949
-1960
-1931
-1965
-1947
-1931
-1983
-1958
-1983
-1963
-1937
-1951
-1983
-1960
-1932
-1960
-1959
-1931
-1931
 23
 
 0.945.11
 
-Commerce
+Encouragement du commerce
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Déclaration de
+succession (S)
 
-Tchécoslovaquie*
-Tunisie*
-Ukraine*
-Uruguay
-Venezuela
+Corée (Sud)
+Costa Rica
+Croatie
+Cuba
+Côte d’Ivoire
+Danemark
+Djibouti
+Dominique
+Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Erythrée
+Espagne
+Estonie
+Etats-Unis
+Fidji
+Finlande
+France
+Gabon
+Gambie
+Ghana
+Grenade
+Grèce
+Guatemala
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Géorgie
+Haïti
+Honduras
+Hongrie
+Iles Marshall
+Iles Salomon
+Indonésie
+Iran
+Islande
+Israël
+Italie
+Japon
+Jordanie
+Kazakhstan
+Kenya
 
-1er avril
-17 décembre
-30 mars
-10 juin
+19 mai
 23 novembre
+14 mars
+17 novembre
+16 novembre
+26 mars
+11 octobre
+5 juin
+22 novembre
+20 mai
+6 juin
+18 mai
+12 mars
+3 novembre
+15 mai
+24 mai
+8 novembre
+3 juillet
+17 décembre
+17 septembre
+22 novembre
+14 novembre
+5 juin
+21 janvier
+18 octobre
+5 novembre
+17 décembre
+15 novembre
+26 mai
+18 mars
+17 juin
+9 novembre
+1er avril
+12 septembre
+8 novembre
+5 juin
+14 novembre
+22 janvier
+10 juin
+19 janvier
+8 janvier
+10 décembre
+4 juin
+26 octobre
 
-*
-**
-***
+24
 
 Entrée en vigueur
 
-1960 A
-1930
-1960 A
-1983 A
+1987 A
 1982 A
-
-1er mai
-17 janvier
-30 avril
-10 juillet
-23 décembre
-
-1960
+2003 A
+1982
+2007 A
+1932
+2007 A
+1997 A
+2007 A
+1997 A
+1997 A
+2007 A
+2008 A
+1971 A
+2009 A
+1968 A
+2007 A
+1937 A
+1930
+2007 A
+2007 A
+2007 A
+1997 A
+1933
+2007 A
+2007 A
+2004 A
+2007 A
+1997 A
+2008 A
+1949
+2007 A
+1960 A
+2007 A
+2007 A
+1997 A
+2002 A
+1999 A
+1997 A
 1931
+1965
+2004 A
+1997 A
+2001 A
+
+19 mai
+23 novembre
+14 mars
+17 novembre
+16 novembre
+26 avril
+11 octobre
+5 juin
+22 novembre
+20 mai
+6 juin
+18 mai
+12 mars
+3 décembre
+15 mai
+25 juin
+8 novembre
+3 août
+17 janvier
+17 septembre
+22 novembre
+14 novembre
+5 juin
+21 février
+18 octobre
+5 novembre
+17 décembre
+15 novembre
+26 mai
+18 mars
+17 juillet
+9 novembre
+1er mai
+12 septembre
+8 novembre
+5 juin
+14 novembre
+22 janvier
+10 juin
+19 février
+8 février
+10 décembre
+4 juin
+26 octobre
+
+1987
+1982
+2003
+1982
+2007
+1932
+2007
+1997
+2007
+1997
+1997
+2007
+2008
+1971
+2009
+1968
+2007
+1937
+1931
+2007
+2007
+2007
+1997
+1933
+2007
+2007
+2004
+2007
+1997
+2008
+1949
+2007
 1960
-1983
+2007
+2007
+1997
+2002
+1999
+1997
+1931
+1965
+2004
+1997
+2001
+
+0.945.11
+
+Expositions internationales. Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Kirghizistan
+Kiribati
+Kosovo
+Koweït
+Laos
+Lesotho
+Liban
+Libye
+Libéria
+Lituanie
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Monaco
+Mongolie
+Monténégro
+Mozambique
+Namibie
+Nauru
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande
+Népal
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Paraguay
+Pays-Bas a
+Philippines
+Pologne
+Portugal
+Pérou
+
+19 novembre
+18 septembre
+10 décembre
+18 septembre
+9 mai
+26 octobre
+15 septembre
+11 mars
+22 novembre
+2 février
+4 juin
+18 avril
+5 octobre
+9 novembre
+13 novembre
+15 mars
+14 janvier
+12 mai
+22 avril
+7 décembre
+29 avril
+3 juin
+16 juillet
+9 avril
+4 juin
+5 juin
+7 décembre
+5 octobre
+2 janvier
+24 décembre
+9 avril
+19 novembre
+16 janvier
+11 juin
+2 juin
+4 juin
+3 juin
+16 novembre
+14 novembre
+8 janvier
+13 juillet
+4 avril
+11 janvier
+7 décembre
+
+Entrée en vigueur
+
+2007 A
+2007 A
+2015 A
+2007 A
+1997 A
+2001 A
+1947 A
+2008
+2007 A
+2009 A
+1997 A
+1995 A
+2011 A
+2007 A
+2007 A
+2000 A
+1931
+2008 A
+2002 A
+1982 A
+1958 A
+1997 A
+2012 A
+2013 A
+1997 A
+1997
+1982 A
+2007 A
+1963 A
+1936 A
+2013 A
+2007 A
+1997 A
+1997 A
+1997 A
+2007 A
+1997 A
+2007 A
+2007 A
+1951 A
+1993 A
+1960 A
+1932
 1982
 
-Cet Etat est partie au Prot. du 10 mai 1948 et au Prot. du 16 nov. 1966.
-Cet Etat est partie au Prot. du 10 mai 1948.
-Déclaration, voir ci-après.
+19 novembre
+18 septembre
+10 décembre
+18 septembre
+9 mai
+26 octobre
+15 octobre
+11 mars
+22 novembre
+2 février
+4 juin
+18 avril
+5 octobre
+9 novembre
+13 novembre
+15 mars
+14 février
+12 mai
+22 avril
+7 décembre
+29 mai
+3 juin
+16 juillet
+9 avril
+4 juin
+5 juin
+7 décembre
+5 octobre
+2 février
+24 janvier
+9 avril
+19 novembre
+16 janvier
+11 juin
+2 juin
+4 juin
+3 juin
+16 novembre
+14 novembre
+8 février
+13 juillet
+4 mai
+11 février
+7 décembre
 
-Déclaration
-Italie
-L’Italie se rallie au quatrième vœu exprimé dans le protocole annexé à la convention
-concernant les expositions, dans les limites dans lesquelles les fausses indications
-d’origine sont défendues par les lois italiennes ainsi que par les actes internationaux
-auxquels l’Italie a donné son adhésion.
+2007
+2007
+2015
+2007
+1997
+2001
+1947
+2008
+2007
+2009
+1997
+1995
+2011
+2007
+2007
+2000
+1931
+2008
+2002
+1982
+1958
+1997
+2012
+2013
+1997
+1997
+1982
+2007
+1963
+1937
+2013
+2007
+1997
+1997
+1997
+2007
+1997
+2007
+2007
+1951
+1993
+1960
+1932
+1982
+25
 
-24
+0.945.11
+
+Encouragement du commerce
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Qatar
+Roumanie
+Royaume-Uni
+Gibraltar
+Iles Falkland
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
+Russie
+Rwanda
+République centrafricaine
+République dominicaine
+République tchèque
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Samoa
+Serbie
+Seychelles
+Sierra Leone
+Slovaquie
+Slovénie
+Somalie
+Soudan
+Soudan du Sud
+Sri Lanka
+Suisse
+Suriname
+Suède
+Swaziland
+Syrie
+Sénégal
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
+Tonga
+Tunisie
+Turkménistan
+Turquie
+Tuvalu
+Ukraine
+
+21 avril
+1er avril
+2 septembre
+15 décembre
+15 décembre
+
+1997 A
+1960 A
+1949 A
+1950
+1950
+
+21 avril
+1er mai
+2 octobre
+15 décembre
+15 décembre
+
+1997
+1960
+1949
+1950
+1950
+
+15 décembre
+9 juin
+20 mars
+26 mars
+22 novembre
+21 décembre
+4 juin
+5 octobre
+25 avril
+13 mai
+13 mai
+8 janvier
+5 juin
+25 mars
+12 juillet
+2 novembre
+28 mars
+3 août
+28 mai
+13 novembre
+17 décembre
+16 mai
+17 décembre
+14 novembre
+2 juillet
+5 novembre
+19 novembre
+11 juin
+24 mai
+30 mars
+19 novembre
+10 juin
+19 novembre
+17 décembre
+25 septembre
+5 octobre
+12 septembre
+30 mars
+
+1950
+1959 A
+2008 A
+2008 A
+2007
+1992 S
+1997 A
+2004 A
+1997 A
+1997 A
+1997 A
+2010 A
+1997 A
+2008 A
+1993 A
+2004 A
+2013 A
+2008 A
+2013 A
+2007 A
+1930
+1997 A
+1930
+2007 A
+2007 A
+2007 A
+2007 A
+1997 A
+2013 A
+1993 A
+2007 A
+1997 A
+2007 A
+1930
+2012 A
+2004 A
+2007 A
+1960 A
+
+15 décembre
+9 juillet
+20 mars
+26 mars
+22 novembre
+1er janvier
+4 juin
+5 octobre
+25 avril
+13 mai
+13 mai
+8 janvier
+5 juin
+25 mars
+12 juillet
+2 novembre
+28 mars
+3 août
+28 mai
+13 novembre
+17 janvier
+16 mai
+17 janvier
+14 novembre
+2 juillet
+5 novembre
+19 novembre
+11 juin
+24 mai
+30 avril
+19 novembre
+10 juin
+19 novembre
+17 janvier
+25 septembre
+5 octobre
+12 septembre
+30 avril
+
+1950
+1959
+2008
+2008
+2007
+1993
+1997
+2004
+1997
+1997
+1997
+2010
+1997
+2008
+1993
+2004
+2013
+2008
+2013
+2007
+1931
+1997
+1931
+2007
+2007
+2007
+2007
+1997
+2013
+1993
+2007
+1997
+2007
+1931
+2012
+2004
+2007
+1960
+
+26
+
+Entrée en vigueur
+
+0.945.11
+
+Expositions internationales. Conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
+Zambie
+
+10 juin
+16 novembre
+23 novembre
+11 avril
+5 juin
+7 avril
+
+a
+
+Entrée en vigueur
+
+1983 A
+2007 A
+1982 A
+2003 A
+1997 A
+2015 A
+
+10 juin
+16 novembre
+23 novembre
+11 avril
+5 juin
+7 avril
+
+1983
+2007
+1982
+2003
+1997
+2015
+
+Pour le Royaume en Europe.
+
+27
+
+0.945.11
+
+28
+
+Encouragement du commerce
