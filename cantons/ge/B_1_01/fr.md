@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/174702/fr"
+version: "2017-05-13"
+source: "https://www.lexfind.ch/tolv/174703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -387,12 +387,11 @@ Art. 44 Mémorialiste
 3 Le mémorialiste soumet à chaque orateur le texte de ses interventions et lui fixe un délai de 3 jours ouvrables pour en modifier éventuellement le style, à l'exclusion du fond. Après ce
 délai, les interventions peuvent être publiées en ligne sur le site Internet du Grand Conseil.(93)
 4 Il est tenu de reproduire exactement au Mémorial les idées émises dans les discours; il ne doit ni les modifier ni les interpréter, même sur demande de l’intéressé.
-Art. 45(93) Diffusion et archives
-1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil, ainsi qu’à la télévision sur un canal hertzien gratuit. (120)
-2 Il sera provisionné la somme du coût négocié nécessaire. (120)
-3 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil. (120)
-4 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être
-adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.(120)
+Art. 45(123) Diffusion et archives
+1 Les séances du Grand Conseil sont notamment retransmises, en direct et à la demande, sur le site Internet du Grand Conseil et, en direct, sur un canal propre et dédié.
+2 Le Grand Conseil favorise la diffusion en direct à la télévision (TNT) des débats du Grand Conseil.
+3 Le Grand Conseil promeut l’instruction civique en accordant à une télévision locale une aide financière destinée à atteindre cet objectif.
+4 Lorsqu’elle est inférieure ou égale à 200 000 F, cette aide financière n’est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 Chapitre XIA(26) Information des députés et du public
 Art. 45A(26) Documentation des députés
@@ -406,6 +405,9 @@ Art. 45B(26) Politique d’information du Grand Conseil
 – le bureau du Grand Conseil peut informer la presse des objets mis en discussion;
 – le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population;
 – le Grand Conseil peut recourir aux services de professionnels de la communication.
+3 En application de l’article 16, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012, le bureau prend, en concertation avec les associations
+représentatives, les mesures nécessaires concernant l’accessibilité des débats pour les personnes sourdes et malentendantes, notamment celles qui font usage de la langue des
+signes. (123)
 
 Chapitre XII Indemnités
 Art. 46 Fixation du montant
@@ -434,8 +436,8 @@ Le bureau fixe la majoration pour :
 a) le rapporteur de la commission de grâce;
 b) (83)
 Art. 50 Déplacements
-Les frais de déplacements autorisés par le président sont à la charge de l’Etat.
 
+Les frais de déplacements autorisés par le président sont à la charge de l’Etat.
 Art. 51 Bureau
 Les membres du bureau reçoivent, en outre, une indemnité annuelle.
 Art. 52 Contre-appel
@@ -517,6 +519,7 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat 
 a) le projet de budget;
 b) les comptes d’Etat;
 c) les états financiers et les rapports de gestion des entités du périmètre de consolidation. (110)
+
 Art. 68(65)
 
 Titre III Procédure
@@ -590,8 +593,8 @@ Un député peut en tout temps interrompre le débat pour inviter le bureau à f
 Section 1 Amendements
 Art. 80 Définition
 1 L’amendement est une proposition de modification d’un texte en délibération.
-2 Le sous-amendement est une proposition de modification d’un amendement.
 
+2 Le sous-amendement est une proposition de modification d’un amendement.
 Art. 81 Forme de la proposition
 1 L’amendement ou le sous-amendement doit être présenté par écrit et signé par son auteur, ou figurer dans un rapport. (47)
 2 Il doit être présenté et remis au président avant le vote.
@@ -671,9 +674,9 @@ a) Points initiaux
 9. Annonces et dépôts
 a) initiatives;
 b) projets de lois;
+
 c) propositions de motions;
 d) propositions de résolutions;
-
 e) pétitions;
 f) rapports divers;
 g) postulats.(105)
@@ -760,6 +763,7 @@ correspondance est remise à chaque chef de groupe.
 4 Si cette correspondance concerne un point précis de l’ordre du jour, elle figurera à ce point du Mémorial.
 5 Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être
 ouvert à la suite de cette lecture.
+
 6 Après 10 ans, la correspondance est déposée aux Archives d’Etat de Genève (103).
 
 Chapitre V Elections
@@ -840,7 +844,6 @@ Art. 115 (114) Elus
 Election tacite
 
 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
-
 Art. 115A(109) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint
 1 Les fonctions de préposé cantonal à la protection des données et à la transparence et de préposé adjoint font l’objet de deux élections distinctes.
 2 Est élu le candidat proposé par le Conseil d’Etat qui obtient la majorité des suffrages exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité.
@@ -915,8 +918,8 @@ Art. 126 (47) Dépôt du projet de loi (54)
 Art. 127 Retrait
 1 Les auteurs d’un projet de loi peuvent en tout temps le retirer.
 2 Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
-[Art. 128, 129] (110)
 
+[Art. 128, 129] (110)
 Art. 130 (54)
 Art. 131 (47)
 Art. 132 Premier débat
@@ -1005,7 +1008,6 @@ Art. 141 Nouvel examen
 délai.
 
 Section 4 Clause d’urgence
-
 Art. 142 (113) Clause d’urgence
 Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être déclarées urgentes par décision du Grand Conseil à la majorité des deux tiers des voix exprimées, les abstentions
 n’étant pas prises en considération, mais au moins à la majorité de ses membres. Ces lois entrent en vigueur immédiatement.
@@ -1082,9 +1084,9 @@ Art. 161 (105) Procédure
 2 En cas d’acceptation du postulat, le Conseil d’Etat doit présenter un rapport écrit dans un délai de 12 mois.
 3 Le Grand Conseil prend acte de ce rapport.
 4 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
+
 5 Si un postulat est pendant depuis plus d’un an, le Conseil d’Etat rend compte au Grand Conseil de ce qu’il a entrepris à ce sujet. S’il estime qu’il n’est plus justifié de maintenir le
 postulat, il propose son classement. Cette proposition est soumise à l’approbation du Grand Conseil.
-
 Art. 162 (105)
 
 Chapitre XA(102)
@@ -1160,6 +1162,7 @@ g) l’application de la loi sur les prestations complémentaires cantonales, du
 h) l'activité de la commission consultative de la diversité biologique.
 Art. 173A(113)
 Art. 174 (65) Procédure applicable à un rapport divers
+
 1 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil prend acte du rapport, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat.
 2 Les décisions spécifiques concernant certains rapports sont réservées.
 
@@ -1201,7 +1204,7 @@ Art. 178 Registres
 1 Les registres du Grand Conseil sont constitués :
 a) par les originaux des textes adoptés par le Grand Conseil;
 b) par toutes autres pièces dignes d’être conservées.
-2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).(19)
+2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).
 
 Titre IV Commissions
 Chapitre I Règles générales
@@ -1236,9 +1239,9 @@ intéressé.
 Art. 183 Renouvellement des commissions
 1 Après le renouvellement du Grand Conseil, les commissions constituées au cours des législatures précédentes sont renouvelées et doivent être convoquées par le bureau dans un
 délai de 6 mois.
+
 2 Dans un délai de 15 jours à compter de la date de leur réunion, ces commissions remettent au bureau un rapport succinct, pour chaque objet déposé au cours des législatures
 précédentes, le renseignant sur l’état de leurs travaux et l’intention des commissions.
-
 Art. 184 Convocation
 1 La première séance de la commission doit être convoquée par le bureau dans le délai d’un mois à compter de la date de sa constitution. Il peut déroger à cette règle pendant les
 vacances d’été.
@@ -1319,9 +1322,9 @@ sur ses constatations et ses conclusions notamment quant au suivi des mandats do
 4 Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en
 complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
 Art. 191 Sous-commissions
+
 Toute commission peut désigner dans son sein des sous-commissions.
 Art. 192 Auditions et consultations
-
 1 Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
 2 Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
 3 Le Conseil d’Etat peut être représenté aux séances de commission. Toutefois, dans des situations particulières, la commission peut inviter préalablement le Conseil d’Etat à s’abstenir
@@ -1385,7 +1388,7 @@ Art. 200B(9) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires sociales composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment :
 a) aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
-b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (100);(67)
+b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (100);
 c) (78)
 d) aux activités et au financement des établissements publics et des institutions privées qui concourent à la réalisation de la politique sociale du canton. (12)
 
@@ -1399,6 +1402,7 @@ c) le plan financier quadriennal;
 d) les rapports des organes ou entités de contrôle et de surveillance de l'Etat, qu'ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de
 l'Etat.
 2 Le Grand Conseil délègue par ailleurs à la commission des finances la compétence de statuer sur les objets ci-après :
+
 a) les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
 b) l'approbation des abandons de créances supérieurs à 500 000 F décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation
 de valorisation des actifs de la Banque cantonale de Genève.
@@ -1480,9 +1484,9 @@ condamné; si celle-ci est rejetée, la commission vote sur la plus favorable de
 8 Lorsque la proposition du rapporteur est rejetée, la commission peut désigner un autre rapporteur parmi les membres de la majorité. (1)
 9 Il est dressé une liste des décisions prises, qui est soumise en fin de séance à l’approbation de la commission. Cette liste est tenue à la disposition des députés pendant la durée de
 la prochaine séance du Grand Conseil. (1)
+
 Art. 206 Compétence de la commission
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s’il s’agit d’une nouvelle demande concernant la même condamnation, sur :
-
 a) la peine pécuniaire n’excédant pas 180 jours-amende;
 b) le travail d'intérêt général;
 c) la peine privative de liberté n’excédant pas 6 mois;
@@ -1562,6 +1566,7 @@ Art. 221 (4) Composition et attributions
 2 Cette commission est chargée d’examiner tous les objets qui concernent la politique cantonale en matière d’énergie.
 3 Elle est en outre appelée à se prononcer, en vue de leur approbation par le Grand Conseil, sur les budgets d’exploitation et d’investissement annuels des Services industriels,
 conformément à l’article 26 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973, ainsi que sur le rapport annuel de gestion comportant le compte de profits
+
 et pertes et le bilan des Services industriels de Genève. Elle se réunit au moins 2 fois par année, en séances exclusivement réservées à l’examen de ces objets.
 
 Section 14(10) Commission des transports
@@ -1644,12 +1649,12 @@ Rétention à l’aéroport
 procédure d’asile.
 Postes et autres locaux de police
 
-7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (123) de la police ou, à
-défaut, le commissaire(123) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de
+7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (124) de la police ou, à
+défaut, le commissaire(124) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de
 liberté.(80)
-8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (123) de la police, du directeur ou du responsable d’un établissement ou
-encore de la direction du service de l’application des peines et mesures.
 
+8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (124) de la police, du directeur ou du responsable d’un établissement ou
+encore de la direction du service de l’application des peines et mesures.
 9 Le procès-verbal est tenu par un membre de la délégation.
 Art. 228B(34) Experts
 1 Lors de ses visites, la commission ou sa délégation peut se faire assister par des experts pris en dehors du Grand Conseil.
@@ -1729,9 +1734,9 @@ et de formuler des propositions.
 Art. 230F (37) Fonctionnement
 1 Une commission d’enquête parlementaire peut solliciter du Conseil d’Etat la mise à disposition du personnel nécessaire ou faire procéder à son engagement par le bureau du Grand
 Conseil.
+
 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a
 besoin.
-
 3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
 que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la
 commission.
@@ -2036,7 +2041,8 @@ n.t. : 45/1
 121. n.t. : rectification selon 7C/1, B 2 05 (58/2)
 122. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2;
 n.t. : 107A/3
-123. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
+123. n. : 45B/3; n.t. : 45
+124. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
 
 14.06.2007 28.08.2007
 
@@ -2098,4 +2104,5 @@ n.t. : 107A/3
 03.11.2016 14.01.2017
 20.11.2016 20.11.2016
 25.11.2016 28.01.2017
+17.03.2017 13.05.2017
 15.04.2017 15.04.2017
