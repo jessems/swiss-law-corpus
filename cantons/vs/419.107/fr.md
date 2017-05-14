@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.107"
 title: "Verordnung über die Berufsbildung der Lehrpersonen an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/99107/fr"
+version: "2017-05-15"
+source: "https://www.lexfind.ch/tolv/99108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19392"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ concernant la formation professionnelle des
 enseignants de l'enseignement secondaire du
 degré I et du degré II général
 (OFPES)
-du 25.06.2008 (état 01.08.2013)
+du 25.06.2008 (état 15.05.2017)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 13 de la Constitution cantonale
@@ -45,11 +45,11 @@ délivré par une université ou une école polytechnique et conforme aux
 conditions générales d'admission prévues dans la présente ordonnance.
 1
 
-Le Département de l'éducation, de la culture et du sport (ci-après: DECS)
+Le Département en charge de la formation (ci-après: le Département)
 peut ouvrir cette formation professionnelle à des enseignants bénéficiant
 de titres reconnus par l'ordonnance concernant les titres et diplômes pour
 l'enseignement dans les écoles de l'enseignement secondaire du degré I et
-du degré II général du 25 juin 2008 (OTES).
+du degré II général du 25 juin 2008 (OTES). *
 2
 
 * Tableaux des modifications à la fin du document
@@ -82,8 +82,8 @@ Art. 4
 
 Modes de formation
 
-Le Conseil d'Etat sur proposition du DECS décide d'organiser la formation
-à temps partiel ou à plein temps.
+Le Conseil d'Etat sur proposition du Département décide d'organiser la
+formation à temps partiel ou à plein temps. *
 1
 
 Art. 5
@@ -155,7 +155,8 @@ temps partiel à la HEP-VS ainsi qu'avec celles qui accueillent des stagiaires.
 2
 
 Le Conseil d'Etat nomme une commission de coordination réunissant des
-représentants du DECS, des établissements scolaires concernés et des associations professionnelles.
+représentants du Département, des établissements scolaires concernés et
+des associations professionnelles. *
 3
 
 Art. 9
@@ -241,8 +242,8 @@ Commission d'admission
 
 Le Conseil d'Etat nomme la Commission d'admission.
 
-L'admission définitive des candidats leur est communiquée par écrit. L'immatriculation en découle automatiquement. Dans les cas de report de la
-formation, le candidat n'est pas immatriculé.
+La décision de la Commission d'admission concernant l'admission des
+candidats leur est communiquée par écrit. L'immatriculation en découle automatiquement. *
 2
 
 4
@@ -250,15 +251,17 @@ formation, le candidat n'est pas immatriculé.
 419.107
 Art. 14
 
-Report de la formation
+Admission et non-admission *
 
-Si le nombre d'admissions à la formation excède la capacité d'accueil de
-l'école, l'entrée en formation peut être reportée d'une année.
+Les critères à prendre en compte pour les admissions sont notamment les
+besoins de l'enseignement (pléthore/pénurie) ainsi que les ressources en
+personnel enseignant de la HEP-VS et d'encadrement (maîtres-formateurs)
+dans les établissements scolaires accueillant des stagiaires. *
 1
 
-Les critères à prendre en compte pour les admissions prioritaires sont notamment les besoins de l'enseignement (pléthore/pénurie) ainsi que les
-ressources en personnel enseignant de la HEP-VS et d'encadrement
-(maîtres-formateurs) dans les établissements scolaires accueillant des stagiaires.
+Si le nombre de candidats à la formation excède la capacité d'accueil de
+l'école, la décision de la Commission d'admission concernant la non-admission des candidats leur est communiquée par écrit en fonction des critères
+définis à l'alinéa 1 du présent article. Dans ce cas, le candidat n'est pas immatriculé. *
 2
 
 3 Organisation de la formation
@@ -305,21 +308,21 @@ des domaines de formation suivants:
 a)
 b)
 c)
-d)
-e)
 
 l'introduction aux études;
 la formation en sciences de l'éducation;
 la formation didactique (générale et de branche);
-la formation spécifique;
-la formation de terrain;
 5
 
 419.107
+d)
+e)
 f) *
 g)
 2
 
+la formation spécifique;
+la formation de terrain;
 le mémoire professionnel, prévu uniquement dans le plan d'études de
 la filière du diplôme d'enseignement pour le degré secondaire I;
 la formation personnelle et optionnelle.
@@ -378,14 +381,14 @@ Les modules crédités font l'objet d'une qualification exprimée par les appré
 Passable, F: Insuffisant.
 2
 
+6
+
+419.107
 Chaque module peut aussi être validé via une prise en compte des études
 déjà effectuées. La procédure y relative est conduite par la commission
 d'admission. *
 3
 
-6
-
-419.107
 Art. 22
 
 Evaluations en cours d'études
@@ -439,6 +442,9 @@ l'examen sur le terrain;
 la soutenance d'un bilan de compétences;
 la soutenance d'un mémoire professionnel.
 
+7
+
+419.107
 Pour le diplôme d'enseignement pour le degré secondaire I et les écoles
 de maturité, l'évaluation finale comprend les parties suivantes: *
 2
@@ -449,9 +455,6 @@ b)
 l'examen sur le terrain;
 la présentation d'un portfolio et la soutenance d'un bilan de compétences.
 
-7
-
-419.107
 Pour le diplôme d'enseignement pour les écoles de maturité, l'évaluation
 finale comprend les parties suivantes: *
 3
@@ -479,17 +482,17 @@ Cette remédiation ne peut être effectuée qu'une seule fois, un deuxième
 7
 
 Art. 25
-1
 
 Experts
 
-Le DECS désigne les jurys d'experts fonctionnant pour l'évaluation finale.
+Le département par son Service de l'enseignement désigne ses représentants dans les jurys d'experts fonctionnant pour l'évaluation finale. *
+1
 
 Art. 26
 
 Présence de tiers
 
-Outre les membres du jury d'experts peuvent assister aux différentes parties de l'évaluation finale un membre de la direction de la HEP-VS, un représentant du DECS et un(des) représentant(s) de la CDIP.
+Outre les membres du jury d'experts peuvent assister aux différentes parties de l'évaluation finale un membre de la direction de la HEP-VS, un représentant du département et un(des) représentant(s) de la CDIP. *
 1
 
 Art. 27
@@ -505,13 +508,13 @@ qu'une procédure d'évaluation uniforme soit appliquée à l'appréciation des
 prestations et au déroulement des évaluations.
 2
 
+8
+
+419.107
 Elle seule est habilitée, le cas échéant, à modifier une évaluation; elle ne
 peut le faire qu'après avoir entendu le jury d'experts concerné.
 3
 
-8
-
-419.107
 5 Titres
 Art. 28
 
@@ -557,6 +560,9 @@ Chaque étudiant élabore un portfolio qu'il développe durant tout son cursus d
 Le portfolio s'inscrit dans la démarche de soutenance du bilan de compétences.
 2
 
+9
+
+419.107
 Art. 31
 
 Devoirs
@@ -565,9 +571,6 @@ L'étudiant admis à la HEP-VS s'engage à respecter les réglementations et
 directives de l'école.
 1
 
-9
-
-419.107
 Les sanctions pour manquement aux règles de comportement sont prévues par le règlement d'études. Les sanctions peuvent aller jusqu'au renvoi
 de l'école.
 2
@@ -617,22 +620,20 @@ Le Département veille à favoriser et faciliter le recrutement et la formation
 des maîtres-formateurs.
 4
 
+10
+
+419.107
 Art. 35
 1
+
+Admission à la formation
 
 Peuvent être admis à la formation de maître-formateur, les enseignants:
 
 a)
-
-10
-
-Admission à la formation
-
-porteurs des titres d'enseignement reconnus par le canton;
-
-419.107
 b)
 
+porteurs des titres d'enseignement reconnus par le canton;
 au bénéfice d'une expérience professionnelle en principe d'au moins
 cinq ans.
 
@@ -681,6 +682,9 @@ des maîtres-formateurs et au renouvellement de l'effectif. Elles font en
 sorte que les disciplines enseignées soient équitablement représentées.
 3
 
+11
+
+419.107
 Art. 39
 
 Contrat et rétribution
@@ -690,9 +694,6 @@ HEP-VS, la direction de l'école/établissement et le maître-formateur
 concerné.
 1
 
-11
-
-419.107
 La rétribution des tâches de formation et d'évaluation est fixée par le
 Conseil d'Etat.
 2
@@ -760,6 +761,15 @@ BO/Abl. 28/2008
 29.05.2013
 29.05.2013
 29.05.2013
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
 
 01.08.2009
 01.08.2009
@@ -772,6 +782,15 @@ BO/Abl. 28/2008
 01.08.2013
 01.08.2013
 01.08.2013
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
 
 Art. 28 al. 1, b)
 Art. 28 al. 1, b)
@@ -784,6 +803,15 @@ Art. 28 al. 1
 Art. 28 al. 1, a)
 Art. 28 al. 1, b)
 Art. 28 al. 1, c)
+Art. 2 al. 2
+Art. 4 al. 1
+Art. 8 al. 3
+Art. 13 al. 2
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 25 al. 1
+Art. 26 al. 1
 
 première
 version
@@ -794,6 +822,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -810,6 +847,15 @@ BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
 
 13
 
@@ -828,11 +874,20 @@ Entrée en
 vigueur
 01.03.2008
 
+Art. 2 al. 2
+Art. 4 al. 1
+Art. 8 al. 3
+Art. 13 al. 2
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 2
 Art. 17 al. 1, f)
 Art. 21 al. 3
 Art. 24 al. 1
 Art. 24 al. 2
 Art. 24 al. 3
+Art. 25 al. 1
+Art. 26 al. 1
 Art. 28 al. 1
 Art. 28 al. 1, a)
 Art. 28 al. 1, b)
@@ -840,11 +895,20 @@ Art. 28 al. 1, b)
 Art. 28 al. 1, b)
 Art. 28 al. 1, c)
 
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
 29.05.2013
 29.05.2013
 29.05.2013
 29.05.2013
 29.05.2013
+23.08.2017
+23.08.2017
 29.05.2013
 29.05.2013
 24.06.2009
@@ -852,11 +916,20 @@ Art. 28 al. 1, c)
 29.05.2013
 29.05.2013
 
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
+15.05.2017
+15.05.2017
 01.08.2013
 01.08.2013
 01.08.2009
@@ -876,6 +949,15 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -885,11 +967,20 @@ modifié
 modifié
 
 BO/Abl. 28/2008
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
+BO/Abl. 35/2017
+BO/Abl. 35/2017
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013

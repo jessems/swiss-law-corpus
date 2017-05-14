@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.107"
 title: "Verordnung über die Berufsbildung der Lehrpersonen an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/99107/de"
+version: "2017-05-15"
+source: "https://www.lexfind.ch/tolv/99108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19392"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 den Schulen der Sekundarstufe I und der
 allgemeinen Sekundarstufe II
 (VBBLK)
-vom 25.06.2008 (Stand 01.08.2013)
+vom 25.06.2008 (Stand 15.05.2017)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 13 der Kantonsverfassung;
@@ -50,10 +50,11 @@ wurde.
 1
 
 419.107
-Das Departement für Erziehung, Kultur und Sport (nachfolgend: DEKS)
-kann diese Berufsbildung für Lehrkräfte eröffnen, die über ein gemäss Verordnung über die Titel und Diplomen für den Unterricht in den Schulen der
-Sekundarstufe I und der allgemeinen Sekundarstufe II vom 25. Juni 2008
-(VTUS) ermächtigt.
+Das für Bildung zuständige Departement (nachfolgend: Departement)
+kann diese Berufsbildung für Lehrkräfte eröffnen, die über anerkannte Titel
+gemäss Verordnung über die Titel und Diplome für den Unterricht in den
+Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II vom 25.
+Juni 2008 (VTUS) verfügen. *
 2
 
 Art. 3
@@ -81,7 +82,8 @@ Art. 4
 
 Ausbildungsart
 
-Der Staatsrat beschliesst auf Antrag des DEKS, ob die Ausbildung als Teilzeit- oder als Vollzeitausbildung angeboten wird.
+Der Staatsrat beschliesst auf Antrag des Departements, ob die Ausbildung
+als Teilzeit- oder als Vollzeitausbildung angeboten wird. *
 1
 
 Art. 5
@@ -153,7 +155,7 @@ der Schulen/Institutionen, an denen die Studierenden in der Teilzeitausbildung u
 2
 
 Der Staatsrat ernennt eine Koordinationskommission, die aus Vertretern
-des DEKS, der betreffenden Schulen und der Berufsverbände besteht.
+des Departements, der betreffenden Schulen und der Berufsverbände besteht. *
 3
 
 Art. 9
@@ -243,20 +245,21 @@ Zulassungskommission
 
 Der Staatsrat ernennt die Zulassungskommission.
 
-Die definitive Aufnahme wird den Kandidaten schriftlich mitgeteilt. Damit
-ist der Kandidat automatisch eingeschrieben. Bei einem Aufschub des Ausbildungsbeginns wird der Kandidat nicht eingeschrieben.
+Die Entscheidung der Zulassungskommission über die Zulassung der
+Kandidaten wird diesen schriftlich mitgeteilt. Die Einschreibung erfolgt daraufhin automatisch. *
 2
 
 Art. 14
 
-Aufschub des Ausbildungsbeginns
+Zulassung und Nicht-Zulassung *
 
-Wenn die Zahl der Zulassungen die Aufnahmekapazität der Schule übersteigen, kann der Ausbildungsbeginn um ein Jahr aufgeschoben werden.
+Die für die Zulassung berücksichtigenden Kriterien sind unter anderen die
+Bedürfnisse des Unterrichts (zu viele/zu wenig Lehrpersonen), die Personalressourcen an der PH-VS im Rahmen der Lehrkräfte und der Praktikumslehrpersonen in den Schulen, die Praktikanten aufnehmen. *
 1
 
-In einem solchen Fall werden Dringlichkeitskriterien berücksichtigt, namentlich die Bedürfnisse des Unterrichts (zu viele/zu wenige Lehrpersonen)
-und ob es in dem Fach genügend Lehrkräfte an der PH-VS und genügend
-Praktikumslehrer (Praktikumslehrpersonen) in den Schulen, die Praktikanten aufnehmen, gibt.
+Wenn die Anzahl der Kandidaten für die Ausbildung die Aufnahmekapazität der Schule übersteigt, wird die Entscheidung der Zulassungskommission über die Nicht-Zulassung diesen schriftlich mitgeteilt und zwar basierend
+auf den im Absatz 1 dieses Artikels definierten Kriterien. In diesem Fall wird
+der Kandidat nicht eingeschrieben. *
 2
 
 3 Organisation der Ausbildung
@@ -478,7 +481,8 @@ Art. 25
 
 Experten
 
-Die DEKS bezeichnet die Expertenkommissionen für die Schlussevaluation.
+Das Departement, vertreten durch die Dienststelle für Unterrichtswesen,
+ernennt seine Vertreter für die Expertenkommissionen der Schlussevaluation. *
 1
 
 8
@@ -489,7 +493,7 @@ Art. 26
 Anwesenheit von Drittpersonen
 
 Ausser den Mitgliedern der Expertenkommission können den verschiedenen Teilen der Schlussevaluation ein Mitglied der Direktion der PH-VS, ein
-Vertreter des DEKS und ein oder mehrere Vertreter der EDK beiwohnen.
+Vertreter des Departements und ein oder mehrere Vertreter der EDK beiwohnen. *
 1
 
 Art. 27
@@ -736,6 +740,15 @@ Beschluss
 29.05.2013
 29.05.2013
 29.05.2013
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
 
 14
 
@@ -752,6 +765,15 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
 
 Element
 Erlass
@@ -766,6 +788,15 @@ Art. 28 Abs. 1
 Art. 28 Abs. 1, a)
 Art. 28 Abs. 1, b)
 Art. 28 Abs. 1, c)
+Art. 2 Abs. 2
+Art. 4 Abs. 1
+Art. 8 Abs. 3
+Art. 13 Abs. 2
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 25 Abs. 1
+Art. 26 Abs. 1
 
 Änderung
 Erstfassung
@@ -776,6 +807,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -794,17 +834,35 @@ BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
 
 419.107
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2
+Art. 4 Abs. 1
+Art. 8 Abs. 3
+Art. 13 Abs. 2
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
 Art. 17 Abs. 1, f)
 Art. 21 Abs. 3
 Art. 24 Abs. 1
 Art. 24 Abs. 2
 Art. 24 Abs. 3
+Art. 25 Abs. 1
+Art. 26 Abs. 1
 Art. 28 Abs. 1
 Art. 28 Abs. 1, a)
 Art. 28 Abs. 1, b)
@@ -814,11 +872,20 @@ Art. 28 Abs. 1, c)
 
 Beschluss
 25.06.2008
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
 29.05.2013
 29.05.2013
 29.05.2013
 29.05.2013
 29.05.2013
+23.08.2017
+23.08.2017
 29.05.2013
 29.05.2013
 24.06.2009
@@ -828,11 +895,20 @@ Beschluss
 
 Inkrafttreten
 01.03.2008
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
+15.05.2017
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
+15.05.2017
+15.05.2017
 01.08.2013
 01.08.2013
 01.08.2009
@@ -842,6 +918,15 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -856,11 +941,20 @@ geändert
 
 Quelle Publikation
 BO/Abl. 28/2008
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
+BO/Abl. 35/2017
+BO/Abl. 35/2017
 BO/Abl. 24/2013
 BO/Abl. 24/2013
 BO/Abl. 24/2013
