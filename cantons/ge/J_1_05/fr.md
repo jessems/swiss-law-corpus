@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/175307/fr"
+version: "2017-05-15"
+source: "https://www.lexfind.ch/tolv/175308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -267,7 +267,7 @@ Art. 19 Observatoire du marché du travail
 1 Il est constitué un observatoire du marché du travail (ci-après : l'observatoire), rattaché au conseil de surveillance. Il est composé :
 a) d'une personne représentant l'office;
 b) d'une personne représentant l'office cantonal de la statistique;
-c) d'une personne représentant le laboratoire d'économie appliquée de l'université de Genève.
+c) d'une personne représentant l'institut de recherche appliquée en économie et gestion (17).
 2 Les membres de l'observatoire peuvent être assistés ou remplacés par des collaborateurs ou collaboratrices.
 3 Au besoin, l'observatoire peut également avoir recours à des experts externes.
 4 L’inspection paritaire collabore avec l’observatoire dans la détection de l’existence, dans une branche économique ou une profession, d’une sous‑enchère salariale abusive et
@@ -290,7 +290,7 @@ et à l'article 1a de la loi du 26 septembre 1956 permettant d'étendre le champ
 Art. 21 Fonctionnement de l'observatoire
 1 Les compétences se répartissent de la manière suivante au sein de l'observatoire :
 a) l'office cantonal de la statistique recueille et exploite les données statistiques utiles;
-b) le laboratoire d'économie appliquée de l'université de Genève effectue des analyses ponctuelles sur la base des données statistiques recueillies;
+b) l'institut de recherche appliquée en économie et gestion (17) effectue des analyses ponctuelles sur la base des données statistiques recueillies;
 c) l'office procède aux investigations directes auprès des entreprises.
 2 L'observatoire bénéficie de l'assistance du conseil de la statistique cantonale, avec lequel il coordonne ses activités.
 Art. 22 Protection des données
@@ -346,8 +346,8 @@ Art. 29 Extension facilitée des conventions collectives
 1 Le conseil de surveillance assure la fonction de commission tripartite au sens de l'article 1a de la loi fédérale permettant d'étendre le champ d'application de la convention collective
 de travail, du 28 septembre 1956.
 2 A ce titre, il propose notamment au Conseil d'Etat, avec l'accord des parties signataires, l'extension des dispositions d'une convention collective sur la rémunération minimale, la
-durée du travail correspondante, ainsi que sur les contrôles paritaires.
 
+durée du travail correspondante, ainsi que sur les contrôles paritaires.
 Art. 30(12) Organe spécial de contrôle
 1 La Chambre des relations collectives de travail est compétente pour la désignation d'un organe spécial de contrôle, indépendant des parties, conformément à l'article 6 de la loi
 fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.
@@ -504,8 +504,8 @@ Art. 45(12) Mesures et sanctions pour non-respect des usages
 1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage, l'office peut prononcer :
 a) une décision de refus de délivrance de l'attestation visée à l’article 25 pour une durée de 3 mois à 5 ans. La décision est immédiatement exécutoire;
 b) une amende administrative de 60 000 F au plus;
-c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
 
+c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
 2 Les mesures et sanctions visées à l’alinéa 1 sont infligées en tenant compte de la gravité et de la fréquence de l’infraction ainsi que des circonstances dans lesquelles elle a été
 commise. Elles peuvent être cumulées.
 3 L'office établit et met à jour une liste des entreprises faisant l’objet d’une décision exécutoire. Cette liste est accessible au public.
@@ -590,6 +590,7 @@ a. : 37/3, 39F/2, 46/3
 16. n. : 2/4, 2/5, 2A, 2B, 2C, ( d. : 4/4 >> 4/5) 4/4, 4/6, ( d. : 18/3-4 >> 18/4-5) 18/3,
 (d. : 19/4 >> 19/5) 19/4, 27/2, 27/3, 39B/2, 39F/2, ( d. : 44/4-5 >> 44/5-6) 44/4;
 n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
+17. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b)
 
 30.05.2006
 17.11.2006
@@ -628,3 +629,5 @@ n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 
 01.09.2014
 01.01.2016
 01.05.2016
+
+15.05.2017 15.05.2017
