@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.107"
 title: "Verordnung über die Berufsbildung der Lehrpersonen an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "de"
-version: "2013-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.107/versions/1773/show_as_json"
+version: "2017-05-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.107/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19392"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufsbildung der Lehrpersonen an den Schulen der Sekund
 
 (VBBLK)
 
-vom 25.06.2008 (Stand 01.08.2013)
+vom 25.06.2008 (Stand 15.05.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -39,7 +39,7 @@ verordnet:
 
 <sup>1</sup> Die Berufsbildung an der PH-VS wird gemäss den allgemeinen Zulassungsbedingungen nach dieser Verordnung nach einer akademischen und wissenschaftlichen Ausbildung absolviert, die mit einem von einer Universität oder einer Technischen Hochschule ausgestellten Titel abgeschlossen wurde.
 
-<sup>2</sup> Das Departement für Erziehung, Kultur und Sport (nachfolgend: DEKS) kann diese Berufsbildung für Lehrkräfte eröffnen, die über ein gemäss Verordnung über die Titel und Diplomen für den Unterricht in den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II vom 25. Juni 2008 (VTUS) ermächtigt.
+<sup>2</sup> Das für Bildung zuständige Departement (nachfolgend: Departement) kann diese Berufsbildung für Lehrkräfte eröffnen, die über anerkannte Titel gemäss Verordnung über die Titel und Diplome für den Unterricht in den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II vom 25. Juni 2008 (VTUS) verfügen. \*
 
 ###### Art. 3 Studiengänge
 
@@ -53,7 +53,7 @@ verordnet:
 
 ###### Art. 4 Ausbildungsart
 
-<sup>1</sup> Der Staatsrat beschliesst auf Antrag des DEKS, ob die Ausbildung als Teilzeit- oder als Vollzeitausbildung angeboten wird.
+<sup>1</sup> Der Staatsrat beschliesst auf Antrag des Departements, ob die Ausbildung als Teilzeit- oder als Vollzeitausbildung angeboten wird. \*
 
 ###### Art. 5 Ausbildungsdauer
 
@@ -86,7 +86,7 @@ verordnet:
 
 <sup>2</sup> Im Einverständnis mit dem Departement arbeitet sie mit den Direktionen der Schulen/Institutionen, an denen die Studierenden in der Teilzeitausbildung unterrichten, und mit denjenigen, die Praktikanten aufnehmen, zusammen.
 
-<sup>3</sup> Der Staatsrat ernennt eine Koordinationskommission, die aus Vertretern des DEKS, der betreffenden Schulen und der Berufsverbände besteht.
+<sup>3</sup> Der Staatsrat ernennt eine Koordinationskommission, die aus Vertretern des Departements, der betreffenden Schulen und der Berufsverbände besteht. \*
 
 ###### Art. 9 Qualitätsmanagement
 
@@ -126,13 +126,13 @@ verordnet:
 
 <sup>1</sup> Der Staatsrat ernennt die Zulassungskommission.
 
-<sup>2</sup> Die definitive Aufnahme wird den Kandidaten schriftlich mitgeteilt. Damit ist der Kandidat automatisch eingeschrieben. Bei einem Aufschub des Ausbildungsbeginns wird der Kandidat nicht eingeschrieben.
+<sup>2</sup> Die Entscheidung der Zulassungskommission über die Zulassung der Kandidaten wird diesen schriftlich mitgeteilt. Die Einschreibung erfolgt daraufhin automatisch. \*
 
-###### Art. 14 Aufschub des Ausbildungsbeginns
+###### Art. 14 Zulassung und Nicht-Zulassung \*
 
-<sup>1</sup> Wenn die Zahl der Zulassungen die Aufnahmekapazität der Schule übersteigen, kann der Ausbildungsbeginn um ein Jahr aufgeschoben werden.
+<sup>1</sup> Die für die Zulassung berücksichtigenden Kriterien sind unter anderen die Bedürfnisse des Unterrichts (zu viele/zu wenig Lehrpersonen), die Personalressourcen an der PH-VS im Rahmen der Lehrkräfte und der Praktikumslehrpersonen in den Schulen, die Praktikanten aufnehmen. \*
 
-<sup>2</sup> In einem solchen Fall werden Dringlichkeitskriterien berücksichtigt, namentlich die Bedürfnisse des Unterrichts (zu viele/zu wenige Lehrpersonen) und ob es in dem Fach genügend Lehrkräfte an der PH-VS und genügend Praktikumslehrer (Praktikumslehrpersonen) in den Schulen, die Praktikanten aufnehmen, gibt.
+<sup>2</sup> Wenn die Anzahl der Kandidaten für die Ausbildung die Aufnahmekapazität der Schule übersteigt, wird die Entscheidung der Zulassungskommission über die Nicht-Zulassung diesen schriftlich mitgeteilt und zwar basierend auf den im Absatz 1 dieses Artikels definierten Kriterien. In diesem Fall wird der Kandidat nicht eingeschrieben. \*
 
 # 3 Organisation der Ausbildung
 
@@ -243,11 +243,11 @@ verordnet:
 
 ###### Art. 25 Experten
 
-<sup>1</sup> Die DEKS bezeichnet die Expertenkommissionen für die Schlussevaluation.
+<sup>1</sup> Das Departement, vertreten durch die Dienststelle für Unterrichtswesen, ernennt seine Vertreter für die Expertenkommissionen der Schlussevaluation. \*
 
 ###### Art. 26 Anwesenheit von Drittpersonen
 
-<sup>1</sup> Ausser den Mitgliedern der Expertenkommission können den verschiedenen Teilen der Schlussevaluation ein Mitglied der Direktion der PH-VS, ein Vertreter des DEKS und ein oder mehrere Vertreter der EDK beiwohnen.
+<sup>1</sup> Ausser den Mitgliedern der Expertenkommission können den verschiedenen Teilen der Schlussevaluation ein Mitglied der Direktion der PH-VS, ein Vertreter des Departements und ein oder mehrere Vertreter der EDK beiwohnen. \*
 
 ###### Art. 27 Schlussevaluationskommission
 
@@ -384,17 +384,35 @@ CSW BO/Abl. 28/2008
 | 29.05.2013 | 01.08.2013 | Art. 28 Abs. 1, a) | geändert | BO/Abl. 24/2013 |
 | 29.05.2013 | 01.08.2013 | Art. 28 Abs. 1, b) | geändert | BO/Abl. 24/2013 |
 | 29.05.2013 | 01.08.2013 | Art. 28 Abs. 1, c) | geändert | BO/Abl. 24/2013 |
+| 23.08.2017 | 15.05.2017 | Art. 2 Abs. 2 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 4 Abs. 1 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 8 Abs. 3 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 13 Abs. 2 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 14 | Titel geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 14 Abs. 1 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 14 Abs. 2 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 25 Abs. 1 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 26 Abs. 1 | geändert | BO/Abl. 35/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 25.06.2008 | 01.03.2008 | Erstfassung | BO/Abl. 28/2008 |
+| Art. 2 Abs. 2 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 4 Abs. 1 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 8 Abs. 3 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 13 Abs. 2 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 14 | 23.08.2017 | 15.05.2017 | Titel geändert | BO/Abl. 35/2017 |
+| Art. 14 Abs. 1 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 14 Abs. 2 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 17 Abs. 1, f) | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
 | Art. 21 Abs. 3 | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
 | Art. 24 Abs. 1 | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
 | Art. 24 Abs. 2 | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
 | Art. 24 Abs. 3 | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
+| Art. 25 Abs. 1 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
+| Art. 26 Abs. 1 | 23.08.2017 | 15.05.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 28 Abs. 1 | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
 | Art. 28 Abs. 1, a) | 29.05.2013 | 01.08.2013 | geändert | BO/Abl. 24/2013 |
 | Art. 28 Abs. 1, b) | 24.06.2009 | 01.08.2009 | geändert | BO/Abl. 24/2013 |
