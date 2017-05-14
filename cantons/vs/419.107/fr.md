@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.107"
 title: "Verordnung über die Berufsbildung der Lehrpersonen an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II"
 lang: "fr"
-version: "2013-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.107/versions/1773/show_as_json"
+version: "2017-05-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.107/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19392"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>concernant la formation professionnelle des enseignants de l'ensei
 
 (OFPES)
 
-du 25.06.2008 (état 01.08.2013)
+du 25.06.2008 (état 15.05.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -39,7 +39,7 @@ ordonne:
 
 <sup>1</sup> La formation professionnelle dispensée à la HEP-VS est consécutive à une formation académique et scientifique préalable, attestée par un titre délivré par une université ou une école polytechnique et conforme aux conditions générales d'admission prévues dans la présente ordonnance.
 
-<sup>2</sup> Le Département de l'éducation, de la culture et du sport (ci-après: DECS) peut ouvrir cette formation professionnelle à des enseignants bénéficiant de titres reconnus par l'ordonnance concernant les titres et diplômes pour l'enseignement dans les écoles de l'enseignement secondaire du degré I et du degré II général du 25 juin 2008 (OTES).
+<sup>2</sup> Le Département en charge de la formation (ci-après: le Département) peut ouvrir cette formation professionnelle à des enseignants bénéficiant de titres reconnus par l'ordonnance concernant les titres et diplômes pour l'enseignement dans les écoles de l'enseignement secondaire du degré I et du degré II général du 25 juin 2008 (OTES). \*
 
 ###### Art. 3 Filières
 
@@ -53,7 +53,7 @@ ordonne:
 
 ###### Art. 4 Modes de formation
 
-<sup>1</sup> Le Conseil d'Etat sur proposition du DECS décide d'organiser la formation à temps partiel ou à plein temps.
+<sup>1</sup> Le Conseil d'Etat sur proposition du Département décide d'organiser la formation à temps partiel ou à plein temps. \*
 
 ###### Art. 5 Durée de la formation
 
@@ -86,7 +86,7 @@ ordonne:
 
 <sup>2</sup> D'entente avec le Département, elle collabore avec les directions des écoles/établissements scolaires dans lesquels enseignent des étudiants à temps partiel à la HEP-VS ainsi qu'avec celles qui accueillent des stagiaires.
 
-<sup>3</sup> Le Conseil d'Etat nomme une commission de coordination réunissant des représentants du DECS, des établissements scolaires concernés et des associations professionnelles.
+<sup>3</sup> Le Conseil d'Etat nomme une commission de coordination réunissant des représentants du Département, des établissements scolaires concernés et des associations professionnelles. \*
 
 ###### Art. 9 Gestion et contrôle de la qualité
 
@@ -126,13 +126,13 @@ ordonne:
 
 <sup>1</sup> Le Conseil d'Etat nomme la Commission d'admission.
 
-<sup>2</sup> L'admission définitive des candidats leur est communiquée par écrit. L'immatriculation en découle automatiquement. Dans les cas de report de la formation, le candidat n'est pas immatriculé.
+<sup>2</sup> La décision de la Commission d'admission concernant l'admission des candidats leur est communiquée par écrit. L'immatriculation en découle automatiquement. \*
 
-###### Art. 14 Report de la formation
+###### Art. 14 Admission et non-admission \*
 
-<sup>1</sup> Si le nombre d'admissions à la formation excède la capacité d'accueil de l'école, l'entrée en formation peut être reportée d'une année.
+<sup>1</sup> Les critères à prendre en compte pour les admissions sont notamment les besoins de l'enseignement (pléthore/pénurie) ainsi que les ressources en personnel enseignant de la HEP-VS et d'encadrement (maîtres-formateurs) dans les établissements scolaires accueillant des stagiaires. \*
 
-<sup>2</sup> Les critères à prendre en compte pour les admissions prioritaires sont notamment les besoins de l'enseignement (pléthore/pénurie) ainsi que les ressources en personnel enseignant de la HEP-VS et d'encadrement (maîtres-formateurs) dans les établissements scolaires accueillant des stagiaires.
+<sup>2</sup> Si le nombre de candidats à la formation excède la capacité d'accueil de l'école, la décision de la Commission d'admission concernant la non-admission des candidats leur est communiquée par écrit en fonction des critères définis à l'alinéa 1 du présent article. Dans ce cas, le candidat n'est pas immatriculé. \*
 
 # 3 Organisation de la formation
 
@@ -243,11 +243,11 @@ ordonne:
 
 ###### Art. 25 Experts
 
-<sup>1</sup> Le DECS désigne les jurys d'experts fonctionnant pour l'évaluation finale.
+<sup>1</sup> Le département par son Service de l'enseignement désigne ses représentants dans les jurys d'experts fonctionnant pour l'évaluation finale. \*
 
 ###### Art. 26 Présence de tiers
 
-<sup>1</sup> Outre les membres du jury d'experts peuvent assister aux différentes parties de l'évaluation finale un membre de la direction de la HEP-VS, un représentant du DECS et un(des) représentant(s) de la CDIP.
+<sup>1</sup> Outre les membres du jury d'experts peuvent assister aux différentes parties de l'évaluation finale un membre de la direction de la HEP-VS, un représentant du département et un(des) représentant(s) de la CDIP. \*
 
 ###### Art. 27 Commission d'évaluation finale
 
@@ -384,17 +384,35 @@ RCV BO/Abl. 28/2008
 | 29.05.2013 | 01.08.2013 | Art. 28 al. 1, a) | modifié | BO/Abl. 24/2013 |
 | 29.05.2013 | 01.08.2013 | Art. 28 al. 1, b) | modifié | BO/Abl. 24/2013 |
 | 29.05.2013 | 01.08.2013 | Art. 28 al. 1, c) | modifié | BO/Abl. 24/2013 |
+| 23.08.2017 | 15.05.2017 | Art. 2 al. 2 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 4 al. 1 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 8 al. 3 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 13 al. 2 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 14 | titre modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 14 al. 1 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 14 al. 2 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 25 al. 1 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 15.05.2017 | Art. 26 al. 1 | modifié | BO/Abl. 35/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 25.06.2008 | 01.03.2008 | première version | BO/Abl. 28/2008 |
+| Art. 2 al. 2 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 4 al. 1 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 8 al. 3 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 13 al. 2 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 14 | 23.08.2017 | 15.05.2017 | titre modifié | BO/Abl. 35/2017 |
+| Art. 14 al. 1 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 14 al. 2 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 17 al. 1, f) | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
 | Art. 21 al. 3 | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
 | Art. 24 al. 1 | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
 | Art. 24 al. 2 | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
 | Art. 24 al. 3 | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
+| Art. 25 al. 1 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
+| Art. 26 al. 1 | 23.08.2017 | 15.05.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 28 al. 1 | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
 | Art. 28 al. 1, a) | 29.05.2013 | 01.08.2013 | modifié | BO/Abl. 24/2013 |
 | Art. 28 al. 1, b) | 24.06.2009 | 01.08.2009 | modifié | BO/Abl. 24/2013 |
