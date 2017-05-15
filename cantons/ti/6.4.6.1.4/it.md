@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2017-05-03"
-source: "https://www.lexfind.ch/tolv/123973/it"
+version: "2017-05-16"
+source: "https://www.lexfind.ch/tolv/123977/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -668,44 +668,53 @@ prestazioni dei chiropratici - del 23 novembre 2016 (BU 2017, 4).
 DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Dr.ssa med.
 Simonetta Colmegna e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene
 alla remunerazione delle prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica
-diurna (BU 2017, 57).
+diurna - del 14 febbraio 2017 (BU 2017, 57).
 DE conc. la convenzione e i relativi allegati sottoscritti tra l’Associazione Comunità familiare,
 Lugano e tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per
 pazienti dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) e/o Sevre Long
-(morfina a lento rilascio) (BU 2017, 58).
+(morfina a lento rilascio) - del 14 febbraio 2017 (BU 2017, 58).
 DE conc. la convenzione e i relativi allegati stipulati tra l’Ente ospedaliero cantonale e la
 Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle
-prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto nel TarMed (BU
-2017, 59).
+prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto nel TarMed - del 14
+febbraio 2017 (BU 2017, 59).
 DE conc. la convenzione e i relativi allegati sottoscritti tra Ingrado Servizi per le dipendenze e
 tarifsuisse, per la remunerazione delle prestazioni inerenti alla terapia sostitutiva per pazienti
 dipendenti dagli oppiacei tramite metadone e/o buprenorfina (subutex) e/o Sevre Long (morfina a
-lento rilascio) (BU 2017, 60).
+lento rilascio) - del 14 febbraio 2017 (BU 2017, 60).
 DE conc. la convenzione e i relativi allegati stipulati tra la My Way Services SA e la Cooperativa di
 acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle prestazioni
-ambulatoriali secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 61).
+ambulatoriali secondo LAMal presso la clinica psichiatrica diurna - del 14 febbraio 2017 (BU 2017,
+61).
 
 DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Nautilus e la
 Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle
-prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 62).
+prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna - del 14 febbraio
+2017 (BU 2017, 62).
 DE conc. la convenzione e i relativi allegati stipulati tra il Centro di terapia cognitiva
 comportamentale Dr.ssa med. Patrizia Salari-Widmer e la Cooperativa di acquisti Helsana,
 Sanitas, CPT (HSK), per quanto attiene alla remunerazione delle prestazioni ambulatoriali
-secondo LAMal presso la clinica psichiatrica diurna (BU 2017, 63).
+secondo LAMal presso la clinica psichiatrica diurna - del 14 febbraio 2017 (BU 2017, 63).
 DE conc. la convenzione e i relativi allegati riguardanti il valore del punto per prestazioni
 fisioterapiche sottoscritta tra l’Associazione svizzera dei fisioterapisti indipendenti (ASPI), e
-tarifsuisse (BU 2017, 64).
+tarifsuisse - del 14 febbraio 2017 (BU 2017, 64).
 DE conc. la convenzione e i relativi allegati stipulati tra la Clinica psichiatrica di giorno Arcobaleno,
 Orselina e la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK), per quanto attiene alla
-remunerazione delle prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna
-(BU 2017, 133).
+remunerazione delle prestazioni ambulatoriali secondo LAMal presso la clinica psichiatrica diurna del 14 marzo 2017 (BU 2017, 133).
 DE conc. la convenzione tra l’Istituto EAHA di prevenzione e riabilitazione delle malattie vascolari
 e cardiache, Vezia e tarifsuisse, per la riabilitazione ambulatoriale in caso di diabete mellito di tipo
 II secondo il capitolo 11 dell’allegato 1 dell’Ordinanza sulle prestazioni dell’assicurazione
-obbligatoria delle cure medico-sanitarie (OPre) (BU 2017, 155).
+obbligatoria delle cure medico-sanitarie (OPre) - del 3 maggio 2017 (BU 2017, 155).
 DE conc. la convenzione e i relativi allegati stipulati tra GSMN Ticino SA - Clinica Ars Medica,
-Gravesano e Clinica Sant’Anna, Sorengo - e gli assicuratori malattie (BU 2017, 156).
+Gravesano e Clinica Sant’Anna, Sorengo - e gli assicuratori malattie - del 3 maggio 2017 (BU
+2017, 156).
 DE conc. la convenzione sottoscritta tra l’Ente ospedaliero cantonale e tarifsuisse per la malattia
 occlusiva arteriosa periferica sintomatica, dallo stadio IIa secondo Fontaine, come previsto dal
 capitolo 11 «riabilitazione» dell’Ordinanza sulle prestazioni dell’assicurazione obbligatoria delle
-cure medico-sanitarie e dalle linee guida della Società svizzera di angiologia (BU 2017, 157).
+cure medico-sanitarie e dalle linee guida della Società svizzera di angiologia - del 3 maggio 2017
+(BU 2017, 157).
+DE conc. l’accordo tariffale sottoscritto tra la Hirslanden Klinik Im Park, Zurigo e tarifsuisse - del 16
+maggio 2017 (BU 2017, 186).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra la Clinica Hildebrand Centro di
+riabilitazione Brissago e gli assicuratori malattie - del 16 maggio 2017 (BU 2017, 187).
+DE conc. le convenzioni e i relativi allegati sottoscritti tra la Clinica Luganese Moncucco SA,
+Lugano e gli assicuratori malattie - del 16 maggio 2017 (BU 2017, 188).
