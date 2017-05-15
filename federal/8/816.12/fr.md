@@ -4,8 +4,8 @@ sr: "816.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/206"
 title: "Ordonnance du 22 mars 2017 sur les aides financières pour le dossier électronique du patient (OFDEP)"
 lang: "fr"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170415-fr-pdf-a.pdf"
+version: "2017-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170516-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du patient
 816.12
 
 (OFDEP)
-du 22 mars 2017 (Etat le 15 avril 2017)
+du 22 mars 2017 (Etat le 16 mai 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 22, al. 3, de la loi fédérale du 19 juin 2015 sur le dossier électronique
@@ -133,7 +133,7 @@ Coûts imputables
 1 Les coûts des prestations matérielles ou de service acquises aux tarifs usuels du
 
 marché selon l’annexe sont réputés imputables.
-2 Seuls les coûts antérieurs au dépôt de la demande sont imputables.
+2 Les coûts antérieurs au dépôt de la demande sont imputables.2
 
 Art. 7
 
@@ -141,8 +141,11 @@ Part fédérale
 
 La contribution de la Confédération est au maximum égale à la somme des contributions du canton et de tiers. Elle couvre la moitié au plus des coûts imputables, pour
 autant que cette part ne dépasse pas les limites fixées aux art. 8 et 9.
+2
 
 2
+
+Erratum du 16 mai 2017 (RO 2017 3089).
 
 Aides financières pour le dossier électronique du patient. O
 
@@ -305,7 +308,7 @@ les coûts liés à la constitution du secrétariat, ainsi qu’à la clarificat
 électronique du patient, y compris la mise en place d’un service
 d’assistance pour les professionnels de la santé;
 1.1.5 à la mise en place du système de gestion de la protection et de la
-sécurité des données (art. 12 O du 22 mars 2017 sur le dossier électronique du patient2).
+sécurité des données (art. 12 O du 22 mars 2017 sur le dossier électronique du patient3).
 
 1.2
 
@@ -326,7 +329,7 @@ Sont imputables les coûts liés à la mise en place:
 2.1.1 de l’index des patients, dans lequel les identificateurs locaux d’un
 patient utilisés dans les systèmes primaires sont regroupés et associés au numéro d’identification du patient;
 
-2
+3
 
 RS 816.11
 
