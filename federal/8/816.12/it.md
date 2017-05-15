@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/206"
 title: "Ordinanza del 22 marzo 2017 sugli aiuti finanziari per la cartella informatizzata del paziente (OFCIP)"
 short: "OFCIP"
 lang: "it"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170415-it-pdf-a.pdf"
+version: "2017-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170516-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del paziente
 816.12
 
 (OFCIP)
-del 22 marzo 2017 (Stato 15 aprile 2017)
+del 22 marzo 2017 (Stato 16 maggio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22 capoverso 3 della legge federale del 19 giugno 20151
@@ -128,7 +128,7 @@ Costi computabili
 1 Sono considerati computabili i costi per beni e servizi acquistati a prezzi usualmen-
 
 te praticati sul mercato secondo l’allegato.
-2 I costi sorti prima della presentazione della domanda sono computabili.
+2 I costi sorti prima della presentazione della domanda sono computabili.2
 
 Art. 7
 
@@ -137,8 +137,11 @@ Quota della Confederazione
 Il contributo della Confederazione è al massimo pari ai contributi del Cantone o di
 terzi. Esso copre al massimo la metà dei costi computabili, purché questa quota non
 superi i limiti di cui agli articoli 8 e 9.
+2
 
 2
+
+La correzione del 16 mag. 2017 concerne soltanto il testo francese (RU 2017 3089).
 
 Aiuti finanziari per la cartella informatizzata del paziente. O
 
@@ -288,7 +291,7 @@ sull’organizzazione strutturale e funzionale e i documenti per la formazione i
 alla costituzione e la rispettiva infrastruttura;
 1.1.4 la formazione dei professionisti della salute sull’impiego della cartella informatizzata del paziente nonché la costituzione di un servizio di
 assistenza per i professionisti della salute;
-1.1.5 la costituzione del sistema di gestione della protezione e della sicurezza dei dati (art. 12 dell’O del 22 marzo 20172 sulla cartella informatizzata del paziente).
+1.1.5 la costituzione del sistema di gestione della protezione e della sicurezza dei dati (art. 12 dell’O del 22 marzo 20173 sulla cartella informatizzata del paziente).
 
 1.2
 
@@ -312,7 +315,7 @@ d’identificazione del paziente;
 2.1.2 dell’elenco dei professionisti della salute che sono autorizzati a trattare i dati della cartella informatizzata del paziente;
 2.1.3 del punto di accesso per la comunicazione intercomunitaria;
 
-2
+3
 
 RS 816.11
 
