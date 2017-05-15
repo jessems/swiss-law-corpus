@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/206"
 title: "Verordnung vom 22. März 2017 über die Finanzhilfen für das elektronische Patientendossier (EPDFV)"
 short: "EPDFV"
 lang: "de"
-version: "2017-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170415-de-pdf-a.pdf"
+version: "2017-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/206/20170516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-206-20170516-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-816.12
 Verordnung
 über die Finanzhilfen für das elektronische
 Patientendossier
+
+816.12
+
 (EPDFV)
-vom 22. März 2017 (Stand am 15. April 2017)
+vom 22. März 2017 (Stand am 16. Mai 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 Absatz 3 des Bundesgesetzes vom 19. Juni 20151
@@ -62,6 +64,10 @@ b.
 sichergestellt ist, dass sich die Kantone oder Dritte in mindestens gleicher
 Höhe beteiligen.
 
+2 Um eine ausgewogene regionale Verteilung zu erreichen, können Finanzhilfen
+
+auch in Abweichung von Absatz 1 Buchstabe a ausgerichtet werden.
+
 AS 2017 2239
 1
 SR 816.1
@@ -69,13 +75,9 @@ SR 816.1
 1
 
 816.12
+Art. 4
 
 Patientendossier
-
-2 Um eine ausgewogene regionale Verteilung zu erreichen, können Finanzhilfen
-
-auch in Abweichung von Absatz 1 Buchstabe a ausgerichtet werden.
-Art. 4
 
 Kantonale Stellungnahme
 
@@ -129,9 +131,13 @@ Anrechenbare Kosten
 1 Als anrechenbar gelten die Kosten für zu marktüblichen Preisen beschaffte Sach-
 
 und Dienstleistungen nach dem Anhang.
-2 Vor der Gesuchseinreichung angefallene Kosten sind anrechenbar.
+2 Vor der Gesuchseinreichung angefallene Kosten sind anrechenbar.2
 
 2
+
+2
+
+Die Berichtigung vom 16. Mai 2017 betrifft nur den französischen Text (AS 2017 3089).
 
 Finanzhilfen für das elektronische Patientendossier. V
 
@@ -294,7 +300,7 @@ Stammgemeinschaft wichtigen Grundlagen, namentlich Dokumentation der Aufbau- und
 oder Stammgemeinschaft, insbesondere für das zum Aufbau notwendige Personal sowie die entsprechende Infrastruktur;
 1.1.4 die Schulung von Gesundheitsfachpersonen im Umgang mit dem
 elektronischen Patientendossier sowie den Aufbau einer Kontaktstelle für Gesundheitsfachpersonen;
-1.1.5 den Aufbau des Datenschutz- und Datensicherheitsmanagementsystems (Art. 12 der V vom 22. März 20172 über das elektronische
+1.1.5 den Aufbau des Datenschutz- und Datensicherheitsmanagementsystems (Art. 12 der V vom 22. März 20173 über das elektronische
 Patientendossier).
 
 1.2
@@ -315,8 +321,10 @@ Anrechenbare Kosten für die Informatikinfrastruktur
 Anrechenbar sind Kosten für den Aufbau:
 2.1.1 des Patientenindex zur Zusammenführung der unterschiedlichen in
 den Primärsystemen verwendeten lokalen Identifikatoren eines Patienten oder einer Patientin und zu deren Verknüpfung mit der Patientenidentifikationsnummer;
+2.1.2 des Verzeichnisses der Gesundheitsfachpersonen, die Daten des
+elektronischen Patientendossiers bearbeiten dürfen;
 
-2
+3
 
 SR 816.11
 
@@ -326,11 +334,9 @@ SR 816.11
 
 Patientendossier
 
-2.1.2
+2.1.3
 
-des Verzeichnisses der Gesundheitsfachpersonen, die Daten des
-elektronischen Patientendossiers bearbeiten dürfen;
-2.1.3 des Zugangspunkts für die gemeinschaftsübergreifende Kommunikation;
+des Zugangspunkts für die gemeinschaftsübergreifende Kommunikation;
 2.1.4 des Dokumentenregisters zur Verwaltung der Verweise auf die Ablageorte der im elektronischen Patientendossier erfassten Daten;
 2.1.5 der gemeinschaftsinternen Datenablagen;
 2.1.6 des Systems zur Verwaltung und Durchsetzung der Zugriffsrechte
