@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2016-05-11"
-source: "https://www.lexfind.ch/tolv/29713/de"
+version: "2017-05-17"
+source: "https://www.lexfind.ch/tolv/29717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Verordnung
-vom 13. Juni 2016
+vom 19. Juni 2017
 
 über die massgebenden Beträge gemäss der letzten
 Staatsrechnung
@@ -25,8 +25,8 @@ gestützt auf Artikel 134b des Gesetzes vom 6. April 2001 über die
 Ausübung der politischen Rechte;
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November
 1994 über den Finanzhaushalt des Staates;
-gestützt auf das Dekret vom 11. Mai 2016 zur Staatsrechnung des Kantons
-Freiburg für das Jahr 2015;
+gestützt auf das Dekret vom 17. Mai 2017 zur Staatsrechnung des Kantons
+Freiburg für das Jahr 2016;
 in Erwägung:
 Die Gesamtausgaben oder der Gesamtaufwand der Staatsrechnung dienen
 laut der Kantonsverfassung und den oben genannten Gesetzen als
@@ -47,7 +47,7 @@ beschliesst:
 
 612.21
 
-Massgebende Beträge gemäss der letzten Staatsrechnung – V
+Massgebende Beträge gemäss der letzen Staatsrechnung – V
 
 Art. 1
 Für die Berechnung der Beträge nach Artikel 2 ist die Staatsrechnung
@@ -55,8 +55,8 @@ massgebend, die vom Grossen Rat vor der Annahme des Gesetzes- oder
 Dekretsentwurfs durch den Staatsrat oder vor dem Entscheid des Staatsrats
 genehmigt worden ist.
 Art. 2
-Auf der Grundlage der Staatsrechnung 2015 des Kantons Freiburg, die vom
-Grossen Rat am 11. Mai 2016 genehmigt worden ist, gelten die folgenden
+Auf der Grundlage der Staatsrechnung 2016 des Kantons Freiburg, die vom
+Grossen Rat am 17. Mai 2017 genehmigt worden ist, gelten die folgenden
 massgebenden Beträge:
 Rechtsgrundlagen
 
@@ -68,8 +68,7 @@ Massgebende
 Beträge
 Fr.
 
-Verfassung des Kantons Freiburg vom 16. Mai 2004
-(Art. 45 und 46)
+Verfassung des Kantons Freiburg vom 16. Mai 2004 (Art. 45 und 46)
 – obligatorisches
 Finanzreferendum
 
@@ -77,7 +76,7 @@ Finanzreferendum
 
 Gesamtausgaben 1)
 
-> 35 390 557
+> 36 845 474
 
 – fakultatives
 Finanzreferendum
@@ -88,7 +87,7 @@ Gesamtausgaben 1)
 
 >
 
-8 847 639
+9 211 369
 
 Grossratsgesetz vom 6. September 2006 (Art. 141)
 – einmalige Ausgaben
@@ -99,7 +98,7 @@ Gesamtausgaben 1)
 
 >
 
-4 423 820
+4 605 684
 
 – wiederkehrende
 Ausgaben
@@ -110,7 +109,7 @@ Gesamtausgaben 1)
 
 >
 
-884 764
+921 137
 
 – Einnahmenreduktionen
 
@@ -120,23 +119,7 @@ Gesamtausgaben 1)
 
 >
 
-4 423 820
-
-2
-
-612.21
-
-Massgebende Beträge gemäss der letzten Staatsrechnung – V
-
-Rechtsgrundlagen
-
-Satz
-
-Bezugsgrundlage
-
-Massgebende
-Beträge
-Fr.
+4 605 684
 
 Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte
 (Art. 134b)
@@ -148,14 +131,29 @@ Gesamtausgaben 1)
 
 >
 
-1 769 528
+1 842 273
 
 Gesetz vom 25. November 1994 über den Finanzhaushalt des Staates
-– Art. 30:
-Verpflichtungskredit
-für Investitionsausgaben, Ausgaben für
-Umbau und Renovierung sowie für
-Investitionsbeiträge
+
+2
+
+612.21
+
+Massgebende Beträge gemäss der letzen Staatsrechnung – V
+
+Rechtsgrundlagen
+
+Massgebende
+Beträge
+Fr.
+
+Satz
+
+Bezugsgrundlage
+
+– Art. 30: Verpflichtungskredit für Investitionsausgaben, Ausgaben für Umbau und
+Renovierung sowie
+für Investitionsbeiträge
 >⅛%
 
 Gesamtausgaben 1)
@@ -164,17 +162,17 @@ Gesamtausgaben 1)
 
 Gesamtaufwand 2)
 
-> 16 873 528
+> 17 727 009
 
-4 423 820
+4 605 684
 
-– Art. 43:
-finanzielle
-Befugnisse des
-Grossen Rates
- Erwerb und Veräusserung von
+– Art. 43: Befugnisse
+des Grossen Rates
+ Erwerb und
+Veräusserung von
 Vermögenswerten
-des Finanzvermögens
+des
+Finanzvermögens
 
 >½%
 
@@ -185,56 +183,51 @@ Befugnisse
 
 >
 
+ Erwerb und
+Veräusserung von
+Vermögenswerten
+des
+Finanzvermögens
+
 ½%
 
- 16 873 528
-
-674 941
-
-– Art. 44:
-finanzielle
-Befugnisse des
-Staatsrates
- Erwerb und Veräusserung von
-Vermögenswerten
-des Finanzvermögens
-
-Gesamtaufwand 2)
-
-3
-
-612.21
-
-Massgebende Beträge gemäss der letzten Staatsrechnung – V
-
-Rechtsgrundlagen
+ 17 727 009
 
  weitere finanzielle
 Befugnisse
 
-Satz
-
-Bezugsgrundlage
-
  0,2 ‰ Gesamtaufwand 2)
 
-Massgebende
-Beträge
-Fr.
+709 080
+
+– Art. 44: Befugnisse
+des Staatsrates
+
+Gesamtaufwand 2)
 
 
 
-674 941
+709 080
 
-1)
+1) Gesamtaufwand und -ausgaben 2016: Seite 3 der Sonderpublikation zur Staatsrechnung
 
-Gesamtaufwand und -ausgaben 2015: Seite 3 der Sonderpublikation zur Staatsrechnung
-2015 des Kantons Freiburg.
-2)
-Gesamtaufwand der Erfolgsrechnung 2015: Seite 3 der Sonderpublikation zur
-Staatsrechnung 2015 des Kantons Freiburg.
+2016 des Kantons Freiburg.
+der Erfolgsrechnung 2016:
+Staatsrechnung 2016 des Kantons Freiburg.
+
+2) Gesamtaufwand
+
+Seite
+
+3
+
+der
+
+Sonderpublikation
+
+zur
 
 Art. 3
-Diese Verordnung wird rückwirkend auf den 11. Mai 2016 in Kraft gesetzt.
+Diese Verordnung wird rückwirkend auf 17. Mai 2017 in Kraft gesetzt.
 
-4
+3
