@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/178007/fr"
+version: "2017-05-17"
+source: "https://www.lexfind.ch/tolv/178008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -324,8 +324,8 @@ affectées aux interventions décidées par ces services.(35)
 
 Chapitre II(35) Financement (fonds cantonal de renaturation)
 Art. 46(34) Principe
-1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé par le budget des grands travaux (loi sur la gestion administrative et financière de
-l’Etat de Genève, du 7 octobre 1993), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35)
+1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre
+2013(38), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35)
 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 Art. 47(21) Fonds cantonal de renaturation
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi
@@ -996,3 +996,5 @@ a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV 
 15.02.2014 15.02.2014
 37. n.t. : 63C/6
 15.10.2015 19.12.2015
+38. n.t. : rectification selon 7C/1, B 2 05 (46/1)
+17.05.2017 17.05.2017
