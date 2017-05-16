@@ -3,234 +3,236 @@ jurisdiction: "NE"
 number: "152.100.06"
 title: "Règlement d'organisation de la chancellerie d'État"
 lang: "fr"
-version: "2015-02-11"
-source: "https://www.lexfind.ch/tolv/52933/fr"
+version: "2017-05-17"
+source: "https://www.lexfind.ch/tolv/226007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9953"
 format: "pdf"
 ---
 
 152.100.06
-11
-février
-2015
+17
+mai
+2017
 
 Règlement
-d'organisation de la chancellerie d'Etat (RO-CHAN)
+d'organisation de la chancellerie d'État (RO-CHAN)
+
+État au
+17 mai 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
-(LCE), du 22 mars 19831);
+vu la loi sur l'organisation du Conseil d'État et de l'administration cantonale
+(LCE), du 22 mars 19831) ;
 vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 26 juillet 20132);
+chancellerie d'État, du 26 juillet 20132) ;
 sur la proposition de son président,
-arrête:
+arrête :
 
-Section 1: Dispositions générales
-Chancellerie d'Etat Article premier
+Section 1 : Dispositions générales
+Chancellerie d'État Article premier
+
+La chancellerie d'État remplit les fonctions d’état-major du
 
 1
 
-La chancellerie d'Etat remplit les fonctions de secrétariat du
-
-Conseil d'Etat.
+Conseil d'État.
 2
 
-Elle assume les tâches dévolues à l'Etat dans les domaines des droits
-politiques, des relations extérieures, des publications officielles, de
-l'information, des achats, de la logistique et des imprimés.
-Chancelier d'Etat
+Elle assume les tâches dévolues à l'État dans les domaines des droits
+politiques, des relations extérieures et de la communication, des publications
+officielles, des achats, de la logistique et des imprimés.
+Chancelière ou
+chancelier d'État
 
 Art. 2
 
 1
 
-Le chancelier d'Etat dirige la chancellerie d'Etat.
+La chancelière ou le chancelier d'État dirige la chancellerie d'État.
 
 2
 
-Il assume les fonctions de secrétaire du Conseil d'Etat.
+Elle ou il assume les fonctions de secrétaire du Conseil d'État.
 
 3
 
-Ses attributions sont fixées par la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale (LCE), du 22 mars 1983 et par la loi d'organisation
+Ses attributions sont fixées par la loi sur l'organisation du Conseil d'État et de
+l'administration cantonale (LCE), du 22 mars 1983, et par la loi d'organisation
 du Grand Conseil (OGC), du 30 octobre 20123).
-Vice-chancelier
+Vice-chancelière
+ou vice-chancelier
 
-Art. 3 Le vice-chancelier assure la suppléance du chancelier d'Etat.
+Art. 3 La vice-chancelière ou le vice-chancelier assure la suppléance de la
+chancelière ou du chancelier d'État.
 
-Organisation de la
-chancellerie d'Etat
+Organisation
 
-Art. 4 La chancellerie d'Etat comprend:
-a) l'office des relations extérieures et de la communication;
+Art. 4 La chancellerie d'État comprend les services suivants :
+a) la chancellerie ;
 b) le service d'achat, de logistique et des imprimés.
 
-Rencontre des
-entités
-
-Art. 5 1Le chancelier d'Etat rencontre régulièrement les chefs d'entités, sous
-forme de réunion générale ou individuelle.
+Rencontre avec le Art. 5 1La chancelière ou le chancelier d'État rencontre régulièrement les
+service d’achat, de chef-fe-s d’entités sous forme de réunion générale ou individuelle.
+logistique et des
 2
+imprimés
+La vice-chancelière ou le vice-chancelier participe à la réunion avec le service
 
-Le vice-chancelier participe à ces réunions et assure la liaison entre le
-chancelier d'Etat et les entités.
+d’achat, de logistique et des imprimés et assure la liaison entre la chancelière
+ou le chancelier d'État et le service.
 3
 
-Le secrétariat des rencontres est assuré par la chancellerie d'Etat.
+Le secrétariat des rencontres est assuré par la chancellerie.
 
-o
-
-FO 2015 N 6
-1)
-RSN 152.100
-2)
-RSN 152.100.0
-3)
-RSN 151.10
+FO 2017 No 20
+1) RSN 152.100
+2) RSN 152.100.0
+3) RSN 151.10
 
 1
 
 152.100.06
-Section 2: Chancellerie d'Etat
-Art. 6 La chancellerie d'Etat a notamment pour missions:
-a) la planification des travaux du Conseil d'Etat;
-b) la réception du courrier, son enregistrement et son attribution aux
-départements concernés;
-c) l'expédition des décisions et, le cas échéant, leur publication dans la Feuille
-officielle;
-d) la rédaction du protocole des séances du Conseil d'Etat et la mise à jour
-d'un recueil contenant les textes des décisions prises;
-e) l'archivage des pièces;
-f) la publication de la Feuille officielle;
-g) la préparation des budgets du Conseil d'Etat et de la chancellerie d'Etat,
-ainsi que le contrôle des procédures budgétaires pour le service d'achat, de
-logistique et des imprimés;
-h) la préparation des rapports de gestion du Conseil d'Etat et de la
-chancellerie d'Etat en collaboration avec l'office des relations extérieures et
-de la communication et le service d'achat, de logistique et des imprimés;
-i) la coordination des rapports de gestion des départements;
-j) la surveillance de l'application des dispositions ayant trait aux droits
-politiques;
-k) l'organisation des scrutins fédéraux et cantonaux;
-l) la gestion administrative liée au Guichet unique;
-m) les vérifications prévues par la législation sur les droits politiques et sur
+Séance de suivi
+stratégique
+
+Art. 6 1La chancelière ou le chancelier d’État organise une séance
+hebdomadaire de suivi stratégique des séances du Conseil d’État en vue
+d’assurer la cohérence transversale des activités intéressant l’ensemble des
+départements et la chancellerie d’État, dont notamment les relations
+extérieures et la communication de l’État.
+2
+
+La vice-chancelière ou le vice-chancelier ainsi que les secrétaires générales
+et secrétaires généraux des départements participent à cette séance.
+
+Section 2 : Chancellerie
+Missions
+
+Art. 7 La chancellerie a notamment pour missions :
+a) domaine des affaires du Conseil d’État :
+- la planification des travaux du Conseil d'État ;
+- la réception du courrier, son enregistrement et son attribution aux
+départements concernés ;
+- l'expédition des décisions et, le cas échéant, leur publication dans la
+Feuille officielle ;
+- la rédaction du protocole des séances du Conseil d'État et la mise à jour
+d'un recueil contenant les textes des décisions prises ;
+- l'archivage des pièces.
+b) domaine des droits politiques :
+- la surveillance de l'application des dispositions ayant trait aux droits
+politiques ;
+- l'organisation des scrutins fédéraux et cantonaux ;
+- la gestion du vote électronique, ainsi que des autres applications
+informatiques liées à l’organisation des scrutins fédéraux et cantonaux ;
+- les vérifications prévues par la législation sur les droits politiques et sur
 l'organisation du Grand Conseil en matière d'initiative et de motion
-populaires ainsi que de demande de référendum;
-n) la légalisation des signatures des officiers publics;
-o) la surveillance des traducteurs-jurés;
-p) la gestion du registre des partenariats enregistrés.
-Office des
-relations
-extérieures et de
-la communication
+populaires ainsi que de demande de référendum.
+c) domaine de l’administration, des ressources humaines et des finances :
+- la publication de la Feuille officielle ;
+- la préparation des rapports de gestion du Conseil d’État et de la
+chancellerie d'État, en collaboration avec le service d'achat, de logistique
+et des imprimés ;
+- la coordination
+départements ;
 
-Art. 7 L'office des relations extérieures et de la communication a notamment
-pour missions:
-a) l'élaboration et la mise en œuvre de concepts et stratégies de
-communication interne et externe, ainsi qu'en matière de politique
-extérieure;
-b) la coordination et la gestion de l'information émanant du Conseil d'Etat et
-des départements;
-c) la systématisation de la défense des intérêts du canton;
-d) l'organisation d'un système de veille au sein de l'administration cantonale et
-le développement de réseaux d'acteurs-clés;
-e) le conseil et le soutien technique au Conseil d'Etat, aux départements et
-aux services en matière de politique extérieure;
-f) le conseil et le soutien technique au Conseil d'Etat, aux départements et
-aux services en matière de communication, de rédaction et de diffusion des
+de
+
+l’élaboration
+
+des
+
+rapports
+
+de
+
+gestion
+
+des
+
+- la préparation des budgets de la chancellerie, ainsi que le contrôle des
+procédures budgétaires pour le service d'achat, de logistique et des
+imprimés ;
+- la gestion du registre des partenariats enregistrés.
 
 2
 
 152.100.06
-informations à la presse ainsi qu'en matière d'organisation des conférences
-de presse;
-g) la gestion des relations avec les médias;
-h) l'organisation d'événements du Conseil d'Etat en lien avec les activités de
-l'office;
-i) la mise à jour et la coordination du développement des sites Internet et
-Intranet de l'Etat;
-j) la coordination et la supervision de la publication d'informations, avec les
-unités dont elles émanent, sur les sites Internet et Intranet;
-k) la responsabilité de l'identité visuelle.
-Huissiers
+d) domaine de l’accueil aux usagères et usagers :
+- l’accueil des citoyennes et citoyens, touristes et autres personnes se
+rendant au Château ;
+- la gestion et le service des salles du Château ;
+- la gestion administrative liée au Guichet unique ;
+- la légalisation des signatures des officières et officiers publics.
+e) domaine des relations extérieures et de la communication :
+- l'élaboration, la mise en œuvre et le suivi des stratégies en matière de
+relations extérieures et de communication ;
+- la coordination et la gestion de l’information du Conseil d’État et des
+départements ;
+- la systématisation de la défense des intérêts du canton ;
+- l’organisation d’un système de veille des dossiers stratégiques ;
+- le développement et l’utilisation de canaux diversifiés (digitaux,
+traditionnels) pour la diffusion des messages de l’État ;
+- la production de publications médiatisées, l’animation de communautés
+et la publication de communications internes ;
+- l’organisation d’événements et de réceptions du Conseil d’État ;
+- la gestion des relations avec les médias ;
+- la responsabilité de l’identité visuelle.
 
-Art. 8
+Section 3 : Service d'achat, de logistique et des imprimés
+Missions
 
-1
-
-Les huissiers de la chancellerie d'Etat sont:
-
-a) l'huissier du Conseil d'Etat, qui est à disposition du Conseil d'Etat lors de
-ses séances, de même que lors des séances de commissions, et qui
-accompagne le Conseil d'Etat ou ses délégations dans les cérémonies
-officielles;
-b) l'huissier du Château et l'huissier-réceptionniste, qui sont responsables du
-service d'accueil.
-2
-
-Les huissiers se remplacent mutuellement et peuvent être chargés d'autres
-tâches.
-3
-
-Les huissiers revêtent la tenue conforme à leur activité et selon les directives
-qui leur sont données.
-
-Section 3: Service d'achat, de logistique et des imprimés
-Service d'achat,
-de logistique et
-des imprimés
-
-Art. 9 1Le service d'achat, de logistique et des imprimés a notamment pour
-missions:
-a) la mise en œuvre de la politique d'achat de l'Etat;
-b) la gestion des achats du matériel de bureau pour l'administration cantonale;
-c) la gestion de l'approvisionnement et la coordination de la distribution du
-matériel scolaire pour l'école obligatoire;
-d) la gestion du parc des machines de bureau et des appareils d'impression
-multifonctions;
-e) la préparation du budget du service;
-f) l'édition et la réalisation des documents administratifs;
-g) la conception et la distribution aux entités de l'administration cantonale de
-l'ensemble des documents nécessaires à leur fonctionnement et la
-réalisation des travaux pour les communes, les entités paraétatiques et les
-clients externes;
-h) la logistique du matériel des élections et des votations fédérales et
-cantonales;
-i) la réalisation de diverses missions de logistique pour l'administration
-cantonale;
-j) l'édition et la réalisation de divers manuels d'enseignement;
-
+Art. 8 1Le service d'achat, de logistique et des imprimés a notamment pour
+missions :
+a) domaine des achats :
+- la mise en œuvre de la politique d'achat de l'État ;
+- la supervision des impressions effectuées à l'extérieur pour le compte de
+l'État ;
+b) domaine de l’approvisionnement :
+- la gestion des achats du matériel de bureau pour l'administration
+cantonale ;
+- la gestion de l'approvisionnement et la coordination de la distribution du
+matériel scolaire pour l'école obligatoire ;
+- la gestion du parc des machines de bureau et des appareils d'impression
+multifonctions ;
+- la réalisation de diverses missions de logistique pour l'administration
+cantonale ;
+- la logistique du matériel des élections et des votations fédérales et
+cantonales.
+c) centre éditique de l’État de Neuchâtel :
+- la conception et la distribution aux entités de l'administration cantonale
+de l'ensemble des documents nécessaires à leur fonctionnement et la
 3
 
 152.100.06
-k) la supervision des impressions effectuées à l'extérieur pour le compte de
-l'Etat.
+réalisation des travaux pour les communes, les entités paraétatiques et
+les clients externes ;
+- l'édition et la réalisation des documents administratifs et de divers
+manuels d’enseignement.
 2
 
 La responsabilité pédagogique, financière et administrative pour le secteur du
 matériel scolaire relève du Département de l'éducation et de la famille.
 
-Section 4: Dispositions finales
+Section 4 : Dispositions finales
 Dispositions
 particulières
 
-Art. 10 La chancellerie d'Etat peut arrêter des dispositions particulières
+Art. 9 La chancellerie d'État peut arrêter des dispositions particulières
 concernant ses tâches et son organisation interne.
 
 Abrogation
 
-Art. 11 Le règlement d'organisation de la chancellerie d'Etat (RO-CHAN), du
-13 novembre 20134), est abrogé.
+Art. 10 Le règlement d'organisation de la chancellerie d'État (RO-CHAN), du
+11 février 20154), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 12
+Art. 11
 
 1
 
-L'entrée en vigueur est fixée au 1er mars 2015.
+Le présent règlement entre immédiatement en vigueur.
 
 2
 
@@ -241,4 +243,4 @@ neuchâteloise.
 
 4
 
-FO 2013 N° 46
+FO 2015 N° 6
