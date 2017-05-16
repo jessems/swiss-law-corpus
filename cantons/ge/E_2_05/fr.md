@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2017-02-10"
-source: "https://www.lexfind.ch/tolv/171600/fr"
+version: "2017-05-17"
+source: "https://www.lexfind.ch/tolv/171601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -457,7 +457,7 @@ Titre V Moyens financiers
 Art. 55 Inscription au budget de l’Etat
 1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat.
 2 Cette inscription est votée par le Grand Conseil dans le cadre et selon la procédure de l’approbation du budget de l’Etat, conformément à la loi sur la gestion administrative et
-financière de l’Etat de Genève, du 7 octobre 1993.
+financière de l’Etat, du 4 octobre 2013(29).
 Art. 56 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19).
@@ -1233,5 +1233,7 @@ n.t. : chap. III du titre III de la 1 re partie, 17/1c, 17/2, 18/2, 19, 22/2, 13
 a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 28. n. : (d. : 5/4 >> 5/5) 5/4, 144/10;
 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3
+29. n.t. : rectification selon 7C/1, B 2 05 (55/2)
 
 25.11.2016 28.01.2017
+17.05.2017 17.05.2017
