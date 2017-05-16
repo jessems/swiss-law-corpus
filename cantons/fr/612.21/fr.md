@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2016-05-11"
-source: "https://www.lexfind.ch/tolv/29713/fr"
+version: "2017-05-17"
+source: "https://www.lexfind.ch/tolv/29717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Ordonnance
-du 13 juin 2016
+du 19 juin 2017
 
 précisant certains montants liés aux derniers comptes de
 l’Etat
@@ -25,8 +25,8 @@ Vu l’article 134b de la loi du 6 avril 2001 sur l’exercice des droits
 politiques ;
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances
 de l’Etat ;
-Vu le décret du 11 mai 2016 relatif au compte d’Etat du canton de Fribourg
-pour l’année 2015 ;
+Vu le décret du 17 mai 2017 relatif au compte d’Etat du canton de Fribourg
+pour l’année 2016 ;
 Considérant :
 Tant la Constitution cantonale que les lois susmentionnées se réfèrent au
 total des dépenses ou des charges des comptes pour déclencher le
@@ -46,7 +46,7 @@ Arrête :
 
 612.21
 
-Montants liés aux derniers comptes de l'Etat – O
+Montants liés aux derniers comptes de l’Etat - O
 
 Art. 1
 Les comptes de référence pour le calcul des montants mentionnés à
@@ -54,8 +54,8 @@ l’article 2 sont les derniers comptes qu’a arrêtés le Grand Conseil avant
 l’adoption du projet de loi ou de décret par le Conseil d’Etat ou avant la
 décision du Conseil d’Etat.
 Art. 2
-Sur la base des comptes 2015 de l’Etat de Fribourg adoptés par le Grand
-Conseil le 11 mai 2016, les montants déterminants à prendre en
+Sur la base des comptes 2016 de l’Etat de Fribourg adoptés par le Grand
+Conseil le 17 mai 2017, les montants déterminants à prendre en
 considération sont les suivants :
 Bases légales
 
@@ -73,7 +73,7 @@ obligatoire
 
 >1%
 
-Total des dépenses 1) > 35 390 557
+Total des dépenses 1) > 36 845 474
 
 – referendum financier
 facultatif
@@ -82,7 +82,7 @@ facultatif
 
 Total des dépenses 1) >
 
-8 847 639
+9 211 369
 
 Loi du 6 septembre 2006 sur le Grand Conseil (art. 141)
 – dépenses uniques
@@ -91,7 +91,7 @@ Loi du 6 septembre 2006 sur le Grand Conseil (art. 141)
 
 Total des dépenses 1) >
 
-4 423 820
+4 605 684
 
 – dépenses périodiques
 
@@ -99,7 +99,7 @@ Total des dépenses 1) >
 
 Total des dépenses 1) >
 
-884 764
+921 137
 
 – diminution de
 recettes
@@ -108,7 +108,7 @@ recettes
 
 Total des dépenses 1) >
 
-4 423 820
+4 605 684
 
 Loi du 6 avril 2001 sur l’exercice des droits politiques (art. 134b)
 – crédits d’étude
@@ -117,13 +117,13 @@ Loi du 6 avril 2001 sur l’exercice des droits politiques (art. 134b)
 
 Total des dépenses 1) >
 
-1 769 528
+1 842 273
 
 2
 
 612.21
 
-Montants liés aux derniers comptes de l'Etat – O
+Montants liés aux derniers comptes de l’Etat - O
 
 Bases légales
 
@@ -136,21 +136,15 @@ déterminants
 Fr.
 
 Loi du 25 novembre 1994 sur les finances de l’Etat
-– art. 30 :
-crédit d’engagement
-pour dépenses
-d’investissements, de
-transformation et de
-rénovation et pour les
-subventions d’investissements
+– art. 30 : crédit d’engagement pour dépenses d’investissements, de transformation et de rénovation
+et pour les subventions d’investissements
 >⅛%
 
 Total des dépenses 1) >
 
-4 423 820
+4 605 684
 
-– art. 43 :
-compétences
+– art. 43 : compétences
 financières du Grand
 Conseil
  achat et aliénation
@@ -172,7 +166,7 @@ financier
 
 ½%
 
- 16 873 528
+ 17 727 009
 
  autres compétences
 financières
@@ -181,11 +175,10 @@ financières
 
 Total des charges 2)
 
-> 16 873 528
-674 941
+> 17 727 009
+709 080
 
-– art. 44 :
-compétences
+– art. 44 : compétences
 financières du
 Conseil d’Etat
 
@@ -193,23 +186,16 @@ Total des charges 2)
 
 
 
-674 941
+709 080
 
-1)
+1) Total des charges et dépenses 2016 : page 2 du fascicule des comptes de l’Etat de Fribourg
 
-Total des charges et dépenses 2015 : page 2 du fascicule des comptes de l’Etat de Fribourg
-2015.
-2)
-Total des charges du compte de résultat 2015 : page 2 du fascicule des comptes de l’Etat de
-Fribourg 2015.
+2016.
+2) Total des charges du compte de résultat 2016 : page 2 du fascicule des comptes de l’Etat de
 
-3
-
-Montants liés aux derniers comptes de l'Etat – O
-
-612.21
+Fribourg 2016.
 
 Art. 3
-Cette ordonnance entre en vigueur avec effet rétroactif au 11 mai 2016.
+Cette ordonnance entre en vigueur avec effet rétroactif au 17 mai 2017.
 
-4
+3
