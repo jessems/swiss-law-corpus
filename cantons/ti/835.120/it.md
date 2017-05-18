@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "835.120"
 title: "Decreto esecutivo che stabilisce le indennità ai corpi pompieri"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/113624/it"
+version: "2017-05-19"
+source: "https://www.lexfind.ch/tolv/113632/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20967"
 format: "pdf"
 ---
 
-9.2.2.1.2
+835.120
+
 Decreto esecutivo
 che stabilisce le indennità ai corpi pompieri
 (del 21 dicembre 1994)
@@ -20,73 +21,68 @@ della lotta contro gli incendi, gli inquinamenti ed i danni della natura 7 april
 legge federale del 24 gennaio 1991 sulla protezione delle acque (LalPac), la legge
 d’applicazione del 2 aprile 1975 della legge federale contro l’inquinamento delle acque e il
 regolamento del 14 marzo 1995 sull’organizzazione dei preparativi, dell’allarme e dell’intervento
-1
-in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato,
+in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato,1
 decreta:
-Corsi di istruzione e ispezioni:
-2
-1I membri del corpo pompieri che partecipano ai corsi di istruzione federali,
-Art. 1
-cantonali, regionali e comunali hanno diritto alle seguenti diarie e indennità:
+Corsi di istruzione e ispezioni
+Art. 12
 a) diaria
+1I membri del corpo pompieri che partecipano ai corsi di istruzione federali, cantonali e regionali
+hanno diritto alle seguenti diarie e indennità:
 a) fr. 335.– ai comandanti dei corsi;
 b) fr. 267.– agli istruttori federali e cantonali designati, ai partecipanti ai corsi federali, agli
 ispettori dei corsi cantonali e federali designati dalla FCTCP, agli ispettori di zona designati;
 c) fr. 216.– ai contabili, ai responsabili del materiale e della logistica;
 d) fr. 148.– alle reclute pompieri, ai pompieri ed al personale ausiliario;
-e) fr. 57.– al giorno di supplemento a tutti i partecipanti ai corsi cantonali, regionali e
-comunali che si svolgono nei giorni lavorativi.
-2Quando la prestazione è limitata a mezza giornata (almeno 4 ore) la diaria è ridotta della metà.
+e) fr. 57.– al giorno di supplemento a tutti i partecipanti ai corsi cantonali, regionali che si
+svolgono nei giorni lavorativi.
+2Per i corsi di istruzione comunali è riconosciuto un indennizzo forfettario di fr. 148.- applicato
+sull’effettivo dei membri del corpo pompieri designati per lo svolgimento della specifica
+formazione interna.
+3Quando la prestazione è limitata a mezza giornata (almeno 4 ore) la diaria è ridotta della metà.
 b) altre spese
-3Per il pranzo e la sussistenza intermedia durante i corsi cantonali, regionali e interni, viene
-riconosciuta un’indennità di fr. 41.– al giorno per partecipante; per i corsi della durata uguale o
-superiore a 3 giorni un ulteriore indennità di fr. 21.– per partecipante per la cena o aperitivo di
-chiusura del corso.
-4Sono inoltre riconosciute al corpo pompieri, sedi dei corsi, le spese per l’acquisto di piccolo
-materiale vario, uso attrezzature, uso veicoli, ripristino materiale, ecc., necessari per l’istruzione,
-versando un’indennità forfetaria di fr. 227.– per giorno di corso; sono riservati casi speciali
-preventivamente discussi e autorizzati dai Dipartimenti competenti.
+4Per il pranzo e la sussistenza intermedia durante i corsi cantonali e regionali viene riconosciuta
+un’indennità di fr. 41.– al giorno per partecipante; per i corsi della durata uguale o superiore a 3
+giorni un’ulteriore indennità di fr. 21.– per partecipante per la cena o aperitivo di chiusura del
+corso.
+5Sono inoltre riconosciute al corpo pompieri, sedi dei corsi, le spese effettive per l’acquisto di
+piccolo materiale vario, uso attrezzature, uso veicoli, ripristino materiale ecc., necessari per
+l’istruzione.
 c) trasferte
-5Per il rimborso di tutte le altre spese di trasferta, non definite nel presente Decreto, sono
-riconosciute le indennità previste dal Regolamento concernente le indennità ai dipendenti dello
-Stato del 5 febbraio 1997; per la sussistenza vengono versate le indennità previste dal
-Regolamento concernente le indennità ai dipendenti dello Stato e agli altri rappresentanti in
-organi cantonali del 5 febbraio 1997.
+6Per il rimborso di tutte le altre spese di trasferta, non definite nel presente decreto, sono
+riconosciute le indennità previste dal regolamento concernente le indennità ai dipendenti dello
+Stato del 27 settembre 2011.
 Interventi
-3
-1Le prestazioni dei membri dei corpi pompieri per lo spegnimento di incendi,
-Art. 2
-allagamenti, incidenti, sinistri vari e per l’intervento in caso di inquinamento per fuoriuscita di
-liquidi nocivi o prevenzione sono retribuite con il soldo seguente:
-
-1
 
 Ingresso modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedente modifica:
 BU 2003, 328.
-2
-Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedenti modifiche: BU
-2003, 328; BU 2008, 235.
+2 Art. modificato dal DE 16.5.2017; in vigore dal 19.5.2017 - BU 2017, 135; precedenti modifiche: BU
+2003, 328; BU 2008, 235; BU 2008, 679.
+1
 
-4
+1
 
-fr. 84.–
-all’ora agli ufficiali con il grado di tenente colonnello;
-5
-fr. 81.–
-all’ora agli ufficiali con il grado di maggiore;
-6
-fr. 77.–
-all’ora agli ufficiali con il grado di capitano, I ten, tenente e quartiermastro;
-fr. 42.–
+835.120
+1Le prestazioni dei membri dei corpi pompieri per lo spegnimento di incendi,
+Art. 23
+allagamenti, incidenti, sinistri vari e per l’intervento in caso di inquinamento per fuoriuscita di
+liquidi nocivi o prevenzione sono retribuite con il soldo seguente:
+a) fr. 84.–
+all’ora agli ufficiali con il grado di tenente colonnello;4
+b) fr. 81.–
+all’ora agli ufficiali con il grado di maggiore;5
+c) fr. 77.–
+all’ora agli ufficiali con il grado di capitano, I ten, tenente e quartiermastro;6
+d) fr. 42.–
 all’ora ai suff;
-fr. 35.–
+e) fr. 35.–
 all’ora agli appuntati;
-fr. 32.–
+f) fr. 32.–
 all’ora ai pompieri;
-fr. 19.–
+g) fr. 19.–
 per ogni intervento per la stesura del relativo rapporto;
-fr. 22.–
+h) fr. 22.–
 all’ora di supplemento ai suff e appuntati in caso di comando negli interventi;
+i)
 fr. 3.50 all’ora indistintamente per l’uso delle proprie calzature nella lotta contro gli
 incendi di bosco.
 2Per gli interventi dalle ore 20.00 alle ore 06.00 è assegnato un supplemento di fr. 18.– all’ora.
@@ -104,15 +100,6 @@ per ogni intervento dopo le 18.30 (comprese), se la partenza non avviene dopo le
 6Per la colazione fr. 10.– per ogni intervento dopo le 06.00 (comprese), se la partenza non
 avviene dopo le 07.30.
 7Inoltre per ogni intervento tra le ore 24.00 e le 05.00 (comprese) fr. 18.–.
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
 
 Uso automezzi e attrezzature
 1Per l’utilizzazione degli automezzi e delle attrezzature in dotazione ai corpi pompieri
@@ -141,31 +128,25 @@ per ricarica di una bombola di aria compressa;
 l)
 fr. 20.–
 per ricarica di ogni estintore;
-7
 m) fr. 16.–
-per tubo, per la riparazione e l’adattamento del raccordo.
+per tubo, per la riparazione e l’adattamento del raccordo.7
 2Per quanto non previsto dal seguente decreto, per prestazioni speciali, valgono le tariffe
 riconosciute dalla Società svizzera impresari costruttori, Sezione Ticino.
 Manutenzione automezzi e
-attrezzature antincendio
-a) per incendi
-
-3
-
 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedenti modifiche: BU
 2003, 328; BU 2008, 235.
-4
-Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
-5
-Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
-6
-Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
-7
-Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+4 Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
+5 Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
+6 Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
+7 Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+3
 
-8
+2
 
-Art. 4
+835.120
+attrezzature antincendio
+a) per incendi
+Art. 48
 Per la manutenzione del perfetto stato d’esercizio degli automezzi e delle
 attrezzature di proprietà del Fondo Incendi in dotazione ai Corpi, vengono versate al Comune,
 al Corpo o al Consorzio, alla fine di ogni anno, le seguenti indennità:
@@ -188,9 +169,8 @@ manutenzione degli autoveicoli, delle attrezzature ed alla garanzia del servizio
 caso d’inquinamento.
 Riparazione e controlli
 a) riparazioni
-9
 1Le riparazioni dei meccanici cantonali, operanti presso l’officina del corpo pompieri
-Art. 6
+Art. 69
 di Lugano, per le riparazioni dei veicoli, aggregati e attrezzi in dotazione ai corpi pompieri, sono
 retribuite in ragione di fr. 58.– all’ora (uso dell’Officina e piccolo materiale compreso); la
 fatturazione delle prestazioni deve avvenire sulla base di cartelle di lavoro, da allegare alla
@@ -216,17 +196,16 @@ Adeguamento delle indennità
 Art. 7
 stabilizzate ai punti 105 dell’indice nazionale dei prezzi al consumo; il Dipartimento delle finanze
 e dell’economia d’intesa con il Dipartimento del territorio è autorizzato ad adeguarle ogni
-10
-qualvolta l’aumento dell’indice sarà stato di almeno il 10%.
-
-8
-
+qualvolta l’aumento dell’indice sarà stato di almeno il 10%.10
 Art. modificato dal DE 19.11.2003; in vigore dal 1.1.2004 - BU 2003, 328.
 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
-10
-Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+10 Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+8
 9
 
+3
+
+835.120
 2Il Dipartimento delle finanze e dell’economia d’intesa con il Dipartimento del territorio, è pure
 
 autorizzato ad adeguare le indennità per l’uso dei mezzi meccanici in base al costo del
@@ -239,5 +218,6 @@ Art. 9
 Il presente decreto, che abroga quello del 12 dicembre 1990, è pubblicato nel
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore con
 effetto 1° gennaio 1995.
-
 Pubblicato nel BU 1994, 654.
+
+4
