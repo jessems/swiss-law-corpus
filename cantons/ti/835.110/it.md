@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "835.110"
 title: "Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura"
 lang: "it"
-version: "2015-04-17"
-source: "https://www.lexfind.ch/tolv/102546/it"
+version: "2017-05-19"
+source: "https://www.lexfind.ch/tolv/102553/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19857"
 format: "pdf"
 ---
 
-9.2.2.1.1
+835.110
+
 Regolamento
 sull’organizzazione della lotta contro gli incendi,
 gli inquinamenti ed i danni della natura
@@ -17,7 +18,7 @@ gli inquinamenti ed i danni della natura
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE DEL TICINO
 vista la Legge sull’organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della
-natura del 5 febbraio 1996
+natura del 5 febbraio 1996;
 decreta:
 CAPITOLO I
 Disposizioni generali
@@ -29,8 +30,7 @@ della legge e quelle specifiche attinenti alla lotta contro gli incendi;
 b) al Dipartimento del territorio per le questioni attinenti alla lotta contro gli inquinamenti, agli
 interventi in caso di incidente chimico, nonché alla lotta contro gli incendi di bosco, ad
 eccezione della procedura di recupero delle spese di spegnimento di quest’ultimi, affidata ai
-1
-servizi di cui all’art. 25 del presente regolamento.
+servizi di cui all’art. 25 del presente regolamento.1
 Commissione consultiva
 1Il Dipartimento delle finanze e dell’economia è assistito nell’esecuzione dei compiti
 Art. 2
@@ -61,14 +61,16 @@ Competenza
 1La ratifica dell’istituzione, la classificazione e lo scioglimento dei corpi pompieri è
 Art. 5
 decisa dal Dipartimento delle finanze e dell’economia, su proposta dei Comuni interessati e sentito
-il parere della Federazione Cantonale Ticinese dei Corpi Pompieri. Il Dipartimento dispone di
-facoltà autonoma di proposta.
+
 1
 
 Lett. modificata dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
+1
 
+835.110
+il parere della Federazione Cantonale Ticinese dei Corpi Pompieri. Il Dipartimento dispone di
+facoltà autonoma di proposta.
 2La competenza in materia di multe e in materia di ricorso sulle decisioni di recupero delle spese
-
 di intervento prese dagli uffici cantonali sono di competenza del Consiglio di Stato.
 Strutture
 a) Categorie
@@ -118,9 +120,8 @@ c) Comprensorio
 Il Consiglio di Stato, con Decreto Esecutivo, stabilisce secondo le necessità il comprensorio
 d’intervento dei corpi pompieri. I comprensori possono mutare nel tempo.
 d) Organico e quadri
-2
 1Le categorie e le sezioni sono così composte:
-Art. 8
+Art. 82
 1
 Categoria A (Centro di soccorso cantonale)
 a) Organico:
@@ -128,12 +129,15 @@ a) Organico:
 b) Quadri e militi:
 – un comandante
 – un vicecomandante
-– un ufficiale chimico del Centro di soccorso chimico
-– un ufficiale specialista
+2
+
 2
 
 Art. modificato dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 386.
 
+835.110
+– un ufficiale chimico del Centro di soccorso chimico
+– un ufficiale specialista
 – un ufficiale capo dell’istruzione
 – un ufficiale ogni 20 militi
 – un ufficiale quartiermastro
@@ -196,12 +200,13 @@ funzione sono definiti nel documento «Nuova definizione dei gradi di funzione n
 della FCTCP».
 3L’istruzione per l’acquisizione dei gradi è regolata nel documento «Direttive permanenti per la
 formazione dei pompieri ticinesi» e dal relativo quadro legislativo.
-Gradi
 
 3
 
-Art. 8a
-I gradi ufficialmente riconosciuti nei pompieri ticinesi sono i seguenti (grado,
+835.110
+
+Gradi
+Art. 8a3 I gradi ufficialmente riconosciuti nei pompieri ticinesi sono i seguenti (grado,
 abbreviazione, funzione):
 –
 tenente colonnello, ten col, comandante nei corpi pompieri (CP) cat. A;
@@ -254,32 +259,37 @@ Cantonale Ticinese dei Corpi Pompieri e ratificato dal Dipartimento delle finanz
 reclute entro un termine di tre anni dal reclutamento stesso.
 3Le dimissioni e le destituzioni devono essere segnalate all’Ufficio della difesa contro gli incendi.
 Contro la decisione di destituzione è data facoltà di ricorso al Consiglio di Stato entro il termine di
-4
-30 giorni dalla notifica.
+30 giorni dalla notifica.4
 4Il grado di appuntato può essere conferito ai pompieri particolarmente meritevoli. Il numero degli
 appuntati non può essere superiore a quello dei sottufficiali.
 Limiti di età
-1Possono far parte dei corpi pompieri uomini e donne di età fra i 18 e i 60 anni
-Art. 10
-dichiarati idonei dal Medico Cantonale.
-2Nei corpi pompieri possono entrare persone che abbiano un’età dai 18 ai 35 anni, dichiarati
-idonei dal Medico Cantonale.
-3Sono riservate eccezioni in favore di militi attivi occupati almeno a metà tempo nei corpi pompieri
-in qualità di dipendenti comunali.
-Criteri di idoneità
-1I militi dai 50 ai 60 anni devono inoltre venire sottoposti ogni 2 anni ad una visita
-Art. 11
-medica di controllo, che attesti l’idoneità a svolgere il servizio nei corpi pompieri.
-2Il Comandante può ordinare in ogni tempo una visita di controllo indipendentemente dall’età del
-milite.
-3Sono riservate le disposizioni particolari emanate dall’Ufficio della difesa contro gli incendi per i
-portatori di apparecchi per la protezione della respirazione.
+Art. 105 1Possono far parte dei corpi pompieri uomini e donne a partire dai 18 anni fino ai 60
+anni di età (salvo le eccezioni previste al capoverso 3), idonei al servizio secondo le disposizioni
+mediche e le prescrizioni vigenti in materia.
+2Nei corpi pompieri possono entrare persone che abbiano un’età dai 18 ai 40 anni, idonei al
+servizio secondo le disposizioni mediche e le prescrizioni vigenti in materia.
+3Il comune, sentito il parere del Comandante, può mantenere in servizio oltre i 60 anni di età e fino
+all’età di pensionamento, dei militi con funzioni particolari (ufficiali, istruttori, autisti, specialisti) e
+militi portatori di apparecchi per la protezione della respirazione, dopo una valutazione medica
+individualizzata nel rispetto delle disposizioni e delle prescrizioni vigenti in materia.
+Art. introdotto dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 386.
+Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
+5 Art. modificato dal R 17.5.2017; in vigore dal 19.5.2017 - BU 2017, 136.
 3
 4
 
-Art. introdotto dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 386.
-Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 120.
+4
 
+835.110
+
+Criteri di idoneità
+Art. 116 1A partire dai 50 anni, i militi devono venire sottoposti ad una visita medica di controllo,
+secondo le disposizioni mediche e le prescrizioni vigenti in materia, che attesti l’idoneità a svolgere
+il servizio nei corpi pompieri.
+2Il Comandante può ordinare in ogni tempo una visita di controllo indipendentemente dall’età e
+dalla funzione del milite.
+3Sono riservate le disposizioni particolari emanate dall’Ufficio della difesa contro gli incendi per i
+portatori di apparecchi per la protezione della respirazione.
 Specialisti tecnici
 Art. 12
 I Dipartimenti competenti assicurano ai singoli corpi pompieri la collaborazione di
@@ -325,6 +335,13 @@ efficiente il corpo.
 2I Comandanti dei centri di soccorso cantonali prevedono e organizzano esercitazioni combinate
 con gli altri corpi pompieri e con le altre organizzazioni di soccorso attive nel rispettivo
 comprensorio.
+
+6
+
+Art. modificato dal R 17.5.2017; in vigore dal 19.5.2017 - BU 2017, 136.
+5
+
+835.110
 CAPITOLO V
 Equipaggiamento e infrastrutture
 Equipaggiamento e materiale
@@ -339,7 +356,6 @@ Cantone o in caso di messa fuori servizio.
 3L’utilizzazione dell’equipaggiamento, del materiale, delle attrezzature e dei veicoli per scopi
 estranei al servizio pompieri è vietata. I Dipartimenti competenti decidono le deroghe, in casi
 motivati.
-
 b) Manutenzione
 1I Comuni, per il tramite dei loro corpi pompieri e di specialisti da loro designati, sono
 Art. 18
@@ -369,11 +385,8 @@ quando le esigenze lo giustificano.
 e il risarcimento di eventuali danni sono a carico dei Dipartimenti competenti e vengono
 conteggiati nelle spese di intervento.
 e) Equipaggiamento, materiale, attrezzature
-5
-e veicoli comunali
-6
-1Il Comune, con l’accordo dei Dipartimenti competenti e sentita la Federazione
-Art. 21
+e veicoli comunali7
+Art. 218 1Il Comune, con l’accordo dei Dipartimenti competenti e sentita la Federazione
 cantonale ticinese dei corpi pompieri, può dotare il corpo pompieri di equipaggiamento, materiale e
 veicoli supplementari. La proprietà resta del Comune che si assume ogni onere e responsabilità
 derivanti dalla manutenzione e dall’uso.
@@ -382,15 +395,26 @@ categoria tramite l’acquisizione in forma privata, comunale o regionale di mat
 equipaggiamento e di mezzi non contemplati nella propria dotazione standard per l’esecuzione dei
 compiti di legge.
 f) Elicotteri
+
+7
+8
+
+6
+
+Nota marginale modificata dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
+
+835.110
 Art. 22
 Il Dipartimento del territorio stipula le convenzioni necessarie con l’esercito e con le
 compagnie private di elicotteri ed emana le necessarie direttive tecniche per disciplinare l’uso di
 elicotteri nella lotta contro gli incendi, gli inquinamenti ed i danni della natura.
+
 g) Rete idrica e idranti
 Art. 23
 I comuni devono predisporre, sul proprio territorio, un’adeguata rete di idranti e di
 captazioni d’acqua nonché di riserve d’acqua, secondo le direttive dei Dipartimenti competenti.
-CAPITOLO VI
+CAPITOLO VL
 Finanziamento
 Finanziamento
 a) Principio
@@ -399,20 +423,10 @@ Art. 24
 dello Stato.
 2Lo Stato garantisce inoltre gli oneri relativi agli interventi richiesti nell’ambito degli interventi retti
 dalla Legge sullo stato di necessità, riservata la facoltà di recupero delle spese.
-
-5
-6
-
-Nota marginale modificata dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
-Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
-
 3Lo Stato rimborsa integralmente ai singoli corpi pompieri i costi relativi agli interventi di lotta
-
 contro gli incendi di bosco e in caso di inquinamenti e incidenti chimici.
 b) Recupero
-7
-1I Dipartimenti competenti procedono, nei limiti stabiliti dalla legge, all’allestimento della
-Art. 25
+Art. 259 1I Dipartimenti competenti procedono, nei limiti stabiliti dalla legge, all’allestimento della
 casistica per la quale è previsto il recupero delle spese. Per le spese derivanti da interventi in caso
 di inquinamenti da idrocarburi e da sostanze chimiche o tossiche valgono inoltre le disposizioni
 delle legislazioni speciali.
@@ -448,8 +462,16 @@ contro gli infortuni e le malattie contratte in servizio, di protezione e di ass
 autisti, di responsabilità civile per i corpi e per i veicoli. Resta riservato ai Dipartimenti competenti
 ogni diritto di regresso in caso di colpa grave.
 2I premi sono a carico dei Dipartimenti competenti.
+9
+
+Art. modificato dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
+7
+
+835.110
+
 CAPITOLO VII
 Norme finali
+
 Norma abrogativa
 Art. 31
 Il Presente Regolamento abroga il Regolamento sulla polizia del fuoco del 4 luglio
@@ -464,13 +486,10 @@ Regolamento è subordinata al preavviso degli Ispettori di zona, della Federazio
 Ticinese dei Corpi Pompieri e della Commissione consultiva del Fondo Incendi e dev’essere
 attuata entro due anni dall’entrata in vigore del presente Regolamento.
 Entrata in vigore
-
-7
-
-Art. modificato dal R 5.8.1998; in vigore dall'11.8.1998 - BU 1998, 268.
-
 Art. 33
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra in vigore retroattivamente al 1 gennaio 1998.
 
 Pubblicato nel BU 1998, 103.
+
+8
