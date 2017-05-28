@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-04-11"
-source: "https://www.lexfind.ch/tolv/68488/de"
+version: "2017-05-29"
+source: "https://www.lexfind.ch/tolv/68489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement
 über die Anerkennung von
 Ausbildungsabschlüssen *
-vom 11. Dezember 2007 (Stand 11. April 2014)
+vom 11. Dezember 2007 (Stand 29. Mai 2017)
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 in Ausführung von Artikel 9 Absatz 2 der Interkantonalen Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar
@@ -57,9 +57,10 @@ c. * Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und O
 d. * Verordnung der GDK über die Anerkennung und Nachprüfung von
 ausländischen Berufsqualifikationen in Osteopathie vom 22. November 2012;
 e. * Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom
-7. März 2013;
+7. März 2013 und Änderung vom 2. Juni 20163);
 f. * Reglements der GDK über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen vom 14. Februar 2008,
-mit Änderung vom 10. April 2014.
+mit Änderung vom 10. April 2014;
+g. * Verordnung zum Register über die Gesundheitsfachpersonen NAREG (NAREG-VO) vom 22. Oktober 20154).
 Art. 3
 
 Verordnungen und Reglemente SRK
@@ -80,8 +81,22 @@ Einsichtnahme und Bezug
 
 1
 
-Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)3) bzw. bei der Schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheits-direktorenkonferenz, GDK)4) eingesehen und bezogen werden.
+Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)5) bzw. bei der Schweizerischen Konferenz der
+kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheits-direktorenkonferenz, GDK)6) eingesehen und bezogen werden.
+
+3)
+4)
+5)
+6)
+
+2
+
+In Kaft getreten am 2. Juni 2016
+In Kraft getreten am 1. Januar 2017
+www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
+www.gdk-cds.ch
+
+410.411
 Art. 5
 
 Inkrafttreten
@@ -89,18 +104,8 @@ Inkrafttreten
 1
 
 Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom 26.
-August 20035). Das Inkrafttreten der einzelnen Verordnungen und Reglemente richtet sich nach den in den Erlassen angegebenen Zeitpunkten.
-3)
-4)
-5)
+August 20037). Das Inkrafttreten der einzelnen Verordnungen und Reglemente richtet sich nach den in den Erlassen angegebenen Zeitpunkten.
 
-2
-
-www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
-www.gdk-cds.ch
-OGS 2003, 29
-
-410.411
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2007, 92
 geändert durch
@@ -123,8 +128,12 @@ geändert durch
 2013 (OGS 2013, 5),
 - Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013,
 10),
-- Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15)
+- Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15),
+- Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31)
 
+7)
+
+OGS 2003, 29
 3
 
 410.411
@@ -156,6 +165,9 @@ Fundstelle
 19.03.2013
 19.03.2013
 11.04.2014
+29.05.2017
+29.05.2017
+29.05.2017
 
 11.12.2007
 01.08.2008
@@ -173,6 +185,9 @@ Fundstelle
 19.03.2013
 19.03.2013
 11.04.2014
+29.05.2017
+29.05.2017
+29.05.2017
 
 Erlass
 Art. 1 Abs. 1
@@ -190,6 +205,9 @@ Art. 2 Abs. 1, c.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1, e.
 Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, e.
+Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, g.
 
 Erstfassung
 geändert
@@ -206,6 +224,9 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 
 OGS 2007, 92
@@ -224,6 +245,9 @@ OGS 2013, 10
 OGS 2013, 10
 OGS 2013, 10
 OGS 2014, 15
+OGS 2017, 31
+OGS 2017, 31
+OGS 2017, 31
 
 4
 
@@ -255,7 +279,10 @@ Art. 2 Abs. 1, c.
 Art. 2 Abs. 1, c.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1, e.
+Art. 2 Abs. 1, e.
 Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, g.
 
 11.12.2007
 19.03.2013
@@ -272,7 +299,10 @@ Art. 2 Abs. 1, f.
 19.03.2013
 19.03.2013
 19.03.2013
+29.05.2017
 11.04.2014
+29.05.2017
+29.05.2017
 
 11.12.2007
 19.03.2013
@@ -289,7 +319,10 @@ Art. 2 Abs. 1, f.
 19.03.2013
 19.03.2013
 19.03.2013
+29.05.2017
 11.04.2014
+29.05.2017
+29.05.2017
 
 Erstfassung
 geändert
@@ -306,6 +339,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 
 OGS 2007, 92
@@ -323,6 +359,9 @@ OGS 2013, 5
 OGS 2013, 10
 OGS 2013, 10
 OGS 2013, 10
+OGS 2017, 31
 OGS 2014, 15
+OGS 2017, 31
+OGS 2017, 31
 
 5
