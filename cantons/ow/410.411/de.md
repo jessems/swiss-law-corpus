@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-04-11"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/863/show_as_json"
+version: "2017-05-29"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/1235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Anerkennung von Ausbildungsabschlüssen \*
 
-vom 11.12.2007 (Stand 11.04.2014)
+vom 11.12.2007 (Stand 29.05.2017)
 
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 
@@ -35,8 +35,9 @@ beschliesst:
 - b. Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter Gesundheit vom 6. Juni 2002;
 - c. \* Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz vom 23. November 2006, mit Änderungen vom 25. Oktober 2007, 6. November 2008 und 22. November 2012;
 - d. \* Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie vom 22. November 2012;
-- e. \* Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom 7. März 2013;
-- f. \* Reglements der GDK über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen vom 14. Februar 2008, mit Änderung vom 10. April 2014.
+- e. \* Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom 7. März 2013 und Änderung vom 2. Juni 2016[^3];
+- f. \* Reglements der GDK über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen vom 14. Februar 2008, mit Änderung vom 10. April 2014;
+- g. \* Verordnung zum Register über die Gesundheitsfachpersonen NAREG (NAREG-VO) vom 22. Oktober 2015[^4].
 
 ###### Art. 3 Verordnungen und Reglemente SRK
 
@@ -48,11 +49,11 @@ beschliesst:
 
 ###### Art. 4 Einsichtnahme und Bezug
 
-<sup>1</sup> Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^3] bzw. bei der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheits-direktorenkonferenz, GDK)[^4] eingesehen und bezogen werden.
+<sup>1</sup> Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^5] bzw. bei der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheits-direktorenkonferenz, GDK)[^6] eingesehen und bezogen werden.
 
 ###### Art. 5 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom 26. August 2003[^5]. Das Inkrafttreten der einzelnen Verordnungen und Reglemente richtet sich nach den in den Erlassen angegebenen Zeitpunkten.
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom 26. August 2003[^7]. Das Inkrafttreten der einzelnen Verordnungen und Reglemente richtet sich nach den in den Erlassen angegebenen Zeitpunkten.
 
 **Informationen zum Erlass**
 
@@ -71,7 +72,8 @@ geändert durch
 - Nachtrag vom 5. Dezember 2012, in Kraft seit 5. Dezember 2012 (OGS 2012, 68),
 - Nachtrag vom 31. Januar 2013, in Kraft rückwirkend seit 24. Januar 2013 (OGS 2013, 5),
 - Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013, 10),
-- Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15)
+- Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15),
+- Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31)
 
 OGS 2007, 92
 
@@ -95,6 +97,9 @@ OGS 2007, 92
 | 19.03.2013 | 19.03.2013 | Art. 2 Abs. 1, d. | geändert | OGS 2013, 10 |
 | 19.03.2013 | 19.03.2013 | Art. 2 Abs. 1, e. | eingefügt | OGS 2013, 10 |
 | 11.04.2014 | 11.04.2014 | Art. 2 Abs. 1, f. | eingefügt | OGS 2014, 15 |
+| 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, e. | geändert | OGS 2017, 31 |
+| 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, f. | geändert | OGS 2017, 31 |
+| 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, g. | eingefügt | OGS 2017, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -115,10 +120,15 @@ OGS 2007, 92
 | Art. 2 Abs. 1, c. | 19.03.2013 | 19.03.2013 | geändert | OGS 2013, 10 |
 | Art. 2 Abs. 1, d. | 19.03.2013 | 19.03.2013 | geändert | OGS 2013, 10 |
 | Art. 2 Abs. 1, e. | 19.03.2013 | 19.03.2013 | eingefügt | OGS 2013, 10 |
+| Art. 2 Abs. 1, e. | 29.05.2017 | 29.05.2017 | geändert | OGS 2017, 31 |
 | Art. 2 Abs. 1, f. | 11.04.2014 | 11.04.2014 | eingefügt | OGS 2014, 15 |
+| Art. 2 Abs. 1, f. | 29.05.2017 | 29.05.2017 | geändert | OGS 2017, 31 |
+| Art. 2 Abs. 1, g. | 29.05.2017 | 29.05.2017 | eingefügt | OGS 2017, 31 |
 
 [^1]: GDB 410.4
 [^2]: GDB 131.1
-[^3]: www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
-[^4]: www.gdk-cds.ch
-[^5]: OGS 2003, 29
+[^3]: In Kaft getreten am 2. Juni 2016
+[^4]: In Kraft getreten am 1. Januar 2017
+[^5]: www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
+[^6]: www.gdk-cds.ch
+[^7]: OGS 2003, 29
