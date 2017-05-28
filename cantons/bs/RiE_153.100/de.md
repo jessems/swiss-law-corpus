@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 153.100"
 title: "Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/3803/show_as_json"
+version: "2017-05-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20153.100/versions/4155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4847"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung
 
 (Organisationsreglement, OgR)
 
-Vom 17. Dezember 2002 (Stand 1. Juli 2016)
+Vom 17. Dezember 2002 (Stand 29. Mai 2017)
 
 Der Gemeinderat Riehen,
 
@@ -277,32 +277,34 @@ erlässt:
 
 <sup>1</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter \*
 
-- a) leitet die Gemeindeverwaltung,
-- b) \* führt die Abteilungsleitenden und die Leitungen der Stabsstellen Controlling und Personal und steht der Geschäftsleitung vor,
+- a) \* leitet die Gemeindeverwaltung und entscheidet in gesamtbetrieblichen Angelegenheiten, die nicht ausschliesslich einzelne Abteilungen betreffen,
+- b) \* führt die Abteilungsleitenden und die Leitungen der Fachbereiche Controlling und Personal und steht der Geschäftsleitung sowie der erweiterten Geschäftsleitung vor,
 - c) vertritt den Gemeinderat gegenüber der Gemeindeverwaltung und sorgt dafür, dass die Entscheide des Gemeinderats ausgeführt werden,
 - d) vertritt die Gemeindeverwaltung gegenüber dem Gemeinderat und nimmt mit beratender Stimme und Antragsrecht an dessen Sitzungen teil,
-- e) \* koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf die Leistungserbringung, die Planung, die Berichterstattung sowie die Kommunikation nach innen,
+- e) \* koordiniert die abteilungs- und produktgruppenübergreifenden Massnahmen und Tätigkeiten, namentlich in Bezug auf die Leistungserbringung, die Planung, die Berichterstattung sowie in Absprache mit der Generalsekretärin oder dem Generalsekretär die Kommunikation nach innen,
 - f) \* stellt ein Internes Kontrollsystem sicher,
-- g) stellt sicher, dass die Abteilungsleitenden die Organisation ihrer Abteilung zweckmässig festlegen und die Zuständigkeiten eindeutig und umfassend zuweisen.
+- g) \* stellt sicher, dass die Abteilungsleitenden die Organisation ihrer Abteilung zweckmässig festlegen und die Zuständigkeiten eindeutig und umfassend zuweisen,
+- h) \* definiert allgemein gültige Vorgaben und Standards und beschliesst abteilungsübergreifende Massnahmen,
+- i) \* stellt die Kommunikation zwischen der Geschäftsleitung und der erweiterten Geschäftsleitung sicher.
 
-<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter bezieht die Geschäftsleitung in die Entscheidfindung mit ein. \*
+<sup>2</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter bezieht die Geschäftsleitung, die erweiterte Geschäftsleitung oder einzelne betroffene Abteilungen bei wichtigen Entscheidungen in die Entscheidfindung mit ein. \*
 
-<sup>3</sup> Soweit erforderlich kann sie oder er der Generalsekretärin oder dem Generalsekretär, den Abteilungsleitenden und den Leitungen der Stabsstellen Personal und Controlling im Bereich der Organisation einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. \*
+<sup>3</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter kann den Abteilungsleitenden und den Leitungen der Fachbereiche Personal und Controlling im Bereich der Organisation einschliesslich der Zuweisung von Zuständigkeiten oder der Personalführung Weisungen erteilen. \*
 
 ###### § 25a \* Generalsekretärin oder Generalsekretär
 
 <sup>1</sup> Die Generalsekretärin oder der Generalsekretär
 
-- a) führt die Stabsstellen Recht, Kommunikation und Zentralsekretariat sowie den Ratsdienst des Einwohnerrats,
+- a) \* führt die Leitung des Fachbereichs Recht, die Stabsstelle Kommunikation und die Leitung des Zentralsekretariats
 - b) sorgt für die Planung, Koordination und Kontrolle der Geschäfte des Gemeinderats und führt das Protokoll der Gemeinderatssitzungen,
 - c) nimmt mit beratender Stimme und Antragsrecht an den Sitzungen des Gemeinderats teil und sorgt für die korrekten Verfahrensabläufe,
-- d) ist verantwortlich für die Planung der Geschäfte des Einwohnerrats in Zusammenarbeit mit dem Ratsbüro und dem Ratsdienst des Einwohnerrats,
+- d) \* ist verantwortlich für die Planung der Geschäfte des Einwohnerrats in Zusammenarbeit mit dem Ratsbüro des Einwohnerrats,
 - e) organisiert das Protokollwesen für die Behörden,
 - f) sorgt an der Schnittstelle zwischen Verwaltung und Behörden für die fristgerechte Erledigung der parlamentarischen Vorstösse,
-- g) informiert im Zusammenhang mit den Geschäften des Gemeinderats und des Einwohnerrats die Geschäftsleitung,
-- h) stellt zusammen mit der Stabsstelle Kommunikation sowie der Abteilungsleitung Publikums- und Behördendienste und in Absprache mit der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den übrigen Abteilungsleitenden und Stabsstellen eine zweckmässige Kommunikationsstrategie sicher,
+- g) \* informiert im Zusammenhang mit den Geschäften des Gemeinderats und des Einwohnerrats die Geschäftsleitung und die erweiterte Geschäftsleitung,
+- h) \* stellt zusammen mit der Stabsstelle Kommunikation und in Absprache mit der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den Abteilungsleitenden und Fachbereichen eine zweckmässige Kommunikationsstrategie sicher,
 - i) koordiniert und steuert für den Gemeinderat die Behördenkommunikation,
-- j) stellt in Zusammenarbeit mit der Stabsstelle Recht, der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den Abteilungsleitenden und übrigen Stabsstellen die Aktualisierung der kommunalen Gesetzgebung sicher.
+- j) \* stellt in Zusammenarbeit mit dem Fachbereich Recht, der Verwaltungsleiterin oder dem Verwaltungsleiter sowie den Abteilungsleitenden und übrigen Fachbereichen die Aktualisierung der kommunalen Gesetzgebung sicher.
 
 ###### § 26 Abteilungsleitende
 
@@ -320,20 +322,48 @@ erlässt:
 
 ###### § 27 Geschäftsleitung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus der Verwaltungsleiterin oder dem Verwaltungsleiter und der Generalsekretärin oder dem Generalsekretär sowie den Abteilungsleitenden. Das Statut kann vorsehen, dass der Geschäftsleitung weitere Personen angehören. \*
+<sup>1</sup> Die Geschäftsleitung besteht aus der Verwaltungsleiterin oder dem Verwaltungsleiter und der Generalsekretärin oder dem Generalsekretär sowie drei weiteren Personen aus dem Kreise der erweiterten Geschäftsleitung. Diese drei weiteren Personen werden nach vorgängiger Anhörung des Gemeinderats durch die Verwaltungsleiterin oder durch den Verwaltungsleiter bestimmt. \*
 
 <sup>2</sup> Der Geschäftsleitung kommen insbesondere folgende Aufgaben zu: \*
 
-- a) \* Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Gesamtführung der Verwaltung, in der Koordination und in der Entscheidfindung in allen Geschäften, die nicht ausschliesslich einzelne Abteilungen betreffen.
-- b) \* Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für die Umsetzung der übergeordneten Themen, namentlich aus den Bereichen Personal, Informatik, Kommunikation und Internes Kontrollsystem.
-- c) Sie definiert allgemein gültige Vorgaben und Standards für die Aufgabenerfüllung der Verwaltung.
-- d) \* Sie berät generelle Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters sowie der Leitung des Fachbereichs Personal im Bereich Organisation und Personal und beschliesst abteilungsübergreifende Massnahmen.
-- e) Sie sorgt für eine gute abteilungsübergreifende Zusammenarbeit.
-- f) \* Sie definiert gemeinsam mit der Stabsstelle Kommunikation Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
+- a) \* Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Gesamtführung der Verwaltung.
+- b) \* Sie unterstützt die Verwaltungsleiterin oder den Verwaltungsleiter in der Verantwortung für die Entwicklung der Gesamtorganisation, für die Strukturkosten sowie für die Umsetzung der übergeordneten Themen, namentlich aus den Bereichen Personal, Informatik, interne Kommunikation und Internes Kontrollsystem.
+- c) \* Sie berät allgemein gültige Vorgaben und Standards für die Aufgabenerfüllung der Verwaltung.
+- d) \* Sie berät generelle Weisungen der Verwaltungsleiterin oder des Verwaltungsleiters sowie der Leitung des Fachbereichs Personal im Bereich Organisation und Personal.
+- e) \* …
+- f) \* …
 
-<sup>3</sup> Können sich die Mitglieder der Geschäftsleitung in einer Frage nicht einigen, entscheidet die Verwaltungsleiterin oder der Verwaltungsleiter. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Geschäftsleitung regelt die Einzelheiten in einem Statut.
+<sup>4</sup> … \*
+
+###### § 27a \* Erweiterte Geschäftsleitung
+
+<sup>1</sup> Die erweiterte Geschäftsleitung besteht aus der Verwaltungsleiterin oder dem Verwaltungsleiter und der Generalsekretärin oder dem Generalsekretär sowie den Abteilungsleitenden, den Leitungen der Fachbereiche Controlling, Personal und Recht sowie der Stabstelle Kommunikation.
+
+<sup>2</sup> Der erweiterten Geschäftsleitung kommen insbesondere folgende Aufgaben zu:
+
+- a) Sie sorgt für eine gute abteilungsübergreifende Zusammenarbeit.
+- b) Sie definiert ihre Haltung bei abteilungsübergreifenden Geschäften.
+- c) Sie pflegt die Informations- und Feedbackkultur innerhalb der Verwaltung und gegenüber den Mitgliedern des Gemeinderats.
+- d) Sie berät bei Fragen oder Konflikten, die auf Ebene Abteilung nicht gelöst werden können und von übergeordnetem Interesse sind.
+- e) Sie schlägt abteilungsübergreifende Arbeiten und neu zu bearbeitende Themen vor.
+- f) Sie behandelt mit der Stabsstelle Kommunikation Themen und Projekte mit Kommunikationsbedarf nach Aussen und nach Innen.
+- g) Sie bietet ihren Mitgliedern Unterstützung durch Beratung und Erfahrungsaustausch.
+
+###### § 27b \* Leitungstreffen
+
+<sup>1</sup> Am Leitungstreffen nehmen alle Kostenstellen- und Produktverantwortlichen der Gemeindeverwaltung inklusive die Leitung Gemeindeschulen und die Schulleitungen teil.
+
+<sup>2</sup> Das Leitungstreffen dient
+
+- a) der Vermittlung von Informationen, welche die gesamte Organisation betreffen, und von Vorgaben und Anordnungen der Verwaltungsleitung,
+- b) der Orientierung über bevorstehende Änderungen und Neuerungen sowie dem gegenseitigen Informationsaustausch, und
+- c) der gegenseitigen Vernetzung.
+
+<sup>3</sup> Das Leitungstreffen wird von der Verwaltungsleiterin oder dem Verwaltungsleiter geleitet.
+
+<sup>4</sup> Die Verwaltungsleiterin oder der Verwaltungsleiter lädt mindestens einmal jährlich zu einem Leitungstreffen ein.
 
 ###### § 28 Schaffung, Änderung und Aufhebung von Stellen
 
@@ -587,14 +617,11 @@ KB 04.01.2003
 | 05.11.2013 | 14.11.2013 | § 20 Abs. 3 | aufgehoben | - |
 | 05.11.2013 | 14.11.2013 | § 21 | totalrevidiert | - |
 | 05.11.2013 | 14.11.2013 | § 23 | totalrevidiert | - |
-| 05.11.2013 | 14.11.2013 | § 25 Abs. 1, lit. e) | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 25 Abs. 1, lit. f) | geändert | - |
-| 05.11.2013 | 14.11.2013 | § 25 Abs. 3 | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 26 Abs. 1 | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 26 Abs. 2 | eingefügt | - |
 | 05.11.2013 | 14.11.2013 | § 26 Abs. 3 | eingefügt | - |
 | 05.11.2013 | 14.11.2013 | § 26 Abs. 4 | eingefügt | - |
-| 05.11.2013 | 14.11.2013 | § 27 Abs. 1 | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 27 Abs. 2 | geändert | - |
 | 05.11.2013 | 14.11.2013 | § 28 Abs. 3 | eingefügt | - |
 | 05.11.2013 | 14.11.2013 | Titel 4. | geändert | - |
@@ -629,18 +656,8 @@ KB 04.01.2003
 | 26.04.2016 | 01.07.2016 | § 11 Abs. 1 | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 25 | Titel geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 25 Abs. 1 | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 25 Abs. 1, lit. b) | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 25 Abs. 1, lit. e) | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 25 Abs. 2 | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 25 Abs. 3 | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 25a | eingefügt | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 26 Abs. 3 | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 27 Abs. 1 | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. a) | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. b) | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. d) | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 27 Abs. 2, lit. f) | geändert | KB 11.05.2016 |
-| 26.04.2016 | 01.07.2016 | § 27 Abs. 3 | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 28 Abs. 2, lit. a) | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 28 Abs. 2, lit. b) | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 29 Abs. 2 | geändert | KB 11.05.2016 |
@@ -648,6 +665,30 @@ KB 04.01.2003
 | 26.04.2016 | 01.07.2016 | § 36 Abs. 4 | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 38 Abs. 3 | geändert | KB 11.05.2016 |
 | 26.04.2016 | 01.07.2016 | § 42 Abs. 1, lit. c) | geändert | KB 11.05.2016 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 1, lit. a) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 1, lit. b) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 1, lit. e) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 1, lit. g) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 1, lit. h) | eingefügt | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 1, lit. i) | eingefügt | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 2 | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25 Abs. 3 | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25a Abs. 1, lit. a) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25a Abs. 1, lit. d) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25a Abs. 1, lit. g) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25a Abs. 1, lit. h) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 25a Abs. 1, lit. j) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 1 | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 2, lit. a) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 2, lit. b) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 2, lit. c) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 2, lit. d) | geändert | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 2, lit. e) | aufgehoben | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 2, lit. f) | aufgehoben | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 3 | aufgehoben | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27 Abs. 4 | aufgehoben | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27a | eingefügt | KB 24.05.2017 |
+| 16.05.2017 | 29.05.2017 | § 27b | eingefügt | KB 24.05.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -691,27 +732,38 @@ KB 04.01.2003
 | § 23 | 05.11.2013 | 14.11.2013 | totalrevidiert | - |
 | § 25 | 26.04.2016 | 01.07.2016 | Titel geändert | KB 11.05.2016 |
 | § 25 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 25 Abs. 1, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 25 Abs. 1, lit. e) | 05.11.2013 | 14.11.2013 | geändert | - |
-| § 25 Abs. 1, lit. e) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 25 Abs. 1, lit. a) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25 Abs. 1, lit. b) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25 Abs. 1, lit. e) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
 | § 25 Abs. 1, lit. f) | 05.11.2013 | 14.11.2013 | geändert | - |
-| § 25 Abs. 2 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 25 Abs. 3 | 05.11.2013 | 14.11.2013 | geändert | - |
-| § 25 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 25 Abs. 1, lit. g) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25 Abs. 1, lit. h) | 16.05.2017 | 29.05.2017 | eingefügt | KB 24.05.2017 |
+| § 25 Abs. 1, lit. i) | 16.05.2017 | 29.05.2017 | eingefügt | KB 24.05.2017 |
+| § 25 Abs. 2 | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25 Abs. 3 | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
 | § 25a | 26.04.2016 | 01.07.2016 | eingefügt | KB 11.05.2016 |
+| § 25a Abs. 1, lit. a) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25a Abs. 1, lit. d) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25a Abs. 1, lit. g) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25a Abs. 1, lit. h) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 25a Abs. 1, lit. j) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
 | § 26 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
 | § 26 Abs. 2 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 26 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
 | § 26 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 26 Abs. 4 | 05.11.2013 | 14.11.2013 | eingefügt | - |
-| § 27 Abs. 1 | 05.11.2013 | 14.11.2013 | geändert | - |
-| § 27 Abs. 1 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 27 Abs. 1 | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
 | § 27 Abs. 2 | 05.11.2013 | 14.11.2013 | geändert | - |
-| § 27 Abs. 2, lit. a) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 27 Abs. 2, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 27 Abs. 2, lit. d) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 27 Abs. 2, lit. f) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
-| § 27 Abs. 3 | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
+| § 27 Abs. 2, lit. a) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 27 Abs. 2, lit. b) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 27 Abs. 2, lit. c) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 27 Abs. 2, lit. d) | 16.05.2017 | 29.05.2017 | geändert | KB 24.05.2017 |
+| § 27 Abs. 2, lit. e) | 16.05.2017 | 29.05.2017 | aufgehoben | KB 24.05.2017 |
+| § 27 Abs. 2, lit. f) | 16.05.2017 | 29.05.2017 | aufgehoben | KB 24.05.2017 |
+| § 27 Abs. 3 | 16.05.2017 | 29.05.2017 | aufgehoben | KB 24.05.2017 |
+| § 27 Abs. 4 | 16.05.2017 | 29.05.2017 | aufgehoben | KB 24.05.2017 |
+| § 27a | 16.05.2017 | 29.05.2017 | eingefügt | KB 24.05.2017 |
+| § 27b | 16.05.2017 | 29.05.2017 | eingefügt | KB 24.05.2017 |
 | § 28 Abs. 2, lit. a) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 28 Abs. 2, lit. b) | 26.04.2016 | 01.07.2016 | geändert | KB 11.05.2016 |
 | § 28 Abs. 3 | 05.11.2013 | 14.11.2013 | eingefügt | - |
