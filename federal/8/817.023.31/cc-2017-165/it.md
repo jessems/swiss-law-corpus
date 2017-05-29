@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui cosmetici (OCos)"
 short: "OCos"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170501-it-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui cosmetici
 817.023.31
 
 (OCos)
-del 16 dicembre 2016 (Stato 1° maggio 2017)
+del 16 dicembre 2016 (Stato 30 maggio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 47 capoverso 5, 54 capoverso 7, 55 capoverso 2, 57 capoverso 2, 58,
@@ -379,7 +379,7 @@ Elenco degli ingredienti nella caratterizzazione
 
 imballaggi dei cosmetici deve figurare, al momento dell’immissione sul
 mercato, l’elenco degli ingredienti, in ordine decrescente di peso, preceduto dal
-termine «ingredienti» e occorre tener conto delle indicazioni seguenti:
+termine «Ingredients» e occorre tener conto delle indicazioni seguenti:7
 a.
 
 gli ingredienti presenti in concentrazioni inferiori all’1 per cento in massa
@@ -414,7 +414,7 @@ posta tra virgolette;
 f.
 
 gli ingredienti sono elencati secondo la denominazione comune definita
-nell’allegato della decisione 2006/257/CE7. In mancanza di una denominazione comune dell’ingrediente, è utilizzato un termine che figura nella
+nell’allegato della decisione 2006/257/CE8. In mancanza di una denominazione comune dell’ingrediente, è utilizzato un termine che figura nella
 nomenclatura generalmente riconosciuta.
 
 2 Se per ragioni pratiche non può essere apposto sulla caratterizzazione, l’elenco
@@ -427,9 +427,11 @@ può figurare su un cartellino collocato vicino al recipiente in cui è contenut
 cosmetico offerto in vendita.
 
 7
+8
 
 6
 
+Correzione del 30 mag. 2017 (RU 2017 3263).
 Decisione 96/335/CE della Commissione, dell’8 maggio 1996, che istituisce l’inventario
 e la nomenclatura comune degli ingredienti utilizzati nei prodotti cosmetici, GU L 132
 dell’1.6.1996, pag. 1; modificata da ultimo dalla decisione 2006/257/CE, GU L 97 del
@@ -456,7 +458,7 @@ b.
 
 il nome, la ragione sociale e l’indirizzo del fabbricante, dell’importatore, del
 distributore o della persona responsabile nell’UE secondo l’articolo 4 del
-regolamento (CE) n. 1223/20098; le indicazioni che permettono di identificare la persona e il suo indirizzo possono essere abbreviate;
+regolamento (CE) n. 1223/20099; le indicazioni che permettono di identificare la persona e il suo indirizzo possono essere abbreviate;
 
 c.
 
@@ -501,7 +503,7 @@ Dichiarazioni
 1 Le dichiarazioni sotto forma di testi, denominazioni, marchi, immagini o altri
 
 segni, figurativi o meno, non possono essere utilizzate né esplicitamente né implicitamente per attribuire a questi prodotti caratteristiche o funzioni che non possiedono.
-8
+9
 
 Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
 
@@ -537,7 +539,7 @@ b.
 
 composizione quantitativa del cosmetico limitata alle sostanze pericolose
 conformemente al regolamento (CE) n. 1272/2008 nella versione secondo
-l’allegato 2 numero 1 OPChim9;
+l’allegato 2 numero 1 OPChim10;
 
 c.
 
@@ -560,7 +562,7 @@ e di pulizia al fine di garantire la protezione della salute umana.
 alla buona prassi di fabbricazione di cui all’allegato 7, si presume il rispetto della
 buona prassi di fabbricazione.
 
-9
+10
 
 8
 
@@ -594,7 +596,7 @@ Art. 15
 
 Abrogazione di un altro atto legislativo
 
-L’ordinanza del DFI del 23 novembre 200510 sui cosmetici è abrogata.
+L’ordinanza del DFI del 23 novembre 200511 sui cosmetici è abrogata.
 Art. 16
 
 Disposizioni transitorie
@@ -617,7 +619,7 @@ articoli 5 e 12 non sono soddisfatte; in mancanza di una relazione sulla sicurez
 dette sostanze possono ancora essere utilizzate secondo il diritto anteriore fino al
 30 aprile 2021:
 
-10
+11
 
 [RU 2005 6423, 2010 4669, 2012 4747, 2015 1981 n. II 4 3463]
 
@@ -913,7 +915,7 @@ in altri ambiti pertinenti.
 Parte B: Valutazione della sicurezza del cosmetico
 1. Conclusioni della valutazione
 Dichiarazione sulla sicurezza del cosmetico ai sensi dell’articolo 15 della legge del
-20 giugno 201411 sulle derrate alimentari.
+20 giugno 201412 sulle derrate alimentari.
 
 2. Avvertenze e istruzioni per l’uso riportate sulla caratterizzazione
 Dichiarazione relativa alla necessità di indicare sulla caratterizzazione tutte le avvertenze particolari e le istruzioni per l’uso conformemente all’articolo 9 capoverso 1
@@ -929,7 +931,7 @@ Vanno valutate le eventuali interazioni tra le sostanze contenute nel cosmetico.
 Vanno inoltre fornite le motivazioni della considerazione o non considerazione dei
 vari profili tossicologici.
 
-11
+12
 
 RS 817.0
 
@@ -1038,7 +1040,7 @@ Cosmetici. O del DFI
 Allegato 7
 (art. 12 cpv. 3)
 
-Norme tecniche per i cosmetici12
+Norme tecniche per i cosmetici13
 Numero
 
 Titolo
@@ -1049,7 +1051,7 @@ Cosmetici – Pratiche di Buona fabbricazione (GMP) –
 Linee guida sulle Pratiche di Buona Fabbricazione
 (ISO 22716:2007)
 
-12
+13
 
 Le norme menzionate possono essere ottenute e consultate presso l’Associazione svizzera
 di normazione (SNV), Bürglistrasse 29, 8400 Winterthur, www.snv.ch.

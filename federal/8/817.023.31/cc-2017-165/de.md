@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Verordnung des EDI vom 16. Dezember 2016 über kosmetische Mittel (VKos)"
 short: "VKos"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170501-de-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170530/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170530-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.023.31
 
 (VKos)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 30. Mai 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 47 Absatz 5, 54 Absatz 7, 55 Absatz 2, 57 Absatz 2, 58, 60,
@@ -377,12 +377,13 @@ Liste der Bestandteile in der Kennzeichnung
 
 1 Auf der Verpackung kosmetischer Mittel muss zum Zeitpunkt des Inverkehrbrin-
 
-gens, unter dem Begriff «Bestanteile», die Liste der Bestandteile in mengenmässig
-absteigender Reihenfolge angebracht sein, wobei Folgendes gilt:
+gens, unter dem Begriff «Ingredients», die Liste der Bestandteile in mengenmässig
+absteigender Reihenfolge angebracht sein, wobei Folgendes gilt:7
 
 4
 5
 6
+7
 
 6
 
@@ -418,6 +419,7 @@ Alle Bestandteile in Form von Nanomaterialien müssen eindeutig in der Liste der
 Siehe Fussnote zu Art. 6 Abs. 1.
 SR 811.11
 SR 412.101.61
+Berichtigung vom 30. Mai 2017 (AS 2017 3263).
 
 Kosmetische Mittel. V des EDI
 
@@ -426,7 +428,7 @@ f.
 817.023.31
 
 Die Bestandteile werden im Einklang mit der gemeinsamen Nomenklatur
-gemäss Anhang des Beschlusses 2006/257/EG7 aufgeführt. Ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus
+gemäss Anhang des Beschlusses 2006/257/EG8 aufgeführt. Ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus
 einer allgemein anerkannten Nomenklatur zu verwenden.
 
 2 Kann die Liste der Bestandteile aus praktischen Gründen nicht in der Kennzeich-
@@ -446,9 +448,9 @@ Weitere Angaben der Kennzeichnung
 
 kehrbringen folgende Angaben tragen:
 
-7
-
 8
+
+9
 
 a.
 
@@ -458,7 +460,7 @@ aus der Aufmachung des Mittels ergibt;
 b.
 
 den Namen, die Firma und die Adresse der Herstellerin, Importeurin, Händlerin oder verantwortlichen Person gemäss Artikel 4 der Verordnung (EG)
-Nr. 1223/20098; diese Angaben zur Identifizierung der Person und deren
+Nr. 1223/20099; diese Angaben zur Identifizierung der Person und deren
 Adresse dürfen abgekürzt werden;
 
 c.
@@ -539,7 +541,7 @@ Eigentum gewährleistet die Herstellerin, die Importeurin oder die Händlerin, d
 folgende Angaben der Öffentlichkeit auf Anfrage mit geeigneten Mitteln leicht
 zugänglich gemacht werden:
 
-9
+10
 
 8
 
@@ -549,7 +551,7 @@ qualitative Zusammensetzung des kosmetischen Mittels;
 
 b.
 
-quantitative Zusammensetzung des kosmetischen Mittels, beschränkt auf gefährliche Stoffe gemäss der in Anhang 2 Ziffer 1 ChemV9 genannten Fassung der Verordnung (EG) Nr. 1272/2008;
+quantitative Zusammensetzung des kosmetischen Mittels, beschränkt auf gefährliche Stoffe gemäss der in Anhang 2 Ziffer 1 ChemV10 genannten Fassung der Verordnung (EG) Nr. 1272/2008;
 
 SR 813.11
 
@@ -608,7 +610,7 @@ Art. 15
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 200510 über kosmetische Mittel wird
+Die Verordnung des EDI vom 23. November 200511 über kosmetische Mittel wird
 aufgehoben.
 Art. 16
 
@@ -651,7 +653,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 
-10
+11
 
 10
 
@@ -921,7 +923,7 @@ Risikobewertungen, die in anderen relevanten Bereichen vorgenommen wurden.
 
 Teil B: Sicherheitsbewertung kosmetischer Mittel
 1. Schlussfolgerungen aus der Bewertung
-Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 201411.
+Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 201412.
 
 2. Warnhinweise in der Kennzeichnung und Gebrauchsanweisungen
 Aussagen zur Notwendigkeit, in der Kennzeichnung bestimmte Warnhinweise und
@@ -933,7 +935,7 @@ Bewertung nach Ziffer 1 und zu den Aussagen nach Ziffer 2 geführt haben. Diese
 Erläuterung stützt sich auf die Beschreibungen nach Teil A. Gegebenenfalls sind
 Sicherheitsmargen zu bewerten und zu erörtern.
 
-11
+12
 
 SR 817.0
 
@@ -1044,7 +1046,7 @@ Kosmetische Mittel. V des EDI
 Anhang 7
 (Art. 12 Abs. 3)
 
-Technische Normen für kosmetische Mittel12
+Technische Normen für kosmetische Mittel13
 Nummer
 
 Titel
@@ -1054,7 +1056,7 @@ SN EN ISO 22716:2008-02
 Kosmetik – Gute Herstellungspraxis (GMP) – Leitfaden zur
 guten Herstellungspraxis (ISO 22716:2007)
 
-12
+13
 
 Die aufgeführten Normen können eingesehen und bezogen werden bei der Schweizerische Normen-Vereinigung (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
