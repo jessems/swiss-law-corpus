@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordonnance du DFI du 15 août 2012 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20170501-fr-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20170530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20170530-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.023.11
 
 (Ordonnance sur les jouets, OSJo)
-du 15 août 2012 (Etat le 1er mai 2017)
+du 15 août 2012 (Etat le 30 mai 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 47, al. 5, 66, al. 4, 92 et 95, al. 3, de l’ordonnance du 16 décembre 2016
@@ -1037,23 +1037,28 @@ e. Les emballages dans lesquels les jouets sont contenus pour la vente au
 détail doivent être conçus et fabriqués de manière à exclure tout risque
 d’étranglement ou d’asphyxie par obstruction externe des voies respiratoires par la bouche et le nez.
 f. Les jouets présents dans des denrées alimentaires ou mélangés à des
-denrées alimentaires doivent avoir leur propre emballage. Cet emballage doit être de dimension suffisante pour empêcher son ingestion ou
-son inhalation.
+denrées alimentaires doivent avoir leur propre emballage. Cet embal-
 
 24
 
 Mise à jour selon le ch. II al. 1 de l’O du DFI du 25 nov. 2013 (RO 2013 5297), le ch. II 3
 de l’O du DFI du 5 juin 2015 (RO 2015 1981), le ch. II al. 1 de l’O de l’OSAV du
-14 sept. 2015 (RO 2015 3459) et les ch. I et II al. 1 de l’O du DFI du 16 déc. 2016, en vigueur depuis le 1er mai 2017 (RO 2017 1525).
+14 sept. 2015 (RO 2015 3459) et les ch. I et II al. 1 de l’O du DFI du 16 déc. 2016,
+en vigueur depuis le 1er mai 2017 (RO 2017 1525). Erratum du 30 mai 2017
+(RO 2017 3261).
 
 15
 
 817.023.11
 
-Denrées alimentaires et objets usuels
-
 g.
 
+h.
+
+Denrées alimentaires et objets usuels
+
+lage doit être de dimension suffisante pour empêcher son ingestion ou
+son inhalation.
 Les emballages de jouets, visés aux let. e et f, sphériques, ovoïdes ou
 ellipsoïdes, et toutes pièces détachables de ceux-ci, ou d’emballages
 cylindriques aux extrémités arrondies, doivent être d’une dimension
@@ -1067,8 +1072,6 @@ l'aliment avant d'avoir accès directement au jouet, sont interdits. Les
 parties de jouets qui, d'une autre manière, sont directement attachées à
 un produit alimentaire doivent satisfaire aux exigences énoncées aux
 let. c et d.
-
-h.
 
 5.
 
@@ -1108,19 +1111,19 @@ causent pas de blessures lors d’un contact; et que
 b. les liquides et gaz contenus dans le jouet n’atteignent pas des températures ou pressions telles que leur échappement, pour autant qu’il soit
 indispensable au bon fonctionnement du jouet, soit susceptible de provoquer des brûlures ou autres blessures.
 
+16
+
+O sur les jouets
+
+817.023.11
+
 10.
 
 Les jouets conçus pour émettre un son doivent être conçus et fabriqués de
 manière à ce que les valeurs maximales que peuvent atteindre les impulsions
 sonores et les sons prolongés n’endommagent pas l’ouïe des enfants.
 
-16
-
-O sur les jouets
-
 11.
-
-817.023.11
 
 Jouets d’activités:
 a. Les jouets d’activités doivent être fabriqués de manière à réduire, dans
@@ -1165,11 +1168,6 @@ Les jouets autres que les amorces à percussion pour jouets ne doivent pas
 être explosifs ni contenir d’éléments ou de substances susceptibles d’exploser lorsqu’ils sont utilisés conformément à la destination du jouet ou à
 l’usage prévisible, en tenant compte du comportement usuel d’un enfant.
 
-4.
-
-Les jouets ne doivent pas contenir des substances ou des préparationss qui:
-a. lorsqu’ils sont associés, sont susceptibles d’exploser, par réaction chimique ou par échauffement;
-
 25
 
 Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
@@ -1180,12 +1178,12 @@ Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
 
 Denrées alimentaires et objets usuels
 
-b.
+4.
 
-sont susceptibles d’exploser lorsqu’ils sont mélangés avec des substances oxydantes; ou
-contiennent des composants volatils inflammables dans l’air et susceptibles de former des préparationss vapeur/air inflammables ou explosifs.
-
-c.
+Les jouets ne doivent pas contenir des substances ou des préparationss qui:
+a. lorsqu’ils sont associés, sont susceptibles d’exploser, par réaction chimique ou par échauffement;
+b. sont susceptibles d’exploser lorsqu’ils sont mélangés avec des substances oxydantes; ou
+c. contiennent des composants volatils inflammables dans l’air et susceptibles de former des préparationss vapeur/air inflammables ou explosifs.
 
 3.
 
@@ -1236,7 +1234,6 @@ et des substances nitrosables dans les jouets destinés à des enfants de moins
 de 36 mois et dans les autres jouets destinés à être mis en bouche, sont les
 suivantes:
 a. pour les nitrosamines: 0,05 mg/kg;
-b. pour les substances nitrosables: 1 mg/kg.
 
 26
 27
@@ -1255,6 +1252,10 @@ p. 4.
 817.023.11
 
 O sur les jouets
+
+b.
+
+pour les substances nitrosables: 1 mg/kg.
 
 8.
 
@@ -1308,7 +1309,6 @@ Numéro CAS31
 (27)
 (28)
 (29)
-(30)
 
 Huile de racine d’aunée (Inula helenium)
 Allylisothiocyanate
@@ -1339,7 +1339,6 @@ Alcool hydroabiétylique
 1-(p-méthoxyphényl)-1-pentène-3-one
 Méthyl trans-2-buténoate
 Méthyl-6-coumarine
-Méthyl-7-coumarine
 
 97676-35-2
 57-06-7
@@ -1370,7 +1369,6 @@ Méthyl-7-coumarine
 104-27-8
 623-43-8
 92-48-8
-2445-83-2
 
 RS 817.023.31
 Chemical Abstract Service (CAS)
@@ -1387,12 +1385,14 @@ Substance parfumante allergisante
 
 Numéro CAS31
 
+(30)
 (31)
 (32)
 (33)
 (34)
 (35)
 
+Méthyl-7-coumarine
 Méthyl-5-2,3-hexanédione
 Huile de racine de costus (Saussurea lappa Clarke)
 7-Ethoxy-4-methylcoumarine
@@ -1420,6 +1420,7 @@ Isoeugenol
 Extraits de mousse de chêne
 Extraits de mousse d’arbre
 
+2445-83-2
 13706-86-0
 8023-88-9
 87-05-8
@@ -1486,7 +1487,6 @@ Numéro CAS
 (4)
 (5)
 (6)
-(7)
 
 Alcool anisique
 Benzoate de benzyle
@@ -1494,7 +1494,6 @@ Cinnamate de benzyle
 Citronellol
 Farnesol
 Hexylcinnamaldéhyde
-Lilial
 
 105-13-5
 120-51-4
@@ -1502,7 +1501,6 @@ Lilial
 106-22-9
 4602-84-0
 101-86-0
-80-54-6
 
 817.023.11
 
@@ -1514,16 +1512,19 @@ Substance parfumante allergisante
 
 Numéro CAS
 
+(7)
 (8)
 (9)
 (10)
 (11)
 
+Lilial
 d-Limonene
 Linalol
 Methyl heptine carbonate
 3-méthyl-4-(2,6,6-tri-méthyl-2-cyclohexène-1-yl)-3butène-2-one
 
+80-54-6
 5989-27-5
 78-70-6
 111-12-6
@@ -1571,7 +1572,6 @@ Bore
 Cadmium
 Chrome(3+)
 Chrome(6+)
-Cobalt
 
 5625
 45
@@ -1581,7 +1581,6 @@ Cobalt
 1,3
 37,5
 0,02
-10,5
 
 1406
 11,3
@@ -1591,7 +1590,6 @@ Cobalt
 0,3
 9,4
 0,005
-2,6
 
 70000
 560
@@ -1601,7 +1599,6 @@ Cobalt
 17
 460
 0,2
-130
 
 RS 817.023.31
 
@@ -1620,6 +1617,7 @@ jouet sèche, friable, jouet liquide ou
 grattée du jouet
 poudreuse ou souple collante
 
+Cobalt
 Cuivre
 Plomb
 Manganèse
@@ -1631,6 +1629,7 @@ Strontium
 Étain organique
 Zinc
 
+10,5
 622,5
 13,5
 1200
@@ -1642,6 +1641,7 @@ Zinc
 0,9
 3750
 
+2,6
 156
 3,4
 300
@@ -1653,6 +1653,7 @@ Zinc
 0,2
 938
 
+130
 7700
 160
 15000
@@ -1725,6 +1726,16 @@ Numéro CAS
 
 Valeur limite
 
+TCEP
+TCEP
+TCEP
+Bisphénol A
+
+115-96-8
+13674-84-5
+13674-87-8
+80-05-7
+
 Formamide
 
 75-12-7
@@ -1733,35 +1744,38 @@ Formamide
 
 2634-33-5
 
-20 μg/m3 (limite d’émission) après
-une période maximale de 28 jours à
-compter du commencement du test
-des émissions des matériaux de jouet
-en mousse présentant une teneur en
-formamide supérieure à 200 mg/kg
+5 mg/kg (valeur limite pour la teneur)
+5 mg/kg (valeur limite pour la teneur)
+5 mg/kg (valeur limite pour la teneur)
+0,1 mg/l (limite spécifique de migration)
+conformément aux procédures selon les
+normes EN 71-10:2005 et EN 71-11:200540
+20 μg/m3 (limite d’émission) après une période maximale de 28 jours à compter du
+commencement du test des émissions des
+matériaux de jouet en mousse présentant une
+teneur en formamide supérieure à 200 mg/kg
 (valeur seuil basée sur la teneur)
-5 mg/kg (teneur limite) dans les
-matériaux aqueux pour jouets,
-conformément aux méthodes fixées
-dans les normes EN 71-10:2005 et
-EN 71-11:200540
-1 mg/kg (teneur limite) dans les
-matériaux aqueux pour jouets
+5 mg/kg (teneur limite) dans les matériaux
+aqueux pour jouets, conformément aux méthodes fixées dans les normes EN 71-10:2005
+et EN 71-11:2005
+1 mg/kg (teneur limite) dans les matériaux
+aqueux pour jouets
 
 Masse de réaction de 55965-84-9
 la 5-chloro-2-méthyl4-isothiazolin-3-one
-[n° CE 247-500-7] et
-de la 2-méthyl-2Hisothiazol-3-one [n°
-CE 220-239-6] (3:1)
-26172-55-4
-5-chloro-2-méthylisothiazolin-3(2H)-one
+[no CE 247-500-7] et
+de la 2-méthyl-2Hisothiazol-3-one
+[no CE 220-239-6]
+(3:1)
+5-chloro-2-méthyl26172-55-4
+isothiazolin-3(2H)one
 2-méthyl-isothiazolin- 2682-20-4
 3(2H)-one
 
-0,75 mg/kg (teneur limite) dans les
-matériaux aqueux pour jouets
-0,25 mg/kg (teneur limite) dans les
-matériaux aqueux pour jouets
+0,75 mg/kg (teneur limite) dans les matériaux
+aqueux pour jouets
+0,25 mg/kg (teneur limite) dans les matériaux
+aqueux pour jouets
 
 4.
 
@@ -1778,16 +1792,9 @@ l’équivalent en courant alternatif, à moins que ne soit garanti que la
 combinaison voltage et ampérage ne comporte aucun risque ou ne peut
 produire aucun choc électrique nuisible, même si le jouet est cassé.
 
-2.
-
-Les pièces des jouets reliées à une source d’électricité pouvant provoquer un
-choc électrique, ou susceptibles d’être en contact avec une source d’électricité, ainsi que les câbles ou autres fils conducteurs par lesquels l’électricité
-est conduite au jouet doivent être bien isolés et mécaniquement protégés afin
-de prévenir le risque d’un tel choc.
-
 40
 
-Les normes mentionnées peuvent être consultées et obtenues auprès de l'Association
+Les normes mentionnées peuvent être consultées et obtenues auprès de l’Association
 suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 
 23
@@ -1795,6 +1802,13 @@ suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 817.023.11
 
 Denrées alimentaires et objets usuels
+
+2.
+
+Les pièces des jouets reliées à une source d’électricité pouvant provoquer un
+choc électrique, ou susceptibles d’être en contact avec une source d’électricité, ainsi que les câbles ou autres fils conducteurs par lesquels l’électricité
+est conduite au jouet doivent être bien isolés et mécaniquement protégés afin
+de prévenir le risque d’un tel choc.
 
 3.
 
