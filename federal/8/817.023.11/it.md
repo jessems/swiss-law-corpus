@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20170501-it-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20170530/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20170530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza dei giocattoli
 817.023.11
 
 (Ordinanza sui giocattoli, OSG)
-del 15 agosto 2012 (Stato 1° maggio 2017)
+del 15 agosto 2012 (Stato 30 maggio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 47 capoverso 5, 66 capoverso 4, 92 e 95 capoverso 3 dell’ordinanza
@@ -1005,8 +1005,8 @@ dimensioni tali da impedirne l’ingestione o l’inalazione.
 
 Aggiornato dal n. II cpv. 1 dell’O dell’UFSP del 25 nov. 2013 (RU 2013 5297), dal n. II 3
 dell’O del DFI del 5 giu. 2015 (RU 2015 1981), dal n. II cpv. 1 dell’O dell’UFSP del 14
-set. 2015 (RU 2015 3459) e dai n. I e II cpv. 1 dell’O del DFI del 16 dic. 2016, in vigore
-dal 1° mag. 2017 (RU 2017 1525).
+set. 2015 (RU 2015 3459), dai n. I e II cpv. 1 dell’O del DFI del 16 dic. 2016, in vigore
+dal 1° mag. 2017 (RU 2017 1525). Correzione del 30 mag. 2017 (RU 2017 3261).
 
 14
 
@@ -1626,6 +1626,7 @@ applicano i seguenti specifici valori limite:
 38
 39
 40
+41
 
 Sostanza
 
@@ -1633,14 +1634,22 @@ Numero CAS
 
 Valore limite
 
-Formammide
+TCEP
+TCEP
+TCEP
+Bisfenolo A
 
-75-12-7
+115-96-8
+13674-84-5
+13674-87-8
+80-05-7
 
-20 μg/m3 (valore limite di emissione) dopo un
-massimo di 28 giorni dall’inizio della prova di
-emissione dei materiali per giocattoli in schiuma contenenti oltre 200 mg/kg (valore soglia
-riferita al contenuto).
+5 mg/kg (valore limite per il contenuto)
+5 mg/kg (valore limite per il contenuto)
+5 mg/kg (valore limite per il contenuto)
+0,1 mg/l (valore limite di migrazione)
+secondo le procedure conformi alle norme
+EN 71-10:2005 e EN 71-11:200541
 
 N. CAS 117-81-7; n. EINECS (European Inventory of Existing Commercial Chemical
 Substances) 204-211-0
@@ -1650,6 +1659,8 @@ N. CAS 28553-12-0 e 68515-48-0; n. EINECS 249-079-5 e 271-090-9
 N. CAS 26761-40-0 e 68515-49-1; n. EINECS 247-977-1 e 271-091-4
 N. CAS 117-84-0; n. EINECS 204-214-7
 RS 814.81
+I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
+svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 21
 
@@ -1663,23 +1674,31 @@ Numero CAS
 
 Valore limite
 
+Formammide
+
+75-12-7
+
 1,2-benzisotiazol3(2H)-one
 
 2634-33-5
 
+20 μg/m3 (valore limite di emissione) dopo un
+massimo di 28 giorni dall’inizio della prova di
+emissione dei materiali per giocattoli in schiuma contenenti oltre 200 mg/kg (valore soglia
+riferita al contenuto).
 5 mg/kg (tenore limite) in materiali a base
 acquosa per giocattoli, conformemente ai
-metodi di cui alle norme EN 71-10:2005 e EN
-71-11:200541
+metodi di cui alle norme EN 71-10:2005 e
+EN 71-11:2005
 1 mg/kg (tenore limite) in materiali a base
 acquosa
 
 Massa di reazione di: 55965-84-9
-5-cloro-2- metil-4isotiazolin- 3-one (n.
-CE 247-500-7) e 2metil-2H-isotiazol-3one (n. CE 220-239-6)
-(3: 1)
-5-cloro-226172-55-4
-metilisotiazolin-3(2H)one
+5-cloro-2-metil-4isotiazolin-3-one
+(n. CE 247-500-7) e 2metil-2H-isotiazol-3one (n. CE 220-239-6)
+(3:1)
+26172-55-4
+5-cloro-2metilisotiazolin3(2H)-one
 2-metilisotiazolin2682-20-4
 3(2H)-one
 
@@ -1723,26 +1742,21 @@ i pericoli elettrici derivanti dalle sorgenti elettriche.
 
 I giocattoli elettrici devono garantire un’adeguata protezione contro i pericoli di incendio.
 
-6.
-
-I giocattoli elettrici devono essere progettati e costruiti in modo tale che i
-campi elettrici, magnetici ed elettromagnetici e le altre radiazioni generate
-
-41
-
 22
-
-I testi delle norme menzionate possono essere consultati e ottenuti presso lʼAssociazione
-svizzera di normazione (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 O sui giocattoli
 
 817.023.11
 
+6.
+
+I giocattoli elettrici devono essere progettati e costruiti in modo tale che i
+campi elettrici, magnetici ed elettromagnetici e le altre radiazioni generate
 dall’apparecchio siano limitate a quanto necessario per il funzionamento del
 giocattolo. Durante il funzionamento del giocattolo deve essere rispettato un
 livello di sicurezza conforme allo stato dell’arte generalmente riconosciuto e
 alle misure applicabili.
+
 7.
 
 I giocattoli dotati di un sistema di comando elettronico devono essere progettati e fabbricati in modo che il giocattolo funzioni in modo sicuro anche
