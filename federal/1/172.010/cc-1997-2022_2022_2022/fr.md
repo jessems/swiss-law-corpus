@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Loi du 21 mars 1997 sur l'organisation du gouvernement et de l'administration (LOGA)"
 short: "LOGA"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20160101-fr-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20170530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20170530-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et de l’administration
 172.010
 
 (LOGA)
-du 21 mars 1997 (Etat le 1er janvier 2016)
+du 21 mars 1997 (Etat le 30 mai 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 173, al. 2, de la Constitution1,2
@@ -482,7 +482,7 @@ Délibérations
 
 fédéral prend ses décisions après en avoir délibéré en commun.
 2 Il peut régler les autres affaires par une procédure simplifiée.
-3 Les éléments essentiels des négociations et les décisions du Conseil fédéral sont
+3 Les éléments essentiels des délibérations et les décisions du Conseil fédéral sont
 
 intégralement consignés. Le procès-verbal des séances, instrument de direction du
 Conseil fédéral, en assure la traçabilité.18
@@ -516,7 +516,8 @@ la Confédération.
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014
 (RO 2013 4549; FF 2002 1979, 2010 7119).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2014
-(RO 2013 4549; FF 2002 1979, 2010 7119).
+(RO 2013 4549; FF 2002 1979, 2010 7119). Erratum de la CdR de l’Ass. féd. du
+22 mai 2017, publié le 30 mai 2017 (RO 2017 3259).
 
 7
 

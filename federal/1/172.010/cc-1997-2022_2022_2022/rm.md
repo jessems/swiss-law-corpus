@@ -4,8 +4,8 @@ sr: "172.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20160101-rm-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20170530/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20170530-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
