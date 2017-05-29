@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les cosmétiques (OCos)"
 short: "OCos"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170501-fr-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20170530/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-165-20170530-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les cosmétiques
 817.023.31
 
 (OCos)
-du 16 décembre 2016 (Etat le 1er mai 2017)
+du 16 décembre 2016 (Etat le 30 mai 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 47, al. 5, 54, al. 7, 55, al. 2, 57, al. 2, 58, 60, 83, al. 4, et 95, al. 3, de
@@ -399,11 +399,12 @@ Liste des ingrédients dans l’étiquetage
 
 1 L’emballage des cosmétiques doit porter, au moment de la mise sur le marché, la
 
-liste des ingrédients, dans l’ordre pondéral décroissant, précédée du terme «ingrédients», en tenant compte des indications suivantes:
+liste des ingrédients, dans l’ordre pondéral décroissant, précédée du terme «Ingredients», en tenant compte des indications suivantes:7
 
 5
 6
 7
+8
 
 6
 
@@ -442,10 +443,9 @@ indiqué dans la liste des ingrédients, suivi du mot «nano» entre crochets;
 f.
 
 les ingrédients sont listés conformément à la dénomination commune établie
-dans l’annexe de la décision 2006/257/CE7; à défaut de dénomination com-
-
-RS 811.11
+dans l’annexe de la décision 2006/257/CE8; à défaut de dénomination comRS 811.11
 RS 412.101.61
+Erratum du 30 mai 2017 (RO 2017 3263).
 Décision 96/335/CE de la Commission du 8 mai 1996 portant établissement d’un inventaire et d’une nomenclature commune des ingrédients employés dans les produits cosmétiques, JO L 132 du 1.6.1996, p. 1; modifiée en dernier lieu par la décision 2006/257/CE,
 JO L 97 du 5.4.2006, p. 1.
 
@@ -478,7 +478,7 @@ l’usage prévu du produit, sauf si cela ressort de la présentation du produit
 b.
 
 le nom, la raison sociale et l’adresse du fabricant, de l’importateur, du distributeur ou de la personne responsable dans l’UE selon l’art. 4 du règlement
-(CE) no 1223/20098; les mentions permettant l’identification de la personne
+(CE) no 1223/20099; les mentions permettant l’identification de la personne
 et de son adresse peuvent être abrégées;
 
 c.
@@ -519,7 +519,7 @@ observer pour les produits cosmétiques à usage professionnel.
 2 Les indications visées à l’al. 1, let. g, doivent se distinguer clairement du reste de
 
 l’étiquetage.
-8
+9
 
 Cf. note de bas de page relative à l’art. 6, al. 1.
 
@@ -568,7 +568,7 @@ formule qualitative du produit cosmétique;
 b.
 
 formule quantitative du produit cosmétique portant uniquement sur les substances dangereuses conformément au règlement (CE) no 1272/2008 dans sa
-version figurant à l’annexe 2, ch. 1, OChim9;
+version figurant à l’annexe 2, ch. 1, OChim10;
 
 c.
 
@@ -590,7 +590,7 @@ Art. 12
 cosmétiques doivent être fabriqués de façon à satisfaire aux conditions
 d’hygiène et de propreté, afin de garantir la protection de la santé humaine.
 
-9
+10
 
 8
 
@@ -641,7 +641,7 @@ Art. 15
 
 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 23 novembre 2005 sur les cosmétiques10 est abrogée.
+L’ordonnance du DFI du 23 novembre 2005 sur les cosmétiques11 est abrogée.
 Art. 16
 
 Dispositions transitoires
@@ -655,7 +655,7 @@ selon l’ancien droit jusqu’au 30 avril 2018 et être remis au consommateur j
 
 exigences fixées aux art. 4, 5 et 12 de la présente ordonnance peuvent être mis sur le
 marché selon l’ancien droit jusqu’au 30 avril 2021.
-10
+11
 
 [RO 2005 6423, 2010 4669, 2012 4747, 2015 1981 ch. II 4 3463]
 
@@ -963,7 +963,7 @@ Partie B
 Évaluation de la sécurité du produit cosmétique
 1. Conclusion de l’évaluation
 Indication relative à la sécurité du produit cosmétique au regard de l’art. 15 de la loi
-du 20 juin 2014 sur les denrées alimentaires11.
+du 20 juin 2014 sur les denrées alimentaires12.
 
 2. Avertissements et instructions d’utilisation figurant sur l’étiquetage
 Indication de la nécessité de faire figurer sur l’étiquetage des avertissements particuliers et les instructions d’utilisation conformément à l’art. 9, al. 1, let. g.
@@ -974,7 +974,7 @@ indiquée au ch. 1 et aux informations prévues au ch. 2. Cette explication repo
 les descriptions visées à la partie A. Le cas échéant, des marges de sécurité sont
 évaluées et analysées.
 
-11
+12
 
 RS 817.0
 
@@ -1085,7 +1085,7 @@ Cosmétiques. O du DFI
 Annexe 7
 (art. 12, al. 3)
 
-Normes techniques s’appliquant aux cosmétiques12
+Normes techniques s’appliquant aux cosmétiques13
 Numéro
 
 Titre
@@ -1095,7 +1095,7 @@ SN EN ISO 22716:2008-02
 Cosmétiques – Bonnes pratiques de fabrication (BPF) –
 Lignes directrices relatives aux bonnes pratiques de fabrication (ISO 22716:2007)
 
-12
+13
 
 Les normes mentionnées peuvent être obtenues et consultées auprès de l’Association
 suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
