@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20160101-it-pdf-a.pdf"
+version: "2017-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20170530/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20170530-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 1° gennaio 2016)
+del 21 marzo 1997 (Stato 30 maggio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 173 capoverso 2 della Costituzione federale1;2
@@ -494,7 +494,9 @@ Convocazione delle sedute
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
 FF 2002 1895, 2010 6895).
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 4549;
-FF 2002 1895, 2010 6895).
+FF 2002 1895, 2010 6895). La correzione della Commissione di redazione dell’AF del 22
+mag. 2017, pubblicata il 30 mag. 2017 concerne soltanto il testo francese (RU 2017
+3259).
 
 7
 
@@ -1308,8 +1310,7 @@ Art. 55
 
 Consiglio federale e Amministrazione federale
 
-Altri organi permanenti di stato maggiore, pianificazione e
-coordinamento
+Altri organi permanenti di stato maggiore, pianificazione e coordinamento
 
 Il Consiglio federale e i dipartimenti possono istituire altre conferenze o unità
 amministrative indipendenti incaricate di compiti di stato maggiore, di pianificazione e di coordinamento.
@@ -1704,8 +1705,8 @@ La sede del Consiglio federale, dei dipartimenti e della Cancelleria federale è
 di Berna.
 Art. 59
 
-Residenza dei membri del Consiglio federale e del cancelliere
-della Confederazione
+Residenza dei membri del Consiglio federale e del cancelliere della
+Confederazione
 
 I membri del Consiglio federale e il cancelliere della Confederazione possono scegliere liberamente il proprio luogo di residenza ma devono poter raggiungere in
 breve tempo la sede ufficiale.
@@ -1774,8 +1775,8 @@ loro leggi ed ordinanze per approvazione; l’approvazione è condizione di vali
 riserva.
 
 Capitolo 3:
-Informazione sui trattati intercantonali e sui trattati dei Cantoni
-con l’estero69
+Informazione sui trattati intercantonali e sui trattati dei Cantoni con
+l’estero69
 Art. 61c70
 
 Obbligo di informare
