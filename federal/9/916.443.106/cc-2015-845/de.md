@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170414/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170414-de-pdf-a.pdf"
+version: "2017-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 14. April 2017)
+vom 18. November 2015 (Stand am 31. Mai 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -258,8 +258,8 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441), vom 3. Nov.
 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017 (AS 2017
 107), vom 30. Jan. 2017 (AS 2017 471), vom 8. Febr. 2017 (AS 2017 515), vom 9. März
-2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679) und vom 12. April 2017, in
-Kraft seit 14. April 2017 (AS 2017 2437).
+2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679), vom 12. April 2017
+(AS 2017 2437) und vom 29. Mai 2017, in Kraft seit 31. Mai 2017 (AS 2017 3265).
 
 4
 
@@ -296,7 +296,7 @@ Entscheidung 93/195/EWG der Kommission vom 2. Februar 1993
 über die tierseuchenrechtlichen Bedingungen und die Beurkundung
 für die Wiedereinfuhr von registrierten Renn-, Turnier- und für
 kulturelle Veranstaltungen bestimmten Pferden nach vorübergehender
-Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/99, ABl. L 16 vom 20.01.2017, S. 44.
+Ausfuhr, ABl. L 86 vom 6.4.1993, S. 1; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/862, ABl. L 128 vom 19.5.2017, S. 55.
 
 8.
 
@@ -456,7 +456,7 @@ denen die Mitgliedstaaten die Einfuhr von lebenden Equiden sowie
 von Equidensperma, -eizellen und -embryonen zulassen, und zur
 Änderung der Entscheidungen 93/195/EWG und 94/63/EG, ABl. L 73
 vom 11.3.2004, S. 1; zuletzt geändert durch Durchführungsbeschluss
-(EU) 2017/99, ABl. L 16 vom 20.01.2017, S. 44.
+(EU) 2017/862, ABl. L 128 vom 19.5.2017, S. 55.
 
 25. Verordnung (EG)
 Nr. 136/2004
@@ -870,13 +870,13 @@ Publikationsdaten
 64. Verordnung (EU)
 Nr. 142/2011
 
-Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar
-2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des
-Europäischen Parlaments und des Rates mit Hygienevorschriften für
-nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates
-hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54
-vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2015/9,
-ABl. L 3 vom 7.1.2015, S. 10.
+Verordnung (EU) Nr. 142/2011 der Kommission vom
+25. Februar 2011 zur Durchführung der Verordnung (EG)
+Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
+tierische Nebenprodukte sowie zur Durchführung der Richtlinie
+97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
+Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2017/786, ABl. L 119 vom 9.5.2017, S. 1.
 
 65. Beschluss
 2011/163/EU
@@ -1085,7 +1085,7 @@ ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (
 
 Landwirtschaftliche Produktion
 
-Anhang 3
+Anhang 39
 (Art. 3)
 
 Tierprodukte mit erhöhtem tierseuchenpolizeilichem oder
@@ -1095,13 +1095,14 @@ Risiko nach Artikel 8 Absatz 1 Buchstabe a EDAV-DS sind Tierprodukte, für die
 eines der folgenden Begleitdokumente erforderlich ist:
 
 9
+10
 
 16
 
 1.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von rohem Heimtierfutter zur
-Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/20119.
+Abgabe an den Endverbraucher oder die Endverbraucherin oder von tierischen Nebenprodukten zur Verfütterung an Pelztiere nach Anhang XV Kapitel 3 Buchstabe D der Verordnung (EU) Nr. 142/201110.
 
 2.
 
@@ -1136,21 +1137,23 @@ der Verordnung (EU) Nr. 142/2011.
 Mustererklärung für die Einfuhr von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen
 Hornmehl) sowie Hufen und Hufprodukten (ausgenommen Hufmehl), die
 nicht zur Verwendung als Futtermittel-Ausgangserzeugnisse, organische
-Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang
-XV Kapitel 16 der Verordnung (EU) Nr. 142/2011.
 
+Bereinigt gemäss Ziff. I der V des BLV vom 29. Mai 2017, in Kraft seit 31. Mai 2017
+(AS 2017 3265)
 Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
 der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
 gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben
 und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
-2015/9, ABl. L 3 vom 7.1.2015, S. 10.
+2017/786, ABl. L 119 vom 9.5.2017, S. 1.
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
 
-8.
-
 916.443.106
+
+Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang
+XV Kapitel 16 der Verordnung (EU) Nr. 142/2011.
+8.
 
 Bescheinigung für die Einfuhr oder Durchfuhr von Hörnern und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl),
 die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln bestimmt sind, nach Anhang XV Kapitel 18 der Verordnung
@@ -1621,14 +1624,14 @@ andere Tierprodukte und für die verschiedenen Temperaturkategorien;
 j. eine angemessene Ausrüstung für einen raschen Informationsaustausch
 über TRACES;
 k. die Dienste eines Betriebs, der in der Lage ist, die in der Verordnung
-vom 25. Mai 201110 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
+vom 25. Mai 201111 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
 l. an geeigneten Orten aufbewahrte Reinigungs- und Desinfektionsmittel,
 -geräte und -vorrichtungen oder Vergabe der Reinigungs- und Desinfektionsarbeiten an eine unabhängige Reinigungsfirma, wobei die
 Wirksamkeit der Arbeiten nachweislich dokumentiert sein muss; und
 m. Vorrichtungen, in denen Proben unter kontrollierten Temperaturbedingungen vor ihrer Weitersendung zum Labor vorübergehend gelagert
 werden können, sowie geeignete Transportbehälter für diese Proben.
 
-10
+11
 
 26
 
