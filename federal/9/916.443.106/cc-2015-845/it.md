@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170414-it-pdf-a.pdf"
+version: "2017-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 14 aprile 2017)
+del 18 novembre 2015 (Stato 31 maggio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -258,8 +258,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU
 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen.
 2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515), del 9 mar. 2017 (RU 2017 703),
-del 24 mar. 2017 (RU 2017 1679) e del 12 apr. 2017, in vigore dal 14 apr. 2017 (RU 2017
-2437).
+del 24 mar. 2017 (RU 2017 1679), del 12 apr. 2017 (RU 2017 2437) e del 29 mag. 2017,
+in vigore dal 31 mag. 2017 (RU 2017 3265).
 
 4
 
@@ -297,8 +297,8 @@ relativa alle condizioni di polizia sanitaria e alla certificazione
 veterinaria cui è subordinata la reintroduzione di cavalli registrati per
 corse, competizioni e manifestazioni culturali dopo un’esportazione
 temporanea, GU L 86 del 6.4.1993, pag. 1; modificata da ultimo dalla
-decisione di esecuzione (UE) 2017/99, GU L 16 del 20.01.2017,
-pag. 44.
+decisione di esecuzione (UE) 2017/862, GU L 128 del 19.5.2017,
+pag. 55.
 
 8.
 
@@ -448,7 +448,7 @@ stabilisce l’elenco dei paesi terzi e delle parti di territorio dei paesi
 terzi da cui gli Stati membri autorizzano le importazioni di equidi vivi
 nonché di sperma, ovuli ed embrioni della specie equina e che modifica le decisioni 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004,
 pag. 1; modificata da ultimo dalla decisione di esecuzione (UE)
-2017/99, GU L 16 del 20.01.2017, pag. 44.
+2017/862, GU L 128 del 19.5.2017, pag. 55.
 
 25. Regolamento (CE) Regolamento (CE) n. 136/2004 della Commissione, del 22 gennaio
 n. 136/2004
@@ -802,16 +802,15 @@ specie ovina e caprina nell’Unione, GU L 228 del 31.8.2010, pag. 74;
 modificata da ultimo dalla decisione di esecuzione 2014/802/UE,
 GU L 331 del 18.11.2014, pag. 28.
 
-64. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio
+64. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del
 n. 142/2011
-2011, recante disposizioni di applicazione del regolamento (CE)
-n. 1069/2009 del Parlamento europeo e del Consiglio recante norme
-sanitarie relative ai sottoprodotti di origine animale e ai prodotti
-derivati non destinati al consumo umano, e della direttiva 97/78/CE
-del Consiglio per quanto riguarda taluni campioni e articoli non
-sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
-pag. 1, modificato da ultimo dal regolamento (UE) 2015/9, GU L 3
-del 7.1.2015, pag. 10.
+25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio
+recante norme sanitarie relative ai sottoprodotti di origine animale e ai
+prodotti derivati non destinati al consumo umano, e della direttiva
+97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
+non sottoposti a controlli veterinari alla frontiera, GU L 54 del
+26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
+2017/786, GU L 119 del 9.5.2017, pag. 1.
 
 11
 
@@ -1037,22 +1036,23 @@ e prodotti animali nel traffico con Paesi terzi. O del DFI
 
 916.443.106
 
-Allegato 3
+Allegato 39
 (art. 3)
 
 Prodotti animali che comportano rischi più elevati di epizoozie e
 per l’igiene delle derrate alimentari
-I prodotti animali che comportano rischi più elevati di epizoozie e per l’igiene delle
+I prodotti animali che comportano rischi più elevati di epizoozie o per l’igiene delle
 derrate alimentari secondo l’articolo 8 capoverso 1 lettera a OITE-PT sono prodotti
 per i quali è indispensabile uno dei seguenti documenti di accompagnamento:
 
 9
+10
 
 1.
 
 Certificato per la spedizione / il transito di alimenti greggi per animali da
 compagnia destinati alla vendita diretta o di sottoprodotti di origine animale
-per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/20119.
+per lʼalimentazione di animali da pelliccia secondo lʼallegato XV capoverso 3 (D) del regolamento (UE) n. 142/201110.
 
 2.
 
@@ -1088,11 +1088,15 @@ n. 142/2011.
 Modello di dichiarazione per la dichiarazione dellʼimportatore per la spedizione di ossa e prodotti a base di ossa (esclusa la farina di ossa), corna e prodotti a base di corna (esclusa la farina di corna) o zoccoli e prodotti a base di
 zoccoli (esclusa la farina di zoccoli) da non utilizzare come materie prime
 
-Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del
-Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti
-derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per
-quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE) n. 2015/9,
-GU L 3 del 7.1.2015, pag. 10.
+Aggiornato dal n. I dell’O dell’USAV del 29 mag. 2017, in vigore dal 31 mag. 2017
+(RU 2017 3265).
+Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante
+disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e
+del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai
+prodotti derivati non destinati al consumo umano e della direttiva 97/78/CE del Consiglio
+per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla
+frontiera, GU L 54 del 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
+n. 2017/786, GU L 119 del 9.5.2017, pag. 1.
 
 15
 
@@ -1614,14 +1618,14 @@ j.
 attrezzature adeguate che consentano scambi rapidi di informazioni
 mediante TRACES;
 k. i servizi di unʼazienda che sia in grado di effettuare i trattamenti previsti
-nell’ordinanza del 25 maggio 201110 concernente l’eliminazione dei
+nell’ordinanza del 25 maggio 201111 concernente l’eliminazione dei
 sottoprodotti di origine animale;
 l. prodotti, attrezzature e impianti di pulizia e disinfezione correttamente
 situati e adeguati alle necessità del posto, oppure un sistema documentato ed efficace di pulizia e disinfezione ad opera di unʼimpresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a
 controllo della temperatura in attesa del loro invio al laboratorio, nonché contenitori adeguati al trasporto di tali campioni.
 
-10
+11
 
 RS 916.441.22
 

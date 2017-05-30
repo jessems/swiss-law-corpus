@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170414-fr-pdf-a.pdf"
+version: "2017-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170531-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 14 avril 2017)
+du 18 novembre 2015 (Etat le 31 mai 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -266,8 +266,8 @@ du 27 mai 2016 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 août 2016
 (RO 2016 2911), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 8 fév. 2017 (RO 2017 515), du
-9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679) et du 12 avr. 2017, en
-vigueur depuis le 14 avr. 2017 (RO 2017 2437).
+9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679), du 12 avr. 2017
+(RO 2017 2437) et du 29 mai 2017, en vigueur depuis le 31 mai 2017 (RO 2017 3265).
 
 4
 
@@ -304,7 +304,7 @@ Décision 93/195/CEE de la Commission du 2 février 1993 relative aux
 conditions sanitaires et à la certification sanitaire requises pour la
 réadmission de chevaux enregistrés en vue des courses, de la compétition et de manifestations culturelles après exportation temporaire,
 JO L 86 du 6.4.1993, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2017/99, JO L 16 du 20.1.2017, p. 44.
+d’exécution (UE) 2017/862, JO L 128 du 19.5.2017, p. 55.
 
 8.
 
@@ -458,7 +458,7 @@ la liste des pays tiers et des parties de territoires de ces pays en provenance 
 d’équidés vivants et de sperme, d’ovules et d’embryons de l’espèce
 équine, et modifiant les décisions 93/195/CEE et 94/63/CE, JO L 73
 du 11.3.2004, p. 1; modifiée en dernier lieu par la décision
-d’exécution (UE) 2017/99, JO L 16 du 20.1.2017, p. 44.
+d’exécution (UE) 2017/862, JO L 128 du 19.5.2017, p. 55.
 
 25. Règlement (CE)
 no 136/2004
@@ -870,8 +870,8 @@ européen et du Conseil établissant des règles sanitaires applicables aux
 sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
-directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
-règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10
+directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
+règlement (UE) no 2017/786, JO L 119 du 9.5.2017, p. 1.
 
 65. Décision
 2011/163/UE
@@ -1100,7 +1100,7 @@ maladie, JO L 59 du 4.3.2008, p. 19; modifiée en dernier lieu par la décision 
 
 Production agricole
 
-Annexe 3
+Annexe 39
 (art. 3)
 
 Produits d’origine animale qui présentent un risque élevé sur
@@ -1111,6 +1111,7 @@ des épizooties ou de l’hygiène des denrées alimentaires visés à l’art. 
 OITE-PT sont des produits qui doivent être munis d’un des documents d’accompagnement suivants:
 
 9
+10
 
 16
 
@@ -1118,7 +1119,7 @@ OITE-PT sont des produits qui doivent être munis d’un des documents d’accom
 
 Certificat sanitaire pour les aliments crus pour animaux familiers destinés à
 la vente directe ou pour les sous-produits animaux devant servir à l’alimentation des animaux à fourrure, destinés à être expédiés vers l’UE ou à transiter par celle-ci conformément à l’annexe XV, chap. 3, let. D, du règlement
-(UE) no 142/20119.
+(UE) no 142/201110.
 
 2.
 
@@ -1146,22 +1147,25 @@ l’annexe XV, chap. 14, let. A, du règlement (UE) no 142/2011.
 6.
 
 Certificat sanitaire pour les dérivés lipidiques non destinés à la consommation humaine, à utiliser comme aliments pour animaux ou en dehors de la
-chaîne alimentaire animale et destinés à être expédiés vers l’UE ou à transiter par celle-ci, conformément à l’annexe XV, chap. 14, let. B, du règlement
-(UE) no 142/2011.
+chaîne alimentaire animale et destinés à être expédiés vers l’UE ou à transi-
 
+Mise à jour selon le ch. I de l’O de l’OSAV du 29 mai 2017, en vigueur depuis le
+31 mai 2017 (RO 2017 3265).
 Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
 règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
 sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
 consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
-aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier
-lieu par le règlement (UE) no 2015/9, JO L 3 du 7.1.2015, p. 10.
+aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
+lieu par le règlement (UE) no 2017/786, JO L 119 du 9.5.2017, p. 1.
 
 Echanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
 
 916.443.106
 
+ter par celle-ci, conformément à l’annexe XV, chap. 14, let. B, du règlement
+(UE) no 142/2011.
 7.
 
 Modèle de déclaration pour l’importateur d’os et de produits à base d’os (à
@@ -1700,7 +1704,7 @@ i. de locaux de réfrigération et d’installations où sont conservés sépar�
 chaque catégorie de produits;
 j. d’équipements appropriés permettant des échanges d’informations rapides, par le biais de TRACES;
 k. des services d’une entreprise apte à procéder aux traitements prévus par
-l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux10;
+l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux11;
 l. d’un équipement et de produits de nettoyage et de désinfection rangés
 dans un lieu approprié et adaptés aux besoins du poste, ou d’un système
 éprouvé de nettoyage et de désinfection par une entreprise externe;
@@ -1709,7 +1713,7 @@ et documentée; et
 m. d’installations pour l’entreposage temporaire des échantillons sous contrôle de la température dans l’attente de leur envoi au laboratoire, ainsi
 que de conteneurs adaptés au transport de ces échantillons.
 
-10
+11
 
 26
 
