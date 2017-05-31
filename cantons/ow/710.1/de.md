@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1179/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.1/versions/1222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Baugesetz
 
-vom 12.06.1994 (Stand 01.01.2017)
+vom 12.06.1994 (Stand 01.06.2017)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -133,7 +133,7 @@ als Gesetz:
 
 <sup>1</sup> Der Bauzone zugewiesene Grundstücke sind innerhalb von zehn Jahren nach realisierter Groberschliessung zu überbauen, sofern keine andern längerfristigen Entwicklungsziele im Sinne von Art. 11 Abs. 2 dieses Gesetzes vorliegen. Die Frist beginnt frühestens mit Inkrafttreten dieser Bestimmung zu laufen. Die Frist steht still, wenn sich der Baubeginn aus Gründen, welche die Bauherrschaft nicht zu vertreten hat, verzögert.
 
-<sup>2</sup> Werden die Grundstücke innerhalb der in Absatz 1 festgelegten Frist nicht überbaut, so kann die Gemeinde jederzeit das gesetzliche Kaufrecht zum Verkehrswert geltend machen, sofern das öffentliche Interesse die entgegenstehenden privaten Interessen überwiegt. Will die Gemeinde das Kaufrecht ausüben, so erlässt sie eine entsprechende Verfügung. Das Kaufrecht kann im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung angemerkt werden. Beschwerden gegen die Feststellung des Verkehrswerts entscheidet die Schätzungskommission, alle anderen Beschwerden der Regierungsrat. Auf diesem Weg erworbene Grundstücke sind innert nützlicher Frist der Überbauung zuzuführen. Der Regierungsrat kann die Einzelheiten zum Vollzug in Ausführungsbestimmungen regeln.
+<sup>2</sup> Werden die Grundstücke innerhalb der in Absatz 1 festgelegten Frist nicht überbaut, so kann die Gemeinde jederzeit das gesetzliche Kaufrecht zum Verkehrswert geltend machen, sofern das öffentliche Interesse die entgegenstehenden privaten Interessen überwiegt. Will die Gemeinde das Kaufrecht ausüben, so erlässt sie eine entsprechende Verfügung. Das Kaufrecht ist im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung anzumerken. Beschwerden gegen die Feststellung des Verkehrswerts entscheidet die Schätzungskommission, alle anderen Beschwerden der Regierungsrat. Auf diesem Weg erworbene Grundstücke sind innert nützlicher Frist der Überbauung zuzuführen. Der Regierungsrat kann die Einzelheiten zum Vollzug in Ausführungsbestimmungen regeln. \*
 
 <sup>3</sup> Um die Baulandverfügbarkeit sicherzustellen oder zu steigern, kann die Gemeinde mit den Grundeigentümern verwaltungsrechtliche Verträge abschliessen, welche insbesondere ein Kaufrecht zugunsten der Gemeinde vor Ablauf der in Absatz 1 festgelegten Frist vorsehen.
 
@@ -361,7 +361,7 @@ Der Gemeinderat kann im Einzelfall weitere Unterlagen verlangen.
 
 <sup>4</sup> Bei leitungsgebundenen Erschliessungsanlagen können neben Erschliessungsbeiträgen auch Anschluss- und Benützungsgebühren erhoben werden.
 
-<sup>5</sup> Die Gemeinden und die Versorgungswerke gemäss Art. 28 Abs. 1 dieses Gesetzes haben für ihre Forderungen aus Erschliessungs- und Anschlussbeiträgen Anspruch auf Errichtung eines gesetzlichen, allen eingetragenen Belastungen vorgehenden Grundpfandes. Das Pfandrecht muss spätestens zwölf Monate nach Fälligkeit der Forderung im Grundbuch eingetragen werden.
+<sup>5</sup> Die Gemeinden und die Versorgungswerke gemäss Art. 28 Abs. 1 dieses Gesetzes haben für ihre Forderungen aus Erschliessungs- und Anschlussbeiträgen Anspruch auf Errichtung eines gesetzlichen Grundpfandes. \*
 
 ###### Art. 30 \* Erschliessungsprogramm und -reglement
 
@@ -661,7 +661,7 @@ In jedem Fall dürfen durch die Ausnahmebewilligungen weder andere wichtige öff
 
 <sup>4</sup> Wird der verfügte Zustand nicht innert angesetzter Frist hergestellt, so kann der Gemeinderat die erforderlichen Massnahmen auf Kosten der Bauherrschaft durchführen lassen. Die Gemeinde kann die Bauherrschaft verpflichten, die mutmasslichen Kosten der Ersatzvornahme sicherzustellen.
 
-<sup>5</sup> Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht, das den bereits eingetragenen Pfandrechten im Rang nachgeht. Das Pfandrecht muss spätestens zwölf Monate nach Fälligkeit der Forderung im Grundbuch eingetragen werden.
+<sup>5</sup> Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht. Das Pfandrecht muss innert vier Monaten seit Fälligkeit der Forderung, spätestens aber zwei Jahre seit der Entstehung der Forderung im Grundbuch eingetragen werden. \*
 
 ###### Art. 59 Gebühren
 
@@ -778,7 +778,8 @@ geändert durch:
 - den Nachtrag vom 14. April 2011 (Zonen für Arbeitsgebiete von kantonalem Interesse), in Kraft seit 1. Juni 2011 (OGS 2011, 26 und 31),
 - Nachtrag vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
 - Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 Der Nachtrag zum Baugesetz (Dringliche Umsetzung der Richtplanung im Bereich von Zonen mit hoher Wohnqualität von kantonalem Interesse sowie von Arbeitsgebieten von kantonalem Interesse) vom 30. April 2009 (OGS 2009, 21) wurde vom Volk abgelehnt (OGS 2009, 51)
 
@@ -885,6 +886,9 @@ OGS 1995, 22
 | 19.05.2016 | 01.01.2017 | Art. 5 Abs. 1, b. | eingefügt | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 5 Abs. 1, c. | eingefügt | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 18 Abs. 9 | geändert | OGS 2016, 35 |
+| 01.12.2016 | 01.06.2017 | Art. 11a Abs. 2 | geändert | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 29 Abs. 5 | geändert | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 58 Abs. 5 | geändert | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -903,6 +907,7 @@ OGS 1995, 22
 | Art. 9 Abs. 3 | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 26 |
 | Art. 9 Abs. 4 | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 26 |
 | Art. 11a | 30.04.2009 | 01.07.2009 | eingefügt | OGS 2009, 20 |
+| Art. 11a Abs. 2 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 15 | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
 | Art. 16 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 16 Abs. 2 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
@@ -935,6 +940,7 @@ OGS 1995, 22
 | Art. 28 Abs. 2 | 30.04.2009 | 01.07.2009 | geändert | OGS 2009, 20 |
 | Art. 28 Abs. 6 | 18.12.2003 | 01.01.2004 | eingefügt | OGS 2003, 58 |
 | Art. 28a | 30.04.2009 | 01.07.2009 | eingefügt | OGS 2009, 20 |
+| Art. 29 Abs. 5 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 30 | 30.04.2009 | 01.07.2009 | totalrevidiert | OGS 2009, 20 |
 | Art. 34 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 36 Abs. 1 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
@@ -980,6 +986,7 @@ OGS 1995, 22
 | Art. 45 Abs. 8 | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 45 Abs. 9 | 29.01.2015 | 01.01.2016 | eingefügt | OGS 2015, 7 |
 | Art. 49 | 14.04.2011 | 01.06.2011 | totalrevidiert | OGS 2011, 25 |
+| Art. 58 Abs. 5 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 61 Abs. 5 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 61 Abs. 5 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 62 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
