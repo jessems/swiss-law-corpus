@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "171.1"
 title: "Gesetz über die Besorgung der Angelegenheiten des katholischen und des evangelischen Konfessionsteiles"
 lang: "de"
-version: "1996-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/171.1/versions/774/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/171.1/versions/2221/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14567"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Besorgung der Angelegenheiten des katholischen und des evang
 
 (KonfG)
 
-vom 25.06.1923 (Stand 09.11.1995)
+vom 25.06.1923 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen,
 
@@ -74,20 +74,22 @@ verordnet als Gesetz:[^4]
 
 <sup>3</sup> …\*
 
+<sup>4</sup> Die Verwaltungsrekurskommission beurteilt personalrechtliche Klagen aus öffentlich-rechtlichen Anstellungsverträgen von Kirchgemeinden und Konfessionsteilen in erster, das Verwaltungsgericht in zweiter Instanz. Voraussetzungen und Verfahren richten sich sachgemäss nach Art. 78 bis 88 des Personalgesetzes vom 25. Januar 2011[^11]. Für das Schlichtungsverfahren setzen die Konfessionsteile eigene Schlichtungsstellen ein.\*
+
 ###### Art. 8
 
 <sup>1</sup> Dieses Gesetz tritt sofort in Vollzug.
 
 <sup>2</sup> Durch dieses Gesetz werden aufgehoben:
 
-- 1. das Gesetz vom 18. August 1859 über die Besorgung der konfessionellen Angelegenheiten beider Konfessionen,[^11]
-- 2. der Beschluss des Regierungsrates vom 24. September 1866 betreffend die Beeidigung von fremden Geistlichen,[^12]
-- 3. der Beschluss des Regierungsrates vom 5. Juli 1873 betreffend die Ausübung des hoheitlichen Plazetes bei Pfrundbesetzungen,[^13]
-- 4. die Verordnung vom 19. August 1873 betreffend das Verbot der Teilnahme st.gallischer Geistlicher an Priesterexerzitien in auswärtigen Diözesen,[^14]
-- 5. der Grossratsbeschluss vom 3. Juni 1874 betreffend das Recht der Zurückziehung des für Verleihung geistlicher Ämter erteilten Plazets und die Plazetierung von Vikariatswahlen,[^15]
-- 6. der Beschluss des Regierungsrates vom 31. Dezember 1883 betreffend einen Zusatz zu dem oben unter Ziffer 3 erwähnten Beschlusse,[^16]
-- 7. Art. 4 des Gesetzes vom 27. Januar 1859 betreffend das Steuerwesen der Gemeinden, soweit dieser Artikel für die Kirchgemeinden eine regierungsrätliche Bewilligung zur Erhebung ausserordentlicher Steuern vorsieht,[^17]
-- 8. Art. 9 des Ausführungsbeschlusses zum Bistumskonkordat vom 11. März 1847,[^18]
+- 1. das Gesetz vom 18. August 1859 über die Besorgung der konfessionellen Angelegenheiten beider Konfessionen,[^12]
+- 2. der Beschluss des Regierungsrates vom 24. September 1866 betreffend die Beeidigung von fremden Geistlichen,[^13]
+- 3. der Beschluss des Regierungsrates vom 5. Juli 1873 betreffend die Ausübung des hoheitlichen Plazetes bei Pfrundbesetzungen,[^14]
+- 4. die Verordnung vom 19. August 1873 betreffend das Verbot der Teilnahme st.gallischer Geistlicher an Priesterexerzitien in auswärtigen Diözesen,[^15]
+- 5. der Grossratsbeschluss vom 3. Juni 1874 betreffend das Recht der Zurückziehung des für Verleihung geistlicher Ämter erteilten Plazets und die Plazetierung von Vikariatswahlen,[^16]
+- 6. der Beschluss des Regierungsrates vom 31. Dezember 1883 betreffend einen Zusatz zu dem oben unter Ziffer 3 erwähnten Beschlusse,[^17]
+- 7. Art. 4 des Gesetzes vom 27. Januar 1859 betreffend das Steuerwesen der Gemeinden, soweit dieser Artikel für die Kirchgemeinden eine regierungsrätliche Bewilligung zur Erhebung ausserordentlicher Steuern vorsieht,[^18]
+- 8. Art. 9 des Ausführungsbeschlusses zum Bistumskonkordat vom 11. März 1847,[^19]
 - 9. alle mit diesem Gesetze im Widerspruche stehenden gesetzlichen Bestimmungen, Verordnungen und sonstigen Erlasse.
 
 nGS 31–2
@@ -101,6 +103,7 @@ nGS 31–2
 | Art. 2, Abs. 3 | aufgehoben | 15–59 | 23.08.1979 | *keine Angabe* |
 | Art. 4 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 7, Abs. 3 | aufgehoben | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 7, Abs. 4 | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -111,6 +114,7 @@ nGS 31–2
 | 23.08.1979 | *keine Angabe* | Art. 2, Abs. 3 | aufgehoben | 15–59 |
 | 09.11.1995 | *keine Angabe* | Art. 4 | geändert | 31–27 |
 | 09.11.1995 | *keine Angabe* | Art. 7, Abs. 3 | aufgehoben | 31–27 |
+| 31.01.2017 | 01.06.2017 | Art. 7, Abs. 4 | eingefügt | 2017-032 |
 
 [^1]: sGS 111.1.
 [^2]: aGS 1, 332, und GS2, 79.
@@ -122,11 +126,12 @@ nGS 31–2
 [^8]: Departement des Innern, Art. 22 lit. e GeschR, sGS 141.3.
 [^9]: Übereinkunft des Katholischen Grossratskollegiums mit dem Heiligen Stuhle über Reorganisation des Bistums St.Gallen, sGS 173.1.
 [^10]: Art.41 VKK, sGS 173.5; Art. 19 und Art. 57 Abs. 2 lit. g der Verfassung der evangelisch-reformierten Kirche, sGS 175.1; Art. 164 und 166 der Kirchenordnung der evangelisch-reformierten Kirche, sGS 175.11.
-[^11]: aGS 1, 332, und GS2, 79.
-[^12]: aGS 1, 335.
-[^13]: GS2, 77.
-[^14]: GS2, 87.
-[^15]: GS2, 237.
-[^16]: GS4, 150.
-[^17]: aGS 3, 399; inzwischen als Ganzes aufgehoben durch Art. 168 Ziff. 6 des G über die Staats- und Gemeindesteuern vom 17. April 1944, bGS 4, 3.
-[^18]: aGS 1, 369, inzwischen als Ganzes aufgehoben durch Beschluss des Katholischen Kollegiums vom 4. Oktober 1960, nGS 1, 426.
+[^11]: sGS 143.1.
+[^12]: aGS 1, 332, und GS2, 79.
+[^13]: aGS 1, 335.
+[^14]: GS2, 77.
+[^15]: GS2, 87.
+[^16]: GS2, 237.
+[^17]: GS4, 150.
+[^18]: aGS 3, 399; inzwischen als Ganzes aufgehoben durch Art. 168 Ziff. 6 des G über die Staats- und Gemeindesteuern vom 17. April 1944, bGS 4, 3.
+[^19]: aGS 1, 369, inzwischen als Ganzes aufgehoben durch Beschluss des Katholischen Kollegiums vom 4. Oktober 1960, nGS 1, 426.
