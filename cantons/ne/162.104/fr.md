@@ -3,23 +3,22 @@ jurisdiction: "NE"
 number: "162.104"
 title: "Règlement du Tribunal cantonal"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64219/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/226026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12289"
 format: "pdf"
 ---
 
 162.104
 20
-décembre
-2010
+mars
+2017
 
 Règlement
 du Tribunal cantonal
 
-Etat au
-er
-1 janvier 2011
+État au
+1er juin 2017
 
 TITRE PREMIER
 Le Tribunal cantonal
@@ -52,7 +51,7 @@ personnels sont pris en considération.
 2
 
 Elle statue définitivement sur les demandes d'accès à des documents officiels
-concernant les activités du Tribunal cantonal (art. 32, al. 1 LTAE1)).
+concernant les activités du Tribunal cantonal (art. 32, al. 1 LTAE).
 3
 
 Elle exerce toutes les autres compétences qui lui sont attribuées par la loi ou
@@ -61,29 +60,26 @@ Art. 4
 
 1
 
-La Cour plénière:
+La Cour plénière :
 
 a) désigne le président du Tribunal cantonal, pour une période de deux ans, et
-son vice-président ainsi que son représentant, et son suppléant, auprès de
-la commission administrative des autorités judiciaires.
-b) désigne une commission administrative, une commission pour gérer sa
+son vice-président, en tenant compte de l’ancienneté au Tribunal cantonal.
+b) désigne son représentant, et son suppléant, auprès de la commission
+administrative des autorités judiciaires.
+c) désigne une commission administrative, une commission pour gérer sa
 bibliothèque, une commission bâtiments et matériel, une commission
 banque de données/site Internet et le responsable de la formation des
 stagiaires. Elle peut créer d'autres commissions, selon les besoins.
 
-o
-
-FO 2010 N 52
-1)
-RSN 150.50
+FO 2017 No 20
 
 1
 
 162.104
-c) préavise, à l'intention du Conseil de la magistrature, les demandes de
-congé des magistrats (art. 41 LMSA2)) et adresse, au bureau de ce dernier,
-les demandes de suppléances extraordinaires (art. 55 OJN3)).
-d) examine les questions de jurisprudence qui divisent les cours du Tribunal
+d) préavise, à l'intention du Conseil de la magistrature, les demandes de
+congé des magistrats (art. 41 LMSA) et adresse, au bureau de ce dernier,
+les demandes de suppléances extraordinaires (art. 55 OJN).
+e) examine les questions de jurisprudence qui divisent les cours du Tribunal
 cantonal.
 2
 
@@ -96,17 +92,31 @@ membres présents du Tribunal, le deuxième la majorité relative. En cas
 d'égalité de suffrages, le président procède au tirage au sort.
 2
 
-A la demande d'un des membres de la Cour plénière, la désignation a lieu au
+À la demande d'un des membres de la Cour plénière, la désignation a lieu au
 scrutin secret.
+Art. 5bis 1En cas d’absence de candidature pour une fonction énumérée à
+l’article 4, alinéa 1, lettre b, la Cour plénière désigne à cette fonction un
+membre du Tribunal cantonal en tenant compte de l’ancienneté au sein du
+Tribunal cantonal et d’une alternance à cette fonction des juges attribués à la
+Cour de droit public et des juges attribués aux autres cours du Tribunal
+cantonal.
+2
+
+Le membre du Tribunal cantonal qui a déjà présidé la commission
+administrative des autorités judiciaires, le Conseil de la magistrature ou qui
+serait touché par une mise à la retraite au sens de l’article 7a LMSA 1) avant la
+fin de la durée du mandat, peut refuser sa désignation.
 
 CHAPITRE 2
 Séances
 Art. 6 1La Cour plénière se réunit régulièrement sur convocation du président
 ou à la demande d'un de ses membres.
 2
+
 Les séances de la Cour plénière ne sont pas publiques.
+
 Art. 7 La récusation des membres de la Cour plénière est réglée par la loi sur
-la procédure et la juridiction administratives (LPJA), du 27 juin 19794).
+la procédure et la juridiction administratives (LPJA), du 27 juin 19792).
 Art. 8 1La Cour plénière siège valablement si la majorité de ses membres
 sont présents.
 2
@@ -116,15 +126,23 @@ Elle prend ses décisions à la majorité de ses membres présents.
 3
 
 Chaque membre présent a une voix.
-
-4
-
 L’abstention est admissible sauf dans le cas visé à l'article 3, alinéa 2.
 
+4
 5
 
-Le président vote. En cas d'égalité des voix, son vote compte double;
-toutefois, s'il s'agit d'une nomination, c'est le sort qui décide (article 5).
+Le président vote. En cas d'égalité des voix, son vote compte double ;
+toutefois, s'il s'agit d'une nomination, c'est le sort qui décide (art. 5).
+
+1)
+2)
+
+2
+
+RSN 162.7
+RSN 152.130
+
+162.104
 6
 
 Le président peut recourir à une autre procédure de vote, notamment par
@@ -138,40 +156,30 @@ décisions prises.
 
 Les décisions notifiées par la Cour plénière sont signées par le président et le
 greffier.
-2)
-3)
-4)
 
-2
-
-RSN 162.7
-RSN 161.1
-RSN 152.130
-
-162.104
 CHAPITRE 3
 Présidence
 Art. 11 En cas d'empêchement, le président est remplacé par le viceprésident, à défaut par un autre juge, en suivant le rang occupé au Tribunal
 cantonal.
-Art. 12 Le président du Tribunal cantonal a notamment les tâches suivantes:
-a) il prépare et dirige les séances de la Cour plénière;
-b) il veille à une prompte liquidation des affaires de la cour plénière;
+Art. 12 Le président du Tribunal cantonal a notamment les tâches suivantes :
+a) il prépare et dirige les séances de la Cour plénière ;
+b) il veille à une prompte liquidation des affaires de la cour plénière ;
 c) il reçoit la correspondance, la fait enregistrer par le greffe et la communique
-en tant que besoin à la première séance qui suit sa réception;
+en tant que besoin à la première séance qui suit sa réception ;
 d) il fait préparer et soumet à l'approbation de la Cour plénière, tous les six
-mois, un état des cours;
-e) il prend les dispositions qui permettent:
-- de constituer une cour en tout temps;
-- d'atteindre d'autres juges en cas de nécessité;
+mois, un état des cours ;
+e) il prend les dispositions qui permettent :
+- de constituer une cour en tout temps ;
+- d'atteindre d'autres juges en cas de nécessité ;
 f) il exerce la surveillance générale sur le greffe en collaboration avec le
 Secrétaire général.
 Art. 13
 
 1
 
-En cas d'urgence, le président peut:
+En cas d'urgence, le président peut :
 
-a) ordonner des mesures provisionnelles;
+a) ordonner des mesures provisionnelles ;
 b) prendre une décision à la place de la Cour plénière, si cette dernière n'a
 pas la possibilité de le faire.
 2
@@ -182,6 +190,9 @@ Le président informe la Cour plénière des mesures ou décisions qu'il a prise
 
 La Cour plénière peut révoquer les décisions présidentielles.
 
+3
+
+162.104
 TITRE III
 Les cours
 CHAPITRE PREMIER
@@ -190,12 +201,12 @@ Art. 14
 
 1
 
-Le Tribunal cantonal est composé des cours suivantes:
+Le Tribunal cantonal est composé des cours suivantes :
 
-a) la Cour civile (CCIV);
-b) la Cour des mesures de protection de l’enfant et de l’adulte (CMPEA);
-c) l’Autorité de recours en matière pénale (ARMP);
-d) la Cour pénale (CPEN);
+a) la Cour civile (CCIV) ;
+b) la Cour des mesures de protection de l’enfant et de l’adulte (CMPEA) ;
+c) l’Autorité de recours en matière pénale (ARMP) ;
+d) la Cour pénale (CPEN) ;
 e) la Cour de droit public (CDP).
 2
 
@@ -203,9 +214,6 @@ Les attributions des cours sont définies aux articles 40 à 48 OJN et dans les
 chapitres qui suivent.
 Art. 15 1Les cours se prononcent sur les questions d'organisation et de
 fonctionnement.
-3
-
-162.104
 2
 
 Elles prennent leurs décisions à la majorité de leurs membres.
@@ -220,10 +228,10 @@ Les séances des cours ne sont pas publiques.
 
 Art. 16 1En matière juridictionnelle, les cours statuent à trois juges, sauf
 disposition contraire de la loi.
-2
-
 Pour le surplus, les cours s’organisent elles-mêmes pour autant que la loi ou
 le présent règlement n’en disposent pas autrement.
+2
+
 Art. 17
 autres.
 
@@ -235,18 +243,22 @@ Les juges attribués aux diverses cours se suppléent les uns les
 
 En cas de besoin, le président de la cour fait appel à eux ou, à défaut, aux
 autres suppléants prévus par la loi.
-Art. 18 Chaque président de cour a en particulier les tâches suivantes:
+Art. 18 Chaque président de cour a en particulier les tâches suivantes :
 a) il désigne pour chaque cause un juge instructeur ou un juge assumant la
 direction de la procédure en veillant à une répartition équilibrée de la charge
-des membres de la cour;
+des membres de la cour ;
 b) il convoque la cour pour délibérer lorsque la loi le prévoit, lorsqu'il le juge
-nécessaire ou à la demande de l'un de ses membres;
+nécessaire ou à la demande de l'un de ses membres ;
 c) il établit le rôle des sessions publiques trois semaines à l'avance, et le
-communique aux membres de la cour;
-d) il dirige les délibérations;
+communique aux membres de la cour ;
+d) il dirige les délibérations ;
 e) il organise les échanges d'écritures précédant l'attribution des dossiers à un
-juge instructeur et prend les mesures nécessaires dans cet intervalle;
+juge instructeur et prend les mesures nécessaires dans cet intervalle ;
 f) il rend les décisions relevant de sa compétence en vertu de la loi.
+
+4
+
+162.104
 Art. 19 1Au terme de l'instruction, lorsque la cause est en état d'être jugée, le
 juge ou le greffier-rédacteur prépare un projet d'arrêt, qui est mis en circulation
 avec le dossier auprès des membres de la cour.
@@ -271,12 +283,10 @@ selon les besoins.
 
 Les cours siègent avec un greffier qui tient le procès-verbal.
 
-Art 21 Les décisions de la cour sont signées par le président de la cour, ou
+CHAPITRE 2
+Attribution des Cours civiles (art. 20, al. 2 OJN)
+Art. 21 Les décisions de la cour sont signées par le président de la cour, ou
 par un membre de la cour, ainsi que par le greffier du Tribunal cantonal ou l'un
-
-4
-
-162.104
 de ses substituts, ou le greffier d'audience lorsque la loi le prévoit, ou le
 greffier-juriste.
 Art. 22 Lorsqu'il s'agit de trancher une question importante ou de principe
@@ -292,17 +302,20 @@ Art. 24 1La Cour civile (CCIV) fonctionne comme instance unique cantonale
 (art. 5 et 8 CPC).
 2
 
-Elle comprend en outre les subdivisions suivantes:
+Elle comprend en outre les subdivisions suivantes :
 
-a) la Cour d’appel (CACIV);
-b) l'Autorité de recours en matière civile (ARMC);
+a) la Cour d’appel (CACIV) ;
+b) l'Autorité de recours en matière civile (ARMC) ;
 c) l'Autorité supérieure de surveillance en matière de poursuites et faillites
-(ASSLP);
-d) la Chambre des affaires arbitrales (CHAR, art. 356 CPC5)).
+(ASSLP) ;
+d) la Chambre des affaires arbitrales (CHAR, art. 356 CPC).
 3
 
 Chaque subdivision a un président et pour le surplus s'organise elle-même.
 
+5
+
+162.104
 CHAPITRE 3
 Organisation des Cours pénales
 Art. 25 1L'Autorité de recours en matière pénale comporte un président et des
@@ -310,7 +323,7 @@ vice-présidents.
 2
 
 Le président ou un vice-président assume la direction de la procédure, au
-sens du Code de procédure pénale6).
+sens du Code de procédure pénale.
 3
 
 La rédaction des décisions est confiée à l'un des juges, selon le mode de
@@ -336,25 +349,16 @@ rédiger le prononcé procède aux auditions.
 Si la participation d'un greffier-rédacteur à la rédaction de l'arrêt est prévue,
 celui-ci assiste aux débats éventuels.
 
-5)
-6)
-
-RS 272
-RS 312.0
-
-5
-
-162.104
 CHAPITRE 4
 Organisation de la Cour de droit public
 Art. 27 1La Cour de droit public se réunit sur convocation du président ou à la
 demande de l'un de ses membres.
 2
 
-La cour:
+La cour :
 
-a) procède aux échanges de vues au sens de l'article 9, alinéa 2, LPJA;
-b) statue sur la récusation de ses membres (art. 12 LPJA);
+a) procède aux échanges de vues au sens de l'article 9, alinéa 2 LPJA ;
+b) statue sur la récusation de ses membres (art. 12 LPJA) ;
 c) désigne le président des Tribunaux arbitraux institués par la législation
 fédérale en matière d'assurances sociales.
 3
@@ -375,8 +379,11 @@ confiée.
 3
 
 En matière pénale, ils peuvent procéder à toute audition sur délégation de
-l'autorité pénale à laquelle ils sont rattachés (art. 25 LI-CPP7) et 142, al. 1
-CPP).
+l'autorité pénale à laquelle ils sont rattachés (art. 25 LI-CPP et 142, al.1 CPP).
+
+6
+
+162.104
 4
 
 Dans la Cour de droit public, à tour de rôle, les greffières et greffiersrédacteurs sont chargés d'assister le président dans l'accomplissement de ses
@@ -390,40 +397,31 @@ de ses archives.
 
 Il est notamment chargé de l'enregistrement des causes, de la notification des
 actes, de la tenue des dossiers et procès-verbaux, de l'écriture des documents
-officiels, de la perception des émoluments dus à l'Etat et de la conservation
+officiels, de la perception des émoluments dus à l'État et de la conservation
 des archives, en se conformant aux instructions du juge.
 3
 
-Il tient à jour en particulier:
+Il tient à jour en particulier :
 
 a) le rôle des membres du Tribunal cantonal, avec leur répartition dans les
-différentes cours;
+différentes cours ;
 b) le rôle des avocats stagiaires.
-Art. 30 Le greffier a en particulier les tâches suivantes:
-a) il dirige et surveille le greffe et ses archives;
-7)
-
-6
-
-RSN 322.0
-
-162.104
-b) il reçoit toutes les communications adressées au Tribunal cantonal;
-c) il assume la comptabilité et la caisse du greffe;
-d) il tient la bibliothèque;
+Art. 30 Le greffier a en particulier les tâches suivantes :
+a) il dirige et surveille le greffe et ses archives ;
+b) il reçoit toutes les communications adressées au Tribunal cantonal ;
+c) il assume la comptabilité et la caisse du greffe ;
+d) il tient la bibliothèque ;
 e) il est l'interlocuteur du Secrétaire général pour l'établissement du budget et
-les comptes relatifs au Tribunal cantonal;
+les comptes relatifs au Tribunal cantonal ;
 f) il tient les statistiques du Tribunal cantonal.
-Art. 31 Le règlement du Tribunal cantonal, du 10 décembre 20078), demeure
+Art. 31 Le règlement du Tribunal cantonal, du 10 décembre 20073), demeure
 applicable dans les affaires de la compétence de ce dernier visées par l'article
 85 OJN.
-Art. 32 Le présent règlement s'applique dès son entrée en vigueur à toutes
-les causes de la compétence du Tribunal cantonal visées par l'article 83 OJN.
-Art. 33 Le présent règlement entre en vigueur le 1er janvier 2011. Il sera
-publié dans la Feuille officielle et inséré au Recueil systématique de la
-législation neuchâteloise.
+Art. 32 Le présent règlement entre en vigueur le 1er juin 2017. Il sera publié
+dans la Feuille officielle et inséré au Recueil systématique de la législation
+neuchâteloise.
 
-8)
+3)
 
 RSN 162.102
 
