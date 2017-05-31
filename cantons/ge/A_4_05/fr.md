@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/173538/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/173540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
@@ -130,27 +130,26 @@ Art. 17(8)
 Art. 18 Décision du Conseil d’Etat
 1 Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée
 également à la commune concernée, est motivée en cas de refus.(8)
-2 Il peut suspendre sa décision si l’étranger entend présenter une nouvelle requête conformément à l’article 17 de la présente loi.
+2 (12)
 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive.
-4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive et il fixe la taxe d’admission prévue à l’article 22 de la présente loi.
+4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive. (12)
 Art. 19(8) Recours de la commune
 La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recourir contre sa décision.
 [Art. 20, 21] (8)
-Art. 22(6) Taxes
-1 L’étranger doit verser une taxe destinée à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi.
-2 Cette taxe est exigible au moment de l’introduction de la demande et reste acquise à l’Etat, quelle que soit la décision prise au sujet de la requête.
-3 Le règlement d’application fixe le tarif des taxes en tenant compte de l’âge et de la situation financière du requérant. Le montant maximum exigé ne peut dépasser de plus de quatre
-fois le montant de la taxe ordinaire.
+Art. 22(12) Emoluments de naturalisation ordinaire
+1 L’étranger doit verser un émolument de naturalisation ordinaire destiné à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi.
+2 Cet émolument est exigible au moment de l’introduction de la demande et reste acquis à l’Etat quelle que soit la décision prise au sujet de la requête.
+3 Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés par les différents types de procédure, un émolument pour les
+candidats de moins de 25 ans (procédure allégée), un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples (procédure pour
+couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
 Art. 23(1)
 Art. 24 Prestation de serment
 L’étranger majeur et, le cas échéant, son conjoint ou son partenaire enregistré admis à la naturalisation prêtent publiquement, devant le Conseil d’Etat, le serment suivant : (7)
 « Je jure ou je promets solennellement :
-d’être fidèle à la République et canton de Genève comme à la
-Confédération suisse;
+d’être fidèle à la République et canton de Genève comme à la Confédération suisse;
 d’en observer scrupuleusement la constitution et les lois;
 d’en respecter les traditions;
-de justifier par mes actes et mon comportement mon adhésion à la
-communauté genevoise;
+de justifier par mes actes et mon comportement mon adhésion à la communauté genevoise;
 de contribuer de tout mon pouvoir à la maintenir libre et prospère. »
 Art. 25 Effets
 1 La naturalisation d’un étranger s’étend aux membres de sa famille qui bénéficient de l’autorisation fédérale.
@@ -346,7 +345,6 @@ Art. 56 Entrée en vigueur
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 57 Dispositions transitoires
 1 La présente loi s’applique à toutes les demandes pendantes lors de son entrée en vigueur.
-
 2 Elle n’est néanmoins pas applicable aux demandes de naturalisation dont le Grand Conseil est déjà saisi lors de son entrée en vigueur, lesquelles restent régies par l’ancien droit.
 
 RSG
@@ -394,10 +392,12 @@ Entrée en vigueur
 21.03.2013
 15.05.2014
 23.01.2015
+27.01.2017
 
 18.05.2013
 15.05.2014
 21.03.2015
+01.06.2017
 
 Modifications :
 1. a. : 23
@@ -417,3 +417,4 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 9. n.t. : 11/3
 10. n.t. : rectification selon 7C/1, B 2 05 (45, 52)
 11. n.t. : 12/f
+12. n.t. : 18/4, 22; a. : 18/2
