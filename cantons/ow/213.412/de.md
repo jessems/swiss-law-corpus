@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.412"
 title: "Ausführungsbestimmungen über den Zugriff auf Daten des EDV-Grundbuchs"
 lang: "de"
-version: "2003-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.412/versions/714/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.412/versions/1210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13243"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Zugriff auf Daten des EDV-Grundbuchs
 
-vom 20.05.2003 (Stand 01.06.2003)
+vom 20.05.2003 (Stand 01.06.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 17b der Verordnung über das Grundbuch vom 29. Februar 1980[^1],
+gestützt auf Artikel 168g des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 1911[^1], \*
 
 beschliesst:
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Die der Abteilung Grundbuch und Vermessung gemeldeten Benutzer und Benutzerinnen sind für die sachgemässe und korrekte Nutzung der Daten und den Datenschutz verantwortlich.
 
-<sup>2</sup> Das Informatikleistungszentrum Obwalden/Nidwalden veranlasst die automatische Aufzeichnung der Abfragen gemäss Art. 111m der Verordnung über das Grundbuch[^2]. Es meldet der Abteilung Grundbuch und Vermessung ausserordentliche Vorkommnisse und Feststellungen sofort und vernichtet die Aufzeichnungen nach Ablauf von fünf Jahren.
+<sup>2</sup> Das Informatikleistungszentrum Obwalden/Nidwalden veranlasst die automatische Aufzeichnung der Abfragen gemäss Art. 30 Abs. 2 der Verordnung über das Grundbuch[^2]. Es meldet der Abteilung Grundbuch und Vermessung ausserordentliche Vorkommnisse und Feststellungen sofort und vernichtet die Aufzeichnungen nach Ablauf von fünf Jahren. \*
 
 <sup>3</sup> Die Abteilung Grundbuch und Vermessung informiert die Benutzerinnen und Benutzer und kann für die Datensicherheit noch ergänzende Weisungen erlassen.
 
@@ -57,6 +57,20 @@ beschliesst:
 
 <sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Juni 2003 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2003, 19
+
+Ursprüngliches Inkrafttreten: 1. Juni 2003
+
+Aufgehobener Erlass:
+
+AB über den Zugriff auf Daten des EDV-Grundbuchs vom 15. Juni 1999 (OGS 1999, 85)
+
+Geändert durch
+
+AB über das Grundbuch vom 14. März 2017 (OGS 2017, 28)
+
 OGS 2003, 19
 
 # Änderungstabelle - Nach Beschluss
@@ -64,13 +78,17 @@ OGS 2003, 19
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.05.2003 | 01.06.2003 | Erlass | Erstfassung | OGS 2003, 19 |
+| 14.03.2017 | 01.06.2017 | Ingress | geändert | OGS 2017, 28 |
+| 14.03.2017 | 01.06.2017 | Art. 4 Abs. 2 | geändert | OGS 2017, 28 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2003 | 01.06.2003 | Erstfassung | OGS 2003, 19 |
+| Ingress | 14.03.2017 | 01.06.2017 | geändert | OGS 2017, 28 |
+| Art. 4 Abs. 2 | 14.03.2017 | 01.06.2017 | geändert | OGS 2017, 28 |
 
-[^1]: GDB 213.41
+[^1]: GDB 210.1
 [^2]: SR 211.432.1
 [^3]: OGS 1999, 85
