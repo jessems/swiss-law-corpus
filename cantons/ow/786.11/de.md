@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.11"
 title: "Verordnung über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/65999/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/236893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12790"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 786.11
 Verordnung
 über den Natur- und Landschaftsschutz
-(Naturschutzverordnung)
-vom 30. März 1990 (Stand 1. Juni 2016)
+(Naturschutzverordnung, NSV)
+vom 30. März 1990 (Stand 1. Juni 2017)
 Der Kantonsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 18 bis 23 und Artikel 25 des Bundesgesetzes über den
 Natur- und Heimatschutz (NHG) vom 1. Juli 19661), Artikel 31 und Artikel 72 der Kantonsverfassung vom 19. Mai 19682) sowie auf Artikel 132
@@ -63,8 +63,7 @@ besonders wertvolle Landschaftsteile. Sie überlagern die Nicht-Bauzonen. *
 
 Naturschutzzonen umfassen eng begrenzte Gebietsteile, in denen die
 umfassende Erhaltung von Lebensräumen (Biotopen) für schutzwürdige
-Tiere und Pflanzen Vorrang vor anderen Nutzungszwecken hat. Sie gelten
-in der Regel als Grundnutzungszonen.
+Tiere und Pflanzen Vorrang vor anderen Nutzungszwecken hat. Sie gelten in der Regel als Grundnutzungszonen.
 3
 
 Als Naturschutzobjekte werden ästhetisch, historisch oder naturwissenschaftlich bedeutsame Baumgruppen, Einzelbäume, Wasserfälle, Findlinge, Mineral- und Fossilienfundstellen, Dolinen, Höhlen usw. bezeichnet. *
@@ -93,8 +92,7 @@ lokalen oder regionalen Ebene der Regierungsrat.
 
 2
 
-Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass
-berücksichtigt
+Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass berücksichtigt
 
 786.11
 2. Grundlagen
@@ -172,7 +170,7 @@ a. Grundsatz
 1
 
 Landschaftsschutzgebiete, Naturschutzzonen und Naturschutzobjekte
-werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung 5) durch
+werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung5) durch
 die zuständigen Behörden unter Schutz gestellt.
 Art. 10
 
@@ -204,8 +202,7 @@ Zulässige Bauten und Anlagen haben erhöhten Anforderungen in bezug
 auf Gestaltung, Materialwahl, Farbgebung und Einpassung ins Landschaftsbild zu genügen.
 3
 
-Das Landschaftsbild störende Umgebungsgestaltungen durch unpassende Terrainveränderungen und auffällige Pflanzungen exotischer
-Gehölze sind untersagt.
+Das Landschaftsbild störende Umgebungsgestaltungen durch unpassende Terrainveränderungen und auffällige Pflanzungen exotischer Gehölze sind untersagt.
 5)
 6)
 
@@ -298,7 +295,7 @@ Funde von Naturgegenständen
 1
 
 Werden naturgeschichtliche Funde gemacht, so sind diese unverzüglich
-dem Bau- und Raumentwicklungsdepartement 7) zu melden. Dieses entscheidet über Bergung und Aufbewahrung der Gegenstände.
+dem Bau- und Raumentwicklungsdepartement7) zu melden. Dieses entscheidet über Bergung und Aufbewahrung der Gegenstände.
 2
 
 Naturgeschichtlich bedeutsame Fundgegenstände fallen ins Eigentum
@@ -323,16 +320,13 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 Ausnahmebewilligungen für Bauten und Anlagen oder Tätigkeiten, die
 Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen
-Ausgleichs beeinträchtigen, sind mit der Auflage zu versehen, in der
-näheren Umgebung Ersatz im Sinne des ökologischen Ausgleichs zu
-schaffen.
+Ausgleichs beeinträchtigen, sind mit der Auflage zu versehen, in der näheren Umgebung Ersatz im Sinne des ökologischen Ausgleichs zu schaffen.
 
 7)
 
 6
 
-Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass
-berücksichtigt
+Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass berücksichtigt
 
 786.11
 Art. 17a *
@@ -361,22 +355,22 @@ Schutzumfang im einzelnen
 
 1
 
-Der Schutzumfang im Einzelnen kann für Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen Ausgleichs durch öffentlich-rechtliche Vereinbarungen zwischen dem Amt für Wald und Raumentwicklung und dem betroffenen Grundeigentümer geregelt werden. Bei Naturschutzzonen, Naturschutzobjekten und Elementen des ökologischen
-Ausgleichs von lokaler Bedeutung sind die Gemeinden vorgängig anzuhören. In dieser Vereinbarung sind die zu unterlassenden Tätigkeiten
-sowie Art und Umfang der erforderlichen Pflege festzulegen und die Abgeltung von Mehraufwand oder Ertragseinbussen durch Beiträge der öffentlichen Hand zu regeln. *
+Der Schutzumfang im Einzelnen kann für Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen Ausgleichs durch öffentlich-rechtliche Vereinbarungen zwischen dem Amt für Wald und Landschaft und dem betroffenen Grundeigentümer geregelt werden. Bei Naturschutzzonen, Naturschutzobjekten und Elementen des ökologischen Ausgleichs von lokaler Bedeutung sind die Gemeinden vorgängig anzuhören.
+In dieser Vereinbarung sind die zu unterlassenden Tätigkeiten sowie Art
+und Umfang der erforderlichen Pflege festzulegen und die Abgeltung von
+Mehraufwand oder Ertragseinbussen durch Beiträge der öffentlichen
+Hand zu regeln. *
 2
 
 Vereinbarungen werden auf Anmeldung der zuständigen Behörde im
-Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung 8) angemerkt.
+Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung8) angemerkt.
 Art. 19
 
 Schutzreglement bzw. -verfügung *
 
 1
 
-Kommt eine erforderliche Vereinbarung nicht zustande, so kann die
-zuständige Behörde von sich aus den Schutzumfang durch ein öffentlich-rechtliches Schutzreglement bzw. durch eine öffentlich-rechtliche
-Schutzverfügung festlegen. *
+Kommt eine erforderliche Vereinbarung nicht zustande, so kann die zuständige Behörde von sich aus den Schutzumfang durch ein öffentlichrechtliches Schutzreglement bzw. durch eine öffentlich-rechtliche Schutzverfügung festlegen. *
 2
 
 Im Schutzreglement bzw. in der Schutzverfügung ist der Umfang einer
@@ -390,8 +384,9 @@ Art. 702 ZGB, SR 210
 786.11
 3
 
-Schutzreglemente bzw. -verfügungen können auf Anmeldung der
-zuständigen Behörde auf den belasteten Parzellen im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung9) angemerkt werden. *
+Die zuständige Behörde lässt die Schutzreglemente bzw. -verfügungen
+auf den belasteten Parzellen im Grundbuch als öffentlich-rechtliche
+Eigentumsbeschränkung anmerken. *
 Art. 20 *
 
 Schutzmassnahmen im Waldareal
@@ -399,7 +394,7 @@ Schutzmassnahmen im Waldareal
 1
 
 Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal
-gemäss Waldgesetzgebung10) werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. *
+gemäss Waldgesetzgebung9) werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. *
 Art. 21 *
 
 Beiträge
@@ -445,11 +440,9 @@ sofern auch die Gemeinden, deren Gebiet in den Park einbezogen ist,
 sich finanziell angemessen an der Einrichtung, dem Betrieb und der Qualitätssicherung des Parks beteiligen. *
 
 9)
-10)
 
 8
 
-Art. 702 ZGB, SR 210
 SR 921.0
 
 786.11
@@ -460,7 +453,7 @@ b. Verfahren
 1
 
 Beitragsgesuche sind mit allen erforderlichen Angaben beim Amt für
-Wald und Raumentwicklung einzureichen.
+Wald und Landschaft einzureichen.
 Art. 23
 
 c. Rückerstattung
@@ -468,8 +461,7 @@ c. Rückerstattung
 1
 
 Werden die durch den Grundeigentümer in einer Vereinbarung eingegangenen oder die ihm durch Schutzreglement oder Schutzverfügung
-überbundenen Verpflichtungen missachtet, so kann die für den Schutz
-zuständige Behörde die Rückerstattung der Beiträge innert Jahresfrist,
+überbundenen Verpflichtungen missachtet, so kann die für den Schutz zuständige Behörde die Rückerstattung der Beiträge innert Jahresfrist,
 nachdem sie vom Anspruch Kenntnis erhalten hat, verfügen. *
 2
 
@@ -477,7 +469,7 @@ Der Anspruch auf Rückerstattung erlischt spätestens zehn Jahre nach
 der Handlung , welche die Rückerstattungspflicht begründet.
 3
 
-Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung11) auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
+Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung10) auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
 Art. 24
 
 Beiträge an Obstbäume
@@ -507,7 +499,7 @@ Naturschutzzonen und Naturschutzobjekte
 Naturschutzzonen und Naturschutzobjekte von regionaler und nationaler
 Bedeutung werden in kantonalen Schutzplänen nach Baugesetz bezeichnet. Das Verfahren richtet sich nach kantonalem Baugesetz.
 
-11)
+10)
 
 Art. 702 ZGB, SR 210
 9
@@ -530,12 +522,10 @@ Vollzug
 
 1
 
-Der Vollzug der Schutzbestimmungen obliegt grundsätzlich der Behörde,
-die den Schutz verfügt hat.
+Der Vollzug der Schutzbestimmungen obliegt grundsätzlich der Behörde, die den Schutz verfügt hat.
 2
 
-Baugesuche, die unter Schutz gestellte Objekte oder solche in Schutzgebieten nach dieser Verordnung betreffen, sind von der Baubewilligungsbehörde an das Bau- und Raumentwicklungsdepartement zur Beurteilung
-weiterzuleiten. Baubewilligungen sind dem Bau- und Raumentwicklungsdepartement zuzustellen. *
+Baugesuche, die unter Schutz gestellte Objekte oder solche in Schutzgebieten nach dieser Verordnung betreffen, sind von der Baubewilligungsbehörde an das Bau- und Raumentwicklungsdepartement zur Beurteilung weiterzuleiten. Baubewilligungen sind dem Bau- und Raumentwicklungsdepartement zuzustellen. *
 3
 
 Der Vollzug der Schutzbestimmungen über Naturschutzzonen und Naturschutzobjekte von lokaler Bedeutung obliegt den Einwohnergemeinden. *
@@ -552,13 +542,10 @@ Der Regierungsrat ist die oberste Aufsichtsbehörde im Natur- und Landschaftssch
 2
 
 Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde
-bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Amt für Wald und Raumentwicklung die
-Aufgaben des Natur- und Landschaftsschutzes. Es ist zuständig für die
-Information der Öffentlichkeit. *
+bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Amt für Wald und Landschaft die Aufgaben des Natur- und Landschaftsschutzes. Es ist zuständig für die Information der Öffentlichkeit. *
 3
 
-Für den Erlass der kantonalen Schutzpläne ist der Regierungsrat
-zuständig.
+Für den Erlass der kantonalen Schutzpläne ist der Regierungsrat zuständig.
 4
 
 Kantonale Schutzpläne bedürfen der Genehmigung durch den Kantonsrat. *
@@ -587,12 +574,12 @@ Kommissionen der Einwohnergemeinden
 Die Einwohnergemeinden sind befugt, zu ihrer Beratung eigene Kommissionen auf dem Gebiet des Natur- und Landschaftsschutzes vorzusehen.
 Art. 32 *
 
-Amt für Wald und Raumentwicklung
+Amt für Wald und Landschaft
 
 1
 
-Das Amt für Wald und Raumentwicklung ist die Fachstelle im Sinne von
-Art. 25 des Gesetzes über den Natur- und Heimatschutz 12).
+Das Amt für Wald und Landschaft ist die Fachstelle im Sinne von Art. 25
+des Gesetzes über den Natur- und Heimatschutz11).
 2
 
 Es behandelt die laufenden Geschäfte des Natur- und Landschaftsschutzes, erarbeitet Schutz- und Nutzungsplanungen, schliesst Bewirtschaftungsverträge ab und berät die Gemeinden bei ihren Aufgaben in
@@ -600,7 +587,8 @@ diesem Bereich. *
 3
 
 Bei wichtigen Fragen des Natur- und Landschaftsschutzes holt das Amt
-für Wald und Raumentwicklung die Stellungnahme der kantonalen Naturund Landschaftsschutzkommission ein. Weitere Fachleute können beigezogen werden.
+für Wald und Landschaft die Stellungnahme der kantonalen Natur- und
+Landschaftsschutzkommission ein. Weitere Fachleute können beigezogen werden.
 6. Strafbestimmungen und Ersatzvornahme
 Art. 33
 
@@ -611,7 +599,7 @@ Anzeigepflicht
 Die Polizei, das Forstpersonal und die Wildhüter sind verpflichtet, über
 die Einhaltung der Schutzbestimmungen zu wachen und Fehlbare zu verzeigen.
 
-12)
+11)
 
 SR 451
 11
@@ -676,7 +664,9 @@ Rechtsschutz
 
 2
 
-Den kantonalen Vereinigungen und den kantonalen Sektionen schweizerischer Vereinigungen, die sich statuarisch dem Natur- und Landschaftsschutz widmen, steht, sofern sie mindestens zehn Jahre vor der Einreichung der Einsprache oder Beschwerde gegründet worden sind, im Bereich des Natur- und Landschaftsschutzes die Einsprache- und Beschwerdebefugnis zu.
+Den kantonalen Vereinigungen und den kantonalen Sektionen schweizerischer Vereinigungen, die sich statuarisch dem Natur- und Landschaftsschutz widmen, steht, sofern sie mindestens zehn Jahre vor der
+Einreichung der Einsprache oder Beschwerde gegründet worden sind, im
+Bereich des Natur- und Landschaftsschutzes die Einsprache- und Beschwerdebefugnis zu.
 8. Übergangs- und Schlussbestimmungen
 Art. 38 *
 
@@ -688,8 +678,7 @@ Weitergeltung bisherigen Rechts
 
 1
 
-Schutzmassnahmen nach altem Recht sind durch die zuständigen
-Behörden mit dieser Verordnung in Übereinstimmung zu bringen.
+Schutzmassnahmen nach altem Recht sind durch die zuständigen Behörden mit dieser Verordnung in Übereinstimmung zu bringen.
 2
 
 Sie behalten ihre Gültigkeit bis zum Erlass neuer Schutzmassnahmen.
@@ -706,7 +695,7 @@ Art. 41
 
 Änderung bisherigen Rechts
 
-...13)
+...12)
 
 Art. 42
 
@@ -716,14 +705,12 @@ Aufhebung bisherigen Rechts
 
 Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben , namentlich:
 a.
-...14)
-13)
+...13)
 
-14)
+12)
 
 Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 4 konsultiert werden
-Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern
-und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wur13
+13
 
 786.11
 b.
@@ -731,19 +718,19 @@ c.
 d.
 e.
 
-die Pflanzenschutzverordnung vom 12. Juli 197315);
+die Pflanzenschutzverordnung vom 12. Juli 197314);
 die Verordnung zum Schutz des Sarnersees und seiner Umgebung
-vom 9. Juli 196416);
-die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung, Gemeinde Sachseln und Kerns, vom 3. September 1966 17);
+vom 9. Juli 196415);
+die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung, Gemeinde Sachseln und Kerns, vom 3. September 196616);
 der Regierungsratsbeschluss über den Natur- und Heimatschutz an
-den Obwaldner Seen vom 6. November 196118).
+den Obwaldner Seen vom 6. November 196117).
 
 Art. 43
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 19)
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.18)
 
 2
 
@@ -752,18 +739,21 @@ bekanntzugeben.
 3
 
 Art. 18 Abs. 2 und Art. 19 Abs. 3 sowie Art. 23 Abs. 3 dieser Verordnung
-bedürfen der Genehmigung des Bundesrates.20)
+bedürfen der Genehmigung des Bundesrates.19)
 
+13)
+
+14)
 15)
 16)
 17)
 18)
 19)
-20)
 
 14
 
-de durch die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 und die Verordnung über den Schutz von Bau- und
+Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern
+und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 und die Verordnung über den Schutz von Bau- und
 Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 (GDB 451.21)
 aufgehoben
 OGS 1974, 73
@@ -792,7 +782,11 @@ vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
 Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage
 des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom
 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS
-2016, 22)
+2016, 22),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
+Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
+Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 15
 
@@ -844,6 +838,7 @@ Fundstelle
 25.10.2007
 25.10.2007
 10.03.2016
+01.12.2016
 
 01.01.1991
 01.09.1994
@@ -880,6 +875,7 @@ Fundstelle
 15.12.2007
 15.12.2007
 01.06.2016
+01.06.2017
 
 Erlass
 Art. 19
@@ -916,6 +912,7 @@ Art. 28 Abs. 4
 Art. 35
 Art. 37 Abs. 1
 Art. 20 Abs. 1
+Art. 19 Abs. 3
 
 Erstfassung
 Titel geändert
@@ -951,6 +948,7 @@ totalrevidiert
 geändert
 totalrevidiert
 aufgehoben
+geändert
 geändert
 
 OGS 1991, 4
@@ -988,6 +986,7 @@ OGs 2007, 69
 OGs 2007, 69
 OGs 2007, 69
 OGS 2016, 16
+OGS 2016, 79
 
 16
 
@@ -1019,6 +1018,7 @@ Art. 18 Abs. 1
 Art. 19
 Art. 19 Abs. 1
 Art. 19 Abs. 2
+Art. 19 Abs. 3
 Art. 19 Abs. 3
 Art. 20
 Art. 20 Abs. 1
@@ -1056,6 +1056,7 @@ Art. 38
 07.07.1994
 07.07.1994
 07.07.1994
+01.12.2016
 25.10.2007
 10.03.2016
 29.06.2007
@@ -1092,6 +1093,7 @@ Art. 38
 01.09.1994
 01.09.1994
 01.09.1994
+01.06.2017
 15.12.2007
 01.06.2016
 01.01.2008
@@ -1125,6 +1127,7 @@ totalrevidiert
 eingefügt
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1164,6 +1167,7 @@ OGS 1995, 23
 OGS 1995, 23
 OGS 1995, 23
 OGs 1995, 23
+OGS 2016, 79
 OGS 2007, 69
 OGS 2016, 16
 OGS 2007, 38
