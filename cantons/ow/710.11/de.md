@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/66762/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/236859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 710.11
 Verordnung
 zum Baugesetz
-vom 7. Juli 1994 (Stand 1. Januar 2017)
+(BauV)
+vom 7. Juli 1994 (Stand 1. Juni 2017)
 Der Kantonsrat des Kantons Obwalden erlässt,
-gestützt auf Artikel 66 des Baugesetzes vom 12. Juni 1994 1),
+gestützt auf Artikel 66 des Baugesetzes vom 12. Juni 19941),
 als Verordnung:
 1. Planungsverfahren
 1.1. Kantonale Richtplanung
@@ -102,10 +103,7 @@ Schutzreglemente
 
 Schutzreglemente3) werden während 30 Tagen öffentlich aufgelegt und
 den betroffenen Grundeigentümern schriftlich mitgeteilt.
-2
 
-Gegen Schutzreglemente kann Einsprache bei der erlassenden Behörde
-und gegen den Einspracheentscheid beim Regierungsrat Beschwerde erhoben werden.
 3)
 
 2
@@ -113,6 +111,10 @@ und gegen den Einspracheentscheid beim Regierungsrat Beschwerde erhoben werden.
 Art. 19 der Naturschutzverordnung vom 30. März 1990 (GDB 786.11)
 
 710.11
+2
+
+Gegen Schutzreglemente kann Einsprache bei der erlassenden Behörde
+und gegen den Einspracheentscheid beim Regierungsrat Beschwerde erhoben werden.
 3
 
 Der Regierungsrat entscheidet über allfällige Beschwerden und genehmigt gleichzeitig die Schutzreglemente und setzt sie in Kraft.
@@ -169,8 +171,9 @@ Genehmigung.
 Mit der Genehmigung erlangen der Zonenplan und das Baureglement
 Rechtskraft. Die Genehmigung kann in begründeten Fällen schrittweise
 erfolgen. Der Regierungsrat kann die Ortsplanung ganz oder teilweise zur
-Änderung an die Gemeinde zurückweisen oder Änderungen nach Anhören des Gemeinderates und der in schutzwürdigen Interessen Betroffenen selbst vornehmen, wenn sie von geringer Tragweite sind oder wenn
-keine erhebliche Entscheidungsfreiheit besteht.
+Änderung an die Gemeinde zurückweisen oder Änderungen nach Anhören des Gemeinderates und der in schutzwürdigen Interessen Betroffenen
+selbst vornehmen, wenn sie von geringer Tragweite sind oder wenn keine
+erhebliche Entscheidungsfreiheit besteht.
 Art. 9
 
 d. Beschwerdeverfahren
@@ -184,8 +187,7 @@ e. Änderungen
 
 1
 
-Für Änderungen des Zonenplanes und des Baureglementes gelten
-sinngemäss die Verfahrensvorschriften gemäss Art. 6 und folgende dieser
+Für Änderungen des Zonenplanes und des Baureglementes gelten sinngemäss die Verfahrensvorschriften gemäss Art. 6 und folgende dieser
 Verordnung.
 1.3.2. Quartierplanung
 Art. 11
@@ -335,7 +337,7 @@ c. Umlegungsplan
 Die Neuzuteilung wird in einem vom Gemeinderat zu beschliessenden
 Umlegungsplan festgelegt. Dieser enthält auch die Neuordnung der
 grundbuchlichen Rechte. Im weiteren gibt er Auskunft über die Bewertung
-der Grundstücke, den allfälligen Wertausgleich und die zu leistenden Entschädigungen. Er legt den Schlüssel, nach dem die Kosten des Verfah rens zu verteilen sind, im Verhältnis der Vor- und Nachteile fest.
+der Grundstücke, den allfälligen Wertausgleich und die zu leistenden Entschädigungen. Er legt den Schlüssel, nach dem die Kosten des Verfahrens zu verteilen sind, im Verhältnis der Vor- und Nachteile fest.
 2
 
 Für die Bewertung der Grundstücke ist der Verkehrswert im Zeitpunkt
@@ -441,8 +443,7 @@ die Grundsätze der Bemessung und Verteilung der Grundeigentümerbeiträge;
 b.
 die Voraussetzungen für die Übernahme privater Erschliessungsanlagen durch die Gemeinde;
 c.
-die Tarife für Anschluss und Benützung der Anlagen für Wasser- und
-Energieversorgung sowie Abwasserbeseitigung;
+die Tarife für Anschluss und Benützung der Anlagen für Wasserund Energieversorgung sowie Abwasserbeseitigung;
 d.
 allenfalls Einzelheiten anderer Erschliessungen, wie Erstellung,
 Betrieb und Kostentragung von Fernheizanlagen, Gemeinschaftsantennen und dergleichen.
@@ -532,8 +533,7 @@ a.
 Unterhaltsarbeiten und Renovationen, bei denen bestehende Materialien durch gleichartige neue ersetzt werden, ausgenommen bei
 geschützten Kulturobjekten;
 b.
-Kleinstbauten, ausgenommen an Orten, wo Schutzinteressen
-berührt werden;
+Kleinstbauten, ausgenommen an Orten, wo Schutzinteressen berührt werden;
 c.
 Baubaracken, Bauinstallationen und Baureklamen für die Dauer der
 Bauausführung;
@@ -572,16 +572,17 @@ a. * ein Situationsplan basierend auf einem aktuellen Auszug aus dem
 Grunddatensatz der amtlichen Vermessung, in der Regel im Massstab 1:500, in welchem der geplante Bau und die Nachbargebäude,
 die Grenz-, Gebäude-, Strassen- und andern Abstände, die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind sowie zusätzlich ein Auszug des nachgeführten Plans für das Grundbuch mit gleichem Ausschnitt und Massstab, datiert von der zur Ausgabe berechtigten Stelle;
 b. * die Grundrisse aller Geschosse mit Keller- und Dachgeschoss und
-die Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne müssen Angaben enthalten über Fassaden- und Gesamthöhe sowie Erdgeschoss- und Firstkoten in Metern über Meer oder ab Fixpunkt, die hauptsächlichsten Innen- und Aussenmasse, Art der Fundation, Geschoss- und lichte Höhe, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den massgebenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
+die Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne müssen Angaben enthalten über Fassaden- und Gesamthöhe
+sowie Erdgeschoss- und Firstkoten in Metern über Meer oder ab
+Fixpunkt, die hauptsächlichsten Innen- und Aussenmasse, Art der
+Fundation, Geschoss- und lichte Höhe, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den massgebenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
 11
 
 710.11
 c.
 
 ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem
-die Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen
-sowie weitere für die Beurteilung wichtige Punkte, wie Gewässer,
-Wald usw., eingezeichnet und vermasst sind;
+die Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen sowie weitere für die Beurteilung wichtige Punkte, wie Gewässer, Wald usw., eingezeichnet und vermasst sind;
 d. * …
 e.
 die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben;
@@ -671,12 +672,13 @@ Bauvorhaben werden bewilligt, wenn sie den bau- und planungsrechtlichen sowie we
 Die erforderlichen Bewilligungen werden nach Möglichkeit in der Baubewilligung zusammengefasst; die Baubewilligung wird in der Regel erst erteilt, wenn die übrigen Bewilligungen vorliegen.
 3
 
-Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden. Auflagen können als öffentlich-rechtliche Eigentumsbeschränkung im
-Grundbuch angemerkt werden.
-
+Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden. Auflagen gemäss Art. 129 Abs. 1 der Grundbuchverordnung (GBV)6)
+sind als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken. *
 5)
+6)
 
 SR 700 (Art. 24 ff. RPG)
+SR 211.432.1
 13
 
 710.11
@@ -760,10 +762,9 @@ Gemeinderat zuständig ist, von vorneherein nicht bewilligt werden, so
 weist er das Baugesuch ab. Andernfalls leitet er das Baugesuch mit seiner Stellungnahme an die kantonale Koordinationsstelle weiter.
 3
 
-Die kantonale Koordinationsstelle prüft die Gesuchsunterlagen auf
-Vollständigkeit. Sie bezeichnet den Umfang der öffentlichen Planauflage
-und leitet das Gesuch gleichzeitig an die zuständigen Amtsstellen von
-Kanton und Bund zur Stellungnahme weiter.
+Die kantonale Koordinationsstelle prüft die Gesuchsunterlagen auf Vollständigkeit. Sie bezeichnet den Umfang der öffentlichen Planauflage und
+leitet das Gesuch gleichzeitig an die zuständigen Amtsstellen von Kanton
+und Bund zur Stellungnahme weiter.
 4
 
 Der Gemeinderat führt die erforderlichen Auflageverfahren durch. Anschliessend leitet er allfällige Einsprachen mit seiner Stellungnahme an
@@ -786,7 +787,8 @@ gemeinsam.
 
 Der Regierungsrat bezeichnet die kantonale Koordinationsstelle und
 stellt die Verfahrenskoordination auf kantonaler und kommunaler Ebene
-mit Ausführungsbestimmungen über Verfahren, Zuständigkeit und Rechtsmittelfristen sicher oder entscheidet Verfahrensfragen und Kompetenzkonflikte im Einzelfall.
+mit Ausführungsbestimmungen über Verfahren, Zuständigkeit und
+Rechtsmittelfristen sicher oder entscheidet Verfahrensfragen und Kompetenzkonflikte im Einzelfall.
 
 15
 
@@ -831,7 +833,7 @@ Art. 39
 
 Änderung bisherigen Rechts
 
-...6)
+...7)
 
 Art. 40
 
@@ -841,10 +843,10 @@ Aufhebung bisherigen Rechts
 
 Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
 a.
-die Vollziehungsverordnung zum Baugesetz vom 18. April 1972 7);
-6)
-
+die Vollziehungsverordnung zum Baugesetz vom 18. April 19728);
 7)
+
+8)
 
 16
 
@@ -859,33 +861,33 @@ c.
 d.
 e.
 
-...8)
+...9)
 die Ausführungsbestimmungen über das Verfahren für die kantonale
 Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom
-17. April 19849);
-...10)
+17. April 198410);
 ...11)
+...12)
 
 Art. 41
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 12)
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.13)
 
 2
 
-Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.13)
-
-8)
+Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.14)
 
 9)
-10)
 
+10)
 11)
 
 12)
+
 13)
+14)
 
 Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 1995, 23 konsultiert werden
@@ -908,13 +910,17 @@ geändert durch:
 (OGS 2011, 32)
 - Geoinformationsgesetz vom 1. Juli 2011 (OGS 2011, 36) in Kraft seit 1.
 September 2011 (OGS 2011, 46)
-- Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS
-2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und
-55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
+- Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015
+(OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51
+und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
 vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
 und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-und 44)
+und 44),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
+Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
+Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 18
 
@@ -1000,8 +1006,10 @@ aufgehoben
 OGS 2015, 7
 
 19.05.2016
+01.12.2016
 
 01.01.2017
+01.06.2017
 
 Erlass
 Art. 25 Abs. 1,
@@ -1021,10 +1029,13 @@ b.
 Art. 28 Abs. 1,
 d.
 Art. 15 Abs. 1
+Art. 32 Abs. 3
 
+geändert
 geändert
 
 OGS 2016, 35
+OGS 2016, 79
 
 19
 
@@ -1059,6 +1070,7 @@ Art. 28 Abs. 1,
 b.
 Art. 28 Abs. 1,
 d.
+Art. 32 Abs. 3
 
 07.07.1994
 19.05.2016
@@ -1131,5 +1143,13 @@ OGS 2015, 7
 aufgehoben
 
 OGS 2015, 7
+
+01.12.2016
+
+01.06.2017
+
+geändert
+
+OGS 2016, 79
 
 20
