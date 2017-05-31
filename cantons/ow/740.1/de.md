@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1118/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wasserbau und die Wassernutzung
 
 (Wasserbaugesetz)
 
-vom 31.05.2001 (Stand 01.01.2017)
+vom 31.05.2001 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -267,7 +267,7 @@ beschliesst:
 
 ###### Art. 25 Pfandrecht
 
-<sup>1</sup> Kanton, Gemeinden, Gemeindeverbände und Wuhrgenossenschaften haben für ihre Beitragsforderungen sowie die Gemeinden für ihre Forderungen aus der Liegenschaftssteuer ohne Eintragung im Grundbuch ein gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht auf zwei Jahre.
+<sup>1</sup> Kanton, Gemeinden, Gemeindeverbände und Wuhrgenossenschaften haben für ihre Beitragsforderungen sowie die Gemeinden für ihre Forderungen aus der Liegenschaftssteuer ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht. \*
 
 ## 2.3. Private Gewässer
 
@@ -532,7 +532,8 @@ geändert durch:
 - Nachtrag vom 1. Dezember 2005, in Kraft seit 1. Januar 2006 (OGS 2005, 83),
 - das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61),
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 OGS 2001, 82
 
@@ -555,6 +556,7 @@ OGS 2001, 82
 | 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "gedeckt" | geändert | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Alpnachersee" / "ungedeckt" | geändert | OGS 2016, 35 |
 | 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Lungerersee" / "gedeckt" | geändert | OGS 2016, 35 |
+| 01.12.2016 | 01.06.2017 | Art. 25 Abs. 1 | geändert | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -564,6 +566,7 @@ OGS 2001, 82
 | Art. 19 Abs. 2 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 19 Abs. 3 | 29.06.2007 | 01.01.2008 | aufgehoben | OGS 2007, 38 |
 | Art. 20a | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
+| Art. 25 Abs. 1 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 45 | 01.12.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 83 |
 | Art. 46 Abs. 1, d. | 01.12.2005 | 01.01.2006 | geändert | OGS 2005, 83 |
 | Art. 46 Abs. 3 | 01.12.2005 | 01.01.2006 | aufgehoben | OGS 2005, 83 |
