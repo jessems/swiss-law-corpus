@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2012-05-01"
-source: "https://zh.odat.ch/cc/414.20-077.html"
+version: "2017-06-01"
+source: "https://zh.odat.ch/cc/414.20-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -49,11 +49,11 @@ Die Studiengebühr für das Bachelor- und das Masterstudium beträgt Fr. 720 pro
 
 <sup>2</sup> Die Studierenden der Hochschulen sind berechtigt, das Angebot des ASVZ zu nutzen.
 
-<sup>3</sup> Der Beitrag der Studierenden beträgt Fr. 25. Er wird mit der Semestergebühr erhoben.
+<sup>3</sup> Der Beitrag der Studierenden beträgt Fr. 30. Er wird mit der Semestergebühr erhoben.[^5]
 
 ###### § 5 Zusätzliche Semestergebühren – a. Ausserkantonale Studierende
 
-Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der Wohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003[^5] an den Kosten der Hochschulen beteiligt. Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang dieser Vereinbarung[^6].
+Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der Wohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003[^6] an den Kosten der Hochschulen beteiligt. Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang dieser Vereinbarung[^7].
 
 ###### § 6 b. Ausländische Studierende
 
@@ -81,5 +81,6 @@ Diese Verordnung tritt am 1. August 2008 in Kraft. Sie gilt für alle ab diesem 
 [^2]: LS 414.10.
 [^3]: Fassung gemäss RRB vom 6. März 2012 (OS 67, 156; ABl 2012, 354). In Kraft seit 1. Mai 2012.
 [^4]: Eingefügt durch RRB vom 13. Januar 2010 (OS 65, 89; ABl 2010, 115). In Kraft seit 1. Februar 2010.
-[^5]: LS 414.12.
-[^6]: Einsichtnahme in den Anhang unter www.edk.ch.
+[^5]: Fassung gemäss RRB vom 1. März 2017 (OS 72, 332; ABl 2017-03-10). In Kraft seit 1. Juni 2017.
+[^6]: LS 414.12.
+[^7]: Einsichtnahme in den Anhang unter www.edk.ch.
