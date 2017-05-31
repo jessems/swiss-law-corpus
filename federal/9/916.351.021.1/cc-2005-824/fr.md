@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL)"
 short: "OHyPL"
 lang: "fr"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20151201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20151201-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant l’hygiène dans la production laitière
 916.351.021.1
 
 (OHyPL)
-du 23 novembre 2005 (Etat le 1er décembre 2015)
+du 23 novembre 2005 (Etat le 1er juin 2017)
 
 Le Département fédéral de l’intérieur (DFI)1,
 vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait2,
@@ -58,7 +58,7 @@ du lait.
 RO 2005 6667
 1
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 2
 RS 916.351.0
@@ -385,9 +385,7 @@ vent être propres.
 
 ter des caractéristiques organoleptiques ou physico-chimiques anormales. Le lait
 présentant de telles caractéristiques ne peut pas être utilisé comme denrée alimentaire.
-4 Seuls les produits autorisés par l’Institut suisse des produits thérapeutiques peuvent
-
-être utilisés pour l’immersion et la pulvérisation des trayons.
+4 Les bains et sprays pour trayons peuvent être utilisés si la législation sur les produits thérapeutiques ou la législation sur les produits chimiques l’autorise.16
 
 Section 6
 
@@ -431,20 +429,21 @@ acheminement vers l’établissement de transformation.
 7 Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres tempé-
 
 ratures de refroidissement. La température d’entreposage ne peut cependant dépasser
-18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la
-traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.16
+
 16
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
-1er mars 2008 (RO 2008 567).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2017, en vigueur depuis le
+1er juin 2017 (RO 2017 3213).
 
 Hygiène dans la production laitière. O du DFI
 
-Art. 15
-
 916.351.021.1
+
+18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la
+traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.17
+Art. 15
 
 Transport du lait
 
@@ -497,6 +496,9 @@ Locaux de nettoyage
 
 Les locaux où sont nettoyés les récipients, les installations de traite et les ustensiles à
 lait doivent remplir les exigences suivantes:
+
+17
+
 a.
 
 parois et sols lavables, résistant aux acides;
@@ -513,7 +515,15 @@ d.
 
 bon éclairage et bonne aération.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
+1er mars 2008 (RO 2008 567).
+
+7
+
+916.351.021.1
 Art. 18
+
+Production agricole
 
 Produits de nettoyage et de désinfection
 
@@ -523,13 +533,6 @@ lage d’origine ou placés dans des récipients spéciaux pourvus des dispositi
 désignation exigés par la législation sur les produits chimiques; ils doivent être bien
 fermés et conservés à un endroit suffisamment séparé des denrées alimentaires et des
 denrées fourragères.
-
-7
-
-916.351.021.1
-
-Production agricole
-
 2 Après avoir nettoyé à fond la surface des équipements, on peut utiliser de l’eau
 
 chaude d’une température de 85 °C au moins à la place des produits de désinfection.
@@ -547,7 +550,7 @@ Ustensiles de nettoyage auxiliaires
 ustensiles de nettoyage auxiliaires hygiéniquement irréprochables. L’usage de torchons et de chiffons est interdit.
 2 Le matériel auxiliaire servant au nettoyage des ustensiles à lait ne doit pas être utilisé à d’autres fins.
 
-Art. 2117
+Art. 2118
 
 Entretien
 
@@ -572,7 +575,19 @@ de traite doivent être conçus de façon à garantir la propreté et l’hygiè
 2 Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un re-
 
 vêtement stable.
+
+18
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
+1er mars 2008 (RO 2008 567).
+
+Hygiène dans la production laitière. O du DFI
+
 Art. 23
+
+916.351.021.1
 
 Locaux, récipients et ustensiles destinés à l’entreposage du lait
 
@@ -583,18 +598,6 @@ du lait.
 2 Les récipients et les ustensiles doivent, eux aussi, être conçus de façon à limiter
 
 autant que faire se peut, les risques de contamination du lait.
-
-17
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
-1er mars 2008 (RO 2008 567).
-
-Hygiène dans la production laitière. O du DFI
-
-916.351.021.1
-
 3 Les récipients et les ustensiles ne doivent être utilisés que pour la traite, la mani-
 
 pulation, le refroidissement, l’entreposage, le transport et la reprise du lait, mais pas
@@ -657,6 +660,12 @@ lieu propre, protégé des influences climatiques, des odeurs et des souillures,
 sol en dur est lisse et suffisamment incliné pour permettre une bonne évacuation de
 l’eau. Toutes les ouvertures de la citerne doivent pouvoir être fermées.
 
+9
+
+916.351.021.1
+
+Production agricole
+
 Section 9
 
 Dispositions finales
@@ -666,28 +675,23 @@ Art. 26
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 13 avril 1999 réglant l’assurance de la qualité dans
-l’exploitation de production laitière18 est abrogée.
-18
-
-[RO 1999 1930, 2000 2707, 2003 343, 2004 4093]
-
-9
-
-916.351.021.1
+l’exploitation de production laitière19 est abrogée.
 Art. 27
-
-Production agricole
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
+19
+
 10
+
+[RO 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
 Hygiène dans la production laitière. O du DFI
 
 916.351.021.1
-Annexe 119
+Annexe 120
 (art. 4, al. 2)
 
 Fourrages interdits ou dont l’utilisation doit être restreinte
@@ -749,7 +753,7 @@ Oignons
 –
 
 Fourrages ne répondant pas aux exigences de l’ordonnance du 10 juin 1999
-sur le Livre des aliments pour animaux20
+sur le Livre des aliments pour animaux21
 
 –
 
@@ -758,8 +762,8 @@ Fourrages composés qui ne sont pas destinés aux animaux laitiers.
 2. Fourrages à usage quantitativement limité
 –
 
-19
 20
+21
 
 Chou-rave, rave blanche, racines d’endives: max. 10 kg de matière fraîche
 par animal et par jour
@@ -794,7 +798,7 @@ Ensilage de feuilles de betterave: interdit durant la période de végétation
 En cas d’affouragement de petit-lait et d’autres sous-produits laitiers, il y a lieu de
 respecter les exigences suivantes:
 
-21
+22
 
 12
 
@@ -816,7 +820,7 @@ chrome-nickel ou en matière plastique.
 –
 
 Avant l’affouragement, le petit-lait et les autres sous-produits laitiers
-liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux21.
+liquides sont soumis à un traitement thermique conformément aux dispositions de l’annexe 5, ch. 31a, de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux22.
 
 –
 
