@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170531-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 31. Mai 2017)
+vom 18. November 2015 (Stand am 1. Juni 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -254,12 +254,12 @@ ABl. L 232 vom 5.8.2014, S. 5.
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016 (AS
-2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Aug. 2016 (AS 2016 2911),
-vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441), vom 3. Nov.
-2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017 (AS 2017
-107), vom 30. Jan. 2017 (AS 2017 471), vom 8. Febr. 2017 (AS 2017 515), vom 9. März
-2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679), vom 12. April 2017
-(AS 2017 2437) und vom 29. Mai 2017, in Kraft seit 31. Mai 2017 (AS 2017 3265).
+2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Okt. 2016 (AS 2016 3437), vom
+13. Okt. 2016 (AS 2016 3441), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016
+(AS 2016 3697), vom 4. Jan. 2017 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471),
+vom 8. Febr. 2017 (AS 2017 515), vom 9. März 2017 (AS 2017 703), vom 24. März 2017
+(AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265) und vom 30. Mai 2017, in Kraft seit
+1. Juni 2017 (AS 2017 3269).
 
 4
 
@@ -884,8 +884,8 @@ Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 20
 Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur
 Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie
 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011,
-S. 40; zuletzt geändert durch Durchführungsbeschluss (EU)
-2016/2092, ABl. L 324 vom 30.11.2016, S. 11.
+S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/903,
+ABl. L 138 vom 25.5.2017, S. 189.
 
 66. Durchführungsbeschluss
 2011/630/EU
@@ -1034,7 +1034,7 @@ Publikationsdaten
 Durchführungsbeschluss (EU) 2017/675 der Kommission vom
 7. April 2017 über Massnahmen zum Schutz der Union gegen die
 Einschleppung des Maul- und Klauenseuche-Virus aus Algerien,
-ABl. L 97 vom 8.4.2017, S. 31.
+ABl. L 97 vom 8.4.2017, S. 31; zuletzt geändert durch Durchführungsbeschluss (EU) 2017/887, ABl. L 135, vom 24.5.2017, S. 25.
 
 14
 
@@ -1165,15 +1165,15 @@ die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln
 
 Landwirtschaftliche Produktion
 
-Anhang 4
+Anhang 411
 (Art. 5)
 
 Mitführen von Tierprodukten im Reiseverkehr
 I. Nicht ein- oder durchgeführt werden dürfen:
 a.
 
-tierische Nebenprodukte, mit Ausnahme von medizinischer Spezialnahrung
-für Tiere nach Ziffer III Ziffer 1; und
+tierische Nebenprodukte, bei denen nach Artikel 6 eine grenztierärztliche
+Kontrolle vorgeschrieben ist, mit Ausnahme von medizinischer Spezialnahrung für Tiere nach Ziffer III Ziffer 1; und
 
 b.
 
@@ -1192,52 +1192,50 @@ ex Kapitel 2
 3.
 
 0401–0406
-0504 00
+0504
 
 4.
 
-1501 00
+1501
 
 5.
 
-1502 00
+1502
 
 6.
 
-1503 00
+1503
 
 7.
 
-1506 00
+1506
 
 8.
 
-1601 00
+1601
 
 9.
 
 1602
 
-Fleisch und geniessbare SchlachtnebenAlle ausser Froschschenkel
-produkte
+Alle ausser Froschschenkel
+Fleisch und geniessbare Schlachtnebenprodukte
 Milch und Molkereiprodukte
 Alle
-Därme, Blasen und Mägen von
+Därme, Blasen und Mägen von anderen
 Alle
-anderen Tieren als Fischen
+Tieren als Fischen
+Schweinefett, einschliesslich SchweineAlle
+schmalz, und Geflügelfett
 Alle
-Schweinefett einschliesslich
-Schweineschmalz und Geflügelfett
-Fette von Tieren der Rinder-,
+Fette von Tieren der Rinder-, Schaf- oder
+Ziegengattung
 Alle
-Schaf- oder Ziegengattung
+Schmalzstearin, Schmalzöl, Oleostearin,
+Oleomargarin und Talgöl
+Andere tierische Fette und Öle und ihre
 Alle
-Schmalzstearin, Schmalzöl,
-Oleostearin, Oleomargarin und Talgöl
-Andere tierische Fette und Öle sowie
-Alle
-deren Fraktionen, ausser wenn sie
-chemisch modifiziert sind
+Fraktionen
 Alle
 Würste und ähnliche Erzeugnisse aus
 Fleisch, Schlachtnebenprodukten oder Blut;
@@ -1248,73 +1246,78 @@ Fleisch, Schlachtnebenprodukten oder Blut
 Lactose und Lactosesirup
 Alle
 
-10. 1702 11 00
-1702 19 00
+10. 1702.1100
+1702.1900
 11. ex 1901
 
 12. ex 1902
 
-13. ex 1905 90
+11
 
 18
 
-Malzextrakt sowie Lebensmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
-Malzextrakt
-
 Geltungsbereich
 
-Nur Fleisch, Fleischprodukte, Milch oder Molkereiprodukte enthaltende
+Malzextrakt; Nahrungsmittelzubereitungen aus Mehl, Grütze, Griess, Stärke oder
+Malzextrakt
+
+Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
 Zubereitungen
-Teigwaren, z.B. Spaghetti, Makkaroni, Nu- Nur Fleisch, Fleischprodukdeln, Lasagne, Gnocchi, Ravioli, Cannelloni te, Milch oder Molkereiprodukte enthaltende
-oder Couscous
+Nur Fleisch, FleischerzeugTeigwaren wie Spaghetti, Makkaroni, Nudeln, Lasagne, Gnocchi, Ravioli oder Cannel- nisse, Milch oder Milchprodukte enthaltende
+loni; Couscous
 Zubereitungen
-Brot, Kuchen, Biscuits und andere Backwa- Nur Fleisch, Fleischprodukte, Milch oder Molkereiren
-produkte enthaltende
-Zubereitungen
+
+Fassung gemäss Ziff. I der V des BVET vom 9. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3215).
 
 Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr
 mit Drittstaaten. V des EDI
+
+916.443.106
 
 Zolltarifnummer
 
 Bezeichnung
 
+13. ex 1905 90
+
+Brot und andere gewöhnliche Backwaren,
+Nur Fleisch, FleischerzeugKuchen, Biscuits und andere Backwaren;
+nisse, Milch oder MilchHostien, leere Oblatenkapseln der für Arznei- produkte enthaltende
+Zubereitungen
+waren verwendeten Art, Siegeloblaten, getrocknete Teigblätter aus Mehl
+oder Stärke und ähnliche Waren
+Gemüse, in anderer Weise als mit Essig
+Nur Fleisch, Fleischerzeugoder Essigsäure zubereitet oder haltbar genisse, Milch oder Milchprodukte enthaltende
+macht
+Zubereitungen
+Zubereitungen zum Herstellen von Gewürz- Nur Fleisch, Fleischerzeugsaucen und zubereitete Gewürzsaucen; zunisse, Milch oder Milchprodukte enthaltende
+sammengesetzte Würzmittel
+Zubereitungen
+Nur Fleisch, FleischerzeugZubereitungen zum Herstellen von Suppen
+nisse, Milch oder Milchoder Brühen; zubereitete Suppen oder Brüprodukte enthaltende
+hen; zusammengesetzte homogenisierte
+Nahrungsmittelzubereitungen
+Zubereitungen
+Speiseeis
+Nur Fleisch, Fleischerzeugnisse, Milch oder Milchprodukte enthaltende
+Zubereitungen
+Nahrungsmittelzubereitungen, anderweit
+Nur Fleisch, Fleischerzeugweder genannt noch inbegriffen
+nisse, Milch oder Milchprodukte enthaltende
+Zubereitungen
+
 14. ex 2004,
 ex 2005
-
-Gemüse, ausser wenn es mit Essig oder
-Essigsäure zubereitet oder haltbar gemacht
-wurde
-
 15. ex 2103
 
 16. ex 2104
 
-17. ex 2105 00
+17. ex 2105
 
 18. ex 2106
 
-916.443.106
-
 Geltungsbereich
-
-Nur Fleisch, Fleischprodukte, Milch oder Molkereiprodukte enthaltende
-Zubereitungen
-Gewürzsaucen und Zubereitungen
-Nur Fleisch, Fleischprodukzum Herstellen von Gewürzsaucen
-te, Milch oder Molkereiprodukte enthaltende
-Zubereitungen
-Nur Fleisch, FleischprodukSuppen und Brühen sowie Zubereitungen
-te, Milch oder Molkereizum Herstellen von Suppen und Brühen,
-zusammengesetzte homogenisierte Lebensmit- produkte enthaltende
-Zubereitungen
-telzubereitungen
-Speiseeis
-Nur Fleisch, Fleischprodukte, Milch oder Molkereiprodukte enthaltende
-Zubereitungen
-Andere Lebensmittelzubereitungen
-Nur Fleisch, Fleischprodukte, Milch oder Molkereiprodukte enthaltende
-Zubereitungen
 
 II. Uneingeschränkt ein- oder durchgeführt werden dürfen:
 a.
@@ -1328,51 +1331,49 @@ Suppenaromen;
 
 c.
 
-die folgenden Lebensmittel, sofern sie kein Fleisch und keine Fleischprodukte enthalten:
+die folgenden Lebensmittel, sofern sie kein Fleisch und keine Fleischerzeugnisse enthalten:
 1. Teigwaren,
 2. Brot, Kuchen, Biscuits und andere Backwaren,
 3. Schokolade,
 4. Süsswaren einschliesslich Süssigkeiten,
 5. mit Fisch gefüllte Oliven,
-6. ungefüllte Gelatinekapseln,
-7. für Endkonsumentinnen und -konsumenten abgepackte Nahrungsergänzungsmittel, die geringe Mengen von Tierprodukten enthalten, sowie
-solche, die Glucosamin, Chondroitin oder Chitosan enthalten,
-8. zusammengesetzte Produkte wie gefüllte Teig- und Backwaren, sofern
-sie:
-– zu weniger als der Hälfte aus Produkten tierischen Ursprungs bestehen
-– bei Raumtemperatur haltbar sind oder bei der Herstellung vollständig gar gekocht oder einer Hitzebehandlung unterzogen wurden, sodass keinerlei Rohprodukt mehr enthalten ist
-– eindeutig als für die menschliche Ernährung bestimmt gekennzeichnet sind und
+6. für Endkonsumentinnen und -konsumenten abgepackte Nahrungsergänzungsmittel;
+
+d.
+
+andere zusammengesetzte Lebensmittel, sofern sie:
+– weder Fleisch, Fleischerzeugnisse, Milch noch Milchprodukte enthalten, und
+– zu weniger als der Hälfte aus Eiprodukten oder Fischereierzeugnissen
+bestehen.
 19
 
 916.443.106
 
 Landwirtschaftliche Produktion
 
-–
-
-in sauberen Behältnissen sicher verpackt oder versiegelt sind.
-
 III. Folgende Tierprodukte dürfen nur in den nachstehend aufgeführten Mengen einoder durchgeführt werden:
 Produkt
 
 Herkunft
 
-1. Säuglingsmilchpulver, SäuglingsFäröer, Grönland
-nahrung und medizinische Spezialnahrung für Mensch oder Tier, wenn: Andere Drittstaaten
+Färöer, Grönland
+1. Säuglingsmilchpulver, Säuglingsnahrung und medizinische Spezialnahrung für Mensch oder Tier, wenn: Andere Drittstaaten
 – die Produkte bei Raumtemperatur
 haltbar sind;
 – es sich um verpackte Markenprodukte zum direkten Verkauf
 an Endkonsumentinnen und
 -konsumenten handelt; und
-– die Packung nicht geöffnet ist, ausser sie ist bereits in Gebrauch.
+– die Packung nicht geöffnet ist, ausser sie ist gegenwärtig in Gebrauch.
 2. Frische, ausgenommene Fische
-Alle Drittstaaten
-und Fischerzeugnisse.
-ausser den Färöern
+Färöer
+und Fischereierzeugnisse.
+Andere Drittstaaten
+
 3. Lebensmittel, die nicht in Ziffer I, II Färöer, Grönland
 oder III Ziffern 1 und 2 aufgeführt
 Andere Drittstaaten
-sind, wie Eier und Honig oder Froschschenkel.
+sind, wie Eier, Honig, Froschschenkel, Gelatine, Landschnecken
+(nicht lebend), Insekten (nicht lebend) oder Kollagen.
 4. Lebensmittel, die in Ziffer I BuchFäröer, Grönland
 stabe b aufgeführt sind, sowie tierische Nebenprodukte, die zur Verfütterung an Heimtiere bestimmt sind.
 
@@ -1385,10 +1386,12 @@ bzw. mitgeführtem Tier
 höchstens 2 kg pro Person
 bzw. mitgeführtem Tier
 
+Ohne Gewichtsbeschränkung
 höchstens 20 kg pro Person
 oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
 höchstens 10 kg pro Person
 höchstens 2 kg pro Person
+
 höchstens 10 kg pro Person
 
 916.443.106
@@ -1624,14 +1627,14 @@ andere Tierprodukte und für die verschiedenen Temperaturkategorien;
 j. eine angemessene Ausrüstung für einen raschen Informationsaustausch
 über TRACES;
 k. die Dienste eines Betriebs, der in der Lage ist, die in der Verordnung
-vom 25. Mai 201111 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
+vom 25. Mai 201112 über die Entsorgung von tierischen Nebenprodukten vorgesehenen Behandlungen durchzuführen;
 l. an geeigneten Orten aufbewahrte Reinigungs- und Desinfektionsmittel,
 -geräte und -vorrichtungen oder Vergabe der Reinigungs- und Desinfektionsarbeiten an eine unabhängige Reinigungsfirma, wobei die
 Wirksamkeit der Arbeiten nachweislich dokumentiert sein muss; und
 m. Vorrichtungen, in denen Proben unter kontrollierten Temperaturbedingungen vor ihrer Weitersendung zum Labor vorübergehend gelagert
 werden können, sowie geeignete Transportbehälter für diese Proben.
 
-11
+12
 
 26
 

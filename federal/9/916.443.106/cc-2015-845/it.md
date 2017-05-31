@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170531-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 31 maggio 2017)
+del 18 novembre 2015 (Stato 1° giugno 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -254,12 +254,12 @@ esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
-2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ago. 2016 (RU 2016 2911),
-dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU
-2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017 107), del 30 gen.
-2017 (RU 2017 471), dell’8 feb. 2017 (RU 2017 515), del 9 mar. 2017 (RU 2017 703),
-del 24 mar. 2017 (RU 2017 1679), del 12 apr. 2017 (RU 2017 2437) e del 29 mag. 2017,
-in vigore dal 31 mag. 2017 (RU 2017 3265).
+2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ott. 2016 (RU 2016 3437), del 13
+ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016
+3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 2017 471), dell’8 feb. 2017
+(RU 2017 515), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 2017 1679), del
+29 mag. 2017 (RU 2017 3265) e del 30 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017
+3269).
 
 4
 
@@ -830,7 +830,7 @@ Decisione 2011/163/UE della Commissione, del 16 marzo 2011,
 relativa all’approvazione dei piani presentati da paesi terzi a norma
 dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del
 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione
-(UE) 2016/2092, GU L 324 del 30.11.2016, pag. 11.
+(UE) 2017/903, GU L 138 del 25.5.2017, pag. 189.
 
 66. Decisione di
 esecuzione
@@ -983,7 +983,7 @@ esecuzione (UE)
 Decisione di esecuzione (UE) 2017/675 della Commissione,
 del 7 aprile 2017, relativa a misure volte a prevenire l’introduzione
 nell’Unione del virus dell’afta epizootica dall’Algeria, GU L 97
-dell’8.4.2017, pag. 31.
+dell’8.4.2017, pag. 31; modificata da ultimo dalla decisione di esecuzione (UE) 2017/887; GU L 135 del 24.5.2017, pag. 25.
 
 13
 
@@ -1120,20 +1120,20 @@ n. 142/2011.
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
 
-Allegato 4
+Allegato 411
 (art. 5)
 
 Trasporto nel traffico turistico di prodotti animali
 I. Non possono essere importati o fatti transitare:
 a.
 
-sottoprodotti di origine animale, ad eccezione degli alimenti destinati a fini
-medici speciali per gli animali di cui alla cifra III numero 1; e
+sottoprodotti di origine animale per i quali è prescritto un controllo veterinario di confine secondo l’articolo 6, ad eccezione degli alimenti destinati a
+fini medici speciali per gli animali di cui alla cifra III numero 1; e
 
 b.
 
 le seguenti derrate alimentari, ad eccezione delle derrate alimentari di cui
-alla cifra II e dellʼimportazione di cui alla cifra III numero 4:
+alla cifra II e dell’importazione di cui alla cifra III numero 4:
 
 Voce di tariffa
 
@@ -1151,27 +1151,25 @@ Carni e frattaglie commestibili
 3.
 
 0401–0406
-0504 00
+0504
 
 4.
 
-1501 00
+1501
 
 5.
 
-1502 00
+1502
 
 6.
 
-1503 00
+1503
 
 7.
-
-1506 00
-
 8.
 
-1601 00
+1506
+1601
 
 9.
 
@@ -1186,8 +1184,7 @@ Grassi di animali della specie bovina,
 ovina o caprina
 Stearina solare, olio di strutto, oleostearina,
 oleomargarina e olio di sevo
-Altri grassi e oli animali e loro frazioni,
-a meno che siano stati modificati chimicamente
+Altri grassi e oli animali e loro frazioni
 Salsicce, salsicciotti e prodotti simili,
 di carne, di frattaglie o di sangue; preparazioni alimentari a base di tali prodotti
 Altre preparazioni e conserve di carni,
@@ -1199,24 +1196,20 @@ cosce di rana
 Tutti
 Tutti
 
-10. 1702 11 00
-1702 19 00
+10. 1702.1100
+1702.1900
 11. ex 1901
-
-Estratti di malto e preparazioni alimentari
-di farine, semole, semolini, amidi, fecole
-o estratti di malto
 
 12. ex 1902
 
-Paste alimentari, p. es. spaghetti,
+11
+
+Estratti di malto; preparazioni alimentari
+di farine, semole, semolini, amidi, fecole
+o estratti di malto
+Paste alimentari come spaghetti,
 maccheroni, tagliatelle, lasagne, gnocchi,
-ravioli, cannelloni o cuscus
-
-13. ex 1905 90
-
-Pane, torte, biscotti e altri prodotti di
-panetteria
+ravioli o cannelloni; cuscus
 
 Tutti
 Tutti
@@ -1226,17 +1219,14 @@ Tutti
 Tutte
 Tutti
 Soltanto preparazioni
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
 Soltanto preparazioni
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
-Soltanto preparazioni
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+
+Nuovo testo giusta il n. I dell’O dell’USAV del 9 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3215).
 
 17
 
@@ -1248,47 +1238,60 @@ Voce di tariffa
 
 Designazione
 
+Campo di applicazione
+
+13. ex 1905 90
+
+Pane e altri prodotti di panetteria comuni,
+torte, biscotti e altri prodotti di panetteria;
+ostie, capsule vuote dei tipi adoperati per
+medicamenti, ostie per sigilli, paste in
+sfoglie essiccate di farina, di amido o di
+fecola e prodotti simili
+Ortaggi, preparati o conservati, ma non
+nell’aceto o nell’acido acetico
+
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+
 14. ex 2004,
 ex 2005
-
-Ortaggi o legumi, a meno che siano preparati Soltanto preparazioni
-o conservati nell’aceto o nell’acido acetico
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
-Salse e preparazioni per salse
-Soltanto preparazioni
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
-Soltanto preparazioni
-Zuppe, minestre e brodi come pure
-contenenti carne, prodotti
-preparazioni per zuppe, minestre e brodi;
-carnei, latte o derivati del
-preparazioni alimentari composte
-latte
-omogeneizzate
-Gelati
-Soltanto preparazioni
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
-Altre preparazioni alimentari
-Soltanto preparazioni
-contenenti carne, prodotti
-carnei, latte o derivati del
-latte
-
 15. ex 2103
+
+Preparazioni per salse e salse preparate;
+condimenti composti
 
 16. ex 2104
 
-17. ex 2105 00
+Preparazioni per zuppe, minestre o brodi;
+zuppe, minestre o brodi preparati;
+preparazioni alimentari composte
+omogeneizzate
+Gelati
+
+17. ex 2105
 
 18. ex 2106
 
-Campo di applicazione
+Preparazioni alimentari non nominate né
+comprese altrove
+
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
+Soltanto preparazioni
+contenenti carne, prodotti a
+base di carne, latte o prodotti a base di latte
 
 II. Possono essere importate o fatte transitare senza restrizioni le seguenti derrate
 alimentari:
@@ -1305,31 +1308,27 @@ brodi di carne e aromi per minestre confezionati per i consumatori finali;
 
 c.
 
-le seguenti derrate alimentari, se non contengono carne o prodotti carnei:
+le seguenti derrate alimentari, se non contengono carne o preparati a base di
+carne:
 1. paste alimentari,
 2. pane, torte, biscotti e altri prodotti di panetteria,
 3. cioccolato,
 4. prodotti dolciari, compresi i dolciumi,
 5. olive ripiene di pesce,
-6. capsule di gelatina non riempite,
-7. complementi alimentari confezionati per i consumatori finali che contengono quantitativi esigui di prodotti di origine animale, nonché complementi alimentari che contengono glucosamina, condroitina o chitosano,
-8. prodotti composti quali paste alimentari e prodotti di panetteria riempiti, se:
-– sono composti per meno della metà da prodotti trasformati di origine animale
-– sono conservabili a temperatura ambiente oppure, al momento
-della fabbricazione, sono stati interamente cotti al punto giusto o
-sottoposti a un trattamento termico, di modo che non vi è più contenuto alcun tipo di prodotto crudo
+6. complementi alimentari confezionati per i consumatori finali;
+
+d.
+
+altri prodotti composti, se:
+– non contengono carne, prodotti a base di carne, latte né prodotti a base
+di latte, e
+– sono composti per meno della metà da ovoprodotti o prodotti della
+pesca.
 
 916.443.106
 
 Importazione, transito ed esportazione di animali
 e prodotti animali nel traffico con Paesi terzi. O del DFI
-
-–
-–
-
-sono contrassegnati univocamente come destinati al consumo
-umano e
-sono imballati in modo sicuro o sigillati in contenitori puliti.
 
 III. I seguenti prodotti animali possono essere importati o fatti transitare solo nei
 quantitativi indicati di seguito:
@@ -1349,7 +1348,8 @@ temperatura ambiente;
 confezionati destinati alla vendita
 diretta al consumatore finale; e
 – la confezione è integra, a meno
-che non venga già utilizzata.
+che non venga attualmente
+utilizzata.
 2. Pesci freschi, sventrati, e prodotti a
 base di pesce.
 
@@ -1364,22 +1364,18 @@ risp. per animale trasportato
 
 3. Derrate alimentari non elencate alla
 cifra I, II o III numeri 1 e 2, come
-uova e miele o cosce di rana.
+uova, miele, cosce di rana, gelatina,
+lumache terrestri (non vive), insetti
+(non vivi) o collagene.
 4. Derrate alimentari elencate alla
 cifra I lettera b e sottoprodotti di
 origine animale destinati all’alimentazione degli animali da compagnia.
 
-Altri Paesi terzi
-
-Tutti i Paesi terzi,
-ad eccezione delle
-Isole Faeröer
 Isole Faeröer,
 Groenlandia
 Altri Paesi terzi
-Isole Faeröer,
-Groenlandia
 
+Senza limitazioni di peso
 Al massimo 20 kg per
 persona o un pesce intero,
 sventrato, senza limitazione
@@ -1387,8 +1383,17 @@ di peso per persona
 Al massimo 10 kg per
 persona
 Al massimo 2 kg per persona
+
+Isole Faeröer,
+Groenlandia
+
 Al massimo 10 kg per
 persona
+
+Altri Paesi terzi
+
+Isole Faeröer
+Altri Paesi terzi
 
 19
 
@@ -1618,14 +1623,14 @@ j.
 attrezzature adeguate che consentano scambi rapidi di informazioni
 mediante TRACES;
 k. i servizi di unʼazienda che sia in grado di effettuare i trattamenti previsti
-nell’ordinanza del 25 maggio 201111 concernente l’eliminazione dei
+nell’ordinanza del 25 maggio 201112 concernente l’eliminazione dei
 sottoprodotti di origine animale;
 l. prodotti, attrezzature e impianti di pulizia e disinfezione correttamente
 situati e adeguati alle necessità del posto, oppure un sistema documentato ed efficace di pulizia e disinfezione ad opera di unʼimpresa esterna;
 m. strutture per il magazzinaggio temporaneo dei campioni sottoposti a
 controllo della temperatura in attesa del loro invio al laboratorio, nonché contenitori adeguati al trasporto di tali campioni.
 
-11
+12
 
 RS 916.441.22
 
