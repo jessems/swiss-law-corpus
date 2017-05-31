@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81867/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/81869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 732.1
 
 Strassengesetz
-vom 12. Juni 1988 (Stand 1. Januar 2013)
+vom 12. Juni 1988 (Stand 1. Juni 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Mai 19861 Kenntnis genommen
@@ -717,7 +717,8 @@ Einsprache gegen den Beitragsplan ist gesondert zu erheben. Sie richtet sich nac
 den Vorschriften über das Kostenverlegungsverfahren.
 2
 
-Über Einsprachen bei Kantonsstrassen entscheidet die Regierung, bei Gemeindestrassen die zuständige Gemeindebehörde.
+Über Einsprachen bei Kantonsstrassen entscheidet das zuständige Departement,
+bei Gemeindestrassen die zuständige Gemeindebehörde.*
 3
 
 11
@@ -873,7 +874,7 @@ Grundeigentümer
 a) Grundsatz
 
 Die anstossenden Grundeigentümer unterhalten die Gemeindestrassen dritter
-Klasse, wenn diese nicht von der politischen Gemeinde, einer anderen öffentlich-rechtlichen Körperschaft oder Dritten unterhalten werden.
+Klasse, wenn diese nicht von der politischen Gemeinde, einer anderen öffentlichrechtlichen Körperschaft oder Dritten unterhalten werden.
 1
 
 Die Unterhaltspflicht der Grundeigentümer wird als öffentlich-rechtliche Grundlast im Grundbuch angemerkt.18
@@ -1658,13 +1659,6 @@ c) Strassen beschädigt oder beeinträchtigt;
 d) ohne Bewilligung Zufahrten zu Strassen erstellt oder ändert.
 1
 
-28
-
-26
-
-sGS 731.1.
-
-732.1
 Art. 110
 
 29
@@ -1673,6 +1667,17 @@ Art. 111
 
 30
 
+28
+29
+30
+
+26
+
+sGS 731.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+732.1
 Art. 112
 
 31
@@ -1718,8 +1723,6 @@ d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom
 28. März 1949.42
 1
 
-29
-30
 31
 32
 33
@@ -1733,8 +1736,6 @@ d) das Gesetz zur baupolizeilichen Sicherung des Staatsstrassenausbaues vom
 41
 42
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1878,6 +1879,7 @@ Art. 41, Abs. 2, e)
 Art. 41, Abs. 2, f)
 Art. 43
 Art. 45
+Art. 45, Abs. 3
 Art. 50
 Art. 53
 Art. 54
@@ -1899,7 +1901,6 @@ Art. 87
 Art. 87, Abs. 2
 Art. 88
 Art. 89
-Art. 90
 
 30
 
@@ -1941,7 +1942,7 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
 aufgehoben
 
 nGS-Fundstelle
@@ -1962,6 +1963,7 @@ nGS-Fundstelle
 32–61
 39–45
 39–45
+2017-032
 39–45
 43–40
 39–45
@@ -1983,7 +1985,6 @@ nGS-Fundstelle
 2014-036
 43–38
 43–38
-43–38
 
 Erlassdatum
 12.06.1988
@@ -2003,6 +2004,7 @@ Erlassdatum
 20.06.1997
 08.01.2004
 08.01.2004
+31.01.2017
 08.01.2004
 23.09.2007
 08.01.2004
@@ -2022,7 +2024,6 @@ Erlassdatum
 08.01.2004
 23.09.2007
 28.01.2014
-23.09.2007
 23.09.2007
 23.09.2007
 
@@ -2044,6 +2045,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2063,12 +2065,12 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
-keine Angabe
 keine Angabe
 keine Angabe
 
 732.1
 Bestimmung
+Art. 90
 Art. 91
 Art. 92
 Art. 93
@@ -2088,6 +2090,7 @@ Art. 109
 Art. 121, Abs. 2
 
 Änderungstyp
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -2110,6 +2113,7 @@ nGS-Fundstelle
 43–38
 43–38
 43–38
+43–38
 39–45
 39–45
 39–45
@@ -2129,6 +2133,7 @@ Erlassdatum
 23.09.2007
 23.09.2007
 23.09.2007
+23.09.2007
 08.01.2004
 08.01.2004
 08.01.2004
@@ -2145,6 +2150,7 @@ Erlassdatum
 20.06.1997
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2184,7 +2190,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 39–62
@@ -2193,7 +2198,6 @@ nGS-Fundstelle
 32–61
 32–61
 32–61
-39–45
 39–45
 39–45
 39–45
@@ -2231,11 +2235,9 @@ Erlassdatum
 08.01.2004
 08.01.2004
 08.01.2004
-08.01.2004
 
 Vollzugsbeginn
 01.01.1989
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2277,7 +2279,6 @@ Art. 50
 Art. 54
 Art. 59
 Art. 68
-Art. 70bis
 
 31
 
@@ -2296,6 +2297,7 @@ Erlassdatum
 08.01.2004
 08.01.2004
 08.01.2004
+08.01.2004
 23.09.2007
 23.09.2007
 23.09.2007
@@ -2318,6 +2320,7 @@ Erlassdatum
 31.01.2012
 28.01.2014
 28.01.2014
+31.01.2017
 
 32
 
@@ -2351,14 +2354,17 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2017
 
 Bestimmung
+Art. 70bis
 Art. 71
 Art. 75
 Art. 77
@@ -2394,6 +2400,7 @@ Art. 84
 Art. 109
 Art. 70, Abs. 2, 1.
 Art. 87, Abs. 2
+Art. 45, Abs. 3
 
 Änderungstyp
 geändert
@@ -2405,34 +2412,37 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+39–45
 39–45
 39–45
 39–45
@@ -2468,3 +2478,4 @@ nGS-Fundstelle
 47–142
 2014-036
 2014-036
+2017-032
