@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu)"
 short: "OENu"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20160701-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’énergie nucléaire
 732.11
 
 (OENu)
-du 10 décembre 2004 (Etat le 1er juillet 2016)
+du 10 décembre 2004 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)1,
@@ -416,18 +416,6 @@ b.
 
 conception et du dimensionnement qui sont spécifiques à certains types d’installations nucléaires.7
 
-6
-7
-
-6
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
 Chapitre 3
 
 Articles nucléaires
@@ -436,12 +424,22 @@ Art. 13
 
 Compétence
 
-732.11
-
 L’office est compétent pour octroyer:
 a.
+6
+7
+
+6
 
 les autorisations de manipuler des matières nucléaires;
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
+732.11
 
 abis.8 les autorisations d’exporter et de faire le courtage de technologies concernant des matières nucléaires;
 b.
@@ -480,10 +478,6 @@ siter des matières nucléaires doit être faite conjointement par l’expédite
 
 pièces à joindre doivent fournir toutes les indications nécessaires à
 l’appréciation de la demande, notamment:
-
-8
-9
-
 a.
 
 la composition et les propriétés des matières nucléaires;
@@ -500,17 +494,6 @@ d.
 
 le lieu de destination et le nom du destinataire;
 
-Introduite par le ch. 1 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en
-vigueur depuis le 1er juil. 2016 (RO 2016 2195).
-Nouvelle teneur selon le ch. 1 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
-en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
-
-7
-
-732.11
-
-Energie nucléaire
-
 e.
 
 l’utilisation prévue;
@@ -526,6 +509,20 @@ le transport, avec notamment le justificatif du respect des exigences concernant
 3 La demande d’autorisation de faire le courtage de matières nucléaires d’exporter
 
 ou de se procurer de la technologie concernant ces matières doit fournir:
+8
+9
+
+Introduite par le ch. 1 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, en
+vigueur depuis le 1er juil. 2016 (RO 2016 2195).
+Nouvelle teneur selon le ch. 1 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens,
+en vigueur depuis le 1er juil. 2016 (RO 2016 2195).
+
+7
+
+732.11
+
+Energie nucléaire
+
 a.
 
 pour des matières nucléaires – notamment des indications sur:
@@ -588,13 +585,6 @@ ou à destination:
 
 8
 
-Nouvelle teneur selon le ch. 31 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-
-Energie nucléaire. O
-
-732.11
-
 a.
 
 de représentations diplomatiques ou consulaires;
@@ -607,7 +597,14 @@ c.
 
 d’entrepôts douaniers ouverts, d’entrepôts de marchandises de grande consommation, de dépôts francs sous douane ou d’enclaves douanières.
 
+Nouvelle teneur selon le ch. 31 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+
+Energie nucléaire. O
+
 Art. 18
+
+732.11
 
 Durée de la validité de l’autorisation
 
@@ -645,10 +642,6 @@ porter atteinte.
 2 Il doit annoncer sans retard à l’IFSN les événements et les constats suivants, qui
 concernent la sûreté:13
 
-11
-12
-13
-
 a.
 
 les actes de sabotage et les tentatives de sabotage;
@@ -670,8 +663,21 @@ e.
 
 les autres événements et constats portant atteinte à la sûreté ou pouvant y
 porter atteinte.
+
+3 Il doit fournir un rapport à l’IFSN sur chaque événement ou constat. Les rapports à
+
+l’IFSN doivent répondre aux exigences de l’annexe 6. Les rapports concernant la
+sûreté doivent être présentés dans les 30 jours et classifiés.14
+
+11
+12
+13
+14
+
 Abrogé par le ch. 1 de l’annexe 8 à l’O du 3 juin 2016 sur le contrôle des biens, avec effet
 au 1er juil. 2016 (RO 2016 2195).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
@@ -682,11 +688,6 @@ depuis le 1er janv. 2009 (RO 2008 5747).
 732.11
 
 Energie nucléaire
-
-3 Il doit fournir un rapport à l’IFSN sur chaque événement ou constat. Les rapports à
-
-l’IFSN doivent répondre aux exigences de l’annexe 6. Les rapports concernant la
-sûreté doivent être présentés dans les 30 jours et classifiés.14
 
 Chapitre 4
 Section 1
@@ -713,13 +714,6 @@ Art. 23
 Demande d’autorisation générale
 
 Quiconque requiert une autorisation générale doit fournir les pièces suivantes:
-
-14
-15
-16
-
-10
-
 a.
 
 les rapports de sécurité et de sûreté, présentant:
@@ -747,14 +741,6 @@ e.
 le justificatif de l’évacuation des déchets radioactifs produits par
 l’installation.
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-RS 814.501
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
 Section 2
 
 Autorisation de construire et réalisation du projet
@@ -763,9 +749,12 @@ Art. 24
 
 Demande d’autorisation de construire
 
-732.11
-
 1 Quiconque requiert une autorisation de construire doit démontrer:
+
+15
+16
+
+10
 
 a.
 
@@ -776,7 +765,15 @@ b.
 en outre, pour la construction d’une nouvelle centrale nucléaire, que la fréquence moyenne des dommages au cœur en cas de défaillance au sens de
 l’art. 8 ne dépasse pas 10-5 par année;
 
+RS 814.501
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
 c.
+
+732.11
 
 et pour les installations nucléaires à faible potentiel de risque, que les exigences mentionnées l’art. 22 sont remplies.
 
@@ -834,18 +831,7 @@ moment et l’adapter si besoin est.
 4 L’IFSN est chargée de régler dans des directives le détail des exigences auxquelles
 
 doit répondre le programme de gestion de la qualité.18
-
-17
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-11
-
-732.11
 Art. 26
-
-Energie nucléaire
 
 Permis d’exécution
 
@@ -854,11 +840,26 @@ Permis d’exécution
 construire déclare soumis à l’octroi d’un permis d’exécution, l’IFSN accorde des
 permis pour:19
 a.
+17
+18
+19
 
 l’édification des éléments de construction, y compris des fixations noyées
-dans le béton, l’armature ou le montage d’éléments de la charpente métallique ainsi que la méthode d’intervention dans le gros œuvre et de fixation
-ultérieure;
+dans le béton, l’armature ou le montage d’éléments de la charpente métalliNouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
 
+11
+
+732.11
+
+Energie nucléaire
+
+que ainsi que la méthode d’intervention dans le gros œuvre et de fixation
+ultérieure;
 b.
 
 la fabrication des principaux composants mécaniques;
@@ -891,27 +892,6 @@ de surveillance.21
 
 satisfaire le dossier de la construction et sa conservation.22
 
-18
-19
-20
-21
-22
-
-12
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
 Section 3
 
 Autorisation d’exploiter
@@ -920,9 +900,13 @@ Art. 28
 
 Demande d’autorisation d’exploiter
 
-732.11
-
 1 Quiconque requiert une autorisation d’exploiter doit fournir les pièces suivantes:
+
+20
+21
+22
+
+12
 
 a.
 
@@ -937,8 +921,18 @@ l’annexe 4;
 c.
 
 le justificatif de la couverture d’assurance;
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
 
 d.
+
+732.11
 
 le rapport établissant la conformité de l’installation avec l’autorisation générale et avec l’autorisation de construire.
 
@@ -994,23 +988,15 @@ Exigences concernant l’organisation
 1 L’organisation de l’exploitation de l’installation nucléaire doit être conçue pour
 
 assumer elle-même au moins la responsabilité des activités et secteurs suivants:
-a.
+
 23
 24
 
+a.
+
 l’exploitation de l’installation dans tous les états opérationnels;
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-13
-
-732.11
 b.
-
-Energie nucléaire
 
 la maintenance, la technique des matériaux et de vérification, l’appui technique;
 
@@ -1041,6 +1027,16 @@ la sûreté;
 i.
 
 l’assurance de la qualité des prestations fournies par des mandataires;
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+13
+
+732.11
+
+Energie nucléaire
 
 j.
 
@@ -1071,11 +1067,6 @@ Système de gestion de la qualité de l’exploitation
 
 Le système de gestion de la qualité de l’exploitation doit satisfaire en particulier aux
 exigences suivantes:
-
-25
-
-14
-
 a.
 
 les responsabilités et les compétences relatives aux processus de l’organisation doivent être définies de manière claire et concise;
@@ -1091,11 +1082,6 @@ c.
 le système doit correspondre à l’état de la technique de la sécurité nucléaire
 et de la sûreté.
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
 Section 4
 
 Exploitation
@@ -1103,8 +1089,6 @@ Exploitation
 Art. 32
 
 Maintenance
-
-732.11
 
 1 Le
 
@@ -1125,6 +1109,17 @@ les essais de fonctionnement récurrents.
 2 En cas d’écart par rapport à l’état prévu, il doit accomplir les travaux de remise en
 
 état.
+25
+
+14
+
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
+732.11
+
 3 La maintenance doit être effectuée par du personnel qualifié, qui utilisera les pro-
 
 cédés agrées et le matériel approprié.
@@ -1177,54 +1172,87 @@ des mesures de sûreté.
 3 L’IFSN est chargée de régler dans des directives les exigences auxquelles doivent
 
 répondre les appréciations systématiques de la sécurité et de la sûreté.26
+Art. 3427
+
+Réexamen approfondi de la sécurité des centrales nucléaires
+
+1 Le détenteur d’une autorisation d’exploiter une centrale nucléaire doit effectuer
+
+tous les dix ans un réexamen approfondi de la sécurité (réexamen périodique de la
+sécurité, RPS).
+2 A cet effet, il doit:
 
 26
+27
+
+a.
+
+exposer et évaluer le plan de sécurité, la conduite de l’exploitation et le
+comportement de l’installation;
+
+b.
+
+effectuer une analyse déterministe de la sécurité et une APS;
+
+c.
+
+exposer et évaluer globalement le niveau de la sécurité;
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. I de l’O du 26 avr. 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 2829).
 
 15
 
 732.11
-Art. 34
+d.
 
 Energie nucléaire
 
-Réexamen approfondi de la sécurité des centrales nucléaires
+exposer et évaluer si l’organisation et le personnel satisfont aux exigences en
+matière de sécurité.
 
-1 Le détenteur d’une autorisation d’exploiter une centrale nucléaire doit effectuer un
+3 Les documents relatifs au RPS doivent être présentés à l’IFSN au plus tard deux
 
-réexamen approfondi de la sécurité (réexamen périodique de la sécurité, RPS) tous
-les dix ans.
-2 A cet effet, il doit exposer et évaluer:
+ans avant la fin d’une décennie d’exploitation.
+4 A partir de la quatrième décennie d’exploitation, le RPS comprend de plus un
 
+justificatif de sécurité pour l’exploitation à long terme, défini à l’art. 34a, qui doit
+également être présenté.
+5 L’IFSN est chargée de régler dans des directives le détail des exigences auxquelles
+
+doit répondre le RPS. Pour la période qui suit la mise hors service définitive, elle
+peut prévoir des allégements pour les centrales nucléaires ou dispenser celles-ci
+totalement de l’obligation de lui présenter les documents relatifs au RPS.
+Art. 34a28
+
+Justificatif de sécurité pour l’exploitation à long terme
+
+1 Le justificatif de sécurité pour l’exploitation à long terme comprend notamment les
+
+indications suivantes:
 a.
 
-le plan de sécurité;
+la durée d’exploitation sur laquelle il se base;
 
 b.
 
-la conduite de l’exploitation et le comportement de l’installation;
+la démonstration que les limites de dimensionnement des parties de l’installation importantes pour la sécurité technique ne sont pas atteintes pendant la
+durée d’exploitation planifiée;
 
 c.
 
-l’analyse déterministe de la sécurité;
+les mesures de rééquipement et d’amélioration techniques et organisationnelles prévues pour la décennie d’exploitation suivante;
 
 d.
 
-l’analyse probabiliste de la sécurité;
+les mesures prévues pour la durée d’exploitation planifiée en vue d’assurer
+que l’on dispose du personnel et des connaissances techniques nécessaires.
 
-e.
+2 L’IFSN est chargée de régler dans des directives le détail des exigences concernant
 
-l’évaluation globale du niveau de la sécurité;
-
-f.
-
-l’organisation et le personnel.
-
-3 L’IFSN est chargée de régler dans des directives le détail des exigences auxquelles
-
-doit répondre le RPS.27
+le justificatif de sécurité pour l’exploitation à long terme.
 Art. 35
 
 Surveillance du vieillissement
@@ -1241,8 +1269,22 @@ dre.
 veillance du vieillissement de l’installation et mettre périodiquement à jour ce programme, selon l’état de l’installation.
 4 L’IFSN est chargée de régler dans des directives les méthodes de la surveillance du
 
-vieillissement et jusqu’où cette surveillance doit aller.28
+vieillissement et jusqu’où cette surveillance doit aller.29
+28
+29
+
+16
+
+Introduit par le ch. I de l’O du 26 avr. 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 2829).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
 Art. 36
+
+732.11
 
 Etat de la science et de la technique et retour d’expérience
 d’installations comparables
@@ -1259,23 +1301,9 @@ doit suivre le développement de la technique, y compris ce qui concerne
 l’organisation et le personnel, et chercher les enseignements à en tirer pour la sécurité et la sûreté de l’installation. Seront déterminants, en particulier:
 a.
 
-27
-28
-
-16
-
 les normes techniques reconnues en Suisse et à l’étranger;
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
 b.
-
-732.11
 
 les systèmes normatifs de l’énergie nucléaire adoptés par le pays fournisseur
 de l’installation nucléaire et par d’autres pays;
@@ -1298,17 +1326,22 @@ Rapports périodiques
 
 1 Le détenteur de l’autorisation doit remettre à l’IFSN des rapports évaluant l’état et
 
-de l’exploitation de l’installation, conformément à l’annexe 5.29
+de l’exploitation de l’installation, conformément à l’annexe 5.30
 2 L’IFSN est chargée de régler dans des directives le genre, la teneur, la présentation
-et le nombre des rapports à remettre.30
 
-Art. 3831
+et le nombre des rapports à remettre.31
+Art. 3832
 
 Devoir de notification dans le domaine de la sécurité
 
 1 Le détenteur d’une autorisation d’exploiter doit notifier à l’IFSN, avant de les
 
 exécuter, en particulier les activités suivantes:
+
+30
+31
+32
+
 a.
 
 l’arrêt programmé du réacteur;
@@ -1338,6 +1371,19 @@ g.
 les essais effectués sur des systèmes ou des composants qui comptent pour la
 sécurité.
 
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+17
+
+732.11
+
+Energie nucléaire
+
 2 Il doit annoncer à l’IFSN les activités suivantes:
 
 a.
@@ -1351,10 +1397,6 @@ toute modification de la teneur des dossiers visés aux art. 27 et 41.
 
 3 Il doit annoncer à l’IFSN les événements et les constats suivants:
 
-29
-30
-31
-
 a.
 
 les événements qui compromettent la sécurité ou qui peuvent la compromettre;
@@ -1363,19 +1405,7 @@ b.
 
 les autres événements d’intérêt public;
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-17
-
-732.11
 c.
-
-Energie nucléaire
 
 les constats susceptibles de compromettre la sécurité mais n’ayant pas provoqué d’événement.
 
@@ -1385,7 +1415,7 @@ ou constat.
 5 L’IFSN est chargée de régler dans des directives la démarche à suivre par le déten-
 
 teur pour procéder aux notifications visées aux al. 1 et 2, et pour classifier les événements et les constats visés à l’al. 3.
-Art. 3932
+Art. 3933
 
 Devoir de notification dans le domaine de la sûreté
 
@@ -1405,6 +1435,10 @@ c.
 toute activité extraordinaire concernant la sûreté.
 
 2 Il doit annoncer sans délai à l’IFSN les événements et les constats suivants:
+
+33
+
+18
 
 a.
 
@@ -1437,6 +1471,13 @@ g.
 les autres événements et constats portant atteinte à la sûreté ou pouvant y
 porter atteinte.
 
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
+732.11
+
 3 Il doit fournir un rapport à l’IFSN dans les 30 jours sur tout événement ou constat.
 
 Ce rapport doit être classifié.
@@ -1451,22 +1492,12 @@ manière significative d’une autorisation mais nécessitant un permis d’exé
 sens de l’art. 65, al. 3, LENu, en particulier:
 a.
 
-32
-
-18
-
 les modifications apportées aux bâtiments classés importants pour la sécurité
 ou pour la sûreté, aux éléments de l’installation nucléaire, aux systèmes et
 aux équipements qui le sont aussi, de même que les modifications apportées
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
-732.11
-
 aux installations qui comptent pour la sécurité ou pour la sûreté, si le projet
 maintient ou améliore leurs fonctions actuelles de sécurité ou de sûreté;
+
 b.
 
 les modifications suivantes, apportées au cœur du réacteur:
@@ -1498,8 +1529,15 @@ modification demandée.
 4 S’il demande une modification des spécifications techniques, le requérant doit en
 
 outre exposer la méthode et les critères techniques auxquels il s’est référé pour évaluer les effets que cette modification aura sur la sécurité de l’installation.
+
+19
+
+732.11
+
+Energie nucléaire
+
 5 L’IFSN est chargée de régler dans des directives le genre, la teneur, la présentation
-et le nombre des pièces à fournir.33
+et le nombre des pièces à fournir.34
 
 Art. 41
 
@@ -1513,17 +1551,6 @@ jusqu’à la fermeture, les documents techniques et organisationnels correspond
 conformément à l’annexe 3, et il doit les adapter continuellement à l’état de
 l’installation.
 
-33
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-19
-
-732.11
-
-Energie nucléaire
-
 2 Il doit assurer la traçabilité de l’exploitation au moyen des relevés d’exploitation
 
 visés à l’annexe 3 et des justificatifs des tests de fonctionnement et des travaux de
@@ -1533,10 +1560,10 @@ maintenance.
 jusqu’à la fermeture ou jusqu’au terme de la période de surveillance.
 4 Une fois la désaffectation achevée, il doit remettre les documents à l’IFSN; après
 
-la fermeture ou au terme de la période de surveillance, il doit les remettre au département.34
+la fermeture ou au terme de la période de surveillance, il doit les remettre au département.35
 5 L’IFSN est chargée de régler dans des directives le détail des exigences concernant
 
-les documents et leur conservation.35
+les documents et leur conservation.36
 Art. 42
 
 Mise à jour du plan de désaffectation ou du projet de fermeture
@@ -1570,6 +1597,23 @@ détenteur d’une autorisation d’exploiter une centrale nucléaire doit arrê
 l’installation lorsque l’un des critères d’arrêt fixés dans la spécification technique ou
 dans le règlement de la centrale est rempli.
 
+34
+35
+36
+
+20
+
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
+732.11
+
 2 Il n’est autorisé à la faire remarcher à une puissance du réacteur supérieure à 5 %
 
 qu’après avoir pris les mesures nécessaires.
@@ -1581,11 +1625,6 @@ réacteur nucléaire
 1 Le détenteur d’une autorisation d’exploiter doit arrêter le réacteur nucléaire et procéder à son rééquipement lorsqu’un ou plusieurs des critères techniques suivants
 sont remplis:
 
-34
-35
-
-20
-
 a.
 
 il ressort des événements ou des constats que le refroidissement du cœur du
@@ -1596,16 +1635,7 @@ b.
 il ressort des événements ou des constats que l’intégrité du circuit primaire
 n’est plus assurée;
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
 c.
-
-732.11
 
 il ressort des événements ou des constats que l’intégrité du confinement
 n’est plus assurée.
@@ -1651,6 +1681,12 @@ des considérations sur les défaillances, notamment la détermination des
 défaillances possibles au cours de la désaffectation, l’évaluation de la fréquence et des conséquences radiologiques de ces défaillances ainsi que les
 contre-mesures et les éventuelles mesures de protection d’urgence qu’il faudra prendre;
 
+21
+
+732.11
+
+Energie nucléaire
+
 g.
 
 le justificatif de l’engagement de personnel en nombre suffisant et disposant
@@ -1679,12 +1715,8 @@ La décision fixe en particulier:
 a.
 
 l’ampleur des travaux de désaffectation;
-21
 
-732.11
 b.
-
-Energie nucléaire
 
 chacune des phases de l’opération, notamment la durée d’un éventuel confinement de sécurité de l’installation nucléaire;
 
@@ -1733,13 +1765,25 @@ f.
 de plus, lors de la désaffectation d’une centrale nucléaire, le démontage de la
 cuve de pression du réacteur et des parties du bâtiment qui l’entourent.
 
-Art. 4836
+Art. 4837
 
 Rapports sur la désaffectation
 
 Quiconque est chargé de désaffecter une installation nucléaire doit présenter à
 l’IFSN un rapport annuel sur l’état d’avancement des travaux et un rapport final.
+
+37
+
+22
+
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
 Art. 49
+
+732.11
 
 Devoir de notification
 
@@ -1759,17 +1803,7 @@ Une installation nucléaire doit être conçue, construite et exploitée de mani
 son exploitation et sa désaffectation produisent le moins possible de déchets radioactifs, en termes de volume et de radioactivité. A cet effet, on devra en particulier:
 a.
 
-36
-
-22
-
 choisir pour la construction des matériaux pour lesquels la formation de produits d’activation est faible;
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
-732.11
 
 b.
 
@@ -1825,6 +1859,12 @@ d.
 
 le plan de réalisation de ces dépôts;
 
+23
+
+732.11
+
+Energie nucléaire
+
 e.
 
 la durée de l’entreposage en entrepôts centralisés ou décentralisés et la capacité que ces entrepôts doivent avoir;
@@ -1846,18 +1886,7 @@ le concept d’information.
 gestion des déchets tous les cinq ans.
 3 L’IFSN et l’office sont compétents pour vérifier le programme de gestion des
 
-déchets et surveiller son application.37
-
-37
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-23
-
-732.11
-
-Energie nucléaire
+déchets et surveiller son application.38
 
 Section 2
 
@@ -1875,11 +1904,11 @@ par une méthode de qualité certifiée et consigner l’opération.
 
 volume supérieur à 1 m3, l’IFSN doit en être informée au moins dix jours avant le
 transport de ces matières hors de l’installation nucléaire; les documents appropriés
-devront lui être remis en même temps.38
+devront lui être remis en même temps.39
 3 L’IFSN est chargée de régler dans des directives les exigences détaillées aux-
 
 quelles doivent répondre le mesurage de libération des matières et la manière dont
-elle doit être informée.39
+elle doit être informée.40
 Art. 54
 
 Conditionnement
@@ -1894,11 +1923,28 @@ au stockage final.
 3 Chaque colis de déchets doit être marqué et assorti d’une documentation qui en
 
 décrit la fabrication, la composition et les propriétés. La documentation doit être
+38
+39
+40
+
+24
+
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
+732.11
+
 conservée et transmise à l’entreprise qui accomplira les phases ultérieures de
 l’évacuation.
 4 Une demande d’approbation d’un colis ou d’un type de colis doit être soumise à
 
-l’IFSN avant toute fabrication d’un colis de déchets conditionnés.40
+l’IFSN avant toute fabrication d’un colis de déchets conditionnés.41
 5 A la demande seront joints tous les documents qui sont requis pour l’appréciation
 
 et, qui fourniront notamment des indications sur:
@@ -1920,22 +1966,7 @@ le dossier établi.
 
 6 L’IFSN est chargée de régler dans des directives le détail des exigences relatives
 
-au conditionnement et aux dossiers de demande.41
-
-38
-39
-40
-
-24
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-Energie nucléaire. O
+au conditionnement et aux dossiers de demande.42
 
 Section 3
 
@@ -1944,8 +1975,6 @@ Manipulation des déchets radioactifs
 Art. 55
 
 Compétence
-
-732.11
 
 L’office est compétent pour octroyer:
 a.
@@ -1967,6 +1996,10 @@ siter de déchets radioactifs doit être faite conjointement par l’expéditeur
 2 Les pièces à joindre doivent fournir toutes les indications nécessaires à l’apprécia-
 
 tion de la demande, notamment:
+
+41
+42
+
 a.
 
 la composition et les propriétés des déchets radioactifs;
@@ -1982,6 +2015,17 @@ la provenance et la destination des déchets;
 d.
 
 le transport, avec notamment le justificatif du respect des exigences concernant le transport de marchandises dangereuses.
+
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+25
+
+732.11
+
+Energie nucléaire
 
 Art. 57
 
@@ -2001,9 +2045,6 @@ Demande
 
 Quiconque requiert l’autorisation de procéder à des investigations géologiques doit
 fournir les documents suivants:
-
-41
-
 a.
 
 le programme des investigations;
@@ -2021,18 +2062,12 @@ d.
 
 des cartes et des plans d’ensemble;
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-25
-
-732.11
 e.
-Art. 59
-
-Energie nucléaire
 
 l’indication de la durée souhaitée de l’autorisation.
+
+Art. 59
+
 Programme des investigations
 
 Le programme des investigations doit fournir des indications sur:
@@ -2073,6 +2108,8 @@ Exceptions
 
 1 Une autorisation n’est pas nécessaire pour les investigations géologiques suivantes:
 
+26
+
 a.
 
 les levés sismiques et autres levés géophysiques tels que les mesures gravimétriques, géoélectriques et électromagnétiques;
@@ -2080,6 +2117,10 @@ les levés sismiques et autres levés géophysiques tels que les mesures gravim�
 b.
 
 les levés géologiques en surface et dans des structures souterraines existantes, y compris le prélèvement d’échantillons de roche;
+
+Energie nucléaire. O
+
+732.11
 
 c.
 
@@ -2105,13 +2146,6 @@ Demande d’autorisation générale
 Quiconque requiert une autorisation générale pour un dépôt en couches géologiques
 profondes doit présenter, en plus des documents mentionnés à l’art. 23, un rapport
 contenant les indications suivantes:
-
-26
-
-Energie nucléaire. O
-
-732.11
-
 a.
 
 une comparaison des solutions envisageables du point de vue de la sécurité
@@ -2164,6 +2198,11 @@ en particulier:
 a.
 
 l’introduction du matériau de comblement;
+27
+
+732.11
+
+Energie nucléaire
 
 b.
 
@@ -2191,12 +2230,6 @@ dépôt principal. Ils servent à prendre la décision de fermer le dépôt.
 3 Lors de la phase de conception du dépôt pilote, doivent être respectés les principes
 
 suivants:
-27
-
-732.11
-
-Energie nucléaire
-
 a.
 
 les conditions géologiques et hydrogéologiques doivent être comparables
@@ -2239,7 +2272,14 @@ de la phase d’observation.
 2 Le département ordonne la surveillance et en fixe la durée. Il peut la prolonger au
 
 besoin.
+
+28
+
+Energie nucléaire. O
+
 Art. 69
+
+732.11
 
 Fermeture
 
@@ -2268,8 +2308,6 @@ la garantie de la sécurité à long terme.
 
 3 En fermant le dépôt, il doit s’assurer en particulier:
 
-28
-
 a.
 
 qu’aucune fuite inadmissible de radionucléides ne se produira par les accès
@@ -2279,16 +2317,13 @@ b.
 
 que la séparation des couches aquifères retrouvera à long terme la configuration qui était la sienne avant la construction du dépôt;
 
-Energie nucléaire. O
-
 c.
-
-Art. 70
-
-732.11
 
 que le dépôt en couches géologiques profondes est signalé par un marquage
 durable.
+
+Art. 70
+
 Zone de protection
 
 1 La zone de protection d’un dépôt en couches géologiques profondes doit être fixée
@@ -2323,6 +2358,13 @@ tive. L’office invite alors l’office du registre foncier à radier la mentio
 
 protection. La condition préalable est que la sécurité à long terme du dépôt ne soit
 pas compromise.
+
+29
+
+732.11
+
+Energie nucléaire
+
 Art. 71
 
 Dossier
@@ -2362,12 +2404,6 @@ Utilisation des données géologiques
 
 truction d’un dépôt en couches géologiques profondes doivent être transmises au
 service d’information géologique de la Confédération.
-29
-
-732.11
-
-Energie nucléaire
-
 2 Le service d’information géologique de la Confédération et celui qui est tenu, en
 vertu de l’al. 1, de lui remettre les données géologiques s’entendent par contrat sur
 l’accès à ces données et sur leur utilisation.
@@ -2376,19 +2412,23 @@ Chapitre 6
 
 Procédure, information et encouragement
 
-Art. 7342
+Art. 7343
 
 Préavis de l’IFSN
 
 L’IFSN se prononce sur les demandes d’autorisation et d’approbation d’un projet
 qui sont visées aux art. 49 à 63 LENu.
-
 Art. 74
 
 Délais de traitement
 
 Sont généralement applicables au traitement des demandes d’autorisation ou
 d’approbation d’un projet qui sont visées aux art. 49 à 63, LENu les délais suivants:
+
+43
+
+30
+
 a.
 
 un mois, de la réception de la demande complète à sa transmission aux cantons et aux services fédéraux concernés ou à la publication et à la mise à
@@ -2399,7 +2439,14 @@ b.
 six mois, de la fin de la procédure d’instruction à la date de la prise de la
 décision.
 
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+Energie nucléaire. O
+
 Art. 75
+
+732.11
 
 Procédure d’octroi des permis d’exécution et des approbations de
 types ou individuelles
@@ -2418,31 +2465,14 @@ al. 4.
 
 2 S’il y a lieu, l’IFSN devra soumettre la demande pour préavis aux services spécia-
 
-lisés de la Confédération. Elle leur fixera un délai approprié pour répondre.43
+lisés de la Confédération. Elle leur fixera un délai approprié pour répondre.44
 3 Un permis d’exécution est délivré lorsque les conditions qui avaient été remplies
 
 pour obtenir l’autorisation ou la décision officielle préalable continuent de l’être et
 que les obligations liées à l’autorisation ou à la décision officielle sont assumées.
-4 …44
+4 …45
 
-42
-43
-44
-
-30
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Abrogé par le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, avec effet au 1er janv.
-2009 (RO 2008 5747).
-
-Energie nucléaire. O
-
-Art. 7645
-
-732.11
+Art. 7646
 
 Devoir d’information sur les événements et les constats particuliers
 concernant la sécurité nucléaire
@@ -2477,7 +2507,24 @@ domaines de la sécurité et de la sûreté des installations nucléaires et de 
 des déchets radioactifs.
 2 Elles les soutiennent par des aides financières ou en leur assurant le concours des
 
-collaborateurs de l’office ou de L’IFSN.46
+collaborateurs de l’office ou de L’IFSN.47
+
+44
+45
+46
+
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Abrogé par le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, avec effet au 1er janv.
+2009 (RO 2008 5747).
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+
+31
+
+732.11
+
+Energie nucléaire
 
 Chapitre 7
 
@@ -2500,36 +2547,22 @@ Art. 80
 Abrogation du droit en vigueur
 
 Sont abrogées:
-45
-46
-
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
-depuis le 1er janv. 2009 (RO 2008 5747).
-
-31
-
-732.11
-
-Energie nucléaire
-
 1.
 
 l’ordonnance du 11 juillet 1979 réglant la procédure s’appliquant à l’autorisation générale d’installations atomiques au bénéfice d’une autorisation de
-site47;
+site48;
 
 2.
 
-l’ordonnance du 27 novembre 1989 sur les mesures préparatoires48;
+l’ordonnance du 27 novembre 1989 sur les mesures préparatoires49;
 
 3.
 
-l’ordonnance atomique du 18 janvier 198449;
+l’ordonnance atomique du 18 janvier 198450;
 
 4.
 
-l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires50.
+l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires51.
 
 Art. 81
 
@@ -2543,19 +2576,17 @@ Disposition transitoire
 En fixant l’ampleur du rééquipement d’une centrale nucléaire mise en service avant
 l’entrée en vigueur de la LENu, on respectera les exigences et principes formulés
 aux art. 7 à 12 en se basant sur l’art. 22, al. 2, let. g LENu.
-Art. 83
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er février 2005.
 
 47
 48
 49
 50
+51
 
 32
 
+Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
 [RO 1979 972]
 [RO 1989 2476]
 [RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140,
@@ -2564,15 +2595,42 @@ La présente ordonnance entre en vigueur le 1er février 2005.
 
 Energie nucléaire. O
 
+Art. 82a52
+
 732.11
-Annexe 151
+
+Disposition transitoire relative à la modification du 26 avril 2017
+
+L’IFSN peut prolonger sur demande jusqu’à fin 2019 au maximum le délai de
+remise des documents relatifs au RPS et du justificatif de sécurité pour l’exploitation
+à long terme au sens de l’art. 34, al. 4, en relation avec l’art. 34, al. 3.
+Art. 83
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er février 2005.
+
+52
+
+Introduit par le ch. I de l’O du 26 avr. 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 2829).
+
+33
+
+732.11
+
+Energie nucléaire
+
+Annexe 153
 (art. 4)
 
 Définitions
 Dans la présente ordonnance, on entend par:
 
-51
-52
+53
+54
+
+34
 
 a.
 
@@ -2588,7 +2646,7 @@ c.
 
 Mesurage de libération: preuve selon laquelle, la radioactivité des matières
 ayant été mesurée, ces matières ne tombent plus dans le champ d’application
-de l’ORaP52;
+de l’ORaP54;
 
 d.
 
@@ -2642,13 +2700,11 @@ Mise à jour selon le ch. 1 de l’annexe 8 à l’O du 3 juin 2016 sur le contr
 vigueur depuis le 1er juil. 2016 (RO 2016 2195).
 RS 814.501
 
-33
-
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
-Annexe 253
+Annexe 255
 (art. 9, al. 2)
 
 Principes régissant la sûreté d’une installation nucléaire,
@@ -2710,16 +2766,16 @@ des zones dotées de systèmes et d’équipements de sûreté spécifiques.
 
 Dans le cas d’un entrepôt ou d’un dépôt en couches géologiques profondes, l’IFSN
 décide s’il est possible de renoncer à certaines barrières de sûreté.
-53
-
-34
+55
 
 Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5747).
 
+35
+
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 Tout système de sûreté (centrale de sûreté, loge de portier, etc.) contrôlant l’accès à
 une zone de sûreté doit être protégé par une barrière offrant la même résistance que
@@ -2789,6 +2845,8 @@ radioactifs
 a
 b
 
+36
+
 2 kg ou plus
 
 10 kg ou plus
@@ -2819,11 +2877,9 @@ Plutonium, à l’exception du plutonium ayant une teneur de plus de 80 % Pu238.
 Matière qui n’a pas été irradiée dans un réacteur ou matière irradiée dans un réacteur et
 dont le débit de dose sans écran n’excède pas 1 Gy par heure à un mètre de distance.
 
-35
+Energie nucléaire. O
 
 732.11
-
-Energie nucléaire
 
 Catégorie I
 Les matières de cette catégorie doivent être protégées comme suit de toute utilisation
@@ -2859,13 +2915,13 @@ accord préalable entre les organismes soumis à la juridiction et à la réglem
 des Etats fournisseur et destinataire dans le cas d’un transport international, accord
 qui précisera l’heure, le lieu et les règles du transfert de la responsabilité.
 
-36
+37
 
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
-Annexe 354
+Annexe 356
 (art. 28 et 41)
 
 Dossier d’exploitation
@@ -2939,16 +2995,16 @@ La spécification technique renferme des prescriptions pour l’exploitation
 de l’installation nucléaire et de ses systèmes de sécurité, y compris les
 critères techniques d’arrêt de l’installation.
 
-54
+56
+
+38
 
 Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5747).
 
-37
-
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
 Programme
 d’inspection en
@@ -3030,11 +3086,11 @@ attributions ainsi que les contrôles de routine, les patrouilles et les
 observations effectuées, ainsi que les événements extraordinaires
 survenus et les contacts établis avec des services externes.
 
-38
+39
 
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 Annexe 4
 (art. 24, 26, 28, 29, 40)
@@ -3101,11 +3157,11 @@ MB
 
 Autres équipements mécaniques des classes de sécurité 1 à 4
 
-39
+40
 
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
 1.
 
@@ -3184,6 +3240,16 @@ montage
 Autorisation
 d’exploiter
 
+D2
+
+S2 pour SB
+si significatif
+pour constr.
+éléments de
+bât.
+
+Permis de
+fabrication
 S2 pour SB
 S3 pour SA
 G3
@@ -3198,19 +3264,6 @@ l’exploitation
 continue
 
 R4
-
-40
-
-D2
-
-S2 pour SB
-si significatif
-pour constr.
-éléments de
-bât.
-
-Permis de
-fabrication
 
 P2
 
@@ -3234,11 +3287,13 @@ D4
 
 P4
 
+41
+
 732.11
 
-Energie nucléaire. O
-
 2.
+
+Energie nucléaire
 
 Documents à présenter, par domaine
 
@@ -3357,11 +3412,11 @@ définitif du coeur
 
 R Technique des réacteurs
 
-41
+42
 
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
 B Technique du bâtiment
 B1
@@ -3500,11 +3555,11 @@ connexion des
 systèmes et schémas
 de fonctionnement
 
-42
+43
 
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 M Mécanique
 M1
@@ -3598,6 +3653,8 @@ Procédure qualification
 pièces isolées et de
 série
 
+44
+
 Résultats des
 Résultats des tests,
 qualifications
@@ -3609,11 +3666,9 @@ composants spéciaux qualité
 Programmes
 maintenance
 
-43
-
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
 U Radioprotection, déchets et protection en cas d’urgence
 U1
@@ -3724,8 +3779,6 @@ armement)
 Concept formation et
 perfectionnement.
 
-44
-
 Vérification
 fonctionnement puis
 réception des
@@ -3737,9 +3790,11 @@ d’entreprise
 Intégration rapport
 sûreté
 
+45
+
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 P Organisation de l’exploitation (personnel)
 P1
@@ -3830,6 +3885,9 @@ classes 1 à 4.
 
 Les équipements électriques sont répartis en deux classes de sécurité selon leur
 importance pour la sécurité nucléaire:
+
+46
+
 a.
 
 Equipements classés 1E: équipements électriques des systèmes mécaniques
@@ -3840,13 +3898,12 @@ b.
 
 Equipements classés 0E: autres équipements et systèmes électriques pouvant
 aussi exercer des fonctions ayant de l’importance pour la sécurité.
-45
 
-732.11
+Energie nucléaire. O
 
 3.2
 
-Energie nucléaire
+732.11
 
 Classes sismiques (EK)
 
@@ -3876,9 +3933,6 @@ Classes de structures nucléaires (BK)
 
 Les structures sont réparties en deux classes de structures nucléaires selon leur
 importance pour la sécurité nucléaire et la radioprotection:
-
-46
-
 a.
 
 Classe I: structures comportant des équipements mécaniques ou électriques
@@ -3889,11 +3943,13 @@ b.
 Classe II: structures comportant des équipements mécaniques de la classe
 sismique II ou non classifiés par rapport au séisme.
 
+47
+
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
-Annexe 555
+Annexe 557
 (art. 37)
 
 Rapports périodiques
@@ -3952,18 +4008,18 @@ radioactifs, les campagnes de conditionnement, les
 de maintenance.
 A rendre au plus tard la fin du mois qui suit le trimestre.
 
-55
+57
+
+48
 
 Périodicité
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5747).
 
-47
-
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
 Rapport
 
@@ -4021,16 +4077,16 @@ b. rapport définitif: au plus tard 3 mois après la
 remise en service de l’installation.
 Rapport dosimétrie
 
-48
-
 Rapport des centrales nucléaires contenant des indica- Année civile
 tions sur les doses collectives, la répartition des doses,
 les doses personnelles et les doses collectives spécifiques d’une activité.
 A rendre au plus tard le 1er mars de l’année suivante.
 
+49
+
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 Rapport
 
@@ -4093,13 +4149,13 @@ jouer un rôle dans l’APS mais n’ont pas encore été
 prises en compte dans le modèle d’APS.
 A rendre au plus tard le 1er mars de l’année suivante.
 
-49
+50
 
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
-Annexe 656
+Annexe 658
 (art. 21 et 38)
 
 Rapports sur les événements et les constats dans le domaine
@@ -4156,17 +4212,17 @@ signification nucléaire ne sont pas classifiés (voir INES User’s Manual 2008
 Vienne 2009). Les événements et les constats d’intérêt public, perceptibles endehors de l’installation sont attribués à la classe Ö en plus de leur classification du
 point de vue de la sécurité (échelle INES).
 
-56
-
-50
+58
 
 Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN (RO 2008 5747)
 et l'art. 20 ch. 3 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur depuis le 1er
 janv. 2011 (RO 2010 5191).
 
+51
+
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 1. …
 2. Echelle d’appréciation internationale selon l’AIEA-INES
@@ -4225,6 +4281,8 @@ probable un décès à court terme.
 
 Incident grave
 
+52
+
 – Rejet supérieur aux valeurs-limites autorisées
 de substances radioactives dans le voisinage du
 site, pouvant entraîner, pour l’individu le plus
@@ -4241,11 +4299,9 @@ des équipements de sécurité ne pourraient pas
 empêcher un accident si certains événements se
 produisaient.
 
-51
-
 732.11
 
-Energie nucléaire
+Energie nucléaire. O
 
 Niveau
 
@@ -4303,11 +4359,11 @@ d’exploitation.
 Tous ces exemples sont sans lien direct avec la
 culture de la sécurité.
 
-52
+53
 
 732.11
 
-Energie nucléaire. O
+Energie nucléaire
 
 Délais de notification des événements et des constats dans le domaine
 de la sécurité
@@ -4379,6 +4435,8 @@ consécutives
 a
 b
 
+54
+
 dans les 2 h.
 après la
 1re information
@@ -4389,21 +4447,24 @@ mensuel b
 Dans les 24 heures entre 08 et 17 h.
 Si un rapport mensuel n’est pas requis, le notifier dans le rapport trimestriel ou annuel.
 
-53
+Energie nucléaire. O
 
 732.11
-
-Energie nucléaire
-
 Annexe 7
 (art. 81)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…57
+…59
 
-57
+59
 
-54
+Les mod. peuvent être consultées au RO 2005 601.
 
-Les modifications peuvent être consultées au RO 2005 601.
+55
+
+732.11
+
+56
+
+Energie nucléaire
