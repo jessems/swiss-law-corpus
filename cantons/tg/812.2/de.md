@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "812.2"
 title: "Verordnung des Regierungsrates betreffend Heilmittel"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.2/versions/1246/show_as_json"
+version: "2017-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/812.2/versions/2241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17587"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates betreffend Heilmittel
 
 (Heilmittelverordnung)
 
-vom 11.12.2001 (Stand 01.05.2016)
+vom 11.12.2001 (Stand 01.06.2017)
 
 # 1. Allgemeine Bestimmungen
 
@@ -72,7 +72,7 @@ vom 11.12.2001 (Stand 01.05.2016)
 
 ###### § 9 Meldepflicht
 
-<sup>1</sup> Arzneimittel im Sinn von Artikel 9 Absatz 2 Literae b, c, d und e des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (Heilmittelgesetz, HMG)[^2] sind dem Kantonsapotheker oder der Kantonsapothekerin zu melden.
+<sup>1</sup> Arzneimittel im Sinn von Art. 9 Abs. 2 lit. b bis lit. e des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (Heilmittelgesetz, HMG)[^2] sind dem Kantonsapotheker oder der Kantonsapothekerin zu melden.
 
 <sup>2</sup> Jede Abgabeeinheit einer Hausspezialität muss mit Herstelleradresse, quantitativer Zusammensetzung der Wirkstoffe, Chargennummer, quantitativer Auflistung der Hilfsstoffe und Verfalldatum deklariert sein.
 
@@ -93,13 +93,13 @@ vom 11.12.2001 (Stand 01.05.2016)
 
 <sup>4</sup> Herstellung und Qualitätskontrolle müssen protokolliert werden; die Protokolle sind mindestens ein Jahr über das Verfalldatum hinaus aufzubewahren. \*
 
-<sup>5</sup> Arzneimittel der Listen A bis C dürfen nicht im direkten Zugriffsbereich des Publikums aufbewahrt werden. \*
+<sup>5</sup> Arzneimittel, deren Anwendung eine Fachberatung erfordert, dürfen nicht im direkten Zugriffsbereich des Publikums angeboten werden. \*
 
 <sup>6</sup> Der Apotheker oder die Apothekerin hat während der Öffnungszeiten anwesend zu sein; bei Abwesenheit ist die Stellvertretung durch einen Apotheker oder eine Apothekerin oder einen Apotheker-Assistenten oder eine Apotheker-Assistentin sicherzustellen. \*
 
 ###### § 11a \* Impfen in Apotheken
 
-<sup>1</sup> Apotheker und Apothekerinnen, welche über eine Impfbewilligung des Departementes für Finanzen und Soziales verfügen, dürfen nach Massgabe der Absätze 2 bis 4 Personen ab 16 Jahren gemäss dem jeweils aktuellen schweizerischen Impfplan impfen.
+<sup>1</sup> Apotheker und Apothekerinnen, welche über eine Impfbewilligung des Departementes für Finanzen und Soziales verfügen, dürfen nach Massgabe von Abs. 2 bis Abs. 4 Personen ab 16 Jahren gemäss dem jeweils aktuellen schweizerischen Impfplan impfen.
 
 <sup>2</sup> Eine Impfbewilligung wird erteilt, sofern der Apotheker oder die Apothekerin über den Fähigkeitsausweis FPH Impfen und Blutentnahme verfügt sowie die damit verbundene Fortbildung nachweist. Die Impfbewilligung ist jeweils auf zehn Jahre befristet.
 
@@ -129,15 +129,19 @@ vom 11.12.2001 (Stand 01.05.2016)
 
 <sup>4</sup> Die Arzneimittel dürfen den Tierhaltern und Tierhalterinnen nicht zugänglich sein und müssen verschliessbar aufbewahrt werden.
 
-###### § 14 Betriebsvoraussetzungen für Privatapotheken in Heimen und Kliniken
+###### § 14 Betriebsvoraussetzungen für Privatapotheken in Spitälern, Heimen und ambulanten ärztlichen Einrichtungen \*
 
-<sup>1</sup> Die Privatapotheke muss durch einen Konsiliarapotheker oder eine Konsiliarapothekerin betreut sein.
+<sup>1</sup> Spitäler, Heime und ambulante ärztliche Einrichtungen dürfen unter den Voraussetzungen von Abs. 2 bis Abs. 6 eine Privatapotheke führen. \*
 
-<sup>2</sup> Es dürfen nur heim- und klinikeigene Patienten und Patientinnen versorgt werden.
+<sup>2</sup> Als ambulante ärztliche Einrichtungen gemäss Abs. 1 gelten alle Einrichtungen des Gesundheitswesens, welche der ambulanten Krankenpflege durch mindestens fünf zugelassene Ärzte und Ärztinnen dienen, sowie alle Einrichtungen, in denen Ärzte und Ärztinnen ihre Patienten und Patientinnen im Rahmen besonderer Vereinbarungen mit einer oder mehreren Krankenversicherungen behandeln. \*
 
-<sup>3</sup> Herstellung, Ab- und Umfüllung von Arzneimitteln sind nicht gestattet.
+<sup>3</sup> Die Privatapotheke muss durch einen Konsiliarapotheker oder eine Konsiliarapothekerin betreut sein. \*
 
-<sup>4</sup> Die Apotheke darf den Patienten und Patientinnen nicht zugänglich und muss verschliessbar sein.
+<sup>4</sup> Es dürfen nur die eigenen Patienten und Patientinnen mit Arzneimitteln versorgt werden. \*
+
+<sup>5</sup> Herstellung, Ab- und Umfüllung von Arzneimitteln sind nicht gestattet. \*
+
+<sup>6</sup> Die Apotheke darf den Patienten und Patientinnen nicht zugänglich und muss verschliessbar sein. \*
 
 ###### § 15 Betriebsvoraussetzungen für Drogerien
 
@@ -149,7 +153,7 @@ vom 11.12.2001 (Stand 01.05.2016)
 
 <sup>4</sup> Herstellung und Qualitätskontrolle müssen protokolliert werden; die Protokolle sind mindestens ein Jahr über das Verfalldatum hinaus aufzubewahren.
 
-<sup>5</sup> Das Drogeriesortiment umfasst die Heilmittel der Kategorien D bis E.
+<sup>5</sup> Arzneimittel, deren Anwendung eine Fachberatung erfordert, dürfen nicht im direkten Zugriffsbereich des Publikums angeboten werden. \*
 
 <sup>6</sup> Der Heilmittelverkauf darf nur bei Anwesenheit eines Drogisten oder einer Drogistin erfolgen.
 
@@ -168,9 +172,7 @@ vom 11.12.2001 (Stand 01.05.2016)
 
 # 4. Schlussbestimmungen
 
-###### § 18 ...[^3]
-
-###### § 19 ...[^4]
+###### § 18–19 …
 
 ###### § 20 Inkrafttreten
 
@@ -188,15 +190,22 @@ keine Angabe
 | § 11 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 11 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 11 Abs. 5 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 11 Abs. 5 | 25.04.2017 | 01.06.2017 | geändert | 17/2017 |
 | § 11 Abs. 6 | 04.12.2012 | 01.01.2013 | eingefügt | 49/2012 |
 | § 11a | 15.03.2016 | 01.05.2016 | eingefügt | 11/2016 |
 | § 12 Abs. 2 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 12 Abs. 3 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 12 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
 | § 12 Abs. 5 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 14 | 25.04.2017 | 01.06.2017 | Titel geändert | 17/2017 |
+| § 14 Abs. 1 | 25.04.2017 | 01.06.2017 | geändert | 17/2017 |
+| § 14 Abs. 2 | 25.04.2017 | 01.06.2017 | geändert | 17/2017 |
+| § 14 Abs. 3 | 25.04.2017 | 01.06.2017 | geändert | 17/2017 |
+| § 14 Abs. 4 | 25.04.2017 | 01.06.2017 | geändert | 17/2017 |
+| § 14 Abs. 5 | 25.04.2017 | 01.06.2017 | eingefügt | 17/2017 |
+| § 14 Abs. 6 | 25.04.2017 | 01.06.2017 | eingefügt | 17/2017 |
 | § 15 Abs. 1 | 04.12.2012 | 01.01.2013 | geändert | 49/2012 |
+| § 15 Abs. 5 | 25.04.2017 | 01.06.2017 | geändert | 17/2017 |
 
-[^1]: 811.121
+[^1]: RB 811.121
 [^2]: SR 812.21
-[^3]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2001, Seite 2715 f.
-[^4]: Änderung und Aufhebung bisherigen Rechtes, ABl. 2001, Seite 2715 f.
