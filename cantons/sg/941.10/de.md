@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.10"
 title: "Kantonsratsbeschluss über die Zahl der Richter"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.10/versions/1086/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.10/versions/2214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Zahl der Richter\*
 
-vom 27.11.1990 (Stand 01.06.2008)
+vom 27.11.1990 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -54,14 +54,14 @@ als Beschluss:[^3]
 
 ###### Art. 5 Verwaltungsgericht
 
-<sup>1</sup> Dem Verwaltungsgericht gehören ausser dem Präsidenten an:[^6][^7]
+<sup>1</sup> Dem Verwaltungsgericht gehören an:[^6]\*
 
-- a) vier Richter;
-- b) vier Ersatzrichter.
+- a)\* zwei hauptamtliche Richter;
+- b)\* sechs nebenamtliche Richter.
 
 ###### Art. 6 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 1978[^8] wird aufgehoben.
+<sup>1</sup> Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 1978[^7] wird aufgehoben.
 
 ###### Art. 7 Vollzugsbeginn
 
@@ -81,6 +81,9 @@ nGS 26–28
 | Art. 1 | geändert | 44–54 | 01.06.2008 | *keine Angabe* |
 | Art. 2 | aufgehoben | 38–55 | 25.09.2002 | *keine Angabe* |
 | Art. 3 | geändert | 40–46 | 25.04.2005 | *keine Angabe* |
+| Art. 5, Abs. 1 | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
+| Art. 5, Abs. 1, a) | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
+| Art. 5, Abs. 1, b) | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -91,6 +94,9 @@ nGS 26–28
 | 17.02.2004 | *keine Angabe* | Erlasstitel | geändert | 39–50 |
 | 25.04.2005 | *keine Angabe* | Art. 3 | geändert | 40–46 |
 | 01.06.2008 | *keine Angabe* | Art. 1 | geändert | 44–54 |
+| 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1 | geändert | 2017-027 |
+| 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1, a) | geändert | 2017-027 |
+| 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1, b) | geändert | 2017-027 |
 
 [^1]: ABl 1990,1889 ff.
 [^2]: sGS 941.1.
@@ -98,5 +104,4 @@ nGS 26–28
 [^4]: Fassung gemäss VI. Nachtrag.
 [^5]: Art. 13 und 97 Bst. d GerG, sGS 941.1.
 [^6]: Art. 18 und 97 Bst. e GerG, sGS 941.1.
-[^7]: Art. 18 und 97 Bst. e GerG, sGS 941.1.
-[^8]: nGS 13–97 (sGS 961.21).
+[^7]: nGS 13–97 (sGS 961.21).
