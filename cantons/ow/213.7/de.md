@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.7"
 title: "Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/981/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.7/versions/1366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12852"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die amtliche Schätzung der Grundstücke und das Grundpfandrecht
 
 (Schätzungs- und Grundpfandgesetz)
 
-vom 26.10.2006 (Stand 01.01.2017)
+vom 26.10.2006 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -33,11 +33,11 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über die amtlichen Schätzungen aus.
 
-###### Art. 2 Finanzdepartement
+###### Art. 2 Finanzdepartement[^3]
 
 <sup>1</sup> Das Finanzdepartement leitet die amtlichen Schätzungen.
 
-###### Art. 3 Kantonale Steuerverwaltung a. Allgemeine Aufgaben
+###### Art. 3 Kantonale Steuerverwaltung[^4] a. Allgemeine Aufgaben
 
 <sup>1</sup> Die kantonale Steuerverwaltung ist unmittelbares Organ des Finanzdepartements in der Leitung der amtlichen Schätzungen.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 - a. für die Errichtung von Grundpfandrechten;
 - b. für die Bestimmung des Perimeterkapitals von Flur- und Wuhrgenossenschaften;
-- c. für die Ermittlung des Steuerwertes[^3] ;
+- c. für die Ermittlung des Steuerwertes[^5] ;
 - d. für die Feststellung des Anrechnungswertes in einer Erbteilung;
 - e. im Auftragsverhältnis für Dritte.
 
@@ -135,9 +135,9 @@ beschliesst:
 
 <sup>4</sup> Bei Schätzungen anderer Art, bei denen kein besonderer Verteiler vorgesehen ist, haftet die auftraggebende Person für die Kosten.
 
-<sup>5</sup> Die Gebühren für das Rechtsmittelverfahren werden nach der Verwaltungsverfahrensverordnung[^4] erhoben.
+<sup>5</sup> Die Gebühren für das Rechtsmittelverfahren werden nach der Verwaltungsverfahrensverordnung[^6] erhoben.
 
-<sup>6</sup> Der Kantonsrat regelt den Gebührenbezug durch Verordnung[^5]. \*
+<sup>6</sup> Der Kantonsrat regelt den Gebührenbezug durch Verordnung[^7]. \*
 
 # 2. Grundpfandrecht
 
@@ -145,13 +145,13 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Für landwirtschaftliche Grundstücke gelten die Vorschriften gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^6].
+<sup>2</sup> Für landwirtschaftliche Grundstücke gelten die Vorschriften gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^8].
 
 ###### Art. 17 Belastungsgrenze
 
-<sup>1</sup> Die Belastungsgrenze für die Errichtung des Grundpfandrechts richtet sich nach den Vorschriften von Art. 793 ff. ZGB[^7]. \*
+<sup>1</sup> Die Belastungsgrenze für die Errichtung des Grundpfandrechts richtet sich nach den Vorschriften von Art. 793 ff. ZGB[^9]. \*
 
-<sup>2</sup> Für die Grundpfandbelastung landwirtschaftlicher Grundstücke gelten die Vorschriften gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^8].
+<sup>2</sup> Für die Grundpfandbelastung landwirtschaftlicher Grundstücke gelten die Vorschriften gemäss dem Bundesgesetz über das bäuerliche Bodenrecht[^10].
 
 ###### Art. 18 Zinsfuss
 
@@ -159,16 +159,22 @@ beschliesst:
 
 ###### Art. 19 Einseitige Ablösung
 
-<sup>1</sup> Die einseitige Ablösung von Grundpfandrechten durch den Erwerber oder die Erwerberin ist gestattet (Art. 828 ZGB[^9]).
+<sup>1</sup> Die einseitige Ablösung von Grundpfandrechten durch den Erwerber oder die Erwerberin ist gestattet (Art. 828 ZGB[^11]).
 
-<sup>2</sup> Der Betrag der Ablösungssumme wird durch amtliche Schätzung festgesetzt (Art. 830 ZGB[^10]).
+<sup>2</sup> Der Betrag der Ablösungssumme wird durch amtliche Schätzung festgesetzt (Art. 830 ZGB[^12]).
 
 ###### Art. 20 Gesetzliche Pfandrechte
 
-<sup>1</sup> Ein gesetzliches Grundpfandrecht gemäss Art. 836 ZGB[^11], das den eingetragenen privatrechtlichen Pfandrechten vorgeht, besteht ohne Eintrag im Grundbuch:
+<sup>1</sup> Ein gesetzliches Grundpfandrecht gemäss Art. 836 ZGB[^13], das den eingetragenen privatrechtlichen Pfandrechten vorgeht, besteht, vorbehältlich anderer gesetzlicher Regelungen, ohne Eintrag im Grundbuch: \*
 
 - a. für die auf Grundstücke verlegten öffentlich-rechtlichen Beiträge an Bodenverbesserungsmassnahmen, Gewässerverbauungen, Strassen, Wasserversorgungs- und Abwasseranlagen und dergleichen auf die Dauer von 20 Jahren;
-- b. für alle aus steuerbegründenden Veräusserungen von Grundstücken entstehenden Steuerforderungen (Art. 262 StG[^12]).
+- b. \* für alle in einem unmittelbaren Zusammenhang mit dem belasteten Grundstück stehenden Steuerforderungen (Art. 262 StG[^14]).
+
+<sup>2</sup> Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von über Fr. 1 000.–, die nicht innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens aber innert zwei Jahren seit der Entstehung der Forderung im Grundbuch eingetragen werden, können nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden. \*
+
+<sup>3</sup> Vorbehalten bleiben andere gesetzliche Regelungen, wonach das gesetzliche Grundpfandrecht erlischt, sofern es nicht innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens aber innert zwei Jahren seit der Entstehung der Forderung, in das Grundbuch eingetragen wird. \*
+
+<sup>4</sup> Gelangen mehrere gesetzliche Grundpfandrechte zur Eintragung, so haben sie, auch wenn sie von verschiedenem Datum sind, untereinander den gleichen Anspruch auf Befriedigung aus dem Pfand. \*
 
 ###### Art. 21 Versicherungspflicht
 
@@ -188,15 +194,15 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen über die Ermittlung und Festsetzung der Vermögenssteuerwerte und Eigenmietwerte, insbesondere die Pflichten der Grundeigentümer und der Grundeigentümerinnen sowie die Aufgaben der kantonalen Steuerverwaltung gemäss den Bestimmungen des Gesetzes über die Neuregelung der Grundstückschätzung werden ein Jahr vor dessen Inkrafttreten angewendet. \*
 
-###### Art. 24 Änderung bisherigen Rechts[^13]
+###### Art. 24 Änderung bisherigen Rechts[^15]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Schätzungs- und Grundpfandgesetz vom 8. Juni 1986[^14] wird aufgehoben.
+<sup>1</sup> Das Schätzungs- und Grundpfandgesetz vom 8. Juni 1986[^16] wird aufgehoben.
 
 ###### Art. 26 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^15] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^17] Es unterliegt dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
@@ -208,7 +214,12 @@ Ursprüngliche Fundstelle: OGS 2006, 69
 
 geändert durch:
 
-- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36)
+- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26).
+
+Änderung der Zuständigkeiten
+
+Mit dem Nachtrag zu den AB über die Aufgaben und Gliederung der Departemente vom 10. April 2018 (OGS 2018, 7) wurde die amtliche Schätzung landwirtschaftlicher Grundstücke dem Volkswirtschaftsdepartement bzw. dem Amt für Landwirtschaft und Umwelt übertragen (siehe Art. 3 der Organisationsverordnung [GDB 133.11]).
 
 OGS 2006, 69
 
@@ -233,6 +244,11 @@ OGS 2006, 69
 | 16.04.2014 | 01.01.2017 | Art. 16 Abs. 1 | aufgehoben | OGS 2014, 50 |
 | 16.04.2014 | 01.01.2017 | Art. 17 Abs. 1 | geändert | OGS 2014, 50 |
 | 16.04.2014 | 01.01.2017 | Art. 23 Abs. 2 | eingefügt | OGS 2014, 50 |
+| 01.12.2016 | 01.06.2017 | Art. 20 Abs. 1 | geändert | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 20 Abs. 1, b. | geändert | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 20 Abs. 2 | eingefügt | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 20 Abs. 3 | eingefügt | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 20 Abs. 4 | eingefügt | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -254,20 +270,27 @@ OGS 2006, 69
 | Art. 15 Abs. 6 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 | Art. 16 Abs. 1 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
 | Art. 17 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
+| Art. 20 Abs. 1 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
+| Art. 20 Abs. 1, b. | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
+| Art. 20 Abs. 2 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
+| Art. 20 Abs. 3 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
+| Art. 20 Abs. 4 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 23 Abs. 2 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
 
 [^1]: SR 210
 [^2]: GDB 101.0
-[^3]: Art. 45 ff. StG (GDB 641.4)
-[^4]: Art. 23a ff. VwVV (GDB 133.21)
-[^5]: Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren (GDB 213.61)
-[^6]: SR 211.412.11
-[^7]: SR 210
+[^3]: Das Volkswirtschaftsdepartement leitet die amtliche Schätzung landwirtschaftlicher Grundstücke (Art. 4 Abs. 1 Bst. d Ziff. 10 AB über die Aufgaben und Gliederung der Departemente [GDB 133.111]). Soweit nachfolgend das Finanzdepartement als zuständig bezeichnet wird, ist im Bereich der amtlichen Schätzung landwirtschaftlicher Grundstücke das Volkswirtschaftsdepartement zuständig.
+[^4]: Das Amt für Landwirtschaft und Umwelt ist unmittelbares Organ des Volkswirtschaftsdepartements in der Leitung der amtlichen Schätzung landwirtschaftlicher Grundstücke (Art. 4 Abs. 1 Bst. d Ziff. 10 AB über die Aufgaben und Gliederung der Departemente [GDB 133.111]). Soweit nachfolgend die kantonale Steuerverwaltung erwähnt wird, ist im Bereich der amtlichen Schätzung landwirtschaftlicher Schätzungen das Amt für Landwirtschaft und Umwelt zuständig.
+[^5]: Art. 45 ff. StG (GDB 641.4)
+[^6]: Art. 23a ff. VwVV (GDB 133.21)
+[^7]: Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren (GDB 213.61)
 [^8]: SR 211.412.11
 [^9]: SR 210
-[^10]: SR 210
+[^10]: SR 211.412.11
 [^11]: SR 210
-[^12]: GDB 641.4
-[^13]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2006, 69 konsultiert werden
-[^14]: OGS 1986, 117; OGS 2001, 83
-[^15]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
+[^12]: SR 210
+[^13]: SR 210
+[^14]: GDB 641.4
+[^15]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2006, 69 konsultiert werden
+[^16]: OGS 1986, 117; OGS 2001, 83
+[^17]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt (OGS 2006, 79)
