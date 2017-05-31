@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/118690/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/118701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -79,8 +79,8 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis 10. November 2016
-Bereits vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 2. Juli 2015
+Kantonsratsbeschlüsse bis: 1. Juni 2017
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 1. Juni 2017
 
 C
 
@@ -296,7 +296,11 @@ K
 
 K
 
+L
+
 M
+
+1 225 000
 
 Koordinationsaufgaben
 mit dem Kanton Aargau
@@ -322,10 +326,6 @@ L
 
 1 225 000
 
-1 225 000
-
-L
-
 Amt für Raumplanung
 
 V 2 - V 3 National-/Kantonsstrasse (offene Strecke / Tunnel)
@@ -338,6 +338,10 @@ Bahnhof/Station / Abstellanlage
 V6
 
 Busverkehr/Feinverteiler auf Eigentrassee
+
+V6
+
+Hauptstützpunkt Feinverteiler
 
 V7
 
@@ -456,6 +460,8 @@ Teilkarte V9: Radstreckennetz
 
 24
 
+R
+
 E
 
 1 220 000
@@ -469,8 +475,6 @@ V5
 V
 
 O
-
-R
 
 25
 Massstab 1:150'000
@@ -527,7 +531,9 @@ V
 
 500
 
-© Amt für Raumplanung |15.11.2016 | wa
+1000
+
+© Amt für Raumplanung |6. November 2017 | wa
 
 680000
 
@@ -558,8 +564,6 @@ V
 19
 
 20
-
-1000
 
 Siedlung
 
