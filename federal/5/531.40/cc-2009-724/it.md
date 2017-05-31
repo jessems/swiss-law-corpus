@@ -4,8 +4,8 @@ sr: "531.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/724"
 title: "Ordinanza del 4 novembre 2009 sull'impiego e i compiti delle imprese di trasporto concessionarie in situazioni particolari e straordinarie"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20160701-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,15 +13,14 @@ format: "pdf"
 Ordinanza
 sull’impiego e i compiti delle imprese di trasporto
 concessionarie in situazioni particolari e straordinarie
-del 4 novembre 2009 (Stato 1° luglio 2016)
+del 4 novembre 2009 (Stato 1° giugno 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 6 capoverso 2 della legge del 25 settembre 20151 sul trasporto di
-merci;
-visto l’articolo 41 della legge del 20 marzo 20092 sul trasporto di viaggiatori;
-visto l’articolo 97 della legge federale del 20 dicembre 19573 sulle ferrovie;
-visto l’articolo 22 della legge dell’8 ottobre 19824 sull’approvvigionamento del
-Paese,5
+visto l’articolo 41 della legge del 20 marzo 20091 sul trasporto di viaggiatori;
+visto l’articolo 97 della legge federale del 20 dicembre 19572 sulle ferrovie;
+visto l’articolo 6 della legge del 25 settembre 20153 sul trasporto di merci;
+visti gli articoli 27 e 57 capoverso 1 della legge del 17 giugno 20164
+sull’approvvigionamento del Paese,5
 ordina:
 
 Art. 1
@@ -52,18 +51,19 @@ e straordinarie
 
 ratori al fine di assicurare, in situazioni particolari e straordinarie e con i mezzi a
 disposizione, l’esecuzione prioritaria dei trasporti nell’ambito della cooperazione
+
 RU 2009 5937
 1
-RS 742.41
-2
 RS 745.1
-3
+2
 RS 742.101
+3
+RS 742.41
 4
 RS 531
 5
-Nuovo testo giusta il n. II 1 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
-vigore dal 1° lug. 2016 (RU 2016 1859).
+Nuovo testo giusta il n. I 3 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3179).
 6
 Nuovo testo giusta il n. II 1 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in
 vigore dal 1° lug. 2016 (RU 2016 1859).

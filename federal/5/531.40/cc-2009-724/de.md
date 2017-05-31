@@ -4,8 +4,8 @@ sr: "531.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/724"
 title: "Verordnung vom 4. November 2009 über den Einsatz und die Aufgaben konzessionierter Transportunternehmen in besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20160701-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,14 @@ in besonderen und ausserordentlichen Lagen
 
 531.40
 
-vom 4. November 2009 (Stand am 1. Juli 2016)
+vom 4. November 2009 (Stand am 1. Juni 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 6 Absatz 2 des Gütertransportgesetzes vom
-25. September 20151,
-Artikel 41 des Personenbeförderungsgesetzes vom 20. März 20092,
-Artikel 97 des Eisenbahngesetzes vom 20. Dezember 19573
-und Artikel 22 des Landesversorgungsgesetzes vom 8. Oktober 19824,5
+gestützt auf Artikel 41 des Personenbeförderungsgesetzes vom 20. März 20091,
+Artikel 97 des Eisenbahngesetzes vom 20. Dezember 19572,
+Artikel 6 des Gütertransportgesetzes vom 25. September 20153
+sowie die Artikel 27 und 57 Absatz 1 des Landesversorgungsgesetzes
+vom 17. Juni 20164,5
 verordnet:
 
 Art. 1
@@ -48,16 +48,16 @@ b.6 einer Bewilligung nach Artikel 8c des Eisenbahngesetzes vom 20. Dezember
 
 AS 2009 5937
 1
-SR 742.41
-2
 SR 745.1
-3
+2
 SR 742.101
+3
+SR 742.41
 4
 SR 531
 5
-Fassung gemäss Anhang Ziff. II 1 der Gütertransportverordnung vom 25. Mai 2016, in
-Kraft seit 1. Juli 2016 (AS 2016 1859).
+Fassung gemäss Ziff. I 3 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3179).
 6
 Fassung gemäss Anhang Ziff. II 1 der Gütertransportverordnung vom 25. Mai 2016, in
 Kraft seit 1. Juli 2016 (AS 2016 1859).
