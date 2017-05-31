@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/42608/it"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/245038/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 740.350
 
 Ordinanza cantonale sui cani da caccia
-del 20 gennaio 2004 (stato 1 gennaio 2015)
+del 20 gennaio 2004 (stato 1 giugno 2017)
 
 emanata dal Governo il 20 gennaio 2004
-in base all'art. 14 cpv. 2 della legge cantonale sulla caccia del 4 giugno 1989 1)
+in base all'art. 14 cpv. 2 della legge cantonale sulla caccia del 4 giugno 19891)
 
 1. Disposizioni generali
 Art. 1
@@ -36,7 +36,7 @@ Gli impianti per l'addestramento e l'esame dei cani da caccia con l'impiego di a
 esonera il richiedente dalla richiesta di ulteriori autorizzazioni necessarie.
 2
 Qualsiasi manifestazione nella quale i cani da caccia sono addestrati o esaminati
-con l'impiego di animali selvatici vivi deve essere notificata all'Ufficio 30 giorni pri ma dello svolgimento. L'Ufficio provvede alla sorveglianza della manifestazione.
+con l'impiego di animali selvatici vivi deve essere notificata all'Ufficio 30 giorni prima dello svolgimento. L'Ufficio provvede alla sorveglianza della manifestazione.
 Esso può limitare il numero degli impianti e delle manifestazioni.
 3
 Lo svolgimento di esami di prestazione sul campo è consentito soltanto con l'autorizzazione dell'Ufficio.
@@ -76,7 +76,7 @@ Art. 4 *
 Art. 5 *
 Posteggio all'interno della zona di caccia
 1
-L'Ufficio può rilasciare ai conduttori di cani da traccia un'autorizzazione a posteggiare all'interno della zona di caccia durante la caccia alta. Le relative domande van no presentate all'Ufficio insieme alla domanda per l'impiego di cani da traccia per la
+L'Ufficio può rilasciare ai conduttori di cani da traccia un'autorizzazione a posteggiare all'interno della zona di caccia durante la caccia alta. Le relative domande vanno presentate all'Ufficio insieme alla domanda per l'impiego di cani da traccia per la
 ricerca.
 2
 Per garantire un regolare esercizio della caccia, le autorizzazioni di posteggio nella
@@ -94,10 +94,8 @@ un anno.
 Art. 7
 2. Presupposti
 1
-L'autorizzazione viene rilasciata se il conduttore del cane:
-a)
-lavora per il Cantone quale guardiano della selvaggina o guardacaccia oppure
-se quale cacciatore nel Cantone ha diritto ad acquistare la patente di caccia,
+L'autorizzazione può essere rilasciata se il conduttore del cane: *
+a) * lavora per il Cantone quale guardiano della selvaggina oppure se quale cacciatore nel Cantone ha diritto di acquistare la patente di caccia;
 b)
 conduce un cane la cui capacità di seguire le tracce di sangue è stata provata
 nel Cantone,
@@ -138,7 +136,7 @@ Art. 10
 5. Esame
 1
 L'Ufficio incarica il CGCT di svolgere gli esami dei cani da traccia. Questi ultimi
-vengono eseguiti in linea di principio in base ai regolamenti vigenti della Commissione tecnica per i cani da caccia della Società Cinologica Svizzera e del Club sviz zero dei cani da traccia.
+vengono eseguiti in linea di principio in base ai regolamenti vigenti della Commissione tecnica per i cani da caccia della Società Cinologica Svizzera e del Club svizzero dei cani da traccia.
 2
 In caso di superamento dell'esame il conduttore del cane riceve dall'Ufficio un relativo certificato. Esso ha una validità di quattro anni. Alla scadenza di questo termine
 l'esame deve essere ripetuto e superato di nuovo con successo una volta. *
@@ -163,12 +161,12 @@ partecipano alla ricerca possono utilizzare veicoli a motore, ricetrasmittenti e
 2
 Durante la ricerca può venire abbattuto soltanto l'animale ferito. La ricerca nelle
 zone di protezione della selvaggina può essere effettuata soltanto se accompagnati o
-previa autorizzazione di un guardiano della selvaggina o di un guardacaccia.
+previa autorizzazione di un guardiano della selvaggina. *
 Art. 13
 2. Verbale di ricerca
 1
-Il conduttore del cane da traccia deve iscrivere ogni intervento nel verbale di ricer ca e consegnare lo stesso al guardiano della selvaggina o guardacaccia competente
-entro la data fissata nelle prescrizioni per l'esercizio della caccia.
+Il conduttore del cane da traccia deve iscrivere ogni intervento nel verbale di ricerca. Esso deve consegnare lo stesso al guardiano della selvaggina competente entro la
+data fissata nelle prescrizioni per l'esercizio della caccia. *
 
 3. Cani da caccia per la caccia bassa e la caccia alla selvaggina
 acquatica
@@ -222,13 +220,13 @@ Art. 18 *
 Art. 19
 Abrogazione del diritto previgente
 1
-Viene abrogata l'ordinanza sull'impiego di cani da caccia del 19 marzo 1990 1).
+Viene abrogata l'ordinanza sull'impiego di cani da caccia del 19 marzo 19902).
 Art. 20
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 15 febbraio 2004.
 
-1)
+2)
 
 AGS 1990, 2283; AGS 1996_3771, AGS 1998_4292
 
@@ -248,6 +246,10 @@ Decisione
 16.03.2010
 18.11.2014
 18.11.2014
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
 
 6
 
@@ -262,6 +264,10 @@ Entrata in vigore
 01.04.2010
 01.01.2015
 01.01.2015
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Elemento
 atto normativo
@@ -274,6 +280,10 @@ Art. 10 cpv. 2
 Art. 10 cpv. 3
 Art. 1a
 Art. 4
+Art. 7 cpv. 1
+Art. 7 cpv. 1, a)
+Art. 12 cpv. 2
+Art. 13 cpv. 1
 
 Cambiamento
 prima versione
@@ -286,10 +296,18 @@ modifica
 modifica
 introduzione
 abrogazione
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2014-030
 2014-030
+2017-007
+2017-007
+2017-007
+2017-007
 
 740.350
 
@@ -300,8 +318,12 @@ Art. 1 cpv. 1
 Art. 1a
 Art. 4
 Art. 5
+Art. 7 cpv. 1
+Art. 7 cpv. 1, a)
 Art. 10 cpv. 2
 Art. 10 cpv. 3
+Art. 12 cpv. 2
+Art. 13 cpv. 1
 Art. 17 cpv. 2
 Art. 17 cpv. 3
 Art. 18
@@ -312,8 +334,12 @@ Decisione
 18.11.2014
 18.11.2014
 16.03.2010
+28.02.2017
+28.02.2017
 16.03.2010
 16.03.2010
+28.02.2017
+28.02.2017
 27.03.2007
 27.03.2007
 07.11.2006
@@ -324,8 +350,12 @@ Entrata in vigore
 01.01.2015
 01.01.2015
 01.04.2010
+01.06.2017
+01.06.2017
 01.04.2010
 01.04.2010
+01.06.2017
+01.06.2017
 01.06.2007
 01.06.2007
 01.01.2007
@@ -339,12 +369,20 @@ revisione totale
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
 introduzione
 abrogazione
 
 Rimando AGS
 2014-030
 2014-030
+2017-007
+2017-007
+2017-007
+2017-007
 -
 
 7
