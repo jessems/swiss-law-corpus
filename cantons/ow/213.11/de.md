@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.11"
 title: "Vollziehungsverordnung über die amtliche Vermessung"
 lang: "de"
-version: "2011-09-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.11/versions/163/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.11/versions/1887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12661"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Vollziehungsverordnung<br>über die amtliche Vermessung
 
-vom 27.04.1995 (Stand 01.09.2011)
+(VVAV)
+
+vom 27.04.1995 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -86,6 +88,8 @@ beschliesst:
 ###### Art. 9 Informationsebenen ausserhalb der amtlichen Vermessung
 
 <sup>1</sup> Kanton, Gemeinden und Dauerbenützer können auf der Grundlage der amtlichen Vermessung (Art. 5 VAV) weitere Informationsebenen, wie Baulinien, Zonengrenzen oder Werkleitungen usw., erheben.
+
+<sup>2</sup> Zusätzlich zu den Daten der amtlichen Vermessung können auch die Dienstbarkeiten im Plan für das Grundbuch dargestellt werden, sofern diese lagemässig eindeutig definiert sind; Art. 732 Abs. 2 ZGB bleibt vorbehalten. \*
 
 # 4. Erneuerung
 
@@ -355,7 +359,10 @@ geändert durch
 
 - das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
-- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September 2011 (OGS 2011, 36 Anhang Ziff. II.1., OGS 2011, 46)
+- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September 2011 (OGS 2011, 36 Anhang Ziff. II.1., OGS 2011, 46),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
+
+Der Regierungsrat hat mit Beschluss vom 7. Dezember 2020 die revidierte Honorarnote 33 (HO33) mit Wirkung ab 1. Januar 2021 genehmigt. Die Fussnote bei Art. 36 Abs. 1 wurde von der Staatskanzlei formlos angepasst.
 
 OGS 1995, 71
 
@@ -383,6 +390,7 @@ OGS 1995, 71
 | 01.07.2011 | 01.09.2011 | Art. 42b | eingefügt | OGS 2011, 36 |
 | 01.07.2011 | 01.09.2011 | Art. 43 Abs. 3 | eingefügt | OGS 2011, 36 |
 | 01.07.2011 | 01.09.2011 | Art. 44a | eingefügt | OGS 2011, 36 |
+| 01.12.2016 | 01.06.2017 | Art. 9 Abs. 2 | eingefügt | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -394,6 +402,7 @@ OGS 1995, 71
 | Art. 4 Abs. 2 | 01.07.2011 | 01.09.2011 | aufgehoben | OGS 2011, 36 |
 | Art. 6 Abs. 1 | 01.07.2011 | 01.09.2011 | geändert | OGS 2011, 36 |
 | Art. 7 | 01.07.2011 | 01.09.2011 | totalrevidiert | OGS 2011, 36 |
+| Art. 9 Abs. 2 | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 20 | 01.07.2011 | 01.09.2011 | totalrevidiert | OGS 2011, 36 |
 | Art. 25 | 01.07.2011 | 01.09.2011 | aufgehoben | OGS 2011, 36 |
 | Art. 32 | 01.07.2011 | 01.09.2011 | Titel geändert | OGS 2011, 36 |
@@ -418,7 +427,7 @@ OGS 1995, 71
 [^7]: SR 210
 [^8]: SR 510.622; AS 1994, 85
 [^9]: SR 172.056.11
-[^10]: Der Regierungsrat hat mit Beschluss vom 11. April 2000 die Honorarordnung 33 (HO33) der Konferenz der kantonalen Vermessungsämter und der Vereinigung Ingenieur-Geometer Schweiz (IGS) vom 1. Januar 1995 für die Nachführung der amtlichen Vermessung genehmigt. Der Anwendungsfaktor der HO33 wird jährlich von der paritätischen Kommission Preisbasis der Konferenz der kantonalen Vermessungsämter und der IGS angepasst. Die HO33 kann beim Volkswirtschaftsamt eingesehen werden.
+[^10]: Der Regierungsrat hat mit Beschluss vom 7. Dezember 2020 die revidierte Honorarordnung 33 (HO33) der Konferenz der kantonalen Vermessungsämter und der Vereinigung Ingenieur-Geometer Schweiz (IGS) vom 1. Januar 1995 (Revision) für die Nachführung der amtlichen Vermessung genehmigt. Der Anwendungsfaktor der HO33 wird jährlich von der paritätischen Kommission Preisbasis der Konferenz der kantonalen Vermessungsämter und der IGS angepasst. Die HO33 kann beim Volkswirtschaftsamt eingesehen werden.
 [^11]: OGS 1943, 40
 [^12]: OGS 1962, 32
 [^13]: OGS 1983, 99
