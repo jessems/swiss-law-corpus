@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz)"
 short: "SSG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20170101-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 747.30
 
 (Seeschifffahrtsgesetz)
-vom 23. September 1953 (Stand am 1. Januar 2017)
+vom 23. September 1953 (Stand am 1. Juni 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 87 und 122 der Bundesverfassung1,2
@@ -155,9 +155,9 @@ SR 311.0
 Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 20. Aug. 2013
 (AS 2013 2323; BBl 2012 8639).
 
-747.30
-
 Seeschifffahrtsgesetz
+
+747.30
 
 Art. 5
 Verordnungen
@@ -181,16 +181,10 @@ Massnahmen
 
 1 Der Bundesrat kann alle geeigneten Massnahmen treffen, welche
 
-erforderlich sind:
-a.
-
-um zu verhindern, dass durch die Führung der Schweizer
-Flagge zur See die Sicherheit oder die Neutralität der Eidgenossenschaft gefährdet wird oder internationale Schwierigkeiten entstehen;
-
-b.
-
-um die schweizerische Seeschifffahrt in den Dienst der wirtschaftlichen Landesversorgung10 des Landes zu stellen.
-
+erforderlich sind, um zu verhindern, dass durch die Führung der
+Schweizer Flagge zur See die Sicherheit oder die Neutralität der
+Eidgenossenschaft gefährdet wird oder internationale Schwierigkeiten
+entstehen.10
 2 Zu diesem Zwecke kann der Bundesrat insbesondere schweizerische
 
 Seeschiffe gegen angemessene Entschädigung requirieren oder enteignen. Streitigkeiten über die Höhe der Entschädigung entscheidet das
@@ -199,14 +193,23 @@ Bundesgericht als einzige Instanz.
 
 Umständen eine Entschädigung festsetzen, wenn infolge dieser Massnahmen die Seeschiffe nicht anderweitig nutzbringend verwendet werden können, und wenn ein wesentlicher Schaden entstanden ist; die
 Entschädigung ist dem Schiffseigentümer, Reeder oder Seefrachtführer auszurichten.
+Art. 7
+Rechtsanwendung durch den
+Richter
 
 9
 10
 
+1 Kann der Bundesgesetzgebung, insbesondere diesem Gesetz und den
+
+als anwendbar erklärten Bestimmungen internationaler Übereinkommen keine Vorschrift entnommen werden, so entscheidet der Richter
+nach den allgemein anerkannten Grundsätzen des Seerechts und, wo
+solche fehlen, nach der Regel, die er als Gesetzgeber aufstellen würde,
+
 Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
 (AS 1989 212; BBl 1986 II 717).
-Bezeichnung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717). Diese Änderung ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Anhang 2 Ziff. II 4 des Landesversorgungsgesetzes vom 17. Juni 2016,
+in Kraft seit 1. Juni 2017 (AS 2017 3097; BBl 2014 7119).
 
 3
 
@@ -214,15 +217,6 @@ Bezeichnung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 19
 
 Schifffahrt
 
-Art. 7
-Rechtsanwendung durch den
-Richter
-
-1 Kann der Bundesgesetzgebung, insbesondere diesem Gesetz und den
-
-als anwendbar erklärten Bestimmungen internationaler Übereinkommen keine Vorschrift entnommen werden, so entscheidet der Richter
-nach den allgemein anerkannten Grundsätzen des Seerechts und, wo
-solche fehlen, nach der Regel, die er als Gesetzgeber aufstellen würde,
 wobei er Gesetzgebung und Gewohnheit, Wissenschaft und Rechtsprechung der seefahrenden Staaten berücksichtigt.
 2 Dem Richter steht die freie Beweiswürdigung zu; ihr unterliegen
 
@@ -263,6 +257,10 @@ Behörden und Vertretern ausländischer Staaten verkehren.
 sind jederzeit verpflichtet, die Auskünfte zu erteilen, die das Schweizerische Seeschifffahrtsamt zur Ausübung seiner Obliegenheiten
 benötigt und verlangt. Das Schweizerische Seeschifffahrtsamt kann
 Kontrollen an Bord schweizerischer Seeschiffe durchführen.
+4 Das
+
+Schweizerische Seeschifffahrtsamt kann anerkannten Klassifikationsgesellschaften gewisse Aufgaben in den Bereichen der Inspektion, der Kontrolle oder der Entscheidung, namentlich diejenigen,
+
 11
 
 4
@@ -274,12 +272,8 @@ Seeschifffahrtsgesetz
 
 747.30
 
-4 Das
-
-Schweizerische Seeschifffahrtsamt kann anerkannten Klassifikationsgesellschaften gewisse Aufgaben in den Bereichen der Inspektion, der Kontrolle oder der Entscheidung, namentlich diejenigen,
 die im Seearbeitsübereinkommen vom 23. Februar 200612 vorgesehen
 sind, delegieren.13
-
 Art. 10
 Schweizerisches
 Seeschiffsregisteramt
