@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/79849/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/79851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 331.12
 Verordnung über den Justizvollzug
 (Justizvollzugsverordnung; JUVV)
-Vom 24. März 2014 (Stand 1. Juli 2014)
+Vom 24. März 2014 (Stand 1. Juni 2017)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV)
@@ -63,7 +63,8 @@ b)
 c)
 d)
 e)
-f)
+f)*
+g)*
 
 entscheidet über die bedingte oder definitive Entlassung und die
 Aufhebung von Massnahmen, erteilt Weisungen während der Probezeit gemäss Artikel 94 des Schweizerischen Strafgesetzbuches
@@ -72,7 +73,9 @@ an;
 erteilt Bewilligungen an private Vollzugseinrichtungen;
 ordnet Zwangsbehandlungen an;
 schliesst Vereinbarungen über medizinische und seelsorgerische Leistungen ab;
-erlässt das Pflichtenheft für die Kommissionen des Justizvollzugs.
+erlässt das Pflichtenheft für die Kommissionen des Justizvollzugs;
+trifft die Anordnungen im Zusammenhang mit dem Vollzug von
+strafrechtlichen Landesverweisungen.
 
 § 4
 Amt für Justizvollzug (AJUV)
@@ -97,8 +100,11 @@ h)
 es ordnet Sicherheitshaft nach Artikel 440 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 20074) an;
 i)
 es ordnet Disziplinarsanktionen an;
-j)
-es ordnet visuelle Überwachungen in den ordentlichen Zellen an.
+j)*
+es ordnet visuelle Überwachungen in den ordentlichen Zellen an;
+k)*
+es entscheidet über die Kostenübernahme gemäss § 32 und die
+Kostenbeteiligung bei besonderen Vollzugsformen gemäss § 33.
 2
 Das AJUV erlässt Weisungen, insbesondere über die Detailorganisation
 des Amtes.
@@ -111,10 +117,6 @@ Der Abteilung Straf- und Massnahmenvollzug obliegen insbesondere folgende Aufgab
 a)
 sie ist Koordinationsstelle nach Artikel 14 der Verordnung über das
 Strafregister (VOSTRA-Verordnung) vom 29. September 2006 5);
-b)
-sie veranlasst die polizeiliche Anhaltung bei Nichtantritt zum
-Vollzug oder bei Entweichung eines Gefangenen aus einer Vollzugseinrichtung;
-
 1)
 2)
 3)
@@ -130,9 +132,12 @@ SR 312.0.
 SR 331.
 
 331.12
+b)
 c)
 d)
 
+sie veranlasst die polizeiliche Anhaltung bei Nichtantritt zum
+Vollzug oder bei Entweichung eines Gefangenen aus einer Vollzugseinrichtung;
 sie veranlasst Ausschreibungen im automatisierten Fahnungssystem
 des Bundes (Recherches informatisées de la police, RIPOL), insbesondere auch bei Personen mit Vollzugslockerungen;
 sie kontrolliert in geeigneter Form die Einhaltung der während der
@@ -179,28 +184,24 @@ b)
 sie verwaltet die Geldmittel der Gefangenen;
 c)
 sie führt Kontrollen und Durchsuchungen gemäss § 24 JUVG3) durch.
-§ 9
-Jugendanwaltschaft
-1
-Die Jugendanwaltschaft ist Vollzugsbehörde und zuständige Behörde im
-Sinne des Jugendstrafgesetzes (JStG) vom 20. Juni 2003 4) und des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010 5).
+
 1)
 2)
 3)
-4)
-5)
 
 SR 312.0.
 Übernahme der Schutzaufsicht durch den Kanton; BGS 326.1.
 BGS 331.11.
-SR 311.1.
-BGS 321.3.
 
 3
 
 331.12
+§ 9
+Jugendanwaltschaft
+1
+Die Jugendanwaltschaft ist Vollzugsbehörde und zuständige Behörde im
+Sinne des Jugendstrafgesetzes (JStG) vom 20. Juni 2003 1) und des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010 2).
 2
-
 Die Jugendanwaltschaft vollzieht die gegenüber Jugendlichen ausgesprochenen Strafen und Schutzmassnahmen.
 § 10
 Fachkommission Justizvollzug
@@ -209,6 +210,9 @@ Der Regierungsrat wählt 7 bis 9 Personen als Mitglieder der beratenden
 Fachkommission Justizvollzug.
 2
 Die Aufgaben der Fachkommission werden in einem Pflichtenheft geregelt.
+§ 10bis* Migrationsbehörde
+1
+Die Migrationsbehörde vollzieht die strafrechtlichen Landesverweisungen.
 
 3. Vollzugseinrichtungen
 § 11
@@ -216,7 +220,7 @@ Konkordatsanstalten
 1
 Der Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen
 in den Konkordatsanstalten richtet sich nach den Bestimmungen des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug
-von Strafen und Massnahmen (Konkordat) vom 5. Mai 2006 1).
+von Strafen und Massnahmen (Konkordat) vom 5. Mai 2006 3).
 § 12
 Gefängnisse
 1
@@ -241,7 +245,20 @@ der Sicherstellung von Schutzmassnahmen bei Jugendlichen, bis eine
 spezialisierte Einrichtung zur Verfügung steht;
 i)
 von Freiheitsstrafen und freiheitsentziehenden Massnahmen, die aus
-Sicherheits-, Disziplinar- oder Platzgründen vorübergehend nicht anderswo vollzogen werden können.
+Sicherheits-, Disziplinar- oder Platzgründen vorübergehend nicht
+anderswo vollzogen werden können.
+
+1)
+2)
+3)
+
+4
+
+SR 311.1.
+BGS 321.3.
+BGS 333.111.
+
+331.12
 § 13
 Weitere Vollzugseinrichtungen
 1
@@ -254,16 +271,7 @@ Freiheitsentziehende Massnahmen können auch in psychiatrischen Kliniken oder an
 Aus- und Weiterbildung des Personals
 1
 Der Kanton sorgt für eine angemessene Aus- und Weiterbildung des Personals des Justizvollzugs.
-
-1)
-
-4
-
-BGS 333.111.
-
-331.12
 2
-
 Der Kanton beteiligt sich anteilsmässig an den Aus- und Weiterbildungskosten des Schweizerischen Ausbildungszentrums für das Strafvollzugspersonal (SAZ). Der interkantonale Verteilschlüssel der Aus- und Weiterbildungskosten wird von der Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD) festgelegt.
 
 4. Vollzug
@@ -304,24 +312,23 @@ die verurteilte Person nicht als flucht- oder gemeingefährlich gilt;
 b)
 die verurteilte Person ihr Einverständnis zu dieser Vollzugsform
 schriftlich erklärt hat;
-c)
-die verurteilte Person sich bereit erklärt, die Vollzugsbedingungen
-einzuhalten;
-d)
-die verurteilte Person über eine Wohnung verfügt und bereit ist, die
-zuständigen Mitarbeitenden des AJUV während der Dauer des
-Vollzugs ohne Voranmeldung in die Wohnung einzulassen;
-e)
-die Wohnung der verurteilten Person über die erforderliche technische Infrastruktur verfügt;
-f)
-das schriftliche Einverständnis der mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
-
 5
 
 331.12
+c)
+d)
+e)
+f)
 g)
 h)
 
+die verurteilte Person sich bereit erklärt, die Vollzugsbedingungen
+einzuhalten;
+die verurteilte Person über eine Wohnung verfügt und bereit ist, die
+zuständigen Mitarbeitenden des AJUV während der Dauer des
+Vollzugs ohne Voranmeldung in die Wohnung einzulassen;
+die Wohnung der verurteilten Person über die erforderliche technische Infrastruktur verfügt;
+das schriftliche Einverständnis der mit der verurteilten Person in derselben Wohnung lebenden erwachsenen Personen vorliegt;
 die verurteilte Person eine geregelte Arbeit, Beschäftigung oder
 Ausbildung im Umfang von mindestens 20 Stunden pro Woche nachweist;
 keine beruflichen, familiären oder anderen persönlichen Gründe gegen diese Vollzugsform sprechen.
@@ -362,6 +369,9 @@ Bewährungshilfe den Abbruch des EM anordnen.
 Versicherung bei EM
 1
 Der Versicherungsschutz ist Sache der verurteilten Person.
+6
+
+331.12
 § 22
 Aufschub und Unterbrechung des Vollzugs
 1
@@ -375,9 +385,6 @@ b)
 ausserordentliche arbeits-, beschäftigungs- oder ausbildungsbedingte Verhältnisse;
 c)
 vollständige Hafterstehungsunfähigkeit.
-6
-
-331.12
 § 23
 Hafterstehungsunfähigkeit
 1
@@ -422,7 +429,15 @@ Massnahmen-indizierte Zwangsmedikation
 1
 Die massnahmen-indizierte Zwangsmedikation bei Gefangenen richtet
 sich nach der diagnostizierten Krankheit.
+1)
+
+BGS 331.11.
+
+7
+
+331.12
 2
+
 Massgebend für die Diagnose der psychischen Krankheit sind die anerkannten Klassifikationssysteme ICD (International Classification of Diseases) und DSM (Diagnostic and Statistical Manual of Mental Disorders).
 3
 Es dürfen nur Medikationen durchgeführt werden, die nach den anerkannten Regeln der medizinischen und pharmazeutischen Wissenschaften
@@ -432,13 +447,6 @@ Die massnahmen-indizierte Zwangsmedikation ist unter fachärztlicher
 Leitung in einer psychiatrischen Klinik oder in begründeten Fällen in einer
 anderen geeigneten Institution zu vollziehen.
 
-1)
-
-BGS 331.11.
-
-7
-
-331.12
 6. Melderechte und Meldepflichten
 § 29
 Übermittlung von Strafurteilen
@@ -448,14 +456,30 @@ Die Strafbehörden übermitteln der Abteilung Straf- und Massnahmenvollzug unauf
 Die Strafbehörden übermitteln der Abteilung Straf- und Massnahmenvollzug unaufgefordert die nicht rechtskräftigen Strafurteile, wenn die
 Freiheitsstrafe oder freiheitsentziehende Massnahme vorzeitig vollzogen
 werden soll.
+§ 29bis* Übermittlung von Entscheiden betreffend Ausländer und Ausländerinnen
+1
+Die Migrationsbehörde übermittelt den Justizvollzugsbehörden unaufgefordert die Entscheide, die im Zusammenhang mit dem Vollzug einer strafrechtlichen Landesverweisung gefällt werden, sowie die Entscheide betreffend Wegweisung von Ausländerinnen und Ausländern, sofern der Vollzug
+der Wegweisung mit dem Justizvollzug koordiniert werden muss.
 § 30
 Information der Sozialversicherungen
 1
 Die Justizvollzugsbehörden informieren die Sozialversicherer über den
 Aufenthalt von Gefangenen in einer Vollzugseinrichtung, wenn der Aufenthalt in der Vollzugseinrichtung auf die Sozialversicherungsleistungen
 Einfluss hat.
+§ 30bis* Information der Migrationsbehörde
+1
+Die Justizvollzugsbehörden übermitteln der Migrationsbehörde unaufgefordert die Vollzugsaufträge betreffend Ausländer und Ausländerinnen
+sowie die Entscheide über die bedingte oder definitive Entlassung von Ausländerinnen und Ausländern aus dem Justizvollzug.
+2
+Die Justizvollzugsbehörden setzen die Migrationsbehörde über den Beginn von Freiheitsentzügen von Ausländerinnen und Ausländern sowie
+frühzeitig über deren voraussichtliche Beendigung in Kenntnis.
+
+8
 
 7. Kosten des Justizvollzugs
+
+331.12
+
 § 31
 Kostenübernahme durch den Staat
 1
@@ -486,10 +510,6 @@ die verurteilte Person während des Vollzugs ein Einkommen, hat sie zudem
 einen Beitrag von höchstens 22.50 Franken pro Vollzugstag zu bezahlen.
 3
 Bei der Festlegung des Beitrags nach Absatz 1 und 2 werden die finanziellen Verhältnisse der verurteilten Person berücksichtigt.
-
-8
-
-331.12
 RRB Nr. 2014/587 vom 24. März 2014.
 Die Einspruchsfrist ist am 23. Mai 2014 unbenutzt abgelaufen.
 Die Verordnung unterliegt der Genehmigung des Bundes.
@@ -498,3 +518,101 @@ Inkrafttreten am 1. Juli 2014.
 Publiziert im Amtsblatt vom 30. Mai 2014.
 
 9
+
+331.12
+* Änderungstabelle - Nach Beschluss
+Beschluss
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+
+10
+
+Inkrafttreten
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+Element
+§ 3 Abs. 1, f)
+§ 3 Abs. 1, g)
+§ 4 Abs. 1, j)
+§ 4 Abs. 1, k)
+§ 10bis
+§ 29bis
+§ 30bis
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+
+331.12
+* Änderungstabelle - Nach Artikel
+Element
+§ 3 Abs. 1, f)
+§ 3 Abs. 1, g)
+§ 4 Abs. 1, j)
+§ 4 Abs. 1, k)
+§ 10bis
+§ 29bis
+§ 30bis
+
+Beschluss
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+
+Inkrafttreten
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+GS 2017, 11
+
+11
