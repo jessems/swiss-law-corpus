@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132424/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/132426/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur
 les étrangers (LiLFAE)
-du 20.01.2009 (état au 01.01.2017)
+du 20.01.2009 (état au 01.06.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 12 de la Constitution fédérale 1) et de l’article 29 de la
@@ -117,7 +117,7 @@ Délégation
 L’autorité compétente au sens de l’article 3, alinéa 2, lettre a peut déléguer
 l’octroi de l’aide sociale à des organismes responsables publics ou privés par
 le biais de contrats de prestations. Elle attribue à ces organismes les personnes désignées à l’article 3, alinéa 1. Ceux-ci peuvent rendre des décisions
-dans le cadre des compétences déléguées. La Direction de la police et des affaires militaires statue sur les recours.
+dans le cadre des compétences déléguées. La Direction de la police et des affaires militaires statue sur les recours. *
 2
 
 Le Conseil-exécutif fixe par voie d’ordonnance les conditions minimales pour
@@ -133,9 +133,90 @@ La commission exerce une fonction de conseil pour les organismes responsables et
 sur l’exécution des contrats de prestations.
 5
 
-La commission oblige les communes à mettre à disposition des locaux d’hébergement dans le cas où les organismes responsables ne peuvent en trouver
-suffisamment sur le marché. La répartition se fait, dans la mesure du possible,
-en proportion de la population communale. La Direction de la police et des affaires militaires statue sur les recours déposés contre les décisions de la com mission.
+…*
+
+Art. 4a *
+
+Hébergement
+1. Situation ordinaire
+1
+Le service compétent de la Direction de la police et des affaires militaires
+veille, en collaboration avec les organismes désignés à l'article 4, alinéa 1, à ce
+qu'un nombre suffisant de places adaptées, à caractère temporaire ou permanent, soient disponibles pour l'hébergement des personnes visées à l'article 3,
+alinéa 1; il constitue des réserves en nombre approprié.
+2
+
+Il se fonde pour ce faire sur les prévisions établies par les autorités fédérales
+au sujet de l'évolution du nombre de demandes d'asile.
+3
+
+Les communes ainsi que les préfets et préfètes doivent être intégrés à un
+stade précoce dans la recherche de places d'hébergement et collaborer activement.
+4
+
+Le Conseil-exécutif peut déléguer aux préfets et préfètes des tâches au sens
+de l'alinéa 1 et des tâches de coordination au sens de l'article 4d, alinéa 5.
+
+122.20
+
+4
+
+Art. 4b *
+2. Situation tendue
+1
+Lorsque le nombre de personnes visées à l'article 3, alinéa 1 risque de dépasser les capacités d'hébergement en l'espace de quelques mois et qu'il est
+impossible de trouver à court terme des locaux d'habitation en nombre suffisant
+sur le marché libre, le Conseil-exécutif charge les préfets et préfètes de désigner, en collaboration avec les communes, un certain nombre de places d'hébergement pouvant être créées sans délai. Il leur impartit un délai approprié à
+cet effet.
+2
+
+Si les mesures prises en vertu des articles 4a et 4b, alinéa 1 ne suffisent pas
+à la création d'un nombre suffisant de places d'hébergement, les préfets et préfètes enjoignent à des communes de mettre à disposition des places d'hébergement adaptées et utilisables sans délai. Si les circonstances l'exigent, ils
+peuvent désigner eux-mêmes certains hébergements.
+3
+
+Les mesures prises en vertu de l'alinéa 2 ne peuvent durer plus de deux ans.
+
+4
+
+Les recours formés contre des décisions rendues sur la base de l'alinéa 2
+n'ont pas d'effet suspensif. Au surplus, la procédure est régie par la LPJA.
+Art. 4c *
+3. Situation d'urgence
+1
+En situation d'urgence, les dispositions de la loi cantonale du 19 mars 2014
+sur la protection de la population et sur la protection civile (LCPPCi) 1) s'appliquent.
+Art. 4d *
+4. Dispositions communes
+1
+Les infrastructures sélectionnées en vertu des articles 4a et 4b doivent être
+réparties d'une manière aussi équilibrée que possible entre les régions et être
+financièrement avantageuses.
+2
+
+Elles doivent, par leur taille, leur structure et leur situation, permettre l'hébergement et l'encadrement approprié des personnes visées à l'article 3, alinéa 1.
+3
+
+Le canton prend en charge les frais liés à l'exploitation des infrastructures ainsi qu'à l'hébergement et à l'encadrement des personnes visées à l'article 3, alinéa 1.
+4
+
+Il verse aux communes une indemnité appropriée pour l'utilisation d'infrastructures leur appartenant.
+5
+
+Il fournit aux communes les informations nécessaires et coordonne la collaboration.
+1)
+
+RSB 521.1
+
+5
+
+122.20
+
+6
+
+Le Conseil-exécutif règle les détails par voie d'ordonnance et peut fixer des
+critères supplémentaires pour l'hébergement de personnes visées à l'article 3,
+alinéa 1.
 Art. 5
 Calcul de l’aide sociale
 1
@@ -153,13 +234,7 @@ a
 
 si la personne concernée ne remplit pas ou pas suffisamment son devoir
 de collaborer avec les autorités compétentes pour la procédure d’asile, ou
-
-122.20
-
-4
-
 b
-
 si elle se rend coupable de l’un des manquements énumérés à l’article 83,
 alinéa 1 LAsi.
 2
@@ -168,9 +243,7 @@ vital indispensable. La réduction ne doit toucher que la personne concernée.
 Art. 7
 Prestations particulières
 1
-L’autorité compétente pour l’octroi de l’aide sociale en matière d’asile peut
-proposer des prestations particulières pour préparer et faciliter le retour au
-pays d’origine.
+L’autorité compétente pour l’octroi de l’aide sociale aux personnes selon l'article 3, alinéa 1 peut proposer des prestations particulières pour préparer et faciliter le retour au pays d’origine. *
 Art. 8
 Compensation des charges
 1
@@ -182,6 +255,13 @@ Obligation de garder le secret, communications à des tiers et obligation de ren
 1
 Les dispositions de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1) sur l’obligation de garder le secret, la transmission de renseignements à des autorités
 et des particuliers ainsi que l’obligation de renseigner sont applicables par analogie pour l’exécution de l’aide sociale dans le cadre de la présente loi.
+1)
+
+RSB 860.1
+
+122.20
+
+6
 
 4 Aide d’urgence
 Art. 9
@@ -195,29 +275,22 @@ L’aide d’urgence est octroyée par l’autorité mentionnée à l’article 
 
 3
 
-L’autorité peut déléguer à un organisme responsable public ou privé, par le
-biais d’un contrat de prestations, le soin d’octroyer l’aide d’urgence.
+L’autorité peut déléguer à un organisme responsable selon l'article 4, alinéa 1,
+par le biais d’un contrat de prestations, le soin d’octroyer l’aide d’urgence. *
 4
 
-a
-b
-c
-1)
-
 Le Conseil-exécutif édicte des dispositions sur
+
+a
+
 les conditions d’accès à l’aide d’urgence, notamment en ce qui concerne
 l’établissement de l’identité;
+b
 la responsabilité quant aux coûts des prestations octroyées sans mandat
 aux personnes visées par l’alinéa 1;
+c
 la forme et le contenu des prestations d’aide d’urgence.
-RSB 860.1
-
 5
-
-122.20
-
-5
-
 L’autorité mentionnée à l’article 3 peut déroger à l’alinéa 4, lettre c dans le cas
 de mineurs non accompagnés ou d’autres personnes particulièrement vulnérables.
 
@@ -240,6 +313,11 @@ Les mesures de contrainte sont ordonnées et motivées par écrit.
 Les personnes étrangères mises en détention suite à une mesure de
 contrainte doivent être informées, dans une langue qu’elles comprennent, de
 leurs droits et des motifs de la détention.
+
+7
+
+122.20
+
 Art. 12 *
 Protection juridique
 1
@@ -265,11 +343,6 @@ Art. 12a * Exécution
 1
 Le service compétent de la Direction de la police et des affaires militaires exécute dans des locaux adéquats les mesures de contrainte relevant du droit des
 étrangers et requérant une privation de liberté.
-
-122.20
-
-6
-
 2
 
 Les personnes détenues le sont séparément des personnes qui se trouvent
@@ -295,6 +368,11 @@ En particulier, la personne détenue a droit, chaque jour, à passer un moment
 en plein air. Elle a droit à l’hébergement en commun et aux contacts sociaux,
 aux contacts extérieurs non contrôlés par courrier ou par téléphone, et aux vi sites non surveillées, pour autant que des motifs dictés par le maintien de
 l’ordre et de la sécurité ne s’y opposent pas.
+
+122.20
+
+8
+
 5
 
 Si la privation de liberté excède deux mois, un travail approprié lui est proposé.
@@ -308,11 +386,6 @@ et le maintien de l’ordre et de la sécurité.
 2
 
 La personne entrant en détention doit se soumettre à un examen médical ef fectué par un professionnel ou une professionnelle de la santé, destiné à déceler d’éventuels problèmes de santé.
-
-7
-
-122.20
-
 Art. 12d * Ordre et sécurité, contrainte directe
 1
 Les dispositions sur l’ordre, la sécurité et la contrainte directe des articles 55,
@@ -334,10 +407,18 @@ Les décisions de celle-ci peuvent être contestées devant le Tribunal administ
 La procédure devant le Tribunal administratif est régie par la LPJA sous ré serve des dispositions suivantes:
 a
 b
+1)
 
 pour les décisions disciplinaires, le délai de recours est de trois jours;
 le recours disciplinaire n’a pas d’effet suspensif.
+RSB 341.1
+
+9
+
+122.20
+
 3
+
 Le recours devant la Direction de la police et des affaires militaires doit parvenir au service compétent dans le délai prévu. Celui-ci tente de trouver un accord à l’amiable après un simple échange d’écritures. S’il n’y parvient pas dans
 le délai de 30 jours à compter du dépôt du recours, il transmet le dossier à la
 Direction de la police et des affaires militaires pour la suite de la procédure.
@@ -349,14 +430,6 @@ Art. 12g * Dispositions d’exécution
 1
 Le Conseil-exécutif règle par voie d’ordonnance les modalités de l’exécution
 des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté.
-
-1)
-
-RSB 341.1
-
-122.20
-
-8
 
 6 Encaissement des émoluments
 Art. 13
@@ -384,8 +457,16 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
+1)
+2)
+
+RSB 860.1
+RSB 860.1
+
+122.20
 Berne, le 19 novembre 2015
 
+10
 Au nom du Grand Conseil,
 le président: Jost
 le secrétaire général: Trees
@@ -393,13 +474,7 @@ le secrétaire général: Trees
 ACE n° 1259 du 1er juillet 2009:
 entrée en vigueur le 1er janvier 2010
 
-1)
-2)
-
-RSB 860.1
-RSB 860.1
-
-9
+11
 
 122.20
 
@@ -421,6 +496,14 @@ Décision
 20.03.2013
 19.11.2015
 19.11.2015
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
 
 Entrée en vigueur
 01.01.2010
@@ -439,6 +522,14 @@ Entrée en vigueur
 01.11.2013
 01.01.2017
 01.01.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Elément
 
@@ -462,6 +553,14 @@ Art. 12f
 Art. 12g
 Art. 2
 Art. 2a
+Art. 4 al. 1
+Art. 4 al. 5
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 7 al. 1
+Art. 9 al. 3
 
 première version
 modifié
@@ -479,6 +578,14 @@ introduit
 introduit
 titre modifié
 introduit
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
 
 09-78
 09-147
@@ -496,10 +603,18 @@ introduit
 13-65
 16-068
 16-068
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
 
 122.20
 
-10
+12
 
 Tableau des modifications par disposition
 Elément
@@ -509,7 +624,15 @@ Décision
 Texte législatif
 Art. 2
 Art. 2a
+Art. 4 al. 1
+Art. 4 al. 5
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 7 al. 1
 Art. 8a
+Art. 9 al. 3
 Titre 5
 Art. 10
 Art. 12
@@ -526,7 +649,15 @@ Art. 12g
 20.01.2009
 19.11.2015
 19.11.2015
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
 24.01.2011
+24.11.2016
 20.03.2013
 20.03.2013
 11.06.2009
@@ -544,7 +675,15 @@ Entrée en vigueur
 01.01.2010
 01.01.2017
 01.01.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 01.01.2012
+01.06.2017
 01.11.2013
 01.11.2013
 01.01.2011
@@ -565,7 +704,15 @@ Référence ROB
 première version
 titre modifié
 introduit
+modifié
+abrogé
 introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -582,7 +729,15 @@ introduit
 09-78
 16-068
 16-068
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
 11-104
+17-023
 13-65
 13-65
 09-147
