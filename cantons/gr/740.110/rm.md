@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.110"
 title: "Verordnung über die jagdliche Schiesspflicht"
 lang: "rm"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/52660/rm"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/52664/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9894"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Ordinaziun davart l'obligaziun da tir per la chatscha
 (OOTCh)
-dals 20-01-2015 (versiun dals 01-07-2016)
+dals 20-01-2015 (versiun dals 01-06-2017)
 
 Sa basond sin l'art. 2 al. 2bis lit. a da l'ordinaziun davart la chatscha e la protecziun
-dals mamifers e dals utschels selvadis dals 29 da favrer 1988 1) e sin l'art. 13a al. 1 da
-la lescha chantunala da chatscha dals 4 da zercladur 1989 2)
+dals mamifers e dals utschels selvadis dals 29 da favrer 1988 1) e sin l'art. 13b al. 1 da
+la lescha chantunala da chatscha dals 4 da zercladur 1989 2) *
 relaschada da la regenza ils 20 da schaner 2015
 
 1. Disposiziuns generalas
@@ -32,9 +32,9 @@ Art. 2
 Realisaziun da l'obligaziun da tir
 1. organisaziun
 1
-Cun la realisaziun da l'obligaziun da tir incumbensescha l'uffizi l'Uniun grischuna
+Cun la realisaziun da l'obligaziun da tir po l'uffizi incumbensar l'Uniun grischuna
 da chatschaders da patenta (UGCP) sco er las fatschentas da chatscha cun agens
-implants da tir en il chantun. Per quest intent po el far cunvegnas correspundentas.
+implants da tir en il chantun. Per quest intent po el far cunvegnas correspundentas. *
 Art. 3
 2. surveglianza
 1
@@ -140,6 +140,8 @@ Conclus
 20-01-2015
 03-05-2016
 03-05-2016
+28-02-2017
+28-02-2017
 
 4
 
@@ -147,14 +149,20 @@ Entrada en vigur
 01-03-2015
 01-07-2016
 01-07-2016
+01-06-2017
+01-06-2017
 
 Element
 relasch
 Art. 5 al. 2
 Art. 7 al. 1
+ingress
+Art. 2 al. 1
 
 Modificaziun
 emprima versiun
+midada
+midada
 midada
 midada
 
@@ -162,22 +170,30 @@ Publicaziun en la CUL
 2015-009
 2016-006
 2016-006
+2017-005
+2017-005
 
 740.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+ingress
+Art. 2 al. 1
 Art. 5 al. 2
 Art. 7 al. 1
 
 Conclus
 20-01-2015
+28-02-2017
+28-02-2017
 03-05-2016
 03-05-2016
 
 Entrada en vigur
 01-03-2015
+01-06-2017
+01-06-2017
 01-07-2016
 01-07-2016
 
@@ -185,9 +201,13 @@ Modificaziun
 emprima versiun
 midada
 midada
+midada
+midada
 
 Publicaziun en la CUL
 2015-009
+2017-005
+2017-005
 2016-006
 2016-006
 
