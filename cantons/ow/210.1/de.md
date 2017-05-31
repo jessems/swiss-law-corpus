@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/67150/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/67151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen
 Zivilgesetzbuches
-vom 30. April 1911 (Stand 1. Januar 2017)
+vom 30. April 1911 (Stand 1. Juni 2017)
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 in Vollziehung von Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches1),
 erlässt folgendes Gesetz:
@@ -211,8 +211,7 @@ Art. 26
 
 Vereine
 
-Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat
-zuständig.
+Zur Klage auf Auflösung eines Vereines (78) ist der Regierungsrat zuständig.
 4
 
 210.1
@@ -251,8 +250,7 @@ Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) ist bei Stiftungen unter 
 und des Zwecks. *
 2
 
-Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der
-zuständigen kirchlichen Behörde erforderlich.
+Handelt es sich um kirchliche Stiftungen, so ist die Zustimmung der zuständigen kirchlichen Behörde erforderlich.
 2.2. Familienrecht
 2.2.1. Eherecht und eheliches Güterrecht
 Art. 30 *
@@ -488,11 +486,8 @@ Verantwortlichkeit
 
 1
 
-Haftet der Kanton (454) für eine Schadenverursachung durch eine
-Behörde, eine Kommission oder einen Angestellten eines anderen
-Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im
-Übrigen gilt für den Rückgriff des Kantons und des Gemeinwesens das
-Haftungsgesetz5).
+Haftet der Kanton (454) für eine Schadenverursachung durch eine Behörde, eine Kommission oder einen Angestellten eines anderen Gemeinwesens, ersetzt ihm dieses alle hierfür geleisteten Zahlungen. Im Übrigen
+gilt für den Rückgriff des Kantons und des Gemeinwesens das Haftungsgesetz5).
 Art. 67 *
 
 Verordnung des Kantonsrats
@@ -765,8 +760,7 @@ vornimmt (611). Gegen diese Losbildung kann an den Einwohnergemeinderat rekurrie
 Rekurs begründet erscheint.
 2
 
-Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat
-zulässig.
+Gegen diesen neuen Entscheid ist der Rekurs an den Regierungsrat zulässig.
 Art. 95
 
 Versteigerung
@@ -917,8 +911,7 @@ Die Klage auf Beseitigung von Bäumen verjährt nach zwei Jahren seit
 der Pflanzung des zu nahe stehenden Baumes.
 2
 
-Bäume, welche von Alters her oder infolge Zulassung des Nachbars
-näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt;
+Bäume, welche von Alters her oder infolge Zulassung des Nachbars näher an der Grenze stehen, werden zwar in ihrem Bestand geschützt;
 wenn dieselben aber abgehen, so tritt, abgesehen von besonderen Vereinbarungen und mit Ausnahme des bestehenden Waldbodens, für die
 Neupflanzung wieder die Regel ein.
 3
@@ -1003,8 +996,8 @@ Feuerversicherung
 
 Der Nutzniesser hat auf Verlangen des Eigentümers Gebäude gegen
 Feuerschaden angemessen zu versichern und ebenso die Fahrhabe, sofern nicht besondere Umstände eine Ausnahme rechtfertigen (767). Der
-Nutzniesser kann im einzelnen Fall den Entscheid des Kantonsgerichtspräsidenten darüber anrufen, ob eine solche Ausnahme vorliege
-oder nicht.
+Nutzniesser kann im einzelnen Fall den Entscheid des Kantonsgerichtspräsidenten darüber anrufen, ob eine solche Ausnahme vorliege oder
+nicht.
 2.4.6. Bodenverbesserungen
 Art. 114
 
@@ -1061,7 +1054,8 @@ Plan und Kostenvoranschlag
 
 1
 
-Plan und Kostenvoranschlag müssen die Umschreibung der auszuführenden Arbeiten und des beteiligten Gebietes, sowie die neue Einteilung der Felder enthalten.
+Plan und Kostenvoranschlag müssen die Umschreibung der auszuführenden Arbeiten und des beteiligten Gebietes, sowie die neue Einteilung
+der Felder enthalten.
 Art. 118
 
 Auflage von Statuten, Plan und Kostenvoranschlag, Einsprachen
@@ -1117,8 +1111,8 @@ Konstituierung, Zwangsenteignung
 Durch die Genehmigung der Statuten, des Planes und Kostenvoranschlages ist die Flurgenossenschaft gesetzlich konstituiert.
 2
 
-Die Genehmigung berechtigt die Flurgenossenschaft, die zur Ausführung des Unternehmens erforderlichen Grundstücke und Rechtsamen
-auf dem Wege der Zwangsenteignung zu erwerben und die beteiligten
+Die Genehmigung berechtigt die Flurgenossenschaft, die zur Ausführung des Unternehmens erforderlichen Grundstücke und Rechtsamen auf
+dem Wege der Zwangsenteignung zu erwerben und die beteiligten
 Grundeigentümer zur Leistung eines verhältnismässigen Beitrages anzuhalten.
 Art. 122
 
@@ -1240,8 +1234,7 @@ Betreten von Wald, Weide- und Wiesland
 
 1
 
-Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden
-ist zu ersetzen.
+Das Betreten von Wald, Weide- und Wiesland zum Zwecke der Ausübung von Jagd und Fischerei ist gestattet (699). Der verursachte Schaden ist zu ersetzen.
 2
 
 Wiesland an Privatgewässern darf zur Ausübung der Fischerei nur mit
@@ -1474,170 +1467,292 @@ Vgl. V betreffend die Viehverpfändung vom 24. April 1918 (GDB 213.31)
 2.7.1. Grundbuch
 Art. 163 *
 
-Kreiseinteilung, untersagte Geschäfte *
+…*
 
+Art. 164 *
+
+…
+
+Art. 165 *
+
+…
+
+Art. 166 *
+
+…
+
+Art. 167 *
+
+…
+
+Art. 168 *
+
+…
+
+Art. 168a * Grundbuchkreis Obwalden
 1
 
-Zur Führung und Verwaltung des Grundbuches werden Kreise gebildet.
-Die Kreise werden vom Kantonsrat nach Anhören der Gemeinden festgelegt. *
+Der Kanton Obwalden bildet einen einzigen Grundbuchkreis. In Engelberg besteht eine Aussenstelle.
 2
 
-…*
+Die Führung des Grundbuches obliegt dem Grundbuchamt.
 
 3
 
-…*
-
-4
-
-Den Beamten und Angestellten der Grundbuchverwaltung ist es untersagt, Grundstücke zum Kauf oder Verkauf zu vermitteln oder selber
-gewerbsmässig Liegenschaftsgeschäfte zu tätigen. *
-Art. 164 *
-
-Verantwortlichkeit, Kaution
-
+Der Regierungsrat regelt die nähere Organisation des Grundbuchamts
+und bestimmt dessen Sitz.
+Art. 168b * Grundbuchamt
 1
 
-Die Beamten und Angestellten der Grundbuchverwaltung sind gegenüber dem Kanton für allen Schaden verantwortlich, der durch ihr Verschulden in der Grundbuchverwaltung entsteht.
+Das Grundbuchamt ist eine kantonale Amtsstelle gemäss Art. 22 Abs. 1
+des Staatsverwaltungsgesetzes11).
 2
 
-Sie haben für allseitig treue Pflichterfüllung der Amtspflichten eine Kaution zu leisten. Die Art und Höhe der Kaution bestimmt der Regierungsrat.
-Art. 165
-
-Verordnung betreffend Grundbuchwesen
-
-1
-
-Über die Führung des Grundbuches, über die Beaufsichtigung des
-Grundbuchwesens durch den Regierungsrat und die Gebühren wird vom
-Kantonsrat eine Verordnung erlassen.
-Art. 166
-
-Vorläufige Eintragungen
-
-1
-
-Über vorläufige Eintragungen ins Grundbuch (961) entscheidet der
-Kantonsgerichtspräsident (966).
-Art. 167
-1
-
-Nicht eingetragene Grundstücke
-
-Das Gesuch um Eintragung des Eigentums an einem nicht im Grundbuch aufgenommenen Grundstücke (662) wird durch den Kantonsgerichtspräsidenten beurteilt.
-28
-
-210.1
-2
-
-Derselbe ordnet auch die erforderlichen Veröffentlichungen an.
-
-Art. 168
-
-Löschung eines dinglichen Rechtes
-
-1
-
-Über die Anfechtungsklage einer Löschung oder den Untergang eines
-dinglichen Rechtes (976) entscheidet der Kantonsgerichtspräsident. *
-2.7.2. Grundbuchbereinigung11)
-Art. 169
-
-Liegenschaftsverzeichnis, Bereinigung der Grundlasten,
-Grundpfänder und Grunddienstbarkeiten
-
-1
-
-Bis zum Inkrafttreten des eidgenössischen Zivilgesetzbuches hat in jeder Gemeinde die Aufnahme eines Liegenschaftsverzeichnisses zu erfolgen. Ebenso ist im Laufe der ersten zehn Jahre im ganzen Kanton die Bereinigung der Grundlasten, Grundpfänder und Grunddienstbarkeiten
-durchzuführen, so dass diese Bereinigung bis zum Jahre 1922 zum Abschlusse gelangt.
-2
-
-Bei Liegenschaftskäufen, welche vor der allgemeinen Dienstbarkeitenbereinigung in der betreffenden Gemeinde stattfinden, hat die Feststellung der auf dem bezüglichen Kaufsobjekt ruhenden Grundlasten nach
-dem vorgeschriebenen Verfahren von Fall zu Fall zu geschehen.
-Art. 170
-
-Verfahren bei der Grundbuchbereinigung
-
-1
-
-Die Anlage der Grundbücher und die Feststellung der auf den Liegenschaften ruhenden Lasten erfolgt von Gemeinde zu Gemeinde und zwar
-nach Anordnung und unter Aufsicht des Regierungsrates. Derselbe wählt
-zu diesem Zweck für eine jede Gemeinde eine Kommission von drei Mitgliedern. Wenigstens zwei Mitglieder müssen der betreffenden Gemeinde
-entnommen werden und zwar auf unverbindlichen Doppelvorschlag des
-Einwohnergemeinderates. Für die Kommission werden zwei Ersatzmänner bestimmt, von denen wenigstens einer der betreffenden Gemeinde
-angehören muss. Für diese Wahl hat der Einwohnergemeinderat ebenfalls einen unverbindlichen Doppelvorschlag einzureichen.
-
+Es führt das Grundbuch nach den Vorschriften des Bundesrechts und
+nimmt insbesondere die folgenden Aufgaben wahr:
+a.
+Teilung eines Grundstückes (743 Abs. 2 und 3);
+b.
+Zerstückelung und Anzeige der Schuldübernahme (833 und 834);
+c.
+Änderungen im Pfandrechtsverhältnis (852 Abs. 2);
 11)
 
-Vgl. Bereinigungsverordnung vom 6. September 1985 (GDB 213.51)
+28
+
+GDB 130.1
+
+210.1
+d.
+e.
+
+f.
+g.
+h.
+i.
+k.
+l.
+
+Ausstellung von Pfandtiteln (861);
+Entgegennahme von Zahlungen bei unbekanntem Wohnsitz des
+Gläubigers oder bei dessen Verlegung zum Nachteil des Schuldners
+(851 Abs. 2);
+Anmerkung von öffentlich-rechtlichen Eigentumsbeschränkungen
+(962);
+Bereinigung der Einschreibungen bei der Teilung und bei der Vereinigung von Grundstücken (974a und 974b);
+erleichterte Löschung zweifelsfrei bedeutungsloser Einträge (976);
+Löschung anderer Einträge (976a und 976b);
+Einführung des Grundbuches (Art. 38 ff. SchlT ZGB);
+Durchführung des öffentlichen Bereinigungsverfahrens (976c).
+
+3
+
+Das Grundbuchamt veröffentlicht im Amtsblatt, ausgenommen in der
+elektronischen Fassung im Internet, den Erwerb von Grundstücken.
+4
+
+Die Mitarbeiter des Grundbuchamts und der Grundbuchbereinigung sind
+gegenüber dem Kanton für den Schaden verantwortlich, der durch ihr Verschulden in der Grundbuchführung entsteht.
+Art. 168c * Regierungsrat
+1
+
+Der Regierungsrat ist die Aufsichtsbehörde.
+
+2
+
+Er veranlasst regelmässige Inspektionen, wobei er die unmittelbare Aufsicht über die Führung des Grundbuches einem Grundbuchinspektor
+übertragen kann.
+Art. 168d * Rechtsschutz
+1
+
+Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden. Bei Rechtsverweigerung oder Rechtsverzögerung kann dagegen jederzeit Beschwerde geführt werden (956a und 956b).
+2
+
+Im Übrigen sind die Bestimmungen des Staatsverwaltungsgesetzes 12)
+und der Verwaltungsverfahrensverordnung13) anwendbar.
+
+12)
+13)
+
+GDB 130.1
+GDB 133.21
 29
 
 210.1
-Art. 171
+Art. 168e * Kantonsgerichtspräsidium
+1
 
-Grunddienstbarkeitenbereinigung
+Das Kantonsgerichtspräsidium ist zuständig:
+a.
+für die Eintragung des Eigentums an einem nicht im Grundbuch auf genommenen Grundstück (662);
+b.
+für die Massnahmen bei Unauffindbarkeit des Grundeigentümers,
+des Dienstbarkeitsberechtigten, des Grundpfandgläubigers sowie
+bei Fehlen der vorgeschriebenen Organe einer juristischen Person
+(666a, 666b, 781a und 823);
+c.
+für die Bereinigung der Pfandrechte (833 Abs. 2);
+d.
+für die Anordnung betreffend die Hinterlegung von Zahlungen beim
+Schuldbrief (851);
+e.
+für die vorläufigen Eintragungen ins Grundbuch (961 und 966);
+f.
+für die Anfechtung der Löschung und die Verfügung auf Berichtigung
+(976b).
+2
+
+Im Übrigen sind die Zivilprozessordnung 14) und das Gerichtsorganisationsgesetz15) anwendbar.
+Art. 168f *
+
+Aufnahme öffentlicher Grundstücke in das Grundbuch
 
 1
 
-Liegenschaftsverzeichnis und Dienstbarkeitenbereinigung werden hergestellt auf Grundlage der Grundbücher, Gültenprotokolle und der vorhandenen Vermessungen, sowie von Kauf- und Marchbriefen, Urteilen und
-Schiedssprüchen, Abkommen und den bestehenden Grenzmarchen.
-Art. 172
-
-Aufnahme ins Grundbuch
-
+Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauche dienenden Grundstücke sind in das Grundbuch aufzunehmen.
+Art. 168g * Elektronischer Geschäftsverkehr und weitere Dienstleistungen
 1
 
-Grundlasten, Grundpfänder und Grunddienstbarkeiten, welche sich aus
-den öffentlichen Büchern als zu Recht bestehend ergeben, werden ohne
-weiteres in das neue Grundbuch aufgenommen, wenn dagegen nicht von
-beteiligter Seite binnen nützlicher Frist Einsprache erhoben wird.
-Art. 173
+Der Regierungsrat kann in Ausführungsbestimmungen regeln, ob und inwieweit:
+a.
+der elektronische Geschäftsverkehr angeboten wird;
+b.
+elektronische Auszüge aus dem Papiergrundbuch, dem Tagebuch,
+den Hilfsregistern und den Belegen angeboten werden;
+c.
+die elektronische Auskunft und Einsichtnahme in die ohne Interessennachweis einsehbaren Daten des Hauptbuches zugelassen werden;
+d.
+bestimmten Behörden oder Personen ein erweiterter Zugang zu den
+Daten des Hauptbuches, des Tagebuches und der Hilfsregister
+gewährt werden soll.
 
-Anmeldungspflicht
-
-1
-
-Derjenige, welcher an oder auf der Liegenschaft eines Dritten Rechte
-beansprucht, welche sich weder aus dem Grundbuch, noch aus dem Gül tenprotokoll ergeben, hat dieselben binnen nützlicher Frist zuständigen
-Ortes anzumelden. Erfolgt eine solche Anmeldung nicht, so können diese
-Rechte später nur dann noch geltend gemacht werden, wenn der Berechtigte nachweist, dass diese Anmeldung ohne sein Verschulden unterlassen wurde.
-Art. 174 *
-
-Fristen
-
-1
-
-Die fatalen Fristen für alle für die Grundbuchbereinigung notwendigen
-Eingaben an das Grundbuchamt werden vom Grundbuchverwalter angesetzt. Derselbe bestimmt auch die Art und Weise der Veröffentlichung dieser Fristen.
-Art. 175 *
-1
-
-Verständigungsversuch, Weisungsschein
-
-Wenn der Eigentümer eines angeblich belasteten Grundstückes ein von
-einem Dritten behauptetes Recht bestreitet, so soll die Bereinigungskommission der betreffenden Gemeinde zwischen den Beteiligten eine Verständigung herbeizuführen suchen. Wird eine solche nicht erzielt, so steht
-dem Ansprecher der Zivilprozessweg offen.
+14)
+15)
 
 30
 
+SR 272
+GDB 134.1
+
 210.1
-Art. 176
+2
 
-Planauflage
+Der Regierungsrat entscheidet über Art und Umfang des Zugriffs auf Daten des Hauptbuches für Nachführungsgeometer, Amtsstellen des
+Kantons, Gemeinden und andere öffentlich-rechtliche Körperschaften und
+Urkundspersonen. Er kann, unter vorgängiger Anhörung des Grundbuchamts und des Datenschutzbeauftragten, weiteren Personen und Behörden einen direkten oder mittelbaren Zugriff gewähren.
+3
+
+Der Regierungsrat erlässt ein Datenschutz- und Datensicherheitskonzept und ordnet die erforderlichen Massnahmen an.
+Art. 168h * Öffentlich-rechtliche Eigentumsbeschränkungen
+1
+
+Die durch Verwaltungsverfügung oder durch einen verwaltungsrechtlichen Vertrag für ein einzelnes, privates Grundstück angeordneten öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 129 Abs. 1 der
+Grundbuchverordnung16) sind im Grundbuch anzumerken. Bei den übrigen öffentlich-rechtlichen Eigentumsbeschränkungen ist die Anmerkung
+nicht zwingend.
+2
+
+Für die Anmeldung öffentlich-rechtlicher Eigentumsbeschränkungen zur
+Anmerkung oder Löschung im Grundbuch ist die Behörde des Gemeinwesens oder der Trägerschaft der betreffenden öffentlichen Aufgabe zuständig, welche sie verfügt oder mitveranlasst hat.
+3
+
+Die Kosten gehen zulasten des Veranlassers des Verwaltungsverfahrens. Wird die öffentlich-rechtliche Eigentumsbeschränkung aufgrund eines verwaltungsrechtlichen Vertrags im Grundbuch angemerkt, so erfolgt
+die Kostentragung nach der spezifischen Interessenlage.
+4
+
+Der Regierungsrat kann weitere Anmerkungstatbestände gemäss Art.
+129 Abs. 3 der Grundbuchverordnung 17) erlassen. Er erstellt diesfalls eine
+Liste mit sämtlichen Anmerkungstatbeständen und teilt sie dem Bund mit.
+Art. 168i *
+
+Öffentliches Bereinigungsverfahren
 
 1
 
-Pläne und die übrigen Bestandteile eines Vermessungswerkes bedürfen,
-um die Eigenschaften von öffentlichen Urkunden mit amtlicher Glaubwürdigkeit zu erhalten, der öffentlichen Auflage. Das bezügliche Verfahren
-wird auf dem Verordnungswege geregelt.
-Art. 177
+Für die Anordnung des öffentlichen Bereinigungsverfahrens (976c) ist
+der Regierungsrat zuständig.
+2
 
-Ausführungsverordnung
+Die Kosten des öffentlichen Bereinigungsverfahrens gehen zulasten des
+Kantons.
+3
+
+Die Einzelheiten und das Verfahren werden vom Regierungsrat in Ausführungsbestimmungen geregelt. Er kann die Bereinigung weiter erleichtern oder vom Bundesrecht abweichende Vorschriften erlassen.
+16)
+17)
+
+SR 211.432.1
+SR 211.432.1
+31
+
+210.1
+Art. 168k * Ergänzende Bestimmungen zum Grundbuchwesen
+1
+
+Der Kantonsrat regelt die Grundbuchgebühren durch Verordnung.
+
+2
+
+Der Regierungsrat regelt die Führung des Grundbuches in Ausführungsbestimmungen.
+Art. 168l *
+
+Grundbuchbereinigung
 
 1
 
-Alles weitere über das bei der Aufnahme des Liegenschaftsverzeichnisses und bei Bereinigung der Grunddienstbarkeiten zu beobachtende Verfahren, sowie über die Gebühren wird durch eine vom Kantonsrate auf
-Vorlage des Regierungsrates zu erlassende Verordnung festgesetzt.
+Die Anlage, die Inkraftsetzung und die Führung des Grundbuches erfolgt
+von Gemeinde zu Gemeinde.
+2
+
+Die Grundbuchbereinigung erfolgt nach Anordnung und unter Aufsicht
+des Regierungsrates.
+3
+
+Der Kantonsrat erlässt die für die Bereinigung der dinglichen Rechte und
+die Einführung des Grundbuches erforderlichen Vorschriften durch Verordnung.
+2.7.2. Grundbuchbereinigung18)
+Art. 169 *
+
+…
+
+Art. 170 *
+
+…
+
+Art. 171 *
+
+…
+
+Art. 172 *
+
+…
+
+Art. 173 *
+
+…
+
+Art. 174 *
+
+…
+
+Art. 175 *
+
+…
+
+Art. 176 *
+
+…
+
+18)
+
+32
+
+Vgl. Bereinigungsverordnung vom 6. September 1985 (GDB 213.51)
+
+210.1
+Art. 177 *
+
+…
+
 3. Ausführungs- und Übergangsbestimmungen
 Art. 178 *
 
@@ -1659,15 +1774,43 @@ Vollziehung einer Auflage
 
 Die Klage auf Vollziehung einer Auflage (59, 273h der Anwendungs- und
 Einführungsbestimmungen) wird von derjenigen Behörde erhoben, welche das in Frage kommende öffentliche Interesse zu vertreten hat.
+Art. 181a * Kantonales Grundbuch
+1
+
+Bis zur Einführung des eidgenössischen Grundbuches kommt die
+Grundbuchwirkung im Sinne von Art. 48 SchlT ZGB 19) in Bezug auf Begründung, Abänderung oder Löschung der dinglichen Rechte an Grundstücken der Eintragung in das altrechtliche Grundbuch zu.
+2
+
+Die Bestimmungen der Grundbuchverordnung20), insbesondere die Vorschriften über das Tagebuch, sind sinngemäss anwendbar.
 Art. 182 *
 
 …
 
+Art. 182a * Übergangsbestimmung zu Art. 168a
+1
+
+Solange die notwendigen Massnahmen zur Bildung eines einzigen
+Grundbuchkreises noch nicht abgeschlossen sind, bildet der Kanton Obwalden weiterhin zwei Grundbuchkreise. Zum ersten Kreis gehören die
+Einwohnergemeinden Sarnen, Kerns, Sachseln, Alpnach, Giswil und
+Lungern. Den zweiten Kreis bildet die Einwohnergemeinde Engelberg.
+
+19)
+20)
+
+SR 220
+SR 211.432.1
+33
+
+210.1
+2
+
+Der Regierungsrat ist, unter Vorbehalt der Finanzkompetenzen des
+Kantonsrates, ermächtigt, sämtliche notwendigen Massnahmen für die
+Vereinigung der beiden Grundbuchkreise zu einem einzigen Grundbuchkreis zu ergreifen.
 Art. 183
+1
 
 Inkrafttreten, Aufhebung widersprechender Erlasse, Bekanntmachung und Vollziehung
-
-1
 
 Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
@@ -1679,15 +1822,12 @@ dadurch aufgehoben.
 
 Der Regierungsrat ist mit der Bekanntmachung und Vollziehung dieses
 Gesetzes beauftragt.
-31
-
-210.1
 4
 
 Es liegt ihm ob, dafür zu sorgen, dass die schon vor dem Inkrafttreten
 dieses Gesetzes zu treffenden Wahlen und Anordnungen rechtzeitig erfolgen.
 
-32
+34
 
 210.1
 Informationen zum Erlass
@@ -1728,7 +1868,7 @@ Kraft seit 15. Februar 1997 (OGS 1997, 30),
 1999, 103),
 - das Wasserbaugesetz vom 31. Mai 2001, in Kraft seit 1. Januar 2002
 (OGS 2001, 82),
-33
+35
 
 210.1
 - das Gesetz über die amtliche Schätzung der Grundstücke und das
@@ -1752,9 +1892,12 @@ Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
 vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
 und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-und 44)
+und 44),
+- Nachtrag vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen
+Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft
+seit 1. Juni 2017 (OGS 2017, 26)
 
-34
+36
 
 210.1
 
@@ -1963,7 +2106,7 @@ OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
-35
+37
 
 210.1
 
@@ -2187,7 +2330,7 @@ OGS 2006, 69
 OGS 2006, 69
 OGS 2006, 69
 
-36
+38
 
 210.1
 
@@ -2410,7 +2553,7 @@ OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
 OGS 2012, 29
-37
+39
 
 210.1
 
@@ -2446,6 +2589,25 @@ Fundstelle
 04.12.2014
 19.05.2016
 19.05.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 
 01.01.2013
 01.01.2013
@@ -2469,6 +2631,25 @@ Fundstelle
 01.03.2015
 01.01.2017
 01.01.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Art. 64
 Art. 65
@@ -2492,6 +2673,25 @@ Art. 89 Abs. 5
 Art. 89 Abs. 6
 Art. 27 Abs. 2
 Art. 29 Abs. 1a
+Art. 163
+Art. 164
+Art. 165
+Art. 166
+Art. 167
+Art. 168
+Art. 168a
+Art. 168b
+Art. 168c
+Art. 168d
+Art. 168e
+Art. 168f
+Art. 168g
+Art. 168h
+Art. 168i
+Art. 168k
+Art. 168l
+Art. 169
+Art. 170
 
 totalrevidiert
 totalrevidiert
@@ -2515,6 +2715,25 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 OGS 2012, 29
 OGS 2012, 29
@@ -2538,8 +2757,91 @@ OGS 2014, 52
 OGS 2014, 52
 OGS 2016, 35
 OGS 2016, 35
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
 
-38
+40
+
+210.1
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+Art. 171
+Art. 172
+Art. 173
+Art. 174
+Art. 175
+Art. 176
+Art. 177
+Art. 181a
+Art. 182a
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+
+41
 
 210.1
 
@@ -2748,7 +3050,8 @@ OGS 1989, 27
 OGS 1989, 27
 OGS 1989, 27
 OGS 1989, 27
-39
+
+42
 
 210.1
 
@@ -2971,8 +3274,7 @@ OGS 1974, 87
 OGS 1989, 27
 OGS 2012, 29
 OGS 2010, 33
-
-40
+43
 
 210.1
 
@@ -3195,7 +3497,8 @@ OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
 OGS 1986, 117
-41
+
+44
 
 210.1
 
@@ -3219,18 +3522,37 @@ Art. 160
 Art. 161
 Art. 163
 Art. 163
+Art. 163
 Art. 163 Abs. 1
 Art. 163 Abs. 2
 Art. 163 Abs. 3
 Art. 163 Abs. 4
 Art. 164
+Art. 164
+Art. 165
+Art. 166
+Art. 167
+Art. 168
 Art. 168 Abs. 1
+Art. 168a
+Art. 168b
+Art. 168c
+Art. 168d
+Art. 168e
+Art. 168f
+Art. 168g
+Art. 168h
+Art. 168i
+Art. 168k
+Art. 168l
+Art. 169
+Art. 170
+Art. 171
+Art. 172
+Art. 173
+Art. 174
 Art. 174
 Art. 175
-Art. 178
-Art. 179
-Art. 180
-Art. 182
 
 08.06.1986
 08.06.1986
@@ -3242,18 +3564,37 @@ Art. 182
 08.06.1986
 24.05.1964
 15.03.2007
+01.12.2016
 15.03.2007
 15.03.2007
 15.03.2007
 15.03.2007
 24.05.1964
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 04.03.1973
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
+01.12.2016
 26.04.1914
+01.12.2016
 21.05.2010
-08.06.1986
-15.03.2007
-15.03.2007
-26.10.2006
 
 01.01.1989
 01.01.1989
@@ -3265,18 +3606,37 @@ Art. 182
 01.01.1989
 24.05.1964
 01.08.2007
+01.06.2017
 01.08.2007
 01.08.2007
 01.08.2007
 01.08.2007
 24.05.1964
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 01.01.1974
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 26.04.1914
+01.06.2017
 01.01.2011
-01.01.1989
-01.08.2007
-01.08.2007
-01.01.2007
 
 aufgehoben
 aufgehoben
@@ -3288,18 +3648,37 @@ aufgehoben
 aufgehoben
 totalrevidiert
 Titel geändert
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
 geändert
 totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
+aufgehoben
 totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 OGS 1986, 117
 OGS 1986, 117
@@ -3311,17 +3690,99 @@ OGS 1986, 117
 OGS 1986, 117
 OGS 1966, 46
 OGS 2007, 13
+OGS 2016, 79
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 OGS 2007, 13
 OGS 1966, 46
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
 OGS 1973, 5
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
 OGS 1922, 36
+OGS 2016, 79
 OGS 2010, 33
+45
+
+210.1
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 175
+Art. 176
+Art. 177
+Art. 178
+Art. 179
+Art. 180
+Art. 181a
+Art. 182
+Art. 182a
+
+01.12.2016
+01.12.2016
+01.12.2016
+08.06.1986
+15.03.2007
+15.03.2007
+01.12.2016
+26.10.2006
+01.12.2016
+
+01.06.2017
+01.06.2017
+01.06.2017
+01.01.1989
+01.08.2007
+01.08.2007
+01.06.2017
+01.01.2007
+01.06.2017
+
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+
+OGS 2016, 79
+OGS 2016, 79
+OGS 2016, 79
 OGS 1986, 117
 OGS 2007, 13
 OGS 2007, 13
+OGS 2016, 79
 OGS 2006, 69
+OGS 2016, 79
 
-42
+46
