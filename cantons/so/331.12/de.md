@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2014-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/331.12/versions/4324/show_as_json"
+version: "2017-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/331.12/versions/4677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Justizvollzug
 
 (Justizvollzugsverordnung; JUVV)
 
-Vom 24.03.2014 (Stand 01.07.2014)
+Vom 24.03.2014 (Stand 01.06.2017)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -49,7 +49,8 @@ beschliesst:
 - c) erteilt Bewilligungen an private Vollzugseinrichtungen;
 - d) ordnet Zwangsbehandlungen an;
 - e) schliesst Vereinbarungen über medizinische und seelsorgerische Leistungen ab;
-- f) erlässt das Pflichtenheft für die Kommissionen des Justizvollzugs.
+- f)\* erlässt das Pflichtenheft für die Kommissionen des Justizvollzugs;
+- g)\* trifft die Anordnungen im Zusammenhang mit dem Vollzug von strafrechtlichen Landesverweisungen.
 
 ###### § 4 Amt für Justizvollzug (AJUV)
 
@@ -64,7 +65,8 @@ beschliesst:
 - g) es koordiniert den Vollzug;
 - h) es ordnet Sicherheitshaft nach Artikel 440 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^6] an;
 - i) es ordnet Disziplinarsanktionen an;
-- j) es ordnet visuelle Überwachungen in den ordentlichen Zellen an.
+- j)\* es ordnet visuelle Überwachungen in den ordentlichen Zellen an;
+- k)\* es entscheidet über die Kostenübernahme gemäss § 32 und die Kostenbeteiligung bei besonderen Vollzugsformen gemäss § 33.
 
 <sup>2</sup> Das AJUV erlässt Weisungen, insbesondere über die Detailorganisation des Amtes.
 
@@ -118,6 +120,10 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat wählt 7 bis 9 Personen als Mitglieder der beratenden Fachkommission Justizvollzug.
 
 <sup>2</sup> Die Aufgaben der Fachkommission werden in einem Pflichtenheft geregelt.
+
+###### § 10<sup>bis</sup>\* Migrationsbehörde
+
+<sup>1</sup> Die Migrationsbehörde vollzieht die strafrechtlichen Landesverweisungen.
 
 # 3. Vollzugseinrichtungen
 
@@ -267,9 +273,19 @@ beschliesst:
 
 <sup>2</sup> Die Strafbehörden übermitteln der Abteilung Straf- und Massnahmenvollzug unaufgefordert die nicht rechtskräftigen Strafurteile, wenn die Freiheitsstrafe oder freiheitsentziehende Massnahme vorzeitig vollzogen werden soll.
 
+###### § 29<sup>bis</sup>\* Übermittlung von Entscheiden betreffend Ausländer und Ausländerinnen
+
+<sup>1</sup> Die Migrationsbehörde übermittelt den Justizvollzugsbehörden unaufgefordert die Entscheide, die im Zusammenhang mit dem Vollzug einer strafrechtlichen Landesverweisung gefällt werden, sowie die Entscheide betreffend Wegweisung von Ausländerinnen und Ausländern, sofern der Vollzug der Wegweisung mit dem Justizvollzug koordiniert werden muss.
+
 ###### § 30 Information der Sozialversicherungen
 
 <sup>1</sup> Die Justizvollzugsbehörden informieren die Sozialversicherer über den Aufenthalt von Gefangenen in einer Vollzugseinrichtung, wenn der Aufenthalt in der Vollzugseinrichtung auf die Sozialversicherungsleistungen Einfluss hat.
+
+###### § 30<sup>bis</sup>\* Information der Migrationsbehörde
+
+<sup>1</sup> Die Justizvollzugsbehörden übermitteln der Migrationsbehörde unaufgefordert die Vollzugsaufträge betreffend Ausländer und Ausländerinnen sowie die Entscheide über die bedingte oder definitive Entlassung von Ausländerinnen und Ausländern aus dem Justizvollzug.
+
+<sup>2</sup> Die Justizvollzugsbehörden setzen die Migrationsbehörde über den Beginn von Freiheitsentzügen von Ausländerinnen und Ausländern sowie frühzeitig über deren voraussichtliche Beendigung in Kenntnis.
 
 # 7. Kosten des Justizvollzugs
 
@@ -312,12 +328,26 @@ GS 2014, 8
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.03.2014 | 01.07.2014 | Erlass | Erstfassung | GS 2014, 8 |
+| 21.03.2017 | 01.06.2017 | § 3 Abs. 1, f) | geändert | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 3 Abs. 1, g) | eingefügt | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 4 Abs. 1, j) | geändert | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 4 Abs. 1, k) | eingefügt | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 10<sup>bis</sup> | eingefügt | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 29<sup>bis</sup> | eingefügt | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 30<sup>bis</sup> | eingefügt | GS 2017, 11 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.03.2014 | 01.07.2014 | Erstfassung | GS 2014, 8 |
+| § 3 Abs. 1, f) | 21.03.2017 | 01.06.2017 | geändert | GS 2017, 11 |
+| § 3 Abs. 1, g) | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
+| § 4 Abs. 1, j) | 21.03.2017 | 01.06.2017 | geändert | GS 2017, 11 |
+| § 4 Abs. 1, k) | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
+| § 10<sup>bis</sup> | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
+| § 29<sup>bis</sup> | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
+| § 30<sup>bis</sup> | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 331.11.
