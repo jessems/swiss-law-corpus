@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "rm"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/42608/rm"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/245038/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.350
 
 Ordinaziun davart il diever da chauns da chatscha
-dals 20-01-2004 (versiun dals 01-01-2015)
+dals 20-01-2004 (versiun dals 01-06-2017)
 
 sa basond sin l'art. 14 al. 2 da la lescha chantunala da chatscha dals 4 da zercladur
 19891)
@@ -103,21 +103,19 @@ mintgamai per in onn.
 Art. 7
 2. premissas
 1
-La permissiun vegn concedida, sche la manadra u il manader dal chaun:
-a)
-lavura sco guardiaselvaschina ubain sco survegliadra u survegliader da
-chatscha tar il chantun u è autorisà da retrair la patenta da chatscha sco
-chatschadra u chatschader en il chantun;
+La permissiun po vegnir concedida, sche la manadra u il manader dal chaun: *
+a) * lavura sco guardiaselvaschina tar il chantun u è autorisada u autorisà da retrair
+la patenta da chatscha sco chatschadra u chatschader en il chantun;
 b)
 ha in chaun ch'ha reussì l'examen per chauns da sang en il chantun;
+c)
+sa metta a disposiziun per far la tschertga posteriura per terzas persunas;
 2
 
 740.350
-c)
 d)
 e)
 
-sa metta a disposiziun per far la tschertga posteriura per terzas persunas;
 ha fatg in'assicuranza da responsabladad ch'è valaivla per la chatscha;
 ha terminà cun success ina scolaziun tenor il reglament dal club grischun da
 chauns da sang; e
@@ -159,8 +157,8 @@ vertents e ch'èn vegnids emess da la cumissiun tecnica per ils chauns da chatsc
 la societad cinologica svizra e dal club svizzer da chauns da sang.
 2
 Sche la manadra u il manader dal chaun reussescha l'examen, survegn ella u el in
-attest correspundent da l'uffizi. Quest attest vala 4 onns. Suenter la scadenza da quest
-termin sto l'examen vegnir repetì ed absolvì anc ina giada cun success. *
+attest correspundent da l'uffizi. Quest attest vala 4 onns. Suenter la scadenza da
+quest termin sto l'examen vegnir repetì ed absolvì anc ina giada cun success. *
 3
 Sche la manadra u il manader dal chaun na reussescha betg l'examen a chaschun da
 l'emprima repetiziun, la u al po l'uffizi conceder ina permissiun excepziunala ch'è
@@ -171,6 +169,7 @@ Indemnisaziun
 Il chantun po pajar ina indemnisaziun al CGCS per la scolaziun da las manadras e
 dals manaders dals chauns da sang e per la realisaziun dals examens dals chauns da
 sang.
+
 3
 
 740.350
@@ -185,15 +184,14 @@ vehichels a motor sco er apparats da func e natels per la tschertga posteriura.
 2
 A la tschertga posteriura dastga vegnir sajettà mo l'animal blessà. La tschertga
 posteriura en asils da selvaschina dastga avair lieu mo en accumpagnament u cun il
-consentiment preliminar d'ina u d'in guardiaselvaschina ubain d'ina survegliadra u
-d'in survegliader da chatscha.
+consentiment preliminar d'ina u d'in guardiaselvaschina. *
 Art. 13
 2. protocol da las tschertgas posteriuras
 1
 La manadra u il manader dal chaun da sang sto menziunar mintga acziun en il
 protocol da las tschertgas posteriuras. Quest protocol sto vegnir consegnà a la u al
-guardiaselvaschina ubain a la survegliadra u al survegliader da chatscha cumpetent
-entaifer la data fixada en las prescripziuns da chatscha.
+guardiaselvaschina cumpetent entaifer la data fixada en las prescripziuns da
+chatscha. *
 
 3. Chauns da chatscha per la chatscha bassa e per la chatscha
 d'utschels d'aua
@@ -221,16 +219,15 @@ l'examen en il chantun.
 En cas da dubi relascha l'uffizi – sin dumonda da la persuna pertutgada – ina
 disposiziun davart l'existenza da las premissas per la permissiun (disposiziun da
 constataziun).
-
-4
-
-740.350
 Art. 16
 3. restricziuns
 1
 La possessura u il possessur d'ina patenta da chatscha bassa na dastga betg ir a
 chatscha bassa u a chatscha d'utschels d'aua a medem temp cun dapli che cun 2
 chauns da chatscha.
+4
+
+740.350
 Art. 17
 Examens per la chatscha d'utschels d'aua
 1
@@ -252,14 +249,14 @@ Art. 18 *
 Art. 19
 Aboliziun dal dretg vertent
 1
-L'ordinaziun davart il diever da chauns da chatscha dals 19 da mars 1990 1) vegn
+L'ordinaziun davart il diever da chauns da chatscha dals 19 da mars 1990 2) vegn
 abolida.
 Art. 20
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur ils 15 da favrer 2004.
 
-1)
+2)
 
 CUL 1990, 2283; CUL 1996, 3771; CUL 1998, 4292
 
@@ -279,6 +276,10 @@ Conclus
 16-03-2010
 18-11-2014
 18-11-2014
+28-02-2017
+28-02-2017
+28-02-2017
+28-02-2017
 
 6
 
@@ -293,6 +294,10 @@ Entrada en vigur
 01-04-2010
 01-01-2015
 01-01-2015
+01-06-2017
+01-06-2017
+01-06-2017
+01-06-2017
 
 Element
 relasch
@@ -305,6 +310,10 @@ Art. 10 al. 2
 Art. 10 al. 3
 Art. 1a
 Art. 4
+Art. 7 al. 1
+Art. 7 al. 1, a)
+Art. 12 al. 2
+Art. 13 al. 1
 
 Modificaziun
 emprima versiun
@@ -317,10 +326,18 @@ midada
 midada
 integraziun
 aboliziun
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2014-030
 2014-030
+2017-007
+2017-007
+2017-007
+2017-007
 
 740.350
 
@@ -331,8 +348,12 @@ Art. 1 al. 1
 Art. 1a
 Art. 4
 Art. 5
+Art. 7 al. 1
+Art. 7 al. 1, a)
 Art. 10 al. 2
 Art. 10 al. 3
+Art. 12 al. 2
+Art. 13 al. 1
 Art. 17 al. 2
 Art. 17 al. 3
 Art. 18
@@ -343,8 +364,12 @@ Conclus
 18-11-2014
 18-11-2014
 16-03-2010
+28-02-2017
+28-02-2017
 16-03-2010
 16-03-2010
+28-02-2017
+28-02-2017
 27-03-2007
 27-03-2007
 07-11-2006
@@ -355,8 +380,12 @@ Entrada en vigur
 01-01-2015
 01-01-2015
 01-04-2010
+01-06-2017
+01-06-2017
 01-04-2010
 01-04-2010
+01-06-2017
+01-06-2017
 01-06-2007
 01-06-2007
 01-01-2007
@@ -370,12 +399,20 @@ revisiun totala
 midada
 midada
 midada
+midada
+midada
+midada
+midada
 integraziun
 aboliziun
 
 Publicaziun en la CUL
 2014-030
 2014-030
+2017-007
+2017-007
+2017-007
+2017-007
 -
 
 7
