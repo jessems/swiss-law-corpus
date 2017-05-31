@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.21"
 title: "Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/132002/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/132005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ invalide Menschen anbieten.
 Schweizerischen Obligationenrecht abgeschlossen. Die Beschäftigten
 arbeiten nach geregelten Arbeitszeiten und werden gemäss ihrer Leistung entlöhnt.
 
-1. 1. 16 - 91
+1. 7. 17 - 97
 
 1
 
@@ -136,7 +136,7 @@ ten mindestens Fr. 50 000 betragen. Bei Investitionsprojekten unter a. Genehmigu
 Fr. 50 000 sind die entsprechenden Richtlinien des Kantonalen Sozialamtes zu beachten.
 2 Bei genehmigungspflichtigen Bauvorhaben erstellt die Baudirektion zuhanden des Kantonalen Sozialamtes ein bauliches Gutachten.
 
-1. 1. 16 - 91
+1. 7. 17 - 97
 
 3
 
@@ -215,7 +215,7 @@ Person und Jahr,
 c. die Höhe des Selbstbehalts und den Grenzbetrag pro Fahrt gemäss
 § 16 d lit. b und c,
 d. den Kostenanteil an ProMobil gemäss § 22 b Abs. 4 IEG.
-1. 1. 16 - 91
+1. 7. 17 - 97
 
 5
 
@@ -263,13 +263,13 @@ IEV
 
 855.21
 
-§ 16 d.6 Der Anteil an den Kosten der Transportdienstleistung, Beteiligung der
+§ 16 d.9 Der Anteil an den Kosten der Transportdienstleistung, Beteiligung der
 den die anspruchsberechtigte Person selbst tragen muss, setzt sich zu- anspruchsberechtigten
 sammen aus
 Person an den
 a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwach- Kosten
-sene für 1–2 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
-b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese
+sene für höchstens 4 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
+b. einem Selbstbehalt von höchstens 25% der Kosten, soweit diese
 unter dem vereinbarten Grenzbetrag liegen,
 c. den Kosten, soweit sie den Grenzbetrag übersteigen.
 § 16 e.6 Beitragsberechtigt sind Freizeitfahrten von mobilitäts- Beitragsbehinderten Personen, soweit die Transportdienstleistungen unter Be- berechtigte
@@ -292,12 +292,15 @@ ten und gemäss § 22 b Abs. 5 IEG um Subventionen ersuchen, gelten Anbieter
 die Voraussetzungen von § 16 f Abs. 1 lit. a–c sinngemäss.
 2 Das Kantonale Sozialamt regelt das Nähere in Leistungsvereinbarungen.
 
-Übergangsbestimmung zur Änderung vom 1. Juli 2015 (OS 70, 318)
-Die Anpassung der heutigen Leistungsabgeltungen an § 11a erfolgt
-in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar
-2018.
+F. Übergangsbestimmung7
+§ 17. Hat eine Einrichtung nach bisherigem Recht Betriebsbei- Übergangsträge von Bund und Kanton erhalten, werden diese bei gleichbleiben- bestimmung
+(§ 24 IEG)
+den Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
+§ 18. Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-1. 1. 16 - 91
+1. 7. 17 - 97
+
+Inkrafttreten
 
 7
 
@@ -305,14 +308,10 @@ in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar
 
 IEV
 
-F. Übergangsbestimmung7
-Übergangsbestimmung
-(§ 24 IEG)
-
-§ 17. Hat eine Einrichtung nach bisherigem Recht Betriebsbeiträge von Bund und Kanton erhalten, werden diese bei gleichbleibenden Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
-§ 18. Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-Inkrafttreten
+Übergangsbestimmung zur Änderung vom 1. Juli 2015 (OS 70, 318)
+Die Anpassung der heutigen Leistungsabgeltungen an § 11a erfolgt
+in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar
+2018.
 
 1
 
@@ -328,6 +327,8 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 8 Eingefügt durch RRB vom 1. Juli 2015 (OS 70, 318; ABl 2015-07-10). In Kraft
 seit 1. Januar 2016.
+9 Fassung gemäss RRB vom 7. Juni 2016 (OS 72, 367; ABl 2016-06-24). In Kraft
+seit 1. Juni 2017.
 2
 
 8
