@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.330"
 title: "Kantonale Steinwildverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42578/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/245120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8013"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.330
 
 Kantonale Steinwildverordnung (KStV)
-Vom 27. März 2007 (Stand 1. Januar 2010)
+Vom 27. März 2007 (Stand 1. Juni 2017)
 
 Gestützt auf Art. 21c und Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -43,11 +43,10 @@ Das Amt für Jagd und Fischerei kann Steinwild einfangen und umsiedeln.
 Art. 2
 Bestandeserhebung und Abschussplanung
 1
-Das Amt für Jagd und Fischerei erhebt die Bestände in den einzelnen Kolonien, er stellt die Abschusspläne, führt die Abschusskontrolle und meldet die erforderlichen
+Das Amt für Jagd und Fischerei erhebt die Bestände in den einzelnen Kolonien, erstellt die Abschusspläne, führt die Abschusskontrolle und meldet die erforderlichen
 Angaben den zuständigen Bundesbehörden.
 2
-Das Bau-, Verkehrs- und Forstdepartement unterbreitet die Abschusspläne dem
-Bund zur Genehmigung.
+Das Departement für Infrastruktur, Energie und Mobilität unterbreitet die Abschusspläne dem Bund zur Genehmigung.
 Art. 3
 Schenkung und Verkauf von Steinwild
 1
@@ -113,7 +112,8 @@ Die Anzahl der zur Teilnahme an der Jagd berechtigten Jägerinnen und Jäger ric
 Vorrang haben Jägerinnen und Jäger, welche erstmals an der Steinwildjagd teilnehmen. In zweiter Linie werden Jägerinnen und Jäger berücksichtigt, welche bereits
 einmal oder mehrmals die Steinwildjagd ausgeübt haben.
 3
-Gehen innert Frist mehr Anmeldungen ein als zur Erfüllung des Abschussplanes erforderlich sind, entscheidet das Los.
+Gehen innert Frist mehr Anmeldungen ein als zur Erfüllung des Abschussplanes
+erforderlich sind, entscheidet das Los.
 
 2
 
@@ -127,14 +127,13 @@ Fischerei im Kantonsamtsblatt bezeichneten Patentausgabestellen gelöst werden.
 Art. 9
 Unterlagen
 1
-Beim Lösen des Jagdpatentes sind den Ausgabestellen ein gültiger Personalausweis, das Jagdpatentbüchlein, der Ausweis über die gesetzliche Haftpflichtversiche rung und die Bestätigung über die Teilnahme am Einführungskurs vorzuweisen.
+Beim Lösen des Jagdpatentes sind den Ausgabestellen ein gültiger Personalausweis, das Jagdpatentbüchlein, der Ausweis über die gesetzliche Haftpflichtversicherung und die Bestätigung über die Teilnahme am Einführungskurs vorzuweisen.
 Überdies ist das Formular mit der persönlich unterzeichneten Bestätigung einzureichen, dass:
 a)
-keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes 1)
+keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes2)
 vorliegen;
-b)
-die zur Verwendung vorgesehene Hochjagdwaffe persönlich eingeschossen
-worden ist.
+b) * die zur Verwendung vorgesehene Hochjagdwaffe persönlich eingeschossen
+und die jagdliche Schiesspflicht erfüllt worden ist.
 Art. 10
 Überprüfung der Angaben
 1
@@ -155,13 +154,12 @@ Die Teilnahme am Kurs wird vom Amt für Jagd und Fischerei schriftlich bestätig
 Art. 12
 Jagdzeiten
 1
-Die Steinwildjagd findet im Monat Oktober statt. Sie dauert für jede Jägerin und
-jeden Jäger höchstens 20 Tage.
+Die Steinwildjagd findet in der Zeit vom 1. Oktober bis zum 15. November statt.
+Sie dauert für jede Jägerin und jeden Jäger höchstens 20 Tage. *
 2
-Am Bündner Erntedankfest (dritter Sonntag im Oktober) ist die Ausübung der Jagd
-untersagt.
+…*
 
-1)
+2)
 
 BR 740.000
 
@@ -234,7 +232,7 @@ für Jagd und Fischerei.
 Art. 18
 3. Besondere Bestimmungen
 1
-Seilbahnen und Motorfahrzeuge dürfen für die Fahrt ins Jagdgebiet verwendet wer den.
+Seilbahnen und Motorfahrzeuge dürfen für die Fahrt ins Jagdgebiet verwendet werden.
 2
 Treibjagden sind verboten. Im Übrigen gelten, sofern in dieser Verordnung nichts
 Abweichendes bestimmt wird, für die Ausübung der Steinwildjagd die Bestimmungen der Hochjagd.
@@ -244,13 +242,13 @@ Art. 19
 Aufhebung bisherigen Rechts
 1
 Die kantonale Verordnung über die Regulierung der Steinwildbestände (KVRS)
-vom 21. Juni 19941) wird aufgehoben.
+vom 21. Juni 19943) wird aufgehoben.
 Art. 20
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juni 2007 in Kraft.
 
-1)
+3)
 
 AGS 1994, 3075 und Änderungen AGS 1996, 3780: AGS 1998, 4291 und AGS KA 2003,
 3954
@@ -264,6 +262,9 @@ Beschluss
 27.03.2007
 17.11.2009
 17.11.2009
+28.02.2017
+28.02.2017
+28.02.2017
 
 6
 
@@ -271,19 +272,30 @@ Inkrafttreten
 01.06.2007
 01.01.2010
 01.01.2010
+01.06.2017
+01.06.2017
+01.06.2017
 
 Element
 Erlass
 Art. 6 Abs. 1
 Art. 8
+Art. 9 Abs. 1, b)
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
+geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
--
+2017-006
+2017-006
+2017-006
 
 740.330
 
@@ -292,23 +304,37 @@ Element
 Erlass
 Art. 6 Abs. 1
 Art. 8
+Art. 9 Abs. 1, b)
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 
 Beschluss
 27.03.2007
 17.11.2009
 17.11.2009
+28.02.2017
+28.02.2017
+28.02.2017
 
 Inkrafttreten
 01.06.2007
 01.01.2010
 01.01.2010
+01.06.2017
+01.06.2017
+01.06.2017
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
+geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
--
+2017-006
+2017-006
+2017-006
 
 7
