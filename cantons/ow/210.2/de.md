@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.2"
 title: "Gesetz betreffend Ergänzung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/210.2/versions/708/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/210.2/versions/1217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12684"
 format: "lexwork"
 ---
@@ -13,19 +13,19 @@ format: "lexwork"
 
 Gesetz<br>betreffend Ergänzung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 
-vom 26.04.1914 (Stand 01.01.2011)
+vom 26.04.1914 (Stand 01.06.2017)
 
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 
 in der Absicht:
 
-die Übergriffsrechte der Altgülten, besonders diejenigen, welche geringe oder keine materielle Bedeutung haben, aber doch der Ordnung der Grundbücher und der Errichtung von Gülten des neuen Rechtes hinderlich sind, zu tilgen;
+die Übergriffsrechte der Altgülten, besonders diejenigen, welche geringe oder keine materielle Bedeutung haben, aber doch der Ordnung der Grundbücher hinderlich sind, zu tilgen;
 
 die Zusammenlegung der Altgültposten, welche wegen ihres geringen Betrages einen nicht ihrem wirklichen Werte entsprechenden Verkehrswert besitzen, zu ermöglichen;
 
 in der Absicht ferner, das Servitutsbereinigungsverfahren möglichst zu vereinfachen;
 
-auf Antrag des Kantonsrates,
+auf Antrag des Kantonsrates, \*
 
 erlässt folgendes Gesetz:
 
@@ -39,7 +39,7 @@ erlässt folgendes Gesetz:
 
 <sup>3</sup> Soweit die Grundbuchbereinigung schon stattgefunden hat, ohne dass die bestehenden Übergriffe getilgt worden sind, ist das Tilgungsverfahren innert zwei Jahren nach Inkrafttreten dieses Gesetzes nachzuholen.
 
-<sup>4</sup> Sollen Schuldbriefe oder Gülten auf einem Grundstück errichtet werden, das mit Übergriffen von Altgülten belastet ist, so sind diese Übergriffe vor der Ausstellung der Pfandtitel zu tilgen.
+<sup>4</sup> Sollen Schuldbriefe auf einem Grundstück errichtet werden, das mit Übergriffen von Altgülten belastet ist, so sind diese Übergriffe vor der Ausstellung der Pfandtitel zu tilgen. \*
 
 ###### Art. 2
 
@@ -122,7 +122,8 @@ Ursprüngliche Fundstelle: OGS 1922, 36
 geändert durch
 
 - die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
-- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 und 41)
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 und 41),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 OGS 1922, 36
 
@@ -133,12 +134,16 @@ OGS 1922, 36
 | 26.04.1914 | 26.04.1914 | Erlass | Erstfassung | OGS 1922, 36 |
 | 25.11.2008 | 01.01.2009 | Art. 7 Abs. 3 | geändert | OGS 2008, 98 |
 | 21.05.2010 | 01.01.2011 | Art. 7 Abs. 3 | geändert | OGS 2010, 33 |
+| 01.12.2016 | 01.06.2017 | Ingress | geändert | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 1 Abs. 4 | geändert | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.04.1914 | 26.04.1914 | Erstfassung | OGS 1922, 36 |
+| Ingress | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
+| Art. 1 Abs. 4 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 7 Abs. 3 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
 | Art. 7 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 
