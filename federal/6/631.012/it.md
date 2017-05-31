@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170501-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2017)
+del 4 aprile 2007 (Stato 1° giugno 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -778,10 +778,10 @@ peso lordo
 
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), della DGD del 20 ott. 2016
-(RU 2016 3569), del 20 ott. 2016 (RU 2016 3571), del DFF del 28 ott. 2016 (RU 2016
-4031), del 28 ott. 2016 (RU 2016 4033), della DGD dell’11 nov. 2016 (RU 2016 4035),
-del 23 nov. 2016 (RU 2016 4155) e del 21 apr. 2017, in vigore dal 1° mag. 2017 (RU
-2017 2645).
+(RU 2016 3569), del DFF del 28 ott. 2016 (RU 2016 4031), del 28 ott. 2016 (RU 2016
+4033), della DGD dell’11 nov. 2016 (RU 2016 4035), del 23 nov. 2016 (RU 2016 4155),
+del 21 apr. 2017 (RU 2017 2645) e del 24 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017
+3233).
 
 11
 
@@ -2661,12 +2661,12 @@ di prodotti della voce
 in cubi di una lunghezza laterale di
 di tariffa 2103.9000
 circa 2 cm o macinata
-Zucchero cristallizzato, allo stato
 per la fabbricazione
-solido, non lavorato, senza aggiunta
+Zucchero cristallizzato, allo stato
 di mannite, sorbite,
-di aromatizzanti o di coloranti
+solido, non lavorato, senza aggiunta
 dei loro esteri e di acido
+di aromatizzanti o di coloranti
 gluconico
 
 1.—
@@ -2692,13 +2692,10 @@ di aromatizzanti o di coloranti
 
 per la raffinazione
 
-esente
-
-Glucosio, allo stato solido, chimicamente puro o no
+Glucosio, allo stato solido,
+chimicamente puro o no
 
 per usi tecnici
-
-––.60
 
 1702.
 1702.
@@ -2745,6 +2742,10 @@ Sciroppo di glucosio
 Dazio di favore
 Fr. / 100 kg
 peso lordo
+
+esente
+
+1.––
 
 utilizzato come sostanza
 nutritiva per i batteri
@@ -3497,8 +3498,8 @@ a riscaldamento elettrico)
 della voce di tariffa 6301
 o biancheria da letto della
 voce di tariffa 6302
-per utilizzo negli ospedali
 Indumenti in stoffa non tessuta di
+per utilizzo negli ospedali
 polipropilene o polietilene, utilizzabili e nelle cliniche
 una sola volta
 Altri manufatti confezionati in stoffa per utilizzo negli ospedali

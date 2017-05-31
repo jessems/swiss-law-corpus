@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170501-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2017)
+vom 4. April 2007 (Stand am 1. Juni 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -759,10 +759,10 @@ brutto
 
 Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereinigt
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), der OZD vom
-20. Okt. 2016 (AS 2016 3569), vom 20. Okt. 2016 (AS 2016 3571), des EFD vom
-28. Okt. 2016 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom
-11. Nov. 2016 (AS 2016 4035), vom 23. Nov. 2016 (AS 2016 4155) und vom
-21. April 2017, in Kraft seit 1. Mai 2017 (AS 2017 2645).
+20. Okt. 2016 (AS 2016 3569), des EFD vom 28. Okt. 2016 (AS 2016 4031), vom
+28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS 2016 4035), vom
+23. Nov. 2016 (AS 2016 4155), vom 21. April 2017 (AS 2017 2645) und vom
+24. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3233).
 
 631.012
 
@@ -2565,12 +2565,14 @@ Zusatz von Aroma- oder Farbstoffen
 
 zur Raffinierung
 
+frei
+
 Glukose, fest, chemisch rein oder
 nicht
 
 zu technischen Zwecken
 
-––.60
+1.––
 
 Glukosesirup
 
@@ -2587,8 +2589,6 @@ Bemerkung:
 Zollansatz für Waren aus der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA)
 (Freihandelsverordnung 1 vom 18. Juni 200816) und aus anderen Freihandelspartnern (Freihandelsverordnung 2
 vom 27. Juni 199517): Fr. 4.80.
-
-frei
 
 6.––
 
