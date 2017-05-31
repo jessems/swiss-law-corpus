@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/118640/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/118648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Kantonsratsbeschlüsse bis 10. November 2016
-Bereits vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 2. Juli 2015
+Kantonsratsbeschlüsse bis: 1. Juni 2017
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 1. Juni 2017
 
 Amt für Raumplanung
 
@@ -27,7 +27,7 @@ Aabachstrasse 5
 T 041 728 54 80
 info.arp@zg.ch
 
-Stand der Nachführung: 10. November 2016
+Stand der Nachführung: 1. Juni 2017
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -47,7 +47,7 @@ und laufenden Richtplananpassungen.
 Bei den nachgeführten Versionen des Richtplantextes wurde der Einfachheit halber auf die
 ergänzenden Kommentare (im Richtplantext von 2004 weiss hinterlegt) verzichtet und nur die
 verbindlichen Beschlüsse (im Original blau hinterlegt) abgedruckt.
-Heinz Tännler, Baudirektor
+Urs Hürlimann, Baudirektor
 
 Inhalt
 A
@@ -151,7 +151,7 @@ Gebiete für Erholung und Sport
 24
 25
 26
-29
+28
 29
 29
 
@@ -239,10 +239,10 @@ Energie
 45
 45
 45
-45
+46
 47
 47
-47
+48
 48
 
 P
@@ -1453,8 +1453,8 @@ Richtplankarte L 5
 23
 
 L 5.1.2
-Der Kanton führt alle sechs Jahre eine Erfolgskontrolle über die kantonalen Naturschutzgebiete
-durch (Abgrenzung der Gebiete, Artenvielfalt, Verbuschung, Verlandung).
+Der Kanton überprüft in Zusammenarbeit mit dem Bund situativ Zustand und Entwicklung der
+kantonalen Naturschutzgebiete (insbesondere Abgrenzung der Gebiete, Nutzung und Artenvielfalt).
 
 Richtplantext Kap. L 1
 
@@ -1564,10 +1564,8 @@ L4-M5
 20
 21
 22
-23
 
 Hünenberg
-Risch
 Risch
 Risch
 
@@ -1585,25 +1583,34 @@ Lorze Lindencham–Cham
 Zollhus Nord, Strasse Sins–Cham
 Zollhus Süd, Strasse Sins–Hünenberg
 Meisterswil, Bahn
-Langrüti–Abach, Strasse Cham–Rotkreuz, Bahn Zug–
-Luzern
+Langrüti–Aabach, Strasse Cham–Rotkreuz, Bahn
+Zug–Luzern
 Hünenberg Süd (Autobahnbrücke)
 Buonas Seeufer
 Risch–Chilchberg–Breiten
-Stockeri
 
 L4
 N6-O6
 P5
-P6-R6
 
-Nr. Gemeinde
-24 Risch
+Nr.
+
+Gemeinde
 
 Ort
-Dietwil–Honau–Rotkreuz
 
 Planquadrat
+
+23
+24
+
+Risch
+Risch
+
+Stockeri
+Dietwil–Honau–Rotkreuz
+
+P6-R6
 N 3, O 3
 
 L 6.1.2
@@ -1647,20 +1654,20 @@ Landschaftsschongebiete
 L 7.1.1
 Die Landschaftsschongebiete werden festgesetzt. Sie stellen die Erhaltung der wertvollen Landschaften sicher. Die land- und forstwirtschaftliche Nutzung sowie die der Landschaft angepasste
 Erholung sind gewährleistet. Sie nehmen Rücksicht auf die Besonderheiten der Landschaft.
-L 7.1.2
-Die Landschaftsschongebiete überlagern das Landwirtschaftsgebiet und den Wald. Der Kanton
-und die Gemeinden fördern die ökologische Aufwertung, die Vernetzung und den besonderen
-Charakter dieser Gebiete mittels:
 
 Richtplankarte S 1, S 2
 Richtplantext Kap. V 3
 
 Richtplankarte L 7
 
-Richtplantext Kap. L 1, L 5
-
 25
 
+Richtplantext Kap. L 1, L 5
+
+L 7.1.2
+Die Landschaftsschongebiete überlagern das Landwirtschaftsgebiet und den Wald. Der Kanton
+und die Gemeinden fördern die ökologische Aufwertung, die Vernetzung und den besonderen
+Charakter dieser Gebiete mittels:
 a. Erarbeiten und Finanzieren von Landschaftsentwicklungskonzepten (LEK);
 b. Erlass von Landschaftsschutzzonen für besonders zu schützende Landschaften;
 c. Erhalten der Naturobjekte;
@@ -1671,25 +1678,11 @@ Kanton und Gemeinden achten bei der Bewilligung von Bauten und Anlagen auf die l
 Landwirtschaft.
 L 7.2
 
-Glaziallandschaft zwischen Lorzentobel und Sihl mit Höhronenkette ​
-(BLN-Gebiet Nr. 1307)
+BLN-Gebiete
 
 L 7.2.1
-Der Kanton und der Bund zeigen bis 2006 auf:
-a. wie sich das BLN-Gebiet Nr. 1307 bisher entwickelte;
-b. ob und in welcher Weise die Schutzziele zu konkretisieren sind;
-c. welche weitergehenden Massnahmen durch Bund, Kantone und Gemeinden zu treffen sind, um
-das BLN-Gebiet langfristig in seiner Einzigartigkeit zu erhalten.
-L 7.2.2
-Das Pilotprojekt ist in enger Zusammenarbeit mit den Kantonen Zürich und Schwyz sowie den
-Standortgemeinden zu erstellen und wird vom Bund finanziert. Der Kanton ist zuständig für die
-Information der Bevölkerung.
-
-Richtplantext Kap. L 7.1.2
-
-L 7.2.3
-Das Pilotprojekt wird im Kanton Zug nach einer umfassenden Interessenabwägung (Kiesabbau,
-Rekultivierung, Siedlungsentwicklung, Naherholung) mit den aufgezeigten Massnahmen der Landschaftsschongebiete um­ge­setzt.
+Die BLN-Gebiete dienen den Behörden von Kanton und Gemeinden als eine Grundlage für ihre
+planerischen Entscheide. Im Rahmen ihrer Interessenabwägung zeigen sie dies auf.
 L8
 
 Gewässer
@@ -1706,6 +1699,8 @@ Wassertiere.
 L 8.1.2
 Kanton und Gemeinden fördern die Hochwassersicherheit und die ökologische und landschaftliche Aufwertung durch den Unterhalt der Gewässer, mit raumplanerischen Massnahmen und
 durch Renaturierung.
+
+Richtplankarte L 8
 
 26
 
@@ -1735,24 +1730,21 @@ Nübächli
 Edlibach
 Dürrbach
 
-14
-
-Baar
-
-Chlingenbach
-
-20
-
-Baar, Zug
-
 K 11 - L 12
 Q 14 - O 16
 J 15 - L 17
 J 14 - K 14,
 K 15 - M 18
-F 11,
-F 12 - G 11
-G 11 - J 9
+
+Nr.
+14
+
+Gemeinde
+Baar
+
+20
+
+Baar, Zug
 
 29
 30
@@ -1766,6 +1758,9 @@ G 11 - J 9
 40
 41
 42
+
+Vorhaben
+Chlingenbach
 
 Aufwertung neuer Lorzenlauf zwischen Blickensdorf und Letzi
 Hünenberg
@@ -1792,8 +1787,10 @@ Lorze, drei Schwellen vor Höll
 Baar, Unterägeri
 Lorze, Durchlass Kantonsstrasse 381
 
-Richtplankarte L 8
-
+Planquadrat
+F 11,
+F 12 - G 11
+G 11 - J 9
 H2-K3
 M3-J1
 D 1- B 2
@@ -1870,8 +1867,6 @@ J 14 - K 14,
 K 15 - M 18
 G 11 - J 9
 
-27
-
 Priorität 3: Umsetzung bis 2034
 Nr.
 
@@ -1906,6 +1901,8 @@ F 12 - G 11
 H2-K3
 R6
 F 15 - J 18
+
+27
 
 L 8.1.6
 Bei folgenden Vorhaben ist die Fischgängigkeit wiederherzustellen. Sie stehen im Zusammenhang mit Kraftwerkanlagen.
@@ -1945,8 +1942,6 @@ Richtplantext Kap. S 1
 Richtplantext Kap. L 1, L 2
 
 Richtplankarte L 8
-
-28
 
 Öffentliche Gewässer
 
@@ -2014,6 +2009,9 @@ Die Gefahrenhinweiskarte dient als Grundlage für die Beurteilung von Naturgefah
 L 9.1.2
 Der Kanton erstellt in Zusammenarbeit mit den Gemeinden für besonders gefährdete Gebiete
 Gefahrenkarten und Massnahmenpläne und passt diese an geänderte Verhältnisse an.
+
+28
+
 L 9.1.3
 Gemeinden und Kanton berücksichtigen die Gefahrenhinweiskarte, die Ge­fahrenkarten und die
 Massnahmenpläne bei ihren raumwirksamen Planungen sowie bei der Bewilligung von Bauten
@@ -2094,8 +2092,6 @@ Die folgenden kantonalen Schwerpunkte der Erholung werden festgesetzt:
 
 Richtplankarte L 11
 
-29
-
 Nr.
 
 Gemeinde
@@ -2115,7 +2111,6 @@ Planquadrat
 9
 10
 11
-12
 
 Zug
 Zug
@@ -2128,7 +2123,6 @@ Menzingen
 Cham
 Hünenberg
 Neuheim, Baar, Menzingen
-Walchwil
 
 Zugerberg (Vorder-/Hintergeissboden)
 Seeufer
@@ -2141,7 +2135,6 @@ Gubel–Fürschwand
 Seeufer
 Reussbrücke Zollhus
 Lorzentobel–Höll
-Lienisberg
 
 N 12 - P 12
 K 8 - L 10
@@ -2154,6 +2147,19 @@ L 15 - M 16
 J7-K6
 J1-J2
 H 14 - J 13
+
+29
+
+Nr.
+12
+
+Gemeinde
+Walchwil
+
+Bezeichnung
+Lienisberg
+
+Planquadrat
 Q 10 - Q11
 
 L 11.1.2
@@ -2180,10 +2186,6 @@ Richtplantext L 4.4
 Richtplankarte
 Teilkarte L 11.2
 
-30
-
-Kommunale Naherholungsgebiete
-
 L 11.2.1
 Die grobe Abgrenzung der kommunalen Naherholungsgebiete und deren Verknüpfungen werden
 festgesetzt. Diese Gebiete werden grundsätzlich landwirtschaftlich respektive forstlich genutzt.
@@ -2198,8 +2200,11 @@ L 11.2.3
 Die Gemeinden sorgen in ihren Nutzungsplänen und bei konkreten Bau­projekten für die Frei­
 haltung der Verbindungen zwischen den Naherholungsgebieten. Bei Verbindungen zwischen den
 Gemeinden unterstützt sie der Kanton.
-
 L 11.3
+
+Richtplankarte L 11
+
+Kommunale Naherholungsgebiete
 
 Lorzenebene
 
@@ -2207,11 +2212,11 @@ L 11.3.1
 Die Lorzenebene zwischen Baar, Zug und Steinhausen ist die «grüne Lunge» in der Agglomeration Zug. Sie dient der landwirtschaftlichen Produktion von Nahrungsmitteln, den Menschen
 zur Erholung und bietet der Natur die notwendigen Flächen. Diese drei Nutzungen prägen die
 Lor­zen­ebene auch in 30 Jahren.
-
-Richtplankarte L 11
-
 Um dieses Ziel zu erreichen, setzen Kanton und Gemeinden unter Berücksichtigung der Interessen der Grundeigentümerinnen und Grundeigentümer folgende Massnahmen um:
 a. Der Kanton erstellt mit Baar, Zug und Steinhausen für die alte Lorze ein Renaturierungskonzept. In den Siedlungsgebieten ist die Erholungsnutzung vorrangig, ausserhalb der Siedlungsgebiete die naturnahe Aufwertung der alten Lorze. Entlang der alten Lorze ist zu prüfen, ob
+
+30
+
 die heute bestehenden Wege ohne Attraktivitätsverlust zu konzentrieren sind. Die heute den
 Bachlauf begleitenden Zonen für Freihaltung sind in die Überlegungen einzubeziehen.
 b. Die Stadt Zug wertet mit dem Kanton und der Korporation Zug das Gebiet Brüggli für die Erholung auf. Der Campingplatz in seiner heutigen Form (fixe Stellplätze) ist bis spätestens 2022
@@ -3231,6 +3236,14 @@ Richtplankarte E 6
 E 10.1.1
 Die Gemeinden prüfen bei der nächsten Revision der Nutzungsplanung die Begrenzung der
 Einwirkungen von Störfällen. Dazu können sie geeignete raumwirksame Vorschriften erlassen.
+E 10.1.2
+Die Karte mit den Konsultationsgebieten Raumplanung und Störfallvorsorge dient als Grundlage
+für die Beurteilung von Störfallrisiken bei Planungen. Gemeinden, Kanton und Bund berücksichtigen die Karte. Die zuständige Planungsbehörde beurteilt das Risiko. In ihren Interessenabwägungen zieht sie die Stellungnahme der Vollzugsbehörde als eine Grundlage mit ein.
+E 10.1.3
+Im Rahmen von Baugesuchen innerhalb der Konsultationsgebiete trifft die Baubewilligungsbehörde die notwendigen Abklärungen. Sie kann die kantonale Fachstelle einbeziehen.
+
+45
+
 E 11
 
 Abbau Steine und Erden
@@ -3242,9 +3255,6 @@ Planungsgrundsätze
 E 11.1.1
 An der mittel- (2025) und langfristigen (2040) Sicherung der Versorgung des Kantons mit mineralischen Rohstoffen, Steinen und Erden besteht ein kantonales Interesse. Der Kanton geht bis
 2025 von jährlich rund 400 000 m3 Kiesabbauvolumen innerhalb des Kantons Zug aus.
-
-45
-
 E 11.1.2
 Um die natürlichen Ressourcen zu schonen, unterstützt der Kanton die Ver­wendung von Holz
 und Recyclingmaterialien sowie die Wiederverwertung von Aushubmaterial.
@@ -3266,8 +3276,6 @@ Der Kanton scheidet für die grundeigentümerverbindliche Sicherung dieser Abbau
 legt den Zeitraum für den Abbau und die Wiederauffüllung sowie die Massnahmen für die Rekultivierung fest. Rekultivierte Flächen erfüllen nach 5 bis 10 Jahren die Kriterien der Fruchtfolge­
 flächen (FFF).
 E 11.2
-
-Richtplankarte E 11
 
 Richtplankarte E 11
 
@@ -3295,7 +3303,6 @@ Planquadrat
 8
 9
 10
-11
 
 Menzingen
 Menzingen, Neuheim
@@ -3306,7 +3313,6 @@ Neuheim
 Neuheim
 Neuheim
 Menzingen
-Cham
 Cham
 
 Bethlehem
@@ -3319,19 +3325,29 @@ Hintertann Ost
 Hintertann West
 Bethlehem Süd
 Hof Süd
-Äbnetwald West (Abbau max. zu bestehendem
-Feldweg, westlich des Feldweges nur Sichtschutzmassnahmen ohne Bodenveränderungen)
 
 K 14 - K 15
 H 14 - J 14
 F6
 E5-F6
 E 15 - F 15
-G 16
+F 16 - G 16
 G 16
 G 16
 L 15
 F6
+
+Nr.
+11
+
+Gemeinde
+Cham
+
+Standort
+Äbnetwald West (Abbau max. zu bestehendem
+Feldweg, westlich des Feldweges nur Sichtschutzmassnahmen ohne Bodenveränderungen)
+
+Planquadrat
 E5-F6
 
 E 11.2.2
@@ -3352,6 +3368,8 @@ Cham
 Hatwil/Hubletzen
 
 E4-F4
+
+Richtplankarte E 11
 
 Der Kanton nimmt in Zusammenarbeit mit der Standortgemeinde und den betroffenen Grundeigentümern die definitive Abgrenzung vor. Diese legt er dem Kantonsrat im Zeitraum zwischen
 2015 und 2020 zur Festsetzung im Richtplan vor. Der dazugehörige raumplanerische Bericht
@@ -3396,6 +3414,8 @@ Folgende Bauten und Anlagen werden in den Richtplan aufgenommen:
 
 Richtplankarte E 13
 
+47
+
 Nr.
 
 Gemeinde
@@ -3427,9 +3447,6 @@ Planungsgrundsatz
 E 14.1.1
 Bund, Kanton und Gemeinden unterstützen die gute Versorgung des Kantons mit Infrastruktur für
 die Kommunikation.
-
-47
-
 E 15
 
 Energie
@@ -3465,6 +3482,9 @@ werden, die Leitungen unterirdisch zu führen.
 Dies in folgenden Gebieten:
 a. in und entlang von Siedlungen;
 b. in den kantonalen Landschaftsschongebieten;
+
+48
+
 c. in den BLN-Gebieten.
 E 15.2.2
 Der Bund und die Leitungsbetreiber ziehen den Kanton frühzeitig in die Planung und Evaluation
@@ -3473,9 +3493,6 @@ Zukunftsweisende Technologien sind anzuwenden.
 E 15.2.3
 Die Gemeinden prüfen ihre unbebauten Bauzonen auf die minimalen Abstände von Hoch­
 spannungsleitungen und Unterwerken und veranlassen Auszonungen, raumplanerische Optimierung oder Verlegungen der Leitungen in enger Zusammenarbeit mit den Leitungsbetreibern.
-
-48
-
 Im Rahmen von Bebauungsplänen oder Arealbebauungen ist der Sorge vor nichtionisierenden
 Strahlen grosses Gewicht beizumessen.
 E 15.2.4
@@ -3536,13 +3553,13 @@ Der Kanton Zug unterstützt keine grossen Einzelanlagen (Gesamthöhe > 25 Meter)
 E 15.4.3
 Kleine Einzelanlagen (Gesamthöhe < 25 Meter) benötigen keinen Eintrag im Richtplan. Für
 Anlagen ausserhalb der Bauzone ist im Rahmen des Baubewilligungsverfahrens eine Interessenabwägung zwischen folgenden Interessen durchzuführen:
+
+49
+
 a. Eingliederung in die Landschaft;
 b. Auswirkungen auf Mensch und Umwelt;
 c. Windpotential und Einspeisemöglichkeiten.
 Mit einer optimalen Wahl des kleinräumigen Standortes sind allfällige Auswirkungen zu minimieren.
-
-49
-
 E 15.5 Gasleitungen
 E 15.5.1
 Bei Rohrleitungen mit einem Betriebsdruck ab 5‑bar zieht die Bewilligungs­behörde (Bund) den
