@@ -4,25 +4,24 @@ sr: "531.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/724"
 title: "Ordonnance du 4 novembre 2009 sur les interventions et les tâches des entreprises de transport titulaires d'une concession dans des situations particulières ou extraordinaires"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20160701-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/724/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-724-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur les interventions et les tâches des entreprises
-de transport titulaires d’une concession
-dans des situations particulières ou extraordinaires
-
 531.40
-
-du 4 novembre 2009 (Etat le 1er juillet 2016)
+Ordonnance
+sur les interventions et les tâches des entreprises de
+transport titulaires d’une concession dans des situations
+particulières ou extraordinaires
+du 4 novembre 2009 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 6, al. 2, de la loi du 25 septembre 2015 sur le transport de marchandises1,
-vu l’art. 41 de la loi du 20 mars 2009 sur le transport de voyageurs2,
-vu l’art. 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer3
-vu l’art. 22 de la loi du 8 octobre 1982 sur l’approvisionnement du pays4,5
+vu l’art. 41 de la loi du 20 mars 2009 sur le transport de voyageurs1,
+vu l’art. 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer2,
+vu l’art. 6 de la loi du 25 septembre 2015 sur le transport de marchandises3,
+vu les art. 27 et 57, al. 1, de la loi du 17 juin 2016 sur l’approvisionnement
+du pays4,5
 arrête:
 
 Art. 1
@@ -53,19 +52,18 @@ extraordinaires
 1 Les entreprises de transport visées à l’art. 2 sont tenues de prendre des mesures
 
 préparatoires leur permettant, lors de situations particulières ou extraordinaires,
-d’effectuer en priorité les transports relevant de la coopération nationale en matière
 RO 2009 5937
 1
-RS 742.41
-2
 RS 745.1
-3
+2
 RS 742.101
+3
+RS 742.41
 4
 RS 531
 5
-Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 25 mai 2016 sur le transport des
-marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+Nouvelle teneur selon le ch. I 3 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 3179).
 6
 Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 25 mai 2016 sur le transport des
 marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
@@ -76,6 +74,7 @@ marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
 
 Approvisionnement économique
 
+d’effectuer en priorité les transports relevant de la coopération nationale en matière
 de sécurité avec les moyens disponibles tout en maintenant les autres prestations de
 transport dans la mesure du possible.
 2 Les
@@ -157,18 +156,18 @@ civile.
 
 5 Les transports militaires concernent:
 
-2
-
 a.
 
+2
+
 les militaires et les unités complètes;
+
+Interventions et tâches des entreprises de transport au bénéfice
+d’une concession dans des situations particulières ou extraordinaires. O
 
 b.
 
 les prisonniers de guerre et les internés;
-
-Interventions et tâches des entreprises de transport au bénéfice
-d’une concession dans des situations particulières ou extraordinaires. O
 
 c.
 
