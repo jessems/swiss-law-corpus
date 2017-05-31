@@ -5,324 +5,171 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/812_812_812"
 title: "Ordinanza del 7 maggio 1986 sull'assicurazione federale dei trasporti contro i rischi di guerra (OARG)"
 short: "OARG"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/812_812_812/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-812_812_812-20030801-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/812_812_812/20170601/it/xml/fedlex-data-admin-ch-eli-cc-1986-812_812_812-20170601-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’assicurazione federale dei trasporti
-contro i rischi di guerra
-
 531.711
+
+Ordinanza <br>sull’assicurazione federale dei trasporti <br>contro i rischi di guerra
 
 (OARG)
-del 7 maggio 1986 (Stato 22 luglio 2003)
+
+del 7 maggio 1986 (Stato 1° giugno 2017) (Stato 1° giugno 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 22 capoverso 2 della legge dell’8 ottobre 19821
-sull’approvvigionamento del Paese (LAP),
+
+visti gli articoli 39 capoverso 3 e 57 capoverso 1 della legge del 17 giugno 2016[^1] sull’approvvigionamento del Paese (LAP),[^2]
+
 ordina:
 
-Sezione 1: Principio
-Art. 1
-La Confederazione gestisce un’assicurazione federale dei trasporti contro i rischi di
-guerra (ARG). Essa può offrire l’assicurazione o la riassicurazione (qui di seguito:
-copertura) secondo i principi in uso nelle assicurazioni private, segnatamente contro
-pagamento di un premio proporzionato al rischio.
+# Sezione 1: Principio
 
-Sezione 2: Copertura generale
-Art. 2
+###### Art. 1
 
-Tenore
+La Confederazione gestisce un’assicurazione federale dei trasporti contro i rischi di guerra (ARG). Essa può offrire l’assicurazione o la riassicurazione (qui di seguito: copertura) secondo i principi in uso nelle assicurazioni private, segnatamente contro pagamento di un premio proporzionato al rischio.
 
-Se la Svizzera è minacciata, direttamente o indirettamente, da un conflitto armato o
-da altri eventi egemonici o se esiste una grave penuria, la Confederazione può
-accordare la copertura per i trasporti di guerra e rischi analoghi, segnatamente per
-gli attentati, i sabotaggi e la pirateria aerea.
-Art. 3
+# Sezione 2: Copertura generale
 
-Eventi assicurati
+###### Art. 2 Tenore
 
-Sono considerati eventi assicurati i danni cagionati dalla perdita, dalla distruzione o
-dal danneggiamento dell’oggetto assicurato determinati da eventi menzionati
-all’articolo 2.
-Art. 4
+Se la Svizzera è minacciata, direttamente o indirettamente, da un conflitto armato o da altri eventi egemonici o se esiste una grave penuria, la Confederazione può accordare la copertura per i trasporti di guerra e rischi analoghi, segnatamente per gli attentati, i sabotaggi e la pirateria aerea.
 
-Concessione della copertura
+###### Art. 3 Eventi assicurati
 
-1 La copertura può essere accordata a condizione che il richiedente provi, in una
+Sono considerati eventi assicurati i danni cagionati dalla perdita, dalla distruzione o dal danneggiamento dell’oggetto assicurato determinati da eventi menzionati all’articolo 2.
 
-domanda motivata, che i trasporti o la messa al sicuro, a titolo preventivo, dei mezzi
-di trasporto in un luogo adeguato sono effettuati nell’interesse dell’approvvigionamento del Paese e che il rischio non può essere coperto altrimenti a condizioni
-ragionevoli.
-RU 1986 812
-1
-RS 531
+###### Art. 4 Concessione della copertura
 
-1
+<sup>1</sup> La copertura può essere accordata a condizione che il richiedente provi, in una domanda motivata, che i trasporti o la messa al sicuro, a titolo preventivo, dei mezzi di trasporto in un luogo adeguato sono effettuati nell’interesse dell’approvvigionamento del Paese e che il rischio non può essere coperto altrimenti a condizioni ragionevoli.
 
-531.711
+<sup>2</sup> Per i contratti di trasporto conclusi dalla Confederazione stessa, la copertura può essere accordata senza che sia necessario provare che non esiste un’altra possibilità di copertura a condizioni ragionevoli.
 
-Difesa economica
+###### Art. 5 Campo d’applicazione (oggetto)
 
-2 Per i contratti di trasporto conclusi dalla Confederazione stessa, la copertura può
-essere accordata senza che sia necessario provare che non esiste un’altra possibilità
-di copertura a condizioni ragionevoli.
+La copertura comprende in particolare i beni e i valori menzionati qui appresso, come pure i mezzi di trasporto seguenti:
 
-Art. 5
+- a. le merci d’importazione, destinate ad essere consumate o trasformate in Svizzera, che sono d’importanza vitale ai sensi dell’articolo 2 LAP;
+- b. le merci d’esportazione, prodotte o lavorate in Svizzera;
+- c. i valori appartenenti a persone domiciliate in Svizzera;
+- d.[^3] i beni d’importanza vitale designati come assicurabili dal settore specializzato Logistica[^4] in ogni caso particolare;
+- e. i mezzi di trasporto, nella misura in cui trasportano merci e valori ai sensi delle lettere a–d oppure persone incaricate di assicurare l’approvvigionamento del Paese;
+- f. i mezzi di trasporto che sono messi preventivamente al sicuro, in un luogo adeguato, nell’interesse dell’approvvigionamento del Paese.
 
-Campo d’applicazione (oggetto)
+###### Art. 6 Campo d’applicazione (tempo e luogo)
 
-La copertura comprende in particolare i beni e i valori menzionati qui appresso,
-come pure i mezzi di trasporto seguenti:
-a.
+<sup>1</sup> Il Consiglio federale determina il momento a partire dal quale può essere accordata la copertura. Questa inizia con l’emanazione della decisione (art. 16).
 
-le merci d’importazione, destinate ad essere consumate o trasformate in
-Svizzera, che sono d’importanza vitale ai sensi dell’articolo 2 LAP;
+<sup>2</sup> Gli oggetti menzionati all’articolo 5 possono essere assicurati durante il trasporto marittimo, aereo, fluviale, lacuale e terrestre. La copertura ARG può parimenti essere accordata per il necessario viaggio a vuoto di un mezzo di trasporto effettuato in relazione con un trasporto assicurato, nonché per i depositi anteriori, intermedi e posteriori all’estero che sono in relazione con un trasporto coperto dalla Confederazione. Se il mezzo di trasporto è messo al sicuro a titolo preventivo in un luogo adeguato, la copertura si estende anche alla durata necessaria per questo trasferimento.
 
-b.
+<sup>3</sup>
 
-le merci d’esportazione, prodotte o lavorate in Svizzera;
+Per principio, la copertura non concerne i trasporti effettuati su territorio svizzero. Essa può tuttavia essere estesa a questo territorio:
 
-c.
+- a. in casi eccezionali motivati;
+- b. per danni causati da violazioni della neutralità svizzera.
 
-i valori appartenenti a persone domiciliate in Svizzera;
+###### Art. 7[^5] Limitazione del rischio
 
-d.2
+<sup>1</sup> Il settore specializzato Logistica è autorizzato, a seconda della situazione, a sopprimere o limitare, nel singolo caso, la copertura per certi beni, valori, territori, percorsi e mezzi di trasporto.
 
-i beni d’importanza vitale designati come assicurabili dal settore trasporti in
-ogni caso particolare;
+<sup>2</sup> Esso può stabilire franchigie adeguate.
 
-e.
+###### Art. 8[^6] Relazioni fra gli assicurati e il settore specializzato Logistica
 
-i mezzi di trasporto, nella misura in cui trasportano merci e valori ai sensi
-delle lettere a–d oppure persone incaricate di assicurare l’approvvigionamento del Paese;
+Per la presentazione delle domande di copertura e lo svolgimento dell’assicurazione federale dei trasporti contro il rischio di guerra, gli assicurati devono rivolgersi agli istituti d’assicurazione incaricati dalla Confederazione. Questi giudicano, in base alle direttive di accettazione dell’Ufficio federale per l’approvvigionamento economico del Paese, se l’operazione in questione riveste un interesse per l’approvvigionamento del Paese. Nei casi non previsti da queste direttive, nonché nei casi dubbi, la competenza di valutare l’esistenza o meno di tale interesse spetta al settore specializzato Logistica, previa consultazione con il settore competente.
 
-f.
+# Sezione 3: Copertura automatica interinale
 
-i mezzi di trasporto che sono messi preventivamente al sicuro, in un luogo
-adeguato, nell’interesse dell’approvvigionamento del Paese.
+###### Art. 9 Contenuto
 
-Art. 6
+La Confederazione può accordare la copertura in qualsiasi momento se scoppia una guerra di vaste proporzioni, se vengono impiegate armi nucleari o radioattive o se la Svizzera viene coinvolta in un conflitto armato.
 
-Campo d’applicazione (tempo e luogo)
+###### Art. 10 Eventi assicurati
 
-1 Il Consiglio federale determina il momento a partire dal quale può essere accordata
+È considerata evento assicurato la sopravvenienza di danni causati dalla perdita, dalla distribuzione o dal danneggiamento dell’oggetto assicurato in seguito ad eventi menzionati agli articoli 2 e 9.
 
-la copertura. Questa inizia con l’emanazione della decisione (art. 16).
-2 Gli oggetti menzionati all’articolo 5 possono essere assicurati durante il trasporto
-marittimo, aereo, fluviale, lacuale e terrestre. La copertura ARG può parimenti
-essere accordata per il necessario viaggio a vuoto di un mezzo di trasporto effettuato
-in relazione con un trasporto assicurato, nonché per i depositi anteriori, intermedi e
-posteriori all’estero che sono in relazione con un trasporto coperto dalla Confederazione. Se il mezzo di trasporto è messo al sicuro a titolo preventivo in un luogo
-adeguato, la copertura si estende anche alla durata necessaria per questo trasferimento.
-3 Per principio, la copertura non concerne i trasporti effettuati su territorio svizzero.
-Essa può tuttavia essere estesa a questo territorio:
+###### Art. 11 Concessione della copertura
 
-2
+La copertura è accordata su richiesta. Siccome l’interesse per l’approvvigionamento del Paese è dato per concesso, non è necessario addurne la prova.
 
-2
+###### Art. 12 Campo di applicazione (oggetto)
 
-a.
+La copertura si estende ai beni e ai valori citati all’articolo 5, come pure ai mezzi di trasporto.
 
-in casi eccezionali motivati;
+###### Art. 13 Campo di applicazione (tempo e luogo)
 
-b.
+<sup>1</sup> La copertura inizia con l’emanazione della decisione (art. 16).
 
-per danni causati da violazioni della neutralità svizzera.
+<sup>2</sup> La copertura termina dopo l’introduzione della copertura generale con la concessione di questa copertura o con il rifiuto della domanda di copertura, ma al più tardi, in mancanza di una domanda per la concessione della copertura generale, con la scadenza del termine fissato nelle condizioni generali di assicurazione.
 
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
+<sup>3</sup> La copertura è valida in tutto il mondo.
 
-Assicurazione federale dei trasporti contro i rischi di guerra
-
-Art. 73
-
-531.711
-
-Limitazione del rischio
-
-1 Il settore trasporti è autorizzato, a seconda della situazione, a sopprimere o limita-
-
-re, nel singolo caso, la copertura per certi beni, valori, territori, percorsi e mezzi di
-trasporto.
-2 Esso può stabilire franchigie adeguate.
-
-Art. 84
-
-Relazioni fra gli assicurati e il settore trasporti
-
-Per la presentazione delle domande di copertura e lo svolgimento dell’assicurazione
-federale dei trasporti contro il rischio di guerra, gli assicurati devono rivolgersi agli
-istituti d’assicurazione incaricati dalla Confederazione. Questi giudicano, in base
-alle direttive di accettazione dell’Ufficio federale per l’approvvigionamento economico del Paese, se l’operazione in questione riveste un interesse per l’approvvigionamento del Paese. Nei casi non previsti da queste direttive, nonché nei casi
-dubbi, la competenza di valutare l’esistenza o meno di tale interesse spetta al settore
-trasporti, previa consultazione con il settore competente.
-
-Sezione 3: Copertura automatica interinale
-Art. 9
-
-Contenuto
-
-La Confederazione può accordare la copertura in qualsiasi momento se scoppia una
-guerra di vaste proporzioni, se vengono impiegate armi nucleari o radioattive o se la
-Svizzera viene coinvolta in un conflitto armato.
-Art. 10
-
-Eventi assicurati
-
-È considerata evento assicurato la sopravvenienza di danni causati dalla perdita,
-dalla distribuzione o dal danneggiamento dell’oggetto assicurato in seguito ad eventi
-menzionati agli articoli 2 e 9.
-Art. 11
-
-Concessione della copertura
-
-La copertura è accordata su richiesta. Siccome l’interesse per l’approvvigionamento
-del Paese è dato per concesso, non è necessario addurne la prova.
-Art. 12
-
-Campo di applicazione (oggetto)
-
-La copertura si estende ai beni e ai valori citati all’articolo 5, come pure ai mezzi di
-trasporto.
-
-3
-4
-
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-
-3
-
-531.711
-
-Art. 13
-
-Difesa economica
-
-Campo di applicazione (tempo e luogo)
-
-1 La copertura inizia con l’emanazione della decisione (art. 16).
-2 La copertura termina dopo l’introduzione della copertura generale con la concessione di questa copertura o con il rifiuto della domanda di copertura, ma al più tardi,
-in mancanza di una domanda per la concessione della copertura generale, con la
-scadenza del termine fissato nelle condizioni generali di assicurazione.
-3 La copertura è valida in tutto il mondo.
-
-Art. 14
-
-Relazioni fra gli assicurati e il settore trasporti5
+###### Art. 14 Relazioni fra gli assicurati e il settore specializzato Logistica[^7]
 
 L’articolo 8 è applicabile per analogia.
-Art. 156
 
-Riassicurazione
+###### Art. 15[^8] Riassicurazione
 
-Su richiesta dei primi assicuratori, il settore trasporti è autorizzato a riassicurarli per
-l’intera copertura automatica interinale dei beni e dei valori.
+Su richiesta dei primi assicuratori, il settore specializzato Logistica è autorizzato a riassicurarli per l’intera copertura automatica interinale dei beni e dei valori.
 
-Sezione 4: Disposizioni comuni
-Art. 167
+# Sezione 4: Disposizioni comuni
 
-Forma giuridica dell’ARG
+###### Art. 16[^9] Forma giuridica dell’ARG
 
-Il settore trasporti accorda la copertura mediante l’emanazione della decisione; esso
-stabilisce le condizioni generali e i premi da pagare.
-Art. 17
+Il settore specializzato Logistica accorda la copertura mediante l’emanazione della decisione; esso stabilisce le condizioni generali e i premi da pagare.
 
-Inizio dell’obbligo di pagare i premi
+###### Art. 17 Inizio dell’obbligo di pagare i premi
 
 L’obbligo di pagare i premi inizia con l’emanazione della decisione (art. 16).
-Art. 18
 
-Sospensione dell’assicurazione
+###### Art. 18 Sospensione dell’assicurazione
 
-La copertura è sospesa fintantoché la Confederazione dispone per requisizione dei
-mezzi di trasporto assicurati.
-Art. 198
+La copertura è sospesa fintantoché la Confederazione dispone per requisizione dei mezzi di trasporto assicurati.
 
-Esecuzione e organizzazione
+###### Art. 19[^10] Esecuzione e organizzazione
 
-1 Il settore trasporti è incaricato dell’esecuzione dell’ARG.
-2 Esso si avvale della collaborazione degli istituti d’assicurazione svizzeri autorizzati. Gli istituti stranieri autorizzati a praticare in Svizzera possono collaborare
+<sup>1</sup> Il settore specializzato Logistica è incaricato dell’esecuzione dell’ARG.
 
-5
-6
-7
-8
+<sup>2</sup> Esso si avvale della collaborazione degli istituti d’assicurazione svizzeri autorizzati. Gli istituti stranieri autorizzati a praticare in Svizzera possono collaborare soltanto finché lo Stato in cui hanno la loro sede accorda la reciprocità agli istituti svizzeri.
 
-4
+###### Art. 20 Surrogazione
 
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
+Se la Confederazione ha versato un’indennità, è surrogata nei diritti che il beneficiario può avere verso terzi, indipendentemente dal titolo giuridico per cui sono sorti questi diritti. Su domanda della Confederazione, il beneficiario è tenuto a prendere le misure necessarie per far valere questi diritti.
 
-Assicurazione federale dei trasporti contro i rischi di guerra
+###### Art. 21 Finanziamento
 
-531.711
+<sup>1</sup> Con i proventi dei premi e con le altre entrate che sono in relazione con l’assicurazione dei trasporti contro i rischi di guerra viene costituita una riserva speciale.
 
-soltanto finché lo Stato in cui hanno la loro sede accorda la reciprocità agli istituti
-svizzeri.
-Art. 20
+2 Le spese per l’assicurazione dei trasporti contro i rischi di guerra devono essere addossate alla riserva; se questa è insufficiente, la Confederazione verserà un’anticipazione prelevata dalle risorse generali della Confederazione, che dovrà essere ammortizzata mediante il futuro ricavo dei premi.
 
-Surrogazione
+###### Art. 22 Autorizzazioni rilasciate dalla Confederazione
 
-Se la Confederazione ha versato un’indennità, è surrogata nei diritti che il beneficiario può avere verso terzi, indipendentemente dal titolo giuridico per cui sono sorti
-questi diritti. Su domanda della Confederazione, il beneficiario è tenuto a prendere
-le misure necessarie per far valere questi diritti.
-Art. 21
+La concessione della copertura da parte della Confederazione non dà alcun diritto ad autorizzazioni federali quali segnatamente i permessi d’importazione e d’esportazione.
 
-Finanziamento
+# Sezione 5: Disposizioni finali
 
-1 Con i proventi dei premi e con le altre entrate che sono in relazione con l’assi-
+###### Art. 23 Riserve esistenti
 
-curazione dei trasporti contro i rischi di guerra viene costituita una riserva speciale.
-2 Le spese per l’assicurazione dei trasporti contro i rischi di guerra devono essere
-addossate alla riserva; se questa è insufficiente, la Confederazione verserà un’anticipazione prelevata dalle risorse generali della Confederazione, che dovrà essere
-ammortizzata mediante il futuro ricavo dei premi.
-Art. 22
+Le riserve esistenti accantonate in virtù del diritto previgente, provenienti dai premi incassati per l’assicurazione dei trasporti contro i rischi di guerra, saranno trasferiti alle riserve istituite in virtù del nuovo diritto.
 
-Autorizzazioni rilasciate dalla Confederazione
+###### Art. 24 Diritto previgente: abrogazione
 
-La concessione della copertura da parte della Confederazione non dà alcun diritto ad
-autorizzazioni federali quali segnatamente i permessi d’importazione e d’esportazione.
+Il decreto del Consiglio federale del 31 gennaio 1956[^11] sull’assicurazione dei trasporti contro i rischi di guerra è abrogato.
 
-Sezione 5: Disposizioni finali
-Art. 23
-
-Riserve esistenti
-
-Le riserve esistenti accantonate in virtù del diritto previgente, provenienti dai premi
-incassati per l’assicurazione dei trasporti contro i rischi di guerra, saranno trasferiti
-alle riserve istituite in virtù del nuovo diritto.
-Art. 24
-
-Diritto previgente: abrogazione
-
-Il decreto del Consiglio federale del 31 gennaio 19569 sull’assicurazione dei
-trasporti contro i rischi di guerra è abrogato.
-Art. 25
-
-Entrata in vigore
+###### Art. 25 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 1986.
 
-9
-
-Non pubblicato nella RU.
-
-5
-
-531.711
-
-6
-
-Difesa economica
+[^1]: RS 531
+[^2]: Nuovo testo giusta il n. I 5 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179).
+[^3]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^4]: Nuova espr. giusta il n. I 5 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179). Di detta mod. é tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^6]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^7]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^8]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^9]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^10]: Nuovo testo giusta il n. 8 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in materia di approvvigionamento economico del Paese, in vigore dal 1° ago. 2003 (RU 2003 2167).
+[^11]: Non pubblicato nella RU.
