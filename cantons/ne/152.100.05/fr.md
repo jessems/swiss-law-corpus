@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d'organisation du Département de l'éducation et de la famille"
 lang: "fr"
-version: "2014-08-20"
-source: "https://www.lexfind.ch/tolv/58641/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/58642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'organisation du Département de l'éducation et de la
 famille (RO-DEF)
 
 Etat au
-20 août 2014
+er
+1 juin 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -406,17 +407,19 @@ jeunesse
 Art. 1611) 1Le service de protection de l'adulte et de la jeunesse assure la
 prévention, la promotion et la protection de la jeunesse et prend en charge les
 adultes en difficulté sociale.
-2Il gère et finance le dispositif de prise en charge ambulatoire des enfants et
+2
 
-celui de l'accueil extrafamilial des enfants.
+Il gère et finance le dispositif de prise en charge ambulatoire des enfants et
+celui de l'accueil extrafamilial des enfants, ainsi que les institutions d’éducation
+spécialisée.
 3
 
-Il comprend:
+Il fonctionne comme organe de liaison avec les autres cantons et la
+Confédération pour les institutions citées à l’alinéa 1, ainsi que pour les écoles
+spécialisées dépendant du département en charge de l’éducation.
+4
 
-a) l'office de protection de l'enfant (OPE);
-b) l'office de protection de l'adulte (OPA);
-c) l'office de l'accueil extrafamilial (OAEF).
-4Ses attributions et son organisation font l'objet d'un règlement spécial12).
+Il comprend:
 
 9)
 
@@ -424,12 +427,20 @@ RSN 410.810
 RSN 414.112
 11)
 er
-Teneur selon A du 26 mai 2014 (FO 2014 N° 22) avec effet au 1 juin 2014
+Teneur selon A du 26 mai 2014 (FO 2014 N° 22) avec effet au 1 juin 2014 et A du 30 mai
+er
+2017 (FO 2017 N° 22) avec effet au 1 juin 2017
 10)
 
 6
 
 152.100.05
+a) l'office de protection de l'enfant (OPE);
+b) l'office de protection de l'adulte (OPA);
+c) l'office des structures d’accueil extrafamilial et des institutions d’éducation
+spécialisée (OSAE).
+5Ses attributions et son organisation font l'objet d'un règlement spécial12).
+
 Statistiques
 
 Art. 17 1Les services du département collaborent avec le service de
