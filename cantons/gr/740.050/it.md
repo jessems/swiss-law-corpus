@@ -3,227 +3,130 @@ jurisdiction: "GR"
 number: "740.050"
 title: "Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42687/it"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/263373/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8028"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-740.050
+Ordinanza sulla prevenzione e sul risarcimento dei danni causati dalla selvaggina al bosco
 
-Ordinanza sulla prevenzione e sul risarcimento dei danni
-causati dalla selvaggina al bosco
-del 8 dicembre 1998 (stato 1 gennaio 2010)
+del 8 dicembre 1998 (stato 1 giugno 2017)
 
 emanata dal Governo l'8 dicembre 1998
-ai sensi dell'art. 32 dell'ordinanza cantonale sulla caccia1)
 
-1. Valutazione della situazione dei danni causati dalla selvaggina
-Art. 1 *
-Procedura
-1
-L'Ufficio forestale valuta la situazione dei danni causati dalla selvaggina regionalmente su una superficie di almeno 5 000 ettari. La delimitazione della superficie di
-valutazione deve essere possibilmente coordinata con la pianificazione forestale e la
-pianificazione della caccia.
-2
-I proprietari dei boschi e l'Ufficio per la caccia e la pesca devono essere interpellati
-all'atto di valutare la situazione dei danni causati dalla selvaggina.
-3
-Il dipartimento decide, sulla base del rapporto di valutazione redatto dall'Ufficio
-forestale, se un piano è stato elaborato per la limitazione e il ripristino dei danni provocati dalla selvaggina.
-Art. 2
+ai sensi dell'art. 32 dell'ordinanza cantonale sulla caccia[^1]
 
-Priorità nella valutazione della situazione dei danni causati dalla selvaggina
-1
-Al momento di valutare la situazione dei danni causati dalla selvaggina la priorità
-spetta ai boschi con una particolare funzione protettiva nonché ai boschi nei quali
-sono stati ripetutamente accertati considerevoli danni causati dalla selvaggina.
-2
-Nei boschi in cui sono stati rilevati trascurabili danni provocati dalla selvaggina o
-non ne sono stati accertati, può essere effettuata una valutazione sommaria della situazione dei danni causati dalla selvaggina.
+# 1. Valutazione della situazione dei danni causati dalla selvaggina
 
-1)
+###### Art. 1 \* Procedura
 
-CSC 740.010
+<sup>1</sup> L'Ufficio foreste e pericoli naturali valuta la situazione dei danni causati dalla selvaggina regionalmente su una superficie di almeno 5 000 ettari. La delimitazione della superficie di valutazione deve essere possibilmente coordinata con la pianificazione forestale e la pianificazione della caccia. \*
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>2</sup> I proprietari dei boschi e l'Ufficio per la caccia e la pesca devono essere interpellati all'atto di valutare la situazione dei danni causati dalla selvaggina.
 
-1
+<sup>3</sup> Il dipartimento decide, sulla base del rapporto di valutazione redatto dall'Ufficio foreste e pericoli naturali, se deve essere elaborato un piano per la limitazione e il ripristino dei danni provocati dalla selvaggina. \*
 
-740.050
-2. Piani
-Art. 3
+###### Art. 2 Priorità nella valutazione della situazione dei danni causati dalla selvaggina
 
-Sussidi cantonali
-1. Misure aventi diritto a sussidio
-1
-Il Cantone concede, nel quadro dei piani, sussidi per misure volte a salvaguardare il
-biotopo, per provvedimenti a favore di piantagioni, recinzioni di piantagioni e della
-rinnovazione naturale nonché sussidi per misure protettive singole.
-Art. 4 *
-2. Spese computabili
-1
-Le spese computabili per misure volte a salvaguardare il biotopo sono accertate
-giusta gli articoli 4 e 5 dell'ordinanza cantonale sulla cura della selvaggina 1).
-2
-Per la posa di recinzioni per la selvaggina fanno stato le direttive dell'Ufficio forestale. Sono considerate computabili le spese di lavoro, di materiale e di trasporto. Le
-relative aliquote vengono fissate a intervalli periodici dall'Ufficio.
-Art. 5
-Approvazione e garanzia del sussidio
-1
-Il dipartimento approva i piani, per quanto i proprietari dei boschi si siano in prece denza impegnati in via giuridicamente vincolante:
-a)
-ad assumersi le spese residue ancora pendenti dopo la deduzione del sussidio
-cantonale e
-b)
-a mettere in pratica le misure che rientrano nella loro competenza.
-2
-La decisione di approvazione del dipartimento contiene anche la garanzia del sussidio per le misure aventi diritto a sussidio.
-3
-L'approvazione può essere vincolata alla condizione per cui i sussidi cantonali per
-misure tecniche siano accordati unicamente se, malgrado la potenziata regolazione
-degli effettivi di selvaggina a unghia fessa, i danni causati dalla selvaggina non possano essere limitati o ripristinati.
-Art. 6 *
-Messa in pratica delle misure
-1
-Entro la fine di febbraio l'Ufficio per la caccia e la pesca comunica ai proprietari
-dei boschi, dopo aver consultato l'Ufficio forestale, quali misure aventi diritto a sussidio possono essere eseguite nell'anno in corso. Esso tiene in considerazione il credito annuo disponibile.
-Art. 7 *
-Versamento dei sussidi cantonali
-1
-I conteggi per lavori eseguiti nell'anno in corso devono essere inoltrati all'Ufficio
-per la caccia e la pesca al più tardi entro la fine di novembre. Quest'ultimo esamina i
-conteggi e versa i sussidi.
-2
-In casi motivati l'Ufficio per la caccia e la pesca può posticipare il termine per
-l'inoltro dei conteggi.
-1)
+<sup>1</sup> Al momento di valutare la situazione dei danni causati dalla selvaggina la priorità spetta ai boschi con una particolare funzione protettiva nonché ai boschi nei quali sono stati ripetutamente accertati considerevoli danni causati dalla selvaggina.
 
-2
+<sup>2</sup> Nei boschi in cui sono stati rilevati trascurabili danni provocati dalla selvaggina o non ne sono stati accertati, può essere effettuata una valutazione sommaria della situazione dei danni causati dalla selvaggina.
 
-CSC 740.300
+# 2. Piani
 
-740.050
-3. Disposizioni finali
-Art. 8
-Abrogazione del diritto finora vigente
-1
-Il regolamento per la stima e il risarcimento dei danni causati al bosco dalla selvaggina del 29 ottobre 19901)è abrogato.
-Art. 9
+###### Art. 3 Sussidi cantonali 1. Misure aventi diritto a sussidio
 
-Disposizioni transitorie
-1. Sussidi cantonali
-1
-Se in una regione la valutazione della situazione dei danni causati dalla selvaggina
-non è ancora avvenuta, il Cantone concede, nel quadro della regolamentazione transitoria, sussidi per recinzioni di piantagioni e per rinnovazioni naturali nonché sussidi a favore di misure protettive singole. Si presuppone che queste misure volte a limitare e ripristinare i danni provocati dalla selvaggina siano necessarie. Quanto al
-resto fanno stato gli articoli 29 e 30 dell'ordinanza cantonale sulla caccia2).
-2
-Le spese computabili per la posa di recinzioni per la selvaggina vengono accertate
-giusta l'articolo 4 capoverso 2 della presente ordinanza.
-3
-Se i lavori non vengono eseguiti nell'anno della garanzia del sussidio, il sussidio
-cantonale viene meno. Per il resto fa stato l'articolo 7 della presente ordinanza.
-Art. 10
-2. Procedura
-1
-I proprietari di boschi devono inoltrare all'Ufficio forestale entro la fine di novembre le domande di sussidio per misure volte a limitare e ripristinare i danni causati
-dalla selvaggina. L'Ufficio forestale trasmette le domande, unitamente alla propria
-presa di posizione, all'Ufficio per la caccia e la pesca. *
-2
-I proprietari di boschi sono tenuti a motivare la necessità delle misure e ad impe gnarsi in via giuridicamente vincolante ad assumersi, nel caso di un'eventuale messa
-in pratica delle misure, le spese residue ancora pendenti dopo la deduzione del sussidio cantonale. La domanda deve inoltre contenere una breve descrizione delle misure previste, una planimetria e un preventivo dei costi.
-3
-In merito alle domande decide il dipartimento. La relativa decisione è comunicata
-per iscritto ai richiedenti entro la fine di febbraio.
-Art. 11
-Entrata in vigore
-1
-La presente ordinanza entra in vigore il 1o aprile 1999.
+<sup>1</sup> Il Cantone concede, nel quadro dei piani, sussidi per misure volte a salvaguardare il biotopo, per provvedimenti a favore di piantagioni, recinzioni di piantagioni e della rinnovazione naturale nonché sussidi per misure protettive singole.
 
-1)
-2)
+###### Art. 4 \* 2. Spese computabili
 
-AGS 1990, 2395, AGS 1996, 3564
-CSC 740.010
+<sup>1</sup> Le spese computabili per misure volte a salvaguardare il biotopo sono accertate giusta l'articolo 7 dell'ordinanza cantonale sulla cura della selvaggina[^2]. \*
 
-3
+<sup>2</sup> Per la posa di recinzioni per la selvaggina fanno stato le direttive dell'Ufficio foreste e pericoli naturali. Sono considerate computabili le spese di lavoro, di materiale e di trasporto. Le relative aliquote vengono fissate a intervalli periodici dall'Ufficio. \*
 
-740.050
+###### Art. 5 Approvazione e garanzia del sussidio
+
+<sup>1</sup> Il dipartimento approva i piani, per quanto i proprietari dei boschi si siano in precedenza impegnati in via giuridicamente vincolante:
+
+- a) ad assumersi le spese residue ancora pendenti dopo la deduzione del sussidio cantonale e
+- b) a mettere in pratica le misure che rientrano nella loro competenza.
+
+<sup>2</sup> La decisione di approvazione del dipartimento contiene anche la garanzia del sussidio per le misure aventi diritto a sussidio.
+
+<sup>3</sup> L'approvazione può essere vincolata alla condizione per cui i sussidi cantonali per misure tecniche siano accordati unicamente se, malgrado la potenziata regolazione degli effettivi di selvaggina a unghia fessa, i danni causati dalla selvaggina non possano essere limitati o ripristinati.
+
+###### Art. 6 \* Messa in pratica delle misure
+
+<sup>1</sup> Entro la fine di febbraio l'Ufficio per la caccia e la pesca comunica ai proprietari dei boschi, dopo aver consultato l'Ufficio foreste e pericoli naturali, quali misure aventi diritto a sussidio possono essere eseguite nell'anno in corso. Esso tiene in considerazione il credito annuo disponibile. \*
+
+###### Art. 7 \* Versamento dei sussidi cantonali
+
+<sup>1</sup> I conteggi per lavori eseguiti nell'anno in corso devono essere inoltrati all'Ufficio per la caccia e la pesca al più tardi entro la fine di novembre. Quest'ultimo esamina i conteggi e versa i sussidi.
+
+<sup>2</sup> In casi motivati l'Ufficio per la caccia e la pesca può posticipare il termine per l'inoltro dei conteggi.
+
+# 3. Disposizioni finali
+
+###### Art. 8 Abrogazione del diritto finora vigente
+
+<sup>1</sup> Il regolamento per la stima e il risarcimento dei danni causati al bosco dalla selvaggina del 29 ottobre 1990[^3]è abrogato.
+
+###### Art. 9 Disposizioni transitorie 1. Sussidi cantonali
+
+<sup>1</sup> Se in una regione la valutazione della situazione dei danni causati dalla selvaggina non è ancora avvenuta, il Cantone concede, nel quadro della regolamentazione transitoria, sussidi per recinzioni di piantagioni e per rinnovazioni naturali nonché sussidi a favore di misure protettive singole. Si presuppone che queste misure volte a limitare e ripristinare i danni provocati dalla selvaggina siano necessarie. Quanto al resto fanno stato gli articoli 29 e 30 dell'ordinanza cantonale sulla caccia[^4].
+
+<sup>2</sup> Le spese computabili per la posa di recinzioni per la selvaggina vengono accertate giusta l'articolo 4 capoverso 2 della presente ordinanza.
+
+<sup>3</sup> Se i lavori non vengono eseguiti nell'anno della garanzia del sussidio, il sussidio cantonale viene meno. Per il resto fa stato l'articolo 7 della presente ordinanza.
+
+###### Art. 10 2. Procedura
+
+<sup>1</sup> I proprietari di boschi devono inoltrare all'Ufficio foreste e pericoli naturali entro la fine di novembre le domande di sussidio per misure volte a limitare e ripristinare i danni causati dalla selvaggina. Esso trasmette le domande, unitamente alla propria presa di posizione, all'Ufficio per la caccia e la pesca. \*
+
+<sup>2</sup> I proprietari di boschi sono tenuti a motivare la necessità delle misure e ad impegnarsi in via giuridicamente vincolante ad assumersi, nel caso di un'eventuale messa in pratica delle misure, le spese residue ancora pendenti dopo la deduzione del sussidio cantonale. La domanda deve inoltre contenere una breve descrizione delle misure previste, una planimetria e un preventivo dei costi.
+
+<sup>3</sup> In merito alle domande decide il dipartimento. La relativa decisione è comunicata per iscritto ai richiedenti entro la fine di febbraio.
+
+###### Art. 11 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1o aprile 1999.
 
 Tabella modifiche - Secondo decisione
-Decisione
-08.12.1998
-07.11.2006
-07.11.2006
-07.11.2006
-07.11.2006
-17.11.2009
 
-4
-
-Entrata in vigore
-01.04.1999
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2010
-
-Elemento
-atto normativo
-Art. 1
-Art. 6
-Art. 7
-Art. 10 cpv. 1
-Art. 4
-
-Cambiamento
-prima versione
-revisione totale
-revisione totale
-revisione totale
-modifica
-revisione totale
-
-Rimando AGS
--
-
-740.050
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 08.12.1998 | 01.04.1999 | atto normativo | prima versione | - |
+| 07.11.2006 | 01.01.2007 | Art. 1 | revisione totale | - |
+| 07.11.2006 | 01.01.2007 | Art. 6 | revisione totale | - |
+| 07.11.2006 | 01.01.2007 | Art. 7 | revisione totale | - |
+| 07.11.2006 | 01.01.2007 | Art. 10 cpv. 1 | modifica | - |
+| 17.11.2009 | 01.01.2010 | Art. 4 | revisione totale | - |
+| 25.04.2017 | 01.06.2017 | Art. 1 cpv. 1 | modifica | 2017-016 |
+| 25.04.2017 | 01.06.2017 | Art. 1 cpv. 3 | modifica | 2017-016 |
+| 25.04.2017 | 01.06.2017 | Art. 4 cpv. 1 | modifica | 2017-016 |
+| 25.04.2017 | 01.06.2017 | Art. 4 cpv. 2 | modifica | 2017-016 |
+| 25.04.2017 | 01.06.2017 | Art. 6 cpv. 1 | modifica | 2017-016 |
+| 25.04.2017 | 01.06.2017 | Art. 10 cpv. 1 | modifica | 2017-016 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 1
-Art. 4
-Art. 6
-Art. 7
-Art. 10 cpv. 1
 
-Decisione
-08.12.1998
-07.11.2006
-17.11.2009
-07.11.2006
-07.11.2006
-07.11.2006
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 08.12.1998 | 01.04.1999 | prima versione | - |
+| Art. 1 | 07.11.2006 | 01.01.2007 | revisione totale | - |
+| Art. 1 cpv. 1 | 25.04.2017 | 01.06.2017 | modifica | 2017-016 |
+| Art. 1 cpv. 3 | 25.04.2017 | 01.06.2017 | modifica | 2017-016 |
+| Art. 4 | 17.11.2009 | 01.01.2010 | revisione totale | - |
+| Art. 4 cpv. 1 | 25.04.2017 | 01.06.2017 | modifica | 2017-016 |
+| Art. 4 cpv. 2 | 25.04.2017 | 01.06.2017 | modifica | 2017-016 |
+| Art. 6 | 07.11.2006 | 01.01.2007 | revisione totale | - |
+| Art. 6 cpv. 1 | 25.04.2017 | 01.06.2017 | modifica | 2017-016 |
+| Art. 7 | 07.11.2006 | 01.01.2007 | revisione totale | - |
+| Art. 10 cpv. 1 | 07.11.2006 | 01.01.2007 | modifica | - |
+| Art. 10 cpv. 1 | 25.04.2017 | 01.06.2017 | modifica | 2017-016 |
 
-Entrata in vigore
-01.04.1999
-01.01.2007
-01.01.2010
-01.01.2007
-01.01.2007
-01.01.2007
-
-Cambiamento
-prima versione
-revisione totale
-revisione totale
-revisione totale
-revisione totale
-modifica
-
-Rimando AGS
--
-
-5
+[^1]: CSC 740.010
+[^2]: CSC 740.300
+[^3]: AGS 1990, 2395, AGS 1996, 3564
+[^4]: CSC 740.010
