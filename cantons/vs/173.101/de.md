@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "de"
-version: "2011-01-03"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/1652/show_as_json"
+version: "2017-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Staatsanwaltschaft des Kantons Wallis
 
-vom 03.01.2011 (Stand 03.01.2011)
+vom 03.01.2011 (Stand 01.06.2017)
 
 Das Büro der Staatsanwaltschaft
 
@@ -46,6 +46,34 @@ beschliesst:
 <sup>3</sup> Soweit nicht anders bestimmt, sind mit der Bezeichnung Amt oder Staatsanwaltschaft die Zentrale Staatsanwaltschaft und die Regionalen Staatsanwaltschaften gemeint.
 
 <sup>4</sup> Soweit nicht anders bestimmt, sind mit der Bezeichnung Amtsleitung der Generalstaatsanwalt und sein Stellvertreter für alle Ämter des Kantons und der Oberstaatsanwalt für das betreffende Regionale Amt gemeint.
+
+###### Art. 2a \* Ernennungen
+
+<sup>1</sup> Alle Ernennungen, die nicht einer anderen Behörde vorbehalten bleiben, werden durch das Büro der Staatsanwaltschaft vorgenommen.
+
+<sup>2</sup> Grundsätzlich schreibt das Büro freie Stellen im Amtsblatt aus. Ausserdem kann die Ausschreibung auf anderen Wegen wie der Publikation in der Tagespresse erfolgen. Befriedigt das Ausschreibungsergebnis nicht, kann von einer Ernennung Umgang genommen, der Posten auf dem Berufungsweg besetzt oder nochmals ausgeschrieben werden.
+
+<sup>3</sup> Bei Veränderung des Beschäftigungsgrades oder für Anstellungen von kurzer Dauer kann von einer öffentlichen Ausschreibung abgesehen werden.
+
+<sup>4</sup> Die Ernennung von Staatsanwälten, ausserordentlichen Staatsanwälten und Substituten sowie der Weibel wird im Amtsblatt publiziert.
+
+###### Art. 2b \* Wiederernennungen
+
+<sup>1</sup> Sofern keine Gründe für eine Nichtwiederernennung vorliegen, werden alle ernannten Staatsanwälte, ausserordentliche Staatsanwälte und Substitute jeweils auf den 1. Januar, welcher der Wiederwahl des Büros der Staatsanwaltschaft folgt, für die Dauer von vier Jahren wieder ernannt.
+
+<sup>2</sup> Nichtwiederernennungen werden der betroffenen Person sechs Monate im Voraus schriftlich und begründet eröffnet. Sie muss vorgängig die Gelegenheit zur Stellungnahme haben.
+
+###### Art. 2c \* Vereidigung und Amtsgeheimnis
+
+<sup>1</sup> Das Büro der Staatsanwaltschaft vereidigt alle Staatsanwälte, ausserordentliche Staatsanwälte und Substituten sowie die Weibel nach ihrer Ernennung sowie nach jeder Wiederernennung.
+
+<sup>2</sup> Die Amtsleitung informiert das administrative Personal und die Praktikanten bei Amtsantritt über ihre Geheimhaltungspflicht.
+
+###### Art. 2d \* Demission von Magistraten
+
+<sup>1</sup> Die Staatsanwälte und Substituten können jederzeit bei der Ernennungsbehörde ihre Demission einreichen. Sie haben dabei eine Frist von sechs Monaten auf Ende jedes Monats zu beachten.
+
+<sup>2</sup> Die Ernennungsbehörde kann diese Frist verkürzen.
 
 # 2 Interne Organisation
 
@@ -168,6 +196,20 @@ beschliesst:
 
 <sup>8</sup> Übersteigt die jährliche Nettoentschädigung für die Nebenbeschäftigungen 20 Prozent des jährlichen Besoldungsbetrages, so ist der Mehrbetrag der Staatskasse abzuliefern. Diese Ablieferungspflicht gilt nicht für die Entschädigung von Arbeiten, die bei Beurlaubung oder Teilzeitbeschäftigung in der Freizeit geleistet werden, oder für Urheberrechte und Lizenzgebühren aus privater künstlerischer oder wissenschaftlicher Tätigkeit.
 
+###### Art. 18a \* Register der Interessenverbindungen
+
+<sup>1</sup> Das Register der Interessenverbindungen der Magistraten der Staatsanwaltschaft umfasst:
+
+- a) seine Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und des öffentlichen Rechts;
+- b) die Funktionen, die er in Kommissionen oder anderen Organen der Eidgenossenschaft, des Kantons und der Gemeinde ausübt;
+- c) die Nebenbeschäftigungen.
+
+<sup>2</sup> Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
+
+<sup>3</sup> Mit der Unterschrift auf dem Formular der Interessenverbindungen bestätigen die Magistraten alle ihre Interssenverbindungen bekannt gegeben zu haben. Das Büro der Staatsanwaltschaft entscheidet in Zweifelsfällen über die gemeldeten Interessenverbindungen.
+
+<sup>4</sup> Das Register wird auf der offiziellen Seite der Staatsanwaltschaft des Kantons Wallis publiziert.
+
 ###### Art. 19 Kleidung
 
 <sup>1</sup> Bei Verfahrenshandlungen tragen die Staatsanwälte einen Strassenanzug, die Robe oder eine andere den Umständen angepasste Kleidung.
@@ -289,9 +331,19 @@ CSW BO/Abl. 2/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 03.01.2011 | 03.01.2011 | Erlass | Erstfassung | BO/Abl. 2/2011 |
+| 01.06.2017 | 01.06.2017 | Art. 2a | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2b | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2c | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2d | eingefügt | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 18a | eingefügt | BO/Abl. 24/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 03.01.2011 | 03.01.2011 | Erstfassung | BO/Abl. 2/2011 |
+| Art. 2a | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2b | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2c | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 2d | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |
+| Art. 18a | 01.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 24/2017 |

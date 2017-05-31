@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "fr"
-version: "2011-01-03"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/1652/show_as_json"
+version: "2017-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.101/versions/2318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>du ministère public du canton du Valais
 
-du 03.01.2011 (état 03.01.2011)
+du 03.01.2011 (état 01.06.2017)
 
 Le bureau du ministère public du canton du Valais
 
@@ -46,6 +46,34 @@ arrête:
 <sup>3</sup> Sauf disposition contraire, les termes office ou ministère public visent l'office central et les offices régionaux du ministère public.
 
 <sup>4</sup> Sauf disposition contraire, le terme direction de l'office vise le procureur général et le procureur général adjoint pour l'ensemble des offices du canton, ainsi que le premier procureur pour l'office régional concerné.
+
+###### Art. 2a \* Nominations
+
+<sup>1</sup> Le bureau du Ministère public procède à toutes les nominations qui ne relèvent pas d'une autre autorité.
+
+<sup>2</sup> Il met, en principe, au concours les postes vacants dans le Bulletin officiel. Il peut, en outre, procéder à la mise au concours par d'autres moyens notamment par une publication dans les principaux quotidiens. Si le résultat de la mise au concours est insuffisant, il peut être renoncé à repourvoir le poste ou celui-ci peut être repourvu par voie d'appel d'offres ou par une nouvelle mise au concours.
+
+<sup>3</sup> Lors d'une modification du taux d'activité ou pour un engagement limité dans le temps ou une affaire, la mise au concours publique n'est pas obligatoire.
+
+<sup>4</sup> Les nominations de procureurs, procureurs extraordinaires et substituts, ainsi que d'huissiers, sont publiées dans le Bulletin officiel.
+
+###### Art. 2b \* Renominations
+
+<sup>1</sup> Dans la mesure où il n'y a pas de motifs de refus de nouvelle nomination, les procureurs, procureurs extraordinaires et substituts nommés sont reconduits dans leur fonction pour une durée de quatre ans avec effet au 1<sup>er</sup> janvier suivant la réélection du bureau du Ministère public.
+
+<sup>2</sup> En cas de refus de renomination, une décision écrite et motivée doit être notifiée à l'intéressé six mois avant la fin de la période administrative. L'intéressé doit avoir la possibilité de se déterminer préalablement.
+
+###### Art. 2c \* Assermentation et secret de fonction
+
+<sup>1</sup> Le bureau du Ministère public assermente les procureurs, procureurs extraordinaires et substituts, ainsi que les huissiers après leur nomination et après chaque renomination.
+
+<sup>2</sup> La direction de l'office instruit le personnel administratif et les stagiaires sur le secret de fonction lors de leur entrée en fonction.
+
+###### Art. 2d \* Démission des magistrats
+
+<sup>1</sup> Les procureurs et substituts peuvent présenter leur démission en tout temps auprès de l'autorité de nomination. Ils observent un préavis de six mois pour la fin d'un mois.
+
+<sup>2</sup> L'autorité de nomination peut réduire ce délai.
 
 # 2 Organisation interne
 
@@ -168,6 +196,20 @@ arrête:
 
 <sup>8</sup> Si l'indemnité annuelle nette provenant des activités accessoires est supérieure au montant représentant les 20 pour cent du revenu annuel de travail, l'excédent devra être versé à la caisse de l'Etat. Cette obligation de cession ne vaut pas pour l'indemnité de travaux qui sont fournis durant le temps libre en cas d'emploi à temps partiel ou durant le congé octroyé ni pour celle provenant de droits d'auteur ou de licence qui découlent d'une activité artistique ou scientifique privée.
 
+###### Art. 18a \* Registre des liens d'intérêt
+
+<sup>1</sup> Le registre des liens d'intérêt des magistrats du Ministère public comprend:
+
+- a) son appartenance aux organes de direction ou de surveillance de corporations, entreprises, établissements ou fondations de droit privé ou de droit public;
+- b) les fonctions qu'il occupe au sein de commissions ou d'autres organes de la Confédération, du canton et des communes;
+- c) les activités accessoires.
+
+<sup>2</sup> Les modifications éventuelles sont annoncées dès qu'elles se produisent.
+
+<sup>3</sup> Les magistrats par la signature du formulaire des liens d'intérêts reconnaissent avoir déclaré tous leurs liens d'intérêts. Le bureau du Ministère public statue sur les cas douteux d'annonce des liens d'intérêts.
+
+<sup>4</sup> Le registre est publié sur le site officiel du Ministère public du canton du Valais.
+
 ###### Art. 19 Tenue
 
 <sup>1</sup> Lors des actes de procédure, les procureurs revêtent un costume de ville, la robe ou tout autre vêtement adapté aux circonstances.
@@ -289,9 +331,19 @@ RCV BO/Abl. 2/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 03.01.2011 | 03.01.2011 | Acte législatif | première version | BO/Abl. 2/2011 |
+| 01.06.2017 | 01.06.2017 | Art. 2a | introduit | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2b | introduit | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2c | introduit | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 2d | introduit | BO/Abl. 24/2017 |
+| 01.06.2017 | 01.06.2017 | Art. 18a | introduit | BO/Abl. 24/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 03.01.2011 | 03.01.2011 | première version | BO/Abl. 2/2011 |
+| Art. 2a | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
+| Art. 2b | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
+| Art. 2c | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
+| Art. 2d | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
+| Art. 18a | 01.06.2017 | 01.06.2017 | introduit | BO/Abl. 24/2017 |
