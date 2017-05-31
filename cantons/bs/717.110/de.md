@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "717.110"
 title: "Verordnung betreffend den Vollzug des Gesetzes über die Ermittlung von Grundstückwerten vom 20. Juni 1968 und über die zu erhebenden Gebühren"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/717.110/versions/3564/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/717.110/versions/4143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4388"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend den Vollzug des Gesetzes über die Ermittlung von Grundstückwerten vom 20. Juni 1968 und über die zu erhebenden Gebühren
 
-Vom 25. November 1968 (Stand 1. Januar 2016)
+Vom 25. November 1968 (Stand 1. Juni 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -82,6 +82,8 @@ erlässt nachstehende Verordnung:
 
 <sup>1</sup> Sind für eine Bewertung besondere Untersuchungen erforderlich, kann die Bewertungskommission im Rahmen des Aufwandes eine Überschreitung der ordentlichen Gebührensätze beschliessen. Vor Beginn der besonderen Untersuchungen ist auf die höhere Gebühr hinzuweisen.
 
+<sup>2</sup> Ergeben sich bei einer Bewertung besondere Synergien, kann die Bewertungskommission im Rahmen des verminderten Aufwandes eine Unterschreitung der ordentlichen Gebührensätze beschliessen. \*
+
 ###### § 12
 
 <sup>1</sup> Die Ermittlung eines Verkehrswertes kann von der Leistung eines angemessenen Kostenvorschusses, die Bekanntgabe der Bewertungsergebnisse von der gleichzeitigen Bezahlung der Gebühr abhängig gemacht werden.
@@ -97,6 +99,7 @@ KB 30.11.1968
 | 25.11.1968 | 30.11.1968 | Erlass | Erstfassung | KB 30.11.1968 |
 | 09.12.2008 | 01.01.2009 | § 1 | totalrevidiert | - |
 | 15.09.2015 | 01.01.2016 | § 4 Abs. 1 | geändert | KB 19.09.2015 |
+| 09.05.2017 | 01.06.2017 | § 11 Abs. 2 | eingefügt | KB 13.05.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -105,6 +108,7 @@ KB 30.11.1968
 | Erlass | 25.11.1968 | 30.11.1968 | Erstfassung | KB 30.11.1968 |
 | § 1 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 4 Abs. 1 | 15.09.2015 | 01.01.2016 | geändert | KB 19.09.2015 |
+| § 11 Abs. 2 | 09.05.2017 | 01.06.2017 | eingefügt | KB 13.05.2017 |
 
 [^1]: SG 717.100.
 [^2]: Publiziert am 30. 11. 1968.
