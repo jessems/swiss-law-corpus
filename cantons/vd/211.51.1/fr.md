@@ -3,519 +3,135 @@ jurisdiction: "VD"
 number: "211.51.1"
 title: "RÈGLEMENT d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/133164/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/209213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23718"
 format: "pdf"
 ---
 
-Adopté le 17.02.1987, entrée en vigueur le 01.07.1987 - Etat au 01.01.2016 (en vigueur)
+Entrée en vigueur dès le 01.06.2017 (Actuelle)
+Document généré le : 05.10.2021
 
 RÈGLEMENT
 211.51.1
-d'exécution de la loi d'application de la loi fédérale sur l'acquisition d'immeubles par des
-personnes à l'étranger
+d'exécution de la loi d'application de la loi fédérale sur
+l'acquisition d'immeubles par des personnes à l'étranger
 (RLVLFAIE)
 du 17 février 1987
-
 LE CONSEIL D'ETAT DU CANTON DE VAUD
-
-vu la loi du 19 novembre 1986 d'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
-personnes à l'étranger (LVAIE) A
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce(ci-après : le département) B
+vu la loi du 19 novembre 1986 d'application de la loi fédérale du 16 décembre 1983 sur
+l'acquisition d'immeubles par des personnes à l'étranger (LVAIE) [A]
+vu le préavis du Département de l'agriculture, de l'industrie et du commerce(ci-après : le
+département) [B]
 arrête
+[A] Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
+
+par des personnes à l'étranger (BLV 211.51)
+[B] Voir l'organigramme de l'Etat de Vaud
 
 Art. 1
-1
+1 Les lieux dans lesquels l'acquisition d'un logement de vacances ou d'un appartement dans un
 
-Les lieux dans lesquels l'acquisition d'un logement de vacances ou d'un appartement dans un apparthôtel peut être
-autorisée sont énumérés dans la liste annexe (art. 1, al. 4, LVAIE A).
-Art. 2 10
-1
+apparthôtel peut être autorisée sont énumérés dans la liste annexe (art. 1, al. 4, LVAIE [A] ).
 
-L'Inspectorat du registre foncier assume le secrétariat administratif de la Commission foncière, section II (art. 6, al.3,
-LVAIE) A.
-Art. 3
-1
+[A] Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
 
-Le Secrétariat général du département est l'autorité compétente au sens de l'article 7 LVAIE A.
-
-Art. 4 1
-
-…
-
-Art. 5
-1
-
-Les requêtes d'autorisation ou de constatation de non-assujettissement sont adressées en six exemplaires à la Commission
-foncière, section II (art. 9 LVAIE) A.
-2
-Le département peut imposer l'usage de formules pour faciliter l'instruction et la gestion des dossiers.
-Art. 6 14
-1
-
-Lorsqu'un transfert immobilier relève à la fois de la législation foncière rurale et de celle concernant les personnes à
-l'étranger, le dossier est transmis au service en charge de l'agricultureAqui le fait suivre au Secrétariat général du
-département (art. 10 LVAIE)B.
-Art. 7
-1
-
-L'arrêté du 14 décembre 1984 d'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
-personnes à l'étranger est abrogé.
-Art. 8
-1
-
-Le Département de l'agriculture, de l'industrie et du commerce est chargé de l'exécution du présent règlement qui entre en
-vigueur le 1er juillet 1987.
-Approbation du Conseil fédéral : 23.04.1987.
-
-Liste annexe (art. 1)
-Aigle
-Avenches
-Bex
-Bullet
-Chardonne
-Château-d'Oex
-Chavannes-près-Renens
-Chexbres
-Corbeyrier
-Gryon
-L'Abbaye
-La Tour-de-Peilz
-Lausanne
-Le Chenit
-Le Lieu
-Leysin
-Montreux
-Ollon
-Ormont-Dessous
-Ormont-Dessus
-Puidoux
-Rossinière
-Rougemont
-Saint-Cergue
-Sainte-Croix
-Vevey
-Veytaux
-Villeneuve
-Yverdon-les-Bains
-
-(au-dessus de la cote 700 mètres)
-(sous réserve des restrictions introduites par l'arrêté du 25.02.1998)
-(quartier "Les Cèdres")
-
-(seulement les appartements dans un apparthôtel)
-
-Ecovets – Chesières – Villars – Arveyes
-
-(uniquement le secteur du Signal, constitué des parcelles RF 116, 117, 150,
-196, 198, 199, 200, 201 et 3158)
-
-(sous réserve des restrictions introduites par l'arrêté du 01.06.2011)
-
-en vigueur
-Etat au 01.01.2016
-
-Tableau des modifications ( RLVLFAIE )
-
-211.51.1
-
-Règlement d'exécution de la loi d'application de la loi fédérale sur
-l'acquisition d'immeubles par des personnes à
-l'étranger (RLVLFAIE)
-du 17.02.1987
-
-(RA/FAO 1987 45)
-
-ev le 01.07.1987
-
-(RA/FAO 1987 45)
-
-211.51.1-01
-
-modif. en
-bloc le 21.06.1991
-
-(RA/FAO 1991 233)
-
-ev le 01.07.1991
-
-(RA/FAO 1991 233)
-
-Art.
-4
-
-En vigueur le
-
-Etat
-Abrogation
-
-Alinéa(s)
-
-211.51.1-02
-
-modif. en
-bloc le 29.03.1995
-
-(RA/FAO 1995 134)
-
-Art.
-Annexe
-
-En vigueur le
-29.03.1991
-
-Etat
-Modification
-
-211.51.1-03
-
-modif. en
-bloc le 06.09.1995
-
-(RA/FAO 1995 288)
-
-Art.
-Annexe
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-Alinéa(s)
-
-211.51.1-04
-
-modif. en
-bloc le 12.02.1997
-
-(RA/FAO 1997 29)
-
-Art.
-Annexe
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-211.51.1-05
-
-modif. en
-bloc le 07.05.1997
-
-(RA/FAO 1997 175)
-
-Art.
-Annexe
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-211.51.1-06
-
-modif. en
-bloc le 19.11.1997
-
-(RA/FAO 1997 690)
-
-Art.
-Annexe
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-211.51.1-07
-
-modif. en
-bloc le 25.02.1998
-
-(RA/FAO 1998 127)
-
-Art.
-Annexe
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-211.51.1-08
-
-modif. en
-bloc le 05.02.2001
-
-(RA/FAO 2001 105)
-
-Art.
-
-En vigueur le
-
-Etat
-
-Alinéa(s)
-
-historique
-
-ev le 29.03.1995
-
-(RA/FAO 1995 134)
-
-historique
-
-ev le 06.09.1995
-
-(RA/FAO 1995 288)
-
-historique
-
-ev le 12.02.1997
-
-(RA/FAO 1997 29)
-
-historique
-
-ev le 07.05.1997
-
-(RA/FAO 1997 175)
-
-historique
-
-ev le 19.11.1997
-
-(RA/FAO 1997 690)
-
-historique
-
-ev le 25.02.1998
-
-(RA/FAO 1998 127)
-
-historique
-
-ev le 05.02.2001
-
-(RA/FAO 2001 105)
-
-Annexe
-
-Modification
-
-211.51.1-09
-
-modif. en
-bloc le 11.10.2002
-
-(RA/FAO 2002 455)
-
-Art.
-Annexe
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-211.51.1-10
-
-modif. en
-bloc le 21.09.2005
-
-(RA/FAO 30.09.2005)
-
-Art.
-2
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-211.51.1-11
-
-modif. en
-bloc le 30.09.2009
-
-(RA/FAO 13.10.2009)
-
-historique
-
-ev le 11.10.2002
-
-(RA/FAO 2002 455)
-
-historique
-
-ev le 01.01.2006
-
-(RA/FAO 30.09.2005)
-
-historique
-
-ev le 01.11.2009
-
-(RA/FAO 13.10.2009)
-Actes liés
-
-Art.
-Annexe
-
-Alinéa(s)
-
-211.51.1-12
-
-En vigueur le
-
-modif. en
-bloc le 01.06.2011
-
-Etat
-Modification
-
-(RA/FAO 10.06.2011)
-
-historique
-
-ev le 01.06.2011
-
-(RA/FAO 10.06.2011)
-Actes liés
-
-Art.
-Annexe
-
-Alinéa(s)
-
-211.51.1-13
-
-En vigueur le
-
-modif. en
-bloc le 18.02.2015
-
-Etat
-Modification
-
-(RA/FAO 24.02.2015)
-
-historique
-
-ev le 01.03.2015
-
-(RA/FAO 24.02.2015)
-Actes liés
-
-Art.
-Annexe
-
-Alinéa(s)
-
-211.51.1-14
-
-En vigueur le
-
-modif. en
-bloc le 16.12.2015
-
-Etat
-Introduction
-
-(RA/FAO 12.01.2016)
-
-historique
-
-ev le 01.01.2016
-
-(RA/FAO 12.01.2016)
-Actes liés
-
-Modiﬁcation résultant de l'arrêté du 16 décembre 2015 sur l'adaptation terminologique suite à la réorganisation du Service de l'agriculture
-(RSV 172.115).
-Art.
-6
-
-Alinéa(s)
-1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-211.51.1
-
-Tableau des commentaires (RLVLFAIE)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement d'exécution de la loi d'application de la loi fédérale sur l'acquisition
-d'immeubles par des personnes à l'étranger (RLVLFAIE)
-du 17.02.1987
-
-Préambule
-Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
-Comm. B : Actuellement Département des finances et des relations extérieures
-
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
+par des personnes à l'étranger (BLV 211.51)
 
 Art. 2
 
-lien vers article
+10
 
-Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
+1 L'Inspectorat du registre foncier assume le secrétariat administratif de la Commission foncière,
+
+section II (art. 6, al.3, LVAIE) [A] .
+
+[A] Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
+
+par des personnes à l'étranger (BLV 211.51)
 
 Art. 3
+1 Le Secrétariat général du département est l'autorité compétente au sens de l'article 7 LVAIE [A] .
 
-lien vers article
+10
 
-Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
+Modifié par le règlement du 21.09.2005 entré en vigueur le 01.01.2006
+
+1
+
+[A] Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
+
+par des personnes à l'étranger (BLV 211.51)
+
+Art. 4
+
+…1
 
 Art. 5
+1 Les requêtes d'autorisation ou de constatation de non-assujettissement sont adressées en six
 
-lien vers article
+exemplaires à la Commission foncière, section II (art. 9 LVAIE) [A] .
 
-Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
+2 Le département peut imposer l'usage de formules pour faciliter l'instruction et la gestion des dossiers.
+
+[A] Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
+
+par des personnes à l'étranger (BLV 211.51)
 
 Art. 6
 
-lien vers article
+14
 
-Comm. A : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
-Comm. B : Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
-par des personnes à l'étranger (RSV 211.51)
+1 Lorsqu'un transfert immobilier relève à la fois de la législation foncière rurale et de celle concernant
+
+les personnes à l'étranger, le dossier est transmis au service en charge de l'agriculture[A] qui le fait
+suivre au Secrétariat général du département (art. 10 LVAIE)[A] .
+
+[A] Loi du 19.11.1986 d'application de la loi fédérale du 16.12.1983 sur l'acquisition d'immeubles
+
+par des personnes à l'étranger (BLV 211.51)
+
+Art. 7
+1 L'arrêté du 14 décembre 1984 d'application de la loi fédérale du 16 décembre 1983 sur l'acquisition
+
+d'immeubles par des personnes à l'étranger est abrogé.
+
+Art. 8
+1 Le Département de l'agriculture, de l'industrie et du commerce est chargé de l'exécution du présent
+
+règlement qui entre en vigueur le 1er juillet 1987.
+
+Annexes 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15
+1. 211.51.1
+Modifié par le règlement du 21.06.1991 entré en vigueur le 01.07.1991
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+2
+Modifié par le règlement du 29.03.1995 entré en vigueur le 29.03.1995
+3
+Modifié par le règlement du 06.09.1995 entré en vigueur le 06.09.1995
+4
+Modifié par le règlement du 12.02.1997 entré en vigueur le 12.02.1997
+5
+Modifié par le règlement du 07.05.1997 entré en vigueur le 07.05.1997
+6
+Modifié par le règlement du 19.11.1997 entré en vigueur le 19.11.1997
+7
+Modifié par le règlement du 25.02.1998 entré en vigueur le 25.02.1998
+8
+Modifié par le règlement du 05.02.2001 entré en vigueur le 05.02.2001
+9
+Modifié par le règlement du 11.10.2002 entré en vigueur le 11.10.2002
+11 Modifié par le règlement du 30.09.2009 entré en vigueur le 01.11.2009
+12 Modifié par le règlement du 01.06.2011 entré en vigueur le 01.06.2011
+13 Modifié par le règlement du 18.02.2015 entré en vigueur le 01.03.2015
+15 Modifié par le règlement du 01.03.2017 entré en vigueur le 01.06.2017
+1
+
+14
+
+2
+
+211.51.1
 
 Liste annexe (art. 1)
 Aigle
@@ -556,7 +172,7 @@ Yverdon-les-Bains
 
 Ecovets – Chesières – Villars – Arveyes
 
-(uniquement le secteur du Signal, constitué des parcelles RF 116, 117, 150,
-196, 198, 199, 200, 201 et 3158)
+(uniquement le secteur du Signal, constitué des parcelles RF 116, 150, 196,
+198, 199, 201, 3158, 3229 et 3230)
 
 (sous réserve des restrictions introduites par l'arrêté du 01.06.2011)
