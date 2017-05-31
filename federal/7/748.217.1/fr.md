@@ -5,849 +5,589 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297"
 title: "Loi fédérale du 7 octobre 1959 sur le registre des aéronefs"
 short: "LRA"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20110101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20170601-fr-xml-5.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur le registre des aéronefs
-
 748.217.1
 
-du 7 octobre 1959 (Etat le 1er janvier 2011)
+Loi fédérale <br>sur le registre des aéronefs
+
+du 7 octobre 1959 (État le 1<sup>er</sup> juin 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 37ter et 64 de la constitution fédérale1;
-vu le message du Conseil fédéral du 13 mars 19592,
+
+vu les art. 37<sup>ter</sup> et 64 de la constitution fédérale[^1];<br>vu le message du Conseil fédéral du 13 mars 1959[^2],
+
 arrête:
 
-Chapitre premier: Application
-Art. 1
-I. Aéronefs
-suisses
+# Chapitre I Application
 
-1 La présente loi est applicable à tous les aéronefs suisses inscrits au
+## I. Aéronefs suisses
 
-registre des aéronefs.
-2 Les aéronefs inscrits au registre matricule suisse sont portés au regis-
+###### Art. 1
 
-tre des aéronefs sur la demande de leur propriétaire.
-Art. 2
-II. Aéronefs
-étrangers
+<sup>1</sup> La présente loi est applicable à tous les aéronefs suisses inscrits au registre des aéronefs.
 
-1 La présente loi est applicable par analogie aux aéronefs étrangers,
+<sup>2</sup> Les aéronefs inscrits au registre matricule suisse sont portés au registre des aéronefs sur la demande de leur propriétaire.
 
-compte tenu des accords internationaux.
-2 Au surplus, l’existence et les effets des droits réels sur un aéronef
+## II. Aéronefs étrangers
 
-étranger sont régis par la loi du lieu de l’enregistrement. Pour la protection d’un droit acquis de bonne foi, les dispositions du code civil
-suisse3 sur les choses mobilières sont toutefois applicables si l’aéronef
-se trouvait en Suisse au moment de la constitution du droit.
+###### Art. 2
 
-Chapitre II. Du registre des aéronefs
-Art. 3
-I. Le registre des
-aéronefs
+<sup>1</sup> La présente loi est applicable par analogie aux aéronefs étrangers, compte tenu des accords internationaux.
 
-L’Office fédéral de l’aviation civile4 tient un registre des aéronefs pour
-la détermination des droits réels sur les aéronefs soumis à la présente
-loi.
+<sup>2</sup> Au surplus, l’existence et les effets des droits réels sur un aéronef étranger sont régis par la loi du lieu de l’enregistrement. Pour la protection d’un droit acquis de bonne foi, les dispositions du code civil suisse[^3] sur les choses mobilières sont toutefois applicables si l’aéronef se trouvait en Suisse au moment de la constitution du droit.
 
-RO 1960 1301
-1
-[RS 1 3]
-2
-FF 1959 I 452
-3
-RS 210
-4
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+# Chapitre II Du registre des aéronefs
 
-1
+## I. Le registre des aéronefs
 
-748.217.1
+###### Art. 3
 
-Aviation
+L’Office fédéral de l’aviation civile[^4] tient un registre des aéronefs pour la détermination des droits réels sur les aéronefs soumis à la présente loi.
 
-Art. 4
-II. Contenu du
-registre des
-aéronefs
-1. Inscriptions
+## II. Contenu du registre des aéronefs
+
+### 1. Inscriptions
+
+###### Art. 4
 
 La propriété et les droits de gage sur les aéronefs sont inscrits au registre des aéronefs.
 
-Art. 5
-2. Annotations
+### 2. Annotations
+
+###### Art. 5
 
 Peuvent être annotés au registre des aéronefs:
-a.5 Les restrictions apportées au droit d’aliéner, lorsqu’elles résultent d’une saisie;
-b.
 
-Les inscriptions provisoires prises par celui qui allègue un
-droit réel ou par celui que la loi autorise à compléter sa légitimation;
+- a.[^5] les restrictions apportées au droit d’aliéner, lorsqu’elles résultent d’une saisie;
+- b. les inscriptions provisoires prises par celui qui allègue un droit réel ou par celui que la loi autorise à compléter sa légitimation;
+- c. le droit pour le titulaire d’un droit de gage de profiter d’une case antérieure devenue libre;
+- d. le droit d’utiliser l’aéronef, si ce droit fait l’objet d’un contrat de location ou d’affrètement d’une durée d’au moins six mois;
+- e.[^6] le droit de disjonction et de gage de la Confédération au sens de l’art. 37 de la loi du 17 juin 2016 sur l’approvisionnement du pays[^7].
 
-c.
+### 3. Mentions
 
-Le droit pour le titulaire d’un droit de gage de profiter d’une
-case antérieure devenue libre;
-
-d.
-
-Le droit d’utiliser l’aéronef, si ce droit fait l’objet d’un contrat
-de location ou d’affrètement d’une durée d’au moins six mois.
-
-Art. 6
-3. Mentions
+###### Art. 6
 
 Les accessoires d’un aéronef sont, à la demande du propriétaire, mentionnés au registre des aéronefs.
-Art. 7
 
-III. Etablissement et tenue
-du registre des
-aéronefs
-1. En général
+## III. Établissement et tenue du registre des aéronefs
 
-Les dispositions sur l’établissement et la tenue du registre foncier et du
-registre des bateaux sont applicables par analogie au registre des aéronefs, en tant que la présente loi ou son règlement d’exécution
-du 2 septembre 19606 n’en disposent pas autrement.
+### 1. En général
 
-2. Inscription
+###### Art. 7
 
-1 La demande d’inscription d’un aéronef au registre des aéronefs doit
+Les dispositions sur l’établissement et la tenue du registre foncier et du registre des bateaux sont applicables par analogie au registre des aéronefs, en tant que la présente loi ou son règlement d’exécution du 2 septembre 1960[^8] n’en disposent pas autrement.
 
-Art. 8
-être présentée par écrit.
-2 Lorsque la demande a été présentée, l’Office fédéral l’aviation civile
+### 2. Inscription
 
-somme publiquement les tiers de déposer leurs oppositions éventuelles
-et d’annoncer leurs droits éventuels.
-3 Après
+###### Art. 8
 
-l’inscription, l’Office fédéral l’aviation civile procède à la
-mise au net des charges.
+<sup>1</sup> La demande d’inscription d’un aéronef au registre des aéronefs doit être présentée par écrit.
 
-5
-6
+<sup>2</sup> Lorsque la demande a été présentée, l’Office fédéral l’aviation civile somme publiquement les tiers de déposer leurs oppositions éventuelles et d’annoncer leurs droits éventuels.
 
-2
+<sup>3</sup> Après l’inscription, l’Office fédéral l’aviation civile procède à la mise au net des charges.
 
-Nouvelle teneur selon le ch. 21 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-RS 748.217.11
+### 3. Radiation
 
-Registre des aéronefs – LF
+#### a. Motifs
 
-748.217.1
+###### Art. 9
 
-Art. 9
-3. Radiation
-a. Motifs
+Un aéronef est radié du registre des aéronefs si le propriétaire en demande l’exmatriculation après accord des titulaires de droits réels, ou si l’exmatriculation doit avoir lieu d’office en application des dispositions d’exécution de la loi fédérale du 21 décembre 1948[^9] sur la navigation aérienne.
 
-Un aéronef est radié du registre des aéronefs si le propriétaire en
-demande l’exmatriculation après accord des titulaires de droits réels,
-ou si l’exmatriculation doit avoir lieu d’office en application des dispositions d’exécution de la loi fédérale du 21 décembre 19487 sur la
-navigation aérienne.
+#### b. Annotation
 
-b. Annotation
+###### Art. 10
 
-1 Dès que l’Office fédéral l’aviation civile constate qu’il existe un
+<sup>1</sup> Dès que l’Office fédéral l’aviation civile constate qu’il existe un motif de radiation, il en fait l’annotation dans le registre des aéronefs.
 
-Art. 10
-motif de radiation, il en fait l’annotation dans le registre des aéronefs.
-2 Le propriétaire inscrit au registre des aéronefs ne peut disposer de
+<sup>2</sup> Le propriétaire inscrit au registre des aéronefs ne peut disposer de l’aéronef tant que subsiste cette annotation.
 
-l’aéronef tant que subsiste cette annotation.
-Art. 11
-c. Délai d’attente 1 Trois mois après réception de la demande d’exmatriculation ou intro-
+#### c. Délai d’attente
 
-duction dans ce délai d’une procédure d’opposition éventuelle, l’aéronef est radié du registre des aéronefs, sauf poursuite en réalisation de
-gage ou saisie.
-2 La déclaration d’un droit de gage légal interrompt le délai d’attente,
-qui recommence à courir à partir de l’inscription.
+###### Art. 11
 
-Art. 12
-d. Effets
+<sup>1</sup> Trois mois après réception de la demande d’exmatriculation ou introduction dans ce délai d’une procédure d’opposition éventuelle, l’aéronef est radié du registre des aéronefs, sauf poursuite en réalisation de gage ou saisie.
 
-1 Après sa radiation, l’aéronef est soumis aux dispositions du code
+<sup>2</sup> La déclaration d’un droit de gage légal interrompt le délai d’attente, qui recommence à courir à partir de l’inscription.
 
-civil suisse8 sur les choses mobilières.
-2 Lorsqu’au moment de la radiation, l’enregistrement dans un autre
+#### d. Effets
 
-Etat est sollicité, les inscriptions et annotations faites en application de
-la présente loi conservent leur validité pendant trois mois, sauf dispositions contraires en vigueur au lieu du nouvel enregistrement.
-Art. 13
-IV. Publicité du
-registre des
-aéronefs
+###### Art. 12
 
-1 Le registre des aéronefs est public.
-2 Quiconque peut demander à en prendre connaissance ou à s’en faire
+<sup>1</sup> Après sa radiation, l’aéronef est soumis aux dispositions du code civil suisse[^10] sur les choses mobilières.
 
-délivrer des extraits légalisés.
-3 Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription
+<sup>2</sup> Lorsqu’au moment de la radiation, l’enregistrement dans un autre État est sollicité, les inscriptions et annotations faites en application de la présente loi conservent leur validité pendant trois mois, sauf dispositions contraires en vigueur au lieu du nouvel enregistrement.
 
-portée au registre des aéronefs.
+## IV. Publicité du registre des aéronefs
 
-7
-8
+###### Art. 13
 
-RS 748.0
-RS 210
+<sup>1</sup> Le registre des aéronefs est public.
 
-3
+<sup>2</sup> Quiconque peut demander à en prendre connaissance ou à s’en faire délivrer des extraits légalisés.
 
-748.217.1
+<sup>3</sup> Nul ne peut se prévaloir de ce qu’il n’a pas connu une inscription portée au registre des aéronefs.
 
-Aviation
+## V. Effets du registre des aéronefs
 
-Art. 14
-V. Effets du
-registre des
-aéronefs
-1. Effets du
-défaut
-d’inscription
+### 1. Effets du défaut d’inscription
 
-Tout droit dont la constitution est légalement subordonnée à une inscription au registre des aéronefs n’existe comme droit réel que si cette
-inscription a eu lieu.
+###### Art. 14
 
-Art. 15
-2. Effets de
-l’inscription
-a. En général
+Tout droit dont la constitution est légalement subordonnée à une inscription au registre des aéronefs n’existe comme droit réel que si cette inscription a eu lieu.
 
-1 Les droits réels naissent, prennent leur rang et reçoivent leur date par
+### 2. Effets de l’inscription
 
-l’inscription dans le grand livre.
-2 L’effet de l’inscription remonte à l’époque où elle a été faite dans le
+#### a. En général
 
-journal.
-Art. 16
-b. A l’égard des 1 Celui qui a acquis la propriété ou un droit de gage en se fondant de
-tiers de bonne foi
+###### Art. 15
 
-bonne foi sur une inscription du registre des aéronefs est maintenu
-dans son acquisition.
+<sup>1</sup> Les droits réels naissent, prennent leur rang et reçoivent leur date par l’inscription dans le grand livre.
 
-2 Si cependant l’inscription de l’aéronef au registre des aéronefs a été
+<sup>2</sup> L’effet de l’inscription remonte à l’époque où elle a été faite dans le journal.
 
-opérée malgré une inscription antérieure, la protection de la loi ne peut
-être invoquée contre le titulaire de bonne foi d’un droit réel fondé sur
-la première inscription.
-Art. 179
-VI. …
+#### b. À l’égard des tiers de bonne foi
 
-Art. 18
-VII. Responsabilité
+###### Art. 16
 
-La Confédération est responsable de tout dommage résultant de la
-tenue du registre des aéronefs.
-Art. 19
+<sup>1</sup> Celui qui a acquis la propriété ou un droit de gage en se fondant de bonne foi sur une inscription du registre des aéronefs est maintenu dans son acquisition.
 
-VIII. Emoluments
+<sup>2</sup> Si cependant l’inscription de l’aéronef au registre des aéronefs a été opérée malgré une inscription antérieure, la protection de la loi ne peut être invoquée contre le titulaire de bonne foi d’un droit réel fondé sur la première inscription.
 
-9
+## VI. …
 
-4
+###### Art. 17[^11]
 
-L’Office fédéral l’aviation civile perçoit des émoluments pour les
-opérations officielles découlant de la tenue du registre des aéronefs.
+## VII. Responsabilité
 
-Abrogé par le ch. 83 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+###### Art. 18
 
-Registre des aéronefs – LF
+La Confédération est responsable de tout dommage résultant de la tenue du registre des aéronefs.
 
-748.217.1
+## VIII. Émoluments
 
-Chapitre III. Les droits réels sur les aéronefs
-Art. 20
-A. Le droit de
-propriété
-I. Etendue
-1. Les parties
-intégrantes
+###### Art. 19
+
+L’Office fédéral l’aviation civile perçoit des émoluments pour les opérations officielles découlant de la tenue du registre des aéronefs.
+
+# Chapitre III Les droits réels sur les aéronefs
+
+## A. Le droit de propriété
+
+### I. Étendue
+
+#### 1. Les parties intégrantes
+
+###### Art. 20
 
 Le propriétaire d’un aéronef l’est de tout ce qui en fait partie intégrante.
 
-Art. 21
-2. Les
-accessoires
+#### 2. Les accessoires
 
-1 Tout acte de disposition relatif à un aéronef s’étend aux accessoires,
+###### Art. 21
 
-si le contraire n’a pas été réservé.
-2 Sont des accessoires les objets mobiliers qui, d’après les usages com-
+<sup>1</sup> Tout acte de disposition relatif à un aéronef s’étend aux accessoires, si le contraire n’a pas été réservé.
 
-merciaux ou la volonté clairement manifestée du propriétaire de l’aéronef, sont affectés à son exploitation et, au moment de l’acte de disposition, sont montés sur l’aéronef ou en ont été séparés, mais non encore
-remplacés ou mis sur un autre aéronef.
-Art. 22
-3. Unités de
-propulsion
+<sup>2</sup> Sont des accessoires les objets mobiliers qui, d’après les usages commerciaux ou la volonté clairement manifestée du propriétaire de l’aéronef, sont affectés à son exploitation et, au moment de l’acte de disposition, sont montés sur l’aéronef ou en ont été séparés, mais non encore remplacés ou mis sur un autre aéronef.
 
-1 Les
+#### 3. Unités de propulsion
 
-unités de propulsion expressément désignées et inscrites au
-registre des aéronefs avec un aéronef sont considérées comme parties
-intégrantes, même si elles ne lui sont pas rattachées.
+###### Art. 22
 
-2 D’autres unités de propulsion peuvent constituer des accessoires d’un
+<sup>1</sup> Les unités de propulsion expressément désignées et inscrites au registre des aéronefs avec un aéronef sont considérées comme parties intégrantes, même si elles ne lui sont pas rattachées.
 
-aéronef.
-Art. 23
-II. Acquisition
-de la propriété
-1. Transfert
+<sup>2</sup> D’autres unités de propulsion peuvent constituer des accessoires d’un aéronef.
 
-1 L’inscription au registre des aéronefs est nécessaire pour l’acquisi-
+### II. Acquisition de la propriété
 
-tion contractuelle de la propriété d’un aéronef.
-2 Le contrat n’est valable qu’en la forme écrite.
+#### 1. Transfert
 
-Art. 24
-2. Prescription
-acquisitive
+###### Art. 23
 
-Les droits de celui qui a été inscrit sans cause légitime au registre des
-aéronefs comme propriétaire ne peuvent plus être contestés lorsqu’il a
-possédé l’aéronef de bonne foi, sans interruption et paisiblement, pendant cinq ans.
+<sup>1</sup> L’inscription au registre des aéronefs est nécessaire pour l’acquisition contractuelle de la propriété d’un aéronef.
 
-III. Perte
+<sup>2</sup> Le contrat n’est valable qu’en la forme écrite.
 
-1 La propriété s’éteint par la radiation de l’inscription et par la perte
+#### 2. Prescription acquisitive
 
-Art. 25
-totale de l’aéronef.
-2 Les dispositions sur la radiation et les cas d’acquisition non enregis-
+###### Art. 24
 
-trés sont réservés.
+Les droits de celui qui a été inscrit sans cause légitime au registre des aéronefs comme propriétaire ne peuvent plus être contestés lorsqu’il a possédé l’aéronef de bonne foi, sans interruption et paisiblement, pendant cinq ans.
 
-5
+### III. Perte
 
-748.217.1
+###### Art. 25
 
-Aviation
+<sup>1</sup> La propriété s’éteint par la radiation de l’inscription et par la perte totale de l’aéronef.
 
-Art. 26
-B. Hypothèque
-sur aéronef
-I. But
+<sup>2</sup> Les dispositions sur la radiation et les cas d’acquisition non enregistrés sont réservés.
 
-1 L’hypothèque
+## B. Hypothèque sur aéronef
 
-sur aéronef peut être constituée pour sûreté d’une
-créance quelconque, actuelle, future ou simplement éventuelle.
+### I. But
 
-2 L’hypothèque sur aéronef constituée même pour sûreté de créances
+###### Art. 26
 
-d’un montant indéterminé ou variable reçoit une case fixe comportant
-indication d’un montant maximum énoncé en monnaie nationale.
-Art. 27
-II. Hypothèque
-globale et
-obligation
-d’emprunt
+<sup>1</sup> L’hypothèque sur aéronef peut être constituée pour sûreté d’une créance quelconque, actuelle, future ou simplement éventuelle.
 
-1 Plusieurs aéronefs peuvent être constitués en gage pour la même
+<sup>2</sup> L’hypothèque sur aéronef constituée même pour sûreté de créances d’un montant indéterminé ou variable reçoit une case fixe comportant indication d’un montant maximum énoncé en monnaie nationale.
 
-créance, lorsqu’ils appartiennent au même propriétaire ou à des codébiteurs solidaires.
-2 Des obligations d’emprunt peuvent être garanties par une hypothèque
+### II. Hypothèque globale et obligation d’emprunt
 
-sur aéronef pour la totalité de l’emprunt.
-Art. 28
-III. Constitution
+###### Art. 27
 
-1 Le droit de gage contractuel est constitué par l’inscription au registre
+<sup>1</sup> Plusieurs aéronefs peuvent être constitués en gage pour la même créance, lorsqu’ils appartiennent au même propriétaire ou à des codébiteurs solidaires.
 
-des aéronefs.
-2 Le contrat n’est valable qu’en la forme écrite.
+<sup>2</sup> Des obligations d’emprunt peuvent être garanties par une hypothèque sur aéronef pour la totalité de l’emprunt.
 
-Art. 29
-IV. Extension
-aux pièces de
-rechange
-1. Conditions
+### III. Constitution
 
-Le droit de gage sur un aéronef peut être étendu à des pièces de
-rechange à condition:
-a.
+###### Art. 28
 
-Qu’il existe un entrepôt fixe en Suisse ou à l’étranger;
+<sup>1</sup> Le droit de gage contractuel est constitué par l’inscription au registre des aéronefs.
 
-b.
+<sup>2</sup> Le contrat n’est valable qu’en la forme écrite.
 
-Que cet entrepôt ait un emplacement distinct;
+### IV. Extension aux pièces de rechange
 
-c.
+#### 1. Conditions
 
-Qu’une inscription bien visible avertisse de l’existence du droit
-de gage et comporte le nom et l’adresse du créancier, ainsi que
-la mention de l’inscription du droit de gage au registre des
-aéronefs.
+###### Art. 29
 
-Art. 30
-2. Constitution
+Le droit de gage sur un aéronef peut être étendu à des pièces de rechange à condition:
+
+- a. Qu’il existe un entrepôt fixe en Suisse ou à l’étranger;
+- b. Que cet entrepôt ait un emplacement distinct;
+- c. Qu’une inscription bien visible avertisse de l’existence du droit de gage et comporte le nom et l’adresse du créancier, ainsi que la mention de l’inscription du droit de gage au registre des aéronefs.
+
+#### 2. Constitution
+
+###### Art. 30
 
 L’extension du droit de gage peut avoir lieu ultérieurement.
-Art. 31
 
-3. Case hypothécaire
+#### 3. Case hypothécaire
 
-Le rang du droit de gage sur les pièces de rechange est indépendant de
-celui du droit de gage sur l’aéronef.
+###### Art. 31
 
-4. Effets
+Le rang du droit de gage sur les pièces de rechange est indépendant de celui du droit de gage sur l’aéronef.
 
-1 Les effets du droit de gage sur les pièces de rechange sont les mêmes
+#### 4. Effets
 
-Art. 32
-que ceux du droit de gage sur les accessoires de l’aéronef.
+###### Art. 32
 
-6
+<sup>1</sup> Les effets du droit de gage sur les pièces de rechange sont les mêmes que ceux du droit de gage sur les accessoires de l’aéronef.
 
-Registre des aéronefs – LF
+<sup>2</sup> Le droit de gage sur les pièces de rechange ne déploie ses effets qu’en faveur du créancier gagiste dont il complète le droit de gage sur aéronef.
 
-748.217.1
+### V. Extinction
 
-2 Le droit de gage sur les pièces de rechange ne déploie ses effets
-qu’en faveur du créancier gagiste dont il complète le droit de gage sur
-aéronef.
+###### Art. 33
 
-Art. 33
-V. Extinction
+<sup>1</sup> Le droit de gage s’éteint par la radiation de l’inscription, par la perte totale de l’aéronef et par sa radiation au registre des aéronefs.
 
-1 Le droit de gage s’éteint par la radiation de l’inscription, par la perte
+<sup>2</sup> En cas de perte totale de l’aéronef, le droit de gage peut être exercé encore pendant six mois sur les pièces de rechange hypothéquées et sur les unités de propulsion qui étaient parties intégrantes de l’aéronef, mais n’ont pas été perdues avec lui.
 
-totale de l’aéronef et par sa radiation au registre des aéronefs.
-2 En cas de perte totale de l’aéronef, le droit de gage peut être exercé
+### VI. Effets
 
-encore pendant six mois sur les pièces de rechange hypothéquées et
-sur les unités de propulsion qui étaient parties intégrantes de l’aéronef,
-mais n’ont pas été perdues avec lui.
-Art. 34
-VI. Effets
-1. Propriété et
-endettement
-a. Dégrèvement
-et dénonciation
+#### 1. Propriété et endettement
 
-1 Le propriétaire de l’aéronef qui n’est pas personnellement tenu de la
+##### a. Dégrèvement et dénonciation
 
-dette hypothécaire peut dégrever son aéronef aux mêmes conditions
-que celles qui sont faites au débiteur pour éteindre la créance; il est
-subrogé aux droits du créancier qu’il désintéresse.
-2 Lorsque le propriétaire de l’aéronef n’est pas personnellement tenu,
+###### Art. 34
 
-la dénonciation du remboursement par le créancier ne lui est opposable
-que si elle a eu lieu tant à son égard qu’à l’égard du débiteur.
-Art. 35
-b. Aliénation
+<sup>1</sup> Le propriétaire de l’aéronef qui n’est pas personnellement tenu de la dette hypothécaire peut dégrever son aéronef aux mêmes conditions que celles qui sont faites au débiteur pour éteindre la créance; il est subrogé aux droits du créancier qu’il désintéresse.
 
-1 Si
+<sup>2</sup> Lorsque le propriétaire de l’aéronef n’est pas personnellement tenu, la dénonciation du remboursement par le créancier ne lui est opposable que si elle a eu lieu tant à son égard qu’à l’égard du débiteur.
 
-l’acquéreur d’un aéronef hypothéqué s’est chargé de la dette,
-l’Office fédéral l’aviation civile en avise le créancier.
+##### b. Aliénation
 
-2 Le débiteur primitif est libéré, à moins que le créancier ne lui déclare
+###### Art. 35
 
-par écrit, dans l’année, qu’il entend ne pas renoncer à ses droits contre
-lui.
-Art. 36
-2. Prescription
+<sup>1</sup> Si l’acquéreur d’un aéronef hypothéqué s’est chargé de la dette, l’Office fédéral l’aviation civile en avise le créancier.
+
+<sup>2</sup> Le débiteur primitif est libéré, à moins que le créancier ne lui déclare par écrit, dans l’année, qu’il entend ne pas renoncer à ses droits contre lui.
+
+#### 2. Prescription
+
+###### Art. 36
 
 L’inscription d’un droit de gage rend la créance imprescriptible.
 
-3. Droit du
-créancier
-a. Etendue
+#### 3. Droit du créancier
 
-1 Le droit de gage frappe l’aéronef avec ses parties intégrantes et ses
+##### a. Étendue
 
-Art. 37
-accessoires.
-2 Sont exceptés les accessoires qui n’appartiennent pas au propriétaire
+###### Art. 37
 
-de l’aéronef.
-Art. 38
-b. Modifications
+<sup>1</sup> Le droit de gage frappe l’aéronef avec ses parties intégrantes et ses accessoires.
 
-1 Le propriétaire a le droit, sans l’assentiment du créancier gagiste,
+<sup>2</sup> Sont exceptés les accessoires qui n’appartiennent pas au propriétaire de l’aéronef.
 
-d’apporter des modifications à l’aéronef et à ses accessoires, ou de
-procéder à des remplacements d’unités de propulsion dans le registre
-7
+##### b. Modifications
 
-748.217.1
+###### Art. 38
 
-Aviation
+<sup>1</sup> Le propriétaire a le droit, sans l’assentiment du créancier gagiste, d’apporter des modifications à l’aéronef et à ses accessoires, ou de procéder à des remplacements d’unités de propulsion dans le registre des aéronefs, pourvu que la valeur du gage n’en soit pas manifestement diminuée.
 
-des aéronefs, pourvu que la valeur du gage n’en soit pas manifestement diminuée.
-2 Le propriétaire de l’aéronef constitué en gage ne peut renoncer vala-
+<sup>2</sup> Le propriétaire de l’aéronef constitué en gage ne peut renoncer valablement à ce droit.
 
-blement à ce droit.
-Art. 39
-4. Droit de gage
-subsidiaire
-a. En général
+#### 4. Droit de gage subsidiaire
 
-Le créancier gagiste possède une hypothèque légale sur les prétentions
-que peut faire valoir le propriétaire ensuite de la confiscation durable,
-de la détérioration, de la destruction ou de toute autre perte de l’aéronef hypothéqué.
+##### a. En général
 
-b. Autoassurance
+###### Art. 39
 
-1 Lorsqu’un aéronef hypothéqué est confisqué d’une manière durable,
+Le créancier gagiste possède une hypothèque légale sur les prétentions que peut faire valoir le propriétaire ensuite de la confiscation durable, de la détérioration, de la destruction ou de toute autre perte de l’aéronef hypothéqué.
 
-Art. 40
-détérioré, détruit ou perdu de quelque autre façon et lorsque son propriétaire avait constitué, en prévision de tels dommages, une réserve de
-biens, le créancier gagiste acquiert du fait de la confiscation, de la
-détérioration, de la destruction ou de toute autre perte de l’aéronef, une
-hypothèque légale sur cette réserve.
-2 L’étendue du droit de gage dépend du rang de l’hypothèque sur aéro-
+##### b. Autoassurance
 
-nef, de l’importance du dommage et du montant de la créance.
-3 Le rang de ce droit de gage par rapport aux droits de gage subsidiai-
+###### Art. 40
 
-res résultant d’autres dommages est déterminé par le moment où survient le dommage.
-Art. 41
-c. Dégrèvement
+<sup>1</sup> Lorsqu’un aéronef hypothéqué est confisqué d’une manière durable, détérioré, détruit ou perdu de quelque autre façon et lorsque son propriétaire avait constitué, en prévision de tels dommages, une réserve de biens, le créancier gagiste acquiert du fait de la confiscation, de la détérioration, de la destruction ou de toute autre perte de l’aéronef, une hypothèque légale sur cette réserve.
 
-Les biens grevés d’un droit de gage subsidiaire doivent être remis au
-propriétaire, contre sûretés suffisantes, s’il en a besoin pour remettre
-en état ou pour remplacer l’aéronef.
+<sup>2</sup> L’étendue du droit de gage dépend du rang de l’hypothèque sur aéronef, de l’importance du dommage et du montant de la créance.
 
-VII. Sûretés
-1. Dépréciation
-de l’aéronef
-a. Mesures
-conservatoires
+<sup>3</sup> Le rang de ce droit de gage par rapport aux droits de gage subsidiaires résultant d’autres dommages est déterminé par le moment où survient le dommage.
 
-1 Lorsque le propriétaire ou l’exploitant diminue la valeur d’un aéronef
+##### c. Dégrèvement
 
-Art. 42
-hypothéqué, le créancier peut lui faire intimer par le juge l’ordre de
-cesser tous actes dommageables. Il en est de même pour les biens qui
-pourraient être grevés d’un droit de gage subsidiaire.
-2 Le créancier peut être autorisé par le juge à prendre les mesures
+###### Art. 41
 
-nécessaires et il a même le droit, s’il y a péril en la demeure, de les
-prendre de son chef. Le propriétaire peut exiger le remboursement des
-frais ainsi encourus.
+Les biens grevés d’un droit de gage subsidiaire doivent être remis au propriétaire, contre sûretés suffisantes, s’il en a besoin pour remettre en état ou pour remplacer l’aéronef.
 
-8
+### VII. Sûretés
 
-Registre des aéronefs – LF
+#### 1. Dépréciation de l’aéronef
 
-748.217.1
+##### a. Mesures conservatoires
 
-Art. 43
-1 En cas de dépréciation de l’aéronef, le créancier peut exiger du débib. Sûretés,
-rétablissement de
-l’état antérieur et teur des sûretés ou le rétablissement de l’état antérieur, en tant qu’il
-remboursement
-n’est pas couvert par un droit de gage subsidiaire.
-2 Il peut aussi demander des sûretés s’il existe un danger de déprécia-
+###### Art. 42
 
-tion.
-3 Il est en droit de réclamer un remboursement suffisant pour sa garan-
+<sup>1</sup> Lorsque le propriétaire ou l’exploitant diminue la valeur d’un aéronef hypothéqué, le créancier peut lui faire intimer par le juge l’ordre de cesser tous actes dommageables. Il en est de même pour les biens qui pourraient être grevés d’un droit de gage subsidiaire.
 
-tie, lorsque le débiteur ne s’exécute pas dans le délai fixé par le juge.
-Art. 44
-2. Echéance en
-cas de radiation
+<sup>2</sup> Le créancier peut être autorisé par le juge à prendre les mesures nécessaires et il a même le droit, s’il y a péril en la demeure, de les prendre de son chef. Le propriétaire peut exiger le remboursement des frais ainsi encourus.
 
-Lorsqu’un motif de radiation d’un avion hypothéqué est annoté dans le
-registre des aéronefs, le créancier peut exiger le remboursement de la
-dette.
-Art. 45
+##### b. Sûretés, rétablissement de l’état antérieur et remboursement
 
-VIII. Garantie
-hypothécaire
-1. Etendue de la
-garantie
+###### Art. 43
 
-Le droit de gage garantit au créancier le capital, les frais de poursuite
-et les intérêts de trois années échus au moment de l’ouverture de la
-faillite ou de la réquisition de vente et ceux qui ont couru depuis la
-dernière échéance.
-Art. 46
+<sup>1</sup> En cas de dépréciation de l’aéronef, le créancier peut exiger du débiteur des sûretés ou le rétablissement de l’état antérieur, en tant qu’il n’est pas couvert par un droit de gage subsidiaire.
 
-2. Mode de
-réalisation
+<sup>2</sup> Il peut aussi demander des sûretés s’il existe un danger de dépréciation.
 
-Faute par le débiteur de satisfaire à ses obligations, le créancier a le
-droit de se payer, par voie d’exécution forcée, sur le prix de vente de
-l’aéronef.
-Art. 47
+<sup>3</sup> Il est en droit de réclamer un remboursement suffisant pour sa garantie, lorsque le débiteur ne s’exécute pas dans le délai fixé par le juge.
 
-C. Hypothèques
-légales
-I. Cas
+#### 2. Échéance en cas de radiation
 
-Un droit de gage légal sur un aéronef déterminé peut être inscrit pour
-garantir:
-a.
+###### Art. 44
 
-Les créances provenant de l’assistance ou du sauvetage de
-l’aéronef;
+Lorsqu’un motif de radiation d’un avion hypothéqué est annoté dans le registre des aéronefs, le créancier peut exiger le remboursement de la dette.
 
-b.
+### VIII. Garantie hypothécaire
 
-Les créances provenant de dépenses extraordinaires indispensables pour conserver l’aéronef ou faire valoir des droits contre
-des tiers tenus à indemnité en cas de confiscation durable, de
-détérioration, de destruction ou de toute autre perte de l’aéronef.
+#### 1. Étendue de la garantie
 
-Art. 48
-II. Constitution
-et effets
-1. Inscription au
-registre des
-aéronefs
+###### Art. 45
 
-Le droit de gage légal s’éteint si le bénéficiaire, dans les trois mois qui
-suivent la naissance de son droit:
+Le droit de gage garantit au créancier le capital, les frais de poursuite et les intérêts de trois années échus au moment de l’ouverture de la faillite ou de la réquisition de vente et ceux qui ont couru depuis la dernière échéance.
 
-9
+#### 2. Mode de réalisation
 
-748.217.1
+###### Art. 46
 
-Aviation
+Faute par le débiteur de satisfaire à ses obligations, le créancier a le droit de se payer, par voie d’exécution forcée, sur le prix de vente de l’aéronef.
 
-a.
+## C. Hypothèques légales
 
-Ne remet pas à l’Office fédéral l’aviation civile une reconnaissance de la dette et du droit de gage signée par le débiteur et
-par le propriétaire ou n’a pas intenté action;
+### I. Cas
 
-b.
+###### Art. 47
 
-Ne déclare pas le droit de gage en vue de son inscription dans
-le registre des aéronefs.
+Un droit de gage légal sur un aéronef déterminé peut être inscrit pour garantir:
 
-Art. 49
-2. Rang
+- a. Les créances provenant de l’assistance ou du sauvetage de l’aéronef;
+- b. Les créances provenant de dépenses extraordinaires indispensables pour conserver l’aéronef ou faire valoir des droits contre des tiers tenus à indemnité en cas de confiscation durable, de détérioration, de destruction ou de toute autre perte de l’aéronef.
 
-1 Les droits de gage légaux sont privilégiés par rapport à tous les autres
+### II. Constitution et effets
 
-droits réels constitués jusqu’au moment où ils sont annoncés.
-2 Les
+#### 1. Inscription au registre des aéronefs
 
-droits de gage légaux prennent rang entre eux dans l’ordre
-inverse des événements qui les ont fait naître; ils reçoivent le même
-rang s’ils sont relatifs à des créances provenant du même événement.
-Art. 50
+###### Art. 48
 
-3. Effets
+Le droit de gage légal s’éteint si le bénéficiaire, dans les trois mois qui suivent la naissance de son droit:
 
-1 Les droits de gage légaux sont régis par les dispositions relatives à
+- a. Ne remet pas à l’Office fédéral l’aviation civile une reconnaissance de la dette et du droit de gage signée par le débiteur et par le propriétaire ou n’a pas intenté action;
+- b. Ne déclare pas le droit de gage en vue de son inscription dans le registre des aéronefs.
 
-l’hypothèque sur aéronef.
-2 Le titulaire d’un droit de gage légal n’a aucun droit de gage subsi-
+#### 2. Rang
 
-diaire en cas de confiscation, de détérioration, de destruction ou de
-toute autre perte de l’aéronef.
-Art. 51
-D. Exclusion
-d’autres sûretés
+###### Art. 49
 
-Un droit de rétention, un nantissement ou un droit de gage légal autres
-que ceux qui sont prévus par la présente loi ne peuvent être constitués
-sur des aéronefs et des pièces de rechange.
+<sup>1</sup> Les droits de gage légaux sont privilégiés par rapport à tous les autres droits réels constitués jusqu’au moment où ils sont annoncés.
 
-Chapitre IV. L’exécution forcée portant sur des aéronefs
-Art. 52
-I. En général
+<sup>2</sup> Les droits de gage légaux prennent rang entre eux dans l’ordre inverse des événements qui les ont fait naître; ils reçoivent le même rang s’ils sont relatifs à des créances provenant du même événement.
 
-L’exécution forcée portant sur des aéronefs a lieu selon les règles de
-l’exécution forcée en matière d’immeubles, sauf disposition contraire
-de la présente loi ou du règlement d’exécution du 2 septembre 196010.
-Art. 53
+#### 3. Effets
 
-II. Compétence
-1. Aéronefs
-suisses
+###### Art. 50
 
-10
+<sup>1</sup> Les droits de gage légaux sont régis par les dispositions relatives à l’hypothèque sur aéronef.
 
-10
+<sup>2</sup> Le titulaire d’un droit de gage légal n’a aucun droit de gage subsidiaire en cas de confiscation, de détérioration, de destruction ou de toute autre perte de l’aéronef.
 
-Pour la réalisation du gage constitué sur un aéronef suisse ou les pièces
-de rechange, est compétent l’office des poursuites du lieu désigné dans
-le registre des aéronefs comme domicile du propriétaire.
+## D. Exclusion d’autres sûretés
 
-RS 748.217.11
+###### Art. 51
 
-Registre des aéronefs – LF
+Un droit de rétention, un nantissement ou un droit de gage légal autres que ceux qui sont prévus par la présente loi ne peuvent être constitués sur des aéronefs et des pièces de rechange.
 
-748.217.1
+# Chapitre IV L’exécution forcée portant sur des aéronefs
 
-Art. 54
-2. Aéronefs
-étrangers
+## I. En général
 
-L’office suisse des poursuites dans l’arrondissement duquel se trouvent l’aéronef ou les pièces de rechange est compétent pour la poursuite en réalisation du gage constitué sur un aéronef étranger ou sur les
-pièces de rechange des entreprises étrangères.
-Art. 55
+###### Art. 52
 
-III. Procédure
-1. Poursuite,
-saisie,
-administration
-a. Délai de
-paiement
+L’exécution forcée portant sur des aéronefs a lieu selon les règles de l’exécution forcée en matière d’immeubles, sauf disposition contraire de la présente loi ou du règlement d’exécution du 2 septembre 1960[^12].
 
-Dans la poursuite en réalisation de gage, le délai de paiement à fixer au
-débiteur est d’un mois.
+## II. Compétence
 
-b. Administration
+### 1. Aéronefs suisses
 
-1 Dans la poursuite en réalisation de gage, l’office des poursuites est
+###### Art. 53
 
-Art. 56
-chargé de l’administration du gage dès la notification du commandement de payer, à moins que le créancier n’y renonce.
-2 La même règle est applicable après la saisie de l’aéronef.
-3 L’aéronef et les pièces de rechange peuvent être mis sous la garde de
+Pour la réalisation du gage constitué sur un aéronef suisse ou les pièces de rechange, est compétent l’office des poursuites du lieu désigné dans le registre des aéronefs comme domicile du propriétaire.
 
-l’autorité ou être confiés à la garde d’un tiers.
-Art. 57
-2. Réalisation
-a. Demande de
-réalisation
+### 2. Aéronefs étrangers
 
-1 La vente du gage peut être requise un mois au plus tôt et un an au
+###### Art. 54
 
-plus tard après la saisie.
-2 Dans la poursuite en réalisation de gage, les délais commencent à
+L’office suisse des poursuites dans l’arrondissement duquel se trouvent l’aéronef ou les pièces de rechange est compétent pour la poursuite en réalisation du gage constitué sur un aéronef étranger ou sur les pièces de rechange des entreprises étrangères.
 
-courir dès la notification du commandement de payer.
-Art. 58
-b. Mode de
-réalisation
+## III. Procédure
 
-1 La vente aux enchères a lieu dans le cours du troisième mois après la
+### 1. Poursuite, saisie, administration
 
-réquisition de vente.
-2 La vente aux enchères peut être remplacée par une vente de gré à gré,
+#### a. Délai de paiement
 
-si tous les intéressés le demandent.
-Art. 59
-c. Conditions de
-la vente
+###### Art. 55
 
-1 Les conditions de la vente restent déposées au moins un mois avant
+Dans la poursuite en réalisation de gage, le délai de paiement à fixer au débiteur est d’un mois.
 
-les enchères à l’office des poursuites, où chacun peut en prendre connaissance.
-2 Elles doivent indiquer en particulier:
+#### b. Administration
 
-a.
+###### Art. 56
 
-Que l’aéronef sera adjugé à l’adjudicataire franc de toutes
-charges qui ne sont pas préférables à la créance du poursuivant;
-11
+<sup>1</sup> Dans la poursuite en réalisation de gage, l’office des poursuites est chargé de l’administration du gage dès la notification du commandement de payer, à moins que le créancier n’y renonce.
 
-748.217.1
+<sup>2</sup> La même règle est applicable après la saisie de l’aéronef.
 
-Aviation
+<sup>3</sup> L’aéronef et les pièces de rechange peuvent être mis sous la garde de l’autorité ou être confiés à la garde d’un tiers.
 
-b.
+### 2. Réalisation
 
-Que l’adjudicataire doit assumer les charges préférables à la
-créance du poursuivant, à l’exception des dettes hypothécaires
-payées tout d’abord sur le produit de la vente, faute d’arrangement contraire entre les intéressés, et cela, même si la dette
-n’est pas exigible.
+#### a. Demande de réalisation
 
-Art. 60
-d. Recours
+###### Art. 57
 
-1 L’acquisition de la propriété par l’adjudicataire ne peut être attaquée
+<sup>1</sup> La vente du gage peut être requise un mois au plus tôt et un an au plus tard après la saisie.
 
-qu’au moyen d’une plainte tendant à l’annulation de l’adjudication.
-2 Le délai de recours est de trente jours; pour les aéronefs étrangers, les
+<sup>2</sup> Dans la poursuite en réalisation de gage, les délais commencent à courir dès la notification du commandement de payer.
 
-délais plus longs imposés par les accords internationaux sont réservés.
+#### b. Mode de réalisation
 
-Chapitre V. Dispositions pénales11
-Art. 61 et 6212
-I. …
+###### Art. 58
 
-Art. 6313
-II. Dispositions
-pénales et
-juridiction
-pénale
-1. Contraventions
+<sup>1</sup> La vente aux enchères a lieu dans le cours du troisième mois après la réquisition de vente.
 
-Quiconque contrevient au devoir imposé par le règlement d’exécution
-du 2 septembre 196014 de la présente loi de faire une déclaration à
-l’Office fédéral de l’aviation civile,
-quiconque, au moment de l’inscription d’un aéronef ou d’autres annotations au registre des aéronefs, déclare de façon inexacte à l’Office
-fédéral de l’aviation civile ou passe sous silence des faits essentiels,
-quiconque, indûment, rend méconnaissable, enlève ou déplace
-l’inscription apposée sur une réserve de pièces de rechange hypothéquée,
+<sup>2</sup> La vente aux enchères peut être remplacée par une vente de gré à gré, si tous les intéressés le demandent.
+
+#### c. Conditions de la vente
+
+###### Art. 59
+
+<sup>1</sup> Les conditions de la vente restent déposées au moins un mois avant les enchères à l’office des poursuites, où chacun peut en prendre connaissance.
+
+<sup>2</sup>
+
+Elles doivent indiquer en particulier:
+
+- a. que l’aéronef sera adjugé à l’adjudicataire franc de toutes charges qui ne sont pas préférables à la créance du poursuivant;
+- b. que l’adjudicataire doit assumer les charges préférables à la créance du poursuivant, à l’exception des dettes hypothécaires payées tout d’abord sur le produit de la vente, faute d’arrangement contraire entre les intéressés, et cela, même si la dette n’est pas exigible.
+
+#### d. Recours
+
+###### Art. 60
+
+<sup>1</sup> L’acquisition de la propriété par l’adjudicataire ne peut être attaquée qu’au moyen d’une plainte tendant à l’annulation de l’adjudication.
+
+<sup>2</sup> Le délai de recours est de trente jours; pour les aéronefs étrangers, les délais plus longs imposés par les accords internationaux sont réservés.
+
+# Chapitre V Dispositions pénales[^13]
+
+## I. …
+
+###### Art. 61 et 62[^14]
+
+## II. Dispositions pénales et juridiction pénale
+
+### 1. Contraventions
+
+###### Art. 63[^15]
+
+Quiconque contrevient au devoir imposé par le règlement d’exécution du 2 septembre 1960[^16] de la présente loi de faire une déclaration à l’Office fédéral de l’aviation civile,
+
+quiconque, au moment de l’inscription d’un aéronef ou d’autres annotations au registre des aéronefs, déclare de façon inexacte à l’Office fédéral de l’aviation civile ou passe sous silence des faits essentiels,
+
+quiconque, indûment, rend méconnaissable, enlève ou déplace l’inscription apposée sur une réserve de pièces de rechange hypothéquée,
+
 est puni de l’amende.
-Art. 6415
 
-2. …
+### 2. …
 
-11
-12
-13
-14
-15
+###### Art. 64[^17]
 
-12
+### 3. Droit pénal administratif; compétence
 
-Nouvelle teneur selon le ch. II 26 de l'annexe 1 au code de procédure civile
-du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Abrogés par le ch. II 26 de l'annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en
-vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-RS 748.217.11
-Abrogé par le ch. 16 de l’annexe au DPA (RO 1974 1857; FF 1971 I 1017).
+###### Art. 65[^18]
 
-Registre des aéronefs – LF
+La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^19] est applicable. L’Office fédéral l’aviation civile est l’autorité administrative compétente pour poursuivre et juger.
 
-748.217.1
+# Chapitre VI Dispositions finales
 
-Art. 6516
-3. Droit pénal
-administratif;
-compétence
+## Entrée en vigueur, exécution
 
-La loi fédérale du 22 mars 1974 sur le droit pénal administratif17 est
-applicable. L’Office fédéral l’aviation civile est l’autorité administrative compétente pour poursuivre et juger.
+###### Art. 66
 
-Chapitre VI. Dispositions finales
-Art. 66
-Entrée en
-vigueur
-exécution
+<sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
+<sup>2</sup> Il est chargé de l’exécution.
 
-loi.
-2 Il est chargé de l’exécution.
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1961[^20]
 
-Date de l’entrée en vigueur: 1er janvier 196118
-
-16
-17
-18
-
-Nouvelle teneur selon le ch. 16 de l’annexe au DPA, en vigueur depuis le
-1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-RS 313.0
-ACF du 2 sept. 1960
-
-13
-
-748.217.1
-
-14
-
-Aviation
+[^1]: [RS 1 3]
+[^2]: FF 1959 I 452
+[^3]: RS 210
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Nouvelle teneur selon le ch. 21 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^6]: Introduite par le ch. II 5 de l’annexe 2 à la L du 17 juin 2016 sur l’approvisionnement du pays, en vigueur depuis le 1er juin 2017 (RO 2017 3097; FF 2014 6859).
+[^7]: RS 531
+[^8]: RS 748.217.11
+[^9]: RS 748.0
+[^10]: RS 210
+[^11]: Abrogé par le ch. 83 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^12]: RS 748.217.11
+[^13]: Nouvelle teneur selon le ch. II 26 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^14]: Abrogés par le ch. II 26 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^15]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^16]: RS 748.217.11
+[^17]: Abrogé par le ch. 16 de l’annexe au DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^18]: Nouvelle teneur selon le ch. 16 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^19]: RS 313.0
+[^20]: ACF du 2 sept. 1960
