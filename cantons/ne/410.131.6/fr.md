@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/63339/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/63341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-1er janvier 2017
+1er juin 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -194,10 +194,10 @@ d) la coordination des mesures et des prestations de psychomotricité en
 collaboration avec le centre de psychomotricité et les psychomotriciens;
 e) la coordination des mesures et des prestations d’éducation précoce
 spécialisée avec le service éducatif itinérant;
-f) la coordination avec les services partenaires, notamment le service médicopsychologique pour enfants et adolescents (SMPea), le service des
-institutions pour adultes et mineurs (SIAM), le service de protection de
-l'adulte et la jeunesse (SPAJ), et le service de l’orientation scolaire et
-professionnelle (SOSP);
+f) la coordination avec les services partenaires, notamment le centre
+neuchâtelois de psychiatrie pour enfants et adolescents (CNPea), le service
+de protection de l'adulte et la jeunesse (SPAJ) et le service des formations
+postobligatoires et de l’orientation (SFPO);
 g) la conduite et la gestion de la structure spécialisée pour le soutien itinérant
 aux élèves sourds et malentendants;
 h) le lien fonctionnel avec le soutien itinérant pour les élèves malvoyants;
@@ -219,8 +219,10 @@ des rencontres intercantonales en lien avec l’enseignement spécialisé.
 
 Non publiée
 er
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011 et A du 21
-septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011, A du 21
+septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011 et A du 22 novembre
+er
+2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
 
 3
 
@@ -490,9 +492,9 @@ e) un-e représentant-e des assistants d’inspection;
 f) l’inspecteur-trice de l’enseignement spécialisé;
 g) un-e orthophoniste;
 h) un-e psychomotricien-ne;
-i) un-e représentant-e du SMPea;
-j) un-e représentant-e du SMT;
-k) un-e représentant-e du SOSP;
+i) un-e représentant-e du CNPea;
+j) un-e représentant-e du SPAJ;
+k) un-e représentant-e de l'OCOSP;
 l) un médecin;
 m) un membre de l’association neuchâteloise de pédiatrie;
 n) deux représentants des associations de parents siégeant au sein de la
@@ -503,7 +505,9 @@ o) le-la chef-fe de l’office, qui en assure la présidence.
 
 er
 
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015 et A du 22
+er
+novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
 
 7
 
@@ -567,23 +571,36 @@ CHAPITRE PREMIER
 Disposition générale
 Principe
 
-Art. 34 Le canton assure le paiement des prestations individuelles en matière
-de formation scolaire spéciale auparavant prises en charge par l’assuranceinvalidité, les charges occasionnées par la scolarisation spéciale
+Art. 3415) 1Le canton assure le paiement des prestations individuelles en
+matière de formation scolaire spéciale auparavant prises en charge par
+l’assurance-invalidité, les charges occasionnées par la scolarisation spéciale
 extracantonale, ainsi que les frais de construction et d’exploitation des écoles
 spécialisées au sens de l’article 18.
+2
 
+Sous réserve des dispositions ci-dessous, le règlement d'exécution de la loi
+sur l'aide financière aux établissements spécialisés pour enfants et
+adolescents du canton (RELESEA)16) est applicable.
+
+15)
+16)
+
+8
+
+er
+
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+RSN 832.101
+
+410.131.6
 CHAPITRE 2
 Mesures pédago-thérapeutiques ambulatoires
 Modalités
-
-8
 
 Art. 35 1Les tarifs applicables aux prestations allouées au titre de mesures
 pédago-thérapeutiques ambulatoires sont fixés dans le cadre des conventions
 tarifaires négociées entre les associations professionnelles concernées et le
 département.
-
-410.131.6
 2
 
 Si aucun accord ne peut être trouvé, les tarifs sont fixés par le Conseil d’Etat.
@@ -598,7 +615,7 @@ surveillance financière et pédagogique de l’office.
 Participation des
 parents
 
-Art. 3715) 1Le montant de la participation équitable des parents aux frais de
+Art. 3717) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 22 francs par jour, et à 11.50 francs par repas
 principal pour un externe.
 2
@@ -627,7 +644,7 @@ l’office.
 Disposition
 transitoire
 
-Art. 39bis16) 1Outre les critères médicaux définis à l'article 3 du présent
+Art. 39bis18) 1Outre les critères médicaux définis à l'article 3 du présent
 règlement, sont pris en charge par des mesures pédago-thérapeutiques les
 troubles psychomoteurs graves diagnostiqués sur la base des tests M-ABC,
 NP-MOT.
@@ -636,62 +653,57 @@ NP-MOT.
 D'autres troubles psychomoteurs graves diagnostiqués par observation
 clinique sur la base des échelles de développement reconnues peuvent être
 pris en charge.
-Modification du
-droit antérieur
 
-Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 200617), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c18)
-Art. 5, al. 4, let. c (nouvelle)19)
-Art. 7a (nouveau)20)
-15)
+17)
 
 er
 
 Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008 et A du
 er
 16 novembre 2011 (FO 2011 N° 46) avec effet au 1 janvier 2012
-16)
+18)
 er
 Introduit par A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 septembre 2015
-17)
-RSN 152.100.05
-18)
-Abrogés dans ledit R
-19)
-Texte inséré dans ledit R
 
 9
 
 410.131.6
+Modification du
+droit antérieur
+
+Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
+culture et des sports, du 18 octobre 200619), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c20)
+Art. 5, al. 4, let. c (nouvelle)21)
+Art. 7a (nouveau)22)
 2
 
 Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198921), est
+spécialisés pour enfants et adolescents du canton, du 29 mars 198923), est
 modifié comme suit:
-Article 3a (nouveau)22)
+Article 3a (nouveau)24)
 3
 
 Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198923), est modifié comme suit:
-Article 4a (nouveau)24)
+29 mars 198925), est modifié comme suit:
+Article 4a (nouveau)26)
 4
 
-L’arrêté concernant l’orthophonie, du 2 février 200525), est modifié comme suit:
-Article premier26)
-Art. 227)
-Art. 3, note marginale (nouvelle)28)
-Art. 429)
+L’arrêté concernant l’orthophonie, du 2 février 200527), est modifié comme suit:
+Article premier28)
+Art. 229)
+Art. 3, note marginale (nouvelle)30)
+Art. 431)
 
 5
 
 Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199830), est modifié comme suit:
-Art. 41, al. 231)
+professions de la santé, du 2 mars 199832), est modifié comme suit:
+Art. 41, al. 233)
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200032), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200034), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -707,32 +719,38 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-20)
+19)
 
+RSN 152.100.05
+Abrogés dans ledit R
+21)
 Texte inséré dans ledit R
-RSN 832.101
 22)
 Texte inséré dans ledit R
 23)
-RSN 820.221
+RSN 832.101
 24)
 Texte inséré dans ledit R
 25)
-RSN 410.840
+RSN 820.221
 26)
-Texte inséré dans ledit A
+Texte inséré dans ledit R
 27)
-Texte inséré dans ledit A
+RSN 410.840
 28)
 Texte inséré dans ledit A
 29)
 Texte inséré dans ledit A
 30)
-RSN 801.100
+Texte inséré dans ledit A
 31)
-Texte inséré dans ledit R
+Texte inséré dans ledit A
 32)
+RSN 801.100
+33)
+Texte inséré dans ledit R
+34)
 RSN 410.106
-21)
+20)
 
 10
