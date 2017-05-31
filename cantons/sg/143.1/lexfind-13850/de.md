@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/70193/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/70194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.1
 
 Personalgesetz
-vom 25. Januar 2011 (Stand 1. Juni 2016)
+vom 25. Januar 2011 (Stand 1. Juni 2017)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 27. April 20101 Kenntnis genommen und
@@ -1098,10 +1098,10 @@ Art. 74
 b) Zuständigkeit
 
 Für die Einleitung einer Administrativuntersuchung sind zuständig:
-a) der Kantonsrat gegenüber Mitgliedern der Regierung und gegenüber der
+a)* der Kantonsrat gegenüber Mitgliedern der Regierung und gegenüber der
 Staatsekretärin oder dem Staatssekretär sowie gegenüber Richterinnen und
-Richtern des Kantonsgerichtes und des Verwaltungsgerichtes;
-b) das Verwaltungsgericht gegenüber Richterinnen und Richtern der Verwaltungsrekurskommission und des Versicherungsgerichtes;
+Richtern des Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes;
+b)* das Verwaltungsgericht gegenüber Richterinnen und Richtern der Verwaltungsrekurskommission;
 c) das Kantonsgericht gegenüber Richterinnen und Richtern der Kreisgerichte
 sowie gegenüber Mitgliedern von Schlichtungsbehörden, soweit diese in einem Arbeitsverhältnis zum Kanton stehen;
 d) die Anklagekammer gegenüber Staatsanwältinnen und Staatsanwälten, Jugendanwältinnen und Jugendanwälten sowie Sachbearbeiterinnen und Sachbearbeitern mit staatsanwaltlichen oder jugendanwaltlichen Befugnissen;
@@ -1154,13 +1154,14 @@ b) vor Anordnung einer personalrechtlichen Massnahme.
 
 VII. Streiterledigung
 Art. 78
-1
 
 (7.)
 
 Rechtsmittel
 
-Das Verwaltungsgericht beurteilt personalrechtliche Klagen.
+Die Verwaltungsrekurskommission beurteilt personalrechtliche Klagen in erster,
+das Verwaltungsgericht in zweiter Instanz.*
+1
 
 Das Anhängigmachen der personalrechtlichen Klage setzt das Schlichtungsverfahren vor der Schlichtungsstelle für Personalsachen voraus.
 2
@@ -1183,7 +1184,7 @@ b) zur Geltendmachung von vermögensrechtlichen Ansprüchen:
 2. wegen Kündigung oder fristloser Kündigung. Klagegrund bildet die Verletzung von Art. 20 bis 23 dieses Erlasses.
 1
 
-Ausgenommen von der personalrechtlichen Klage nach Abs. 1 Bst. b dieser Bestimmung sind Ansprüche der Mitarbeiterin oder des Mitarbeiters aus öffentlich-rechtlichen Versicherungen.
+Ausgenommen von der personalrechtlichen Klage nach Abs. 1 Bst. b dieser Bestimmung sind Ansprüche der Mitarbeiterin oder des Mitarbeiters aus öffentlichrechtlichen Versicherungen.
 2
 
 Art. 80
@@ -1207,7 +1208,16 @@ Art. 81
 
 c) Frist
 
-Die personalrechtliche Klage ist innert sechs Monaten seit Abschluss des Schlichtungsverfahrens zu erheben.
+Die personalrechtliche Klage vor der Verwaltungsrekurskommission ist innert
+drei Monaten seit Abschluss des Schlichtungsverfahrens zu erheben.*
+1
+
+Art. 81bis*
+
+cbis) Rechtsmittel
+
+Der Entscheid der Verwaltungsrekurskommission kann innert vierzehn Tagen
+mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 1
 
 Art. 82
@@ -1216,7 +1226,7 @@ d) Verfahren und Kosten
 
 Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes
 über die Verwaltungsrechtspflege vom 16. Mai 196515 über die öffentlich-rechtliche
-Klage vor Verwaltungsgericht.
+Klage vor der Verwaltungsrekurskommission.*
 1
 
 Es werden keine amtlichen Kosten erhoben. Art. 114 Bst. c der Schweizerischen
@@ -1252,14 +1262,6 @@ Wer wegen Kündigung eine Entschädigung geltend machen will, reicht das
 Schlichtungsbegehren bis spätestens Ende der Kündigungsfrist ein.
 1
 
-Art. 85
-
-c) Verständigungsverhandlung
-1. Durchführung
-
-Die Schlichtungsstelle in Personalsachen führt innert vierzehn Tagen seit Einreichung des Schlichtungsbegehrens die Verständigungsverhandlung durch.
-1
-
 15
 16
 
@@ -1269,8 +1271,17 @@ SR 272.
 21
 
 143.1
-Sie kann mit Zustimmung der Vertragsparteien innert vierzehn Tagen seit der
-Verständigungsverhandlung eine zweite Verständigungsverhandlung durchführen.
+Art. 85
+
+c) Verständigungsverhandlung
+1. Durchführung
+
+Die Schlichtungsstelle in Personalsachen führt in der Regel innert einem Monat
+seit Einreichung des Schlichtungsbegehrens die Verständigungsverhandlung
+durch.*
+1
+
+Sie kann mit Zustimmung der Vertragsparteien eine zweite Verständigungsverhandlung durchführen.*
 2
 
 Die Vertragsparteien erscheinen persönlich. Die oder der Vorsitzende kann im
@@ -1322,22 +1333,23 @@ Bezeichnung
 Magistratspersonen sind:
 a) Regierungsrätinnen und Regierungsräte;
 b) Staatssekretärin oder Staatssekretär;
-c) Kantonsrichterinnen und Kantonsrichter;
-d) Präsidentin oder Präsident des Verwaltungsgerichtes.
 1
-
-Art. 90
-1
-
-Besoldungsverordnung
-
-Die Regierung erlässt eine Besoldungsverordnung für Magistratspersonen.
 
 22
 
 (8.)
 
 143.1
+c) Kantonsrichterinnen und Kantonsrichter;
+d)* hauptamtliche Mitglieder des Verwaltungsgerichtes.
+Art. 90
+
+Besoldungsverordnung
+
+1
+
+Die Regierung erlässt eine Besoldungsverordnung für Magistratspersonen.
+
 2
 
 Die Besoldungsverordnung bedarf der Genehmigung des Kantonsrates. 17
@@ -1352,14 +1364,6 @@ Die Regierung kann durch Verordnung Bestimmungen über das Arbeitsverhältnis de
 2
 
 Im Übrigen wird dieser Erlass auf Magistratspersonen sachgemäss angewendet.
-
-17
-
-Vgl. GRB über die Besoldung der Magistratspersonen vom 12. April 1988, sGS 143.21.
-
-23
-
-143.1
 
 IX. Schlussbestimmungen
 Art. 92
@@ -1394,6 +1398,31 @@ Art. 99
 
 25
 
+17
+18
+19
+20
+21
+22
+23
+24
+25
+
+(9.)
+
+Vgl. GRB über die Besoldung der Magistratspersonen vom 12. April 1988, sGS 143.21.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+23
+
+143.1
 Art. 100
 
 26
@@ -1418,41 +1447,6 @@ Art. 105
 
 31
 
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-
-24
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-(9.)
-
-143.1
 Art. 106
 
 32
@@ -1482,6 +1476,25 @@ Ist der Anspruch nach Art. 46 Bst. a in Verbindung mit Art. 47 bis 51 dieses Erl
 diesem Erlass berechnet. Die nach bisherigem Recht erbrachten Leistungen werden angerechnet.
 1
 
+26
+27
+28
+29
+30
+31
+32
+
+24
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+143.1
 Art. 110
 
 d) personalrechtliche Massnahmen und Streiterledigung
@@ -1510,10 +1523,6 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
-32
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
 25
 
 143.1
@@ -1525,12 +1534,30 @@ Ingress
 Art. 10
 Art. 52, Abs. 2
 Art. 67, Abs. 1
+Art. 74, Abs. 1, a)
+Art. 74, Abs. 1, b)
+Art. 78, Abs. 1
+Art. 81, Abs. 1
+Art. 81bis
+Art. 82, Abs. 1
+Art. 85, Abs. 1
+Art. 85, Abs. 2
+Art. 89, Abs. 1, d)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
@@ -1539,6 +1566,15 @@ nGS-Fundstelle
 47-44
 2016-039
 2015-003
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
 
 Erlassdatum
 25.01.2011
@@ -1546,6 +1582,15 @@ Erlassdatum
 31.01.2012
 04.08.2015
 18.11.2014
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
 
 Vollzugsbeginn
 25.01.2011
@@ -1553,6 +1598,15 @@ Vollzugsbeginn
 keine Angabe
 01.06.2016
 18.11.2014
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Änderungstyp
 Grunderlass
@@ -1560,6 +1614,15 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 47–31
@@ -1567,6 +1630,15 @@ nGS-Fundstelle
 2015-003
 2015-003
 2016-039
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
+2017-032
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1575,6 +1647,15 @@ Erlassdatum
 18.11.2014
 18.11.2014
 04.08.2015
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
+31.01.2017
 
 26
 
@@ -1584,6 +1665,15 @@ keine Angabe
 18.11.2014
 18.11.2014
 01.06.2016
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Bestimmung
 Erlass
@@ -1591,3 +1681,12 @@ Art. 10
 Ingress
 Art. 67, Abs. 1
 Art. 52, Abs. 2
+Art. 74, Abs. 1, a)
+Art. 74, Abs. 1, b)
+Art. 78, Abs. 1
+Art. 81, Abs. 1
+Art. 81bis
+Art. 82, Abs. 1
+Art. 85, Abs. 1
+Art. 85, Abs. 2
+Art. 89, Abs. 1, d)
