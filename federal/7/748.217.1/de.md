@@ -5,825 +5,582 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297"
 title: "Bundesgesetz vom 7. Oktober 1959 über das Luftfahrzeugbuch"
 short: "LBG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20170601/de/xml/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20170601-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über das Luftfahrzeugbuch
-
 748.217.1
 
-vom 7. Oktober 1959 (Stand am 1. Januar 2011)
+Bundesgesetz <br>über das Luftfahrzeugbuch
+
+vom 7. Oktober 1959 (Stand am 1. Juni 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 37ter und 64 der Bundesverfassung1,
-nach Einsicht in eine Botschaft des Bundesrates vom 13. März 19592,
+
+gestützt auf die Artikel 37<sup>ter</sup> und 64 der Bundesverfassung[^1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 13. März 1959[^2],
+
 beschliesst:
 
-Erster Abschnitt: Anwendungsbereich
-Art. 1
-I. Schweizerische Luftfahrzeuge
+# Erster Abschnitt: Anwendungsbereich
 
-1 Dieses Gesetz findet Anwendung auf alle in das schweizerische Luft-
+## I. Schweizerische Luftfahrzeuge
 
-fahrzeugbuch aufgenommenen Luftfahrzeuge.
-2 Luftfahrzeuge, die im schweizerischen Luftfahrzeugregister eingetra-
+###### Art. 1
 
-gen sind, werden auf Antrag des Eigentümers in das Luftfahrzeugbuch
-aufgenommen.
-Art. 2
-II. Ausländische
-Luftfahrzeuge
+<sup>1</sup> Dieses Gesetz findet Anwendung auf alle in das schweizerische Luftfahrzeugbuch aufgenommenen Luftfahrzeuge.
 
-1 Auf ausländische Luftfahrzeuge findet dieses Gesetz nach Massgabe
+<sup>2</sup> Luftfahrzeuge, die im schweizerischen Luftfahrzeugregister eingetragen sind, werden auf Antrag des Eigentümers in das Luftfahrzeugbuch aufgenommen.
 
-der staatsvertraglichen Vereinbarungen sinngemäss Anwendung.
-2 Im übrigen richten sich Bestand und Wirkungen dinglicher Rechte an
+## II. Ausländische Luftfahrzeuge
 
-einem ausländischen Luftfahrzeug nach den am Orte des Registereintrags geltenden Regeln. Die Bestimmungen des Zivilgesetzbuches3
-über Fahrnis zum Schutze des gutgläubigen Rechtserwerbs sind jedoch
-anwendbar, wenn sich das Luftfahrzeug zur Zeit der Begründung des
-Rechts in der Schweiz befand.
+###### Art. 2
 
-Zweiter Abschnitt: Das Luftfahrzeugbuch
-Art. 3
-I. Bestand des
-Luftfahrzeugbuches
+<sup>1</sup> Auf ausländische Luftfahrzeuge findet dieses Gesetz nach Massgabe der staatsvertraglichen Vereinbarungen sinngemäss Anwendung.
 
-Über die dinglichen Rechte an den Luftfahrzeugen, welche diesem
-Gesetz unterworfen sind, wird vom Eidgenössischen Luftamt ein Luftfahrzeugbuch geführt.
+<sup>2</sup> Im übrigen richten sich Bestand und Wirkungen dinglicher Rechte an einem ausländischen Luftfahrzeug nach den am Orte des Registereintrags geltenden Regeln. Die Bestimmungen des Zivilgesetzbuches[^3] über Fahrnis zum Schutze des gutgläubigen Rechtserwerbs sind jedoch anwendbar, wenn sich das Luftfahrzeug zur Zeit der Begründung des Rechts in der Schweiz befand.
 
-AS 1960 1245
-1
-[BS 1 3]
-2
-BBl 1959 I 452
-3
-SR 210
+# Zweiter Abschnitt: Das Luftfahrzeugbuch
 
-1
+## I. Bestand des Luftfahrzeugbuches
 
-748.217.1
+###### Art. 3
 
-Luftfahrt
+Über die dinglichen Rechte an den Luftfahrzeugen, welche diesem Gesetz unterworfen sind, wird vom Eidgenössischen Luftamt ein Luftfahrzeugbuch geführt.
 
-Art. 4
-II. Inhalt des
-Luftfahrzeugbuches
-1. Eintragungen
+## II. Inhalt des Luftfahrzeugbuches
 
-In das Luftfahrzeugbuch werden das Eigentum und die Pfandrechte an
-Luftfahrzeugen eingetragen.
-Art. 5
+### 1. Eintragungen
 
-2. Vormerkungen
+###### Art. 4
+
+In das Luftfahrzeugbuch werden das Eigentum und die Pfandrechte an Luftfahrzeugen eingetragen.
+
+### 2. Vormerkungen
+
+###### Art. 5
 
 Im Luftfahrzeugbuch können vorgemerkt werden:
-a.4 Verfügungsbeschränkungen auf Grund einer amtlichen Anordnung zur Sicherung streitiger oder vollziehbarer Ansprüche
-sowie auf Grund einer Pfändung;
-b.
 
-vorläufige Eintragungen zur Sicherung behaupteter dinglicher
-Rechte oder im Falle der vom Gesetz zugelassenen Ergänzung
-des Ausweises;
+- a.[^4] Verfügungsbeschränkungen auf Grund einer amtlichen Anordnung zur Sicherung streitiger oder vollziehbarer Ansprüche sowie auf Grund einer Pfändung;
+- b. vorläufige Eintragungen zur Sicherung behaupteter dinglicher Rechte oder im Falle der vom Gesetz zugelassenen Ergänzung des Ausweises;
+- c. das Recht auf Nachrücken eines Pfandrechts in eine vorgehende leere Pfandstelle;
+- d. das Recht auf Benützung des Luftfahrzeugs, sofern es in einem Miet oder Chartervertrag auf mindestens sechs Monate vereinbart ist;
+- e.[^5] das Aussonderungs- und Pfandrecht des Bundes nach Artikel 37 des Landesversorgungsgesetzes vom 17. Juni 2016[^6].
 
-c.
+### 3. Anmerkungen
 
-das Recht auf Nachrücken eines Pfandrechts in eine vorgehende leere Pfandstelle;
+###### Art. 6
 
-d.
+Die Zugehör eines Luftfahrzeugs wird auf Begehren des Eigentümers im Luftfahrzeugbuch angemerkt.
 
-das Recht auf Benützung des Luftfahrzeugs, sofern es in einem
-Miet oder Chartervertrag auf mindestens sechs Monate vereinbart ist.
+## III. Einrichtung und Führung des Luftfahrzeugbuches
 
-Art. 6
-3. Anmerkungen
+### 1. Allgemeines
 
-Die Zugehör eines Luftfahrzeugs wird auf Begehren des Eigentümers
-im Luftfahrzeugbuch angemerkt.
-Art. 7
+###### Art. 7
 
-III. Einrichtung
-und Führung des
-Luftfahrzeugbuches
-1. Allgemeines
+Für die Einrichtung und Führung des Luftfahrzeugbuches gelten sinngemäss die Bestimmungen über das Grundbuch und das Schiffsregister, soweit nicht dieses Gesetz oder die Vollziehungsverordnung vom 2. September 1960[^7] etwas anderes vorsehen.
 
-Für die Einrichtung und Führung des Luftfahrzeugbuches gelten sinngemäss die Bestimmungen über das Grundbuch und das Schiffsregister, soweit nicht dieses Gesetz oder die Vollziehungsverordnung vom
-2. September 19605 etwas anderes vorsehen.
+### 2. Aufnahme
 
-2. Aufnahme
+###### Art. 8
 
-1 Die Anmeldung eines Luftfahrzeugs zur Aufnahme in das Luftfahr-
+<sup>1</sup> Die Anmeldung eines Luftfahrzeugs zur Aufnahme in das Luftfahrzeugbuch erfolgt schriftlich.
 
-Art. 8
-zeugbuch erfolgt schriftlich.
-2 Nach der Anmeldung fordert das Eidgenössische Luftamt öffentlich
+<sup>2</sup> Nach der Anmeldung fordert das Eidgenössische Luftamt öffentlich zur Einreichung allfälliger Einsprachen und zur Anmeldung allfällig bestehender Rechte Dritter auf.
 
-zur Einreichung allfälliger Einsprachen und zur Anmeldung allfällig
-bestehender Rechte Dritter auf.
-3 Nach der Aufnahme führt das Eidgenössische Luftamt die Lasten-
+<sup>3</sup> Nach der Aufnahme führt das Eidgenössische Luftamt die Lastenbereinigung durch.
 
-bereinigung durch.
+### 3. Streichung
 
-4
-5
+#### a. Streichungsgründe
 
-2
+###### Art. 9
 
-Fassung gemäss Anhang Ziff. 21 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227; BBl 1991 III 1).
-SR 748.217.11
+Ein Luftfahrzeug wird im Luftfahrzeugbuch gestrichen, wenn der Eigentümer mit Zustimmung der dinglich Berechtigten die Löschung im Luftfahrzeugregister beantragt, oder wenn diese gemäss den Vollziehungsbestimmungen zum Luftfahrtgesetz vom 21. Dezember 1948[^8] von Amtes wegen durchzuführen ist.
 
-Luftfahrzeugbuch – BG
+#### b. Vormerkung
 
-748.217.1
+###### Art. 10
 
-Art. 9
-3. Streichung
-a. Streichungsgründe
+<sup>1</sup> Sobald das Eidgenössische Luftamt das Vorliegen eines Streichungsgrundes feststellt, ist dieser im Luftfahrzeugbuch vorzumerken.
 
-Ein Luftfahrzeug wird im Luftfahrzeugbuch gestrichen, wenn der
-Eigentümer mit Zustimmung der dinglich Berechtigten die Löschung
-im Luftfahrzeugregister beantragt, oder wenn diese gemäss den Vollziehungsbestimmungen zum Luftfahrtgesetz vom 21. Dezember 19486
-von Amtes wegen durchzuführen ist.
-Art. 10
+<sup>2</sup> Solange ein Streichungsgrund vorgemerkt ist, kann der Eigentümer im Luftfahrzeugbuch nicht über das Luftfahrzeug verfügen.
 
-b. Vormerkung
+#### c. Wartefrist
 
-1 Sobald das Eidgenössische Luftamt das Vorliegen eines Streichungs-
+###### Art. 11
 
-grundes feststellt, ist dieser im Luftfahrzeugbuch vorzumerken.
-2 Solange ein Streichungsgrund vorgemerkt ist, kann der Eigentümer
+<sup>1</sup> Drei Monate nach Eingang des Löschungsantrages oder nach der Durchführung eines allfälligen Einspracheverfahrens wird das Luftfahrzeug im Luftfahrzeugbuch gestrichen, sofern es nicht inzwischen gepfändet oder nicht eine Betreibung auf Pfandverwertung eingeleitet wurde.
 
-im Luftfahrzeugbuch nicht über das Luftfahrzeug verfügen.
-Art. 11
-c. Wartefrist
+<sup>2</sup> Durch die Anmeldung eines gesetzlichen Pfandrechts wird die Wartefrist unterbrochen; mit der Eintragung beginnt sie von neuem.
 
-1 Drei Monate nach Eingang des Löschungsantrages oder nach der
+#### d. Wirkungen
 
-Durchführung eines allfälligen Einspracheverfahrens wird das Luftfahrzeug im Luftfahrzeugbuch gestrichen, sofern es nicht inzwischen
-gepfändet oder nicht eine Betreibung auf Pfandverwertung eingeleitet
-wurde.
-2 Durch die Anmeldung eines gesetzlichen Pfandrechts wird die War-
+###### Art. 12
 
-tefrist unterbrochen; mit der Eintragung beginnt sie von neuem.
-Art. 12
-d. Wirkungen
+<sup>1</sup> Vom Zeitpunkt der Streichung an unterliegt das Luftfahrzeug den Bestimmungen des Zivilgesetzbuches[^9] über Fahrnis.
 
-1 Vom Zeitpunkt der Streichung an unterliegt das Luftfahrzeug den
+<sup>2</sup> Ist das Luftfahrzeug jedoch im Zeitpunkt der Streichung zur Aufnahme in das Luftfahrzeugbuch eines anderen Staates angemeldet, so bleiben die auf Grund dieses Gesetzes bewirkten Einträge und Vormerkungen noch während dreier Monate wirksam, soweit die am Ort des neuen Registereintrages geltenden Bestimmungen nicht entgegenstehen.
 
-Bestimmungen des Zivilgesetzbuches7 über Fahrnis.
-2 Ist das Luftfahrzeug jedoch im Zeitpunkt der Streichung zur Auf-
+## IV. Öffentlichkeit des Luftfahrzeugbuches
 
-nahme in das Luftfahrzeugbuch eines anderen Staates angemeldet, so
-bleiben die auf Grund dieses Gesetzes bewirkten Einträge und Vormerkungen noch während dreier Monate wirksam, soweit die am Ort
-des neuen Registereintrages geltenden Bestimmungen nicht entgegenstehen.
-Art. 13
-IV. Öffentlichkeit des Luftfahrzeugbuches
+###### Art. 13
 
-1 Das Luftfahrzeugbuch ist öffentlich.
-2 Jedermann kann verlangen, dass ihm Einsicht gewährt oder beglau-
+<sup>1</sup> Das Luftfahrzeugbuch ist öffentlich.
 
-bigte Auszüge ausgefertigt werden.
-3 Die Einwendung, dass jemand eine Eintragung im Luftfahrzeugbuch
+<sup>2</sup> Jedermann kann verlangen, dass ihm Einsicht gewährt oder beglaubigte Auszüge ausgefertigt werden.
 
-nicht gekannt habe, ist ausgeschlossen.
+<sup>3</sup> Die Einwendung, dass jemand eine Eintragung im Luftfahrzeugbuch nicht gekannt habe, ist ausgeschlossen.
 
-6
-7
+## V. Wirkung des Luftfahrzeugbuches
 
-SR 748.0
-SR 210
+### 1. Bedeutung der Nichteintragung
 
-3
+###### Art. 14
 
-748.217.1
+Soweit für die Begründung eines dinglichen Rechtes die Eintragung in das Luftfahrzeugbuch vorgesehen ist, besteht dieses Recht als dingliches nur, wenn es aus dem Luftfahrzeugbuch ersichtlich ist.
 
-Luftfahrt
+### 2. Bedeutung der Eintragung
 
-Art. 14
-V. Wirkung des
-Luftfahrzeugbuches
-1. Bedeutung der
-Nichteintragung
+#### a. Im allgemeinen
 
-Soweit für die Begründung eines dinglichen Rechtes die Eintragung in
-das Luftfahrzeugbuch vorgesehen ist, besteht dieses Recht als dingliches nur, wenn es aus dem Luftfahrzeugbuch ersichtlich ist.
-Art. 15
+###### Art. 15
 
-2. Bedeutung
-der Eintragung
-a. Im
-allgemeinen
+<sup>1</sup> Die dinglichen Rechte entstehen und erhalten ihren Rang und ihr Datum durch die Eintragung in das Hauptbuch.
 
-1 Die dinglichen Rechte entstehen und erhalten ihren Rang und ihr
+<sup>2</sup> Ihre Wirkung wird auf den Zeitpunkt der Einschreibung in das Tagebuch zurückbezogen.
 
-Datum durch die Eintragung in das Hauptbuch.
-2 Ihre Wirkung wird auf den Zeitpunkt der Einschreibung in das Tage-
+#### b. Gegenüber gutgläubigen Dritten
 
-buch zurückbezogen.
-Art. 16
-b. Gegenüber
-gutgläubigen
-Dritten
+###### Art. 16
 
-1 Wer sich in gutem Glauben auf einen Eintrag im Luftfahrzeugbuch
+<sup>1</sup> Wer sich in gutem Glauben auf einen Eintrag im Luftfahrzeugbuch verlassen und daraufhin Eigentum oder ein Pfandrecht erworben hat, ist in diesem Erwerbe zu schützen.
 
-verlassen und daraufhin Eigentum oder ein Pfandrecht erworben hat,
-ist in diesem Erwerbe zu schützen.
-2 Wurde indessen die Aufnahme des Luftfahrzeuges in das Luftfahr-
+<sup>2</sup> Wurde indessen die Aufnahme des Luftfahrzeuges in das Luftfahrzeugbuch ungeachtet einer bereits bestehenden Aufnahme erwirkt, so kann dieser Schutz gegenüber dem gutgläubigen Inhaber eines dort eingetragenen dinglichen Rechts nicht geltend gemacht werden.
 
-zeugbuch ungeachtet einer bereits bestehenden Aufnahme erwirkt, so
-kann dieser Schutz gegenüber dem gutgläubigen Inhaber eines dort
-eingetragenen dinglichen Rechts nicht geltend gemacht werden.
-Art. 178
-VI. ...
+## VI. …
 
-Art. 18
-VII. Verantwortlichkeit
+###### Art. 17[^10]
 
-Die Eidgenossenschaft ist für allen Schaden verantwortlich, der aus
-der Führung des Luftfahrzeugbuches entsteht.
-Art. 19
+## VII. Verantwortlichkeit
 
-VIII. Gebühren
+###### Art. 18
 
-Für die mit der Führung des Luftfahrzeugbuches zusammenhängenden
-amtlichen Verrichtungen erhebt das Eidgenössische Luftamt Gebühren.
+Die Eidgenossenschaft ist für allen Schaden verantwortlich, der aus der Führung des Luftfahrzeugbuches entsteht.
 
-Dritter Abschnitt: Die dinglichen Rechte an Luftfahrzeugen
-Art. 20
-A. Das Eigentum
-I. Umfang
-1. Bestandteile
+## VIII. Gebühren
 
-8
+###### Art. 19
 
-4
+Für die mit der Führung des Luftfahrzeugbuches zusammenhängenden amtlichen Verrichtungen erhebt das Eidgenössische Luftamt Gebühren.
 
-Wer Eigentümer eines Luftfahrzeugs ist, hat das Eigentum an allen
-seinen Bestandteilen.
+# Dritter Abschnitt: Die dinglichen Rechte an Luftfahrzeugen
 
-Aufgehoben durch Anhang Ziff. 83 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+## A. Das Eigentum
 
-Luftfahrzeugbuch – BG
+### I. Umfang
 
-748.217.1
+#### 1. Bestandteile
 
-Art. 21
-2. Zugehör
+###### Art. 20
 
-1 Die Verfügung über ein Luftfahrzeug bezieht sich, wenn keine Aus-
+Wer Eigentümer eines Luftfahrzeugs ist, hat das Eigentum an allen seinen Bestandteilen.
 
-nahme gemacht wird, auch auf seine Zugehör.
-2 Zugehör sind die beweglichen Sachen, die nach der verkehrsüblichen
+#### 2. Zugehör
 
-Auffassung oder nach dem klaren Willen des Eigentümers dem Betrieb des Luftfahrzeugs dienen und sich im Zeitpunkt der Verfügung
-auf ihm befinden oder ausgebaut, aber noch nicht ersetzt und noch
-nicht auf ein anderes Luftfahrzeug verbracht worden sind.
-Art. 22
-3. Triebwerkeinheiten
+###### Art. 21
 
-1 Bestimmt bezeichnete Triebwerkeinheiten, die im Luftfahrzeugbuch
+<sup>1</sup> Die Verfügung über ein Luftfahrzeug bezieht sich, wenn keine Ausnahme gemacht wird, auch auf seine Zugehör.
 
-mit einem Luftfahrzeug eingetragen sind, gelten ohne Rücksicht auf
-die tatsächliche Verbindung als dessen Bestandteile.
-2 Andere Triebwerkeinheiten können Zugehör eines Luftfahrzeugs bil-
+<sup>2</sup> Zugehör sind die beweglichen Sachen, die nach der verkehrsüblichen Auffassung oder nach dem klaren Willen des Eigentümers dem Betrieb des Luftfahrzeugs dienen und sich im Zeitpunkt der Verfügung auf ihm befinden oder ausgebaut, aber noch nicht ersetzt und noch nicht auf ein anderes Luftfahrzeug verbracht worden sind.
 
-den.
-Art. 23
-II. Erwerb
-1. Übertragung
+#### 3. Triebwerkeinheiten
 
-1 Zum vertraglichen Erwerbe des Eigentums an einem Luftfahrzeug
+###### Art. 22
 
-bedarf es der Eintragung in das Luftfahrzeugbuch.
-2 Der Vertrag bedarf zu seiner Verbindlichkeit der Schriftform.
+<sup>1</sup> Bestimmt bezeichnete Triebwerkeinheiten, die im Luftfahrzeugbuch mit einem Luftfahrzeug eingetragen sind, gelten ohne Rücksicht auf die tatsächliche Verbindung als dessen Bestandteile.
 
-Art. 24
-2. Ersitzung
+<sup>2</sup> Andere Triebwerkeinheiten können Zugehör eines Luftfahrzeugs bilden.
 
-Ist jemand ungerechtfertigt im Luftfahrzeugbuch als Eigentümer eingetragen, so kann sein Eigentum, nachdem er das Luftfahrzeug in
-gutem Glauben fünf Jahre ununterbrochen und unangefochten besessen hat, nicht mehr angefochten werden.
+### II. Erwerb
 
-III. Verlust
+#### 1. Übertragung
 
-1 Das Eigentum geht unter mit der Löschung des Eintrages sowie mit
+###### Art. 23
 
-Art. 25
-dem vollständigen Untergang des Luftfahrzeugs.
-2 Die Vorschriften über die Streichung und die Fälle ausserbuchlichen
+<sup>1</sup> Zum vertraglichen Erwerbe des Eigentums an einem Luftfahrzeug bedarf es der Eintragung in das Luftfahrzeugbuch.
 
-Eigentumserwerbes bleiben vorbehalten.
-Art. 26
-B. Die Luftfahrzeugverschreibung
-I. Zweck
+<sup>2</sup> Der Vertrag bedarf zu seiner Verbindlichkeit der Schriftform.
 
-1 Durch
+#### 2. Ersitzung
 
-die Luftfahrzeugverschreibung kann eine beliebige, gegenwärtige oder zukünftige oder bloss mögliche Forderung pfandrechtlich
-sichergestellt werden.
+###### Art. 24
 
-2 Die Luftfahrzeugverschreibung wird auch bei Forderungen mit unbe-
+Ist jemand ungerechtfertigt im Luftfahrzeugbuch als Eigentümer eingetragen, so kann sein Eigentum, nachdem er das Luftfahrzeug in gutem Glauben fünf Jahre ununterbrochen und unangefochten besessen hat, nicht mehr angefochten werden.
 
-stimmtem oder wechselndem Betrage auf eine bestimmte Pfandstelle
-und einen bestimmten Höchstbetrag in Landesmünze errichtet.
+### III. Verlust
 
-5
+###### Art. 25
 
-748.217.1
+<sup>1</sup> Das Eigentum geht unter mit der Löschung des Eintrages sowie mit dem vollständigen Untergang des Luftfahrzeugs.
 
-Luftfahrt
+<sup>2</sup> Die Vorschriften über die Streichung und die Fälle ausserbuchlichen Eigentumserwerbes bleiben vorbehalten.
 
-Art. 27
-II. Gesamtpfandrecht und
-Anleihensobligationen
+## B. Die Luftfahrzeugverschreibung
 
-1 Für eine Forderung kann ein Gesamtpfandrecht an mehreren Luft-
+### I. Zweck
 
-fahrzeugen errichtet werden, wenn diese dem nämlichen Eigentümer
-gehören oder im Eigentum solidarisch verpflichteter Schuldner stehen.
-2 Anleihensobligationen können mit einer Luftfahrzeugverschreibung
+###### Art. 26
 
-für das ganze Anleihen sichergestellt werden.
-Art. 28
-III. Errichtung
+<sup>1</sup> Durch die Luftfahrzeugverschreibung kann eine beliebige, gegenwärtige oder zukünftige oder bloss mögliche Forderung pfandrechtlich sichergestellt werden.
 
-1 Das vertragliche Pfandrecht entsteht mit der Eintragung in das Luft-
+<sup>2</sup> Die Luftfahrzeugverschreibung wird auch bei Forderungen mit unbestimmtem oder wechselndem Betrage auf eine bestimmte Pfandstelle und einen bestimmten Höchstbetrag in Landesmünze errichtet.
 
-fahrzeugbuch.
-2 Der Vertrag bedarf zu seiner Verbindlichkeit der Schriftform.
+### II. Gesamtpfandrecht und Anleihensobligationen
 
-Art. 29
-IV. Ausdehnung
-auf Ersatzteillager
-1. Voraussetzungen
+###### Art. 27
 
-Das Pfandrecht an einem Luftfahrzeug kann ausgedehnt werden auf
-Ersatzteillager unter der Voraussetzung:
-a.
+<sup>1</sup> Für eine Forderung kann ein Gesamtpfandrecht an mehreren Luftfahrzeugen errichtet werden, wenn diese dem nämlichen Eigentümer gehören oder im Eigentum solidarisch verpflichteter Schuldner stehen.
 
-dass ein fester Lagerort im In- oder Ausland besteht;
+<sup>2</sup> Anleihensobligationen können mit einer Luftfahrzeugverschreibung für das ganze Anleihen sichergestellt werden.
 
-b.
+### III. Errichtung
 
-dass sie räumlich von andern Ersatzteillagern getrennt sind;
+###### Art. 28
 
-c.
+<sup>1</sup> Das vertragliche Pfandrecht entsteht mit der Eintragung in das Luftfahrzeugbuch.
 
-dass sie mit einer gut sichtbaren Aufschrift versehen sind, aus
-welcher die Verpfändung, der Name und die Adresse des
-Pfandgläubigers sowie die Eintragung des Pfandrechts im
-Luftfahrzeugbuch ersichtlich sind.
+<sup>2</sup> Der Vertrag bedarf zu seiner Verbindlichkeit der Schriftform.
 
-Art. 30
-2. Errichtung
+### IV. Ausdehnung auf Ersatzteillager
+
+#### 1. Voraussetzungen
+
+###### Art. 29
+
+Das Pfandrecht an einem Luftfahrzeug kann ausgedehnt werden auf Ersatzteillager unter der Voraussetzung:
+
+- a. dass ein fester Lagerort im In- oder Ausland besteht;
+- b. dass sie räumlich von andern Ersatzteillagern getrennt sind;
+- c. dass sie mit einer gut sichtbaren Aufschrift versehen sind, aus welcher die Verpfändung, der Name und die Adresse des Pfandgläubigers sowie die Eintragung des Pfandrechts im Luftfahrzeugbuch ersichtlich sind.
+
+#### 2. Errichtung
+
+###### Art. 30
 
 Die Ausdehnung des Pfandrechts kann auch nachträglich erfolgen.
-Art. 31
 
-3. Pfandstelle
+#### 3. Pfandstelle
 
-Die Pfandstelle des Pfandrechts am Ersatzteillager ist von derjenigen
-des Pfandrechts am Luftfahrzeug unabhängig.
+###### Art. 31
 
-4. Wirkungen
+Die Pfandstelle des Pfandrechts am Ersatzteillager ist von derjenigen des Pfandrechts am Luftfahrzeug unabhängig.
 
-1 Die Wirkungen des Pfandrechts am Ersatzteillager sind dieselben wie
+#### 4. Wirkungen
 
-Art. 32
-jene des Pfandrechts an Zugehör des Luftfahrzeugs.
-2 Das Pfandrecht am Ersatzteillager wirkt jedoch nur zugunsten des
+###### Art. 32
 
-Pfandgläubigers, zu dessen Pfandrecht am Luftfahrzeug es eingetragen
-ist.
-Art. 33
-V. Untergang
+<sup>1</sup> Die Wirkungen des Pfandrechts am Ersatzteillager sind dieselben wie jene des Pfandrechts an Zugehör des Luftfahrzeugs.
 
-1 Das Pfandrecht geht unter mit der Löschung des Eintrages, mit dem
+<sup>2</sup> Das Pfandrecht am Ersatzteillager wirkt jedoch nur zugunsten des Pfandgläubigers, zu dessen Pfandrecht am Luftfahrzeug es eingetragen ist.
 
-vollständigen Untergang des Luftfahrzeugs und mit dessen Streichung
-im Luftfahrzeugbuch.
-6
+### V. Untergang
 
-Luftfahrzeugbuch – BG
+###### Art. 33
 
-748.217.1
+<sup>1</sup> Das Pfandrecht geht unter mit der Löschung des Eintrages, mit dem vollständigen Untergang des Luftfahrzeugs und mit dessen Streichung im Luftfahrzeugbuch.
 
-2 Ist das Luftfahrzeug vollständig untergegangen, so kann das Pfand-
+<sup>2</sup> Ist das Luftfahrzeug vollständig untergegangen, so kann das Pfandrecht an einem mitverpfändeten Ersatzteillager sowie an Triebwerkeinheiten, die Bestandteile des Luftfahrzeugs bildeten, aber nicht mit ihm untergegangen sind, noch während sechs Monaten geltend gemacht werden.
 
-recht an einem mitverpfändeten Ersatzteillager sowie an Triebwerkeinheiten, die Bestandteile des Luftfahrzeugs bildeten, aber nicht mit
-ihm untergegangen sind, noch während sechs Monaten geltend gemacht werden.
-Art. 34
-VI. Wirkungen
-1. Eigentum und
-Schuldnerschaft
-a. Ablösung und
-Kündigung
+### VI. Wirkungen
 
-1 Ist der Eigentümer des Luftfahrzeugs nicht Schuldner der Pfandfor-
+#### 1. Eigentum und Schuldnerschaft
 
-derung, so kann er das Pfandrecht unter den gleichen Voraussetzungen
-ablösen, unter denen der Schuldner zur Tilgung der Forderung befugt
-ist; befriedigt er den Gläubiger, so geht das Forderungsrecht auf ihn
-über.
-2 Eine Kündigung der Forderung durch den Gläubiger ist gegenüber
+##### a. Ablösung und Kündigung
 
-dem Eigentümer des Luftfahrzeugs, der nicht Schuldner ist, nur dann
-wirksam, wenn sie gegenüber Schuldner und Eigentümer erfolgt.
-Art. 35
-b. Veräusserung
+###### Art. 34
 
-1 Übernimmt
+<sup>1</sup> Ist der Eigentümer des Luftfahrzeugs nicht Schuldner der Pfandforderung, so kann er das Pfandrecht unter den gleichen Voraussetzungen ablösen, unter denen der Schuldner zur Tilgung der Forderung befugt ist; befriedigt er den Gläubiger, so geht das Forderungsrecht auf ihn über.
 
-der Erwerber eines verpfändeten Luftfahrzeugs die
-Schuldpflicht, so gibt das Eidgenössische Luftamt dem Gläubiger
-davon Kenntnis.
+<sup>2</sup> Eine Kündigung der Forderung durch den Gläubiger ist gegenüber dem Eigentümer des Luftfahrzeugs, der nicht Schuldner ist, nur dann wirksam, wenn sie gegenüber Schuldner und Eigentümer erfolgt.
 
-2 Der frühere Schuldner wird frei, wenn der Gläubiger diesem gegen-
+##### b. Veräusserung
 
-über nicht binnen Jahresfrist schriftlich erklärt, ihn beibehalten zu
-wollen.
-Art. 36
-2. Verjährung
+###### Art. 35
 
-Forderungen, für die ein Pfandrecht eingetragen ist, unterliegen keiner
-Verjährung.
+<sup>1</sup> Übernimmt der Erwerber eines verpfändeten Luftfahrzeugs die Schuldpflicht, so gibt das Eidgenössische Luftamt dem Gläubiger davon Kenntnis.
 
-3. Pfandhaft
-a. Umfang
+<sup>2</sup> Der frühere Schuldner wird frei, wenn der Gläubiger diesem gegenüber nicht binnen Jahresfrist schriftlich erklärt, ihn beibehalten zu wollen.
 
-1 Das Pfandrecht belastet das Luftfahrzeug mit Einschluss aller Be-
+#### 2. Verjährung
 
-Art. 37
-standteile und aller Zugehör.
-2 Ausgenommen bleibt Zugehör, die nicht dem Eigentümer des Luft-
+###### Art. 36
 
-fahrzeugs gehört.
-Art. 38
-b. Veränderungen
+Forderungen, für die ein Pfandrecht eingetragen ist, unterliegen keiner Verjährung.
 
-1 Der Eigentümer hat das Recht, ohne Zustimmung des Pfandgläubi-
+#### 3. Pfandhaft
 
-gers Veränderungen am Luftfahrzeug und an dessen Zugehör vorzunehmen oder den Umtausch von Triebwerkeinheiten im Luftfahrzeugbuch zu veranlassen, sofern dadurch der Wert der Pfandsache nicht
-offenbar vermindert wird.
-2 Ein Verzicht des Eigentümers auf dieses Recht ist unverbindlich.
+##### a. Umfang
 
-7
+###### Art. 37
 
-748.217.1
+<sup>1</sup> Das Pfandrecht belastet das Luftfahrzeug mit Einschluss aller Bestandteile und aller Zugehör.
 
-Luftfahrt
+<sup>2</sup> Ausgenommen bleibt Zugehör, die nicht dem Eigentümer des Luftfahrzeugs gehört.
 
-Art. 39
-4. Ersatzpfandrecht
-a. Im
-allgemeinen
+##### b. Veränderungen
+
+###### Art. 38
+
+<sup>1</sup> Der Eigentümer hat das Recht, ohne Zustimmung des Pfandgläubigers Veränderungen am Luftfahrzeug und an dessen Zugehör vorzunehmen oder den Umtausch von Triebwerkeinheiten im Luftfahrzeugbuch zu veranlassen, sofern dadurch der Wert der Pfandsache nicht offenbar vermindert wird.
+
+<sup>2</sup> Ein Verzicht des Eigentümers auf dieses Recht ist unverbindlich.
+
+#### 4. Ersatzpfandrecht
+
+##### a. Im allgemeinen
+
+###### Art. 39
 
 Der Pfandgläubiger hat ein gesetzliches Pfandrecht an Ersatzansprüchen, welche dem Eigentümer aus dauernder Beschlagnahme, Beschädigung, Zerstörung oder sonstigem Verlust des verpfändeten Luftfahrzeugs erwachsen.
-Art. 40
 
-b. Eigenversicherung
+##### b. Eigenversicherung
 
-1 Wird ein verpfändetes Luftfahrzeug dauernd beschlagnahmt, beschä-
+###### Art. 40
 
-digt, zerstört oder geht es sonst wie verloren, und hat der Eigentümer
-für die Deckung solcher Schäden vorsorglich eigene Vermögenswerte
-ausgeschieden, so erwächst dem Pfandgläubiger mit der Beschlagnahme, Beschädigung, Zerstörung oder dem sonstigen Verlust ein
-gesetzliches Pfandrecht an diesen Werten.
-2 Der Umfang des Pfandrechts richtet sich nach dem Rang der Luft-
+<sup>1</sup> Wird ein verpfändetes Luftfahrzeug dauernd beschlagnahmt, beschädigt, zerstört oder geht es sonst wie verloren, und hat der Eigentümer für die Deckung solcher Schäden vorsorglich eigene Vermögenswerte ausgeschieden, so erwächst dem Pfandgläubiger mit der Beschlagnahme, Beschädigung, Zerstörung oder dem sonstigen Verlust ein gesetzliches Pfandrecht an diesen Werten.
 
-fahrzeugverschreibung, dem Schaden und der Forderung.
-3 Der Rang des Pfandrechts im Verhältnis zu Ersatzpfandrechten aus
+<sup>2</sup> Der Umfang des Pfandrechts richtet sich nach dem Rang der Luftfahrzeugverschreibung, dem Schaden und der Forderung.
 
-andern Schäden wird durch den Zeitpunkt der Schädigung bestimmt.
-Art. 41
-c. Ablösung
+<sup>3</sup> Der Rang des Pfandrechts im Verhältnis zu Ersatzpfandrechten aus andern Schäden wird durch den Zeitpunkt der Schädigung bestimmt.
 
-Gegen angemessene Sicherstellung sind dem Eigentümer die mit
-einem Ersatzpfandrecht belasteten Werte zum Zwecke der Wiederherstellung oder zum Ersatz des Luftfahrzeugs herauszugeben.
+##### c. Ablösung
 
-VII. Sicherungsbefugnisse
-1. Massregeln
-bei Wertverminderung
-a. Untersagung
-und Selbsthilfe
+###### Art. 41
 
-1 Vermindert der Eigentümer oder Halter den Wert eines verpfändeten
+Gegen angemessene Sicherstellung sind dem Eigentümer die mit einem Ersatzpfandrecht belasteten Werte zum Zwecke der Wiederherstellung oder zum Ersatz des Luftfahrzeugs herauszugeben.
 
-Art. 42
-Luftfahrzeugs, so kann ihm der Gläubiger durch den Richter jede weitere schädliche Einwirkung untersagen lassen. Das gleiche gilt für
-Werte, an denen ein Ersatzpfandrecht des Gläubigers entstehen kann.
-2 Der Gläubiger kann vom Richter ermächtigt werden, die zweckdien-
+### VII. Sicherungsbefugnisse
 
-lichen Vorkehren zu treffen. Er kann solche auch ohne Ermächtigung
-vornehmen, wenn Gefahr im Verzug ist. Für die Kosten kann er vom
-Eigentümer Ersatz verlangen.
-Art. 43
-b. Sicherung,
-Wiederherstellung,
-Abzahlung
+#### 1. Massregeln bei Wertverminderung
 
-1 Ist eine Wertverminderung eingetreten, so kann der Pfandgläubiger
+##### a. Untersagung und Selbsthilfe
 
-vom Schuldner die Sicherung seiner Ansprüche oder die Wiederherstellung des früheren Zustandes verlangen, soweit er nicht durch ein
-Ersatzpfandrecht gesichert ist.
-2 Droht die Gefahr einer Wertverminderung, so kann er die Sicherung
+###### Art. 42
 
-verlangen.
+<sup>1</sup> Vermindert der Eigentümer oder Halter den Wert eines verpfändeten Luftfahrzeugs, so kann ihm der Gläubiger durch den Richter jede weitere schädliche Einwirkung untersagen lassen. Das gleiche gilt für Werte, an denen ein Ersatzpfandrecht des Gläubigers entstehen kann.
 
-8
+<sup>2</sup> Der Gläubiger kann vom Richter ermächtigt werden, die zweckdienlichen Vorkehren zu treffen. Er kann solche auch ohne Ermächtigung vornehmen, wenn Gefahr im Verzug ist. Für die Kosten kann er vom Eigentümer Ersatz verlangen.
 
-Luftfahrzeugbuch – BG
+##### b. Sicherung, Wiederherstellung, Abzahlung
 
-748.217.1
+###### Art. 43
 
-3 Wird dem Verlangen innerhalb einer vom Richter angesetzten Frist
+<sup>1</sup> Ist eine Wertverminderung eingetreten, so kann der Pfandgläubiger vom Schuldner die Sicherung seiner Ansprüche oder die Wiederherstellung des früheren Zustandes verlangen, soweit er nicht durch ein Ersatzpfandrecht gesichert ist.
 
-nicht entsprochen, so kann der Gläubiger eine zu seiner Sicherung ausreichende Abzahlung der Schuld beanspruchen.
-Art. 44
-2. Fälligkeit bei
-Streichung
+<sup>2</sup> Droht die Gefahr einer Wertverminderung, so kann er die Sicherung verlangen.
 
-Wird im Luftfahrzeugbuch für ein verpfändetes Luftfahrzeug ein Streichungsgrund vorgemerkt, so kann der Gläubiger die Bezahlung der
-Schuld beanspruchen.
-Art. 45
+<sup>3</sup> Wird dem Verlangen innerhalb einer vom Richter angesetzten Frist nicht entsprochen, so kann der Gläubiger eine zu seiner Sicherung ausreichende Abzahlung der Schuld beanspruchen.
 
-VIII. Pfandsicherheit
-1. Umfang
-der Sicherung
+#### 2. Fälligkeit bei Streichung
 
-Das Pfandrecht bietet dem Gläubiger Sicherheit für die Kapitalforderung, die Kosten der Betreibung sowie für drei zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallene Jahreszinse
-und den seit dem letzten Zinstage laufenden Zins.
-Art. 46
+###### Art. 44
 
-2. Art der
-Befriedigung
+Wird im Luftfahrzeugbuch für ein verpfändetes Luftfahrzeug ein Streichungsgrund vorgemerkt, so kann der Gläubiger die Bezahlung der Schuld beanspruchen.
+
+### VIII. Pfandsicherheit
+
+#### 1. Umfang der Sicherung
+
+###### Art. 45
+
+Das Pfandrecht bietet dem Gläubiger Sicherheit für die Kapitalforderung, die Kosten der Betreibung sowie für drei zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallene Jahreszinse und den seit dem letzten Zinstage laufenden Zins.
+
+#### 2. Art der Befriedigung
+
+###### Art. 46
 
 Der Gläubiger hat ein Recht darauf, sich im Falle der Nichtbefriedigung auf dem Wege der Zwangsvollstreckung aus dem Erlös des Luftfahrzeugs bezahlt zu machen.
-Art. 47
 
-C. Gesetzliche
-Pfandrechte
-I. Voraussetzungen
+## C. Gesetzliche Pfandrechte
+
+### I. Voraussetzungen
+
+###### Art. 47
 
 Ein gesetzliches Pfandrecht an einem bestimmten Luftfahrzeug besteht:
-a.
 
-für Forderungen aus Rettung oder Bergung des Luftfahrzeugs;
+- a. für Forderungen aus Rettung oder Bergung des Luftfahrzeugs;
+- b. für Forderungen aus ausserordentlichen Aufwendungen, die unumgänglich notwendig waren, um das Luftfahrzeug zu erhalten oder Ansprüche gegen Dritte zu sichern, die im Fall von dauernder Beschlagnahme, Beschädigung, Zerstörung oder sonstigem Verlust Ersatz zu leisten haben.
 
-b.
+### II. Bestand und Wirkungen
 
-für Forderungen aus ausserordentlichen Aufwendungen, die
-unumgänglich notwendig waren, um das Luftfahrzeug zu erhalten oder Ansprüche gegen Dritte zu sichern, die im Fall von
-dauernder Beschlagnahme, Beschädigung, Zerstörung oder
-sonstigem Verlust Ersatz zu leisten haben.
+#### 1. Eintragung im Luftfahrzeugbuch
 
-Art. 48
-II. Bestand und
-Wirkungen
-1. Eintragung
-im Luftfahrzeugbuch
+###### Art. 48
 
-Das gesetzliche Pfandrecht erlischt, wenn der Berechtigte nicht binnen
-dreier Monate nach Entstehung seiner Forderung:
-a.
+Das gesetzliche Pfandrecht erlischt, wenn der Berechtigte nicht binnen dreier Monate nach Entstehung seiner Forderung:
 
-dem Eidgenössischen Luftamt eine vom Schuldner und vom
-Eigentümer unterzeichnete Anerkennung der Forderungen und
-des Pfandrechts einreicht oder Klage einleitet, und
+- a. dem Eidgenössischen Luftamt eine vom Schuldner und vom Eigentümer unterzeichnete Anerkennung der Forderungen und des Pfandrechts einreicht oder Klage einleitet, und
+- b. das Pfandrecht zur Eintragung im Luftfahrzeugbuch anmeldet.
 
-b.
+#### 2. Rang
 
-das Pfandrecht zur Eintragung im Luftfahrzeugbuch anmeldet.
+###### Art. 49
 
-Art. 49
-2. Rang
+<sup>1</sup> Die gesetzlichen Pfandrechte gehen allen andern bis zum Zeitpunkt der Anmeldung begründeten dinglichen Rechten im Range vor.
 
-1 Die gesetzlichen Pfandrechte gehen allen andern bis zum Zeitpunkt
+<sup>2</sup> Im Verhältnis der gesetzlichen Pfandrechte unter sich haben jene für Forderungen aus späteren Ereignissen den Vorrang; gesetzliche Pfandrechte für Forderungen, die auf das gleiche Ereignis zurückzuführen sind, stehen im gleichen Rang.
 
-der Anmeldung begründeten dinglichen Rechten im Range vor.
-9
+#### 3. Wirkungen
 
-748.217.1
+###### Art. 50
 
-Luftfahrt
+<sup>1</sup> Die gesetzlichen Pfandrechte haben die gleichen Wirkungen wie die Luftfahrzeugverschreibung.
 
-2 Im Verhältnis der gesetzlichen Pfandrechte unter sich haben jene für
+<sup>2</sup> Dem Inhaber eines gesetzlichen Pfandrechts steht bei Beschlagnahme, Beschädigung, Zerstörung oder sonstigem Verlust des Luftfahrzeugs kein Ersatzpfandrecht zu.
 
-Forderungen aus späteren Ereignissen den Vorrang; gesetzliche Pfandrechte für Forderungen, die auf das gleiche Ereignis zurückzuführen
-sind, stehen im gleichen Rang.
-Art. 50
-3. Wirkungen
+## D. Ausschluss anderer Sicherungsrechte
 
-1 Die gesetzlichen Pfandrechte haben die gleichen Wirkungen wie die
+###### Art. 51
 
-Luftfahrzeugverschreibung.
-2 Dem
+An Luftfahrzeugen und Ersatzteillagern kann weder ein Retentionsrecht noch ein Faustpfand oder gesetzliches Pfandrecht anderer als in diesem Gesetz vorgesehener Art geltend gemacht werden.
 
-Inhaber eines gesetzlichen Pfandrechts steht bei Beschlagnahme, Beschädigung, Zerstörung oder sonstigem Verlust des Luftfahrzeugs kein Ersatzpfandrecht zu.
-Art. 51
+# Vierter Abschnitt: Die Zwangsvollstreckung in Luftfahrzeuge
 
-D. Ausschluss
-anderer Sicherungsrechte
+## I. Allgemeines
 
-An Luftfahrzeugen und Ersatzteillagern kann weder ein Retentionsrecht noch ein Faustpfand oder gesetzliches Pfandrecht anderer als in
-diesem Gesetz vorgesehener Art geltend gemacht werden.
+###### Art. 52
 
-Vierter Abschnitt:
-Die Zwangsvollstreckung in Luftfahrzeuge
-Art. 52
-I. Allgemeines
+Die Zwangsvollstreckung in Luftfahrzeuge richtet sich nach den Regeln über die Vollstreckung in Grundstücke, soweit nicht in diesem Gesetz oder in der Vollziehungsverordnung vom 2. September 1960[^11] etwas anderes bestimmt wird.
 
-Die Zwangsvollstreckung in Luftfahrzeuge richtet sich nach den
-Regeln über die Vollstreckung in Grundstücke, soweit nicht in diesem
-Gesetz oder in der Vollziehungsverordnung vom 2. September 19609
-etwas anderes bestimmt wird.
-Art. 53
+## II. Zuständigkeit
 
-II. Zuständigkeit
-1. Schweizerische Luftfahrzeuge
+### 1. Schweizerische Luftfahrzeuge
 
-Für die Pfandverwertung eines schweizerischen Luftfahrzeugs oder
-Ersatzteillagers ist das Betreibungsamt des Ortes zuständig, der im
-Luftfahrzeugbuch als Wohnsitz des Eigentümers eingetragen ist.
-Art. 54
+###### Art. 53
 
-2. Ausländische
-Luftfahrzeuge
+Für die Pfandverwertung eines schweizerischen Luftfahrzeugs oder Ersatzteillagers ist das Betreibungsamt des Ortes zuständig, der im Luftfahrzeugbuch als Wohnsitz des Eigentümers eingetragen ist.
 
-9
+### 2. Ausländische Luftfahrzeuge
 
-10
+###### Art. 54
 
-Für die Pfandverwertung eines ausländischen Luftfahrzeugs oder von
-Ersatzteillagern ausländischer Unternehmungen ist das schweizerische
-Betreibungsamt zuständig, in dessen Kreis sich das Luftfahrzeug oder
-das Ersatzteillager befindet.
+Für die Pfandverwertung eines ausländischen Luftfahrzeugs oder von Ersatzteillagern ausländischer Unternehmungen ist das schweizerische Betreibungsamt zuständig, in dessen Kreis sich das Luftfahrzeug oder das Ersatzteillager befindet.
 
-SR 748.217.11
+## III. Verfahren
 
-748.217.1
+### 1. Betreibung, Pfändung, Verwaltung
 
-Luftfahrzeugbuch – BG
+#### a. Zahlungsfrist
 
-Art. 55
-III. Verfahren
-1. Betreibung,
-Pfändung,
-Verwaltung
-a. Zahlungsfrist
+###### Art. 55
 
-In der Betreibung auf Pfandverwertung beträgt die dem Schuldner
-anzusetzende Zahlungsfrist einen Monat.
+In der Betreibung auf Pfandverwertung beträgt die dem Schuldner anzusetzende Zahlungsfrist einen Monat.
 
-Art. 56
-b. Verwaltung
+#### b. Verwaltung
 
-1 Das Betreibungsamt übt in der Betreibung auf Pfandverwertung von
+###### Art. 56
 
-der Zustellung des Zahlungsbefehls an die Verwaltung aus, sofern der
-Gläubiger nicht darauf verzichtet.
-2 Das gleiche gilt nach der Pfändung des Luftfahrzeugs.
-3 Luftfahrzeug
+<sup>1</sup> Das Betreibungsamt übt in der Betreibung auf Pfandverwertung von der Zustellung des Zahlungsbefehls an die Verwaltung aus, sofern der Gläubiger nicht darauf verzichtet.
 
-und Ersatzteillager können in amtliche Verwahrung
-genommen oder einem Dritten zur Verwahrung übergeben werden.
-Art. 57
+<sup>2</sup> Das gleiche gilt nach der Pfändung des Luftfahrzeugs.
 
-2. Verwertung
-a. Verwertungsbegehren
+<sup>3</sup> Luftfahrzeug und Ersatzteillager können in amtliche Verwahrung genommen oder einem Dritten zur Verwahrung übergeben werden.
 
-1 Das Verwertungsbegehren kann frühestens einen Monat und spätes-
+### 2. Verwertung
 
-tens ein Jahr nach Vornahme der Pfändung gestellt werden.
-2 In der Betreibung auf Pfandverwertung beginnt der Fristenlauf mit
+#### a. Verwertungsbegehren
 
-der Zustellung des Zahlungsbefehls.
-Art. 58
-b. Verwertungsart
+###### Art. 57
 
-1 Die Versteigerung erfolgt im Laufe des dritten Monats nach Eingang
+<sup>1</sup> Das Verwertungsbegehren kann frühestens einen Monat und spätestens ein Jahr nach Vornahme der Pfändung gestellt werden.
 
-des Verwertungsbegehrens.
-2 Auf Begehren aller Beteiligten tritt an die Stelle der Versteigerung
+<sup>2</sup> In der Betreibung auf Pfandverwertung beginnt der Fristenlauf mit der Zustellung des Zahlungsbefehls.
 
-der Verkauf aus freier Hand.
-Art. 59
-c. Steigerungsbedingungen
+#### b. Verwertungsart
 
-1 Die Steigerungsbedingungen werden mindestens einen Monat vor
+###### Art. 58
 
-der Versteigerung auf dem Betreibungsamt zur Einsicht aufgelegt.
-2 Sie bestimmen insbesondere:
+<sup>1</sup> Die Versteigerung erfolgt im Laufe des dritten Monats nach Eingang des Verwertungsbegehrens.
 
-a.
+<sup>2</sup> Auf Begehren aller Beteiligten tritt an die Stelle der Versteigerung der Verkauf aus freier Hand.
 
-dass das Luftfahrzeug dem Ersteigerer frei von allen Lasten,
-welche der Forderung des betreibenden Gläubigers nicht vorgehen, zugeschlagen wird;
+#### c. Steigerungsbedingungen
 
-b.
+###### Art. 59
 
-dass der Ersteigerer die der Forderung des betreibenden Gläubigers vorgehenden Lasten zu übernehmen hat, mit Ausnahme
-der pfandversicherten Forderungen, die mangels anderweitiger
-Vereinbarung der Beteiligten vorweg aus dem Erlös bezahlt
-werden, auch wenn die Schuld nicht fällig ist.
+<sup>1</sup> Die Steigerungsbedingungen werden mindestens einen Monat vor der Versteigerung auf dem Betreibungsamt zur Einsicht aufgelegt.
 
-11
+<sup>2</sup>
 
-748.217.1
+Sie bestimmen insbesondere:
 
-Luftfahrt
+- a. dass das Luftfahrzeug dem Ersteigerer frei von allen Lasten, welche der Forderung des betreibenden Gläubigers nicht vorgehen, zugeschlagen wird;
+- b. dass der Ersteigerer die der Forderung des betreibenden Gläubigers vorgehenden Lasten zu übernehmen hat, mit Ausnahme der pfandversicherten Forderungen, die mangels anderweitiger Vereinbarung der Beteiligten vorweg aus dem Erlös bezahlt werden, auch wenn die Schuld nicht fällig ist.
 
-Art. 60
-d. Beschwerde
+#### d. Beschwerde
 
-1 Der Eigentumserwerb des Ersteigerers kann nur durch Beschwerde
+###### Art. 60
 
-mit dem Begehren auf Aufhebung des Zuschlags angefochten werden.
-2 Die Beschwerdefrist beträgt 30 Tage; für ausländische Luftfahrzeuge
+<sup>1</sup> Der Eigentumserwerb des Ersteigerers kann nur durch Beschwerde mit dem Begehren auf Aufhebung des Zuschlags angefochten werden.
 
-bleiben staatsvertraglich vereinbarte längere Fristen vorbehalten.
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage; für ausländische Luftfahrzeuge bleiben staatsvertraglich vereinbarte längere Fristen vorbehalten.
 
-Fünfter Abschnitt: Strafbestimmungen10
-Art. 61–6211
-I. …
+# Fünfter Abschnitt: Strafbestimmungen[^12]
 
-Art. 63
-II. Strafbestimmungen
-und Strafrechtspflege
-1. Übertretungen
+## I. …
 
-Wer eine ihm durch die Vollziehungsverordnung vom 2. September
-196012 zu diesem Gesetz auferlegte Pflicht zur Erstattung einer Meldung an das Eidgenössische Luftamt nicht erfüllt,
-wer bei der Aufnahme eines Luftfahrzeugs oder anlässlich anderer
-Eintragungen in das Luftfahrzeugbuch dem Eidgenössischen Luftamt
-wesentliche Tatsachen unrichtig angibt oder verschweigt,
-wer die an einem verpfändeten Ersatzteillager angebrachte Aufschrift
-unbefugtermassen unkenntlich macht, entfernt oder versetzt,
-wird mit Busse bestraft.13
+###### Art. 61–62[^13]
 
-Art. 6414
-2. ...
+## II. Strafbestimmungen und Strafrechtspflege
 
-Art. 6515
-3. Verwaltungsstrafrecht:
-Zuständigkeit
+### 1. Übertretungen
 
-10
-11
-12
-13
-14
-15
-16
+###### Art. 63
 
-12
+Wer eine ihm durch die Vollziehungsverordnung vom 2. September 1960[^14] zu diesem Gesetz auferlegte Pflicht zur Erstattung einer Meldung an das Eidgenössische Luftamt nicht erfüllt, <br>wer bei der Aufnahme eines Luftfahrzeugs oder anlässlich anderer Eintragungen in das Luftfahrzeugbuch dem Eidgenössischen Luftamt wesentliche Tatsachen unrichtig angibt oder verschweigt, <br>wer die an einem verpfändeten Ersatzteillager angebrachte Aufschrift unbefugtermassen unkenntlich macht, entfernt oder versetzt, <br>wird mit Busse bestraft.[^15]
 
-Das Verwaltungsstrafrechtsgesetz vom 22. März 197416 findet Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes
-Gesetzes ist das Eidgenössische Luftamt.
+### 2. …
 
-Fassung gemäss Anhang I Ziff. II 26 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft
-seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Aufgehoben gemäss Anhang 1 Ziff. II 26 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-SR 748.217.11
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
-2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Aufgehoben durch Ziff. 16 des Anhangs zum VStrR (SR 313.0).
-Fassung gemäss Ziff. 16 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974
-1857; BBl 1971 I 993).
-SR 313.0
+###### Art. 64[^16]
 
-Luftfahrzeugbuch – BG
+### 3. Verwaltungsstrafrecht: Zuständigkeit
 
-748.217.1
+###### Art. 65[^17]
 
-Sechster Abschnitt: Schlussbestimmung
-Art. 66
-Inkrafttreten
-und Vollzug
+Das Verwaltungsstrafrechtsgesetz vom 22. März 1974[^18] findet Anwendung. Verfolgende und urteilende Verwaltungsbehörde im Sinne jenes Gesetzes ist das Eidgenössische Luftamt.
 
-1 Der
+# Sechster Abschnitt: Schlussbestimmung
 
-Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
-Gesetzes.
+## Inkrafttreten und Vollzug
 
-2 Er ist mit dem Vollzug beauftragt.
+###### Art. 66
 
-Datum des Inkrafttretens: 1. Januar 196117
+<sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-17
+<sup>2</sup> Er ist mit dem Vollzug beauftragt.
 
-BRB vom 2. Sept. 1960
+Datum des Inkrafttretens: 1. Januar 1961[^19]
 
-13
-
-748.217.1
-
-14
-
-Luftfahrt
+[^1]: [BS 1 3]
+[^2]: BBl 1959 I 452
+[^3]: SR 210
+[^4]: Fassung gemäss Anhang Ziff. 21 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^5]: Eingefügt durch Anhang 2 Ziff. II 5 des Landesversorgungsgesetzes vom 17. Juni 2016, in Kraft seit 1. Juni 2017 (AS 2017 3097; BBl 2014 7119).
+[^6]: SR 531
+[^7]: SR 748.217.11
+[^8]: SR 748.0
+[^9]: SR 210
+[^10]: Aufgehoben durch Anhang Ziff. 83 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^11]: SR 748.217.11
+[^12]: Fassung gemäss Anhang I Ziff. II 26 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^13]: Aufgehoben gemäss Anhang 1 Ziff. II 26 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^14]: SR 748.217.11
+[^15]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^16]: Aufgehoben durch Ziff. 16 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1975; BBl 1971 I 993).
+[^17]: Fassung gemäss Ziff. 16 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^18]: SR 313.0
+[^19]: BRB vom 2. Sept. 1960
