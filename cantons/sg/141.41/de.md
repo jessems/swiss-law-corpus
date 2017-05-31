@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/79369/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/79370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. April 2017)
+vom 4. Januar 2011 (Stand 1. Juni 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -168,9 +168,11 @@ Anhang 5
 Anhang 7
 Anhang 7
 Anhang 7
+Anhang 8
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -204,6 +206,7 @@ nGS-Fundstelle
 2013-016
 2016-055
 2017-008
+2017-017
 
 Erlassdatum
 04.01.2011
@@ -222,6 +225,7 @@ Erlassdatum
 08.10.2013
 17.05.2016
 22.11.2016
+13.12.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -240,9 +244,11 @@ Vollzugsbeginn
 01.11.2013
 01.06.2016
 01.01.2017
+01.06.2017
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -274,6 +280,7 @@ nGS-Fundstelle
 2016-055
 2016-055
 2017-008
+2017-017
 2017-023
 2017-023
 
@@ -293,6 +300,7 @@ Erlassdatum
 17.05.2016
 17.05.2016
 22.11.2016
+13.12.2016
 14.03.2017
 14.03.2017
 
@@ -313,6 +321,7 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.01.2017
+01.06.2017
 01.04.2017
 01.04.2017
 
@@ -331,8 +340,13 @@ Anhang 3
 Anhang 5
 Anhang 7
 Anhang 7
+Anhang 8
 Anhang 2
 Anhang 5
+
+141.41
+
+5
 
 141.41
 Anhang
@@ -6284,10 +6298,10 @@ Ermächtigte Mitarbeiterinnen und Mitarbeiter nach Art. 27
 des Staatsverwaltungsgesetzes vom 16. Juni 1994 1
 Gesundheitsdepartement (GD)
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Umschreibung
 
@@ -6374,19 +6388,13 @@ Dienst
 Präventivmedizinerin oder
 Präventivmediziner
 
-GD.A.06
+GD.A.06 2
 
-Gesundheitsdepartement
+…
 
-Genehmigung
-Art. 3 Bst. d der
-Spitalorganisader Ausbildungsverträge mit
-tionsverordnung
-Schulen der Gesundheitspflege
+…
 
-Generalsekretärin
-oder
-Generalsekretär
+…
 
 GD.A.07
 
@@ -6399,28 +6407,39 @@ Kantonsapothekerin oder
 Kantonsapotheker:
 Heilmittel
 
-1
-
-sGS 140.1.
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
 GD.A.08
 
 Gesundheitsdepartement
 
 Erhebung
 von Strafklagen
+
+Kantonschemikerin
+oder
+Kantonschemiker:
+Lebensmittel
+
+…
+
+1
+sGS 140.1.
+2	Aufgehoben durch Abschnitt II der V über die Rechtsstellung der Patientinnen und Patienten
+vom 13. Dezember 2016, nGS 2017-017 (sGS 321.12).
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 GD.A.09
 
@@ -6492,7 +6511,7 @@ Kantonstierärztin
 oder
 Kantonstierarzt
 
-GD.A.13 2
+GD.A.13 3
 
 Gesundheitsdepartement
 
@@ -6510,7 +6529,7 @@ Gesundheitspflege
 
 Leiter Rechtsdienst
 
-GD.A.14 3
+GD.A.14 4
 
 Gesundheitsdepartement
 
@@ -6526,18 +6545,9 @@ Berufe
 
 Leiter Rechtsdienst
 
-Nr.
-
-Grundlage
-
-Kantonschemikerin
-oder
-Kantonschemiker:
-Lebensmittel
-
-2	Eingefügt durch Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom
-21. Juni 2011, nGS 46–91 (sGS 312.1).
 3	Eingefügt durch Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom
+21. Juni 2011, nGS 46–91 (sGS 312.1).
+4	Eingefügt durch Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom
 21. Juni 2011, nGS 46–91 (sGS 312.1).
 
 141.41
