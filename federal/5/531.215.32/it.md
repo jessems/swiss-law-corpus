@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale"
 lang: "it"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20151001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20151001-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Ordinanza
 sul centro di notifica per i medicamenti a uso umano
 d’importanza vitale
-del 12 agosto 2015 (Stato 1° ottobre 2015)
+del 12 agosto 2015 (Stato 1° giugno 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 52 capoverso 1 della legge dell’8 ottobre 19821
-sull’approvvigionamento del Paese,
+visto l’articolo 57 capoverso 1 della legge del 17 giugno 20161
+sull’approvvigionamento del Paese,2
 ordina:
 
 Art. 1
@@ -27,8 +27,8 @@ Principi
 1 Per
 
 garantire l’approvvigionamento del Paese con medicamenti a uso umano
-d’importanza vitale il settore Agenti terapeutici dell’organizzazione dell’approvvigionamento economico del Paese gestisce un centro di notifica.
-
+d’importanza vitale il settore specializzato Agenti terapeutici3 dell’organizzazione
+dell’approvvigionamento economico del Paese gestisce un centro di notifica.
 2 Sono
 
 considerati d’importanza vitale i medicamenti a uso umano omologati
@@ -67,15 +67,19 @@ d.
 
 informa le autorità sanitarie dei Cantoni e della Confederazione nonché i
 seguenti fornitori di prestazioni di cui all’articolo 35 capoverso 2 della legge
-federale del 18 marzo 19942 sull’assicurazione malattie:
+federale del 18 marzo 19944 sull’assicurazione malattie:
 1. i medici,
-2. i farmacisti,
-3. le levatrici,
 
 RU 2015 2895
 1
 RS 531
 2
+Nuovo testo giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3179).
+3
+Nuova espr. giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3179). Di detta mod. é tenuto conto in tutto il presente testo.
+4
 RS 832.10
 
 1
@@ -84,8 +88,12 @@ RS 832.10
 
 Approvvigionamento economico
 
+2.
+3.
 4.
 
+i farmacisti,
+le levatrici,
 le persone dispensanti cure previa prescrizione o indicazione medica e
 le organizzazioni che le occupano,
 gli ospedali,
@@ -101,9 +109,9 @@ e.
 
 può valutare le difficoltà di approvvigionamento e le interruzioni delle forniture.
 
-2 Il settore Agenti terapeutici analizza le notifiche pervenute concernenti le difficoltà
+2 Il settore specializzato Agenti terapeutici analizza le notifiche pervenute concer-
 
-di approvvigionamento e le interruzioni delle forniture.
+nenti le difficoltà di approvvigionamento e le interruzioni delle forniture.
 3 Coadiuva le autorità sanitarie dei Cantoni e della Confederazione, come pure i
 
 fornitori di prestazioni interessati:
@@ -137,6 +145,8 @@ commercio medicamenti a uso umano contenenti uno dei principi attivi elencati
 nell’allegato.
 2 Al centro di notifica vanno notificate:
 
+2
+
 a.
 
 le difficoltà di approvvigionamento o le interruzioni delle forniture concernenti un determinato dosaggio di una forma galenica, di durata presumibilmente superiore a 14 giorni;
@@ -146,15 +156,13 @@ b.
 le difficoltà di approvvigionamento prevedibili o le interruzioni delle forniture previste concernenti un determinato dosaggio di una forma galenica, di
 durata superiore a 14 giorni.
 
-3 All’atto della notifica di una difficoltà di approvvigionamento o di un’interruzione
-
-delle forniture occorre anche indicare quando i dosaggi interessati saranno nuovamente disponibili o si presume che potranno essere nuovamente disponibili.
-2
-
 Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
 
 531.215.32
 
+3 All’atto della notifica di una difficoltà di approvvigionamento o di un’interruzione
+
+delle forniture occorre anche indicare quando i dosaggi interessati saranno nuovamente disponibili o si presume che potranno essere nuovamente disponibili.
 4 Non devono essere notificate le difficoltà di approvvigionamento o le interruzioni
 
 delle forniture concernenti soltanto le confezioni di una certa grandezza di una
@@ -220,16 +228,14 @@ Accesso al sistema di trattamento dei dati
 
 Nel quadro della procedura di richiamo hanno accesso al sistema di trattamento dei
 dati del centro di notifica:
+a.
 
+gli organi del settore specializzato Agenti terapeutici;
 3
 
 531.215.32
 
 Approvvigionamento economico
-
-a.
-
-gli organi del settore Agenti terapeutici;
 
 b.
 
@@ -266,13 +272,12 @@ Art. 8
 
 Sicurezza dei dati
 
-1 Il settore Agenti terapeutici disciplina in un apposito regolamento le misure orga-
+1 Il settore specializzato Agenti terapeutici disciplina in un apposito regolamento le
 
-nizzative e tecniche necessarie per impedire il trattamento non autorizzato dei dati e
-per garantire l’aggiornamento automatico del trattamento dei dati.
-2 Per il resto si applicano l’ordinanza del 14 giugno 19933 relativa alla legge federale
+misure organizzative e tecniche necessarie per impedire il trattamento non autorizzato dei dati e per garantire l’aggiornamento automatico del trattamento dei dati.
+2 Per il resto si applicano l’ordinanza del 14 giugno 19935 relativa alla legge federale
 
-sulla protezione dei dati e l’ordinanza del 9 dicembre 20114 sull’informatica
+sulla protezione dei dati e l’ordinanza del 9 dicembre 20116 sull’informatica
 nell’Amministrazione federale.
 Art. 9
 
@@ -283,14 +288,16 @@ Art. 10
 
 Esecuzione
 
-1 L’esecuzione della presente ordinanza spetta al settore Agenti terapeutici.
+1 L’esecuzione della presente ordinanza spetta al settore specializzato Agenti tera-
+
+peutici.
 2 Il Servizio sanitario coordinato gestisce il sistema di trattamento dei dati e provve-
 
 de alla sua manutenzione. Il sistema di trattamento dei dati fa parte del Sistema
-d’informazione e d’impiego del Servizio sanitario coordinato. Il settore Agenti
+d’informazione e d’impiego del Servizio sanitario coordinato. Il settore specializzato
 
-3
-4
+5
+6
 
 4
 
@@ -301,7 +308,8 @@ Centro di notifica per i medicamenti a uso umano d’importanza vitale. O
 
 531.215.32
 
-terapeutici emana un regolamento per il trattamento dei dati nonché direttive concernenti la vigilanza sul sistema di trattamento dei dati.
+Agenti terapeutici emana un regolamento per il trattamento dei dati nonché direttive
+concernenti la vigilanza sul sistema di trattamento dei dati.
 Art. 11
 
 Modifica dell’allegato
@@ -323,7 +331,7 @@ Allegato
 (art. 3 cpv. 1)
 
 Lista dei principi attivi
-Codice ATC5
+Codice ATC7
 
 Principio attivo
 
@@ -389,7 +397,7 @@ L01AA03
 L01AX04
 L01BA01
 
-5
+7
 
 6
 
