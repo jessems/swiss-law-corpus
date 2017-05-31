@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132424/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/132426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Ausländer- und zum Asylgesetz (EG AuG und
 AsylG)
-vom 20.01.2009 (Stand 01.01.2017)
+vom 20.01.2009 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 12 der Bundesverfassung 1) und Artikel 29 der
@@ -116,9 +116,9 @@ Art. 4
 1
 Die Behörde nach Artikel 3 Absatz 2 Buchstabe a kann die Gewährung der
 Sozialhilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen
-oder Träger übertragen. Sie weist ihnen Personen nach Artikel 3 Absatz 1 zu.
+und Träger übertragen. Sie weist ihnen Personen nach Artikel 3 Absatz 1 zu.
 Diese Trägerinnen und Träger können im Rahmen der ihnen übertragenen
-Kompetenzen Verfügungen erlassen. Über Beschwerden entscheidet die Polizei- und Militärdirektion.
+Kompetenzen Verfügungen erlassen. Über Beschwerden entscheidet die Polizei- und Militärdirektion. *
 2
 
 Der Regierungsrat bestimmt durch Verordnung die Minimalbedingungen für
@@ -136,10 +136,88 @@ befasst sich mit allen für die Gemeinden wesentlichen Fragestellungen, die mit
 der Umsetzung der Leistungsverträge verbunden sind.
 5
 
-Soweit die Trägerinnen oder Träger nicht genügend Wohnraum auf dem freien Markt beschaffen können, verpflichtet die Kommission die Gemeinden,
-Wohnraum zur Verfügung zu stellen. Die Verteilung erfolgt soweit möglich im
-Verhältnis zur Wohnbevölkerung. Über Beschwerden gegen Verfügungen der
-Kommission entscheidet die Polizei- und Militärdirektion.
+…*
+
+Art. 4a *
+
+Unterbringung
+1. Normale Lage
+1
+Die zuständige Stelle der Polizei- und Militärdirektion sorgt in Zusammenarbeit mit den Trägerinnen und Trägern nach Artikel 4 Absatz 1 für eine ausreichende Anzahl an geeigneten temporären und dauerhaften Unterbringungsplätzen für Personen nach Artikel 3 Absatz 1 und schafft angemessene Reserven.
+2
+
+Sie orientiert sich dabei an den Prognosen der Bundesbehörden zur Entwicklung der Asylgesuche.
+3
+
+Die Gemeinden sowie die Regierungsstatthalterinnen und Regierungsstatthalter sind frühzeitig in die Suche nach Unterbringungsplätzen einzubeziehen, und
+sie wirken aktiv mit.
+4
+
+Der Regierungsrat kann den Regierungsstatthalterinnen und Regierungsstatthaltern Aufgaben nach Absatz 1 und Koordinationsaufgaben nach Artikel 4d
+Absatz 5 übertragen.
+
+122.20
+
+4
+
+Art. 4b *
+2. Angespannte Lage
+1
+Droht die Anzahl der Personen nach Artikel 3 Absatz 1 die zur Verfügung stehenden Unterbringungsplätze innert weniger Monate zu übersteigen und kann
+kurzfristig kein ausreichender Wohnraum auf dem freien Markt beschafft werden, beauftragt der Regierungsrat die Regierungsstatthalterinnen und Regierungsstatthalter, in Zusammenarbeit mit den Gemeinden eine bestimmte Anzahl an kurzfristig realisierbaren Unterbringungsplätzen zu bezeichnen. Er setzt
+dafür eine angemessene Frist.
+2
+
+Können nicht genügend Unterbringungsplätze mit Massnahmen nach Artikel
+4a und 4b Absatz 1 beschafft werden, weisen die Regierungsstatthalterinnen
+und Regierungsstatthalter einzelne Gemeinden an, kurzfristig belegbare und
+geeignete Unterbringungsplätze zur Verfügung zu stellen. Soweit es die Umstände erfordern, können sie selbstständig bestimmte Unterkünfte bezeichnen.
+3
+
+Eine Massnahme nach Absatz 2 dauert längstens zwei Jahre.
+
+4
+
+Beschwerden gegen Verfügungen nach Absatz 2 haben keine aufschiebende
+Wirkung. Im Übrigen richtet sich das Verfahren nach dem VRPG.
+Art. 4c *
+3. Notlage
+1
+In Notlagen kommen die Bestimmungen des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG1)) zur Anwendung.
+Art. 4d *
+4. Gemeinsame Bestimmungen
+1
+Bei den Unterbringungen nach den Artikeln 4a und 4b ist auf eine möglichst
+ausgeglichene regionale Verteilung und eine kostengünstige Unterbringung zu
+achten.
+2
+
+Die Unterkünfte müssen durch ihre Grösse, Beschaffenheit und Lage eine angemessene Unterbringung und Betreuung der Personen nach Artikel 3 Absatz
+1 ermöglichen.
+3
+
+Der Kanton trägt die Kosten für den Betrieb von Unterkünften sowie für die
+Unterbringung und Betreuung der Personen nach Artikel 3 Absatz 1.
+4
+
+Er richtet den Gemeinden eine angemessene Entschädigung für die Nutzung
+von kommunalen Einrichtungen aus.
+5
+
+Er stellt den Gemeinden die notwendigen Informationen bereit und koordiniert
+die Zusammenarbeit.
+
+1)
+
+BSG 521.1
+
+5
+
+122.20
+
+6
+
+Der Regierungsrat regelt das Nähere durch Verordnung und kann weitere Kriterien für die Unterbringung von Personen nach Artikel 3 Absatz 1 festlegen.
 Art. 5
 Bemessung der Sozialhilfeleistungen
 1
@@ -153,24 +231,20 @@ Kürzung der Sozialhilfeleistungen
 1
 Die Sozialhilfeleistungen können gekürzt werden, wenn
 a
-b
 
 die bedürftige Person ihrer Mitwirkungspflicht gegenüber den für das Asylverfahren zuständigen Behörden nicht oder nur ungenügend nachkommt
 oder
+b
 ein Tatbestand nach Artikel 83 Absatz 1 AsylG erfüllt ist.
-
-122.20
-
-4
-
 2
-
 Die Leistungskürzung darf den absolut nötigen Existenzbedarf nicht berühren.
 Sie darf nur die fehlbare Person selbst treffen.
 Art. 7
 Besondere Leistungsangebote
 1
-Die für die Gewährung der Sozialhilfe für Personen des Asylbereichs zuständige Behörde kann für diese Personen besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat bereitstellen.
+Die für die Gewährung der Sozialhilfe für Personen nach Artikel 3 Absatz 1
+zuständige Behörde kann für diese Personen besondere Leistungsangebote
+zur Vorbereitung und Erleichterung der Rückkehr in die Heimat bereitstellen. *
 Art. 8
 Anrechnung Lastenausgleich
 1
@@ -180,6 +254,14 @@ Schweigepflicht, Mitteilungen an Dritte und Auskunftspflichten
 1
 Die Bestimmungen des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1) über die Schweigepflicht, Mitteilungen an Behörden und Private sowie Auskunftspflichten gelten beim Vollzug der Sozialhilfe
 nach diesem Gesetz sinngemäss.
+
+1)
+
+BSG 860.1
+
+122.20
+
+6
 
 4 Nothilfe
 Art. 9
@@ -192,7 +274,7 @@ haben bei Bedarf Anspruch auf Nothilfe.
 Die Behörde nach Artikel 3 Absatz 1 ist für die Gewährung der Nothilfe zuständig.
 3
 
-Sie kann die Gewährung der Nothilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen oder Träger übertragen.
+Sie kann die Gewährung der Nothilfe mit einem Leistungsvertrag an Trägerinnen und Träger nach Artikel 4 Absatz 1 übertragen. *
 4
 
 Der Regierungsrat erlässt Bestimmungen über
@@ -210,13 +292,6 @@ die Art und den Inhalt der Nothilfeleistungen.
 Die Behörde nach Artikel 3 kann zugunsten von unbegleiteten Minderjährigen
 oder anderen besonders Verletzlichen von den Bestimmungen nach Absatz 4
 Buchstabe c abweichen.
-1)
-
-BSG 860.1
-
-5
-
-122.20
 
 5 Anordnung der Ausschaffung und Zwangsmassnahmen *
 Art. 10 *
@@ -239,6 +314,11 @@ Zwangsmassnahmen sind schriftlich anzuordnen und zu begründen.
 Ausländische Personen, die aufgrund einer Zwangsmassnahme inhaftiert
 werden, sind in einer ihnen verständlichen Sprache über die Gründe der Haft
 und über die ihr zustehenden Rechte zu unterrichten.
+
+7
+
+122.20
+
 Art. 12 *
 Rechtsschutz
 1
@@ -267,11 +347,6 @@ Die zuständige Stelle der Polizei- und Militärdirektion vollzieht die freiheit
 2
 
 Die inhaftierten Personen sind getrennt von Personen, die sich in Untersuchungshaft oder im Vollzug von Strafen und Massnahmen befinden, unterzubringen.
-
-122.20
-
-6
-
 3
 
 Den Bedürfnissen von Schutzbedürftigen und Familien mit Kindern ist bei der
@@ -288,6 +363,11 @@ Betriebs der Institution erfordern.
 
 Der Vollzug wird so ausgestaltet, dass er den allgemeinen Lebensverhältnissen so weit als möglich entspricht, die Betreuung der inhaftierten Personen
 gewährleistet und schädlichen Folgen des Freiheitsentzugs entgegenwirkt.
+
+122.20
+
+8
+
 4
 
 Die inhaftierten Personen haben insbesondere Anspruch auf täglichen Aufenthalt an der frischen Luft. Sie haben weiter Anspruch auf gemeinschaftliche Unterbringung und soziale Kontakte, auf nicht überwachte telefonische und briefliche Kontaktaufnahme zur Aussenwelt und nicht überwachten Empfang von Besuch, soweit nicht Gründe der Sicherheit und Ordnung entgegenstehen.
@@ -308,15 +388,6 @@ Die Bestimmungen über Sicherheit, Ordnung und unmittelbaren Zwang der
 Artikel 55, 57, 58 und 60 des Gesetzes vom 25. Juni 2003 über den Straf- und
 Massnahmenvollzug (SMVG1)) sind für den Vollzug freiheitsentziehender
 Zwangsmassnahmen des Ausländerrechts anwendbar.
-
-1)
-
-BSG 341.1
-
-7
-
-122.20
-
 2
 
 Verlegungen gemäss Artikel 58 Absatz 3 SMVG werden durch die Leitung der
@@ -331,6 +402,15 @@ Art. 12f * Rechtsschutz
 Verfügungen der Leitung der Vollzugsinstitution können mit Beschwerde bei
 der Polizei- und Militärdirektion angefochten werden. Deren Entscheide können
 mit Beschwerde beim Verwaltungsgericht angefochten werden.
+
+1)
+
+BSG 341.1
+
+9
+
+122.20
+
 2
 
 Das Verfahren richtet sich unter Vorbehalt der nachfolgenden Regelungen
@@ -363,10 +443,6 @@ Die Gebühren für Verfahren, die sich aus den Zuständigkeiten dieses Gesetzes 
 
 Die Gebühren für Verfahren, die sich im Zusammenhang mit Entfernungsmassnahmen ergeben, kann sie per Nachnahme erheben.
 
-122.20
-
-8
-
 7 Übergangs- und Schlussbestimmungen
 Art. 14
 Übergangsbestimmung
@@ -374,6 +450,15 @@ Art. 14
 Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis
 spätestens 31. Dezember 2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom 11. Juni 2001 über die
 öffentliche Sozialhilfe (Sozialhilfegesetz, SHG 1)) erfolgt bis spätestens 31. Dezember 2010.
+
+1)
+
+BSG 860.1
+
+122.20
+
+10
+
 Art. 15
 Änderung eines Erlasses
 1
@@ -392,13 +477,11 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 1259 vom 1. Juli 2009:
 Inkraftsetzung auf den 1. Januar 2010
 
-1)
 2)
 
 BSG 860.1
-BSG 860.1
 
-9
+11
 
 122.20
 
@@ -420,6 +503,14 @@ Beschluss
 20.03.2013
 19.11.2015
 19.11.2015
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
 
 Inkrafttreten
 01.01.2010
@@ -438,6 +529,14 @@ Inkrafttreten
 01.11.2013
 01.01.2017
 01.01.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Element
 Erlass
@@ -456,6 +555,14 @@ Art. 12f
 Art. 12g
 Art. 2
 Art. 2a
+Art. 4 Abs. 1
+Art. 4 Abs. 5
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 7 Abs. 1
+Art. 9 Abs. 3
 
 Änderung
 Erstfassung
@@ -474,6 +581,14 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 09-78
@@ -492,17 +607,33 @@ BAG-Fundstelle
 13-65
 16-068
 16-068
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
 
 122.20
 
-10
+12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 2
 Art. 2a
+Art. 4 Abs. 1
+Art. 4 Abs. 5
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 7 Abs. 1
 Art. 8a
+Art. 9 Abs. 3
 Titel 5
 Art. 10
 Art. 12
@@ -520,7 +651,15 @@ Beschluss
 20.01.2009
 19.11.2015
 19.11.2015
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
+24.11.2016
 24.01.2011
+24.11.2016
 20.03.2013
 20.03.2013
 11.06.2009
@@ -538,7 +677,15 @@ Inkrafttreten
 01.01.2010
 01.01.2017
 01.01.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 01.01.2012
+01.06.2017
 01.11.2013
 01.11.2013
 01.01.2011
@@ -556,7 +703,15 @@ Inkrafttreten
 Erstfassung
 Titel geändert
 eingefügt
+geändert
+aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -574,7 +729,15 @@ BAG-Fundstelle
 09-78
 16-068
 16-068
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
+17-023
 11-104
+17-023
 13-65
 13-65
 09-147
