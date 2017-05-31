@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.11"
 title: "Verordnung über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2016-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/786.11/versions/1076/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/786.11/versions/1698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12790"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung<br>über den Natur- und Landschaftsschutz
 
-(Naturschutzverordnung)
+(Naturschutzverordnung, NSV)
 
-vom 30.03.1990 (Stand 01.06.2016)
+vom 30.03.1990 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -172,7 +172,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 18 Schutzumfang im einzelnen
 
-<sup>1</sup> Der Schutzumfang im Einzelnen kann für Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen Ausgleichs durch öffentlich-rechtliche Vereinbarungen zwischen dem Amt für Wald und Raumentwicklung und dem betroffenen Grundeigentümer geregelt werden. Bei Naturschutzzonen, Naturschutzobjekten und Elementen des ökologischen Ausgleichs von lokaler Bedeutung sind die Gemeinden vorgängig anzuhören. In dieser Vereinbarung sind die zu unterlassenden Tätigkeiten sowie Art und Umfang der erforderlichen Pflege festzulegen und die Abgeltung von Mehraufwand oder Ertragseinbussen durch Beiträge der öffentlichen Hand zu regeln. \*
+<sup>1</sup> Der Schutzumfang im Einzelnen kann für Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen Ausgleichs durch öffentlich-rechtliche Vereinbarungen zwischen dem Amt für Wald und Landschaft und dem betroffenen Grundeigentümer geregelt werden. Bei Naturschutzzonen, Naturschutzobjekten und Elementen des ökologischen Ausgleichs von lokaler Bedeutung sind die Gemeinden vorgängig anzuhören. In dieser Vereinbarung sind die zu unterlassenden Tätigkeiten sowie Art und Umfang der erforderlichen Pflege festzulegen und die Abgeltung von Mehraufwand oder Ertragseinbussen durch Beiträge der öffentlichen Hand zu regeln. \*
 
 <sup>2</sup> Vereinbarungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^8] angemerkt.
 
@@ -182,11 +182,11 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>2</sup> Im Schutzreglement bzw. in der Schutzverfügung ist der Umfang einer allfälligen Beitragszahlung zu regeln. \*
 
-<sup>3</sup> Schutzreglemente bzw. -verfügungen können auf Anmeldung der zuständigen Behörde auf den belasteten Parzellen im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^9] angemerkt werden. \*
+<sup>3</sup> Die zuständige Behörde lässt die Schutzreglemente bzw. -verfügungen auf den belasteten Parzellen im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung anmerken. \*
 
 ###### Art. 20 \* Schutzmassnahmen im Waldareal
 
-<sup>1</sup> Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal gemäss Waldgesetzgebung[^10] werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. \*
+<sup>1</sup> Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal gemäss Waldgesetzgebung[^9] werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. \*
 
 ###### Art. 21 \* Beiträge a. Grundsatz
 
@@ -210,7 +210,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 22 \* b. Verfahren
 
-<sup>1</sup> Beitragsgesuche sind mit allen erforderlichen Angaben beim Amt für Wald und Raumentwicklung einzureichen.
+<sup>1</sup> Beitragsgesuche sind mit allen erforderlichen Angaben beim Amt für Wald und Landschaft einzureichen.
 
 ###### Art. 23 c. Rückerstattung
 
@@ -218,7 +218,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>2</sup> Der Anspruch auf Rückerstattung erlischt spätestens zehn Jahre nach der Handlung , welche die Rückerstattungspflicht begründet.
 
-<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung[^11] auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
+<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung[^10] auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
 
 ###### Art. 24 Beiträge an Obstbäume
 
@@ -256,7 +256,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>1</sup> Der Regierungsrat ist die oberste Aufsichtsbehörde im Natur- und Landschaftsschutz.
 
-<sup>2</sup> Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Amt für Wald und Raumentwicklung die Aufgaben des Natur- und Landschaftsschutzes. Es ist zuständig für die Information der Öffentlichkeit. \*
+<sup>2</sup> Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Amt für Wald und Landschaft die Aufgaben des Natur- und Landschaftsschutzes. Es ist zuständig für die Information der Öffentlichkeit. \*
 
 <sup>3</sup> Für den Erlass der kantonalen Schutzpläne ist der Regierungsrat zuständig.
 
@@ -272,13 +272,13 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>1</sup> Die Einwohnergemeinden sind befugt, zu ihrer Beratung eigene Kommissionen auf dem Gebiet des Natur- und Landschaftsschutzes vorzusehen.
 
-###### Art. 32 \* Amt für Wald und Raumentwicklung
+###### Art. 32 \* Amt für Wald und Landschaft
 
-<sup>1</sup> Das Amt für Wald und Raumentwicklung ist die Fachstelle im Sinne von Art. 25 des Gesetzes über den Natur- und Heimatschutz[^12].
+<sup>1</sup> Das Amt für Wald und Landschaft ist die Fachstelle im Sinne von Art. 25 des Gesetzes über den Natur- und Heimatschutz[^11].
 
 <sup>2</sup> Es behandelt die laufenden Geschäfte des Natur- und Landschaftsschutzes, erarbeitet Schutz- und Nutzungsplanungen, schliesst Bewirtschaftungsverträge ab und berät die Gemeinden bei ihren Aufgaben in diesem Bereich. \*
 
-<sup>3</sup> Bei wichtigen Fragen des Natur- und Landschaftsschutzes holt das Amt für Wald und Raumentwicklung die Stellungnahme der kantonalen Natur- und Landschaftsschutzkommission ein. Weitere Fachleute können beigezogen werden.
+<sup>3</sup> Bei wichtigen Fragen des Natur- und Landschaftsschutzes holt das Amt für Wald und Landschaft die Stellungnahme der kantonalen Natur- und Landschaftsschutzkommission ein. Weitere Fachleute können beigezogen werden.
 
 # 6. Strafbestimmungen und Ersatzvornahme
 
@@ -334,25 +334,25 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 41 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^13]
+<sup>1</sup> ...[^12]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben , namentlich:
 
-- a. ...[^14]
-- b. die Pflanzenschutzverordnung vom 12. Juli 1973[^15];
-- c. die Verordnung zum Schutz des Sarnersees und seiner Umgebung vom 9. Juli 1964[^16];
-- d. die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung, Gemeinde Sachseln und Kerns, vom 3. September 1966[^17];
-- e. der Regierungsratsbeschluss über den Natur- und Heimatschutz an den Obwaldner Seen vom 6. November 1961[^18].
+- a. ...[^13]
+- b. die Pflanzenschutzverordnung vom 12. Juli 1973[^14];
+- c. die Verordnung zum Schutz des Sarnersees und seiner Umgebung vom 9. Juli 1964[^15];
+- d. die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung, Gemeinde Sachseln und Kerns, vom 3. September 1966[^16];
+- e. der Regierungsratsbeschluss über den Natur- und Heimatschutz an den Obwaldner Seen vom 6. November 1961[^17].
 
 ###### Art. 43 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^19]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^18]
 
 <sup>2</sup> Diese Verordnung ist dem Bundesamt für Umwelt, Wald und Landschaft bekanntzugeben.
 
-<sup>3</sup> Art. 18 Abs. 2 und Art. 19 Abs. 3 sowie Art. 23 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundesrates.[^20]
+<sup>3</sup> Art. 18 Abs. 2 und Art. 19 Abs. 3 sowie Art. 23 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundesrates.[^19]
 
 **Weitere Informationen zum Erlass**
 
@@ -365,7 +365,8 @@ geändert durch:
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
 - den Nachtrag vom 25. Oktober 2007, in Kraft seit 15. Dezember 2007 (OGS 2007, 69),
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
-- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22)
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 OGS 1991, 4
 
@@ -408,6 +409,7 @@ OGS 1991, 4
 | 25.10.2007 | 15.12.2007 | Art. 35 | totalrevidiert | OGs 2007, 69 |
 | 25.10.2007 | 15.12.2007 | Art. 37 Abs. 1 | aufgehoben | OGs 2007, 69 |
 | 10.03.2016 | 01.06.2016 | Art. 20 Abs. 1 | geändert | OGS 2016, 16 |
+| 01.12.2016 | 01.06.2017 | Art. 19 Abs. 3 | geändert | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -429,6 +431,7 @@ OGS 1991, 4
 | Art. 19 Abs. 1 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
 | Art. 19 Abs. 2 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
 | Art. 19 Abs. 3 | 07.07.1994 | 01.09.1994 | geändert | OGs 1995, 23 |
+| Art. 19 Abs. 3 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 | Art. 20 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 69 |
 | Art. 20 Abs. 1 | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
 | Art. 21 | 29.06.2007 | 01.01.2008 | totalrevidiert | OGS 2007, 38 |
@@ -457,15 +460,14 @@ OGS 1991, 4
 [^6]: Art. 25 BauG
 [^7]: Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass berücksichtigt
 [^8]: Art. 702 ZGB, SR 210
-[^9]: Art. 702 ZGB, SR 210
-[^10]: SR 921.0
-[^11]: Art. 702 ZGB, SR 210
-[^12]: SR 451
-[^13]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 4 konsultiert werden
-[^14]: Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 und die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 (GDB 451.21) aufgehoben
-[^15]: OGS 1974, 73
-[^16]: OGS 1966, 52, OGS OGS 1966, 96
-[^17]: OGS 1966, 116
-[^18]: OGS 1962, 92
-[^19]: Vom Regierungsrat auf 1. Januar 1991 in Kraft gesetzt
-[^20]: Art. 962 Abs. 2 ZGB, SR 211; vom Bundesrat am 12. Juni 1990 genehmigt
+[^9]: SR 921.0
+[^10]: Art. 702 ZGB, SR 210
+[^11]: SR 451
+[^12]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 4 konsultiert werden
+[^13]: Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 und die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 (GDB 451.21) aufgehoben
+[^14]: OGS 1974, 73
+[^15]: OGS 1966, 52, OGS OGS 1966, 96
+[^16]: OGS 1966, 116
+[^17]: OGS 1962, 92
+[^18]: Vom Regierungsrat auf 1. Januar 1991 in Kraft gesetzt
+[^19]: Art. 962 Abs. 2 ZGB, SR 211; vom Bundesrat am 12. Juni 1990 genehmigt
