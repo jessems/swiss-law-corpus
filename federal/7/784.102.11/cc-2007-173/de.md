@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV)"
 short: "VFKV"
 lang: "de"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20160613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20160613-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BAKOM
 über Frequenzmanagement und Funkkonzessionen
 (VFKV)1
-vom 9. März 2007 (Stand am 13. Juni 2016)
+vom 9. März 2007 (Stand am 1. Juni 2017)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf die Artikel 8 Absatz 2, 10 Absatz 4, 12, 16 Absatz 1, 32 und 56
@@ -119,8 +119,8 @@ Amateurfunkkonzession 1 oder 2:
 
 2
 
-Fassung gemäss Ziff. I der V des BAKOM vom 18. März 2009 (AS 2009 1089). Bereinigt gemäss Ziff. I der V des BAKOM vom 25. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4131).
+Fassung gemäss Ziff. I der V des BAKOM vom 18. März 2009 (AS 2009 1089). Bereinigt gemäss Ziff. I der V des BAKOM vom 25. Nov. 2013 (AS 2013 4131) und vom
+15. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3203).
 
 Frequenzmanagement und Funkkonzessionen. V des BAKOM
 
@@ -133,6 +133,7 @@ Frequenzband
 1810,000 – 1850,000 kHz
 1850,000 – 2000,000 kHz
 3500,000 – 3800,000 kHz
+5351,500 – 5366,500 kHz
 7000,000 – 7200,000 kHz
 10100,000 – 10150,000 kHz
 14000,000 – 14250,000 kHz
@@ -198,6 +199,7 @@ sekundärb
 primär
 sekundärb
 sekundärb
+sekundärb
 primär
 sekundärb
 primär
@@ -235,6 +237,7 @@ sekundärb
 sekundärb
 primär
 
+nicht zulässig
 nicht zulässig
 nicht zulässig
 nicht zulässig
@@ -278,10 +281,11 @@ sekundärb
 primär
 
 1 W ERPe
-5 W EIRP
+5 W EIRPf
 1000 W
 1000 W
 1000 W
+15 W EIRPf
 1000 W
 1000 W
 1000 W
@@ -342,6 +346,7 @@ b
 c
 d
 e
+f
 
 Status für
 terrestrische
@@ -387,6 +392,7 @@ die in der Benützung Vorrang haben.
 Frequenzband, das nur mit Bewilligung der Konzessionsbehörde benutzt werden darf.
 Nur für Verbindungen von der Erde zum Satelliten.
 ERP: Effective Radiated Power.
+EIRP: Effective Isotropically Radiated Power.
 
 Art. 7
 
@@ -493,7 +499,6 @@ wurde.
 2 Eine Leistung ist genügend, wenn von 100 Punkten eine Punktzahl von mindestens
 
 70 erreicht wird.
-
 6
 7
 8
@@ -603,6 +608,7 @@ PMR
 RFID
 SNG
 SRR
+SSP
 T-DAB
 TES
 TPC
@@ -626,18 +632,19 @@ Long Range Radar
 Medical Body Area Network System
 Mobile Communications on board Aircraft
 Private Mobile Radio
-Radio Frequency IDentification
+Radio Frequency Identification
 Satellite News Gathering
 Short Range Radar
+Spectrum Scanning Procedure
 Terrestrial Digital Audio Broadcasting
 Transportable Earth Stations
 Transmit Power Control
-Ultra WideBand
+Ultra Wide Band
 
 Fassung gemäss Ziff. I der V des BAKOM vom 11. Aug. 2015 (AS 2015 2775).
 Bereinigt gemäss Ziff. I der V des BAKOM vom 23. Nov. 2015 (AS 2015 4979) und
-Ziff. II der V des BAKOM vom 26. Mai 2016, in Kraft seit 13. Juni 2016
-(AS 2016 1685).
+Ziff. II der V des BAKOM vom 26. Mai 2016 (AS 2016 1685) und 15. Mai 2017, in Kraft
+seit 1. Juni 2017 (AS 2017 3203).
 
 7
 
@@ -1582,7 +1589,9 @@ Suchen und Verfolgen von Tieren
 
 161,3125 MHz
 
-2,5 W ERP
+5
+
+W ERP
 
 Funkanlagen für den E-Kanal (Notfallkanal)
 
@@ -1850,7 +1859,7 @@ Medizinalimplantate
 
 –
 
-406,000
+405,900
 
 MHz
 
@@ -1864,7 +1873,7 @@ Medizinalimplantate (Duty Cycle max. 0,1 %)
 
 –
 
-406,000
+405,900
 
 MHz
 
@@ -2941,7 +2950,6 @@ dBm/50 MHz peak EIRP
 UWB-Anwendungen im Innern von Strassenfahrzeugen und Zügen
 
 1023-03
-1009-09
 
 1785,000
 
@@ -2957,6 +2965,8 @@ mW EIRP
 
 Drahtlose Mikrofonanlagen
 
+1009-09
+
 1785,000
 
 –
@@ -2969,8 +2979,10 @@ MHz
 
 mW EIRP
 
-Auf dem Körper getragene drahtlose Mikrofonan- 1009-09
-lagen
+SSP- oder auf dem Körper getragene drahtlose
+Mikrofonanlagen
+
+1009-09
 
 1795,000
 
@@ -2985,6 +2997,8 @@ MHz
 mW EIRP
 
 Drahtlose Audio- und Multimediaanlagen
+
+1013-18
 
 1805,000
 
@@ -3003,8 +3017,6 @@ he über Grund an Bord von Luftfahrzeugen betrieben werden, die der Beförderung
 dienen
 
 17
-
-1013-18
 
 784.102.11
 
@@ -4172,7 +4184,7 @@ Bewegungsmelder
 
 –
 
-14,050
+14,300
 
 GHz
 
