@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.515"
 title: "Studienordnung für den Masterstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2014-03-01"
-source: "https://zh.odat.ch/cc/414.253.515-084.html"
+version: "2017-06-01"
+source: "https://zh.odat.ch/cc/414.253.515-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23588"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,9 +30,19 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
+###### § 2a[^3] Vertiefungen
+
+<sup>1</sup> Der Masterstudiengang in Angewandter Psychologie kann in den folgenden Vertiefungen angeboten werden:
+
+- a. Arbeits- und Organisationspsychologie,
+- b. Entwicklungs- und Persönlichkeitspsychologie,
+- c. Klinische Psychologie.
+
+<sup>2</sup> Ein Wechsel der Vertiefung ist schriftlich bei der Studienleitung zu beantragen.
+
 ###### § 3 Vollzeit- und Teilzeitstudium
 
-<sup>1</sup> Der Masterstudiengang in Angewandter Psychologie kann als Vollzeit- oder Teilzeitstudium belegt werden.
+<sup>1</sup> Der Masterstudiengang in Angewandter Psychologie kann als Vollzeit- oder Teilzeitstudium geführt werden.[^4]
 
 <sup>2</sup> Der Regelstudienverlauf entspricht dem Vollzeitstudium. Die Studierenden legen im Teilzeitstudium die Belegung pro Semester und die Abfolge der Module im Rahmen des Angebots fest.
 
@@ -46,22 +56,26 @@ Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden 
 
 # B. Zulassung zum Studium
 
-###### § 5 Allgemeine Voraussetzungen
+###### § 5[^4] Allgemeine Voraussetzungen
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Studium zugelassen:
 
-- a. Bachelorabschluss von 180 Credits,
-- b. gleichwertiger Hochschulabschluss in Psychologie oder in einem psychologienahen Studiengang.
+- a. Bachelorabschluss in Psychologie von 180 Credits,
+- b. gleichwertiger Hochschulabschluss in Psychologie oder in einem psychologienahen Studiengang gemäss Konkordanzliste von Swissuniversities.
 
-<sup>2</sup> Alle Bewerberinnen und Bewerber müssen den Nachweis einer mindestens einjährigen für das Studium massgeblichen Arbeitspraxis erbringen.
+<sup>2</sup> Alle Bewerberinnen und Bewerber müssen den Nachweis einer mindestens einjährigen Arbeitstätigkeit erbringen.
 
 <sup>3</sup> Die Leitung Studium entscheidet aufgrund des Abschlusses, ob im Verlauf des Masterstudiums zusätzliche Module zu belegen sind.
 
-###### § 6[^3] Eignungsabklärung
+###### § 6 Eignungsabklärung
 
-<sup>1</sup> Alle Bewerberinnen und Bewerber mit einem schweizerischen Bachelorabschluss in Psychologie (Hauptfach), deren Abschlussnote weniger als 5,0 beträgt, sowie alle zugelassenen Bewerberinnen und Bewerber mit einem nichtpsychologischen Bachelorabschluss oder einem ausländischen Psychologieabschluss müssen eine Eignungsabklärung durchlaufen.
+<sup>1</sup> Alle Bewerberinnen und Bewerber mit einem schweizerischen Bachelorabschluss in Psychologie (Hauptfach), deren Abschlussnote weniger als 5,00 beträgt, sowie alle zugelassenen Bewerberinnen und Bewerber mit einem nichtpsychologischen Bachelorabschluss oder einem ausländischen Psychologieabschluss müssen eine Eignungsabklärung durchlaufen.[^4]
 
 <sup>2</sup> Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung durchlaufen müssen, wird bei positivem Aufnahmeentscheid während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
+
+###### § 6a[^3] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule im selben Fachbereich und auf derselben Studienstufe endgültig abgewiesen wurden, werden nicht zum Masterstudium zugelassen.
 
 # C. Module
 
@@ -99,18 +113,16 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 
 <sup>4</sup> Die Studienleitung kann in begründeten Fällen Ausnahmen von Abs. 2 und 3 zulassen.
 
-###### § 12 Nachbesserung – a. Allgemein
+###### § 12[^4] Nachbesserung – a. Allgemein
 
 <sup>1</sup> Für die als ungenügend bewerteten Leistungsnachweise eines Moduls kann eine Nachbesserung erbracht werden, wenn
 
-- a. die Gesamtbewertung des Moduls zwischen 3,5 und 3,9 liegt oder
-- b. mit dem Prädikat «nicht bestanden, Nachbesserung möglich» versehen wird.
+- a. die Gesamtbewertung des Moduls zwischen 3,50 und 3,99 liegt oder
+- b. mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» versehen wird.
 
-<sup>2</sup> Für eine erfolgreiche Nachbesserung wird die Note 4,0 oder das Prädikat «bestanden» erteilt.
+<sup>2</sup> Für eine erfolgreiche Nachbesserung wird die Note 4,00 oder das Prädikat «bestanden» erteilt.
 
-<sup>3</sup> Führt die Nachbesserung nicht zu einer genügenden Gesamtbewertung des Moduls, wird die ursprünglich erzielte Note oder das ursprünglich erzielte Prädikat ausgewiesen.
-
-<sup>4</sup> Die Modulbeschreibung sieht vor, in welchen Modulen die Leistungsnachweise nachgebessert werden können.
+<sup>3</sup> Die Modulbeschreibung sieht vor, in welchen Modulen die Leistungsnachweise nachgebessert werden können.
 
 ###### § 13 b. Besuch von Anschlussmodulen
 
@@ -120,9 +132,8 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 
 ###### § 14 Wiederholung
 
-<sup>1</sup> Am nächsten regulären Termin müssen wiederholt werden:
+<sup>1</sup> Am nächsten regulären Termin müssen wiederholt werden: a.[^4] Module mit einer Bewertung unter 3,50,
 
-- a. Module mit einer Bewertung unter 3,5,
 - b. Module mit dem Prädikat «nicht bestanden»,
 - c. Module nach einer erfolglosen Nachbesserung,
 - d. Module, bei denen auf eine Nachbesserung verzichtet wurde.
@@ -133,10 +144,7 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 
 <sup>1</sup> Die Masterarbeit wird in der gewählten Vertiefungsrichtung geschrieben. Die Studienleitung entscheidet über begründete Ausnahmen.
 
-<sup>2</sup> Mit der Masterarbeit kann begonnen werden, wenn
-
-- a. 60 Credits insgesamt sowie
-- b. [^3] sämtliche Credits aus der Modulkategorie Forschungsmethoden des 1. und 2. Semesters Vollzeit erreicht sind.
+<sup>2</sup> Mit der Masterarbeit kann begonnen werden, wenn sämtliche Credits aus der Modulkategorie Forschungsmethoden des 1. und 2. Semesters Vollzeit erreicht sind.[^4]
 
 <sup>3</sup> Die Masterarbeit kann einzeln oder zu zweit geschrieben werden.
 
@@ -154,21 +162,7 @@ Das Masterstudium ist abgeschlossen, wenn 120 Credits in den vorgeschriebenen Pf
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Noten in Pflicht- und Wahlpflichtmodulen. Die Note der Masterarbeit wird doppelt gewichtet.
 
-###### § 19 ECTS-Grade
-
-<sup>1</sup> Für die Abschlussnote wird ein ECTS-Grade vergeben.
-
-<sup>2</sup> Umfasst die Gruppe der Absolventinnen und Absolventen eines Jahrgangs 80 Personen oder mehr, wird der ECTS-Grade gemäss § 57 Abs. 2 RPO berechnet.
-
-<sup>3</sup> Umfasst die Gruppe der Absolventinnen und Absolventen weniger als 80 Personen, wird folgende Zuteilung des ECTS-Grades vorgenommen:
-
-| Note: | ECTS-Grade: |
-|---|---|
-| 5,75–6,00 | A |
-| 5,25–5,74 | B |
-| 4,75–5,24 | C |
-| 4,25–4,74 | D |
-| 4,00–4,24 | E |
+###### § 19[^5]
 
 # F. Schlussbestimmung
 
@@ -190,9 +184,12 @@ Postfach
 
 8400 Winterthur
 
-bezogen oder unter www.zhaw.ch eingesehen werden.
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
 
 [^1]: OS 63, 503. Vom Fachhochschulrat genehmigt am 26. August 2008.
 [^2]: LS 414.252.3.
-[^3]: Fassung gemäss B vom 31. Oktober 2013 (OS 69, 43; ABl 2013-12-20). In Kraft seit 1. März 2014.
-[^4]: Eingefügt durch B vom 31. Oktober 2013 (OS 69, 43; ABl 2013-12-20). In Kraft seit 1. März 2014.
+[^3]: Eingefügt durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^4]: Fassung gemäss B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^5]: Aufgehoben durch B vom 23. Februar 2017 (OS 72, 336; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
