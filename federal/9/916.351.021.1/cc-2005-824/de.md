@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP)"
 short: "VHyMP"
 lang: "de"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20151201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20151201-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 916.351.021.1
 
 (VHyMP)
-vom 23. November 2005 (Stand am 1. Dezember 2015)
+vom 23. November 2005 (Stand am 1. Juni 2017)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf Artikel 2 der Milchprüfungsverordnung vom 20. Oktober 20102
@@ -52,8 +52,7 @@ nicht gefährden und die Milch nicht beeinträchtigen.
 AS 2005 6667
 1
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
 SR 916.351.0
 3
@@ -187,20 +186,18 @@ nicht nachweisbar
 1
 2
 
-Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
-Kalendermonat
-Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
-Kalendermonat
-
-b.12 Milch von anderen Tierarten
 7
 8
 9
 10
 11
-12
 
-Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
+Kalendermonat
+Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
+Kalendermonat
+
+Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 567).
 SR 812.212.27
 Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
@@ -209,8 +206,6 @@ Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2
 (AS 2010 5025).
 Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
-Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
-(AS 2008 567).
 
 3
 
@@ -218,6 +213,7 @@ Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 
 Landwirtschaftliche Produktion
 
+b.12 Milch von anderen Tierarten
 Kriterium
 
 Anforderung
@@ -251,8 +247,7 @@ a. Milch von Tieren, denen Stoffe oder Erzeugnisse verabreicht wurden, die
 verboten oder nicht zugelassen oder die für die entsprechende Behandlungen
 nicht zugelassen sind;
 b. Milch von Tieren, die mit Arzneimitteln oder anderen Stoffen oder Produkten
-behandelt wurden, die die Milch nachteilig beeinflussen oder die eine Absetzfrist für die Milchablieferung erfordern, solange die Tiere sich in
-Behandlung befinden oder die Absetzfrist noch nicht abgelaufen ist;
+behandelt wurden, die die Milch nachteilig beeinflussen oder die eine Absetzfrist für die Milchablieferung erfordern, solange die Tiere sich in Behandlung befinden oder die Absetzfrist noch nicht abgelaufen ist;
 c. Milch von Tieren, die Anzeichen einer Krankheit aufweisen, die über Milch
 auf den Menschen übertragen werden kann, insbesondere von Tuberkulose
 und Brucellose; das gleiche gilt für Tiere, die einer solchen Krankheit verdächtigt werden;
@@ -262,14 +257,14 @@ Ausfluss;
 e. Milch aus sichtbar entzündetem Euter und Milch aus Eutern, die im Schalmtest positiv reagiert;
 f. Milch von Tieren mit offenen eiternden Wunden am oder in der Nähe des
 Euters oder anderen Wunden, die die Milch nachteilig beeinflussen können;
-g. Milch, die in den ersten acht Tagen nach Beginn der Laktation gewonnen
-wird;
-h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
 
+12
 13
 
 4
 
+Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
 Eingefügt durch Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
 
@@ -277,6 +272,9 @@ Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
 
+g. Milch, die in den ersten acht Tagen nach Beginn der Laktation gewonnen
+wird;
+h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
 i. Milch von Kühen, die weniger als zwei Liter Milch pro Tag geben;
 j. Milch, die für die vorgesehene Verwendungsart untauglich ist;
 k. Milch aus dem Vorgemelk.
@@ -322,14 +320,11 @@ sauber sein.
 3 Die Milch jedes Tieres muss im Vorgemelk auf organoleptische sowie abnorme
 
 physikalisch-chemische Merkmale hin kontrolliert werden. Milch mit abweichender
-Organoleptik und abnormen physikalisch-chemischen Merkmalen darf nicht als
-Lebensmittel verwendet werden.
-
 14
 15
 
 SR 817.022.108
-Eingefügt durch Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+Eingefügt durch Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 567).
 
 5
@@ -338,9 +333,11 @@ Eingefügt durch Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 
 Landwirtschaftliche Produktion
 
-4 Zitzenbäder und -sprays dürfen nur verwendet werden, wenn sie vom Schweizeri-
+Organoleptik und abnormen physikalisch-chemischen Merkmalen darf nicht als
+Lebensmittel verwendet werden.
+4 Zitzenbäder und -sprays dürfen verwendet werden, wenn sie nach der Heilmittel-
 
-schen Heilmittelinstitut zugelassen sind
+gesetzgebung oder der Chemikaliengesetzgebung zugelassen sind.16
 
 6. Abschnitt: Milchbehandlung und -lagerung
 Art. 13
@@ -382,25 +379,29 @@ mässig zu überprüfen. Während der Kühlung und Lagerung darf keine qualität
 abweichende Kühltemperaturen festlegen. Die Lagertemperatur darf jedoch maximal
 18 °C betragen. Sofern die Lagertemperatur über 8 °C liegt, muss die Verarbeitung
 spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die
-Lebensmittelsicherheit ist jederzeit zu gewährleisten.16
+Lebensmittelsicherheit ist jederzeit zu gewährleisten.17
+
+16
+17
+
+6
+
+Fassung gemäss Ziff. I der V des EDI vom 12. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3213).
+Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
+
+Hygiene bei der Milchproduktion. V des EDI
+
 Art. 15
+
+916.351.021.1
 
 Milchtransport
 
 1 Die Milch ist schonend und hygienisch in den Verarbeitungsbetrieb zu transportie-
 
 ren.
-16
-
-6
-
-Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
-(AS 2008 567).
-
-Hygiene bei der Milchproduktion. V des EDI
-
-916.351.021.1
-
 2 Während dem Transport muss die Kühlkette aufrechterhalten bleiben, und beim
 
 Eintreffen am Bestimmungsort darf die Milchtemperatur nicht mehr als 10 °C betragen.
@@ -469,16 +470,17 @@ Reinigungs- und Desinfektionsmittel
 
 Behältnissen, die nach der Chemikaliengesetzgebung ausgestattet und gekennzeichnet sind, gut verschlossen und von Lebens- und Futtermitteln genügend getrennt
 aufbewahrt werden.
-2 Anstelle von Desinfektionsmitteln kann nach gründlicher Reinigung auch Heiss-
-
-wasser von mindestens 85 °C verwendet werden.
 
 7
 
 916.351.021.1
-Art. 19
 
 Landwirtschaftliche Produktion
+
+2 Anstelle von Desinfektionsmitteln kann nach gründlicher Reinigung auch Heiss-
+
+wasser von mindestens 85 °C verwendet werden.
+Art. 19
 
 Wasserqualität
 
@@ -492,7 +494,7 @@ Reinigungshilfsmittel
 Hilfsmittel verwendet werden. Die Verwendung von Tüchern und Lappen ist verboten.
 2 Die für die Reinigung der Milchgeräte bestimmten Hilfsmittel dürfen nicht anderweitig verwendet werden.
 
-Art. 2117
+Art. 2118
 
 Unterhalt
 
@@ -529,11 +531,11 @@ mination der Milch möglichst vermieden wird.
 und Milchgeräte dürfen nur zum Melken, für die Milchbehandlung, -kühlung, -lagerung und den Milchtransport sowie zur Rücknahme, jedoch nicht
 zur Lagerung von Schotte und Magermilch verwendet werden.
 
-17
+18
 
 8
 
-Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+Fassung gemäss Ziff. I der V des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 567).
 
 Hygiene bei der Milchproduktion. V des EDI
@@ -549,9 +551,8 @@ wird, müssen folgende Anforderungen erfüllen:
 a.
 
 Sie müssen vom Milchviehstall und vom Melkstand räumlich getrennt sein.
-Bei direktem Zugang in den Stall muss die Türe selbstschliessend sein.
-Erforderlich sind zudem eine Schwelle oder ein Rost sowie stallseitiges
-Gefälle und eine separate Türe ins Freie.
+Bei direktem Zugang in den Stall muss die Türe selbstschliessend sein. Erforderlich sind zudem eine Schwelle oder ein Rost sowie stallseitiges Gefälle
+und eine separate Türe ins Freie.
 
 b.
 
@@ -603,10 +604,10 @@ Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 13. April 199918 über die Qualitätssicherung bei der
+Die Verordnung des EVD vom 13. April 199919 über die Qualitätssicherung bei der
 Milchproduktion wird aufgehoben.
 
-18
+19
 
 [AS 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
@@ -626,7 +627,7 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 Hygiene bei der Milchproduktion. V des EDI
 
 916.351.021.1
-Anhang 119
+Anhang 120
 (Art. 4 Abs. 2)
 
 Verbotene oder nur beschränkt einsetzbare Futtermittel
@@ -687,7 +688,7 @@ Zwiebelgewächse
 –
 
 Futtermittel, die die Anforderungen der Futtermittelbuch-Verordnung vom
-10. Juni 199920 nicht erfüllen
+10. Juni 199921 nicht erfüllen
 
 –
 
@@ -695,8 +696,8 @@ Mischfuttermittel, die nicht für Milchtiere bestimmt sind
 
 2 Mengenmässig begrenzt einsetzbare Futtermittel
 
-19
 20
+21
 
 –
 
@@ -733,7 +734,7 @@ Rübenblattsilage: während der Vegetationsperiode verboten
 Bei Verfütterung von Schotte und anderen flüssigen Milchnebenprodukten sind
 folgende Anforderungen einzuhalten:
 
-21
+22
 
 12
 
@@ -755,7 +756,7 @@ oder Kunststoff sein.
 –
 
 Schotte und andere flüssige Milchnebenprodukte sind vor der Verfütterung nach den Vorschriften von Anhang 5 Ziffer 31a der Verordnung vom 25.
-Mai 201121 über die Entsorgung von tierischen Nebenprodukten zu erhitzen.
+Mai 201122 über die Entsorgung von tierischen Nebenprodukten zu erhitzen.
 
 –
 
@@ -826,8 +827,7 @@ Kontamination der Milch mit Buttersäurebakterien oder -sporen ausgeschlossen is
 
 –
 
-Durch Milchsäuregärung haltbar gemachte Futtermittel, Getreide und Körnerleguminosen sowie mit Hilfsstoffen konservierte Raufutter sind einer
-Silage gleichgestellt, falls sie mehr als 18 Gewichtsprozent Wasser enthalten.
+Durch Milchsäuregärung haltbar gemachte Futtermittel, Getreide und Körnerleguminosen sowie mit Hilfsstoffen konservierte Raufutter sind einer Silage gleichgestellt, falls sie mehr als 18 Gewichtsprozent Wasser enthalten.
 
 2 Verbotene oder beschränkt einsetzbare Futtermittel
 Während der Zeit der Käseproduktion und der vier vorhergehenden Wochen sind die
@@ -904,8 +904,7 @@ Die Silosäfte werden so entsorgt, dass eine Kontamination des Milchviehbereichs
 
 –
 
-Es ist sichergestellt, dass die Entmistung des Stalles der Tiere, die Silage
-erhalten, keine Kontamination im Milchbereich verursacht.
+Es ist sichergestellt, dass die Entmistung des Stalles der Tiere, die Silage erhalten, keine Kontamination im Milchbereich verursacht.
 
 –
 
