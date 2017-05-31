@@ -3,15 +3,15 @@ jurisdiction: "OW"
 number: "641.4"
 title: "Steuergesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/69011/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/69012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13477"
 format: "pdf"
 ---
 
 641.4
 Steuergesetz
-vom 30. Oktober 1994 (Stand 1. Januar 2017)
+vom 30. Oktober 1994 (Stand 1. Juni 2017)
 Das Volk des Kantons Obwalden erlässt,
 gestützt auf Artikel 42 der Kantonsverfassung vom 19. Mai 19681),
 als Gesetz:
@@ -5441,11 +5441,13 @@ Steuerpfandrecht an Grundstücken
 
 1
 
-Für alle aus steuerbegründenden Veräusserungen von Grundstücken
-entstehenden Steuerforderungen (Grundstückgewinn-, Handänderungs-,
-Einkommens- sowie Gewinnsteuern) steht dem Kanton und den steuerberechtigten Gemeinden an den entsprechenden Grundstücken ein, den im
-Grundbuch eingetragenen privatrechtlichen Pfandrechten im Range vorangehendes, gesetzliches Pfandrecht zu, welches zu seiner Entstehung
-keiner Eintragung bedarf; es kann auch ohne Vorliegen einer rechtskräftigen Veranlagung im Grundbuch eingetragen werden. *
+Für alle in einem unmittelbaren Zusammenhang mit dem belasteten
+Grundstück stehenden Steuerforderungen (Grundstückgewinn-, Handänderungs-, Einkommens- sowie Gewinnsteuern) steht dem Kanton und den
+steuerberechtigten Gemeinden an den entsprechenden Grundstücken
+ein, den im Grundbuch eingetragenen privatrechtlichen Pfandrechten im
+Range vorangehendes, gesetzliches Pfandrecht zu, welches zu seiner
+Entstehung keiner Eintragung bedarf; es kann auch ohne Vorliegen einer
+rechtskräftigen Veranlagung im Grundbuch eingetragen werden. *
 2
 
 …*
@@ -6821,7 +6823,11 @@ April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom
 2015, 36),
 - Nachtrag vom 14. April 2016 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 27. November 2016, OGS 2016, 68), Botschaft
 und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratsprotokolle vom 10. März und 14. April 2016 (22.15.09), Abstimmungsergebnis der Volksabstimmung vom 27. November 2016 (OGS 2016, 70
-und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und 76)
+und 76), in Kraft seit 1. Januar 2017 (OGS 2016, 68 und 76),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
+Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
+Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 138
 
@@ -10652,6 +10658,7 @@ Fundstelle
 14.04.2016
 14.04.2016
 14.04.2016
+01.12.2016
 
 01.01.2017
 01.01.2017
@@ -10672,6 +10679,7 @@ Fundstelle
 01.01.2017
 01.01.2017
 01.01.2017
+01.06.2017
 
 Art. 137
 Art. 137a
@@ -10692,6 +10700,7 @@ Art. 230 Abs. 2
 Art. 262 Abs. 1
 Titel 10.9.
 Art. 323
+Art. 262 Abs. 1
 
 aufgehoben
 aufgehoben
@@ -10712,6 +10721,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 OGS 2016, 68
 OGS 2016, 68
@@ -10732,6 +10742,7 @@ OGS 2016, 68
 OGS 2016, 68
 OGS 2016, 68
 OGS 2016, 68
+OGS 2016, 79
 
 156
 
@@ -14132,7 +14143,7 @@ Art. 261
 Art. 262
 Art. 262 Abs. 1
 Art. 262 Abs. 1
-Art. 262 Abs. 2
+Art. 262 Abs. 1
 
 25.06.1999
 27.05.2015
@@ -14174,7 +14185,7 @@ Art. 262 Abs. 2
 21.09.2000
 16.04.2014
 14.04.2016
-16.04.2014
+01.12.2016
 
 01.01.2001
 01.01.2016
@@ -14216,7 +14227,7 @@ Art. 262 Abs. 2
 01.01.2001
 01.01.2017
 01.01.2017
-01.01.2017
+01.06.2017
 
 geändert
 geändert
@@ -14258,7 +14269,7 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
-aufgehoben
+geändert
 
 OGS 1999, 87
 OGS 2015, 30
@@ -14300,7 +14311,7 @@ OGS 1999, 87
 OGS 2000, 59
 OGS 2014, 50
 OGS 2016, 68
-OGS 2014, 50
+OGS 2016, 79
 
 172
 
@@ -14316,6 +14327,7 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 262 Abs. 2
 Art. 264 Abs. 3
 Art. 264 Abs. 3
 Art. 264 Abs. 4
@@ -14356,8 +14368,8 @@ Art. 309
 Art. 310
 Art. 311
 Art. 312
-Titel 10.6.
 
+16.04.2014
 21.09.2000
 28.10.2010
 28.10.2010
@@ -14398,8 +14410,8 @@ Titel 10.6.
 21.09.2000
 21.09.2000
 21.09.2000
-14.10.2005
 
+01.01.2017
 01.01.2001
 01.01.2011
 01.01.2011
@@ -14440,8 +14452,8 @@ Titel 10.6.
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2006
 
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -14482,8 +14494,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
+OGS 2014, 50
 OGS 2000, 59
 OGS 2010, 64
 OGS 2010, 64
@@ -14524,7 +14536,6 @@ OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
 OGS 2000, 59
-OGS 2005, 92
 173
 
 641.4
@@ -14539,6 +14550,7 @@ Inkrafttreten
 
 Fundstelle
 
+Titel 10.6.
 Art. 313
 Art. 314
 Art. 315
@@ -14566,6 +14578,7 @@ Art. 323
 14.10.2005
 14.10.2005
 14.10.2005
+14.10.2005
 08.11.2007
 01.07.2011
 14.10.2005
@@ -14588,6 +14601,7 @@ Art. 323
 01.01.2006
 01.01.2006
 01.01.2006
+01.01.2006
 01.01.2008
 01.01.2012
 01.01.2006
@@ -14605,6 +14619,7 @@ Art. 323
 01.01.2017
 01.01.2017
 
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -14627,6 +14642,7 @@ eingefügt
 eingefügt
 eingefügt
 
+OGS 2005, 92
 OGS 2005, 92
 OGS 2005, 92
 OGS 2005, 92
