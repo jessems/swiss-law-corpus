@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.212.1"
 title: "Règlement de la filière de formation ES en éducation sociale"
 lang: "fr"
-version: "2016-06-30"
-source: "https://www.lexfind.ch/tolv/64722/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/64724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12455"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 de la filière de formation ES en éducation sociale
 
 État au
-30 juin 2016
+er
+1 juin 2017
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -77,16 +78,18 @@ RSN 414.211.5
 414.212.1
 CHAPITRE 2
 Organisation générale de la formation
-Art. 4 1La formation en éducation sociale ES est une formation dispensée
-sous forme modulaire en cours d'emploi, totalisant 3600 heures réparties sur 3
-ans.
+Aménagement de
+la formation
+
+Art. 45) 1La formation en éducation sociale ES est une formation dispensée
+sous forme modulaire, totalisant 3600 heures réparties sur 2 ou 3 ans.
 2
 
-Les heures de formation sont réparties à parts égales entre :
+Les heures de formation sont réparties selon le Plan d’études cadre entre:
 
-a) des unités d'enseignement ;
-b) des périodes de formation pratique auprès de l'employeur ;
-c) des travaux personnels, liés à l'évaluation continue et à l'examen de
+a) des unités d’enseignement ;
+b) des périodes de formation pratique auprès de l’employeur ;
+c) des travaux personnels, liés à l’évaluation continue et à l’examen de
 diplôme.
 3
 
@@ -98,12 +101,22 @@ Un changement d’employeur en cours de formation est possible pour autant
 que la période sans emploi n’excède pas huit semaines.
 5
 
-La formation en école se déroule en principe sur un jour par semaine durant
-les trois ans.
+Abrogé.
+
 6
 
-Certaines unités d'enseignement peuvent être communes aux filières
-d'éducation de l'enfance ES et d'éducation sociale ES.
+Abrogé.
+
+Cursus de
+formation
+
+Art. 4a6) 1La formation peut se dérouler sur 2 ans avec en principe deux jours
+en école par semaine durant la 1ère année et un jour par semaine durant la 2ème
+année.
+2
+
+La formation peut se dérouler sur 3 ans avec en principe 1 jour en école par
+semaine.
 Durée maximale
 de la formation
 
@@ -142,18 +155,26 @@ activités prévues à l’horaire.
 
 Des congés peuvent être sollicités auprès des responsables de la filière.
 
+5)
+6)
+
+2
+
+er
+
+Teneur selon A du 21 avril 2017 (FO 2017 N° 18) avec effet au 1 juin 2017
+er
+Introduit par A du 21 avril 2017 (FO 2017 N° 18) avec effet au 1 juin 2017
+
+414.212.1
 3
 
 En cas d'absence, le rattrapage des éléments de formation manqués est de la
 responsabilité des personnes en formation.
 Évaluation
 
-2
-
 Art. 9 1Selon les modules, différentes formes d'évaluation sont appliquées
 (travail écrit sur table, présentation orale, dossier, rapport, etc.).
-
-414.212.1
 2
 
 Chaque module est évalué selon trois appréciations :
@@ -226,6 +247,10 @@ toute la durée de la formation ;
 b) mettre à disposition de la personne en formation un formateur ou une
 formatrice à la pratique professionnelle (FPP) certifié-e ou dont le titre
 professionnel est jugé équivalent ;
+
+3
+
+414.212.1
 c) assurer les diverses évaluations de la pratique professionnelle prévues
 dans le plan de formation.
 2
@@ -233,10 +258,6 @@ dans le plan de formation.
 L'employeur, la personne en formation et l'école s'informent mutuellement de
 toutes les modifications pouvant avoir une répercussion sur le déroulement de
 la formation.
-
-3
-
-414.212.1
 3
 
 Pour les informations de type administratif liées au déroulement de la
