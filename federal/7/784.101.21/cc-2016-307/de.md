@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20160613/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20160613-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM
 784.101.21
 
 (VFAV)
-vom 26. Mai 2016 (Stand am 13. Juni 2016)
+vom 26. Mai 2016 (Stand am 1. Juni 2017)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absatz 5 des Fernmeldegesetzes vom 30. April 19971 (FMG)
@@ -128,9 +128,7 @@ Wirtschaftsakteurinnen gegen Quittung.
 se und Unterschrift der Person, welcher die Funkanlagen abgegeben wurden, und
 gegebenenfalls die Nummer der vorgewiesenen Konzession enthalten. Die Quittung
 muss nicht unterzeichnet werden, wenn die Funkanlagen per Post zugestellt werden.
-4 Wer Funkanlagen nach Absatz 2 Buchstabe a abgibt, muss die Quittung zwei Jahre
 
-aufbewahren.
 4
 5
 
@@ -143,6 +141,9 @@ Fernmeldeanlagen. V des BAKOM
 
 784.101.21
 
+4 Wer Funkanlagen nach Absatz 2 Buchstabe a abgibt, muss die Quittung zwei Jahre
+
+aufbewahren.
 5 Wer Funkanlagen nach den Artikeln 6 Absatz 2 und 25 Absatz 1 Buchstabe a FAV
 
 abgibt, muss die Belege zur Bereitstellung auf dem Markt, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.
@@ -303,11 +304,11 @@ Fassung gemäss Abl. L 225 vom
 
 Fernmeldeverkehr
 
-Anhang 2
+Anhang 28
 (Art. 2 Abs. 1)
 
 Anwendbare technische Vorschriften nach Artikel 3 Absatz 1
-FAV für Schnittstellen8
+FAV für Schnittstellen9
 Nr.
 
 Titel der technischen Anforderung
@@ -343,7 +344,6 @@ RIR1004
 RIR1005
 RIR1006
 RIR1007
-RIR1008
 
 Schnittstellen-Anforderungen: Basisdokument
 Flugfunk
@@ -376,9 +376,9 @@ Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
-Allgemeiner Kurzstreckenfunk
 
 8
+9
 
 6
 
@@ -397,28 +397,29 @@ Ausgabe
 6
 7
 7
-15
+16
 4
 7
 7
 8
-4
+5
 5
 4
-10
+11
 12
 2
 10
 9
-11
+12
 12
 10
-12
+13
 7
-15
 
+Bereinigt gemäss Ziff. I der V des BAKOM vom 15. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3201).
 Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter
-folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
+folgender Andresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen >
 Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).
 
 Fernmeldeanlagen. V des BAKOM
@@ -429,6 +430,7 @@ Nr.
 
 Titel der technischen Anforderung
 
+RIR1008
 RIR1009
 RIR1010
 RIR1011
@@ -440,6 +442,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
 Breitband-Datenübertragungssysteme
 Hochfrequenz-Identifikationsanlagen (RFID)
@@ -453,14 +456,15 @@ Funkortung (zivil)
 
 Ausgabe
 
-19
+15
+20
 13
 9
-9
+10
 13
 10
 8
-9
+10
 7
 6
 
@@ -486,9 +490,9 @@ Ohne entsprechende Konzession ist das
 Betreiben seit dem 1. Januar 2008 nicht
 mehr erlaubt.
 
-(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt9)
+(Die Bandbreite von 25 kHz im UHFFrequenzbereich wurde infolge der Anpassung der RIR 0507 entfernt10)
 
-9
+10
 
 8
 
@@ -511,7 +515,7 @@ Zulassungsgesuch
 
 Wer eine Zulassung für eine Funkanlage erhalten will, die dazu bestimmt ist,
 zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden,
-muss diese auf dem entsprechenden Formular10 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
+muss diese auf dem entsprechenden Formular11 unter Beilage aller notwendigen Dokumente nach Artikel 14 FAV beim BAKOM beantragen.
 
 1.2
 
@@ -552,11 +556,11 @@ dies dem BAKOM ebenfalls vorgängig gemeldet werden.
 
 3.2
 
-Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular11 melden. Das BAKOM entscheidet so rasch wie
+Zulassungsinhaberinnen und -inhaber müssen dem BAKOM alle technischen Änderungen, die sie an der Anlage ausführen möchten, auf dem entsprechenden Formular12 melden. Das BAKOM entscheidet so rasch wie
 möglich, ob die geplanten Änderungen eine neue Zulassung erfordern.
 
-10
 11
+12
 
 Das Formular kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
 2501 Biel bezogen werden.
@@ -614,7 +618,7 @@ Anhang 5
 Verschiedene technische und administrative Vorschriften
 Nr.
 
-Titel der technischen Anforderung12
+Titel der technischen Anforderung13
 
 TAV 5.1
 (Art. 6)
@@ -637,7 +641,7 @@ TAV 5.3
 TAV 5.4
 (Art. 4 Abs. 2)
 
-12
+13
 
 Ausgabe
 
@@ -649,8 +653,8 @@ Ausgabe
 
 1
 
-Die technischen und administrativen Vorschriften können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet
-unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
+Die technischen und administrativen Vorschriften können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen
+> Vollzugspraxis > Geräte und Anlagen > Andere Anforderungen.
 
 11
 
