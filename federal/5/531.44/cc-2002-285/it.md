@@ -4,8 +4,8 @@ sr: "531.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/285"
 title: "Ordinanza del 14 giugno 2002 concernente la fideiussione di mutui per il finanziamento di navi svizzere d'alto mare"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20150701-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,14 @@ format: "pdf"
 Ordinanza
 concernente la fideiussione di mutui per il finanziamento
 di navi svizzere d’alto mare
-del 14 giugno 2002 (Stato 1° luglio 2015)
+del 14 giugno 2002 (Stato 1° giugno 2017)
 
 Il Consiglio federale svizzero,
-visti gli articoli 22 capoverso 1 e 52 della legge dell’8 ottobre 19821
-sull’approvvigionamento del Paese,
+visto l’articolo 41 della legge del 20 marzo 20091 sul trasporto di viaggiatori;
+visto l’articolo 97 della legge federale del 20 dicembre 19572 sulle ferrovie;
+visto l’articolo 6 della legge del 25 settembre 20153 sul trasporto di merci;
+visti gli articoli 27 e 57 capoverso 1 della legge del 17 giugno 20164
+sull’approvvigionamento del Paese,5
 ordina:
 
 Art. 1
@@ -62,6 +65,25 @@ d.
 se sussistono dubbi sul fatto che i presupposti per le necessarie certificazioni
 internazionali possano essere soddisfatti.
 
+RU 2002 1921
+1
+RS 745.1
+2
+RS 742.101
+3
+RS 742.41
+4
+RS 531
+5
+Nuovo testo giusta il n. I 3 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3179).
+
+1
+
+531.44
+
+Approvvigionamento economico
+
 Art. 2
 
 Requisiti posti alle navi
@@ -77,16 +99,6 @@ b.
 
 dispongono di sufficienti capacità di deposito, riserve di acqua potabile e
 possibilità di magazzinaggio per generi alimentari e pezzi di ricambio;
-
-RU 2002 1921
-1
-RS 531
-
-1
-
-531.44
-
-Approvvigionamento economico
 
 c.
 
@@ -121,11 +133,11 @@ della Confederazione devono inoltrare la domanda di fideiussione all’Ufficio f
 secondo le priorità stabilite dall’UFAE in merito alla composizione della flotta.
 2 Nella presentazione della domanda bisogna addurre la prova che il mutuatario
 
-soddisfa o soddisferà le disposizioni della legge federale del 23 settembre 19532
+soddisfa o soddisferà le disposizioni della legge federale del 23 settembre 19536
 sulla navigazione marittima concernenti l’iscrizione dell’unità nel registro del naviglio svizzero.
 3 La domanda dev’essere corredata dei seguenti documenti:
 
-2
+6
 
 2
 
@@ -146,6 +158,12 @@ d.
 
 un conto prospettivo dei flussi di capitali per l’intera durata della fideiussione chiesta;
 
+RS 747.30
+
+Fideiussione di mutui per il finanziamento di navi svizzere d’alto mare. O
+
+531.44
+
 e.
 
 il progetto di contratto di mutuo dal quale emergano l’entità e la durata della
@@ -159,12 +177,6 @@ g.
 
 una descrizione dell’organizzazione della società proprietaria e della società
 armatrice.
-
-RS 747.30
-
-Fideiussione di mutui per il finanziamento di navi svizzere d’alto mare. O
-
-531.44
 
 4 L’UFAE può esigere, a spese del richiedente, ulteriore documentazione utile ed
 
@@ -220,27 +232,21 @@ spese alla Confederazione un diritto di pegno adeguato sulla nave e cedere tutte
 pretese previste dalle usuali polizze di assicurazione sulla nave, sempre che il mutuante, con il consenso della Confederazione, non si sia fatto accordare tali garanzie.
 Art. 8
 
-Contenuto del contratto di fideiussione e impegno
-della Confederazione
+Contenuto del contratto di fideiussione e impegno della
+Confederazione
 
 1 La
 
 Confederazione può garantire mediante contratto di fideiussione di diritto
 pubblico il rimborso del saldo del mutuo alla fine della durata della fideiussione,
-nonché, al massimo, l’interesse per un anno, non appena è stato versato il mutuo ed
-è avvenuta l’iscrizione della nave nel registro del naviglio svizzero.3
-
-3
-
-Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015
-(RU 2015 2255).
-
 3
 
 531.44
 
 Approvvigionamento economico
 
+nonché, al massimo, l’interesse per un anno, non appena è stato versato il mutuo ed
+è avvenuta l’iscrizione della nave nel registro del naviglio svizzero.7
 2 Essa può accordare fideiussioni semplici o solidali. Le fideiussioni solidali sono
 
 accordate soltanto se il mutuante concede un tasso d’interesse più favorevole che per
@@ -261,7 +267,7 @@ Confederazione nega il consenso, versa contemporaneamente l’ammontare garantit
 chiamato a rispondere.
 7 Del rimanente sono applicabili per analogia le disposizioni del Codice delle obbli-
 
-gazioni4 riguardanti la fideiussione (art. 492 segg.).
+gazioni8 riguardanti la fideiussione (art. 492 segg.).
 Art. 9
 
 Obblighi del mutuante
@@ -272,7 +278,7 @@ devono impegnarsi nei confronti di questa a esaminare le domande di credito in b
 ai criteri usuali delle banche e a sorvegliare il rimborso dei mutui concessi. Devono
 notificare immediatamente per scritto alla Confederazione ogni rimborso avvenuto.
 1bis Per tutelare i propri interessi finanziari, la Confederazione può obbligare il
-mutuante a esercitare una sorveglianza particolare e un influsso sulle attività aziendali del mutuatario.5
+mutuante a esercitare una sorveglianza particolare e un influsso sulle attività aziendali del mutuatario.9
 2 Se la solvibilità del mutuatario è o diventa dubbia, l’UFAE dev’esserne immedia-
 
 tamente informato. Se il mutuante trascura la notifica tempestiva, risponde di tutti i
@@ -288,14 +294,16 @@ della nave. Per la costruzione di nuove unità è di 15 anni al massimo.
 3 Per tutelare gli interessi finanziari della Confederazione, l’UFAE può eccezional-
 
 mente prorogare in maniera adeguata la durata della fideiussione nel quadro della
-durata di vita economica della nave.6
+durata di vita economica della nave.10
+7
+8
+9
+10
 
 4
-5
-6
 
-4
-
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015
+(RU 2015 2255).
 RS 220
 Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2255).
 Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2255).
@@ -318,7 +326,7 @@ due anni la nave venduta mediante altre unità. L’UFAE può prorogare questo t
 di scambiarla con un’altra unità sempreché la posizione della Confederazione come
 fideiussore non venga in tal modo peggiorata. Lo scambio dev’essere approvato
 dall’UFAE.
-Art. 127
+Art. 1211
 
 Riutilizzazione dei fondi ammortizzati della fideiussione
 
@@ -338,23 +346,19 @@ Obbligo di informare e ispezione
 1 Gli acquirenti o i proprietari di navi che hanno ottenuto un mutuo garantito da
 
 fideiussione devono presentare all’UFAE entro i termini stabiliti dal Codice delle
-obbligazioni8 il conto annuale corredato del rapporto dell’ufficio di revisione.
+obbligazioni12 il conto annuale corredato del rapporto dell’ufficio di revisione.
 L’UFAE può in qualsiasi momento esigere ulteriore documentazione per valutare la
 situazione finanziaria ed economica dell’acquirente o del proprietario della nave;
 può inoltre obbligare lo stesso a prendere misure, in particolare di risanamento, per
-tutelare gli interessi finanziari della Confederazione.9
+tutelare gli interessi finanziari della Confederazione.13
 2 L’UFAE è autorizzato a ispezionare in qualsiasi momento a spese dell’acquirente o
 
 del proprietario le navi che saranno o che sono state finanziate mediante fideiussione. Esso coordina le sue ispezioni con quelle dell’Ufficio svizzero della navigazione
 marittima.
-Art. 14
 
-Obbligo di prendere a bordo attrezzature di sicurezza
-
-Il settore trasporti può obbligare gli acquirenti o proprietari di navi che hanno ottenuto un mutuo garantito da fideiussione di prendere a bordo le attrezzature di sicurezza per la nave e per il personale fornite dalla Confederazione.
-7
-8
-9
+11
+12
+13
 
 Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015
 (RU 2015 2255).
@@ -365,9 +369,15 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 20
 5
 
 531.44
-Art. 15
+Art. 1414
 
 Approvvigionamento economico
+
+Obbligo di prendere a bordo attrezzature di sicurezza
+
+Il settore specializzato Logistica può obbligare gli acquirenti o proprietari di navi
+che hanno ottenuto un mutuo garantito da fideiussione a prendere a bordo le attrezzature di sicurezza per la nave e per il personale fornite dalla Confederazione.
+Art. 15
 
 Esecuzione
 
@@ -379,15 +389,15 @@ Art. 16
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 giugno 199210 concernente la fideiussione di mutui per il finanziamento di navi svizzere d’alto mare è abrogata.
+L’ordinanza del 24 giugno 199215 concernente la fideiussione di mutui per il finanziamento di navi svizzere d’alto mare è abrogata.
 Art. 17
 
 Disposizioni transitorie
 
 Per le fideiussioni concesse in base alle disposizioni dell’ordinanza del 24 giugno
-199211 concernente la fideiussione di mutui per il finanziamento navi svizzere d’alto
+199216 concernente la fideiussione di mutui per il finanziamento navi svizzere d’alto
 mare, rimane applicabile il diritto anteriore.
-Art. 17a12
+Art. 17a17
 
 Disposizioni transitorie della modifica del 1° luglio 2015
 
@@ -403,12 +413,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
-10
-11
-12
+14
+15
+16
+17
 
 6
 
+Nuovo testo giusta il n. I 3 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3179).
 [RU 1992 1333]
 [RU 1992 1333]
 Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2255).

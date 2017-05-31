@@ -4,8 +4,8 @@ sr: "531.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/285"
 title: "Ordonnance du 14 juin 2002 sur le cautionnement de prêts pour financer des navires suisses de haute mer"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20150701-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,10 @@ pour financer des navires suisses de haute mer
 
 531.44
 
-du 14 juin 2002 (Etat le 1er juillet 2015)
+du 14 juin 2002 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 22, al. 1, et 52 de la loi du 8 octobre 1982 sur l’approvisionnement du
-pays1,
+vu les art. 27, 36, 37, al. 5, et 57, al. 1, de la loi du 17 juin 2016 sur l’approvisionnement du pays1,2
 arrête:
 
 Art. 1
@@ -78,6 +77,9 @@ Suez;
 RO 2002 1921
 1
 RS 531
+2
+Nouvelle teneur selon le ch. I 4 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 3179).
 
 1
 
@@ -124,11 +126,11 @@ d’arrivée; l’OFAE vérifiera si elles sont complètes et les traitera selon
 qu’il a fixées pour la composition de la flotte.
 2 En présentant sa demande, l’emprunteur doit prouver qu’il satisfait aux disposi-
 
-tions de la loi fédérale du 23 septembre 1953 sur la navigation maritime2 concernant
+tions de la loi fédérale du 23 septembre 1953 sur la navigation maritime3 concernant
 l’inscription du bâtiment au registre des navires suisses ou qu’il y satisfera.
 3 Les documents suivants doivent être joints à la demande:
 
-2
+3
 
 2
 
@@ -230,8 +232,8 @@ de la Confédération
 remboursement du solde du prêt à la fin de la durée du cautionnement; elle se porte
 également garante du remboursement de l’intérêt sur un an au plus, dès lors que le
 prêt a été entièrement versé et que l’inscription du navire au registre des navires
-suisses a eu lieu.3
-3
+suisses a eu lieu.4
+4
 
 Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 2255).
@@ -260,7 +262,7 @@ refuse de le donner, elle doit simultanément verser le montant cautionné.
 6 La Confédération peut exiger la réalisation du gage avant d’être elle-même pour-
 
 suivie.
-7 Les dispositions du code des obligations4 sur le cautionnement (art. 492 ss) sont en
+7 Les dispositions du code des obligations5 sur le cautionnement (art. 492 ss) sont en
 
 outre applicables par analogie.
 Art. 9
@@ -274,7 +276,7 @@ critères usuels des banques et à surveiller le remboursement des prêts qui on
 accordés. Chaque fois qu’un remboursement est effectué, le prêteur doit immédiatement le signaler par écrit à la Confédération.
 1bis La Confédération peut obliger le prêteur à surveiller particulièrement et exercer
 une influence sur les activités entrepreneuriales de l’emprunteur, afin de protéger ses
-intérêts financiers.5
+intérêts financiers.6
 2 Lorsque la solvabilité de l’emprunteur devient douteuse, l’OFAE doit en être im-
 
 médiatement informé. Si le prêteur omet de l’en avertir en temps opportun, il répond
@@ -290,8 +292,8 @@ l’état du navire. Elle s’élève à quinze ans au maximum pour le financeme
 
 façon appropriée.
 
-4
 5
+6
 
 4
 
@@ -306,7 +308,7 @@ Cautionnement de prêts pour financer des navires suisses de haute mer. O
 3 L’OFAE
 
 peut prolonger exceptionnellement de manière adéquate la durée du
-cautionnement dans le cadre de la durée de vie économique du navire, afin de protéger les intérêts financiers de la Confédération.6
+cautionnement dans le cadre de la durée de vie économique du navire, afin de protéger les intérêts financiers de la Confédération.7
 Art. 11
 
 Remplacement et échange
@@ -320,7 +322,7 @@ vendu par d’autres bâtiments. L’OFAE peut prolonger ce délai ou, à titre 
 
 cer ce dernier par un autre, dans la mesure où la situation de la Confédération en tant
 que caution ne s’en trouve pas altérée. L’échange doit être approuvé par l’OFAE.
-Art. 127
+Art. 128
 
 Réaffectation du cautionnement
 
@@ -338,17 +340,17 @@ Obligation de renseigner et inspection
 1 Les propriétaires de navires qui ont obtenu un prêt cautionné ont l’obligation
 
 d’adresser à l’OFAE leurs comptes annuels et le rapport de l’organe de révision dans
-les délais fixés par le code des obligations8. L’OFAE peut, en tout temps, réclamer
+les délais fixés par le code des obligations9. L’OFAE peut, en tout temps, réclamer
 d’autres documents afin d’évaluer la situation financière et économique de la société
-propriétaire; il peut d’autre part obliger le propriétaire du navire à prendre des mesures, notamment des mesures d’assainissement, afin de protéger les intérêts financiers de la Confédération.9
+propriétaire; il peut d’autre part obliger le propriétaire du navire à prendre des mesures, notamment des mesures d’assainissement, afin de protéger les intérêts financiers de la Confédération.10
 2 L’OFAE est autorisé en tout temps à inspecter, aux frais du propriétaire, des navires qu’il est prévu de financer à l’aide d’un cautionnement ou qu’il ont été de la
 sorte. Il coordonne ses inspections avec celles de l’Office suisse de la navigation
 maritime.
 
-6
 7
 8
 9
+10
 
 Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2015
 (RO 2015 2255).
@@ -361,14 +363,14 @@ Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 
 5
 
 531.44
-Art. 14
+Art. 1411
 
 Approvisionnement économique
 
 Obligation de prendre à bord des équipements de sécurité
 
-Le domaine transports peut contraindre les propriétaires de navires qui ont obtenu un
-cautionnement de prêt, à prendre à bord des équipements de sécurité fournis par la
+Le domaine logistique peut contraindre les propriétaires de navires qui ont obtenu un
+cautionnement de prêt à prendre à bord des équipements de sécurité fournis par la
 Confédération pour le navire et le personnel.
 Art. 15
 
@@ -383,14 +385,14 @@ Art. 16
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 juin 1992 sur le cautionnement de prêts pour le financement de
-navires suisses de haute mer10 est abrogée.
+navires suisses de haute mer12 est abrogée.
 Art. 17
 
 Dispositions transitoires
 
 L’ancien droit reste applicable aux cautionnements accordés en vertu de l’ordonnance du 24 juin 1992 sur le cautionnement de prêts pour le financement de navires
-suisses de haute mer11.
-Art. 17a12
+suisses de haute mer13.
+Art. 17a14
 
 Dispositions transitoires de la modification du 1er juillet 2015
 
@@ -405,12 +407,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2002.
 
-10
 11
 12
+13
+14
 
 6
 
+Nouvelle teneur selon le ch. I 4 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 3179).
 [RO 1992 1333]
 [RO 1992 1333]
 Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2015
