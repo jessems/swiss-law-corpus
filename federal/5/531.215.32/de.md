@@ -4,19 +4,19 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Verordnung vom 12. August 2015 über die Meldestelle für lebenswichtige Humanarzneimittel"
 lang: "de"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20151001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20151001-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 531.215.32
 Verordnung
 über die Meldestelle für lebenswichtige Humanarzneimittel
-vom 12. August 2015 (Stand am 1. Oktober 2015)
+vom 12. August 2015 (Stand am 1. Juni 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 52 Absatz 1 des Landesversorgungsgesetzes
-vom 8. Oktober 19821,
+gestützt auf Artikel 57 Absatz 1 des Landesversorgungsgesetzes
+vom 17. Juni 20161,2
 verordnet:
 
 Art. 1
@@ -25,7 +25,7 @@ Grundsätze
 
 1 Zur Sicherstellung der Versorgung des Landes mit lebenswichtigen Humanarznei-
 
-mitteln führt der Bereich Heilmittel der Organisation wirtschaftliche Landesversorgung eine Meldestelle.
+mitteln führt der Fachbereich Heilmittel3 der Organisation wirtschaftliche Landesversorgung eine Meldestelle.
 2 Als
 
 lebenswichtig gelten vom Schweizerischen Heilmittelinstitut zugelassene
@@ -62,15 +62,20 @@ Sie wertet die Daten aus und erstattet dem Bundesrat regelmässig Bericht.
 d.
 
 Sie informiert die Gesundheitsbehörden der Kantone und des Bundes sowie
-die folgenden Leistungserbringer nach Artikel 35 Absatz 2 des Bundesgesetzes vom 18. März 19942 über die Krankenversicherung:
+die folgenden Leistungserbringer nach Artikel 35 Absatz 2 des Bundesgesetzes vom 18. März 19944 über die Krankenversicherung:
 1. Ärzte und Ärztinnen,
 2. Apotheker und Apothekerinnen,
-3. Hebammen,
 
 AS 2015 2895
 1
-SR 531
+SR 537
 2
+Fassung gemäss Ziff. I 1 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3179).
+3
+Ausdruck gemäss Ziff. I 1 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3179). Diese Änd. ist im ganzen Erlass berücksichtigt.
+4
 SR 832.10
 
 1
@@ -79,16 +84,17 @@ SR 832.10
 
 Wirtschaftliche Landesversorgung
 
+3.
 4.
 
+Hebammen,
 Personen, die auf Anordnung oder im Auftrag eines Arztes oder einer
 Ärztin Leistungen erbringen, und Organisationen, die solche Personen
 beschäftigen,
 Spitäler,
 Geburtshäuser,
 Pflegeheime,
-Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und
-Ärztinnen dienen.
+Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen.
 
 5.
 6.
@@ -98,9 +104,9 @@ e.
 
 Sie kann Versorgungsengpässe und Lieferunterbrüche untersuchen.
 
-2 Der Bereich Heilmittel analysiert die eingegangenen Meldungen zu Versorgungs-
+2 Der Fachbereich Heilmittel analysiert die eingegangenen Meldungen zu Versor-
 
-engpässen und Lieferunterbrüchen.
+gungsengpässen und Lieferunterbrüchen.
 3 Er unterstützt die Gesundheitsbehörden der Kantone und des Bundes sowie die
 
 betroffenen Leistungserbringer, indem er:
@@ -137,7 +143,7 @@ Tage dauern;
 b.
 
 voraussehbare Versorgungsengpässe oder geplante Lieferunterbrüche für
-eine bestimmte Dosierungsstärke einer Darreichungsform, die mehr als vierzehn Tagen dauern.
+eine bestimmte Dosierungsstärke einer Darreichungsform, die mehr als vierzehn Tage dauern.
 
 3 Mit
 
@@ -145,16 +151,16 @@ der Meldung eines Versorgungsengpasses oder Lieferunterbruchs ist auch
 mitzuteilen, wann die betroffenen Dosierungsstärken wieder lieferbar sind oder
 voraussichtlich wieder lieferbar sein werden.
 
-4 Nicht zu melden sind Versorgungsengpässe oder Lieferunterbrüche, wenn lediglich
-
-die Packungsgrösse einer bestimmten Darreichungsform betroffen ist und diese
-durch eine andere Packungsgrösse ersetzt werden kann.
 2
 
 Meldestelle für lebenswichtige Humanarzneimittel. V
 
 531.215.32
 
+4 Nicht zu melden sind Versorgungsengpässe oder Lieferunterbrüche, wenn lediglich
+
+die Packungsgrösse einer bestimmten Darreichungsform betroffen ist und diese
+durch eine andere Packungsgrösse ersetzt werden kann.
 5 Die Meldungen müssen innerhalb von fünf Arbeitstagen nach Kenntnis des Ver-
 
 sorgungsengpasses oder Lieferunterbruchs erfolgen.
@@ -191,9 +197,7 @@ galenische Form, Dosierung und Packungsgrösse;
 
 d.
 
-eine möglichst genaue Beschreibung des Sachverhalts, einschliesslich
-Ursachen, betroffene Stellen im In- und Ausland, aktuelle Lagerbestände
-und erwartete Absätze;
+eine möglichst genaue Beschreibung des Sachverhalts, einschliesslich Ursachen, betroffene Stellen im In- und Ausland, aktuelle Lagerbestände und erwartete Absätze;
 
 e.
 
@@ -262,13 +266,11 @@ Art. 8
 
 Datensicherheit
 
-1 Der Bereich Heilmittel regelt in einem Datenbearbeitungsreglement die organisato-
+1 Der Fachbereich Heilmittel regelt in einem Datenbearbeitungsreglement die orga-
 
-rischen und technischen Massnahmen, die nötig sind, um die unbefugte Bearbeitung
-der Daten zu verhindern und die automatische Protokollierung der Datenbearbeitung
-sicherzustellen.
-2 Im Übrigen gelten die Verordnung vom 14. Juni 19933 zum Bundesgesetz über den
-Datenschutz und die Bundesinformatikverordnung vom 9. Dezember 20114.
+nisatorischen und technischen Massnahmen, die nötig sind, um die unbefugte Bearbeitung der Daten zu verhindern und die automatische Protokollierung der Datenbearbeitung sicherzustellen.
+2 Im Übrigen gelten die Verordnung vom 14. Juni 19935 zum Bundesgesetz über den
+Datenschutz und die Bundesinformatikverordnung vom 9. Dezember 20116.
 
 Art. 9
 
@@ -279,15 +281,16 @@ Art. 10
 
 Vollzug
 
-1 Der Bereich Heilmittel vollzieht diese Verordnung.
+1 Der Fachbereich Heilmittel vollzieht diese Verordnung.
 2 Der Koordinierte Sanitätsdienst betreibt das Datenbearbeitungssystem und sorgt
 
 für dessen Unterhalt. Das Datenbearbeitungssystem ist Teil des Informations- und
-Einsatzsystems des Koordinierten Sanitätsdienstes. Der Bereich Heilmittel erlässt
-ein Bearbeitungsreglement sowie Weisungen über die Überwachung des Datenbearbeitungssystems.
+Einsatzsystems des Koordinierten Sanitätsdienstes. Der Fachbereich Heilmittel
+erlässt ein Bearbeitungsreglement sowie Weisungen über die Überwachung des
+Datenbearbeitungssystems.
 
-3
-4
+5
+6
 
 4
 
@@ -321,7 +324,7 @@ Anhang
 (Art. 3 Abs. 1)
 
 Wirkstoffliste
-ATC-Code5
+ATC-Code7
 
 Wirkstoff
 
@@ -392,7 +395,7 @@ L01AX04
 L01BA01
 L01BB02
 L01BB03
-5
+7
 
 6
 

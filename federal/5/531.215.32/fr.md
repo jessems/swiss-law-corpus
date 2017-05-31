@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2015-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20151001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20151001-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-544-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ pour les médicaments vitaux à usage humain
 
 531.215.32
 
-du 12 août 2015 (Etat le 1er octobre 2015)
+du 12 août 2015 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 52, al. 1, de la loi du 8 octobre 1982 sur l’approvisionnement du pays1,
+vu l’art. 57, al. 1, de la loi du 17 juin 2016 sur l’approvisionnement du pays1,2
 arrête:
 
 Art. 1
@@ -33,7 +33,7 @@ dirige un bureau de notification pour garantir l’approvisionnement du pays en 
 des produits thérapeutiques:
 a.
 
-qui ne sont pas ou guère substituables; et
+qui ne sont pas ou guère substituables, et
 
 b.
 
@@ -67,14 +67,16 @@ d.
 
 il informe les autorités sanitaires des cantons et de la Confédération ainsi
 que les fournisseurs de prestations suivants, énumérés à l’art. 35, al. 2, de la
-loi fédérale du 18 mars 1994 sur l’assurance-maladie2:
+loi fédérale du 18 mars 1994 sur l’assurance-maladie3:
 1. les médecins,
-2. les pharmaciens,
 
 RO 2015 2895
 1
 RS 531
 2
+Nouvelle teneur selon le ch. I 1 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 3179).
+3
 RS 832.10
 
 1
@@ -83,9 +85,11 @@ RS 832.10
 
 Approvisionnement économique
 
+2.
 3.
 4.
 
+les pharmaciens,
 les sages-femmes,
 les personnes prodiguant des soins sur prescription ou sur mandat
 médical ainsi que les organisations qui les emploient,
@@ -149,7 +153,6 @@ forme galénique.
 
 quand les dosages concernés pourront être livrés ou pourront vraisemblablement
 l’être.
-
 2
 
 Bureau de notification pour les médicaments vitaux à usage humain. O
@@ -265,7 +268,7 @@ traitement illicite des données et pour garantir une journalisation automatique
 traitement des données.
 2 En outre, l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection
 
-des données3 et l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale4 sont applicables.
+des données4 et l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale5 sont applicables.
 Art. 9
 
 Financement
@@ -283,8 +286,8 @@ d’intervention du Service sanitaire coordonné. Le domaine produits thérapeut
 édicte un règlement sur le traitement des données ainsi que des directives concernant
 la surveillance du système de traitement des données.
 
-3
 4
+5
 
 4
 
@@ -317,7 +320,7 @@ Annexe
 (art. 3, al. 1)
 
 Liste des principes actifs
-Code ATC5
+Code ATC6
 
 Principe actif
 
@@ -383,7 +386,7 @@ L01AA03
 L01AX04
 L01BA01
 
-5
+6
 
 6
 
