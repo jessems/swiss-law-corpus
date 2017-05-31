@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20160613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20160613-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations de télécommunication
 784.101.21
 
 (OOIT)
-du 26 mai 2016 (Etat le 13 juin 2016)
+du 26 mai 2016 (Etat le 1er juin 2017)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -306,11 +306,11 @@ p. 28
 
 Télécommunications
 
-Annexe 2
+Annexe 28
 (art. 2, al. 1)
 
 Prescriptions techniques applicables aux interfaces,
-conformément à l’art. 3, al. 1, OIT8
+conformément à l’art. 3, al. 1, OIT9
 Nº
 
 Titre du document
@@ -345,7 +345,6 @@ RIR1003
 RIR1004
 RIR1005
 RIR1006
-RIR1007
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -377,9 +376,9 @@ Recherche, suivi et acquisition de données
 Radiorepérage
 Applications inductives
 Applications sans fil dans le domaine de la santé
-Télécommandes de modèles réduits
 
 8
+9
 
 6
 
@@ -398,25 +397,26 @@ Edition
 6
 7
 7
-15
+16
 4
 7
 7
 8
-4
+5
 5
 4
-10
+11
 12
 2
 10
 9
-11
+12
 12
 10
-12
-7
+13
 
+Mise à jour selon le ch. I de l’O de l’OFCOM du 15 mai 2017, en vigueur depuis le
+1er juin 2017 (RO 2017 3201).
 Les prescriptions applicables aux interfaces peuvent être obtenues auprès de l’Office
 fédéral de la communication, 44, rue de l’Avenir, case postale, 2501 Bienne, ou
 consultées sur son site à l’adresse suivante: www.ofcom.ch > L’OFCOM > Bases légales
@@ -431,6 +431,7 @@ Nº
 
 Titre du document
 
+RIR1007
 RIR1008
 RIR1009
 RIR1010
@@ -443,6 +444,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Télécommandes de modèles réduits
 Applications à courte portée non spécifiques
 Microphones sans fil
 Systèmes de transmission de données à large bande
@@ -457,15 +459,16 @@ Radiolocalisation (civil)
 
 Edition
 
+7
 15
-19
+20
 13
 9
-9
+10
 13
 10
 8
-9
+10
 7
 6
 
@@ -492,9 +495,9 @@ depuis le 1er janvier 2008.
 
 (Suppression de la largeur de bande de
 25 kHz dans les fréquences UHF suite
-à la modification de la RIR 05079)
+à la modification de la RIR 050710)
 
-9
+10
 
 8
 
@@ -516,7 +519,7 @@ Demande d’homologation
 1.1
 
 Toute personne qui veut obtenir l’homologation d’une installation de radiocommunication destinée à être exploitée pour assurer la sécurité publique
-par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc10, accompagnée de la documentation technique prévue à
+par des autorités doit en faire la demande à l’OFCOM au moyen de la formule ad hoc11, accompagnée de la documentation technique prévue à
 l’art. 14 OIT.
 
 1.2
@@ -558,11 +561,11 @@ morale, lorsqu’elle va être dissoute.
 3.2
 
 Il doit également aviser l’OFCOM de toute modification technique qu’il
-envisage d’apporter à l’installation au moyen de la formule ad hoc11.
+envisage d’apporter à l’installation au moyen de la formule ad hoc12.
 L’OFCOM décide ensuite dans les plus brefs délais si la modification envisagée nécessite une nouvelle homologation.
 
-10
 11
+12
 
 Cette formule peut être obtenue à l’Office fédéral de la communication, 44, rue de
 l’Avenir, case postale, 2501 Bienne.
@@ -621,7 +624,7 @@ Annexe 5
 Prescriptions techniques et administratives diverses
 No
 
-Titre du document12
+Titre du document13
 
 PTA 5.1
 (art. 6)
@@ -646,7 +649,7 @@ PTA 5.3
 PTA 5.4
 (art. 4, al. 2)
 
-12
+13
 
 Edition
 

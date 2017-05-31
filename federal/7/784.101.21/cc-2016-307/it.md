@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20160613-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-307-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.21
 
 (OOIT)
-del 26 maggio 2016 (Stato 13 giugno 2016)
+del 26 maggio 2016 (Stato 1° giugno 2017)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoverso 5 della legge del 30 aprile 19971 sulle
@@ -196,10 +196,8 @@ Impianti di radiocomunicazione ai quali
 essi si riferiscono
 
 Requisiti essenziali
-supplementari
-applicabili
-
 Riferimento/fonte
+supplementari applicabili
 
 Impianti di radiocomunicazione
 sottoposti all’accordo regionale
@@ -244,34 +242,15 @@ Impianti di ricerca in valanga
 che operano sulla frequenza
 457 kHz
 
+art. 7 cpv. 3
+lett. g OIT
+
 Decisione 2001/148/CE della Commissione del 21 febbraio 2001 relativa
 all’applicazione dell’articolo 3 paragrafo 3 lettera e) della Direttiva
 1999/5/CE agli apparecchi di ricerca
 in valanga
 Versione GU L 55 del 24.2.2001,
 pag. 65
-
-7
-
-4
-
-RS 0.747.363.33
-
-art. 7 cpv. 3
-lett. g OIT
-
-784.101.21
-
-Impianti di telecomunicazione. O dell’UFCOM
-
-Impianti di radiocomunicazione ai quali
-essi si riferiscono
-
-Requisiti essenziali
-supplementari
-applicabili
-
-Riferimento/fonte
 
 Impianti di radiocomunicazione
 del sistema d’identificazione
@@ -291,6 +270,23 @@ sottostanno alla convenzione SOLAS
 Versione GU L81 del 28.3.2003,
 pag. 46
 
+7
+
+4
+
+RS 0.747.363.33
+
+Impianti di telecomunicazione. O dell’UFCOM
+
+784.101.21
+
+Impianti di radiocomunicazione ai quali
+essi si riferiscono
+
+Requisiti essenziali
+Riferimento/fonte
+supplementari applicabili
+
 Luci di localizzazione CospasSarsat (406 MHz)
 
 art. 7 l. 3 lett. g OIT Decisione 2005/631/CE della Commissione del 29 agosto 2005 riguardante i requisiti essenziali di cui alla
@@ -307,11 +303,11 @@ pag. 28
 
 Telecomunicazioni
 
-Allegato 2
+Allegato 28
 (art. 2 cpv. 1)
 
 Prescrizioni tecniche applicabili alle interfacce di cui
-all’articolo 3 capoverso 1 OIT8
+all’articolo 3 capoverso 1 OIT9
 Numero
 
 Titolo del documento
@@ -347,7 +343,6 @@ RIR1004
 RIR1005
 RIR1006
 RIR1007
-RIR1008
 
 Prescrizioni tecniche d’interfacce: documento di base
 Comunicazione aeronautica
@@ -380,13 +375,20 @@ Radiodeterminazione
 Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
-Applicazioni non specifiche a corta portata
 
 8
+9
 
 6
 
 Edizione
+
+Aggiornato dal n. I dell’O dell’UFCOM del 15 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3201).
+Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili
+in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi
+d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
 
 8
 6
@@ -401,29 +403,24 @@ Edizione
 6
 7
 7
-15
+16
 4
 7
 7
 8
-4
+5
 5
 4
-10
+11
 12
 2
 10
 9
-11
+12
 12
 10
-12
+13
 7
-15
-
-Le prescrizioni applicabili alle interfacce sono ottenibili presso l’Ufficio federale delle
-comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure consultabili in rete al seguente indirizzo: www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione
-> Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -431,6 +428,7 @@ Numero
 
 Titolo del documento
 
+RIR1008
 RIR1009
 RIR1010
 RIR1011
@@ -442,6 +440,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni non specifiche a corta portata
 Microfoni senza filo
 Sistemi di trasmissione dati a banda larga
 Identificazione tramite radiofrequenza (RFID)
@@ -457,14 +456,15 @@ Radiolocalizzazione (civile)
 
 Edizione
 
-19
+15
+20
 13
 9
-9
+10
 13
 10
 8
-9
+10
 7
 6
 
@@ -491,9 +491,9 @@ dal 1° gennaio 2008.
 
 (Soppressione dell’ampiezza di banda
 di 25 kHz nelle frequenze UHF a
-seguito della modifica della RIR 05079)
+seguito della modifica della RIR 050710)
 
-9
+10
 
 8
 
@@ -515,7 +515,7 @@ Domanda di omologazione
 1.1
 
 Chi vuole ottenere l’omologazione di un impianto di radiocomunicazione
-destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo10, corredato della documentazione tecnica di cui all’articolo 14 OIT.
+destinato ad essere impiegato dalle autorità per garantire la sicurezza pubblica deve farne domanda all’UFCOM mediante l’apposito modulo11, corredato della documentazione tecnica di cui all’articolo 14 OIT.
 
 1.2
 
@@ -554,11 +554,11 @@ sua intenzione di modificare il contrassegno (art. 18 cpv. 4 OIT) o di cambiare 
 
 3.2
 
-Deve comunicare all’UFCOM, mediante l’apposito modulo11, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
+Deve comunicare all’UFCOM, mediante l’apposito modulo12, tutte le modifiche tecniche che intende apportare all’impianto. L’UFCOM decide quanto
 prima se le modifiche previste necessitano di una nuova omologazione.
 
-10
 11
+12
 
 Questo formulario è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
 l’Avenir 44, casella postale, 2500 Bienne.
@@ -617,7 +617,7 @@ Allegato 5
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento12
+Titolo del documento13
 
 PTA 5.1
 (art.6)
@@ -646,7 +646,7 @@ PTA 5.3
 PTA 5.4
 (art. 4 cpv. 2)
 
-12
+13
 
 Edizione
 
