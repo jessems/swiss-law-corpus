@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "214.101"
 title: "Règlement d'exécution de la loi sur le traitement des actes à cause de mort et actes similaires"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64152/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/64153/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12272"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ mort et actes similaires (RE-LACDM)
 
 Etat au
 er
-1 août 2013
+1 juin 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le traitement des actes à cause de mort et actes similaires
@@ -76,7 +76,9 @@ attributions et l'organisation des départements et de la chancellerie d'Etat, d
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
 3)
-Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet immédiat
+Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet immédiat et A du 10 mai
+er
+2017 (FO 2017 N° 19) avec effet au 1 juin 2017
 
 1
 
@@ -86,21 +88,94 @@ c) le service des contributions;
 d) l'office des poursuites;
 e) l'office des faillites;
 f) le service informatique de l'entité neuchâteloise;
-g) le greffe du tribunal civil.
+g) le greffe du tribunal civil;
+h) l’office des archives de l’Etat;
+i) les notaires.
+Données traitées
+
+Art. 5a4)
+
+1
+
+Le catalogue des données traitées se compose:
+
+a) des données relatives à la personne selon les registres des habitants;
+b) de la dernière taxation du défunt, en tant que personne seule ou mariée, du
+service des contributions;
+c) des inventaires successoraux déposés dans le cadre de la succession du
+conjoint prédécédé;
+d) des données des registres des offices des poursuites et faillites;
+e) des données du greffe du Tribunal civil en lien avec la LACDM
+(administration d'office de la succession, répudiation par un héritier,
+répudiation par tous les héritiers et liquidation par l'Office des faillites,
+liquidation officielle, désignation du représentant de la communauté
+héréditaire, requête d'inventaire, clôture d'inventaire);
+f) de l'existence des actes à cause de mort et actes similaires;
+g) de l’exécuteur testamentaire si le défunt en a désigné un.
+2
+
+Les notaires et le greffe du Tribunal civil ont un accès complet à ces données.
+
+Protection et
+sécurité
+
+Art. 5b5) Le service informatique de l'entité neuchâteloise garantit la
+protection et la sécurité des données.
+
+Conservation
+
+Art. 5c6)
+
+1
+
+Les données sont conservées dans le fichier pendant vingt ans.
+
+2
+
+Pendant ce délai, l'accès à celles-ci est libre.
+
+Proposition
+
+Art. 5d7) 1A l’échéance du délai de conservation, les données énumérées à
+l'article 5a sont proposées à l’office des archives de l’Etat (OAEN)
+conformément à l’article 7 de la loi sur l’archivage (LArch)8).
+2
+
+Les données proposées à l’OAEN sont ensuite éliminées du fichier par
+effacement irréversible.
 Maître des fichiers
 
-Art. 6 Le département est le maître des fichiers
-l'accomplissement des tâches découlant de la LACDM.
+Art. 69) Le département, par le service de la justice, est le maître des fichiers
+constitués pour l'accomplissement des tâches découlant de la LACDM.
 
+4)
+5)
+6)
+7)
+8)
+9)
+
+2
+
+er
+
+Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1 juin 2017
+er
+Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1 juin 2017
+er
+Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1 juin 2017
+er
+Introduit par A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1 juin 2017
+RSN 442.20
+er
+Teneur selon A du 10 mai 2017 (FO 2017 N° 19) avec effet au 1 juin 2017
+
+152.510
 Renvoi
 
 Art. 7 Les dispositions législatives et réglementaires relatives au guichet
 sécurisé unique (GSU) règlent au surplus les autorisations d'accès et les
 modalités d'établissement et d'exécution des fichiers.
-
-constitués
-
-pour
 
 CHAPITRE 4
 Répertoire des actes à cause de mort
@@ -119,13 +194,14 @@ Entrée en vigueur
 et publication
 
 Art. 9
-2
 
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2011.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2
+3
