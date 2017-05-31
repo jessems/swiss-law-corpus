@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.330"
 title: "Kantonale Steinwildverordnung"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42578/it"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/245120/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8013"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 740.330
 
 Ordinanza cantonale sugli stambecchi (OCStam)
-del 27 marzo 2007 (stato 1 gennaio 2010)
+del 27 marzo 2007 (stato 1 giugno 2017)
 
 emanata dal Governo il 27 marzo 2007
-visti gli art. 21c e 38 della legge cantonale sulla caccia del 4 giugno 1989 1)
+visti gli art. 21c e 38 della legge cantonale sulla caccia del 4 giugno 19891)
 
 1. Disposizioni generali
 Art. 1
@@ -46,7 +46,7 @@ Rilevamento degli effettivi e pianificazione degli abbattimenti
 L'Ufficio per la caccia e la pesca rileva gli effettivi nelle singole colonie, allestisce
 i piani di abbattimento, effettua il controllo degli abbattimenti e comunica i dati necessari alle autorità federali competenti.
 2
-Il Dipartimento costruzioni, trasporti e foreste sottopone per approvazione alla
+Il Dipartimento infrastrutture, energia e mobilità sottopone per approvazione alla
 Confederazione i piani di abbattimento.
 Art. 3
 Donazione e vendita di stambecchi
@@ -66,7 +66,7 @@ CSC 740.000
 Art. 4
 Tasse di licenza e di abbattimento
 1
-La tassa di licenza per l'esercizio della caccia allo stambecco ammonta a 200 fran chi.
+La tassa di licenza per l'esercizio della caccia allo stambecco ammonta a 200 franchi.
 2
 Per ogni stambecco abbattuto vengono riscosse le seguenti tasse di abbattimento:
 a)
@@ -126,13 +126,13 @@ Foglio ufficiale cantonale.
 Art. 9
 Documentazione
 1
-Al momento dell'acquisto della licenza di caccia devono essere presentati agli uffici di rilascio un documento d'identità valido, il libretto per le licenze di caccia, il cer tificato comprovante la stipulazione dell'assicurazione di responsabilità civile prescritta dalla legge e la conferma relativa alla partecipazione al corso d'introduzione.
+Al momento dell'acquisto della licenza di caccia devono essere presentati agli uffici di rilascio un documento d'identità valido, il libretto per le licenze di caccia, il certificato comprovante la stipulazione dell'assicurazione di responsabilità civile prescritta dalla legge e la conferma relativa alla partecipazione al corso d'introduzione.
 Deve inoltre essere inoltrato il modulo con la conferma firmata di proprio pugno
 che:
 a)
-non sussistono motivi di rifiuto conformemente all'articolo 7 della legge cantonale sulla caccia1);
-b)
-il tiro dell'arma utilizzata per la caccia alta è stato aggiustato personalmente.
+non sussistono motivi di rifiuto conformemente all'articolo 7 della legge cantonale sulla caccia2);
+b) * il tiro dell'arma utilizzata per la caccia alta è stato aggiustato personalmente e
+che il tiro di caccia obbligatorio è stato svolto.
 Art. 10
 Verifica dei dati
 1
@@ -155,10 +155,11 @@ la pesca.
 Art. 12
 Periodi di caccia
 1
-La caccia allo stambecco si svolge nel mese di ottobre. Essa dura per ogni cacciatore al massimo 20 giorni.
+La caccia allo stambecco si svolge nel periodo dal 1° ottobre al 15 novembre. Essa
+dura per ogni cacciatore al massimo 20 giorni. *
 2
-L'esercizio della caccia è vietato nel giorno della Festa grigionese di ringraziamen to per il raccolto (terza domenica di ottobre).
-1)
+…*
+2)
 
 CSC 740.000
 
@@ -178,7 +179,7 @@ Al fine di mantenere nelle singole colonie la struttura naturale per quanto rigu
 l'età e il sesso, il contingente di abbattimento può essere modificato in base ai piani
 di abbattimento approvati.
 3
-Se il contingente di abbattimento non viene realizzato, esso decade. Gli abbatti menti mancanti possono venire eseguiti dagli organi di vigilanza sulla caccia.
+Se il contingente di abbattimento non viene realizzato, esso decade. Gli abbattimenti mancanti possono venire eseguiti dagli organi di vigilanza sulla caccia.
 Art. 14
 2. Differenziazione dei maschi per classi d'età
 1
@@ -209,7 +210,7 @@ classe media ed anziana: cacciatori di 55 anni e più anziani.
 Se per gli abbattimenti in singole classi d'età sono pervenute troppe poche iscrizioni, possono essere considerati i cacciatori delle classi seguenti.
 3
 In caso di rinnovata partecipazione alla caccia allo stambecco, ai cacciatori ai quali
-in una caccia precedente è già stato attribuito un maschio della classe media o anzia na deve essere attribuito l'abbattimento di un maschio della classe giovane A.
+in una caccia precedente è già stato attribuito un maschio della classe media o anziana deve essere attribuito l'abbattimento di un maschio della classe giovane A.
 Art. 16
 
 Svolgimento della caccia allo stambecco
@@ -243,13 +244,13 @@ Art. 19
 Abrogazione del diritto previgente
 1
 È abrogata l'ordinanza cantonale sulla regolazione degli effettivi degli stambecchi
-(OCRS) del 21 giugno 19941).
+(OCRS) del 21 giugno 19943).
 Art. 20
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° giugno 2007.
 
-1)
+3)
 
 AGS 1994, 3075 e modifiche AGS 1996, 3780: AGS 1998, 4291 e AGS FUC 2003, 3954
 
@@ -262,6 +263,9 @@ Decisione
 27.03.2007
 17.11.2009
 17.11.2009
+28.02.2017
+28.02.2017
+28.02.2017
 
 6
 
@@ -269,19 +273,30 @@ Entrata in vigore
 01.06.2007
 01.01.2010
 01.01.2010
+01.06.2017
+01.06.2017
+01.06.2017
 
 Elemento
 atto normativo
 Art. 6 cpv. 1
 Art. 8
+Art. 9 cpv. 1, b)
+Art. 12 cpv. 1
+Art. 12 cpv. 2
 
 Cambiamento
 prima versione
 modifica
 revisione totale
+modifica
+modifica
+abrogazione
 
 Rimando AGS
--
+2017-006
+2017-006
+2017-006
 
 740.330
 
@@ -290,23 +305,37 @@ Elemento
 atto normativo
 Art. 6 cpv. 1
 Art. 8
+Art. 9 cpv. 1, b)
+Art. 12 cpv. 1
+Art. 12 cpv. 2
 
 Decisione
 27.03.2007
 17.11.2009
 17.11.2009
+28.02.2017
+28.02.2017
+28.02.2017
 
 Entrata in vigore
 01.06.2007
 01.01.2010
 01.01.2010
+01.06.2017
+01.06.2017
+01.06.2017
 
 Cambiamento
 prima versione
 modifica
 revisione totale
+modifica
+modifica
+abrogazione
 
 Rimando AGS
--
+2017-006
+2017-006
+2017-006
 
 7
