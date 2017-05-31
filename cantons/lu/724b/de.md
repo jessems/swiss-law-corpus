@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "724b"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/62876/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/62878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11943"
 format: "pdf"
 ---
@@ -29,19 +29,11 @@ Gebiet des Vierwaldstättersees. Sie gelten auch für die im Vierwaldstättersee
 Privatfischenzen.
 1
 
-I.b. Pflichten der Patentinhaberinnen und Patentinhaber
-§ 2
-
-Sachkunde-Nachweis
-Wer ein Patent mit einer Gültigkeitsdauer von über einem Monat erwirbt, hat den
-Nachweis zu erbringen, dass er ausreichende Kenntnisse über Fische und die tierschutzgerechte Ausübung der Fischerei hat.
-1
-
 1
 
 *
 
-SRL Nr. 724
+SRL Nr. 724. Im Zuge einer Revision des Übertretungsstrafgesetzes (SRL Nr. 300) und des zugehörigen Ordnungsbussenrechts per 1. Januar 2020 (s. G 2019-059 ff.) wurden die Ausführungsbestimmungen zu der Vereinbarung in der dannzumal geltenden Fassung vom 1. Juni 2017 neu in die Systematische Rechtssammlung des Kantons Luzern (SRL) aufgenommen (K 2019 4210). Auf eine Kennzeichnung der bis dahin erfolgten Änderungen des Erlasses wurde verzichtet.
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 RRB Nr. 2039-1979
@@ -49,6 +41,14 @@ RRB Nr. 2039-1979
 2
 
 Nr. 724b
+
+I.b. Pflichten der Patentinhaberinnen und Patentinhaber
+§ 2
+
+Sachkunde-Nachweis
+Wer ein Patent mit einer Gültigkeitsdauer von über einem Monat erwirbt, hat den
+Nachweis zu erbringen, dass er ausreichende Kenntnisse über Fische und die tierschutzgerechte Ausübung der Fischerei hat.
+1
 
 2
 
