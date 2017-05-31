@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.21"
 title: "Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/855.21-091.html"
+version: "2017-06-01"
+source: "https://zh.odat.ch/cc/855.21-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -195,12 +195,12 @@ Das Kantonale Sozialamt regelt das Verfahren zum Nachweis der Mobilitätsbehinde
 
 <sup>5</sup> Personen, die bereits vor Erreichen des AHV-Alters anspruchsberechtigt waren, behalten im AHV-Alter die Anspruchsberechtigung gemäss bisherigen Einkommens- und Vermögensgrenzen.
 
-###### § 16d[^8] Beteiligung der anspruchsberechtigten Person an den Kosten
+###### § 16d[^9] Beteiligung der anspruchsberechtigten Person an den Kosten
 
 Der Anteil an den Kosten der Transportdienstleistung, den die anspruchsberechtigte Person selbst tragen muss, setzt sich zusammen aus
 
-- a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwachsene für 1–2 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
-- b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese unter dem vereinbarten Grenzbetrag liegen,
+- a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwachsene für höchstens 4 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
+- b. einem Selbstbehalt von höchstens 25% der Kosten, soweit diese unter dem vereinbarten Grenzbetrag liegen,
 - c. den Kosten, soweit sie den Grenzbetrag übersteigen.
 
 ###### § 16e[^8] Beitragsberechtigte Fahrten
@@ -223,12 +223,6 @@ Beitragsberechtigt sind Freizeitfahrten von mobilitätsbehinderten Personen, sow
 
 <sup>2</sup> Das Kantonale Sozialamt regelt das Nähere in Leistungsvereinbarungen.
 
-# Übergangsbestimmung zur Änderung vom 1. Juli 2015
-
-(OS 70, 318)
-
-Die Anpassung der heutigen Leistungsabgeltungen an § 11a erfolgt in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar 2018.
-
 # F. Übergangsbestimmung[^1]
 
 ###### § 17 Übergangsbestimmung (§ 24 IEG)
@@ -239,6 +233,12 @@ Hat eine Einrichtung nach bisherigem Recht Betriebsbeiträge von Bund und Kanton
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
+# Übergangsbestimmung zur Änderung vom 1. Juli 2015
+
+(OS 70, 318)
+
+Die Anpassung der heutigen Leistungsabgeltungen an § 11a erfolgt in zwei gleichen Schritten auf den 1. Januar 2016 und den 1. Januar 2018.
+
 [^1]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839). In Kraft seit 1. Januar 2012.
 [^2]: OS 62, 604; Begründung siehe ABl 2007, 2363.
 [^3]: LS 855.2.
@@ -247,3 +247,4 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^6]: Eingefügt durch RRB vom 1. Juli 2015 (OS 70, 318; ABl 2015-07-10). In Kraft seit 1. Januar 2016.
 [^7]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
 [^8]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839). In Kraft seit 1. Januar 2012.
+[^9]: Fassung gemäss RRB vom 7. Juni 2016 (OS 72, 367; ABl 2016-06-24). In Kraft seit 1. Juni 2017.
