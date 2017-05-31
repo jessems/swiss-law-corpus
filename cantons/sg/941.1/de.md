@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.1"
 title: "Gerichtsgesetz"
 lang: "de"
-version: "2015-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.1/versions/1885/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.1/versions/2224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14101"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsgesetz
 
 (GerG)
 
-vom 02.04.1987 (Stand 01.06.2015)
+vom 02.04.1987 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -153,9 +153,9 @@ als Gesetz:[^5]
 
 ###### Art. 15\* Anklagekammer
 
-<sup>1</sup> Der Anklagekammer gehören als Mitglieder eine Kantonsrichterin oder ein Kantonsrichter als Präsidentin bzw. Präsident sowie zwei weitere Richterinnen oder Richter und zwei Ersatzrichterinnen oder Ersatzrichter an.
+<sup>1</sup> Der Anklagekammer gehören als Mitglieder eine Kantonsrichterin oder ein Kantonsrichter als Präsidentin bzw. Präsident sowie vier nebenamtliche Richterinnen oder Richter an.\*
 
-<sup>2</sup> Die Mitglieder des Kantonsgerichtes sind ausserordentliche Ersatzrichterinnen oder Ersatzrichter.
+<sup>2</sup> Die Mitglieder des Kantonsgerichtes sind Ersatzrichterinnen oder Ersatzrichter.\*
 
 #### (2.1.3.2.) b) Verwaltungsrechtspflege
 
@@ -177,9 +177,18 @@ als Gesetz:[^5]
 
 ###### Art. 18\* Verwaltungsgericht
 
-<sup>1</sup> Dem Verwaltungsgericht gehören als Mitglieder eine hauptamtliche Präsidentin oder ein hauptamtlicher Präsident sowie teilamtliche Richterinnen oder Richter, nebenamtliche Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter in der erforderlichen Zahl an. Es spricht Recht in Fünferbesetzung.\*
+<sup>1</sup> Dem Verwaltungsgericht gehören als Mitglieder hauptamtliche, teilamtliche und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an.\*
 
-<sup>2</sup> Die Mitglieder der Verwaltungsrekurskommission und des Versicherungsgerichtes sind ausserordentliche Ersatzrichterinnen oder Ersatzrichter.
+<sup>2</sup> Die Mitglieder der Verwaltungsrekurskommission sind Ersatzrichterinnen oder Ersatzrichter.\*
+
+<sup>3</sup> Das Verwaltungsgericht spricht Recht in Dreierbesetzung. Vorbehalten bleiben:\*
+
+- a) die Befugnisse der Präsidentin oder des Präsidenten sowie der hauptamtlichen und teilamtlichen Mitglieder nach Art. 39<sup>bis</sup>, Art. 59 Abs. 2, Art. 59<sup>bis</sup> Abs. 3 und Art. 60 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^9];
+- b) die Rechtsprechung in Fünferbesetzung, wenn:
+  -  eine Rechtsfrage erstmals zu beurteilen ist;
+  -  die Regierung als Vorinstanz entschieden hat;
+  -  von ständiger Rechtsprechung des Verwaltungs- oder des Bundesgerichtes abgewichen werden soll;
+  -  es die Präsidentin oder der Präsident des Verwaltungsgerichtes zur Beurteilung einer Rechtsfrage von grundsätzlicher Bedeutung anordnet.
 
 ## (2.2.) II. Wahl der Gerichte\*
 
@@ -207,7 +216,7 @@ als Gesetz:[^5]
 
 ###### Art. 23\* 3. Kantonsgericht
 
-<sup>1</sup> Das Kantonsgericht wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Schlichtungsstelle für Klagen nach dem eidgenössischen Gleichstellungsgesetz vom 24. März 1995[^9]. Vereinigungen, die sich den Fragen der Gleichberechtigung von Frau und Mann widmen, können Wahlvorschläge für Präsidentin oder Präsident unterbreiten.
+<sup>1</sup> Das Kantonsgericht wählt die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Schlichtungsstelle für Klagen nach dem eidgenössischen Gleichstellungsgesetz vom 24. März 1995[^10]. Vereinigungen, die sich den Fragen der Gleichberechtigung von Frau und Mann widmen, können Wahlvorschläge für Präsidentin oder Präsident unterbreiten.
 
 ###### Art. 24\* 4. Kantonsrat
 
@@ -217,8 +226,13 @@ als Gesetz:[^5]
 - b) die Handelsrichterinnen oder Handelsrichter;
 - c) …
 - d) die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Anklagekammer;
-- e)\* die hauptamtlichen, teilamtlichen und nebenamtlichen Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes;
-- f) die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Verwaltungsgerichtes.
+- e)\* die hauptamtlichen, teilamtlichen und nebenamtlichen Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission;
+- e<sup>bis</sup>)\* die Mitglieder des Versicherungsgerichtes;
+- f)\* die Mitglieder des Verwaltungsgerichtes und aus deren hauptamtlichen Mitgliedern die Präsidentin oder den Präsidenten.
+
+###### Art. 24<sup>bis</sup>\* 5. Versicherungsgericht
+
+<sup>1</sup> Die Präsidentin oder der Präsident des Versicherungsgerichtes wählt die Fachrichterinnen oder Fachrichter nach Art. 17 Abs. 1 Satz 2 dieses Erlasses auf Vorschlag der am Verfahren beteiligten Parteien.
 
 ###### Art. 25\* Wahlfähigkeit a) im Allgemeinen
 
@@ -235,7 +249,7 @@ als Gesetz:[^5]
 - a) ein juristisches Studium mit dem Lizentiat oder dem Master einer schweizerischen Hochschule abgeschlossen hat oder im Besitz eines schweizerischen Anwaltspatents ist. Die Voraussetzung erfüllt auch, wer über einen anderen Hochschulabschluss oder Fähigkeitsausweis verfügt, den die Präsidentin oder der Präsident des Kantonsgerichtes als gleichwertig anerkannt hat;
 - b) über wenigstens drei Jahre Berufserfahrung in der Rechtspflege oder Advokatur verfügt.
 
-<sup>2</sup> Der Entscheid der Präsidentin oder des Präsidenten des Kantonsgerichtes nach Abs. 1 Bst. a dieser Bestimmung kann innert vierzehn Tagen beim Kantonsgericht angefochten werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege über den Rekurs[^10] werden sachgemäss angewendet.
+<sup>2</sup> Der Entscheid der Präsidentin oder des Präsidenten des Kantonsgerichtes nach Abs. 1 Bst. a dieser Bestimmung kann innert vierzehn Tagen beim Kantonsgericht angefochten werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege über den Rekurs[^11] werden sachgemäss angewendet.
 
 ###### Art. 27\* c) Unvereinbarkeit
 
@@ -247,7 +261,7 @@ als Gesetz:[^5]
 
 ###### Art. 28\* Amtsdauer
 
-<sup>1</sup> Die Amtsdauer beträgt sechs Jahre, für die Präsidentin oder den Präsidenten des Kantonsgerichtes zwei Jahre.
+<sup>1</sup> Die Amtsdauer beträgt sechs Jahre, für die Präsidentin oder den Präsidenten des Kantonsgerichtes und des Verwaltungsgerichtes zwei Jahre.\*
 
 <sup>2</sup> Die Amtsdauer beginnt am 1. Juni.
 
@@ -283,9 +297,11 @@ als Gesetz:[^5]
 
 <sup>1</sup> Das Kantonsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Mitglieder um höchstens 20 Prozent und denjenigen der Präsidentin oder des Präsidenten des Kreisgerichtes um höchstens 25 Prozent herabsetzen.\*
 
-<sup>2</sup> Das Verwaltungsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Präsidentin oder seines hauptamtlichen Präsidenten um höchstens 20 Prozent und denjenigen der hauptamtlichen Richterinnen oder Richter der Verwaltungsrekurskommission sowie des Versicherungsgerichtes um höchstens 25 Prozent herabsetzen.\*
+<sup>2</sup> Das Verwaltungsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Mitglieder um höchstens 20 Prozent und denjenigen der hauptamtlichen Richterinnen oder Richter der Verwaltungsrekurskommission um höchstens 25 Prozent herabsetzen.\*
 
-<sup>3</sup> Kantonsgericht und Verwaltungsgericht können den herabgesetzten Beschäftigungsgrad im Rahmen des Stellenplans erhöhen.
+<sup>2<sup>bis</sup></sup> Das Versicherungsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Mitglieder um höchstens 25 Prozent herabsetzen.\*
+
+<sup>3</sup> Kantonsgericht, Verwaltungsgericht und Versicherungsgericht können den herabgesetzten Beschäftigungsgrad im Rahmen des Budgets erhöhen.\*
 
 ###### Art. 32\* …
 
@@ -295,8 +311,8 @@ als Gesetz:[^5]
 
 - a) die Vizepräsidentin oder den Vizepräsidenten des Kreisgerichtes;
 - b) die Präsidentinnen oder Präsidenten einer Abteilung;
-- c) Einzelrichterinnen oder Einzelrichter;[^11]
-- d) Familienrichterinnen oder Familienrichter.[^12]
+- c) Einzelrichterinnen oder Einzelrichter;[^12]
+- d) Familienrichterinnen oder Familienrichter.[^13]
 
 <sup>2</sup> Es ordnet:
 
@@ -316,7 +332,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Zirkulationsbeschlüsse sind zulässig, wenn kein Mitglied eine Sitzung verlangt.
 
-<sup>3</sup> Vorbehalten bleibt die Übertragung von Befugnissen an einen Verwaltungsausschuss.[^13]
+<sup>3</sup> Vorbehalten bleibt die Übertragung von Befugnissen an einen Verwaltungsausschuss.[^14]
 
 ###### Art. 36 Amtssitz
 
@@ -330,7 +346,7 @@ als Gesetz:[^5]
 
 ###### Art. 38\* b) Ausnahmen
 
-<sup>1</sup> Die Präsidentinnen oder Präsidenten des Kantonsgerichtes und des Verwaltungsgerichtes entscheiden in deren Zuständigkeits- und Aufsichtsbereich, ob Gerichtsakten herauszugeben oder über Gerichtsverfahren Auskünfte zu erteilen sind.
+<sup>1</sup> Die Präsidentinnen oder Präsidenten des Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes entscheiden in deren Zuständigkeits- und Aufsichtsbereich, ob Gerichtsakten herauszugeben oder über Gerichtsverfahren Auskünfte zu erteilen sind.\*
 
 <sup>2</sup> Für die Anklagekammer ist die Präsidentin oder der Präsident zuständig.
 
@@ -364,11 +380,11 @@ als Gesetz:[^5]
 <sup>1</sup> Nach den Dienst- und Besoldungsvorschriften für das Staatspersonal können fest angestellt werden:
 
 - a)\* Ersatzrichterinnen oder Ersatzrichter des Kantonsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht;
-- b)\* Ersatzrichterinnen oder Ersatzrichter des Verwaltungsgerichtes sowie Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht. Das Verwaltungsgericht ist zuständig.
+- b)\* Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht. Das Verwaltungsgericht ist zuständig.
 
 ###### Art. 42\* Ergänzendes Recht
 
-<sup>1</sup> Die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^14] werden als ergänzendes Recht sachgemäss angewendet.
+<sup>1</sup> Die Bestimmungen des Personalgesetzes vom 25. Januar 2011[^15] werden als ergänzendes Recht sachgemäss angewendet.
 
 ## (2.5.) V. Aufsicht und Justizverwaltung
 
@@ -377,14 +393,14 @@ als Gesetz:[^5]
 <sup>1</sup> Die Aufsicht obliegt:
 
 - a) der Präsidentin oder dem Präsidenten des Kreisgerichtes über die Vermittlerinnen oder Vermittler und die Schlichtungsstelle für Miet- und Pachtverhältnisse sowie die Schlichtungsstelle für Arbeitsverhältnisse;
-- b) dem Kantonsgericht über die Präsidentin oder den Präsidenten des Kreisgerichtes, die Kreisgerichte und die Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz;[^15]
-- c) dem Verwaltungsgericht über die Verwaltungsrekurskommission und das Versicherungsgericht.
+- b) dem Kantonsgericht über die Präsidentin oder den Präsidenten des Kreisgerichtes, die Kreisgerichte und die Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz;[^16]
+- c)\* dem Verwaltungsgericht über die Verwaltungsrekurskommission.
 
 ###### Art. 44\* b) Weisungen
 
 <sup>1</sup> Die Aufsichtsbehörde kann Weisungen über die Geschäftsführung erteilen.
 
-<sup>2</sup> Das Kantonsgericht und das Verwaltungsgericht:
+<sup>2</sup> Das Kantonsgericht, das Verwaltungsgericht und das Versicherungsgericht:\*
 
 - a) erlassen und veröffentlichen Richtlinien über die Ansetzung richterlicher Fristen und Vorladungstermine sowie über die Zustellungsfristen richterlicher Entscheide;
 - b) legen in ihrem Aufsichtsbereich Wirkungs- und Leistungsvorgaben fest.
@@ -393,21 +409,21 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Gerichte unterstehen der Oberaufsicht des Kantonsrates.
 
-<sup>2</sup> Kantonsgericht, Anklagekammer und Verwaltungsgericht erstatten dem Kantonsrat jährlich Bericht über die Amtsführung der Gerichte.
+<sup>2</sup> Kantonsgericht, Anklagekammer, Verwaltungsgericht und Versicherungsgericht erstatten dem Kantonsrat jährlich Bericht über die Amtsführung der Gerichte.\*
 
 ###### Art. 46\* Befugnisse der Regierung a) Bestand der Gerichte
 
 <sup>1</sup> Die Regierung wacht über den gesetzmässigen Bestand der richterlichen Behörden.
 
-<sup>2</sup> Sie kann ausnahmsweise auf Vorschlag des Kantonsgerichtes, der Anklagekammer oder des Verwaltungsgerichtes ausserordentliche Ersatzrichterinnen oder Ersatzrichter eines Gerichtes und die Stellvertretung einer hauptamtlichen Gerichtspräsidentin oder eines hauptamtlichen Gerichtspräsidenten ernennen, wenn es die gesetzmässige Besetzung des Gerichtes oder der ordnungsgemässe Geschäftsgang erfordert.
+<sup>2</sup> Sie kann ausnahmsweise auf Vorschlag des Kantonsgerichtes, der Anklagekammer, des Verwaltungsgerichtes oder des Versicherungsgerichtes ausserordentliche Ersatzrichterinnen oder Ersatzrichter eines Gerichtes und die Stellvertretung einer hauptamtlichen Gerichtspräsidentin oder eines hauptamtlichen Gerichtspräsidenten ernennen, wenn es die gesetzmässige Besetzung des Gerichtes oder der ordnungsgemässe Geschäftsgang erfordert.\*
 
-###### Art. 47\* b) Voranschlag
+###### Art. 47\* b) Budget\*
 
-<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat im Rahmen des Staatsvoranschlags den Stellenplan und die erforderlichen Kredite für die Gerichte.
+<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat im Rahmen des Budgets die erforderlichen Kredite für die Gerichte.\*
 
-<sup>2</sup> Sie nimmt die Anträge des Kantonsgerichtes und des Verwaltungsgerichtes entgegen.
+<sup>2</sup> Sie nimmt die Anträge des Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes entgegen.\*
 
-<sup>3</sup> Die Präsidentinnen oder Präsidenten des Kantonsgerichtes und des Verwaltungsgerichtes haben das Recht, an den Sitzungen der vorberatenden Kommission und des Kantonsrates zum Voranschlag der Gerichte teilzunehmen. Sie haben beratende Stimme und das Recht, Anträge zu stellen.
+<sup>3</sup> Die Präsidentinnen oder Präsidenten des Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes haben das Recht, an den Sitzungen der vorberatenden Kommission und des Kantonsrates zum Budget der Gerichte teilzunehmen. Sie haben beratende Stimme und das Recht, Anträge zu stellen.\*
 
 ###### Art. 48 Lastenteilung a) Staat
 
@@ -453,7 +469,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Richterinnen oder Richter, Beteiligte und mitwirkende Dritte bedienen sich der deutschen Sprache.
 
-<sup>2</sup> Ist ihnen eine andere Sprache verständlich, so kann das Gericht ihre Verwendung zulassen.[^16]
+<sup>2</sup> Ist ihnen eine andere Sprache verständlich, so kann das Gericht ihre Verwendung zulassen.[^17]
 
 ###### Art. 59\* …
 
@@ -465,9 +481,9 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Gerichtspräsidentin oder der Gerichtspräsident kann der Presse besondere Plätze zuweisen.
 
-<sup>2</sup> Sie oder er kann Gerichtsberichterstatterinnen oder Gerichtsberichterstattern[^17] Akteneinsicht gewähren.
+<sup>2</sup> Sie oder er kann Gerichtsberichterstatterinnen oder Gerichtsberichterstattern[^18] Akteneinsicht gewähren.
 
-<sup>3</sup> Sie oder er kann sie[^18] zu nichtöffentlichen Verhandlungen zulassen, wenn öffentliche und schutzwürdige private Interessen nicht beeinträchtigt werden.
+<sup>3</sup> Sie oder er kann sie[^19] zu nichtöffentlichen Verhandlungen zulassen, wenn öffentliche und schutzwürdige private Interessen nicht beeinträchtigt werden.
 
 ###### Art. 63\* …
 
@@ -579,7 +595,7 @@ als Gesetz:[^5]
 - b) …
 - c) der Mitglieder und der von ihm zu wählenden Ersatzrichterinnen oder Ersatzrichter des Kantonsgerichtes;
 - d) der Handelsrichterinnen oder Handelsrichter;
-- e) der Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter des Verwaltungsgerichtes.
+- e)\* der Richterinnen oder Richter des Verwaltungsgerichtes.
 
 <sup>2</sup> Er legt für jedes Kreisgericht eine Mindestzahl und eine Höchstzahl der Richterinnen oder Richter fest.\*
 
@@ -590,7 +606,7 @@ als Gesetz:[^5]
 
 ###### Art. 98\* b) Verordnung
 
-<sup>1</sup> Das Kantonsgericht und das Verwaltungsgericht erlassen gemeinsam durch Verordnung Vorschriften über:
+<sup>1</sup> Das Kantonsgericht, das Verwaltungsgericht und das Versicherungsgericht erlassen gemeinsam durch Verordnung Vorschriften über:\*
 
 - a) …
 - b) Gebühren und andere Gerichtskosten;
@@ -600,37 +616,37 @@ als Gesetz:[^5]
 <sup>2</sup> Es regeln durch Verordnung:
 
 - 1. das Kantonsgericht die Organisation der Vermittlerämter und der Schlichtungsstellen;
-- 2. das Verwaltungsgericht die Organisation der Verwaltungsrekurskommission und des Versicherungsgerichtes.
+- 2.\* das Verwaltungsgericht die Organisation der Verwaltungsrekurskommission.
 
-<sup>3</sup> Vorbehalten bleiben die Befugnisse des Kantonsrates zur Festsetzung von Stellenplan und Voranschlag.
+<sup>3</sup> Vorbehalten bleiben die Befugnisse des Kantonsrates zur Festsetzung des Budgets.\*
 
 ###### Art. 99\* c) Reglement
 
-<sup>1</sup> Das Kantonsgericht erlässt durch Reglement nähere Vorschriften über Organisation und Geschäftsgang der Gerichte[^19]. Es kann durch Reglement oder durch Weisung Ausnahmen vom Amtsgeheimnis[^20], die Zulassung von Gerichtsberichterstatterinnen oder Gerichtsberichterstattern[^21] sowie die Bekanntgabe von Entscheiden regeln.
+<sup>1</sup> Das Kantonsgericht erlässt durch Reglement nähere Vorschriften über Organisation und Geschäftsgang der Gerichte[^20]. Es kann durch Reglement oder durch Weisung Ausnahmen vom Amtsgeheimnis[^21], die Zulassung von Gerichtsberichterstatterinnen oder Gerichtsberichterstattern[^22] sowie die Bekanntgabe von Entscheiden regeln.
 
-<sup>2</sup> Es regelt im Rahmen von Stellenplan und Voranschlag die Anstellung von Auditorinnen oder Auditoren zur beruflichen Ausbildung.
+<sup>2</sup> Es regelt im Rahmen des Budgets die Anstellung von Auditorinnen oder Auditoren zur beruflichen Ausbildung.\*
 
-<sup>3</sup> Dem Verwaltungsgericht stehen diese Befugnisse für seinen Zuständigkeits- und Aufsichtsbereich zu.
+<sup>3</sup> Dem Verwaltungsgericht stehen diese Befugnisse für seinen Zuständigkeits- und Aufsichtsbereich, dem Versicherungsgericht für seinen Zuständigkeitsbereich zu.\*
 
-###### Art. 100 [^22]
+###### Art. 100 [^23]
 
-###### Art. 101 [^23]
+###### Art. 101 [^24]
 
-###### Art. 102 [^24]
+###### Art. 102 [^25]
 
-###### Art. 103 [^25]
+###### Art. 103 [^26]
 
-###### Art. 104 [^26]
+###### Art. 104 [^27]
 
-###### Art. 105 [^27]
+###### Art. 105 [^28]
 
-###### Art. 106 [^28]
+###### Art. 106 [^29]
 
-###### Art. 107 [^29]
+###### Art. 107 [^30]
 
 ###### Art. 108 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Organisation der Bezirksgerichte vom 5. Januar 1978[^30] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Organisation der Bezirksgerichte vom 5. Januar 1978[^31] wird aufgehoben.
 
 ###### Art. 109 Übergangsbestimmungen a) Rekurskommission des Kantonsgerichtes
 
@@ -650,11 +666,11 @@ als Gesetz:[^5]
 
 ###### Art. 112 d) mündliche Eröffnung
 
-<sup>1</sup> Die Vorschriften des Gesetzes über die Zivilrechtspflege[^31] über den Fristenlauf aufgrund mündlicher Eröffnung richterlicher Entscheide gelten bis zu ihrer Aufhebung weiter.
+<sup>1</sup> Die Vorschriften des Gesetzes über die Zivilrechtspflege[^32] über den Fristenlauf aufgrund mündlicher Eröffnung richterlicher Entscheide gelten bis zu ihrer Aufhebung weiter.
 
 ###### Art. 113 e) fürsorgerische Freiheitsentziehung
 
-<sup>1</sup> Der Rechtsschutz gegen Verfügungen betreffend fürsorgerische Freiheitsentziehung, die vor Vollzugsbeginn dieses Gesetzes erlassen worden sind, richtet sich nach bisherigem Recht.[^32]
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen betreffend fürsorgerische Freiheitsentziehung, die vor Vollzugsbeginn dieses Gesetzes erlassen worden sind, richtet sich nach bisherigem Recht.[^33]
 
 ###### Art. 114\* Vollzugsbeginn
 
@@ -664,7 +680,7 @@ als Gesetz:[^5]
 
 <sup>3</sup> Für Bestand und Wahl der Vermittlerinnen oder der Vermittler gilt dieses Gesetz ab Beginn der Amtsdauer 1989 bis 1992 der Gemeindebehörden. Die Schlichtungsstellen werden erstmals auf den 1. Juli 1988 nach diesem Gesetz gewählt, und zwar auf eine verkürzte Amtsdauer bis 30. Juni 1991.
 
-**Übergangsbestimmung des IV. Nachtrags vom 1. Juni 2008**[^33]
+**Übergangsbestimmung des IV. Nachtrags vom 1. Juni 2008**[^34]
 
 III.
 
@@ -672,7 +688,7 @@ III.
 
 Vor Vollzugsbeginn dieses Erlasses nach bisherigem Recht angeordnete Prozesshandlungen und abgeschlossene Verfahrensabschnitte behalten ihre Wirkung. Neu vorgeschriebene Schlichtungsverfahren werden nicht nachgeholt.
 
-2. …[^34]
+2. …[^35]
 
 3. Für Richter, die bisher fest angestellt waren, gelten die Wählbarkeitsvoraussetzungen nach Art. 26 dieses Erlasses nicht.
 
@@ -709,12 +725,17 @@ nGS 46-39
 | Art. 13 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 14 | aufgehoben | 44–52 | 01.06.2008 | 01.01.2011 |
 | Art. 15 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 15, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 15, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 16 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 16, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 17 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 17, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 18 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 18, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 18, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 18, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 18, Abs. 3 | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Gliederungstitel 2.2. | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 19 | aufgehoben | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 20 | geändert | 44–52 | 01.01.2008 | *keine Angabe* |
@@ -727,6 +748,10 @@ nGS 46-39
 | Art. 23 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 24 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
 | Art. 24, Abs. 1, e) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 24, Abs. 1, e) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 24, Abs. 1, e<sup>bis</sup>) | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 24, Abs. 1, f) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 24<sup>bis</sup> | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 25 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 26 | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 26 | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
@@ -734,18 +759,23 @@ nGS 46-39
 | Art. 27 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 27 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 28 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 28, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 29 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 30 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 31<sup>bis</sup>, Abs. 2 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 31<sup>bis</sup>, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 31<sup>bis</sup>, Abs. 2<sup>bis</sup> | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 31<sup>bis</sup>, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 32 | aufgehoben | 38–54 | 07.11.2002 | *keine Angabe* |
 | Art. 33 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 33, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 34 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 37 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 38 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
+| Art. 38, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 39 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 40 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 40 | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
@@ -760,12 +790,21 @@ nGS 46-39
 | Art. 41<sup>bis</sup> | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 41<sup>bis</sup>, Abs. 1, a) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 42 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 43 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 43, Abs. 1, c) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 44 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 44, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 45 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
+| Art. 45, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 46 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
+| Art. 46, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 47 | geändert | 44–52 | 01.06.2008 | 01.01.2009 |
+| Art. 47 | Artikeltitel geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 47, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 47, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 47, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 49 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 50 | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 51 | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
@@ -817,10 +856,16 @@ nGS 46-39
 | Art. 95 | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 96 | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 97 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 97, Abs. 1, e) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 97, Abs. 2 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 97, Abs. 3 | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 98 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 98, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 98, Abs. 2, 2. | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 98, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 99 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 99, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 99, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 110, Abs. 1, b) | geändert | 30–87 | 22.06.1995 | *keine Angabe* |
 | Art. 114 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 
@@ -967,6 +1012,35 @@ nGS 46-39
 | 29.04.2014 | 01.06.2015 | Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2015-049 |
 | 29.04.2014 | 01.06.2015 | Art. 97, Abs. 2 | geändert | 2015-049 |
 | 29.04.2014 | 01.06.2015 | Art. 97, Abs. 3 | eingefügt | 2015-049 |
+| 31.01.2017 | 01.06.2017 | Art. 15, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 15, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 18, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 18, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 18, Abs. 3 | eingefügt | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 24, Abs. 1, e) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 24, Abs. 1, e<sup>bis</sup>) | eingefügt | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 24, Abs. 1, f) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 24<sup>bis</sup> | eingefügt | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 28, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 31<sup>bis</sup>, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 31<sup>bis</sup>, Abs. 2<sup>bis</sup> | eingefügt | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 31<sup>bis</sup>, Abs. 3 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 38, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 43, Abs. 1, c) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 44, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 45, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 46, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 47 | Artikeltitel geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 47, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 47, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 47, Abs. 3 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 97, Abs. 1, e) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 98, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 98, Abs. 2, 2. | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 98, Abs. 3 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 99, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 99, Abs. 3 | geändert | 2017-032 |
 
 [^1]: ABl 1986, 861.
 [^2]: ABl 1986, 1944.
@@ -976,20 +1050,20 @@ nGS 46-39
 [^6]: sGS 142.1.
 [^7]: Art. 37 Abs. 2 KV, sGS 111.1.
 [^8]: SR 151.1.
-[^9]: SR 151.1.
-[^10]: Art. 40 ff. VRP, sGS 951.1.
-[^11]: Art. 7 dieses Erlasses.
+[^9]: sGS 951.1.
+[^10]: SR 151.1.
+[^11]: Art. 40 ff. VRP, sGS 951.1.
 [^12]: Art. 7 dieses Erlasses.
-[^13]: Vgl. GO, sGS 941.21.
-[^14]: sGS 143.1.
-[^15]: SR 151.1.
-[^16]: Vorbehalten bleiben Vorschriften zwischenstaatlicher Vereinbarungen, die Eingaben in einer anderen Sprache zulassen.
-[^17]: Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
+[^13]: Art. 7 dieses Erlasses.
+[^14]: Vgl. GO, sGS 941.21.
+[^15]: sGS 143.1.
+[^16]: SR 151.1.
+[^17]: Vorbehalten bleiben Vorschriften zwischenstaatlicher Vereinbarungen, die Eingaben in einer anderen Sprache zulassen.
 [^18]: Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
-[^19]: Vgl. GO, sGS 941.21.
-[^20]: Vgl. Art. 37 f. dieses Erlasses.
-[^21]: Vgl. Art. 62 Abs. 2 und 3 dieses Erlasses; GO, sGS 941.21.
-[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^19]: Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
+[^20]: Vgl. GO, sGS 941.21.
+[^21]: Vgl. Art. 37 f. dieses Erlasses.
+[^22]: Vgl. Art. 62 Abs. 2 und 3 dieses Erlasses; GO, sGS 941.21.
 [^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -997,8 +1071,9 @@ nGS 46-39
 [^27]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^28]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^29]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^30]: nGS 13–96 (sGS 961.2).
-[^31]: nGS 22–56 (sGS 961.1).
-[^32]: Vgl. Art. 49 Ziff. 4, Art. 54 Ziff. 4 und Art. 359 ff. ZP, nGS 14–90 (sGS 961.1).
-[^33]: nGS 44–52.
-[^34]: Überholt.
+[^30]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^31]: nGS 13–96 (sGS 961.2).
+[^32]: nGS 22–56 (sGS 961.1).
+[^33]: Vgl. Art. 49 Ziff. 4, Art. 54 Ziff. 4 und Art. 359 ff. ZP, nGS 14–90 (sGS 961.1).
+[^34]: nGS 44–52.
+[^35]: Überholt.
