@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.112"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85130/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/85134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17264"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Die Patentinhaberinnen und Patentinhaber sind zur Führung der Fischfangstatisti
 leiten die Zusammenfassung an die Geschäftsstelle weiter.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 1
 
@@ -171,36 +171,40 @@ b) Fanggeräte und Fangmethoden
 
 Freiangelfischerei
 
-1
 Von öffentlich zugänglichen Ufern, Brücken und Stegen aus, darf Jedermann
 ohne Bewilligung und Gebühren mit einer Angelrute die Fischerei ausüben,
 soweit dies Sonderrechte Dritter (Privatfischenzen) nicht ausschliessen.
 2
 Erlaubt ist nur eine Angelrute mit einem einfachen Angelhaken ohne Widerhaken mit natürlichem Köder. Köderfische dürfen nicht verwendet werden.
+1
 
-SRSZ 1.1.2015
-
-3
-
-772.112
-§ 15
+§ 15 3
 
 Fanggeräte
 
 Für die Sportfischerei sind ausschliesslich die nachstehend erwähnten Fanggeräte und Fangmethoden erlaubt:
-a) Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken
-ohne Widerhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
-b) Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit höchstens
-sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken mit oder ohne Widerhaken.
-c) Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder
-mehrendigen Angelhaken ohne Widerhaken.
-d) Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten, Seehunden
-und Tiefseeschleicke mit einfachen oder mehrendigen Angelhaken mit oder
-ohne Widerhaken. Pro Boot sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
-2
-Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
+
 1
 
+SRSZ 1.2.2018
+
+3
+
+772.112
+a) Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken.
+Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
+b) Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit höchstens
+sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken.
+c) Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder
+mehrendigen Angelhaken.
+d) Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten, Seehunden
+und Tiefseeschleicke mit einfachen oder mehrendigen Angelhaken. Pro Boot
+sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
+2
+Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
+3
+Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler,
+welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen
 § 16
 
 Beaufsichtigung
@@ -212,7 +216,6 @@ Gerätschaften der Berufsfischer
 
 Die Gerätschaften für die Berufsfischerei werden gestützt auf die Resultate der
 fischereibiologischen Bestandeüberwachung festgelegt und im Anhang umschrieben.
-
 III. Schutzvorschriften
 
 a) Schonzeiten
@@ -229,18 +232,20 @@ c) Albeli
 1. Oktober bis 25. Dezember
 d) Balchen/Felchen
 15. Oktober bis 25. Dezember
-e) Edelfisch (sommerlaichender Felchen)
-1. Januar bis 31. Dezember
+e) Edelfisch (sommerlaichender Felchen) 1. Januar bis 31. Dezember
 f) Äsche
 15. Februar bis 30. April
 g) Hecht
-15. März bis 30. April
+15. März
+bis 30. April
 h) Zander
-15. April bis 31. Mai
+15. April
+bis 31. Mai
 i) Nase
 1. Januar bis 31. Dezember
 k) Alle Krebsarten
 1. Januar bis 31. Dezember
+
 4
 
 772.112
@@ -315,7 +320,7 @@ Uferschutz
 
 Das Betreten und Befahren von Schilf- und Binsenbeständen ist verboten. Beim
 Setzen von Reusen dürfen die Pflanzenbestände nicht beschädigt werden.
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 5
 
@@ -396,23 +401,173 @@ Genehmigung, Veröffentlichung, Aufhebung bisheriger Bestimmungen
 Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften
 über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen
 durch die zuständige Bundesbehörde, durch Beschluss der Fischereikommission
-auf den 1. Januar 2009 3 in Kraft.
+auf den 1. Januar 2009 4 in Kraft.
 2
 Sie sind durch die Kantone zu veröffentlichen.
 3
-Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission 4 aufgehoben.
+Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission 5 aufgehoben.
 1
 
-1
-
-GS 22-37.
-SRSZ 772.111.1.
-3
-Abl 2008 2392.
-4
-GS 19-5.
-2
-
-SRSZ 1.1.2015
+SRSZ 1.2.2018
 
 7
+
+772.112
+Anhang über die Gerätschaften für die Berufsfischerei im Vierwaldstättersee
+(Vom 4. August 2008)
+
+Die Fischereikommission,
+in Anwendung von § 17 der Ausführungsbestimmungen zur Interkantonalen
+Vereinbarung über die Fischerei im Vierwaldstättersee,
+
+erlässt folgenden Anhang zu den Ausführungsbestimmungen über die Fischerei
+im Vierwaldstättersee:
+§16
+
+Albelifischerei
+
+Das Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
+Höchstlänge
+80 m
+Maximalhöhe
+180 cm
+Mindestmaschenweite
+24 mm
+Pro Patent dürfen maximal je 13 Netze verwendet werden.
+2
+Das hohe Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
+Höchstlänge
+80 m
+Maximalhöhe
+6m
+Mindestmaschenweite
+24 mm
+Pro Patent dürfen maximal je 16 Netze verwendet werden.
+3
+Im Alpnachersee sind keine Albelinetze zugelassen.
+1
+
+§27
+
+Balchen-/Felchenfischerei
+
+Das hohe Balchen-/Felchenschwebnetz ist wie folgt zugelassen:
+Höchstlänge
+120 m
+Maximalhöhe
+8m
+Mindestmaschenweite
+38 mm
+Pro Patent dürfen maximal 17 Netze verwendet werden.
+2
+Im Alpnachersee haben Netze für die Balchen-/Felchenfischerei eine Mindestmaschenweite von 34 mm aufzuweisen.
+1
+
+§3
+
+Rötel (Saibling)-Fischerei
+
+Das Rötel (Saibling)-Netz ist wie folgt zugelassen:
+Höchstlänge
+80 m
+Maximalhöhe
+180 cm
+Mindestmaschenweite
+27 mm
+Pro Patent dürfen je 16 Boden- und 16 Schwebnetze verwendet werden.
+§4
+
+Allgemeine Uferfischerei
+
+1
+Das Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
+Höchstlänge
+80 m
+
+8
+
+772.112
+Maximalhöhe
+Mindestmaschenweite
+
+180 cm
+27 mm
+
+Pro Patent dürfen maximal 24 Netze verwendet werden.
+2
+Das hohe Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
+Höchstlänge
+120 m
+Maximalhöhe
+8m
+Mindestmaschenweite
+45 mm
+Pro Patent dürfen maximal 8 Netze verwendet werden.
+§5
+
+Zuggarnfischerei
+
+Das Klusgarn ist mit folgenden Massen zugelassen:
+Maschenweite des Sackes
+40 mm
+Länge des Sackzipfels
+4m
+Maschenweite des Sackzipfels
+35 mm
+2
+Das Landgarn ist mit folgenden Massen zugelassen:
+Maschenweite des Sackes
+30 mm
+3
+Das Klus- und Landgarn ist vom Patentinhaber persönlich zu ziehen.
+1
+
+§6
+
+Reusenfischerei
+
+Die Reusen haben folgende Maschen- bzw. Oeffnungsweite aufzuweisen:
+Aalreuse
+20 mm
+Übrige Reusen
+25 mm
+2
+Ab 1. Juni sind die Reusen täglich zu heben.
+1
+
+§7
+
+Sonderfänge
+
+Für die Laichfischerei werden die zulässigen Fanggeräte in der Laichfangbewilligung umschrieben.
+2
+Für wissenschaftliche Untersuchungen und Demonstrationszwecke können von
+der Norm abweichende Fanggeräte eingesetzt werden.
+3
+Die Geschäftsstelle erteilt für die Sonderfänge eine Bewilligung. Sie orientiert
+die Kantonalen Fischereifachstellen.
+Dieser Anhang ist ein integrierender Bestandteil der Ausführungsbestimmungen
+zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 4. Juni 2008.
+1
+
+1
+
+GS 22-37 mit Änderungen vom 25. April 2017 (GS 25-4).
+SRSZ 772.111.1.
+3
+Abs. 1 geändert und Abs. 3 neu eingefügt durch Nachtrag vom 22. Juni 2015.
+4
+Abl 2008 2392; Änderungen vom 25. April 2017 am 1. Juni 2017 (Abl 2017 1570) in Kraft
+getreten.
+5
+GS 19-5.
+6
+Abs. 1 und 2 in der Fassung vom 25. April 2017.
+7
+Abs. 1 aufgehoben und Abs. 2 in der Fassung vom 25. April 2017, bisherige Abs. 2 und 3
+werden zu Abs. 1 und 2.
+2
+
+SRSZ 1.2.2018
+
+9
