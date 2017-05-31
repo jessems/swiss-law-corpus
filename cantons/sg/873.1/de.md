@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.1/versions/2152/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.1/versions/2223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15279"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (GVG)
 
-vom 26.12.1960 (Stand 01.01.2017)
+vom 26.12.1960 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -604,13 +604,13 @@ als Gesetz:[^3]
 
 <sup>1</sup> Gegen Verfügungen der Verwaltung über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann innert dreissig Tagen Einsprache erhoben werden.
 
-###### Art. 55\* Rekurs bei der Verwaltungskommission
+###### Art. 55\* Rekurs beim Verwaltungsrat\*
 
-<sup>1</sup> Einspracheentscheide der Verwaltung über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen können innert vierzehn Tagen mit Rekurs bei der Verwaltungskommission angefochten werden.
+<sup>1</sup> Einspracheentscheide der Verwaltung über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen können innert vierzehn Tagen mit Rekurs beim Verwaltungsrat angefochten werden.\*
 
 ###### Art. 56\* Beschwerde an das Verwaltungsgericht
 
-<sup>1</sup> Gegen Entscheide der Verwaltungskommission über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde beim Verwaltungsgericht erhoben werden.
+<sup>1</sup> Gegen Entscheide des Verwaltungsrates über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde beim Verwaltungsgericht erhoben werden.\*
 
 ###### Art. 57\* Weitere Vorschriften
 
@@ -867,7 +867,10 @@ nGS 1, 467
 | Art. 53, Abs. 3, e) | eingefügt | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 54 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 55 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
+| Art. 55 | Artikeltitel geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 55, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 56 | geändert | 35–64 | 09.11.2000 | *keine Angabe* |
+| Art. 56, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 57 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 58 | geändert | 35–64 | 09.11.2000 | *keine Angabe* |
 | Art. 58, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
@@ -1099,6 +1102,9 @@ nGS 1, 467
 | 17.11.2015 | 01.01.2016 | Art. 58, Abs. 2 | geändert | 2016-020 |
 | 17.11.2015 | 01.01.2016 | Art. 65 | eingefügt | 2016-020 |
 | 17.11.2015 | 01.01.2017 | Art. 65, Abs. 2 | eingefügt | 2016-020 |
+| 31.01.2017 | 01.06.2017 | Art. 55 | Artikeltitel geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 55, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 56, Abs. 1 | geändert | 2017-032 |
 
 [^1]: ABl 1959, 1016.
 [^2]: G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
