@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2009-01-15"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.11/versions/177/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.11/versions/1704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12653"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Wasserbauverordnung
 
-vom 31.05.2001 (Stand 15.01.2009)
+(WBV)
+
+vom 31.05.2001 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -125,7 +127,7 @@ beschliesst:
 
 <sup>1</sup> Das zuständige Departement entscheidet über die Einsprachen, soweit diese nicht gütlich erledigt werden können, und leitet seine Bewilligung an den Gemeinderat weiter, der über eine allfällige Baubewilligung entscheidet und alle Bewilligungen gleichzeitig und gemeinsam eröffnet.
 
-<sup>2</sup> Mit einer Bewilligung verbundene Auflagen oder Bedingungen können als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch angemerkt werden.
+<sup>2</sup> Mit einer Bewilligung verbundene Auflagen oder Bedingungen sind als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken. \*
 
 ###### Art. 12 Ausführung
 
@@ -175,7 +177,7 @@ beschliesst:
 
 ###### Art. 18 Anmerkung im Grundbuch
 
-<sup>1</sup> Die Konzession kann im Grundbuch angemerkt werden, sofern sie nicht als selbstständiges und dauerndes Recht nach Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte[^3] begründet wird.
+<sup>1</sup> Die Konzession ist im Grundbuch anzumerken, sofern sie nicht als selbstständiges und dauerndes Recht nach Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte[^3] begründet wird. \*
 
 ###### Art. 19 Unterhalt
 
@@ -230,7 +232,8 @@ Ursprüngliche Fundstelle: OGS 2001, 82, OGS 2001, 74
 geändert durch
 
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
-- die Verordnung über die Schifffahrt vom 4. Dezember 2008, in Kraft seit 15. Januar 2009 (OGS 2008, 111)
+- die Verordnung über die Schifffahrt vom 4. Dezember 2008, in Kraft seit 15. Januar 2009 (OGS 2008, 111),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 OGS 2001, 82
 
@@ -243,6 +246,8 @@ OGS 2001, 82
 | 29.06.2007 | 01.01.2008 | Art. 4 Abs. 3 | geändert | OGS 2007, 38 |
 | 29.06.2007 | 01.01.2008 | Art. 7 Abs. 2 | geändert | OGS 2007, 38 |
 | 04.12.2008 | 15.01.2009 | Art. 9 Abs. 1 | geändert | OGS 2008, 111 |
+| 01.12.2016 | 01.06.2017 | Art. 11 Abs. 2 | geändert | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 18 Abs. 1 | geändert | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -253,6 +258,8 @@ OGS 2001, 82
 | Art. 4 Abs. 3 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 7 Abs. 2 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 9 Abs. 1 | 04.12.2008 | 15.01.2009 | geändert | OGS 2008, 111 |
+| Art. 11 Abs. 2 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
+| Art. 18 Abs. 1 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 
 [^1]: GDB 740.1
 [^2]: SR 721.100.1 (Art. 3)
