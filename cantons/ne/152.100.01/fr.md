@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d'organisation du Département de la justice, de la sécurité et de la culture"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/56315/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/56317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et de la culture (RO-DJSC)
 
 Etat au
 er
-1 janvier 2015
+1 juin 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -34,19 +34,19 @@ arrête:
 Section1: Dispositions générales
 Tâches
 
-Article premier 1Le Département de la justice, de la sécurité et de la culture
+Article premier)3 1Le Département de la justice, de la sécurité et de la culture
 (ci-après: le département) assume les tâches dévolues à l'Etat dans les
 domaines de la justice, de la police, de la sécurité civile et militaire, de
 l'exécution des peines, des poursuites et faillites, de la culture et du sport, ainsi
-qu'en matière de services juridiques, de ressources humaines et de caisse de
-pensions.
+qu'en matière de services juridiques, de ressources humaines, des institutions
+politiques et de caisse de pensions.
 2
 
 Il assume également les relations avec les autorités judiciaires.
 
 Organisation
 
-Art. 23)
+Art. 24)
 
 1
 
@@ -59,7 +59,7 @@ Il comprend les services suivants:
 a) le service de la justice;
 b) le service pénitentiaire;
 c) abrogée;
-d) le service des institutions pour adultes et mineurs;
+d) le service d’accompagnement et d’hébergement de l’adulte;
 e) le service des poursuites et faillites;
 f) la police neuchâteloise;
 g) le service de la sécurité civile et militaire;
@@ -71,8 +71,6 @@ k) le service juridique.
 
 Il est chargé des relations avec les entités suivantes:
 
-a) Etablissement cantonal de prévention et d'assurance des dommages dus à
-l'incendie et aux éléments naturels (ECAP);
 o
 
 FO 2013 N 46
@@ -82,11 +80,18 @@ RSN 152.100
 RSN 152.100.0
 3)
 er
-Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+4)
+er
+Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015 et A du
+er
+30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
 
 1
 
 152.100.01
+a) Etablissement cantonal de prévention et d'assurance des dommages dus à
+l'incendie et aux éléments naturels (ECAP);
 b) Caisse de pensions de la fonction publique du canton de Neuchâtel
 (Prévoyance.ne).
 Rencontre des
@@ -146,15 +151,15 @@ f) réalisation des biens définitivement dévolus à l'Etat.
 
 Il appuie les autorités judiciaires dans la communication des décisions en
 matière de:
-a) casier judiciaire;
-b) effacement des profils d'ADN.
 2
 
 152.100.01
+a) casier judiciaire;
+b) effacement des profils d'ADN.
 Service
 pénitentiaire
 
-Art. 74)
+Art. 75)
 
 1
 
@@ -174,20 +179,20 @@ probation et de l'assistance sociale.
 
 Il assume le secrétariat de la commission de dangerosité.
 
-Art. 85)
-Service des
-institutions pour
-adultes et mineurs
+Art. 86)
+Service
+d’accompagnement et
+d’hébergement de
+l’adulte
 
-Art. 9 1Le service des institutions pour adultes et mineurs est l'organe du
-département chargé de la planification, de la surveillance et du financement
-des institutions sociales, des institutions d'éducation spécialisée et des centres
-ambulatoires du domaine des addictions.
+Art. 97) 1Le service d’accompagnement et d’hébergement de l’adulte (SAHA)
+est l’organe du département chargé de la planification, de la surveillance et du
+financement des institutions sociales et des centres ambulatoires du domaine
+des addictions.
 2
 
-Il fonctionne comme organe de liaison avec les autres cantons et la
-Confédération pour les institutions citées à l'alinéa 1, ainsi que pour les écoles
-spécialisées dépendant du département en charge de l'éducation.
+Abrogé.
+
 3
 
 Il garantit la prise en charge des personnes domiciliées dans le canton dans
@@ -214,7 +219,7 @@ Il exerce pour le compte de l'autorité compétente la surveillance pratique de
 l'office des poursuites et de l'office des faillites.
 4
 
-Son organisation fait l'objet d'un arrêté spécial6).
+Son organisation fait l'objet d'un arrêté spécial8).
 
 Police
 neuchâteloise
@@ -223,21 +228,22 @@ Art. 11 1La police neuchâteloise est placée sous l'autorité du chef du
 département.
 2
 
-Elle est régie par la loi sur la police neuchâteloise (LPol), du 20 février 20077),
+Elle est régie par la loi sur la police neuchâteloise (LPol), du 20 février 20079),
 et ses dispositions d'application.
 
-4)
 5)
 6)
 7)
+8)
 
 er
 
 Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
 er
 Abrogé par A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+er
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
 RSN 261.10
-RSN 561.1
 
 3
 
@@ -252,10 +258,10 @@ la population
 Art. 12 1Le service de la sécurité civile et militaire est l'organe d'exécution
 cantonal chargé des tâches découlant de:
 a) la loi fédérale sur la protection de la population et sur la protection civile, du
-4 octobre 20028), et de ses dispositions d'application fédérales et
+4 octobre 200210), et de ses dispositions d'application fédérales et
 cantonales;
 b) la loi sur la prévention et la défense contre les incendies et les éléments
-naturels, ainsi que les secours (LPDIENS), du 27 juin 20129), et de ses
+naturels, ainsi que les secours (LPDIENS), du 27 juin 201211), et de ses
 dispositions d'application, sur délégation du Conseil d'Etat qui exerce la
 haute surveillance.
 2
@@ -283,9 +289,9 @@ Art. 13
 Le service est l'organe d'exécution cantonal des tâches découlant de:
 
 a) la loi fédérale sur l'armée et l'administration militaire (LAAM), du 3 février
-199510);
+199512);
 b) la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
-juin 195911), et de ses dispositions d'application fédérales et cantonales.
+juin 195913), et de ses dispositions d'application fédérales et cantonales.
 2
 
 Il exécute les tâches militaires administratives et logistiques déléguées au
@@ -319,24 +325,26 @@ et artistique;
 b) la sauvegarde, la protection et la valorisation des biens culturels
 traditionnels;
 c) la médiation auprès du public.
-2
 
-Il administre le fonds pour l'encouragement des activités culturelles et
-artistiques et le fonds d'encouragement de la culture cinématographique.
-
-8)
-
-RS 520.1
-RSN 861.10
-10)
-RS 510.10
-11)
-RS 661
 9)
+
+RSN 561.1
+RS 520.1
+11)
+RSN 861.10
+12)
+RS 510.10
+13)
+RS 661
+10)
 
 4
 
 152.100.01
+2
+
+Il administre le fonds pour l'encouragement des activités culturelles et
+artistiques et le fonds d'encouragement de la culture cinématographique.
 Service des sports
 
 Art. 16 Le service des sports a pour champ d’activité:
@@ -399,8 +407,15 @@ Il gère la bibliothèque juridique de l'Etat.
 
 6
 
-Son organisation fait l'objet d'un arrêté12).
+Son organisation fait l'objet d'un arrêté14).
 
+14)
+
+RSN 152.107.10
+
+5
+
+152.100.01
 Section 4: Dispositions finales
 Dispositions
 particulières
@@ -408,13 +423,6 @@ particulières
 Art. 19 Le département peut arrêter des dispositions particulières concernant
 les tâches et l'organisation interne des services.
 
-12)
-
-RSN 152.107.10
-
-5
-
-152.100.01
 Entrée en vigueur
 et publication
 
