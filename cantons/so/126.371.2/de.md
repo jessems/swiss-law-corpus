@@ -1,161 +1,200 @@
 ---
 jurisdiction: "SO"
 number: "126.371.2"
-title: "Verordnung über die Lernenden"
+title: "Verordnung für Lernende einer betrieblich organisierten Grundbildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.371.2/versions/4403/show_as_json"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/76198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15236"
-format: "lexwork"
+format: "pdf"
 ---
 
 126.371.2
-
-Verordnung über die Lernenden
-
-Vom 09.12.2013 (Stand 01.08.2015)
+Verordnung für Lernende einer
+betrieblich organisierten Grundbildung
+Vom 21. März 2017 (Stand 1. Juni 2017)
 
 Der Regierungsrat des Kantons Solothurn
-
-gestützt auf Artikel 79 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1] und Artikel 54 des Gesetzes über das Staatspersonal (StPG) vom 27. September 1992 [^2]
-
+gestützt auf Artikel 54 des Gesetzes über das Staatspersonal (StPG) vom
+27. September 19921)
 beschliesst:
+§ 1
+Geltungsbereich
+Diese Verordnung gilt für die Lernenden einer betrieblich organisierten
+Grundbildung in der kantonalen Verwaltung, bei den Gerichten, den kantonalen Schulen, den kantonalen Anstalten und bei der Solothurner Spitäler AG.
 
-###### § 1 Geltungsbereich
+1
 
-<sup>1</sup> Diese Verordnung gilt für die Lernenden in der kantonalen Verwaltung, bei den Gerichten, den kantonalen Schulen, den kantonalen Anstalten und bei der Solothurner Spitäler AG.
+§ 2
+Anwendbares Recht
+Das Anstellungsverhältnis von Lernenden ist privatrechtlicher Natur.
+2
+Es richtet sich in erster Linie nach den öffentlich-rechtlichen Bestimmungen des Bundes und des Kantons Solothurn über die Berufsbildung, den
+Bestimmungen des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März
+19112) über den Lehrvertrag, der Jugendarbeitsschutzverordnung vom 28.
+September 20073) und dem individuellen Lehrvertrag.
+3
+Kann diesen Bestimmungen keine Regelung entnommen werden, ist die
+Gesetzgebung über das Staatspersonal sinngemäss anwendbar.
+1
 
-###### § 2 Anwendbares Recht
+§ 3
+Basislohnstufen
+Die Basislöhne (Basisindex Mai 1993 = 100 Punkte) in Franken sind unterteilt in sechs Stufen und bilden damit die Berechnungsgrundlage für die
+einzelnen beruflichen Grundbildungen. Die Basislohnstufe bildet den
+Grundlohn für das 1. Lehrjahr. Die anschliessenden Basislohnstufen entsprechen den folgenden Lehrjahren.
+a)
+Basislohnstufe 1
+600
+b)
+Basislohnstufe 2
+780
+c)
+Basislohnstufe 3
+1070
+d)
+Basislohnstufe 4
+1230
+e)
+Basislohnstufe 5
+1500
+f)
+Basislohnstufe 6
+2770
+2
+Die Basislohnstufen können durch das Personalamt mit einem Faktor von
+0.2 bis 1.2 gewichtet werden, wenn ausbildungsspezifische Gründe oder
+Lohnvergleichsüberlegungen dies rechtfertigen.
+1
 
-<sup>1</sup> Das Anstellungsverhältnis von Lernenden ist privatrechtlicher Natur.
+1)
+2)
+3)
 
-<sup>2</sup> Es richtet sich in erster Linie nach den Bestimmungen des Obligationenrechts über den Lehrvertrag[^3], der Jugendarbeitsschutzverordnung [^4] und dem individuellen Lehrvertrag.
+BGS 126.1.
+SR 220.
+SR 822.115.
 
-<sup>3</sup> Kann diesen Bestimmungen keine Regelung entnommen werden, ist die Gesetzgebung über das Staatspersonal sinngemäss anwendbar.
+GS 2017, 10
 
-###### § 3 Lohnkategorien
+1
 
-<sup>1</sup> Monats-Grundlöhne (Basisindex Mai 1993 = 100 Punkte) in Franken
+126.371.2
+3
+Das Personalamt ist für die Zuordnung der Basislohnstufen zu den einzelnen beruflichen Grundbildungen zuständig. Bei den beruflichen Grundbildungen, welche ausschliesslich bei der Solothurner Spitäler AG angeboten
+werden, hat diese ein Mitbestimmungsrecht.
+4
+Die Löhne der Lernenden werden in gleicher Weise wie jene des Staatspersonals der Teuerung angepasst.
+5
+Für Grundbildungen mit Kettenlehrverträgen werden individuelle Entschädigungen vereinbart.
 
-| Berufliche Grundbildung | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr |
-|---|---|---|---|---|
-| Kategorie A | 600 | 780 |  |  |
-| Kategorie B | 600 | 780 | 1070 |  |
-| Kategorie C | 600 | 780 | 1070 | 1230 |
-| Kategorie D | 140 | 780 | 1070 | 1230 |
-| Kategorie E | 880 | 1020 |  |  |
-| Kategorie F | 880 | 1020 | 1190 |  |
-| Kategorie G | 490 | 620 | 850 | 1130 |
-| Kategorie H | 2770 |  |  |  |
-| Kategorie I |  | 1070 | 1500 |  |
-| Kategorie J |  | 780 | 1070 |  |
-| Kategorie K | Kettenlehrvertrag; individuelle Entschädigung | Kettenlehrvertrag; individuelle Entschädigung | Kettenlehrvertrag; individuelle Entschädigung |  |
-| Kategorie L | keine Entschädigung | keine Entschädigung | keine Entschädigung |  |
+§ 4
+13. Monatslohn
+Die Lernenden erhalten einen 13. Monatslohn.
+2
+Er wird zusammen mit dem Dezemberlohn ausbezahlt.
+3
+Im 1. Lehrjahr, im Lehrabschlussjahr und bei vorzeitigem Austritt wird er
+anteilsmässig mit dem letzten Monatslohn ausbezahlt.
 
-<sup>2</sup> Für Zweitlehren kann der Lohn durch das Personalamt in Absprache mit dem zuständigen Berufsbildner oder der zuständigen Berufsbildnerin angemessen erhöht werden, jedoch höchstens bis 1600 Franken im letzten Lehrjahr.
+1
 
-<sup>3</sup> Das Personalamt ist für die Zuordnung der beruflichen Grundbildungen zu den jeweiligen Lohnkategorien zuständig. Bei den beruflichen Grundbildungen, welche ausschliesslich bei der Solothurner Spitäler AG angeboten werden, hat diese ein Mitbestimmungsrecht.
+§ 5
+Leistungsbonus
+In Anlehnung an die individuelle Mitarbeiter- und Mitarbeiterinnenbeurteilung kann den Lernenden ein Leistungsbonus ausbezahlt werden.
+1
 
-<sup>4</sup> Die Löhne der Lernenden werden in gleicher Weise wie jene des Staatspersonals der Teuerung angepasst.
+§ 6
+Prämien für gute Lehrabschlüsse
+1
+Die Lernenden erhalten für gute Leistungen beim Lehrabschluss Prämien
+für folgende Gesamtabschlussnoten:
+a)
+200 Franken für 5.0 und 5.1;
+b)
+300 Franken für 5.2 und 5.3;
+c)
+400 Franken für 5.4 und 5.5;
+d)
+500 Franken für 5.6 und mehr.
+2
+Die Prämien gehen zu Lasten der jeweiligen Dienststelle und werden mit
+dem letzten Monatslohn ausbezahlt.
+§ 7
+Sprachaufenthalte, Stütz- und Förderkurse
+1
+Lernende, die während der Dauer der beruflichen Grundbildung Sprachaufenthalte sowie Stütz- und Förderkurse absolvieren, können dafür
+höchstens 20 Arbeitstage pro Lehrverhältnis beanspruchen.
+2
+Entsprechende Gesuche werden von den Vorgesetzten bewilligt, wenn:
+a)
+der Sprachaufenthalt, der Stütz- oder der Förderkurs den Berufsschulunterricht sowie die überbetrieblichen Kurse nicht tangiert;
+b)
+der Sprachaufenthalt einen Sprachunterricht beinhaltet und einer
+Sprache dient, welche Prüfungsfach ist.
+§ 8
 
-###### § 4 13. Monatslohn
+Beiträge an Sprachaufenthalte, Stütz- und Förderkurse; Gesuchsverfahren
+1
+Lernende erhalten einen Beitrag an die Kosten für Sprachaufenthalte und
+den Besuch von Stütz- und Förderkursen.
+2
+Der Arbeitgeber trägt einen Viertel der Kosten für Sprachaufenthalte,
+Stütz- und Förderkurse, insgesamt jedoch höchstens 1000 Franken pro
+Lehrverhältnis.
+3
+Der Beitrag wird nur ausgerichtet, wenn ein Nachweis über den regelmässigen Kursbesuch erbracht wird.
 
-<sup>1</sup> Die Lernenden der Kategorien A - K erhalten einen 13. Monatslohn.
+2
 
-<sup>2</sup> Er wird zusammen mit dem Dezemberlohn ausbezahlt.
+126.371.2
+4
 
-<sup>3</sup> Im 1. Lehrjahr, im Lehrabschlussjahr und bei vorzeitigem Austritt wird er anteilsmässig mit dem letzten Monatslohn ausbezahlt.
+Das Personalamt beziehungsweise die Solothurner Spitäler AG regelt die
+Einzelheiten des Gesuchsverfahrens und der Abrechnung.
 
-###### § 5 Leistungsbonus
+§ 9
+Ferien
+1
+Die Lernenden haben für die gesamte Dauer ihres Lehrverhältnisses Anspruch auf 25 Ferientage pro Lehrjahr.
+§ 10
+Lohnfortzahlung bei Krankheit und Unfall
+Lernende haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2
+Anspruch auf den vollen Lohn:
+a)
+im 1. Lehrjahr für die Dauer von drei Monaten;
+b)
+im 2. Lehrjahr für die Dauer von sechs Monaten;
+c)
+ab dem 3. Lehrjahr für die Dauer von zwölf Monaten.
+2
+Die Lohnfortzahlungspflicht nach Absatz 1 erlischt in jedem Fall am Ende
+des Lehrverhältnisses.
+1
 
-<sup>1</sup> In Anlehnung an die individuelle Mitarbeiter- und Mitarbeiterinnenbeurteilung kann den Lernenden der Kategorien A - K ein Leistungsbonus ausbezahlt werden.
+§ 11
+Mutterschaftsurlaub
+Lernende haben folgenden Anspruch auf bezahlten Mutterschaftsurlaub:
+a)
+im 1. und 2. Lehrjahr für die Dauer von 14 Wochen;
+b)
+ab dem 3. Lehrjahr für die Dauer von 16 Wochen.
 
-###### § 6\* …
+1
 
-###### § 7 Prämien für gute Lehrabschlüsse
+§ 12
+Übergangsbestimmung
+Vor dem Inkrafttreten dieser Verordnung abgeschlossene Lehrverhältnisse werden nach den Bestimmungen der Verordnung über die Lernenden
+vom 9. Dezember 20131) zu Ende geführt.
+1
 
-<sup>1</sup> Die Lernenden aller Kategorien erhalten für gute Leistungen beim Lehrabschluss folgende Prämien:
+RRB Nr. 2017/516 vom 21. März 2017.
+Die Einspruchsfrist ist am 22. Mai 2017 unbenutzt abgelaufen.
+Inkrafttreten am 1. Juni 2017.
+Publiziert im Amtsblatt vom 26. Mai 2017.
 
-| Für Gesamtabschlussnote | Prämie in Franken |
-|---|---|
-| 5.0 und 5.1 | 200 |
-| 5.2 und 5.3 | 300 |
-| 5.4 und 5.5 | 400 |
-| 5.6 und mehr | 500 |
+1)
 
-<sup>2</sup> Die Prämien gehen zu Lasten der jeweiligen Dienststelle und werden mit dem letzten Monatslohn ausbezahlt.
+BGS 126.371.2.
 
-###### § 8 Sprachaufenthalte, Stütz- und Förderkurse
-
-<sup>1</sup> Lernende, die während der Dauer der beruflichen Grundbildung Sprachaufenthalte sowie Stütz- und Förderkurse absolvieren, können dafür höchstens 20 Arbeitstage pro Lehrverhältnis beanspruchen.
-
-<sup>2</sup> Entsprechende Gesuche werden von den Vorgesetzten bewilligt, wenn:
-
-- a) der Sprachaufenthalt, Stütz- oder Förderkurs den Berufsschulunterricht sowie die überbetrieblichen Kurse nicht tangiert;
-- b) der Sprachaufenthalt einen Sprachunterricht beinhaltet und einer Sprache dient, welche Prüfungsfach ist.
-
-###### § 9 Beiträge an Sprachaufenthalte, Stütz- und Förderunterricht; Gesuchsverfahren
-
-<sup>1</sup> Lernende erhalten einen Beitrag an die Kosten für Sprachaufenthalte und den Besuch von Stütz- und Förderkursen.
-
-<sup>2</sup> Der Arbeitgeber trägt einen Viertel der Kosten für Sprachaufenthalte, Stütz- und Förderkurse, insgesamt jedoch höchstens 1000 Franken pro Lehrverhältnis.
-
-<sup>3</sup> Der Beitrag wird nur ausgerichtet, wenn ein Nachweis über den regelmässigen Kursbesuch erbracht wird.
-
-<sup>4</sup> Das Personalamt beziehungsweise die Solothurner Spitäler AG regelt die Einzelheiten des Gesuchsverfahrens und der Abrechnung.
-
-###### § 10 Ferien
-
-<sup>1</sup> Die Lernenden der Kategorien A - K haben für die gesamte Dauer ihres Lehrverhältnisses Anspruch auf 25 Ferientage pro Lehrjahr.
-
-###### § 11\* Lohnfortzahlung bei Krankheit und Unfall
-
-<sup>1</sup> Lernende haben bei Krankheit und Unfall unter Vorbehalt von Absatz 2 Anspruch auf den vollen Lohn:
-
-- a) für die Dauer von drei Monaten im 1. Lehrjahr;
-- b) für die Dauer von sechs Monaten im 2. Lehrjahr;
-- c) für die Dauer von zwölf Monaten ab dem 3. Lehrjahr.
-
-<sup>2</sup> Die Lohnfortzahlungspflicht nach Absatz 1 erlischt in jedem Fall am Ende des Lehrverhältnisses.
-
-###### § 12\* Mutterschaftsurlaub
-
-<sup>1</sup> Lernende haben folgenden Anspruch auf bezahlten Mutterschaftsurlaub:
-
-- a) 14 Wochen im 1. und 2. Lehrjahr;
-- b) 16 Wochen ab dem 3. Lehrjahr.
-
-<sup>2</sup> Der Anspruch auf bezahlten Mutterschaftsurlaub erlischt in jedem Fall am Ende des Lehrverhältnisses.
-
-RRB Nr. 2013/2284 vom 9. Dezember 2013.
-
-Die Einspruchsfrist ist am 7. Februar 2014 unbenutzt abgelaufen.
-
-Inkrafttreten am 1. August 2014.
-
-Publiziert im Amtsblatt vom 14. Februar 2014.
-
-GS 2013, 58
-
-# \* Änderungstabelle - Nach Beschluss
-
-| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| 09.12.2013 | 01.08.2014 | Erlass | Erstfassung | GS 2013, 58 |
-| 26.05.2015 | 01.08.2015 | § 6 | aufgehoben | GS 2015, 21 |
-| 26.05.2015 | 01.08.2015 | § 11 | eingefügt | GS 2015, 21 |
-| 26.05.2015 | 01.08.2015 | § 12 | eingefügt | GS 2015, 21 |
-
-# \* Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 09.12.2013 | 01.08.2014 | Erstfassung | GS 2013, 58 |
-| § 6 | 26.05.2015 | 01.08.2015 | aufgehoben | GS 2015, 21 |
-| § 11 | 26.05.2015 | 01.08.2015 | eingefügt | GS 2015, 21 |
-| § 12 | 26.05.2015 | 01.08.2015 | eingefügt | GS 2015, 21 |
-
-[^1]: BGS 111.1.
-[^2]: BGS 126.1.
-[^3]: SR 220.
-[^4]: SR 822.115.
+3
