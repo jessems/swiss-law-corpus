@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/91128/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/91132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Ausbildung an
 den Fachmittelschulen der Thurgauischen Kantonsschulen
-vom 25. Januar 2005 (Stand 1. August 2016)
+vom 25. Januar 2005 (Stand 1. Juni 2017)
 
 1. Unterricht
 § 1
@@ -378,6 +378,12 @@ Note der zweiten Prüfung.
 2
 
 4a. Erwerb der Fachmatura Pädagogik *
+§ 31bis * Zulassung
+1 Die Zulassung zur Fachmatura Pädagogik ist auf eine Klasse beschränkt.
+2 Massgebend für die Zulassung ist die Platzierung auf der Rangliste aufgrund des
+Notenschnittes des Zeugnisses vom 5. Semester.
+3 Nicht aufgenommene Schülerinnen und Schüler werden in einer Warteliste nach
+Rangierung geführt. Wird ein Platz frei, wird der oder die erste auf der Liste aufge nommen.
 § 31a * Vorausgesetzte Leistungen
 1 Nach Erwerb des Fachmittelschulausweises Gesundheit/Pädagogik sind folgende
 Leistungen zu erbringen:
@@ -415,14 +421,6 @@ Geistes- und Sozialwissenschaften
 3
 2 Zusätzlich zum Präsenzunterricht gemäss Absatz 1 sind im gleichen Umfang Leistungen für die Vor- und Nachbereitung des Unterrichtes sowie für die Arbeit an
 Selbstlernaufträgen zu erbringen.
-§ 31c *
-Fachmaturaarbeit
-1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
-2 Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
-Nachbesserung möglich.
-3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
-Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
-zu 1/3 gewichtet.
 
 8
 
@@ -430,6 +428,17 @@ RRV Ausbildung an den Fachmittelschulen
 
 413.253
 
+§ 31c *
+Fachmaturaarbeit
+1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
+2 Bei einer ungenügenden Bewertung der schriftlichen Arbeit ist eine einmalige
+Nachbesserung möglich. Bei einer Nachbesserung der Arbeit kann höchstens die
+Note 4 erzielt werden. *
+3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
+Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
+zu 1/3 gewichtet.
+4 Sollte die Fachmaturaarbeit aufgrund der Präsentation ungenügend werden, kann
+diese vor den Prüfungen noch einmal präsentiert werden. Bei einer erneuten Präsentation kann höchstens die Note 4 erzielt werden. *
 § 31d * Zulassung zur Prüfung
 1 Für eine Zulassung zur Prüfung muss die Note für die Fachmaturaarbeit mindestens 4 betragen.
 2 Wer aufgrund einer ungenügenden Note für die Fachmaturaarbeit nicht zur Prüfung
@@ -476,12 +485,6 @@ Englisch
 120 Minuten
 2 Die mündlichen Prüfungen dauern in jedem Fach pro Schülerin oder Schüler eine
 Viertelstunde.
-§ 31g * Bewertung der Prüfungsfächer
-1 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen, die gleichgewichtig berücksichtigt werden, zusammen. Sie werden auf ganze oder halbe Noten gerundet.
-2 Ein anerkanntes extern erworbenes Sprachzertifikat Englisch dispensiert nicht von
-der Prüfung. Für die Note im Zeugnis wird es berücksichtigt. Für die Ermittlung der
-Note gelten die Empfehlungen der Eidgenössischen Berufsmaturitätskommission. Es
-zählt die bessere Note.
 
 9
 
@@ -489,6 +492,12 @@ zählt die bessere Note.
 
 RRV Ausbildung an den Fachmittelschulen
 
+§ 31g * Bewertung der Prüfungsfächer
+1 Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen, die gleichgewichtig berücksichtigt werden, zusammen. Sie werden auf ganze oder halbe Noten gerundet.
+2 Ein anerkanntes extern erworbenes Sprachzertifikat Englisch dispensiert nicht von
+der Prüfung. Für die Note im Zeugnis wird es berücksichtigt. Für die Ermittlung der
+Note gelten die Empfehlungen der Eidgenössischen Berufsmaturitätskommission. Es
+zählt die bessere Note.
 § 31h * Bestehen der Prüfung
 1 Die Prüfung ist bestanden, wenn
 1.
@@ -502,7 +511,7 @@ nicht mehr als 1 beträgt.
 Wiederholung der Prüfung
 1 Wer die Prüfung nicht bestanden hat, kann die Prüfung einmal wiederholen. Es
 müssen alle Fächer erneut abgelegt werden, in denen keine genügende Note erreicht
-wurde.
+wurde. Das Fachmaturajahr kann nicht wiederholt werden. *
 2 Die Termine für die Wiederholung der Prüfung legt die Schulleitung fest.
 § 31j *
 Fachmaturazeugnis
@@ -518,13 +527,6 @@ Vorausgesetzte Leistungen *
 Nachweis von mindestens 40 Wochen Arbeitspraxis, davon mindestens 24
 Wochen in einem Betrieb des Sozialwesens;
 2. * Abfassen und Präsentieren einer Fachmaturaarbeit mit Bezug zum Praktikum.
-§ 33 *
-Bewertung der Fachmaturaarbeit
-1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
-2 Die Expertin oder der Experte ist in der Regel die Betreuungsperson des Praktikumsbetriebs.
-3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
-Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
-zu 1/3 gewichtet.
 
 10
 
@@ -532,6 +534,13 @@ RRV Ausbildung an den Fachmittelschulen
 
 413.253
 
+§ 33 *
+Bewertung der Fachmaturaarbeit
+1 Die Fachmaturaarbeit mit Bezug zum Praktikum wird von der betreuenden Lehrperson unter Beizug einer Expertin oder eines Experten bewertet.
+2 Die Expertin oder der Experte ist in der Regel die Betreuungsperson des Praktikumsbetriebs.
+3 Die Note für die Fachmaturaarbeit setzt sich aus einer Note für die schriftliche
+Arbeit und einer Note für die Präsentation zusammen. Erstere wird zu 2/3, letztere
+zu 1/3 gewichtet.
 § 34 *
 Bestehen des Praktikums
 1 Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
@@ -551,6 +560,12 @@ das erfolgreiche Absolvieren des Praktikums sowie das Thema und die Beurteilung
 der Fachmaturaarbeit.
 2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
+11
+
+413.253
+
+RRV Ausbildung an den Fachmittelschulen
+
 6. Erwerb der Fachmatura Kommunikation und Information *
 § 38 *
 
@@ -565,16 +580,9 @@ Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, S
 3.
 Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
 den zwei für die Sprachzertifikate gewählten Sprachgebieten;
-
-11
-
-413.253
 4.
-
-RRV Ausbildung an den Fachmittelschulen
-
-abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem angestrebten Studienbereich zu wählen. Die Arbeit ist in deutsch zu verfassen.
-
+abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem
+angestrebten Studienbereich zu wählen. Die Arbeit ist in deutsch zu verfassen.
 § 39 *
 Studienrichtung Übersetzen
 1 Nach Erwerb des Fachmittelschulausweises Kommunikation und Information sind
@@ -585,8 +593,8 @@ Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, S
 Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
 den zwei für die Sprachzertifikate gewählten Sprachgebieten;
 3.
-abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch,
-englisch, spanisch oder italienisch verfasst werden.
+abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem
+angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch, englisch, spanisch oder italienisch verfasst werden.
 § 40 *
 Studienrichtung Tourismus
 1 Nach Erwerb des Fachmittelschulausweises Kommunikation und Information sind
@@ -598,9 +606,18 @@ Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, S
 3.
 Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
 den zwei für die Sprachzertifikate gewählten Sprachgebieten;
+
+12
+
+RRV Ausbildung an den Fachmittelschulen
+
 4.
-abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch,
-englisch, spanisch oder italienisch verfasst werden.
+
+413.253
+
+abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem
+angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch, englisch, spanisch oder italienisch verfasst werden.
+
 § 41 *
 Bewertung der Fachmaturaarbeit
 1 Die Fachmaturaarbeit wird von der betreuenden Lehrperson bewertet.
@@ -611,17 +628,11 @@ zu 1/3 gewichtet.
 Bestehen des Praktikums
 1 Der Praktikumsbetrieb entscheidet über das Bestehen oder das Nichtbestehen des
 Praktikums. Das Nichtbestehen muss schriftlich begründet werden.
-
-12
-
-RRV Ausbildung an den Fachmittelschulen
-
-413.253
-
 § 43 *
 Bestehen der Fachmatura
 1 Das Fachmaturazeugnis Kommunikation und Information wird abgegeben, wenn
-das Praktikum – sofern verlangt – bestanden wurde, die Bewertung der Fachmaturaarbeit genügend ist und die weiteren Nachweise gemäss den §§ 38 bis 40 für die angestrebte Studienrichtung erbracht worden sind.
+das Praktikum – sofern verlangt – bestanden wurde, die Bewertung der Fachmaturaarbeit genügend ist und die weiteren Nachweise gemäss den §§ 38 bis 40 für die
+angestrebte Studienrichtung erbracht worden sind.
 § 44 *
 Wiederholung der Fachmatura
 1 Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum – sofern verlangt – nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen.
@@ -637,6 +648,12 @@ Beurteilung der Fachmaturaarbeit, die Studienrichtung und die gemäss den §§ 3
 40 verlangten Nachweise.
 2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
 
+13
+
+413.253
+
+RRV Ausbildung an den Fachmittelschulen
+
 7. Übergangs- und Schlussbestimmungen *
 § 46 *
 Übergangsbestimmung
@@ -649,7 +666,7 @@ Kantonsschulen vom 25. Januar 2005 in der Fassung vom 27. Mai 2008 durchgeführt
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-13
+14
 
 413.253
 
@@ -700,8 +717,6 @@ Titel 4.
 § 25 Abs. 1
 § 25 Abs. 1
 § 25 Abs. 1, 1.
-
-14
 
 Beschluss
 25.01.2005
@@ -883,10 +898,9 @@ ABl. 4/2005
 19/2016
 19/2016
 
+15
+
 413.253
-
-RRV Ausbildung an den Fachmittelschulen
-
 Element
 § 25 Abs. 1, 2.
 § 25 Abs. 1, 3.
@@ -916,23 +930,27 @@ Element
 § 30 Abs. 2
 § 31
 Titel 4a.
+§ 31bis
 § 31a
 § 31b
 § 31c
+§ 31c Abs. 2
+§ 31c Abs. 4
 § 31d
 § 31e
 § 31f
 § 31g
 § 31h
 § 31i
+§ 31i Abs. 1
 § 31j
 Titel 5.
 § 32
 § 32
-§ 32 Abs. 1, 2.
-§ 33
-§ 34
-§ 35
+
+16
+
+RRV Ausbildung an den Fachmittelschulen
 
 Beschluss
 03.05.2016
@@ -963,23 +981,23 @@ Beschluss
 03.05.2016
 14.12.2010
 03.05.2016
+02.05.2017
+03.05.2016
+03.05.2016
+03.05.2016
+02.05.2017
+02.05.2017
 03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
 03.05.2016
-03.05.2016
-03.05.2016
-03.05.2016
+02.05.2017
 03.05.2016
 14.12.2010
 14.12.2010
 03.05.2016
-03.05.2016
-14.12.2010
-14.12.2010
-14.12.2010
 
 Inkrafttreten
 01.08.2016
@@ -1010,23 +1028,23 @@ Inkrafttreten
 01.08.2016
 01.01.2011
 01.08.2016
+01.06.2017
+01.08.2016
+01.08.2016
+01.08.2016
+01.06.2017
+01.06.2017
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
+01.06.2017
 01.08.2016
 01.01.2011
 01.01.2011
 01.08.2016
-01.08.2016
-01.01.2011
-01.01.2011
-01.01.2011
 
 Änderung
 geändert
@@ -1061,19 +1079,19 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 
 Amtsblatt
 19/2016
@@ -1104,28 +1122,33 @@ Amtsblatt
 19/2016
 50/2010
 19/2016
+18/2017
+19/2016
+19/2016
+19/2016
+18/2017
+18/2017
 19/2016
 19/2016
 19/2016
 19/2016
 19/2016
 19/2016
-19/2016
-19/2016
-19/2016
+18/2017
 19/2016
 50/2010
 50/2010
 19/2016
-19/2016
-50/2010
-50/2010
-50/2010
-
-15
 
 413.253
+
+RRV Ausbildung an den Fachmittelschulen
+
 Element
+§ 32 Abs. 1, 2.
+§ 33
+§ 34
+§ 35
 § 36
 § 37
 Titel 6.
@@ -1142,11 +1165,11 @@ Titel 7.
 § 47
 Anhang 1
 
-16
-
-RRV Ausbildung an den Fachmittelschulen
-
 Beschluss
+03.05.2016
+14.12.2010
+14.12.2010
+14.12.2010
 14.12.2010
 14.12.2010
 14.12.2010
@@ -1164,6 +1187,10 @@ Beschluss
 03.05.2016
 
 Inkrafttreten
+01.08.2016
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1181,6 +1208,10 @@ Inkrafttreten
 01.08.2016
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1198,6 +1229,10 @@ eingefügt
 Inhalt geändert
 
 Amtsblatt
+19/2016
+50/2010
+50/2010
+50/2010
 50/2010
 50/2010
 50/2010
@@ -1213,6 +1248,8 @@ Amtsblatt
 50/2010
 50/2010
 19/2016
+
+17
 
 413.253
 
