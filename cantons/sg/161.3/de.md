@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "161.3"
 title: "Gesetz über die disziplinarische Verantwortlichkeit der Behördemitglieder, Beamten und öffentlichen Angestellten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/73101/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/73103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14459"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über die disziplinarische Verantwortlichkeit der
 Behördemitglieder, Beamten und öffentlichen Angestellten
 (Disziplinargesetz)
-vom 28. März 1974 (Stand 1. Januar 2013)
+vom 28. März 1974 (Stand 1. Juni 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 29. August 19721 Kenntnis genommen und
@@ -37,7 +37,7 @@ gewählten Mitglieder der Gerichte und anderer Justizbehörden;
 c) von Mitarbeiterinnen und Mitarbeitern des Kantons, soweit die besondere
 Gesetzgebung für diese anstelle der personalrechtlichen Massnahmen nach
 dem Personalgesetz vom 25. Januar 20113 die disziplinarische Verantwortlichkeit vorsieht;
-d) der Mitglieder der obersten Leitungsorgane von selbständigen öffentlich-rechtlichen Anstalten und Körperschaften. Vorbehalten bleiben besondere gesetzliche Bestimmungen und zwischenstaatliche Vereinbarungen;
+d) der Mitglieder der obersten Leitungsorgane von selbständigen öffentlichrechtlichen Anstalten und Körperschaften. Vorbehalten bleiben besondere gesetzliche Bestimmungen und zwischenstaatliche Vereinbarungen;
 e) der vom Volk gewählten Behördemitglieder der Gemeinden;
 1
 
@@ -220,8 +220,9 @@ Zuständigkeit zum Erlass von Disziplinarmassnahmen
 Zum Erlass von Disziplinarmassnahmen ist die Disziplinarbehörde zuständig.
 
 Disziplinarbehörde ist:
-a) der Kantonsrat für die Mitglieder der Regierung, des Kantonsgerichtes, des
-Verwaltungsgerichtes, der Anklagekammer und den Staatssekretär;
+a)* der Kantonsrat für die Mitglieder der Regierung, des Kantonsgerichtes, des
+Verwaltungsgerichtes, des Versicherungsgerichtes, der Anklagekammer und
+den Staatssekretär;
 b) die Regierung:
 1. für die vom Volk oder Kantonsrat gewählten Behördemitglieder des
 Kantons und der Gemeinden;
@@ -238,8 +239,7 @@ Art. 97 ff. des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0
 c)
 
 das Kantonsgericht für die vom Volk, Kantonsrat, Kantonsgericht oder von einem Kreisgericht gewählten Mitglieder der Gerichte und anderer Justizbehörden. Es entscheidet eine Disziplinarkammer von fünf Mitgliedern;
-d) das Verwaltungsgericht für die Mitglieder der Verwaltungsrekurskommission
-und des Versicherungsgerichtes;
+d)* das Verwaltungsgericht für die Mitglieder der Verwaltungsrekurskommission;
 e) die Anklagekammer für die Erste Staatsanwältin oder den Ersten Staatsanwalt,
 die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte sowie die
 Leitende Jugendanwältin oder den Leitenden Jugendanwalt;
@@ -447,12 +447,16 @@ Art. 1
 Art. 2
 Art. 3
 Art. 12
+Art. 12, Abs. 2, a)
+Art. 12, Abs. 2, d)
 Art. 13
 Art. 17
 Art. 23
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -469,6 +473,8 @@ nGS-Fundstelle
 47–31
 47–31
 47–31
+2017-032
+2017-032
 47–31
 47–31
 44–52
@@ -480,6 +486,8 @@ Erlassdatum
 25.01.2011
 25.01.2011
 25.01.2011
+31.01.2017
+31.01.2017
 25.01.2011
 25.01.2011
 01.06.2008
@@ -491,6 +499,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2017
+01.06.2017
 keine Angabe
 keine Angabe
 01.01.2011
@@ -505,6 +515,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
 16–53
@@ -516,6 +528,8 @@ nGS-Fundstelle
 47–31
 47–31
 47–149
+2017-032
+2017-032
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -528,6 +542,8 @@ Erlassdatum
 25.01.2011
 25.01.2011
 24.04.2012
+31.01.2017
+31.01.2017
 
 8
 
@@ -541,6 +557,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+01.06.2017
+01.06.2017
 
 Bestimmung
 Erlass
@@ -552,3 +570,5 @@ Art. 12
 Art. 13
 Art. 17
 Art. 1
+Art. 12, Abs. 2, a)
+Art. 12, Abs. 2, d)
