@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.330"
 title: "Kantonale Steinwildverordnung"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/42578/rm"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/245120/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8013"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.330
 
 Ordinaziun chantunala davart ils capricorns (OCapr)
-dals 27-03-2007 (versiun dals 01-01-2010)
+dals 27-03-2007 (versiun dals 01-06-2017)
 
 sa basond sin l'art. 21c e sin l'art. 38 da la lescha chantunala da chatscha dals 4 da
 zercladur 19891)
@@ -48,8 +48,8 @@ L'uffizi da chatscha e pestga relevescha ils effectivs en las singulas colonias,
 plans da prelevaziun, exequescha las controllas davart ils capricorns sajettads e fa las
 indicaziuns necessarias a las autoritads federalas cumpetentas.
 2
-Il departament da construcziun, traffic e selvicultura suttametta ils plans da
-prelevaziun a la confederaziun per l'approvaziun.
+Il Departament d'infrastructura, energia e mobilitad suttametta ils plans da
+prelevaziun a la Confederaziun per l'approvaziun.
 Art. 3
 Donaziun e vendita da capricorns
 1
@@ -149,9 +149,9 @@ curs introductiv. Plinavant sto vegnir inoltrà il formular cun la conferma sutt
 persunalmain che:
 a)
 i na dat nagins motivs da refusaziun tenor l'artitgel 7 da la lescha chantunala
-da chatscha1);
-b)
-l'arma da chatscha auta ch'è previsa è vegnida regulada persunalmain.
+da chatscha2);
+b) * l'arma da chatscha auta ch'è previsa per duvrar è vegnida regulada
+persunalmain e che l'obligaziun da tir per la chatscha è vegnida ademplida.
 Art. 10
 Controlla da las indicaziuns
 1
@@ -173,7 +173,7 @@ obligads da frequentar il curs introductiv.
 2
 La participaziun al curs vegn confermada en scrit da l'uffizi da chatscha e pestga.
 
-1)
+2)
 
 DG 740.000
 
@@ -183,11 +183,10 @@ DG 740.000
 Art. 12
 Temps da chatscha
 1
-La chatscha da capricorns ha lieu il mais d'october. Ella dura per mintga
-chatschadra e per mintga chatschader maximalmain 20 dis.
+La chatscha da capricorns ha lieu dal 1. d'october fin ils 15 da november. Ella dura
+per mintga chatschadra e per mintga chatschader maximalmain 20 dis. *
 2
-A la festa grischuna d'engraziament per la racolta (terza dumengia d'october) èsi
-scumandà d'ir a chatscha.
+…*
 Art. 13
 
 Chatscha da capricorns
@@ -274,13 +273,13 @@ Art. 19
 Aboliziun dal dretg vertent
 1
 L'ordinaziun chantunala davart la regulaziun dals effectivs da capricorns (OCRC)
-dals 21 da zercladur 19941) vegn abolida.
+dals 21 da zercladur 19943) vegn abolida.
 Art. 20
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il 1. da zercladur 2007.
 
-1)
+3)
 
 CUL 1994, 3075 e midadas CUL 1996, 3780, CUL 1998, 4291 e CUL 2003, 3954
 
@@ -293,6 +292,9 @@ Conclus
 27-03-2007
 17-11-2009
 17-11-2009
+28-02-2017
+28-02-2017
+28-02-2017
 
 6
 
@@ -300,19 +302,30 @@ Entrada en vigur
 01-06-2007
 01-01-2010
 01-01-2010
+01-06-2017
+01-06-2017
+01-06-2017
 
 Element
 relasch
 Art. 6 al. 1
 Art. 8
+Art. 9 al. 1, b)
+Art. 12 al. 1
+Art. 12 al. 2
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
+midada
+midada
+aboliziun
 
 Publicaziun en la CUL
--
+2017-006
+2017-006
+2017-006
 
 740.330
 
@@ -321,23 +334,37 @@ Element
 relasch
 Art. 6 al. 1
 Art. 8
+Art. 9 al. 1, b)
+Art. 12 al. 1
+Art. 12 al. 2
 
 Conclus
 27-03-2007
 17-11-2009
 17-11-2009
+28-02-2017
+28-02-2017
+28-02-2017
 
 Entrada en vigur
 01-06-2007
 01-01-2010
 01-01-2010
+01-06-2017
+01-06-2017
+01-06-2017
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
+midada
+midada
+aboliziun
 
 Publicaziun en la CUL
--
+2017-006
+2017-006
+2017-006
 
 7
