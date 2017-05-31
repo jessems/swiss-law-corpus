@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2016-11-17"
-source: "https://www.lexfind.ch/tolv/33017/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/33018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch-Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 17. November 2016)
+Vom 24. Januar 1991 (Stand 1. Juni 2017)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -293,7 +293,7 @@ Form
 
 1
 
-Die Taufe erfolgt in der Regel nach der «Liturgie der evangelisch-reformierten Kirchen der deutschsprachigen Schweiz». *
+Die Taufe erfolgt in der Regel nach der «Liturgie der evangelisch-reformier ten Kirchen der deutschsprachigen Schweiz». *
 Art. 27
 
 Eltern und Paten
@@ -598,7 +598,7 @@ Ort
 Grundsätzlich findet die Abdankung bei Erdbestattung und Kremation am
 letzten gesetzlichen Wohnsitz von Verstorbenen statt.
 2
-Eine Abweichung von dieser Regel kann in Verständigung mit dem zuständigen Amt der politischen Gemeinde und dem Pfarramt erfolgen. *
+Eine Abweichung von dieser Regel kann in Verständigung mit dem zustän digen Amt der politischen Gemeinde und dem Pfarramt erfolgen. *
 3
 Für eine Beisetzung der Urne ausserhalb des Abdankungstermins kann die
 Pfarrperson herangezogen werden.
@@ -1186,7 +1186,8 @@ Zusammenlegung von Kirchgemeinden
 
 1
 
-Wenn zwei oder mehrere Kirchgemeinden die Zusammenlegung anstreben, nehmen die entsprechenden Kirchenräte die nötigen Abklärungen vor.
+Wenn zwei oder mehrere Kirchgemeinden die Zusammenlegung anstreben,
+nehmen die entsprechenden Kirchenräte die nötigen Abklärungen vor.
 2
 Über die Zusammenlegung entscheiden die beteiligten Kirchgemeinden.
 3
@@ -1745,8 +1746,7 @@ c. * Sozialdiakon und -diakonin;
 d. * Fachlehrpersonen für den kirchlichen Religionsunterricht;
 e.
 Sozialarbeiter und Sozialarbeiterin;
-f.
-Organist und Organistin;
+f. * Kirchenmusiker und Kirchenmusikerinnen;
 g. * Sigrist und Sigristin;
 h. * andere, z. B. Jugendarbeiter und Jugendarbeiterin.
 Art. 152
@@ -1945,7 +1945,7 @@ Sie können in ihren Aufgaben durch speziell geeignete Gemeindeglieder
 entlastet werden.
 3
 Sie haben über ihre Ferienwochen hinaus Anrecht auf vier freie Sonntage
-pro Jahr, wobei die Entschädigung für die Stellvertretung von der Kirchgemeinde übernommen wird.
+pro Jahr, wobei die Entschädigung für die Stellvertretung von der Kirchge meinde übernommen wird.
 4
 …… *
 Art. 166
@@ -2057,8 +2057,7 @@ kantonalen Kirchenrat zur Stellungnahme zuzustellen.
 Grundlage des Vorsorgeschutzes bilden die Statuten und das Reglement
 der Pensionskasse PERKOS und die ergänzenden Verordnungen der Synode.
 4
-Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung
-gestellten Amtswohnung Wohnsitz zu nehmen.
+Pfarrpersonen sind verpflichtet, in der von der Gemeinde zur Verfügung gestellten Amtswohnung Wohnsitz zu nehmen.
 Art. 174
 
 Rücktritt
@@ -2203,10 +2202,10 @@ In Bezug auf die Nebenbeschäftigungen gilt Artikel 164 dieser Kirchenordnung si
 Art. 187
 1
 
-Orgeldienst
+Kirchenmusik *
 
-Für den Orgeldienst wählt jede Kirchgemeinde einen Organisten oder eine
-Organistin. Der Orgeldienst kann auch aufgeteilt werden.
+Für die Kirchenmusik stellt jede Kirchgemeinde eine qualifizierte Person
+an. Die Anstellung kann auch aufgeteilt werden. *
 
 36
 
@@ -2217,23 +2216,26 @@ Auftrag
 
 1
 
-Der Organist oder die Organistin ist für die Pflege des Gemeindegesangs
-und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In Zusammenarbeit mit Pfarramt und Kirchenrat fördern sie musikalische Veranstaltungen in der Kirchgemeinde.
+Der Kirchenmusiker oder die Kirchenmusikerin ist für die Musik, den
+Gemeindegesang und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In Zusammenarbeit mit Pfarramt und Kirchenrat werden die musikalischen Veranstaltungen in der Kirchgemeinde gefördert. *
 Art. 189
 
-Chor- und Kantoreileitung
+Pflichtenheft, Besoldung und Pensionskasse *
 
 1
 
-Die Kirchgemeinden können zur Betreuung kirchenmusikalischer Aufgaben
-ein Amt für die Chorleitung oder die Kantorei schaffen und es allenfalls mit
-dem Amt des Organisten oder der Organistin verbinden.
+Die Kirchgemeinde erstellt für die vom Kirchenmusiker gewünschten
+Dienste ein detailliertes Pflichtenheft. Daraus leiten sich die Stellenprozente
+und die Besoldung ab. *
+2
+Die Synode ordnet die Besoldungsfragen in einer besonderen Verordnung. *
+3
+Wenn möglich sollen diese Angestellten der Pensionskasse PERKOS angeschlossen werden. *
 Art. 189a * Weiterbildung
 1
 
-Organistinnen und Organisten wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem
-100-Prozent-Pensum beträgt diese eine Woche bzw. fünf ganze oder zehn
-halbe Tage pro Jahr. Vor oder Nachmittagskurse gelten als halbe Tage.
+Kirchenmusikern wird empfohlen, sich regelmässig weiterzubilden. Sie haben Anrecht auf sogenannte kurze Weiterbildung. Bei einem 100-ProzentPensum beträgt diese eine Woche, bzw. fünf ganze oder zehn halbe Tage
+pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage. *
 2
 Einzelheiten regelt der Kirchenrat im Arbeitsvertrag. *
 1.7.6. Sigristendienst
@@ -2259,6 +2261,10 @@ Pflichtenheft
 
 Im Übrigen werden ihre Aufgaben durch ein vom Kirchenrat aufgestelltes
 Pflichtenheft geregelt.
+
+37
+
+IV A/21/1
 Art. 192 * Weiterbildung
 1
 
@@ -2266,10 +2272,6 @@ Sigristinnen und Sigristen wird empfohlen, sich regelmässig weiterzubilden. Sie
 Tage pro Jahr. Vor- oder Nachmittagskurse gelten als halbe Tage.
 2
 Einzelheiten regelt der Kirchenrat im Arbeitsvertrag. *
-
-37
-
-IV A/21/1
 1.7.7. Andere Dienste
 Art. 193
 
@@ -2313,16 +2315,16 @@ Die Evangelisch-Reformierte Landeskirche bezeugt die Herrschaft Gottes
 über alle Lebensbereiche.
 2
 Sie setzt sich ein für die Erhaltung der Schöpfung.
+38
+
+IV A/21/1
 3
+
 Auf dem Grundsatz der Freiheit und der Gleichberechtigung aller Menschen tritt sie ein für eine Gerechtigkeit, die sich vor allem gegenüber den
 Schwächeren zu bewähren hat.
 4
 Sie engagiert sich für die Erhaltung und Förderung von Frieden und für die
 Verminderung von Gewalt.
-
-38
-
-IV A/21/1
 Art. 196
 
 Wahrnehmung der Verantwortung
@@ -2372,10 +2374,10 @@ Sie unterstützt die ökumenischen Bestrebungen auf schweizerischer Ebene.
 4
 Sie bemüht sich um aktive Beziehungen zur evangelischen Allianz.
 5
-Sie bemüht sich um den Dialog mit Menschen, die dem traditionellen Angebot der Kirche kritisch gegenüberstehen und mit heutigen Glaubensaussagen und Frömmigkeitsformen Mühe bekunden.
+Sie bemüht sich um den Dialog mit Menschen, die dem traditionellen
+Angebot der Kirche kritisch gegenüberstehen und mit heutigen Glaubensaussagen und Frömmigkeitsformen Mühe bekunden.
 6
 Sie erwartet von allen Verantwortlichen der Kirche eine offene und toleran te Haltung in Glaubensfragen.
-
 39
 
 IV A/21/1
@@ -2632,7 +2634,7 @@ Der kantonale Kirchenrat ist die leitende und vollziehende Behörde der
 Evangelisch-Reformierten Landeskirche.
 2
 Er führt die Verwaltung der Landeskirche. Zu seinen Aufgaben gehört es,
-das kirchliche Handeln zu planen und zu koordinieren, Initiativen zu ergreifen sowie die Landeskirche nach innen und aussen zu vertreten.
+das kirchliche Handeln zu planen und zu koordinieren, Initiativen zu ergrei fen sowie die Landeskirche nach innen und aussen zu vertreten.
 3
 Dem kantonalen Kirchenrat obliegen insbesondere:
 a.
@@ -5129,6 +5131,96 @@ geändert
 
 SBE 2017 02
 
+01.06.2017
+
+01.06.2017
+
+Art. 151 Abs. 1, f.
+
+geändert
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 187
+
+Sachüberschrift geänd.
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 187 Abs. 1
+
+geändert
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 188 Abs. 1
+
+geändert
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 189
+
+Sachüberschrift geänd.
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 189 Abs. 1
+
+geändert
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 189 Abs. 2
+
+eingefügt
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 189 Abs. 3
+
+eingefügt
+
+SBE 2018 02
+
+01.06.2017
+
+01.06.2017
+
+Art. 189a Abs. 1
+
+geändert
+
+SBE 2018 02
+
 55
 
 IV A/21/1
@@ -6060,6 +6152,16 @@ geändert
 
 SBE 2017 02
 
+Art. 151 Abs. 1, f.
+
+01.06.2017
+
+01.06.2017
+
+geändert
+
+SBE 2018 02
+
 Art. 151 Abs. 1, g.
 
 17.11.2016
@@ -6350,16 +6452,6 @@ totalrevidiert
 
 -
 
-Art. 175 Abs. 2
-
-11.11.2004
-
-11.11.2004
-
-geändert
-
--
-
 58
 
 IV A/21/1
@@ -6372,6 +6464,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 175 Abs. 2
+
+11.11.2004
+
+11.11.2004
+
+geändert
+
+-
 
 Art. 176
 
@@ -6583,6 +6685,76 @@ geändert
 
 SBE 2017 02
 
+Art. 187
+
+01.06.2017
+
+01.06.2017
+
+Sachüberschrift geänd.
+
+SBE 2018 02
+
+Art. 187 Abs. 1
+
+01.06.2017
+
+01.06.2017
+
+geändert
+
+SBE 2018 02
+
+Art. 188 Abs. 1
+
+01.06.2017
+
+01.06.2017
+
+geändert
+
+SBE 2018 02
+
+Art. 189
+
+01.06.2017
+
+01.06.2017
+
+Sachüberschrift geänd.
+
+SBE 2018 02
+
+Art. 189 Abs. 1
+
+01.06.2017
+
+01.06.2017
+
+geändert
+
+SBE 2018 02
+
+Art. 189 Abs. 2
+
+01.06.2017
+
+01.06.2017
+
+eingefügt
+
+SBE 2018 02
+
+Art. 189 Abs. 3
+
+01.06.2017
+
+01.06.2017
+
+eingefügt
+
+SBE 2018 02
+
 Art. 189a
 
 15.11.2001
@@ -6592,6 +6764,16 @@ Art. 189a
 eingefügt
 
 -
+
+Art. 189a Abs. 1
+
+01.06.2017
+
+01.06.2017
+
+geändert
+
+SBE 2018 02
 
 Art. 189a Abs. 2
 
@@ -6693,6 +6875,19 @@ eingefügt
 
 SBE 2017 02
 
+59
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 200 Abs. 1, 2.
 
 17.11.2016
@@ -6782,19 +6977,6 @@ Art. 200 Abs. 2, 3.
 geändert
 
 SBE 2017 02
-
-59
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 200 Abs. 3
 
@@ -7116,6 +7298,19 @@ eingefügt
 
 -
 
+60
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 217 Abs. 3, e.
 
 24.05.2006
@@ -7205,19 +7400,6 @@ Art. 218a
 eingefügt
 
 -
-
-60
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 218b
 
