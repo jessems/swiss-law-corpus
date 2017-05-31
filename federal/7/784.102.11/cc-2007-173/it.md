@@ -5,16 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2016-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20160613/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20160613-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 784.102.11
 Ordinanza dell’UFCOM
-sulla gestione delle frequenze e sulle concessioni di radiocommunicazione
+sulla gestione delle frequenze e sulle concessioni di
+radiocommunicazione
 (OOGC)1
-del 9 marzo 2007 (Stato 13 giugno 2016)
+del 9 marzo 2007 (Stato 1° giugno 2017)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -122,8 +123,8 @@ radioamatori 1 o 2:
 2
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 mar. 2009 (RU 2009 1089).
-Aggiornata dal n. I dell’O dell’UFCOM del 25 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4131).
+Aggiornata dai n. I delle O dell’UFCOM del 25 nov. 2013 (RU 2013 4131) e del 15 mag.
+2017, in vigore dal 1° giu. 2017 (RU 2017 3203).
 
 Gestione delle frequenze e concessioni di radiocomunicazione.
 O dell’UFCOM
@@ -146,6 +147,7 @@ Potenza massimaa
 1810,000– 1850,000 kHz
 1850,000– 2000,000 kHz
 3500,000– 3800,000 kHz
+5351,500– 5366,500 kHz
 7000,000– 7200,000 kHz
 10100,000– 10150,000 kHz
 14000,000– 14250,000 kHz
@@ -193,6 +195,7 @@ secondariab
 primaria
 secondariab
 secondariab
+secondariab
 primaria
 secondariab
 primaria
@@ -230,6 +233,7 @@ secondariab
 secondariab
 primaria
 
+non ammessa
 non ammessa
 non ammessa
 non ammessa
@@ -273,10 +277,11 @@ secondariab
 primaria
 
 1 W ERPe
-5 W EIRP
+5 W EIRPf
 1000 W
 1000 W
 1000 W
+15 W EIRPf
 1000 W
 1000 W
 1000 W
@@ -338,6 +343,13 @@ b
 c
 d
 e
+f
+
+Attribuzione per i Attribuzione per i collega- Potenza massimaa
+collegamenti
+menti di radioamatori via
+terrestri:
+satellite:
 
 146,000 MHz
 435,000 MHz
@@ -348,14 +360,6 @@ e
 3800,000 kHz
 21450,000 kHz
 29700,000 kHz
-
-Attribuzione per
-i collegamenti
-terrestri:
-
-Attribuzione per i collega- Potenza massimaa
-menti di radioamatori via
-satellite:
 
 primaria
 secondariab
@@ -395,6 +399,7 @@ radiocomunicazioni che possono utilizzarla con priorità.
 Banda di frequenze che può essere utilizzata solo con l’autorizzazione dell’autorità concedente.
 Solo per collegamenti dalla Terra ai satelliti.
 ERP: Effective Radiated Power.
+EIRP: Effective Isotropically Radiated Power.
 
 Art. 7
 
@@ -407,8 +412,7 @@ altro luogo, il concessionario può completare il suo indicativo di chiamata con
 delle seguenti aggiunte:
 Ubicazione
 
-Aggiunta per
-radiotelefonia
+Aggiunta per radiotelefonia
 
 Aggiunta per
 telegrafia Morse
@@ -436,9 +440,7 @@ Altro luogo
 se sono separate dall’indicativo di chiamata con un trattino o una barra.
 3 Se esercita il suo impianto di radiocomunicazione nel Principato del Liechtenstein,
 
-il concessionario titolare di una concessione per radioamatori CEPT o di una con-
-
-5
+il concessionario titolare di una concessione per radioamatori CEPT o di una con5
 
 4
 
@@ -626,6 +628,7 @@ PMR
 RFID
 SNG
 SRR
+SSP
 T-DAB
 TES
 TPC
@@ -647,21 +650,23 @@ Long Range Radar
 Medical Body Area Network System
 Mobile Communications on board Aircraft
 Private Mobile Radio
-Radio Frequency IDentification
+Radio Frequency Identification
 Satellite News Gathering
 Short Range Radar
+Spectrum Scanning Procedure
 Terrestrial Digital Audio Broadcasting
 Transportable Earth Stations
 Transmit Power Control
-Ultra WideBand
+Ultra Wide Band
 
 12
 
 8
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM dell’11 ago. 2015 (RU 2015 2775).
-Aggiornato dal n. I dell’O dell’UFCOM del 23 nov. 2015 (RU 2015 4979) e dal n. II
-dell’O dell’UFCOM del 26 mag. 2016, in vigore dal 13 giu. 2016 (RU 2016 1685).
+Aggiornato dal n. I delle O dell’UFCOM del 23 nov. 2015 (RU 2015 4979), dai n. II delle
+O dell’UFCOM del 26 mag. 2016 (RU 2016 1685) e del 15 mag. 2017, in vigore dal 1°
+giu. 2017 (RU 2017 3203).
 
 784.102.11
 
@@ -1610,7 +1615,9 @@ Ricerca e seguito di animali
 
 161,3125 MHz
 
-2,5 W ERP
+5
+
+W ERP
 
 Impianti di radiocomunicazione per il canale E
 (canale di emergenza)
@@ -1881,7 +1888,7 @@ Dispositivi medici impiantati
 
 –
 
-406,000
+405,900
 
 MHz
 
@@ -1909,7 +1916,7 @@ RIR
 
 –
 
-406,000
+405,900
 
 MHz
 
@@ -2968,8 +2975,7 @@ MHz
 dBm/MHz average EIRP
 dBm/50 MHz peak EIRP
 
-Applicazioni UWB per utilizzo all’interno
-degli edifici
+Applicazioni UWB per utilizzo all’interno degli edifici
 
 1023-02
 
@@ -2992,13 +2998,9 @@ dei veicoli stradali e per ferrovia
 
 1023-03
 
-1785,000
+1785,000 –
 
-–
-
-1804,800
-
-MHz
+1804,800 MHz
 
 20
 
@@ -3008,27 +3010,22 @@ Microfoni senza filo
 
 1009-09
 
-1785,000
+1785,000 –
 
-–
-
-1804,800
-
-MHz
+1804,800 MHz
 
 50
 
 mW EIRP
 
-Microfoni senza filo portati a contatto con il corpo 1009-09
+Microfoni senza filo SSP o portati a contatto
+con il corpo
 
-1795,000
+1009-09
 
-–
+1795,000 –
 
-1800,000
-
-MHz
+1800,000 MHz
 
 20
 
@@ -3036,12 +3033,12 @@ mW EIRP
 
 Impianti audio e multimediali senza filo
 
+1013-18
+
 18
 
 dBm ERP
 dBm/100 kHz ERP
-
-1013-18
 
 784.102.11
 
@@ -4154,8 +4151,8 @@ dBm peak
 dBm peak EIRP
 
 SRR per il rilevamento di frane e valanghe
-(non sottoposto all’obbligo di concessione
-a determinate condizioni)
+(non sottoposto all’obbligo di concessione a
+determinate condizioni)
 
 1108-04
 
@@ -4191,8 +4188,8 @@ dBm peak
 dBm peak EIRP
 
 LRR per il rilevamento di frane e valanghe
-(non sottoposto all’obbligo di concessione
-a determinate condizioni)
+(non sottoposto all’obbligo di concessione a
+determinate condizioni)
 
 1108-03
 
@@ -4248,15 +4245,13 @@ Rilevamento di movimento
 
 –
 
-14,050
+14,300
 
 GHz
 
 –
 
-Gemäss RIR 0806-01
-
-Comunicazioni via satellite: SNG, TES, FSS
+Conformemente alla RIR 0806-01 Comunicazioni via satellite: SNG, TES, FSS
 
 0806-01
 
@@ -4272,7 +4267,7 @@ GHz
 
 dBm EIRP
 
-Radiodeterminazione (GBR)
+Radiodeterminazione al suolo (GBR)
 
 1004-14
 
@@ -4402,8 +4397,6 @@ dBm EIRP
 
 Radar per veicoli stradali (sicurezza stradale)
 
-1012-08
-
 24,250
 
 –
@@ -4414,9 +4407,7 @@ GHz
 
 –
 
-Gemäss RIR 1012-07
-
-Radar anticollisione per veicoli stradali
+Conformemente alla RIR 1012-07 Radar anticollisione per veicoli stradali
 (sicurezza stradale)
 
 1012-07
@@ -4432,6 +4423,8 @@ GHz
 –8
 
 dBm EIRP
+
+1012-08
 
 Radar per veicoli stradali (sicurezza stradale)
 
@@ -4729,7 +4722,7 @@ Applicazioni non specifiche a corta portata
 1008-16
 
 * In questa gamma di frequenze sono esentati soltanto i canali indicati nella RIR corrispondente.
-** Per impianti di radiocomunicazione con antenna interna: ERP
+** Per impianti di radiocomunicazione con antenna interna: ERP.
 
 26
 
