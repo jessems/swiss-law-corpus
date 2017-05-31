@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.646"
 title: "Verordnung über den Weiterbildungsstudiengang MAS in European and Chinese Business Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/415.646-093.html"
+version: "2017-06-01"
+source: "https://zh.odat.ch/cc/415.646-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24016"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -198,7 +198,7 @@ Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die
 
 ###### § 16 Master of Advanced Studies UZH in European and Chinese Business Management (MAS UZH)
 
-<sup>1</sup> Der Studiengang umfasst 50 bis 80 Präsenztage und dauert insgesamt ein Jahr.
+<sup>1</sup> Der Studiengang umfasst 50 bis 80 Präsenztage. Er kann berufsbegleitend in vier Semestern oder als Vollzeitstudium in zwei Semestern absolviert werden.[^4]
 
 <sup>2</sup> Der Titel wird verliehen, wenn 65 ECTS Credits erworben worden sind, die Bestätigungen über das Praktikum und die erworbenen Sprachkenntnisse vorliegen, die Abschlussarbeit mit Erfolg bestanden wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
 
@@ -263,3 +263,4 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 [^1]: OS 71, 142; Begründung siehe ABl 2016-02-05.
 [^2]: Inkrafttreten: 1. Mai 2016.
 [^3]: LS 415.112.
+[^4]: Fassung gemäss URB vom 6. März 2017 (OS 72, 356; ABl 2017-03-17). In Kraft seit 1. Juni 2017.
