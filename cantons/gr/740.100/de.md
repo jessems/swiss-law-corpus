@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.100"
 title: "Kantonale Jagdprüfungsverordnung"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/42663/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/42671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.100
 
 Kantonale Jagdprüfungsverordnung (KJPV)
-Vom 27. März 2007 (Stand 1. Oktober 2016)
+Vom 27. März 2007 (Stand 1. Juni 2017)
 
 Gestützt auf Art. 36 und Art. 36a des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -37,7 +37,7 @@ Jagd und Fischerei im Kantonsamtsblatt publiziert. *
 Art. 4
 Hegeleistung
 1
-Die Hegeleistung gemäss Artikel 36 Absatz 1 des kantonalen Jagdgesetzes 2) ist bei
+Die Hegeleistung gemäss Artikel 36 Absatz 1 des kantonalen Jagdgesetzes2) ist bei
 einer Sektion des Bündner Kantonalen Patentjägerverbandes (BKPJV) zu erbringen.
 Sie umfasst 50 Stunden. Mindestens 30 Stunden sind vor der praktischen Waffenhandhabungs- und Schiessprüfung zu leisten.
 2
@@ -132,10 +132,8 @@ die Waffengesetzgebung;
 b)
 die Jagdwaffen und die Jagdmunition einschliesslich Bestandteile, Funktion,
 Ballistik, Schiesstechnik und Schussdistanzen;
-c)
-die Sicherheitsvorschriften;
-d)
-den Gebrauch von Wildfallen.
+c) * die Sicherheitsvorschriften.
+d) * …
 Art. 11
 3. Praktische Waffenhandhabungs- und Schiessprüfung
 1
@@ -172,7 +170,7 @@ Art. 13
 Prüfung Wild und Jagd
 1
 Die theoretische Prüfung Wild und Jagd wird von einer Kommission abgenommen,
-die aus einem Obmann und vier Experten besteht. Es werden nur Kandidaten zuge lassen, welche bereits an der Waffen- und Schiessprüfung teilgenommen haben.
+die aus einem Obmann und vier Experten besteht. Es werden nur Kandidaten zugelassen, welche bereits an der Waffen- und Schiessprüfung teilgenommen haben.
 2
 Die Prüfung umfasst folgende Fächer:
 a) * Wild und Umwelt: Das Wild in seinem Lebensraum, die Wildtiere als Glieder
@@ -216,8 +214,7 @@ zudem bei der Schiessprüfung die minimale Trefferzahl erfüllt.
 Die theoretische Prüfung Wild und Jagd ist bestanden, wenn der Kandidat: *
 a)
 eine genügende Durchschnittsnote erreicht;
-b)
-in keinem Fach mit einer Note unter 3 bewertet worden ist; und
+b) * in keinem Fach mit einer Note unter 3 bewertet worden ist;
 
 4
 
@@ -230,7 +227,7 @@ Art. 16
 Wiederholung der Prüfungen
 1
 Nicht bestandene Prüfungsfächer bei der Waffen- und Schiessprüfung können im
-gleichen Jahr an einem zweiten Termin wiederholt werden. Zur Schiessprüfung wer den die Kandidaten überdies am Prüfungstag ein zweites Mal zugelassen.
+gleichen Jahr an einem zweiten Termin wiederholt werden. Zur Schiessprüfung werden die Kandidaten überdies am Prüfungstag ein zweites Mal zugelassen.
 2
 Die theoretische Prüfung Wild und Jagd kann im darauf folgenden Jahr wiederholt
 werden.
@@ -285,6 +282,9 @@ Beschluss
 03.05.2016
 03.05.2016
 03.05.2016
+28.02.2017
+28.02.2017
+28.02.2017
 
 6
 
@@ -304,6 +304,9 @@ Inkrafttreten
 01.10.2016
 01.10.2016
 01.10.2016
+01.06.2017
+01.06.2017
+01.06.2017
 
 Element
 Erlass
@@ -321,6 +324,9 @@ Art. 13 Abs. 2, a)
 Art. 13 Abs. 2, c)
 Art. 15 Abs. 3
 Art. 15 Abs. 3, c)
+Art. 10 Abs. 1, c)
+Art. 10 Abs. 1, d)
+Art. 15 Abs. 3, b)
 
 Änderung
 Erstfassung
@@ -338,6 +344,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
 
 AGS Fundstelle
 2016-005
@@ -347,6 +356,9 @@ AGS Fundstelle
 2016-005
 2016-005
 2016-005
+2017-004
+2017-004
+2017-004
 
 740.100
 
@@ -361,11 +373,14 @@ Art. 5 Abs. 2, a)
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 2, c)
 Art. 5 Abs. 3
+Art. 10 Abs. 1, c)
+Art. 10 Abs. 1, d)
 Art. 11 Abs. 2, a)
 Art. 13 Abs. 2, a)
 Art. 13 Abs. 2, c)
 Art. 15 Abs. 3
 Art. 15 Abs. 3
+Art. 15 Abs. 3, b)
 Art. 15 Abs. 3, c)
 
 Beschluss
@@ -378,11 +393,14 @@ Beschluss
 05.11.2013
 05.11.2013
 03.05.2016
+28.02.2017
+28.02.2017
 03.05.2016
 03.05.2016
 03.05.2016
 05.11.2013
 03.05.2016
+28.02.2017
 03.05.2016
 
 Inkrafttreten
@@ -395,11 +413,14 @@ Inkrafttreten
 01.12.2013
 01.12.2013
 01.10.2016
+01.06.2017
+01.06.2017
 01.10.2016
 01.10.2016
 01.10.2016
 01.12.2013
 01.10.2016
+01.06.2017
 01.10.2016
 
 Änderung
@@ -413,6 +434,9 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -422,10 +446,13 @@ geändert
 AGS Fundstelle
 2016-005
 2016-005
+2017-004
+2017-004
 2016-005
 2016-005
 2016-005
 2016-005
+2017-004
 2016-005
 
 7
