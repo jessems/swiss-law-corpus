@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "fr"
-version: "2011-01-03"
-source: "https://www.lexfind.ch/tolv/99585/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/99588/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 du ministère public du canton du Valais
-du 03.01.2011 (état 03.01.2011)
+du 03.01.2011 (état 01.06.2017)
 
 Le bureau du ministère public du canton du Valais
 vu l'article 2 de la loi sur l'organisation des conseils et les rapports entre les
@@ -69,6 +69,69 @@ Sauf disposition contraire, le terme direction de l'office vise le procureur
 général et le procureur général adjoint pour l'ensemble des offices du canton, ainsi que le premier procureur pour l'office régional concerné.
 4
 
+Art. 2a *
+
+Nominations
+
+Le bureau du Ministère public procède à toutes les nominations qui ne relèvent pas d'une autre autorité.
+1
+
+Il met, en principe, au concours les postes vacants dans le Bulletin officiel.
+Il peut, en outre, procéder à la mise au concours par d'autres moyens notamment par une publication dans les principaux quotidiens. Si le résultat
+de la mise au concours est insuffisant, il peut être renoncé à repourvoir le
+poste ou celui-ci peut être repourvu par voie d'appel d'offres ou par une
+nouvelle mise au concours.
+2
+
+Lors d'une modification du taux d'activité ou pour un engagement limité
+dans le temps ou une affaire, la mise au concours publique n'est pas obligatoire.
+3
+
+Les nominations de procureurs, procureurs extraordinaires et substituts,
+ainsi que d'huissiers, sont publiées dans le Bulletin officiel.
+4
+
+Art. 2b *
+
+Renominations
+
+Dans la mesure où il n'y a pas de motifs de refus de nouvelle nomination,
+les procureurs, procureurs extraordinaires et substituts nommés sont reconduits dans leur fonction pour une durée de quatre ans avec effet au 1 er
+janvier suivant la réélection du bureau du Ministère public.
+1
+
+En cas de refus de renomination, une décision écrite et motivée doit être
+notifiée à l'intéressé six mois avant la fin de la période administrative. L'intéressé doit avoir la possibilité de se déterminer préalablement.
+2
+
+Art. 2c *
+
+Assermentation et secret de fonction
+
+Le bureau du Ministère public assermente les procureurs, procureurs extraordinaires et substituts, ainsi que les huissiers après leur nomination et
+après chaque renomination.
+1
+
+2
+
+173.101
+La direction de l'office instruit le personnel administratif et les stagiaires
+sur le secret de fonction lors de leur entrée en fonction.
+2
+
+Art. 2d *
+
+Démission des magistrats
+
+Les procureurs et substituts peuvent présenter leur démission en tout
+temps auprès de l'autorité de nomination. Ils observent un préavis de six
+mois pour la fin d'un mois.
+1
+
+2
+
+L'autorité de nomination peut réduire ce délai.
+
 2 Organisation interne
 Art. 3
 
@@ -113,7 +176,7 @@ La direction de l'office peut attribuer des domaines spécifiques du droit
 pénal en priorité à des procureurs spécialisés.
 2
 
-2
+3
 
 173.101
 Le procureur général peut nommer un coordinateur cantonal pour des domaines spécialisés.
@@ -171,7 +234,7 @@ Au moins une fois par année, le procureur général réunit sous sa direction
 tous les procureurs.
 3
 
-3
+4
 
 173.101
 Art. 9
@@ -233,7 +296,7 @@ Le procureur général arrête des directives relatives à l'administration et �
 la tenue des dossiers. Il arrête les directives sur la comptabilité dans les offices.
 1
 
-4
+5
 
 173.101
 Art. 15
@@ -296,7 +359,7 @@ Des activités de gain accessoire telles que mandats d'arbitre ou d'expert,
 activités de conseil ou d'enseignement ou autres, sont soumises à l'autorisation du bureau du ministère public.
 2
 
-5
+6
 
 173.101
 L'autorisation ne saurait être accordée si la réputation de l'institution
@@ -332,6 +395,33 @@ pour celle provenant de droits d'auteur ou de licence qui découlent d'une
 activité artistique ou scientifique privée.
 8
 
+Art. 18a * Registre des liens d'intérêt
+Le registre des liens d'intérêt des magistrats du Ministère public comprend:
+1
+
+a)
+
+b)
+c)
+
+son appartenance aux organes de direction ou de surveillance de corporations, entreprises, établissements ou fondations de droit privé ou
+de droit public;
+les fonctions qu'il occupe au sein de commissions ou d'autres organes de la Confédération, du canton et des communes;
+les activités accessoires.
+7
+
+173.101
+2
+
+Les modifications éventuelles sont annoncées dès qu'elles se produisent.
+
+Les magistrats par la signature du formulaire des liens d'intérêts reconnaissent avoir déclaré tous leurs liens d'intérêts. Le bureau du Ministère public statue sur les cas douteux d'annonce des liens d'intérêts.
+3
+
+Le registre est publié sur le site officiel du Ministère public du canton du
+Valais.
+4
+
 Art. 19
 
 Tenue
@@ -352,9 +442,6 @@ Chaque office dispose d'un secrétariat accessible au public dont la gestion
 incombe à la direction de l'office.
 1
 
-6
-
-173.101
 Le personnel administratif pourvoit notamment aux tâches administratives
 de l'office, à la tenue, au classement, à la remise, à l'expédition, à la comptabilité et à l'archivage des dossiers, à la tenue des procès-verbaux des
 actes de procédure ainsi qu'aux autres tâches que la direction de l'office lui
@@ -378,6 +465,9 @@ du personnel administratif et assigner au personnel administratif des tâches
 particulières (service de réception, comptabilité, encaissements et paiements, statistiques, informatique, tenue de procès-verbaux, archivage, service d'huissier, logistique, etc.).
 6
 
+8
+
+173.101
 Le bureau du ministère public peut, dans les limites des postes autorisés,
 décider de l'engagement de personnel spécialisé (informaticien, concierge,
 réviseur comptable, secrétaire général, etc.).
@@ -405,9 +495,6 @@ de non-entrée en matière et de suspension ainsi que des ordonnances pénales d
 
 L'approbation est documentée au dossier.
 
-7
-
-173.101
 Les ordonnances de classement, de non-entrée en matière et de suspension ainsi que les ordonnances pénales ne peuvent être notifiées que si
 l'approbation a été donnée.
 3
@@ -428,6 +515,9 @@ la Suisse (CAPS) et de la Conférence des directeurs de département cantonaux d
 Le procureur général peut fixer des priorités en matière de poursuite pénale.
 3
 
+9
+
+173.101
 4 Consultation des dossiers - Informations des autorités de
 surveillance - Relations avec les médias
 Art. 23
@@ -456,9 +546,6 @@ en ce qui concerne l'information faite à des parties du public et à des tiers
 déterminés.
 1
 
-8
-
-173.101
 En règle générale, l'information se fait par les débats publics et par le prononcé public du jugement. Dans des cas particuliers, lorsqu'un intérêt public l'exige, une communication à l'ensemble des médias peut être faite.
 2
 
@@ -479,6 +566,9 @@ Le procureur général édicte des directives spécifiques pour l'information
 du public et les relations avec les médias.
 6
 
+10
+
+173.101
 5 Archivage
 Art. 25
 
@@ -512,9 +602,6 @@ arrête les directives nécessaires pour la mise en oeuvre de l'archivage;
 consulte, en cas de besoin, les archives cantonales en leur qualité
 d'organe spécialisé.
 
-9
-
-173.101
 Art. 26
 
 Dossiers ayant valeur archivistique et durée de conservation
@@ -543,6 +630,9 @@ Les dossiers administratifs importants pour l'historique et l'évolution du mini
 Les demandes tendant à obtenir la consultation des dossiers sont également archivées.
 3
 
+11
+
+173.101
 Art. 27
 
 Destruction ou transfert aux archives cantonales
@@ -571,7 +661,7 @@ sur l'information du public, la protection des données et l'archivage s'appliqu
 Art. 29
 1
 
-10
+12
 
 Le présent règlement entre en vigueur le 3 janvier 2011.
 
@@ -579,11 +669,6 @@ Le présent règlement entre en vigueur le 3 janvier 2011.
 
 Tableau des modifications par date de décision
 Décision
-03.01.2011
-
-Entrée en
-vigueur
-03.01.2011
 
 Elément
 
@@ -591,14 +676,49 @@ Modification
 
 Source publication
 
-Acte législatif
+03.01.2011
 
-première
-version
+Entrée en
+vigueur
+03.01.2011
+
+Acte législatif
 
 BO/Abl. 2/2011
 
-11
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+Art. 2a
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 18a
+
+première
+version
+introduit
+introduit
+introduit
+introduit
+introduit
+
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+
+13
 
 173.101
 
@@ -611,11 +731,29 @@ Acte législatif
 
 03.01.2011
 
-12
-
 Entrée en
 vigueur
 03.01.2011
+
+Art. 2a
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 18a
+
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+
+14
 
 Modification
 
@@ -623,5 +761,15 @@ Source publication
 
 première
 version
+introduit
+introduit
+introduit
+introduit
+introduit
 
 BO/Abl. 2/2011
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017

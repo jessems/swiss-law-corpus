@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.101"
 title: "Reglement der Staatsanwaltschaft des Kantons Wallis"
 lang: "de"
-version: "2011-01-03"
-source: "https://www.lexfind.ch/tolv/99585/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/99588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19474"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement
 der Staatsanwaltschaft des Kantons Wallis
-vom 03.01.2011 (Stand 03.01.2011)
+vom 03.01.2011 (Stand 01.06.2017)
 
 Das Büro der Staatsanwaltschaft
 eingesehen Artikel 2 des Gesetzes über die Organisation der Räte und die
@@ -70,6 +70,66 @@ Generalstaatsanwalt und sein Stellvertreter für alle Ämter des Kantons und
 der Oberstaatsanwalt für das betreffende Regionale Amt gemeint.
 4
 
+Art. 2a *
+
+Ernennungen
+
+Alle Ernennungen, die nicht einer anderen Behörde vorbehalten bleiben,
+werden durch das Büro der Staatsanwaltschaft vorgenommen.
+1
+
+Grundsätzlich schreibt das Büro freie Stellen im Amtsblatt aus. Ausserdem
+kann die Ausschreibung auf anderen Wegen wie der Publikation in der Tagespresse erfolgen. Befriedigt das Ausschreibungsergebnis nicht, kann von
+einer Ernennung Umgang genommen, der Posten auf dem Berufungsweg
+besetzt oder nochmals ausgeschrieben werden.
+2
+
+Bei Veränderung des Beschäftigungsgrades oder für Anstellungen von
+kurzer Dauer kann von einer öffentlichen Ausschreibung abgesehen werden.
+3
+
+Die Ernennung von Staatsanwälten, ausserordentlichen Staatsanwälten
+und Substituten sowie der Weibel wird im Amtsblatt publiziert.
+4
+
+Art. 2b *
+
+Wiederernennungen
+
+Sofern keine Gründe für eine Nichtwiederernennung vorliegen, werden
+alle ernannten Staatsanwälte, ausserordentliche Staatsanwälte und Substitute jeweils auf den 1. Januar, welcher der Wiederwahl des Büros der
+Staatsanwaltschaft folgt, für die Dauer von vier Jahren wieder ernannt.
+1
+
+Nichtwiederernennungen werden der betroffenen Person sechs Monate
+im Voraus schriftlich und begründet eröffnet. Sie muss vorgängig die Gelegenheit zur Stellungnahme haben.
+2
+
+2
+
+173.101
+Art. 2c *
+
+Vereidigung und Amtsgeheimnis
+
+Das Büro der Staatsanwaltschaft vereidigt alle Staatsanwälte, ausserordentliche Staatsanwälte und Substituten sowie die Weibel nach ihrer Ernennung sowie nach jeder Wiederernennung.
+1
+
+Die Amtsleitung informiert das administrative Personal und die Praktikanten bei Amtsantritt über ihre Geheimhaltungspflicht.
+2
+
+Art. 2d *
+
+Demission von Magistraten
+
+Die Staatsanwälte und Substituten können jederzeit bei der Ernennungsbehörde ihre Demission einreichen. Sie haben dabei eine Frist von sechs
+Monaten auf Ende jedes Monats zu beachten.
+1
+
+2
+
+Die Ernennungsbehörde kann diese Frist verkürzen.
+
 2 Interne Organisation
 Art. 3
 
@@ -102,6 +162,9 @@ Die Staatsanwälte übernehmen entsprechend ihren Sprachkenntnissen
 grundsätzlich Fälle aus dem gesamten Zuständigkeitsbereich ihres Amtes.
 2
 
+3
+
+173.101
 Art. 5
 
 Spezialisierung
@@ -113,9 +176,6 @@ spezialisierte Staatsanwälte bezeichnen.
 Die Amtsleitung kann bestimmte Bereiche des Strafrechts prioritär spezialisierten Staatsanwälten zuweisen.
 2
 
-2
-
-173.101
 Der Generalstaatsanwalt kann für spezialisierte Bereiche einen kantonalen Koordinator einsetzen.
 3
 
@@ -159,6 +219,9 @@ der Ämter und die Ausübung des Staatsanwaltsamtes, insbesondere über
 die Abklärung der Zuständigkeiten, die Verfahrenseröffnung und den Verfahrensabschluss, die Strafuntersuchung generell und in Sonderfällen, Meldepflichten und Mitteilungen, Rechtshilfe, Einvernahmen, Zwangsmassnahmen und den Beizug von Gutachtern.
 1
 
+4
+
+173.101
 Die Amtsleitung organisiert nach Bedarf regelmässig Besprechungen unter den Staatsanwälten, an denen namentlich über Fragen der Organisation, Praxis und Zuteilung der Fälle beraten wird.
 2
 
@@ -166,9 +229,6 @@ Der Generalstaatsanwalt versammelt mindestens ein Mal im Jahr unter
 seiner Leitung alle Staatsanwälte.
 3
 
-3
-
-173.101
 Art. 9
 
 Zusammenarbeit mit der Polizei
@@ -219,6 +279,9 @@ Der Generalstaatsanwalt erlässt spezielle Weisungen über die Behandlung von Ko
 Er entscheidet in innerkantonalen Konflikten über den Gerichtsstand zwischen den regionalen Ämtern (Art. 40 Abs. 1 StPO und Art. 7 Bst. c EGStPO).
 2
 
+5
+
+173.101
 Art. 14
 
 Dossierverwaltung, Dossierführung und Buchhaltung
@@ -228,9 +291,6 @@ verwalten und zu führen sind. Er erlässt Weisungen für die Buchhaltung in
 den Ämtern.
 1
 
-4
-
-173.101
 Art. 15
 
 Inspektion und Rechenschaftsablegung
@@ -281,6 +341,9 @@ Die Staatsanwälte widmen ihre ganze Arbeitszeit der Tätigkeit für die
 Staatsanwaltschaft.
 1
 
+6
+
+173.101
 Nebenerwerbstätigkeiten, wie die Übernahme eines Mandates als
 Schiedsrichter oder Gutachter, Berater- oder Lehrtätigkeit und dergleichen,
 bedürfen der Bewilligung des Büros der Staatsanwaltschaft.
@@ -289,9 +352,6 @@ bedürfen der Bewilligung des Büros der Staatsanwaltschaft.
 Die Bewilligung darf nicht erteilt werden, wenn durch die Tätigkeit das Ansehen der Institution beeinträchtigt wird.
 3
 
-5
-
-173.101
 Ein Mandat für eine ständige Beratung von öffentlichen Körperschaften,
 privaten Unternehmungen oder Privatpersonen darf nicht bewilligt werden.
 4
@@ -318,6 +378,37 @@ Freizeit geleistet werden, oder für Urheberrechte und Lizenzgebühren aus
 privater künstlerischer oder wissenschaftlicher Tätigkeit.
 8
 
+Art. 18a * Register der Interessenverbindungen
+Das Register der Interessenverbindungen der Magistraten der Staatsanwaltschaft umfasst:
+1
+
+a)
+
+seine Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und
+des öffentlichen Rechts;
+
+7
+
+173.101
+b)
+c)
+2
+
+die Funktionen, die er in Kommissionen oder anderen Organen der
+Eidgenossenschaft, des Kantons und der Gemeinde ausübt;
+die Nebenbeschäftigungen.
+
+Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
+
+Mit der Unterschrift auf dem Formular der Interessenverbindungen bestätigen die Magistraten alle ihre Interssenverbindungen bekannt gegeben zu
+haben. Das Büro der Staatsanwaltschaft entscheidet in Zweifelsfällen über
+die gemeldeten Interessenverbindungen.
+3
+
+Das Register wird auf der offiziellen Seite der Staatsanwaltschaft des
+Kantons Wallis publiziert.
+4
+
 Art. 19
 
 Kleidung
@@ -336,9 +427,6 @@ Jedes Amt verfügt über ein dem Publikum zugängliches Sekretariat, deren
 Führung der Amtsleitung obliegt.
 1
 
-6
-
-173.101
 Das administrative Personal erledigt die administrativen Arbeiten des
 Amtes, die Führung, die Klassierung, die Überbringung, den Versand, die
 Buchhaltung und die Archivierung der Dossiers, die Protokollierung der Verfahrenshandlungen sowie die weiteren ihm von der Amtsleitung zugewiesenen Aufgaben. Der Anstellungsgrad beträgt in der Regel mindestens 40
@@ -354,6 +442,9 @@ Die Protokollierung der Verfahrenshandlungen wird unter der Verantwortung des St
 Der Staatsanwalt kann für die Protokollierung unmittelbar die sachbearbeitenden Polizisten beiziehen.
 5
 
+8
+
+173.101
 Die Amtsleitung kann ein Mitglied des administrativen Personals mit der
 Leitung des Sekretariats betrauen und dem administrativen Personal besondere Aufgaben übertragen (wie Empfangsdienst, Buchhaltung, Zahlungswesen, Statistik, Informatik, Protokollierung, Archivierung, Weibeldienst, Logistik usw.).
 6
@@ -383,9 +474,6 @@ EGStPO) hat innert zehn Tagen zu erfolgen.
 
 Die Genehmigung ist ins Aktendossier aufzunehmen.
 
-7
-
-173.101
 Die Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen sowie
 die Strafbefehle dürfen erst eröffnet werden, wenn die Genehmigung erteilt
 ist.
@@ -406,6 +494,9 @@ der Konferenz der Kantonalen Justiz- und Polizeidirektoren.
 Der Generalstaatsanwalt kann allgemeine Verfolgungsprioritäten festlegen.
 3
 
+9
+
+173.101
 4 Akteneinsicht, Mitteilungen an Aufsichtsbehörden und
 Beziehung zu den Medien
 Art. 23
@@ -431,9 +522,6 @@ nach der kantonalen Ausführungsgesetzgebung. Für die Orientierung von
 Teilen der Öffentlichkeit oder bestimmter Dritter gelten die gleichen Grundsätze.
 1
 
-8
-
-173.101
 Die Orientierung erfolgt in der Regel durch die öffentliche Gerichtsverhandlung und die öffentliche Urteilverkündung. Wenn es das öffentliche Interesse in besonderen Fällen verlangt, kann eine Mitteilung an die Medien
 gemacht werden.
 2
@@ -457,6 +545,9 @@ Der Generalstaatsanwalt erlässt über die Orientierung der Öffentlichkeit
 nähere Richtlinien.
 6
 
+10
+
+173.101
 5 Archivierung
 Art. 25
 
@@ -483,14 +574,10 @@ Der Generalstaatsanwalt:
 
 a)
 b)
+c)
 
 kontrolliert die Anwendung der Vorschriften über die Archivierung;
 erlässt die zur Vollziehung der Archivierungsvorschriften erforderlichen Weisungen und Massnahmen;
-9
-
-173.101
-c)
-
 konsultiert soweit erforderlich das Staatsarchiv als beratendes Organ.
 
 Art. 26
@@ -517,6 +604,9 @@ Festsetzung des Gerichtsstandes sowie in Rechtshilfeverfahren erstellt worden si
 Die Verwaltungsakten, die für die Geschichte und Entwicklung der Staatsanwaltschaft von Bedeutung sind, werden archiviert, soweit sie archivwürdig sind.
 2
 
+11
+
+173.101
 3
 
 Ebenfalls archiviert werden die Gesuche um Einsichtnahme in die Akten.
@@ -544,55 +634,102 @@ der Artikel 369 StGB und Artikel 103 StPO sowie des Gesetzes über die Informati
 Oktober 2008.
 2
 
-10
-
-173.101
 6 Entrée en vigueur
 Art. 29
 1
 
+12
+
 Inkrafttreten
 
 Das vorliegende Reglement tritt am 3. Januar 2011 in Kraft.
-
-11
 
 173.101
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 03.01.2011
-
-12
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Inkrafttreten
 03.01.2011
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Element
 Erlass
+Art. 2a
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 18a
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 2/2011
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+
+13
 
 173.101
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2a
+Art. 2b
+Art. 2c
+Art. 2d
+Art. 18a
+
+14
 
 Beschluss
 03.01.2011
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Inkrafttreten
 03.01.2011
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 2/2011
-
-13
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
+BO/Abl. 24/2017
