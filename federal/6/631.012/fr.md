@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170501-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2017)
+du 4 avril 2007 (Etat le 1er juin 2017)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -802,11 +802,10 @@ brut
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 16 mars 2016 (RO 2016 1093). Mise à
 jour selon le ch. I des O du DFF du 12 août 2016 (RO 2016 2947), de la DGD du
-20 oct. 2016 (RO 2016 3569), du 20 oct. 2016 (RO 2016 3571), du DFF du 28 oct. 2016
-(RO 2016 4031), du 28 oct. 2016 (RO 2016 4033), de la DGD du 11 nov. 2016
-(RO 2016 4035), du 23 nov. 2016 (RO 2016 4155), du 23 déc. 2016 (RO 2016 5127), du
-21 fév. 2017 (RO 2017 663) et du 21 avr. 2017, en vigueur depuis le 1er mai 2017
-(RO 2017 2645).
+20 oct. 2016 (RO 2016 3569), du DFF du 28 oct. 2016 (RO 2016 4031), du 28 oct. 2016
+(RO 2016 4033), de la DGD du 11 nov. 2016 (RO 2016 4035), du 23 nov. 2016 (RO
+2016 4155), du 21 avr. 2017 (RO 2017 2645) et du 24 mai 2017, en vigueur depuis le
+1er juin 2017 (RO 2017 3233).
 
 11
 
@@ -2731,6 +2730,7 @@ gluconique
 1701.
 
 1702.
+
 1702.
 
 90 62
@@ -2760,31 +2760,32 @@ gluconique
 
 Emploi
 
+Sucre brut, à l’état solide, non
+pour le raffinage
+travaillé, sans addition d’aromatisants
+ou de colorants
+
 Taux du droit
 Fr. par 100 kg
 brut
 
 exempt
 
-Sucre brut, à l’état solide, non
-pour le raffinage
-travaillé, sans addition d’aromatisants
-ou de colorants
-
 exempt
 
-Glucose, à l’état solide, chimiquement pour usages techniques
-pur ou non
+Glucose, à l’état solide, chimiquement pur ou non
 
-—.60
+pour usages techniques
+
+1.––
 
 Sirop de glucose
-
-—.10
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
 de produits pharmaceutiques
+
+—.10
 
 27
 
