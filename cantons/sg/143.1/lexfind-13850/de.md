@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/2123/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/2219/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PersG)
 
-vom 25.01.2011 (Stand 01.06.2016)
+vom 25.01.2011 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -601,8 +601,8 @@ als Gesetz:[^2]
 
 <sup>1</sup> Für die Einleitung einer Administrativuntersuchung sind zuständig:
 
-- a) der Kantonsrat gegenüber Mitgliedern der Regierung und gegenüber der Staatsekretärin oder dem Staatssekretär sowie gegenüber Richterinnen und Richtern des Kantonsgerichtes und des Verwaltungsgerichtes;
-- b) das Verwaltungsgericht gegenüber Richterinnen und Richtern der Verwaltungsrekurskommission und des Versicherungsgerichtes;
+- a)\* der Kantonsrat gegenüber Mitgliedern der Regierung und gegenüber der Staatsekretärin oder dem Staatssekretär sowie gegenüber Richterinnen und Richtern des Kantonsgerichtes, des Verwaltungsgerichtes und des Versicherungsgerichtes;
+- b)\* das Verwaltungsgericht gegenüber Richterinnen und Richtern der Verwaltungsrekurskommission;
 - c) das Kantonsgericht gegenüber Richterinnen und Richtern der Kreisgerichte sowie gegenüber Mitgliedern von Schlichtungsbehörden, soweit diese in einem Arbeitsverhältnis zum Kanton stehen;
 - d) die Anklagekammer gegenüber Staatsanwältinnen und Staatsanwälten, Jugendanwältinnen und Jugendanwälten sowie Sachbearbeiterinnen und Sachbearbeitern mit staatsanwaltlichen oder jugendanwaltlichen Befugnissen;
 - e) die Arbeitgeberin oder der Arbeitgeber nach Art. 9 dieses Erlasses gegenüber den übrigen Mitarbeiterinnen und Mitarbeitern.
@@ -640,7 +640,7 @@ als Gesetz:[^2]
 
 ###### Art. 78 Rechtsmittel
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt personalrechtliche Klagen.
+<sup>1</sup> Die Verwaltungsrekurskommission beurteilt personalrechtliche Klagen in erster, das Verwaltungsgericht in zweiter Instanz.\*
 
 <sup>2</sup> Das Anhängigmachen der personalrechtlichen Klage setzt das Schlichtungsverfahren vor der Schlichtungsstelle für Personalsachen voraus.
 
@@ -672,11 +672,15 @@ als Gesetz:[^2]
 
 ###### Art. 81 c) Frist
 
-<sup>1</sup> Die personalrechtliche Klage ist innert sechs Monaten seit Abschluss des Schlichtungsverfahrens zu erheben.
+<sup>1</sup> Die personalrechtliche Klage vor der Verwaltungsrekurskommission ist innert drei Monaten seit Abschluss des Schlichtungsverfahrens zu erheben.\*
+
+###### Art. 81<sup>bis</sup>\* c<sup>bis</sup>) Rechtsmittel
+
+<sup>1</sup> Der Entscheid der Verwaltungsrekurskommission kann innert vierzehn Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
 
 ###### Art. 82 d) Verfahren und Kosten
 
-<sup>1</sup> Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^15] über die öffentlich-rechtliche Klage vor Verwaltungsgericht.
+<sup>1</sup> Das Verfahren richtet sich sachgemäss nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^15] über die öffentlich-rechtliche Klage vor der Verwaltungsrekurskommission.\*
 
 <sup>2</sup> Es werden keine amtlichen Kosten erhoben. Art. 114 Bst. c der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^16] wird sachgemäss angewendet.
 
@@ -698,9 +702,9 @@ als Gesetz:[^2]
 
 ###### Art. 85 c) Verständigungsverhandlung 1. Durchführung
 
-<sup>1</sup> Die Schlichtungsstelle in Personalsachen führt innert vierzehn Tagen seit Einreichung des Schlichtungsbegehrens die Verständigungsverhandlung durch.
+<sup>1</sup> Die Schlichtungsstelle in Personalsachen führt in der Regel innert einem Monat seit Einreichung des Schlichtungsbegehrens die Verständigungsverhandlung durch.\*
 
-<sup>2</sup> Sie kann mit Zustimmung der Vertragsparteien innert vierzehn Tagen seit der Verständigungsverhandlung eine zweite Verständigungsverhandlung durchführen.
+<sup>2</sup> Sie kann mit Zustimmung der Vertragsparteien eine zweite Verständigungsverhandlung durchführen.\*
 
 <sup>3</sup> Die Vertragsparteien erscheinen persönlich. Die oder der Vorsitzende kann im Einzelfall Ausnahmen bewilligen.
 
@@ -739,7 +743,7 @@ als Gesetz:[^2]
 - a) Regierungsrätinnen und Regierungsräte;
 - b) Staatssekretärin oder Staatssekretär;
 - c) Kantonsrichterinnen und Kantonsrichter;
-- d) Präsidentin oder Präsident des Verwaltungsgerichtes.
+- d)\* hauptamtliche Mitglieder des Verwaltungsgerichtes.
 
 ###### Art. 90 Besoldungsverordnung
 
@@ -822,6 +826,15 @@ nGS 47–31
 | Art. 10 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
 | Art. 52, Abs. 2 | eingefügt | 2016-039 | 04.08.2015 | 01.06.2016 |
 | Art. 67, Abs. 1 | geändert | 2015-003 | 18.11.2014 | 18.11.2014 |
+| Art. 74, Abs. 1, a) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 74, Abs. 1, b) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 78, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 81, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 81<sup>bis</sup> | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 82, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 85, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 85, Abs. 2 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 89, Abs. 1, d) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -832,6 +845,15 @@ nGS 47–31
 | 18.11.2014 | 18.11.2014 | Ingress | geändert | 2015-003 |
 | 18.11.2014 | 18.11.2014 | Art. 67, Abs. 1 | geändert | 2015-003 |
 | 04.08.2015 | 01.06.2016 | Art. 52, Abs. 2 | eingefügt | 2016-039 |
+| 31.01.2017 | 01.06.2017 | Art. 74, Abs. 1, a) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 74, Abs. 1, b) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 78, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 81, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 81<sup>bis</sup> | eingefügt | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 82, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 85, Abs. 1 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 85, Abs. 2 | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 89, Abs. 1, d) | geändert | 2017-032 |
 
 [^1]: ABl 2010, 1585 ff.
 [^2]: Abgekürzt PersG. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; die Änderung von Art. 28 des Gemeindegesetzes in Art. 93 in Vollzug ab 1. Januar 2011, Art. 47 in Vollzug ab 1. Januar 2013, übrige Bestimmungen in Vollzug ab 1. Juni 2012.
