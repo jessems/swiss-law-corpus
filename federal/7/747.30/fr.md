@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse"
 short: "LNM"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20170101-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la navigation maritime sous pavillon suisse
 
 747.30
 
-du 23 septembre 1953 (Etat le 1er janvier 2017)
+du 23 septembre 1953 (Etat le 1er juin 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87 et 122 de la Constitution1,2
@@ -167,18 +167,10 @@ Art. 6
 Mesures
 exceptionnelles
 
-1 Le Conseil fédéral peut prendre toutes mesures nécessaires:
+1 Le Conseil fédéral peut prendre toutes les mesures nécessaires pour
 
-a.
-
-pour que l’usage du pavillon suisse sur mer ne puisse compromettre la sécurité et la neutralité de la Confédération, ou pour
-éviter des complications internationales;
-
-b.
-
-pour mettre la navigation maritime suisse au service de
-l’approvisionnement économique du pays.9
-
+que l’usage du pavillon suisse sur mer ne puisse compromettre la
+sécurité et la neutralité de la Confédération ou pour éviter des complications internationales.9
 2 A cet effet, le Conseil fédéral peut en particulier réquisitionner ou
 
 exproprier les navires suisses contre une juste indemnité. Les litiges
@@ -211,9 +203,9 @@ registres, livres, procès-verbaux et rapports établis par le capitaine.
 
 Introduit par le ch. I de la LF du 20 mars 1987, en vigueur depuis le 1er fév. 1989
 (RO 1989 212; FF 1986 II 741).
-Nouvelle dénomination selon le ch. I de la LF du 20 mars 1987, en vigueur depuis
-le 1er fév. 1989 (RO 1989 212; FF 1986 II 741). Il a été tenu compte de cette mod. dans
-tout le texte.
+Nouvelle teneur selon le ch. II 4 de l’annexe 2 à la L du 17 juin 2016 sur
+l’approvisionnement du pays, en vigueur depuis le 1er juin 2017 (RO 2017 3097;
+FF 2014 6859).
 
 3
 
