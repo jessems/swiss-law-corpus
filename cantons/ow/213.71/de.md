@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.71"
 title: "Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.71/versions/1102/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.71/versions/1363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13527"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die amtliche Schätzung der Grundstücke und das Grundpfandr
 
 (Schätzungs- und Grundpfandverordnung)
 
-vom 26.10.2006 (Stand 01.01.2017)
+vom 26.10.2006 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -161,9 +161,9 @@ beschliesst:
 - b. \* Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in ihrer Gesamtheit eine Wertveränderung erfahren;
 - c. \* Ein-, Um- und Auszonungen (Nutzungsplanungen).
 
-<sup>3</sup> Die kantonale Steuerverwaltung kann nach Handänderungen neue Schätzungen vornehmen. \*
+<sup>3</sup> Die kantonale Steuerverwaltung[^10] kann nach Handänderungen neue Schätzungen vornehmen. \*
 
-<sup>4</sup> Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung einzureichen. \*
+<sup>4</sup> Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung[^11] einzureichen. \*
 
 ###### Art. 18a \* Pflichten des Grundeigentümers oder der Grundeigentümerin
 
@@ -190,7 +190,7 @@ beschliesst:
 
 ###### Art. 18c \* Abrufverfahren
 
-<sup>1</sup> Der Datenbezug der Steuerverwaltung im Abrufverfahren erfolgt gemäss den Vorschriften des kantonalen Registerharmonisierungsgesetzes[^10] und des kantonalen Datenschutzgesetzes[^11].
+<sup>1</sup> Der Datenbezug der Steuerverwaltung im Abrufverfahren erfolgt gemäss den Vorschriften des kantonalen Registerharmonisierungsgesetzes[^12] und des kantonalen Datenschutzgesetzes[^13].
 
 ###### Art. 19 Berichtigung
 
@@ -200,7 +200,7 @@ beschliesst:
 
 ###### Art. 20 Protokoll
 
-<sup>1</sup> Die kantonale Steuerverwaltung hat bei amtlichen Verkehrswert- oder Grundpfandschätzungen über jede Schätzung ein Protokoll aufzunehmen, das die Nachprüfung des Schätzungsergebnisses ermöglicht. \*
+<sup>1</sup> Die kantonale Steuerverwaltung[^14] hat bei amtlichen Verkehrswert- oder Grundpfandschätzungen über jede Schätzung ein Protokoll aufzunehmen, das die Nachprüfung des Schätzungsergebnisses ermöglicht. \*
 
 <sup>2</sup> … \*
 
@@ -224,17 +224,7 @@ beschliesst:
 
 # 2. Grundpfandrecht
 
-###### Art. 24 \* …
-
-###### Art. 25 Zuständigkeiten des kantonalen Amtsnotars oder der Amtsnotarin
-
-<sup>1</sup> Der kantonale Amtsnotar oder die kantonale Amtsnotarin ist für die Überwachung der Auslosung und Tilgung von Gülten zuständig. \*
-
-<sup>2</sup> … \*
-
-###### Art. 26 Hinterlegung der Zahlung
-
-<sup>1</sup> Zahlungen des Pfandschuldners oder der Pfandschuldnerin im Sinne von Art. 851 ZGB[^12] können bei der Obwaldner Kantonalbank hinterlegt werden. \*
+###### Art. 24–26 \* …
 
 # 3. Übergangs- und Schlussbestimmungen
 
@@ -246,15 +236,15 @@ beschliesst:
 
 ###### Art. 28 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^13]
+<sup>1</sup> ...[^15]
 
 ###### Art. 29 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Schätzungs- und Grundpfandverordnung vom 3. Juli 1986[^14] wird aufgehoben.
+<sup>1</sup> Die Schätzungs- und Grundpfandverordnung vom 3. Juli 1986[^16] wird aufgehoben.
 
 ###### Art. 30 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^15].
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^17].
 
 **Informationen zum Erlass**
 
@@ -267,7 +257,12 @@ Ursprüngliche Fundstelle: OGS 2006, 70
 geändert durch
 
 - das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 Ziff. III. 10., OGS 2010, 41),
-- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36)
+- Gesetz über die Neuregelung der Grundstückschätzungen vom 16. April 2014 (Abstimmungserläuterungen zur Volksabstimmung vom 30. November 2014, OGS 2014, 50), Botschaft und Antrag des Regierungsratsvom 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30. November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015, 36),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
+
+Änderung der Zuständigkeit
+
+Mit dem Nachtrag zu den AB über die Aufgaben und Gliederung der Departemente vom 10. April 2018 (OGS 2018, 7) wurde die amtliche Schätzung landwirtschaftlicher Grundstücke dem Amt für Landwirtschaft und Umwelt übertragen (siehe Art. 3 der Organisationsverordnung [GDB 133.11]) .
 
 OGS 2006, 70
 
@@ -350,6 +345,8 @@ OGS 2006, 70
 | 16.04.2014 | 01.01.2017 | Art. 25 Abs. 1 | geändert | OGS 2014, 50 |
 | 16.04.2014 | 01.01.2017 | Art. 25 Abs. 2 | aufgehoben | OGS 2014, 50 |
 | 16.04.2014 | 01.01.2017 | Art. 26 Abs. 1 | geändert | OGS 2014, 50 |
+| 01.12.2016 | 01.06.2017 | Art. 25 | aufgehoben | OGS 2016, 79 |
+| 01.12.2016 | 01.06.2017 | Art. 26 | aufgehoben | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -427,8 +424,10 @@ OGS 2006, 70
 | Art. 23 | 16.04.2014 | 01.01.2017 | Titel geändert | OGS 2014, 50 |
 | Art. 23 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 24 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 25 | 01.12.2016 | 01.06.2017 | aufgehoben | OGS 2016, 79 |
 | Art. 25 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 | Art. 25 Abs. 2 | 16.04.2014 | 01.01.2017 | aufgehoben | OGS 2014, 50 |
+| Art. 26 | 01.12.2016 | 01.06.2017 | aufgehoben | OGS 2016, 79 |
 | Art. 26 Abs. 1 | 16.04.2014 | 01.01.2017 | geändert | OGS 2014, 50 |
 
 [^1]: GDB 213.7
@@ -440,9 +439,11 @@ OGS 2006, 70
 [^7]: SR 211.412.11
 [^8]: SR 211.412.11
 [^9]: Art. 45 ff. StG (GDB 641.4)
-[^10]: GDB 131.4
-[^11]: GDB 137.1
-[^12]: SR 210
-[^13]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 70 konsultiert werden
-[^14]: OGS 1986, 118
-[^15]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt
+[^10]: Die amtliche Schätzung landwirtschaftlicher Grundstücke wurden dem Amt für Landwirtschaft und Umwelt übertragen (Art. 4 Abs. 1 Bst. d Ziff. 10 AB über die Aufgaben und Gliederung der Departemente [GDB 133.111])
+[^11]: Bei landwirtschaftlichen Grundstücken beim Amt für Landwirtschaft und Umwelt
+[^12]: GDB 131.4
+[^13]: GDB 137.1
+[^14]: Bei landwirtschaftlichen Grundstücken das Amt für Landwirtschaft und Umwelt
+[^15]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2006, 70 konsultiert werden
+[^16]: OGS 1986, 118
+[^17]: Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt
