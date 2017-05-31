@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170101-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er janvier 2017)
+du 30 novembre 2012 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -522,8 +522,8 @@ Impôts
 
 Section 5a
 Attestations pour les entreprises ayant pris un engagement de
-réduction ou conclu une convention d’objectifs concernant l’évolution
-de leur consommation d’énergie12
+réduction ou conclu une convention d’objectifs concernant
+l’évolution de leur consommation d’énergie12
 Art. 1213
 
 Attestations pour les entreprises ayant pris un engagement de
@@ -1439,6 +1439,7 @@ Attribution de droits d’émission à titre gratuit aux nouveaux
 participants au SEQE
 
 1 Une entreprise qui participe pour la première fois au SEQE après le 1er janvier
+
 2013 se voit attribuer, à titre gratuit, des droits d’émission de la réserve visée à
 l’art. 45, al. 2, à partir de la date de participation au SEQE.
 2 L’attribution de droits d’émission à titre gratuit est régie par l’art. 46.
@@ -1596,8 +1597,8 @@ pour les installations fixes prises en compte dans le SEQE au cours de la pério
 b.
 
 pour les autres installations fixes et émissions de gaz à effet de serre: 4,5 %
-des émissions de gaz à effet de serre au cours de la période allant de 2013 à
-2020.
+des émissions de gaz à effet de serre au cours de la période allant de 2013
+à 2020.
 
 2 Pour les installations fixes qui ne sont prises en compte que temporairement dans
 
@@ -2036,7 +2037,9 @@ a.
 les informations ou les documents fournis sont erronés ou incompréhensibles;
 
 b.64 l’entreprise, le directeur, ou une des personnes citées dans la phrase introductive a été condamné au cours des dix dernières années pour blanchiment
-d’argent ou pour des infractions contre le patrimoine, ou pour d’autres infractions en lien avec le système d’échange de quotas d’émission ou la législation sur les infrastructures des marchés financiers.
+d’argent ou pour des infractions contre le patrimoine, ou pour d’autres
+infractions en lien avec le système d’échange de quotas d’émission ou la
+législation sur les infrastructures des marchés financiers.
 2 Il suspend l’ouverture du compte ou l’inscription si une enquête à l’encontre de
 l’entreprise ou d’une des personnes visées à l’al. 1, let. b, est en cours concernant
 une des infractions mentionnées à l’al. 1, let. b.
@@ -2350,8 +2353,9 @@ ensemble des taxes sur le CO2 pouvant être économisées.
 
 4 Les entreprises qui avaient pris un engagement de réduction au cours de la période
 
-allant de 2008 à 2012 et qui souhaitent le poursuivre sans interruption à partir de
-2013 peuvent déposer une demande pour une détermination simplifiée de la trajectoire de réduction.
+allant de 2008 à 2012 et qui souhaitent le poursuivre sans interruption à partir
+de 2013 peuvent déposer une demande pour une détermination simplifiée de la
+trajectoire de réduction.
 5 Lorsque la trajectoire de réduction est déterminée de façon simplifiée, elle s’appuie
 
 sur les émissions de gaz à effet de serre de l’entreprise en 2010 et 2011 et de l’art. 3
@@ -2484,8 +2488,8 @@ elles ont un lien direct avec l’activité de l’entreprise.
 
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
-Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le
-ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
+Introduit par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le ch. I
+de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
@@ -2602,8 +2606,8 @@ pas eu besoin pour respecter l’engagement de réduction pour la période conce
 b.
 
 pour les autres entreprises et les émissions de gaz à effet de serre: 4,5 % des
-émissions de gaz à effet de serre au cours de la période allant de 2013 à
-2020.
+émissions de gaz à effet de serre au cours de la période allant de 2013
+à 2020.
 
 2 La quantité des certificats de réduction des émissions pouvant être pris en compte
 
@@ -2712,17 +2716,18 @@ Centrales conçues essentiellement pour produire de la chaleur
 
 On considère qu’une centrale est conçue essentiellement pour produire de la chaleur
 lorsqu’elle présente un rendement total d’au moins 80 %.
-
-37
-
-641.711
 Art. 81
-
-Impôts
 
 Rendement total
 
 1 Le rendement total d’une centrale doit être d’au moins 62 %.
+
+37
+
+641.711
+
+Impôts
+
 2 Le rendement total d’une centrale sise sur un emplacement où une centrale a déjà
 
 été exploitée doit être d’au moins 58,5 %.
@@ -2780,10 +2785,13 @@ hauteur des réductions d’émissions qui ont été prouvées. Des attestations
 délivrées au requérant pour des réductions d’émissions qui découlent de prestations
 pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
 la protection du climat, que si celui-ci prouve que la collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions
+d’émissions qui découlent de l’octroi de fonds provenant du supplément visé à
+l’art. 15b de la loi du 26 juin 1998 sur l’énergie83 ne font pas l’objet d’attestations.84
 
 80
 81
 82
+83
 
 38
 
@@ -2792,17 +2800,16 @@ vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 RS 814.600
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
+RS 730.0
 
 641.711
 
 O sur le CO2
 
-d’émissions qui découlent de l’octroi de fonds provenant du supplément visé à
-l’art. 15b de la loi du 26 juin 1998 sur l’énergie83 ne font pas l’objet d’attestations.84
 3 Les émissions moyennes de CO2 générées par la production d’électricité en Suisse
+
 sont déterminantes pour le calcul des réductions d’émissions obtenues grâce aux
 investissements visés à l’al. 1, let. b.
-
 Art. 84
 
 Contrat de compensation
@@ -2857,9 +2864,6 @@ Obligation de compenser
 
 1 Est soumis à l’obligation de compenser les émissions de CO2 quiconque:
 
-83
-84
-
 a.
 
 met à la consommation des carburants visés à l’annexe 10; ou
@@ -2869,32 +2873,29 @@ b.
 transforme des gaz fossiles de combustion en gaz de carburant visés à
 l’annexe 10.
 
-RS 730.0
+2 Les émissions de CO2 des carburants qui sont totalement exonérés de l’impôt sur
+les huiles minérales en vertu de l’art. 17 de la loi du 21 juin 1996 sur l’imposition
+des huiles minérales85 ne doivent pas être compensées.
+84
+85
+
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
+RS 641.61
 
 39
 
 641.711
+Art. 87
 
 Impôts
 
-2 Les émissions de CO2 des carburants qui sont totalement exonérés de l’impôt sur
-
-les huiles minérales en vertu de l’art. 17 de la loi du 21 juin 1996 sur l’imposition
-des huiles minérales85 ne doivent pas être compensées.
-
-Art. 87
-
 Dérogation à l’obligation de compenser en cas de faibles quantités
 
-1 L’obligation
+1 L’obligation de compenser les émissions de CO2 visée à l’art. 86, al. 1, ne s’appli-
 
-de compenser les émissions de CO2 visée à l’art. 86, al. 1, ne
-s’applique pas aux personnes qui, au cours des trois années précédentes, ont mis à la
-consommation des quantités de carburants dont l’utilisation énergétique a généré
-moins de 1000 tonnes de CO2 par an.
-
+que pas aux personnes qui, au cours des trois années précédentes, ont mis à la consommation des quantités de carburants dont l’utilisation énergétique a généré moins
+de 1000 tonnes de CO2 par an.
 2 La dérogation s’applique jusqu’au début de l’année au cours de laquelle les émissions de CO2 générées lors de l’utilisation énergétique des carburants mis à la consommation s’élèvent à plus de 1000 tonnes de CO2.
 
 Art. 88
@@ -2943,20 +2944,6 @@ Mesures compensatoires admises
 1 Les mesures suivantes sont admises pour remplir l’obligation de compenser les
 
 émissions de CO2:
-
-85
-86
-
-40
-
-RS 641.61
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-641.711
-
-O sur le CO2
-
 a.
 
 projets et programmes de réduction des émissions réalisés en Suisse par la
@@ -2969,6 +2956,17 @@ remise d’attestations pour des réductions d’émissions réalisées en Suiss
 2 Les mesures compensatoires visées à l’al. 1, let. a, sont prises en compte à hauteur
 
 des réductions d’émissions qui ont été prouvées. Des attestations ne sont délivrées
+86
+
+40
+
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+641.711
+
+O sur le CO2
+
 au requérant pour des réductions d’émissions qui découlent de prestations pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes,
 destinées à encourager les énergies renouvelables, l’efficacité énergétique ou la
 protection du climat, que si celui-ci prouve que la collectivité publique compétente
@@ -2984,7 +2982,6 @@ Respect de l’obligation de compenser
 1er juin de l’année suivante pour remplir son obligation.
 
 2 En 2020, seules les réductions d’émissions obtenues durant l’année sont prises en
-
 compte.
 3 Les réductions d’émissions obtenues grâce à des projets et des programmes que la
 
@@ -2992,9 +2989,11 @@ personne soumise à l’obligation de compenser a réalisés elle-même doivent 
 prouvées dans un rapport de suivi vérifié qui satisfasse aux exigences fixées à
 l’art. 9. Un rapport de suivi ainsi que le rapport de vérification correspondant doivent être remis à l’OFEV pour chaque projet et programme.88
 4 Pour respecter son obligation de compenser les émissions de CO2, la personne
+
 soumise à l’obligation de compenser rend compte de manière détaillée et transparente des coûts par tonne de CO2 compensée. Les coûts liés au développement des
 projets et des programmes qu’elle a réalisés elle-même et à leur exploitation doivent
 être documentés séparément.89
+
 5 Pour chaque personne soumise à l’obligation de compenser, les données et les
 
 documents suivants sont gérés dans une banque de données exploitée par l’OFEV:
@@ -3016,18 +3015,6 @@ c.
 les réductions d’émissions prouvées, découlant de projets et de programmes
 que la personne a réalisés elle-même;
 
-RS 730.0
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-41
-
-641.711
-
-Impôts
-
 d.
 
 le volume des réductions d’émissions non encore utilisées pour la compensation, découlant de projets et de programmes que la personne a réalisés ellemême;
@@ -3040,7 +3027,18 @@ f.
 
 des informations concernant les coûts par tonne de CO2 compensée;
 
+RS 730.0
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+41
+
+641.711
 g.
+
+Impôts
 
 pour des projets et des programmes que la personne a réalisés elle-même, les
 coûts de développement et d’exploitation.90
@@ -3053,6 +3051,7 @@ Non-respect de l’obligation de compenser
 
 plit pas son obligation dans les délais, l’OFEV lui impartit un délai supplémentaire
 approprié.
+
 2 Si elle n’a pas rempli son obligation à l’expiration de ce délai, l’OFEV prononce la
 
 sanction prévue à l’art. 28 de la loi sur le CO2.
@@ -3091,16 +3090,27 @@ Montant de la taxe
 
 1 Le montant de la taxe augmente comme suit:
 
-a.
-
 90
 91
 
 42
 
+a.
+
 à partir du 1er janvier 2014, à 60 francs par tonne de CO2 si, en 2012, les
 émissions de CO2 générées par les combustibles sont supérieures à 79 % des
 émissions de 1990;
+
+b.
+
+à partir du 1er janvier 2016:
+1. à 72 francs par tonne de CO2 si, en 2014, les émissions de CO2
+générées par les combustibles sont supérieures à 76 % des émissions
+de 1990,
+2. à 84 francs par tonne de CO2 si, en 2014, les émissions de CO2
+générées par les combustibles sont supérieures à 78 % des émissions
+de 1990;
+
 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 RS 641.61
@@ -3109,21 +3119,15 @@ RS 641.61
 
 O sur le CO2
 
-b.
-
-à partir du 1er janvier 2016:
-1. à 72 francs par tonne de CO2 si, en 2014, les émissions de CO2 générées par les combustibles sont supérieures à 76 % des émissions de
-1990,
-2. à 84 francs par tonne de CO2 si, en 2014, les émissions de CO2 générées par les combustibles sont supérieures à 78 % des émissions de
-1990;
-
 c.
 
 à partir du 1er janvier 2018:
-1. à 96 francs par tonne de CO2 si, en 2016, les émissions de CO2 générées par les combustibles sont supérieures à 73 % des émissions de
-1990,
-2. à 120 francs par tonne de CO2 si, en 2016, les émissions de CO2 générées par les combustibles sont supérieures à 76 % des émissions de
-1990.
+1. à 96 francs par tonne de CO2 si, en 2016, les émissions de CO2
+générées par les combustibles sont supérieures à 73 % des émissions
+de 1990,
+2. à 120 francs par tonne de CO2 si, en 2016, les émissions de CO2
+générées par les combustibles sont supérieures à 76 % des émissions
+de 1990.
 
 2 La taxe sur le CO2 est perçue selon le tarif fixé à l’annexe 11.
 
@@ -3180,12 +3184,6 @@ l’Administration fédérale des douanes (AFD).
 
 2 Elle doit comporter:
 
-43
-
-641.711
-
-Impôts
-
 a.
 
 une liste exacte des taxes sur le CO2 qui ont été versées;
@@ -3205,7 +3203,12 @@ le montant de la taxe appliqué.
 3 L’AFD peut demander toutes les preuves qui lui sont nécessaires pour rembourser
 la taxe.
 
+43
+
+641.711
 Art. 98
+
+Impôts
 
 Périodicité du remboursement pour les entreprises exemptées de
 la taxe
@@ -3264,13 +3267,6 @@ mois.
 3 Les combustibles qui ont été utilisés plus de deux ans avant le dépôt de la demande
 
 ne peuvent pas faire l’objet d’un remboursement.
-
-44
-
-641.711
-
-O sur le CO2
-
 Art. 101
 
 Conservation des pièces justificatives
@@ -3281,9 +3277,15 @@ Art. 102
 Montant minimal et émolument de remboursement
 
 1 Les montants inférieurs à 100 francs par demande ne sont pas remboursés.
-2 Un émolument de 5 % du montant à rembourser, mais de 50 francs au moins et de
+2 Un émolument de 5 % du montant à rembourser, mais de 50 francs au moins et
 
-1000 francs au plus, est prélevé pour chaque demande de remboursement.
+de 1000 francs au plus, est prélevé pour chaque demande de remboursement.
+44
+
+641.711
+
+O sur le CO2
+
 Art. 103
 
 Suspension du remboursement
@@ -3328,20 +3330,6 @@ au plus tard le 31 octobre de l’année précédente.
 2 Dans sa demande, le canton se déclare disposé à réaliser un programme présentant
 
 des mesures visées à l’art. 104.
-92
-93
-
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-
-45
-
-641.711
-
-Impôts
-
 3 L’OFEN transmet la demande à l’OFEV.
 
 Art. 10694
@@ -3355,7 +3343,24 @@ l’aide financière globale.
 
 a.
 
+92
+93
+94
+
 l’objectif du programme;
+
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+
+45
+
+641.711
+
+Impôts
 
 b.
 
@@ -3403,29 +3408,6 @@ d’assainissement énergétique des bâtiments existants. L’indemnité forfai
 2 L’OFEN perçoit, sur les mêmes fonds, une indemnité d’un million de francs par an
 
 au plus pour assurer la communication relative au programme.
-94
-95
-96
-97
-98
-
-46
-
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-
-641.711
-
-O sur le CO2
-
 Art. 11099
 
 Rapport et contrôle
@@ -3436,7 +3418,30 @@ tion-programme. Le rapport doit être communiqué avant le 31 mars de l’année
 suivante. Il doit comporter des informations concernant:
 a.
 
+95
+96
+97
+98
+99
+
+46
+
 les réductions d’émissions attendues et obtenues jusque-là grâce au programme;
+
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+641.711
+
+O sur le CO2
 
 b.
 
@@ -3484,24 +3489,7 @@ financières globales visées à l’art. 104.
 
 cières globales sont répartis entre la population et les milieux économiques en vertu
 de l’art. 36 de la loi sur le CO2.
-
-99
-
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-100 Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-101 Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-102 Introduit par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-
-47
-
-641.711
 Art. 112
-
-Impôts
 
 Exécution imparfaite
 
@@ -3516,6 +3504,23 @@ l’art. 110, al. 1;
 b.
 
 il entrave considérablement, par sa propre faute, l’exécution de sa prestation.
+
+100
+
+Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+101 Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+102 Introduit par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+103 Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
+
+47
+
+641.711
+
+Impôts
 
 2 Si, au terme de la durée de la convention-programme, il s’avère que la prestation
 
@@ -3560,22 +3565,6 @@ du taux d’intérêt.
 3 Le cautionnement peut garantir tout ou partie du prêt. Il ne peut dépasser trois
 
 millions de francs.
-
-103
-
-Nouvelle teneur selon le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
-104 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-105 RS 616.1
-106 RS 952.0
-
-48
-
-641.711
-
-O sur le CO2
-
 Art. 115
 
 Garantie du cautionnement
@@ -3584,6 +3573,8 @@ Garantie du cautionnement
 
 la demande lorsque les conditions fixées à l’art. 114 sont remplies.
 2 La demande de garantie du cautionnement doit contenir:
+
+104
 
 a.
 
@@ -3594,6 +3585,17 @@ b.
 
 la documentation technique du projet, y compris la description des installations et des procédés et celle du développement et de la commercialisation
 prévus;
+
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+105 RS 616.1
+106 RS 952.0
+
+48
+
+641.711
+
+O sur le CO2
 
 c.
 
@@ -3638,30 +3640,7 @@ c.110 la liquidité et la structure financière.
 
 le compte de résultats. Ces documents doivent être remis au plus tard trois mois
 après la clôture des comptes.111
-
-107
-108
-109
-110
-111
-
-Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-49
-
-641.711
 Art. 117112
-
-Impôts
 
 Exécution
 
@@ -3676,6 +3655,32 @@ cautionnement à l’intention de l’OFEV.
 4 Le secrétariat assume la direction opérationnelle du fonds de technologie. Il est
 
 notamment chargé de l’examen des demandes de cautionnement, de la gestion des
+107
+108
+109
+110
+111
+112
+
+Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+49
+
+641.711
+
+Impôts
+
 cautionnements, des mesures à prendre à la survenance d’un cas de cautionnement
 ainsi que du contrôle des rapports visés à l’art. 116. Il fait rapport au comité de
 pilotage sur les activités et la situation financière du fonds de technologie.
@@ -3720,18 +3725,6 @@ Redistribution
 sur mandat et sous surveillance de l’OFEV. La différence entre le montant estimé et
 le montant effectif est compensée lors de la redistribution du produit de la taxe deux
 ans plus tard.
-
-112
-
-50
-
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-641.711
-
-O sur le CO2
-
 2 On entend par assureurs:
 
 a.
@@ -3741,15 +3734,29 @@ ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du
 
 b.
 
-l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)114.
+l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance
+militaire (LAM)114.
 
 3 Les assureurs redistribuent la part de la population en montants égaux à toutes les
 
 personnes qui, au cours de l’année de prélèvement, remplissent les conditions suivantes:
+
+113
+114
+
+50
+
+RS 832.10
+RS 833.1
+
+641.711
+
+O sur le CO2
+
 a.
 
-elles sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou
-2, LAM;
+elles sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1
+ou 2, LAM;
 
 b.
 
@@ -3795,27 +3802,25 @@ de la somme des montants effectivement redistribués l’année précédente.
 2 Les assureurs informent leurs assurés du montant qui leur est redistribué en même
 
 temps qu’ils leur communiquent le montant de la prime pour l’année de prélèvement.
-
-113
-114
-
-RS 832.10
-RS 833.1
-
-51
-
-641.711
 Art. 123
-
-Impôts
 
 Indemnisation des assureurs
 
 Les assureurs reçoivent, à titre d’indemnisation des tâches qu’ils accomplissent en
 application de la présente ordonnance et de l’ordonnance du 12 novembre 1997 sur
-la taxe d’incitation sur les composés organiques volatils115, un montant total de
-30 centimes par assuré qui remplit les conditions fixées à l’art. 120, al. 3, au 1er
-janvier de l’année de prélèvement.
+la taxe d’incitation sur les composés organiques volatils115, un montant total
+de 30 centimes par assuré qui remplit les conditions fixées à l’art. 120, al. 3, au
+1er janvier de l’année de prélèvement.
+
+115
+
+RS 814.018
+
+51
+
+641.711
+
+Impôts
 
 Section 4
 
@@ -3865,20 +3870,6 @@ Organisation
 1 L’OFEV communique chaque année le facteur de répartition aux caisses de com-
 
 pensation.
-
-115
-116
-
-52
-
-RS 814.018
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-641.711
-
-O sur le CO2
-
 2 Les caisses de compensation communiquent chaque année aux employeurs ayant
 
 droit au remboursement de la taxe le facteur de répartition et la somme versée.
@@ -3892,6 +3883,17 @@ l’Office fédéral des assurances sociales.
 2 Il utilise à cet effet une clé de calcul qui tient compte du nombre d’employeurs
 
 tenus de remettre un décompte affiliés aux caisses de compensation concernées.
+
+116
+
+52
+
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+641.711
+
+O sur le CO2
 
 Chapitre 10 Formation, formation continue et information
 Art. 128
@@ -3916,9 +3918,6 @@ Art. 129
 Information
 
 L’OFEV informe le public en particulier:
-
-117
-
 a.
 
 des conséquences des changements climatiques;
@@ -3932,14 +3931,6 @@ c.
 
 des mesures visant à maîtriser les conséquences de l’augmentation de la
 concentration des gaz à effet de serre dans l’atmosphère.
-
-RS 412.10
-
-53
-
-641.711
-
-Impôts
 
 Chapitre 11 Exécution
 Art. 130
@@ -3958,6 +3949,21 @@ tions pour des réductions d’émissions réalisées en Suisse et l’encourage
 technologies visant la réduction des émissions de gaz à effet de serre.118
 4bis L’OFEN exécute, en accord avec l’OFEV, les dispositions concernant les aides
 financières globales pour l’assainissement énergétique des bâtiments.119
+117
+118
+
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+119 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+53
+
+641.711
+
+Impôts
+
 5 L’OFEV
 
 exécute, après consultation de l’OFEN, les dispositions concernant
@@ -3990,23 +3996,6 @@ Contrôles et obligation de renseigner
 1 Les autorités d’exécution sont habilitées à procéder en tout temps à des contrôles
 
 inopinés, notamment dans les entreprises couvertes par le SEQE, dans les entreprises
-118
-
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-119 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-120 Nouvelle teneur selon le ch. I de l’O du DETEC du 24 sept. 2015, en vigueur depuis le
-1er janv. 2016 (RO 2015 3939).
-121 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 3293).
-
-54
-
-641.711
-
-O sur le CO2
-
 ayant pris un engagement de réduction, dans les entreprises et chez les personnes
 assujetties à la taxe et dans les entreprises et chez les personnes qui présentent une
 demande de remboursement de la taxe sur le CO2.
@@ -4015,7 +4004,8 @@ demande de remboursement de la taxe sur le CO2.
 tenues de:
 a.
 
-fournir tous les renseignements nécessaires à l’exécution de la présente ordonnance;
+fournir tous les renseignements nécessaires à l’exécution de la présente
+ordonnance;
 
 b.
 
@@ -4029,16 +4019,32 @@ Traitement des données
 
 disposition des autorités qui en ont besoin pour l’exécution. Les autorités suivantes
 transmettent notamment aux autorités indiquées les données ci-après:
+
+120
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 24 sept. 2015, en vigueur depuis le
+1er janv. 2016 (RO 2015 3939).
+121 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3293).
+
+54
+
+641.711
+
+O sur le CO2
+
 a.
 
-l’OFROU transmet à l’OFEN les données nécessaires pour le calcul et le recouvrement de la sanction infligée aux grands importateurs (art. 31);
+l’OFROU transmet à l’OFEN les données nécessaires pour le calcul et le
+recouvrement de la sanction infligée aux grands importateurs (art. 31);
 
 b.122 l’OFEV transmet à l’OFEN les données nécessaires pour le contrôle:
 1. des demandes de délivrance d’attestations (art. 7, 12 et 12a),
 2. des demandes de définition d’un engagement de réduction, et
 3. des rapports de suivi (art. 9, 52, 72 et 91);
 c.123 l’AFD transmet à l’OFEV les données nécessaires pour le contrôle:
-1. du respect de l’obligation de compenser les émissions issues des carburants,
+1. du respect de l’obligation de compenser les émissions issues des
+carburants,
 2. des rapports de suivi (art. 9, 52, 72 et 91), et
 3. des demandes de délivrance d’attestations (art. 7, 12 et 12a);
 d.
@@ -4051,30 +4057,15 @@ la taxe sur le CO2.
 pour carburants et combustibles liquides (Carbura) peuvent échanger des données
 pour l’exécution des dispositions relatives à la compensation des émissions de CO2
 pour les carburants.124
-
-122
-
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-123 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-124 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 23 oct. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4479).
-
-55
-
-641.711
 Art. 135
-
-Impôts
 
 Adaptation des annexes
 
 Le DETEC adapte:
 a.
 
-l’annexe 2 en fonction des critères définis à l’art. 6, al. 2, de la loi sur le
-CO2;
+l’annexe 2 en fonction des critères définis à l’art. 6, al. 2, de la loi sur
+le CO2;
 
 b.
 
@@ -4092,8 +4083,31 @@ similaire;
 
 dbis.125 l’annexe 9, ch. 3, lorsque la décision 2014/746/UE126 est modifiée;
 e.
+122
+123
+124
+125
+126
 
 l’annexe 11 selon l’augmentation du montant de la taxe (art. 94, al. 1).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 23 oct. 2013, en vigueur depuis le
+1er janv. 2014 (RO 2013 4479).
+Introduite par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le
+ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
+Décision 2014/746/UE de la Commission du 27 octobre 2014 établissant, conformément
+à la directive 2003/87/CE du Parlement européen et du Conseil, la liste des secteurs et
+sous-secteurs considérés comme exposés à un risque important de fuite de carbone, pour
+la période 2015-2019, version du JO L 308 du 29.10.2014, p. 114.
+
+55
+
+641.711
+
+Impôts
 
 Chapitre 12 Dispositions finales
 Section 1
@@ -4103,18 +4117,6 @@ Art. 136
 Abrogation du droit en vigueur
 
 Les ordonnances suivantes sont abrogées:
-
-125
-126
-
-127
-128
-129
-130
-131
-
-56
-
 1.
 
 ordonnance du 22 juin 2005 sur l’imputation du CO2 127;
@@ -4137,23 +4139,6 @@ ordonnance du 24 novembre 2010 sur la compensation du CO2130;
 ordonnance du 16 décembre 2011 sur la réduction des émissions de CO2 des
 voitures de tourisme131.
 
-Introduite par le ch. I de l’O du 8 oct. 2014 (RO 2014 3293). Nouvelle teneur selon le
-ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2473).
-Décision 2014/746/UE de la Commission du 27 octobre 2014 établissant, conformément
-à la directive 2003/87/CE du Parlement européen et du Conseil, la liste des secteurs et
-sous-secteurs considérés comme exposés à un risque important de fuite de carbone, pour
-la période 2015-2019, version du JO L 308 du 29.10.2014, p. 114.
-[RO 2005 3581, 2007 2915 art. 33, 2012 1195]
-[RO 2007 2915, 2009 5945, 2010 953 2167, 2011 17 art. 6 1945 3331 annexe 3 ch. 15,
-2012 355 art. 29]
-[RO 2007 4531, 2011 6205]
-[RO 2011 17]
-[RO 2012 355 1817]
-
-641.711
-
-O sur le CO2
-
 Art. 137
 
 Modification du droit en vigueur
@@ -4168,9 +4153,9 @@ Art. 138
 
 Conversion des droits d’émission non utilisés
 
-1 Le 30 juin 2014, les droits d’émission non utilisés au cours de la période allant de
+1 Le 30 juin 2014, les droits d’émission non utilisés au cours de la période allant
 
-2008 à 2012 sont convertis comme suit:
+de 2008 à 2012 sont convertis comme suit:
 a.
 
 pour les entreprises couvertes par le SEQE: en droits d’émission au sens de
@@ -4189,6 +4174,28 @@ d’émissions réalisées en Suisse.
 2 Les entreprises ayant pris un engagement de réduction peuvent demander en tout
 
 temps que leurs crédits au sens de l’al. 1, let. b, soient convertis en attestations.
+
+127
+128
+129
+130
+131
+132
+
+56
+
+[RO 2005 3581, 2007 2915 art. 33, 2012 1195]
+[RO 2007 2915, 2009 5945, 2010 953 2167, 2011 17 art. 6 1945 3331 annexe 3 ch. 15,
+2012 355 art. 29]
+[RO 2007 4531, 2011 6205]
+[RO 2011 17]
+[RO 2012 355 1817]
+La mod. peut être consultée au RO 2012 7005.
+
+641.711
+
+O sur le CO2
+
 Art. 139
 
 Report des certificats de réduction des émissions non utilisés de la
@@ -4210,22 +4217,6 @@ gations internationales de la Suisse.
 4 Il accorde en priorité le report de certificats aux entreprises couvertes par le SEQE
 
 et aux entreprises ayant pris un engagement de réduction.
-
-132
-133
-
-La mod. peut être consultée au RO 2012 7005.
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-134 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-57
-
-641.711
-
-Impôts
-
 5 Les certificats de réduction des émissions qui ne sont pas reportés peuvent être
 
 remis jusqu’au 30 avril 2015 afin de remplir des obligations au sens de la présente
@@ -4260,7 +4251,23 @@ b.
 
 2014: 2,5 fois;
 
+133
+
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+134 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+135 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+136 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
+(RO 2014 3293).
+
+57
+
+641.711
 c.
+
+Impôts
 
 2015: 1,5 fois.
 
@@ -4282,20 +4289,6 @@ plan de suivi au sens de l’art. 51 au plus tard le 1er septembre 2013.
 
 l’obligation de participer au SEQE à partir de 2013 doivent déposer leur demande au
 plus tard le 1er juin 2013.
-
-135
-
-Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-136 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
-(RO 2014 3293).
-
-58
-
-641.711
-
-O sur le CO2
-
 Art. 143137
 Art. 144
 
@@ -4329,7 +4322,6 @@ la taxe sur le CO2 n’est pas remboursée.
 ne s’applique pas aux centrales visées par le champs d’application de
 l’arrêté fédéral du 23 mars 2007 concernant la compensation des émissions de CO2
 des centrales à cycles combinés alimentées au gaz138.
-
 Art. 146
 
 Remboursement de la taxe sur le CO2
@@ -4337,6 +4329,18 @@ Remboursement de la taxe sur le CO2
 1 L’AFD peut procéder, sur demande, à un remboursement provisoire de la taxe sur
 
 le CO2 si les conditions suivantes sont réunies:
+137
+138
+
+58
+
+Abrogé par le ch. I de l’O du 8 oct. 2014, avec effet au 1er déc. 2014 (RO 2014 3293).
+RO 2008 5
+
+641.711
+
+O sur le CO2
+
 a.
 
 l’entreprise a pris un engagement de réduction au cours de la période allant
@@ -4344,26 +4348,13 @@ de 2008 à 2012;
 
 b.
 
-elle a notifié à l’OFEV son obligation de participer au SEQE à partir de
-2013 ou a déposé une demande de définition d’un engagement de réduction
-ou de participation au SEQE à partir de 2013.
+elle a notifié à l’OFEV son obligation de participer au SEQE à partir
+de 2013 ou a déposé une demande de définition d’un engagement de réduction ou de participation au SEQE à partir de 2013.
 
 2 Lorsqu’une entreprise ne remplit pas les conditions de participation au SEQE ou
 
 que la demande de définition d’un engagement de réduction est refusée, elle doit
 restituer les sommes remboursées provisoirement, intérêts compris.
-
-137
-138
-
-Abrogé par le ch. I de l’O du 8 oct. 2014, avec effet au 1er déc. 2014 (RO 2014 3293).
-RO 2008 5
-
-59
-
-641.711
-
-Impôts
 
 Section 2a139
 Dispositions transitoires relatives à la modification du 8 octobre 2014
@@ -4398,34 +4389,28 @@ avant le 30 avril 2015, doivent être remplacés par le même nombre de certific
 réduction des émissions au sens de l’art. 4 pouvant être pris en compte conformément aux règles du Protocole de Kyoto.
 3 Les certificats de réduction des émissions échus sont supprimés.
 
-Section 2b141
-Dispositions transitoires relatives à la modification du 22 juin 2016
-Art. 146c
-1 Les
-
-art. 104 à 110, 112 et 113 de l’ancienne version ainsi que l’art. 111a
-s’appliquent pour les conventions-programmes visées à l’art. 34, al. 1, let. a, de la loi
-sur le CO2 conclues avant l’entrée en vigueur de la présente modification du 22 juin
-2016; l’art. 111 ne s’applique pas.
-
-2 Les moyens financiers non utilisés des conventions-programmes conclues avant
-
-l’entrée en vigueur de la présente modification du 22 juin 2016 sont restitués à la
-Confédération par le canton au plus tard trois ans après l’expiration de la convention-programme.
-
 139
 
 Introduite par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 140 RS 0.814.011
-141 Introduite par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2473).
 
-60
+59
 
 641.711
 
-O sur le CO2
+Impôts
+
+Section 2b141
+Dispositions transitoires relatives à la modification du 22 juin 2016
+Art. 146c
+1 Les art. 104 à 110, 112 et 113 de l’ancienne version ainsi que l’art. 111a s’appliquent pour les conventions-programmes visées à l’art. 34, al. 1, let. a, de la loi sur
+le CO2 conclues avant l’entrée en vigueur de la présente modification du 22 juin
+2016; l’art. 111 ne s’applique pas.
+2 Les moyens financiers non utilisés des conventions-programmes conclues avant
+
+l’entrée en vigueur de la présente modification du 22 juin 2016 sont restitués à la
+Confédération par le canton au plus tard trois ans après l’expiration de la convention-programme.
 
 Section 3
 
@@ -4434,11 +4419,16 @@ Entrée en vigueur
 Art. 147
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-61
+141
+
+60
+
+Introduite par le ch. I de l’O du 22 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2473).
 
 641.711
 
-Impôts
+O sur le CO2
 
 Annexe 1
 (art. 1, al. 2)
@@ -4487,8 +4477,6 @@ Trifluorure d’azote
 CO2
 CH4
 N2O
-
-62
 
 Effet en éq.-CO2
 
@@ -4558,9 +4546,11 @@ NF3
 22 800
 17 200
 
+61
+
 641.711
 
-O sur le CO2
+Impôts
 
 Annexe 2142
 (art. 4, al. 2, let. b)
@@ -4577,8 +4567,8 @@ Nations Unies;
 b.
 
 les certificats pour des réductions d’émissions obtenues pour des projets de
-séquestration biologique du CO2 ou de captage et stockage géologique du
-CO2;
+séquestration biologique du CO2 ou de captage et stockage géologique
+du CO2;
 
 c.
 
@@ -4614,6 +4604,9 @@ un refus de la prise en compte s’impose en raison de la politique extérieure
 et de développement de la Suisse.
 
 3. Le ch. 1, let. a, ne s’applique pas:
+
+142
+
 a.
 
 aux certificats de réduction des émissions découlant de projets au sens de
@@ -4626,18 +4619,15 @@ aux certificats de réduction des émissions découlant de projets au sens de
 l’art. 6 du Protocole de Kyoto du 11 décembre 1997 pour des réductions
 d’émissions réalisées avant le 1er janvier 2013.
 
-142
-
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 143 RS 0.814.011
 
-63
+62
+
+O sur le CO2
 
 641.711
-
-Impôts
-
 Annexe 3144
 (art. 5, al. 1, let. a)
 
@@ -4651,13 +4641,10 @@ en ayant recours à l’énergie nucléaire;
 
 b.
 
-par séquestration de CO2 biologique ou géologique, sauf séquestration de
-CO2 dans les produits en bois;
+par séquestration de CO2 biologique ou géologique, sauf séquestration
+de CO2 dans les produits en bois;
 
 bbis. par régénération de marais et de zones humides;
-
-144
-
 c.
 
 par le biais de la recherche et du développement ou de l’information et du
@@ -4677,22 +4664,24 @@ f.
 
 par le remplacement de chaudières à combustibles fossiles par des chaudières à combustibles fossiles.
 
+144
+
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 145 RS 641.61
 
-64
+63
 
 641.711
 
-O sur le CO2
+Impôts
 
 Annexe 4
 (art. 25, al. 2)
 
 Calcul des émissions de CO2 déterminantes pour les voitures
-de tourisme en l’absence des informations visées aux art. 24 ou
-25, al. 1
+de tourisme en l’absence des informations visées aux art. 24
+ou 25, al. 1
 1
 
 Calcul des émissions de CO2 déterminantes
@@ -4705,8 +4694,6 @@ Moteur à essence et boîte à vitesses manuelle146:
 
 Moteur à essence et boîte à vitesses automatique:
 
-CO2 = 0,047 m + 0,561 p + 56,621
-CO2 = 0,102 m + 0,328 p + 9,481
 1.3
 
 Moteur à essence et moteur électrique hybride:
@@ -4715,6 +4702,8 @@ Moteur à essence et moteur électrique hybride:
 
 Moteur diesel et boîte à vitesses manuelle:
 
+CO2 = 0,047 m + 0,561 p + 56,621
+CO2 = 0,102 m + 0,328 p + 9,481
 CO2 = 0,116 m – 57,147
 CO2 = 0,108 m – 11,371
 1.5
@@ -4739,6 +4728,9 @@ puissance maximale du moteur exprimée en kW
 Valeur arrondie de la masse de CO2
 
 La masse combinée de CO2 est arrondie comme suit au chiffre entier le plus proche:
+
+146
+
 a.
 
 si la première décimale est égale ou inférieure à 4, le total est arrondi à
@@ -4749,18 +4741,16 @@ b.
 si la première décimale est égale ou supérieure à 5, le total est arrondi à
 l’unité supérieure.
 
-146
-
 Seules les voitures de tourisme équipées d’une boîte à vitesse purement mécanique munie
 du code «m?» selon la liste des abréviations de l’OFROU sont considérées à embrayage
 manuel.
 147 RS 741.41
 
-65
+64
 
 641.711
 
-Impôts
+O sur le CO2
 
 Annexe 5148
 (art. 28, al. 1)
@@ -4822,16 +4812,17 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 148
 
-Mise à jour selon le ch. I des O du DETEC du 9 mai 2014 (RO 2014 1103), du
-25 mars 2015 (RO 2015 1043) et du 7 avr. 2016, en vigueur depuis le 1er mai 2016
+Mise à jour selon le ch. I des O du DETEC du 9 mai 2014 (RO 2014 1103), du 25 mars
+2015 (RO 2015 1043) et du 7 avr. 2016, en vigueur depuis le 1er mai 2016
 (RO 2016 1161).
 149 RS 741.41
 
-66
-
-O sur le CO2
+65
 
 641.711
+
+Impôts
+
 Annexe 6150
 (art. 40, al. 1)
 
@@ -4879,8 +4870,8 @@ puissance calorifique totale de combustion supérieure à 20 MW sont exploitées
 9.
 
 production ou transformation de métaux non ferreux, y compris la production d’alliages, l’affinage, le moulage en fonderie, lorsque des unités de
-combustion d’une puissance calorifique totale de combustion supérieure à
-20 MW sont exploitées;
+combustion d’une puissance calorifique totale de combustion supérieure
+à 20 MW sont exploitées;
 
 10. production de ciment clinker dans des fours rotatifs avec une capacité de
 production installée supérieure à 500 tonnes par jour ou dans d’autres types
@@ -4894,11 +4885,11 @@ Mise à jour selon le ch. II de l’O du 8 oct. 2014 (RO 2014 3293) et le ch. 2 
 à l’O du 4 déc. 2015 sur les déchets, en vigueur depuis le 1er janv. 2016 (RO 2015 5699).
 151 RS 814.600
 
-67
+66
+
+O sur le CO2
 
 641.711
-
-Impôts
 
 13. fabrication de produits céramiques par cuisson, notamment de tuiles, de
 briques, de pierres réfractaires, de carrelages, de grès ou de porcelaine, avec
@@ -4924,11 +4915,11 @@ une capacité de production installée supérieure à 100 tonnes par jour;
 25 tonnes par jour;
 25. production de soude (Na2CO3) et de bicarbonate de sodium (NaHCO3).
 
-68
+67
 
 641.711
 
-O sur le CO2
+Impôts
 
 Annexe 7152
 (art. 42, al. 1, let. a, 66, al. 1, let. a et b, et 66, al. 3, let. a et b)
@@ -4990,14 +4981,14 @@ en fil de fer ou d’acier, de chaînes ou de ressorts;
 de compresseurs, d’automobiles, d’autres véhicules ou de moteurs;
 152
 
+68
+
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293) .
 
-69
+O sur le CO2
 
 641.711
-
-Impôts
 
 18. exploitation de bains, de patinoires artificielles, d’hôtels utilisés à des fins
 touristiques ou de bateaux à vapeur;
@@ -5008,11 +4999,11 @@ entreprises exerçant des activités visées aux ch. 1 à 19 et 21;
 21 nettoyage de fûts, de conteneurs et d’autres récipients utilisés dans le cadre
 d’activités listées dans cette annexe.
 
-70
+69
 
 641.711
 
-O sur le CO2
+Impôts
 
 Annexe 8153
 (art. 45, al. 1)
@@ -5045,14 +5036,14 @@ SEQE, qui avait jusque-là produit la chaleur qui lui était nécessaire à part
 
 153
 
+70
+
 Mise à jour selon le ch. II de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 
-71
-
 641.711
 
-Impôts
+O sur le CO2
 
 Annexe 9154
 (art. 46, al. 1, et 46c, al. 3)
@@ -5071,8 +5062,8 @@ Produit
 
 Référentiel
 (nombre de droits
-d’émission par tonne de
-produits fabriqués)
+d’émission par tonne
+de produits fabriqués)
 
 Coke
 Minerais aggloméré
@@ -5140,21 +5131,21 @@ Carton couché
 
 154
 
-72
-
 Mise à jour selon le ch. II des O du 8 oct. 2014 (RO 2014 3293) et du 22 juin 2016, en
 vigueur depuis le 1er août 2016 (RO 2016 2473).
 
+71
+
 641.711
 
-O sur le CO2
+Impôts
 
 Produit
 
 Référentiel
 (nombre de droits
-d’émission par tonne de
-produits fabriqués)
+d’émission par tonne
+de produits fabriqués)
 
 Acide nitrique
 Acide adipique
@@ -5230,11 +5221,11 @@ d’électricité.
 Aucun droit d’émission n’est attribué à titre gratuit pour la chaleur produite
 lors de la fabrication d’acide nitrique.
 
-73
+72
 
 641.711
 
-Impôts
+O sur le CO2
 
 2
 
@@ -5312,17 +5303,16 @@ pour 2017: 0,5143
 
 155
 
-74
-
 Voir note de bas de page relative à l’art. 135, let. dbis.
 
+73
+
 641.711
-
-O sur le CO2
-
 3.1.6
 3.1.7
 3.1.8
+
+Impôts
 
 pour 2018: 0,4429
 pour 2019: 0,3714
@@ -5346,10 +5336,12 @@ qu’avec de l’électricité, 0,465 tonne de CO2 par MWh est déduite pour les
 émissions indirectes liées à la consommation d’électricité.
 Dans de tels cas, la quantité de droits d’émission attribués chaque année à
 titre gratuit est calculée comme suit:
-Attributioni = (Edirectes/(Edirectes+Eindirectes))* Réf * NA * CAi * FCSi
+Attributioni = (Edirectes / (Edirectes + Eindirectes)) * Réf * NA * CAi * FCSi
 Attributioni Attribution pour l’année i
 
 4.2
+
+74
 
 Edirectes
 
@@ -5399,9 +5391,11 @@ laine minérale
 plaques de plâtre
 4.2.7
 noir de carbone
-75
 
 641.711
+
+O sur le CO2
+
 4.2.8
 4.2.9
 4.2.10
@@ -5409,10 +5403,6 @@ noir de carbone
 4.2.12
 4.2.13
 4.2.14
-
-76
-
-Impôts
 
 ammoniac
 vapocrackage
@@ -5422,9 +5412,11 @@ hydrogène
 gaz de synthèse
 oxyde d’éthylène et glycols d’éthylène
 
+75
+
 641.711
 
-O sur le CO2
+Impôts
 
 Annexe 10156
 (art. 86, al. 1, et 89, al. 2)
@@ -5443,10 +5435,11 @@ en t de CO2/1000 kg en t de CO2/TJ
 Facteur d’émission
 en t de CO2/m3
 
-2710.1211
-
-Essence et ses fractions, sans l’essence
+Essence et ses fractions et part d’huile
+minérale dans des
+mélanges de ce numéro, sans l’essence
 pour avions
+Essence pour avions
 
 3,15
 
@@ -5454,19 +5447,13 @@ pour avions
 
 2,32
 
-ex 2710.1211
-
-Essence pour avions
-
-3,17
-
 72,50
 
 2,27
 
 2710.1911
 
-Pétrole, y. c. pétrole
+Pétrole, y c. pétrole
 pour avions
 
 3,14
@@ -5477,23 +5464,56 @@ pour avions
 
 2710.1912
 
-Huile diesel
-
+Huile diesel et part
 3,15
+d’huile minérale dans
+des mélanges de ce
+numéro
+Part d’huile minérale 3,15
+dans des mélanges de
+ce numéro
 
 73,30
 
 2,62
+
+73,30
+
+2,62
+
+56,4
+
+1,16
+
+56,4
+
+0,002
+
+65,50
+
+1,63
+
+73,80
+
+2,32
+
+73,30
+
+2,62
+
+2710.1211
+
+ex 2710.1211
+
+2710.2010
+
+3,17
 
 2711.1110
 
 Gaz naturel liquéfié
 
 2,58
-
-56,4
-
-1,16
 
 2711.2110
 
@@ -5502,42 +5522,55 @@ gazeux
 
 2,58
 
-56,4
-
-0,002
-
-GPL (butane,
-propane)
+GPL (butane, propane)
 
 3,01
 
-65,50
-
-1,63
-
 ex 2711
 
+3824.9920
+
+Part d’huile minérale 3,15
+dans des mélanges de
+ce numéro
+
+3826.0010
+
+Part d’huile minérale 3,15
+dans des mélanges de
+ce numéro
+
 pour un pouvoir
-calorifique (PCl)
-de 42,6 MJ/kg
+calorifique (PCl) de
+42,6 MJ/kg
+
 pour un pouvoir
-calorifique (PCl)
-de 43,7 MJ/kg
+calorifique (PCl) de
+43,7 MJ/kg
 pour un pouvoir
-calorifique (PCl)
-de 43,2 MJ/kg
+calorifique (PCl) de
+43,2 MJ/kg
 pour un pouvoir
-calorifique (PCl)
-de 43,0 MJ/kg
+calorifique (PCl) de
+43,0 MJ/kg
 pour un pouvoir
-calorifique (PCl)
-de 45,7 MJ/kg
+calorifique (PCl) de
+43,0 MJ/kg
 pour un pouvoir
-calorifique (PCl)
-de 45,7 MJ/kg
+calorifique (PCl) de
+45,7 MJ/kg
 pour un pouvoir
-calorifique (PCl)
-de 46,0 MJ/kg
+calorifique (PCl) de
+45,7 MJ/kg
+pour un pouvoir
+calorifique (PCl) de
+46,0 MJ/kg
+pour un pouvoir
+calorifique (PCl) de
+42,6 MJ/kg
+pour un pouvoir
+calorifique (PCl) de
+43,0 MJ/kg
 
 pour une densité*
 de 737 kg/m3
@@ -5551,44 +5584,53 @@ de 799 kg/m3
 pour une densité*
 de 830 kg/m3
 
+pour une densité*
+de 830 kg/m3
+
 pour une densité**
 de 451 kg/m3
 
 pour une densité***
-de 0.795 kg/m3
+de 0,795 kg/m3
 
 pour une densité*
 de 540 kg/m3
+
+pour une densité*
+de 737 kg/m3
+
+pour une densité*
+de 830 kg/m3
 
 *
 à 15 °C
 ** à –161,5 °C
 *** à 0 °C, 1 bar
-
 156
 
-Nouvelle teneur selon le ch. II de l’O du 22 juin 2016, en vigueur depuis le 1er janv. 2017
-(RO 2016 2473).
-157 RS 632.10, annexe
+Nouvelle teneur selon le ch. 2 de l’annexe 3 à l’O du 29 mars 2017 concernant
+l’inventaire fédéral des paysages, sites et monuments naturels, en vigueur depuis le
+1er juin 2017 (RO 2017 2815).
+157 RS 632.10 annexe
 
-77
+76
 
 641.711
 
-Impôts
+O sur le CO2
 
 Annexe 11158
 (art. 94, al. 2)
 
-Tarif de la taxe sur le CO2 appliquée aux combustibles:
-84 francs par tonne de CO2
+Tarif de la taxe sur le CO2 appliquée aux combustibles: 84 francs
+par tonne de CO2
 No du tarif
 des douanes159
 
 Désignation de la marchandise
 
-Montant de la taxe
-en francs
+Montant de la
+taxe en francs
 par 1000 kg
 
 2701.
@@ -5634,8 +5676,6 @@ par 1000 l
 1991
 1992
 
-158
-
 Huiles de pétrole ou de minéraux bitumineux, autres que les
 huiles brutes; préparations non dénommées ni comprises
 ailleurs, contenant en poids 70 % ou plus d’huiles de pétrole ou
@@ -5664,18 +5704,20 @@ autres que les déchets d’huiles:
 211.70
 222.60
 
+158
+
 Nouvelle teneur selon le ch. II de l’O du DETEC du 24 sept. 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 3939).
 159 RS 632.10, annexe
 
-78
+77
 
 641.711
 
-O sur le CO2
-
 No du tarif
 des douanes
+
+Impôts
 
 Désignation de la marchandise
 
@@ -5769,6 +5811,8 @@ par 1000 l
 0090
 …
 
+78
+
 Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole
 ni de minéraux bitumineux ou en contenant moins de 70 % en
 poids:
@@ -5777,11 +5821,3 @@ Combustibles issus d’autres produits de base fossiles
 
 220.10
 194.90
-
-79
-
-641.711
-
-80
-
-Impôts
