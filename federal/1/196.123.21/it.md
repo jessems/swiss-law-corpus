@@ -4,8 +4,8 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Egitto (O-Egitto)"
 lang: "it"
-version: "2017-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170211-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 di blocco di valori patrimoniali nel contesto dell’Egitto
 (O-Egitto)
-del 25 maggio 2016 (Stato 11 febbraio 2017)
+del 25 maggio 2016 (Stato 1° giugno 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 30 della legge del 18 dicembre 20151 sui valori patrimoniali
@@ -98,7 +98,6 @@ sviluppo urbano
 Mohamed Zoheir Mohamed Wahid Garana, ex ministro del turismo
 Habib Ibrahim El Adli, ex ministro dell’interno
 Ahmed Ezz, ex segretario dell’organizzazione nel Partito nazionale democratico
-Rachid Mohamed Rachid, ex ministro del commercio e dell’industria
 Elham Sayed Salem Sharshar, moglie dell’ex ministro dell’interno Habib Ibrahim
 El Adli
 Mohamed Ibrahim Ibrahim Soliman, nato il 6 giugno 1946, ex ministro dell’habitat
@@ -110,8 +109,8 @@ Hussein Rasikh (passaporto numero A00533208)
 
 3
 
-Aggiornato dai n. I delle O del DFAE del 14 ott. 2016 (RU 2016 3817) e del 21 dic. 2016,
-in vigore dall’11 feb. 2017 (RU 2017 247).
+Aggiornato dai n. I delle O del DFAE del 14 ott. 2016 (RU 2016 3817), del 21 dic. 2016
+(RU 2017 247) e del 13 apr. 2017, in vigore dal 1° giu. 2017 (RU 2017 2807).
 
 3
 

@@ -4,8 +4,8 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit Ägypten (Ägypten-Verordnung)"
 lang: "de"
-version: "2017-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170211-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Zusammenhang mit Ägypten
 196.123.21
 
 (Ägypten-Verordnung)
-vom 25. Mai 2016 (Stand am 11. Februar 2017)
+vom 25. Mai 2016 (Stand am 1. Juni 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 30 des Bundesgesetzes vom 18. Dezember 20151
@@ -98,7 +98,6 @@ Dienstleistungen und Stadtentwicklung
 Mohamed Zoheir Mohamed Wahid Garana, ehemaliger Tourismusminister
 Habib Ibrahim El Adli, ehemaliger Innenminister
 Ahmed Ezz, ehemaliger Organisationssekretär der Nationaldemokratischen Partei
-Rachid Mohamed Rachid, ehemaliger Handels- und Industrieminister
 Elham Sayed Salem Sharshar, Ehefrau des ehemaligen Innenministers Habib Ibrahim El Adli
 Mohamed Ibrahim Ibrahim Soliman, geboren am 6. Juni 1946, ehemaliger Minister
 für Wohnungsbau
@@ -111,8 +110,9 @@ Magdy Hussein Rasikh (Passnummer A00533208)
 
 3
 
-Bereinigt gemäss Ziff. I der V des EDA vom 14. Okt. 2016 (AS 2016 3817) und vom
-21. Dez. 2016, in Kraft seit 11. Febr. 2017 (AS 2017 247).
+Bereinigt gemäss Ziff. I der V des EDA vom 14. Okt. 2016 (AS 2016 3817), vom
+21. Dez. 2016 (AS 2017 247) und vom 13. April 2017, in Kraft seit 1. Juni 2017
+(AS 2017 2807).
 
 3
 
