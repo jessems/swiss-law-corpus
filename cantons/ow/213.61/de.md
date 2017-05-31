@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.61"
 title: "Verordnung über die Grundbuchgebühren"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/68721/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/68723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13416"
 format: "pdf"
 ---
@@ -12,20 +12,22 @@ format: "pdf"
 213.61
 Verordnung
 über die Grundbuchgebühren
-vom 15. März 2012 1
+vom 15. März 20121
+
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung von Artikel 954 des Schweizerischen Zivilgesetzbuches
-(ZGB) vom 10. Dezember 1907 2,
-gestützt auf Artikel 17, 165 und 177 des Gesetzes betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 1911 3,
+(ZGB) vom 10. Dezember 19072,
+gestützt auf Artikel 17 und 168k Absatz 1 des Gesetzes betreffend die
+Einführung des Schweizerischen Zivilgesetzbuches vom 30. April 19113,4
 beschliesst:
+
 I. Allgemeine Bestimmungen
 Art. 1
 
 Gebührenpflicht
 
 Amtshandlungen des Grundbuchs sind im Rahmen des allgemeinen
-Gebührengesetzes 4 und dieser Verordnung gebührenpflichtig.
+Gebührengesetzes5 und dieser Verordnung gebührenpflichtig.
 Art. 2
 
 Gebührenpflichtige Person
@@ -37,61 +39,66 @@ Art. 3
 
 Umfang
 
+1
+
 In den Gebühren ist die Entschädigung für die mit den betreffenden
 Geschäften
 ordentlicherweise
 verbundene
 amtliche
 Tätigkeit,
-einschliesslich übliche Vorbereitungsarbeiten, Papier, Formulare und
-Stempelung, inbegriffen.
-
 1
 
-Direkte Auslagen, wie Porti, Telefongebühren, Ausweise, Depotkosten,
-Publikationen usw. sind besonders zu vergüten.
+OGS 2012, 19, geändert durch Nachtrag zum Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft
+und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung
+vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS
+2017, 26)
 2
-
-1
-2
-3
-4
-
-OGS 2012, 19
 SR 210
+3
 GDB 210.1
+4
+Geändert durch Nachtrag vom 1. Dezember 2016
+5
 GDB 643.1
 
 213.61
+
+einschliesslich übliche Vorbereitungsarbeiten, Papier, Formulare und
+Stempelung, inbegriffen.
+2
+
+Direkte Auslagen, wie Porti, Telefongebühren, Ausweise, Depotkosten,
+Publikationen usw. sind besonders zu vergüten.
+3
+
 Bei amtlichen Verrichtungen ausserhalb des Amtslokals werden die
 Entschädigungen zusätzlich in Rechnung gestellt, wie sie sich gemäss
-den Bestimmungen des allgemeinen Gebührengesetzes 5 ergeben.
-
-3
+den Bestimmungen des allgemeinen Gebührengesetzes 6 ergeben.
+4
 
 Entschädigungen für amtliche Tätigkeiten, die im vorliegenden Tarif
 nicht aufgeführt sind, werden nach dem Zeitaufwand sowie entsprechend
 der Bedeutung des Geschäfts für den Auftraggeber berechnet.
-
-4
-
 Art. 4
 
 Rechnung
 
-Der Regierungsrat erlässt Vorschriften über die Rechnungsführung und
-die Rechnungsstellung 6.
-
 1
+
+Der Regierungsrat erlässt Vorschriften über die Rechnungsführung und
+die Rechnungsstellung7.
+2
 
 Die Rechnungsstellung hat detailliert auf einheitlichem Formular zu
 erfolgen.
-
-2
-
 Art. 5
 
 Vertragssumme
+
+1
 
 Bei einer Gebührenberechnung nach dem Wert gilt als Vertragssumme
 der Gesamtbetrag aller der veräussernden oder belasteten Person
@@ -100,12 +107,9 @@ erbringenden Leistungen. Enthält der Rechtsgrundausweis darüber keine
 Angaben oder liegt der Wert unterhalb der Steuerschatzung, so gilt diese
 als Vertragssumme; bei Fehlen einer Steuerschatzung gilt der mittlere
 Verkehrswert.
-
-1
+2
 
 Bei periodischen Vertragsleistungen gilt als Grundlage der Gebührenberechnung der zwanzigfache Betrag der Jahresleistung.
-
-2
 
 II. Gebührentarif
 Art. 6
@@ -117,24 +121,23 @@ An Gebühren werden erhoben:
 
 Für die Übertragung des Eigentums und die Eintragung oder
 Übertragung eines selbstständigen und dauernden Rechts
-beträgt die Gebühr 1,5 ‰ bis Fr. 1 000 000.–, plus 1 ‰ vom
-Mehrbetrag über Fr. 1 000 000.–, mindestens pro
-Grundstück
-Die Gesamtgebühr für eine Handänderung beträgt
 
-5
 6
-
-2
 
 GDB 643.1
 GDB 213.611
 
+7
+
+2
+
 Fr.
 
-50.–
-
 213.61
+beträgt die Gebühr 1,5 ‰ bis Fr. 1 000 000.–, plus 1 ‰ vom
+Mehrbetrag über Fr. 1 000 000.–, mindestens pro
+Grundstück
+Die Gesamtgebühr für eine Handänderung beträgt
 höchstens
 2.
 
@@ -147,6 +150,7 @@ Vertragssumme niedriger oder nicht angegeben ist. Bei der
 Verlängerung eines selbstständigen und dauernden Rechts
 beträgt die Gebühr
 
+50.–
 15 000.–
 
 100.–
@@ -202,6 +206,10 @@ Miteigentum beträgt die Gebühr
 
 7.
 
+3
+
+213.61
+
 Art. 7
 
 Stockwerkeigentum (eingeschlossen selbstständiges
@@ -215,15 +223,10 @@ Fr.
 Für die Begründung von Stockwerkeigentum und
 selbstständigem Miteigentum beträgt die Gebühr 0,5 ‰ des
 Steuerwertes der Liegenschaft oder des
-3
-
-213.61
 Baurechtsgrundstücks, mindestens
-
-200.–
-
 höchstens
 
+200.–
 15 000.–
 
 Für Gebäude, die sich noch im Bau befinden, errechnet sich
@@ -235,25 +238,25 @@ Gebäudewerts gemäss Baukostenvoranschlag.
 
 Für die Löschung eines Stockwerkeigentumsverhältnisses
 beträgt die Gebühr
-7
 
-Für die Änderung der Wertquoten beträgt die Gebühr
+100.–
 
-Art. 8
+Für die Änderung der Wertquoten8 beträgt die Gebühr
 
 60.–
+
+Art. 8
 
 Konzessionen
 
 An Gebühren werden erhoben:
-
-Fr.
-8
-
 1.
 
 Für die Eintragung einer Wasserrechtskonzession
-oder eines Bergwerks 9 beträgt die Gebühr
+oder eines Bergwerks10 beträgt die Gebühr
+
+Fr.
+9
 
 2.
 
@@ -270,13 +273,17 @@ Art. 9
 
 200.– bis 1 500.–
 
-100.–
-
 Dienstbarkeiten und Grundlasten
 a. Eintragungen und Änderungen
 
 An Gebühren werden erhoben:
 1.
+
+8
+9
+10
+
+4
 
 100.–
 
@@ -291,14 +298,19 @@ des Gesamtwerts, mindestens
 
 80.–
 
+Art. 712e Abs. 2 ZGB (SR 210)
+Art. 8 GBV (SR 211.432.1)
+Art. 10 GBV (SR 211.432.1)
+
+213.61
+
 2.
+3.
 
 Für die Änderung oder Ergänzung einer Dienstbarkeit oder
 Grundlast beträgt die Gebühr
 
 40.–
-
-3.
 
 Erfolgt der Eintrag, die Ergänzung oder die Änderung auf
 mehr als einem Grundstück, bei Grunddienstbarkeiten auf
@@ -307,33 +319,18 @@ weitere Grundstück zu berechnen
 
 10.–
 
-7
-8
-9
-
-4
-
-Art. 712e Abs. 2 ZGB (SR 210)
-Art. 8 GBV (SR 211.432.1)
-Art. 10 GBV (SR 211.432.1)
-
-213.61
 Art. 10
 
 b. Löschungen
 
 An Gebühren werden erhoben:
-
-Fr.
-
 1.
+2.
 
 Für die Löschung einer Dienstbarkeit oder Grundlast beträgt
 die Gebühr
 
 20.–
-
-2.
 
 Erfolgt die Löschung auf mehr als einem Grundstück, bei
 Grunddienstbarkeiten auf mehr als zwei Grundstücken, so
@@ -355,19 +352,22 @@ Gebühr 2 ‰ von der Pfandsumme bis Fr. 500 000.– plus
 Mehrbetrag über Fr. 1 000 000.–, mindestens
 höchstens
 
+2.
+3.
+
+4.
+
+Fr.
+
 Fr.
 
 50.–
 10 000.–
 
-2.
-
 Für die Eintragung der Erhöhung der Pfandsumme wird die
 Gebühr gemäss Ziffer 1 bezogen, mindestens
 
 50.–
-
-3.
 
 Für die Löschung eines Pfandrechts beträgt die Gebühr
 
@@ -385,25 +385,21 @@ des Ansatzes gemäss Ziffer 1, mindestens
 
 50.–
 
-4.
-
 Bei der Umwandlung von Grundpfandrechten, bei einer
 Pfandrechtserneuerung und bei der Auswechslung der
 Pfandforderung beträgt die Gebühr einen Viertel des
 Ansatzes gemäss Ziffer 1. Allfällige Löschungs- oder
+5
+
+213.61
+
 Zusammenlegungsgebühren sind zusätzlich gemäss Ziffer 3
 und Art. 12 Ziff. 2 dieser Verordnung zu berechnen.
-
 5.
 
 Bei der Umwandlung eines Papier-Schuldbriefes in einen
 Register-Schuldbrief und umgekehrt beträgt die Gebühr
 
-50.–
-
-5
-
-213.61
 Art. 12
 
 b. Verschiedene Verrichtungen
@@ -411,11 +407,12 @@ b. Verschiedene Verrichtungen
 An Gebühren werden erhoben:
 1.
 
-Fr.
+50.–
 
 Für die Eintragung einer leeren Pfandstelle beträgt die
 Gebühr
 
+Fr.
 40.–
 
 Die Löschung ist gebührenfrei.
@@ -433,6 +430,18 @@ höchstens
 Grundlage für die Berechnung bilden bei der
 Zusammenlegung die bisherigen und bei der Aufteilung die
 neuen Eintragungen.
+3.
+
+4.
+5.
+
+6.
+7.
+
+11
+
+6
+
 Für die Herabsetzung der Pfandsumme, die Änderung des
 Zinsfusses oder des Zinstermins, die Änderung oder die
 Löschung einer Bemerkung zu den Grundpfandeinträgen,
@@ -441,32 +450,24 @@ beträgt die Gebühr je
 
 30.–
 
-4.
-
 Bei der Verteilung einer Pfandhaft und bei Pfandaustausch
 beträgt die Gebühr für jedes Pfandrecht
 
 30.–
-
-5.
 
 Für Rang- und/oder Vorgangsänderungen sowie Rangvoroder Nachstellungen beträgt die Gebühr für jedes
 Pfandrecht
 
 30.–
 
-6.
-
 Für Pfandvermehrung und Pfandentlassung beträgt die
 Gebühr für jedes Pfandrecht
 
 30.–
 
-7.
-
-Für die Angabe eines neuen Gläubigers im Grundbuch
-und die Angabe des Bevollmächtigten bei Schuldbrief und
-Gült 11 beträgt die Gebühr je
+Für die Angabe eines neuen Gläubigers im Grundbuch11 und
+die Angabe des Bevollmächtigten bei Schuldbrief beträgt die
+Gebühr je
 
 40.–
 
@@ -476,9 +477,9 @@ weitere Pfandrecht
 
 10.–
 
-3.
+Art. 66 GBV (SR 211.432.1)
 
-10
+213.61
 
 Die Löschung ist gebührenfrei.
 8.
@@ -487,35 +488,21 @@ In den Gebühren für die Eintragungen im Hauptbuch sind
 die entsprechenden Änderungen im Pfandtitel oder die
 Entkräftung des Titels inbegriffen.
 
-10
-
-Art. 66 GBV (SR 211.432.1)
-Art. 51 GBV (SR 211.432.1)
-
-11
-
-6
-
-213.61
 Art. 13
 
 c. Pfandtitel
 
 An Gebühren werden erhoben:
-
-Fr.
-
 1.
+2.
 
 Für die Ausfertigung eines Pfandtitels samt Unterzeichnung
 beträgt die Gebühr
 
 50.–
 
-2.
-
 Für einen Auszug aus dem Grundbuch über die Eintragung
-einer Grundpfandverschreibung 12 beträgt die Gebühr
+einer Grundpfandverschreibung12 beträgt die Gebühr
 
 50.–
 
@@ -525,6 +512,8 @@ Vormerkungen
 
 An Gebühren werden erhoben:
 1.
+
+Fr.
 
 Fr.
 
@@ -558,12 +547,23 @@ Die Löschung ist gebührenfrei
 
 Für die übrigen Vormerkungen beträgt die Gebühr
 
-40.–
-
 5.
 
 Muss eine Vormerkung auf mehr als drei Grundstücken
 gemacht werden, so ist zusätzlich für jedes weitere
+
+12
+
+Art. 825 ZGB (SR 210)
+
+40.–
+
+7
+
+213.61
+
+6.
+
 Grundstück zu berechnen
 
 10.–
@@ -574,15 +574,7 @@ Gebühren gemäss Ziffer 1 bezogen, mindestens
 
 40.–
 
-6.
-
 Bei der Verlängerung des Vormerkungsschutzes bei Miete
-12
-
-Art. 825 ZGB (SR 210)
-7
-
-213.61
 und Pacht wird die Hälfte der Gebühr gemäss Ziffer 1
 bezogen.
 7.
@@ -607,6 +599,7 @@ Art. 15
 Anmerkungen
 
 An Gebühren werden erhoben:
+1.
 
 Fr.
 
@@ -636,8 +629,6 @@ Für die Änderung oder Löschung einer Anmerkung beträgt
 die Gebühr pro Grundstück
 
 10.–
-
-1.
 
 4.
 
@@ -670,6 +661,10 @@ Für die Schliessung eines Grundstücks beträgt die Gebühr
 
 20.–
 
+8
+
+213.61
+
 3.
 
 Für die Änderung der Beschreibung des Grundstücks, des
@@ -683,13 +678,10 @@ Schuldbrief beträgt die Gebühr
 
 10.–
 
-8
-
-213.61
-
 Änderungen aufgrund einer amtlichen Mitteilung sind
 gebührenfrei.
 4.
+
 5.
 
 Bei der Bereinigung von Dienstbarkeiten und Grundlasten
@@ -707,6 +699,9 @@ Die mündliche Auskunftserteilung ist in der Regel
 unentgeltlich. Dauert sie länger als eine halbe Stunde,
 so ist entsprechend der erforderlichen Sachkenntnis
 eine Gebühr zum Stundenansatz zu berechnen von
+
+80.– bis 200.–
+30.–
 
 Ab der dritten Seite ist ein Zuschlag pro Seite zu
 berechnen von
@@ -726,17 +721,12 @@ nach Zeit- und Arbeitsaufwand, beträgt die Gebühr
 Mitteilungen und Auskünfte, welche die kantonalen
 Amtsstellen und die Gemeinden für die Erledigung ihrer
 Aufgaben benötigen, sind gebührenfrei.
-b. elektronisch
-
-An Gebühren werden erhoben:
-
-2.
-
-80.– bis 200.–
-30.–
 
 Art. 18
 
+b. elektronisch
+
+An Gebühren werden erhoben:
 1.
 
 Fr.
@@ -757,48 +747,52 @@ An Gebühren werden erhoben:
 
 10.–
 
+Fr.
+
 Für die elektronische Auskunftserteilung ist, soweit
+9
+
+213.61
+
 keine separate Bestimmung durch den Regierungsrat
 erlassen wird, die Gebühr entsprechend der
 erforderlichen Sachkenntnis zum Stundenansatz zu
 berechnen von
-
-Fr.
+2.
 
 80.– bis 200.–
 
 Erfolgt die elektronische Auskunftserteilung unter
-9
-
-213.61
 Beizug eines voll- oder teilautomatisierten
 Computersystems, ist die Gebühr angemessen zu
 reduzieren.
+
 Art. 19
 
 Aufbewahrung von Geld und Pfandtiteln
 
 An Gebühren werden erhoben:
 1.
+2.
 
 Für den Einzug oder die Aufbewahrung von Pfandtiteln und
 Inhaberobligationen beträgt die Gebühr
 
-2.
+Fr.
+40.–
 
 Bei Titellöschung entfällt die Gebühr.
 
 Art. 20
 
-Fr.
-40.–
-
 Gebührenfreiheit
+
+1
 
 Keine Gebühren werden erhoben:
 a. für Eintragungen, die mit Bodenverbesserungen oder mit
 Bodenaustausch zur Abrundung landwirtschaftlicher Betriebe
-zusammenhängen 13 und für Eintragungen von Grundpfandrechten zur
+zusammenhängen13 und für Eintragungen von Grundpfandrechten zur
 Sicherung von Investitionskrediten sowie Betriebshilfedarlehen;
 b. für Eintragungen, die infolge einer Kantons- oder Gemeindegrenzenregulierung notwendig werden;
 c. für Rechtsgeschäfte des Kantons und der Gemeinden;
@@ -807,18 +801,11 @@ durch Geometer, Grundstückschätzungen usw.
 2
 Bei einer Enteignung nach eidgenössischem Recht dürfen für den
 Eigentumsübergang gemäss Art. 92 des Bundesgesetzes über die
-Enteignung (EntG) 14 nur Kanzleigebühren bezogen werden. Der Begriff
+Enteignung (EntG)14 nur Kanzleigebühren bezogen werden. Der Begriff
 der Kanzleigebühr richtet sich nach Art. 3 des Allgemeinen
-Gebührengesetzes 15.
-1
+Gebührengesetzes15.
 
 III. Schluss- und Übergangsbestimmungen
-Art. 21
-
-Übergangsbestimmung
-
-Diese Verordnung wird auf alle Anmeldungen angewendet, die nach dem
-Zeitpunkt des Inkrafttretens erfolgt sind.
 
 13
 14
@@ -831,13 +818,22 @@ SR 711
 GDB 643.1
 
 213.61
+
+Art. 21
+
+Übergangsbestimmung
+
+Diese Verordnung wird auf alle Anmeldungen angewendet, die nach dem
+Zeitpunkt des Inkrafttretens erfolgt sind.
 Art. 22
 
 Aufhebung bisherigen Rechts
 
-Art. 11 bis 25 der Verordnung über die Beurkundungs-, Grundbuch- und
-Schätzungsgebühren vom 29. Februar 1980 16 werden aufgehoben.
 1
+
+Art. 11 bis 25 der Verordnung über die Beurkundungs-, Grundbuch- und
+Schätzungsgebühren vom 29. Februar 198016 werden aufgehoben.
+2
 
 Titel, Ingress sowie Art. 1 bis 6 der Verordnung über die Beurkundungs-,
 Grundbuch- und Schätzungsgebühren vom 29. Februar 1980 werden
@@ -850,8 +846,6 @@ Verordnungen
 die
 Beurkundungsgebühren und über die Schätzungsgebühren in Kraft
 getreten sind.
-2
-
 Art. 23
 
 Inkrafttreten
