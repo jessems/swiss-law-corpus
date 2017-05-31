@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.110"
 title: "Verordnung über die jagdliche Schiesspflicht"
 lang: "it"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/52660/it"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/52664/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9894"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 740.110
 
 Ordinanza sul tiro di caccia obbligatorio (OTCO)
-del 20 gennaio 2015 (stato 1 luglio 2016)
+del 20 gennaio 2015 (stato 1 giugno 2017)
 
 emanata dal Governo il 20 gennaio 2015
 visti l'art. 2 cpv. 2bis lett. a dell'ordinanza sulla caccia e la protezione dei mammiferi e
-degli uccelli selvatici del 29 febbraio 1988 1) e l'art. 13a cpv. 1 della legge cantonale
-sulla caccia del 4 giugno 19892)
+degli uccelli selvatici del 29 febbraio 1988 1) e l'art. 13b cpv. 1 della legge cantonale
+sulla caccia del 4 giugno 19892) *
 
 1. Disposizioni generali
 Art. 1
@@ -29,9 +29,9 @@ Art. 2
 Esecuzione dell'obbligo di tiro
 1. Organizzazione
 1
-L'Ufficio incarica dell'esecuzione dell'obbligo di tiro l'Associazione dei cacciatori
-grigioni con licenza (ACGL) e i negozi di caccia specializzati con propri poligoni di
-tiro nel Cantone. Esso può stipulare corrispondenti accordi a questo scopo.
+L'Ufficio può incaricare dell'esecuzione dell'obbligo di tiro in particolare l'Associazione dei cacciatori grigioni con licenza (ACGL) e i negozi di caccia specializzati
+con propri poligoni di tiro nel Cantone. Esso può stipulare corrispondenti accordi a
+questo scopo. *
 Art. 3
 2. Vigilanza
 1
@@ -128,6 +128,8 @@ Decisione
 20.01.2015
 03.05.2016
 03.05.2016
+28.02.2017
+28.02.2017
 
 4
 
@@ -135,14 +137,20 @@ Entrata in vigore
 01.03.2015
 01.07.2016
 01.07.2016
+01.06.2017
+01.06.2017
 
 Elemento
 atto normativo
 Art. 5 cpv. 2
 Art. 7 cpv. 1
+ingresso
+Art. 2 cpv. 1
 
 Cambiamento
 prima versione
+modifica
+modifica
 modifica
 modifica
 
@@ -150,22 +158,30 @@ Rimando AGS
 2015-009
 2016-006
 2016-006
+2017-005
+2017-005
 
 740.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+ingresso
+Art. 2 cpv. 1
 Art. 5 cpv. 2
 Art. 7 cpv. 1
 
 Decisione
 20.01.2015
+28.02.2017
+28.02.2017
 03.05.2016
 03.05.2016
 
 Entrata in vigore
 01.03.2015
+01.06.2017
+01.06.2017
 01.07.2016
 01.07.2016
 
@@ -173,9 +189,13 @@ Cambiamento
 prima versione
 modifica
 modifica
+modifica
+modifica
 
 Rimando AGS
 2015-009
+2017-005
+2017-005
 2016-006
 2016-006
 

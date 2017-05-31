@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.110"
 title: "Verordnung über die jagdliche Schiesspflicht"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/52660/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/52664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9894"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 740.110
 
 Verordnung über die jagdliche Schiesspflicht (VJSP)
-Vom 20. Januar 2015 (Stand 1. Juli 2016)
+Vom 20. Januar 2015 (Stand 1. Juni 2017)
 
-Gestützt auf Art. 2 Abs. 2bis lit. a der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 19881) und Art. 13a Abs. 1 des
-kantonalen Jagdgesetzes vom 4. Juni 19892)
+Gestützt auf Art. 2 Abs. 2bis lit. a der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 29. Februar 19881) und Art. 13b Abs. 1 des
+kantonalen Jagdgesetzes vom 4. Juni 19892) *
 von der Regierung erlassen am 20. Januar 2015
 
 1. Allgemeine Bestimmungen
@@ -29,7 +29,9 @@ Art. 2
 Durchführung der Schiesspflicht
 1. Organisation
 1
-Mit der Durchführung der Schiesspflicht beauftragt das Amt den Bündner Kantonalen Patentjäger-Verband (BKPJV) sowie Jagdfachgeschäfte mit eigenen Schiessanlagen im Kanton. Es kann hierfür entsprechende Vereinbarungen abschliessen.
+Mit der Durchführung der Schiesspflicht kann das Amt insbesondere den Bündner
+Kantonalen Patentjäger-Verband (BKPJV) sowie Jagdfachgeschäfte mit eigenen
+Schiessanlagen im Kanton beauftragen. Es kann hierfür entsprechende Vereinbarungen abschliessen. *
 Art. 3
 2. Aufsicht
 1
@@ -42,7 +44,6 @@ Ausweis
 1
 Die Jägerin oder der Jäger hat den Schiessverantwortlichen einen Personalausweis
 oder das Jagdpatentbüchlein zur Überprüfung der Identität vorzulegen.
-
 1)
 2)
 
@@ -126,6 +127,8 @@ Beschluss
 20.01.2015
 03.05.2016
 03.05.2016
+28.02.2017
+28.02.2017
 
 4
 
@@ -133,14 +136,20 @@ Inkrafttreten
 01.03.2015
 01.07.2016
 01.07.2016
+01.06.2017
+01.06.2017
 
 Element
 Erlass
 Art. 5 Abs. 2
 Art. 7 Abs. 1
+Ingress
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 
@@ -148,22 +157,30 @@ AGS Fundstelle
 2015-009
 2016-006
 2016-006
+2017-005
+2017-005
 
 740.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Art. 2 Abs. 1
 Art. 5 Abs. 2
 Art. 7 Abs. 1
 
 Beschluss
 20.01.2015
+28.02.2017
+28.02.2017
 03.05.2016
 03.05.2016
 
 Inkrafttreten
 01.03.2015
+01.06.2017
+01.06.2017
 01.07.2016
 01.07.2016
 
@@ -171,9 +188,13 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
 2015-009
+2017-005
+2017-005
 2016-006
 2016-006
 
