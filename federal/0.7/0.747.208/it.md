@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170101-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 1° ottobre 20102
 Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011
 Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 1° gennaio 2017)
+(Stato 1° giugno 2017)
 
 Le Parti Contraenti,
 desiderando stabilire di comune accordo dei principi e delle regole uniformi allo
@@ -124,16 +124,20 @@ b.
 «merci pericolose» le sostanze e gli oggetti il cui trasporto internazionale è
 vietato o consentito solo a determinate condizioni dall’allegato Regolamento;
 
-R modificato in applicazione dell’art. 20 dalle Dec. del Segretario Generale delle Nazioni
-Unite il 2 ott. 2012 (RU 2012 7483) e il 2 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 4709). La Svizzera, la Germania e i Paesi Bassi hanno convenuto deroghe applicabili dal 19 ago. 2016 al 31 dic. 2019 (RU 2016 3097), dal 10 nov. 2016 al
-31 dic. 2017 (RU 2016 5301) et dal 10 nov. 2016 al 31 dic. 2021 (RU 2016 5303). Il testo
-di questo R non è pubblicato nella RU. Può essere consultato gratuitamente presso
-l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet:
-www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi
-internazionali > ADN 2015 (in tedesco e in francese) o www.unece.org > Our work >
-Transport > Dangerous Goods > Legal Instruments and Recommendations (in francese, in
-inglese ed in russo). Ne possono essere richieste copie all’UFCL, Vendita di pubblicazioni federali, 3003 Berna (www.pubblicazionifederali.admin.ch).
+Il testo di questo R non é pubblicato nella RU. È stato modificato dalle Dec. del
+Segretario Generale delle NU del 2 ott. 2012 (RU 2012 7483), del 2 ott. 2014 (RU 2014
+4709) e del 7 ott. 2016 in applicazione dell’art. 20 dell’ADN, in vigore dal 1° gen. 2017
+(RU 2016 3865). La Svizzera, la Germania ed i Paesi Bassi hanno convenuto deroghe
+applicabili dal 19 ago. 2016 al 31 dic. 2019 (RU 2016 3097), dal 10 nov. 2016 al
+31 dic. 2017 (RU 2016 5301) e dal 10 nov. 2016 al 31 dic. 2021 (RU 2016 5303).
+Svizzera, Germania, Lussemburgo ed i Paesi Bassi hanno convenuto deroghe, in vigore
+dal 1° giu. 2017 al 31 dic. 2018 (RU 2017 3537).
+Le testo del R può essere consultato gratuitamente presso l’Ufficio federale dei trasporti,
+Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet www.bav.admin.ch > Diritto >
+Altre basi giuridiche e prescrizioni > Accordi internazionali (soltanto in tedesco e inglese)
+o www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and
+Recommendations (soltanto in tedesco e inglese). Ne possono essere richieste copie
+all’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
 Trasporto internazionale di merci pericolose per via navigabile interna.
 Acc. europeo
