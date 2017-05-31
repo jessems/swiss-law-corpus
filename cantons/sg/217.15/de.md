@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/179/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/2231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Universitätsstatut
 
 (US)
 
-vom 25.10.2010 (Stand 01.01.2011)
+vom 25.10.2010 (Stand 01.06.2017)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -292,7 +292,7 @@ als Statut:[^2]
 
 ###### Art. 33 Mitwirkungsrecht
 
-<sup>1</sup> Die Mitglieder des Lehrkörpers, die immatrikulierten Studierenden und die Wissenschaftlichen Mitarbeitenden haben ein Recht auf Mitwirkung, insbesondere bei der Gestaltung des Lehrbetriebs sowie bei der Berufung von Ordentlichen Professorinnen und Ordentlichen Professoren.
+<sup>1</sup> Die Mitglieder des Lehrkörpers, die immatrikulierten Studierenden und die Wissenschaftlichen Mitarbeitenden haben ein Recht auf Mitwirkung, insbesondere bei der Gestaltung des Lehrbetriebs sowie bei der Berufung und Beförderung von Ordentlichen Professorinnen und Professoren sowie Assoziierten Professorinnen und Professoren.\*
 
 <sup>2</sup> Sie nehmen im Rahmen der geltenden Vorschriften Einsitz in die akademischen Organe der Universität.
 
@@ -332,6 +332,7 @@ als Statut:[^2]
 
 - a) Dozierenden, nämlich die:
   -  Ordentlichen Professorinnen und Ordentlichen Professoren;
+  -  Assoziierten Professorinnen und Assoziierten Professoren;
   -  Assistenzprofessorinnen und Assistenzprofessoren;
   -  Ständigen Dozierenden;
 - b) Lehrbeauftragten.
@@ -344,13 +345,21 @@ als Statut:[^2]
 
 <sup>2</sup> Die Mitglieder des Lehrkörpers erfüllen neben ihrer Tätigkeit in Lehre und Forschung weitere Aufgaben zugunsten der Universität. Sie wirken in der Selbstverwaltung mit.
 
+###### Art. 39a\* Besetzung von Dozierendenstellen
+
+<sup>1</sup> Die Besetzung einer Dozierendenstelle nach Art. 38 Abs. 1 Bst. a dieses Erlasses erfolgt in der Regel in einem wettbewerblichen Verfahren.
+
+<sup>2</sup> Für Dozierende, die durch Berufung auf eine Assoziierte Professur, eine Assistenzprofessur oder eine Ständige Dozentur gewählt wurden, ist eine spätere Wahl auf eine Ordentliche Professur oder eine Assoziierte Professur durch Beförderung möglich.
+
+<sup>3</sup> Einzelheiten regelt der Universitätsrat in einem Reglement.
+
 ###### Art. 40 Berufungskommissionen
 
-<sup>1</sup> Die Berufungskommissionen bereiten im Rahmen der Vorschriften von Universitätsgesetz und Universitätsstatut die Wahl der Ordentlichen Professorinnen und Ordentlichen Professoren vor und stellen entsprechenden Antrag.
+<sup>1</sup> Die Berufungskommissionen bereiten im Rahmen der Vorschriften von Universitätsgesetz und Universitätsstatut die Wahl durch Berufung und Beförderung der Ordentlichen Professorinnen und Ordentlichen Professoren sowie der weiteren Dozierenden vor und stellen entsprechenden Antrag.\*
 
 <sup>2</sup> Die Zusammensetzung der Berufungskommissionen richtet sich nach dem Universitätsgesetz.
 
-<sup>3</sup> Der Universitätsrat erlässt eine Regelung zum Berufungsverfahren.
+<sup>3</sup> …\*
 
 ###### Art. 41 Wahl, Wiederwahl und sofortige Auflösung
 
@@ -362,31 +371,25 @@ als Statut:[^2]
 
 ###### Art. 42 Lehrstuhlvertretung
 
-<sup>1</sup> Bei Vakanz einer Ordentlichen Professur kann eine Lehrstuhlvertretung und bei Assistenzprofessuren eine Vertretung eingesetzt werden. Als Vakanzen gelten insbesondere die Rektoratsübernahme, die Emeritierung, die krankheitsbedingte Abwesenheit und der unbezahlte Urlaub.
+<sup>1</sup> Bei Vakanz einer Ordentlichen Professur kann eine Lehrstuhlvertretung und bei den übrigen Dozierenden eine Vertretung eingesetzt werden. Als Vakanzen gelten insbesondere die Rektoratsübernahme, die Emeritierung, die krankheitsbedingte Abwesenheit und der unbezahlte Urlaub.\*
 
 <sup>2</sup> Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und die Vertretungen. Er erteilt auf Antrag des Senats den Lehrauftrag. Die Lehrstuhlvertreterinnen und Lehrstuhlvertreter und die Vertreterinnen und Vertreter tragen ihren angestammten Titel.
 
-<sup>3</sup> Die Aufgaben der Lehrstuhlvertreterin oder des Lehrstuhlvertreters und der Vertreterin oder des Vertreters entsprechen grundsätzlich denjenigen der zu vertretenden Professur.
+<sup>3</sup> Die Aufgaben der Lehrstuhlvertreterin oder des Lehrstuhlvertreters und der Vertreterin oder des Vertreters entsprechen grundsätzlich denjenigen der zu vertretenden Professur oder Dozentur.\*
 
 <sup>4</sup> Der Universitätsrat regelt die Befristung und die Entschädigung.
 
-###### Art. 43 Nachwuchsdozierende mit Tenure-Track
+###### Art. 43\* …
 
-<sup>1</sup> Nachwuchskräfte mit hohem Entwicklungspotenzial können bei hervorragenden Qualifikationen über ein mehrstufiges Tenure-Track-Verfahren auf eine Ordentliche Professur gewählt werden.
+###### Art. 44 Ständige Dozentinnen und Ständige Dozenten; Assistenzprofessorinnen und Assistenzprofessoren; Assoziierte Professorinnen und Assoziierte Professoren\*
 
-<sup>2</sup> Nachwuchsdozierende im Tenure-Track-Verfahren haben die Stellung einer Assistenzprofessorin oder eines Assistenzprofessors, soweit das Statut keine Abweichungen vorsieht.
-
-<sup>3</sup> Der Senat erlässt Richtlinien, die der Universitätsrat genehmigt.
-
-<sup>4</sup> Artikel 41 Abs. 3 dieses Statuts ist analog anwendbar.
-
-###### Art. 44 Ständige Dozentinnen und Ständige Dozenten; Assistenzprofessorinnen oder Assistenzprofessoren
-
-<sup>1</sup> Ständige Dozentinnen und Ständige Dozenten und Assistenzprofessorinnen und Assistenzprofessoren wirken in Lehre und Forschung mit.
+<sup>1</sup> Ständige Dozentinnen und Ständige Dozenten, Assistenzprofessorinnen und Assistenzprofessoren sowie Assoziierte Professorinnen und Assoziierte Professoren wirken in Lehre und Forschung mit.\*
 
 <sup>2</sup> Als Ständige Dozentin oder Ständiger Dozent ist wählbar, wer über eine durch Promotion abgeschlossene akademische Ausbildung verfügt und hauptsächlich in der Lehre tätig sein wird.
 
 <sup>3</sup> Als Assistenzprofessorin oder Assistenzprofessor ist wählbar, wer über eine durch Promotion abgeschlossene akademische Ausbildung verfügt und eine wissenschaftliche Laufbahn anstrebt.
+
+<sup>3<sup>bis</sup></sup> Als Assoziierte Professorin oder Assoziierter Professor ist wählbar, wer habilitiert ist oder eine gleichwertige wissenschaftliche Leistung aufweist sowie über langjährige erfolgreiche Lehrerfahrung verfügt.\*
 
 <sup>4</sup> Die Wahl erfolgt durch den Universitätsrat auf Antrag des Senats. Die Abteilung macht den entsprechenden Wahlvorschlag.
 
@@ -400,7 +403,7 @@ als Statut:[^2]
 
 <sup>1</sup> Dozierende können unter Einhaltung einer Frist von sechs Monaten jeweils auf ein Semesterende zurücktreten. Der Rücktritt ist der Rektorin oder dem Rektor gegenüber schriftlich mitzuteilen.
 
-<sup>2</sup> Das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren und der Ständigen Dozentinnen und Ständigen Dozenten kann durch die Universität unter Einhaltung einer Frist von sechs Monaten auf ein Semesterende aufgelöst werden.
+<sup>2</sup> Das Anstellungsverhältnis der Assistenzprofessorinnen und Assistenzprofessoren, der Ständigen Dozentinnen und Ständigen Dozenten sowie der Assoziierten Professorinnen und Assoziierten Professoren kann durch die Universität unter Einhaltung einer Frist von sechs Monaten auf ein Semesterende aufgelöst werden.\*
 
 ###### Art. 47 Lehrbeauftragte und Lehraufträge
 
@@ -438,7 +441,7 @@ als Statut:[^2]
 
 <sup>2</sup> Sie führen persönlich die ihnen übertragenen Lehrveranstaltungen gemäss Lehrplan durch, nehmen die vorgeschriebenen Prüfungen ab und beurteilen die in ihrem Lehr- und Forschungsgebiet eingereichten wissenschaftlichen Arbeiten.
 
-<sup>3</sup> Ordentliche Professorinnen und Ordentliche Professoren und weitere Dozierende, die habilitiert sind, betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.
+<sup>3</sup> Ordentliche Professorinnen und Ordentliche Professoren und weitere Dozierende, die habilitiert sind oder eine gleichwertige wissenschaftliche Leistung aufweisen, betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.\*
 
 <sup>4</sup> Die Ordentlichen Professorinnen und Ordentlichen Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt statt.
 
@@ -524,6 +527,7 @@ als Statut:[^2]
 <sup>1</sup> Mitglieder des Lehrkörpers können als Titel führen:
 
 - a) Ordentliche Professorin oder Ordentlicher Professor;
+- a<sup>bis</sup>)\* Assoziierte Professorin oder Assoziierter Professor;
 - b) Assistenzprofessorin oder Assistenzprofessor;
 - c) Titularprofessorin oder Titularprofessor;
 - d) (Ständige) Gastprofessorin oder (Ständiger) Gastprofessor;
@@ -532,7 +536,7 @@ als Statut:[^2]
 
 ###### Art. 61 Erwerb, Aberkennung und Wirkung
 
-<sup>1</sup> Ordentliche Professorinnen und Ordentliche Professoren und Assistenzprofessorinnen und Assistenzprofessoren erhalten ihren Titel mit der Wahl; Lehrbeauftragte mit der Erteilung ihres Lehrauftrags.
+<sup>1</sup> Ordentliche Professorinnen und Ordentliche Professoren, Assoziierte Professorinnen und Assoziierte Professoren sowie Assistenzprofessorinnen und Assistenzprofessoren erhalten ihren Titel mit der Wahl; Lehrbeauftragte mit der Erteilung ihres Lehrauftrags.\*
 
 <sup>2</sup> Die übrigen Titel verleiht der Senat; die Aberkennung erfolgt durch den Senatsausschuss. Titel können aberkannt werden, wenn der Inhaber des Titels Interessen oder Ansehen der Universität in schwerwiegender Weise gefährdet.
 
@@ -931,6 +935,7 @@ als Statut:[^2]
 <sup>1</sup> Der Abteilungsversammlung gehören an:
 
 - a) die Ordentlichen Professorinnen und Ordentlichen Professoren der Abteilung;
+- a<sup>bis</sup>)\* die Assoziierten Professorinnen und Assoziierten Professoren der Abteilung;
 - b) eine angemessene Vertretung des Mittelbaus und der Studentenschaft. Die Geschäftsordnung der Abteilung legt die Zahl der jeweiligen Vertreterinnen und Vertreter fest. Sie entspricht mindestens 10 Prozent der Zahl der Ordentlichen Professorinnen und Ordentlichen Professoren der Abteilung;
 - c) weitere Mitglieder, gemäss Geschäftsordnung der Abteilung.
 
@@ -1182,6 +1187,10 @@ als Statut:[^2]
 
 <sup>2</sup> Der Senat genehmigt die Wahl der Abteilungsvorstehenden, die nach bisheriger Ordnung gewählt worden sind und deren Amtsperiode nach dem Inkrafttreten dieses Statuts, spätestens aber vor dem 1. August 2011, beginnt.
 
+###### Art. 134<sup>bis</sup>\* Übergangsbestimmungen des Nachtrags vom 13. März 2017
+
+<sup>1</sup> Die Stellung und das Verfahren für Nachwuchskräfte, die nach Art. 43 des Universitätsstatuts vom 25. Oktober 2010[^10] in der Fassung vor Vollzugsbeginn dieses Nachtrags gewählt worden sind, richten sich weiter nach jener Bestimmung sowie nach den vom Senat gestützt darauf erlassenen Richtlinien[^11].
+
 ###### Art. 135 Vollzugsbeginn
 
 <sup>1</sup> Dieses Statut wird nach Genehmigung durch die Regierung ab 1. Januar 2011 angewendet.
@@ -1193,12 +1202,46 @@ nGS 46–4
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–4 | 25.10.2010 | 01.01.2011 |
+| Art. 33, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 38, Abs. 1, a), 1<sup>bis</sup>. | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 39a | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 40, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 40, Abs. 3 | aufgehoben | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 42, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 42, Abs. 3 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 43 | aufgehoben | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 44 | Artikeltitel geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 44, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 44, Abs. 3<sup>bis</sup> | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 46, Abs. 2 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 50, Abs. 3 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 60, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 61, Abs. 1 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 104, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 134<sup>bis</sup> | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 25.10.2010 | 01.01.2011 | Erlass | Grunderlass | 46–4 |
+| 13.03.2017 | 01.06.2017 | Art. 33, Abs. 1 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 38, Abs. 1, a), 1<sup>bis</sup>. | eingefügt | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 39a | eingefügt | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 40, Abs. 1 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 40, Abs. 3 | aufgehoben | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 42, Abs. 1 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 42, Abs. 3 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 43 | aufgehoben | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 44 | Artikeltitel geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 44, Abs. 1 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 44, Abs. 3<sup>bis</sup> | eingefügt | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 46, Abs. 2 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 50, Abs. 3 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 60, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 61, Abs. 1 | geändert | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 104, Abs. 1, a<sup>bis</sup>) | eingefügt | 2017-035 |
+| 13.03.2017 | 01.06.2017 | Art. 134<sup>bis</sup> | eingefügt | 2017-035 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
@@ -1209,3 +1252,5 @@ nGS 46–4
 [^7]: sGS 951.1
 [^8]: vgl. Art. 47 Universitätsgesetz
 [^9]: sGS 217.15 (nGS 39-32).
+[^10]: sGS 217.15.
+[^11]: Richtlinien des Senates über das Tenure-Track-Verfahren an der Universität St.Gallen vom 22. August 2007 (mit Nachtrag vom 6. Dezember 2010).
