@@ -1,27 +1,27 @@
 ---
 jurisdiction: "SG"
 number: "941.114"
-title: "Verordnung über die Organisation und den Geschäftsgang des Versicherungsgerichtes"
+title: "Reglement über Organisation und Geschäftsgang des Versicherungsgerichtes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.114/versions/883/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.114/versions/2216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15913"
 format: "lexwork"
 ---
 
 941.114
 
-Verordnung<br>über die Organisation und den Geschäftsgang des Versicherungsgerichtes
+Reglement<br>über Organisation und Geschäftsgang des Versicherungsgerichtes
 
-vom 02.12.2010 (Stand 01.01.2011)
+vom 15.03.2017 (Stand 01.06.2017)
 
-Das Verwaltungsgericht des Kantons St.Gallen
+Das Versicherungsgericht des Kantons St.Gallen
 
 erlässt
 
-gestützt auf Art. 98 Abs. 2 Ziff. 2 und Art. 99 Abs. 3 des Gerichtsgesetzes vom 2. April 1987[^1]
+gestützt auf Art. 99 Abs. 1 und Abs. 3 des Gerichtsgesetzes vom 2. April 1987[^1]
 
-als Verordnung: [^2]
+als Reglement:[^2]
 
 # (1.) I. Allgemeine Bestimmungen
 
@@ -33,18 +33,15 @@ als Verordnung: [^2]
 
 ###### Art. 2 Gliederung
 
-<sup>1</sup> Das Versicherungsgericht ist in drei Abteilungen und ein Schiedsgericht gegliedert.
+<sup>1</sup> Das Versicherungsgericht ist in drei Abteilungen gegliedert.
+
+<sup>2</sup> Es übt zudem die Tätigkeit als gesetzliches Schiedsgericht aus.
 
 ###### Art. 3 Zusammensetzung
 
-<sup>1</sup> Dem Versicherungsgericht gehören an:
-
-- a) drei hauptamtliche Richterinnen und Richter;
-- b) sechs teilamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von wenigstens 40 Prozent.
+<sup>1</sup> Mitglieder des Versicherungsgerichtes sind hauptamtliche und teilamtliche Richterinnen und Richter in der erforderlichen Zahl.
 
 <sup>2</sup> Ersatzrichterinnen und Ersatzrichter sind die hauptamtlichen Richterinnen und Richter der Verwaltungsrekurskommission.
-
-<sup>3</sup> Dem Schiedsgericht gehören dessen Präsidentin oder Präsident sowie Fachrichterinnen und Fachrichter an.
 
 ###### Art. 4 Konstitutierung
 
@@ -56,27 +53,27 @@ als Verordnung: [^2]
 
 ###### Art. 5 Zusammensetzung
 
-<sup>1</sup> Das Plenum besteht aus den hauptamtlichen und den teilamtlichen Richterinnen und Richtern.
+<sup>1</sup> Die Mitglieder des Versicherungsgerichtes bilden das Plenum.
 
 ###### Art. 6 Zuständigkeit
 
 <sup>1</sup> Das Plenum:
 
-- a) teilt den hauptamtlichen Mitgliedern den Vorsitz in den Abteilungen und im Schiedsgericht zu;
-- b) weist die teilamtlichen Mitglieder den Abteilungen zu;
-- c) wählt für die Dauer von höchstens drei Jahren:
-  -  aus den hauptamtlichen Mitgliedern die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten des Gesamtgerichtes;
-  -  aus den teilamtlichen Mitgliedern die Vizepräsidentinnen oder Vizepräsidenten der Abteilungen und ein Mitglied in die Geschäftsleitung;
-- d) beschliesst über wichtige Verwaltungsgeschäfte und erlässt, soweit erforderlich, interne Weisungen zum Geschäftsgang.
+- a) bestimmt die Abteilungspräsidentinnen und Abteilungspräsidenten;
+- b) teilt jeder Abteilung mindestens zwei weitere Mitglieder zu;
+- c) wählt für die Dauer von zwei Jahren mit Möglichkeit der Wiederwahl aus den Abteilungspräsidentinnen und Abteilungspräsidenten die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten des Versicherungsgerichtes;
+- d) bestimmt die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten des Schiedsgerichtes;
+- e) erlässt die in die Zuständigkeit des Versicherungsgerichtes fallenden Reglemente;
+- f) beschliesst über wichtige Verwaltungsgeschäfte und kann interne Weisungen zum Geschäftsgang erlassen;
+- g) kann über weitere von der Geschäftsleitung vorgelegte Geschäfte befinden.
 
 ###### Art. 7 Einberufung
 
-<sup>1</sup> Die Präsidentin oder der Präsident des Gesamtgerichtes beruft das Plenum nach der Erneuerungswahl und nach Ersatzwahlen zu einer konstituierenden Sitzung ein.
+<sup>1</sup> Die Präsidentin oder der Präsident des Versicherungsgerichtes beruft das Plenum nach der Erneuerungswahl und nach Ersatzwahlen zu einer konstituierenden Sitzung ein.
 
-<sup>2</sup> Die Einberufung kann verlangen:
+<sup>2</sup> Ein Drittel der Mitglieder kann die Einberufung für die Behandlung von wichtigen Verwaltungsgeschäften verlangen.
 
-- a) ein Drittel der Mitglieder des Plenums für die Behandlung von wichtigen Verwaltungsgeschäften;
-- b) ein Mitglied des Plenums für die Änderung des Beschäftigungsgrades.
+<sup>3</sup> Jedes Mitglied kann die Einberufung für die Änderung seines Beschäftigungsgrades verlangen.
 
 ###### Art. 8 Beschlussfassung
 
@@ -84,13 +81,13 @@ als Verordnung: [^2]
 
 <sup>2</sup> Wahlen und Beschlüsse kommen mit einfachem Mehr der Stimmenden zustande.
 
-<sup>3</sup> Stille Wahlen und Zirkulationsbeschlüsse sind zulässig, wenn kein Mitglied die Durchführung der Sitzung verlangt.
+<sup>3</sup> Zirkulationsbeschlüsse sind zulässig, wenn kein Mitglied die Durchführung einer Sitzung verlangt.
 
 ## (2.2.) 2. Abteilungen
 
 ###### Art. 9 Zusammensetzung
 
-<sup>1</sup> Die Abteilung besteht aus drei Mitgliedern.
+<sup>1</sup> Die Abteilung besteht aus mindestens drei Mitgliedern.
 
 <sup>2</sup> Die Mitglieder der Abteilung wirken bei Bedarf in anderen Abteilungen mit.
 
@@ -104,35 +101,44 @@ als Verordnung: [^2]
 
 ###### Art. 11 Zusammensetzung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus den hauptamtlichen Mitgliedern sowie einem teilamtlichen Mitglied.
+<sup>1</sup> Die Geschäftsleitung besteht aus den Abteilungspräsidentinnen und den Abteilungspräsidenten.
 
 ###### Art. 12 Zuständigkeit
 
 <sup>1</sup> Die Geschäftsleitung:
 
-- a) unterbreitet dem Plenum Wahlvorschläge und weitere Geschäfte;
-- b) legt dem Plenum Vorschläge für allgemeine Weisungen zum Geschäftsgang vor;
-- c) wählt die Gerichtsschreiberinnen und Gerichtsschreiber sowie die Auditorinnen und Auditoren und regelt deren Einsatz;
-- d) wählt das Sekretariatspersonal, regelt dessen Einsatz und bestimmt die Leitung;
-- e) regelt den Beizug von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern;
-- f) bestimmt Verantwortliche für besondere Aufgaben wie Rechnungswesen, Informatik, Bibliothekswesen, Weiterbildungswesen;
-- g) bezeichnet die Protokollführerin oder den Protokollführer von Plenum und Geschäftsleitung;
-- h) erstattet dem Verwaltungsgericht Bericht über die Tätigkeit des Versicherungsgerichtes;
-- i) unterbreitet Anträge zum Voranschlag;
-- j) beschliesst über die Verwendung der bewilligten Kredite;
-- k) sorgt für den Ausgleich der Arbeitsbelastung zwischen den Abteilungen und teilt die Fälle zu;
-- l) bezeichnet die zu veröffentlichenden Entscheide;
-- m) besorgt die Geschäfte, die weder dem Plenum noch einer Präsidentin oder einem Präsidenten vorbehalten sind.
+- a) unterbreitet dem Plenum Wahlvorschläge und wichtige Verwaltungsgeschäfte;
+- b) kann dem Plenum weitere Geschäfte vorlegen;
+- c) legt dem Plenum Vorschläge für Weisungen zum Geschäftsgang vor;
+- d) wählt die Gerichtsschreiberinnen und Gerichtsschreiber sowie die Auditorinnen und Auditoren und regelt deren Einsatz;
+- e) wählt das Sekretariatspersonal und regelt dessen Einsatz;
+- f) zieht bei Bedarf ausserordentliche Gerichtsschreiberinnen und Gerichtsschreiber bei und regelt deren Einsatz;
+- g) bestimmt Verantwortliche für das Rechnungswesen, die Informatik, die Bibliothek, die Weiterbildung und andere besondere Aufgaben;
+- h) bezeichnet die Protokollführerin oder den Protokollführer von Plenum und Geschäftsleitung;
+- i) teilt den Abteilungen die Fälle zu und sorgt für den Ausgleich der Arbeitsbelastung;
+- j) besorgt die Geschäfte, die nicht dem Plenum, der Präsidentin oder dem Präsidenten, den Abteilungspräsidentinnen und den Abteilungspräsidenten oder dem Schiedsgericht vorbehalten sind;
+- k) bereitet die Geschäfte vor, die in der Konferenz der Gerichte[^5] behandelt werden;
+- l) regelt die Vertretung der Abteilungspräsidentinnen und Abteilungspräsidenten unter sich im Falle länger dauernder Abwesenheit;
+- m) regelt die Stellvertretung, soweit sie nicht durch dieses Reglement bestimmt ist;
+- n) beaufsichtigt das Personal, soweit nicht die Abteilungspräsidentinnen und Abteilungspräsidenten zuständig sind;
+- o) erstattet dem Kantonsrat jährlich Bericht über die Amtsführung des Versicherungsgerichtes;
+- p) unterbreitet Anträge zur allgemeinen Finanzplanung und zum Budget;
+- q) beschliesst über die Verwendung der bewilligten Mittel.
+
+<sup>2</sup> Für die Personaladministration sowie die Vorbereitung und den Vollzug wichtiger Verwaltungsgeschäfte wie die Berichterstattung an den Kantonsrat und die Antragstellung zur allgemeinen Finanzplanung und zum Budget kann die Geschäftsleitung die Dienstleistungen des Generalsekretariats des Kantonsgerichtes in Anspruch nehmen.
 
 ## (2.4.) 4. Präsidentin oder Präsident des Gesamtgerichtes
 
 ###### Art. 13 Zuständigkeit
 
-<sup>1</sup> Die Präsidentin oder der Präsident des Gesamtgerichtes:
+<sup>1</sup> Die Präsidentin oder der Präsident:
 
 - a) führt den Vorsitz im Plenum und in der Geschäftsleitung und entscheidet bei Stimmengleichheit;
-- b) vertritt das Gericht nach aussen;
-- c) beaufsichtigt das Personal, soweit nicht die Abteilungspräsidentinnen und -präsidenten zuständig sind.
+- b) vertritt das Versicherungsgericht gegen aussen;
+- c) vertritt das Versicherungsgericht in der Konferenz der Gerichte;
+- d) wählt die von den am Verfahren Beteiligten vorgeschlagenen Fachrichterinnen und Fachrichter des Schiedsgerichtes.
+
+<sup>2</sup> Die Vizepräsidentin oder der Vizepräsident vertritt die Präsidentin oder den Präsidenten bei Verhinderung.
 
 # (3.) III. Geschäftsgang
 
@@ -140,125 +146,111 @@ als Verordnung: [^2]
 
 ###### Art. 14 Entscheidfällung
 
-<sup>1</sup> Das Gericht fällt Zirkulationsentscheide aufgrund eines schriftlichen Entscheidentwurfs, wenn Einstimmigkeit besteht und kein Mitglied eine Verhandlung verlangt.
+<sup>1</sup> Die Abteilungen fällen Zirkulationsentscheide aufgrund eines Entscheidentwurfs, wenn Einstimmigkeit besteht und kein Mitglied eine Verhandlung verlangt.
 
-<sup>2</sup> Findet eine Verhandlung statt, entscheidet das Gericht nach einer Beratung.
+<sup>2</sup> Findet eine Verhandlung statt, entscheidet die Abteilung nach einer Beratung.
 
-<sup>3</sup> Die Beratungen und Abstimmungen des Gerichtes finden unter Ausschluss der Beteiligten und der Öffentlichkeit statt.
+<sup>3</sup> An der Beratung und Entscheidung nehmen die Richterinnen und Richter und die Gerichtsschreiberin oder der Gerichtsschreiber teil; Verfahrensbeteiligte und die Öffentlichkeit sind ausgeschlossen.
 
-###### Art. 15 Kleidung in öffentlichen Verhandlungen
+###### Art. 15 Entscheid a) Redaktion
 
-<sup>1</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber tragen in öffentlichen Verhandlungen angemessene Kleidung.
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber verfasst den Entscheid gestützt auf den Entscheidentwurf und das Ergebnis des Zirkulationsverfahrens oder der Beratung.
 
-<sup>2</sup> Berufsmässige Vertreterinnen und Vertreter erscheinen zu öffentlichen Verhandlungen in angemessener Kleidung.
+<sup>2</sup> Der Entscheid enthält die Namen der Richterinnen und Richter sowie der Gerichtsschreiberin oder des Gerichtsschreibers.
 
-###### Art. 16 Entscheid a) Redaktion
+<sup>3</sup> Der Entscheid ist der vorsitzenden Richterin oder dem vorsitzenden Richter zur Genehmigung vorzulegen. Die Abteilung kann sich die Genehmigung vorbehalten.
 
-<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber verfasst den Entscheid gestützt auf das Referat und das Ergebnis des Zirkulationsverfahrens oder der Beratung.
+###### Art. 16 b) Eröffnung
 
-<sup>2</sup> Der Entscheid enthält die Namen der mitwirkenden Richterinnen und Richter sowie der Gerichtsschreiberin oder des Gerichtsschreibers.
+<sup>1</sup> Der Entscheid wird den Verfahrensbeteiligten und, soweit es das Bundesrecht vorschreibt, kantonalen und Bundesstellen schriftlich eröffnet.
 
-<sup>3</sup> Der Entwurf ist der vorsitzenden Richterin oder dem vorsitzenden Richter zur Genehmigung vorzulegen. Das Gericht kann sich die Genehmigung vorbehalten.
+###### Art. 17 c) Veröffentlichung
 
-###### Art. 17 b) Eröffnung
+<sup>1</sup> Der Entscheid wird in der Regel im Internet veröffentlicht.
 
-<sup>1</sup> Der Entscheid wird schriftlich, in der Regel innert dreissig Tagen seit der Entscheidfällung, den Parteien und, soweit das Bundesrecht es vorschreibt, kantonalen und Bundesstellen eröffnet.
+###### Art. 18 Einzelrichterentscheide
 
-###### Art. 18 c) Veröffentlichung
+<sup>1</sup> In einfachen Fällen können die Mitglieder der Abteilung als Einzelrichterinnen und Einzelrichter entscheiden.
 
-<sup>1</sup> Die Veröffentlichung der Entscheide erfolgt in der Regel im Internet.
+<sup>2</sup> Als einfache Fälle gelten insbesondere Streitsachen, die aufgrund einer klaren Rechtslage oder einer feststehenden Gerichtspraxis beurteilt werden können.
 
-###### Art. 19 Einzelrichterentscheide
+###### Art. 19 Gerichtsschreiberinnen und Gerichtsschreiber
 
-<sup>1</sup> In einfachen Fällen können die Mitglieder der Abteilungen als Einzelrichterinnen und Einzelrichter entscheiden.
-
-<sup>2</sup> Als einfache Fälle gelten insbesondere Streitsachen mit einem unbestrittenen oder eindeutigen Sachverhalt, die aufgrund einer klaren Rechtslage und einer feststehenden Gerichtspraxis beurteilt werden können.
-
-<sup>3</sup> Die Vorschriften über den Geschäftsgang bei Kollegialentscheiden werden sachgemäss angewendet.
-
-###### Art. 20 Gerichtsschreiberinnen und Gerichtsschreiber
-
-<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen die ihnen durch das Gerichtsgesetz vom 2. April 1987[^5] und diesen Erlass übertragenen Aufgaben.
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber erfüllen die ihnen durch das Gerichtsgesetz vom 2. April 1987[^6] und dieses Reglement übertragenen Aufgaben.
 
 ## (3.2.) 2. Verfahren in der Abteilung
 
-###### Art. 21 Abteilungspräsidentin oder Abteilungspräsident a) Zuständigkeit
+###### Art. 20 Abteilungspräsidentin oder Abteilungspräsident a) Zuständigkeit
 
 <sup>1</sup> Die Abteilungspräsidentin oder der Abteilungspräsident:
 
 - a) führt die Geschäfte der Abteilung;
-- b) erlässt Präsidialentscheide und -verfügungen, insbesondere über vorsorgliche Massnahmen sowie über Erteilung, Entzug und Wiedererteilung der aufschiebenden Wirkung;
-- c) teilt die Fälle in der Abteilung zu;
-- d) beruft die Verhandlungen ein und bestimmt die Traktanden;
-- e) führt den Vorsitz an den Sitzungen und Verhandlungen und bestimmt nach planmässigen Regeln die Besetzung, wobei insbesondere der Beschäftigungsgrad und die Belastung der Mitglieder berücksichtigt werden;
-- f) zieht das der Abteilung zugeteilte Personal zur Mitarbeit heran und beaufsichtigt es.
+- b) erlässt verfahrensleitende Verfügungen und vorsorgliche Massnahmen;
+- c) teilt die Fälle zu und bestimmt nach festen Regeln die Besetzung, wobei insbesondere der Beschäftigungsgrad und die Belastung der Mitglieder berücksichtigt werden;
+- d) bestimmt die Gerichtsschreiberin oder den Gerichtsschreiber;
+- e) beruft bei Bedarf Sitzungen ein und leitet sie;
+- f) beaufsichtigt das der Abteilung zugeteilte Personal.
 
-###### Art. 22 b) Vertretung
+###### Art. 21 b) Vertretung
 
-<sup>1</sup> Die Abteilungspräsidentinnen und -präsidenten vertreten sich gegenseitig, soweit die Vertretung nicht durch ein Mitglied der Abteilung erfolgt.
+<sup>1</sup> Die Abteilungspräsidentin oder der Abteilungspräsident kann für die Erledigung ihrer oder seiner Aufgaben ein Mitglied der Abteilung beiziehen, welches sie oder ihn in diesem Rahmen vertritt.
 
-###### Art. 23 Fallbehandlung
+###### Art. 22 Fallbehandlung
 
-<sup>1</sup> Die Abteilungspräsidentin oder der Abteilungspräsident bestimmt sich oder ein anderes Mitglied als Referenten oder Referentin.
+<sup>1</sup> Das Mitglied der Abteilung, das einen Fall zugeteilt erhält, ist vorsitzende Richterin oder vorsitzender Richter, leitet das Verfahren und stellt begründeten Antrag über die Erledigung der Streitsache.
 
-<sup>2</sup> Die Referentin oder der Referent stellt begründeten Antrag über die Erledigung der Streitsache.
+<sup>2</sup> Es beruft die Verhandlungen ein und leitet sie.
 
-<sup>3</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber kann mit verfahrensleitenden Vorkehren betraut und zum Verfassen von Referaten beigezogen werden.
+<sup>3</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber arbeitet den Entscheidentwurf aus.
 
-###### Art. 24 Beweisabnahme
+<sup>4</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber kann mit verfahrensleitenden Aufgaben betraut werden.
 
-<sup>1</sup> Die Referentin oder der Referent kann Urkunden beiziehen, Amtsberichte einholen, Betroffene befragen, Zeugen einvernehmen und Augenscheine vornehmen.
+###### Art. 23 Beweisabnahme
 
-<sup>2</sup> Das Gericht kann die Abnahme weiterer Beweise anordnen.
+<sup>1</sup> Die vorsitzende Richterin oder der vorsitzende Richter kann Urkunden beiziehen, Amtsberichte einholen, Betroffene befragen, Zeugen einvernehmen und Augenscheine vornehmen.
 
-<sup>3</sup> Das Gericht kann die Beweise selbst abnehmen oder damit die Präsidentin oder den Präsidenten, die Referentin oder den Referenten oder einen Ausschuss des Gerichtes beauftragen.
+<sup>2</sup> Gutachten sind durch die Abteilung einzuholen.
 
-###### Art. 25 Verständigungsversuch
+<sup>3</sup> Die Abteilung kann weitere Beweise einholen; sie kann damit die vorsitzende Richterin oder den vorsitzenden Richter oder ein Mitglied beauftragen.
 
-<sup>1</sup> Vorschläge für eine gütliche Verständigung werden den Beteiligten von der Abteilungspräsidentin oder vom Abteilungspräsidenten unterbreitet. Sie können im Einverständnis mit der Abteilungspräsidentin oder dem Abteilungspräsidenten von der Referentin oder dem Referenten unterbreitet werden.
+<sup>4</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber kann für Beweisabnahmen beigezogen werden.
 
-<sup>2</sup> In Streitigkeiten nach Art. 57 des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^6] wird in den Fällen, in denen nicht schon eine vertraglich eingesetzte Schlichtungsinstanz oder die Vertrauenskommission geamtet hat, ein Verständigungsversuch unternommen.
+###### Art. 24 Verständigungsversuch
+
+<sup>1</sup> Vorschläge für eine gütliche Verständigung werden den Verfahrensbeteiligten von der vorsitzenden Richterin oder dem vorsitzenden Richter unterbreitet.
 
 # (4.) IV. Schiedsgericht
 
-###### Art. 26 Zusammensetzung
+###### Art. 25 Zusammensetzung
 
-<sup>1</sup> Das Schiedsgericht besteht aus einer hauptamtlichen Richterin oder einem hauptamtlichen Richter als Präsidentin oder als Präsident und je zwei Vertretungen der betroffenen Versicherer und Leistungserbringer als Fachrichterinnen und Fachrichter.
+<sup>1</sup> Das Schiedsgericht besteht aus der Präsidentin oder dem Präsidenten oder der Vizepräsidentin oder dem Vizepräsidenten und je zwei Vertretungen der betroffenen Versicherer und Leistungserbringer als Fachrichterinnen oder Fachrichter.
 
-<sup>2</sup> Die Regierung ernennt bei Bedarf für einzelne Gruppen Ersatzmitglieder.
-
-###### Art. 27 Zuständigkeit
+###### Art. 26 Zuständigkeit
 
 <sup>1</sup> Das Schiedsgericht beurteilt Streitigkeiten, für deren Erledigung die Bundesgesetzgebung über die Sozialversicherung ein kantonales Schiedsgericht vorschreibt.
 
-# (5.) V. Schlussbestimmungen
+###### Art. 27 Verständigungsversuch
 
-###### Art. 28 Aufhebung bisherigen Rechts
+<sup>1</sup> In Streitigkeiten nach Art. 57 des Bundesgesetzes über die Unfallversicherung vom 20. März 1981[^7]wird in den Fällen, in denen nicht schon eine vertraglich eingesetzte Schlichtungsinstanz oder die Vertrauenskommission geamtet hat, ein Verständigungsversuch unternommen.
 
-<sup>1</sup> Das Reglement über den Geschäftsgang des Versicherungsgerichtes vom 27. Mai 1987[^7] wird aufgehoben.
-
-###### Art. 29 Vollzugsbeginn
-
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
-
-nGS 46–45
+nGS 2017-029
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 46–45 | 02.12.2010 | 01.01.2011 |
+| Erlass | Grunderlass | 2017-029 | 15.03.2017 | 01.06.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 02.12.2010 | 01.01.2011 | Erlass | Grunderlass | 46–45 |
+| 15.03.2017 | 01.06.2017 | Erlass | Grunderlass | 2017-029 |
 
 [^1]: sGS 941.1.
-[^2]: Im Amtsblatt veröffentlicht am 20. Dezember 2010, ABl 2010, 3966 ff.; in Vollzug ab 1. Januar 2011.
+[^2]: In Vollzug ab 1. Juni 2017.
 [^3]: sGS 941.1.
 [^4]: sGS 951.1.
-[^5]: sGS 941.1.
-[^6]: SR 832.20.
-[^7]: nGS 26–117 (sGS 941.224).
+[^5]: sGS 941.30.
+[^6]: sGS 941.1.
+[^7]: SR 832.20.
