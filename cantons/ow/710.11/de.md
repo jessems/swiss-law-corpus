@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/1117/show_as_json"
+version: "2017-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/1709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung<br>zum Baugesetz
 
-vom 07.07.1994 (Stand 01.01.2017)
+(BauV)
+
+vom 07.07.1994 (Stand 01.06.2017)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -320,7 +322,7 @@ Die Beilagen gemäss Buchstabe c und e können vom Gemeinderat in einem spätere
 
 <sup>2</sup> Die erforderlichen Bewilligungen werden nach Möglichkeit in der Baubewilligung zusammengefasst; die Baubewilligung wird in der Regel erst erteilt, wenn die übrigen Bewilligungen vorliegen.
 
-<sup>3</sup> Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden. Auflagen können als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch angemerkt werden.
+<sup>3</sup> Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden. Auflagen gemäss Art. 129 Abs. 1 der Grundbuchverordnung (GBV)[^6] sind als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken. \*
 
 <sup>4</sup> Die Gemeinden behandeln das Baugesuch in der Regel innert vier Wochen nach Abschluss der öffentlichen Auflage bzw. nach Vorliegen der kantonalen Bewilligungen. Die kantonalen Bewilligungen sind in der Regel innert vier Wochen zu erteilen.
 
@@ -390,23 +392,23 @@ Die Beilagen gemäss Buchstabe c und e können vom Gemeinderat in einem spätere
 
 ###### Art. 39 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^6]
+<sup>1</sup> ...[^7]
 
 ###### Art. 40 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
 
-- a. die Vollziehungsverordnung zum Baugesetz vom 18. April 1972[^7];
-- b. ...[^8]
-- c. die Ausführungsbestimmungen über das Verfahren für die kantonale Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom 17. April 1984[^9];
-- d. ...[^10]
-- e. ...[^11]
+- a. die Vollziehungsverordnung zum Baugesetz vom 18. April 1972[^8];
+- b. ...[^9]
+- c. die Ausführungsbestimmungen über das Verfahren für die kantonale Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom 17. April 1984[^10];
+- d. ...[^11]
+- e. ...[^12]
 
 ###### Art. 41 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^12]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^13]
 
-<sup>2</sup> Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.[^13]
+<sup>2</sup> Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.[^14]
 
 **Informationen zum Erlass**
 
@@ -419,7 +421,8 @@ geändert durch:
 - Nachtrag vom 14. April 2011 (OGS 2011, 27), in Kraft seit 1. Juni 2011 (OGS 2011, 32)
 - Geoinformationsgesetz vom 1. Juli 2011 (OGS 2011, 36) in Kraft seit 1. September 2011 (OGS 2011, 46)
 - Nachtrag zum Baugesetz (Umsetzung IVHB) vom 29. Januar 2015, Botschaft und Entwurf des Regierungsrats vom 11. Februar 2014, Kantonsratssitzungen vom 16. April 2014 und 29. Januar 2015 (22.14.02), Abstimmungserläuterungen zur Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 49), Volksabstimmung vom 18. Oktober 2015 (OGS 2015, 51 und 55), in Kraft seit 1. Januar 2016 (OGS 2015, 55),
-- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44)
+- das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 OGS 1995, 23
 
@@ -437,6 +440,7 @@ OGS 1995, 23
 | 29.01.2015 | 01.01.2016 | Art. 28 Abs. 1, b. | geändert | OGS 2015, 7 |
 | 29.01.2015 | 01.01.2016 | Art. 28 Abs. 1, d. | aufgehoben | OGS 2015, 7 |
 | 19.05.2016 | 01.01.2017 | Art. 15 Abs. 1 | geändert | OGS 2016, 35 |
+| 01.12.2016 | 01.06.2017 | Art. 32 Abs. 3 | geändert | OGS 2016, 79 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -452,17 +456,19 @@ OGS 1995, 23
 | Art. 28 Abs. 1, a. | 01.07.2011 | 01.09.2011 | geändert | OGS 2011, 36 |
 | Art. 28 Abs. 1, b. | 29.01.2015 | 01.01.2016 | geändert | OGS 2015, 7 |
 | Art. 28 Abs. 1, d. | 29.01.2015 | 01.01.2016 | aufgehoben | OGS 2015, 7 |
+| Art. 32 Abs. 3 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
 
 [^1]: GDB 710.1
 [^2]: SR 700
 [^3]: Art. 19 der Naturschutzverordnung vom 30. März 1990 (GDB 786.11)
 [^4]: SR 281.1
 [^5]: SR 700 (Art. 24 ff. RPG)
-[^6]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
-[^7]: OGS 1973, 15, OGS 1986, 23
-[^8]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
-[^9]: OGS 1986, 8
-[^10]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^6]: SR 211.432.1
+[^7]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^8]: OGS 1973, 15, OGS 1986, 23
+[^9]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^10]: OGS 1986, 8
 [^11]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
-[^12]: Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
-[^13]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober 1994
+[^12]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^13]: Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
+[^14]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober 1994
