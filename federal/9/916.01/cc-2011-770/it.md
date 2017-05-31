@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170501-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° maggio 2017)
+del 26 ottobre 2011 (Stato 1° giugno 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -1069,11 +1069,10 @@ Allegato 143
 (art. 1 cpv. 1, 4, 5 cpv. 1, 7, 10, 13 cpv. 2, 27 cpv. 1, 32 cpv. 1, 34 e 37 cpv. 3)
 
 Elenco delle aliquote di dazio applicabili all’importazione
-di prodotti agricoli con indicazione dell’obbligo di PGI,
-dei valori indicativi d’importazione e dell’assegnazione alle
-prescrizioni specifiche di disciplinamento del mercato,
-ai gruppi dei prezzi soglia e ai contingenti doganali interi o
-parziali
+di prodotti agricoli con indicazione dell’obbligo di PGI, dei valori
+indicativi d’importazione e dell’assegnazione alle prescrizioni
+specifiche di disciplinamento del mercato, ai gruppi dei prezzi
+soglia e ai contingenti doganali interi o parziali
 1. Disciplinamento del mercato: animali della specie equina
 Per l’importazione degli animali della specie equina di seguito elencati non è necessario un PGI.
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’articolo 27.
@@ -1119,8 +1118,9 @@ Contingente doganale (n.)
 Aggiornato dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3931), dall’all. all’O del 2
 apr. 2014 (RU 2014 979 1201), dal n. II dell’O del 29 ott. 2014 (RU 2014 4001), dal n. 11
 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale (RU 2016
-2445), dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3319), dal n. I dell’O
-dell’UFAG del 17 ott. 2016 (RU 2016 3575) e dal n. n. II dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4083).
+2445), dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3319), dal n. II dell’O del 26
+ott. 2016 (RU 2016 4083) e dal n. I dell’O dell’UFAG del 19 mag. 2017, in vigore dal 1°
+giu. 2017 (RU 2017 3235).
 
 17
 
@@ -7772,10 +7772,6 @@ Nella tariffa d’uso www.tares.ch possono essere consultate ulteriori aliquote 
 [18–1] Con obbligo di PGI a partire da 20 chilogrammi lordi secondo le disposizioni della LAP.
 Voce di tariffa
 
-Aliquota di dazio
-per 100 kg lordi
-[1] (CHF)
-
 1701.1200
 1701.1300
 1701.1400
@@ -7795,32 +7791,34 @@ per 100 kg lordi
 1702.9028
 1702.9032
 1702.9033
-1702.9034
-
-0.00
-0.00
-0.00
-18.70
-18.70
-0.00
-1.10
-1.50
-3.20
-5.40
-3.20
-0.00
-0.00
-0.00
-1.50
-18.70
-18.70
-0.00
-0.00
-10.00
 
 56
 
+Aliquota di dazio
+per 100 kg lordi
+[1] (CHF)
+
 Informazioni complementari
+
+0.00
+0.00
+0.00
+18.70
+18.70
+0.00
+2.10
+2.80
+5.80
+5.70
+5.80
+0.00
+0.00
+0.00
+2.80
+18.70
+18.70
+0.00
+0.00
 
 [18-1]
 [18-1]
@@ -7841,7 +7839,6 @@ PGI non necessario
 PGI non necessario
 [18-1]
 [18-1]
-PGI non necessario
 
 916.01
 
@@ -7853,12 +7850,15 @@ Aliquota di dazio
 per 100 kg lordi
 [1] (CHF)
 
+1702.9034
 1702.9038
-
-10.00
 
 Informazioni complementari
 
+10.00
+10.00
+
+PGI non necessario
 PGI non necessario
 
 19. Disciplinamento del mercato: vino, succo d’uva e mosto
@@ -7904,7 +7904,6 @@ Voce di tariffa
 2204.2241
 2204.2242
 2204.2923
-2204.2924
 
 Aliquota di dazio
 per 100 litri
@@ -7951,7 +7950,6 @@ complementari
 20
 20
 0
-0
 
 22
 22
@@ -7968,7 +7966,6 @@ complementari
 23-25
 23-25
 
-23-25
 23-25
 
 57
@@ -7977,6 +7974,7 @@ complementari
 
 Voce di tariffa
 
+2204.2924
 2204.2928
 2204.2933
 2204.2934
@@ -7991,11 +7989,17 @@ Aliquota di dazio
 per 100 litri
 [1] (CHF)
 
+108.00
+34.00
+
 Numero di kg lordi senza
 obbligo di PGI
 
-108.00
+Contingenti doganali Informazioni
+(n.)
+complementari
 
+0
 20
 0
 0
@@ -8004,12 +8008,7 @@ obbligo di PGI
 20
 PGI non necessario
 
-34.00
-
-Contingenti doganali Informazioni
-(n.)
-complementari
-
+23-25
 23-25
 23-25
 
@@ -8044,12 +8043,16 @@ O sulle importazioni agricole
 Allegato 244
 (art. 4 e 28)
 
-Aliquote di dazio dei disciplinamenti di mercato: cereali
-da semina, alimenti per animali, semi oleosi, merci dalla cui
-trasformazione si ottengono alimenti per animali nonché aliquote
-di dazio sui cereali grezzi per l’alimentazione umana
-Voce di
-tariffa
+Aliquote di dazio dei disciplinamenti di mercato:
+cereali da semina, alimenti per animali, semi oleosi, merci dalla
+cui trasformazione si ottengono alimenti per animali nonché
+aliquote di dazio sui cereali grezzi per l’alimentazione umana
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 0505.9011
 0511.9919
@@ -8092,37 +8095,30 @@ tariffa
 1104.1929
 44
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 4.70
 3.70
-6.00
-0.60
-5.00
-5.00
-0.50
-5.00
-5.00
-0.50
-6.00
+5.00 *
+0.50 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+5.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
 1.20
-2.75 *
+1.20
+1.20
+2.75
 42.00
 0.00
-10.00 *
+9.00 *
 16.00
 16.00
 0.20
@@ -8131,16 +8127,20 @@ lordi
 0.35
 57.00
 16.00
-14.00 *
+14.00
 17.00
-17.00 *
+17.00
 18.00
-19.00 *
+19.00
 14.70
-23.95 *
+23.95
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 0508.0091
 0708.9010
@@ -8182,24 +8182,17 @@ tariffa
 1104.1290
 1104.1993
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 4.70
-5.00
-0.60
-6.00
-5.00
-0.50
-5.00
-5.00
-0.50
-5.00
-6.00
+4.00 *
+0.50 *
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -8212,7 +8205,7 @@ lordi
 16.00
 0.00
 43.00
-1.00 *
+0.90 *
 0.00
 0.00
 16.00
@@ -8220,17 +8213,21 @@ lordi
 0.10
 16.00
 16.00
-12.00 *
-23.55 *
+12.00
+23.20 *
 15.00
-17.00 *
+17.00
 11.70
-17.00 *
+17.00
 20.00
-23.00 *
+23.00
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 0511.9110
 0709.9991
@@ -8272,55 +8269,52 @@ tariffa
 1104.1912
 1104.2220
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 0.00
-10.00 *
+9.00 *
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
+0.50 *
+0.00
+0.00
+0.00
+0.00
+0.00
+16.00
+16.00
+16.00
 6.00
-5.00
-0.50
-5.00
-5.00
-0.50
-5.00
-6.00
-0.60
-0.00
-0.00
-0.00
-0.00
-0.00
+12.00
 16.00
-16.00
-16.00
-6.00 *
-12.00 *
-16.00
-2.50 *
+2.25 *
 16.00
 16.00
 16.00
 3.00
 0.00
 16.00
-12.00 *
+12.00
 16.00
 0.35
-12.00 *
+11.00 *
 1.70
-15.00 *
+14.00 *
 20.00
 18.00
-17.00 *
+17.00
 20.00
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 0511.9911
 0712.9070
@@ -8362,34 +8356,27 @@ tariffa
 1104.1922
 1104.2230
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 3.70
-10.00 *
-6.00
-0.50
-5.00
-5.00
-0.50
-5.00
-5.00
-0.60
-6.00
+9.00 *
+5.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.50 *
+5.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+12.00
+12.00
 12.00
 0.35
-1.80 *
+1.80
 0.00
 16.00
 0.00
@@ -8397,27 +8384,33 @@ lordi
 7.00
 0.10
 16.00
-12.00 *
+12.00
 0.35
 1.60
-17.00 *
+17.00
 19.00
-17.00 *
-25.00 *
+17.00
+24.50 *
 0.00
-19.00 *
-20.00 *
+19.00
+20.00
 14.70
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 13 apr. 2017, in vigore dal 1° mag. 2017
-(RU 2017 2609).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 19 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3209).
 
 59
 
 916.01
 
-Voce di
-tariffa
+Produzione agricola
+
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1104.2320
 1104.2932
@@ -8475,24 +8468,15 @@ tariffa
 
 60
 
-Produzione agricola
-
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 8.00
-23.95 *
+23.95
 2.70
-8.70
+7.70 *
 2.70
 0.00
 3.70
 24.35
-0.10
+0.00 *
 43.75
 0.10
 0.10
@@ -8538,8 +8522,12 @@ lordi
 0.00
 0.00
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1104.2390
 1104.2933
@@ -8595,15 +8583,8 @@ tariffa
 1512.1110
 1512.2910
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
-26.95 *
-20.00 *
+26.25 *
+20.00
 0.00
 0.00
 3.70
@@ -8656,8 +8637,12 @@ lordi
 0.00
 0.00
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1104.2912
 1104.2993
@@ -8713,20 +8698,13 @@ tariffa
 1512.1911
 1513.1110
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
-16.00 *
-22.00 *
+16.00
+22.00
 8.70
 9.70
 4.70
 1.70
-1.00
+0.00 *
 0.10
 0.10
 0.10
@@ -8774,12 +8752,9 @@ lordi
 0.00
 0.00
 
-Voce di
-tariffa
-
-Aliquota
-di dazio
-per 100 kg
+Voce di Aliquota di
+tariffa dazio per
+100 kg
 lordi
 (CHF)
 [1]
@@ -8896,8 +8871,12 @@ lordi
 
 O sulle importazioni agricole
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1513.1991
 1514.1110
@@ -8920,13 +8899,6 @@ tariffa
 3505.1010
 3823.1210
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8938,7 +8910,7 @@ lordi
 0.00
 0.00
 0.00
-9.00 *
+9.00
 0.00
 0.00
 0.00
@@ -8948,8 +8920,12 @@ lordi
 0.00
 3.70
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1513.2110
 1514.1910
@@ -8972,13 +8948,6 @@ tariffa
 3505.2010
 3823.1910
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8995,13 +8964,17 @@ lordi
 0.00
 0.00
 0.00
-6.00
-161.20 *
+5.00 *
+161.20
 11.70
 0.00
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1513.2911
 1514.9110
@@ -9023,13 +8996,6 @@ tariffa
 2309.9082
 3809.1010
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9040,18 +9006,22 @@ lordi
 0.00
 0.00
 0.00
-9.00 *
+9.00
 0.00
 1.00
 0.00
 0.00
 2.70
-3.00
-7.15 *
+0.00 *
+6.90 *
 17.70
 
-Voce di
-tariffa
+Voce di Aliquota di
+tariffa dazio per
+100 kg
+lordi
+(CHF)
+[1]
 
 1513.2991
 1514.9910
@@ -9073,13 +9043,6 @@ tariffa
 2309.9089
 3823.1110
 
-Aliquota
-di dazio
-per 100 kg
-lordi
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -9090,14 +9053,14 @@ lordi
 1.70
 0.00
 0.00
-13.00 *
-14.00
+13.00
+12.00 *
 0.00
 0.00
 7.00
 0.00
-7.15 *
-7.15 *
+6.90 *
+6.90 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
