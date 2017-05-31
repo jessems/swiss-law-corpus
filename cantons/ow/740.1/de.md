@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/67780/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/67781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über den Wasserbau und die Wassernutzung
 (Wasserbaugesetz)
-vom 31. Mai 2001 (Stand 1. Januar 2017)
+vom 31. Mai 2001 (Stand 1. Juni 2017)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung von Artikel 2 und Artikel 12 Absatz 2 des Bundesgesetzes
 über den Wasserbau vom 21. Juni 19911), des Bundesgesetzes über die
@@ -346,8 +346,7 @@ SR 814.2
 
 Ist der Wasserbau Nebensache eines Vorhabens nach einem anderen
 Gesetz, wie namentlich des Waldgesetzes 8), so richtet sich das ganze
-Vorhaben nach dem betreffenden Gesetz; das nach diesem Gesetz
-zuständige Departement ist dazu anzuhören.
+Vorhaben nach dem betreffenden Gesetz; das nach diesem Gesetz zuständige Departement ist dazu anzuhören.
 Art. 13
 
 Enteignung
@@ -575,8 +574,7 @@ Pfandrecht
 
 Kanton, Gemeinden, Gemeindeverbände und Wuhrgenossenschaften
 haben für ihre Beitragsforderungen sowie die Gemeinden für ihre Forderungen aus der Liegenschaftssteuer ohne Eintragung im Grundbuch ein
-gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht
-auf zwei Jahre.
+gesetzliches Pfandrecht. *
 2.3. Private Gewässer
 Art. 26
 
@@ -636,7 +634,9 @@ Wer über den Gemeingebrauch hinaus einem öffentlichen Gewässer
 Kies und andere Materialien entnehmen will, braucht hiefür eine Bewilligung des Kantons.
 2
 
-Die Bewilligung kann erteilt werden, wenn und soweit der Geschiebehaushalt und die Verbauungen nicht beeinträchtigt werden und keine anderen öffentlichen Interessen überwiegen; sie kann befristet und mit Auflagen und Bedingungen verbunden werden. Die Baubewilligung sowie
+Die Bewilligung kann erteilt werden, wenn und soweit der Geschiebehaushalt und die Verbauungen nicht beeinträchtigt werden und keine
+anderen öffentlichen Interessen überwiegen; sie kann befristet und mit
+Auflagen und Bedingungen verbunden werden. Die Baubewilligung sowie
 weitere Sonderbewilligungen bleiben vorbehalten.
 3
 
@@ -1139,7 +1139,11 @@ vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket
 vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April
 und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35
-und 44)
+und 44),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
+Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
+Kraft seit 1. Juni 2017 (OGS 2017, 26)
 
 18)
 
@@ -1246,6 +1250,14 @@ OGS 2016, 35
 
 01.01.2017
 
+geändert
+
+OGS 2016, 35
+
+01.12.2016
+
+01.06.2017
+
 Erlass
 Art. 48 Abs. 1
 Art. 48 Abs. 2
@@ -1271,10 +1283,11 @@ Art. 46a Abs. 4,
 Tabelle,
 "Lungerersee" /
 "gedeckt"
+Art. 25 Abs. 1
 
 geändert
 
-OGS 2016, 35
+OGS 2016, 79
 
 22
 
@@ -1295,6 +1308,7 @@ Erlass
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 20a
+Art. 25 Abs. 1
 Art. 45
 Art. 46 Abs. 1,
 d.
@@ -1321,6 +1335,7 @@ Art. 48 Abs. 2
 29.06.2007
 29.06.2007
 29.06.2007
+01.12.2016
 01.12.2005
 01.12.2005
 
@@ -1328,6 +1343,7 @@ Art. 48 Abs. 2
 01.01.2008
 01.01.2008
 01.01.2008
+01.06.2017
 01.01.2006
 01.01.2006
 
@@ -1335,6 +1351,7 @@ Erstfassung
 geändert
 aufgehoben
 eingefügt
+geändert
 totalrevidiert
 geändert
 
@@ -1342,6 +1359,7 @@ OGS 2001, 82
 OGS 2007, 38
 OGS 2007, 38
 OGS 2007, 38
+OGS 2016, 79
 OGS 2005, 83
 OGS 2005, 83
 
