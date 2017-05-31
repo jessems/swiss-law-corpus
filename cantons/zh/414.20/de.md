@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/126126/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/126129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "pdf"
 ---
@@ -45,10 +45,9 @@ Sportverband
 verbandes Zürich (ASVZ).
 2 Die Studierenden der Hochschulen sind berechtigt, das Angebot
 des ASVZ zu nutzen.
-3 Der Beitrag der Studierenden beträgt Fr. 25. Er wird mit der
-Semestergebühr erhoben.
+3 Der Beitrag der Studierenden beträgt Fr. 30. Er wird mit der Semestergebühr erhoben.7
 
-1. 7. 12 - 77
+1. 7. 17 - 97
 
 1
 
@@ -106,6 +105,8 @@ LS 414.10.
 Kraft seit 1. Februar 2010.
 6 Fassung gemäss RRB vom 6. März 2012 (OS 67, 156; ABl 2012, 354). In Kraft
 seit 1. Mai 2012.
+7 Fassung gemäss RRB vom 1. März 2017 (OS 72, 332; ABl 2017-03-10). In Kraft
+seit 1. Juni 2017.
 2
 
 2
