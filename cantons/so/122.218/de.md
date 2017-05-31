@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4570/show_as_json"
+version: "2017-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4600/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.01.2017)
+Vom 25.05.2004 (Stand 01.06.2017)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -175,7 +175,8 @@ beschliesst:
   -  …
 - l<sup>bis</sup>)\* von den Leitern oder Leiterinnen der Abteilungen und vom Leiter oder von der Leiterin Rechtsdienst des Migrationsamtes
   -  Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer und nach der Asylgesetzgebung;
-  -  Verfügungen nach der Gesetzgebung über die Ausweise für Schweizerische Staatsangehörige.
+  -  Verfügungen nach der Gesetzgebung über die Ausweise für Schweizerische Staatsangehörige;
+  -  Verfügungen im Zusammenhang mit dem Vollzug der strafrechtlichen Landesverweisung.
 - l<sup>ter</sup>)\* vom Verwaltungsjuristen oder von der Verwaltungsjuristin des Migrationsamtes
   -  Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer.
 - m)\* …
@@ -504,6 +505,8 @@ GS 99, 156
 | 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 11. | aufgehoben | GS 2016, 30 |
 | 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 16. | geändert | GS 2016, 30 |
 | 20.09.2016 | 01.01.2017 | § 5 Abs. 1, b), 17. | eingefügt | GS 2016, 30 |
+| 21.03.2017 | 01.06.2017 | § 4 Abs. 1, l<sup>bis</sup>), 2. | geändert | GS 2017, 11 |
+| 21.03.2017 | 01.06.2017 | § 4 Abs. 1, l<sup>bis</sup>), 3. | eingefügt | GS 2017, 11 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -618,6 +621,8 @@ GS 99, 156
 | § 4 Abs. 1, l), 7. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 7. | 06.05.2013 | 01.01.2012 | aufgehoben | GS 2013, 13 |
 | § 4 Abs. 1, l<sup>bis</sup>) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
+| § 4 Abs. 1, l<sup>bis</sup>), 2. | 21.03.2017 | 01.06.2017 | geändert | GS 2017, 11 |
+| § 4 Abs. 1, l<sup>bis</sup>), 3. | 21.03.2017 | 01.06.2017 | eingefügt | GS 2017, 11 |
 | § 4 Abs. 1, l<sup>ter</sup>) | 14.01.2014 | 01.04.2014 | eingefügt | GS 2014, 1 |
 | § 4 Abs. 1, m) | 21.09.2010 | 01.01.2011 | aufgehoben | - |
 | § 4 Abs. 1, n) | 13.12.2011 | 01.04.2012 | geändert | GS 2011, 66 |
