@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "802.6"
-title: "Arrêté relatif à la surveillance des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
+title: "Arrêté relatif à la surveillance et au financement des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62626/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/62627/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11849"
 format: "pdf"
 ---
@@ -15,16 +15,16 @@ août
 1999
 
 Arrêté
-relatif à la surveillance des institutions
-prenant en charge des personnes sujettes
-à des conduites addictives et tributaires de soins
+relatif à la surveillance et au financement des institutions
+prenant en charge des personnes sujettes à des
+conduites addictives et tributaires de soins1)
 
 Etat au
 er
-1 août 2013
+1 juin 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 79 de la loi de santé, du 6 février 19951);
+vu l'article 79 de la loi de santé, du 6 février 19952);
 vu les conditions-cadres concernant les institutions de thérapie résidentielle
 des toxicomanes édictées par la Conférence des délégués cantonaux aux
 problèmes de toxicomanie (CDCT), du 30 octobre 1997;
@@ -44,44 +44,57 @@ soins.
 
 Définition
 
-Art. 2 Est réputé institution, au sens du présent arrêté, tout établissement de
-droit public ou privé accueillant, en mode résidentiel, des pensionnaires
-auxquels il offre logement, nourriture, prise en charge et soins, ainsi que toute
-communauté, famille ou personne prenant en charge plus d'une personne
-sujette à des conduites addictives et tributaire de soins.
+Art. 23) Est réputée institution au sens du présent arrêté, tout établissement
+de droit public ou privé accueillant, en mode résidentiel ou ambulatoire, des
+adultes auxquels il offre logement, nourriture, prise en charge et/ou soins, ainsi
+que toute communauté, famille ou personne prenant en charge plus d'une
+personne sujette à des conduites addictives et tributaire de soins.
 
 Exceptions
 
-Art. 3 Le présent arrêté ne s'applique pas aux institutions soumises à
-d'autres législations cantonales en vertu de leur subventionnement
-notamment.
+Art. 34) Le présent arrêté s'applique aux institutions suivantes:
+- le Devens (jusqu'au 31 décembre 2017);
+- la Fondation Addiction Neuchâtel;
+- la Fondation Ressource.
 
 Régime de
 l'autorisation
 
-Art. 42) Nul ne peut exploiter une institution soumise au présent arrêté sans
-être au bénéfice d'une autorisation délivrée par le service des institutions pour
-adultes et mineurs (ci-après: le service).
+Art. 45) Nul ne peut exploiter une institution soumise au présent arrêté sans
+être au bénéfice d'une autorisation délivrée par le service d’accompagnement
+et d’hébergement de l’adulte (SAHA, ci-après: le service).
 
+1)
+
+er
+
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+o
+FO 1999 N 64
+2)
+RSN 800.1
+3)
+er
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+4)
+er
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+5)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 juin 2011 (FO 2011 N° 27) avec
+er
+er
+effet au 1 juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1
+juin 2017
+
+1
+
+802.6
 Demande
 
 Art. 5 1Les demandes d'autorisation doivent être présentées au moyen des
 formules officielles délivrées par le service et être accompagnées des pièces
 justificatives suivantes:
 – plan des locaux;
-o
-
-FO 1999 N 64
-1)
-RSN 800.1
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 juin 2011 (FO 2011 N° 27) avec
-er
-effet au 1 juillet 2011
-
-1
-
-802.6
 – liste nominative des personnes responsables;
 – liste du personnel et des intervenants externes avec indication de leurs
 formations et photocopie des diplômes et certificats;
@@ -136,6 +149,10 @@ Il peut exceptionnellement, lorsque toutes les conditions ne sont pas remplies,
 délivrer une autorisation provisoire fixant un délai pour remédier aux
 insuffisances constatées et précisant clairement les conditions et charges à
 remplir.
+
+2
+
+802.6
 b) validité
 
 Art. 8 L'autorisation est valable deux ans.
@@ -145,9 +162,6 @@ c) contenu
 Art. 9 L'autorisation doit, entre autres, mentionner le nombre maximum de
 pensionnaires autorisé.
 
-2
-
-802.6
 Surveillance
 
 Art. 10 Le service est chargé de la surveillance des institutions soumises au
@@ -194,29 +208,48 @@ non respectueux de sa personne.
 
 Le service entend le plaignant, établit les faits et rend sa décision qui est
 communiquée aux parties avec indication des voies de recours.
+Subventions
+
+Art. 15a6) Les dispositions relatives aux institutions sociales du règlement
+d'exécution de la loi sur les mesures en faveur des invalides, du 29 mars
+19897) s'appliquent.
+
 Recours
 
-Art. 163) Les décisions du service peuvent faire l'objet d'un recours auprès du
-Département des finances et de la santé (ci-après: le département), puis du
-Tribunal cantonal.
+Art. 168) Les décisions du service peuvent faire l'objet d'un recours au
+Département de justice, de la sécurité et de la culture9) (ci-après: le
+département), puis du Tribunal cantonal.
 
-Exécution
+6)
+7)
+8)
 
-Art. 174) Le département est chargé de l'exécution du présent arrêté, qui
-entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
-
-3)
-
-4)
+9)
 
 er
 
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
-désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+RSN 820.221
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011 et A du
+er
+22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
+
+802.6
+Exécution
+
+Art. 1710) Le département est chargé de l'exécution du présent arrêté, qui
+entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
+
+10)
+
+4
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
