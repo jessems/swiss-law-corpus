@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.646"
 title: "Verordnung über den Weiterbildungsstudiengang MAS in European and Chinese Business Management an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/134228/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/134230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24016"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ mit der Praxis und fördert gleichzeitig fachliche, methodische, sprachliche sow
 auf Masterstufe. In Ausnahmefällen können Personen entweder mit Studiengang
 einem vierjährigen Hochschulbachelor oder einem dreijährigen Hochschulbachelor und mindestens einem Jahr Berufserfahrung oder mit
 einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet der Leitende Ausschuss «sur dossier» und abschliessend. Er kann für Studienbewerberinnen und -bewerber, welche
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 1
 
@@ -119,7 +119,7 @@ m. Entscheid über die Annahme und die Vergabe von gestifteten Stipendien von pr
 Leitlinien der Stipendiengeber,
 n. Genehmigung des Rechenschaftsberichts,
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 3
 
@@ -198,7 +198,7 @@ für die angenommene Abschlussarbeit vergeben.
 Hochschule.
 6 Angerechnet werden nur ECTS Credits, jedoch keine Noten.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 5
 
@@ -271,17 +271,16 @@ ein Rekurs an die Rekurskommission der Zürcher Hochschulen innert
 30 Tagen möglich.
 
 IV. Studienabschluss
-§ 16. 1 Der Studiengang umfasst 50 bis 80 Präsenztage und dauert Master of
-Advanced
-insgesamt ein Jahr.
-
+§ 16. 1 Der Studiengang umfasst 50 bis 80 Präsenztage. Er kann Master of
+berufsbegleitend in vier Semestern oder als Vollzeitstudium in zwei Advanced
 Studies UZH
+Semestern absolviert werden.4
 in European and
 Chinese Business
 Management
 (MAS UZH)
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 7
 
@@ -362,8 +361,10 @@ davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zur�
 OS 71, 142; Begründung siehe ABl 2016-02-05.
 Inkrafttreten: 1. Mai 2016.
 3 LS 415.112.
+4 Fassung gemäss URB vom 6. März 2017 (OS 72, 356; ABl 2017-03-17). In Kraft
+seit 1. Juni 2017.
 2
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 9
