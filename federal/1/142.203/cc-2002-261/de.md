@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20170101-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,14 +19,14 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Union1 und deren Mitgliedstaaten sowie unter den
 Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 1. Januar 2017)
+vom 22. Mai 2002 (Stand am 1. Juni 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20052 über die Ausländerinnen
 und Ausländer (AuG),
-in Ausführung des Abkommens vom 21. Juni 19993 zwischen der
-Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft
-und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen),
+in Ausführung des Abkommens vom 21. Juni 19993 zwischen der Schweizerischen
+Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
+Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen),
 des Protokolls vom 26. Oktober 20044 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
 des Protokolls vom 27. Mai 20085 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien,
 des Protokolls vom 4. März 20166 über die Ausdehnung des Freizügigkeitsabkommens auf Kroatien
@@ -35,6 +35,14 @@ vom 4. Januar 19608 zur Errichtung der Europäischen Freihandelsassoziation
 (EFTA-Übereinkommen),9
 verordnet:
 
+1. Abschnitt: Gegenstand und Geltungsbereich
+Art. 1
+
+Gegenstand
+(Art. 10 Freizügigkeitsabkommen und Art. 10 Anhang K EFTA-Übereinkommen)
+
+Diese Verordnung regelt die schrittweise Einführung des freien Personenverkehrs
+nach den Bestimmungen des Freizügigkeitsabkommens und des EFTA-Übereinkommens unter Berücksichtigung der jeweiligen Übergangsregelungen.
 AS 2002 1741
 1
 Ausdruck gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
@@ -60,18 +68,9 @@ Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
 1
 
 142.203
+Art. 2
 
 Migration
-
-1. Abschnitt: Gegenstand und Geltungsbereich
-Art. 1
-
-Gegenstand
-(Art. 10 Freizügigkeitsabkommen und Art. 10 Anhang K EFTA-Übereinkommen)
-
-Diese Verordnung regelt die schrittweise Einführung des freien Personenverkehrs
-nach den Bestimmungen des Freizügigkeitsabkommens und des EFTA-Übereinkommens unter Berücksichtigung der jeweiligen Übergangsregelungen.
-Art. 2
 
 Geltungsbereich
 
@@ -103,6 +102,10 @@ Erwerbstätigkeit (VZAE) fallen.
 2 Für Staatsangehörige von Kroatien, für die Artikel 43 Absatz 1 Buchstaben e–h
 
 VZAE gilt, gelten die Bestimmungen über die Höchstzahlen, den Vorrang der inländischen Arbeitskräfte und die Kontrolle der Lohn- und Arbeitsbedingungen des
+Protokolls vom 4. März 2016 über die Ausdehnung des Freizügigkeitsabkommens
+auf Kroatien nicht.16
+3 …17
+4 …18
 
 10
 
@@ -111,6 +114,9 @@ VZAE gilt, gelten die Bestimmungen über die Höchstzahlen, den Vorrang der inl�
 13
 14
 15
+16
+17
+18
 
 2
 
@@ -125,15 +131,22 @@ Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5533).
 SR 142.201
+Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
+(AS 2016 5113).
+Eingefügt durch Ziff. I der V vom 25. April 2012 (AS 2012 2391). Aufgehoben durch
+Ziff. I der V vom 13. April 2016, mit Wirkung seit 1. Juni 2016 (AS 2016 1205).
+Eingefügt durch Ziff. I der V vom 22. Mai 2013 (AS 2013 1443). Aufgehoben durch
+Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
 
 V über die Einführung des freien Personenverkehrs
 
 142.203
 
-Protokolls vom 4. März 2016 über die Ausdehnung des Freizügigkeitsabkommens
-auf Kroatien nicht.16
-3 …17
-4 …18
+5 Für Staatsangehörige von Bulgarien und Rumänien, für die Artikel 43 Absatz 1
+
+Buchstaben e–h VZAE gilt, gelten die Bestimmungen über die Höchstzahlen infolge
+der Umsetzung von Artikel 10 Absatz 4c erster Satz des Freizügigkeitsabkommens
+nicht.19
 
 2. Abschnitt: Bewilligungsarten und Ausweis
 Art. 4
@@ -141,7 +154,7 @@ Art. 4
 Kurzaufenthaltsbewilligung EU/EFTA, Aufenthaltsbewilligung
 EU/EFTA und Grenzgängerbewilligung EU/EFTA
 (Art. 6, 7, 12, 13, 20, 24, 28 und 32 Anhang I Freizügigkeitsabkommen und Art. 6, 7, 11, 12,
-19 und 23 Anhang K Anlage 1 EFTA-Übereinkommen)19
+19 und 23 Anhang K Anlage 1 EFTA-Übereinkommen)20
 
 1 EU- und EFTA-Angehörigen wird nach den Bestimmungen des Freizügigkeits-
 
@@ -150,37 +163,36 @@ EFTA, eine Aufenthaltsbewilligung EU/EFTA oder eine Grenzgängerbewilligung
 EU/EFTA erteilt.
 2 Soweit das Bundesrecht nichts anderes bestimmt, gelten die Kurzaufenthalts- und
 
-die Aufenthaltsbewilligung EU/EFTA für die ganze Schweiz.20
+die Aufenthaltsbewilligung EU/EFTA für die ganze Schweiz.21
 3 Die Grenzgängerbewilligung EU/EFTA für Staatsangehörige der EU (mit Aus-
 
-nahme von Kroatien) und der EFTA gilt für die ganze Schweiz.21
+nahme von Kroatien) und der EFTA gilt für die ganze Schweiz.22
 3bis Die Grenzgängerbewilligung EU/EFTA für Staatsangehörige von Kroatien gilt
 
-innerhalb der gesamten Grenzzonen22 der Schweiz. Ausnahmsweise kann eine
-vorübergehende Tätigkeit ausserhalb der Grenzzonen bewilligt werden.23
-4 Staatsangehörige
+innerhalb der gesamten Grenzzonen23 der Schweiz. Ausnahmsweise kann eine
+vorübergehende Tätigkeit ausserhalb der Grenzzonen bewilligt werden.24
+4 Staatsangehörige der EU (mit Ausnahme von Kroatien) sowie der EFTA, die inner-
 
-der EU (mit Ausnahme von Kroatien) sowie der EFTA, die
-innerhalb eines Kalenderjahres insgesamt nicht länger als drei Monate in der
-Schweiz erwerbstätig sind, benötigen keine Kurzaufenthaltsbewilligung
-EU/EFTA.24
+halb eines Kalenderjahres insgesamt nicht länger als drei Monate in der Schweiz
+erwerbstätig sind, benötigen keine Kurzaufenthaltsbewilligung EU/EFTA.25
+Art. 526
 
-16
-17
-18
+Niederlassungsbewilligung EU/EFTA
+
+EU- und EFTA-Angehörige und ihre Familienangehörigen erhalten eine unbefristete
+Niederlassungsbewilligung EU/EFTA gestützt auf Artikel 34 AuG und die Arti-
+
 19
 20
 21
 22
 23
 24
+25
+26
 
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
-Eingefügt durch Ziff. I der V vom 25. April 2012 (AS 2012 2391). Aufgehoben durch
-Ziff. I der V vom 13. April 2016, mit Wirkung seit 1. Juni 2016 (AS 2016 1205).
-Eingefügt durch Ziff. I der V vom 22. Mai 2013 (AS 2013 1443). Aufgehoben durch
-Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
+Eingefügt durch Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
 Fassung gemäss Ziff. I der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
 Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
 (AS 2014 1099).
@@ -192,18 +204,16 @@ Eingefügt durch Ziff. I der V vom 2. Mai 2007 (AS 2007 2231). Fassung gemäss Z
 der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 5113).
 Eingefügt durch Ziff. I der V vom 22. Mai 2013 (AS 2013 1443). Fassung gemäss Ziff. I
 der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 5113).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5533).
 
 3
 
 142.203
-Art. 525
 
 Migration
 
-Niederlassungsbewilligung EU/EFTA
-
-EU- und EFTA-Angehörige und ihre Familienangehörigen erhalten eine unbefristete
-Niederlassungsbewilligung EU/EFTA gestützt auf Artikel 34 AuG und die Artikel 60–63 VZAE26 sowie nach Massgabe der von der Schweiz abgeschlossenen
+kel 60–63 VZAE27 sowie nach Massgabe der von der Schweiz abgeschlossenen
 Niederlassungsvereinbarungen.
 Art. 6
 
@@ -217,10 +227,10 @@ erbringer nach Artikel 2 Absatz 3, die eine Bewilligung gestützt auf das Freiz�
 wird zur Kontrolle mit einer Laufzeit von fünf Jahren ausgestellt. Er ist zwei Wochen vor Ende der Laufzeit der zuständigen Behörde zur Verlängerung vorzulegen.
 3 Die Ausstellung und Vorweisung der Ausländerausweise richten sich nach den
 
-Artikeln 71–72 VZAE27.28
+Artikeln 71–72 VZAE28.29
 
 3. Abschnitt: Einreise, Melde- und Bewilligungsverfahren
-Art. 729
+Art. 730
 
 Visumverfahren
 (Art. 1 Anhang I Freizügigkeitsabkommen und Art. 1 Anhang K EFTA-Übereinkommen)
@@ -228,21 +238,28 @@ Visumverfahren
 Für Familienangehörige von Staatsangehörigen der EU oder der EFTA und Dienstleistungserbringerinnen und Dienstleistungserbringer nach Artikel 2 Absatz 3, die
 nicht die Staatsangehörigkeit eines Mitgliedstaates der EU oder der EFTA besitzen,
 gelten die Bestimmungen über die Visumpflicht der Artikel 4 und 5 der Verordnung
-vom 22. Oktober 200830 über die Einreise und die Visumerteilung. Das Visum wird
+vom 22. Oktober 200831 über die Einreise und die Visumerteilung. Das Visum wird
 ausgestellt, wenn die Voraussetzungen für die Erteilung einer Kurzaufenthalts- oder
 Aufenthaltsbewilligung EU/EFTA nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens erfüllt sind.
+Art. 832
 
-25
-26
+Zusicherung der Bewilligung
+(Anhang I Art. 1 Abs. 1 und 27 Abs. 2 i. V. m. Art. 10 Abs. 2c Freizügigkeitsabkommen)
+
+Für die Einreise zur Aufnahme einer Erwerbstätigkeit, zu deren Ausübung eine
+Aufenthaltsbewilligung EU/EFTA erteilt wird, können Staatsangehörige von Kroatien, Bulgarien und Rumänien eine Zusicherung der Bewilligung (Art. 5 VZAE33)
+beantragen.
+
 27
 28
 29
 30
+31
+32
+33
 
 4
 
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5533).
 SR 142.201
 SR 142.201
 Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
@@ -250,62 +267,57 @@ Fassung gemäss Ziff. I der V vom 30. April 2014, in Kraft seit 1. Juni 2014
 Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1825).
 SR 142.204
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
+SR 142.201
 
 V über die Einführung des freien Personenverkehrs
 
-Art. 831
+Art. 9
 
 142.203
 
-Zusicherung der Bewilligung
-(Anhang I Art. 1 Abs. 1 und 27 Abs. 2 i. V. m. Art. 10 Abs. 2c Freizügigkeitsabkommen)
-
-Für die Einreise zur Aufnahme einer Erwerbstätigkeit, zu deren Ausübung eine
-Aufenthaltsbewilligung EU/EFTA erteilt wird, können Staatsangehörige von Kroatien eine Zusicherung der Bewilligung (Art. 5 VZAE32) beantragen.
-Art. 9
-
-Anmelde- und Bewilligungsverfahren33
-(Anhang I Art. 2 Abs. 4 Freizügigkeitsabkommen und
-Anhang K Anlage 1 Art. 2 Abs. 4 EFTA-Übereinkommen)34
+Anmelde- und Bewilligungsverfahren
+(Anhang I Art. 1 Abs. 1 und 27 Abs. 2 i. V. m. Art. 10 Abs. 2c und 4c Freizügigkeitsabkommen)
 
 1 Für die Anmelde- und Bewilligungsverfahren gelten die Artikel 10–15 AuG sowie
 
-die Artikel 9, 10, 12, 13, 15 und 16 VZAE35.36
+die Artikel 9, 10, 12, 13, 15 und 16 VZAE34.35
 1bis Bei einem Stellenantritt in der Schweiz bis zu drei Monaten innerhalb eines
 
 Kalenderjahres oder bei einer Dienstleistungserbringung durch eine selbstständige
 Dienstleistungserbringerin oder einen selbstständigen Dienstleistungserbringer bis
-zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 199937 über die in die Schweiz entsandten Arbeitnehmerinnen
-und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 200338 über die
+zu 90 Arbeitstagen innerhalb eines Kalenderjahres gilt sinngemäss das Anmeldeverfahren (Meldepflicht, Verfahren, Angaben, Fristen) nach Artikel 6 des Bundesgesetzes vom 8. Oktober 199936 über die in die Schweiz entsandten Arbeitnehmerinnen
+und Arbeitnehmer und nach Artikel 6 der Verordnung vom 21. Mai 200337 über die
 in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer. Der Lohn muss
 nicht gemeldet werden. Bei einem Stellenantritt in der Schweiz bis zu drei Monaten
 innerhalb eines Kalenderjahres muss die Anmeldung spätestens am Tag vor Beginn
-der Tätigkeit erfolgen.39
+der Tätigkeit erfolgen.38
 1ter Artikel 6 Absatz 4 des Bundesgesetzes vom 8. Oktober 1999 über die in die
 
 Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer gilt für die Weiterleitung
 der Meldung an die kantonale tripartite Kommission sowie gegebenenfalls an die
-durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1bis erster Satz VEP) sinngemäss.40
+durch den allgemein verbindlich erklärten Gesamtarbeitsvertrag eingesetzte paritätische Kommission (Art. 9 Abs. 1bis erster Satz VEP) sinngemäss.39
+2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Ver-
 
-31
-32
-33
+ordnung vom 12. April 200640.41
+3 Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Ar-
+
+beitsort zuständigen Behörde zu melden.
+4 Grenzgängerinnen und Grenzgänger, die sich während der Woche in der Schweiz
+
+aufhalten, haben sich bei der an ihrem Aufenthaltsort zuständigen Behörde anzumelden. Absatz 1 gilt sinngemäss.
+
 34
 35
 36
 37
 38
+
 39
-
 40
+41
 
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
-SR 142.201
-Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
-(AS 2009 1825).
-Fassung gemäss Ziff. I der V vom 30. März 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1371).
 SR 142.201
 Fassung gemäss Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1825).
@@ -316,6 +328,9 @@ Anhang Ziff. 1 der V vom vom 16. April 2013, in Kraft seit 15. Mai 2013
 (AS 2013 1259).
 Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 (AS 2009 1825).
+SR 142.513
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 
 5
 
@@ -323,23 +338,14 @@ Eingefügt durch Ziff. I der V vom 13. März 2009, in Kraft seit 1. Juni 2009
 
 Migration
 
-2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Ver-
-
-ordnung vom 12. April 200641.42
-3 Grenzgängerinnen und Grenzgänger haben einen Stellenwechsel bei der am Ar-
-
-beitsort zuständigen Behörde zu melden.
-4 Grenzgängerinnen und Grenzgänger, die sich während der Woche in der Schweiz
-
-aufhalten, haben sich bei der an ihrem Aufenthaltsort zuständigen Behörde anzumelden. Absatz 1 gilt sinngemäss.
-
-4. Abschnitt: Aufenthalt mit Erwerbstätigkeit43
-Art. 1044
+4. Abschnitt: Aufenthalt mit Erwerbstätigkeit42
+Art. 1043
 
 Anrechnung an die Höchstzahlen
 (Art. 10 Freizügigkeitsabkommen)
 
-Eine Anrechnung der festgelegten Höchstzahlen gemäss Freizügigkeitsabkommen
+1 Eine Anrechnung der festgelegten Höchstzahlen gemäss Freizügigkeitsabkommen
+
 erfolgt nicht für Staatsangehörige von Kroatien, die:
 a.
 
@@ -353,21 +359,36 @@ c.
 
 nach der Einrichtungszeit keinen Nachweis einer selbstständigen Erwerbstätigkeit erbringen.
 
-Art. 1145
+2 Eine Anrechnung der festgelegten Höchstzahlen gemäss Freizügigkeitsabkommen
+
+erfolgt nicht für Staatsangehörige von Bulgarien und Rumänien, die:
+a.
+
+nicht eingereist sind und auf die Stelle verzichtet haben; oder
+
+b.
+
+innerhalb von 90 Arbeitstagen nach der Aufnahme der Erwerbstätigkeit wieder ausgereist sind.
+
+Art. 1144
 
 Höchstzahlen
 
-Das Staatssekretariat für Migration (SEM) teilt die festgelegten Höchstzahlen gemäss Artikel 10 des Freizügigkeitsabkommens für die Staatsangehörigen von Kroatien auf.
+Das Staatssekretariat für Migration (SEM) teilt die nach Artikel 10 des Freizügigkeitsabkommens festgelegten Höchstzahlen für Staatsangehörige von Kroatien,
+Bulgarien und Rumänien auf.
 Art. 12
 
 Ausnahmen von den Höchstzahlen
-(Art. 10 Abs. 3c und 3d und Art. 13 Freizügigkeitsabkommen) 46
+(Art. 10 Abs. 3c, 3d und 4c und Art. 13 Freizügigkeitsabkommen)45
 
-1 Bei den Höchstzahlen für Staatsangehörige von Kroatien gelten die im AuG und in
+1 Bei den Höchstzahlen für Staatsangehörige von Kroatien, Bulgarien und Rumänien
 
-der VZAE47 vorgesehenen Ausnahmen sinngemäss.48
+gelten die im AuG und in der VZAE46 vorgesehenen Ausnahmen sinngemäss.47
+2 Aufenthaltsbewilligungen EU/EFTA, die Staatsangehörigen von Kroatien, Bulga-
 
-41
+rien und Rumänien gestützt auf Anhang I Artikel 27 Absatz 3 Buchstabe a des
+Freizügigkeitsabkommens erteilt werden, sind von den Höchstzahlen ausgenommen.48
+
 42
 43
 44
@@ -378,50 +399,45 @@ der VZAE47 vorgesehenen Ausnahmen sinngemäss.48
 
 6
 
-SR 142.513
-Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (AS 2006 1945).
 Fassung gemäss Ziff. I der V vom 24. April 2013 (Aufrechterhaltung Kontingente
 B-Bewilligungen EU-8), in Kraft seit 1. Mai 2013 (AS 2013 1247).
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
 SR 142.201
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
 
 V über die Einführung des freien Personenverkehrs
 
 142.203
 
-2 Aufenthaltsbewilligungen EU/EFTA, die Staatsangehörigen von Kroatien gestützt
+3 Staatsangehörige von Kroatien, Bulgarien und Rumänien, die als Doktorandinnen
 
-auf Anhang I Artikel 27 Absatz 3 Buchstabe a des Freizügigkeitsabkommens erteilt
-werden, sind von den Höchstzahlen ausgenommen.49
-3 Staatsangehörige von Kroatien, die als Doktorandinnen und Doktoranden oder
-
-Postdoktorandinnen und Postdoktoranden an einer schweizerischen Hochschule
-erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.50
-4 Liechtensteinische Landesbürger sind von den Höchstzahlen ausgenommen.51
+und Doktoranden oder Postdoktorandinnen und Postdoktoranden an einer schweizerischen Hochschule erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.49
+4 Liechtensteinische Landesbürger sind von den Höchstzahlen ausgenommen.50
 5 Staatsangehörige von Kroatien können ohne Anrechnung an die Höchstzahlen für
 
 Kurzaufenthaltsbewilligungen bis zu vier Monaten zugelassen werden, wenn sie die
 Qualifikationsvoraussetzungen von Artikel 23 AuG erfüllen. Wenn sie diese Qualifikationsvoraussetzungen nicht erfüllen, können sie unter Anrechnung an die
-Höchstzahlen für Kurzaufenthalter zugelassen werden.52
+Höchstzahlen für Kurzaufenthalter zugelassen werden.51
 
 5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
-Art. 1353
+Art. 1352
 
 Dienstleistungen im Rahmen eines Dienstleistungsabkommens
 (Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
 
-Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EU54 oder der EFTA erbringen,
+Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EU53 oder der EFTA erbringen,
 benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine
 Kurzaufenthaltsbewilligung EU/EFTA. Übersteigt die Dauer der Dienstleistung
 90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthaltsoder Aufenthaltsbewilligung EU/EFTA.
-Art. 1455
+Art. 1454
 
 Dienstleistungen bis 90 Arbeitstage
 
@@ -429,19 +445,19 @@ Dienstleistungen bis 90 Arbeitstage
 
 und Dienstleistungserbringer nach Artikel 2 Absatz 3 zur Erbringung einer grenzüberschreitenden Dienstleistung keine Kurzaufenthaltsbewilligung EU/EFTA, wenn
 ihr Aufenthalt 90 Arbeitstage im Kalenderjahr nicht übersteigt.
+2 Staatsangehörige von Kroatien sowie Arbeitnehmerinnen und Arbeitnehmer, die
 
-49
+zur Erbringung einer grenzüberschreitenden Dienstleistung von einer Gesellschaft,
+welche ihren statutarischen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung
+im Gebiet von Kroatien hat, in die Schweiz entsandt werden, benötigen eine Kurzaufenthaltsbewilligung EU/EFTA, wenn sie gärtnerische Dienstleistungen, Dienstleistungen im Baugewerbe einschliesslich verwandter Wirtschaftszweige, Schutz49
 50
 51
 52
 53
 54
-55
 
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
-Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
-(AS 2016 5113).
+Fassung gemäss Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
 Eingefügt durch Ziff. II der V vom 10. Dez. 2004 (AS 2004 5397). Fassung gemäss Ziff. I
 der V vom 2. Mai 2007, in Kraft seit 1. Juni 2007 (AS 2007 2231).
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005 (AS 2006 923). Fassung gemäss Ziff. I
@@ -459,13 +475,9 @@ Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
 
 Migration
 
-2 Staatsangehörige von Kroatien sowie Arbeitnehmerinnen und Arbeitnehmer, die
-
-zur Erbringung einer grenzüberschreitenden Dienstleistung von einer Gesellschaft,
-welche ihren statutarischen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung
-im Gebiet von Kroatien hat, in die Schweiz entsandt werden, benötigen eine Kurzaufenthaltsbewilligung EU/EFTA, wenn sie gärtnerische Dienstleistungen, Dienstleistungen im Baugewerbe einschliesslich verwandter Wirtschaftszweige, Schutzdienste oder Dienstleistungen der industriellen Reinigung erbringen. Die
-Bewilligung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die
-Kontrolle der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen nach Artikel 23 AuG eingehalten werden.56
+dienste oder Dienstleistungen der industriellen Reinigung erbringen. Die Bewilligung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die Kontrolle
+der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen nach
+Artikel 23 AuG eingehalten werden.55
 Art. 15
 
 Dienstleistungen über 90 Arbeitstagen
@@ -476,9 +488,9 @@ und Art. 19 Anhang K Anlage 1 EFTA-Übereinkommen)
 
 tung 90 Arbeitstage, so kann EU- und EFTA-Angehörigen sowie den Personen nach
 Artikel 2 Absatz 3 eine Kurzaufenthalts- oder eine Aufenthaltsbewilligung
-EU/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.57
-2 Für die Zulassung kommen die Bestimmungen des AuG und der VZAE58 zur
-Anwendung.59
+EU/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.56
+2 Für die Zulassung kommen die Bestimmungen des AuG und der VZAE57 zur
+Anwendung.58
 
 6. Abschnitt: Aufenthalt ohne Erwerbstätigkeit
 Art. 16
@@ -491,14 +503,16 @@ und Art. 23 Anhang K EFTA-Übereinkommen)
 
 angehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die
 einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und
-allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)60 gewährt werden.
+allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)59 gewährt werden.
 2 Die
 
 finanziellen Mittel sind für rentenberechtigte EU- und EFTA-Angehörige
 sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der
 einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und
-allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistun-
+allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 196560 über Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
 
+55
 56
 57
 58
@@ -516,14 +530,16 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5533).
 Zu beziehen bei der Schweizerischen Konferenz für Sozialhilfe (SKOS), Mühlenplatz 3,
 3000 Bern 13.
+[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
+1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687,
+2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2
+Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
 
 V über die Einführung des freien Personenverkehrs
 
-142.203
-
-gen nach dem Bundesgesetz vom 19. März 196561 über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
 Art. 17
+
+142.203
 
 Erneuerung der Aufenthaltsbewilligung EU/EFTA
 (Art. 24 Anhang I Freizügigkeitsabkommen
@@ -543,7 +559,7 @@ von drei Monaten keine Bewilligung.
 2 Sie erhalten für eine länger dauernde Stellensuche eine Kurzaufenthaltsbewilligung
 
 EU/EFTA mit einer Gültigkeitsdauer von drei Monaten im Kalenderjahr, sofern sie
-über die für den Unterhalt notwendigen finanziellen Mittel verfügen.62
+über die für den Unterhalt notwendigen finanziellen Mittel verfügen.61
 3 Diese Bewilligung kann bis zu einem Jahr verlängert werden, sofern die EU- und
 
 EFTA-Angehörigen Suchbemühungen nachweisen und begründete Aussicht auf eine
@@ -571,12 +587,6 @@ erfüllt, so können Aufenthaltsbewilligungen EU/EFTA erteilt werden, wenn wicht
 
 61
 
-62
-
-[AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
-1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687,
-2002 701 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2
-Ziff. 8. AS 2007 6055 Art. 35]. Siehe heute: das BG vom 6. Okt. 2006 (SR 831.30).
 Fassung gemäss Ziff. I der V vom 13. März 2015, in Kraft seit 1. April 2015
 (AS 2015 849).
 
@@ -586,7 +596,7 @@ Fassung gemäss Ziff. I der V vom 13. März 2015, in Kraft seit 1. April 2015
 
 Migration
 
-7. Abschnitt:63
+7. Abschnitt:62
 Aufnahme einer Erwerbstätigkeit durch Familienangehörige von
 kroatischen Staatsangehörigen
 Art. 21
@@ -607,14 +617,14 @@ Art. 23
 
 Wegfall der Voraussetzungen für das Aufenthaltsrecht
 (Anhang I Art. 6 Abs. 6 Freizügigkeitsabkommen
-und Anhang K Anlage 1 Art. 6 Abs. 6 EFTA-Übereinkommen)64
+und Anhang K Anlage 1 Art. 6 Abs. 6 EFTA-Übereinkommen)63
 
 1 Kurzaufenthalts-, Aufenthaltsbewilligungen EU/EFTA und Grenzgängerbewilligungen EU/EFTA können widerrufen oder nicht verlängert werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind.
-2 Für die Niederlassungsbewilligung EU/EFTA gilt Artikel 63 AuG.65
+2 Für die Niederlassungsbewilligung EU/EFTA gilt Artikel 63 AuG.64
 
+62
 63
 64
-65
 
 10
 
@@ -627,7 +637,7 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 V über die Einführung des freien Personenverkehrs
 
-Art. 2466
+Art. 2465
 
 142.203
 
@@ -654,7 +664,7 @@ Zuständigkeit
 
 Bewilligungen nach dieser Verordnung werden von den zuständigen kantonalen
 Behörden erteilt.
-Art. 2767
+Art. 2766
 
 Vorentscheid zu Bewilligungen
 
@@ -667,15 +677,15 @@ Art. 28
 Kontrolle der Bewilligungen
 
 Die Kontrolle der Bewilligungen von EU- und EFTA-Angehörigen durch das
-Staatssekretariat für Migration (SEM)68 richtet sich nach Artikel 99 AuG sowie den
-Artikeln 83 und 85 VZAE69.70
+Staatssekretariat für Migration (SEM)67 richtet sich nach Artikel 99 AuG sowie den
+Artikeln 83 und 85 VZAE68.69
 
+65
 66
 67
-68
 
+68
 69
-70
 
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5533).
@@ -710,15 +720,15 @@ c.
 
 die Kontrolle der Bewilligungen nach Artikel 28.
 
-Art. 3071
+Art. 3070
 
 11. Abschnitt: …
-Art. 3172
+Art. 3171
 
-12. Abschnitt: Strafbestimmungen und administrative Sanktionen73
-Art. 3274
+12. Abschnitt: Strafbestimmungen und administrative Sanktionen72
+Art. 3273
 Die administrativen Sanktionen richten sich nach Artikel 122 AuG.
-Art. 32a75
+Art. 32a74
 Mit einer Busse bis zu 5000 Franken wird bestraft, wer vorsätzlich oder fahrlässig
 die Meldepflichten nach Artikel 9 Absatz 1bis verletzt.
 
@@ -726,11 +736,11 @@ die Meldepflichten nach Artikel 9 Absatz 1bis verletzt.
 Art. 33
 Das SEM beaufsichtigt den Vollzug dieser Verordnung.
 
+70
 71
 72
 73
 74
-75
 
 12
 
@@ -751,12 +761,12 @@ V über die Einführung des freien Personenverkehrs
 
 14. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Die Verordnung vom 23. Mai 200176 über die Einführung des freien Personenverkehrs wird aufgehoben.
+Die Verordnung vom 23. Mai 200175 über die Einführung des freien Personenverkehrs wird aufgehoben.
 
 15. Abschnitt: Änderung bisherigen Rechts
 Art. 35
 Die nachstehenden Erlasse werden wie folgt geändert:
-…77
+…76
 
 16. Abschnitt: Übergangsbestimmungen
 Art. 36
@@ -779,7 +789,7 @@ Recht.
 Art. 38
 
 Übergangsregelung
-(Art. 10 Freizügigkeitsabkommen und 26–34 Anhang I Freizügigkeitsabkommen)78
+(Art. 10 Freizügigkeitsabkommen und 26–34 Anhang I Freizügigkeitsabkommen)77
 
 1 Die für Kroatien im Freizügigkeitsabkommen vorgesehenen Übergangsregelungen
 
@@ -787,11 +797,11 @@ im Zusammenhang mit dem Vorrang der Arbeitskräfte, der Kontrolle der Qualifikat
 Sondervorschriften für die selbstständig Erwerbstätigen (Einrichtungszeit, berufliche
 Mobilität), der Erneuerung und der Umwandlung der Bewilligung, dem Rückkehrrecht sowie den Grenzzonen sind bis maximal sieben Jahre nach Inkrafttreten des
 Protokolls vom 4. März 2016 über die Ausdehnung des Freizügigkeitsabkommens
-auf Kroatien anwendbar.79
+auf Kroatien anwendbar.78
+75
 76
 77
 78
-79
 
 [AS 2002 1729]
 Die Änderungen können unter AS 2002 1741 konsultiert werden.
@@ -805,18 +815,22 @@ Fassung gemäss Ziff. I der V vom 21. Dez. 2016, in Kraft seit 1. Jan. 2017
 
 Migration
 
-2 …80
-3 …81
-3bis …82
-4 …83
-5 …84
-6 …85
-7 …86
+2 …79
+3 …80
+3bis …81
+4 …82
+5 …83
+6 …84
+7 …85
+8 In Anwendung von Artikel 10 Absatz 4c erster Satz des Freizügigkeitsabkommens
+wird die Höchstzahl der neuen Aufenthaltsbewilligungen EU/EFTA für Arbeitnehmerinnen und Arbeitnehmer sowie Selbstständige aus Bulgarien und Rumänien bis
+am 31. Mai 2018 auf 996 festgesetzt.86
 
 17. Abschnitt: Inkrafttreten
 Art. 39
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
+79
 80
 81
 82
@@ -841,3 +855,5 @@ Eingefügt durch Ziff. I der V vom 25. April 2012 (AS 2012 2391). Aufgehoben dur
 Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
 Eingefügt durch Ziff. I der V vom 22. Mai 2013 (AS 2013 1443). Aufgehoben durch
 Ziff. I der V vom 30. April 2014, mit Wirkung seit 1. Juni 2014 (AS 2014 1099).
+Eingefügt durch Ziff. I der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3093).
