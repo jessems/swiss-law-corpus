@@ -3,28 +3,29 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/18762/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/18769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
 
 122.0.12
-Verordnung
-vom 12. März 2002
-
-über die Zuständigkeitsbereiche der Direktionen des
-Staatsrats und der Staatskanzlei (ZDirV)
+Verordnung über die Zuständigkeitsbereiche der
+Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.06.2017)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
 2001 über die Organisation des Staatsrates und der Verwaltung;
-gestützt auf Artikel 87 des Gesetzes vom 23. Mai 1991 über die
-Verwaltungsrechtspflege;
+gestützt auf Artikel 87 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege;
 
 beschliesst:
-1. Namen der Direktionen
+1
+
+Namen der Direktionen
+
 Art. 1
+1
 Die Direktionen des Staatsrates sind:
 a) die Direktion für Erziehung, Kultur und Sport (EKSD);
 b) die Sicherheits- und Justizdirektion (SJD);
@@ -32,23 +33,27 @@ c) die Direktion der Institutionen und der Land- und Forstwirtschaft
 (ILFD);
 d) die Volkswirtschaftsdirektion (VWD);
 e) die Direktion für Gesundheit und Soziales (GSD);
-f) die Finanzdirektion (FIND);
+f)
+die Finanzdirektion (FIND);
 g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
-2. Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
+2
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
+
 Art. 2
-
 Direktion für Erziehung, Kultur und Sport
-
+1
 Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 umfasst:
 a) die obligatorische Schule;
+b) die Allgemeinbildung auf der Sekundarstufe 2;
+
 1
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-b)
 c)
 d)
 e)
@@ -59,7 +64,6 @@ i)
 j)
 k)
 
-die Allgemeinbildung auf der Sekundarstufe 2;
 …
 die Berufsausbildung der Lehrpersonen;
 die Angelegenheiten der Universität;
@@ -68,65 +72,72 @@ die Schul- und Berufsberatung;
 die Erwachsenenbildung;
 die Gewährung der Ausbildungsbeiträge;
 die Kulturförderung;
-die kulturellen Institutionen des Staates mit Ausnahme des
-Staatsarchivs;
-l) die Erhaltung der archäologischen Stätten und der Kulturgüter sowie
+die kulturellen Institutionen des Staates mit Ausnahme des Staatsar chivs;
+l)
+die Erhaltung der archäologischen Stätten und der Kulturgüter sowie
 den Schutz der beweglichen Naturdenkmäler;
 m) den Sportunterricht und die Sportförderung,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 3
-
 Sicherheits- und Justizdirektion
-
+1
 Der Zuständigkeitsbereich der Sicherheits- und Justizdirektion umfasst:
 a) die öffentliche Sicherheit und Ordnung;
 b) die Organisation im Katastrophenfall;
 c) die militärischen Angelegenheiten und den Zivilschutz;
 d) die Einwohnerkontrolle und die Ausweisschriften;
 e) die Fremdenpolizei und die ausländischen Arbeitskräfte;
-f) die Handelspolizei;
+f)
+die Handelspolizei;
 g) die Zulassung von Personen und Fahrzeugen zum Strassenverkehr und
 zur Schifffahrt;
 h) die Fahrzeugsteuer;
-i) die Feuerpolizei und die Brandbekämpfung;
-j) die Gebäudeversicherung;
+i)
+die Feuerpolizei und die Brandbekämpfung;
+j)
+die Gebäudeversicherung;
 k) die Beziehungen zu den Gerichtsbehörden;
-kbis)die Mediation in Zivil- und Strafsachen;
-l) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
+kbis) die Mediation in Zivil- und Strafsachen;
+l)
+den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
 lbis) die Bewährungshilfe;
+m) die Advokatur und das Notariat;
+
 2
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-m) die Advokatur und das Notariat;
-n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
+n)
+
+die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
 Stiftungen;
-o) die Integration der Migrantinnen und Migranten und die
-Rassismusprävention ;
+o) die Integration der Migrantinnen und Migranten und die Rassismusprävention;
 p) die Entwicklungszusammenarbeit,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 4
-
 Direktion der Institutionen und der Land- und Forstwirtschaft
-
+1
 Der Zuständigkeitsbereich der Direktion der Institutionen und der Landund Forstwirtschaft umfasst:
 a) die Verfassung und die Institutionen;
 b) die Sprachenpolitik;
 c) die Beziehungen zwischen den Kirchen und dem Staat;
 d) die politischen Rechte;
 e) …
-f) die Einbürgerungen;
+f)
+die Einbürgerungen;
 g) den Zivilstandsdienst;
 h) die Oberämter;
-i) die Gemeinden;
-j) die Landwirtschaft und den Rebbau;
+i)
+die Gemeinden;
+j)
+die Landwirtschaft und den Rebbau;
 k) den beruflichen Unterricht auf dem Gebiet der Landwirtschaft, der
 Lebensmitteltechnologie, der Forstwirtschaft und der Hauswirtschaft;
-l) die Bodenverbesserungen;
-m) das Veterinärwesen, die Lebensmittelkontrolle und die Kontrolle
-gefährlicher Stoffe und Zubereitungen;
+l)
+die Bodenverbesserungen;
+m) das Veterinärwesen, die Lebensmittelkontrolle und die Kontrolle gefährlicher Stoffe und Zubereitungen;
 n) die Nutztierversicherung;
 o) den Tierschutz;
 p) den Wald, die Schutzmassnahmen gegen Naturkatastrophen und das
@@ -134,17 +145,16 @@ Wild;
 q) die Staatsreben,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 5
-
 Volkswirtschaftsdirektion
-
+1
 Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
+a) die Wirtschaftsförderung;
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-a)
 b)
 c)
 d)
@@ -152,101 +162,102 @@ e)
 f)
 g)
 
-die Wirtschaftsförderung;
 die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
 die Arbeitsbeziehungen;
 den Arbeitnehmerschutz;
 das Handelsregister;
 die Berufsbildung;
-den beruflichen und höheren beruflichen Unterricht in den
-gewerblichen, industriellen, kaufmännischen und technischen Berufen
-und in den Berufen der Gesundheit, der sozialen Arbeit und der
-bildenden Kunst sowie die berufsorientierte Weiterbildung;
+den beruflichen und höheren beruflichen Unterricht in den gewerblichen, industriellen, kaufmännischen und technischen Berufen und in
+den Berufen der Gesundheit, der sozialen Arbeit und der bildenden
+Kunst sowie die berufsorientierte Weiterbildung;
 h) den beruflichen Unterricht und die anwendungsorientierte Forschung
 auf der Tertiärstufe A;
-i) …
-j) die Energie;
+i)
+…
+j)
+die Energie;
 k) die Beziehungen zu den Freiburgischen Elektrizitätswerken;
-l) die Statistik;
+l)
+die Statistik;
 m) das Wohnungswesen;
 n) den Tourismus;
-o) die politischen und wirtschaftlichen Beziehungen zu den Post- und
-Telekommunikationsunternehmen,
+o) die politischen und wirtschaftlichen Beziehungen zu den Post- und Telekommunikationsunternehmen,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 6
-
 Direktion für Gesundheit und Soziales
-
-Der Zuständigkeitsbereich der Direktion für Gesundheit und Soziales
-umfasst:
+1
+Der Zuständigkeitsbereich der Direktion für Gesundheit und Soziales umfasst:
 a) die Gesundheitsförderung und -vorsorge;
 b) die Gesundheitsplanung;
 c) die Institutionen des Gesundheitswesens;
 d) die Berufe des Gesundheitswesens;
 e) die Gesundheitspolizei;
-f) die Schulzahnpflege;
+f)
+die Schulzahnpflege;
 g) die Schwangerschaftsberatung und die Sexualinformation;
 h) die nicht veterinärmedizinische Heilmittelkontrolle;
-i) die Sozialhilfe;
+i)
+die Sozialhilfe;
+j)
+die Sozialversicherungen;
+
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-j) die Sozialversicherungen;
-k) das Wohl betagter Personen;
-l) die Integration behinderter Personen;
-m) die Unterhaltsbeiträge;
-n) den
-Jugendschutz
-und
-die
-familienergänzenden
-Tagesbetreuungseinrichtungen;
+k)
+l)
+m)
+n)
+
+das Wohl betagter Personen;
+die Integration behinderter Personen;
+die Unterhaltsbeiträge;
+den Jugendschutz und die familienergänzenden Tagesbetreuungseinrichtungen;
 o) die Opferhilfe;
 p) die Gleichstellung von Frau und Mann und die Familie;
 q) die Aufnahme und die Betreuung von Asylsuchenden und Flüchtlingen,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 7
-
 Finanzdirektion
-
+1
 Der Zuständigkeitsbereich der Finanzdirektion umfasst:
 a) die Finanzplanung, den Voranschlag und die Rechnung des Staates;
 b) das Inkasso- und Zahlungswesen sowie die Buchhaltung;
 c) die Verwaltung des Staatsvermögens;
 d) die Finanzkontrolle;
 e) die Beziehungen zur Freiburger Kantonalbank;
-f) die direkten Steuern;
+f)
+die direkten Steuern;
 g) die Handänderungs-, Erbschafts- und Schenkungssteuern;
 h) das Personalwesen;
-i) die Beziehungen zur Pensionskasse des Staatspersonals;
-j) die Versicherung der Vermögenswerte des Staates;
+i)
+die Beziehungen zur Pensionskasse des Staatspersonals;
+j)
+die Versicherung der Vermögenswerte des Staates;
 k) die Katastervermessung;
-l) das Grundbuch;
+l)
+das Grundbuch;
 m) die Informatik;
 n) die Eintreibung von Forderungen des Staates;
 o) die Grundsätze für die Organisation und Führung der Verwaltung;
 p) die Beziehungen zur Gesellschaft der Loterie de la Suisse Romande;
-q) die
-Kundenbeziehungen
-zu
-den
-Postund
-Telekommunikationsunternehmen;
-r) die humanitäre Hilfe,
+q) die Kundenbeziehungen zu den Post- und Telekommunikationsunternehmen;
+r)
+die humanitäre Hilfe,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
+
 5
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
-Art. 8
-
 122.0.12
 
+Art. 8
 Raumplanungs-, Umwelt- und Baudirektion
-
+1
 Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
 umfasst:
 a) die Raumplanung;
@@ -256,31 +267,33 @@ b) den Umweltschutz;
 c) den Gewässerschutz;
 d) den Natur- und Landschaftsschutz und die Begleitung der Naturpärke;
 e) die Koordination der Schutzmassnahmen gegen Naturgefahren;
-f) den Wasserbau;
+f)
+den Wasserbau;
 g) die öffentlichen Sachen des Kantons;
 gbis) die Planung und Lenkung der Mobilität;
 h) die Strassen;
-i) die Strassensignalisation und die Reklamen;
-j) die Gebäude und das Mobiliar des Staates;
+i)
+die Strassensignalisation und die Reklamen;
+j)
+die Gebäude und das Mobiliar des Staates;
 k) die Ausführung der Bauprojekte des Staates;
 kbis) die Schulbauten;
-l) das öffentliche Beschaffungswesen;
+l)
+das öffentliche Beschaffungswesen;
 m) die Baupolizei;
-n) die Wahrnehmung der Aktionärsrechte bei den Unternehmen des
-öffentlichen Verkehrs,
+n) die Wahrnehmung der Aktionärsrechte bei den Unternehmen des öffentlichen Verkehrs,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 9
-
 Staatskanzlei
-
+1
 Der Zuständigkeitsbereich der Staatskanzlei umfasst:
 a) das Sekretariat des Staatsrates;
-b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in
-Zusammenarbeit mit dem Sekretariat des Grossen Rates;
+b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in Zusammenarbeit mit dem Sekretariat des Grossen Rates;
 c) die Information und den Zugang zu den Dokumenten;
-cbis)den Datenschutz;
-cter)die Archivierung der Dokumente der öffentlichen Organe;
+cbis) den Datenschutz;
+cter) die Archivierung der Dokumente der öffentlichen Organe;
 d) die amtlichen Veröffentlichungen;
+
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -288,36 +301,455 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 122.0.12
 
 e) den Sprachendienst;
-f) die Koordination der Aussenbeziehungen;
+f)
+die Koordination der Aussenbeziehungen;
 g) die Materialbeschaffung und die Drucksachen;
 h) die Wahlen und Abstimmungen;
-i) die Beglaubigungen;
-j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
+i)
+die Beglaubigungen;
+j)
+das Protokoll und die Organisation von offiziellen Veranstaltungen;
 k) den Weibeldienst und den internen Postdienst;
-l) die allgemeine Gesetzgebung;
+l)
+die allgemeine Gesetzgebung,
 m) die Mediation für Verwaltungsangelegenheiten,
+n) das E-Government-Sekretariat und den E-Government-Schalter,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 9a
 Instruktion der Beschwerden an den Staatsrat
-Die Beschwerden, für die der Staatsrat zuständig ist, werden von der
-Direktion, zu deren Aufgabenbereich der Gegenstand der Beschwerde
-gehört, oder allenfalls von der Stellvertretenden Direktion instruiert, auch
-wenn es sich um eine Beschwerde wegen fehlenden Entscheids handelt.
-3. Schlussbestimmungen
+1
+Die Beschwerden, für die der Staatsrat zuständig ist, werden von der Di rektion, zu deren Aufgabenbereich der Gegenstand der Beschwerde gehört,
+oder allenfalls von der Stellvertretenden Direktion instruiert, auch wenn es
+sich um eine Beschwerde wegen fehlenden Entscheids handelt.
+3
+
+Schlussbestimmungen
+
 Art. 10
 Aufhebung bisherigen Rechts
+1
 Der Beschluss vom 11. Dezember 2001 über die provisorische Festlegung
 der Zuständigkeitsbereiche und Benennungen der Direktionen (SGF
 122.0.12) wird aufgehoben.
 Art. 11
 Vollzug
-Die Finanzdirektion wird zusammen mit der Konferenz
-Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
-
-der
-
+1
+Die Finanzdirektion wird zusammen mit der Konferenz der Generalsekre täre mit dem Vollzug dieser Verordnung beauftragt.
 Art. 12
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 7
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+
+122.0.12
+
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+12.03.2002
+21.12.2004
+21.12.2004
+18.05.2005
+12.12.2006
+10.12.2007
+10.12.2007
+03.06.2008
+03.06.2008
+06.10.2008
+09.12.2008
+15.09.2009
+15.09.2009
+13.04.2010
+23.11.2010
+23.11.2010
+30.11.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+27.09.2011
+06.12.2011
+06.12.2011
+06.03.2012
+06.03.2012
+06.03.2012
+27.05.2014
+27.05.2014
+07.12.2015
+07.12.2015
+14.12.2015
+14.12.2015
+29.02.2016
+29.02.2016
+08.11.2016
+15.05.2017
+
+Berührtes Element
+Erlass
+Art. 3
+Art. 6
+Art. 9
+Art. 3
+Art. 4
+Art. 6
+Art. 2
+Art. 8
+Art. 3
+Art. 2
+Art. 4
+Art. 6
+Art. 8
+Art. 2
+Art. 5
+Art. 3
+Art. 3
+Art. 3
+Art. 9
+Art. 9
+Art. 6
+Art. 5
+Art. 8
+Art. 3
+Art. 3
+Art. 7
+Art. 2
+Art. 8
+Art. 2
+Art. 9
+Art. 2
+Art. 5
+Ingress
+Art. 9a
+Art. 9
+Art. 9
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+Inkrafttreten
+01.01.2003
+01.01.2005
+01.01.2005
+01.06.2005
+01.01.2007
+01.01.2008
+01.01.2008
+01.07.2008
+01.07.2008
+01.11.2008
+01.08.2009
+01.01.2010
+01.01.2010
+01.05.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.10.2011
+01.01.2012
+01.01.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.07.2014
+01.07.2014
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2015
+01.03.2016
+01.03.2016
+01.01.2017
+01.06.2017
+
+Quelle (ASF seit 2002)
+2002_034
+2004_166
+2004_166
+2005_049
+2006_161
+2007_126
+2007_126
+2008_058
+2008_058
+2008_105
+2008_146
+2009_102
+2009_102
+2010_047
+2010_130
+2010_130
+2010_153
+2010_144
+2010_138
+2010_144
+2010_138
+2011_090
+2011_135
+2011_135
+2012_021
+2012_020
+2012_021
+2014_052
+2014_052
+2015_134
+2015_134
+2015_136
+2015_136
+2016_032
+2016_032
+2016_149
+2017_041
+
+Inkrafttreten
+01.01.2003
+01.03.2016
+01.07.2008
+01.08.2009
+01.01.2011
+01.07.2014
+
+Quelle (ASF seit 2002)
+2002_034
+2016_032
+2008_058
+2008_146
+2010_130
+2014_052
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Ingress
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+12.03.2002
+29.02.2016
+03.06.2008
+09.12.2008
+23.11.2010
+27.05.2014
+
+8
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+Berührtes Element
+Art. 2
+Art. 2
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 4
+Art. 4
+Art. 5
+Art. 5
+Art. 5
+Art. 6
+Art. 6
+Art. 6
+Art. 6
+Art. 7
+Art. 8
+Art. 8
+Art. 8
+Art. 8
+Art. 9
+Art. 9
+Art. 9
+Art. 9
+Art. 9
+Art. 9
+Art. 9a
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Beschluss
+07.12.2015
+14.12.2015
+21.12.2004
+12.12.2006
+06.10.2008
+30.11.2010
+14.12.2010
+14.12.2010
+06.03.2012
+06.03.2012
+10.12.2007
+15.09.2009
+23.11.2010
+06.12.2011
+14.12.2015
+21.12.2004
+10.12.2007
+15.09.2009
+27.09.2011
+06.03.2012
+03.06.2008
+13.04.2010
+06.12.2011
+27.05.2014
+18.05.2005
+14.12.2010
+14.12.2010
+07.12.2015
+08.11.2016
+15.05.2017
+29.02.2016
+
+9
+
+Inkrafttreten
+01.01.2016
+01.01.2015
+01.01.2005
+01.01.2007
+01.11.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.04.2012
+01.04.2012
+01.01.2008
+01.01.2010
+01.01.2011
+01.01.2012
+01.01.2015
+01.01.2005
+01.01.2008
+01.01.2010
+01.10.2011
+01.04.2012
+01.07.2008
+01.05.2010
+01.01.2012
+01.07.2014
+01.06.2005
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2017
+01.06.2017
+01.03.2016
+
+122.0.12
+Quelle (ASF seit 2002)
+2015_134
+2015_136
+2004_166
+2006_161
+2008_105
+2010_153
+2010_144
+2010_138
+2012_020
+2012_021
+2007_126
+2009_102
+2010_130
+2011_135
+2015_136
+2004_166
+2007_126
+2009_102
+2011_090
+2012_021
+2008_058
+2010_047
+2011_135
+2014_052
+2005_049
+2010_144
+2010_138
+2015_134
+2016_149
+2017_041
+2016_032
