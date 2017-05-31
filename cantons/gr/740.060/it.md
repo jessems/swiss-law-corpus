@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "it"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/51269/it"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/51274/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.060
 
 Ordinanza sulle tasse per le licenze di caccia (OTLC)
-del 27 marzo 2007 (stato 1 giugno 2011)
+del 27 marzo 2007 (stato 1 giugno 2017)
 
 emanata dal Governo il 27 marzo 2007
 visti gli art. 21c e 38 della legge cantonale sulla caccia del 4 giugno 1989 1)
@@ -21,47 +21,38 @@ Tasse di licenza per cacciatori non domiciliati nel Cantone
 1
 La tassa per le licenze di caccia alta e bassa per i cacciatori non domiciliati nel
 Cantone ammonta:
-a)
-per i cittadini svizzeri e gli stranieri con permesso di domicilio che non sono
-domiciliati nel Cantone, che però sono stati domiciliati in passato per almeno
-dieci anni nel Cantone dei Grigioni a:
-1.
-caccia alta
-fr. 1341.–
+a) * per i cittadini svizzeri e per stranieri con permesso di domicilio senza domicilio fiscale nel Cantone, che però in passato hanno avuto tale domicilio per almeno dieci anni nel Cantone dei Grigioni a:
+1. * caccia alta
+fr. 1443.–
 2.
 caccia bassa
 fr 515.–
-b)
-per altri cittadini svizzeri e per stranieri con permesso di domicilio che non
-sono domiciliati nel Cantone a:
-1.
-caccia alta
-fr. 2579.–
+b) * per altri cittadini svizzeri e per stranieri con permesso di domicilio senza domicilio fiscale nel Cantone a:
+1. * caccia alta
+fr. 2775.–
 2.
 caccia bassa
 fr. 1032.–
 c)
 per stranieri con dimora nel Cantone a:
-1.
-caccia alta
-fr. 5550.–
+1. * caccia alta
+fr. 5971.–
 2.
 caccia bassa
 fr. 2222.–
 d)
 per altri stranieri a:
-1.
-caccia alta
-fr. 13 410.–
+1. * caccia alta
+fr. 14 429.–
 2.
 caccia bassa
 fr. 6939.–
 Art. 2
-
-Tassa di licenza per l'esercizio della caccia d'agguato e con le trappole
+Tassa di licenza per l'esercizio della caccia d'agguato *
 1
-Per l'esercizio della caccia d'agguato e con le trappole il cacciatore deve versare
-una tassa di licenza di 30 franchi, qualora egli non abbia acquistato nell'anno in questione una licenza di caccia alta, allo stambecco o di caccia bassa.
+Per l'esercizio della caccia d'agguato il cacciatore deve versare una tassa di licenza
+di 30 franchi, qualora egli non abbia acquistato nell'anno in questione una licenza di
+caccia alta, allo stambecco o di caccia bassa. *
 
 1)
 
@@ -80,6 +71,19 @@ caccia vengono rimborsate su domanda, se prima dell'inizio della rispettiva cacc
 un cacciatore non può partecipare alla stessa causa forza maggiore.
 2
 L'Ufficio per la caccia e la pesca decide in merito alle relative domande.
+Art. 3a *
+Rilascio della licenza onoraria
+1
+La licenza onoraria viene rilasciata al cacciatore una volta a titolo gratuito, se:
+a)
+ha acquistato almeno 50 licenze di caccia alta o 50 licenze di caccia bassa;
+b)
+negli ultimi dieci anni la licenza di caccia non gli è stata revocata né senza
+condizionale, né con la condizionale;
+c)
+negli ultimi dieci anni non è stato condannato per un delitto di caccia intenzionale.
+2
+Per il rilascio della licenza onoraria non vengono riscosse tasse.
 Art. 4
 Tasse di cancelleria
 1
@@ -87,7 +91,7 @@ Per tutte le operazioni d'ufficio connesse al rilascio di una licenza di caccia 
 un'autorizzazione all'esercizio della caccia viene riscossa una tassa di cancelleria di
 20 franchi.
 2
-Per il rilascio della licenza onoraria non vengono riscosse tasse.
+…*
 3
 La tassa per il controllo di un'arma da caccia ammonta a 20 franchi.
 Art. 5
@@ -103,21 +107,70 @@ Tabella modifiche - Secondo decisione
 Decisione
 27.03.2007
 03.05.2011
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
 
 Entrata in vigore
 01.06.2007
 01.06.2011
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Elemento
 atto normativo
 Art. 1
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, a), 1.
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 1, b), 1.
+Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, d), 1.
+Art. 2
+Art. 2 cpv. 1
+Art. 3a
+Art. 4 cpv. 2
 
 Cambiamento
 prima versione
 revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+abrogazione
 
 Rimando AGS
--
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
 
 3
 
@@ -127,20 +180,69 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, a), 1.
+Art. 1 cpv. 1, b)
+Art. 1 cpv. 1, b), 1.
+Art. 1 cpv. 1, c), 1.
+Art. 1 cpv. 1, d), 1.
+Art. 2
+Art. 2 cpv. 1
+Art. 3a
+Art. 4 cpv. 2
 
 4
 
 Decisione
 27.03.2007
 03.05.2011
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
+28.02.2017
 
 Entrata in vigore
 01.06.2007
 01.06.2011
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
+01.06.2017
 
 Cambiamento
 prima versione
 revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+introduzione
+abrogazione
 
 Rimando AGS
--
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
+2017-003
