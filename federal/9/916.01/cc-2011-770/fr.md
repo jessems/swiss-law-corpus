@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170501-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mai 2017)
+du 26 octobre 2011 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1168,9 +1168,9 @@ l’élevage (OE; RS 916.310).
 Mise à jour selon le ch. II al. 1 de l’O du 23 oct. 2013 (RO 2013 3931), l’annexe à l’O du
 2 avr. 2014 (RO 2014 979 1201), le ch. II de l’O du 29 oct. 2014 (RO 2014 4001), le
 ch. 11 de l’annexe 3 à l’O du 10 juin 2016 modifiant le tarif des douanes (RO 2016 2445),
-le ch. I de l’O du DEFR du 16 sept. 2016 (RO 2016 3319), le ch. I de l’O de l’OFAG du
-17 oct. 2016 (RO 2016 3575) et le ch. II de l’O du 26 oct. 2016, en vigueur depuis le
-1er janv. 2017 (RO 2016 4083).
+le ch. I de l’O du DEFR du 16 sept. 2016 (RO 2016 3319), le ch. II de l’O du 26 oct. 2016
+(RO 2016 4083) et le ch. I de l’O de l’OFAG du 19 mai 2017, en vigueur depuis le
+1er juin 2017 (RO 2017 3235).
 
 916.01
 
@@ -7789,28 +7789,28 @@ tarifaire douane par
 
 4.70
 3.70
-6.00
-0.60
-5.00
-5.00
-0.50
-5.00
-5.00
-0.50
-6.00
+5.00 *
+0.50 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+5.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.20 *
-1.20 *
 1.20
-2.75 *
+1.20
+1.20
+2.75
 42.00
 0.00
-10.00 *
+9.00 *
 16.00
 16.00
 0.20
@@ -7819,11 +7819,11 @@ tarifaire douane par
 0.35
 57.00
 16.00
-14.00 *
+14.00
 17.00
-17.00 *
+17.00
 18.00
-19.00 *
+19.00
 14.70
 
 Numéro Droit de
@@ -7872,16 +7872,16 @@ tarifaire douane par
 1104.1290
 
 4.70
-5.00
-0.60
-6.00
-5.00
-0.50
-5.00
-5.00
-0.50
-5.00
-6.00
+4.00 *
+0.50 *
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
 0.00
 0.00
 0.00
@@ -7894,7 +7894,7 @@ tarifaire douane par
 16.00
 0.00
 43.00
-1.00 *
+0.90 *
 0.00
 0.00
 16.00
@@ -7902,12 +7902,12 @@ tarifaire douane par
 0.10
 16.00
 16.00
-12.00 *
-23.55 *
+12.00
+23.20 *
 15.00
-17.00 *
+17.00
 11.70
-17.00 *
+17.00
 20.00
 
 Numéro Droit de
@@ -7956,43 +7956,43 @@ tarifaire douane par
 1104.1912
 
 0.00
-10.00 *
+9.00 *
+5.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+5.00 *
+0.50 *
+0.00
+0.00
+0.00
+0.00
+0.00
+16.00
+16.00
+16.00
 6.00
-5.00
-0.50
-5.00
-5.00
-0.50
-5.00
-6.00
-0.60
-0.00
-0.00
-0.00
-0.00
-0.00
+12.00
 16.00
-16.00
-16.00
-6.00 *
-12.00 *
-16.00
-2.50 *
+2.25 *
 16.00
 16.00
 16.00
 3.00
 0.00
 16.00
-12.00 *
+12.00
 16.00
 0.35
-12.00 *
+11.00 *
 1.70
-15.00 *
+14.00 *
 20.00
 18.00
-17.00 *
+17.00
 
 Numéro Droit de
 tarifaire douane par
@@ -8040,26 +8040,26 @@ tarifaire douane par
 1104.1922
 
 3.70
-10.00 *
-6.00
-0.50
-5.00
-5.00
-0.50
-5.00
-5.00
-0.60
-6.00
+9.00 *
+5.00 *
+0.40 *
+4.00 *
+4.00 *
+0.40 *
+4.00 *
+4.00 *
+0.50 *
+5.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
-12.00 *
+12.00
+12.00
 12.00
 0.35
-1.80 *
+1.80
 0.00
 16.00
 0.00
@@ -8067,19 +8067,19 @@ tarifaire douane par
 7.00
 0.10
 16.00
-12.00 *
+12.00
 0.35
 1.60
-17.00 *
+17.00
 19.00
-17.00 *
-25.00 *
+17.00
+24.50 *
 0.00
-19.00 *
-20.00 *
+19.00
+20.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 13 avr. 2017, en vigueur depuis le
-1er mai 2017 (RO 2017 2609).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 mai 2017, en vigueur depuis le
+1er juin 2017 (RO 2017 3209).
 
 916.01
 
@@ -8146,16 +8146,16 @@ tarifaire douane par
 1511.9091
 1512.2110
 
-23.95 *
+23.95
 8.00
-23.95 *
+23.95
 2.70
-8.70
+7.70 *
 2.70
 0.00
 3.70
 24.35
-0.10
+0.00 *
 43.75
 0.10
 0.10
@@ -8262,9 +8262,9 @@ tarifaire douane par
 1512.1110
 1512.2910
 
-23.00 *
-26.95 *
-20.00 *
+23.00
+26.25 *
+20.00
 0.00
 0.00
 3.70
@@ -8379,13 +8379,13 @@ tarifaire douane par
 1513.1110
 
 20.00
-16.00 *
-22.00 *
+16.00
+22.00
 8.70
 9.70
 4.70
 1.70
-1.00
+0.00 *
 0.10
 0.10
 0.10
@@ -8593,7 +8593,7 @@ tarifaire douane par
 0.00
 0.00
 0.00
-9.00 *
+9.00
 0.00
 0.00
 0.00
@@ -8646,8 +8646,8 @@ tarifaire douane par
 0.00
 0.00
 0.00
-6.00
-161.20 *
+5.00 *
+161.20
 11.70
 0.00
 
@@ -8687,14 +8687,14 @@ tarifaire douane par
 0.00
 0.00
 0.00
-9.00 *
+9.00
 0.00
 1.00
 0.00
 0.00
 2.70
-3.00
-7.15 *
+0.00 *
+6.90 *
 17.70
 
 Numéro Droit de
@@ -8733,14 +8733,14 @@ tarifaire douane par
 1.70
 0.00
 0.00
-13.00 *
-14.00
+13.00
+12.00 *
 0.00
 0.00
 7.00
 0.00
-7.15 *
-7.15 *
+6.90 *
+6.90 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
