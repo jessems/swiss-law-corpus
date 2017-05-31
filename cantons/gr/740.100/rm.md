@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.100"
 title: "Kantonale Jagdprüfungsverordnung"
 lang: "rm"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/42663/rm"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/42671/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart ils examens da chatscha
 (OCECh)
-dals 27-03-2007 (versiun dals 01-10-2016)
+dals 27-03-2007 (versiun dals 01-06-2017)
 
 sa basond sin l'art. 36 e sin l'art. 36a da la lescha chantunala da chatscha dals 4 da
 zercladur 1989 1)
@@ -147,10 +147,8 @@ la legislaziun davart las armas;
 b)
 las armas e la muniziun da chatscha inclusiv lur cumponentas e lur funcziun,
 la ballistica, la tecnica da sajettar e las distanzas da tir;
-c)
-las prescripziuns da segirezza;
-d)
-il diever da traplas per la selvaschina.
+c) * las prescripziuns da segirezza.
+d) * …
 Art. 11
 3. examen pratic davart la manipulaziun da l'arma ed examen da tir
 1
@@ -226,15 +224,15 @@ a)
 6 = fitg bun;
 b)
 5 = bun;
-c)
-4 = suffizient;
 4
 
 740.100
+c)
 d)
 e)
 f)
 
+4 = suffizient;
 3 = insuffizient;
 2 = debel;
 1 = fitg debel.
@@ -253,8 +251,7 @@ L'examen da teoria davart la selvaschina e davart la chatscha è reussì, sche l
 candidata u il candidat: *
 a)
 obtegna ina nota media suffizienta;
-b)
-n'è betg vegnì valità cun ina nota sut 3 en nagin rom; e
+b) * n'è betg vegnì valità cun ina nota sut 3 en nagin rom;
 c) * n'ha betg dapli ch'ina nota sut 4 en ils trais roms "selvaschina ed ambient",
 "enconuschientschas da la selvaschina" ed "enconuschientschas da la
 chatscha".
@@ -330,6 +327,9 @@ Conclus
 03-05-2016
 03-05-2016
 03-05-2016
+28-02-2017
+28-02-2017
+28-02-2017
 
 Entrada en vigur
 01-06-2007
@@ -347,6 +347,9 @@ Entrada en vigur
 01-10-2016
 01-10-2016
 01-10-2016
+01-06-2017
+01-06-2017
+01-06-2017
 
 Element
 relasch
@@ -364,6 +367,9 @@ Art. 13 al. 2, a)
 Art. 13 al. 2, c)
 Art. 15 al. 3
 Art. 15 al. 3, c)
+Art. 10 al. 1, c)
+Art. 10 al. 1, d)
+Art. 15 al. 3, b)
 
 Modificaziun
 emprima versiun
@@ -381,6 +387,9 @@ midada
 midada
 midada
 midada
+midada
+aboliziun
+midada
 
 Publicaziun en la CUL
 2016-005
@@ -390,6 +399,9 @@ Publicaziun en la CUL
 2016-005
 2016-005
 2016-005
+2017-004
+2017-004
+2017-004
 
 7
 
@@ -406,11 +418,14 @@ Art. 5 al. 2, a)
 Art. 5 al. 2, b)
 Art. 5 al. 2, c)
 Art. 5 al. 3
+Art. 10 al. 1, c)
+Art. 10 al. 1, d)
 Art. 11 al. 2, a)
 Art. 13 al. 2, a)
 Art. 13 al. 2, c)
 Art. 15 al. 3
 Art. 15 al. 3
+Art. 15 al. 3, b)
 Art. 15 al. 3, c)
 
 8
@@ -425,11 +440,14 @@ Conclus
 05-11-2013
 05-11-2013
 03-05-2016
+28-02-2017
+28-02-2017
 03-05-2016
 03-05-2016
 03-05-2016
 05-11-2013
 03-05-2016
+28-02-2017
 03-05-2016
 
 Entrada en vigur
@@ -442,11 +460,14 @@ Entrada en vigur
 01-12-2013
 01-12-2013
 01-10-2016
+01-06-2017
+01-06-2017
 01-10-2016
 01-10-2016
 01-10-2016
 01-12-2013
 01-10-2016
+01-06-2017
 01-10-2016
 
 Modificaziun
@@ -460,6 +481,9 @@ midada
 midada
 aboliziun
 midada
+aboliziun
+midada
+midada
 midada
 midada
 midada
@@ -469,8 +493,11 @@ midada
 Publicaziun en la CUL
 2016-005
 2016-005
+2017-004
+2017-004
 2016-005
 2016-005
 2016-005
 2016-005
+2017-004
 2016-005

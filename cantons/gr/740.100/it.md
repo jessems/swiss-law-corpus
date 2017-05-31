@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.100"
 title: "Kantonale Jagdprüfungsverordnung"
 lang: "it"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/42663/it"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/42671/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8025"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.100
 
 Ordinanza cantonale sull'esame di caccia (OCEC)
-del 27 marzo 2007 (stato 1 ottobre 2016)
+del 27 marzo 2007 (stato 1 giugno 2017)
 
 emanata dal Governo il 27 marzo 2007
 visti gli art. 36 e 36a della legge cantonale sulla caccia del 4 giugno 1989 1)
@@ -71,11 +71,11 @@ La tassa per l'intero esame e per la documentazione che viene consegnata per pre
 2
 Per la ripetizione di singole materie d'esame vengono riscosse le seguenti tasse:
 a) * esame teorico sulle armi
-Fr. 60.–
+fr. 60.–
 b) * esame di utilizzo delle armi e di tiro
-Fr. 120.–
+fr. 120.–
 c) * esame teorico sulla selvaggina e la caccia
-Fr. 120.–
+fr. 120.–
 3
 …*
 4
@@ -106,7 +106,7 @@ Un esame sulle armi e di tiro superato in Svizzera o all'estero viene riconosciu
 è data l'equipollenza con l'esame grigionese per quanto riguarda l'esame teorico sulle
 armi e l'esame pratico di utilizzo delle armi e di tiro.
 2
-La domanda per il riconoscimento dell'esame sulle armi e di tiro deve essere inol trata per iscritto e con la relativa documentazione insieme all'iscrizione all'esame di
+La domanda per il riconoscimento dell'esame sulle armi e di tiro deve essere inoltrata per iscritto e con la relativa documentazione insieme all'iscrizione all'esame di
 idoneità. L'Ufficio per la caccia e la pesca decide in merito al riconoscimento.
 
 2
@@ -128,10 +128,8 @@ la legislazione sulle armi;
 b)
 le armi e le munizioni da caccia, incluse singole componenti, la funzione, la
 balistica, la tecnica di tiro e le distanze di tiro;
-c)
-le norme sulla sicurezza;
-d)
-l'utilizzo di trappole per la selvaggina.
+c) * le norme sulla sicurezza.
+d) * …
 Art. 11
 3. Esame pratico di utilizzo delle armi e di tiro
 1
@@ -145,7 +143,7 @@ a) * bersaglio di camoscio diviso in 10 cerchi (DJV-4, camoscio fermo), distanza
 per ogni tiro 60 secondi; 2 colpi di prova (in posizione distesa) e 6 colpi di serie valevoli; 3 colpi in posizione distesa con o senza appoggio, 3 colpi in posizione seduta o in ginocchio con o senza appoggio; esigenza minima 6 colpi
 andati a segno nei cerchi 8-10 (esclusi i colpi di prova).
 b)
-impianti automatici per il tiro alla lepre con bersagli in movimento dello stesso tipo sezionati in tre parti: 2 colpi di prova e 10 colpi di serie valevoli sulla
+impianti automatici per il tiro alla lepre con bersagli in movimento dello stes so tipo sezionati in tre parti: 2 colpi di prova e 10 colpi di serie valevoli sulla
 lepre in movimento; autoscatto e arma dopo l'autoscatto in posizione di tiro, in
 piedi senza appoggio; pallini 3½ mm e massimo 36 g, feritoia 5 m, distanza da
 30 a 35 m; esigenza minima: 7 colpi andati a segno nella parte anteriore o mediana del bersaglio mobile (esclusi i colpi di prova).
@@ -210,8 +208,7 @@ all'esame di tiro ha ottenuto il punteggio minimo.
 L'esame teorico sulla selvaggina e la caccia è considerato superato se il candida to: *
 a)
 raggiunge una media sufficiente;
-b)
-non è stato valutato in nessuna materia con un voto inferiore al 3;
+b) * non è stato valutato in nessuna materia con un voto inferiore al 3;
 
 4
 
@@ -278,6 +275,9 @@ Decisione
 03.05.2016
 03.05.2016
 03.05.2016
+28.02.2017
+28.02.2017
+28.02.2017
 
 6
 
@@ -297,6 +297,9 @@ Entrata in vigore
 01.10.2016
 01.10.2016
 01.10.2016
+01.06.2017
+01.06.2017
+01.06.2017
 
 Elemento
 atto normativo
@@ -314,6 +317,9 @@ Art. 13 cpv. 2, a)
 Art. 13 cpv. 2, c)
 Art. 15 cpv. 3
 Art. 15 cpv. 3, c)
+Art. 10 cpv. 1, c)
+Art. 10 cpv. 1, d)
+Art. 15 cpv. 3, b)
 
 Cambiamento
 prima versione
@@ -331,6 +337,9 @@ modifica
 modifica
 modifica
 modifica
+modifica
+abrogazione
+modifica
 
 Rimando AGS
 2016-005
@@ -340,6 +349,9 @@ Rimando AGS
 2016-005
 2016-005
 2016-005
+2017-004
+2017-004
+2017-004
 
 740.100
 
@@ -354,11 +366,14 @@ Art. 5 cpv. 2, a)
 Art. 5 cpv. 2, b)
 Art. 5 cpv. 2, c)
 Art. 5 cpv. 3
+Art. 10 cpv. 1, c)
+Art. 10 cpv. 1, d)
 Art. 11 cpv. 2, a)
 Art. 13 cpv. 2, a)
 Art. 13 cpv. 2, c)
 Art. 15 cpv. 3
 Art. 15 cpv. 3
+Art. 15 cpv. 3, b)
 Art. 15 cpv. 3, c)
 
 Decisione
@@ -371,11 +386,14 @@ Decisione
 05.11.2013
 05.11.2013
 03.05.2016
+28.02.2017
+28.02.2017
 03.05.2016
 03.05.2016
 03.05.2016
 05.11.2013
 03.05.2016
+28.02.2017
 03.05.2016
 
 Entrata in vigore
@@ -388,11 +406,14 @@ Entrata in vigore
 01.12.2013
 01.12.2013
 01.10.2016
+01.06.2017
+01.06.2017
 01.10.2016
 01.10.2016
 01.10.2016
 01.12.2013
 01.10.2016
+01.06.2017
 01.10.2016
 
 Cambiamento
@@ -406,6 +427,9 @@ modifica
 modifica
 abrogazione
 modifica
+abrogazione
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -415,10 +439,13 @@ modifica
 Rimando AGS
 2016-005
 2016-005
+2017-004
+2017-004
 2016-005
 2016-005
 2016-005
 2016-005
+2017-004
 2016-005
 
 7
