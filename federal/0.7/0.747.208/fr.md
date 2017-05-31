@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170101-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 1er janvier 2017)
+(Etat le 1er juin 2017)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -123,17 +123,20 @@ par «marchandises dangereuses», les matières et objets dont le Règlement
 annexé interdit le transport international ou ne l’autorise que sous certaines
 conditions;
 
-R modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012 7483) et du
-2 oct. 2014 en application de l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2015
-(RO 2014 4709). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations
-applicables du 19 août 2016 au 31 déc. 2019 (RO 2016 3097), du 10 nov. 2016 au
-31 déc. 2017 (RO 2016 5301) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303).
-Consultation gratuite: Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen;
-téléchargement: www.oft.admin.ch > Droit > Autres bases légales et prescriptions >
-Conventions internationales > Navigation > ADN 2015 et www.unece.org > Our work >
-Transport > Dangerous Goods > Legal Instruments and Recommendations > ADN >
-(en français, anglais et en russe); commande: Office fédéral des constructions et de la
-logistique, Vente des publications fédérales, 3003 Berne
+Le texte de ce R n’est pas publié au RO. Il a été modifié par les D du Secrétaire général
+de l’ONU du 2 oct. 2012 (RO 2012 7483), du 2 oct. 2014 (RO 2014 4709) et du 7. oct.
+2016 en application de l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2017 (RO 2016
+3865). La Suisse, l’Allemagne et les Pays-Bas sont convenues de dérogations applicables
+du 19 août 2016 au 31 déc. 2019 (RO 2016 3097), du 10 nov. 2016 au 31 déc. 2017 (RO
+2016 5301) et du 10 nov. 2016 au 31 déc. 2021 (RO 2016 5303). La Suisse, l’Allemagne,
+le Luxembourg et les Pays-Bas sont convenues de dérogations appliquables du 1er juin
+2017 au 31 déc. 2018 (RO 2017 3537).
+Le texte du R n’est pas publié au RO. Consultation gratuite: Office fédéral des transports,
+Mühlestrasse 6, 3063 Ittigen; téléchargement: www.oft.admin.ch > Droit > Autres bases
+légales et prescriptions > Conventions internationales > Navigation > ADN 2015 et
+www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and
+Recommendations > ADN > (en français, anglais et en russe); commande: Office fédéral
+des constructions et de la logistique, Vente des publications fédérales, 3003 Berne
 (www.publicationsfederales.admin.ch).
 
 Transport international des marchandises dangereuses
