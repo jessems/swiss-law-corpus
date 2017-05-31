@@ -4,8 +4,8 @@ sr: "531.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/285"
 title: "Verordnung vom 14. Juni 2002 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20150701-de-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20170601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ zur Finanzierung schweizerischer Hochseeschiffe
 
 531.44
 
-vom 14. Juni 2002 (Stand am 1. Juli 2015)
+vom 14. Juni 2002 (Stand am 1. Juni 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 22 Absatz 1 und 52 des Landesversorgungsgesetzes
-vom 8. Oktober 19821,
+gestützt auf die Artikel 27, 36, 37 Absatz 5 und 57 Absatz 1
+des Landesversorgungsgesetzes vom 17. Juni 20161,2
 verordnet:
 
 Art. 1
@@ -78,6 +78,9 @@ Suezkanal zu durchfahren;
 AS 2002 1921
 1
 SR 531
+2
+Fassung gemäss Ziff. I 4 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3179).
 
 1
 
@@ -121,11 +124,11 @@ Prioritäten bezüglich der Flottenzusammensetzung behandelt.
 2 Bei der Einreichung des Gesuchs ist der Nachweis zu erbringen, dass der Darle-
 
 hensnehmer die Bestimmungen des Seeschiffahrtsgesetzes vom 23. September
-19532 über die Eintragung der Einheit im Register der schweizerischen Seeschiffe
+19533 über die Eintragung der Einheit im Register der schweizerischen Seeschiffe
 erfüllt oder erfüllen wird.
 3 Dem Gesuch sind folgende Dokumente beizulegen:
 
-2
+3
 
 2
 
@@ -221,9 +224,9 @@ Inhalt des Bürgschaftsvertrages und Verpflichtung des Bundes
 1 Der Bund kann durch öffentlichrechtlichen Bürgschaftsvertrag die Haftung für die
 
 Rückzahlung des Restbetrags des Darlehens am Ende der Laufzeit sowie für höchstens einen Jahreszins übernehmen, sobald das Darlehen ausbezahlt und das Schiff im
-Register der schweizerischen Seeschiffe registriert worden ist.3
+Register der schweizerischen Seeschiffe registriert worden ist.4
 
-3
+4
 
 Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
 
@@ -253,7 +256,7 @@ der Bund die Zustimmung, so leistet er gleichzeitig die verbürgte Zahlung.
 6 Der Bürge kann die Verwertung des Pfandes verlangen, bevor er selbst belangt
 
 wird.
-7 Im Übrigen sind die Bestimmungen des Obligationenrechts4 über die Bürgschaft
+7 Im Übrigen sind die Bestimmungen des Obligationenrechts5 über die Bürgschaft
 
 (Art. 492 ff.) sinngemäss anwendbar.
 Art. 9
@@ -266,7 +269,7 @@ Bund gegenüber zu verpflichten, die Kreditgesuche nach den bankenüblichen Krit
 Sie haben dem Bund jede erfolgte Rückzahlung umgehend schriftlich anzuzeigen.
 1bis Der Bund kann zum Schutz seiner finanziellen Interessen den Darlehensgeber
 verpflichten, die unternehmerischen Tätigkeiten des Darlehnsnehmers besonders zu
-überwachen und darauf Einfluss zu nehmen.5
+überwachen und darauf Einfluss zu nehmen.6
 2 Wird die Kreditwürdigkeit des Darlehensnehmers zweifelhaft, so ist das BWL
 
 unverzüglich zu verständigen. Unterlässt der Darlehensgeber die rechtzeitige Meldung, so haftet er für allen daraus entstandenen Schaden.
@@ -283,11 +286,11 @@ angemessen verkürzt.
 3 Das BWL kann zum Schutz der finanziellen Interessen des Bundes die Laufzeit im
 
 Rahmen der wirtschaftlichen Lebensdauer des Schiffs ausnahmsweise angemessen
-verlängern.6
+verlängern.7
 
-4
 5
 6
+7
 
 4
 
@@ -311,7 +314,7 @@ ersetzen. Das BWL kann die Frist erstrecken oder ausnahmsweise auf eine Ersatzbe
 
 gegen eine andere Einheit auszuwechseln, sofern die Stellung des Bundes als Bürge
 dadurch nicht verschlechtert wird. Der Austausch muss vom BWL genehmigt werden.
-Art. 127
+Art. 128
 
 Wiederbenützung amortisierter Bürgschaftsmittel
 
@@ -329,30 +332,32 @@ Auskunftspflicht und Inspektion
 1 Schiffseigner,
 
 die ein verbürgtes Darlehen erhalten haben, müssen dem BWL
-innerhalb der Fristen des Obligationenrechts8 die Jahresrechnungen mit Bericht der
+innerhalb der Fristen des Obligationenrechts9 die Jahresrechnungen mit Bericht der
 Revisionsstelle einreichen. Das BWL kann jederzeit weitere Unterlagen zur Beurteilung der finanziellen und wirtschaftlichen Lage des Eigners verlangen und den
 Eigner zudem verpflichten, Massnahmen zum Schutz der finanziellen Interessen des
-Bundes, wie namentlich Sanierungsmassnahmen, zu treffen.9
+Bundes, wie namentlich Sanierungsmassnahmen, zu treffen.10
 
 2 Das BWL ist berechtigt, Schiffe, die mit Hilfe einer Bürgschaft finanziert werden
 
 sollen oder finanziert worden sind, jederzeit auf Kosten des Eigners zu inspizieren.
 Es koordiniert seine Inspektionen mit denjenigen des Schweizerischen Seeschifffahrtsamtes.
-Art. 14
+Art. 1411
 
 Pflicht zur Übernahme von Sicherheitsausrüstungen
 
-Der Bereich Transporte kann Schiffseigner, welche ein verbürgtes Darlehen erhalten
-haben, verpflichten, Sicherheitsausrüstungen des Bundes für Schiff und Personal an
-Bord zu nehmen.
+Der Fachbereich Logistik kann Schiffseigner, die ein verbürgtes Darlehen erhalten
+haben, dazu verpflichten, Sicherheitsausrüstungen des Bundes für Schiff und Personal an Bord zu nehmen.
 
-7
 8
 9
+10
+11
 
 Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
 SR 220
 Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+Fassung gemäss Ziff. I 4 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
+(AS 2017 3179).
 
 5
 
@@ -371,14 +376,14 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. Juni 199210 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe wird aufgehoben.
+Die Verordnung vom 24. Juni 199212 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe wird aufgehoben.
 Art. 17
 
 Übergangsbestimmungen
 
-Für Bürgschaften, die nach den Bestimmungen der Verordnung vom 24. Juni 199211
+Für Bürgschaften, die nach den Bestimmungen der Verordnung vom 24. Juni 199213
 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe gewährt worden sind, gilt weiterhin das alte Recht.
-Art. 17a12
+Art. 17a14
 
 Übergangsbestimmungen zur Änderung vom 1. Juli 2015
 
@@ -394,9 +399,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-10
-11
 12
+13
+14
 
 6
 
