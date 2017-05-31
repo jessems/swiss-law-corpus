@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.107"
 title: "Arrêté concernant la gestion de la qualité dans les institutions sociales"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64751/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/225846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12469"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la gestion de la qualité dans les institutions
 sociales (AGEQIS)
 
 État au
-er
-1 janvier 2017
+1er juin 2017
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’article 5, lettre h de la loi fédérale sur les institutions destinées à
@@ -66,19 +65,13 @@ système
 Art. 3 Le système mentionné à l’article 2 fait l’objet d’un contrôle régulier
 certifié par un organisme reconnu par le Service d’accréditation suisse (SAS),
 au choix des IS.
-o
 
-FO 2016 N 48
-1)
-RS 831.26
-2)
-RSN 820.22
-3)
-RSN 820.221
-4)
-RSN 832.10
-5)
-RSN 832.101
+FO 2016 No 48
+1) RS 831.26
+2) RSN 820.22
+3) RSN 820.221
+4) RSN 832.10
+5) RSN 832.101
 
 1
 
@@ -86,13 +79,18 @@ RSN 832.101
 Contrôle du
 service
 
-Art. 4 1Les IS transmettent systématiquement au service des institutions pour
-adultes et mineurs (ci-après : le service) les attestations de certification ou de
-recertification, accompagnées du rapport d’audit.
-2
-
+Art. 46) 1Les
+IS
+transmettent
+systématiquement
+au
+service
+d’accompagnement et d’hébergement de l’adulte (SAHA) (ci-après : le service)
+les attestations de certification ou de recertification, accompagnées du rapport
+d’audit.
 Le rapport d’audit est discuté entre l’IS et le service.
 
+2
 3
 
 Si des manquements sont signalés ou empêchent la certification ou la
@@ -106,13 +104,18 @@ partie des charges reconnues par l’État.
 Entrée en vigueur
 
 Art. 6
-2
 
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2017.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
+
 2
+
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
