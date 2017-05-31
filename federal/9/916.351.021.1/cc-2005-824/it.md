@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella produzione lattiera (OIgPL)"
 short: "OIgPL"
 lang: "it"
-version: "2015-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20151201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20151201-it-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20170601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’igiene nella produzione lattiera
 916.351.021.1
 
 (OIgPL)
-del 23 novembre 2005 (Stato 1° dicembre 2015)
+del 23 novembre 2005 (Stato 1° giugno 2017)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visto l’articolo 2 dell’ordinanza del 20 ottobre 20102 sul controllo del latte;
@@ -52,7 +52,7 @@ degli animali e non pregiudicano la qualità del latte.
 RU 2005 6667
 1
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
 con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
 RS 916.351.0
@@ -196,9 +196,9 @@ b
 11
 
 Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
-mese civile
+mese civile .
 Media geometrica mensile dei risultati di analisi di almeno due campioni per ogni
-mese civile
+mese civile.
 
 Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
 (RU 2008 567).
@@ -351,16 +351,16 @@ latte.
 2 Prima dell’inizio della mungitura i capezzoli, la mammella e le parti adiacenti
 
 devono essere puliti.
-3 In fase di premungitura il latte di ogni animale deve essere controllato al fine di
 
-rilevare anomalie organolettiche o fisico-chimiche. Il latte che presenta anomalie
-organolettiche o fisico-chimiche non può essere utilizzato quale derrata alimentare.
 14
+
 15
 
-RS 817.022.108
-Introdotto dal n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008
-567).
+[RU 2005 6043, 2006 4949 n. II, 2008 1009 n. II e III 6037 n. II e III, 2009 2019 n. II,
+2010 4637, 2013 4969 n. II. RU 2017 973 art. 105]. Vedi ora l’O del 16 dic. 2016
+(RS 817.022.108).
+Introdotto dal n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 567).
 
 5
 
@@ -368,8 +368,14 @@ Introdotto dal n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 20
 
 Produzione agricola
 
-4 I trattamenti per immersione o per vaporizzazione dei capezzoli sono possibili solo
-se autorizzati dall’Istituto svizzero per gli agenti terapeutici.
+3 In fase di premungitura il latte di ogni animale deve essere controllato al fine di
+
+rilevare anomalie organolettiche o fisico-chimiche. Il latte che presenta anomalie
+organolettiche o fisico-chimiche non può essere utilizzato quale derrata alimentare.
+4 I prodotti per l’immersione o la vaporizzazione dei capezzoli possono essere utiliz-
+
+zati se autorizzati ai sensi della legislazione sugli agenti terapeutici oppure della
+legislazione sui prodotti chimici.16
 
 Sezione 6: Trattamento e immagazzinamento del latte
 Art. 13
@@ -412,20 +418,20 @@ trasporto verso l’azienda di trasformazione.
 diverse per la fabbricazione di formaggi. La temperatura d’immagazzinamento non
 può però oltrepassare i 18 °C. Non appena la temperatura di immagazzinamento
 oltrepassa gli 8 °C la trasformazione deve effettuarsi al più tardi 24 ore dopo
-l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.16
 
 16
 
 6
 
-Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
-(RU 2008 567).
+Nuovo testo giusta il n. I dell’O del DFI del 12 mag. 2017, in vigore dal 1° giu. 2017
+(RU 2017 3213).
 
 Igiene nella produzione lattiera. O del DFI
 
-Art. 15
-
 916.351.021.1
+
+l’ultima mungitura. La sicurezza alimentare deve essere garantita in ogni momento.17
+Art. 15
 
 Trasporto del latte
 
@@ -475,6 +481,9 @@ Locali per la pulizia
 
 I locali in cui vengono puliti i recipienti, gli impianti di mungitura e le attrezzature
 per il latte devono essere muniti di:
+
+17
+
 a.
 
 pareti e pavimenti lavabili e resistenti agli acidi;
@@ -491,7 +500,15 @@ d.
 
 una buona illuminazione e aerazione.
 
+Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 567).
+
+7
+
+916.351.021.1
 Art. 18
+
+Produzione agricola
 
 Detergenti e disinfettanti
 
@@ -503,13 +520,7 @@ derrate alimentari e dagli alimenti per animali.
 2 Al posto dei disinfettanti può essere utilizzata, dopo una pulizia accurata, acqua
 
 calda a una temperatura di almeno 85 °C.
-
-7
-
-916.351.021.1
 Art. 19
-
-Produzione agricola
 
 Qualità dell’acqua
 
@@ -525,7 +536,7 @@ bili dal profilo igienico. È vietato l’uso di stracci e panni.
 2 Gli accessori utilizzati per pulire le attrezzature per il latte non possono essere
 destinati ad altri scopi.
 
-Art. 2117
+Art. 2118
 
 Manutenzione
 
@@ -554,15 +565,8 @@ Locali, recipienti e attrezzature per il latte
 1 I locali in cui il latte è immagazzinato, trattato o raffreddato devono essere situati e
 
 costruiti in modo da evitare per quanto possibile rischi di contaminazione del latte.
-2 Anche i recipienti e le attrezzature per il latte devono essere concepiti in modo da
 
-evitare per quanto possibile una contaminazione del latte.
-3 I recipienti e le attrezzature per il latte possono essere utilizzati soltanto per la
-
-mungitura, il trattamento, il raffreddamento, l’immagazzinamento, il trasporto e il
-ritiro del latte, ma non per l’immagazzinamento di siero o di latte magro.
-
-17
+18
 
 8
 
@@ -571,9 +575,16 @@ Nuovo testo giusta il n. I dell’O del DFI del 13 feb. 2008, in vigore dal 1° 
 
 Igiene nella produzione lattiera. O del DFI
 
-Art. 24
-
 916.351.021.1
+
+2 Anche i recipienti e le attrezzature per il latte devono essere concepiti in modo da
+
+evitare per quanto possibile una contaminazione del latte.
+3 I recipienti e le attrezzature per il latte possono essere utilizzati soltanto per la
+
+mungitura, il trattamento, il raffreddamento, l’immagazzinamento, il trasporto e il
+ritiro del latte, ma non per l’immagazzinamento di siero o di latte magro.
+Art. 24
 
 Magazzini per il latte
 
@@ -632,12 +643,18 @@ pulito, protetto dagli agenti atmosferici e dai cattivi odori, il cui pavimento 
 stabile abbia una pendenza sufficiente per consentire il deflusso dell’acqua. Tutte le
 aperture della cisterna devono poter essere chiuse.
 
+9
+
+916.351.021.1
+
+Produzione agricola
+
 Sezione 9: Disposizioni finali
 Art. 26
 
 Diritto previdente: abrogazione
 
-L’ordinanza del DFE del 13 aprile 199918 sull’assicurazione della qualità nella
+L’ordinanza del DFE del 13 aprile 199919 sull’assicurazione della qualità nella
 produzione lattiera è abrogata.
 Art. 27
 
@@ -645,17 +662,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-18
+19
+
+10
 
 [RU 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
-9
+Igiene nella produzione lattiera. O del DFI
 
 916.351.021.1
-
-Produzione agricola
-
-Allegato 119
+Allegato 120
 (art. 4 cpv. 2)
 
 Alimenti per animali vietati o il cui impiego è soggetto a
@@ -663,6 +679,7 @@ restrizioni
 Al bestiame da latte e agli animali tenuti nelle stalle del bestiame da latte è vietato
 o, autorizzato con restrizioni, somministrare gli alimenti per animali elencati di
 seguito.
+
 1 Alimenti per animali vietati
 –
 
@@ -715,7 +732,7 @@ cipolle,
 
 –
 
-alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199920
+alimenti che non soddisfano i requisiti dell’ordinanza del 10 giugno 199921
 sul libro dei prodotti destinati all’alimentazione degli animali,
 
 –
@@ -724,10 +741,8 @@ alimenti composti non destinati al bestiame da latte.
 
 2 Alimenti per animali ammessi in quantità limitate
 
-19
 20
-
-10
+21
 
 –
 
@@ -745,11 +760,12 @@ Aggiornato dal n. I dell’O del DFI del 30 ott. 2015, in vigore dal 1° dic. 20
 art. 22]. Vedi ora: l’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012 (RS
 916.307.1).
 
-Igiene nella produzione lattiera. O del DFI
-
-–
+11
 
 916.351.021.1
+–
+
+Produzione agricola
 
 olio di fegato di merluzzo e suoi derivati: al massimo 50 g per animale al
 giorno.
@@ -764,7 +780,9 @@ verde.
 La somministrazione di siero e di altri sottoprodotti liquidi del latte deve soddisfare
 le seguenti esigenze:
 
-21
+22
+
+12
 
 –
 
@@ -785,7 +803,7 @@ acciaio al cromo-nickel o di materia plastica.
 –
 
 Il siero e altri sottoprodotti liquidi del latte devono essere sottoposti a un
-trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31a dell’ordinanza del 25 maggio 201121
+trattamento termico prima di essere somministrati conformemente alle prescrizioni dell’allegato 5 numero 31a dell’ordinanza del 25 maggio 201122
 concernente l’eliminazione dei sottoprodotti di origine animale.
 
 –
@@ -821,17 +839,15 @@ estivazione: entro il giorno stesso).
 
 RS 916.441.22
 
-11
+Igiene nella produzione lattiera. O del DFI
 
 916.351.021.1
-
-Produzione agricola
-
 Allegato 2
 (art. 5)
 
 Esigenze per il passaggio al foraggiamento senza insilati
 Esigenze per il passaggio al foraggiamento senza insilati:
+
 1 Esigenze generali
 –
 
@@ -869,10 +885,8 @@ grezzo addizionato di sostanze ausiliarie sono equiparati agli insilati se conte
 2 Alimenti per animali vietati o il cui impiego è soggetto a restrizioni
 Durante il periodo della fabbricazione del formaggio e nelle quattro settimane che lo
 precedono, sono vietati o soggetti a restrizioni i seguenti alimenti per animali:
+
 2.1 Alimenti per animali vietati
-
-12
-
 –
 
 alimenti per animali essiccati in conserva,
@@ -889,9 +903,11 @@ trebbie di malto fresche,
 
 lievito fresco,
 
-Igiene nella produzione lattiera. O del DFI
+13
 
 916.351.021.1
+
+Produzione agricola
 
 –
 
@@ -904,10 +920,13 @@ zucchero e acqua zuccherata quale alimento semplice per animali.
 2.2 Alimenti per animali ammessi per un periodo limitato
 Fiocchi di patate: la loro somministrazione direttamente nella mangiatoia vuota è
 vietata durante il periodo di foraggiamento verde.
-3 Foraggiamento con insilati ad animali che non siano animali in lattazione
+
+3 Foraggiamento con insilati ad animali che non siano animali in
+lattazione
 Per il foraggiamento con insilati ad animali che non siano animali in lattazione,
 come il bestiame da ingrasso, il bestiame giovane, il bestiame in asciutta, il bestiame
 minuto e i cavalli vanno rispettate le seguenti esigenze:
+
 3.1 Igiene del personale
 –
 
@@ -941,7 +960,11 @@ Le vie di servizio dell’area del bestiame da latte sono completamente separate
 Le aree di immagazzinamento delle balle d’insilato devono essere sufficientemente lontane dalle stalle e dalle aree di riposo e di foraggiamento del
 bestiame da latte.
 
-3.3 Prevenzione delle contaminazioni da succo d’insilato, letame e liquame
+3.3 Prevenzione delle contaminazioni da succo d’insilato, letame e
+liquame
+
+14
+
 –
 
 Il succo d’insilato deve essere eliminato in modo da escludere ogni contaminazione dell’area destinata al bestiame da latte da parte dei batteri responsabili della fermentazione butirrica.
@@ -955,18 +978,15 @@ Va garantito che l’evacuazione del letame dalla stalla degli animali che ricev
 Va garantito che il liquame degli animali ai quali sono somministrati insilati
 non filtri nella stalla del bestiame lattifero.
 
+Igiene nella produzione lattiera. O del DFI
+
+916.351.021.1
+
 3.4 Esigenze di natura organizzativa
 –
 
 Le corti del bestiame da latte devono essere sufficientemente lontane dagli
 animali ai quali sono somministrati insilati.
-13
-
-916.351.021.1
-
-14
-
-Produzione agricola
 
 –
 
@@ -986,3 +1006,11 @@ dieci giorni dopo aver ricevuto l’ultima razione di insilati.
 –
 
 I pascoli e le vie d’accesso ai pascoli utilizzati dal bestiame da latte non possono essere utilizzati contemporaneamente da animali ai quali sono somministrati insilati.
+
+15
+
+916.351.021.1
+
+16
+
+Produzione agricola
