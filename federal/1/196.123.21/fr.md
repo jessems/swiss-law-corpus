@@ -4,17 +4,19 @@ sr: "196.123.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/323"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Egypte (O-Egypte)"
 lang: "fr"
-version: "2017-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170211-fr-pdf-a.pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/323/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-323-20170601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-196.123.21
 Ordonnance
-de blocage de valeurs patrimoniales dans le contexte
-de l’Egypte
+de blocage de valeurs patrimoniales dans
+le contexte de l’Egypte
+
+196.123.21
+
 (O-Egypte)
-du 25 mai 2016 (Etat le 11 février 2017)
+du 25 mai 2016 (Etat le 1er juin 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 30 de la loi du 18 décembre 2015 sur les valeurs patrimoniales
@@ -101,7 +103,6 @@ du Développement Urbain
 Mohamed Zoheir Mohamed Wahid Garana, ancien Ministre du Tourisme
 Habib Ibrahim El Adli, ancien Ministre de l’Intérieur
 Ahmed Ezz, ancien Secrétaire de l’Organisation au Partie national démocratique
-Rachid Mohamed Rachid, ancien Ministre du Commerce et de l’Industrie
 Elham Sayed Salem Sharshar, épouse de l’ancien Ministre de l’Intérieur Habib
 Ibrahim El Adli
 Mohamed Ibrahim Ibrahim Soliman, né le 6 juin 1946, ancien ministre de l’habitat
@@ -113,8 +114,9 @@ Hussein Rasikh (passeport numéro A00533208)
 
 3
 
-Mise à jour selon le ch. I des O du DFAE du 14 oct. 2016 (RO 2016 3817) et du
-21 déc. 2016, en vigueur depuis le 11 fév. 2017 (RO 2017 247).
+Mise à jour selon le ch. I des O du DFAE du 14 oct. 2016 (RO 2016 3817), du
+21 déc. 2016 (RO 2017 247) et du 13 avr. 2017, en vigueur depuis le 1er juin 2017
+(RO 2017 2807).
 
 3
 
