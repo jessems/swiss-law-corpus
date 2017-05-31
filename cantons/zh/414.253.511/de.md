@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.511"
 title: "Studienordnung für den Bachelorstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.253.511-066.html"
+version: "2017-06-01"
+source: "https://zh.odat.ch/cc/414.253.511-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23673"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,19 +30,11 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-###### § 3 Vertiefungsrichtungen
-
-<sup>1</sup> Der Bachelorstudiengang in Angewandter Psychologie wird mit drei Vertiefungsrichtungen angeboten:
-
-- a. Arbeits- und Organisationspsychologie,
-- b. Entwicklungs- und Persönlichkeitspsychologie,
-- c. Klinische Psychologie.
-
-<sup>2</sup> Ein Wechsel der Vertiefungsrichtung muss schriftlich bei der Studienleitung beantragt werden.
+###### § 3[^3]
 
 ###### § 4 Vollzeit- und Teilzeitstudium
 
-<sup>1</sup> Der Bachelorstudiengang in Angewandter Psychologie kann als Vollzeit- oder Teilzeitstudium belegt werden.
+<sup>1</sup> Der Bachelorstudiengang in Angewandter Psychologie kann als Vollzeit- oder Teilzeitstudium geführt werden.[^4]
 
 <sup>2</sup> Sowohl für das Vollzeit- als auch für das Teilzeitstudium besteht ein Regelstudienverlauf.
 
@@ -65,6 +57,10 @@ Einzelheiten zum Studiengang, insbesondere zu den zu belegenden Modulen, werden 
 <sup>3</sup> Die Studienleitung ist für die Eignungsabklärung zuständig und entscheidet über die definitive Zulassung.
 
 <sup>4</sup> Die Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+
+###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
+
+Personen, die an einer anderen Hochschule im selben Fachbereich und auf derselben Studienstufe endgültig abgewiesen wurden, werden nicht zum Bachelorstudium zugelassen.
 
 # C. Module
 
@@ -92,25 +88,21 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 
 <sup>2</sup> Expertinnen und Experten haben Beisitzfunktion und führen ein Stichwortprotokoll. Sie achten auf die korrekte Durchführung der Prüfung.
 
-###### § 11 Nachbesserungen
+###### § 11[^4] Nachbesserungen
 
 <sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit kann eine einmalige Nachbesserung erbracht werden, wenn
 
-- a. die Gesamtbewertung des Moduls zwischen 3,5 und 3,9 liegt oder mit dem Prädikat «nicht bestanden» versehen wird und
+- a. die Gesamtbewertung des Moduls zwischen 3,50 und 3,99 liegt oder mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wird und
 - b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
 
-<sup>2</sup> Für eine erfolgreiche Nachbesserung wird die Note 4,0 oder das Prädikat «bestanden» erteilt.
+<sup>2</sup> Für eine erfolgreiche Nachbesserung wird der Leistungsnachweis mit der Note 4,00 oder dem Prädikat «bestanden» bewertet.
 
-###### § 12 Nachprüfungen
+###### § 12[^4] Nachprüfungen
 
-<sup>1</sup> Für andere Formen von Leistungsnachweisen können einmalige Nachprüfungen angeboten werden, wenn
+Für andere Formen von Leistungsnachweisen können einmalige Nachprüfungen angeboten werden, wenn
 
-- a. die Gesamtbewertung des Moduls zwischen 3,5 und 3,9 liegt oder mit dem Prädikat «nicht bestanden» versehen wird und
+- a. die Gesamtbewertung des Moduls zwischen 3,50 und 3,99 liegt oder mit dem Prädikat «nicht bestanden (Nachprüfung möglich)» bewertet wird und
 - b. die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
-
-<sup>2</sup> Für eine erfolgreiche Nachbesserung wird die Note 4,0 oder das Prädikat «bestanden» erteilt.
-
-<sup>3</sup> Für Leistungsnachweise, die gemäss § 11 nachgebessert werden können, werden keine Nachprüfungen angeboten.
 
 ###### § 13 Besuch von Anschlussmodulen
 
@@ -122,38 +114,34 @@ Das Angebot des Studiengangs setzt sich zusammen aus Pflichtmodulen sowie Wahlpf
 
 <sup>1</sup> Am nächsten regulären Termin müssen wiederholt werden:
 
-- a. Module mit einer Bewertung unter 3,5,
+- a. [^4] Module mit einer Bewertung unter 3,50,
 - b. Module mit dem Prädikat «nicht bestanden»,
 - c. Module nach einer erfolglosen Nachbesserung oder einer erfolglosen Nachprüfung,
 - d. Module, bei denen auf eine Nachbesserung oder auf eine Nachprüfung verzichtet wurde.
 
 <sup>2</sup> Es sind sämtliche ungenügenden Leistungsnachweise des Moduls zu wiederholen.
 
-###### § 15 Bachelorarbeit
+###### § 15[^4] Bachelorarbeit
 
-<sup>1</sup> Die Bachelorarbeit wird in der gewählten Vertiefungsrichtung geschrieben. Die Studienleitung entscheidet über begründete Ausnahmen.
+<sup>1</sup> Mit der Bachelorarbeit kann frühestens nach Erreichen von 90 Credits begonnen werden.
 
-<sup>2</sup> Mit der Bachelorarbeit kann frühestens nach Erreichen von 90 Credits begonnen werden.
+<sup>2</sup> Die Bachelorarbeit kann einzeln oder zu zweit geschrieben werden.
 
-<sup>3</sup> Die Bachelorarbeit kann einzeln oder zu zweit geschrieben werden.
+<sup>3</sup> Das Modul Bachelorarbeit kann sich über zwei Semester erstrecken.
 
-<sup>4</sup> Das Modul Bachelorarbeit kann sich über zwei Semester erstrecken.
-
-###### § 16 Praktikum
+###### § 16[^4] Praktikum
 
 <sup>1</sup> Das Praktikum dient der Umsetzung und Vertiefung der im Verlauf des Studiums erworbenen Kenntnisse und Kompetenzen.
 
-<sup>2</sup> Die Studierenden absolvieren das Praktikum in der gewählten Vertiefungsrichtung.
+<sup>2</sup> Mit dem Praktikum kann frühestens nach Erreichen von 120 Credits begonnen werden.
 
-<sup>3</sup> Mit dem Praktikum kann frühestens nach Erreichen von 120 Credits begonnen werden.
-
-<sup>4</sup> Die Studienleitung kann in begründeten Fällen Ausnahmen von Abs. 2 und 3 zulassen.
+<sup>3</sup> Die Studienleitung kann in begründeten Fällen Ausnahmen von Abs. 2 zulassen.
 
 # E. Studienabschluss und Bachelordiplom
 
-###### § 17 Titel
+###### § 17[^4] Titel
 
-Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZFH in Angewandter Psychologie mit Vertiefung in [Bezeichnung der gewählten Vertiefungsrichtung]» abgeschlossen.
+Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZFH in Angewandter Psychologie» abgeschlossen.
 
 ###### § 18 Abschluss des Studiums
 
@@ -173,9 +161,38 @@ Die Abschlussnote errechnet sich aus dem Durchschnitt sämtlicher Noten in Pflic
 
 ###### § 21 Übergangsbestimmungen
 
-<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2009/2010 begonnen haben, unterstehen weiterhin der Studien- und Prüfungsordnung für Bachelor-Studiengänge der Hochschule für Angewandte Psychologie (HAP) vom 10. August 2005.
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2009/ 2010 begonnen haben, unterstehen weiterhin der Studien- und Prüfungsordnung für Bachelor-Studiengänge der Hochschule für Angewandte Psychologie (HAP) vom 10. August 2005.
 
 <sup>2</sup> Studierende, die bis Ende Herbstsemester 2014/15 das Studium nicht abgeschlossen haben, werden ab diesem Zeitpunkt für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
+# G. Übergangsbestimmung vom 23. Februar 2017[^5]
+
+###### § 22[^5]
+
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2017/ 2018 aufgenommen und zu diesem Zeitpunkt bereits Credits aus Modulen der Vertiefungsrichtungen erworben haben, setzen das Studium nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 23. Februar 2017 geltenden Regelung fort und schliessen mit jenen Vertiefungstiteln ab.
+
+<sup>2</sup> Studierende, die ihr Studium bis zum Ende des Herbstsemesters 2018/2019 nicht abgeschlossen haben, werden der Studienordnung gemäss Änderung vom 23. Februar 2017 unterstellt und schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Angewandter Psychologie» ab.
+
+# Anhang[^5] zur Studienordnung für den Bachelorstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Bachelorstudiengang in Angewandter Psychologie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter (
+
+www.zhaw.ch ) eingesehen werden.
+
 [^1]: OS 64, 420. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.252.3.
+[^3]: Aufgehoben durch B vom 23. Februar 2017 (OS 72, 333; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^4]: Fassung gemäss B vom 23. Februar 2017 (OS 72, 333; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
+[^5]: Eingefügt durch B vom 23. Februar 2017 (OS 72, 333; ABl 2017-04-07). In Kraft seit 1. Juni 2017.
