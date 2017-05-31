@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/76384/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/185245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15279"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Gebäudeversicherung
-vom 26. Dezember 1960 (Stand 1. Januar 2017)
+vom 26. Dezember 1960 (Stand 1. Juni 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 10. November 19591 Kenntnis genommen und
@@ -53,8 +53,8 @@ Die Regierung kann ihr durch Verordnung Aufgaben des Feuerschutzes übertragen.4
 
 ABl 1959, 1016.
 G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
-Abgekürzt GVG. nGS 1, 467; nGS 12–27; nGS 13–118. Vom Grossen Rat erlassen am 24. November 1960, nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Dezember
-1960, in Vollzug ab 1. Januar 1961.
+Abgekürzt GVG. nGS 1, 467; nGS 12–27; nGS 13–118. Vom Grossen Rat erlassen am
+24. November 1960, nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Dezember 1960, in Vollzug ab 1. Januar 1961.
 Vgl. Art. 8 Abs. 2 FSG, sGS 871.1.
 
 nGS 1, 467
@@ -68,7 +68,7 @@ Die Gebäudeversicherung beschafft sich die erforderlichen Mittel durch die Prä
 1
 
 Die Mittel der Gebäudeversicherung dürfen nur zur Erfüllung ihres Zweckes verwendet werden. Vorbehalten bleiben die Vorschriften über die Kantonshilfskasse
-für nichtversicherbare Elementarschäden.5*
+für nichtversicherbare Elementarschäden. 5*
 2
 
 Für die Verbindlichkeiten der Gebäudeversicherung haftet ausschliesslich ihr
@@ -83,8 +83,8 @@ Art. 2bis*
 
 Rückversicherung
 
-Die Gebäudeversicherung kann sich rückversichern, zusammen mit anderen Trägern als Rückversicherer auftreten sowie sich an einem Schadenpool und an einem
-Pool für aussergewöhnliche Risiken beteiligen.*
+Die Gebäudeversicherung kann sich rückversichern, zusammen mit anderen
+Trägern als Rückversicherer auftreten sowie sich an einem Schadenpool und an einem Pool für aussergewöhnliche Risiken beteiligen.*
 1
 
 Art. 3
@@ -164,8 +164,9 @@ e) Regierung*
 Die Regierung: *
 a)* übt die Aufsicht über die Gebäudeversicherung aus;
 b)* wählt den Verwaltungsrat und legt die Entschädigung fest;
-c)* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e
-des Personalgesetzes vom 25. Januar 20116 werden sachgemäss angewendet;
+c)* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden
+sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b
+bis e des Personalgesetzes vom 25. Januar 20116 werden sachgemäss angewendet;
 d)* wählt die Revisionsstelle;
 e)* genehmigt das Geschäftsreglement;
 f)* genehmigt den Geschäftsbericht;
@@ -226,9 +227,10 @@ Der Ausschluss kann sich auf bestimmte Gefahren oder Ereignisse beschränken.*
 1bis
 
 Gebäude oder Gebäudeteile werden nicht ausgeschlossen, wenn:*
-1. sie in ausgeschiedenen Notentlastungsräumen nach dem Wasserbaugesetz 8 liegen;
+1. sie in ausgeschiedenen Notentlastungsräumen nach dem Wasserbaugesetz 8
+liegen;
 2. die möglichen und zumutbaren Massnahmen zum Schutz der Gebäude getroffen wurden;
-3.* kein anderer Ausschlussgrund nach Abs. 1 und 1 bis dieser Bestimmung dieses
+3.* kein anderer Ausschlussgrund nach Abs. 1 und 1bis dieser Bestimmung dieses
 Erlasses vorliegt.
 2
 
@@ -252,7 +254,8 @@ innert angemessener Frist zu beheben.
 1
 
 Ist die Behebung der ausserordentlichen Gefährdung nicht möglich oder nicht
-zumutbar, so kann die Gebäudeversicherung das Gebäude auf Begehren des Eigentümers trotzdem versichern, jedoch zu höheren Prämienansätzen.*
+zumutbar, so kann die Gebäudeversicherung das Gebäude auf Begehren des
+Eigentümers trotzdem versichern, jedoch zu höheren Prämienansätzen.*
 2
 
 Art. 10ter*
@@ -391,7 +394,7 @@ rechtfertigen.
 1.
 
 Die Gebäudeversicherung kann ein Gebäude von der Neuwertversicherung ausschliessen oder Vorbehalte anbringen, wenn:*
-a) das Gebäude baupolizeilichen Vorschriften13, Feuerschutzbestimmungen14,
+a) das Gebäude baupolizeilichen Vorschriften 13, Feuerschutzbestimmungen14,
 anderen Sicherheitsvorschriften oder allgemein anerkannten Regeln der Baukunde nicht entspricht;
 b) das Gebäude verwahrlost leersteht;
 c) wichtige Gründe beim Versicherten vorliegen.
@@ -405,7 +408,7 @@ Die Versicherung beginnt:*
 1. bei Vorliegen einer Baubewilligung15 mit Baubeginn;
 2. für nicht bewilligte oder nicht bewilligungspflichtige 16 Bauten oder bauliche
 Änderungen mit der Anmeldung;
-3. mit der Einreichung eines Schätzungsbegehrens 17; vorbehalten bleibt das Bestehen einer Bauzeitversicherung; 18
+3. mit der Einreichung eines Schätzungsbegehrens 17; vorbehalten bleibt das Bestehen einer Bauzeitversicherung;18
 4. in den übrigen Fällen mit vollzogener Schätzung. 19
 1
 
@@ -434,9 +437,8 @@ Art. 13 dieses G.
 7
 
 873.1
-Im Falle eines Ausschlusses endet die Versicherung um 18 Uhr des Tages, an dem
-die Ausschlussverfügung der Post übergeben worden ist. Die Ausschlussverfügung
-ist dem Versicherten und den Grundpfandgläubigern gleichzeitig mitzuteilen.
+Im Falle eines Ausschlusses endet die Versicherung um 18 Uhr des Tages, an
+dem die Ausschlussverfügung der Post übergeben worden ist. Die Ausschlussverfügung ist dem Versicherten und den Grundpfandgläubigern gleichzeitig mitzuteilen.
 3
 
 Art. 19
@@ -467,8 +469,8 @@ Art. 20bis*
 
 2. Verordnung
 
-Die Regierung legt durch Verordnung die für die versicherungsrechtliche Beurteilung massgeblichen Anforderungen an die Widerstandsfähigkeit und den Schutz
-von Gebäuden fest.
+Die Regierung legt durch Verordnung die für die versicherungsrechtliche Beurteilung massgeblichen Anforderungen an die Widerstandsfähigkeit und den
+Schutz von Gebäuden fest.
 1
 
 2
@@ -491,17 +493,17 @@ Besteht die Versicherung nur während eines Teils des Jahres, so werden die Prä
 
 3
 
+8
+
 Im Schadenfall wird die Prämie für das laufende Jahr voll geschuldet.
 
+873.1
 Die Prämienpflicht obliegt dem im Grundbuch eingetragenen Eigentümer des
 Gebäudes während seiner Eigentumsdauer. Bei einem Eigentümerwechsel wird
 dem bisherigen Eigentümer die zu viel bezahlte Prämie zurückerstattet. Gehört das
 Gebäude mehreren Personen, so haften sie solidarisch.*
 4
 
-8
-
-873.1
 Art. 21bis*
 
 Prämienverwendung
@@ -556,10 +558,6 @@ Der Prämienansatz für die Bauzeitversicherung beträgt zwei Drittel des Ansatz
 der entsprechenden Gebäudeklasse. Die Bauzeitversicherung dauert bis zur Schätzung des Gebäudes.*
 1
 
-2
-
-…*
-
 20
 
 sGS 873.11.
@@ -567,6 +565,10 @@ sGS 873.11.
 9
 
 873.1
+2
+
+…*
+
 Art. 24ter*
 
 Zuschlag für die Neuwertversicherung*
@@ -649,8 +651,7 @@ Art. 30bis*
 
 Prämienanpassung
 
-Die Prämien werden herabgesetzt, wenn das risikotragende Kapital einen Bestand
-erreicht hat, mit dem das angestrebte Sicherheitsniveau überschritten wird.
+Die Prämien werden herabgesetzt, wenn das risikotragende Kapital einen Bestand erreicht hat, mit dem das angestrebte Sicherheitsniveau überschritten wird.
 1
 
 Nach einem guten Geschäftsjahr kann ein einmaliger Prämienrabatt gewährt
@@ -667,11 +668,11 @@ Art. 31
 Versicherungsfälle
 
 Die Gebäudeversicherung erbringt Versicherungsleistungen, wenn Gebäudeschäden entstanden sind durch:*
-1. Feuer, Rauch, Hitze oder elektrischen Strom, sofern es sich nicht um bestim mungsgemässe Einwirkungen handelt;
+1. Feuer, Rauch, Hitze oder elektrischen Strom, sofern es sich nicht um bestimmungsgemässe Einwirkungen handelt;
 2. Blitzschlag oder Explosion;
 3.* Sturmwind, Hagel, Hochwasser, Überschwemmung, Schneedruck, Schneerutsch, Lawine, Steinschlag, Erdrutsch oder Felssturz;
 4.* Luftfahrzeuge und Abwurf von Gegenständen aus der Luft, soweit nicht ein
-Dritter ersatzpflichtig ist und für den Schaden aufkommt; 23
+Dritter ersatzpflichtig ist und für den Schaden aufkommt;23
 5. Lösch-, Rettungs- oder Sicherungsvorkehren der Feuer- und Wasserwehren.
 1
 
@@ -719,24 +720,22 @@ Die Gebäudeversicherung kann die Versicherungsleistungen kürzen:*
 höchstens 50 Prozent, wenn der Versicherte den Schaden grobfahrlässig herbeigeführt hat oder wenn der Schaden auf offensichtliche Missachtung der
 Schadenverhütungspflicht zurückzuführen ist;
 1bis.*im Fall eines Ereignisses nach Art. 31 Abs. 1 Ziff. 3 dieses Erlasses um höchs tens 50 Prozent, wenn der Versicherte gebotene und zumutbare Schutzmassnahmen gegen Elementarschadengefahren nicht ergriffen oder den Gebäudeunterhalt stark vernachlässigt hat;
-2.* um höchstens 30 Prozent, wenn der Schaden auf die Verletzung der Pflicht zur
-Anzeige schwerwiegender und für den Versicherten leicht wahrnehmbarer
-Gefahrenerhöhungen nach Art. 19 dieses Erlasses zurückzuführen ist und deshalb keine Verfügung zur Behebung oder Minderung der Gefahrenerhöhung
-getroffen werden konnte.
+2.* um höchstens 30 Prozent, wenn der Schaden auf die Verletzung der Pflicht
+zur Anzeige schwerwiegender und für den Versicherten leicht wahrnehmbarer Gefahrenerhöhungen nach Art. 19 dieses Erlasses zurückzuführen ist und
+deshalb keine Verfügung zur Behebung oder Minderung der Gefahrenerhöhung getroffen werden konnte.
 2
 
-Vorbehalten bleiben die Ansprüche der Grundpfandgläubiger, soweit das verbleibende Pfand zur Deckung ihrer Ansprüche nicht ausreicht, höchstens aber bis zu
-dem Betrag, zu dem sie die grundpfandversicherte Forderung erworben haben.
+Vorbehalten bleiben die Ansprüche der Grundpfandgläubiger, soweit das verbleibende Pfand zur Deckung ihrer Ansprüche nicht ausreicht, höchstens aber bis
+zu dem Betrag, zu dem sie die grundpfandversicherte Forderung erworben haben.
 3
 
 24
 
 12
 
-Vgl. Art. 33 Abs. 2 der Militärorganisation der Schweizerischen Eidgenossenschaft, SR 510.10
-(aufgehoben), nunmehr BG über die Armee und die Militärverwaltung vom 3. Februar 1995,
-SR 510.10; Art. 86 ff. des Bundesbeschlusses über die Verwaltung der Armee vom 30. März
-1949, SR 510.30.
+Vgl. Art. 33 Abs. 2 der Militärorganisation der Schweizerischen Eidgenossenschaft, SR
+510.10 (aufgehoben), nunmehr BG über die Armee und die Militärverwaltung vom 3. Februar 1995, SR 510.10; Art. 86 ff. des Bundesbeschlusses über die Verwaltung der Armee
+vom 30. März 1949, SR 510.30.
 
 873.1
 Art. 33bis*
@@ -796,7 +795,7 @@ Art. 36
 
 Grundsätze
 
-Soweit das Gesetz nichts anderes bestimmt, 26 vergütet die Gebäudeversicherung
+Soweit das Gesetz nichts anderes bestimmt,26 vergütet die Gebäudeversicherung
 den ermittelten Schaden.*
 1
 
@@ -871,8 +870,9 @@ Art. 14 Abs. 4 dieses G.
 
 873.1
 Ist das Gebäude nicht gänzlich zerstört worden, so wird der auf den zerstörten
-Teil entfallende Verkehrswert28 nach dem Verhältnis zwischen Schadensumme und
-Zeit-29 oder Neuwert30 des ganzen Gebäudes berechnet. Er ist besonders zu schätzen, wenn diese Rechnungsweise zu einem unbilligen Ergebnis führt.
+Teil entfallende Verkehrswert28 nach dem Verhältnis zwischen Schadensumme
+und Zeit-29 oder Neuwert30 des ganzen Gebäudes berechnet. Er ist besonders zu
+schätzen, wenn diese Rechnungsweise zu einem unbilligen Ergebnis führt.
 3
 
 Art. 37bis*
@@ -881,13 +881,12 @@ b) Sonderfälle
 
 Die Gebäudeversicherung kann ausnahmsweise die Frist zur Wiederherstellung
 erstrecken. In Härtefällen kann sie bei Nichtwiederaufbau die Versicherungsleistung bei einer wesentlichen Differenz zwischen geschätztem Verkehrswert 31 und
-wirklichem Verkehrswert32 im Zeitpunkt des Schadenereignisses oder bei einer erheblichen Differenz zwischen dem geschätzten Verkehrswert 33 und dem Zeitwert 34
+wirklichem Verkehrswert32 im Zeitpunkt des Schadenereignisses oder bei einer erheblichen Differenz zwischen dem geschätzten Verkehrswert 33 und dem Zeitwert34
 angemessen erhöhen.*
 1
 
-2
-
 Wesentliche Wertverminderungen seit der Einschätzung sind zu berücksichtigen.
+2
 
 Übersteigt der Verkehrswert 35 den Neuwert36, so wird bei Nichtwiederaufbau nur
 der Neuwert ausbezahlt.
@@ -898,8 +897,7 @@ Art. 38
 Anrechnung von Vorteilen
 
 Wird das zerstörte Gebäude nicht auf der bisherigen Baustelle wiederaufgebaut
-und erwachsen dem Versicherten hieraus Vorteile, so ist die Versicherungsleistung
-entsprechend zu kürzen.
+und erwachsen dem Versicherten hieraus Vorteile, so ist die Versicherungsleistung entsprechend zu kürzen.
 1
 
 Andere Vorteile der Wiederherstellung können angerechnet werden, sofern sie
@@ -945,11 +943,11 @@ nur beschränkt gestatten.*
 Entschädigungsansprüche des Versicherten gegen das Gemeinwesen gehen im
 Ausmass der Versicherungsleistung auf die Gebäudeversicherung über. Soweit ein
 Anspruch gegen politische Gemeinde oder Kanton besteht, ist für die Bemessung
-die Schadenschätzung gemäss diesem Gesetz 37 verbindlich.*
+die Schadenschätzung gemäss diesem Gesetz37 verbindlich.*
 2
 
 Fällt eine Entschädigungspflicht des Gemeinwesens in Betracht, so kann es innert
-dreier Monate nach dem Schadenereignis verlangen, dass ihm die Schadenschätzung eröffnet wird. 38 Dem Versicherten darf aus einer allfälligen Neuschätzung
+dreier Monate nach dem Schadenereignis verlangen, dass ihm die Schadenschätzung eröffnet wird.38 Dem Versicherten darf aus einer allfälligen Neuschätzung
 kein Nachteil erwachsen.
 3
 
@@ -966,8 +964,7 @@ c) die im Zeitpunkt des Schadenereignisses Pfandgläubiger oder Bürgen waren
 und das Gebäude zur Wahrung ihrer Interessen erworben haben.
 1
 
-In Ausnahmefällen können auch andere Personen dem Versicherten gleichgestellt
-werden, wenn hierfür achtenswerte Gründe nachgewiesen werden.
+In Ausnahmefällen können auch andere Personen dem Versicherten gleichgestellt werden, wenn hierfür achtenswerte Gründe nachgewiesen werden.
 2
 
 3. Nebenleistungen
@@ -978,8 +975,7 @@ Art. 40
 Schäden an Liegenschaftsbestandteilen
 
 Schäden, die in einem Versicherungsfall nicht an Gebäuden, sondern an andern
-Liegenschaftsbestandteilen, wie Kulturen, Bäumen, Sträuchern und Einfriedungen,
-entstanden sind, werden ersetzt:
+Liegenschaftsbestandteilen, wie Kulturen, Bäumen, Sträuchern und Einfriedungen, entstanden sind, werden ersetzt:
 1. wenn sie auf ein Brandereignis zurückgehen;
 2. wenn sie durch Lösch-, Rettungs- oder Sicherungsvorkehren zum Schutz der
 Gebäude verursacht worden sind.
@@ -1031,8 +1027,7 @@ Art. 43
 
 Schadenminderungspflicht
 
-Der Versicherte hat nach Eintritt des Schadenereignisses alle zumutbaren Massnahmen zur Minderung des Schadens zu ergreifen und Weisungen der Verwaltung
-zu befolgen.
+Der Versicherte hat nach Eintritt des Schadenereignisses alle zumutbaren Massnahmen zur Minderung des Schadens zu ergreifen und Weisungen der Verwaltung zu befolgen.
 1
 
 Art. 44
@@ -1097,8 +1092,8 @@ Auszahlung
 a) allgemeine Voraussetzungen
 
 Die rechtskräftig festgesetzte Versicherungsleistung wird ausbezahlt, wenn die
-Wiederherstellung durchgeführt und allfällige Mängel, die zu Schäden führen können, behoben sind oder, sofern keine Wiederherstellung erfolgt, der Schadenplatz
-geräumt ist.*
+Wiederherstellung durchgeführt und allfällige Mängel, die zu Schäden führen
+können, behoben sind oder, sofern keine Wiederherstellung erfolgt, der Schadenplatz geräumt ist.*
 1
 
 Die Verwaltung kann einen Ausweis über die Kosten der Wiederherstellung verlangen.
@@ -1108,13 +1103,6 @@ Sind bei der Wiederherstellung abgeschätzte Gebäudeteile verwendet worden, so
 wird die Versicherungsleistung entsprechend gekürzt.
 3
 
-39
-
-18
-
-Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007, SR 312.0.
-
-873.1
 Art. 48bis*
 
 abis) Kleinschäden
@@ -1122,9 +1110,16 @@ abis) Kleinschäden
 Bei Kleinschäden können Versicherungsleistungen ausnahmsweise vorzeitig ausbezahlt werden.
 1
 
+39
+
+18
+
+Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007, SR 312.0.
+
+873.1
 2
 
-Die Regierung legt die Voraussetzungen durch Verordnung40 fest.
+Die Regierung legt die Voraussetzungen durch Verordnung 40 fest.
 
 Art. 49*
 
@@ -1134,11 +1129,12 @@ Ist das Gebäude mehr als zur Hälfte zerstört oder liegt eine grosse Schadensu
 1
 
 Die Versicherungsleistungen werden vom Tag des Schadenereignisses bis zur
-Auszahlung, längstens für drei Jahre, zum Referenzzinssatz für Hypotheken 41 ohne
+Auszahlung, längstens für drei Jahre, zum Referenzzinssatz für Hypotheken41 ohne
 Zinseszins verzinst. Die Nebenleistungen werden nicht verzinst.*
 2
 
-Die Verzinsung kann über die dreijährige Wiederaufbaufrist hinaus erstreckt werden, wenn der Verzögerungsgrund nicht beim Versicherten liegt.
+Die Verzinsung kann über die dreijährige Wiederaufbaufrist hinaus erstreckt
+werden, wenn der Verzögerungsgrund nicht beim Versicherten liegt.
 3
 
 Art. 50
@@ -1148,8 +1144,7 @@ c) Rechte der Grundpfandgläubiger
 
 Die Rechte der Grundpfandgläubiger werden nach Art. 822 ZGB42 gewahrt.
 
-Wird das Gebäude wiederhergestellt, so darf die Entschädigung dem Versicherten
-nach dem Baufortschritt ausbezahlt werden.
+Wird das Gebäude wiederhergestellt, so darf die Entschädigung dem Versicherten nach dem Baufortschritt ausbezahlt werden.
 2
 
 Unterbleibt die Wiederherstellung, so dient die Entschädigung in erster Linie zur
@@ -1167,11 +1162,16 @@ Ist der Schaden durch einen Dritten verschuldet worden, 43 so gehen die Schadene
 Entschädigung leistet.44*
 1
 
+Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht
+der Gebäudeversicherung verkürzt.45*
+2
+
 40
 41
 42
 43
 44
+45
 
 sGS 873.11.
 SR 221.213.11 und SR 221.213.111.
@@ -1179,14 +1179,13 @@ Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
 Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
 (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 Vgl. Art. 149 Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 
 19
 
 873.1
-Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht
-der Gebäudeversicherung verkürzt.45*
-2
-
 Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben
 oder für deren Handlungen er einstehen muss, 46 besteht kein Rückgriffsrecht,
 wenn sie den Schaden nur leichtfahrlässig herbeigeführt haben.
@@ -1226,30 +1225,26 @@ zur Schadenbekämpfung.
 
 Der Feuerschutzrechnung werden gutgeschrieben:*
 a)* der Ertrag aus der Feuerschutzabgabe nach der Feuerschutzgesetzgebung;
-3
-
-45
-46
-
-47
-
-20
-
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
-SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
-Art. 33 Abs. 1 und 2 dieses G.
-
-873.1
 b)* die gesetzlichen Beiträge der privaten Feuerversicherungsgesellschaften und
 der Rückversicherer;
 c)* Erträge, die der Gebäudeversicherung aus der Erfüllung der ihr nach der
 Feuerschutzgesetzgebung übertragenen Aufgaben zufliessen;
 d)* der Ertrag aus der Verzinsung des Fondskapitals;
 e)* ausserordentliche Zuweisungen aus der Betriebsrechnung der Gebäudeversicherung.
+3
+
+46
+
+47
+
+20
+
+Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907,
+SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs
+(Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
+Art. 33 Abs. 1 und 2 dieses G.
+
+873.1
 
 VI. Rechtspflege
 Art. 54*
@@ -1263,18 +1258,18 @@ Gegen Verfügungen der Verwaltung über Versicherungspflicht, Versicherungswerte
 
 Art. 55*
 
-Rekurs bei der Verwaltungskommission
+Rekurs beim Verwaltungsrat*
 
 Einspracheentscheide der Verwaltung über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen können innert vierzehn Tagen mit
-Rekurs bei der Verwaltungskommission angefochten werden.
+Rekurs beim Verwaltungsrat angefochten werden.*
 1
 
 Art. 56*
 
 Beschwerde an das Verwaltungsgericht
 
-Gegen Entscheide der Verwaltungskommission über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde beim
-Verwaltungsgericht erhoben werden.
+Gegen Entscheide des Verwaltungsrates über Versicherungspflicht, Versicherungswerte, Prämien und Versicherungsleistungen kann Beschwerde beim
+Verwaltungsgericht erhoben werden.*
 1
 
 Art. 57*
@@ -1287,14 +1282,6 @@ Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die Verwal
 Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren und über
 die Gebäude- und die Schadenschätzungen.
 2
-
-48
-
-sGS 951.1.
-
-21
-
-873.1
 
 VII. Schlussbestimmungen
 Art. 58*
@@ -1316,6 +1303,13 @@ die Versicherung einbezogen werden;
 Die Regierung bestimmt den Sitz der Gebäudeversicherung und erlässt die übrigen zum Vollzuge dieses Gesetzes erforderlichen Vorschriften.*
 2
 
+48
+
+sGS 951.1.
+
+21
+
+873.1
 Die politischen Gemeinden können zur Mitwirkung beim Vollzug herangezogen
 werden.
 3
@@ -1330,7 +1324,7 @@ Aufhebung bisherigen Rechtes
 
 1
 
-Das Gesetz über die Gebäudeversicherung vom 22. Juni 192549 wird aufgehoben.
+Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925 49 wird aufgehoben.
 
 Art. 61
 
@@ -1352,21 +1346,6 @@ Vollzugsbeginn
 
 Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt. 53*
 
-49
-50
-51
-52
-53
-
-22
-
-bGS 4, 589.
-Überholt durch Vollzug.
-Überholt durch Vollzug.
-Überholt durch Vollzug.
-In Vollzug ab 1. Januar 1961.
-
-873.1
 Art. 65*
 
 Übergangsbestimmungen des IV. Nachtrags vom 17. November 201554
@@ -1378,17 +1357,27 @@ der Änderung durch diesen Erlass angewendet.
 1
 
 Bei Gebäuden, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses bereits bestehen oder über eine rechtskräftige Baubewilligung verfügen, kommt im Fall unterbliebener Schutzmassnahmen der gefährdungsabhängige Selbstbehalt nach Art.
-36ter dieses Erlasses nur zur Anwendung, wenn der Versicherte vor dem Schaden fall von der Gebäudeversicherung ausdrücklich auf den unzureichenden Schutz
+36ter dieses Erlasses nur zur Anwendung, wenn der Versicherte vor dem Schadenfall von der Gebäudeversicherung ausdrücklich auf den unzureichenden Schutz
 aufmerksam gemacht worden ist.*
 2
 
+49
+50
+51
+52
+53
 54
 55
 
+22
+
+bGS 4, 589.
+Überholt durch Vollzug.
+Überholt durch Vollzug.
+Überholt durch Vollzug.
+In Vollzug ab 1. Januar 1961.
 nGS 2016-020.
 sGS 873.1.
-
-23
 
 873.1
 
@@ -1429,8 +1418,7 @@ Art. 6
 Art. 6, Abs. 1
 Art. 6, Abs. 1
 Art. 7
-
-24
+Art. 7, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1468,6 +1456,7 @@ Artikeltitel geändert
 geändert
 geändert
 Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
 1, 467
@@ -1592,9 +1581,16 @@ keine Angabe
 01.06.2016
 keine Angabe
 
+31–133
+
+11.01.1996
+
+keine Angabe
+
+23
+
 873.1
 Bestimmung
-Art. 7, Abs. 1
 Art. 7, Abs. 1
 Art. 7, Abs. 1
 Art. 7, Abs. 1, a)
@@ -1636,9 +1632,12 @@ Art. 17, Abs. 1
 Art. 17, Abs. 1, 2bis.
 Art. 17, Abs. 2
 Art. 17, Abs. 2
+Art. 18, Abs. 1
+Art. 18, Abs. 2
+
+24
 
 Änderungstyp
-geändert
 geändert
 geändert
 eingefügt
@@ -1680,9 +1679,10 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 nGS-Fundstelle
-31–133
 2016-052
 2016-020
 2016-052
@@ -1702,7 +1702,6 @@ nGS-Fundstelle
 31–133
 
 Erlassdatum
-11.01.1996
 04.08.2015
 17.11.2015
 04.08.2015
@@ -1722,7 +1721,6 @@ Erlassdatum
 11.01.1996
 
 Vollzugsbeginn
-keine Angabe
 01.06.2016
 01.01.2016
 01.06.2016
@@ -1765,6 +1763,8 @@ keine Angabe
 2016-020
 11–137
 2016-020
+11–137
+11–137
 
 17.11.2015
 11.01.1996
@@ -1790,6 +1790,8 @@ keine Angabe
 17.11.2015
 03.12.1976
 17.11.2015
+03.12.1976
+03.12.1976
 
 01.01.2016
 keine Angabe
@@ -1815,13 +1817,11 @@ keine Angabe
 01.01.2016
 01.03.1977
 01.01.2016
-
-25
+01.03.1977
+01.03.1977
 
 873.1
 Bestimmung
-Art. 18, Abs. 1
-Art. 18, Abs. 2
 Art. 18, Abs. 2
 Art. 19, Abs. 1
 Art. 20
@@ -1858,14 +1858,14 @@ Art. 24ter, Abs. 2
 Art. 25
 Art. 26
 Art. 27
-
-26
+Art. 27
+Art. 27, Abs. 1
+Art. 27, Abs. 2
+Art. 28
 
 Änderungstyp
 geändert
 geändert
-geändert
-geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1900,24 +1900,22 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
-11–137
-11–137
 2016-020
 2016-020
 2016-020
 
 Erlassdatum
-03.12.1976
-03.12.1976
 17.11.2015
 17.11.2015
 17.11.2015
 
 Vollzugsbeginn
-01.03.1977
-01.03.1977
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2022,23 +2020,36 @@ keine Angabe
 11–137
 11–137
 31–133
+2016-020
 
 17.11.2015
 03.12.1976
 03.12.1976
 11.01.1996
+17.11.2015
 
 01.01.2016
 01.01.1979
 01.01.1979
 keine Angabe
+01.01.2016
+
+2016-020
+2016-020
+31–133
+
+17.11.2015
+17.11.2015
+11.01.1996
+
+01.01.2016
+01.01.2016
+keine Angabe
+
+25
 
 873.1
 Bestimmung
-Art. 27
-Art. 27, Abs. 1
-Art. 27, Abs. 2
-Art. 28
 Art. 29, Abs. 1
 Art. 29, Abs. 2
 Art. 29bis
@@ -2074,188 +2085,198 @@ Art. 35bis, Abs. 1
 Art. 36, Abs. 1
 Art. 36, Abs. 2
 Art. 36bis
-
-Änderungstyp
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-
-nGS-Fundstelle
-2016-020
-
-Erlassdatum Vollzugsbeginn
-17.11.2015
-01.01.2016
-
-2016-020
-2016-020
-31–133
-31–133
-11–137
-31–133
-2016-020
-11–137
-2016-020
-
-17.11.2015
-17.11.2015
-11.01.1996
-11.01.1996
-03.12.1976
-11.01.1996
-17.11.2015
-03.12.1976
-17.11.2015
-
-01.01.2016
-01.01.2016
-keine Angabe
-keine Angabe
-01.03.1977
-keine Angabe
-01.01.2016
-01.03.1977
-01.01.2016
-
-2016-020
-2016-020
-31–133
-2016-020
-2016-020
-2016-020
-11–137
-2016-020
-31–133
-2016-020
-31–133
-2016-020
-
-17.11.2015
-17.11.2015
-11.01.1996
-17.11.2015
-17.11.2015
-17.11.2015
-03.12.1976
-17.11.2015
-11.01.1996
-17.11.2015
-11.01.1996
-17.11.2015
-
-01.01.2016
-01.01.2016
-keine Angabe
-01.01.2016
-01.01.2016
-01.01.2016
-01.03.1977
-01.01.2016
-keine Angabe
-01.01.2016
-keine Angabe
-01.01.2016
-
-2016-020
-2016-020
-11–137
-31–133
-2016-020
-2016-020
-11–137
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-31–133
-2016-020
-2016-020
-31–133
-31–133
-
-17.11.2015
-17.11.2015
-03.12.1976
-11.01.1996
-17.11.2015
-17.11.2015
-03.12.1976
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-11.01.1996
-17.11.2015
-17.11.2015
-11.01.1996
-11.01.1996
-
-01.01.2016
-01.01.2016
-01.03.1977
-keine Angabe
-01.01.2016
-01.01.2016
-01.03.1977
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2016
-keine Angabe
-01.01.2016
-01.01.2016
-keine Angabe
-keine Angabe
-
-27
-
-873.1
-Bestimmung
 Art. 36bis
 Art. 36bis, Abs. 1
 Art. 36bis, Abs. 2
 Art. 36ter
 Art. 36quater
 Art. 36quater, Abs. 2
+
+26
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+31–133
+11–137
+31–133
+2016-020
+11–137
+2016-020
+
+Erlassdatum
+11.01.1996
+03.12.1976
+11.01.1996
+17.11.2015
+03.12.1976
+17.11.2015
+
+Vollzugsbeginn
+keine Angabe
+01.03.1977
+keine Angabe
+01.01.2016
+01.03.1977
+01.01.2016
+
+2016-020
+2016-020
+31–133
+2016-020
+2016-020
+2016-020
+11–137
+2016-020
+31–133
+2016-020
+31–133
+2016-020
+
+17.11.2015
+17.11.2015
+11.01.1996
+17.11.2015
+17.11.2015
+17.11.2015
+03.12.1976
+17.11.2015
+11.01.1996
+17.11.2015
+11.01.1996
+17.11.2015
+
+01.01.2016
+01.01.2016
+keine Angabe
+01.01.2016
+01.01.2016
+01.01.2016
+01.03.1977
+01.01.2016
+keine Angabe
+01.01.2016
+keine Angabe
+01.01.2016
+
+2016-020
+2016-020
+11–137
+31–133
+2016-020
+2016-020
+11–137
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+31–133
+2016-020
+2016-020
+31–133
+31–133
+2016-020
+
+17.11.2015
+17.11.2015
+03.12.1976
+11.01.1996
+17.11.2015
+17.11.2015
+03.12.1976
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+11.01.1996
+17.11.2015
+17.11.2015
+11.01.1996
+11.01.1996
+17.11.2015
+
+01.01.2016
+01.01.2016
+01.03.1977
+keine Angabe
+01.01.2016
+01.01.2016
+01.03.1977
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2016
+keine Angabe
+01.01.2016
+01.01.2016
+keine Angabe
+keine Angabe
+01.01.2016
+
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2017
+
+873.1
+Bestimmung
 Art. 37
 Art. 37, Abs. 2
 Art. 37bis
@@ -2290,16 +2311,16 @@ Art. 52, Abs. 1
 Art. 53
 Art. 53, Abs. 1
 Art. 53, Abs. 1, 1.
-
-28
+Art. 53, Abs. 1, 2.
+Art. 53, Abs. 2
+Art. 53, Abs. 2, a)
+Art. 53, Abs. 2, b)
+Art. 53, Abs. 2, c)
+Art. 53, Abs. 3
+Art. 53, Abs. 3, a)
+Art. 53, Abs. 3, b)
 
 Änderungstyp
-Artikeltitel geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
 geändert
 aufgehoben
 eingefügt
@@ -2334,19 +2355,16 @@ geändert
 Artikeltitel geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 nGS-Fundstelle
-2016-020
-
-Erlassdatum Vollzugsbeginn
-17.11.2015
-01.01.2016
-
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
 11–137
 2016-020
 11–137
@@ -2358,11 +2376,7 @@ Erlassdatum Vollzugsbeginn
 2016-020
 2016-020
 
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
+Erlassdatum
 03.12.1976
 17.11.2015
 03.12.1976
@@ -2374,11 +2388,7 @@ Erlassdatum Vollzugsbeginn
 17.11.2015
 17.11.2015
 
-01.01.2016
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
+Vollzugsbeginn
 01.03.1977
 01.01.2016
 01.03.1977
@@ -2461,29 +2471,50 @@ keine Angabe
 
 2016-020
 2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
 
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 17.11.2015
 17.11.2015
 
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+27
 
 873.1
 Bestimmung
-Art. 53, Abs. 1, 2.
-Art. 53, Abs. 2
-Art. 53, Abs. 2, a)
-Art. 53, Abs. 2, b)
-Art. 53, Abs. 2, c)
-Art. 53, Abs. 3
-Art. 53, Abs. 3, a)
-Art. 53, Abs. 3, b)
 Art. 53, Abs. 3, c)
 Art. 53, Abs. 3, d)
 Art. 53, Abs. 3, e)
 Art. 54
 Art. 55
+Art. 55
+Art. 55, Abs. 1
 Art. 56
+Art. 56, Abs. 1
 Art. 57
 Art. 58
 Art. 58, Abs. 1
@@ -2495,17 +2526,12 @@ Art. 65
 Art. 65, Abs. 2
 
 Änderungstyp
-aufgehoben
-geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
@@ -2523,17 +2549,29 @@ nGS-Fundstelle
 2016-020
 2016-020
 2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
 42–55
 42–55
+2017-032
+
+Erlassdatum
+17.11.2015
+17.11.2015
+17.11.2015
+23.01.2007
+23.01.2007
+31.01.2017
+
+Vollzugsbeginn
+01.01.2016
+01.01.2016
+01.01.2016
+keine Angabe
+keine Angabe
+01.06.2017
+
+2017-032
 35–64
+2017-032
 42–55
 35–64
 2016-020
@@ -2544,21 +2582,9 @@ nGS-Fundstelle
 2016-020
 2016-020
 
-Erlassdatum
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-23.01.2007
-23.01.2007
+31.01.2017
 09.11.2000
+31.01.2017
 23.01.2007
 09.11.2000
 17.11.2015
@@ -2569,21 +2595,9 @@ Erlassdatum
 17.11.2015
 17.11.2015
 
-Vollzugsbeginn
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
+01.06.2017
 keine Angabe
-keine Angabe
-keine Angabe
+01.06.2017
 keine Angabe
 keine Angabe
 01.01.2016
@@ -2610,12 +2624,22 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 1, 467
 5, 511
 5, 511
 7, 171
+11–137
+11–137
+11–137
+11–137
+11–137
 11–137
 11–137
 11–137
@@ -2645,6 +2669,13 @@ Erlassdatum
 03.12.1976
 03.12.1976
 03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+03.12.1976
+
+28
 
 Vollzugsbeginn
 01.01.1961
@@ -2660,6 +2691,11 @@ keine Angabe
 01.03.1977
 01.01.1979
 01.01.1979
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
+01.03.1977
 01.03.1977
 01.03.1977
 
@@ -2679,16 +2715,14 @@ Art. 25
 Art. 26
 Art. 29, Abs. 2
 Art. 30
-
-29
+Art. 31, Abs. 1, 3.
+Art. 32, Abs. 2
+Art. 33, Abs. 2
+Art. 37
+Art. 37bis
 
 873.1
 Erlassdatum
-03.12.1976
-03.12.1976
-03.12.1976
-03.12.1976
-03.12.1976
 03.12.1976
 03.12.1976
 11.01.1996
@@ -2701,11 +2735,6 @@ Erlassdatum
 Vollzugsbeginn
 01.03.1977
 01.03.1977
-01.03.1977
-01.03.1977
-01.03.1977
-01.03.1977
-01.03.1977
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2714,11 +2743,6 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 31, Abs. 1, 3.
-Art. 32, Abs. 2
-Art. 33, Abs. 2
-Art. 37
-Art. 37bis
 Art. 39
 Art. 42bis
 Art. 1bis
@@ -2767,7 +2791,19 @@ Art. 9
 11.01.1996
 11.01.1996
 11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+11.01.1996
+01.07.1999
+01.07.1999
 
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2817,16 +2853,15 @@ Art. 32, Abs. 2
 Art. 35bis
 Art. 36, Abs. 2
 Art. 36bis
-
-30
+Art. 37bis, Abs. 1
+Art. 48bis
+Art. 49
+Art. 64, Abs. 1
+Art. 42
+Art. 45
 
 Änderungstyp
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
 eingefügt
 eingefügt
 geändert
@@ -2862,15 +2897,16 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 11–137
 11–137
-11–137
-11–137
-11–137
-11–137
-11–137
 31–133
 31–133
 31–133
@@ -2905,15 +2941,17 @@ nGS-Fundstelle
 31–133
 31–133
 31–133
+31–133
+31–133
+31–133
+31–133
+35–15
+35–15
+
+29
 
 873.1
 Erlassdatum
-11.01.1996
-11.01.1996
-11.01.1996
-11.01.1996
-01.07.1999
-01.07.1999
 01.07.1999
 09.11.2000
 09.11.2000
@@ -2937,21 +2975,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.06.2016
 
 Bestimmung
-Art. 37bis, Abs. 1
-Art. 48bis
-Art. 49
-Art. 64, Abs. 1
-Art. 42
-Art. 45
 Art. 47
 Art. 4
 Art. 13
@@ -3013,6 +3039,13 @@ Art. 6
 04.08.2015
 04.08.2015
 04.08.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
 
 01.06.2016
 01.06.2016
@@ -3027,6 +3060,13 @@ Art. 6
 01.06.2016
 01.06.2016
 01.06.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 
 Art. 6, Abs. 1
 Art. 7, Abs. 1
@@ -3041,14 +3081,17 @@ Art. 7, Abs. 2
 Art. 7, Abs. 3
 Art. 8, Abs. 1
 Art. 8, Abs. 2
+Gliederungstitel 1.
+Art. 1, Abs. 1
+Art. 1bis, Abs. 1
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 2, Abs. 3
+Art. 2bis, Abs. 1
+
+30
 
 Änderungstyp
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3083,14 +3126,15 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
-31–133
-31–133
-31–133
-31–133
-35–15
-35–15
 35–15
 35–64
 35–64
@@ -3125,40 +3169,19 @@ nGS-Fundstelle
 2016-052
 2016-052
 2016-052
-
-31
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
 
 873.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-
-Vollzugsbeginn
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Bestimmung
-Gliederungstitel 1.
-Art. 1, Abs. 1
-Art. 1bis, Abs. 1
-Art. 2, Abs. 1
-Art. 2, Abs. 2
-Art. 2, Abs. 3
-Art. 2bis, Abs. 1
 Art. 3
-
 17.11.2015
 17.11.2015
 17.11.2015
@@ -3241,7 +3264,9 @@ Art. 20
 17.11.2015
 17.11.2015
 17.11.2015
+17.11.2015
 
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -3263,17 +3288,27 @@ Art. 21bis, Abs. 1, 2.
 Art. 21bis, Abs. 1, 3.
 Art. 21bis, Abs. 1, 4.
 Art. 22, Abs. 1
+Art. 23
 
-32
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Art. 23, Abs. 1
+Art. 23, Abs. 2
+Art. 23, Abs. 2, b)
+Art. 23, Abs. 2, bbis)
+Art. 24
 
 Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -3308,6 +3343,12 @@ geändert
 geändert
 geändert
 geändert
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
 2016-020
@@ -3350,37 +3391,14 @@ nGS-Fundstelle
 2016-020
 2016-020
 2016-020
-2016-020
+
+31
 
 873.1
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 17.11.2015
 01.01.2016
-
-Bestimmung
-Art. 23
-
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Art. 23, Abs. 1
-Art. 23, Abs. 2
-Art. 23, Abs. 2, b)
-Art. 23, Abs. 2, bbis)
-Art. 24
 Art. 24bis
-
 17.11.2015
 17.11.2015
 17.11.2015
@@ -3483,15 +3501,41 @@ Art. 35bis, Abs. 1
 Art. 36, Abs. 1
 Art. 36bis
 
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+
+01.01.2016
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2017
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+
+Art. 36bis, Abs. 1
+Art. 36bis, Abs. 2
+Art. 36ter
+Art. 36quater
+Art. 36quater, Abs. 2
+Art. 37, Abs. 2
+Art. 37bis, Abs. 1
+Art. 39, Abs. 1
+Art. 39, Abs. 2
+
+32
+
 Änderungstyp
 Artikeltitel geändert
 geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-Artikeltitel geändert
-geändert
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -3520,6 +3564,15 @@ eingefügt
 geändert
 geändert
 Artikeltitel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2016-020
@@ -3558,49 +3611,18 @@ nGS-Fundstelle
 2016-020
 2016-020
 2016-020
-
-33
+2016-020
+2016-020
+2016-020
 
 873.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
 17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-17.11.2015
-
-Vollzugsbeginn
 01.01.2016
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2017
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-
-Bestimmung
-Art. 36bis, Abs. 1
-Art. 36bis, Abs. 2
-Art. 36ter
-Art. 36quater
-Art. 36quater, Abs. 2
-Art. 37, Abs. 2
-Art. 37bis, Abs. 1
-Art. 39, Abs. 1
-Art. 39, Abs. 2
 Art. 39bis
+17.11.2015
+01.01.2016
 Art. 41
-
 17.11.2015
 17.11.2015
 17.11.2015
@@ -3664,6 +3686,10 @@ Art. 53
 17.11.2015
 17.11.2015
 17.11.2015
+17.11.2015
+17.11.2015
+17.11.2015
+31.01.2017
 
 01.01.2016
 01.01.2016
@@ -3680,6 +3706,10 @@ Art. 53
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
+01.01.2016
+01.01.2017
+01.06.2017
 
 Art. 53, Abs. 1
 Art. 53, Abs. 1, 1.
@@ -3696,119 +3726,98 @@ Art. 53, Abs. 3, d)
 Art. 53, Abs. 3, e)
 Art. 58, Abs. 1
 Art. 58, Abs. 1, 3.
-
-34
-
-Änderungstyp
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-
-nGS-Fundstelle
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-2016-020
-
-873.1
-Erlassdatum
-17.11.2015
-17.11.2015
-17.11.2015
-
-Vollzugsbeginn
-01.01.2016
-01.01.2016
-01.01.2017
-
-Bestimmung
 Art. 58, Abs. 2
 Art. 65
 Art. 65, Abs. 2
+Art. 55
+
+31.01.2017
+31.01.2017
+
+01.06.2017
+01.06.2017
+
+Art. 55, Abs. 1
+Art. 56, Abs. 1
 
 Änderungstyp
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2016-020
 2016-020
 2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2016-020
+2017-032
+2017-032
+2017-032
 
-35
+33
