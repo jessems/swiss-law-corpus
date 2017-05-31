@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.10"
 title: "Kantonsratsbeschluss über die Zahl der Richter"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/80189/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/80190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über die Zahl der Richter*
-vom 27. November 1990 (Stand 1. Juni 2008)
+vom 27. November 1990 (Stand 1. Juni 2017)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 14. August 19901 Kenntnis genommen und
@@ -94,16 +94,16 @@ Art. 5
 
 Verwaltungsgericht
 
-Dem Verwaltungsgericht gehören ausser dem Präsidenten an:67
-a) vier Richter;
-b) vier Ersatzrichter.
+Dem Verwaltungsgericht gehören an:6*
+a)* zwei hauptamtliche Richter;
+b)* sechs nebenamtliche Richter.
 1
 
 Art. 6
 
 Aufhebung bisherigen Rechts
 
-Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 19788 wird aufgehoben.
+Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 19787 wird aufgehoben.
 1
 
 Art. 7
@@ -118,12 +118,10 @@ b) übrige Bestimmungen ab 1. Juli 1991.
 5
 6
 7
-8
 
 2
 
 Art. 13 und 97 Bst. d GerG, sGS 941.1.
-Art. 18 und 97 Bst. e GerG, sGS 941.1.
 Art. 18 und 97 Bst. e GerG, sGS 941.1.
 nGS 13–97 (sGS 961.21).
 
@@ -136,12 +134,18 @@ Erlasstitel
 Art. 1
 Art. 2
 Art. 3
+Art. 5, Abs. 1
+Art. 5, Abs. 1, a)
+Art. 5, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
@@ -150,6 +154,9 @@ nGS-Fundstelle
 44–54
 38–55
 40–46
+2017-027
+2017-027
+2017-027
 
 Erlassdatum
 27.11.1990
@@ -157,6 +164,9 @@ Erlassdatum
 01.06.2008
 25.09.2002
 25.04.2005
+20.09.2016
+20.09.2016
+20.09.2016
 
 Vollzugsbeginn
 01.07.1990
@@ -164,10 +174,16 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2017
+01.06.2017
+01.06.2017
 
 Änderungstyp
 Grunderlass
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -178,6 +194,9 @@ nGS-Fundstelle
 39–50
 40–46
 44–54
+2017-027
+2017-027
+2017-027
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -186,6 +205,9 @@ Erlassdatum
 17.02.2004
 25.04.2005
 01.06.2008
+20.09.2016
+20.09.2016
+20.09.2016
 
 Vollzugsbeginn
 01.07.1990
@@ -193,6 +215,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2017
+01.06.2017
+01.06.2017
 
 Bestimmung
 Erlass
@@ -200,5 +225,8 @@ Art. 2
 Erlasstitel
 Art. 3
 Art. 1
+Art. 5, Abs. 1
+Art. 5, Abs. 1, a)
+Art. 5, Abs. 1, b)
 
 3
