@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.1/versions/1470/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/732.1/versions/2222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 12.06.1988 (Stand 01.01.2013)
+vom 12.06.1988 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -394,7 +394,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Einsprache gegen den Beitragsplan ist gesondert zu erheben. Sie richtet sich nach den Vorschriften über das Kostenverlegungsverfahren.
 
-<sup>3</sup> Über Einsprachen bei Kantonsstrassen entscheidet die Regierung, bei Gemeindestrassen die zuständige Gemeindebehörde.
+<sup>3</sup> Über Einsprachen bei Kantonsstrassen entscheidet das zuständige Departement, bei Gemeindestrassen die zuständige Gemeindebehörde.\*
 
 ###### Art. 46 b) ergänzende Vorschriften
 
@@ -1005,6 +1005,7 @@ nGS 39–62
 | Art. 41, Abs. 2, f) | eingefügt | 32–61 | 20.06.1997 | *keine Angabe* |
 | Art. 43 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 45 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
+| Art. 45, Abs. 3 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 50 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
 | Art. 53 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 54 | geändert | 39–45 | 08.01.2004 | *keine Angabe* |
@@ -1105,6 +1106,7 @@ nGS 39–62
 | 31.01.2012 | 01.01.2013 | Art. 109 | geändert | 47–142 |
 | 28.01.2014 | 01.01.2013 | Art. 70, Abs. 2, 1. | geändert | 2014-036 |
 | 28.01.2014 | 01.01.2013 | Art. 87, Abs. 2 | geändert | 2014-036 |
+| 31.01.2017 | 01.06.2017 | Art. 45, Abs. 3 | geändert | 2017-032 |
 
 [^1]: ABl 1986, 1585 und 1706.
 [^2]: Aufgehoben, nGS 25-61 (sGS 111.1).
