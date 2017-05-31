@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "140.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2165/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/140.1/versions/2370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 16.06.1994 (Stand 01.01.2017)
+vom 16.06.1994 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -335,7 +335,7 @@ als Gesetz:[^4]
 
 ###### Art. 25 Stellvertretendes Departement
 
-<sup>1</sup> Die Regierung bezeichnet für jedes Departement ein stellvertretendes Departement. Dieses handelt, wenn das zuständige Departement oder sein Vorsteher befangen erscheint.
+<sup>1</sup> Die Regierung bezeichnet für jedes Departement ein stellvertretendes Departement.\*
 
 ###### Art. 26 Weitere Dienststellen
 
@@ -898,7 +898,7 @@ als Gesetz:[^4]
 - b) Organisation und Zuständigkeit der Staatsverwaltung;
 - c) Planung und Steuerung der Staatstätigkeit;
 - d) …
-- e) Archivierung der Akten;
+- e) …
 - f) Finanzhaushalt, Rechnungsführung und Finanzkontrolle;
 - g) …
 
@@ -1005,6 +1005,7 @@ nGS 29–68
 | Art. 20 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 20, Abs. 2 | geändert | 2016-037 | 17.11.2015 | 01.06.2016 |
 | Art. 23, Abs. 1, b) | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 25, Abs. 1 | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 27 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 28 | geändert | 43–108 | 10.06.2008 | *keine Angabe* |
 | Art. 28, Abs. 1, d) | geändert | 2016-022 | 02.02.2016 | 01.01.2016 |
@@ -1311,6 +1312,7 @@ nGS 29–68
 | 28.06.2016 | 01.01.2017 | Art. 30, Abs. 2 | geändert | 2016-099 |
 | 28.06.2016 | 01.01.2017 | Art. 30, Abs. 3 | aufgehoben | 2016-099 |
 | 28.06.2016 | 01.01.2017 | Art. 30, Abs. 4 | eingefügt | 2016-099 |
+| 31.01.2017 | 01.06.2017 | Art. 25, Abs. 1 | geändert | 2017-032 |
 
 [^1]: ABl 1993, 758.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
