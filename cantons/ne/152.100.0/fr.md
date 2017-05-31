@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2015-10-19"
-source: "https://www.lexfind.ch/tolv/60457/fr"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/60459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-19 octobre 2015
+er
+1 juin 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -104,19 +105,19 @@ justice, de la
 sécurité et de la
 culture
 
-Art. 5 Le Département de la justice, de la sécurité et de la culture (DJSC)
-assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
-police, de la sécurité civile et militaire, de l'exécution des peines, des
-poursuites et faillites, de la culture et du sport, ainsi qu'en matière de services
-juridiques, de ressources humaines et de caisse de pensions.
+Art. 53) Le Département de la justice, de la sécurité et de la culture assume
+les tâches dévolues à l'Etat dans les domaines de la justice, de la police, de la
+sécurité civile et militaire, de l'exécution des peines, des poursuites et faillites,
+de la culture et du sport, ainsi qu'en matière de services juridiques, de
+ressources humaines, des institutions politiques et de caisse de pensions.
 
 Département de
-Art. 6 Le Département de l'éducation et de la famille (DEF) assume les
-l'éducation et de la tâches dévolues à l'Etat dans les domaines de l'éducation et de la formation,
+Art. 64) Le Département de l’éducation et de la famille (DEF) assume les
+l'éducation et de la tâches dévolues à l’Etat dans les domaines de l’éducation et de la formation,
 famille
 
-de la protection de l'adulte et de l'enfant, de l'accueil extrafamilial, ainsi qu'en
-matière de politique familiale et d'égalité.
+de la protection de l’adulte et de l’enfant, des institutions d’éducation
+spécialisée, ainsi qu'en matière de politique familiale et d'égalité.
 
 Département du
 développement
@@ -162,103 +163,111 @@ particuliers
 Art. 10 L'organisation de chaque département et de la chancellerie d'Etat fait
 l'objet de règlements particuliers.
 
+3)
+4)
+
+2
+
+er
+
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+er
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+
+152.100.0
 CHAPITRE 3
 Dispositions finales
 Abrogation du droit Art. 11
 en vigueur
 
-2
-
 Les actes du Conseil d'Etat suivants sont abrogés:
 
-152.100.0
 a) arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 25 mai 20053) (RSN 152.100.0);
+chancellerie d'Etat, du 25 mai 20055) (RSN 152.100.0);
 b) arrêté fixant provisoirement les attributions et l'organisation
-départements et de la chancellerie d'Etat, du 28 mai 20134);
+départements et de la chancellerie d'Etat, du 28 mai 20136);
 
 des
 
 c) arrêté portant adaptation provisoire de la réglementation cantonale à l'arrêté
 fixant provisoirement les attributions et l'organisation des départements et
-de la chancellerie d'Etat, du 28 mai 20135);
+de la chancellerie d'Etat, du 28 mai 20137);
 d) arrêté complémentaire portant adaptation provisoire de la réglementation
 cantonale à l'arrêté fixant provisoirement les attributions et l'organisation
-des départements et de la chancellerie d'Etat, du 17 juin 20136);
+des départements et de la chancellerie d'Etat, du 17 juin 20138);
 e) règlement d'organisation du Département de la justice, de la sécurité et des
-finances, du 20 février 20067) (RSN 152.100.01);
+finances, du 20 février 20069) (RSN 152.100.01);
 f) arrêté instituant le Département de la justice, de la sécurité et des finances
 comme autorité cantonale de surveillance du contrôle des habitants, du 25
-mai 20058) (RSN 152.100.010);
+mai 200510) (RSN 152.100.010);
 g) arrêté instituant le Département de la justice, de la sécurité et des finances
-comme autorité cantonale de surveillance de l'état civil, du 25 mai 20059)
+comme autorité cantonale de surveillance de l'état civil, du 25 mai 200511)
 (RSN 152.100.011);
 h) règlement d'organisation du Département de la santé et des affaires
-sociales, du 24 mars 201010) (RSN 152.100.02);
+sociales, du 24 mars 201012) (RSN 152.100.02);
 i) règlement d'organisation du Département de la gestion du territoire, du 8
-mars 200611) (RSN 152.100.03);
+mars 200613) (RSN 152.100.03);
 j) arrêté instituant le Département de la gestion du territoire comme autorité
 cantonale de surveillance en matière d'exécution de la législation fédérale
-sur le droit foncier rural, du 25 mai 200512) (RSN 152.100.030);
+sur le droit foncier rural, du 25 mai 200514) (RSN 152.100.030);
 k) arrêté instituant le Département de la gestion du territoire comme autorité
-cantonale de surveillance du registre foncier, du 25 mai 200513) (RSN
+cantonale de surveillance du registre foncier, du 25 mai 200515) (RSN
 152.100.031);
 l) règlement d'organisation du Département de l'économie, du 10 décembre
-200714) (RSN 152.100.04);
+200716) (RSN 152.100.04);
 m) arrêté instituant le Département de l'économie comme autorité cantonale
 inférieure de surveillance des offices des poursuites et des faillites, du 25
-mai 200515) (RSN 152.100.040);
-n) arrêté instituant le Département de l'économie comme autorité cantonale de
-surveillance du registre du commerce, du 25 mai 200516) (RSN
-152.100.041);
-3)
+mai 200517) (RSN 152.100.040);
+5)
 
 FO 2005 N° 40
 FO 2013 N° 22
-5)
-FO 2013 N° 22
-6)
-FO 2013 N° 25
 7)
-FO 2006 N° 15
+FO 2013 N° 22
 8)
-FO 2005 N° 40
+FO 2013 N° 25
 9)
-FO 2005 N° 40
+FO 2006 N° 15
 10)
-FO 2010 N° 12
+FO 2005 N° 40
 11)
-FO 2006 N° 19
+FO 2005 N° 40
 12)
-FO 2005 N° 40
+FO 2010 N° 12
 13)
-FO 2005 N° 40
+FO 2006 N° 19
 14)
-FO 2007 N° 96
+FO 2005 N° 40
 15)
 FO 2005 N° 40
 16)
-FO 2005 N° 40
-4)
+FO 2007 N° 96
+6)
 
 3
 
 152.100.0
+n) arrêté instituant le Département de l'économie comme autorité cantonale de
+surveillance du registre du commerce, du 25 mai 200518) (RSN
+152.100.041);
 o) règlement d'organisation du Département de l'éducation, de la culture et
-des sports, du 18 octobre 200617) (RSN 152.100.05);
-p) règlement d'organisation de la chancellerie d'Etat, du 14 février 2007 18)
+des sports, du 18 octobre 200619) (RSN 152.100.05);
+p) règlement d'organisation de la chancellerie d'Etat, du 14 février 2007 20)
 (RSN 152.100.06).
-Adaptation du droit Art. 12 1Le service juridique de l'Etat est chargé d'adapter, sans procédure
+Adaptation du droit Art. 12
 en vigueur
-formelle, les actes du Conseil d'Etat figurant au Recueil systématique de la
-
-législation neuchâteloise (RSN) à la nouvelle dénomination des départements
-et à leurs nouvelles attributions.
-Entrée en vigueur
-
-Art. 13
 
 1
+
+Entrée en vigueur
+
+1
+
+Le service juridique de l'Etat est chargé d'adapter, sans procédure
+formelle, les actes du Conseil d'Etat figurant au Recueil systématique de la
+législation neuchâteloise (RSN) à la nouvelle dénomination des départements
+et à leurs nouvelles attributions.
+Art. 13
 
 Le présent arrêté entre en vigueur le 1er août 2013.
 
@@ -268,12 +277,16 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 17)
+
+FO 2005 N° 40
+FO 2005 N° 40
+19)
+FO 2006 N° 80
+20)
+FO 2007 N° 14
 18)
 
 4
-
-FO 2006 N° 80
-FO 2007 N° 14
 
 152.100.0
 ANNEXE
@@ -304,7 +317,7 @@ Office du logement
 Service informatique de l'Entité neuchâteloise
 Service des communes
 
-Département de la justice, de la sécurité et de la culture (DJSC)19)
+Département de la justice, de la sécurité et de la culture (DJSC)21)
 Secrétariat général
 Service de la justice
 Secteur administration, contrôle et gestion, Secteur créances judiciaires, Secteur frais
@@ -315,21 +328,23 @@ Office d'application des peines et mesures
 Etablissement d'exécution des peines de Bellevue
 Etablissements pénitentiaires des Montagnes neuchâteloises
 Service de probation
-Service des institutions pour adultes et mineurs
+Service d’accompagnement et d’hébergement de l’adulte (SAHA)
 Service des poursuites et faillites
 Office des poursuites
 Office des faillites
 Police neuchâteloise
-Service de la sécurité civile et militaire
-19)
+21)
 
-Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat et A du 19
+Teneur selon A du 27 novembre 2013 (FO 2013 N° 48) avec effet immédiat, A du 19
 er
-novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre 2014
+novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre 2014 et A du 30 mai
+er
+2017 (FO 2017 N° 22) avec effet au 1 juin 2017
 
 5
 
 152.100.0
+Service de la sécurité civile et militaire
 Service de la culture
 Office du patrimoine et de l'archéologie
 Office des archives de l'Etat
@@ -337,10 +352,10 @@ Service des sports
 Service des ressources humaines
 Service juridique
 
-Département de l'éducation et de la famille (DEF)
+Département de l'éducation et de la famille (DEF)22)
 Secrétariat général
 Caisse de remplacement
-Centre d'accompagnement et de prévention pour les professionnels
+Centre d'accompagnement et de prévention pour les professionnels des
 établissements scolaires (CAPPES)
 Office de la politique familiale et de l'égalité
 Service de l'enseignement obligatoire
@@ -354,14 +369,13 @@ Office des hautes écoles et de la recherche
 Office de l'insertion des jeunes de moins de 30 ans en formation professionnelle
 Office cantonal de l'orientation scolaire et professionnelle
 Service de la protection de l'adulte et de la jeunesse
-Office de protection de l'enfant de Neuchâtel
-Office de protection de l'enfant de La Chaux-de-Fonds
-Office de protection de l'adulte de Neuchâtel
-Office de protection de l'adulte de La Chaux-de-Fonds
-Office de l'accueil extrafamilial
+Office de protection de l'enfant
+Office de protection de l'adulte
+Office des structures d'accueil extrafamilial et des institutions d’éducation spécialisée
+(OSAE)
 
 Département
-(DDTE)20)
+(DDTE)23)
 
 du
 
@@ -372,8 +386,6 @@ territorial
 et
 
 de
-
-des
 
 l'environnement
 
@@ -395,11 +407,14 @@ Office des paiements directs
 Office phytosanitaire
 Office des vins et des produits du terroir
 Station viticole et encavage de l'Etat
-
-20)
+22)
+23)
 
 6
 
+er
+
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
 Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
 (approbation par la Confédération en date du 30 décembre 2015)
 
@@ -407,19 +422,15 @@ Teneur selon A du 21 octobre 2015 (FO 2015 N° 42) avec effet au 19 octobre 2015
 Service de la consommation et des affaires vétérinaires
 Service de la géomatique et du registre foncier
 
-Département de l'économie et de l'action sociale (DEAS)
+Département de l'économie et de l'action sociale (DEAS) 24)
 Secrétariat général
 Office de conciliation en matière du travail
 Service de l'économie
 Office de promotion économique
 Office du registre du commerce
 Service de l'emploi
-Office de logistique des mesures du marché du travail
-Office des emplois temporaires
-Office régional de placement neuchâtelois
-Office de contrôle
-Office de l'inspection du travail
-Office juridique et de surveillance
+Office du marché du travail
+Office des relations et des conditions de travail
 Service des migrations
 Office du séjour et de l'établissement
 Office de la main-d'œuvre
@@ -437,5 +448,11 @@ Service de statistique
 Chancellerie d'Etat
 Office des relations extérieures et de la communication
 Service d'achat, de logistique et des imprimés
+
+24)
+
+er
+
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
 
 7
