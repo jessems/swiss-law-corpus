@@ -5,829 +5,586 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297"
 title: "Legge federale del 7 ottobre 1959 sul registro aeronautico"
 short: "LRA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20110101-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/1245_1301_1297/20170601/it/xml/fedlex-data-admin-ch-eli-cc-1960-1245_1301_1297-20170601-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sul registro aeronautico
-
 748.217.1
 
-del 7 ottobre 1959 (Stato 1° gennaio 2011)
+Legge federale <br>sul registro aeronautico
+
+del 7 ottobre 1959 (Stato 1° giugno 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto gli articoli 37ter e 64 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 13 marzo 1959,
+
+visto gli articoli 37<sup>ter</sup> e 64 della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 13 marzo 1959,
+
 decreta:
 
-Capo I. Applicazione
-Art. 1
-I. Aeromobili
-svizzeri
+# Capo I. Applicazione
 
-1 La presente legge è applicabile a tutti gli aeromobili svizzeri intavo-
+## I. Aeromobili svizzeri
 
-lati nel registro aeronautico.
-2 Gli aeromobili già iscritti nella matricola degli aeromobili sono inta-
+###### Art. 1
 
-volati, a domanda del proprietario, nel registro aeronautico.
-Art. 2
-II. Aeromobili
-stranieri
+<sup>1</sup> La presente legge è applicabile a tutti gli aeromobili svizzeri intavolati nel registro aeronautico.
 
-1 La presente legge è applicabile per analogia agli aeromobili stranieri,
+<sup>2</sup> Gli aeromobili già iscritti nella matricola degli aeromobili sono intavolati, a domanda del proprietario, nel registro aeronautico.
 
-tenuto conto degli accordi internazionali.
-2 Inoltre, l’esistenza e gli effetti dei diritti reali su un aeromobile stra-
+## II. Aeromobili stranieri
 
-niero sono retti dalla legge del luogo d’immatricolazione. Per la protezione di un diritto acquisito in buona fede, sono tuttavia applicabili le
-disposizioni del Codice civile svizzero2 sulle cose mobili, se l’aeromobile si trovava in Svizzera al momento della costituzione del diritto.
+###### Art. 2
 
-Capo II. Del registro aeronautico
-Art. 3
-I. Il registro
-aeronautico
+<sup>1</sup> La presente legge è applicabile per analogia agli aeromobili stranieri, tenuto conto degli accordi internazionali.
 
-L’ Ufficio federale dell’aviazione civile3 tiene un registro aeronautico
-per la determinazione dei diritti reali sugli aeromobili sottoposti alla
-presente legge.
+<sup>2</sup> Inoltre, l’esistenza e gli effetti dei diritti reali su un aeromobile straniero sono retti dalla legge del luogo d’immatricolazione. Per la protezione di un diritto acquisito in buona fede, sono tuttavia applicabili le disposizioni del Codice civile svizzero[^2] sulle cose mobili, se l’aeromobile si trovava in Svizzera al momento della costituzione del diritto.
 
-RU 1960 1297
-1
-[CS 1 3]
-2
-RS 210
-3
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
+# Capo II. Del registro aeronautico
 
-1
+## I. Il registro aeronautico
 
-748.217.1
+###### Art. 3
 
-Aviazione
+L’ Ufficio federale dell’aviazione civile[^3] tiene un registro aeronautico per la determinazione dei diritti reali sugli aeromobili sottoposti alla presente legge.
 
-Art. 4
-II. Contenuto
-1. Iscrizione
+## II. Contenuto
+
+### 1. Iscrizione
+
+###### Art. 4
 
 La proprietà e i diritti di pegno sugli aeromobili sono iscritti nel registro aeronautico.
-Art. 5
 
-2. Annotazione
+### 2. Annotazione
+
+###### Art. 5
 
 Nel registro aeronautico possono essere annotati:
-a.4 le restrizioni della facoltà di disporre in virtù di un ordine
-dell’autorità a garanzia di pretese contestate od esecutive e per
-effetto di un pignoramento;
-b.
 
-le iscrizioni provvisorie a sicurezza di asserti diritti reali o nei
-casi in cui sia ammessa per legge la completazione della prova;
+- a.[^4] le restrizioni della facoltà di disporre in virtù di un ordine dell’autorità a garanzia di pretese contestate od esecutive e per effetto di un pignoramento;
+- b. le iscrizioni provvisorie a sicurezza di asserti diritti reali o nei casi in cui sia ammessa per legge la completazione della prova;
+- c. il diritto del titolare di un pegno di profittare di un posto anteriore divenuto libero;
+- d. il diritto di utilizzare l’aeromobile ove ciò sia contemplato in un contratto di locazione o di noleggio di una durata di almeno sei mesi;
+- e.[^5] la separazione dalla massa e il diritto di pegno della Confederazione conformemente all’articolo 37 della legge del 17 giugno 2016[^6] sull’approvvigionamento del Paese.
 
-c.
+### 3. Menzioni
 
-il diritto del titolare di un pegno di profittare di un posto anteriore divenuto libero;
+###### Art. 6
 
-d.
+Gli accessori di un aeromobile sono, ove il proprietario lo chieda, menzionati nel registro aeronautico.
 
-il diritto di utilizzare l’aeromobile ove ciò sia contemplato in
-un contratto di locazione o di noleggio di una durata di almeno
-sei mesi.
+## III. Impianto e tenuta
 
-Art. 6
-3. Menzioni
+### 1. Generalità
 
-Gli accessori di un aeromobile sono, ove il proprietario lo chieda,
-menzionati nel registro aeronautico.
-Art. 7
+###### Art. 7
 
-III. Impianto e
-tenuta
-1. Generalità
+All’impianto e alla tenuta del registro aeronautico sono applicabili per analogia le disposizioni sul registro fondiario e il registro del naviglio svizzero, in quanto la presente legge o la sua ordinanza d’esecuzione del 2 settembre 1960[^7] non dispongano altrimenti.
 
-All’impianto e alla tenuta del registro aeronautico sono applicabili per
-analogia le disposizioni sul registro fondiario e il registro del naviglio
-svizzero, in quanto la presente legge o la sua ordinanza d’esecuzione
-del 2 settembre 19605 non dispongano altrimenti.
+### 2. Intavolazione
 
-2. Intavolazione
+###### Art. 8
 
-1 La notificazione per l’intavolazione di un aeromobile nel registro
+<sup>1</sup> La notificazione per l’intavolazione di un aeromobile nel registro aeronautico dev’essere presentata per iscritto.
 
-Art. 8
-aeronautico dev’essere presentata per iscritto.
-2 Presentata che sia la notificazione, l’Ufficio federale dell’aviazione
+<sup>2</sup> Presentata che sia la notificazione, l’Ufficio federale dell’aviazione civile diffida pubblicamente i terzi a presentare le loro eventuali opposizioni e a notificare i loro eventuali diritti.
 
-civile diffida pubblicamente i terzi a presentare le loro eventuali
-opposizioni e a notificare i loro eventuali diritti.
-3 Dopo l’intavolazione l’Ufficio federale dell’aviazione civile procede
+<sup>3</sup> Dopo l’intavolazione l’Ufficio federale dell’aviazione civile procede all’accertamento degli oneri.
 
-all’accertamento degli oneri.
+### 3. Radiazione
 
-4
-5
+#### a. Motivi
 
-2
+###### Art. 9
 
-Nuovo testo giusta il n. 21 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-RS 748.217.11
+Un aeromobile è radiato dal registro aeronautico se il proprietario, d’intesa con i titolari di diritti reali, ne domanda la cancellazione o, se tale radiazione deve aver luogo d’ufficio, in applicazione delle disposizioni esecutive della legge federale del 21 dicembre 1948[^8] sulla navigazione aerea.
 
-Registro aeronautico. LF
+#### b. Annotazione
 
-748.217.1
+###### Art. 10
 
-Art. 9
-3. Radiazione
-a. Motivi
+<sup>1</sup> Non appena constatata l’esistenza di un motivo di radiazone, l’Ufficio federale dell’aviazione civile ne fa l’annotazione nel registro aeronautico.
 
-Un aeromobile è radiato dal registro aeronautico se il proprietario,
-d’intesa con i titolari di diritti reali, ne domanda la cancellazione o, se
-tale radiazione deve aver luogo d’ufficio, in applicazione delle disposizioni esecutive della legge federale del 21 dicembre 19486 sulla
-navigazione aerea.
+<sup>2</sup> Il proprietario iscritto nel registro aeronautico non può disporre dell’aeromobile finché sussiste questa annotazione.
 
-b. Annotazione
+#### c. Termine d’attesa
 
-1 Non appena constatata l’esistenza di un motivo di radiazone, l’Uffi-
+###### Art. 11
 
-Art. 10
-cio federale dell’aviazione civile ne fa l’annotazione nel registro aeronautico.
-2 Il
+<sup>1</sup> Tre mesi dopo il ricevimento della domanda di cancellazione o dopo l’introduzione di un’eventuale procedura di opposizione, l’aeromobile è radiato dal registro, se nel frattempo non sono intervenuti un pignoramento o un’esecuzione in via di realizzazione del pegno.
 
-proprietario iscritto nel registro aeronautico non può disporre
-dell’aeromobile finché sussiste questa annotazione.
-Art. 11
+<sup>2</sup> La dichiarazione di un diritto di pegno legale interrompe il termine d’attesa che ricomincia coll’iscrizione.
 
-c. Termine
-d’attesa
+#### d. Effetti
 
-1 Tre mesi dopo il ricevimento della domanda di cancellazione o dopo
+###### Art. 12
 
-l’introduzione di un’eventuale procedura di opposizione, l’aeromobile
-è radiato dal registro, se nel frattempo non sono intervenuti un pignoramento o un’esecuzione in via di realizzazione del pegno.
-2 La dichiarazione di un diritto di pegno legale interrompe il termine
+<sup>1</sup> Dopo la radiazione, l’aeromobile è sottoposto alle disposizioni del Codice civile svizzero[^9] sulle cose mobili.
 
-d’attesa che ricomincia coll’iscrizione.
-Art. 12
-d. Effetti
+<sup>2</sup> Quando risulti che, al momento della radiazione, l’intavolazione era, in un altro Stato, già richiesta, le iscrizioni e le annotazioni fatte giusta la presente legge, restano valide durante tre mesi, tranne ove vigano, nel luogo della nuova immatricolazione, delle disposizioni contrarie.
 
-1 Dopo la radiazione, l’aeromobile è sottoposto alle disposizioni del
+## IV. Pubblicità
 
-Codice civile svizzero7 sulle cose mobili.
-2 Quando risulti che, al momento della radiazione, l’intavolazione era,
+###### Art. 13
 
-in un altro Stato, già richiesta, le iscrizioni e le annotazioni fatte giusta
-la presente legge, restano valide durante tre mesi, tranne ove vigano,
-nel luogo della nuova immatricolazione, delle disposizioni contrarie.
-Art. 13
-IV. Pubblicità
+<sup>1</sup> Il registro aeronautico è pubblico.
 
-1 Il registro aeronautico è pubblico.
-2 Chiunque può chiedere di prenderne conoscenza o di farsene rila-
+<sup>2</sup> Chiunque può chiedere di prenderne conoscenza o di farsene rilasciare estratti legalizzati.
 
-sciare estratti legalizzati.
-3 Nessuno può valersi dell’eccezione che ignorava un’iscrizione fatta
+<sup>3</sup> Nessuno può valersi dell’eccezione che ignorava un’iscrizione fatta nel registro aeronautico.
 
-nel registro aeronautico.
+## V. Effetti
 
-6
-7
+### 1. Effetti della mancata iscrizione
 
-RS 748.0
-RS 210
+###### Art. 14
 
-3
+Ove per la costituzione di un diritto reale sia prevista l’iscrizione nel registro aeronautico il diritto reale esiste solo in virtù dell’iscrizione medesima.
 
-748.217.1
+### 2. Effetti dell’iscrizione
 
-Aviazione
+#### a. In generale
 
-Art. 14
-V. Effetti
-1. Effetti della
-mancata
-iscrizione
+###### Art. 15
 
-Ove per la costituzione di un diritto reale sia prevista l’iscrizione nel
-registro aeronautico il diritto reale esiste solo in virtù dell’iscrizione
-medesima.
-Art. 15
+<sup>1</sup> I diritti reali nascono e prendono grado e data dall’iscrizione nel libro mastro.
 
-2. Effetti
-dell’iscrizione
-a. In generale
+<sup>2</sup> Il loro effetto risale al giorno dell’iscrizione nel giornale.
 
-1 I diritti reali nascono e prendono grado e data dall’iscrizione nel libro
+#### b. Nei confronti di terzi in buona fede
 
-mastro.
-2 Il loro effetto risale al giorno dell’iscrizione nel giornale.
+###### Art. 16
 
-Art. 16
-b. Nei confronti
-di terzi in buona
-fede
+<sup>1</sup> Chi, riferendosi in buona fede a un’iscrizione nel registro aeronautico, ha acquistato una proprietà o un diritto di pegno deve essere protetto nel suo acquisto.
 
-1 Chi, riferendosi in buona fede a un’iscrizione nel registro aeronau-
+<sup>2</sup> Se, tuttavia, un aeromobile è stato intavolato nonostante una intavolazione anteriore, quella protezione non può essere invocata contro il titolare in buona fede di un diritto reale la cui iscrizione sia fondata su detta intavolazione.
 
-tico, ha acquistato una proprietà o un diritto di pegno deve essere protetto nel suo acquisto.
-2 Se, tuttavia, un aeromobile è stato intavolato nonostante una intavo-
+## VI. …
 
-lazione anteriore, quella protezione non può essere invocata contro il
-titolare in buona fede di un diritto reale la cui iscrizione sia fondata su
-detta intavolazione.
-Art. 178
-VI. ...
+###### Art. 17[^10]
 
-Art. 18
-VII. Responsabilità
+## VII. Responsabilità
 
-La Confederazione è responsabile di tutti i danni risultanti dalla tenuta
-del registro aeronautico.
-Art. 19
+###### Art. 18
 
-VIII. Tasse
+La Confederazione è responsabile di tutti i danni risultanti dalla tenuta del registro aeronautico.
+
+## VIII. Tasse
+
+###### Art. 19
 
 L’Ufficio federale dell’aviazione civile riscuote delle tasse per le operazioni ufficiali implicite nella tenuta del registro aeronautico.
 
-Capo III. Diritti reali sugli aeromobili
-Art. 20
-A. Il diritto di
-proprietà
-I. Ampiezza
-1. Parti
-costitutive
+# Capo III. Diritti reali sugli aeromobili
 
-8
+## A. Il diritto di proprietà
 
-4
+### I. Ampiezza
+
+#### 1. Parti costitutive
+
+###### Art. 20
 
 Chi è proprietario di un aeromobile lo è di tutte le sue parti costitutive.
 
-Abrogato dal n. 83 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+#### 2. Accessori
 
-Registro aeronautico. LF
+###### Art. 21
 
-748.217.1
+<sup>1</sup> Ogni atto di disposizione su un aeromobile si estende, se non è fatta eccezione, anche ai suoi accessori.
 
-Art. 21
-2. Accessori
+<sup>2</sup> Sono accessori gli oggetti mobili che, secondo gli usi commerciali o per la volontà chiaramente manifesta del proprietario dell’aeromobile, sono adibiti all’esercizio del medesimo e, al momento dell’atto di disposizione, si trovano sull’aeromobile o ne sono appena stati separati, ma non sono ancora stati sostituiti né montati su un altro aeromobile.
 
-1 Ogni atto di disposizione su un aeromobile si estende, se non è fatta
+#### 3. Unità di propulsione
 
-eccezione, anche ai suoi accessori.
-2 Sono accessori gli oggetti mobili che, secondo gli usi commerciali
+###### Art. 22
 
-o per la volontà chiaramente manifesta del proprietario dell’aeromobile, sono adibiti all’esercizio del medesimo e, al momento dell’atto di
-disposizione, si trovano sull’aeromobile o ne sono appena stati separati, ma non sono ancora stati sostituiti né montati su un altro aeromobile.
-Art. 22
-3. Unità di
-propulsione
+<sup>1</sup> Le unità di propulsione espressamente designate e iscritte nel registro aeronautico con un aeromobile sono considerate parti costitutive anche se non vi sono effettivamente riunite.
 
-1 Le unità di propulsione espressamente designate e iscritte nel registro
+<sup>2</sup> Altre unità di propulsione possono essere considerate accessori.
 
-aeronautico con un aeromobile sono considerate parti costitutive anche
-se non vi sono effettivamente riunite.
-2 Altre unità di propulsione possono essere considerate accessori.
+### II. Acquisto
 
-Art. 23
-II. Acquisto
-1. Trasferimento
+#### 1. Trasferimento
 
-1 Per l’acquisto contrattuale di un aeromobile occorre l’iscrizione nel
+###### Art. 23
 
-registro aeronautico.
-2 Il contratto è valido soltanto nella forma scritta.
+<sup>1</sup> Per l’acquisto contrattuale di un aeromobile occorre l’iscrizione nel registro aeronautico.
 
-Art. 24
-2. Prescrizione
-acquisitiva
+<sup>2</sup> Il contratto è valido soltanto nella forma scritta.
 
-Ove taluno sia indebitamente iscritto nel registro aeronautico quale
-proprietario, la sua proprietà non può essergli contestata se egli ha
-posseduto l’aeromobile in buona fede, pacificamente e senza interruzione per cinque anni.
+#### 2. Prescrizione acquisitiva
 
-III. Perdita
+###### Art. 24
 
-1 La proprietà si estingue con la cancellazione dell’iscrizione e con la
+Ove taluno sia indebitamente iscritto nel registro aeronautico quale proprietario, la sua proprietà non può essergli contestata se egli ha posseduto l’aeromobile in buona fede, pacificamente e senza interruzione per cinque anni.
 
-Art. 25
-perdita totale dell’aeromobile.
-2 Sono riservate le disposizioni sulla radiazione e i casi d’acquisto non
+### III. Perdita
 
-registrati.
-Art. 26
-B. Ipoteca su
-aeromobili
-I. Scopo
+###### Art. 25
 
-1 Qualsiasi credito presente, futuro od anche solamente eventuale può
+<sup>1</sup> La proprietà si estingue con la cancellazione dell’iscrizione e con la perdita totale dell’aeromobile.
 
-essere garantito mediante ipoteca su aeromobile.
-2 L’ipoteca su aeromobile anche se costituita per garanzia di crediti di
+<sup>2</sup> Sono riservate le disposizioni sulla radiazione e i casi d’acquisto non registrati.
 
-importo indeterminato o variabile riceve un posto di pegno determinato con l’indicazione di un importo massimo stilato nella moneta nazionale.
+## B. Ipoteca su aeromobili
 
-5
+### I. Scopo
 
-748.217.1
+###### Art. 26
 
-Aviazione
+<sup>1</sup> Qualsiasi credito presente, futuro od anche solamente eventuale può essere garantito mediante ipoteca su aeromobile.
 
-Art. 27
-II. Ipoteca
-globale e
-obbligazioni di
-prestito
+<sup>2</sup> L’ipoteca su aeromobile anche se costituita per garanzia di crediti di importo indeterminato o variabile riceve un posto di pegno determinato con l’indicazione di un importo massimo stilato nella moneta nazionale.
 
-1 Un diritto di pegno può essere costituito, per il medesimo credito,
+### II. Ipoteca globale e obbligazioni di prestito
 
-sopra più aeromobili, se questi appartengono allo stesso proprietario
-o sono proprietà di più condebitori solidali.
-2 Le obbligazioni di prestito possono essere garantite con una ipoteca
+###### Art. 27
 
-su aeromobile per l’intero prestito.
-Art. 28
-III. Costituzione
+<sup>1</sup> Un diritto di pegno può essere costituito, per il medesimo credito, sopra più aeromobili, se questi appartengono allo stesso proprietario o sono proprietà di più condebitori solidali.
 
-1 Il diritto di pegno contrattuale è costituito con l’iscrizione al registro
+<sup>2</sup> Le obbligazioni di prestito possono essere garantite con una ipoteca su aeromobile per l’intero prestito.
 
-aeronautico.
-2 Il contratto è valido soltanto nella forma scritta.
+### III. Costituzione
 
-Art. 29
-IV. Estensione ai
-pezzi di ricambio
-1. Condizioni
+###### Art. 28
 
-Il pegno su un aeromobile può essere esteso ai pezzi di ricambio a
-condizione:
-a.
+<sup>1</sup> Il diritto di pegno contrattuale è costituito con l’iscrizione al registro aeronautico.
 
-che ne esista un deposito fisso in Svizzera o all’estero;
+<sup>2</sup> Il contratto è valido soltanto nella forma scritta.
 
-b.
+### IV. Estensione ai pezzi di ricambio
 
-che questo deposito abbia una sede propria;
+#### 1. Condizioni
 
-c.
+###### Art. 29
 
-che una scritta ben visibile avverta dell’esistenza del pegno,
-indicando il nome e l’indirizzo del creditore e l’iscrizione del
-pegno nel registro aeronautico.
+Il pegno su un aeromobile può essere esteso ai pezzi di ricambio a condizione:
 
-Art. 30
-2. Costituzione
+- a. che ne esista un deposito fisso in Svizzera o all’estero;
+- b. che questo deposito abbia una sede propria;
+- c. che una scritta ben visibile avverta dell’esistenza del pegno, indicando il nome e l’indirizzo del creditore e l’iscrizione del pegno nel registro aeronautico.
+
+#### 2. Costituzione
+
+###### Art. 30
 
 L’estensione del diritto di pegno può aver luogo successivamente.
-Art. 31
 
-3. Posto del
-pegno
+#### 3. Posto del pegno
 
-Il posto del pegno sui pezzi di ricambio è indipendente da quello del
-pegno sull’aeromobile.
+###### Art. 31
 
-4. Effetti
+Il posto del pegno sui pezzi di ricambio è indipendente da quello del pegno sull’aeromobile.
 
-1 Gli effetti del pegno sui pezzi di ricambio sono gli stessi di quelli del
+#### 4. Effetti
 
-Art. 32
-pegno sugli accessori dell’aeromobile.
-2 Il pegno sui pezzi di ricambio ha effetto soltanto in favore del credi-
+###### Art. 32
 
-tore pignoratizio, cui completa il pegno sull’aeromobile.
-Art. 33
-V. Estinzione
+<sup>1</sup> Gli effetti del pegno sui pezzi di ricambio sono gli stessi di quelli del pegno sugli accessori dell’aeromobile.
 
-1 Il pegno si estingue con la cancellazione dell’iscrizione, con la per-
+<sup>2</sup> Il pegno sui pezzi di ricambio ha effetto soltanto in favore del creditore pignoratizio, cui completa il pegno sull’aeromobile.
 
-dita totale dell’aeromobile e con la qua radiazione dal registro aeronautico.
+### V. Estinzione
 
-6
+###### Art. 33
 
-Registro aeronautico. LF
+<sup>1</sup> Il pegno si estingue con la cancellazione dell’iscrizione, con la perdita totale dell’aeromobile e con la qua radiazione dal registro aeronautico.
 
-748.217.1
+<sup>2</sup> In caso di perdita totale dell’aeromobile, il pegno può essere fatto valere ancora per sei mesi sui pezzi di ricambio, cui il pegno fu esteso, e sulle unità di propulsione che erano parte costitutiva dell’aeromobile e che ancora sussistano.
 
-2 In caso di perdita totale dell’aeromobile, il pegno può essere fatto
+### VI. Effetti
 
-valere ancora per sei mesi sui pezzi di ricambio, cui il pegno fu esteso,
-e sulle unità di propulsione che erano parte costitutiva dell’aeromobile
-e che ancora sussistano.
-Art. 34
-VI. Effetti
-1. Proprietà e
-indebitamento
-a. Purgazione e
-preavviso
+#### 1. Proprietà e indebitamento
 
-Il proprietario dell’aeromobile, che non è personalmente debitore
-pignoratizio, può riscattare il pegno alle stesse condizioni alle quali il
-debitore è autorizzato all’estinzione del debito; pagando il creditore, il
-proprietario è surrogato nei diritti del medesimo.
+##### a. Purgazione e preavviso
 
-b. Alienazione
+###### Art. 34
 
-1 Se l’acquirente di un aeromobile costituito in pegno assume il debito,
+Il proprietario dell’aeromobile, che non è personalmente debitore pignoratizio, può riscattare il pegno alle stesse condizioni alle quali il debitore è autorizzato all’estinzione del debito; pagando il creditore, il proprietario è surrogato nei diritti del medesimo.
 
-Art. 35
-l’Ufficio federale dell’aviazione civile ne avverte il creditore.
-2 Il primo debitore è liberato se il creditore non gli dichiara per iscritto
+##### b. Alienazione
 
-entro il termine di un anno di tenerlo obbligato.
-Art. 36
-2. Prescrizione
+###### Art. 35
+
+<sup>1</sup> Se l’acquirente di un aeromobile costituito in pegno assume il debito, l’Ufficio federale dell’aviazione civile ne avverte il creditore.
+
+<sup>2</sup> Il primo debitore è liberato se il creditore non gli dichiara per iscritto entro il termine di un anno di tenerlo obbligato.
+
+#### 2. Prescrizione
+
+###### Art. 36
 
 I crediti garantiti da un pegno iscritto non sono soggetti a prescrizione.
 
-3. Diritto del
-creditore
-a. Estensione
+#### 3. Diritto del creditore
 
-1 Il pegno grava sull’aeromobile con le sue parti costitutive e i suoi
+##### a. Estensione
 
-Art. 37
-accessori.
-2 Sono eccettuati gli accessori che non appartengono al proprietario
+###### Art. 37
 
-dell’aeromobile.
-Art. 38
-b. Modificazioni
+<sup>1</sup> Il pegno grava sull’aeromobile con le sue parti costitutive e i suoi accessori.
 
-1 Il proprietario ha il diritto, senza che debba avere il consenso del
+<sup>2</sup> Sono eccettuati gli accessori che non appartengono al proprietario dell’aeromobile.
 
-creditore pignoratizio, di modificare l’aeromobile e i suoi accessori e
-di sostituire delle unità di propulsione iscritte nel registro aeronautico a
-condizione che il valore del pegno non ne sia manifestamente diminuito.
-2 Il proprietario dell’aeromobile costituito in pegno non può rinunciare
-validamente a questo diritto.
+##### b. Modificazioni
 
-Art. 39
-4. Diritto di
-pegno sussidiario
-a. In generale
+###### Art. 38
 
-Il creditore pignoratizio possiede un diritto di pegno legale sulle pretese che il proprietario può far valere in seguito a confisca durevole,
-deterioramento, distruzione od ogni altra perdita dell’aeromobile costituito in pegno.
+<sup>1</sup> Il proprietario ha il diritto, senza che debba avere il consenso del creditore pignoratizio, di modificare l’aeromobile e i suoi accessori e di sostituire delle unità di propulsione iscritte nel registro aeronautico a condizione che il valore del pegno non ne sia manifestamente diminuito.
 
-7
+<sup>2</sup> Il proprietario dell’aeromobile costituito in pegno non può rinunciare validamente a questo diritto.
 
-748.217.1
+#### 4. Diritto di pegno sussidiario
 
-Aviazione
+##### a. In generale
 
-Art. 40
-b. Autoassicurazione
+###### Art. 39
 
-1 Quando
+Il creditore pignoratizio possiede un diritto di pegno legale sulle pretese che il proprietario può far valere in seguito a confisca durevole, deterioramento, distruzione od ogni altra perdita dell’aeromobile costituito in pegno.
 
-un aeromobile costituito in pegno è confiscato in modo
-durevole, deteriorato, distrutto o altrimenti perso ma il suo proprietario
-aveva costituito, in previsione di tali danni, una riserva patrimoniale, il
-creditore pignoratizio acquista, in seguito alla confisca, al deterioramento, alla distruzione o a qualsiasi altra perdita dell’aeromobile, un
-diritto legale di pegno su questa riserva.
+##### b. Autoassicurazione
 
-2 L’estensione del pegno dipende dal grado dell’ipoteca sull’aeromo-
+###### Art. 40
 
-bile, dall’importanza del danno e dall’ammontare del credito.
-3 Il grado di questo pegno nei confronti dei pegni sussidiari risultanti
+<sup>1</sup> Quando un aeromobile costituito in pegno è confiscato in modo durevole, deteriorato, distrutto o altrimenti perso ma il suo proprietario aveva costituito, in previsione di tali danni, una riserva patrimoniale, il creditore pignoratizio acquista, in seguito alla confisca, al deterioramento, alla distruzione o a qualsiasi altra perdita dell’aeromobile, un diritto legale di pegno su questa riserva.
 
-da altri danni è determinato dal momento in cui succede il danno.
-Art. 41
-c. Purgazione
+<sup>2</sup> L’estensione del pegno dipende dal grado dell’ipoteca sull’aeromobile, dall’importanza del danno e dall’ammontare del credito.
 
-I beni gravati di un diritto di pegno sussidiario devono essere rimessi,
-mediante adeguate garanzie, al proprietario che ne ha bisogno per
-riparare o sostituire l’aeromobile.
+<sup>3</sup> Il grado di questo pegno nei confronti dei pegni sussidiari risultanti da altri danni è determinato dal momento in cui succede il danno.
 
-VII. Provvedimenti conservativi
-1. In caso di
-deprezzamento
-a. Misure di
-difesa
+##### c. Purgazione
 
-1 Se il proprietario, o l’esercente, di un aeromobile costituito in pegno
+###### Art. 41
 
-Art. 42
-ne diminuisce il valore, o quello dei beni che potrebbero essere gravati
-di un diritto di pegno sussidiario, il creditore può fargli interdire dal
-giudice ogni atto pregiudizievole.
-2 Il creditore può farsi autorizzare dal giudice a prendere egli medesi-
+I beni gravati di un diritto di pegno sussidiario devono essere rimessi, mediante adeguate garanzie, al proprietario che ne ha bisogno per riparare o sostituire l’aeromobile.
 
-mo le misure opportune e, se c’è pericolo nel ritardo, può agire anche
-senza autorizzazione; egli può pretendere dal proprietario il rimborso
-delle spese.
-Art. 43
-b. Garanzia,
-ripristino,
-pagamento di
-acconti
+### VII. Provvedimenti conservativi
 
-1 Verificatosi il deprezzamento dell’aeromobile, il creditore, se non è
+#### 1. In caso di deprezzamento
 
-coperto da un diritto di pegno sussidiario, può esigere che il debitore
-fornisca garanzia per i suoi diritti o ristabilisca lo stato anteriore.
-2 Egli può chiedere le garanzie anche in caso di pericolo di deprezza-
+##### a. Misure di difesa
 
-mento.
-3 Non ottemperando il debitore alla richiesta entro il termine fissato dal
+###### Art. 42
 
-giudice, il creditore può pretendere il pagamento di una parte del
-credito sufficiente a garantirlo.
-Art. 44
-2. In caso di
-radiazione
+<sup>1</sup> Se il proprietario, o l’esercente, di un aeromobile costituito in pegno ne diminuisce il valore, o quello dei beni che potrebbero essere gravati di un diritto di pegno sussidiario, il creditore può fargli interdire dal giudice ogni atto pregiudizievole.
 
-8
+<sup>2</sup> Il creditore può farsi autorizzare dal giudice a prendere egli medesimo le misure opportune e, se c’è pericolo nel ritardo, può agire anche senza autorizzazione; egli può pretendere dal proprietario il rimborso delle spese.
 
-Se nel registro aeronautico è annotato un motivo di radiazione di un
-aeromobile costituito in pegno, il creditore può esigere il rimborso del
-debito.
+##### b. Garanzia, ripristino, pagamento di acconti
 
-Registro aeronautico. LF
+###### Art. 43
 
-748.217.1
+<sup>1</sup> Verificatosi il deprezzamento dell’aeromobile, il creditore, se non è coperto da un diritto di pegno sussidiario, può esigere che il debitore fornisca garanzia per i suoi diritti o ristabilisca lo stato anteriore.
 
-Art. 45
-VIII. Garanzia
-pignoratizia
-1. Estensione
-della garanzia
+<sup>2</sup> Egli può chiedere le garanzie anche in caso di pericolo di deprezzamento.
 
-Il pegno garantisce il creditore per il credito capitale, per le spese di
-esecuzione e per tre interessi annuali scaduti all’epoca della dichiarazione di fallimento o della domanda di realizzazione come anche per
-gli interessi maturati dall’ultima scadenza.
-Art. 46
+<sup>3</sup> Non ottemperando il debitore alla richiesta entro il termine fissato dal giudice, il creditore può pretendere il pagamento di una parte del credito sufficiente a garantirlo.
 
-2. Modo di
-realizzazione
+#### 2. In caso di radiazione
 
-Se il debitore non soddisfa i suoi obblighi, il creditore ha il diritto di
-pagarsi, mediante esecuzione forzata, sul prezzo di vendita dell’aeromobile.
-Art. 47
+###### Art. 44
 
-C. Diritti di
-pegno legali
-I. Condizioni
+Se nel registro aeronautico è annotato un motivo di radiazione di un aeromobile costituito in pegno, il creditore può esigere il rimborso del debito.
 
-Un diritto di pegno legale su un determinato aeromobile può essere
-iscritto per garantire:
-a.
+### VIII. Garanzia pignoratizia
 
-i crediti derivanti dall’assistenza o dal ricupero dell’aeromobile;
+#### 1. Estensione della garanzia
 
-b.
+###### Art. 45
 
-i crediti derivanti da spese straordinarie indispensabili per conservare l’aeromobile o far valere dei diritti contro i terzi obbligati a pagare delle indennità in caso di confisca durevole, deterioramento, distruzione o altra perdita dell’aeromobile.
+Il pegno garantisce il creditore per il credito capitale, per le spese di esecuzione e per tre interessi annuali scaduti all’epoca della dichiarazione di fallimento o della domanda di realizzazione come anche per gli interessi maturati dall’ultima scadenza.
 
-Art. 48
-II. Costituzione
-e effetti
-1. Iscrizione nel
-registro degli
-aeromobili
+#### 2. Modo di realizzazione
 
-Il diritto di pegno legale si estingue se, nei tre mesi seguenti la nascita
-del suo diritto, il beneficiario:
-a.
+###### Art. 46
 
-non trasmette all’Ufficio federale dell’aviazione civile un riconoscimento del debito e del pegno firmato dal debitore e dal
-proprietario o non ha intentato un’azione;
+Se il debitore non soddisfa i suoi obblighi, il creditore ha il diritto di pagarsi, mediante esecuzione forzata, sul prezzo di vendita dell’aeromobile.
 
-b.
+## C. Diritti di pegno legali
 
-non dichiara il diritto di pegno per la sua iscrizione nel registro
-aeronautico.
+### I. Condizioni
 
-Art. 49
-2. Grado
+###### Art. 47
 
-1 I diritti di pegno legali sono privilegiati nei confronti di tutti gli altri
+Un diritto di pegno legale su un determinato aeromobile può essere iscritto per garantire:
 
-diritti reali costituiti prima che essi siano stati notificati.
-2 I diritti di pegno legali prendono grado tra loro inversamente all’or-
+- a. i crediti derivanti dall’assistenza o dal ricupero dell’aeromobile;
+- b. i crediti derivanti da spese straordinarie indispensabili per conservare l’aeromobile o far valere dei diritti contro i terzi obbligati a pagare delle indennità in caso di confisca durevole, deterioramento, distruzione o altra perdita dell’aeromobile.
 
-dine cronologico degli avvenimenti che li hanno fatti nascere; ricevono
-lo stesso grado se i crediti che li hanno fondati derivano dallo stesso
-avvenimento.
+### II. Costituzione e effetti
 
-9
+#### 1. Iscrizione nel registro degli aeromobili
 
-748.217.1
+###### Art. 48
 
-Aviazione
+Il diritto di pegno legale si estingue se, nei tre mesi seguenti la nascita del suo diritto, il beneficiario:
 
-Art. 50
-3. Effetti
+- a. non trasmette all’Ufficio federale dell’aviazione civile un riconoscimento del debito e del pegno firmato dal debitore e dal proprietario o non ha intentato un’azione;
+- b. non dichiara il diritto di pegno per la sua iscrizione nel registro aeronautico.
 
-1 Gli effetti dei diritti di pegno legali sono gli stessi di quelli dell’ipo-
+#### 2. Grado
 
-teca su aeromobili.
-2 Il titolare di un diritto di pegno legale non ha nessun diritto di pegno
+###### Art. 49
 
-sussidiario in caso di confisca, deterioramento, distruzione o altra perdita dell’aeromobile.
-Art. 51
-D. Esclusione di
-altre garanzie
+<sup>1</sup> I diritti di pegno legali sono privilegiati nei confronti di tutti gli altri diritti reali costituiti prima che essi siano stati notificati.
 
-Su aeromobili e depositi di pezzi di ricambio non possono essere costituiti diritti di ritenzione, pegni manuali e diritti di pegno legali diversi
-da quelli previsti dalla presente legge.
+<sup>2</sup> I diritti di pegno legali prendono grado tra loro inversamente all’ordine cronologico degli avvenimenti che li hanno fatti nascere; ricevono lo stesso grado se i crediti che li hanno fondati derivano dallo stesso avvenimento.
 
-Capo IV. Esecuzione forzata su aeromobili
-Art. 52
-I. In generale
+#### 3. Effetti
 
-L’esecuzione forzata su aeromobili avviene secondo le regole
-dell’esecuzione forzata sugli immobili, sempreché non sia disposto
-altrimenti dalla presente legge o dall’ordinanza d’esecuzione del 2
-settembre 19609.
-Art. 53
+###### Art. 50
 
-II. Competenza
-1. Aeromobili
-svizzeri
+<sup>1</sup> Gli effetti dei diritti di pegno legali sono gli stessi di quelli dell’ipoteca su aeromobili.
 
-Per la realizzazione del pegno costituito su un aeromobile svizzero o
-un deposito di pezzi di ricambio, è competente l’Ufficio di esecuzione
-del luogo indicato nel registro aeronautico come domicilio del proprietario.
-Art. 54
+<sup>2</sup> Il titolare di un diritto di pegno legale non ha nessun diritto di pegno sussidiario in caso di confisca, deterioramento, distruzione o altra perdita dell’aeromobile.
 
-2. Aeromobili
-stranieri
+## D. Esclusione di altre garanzie
 
-L’Ufficio svizzero d’esecuzione nel cui circondario si trovano l’aeromobile o il deposito di pezzi di ricambio è competente per l’esecuzione mediante realizzazione del pegno, ove questo sia costituito su un
-aeromobile straniero o un deposito di pezzi di ricambio di aziende
-straniere.
-Art. 55
+###### Art. 51
 
-III. Procedura
-1. Esecuzione,
-pignoramento,
-amministrazione
-a. Termine
+Su aeromobili e depositi di pezzi di ricambio non possono essere costituiti diritti di ritenzione, pegni manuali e diritti di pegno legali diversi da quelli previsti dalla presente legge.
 
-9
+# Capo IV. Esecuzione forzata su aeromobili
 
-10
+## I. In generale
 
-Nell’esecuzione per la realizzazione del pegno il termine di pagamento
-da assegnarsi al debitore è di un mese.
+###### Art. 52
 
-RS 748.217.11
+L’esecuzione forzata su aeromobili avviene secondo le regole dell’esecuzione forzata sugli immobili, sempreché non sia disposto altrimenti dalla presente legge o dall’ordinanza d’esecuzione del 2 settembre 1960[^11].
 
-Registro aeronautico. LF
+## II. Competenza
 
-748.217.1
+### 1. Aeromobili svizzeri
 
-Art. 56
-b. Amministrazione
+###### Art. 53
 
-1 Nell’esecuzione per la realizzazione del pegno, l’Ufficio di esecu-
+Per la realizzazione del pegno costituito su un aeromobile svizzero o un deposito di pezzi di ricambio, è competente l’Ufficio di esecuzione del luogo indicato nel registro aeronautico come domicilio del proprietario.
 
-zione è incaricato dell’amministrazione del pegno non appena sia stato
-notificato il precetto esecutivo, a meno che il creditore vi rinunci.
-2 La stessa regola è applicabile dopo il pignoramento dell’aeromobile.
-3 L’aeromobile e il deposito dei pezzi di ricambio possono essere dati
+### 2. Aeromobili stranieri
 
-in custodia all’autorità o a terzi.
-Art. 57
-2. Realizzazione
-a. Domanda di
-vendita
+###### Art. 54
 
-1 La vendita del pegno può essere richiesta, al più presto, un mese e, al
+L’Ufficio svizzero d’esecuzione nel cui circondario si trovano l’aeromobile o il deposito di pezzi di ricambio è competente per l’esecuzione mediante realizzazione del pegno, ove questo sia costituito su un aeromobile straniero o un deposito di pezzi di ricambio di aziende straniere.
 
-più tardi, un anno dopo il pignoramento.
-2 Nell’esecuzione per la realizzazione del pegno, i termini cominciano
+## III. Procedura
 
-a decorrere dalla notificazione del precetto esecutivo.
-Art. 58
-b. Modo
+### 1. Esecuzione, pignoramento, amministrazione
 
-1 La vendita all’incanto ha luogo nel corso del terzo mese dopo la
+#### a. Termine
 
-domanda di vendita.
-2 Ove tutti gli interessati lo chiedano, l’incanto può essere sostituito da
+###### Art. 55
 
-una vendita volontaria.
-Art. 59
-c. Condizioni
-dell’incanto
+Nell’esecuzione per la realizzazione del pegno il termine di pagamento da assegnarsi al debitore è di un mese.
 
-1 Le condizioni dell’incanto restano deposte, almeno per un mese pri-
+#### b. Amministrazione
 
-ma del medesimo, all’Ufficio d’esecuzione, dove tutti possono prenderne conoscenza.
-2 Esse devono indicare in particolare:
+###### Art. 56
 
-a.
+<sup>1</sup> Nell’esecuzione per la realizzazione del pegno, l’Ufficio di esecuzione è incaricato dell’amministrazione del pegno non appena sia stato notificato il precetto esecutivo, a meno che il creditore vi rinunci.
 
-che l’aeromobile sarà aggiudicato all’aggiudicatario franco di
-tutti gli oneri che non sono poziori al credito del creditore
-istante;
+<sup>2</sup> La stessa regola è applicabile dopo il pignoramento dell’aeromobile.
 
-b.
+<sup>3</sup> L’aeromobile e il deposito dei pezzi di ricambio possono essere dati in custodia all’autorità o a terzi.
 
-che l’aggiudicatario deve assumere gli oneri poziori al credito
-del creditore istante, ad eccezione dei crediti ipotecari, i quali,
-in mancanza di intesa contraria tra gli interessati, devono essere pagati subito sul prodotto della vendita, anche se il debito
-non è esigibile.
+### 2. Realizzazione
 
-Art. 60
-d. Ricorso
+#### a. Domanda di vendita
 
-1 L’acquisto
+###### Art. 57
 
-della proprietà da parte dell’aggiudicatario può essere
-impugnato soltanto mediante ricorso per annullamento dell’aggiudicazione.
+<sup>1</sup> La vendita del pegno può essere richiesta, al più presto, un mese e, al più tardi, un anno dopo il pignoramento.
 
-2 Il termine di ricorso è di trenta giorni; per gli aeromobili stranieri,
+<sup>2</sup> Nell’esecuzione per la realizzazione del pegno, i termini cominciano a decorrere dalla notificazione del precetto esecutivo.
 
-sono riservati eventuali termini più lunghi imposti dagli accordi internazionali.
-11
+#### b. Modo
 
-748.217.1
+###### Art. 58
 
-Aviazione
+<sup>1</sup> La vendita all’incanto ha luogo nel corso del terzo mese dopo la domanda di vendita.
 
-Capo V. Disposizioni penali10
-Art. 61 e 6211
-I. ...
+<sup>2</sup> Ove tutti gli interessati lo chiedano, l’incanto può essere sostituito da una vendita volontaria.
 
-Art. 63
-II. Disposizioni
-penali e giurisdizione penale
+#### c. Condizioni dell’incanto
 
-1. Contravvenzione
-Chiunque contravviene al dovere imposto dall’ordinanza di esecuzione
-del 2 settembre 196012 della presente legge di fare una dichiarazione
-all’Ufficio federale dell’aviazione civile,
-chiunque, al momento dell’intavolazione di un aeromobile, o delle
-relative iscrizioni, nel registro aeronautico, dichiara in modo inesatto o
-sottace all’Ufficio federale dell’aviazione civile fatti essenziali,
+###### Art. 59
+
+<sup>1</sup> Le condizioni dell’incanto restano deposte, almeno per un mese prima del medesimo, all’Ufficio d’esecuzione, dove tutti possono prenderne conoscenza.
+
+<sup>2</sup>
+
+Esse devono indicare in particolare:
+
+- a. che l’aeromobile sarà aggiudicato all’aggiudicatario franco di tutti gli oneri che non sono poziori al credito del creditore istante;
+- b. che l’aggiudicatario deve assumere gli oneri poziori al credito del creditore istante, ad eccezione dei crediti ipotecari, i quali, in mancanza di intesa contraria tra gli interessati, devono essere pagati subito sul prodotto della vendita, anche se il debito non è esigibile.
+
+#### d. Ricorso
+
+###### Art. 60
+
+<sup>1</sup> L’acquisto della proprietà da parte dell’aggiudicatario può essere impugnato soltanto mediante ricorso per annullamento dell’aggiudicazione.
+
+<sup>2</sup> Il termine di ricorso è di trenta giorni; per gli aeromobili stranieri, sono riservati eventuali termini più lunghi imposti dagli accordi internazionali.
+
+# Capo V. Disposizioni penali[^12]
+
+## I. …
+
+###### Art. 61 e 62[^13]
+
+## II. Disposizioni penali e giurisdizione penale
+
+### 1. Contravvenzione
+
+###### Art. 63
+
+Chiunque contravviene al dovere imposto dall’ordinanza di esecuzione del 2 settembre 1960[^14] della presente legge di fare una dichiarazione all’Ufficio federale dell’aviazione civile,
+
+chiunque, al momento dell’intavolazione di un aeromobile, o delle relative iscrizioni, nel registro aeronautico, dichiara in modo inesatto o sottace all’Ufficio federale dell’aviazione civile fatti essenziali,
+
 chiunque, indebitamente, rende irriconoscibile, toglie o sposta l’iscrizione apposta su un deposito di pezzi di ricambio costituiti in pegno,
-è punito con la multa.13
-Art. 6414
 
-2. ...
+è punito con la multa.[^15]
 
-Art. 6515
-3. Diritto penale
-amministrativo;
-competenza
+### 2. …
 
-10
-11
-12
-13
-14
-15
-16
+###### Art. 64[^16]
 
-12
+### 3. Diritto penale amministrativo; competenza
 
-La legge federale del 22 marzo 197416 sul diritto penale amministrativo è applicabile. L’autorità amministrativa incaricata del procedimento
-e del giudizio a tenore di quella legge è l’Ufficio federale
-dell’aviazione civile.
+###### Art. 65[^17]
 
-Nuovo testo giusta il n. II 26 dell'all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogati dal n. II 26 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-RS 748.217.11
-Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
-in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-Abrogato dal n. 16 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-Nuovo testo giusta il n. 16 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
+La legge federale del 22 marzo 1974[^18] sul diritto penale amministrativo è applicabile. L’autorità amministrativa incaricata del procedimento e del giudizio a tenore di quella legge è l’Ufficio federale dell’aviazione civile.
 
-Registro aeronautico. LF
+# Capo VI. Disposizione finale
 
-748.217.1
+## Entrata in vigore, esecuzione
 
-Capo VI. Disposizione finale
-Art. 66
-Entrata in vigore, 1 Il Consiglio federale stabilisce la data d’entrata in vigore della preesecuzione
+###### Art. 66
 
-sente legge.
+<sup>1</sup> Il Consiglio federale stabilisce la data d’entrata in vigore della presente legge.
 
-2 Esso è incaricato di eseguirla.
+<sup>2</sup> Esso è incaricato di eseguirla.
 
-Data dell’entrata in vigore: 1° gennaio 196117
+Data dell’entrata in vigore: 1° gennaio 1961[^19]
 
-17
-
-DCF del 2 set. 1960
-
-13
-
-748.217.1
-
-14
-
-Aviazione
+[^1]: [CS 1 3]
+[^2]: RS 210
+[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^4]: Nuovo testo giusta il n. 21 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^5]: Introdotta dal n. II 5 dell’all. 2 alla L del 17 giu. 2016 sull’approvvigionamento del Paese, in vigore dal 1° giu. 2017 (RU 2017 3097; FF 2014 6105).
+[^6]: RS 531
+[^7]: RS 748.217.11
+[^8]: RS 748.0
+[^9]: RS 210
+[^10]: Abrogato dal n. 83 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^11]: RS 748.217.11
+[^12]: Nuovo testo giusta il n. II 26 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^13]: Abrogati dal n. II 26 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^14]: RS 748.217.11
+[^15]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^16]: Abrogato dal n. 16 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^17]: Nuovo testo giusta il n. 16 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^18]: RS 313.0
+[^19]: DCF del 2 set. 1960.
