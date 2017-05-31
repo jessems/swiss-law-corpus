@@ -5,296 +5,169 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/227"
 title: "Ordonnance du 14 avril 2010 concernant l'inventaire fédéral des voies de communication historiques de la Suisse (OIVS)"
 short: "OIVS"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/227/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-227-20100701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/227/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-2010-227-20170601-fr-xml-5.xml"
+format: "akn"
 ---
 
 451.13
-Ordonnance
-concernant l’inventaire fédéral des voies de communication
-historiques de la Suisse
+
+Ordonnance<br>concernant l’inventaire fédéral des voies de communication historiques de la Suisse
+
 (OIVS)
-du 14 avril 2010 (Etat le 1er juillet 2010)
+
+du 14 avril 2010 (État le 1<sup>er</sup> juin 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 5, al. 1, et 26 de la loi fédérale du 1er juillet 1966 sur la protection
-de la nature et du paysage (LPN)1,
+
+vu les art. 5, al. 1, et 26 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-Objet
+###### Art. 1 Objet
 
 La présente ordonnance règle:
-a.
 
-la protection des voies de communication historiques d’importance nationale;
+- a. la protection des voies de communication historiques d’importance nationale;
+- b. les prestations de la Confédération en matière de protection des voies de communication historiques de la Suisse.
 
-b.
+###### Art. 2 Définitions
 
-les prestations de la Confédération en matière de protection des voies de
-communication historiques de la Suisse.
+<sup>1</sup>
 
-Art. 2
+Au sens de la présente ordonnance, on entend par:
 
-Définitions
+- a. *voies de communication historiques:* les chemins, les routes et les voies navigables datant d’époques passées, dont la substance est conservée au moins partiellement et qui sont attestés par des documents historiques;
+- b. *objets:* les itinéraires complets, les tronçons et les segments de voies de communication historiques;
+- c.
+  *substance des voies de communication historiques* notamment:
+  - 1. le tracé des chemins, des routes et des voies navigables dans la nature,
+  - 2. leurs éléments constitutifs, en particulier leur forme et leur revêtement ainsi que leurs délimitations telles que les talus, les murs, les clôtures et les allées,
+  - 3. les ouvrages d’art,
+  - 4. les techniques de construction, ainsi que les matériaux de construction particuliers,
+  - 5. les éléments du paysage routier, tels que les calvaires, les bornes, les chapelles et d’autres constructions présentant un lien avec la voie de communication.
 
-1 Au sens de la présente ordonnance, on entend par:
+<sup>2</sup> Les voies de communication historiques sont réputées d’importance nationale si leur signification historique ou leur substance est exceptionnelle.
 
-a.
+# Section 2 Protection des voies de communication historiques d’importance nationale
 
-voies de communication historiques: les chemins, les routes et les voies
-navigables datant d’époques passées, dont la substance est conservée au
-moins partiellement et qui sont attestés par des documents historiques;
+###### Art. 3 Inventaire fédéral
 
-b.
+<sup>1</sup> Les voies de communication historiques d’importance nationale sont répertoriées dans un inventaire fédéral.
 
-objets: les itinéraires complets, les tronçons et les segments de voies de
-communication historiques;
+<sup>2</sup> L’inventaire fédéral est dressé par l’Office fédéral des routes (OFROU).
 
-c.
+<sup>3</sup> Il contient la liste des objets d’importance nationale, des informations sur leur emplacement, leur substance et leur importance historique ainsi que les indications visées à l’art. 5, al. 1, LPN.
 
-substance des voies de communication historiques notamment:
-1. le tracé des chemins, des routes et des voies navigables dans la nature,
-2. leurs éléments constitutifs, en particulier leur forme et leur revêtement
-ainsi que leurs délimitations telles que les talus, les murs, les clôtures et
-les allées,
-3. les ouvrages d’art,
-4. les techniques de construction, ainsi que les matériaux de construction
-particuliers,
+<sup>4</sup>
 
-RO 2010 1593
-1
-RS 451
+Les objets sont répartis dans les catégories suivantes:
 
-1
+- a. «tracé historique avec beaucoup de substance»;
+- b. «tracé historique avec substance».
 
-451.13
+###### Art. 4 Publication
 
-Protection de la nature et du paysage
+<sup>1</sup> Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles[^2], l’inventaire fédéral n’est pas publié dans le Recueil officiel du droit fédéral. Il est accessible en ligne[^3].
 
-5.
+<sup>2</sup> Il peut être consulté gratuitement auprès de l’OFROU et des services cantonaux responsables.
 
-les éléments du paysage routier, tels que les calvaires, les bornes, les
-chapelles et d’autres constructions présentant un lien avec la voie de
-communication.
+###### Art. 5 Mise à jour et modification
 
-2 Les voies de communication historiques sont réputées d’importance nationale si
+<sup>1</sup> L’inventaire fédéral est réexaminé et mis à jour régulièrement, notamment en présence de connaissances supplémentaires ou de faits nouveaux. Le réexamen et la mise à jour complets sont effectués dans un délai de 25 ans.
 
-leur signification historique ou leur substance est exceptionnelle.
+<sup>2</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut apporter des modifications mineures à la description des objets. Sont réputées mineures les modifications qui n’affectent ni l’existence des objets ni, de manière importante, leur substance.
 
-Section 2
-Protection des voies de communication historiques d’importance
-nationale
-Art. 3
+<sup>3</sup> Les services cantonaux responsables sont associés le plus tôt possible au réexamen et à la mise à jour de l’inventaire fédéral au sens de l’art. 5, al. 2, LPN ainsi qu’aux modifications mineures apportées aux descriptions des objets au sens de l’al. 2. Les cantons veillent à ce que le public soit lui aussi impliqué de manière adéquate.[^4]
 
-Inventaire fédéral
+###### Art. 6 Objectifs de protection
 
-1 Les voies de communication historiques d’importance nationale sont répertoriées
+<sup>1</sup> Dans le cas des objets classés dans la catégorie «tracé historique avec beaucoup de substance», l’ensemble de la substance doit être conservée intacte.
 
-dans un inventaire fédéral.
-2 L’inventaire fédéral est dressé par l’Office fédéral des routes (OFROU).
-3 Il contient la liste des objets d’importance nationale, des informations sur leur
+<sup>2</sup> Dans le cas des objets classés dans la catégorie «tracé historique avec substance», les éléments essentiels de la substance doivent être conservés intacts.
 
-emplacement, leur substance et leur importance historique ainsi que les indications
-visées à l’art. 5, al. 1, LPN.
-4 Les objets sont répartis dans les catégories suivantes:
+<sup>3</sup> Les éléments du paysage routier doivent être conservés indépendamment de la catégorie des objets, dans leur lien avec ceux-ci.
 
-a.
+###### Art. 7 Atteintes
 
-«tracé historique avec beaucoup de substance»;
+<sup>1</sup> Les atteintes aux objets sont autorisées lors de l’accomplissement d’une tâche de la Confédération si elles n’entravent pas les objectifs de protection.
 
-b.
+<sup>2</sup> De légères entraves aux objectifs de protection sont autorisées lors de l’accomplissement d’une tâche de la Confédération si elles sont justifiées par des intérêts qui priment ceux de la protection de l’objet.
 
-«tracé historique avec substance».
+<sup>3</sup> De graves entraves aux objectifs de protection sont autorisées lors de l’accomplissement d’une tâche de la Confédération si des intérêts de valeur équivalente ou supérieure revêtant aussi une importance nationale s’opposent à la conservation de l’objet.
 
-Art. 4
+<sup>4</sup> Pour compenser les entraves visées aux al. 2 et 3, on prendra des mesures de remise en état ou, au moins, des mesures de remplacement adéquates sur la même voie de communication historique. Si ces interventions ne sont pas judicieuses, des mesures de remplacement appropriées pourront être mises en œuvre sur une autre voie de communication historique, si possible dans la même région.
 
-Publication
+<sup>5</sup> S’il s’avère, après pesée de tous les intérêts, que les atteintes sont inévitables, celles-ci devront être aussi limitées que possible.
 
-1 Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications offi-
+###### Art. 7a[^5] Réduction des entraves
 
-cielles2, l’inventaire fédéral n’est pas publié dans le Recueil officiel du droit fédéral.
-Il est accessible en ligne3.
-2 Il peut être consulté gratuitement auprès de l’OFROU et des services cantonaux
+<sup>1</sup> Les autorités compétentes examinent, dès que l’occasion s’en présente, dans quelle mesure des entraves existantes peuvent être réduites ou supprimées.
 
-responsables.
-Art. 5
+<sup>2</sup> Le maintien et l’utilisation des bâtiments et installations érigées légalement sont garantis.
 
-Mise à jour et modification
+###### Art. 8 Devoir de documentation et de communication
 
-1 L’inventaire fédéral est réexaminé et mis à jour régulièrement, notamment en
+<sup>1</sup> Les autorités fédérales et cantonales responsables veillent à ce que toute atteinte à une voie de communication historique d’importance nationale soit documentée, de même que les connaissances acquises à cette occasion (sur l’objet, l’historique de sa construction et son intégration dans le paysage, en particulier), et à ce que les documents correspondants soient archivés au plus tard au moment de la première mise à jour visée à l’art. 5, al. 1.
 
-présence de connaissances supplémentaires ou de faits nouveaux. Le réexamen et la
-mise à jour complets sont effectués dans un délai de 25 ans.
-2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+<sup>2</sup> Elles informent l’OFROU de toutes les atteintes qui entravent les objectifs de protection et lui présentent la documentation réunie sur le sujet conformément à l’al. 1.
 
-communication peut apporter des modifications mineures à la description des objets.
-Sont réputées mineures les modifications qui n’affectent ni l’existence des objets ni,
-de manière importante, leur substance.
+###### Art. 9[^6] Prise en compte par les cantons
 
-2
-3
+<sup>1</sup> Les cantons tiennent compte de l’inventaire fédéral lors de l’établissement de leurs planifications, en particulier des plans directeurs, conformément aux art. 6 à 12 de la loi du 22 juin 1979 sur l’aménagement du territoire (LAT)[^7].
 
-2
+<sup>2</sup> Ils veillent à ce que l’inventaire fédéral soit pris en compte sur la base des plans directeurs cantonaux, en particulier lors de l’établissement des plans d’affectation au sens des art. 14 à 20 LAT.
 
-RS 170.512
-http://ivs-gis.admin.ch
+# Section 3 Prestations de la Confédération
 
-Inventaire fédéral des voies de communication historiques de Suisse
+###### Art. 10 Informations et conseils sur l’inventaire fédéral
 
-Art. 6
+L’OFROU veille à informer et à conseiller les autorités et le grand public quant à l’importance des voies de communication historiques d’importance nationale, à leur état et à la nécessité de les protéger.
 
-451.13
+###### Art. 11 Informations sur les voies de communication historiques d’importance régionale ou locale
 
-Objectifs de protection
+<sup>1</sup> Les cantons peuvent relier des informations sur les voies de communication historiques qu’ils ont désignées comme étant d’importance régionale ou locale à l’inventaire fédéral sous forme électronique.
 
-1 Dans le cas des objets classés dans la catégorie «tracé historique avec beaucoup de
+<sup>2</sup> L’OFROU édicte à cette fin des directives, en particulier sur la structure des informations ainsi que sur leur présentation, leur communication et leur mise à jour.
 
-substance», l’ensemble de la substance doit être conservée intacte.
-2 Dans le cas des objets classés dans la catégorie «tracé historique avec substance»,
+<sup>3</sup> La protection accordée en vertu de la présente ordonnance vaut exclusivement pour les voies de communication historiques d’importance nationale visées à l’art. 3.
 
-les éléments essentiels de la substance doivent être conservés intacts.
-3 Les éléments du paysage routier doivent être conservés indépendamment de la
+###### Art. 12 Aides financières
 
-catégorie des objets, dans leur lien avec ceux-ci.
-Art. 7
+<sup>1</sup> Les aides financières accordées par la Confédération pour les mesures de conservation des voies de communication historiques sont régies par la section 2 de l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage[^8].
 
-Atteintes
+<sup>2</sup> L’OFROU peut assortir l’octroi d’une aide financière pour une voie de communication historique de conditions et exiger en particulier que la voie soit utile au réseau de mobilité douce et qu’il en soit fait mention au registre foncier.
 
-1 Les atteintes aux objets sont autorisées lors de l’accomplissement d’une tâche de la
+<sup>3</sup> L’OFROU n’octroie pas d’aide financière pour la conservation de bâtiments.
 
-Confédération si elles n’entravent pas les objectifs de protection.
-2 De légères entraves aux objectifs de protection sont autorisées lors de l’accom-
+# Section 4 Dispositions finales
 
-plissement d’une tâche de la Confédération si elles sont justifiées par des intérêts qui
-priment ceux de la protection de l’objet.
-3 De graves entraves aux objectifs de protection sont autorisées lors de l’accomplis-
-
-sement d’une tâche de la Confédération si des intérêts de valeur équivalente ou
-supérieure revêtant aussi une importance nationale s’opposent à la conservation de
-l’objet.
-4 Pour compenser les entraves visées aux al. 2 et 3, on prendra des mesures de remi-
-
-se en état ou, au moins, des mesures de remplacement adéquates sur la même voie
-de communication historique. Si ces interventions ne sont pas judicieuses, des mesures de remplacement appropriées pourront être mises en œuvre sur une autre voie de
-communication historique, si possible dans la même région.
-5 S’il s’avère, après pesée de tous les intérêts, que les atteintes sont inévitables,
-
-celles-ci devront être aussi limitées que possible.
-Art. 8
-
-Devoir de documentation et de communication
-
-1 Les autorités fédérales et cantonales responsables veillent à ce que toute atteinte à
-
-une voie de communication historique d’importance nationale soit documentée, de
-même que les connaissances acquises à cette occasion (sur l’objet, l’historique de sa
-construction et son intégration dans le paysage, en particulier), et à ce que les documents correspondants soient archivés au plus tard au moment de la première mise à
-jour visée à l’art. 5, al. 1.
-2 Elles informent l’OFROU de toutes les atteintes qui entravent les objectifs de pro-
-
-tection et lui présentent la documentation réunie sur le sujet conformément à l’al. 1.
-Art. 9
-
-Prise en compte dans l’aménagement du territoire
-
-Les cantons tiennent compte de l’inventaire fédéral lors de l’établissement de leurs
-plans directeurs conformément aux art. 6 à 12 de la loi du 22 juin 1979 sur
-l’aménagement du territoire4.
-4
-
-RS 700
-
-3
-
-451.13
-
-Protection de la nature et du paysage
-
-Section 3
-
-Prestations de la Confédération
-
-Art. 10
-
-Informations et conseils sur l’inventaire fédéral
-
-L’OFROU veille à informer et à conseiller les autorités et le grand public quant à
-l’importance des voies de communication historiques d’importance nationale, à leur
-état et à la nécessité de les protéger.
-Art. 11
-
-Informations sur les voies de communication historiques
-d’importance régionale ou locale
-
-1 Les cantons peuvent relier des informations sur les voies de communication histo-
-
-riques qu’ils ont désignées comme étant d’importance régionale ou locale à l’inventaire fédéral sous forme électronique.
-2 L’OFROU édicte à cette fin des directives, en particulier sur la structure des
-
-informations ainsi que sur leur présentation, leur communication et leur mise à jour.
-3 La protection accordée en vertu de la présente ordonnance vaut exclusivement pour
-
-les voies de communication historiques d’importance nationale visées à l’art. 3.
-Art. 12
-
-Aides financières
-
-1 Les aides financières accordées par la Confédération pour les mesures de conserva-
-
-tion des voies de communication historiques sont régies par la section 2 de
-l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage5.
-2 L’OFROU peut assortir l’octroi d’une aide financière pour une voie de communi-
-
-cation historique de conditions et exiger en particulier que la voie soit utile au réseau
-de mobilité douce et qu’il en soit fait mention au registre foncier.
-3 L’OFROU n’octroie pas d’aide financière pour la conservation de bâtiments.
-
-Section 4
-
-Dispositions finales
-
-Art. 13
-
-Modification du droit en vigueur
+###### Art. 13 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée en annexe.
-Art. 14
 
-Entrée en vigueur
+###### Art. 14 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er juillet 2010
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2010
 
-5
-
-4
-
-RS 451.1
-
-Inventaire fédéral des voies de communication historiques de Suisse
-
-451.13
 Annexe
+
 (art. 13)
 
-Modification du droit en vigueur
+# Modification du droit en vigueur
+
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…6
 
-6
+…[^9]
 
-Les modifications peuvent être consultées au RO 2010 1593.
-
-5
-
-451.13
-
-6
-
-Protection de la nature et du paysage
+[^1]: RS 451
+[^2]: RS 170.512
+[^3]: http://ivs-gis.admin.ch
+[^4]: Introduit par le ch. 2 de l’annexe 2 à l’O du 29 mars 2017 concernant l’inventaire fédéral des paysages, sites et monuments naturels, en vigueur depuis le 1er juin 2017 (RO 2017 2815).
+[^5]: Introduit par le ch. 2 de l’annexe 2 à l’O du 29 mars 2017 concernant l’inventaire fédéral des paysages, sites et monuments naturels, en vigueur depuis le 1er juin 2017 (RO 2017 2815).
+[^6]: Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 29 mars 2017 concernant l’inventaire fédéral des paysages, sites et monuments naturels, en vigueur depuis le 1er juin 2017 (RO 2017 2815).
+[^7]: RS 700
+[^8]: RS 451.1
+[^9]: Les mod. peuvent être consultées au RO 2010 1593.
