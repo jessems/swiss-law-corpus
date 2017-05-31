@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.71"
 title: "Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/69186/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/236767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13527"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die amtliche Schätzung der Grundstücke und
 das Grundpfandrecht
 (Schätzungs- und Grundpfandverordnung)
-vom 26. Oktober 2006 (Stand 1. Januar 2017)
+vom 26. Oktober 2006 (Stand 1. Juni 2017)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 22 des Gesetzes über die amtliche Schätzung der
 Grundstücke und das Grundpfandrecht vom 26. Oktober 20061),
@@ -32,7 +32,7 @@ Diese Verordnung findet Anwendung auf die Grundstückschätzungen für
 die Errichtung von Grundpfandrechten, auf die Schätzung von Grundstücken und Anlagen bei Flur- und Wuhrgenossenschaften, für die Feststellung des Anrechnungswerts bei einer Erbteilung sowie auf die Schätzungen im Auftragsverhältnis für Dritte. *
 2
 
-Auf die Schätzungen nach Steuerrecht 2) findet sie Anwendung, soweit
+Auf die Schätzungen nach Steuerrecht2) findet sie Anwendung, soweit
 nicht besondere Vorschriften3) entgegenstehen.
 
 1)
@@ -55,13 +55,6 @@ Schätzungsobjekte
 Nach Massgabe dieser Verordnung werden mit ihren Bestandteilen die
 Grundstücke gemäss Art. 655 des Schweizerischen Zivilgesetzbuches
 (ZGB)4) geschätzt. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
-g. * …
 2
 
 Die mit den Grundstücken oder Anlagen verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen.
@@ -80,27 +73,13 @@ Wertermittlung
 1
 
 Bei landwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
-a. * der Ertrags- bzw. der Steuerwert 5);
+a. * der Ertrags- bzw. der Steuerwert5);
 b. * der Grundpfandschätzungswert (Belastungsgrenze) für die Errichtung des Grundpfands gemäss Art. 793 ff. ZGB6);
 c. * der Verkehrswert.
 2
 
 Der Ertrags- bzw. der Steuerwert und der Grundpfandschätzungswert
 (Belastungsgrenze) werden nach den Bestimmungen des Bundesgesetzes über das bäuerliche Bodenrecht7) und den dazu erlassenen Ausführungsbestimmungen ermittelt. *
-
-4)
-5)
-6)
-7)
-
-2
-
-SR 210
-Art. 47 StG (GDB 641.1)
-SR 210
-SR 211.412.11
-
-213.71
 Art. 5
 1
 
@@ -110,10 +89,25 @@ Der Ertragswert ist zugleich der Steuerwert.
 
 2
 
-Als Grundpfandschätzungswert (Belastungsgrenze) gilt der Schätzungswert im Sinne des Bundesgesetzes über das bäuerliche Bodenrecht 8).
+Als Grundpfandschätzungswert (Belastungsgrenze) gilt der Schätzungswert im Sinne des Bundesgesetzes über das bäuerliche Bodenrecht8).
 3
 
 Bei Wäldern gilt ein bestimmter Ansatz je Quadratmeter, der vom kantonalen Amt für Wald und Raumentwicklung festzulegen ist. *
+4)
+5)
+6)
+7)
+8)
+
+2
+
+SR 210
+Art. 47 StG (GDB 641.1)
+SR 210
+SR 211.412.11
+SR 211.412.11
+
+213.71
 1.1.3. Schätzung der nichtlandwirtschaftlichen Grundstücke
 Art. 6
 
@@ -139,8 +133,8 @@ Bei nichtlandwirtschaftlichen Grundstücken sind je nach Auftrag zu ermitteln:
 a.
 der Verkehrswert;
 b. * der Steuerwert9).
-c. * …
-d. * …
+c.–d. *
+…
 Art. 8
 
 Wertanwendung
@@ -149,28 +143,26 @@ Wertanwendung
 
 Als Grundlage für die Berechnung des Steuerwerts der nichtlandwirtschaftlichen Grundstücke dient der durch die Steuerverwaltung ermittelte
 Realwert oder Ertragswert. *
-
-8)
-9)
-
-SR 211.412.11
-Art. 45 ff. StG (GDB 641.4)
-3
-
-213.71
 Art. 9
 
 Verkehrswert im Allgemeinen
 
 1
 
-Der Verkehrswert entspricht dem unter normalen Verhältnissen und
-ohne Rücksicht auf ungewöhnliche oder persönliche Verhältnisse erzielbaren Verkaufspreis am Stichtag. Der Begriff Verkehrswert ist dem ebenfalls verwendeten Begriff Marktwert gleichzusetzen. *
+Der Verkehrswert entspricht dem unter normalen Verhältnissen und ohne Rücksicht auf ungewöhnliche oder persönliche Verhältnisse erzielbaren Verkaufspreis am Stichtag. Der Begriff Verkehrswert ist dem ebenfalls
+verwendeten Begriff Marktwert gleichzusetzen. *
 2
 
 Preise, die zufolge persönlicher oder sonst im Einzelfall ungewöhnlicher
 Verhältnisse erzielt werden, wie Preise unter Verwandten, Liebhaber- und
 Spekulationspreise, sind nicht zu berücksichtigen.
+
+9)
+
+Art. 45 ff. StG (GDB 641.4)
+3
+
+213.71
 Art. 10
 
 Verkehrswert von Bauland
@@ -195,7 +187,7 @@ des Landwerts, dem Zeitwert der Bauten sowie den Umgebungsanlagen
 und den Baunebenkosten. *
 2
 
-Als Landwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage er reicht hat und der voraussichtlich während einer längeren Zeitspanne erreicht werden kann. *
+Als Landwert gilt der Wert, den Land im Baugebiet in ähnlicher Lage erreicht hat und der voraussichtlich während einer längeren Zeitspanne erreicht werden kann. *
 3
 
 Der Landwert soll in einem angemessenen Verhältnis zur Nutzung und
@@ -214,15 +206,16 @@ Der Ertragswert eines Grundstücks entspricht dem kapitalisierten Mietbzw. Pacht
 
 Zum Ertrag gehören auch die dem Eigenbedarf des Eigentümers oder
 der Eigentümerin dienenden Nutzungen des Grundstücks. *
-4
-
-213.71
 3
 
 Der Ertragswert von Waldungen wird nach der durch den Wirtschaftsplan geregelten Nutzung oder nach der bei nachhaltiger Bewirtschaftung
 zulässigen Nutzung berechnet, wenn kein Wirtschaftsplan besteht. Wurde
 eine Waldung nicht genutzt, so wird auf den nach örtlichen Verhältnissen
 zu erwartenden jährlichen Holzzuwachs abgestellt. *
+
+4
+
+213.71
 1.2. Schätzungsverfahren
 Art. 14
 
@@ -265,10 +258,6 @@ Bewertung für die Grundstückschätzung gemäss Artikel 17 dieser Verordnung al
 2
 
 Das Formular zur Festsetzung des Steuerwerts wird dem Grundeigentümer oder der Grundeigentümerin alle acht Jahre neu zugestellt. *
-
-5
-
-213.71
 Art. 17
 
 Grundstückschätzung *
@@ -278,31 +267,17 @@ Grundstückschätzung *
 Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen
 zur Festsetzung des Steuerwerts von Grundstücken, welcher dem Realoder Ertragswert entspricht. Die Schätzung wird anhand des Formulars
 zur Festsetzung des Steuerwerts vorgenommen. *
+
+5
+
+213.71
 2
 
 Sollte der nach Absatz 1 ermittelte Steuerwert nicht den tatsächlichen
 Verhältnissen entsprechen, kann der Steuerwert mittels individueller
 Schätzung nach anerkannten Grundsätzen der Liegenschaftenschätzung
 durch die kantonale Steuerverwaltung vorgenommen werden. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
-3
-
-…*
-
-4
-
-…*
-
-5
-
-…*
-
-6
+3–6
 
 …*
 
@@ -322,32 +297,41 @@ geben und auf Verlangen in Kauf-, Miet- und Pachtverträge, in Baupläne
 und kubische Berechnungen, sowie in Versicherungspolicen Einsicht zu
 gewähren.
 Art. 18
-1
 
 Neufestsetzung von Steuerwerten *
+
+1
 
 Wenn im Bestand, in der rechtlichen oder tatsächlichen Qualität oder in
 der Nutzung eines Grundstücks eine wesentliche Änderung eingetreten
 ist, wird von Amtes wegen oder auf Begehren des Grundeigentümers
 oder der Grundeigentümerin eine neue Schätzung vorgenommen. *
-
-6
-
-213.71
 2
 
 Gründe sind insbesondere: *
 a. * Neubau, Erweiterung, Umbau, Renovation oder Abbruch von Dauerbauten;
-b. * Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in
-ihrer Gesamtheit eine Wertveränderung erfahren;
+b. * Teilung oder Vereinigung von Grundstücken, sofern diese dadurch
+in ihrer Gesamtheit eine Wertveränderung erfahren;
 c. * Ein-, Um- und Auszonungen (Nutzungsplanungen).
 3
 
-Die kantonale Steuerverwaltung kann nach Handänderungen neue
+Die kantonale Steuerverwaltung10) kann nach Handänderungen neue
 Schätzungen vornehmen. *
 4
 
-Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung einzureichen. *
+Das Schätzungsbegehren ist bei der kantonalen Steuerverwaltung 11) einzureichen. *
+
+10)
+
+11)
+
+6
+
+Die amtliche Schätzung landwirtschaftlicher Grundstücke wurden dem Amt für
+Landwirtschaft und Umwelt übertragen (Art. 4 Abs. 1 Bst. d Ziff. 10 AB über die Aufgaben und Gliederung der Departemente [GDB 133.111])
+Bei landwirtschaftlichen Grundstücken beim Amt für Landwirtschaft und Umwelt
+
+213.71
 Art. 18a *
 
 Pflichten des Grundeigentümers oder der Grundeigentümerin
@@ -367,8 +351,8 @@ kontrollieren, zu korrigieren und zu ergänzen.
 4
 
 Unterlässt es der Grundeigentümer oder die Grundeigentümerin, das
-Formular oder die Beilagen (oder an deren Stelle den vorgegebenen Datenträger) einzureichen, oder reicht er oder sie ein mangelhaft ausgefülltes Formular ein, so kann er oder sie gemahnt werden, das Versäumte innert angemessener Frist nachzuholen. Die durch die schuldhafte Verletzung von Verfahrenspflichten verursachten Kosten, insbesondere auch für
-den Beizug von Sachverständigen, Durchführung von Augenscheinen,
+Formular oder die Beilagen (oder an deren Stelle den vorgegebenen Datenträger) einzureichen, oder reicht er oder sie ein mangelhaft ausgefülltes Formular ein, so kann er oder sie gemahnt werden, das Versäumte innert angemessener Frist nachzuholen. Die durch die schuldhafte Verletzung von Verfahrenspflichten verursachten Kosten, insbesondere auch
+für den Beizug von Sachverständigen, Durchführung von Augenscheinen,
 Kontrollen oder Beizug weiterer Dokumente, können ganz oder teilweise
 dem Grundeigentümer oder der Grundeigentümerin auferlegt werden.
 5
@@ -376,10 +360,6 @@ dem Grundeigentümer oder der Grundeigentümerin auferlegt werden.
 Falls der Steuerverwaltung bereits alle Daten bekannt sind und es sich
 um kleinere Objekte handelt, kann auf den Versand des Formulars verzichtet werden. Die Schätzungswerte werden direkt mit einer schriftlichen
 Verfügung gemäss Art. 21 dieser Verordnung eröffnet.
-
-7
-
-213.71
 Art. 18b *
 1
 
@@ -399,6 +379,9 @@ wenn der Grundeigentümer oder die Grundeigentümerin das Formular zur Festsetzu
 b.
 wenn die Schätzung mangels zuverlässigen Unterlagen nicht
 einwandfrei festgelegt werden kann.
+7
+
+213.71
 Art. 18c *
 
 Abrufverfahren
@@ -406,8 +389,8 @@ Abrufverfahren
 1
 
 Der Datenbezug der Steuerverwaltung im Abrufverfahren erfolgt gemäss
-den Vorschriften des kantonalen Registerharmonisierungsgesetzes 10) und
-des kantonalen Datenschutzgesetzes11).
+den Vorschriften des kantonalen Registerharmonisierungsgesetzes 12) und
+des kantonalen Datenschutzgesetzes13).
 Art. 19
 
 Berichtigung
@@ -421,34 +404,25 @@ Masse als unrichtig, so ist er von Amtes wegen neu festzusetzen.
 
 Rechnungsfehler werden von der kantonalen Steuerverwaltung berichtigt.
 Art. 20
-1
 
 Protokoll
 
-Die kantonale Steuerverwaltung hat bei amtlichen Verkehrswert- oder
+1
+
+Die kantonale Steuerverwaltung14) hat bei amtlichen Verkehrswert- oder
 Grundpfandschätzungen über jede Schätzung ein Protokoll aufzunehmen,
 das die Nachprüfung des Schätzungsergebnisses ermöglicht. *
 2
 
 …*
 
-10)
-11)
-
-8
-
-GDB 131.4
-GDB 137.1
-
-213.71
 Art. 21
 
 Eröffnung der Schätzungswerte
 
 1
 
-Die Schätzungswerte werden dem Grundeigentümer oder der Grundeigentümerin oder einer Stellvertretung mit einer schriftlichen Verfügung
-eröffnet. *
+Die Schätzungswerte werden dem Grundeigentümer oder der Grundeigentümerin oder einer Stellvertretung mit einer schriftlichen Verfügung eröffnet. *
 2
 
 Dem zuständigen Grundbuch wird der landwirtschaftliche Schätzungswert für die Belastungsgrenze zugestellt, sobald die Schätzung
@@ -466,6 +440,17 @@ Nachführung der Schätzungsakten
 Das Grundbuch meldet der kantonalen Steuerverwaltung die Begründung von Stockwerkeigentum und Miteigentumsanteilen, die Handänderungen und Grundstückmutationen. Die kantonale Steuerverwaltung ist
 berechtigt in die Grundbuchdaten Einsicht zu nehmen, soweit dies für die
 Aufgabenerfüllung notwendig ist.
+12)
+13)
+14)
+
+8
+
+GDB 131.4
+GDB 137.1
+Bei landwirtschaftlichen Grundstücken das Amt für Landwirtschaft und Umwelt
+
+213.71
 2
 
 …*
@@ -478,34 +463,7 @@ Ausführungsbestimmungen *
 
 Der Regierungsrat regelt die nichtlandwirtschaftlichen Steuerschätzungen in Ausführungsbestimmungen. *
 2. Grundpfandrecht
-Art. 24 *
-
-…
-
-Art. 25
-
-Zuständigkeiten des kantonalen Amtsnotars
-oder der Amtsnotarin
-
-1
-
-Der kantonale Amtsnotar oder die kantonale Amtsnotarin ist für die Überwachung der Auslosung und Tilgung von Gülten zuständig. *
-2
-
-…*
-
-9
-
-213.71
-Art. 26
-
-Hinterlegung der Zahlung
-
-1
-
-Zahlungen des Pfandschuldners oder der Pfandschuldnerin im Sinne
-von Art. 851 ZGB12) können bei der Obwaldner Kantonalbank hinterlegt
-werden. *
+Art. 24–26 * …
 3. Übergangs- und Schlussbestimmungen
 Art. 27
 
@@ -524,7 +482,7 @@ Art. 28
 
 Änderung bisherigen Rechts
 
-...13)
+...15)
 
 Art. 29
 
@@ -532,28 +490,25 @@ Aufhebung bisherigen Rechts
 
 1
 
-Die Schätzungs- und Grundpfandverordnung vom 3. Juli 198614) wird
+Die Schätzungs- und Grundpfandverordnung vom 3. Juli 198616) wird
 aufgehoben.
 Art. 30
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 15).
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt17).
 
-12)
-13)
-
-14)
 15)
 
-10
+16)
+17)
 
-SR 210
 Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und
 können unter OGS 2006, 70 konsultiert werden
 OGS 1986, 118
 Vom Regierungsrat auf 1. Januar 2007 in Kraft gesetzt
+9
 
 213.71
 Informationen zum Erlass
@@ -568,9 +523,17 @@ geändert durch
 3. Dezember 2013, Kantonsratsprotokolle vom 20. März und 16. April
 2014 (22.13.03), Abstimmungsergebnis der Volksabstimmung vom 30.
 November 2014 (OGS 2014, 51), in Kraft seit 1. Januar 2017 (OGS 2015,
-36)
+36),
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen
+Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und
+Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in
+Kraft seit 1. Juni 2017 (OGS 2017, 26)
+Änderung der Zuständigkeit
+Mit dem Nachtrag zu den AB über die Aufgaben und Gliederung der Departemente vom 10. April 2018 (OGS 2018, 7) wurde die amtliche Schätzung landwirtschaftlicher Grundstücke dem Amt für Landwirtschaft und
+Umwelt übertragen (siehe Art. 3 der Organisationsverordnung [GDB
+133.11]) .
 
-11
+10
 
 213.71
 
@@ -779,8 +742,7 @@ OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
-
-12
+11
 
 213.71
 
@@ -1008,7 +970,8 @@ OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
-13
+
+12
 
 213.71
 
@@ -1026,28 +989,38 @@ Fundstelle
 16.04.2014
 16.04.2014
 16.04.2014
+01.12.2016
+01.12.2016
 
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
+01.06.2017
+01.06.2017
 
 Art. 23 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 26 Abs. 1
+Art. 25
+Art. 26
 
 geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
 
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
+OGS 2016, 79
+OGS 2016, 79
 
-14
+13
 
 213.71
 
@@ -1256,7 +1229,8 @@ OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
-15
+
+14
 
 213.71
 
@@ -1484,8 +1458,7 @@ OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
-
-16
+15
 
 213.71
 
@@ -1500,28 +1473,38 @@ Inkrafttreten
 Fundstelle
 
 Art. 24
+Art. 25
 Art. 25 Abs. 1
 Art. 25 Abs. 2
+Art. 26
 Art. 26 Abs. 1
 
 21.05.2010
+01.12.2016
 16.04.2014
 16.04.2014
+01.12.2016
 16.04.2014
 
 01.01.2011
+01.06.2017
 01.01.2017
 01.01.2017
+01.06.2017
 01.01.2017
 
 aufgehoben
+aufgehoben
 geändert
+aufgehoben
 aufgehoben
 geändert
 
 OGS 2010, 33
+OGS 2016, 79
 OGS 2014, 50
 OGS 2014, 50
+OGS 2016, 79
 OGS 2014, 50
 
-17
+16
