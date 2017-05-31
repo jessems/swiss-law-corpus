@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "9.2111"
 title: "GESETZ über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/88345/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/88347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17889"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 GESETZ
 über die Einführung des Schweizerischen Zivilgesetzbuches
 (EG/ZGB)
-(vom 4. Juni 1989 1 ; Stand am 1. Januar 2013)
+(vom 4. Juni 1989 1 ; Stand am 1. Juni 2017)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 5 des Schweizerischen Zivilgesetzbuches (ZGB) 2 , auf
@@ -311,8 +311,8 @@ Aufgaben erfüllen.
 2 Solche Körperschaften und Anstalten erlangen das Recht der Persönlichkeit, sobald der Regierungsrat sie als juristische Person des öffentlichen
 Rechts anerkennt und ihre Statuten genehmigt.
 3 Vorbehalten bleiben die Körperschaften und Anstalten, die aufgrund der
-Kantonsverfassung oder eines anderen Rechtserlasses des Kantons oder
-der Korporationen bestehen.
+Kantonsverfassung oder eines anderen Rechtserlasses des Kantons, der
+Gemeinde oder der Korporationen bestehen. 23
 Artikel 16
 
 Statuten
@@ -339,6 +339,11 @@ Aufsicht und Registrierung
 1 Der Regierungsrat beaufsichtigt die öffentlich-rechtlichen Körperschaften
 
 und Anstalten.
+___________
+23
+
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016).
 
 6
 
@@ -346,8 +351,8 @@ und Anstalten.
 2 Er
 
 entscheidet Verwaltungsbeschwerden gegen ihre Verfügungen. Das
-Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 23 . 24
-3 Die zuständige Direktion 25 führt ein Register über die öffentlich-rechtlichen
+Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 24 . 25
+3 Die zuständige Direktion 26 führt ein Register über die öffentlich-rechtlichen
 Körperschaften und Anstalten.
 Artikel 19
 
@@ -384,14 +389,14 @@ e) die Mittel und die Haftung;
 f) die Form der Bekanntmachungen.
 2 Jede Änderung der Statuten bedarf der Genehmigung des Regierungsrates.
 ___________
-23
+24
 
 RB 2.2345
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-25
+26
 Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-24
+25
 
 7
 
@@ -401,12 +406,12 @@ Artikel 22
 Ergänzendes Recht
 
 Soweit den Statuten keine Bestimmung entnommen werden kann, ist das
-Genossenschaftsrecht des Obligationenrechtes 26 sinngemäss anzuwenden.
+Genossenschaftsrecht des Obligationenrechtes 27 sinngemäss anzuwenden.
 Artikel 23
 
 Registrierung
 
-Die zuständige Direktion 27 führt ein Register über die privatrechtlichen Körperschaften.
+Die zuständige Direktion 28 führt ein Register über die privatrechtlichen Körperschaften.
 3. Abschnitt:
 
 Stiftungen
@@ -420,7 +425,7 @@ stalten gelten sinngemäss auch für die öffentlich-rechtlichen Stiftungen.
 und den Regeln privatrechtlicher Stiftungen unterstellt.
 3 Der Landrat regelt die Aufsicht über die Stiftungen (Art. 84 ZGB) in einer
 
-Verordnung 28 .
+Verordnung 29 .
 
 2. Kapitel:
 
@@ -438,21 +443,21 @@ Kanton eine Beratungsstelle ein (Art. 171 ZGB).
 2 Für Ehepaare in bescheidenen finanziellen Verhältnissen ist die Beratung
 unentgeltlich.
 3 Im Rahmen des Voranschlages leistet der Kanton den anerkannten Beratungsstellen Beiträge.
-3bisDiese Regelung gilt sinngemäss für eingetragene Partnerschaften. 29
-4 Der Regierungsrat ordnet das Nähere in einem Reglement 30 .
+3bisDiese Regelung gilt sinngemäss für eingetragene Partnerschaften. 30
+4 Der Regierungsrat ordnet das Nähere in einem Reglement 31 .
 ___________
-26
+27
 
 SR 220
 Justizdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 9.3104
-29
+30
 Eingefügt durch VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
 (AB vom 20. Oktober 2006).
-30
+31
 RB 20.3455
-27
 28
+29
 
 8
 
@@ -462,7 +467,7 @@ RB 20.3455
 Güterrechtsregister
 
 Artikel 26
-1 Die vom Regierungsrat bezeichnete Amtsstelle 31 führt das Güterrechtsre-
+1 Die vom Regierungsrat bezeichnete Amtsstelle 32 führt das Güterrechtsre-
 
 gister und die Verzeichnisse der Erklärungen nach Artikel 9e und 10b
 SchlTZGB.
@@ -475,7 +480,7 @@ Artikel 27
 
 Zuständigkeit und Gesuch
 
-zuständige Direktion 32 spricht die Adoption aus und veranlasst die
+zuständige Direktion 33 spricht die Adoption aus und veranlasst die
 Eintragung der Adoption in den Zivilstandsregistern (Art. 268 ZGB).
 2 Das Adoptionsgesuch ist schriftlich einzureichen oder mündlich zu Protokoll zu erklären.
 1 Die
@@ -486,8 +491,8 @@ Vermittlung zur Adoption
 
 Die Kindes- und Erwachsenenschutzbehörde übt die Aufsicht aus über die
 Adoptionsvermittlung. Sie ist Bewilligungsbehörde im Sinne der Verordnung
-über die Adoptionsvermittlung 33 . 34 .
-4. Abschnitt: 35 …
+über die Adoptionsvermittlung 34 . 35 .
+4. Abschnitt: 36 …
 Artikel 29-35
 5. Abschnitt:
 
@@ -500,25 +505,25 @@ Pflegekinderaufsicht
 1 Im
 
 Rahmen des Bundesrechts erteilt die Kindes- und Erwachsenenschutzbehörde die Bewilligung für die Aufnahme eines Pflegekindes (Art.
-316). 36
+316). 37
 
 ___________
-31
+32
 
 Standeskanzlei; siehe Organisationsreglement (RB 2.3322).
 Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-33
-SR 211.221.36
 34
-Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 9. September 2011).
+SR 211.221.36
 35
-Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 9. September 2011).
 36
+Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+37
 Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 9. September 2011).
-32
+33
 
 9
 
@@ -526,9 +531,9 @@ Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
 2 Soll ein ausländisches Pflegekind, das bisher im Ausland gelebt hat, auf-
 
 genommen werden, hat der Gemeinderat vorgängig die Zustimmung der
-zuständigen Direktion 37 einzuholen.
-Artikel 37 38
-6. Abschnitt: 39 …
+zuständigen Direktion 38 einzuholen.
+Artikel 37 39
+6. Abschnitt: 40 …
 Artikel 38-54
 3. Kapitel:
 
@@ -571,14 +576,14 @@ Zuständigkeit
 
 Der Gemeinderat am letzten Wohnsitz des Erblassers trifft die zur Sicherung des Erbganges nötigen Massregeln (Art. 551 ff. ZGB).
 ___________
-37
+38
 
 Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
 Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 10. September 2010).
-39 Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+40 Aufgehoben durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 9. September 2011).
-38
+39
 
 10
 
@@ -701,10 +706,10 @@ Mitwirkung des Gemeinderates
 das kantonale Recht nichts anderes bestimmt, besorgt der Gemeinderat alle Aufgaben im Zusammenhang mit der Erbteilung, die das Zivilgesetzbuch der zuständigen Behörde zuweist.
 2 Er hat insbesondere:
 a) auf Begehren eines Miterben zu entscheiden, ob für die Erbengemeinschaft bis zur Teilung ein Vertreter zu bestellen sei (Art. 602 ZGB);
-b) ... 40
+b) ... 41
 c) bei der Erbteilung mitzuwirken, wenn ein Gläubiger das verlangt, wenn
 ein Erbe handlungsunfähig oder ohne Vertretung unbekannten Aufenthaltes ist oder wenn ein Erbe die gemeinderätliche Mitwirkung ausdrücklich verlangt (Art. 609 ZGB);
-d) die Versteigerung anzuordnen, wobei die Bestimmungen des Obligationenrechts 41 und dieses Gesetzes über die öffentliche Versteigerung
+d) die Versteigerung anzuordnen, wobei die Bestimmungen des Obligationenrechts 42 und dieses Gesetzes über die öffentliche Versteigerung
 sinngemäss anzuwenden sind (Art. 612 Abs. 3 ZGB);
 e) über die Veräusserung oder die Zuweisung besonderer Gegenstände zu
 entscheiden (Art. 613 ZGB).
@@ -735,11 +740,11 @@ bleibt vorbehalten (Art. 642 ZGB).
 2 In diesem Sinne gelten als Bestandteil insbesondere:
 a) die im Boden stehenden Mauern und Einfriedungen;
 ___________
-40
+41
 
 Aufgehoben durch LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 15. April 1994).
-41
+42
 SR 220
 
 13
@@ -780,9 +785,9 @@ Kanton oder kraft besonderen Nachweises Privaten zusteht.
 3 Das öffentliche Recht des Kantons, der Gemeinden und der Korporationen
 regelt die Hoheit, die Ausbeutung und den Gemeinbrauch hinsichtlich der
 öffentlichen Sachen.
-4 Für das Bergregal und den Untergrund gilt die besondere Gesetzgebung. 42
+4 Für das Bergregal und den Untergrund gilt die besondere Gesetzgebung. 43
 ___________
-42
+43
 
 Fassung gemäss VA vom 26. November 1995, in Kraft gesetzt auf den
 5. Dezember 1995 (AB vom 20. Oktober 1995).
@@ -832,23 +837,24 @@ Hofstattrecht
 
 zerstört, darf sie innert fünf Jahren in ihrem früheren Umfang wieder aufgebaut werden, sofern der verfügbare Bauplatz nicht erlaubt, die privatrechtlichen Bauvorschriften einzuhalten.
 2 Unter den gleichen Voraussetzungen steht dem geschädigten Eigentümer
-oder seinem Rechtsnachfolger während zwei Jahren seit dem schädigenden Ereignis das Recht zu, gegen geplante Bauten und Anlagen Einsprache
-zu erheben, wie wenn die zerstörte Baute oder Anlage noch stände.
-Artikel 76
+oder seinem Rechtsnachfolger während zweier Jahre seit dem schädigenden Ereignis das Recht zu, sich gegen geplante Bauten und Anlagen zu
+wehren, wie wenn die zerstörte Baute oder Anlage noch stände. 44
+Artikel 76 45
 
-Einspracheverfahren
+Rechtspflege
 
-1 Privatrechtliche
-
-Einsprachen gegen geplante Bauten oder Anlagen sind
-innert 20 Tagen seit der Veröffentlichung beim zuständigen Landgerichtspräsidenten einzureichen. 43
-2 Das Auflageverfahren und die Profilierungspflicht richten sich nach den
-Bestimmungen des öffentlichen Rechts.
+Der privatrechtliche Rechtsschutz gegen geplante Bauten oder Anlagen
+richtet sich nach der Zivilprozessordnung 46 .
 ___________
-43
+44
 
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+9. September 2016).
+45
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+9. September 2017).
+46
+SR 272
 
 15
 
@@ -1038,7 +1044,7 @@ ZGB).
 2 Der Betrag der Ablösungssumme ist durch die Zivilschätzungskommission
 
 zu ermitteln, wenn sämtliche Gläubiger es verlangen (Art. 830 ZGB).
-Artikel 91 44
+Artikel 91 47
 Artikel 92
 
 Zahlungsort bei Schuldbrief und Gült
@@ -1046,8 +1052,8 @@ Zahlungsort bei Schuldbrief und Gült
 Der Gemeinderat der Wohnsitzgemeinde des Schuldners oder der früheren
 Wohnsitzgemeinde des Gläubigers ist zuständig, Zahlungen mit befreiender
 Wirkung für den Pfandschuldner entgegenzunehmen (Art. 861 ZGB).
-Artikel 93 45
-Artikel 94 46
+Artikel 93 48
+Artikel 94 49
 Artikel 95
 
 Auslosung und Tilgung von Gültanleihen
@@ -1064,14 +1070,14 @@ Bewilligung zum Abschluss von Viehverpfändungen zu erteilen (Art. 885
 ZGB).
 2 Das Betreibungsamt führt das Verschreibungsprotokoll.
 ___________
-44
+47
 
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
-45
+48
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
-46
+49
 Aufgehoben durch VA vom 26. September 2004, in Kraft gesetzt auf den 1. Januar 2005
 (AB vom 20. August 2004).
 
@@ -1149,7 +1155,7 @@ für andere mitsteigern.
 Handelsregister
 
 Artikel 103
-1 Die vom Regierungsrat bezeichnete Amtsstelle 47 führt das Handelsregister
+1 Die vom Regierungsrat bezeichnete Amtsstelle 50 führt das Handelsregister
 
 (Art. 927 OR).
 2 Der Regierungsrat übt die Aufsicht aus. Er kann weitere Vorschriften er-
@@ -1174,7 +1180,7 @@ Verfahrensvorschriften
 meinde bei, in der das Grundstück gelegen ist. Der Gemeindevertreter hat
 die gleichen Rechte und Pflichten wie ein Kommissionsmitglied.
 2 Der Entscheid der Zivilschätzungskommission kann mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden. Das Verfahren
-richtet sich nach der Verordnung über die Verwaltungsrechtspflege 48 . 49
+richtet sich nach der Verordnung über die Verwaltungsrechtspflege 51 . 52
 3 Im übrigen regelt der Regierungsrat das Verfahren in einem Reglement.
 4. Titel:
 
@@ -1190,14 +1196,14 @@ Zuständigkeit bei altrechtlichen Güterständen
 
 Bei altrechtlichen Güterständen ist der Landgerichtspräsident zuständig:
 ___________
-47
+50
 
 Abteilung Justiz und Handelsregister; siehe Organisationsreglement (RB 2.3322).
 RB 2.2345
-49
+52
 Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
 (AB vom 8. April 1994).
-48
+51
 
 21
 
@@ -1226,14 +1232,14 @@ Artikel 108
 Änderung bisherigen Rechts
 
 Die mit diesem Gesetz vorgenommenen Änderungen bisherigen Rechts
-finden sich im Anhang, der Bestandteil dieses Gesetzes ist. 50
+finden sich im Anhang, der Bestandteil dieses Gesetzes ist. 53
 Artikel 109
 
 Aufhebung bisherigen Rechts
 
 Es werden folgende Erlasse aufgehoben:
 1. Gesetz vom 7. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches 51
+Zivilgesetzbuches 54
 2. Gesetz vom 20. Oktober 1974 über die Mindestdauer der Ferien für jugendliche Arbeitnehmer und Lehrlinge
 3. Verordnung vom 31. Mai 1922 betreffend das Vormundschaftswesen
 4. Verordnung vom 31. Oktober 1949 über das Pflegekindwesen
@@ -1244,8 +1250,8 @@ neuen eidgenössischen Kindschaftsrechts
 8. Provisorische Ausführungsbestimmungen vom 16. Dezember 1980 zu
 den Artikeln 397a ff. ZGB betreffend die fürsorgerische Freiheitsentziehung
 ___________
-50
-51
+53
+54
 
 Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 RB 9.2111
@@ -1271,19 +1277,19 @@ Inkrafttreten
 
 1 Dieses Gesetz unterliegt der Volksabstimmung. Es bedarf der Genehmi-
 
-gung durch den Bundesrat 52 .
-2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 53 .
+gung durch den Bundesrat 55 .
+2 Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt 56 .
 
 Im Namen des Volkes
 Der Landammann: Carlo Dittli
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-52
+55
 
 Vom Bundesrat genehmigt am 10. November 1989.
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1990
 (AB vom 22. November 1989).
-53
+56
 
 23
