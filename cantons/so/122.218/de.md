@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/76986/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/76987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 1. Januar 2017)
+Vom 25. Mai 2004 (Stand 1. Juni 2017)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 19861)
@@ -333,6 +333,7 @@ lter)*
 m)*
 n)*
 o)*
+p)*
 
 6
 
@@ -379,23 +380,24 @@ von den Leitern oder Leiterinnen der Abteilungen und vom Leiter
 oder von der Leiterin Rechtsdienst des Migrationsamtes
 1.
 Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer und nach der Asylgesetzgebung;
-2.
+2.*
 Verfügungen nach der Gesetzgebung über die Ausweise für
-Schweizerische Staatsangehörige.
+Schweizerische Staatsangehörige;
+3.*
+Verfügungen im Zusammenhang mit dem Vollzug der strafrechtlichen Landesverweisung.
 vom Verwaltungsjuristen oder von der Verwaltungsjuristin des Migrationsamtes
 1.
 Verfügungen nach der Gesetzgebung über die Ausländerinnen und Ausländer.
 …
 …
 …
-
-122.218
-p)*
-
 vom Chef oder von der Chefin Amt für Justizvollzug
 1.
 die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
+
+122.218
 2.*
+
 Verfügungen und Entscheide in Anwendung von § 6 Absatz 1
 und Absatz 2 Buchstabe b - d des Justizvollzugsgesetzes1);
 3.*
@@ -2065,6 +2067,14 @@ Inkrafttreten
 
 01.01.2017
 
+21.03.2017
+
+01.06.2017
+
+21.03.2017
+
+01.06.2017
+
 Element
 § 4 Abs. 1, j), 5.
 § 4 Abs. 1, jbis)
@@ -2090,6 +2100,10 @@ Element
 16.
 § 5 Abs. 1, b),
 17.
+§ 4 Abs. 1, lbis),
+2.
+§ 4 Abs. 1, lbis),
+3.
 
 Änderung
 aufgehoben
@@ -2140,6 +2154,14 @@ GS 2016, 30
 eingefügt
 
 GS 2016, 30
+
+geändert
+
+GS 2017, 11
+
+eingefügt
+
+GS 2017, 11
 
 17
 
@@ -2949,6 +2971,10 @@ Element
 § 4 Abs. 1, l), 7.
 § 4 Abs. 1, l), 7.
 § 4 Abs. 1, lbis)
+§ 4 Abs. 1, lbis),
+2.
+§ 4 Abs. 1, lbis),
+3.
 § 4 Abs. 1, lter)
 § 4 Abs. 1, m)
 § 4 Abs. 1, n)
@@ -2992,10 +3018,6 @@ Element
 6.
 § 5 Abs. 1, b),
 7.
-§ 5 Abs. 1, b),
-8.
-§ 5 Abs. 1, b),
-9.
 
 Beschluss
 21.09.2010
@@ -3005,11 +3027,7 @@ Beschluss
 21.09.2010
 06.05.2013
 14.01.2014
-14.01.2014
-21.09.2010
-13.12.2011
-14.01.2014
-13.12.2011
+21.03.2017
 
 Inkrafttreten
 01.01.2011
@@ -3019,11 +3037,7 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.04.2014
-01.04.2014
-01.01.2011
-01.04.2012
-01.04.2014
-01.04.2012
+01.06.2017
 
 Änderung
 eingefügt
@@ -3033,10 +3047,6 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
 geändert
 
 GS Fundstelle
@@ -3044,6 +3054,34 @@ GS 2014, 1
 GS 2014, 1
 GS 2013, 13
 GS 2014, 1
+GS 2017, 11
+
+21.03.2017
+
+01.06.2017
+
+eingefügt
+
+GS 2017, 11
+
+14.01.2014
+21.09.2010
+13.12.2011
+14.01.2014
+13.12.2011
+
+01.04.2014
+01.01.2011
+01.04.2012
+01.04.2014
+01.04.2012
+
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+
 GS 2014, 1
 GS 2011, 66
 GS 2014, 1
@@ -3194,26 +3232,14 @@ geändert
 
 GS 2016, 30
 
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
-01.04.2008
-
-01.08.2008
-
-eingefügt
-
--
-
 21
 
 122.218
 Element
+§ 5 Abs. 1, b),
+8.
+§ 5 Abs. 1, b),
+9.
 § 5 Abs. 1, b),
 9.
 § 5 Abs. 1, b),
@@ -3263,23 +3289,35 @@ Element
 6.
 § 7 Abs. 1, a),
 6.
-§ 7 Abs. 1, a),
-6.
-§ 7 Abs. 1, a),
-7.
 
 22
 
 Beschluss
-20.09.2016
+01.04.2008
 
 Inkrafttreten
-01.01.2017
+01.08.2008
 
 Änderung
-geändert
+eingefügt
 
 GS Fundstelle
+-
+
+01.04.2008
+
+01.08.2008
+
+eingefügt
+
+-
+
+20.09.2016
+
+01.01.2017
+
+geändert
+
 GS 2016, 30
 
 01.04.2008
@@ -3466,24 +3504,12 @@ geändert
 
 GS 2014, 1
 
-22.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015, 48
-
-14.01.2014
-
-01.04.2014
-
-eingefügt
-
-GS 2014, 1
-
 122.218
 Element
+§ 7 Abs. 1, a),
+6.
+§ 7 Abs. 1, a),
+7.
 § 7 Abs. 1, a),
 7.
 § 7 Abs. 1, b)
@@ -3518,6 +3544,22 @@ Inkrafttreten
 aufgehoben
 
 GS Fundstelle
+GS 2015, 48
+
+14.01.2014
+
+01.04.2014
+
+eingefügt
+
+GS 2014, 1
+
+22.09.2015
+
+01.01.2016
+
+aufgehoben
+
 GS 2015, 48
 
 06.06.2006
