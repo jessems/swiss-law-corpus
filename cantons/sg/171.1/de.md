@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "171.1"
 title: "Gesetz über die Besorgung der Angelegenheiten des katholischen und des evangelischen Konfessionsteiles"
 lang: "de"
-version: "1996-03-01"
-source: "https://www.lexfind.ch/tolv/73610/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/73611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14567"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gesetz
 über die Besorgung der Angelegenheiten des katholischen und
 des evangelischen Konfessionsteiles
-vom 25. Juni 1923 (Stand 9. November 1995)
+vom 25. Juni 1923 (Stand 1. Juni 2017)
 
 Der Grosse Rat des Kantons St.Gallen,
 in Ausführung von Art. 24 der Kantonsverfassung vom 16. November 18901,
@@ -141,25 +141,31 @@ Art.41 VKK, sGS 173.5; Art. 19 und Art. 57 Abs. 2 lit. g der Verfassung der evan
 3
 
 171.1
+Die Verwaltungsrekurskommission beurteilt personalrechtliche Klagen aus öffentlich-rechtlichen Anstellungsverträgen von Kirchgemeinden und Konfessionsteilen in erster, das Verwaltungsgericht in zweiter Instanz. Voraussetzungen und
+Verfahren richten sich sachgemäss nach Art. 78 bis 88 des Personalgesetzes vom
+25. Januar 201111. Für das Schlichtungsverfahren setzen die Konfessionsteile eigene
+Schlichtungsstellen ein.*
+4
+
 Art. 8
 1
 
 Dieses Gesetz tritt sofort in Vollzug.
 
 Durch dieses Gesetz werden aufgehoben:
-1. das Gesetz vom 18. August 1859 über die Besorgung der konfessionellen Angelegenheiten beider Konfessionen, 11
-2. der Beschluss des Regierungsrates vom 24. September 1866 betreffend die Beeidigung von fremden Geistlichen, 12
+1. das Gesetz vom 18. August 1859 über die Besorgung der konfessionellen Angelegenheiten beider Konfessionen, 12
+2. der Beschluss des Regierungsrates vom 24. September 1866 betreffend die Beeidigung von fremden Geistlichen, 13
 3. der Beschluss des Regierungsrates vom 5. Juli 1873 betreffend die Ausübung
-des hoheitlichen Plazetes bei Pfrundbesetzungen, 13
+des hoheitlichen Plazetes bei Pfrundbesetzungen, 14
 4. die Verordnung vom 19. August 1873 betreffend das Verbot der Teilnahme
-st.gallischer Geistlicher an Priesterexerzitien in auswärtigen Diözesen, 14
-5. der Grossratsbeschluss vom 3. Juni 1874 betreffend das Recht der Zurückziehung des für Verleihung geistlicher Ämter erteilten Plazets und die Plazetierung von Vikariatswahlen,15
+st.gallischer Geistlicher an Priesterexerzitien in auswärtigen Diözesen, 15
+5. der Grossratsbeschluss vom 3. Juni 1874 betreffend das Recht der Zurückziehung des für Verleihung geistlicher Ämter erteilten Plazets und die Plazetierung von Vikariatswahlen,16
 6. der Beschluss des Regierungsrates vom 31. Dezember 1883 betreffend einen
-Zusatz zu dem oben unter Ziffer 3 erwähnten Beschlusse, 16
+Zusatz zu dem oben unter Ziffer 3 erwähnten Beschlusse, 17
 7. Art. 4 des Gesetzes vom 27. Januar 1859 betreffend das Steuerwesen der
-Gemeinden, soweit dieser Artikel für die Kirchgemeinden eine regierungsrätliche Bewilligung zur Erhebung ausserordentlicher Steuern vorsieht, 17
+Gemeinden, soweit dieser Artikel für die Kirchgemeinden eine regierungsrätliche Bewilligung zur Erhebung ausserordentlicher Steuern vorsieht, 18
 8. Art. 9 des Ausführungsbeschlusses zum Bistumskonkordat vom 11. März
-1847,18
+1847,19
 9. alle mit diesem Gesetze im Widerspruche stehenden gesetzlichen Bestimmungen, Verordnungen und sonstigen Erlasse.
 2
 
@@ -171,9 +177,11 @@ Gemeinden, soweit dieser Artikel für die Kirchgemeinden eine regierungsrätlich
 16
 17
 18
+19
 
 4
 
+sGS 143.1.
 aGS 1, 332, und GS2, 79.
 aGS 1, 335.
 GS2, 77.
@@ -193,6 +201,7 @@ Art. 2, Abs. 2
 Art. 2, Abs. 3
 Art. 4
 Art. 7, Abs. 3
+Art. 7, Abs. 4
 
 Änderungstyp
 Grunderlass
@@ -200,6 +209,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
 31–2
@@ -207,6 +217,7 @@ nGS-Fundstelle
 15–59
 31–27
 31–27
+2017-032
 
 Erlassdatum
 25.06.1923
@@ -214,6 +225,7 @@ Erlassdatum
 23.08.1979
 09.11.1995
 09.11.1995
+31.01.2017
 
 Vollzugsbeginn
 25.06.1923
@@ -221,6 +233,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2017
 
 Änderungstyp
 Grunderlass
@@ -228,6 +241,7 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+eingefügt
 
 nGS-Fundstelle
 31–2
@@ -235,6 +249,7 @@ nGS-Fundstelle
 15–59
 31–27
 31–27
+2017-032
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -243,6 +258,7 @@ Erlassdatum
 23.08.1979
 09.11.1995
 09.11.1995
+31.01.2017
 
 Vollzugsbeginn
 25.06.1923
@@ -250,6 +266,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2017
 
 Bestimmung
 Erlass
@@ -257,5 +274,6 @@ Art. 2, Abs. 2
 Art. 2, Abs. 3
 Art. 4
 Art. 7, Abs. 3
+Art. 7, Abs. 4
 
 5
