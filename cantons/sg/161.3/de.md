@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "161.3"
 title: "Gesetz über die disziplinarische Verantwortlichkeit der Behördemitglieder, Beamten und öffentlichen Angestellten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.3/versions/1363/show_as_json"
+version: "2017-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/161.3/versions/2220/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14459"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die disziplinarische Verantwortlichkeit der Behördemitglieder, 
 
 (DG)
 
-vom 28.03.1974 (Stand 01.01.2013)
+vom 28.03.1974 (Stand 01.06.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -117,12 +117,12 @@ erlässt als Gesetz:[^2]
 
 <sup>2</sup> Disziplinarbehörde ist:
 
-- a) der Kantonsrat für die Mitglieder der Regierung, des Kantonsgerichtes, des Verwaltungsgerichtes, der Anklagekammer und den Staatssekretär;
+- a)\* der Kantonsrat für die Mitglieder der Regierung, des Kantonsgerichtes, des Verwaltungsgerichtes, des Versicherungsgerichtes, der Anklagekammer und den Staatssekretär;
 - b) die Regierung:
   -  für die vom Volk oder Kantonsrat gewählten Behördemitglieder des Kantons und der Gemeinden;
   -  für die Mitglieder der obersten Leitungsorgane von selbständigen öffentlich-rechtlichen Anstalten und Körperschaften. Vorbehalten bleiben besondere gesetzliche Bestimmungen und zwischenstaatliche Vereinbarungen;
 - c) das Kantonsgericht für die vom Volk, Kantonsrat, Kantonsgericht oder von einem Kreisgericht gewählten Mitglieder der Gerichte und anderer Justizbehörden. Es entscheidet eine Disziplinarkammer von fünf Mitgliedern;
-- d) das Verwaltungsgericht für die Mitglieder der Verwaltungsrekurskommission und des Versicherungsgerichtes;
+- d)\* das Verwaltungsgericht für die Mitglieder der Verwaltungsrekurskommission;
 - e) die Anklagekammer für die Erste Staatsanwältin oder den Ersten Staatsanwalt, die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte sowie die Leitende Jugendanwältin oder den Leitenden Jugendanwalt;
 - f) die Arbeitgeberin oder der Arbeitgeber nach Art. 9 des Personalgesetzes vom 25. Januar 2011[^9] in den übrigen Fällen.
 
@@ -220,6 +220,8 @@ nGS 16–53
 | Art. 2 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 3 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 12 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 12, Abs. 2, a) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 12, Abs. 2, d) | geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 13 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 17 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 23 | aufgehoben | 44–52 | 01.06.2008 | 01.01.2011 |
@@ -237,6 +239,8 @@ nGS 16–53
 | 25.01.2011 | *keine Angabe* | Art. 13 | geändert | 47–31 |
 | 25.01.2011 | *keine Angabe* | Art. 17 | geändert | 47–31 |
 | 24.04.2012 | 01.01.2013 | Art. 1 | geändert | 47–149 |
+| 31.01.2017 | 01.06.2017 | Art. 12, Abs. 2, a) | geändert | 2017-032 |
+| 31.01.2017 | 01.06.2017 | Art. 12, Abs. 2, d) | geändert | 2017-032 |
 
 [^1]: ABl 1972, 1396.
 [^2]: nGS 9, 569; nGS 16–53. Vom Grossen Rat erlassen am 13. Februar 1974; nach unbenützter Referendumsfrist rechtsgültig geworden am 28. März 1974; in Vollzug ab 1. Mai 1974.
