@@ -4,357 +4,175 @@ sr: "974.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352"
 title: "Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2007-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20070601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20070601-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1352_1352_1352/20170601/de/xml/fedlex-data-admin-ch-eli-cc-1977-1352_1352_1352-20170601-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die internationale
-Entwicklungszusammenarbeit
-und humanitäre Hilfe
-
 974.0
 
-vom 19. März 1976 (Stand am 1. Juni 2007)
+Bundesgesetz <br>über die internationale <br>Entwicklungszusammenarbeit <br>und humanitäre Hilfe
+
+vom 19. März 1976 (Stand am 1. Juni 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 8, 85 Ziffern 5 und 6 und 102 Ziffern 8 und 9
-der Bundesverfassung1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 19. März 19733
-und in seinen Bericht vom 22. Januar 19754,
+
+gestützt auf die Artikel 8, 85 Ziffern 5 und 6 und 102 Ziffern 8 und 9 <br>der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 19. März 1973[^3] <sup><br></sup>und in seinen Bericht vom 22. Januar 1975[^4],
+
 beschliesst:
 
-1. Kapitel: Allgemeines
-Art. 1
+# 1. Kapitel: Allgemeines
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Der Bund trifft Massnahmen der internationalen Entwicklungszusammenarbeit und
-humanitären Hilfe.
-Art. 2
+Der Bund trifft Massnahmen der internationalen Entwicklungszusammenarbeit und humanitären Hilfe.
 
-Grundsätze
+###### Art. 2 Grundsätze
 
-1 Die internationale Entwicklungszusammenarbeit und humanitäre Hilfe sind Aus-
+<sup>1</sup> Die internationale Entwicklungszusammenarbeit und humanitäre Hilfe sind Ausdruck der Solidarität, die eines der Prinzipien darstellt. nach denen die Schweiz ihr Verhältnis zur internationalen Gemeinschaft gestaltet und entsprechen der weltweiten Verflechtung. Sie beruhen auf der gegenseitigen Achtung der Rechte und Interessen der Partner.
 
-druck der Solidarität, die eines der Prinzipien darstellt. nach denen die Schweiz ihr
-Verhältnis zur internationalen Gemeinschaft gestaltet und entsprechen der weltweiten Verflechtung. Sie beruhen auf der gegenseitigen Achtung der Rechte und Interessen der Partner.
-2 Die Massnahmen nach diesem Gesetz berücksichtigen die Verhältnisse der Part-
+<sup>2</sup> Die Massnahmen nach diesem Gesetz berücksichtigen die Verhältnisse der Partnerländer und die Bedürfnisse der Bevölkerung, für die sie bestimmt sind.
 
-nerländer und die Bedürfnisse der Bevölkerung, für die sie bestimmt sind.
-3 Die Leistungen des Bundes erfolgen unentgeltlich oder zu Vorzugsbedingungen.
+<sup>3</sup> Die Leistungen des Bundes erfolgen unentgeltlich oder zu Vorzugsbedingungen. Sie ergänzen in der Regel eigene Anstrengungen der Partner.
 
-Sie ergänzen in der Regel eigene Anstrengungen der Partner.
-Art. 3
+###### Art. 3 Vorgehen
 
-Vorgehen
+<sup>1</sup> Die Massnahmen nach diesem Gesetz werden bilateral oder multilateral, gegebenenfalls auch autonom durchgeführt.
 
-1 Die Massnahmen nach diesem Gesetz werden bilateral oder multilateral, gegebe-
+<sup>2</sup> Die bilateralen Massnahmen werden unmittelbar direkt von den beteiligten Regierungen oder durch Vermittlung öffentlicher oder privater Stellen durchgeführt.
 
-nenfalls auch autonom durchgeführt.
-AS 1977 1352
-1
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 54, 166, 173 Abs. 1
-Buchstabe a, 184 und 185 Abs. 1 der BV vom 18. April 1999 (SR 101).
-2
-Fassung gemäss Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (SR 235.2).
-3
-BBl 1973 I 869
-4
-BBl 1975 I 487
+<sup>3</sup> Die multilateralen Massnahmen werden durch Vermittlung internationaler Institutionen durchgeführt.
 
-1
+<sup>4</sup> Die autonomen Massnahmen werden einseitig vom Bund durchgeführt.
 
-974.0
+###### Art. 4 Koordination
 
-Wirtschaftliche und technische Zusammenarbeit
+Der Bund koordiniert seine Massnahmen mit den Anstrengungen der Partner und nach Möglichkeit mit den gleichgerichteten Leistungen anderer nationaler und internationaler Herkunft.
 
-2 Die bilateralen Massnahmen werden unmittelbar direkt von den beteiligten Regie-
+# 2. Kapitel: Entwicklungszusammenarbeit
 
-rungen oder durch Vermittlung öffentlicher oder privater Stellen durchgeführt.
-3 Die multilateralen Massnahmen werden durch Vermittlung internationaler Institu-
+###### Art. 5 Ziele
 
-tionen durchgeführt.
-4 Die autonomen Massnahmen werden einseitig vom Bund durchgeführt.
+<sup>1</sup> Die Entwicklungszusammenarbeit unterstützt die Entwicklungsländer im Bestreben, die Lebensbedingungen ihrer Bevölkerung zu verbessern. Sie soll dazu beitragen, dass diese Länder ihre Entwicklung aus eigener Kraft vorantreiben. Langfristig erstrebt sie besser ausgewogene Verhältnisse in der Völkergemeinschaft.
 
-Art. 4
+<sup>2</sup> Sie unterstützt in erster Linie die ärmeren Entwicklungsländer, Regionen und Bevölkerungsgruppen. Sie fördert namentlich
 
-Koordination
+- a. die Entwicklung ländlicher Gebiete;
+- b. die Verbesserung der Ernährungslage, insbesondere durch die landwirtschaftliche Produktion zur Selbstversorgung;
+- c. das Handwerk und die örtliche Kleinindustrie;
+- d. die Schaffung von Arbeitsplätzen;
+- e. die Herstellung und Wahrung des ökologischen und demografischen Gleichgewichts.
 
-Der Bund koordiniert seine Massnahmen mit den Anstrengungen der Partner und
-nach Möglichkeit mit den gleichgerichteten Leistungen anderer nationaler und internationaler Herkunft.
+###### Art. 6 Formen
 
-2. Kapitel: Entwicklungszusammenarbeit
-Art. 5
+<sup>1</sup> Die Entwicklungszusammenarbeit kann folgende Formen annehmen
 
-Ziele
+- a. technische Zusammenarbeit, die im besonderen bezweckt, durch Vermittlung von Wissen und Erfahrung die Entfaltung der Menschen zu fördern und sie zu befähigen, ihre wirtschaftliche, soziale und kulturelle Entwicklung, innerhalb ihrer eigenen Gesellschaft, mitzugestalten;
+- b. Finanzhilfe, die im Besonderen zum Ausbau der wirtschaftlichen und sozialen Infrastruktur der Bestimmungsländer beiträgt;
+- c. handelspolitische Massnahmen, die im Besonderen bezwecken, die Entwicklungsländer besser am Welthandel zu beteiligen, damit sie aus ihm grösseren Nutzen ziehen können;
+- d. Massnahmen zur Förderung des Einsatzes privatwirtschaftlicher Mittel, die die Entwicklung im Sinne des Artikels 5 begünstigen, namentlich von Investitionen;
+- e. jede andere Form, die den in Artikel 5 genannten Zielen dient.
 
-1 Die Entwicklungszusammenarbeit unterstützt die Entwicklungsländer im Bestre-
+<sup>2</sup> Verschiedene Formen der Entwicklungszusammenarbeit können verbunden werden, namentlich technische Zusammenarbeit und Finanzhilfe bei der Verwirklichung von Entwicklungsprogrammen und -projekten.
 
-ben, die Lebensbedingungen ihrer Bevölkerung zu verbessern. Sie soll dazu beitragen, dass diese Länder ihre Entwicklung aus eigener Kraft vorantreiben. Langfristig
-erstrebt sie besser ausgewogene Verhältnisse in der Völkergemeinschaft.
-2 Sie
+# 3. Kapitel: Humanitäre Hilfe
 
-unterstützt in erster Linie die ärmeren Entwicklungsländer, Regionen und
-Bevölkerungsgruppen. Sie fördert namentlich
-a.
+###### Art. 7 Ziele
 
-die Entwicklung ländlicher Gebiete;
+Die humanitäre Hilfe soll mit Vorbeugungs- und Nothilfemassnahmen zur Erhaltung gefährdeten menschlichen Lebens sowie zur Linderung von Leiden beitragen; sie ist namentlich für die von Naturkatastrophen oder bewaffneten Konflikten heimgesuchte Bevölkerung bestimmt.
 
-b.
+###### Art. 8 Formen
 
-die Verbesserung der Ernährungslage, insbesondere durch die landwirtschaftliche Produktion zur Selbstversorgung;
+<sup>1</sup>
 
-c.
+Die humanitäre Hilfe kann folgende Formen annehmen:
 
-das Handwerk und die örtliche Kleinindustrie;
+- a. Sachleistungen, insbesondere Abgabe von Nahrungsmitteln;
+- b. Geldbeiträge;
+- c. Entsendung von Spezialisten und Einsatzgruppen, insbesondere im Katastrophenfall;
+- d. jede andere Form, die den Zielen nach Artikel 7 dient.
 
-d.
+<sup>2</sup> Wo es angezeigt erscheint, werden einzelne Formen der humanitären Hilfe miteinander verbunden.
 
-die Schaffung von Arbeitsplätzen;
+# 4. Kapitel: Finanzierung
 
-e.
+###### Art. 9
 
-die Herstellung und Wahrung des ökologischen und demografischen Gleichgewichts.
+<sup>1</sup> Die Mittel für die internationale Entwicklungszusammenarbeit und humanitäre Hilfe werden als Rahmenkredite für jeweils mehrere Jahre bewilligt.
 
-Art. 6
+<sup>2</sup> Bei den Rahmenkreditvorlagen sind die Lage der schweizerischen Wirtschaft und der Bundesfinanzen sowie die Erfordernisse der benachteiligten Gebiete im Inland zu beachten.
 
-Formen
+<sup>3</sup> Der Bundesrat wacht über die wirksame Verwendung der nach diesem Gesetz bewilligten Mittel. Er erstattet darüber der Bundesversammlung Bericht, wenn er einen neuen Rahmenkredit beantragt.
 
-1 Die Entwicklungszusammenarbeit kann folgende Formen annehmen
+# 5. Kapitel: Vollzug
 
-2
+###### Art. 10 Internationale Vereinbarungen
 
-a.
+Für die Verwendung der Gelder aus den Rahmenkrediten kann der Bundesrat internationale Vereinbarungen über Massnahmen nach diesem Gesetz abschliessen, unter Vorbehalt von Artikel 89 Absatz 4 der Bundesverfassung[^5].
 
-technische Zusammenarbeit, die im besonderen bezweckt, durch Vermittlung von Wissen und Erfahrung die Entfaltung der Menschen zu fördern und
-sie zu befähigen, ihre wirtschaftliche, soziale und kulturelle Entwicklung,
-innerhalb ihrer eigenen Gesellschaft, mitzugestalten;
+###### Art. 11 Private Bestrebungen
 
-b.
+<sup>1</sup> Der Bundesrat kann Bestrebungen privater Institutionen, die den Grundsätzen und Zielen dieses Gesetzes entsprechen, mit den ihm zur Verfügung stehenden Mitteln unterstützen. Die Institutionen haben eine angemessene Eigenleistung zu erbringen.
 
-Finanzhilfe, die im Besonderen zum Ausbau der wirtschaftlichen und sozialen Infrastruktur der Bestimmungsländer beiträgt;
+<sup>2</sup> Er kann zur Erfüllung der Ziele nach diesem Gesetz juristische Personen gründen oder beschliessen, dass der Bund sich an solchen beteiligt.[^6]
 
-c.
+###### Art. 12 Kantone, Gemeinden, öffentliche Institutionen
 
-handelspolitische Massnahmen, die im Besonderen bezwecken, die Entwicklungsländer besser am Welthandel zu beteiligen, damit sie aus ihm grösseren
-Nutzen ziehen können;
+Der Bundesrat kann mit Kantonen, Gemeinden und öffentlichen Institutionen bei Vorhaben der internationalen Entwicklungszusammenarbeit und humanitären Hilfe zusammenwirken und ihre Bestrebungen unterstützen.
 
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – BG
+###### Art. 13 Bundesverwaltung
 
-974.0
+Der Bundesrat sorgt für die verwaltungsinterne Koordination der internationalen Entwicklungszusammenarbeit und humanitären Hilfe. Er setzt ein interdepartementales Komitee ein.
 
-d.
+###### Art. 13a[^7] Datenbearbeitung
 
-Massnahmen zur Förderung des Einsatzes privatwirtschaftlicher Mittel, die
-die Entwicklung im Sinne des Artikels 5 begünstigen, namentlich von Investitionen;
+<sup>1</sup>
 
-e.
+Die zuständige Verwaltungseinheit kann von natürlichen oder juristischen Personen, die mit der Durchführung von Massnahmen nach diesem Gesetz betraut oder davon betroffen sind, namentlich folgende Daten bearbeiten:
 
-jede andere Form, die den in Artikel 5 genannten Zielen dient.
+- a. Name, Vorname und Geburtsdatum;
+- b. Heimatort, Staatsangehörigkeit und Passnummer;
+- c. Religion;
+- d. Zivilstand;
+- e. Versichertennummer der AHV;
+- f. Angaben zur beruflichen und militärischen Laufbahn;
+- g. Persönlichkeitsprofile;
+- h. politische und gewerkschaftliche Tätigkeiten;
+- i. Angaben zur Gesundheit.
 
-2 Verschiedene Formen der Entwicklungszusammenarbeit können verbunden wer-
+<sup>2</sup> Daten über die Gesundheit dürfen dem ärztlichen Dienst des Bundes oder der Schweizerischen Unfallversicherungsanstalt (Suva) übermittelt werden, sofern diese Stellen sie zur Erfüllung ihrer gesetzlichen Aufgabe benötigen.
 
-den, namentlich technische Zusammenarbeit und Finanzhilfe bei der Verwirklichung
-von Entwicklungsprogrammen und -projekten.
+###### Art. 14 Beratendes Organ
 
-3. Kapitel: Humanitäre Hilfe
-Art. 7
+<sup>1</sup> Der Bundesrat ernennt eine Beratende Kommission für internationale Zusammenarbeit[^8].
 
-Ziele
+<sup>2</sup> Die Kommission prüft namentlich Ziele und Rangfolge der Massnahmen. Fragen, die auch die Aussenwirtschaftspolitik berühren, werden an gemeinsamen Sitzungen mit der Konsultativen Kommission für die Handelspolitik beraten.
 
-Die humanitäre Hilfe soll mit Vorbeugungs- und Nothilfemassnahmen zur Erhaltung
-gefährdeten menschlichen Lebens sowie zur Linderung von Leiden beitragen; sie ist
-namentlich für die von Naturkatastrophen oder bewaffneten Konflikten heimgesuchte Bevölkerung bestimmt.
-Art. 8
+# 6. Kapitel: Schlussbestimmungen
 
-Formen
-
-1 Die humanitäre Hilfe kann folgende Formen annehmen:
-
-a.
-
-Sachleistungen, insbesondere Abgabe von Nahrungsmitteln;
-
-b.
-
-Geldbeiträge;
-
-c.
-
-Entsendung von Spezialisten und Einsatzgruppen, insbesondere im Katastrophenfall;
-
-d.
-
-jede andere Form, die den Zielen nach Artikel 7 dient.
-
-2 Wo es angezeigt erscheint, werden einzelne Formen der humanitären Hilfe mitein-
-
-ander verbunden.
-
-4. Kapitel: Finanzierung
-Art. 9
-1 Die Mittel für die internationale Entwicklungszusammenarbeit und humanitäre
-Hilfe werden als Rahmenkredite für jeweils mehrere Jahre bewilligt.
-2 Bei den Rahmenkreditvorlagen sind die Lage der schweizerischen Wirtschaft und
-
-der Bundesfinanzen sowie die Erfordernisse der benachteiligten Gebiete im Inland
-zu beachten.
-3 Der Bundesrat wacht über die wirksame Verwendung der nach diesem Gesetz
-
-bewilligten Mittel. Er erstattet darüber der Bundesversammlung Bericht, wenn er
-einen neuen Rahmenkredit beantragt.
-
-3
-
-974.0
-
-Wirtschaftliche und technische Zusammenarbeit
-
-5. Kapitel: Vollzug
-Art. 10
-
-Internationale Vereinbarungen
-
-Für die Verwendung der Gelder aus den Rahmenkrediten kann der Bundesrat internationale Vereinbarungen über Massnahmen nach diesem Gesetz abschliessen, unter
-Vorbehalt von Artikel 89 Absatz 4 der Bundesverfassung5.
-Art. 11
-
-Private Bestrebungen
-
-1 Der Bundesrat kann Bestrebungen privater Institutionen, die den Grundsätzen und
-
-Zielen dieses Gesetzes entsprechen, mit den ihm zur Verfügung stehenden Mitteln
-unterstützen. Die Institutionen haben eine angemessene Eigenleistung zu erbringen.
-2 Er kann zur Erfüllung der Ziele nach diesem Gesetz juristische Personen gründen
-
-oder beschliessen, dass der Bund sich an solchen beteiligt.6
-Art. 12
-
-Kantone, Gemeinden, öffentliche Institutionen
-
-Der Bundesrat kann mit Kantonen, Gemeinden und öffentlichen Institutionen bei
-Vorhaben der internationalen Entwicklungszusammenarbeit und humanitären Hilfe
-zusammenwirken und ihre Bestrebungen unterstützen.
-Art. 13
-
-Bundesverwaltung
-
-Der Bundesrat sorgt für die verwaltungsinterne Koordination der internationalen
-Entwicklungszusammenarbeit und humanitären Hilfe. Er setzt ein interdepartementales Komitee ein.
-Art. 13a7
-
-Datenbearbeitung
-
-1 Die zuständige Verwaltungseinheit kann von natürlichen oder juristischen Perso-
-
-nen, die mit der Durchführung von Massnahmen nach diesem Gesetz betraut oder
-davon betroffen sind, namentlich folgende Daten bearbeiten:
-
-5
-
-6
-7
-
-4
-
-a.
-
-Name, Vorname und Geburtsdatum;
-
-b.
-
-Heimatort, Staatsangehörigkeit und Passnummer;
-
-c.
-
-Religion;
-
-d.
-
-Zivilstand;
-
-e.
-
-AHV-Nummer;
-[BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom
-22. Jan. 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141. der
-BV vom 18. April 1999 (SR 101).
-Eingefügt durch Art. 21 Ziff. 3 des BG vom 24. März 2006 über die Zusammenarbeit
-mit den Staaten Osteuropas, in Kraft seit 1. Juni 2007 (SR 974.1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA (SR 235.2). Fassung gemäss Art. 21 Ziff. 3 des BG vom 24. März
-2006 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2007
-(SR 974.1).
-
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – BG
-
-f.
-
-Angaben zur beruflichen und militärischen Laufbahn;
-
-g.
-
-Persönlichkeitsprofile;
-
-h.
-
-politische und gewerkschaftliche Tätigkeiten;
-
-i.
-
-Angaben zur Gesundheit.
-
-974.0
-
-2 Daten über die Gesundheit dürfen dem ärztlichen Dienst des Bundes oder der
-
-Schweizerischen Unfallversicherungsanstalt (SUVA) übermittelt werden, sofern
-diese Stellen sie zur Erfüllung ihrer gesetzlichen Aufgabe benötigen.
-Art. 14
-
-Beratendes Organ
-
-1 Der Bundesrat ernennt eine beratende Kommission für internationale Entwick-
-
-lungszusammenarbeit.
-2 Die Kommission prüft namentlich Ziele und Rangfolge der Massnahmen. Fragen,
-
-die auch die Aussenwirtschaftspolitik berühren, werden an gemeinsamen Sitzungen
-mit der Konsultativen Kommission für die Handelspolitik beraten.
-
-6. Kapitel: Schlussbestimmungen
-Art. 15
-
-Ausführung
+###### Art. 15 Ausführung
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 16
 
-Aufhebung bisherigen Rechts
+###### Art. 16 Aufhebung bisherigen Rechts
 
-Der Bundesbeschluss vom 20. Dezember 19628 über den Abschluss von Vereinbarungen über die technische und wissenschaftliche Zusammenarbeit mit den Entwicklungsländern wird aufgehoben.
-Art. 17
+Der Bundesbeschluss vom 20. Dezember 1962[^9] über den Abschluss von Vereinbarungen über die technische und wissenschaftliche Zusammenarbeit mit den Entwicklungsländern wird aufgehoben.
 
-Referendum und Inkrafttreten
+###### Art. 17 Referendum und Inkrafttreten
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Datum des Inkrafttretens: 1. Juli 19779
+<sup>2</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-8
-9
+Datum des Inkrafttretens: 1. Juli 1977[^10]
 
-[AS 1963 371]
-BRB vom 29. Juni 1977 (AS 1977 1357)
-
-5
-
-974.0
-
-6
-
-Wirtschaftliche und technische Zusammenarbeit
+[^1]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 54, 166, 173 Abs. 1 Buchstabe a, 184 und 185 Abs. 1 der BV vom 18. April 1999 (SR 101).
+[^2]: Fassung gemäss Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA, in Kraft seit. 1. Sept. 2000 (AS 2000 1915; BBl 1995 9005).
+[^3]: BBl 1973 I 869
+[^4]: BBl 1975 I 487
+[^5]: [BS 1 3; AS 1977 807 2228]. Es handelt sich um Abs. 4 in der Fassung vom 22. Jan. 1939. Heute Abs. 3. Der genannten Bestimmung entspricht heute Art. 141 der BV vom 18. April 1999 (SR 101).
+[^6]: Eingefügt durch Art. 21 Ziff. 3 des BG vom 24. März 2006 über die Zusammenarbeit mit den Staaten Osteuropas (AS 2007 2387; BBl 2004 1953). Fassung gemäss Art. 19 Ziff. 2 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2017 (AS 2017 3219; BBl 2016 2333).
+[^7]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2000 über die Bearbeitung von Personendaten im EDA (AS 2000 1915; BBl 1995 9005). Fassung gemäss Art. 19 Ziff. 2 des BG vom 30. Sept. 2016 über die Zusammenarbeit mit den Staaten Osteuropas, in Kraft seit 1. Juni 2017 (AS 2017 3219; BBl 2016 2333).
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
+[^9]: [AS 1963 371]
+[^10]: BRB vom 29. Juni 1977
