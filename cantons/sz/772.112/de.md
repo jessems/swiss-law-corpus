@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.112"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85130/de"
+version: "2017-06-01"
+source: "https://www.lexfind.ch/tolv/85134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17264"
 format: "pdf-layout"
 ---
@@ -119,16 +119,18 @@ Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf 
 
 <sup>2</sup> Erlaubt ist nur eine Angelrute mit einem einfachen Angelhaken ohne Widerhaken mit natürlichem Köder. Köderfische dürfen nicht verwendet werden.
 
-###### § 15 Fanggeräte
+###### § 15[^3] Fanggeräte
 
 <sup>1</sup> Für die Sportfischerei sind ausschliesslich die nachstehend erwähnten Fanggeräte und Fangmethoden erlaubt:
 
-- a) Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken ohne Widerhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
-- b) Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken mit oder ohne Widerhaken.
-- c) Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder mehrendigen Angelhaken ohne Widerhaken.
-- d) Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten, Seehunden und Tiefseeschleicke mit einfachen oder mehrendigen Angelhaken mit oder ohne Widerhaken. Pro Boot sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
+- a) Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
+- b) Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken.
+- c) Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder mehrendigen Angelhaken.
+- d) Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten, Seehunden und Tiefseeschleicke mit einfachen oder mehrendigen Angelhaken. Pro Boot sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
 
 <sup>2</sup> Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
+
+<sup>3</sup> Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen
 
 ###### § 16 Beaufsichtigung
 
@@ -257,13 +259,128 @@ Zusätzlich zu den Strafbestimmungen und der Strafverfolgung im Sinne der §§ 1
 
 ###### § 30 Genehmigung, Veröffentlichung, Aufhebung bisheriger Bestimmungen
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen durch die zuständige Bundesbehörde, durch Beschluss der Fischereikommission auf den 1. Januar 2009[^3] in Kraft.
+<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen durch die zuständige Bundesbehörde, durch Beschluss der Fischereikommission auf den 1. Januar 2009[^4] in Kraft.
 
 <sup>2</sup> Sie sind durch die Kantone zu veröffentlichen.
 
-<sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission[^4] aufgehoben.
+<sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission[^5] aufgehoben.
 
-[^1]: GS 22-37.
+# Anhang über die Gerätschaften für die Berufsfischerei im Vierwaldstättersee
+
+(Vom 4. August 2008)
+
+Die Fischereikommission,
+
+in Anwendung von § 17 der Ausführungsbestimmungen zur Interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee,
+
+erlässt folgenden Anhang zu den Ausführungsbestimmungen über die Fischerei im Vierwaldstättersee:
+
+###### § 1[^6] Albelifischerei
+
+<sup>1</sup> Das Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
+
+| Höchstlänge | 80 m |
+|---|---|
+| Maximalhöhe | 180 cm |
+| Mindestmaschenweite | 24 mm |
+
+Pro Patent dürfen maximal je 13 Netze verwendet werden.
+
+<sup>2</sup> Das hohe Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
+
+| Höchstlänge | 80 m |
+|---|---|
+| Maximalhöhe | 6 m |
+| Mindestmaschenweite | 24 mm |
+
+Pro Patent dürfen maximal je 16 Netze verwendet werden.
+
+<sup>3</sup> Im Alpnachersee sind keine Albelinetze zugelassen.
+
+###### § 2[^7] Balchen-/Felchenfischerei
+
+<sup>1</sup> Das hohe Balchen-/Felchenschwebnetz ist wie folgt zugelassen:
+
+| Höchstlänge | 120 m |
+|---|---|
+| Maximalhöhe | 8 m |
+| Mindestmaschenweite | 38 mm |
+
+Pro Patent dürfen maximal 17 Netze verwendet werden.
+
+<sup>2</sup> Im Alpnachersee haben Netze für die Balchen-/Felchenfischerei eine Mindestmaschenweite von 34 mm aufzuweisen.
+
+###### § 3 Rötel (Saibling)-Fischerei
+
+Das Rötel (Saibling)-Netz ist wie folgt zugelassen:
+
+| Höchstlänge | 80 m |
+|---|---|
+| Maximalhöhe | 180 cm |
+| Mindestmaschenweite | 27 mm |
+
+Pro Patent dürfen je 16 Boden- und 16 Schwebnetze verwendet werden.
+
+###### § 4 Allgemeine Uferfischerei
+
+<sup>1</sup> Das Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
+
+| Höchstlänge | 80 m |
+|---|---|
+| Maximalhöhe | 180 cm |
+| Mindestmaschenweite | 27 mm |
+
+Pro Patent dürfen maximal 24 Netze verwendet werden.
+
+<sup>2</sup> Das hohe Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
+
+| Höchstlänge | 120 m |
+|---|---|
+| Maximalhöhe | 8 m |
+| Mindestmaschenweite | 45 mm |
+
+Pro Patent dürfen maximal 8 Netze verwendet werden.
+
+###### § 5 Zuggarnfischerei
+
+<sup>1</sup> Das Klusgarn ist mit folgenden Massen zugelassen:
+
+| Maschenweite des Sackes | 40 mm |
+|---|---|
+| Länge des Sackzipfels | 4 m |
+| Maschenweite des Sackzipfels | 35 mm |
+
+<sup>2</sup> Das Landgarn ist mit folgenden Massen zugelassen:
+
+| Maschenweite des Sackes | 30 mm |
+|---|---|
+
+<sup>3</sup> Das Klus- und Landgarn ist vom Patentinhaber persönlich zu ziehen.
+
+###### § 6 Reusenfischerei
+
+<sup>1</sup> Die Reusen haben folgende Maschen- bzw. Oeffnungsweite aufzuweisen:
+
+| Aalreuse | 20 mm |
+|---|---|
+| Übrige Reusen | 25 mm |
+
+<sup>2</sup> Ab 1. Juni sind die Reusen täglich zu heben.
+
+###### § 7 Sonderfänge
+
+<sup>1</sup> Für die Laichfischerei werden die zulässigen Fanggeräte in der Laichfangbewilligung umschrieben.
+
+<sup>2</sup> Für wissenschaftliche Untersuchungen und Demonstrationszwecke können von der Norm abweichende Fanggeräte eingesetzt werden.
+
+<sup>3</sup> Die Geschäftsstelle erteilt für die Sonderfänge eine Bewilligung. Sie orientiert die Kantonalen Fischereifachstellen.
+
+Dieser Anhang ist ein integrierender Bestandteil der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 4. Juni 2008.
+
+[^1]: GS 22-37 mit Änderungen vom 25. April 2017 (GS 25-4).
 [^2]: SRSZ 772.111.1.
-[^3]: Abl 2008 2392.
-[^4]: GS 19-5.
+[^3]: Abs. 1 geändert und Abs. 3 neu eingefügt durch Nachtrag vom 22. Juni 2015.
+[^4]: Abl 2008 2392; Änderungen vom 25. April 2017 am 1. Juni 2017 (Abl 2017 1570) in Kraft getreten.
+[^5]: GS 19-5.
+[^6]: Abs. 1 und 2 in der Fassung vom 25. April 2017.
+[^7]: Abs. 1 aufgehoben und Abs. 2 in der Fassung vom 25. April 2017, bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
