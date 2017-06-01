@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convenzione del 10 aprile 1972 che vieta la messa a punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) o a tossine e che disciplina la loro distruzione"
 lang: "it"
-version: "2015-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20150610/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20150610-it-pdf-a.pdf"
+version: "2017-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20170602/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20170602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 26 giugno 19732
 Istrumento di ratificazione depositato dalla Svizzera il 4 maggio 1976
 Entrata in vigore per la Svizzera il 4 maggio 1976
 
-(Stato 10 giugno 2015)
+(Stato 2 giugno 2017)
 
 Gli Stati partecipi della presente Convenzione,
 Decisi di operare per l’attuazione di progressi effettivi sulla via dei disarmo completo, compreso il divieto e la soppressione di tutti i tipi d’armi di distruzione di
@@ -47,10 +47,10 @@ provvedimenti efficaci, le armi di distruzione di massa pericolose come quelle
 implicanti l’impiego di agenti chimici o batteriologici (biologici),
 Riconoscendo che un’intesa sul divieto delle armi batteriologiche (biologiche) o a
 tossine rappresenta una prima tappa possibile verso l’attuazione di un accordo su
-
 RU 1976 1439; FF 1973 I 285
 1
-Dal testo originale francese.
+Il testo originale francese è pubblicato sotto lo stesso numero nell'edizione francese della
+presente Raccolta.
 2
 RU 1976 1429
 3
@@ -180,8 +180,6 @@ Convenzione al fine di esaminarne il funzionamento e di accertare se gli obietti
 enunciati nel preambolo e le disposizioni della Convenzione, comprese quelle relative ai negoziati sulle armi chimiche, siano in via d’attuazione. Per questo esame sarà
 tenuto conto di tutte le nuove realizzazioni scientifiche e tecniche in rapporto con la
 Convenzione.
-Art. XIII
-1. La presente Convenzione è conclusa per una durata illimitata.
 
 4
 
@@ -190,6 +188,8 @@ delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
 
 0.515.07
 
+Art. XIII
+1. La presente Convenzione è conclusa per una durata illimitata.
 2. Ciascuno Stato partecipe della presente Convenzione ha, nell’esercizio della sua
 sovranità nazionale, il diritto di recedere dalla Convenzione qualora ritenga che
 avvenimenti straordinari connessi col contenuto della medesima abbiano esposto a
@@ -243,7 +243,7 @@ delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
 
 0.515.07
 
-Campo d’applicazione il 10 giugno 201510
+Campo d’applicazione il 2 giugno 201710
 Stati partecipanti
 
 Ratifica
@@ -287,7 +287,6 @@ Cile
 Cina
 Hong Kong
 Cipro
-Colombia
 
 26 marzo
 3 giugno
@@ -325,7 +324,6 @@ Colombia
 15 novembre
 20 giugno
 6 novembre
-19 dicembre
 
 10
 
@@ -367,7 +365,6 @@ Entrata in vigore
 1984 A
 1997
 1973
-1983
 
 26 marzo
 3 giugno
@@ -405,7 +402,6 @@ Entrata in vigore
 15 novembre
 26 marzo
 26 marzo
-19 dicembre
 
 1975
 1992
@@ -443,10 +439,9 @@ Entrata in vigore
 1984
 1975
 1973
-1983
 
 RU 1976 1439, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872, 1991
-1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549 e 2015 2129.
+1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549, 2015 2129 e 2017 3621.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -463,15 +458,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Cook, Isole
 Corea (Nord)
 Corea (Sud)
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
 Danimarca
+Dominica
 Dominicana, Repubblica
 Ecuador
 El Salvador
@@ -493,6 +491,7 @@ Giordania
 Grecia
 Grenada
 Guatemala
+Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
@@ -503,20 +502,19 @@ Iran
 Irlanda
 Islanda
 Italia
-Kazakstan
-Kenya
-Kuwait
-Laos
 
+19 dicembre
 23 ottobre
 16 settembre
 4 dicembre
 13 marzo
 25 giugno
+23 marzo
 17 dicembre
 28 aprile
 21 aprile
 1° marzo
+1° agosto
 23 febbraio
 12 marzo
 31 dicembre
@@ -538,6 +536,7 @@ Laos
 10 dicembre
 22 ottobre
 19 settembre
+9 novembre
 16 gennaio
 20 agosto
 26 marzo
@@ -548,24 +547,23 @@ Laos
 27 ottobre
 15 febbraio
 30 maggio
-15 giugno
-7 gennaio
-18 luglio
-20 marzo
 
 8
 
 Entrata in vigore
 
+1983
 1978 A
 1975
 2008 A
 1987 A
 1987
+2016
 1973
 1993 S
 1976
 1973
+2016 S
 1973
 1975
 1991
@@ -587,6 +585,7 @@ Entrata in vigore
 1975
 1986 A
 1973
+2016 A
 1989 A
 1976 A
 2013
@@ -597,20 +596,19 @@ Entrata in vigore
 1972
 1973
 1975
-2007 A
-1976 A
-1972
-1973
 
+19 dicembre
 23 ottobre
 16 settembre
 4 dicembre
 13 marzo
 25 giugno
+23 marzo
 26 marzo
 8 ottobre
 21 aprile
 26 marzo
+3 novembre
 26 marzo
 12 marzo
 31 dicembre
@@ -632,6 +630,7 @@ Entrata in vigore
 10 dicembre
 22 ottobre
 26 marzo
+9 novembre
 16 gennaio
 20 agosto
 26 marzo
@@ -642,20 +641,19 @@ Entrata in vigore
 26 marzo
 26 marzo
 30 maggio
-15 giugno
-7 gennaio
-26 marzo
-26 marzo
 
+1983
 1978
 1975
 2008
 1987
 1987
+2016
 1975
 1991
 1976
 1975
+1978
 1975
 1975
 1991
@@ -677,6 +675,7 @@ Entrata in vigore
 1975
 1986
 1975
+2016
 1989
 1976
 2013
@@ -685,10 +684,6 @@ Entrata in vigore
 1992
 1975
 1975
-1975
-1975
-2007
-1976
 1975
 1975
 
@@ -706,6 +701,10 @@ successione (S)
 
 Entrata in vigore
 
+Kazakstan
+Kenya
+Kuwait
+Laos
 Lesotho
 Lettonia
 Libano
@@ -732,6 +731,7 @@ Montenegro
 Mozambico
 Myanmar
 Nauru
+Nepal
 Nicaragua
 Niger
 Nigeria
@@ -744,12 +744,11 @@ Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
 Sint Maarten
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
 
+15 giugno
+7 gennaio
+18 luglio
+20 marzo
 6 settembre
 6 febbraio
 26 marzo
@@ -776,6 +775,7 @@ Paraguay
 29 marzo
 1° dicembre
 5 marzo
+4 novembre
 7 agosto
 23 giugno
 3 luglio
@@ -786,6 +786,10 @@ Paraguay
 1° gennaio
 22 giugno
 
+2007 A
+1976 A
+1972
+1973
 1977
 1997 A
 1975
@@ -812,6 +816,7 @@ Paraguay
 2011 A
 2014
 2013 A
+2016
 1975
 1972
 1973
@@ -822,6 +827,10 @@ Paraguay
 1986
 1981
 
+15 giugno
+7 gennaio
+26 marzo
+26 marzo
 6 settembre
 6 febbraio
 26 marzo
@@ -848,6 +857,7 @@ Paraguay
 29 marzo
 1° dicembre
 5 marzo
+4 novembre
 7 agosto
 26 marzo
 26 marzo
@@ -858,6 +868,10 @@ Paraguay
 22 giugno
 22 giugno
 
+2007
+1976
+1975
+1975
 1977
 1997
 1975
@@ -884,6 +898,7 @@ Paraguay
 2011
 2014
 2013
+2016
 1975
 1975
 1975
@@ -896,35 +911,15 @@ Paraguay
 
 22 giugno
 22 giugno
-25 settembre
-20 febbraio
-20 marzo
-27 ottobre
-9 giugno
 
 1981
 1981
-1974
-2003 A
-1974
-1980 A
-1976 A
 
 22 giugno
 22 giugno
-26 marzo
-20 febbraio
-26 marzo
-27 ottobre
-9 giugno
 
 1981
 1981
-1975
-2003
-1975
-1980
-1976
 9
 
 0.515.07
@@ -938,13 +933,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
 Regno Unito
-Nuove Ebridi (Condominio
-franco-britannico)
 Territori sotto la sovranità
 territoriale del Regno Unito
 Romania
@@ -979,40 +977,49 @@ Thailandia
 Timor-Leste
 Togo
 Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
 
+25 settembre
+20 febbraio
+20 marzo
+27 ottobre
+9 giugno
 5 giugno
 25 gennaio
 15 maggio
 17 aprile
 26 marzo
 
+1974
+2003 A
+1974
+1980 A
+1976 A
 1985
 1973
 1975
 1975
 1975
 
+26 marzo
+20 febbraio
+26 marzo
+27 ottobre
+9 giugno
 5 giugno
 26 marzo
 15 maggio
 17 aprile
 26 marzo
 
+1975
+2003
+1975
+1980
+1976
 1985
 1975
 1975
 1975
-1975
-
-26 marzo
-
-1975 A
-
-26 marzo
-
 1975
 
 26 marzo
@@ -1048,9 +1055,6 @@ Turchia
 5 maggio
 10 novembre
 28 settembre
-19 luglio
-18 maggio
-25 ottobre
 
 1975 A
 1979
@@ -1085,9 +1089,6 @@ Turchia
 2003 A
 1976
 1976 A
-2007 A
-1973
-1974
 
 26 marzo
 26 luglio
@@ -1122,9 +1123,6 @@ Turchia
 5 maggio
 10 novembre
 28 settembre
-19 luglio
-26 marzo
-26 marzo
 
 1975
 1979
@@ -1159,9 +1157,6 @@ Turchia
 2003
 1976
 1976
-2007
-1975
-1975
 
 10
 
@@ -1177,24 +1172,32 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Trinidad e Tobago
+Tunisia
+Turchia
 Turkmenistan
 Ucraina
 Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+19 luglio
+18 maggio
+25 ottobre
 11 gennaio
 26 marzo
 12 maggio
 27 dicembre
 6 aprile
 2 gennaio
+6 settembre
 18 ottobre
 20 giugno
 1° giugno
@@ -1207,36 +1210,48 @@ Zimbabwe
 
 Entrata in vigore
 
+2007 A
+1973
+1974
 1996 A
 1975
 1992 A
 1972
 1981 A
 1996 A
+2016 S
 1978
 1980 A
 1979
 2008 A
 1990 A
 
+19 luglio
+26 marzo
+26 marzo
 11 gennaio
 26 marzo
 12 maggio
 26 marzo
 6 aprile
 2 gennaio
+30 luglio
 18 ottobre
 20 giugno
 1° giugno
 15 gennaio
 5 novembre
 
+2007
+1975
+1975
 1996
 1975
 1992
 1975
 1981
 1996
+1980
 1978
 1980
 1979
@@ -1264,7 +1279,6 @@ neutro, la Svizzera è tenuta di formulare la riserva di portata generale che la
 collaborazione nel quadro di detta convenzione non può andare oltre quanto le è imposto dal suo stesso statuto. Tale riserva concerne specialmente l’articolo VII della
 convenzione nonché qualsiasi clausola analoga che potrebbe sostituire o completare
 detta disposizione nella convenzione (o in un altro accordo).
-
 11
 
 0.515.07
