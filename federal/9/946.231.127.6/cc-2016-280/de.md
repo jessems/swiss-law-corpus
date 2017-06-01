@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Verordnung vom 18. Mai 2016 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170228-de-pdf-a.pdf"
+version: "2017-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Volksrepublik Korea
 
 946.231.127.6
 
-vom 18. Mai 2016 (Stand am 28. Februar 2017)
+vom 18. Mai 2016 (Stand am 2. Juni 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -908,60 +908,104 @@ Zolltarifnummer
 
 Warenbezeichnung
 
-1. 2701.1200;
-2701.1900;
-2701.2000
+1. 2701
 
-Kohle (Steinkohle: pulverisiert, andere, Briketts)
+Steinkohle; Briketts und ähnliche feste Brennstoffe aus
+Steinkohle
 
-2. 2601.1100;
-2601.1200
+2. 72
+73
+2601
 
-Eisen, Eisenerz (nicht agglomeriert, agglomeriert)
+Eisen und Stahl
+Waren aus Gusseisen, Eisen oder Stahl
+Eisenerze und ihre Konzentrate, einschliesslich Schwefelkiesabbrände
 
-3. 7108.1100;
-7108.1200
+3. 2616.9000
 
-Gold (Pulver, in anderen Rohformen)
+Edelmetallerze und ihre Konzentrate, ausgenommen Silbererze und ihre Konzentrate
+Gold (einschliesslich platiniertes Gold), in Rohform oder
+in Form von Halbzeug oder Pulver: zu nicht monetären
+Zwecken und zu monetären Zwecken
 
-4. 2614.000
+7108
 
-Titanerz
+4. 2614.0000
 
-5. 2615.9000
+Titanerze und ihre Konzentrate
 
-Vanadiumerz
+5. 2615
 
-6. 2530.9090
+Nioberze, Tantalerze, Vanadiumerze oder Zirkonerze und
+ihre Konzentrate
 
-Seltenerdmineralien
+6. 2612
+2617
+2805
 
-7. 2603.0000
+Uran- oder Thoriumerze und ihre Konzentrate
+Andere Erze und ihre Konzentrate
+Alkali- oder Erdalkalimetalle; Seltenerdmetalle, Scandium
+und Yttrium, auch untereinander gemischt oder legiert;
+Quecksilber
+Radioaktive chemische Elemente und radioaktive Isotope
+(einschliesslich der spaltbaren oder brütbaren chemischen
+Elemente und Isotope) und ihre Verbindungen; Mischungen
+und Rückstände, die solche Erzeugnisse enthalten
 
-Kupfer
+2844
 
-8. 2604.0000
+7. 74
+2603.0000
 
-Nickel
+Kupfer und Waren daraus
+Kupfererze und ihre Konzentrate
 
-9. 2616.1000
+8. 75
+2604.0000
 
-Silber
+Nickel und Waren daraus
+Nickelerze und ihre Konzentrate
 
-10. 2608.0000
+9. 7106
 
-Zink
+Silber (einschliesslich vergoldetes oder platiniertes Silber)
+in Rohform oder in Form von Halbzeug oder Pulver
+Silberplattierungen auf unedlen Metallen, in Rohform oder
+in Form von Halbzeug
+
+7107.0000
+10. 79
+2608.0000
 
 37
 
 16
 
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017
-(AS 2017 653).
+Zink und Waren daraus
+Zinkerze und ihre Konzentrate
+
+Fassung gemäss Ziff. I der V des WBF vom 1. Juni 2017, in Kraft seit 2. Juni 2017
+(AS 2017 3271).
 
 Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+11. 7114
+
+Gold- und Silberschmiedewaren und Teile davon, aus Edelmetallen oder Edelmetallplattierungen
+
+17
+
+946.231.127.6
+
+Aussenhandel
+
 Anhang 538
 (Art. 8)
 
@@ -1021,26 +1065,27 @@ Spiele;
 23. Infrastrukturinstallationen und Ausrüstungsgüter für Sportanlagen mit Luxuscharakter wie Skigebiete und Schwimmbadanlagen;
 38
 
+18
+
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017
 (AS 2017 653). Die Berichtigung vom 28. Febr. 2017 betrifft nur den italienischen Text
 (AS 2017 685).
 
-17
+Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
 
 946.231.127.6
-
-Aussenhandel
 
 24. Glaswaren aus Bleikristall;
 25. Schneemobile.
 26. Porzellanwaren mit einem Verkaufspreis von mehr als Fr. 100.–/Stück;
 27. Jagd- und Sportwaffen mit dazugehöriger Munition.
 
-18
-
-Massnahmen gegenüber der Demokratischen Volksrepublik Korea. V
+19
 
 946.231.127.6
+
+Aussenhandel
+
 Anhang 6
 (Art. 9 Abs. 1)
 
@@ -1056,15 +1101,9 @@ aufgenommen40.
 39
 40
 
+20
+
 Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
 Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen >
 Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen,
 Holzikofenweg 36, 3003 Bern bestellt werden.
-
-19
-
-946.231.127.6
-
-20
-
-Aussenhandel
