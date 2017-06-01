@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170228-it-pdf-a.pdf"
+version: "2017-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 18 maggio 2016 (Stato 28 febbraio 2017)
+del 18 maggio 2016 (Stato 2 giugno 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -873,59 +873,89 @@ Allegato 437
 (art. 7 cpv. 1)
 
 Materie prime
-Voce di tariffa doganale
+Voce di tariffa
 
-Designazione della merce
+Designazione delle merci
 
-1. 2701.1200;
-2701.1900;
-2701.2000
+1. 2701
 
-Carbone (carboni fossili: polverizzati, altri carboni fossili,
-mattonelle)
+Carboni fossili; mattonelle, ovoidi e combustibili solidi
+simili ottenuti da carboni fossili
 
-2. 2601.1100;
-2601.1200
+2. 72
+73
+2601
 
-Ferro, minerali ferrosi (non agglomerati, agglomerati)
+Ghisa, ferro e acciaio
+Lavori di ghisa, ferro o acciaio
+Minerali di ferro e loro concentrati, comprese le piriti
+di ferro arrostite (ceneri di piriti)
 
-3. 7108.1100;
-7108.1200
+3. 2616.9000
 
-Oro (polveri, in altre forme primarie)
+Minerali di metalli preziosi e loro concentrati, all’eccezione
+di minerali di argento e loro concentrati
+Oro (compreso l’oro platinato), greggio o semilavorato,
+o in polvere: per usi non monetari e per uso monetario
 
+7108
 4. 2614.0000
 
-Minerali di titanio
+Minerali di titanio e loro concentrati
 
-5. 2615.9000
+5. 2615
 
-Minerali di vanadio
+Minerali di niobio, di tantalio, di vanadio o di zirconio e loro
+concentrati
 
-6. 2530.9090
+6. 2612
+2617
+2805
 
-Terre rare
+Minerali di uranio o di torio e loro concentrati
+Altri minerali e loro concentrati
+Metalli alcalini o alcalino-terrosi; metalli delle terre rare,
+scandio e ittrio, anche miscelati o in lega fra loro; mercurio
+Elementi chimici radioattivi e isotopi radioattivi (compresi
+gli elementi chimici e gli isotopi fissili o fertili) e loro composti; miscele e residui contenenti tali prodotti
 
-7. 2603.0000
+2844
 
-Rame
+7. 74
+2603.0000
 
-8. 2604.0000
+Rame e lavori di rame
+Minerali di rame e loro concentrati
 
-Nichel
+8. 75
+2604.0000
 
-9. 2616.1000
+Nichel e lavori di nichel
+Minerali di nichel e loro concentrati
 
-Argento
+9. 7106
 
-10. 2608.0000
+Argento (compreso l’argento dorato e l’argento platinato),
+greggio o semilavorato, o in polvere
+Metalli comuni placcati o doppiati di argento, greggi
+o semilavorati
 
-Zinco
+7107.0000
+10. 79
+2608.0000
+
+Zinco e lavori di zinco
+Minerali di zinco e loro concentrati
+
+11. 7114
+
+Oggetti di oreficeria e loro parti, di metalli preziosi
+o di placcati o doppiati di metalli preziosi
 
 37
 
-Aggiornato dal n. II cpv. 2 dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017
-(RU 2017 653).
+Nuovo testo giusta il n. I dell’O del DEFR del 1° giu. 2017, in vigore dal 2 giu. 2017
+(RU 2017 3271).
 
 15
 
