@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2017-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170228-fr-pdf-a.pdf"
+version: "2017-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20170602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-280-20170602-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre
 de la République populaire démocratique de Corée
-du 18 mai 2016 (Etat le 28 février 2017)
+du 18 mai 2016 (Etat le 2 juin 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -939,60 +939,105 @@ Numéro du tarif
 
 Désignation de la marchandise
 
-1. 2701.1200;
-2701.1900;
-2701.2000
+1. 2701
 
-Charbon (houille, pulvérisée, autres houilles, briquettes)
+Houilles; briquettes, boulets et combustibles solides similaires obtenus à partir de la houille
 
-2. 2601.1100;
-2601.1200
+2. 72
+73
+2601
 
-Fer, minerai de fer (non aggloméré; aggloméré)
+Fonte, fer et acier
+Ouvrages en fonte, fer ou acier
+Minerais de fer et leurs concentrés, y compris les pyrites de
+fer grillées (cendres de pyrites)
 
-3. 7108.1100;
-7108.1200
+3. 2616.9000
 
-Or (poudres; sous autres formes brutes)
+Minerais de métaux précieux et leurs concentrés, à
+l’exception des minerais d’argent et leurs concentrés
+Or (y compris l’or platiné), sous formes brutes ou
+mi-ouvrées, ou en poudre: à usages non monétaires et à
+usages monétaires
+
+7108
 
 4. 2614.0000
 
-Minerai de titane
+Minerais de titane et leurs concentrés
 
-5. 2615.9000
+5. 2615
 
-Minerai de vanadium
+Minerais de niobium, de tantale, de vanadium ou de zirconium et leurs concentrés
 
-6. 2530.9090
+6. 2612
+2617
+2805
 
-Minéraux de terres rares
+Minerais d’uranium ou de thorium et leurs concentrés
+Autres minerais et leurs concentrés
+Métaux alcalins ou alcalino-terreux; métaux de terres rares,
+scandium et yttrium, même mélangés ou alliés entre eux;
+mercure
+Éléments chimiques radioactifs et isotopes radioactifs
+(y compris les éléments chimiques et isotopes fissiles ou
+fertiles) et leurs composés; mélanges et résidus contenant
+ces produits
 
-7. 2603.0000
+2844
 
-Cuivre
+7. 74
+2603.0000
 
-8. 2604.0000
+Cuivre et ouvrages en cuivre
+Minerais de cuivre et leurs concentrés
 
-Nickel
+8. 75
+2604.0000
 
-9. 2616.1000
+Nickel et ouvrages en nickel
+Minerais de nickel et leurs concentrés
 
-Argent
+9. 7106
 
-10. 2608.0000
+Argent (y compris l’argent doré ou vermeil et l’argent
+platiné), sous formes brutes ou mi-ouvrées, ou en poudre
+Plaqué ou doublé d’argent sur métaux communs, sous
+formes brutes ou mi-ouvrées
 
-Zinc
+7107.0000
+10. 79
+2608.0000
 
 37
 
 16
 
-Mise à jour selon le ch. II al. 2 de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017
-(RO 2017 653).
+Zinc et ouvrages en zinc
+Minerais de zinc et leurs concentrés
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 1er juin 2017, en vigueur depuis le
+2 juin 2017 (RO 2017 3271).
 
 Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
+
+Numéro du tarif
+
+Désignation de la marchandise
+
+11. 7114
+
+Articles d’orfèvrerie et leurs parties, en métaux précieux ou
+en plaqués ou doublés de métaux précieux
+
+17
+
+946.231.127.6
+
+Commerce extérieur
+
 Annexe 538
 (art. 8)
 
@@ -1055,15 +1100,15 @@ l’introduction d’une pièce de monnaie ou d’un billet de banque.
 
 38
 
+18
+
 Mise à jour selon le ch. II al. 2 de l’O du 22 fév. 2017, en vigueur depuis le 22 fév. 2017
 (RO 2017 653). L’erratume du 28 fév. 2017 ne concerne que le texte italien
 (RO 2017 685).
 
-17
+Mesures à l’encontre de la République populaire démocratique de Corée. O
 
 946.231.127.6
-
-Commerce extérieur
 
 23. Infrastructures et biens d’équipement pour des installations sportives à
 caractère de luxe, par exemple les domaines skiables et les installations
@@ -1073,11 +1118,12 @@ nautiques.
 26. Porcelaines dont le prix de vente est supérieur à 100 francs l’unité.
 27. Armes de chasse et de sport, et leurs munitions.
 
-18
-
-Mesures à l’encontre de la République populaire démocratique de Corée. O
+19
 
 946.231.127.6
+
+Commerce extérieur
+
 Annexe 6
 (art. 9, al. 1)
 
@@ -1094,17 +1140,11 @@ les Nations Unies40.
 39
 40
 
+20
+
 La liste peut être consultée sur www.un.org/en/sc/ > Organes subsidiaires > Sanctions >
 Comité des sanctions 1718 (RPDC) > Matériaux relatifs à la liste de sanctions.
 La banque de données SESAM est librement accessible sur www.seco.admin.ch >
 Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions
 > Sanctions/Embargos. Une version imprimée de la liste peut être commandée auprès du
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-
-19
-
-946.231.127.6
-
-20
-
-Commerce extérieur
