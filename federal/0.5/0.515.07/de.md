@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen"
 lang: "de"
-version: "2015-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20150610/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20150610-de-pdf-a.pdf"
+version: "2017-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20170602/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20170602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 26. Juni 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 4. Mai 1976
 In Kraft getreten für die Schweiz am 4. Mai 1976
 
-(Stand am 10. Juni 2015)
+(Stand am 2. Juni 2017)
 
 Die Vertragsstaaten dieses Übereinkommens
 entschlossen zu handeln, um wirksame Fortschritte auf dem Wege zur allgemeinen
@@ -49,7 +49,7 @@ Massenvernichtungswaffen wie diejenigen, die chemische oder bakteriologische
 (biologische) Agenzien verwenden, durch wirksame Massnahmen aus den Waffenbeständen der Staaten zu entfernen,
 AS 1976 1438; BBl 1973 I 295
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
+Der französische Text findet sich unter der gleichen Nummer in der entsprechenden
 Ausgabe dieser Sammlung.
 2
 AS 1976 1429
@@ -99,9 +99,9 @@ noch zu veranlassen, sie herzustellen oder in anderer Weise zu erwerben.
 
 2
 
-Verbot der Entwicklung, Herstellung und Lagerung
-bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie
-über die Vernichtung solcher Waffen. Übereink.
+Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer
+(biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung
+solcher Waffen. Übereink.
 
 0.515.07
 
@@ -131,6 +131,12 @@ Jeder Vertragsstaat des Übereinkommens verpflichtet sich, jeder Vertragspartei,
 darum ersucht, im Einklang mit der Satzung der Vereinten Nationen Hilfe zu gewähren oder Hilfeleistungen zu unterstützen, falls der Sicherheitsrat feststellt, dass diese
 Vertragspartei als Ergebnis der Verletzung dieses Übereinkommens einer Gefahr
 ausgesetzt worden ist.
+Art. VIII
+Keine Bestimmung dieses Übereinkommens ist so auszulegen, als begrenze oder
+mindere sie in irgendeiner Weise die von einem Staat aufgrund des in Genf am
+17. Juni 19254 unterzeichneten Protokolls über das Verbot der Verwendung von er4
+
+SR 0.515.105
 
 3
 
@@ -138,10 +144,7 @@ ausgesetzt worden ist.
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Art. VIII
-Keine Bestimmung dieses Übereinkommens ist so auszulegen, als begrenze oder
-mindere sie in irgendeiner Weise die von einem Staat aufgrund des in Genf am
-17. Juni 19254 unterzeichneten Protokolls über das Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen und von bakteriologischen Mitteln im
+stickenden, giftigen oder ähnlichen Gasen und von bakteriologischen Mitteln im
 Kriege übernommenen Verpflichtungen.
 Art. IX
 Jeder Vertragsstaat dieses Übereinkommens bekräftigt das anerkannte Ziel des
@@ -165,23 +168,18 @@ Art. XI
 Jeder Vertragsstaat kann Änderungen dieses Übereinkommens vorschlagen. Änderungen treten für jeden Vertragsstaat, der sie annimmt, nach ihrer Annahme durch
 eine Mehrheit der Vertragsstaaten des Übereinkommens in Kraft; danach treten sie
 für jeden weiteren Vertragsstaat am Tage der Annahme durch ihn in Kraft.
-
-4
-
-4
-
-SR 0.515.105
-
-Verbot der Entwicklung, Herstellung und Lagerung
-bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie
-über die Vernichtung solcher Waffen. Übereink.
-
-0.515.07
-
 Art. XII
 Fünf Jahre nach dem Inkrafttreten dieses Übereinkommens oder, wenn eine Mehrheit der Vertragsparteien des Übereinkommens durch einen an die Depositarregierungen gerichteten entsprechenden Vorschlag darum ersucht, zu einem früheren
 Zeitpunkt, wird in Genf (Schweiz) eine Konferenz der Vertragsstaaten des Übereinkommens zu dem Zweck abgehalten, die Wirkungsweise dieses Übereinkommens zu
 überprüfen, um sicherzustellen, dass die Ziele der Präambel und die Bestimmungen
+4
+
+Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer
+(biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung
+solcher Waffen. Übereink.
+
+0.515.07
+
 des Vertrages, einschliesslich jener betreffend die Verhandlungen über chemische
 Waffen, verwirklicht werden. Bei dieser Überprüfung werden die für dieses Übereinkommen erheblichen neuen wissenschaftlichen und technologischen Entwicklungen berücksichtigt.
 Art. XIII
@@ -208,6 +206,9 @@ dieses Übereinkommens hinterlegt werden, tritt es am Tag der Hinterlegung ihrer
 Ratifikations- oder Beitrittsurkunden in Kraft.
 5. Die Depositarregierungen haben allen Unterzeichnerstaaten und beitretenden
 Staaten unverzüglich den Tag jeder Unterzeichnung, den Tag der Hinterlegung jeder
+Ratifikations- oder Beitrittsurkunde, den Tag des Inkrafttretens dieses Übereinkommens und den Erhalt sonstiger Mitteilungen bekanntzugeben.
+6. Dieses Übereinkommen wird von den Depositarregierungen nach Artikel 102 der
+Satzung der Vereinten Nationen registriert.
 
 5
 
@@ -215,9 +216,6 @@ Staaten unverzüglich den Tag jeder Unterzeichnung, den Tag der Hinterlegung jed
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Ratifikations- oder Beitrittsurkunde, den Tag des Inkrafttretens dieses Übereinkommens und den Erhalt sonstiger Mitteilungen bekanntzugeben.
-6. Dieses Übereinkommen wird von den Depositarregierungen nach Artikel 102 der
-Satzung der Vereinten Nationen registriert.
 Art. XV
 Dieses Übereinkommen, dessen englischer, russischer, französischer, spanischer und
 chinesischer Wortlaut gleichermassen verbindlich ist, ist in den Archiven der Depositarregierungen zu hinterlegen. Diese übermitteln den Regierungen der Unterzeichnerstaaten und der beitretenden Staaten gehörig beglaubigte Abschriften.
@@ -228,13 +226,13 @@ April neunzehnhundertzweiundsiebzig.
 
 6
 
+Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer
+(biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung
+solcher Waffen. Übereink.
+
 0.515.07
 
-Verbot der Entwicklung, Herstellung und Lagerung
-bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie
-über die Vernichtung solcher Waffen. Übereink.
-
-Geltungsbereich am 10. Juni 20155
+Geltungsbereich am 2. Juni 20175
 Vertragsstaaten
 
 Ratifikation
@@ -275,10 +273,9 @@ China
 Hongkong
 Cook-Inseln
 Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
-Dominikanische Republik
-Ecuador
 
 26. März
 1975
@@ -338,14 +335,12 @@ Ecuador
 1997
 4. Dezember 2008 B
 17. Dezember 1973
+23. März
+2016
 1. März
 1973
 7. April
 1983
-23. Februar
-1973
-12. März
-1975
 
 26. März
 1975
@@ -405,19 +400,17 @@ Ecuador
 4. Dezember 2008
 26. März
 1975
+23. März
+2016
 26. März
 1975
 7. April
 1983
-26. März
-1975
-12. März
-1975
 
 5
 
 AS 1976 1438, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872,
-1991 1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549 und 2015 2129.
+1991 1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549, 2015 2129, 2017 3621.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -435,6 +428,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
+Ecuador
 El Salvador
 Estland
 Fidschi
@@ -447,6 +443,7 @@ Ghana
 Grenada
 Griechenland
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Heiliger Stuhl
@@ -475,11 +472,13 @@ Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
-Kuwait
-Laos
-Lesotho
-Lettland
 
+1. August
+2016 N
+23. Februar
+1973
+12. März
+1975
 31. Dezember 1991
 7. Juni
 1993 B
@@ -499,6 +498,7 @@ Lettland
 1986 B
 10. Dezember 1975
 19. September 1973
+9. November 2016 B
 20. August
 1976 B
 26. März
@@ -552,14 +552,12 @@ Lettland
 1993 N
 21. April
 1976
-18. Juli
-1972
-20. März
-1973
-6. September 1977
-6. Februar
-1997 B
 
+3. November 1978
+26. März
+1975
+12. März
+1975
 31. Dezember 1991
 7. Juni
 1993
@@ -581,6 +579,7 @@ Lettland
 10. Dezember 1975
 26. März
 1975
+9. November 2016
 20. August
 1976
 26. März
@@ -635,21 +634,14 @@ Lettland
 1991
 21. April
 1976
-26. März
-1975
-26. März
-1975
-6. September 1977
-6. Februar
-1997
 
 8
 
-0.515.07
+Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer
+(biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung
+solcher Waffen. Übereink.
 
-Verbot der Entwicklung, Herstellung und Lagerung
-bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie
-über die Vernichtung solcher Waffen. Übereink.
+0.515.07
 
 Vertragsstaaten
 
@@ -659,6 +651,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kuwait
+Laos
+Lesotho
+Lettland
 Libanon
 Libyen
 Liechtenstein
@@ -683,6 +679,7 @@ Montenegro
 Mosambik
 Myanmar
 Nauru
+Nepal
 Neuseeland
 Nicaragua
 Niederlande
@@ -696,12 +693,14 @@ Nigeria
 Norwegen
 Oman
 Österreich*
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
 
+18. Juli
+1972
+20. März
+1973
+6. September 1977
+6. Februar
+1997 B
 26. März
 1975
 19. Januar
@@ -744,6 +743,7 @@ Paraguay
 1. Dezember 2014
 5. März
 2013 B
+4. November 2016
 13. Dezember 1972
 7. August
 1975
@@ -754,6 +754,13 @@ Paraguay
 22. Juni
 1981
 
+26. März
+1975
+26. März
+1975
+6. September 1977
+6. Februar
+1997
 26. März
 1975
 19. Januar
@@ -797,6 +804,7 @@ Paraguay
 1. Dezember 2014
 5. März
 2013
+4. November 2016
 26. März
 1975
 7. August
@@ -809,28 +817,12 @@ Paraguay
 1981
 
 22. Juni
-1981
 22. Juni
-1981
 23. Juni
-1972
 3. Juli
-1973
 1. August
-1973
 31. März
-1992 B
 10. August
-1973
-25. September 1974
-20. Februar
-2003 B
-20. März
-1974
-27. Oktober
-1980 B
-9. Juni
-1976 B
 
 22. Juni
 22. Juni
@@ -839,11 +831,14 @@ Paraguay
 26. März
 31. März
 26. März
-26. März
-20. Februar
-26. März
-27. Oktober
-9. Juni
+
+1981
+1981
+1972
+1973
+1973
+1992 B
+1973
 
 1981
 1981
@@ -852,11 +847,6 @@ Paraguay
 1975
 1992
 1975
-1975
-2003
-1975
-1980
-1976
 9
 
 0.515.07
@@ -871,6 +861,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
 Peru
 Philippinen
 Polen
@@ -910,12 +905,16 @@ Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Uganda
-Ukraine
 
+25. September 1974
+20. Februar
+2003 B
+20. März
+1974
+27. Oktober
+1980 B
+9. Juni
+1976 B
 5. Juni
 1985
 21. Mai
@@ -987,17 +986,17 @@ Ukraine
 2007 B
 24. März
 1993 N
-18. Mai
-1973
-25. Oktober
-1974
-11. Januar
-1996 B
-12. Mai
-1992 B
+
 26. März
 1975
-
+20. Februar
+2003
+26. März
+1975
+27. Oktober
+1980
+9. Juni
+1976
 5. Juni
 1985
 26. März
@@ -1070,24 +1069,14 @@ Ukraine
 2007
 1. Januar
 1993
-26. März
-1975
-26. März
-1975
-11. Januar
-1996
-12. Mai
-1992
-26. März
-1975
 
 10
 
-0.515.07
+Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer
+(biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung
+solcher Waffen. Übereink.
 
-Verbot der Entwicklung, Herstellung und Lagerung
-bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie
-über die Vernichtung solcher Waffen. Übereink.
+0.515.07
 
 Vertragsstaaten
 
@@ -1097,9 +1086,15 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
@@ -1107,17 +1102,25 @@ Vereinigtes Königreich
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-Neue Hebriden (Kondominium
-Frankreichs und des
-Vereinigten Königreichs)
 Vietnam
 Zypern
 
+18. Mai
+1973
+25. Oktober
+1974
+11. Januar
+1996 B
+12. Mai
+1992 B
+26. März
+1975
 27. Dezember 1972
 6. April
 1981 B
 2. Januar
 1996 B
+6. September 2016 N
 18. Oktober
 1978
 19. Juni
@@ -1127,28 +1130,32 @@ Zypern
 26. März
 1975
 
+26. März
+26. März
+11. Januar
+12. Mai
+26. März
 26. März
 6. April
 2. Januar
+30. Juli
 18. Oktober
 19. Juni
 26. März
 26. März
 
 1975
+1975
+1996
+1992
+1975
+1975
 1981
 1996
+1980
 1978
 2008
 1975
-1975
-
-26. März
-
-1975 B
-
-26. März
-
 1975
 
 26. März
@@ -1175,21 +1182,23 @@ Status der immerwährenden Neutralität und die Mitgliedschaft bei den Vereinten
 Nationen gezogenen Grenzen hinausgehen kann.
 Dieser Vorbehalt bezieht sich insbesondere auf Artikel VII dieses Übereinkommens
 sowie auf jede gleichartige Bestimmung, die diesen Artikel ersetzt oder ergänzt.
+
 Schweiz
 1. Da das Übereinkommen ebenfalls die für den Einsatz von biologischen Agenzien
 und Toxinen zu kriegerischen Zwecken bestimmten Waffen, Ausrüstungen oder
 Vektoren erfasst, können sich in seinem Anwendungsbereich Abgrenzungsschwierigkeiten ergeben, da es kaum solche spezifischen Waffen, Ausrüstungen oder
 Vektoren gibt. Die Schweiz behält sich daher vor, selbst zu entscheiden, welche
 Hilfsmittel unter diese Begriffe fallen.
-2. Im Hinblick auf die ihr aus dem Status eines immerwährenden neutralen Staates
-erwachsenden Pflichten ist die Schweiz gehalten, den allgemeinen Vorbehalt zu
-machen, dass ihre Mitarbeit im Rahmen dieses Übereinkommens nicht über den
+
 11
 
 0.515.07
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+2. Im Hinblick auf die ihr aus dem Status eines immerwährenden neutralen Staates
+erwachsenden Pflichten ist die Schweiz gehalten, den allgemeinen Vorbehalt zu
+machen, dass ihre Mitarbeit im Rahmen dieses Übereinkommens nicht über den
 durch ihren Status gesetzten Rahmen hinausgehen kann. Dieser Vorbehalt bezieht
 sich insbesondere auf Artikel VII des Übereinkommens sowie auf jede analoge
 Klausel, welche diese Bestimmung im Übereinkommen (oder in einer anderen

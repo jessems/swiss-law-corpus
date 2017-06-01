@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convention du 10 avril 1972 sur l'interdiction de la mise au point, de la fabrication et du stockage des armes bactériologiques (biologiques) ou à toxines et sur leur destruction"
 lang: "fr"
-version: "2015-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20150610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20150610-fr-pdf-a.pdf"
+version: "2017-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20170602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20170602-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 juin 19731
 Instrument de ratification déposé par la Suisse le 4 mai 1976
 Entrée en vigueur pour la Suisse le 4 mai 1976
 
-(Etat le 10 juin 2015)
+(Etat le 2 juin 2017)
 
 Les Etats parties à la présente Convention,
 résolus à travailler en vue de la réalisation de progrès effectifs sur la voie du désarmement général et complet, y compris l’interdiction et la suppression de tous les types d’armes de destruction massive, et étant convaincus que l’interdiction de la mise
@@ -233,7 +233,7 @@ bactériologiques (biologiques) ou à toxines et sur leur destruction. Conv.
 
 0.515.07
 
-Champ d’application le 10 juin 20154
+Champ d’application le 2 juin 20174
 Etats parties
 
 Ratification
@@ -436,7 +436,7 @@ Entrée en vigueur
 1975
 
 RO 1976 1444, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872, 1991
-1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549, 2015 2129.
+1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549, 2015 2129, 2017 3621.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -459,9 +459,11 @@ Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
+Dominique
 El Salvador
 Emirats arabes unis
 Equateur
@@ -479,6 +481,7 @@ Ghana
 Grèce
 Grenade
 Guatemala
+Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
@@ -494,9 +497,6 @@ Islande
 Italie
 Jamaïque
 Japon
-Jordanie
-Kazakhstan
-Kenya
 
 19 décembre
 23 octobre
@@ -504,9 +504,11 @@ Kenya
 13 mars
 25 juin
 17 décembre
+23 mars
 28 avril
 21 avril
 1er mars
+1er août
 31 décembre
 19 juin
 12 mars
@@ -524,6 +526,7 @@ Kenya
 10 décembre
 22 octobre
 19 septembre
+9 novembre
 16 janvier
 20 août
 26 mars
@@ -539,9 +542,6 @@ Kenya
 30 mai
 13 août
 8 juin
-30 mai
-15 juin
-7 janvier
 
 8
 
@@ -553,9 +553,11 @@ Entrée en vigueur
 1987 A
 1987
 1973
+2016
 1993 S
 1976
 1973
+2016 S
 1991
 2008
 1975
@@ -573,6 +575,7 @@ Entrée en vigueur
 1975
 1986 A
 1973
+2016 A
 1989 A
 1976 A
 2013
@@ -588,9 +591,6 @@ Entrée en vigueur
 1975
 1975 A
 1982
-1975
-2007 A
-1976 A
 
 19 décembre
 23 octobre
@@ -598,9 +598,11 @@ Entrée en vigueur
 13 mars
 25 juin
 26 mars
+23 mars
 8 octobre
 21 avril
 26 mars
+3 novembre
 31 décembre
 19 juin
 12 mars
@@ -618,6 +620,7 @@ Entrée en vigueur
 10 décembre
 22 octobre
 26 mars
+9 novembre
 16 janvier
 20 août
 26 mars
@@ -633,9 +636,6 @@ Entrée en vigueur
 30 mai
 13 août
 8 juin
-30 mai
-15 juin
-7 janvier
 
 1983
 1978
@@ -643,9 +643,11 @@ Entrée en vigueur
 1987
 1987
 1975
+2016
 1991
 1976
 1975
+1978
 1991
 2008
 1975
@@ -663,6 +665,7 @@ Entrée en vigueur
 1975
 1986
 1975
+2016
 1989
 1976
 2013
@@ -678,9 +681,6 @@ Entrée en vigueur
 1975
 1975
 1982
-1975
-2007
-1976
 
 Interdiction de la mise au point, de la fabrication et du stockage des armes
 bactériologiques (biologiques) ou à toxines et sur leur destruction. Conv.
@@ -692,6 +692,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
+Kazakhstan
+Kenya
 Koweït
 Laos
 Lesotho
@@ -719,6 +722,7 @@ Monténégro
 Mozambique
 Myanmar
 Nauru
+Népal
 Nicaragua
 Niger
 Nigéria
@@ -731,11 +735,10 @@ Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Bas
-Aruba
-Curaçao
 
+30 mai
+15 juin
+7 janvier
 18 juillet
 20 mars
 6 septembre
@@ -763,6 +766,7 @@ Curaçao
 29 mars
 1er décembre
 5 mars
+4 novembre
 7 août
 23 juin
 3 juillet
@@ -775,15 +779,14 @@ Curaçao
 20 février
 20 mars
 27 octobre
-9 juin
-22 juin
-1er janvier
-22 juin
 
 0.515.07
 
 Entrée en vigueur
 
+1975
+2007 A
+1976 A
 1972
 1973
 1977
@@ -811,6 +814,7 @@ Entrée en vigueur
 2011 A
 2014
 2013 A
+2016
 1975
 1972
 1973
@@ -823,11 +827,10 @@ Entrée en vigueur
 2003 A
 1974
 1980 A
-1976 A
-1981
-1986
-1981
 
+30 mai
+15 juin
+7 janvier
 26 mars
 26 mars
 6 septembre
@@ -855,6 +858,7 @@ Entrée en vigueur
 29 mars
 1er décembre
 5 mars
+4 novembre
 7 août
 26 mars
 26 mars
@@ -867,11 +871,10 @@ Entrée en vigueur
 20 février
 26 mars
 27 octobre
-9 juin
-22 juin
-22 juin
-22 juin
 
+1975
+2007
+1976
 1975
 1975
 1977
@@ -899,6 +902,7 @@ Entrée en vigueur
 2011
 2014
 2013
+2016
 1975
 1975
 1975
@@ -911,10 +915,6 @@ Entrée en vigueur
 2003
 1975
 1980
-1976
-1981
-1981
-1981
 9
 
 0.515.07
@@ -923,6 +923,15 @@ Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Paraguay
+Pays-Bas
+Aruba
+Curaçao
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
 Sint Maarten
@@ -935,7 +944,6 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
-Nouvelles-Hébrides (condominium franco-britannique)
 Territoires sous la souveraineté
 territoriale du Royaume-Uni
 Russie
@@ -964,16 +972,26 @@ Tadjikistan
 Taïwan (Taipei chinois)
 Thaïlande
 Timor-Leste
-Togo
-Tonga
-10
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+9 juin
+22 juin
+1er janvier
+22 juin
 
-Entrée en vigueur
+1976 A
+1981
+1986
+1981
+
+9 juin
+22 juin
+22 juin
+22 juin
+
+1976
+1981
+1981
+1981
 
 22 juin
 22 juin
@@ -1024,14 +1042,6 @@ Entrée en vigueur
 1975
 
 26 mars
-
-1975 A
-
-26 mars
-
-1975
-
-26 mars
 26 mars
 20 mai
 2 avril
@@ -1058,8 +1068,6 @@ Entrée en vigueur
 9 février
 28 mai
 5 mai
-10 novembre
-28 septembre
 
 1975 A
 1975
@@ -1088,8 +1096,6 @@ Entrée en vigueur
 1973
 1975
 2003 A
-1976
-1976 A
 
 26 mars
 26 mars
@@ -1118,8 +1124,6 @@ Entrée en vigueur
 26 mars
 28 mai
 5 mai
-10 novembre
-28 septembre
 
 1975
 1975
@@ -1148,8 +1152,10 @@ Entrée en vigueur
 1975
 1975
 2003
-1976
-1976
+
+10
+
+Entrée en vigueur
 
 Interdiction de la mise au point, de la fabrication et du stockage des armes
 bactériologiques (biologiques) ou à toxines et sur leur destruction. Conv.
@@ -1161,24 +1167,30 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+10 novembre
+28 septembre
 19 juillet
 18 mai
 11 janvier
 25 octobre
 26 mars
 6 avril
+6 septembre
 18 octobre
 20 juin
 1er juin
@@ -1191,36 +1203,45 @@ Zimbabwe
 
 Entrée en vigueur
 
+1976
+1976 A
 2007 A
 1973
 1996 A
 1974
 1975
 1981 A
+2016 S
 1978
 1980 A
 1979
 2008 A
 1990 A
 
+10 novembre
+28 septembre
 19 juillet
 26 mars
 11 janvier
 26 mars
 26 mars
 6 avril
+30 juillet
 18 octobre
 20 juin
 1er juin
 15 janvier
 5 novembre
 
+1976
+1976
 2007
 1975
 1996
 1975
 1975
 1981
+1980
 1978
 1980
 1979
@@ -1249,7 +1270,6 @@ Suisse est tenue de faire la réserve de portée générale que sa collaboration
 cadre de cette convention ne peut aller au-delà de ce que ce statut lui impose. Cette
 réserve vise spécialement l’article VII de la convention ainsi que toute clause analogue qui pourrait remplacer ou compléter cette disposition dans la convention (ou
 dans un autre arrangement).
-
 11
 
 0.515.07
