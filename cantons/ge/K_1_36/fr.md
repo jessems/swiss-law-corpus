@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/174983/fr"
+version: "2017-06-03"
+source: "https://www.lexfind.ch/tolv/174984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -57,6 +57,10 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 Art. 7 Affectation et utilisation
 1 Le département de l’emploi, des affaires sociales et de la santé (16) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures.
 2 Le Conseil d'Etat fixe la procédure d'attribution.
+Art. 7A (18) Marchés publics
+1 Dans les procédures de passation des marchés publics non soumis aux traités internationaux, l’autorité adjudicatrice peut, dans les critères d’adjudication, tenir compte de l’emploi de
+personnes handicapées pouvant exercer une activité lucrative.
+2 Le Conseil d’Etat fixe les modalités d’exécution en la matière, dans les dispositions réglementaires sur la passation des marchés publics.
 
 Chapitre III Education et formation
 Art. 8 Intégration des enfants et adolescents handicapés
@@ -87,10 +91,10 @@ b) ayant la qualité de personne morale ou dépendant d’une personne morale. (
 2 Les dispositions spéciales en matière d’intégration des mineurs handicapés sont réservées.
 
 Section 2 Autorisation d'exploitation et reconnaissance (6)
+
 Art. 11 Principe
 1 Tout établissement soumis à la présente loi doit être l'objet d'une autorisation d'exploitation.
 2 L'autorisation d'exploitation a valeur de reconnaissance au sens de la loi fédérale. (6)
-
 Art. 12(4) Qualité pour demander une autorisation d'exploitation
 Seules les personnes morales peuvent requérir une autorisation d’exploitation.
 Art. 13 Conditions
@@ -172,12 +176,12 @@ aux conventions collectives ou aux usages;
 m) assurer au personnel les possibilités de formation continue, de perfectionnement et de recyclage adéquats.
 
 Section 4 Subventions d'investissement
+
 Art. 22 Conditions
 Afin d'encourager toute forme d'investissement en faveur des personnes handicapées, l'Etat peut accorder une subvention d'investissement pour autant que l'établissement :
 a) réponde aux conditions relatives à l'autorisation d'exploitation fixées par l'article 13;
 b) réponde aux conditions de subventionnement fixées par l'article 21;
 c) réponde aux autres conditions fixées par la législation genevoise, notamment en matière d'aménagement du territoire et de police des constructions;
-
 d) présente un projet architectural, répondant aux capacités et besoins des personnes accueillies, conforme au règlement du Conseil d'Etat et aux directives départementales. (6)
 Art. 23(6) Modalités d'octroi
 1 Sur la base d'un programme d'investissement, le Conseil d'Etat peut proposer au Grand Conseil d'accorder des subventions d'investissement selon les modalités suivantes :
@@ -258,11 +262,11 @@ h) veiller à l’entraînement physique et mental de la personne handicapée.
 2 Sont accueillies par les EPI, les personnes handicapées avec ou sans troubles psychiques ou handicaps physiques associés et qui sont des invalides au sens de la loi fédérale sur
 l’assurance-invalidité, du 19 juin 1959.
 Art. 32(4) Surveillance
+
 1 Les EPI sont soumis à la haute surveillance du Conseil d’Etat, exercée pour lui par le département.
 2 Elle porte sur le respect des lois par les EPI, ainsi que sur l’accomplissement de ses activités de manière conforme à ses buts.
 Art. 33(4) Organes
 Les organes des EPI sont :
-
 a) le conseil d’administration;
 b) la direction;
 c) l’organe de révision.
@@ -340,11 +344,11 @@ Art. 43(4) Statut du personnel
 1 Les relations entre les EPI et son personnel sont régies par la législation cantonale relative au personnel de l’administration cantonale et des établissements publics médicaux.
 2 Les personnes handicapées, les employés et les ouvriers travaillant à la production dans les ateliers, engagés et rémunérés par les EPI, sont soumis à des dispositions particulières
 fixées par le conseil d’administration en application du droit privé.
+
 Art. 44(4) Secret de fonction
 1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance
 dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(12), du 5 octobre 2001, ne leur
 permet pas de les communiquer à autrui.
-
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur
 connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne
@@ -425,10 +429,10 @@ b) les directeurs des établissements.
 2 L'amende est cumulable avec les autres sanctions.
 3 Les sanctions administratives suivantes peuvent être prononcées par le département :
 a) l'avertissement;
+
 b) l'amende jusqu'à 60 000 F;
 c) la limitation de l'autorisation d'exploiter;
 d) le retrait temporaire ou définitif de l'autorisation.
-
 Art. 52(4) Réclamation et recours
 1 Les décisions prises en application de la présente loi peuvent faire l'objet d'une réclamation adressée par écrit au département dans les 30 jours qui suivent la notification. (6)
 2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles
@@ -537,6 +541,7 @@ vigueur
 04.10.2013
 15.02.2014
 17.09.2015
+07.04.2017
 
 11.11.2008
 13.01.2009
@@ -549,6 +554,7 @@ vigueur
 01.01.2014
 15.02.2014
 01.01.2016
+03.06.2017
 
 Modifications :
 1. n.t. : 39/1
@@ -572,3 +578,4 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 15. n.t. : 20/2, 21/f
 16. n.t. : rectification selon 7C/1, B 2 05 (7/1)
 17. n.t. : 8/2
+18. n. : 7A
