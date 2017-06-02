@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2017-05-17"
-source: "https://www.lexfind.ch/tolv/178008/fr"
+version: "2017-06-03"
+source: "https://www.lexfind.ch/tolv/178009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -66,10 +66,11 @@ Art. 7 (21) Compétence
 2 En particulier, le département (33) exerce la surveillance en matière de protection et d'usage des eaux superficielles et souterraines, d'utilisation de l'eau comme force hydraulique, à
 des fins hydrothermiques, ou à usage industriel ou agricole, d'extraction de matériaux du lit des cours d'eau, de travaux touchant les cours d'eau, leurs rives, de surfaces
 inconstructibles ou de systèmes d'évacuation et de traitement des eaux usées et des eaux pluviales, même s'ils sont situés sur fonds privés.
-3 Demeure réservée l'application de la loi fédérale sur la pêche, du 21 juin 1991, de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de la loi sur le domaine
-public, du 24 juin 1961.
-4 Le département (33) approuve les projets sauf si ceux-ci relèvent de la loi sur les constructions et les installations diverses, du 14 avril 1988, et publie les requêtes et les autorisations
-dans la Feuille d’avis officielle.
+3 L’utilisation de l’eau souterraine à des fins de géothermie est régie par la loi sur les ressources du sous-sol, du 7 avril 2017. (38)
+4 Demeure réservée l'application de la loi fédérale sur la pêche, du 21 juin 1991, de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de la loi sur le domaine
+public, du 24 juin 1961. (38)
+5 Le département (33) approuve les projets sauf si ceux-ci relèvent de la loi sur les constructions et les installations diverses, du 14 avril 1988, et publie les requêtes et les autorisations
+dans la Feuille d’avis officielle.(38)
 Art. 8 (21) Principes de prévention et de causalité
 1 Le département (33) peut ordonner l'exécution des mesures nécessaires pour prévenir ou remédier aux atteintes portées aux eaux ou pour des motifs de sécurité.
 2 Celui qui est à l'origine d'une mesure prescrite par la présente loi en supporte les frais.
@@ -88,9 +89,9 @@ Art. 11(21) Espace minimal pour les cours d'eau
 a) des surfaces inondables;
 b) de leur dynamique naturelle;
 c) des surfaces d'érosion;
+
 d) des fonctions écologiques du cours d'eau.
 2 Les surfaces agricoles sises dans l’espace minimal du cours d’eau ne sont pas soumises à des restrictions d’exploitation particulières, autres que celles déjà prévues dans la
-
 législation fédérale, notamment celles régissant les normes PER (Prestations Ecologiques Requises), sous réserve de la signature d’une convention expresse entre les deux parties
 (Etat et exploitant).
 3 En cas d’altération de la stabilité ou de la qualité d’une parcelle, demeurent réservées les indemnités auxquelles pourra avoir légitimement droit le propriétaire.
@@ -173,9 +174,9 @@ quantité renforcées.
 Chapitre III(21) Aménagement des cours d’eau
 Section 1(21) Travaux d’intérêt général
 Art. 19(21) Etudes, exécution et charge
+
 1 Les travaux d’aménagement, de protection et d’entretien important du cours d’eau et de ses rives sont étudiés :
 a) pour le domaine public cantonal par le département (33);
-
 b) pour le domaine public communal par les communes;
 c) pour les cours d’eau privés par les propriétaires.
 2 Ils sont exécutés à leurs frais et sous leur direction après l’octroi d’une autorisation au sens de l’article 7 de la présente loi.
@@ -253,9 +254,9 @@ prélèvement soit accompagné de mesures d'utilisation parcimonieuse de l'eau.
 Art. 34(21) Nappe du Genevois(25)
 1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle.
 2 Afin d’assurer la couverture des coûts de réalimentation artificielle de la nappe, une taxe spéciale est perçue. Elle est adaptée chaque année en fonction des charges comptabilisées
+
 par les Services industriels de Genève (ci-après : Services industriels) dans l'exercice de l'année hydrologique (1er novembre de l'année précédente au 31 octobre de l'année
 suivante).(25)
-
 3 La répartition des frais de réalimentation s'effectue en fonction des m 3 d'eau prélevés dans l'exercice de l'année hydrologique.
 4 Les Services industriels sont propriétaires de l'installation de réalimentation artificielle de la nappe et de son laboratoire, à l'exception des terrains qui restent propriété de l'Etat. (25)
 Art. 35(21) Restrictions
@@ -325,16 +326,16 @@ affectées aux interventions décidées par ces services.(35)
 Chapitre II(35) Financement (fonds cantonal de renaturation)
 Art. 46(34) Principe
 1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre
-2013(38), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35)
+2013(39), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35)
 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 Art. 47(21) Fonds cantonal de renaturation
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi
 que celui de l’assistance à maîtrise d’œuvre, au moyen :
 a) des attributions budgétaires annuelles de l'Etat; (34)
 b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
+
 c) des redevances perçues en vertu de l’article 33, alinéa 4, de la présente loi; (35)
 d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
-
 e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
 Art. 48(34)
 [Art. 49, 50, 51, 52] (21)
@@ -412,9 +413,9 @@ En cas de carence des communes ou de désaccord entre elles, le Conseil d’Etat
 réalisés.
 Art. 62(19) Déclaration d’utilité publique
 1 L’aliénation des droits et immeubles nécessaires à l’établissement des réseaux d’assainissement et des installations de traitement des eaux prévus aux plans régionaux et généraux
+
 d’évacuation des eaux, approuvés par le Conseil d’Etat, est déclarée d’utilité publique, au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du
 10 juin 1933.
-
 2 En conséquence, toute acquisition de terrains, constitution de servitude ou fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation
 pour cause d’utilité publique.
 Art. 63(19) Entretien des réseaux d’assainissement sur terrains privés
@@ -494,8 +495,8 @@ Art. 69(19) Autorisation – Frais d’expertise et de levé géométrique
 Art. 70(19) Mise hors service
 Au fur et à mesure de la construction d’installations publiques d’évacuation et de traitement des eaux, les propriétaires peuvent être tenus de mettre leurs installations privées hors
 service.
-Art. 71(19) Installations individuelles d’assainissement
 
+Art. 71(19) Installations individuelles d’assainissement
 1 Le département (33) fixe, par voie réglementaire, les conditions que doivent respecter les installations individuelles d’assainissement.
 2 Le département (33) peut fixer des conditions particulières.
 Art. 72(19) Installations collectives privées d’assainissement
@@ -686,11 +687,11 @@ Art. 96(35) Ressources du fonds
 1 Le fonds est alimenté par :
 a) les taxes uniques de raccordement;
 b) les taxes annuelles d’utilisation du réseau secondaire.
+
 2 Les taxes sont calculées de manière à couvrir notamment :
 a) les coûts d’entretien et d’exploitation du réseau secondaire;
 b) les amortissements des investissements afférents à la mise aux normes du réseau secondaire existant, notamment la réhabilitation, la mise en séparatif et la gestion
 centralisée des eaux pluviales des zones bâties existantes;
-
 c) les investissements afférents à la réalisation des équipements du réseau secondaire desservant les nouveaux quartiers situés en zone de développement;
 d) les intérêts;
 e) les frais de fonctionnement du fonds.
@@ -769,10 +770,10 @@ conformes aux prescriptions légales.
 3 Il est tenu compte, dans la fixation de l’amende, du degré de gravité de l’infraction.
 Art. 123 Procès-verbaux
 1 Les amendes sont infligées par l’autorité compétente sans préjudice de plus fortes peines en cas de crimes ou délits.
+
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 
 Chapitre III Recouvrement des frais, participations et contributions
-
 Art. 124 Frais des travaux
 1 Les frais résultant de l’exécution de travaux d’office ou de travaux entrepris directement par l’autorité compétente sont mis à la charge des intéressés, par la notification d’un
 bordereau.
@@ -840,10 +841,10 @@ La part de la taxe provisoire d’épuration attribuée aux communes par le règ
 application du titre IV.
 Art. 154 Autorisations et concessions
 Toutes les autorisations et concessions accordées antérieurement à la présente loi restent en vigueur.
+
 Art. 154A(21) Constructions en zones de danger dû aux crues
 Pour les constructions et installations existantes dûment autorisées, situées en zones de danger élevé ou moyen au sens de l’article 14 de la présente loi et présentant un déficit
 flagrant de protection, le département(33) prend, selon les possibilités, les mesures adaptées pour protéger les biens et les personnes contre les dangers dus aux crues.
-
 Art. 154B(21) Carte des surfaces inconstructibles
 Tant que la carte des surfaces inconstructibles prévue à l'article 15 de la présente loi n'est pas adoptée, le plan n° 27014/600 demeure en vigueur.
 Art. 154C(35) Gestion transitoire du financement du réseau secondaire
@@ -996,5 +997,7 @@ a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV 
 15.02.2014 15.02.2014
 37. n.t. : 63C/6
 15.10.2015 19.12.2015
-38. n.t. : rectification selon 7C/1, B 2 05 (46/1)
+38. n. : (d. : 7/3-4 >> 7/4-5) 7/3
+07.04.2017 03.06.2017
+39. n.t. : rectification selon 7C/1, B 2 05 (46/1)
 17.05.2017 17.05.2017
