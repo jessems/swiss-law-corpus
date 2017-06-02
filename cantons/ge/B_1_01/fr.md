@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2017-05-13"
-source: "https://www.lexfind.ch/tolv/174703/fr"
+version: "2017-06-03"
+source: "https://www.lexfind.ch/tolv/174704/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -1049,8 +1049,12 @@ Art. 150 Définition
 La résolution est une déclaration qui n’entraîne aucun effet législatif.
 Art. 151 (19) Forme de la proposition
 La proposition de résolution, signée, doit être remise au sautier qui l’enregistre, la numérote et la transmet au bureau.
-Art. 152 (47) Inscription à l’ordre du jour
-La proposition de résolution est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
+Art. 152 (47) Dépôt de la proposition de résolution (124)
+1 La proposition de résolution est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
+2 La proposition de résolution est renvoyée en commission sans débat. (124)
+3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de résolution est renvoyée. (124)
+4 Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la proposition de résolution. Sa proposition est mise aux voix sans débat. (124)
+5 S’il s’agit d’une proposition de résolution émanant d’une commission, les alinéas 2 à 4 ne sont pas applicables. (124)
 Art. 153 Retrait
 1 Les auteurs d’une proposition de résolution peuvent en tout temps la retirer.
 2 La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député. (19)
@@ -1080,11 +1084,11 @@ Le postulat est inscrit à l’ordre du jour de la première session qui suit le
 Art. 160 (105) Retrait
 L’auteur d’un postulat peut en tout temps le retirer.
 Art. 161 (105) Procédure
+
 1 A la fin du débat ou à l’issue de la procédure sans débat, le Grand Conseil vote l’acceptation ou le rejet du postulat.
 2 En cas d’acceptation du postulat, le Conseil d’Etat doit présenter un rapport écrit dans un délai de 12 mois.
 3 Le Grand Conseil prend acte de ce rapport.
 4 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat de lui fournir un rapport complémentaire.
-
 5 Si un postulat est pendant depuis plus d’un an, le Conseil d’Etat rend compte au Grand Conseil de ce qu’il a entrepris à ce sujet. S’il estime qu’il n’est plus justifié de maintenir le
 postulat, il propose son classement. Cette proposition est soumise à l’approbation du Grand Conseil.
 Art. 162 (105)
@@ -1159,10 +1163,10 @@ d) la gestion du Fonds d’équipement communal;
 e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 f) l’activité de la commission des monuments, de la nature et des sites;
 g) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;
+
 h) l'activité de la commission consultative de la diversité biologique.
 Art. 173A(113)
 Art. 174 (65) Procédure applicable à un rapport divers
-
 1 A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil prend acte du rapport, à moins qu'il ne décide de le renvoyer en commission ou au Conseil d'Etat.
 2 Les décisions spécifiques concernant certains rapports sont réservées.
 
@@ -1235,11 +1239,11 @@ a) (83)
 b) la commission de grâce;
 c) une commission d’enquête parlementaire. (37)
 2 Si un député meurt, démissionne ou est empêché de façon durable de participer aux travaux de la commission, le bureau procède à son remplacement sur proposition du groupe
+
 intéressé.
 Art. 183 Renouvellement des commissions
 1 Après le renouvellement du Grand Conseil, les commissions constituées au cours des législatures précédentes sont renouvelées et doivent être convoquées par le bureau dans un
 délai de 6 mois.
-
 2 Dans un délai de 15 jours à compter de la date de leur réunion, ces commissions remettent au bureau un rapport succinct, pour chaque objet déposé au cours des législatures
 précédentes, le renseignant sur l’état de leurs travaux et l’intention des commissions.
 Art. 184 Convocation
@@ -1318,11 +1322,11 @@ a) un projet de loi en une proposition de motion ou de résolution;
 b) une proposition de motion en un projet de loi ou une proposition de résolution;
 c) une proposition de résolution en un projet de loi ou une proposition de motion.
 3 Au cours de ses travaux, la commission suit régulièrement l’évolution des affaires relatives à son domaine d’activité et, lorsqu’elle l’estime utile, peut faire rapport au Grand Conseil
+
 sur ses constatations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28)
 4 Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en
 complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
 Art. 191 Sous-commissions
-
 Toute commission peut désigner dans son sein des sous-commissions.
 Art. 192 Auditions et consultations
 1 Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
@@ -1397,12 +1401,12 @@ Art. 201 (110) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer, touchant aux
 domaines de la gestion financière de l'Etat, du contrôle et de la surveillance. Elle examine en particulier :
 a) les états financiers;
+
 b) le budget;
 c) le plan financier quadriennal;
 d) les rapports des organes ou entités de contrôle et de surveillance de l'Etat, qu'ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de
 l'Etat.
 2 Le Grand Conseil délègue par ailleurs à la commission des finances la compétence de statuer sur les objets ci-après :
-
 a) les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
 b) l'approbation des abandons de créances supérieurs à 500 000 F décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation
 de valorisation des actifs de la Banque cantonale de Genève.
@@ -1480,11 +1484,11 @@ remplacer, pour tout ou partie de la séance. Ils peuvent le faire soit directem
 commission puisse prendre une décision ou donner un préavis au Grand Conseil.
 6 En cas d’égalité de voix, la proposition soumise au vote est adoptée.
 7 Le rapporteur expose successivement chaque cas et formule une proposition. Quand la discussion est terminée, la commission vote d’abord sur la proposition la plus favorable au
+
 condamné; si celle-ci est rejetée, la commission vote sur la plus favorable des propositions restant en discussion et ainsi de suite.
 8 Lorsque la proposition du rapporteur est rejetée, la commission peut désigner un autre rapporteur parmi les membres de la majorité. (1)
 9 Il est dressé une liste des décisions prises, qui est soumise en fin de séance à l’approbation de la commission. Cette liste est tenue à la disposition des députés pendant la durée de
 la prochaine séance du Grand Conseil. (1)
-
 Art. 206 Compétence de la commission
 1 La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s’il s’agit d’une nouvelle demande concernant la même condamnation, sur :
 a) la peine pécuniaire n’excédant pas 180 jours-amende;
@@ -1561,12 +1565,12 @@ Art. 220 Composition et attributions
 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres, chargée d’examiner les pétitions et de faire rapport sur chacune d’elles.
 
 Section 13(4) Commission de l’énergie et des Services industriels de Genève
+
 Art. 221 (4) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’énergie et des Services industriels de Genève comprenant 15 membres.
 2 Cette commission est chargée d’examiner tous les objets qui concernent la politique cantonale en matière d’énergie.
 3 Elle est en outre appelée à se prononcer, en vue de leur approbation par le Grand Conseil, sur les budgets d’exploitation et d’investissement annuels des Services industriels,
 conformément à l’article 26 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973, ainsi que sur le rapport annuel de gestion comportant le compte de profits
-
 et pertes et le bilan des Services industriels de Genève. Elle se réunit au moins 2 fois par année, en séances exclusivement réservées à l’examen de ces objets.
 
 Section 14(10) Commission des transports
@@ -1646,14 +1650,14 @@ Auditions
 Rétention à l’aéroport
 
 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une
+
 procédure d’asile.
 Postes et autres locaux de police
 
-7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (124) de la police ou, à
-défaut, le commissaire(124) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de
+7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à
+défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de
 liberté.(80)
-
-8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (124) de la police, du directeur ou du responsable d’un établissement ou
+8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou
 encore de la direction du service de l’application des peines et mesures.
 9 Le procès-verbal est tenu par un membre de la délégation.
 Art. 228B(34) Experts
@@ -1730,11 +1734,11 @@ Art. 230E(37) Principe
 justifient, le Grand Conseil peut nommer une commission d’enquête parlementaire, composée de 15 membres, dotée de larges pouvoirs d’investigation, aux fins de clarifier la situation
 et de formuler des propositions.
 2 Dans le même temps qu’il désigne les membres de la commission d’enquête parlementaire, le Grand Conseil désigne un membre suppléant par groupe.
+
 3 La commission d’enquête parlementaire est instituée par une motion, qui en précise la mission.
 Art. 230F (37) Fonctionnement
 1 Une commission d’enquête parlementaire peut solliciter du Conseil d’Etat la mise à disposition du personnel nécessaire ou faire procéder à son engagement par le bureau du Grand
 Conseil.
-
 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a
 besoin.
 3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même
@@ -1789,6 +1793,10 @@ Modification du 29 janvier 2016
 
 4 Dès l’entrée en vigueur de la modification du 29 janvier 2016, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de motions
 figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(115)
+Modification du 7 avril 2017
+
+5 Dès l’entrée en vigueur de la modification du 7 avril 2017, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de résolution
+figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(124)
 
 RSG
 
@@ -2042,7 +2050,9 @@ n.t. : 45/1
 122. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2;
 n.t. : 107A/3
 123. n. : 45B/3; n.t. : 45
-124. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
+124. n. : 152/2, 152/3, 152/4, 152/5, 234/5;
+n.t. : 152 (note)
+125. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8)
 
 14.06.2007 28.08.2007
 
@@ -2105,4 +2115,5 @@ n.t. : 107A/3
 20.11.2016 20.11.2016
 25.11.2016 28.01.2017
 17.03.2017 13.05.2017
+07.04.2017 03.06.2017
 15.04.2017 15.04.2017
