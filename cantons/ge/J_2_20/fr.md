@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20"
 title: "Loi en matière de chômage"
 lang: "fr"
-version: "2015-12-19"
-source: "https://www.lexfind.ch/tolv/172902/fr"
+version: "2017-06-03"
+source: "https://www.lexfind.ch/tolv/172904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31187"
 format: "pdf"
 ---
@@ -424,7 +424,7 @@ Art. 48B(12) Restitution de prestations
 l'employeur, l’autorité compétente peut révoquer sa décision d’octroi et exiger la restitution des prestations touchées indûment.
 2 L’autorité compétente peut renoncer à exiger la restitution sur demande de l’intéressé, lorsque celui-ci est de bonne foi et que la restitution le mettrait dans une situation financière
 difficile.
-3 Le droit de demander la restitution s'éteint 1 an après le moment ou l'autorité compétente a eu connaissance du fait, mais au plus tard 5 ans après le versement de la prestation.
+3 Le droit de demander la restitution s'éteint 1 an après le moment où l'autorité compétente a eu connaissance du fait, mais au plus tard 5 ans après le versement de la prestation.
 
 Titre V(8) Opposition et recours
 Art. 49(8) Opposition et recours
@@ -447,6 +447,10 @@ modifier ou supprimer les prestations.
 des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, ainsi que le chapitre IVA de la loi sur l'inspection et les relations du travail, du 12 mars 2004.(13)
 Art. 52(3) Caisse publique
 La caisse publique au sens de l’article 77 de la loi fédérale est la caisse cantonale genevoise de chômage.
+Art. 52A(21) Marchés publics
+1 Dans les procédures de passation des marchés publics non soumis aux traités internationaux, l’autorité adjudicatrice peut tenir compte, dans les critères d’adjudication, du soutien des
+soumissionnaires en faveur de l’emploi et de sa stabilité, notamment par un engagement à annoncer les postes vacants à un office régional de placement.
+2 Le Conseil d’Etat fixe les modalités d’exécution en la matière, dans les dispositions réglementaires sur la passation des marchés publics.
 Art. 53(3) Consultation des partenaires sociaux
 Le Conseil d’Etat consulte les partenaires sociaux avant l’adoption ou la modification des dispositions d’exécution de la présente loi.
 Art. 54(3) Evaluation
@@ -484,6 +488,7 @@ Art. 56(3) Clause abrogatoire
 1 La loi sur l’assurance-chômage, du 30 mai 1953, est abrogée.
 2 La loi accordant des allocations aux chômeurs, du 30 mai 1975, est abrogée.
 Art. 57(3) Entrée en vigueur
+
 La présente loi entre en vigueur le 1 er janvier 1984.
 Art. 58(12) Approbation du Conseil fédéral
 Les dispositions d’application de la loi fédérale contenues dans la présente loi sont soumises à l’approbation du Conseil fédéral.
@@ -563,6 +568,8 @@ a. : 10/3, 30/2, 32/3b, 33/2, 40, 44/a, 45D/3
 n.t. : 7/d, chap. VA du titre III, 45D/1, 45D/2, 45F/1, 45F/2, 45G (note), 45G/1, 45H/1, 45H/5
 20. a. : 45H/2
 15.10.2015
+21. n. : 52A
+07.04.2017
 
 01.01.1995
 22.06.1996
@@ -589,3 +596,4 @@ n.t. : 7/d, chap. VA du titre III, 45D/1, 45D/2, 45F/1, 45F/2, 45G (note), 45G/1
 
 19.12.2015
 19.12.2015
+03.06.2017
