@@ -3,152 +3,90 @@ jurisdiction: "NE"
 number: "922.101.3"
 title: "Arrêté concernant l’octroi d’une autorisation temporaire de chasser pour les invités"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/63044/fr"
+version: "2017-06-07"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/922.101.3.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11990"
-format: "pdf"
+format: "portal-html"
 ---
 
-922.101.3
-4
-septembre
-2006
+7 juin 2017
 
-Arrêté
-concernant l’octroi d’une autorisation temporaire
-de chasser pour les invités
+Arrêté concernant l’octroi d’une autorisation temporaire de chasser pour les invités
 
-Etat au
-12 novembre 2008
+[^1]
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu l’article 4, alinéa 3, de la loi fédérale sur la chasse et la protection des
-mammifères et oiseaux sauvages (LChP), du 20 juin 19861);
-vu la loi sur la faune sauvage, du 7 février 19952);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Principes
+vu l’article 4, alinéa 3 de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages (LChP), du 20 juin 1986[^2] ;
 
-Article premier 1Sur invitation d’un chasseur (ci-après: l’hôte), un
-ressortissant suisse ou d’un autre pays (ci-après: l’invité) peut obtenir une
-unique autorisation temporaire de chasser (ci-après: l’autorisation), limitée à
-trois jours au maximum.
-2
+vu la loi sur la faune sauvage, du 7 février 1995[^3] ;
 
-Par saison de chasse, un hôte ne peut faire qu’une seule invitation, valable
-pour un seul invité.
-3
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l’environnement,
 
-L’invité doit remplir les conditions suivantes:
+arrête :
 
-a) être âgé de dix-huit ans révolus;
-b) être capable de discernement;
-c) être titulaire d’un permis de chasse avec, pour les cantons et les pays qui
-l’exigent, une autorisation de chasser pour la saison en cours;
-d) ne pas être frappé d’une interdiction de chasser en vertu d’une décision
-prise par une autorité judiciaire ou administrative, suisse ou étrangère.
-Autorité
-compétente
+###### Article premier Conditions d’obtention
 
-Art. 23) 1Le service de la faune, des forêts et de la nature, par sa section
-faune (ci-après: le service), est compétent pour délivrer les autorisations.
-2
+Le service de la faune, des forêts et de la nature peut délivrer des autorisations temporaires de chasser à des hôtes de chasseurs (ci-après : les invités) qui justifient :
 
-Par saison de chasse, il peut:
+- a) être âgé de dix-huit ans révolus ;
+- b) être capable de discernement ;
+- c) être titulaire d’un certificat d’aptitude à la chasse ou d’un permis de chasse délivré par une autorité administrative suisse ou étrangère ;
+- d) être au bénéfice d'une assurance responsabilité civile en matière de chasse, à concurrence du montant minimal de la couverture fixée par le Conseil fédéral ;
+- e) ne pas être frappé d’une interdiction de chasser en vertu d’une décision prise par une autorité judiciaire ou administrative suisse ou étrangère.
 
-a) fixer un nombre maximum d’invités;
-b) délimiter des périodes où les invités sont autorisés à chasser;
-c) interdire aux invités de tirer, outre le lièvre, d’autres espèces ou fixer un
-quota.
-FO 2006 No 68
-1)
-RS 922.0
-2)
-RSN 922.10
-3)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+###### Art. 2 Validité
 
-1
+<sup>1</sup> Les autorisations temporaires de chasser sont valables un jour.
 
-922.101.3
+<sup>2</sup> Elles peuvent être délivrées durant toute la saison de chasse et pour tous les types de chasse.
 
-Demande
+###### Art. 3 Limitation des autorisations
 
-Art. 3 1La demande d’autorisation doit être adressée au service, au moins
-20 jours avant le premier jour de chasse souhaité, au moyen du formulaire
-officiel.
-2
+Un invité peut obtenir au maximum cinq autorisations temporaires de chasser durant une même saison de chasse.
 
-La demande est accompagnée de:
+###### Art. 4 Limitation des invitations
 
-a) la copie du permis de chasse de l’invité et, le cas échéant, de son
-attestation de chasser au lieu de provenance pour la saison en cours;
-b) l’attestation d’assurance en responsabilité civile couvrant les risques
-découlant de l’exercice temporaire, par l’invité, de la chasse autorisé sur
-le territoire neuchâtelois.
-Durée de validité
+Un titulaire d’un permis de chasse neuchâtelois ne peut pas accompagner :
 
-Art. 4
+- a) plus d’un invité par jour ;
+- b) plus de cinq invités par saison.
 
-1
+###### Art. 5 Émolument
 
-L’autorisation est valable un jour.
+L’autorisation temporaire de chasser est soumise au paiement d’un émolument administratif de 50 francs.
 
-2
+###### Art. 6 Démarches à effectuer avant la chasse
 
-Sur demande adressée au service, elle peut être renouvelée au maximum
-deux fois durant toute la saison de chasse.
-Emolument
+Pour exercer la chasse, l’invité doit avoir préalablement :
 
-Art. 5 L’autorisation est soumise au paiement
-administratif de 50 francs par jour de chasse.
+- a) payé l’émolument ;
+- b) dûment complété et signé l’autorisation temporaire de chasser ;
+- c) envoyé la copie de l’autorisation temporaire de chasser au service de la faune, des forêts et de la nature, au plus tard un jour avant la date de validité qui y figure.
 
-Exercice de la
-chasse
+###### Art. 7 Exercice de la chasse
 
-Art. 6 1Pour exercer la chasse, l’invité doit avoir préalablement payé
-l’émolument.
+<sup>1</sup> L’invité n’est autorisé à chasser qu’en présence du chasseur désigné pour l’accompagner. Ce dernier doit posséder un permis de chasse neuchâtelois et être titulaire d’une autorisation annuelle valable pour la catégorie de gibier que l’invité souhaite chasser.
 
-d’un
+<sup>2</sup> Sur requête, l’invité se légitime par la présentation de l’autorisation temporaire de chasser, de son permis de chasse, d’une pièce d’identité et de son attestation d’assurance responsabilité civile en matière de chasse.
 
-émolument
+###### Art. 8 Quota de gibier et contrôle
 
-2
+<sup>1</sup> Tout gibier tiré par un invité sera porté au compte du chasseur qui l’accompagne et comptabilisé dans le carnet de contrôle de ce dernier.
 
-Il doit être accompagné par l’hôte, titulaire d’un permis de chasse
-neuchâtelois, également au bénéfice d’une autorisation annuelle de chasse
-pour la catégorie de gibier que l’invité souhaite chasser, sous réserve de
-l’article 7, alinéa 2.
-3
+<sup>2</sup> Au besoin, le service de la faune, des forêts et de la nature peut fixer un quota par invité pour le tir de certaines espèces de gibier.
 
-Sur requête, l’invité se légitime par la présentation de l’autorisation et d’une
-pièce d’identité.
-Conditions
+###### Art. 9 Abrogation
 
-Art. 7 1L’invité, titulaire d’une autorisation pour la chasse au chevreuil, au
-chamois ou au sanglier, ne peut pas tirer plus d’un gibier par jour.
-2
+L’arrêté du 4 septembre 2006[^4] est abrogé.
 
-Ce gibier est compris dans le quota de l’hôte; il sera porté à son compte et
-dûment noté dans son carnet de contrôle.
-Responsabilité
+###### Art. 10 Entrée en vigueur et publication
 
-Art. 8 L’hôte est administrativement responsable de tout acte illicite
-commis à la chasse par son invité.
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
 
-Entrée en vigueur
-et publication
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 9
-2
-
-1
-
-Le présent arrêté entre en vigueur le 2 octobre 2006.
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2
+[^1]: FO 2017 No 23
+[^2]: RS 922.0
+[^3]: RSN 922.10
+[^4]: FO 2006 N° 68
