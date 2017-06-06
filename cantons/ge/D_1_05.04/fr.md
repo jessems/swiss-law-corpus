@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/180280/fr"
+version: "2017-06-07"
+source: "https://www.lexfind.ch/tolv/180281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -185,8 +185,9 @@ Art. 22 Reports de crédits en matière de dépenses générales
 une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
 l'article 33, alinéa 3, de la loi.(1)
 2 Ces reports de crédits sont autorisés selon la procédure de demande de crédit supplémentaire prévue aux articles 33 et 34 de la loi.
-3 La moitié des montants non dépensés est reportée sur le programme qui a permis l’économie, un quart est reporté sur le programme P01 « Etats-majors départementaux »; le quart
-restant n’est pas reporté.
+3 Dans la règle, un quart des montants non dépensés est reporté sur le programme qui a permis l’économie, un quart est reporté sur le programme P01 « Etats-majors
+départementaux »; la moitié restante n’est pas reportée. Le Conseil d'Etat peut modifier cette répartition, le total des montants reportés ne devant pas excéder trois quarts des montants
+non dépensés.(3)
 4 La demande de crédit supplémentaire contenant les reports de crédit par programme est préparée par la direction générale des finances de l’Etat.
 5 En cours d’année, le montant reporté sur le programme P01 peut être réaffecté par un département sur ses programmes en cas de besoin.
 Art. 23 Délais et procédure
@@ -265,6 +266,7 @@ Art. 31 Tableaux financiers
 1 Tout projet de loi ou de règlement susceptible d’avoir des conséquences financières doit être accompagné par des tableaux financiers établis par le département concerné
 conformément aux modèles édictés par la direction générale des finances de l’Etat.
 2 Les tableaux indiquent l’ensemble des conséquences financières du projet de loi ou de règlement. Les départements sont responsables de l’évaluation des éléments financiers
+
 figurant dans ces tableaux.
 
 Chapitre VII Systèmes de contrôle interne
@@ -359,8 +361,8 @@ d’information et de communication susceptibles d’avoir des conséquences fin
 e) de l’inventaire des actifs corporels et incorporels des systèmes d’information et de communication;
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées à la lettre d.
-2 Pour le surplus, la direction générale des systèmes d’information exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes
 
+2 Pour le surplus, la direction générale des systèmes d’information exerce les compétences qui lui sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes
 d’information et de communication, du 26 juin 2013.
 Art. 42 Départements et autres entités
 1 Les départements et autres entités, soit pour eux, en fonction de l’organisation choisie, leur secrétariat général ou leur direction financière, sont notamment responsables :
@@ -512,10 +514,13 @@ Entrée en vigueur
 
 20.05.2015
 29.06.2016
+31.05.2017
 
 27.05.2015
 01.01.2016
+07.06.2017
 
 Modifications :
 1. n.t. : 22/1
 2. n. : 1°cons., 27A; n.t. : 25/1, 25/3
+3. n.t. : 22/3
