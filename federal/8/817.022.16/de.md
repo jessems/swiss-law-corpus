@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/158"
 title: "Verordnung des EDI vom 16. Dezember 2016 betreffend die Information über Lebensmittel (LIV)"
 short: "LIV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20170501-de-pdf-a.pdf"
+version: "2017-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/158/20170607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-158-20170607-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ betreffend die Information über Lebensmittel
 817.022.16
 
 (LIV)
-vom 16. Dezember 2016 (Stand am 1. Mai 2017)
+vom 16. Dezember 2016 (Stand am 7. Juni 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 12 Absätze 3 und 4, 36 Absätze 3 und 4, 37 Absatz 3 und 4,
@@ -679,7 +679,7 @@ ihr Anteil am Enderzeugnis 20 Massenprozent oder mehr beträgt.
 4 Die Angabe der Herkunft einer Zutat erfolgt im Verzeichnis der Zutaten oder im
 
 gleichen Sichtfeld wie dieses.
-Art. 17
+Art. 1714
 
 Spezifische Angaben für Fleisch und Fisch
 
@@ -713,6 +713,13 @@ die in Absatz 1 vorgesehenen Informationen nicht verfügbar sind.
 3 Für einzelne Stücke von Fleisch von Schweinen, Schafen, Ziegen und Geflügel ist
 
 das Land, in dem es geschlachtet wurde, anzugeben und das Land:
+
+12
+13
+14
+
+10
+
 a.
 
 in dem das Tier den überwiegenden Gewichtszuwachs erfahren; oder
@@ -721,25 +728,19 @@ b.
 
 in dem es den überwiegenden Teil seines Lebens verbracht hat.
 
-4 In
-
-Abweichung von Absatz 3 kann bei frischem, gekühltem oder gefrorenem
-Schweine-, Schaf-, Ziegen- und Geflügelfleisch die Angabe «Aufgezogen aus-
-
-12
-13
-
-10
-
 Der Gebrauchstarif kann bei der Oberzolldirektion, Monbijoustrasse 40, 3003 Bern
 eingesehen und bezogen werden.
 SR 817.022.108
+Die Berichtigung vom 7. Juni 2017 betrifft nur den französischen Text (AS 2017 3339).
 
 Information über Lebensmittel. V des EDI
 
 817.022.16
 
-serhalb der EU/EWR» oder «Aufgezogen ausserhalb der Schweiz» in Verbindung
+4 In
+
+Abweichung von Absatz 3 kann bei frischem, gekühltem oder gefrorenem
+Schweine-, Schaf-, Ziegen- und Geflügelfleisch die Angabe «Aufgezogen ausserhalb der EU/EWR» oder «Aufgezogen ausserhalb der Schweiz» in Verbindung
 mit «geschlachtet in: (Name des Landes, in dem das Tier geschlachtet wurde)»
 aufgeführt werden, wenn:
 a.
@@ -773,7 +774,7 @@ angegebenen Gehalt um höchstens 0,5 Volumenprozent nach oben oder nach unten
 abweichen.
 2 Die Bestimmung des Alkoholgehalts richtet sich nach der Messmittel-Verordnung
 
-vom 15. Februar 200614 und den gestützt darauf vom Eidgenössischen Justiz- und
+vom 15. Februar 200615 und den gestützt darauf vom Eidgenössischen Justiz- und
 Polizeidepartement erlassenen Bestimmungen.
 
 10. Abschnitt: Warenlos
@@ -788,12 +789,10 @@ zu dem sie gehören, feststellen lässt.
 
 a.
 
-14
+15
 
 für Agrarerzeugnisse, die:
 1. vom Gebiet des landwirtschaftlichen Betriebs an Lager- oder Verpackungsstellen abgegeben oder geliefert werden,
-2. an Erzeugerorganisationen weitergeleitet werden, oder
-
 SR 941.210
 
 11
@@ -802,8 +801,10 @@ SR 941.210
 
 Lebensmittel und Gebrauchsgegenstände
 
+2.
 3.
 
+an Erzeugerorganisationen weitergeleitet werden, oder
 zur sofortigen Verwendung in einem in Betrieb befindlichen Zubereitungs- oder Verarbeitungssystem gesammelt werden;
 
 b.
@@ -875,7 +876,7 @@ Information über Lebensmittel. V des EDI
 
 c.
 
-in der Verordnung des EDI vom 16. Dezember 201615 über Lebensmittel für
+in der Verordnung des EDI vom 16. Dezember 201616 über Lebensmittel für
 Personen mit besonderem Ernährungsbedarf (VLBE) umschrieben ist;
 
 d.
@@ -949,7 +950,7 @@ allfälligen Nährwertdeklaration stehen.
 3 Gegebenenfalls kann in unmittelbarer Nähe zur Nährwertdeklaration angegeben
 
 werden, dass der Salzgehalt ausschliesslich auf die Anwesenheit natürlich vorkommenden Natriums zurückzuführen ist.
-15
+16
 
 SR 817.022.104
 
@@ -1395,13 +1396,13 @@ Grundsatz und Ausnahmen
 
 1 Auf Lebensmitteln tierischer Herkunft, die nicht mit einem Genusstauglichkeits-
 
-kennzeichen nach Artikel 8 der Verordnung des EDI vom 23. November 200516
+kennzeichen nach Artikel 8 der Verordnung des EDI vom 23. November 200517
 über die Hygiene beim Schlachten versehen sind, ist ein Identitätskennzeichen
 anzubringen; ausgenommen sind Lebensmittel tierischer Herkunft, die aus einem
 nach Artikel 21 Absatz 2 LGV nicht bewilligungspflichtigen Betrieb stammen.
 2 Auf Verpackungen von Eiern muss kein Identitätskennzeichen angebracht werden,
 
-sofern der Code einer Packstelle nach Anhang VII Teil VI Abschnitt III der Verordnung (EU) Nr. 1308/201317 angebracht ist.
+sofern der Code einer Packstelle nach Anhang VII Teil VI Abschnitt III der Verordnung (EU) Nr. 1308/201318 angebracht ist.
 3 Ein Genusstauglichkeitskennzeichen darf nur dann vom Fleisch entfernt werden,
 
 wenn das Fleisch zerlegt, verarbeitet oder in anderer Weise bearbeitet wird.
@@ -1428,8 +1429,8 @@ bei der Lieferung an eine Sammelstelle oder eine Gerberei sowie bei der Lieferun
 an einen Gelatine- oder Kollagenverarbeitungsbetrieb anstelle des Identitätskennzeichens ein Dokument beigefügt sein, aus dem der Herkunftsbetrieb hervorgeht und
 das die Angaben nach Anhang 15 enthält.
 
-16
 17
+18
 
 20
 
@@ -1451,7 +1452,7 @@ Erforderliche Angaben
 Das Identitätskennzeichen muss enthalten:
 a.
 
-den Namen des Landes, in dem sich der Betrieb befindet, entweder ausgeschrieben oder abgekürzt nach Anhang II Buchstabe b Ziffer 6 der Verordnung (EG) Nr. 853/200418;
+den Namen des Landes, in dem sich der Betrieb befindet, entweder ausgeschrieben oder abgekürzt nach Anhang II Buchstabe b Ziffer 6 der Verordnung (EG) Nr. 853/200419;
 
 b.
 
@@ -1489,7 +1490,7 @@ Identitätskennzeichen angebracht werden; dieses muss die Bewilligungsnummer des
 Betriebs enthalten, in dem diese Arbeitsgänge stattgefunden haben.
 6 Wird das Identitätskennzeichen direkt auf dem Erzeugnis selbst angebracht, so
 
-müssen die verwendeten Farbstoffe nach Anhang 1 Buchstabe a der Zusatzstoffverordnung des EDI vom 25. November 201319 zugelassen sein.
+müssen die verwendeten Farbstoffe nach Anhang 1 Buchstabe a der Zusatzstoffverordnung des EDI vom 25. November 201320 zugelassen sein.
 
 3. Kapitel: Freiwillige Informationen über Lebensmittel
 Art. 39
@@ -1499,9 +1500,9 @@ Grundsatz
 1 Freiwillige Informationen über Lebensmittel dürfen nicht auf Kosten des für die
 
 obligatorischen Angaben verfügbaren Platzes gehen.
-18
-
 19
+
+20
 
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom
 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen
@@ -1622,19 +1623,19 @@ Recht der wichtigsten Handelspartner der Schweiz an.
 2 Es kann Übergangsbestimmungen festlegen.
 3 Bei der Anpassung der Anhänge 13 und 14 berücksichtigt es das Gemeinschafts-
 
-register nach Artikel 20 der Verordnung (EG) Nr. 1924/200620.
+register nach Artikel 20 der Verordnung (EG) Nr. 1924/200621.
 
 5. Kapitel: Schlussbestimmungen
 Art. 44
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 200521 über die Kennzeichnung und
+Die Verordnung des EDI vom 23. November 200522 über die Kennzeichnung und
 Anpreisung von Lebensmitteln wird aufgehoben.
 
-20
-
 21
+
+22
 
 Verordnung (EU) Nr. 1924/2006 des Europäischen Parlaments und des Rates vom
 20. Dezember 2006 über nährwert- und gesundheitsbezogene Angaben über Lebensmittel,
@@ -1938,7 +1939,7 @@ In bestimmten Gasen verpackte Lebensmittel
 1.1 Lebensmittel, deren Haltbarkeit
 durch Packgas verlängert wurde,
 das nach der Verordnung (EG)
-Nr. 1333/200822 zugelassen ist
+Nr. 1333/200823 zugelassen ist
 2
 
 Angabe/Warnhinweis
@@ -1965,7 +1966,7 @@ Der Hinweis «enthält Aspartam (eine
 Phenylalaninquelle)» muss auf dem
 Etikett erscheinen, wenn das Aspartam/Aspartam-Acesulfamsalz im
 
-22
+23
 
 Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über Lebensmittelzusatzstoffe, ABl. L 354 vom 31.12.2008, S. 16;
@@ -2175,7 +2176,7 @@ Lebensmittel und Gebrauchsgegenstände
 Anhang 4
 (Art. 5 Abs. 2 Bst. b Ziff. 2 und 15 Abs. 5)
 
-FAO23-Fanggebiete
+FAO24-Fanggebiete
 Fanggebiet
 
 Abgrenzung des Gebiets
@@ -2264,7 +2265,7 @@ Antarktischer Pazifik
 
 FAO-Gebiet Nr. 88
 
-23
+24
 
 34
 
@@ -2557,7 +2558,7 @@ diejenige Klasse anzugeben, der die Zutat aufgrund ihrer hauptsächlichen
 Wirkung für das betreffende Lebensmittel zuzuordnen ist. Vorbehalten
 bleibt Artikel 10.
 Antioxidationsmittel
-Modifizierte Stärke24
+Modifizierte Stärke25
 Backtriebmittel
 Säuerungsmittel
 Emulgator
@@ -2567,7 +2568,7 @@ Schaummittel
 Festigungsmittel
 Schaumverhüter
 Feuchthaltemittel
-Schmelzsalze25
+Schmelzsalze26
 Füllstoff
 Stabilisator
 Geliermittel
@@ -2591,7 +2592,7 @@ Aromen sind mit folgenden Begriffen zu bezeichnen:
 
 «Aroma/Aromen», einer genaueren Bezeichnung oder einer Beschreibung
 des Aromas, wenn der Aromabestandteil Aromen im Sinne von Artikel 2
-Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 201626 enthält;
+Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 201627 enthält;
 
 1.2
 
@@ -2599,9 +2600,9 @@ Absatz 1 Buchstaben b–h der Aromenverordnung des EDI vom 16. Dezember 201626 e
 Aromabestandteil Aromen im Sinne von Artikel 2 Absatz 1 Buchstabe e der
 Aromenverordnung des EDI enthält und den Lebensmitteln einen Räuchergeschmack verleiht.
 
-24
 25
 26
+27
 
 Die Angabe der Funktionsklasse oder der E-Nummer ist nicht erforderlich.
 Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
@@ -3680,7 +3681,7 @@ Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bed
 20.2
 
 Bei anderen Wässern als natürliches Mineral- und Quellwasser nach Artikel
-5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 201627 über
+5 und Artikel 12 der Verordnung des EDI vom 16. Dezember 201628 über
 Getränke darf der Wert 2 mg Natrium pro 100 ml nicht übersteigen.
 
 20.3
@@ -3710,7 +3711,7 @@ Angabe nicht verwendet werden.
 Streuwürzen, Würzen und Senf dürfen als sehr natriumarm oder sehr kochsalzarm bezeichnet werden, wenn ihr Natriumgehalt oder ihr gleichwertiger
 Gehalt an Kochsalz nicht mehr als 0,12 g pro 100 g beträgt.
 
-27
+28
 
 SR 817.022.12
 
@@ -3894,10 +3895,10 @@ b. höchstens 1 g pro 100 g Trockenmasse beträgt.
 
 35.2
 
-Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 201628 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile
+Eiweissarme Teigwaren können, in Abweichung von Teigwaren nach Artikel 70–72 der Verordnung des EDI vom 16. Dezember 201629 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz, wechselnde Anteile
 an Stärke enthalten.
 
-28
+29
 
 60
 
@@ -4734,7 +4735,7 @@ Jod trägt zur Erhaltung normaler Haut bei.
 
 Jod
 
-29
+30
 
 Verwendungsbedingungen
 
@@ -4761,7 +4762,7 @@ Kakaopulver) oder bei dunkler Schokolade verwendet
 werden, die mindestens eine tägliche Aufnahme von
 200 mg Kakaoflavanolen mit einem Polymerisationsgrad
 von 1–10 liefern.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201329 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201330 geschützt.
 Die Angabe darf nur für Kapseln oder Tabletten mit
 Kakaoextrakt mit einem hohen Anteil an Flavanolen
 verwendet werden, die mindestens eine tägliche Aufnahme
@@ -4810,7 +4811,7 @@ Muskelfunktion (Kontraktion) bei.
 
 Kohlenhydrate
 
-30
+31
 
 75
 
@@ -4818,7 +4819,7 @@ Verwendungsbedingungen
 
 Einschränkungen/Warnhinweise
 
-nung (EU) 2015/53930 geschützt.
+nung (EU) 2015/53931 geschützt.
 Die Angabe darf nur für Lebensmittel verwendet werden,
 die die Mindestanforderungen an eine Kaliumquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
@@ -4929,7 +4930,7 @@ Kupfer
 Kupfer
 Lactase
 
-31
+32
 
 77
 
@@ -4961,7 +4962,7 @@ die die Mindestanforderungen an eine Kupferquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Bei Personen, die Probleme mit der VerdauDie Angabe darf nur verwendet werden für Nahrungsung von Lactose haben, verbessert Lactase die ergänzungsmittel mit einem Mindestgehalt von
 Lactoseverdauung.
-4500 FCC31-Einheiten in Verbindung mit der an die
+4500 FCC32-Einheiten in Verbindung mit der an die
 Zielgruppe gerichteten Empfehlung der Einnahme bei
 jeder lactosehaltigen Mahlzeit.
 
@@ -4992,7 +4993,7 @@ Die Angabe darf nur bei Lebensmitteln verwendet werden, bei denen die verdaulich
 mindestens 55 % dieser Kohlenhydrate aus verdaulicher
 Stärke bestehen, wobei diese zu mindestens 40 % aus SDS
 besteht.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201332 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201333 geschützt.
 Die Verdauung der im Produkt enthaltenen
 Lebende JoghurtDamit die Angabe zulässig ist, sollte der Joghurt oder
 kulturen
@@ -5031,7 +5032,7 @@ hohen Gehalt an langsam verdaulicher Stärke
 einer Mahlzeit weniger stark an als beim Verzehr von Erzeugnissen mit geringem
 SDS-Gehalt.
 
-32
+33
 
 78
 
@@ -5125,7 +5126,7 @@ Mangan
 Mangan
 Mangan
 
-33
+34
 
 80
 
@@ -5144,7 +5145,7 @@ teilung.
 die die Mindestanforderungen an eine Magnesiumquelle
 nach Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Das Ersetzen von einer der täglichen MahlDamit die Angabe zulässig ist, sollte das Lebensmittel den
-zeiten im Rahmen einer kalorienarmen Ernäh- Anforderungen von Art .31 Bst. b VLBE33 entsprechen.
+zeiten im Rahmen einer kalorienarmen Ernäh- Anforderungen von Art .31 Bst. b VLBE34 entsprechen.
 rung durch einen solchen Mahlzeitersatz trägt Um die angegebene Wirkung zu erzielen, sollte täglich
 dazu bei, das Gewicht nach Gewichtsabnahme eine Mahlzeit durch einen solchen Mahlzeitersatz ersetzt
 werden.
@@ -5199,9 +5200,9 @@ Die Angabe darf nur für Lebensmittel verwendet werden,
 deren Verzehr eine tägliche Aufnahme von mindestens
 12 g nativem Zichorieninulin liefert, einer nicht fraktionierten Mischung von Monosacchariden (< 10 %), Disacchariden, inulinartigen Fructanen und aus Zichorienwurzeln gewonnenem Inulin mit einem mittleren
 Polymerisationsgrad von ≥ 9.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) 2015/231434 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) 2015/231435 geschützt.
 
-34
+35
 
 81
 
@@ -5242,11 +5243,11 @@ Niacin trägt zu einem normalen Energiestoffwechsel bei.
 Neuformulierte säuerliche Getränke dürfen nur dann mit
 der Angabe versehen werden, wenn sie der Beschreibung
 des Lebensmittels entsprechen, zu dem die Angabe gemacht wird.
-Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201335 geschützt.
+Diese gesundheitsbezogene Angabe ist nach der Verordnung (EU) Nr. 851/201336 geschützt.
 
 Niacin
 
-35
+36
 
 82
 
@@ -6185,7 +6186,7 @@ Weizenkleie
 Weizenkleie trägt zur Beschleunigung
 der Darmpassage bei.
 
-36
+37
 
 97
 
@@ -6197,7 +6198,7 @@ Die Angabe darf nur für Wasser
 verwendet werden, das den
 Anforderungen der Verordnung
 des EDI vom 16. Dezember
-201636 über Trinkwasser sowie
+201637 über Trinkwasser sowie
 Wasser in öffentlich zugänglichen
 Bädern und Duschanlagen entspricht.
 Damit die Angabe zulässig ist, sind die Konsumentinnen Die Angabe darf nur für Wasser
@@ -6362,7 +6363,7 @@ die die Mindestanforderungen an eine Zinkquelle nach
 Anhang 13 Ziffer 28 dieser Verordnung erfüllen.
 Zuckerersatzstoffe,
 Der Verzehr von Lebensmitteln oder Geträn- Damit die Angabe zulässig ist, sollten Zuckerarten in Led. h. stark süssende ken, die anstelle von Zucker den Zuckerbensmitteln oder Getränken durch Zuckerersatzstoffe, d. h.
-Verbindungen; Xy- ersatzstoff X [Name des Zuckersatzstoffs])37 stark süssende Verbindungen wie Xylit, Sorbit, Mannit,
+Verbindungen; Xy- ersatzstoff X [Name des Zuckersatzstoffs])38 stark süssende Verbindungen wie Xylit, Sorbit, Mannit,
 oder die anderen Zuckerarten D-Tagatose
 lit, Sorbit, Mannit,
 Maltit, Lactit, Isomalt, Erythrit, Sucralose oder Polydextrose,
@@ -6380,7 +6381,7 @@ der Zuckergehalt um mindestens den Anteil reduziert ist, der
 nach Anhang 13 Ziffer 32 dieser Verordnung für einen
 reduzierten Anteil an einem Nährstoff gefordert wird.
 
-37
+38
 
 100
 
@@ -6401,7 +6402,7 @@ telbestandteile, Lebensmittelinhaltsstoffe, Lebensmittelkategorien
 Verwendungsbedingungen
 
 Zuckerersatzstoffe,
-Der Verzehr von Lebensmitteln oder Getränd. h. stark süssende ken, die anstelle von Zucker den ZuckerVerbindungen; Xy- ersatzstoff X (Name des Zuckerersatzstoffs)38
+Der Verzehr von Lebensmitteln oder Getränd. h. stark süssende ken, die anstelle von Zucker den ZuckerVerbindungen; Xy- ersatzstoff X (Name des Zuckerersatzstoffs)39
 lit, Sorbit, Manbzw. die anderen Zuckerarten D-Tagatose
 nit, Maltit, Lacoder Isomaltulose enthalten, trägt zur Erhaltit, Isomalt, Erythrit, tung der Zahnmineralisierung bei.
 Sucralose und Polydextrose; D-Tagatose
@@ -6441,7 +6442,7 @@ Zuckerfreier Kaugummi
 
 Zuckerfreier Kaugummi trägt zur Neutralisierung der Säuren des Zahnbelags bei.
 
-38
+39
 
 101
 
