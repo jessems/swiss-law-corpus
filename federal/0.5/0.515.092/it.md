@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione"
 lang: "it"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20130531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20130531-it-pdf-a.pdf"
+version: "2017-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20170609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20170609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 4 marzo 19982
 Ratificata con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrata in vigore per la Svizzera il 1o marzo 1999
 
-(Stato 31 maggio 2013)
+(Stato 9 giugno 2017)
 
 Preambolo
 Gli Stati Parte,
@@ -30,24 +30,23 @@ decisi a fare cessare le sofferenze e le perdite di vite umane causate dalle min
 parte civili innocenti e senza difesa, in particolare bambini; ostacolano lo sviluppo e
 la ricostruzione economici; impediscono il rimpatrio dei rifugiati e delle persone
 dislocate sul territorio; e comportano ulteriori gravi conseguenze durante gli anni
-successivi alla loro posa,
+successivi alla loro posa;
 convinti della necessità di fare tutto il possibile per contribuire in modo efficace e
 coordinato a raccogliere la sfida che rappresenta la rimozione delle mine antiuomo
-disseminate nel mondo e per vigilare alla loro distruzione,
-desiderosi di fare tutto il possibile per fornire un’assistenza per le cure e il riadattamento delle vittime delle mine nonché per la loro reintegrazione sociale ed economica,
+disseminate nel mondo e per vigilare alla loro distruzione;
+desiderosi di fare tutto il possibile per fornire un’assistenza per le cure e il riadattamento delle vittime delle mine nonché per la loro reintegrazione sociale ed economica;
 riconosciuto che un divieto generale delle mine antiuomo costituirebbe parimenti
-un’importante misura di fiducia,
+un’importante misura di fiducia;
 lieti dell’adozione del Protocollo sul divieto o la limitazione dell’impiego di mine,
 trappole e altri dispositivi nella sua versione modificata il 3 maggio 1996, allegato
 alla Convenzione sul divieto o la limitazione di talune armi classiche che possono
 essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo
-indiscriminato3, con l’appello a tutti gli Stati che non l’hanno ancora fatto a ratificarlo entro brevi termini,
+indiscriminato3, con l’appello a tutti gli Stati che non l’hanno ancora fatto a ratificarlo entro brevi termini;
 lieti parimenti dell’adozione, il 10 dicembre 1996, da parte dell’Assemblea generale
-delle Nazioni Unite, della Risoluzione 51/45 S che esorta tutti gli Stati ad impegnarsi a concludere non appena possibile i negoziati concernenti un accordo internazionale efficace e giuridicamente vincolante per vietare l’impiego, il deposito, la
-fabbricazione, il trasferimento e la distruzione delle mine antiuomo,
-RU 2003 3133; FF 1998 489
+delle Nazioni Unite, della Risoluzione 51/45 S che esorta tutti gli Stati ad impegnarsi a concludere non appena possibile i negoziati concernenti un accordo interRU 2003 3133; FF 1998 489
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nella presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell'edizione francese della
+presente Raccolta.
 2
 RU 2003 3132
 3
@@ -57,27 +56,30 @@ RS 0.515.091.2
 
 0.515.092
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
+nazionale efficace e giuridicamente vincolante per vietare l’impiego, il deposito, la
+fabbricazione, il trasferimento e la distruzione delle mine antiuomo;
 lieti altresì delle misure di divieto, delle restrizioni e delle moratorie, decise unilateralmente o multilateralmente nel corso degli ultimi anni in merito all’impiego, al
-deposito e al trasferimento delle mine antiuomo,
+deposito e al trasferimento delle mine antiuomo;
 sottolineato il ruolo della consapevolezza pubblica nel promovimento dei principi
 umanitari, riconoscibile nell’appello a un divieto generale delle mine antiuomo e
 riconosciuti gli sforzi intrapresi a tale scopo dal Movimento internazionale della
 Croce Rossa e della Mezzaluna Rossa, dalla Campagna internazionale contro le
-mine terrestri e da numerose altre organizzazioni non governative nel mondo intero,
+mine terrestri e da numerose altre organizzazioni non governative nel mondo intero;
 ricordata la Dichiarazione di Ottawa del 5 ottobre 1996 e la Dichiarazione di Bruxelles del 27 giugno 1997 che esortano la comunità internazionale a negoziare un
 accordo internazionale giuridicamente vincolante che vieti l’impiego, il deposito, la
-fabbricazione e il trasferimento delle mine antiuomo,
+fabbricazione e il trasferimento delle mine antiuomo;
 sottolineata l’opportunità di suscitare l’adesione di tutti gli Stati alla presente Convenzione, e decisi ad impegnarsi energicamente per promuovere la sua universalizzazione in tutti gli organismi appropriati, fra cui segnatamente le Nazioni Unite, la
 Conferenza sul disarmo, le organizzazioni regionali e i gruppi nonché le conferenze
 d’esame della Convenzione sul divieto o la limitazione dell’impiego di talune armi
 classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o
-di colpire in modo indiscriminato,
+di colpire in modo indiscriminato;
 visti il principio del diritto internazionale umanitario secondo cui il diritto delle Parti
 a un conflitto armato di scegliere metodi o strumenti di guerra non è illimitato, il
 principio che vieta di impiegare nei conflitti armati armi, proiettili e materiali nonché metodi di guerra appropriati a causare sofferenze superflue, e il principio secondo cui occorre differenziare fra persone civili e combattenti,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Obblighi generali
@@ -153,7 +155,7 @@ della presente Convenzione per lo Stato Parte interessato.
 
 0.515.092
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 2. Ciascuno Stato Parte si impegna a identificare tutte le zone sottostanti alla sua
 giurisdizione o al suo controllo nelle quali la presenza di mine antiuomo è accertata
@@ -267,7 +269,7 @@ l’assistenza alle vittime di mine;
 0.515.092
 f.
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 la relazione fra il governo dello Stato Parte interessato e le entità governative, intergovernative o non governative pertinenti che partecipano all’esecuzione del programma.
 
@@ -387,7 +389,7 @@ interessati a tutti gli Stati Parte, chiedendo loro d’indicare se sono favorev
 
 0.515.092
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 un’Assemblea straordinaria degli Stati Parte per esaminare la questione. Qualora un
 terzo almeno degli Stati Parte optino per tale Assemblea straordinaria entro un termine di 14 giorni da tale comunicazione, il Segretario generale delle Nazioni Unite
@@ -482,7 +484,7 @@ adottare provvedimenti al fine di rimediare alla situazione di non osservanza en
 
 0.515.092
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 termine impartito. Lo Stato Parte sollecitato presenta un rapporto sui provvedimenti
 presi in risposta a tale domanda.
@@ -610,7 +612,7 @@ riguardo all’opportunità di convocare una Conferenza d’emendamento per esam
 
 0.515.092
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 nare la proposta. Se una maggioranza di Stati Parte notifica al Depositario, al più
 tardi 30 giorni dopo la comunicazione della proposta, il suo accordo per procedere a
@@ -716,7 +718,7 @@ Convenzione dai presenti.
 0.515.092
 Art. 22
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Testi autentici
 
@@ -732,7 +734,7 @@ delle mine antiuomo e loro distruzione. Conv.
 
 0.515.092
 
-Campo d’applicazione il 31 maggio 20134
+Campo d’applicazione il 9 giugno 20174
 Stati partecipanti
 
 Ratifica
@@ -915,7 +917,7 @@ Entrata in vigore
 1° marzo
 2003
 
-RU 2003 3133, 2005 4785, 2007 3755, 2010 3985 e 2013 2091.
+RU 2003 3133, 2005 4785, 2007 3755, 2010 3985, 2013 2091 e 2017 3623.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -923,7 +925,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.515.092
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -1133,12 +1135,16 @@ Entrata in vigore
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione. Conv.
 
+0.515.092
+
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Kiribati
 Kuwait
@@ -1170,7 +1176,10 @@ Nigeria
 Niue
 Norvegia
 Nuova Zelanda*
-Paesi Bassia
+Oman
+Paesi Bassi a
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Palau
 Panama
 Papua Nuova Guinea
@@ -1210,19 +1219,8 @@ Qatar
 15 aprile
 9 luglio
 27 gennaio
+20 agosto
 12 aprile
-19 novembre
-7 ottobre
-28 giugno
-13 novembre
-17 giugno
-27 dicembre
-19 febbraio
-13 ottobre
-
-0.515.092
-
-Entrata in vigore
 
 2000 A
 2007 A
@@ -1254,15 +1252,8 @@ Entrata in vigore
 1998
 1998
 1999
+2014 A
 1999
-2007 A
-1998
-2004 A
-1998
-1998
-2012
-1999
-1998
 
 1° marzo
 2001
@@ -1316,22 +1307,48 @@ Entrata in vigore
 1999
 1° luglio
 1999
+1° febbraio 2015
 1° ottobre
 1999
+
+21 febbraio
+19 novembre
+7 ottobre
+28 giugno
+13 novembre
+17 giugno
+27 dicembre
+19 febbraio
+13 ottobre
+
+2014
+2007 A
+1998
+2004 A
+1998
+1998
+2012
+1999
+1998
+
+21 febbraio
 1° maggio
-2008
 1° aprile
-1999
-1° dicembre 2004
+1° dicembre
 1° maggio
-1999
 1° marzo
-1999
 1° giugno
-2013
 1° agosto
-1999
 1° aprile
+
+2014
+2008
+1999
+2004
+1999
+1999
+2013
+1999
 1999
 
 17
@@ -1340,7 +1357,7 @@ Entrata in vigore
 
 Stati partecipanti
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Ratifica
 Adesione (A)
@@ -1423,6 +1440,10 @@ Spagna
 19 gennaio
 Sudafrica*
 26 giugno
+Sudan
+13 ottobre
+Sudan del Sud
+11 novembre
 
 18
 
@@ -1506,6 +1527,8 @@ Entrata in vigore
 2012 A
 1999
 1998
+2003
+2011 S
 
 4 dicembre
 1° maggio
@@ -1528,6 +1551,8 @@ Entrata in vigore
 1° ottobre
 1° luglio
 1° marzo
+1° aprile
+9 luglio
 
 2001
 2003
@@ -1550,6 +1575,8 @@ Entrata in vigore
 2012
 1999
 1999
+2004
+2011
 
 Divieto dell’impiego, del deposito, della fabbricazione e del trasferimento
 delle mine antiuomo e loro distruzione. Conv.
@@ -1561,8 +1588,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Sudan
-Sudan del Sud
 Suriname
 Svezia*
 Svizzera*
@@ -1577,7 +1602,7 @@ Tunisia
 Turchia
 Turkmenistan
 Tuvalu
-Ucraina
+Ucraina*
 Uganda
 Ungheria*
 Uruguay
@@ -1587,8 +1612,6 @@ Yemen
 Zambia
 Zimbabwe
 
-13 ottobre
-11 novembre
 23 maggio
 30 novembre
 24 marzo
@@ -1613,16 +1636,10 @@ Zimbabwe
 23 febbraio
 18 giugno
 
-*
-
-a
-
 0.515.092
 
 Entrata in vigore
 
-2003
-2011 S
 2002
 1998
 1998
@@ -1647,10 +1664,6 @@ Entrata in vigore
 2001
 1998
 
-1° aprile
-2004
-9 luglio
-2011
 1° novembre 2002
 1° maggio
 1999
@@ -1693,12 +1706,11 @@ Entrata in vigore
 1° marzo
 1999
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Al Regno in Europa.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
+Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Al Regno in Europa.
 
 Dichiarazione della Svizzera5
 Dichiarazione relativa all’articolo 18
@@ -1715,4 +1727,4 @@ Art. 1 cpv. 1 del DF del 4 mar. 1998 (RU 2003 3132).
 
 20
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
