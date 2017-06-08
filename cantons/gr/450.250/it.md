@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "it"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/51334/it"
+version: "2017-06-09"
+source: "https://www.lexfind.ch/tolv/51335/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge sui contributi di formazione
 (Ordinanza sulle borse di studio, OCBor)
-del 19 giugno 2007 (stato 1 agosto 2013)
+del 19 giugno 2007 (stato 9 giugno 2017)
 
 emanata dal Governo il 19 giugno 2007
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 23 della legge sui contributi
@@ -183,14 +183,15 @@ per «vitto e alloggio presso i genitori con almeno cinque pranzi alla settimana
 fuori casa» 3000 franchi;
 c)
 per «vitto e alloggio presso i genitori» 2000 franchi.
-2
-Per la determinazione delle spese computabili per vitto e alloggio si valuta se la distanza «abitazione dei genitori – luogo di formazione» possa essere coperta da pendolari giornalieri e se possa essere preteso il rientro a casa per il pranzo. Devono essere considerati gli orari di formazione della persona avente diritto a borse di studio.
 
 4
 
 450.250
-3
+2
 
+Per la determinazione delle spese computabili per vitto e alloggio si valuta se la distanza «abitazione dei genitori – luogo di formazione» possa essere coperta da pendolari giornalieri e se possa essere preteso il rientro a casa per il pranzo. Devono essere considerati gli orari di formazione della persona avente diritto a borse di studio.
+Nel caso di rifugiati riconosciuti e di apolidi i cui genitori non soggiornano in Svizzera è determinante la distanza «abitazione beneficiario – luogo di formazione». *
+3
 Per persone aventi diritto a borse di studio che sono sposate, che vivono in unione
 domestica registrata o che devono provvedere al mantenimento di bambini, si deve
 calcolare l'aliquota «vitto e alloggio fuori casa» se gestiscono un'economia domestica propria.
@@ -203,7 +204,8 @@ dei mezzi di trasporto pubblici, tuttavia al massimo le spese di un abbonamento 
 Per la determinazione delle spese di viaggio è determinante la distanza «abitazione
 dei genitori – luogo di formazione», per persone sposate, per persone che vivono in
 unione domestica registrata o per persone aventi diritto a borse di studio con obbligo
-di mantenimento e con economia domestica propria la distanza «abitazione beneficiario – luogo di formazione».
+di mantenimento e con economia domestica propria nonché per rifugiati riconosciuti
+e apolidi i cui genitori non soggiornano in Svizzera la distanza «abitazione beneficiario – luogo di formazione». *
 3
 Se il luogo di formazione si trova al di fuori del Cantone e se non viene fornita la
 comprova dell'utilizzo dei mezzi pubblici, per le spese di viaggio viene considerata
@@ -228,6 +230,10 @@ Casi particolari:
 1
 Per persone aventi diritto a borse di studio che devono provvedere al mantenimento
 di bambini, vengono computate spese supplementari di sostentamento di 5000 franchi per bambino.
+
+5
+
+450.250
 Art. 16
 2. Frequenza di scuole medie extracantonali
 1
@@ -238,9 +244,6 @@ scuola media più vicina situata fuori Cantone.
 Agli effetti del riconoscimento delle borse di studio, la Scuola Svizzera di Milano è
 equiparata a una scuola media grigionese.
 
-5
-
-450.250
 2.3. ENTRATE ANNUE COMPUTABILI
 Art. 17
 Reddito proprio e attività lucrativa durante le vacanze
@@ -274,6 +277,10 @@ Per le persone aventi diritto a borse di studio che sono sposate o che vivono in
 unione domestica registrata, 50 000 franchi del reddito lordo del partner vengono riconosciuti per il mantenimento di quest'ultimo. Questo importo aumenta di 5000
 franchi per ogni figlio. Se il reddito lordo del partner supera i 50 000 franchi più
 5000 franchi per ogni figlio, la differenza viene interamente considerata quale entrata.
+
+6
+
+450.250
 Art. 20
 
 Contributo dei genitori
@@ -285,12 +292,7 @@ l'imposta federale diretta e la loro sostanza determinante l'aliquota secondo la
 Se mancano le rispettive decisioni di tassazione o se il periodo fiscale tassato risale
 a oltre due anni prima, la persona avente diritto a borse di studio deve comprovare in
 altro modo la situazione determinante.
-
-6
-
-450.250
 3
-
 Se non viene comprovata la situazione di reddito e di sostanza dei genitori della
 persona avente diritto a borse di studio, per ogni genitore di cui manca la documen tazione viene considerato un reddito imponibile presunto di almeno 70 000 franchi.
 4
@@ -328,6 +330,10 @@ In caso di nuovo matrimonio dei genitori devono essere considerati il reddito e 
 sostanza determinanti dei genitori. Il rispettivo reddito determinante viene calcolato
 in base al rapporto dei proventi lordi di un genitore e del suo coniuge. Il reddito e la
 sostanza del coniuge non genitore non vengono considerati per il calcolo del contributo dei genitori esigibile.
+
+7
+
+450.250
 Art. 22
 3. Determinazione dell'importo di base
 1
@@ -337,12 +343,7 @@ genitori in misura del sei per cento.
 2
 Il reddito determinante e la parte di sostanza determinante ad esso aggiunta costituiscono l'importo di base. L'importo di base viene arrotondato per difetto ai 1000
 franchi.
-
-7
-
-450.250
 3
-
 Se non vengono versati alimenti o se questi non vengono anticipati dall'autorità so ciale, la sostanza determinante di entrambi i genitori viene interamente cumulata,
 convertita nella quota parte di sostanza determinante da considerare e aggiunta alla
 somma dei redditi determinanti di entrambi i genitori. La somma che ne risulta viene
@@ -381,18 +382,16 @@ franchi del contributo dei genitori calcolato per ogni figlio, se almeno quattro
 non hanno ancora concluso la scolarità obbligatoria o si trovano in formazione postobbligatoria.
 3
 La quota del contributo dei genitori esigibile viene dedotta dalle spese annue computabili dopo deduzione delle altre entrate computabili.
+8
 
+450.250
 2.4. CALCOLO E VERSAMENTO
 Art. 25
 Principio
 1
 La borsa di studio annua risulta dalla differenza tra le «spese annue computabili» e
 le «entrate annue computabili».
-8
-
-450.250
 2
-
 L'importo della borsa di studio annua viene arrotondato per eccesso rispettivamente
 per difetto ai 100 franchi.
 3
@@ -607,6 +606,8 @@ Decisione
 25.06.2013
 25.06.2013
 25.06.2013
+06.06.2017
+06.06.2017
 
 Entrata in vigore
 01.08.2007
@@ -624,6 +625,8 @@ Entrata in vigore
 01.08.2013
 01.08.2013
 01.08.2013
+09.06.2017
+09.06.2017
 
 Elemento
 atto normativo
@@ -641,6 +644,8 @@ Art. 24 cpv. 1
 Art. 35 cpv. 1
 Art. 35 cpv. 2
 Art. 35 cpv. 3
+Art. 12 cpv. 2
+Art. 13 cpv. 2
 
 Cambiamento
 prima versione
@@ -658,9 +663,12 @@ modifica
 modifica
 modifica
 introduzione
+modifica
+modifica
 
 Rimando AGS
--
+2017-021
+2017-021
 
 13
 
@@ -676,6 +684,8 @@ Art. 4 cpv. 3
 Art. 4a
 Art. 5 cpv. 3
 Art. 9
+Art. 12 cpv. 2
+Art. 13 cpv. 2
 Art. 20 cpv. 6
 Art. 24 cpv. 1
 Art. 30
@@ -695,6 +705,8 @@ Decisione
 20.10.2008
 20.10.2008
 25.06.2013
+06.06.2017
+06.06.2017
 25.06.2013
 25.06.2013
 20.10.2008
@@ -712,6 +724,8 @@ Entrata in vigore
 01.01.2009
 01.01.2009
 01.08.2013
+09.06.2017
+09.06.2017
 01.08.2013
 01.08.2013
 01.01.2009
@@ -729,6 +743,8 @@ introduzione
 introduzione
 modifica
 revisione totale
+modifica
+modifica
 introduzione
 modifica
 revisione totale
@@ -738,4 +754,6 @@ modifica
 introduzione
 
 Rimando AGS
+2017-021
+2017-021
 -
