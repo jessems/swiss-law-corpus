@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/51334/de"
+version: "2017-06-09"
+source: "https://www.lexfind.ch/tolv/51335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Ausbildungsbeiträge
 (Stipendienverordnung, StipVO)
-Vom 19. Juni 2007 (Stand 1. August 2013)
+Vom 19. Juni 2007 (Stand 9. Juni 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 23 des Gesetzes über
 Ausbildungsbeiträge (Stipendiengesetz, StipG) vom 5. Dezember 20062)
@@ -181,14 +181,17 @@ für «Kost und Logis bei den Eltern mit mindestens 5 Mittagessen pro Woche
 auswärts» 3000 Franken;
 c)
 für «Kost und Logis bei den Eltern» 2000 Franken.
-2
-Für die Ermittlung der anrechenbaren Aufwendungen für Kost und Logis wird darauf abgestellt, ob die «Wegstrecke Wohnort Eltern - Ausbildungsort» im Tagespen delbereich liegt und ob eine Heimkehr zur Einnahme des Mittagessens zumutbar ist.
-Ausbildungszeiten der stipendienberechtigten Person sind zu berücksichtigen.
+
 4
 
 450.250
-3
+2
 
+Für die Ermittlung der anrechenbaren Aufwendungen für Kost und Logis wird darauf abgestellt, ob die «Wegstrecke Wohnort Eltern - Ausbildungsort» im Tagespen delbereich liegt und ob eine Heimkehr zur Einnahme des Mittagessens zumutbar ist.
+Ausbildungszeiten der stipendienberechtigten Person sind zu berücksichtigen. Bei
+anerkannten Flüchtlingen und Staatenlosen, deren Eltern sich nicht in der Schweiz
+aufhalten, ist die «Wegstrecke Wohnort Stipendiat - Ausbildungsort» massgebend. *
+3
 Bei stipendienberechtigten Personen, die verheiratet sind, die in eingetragener Partnerschaft leben oder die für den Unterhalt von Kindern aufkommen müssen, ist der
 Ansatz für «Kost und Logis auswärts» anzurechnen, wenn sie einen eigenen Haushalt führen.
 Art. 13
@@ -197,8 +200,8 @@ Reiseaufwendungen
 Als Reiseaufwendungen werden die Aufwendungen für die kostengünstigste Benützung der öffentlichen Verkehrsmittel, höchstens aber die Kosten eines Generalabonnements der Schweizerischen Bundesbahnen (SBB) angerechnet.
 2
 Für die Ermittlung der Reiseaufwendungen ist die Wegstrecke «Wohnort Eltern Ausbildungsort», bei Verheirateten, bei in eingetragener Partnerschaft lebenden oder
-bei stipendienberechtigten Personen mit Unterhaltspflicht und eigenem Haushalt die
-Wegstrecke «Wohnort Stipendiat - Ausbildungsort» massgebend.
+bei stipendienberechtigten Personen mit Unterhaltspflicht und eigenem Haushalt sowie bei anerkannten Flüchtlingen und Staatenlosen, deren Eltern sich nicht in der
+Schweiz aufhalten, die Wegstrecke «Wohnort Stipendiat - Ausbildungsort» massgebend. *
 3
 Befindet sich die Ausbildungsstätte ausserhalb des Kantons und wird kein Nachweis über die Benützung der öffentlichen Verkehrsmittel erbracht, so wird für die
 Reiseaufwendungen eine Pauschale von 1000 Franken berücksichtigt.
@@ -221,6 +224,10 @@ Besondere Verhältnisse:
 1
 Bei stipendienberechtigten Personen, die für den Unterhalt von Kindern aufkommen müssen, werden zusätzliche Lebenshaltungskosten pro Kind von 5000 Franken
 angerechnet.
+
+5
+
+450.250
 Art. 16
 2. Besuch ausserkantonaler Mittelschulen
 1
@@ -231,9 +238,6 @@ nicht eine näher gelegene ausserkantonale Mittelschule besucht wird.
 2
 Die Schweizer Schule in Mailand ist stipendienrechtlich einer Bündner Mittelschule gleichgestellt.
 
-5
-
-450.250
 2.3. ANRECHENBARE EINNAHMEN PRO JAHR
 Art. 17
 Eigenverdienst und Ferienerwerb
@@ -264,6 +268,10 @@ Art. 19
 Einkommen des Ehepartners
 1
 Bei verheirateten und bei in eingetragener Partnerschaft lebenden stipendienberechtigten Personen werden 50 000 Franken des Bruttoerwerbs des Partners für dessen Lebensunterhalt zugestanden. Dieser Betrag erhöht sich je Kind um 5000 Franken. Übersteigt der Bruttoerwerb des Partners 50 000 Franken zuzüglich 5000 Franken je Kind, wird die Differenz vollumfänglich als Einnahme berücksichtigt.
+
+6
+
+450.250
 Art. 20
 
 Elternbeitrag
@@ -273,12 +281,7 @@ Massgebend sind das Einkommen der Eltern gemäss Veranlagungsverfügung für
 die direkte Bundessteuer und deren satzbestimmendes Vermögen gemäss Veranlagungsverfügung der Kantonssteuer.
 2
 Fehlen entsprechende Veranlagungsverfügungen oder liegt die veranlagte Steuerperiode mehr als zwei Jahre zurück, sind die massgeblichen Verhältnisse von der stipendienberechtigten Person anders nachzuweisen.
-
-6
-
-450.250
 3
-
 Werden die Einkommens- und Vermögensverhältnisse der Eltern der stipendienberechtigten Person nicht nachgewiesen, wird pro nicht nachgewiesenen Elternteil ein
 mutmassliches steuerbares Einkommen von mindestens 70 000 Franken berücksichtigt.
 4
@@ -306,7 +309,12 @@ Art. 21
 1
 Sind die Eltern getrennt oder geschieden, wird auf die massgebenden Steuerzahlen
 des Elternteils abgestellt, welcher für die stipendienberechtigte Person keine Alimente leistet.
+
+7
+
+450.250
 2
+
 Bei Wiederverheiratung der Eltern sind die massgebenden Einkommen und die
 massgebenden Vermögen der Eltern zu berücksichtigen. Das jeweilig massgebende
 Einkommen errechnet sich aus dem Verhältnis der Bruttoeinkünfte eines Elternteils
@@ -317,12 +325,7 @@ Art. 22
 1
 Das massgebende Vermögen der Eltern ist bis zu 190 000 Franken frei. Das diesen
 Betrag übersteigende massgebende Vermögen wird zu sechs Prozent zum massgebenden Einkommen der Eltern gerechnet.
-
-7
-
-450.250
 2
-
 Das massgebende Einkommen und der zu diesem addierte Anteil des massgeben den Vermögens bilden den Basisbetrag. Der Basisbetrag wird auf 1000 Franken abgerundet.
 3
 Fliessen keine Alimente oder werden diese durch die Sozialbehörde nicht bevorschusst, werden die massgebenden Vermögen beider Elternteile vollumfänglich kumuliert, zum zu berücksichtigenden Anteil des massgebenden Vermögens umgerechnet und zur Summe der massgebenden Einkommen beider Elternteile addiert. Die
@@ -353,16 +356,17 @@ Aufteilung des Elternbeitrags
 1
 Die stipendienberechtigte Person wie auch die Geschwister, welche sich in nachobligatorischer Ausbildung befinden, haben gleiche Anteile am zumutbaren Elternbeitrag. Geschwister in Teilzeitausbildungen werden in die Aufteilung des Elternbeitrages nur dann miteinbezogen, wenn das monatliche Bruttoeinkommen 2000 Franken
 nicht übersteigt. Sprachkurse werden berücksichtigt, sofern die Ausbildung mindestens 16 Wochen dauert. *
+8
+
+450.250
 2
+
 Studierende von Familien mit vier oder mehr Kindern erhalten eine Reduktion des
 je Kind berechneten Elternbeitrages von 2000 Franken, wenn mindestens vier Kinder die obligatorische Schulzeit noch nicht abgeschlossen haben oder in nachobligatorischer Ausbildung sind.
 3
 Der Anteil des zumutbaren Elternbeitrages wird von den anrechenbaren Kosten pro
 Jahr, nach Abzug der anderen anrechenbaren Einnahmen, abgezogen.
 
-8
-
-450.250
 2.4. BERECHNUNG UND AUSZAHLUNG
 Art. 25
 Grundsatz
@@ -396,15 +400,16 @@ Auszahlung und Rückforderung
 1
 Die Auszahlung eines Stipendiums erfolgt in der Regel zwei Mal jährlich durch die
 Fachstelle.
-2
-Kann der Ausbildungsbeitrag nicht definitiv zugesprochen werden, kann die Auszahlung des provisorisch festgelegten Ausbildungsbeitrages zur Hälfte erfolgen. In
-Härtefällen kann auf die Rückforderung von provisorisch zuviel ausbezahlten Stipendien verzichtet werden.
-3
-Bei der Rückforderung von Stipendien wird auf die Erhebung von Zinsen und Verzugszinsen verzichtet.
 
 9
 
 450.250
+2
+
+Kann der Ausbildungsbeitrag nicht definitiv zugesprochen werden, kann die Auszahlung des provisorisch festgelegten Ausbildungsbeitrages zur Hälfte erfolgen. In
+Härtefällen kann auf die Rückforderung von provisorisch zuviel ausbezahlten Stipendien verzichtet werden.
+3
+Bei der Rückforderung von Stipendien wird auf die Erhebung von Zinsen und Verzugszinsen verzichtet.
 Art. 30 *
 Höheres Stipendium
 1
@@ -440,13 +445,14 @@ Gewährung von Darlehen
 1. Grundlagen
 1
 Darlehen werden für jedes Ausbildungsjahr separat gewährt.
-2
-Als Entscheidungsgrundlage für die Gewährung von Darlehen dienen unter anderem die aktuellen Einkommens- und Vermögensverhältnisse der gesuchstellenden
-Person und deren Eltern sowie die mutmasslichen Ausbildungs- und Lebenshaltungskosten.
 
 10
 
 450.250
+2
+
+Als Entscheidungsgrundlage für die Gewährung von Darlehen dienen unter anderem die aktuellen Einkommens- und Vermögensverhältnisse der gesuchstellenden
+Person und deren Eltern sowie die mutmasslichen Ausbildungs- und Lebenshaltungskosten.
 Art. 35
 2. Höchstlimiten für Einkünfte und Vermögen der Eltern
 1
@@ -491,6 +497,9 @@ a)
 2 Prozent im ersten Jahr;
 b)
 6 Prozent im zweiten Jahr;
+11
+
+450.250
 c)
 6 Prozent im dritten Jahr;
 d)
@@ -499,9 +508,6 @@ e)
 8 Prozent im fünften Jahr.
 Danach ist die restliche Schuld innert sieben Jahren in Absprache mit der Fachstelle
 und auf der Basis eines Abzahlungsplanes zurückzuzahlen.
-11
-
-450.250
 Art. 39
 Erlass
 1
@@ -535,27 +541,31 @@ Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden nachfolgende Erlas
 a)
 Reglement über die Stipendien für die berufliche Aus- und Weiterbildung vom
 9. September 19741) (BR 450.300);
-b)
-Richtlinien für die Ausrichtung von Stipendien vom 18. Oktober 20042) (BR
-450.350);
-c)
-Reglement über die Ausrichtung von Beiträgen aus dem Christian-Schmid-Fonds vom 19. Juni 19783) (BR 450.360).
 
 1)
-2)
-3)
 
 12
 
 AGS 1974, 595; AGS 1998, 4220; AGS 2004, KA 3586 und AGS 2006, KA 373
-AGS 2004, KA 3587; AGS 2006, KA 374;
-AGS 1978, 315; AGS 1998, 4224
 
 450.250
+b)
+c)
+
+Richtlinien für die Ausrichtung von Stipendien vom 18. Oktober 20041) (BR
+450.350);
+Reglement über die Ausrichtung von Beiträgen aus dem Christian-SchmidFonds vom 19. Juni 19782) (BR 450.360).
+
 Art. 44
 Inkrafttreten
 1
 Diese Verordnung tritt auf Beginn des Schuljahres 2007/08 in Kraft.
+
+1)
+2)
+
+AGS 2004, KA 3587; AGS 2006, KA 374;
+AGS 1978, 315; AGS 1998, 4224
 
 13
 
@@ -578,6 +588,8 @@ Beschluss
 25.06.2013
 25.06.2013
 25.06.2013
+06.06.2017
+06.06.2017
 
 14
 
@@ -597,6 +609,8 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+09.06.2017
+09.06.2017
 
 Element
 Erlass
@@ -614,6 +628,8 @@ Art. 24 Abs. 1
 Art. 35 Abs. 1
 Art. 35 Abs. 2
 Art. 35 Abs. 3
+Art. 12 Abs. 2
+Art. 13 Abs. 2
 
 Änderung
 Erstfassung
@@ -631,9 +647,12 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
--
+2017-021
+2017-021
 
 450.250
 
@@ -647,6 +666,8 @@ Art. 4 Abs. 3
 Art. 4a
 Art. 5 Abs. 3
 Art. 9
+Art. 12 Abs. 2
+Art. 13 Abs. 2
 Art. 20 Abs. 6
 Art. 24 Abs. 1
 Art. 30
@@ -664,6 +685,8 @@ Beschluss
 20.10.2008
 20.10.2008
 25.06.2013
+06.06.2017
+06.06.2017
 25.06.2013
 25.06.2013
 20.10.2008
@@ -681,6 +704,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.08.2013
+09.06.2017
+09.06.2017
 01.08.2013
 01.08.2013
 01.01.2009
@@ -698,6 +723,8 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
+geändert
+geändert
 eingefügt
 geändert
 totalrevidiert
@@ -707,6 +734,8 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2017-021
+2017-021
 -
 
 15

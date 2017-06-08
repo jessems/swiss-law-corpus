@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "rm"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/51334/rm"
+version: "2017-06-09"
+source: "https://www.lexfind.ch/tolv/51335/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart las contribuziuns da
 scolaziun (ordinaziun da stipendis, OStip)
-dals 19-06-2007 (versiun dals 01-08-2013)
+dals 19-06-2007 (versiun dals 09-06-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 23 da la lescha
 davart las contribuziuns da scolaziun (lescha da stipendis, LStip) dals 5 da december
@@ -229,7 +229,10 @@ Per eruir ils custs imputabels per la dunsena e per l'alloschi vegni sa basà si
 «traject dal domicil dals geniturs fin al lieu da scolaziun» cun resguardar, sche quel è
 en il sectur ch'ins pudess cuntanscher sco pendularia u sco pendulari dal di e sch'in
 return a chasa per gentar è raschunaivel. L'urari da scolaziun da la persuna che ha il
-dretg da survegnir stipendis sto vegnir resguardà.
+dretg da survegnir stipendis sto vegnir resguardà. Per fugitivas e fugitivs
+renconuschids e per persunas senza naziunalitad è decisiv il «traject dal domicil da
+la stipendiata u dal stipendiat fin al lieu da scolaziun», sche lur geniturs na sa
+trategnan betg en Svizra. *
 3
 Tar persunas che han il dretg da survegnir stipendis e ch'èn maridadas, che vivan en
 partenadi registrà u ch'èn responsablas per il mantegniment d'uffants, sto vegnir
@@ -243,10 +246,12 @@ ils meds da transport publics, maximalmain dentant ils custs d'in abunament gene
 da las viafiers federalas svizras (VFF).
 2
 Per eruir las expensas da viadi è decisiv il «traject dal domicil dals geniturs fin al
-lieu da scolaziun», tar persunas maridadas, tar persunas che vivan en partenadi
-registrà u tar persunas che han il dretg da survegnir stipendis che han in'obligaziun
-da mantegniment ed in'atgna chasada il «traject dal domicil da la persuna che ha il
-dretg da survegnir stipendis fin al lieu da scolaziun».
+lieu da scolaziun», per persunas maridadas, per persunas che vivan en partenadi
+registrà u per persunas che han il dretg da survegnir stipendis plus in'obligaziun da
+mantegniment ed in'atgna chasada sco er per fugitivas e fugitivs renconuschids e per
+persunas senza naziunalitad, dals quals ils geniturs na sa trategnan betg en Svizra, è
+decisiv il «traject dal domicil da la stipendiata u dal stipendiat fin al lieu da
+scolaziun». *
 3
 Sch'il lieu da scolaziun sa chatta ordaifer il chantun e sch'i na vegn betg cumprovà
 ch'ils meds da transport publics vegnian utilisads, vegn resguardada ina pauschala da
@@ -272,7 +277,6 @@ Relaziuns spezialas:
 Tar persunas che han il dretg da survegnir stipendis e che ston procurar per il
 mantegniment d'uffants vegnan quintads custs supplementars da viver da 5000
 francs per mintga uffant.
-
 5
 
 450.250
@@ -703,6 +707,8 @@ Conclus
 25-06-2013
 25-06-2013
 25-06-2013
+06-06-2017
+06-06-2017
 
 14
 
@@ -722,6 +728,8 @@ Entrada en vigur
 01-08-2013
 01-08-2013
 01-08-2013
+09-06-2017
+09-06-2017
 
 Element
 relasch
@@ -739,6 +747,8 @@ Art. 24 al. 1
 Art. 35 al. 1
 Art. 35 al. 2
 Art. 35 al. 3
+Art. 12 al. 2
+Art. 13 al. 2
 
 Modificaziun
 emprima versiun
@@ -756,9 +766,12 @@ midada
 midada
 midada
 integraziun
+midada
+midada
 
 Publicaziun en la CUL
--
+2017-021
+2017-021
 
 450.250
 
@@ -772,6 +785,8 @@ Art. 4 al. 3
 Art. 4a
 Art. 5 al. 3
 Art. 9
+Art. 12 al. 2
+Art. 13 al. 2
 Art. 20 al. 6
 Art. 24 al. 1
 Art. 30
@@ -789,6 +804,8 @@ Conclus
 20-10-2008
 20-10-2008
 25-06-2013
+06-06-2017
+06-06-2017
 25-06-2013
 25-06-2013
 20-10-2008
@@ -806,6 +823,8 @@ Entrada en vigur
 01-01-2009
 01-01-2009
 01-08-2013
+09-06-2017
+09-06-2017
 01-08-2013
 01-08-2013
 01-01-2009
@@ -823,6 +842,8 @@ integraziun
 integraziun
 midada
 revisiun totala
+midada
+midada
 integraziun
 midada
 revisiun totala
@@ -832,6 +853,8 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2017-021
+2017-021
 -
 
 15
