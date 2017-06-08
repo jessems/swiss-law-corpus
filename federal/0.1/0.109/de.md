@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2016-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20161220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20161220-de-pdf-a.pdf"
+version: "2017-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20170609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20170609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 20132
 Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 20. Dezember 2016)
+(Stand am 9. Juni 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 a)
@@ -52,9 +52,14 @@ das Übereinkommen über die Rechte des Kindes9 und das Internationale
 Übereinkommen zum Schutz der Rechte aller Wanderarbeitnehmer und ihrer
 Familienangehörigen;
 
+e)
+
+in der Erkenntnis, dass das Verständnis von Behinderung sich ständig weiterentwickelt und dass Behinderung aus der Wechselwirkung zwischen
+Menschen mit Beeinträchtigungen und einstellungs- und umweltbedingten
+
 AS 2014 1119; BBl 2013 661
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 2014 1117
 3
@@ -78,13 +83,8 @@ SR 0.107
 
 Menschenrechte und Grundfreiheiten
 
-e)
-
-in der Erkenntnis, dass das Verständnis von Behinderung sich ständig weiterentwickelt und dass Behinderung aus der Wechselwirkung zwischen
-Menschen mit Beeinträchtigungen und einstellungs- und umweltbedingten
 Barrieren entsteht, die sie an der vollen, wirksamen und gleichberechtigten
 Teilhabe an der Gesellschaft hindern;
-
 f)
 
 in der Erkenntnis, dass die in dem Weltaktionsprogramm für Behinderte und
@@ -135,19 +135,16 @@ Entscheidungen zu treffen;
 o) in der Erwägung, dass Menschen mit Behinderungen die Möglichkeit haben
 sollen, aktiv an Entscheidungsprozessen über politische Konzepte und über
 Programme mitzuwirken, insbesondere wenn diese sie unmittelbar betreffen;
-
+p) besorgt über die schwierigen Bedingungen, denen sich Menschen mit Behinderungen gegenübersehen, die mehrfachen oder verschärften Formen der
+Diskriminierung aufgrund der Rasse, der Hautfarbe, des Geschlechts, der
 2
 
 Rechte von Menschen mit Behinderungen. Übereink.
-
-p)
 
 q)
 
 0.109
 
-besorgt über die schwierigen Bedingungen, denen sich Menschen mit Behinderungen gegenübersehen, die mehrfachen oder verschärften Formen der
-Diskriminierung aufgrund der Rasse, der Hautfarbe, des Geschlechts, der
 Sprache, der Religion, der politischen oder sonstigen Anschauung, der nationalen, ethnischen, indigenen oder sozialen Herkunft, des Vermögens, der
 Geburt, des Alters oder des sonstigen Status ausgesetzt sind;
 in der Erkenntnis, dass Frauen und Mädchen mit Behinderungen sowohl innerhalb als auch ausserhalb ihres häuslichen Umfelds oft in stärkerem Masse
@@ -189,16 +186,17 @@ in der Überzeugung, dass die Familie die natürliche Kernzelle der Gesellschaft
 dass Menschen mit Behinderungen und ihre Familienangehörigen den erforderlichen Schutz und die notwendige Unterstützung erhalten sollen, um es
 den Familien zu ermöglichen, zum vollen und gleichberechtigten Genuss der
 Rechte der Menschen mit Behinderungen beizutragen;
-3
+
+y)
+
+in der Überzeugung, dass ein umfassendes und in sich geschlossenes internationales Übereinkommen zur Förderung und zum Schutz der Rechte und der
+Würde von Menschen mit Behinderungen sowohl in den Entwicklungslän3
 
 0.109
 
 Menschenrechte und Grundfreiheiten
 
-y)
-
-in der Überzeugung, dass ein umfassendes und in sich geschlossenes internationales Übereinkommen zur Förderung und zum Schutz der Rechte und der
-Würde von Menschen mit Behinderungen sowohl in den Entwicklungsländern als auch in den entwickelten Ländern einen massgeblichen Beitrag zur
+dern als auch in den entwickelten Ländern einen massgeblichen Beitrag zur
 Beseitigung der tiefgreifenden sozialen Benachteiligung von Menschen mit
 Behinderungen leisten und ihre Teilhabe am bürgerlichen, politischen, wirtschaftlichen, sozialen und kulturellen Leben auf der Grundlage der Chancengleichheit fördern wird;
 haben Folgendes vereinbart:
@@ -233,15 +231,14 @@ Anpassungen, die keine unverhältnismässige oder unbillige Belastung darstellen
 die, wenn sie in einem bestimmten Fall erforderlich sind, vorgenommen werden, um
 zu gewährleisten, dass Menschen mit Behinderungen gleichberechtigt mit anderen
 alle Menschenrechte und Grundfreiheiten geniessen oder ausüben können;
-
+bedeutet «universelles Design» ein Design von Produkten, Umfeldern, Programmen
+und Dienstleistungen in der Weise, dass sie von allen Menschen möglichst weitgehend ohne eine Anpassung oder ein spezielles Design genutzt werden können.
 4
 
 Rechte von Menschen mit Behinderungen. Übereink.
 
 0.109
 
-bedeutet «universelles Design» ein Design von Produkten, Umfeldern, Programmen
-und Dienstleistungen in der Weise, dass sie von allen Menschen möglichst weitgehend ohne eine Anpassung oder ein spezielles Design genutzt werden können.
 «Universelles Design» schliesst Hilfsmittel für bestimmte Gruppen von Menschen
 mit Behinderungen, soweit sie benötigt werden, nicht aus.
 Art. 3
@@ -311,6 +308,7 @@ d)
 
 Handlungen oder Praktiken, die mit diesem Übereinkommen unvereinbar
 sind, zu unterlassen und dafür zu sorgen, dass die staatlichen Behörden und
+öffentlichen Einrichtungen im Einklang mit diesem Übereinkommen handeln;
 
 5
 
@@ -318,7 +316,6 @@ sind, zu unterlassen und dafür zu sorgen, dass die staatlichen Behörden und
 
 Menschenrechte und Grundfreiheiten
 
-öffentlichen Einrichtungen im Einklang mit diesem Übereinkommen handeln;
 e)
 
 alle geeigneten Massnahmen zur Beseitigung der Diskriminierung aufgrund
@@ -363,6 +360,8 @@ Behinderungen besser geeignete Bestimmungen, die im Recht eines Vertragsstaats
 oder in dem für diesen Staat geltenden Völkerrecht enthalten sind, unberührt. Die in
 einem Vertragsstaat durch Gesetze, Übereinkommen, Verordnungen oder durch
 Gewohnheitsrecht anerkannten oder bestehenden Menschenrechte und Grundfreiheiten dürfen nicht unter dem Vorwand beschränkt oder ausser Kraft gesetzt werden,
+dass dieses Übereinkommen derartige Rechte oder Freiheiten nicht oder nur in
+einem geringeren Ausmass anerkenne.
 
 6
 
@@ -370,8 +369,6 @@ Rechte von Menschen mit Behinderungen. Übereink.
 
 0.109
 
-dass dieses Übereinkommen derartige Rechte oder Freiheiten nicht oder nur in
-einem geringeren Ausmass anerkenne.
 (5) Die Bestimmungen dieses Übereinkommens gelten ohne Einschränkung oder
 Ausnahme für alle Teile eines Bundesstaats.
 Art. 5
@@ -412,17 +409,17 @@ haben, ihre Meinung in allen sie berührenden Angelegenheiten gleichberechtigt m
 anderen Kindern frei zu äussern, wobei ihre Meinung angemessen und entsprechend
 ihrem Alter und ihrer Reife berücksichtigt wird, und behinderungsgerechte sowie
 altersgemässe Hilfe zu erhalten, damit sie dieses Recht verwirklichen können.
-
-7
-
-0.109
 Art. 8
-
-Menschenrechte und Grundfreiheiten
 
 Bewusstseinsbildung
 
 (1) Die Vertragsstaaten verpflichten sich, sofortige, wirksame und geeignete Massnahmen zu ergreifen, um:
+7
+
+0.109
+
+Menschenrechte und Grundfreiheiten
+
 a)
 
 in der gesamten Gesellschaft, einschliesslich auf der Ebene der Familien, das
@@ -481,10 +478,6 @@ von Zugangshindernissen und -barrieren einschliessen, gelten unter anderem für:
 
 8
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 a)
 
 Gebäude, Strassen, Transportmittel sowie andere Einrichtungen in Gebäuden
@@ -493,6 +486,10 @@ und im Freien, einschliesslich Schulen, Wohnhäusern, medizinischer Einrichtunge
 b)
 
 Informations-, Kommunikations- und andere Dienste, einschliesslich elektronischer Dienste und Notdienste.
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
 
 (2) Die Vertragsstaaten treffen ausserdem geeignete Massnahmen:
 a)
@@ -543,20 +540,19 @@ Die Vertragsstaaten bekräftigen, dass jeder Mensch ein angeborenes Recht auf
 Leben hat, und treffen alle erforderlichen Massnahmen, um den wirksamen und
 gleichberechtigten Genuss dieses Rechts durch Menschen mit Behinderungen zu
 gewährleisten.
-
-9
-
-0.109
 Art. 11
-
-Menschenrechte und Grundfreiheiten
 
 Gefahrensituationen und humanitäre Notlagen
 
 Die Vertragsstaaten ergreifen im Einklang mit ihren Verpflichtungen nach dem
 Völkerrecht, einschliesslich des humanitären Völkerrechts und der internationalen
 Menschenrechtsnormen, alle erforderlichen Massnahmen, um in Gefahrensituationen, einschliesslich bewaffneter Konflikte, humanitärer Notlagen und Naturkatastrophen, den Schutz und die Sicherheit von Menschen mit Behinderungen zu gewährleisten.
+9
+
+0.109
 Art. 12
+
+Menschenrechte und Grundfreiheiten
 
 Gleiche Anerkennung vor dem Recht
 
@@ -588,12 +584,6 @@ Zugang zur Justiz
 (1) Die Vertragsstaaten gewährleisten Menschen mit Behinderungen gleichberechtigt mit anderen wirksamen Zugang zur Justiz, unter anderem durch verfahrensbezogene und altersgemässe Vorkehrungen, um ihre wirksame unmittelbare und
 mittelbare Teilnahme, einschliesslich als Zeugen und Zeuginnen, an allen Gerichtsverfahren, auch in der Ermittlungsphase und in anderen Vorverfahrensphasen, zu
 erleichtern.
-10
-
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 (2) Um zur Gewährleistung des wirksamen Zugangs von Menschen mit Behinderungen zur Justiz beizutragen, fördern die Vertragsstaaten geeignete Schulungen für
 die im Justizwesen tätigen Personen, einschliesslich des Personals von Polizei und
 Strafvollzug.
@@ -602,6 +592,12 @@ Art. 14
 Freiheit und Sicherheit der Person
 
 (1) Die Vertragsstaaten gewährleisten:
+10
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
+
 a)
 
 dass Menschen mit Behinderungen gleichberechtigt mit anderen das Recht
@@ -642,12 +638,6 @@ Form von Ausbeutung, Gewalt und Missbrauch zu verhindern, indem sie unter
 anderem geeignete Formen von das Geschlecht und das Alter berücksichtigender
 Hilfe und Unterstützung für Menschen mit Behinderungen und ihre Familien und
 Betreuungspersonen gewährleisten, einschliesslich durch die Bereitstellung von
-11
-
-0.109
-
-Menschenrechte und Grundfreiheiten
-
 Informationen und Aufklärung darüber, wie Fälle von Ausbeutung, Gewalt und
 Missbrauch verhindert, erkannt und angezeigt werden können. Die Vertragsstaaten
 sorgen dafür, dass Schutzdienste das Alter, das Geschlecht und die Behinderung der
@@ -655,6 +645,12 @@ betroffenen Personen berücksichtigen.
 (3) Zur Verhinderung jeder Form von Ausbeutung, Gewalt und Missbrauch stellen
 die Vertragsstaaten sicher, dass alle Einrichtungen und Programme, die für Menschen mit Behinderungen bestimmt sind, wirksam von unabhängigen Behörden
 überwacht werden.
+11
+
+0.109
+
+Menschenrechte und Grundfreiheiten
+
 (4) Die Vertragsstaaten treffen alle geeigneten Massnahmen, um die körperliche,
 kognitive und psychische Genesung, die Rehabilitation und die soziale Wiedereingliederung von Menschen mit Behinderungen, die Opfer irgendeiner Form von
 Ausbeutung, Gewalt oder Missbrauch werden, zu fördern, auch durch die Bereitstellung von Schutzeinrichtungen. Genesung und Wiedereingliederung müssen in einer
@@ -676,9 +672,6 @@ Art. 18
 Freizügigkeit und Staatsangehörigkeit
 
 (1) Die Vertragsstaaten anerkennen das gleiche Recht von Menschen mit Behinderungen auf Freizügigkeit, auf freie Wahl ihres Aufenthaltsorts und auf eine Staatsangehörigkeit, indem sie unter anderem gewährleisten, dass:
-
-12
-
 a)
 
 Menschen mit Behinderungen das Recht haben, eine Staatsangehörigkeit zu
@@ -702,10 +695,6 @@ d)
 
 Menschen mit Behinderungen nicht willkürlich oder aufgrund von Behinderung das Recht entzogen wird, in ihr eigenes Land einzureisen.
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 (2) Kinder mit Behinderungen sind unverzüglich nach ihrer Geburt in ein Register
 einzutragen und haben das Recht auf einen Namen von Geburt an, das Recht, eine
 Staatsangehörigkeit zu erwerben, und soweit möglich das Recht, ihre Eltern zu
@@ -715,7 +704,13 @@ Art. 19
 Unabhängige Lebensführung und Einbeziehung in die Gemeinschaft
 
 Die Vertragsstaaten dieses Übereinkommens anerkennen das gleiche Recht aller
-Menschen mit Behinderungen, mit gleichen Wahlmöglichkeiten wie andere Menschen in der Gemeinschaft zu leben, und treffen wirksame und geeignete Massnahmen, um Menschen mit Behinderungen den vollen Genuss dieses Rechts und ihre
+Menschen mit Behinderungen, mit gleichen Wahlmöglichkeiten wie andere Men12
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
+
+schen in der Gemeinschaft zu leben, und treffen wirksame und geeignete Massnahmen, um Menschen mit Behinderungen den vollen Genuss dieses Rechts und ihre
 volle Einbeziehung in die Gemeinschaft und Teilhabe an der Gemeinschaft zu
 erleichtern, indem sie unter anderem gewährleisten, dass:
 a)
@@ -763,12 +758,7 @@ Hersteller von Mobilitätshilfen, Geräten und unterstützenden Technologien
 ermutigen, alle Aspekte der Mobilität für Menschen mit Behinderungen zu
 berücksichtigen.
 
-13
-
-0.109
 Art. 21
-
-Menschenrechte und Grundfreiheiten
 
 Recht der freien Meinungsäusserung, Meinungsfreiheit und
 Zugang zu Informationen
@@ -778,6 +768,13 @@ Menschen mit Behinderungen das Recht auf freie Meinungsäusserung und Meinungsfr
 beschaffen, zu empfangen und weiterzugeben, gleichberechtigt mit anderen und
 durch alle von ihnen gewählten Formen der Kommunikation im Sinne des Artikels 2
 ausüben können, unter anderem indem sie:
+
+13
+
+0.109
+
+Menschenrechte und Grundfreiheiten
+
 a)
 
 Menschen mit Behinderungen für die Allgemeinheit bestimmte Informationen rechtzeitig und ohne zusätzliche Kosten in zugänglichen Formaten und
@@ -829,10 +826,6 @@ Partnerschaften betreffen, um zu gewährleisten, dass:
 
 14
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 a)
 
 das Recht aller Menschen mit Behinderungen im heiratsfähigen Alter, auf
@@ -843,7 +836,11 @@ b)
 das Recht von Menschen mit Behinderungen auf freie und verantwortungsbewusste Entscheidung über die Anzahl ihrer Kinder und die Geburtenabstände sowie auf Zugang zu altersgemässer Information sowie Aufklärung
 über Fortpflanzung und Familienplanung anerkannt wird und ihnen die notwendigen Mittel zur Ausübung dieser Rechte zur Verfügung gestellt werden;
 
+Rechte von Menschen mit Behinderungen. Übereink.
+
 c)
+
+0.109
 
 Menschen mit Behinderungen, einschliesslich Kindern, gleichberechtigt mit
 anderen ihre Fruchtbarkeit behalten.
@@ -874,21 +871,10 @@ auf Bildung. Um dieses Recht ohne Diskriminierung und auf der Grundlage der
 Chancengleichheit zu verwirklichen, gewährleisten die Vertragsstaaten ein integratives Bildungssystem auf allen Ebenen und lebenslanges Lernen mit dem Ziel:
 a)
 
-10
-
 die menschlichen Möglichkeiten sowie das Bewusstsein der Würde und das
-Selbstwertgefühl des Menschen voll zur Entfaltung zu bringen und die Ach-
-
-Schweiz: Beistandschaft
-
-15
-
-0.109
-
-Menschenrechte und Grundfreiheiten
-
-tung vor den Menschenrechten, den Grundfreiheiten und der menschlichen
+Selbstwertgefühl des Menschen voll zur Entfaltung zu bringen und die Achtung vor den Menschenrechten, den Grundfreiheiten und der menschlichen
 Vielfalt zu stärken;
+
 b)
 
 Menschen mit Behinderungen ihre Persönlichkeit, ihre Begabungen und ihre
@@ -899,6 +885,16 @@ c)
 Menschen mit Behinderungen zur wirklichen Teilhabe an einer freien Gesellschaft zu befähigen.
 
 (2) Bei der Verwirklichung dieses Rechts stellen die Vertragsstaaten sicher, dass:
+10
+
+Schweiz: Beistandschaft
+
+15
+
+0.109
+
+Menschenrechte und Grundfreiheiten
+
 a)
 
 Menschen mit Behinderungen nicht aufgrund von Behinderung vom allgemeinen Bildungssystem ausgeschlossen werden und dass Kinder mit Behinderungen nicht aufgrund von Behinderung vom unentgeltlichen und obligatorischen Grundschulunterricht oder vom Besuch weiterführender Schulen
@@ -927,9 +923,6 @@ bestmögliche schulische und soziale Entwicklung gestattet, angeboten werden.
 
 (3) Die Vertragsstaaten ermöglichen Menschen mit Behinderungen, lebenspraktische Fertigkeiten und soziale Kompetenzen zu erwerben, um ihre volle und gleichberechtigte Teilhabe an der Bildung und als Mitglieder der Gemeinschaft zu erleichtern. Zu diesem Zweck ergreifen die Vertragsstaaten geeignete Massnahmen; unter
 anderem:
-
-16
-
 a)
 
 erleichtern sie das Erlernen von Brailleschrift, alternativer Schrift, ergänzenden und alternativen Formen, Mitteln und Formaten der Kommunikation,
@@ -946,10 +939,6 @@ stellen sie sicher, dass blinden, gehörlosen oder taubblinden Menschen, insbeso
 und mit den Kommunikationsmitteln, die für den Einzelnen am besten geeignet sind, sowie in einem Umfeld vermittelt wird, das die bestmögliche
 schulische und soziale Entwicklung gestattet.
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 (4) Um zur Verwirklichung dieses Rechts beizutragen, treffen die Vertragsstaaten
 geeignete Massnahmen zur Einstellung von Lehrkräften, einschliesslich solcher mit
 Behinderungen, die in Gebärdensprache oder Brailleschrift ausgebildet sind, und zur
@@ -957,6 +946,13 @@ Schulung von Fachkräften sowie Mitarbeitern und Mitarbeiterinnen auf allen Eben
 für Behinderungen und die Verwendung geeigneter ergänzender und alternativer
 Formen, Mittel und Formate der Kommunikation sowie pädagogische Verfahren
 und Materialien zur Unterstützung von Menschen mit Behinderungen ein.
+
+16
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
+
 (5) Die Vertragsstaaten stellen sicher, dass Menschen mit Behinderungen ohne
 Diskriminierung und gleichberechtigt mit anderen Zugang zu allgemeiner Hochschulbildung, Berufsausbildung, Erwachsenenbildung und lebenslangem Lernen
 haben. Zu diesem Zweck stellen die Vertragsstaaten sicher, dass für Menschen mit
@@ -1001,19 +997,20 @@ Menschenrechte, die Würde, die Autonomie und die Bedürfnisse von Menschen mit 
 e)
 
 verbieten die Vertragsstaaten die Diskriminierung von Menschen mit Behinderungen in der Krankenversicherung und in der Lebensversicherung, soweit
+eine solche Versicherung nach innerstaatlichem Recht zulässig ist; solche
+Versicherungen sind zu fairen und angemessenen Bedingungen anzubieten;
+
+f)
+
+verhindern die Vertragsstaaten die diskriminierende Vorenthaltung von Gesundheitsversorgung oder -leistungen oder von Nahrungsmitteln und Flüssigkeiten aufgrund von Behinderung.
+
 17
 
 0.109
+Art. 26
 
 Menschenrechte und Grundfreiheiten
 
-eine solche Versicherung nach innerstaatlichem Recht zulässig ist; solche
-Versicherungen sind zu fairen und angemessenen Bedingungen anzubieten;
-f)
-
-Art. 26
-
-verhindern die Vertragsstaaten die diskriminierende Vorenthaltung von Gesundheitsversorgung oder -leistungen oder von Nahrungsmitteln und Flüssigkeiten aufgrund von Behinderung.
 Habilitation und Rehabilitation
 
 (1) Die Vertragsstaaten treffen wirksame und geeignete Massnahmen, einschliesslich durch die Unterstützung durch andere Menschen mit Behinderungen, um Menschen mit Behinderungen in die Lage zu versetzen, ein Höchstmass an Unabhängigkeit, umfassende körperliche, geistige, soziale und berufliche Fähigkeiten sowie die
@@ -1044,23 +1041,23 @@ angenommen wird. Die Vertragsstaaten sichern und fördern die Verwirklichung des
 Rechts auf Arbeit, einschliesslich für Menschen, die während der Beschäftigung
 eine Behinderung erwerben, durch geeignete Schritte, einschliesslich des Erlasses
 von Rechtsvorschriften, um unter anderem:
-a)
 
 18
 
+a)
+
 Diskriminierung aufgrund von Behinderung in allen Angelegenheiten im
 Zusammenhang mit einer Beschäftigung gleich welcher Art, einschliesslich
-der Auswahl-, Einstellungs- und Beschäftigungsbedingungen, der Weiterbe-
+der Auswahl-, Einstellungs- und Beschäftigungsbedingungen, der Weiterbeschäftigung, des beruflichen Aufstiegs sowie sicherer und gesunder Arbeitsbedingungen, zu verbieten;
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
-schäftigung, des beruflichen Aufstiegs sowie sicherer und gesunder Arbeitsbedingungen, zu verbieten;
 b)
 
 das gleiche Recht von Menschen mit Behinderungen auf gerechte und günstige Arbeitsbedingungen, einschliesslich Chancengleichheit und gleichen
 Entgelts für gleichwertige Arbeit, auf sichere und gesunde Arbeitsbedingungen, einschliesslich Schutz vor Belästigungen, und auf Abhilfe bei Missständen zu schützen;
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
 
 c)
 
@@ -1115,13 +1112,6 @@ Angemessener Lebensstandard und sozialer Schutz
 auf einen angemessenen Lebensstandard für sich selbst und ihre Familien, einschliesslich angemessener Ernährung, Bekleidung und Wohnung, sowie auf eine
 stetige Verbesserung der Lebensbedingungen und unternehmen geeignete Schritte
 zum Schutz und zur Förderung der Verwirklichung dieses Rechts ohne Diskriminierung aufgrund von Behinderung.
-
-19
-
-0.109
-
-Menschenrechte und Grundfreiheiten
-
 (2) Die Vertragsstaaten anerkennen das Recht von Menschen mit Behinderungen
 auf sozialen Schutz und den Genuss dieses Rechts ohne Diskriminierung aufgrund
 von Behinderung und unternehmen geeignete Schritte zum Schutz und zur Förderung der Verwirklichung dieses Rechts, einschliesslich Massnahmen, um:
@@ -1130,6 +1120,11 @@ a)
 Menschen mit Behinderungen gleichberechtigten Zugang zur Versorgung
 mit sauberem Wasser und den Zugang zu geeigneten und erschwinglichen
 Dienstleistungen, Geräten und anderen Hilfen für Bedürfnisse im Zusammenhang mit ihrer Behinderung zu sichern;
+19
+
+0.109
+
+Menschenrechte und Grundfreiheiten
 
 b)
 
@@ -1157,9 +1152,10 @@ Teilhabe am politischen und öffentlichen Leben
 
 Die Vertragsstaaten garantieren Menschen mit Behinderungen die politischen Rechte sowie die Möglichkeit, diese gleichberechtigt mit anderen zu geniessen, und
 verpflichten sich:
-a)
 
 20
+
+a)
 
 sicherzustellen, dass Menschen mit Behinderungen gleichberechtigt mit anderen wirksam und umfassend am politischen und öffentlichen Leben teilhaben können, sei es unmittelbar oder durch frei gewählte Vertreter oder Vertreterinnen, was auch das Recht und die Möglichkeit einschliesst, zu wählen
 und gewählt zu werden; unter anderem:
@@ -1173,13 +1169,7 @@ iii) garantieren sie die freie Willensäusserung von Menschen mit Behinderungen 
 Bedarfsfall auf Wunsch, dass sie sich bei der Stimmabgabe durch eine
 Person ihrer Wahl unterstützen lassen;
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
 b)
-
-Art. 30
-
-0.109
 
 aktiv ein Umfeld zu fördern, in dem Menschen mit Behinderungen ohne
 Diskriminierung und gleichberechtigt mit anderen wirksam und umfassend
@@ -1189,7 +1179,16 @@ anderem:
 i) die Mitarbeit in nichtstaatlichen Organisationen und Vereinigungen, die
 sich mit dem öffentlichen und politischen Leben ihres Landes befassen,
 und an den Tätigkeiten und der Verwaltung politischer Parteien,
-ii) die Bildung von Organisationen von Menschen mit Behinderungen, die
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+ii)
+
+Art. 30
+
+0.109
+
+die Bildung von Organisationen von Menschen mit Behinderungen, die
 sie auf internationaler, nationaler, regionaler und lokaler Ebene vertreten, und den Beitritt zu solchen Organisationen.
 Teilhabe am kulturellen Leben sowie an Erholung,
 Freizeit und Sport
@@ -1229,18 +1228,19 @@ Teilnahme zu fördern;
 
 b)
 
-um sicherzustellen, dass Menschen mit Behinderungen die Möglichkeit haben, behinderungsspezifische Sport- und Erholungsaktivitäten zu organisie21
-
-0.109
-
-Menschenrechte und Grundfreiheiten
-
-ren, zu entwickeln und an solchen teilzunehmen, und zu diesem Zweck die
+um sicherzustellen, dass Menschen mit Behinderungen die Möglichkeit haben, behinderungsspezifische Sport- und Erholungsaktivitäten zu organisieren, zu entwickeln und an solchen teilzunehmen, und zu diesem Zweck die
 Bereitstellung eines geeigneten Angebots an Anleitung, Training und Ressourcen auf der Grundlage der Gleichberechtigung mit anderen zu fördern;
+
 c)
 
 um sicherzustellen, dass Menschen mit Behinderungen Zugang zu Sport-,
 Erholungs- und Tourismusstätten haben;
+
+21
+
+0.109
+
+Menschenrechte und Grundfreiheiten
 
 d)
 
@@ -1290,10 +1290,6 @@ von Menschen mit Behinderungen. Unter anderem können sie Massnahmen ergreifen, 
 
 22
 
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 a)
 
 sicherzustellen, dass die internationale Zusammenarbeit, einschliesslich internationaler Entwicklungsprogramme, Menschen mit Behinderungen einbezieht und für sie zugänglich ist;
@@ -1301,6 +1297,10 @@ sicherzustellen, dass die internationale Zusammenarbeit, einschliesslich interna
 b)
 
 den Aufbau von Kapazitäten zu erleichtern und zu unterstützen, unter anderem durch den Austausch und die Weitergabe von Informationen, Erfahrungen, Ausbildungsprogrammen und vorbildlichen Praktiken;
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
 
 c)
 
@@ -1339,19 +1339,18 @@ Aufgaben wahrnimmt.
 (2) Der Ausschuss besteht zum Zeitpunkt des Inkrafttretens dieses Übereinkommens aus zwölf Sachverständigen. Nach 60 weiteren Ratifikationen oder Beitritten
 zu dem Übereinkommen erhöht sich die Zahl der Ausschussmitglieder um sechs auf
 die Höchstzahl von 18.
-
-23
-
-0.109
-
-Menschenrechte und Grundfreiheiten
-
 (3) Die Ausschussmitglieder sind in persönlicher Eigenschaft tätig und müssen
 Persönlichkeiten von hohem sittlichen Ansehen und anerkannter Sachkenntnis und
 Erfahrung auf dem von diesem Übereinkommen erfassten Gebiet sein. Die Vertragsstaaten sind aufgefordert, bei der Benennung ihrer Kandidaten oder Kandidatinnen
 Artikel 4 Absatz 3 gebührend zu berücksichtigen.
 (4) Die Ausschussmitglieder werden von den Vertragsstaaten gewählt, wobei auf
-eine gerechte geografische Verteilung, die Vertretung der verschiedenen Kulturkreise und der hauptsächlichen Rechtssysteme, die ausgewogene Vertretung der
+eine gerechte geografische Verteilung, die Vertretung der verschiedenen Kultur23
+
+0.109
+
+Menschenrechte und Grundfreiheiten
+
+kreise und der hauptsächlichen Rechtssysteme, die ausgewogene Vertretung der
 Geschlechter und die Beteiligung von Sachverständigen mit Behinderungen zu
 achten ist.
 (5) Die Ausschussmitglieder werden auf Sitzungen der Konferenz der Vertragsstaaten in geheimer Wahl aus einer Liste von Personen gewählt, die von den Vertragsstaaten aus dem Kreis ihrer Staatsangehörigen benannt worden sind. Auf diesen
@@ -1379,19 +1378,19 @@ seiner Aufgaben nach diesem Übereinkommen benötigt, und beruft seine erste
 Sitzung ein.
 (12) Die Mitglieder des nach diesem Übereinkommen eingesetzten Ausschusses
 erhalten mit Zustimmung der Generalversammlung der Vereinten Nationen Bezüge
-24
-
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 aus Mitteln der Vereinten Nationen zu den von der Generalversammlung unter
 Berücksichtigung der Bedeutung der Aufgaben des Ausschusses zu beschliessenden
 Bedingungen.
 (13) Die Ausschussmitglieder haben Anspruch auf die Erleichterungen, Vorrechte
 und Immunitäten der Sachverständigen im Auftrag der Vereinten Nationen, die in
 den einschlägigen Abschnitten des Übereinkommens über die Vorrechte und Immunitäten der Vereinten Nationen vorgesehen sind.
+24
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
 Art. 35
+
+0.109
 
 Berichte der Vertragsstaaten
 
@@ -1424,6 +1423,11 @@ Grundlage der dem Ausschuss zur Verfügung stehenden zuverlässigen Informatione
 dieser Notifikation vorgelegt wird. Der Ausschuss fordert den betreffenden Vertragsstaat auf, bei dieser Prüfung mitzuwirken. Falls der Vertragsstaat daraufhin den
 Bericht vorlegt, findet Absatz 1 Anwendung.
 (3) Der Generalsekretär der Vereinten Nationen stellt die Berichte allen Vertragsstaaten zur Verfügung.
+(4) Die Vertragsstaaten sorgen für eine weite Verbreitung ihrer Berichte im eigenen
+Land und erleichtern den Zugang zu den Vorschlägen und allgemeinen Empfehlungen zu diesen Berichten.
+(5) Der Ausschuss übermittelt, wenn er dies für angebracht hält, den Sonderorganisationen, Fonds und Programmen der Vereinten Nationen und anderen zuständigen
+Stellen Berichte der Vertragsstaaten, damit ein darin enthaltenes Ersuchen um fachliche Beratung oder Unterstützung oder ein darin enthaltener Hinweis, dass ein
+diesbezügliches Bedürfnis besteht, aufgegriffen werden kann; etwaige Bemerkungen
 
 25
 
@@ -1431,11 +1435,6 @@ Bericht vorlegt, findet Absatz 1 Anwendung.
 
 Menschenrechte und Grundfreiheiten
 
-(4) Die Vertragsstaaten sorgen für eine weite Verbreitung ihrer Berichte im eigenen
-Land und erleichtern den Zugang zu den Vorschlägen und allgemeinen Empfehlungen zu diesen Berichten.
-(5) Der Ausschuss übermittelt, wenn er dies für angebracht hält, den Sonderorganisationen, Fonds und Programmen der Vereinten Nationen und anderen zuständigen
-Stellen Berichte der Vertragsstaaten, damit ein darin enthaltenes Ersuchen um fachliche Beratung oder Unterstützung oder ein darin enthaltener Hinweis, dass ein
-diesbezügliches Bedürfnis besteht, aufgegriffen werden kann; etwaige Bemerkungen
 und Empfehlungen des Ausschusses zu diesen Ersuchen oder Hinweisen werden
 beigefügt.
 Art. 37
@@ -1480,13 +1479,6 @@ Bericht des Ausschusses
 
 Der Ausschuss berichtet der Generalversammlung und dem Wirtschafts- und Sozialrat alle zwei Jahre über seine Tätigkeit und kann aufgrund der Prüfung der von den
 Vertragsstaaten eingegangenen Berichte und Auskünfte Vorschläge machen und
-
-26
-
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 allgemeine Empfehlungen abgeben. Diese werden zusammen mit etwaigen Stellungnahmen der Vertragsstaaten in den Ausschussbericht aufgenommen.
 Art. 40
 
@@ -1496,7 +1488,13 @@ Konferenz der Vertragsstaaten
 zusammen, um jede Angelegenheit im Zusammenhang mit der Durchführung dieses
 Übereinkommens zu behandeln.
 (2) Die Konferenz der Vertragsstaaten wird vom Generalsekretär der Vereinten
-Nationen spätestens sechs Monate nach Inkrafttreten dieses Übereinkommens einberufen. Die folgenden Treffen werden vom Generalsekretär alle zwei Jahre oder auf
+Nationen spätestens sechs Monate nach Inkrafttreten dieses Übereinkommens einbe26
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
+0.109
+
+rufen. Die folgenden Treffen werden vom Generalsekretär alle zwei Jahre oder auf
 Beschluss der Konferenz der Vertragsstaaten einberufen.
 Art. 41
 
@@ -1526,6 +1524,13 @@ Bezug auf die durch dieses Übereinkommen erfassten Angelegenheiten. Danach
 teilen sie dem Verwahrer13 jede erhebliche Änderung des Umfangs ihrer Zuständigkeiten mit.
 (2) Bezugnahmen auf «Vertragsstaaten» in diesem Übereinkommen finden auf
 solche Organisationen im Rahmen ihrer Zuständigkeit Anwendung.
+(3) Für die Zwecke des Artikels 45 Absatz 1 und des Artikels 47 Absätze 2 und 3
+wird eine von einer Organisation der regionalen Integration hinterlegte Urkunde
+nicht mitgezählt.
+(4) Organisationen der regionalen Integration können in Angelegenheiten ihrer
+Zuständigkeit ihr Stimmrecht in der Konferenz der Vertragsstaaten mit der Anzahl
+von Stimmen ausüben, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens sind. Diese Organisationen üben ihr Stimmrecht
+nicht aus, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt.
 
 11
 12
@@ -1538,17 +1543,9 @@ solche Organisationen im Rahmen ihrer Zuständigkeit Anwendung.
 27
 
 0.109
+Art. 45
 
 Menschenrechte und Grundfreiheiten
-
-(3) Für die Zwecke des Artikels 45 Absatz 1 und des Artikels 47 Absätze 2 und 3
-wird eine von einer Organisation der regionalen Integration hinterlegte Urkunde
-nicht mitgezählt.
-(4) Organisationen der regionalen Integration können in Angelegenheiten ihrer
-Zuständigkeit ihr Stimmrecht in der Konferenz der Vertragsstaaten mit der Anzahl
-von Stimmen ausüben, die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses Übereinkommens sind. Diese Organisationen üben ihr Stimmrecht
-nicht aus, wenn einer ihrer Mitgliedstaaten sein Stimmrecht ausübt, und umgekehrt.
-Art. 45
 
 Inkrafttreten
 
@@ -1582,12 +1579,6 @@ zwei Drittel der Anzahl der Vertragsstaaten zum Zeitpunkt der Beschlussfassung
 (3) Wenn die Konferenz der Vertragsstaaten dies im Konsens beschliesst, tritt eine
 nach Absatz 1 beschlossene und genehmigte Änderung, die ausschliesslich die
 Artikel 34, 38, 39 und 40 betrifft, für alle Vertragsstaaten am 30. Tag nach dem
-28
-
-Rechte von Menschen mit Behinderungen. Übereink.
-
-0.109
-
 Zeitpunkt in Kraft, zu dem die Anzahl der hinterlegten Annahmeurkunden zwei
 Drittel der Anzahl der Vertragsstaaten zum Zeitpunkt der Beschlussfassung über die
 Änderung erreicht.
@@ -1597,7 +1588,14 @@ Kündigung
 
 Ein Vertragsstaat kann dieses Übereinkommen durch eine an den Generalsekretär
 der Vereinten Nationen gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Generalsekretär wirksam.
+
+28
+
+Rechte von Menschen mit Behinderungen. Übereink.
+
 Art. 49
+
+0.109
 
 Zugängliches Format
 
@@ -1618,7 +1616,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 20. Dezember 201614
+Geltungsbereich am 9. Juni 201714
 Vertragsstaaten
 
 Ratifikation
@@ -1816,7 +1814,7 @@ Dschibuti
 
 30
 
-AS 2014 1119 3269, 2015 3763, 2016 1145 3409 und 2017 33.
+AS 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 und 3517.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1835,6 +1833,7 @@ Ecuador
 El Salvador
 Estland*
 Europäische Union*
+Fidschi
 Finnland
 Frankreich* **
 Gabun
@@ -1875,7 +1874,6 @@ Korea (Nord-)
 Korea (Süd-)*
 Kroatien
 Kuba
-Kuwait*
 
 3. April
 2008
@@ -1883,6 +1881,8 @@ Kuwait*
 30. Mai
 2012
 23. Dezember 2010
+7. Juni
+2017
 11. Mai
 2016
 18. Februar
@@ -1951,8 +1951,6 @@ Kuwait*
 15. August
 2007
 6. September 2007
-22. August
-2013 B
 
 3. Mai
 2008
@@ -1962,6 +1960,8 @@ Kuwait*
 2012
 22. Januar
 2011
+7. Juli
+2017
 10. Juni
 2016
 20. März
@@ -2038,7 +2038,6 @@ Kuwait*
 2008
 3. Mai
 2008
-21. September 2013
 31
 
 0.109
@@ -2052,6 +2051,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kuwait*
 Laos
 Lesotho
 Lettland**
@@ -2084,7 +2084,7 @@ Nicaragua
 Niederlande* **
 Niger
 Nigeria
-Norwegen*
+Norwegen* **
 Österreich**
 Oman
 Pakistan
@@ -2093,11 +2093,12 @@ Palästina
 Panama
 Papua-Neuguinea
 Paraguay
-Peru
+Peru**
 Philippinen
-Polen*
-Portugal**
+Polen* **
 
+22. August
+2013 B
 25. September 2009
 2. Dezember 2008 B
 1. März
@@ -2169,8 +2170,8 @@ Portugal**
 15. April
 2008
 25. September 2012
-23. September 2009
 
+21. September 2013
 25. Oktober
 2009
 1. Januar
@@ -2255,8 +2256,6 @@ Portugal**
 2008
 25. Oktober
 2012
-23. Oktober
-2009
 
 32
 
@@ -2271,6 +2270,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Portugal**
 Ruanda
 Rumänien**
 Russland
@@ -2293,6 +2293,7 @@ Spanien**
 Sri Lanka
 St. Vincent und die Grenadinen
 Sudan
+Suriname*
 Swasiland
 Syrien*
 Südafrika
@@ -2312,9 +2313,10 @@ Uruguay
 Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate
-Vereinigtes Königreich*
+Vereinigtes Königreich* **
 Vietnam
 
+23. September 2009
 15. Dezember 2008 B
 31. Januar
 2011
@@ -2351,6 +2353,8 @@ Vietnam
 2010 B
 24. April
 2009
+29. März
+2017
 24. September 2012
 10. Juli
 2009
@@ -2385,6 +2389,8 @@ Vietnam
 5. Februar
 2015
 
+23. Oktober
+2009
 14. Januar
 2009
 2. März
@@ -2425,6 +2431,8 @@ Vietnam
 28. November 2010
 24. Mai
 2009
+28. April
+2017
 24. Oktober
 2012
 9. August
@@ -2465,7 +2473,6 @@ Vietnam
 2009
 7. März
 2015
-
 33
 
 0.109
@@ -2494,9 +2501,10 @@ Inkrafttreten
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003
-Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 a Das Übereinkommen gilt nicht für Tokelau.
 
 Einwendungen
@@ -2526,13 +2534,13 @@ Islamischen Republik Iran anlässlich ihres Beitritts zum Übereinkommen über d
 Rechte von Menschen mit Behinderungen abgegeben hat.
 Der Schweizerische Bundesrat ruft in Erinnerung, dass eine Erklärung ungeachtet
 ihrer Bezeichnung einen Vorbehalt darstellt, wenn sie die Rechtswirkung gewisser
+Bestimmungen des Vertrags, auf den sie sich bezieht, ausschliesst oder einschränkt.
 34
 
 Rechte von Menschen mit Behinderungen. Übereink.
 
 0.109
 
-Bestimmungen des Vertrags, auf den sie sich bezieht, ausschliesst oder einschränkt.
 Der Schweizerische Bundesrat ist der Ansicht, dass die Erklärung der Islamischen
 Republik Iran materiell einen Vorbehalt zum Übereinkommen darstellt.
 Der Schweizerische Bundesrat ist der Ansicht, dass der Vorbehalt der Rechtsordnung der Islamischen Republik Iran den Vorrang vor dem Übereinkommen einräumt. Der Schweizerische Bundesrat ist der Ansicht, dass dieser Vorbehalt den

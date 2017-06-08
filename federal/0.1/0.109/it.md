@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2016-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20161220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20161220-it-pdf-a.pdf"
+version: "2017-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20170609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20170609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 20132
 Strumento di adesione depositato dalla Svizzera il 15 aprile 2014
 Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 20 dicembre 2016)
+(Stato 9 giugno 2017)
 
 Gli Stati parte di questa Convenzione,
 (a) richiamando i principi proclamati nello Statuto delle Nazioni Unite3 che
@@ -1239,7 +1239,7 @@ rispettivi Governi, hanno firmato la presente Convenzione.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 20 dicembre 201610
+Campo d’applicazione il 9 giugno 201710
 Stati partecipanti
 
 Ratifica
@@ -1411,7 +1411,7 @@ Entrata in vigore
 9 giugno
 16 luglio
 
-RU 2014 1119 3269, 2015 3763, 2016 1145 3409 e 2017 33.
+RU 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 e 3517.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1482,6 +1482,7 @@ El Salvador
 Emirati Arabi Uniti
 Estonia*
 Etiopia
+Figi
 Filippine
 Finlandia
 Francia* **
@@ -1527,6 +1528,7 @@ Israele*
 19 marzo
 30 maggio
 7 luglio
+7 giugno
 15 aprile
 11 maggio
 18 febbraio
@@ -1574,6 +1576,7 @@ Entrata in vigore
 2010
 2012
 2010
+2017
 2008
 2016
 2010
@@ -1619,6 +1622,7 @@ Entrata in vigore
 18 aprile
 29 giugno
 6 agosto
+7 luglio
 15 maggio
 10 giugno
 20 marzo
@@ -1664,6 +1668,7 @@ Entrata in vigore
 2010
 2012
 2010
+2017
 2008
 2016
 2010
@@ -1690,7 +1695,6 @@ Entrata in vigore
 2013
 2016
 2012
-
 29
 
 0.109
@@ -1737,7 +1741,7 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia*
+Norvegia* **
 Nuova Zelanda a
 Oman
 Paesi Bassi* **
@@ -1941,11 +1945,11 @@ Ratifica
 Adesione (A)
 
 Paraguay
-Perù
-Polonia*
+Perù**
+Polonia* **
 Portogallo**
 Qatar
-Regno Unito*
+Regno Unito* **
 Romania**
 Ruanda
 Russia
@@ -1965,6 +1969,7 @@ Spagna**
 Sri Lanka
 Sudafrica
 Sudan
+Suriname*
 Svezia**
 Svizzera**
 Swaziland
@@ -2010,6 +2015,7 @@ Vietnam
 8 febbraio
 30 novembre
 24 aprile
+29 marzo
 15 dicembre
 15 aprile
 24 settembre
@@ -2057,6 +2063,7 @@ Entrata in vigore
 2016
 2007
 2009
+2017
 2008
 2014 A
 2012
@@ -2122,6 +2129,8 @@ Entrata in vigore
 2008
 24 maggio
 2009
+28 aprile
+2017
 14 gennaio
 2009
 15 maggio
@@ -2158,7 +2167,6 @@ Entrata in vigore
 2013
 7 marzo
 2015
-
 31
 
 0.109
@@ -2199,10 +2207,11 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo originale può essere consultato sul sito Internet: www.untreaty.un.org/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
+dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
+Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto
+presso presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
 La Conv. non si applica a Tokelau.
 
 Obiezioni
@@ -2231,7 +2240,6 @@ momento dell’adesione:
 «Il Consiglio federale svizzero ha esaminato la dichiarazione formulata dal Governo
 della Repubblica Islamica dell’Iran al momento della sua adesione alla Convenzione
 sui diritti delle persone con disabilità.
-
 32
 
 Diritti delle persone con disabilità. Conv.
