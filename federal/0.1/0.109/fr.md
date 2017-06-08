@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2016-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20161220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20161220-fr-pdf-a.pdf"
+version: "2017-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20170609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-245-20170609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 20131
 Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(Etat le 20 décembre 2016)
+(Etat le 9 juin 2017)
 
 Les Etats Parties à la présente Convention,
 a)
@@ -55,8 +55,7 @@ e)
 
 reconnaissant que la notion de handicap évolue et que le handicap résulte de
 l’interaction entre des personnes présentant des incapacités et les barrières
-comportementales et environnementales qui font obstacle à leur pleine et
-effective participation à la société sur la base de l’égalité avec les autres;
+comportementales et environnementales qui font obstacle à leur pleine et effective participation à la société sur la base de l’égalité avec les autres;
 
 RO 2014 1119; FF 2013 601
 1
@@ -86,9 +85,9 @@ f)
 
 reconnaissant l’importance des principes et lignes directrices contenus dans
 le Programme d’action mondial concernant les personnes handicapées et
-dans les Règles pour l’égalisation des chances des handicapés et leur
-influence sur la promotion, l’élaboration et l’évaluation aux niveaux national, régional et international des politiques, plans, programmes et mesures
-visant la poursuite de l’égalisation des chances des personnes handicapées;
+dans les Règles pour l’égalisation des chances des handicapés et leur influence sur la promotion, l’élaboration et l’évaluation aux niveaux national,
+régional et international des politiques, plans, programmes et mesures visant
+la poursuite de l’égalisation des chances des personnes handicapées;
 
 g)
 
@@ -182,8 +181,7 @@ u)
 
 conscients qu’une protection véritable des personnes handicapées suppose
 des conditions de paix et de sécurité fondées sur une pleine adhésion aux
-buts et principes de la Charte des Nations Unies et sur le respect des instruments des droits de l’homme applicables, en particulier en cas de conflit
-armé ou d’occupation étrangère;
+buts et principes de la Charte des Nations Unies et sur le respect des instruments des droits de l’homme applicables, en particulier en cas de conflit armé ou d’occupation étrangère;
 
 v)
 
@@ -333,8 +331,7 @@ sur le handicap pratiquée par toute personne, organisation ou entreprise privé
 
 f)
 
-entreprendre ou encourager la recherche et le développement de biens, services, équipements et installations de conception universelle, selon la définition qui en est donnée à l’art. 2 de la présente Convention, qui devraient
-nécessiter le minimum possible d’adaptation et de frais pour répondre aux
+entreprendre ou encourager la recherche et le développement de biens, services, équipements et installations de conception universelle, selon la définition qui en est donnée à l’art. 2 de la présente Convention, qui devraient nécessiter le minimum possible d’adaptation et de frais pour répondre aux
 besoins spécifiques des personnes handicapées, encourager l’offre et l’utilisation de ces biens, services, équipements et installations et encourager
 l’incorporation de la conception universelle dans le développement des
 normes et directives;
@@ -529,8 +526,7 @@ d’accès auxquels les personnes handicapées sont confrontées;
 
 d)
 
-faire mettre en place dans les bâtiments et autres installations ouverts au
-public une signalisation en braille et sous des formes faciles à lire et à comprendre;
+faire mettre en place dans les bâtiments et autres installations ouverts au public une signalisation en braille et sous des formes faciles à lire et à comprendre;
 
 e)
 
@@ -630,8 +626,7 @@ b)
 
 ne soient pas privées de leur liberté de façon illégale ou arbitraire; ils veillent
 en outre à ce que toute privation de liberté soit conforme à la loi et à ce
-qu’en aucun cas l’existence d’un handicap ne justifie une privation de
-liberté.
+qu’en aucun cas l’existence d’un handicap ne justifie une privation de liberté.
 
 2. Les Etats Parties veillent à ce que les personnes handicapées, si elles sont privées
 de leur liberté à l’issue d’une quelconque procédure, aient droit, sur la base de
@@ -749,8 +744,7 @@ b)
 les personnes handicapées aient accès à une gamme de services à domicile
 ou en établissement et autres services sociaux d’accompagnement, y compris
 l’aide personnelle nécessaire pour leur permettre de vivre dans la société et
-de s’y insérer et pour empêcher qu’elles ne soient isolées ou victimes de
-ségrégation;
+de s’y insérer et pour empêcher qu’elles ne soient isolées ou victimes de ségrégation;
 
 c)
 
@@ -814,8 +808,7 @@ améliorée et alternative et à tous les autres moyens, modes et formes accessi
 c)
 
 demandent instamment aux organismes privés qui mettent des services à la
-disposition du public, y compris par le biais de l’internet, de fournir des
-informations et des services sous des formes accessibles aux personnes handicapées et que celles-ci puissent utiliser;
+disposition du public, y compris par le biais de l’internet, de fournir des informations et des services sous des formes accessibles aux personnes handicapées et que celles-ci puissent utiliser;
 
 d)
 
@@ -848,9 +841,8 @@ Droits de l’homme et libertés fondamentales
 Respect du domicile et de la famille
 
 1. Les Etats Parties prennent des mesures efficaces et appropriées pour éliminer la
-discrimination à l’égard des personnes handicapées dans tout ce qui a trait au
-mariage, à la famille, à la fonction parentale et aux relations personnelles, sur la base
-de l’égalité avec les autres, et veillent à ce que:
+discrimination à l’égard des personnes handicapées dans tout ce qui a trait au mariage, à la famille, à la fonction parentale et aux relations personnelles, sur la base de
+l’égalité avec les autres, et veillent à ce que:
 a)
 
 soit reconnu à toutes les personnes handicapées, à partir de l’âge nubile, le
@@ -910,8 +902,8 @@ des libertés fondamentales et de la diversité humaine;
 
 b)
 
-l’épanouissement de la personnalité des personnes handicapées, de leurs
-talents et de leur créativité ainsi que de leurs aptitudes mentales et physiques, dans toute la mesure de leurs potentialités;
+l’épanouissement de la personnalité des personnes handicapées, de leurs talents et de leur créativité ainsi que de leurs aptitudes mentales et physiques,
+dans toute la mesure de leurs potentialités;
 
 c)
 
@@ -998,16 +990,14 @@ En particulier, les Etats Parties:
 a)
 
 fournissent aux personnes handicapées des services de santé gratuits ou d’un
-coût abordable couvrant la même gamme et de la même qualité que ceux
-offerts aux autres personnes, y compris des services de santé sexuelle et génésique et des programmes de santé publique communautaires;
+coût abordable couvrant la même gamme et de la même qualité que ceux offerts aux autres personnes, y compris des services de santé sexuelle et génésique et des programmes de santé publique communautaires;
 
 b)
 
 fournissent aux personnes handicapées les services de santé dont celles-ci
 ont besoin en raison spécifiquement de leur handicap, y compris des services
 de dépistage précoce et, s’il y a lieu, d’intervention précoce, et des services
-destinés à réduire au maximum ou à prévenir les nouveaux handicaps,
-notamment chez les enfants et les personnes âgées;
+destinés à réduire au maximum ou à prévenir les nouveaux handicaps, notamment chez les enfants et les personnes âgées;
 
 c)
 
@@ -1016,8 +1006,7 @@ de leur communauté, y compris en milieu rural;
 
 d)
 
-exigent des professionnels de la santé qu’ils dispensent aux personnes handicapées des soins de la même qualité que ceux dispensés aux autres,
-notamment qu’ils obtiennent le consentement libre et éclairé des personnes
+exigent des professionnels de la santé qu’ils dispensent aux personnes handicapées des soins de la même qualité que ceux dispensés aux autres, notamment qu’ils obtiennent le consentement libre et éclairé des personnes
 handicapées concernées; à cette fin, les Etats Parties mènent des activités de
 formation et promulguent des règles déontologiques pour les secteurs public
 et privé de la santé de façon, entre autres, à sensibiliser les personnels aux
@@ -1055,8 +1044,7 @@ commencent au stade le plus précoce possible et soient fondés sur une évaluat
 
 b)
 
-facilitent la participation et l’intégration à la communauté et à tous les
-aspects de la société, soient librement acceptés et soient mis à la disposition
+facilitent la participation et l’intégration à la communauté et à tous les aspects de la société, soient librement acceptés et soient mis à la disposition
 des personnes handicapées aussi près que possible de leur communauté, y
 compris dans les zones rurales.
 
@@ -1174,11 +1162,9 @@ Droits des personnes handicapées. Conv.
 
 c)
 
-assurer aux personnes handicapées et à leurs familles, lorsque celles-ci
-vivent dans la pauvreté, l’accès à l’aide publique pour couvrir les frais liés
-au handicap, notamment les frais permettant d’assurer adéquatement une
-formation, un soutien psychologique, une aide financière ou une prise en
-charge de répit;
+assurer aux personnes handicapées et à leurs familles, lorsque celles-ci vivent dans la pauvreté, l’accès à l’aide publique pour couvrir les frais liés au
+handicap, notamment les frais permettant d’assurer adéquatement une formation, un soutien psychologique, une aide financière ou une prise en charge
+de répit;
 
 d)
 
@@ -1199,9 +1185,7 @@ s’engagent:
 a)
 
 à faire en sorte que les personnes handicapées puissent effectivement et pleinement participer à la vie politique et à la vie publique sur la base de
-l’égalité avec les autres, que ce soit directement ou par l’intermédiaire de
-représentants librement choisis, notamment qu’elles aient le droit et la possibilité de voter et d’être élues, et pour cela les Etats Parties, entre autres
-mesures:
+l’égalité avec les autres, que ce soit directement ou par l’intermédiaire de représentants librement choisis, notamment qu’elles aient le droit et la possibilité de voter et d’être élues, et pour cela les Etats Parties, entre autres mesures:
 i) veillent à ce que les procédures, équipements et matériels électoraux
 soient appropriés, accessibles et faciles à comprendre et à utiliser,
 ii) protègent le droit qu’ont les personnes handicapées de voter à bulletin
@@ -1216,8 +1200,7 @@ autorisent à se faire assister d’une personne de leur choix pour voter;
 
 b)
 
-à promouvoir activement un environnement dans lequel les personnes handicapées peuvent effectivement et pleinement participer à la conduite des
-affaires publiques, sans discrimination et sur la base de l’égalité avec les
+à promouvoir activement un environnement dans lequel les personnes handicapées peuvent effectivement et pleinement participer à la conduite des affaires publiques, sans discrimination et sur la base de l’égalité avec les
 autres, et à encourager leur participation aux affaires publiques, notamment
 par le biais:
 i) de leur participation aux organisations non gouvernementales et associations qui s’intéressent à la vie publique et politique du pays, et de
@@ -1280,8 +1263,7 @@ formations et de ressources appropriés;
 
 c)
 
-faire en sorte que les personnes handicapées aient accès aux lieux où se
-déroulent des activités sportives, récréatives et touristiques;
+faire en sorte que les personnes handicapées aient accès aux lieux où se déroulent des activités sportives, récréatives et touristiques;
 
 d)
 
@@ -1400,8 +1382,7 @@ désignés par les Etats Parties parmi leurs ressortissants, lors de réunions d
 des Etats Parties, sont élus membres du Comité les candidats ayant obtenu le plus
 grand nombre de voix et la majorité absolue des votes des représentants des Etats
 Parties présents et votants.
-6. La première élection aura lieu dans les six mois suivant la date d’entrée en
-vigueur de la présente Convention. Quatre mois au moins avant la date de chaque
+6. La première élection aura lieu dans les six mois suivant la date d’entrée en vigueur de la présente Convention. Quatre mois au moins avant la date de chaque
 élection, le Secrétaire général de l’Organisation des Nations Unies invitera par écrit
 les Etats Parties à proposer leurs candidats dans un délai de deux mois. Le Secrétaire
 général dressera ensuite la liste alphabétique des candidats ainsi désignés, en indi22
@@ -1433,10 +1414,8 @@ Convention et convoque sa première réunion.
 des Nations Unies, des émoluments prélevés sur les ressources de l’Organisation des
 Nations Unies dans les conditions fixées par l’Assemblée générale, eu égard à
 l’importance des fonctions du Comité.
-13. Les membres du Comité bénéficient des facilités, privilèges et immunités
-accordés aux experts en mission pour l’Organisation des Nations Unies, tels qu’ils
-sont prévus dans les sections pertinentes de la Convention sur les privilèges et les
-immunités des Nations Unies.
+13. Les membres du Comité bénéficient des facilités, privilèges et immunités accordés aux experts en mission pour l’Organisation des Nations Unies, tels qu’ils sont
+prévus dans les sections pertinentes de la Convention sur les privilèges et les immunités des Nations Unies.
 Art. 35
 
 Rapports des Etats Parties
@@ -1465,8 +1444,7 @@ Art. 36
 
 Examen des rapports
 
-1. Chaque rapport est examiné par le Comité, qui formule les suggestions et
-recommandations d’ordre général sur le rapport qu’il estime appropriées et qui les
+1. Chaque rapport est examiné par le Comité, qui formule les suggestions et recommandations d’ordre général sur le rapport qu’il estime appropriées et qui les
 transmet à l’Etat Partie intéressé. Cet Etat Partie peut communiquer en réponse au
 Comité toutes informations qu’il juge utiles. Le Comité peut demander aux Etats
 Parties tous renseignements complémentaires relatifs à l’application de la présente
@@ -1482,12 +1460,9 @@ rapports à tous les Etats Parties.
 4. Les Etats Parties mettent largement leurs rapports à la disposition du public dans
 leur propre pays et facilitent l’accès du public aux suggestions et recommandations
 d’ordre général auxquelles ils ont donné lieu.
-5. Le Comité transmet aux institutions spécialisées, fonds et programmes des
-Nations Unies et aux autres organismes compétents, s’il le juge nécessaire, les
-rapports des Etats Parties contenant une demande ou indiquant un besoin de conseils
-ou d’assistance techniques, accompagnés, le cas échéant, de ses observations et
-recommandations touchant ladite demande ou indication, afin qu’il puisse y être
-répondu.
+5. Le Comité transmet aux institutions spécialisées, fonds et programmes des Nations Unies et aux autres organismes compétents, s’il le juge nécessaire, les rapports
+des Etats Parties contenant une demande ou indiquant un besoin de conseils ou
+d’assistance techniques, accompagnés, le cas échéant, de ses observations et recommandations touchant ladite demande ou indication, afin qu’il puisse y être répondu.
 Art. 37
 
 Coopération entre les Etats Parties et le Comité
@@ -1509,13 +1484,12 @@ a)
 
 les institutions spécialisées et autres organismes des Nations Unies ont le
 droit de se faire représenter lors de l’examen de l’application des dispositions de la présente Convention qui relèvent de leur mandat. Le Comité peut
-inviter les institutions spécialisées et tous autres organismes qu’il jugera
+inviter les institutions spécialisées et tous autres organismes qu’il jugera appropriés à donner des avis spécialisés sur l’application de la Convention
 
 Droits des personnes handicapées. Conv.
 
 0.109
 
-appropriés à donner des avis spécialisés sur l’application de la Convention
 dans les domaines qui relèvent de leurs mandats respectifs. Il peut inviter les
 institutions spécialisées et les autres organismes des Nations Unies à lui présenter des rapports sur l’application de la Convention dans les secteurs qui
 relèvent de leur domaine d’activité;
@@ -1560,8 +1534,7 @@ Consentement à être lié
 
 La présente Convention est soumise à la ratification des Etats et à la confirmation
 formelle des organisations d’intégration régionale qui l’ont signée. Elle sera ouverte
-à l’adhésion de tout Etat ou organisation d’intégration régionale qui ne l’a pas
-signée.
+à l’adhésion de tout Etat ou organisation d’intégration régionale qui ne l’a pas signée.
 
 25
 
@@ -1657,7 +1630,7 @@ En foi de quoi les plénipotentiaires soussignés, dûment habilités par leurs 
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 20 décembre 20169
+Champ d’application le 9 juin 20179
 Etats parties
 
 Ratification
@@ -1869,7 +1842,7 @@ Entrée en vigueur
 2011
 2016
 
-RO 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33.
+RO 2014 1119 3269, 2015 3763, 2016 1145 3409, 2017 33 et 3517.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1900,6 +1873,7 @@ Equateur
 Espagne**
 Estonie*
 Ethiopie
+Fidji
 Finlande
 France* **
 Gabon
@@ -1926,7 +1900,6 @@ Israël*
 Italie
 Jamaïque
 Japon*
-Jordanie
 
 2 septembre
 30 septembre
@@ -1946,6 +1919,7 @@ Jordanie
 3 décembre
 30 mai
 7 juillet
+7 juin
 11 mai
 18 février
 1er octobre
@@ -1972,7 +1946,6 @@ Jordanie
 15 mai
 30 mars
 20 janvier
-31 mars
 
 Entrée en vigueur
 
@@ -1994,6 +1967,7 @@ Entrée en vigueur
 2007
 2012
 2010
+2017
 2016
 2010
 2007
@@ -2020,7 +1994,6 @@ Entrée en vigueur
 2009
 2007
 2014
-2008
 
 2 octobre
 30 octobre
@@ -2040,6 +2013,7 @@ Entrée en vigueur
 3 mai
 29 juin
 6 août
+7 juillet
 10 juin
 20 mars
 3 mai
@@ -2066,7 +2040,6 @@ Entrée en vigueur
 14 juin
 3 mai
 19 février
-3 mai
 
 2014
 2015
@@ -2086,6 +2059,7 @@ Entrée en vigueur
 2008
 2012
 2010
+2017
 2016
 2010
 2008
@@ -2112,7 +2086,6 @@ Entrée en vigueur
 2009
 2008
 2014
-2008
 29
 
 0.109
@@ -2124,6 +2097,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jordanie
 Kazakhstan
 Kenya
 Kiribati
@@ -2156,7 +2130,7 @@ Nauru
 Nicaragua
 Niger
 Nigéria
-Norvège*
+Norvège* **
 Nouvelle-Zélande a
 Népal
 Oman
@@ -2168,8 +2142,8 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
-Philippines
 
+31 mars
 21 avril
 19 mai
 27 septembre
@@ -2214,12 +2188,12 @@ Philippines
 26 septembre
 3 septembre
 14 juin
-15 avril
 
 30
 
 Entrée en vigueur
 
+2008
 2015
 2008
 2013 A
@@ -2264,8 +2238,8 @@ Entrée en vigueur
 2013
 2008
 2016
-2008
 
+3 mai
 21 mai
 18 juin
 27 octobre
@@ -2310,8 +2284,8 @@ Entrée en vigueur
 26 octobre
 3 octobre
 14 juillet
-15 mai
 
+2008
 2015
 2008
 2013
@@ -2356,7 +2330,6 @@ Entrée en vigueur
 2013
 2008
 2016
-2008
 
 0.109
 
@@ -2367,15 +2340,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Pologne*
+Philippines
+Pologne* **
 Portugal**
-Pérou
+Pérou**
 Qatar
 République centrafricaine
 République dominicaine
 République tchèque**
 Roumanie**
-Royaume-Uni*
+Royaume-Uni* **
 Russie
 Rwanda
 Saint-Marin
@@ -2392,6 +2366,7 @@ Soudan
 Sri Lanka
 Suède**
 Suisse**
+Suriname*
 Swaziland
 Syrie*
 Sénégal
@@ -2410,9 +2385,8 @@ Vanuatu
 Venezuela*
 Vietnam
 Yémen
-Zambie
-Zimbabwe
 
+15 avril
 25 septembre
 23 septembre
 30 janvier
@@ -2438,6 +2412,7 @@ Zimbabwe
 8 février
 15 décembre
 15 avril
+29 mars
 24 septembre
 10 juillet
 7 septembre
@@ -2456,11 +2431,10 @@ Zimbabwe
 24 septembre
 5 février
 26 mars
-1er février
-23 septembre
 
 Entrée en vigueur
 
+2008
 2012
 2009
 2008
@@ -2486,6 +2460,7 @@ Entrée en vigueur
 2016
 2008
 2014 A
+2017
 2012
 2009
 2010
@@ -2504,9 +2479,8 @@ Entrée en vigueur
 2013 A
 2015
 2009
-2010
-2013 A
 
+15 mai
 25 octobre
 23 octobre
 3 mai
@@ -2532,6 +2506,7 @@ Entrée en vigueur
 9 mars
 14 janvier
 15 mai
+28 avril
 24 octobre
 9 août
 7 octobre
@@ -2550,9 +2525,8 @@ Entrée en vigueur
 24 octobre
 7 mars
 25 avril
-3 mars
-23 octobre
 
+2008
 2012
 2009
 2008
@@ -2578,6 +2552,7 @@ Entrée en vigueur
 2016
 2009
 2014
+2017
 2012
 2009
 2010
@@ -2596,27 +2571,37 @@ Entrée en vigueur
 2013
 2015
 2009
-2010
-2013
 31
 
 0.109
 
-Etats parties
-
 Droits de l’homme et libertés fondamentales
+
+Etats parties
 
 Ratification
 Adhésion (A)
 
 Entrée en vigueur
 
+Zambie
+Zimbabwe
+
+1er février
+2010
+23 septembre 2013 A
+
+3 mars
+23 octobre
+
+2010
+2013
+
 * Réserves et déclarations.
 ** Objections.
 Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
-Suisse, ne sont pas publiées au RO. Les textes originaux peuvent être consultés sous:
-www.untreaty.un.org ou obtenus à la DDIP/DFAE, Section des traités internationaux,
-3003 Berne
+Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la
+DDIP/DFAE, Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas aux Tokélaou.
 
 Objections
@@ -2646,8 +2631,6 @@ de la République islamique d’Iran lors de son adhésion à la Convention rela
 droits des personnes handicapées.
 Le Conseil fédéral suisse rappelle qu’indépendamment de l’appellation qui lui est
 donnée, une déclaration constitue une réserve si elle exclut ou modifie l’effet juridique de certaines dispositions du traité auquel elle se rapporte. Le Conseil fédéral
-suisse considère qu’en substance, la déclaration de la République islamique d’Iran
-constitue une réserve à la Convention.
 
 32
 
@@ -2655,6 +2638,8 @@ Droits des personnes handicapées. Conv.
 
 0.109
 
+suisse considère qu’en substance, la déclaration de la République islamique d’Iran
+constitue une réserve à la Convention.
 Le Conseil fédéral suisse estime que la réserve émise donne prééminence aux règles
 de la République islamique d’Iran sur la Convention. Le Conseil fédéral suisse est
 d’avis que ladite réserve ne précise pas clairement la portée de la dérogation, dans la
