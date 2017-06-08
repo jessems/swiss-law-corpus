@@ -4,14 +4,13 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convention du 18 septembre 1997 sur l'interdiction de l'emploi, du stockage, de la production et du transfert des mines antipersonnel et sur leur destruction"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20130531-fr-pdf-a.pdf"
+version: "2017-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20170609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-431-20170609-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.515.092
+Texte original
 
 Convention
 sur l’interdiction de l’emploi, du stockage,
@@ -22,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19981
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entrée en vigueur pour la Suisse le 1er mars 1999
 
-(Etat le 31 mai 2013)
+(Etat le 9 juin 2017)
 
 Préambule
 Les Etats parties,
@@ -45,9 +44,7 @@ des mines, pièges et autres dispositifs, tel qu’il a été modifié le 3 mai 
 la Convention sur l’interdiction ou la limitation de l’emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques
 excessifs ou comme frappant sans discrimination2, et appelant tous les Etats qui ne
 l’ont pas encore fait à le ratifier dans les meilleurs délais,
-se félicitant également de l’adoption, le 10 décembre 1996, par l’Assemblée générale des Nations Unies, de la Résolution 51/45 S exhortant tous les Etats à s’employer
-à mener à bien dès que possible les négociations relatives à un accord international
-efficace et juridiquement contraignant pour interdire l’emploi, le stockage, la production et le transfert des mines terrestres antipersonnel,
+
 RO 2003 3133; FF 1998 537
 1
 RO 2003 3132
@@ -60,6 +57,10 @@ RS 0.515.091.2
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+se félicitant également de l’adoption, le 10 décembre 1996, par l’Assemblée générale des Nations Unies, de la Résolution 51/45 S exhortant tous les Etats à
+s’employer à mener à bien dès que possible les négociations relatives à un accord
+international efficace et juridiquement contraignant pour interdire l’emploi, le
+stockage, la production et le transfert des mines terrestres antipersonnel,
 se félicitant de plus des mesures d’interdiction, des restrictions et des moratoires,
 décidés unilatéralement ou multilatéralement au cours des dernières années en ce qui
 concerne l’emploi, le stockage, la production et le transfert des mines antipersonnel,
@@ -71,8 +72,7 @@ entier,
 rappelant la Déclaration d’Ottawa du 5 octobre 1996 et la Déclaration de Bruxelles
 du 27 juin 1997 exhortant la communauté internationale à négocier un accord international juridiquement contraignant interdisant l’emploi, le stockage, la production
 et le transfert des mines antipersonnel,
-soulignant l’opportunité de susciter l’adhésion de tous les Etats à la présente
-Convention, et déterminés à s’employer énergiquement à promouvoir son universalisation dans toutes les enceintes appropriées, notamment les Nations Unies, la
+soulignant l’opportunité de susciter l’adhésion de tous les Etats à la présente Convention, et déterminés à s’employer énergiquement à promouvoir son universalisation dans toutes les enceintes appropriées, notamment les Nations Unies, la
 Conférence du désarmement, les organisations régionales et les groupements ainsi
 que les conférences d’examen de la Convention sur l’interdiction ou la limitation de
 l’emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination,
@@ -83,11 +83,15 @@ projectiles et des matières ainsi que des méthodes de guerre de nature à caus
 maux superflus, et sur le principe selon lequel il faut établir une distinction entre
 civils et combattants,
 sont convenus de ce qui suit:
+
 Art. 1
 
 Obligations générales
 
 1. Chaque Etat partie s’engage à ne jamais, en aucune circonstance:
+
+2
+
 a)
 
 employer de mines antipersonnel;
@@ -97,22 +101,19 @@ b)
 mettre au point, produire, acquérir de quelque autre manière, stocker, conserver ou transférer à quiconque, directement ou indirectement, de mines
 antipersonnel;
 
+Interdiction de l’emploi, du stockage, de la production,
+et du transfert des mines antipersonnel et leur destruction. Conv.
+
 c)
+
+0.515.092
 
 assister, encourager ou inciter, de quelque manière, quiconque à s’engager
 dans toute activité interdite à un Etat partie en vertu de la présente Convention.
 
 2. Chaque Etat partie s’engage à détruire toutes les mines antipersonnel, ou à veiller
 à leur destruction, conformément aux dispositions de la présente Convention.
-
-2
-
-Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
-
 Art. 2
-
-0.515.092
 
 Définitions
 
@@ -150,20 +151,19 @@ les stocks de mines antipersonnel dont il est propriétaire ou détenteur ou qui
 sous sa juridiction ou son contrôle, ou à veiller à leur destruction, dès que possible,
 et au plus tard quatre ans après l’entrée en vigueur de la présente Convention pour
 cet Etat partie.
+
+3
+
+0.515.092
 Art. 5
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Destruction des mines antipersonnel dans les zones minées
 
 1. Chaque Etat partie s’engage à détruire toutes les mines antipersonnel dans les
 zones minées sous sa juridiction ou son contrôle, ou à veiller à leur destruction, dès
 que possible, et au plus tard dix ans après l’entrée en vigueur de la présente Convention pour cet Etat partie.
-
-3
-
-0.515.092
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
 2. Chaque Etat partie s’efforce d’identifier toutes les zones sous sa juridiction ou
 son contrôle où la présence de mines antipersonnel est avérée ou soupçonnée et
 s’assure, dès que possible, que toutes les zones minées sous sa juridiction ou son
@@ -210,11 +210,10 @@ demande conformément aux par. 3 à 5 du présent article. L’Etat partie joind
 demande de prolongation supplémentaire des renseignements additionnels pertinents
 sur ce qui a été entrepris durant la période de prolongation antérieure en vertu du
 présent article.
-
 4
 
 Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
+et du transfert des mines antipersonnel et leur destruction. Conv.
 
 Art. 6
 
@@ -226,8 +225,9 @@ Coopération et assistance internationales
 Etat partie a le droit de chercher à obtenir et de recevoir une assistance d’autres Etats
 parties, si possible et dans la mesure du possible.
 2. Chaque Etat partie s’engage à faciliter un échange aussi large que possible
-d’équipements, de matières et de renseignements scientifiques et techniques concernant l’application de la présente Convention et a le droit de participer à un tel échange. Les Etats parties n’imposeront pas de restrictions indues à la fourniture, à des
-fins humanitaires, d’équipements de déminage et des renseignements techniques
+d’équipements, de matières et de renseignements scientifiques et techniques concernant l’application de la présente Convention et a le droit de participer à un tel
+échange. Les Etats parties n’imposeront pas de restrictions indues à la fourniture, à
+des fins humanitaires, d’équipements de déminage et des renseignements techniques
 correspondants.
 3. Chaque Etat partie qui est en mesure de le faire fournira une assistance pour les
 soins aux victimes des mines, pour leur réadaptation, pour leur réintégration sociale
@@ -254,6 +254,12 @@ a)
 
 l’étendue et l’ampleur du problème des mines antipersonnel;
 
+5
+
+0.515.092
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 b)
 
 les ressources financières, technologiques et humaines nécessaires à l’exécution du programme;
@@ -262,12 +268,6 @@ c)
 
 le nombre estimé d’années nécessaires pour détruire toutes les mines antipersonnel dans les zones minées sous la juridiction ou le contrôle de l’Etat
 partie concerné;
-
-5
-
-0.515.092
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 d)
 
@@ -328,21 +328,21 @@ f)
 l’état des programmes de destruction des mines antipersonnel visés aux
 art. 4 et 5, y compris des précisions sur les méthodes qui seront utilisées
 pour la destruction, la localisation de tous les lieux de destruction et les
-normes à observer en matière de sécurité et de protection de l’environnement;
 
+Interdiction de l’emploi, du stockage, de la production,
+et du transfert des mines antipersonnel et leur destruction. Conv.
+
+0.515.092
+
+normes à observer en matière de sécurité et de protection de l’environnement;
 g)
 
 les types et quantités de toutes les mines antipersonnel détruites après
 l’entrée en vigueur de la présente Convention pour cet Etat partie, y compris
 une ventilation de la quantité de chaque type de mines antipersonnel détruites, conformément aux art. 4 et 5, respectivement, de même que, si possible,
-
-Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
-
-0.515.092
-
 les numéros de lots de chaque type de mines antipersonnel dans le cas d’une
 destruction conformément à l’art. 4;
+
 h)
 
 les caractéristiques techniques de chaque type de mines antipersonnel produites, dans la mesure où elles sont connues, ainsi que de celles dont l’Etat
@@ -379,18 +379,18 @@ soin d’éviter les abus. L’Etat partie qui reçoit une demande d’éclairci
 Unies, tous les renseignements qui aideraient à éclaircir cette question, dans un délai
 de 28 jours.
 3. Si l’Etat partie demandeur ne reçoit pas de réponse par l’intermédiaire du Secrétaire général des Nations Unies dans ce délai, ou juge insatisfaisante la réponse à la
-demande d’éclaircissements, il peut soumettre la question à la prochaine Assemblée
-des Etats parties par l’intermédiaire du Secrétaire général des Nations Unies. Le
-Secrétaire général des Nations Unies transmettra cette requête, accompagnée de tous
-les renseignements appropriés relatifs à la demande d’éclaircissements, à tous les
-Etats parties. Tous ces renseignements devront être transmis à l’Etat partie sollicité,
-qui aura le droit de formuler une réponse.
 7
 
 0.515.092
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+demande d’éclaircissements, il peut soumettre la question à la prochaine Assemblée
+des Etats parties par l’intermédiaire du Secrétaire général des Nations Unies. Le
+Secrétaire général des Nations Unies transmettra cette requête, accompagnée de tous
+les renseignements appropriés relatifs à la demande d’éclaircissements, à tous les
+Etats parties. Tous ces renseignements devront être transmis à l’Etat partie sollicité,
+qui aura le droit de formuler une réponse.
 4. En attendant la convocation d’une Assemblée des Etats parties, tout Etat partie
 concerné peut demander au Secrétaire général des Nations Unies d’exercer ses bons
 offices pour faciliter la présentation des éclaircissements demandés.
@@ -423,19 +423,18 @@ sollicité.
 tels que fournis par les Etats parties, les noms et nationalités d’experts qualifiés ainsi
 que tout autre renseignement pertinent à leur sujet, et la communique à tous les Etats
 parties. L’expert figurant sur la liste sera considéré comme désigné pour toutes les
+8
+
+Interdiction de l’emploi, du stockage, de la production,
+et du transfert des mines antipersonnel et leur destruction. Conv.
+
+0.515.092
+
 missions d’établissement des faits, à moins qu’un Etat partie ne s’oppose par écrit à
 sa désignation. L’expert récusé ne participera à aucune mission d’établissement des
 faits sur le territoire ou tout autre lieu sous la juridiction ou le contrôle de l’Etat
 partie qui s’est opposé à sa désignation, pour autant que la récusation ait été signifiée
 avant la désignation de l’expert pour une telle mission.
-
-8
-
-Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
-
-0.515.092
-
 10. Dès la réception d’une demande de la part de l’Assemblée des Etats parties ou
 d’une Assemblée extraordinaire des Etats parties, le Secrétaire général des Nations
 Unies désignera, après consultation de l’Etat partie sollicité, les membres de la mission, y compris son chef. Les ressortissants des Etats parties sollicitant la mission
@@ -472,11 +471,6 @@ la protection physique et la sécurité des membres de la mission d’établisse
 Au cas où il prendrait de telles mesures, l’Etat partie sollicité déploiera tous les
 efforts raisonnables pour démontrer par d’autres moyens qu’il respecte la présente
 Convention.
-15. La mission d’établissement des faits ne peut séjourner sur le territoire de l’Etat
-partie concerné plus de 14 jours, et sur un site particulier, plus de sept jours, à moins
-qu’il n’ait été convenu autrement.
-16. Tous les renseignements fournis à titre confidentiel et non liés à l’objet de la
-mission d’établissement des faits seront traités d’une manière confidentielle.
 
 9
 
@@ -484,6 +478,11 @@ mission d’établissement des faits seront traités d’une manière confidenti
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
+15. La mission d’établissement des faits ne peut séjourner sur le territoire de l’Etat
+partie concerné plus de 14 jours, et sur un site particulier, plus de sept jours, à moins
+qu’il n’ait été convenu autrement.
+16. Tous les renseignements fournis à titre confidentiel et non liés à l’objet de la
+mission d’établissement des faits seront traités d’une manière confidentielle.
 17. La mission d’établissement des faits communiquera ses conclusions, par
 l’intermédiaire du Secrétaire général des Nations Unies, à l’Assemblée des Etats
 parties ou à l’Assemblée extraordinaire des Etats parties.
@@ -524,22 +523,23 @@ Etats parties au différend à entamer la procédure de règlement de leur choix
 recommandant une limite à la durée de la procédure convenue.
 3. Le présent article est sans préjudice des dispositions de la présente Convention
 sur l’aide et les éclaircissements au sujet du respect de ses dispositions.
+10
+
+Interdiction de l’emploi, du stockage, de la production,
+et du transfert des mines antipersonnel et leur destruction. Conv.
+
 Art. 11
+
+0.515.092
 
 Assemblée des Etats parties
 
 1. Les Etats parties se réuniront régulièrement pour examiner toute question concernant l’application ou la mise en œuvre de la présente Convention, y compris:
 a)
-10
 
 le fonctionnement et l’état de la présente Convention;
 
-Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
-
 b)
-
-0.515.092
 
 les questions soulevées par les rapports présentés en vertu des dispositions
 de la présente Convention;
@@ -554,7 +554,7 @@ la mise au point de technologies de déminage;
 
 e)
 
-les demandes des Etats parties en vertu de l’art. 8; et
+les demandes des Etats parties en vertu de l’art. 8, et
 
 f)
 
@@ -592,23 +592,23 @@ entre ces assemblées;
 c)
 
 de prendre des décisions concernant les demandes des Etats parties prévues à
-l’art. 5; et
+l’art. 5, et
 
 d)
 
 d’adopter dans son rapport final, si cela est nécessaire, des conclusions relatives à l’application de la présente Convention.
 
+11
+
+0.515.092
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 3. Les Etats non parties à la présente Convention, de même que les Nations Unies,
 d’autres organisations ou institutions internationales pertinentes, des organisations
 régionales, le Comité international de la Croix-Rouge et les organisations non gouvernementales pertinentes peuvent être invités à assister à chaque Conférence
 d’examen en qualité d’observateurs conformément au règlement intérieur convenu.
-
-11
-
-0.515.092
 Art. 13
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Amendements
 
@@ -642,7 +642,15 @@ assumés par les Etats parties et les Etats non parties à la présente Conventi
 2. Les coûts attribuables au Secrétaire général des Nations Unies en vertu des art. 7
 et 8 et les coûts de toute mission d’établissement des faits seront assumés par les
 Etats parties selon le barème dûment ajusté des quotes-parts des Nations Unies.
+
+12
+
+Interdiction de l’emploi, du stockage, de la production,
+et du transfert des mines antipersonnel et leur destruction. Conv.
+
 Art. 15
+
+0.515.092
 
 Signature
 
@@ -650,15 +658,7 @@ La présente Convention, faite à Oslo, Norvège, le 18 septembre 1997, sera ouv
 la signature de tous les Etats à Ottawa, Canada, du 3 décembre 1997 au 4 décembre
 1997, et au Siège des Nations Unies à New York du 5 décembre 1997 jusqu’à son
 entrée en vigueur.
-
-12
-
-Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
-
 Art. 16
-
-0.515.092
 
 Ratification, acceptation, approbation ou adhésion
 
@@ -700,17 +700,17 @@ parties, au Dépositaire et au Conseil de sécurité des Nations Unies. Cet inst
 de retrait inclut une explication complète des raisons motivant ce retrait.
 3. Le retrait ne prend effet que six mois après réception de l’instrument de retrait
 par le Dépositaire. Cependant, si à l’expiration de ces six mois, l’Etat partie qui se
+13
+
+0.515.092
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
+
 retire est engagé dans un conflit armé, le retrait ne prendra pas effet avant la fin de
 ce conflit armé.
 4. Le retrait d’un Etat partie de la présente Convention n’affecte en aucune manière
 le devoir des Etats de continuer à remplir leurs obligations en vertu des règles pertinentes du droit international.
-
-13
-
-0.515.092
 Art. 21
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Dépositaire
 
@@ -728,11 +728,11 @@ Fait à Oslo le 18 septembre 1997.
 14
 
 Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
+et du transfert des mines antipersonnel et leur destruction. Conv.
 
 0.515.092
 
-Champ d’application le 31 mai 20133
+Champ d’application le 9 juin 20173
 Etats parties
 
 Ratification
@@ -773,10 +773,6 @@ Canada*
 Cap-Vert
 Chili*
 Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 11 septembre
 26 juin
@@ -811,10 +807,6 @@ Congo (Kinshasa)
 14 mai
 10 septembre
 17 janvier
-6 septembre
-19 septembre
-4 mai
-2 mai
 
 3
 
@@ -853,10 +845,6 @@ Entrée en vigueur
 2001
 2001
 2003
-2000
-2002 A
-2001 A
-2002 A
 
 1er mars
 1er mars
@@ -891,10 +879,6 @@ Entrée en vigueur
 1er novembre
 1er mars
 1er juillet
-1er mars
-1er mars
-1er novembre
-1er novembre
 
 2003
 1999
@@ -929,12 +913,8 @@ Entrée en vigueur
 2001
 2002
 2003
-2001
-2003
-2001
-2002
 
-RO 2003 3147, 2005 4785, 2007 3755, 2010 3985, 2013 2091.
+RO 2003 3147, 2005 4785, 2007 3755, 2010 3985, 2013 2091, 2017 3623.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -951,6 +931,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -990,11 +974,11 @@ Japon
 Jordanie
 Kenya
 Kiribati
-Koweït
-Lesotho
-Lettonie
-Libéria
 
+6 septembre
+19 septembre
+4 mai
+2 mai
 17 mars
 30 juin
 20 mai
@@ -1034,15 +1018,15 @@ Libéria
 13 novembre
 23 janvier
 7 septembre
-30 juillet
-2 décembre
-1er juillet
-23 décembre
 
 16
 
 Entrée en vigueur
 
+2000
+2002 A
+2001 A
+2002 A
 1999
 2000
 1998
@@ -1082,11 +1066,11 @@ Entrée en vigueur
 1998
 2001
 2000 A
-2007 A
-1998
-2005 A
-1999 A
 
+1er mars
+1er mars
+1er novembre
+1er novembre
 1er septembre
 1er décembre
 1er mars
@@ -1126,11 +1110,11 @@ Entrée en vigueur
 1er mai
 1er juillet
 1er mars
-1er janvier
-1er juin
-1er janvier
-1er juin
 
+2001
+2003
+2001
+2002
 1999
 2000
 1999
@@ -1170,13 +1154,11 @@ Entrée en vigueur
 1999
 2001
 2001
-2008
-1999
-2006
-2000
+
+0.515.092
 
 Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
+et du transfert des mines antipersonnel et leur destruction. Conv.
 
 Etats parties
 
@@ -1185,6 +1167,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Koweït
+Lesotho
+Lettonie
+Libéria
 Liechtenstein
 Lituanie*
 Luxembourg
@@ -1210,25 +1198,25 @@ Nigéria
 Nioué
 Norvège
 Nouvelle-Zélande*
+Oman
 Ouganda
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Basa
+Pays-Bas a
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
 Pologne*
 Portugal
 Qatar
-République centrafricaine
-République dominicaine
-République tchèque*
-Roumanie
-Royaume-Uni*
-Akrotiri et Dhekelia
-Anguilla
 
+30 juillet
+2 décembre
+1er juillet
+23 décembre
 5 octobre
 12 mai
 14 juin
@@ -1254,29 +1242,18 @@ Anguilla
 15 avril
 9 juillet
 27 janvier
+20 août
 25 février
 19 novembre
 7 octobre
 28 juin
 13 novembre
 12 avril
-17 juin
-15 février
-27 décembre
-19 février
-13 octobre
-8 novembre
-30 juin
-26 octobre
-30 novembre
-31 juillet
-4 décembre
-4 décembre
 
-0.515.092
-
-Entrée en vigueur
-
+2007 A
+1998
+2005 A
+1999 A
 1999
 2003
 1999
@@ -1302,25 +1279,18 @@ Entrée en vigueur
 1998
 1998
 1999
+2014 A
 1999
 2007 A
 1998
 2004 A
 1998
 1999
-1998
-2000
-2012
-1999
-1998
-2002 A
-2000
-1999
-2000
-1998
-2001
-2001
 
+1er janvier
+1er juin
+1er janvier
+1er juin
 1er avril
 1er novembre
 1er décembre
@@ -1346,25 +1316,18 @@ Entrée en vigueur
 1er mars
 1er mars
 1er juillet
+1er février
 1er août
 1er mai
 1er avril
 1er décembre
 1er mai
 1er octobre
-1er mars
-1er août
-1er juin
-1er août
-1er avril
-1er mai
-1er décembre
-1er avril
-1er mai
-1er mars
-4 décembre
-4 décembre
 
+2008
+1999
+2006
+2000
 2000
 2003
 1999
@@ -1390,24 +1353,41 @@ Entrée en vigueur
 1999
 1999
 1999
+2015
 1999
 2008
 1999
 2004
 1999
 1999
+
+21 février
+17 juin
+15 février
+27 décembre
+19 février
+13 octobre
+
+2014
+1998
+2000
+2012
+1999
+1998
+
+21 février
+1er mars
+1er août
+1er juin
+1er août
+1er avril
+
+2014
 1999
 2000
 2013
 1999
 1999
-2003
-2000
-2000
-2001
-1999
-2001
-2001
 17
 
 0.515.092
@@ -1421,6 +1401,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République centrafricaine
+8 novembre
+République dominicaine
+30 juin
+République tchèque*
+26 octobre
+Roumanie
+30 novembre
+Royaume-Uni*
+31 juillet
+Akrotiri et Dhekelia
+4 décembre
+Anguilla
+4 décembre
 Bermudes
 4 décembre
 Guernesey
@@ -1486,35 +1480,42 @@ Somalie
 16 avril
 Soudan
 13 octobre
-Soudan du Sud
-11 novembre
-Suède*
-30 novembre
-Suisse*
-24 mars
-Suriname
-23 mai
-Swaziland
-22 décembre
-Tadjikistan
-12 octobre
-Tanzanie
-13 novembre
 
 18
 
 Entrée en vigueur
 
+2002 A
+2000
+1999
+2000
+1998
+2001
+2001
 2001
 2002
 2002
 2001
 
+1er mai
+1er décembre
+1er avril
+1er mai
+1er mars
+4 décembre
+4 décembre
 4 décembre
 3 avril
 3 avril
 4 décembre
 
+2003
+2000
+2000
+2001
+1999
+2001
+2001
 2001
 2002
 2002
@@ -1571,13 +1572,6 @@ Entrée en vigueur
 1998
 2012 A
 2003
-2011 S
-1998
-1998
-2002
-1998
-1999 A
-2000
 
 4 décembre
 1er décembre
@@ -1597,13 +1591,6 @@ Entrée en vigueur
 1er avril
 1er octobre
 1er avril
-9 juillet
-1er mai
-1er mars
-1er novembre
-1er juin
-1er avril
-1er mai
 
 2001
 2000
@@ -1623,16 +1610,9 @@ Entrée en vigueur
 1999
 2012
 2004
-2011
-1999
-1999
-2002
-1999
-2000
-2001
 
 Interdiction de l’emploi, du stockage, de la production,
-et du transfert des mines antipersonnel et sur leur destruction. Conv.
+et du transfert des mines antipersonnel et leur destruction. Conv.
 
 Etats parties
 
@@ -1641,6 +1621,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Soudan du Sud
+Suède*
+Suisse*
+Suriname
+Swaziland
+Tadjikistan
+Tanzanie
 Tchad
 Thaïlande
 Timor-Leste
@@ -1650,7 +1637,7 @@ Tunisie
 Turkménistan
 Turquie
 Tuvalu
-Ukraine
+Ukraine*
 Uruguay
 Vanuatu
 Venezuela
@@ -1658,6 +1645,13 @@ Yémen
 Zambie
 Zimbabwe
 
+11 novembre
+30 novembre
+24 mars
+23 mai
+22 décembre
+12 octobre
+13 novembre
 6 mai
 27 novembre
 7 mai
@@ -1683,6 +1677,13 @@ a
 
 Entrée en vigueur
 
+2011 S
+1998
+1998
+2002
+1998
+1999 A
+2000
 1999
 1998
 2003 A
@@ -1700,6 +1701,13 @@ Entrée en vigueur
 2001
 1998
 
+9 juillet
+1er mai
+1er mars
+1er novembre
+1er juin
+1er avril
+1er mai
 1er novembre
 1er mai
 1er novembre
@@ -1717,6 +1725,13 @@ Entrée en vigueur
 1er août
 1er mars
 
+2011
+1999
+1999
+2002
+1999
+2000
+2001
 1999
 1999
 2003
