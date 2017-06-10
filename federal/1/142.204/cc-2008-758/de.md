@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Verordnung vom 22. Oktober 2008 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170501-de-pdf-a.pdf"
+version: "2017-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170611/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170611-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 142.204
 
 (VEV)
-vom 22. Oktober 2008 (Stand am 1. Mai 2017)
+vom 22. Oktober 2008 (Stand am 11. Juni 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -204,9 +204,9 @@ Verordnung (EG) Nr. 539/2001 des Rates vom 15. März 2001 zur Aufstellung der Li
 der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz
 eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von
 dieser Visumpflicht befreit sind, ABl. L 81 vom 21.3.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2017/372, ABl. L 61 vom 8.3.2017, S. 1.
-Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 28. März 2017
-(AS 2017 1683).
+Verordnung (EU) 2017/850, ABl. L 133 vom 22.5.2017, S. 1.
+Fassung gemäss Ziff. I der V vom 2. Juni 2017, in Kraft seit 11. Juni 2017
+(AS 2017 3273).
 Fassung gemäss Ziff. I der V vom 4. Mai 2016, in Kraft seit 16. Mai 2016
 (AS 2016 1283).
 Diese Abkommen sind in Anhang 1 aufgeführt.
@@ -2109,8 +2109,8 @@ Migration
 Anhang 2154
 (Art. 4 Abs. 4 Bst. a)
 
-Staaten, deren Staatsangehörige ab dem ersten Tag der
-Erwerbstätigkeit der Visumpflicht unterliegen
+Staaten, deren Staatsangehörige ab dem ersten Tag
+der Erwerbstätigkeit der Visumpflicht unterliegen
 Albanien
 Bosnien und Herzegowina
 Georgien
@@ -2119,13 +2119,14 @@ Moldau
 Montenegro
 Serbien
 Taiwan (Chinesisches Taipei)
+Ukraine
 
 154
 
 32
 
 Eingefügt durch Ziff. II der V vom 12. Juni 2015 (AS 2015 1867). Fassung gemäss
-Ziff. II der V vom 22. März 2017, in Kraft seit 28. März 2017 (AS 2017 1683).
+Ziff. II der V vom 2. Mai 2017, in Kraft seit 11. Juni 2017 (AS 2017 3273).
 
 142.204
 

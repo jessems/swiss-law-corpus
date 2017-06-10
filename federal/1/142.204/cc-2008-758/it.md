@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordinanza del 22 ottobre 2008 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170501-it-pdf-a.pdf"
+version: "2017-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170611/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170611-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’entrata e il rilascio del visto
 142.204
 
 (OEV)
-del 22 ottobre 2008 (Stato 1° maggio 2017)
+del 22 ottobre 2008 (Stato 11 giugno 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr),
@@ -158,6 +158,7 @@ Obbligo del visto per soggiorni non superiori a 90 giorni
 cittadini di uno degli Stati di cui all’allegato I del regolamento (CE)
 n. 539/200110 sono soggetti all’obbligo del visto per entrate in vista di un soggiorno
 di durata non superiore a 90 giorni.11
+
 2 In deroga al capoverso 1, le persone seguenti sono esentate dall’obbligo del visto:
 
 a.12 i titolari di un documento di viaggio valido e riconosciuto, corredato da un
@@ -205,13 +206,13 @@ membro dell’UE o dell’AELS conformemente all’Accordo del 15 ottobre
 conformemente alla Convenzione del 28 luglio 195117 sullo statuto dei rifugiati, purché soggiornino in detto Stato;
 Nuovo testo giusta il n. I dell’O del 14 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4891).
-Regolamento (CE) n. 539/2001 del Consiglio, del 15 marzo 2001, che adotta l’elenco dei
+Regolamento (CE) n. 539/2001 del Consiglio, del 15 mar. 2001, che adotta l’elenco dei
 paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento
 delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo,
-GU L 81 del 21.3.2001, pag. 1; modificato da ultimo dal regolamento (UE) 2017/372,
-GU L 61 dell’8.3.2017, pag. 1.
-Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 28 mar. 2017
-(RU 2017 1683).
+GU L 81 del 21.3.2001, pag. 1; modificato da ultimo dal regolamento (UE) 2017/850,
+GU L 133 del 22.5.2017, p. 1.
+Nuovo testo giusta il n. I dell’O del 2 giu. 2017, in vigore dall’11 giu. 2017
+(RU 2017 3273).
 Nuovo testo giusta il n. I dell’O del 4 mag. 2016, in vigore dal 16 mag. 2016
 (RU 2016 1283).
 Tali accordi sono elencati nell’all. 1.
@@ -595,11 +596,11 @@ Originario avanti art. 12. Nuovo testo giusta il n. I dell’O del 12 mar. 2010,
 Introdotto dal n. I dell’O del 12 mar. 2010 (RU 2010 1205). Nuovo testo giusta il n. I
 dell’O del 14 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 4891).
 
-142.204
-
 Entrata e rilascio del visto. O
 
 e.
+
+142.204
 
 visto nazionale per un soggiorno di oltre 90 giorni (tipo D).
 
@@ -607,9 +608,7 @@ Art. 11b55
 
 Ricevibilità della domanda di visto
 
-1 La ricevibilità della domanda di visto è retta dagli articoli 19 e
-
-20 del codice CE
+1 La ricevibilità della domanda di visto è retta dagli articoli 19 e 20 del codice CE
 
 dei visti56. La domanda di visto è ricevibile se:
 a.
@@ -2038,14 +2037,15 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
+142.204
+
 Entrata e rilascio del visto. O
 
-142.204
 Allegato 2153
 (art. 4 cpv. 4 lett. a)
 
-Stati i cui cittadini sono soggetti all’obbligo del visto sin dal
-primo giorno di esercizio di un’attività lucrativa
+Stati i cui cittadini sono soggetti all’obbligo del visto
+sin dal primo giorno di esercizio dell’attività
 Albania
 Bosnia ed Erzegovina
 Georgia
@@ -2054,11 +2054,12 @@ Moldova
 Montenegro
 Serbia
 Taiwan (Taipei cinese)
+Ucraina
 
 153
 
 Introdotto dal n. II dell’O del 12 giu. 2015 (RU 2015 1867). Nuovo testo giusta il n. II
-dell’O del 22 mar. 2017, in vigore dal 28 mar. 2017 (RU 2017 1683).
+dell’O del 2 giu. 2017, in vigore dall’11 giu. 2017 (RU 2017 3273).
 
 29
 
