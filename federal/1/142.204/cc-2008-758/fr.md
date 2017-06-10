@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170501-fr-pdf-a.pdf"
+version: "2017-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20170611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20170611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 1er mai 2017)
+du 22 octobre 2008 (Etat le 11 juin 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -215,9 +215,9 @@ Nouvelle teneur selon le ch. I de l’O du 14 sept. 2012, en vigueur depuis le 1
 Règlement (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays tiers
 dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des Etats membres et la liste de ceux dont les ressortissants sont exemptés de cette
 obligation, JO L 81 du 21.3.2001, p. 1; modifié en dernier lieu par le règlement (UE)
-2017/372, JO L 61 du 8.3.2017, p. 1.
-Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 28 mars 2017
-(RO 2017 1683).
+2017/850, JO L 133 du 22.5.2017, p. 1.
+Nouvelle teneur selon le ch. I de l’O du 2 juin 2017, en vigueur depuis le 11 juin 2017
+(RO 2017 3273).
 Nouvelle teneur selon le ch. I de l’O du 4 mai 2016, en vigueur depuis le 16 mai 2016
 (RO 2016 1283).
 Ces accords sont mentionnés à l’annexe 1.
@@ -2160,8 +2160,8 @@ Migration
 Annexe 2154
 (art. 4, al. 4, let. a)
 
-Etats dont les les ressortissants sont soumis à l’obligation de visa
-dès le premier jour où ils exercent une activité lucrative
+Etats dont les les ressortissants sont soumis à l’obligation
+de visa dès le premier jour où ils exercent une activité lucrative
 Albanie
 Bosnie et Herzégovine
 Géorgie
@@ -2170,13 +2170,14 @@ Moldova
 Monténégro
 Serbie
 Taïwan (Taipei chinois)
+Ukraine
 
 154
 
 30
 
 Introduite par le ch. II de l’O du 12 juin 2015 (RO 2015 1867). Nouvelle teneur selon le
-ch. II de l’O du 22 mars 2017, en vigueur depuis le 28 mars 2017 (RO 2017 1683).
+ch. II de l’O du 2 juin 2017, en vigueur depuis le 11 juin 2017 (RO 2017 3273).
 
 142.204
 
