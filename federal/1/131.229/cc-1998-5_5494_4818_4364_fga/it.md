@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997"
 lang: "it"
-version: "2015-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20150311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20150311-it-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20170612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20170612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ della Repubblica e Cantone Ticino
 
 131.229
 
-del 14 dicembre 1997 (Stato 11 marzo 2015)1
+del 14 dicembre 1997 (Stato 12 giugno 2017)1
 
 Preambolo
 Il popolo ticinese
@@ -210,11 +210,30 @@ da un magistrato entro il giorno successivo al provvedimento, ha diritto di esse
 
 Costituzioni cantonali
 
+Art. 9a4
+Divieto di
+dissimulazione
+del proprio viso
+
+1 Nessuno
+
+può dissimulare o nascondere il proprio viso nelle vie
+pubbliche e nei luoghi aperti al pubblico (ad eccezione dei luoghi di
+culto) o destinati ad offrire un servizio pubblico.
+
+2 Nessuno può obbligare una persona a dissimulare il viso in ragione
+
+del suo sesso.
+3 Le eccezioni al primo capoverso e le sanzioni sono stabilite dalla
+
+legge.
 Art. 10
 Protezione
 giuridica
 
-1 Nessuno può essere sottratto al giudice stabilito dalla legge. I tribunali d’eccezione sono vietati.
+1 Nessuno può essere sottratto al giudice stabilito dalla legge. I tribu-
+
+nali d’eccezione sono vietati.
 2 Ognuno può agire in giudizio a tutela dei propri diritti; il diritto alla
 difesa è inviolabile.
 3 Ognuno ha il diritto all’assistenza giudiziaria, gratuita per i meno
@@ -247,31 +266,47 @@ Diritti sociali
 
 sari per condurre un’esistenza conforme alle esigenze della dignità
 umana e alle cure mediche essenziali.
+
+4
+
+4
+
+Accettato nella votazione popolare del 22 set. 2013, in vigore dal 1° lug. 2016.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+131.229
+
+Ticino
+
 2 Ogni bambino ha il diritto di essere protetto, assistito e guidato. Egli
 
 ha pure diritto ad una formazione scolastica gratuita che risponda alle
 sue attitudini.
+3 Ogni persona ha diritto ad un salario minimo che le assicuri un
+
+tenore di vita dignitoso.
+Se un salario minimo non è garantito da un contratto collettivo di
+lavoro (d’obbligatorietà generale o con salario minimo obbligatorio),
+esso è stabilito dal Consiglio di Stato e corrisponde a una percentuale
+del salario mediano nazionale per mansione e settore economico
+interessati.5
 Art. 14
 Obiettivi sociali
 
-4
-
 1 Il Cantone provvede affinché:
 
-a)
+a)6 ognuno possa sopperire ai suoi bisogni con un lavoro svolto in
+condizioni adeguate e venga protetto dalle conseguenze della
+disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
 
-ognuno possa sopperire ai suoi bisogni con un lavoro svolto in
-condizioni adeguate e con una retribuzione che gli assicuri un
-tenore di vita dignitoso, venga protetto dalle conseguenze della disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
+5
+
+6
 
 b)
 
 ognuno possa trovare un’abitazione adeguata a condizioni
 economicamente sopportabili;
-
-131.229
-
-Ticino
 
 c)
 
@@ -307,6 +342,19 @@ i)
 
 l’ambiente naturale sia protetto dagli effetti nocivi e pregiudizievoli e preservato per le generazioni future.
 
+Accettato in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307). Vedi anche la disp. tran. di questa
+mod. alla fine del presente testo.
+Accettata in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307). Vedi anche la disp. tran. di questa
+mod. alla fine del presente testo.
+
+5
+
+131.229
+
+Costituzioni cantonali
+
 2 Il Cantone facilita l’informazione e ne assicura il pluralismo e pro-
 
 muove l’espressione artistica e la ricerca scientifica.
@@ -341,13 +389,6 @@ residua
 attribuisce né alla Confederazione né al Cantone.
 Art. 17
 istituire il Consiglio comunale secondo le norme previste dalla legge.
-
-5
-
-131.229
-
-Costituzioni cantonali
-
 2 L’Assemblea comunale è costituita dagli aventi diritto di voto in
 
 materia comunale.
@@ -370,11 +411,17 @@ intercomunale e
 consorzio di
 Comuni
 
+6
+
 1 Per
 
 eseguire determinate attività di pubblico interesse, i Comuni
 possono riunirsi in associazioni di diritto pubblico dotate di personalità giuridica oppure collaborare sotto ogni altra forma organizzativa
 di natura pubblica, mista o privata.
+
+131.229
+
+Ticino
 
 2 Il Consiglio di Stato può costituire consorzi di Comuni nei casi e nei
 
@@ -388,31 +435,13 @@ Fusione e divisione di Comuni
 
 1 I Comuni non possono fondersi con altri Comuni o dividersi senza il
 
-consenso dei loro cittadini e l’approvazione del Gran Consiglio.4
+consenso dei loro cittadini e l’approvazione del Gran Consiglio.7
 2 Il Cantone favorisce la fusione dei Comuni.
-3 Il Gran Consiglio può decidere la fusione e la separazione dei Comuni, alle condizioni previste dalla legge.5
+3 Il Gran Consiglio può decidere la fusione e la separazione dei Comuni, alle condizioni previste dalla legge.8
 4 Le rettifiche di confine e le cessioni di territorio di piccola entità
 
 sono convenute direttamente dai Comuni fatta salva la ratifica del
-Consiglio di Stato.6
-
-4
-5
-6
-
-6
-
-Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-
-131.229
-
-Ticino
-
+Consiglio di Stato.9
 Art. 21
 Distretti
 
@@ -434,25 +463,42 @@ con altri enti per l’utilizzazione razionale dei beni patriziali nell’intere
 Art. 23
 Vigilanza
 
+7
+8
+9
+
 I Comuni, i consorzi di Comuni, i Patriziati e gli altri enti di diritto
 pubblico soggiacciono alla vigilanza del Cantone. La legge ne disciplina le modalità ed i limiti.
 
+Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+
+7
+
+131.229
+
+Costituzioni cantonali
+
+Art. 24
 Comunità
 religiose
 
 1 La Chiesa cattolica apostolica romana e la Chiesa evangelica rifor-
 
-Art. 24
 mata hanno la personalità di diritto pubblico e si organizzano liberamente.
 2 La legge può conferire la personalità di diritto pubblico ad altre co-
 
 munità religiose.
 Art. 25
+Il Cantone riconosce la funzione pubblica dei partiti politici e ne favorisce l’attività.
+
 Partiti
 
-Il Cantone riconosce la funzione pubblica dei partiti politici e ne favorisce l’attività.
 Art. 26
-
 Sindacati e
 organizzazioni
 economiche e
@@ -470,12 +516,6 @@ esercizio
 
 ciotto anni compiuti, in conformità della Costituzione e delle relative
 leggi.
-7
-
-131.229
-
-Costituzioni cantonali
-
 2 È escluso dai diritti politici l’interdetto per infermità o debolezza
 
 mentali e incapace di discernimento.
@@ -487,7 +527,7 @@ Art. 28
 cantonali e comunali.
 2 Esso comprende il diritto di sottoscrivere le domande di iniziativa, di
 
-referendum, di revoca del Consiglio di Stato e di revoca del Municipio.7
+referendum, di revoca del Consiglio di Stato e di revoca del Municipio.10
 3 Il diritto di voto si esercita nel Comune di domicilio, salvo eccezioni
 stabilite dalla legge.
 
@@ -497,6 +537,18 @@ Art. 29
 1 È eleggibile a membro di un’autorità cantonale chi ha il diritto di
 
 voto a livello federale.
+
+10
+
+8
+
+Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+131.229
+
+Ticino
+
 2 È eleggibile a membro di un’autorità comunale chi è domiciliato nel
 
 Comune.
@@ -504,9 +556,20 @@ Comune.
 4 La legge stabilisce entro quali termini l’eletto non domiciliato nel
 
 Cantone deve prendervi domicilio.
+Art. 29a11
+4. Ineleggibilità
+e destituzione
+
+1 È ineleggibile alla carica di membro del Gran Consiglio, del Consi-
+
+glio di Stato e di membro e supplente del Municipio il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti
+contrari alla dignità della carica.
+2 Chiunque si trovi in condizioni di ineleggibilità è destituito dalla
+
+carica.
 Art. 30
-4. ticinesi
-all’estero
+5. ticinesi
+all’estero12
 
 Il ticinese all’estero acquista i diritti politici a diciotto anni compiuti.
 La legge ne disciplina l’esercizio.
@@ -533,16 +596,6 @@ carica
 Art. 33
 tarla.
 2 La legge può rendere obbligatoria l’accettazione.
-7
-
-8
-
-Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-
-131.229
-
-Ticino
 
 Art. 34
 Informazione e
@@ -554,7 +607,21 @@ voto
 zione.
 2 L’esercizio del diritto di voto deve essere agevolato.
 
-Titolo Vbis:8 Regime finanziario
+11
+12
+
+Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+9
+
+131.229
+
+Costituzioni cantonali
+
+Titolo Vbis:13 Regime finanziario
 Art. 34bis
 Principi generali
 
@@ -601,23 +668,26 @@ rispetto del principio dell’equilibrio finanziario.
 saria la maggioranza qualificata di almeno 2/3 dei votanti in Gran
 Consiglio.
 
-8
-
-Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-
-9
-
-131.229
-
-Costituzioni cantonali
-
 Titolo VI:
-Elezioni, iniziativa popolare, referendum e revoca9
+Elezioni, iniziativa popolare, referendum e revoca14
 Art. 35
 Elezioni popolari 1 Sono eletti dal popolo in un unico circondario costituito dall’intero
 
 Cantone:
+13
+14
+
+10
+
+Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 1° lug. 2014. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+131.229
+
+Ticino
+
 a)
 
 la Costituente;
@@ -640,7 +710,9 @@ i deputati al Consiglio nazionale.
 
 2 Il giudice di pace è eletto dal popolo nel circondario elettorale corri-
 
-spondente alla giurisdizione.
+spondente alla giurisdizione; è ineleggibile il cittadino condannato alla
+pena detentiva o alla pena pecuniaria per crimini o delitti contrari alla
+dignità della carica.15
 3 Sono eletti dal popolo nel Comune:
 
 a)
@@ -690,34 +762,34 @@ g)
 
 i membri di sua competenza del Consiglio della magistratura;
 
-h)10 i giurati cantonali.
+h)16 i giurati cantonali.
 2 Per le funzioni previste al cpv. 1, lett. da a) a f), l’elezione avviene
 
 previo concorso e dopo che una Commissione di esperti indipendenti,
 nominata dal Gran Consiglio, ha esaminato e preavvisato le nuove
 candidature.
-
-9
-10
-
-10
-
-Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-
-131.229
-
-Ticino
-
 Art. 37
 Iniziativa popolare legislativa
 1. principio
 
+15
+16
+
 1 Settemila cittadini aventi diritto di voto possono, in ogni tempo, pre-
 
 sentare al Gran Consiglio una domanda di iniziativa in materia legislativa.
+
+Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+
+11
+
+131.229
+
+Costituzioni cantonali
+
 2 Con la domanda di iniziativa si può proporre al Gran Consiglio
 l’accettazione, l’elaborazione, la modificazione o l’abrogazione di una
 legge o di un decreto legislativo.
@@ -767,20 +839,20 @@ glio una domanda di iniziativa in materia legislativa.
 2 Per la forma della domanda e la procedura di voto valgono le dispo-
 
 sizioni relative all’iniziativa popolare.
-
-11
-
-131.229
-
-Costituzioni cantonali
-
 Art. 42
 Referendum
 facoltativo
 
+12
+
 Sottostanno al voto popolare se richiesto nei quarantacinque giorni
 dalla pubblicazione nel Foglio ufficiale da almeno settemila cittadini
 aventi diritto di voto oppure da un quinto dei Comuni:
+
+131.229
+
+Ticino
+
 a)
 
 le leggi e i decreti legislativi di carattere obbligatorio generale;
@@ -822,7 +894,7 @@ trascorso un anno né dopo trascorsi tre anni dall’elezione integrale.
 3 La raccolta delle firme deve avvenire entro sessanta giorni dalla data
 
 di pubblicazione sul Foglio ufficiale della domanda di revoca.
-Art. 44a11
+Art. 44a17
 Revoca del
 Municipio
 
@@ -836,27 +908,29 @@ nell’ultimo anno della legislatura.
 
 almeno il 30 per cento degli aventi diritto di voto, nel termine di
 sessanta giorni dalla sua pubblicazione all’albo comunale.
-
-11
-
-12
-
-Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-
-131.229
-
-Ticino
-
-Art. 4512
+Art. 4518
 Norme di
 applicazione
+
+17
+18
 
 La legge stabilisce le norme di applicazione in materia di votazioni ed
 elezioni, di iniziativa, di referendum, di revoca del Consiglio di Stato
 e di revoca del Municipio.
-Art. 46
 
+Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+13
+
+131.229
+
+Costituzioni cantonali
+
+Art. 46
 Votazione
 
 1 Le votazioni in materia di iniziativa, di referendum e di revoca del
@@ -868,7 +942,7 @@ due anni dalla pubblicazione nel Foglio ufficiale del risultato della
 domanda di iniziativa.
 3 La votazione in materia di revoca del Municipio deve avere luogo
 
-entro sessanta giorni dalla pubblicazione all’albo comunale del risultato della domanda.13
+entro sessanta giorni dalla pubblicazione all’albo comunale del risultato della domanda.19
 
 Titolo VII:
 Relazioni con la Confederazione, i Cantoni
@@ -889,35 +963,39 @@ Deputati al
 Consiglio degli
 Stati
 
-I deputati al Consiglio degli Stati sono eletti ogni quattro anni contemporaneamente ai deputati al Consiglio nazionale, con la maggioranza assoluta al primo turno.
-Art. 49
+1 I deputati al Consiglio degli Stati sono eletti ogni quattro anni con-
 
+temporaneamente ai deputati al Consiglio nazionale, con la maggioranza assoluta al primo turno.
+2 È ineleggibile il cittadino condannato alla pena detentiva o alla pena
+
+pecuniaria per crimini o delitti contrari alla dignità della carica.20
+Art. 49
 Cooperazione
 transfrontaliera
 
-12
-13
-
 Il Cantone agevola e promuove la cooperazione transfrontaliera.
-
-Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-
-13
-
-131.229
-
-Costituzioni cantonali
-
 Art. 50
+
 Mandato alle
 autorità
+
+19
+20
+
+14
 
 Nelle relazioni con la Confederazione, con gli altri Cantoni e con i
 Paesi limitrofi, le autorità devono promuovere e tutelare l’identità,
 l’autonomia, gli obiettivi sociali e l’interesse economico del Cantone.
+
+Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 4 feb. 2011. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+131.229
+
+Ticino
 
 Titolo VIII: Autorità
 A. Norme comuni
@@ -945,7 +1023,7 @@ Incompatibilità
 1 Nessuno
 
 può essere contemporaneamente Consigliere di Stato,
-deputato al Gran Consiglio, magistrato dell’ordine giudiziario cantonale o federale.14
+deputato al Gran Consiglio, magistrato dell’ordine giudiziario cantonale o federale.21
 
 2 I Consiglieri di Stato e i magistrati dell’ordine giudiziario non pos-
 
@@ -962,27 +1040,26 @@ Art. 55
 Esclusione e
 ricusa
 
-14
-
-14
-
 1 Ogni membro di autorità deve astenersi dal suo ufficio qualora l’in-
 
 dipendenza o l’imparzialità sia compromessa.
-
-Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
-
-131.229
-
-Ticino
-
 2 La legge regola i motivi di esclusione e di ricusa.
 
 Art. 56
 Informazione
 
+21
+
 Ogni autorità informa adeguatamente sulla propria attività. Non devono essere lesi interessi pubblici o privati preponderanti.
+
+Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+15
+
+131.229
+
+Costituzioni cantonali
 
 B. Potere legislativo
 Art. 57
@@ -1048,11 +1125,6 @@ leggi, dei decreti e dei regolamenti;
 i)
 
 autorizza o ratifica l’alienazione e la concessione dei beni cantonali, in quanto la legge non le demandi al Consiglio di Stato;
-15
-
-131.229
-
-Costituzioni cantonali
 
 l)
 
@@ -1060,11 +1132,15 @@ fissa la retribuzione ai magistrati e ai dipendenti;
 
 m) procede alle nomine che gli sono attribuite dalla Costituzione
 e dalle leggi;
-n)
 
-destituisce dalla carica il membro del Consiglio di Stato che
-venisse a trovarsi in condizioni di ineleggibilità;
+16
 
+131.229
+
+Ticino
+
+n)22 destituisce dalla carica il membro del Gran Consiglio o del
+Consiglio di Stato che si trova in condizioni di ineleggibilità;
 o)
 
 esercita il diritto di amnistia e di grazia;
@@ -1077,7 +1153,7 @@ q)
 
 approva le convenzioni di diritto pubblico di carattere legislativo e quelle che comportano una spesa soggetta a referendum;
 
-r)15 esercita i diritti di iniziativa e referendum che la Costituzione
+r)23 esercita i diritti di iniziativa e referendum che la Costituzione
 federale attribuisce al Cantone.
 2 A ciascun membro del Gran Consiglio spetta il diritto di iniziativa in
 
@@ -1110,26 +1186,31 @@ necessaria la maggioranza assoluta dei membri del Gran Consiglio.
 Art. 63
 Pubblicità
 
-15
-
-16
-
 Le sedute del Gran Consiglio sono pubbliche.
 
-Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
-
-131.229
-
-Ticino
-
-Art. 64
 Seconda
 deliberazione
 
 1 Se il Consiglio di Stato non ha dato l’adesione alla legge o al decreto
 
+Art. 64
+
+22
+23
+
 legislativo, il Gran Consiglio procede ad una seconda deliberazione.
+
+Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2015.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettata nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
+
+17
+
+131.229
+
+Costituzioni cantonali
+
 2 Il Consiglio di Stato ha la facoltà di presentare le sue osservazioni
 
 entro un termine massimo di tre mesi.
@@ -1174,24 +1255,24 @@ che l’operazione va ripetuta fino alla ripartizione di tutti i seggi.
 
 durante il periodo amministrativo, in particolare se un gruppo non
 propone il subentrante quando la lista dei candidati è esaurita.
-Art. 67
-Ineleggibilità
-
-Sono ineleggibili i cittadini condannati alla pena di reclusione o di
-detenzione per crimini o delitti contrari alla dignità della carica
-
-17
-
-131.229
-
-Costituzioni cantonali
-
+Art. 6724
 Art. 68
 Sedute
 
-Le sedute del Consiglio di Stato non sono pubbliche, salvo i casi previsti dalla legge.
-Art. 69
+24
 
+18
+
+Le sedute del Consiglio di Stato non sono pubbliche, salvo i casi previsti dalla legge.
+
+Abrogato nella votazione popolare del 9 feb. 2014, con effetto dal 1° mar. 2015.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+
+131.229
+
+Ticino
+
+Art. 69
 Organizzazione
 
 1 Il
@@ -1213,8 +1294,6 @@ Dipartimenti e delle altre istanze subordinate.
 di Stato, dei Dipartimenti e delle altre istanze subordinate.
 Art. 70
 Competenze
-
-18
 
 Il Consiglio di Stato, riservati i diritti del popolo e del Gran Consiglio:
 a)
@@ -1259,10 +1338,6 @@ risponde alle consultazioni promosse dalla Confederazione e
 può sottoporre gli oggetti di particolare importanza al Gran
 Consiglio.
 
-131.229
-
-Ticino
-
 Art. 71
 Attività
 legislativa
@@ -1270,6 +1345,13 @@ legislativa
 1 Il Consiglio di Stato ha l’iniziativa per modificare la Costituzione e
 
 per presentare progetti di legge e di decreto legislativo.
+
+19
+
+131.229
+
+Costituzioni cantonali
+
 2 Esso può avvalersi di periti o speciali commissioni e consultare i
 
 Comuni, i partiti politici ed altre organizzazioni. Chiunque può inoltrare osservazioni.
@@ -1333,13 +1415,15 @@ dal Tribunale penale di seconda istanza;
 c)
 
 dal Magistrato dei minorenni.
-19
+
+2 La legge disciplina la partecipazione dei giurati.
+
+20
 
 131.229
 
-Costituzioni cantonali
+Ticino
 
-2 La legge disciplina la partecipazione dei giurati.
 3 La legge può attribuire a magistrati giudiziari ed altre autorità giudi-
 
 ziarie competenze per decisioni di prima istanza e ad autorità amministrative competenze in materia di multe.
@@ -1365,7 +1449,7 @@ d)
 
 dal Tribunale delle espropriazioni;
 
-e) 16 ...
+e) 25 ...
 2 Le decisioni di prima istanza possono essere affidate ad autorità
 
 amministrative.
@@ -1394,9 +1478,7 @@ Art. 80
 Organizzazione e
 requisiti
 
-16
-
-20
+25
 
 La legge stabilisce l’organizzazione giudiziaria, le competenze, le
 procedure, i requisiti di formazione professionale e l’età massima per i
@@ -1405,16 +1487,18 @@ magistrati.
 Abrogata nella votazione popolare del 25 set. 2005, in vigore dal 14 lug. 2006. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
 
+21
+
 131.229
 
-Ticino
+Costituzioni cantonali
 
 Art. 81
 Periodo di
 nomina ed
 elezione
 
-1 Il periodo di nomina dei magistrati è di dieci anni.17
+1 Il periodo di nomina dei magistrati è di dieci anni.26
 2 I giudici di pace sono eletti con il sistema maggioritario nei circon-
 
 dari uninominali e con il sistema proporzionale negli altri casi.
@@ -1469,20 +1553,20 @@ allo svolgimento della votazione preliminare.
 3 La Costituente viene eletta entro sei mesi nei modi stabiliti per la
 
 nomina del Gran Consiglio, con uguale numero di deputati, e resta in
-carica al massimo cinque anni.18
-17
-18
+carica al massimo cinque anni.27
+26
+27
+
+22
 
 Accettato nella votazione popolare del 25 set. 2005, in vigore dal 1° giu. 2006. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
 Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
 
-21
-
 131.229
 
-Costituzioni cantonali
+Ticino
 
 4 Consiglio di Stato e Gran Consiglio applicano la procedura prevista
 
@@ -1537,15 +1621,15 @@ Art. 88
 5. Procedura con
 controprogetto
 
-22
-
 Se all’iniziativa popolare per la revisione parziale il Gran Consiglio
 contrappone un proprio progetto, i cittadini aventi diritto di voto devono decidere, in un’unica votazione, se preferiscono l’iniziativa o il
 controprogetto rispetto al diritto vigente; hanno pure la facoltà di accettare o respingere entrambe le proposte e di esprimere la loro preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
 
+23
+
 131.229
 
-Ticino
+Costituzioni cantonali
 
 Art. 89
 Termini
@@ -1558,7 +1642,7 @@ risultati della votazione preliminare.
 
 deliberazioni entro 18 mesi dalla pubblicazione nel Foglio ufficiale del
 risultato della domanda d’iniziativa popolare o dalla presentazione del
-messaggio relativo del Consiglio di Stato.19
+messaggio relativo del Consiglio di Stato.28
 Art. 90
 Votazione
 
@@ -1601,16 +1685,16 @@ Nuovo diritto
 1 L’adeguamento del diritto alla Costituzione avviene nel termine di
 
 cinque anni dall’entrata in vigore.
-19
+28
+
+24
 
 Accettato nella votazione popolare del 25 set. 2005, in vigore dal 25 set. 2005. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 5 2609).
 
-23
-
 131.229
 
-Costituzioni cantonali
+Ticino
 
 2 Entro un anno dall’entrata in vigore della Costituzione il Consiglio
 
@@ -1629,14 +1713,35 @@ Art. 95
 Autorità e
 magistrati
 
-24
-
 Il vecchio diritto regola la durata in carica di autorità e magistrati nonché la loro sostituzione fino alla scadenza del periodo di elezione o di
 nomina.
+Art 9629
+
+Disposizione
+transitoria
+dell’art. 9a
+
+L’art. 9a entra in vigore contemporaneamente alla nuova legge di
+applicazione.
+
+Norma transitoria30
+L’adeguamento delle Leggi a seguito della modifica dell’art. 13 cpv. 3
+e 14 cpv. 1 lett. a) della Costituzione dovrà entrare in vigore al più
+tardi il 1° gennaio 2016.
+
+29
+30
+
+Accettato nella votazione popolare del 22 set. 2013, in vigore dal 1° lug. 2016.
+Garanzia dell’AF dell’11 mar. 2015 (FF 2015 2545 art. 1 n. 8, 2014 7845).
+Accettata in votazione popolare il 14 giu. 2015, in vigore dal 1° set. 2015. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 3 1307).
+
+25
 
 131.229
 
-Ticino
+Costituzioni cantonali
 
 Indice delle materie
 I numeri indicano gli articoli e parti d’articolo della Costituzione
@@ -1655,6 +1760,7 @@ Autorità
 – giudiziarie 73 - 81
 – Gran Consiglio 57 - 64
 – incompatibilità 54
+– ineleggibilità 29a
 – informazione 56
 – mandato alle 50
 – separazione dei poteri 51
@@ -1677,6 +1783,7 @@ Cariche pubbliche
 – Consiglio di Stato 65, 66
 – Gran Consiglio 57, 58
 – incompatibilità 54
+– ineleggibilità 29a
 – magistrati giudiziari 80, 81
 – municipali 17, 18
 v. anche Autorità
@@ -1686,6 +1793,8 @@ Cittadinanza
 – comunale e cantonale 111
 – diritti politici 271
 Clausola d’urgenza 43
+
+26
 
 Commercio
 – garanzia dell’attività economica 8i
@@ -1709,12 +1818,13 @@ Consiglio comunale vedi Comune
 Consiglio di Stato 65
 – attività legislativa 71
 – competenze 70
+– destituzione 29a
 – durata in carica 52
 – eleggibilità 29
 – elezione 35, 66
 – esclusione 55
 – incompatibilità 54
-– ineleggibilità 67
+– ineleggibilità 29a
 – organizzazione 69
 – presenza in Gran Consiglio 72
 – revoca 28, 44ss
@@ -1736,13 +1846,14 @@ Costituzione cantonale
 – ricevibilità 86
 – votazione 90
 
-25
-
 131.229
+
+Ticino
 
 Costituzione federale
 – convocazione straordinaria 59r
 – sovranità del Cantone 1
+Destituzione 29a
 Dipendenti
 – incompatibilità 54
 – nomina 70e
@@ -1770,9 +1881,11 @@ Diritti (o)
 – protezione giuridica 10
 – cittadinanza 11
 – doveri 12
+– ineleggibilità 29a
 – sociali
 – all’alloggio 131
 – alla formazione scolastica 132
+Dissimulazione del viso 9a
 Distretti 21
 Dovere (i)
 – adempimento dei – 12
@@ -1793,13 +1906,9 @@ Elezioni
 Esclusione
 – dai diritti politici 272
 – dall’ufficio 55
+
 Freno ai disavanzi 34ter
 Funzionari v. Dipendenti
-
-26
-
-Costituzioni cantonali
-
 Giudice
 – diritto al – 101
 – di pace 35, 81
@@ -1814,6 +1923,7 @@ Gran Consiglio 57
 – convocazione 60
 – competenze 59
 – deliberazioni 62, 64
+– destituzione 59
 – durata in carica 52
 – eleggibilità 29
 – elezione 58
@@ -1830,7 +1940,9 @@ Incompatibilità
 – per altre cariche 54
 – da parentela 54
 – professionale 54
-Ineleggibilità 67
+Ineleggibilità 29a, 48
+– del Giudice di pace 35
+– al Consiglio degli Stati 48
 Informazione
 – libertà di – 8c
 – facilitazione dell’– 142
@@ -1849,15 +1961,17 @@ Istruzione pubblica
 – garanzia dell’– 14f
 – formazione scolastica gratuita 132
 Libertà v. Diritti
+
+27
+
+131.229
+
 Magistrati
 – eleggibilità 29
 – giudici di pace 81
 – incompatibilità 54
 – nomina, elezione 81
 – requisiti dei – 80
-
-Ticino
-
 – retribuzione 59l
 – vigilanza 79
 v. anche Tribunali
@@ -1904,15 +2018,17 @@ Proporzionale, elezione del
 – Municipio, Consiglio comunale 18
 – Consiglio di Stato 66
 – Gran Consiglio 58
+
+28
+
+Costituzioni cantonali
+
 – Magistrati giudicanti 81
 Protezione
 – dell’ambiente 14i
 – del bambino 132
 – dei dati personali 8d
 – giuridica 10
-
-131.229
-
 v. anche Diritti
 Rapporto
 – del Consiglio di Stato 70d
@@ -1939,6 +2055,7 @@ Revoca
 – del Consiglio di Stato 28 44 ss
 – del Municipio 28 44a ss
 Riequilibrio finanziario 34ter
+Salario minimo 13
 Sindacati 26
 Stemma 3
 Tribunale (i)
@@ -1958,17 +2075,18 @@ Vigilanza
 – del Cantone 23
 – del Consiglio della magistratura 791
 – del Gran Consiglio 572
+Viso 9a
+
+Ticino
+
+131.229
+
 Votazioni
 – costituzionali 90
 – diritto alle – 28
 – dovere di votare 32
 – legislative 46
 v. anche Elezioni, Iniziativa, Referendum
-
-27
-
-131.229
-
 Voto
 – agevolazioni 342
 – diritto di – 28
@@ -1977,6 +2095,10 @@ Voto
 – segretezza 31
 v. anche Elezioni, Iniziativa, Referendum
 
-28
+29
+
+131.229
+
+30
 
 Costituzioni cantonali
