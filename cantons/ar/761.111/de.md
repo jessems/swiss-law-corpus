@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/1035/show_as_json"
+version: "2017-06-12"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/1185/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)
 
-vom 14.11.1983 (Stand 01.01.2016)
+vom 14.11.1983 (Stand 12.06.2017)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -64,7 +64,7 @@ verordnet:
 - c) einen Viertel für landwirtschaftliche Traktoren und Kombinationsfahrzeuge;
 - d) einen Sechstel für Arbeitsmotorwagen.
 
-<sup>3</sup> Für Fahrzeuge mit elektrischem oder Hybridantrieb wird die Hälfte der ordentlichen Steuern erhoben.
+<sup>3</sup> … \*
 
 ###### Art. 4 \* Wechselfahrzeuge
 
@@ -108,6 +108,15 @@ verordnet:
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten der Versteigerung.
 
+###### Art. 8b \* Übertragung von Kontrollschildern
+
+<sup>1</sup> Der Fahrzeughalter kann das ihm zugeteilte Kontrollschild auf einen anderen Fahrzeughalter übertragen lassen.
+
+<sup>2</sup> Weisse Kontrollschilder mit schwarzen Nummern für Motorwagen mit den Zahlen 1–9999 sowie für Motorräder mit den Zahlen 1–999 sind nur übertragbar:
+
+- a) an Verwandte in direkter Linie, den Ehegatten oder den Partner einer eingetragenen Partnerschaft;
+- b) im Rahmen der Umstrukturierung von Unternehmen nach dem Bundesgesetz über Fusion, Spaltung, Umwandlung und Vermögensübertragung.
+
 ###### Art. 9 Prüfung von Motorfahrrädern
 
 <sup>1</sup> Motorfahrräder werden jährlich auf ihre Betriebssicherheit geprüft. Zu kontrollieren sind insbesondere Lenkung, Bremsen, Beleuchtung, Geschwindigkeit, Allgemeinzustand.
@@ -145,6 +154,8 @@ Lf. Nr. / Abl. 684
 | 23.02.2015 | 01.07.2015 | Art. 8 Abs. 4 | eingefügt | 1282 / 2015, S. 231 |
 | 23.02.2015 | 01.07.2015 | Art. 8a | eingefügt | 1282 / 2015, S. 231 |
 | 11.05.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 12.06.2017 | 12.06.2017 | Art. 3 Abs. 3 | aufgehoben | 1337 / 2017, S. 734 |
+| 12.06.2017 | 12.06.2017 | Art. 8b | eingefügt | 1337 / 2017, S. 734 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -159,11 +170,13 @@ Lf. Nr. / Abl. 684
 | Art. 3 | 15.06.1992 | 01.01.1993 | totalrevidiert | 402 / 1992, S. 561 |
 | Art. 3 | 04.09.1995 | 01.01.1996 | totalrevidiert | 568 / 1995, S. 757 |
 | Art. 3 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
+| Art. 3 Abs. 3 | 12.06.2017 | 12.06.2017 | aufgehoben | 1337 / 2017, S. 734 |
 | Art. 4 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
 | Art. 8 Abs. 1 | 23.02.2015 | 01.07.2015 | geändert | 1282 / 2015, S. 231 |
 | Art. 8 Abs. 3 | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
 | Art. 8 Abs. 4 | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
 | Art. 8a | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
+| Art. 8b | 12.06.2017 | 12.06.2017 | eingefügt | 1337 / 2017, S. 734 |
 | Art. 10 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
 | Art. 10 Abs. 1 | 26.11.2012 | 01.12.2012 | geändert | 1249 / 2012, S. 1438 |
 | Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
