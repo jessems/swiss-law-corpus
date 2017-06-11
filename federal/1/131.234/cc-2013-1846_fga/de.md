@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20130601-de-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20170612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20170612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Republik und des Kantons Genf
 131.234
 
 (KV-GE)
-vom 14. Oktober 2012 (Stand am 20. März 2014)1
+vom 14. Oktober 2012 (Stand am 12. Juni 2017)1
 
 Präambel
 Das Volk des Kantons Genf,
@@ -440,19 +440,19 @@ ihrer sozialen und beruflichen Integration.
 2 Jede Person hat Anspruch auf die persönliche Pflege und Unterstützung, die sie
 
 wegen ihrer Gesundheit, ihres Alters oder einer Behinderung benötigt.
-
-7
-
-131.234
 Art. 40
-
-Kantonsverfassungen
 
 Verfahrensgarantien
 
 1 Jede Person hat in Verfahren Anspruch auf gleiche und gerechte Behandlung und
 
 auf Beurteilung innert angemessener Frist.
+7
+
+131.234
+
+Kantonsverfassungen
+
 2 Das rechtliche Gehör ist gewährleistet.
 3 Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf
 
@@ -502,6 +502,7 @@ Garantie
 3 Das Gesetz sorgt für die Unversehrtheit und Sicherheit der Stimmen und die Wah-
 
 rung des Stimmgeheimnisses.
+
 8
 
 131.234
@@ -743,7 +744,7 @@ Art. 60
 
 Prüfung der Gültigkeit
 
-1 Der Grosse Rat überprüft die Gültigkeit der Initiative.
+1 Der Staatsrat überprüft die Gültigkeit der Initiative.
 2 Eine Initiative, die die Einheit der Initiativart nicht wahrt, wird für ungültig erklärt.
 3 Eine Initiative, die die Einheit der Materie nicht wahrt, wird aufgeteilt oder für
 
@@ -853,6 +854,10 @@ Fakultatives Referendum
 1 Gesetze sowie andere Erlasse des Grossen Rates, die Ausgaben vorsehen, werden
 
 den Stimmberechtigten zur Abstimmung unterbreitet, wenn drei Prozent der Stimmberechtigten das Referendum ergreifen.
+2 Wenn
+
+500 Stimmberechtigte das Referendum ergreifen, werden ebenfalls zur
+Abstimmung unterbreitet:
 
 13
 
@@ -860,10 +865,6 @@ den Stimmberechtigten zur Abstimmung unterbreitet, wenn drei Prozent der Stimmbe
 
 Kantonsverfassungen
 
-2 Wenn
-
-500 Stimmberechtigte das Referendum ergreifen, werden ebenfalls zur
-Abstimmung unterbreitet:
 a.
 
 die Gesetze, die eine neue Steuer oder die Änderung des bestehenden Steuersatzes oder Steuerobjekts betreffen;
@@ -915,21 +916,21 @@ Grundsätze
 
 1 Vom Gemeinderat die Beratung eines bestimmten Gegenstands verlangen können:
 
-a.
-
 14
+
+a.
 
 20 Prozent der Stimmberechtigten in den Gemeinden mit weniger als
 5000 Stimmberechtigten;
-
-Genf
-
-131.234
 
 b.
 
 10 Prozent, aber mindestens 1000 der Stimmberechtigten in den Gemeinden
 mit 5000 bis 30 000 Stimmberechtigten;
+
+Genf
+
+131.234
 
 c.
 
@@ -945,7 +946,7 @@ Art. 72
 
 Prüfung der Gültigkeit
 
-1 Der Grosse Rat überprüft die Gültigkeit der Initiative.
+1 Der Staatsrat überprüft die Gültigkeit der Initiative.
 2 Eine Initiative, die die Einheit der Materie nicht wahrt, wird aufgeteilt oder für
 
 teilweise ungültig erklärt, je nach dem, ob die einzelnen Teile selbst gültig sind oder
@@ -994,15 +995,16 @@ Volksabstimmung
 vom Gemeinderat abgelehnte Initiative wird den Stimmberechtigten zur
 Abstimmung unterbreitet, sofern sie nicht zurückgezogen wird.
 
+2 Eine Initiative, die nach Ablauf der Frist nach Artikel 74 Absatz 1 Buchstabe b
+
+oder c noch nicht behandelt worden ist, wird den Stimmberechtigten zur Abstimmung unterbreitet.
+
 15
 
 131.234
 
 Kantonsverfassungen
 
-2 Eine Initiative, die nach Ablauf der Frist nach Artikel 74 Absatz 1 Buchstabe b
-
-oder c noch nicht behandelt worden ist, wird den Stimmberechtigten zur Abstimmung unterbreitet.
 3 Der Gegenvorschlag des Gemeinderats zu einer Initiative wird den Stimmberech-
 
 tigten zur Abstimmung unterbreitet, sofern die Initiative nicht zurückgezogen wird.
@@ -1061,14 +1063,14 @@ werden.
 2 Wird zu einem Beschluss betreffend ein Reglement oder eine allgemeinverbindli-
 
 che Verfügung das Referendum ergriffen, so tritt der Beschluss ein Jahr nach seinem
-Inkrafttreten ausser Kraft, wenn er nicht innert dieser Frist von den Stimmberechtig16
+Inkrafttreten ausser Kraft, wenn er nicht innert dieser Frist von den Stimmberechtigten angenommen wird. Der hinfällig gewordene Beschluss kann nicht im Dringlichkeitsverfahren erneuert werden. Gegen andere dringlich erklärte Beschlüsse kann
+kein Referendum ergriffen werden.
+
+16
 
 131.234
 
 Genf
-
-ten angenommen wird. Der hinfällig gewordene Beschluss kann nicht im Dringlichkeitsverfahren erneuert werden. Gegen andere dringlich erklärte Beschlüsse kann
-kein Referendum ergriffen werden.
 
 4. Titel: Behörden
 1. Kapitel: Grosser Rat
@@ -1127,24 +1129,24 @@ c.
 
 höheres Kader in der Kantonsverwaltung und in den selbstständigen öffentlich-rechtlichen Anstalten.
 
-17
-
-131.234
 Art. 84
-
-Kantonsverfassungen
 
 Unabhängigkeit
 
 1 Die Mitglieder des Grossen Rates üben ihr Mandat frei aus. Sie legen ihre Verbin-
 
 dungen zu Interessengruppen offen.
-2 Sie unterlassen es, an der Verhandlung und der Abstimmung über einen Gegens-
+2 Sie unterlassen es, an der Verhandlung und der Abstimmung über einen Gegen-
 
-tand teilzunehmen, bei dem sie in einem Interessenkonflikt stehen oder wenn sie als
+stand teilzunehmen, bei dem sie in einem Interessenkonflikt stehen oder wenn sie als
 Mitglied der Kantonsverwaltung an der Ausarbeitung des Vorschlags oder der
 Stellungnahme des Staatsrats beteiligt waren.
+17
+
+131.234
 Art. 85
+
+Kantonsverfassungen
 
 Immunität
 
@@ -1186,13 +1188,6 @@ Beziehung zur Verwaltung
 
 Der Staatsrat vermittelt dem Grossen Rat die zur Wahrnehmung seiner Aufgaben
 sachdienlichen Auskünfte.
-
-18
-
-131.234
-
-Genf
-
 Art. 90
 
 Kommissionen
@@ -1209,6 +1204,12 @@ Erfüllung ihrer Aufgabe.
 4 Sie können Informationen beschaffen, Einsicht in Unterlagen nehmen, Untersu-
 
 chungen durchführen und die aktive Mitwirkung der vollziehenden Gewalt einfordern.
+
+18
+
+131.234
+
+Genf
 
 4. Abschnitt: Zuständigkeiten
 Art. 91
@@ -1250,12 +1251,7 @@ Art. 95
 Strafverfolgung
 
 Die Strafverfolgung der Mitglieder des Staatsrats, der Magistratspersonen der richterlichen Gewalt und der Mitglieder des Rechnungshofs wegen Straftaten in Ausübung ihres Amtes bedarf der vorgängigen Bewilligung durch den Grossen Rat.
-19
-
-131.234
 Art. 96
-
-Kantonsverfassungen
 
 Finanzen
 
@@ -1269,7 +1265,13 @@ Bei der Verabschiedung des Budgets darf der Grosse Rat die Gesamtsumme der
 Ausgaben, die im ihm unterbreiteten Entwurf aufgeführt sind, nicht überschreiten,
 ohne gleichzeitig für diese Überschreitung die entsprechende Deckung vorzusehen.
 Eine Anleihe gilt nicht als finanzielle Deckung.
+
+19
+
+131.234
 Art. 98
+
+Kantonsverfassungen
 
 Veräusserung von Liegenschaften
 
@@ -1315,12 +1317,6 @@ Vollziehende Gewalt
 
 Der Staatsrat übt die vollziehende Gewalt aus.
 
-20
-
-131.234
-
-Genf
-
 2. Abschnitt: Zusammensetzung
 Art. 102
 
@@ -1335,6 +1331,12 @@ Art. 103
 Unvereinbarkeit
 
 1 Das Mandat des Mitglieds des Staatsrats ist unvereinbar mit:
+
+20
+
+131.234
+
+Genf
 
 a.
 
@@ -1379,12 +1381,6 @@ auf den Vorschlag des Staatsrats folgenden Sitzung.
 Dieses Departement ist namentlich zuständig für die auswärtigen Beziehungen, die
 Beziehungen zum «Genève internationale» und die Kohärenz der Regierungstätigkeit.
 
-21
-
-131.234
-
-Kantonsverfassungen
-
 4. Abschnitt: Zuständigkeiten
 Art. 107
 
@@ -1400,6 +1396,13 @@ Stand der Umsetzung der Legislaturplanung vor.
 4 Er kann die Planung während der Legislatur anpassen. Er unterrichtet den Grossen
 
 Rat darüber.
+
+21
+
+131.234
+
+Kantonsverfassungen
+
 5 Der Staatsrat stellt eine Betrachtung auf lange Sicht, über die Legislatur hinaus,
 
 sicher.
@@ -1434,13 +1437,6 @@ Vernehmlassung
 Die Gemeinden, die politischen Parteien und die repräsentativen Kreise werden bei
 der Vorbereitung von Gesetzeserlassen, wichtigen interkantonalen Verträgen und
 anderen Vorhaben von grosser Tragweite zur Stellungnahme eingeladen.
-
-22
-
-131.234
-
-Genf
-
 Art. 111
 
 Aussenpolitik
@@ -1458,6 +1454,13 @@ zu diesem Zweck ausschliesslich gesetzlich organisierte Truppen einsetzen.
 2 Er kann zu zivilen Zwecken die Unterstützung der Armee, anderer Stellen des
 
 Bundes oder anderer Kantone anfordern.
+
+22
+
+131.234
+
+Genf
+
 Art. 113
 
 Notstand
@@ -1497,12 +1500,6 @@ von Streitigkeiten zwischen der Verwaltung und den Bürgerinnen und Bürgern.
 
 verantwortliche Person für die Legislaturperiode.
 
-23
-
-131.234
-
-Kantonsverfassungen
-
 3. Kapitel: Richterliche Gewalt
 1. Abschnitt: Grundsätze
 Art. 116
@@ -1529,7 +1526,12 @@ Unabhängigkeit
 1 Die Selbstständigkeit der richterlichen Gewalt ist gewährleistet.
 2 Die Magistratspersonen sind unabhängig.
 
+23
+
+131.234
 Art. 118
+
+Kantonsverfassungen
 
 Öffentlichkeit
 
@@ -1562,13 +1564,6 @@ Grundsätze
 1 Die Magistratspersonen der richterlichen Gewalt werden alle sechs Jahre nach dem
 
 Grundsatz des Majorzes gewählt.
-
-24
-
-131.234
-
-Genf
-
 2 Das Gesetz kann vorsehen, dass sie ausserhalb der Gesamterneuerungswahlen und
 
 der Errichtung neuer Gerichte vom Grossen Rat gewählt werden.
@@ -1592,8 +1587,14 @@ Zuständigkeiten
 Der Verfassungsgerichtshof:
 a.
 
+24
+
 überprüft auf Begehren die Übereinstimmung kantonaler Vorschriften mit
 dem übergeordneten Recht; das Gesetz legt die Beschwerdebefugnis fest;
+
+Genf
+
+131.234
 
 b.
 
@@ -1632,12 +1633,6 @@ Stellungnahme
 Vor jeder Wahl der richterlichen Gewalt beurteilt der Aufsichtsrat der Gerichte die
 Kompetenzen der Kandidatinnen und Kandidaten. Er gibt eine Stellungnahme ab.
 
-25
-
-131.234
-
-Kantonsverfassungen
-
 4. Kapitel: Rechnungshof
 Art. 128
 
@@ -1662,7 +1657,12 @@ Art. 129
 Wahl
 
 Der Rechnungshof wird alle sechs Jahre nach dem Grundsatz des Majorzes gewählt.
+25
+
+131.234
 Art. 130
+
+Kantonsverfassungen
 
 Budget und Rechnungslegung
 
@@ -1693,12 +1693,6 @@ Status
 lichkeit.
 2 Ihre Autonomie ist in den Schranken von Verfassung und Gesetz gewährleistet.
 
-26
-
-131.234
-
-Genf
-
 Art. 133
 
 Aufgaben
@@ -1726,6 +1720,13 @@ Absprache
 2 Er richtet ab Beginn des Planungs- und Entscheidverfahrens ein Verfahren zur
 
 Absprache mit den Gemeinden ein.
+
+26
+
+131.234
+
+Genf
+
 Art. 136
 
 Zusammenarbeit unter Gemeinden
@@ -1753,12 +1754,7 @@ Grundsätze
 1 Der Kanton fördert und begünstigt den Zusammenschluss von Gemeinden.
 2 Er trifft dafür Anreizmassnahmen, insbesondere finanzieller Art.
 
-27
-
-131.234
 Art. 139
-
-Kantonsverfassungen
 
 Verfahren
 
@@ -1790,6 +1786,12 @@ Gemeindeexekutive
 
 siert.
 2 Sie setzt sich zusammen aus:
+
+27
+
+131.234
+
+Kantonsverfassungen
 
 a.
 
@@ -1831,12 +1833,6 @@ höheres Kader in der Gemeindeverwaltung.
 
 meindeverwaltung unvereinbar. Das Gesetz regelt die weiteren Unvereinbarkeiten.
 
-28
-
-131.234
-
-Genf
-
 4. Abschnitt: Finanzen
 Art. 143
 
@@ -1859,6 +1855,12 @@ Grundsätze
 Kantonen und den angrenzenden Regionen zusammen. Sie unterstützt Initiativen der
 Gemeinden und Partnerschaften zwischen öffentlichen und privaten Akteuren.
 3 Die demokratischen Mitspracherechte sind gewährleistet.
+
+28
+
+131.234
+
+Genf
 
 Art. 145
 
@@ -1886,13 +1888,7 @@ Entwicklungszusammenarbeit unterstützt.
 3 In Koordination mit dem Bund ergreift er dazu die geeigneten Initiativen und stellt
 
 Mittel zur Verfügung.
-
-29
-
-131.234
 Art. 147
-
-Kantonsverfassungen
 
 Empfang
 
@@ -1923,7 +1919,13 @@ renz.
 
 Beamtinnen und Beamten fest und stützt sich auf ihre Selbstständigkeit und ihre
 Kompetenzen.
+
+29
+
+131.234
 Art. 149
+
+Kantonsverfassungen
 
 Sozialziele
 
@@ -1959,11 +1961,6 @@ seines Handelns.
 2 Er stellt sicher, dass die finanziellen Auswirkungen seines Handelns unter Kon-
 
 trolle sind.
-30
-
-131.234
-
-Genf
 
 2. Kapitel: Öffentliche Finanzen
 Art. 152
@@ -1992,6 +1989,8 @@ Mittelbeschaffung
 
 1 Der Staat beschafft seine Mittel namentlich aus:
 
+30
+
 a.
 
 Steuern und anderen Abgaben;
@@ -1999,6 +1998,10 @@ Steuern und anderen Abgaben;
 b.
 
 Erträgen aus dem Vermögen;
+
+131.234
+
+Genf
 
 c.
 
@@ -2033,12 +2036,6 @@ Schuldenbremse
 1 Der Staat hält die Verschuldung unter Kontrolle und in einem Rahmen, der die
 
 Interessen der künftigen Generationen nicht gefährdet.
-31
-
-131.234
-
-Kantonsverfassungen
-
 2 Für die Genehmigung eines defizitären Budgets der laufenden Rechnung ist die
 
 Mehrheit der Mitglieder des Grossen Rates erforderlich.
@@ -2065,7 +2062,12 @@ Art. 158
 Klima
 
 Der Staat setzt Massnahmen zur Reduktion der Treibhausgase um.
+31
+
+131.234
 Art. 159
+
+Kantonsverfassungen
 
 Wasser
 
@@ -2091,13 +2093,6 @@ Industrieökologie
 2 Er verfolgt eine Politik der Verminderung des Abfalls an der Quelle, insbesondere
 
 des umweltschädlichsten Abfalls.
-
-32
-
-131.234
-
-Genf
-
 Art. 162
 
 Jagd
@@ -2131,6 +2126,13 @@ Art. 165
 Nachhaltige Quartiere
 
 Der Staat fördert die Gestaltung nachhaltiger Quartiere.
+
+32
+
+131.234
+
+Genf
+
 Art. 166
 
 Uferzugang
@@ -2165,12 +2167,6 @@ e.
 
 der Förderung der Forschung auf diesen Gebieten.
 
-33
-
-131.234
-
-Kantonsverfassungen
-
 2 Die öffentlich-rechtlichen Körperschaften und Institutionen sind an die Ziele dieses
 
 Abschnitts gebunden, namentlich hinsichtlich ihrer Investitionen und bei der Ausübung ihrer Rechte als Gesellschafter.
@@ -2201,7 +2197,12 @@ Die kantonalen Behörden wenden sich mit allen ihnen zur Verfügung stehenden
 Mitteln und im Rahmen ihrer Kompetenzen gegen die Errichtung von Kernkraftwerken, von Lagerstätten für radioaktive Abfälle sowie von Wiederaufbereitungsanlagen auf dem Gebiet des Kantons und in seiner Nachbarschaft. Für Einrichtungen,
 die diesen Standortbedingungen nicht entsprechen, wird die Stellungnahme des
 Kantons durch den Grossen Rat in Form eines Gesetzes verabschiedet.
+33
+
+131.234
 Art. 170
+
+Kantonsverfassungen
 
 Untergrund und Erdwärme
 
@@ -2222,12 +2223,6 @@ Bedarfs im Bereich der Spitäler und ambulanten Behandlungen, der medizinischen
 und sozial-medizinischen Einrichtungen und der Pflegeeinrichtungen sowie der
 Hilfe und Pflege zu Hause.
 3 Die Patientenrechte sind gewährleistet.
-
-34
-
-131.234
-
-Genf
 
 Art. 172
 
@@ -2264,6 +2259,13 @@ rung Dienstleistungen in den Bereichen Pflege, Lehre und Forschung an.
 2 Das Betriebsdefizit der öffentlich-rechtlichen medizinischen Einrichtungen wird
 
 durch eine jährlich im Staatsbudget auszuweisende Subvention gedeckt.
+
+34
+
+131.234
+
+Genf
+
 Art. 175
 
 Wahlfreiheit
@@ -2281,12 +2283,6 @@ Gefährliche Hunde
 
 Gefährliche Hunde oder Hunde, die sogenannten Kampfhunderassen angehören,
 sowie deren Kreuzungen sind im Kantonsgebiet verboten.
-
-35
-
-131.234
-
-Kantonsverfassungen
 
 5. Abschnitt: Wohnungswesen
 Art. 178
@@ -2327,7 +2323,13 @@ Art. 180
 Zugang zu Wohneigentum
 
 Der Staat fördert den Zugang zu Wohneigentum.
+
+35
+
+131.234
 Art. 181
+
+Kantonsverfassungen
 
 Unterstützung der Gemeinden
 
@@ -2349,12 +2351,6 @@ zwecken leer stehen, wieder dem Wohnungsmarkt zuzuführen.
 3 Er ergreift geeignete Massnahmen, um Obdachlosigkeit zu verhindern, insbeson-
 
 dere in Fällen von Zwangsräumungen.
-
-36
-
-131.234
-
-Genf
 
 6. Abschnitt: Sicherheit
 Art. 183
@@ -2394,6 +2390,12 @@ Beschäftigung
 1 Der Staat verfolgt eine aktive Beschäftigungspolitik und trifft Massnahmen zur
 
 Vermeidung der Arbeitslosigkeit. Er fördert die berufliche Wiedereingliederung.
+36
+
+131.234
+
+Genf
+
 2 Er fördert den Dialog der Sozialpartner und den Abschluss von Gesamtarbeitsver-
 
 trägen.
@@ -2414,13 +2416,7 @@ Art. 188
 Konsumentenschutz
 
 Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsumenten.
-
-37
-
-131.234
 Art. 189
-
-Kantonsverfassungen
 
 Kantonalbank
 
@@ -2458,7 +2454,13 @@ lich ist und ihren massgeblichen Bedarf abdeckt.
 4 Eine selbstständige öffentlich-rechtliche Anstalt führt die öffentlichen Verkehrsbe-
 
 triebe.
+
+37
+
+131.234
 Art. 192
+
+Kantonsverfassungen
 
 Infrastruktur
 
@@ -2470,11 +2472,24 @@ struktur auf lange Sicht und verwirklicht sie.
 der Planung und Verwirklichung der Verkehrswege, der Infrastruktur für den öffentlichen Verkehr und den Langsamverkehr einher.
 3 Der Staat kann Partnerschaften mit der Privatwirtschaft abschliessen.
 
-38
+Art. 192A2
 
-131.234
+Seequerung
 
-Genf
+1 Zur
+
+Bekämpfung der Verkehrsüberlastung, zur Förderung des Wohlstands der
+Region und zur Verbesserung der Lebensqualität verwirklicht der Kanton eine
+Seequerung, welche die Umfahrung von Genf vollendet.
+
+2 Um die Verwirklichung zu beschleunigen, wird parallel zu dem vom Bund vorge-
+
+sehenen Finanzierungsmodus eine Partnerschaft mit der Privatwirtschaft angestrebt.
+3 Der Staat trifft begleitende Massnahmen. Insbesondere nutzt er die Verwirklichung
+
+der Seequerung, um zusammen mit den betroffenen Gemeinden die Ufergestaltung
+zu verbessern, die schädlichen Auswirkungen in den städtischen Zonen zu reduzieren, die Wirksamkeit des öffentlichen Verkehrs zu verstärken, den Langsamverkehr
+zu begünstigen und neue öffentliche Räume zu schaffen.
 
 9. Abschnitt: Lehre und Forschung
 Art. 193
@@ -2507,6 +2522,18 @@ Obligatorische Bildung
 2 Nach der obligatorischen Schule kann sie in Form von Unterricht oder in einem
 
 beruflichen Umfeld absolviert werden.
+
+2
+
+38
+
+Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
+
+131.234
+
+Genf
+
 Art. 195
 
 Zugang zu Bildung
@@ -2541,12 +2568,6 @@ Privatunterricht
 
 Private Anstalten tragen zum Bildungsangebot bei. Das Gesetz regelt die Bewilligung und die Aufsicht.
 
-39
-
-131.234
-
-Kantonsverfassungen
-
 10. Abschnitt:
 Betreuung im Vorschulalter und schulergänzende Betreuung
 Art. 200
@@ -2568,7 +2589,13 @@ Tagesbetreuungsplätzen.
 3 Der Kanton ist für die Überwachung der Standorte der Tagesbetreuungsplätze
 
 verantwortlich.
+
+39
+
+131.234
 Art. 202
+
+Kantonsverfassungen
 
 Finanzierung
 
@@ -2605,13 +2632,6 @@ Familie
 1 Der Staat verfolgt eine Familienpolitik. Er anerkennt die gesellschaftliche, erziehe-
 
 rische und wirtschaftliche Rolle der Familien.
-
-40
-
-131.234
-
-Genf
-
 2 Er legt den Mindestbetrag der Familienzulagen fest.
 3 Er gewährleistet ergänzend zur Bundesgesetzgebung einen Versicherungsschutz
 
@@ -2633,6 +2653,12 @@ Wohnungswesen und Gesundheit.
 2 Er fördert den Zugang der Kinder und Jugendlichen zum Kunstunterricht und zur
 Kultur.
 3 Er regt sie an, Sport zu treiben.
+
+40
+
+131.234
+
+Genf
 
 Art. 208
 
@@ -2671,12 +2697,6 @@ beit im gesellschaftlichen Leben.
 2 Er beachtet die Eigenständigkeit der Vereine.
 3 Für gemeinnützige Tätigkeiten kann er Partnerschaften eingehen.
 
-41
-
-131.234
-
-Kantonsverfassungen
-
 12. Abschnitt: Sozialwesen
 Art. 212
 
@@ -2698,6 +2718,13 @@ die Mittel zur Deckung ihres Lebensbedarfs und ihrer persönlichen Bedürfnisse
 fehlen.
 2 Sie ist subsidiär gegenüber anderen eidgenössischen, kantonalen oder kommunalen
 Sozialleistungen und gegenüber denen der Sozialversicherungen.
+
+41
+
+131.234
+
+Kantonsverfassungen
+
 3 Der Staat arbeitet im Sozialwesen und in der Sozialhilfe mit den öffentlichen und
 
 privaten Institutionen zusammen.
@@ -2733,13 +2760,6 @@ Kunst und Kultur
 1 Der Staat fördert das künstlerische und das kulturelle Schaffen. Er sorgt für deren
 
 Vielfalt und Zugänglichkeit.
-
-42
-
-131.234
-
-Genf
-
 2 Zu
 
 diesem Zweck stellt er angemessene Mittel, Räume und Arbeitsmittel zur
@@ -2766,6 +2786,13 @@ Verfügung gestellt werden. Das Gesetz kann Ausnahmen vorsehen.
 2 Die Kathedrale Saint-Pierre ist Eigentum der protestantischen Kirche von Genf.
 
 Der Staat verfügt darüber für offizielle Feiern.
+
+42
+
+131.234
+
+Genf
+
 Art. 219
 
 Freizeit und Sport
@@ -2802,20 +2829,13 @@ Kommissionen des Grossen Rates bekanntgegeben.
 3 Das Gesetz bestimmt, welche Gemeinden und öffentlich-rechtlichen Institutionen
 
 ein solches Organ schaffen müssen.
-
-43
-
-131.234
 Art. 222
-
-Kantonsverfassungen
 
 Externe Kontrolle und Revision
 
 1 Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
-2 Die Revision der Staatsrechnung wird durch ein externes und unabhängiges Organ
+2 Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.3
 
-gewährleistet, das vom Grossen Rat bestimmt wird. Es kann sich um den Rechnungshof handeln.
 Art. 223
 
 Amtsgeheimnis
@@ -2823,7 +2843,18 @@ Amtsgeheimnis
 Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für die
 Revision der Staatsrechnung.
 
-6. Titel: Schluss- und Übergangsbestimmungen
+3
+
+Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
+
+43
+
+131.234
+
+Kantonsverfassungen
+
+7. Titel: Schluss- und Übergangsbestimmungen
 1. Kapitel: Allgemeine Bestimmungen
 Art. 224
 
@@ -2853,9 +2884,10 @@ Ausführungsgesetzgebung
 1 Die nach dieser Verfassung erforderlichen Gesetzesänderungen werden unverzüg-
 
 lich, spätestens aber innert fünf Jahren ab Inkrafttreten der Verfassung verabschiedet.
-2 Zu diesem Zweck unterbreitet der Staatsrat dem Grossen Rat vor dem 1. Januar
+2 Zu
 
-2014 ein Gesetzgebungsprogramm.
+diesem Zweck unterbreitet der Staatsrat dem Grossen Rat vor dem
+1. Januar 2014 ein Gesetzgebungsprogramm.
 Art. 227
 
 Behörden
@@ -2864,12 +2896,6 @@ Behörden
 
 Mandat nach bisherigem Recht.
 2 Ihre Erneuerung richtet sich nach dem neuen Recht.
-
-44
-
-131.234
-
-Genf
 
 2. Kapitel: Besondere Bestimmungen
 Art. 228
@@ -2885,6 +2911,12 @@ zuständige richterliche Behörde die politischen Rechte gestützt auf Artikel 4
 entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde,
 aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit
 an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz
+44
+
+131.234
+
+Genf
+
 bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
 Art. 229
 
@@ -2934,12 +2966,7 @@ e.
 das Gesetz vom 26. Juni 1983 über die Nutzungspläne, nämlich die Artikel
 15A–15G des Gesetzes über den Ausbau der Verkehrswege und die Gestaltung der Quartiere und Ortschaften;
 
-45
-
-131.234
 f.
-
-Kantonsverfassungen
 
 die Artikel 10, 17 Absatz 1 und 26 des Ausführungsgesetzes vom
 28. November 2010 zum Schweizerischen Zivilgesetzbuch und zu anderen
@@ -2954,7 +2981,13 @@ Spätestens dreissig Tage vor dem Inkrafttreten dieser Verfassung legt der Staat
 fest, wie viele Unterschriften für das Zustandekommen einer Initiative oder eines
 Referendumsbegehrens nach den Artikeln 56 Absatz 1, 57 Absatz 1, 67 Absatz 1,
 71 Absatz 1 und 77 Absatz 1 erforderlich sind.
+
+45
+
+131.234
 Art. 232
+
+Kantonsverfassungen
 
 Übergangsbestimmung zu Art. 81 Abs. 2 und 102 Abs. 2
 (Zeitpunkt der kantonalen Wahlen)
@@ -2981,8 +3014,7 @@ den meisten Stimmen hinter der letzten gewählten Person der Liste;
 
 c.
 
-fehlt ein Mitglied des Grossen Rates anlässlich einer Sitzung im Plenum
-oder einer Kommission, so kann es sich von einer stellvertretenden Abgeordneten oder einem stellvertretenden Abgeordneten vertreten lassen.
+fehlt ein Mitglied des Grossen Rates anlässlich einer Sitzung im Plenum oder einer Kommission, so kann es sich von einer stellvertretenden Abgeordneten oder einem stellvertretenden Abgeordneten vertreten lassen.
 
 Art. 234
 
@@ -2998,13 +3030,6 @@ Art. 235
 
 Der Grosse Rat verabschiedet die Ausführungsbestimmungen zu den Artikeln 138
 und 139 innert drei Jahren ab Inkrafttreten dieser Verfassung.
-
-46
-
-131.234
-
-Genf
-
 Art. 236
 
 Übergangsbestimmung zu Art. 200–203
@@ -3017,406 +3042,541 @@ Art. 237
 
 Die Protokolle der Kommissionen des Verfassungsrats sind öffentlich.
 
-47
-
-131.234
-
-Kantonsverfassungen
-
-Inhaltsverzeichnis
-1. Titel: Allgemeine Bestimmungen
-Republik und Kanton Genf ............................................................ Art. 1
-Ausübung der Souveränität............................................................ Art. 2
-Weltlicher Stand ............................................................................ Art. 3
-Gebiet ............................................................................................. Art. 4
-Sprache .......................................................................................... Art. 5
-Bürgerrecht .................................................................................... Art. 6
-Wappen und Devise ....................................................................... Art. 7
-Ziele ............................................................................................... Art. 8
-Grundsätze staatlichen Handelns ................................................... Art. 9
-Nachhaltigkeit .............................................................................. Art. 10
-Information .................................................................................. Art. 11
-Haftung ........................................................................................ Art. 12
-Eigenverantwortung ..................................................................... Art. 13
-
-2. Titel: Grundrechte
-Menschenwürde ........................................................................... Art. 14
-Rechtsgleichheit ........................................................................... Art. 15
-Rechte der Behinderten................................................................ Art. 16
-Willkürverbot und Schutz von Treu und Glauben ....................... Art. 17
-Recht auf Leben und auf Unversehrtheit ..................................... Art. 18
-Recht auf eine gesunde Umwelt .................................................. Art. 19
-Persönliche Freiheit ..................................................................... Art. 20
-Schutz der Privatsphäre ............................................................... Art. 21
-Ehe, Familie und andere Lebensformen ...................................... Art. 22
-Rechte des Kindes........................................................................ Art. 23
-Recht auf Ausbildung .................................................................. Art. 24
-Glaubens- und Gewissensfreiheit ................................................ Art. 25
-Meinungsfreiheit .......................................................................... Art. 26
-Medienfreiheit.............................................................................. Art. 27
-Informationsrecht ......................................................................... Art. 28
-Kunstfreiheit ................................................................................ Art. 29
-Wissenschaftsfreiheit ................................................................... Art. 30
-Vereinigungsfreiheit .................................................................... Art. 31
-Versammlungs- und Kundgebungsfreiheit .................................. Art. 32
-Petitionsrecht ............................................................................... Art. 33
-48
+46
 
 131.234
 
 Genf
 
-Eigentumsgarantie ........................................................................Art. 34
-Wirtschaftsfreiheit ........................................................................Art. 35
-Koalitionsfreiheit ..........................................................................Art. 36
-Streikrecht.....................................................................................Art. 37
-Recht auf Wohnung ......................................................................Art. 38
-Recht auf einen angemessenen Lebensstandard ...........................Art. 39
-Verfahrensgarantien .....................................................................Art. 40
-Verwirklichung .............................................................................Art. 41
-Überprüfung .................................................................................Art. 42
-Einschränkungen ..........................................................................Art. 43
+Sachregister
+Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
+Abfälle 168
+Abgeordnete
+– Allgemeines 81–85
+– Stellvertretung 82
+Abstimmung 45, 46, 63, 75
+– Ausländerstimmrecht 483
+– Stimm und Wahlrecht 44, 45
+– Volksabstimmungen s. Referendum
+– Wahlen s. Wahlen
+Absprachen 11, 135, 147
+Abwasser 168
+Alter (Stimm- und Wahlrecht, Wählbarkeit)
+48
+Ältere Personen 208
+Amnestie 100
+Amt, öffentliches s. Beamte
+Amtsgeheimnis 131, 223
+Anleihen 97, 154
+Anstalten
+– Hospice général 214
+– Industrielle Betriebe Genf 168
+– medizinische Einrichtungen 174
+– öffentliche Fürsorge 208
+– öffentliche Verkehrsbetriebe 191
+– Universität 196
+Arbeit 153, 4, 36, 37, 149, 186, 209, 2162
+Arbeitnehmerorganisationen 36
+Arbeitsgericht 123
+Armee 112
+Aufgaben (öffentliche) 148–151, 157–220
+Aufsicht
+– Aufsichtsorgane 221–223
+– Aufsichtsrat 125–127
+– Oberaufsicht 94
+– der Gemeinden 137
+– der Gesundheitsberufe 173
+– der Magistratspersonen der richterlichen
+Behörden 125
+Ausbildung s. Bildung
+Ausgaben
+– Allgemeines 96, 97, 108
+– Referendum 67, 69
+Ausländer
+– ausländische Bevölkerung 210
+– politische Rechte 48, 123
+Auswärtige Beziehungen 92, 111, 1062,
+144–147
 
-3. Titel: Politische Rechte
-1. Kapitel: Allgemeine Bestimmungen
-Garantie ........................................................................................Art. 44
-Gegenstand ...................................................................................Art. 45
-Abstimmungen .............................................................................Art. 46
-Recht auf Unterschriftensammlung ..............................................Art. 47
-Stimmberechtigung.......................................................................Art. 48
-Vorbereitung auf das Bürgerrecht ................................................Art. 49
-Vertretung von Frauen und Männern ...........................................Art. 50
-Politische Parteien ........................................................................Art. 51
+Autonomie
+– der Beamten 148
+– der Gemeinden 132
+– der Gerichtsbehörden 117
+– der Vereine 211
+Beamte 12, 148
+– Unvereinbarkeiten s. Unvereinbarkeiten
+– Wählbarkeit s. Wählbarkeit
+Begnadigung 99
+Behinderte 16, 209
+Behörden
+– Aufsicht s. Aufsicht
+– Beamte s. Beamte
+– Gemeindebehörden 140–142
+– Kantonsbehörden 80–131
+– Gerichtsbehörden 116 ff.
+– Grosser Rat 80 ff.
+– Staatsrat 101 ff.
+– Staatskanzlei 114
+– Verantwortlichkeit 12
+– Verwaltung s. Verwaltung
+Berufswahlfreiheit 35
+Beschäftigung 155, 185, 186, 187, 192, 207
+Beschlüsse 73, 76, 77, 79
+Betreuung
+– schulergänzende Betreuung 204
+– vorschulische Betreuung 200–203
+Bildung 24, 193–199
+Budget
+– Allgemeines 96, 97, 108, 121, 130, 152,
+174, 215
+– ausgeglichenes - 152, 156
+– Ausnahme vom Referendum 69, 78
+– Schuldenbremse 156
+– Veröffentlichung 152
+Bundesverfassung 12
+Bürger
+– Bürgerrecht 6
+– Entzug der politischen Rechte 484
+– Rechtsgleichheit s. dort
+– Politische Rechte 44–79
+Bürgerrecht (Vorbereitung auf das) 49
+Demokratie 1, 51, 136, 144, 145
+Departemente 106, 114
+Devise 7
+Diskriminierungsverbot 152
+Dringlichkeit
+– Dringlichkeitsklausel 70, 79
 
-2. Kapitel: Wahlen
-Kantonale Wahlen ........................................................................Art. 52
-Gemeindewahlen ..........................................................................Art. 53
-Proporzwahlverfahren ..................................................................Art. 54
-Majorzwahlverfahren....................................................................Art. 55
+47
 
-3. Kapitel: Kantonale Volksinitiative
-Verfassungsinitiative ....................................................................Art. 56
-Gesetzesinitiative ..........................................................................Art. 57
-Rückzugsklausel ...........................................................................Art. 58
-Frist ...............................................................................................Art. 59
-Prüfung der Gültigkeit ..................................................................Art. 60
-Stellungnahme ..............................................................................Art. 61
-Verfahren und Fristen ...................................................................Art. 62
-Volksabstimmung .........................................................................Art. 63
-Konkretisierung einer nicht ausformulierten Initiative ................Art. 64
+131.234
+– Notstand 113
+Eidgenossenschaft
+– Bundesverfassung 1
+– Beziehungen zur Eidgenossenschaft und
+auswärtige Beziehungen s. Auswärtige
+Beziehungen
+– Kanton als Kanton der - 12
+– Gewährleistung des Kantonsgebiets 4
+– Wahl der Abgeordneten des Staats Genf
+im Ständerat 52
+Eigentum
+– Zugang zum 180
+– Garantie 34
+Einbürgerung 210
+Energie 167–170
+Enteignung 34
+Fachhochschulen 196
+Familie 13, 15, 22, 149, 178, 205
+Familienzulagen 23, 205
+Finanzen 96–98, 108, 143, 152–156
+Folterverbot 182
+Forschungsfreiheit 30
+Freiheit 1
+Freiwilligenarbeit 211
+Freizeit 164, 192, 208, 219
+Friede
+– Arbeitsfriede 37
+– sozialer Friede 8
+– Friedensförderung 146
+Forschung 30, 147, 167, 174, 197
+Fürsorge 201–215
+Gas 168
+Gebiet
+– Kantonsgebiet 4
+– territoriale Organisation 132–139
+Gegenvorschlag 61, 63, 73, 75, 76
+Gemeinden
+– Aufgaben s. Aufgaben (öffentliche)
+– Aufsicht 137
+– Fusion 138, 139
+– Gemeindebehörden 53, 140–142
+– Referendum, Initiative s. Referendum,
+Initiative
+– Status und Organisation 4, 132–143, 221
+– Unterstützung der Gemeinden 181
+– Zusammenarbeit 136
+Generationen
+– künftige - 13, 156
+– generationenübergreifende Durchmischung (Raumplanung) 163
+
+48
+
+Kantonsverfassungen
+
+– generationenübergreifende Solidarität
+207
+Genf international 1063, 146, 147
+Gerechtigkeit 1, 1163
+Gerichte
+– Allgemeines 116
+– Aufsicht 125–127
+– Verfahrensgarantien 40
+Gesetze
+– Dringlichkeitsklausel 70, 79
+– Gesetzgebungsprozess 91, 109
+– Gegenvorschlag s. Gegenvorschlag
+– Legislatur s. Legislatur
+– Referendum, Initiative s. Referendum,
+Initiative
+Gesundheit 39, 171–177, 207
+Gewalt (öffentliche) 184
+Gewalten
+– Gesetzgebung (Legislative) 80 ff.
+– Vollziehende Gewalt (Exekutive) 101 ff.
+– Richterliche Gewalt (Judikative) 116 ff.
+– Gewaltentrennung s. Gewaltentrennung
+Gewaltentrennung
+– Aufsicht s. Aufsicht
+– Grundsatz 2
+– Unvereinbarkeiten s. dort
+Gewerbefreiheit 35
+Glaubens- und Gewissensfreiheit 25
+Gleichheit
+– Gleichheit vor dem Gesetz 15
+– Gleichheit zwischen Mann und Frau 15
+– Besteuerung 155
+– Vertretung von Frauen und Männern 50
+Grosser Rat
+– Allgemeines 80–100
+– Aufsicht s. Aufsicht
+– Immunität und Unabhängigkeit 84, 85
+– Unvereinbarkeiten 83
+– Wahl und Organisation 52, 81, 82, 86–90
+– Zuständigkeiten 60, 61, 64, 67, 70, 72,
+91–100, 106, 107, 111, 113, 115, 121–
+123, 130, 156, 169, 219
+Grundrechte s. Rechte
+Guter Glaube 9, 17, 26
+Haftung s. Staat/Staatshaftung
+Haushaltsführung 152
+Heirat (Recht auf) 22
+Hunde, gefährliche 177
+Immunität 85, 95
+Industrielle Betriebe 168
+Information 11, 16, 26, 28, 114, 188, 220
+
+131.234
+
+Genf
+
+Infrastrukturen 181, 192, 192A
+Initiative
+– interkommunale - 136
+– kantonale - 45–48, 56–64
+– kommunale - 45–48, 71–76
+Integration 39, 209, 210, 212
+Jagd 162
+Jugend 207
+Kanton
+– Auswärtige Beziehungen s. dort
+– Beziehung zum Bund s. Eidgenossenschaft
+– Bürger s. Bürger
+– Gebiet 4
+– Gewaltenteilung 2
+– Grundsätze 1, 2, 8–13
+– Kantonsverfassung s. Verfassung
+– Souveränität 1
+– und Religion 3
+– Wappen und Devise 7
+– Ziele 8
+Kantonalbank 98, 189
+Kind 23, 200, 204, 207
+Kirche s. Religion
+Klima 158
+Kommissionen 90
+Konflikte
+– Arbeitskonflikte 36
+– Kompetenzkonflikte 124
+– Konfliktsituationen 184
+Konkordate s. Verträge
+Konsumentenschutz 188
+Kontrolle
+– externe 128, 222, 223
+– interne 221, 223
+Kultur 164, 207, 216, 217
+Kulturelles Erbe 217
+Kunst 29, 216
+Landschaft 157, 160
+Landwirtschaft 187
+Leben
+– Privat- und Familienleben 21, 50
+– Recht auf einen angemessenen Lebensstandard 39
+– Recht auf - 18
+Legislatur
+– Dauer 52, 81, 102, 122, 129, 140, 141
+– Planung 107
+Liegenschaften, Veräusserung 98
+
+Magistratspersonen der richterlichen
+Gewalt 52, 117, 122, 123, 125
+Majorzwahlverfahren 52, 55, 102, 122,
+129, 141
+Medizin 171–175
+Mediation
+– Allgemeines 36, 120
+– Ombudsstelle 115
+Medien 27, 28, 220
+Meinung
+– Abweichende Meinungen 119
+– freie Meinungsbildung 44
+– Meinungsfreiheit 26
+Menschenwürde 14
+Mitwirkung 134, 144, 145, 210
+Mobilität 190–192A
+Militär 112
+Mutterschaftsversicherung 205
+Nachhaltigkeit 10, 145, 157, 165
+Natur 160
+Notstand 113
+Öffentliche Ordnung 112, 183
+Öffentliches Interesse 9, 43
+Öffentlichkeit 11, 118, 1282, 1525
+Ökologie 161
+Parlament s. Grosser Rat
+Parteien, politische 51, 110
+Partnerschaft, eingetragene 22
+Partnerschaften 144, 192, 203, 211
+Passivrauchen 176
+Petition 33
+Planung 134, 135, 152, 171
+Polizei 112
+Präsidium
+– Grosser Rat 87
+– Staatsrat 105, 106, 114
+Presse s. Medien
+Privatsphäre (Schutz) 21
+Proporzwahlverfahren 54, 81, 140
+Quorum 54
+Raumplanung 163–166
+Berichte 107, 109, 121, 128, 130, 221
+Rechnung s. Budget
+Rechnungshof 128 à 131, 222
 
 49
 
 131.234
 
-Kantonsverfassungen
-
-4. Kapitel: Kantonales Referendum
-Obligatorisches Referendum ....................................................... Art. 65
-Referendum für finanzielle Sanierungsmassnahmen................... Art. 66
-Fakultatives Referendum ............................................................. Art. 67
-Frist .............................................................................................. Art. 68
-Budget .......................................................................................... Art. 69
-Dringlichkeitsklausel ................................................................... Art. 70
-
-5. Kapitel: Kommunale Volksinitiative
-Grundsätze ................................................................................... Art. 71
-Prüfung der Gültigkeit ................................................................. Art. 72
-Stellungnahme ............................................................................. Art. 73
-Verfahren und Fristen .................................................................. Art. 74
-Volksabstimmung ........................................................................ Art. 75
-Konkretisierung ........................................................................... Art. 76
-
-6. Kapitel: Gemeindereferendum
-Beschlüsse der Gemeinderäte ...................................................... Art. 77
-Budget .......................................................................................... Art. 78
-Dringlichkeitsklausel ................................................................... Art. 79
-
-4. Titel: Behörden
-1. Kapitel: Grosser Rat
-1. Abschnitt: Grundsatz
-Gesetzgebende Gewalt................................................................. Art. 80
-
-2. Abschnitt: Zusammensetzung
-Wahl ............................................................................................. Art. 81
-Stellvertretung.............................................................................. Art. 82
-Unvereinbarkeit ........................................................................... Art. 83
-Unabhängigkeit ............................................................................ Art. 84
-Immunität ..................................................................................... Art. 85
-
-3. Abschnitt: Organisation
-Sitzungen ..................................................................................... Art. 86
-Büro ............................................................................................. Art. 87
-Sekretariat .................................................................................... Art. 88
-Beziehung zur Verwaltung .......................................................... Art. 89
-Kommissionen ............................................................................. Art. 90
+Rechte
+– politische Rechte 44–79
+– Referendum, Initiative s. Referendum,
+Initiative
+– Stimm und Wahlrecht 44, 45
+– Wählbarkeit s. Wählbarkeit
+– Grundrechte
+– Einschränkungen 43
+– Garantie 8
+– Inhalt 14–40
+– Überprüfung 42
+– Verwirklichung 41
+– Diskriminierungsverbot 152
+– Eigentumsgarantie 34
+– Folterverbot 182
+– Glaubens- und Gewissensfreiheit 25
+– Informationsrecht 28
+– Koalitionsfreiheit 36
+– Kunstfreiheit 29
+– Leben und auf Unversehrtheit 18
+– Medienfreiheit 27
+– Meinungsfreiheit 26
+– Menschenwürde 14
+– Non-refoulement 183
+– Persönliche Freiheit 20
+– Petitionsrecht 33
+– Recht auf eine gesunde Umwelt 19
+– Recht auf einen angemessenen Lebensstandard 39
+– Recht auf Wohnung 38
+– Rechte der Behinderten 16
+– Rechte des Kindes 23
+– Rechtliches Gehör 23, 402
+– Rechtsgleichheit s. Gleichheit
+– Schutz der Daten und des Fernmeldeverkehrs 21
+– Schutz der Privatsphäre 21
+– Schutz von Ehe, Familie und anderen
+Lebensformen 22
+– Streikrecht 37
+– Unverletzlichkeit der Wohnung 21
+– Vereinigungsfreiheit 31
+– Verfahrensgarantien 40
+– Versammlungs- und Kundgebungsfreiheit 32
+– Willkürverbot und Schutz von Treu
+und Glauben 17
+– Wirtschaftsfreiheit 35
+– Wissenschaftsfreiheit 30
+– verfassungsmässige Rechte
+– Berufswahlfreiheit 35
+– Gewaltentrennung s. dort
+– Öffentlichkeit s. Öffentlichkeit
+– Tagesbetreuung 200
+– Verbot von Ausnahmegerichten 1162
+– Wahl des Verkehrsmittels 190
+Rechtspflege (unentgeltliche) 40
+Rechtsstaat 1
 
 50
 
-131.234
+Kantonsverfassungen
+
+Referendum
+– interkommunales - 136
+– kantonales - 45–48, 65–70
+– kommunales - 45–48, 77–79
+Reglement 79, 109
+Regierung s. Staatsrat
+Religion
+– Glaubens- und Gewissensfreiheit 25
+– Kirchengebäude 218
+– Weltlicher Stand 3, 193
+Republik s. Kanton
+Ressourcen
+– des Staats 154
+– natürliche - 8, 157
+Revision
+– der Kantonsverfassung s. Verfassung
+– der Staatsrechnung 222
+Richter s. Magistratspersonen der richterlichen Gewalt
+Schule s. Bildung
+Seequerung 192A
+Service public 28, 150
+Sicherheit 8, 20, 44, 112, 183, 184, 190
+Sitzungen 86, 114
+Solidarität 1, 146, 206
+Souveränität 2
+Sozialer Zusammenhalt und Friede 8,
+205–211
+Sozialhilfe 213
+Sozialwesen 212–215
+Sport 164, 207, 219
+Sprache 5, 16
+Staat
+– Allgemeines
+– Aufgaben s. Aufgaben
+– Souveränität 1
+– staatliches Handeln 9–12
+– Budget, Finanzen s. Budget, Finanzen
+– Aufsicht durch den Staat s. Aufsicht
+– Behörden s. Behörden
+– Gewalten s. Gewalten
+– Staatshaftung 12
+– Steuern s. Steuern
+– Weltlicher Stand s. Religion
+Staatsanwaltschaft 116
+Staatskanzlei 114
+Staatsrat
+– Allgemeines 101–115
+– Allgemeines 101–115
 
 Genf
 
-4. Abschnitt: Zuständigkeiten
-Parlamentarisches Verfahren ........................................................Art. 91
-Auswärtige Beziehungen ..............................................................Art. 92
-Interkantonale Verträge ................................................................Art. 93
-Oberaufsicht .................................................................................Art. 94
-Strafverfolgung .............................................................................Art. 95
-Finanzen .......................................................................................Art. 96
-Budgetbeschluss ...........................................................................Art. 97
-Veräusserung von Liegenschaften ................................................Art. 98
-Begnadigung .................................................................................Art. 99
-Amnestie .....................................................................................Art. 100
+– Immunität und Unabhängigkeit 84, 95,
+104
+– Legislaturplanung 107
+– Sitzung des Grossen Rats 86
+– Unvereinbarkeit 103
+– Zuständigkeiten 46, 92, 982, 101, 107–
+115, 137, 221
+Ständerat 52
+Steuern
+– Allgemeines 96, 154, 155
+– Referendum 66, 67, 69, 78
+Streikrecht 37
+Stromversorgung 168
+Subsidiarität 133
+Tagesbetreuung 200
+Todesstrafe 14
+Transparenz 51, 133, 148
+Übergangsbestimmungen 224 ff.
+Überprüfung 42, 93, 128, 151
+Umwelt
+– Allgemeines und Umweltschutz 157–162
+– öffentlicher Verkehr 190, 191
+– Recht auf eine gesunde Umwelt 19
+– Respekt 13, 166, 167, 187, 190, 191
+Unabhängigkeit 84, 104, 117
+Unternehmen 185
+Universität 196
+Unterricht 30, 174, 193 à 199, 207
+Unterschriften
+– Anzahl 56, 57, 67, 71, 77
+– Sammlung von 33, 47
+Unvereinbarkeiten 83, 103, 142
+Verantwortlichkeit
+– des Staats 12
+Verantwortung
+– finanzielle 143
+– individuelle 1, 9, 13
+Veräusserung von Liegenschaften 98
+Vereine 211
+Verfahren
+– Dringlichkeit 70, 79
+– Gesetzgebungsverfahren 91
+– Parlamentsverfahren 91, 109
+– Verfahrensgarantien 23, 40
+Verfassung
+– Initiative s. Initiative
+– Revision 56, 65, 91
+– Übergangsbestimmungen 224 ff.
+Verfassungsgerichtshof 124
+Verfassungsrat 237
 
-2. Kapitel: Staatsrat
-1. Abschnitt: Grundsatz
-Vollziehende Gewalt ..................................................................Art. 101
+131.234
 
-2. Abschnitt: Zusammensetzung
-Wahl ...........................................................................................Art. 102
-Unvereinbarkeit ..........................................................................Art. 103
-Unabhängigkeit...........................................................................Art. 104
+Verhältnismässigkeit 9, 43
+Verkehr
+– Freiheit der Wahl des Verkehrsmittels
+190
+– öffentlicher Verkehr 190, 191
+– Privatverkehr 190
+– Seequerung 192A
+Vermögen 153
+Vernehmlassung 11, 110
+Versammlungs- und Kundgebungsfreiheit 32
+Verträge (Interkantonale) 93, 110
+Vertretung von Frauen und Männern 50
+Verwaltung 89, 94, 106, 115, 128, 148, 221
+– Aufsicht s. Aufsicht
+– Beamte, Angestellte
+s. Beamte
+Volk
+– Souveränität 2
+– Volksbegehren s. Initiative
+Vollzug 1094
+Wählbarkeit 48
+Wahlen
+– Gemeinderat 53, 54, 140
+– Gemeindeexekutive 53, 55, 141
+– Grosser Rat 52, 54, 81
+– Rechnungshof 52, 55, 129
+– Richterliche Gewalt 52, 55, 122, 123
+– Staatsrat 52, 55, 102
+– Ständerat 52, 55
+– Stimm und Wahlrecht 44, 45
+Wappen 7
+Wasser 159, 168
+Weltlicher Stand s. Religion
+Wiedereingliederung 186, 214
+Willkür (Verbot) 17
+Wirtschaft 35, 185–189
+Wohnung / Wohnsitz
+– Pflege zu Hause 171, 208
+– Recht auf Wohnung 38
+– Unverletzlichkeit 21
+– Wohnsitznahmepflicht 52
+– Wohnung / Wohnungswesen 38, 67, 178
+à 182, 192, 207, 209
+Zensur Verbot 27
+Ziele
+– des Staats 2, 8
+– Sozialziele 149
+Zusammenarbeit
+– zwischen Behörden 2
+– unter Gemeinden 136
 
-3. Abschnitt: Organisation
-Kollegialität und Präsidium ........................................................Art. 105
-Departemente ..............................................................................Art. 106
-
-4. Abschnitt: Zuständigkeiten
-Legislaturplanung .......................................................................Art. 107
-Budget und Rechnungslegung ....................................................Art. 108
-Gesetzgebungsverfahren.............................................................Art. 109
-Vernehmlassung .........................................................................Art. 110
-Aussenpolitik ..............................................................................Art. 111
-Sicherheit ....................................................................................Art. 112
-Notstand ......................................................................................Art. 113
-Staatskanzlei ...............................................................................Art. 114
-Ombudsstelle ..............................................................................Art. 115
-
-3. Kapitel: Richterliche Gewalt
-1. Abschnitt: Grundsätze
-Organisation ...............................................................................Art. 116
-Unabhängigkeit...........................................................................Art. 117
-Öffentlichkeit ..............................................................................Art. 118
 51
 
 131.234
+– internationale - 146, 147
 
-Kantonsverfassungen
-
-Abweichende Meinungen .......................................................... Art. 119
-Schlichtung ................................................................................ Art. 120
-Budget und Rechnungslegung ................................................... Art. 121
-
-2. Abschnitt: Wahl
-Grundsätze ................................................................................. Art. 122
-Arbeitsrichter ............................................................................. Art. 123
-
-3. Abschnitt: Verfassungsgerichtshof
-Zuständigkeiten.......................................................................... Art. 124
-
-4. Abschnitt: Aufsichtsrat der Gerichte
-Grundsätze ................................................................................. Art. 125
-Zusammensetzung ..................................................................... Art. 126
-Stellungnahme ........................................................................... Art. 127
-
-4. Kapitel: Rechnungshof
-Grundsätze ................................................................................. Art. 128
-Wahl ........................................................................................... Art. 129
-Budget und Rechnungslegung ................................................... Art. 130
-Amtsgeheimnis .......................................................................... Art. 131
-
-5. Titel: Territoriale Organisation und
-auswärtige Beziehungen
-1. Kapitel: Gemeinden
-1. Abschnitt: Allgemeine Bestimmungen
-Status.......................................................................................... Art. 132
-Aufgaben.................................................................................... Art. 133
-Mitwirkung ................................................................................ Art. 134
-Absprache .................................................................................. Art. 135
-Zusammenarbeit unter Gemeinden ............................................ Art. 136
-Aufsicht...................................................................................... Art. 137
-
-2. Abschnitt: Zusammenschluss, Aufteilung,
-Neueinteilung
-Grundsätze ................................................................................. Art. 138
-Verfahren ................................................................................... Art. 139
-
-3. Abschnitt: Behörden
-Gemeinderat ............................................................................... Art. 140
-Gemeindeexekutive ................................................................... Art. 141
-Unvereinbarkeit ......................................................................... Art. 142
 52
 
-131.234
-
-Genf
-
-4. Abschnitt: Finanzen
-Grundsätze ..................................................................................Art. 143
-
-2. Kapitel: Auswärtige Beziehungen
-Grundsätze ..................................................................................Art. 144
-Regionalpolitik ...........................................................................Art. 145
-Internationale Zusammenarbeit ..................................................Art. 146
-Empfang .....................................................................................Art. 147
-
-6. Titel: Öffentliche Aufgaben und Finanzen
-1. Kapitel: Allgemeine Bestimmungen
-Grundsätze ..................................................................................Art. 148
-Sozialziele...................................................................................Art. 149
-Service public .............................................................................Art. 150
-Überprüfung ...............................................................................Art. 151
-
-2. Kapitel: Öffentliche Finanzen
-Grundsätze ..................................................................................Art. 152
-Öffentliches Vermögen ..............................................................Art. 153
-Mittelbeschaffung .......................................................................Art. 154
-Steuern ........................................................................................Art. 155
-Schuldenbremse ..........................................................................Art. 156
-
-3. Kapitel: Öffentliche Aufgaben
-1. Abschnitt: Umwelt
-Grundsätze ..................................................................................Art. 157
-Klima ..........................................................................................Art. 158
-Wasser ........................................................................................Art. 159
-Natur- und Heimatschutz ............................................................Art. 160
-Industrieökologie ........................................................................Art. 161
-Jagd .............................................................................................Art. 162
-
-2. Abschnitt: Raumplanung
-Grundsätze ..................................................................................Art. 163
-Naherholungsräume ....................................................................Art. 164
-Nachhaltige Quartiere .................................................................Art. 165
-Uferzugang .................................................................................Art. 166
-
-3. Abschnitt: Energie
-Grundsätze ..................................................................................Art. 167
-Industrielle Betriebe ...................................................................Art. 168
-53
-
-131.234
-
 Kantonsverfassungen
-
-Kernenergie................................................................................ Art. 169
-Untergrund und Erdwärme ........................................................ Art. 170
-
-4. Abschnitt: Gesundheit
-Grundsätze ................................................................................. Art. 171
-Förderung der Gesundheit ......................................................... Art. 172
-Gesundheitsberufe ..................................................................... Art. 173
-Öffentliche medizinische Einrichtungen ................................... Art. 174
-Wahlfreiheit ............................................................................... Art. 175
-Schutz vor Passivrauchen .......................................................... Art. 176
-Gefährliche Hunde ..................................................................... Art. 177
-
-5. Abschnitt: Wohnungswesen
-Grundsätze ................................................................................. Art. 178
-Wohnungsbau ............................................................................ Art. 179
-Zugang zu Wohneigentum ......................................................... Art. 180
-Unterstützung der Gemeinden ................................................... Art. 181
-Weitere Massnahmen................................................................. Art. 182
-
-6. Abschnitt: Sicherheit
-Grundsatz ................................................................................... Art. 183
-Öffentliche Gewalt..................................................................... Art. 184
-
-7. Abschnitt: Wirtschaft
-Grundsätze ................................................................................. Art. 185
-Beschäftigung ............................................................................ Art. 186
-Landwirtschaft ........................................................................... Art. 187
-Konsumentenschutz ................................................................... Art. 188
-Kantonalbank ............................................................................. Art. 189
-
-8. Abschnitt: Mobilität
-Grundsätze ................................................................................. Art. 190
-Öffentlicher Verkehr .................................................................. Art. 191
-Infrastruktur ............................................................................... Art. 192
-
-9. Abschnitt: Lehre und Forschung
-Grundsätze ................................................................................. Art. 193
-Obligatorische Bildung .............................................................. Art. 194
-Zugang zu Bildung .................................................................... Art. 195
-Hochschulunterricht ................................................................... Art. 196
-Forschung .................................................................................. Art. 197
-
-54
-
-131.234
-
-Genf
-
-Weiterbildung .............................................................................Art. 198
-Privatunterricht ...........................................................................Art. 199
-
-10. Abschnitt: Betreuung im Vorschulalter und
-schulergänzende Betreuung
-Betreuung im Vorschulalter .......................................................Art. 200
-Organisation ...............................................................................Art. 201
-Finanzierung ...............................................................................Art. 202
-Partnerschaft ...............................................................................Art. 203
-Schulergänzende Betreuung .......................................................Art. 204
-
-11. Abschnitt: Gesellschaftlicher Zusammenhalt
-Familie ........................................................................................Art. 205
-Solidarität zwischen den Generationen ......................................Art. 206
-Jugend .........................................................................................Art. 207
-Ältere Personen ..........................................................................Art. 208
-Behinderte...................................................................................Art. 209
-Ausländische Bevölkerung .........................................................Art. 210
-Vereine und Freiwilligenarbeit ...................................................Art. 211
-
-12. Abschnitt: Sozialwesen
-Grundsätze ..................................................................................Art. 212
-Sozialhilfe ...................................................................................Art. 213
-Hospice général ..........................................................................Art. 214
-Finanzierung ...............................................................................Art. 215
-
-13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
-Kunst und Kultur ........................................................................Art. 216
-Kulturelles Erbe ..........................................................................Art. 217
-Kirchengebäude ..........................................................................Art. 218
-Freizeit und Sport .......................................................................Art. 219
-Information .................................................................................Art. 220
-
-4. Kapitel: Aufsichtsorgane
-Interne Kontrolle und Revision ..................................................Art. 221
-Externe Kontrolle und Revision .................................................Art. 222
-Amtsgeheimnis ...........................................................................Art. 223
-
-6. Titel: Schluss- und Übergangsbestimmungen
-1. Kapitel: Allgemeine Bestimmungen
-Inkrafttreten ................................................................................Art. 224
-Aufhebung bisherigen Rechts.....................................................Art. 225
-55
-
-131.234
-
-Kantonsverfassungen
-
-Ausführungsgesetzgebung ......................................................... Art. 226
-Behörden .................................................................................... Art. 227
-
-2. Kapitel: Besondere Bestimmungen
-Übergangsbestimmung zu Art. 48 Abs. 4
-(Stimmberechtigung) ................................................................. Art. 228
-Übergangsbestimmung zu Art. 56–64 und 71–76
-(Volksinitiativen) ....................................................................... Art. 229
-Übergangsbestimmung zu Art. 65–70 und 77–79
-(Referenden) .............................................................................. Art. 230
-Übergangsbestimmung zu Art. 56 Abs. 1, 57 Abs. 1, 67
-Abs. 1, 71 Abs. 1 und 77 Abs. 1 ................................................ Art. 231
-Übergangsbestimmung zu Art. 81 Abs. 2 und 102 Abs. 2
-(Zeitpunkt der kantonalen Wahlen) ........................................... Art. 232
-Übergangsbestimmung zu Art. 82
-(Stellvertretung) ......................................................................... Art. 233
-Übergangsbestimmung zu Art. 126
-(Ernennung des Aufsichtsrats der Gerichte) .............................. Art. 234
-Übergangsbestimmung zu Art. 138 und 139
-(Zusammenschluss von Gemeinden) ......................................... Art. 235
-Übergangsbestimmung zu Art. 200–203
-(Betreuung im Vorschulalter) .................................................... Art. 236
-Öffentlichkeit der Verhandlungen des Verfassungsrats ............ Art. 237
-
-56
