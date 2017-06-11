@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Costituzione del Cantone di Basilea Città, del 23 marzo 2005"
 lang: "it"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160927-it-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20170612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20170612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Basilea Città
-del 23 marzo 2005 (Stato 27 settembre 2016)2
+del 23 marzo 2005 (Stato 12 giugno 2017)2
 
 Conscio della sua responsabilità verso il creato e consapevole dei limiti del potere
 dell’essere umano, il Popolo del Cantone di Basilea Città si è dato la presente
@@ -1239,23 +1239,22 @@ membro di un’autorità giudiziaria e estenderla a persone che non hanno diritt
 § 71
 Incompatibilità
 
-1 Le funzioni di membro del Gran Consiglio o del Consiglio di Stato,
+1 I membri del Gran Consiglio e del Consiglio di Stato, il cancelliere
 
-di cancelliere dello Stato, di difensore civico, di giudice in qualsivoglia
-18
+dello Stato, il difensore civico, i giudici in qualsivoglia autorità giudi18
 
 131.222.1
 
 Basilea Città
 
-autorità giudiziaria, di cancelliere del Tribunale d’appello, di procuratore pubblico e di commissario della polizia giudiziaria presso il Pubblico ministero sono incompatibili.
+ziaria, i presidenti e i membri di qualsivoglia autorità di conciliazione,
+il cancelliere del Tribunale d’appello e il procuratore pubblico non
+possono far parte di un’altra di queste autorità.9
 2 I quadri superiori dell’amministrazione e i collaboratori personali del
 
-Consiglio di Stato o dei consiglieri di Stato, se partecipano regolarmente e in modo determinante alla preparazione dei decreti e delle
-decisioni del Consiglio di Stato, non possono far parte del Gran Consiglio.
-3 La legge disciplina i particolari. Per altre autorità, può stabilire ulte-
-
-riori incompatibilità.
+Consiglio di Stato o dei consiglieri di Stato, se partecipano regolarmente in modo determinante alla preparazione dei decreti e delle
+decisioni del Consiglio di Stato, non possono far parte del Gran Consiglio. La disposizione vale anche per il capo dell’amministrazione del
+Tribunale d’appello.10
 3 La legge disciplina i particolari. Per altre autorità, può stabilire ulte-
 
 riori incompatibilità.
@@ -1297,10 +1296,14 @@ interessi pubblici o privati preponderanti non vi si oppongano.
 3 La legge disciplina i particolari, fermo restando il carattere confiden-
 
 ziale dei dati fiscali.
-§ 76
-Lingua ufficiale
 
-1 La lingua ufficiale è il tedesco.
+9
+10
+
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° feb. 2017. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
+Accettato nella votazione popolare del 15 nov. 2015, in vigore dal 1° feb. 2017. Garanzia
+dell’AF del 27 set. 2016 (FF 2016 7115 art. 1 3273).
 
 19
 
@@ -1308,6 +1311,10 @@ Lingua ufficiale
 
 Costituzioni cantonali
 
+§ 76
+Lingua ufficiale
+
+1 La lingua ufficiale è il tedesco.
 2 Le autorità e i servizi dell’amministrazione sono autorizzati a corri-
 
 spondere anche in altre lingue.
@@ -1486,7 +1493,7 @@ Elezioni
 1 Su
 
 proposta della sua commissione, il Gran Consiglio elegge il
-difensore civico e i giudici, sempre che la legge non preveda altrimenti.9
+difensore civico e i giudici, sempre che la legge non preveda altrimenti.11
 
 2 La legge può affidare al Gran Consiglio ulteriori competenze eletto-
 
@@ -1505,8 +1512,8 @@ li, del difensore civico e delle aziende amministrative autonome.
 § 91
 Altri compiti
 
-9
-10
+11
+12
 
 22
 
@@ -1514,7 +1521,7 @@ Altri compiti
 
 a.
 
-esercita i diritti di partecipazione conferiti ai Cantoni dalla Costituzione federale10; sono eccettuate le risposte alle procedure
+esercita i diritti di partecipazione conferiti ai Cantoni dalla Costituzione federale12; sono eccettuate le risposte alle procedure
 di consultazione indette dalle autorità federali;
 
 b.
@@ -1542,7 +1549,7 @@ e.
 decide circa le rettifiche dei confini del territorio cantonale e
 urbano;
 
-f.11 ...
+f.13 ...
 g.
 
 decide circa la validità delle iniziative popolari o deferisce direttamente la questione al Tribunale d’appello;
@@ -1577,8 +1584,9 @@ Mandati al
 Consiglio di
 Stato
 
-Il Gran Consiglio può conferire mandati al Consiglio di Stato. Se l’oggetto del mandato rientra nelle sue competenze esclusive, il Consiglio
-di Stato esamina il mandato e ne rende conto al Gran Consiglio.
+Il Gran Consiglio può conferire mandati al Consiglio di Stato. La legge
+disciplina i dettagli e in particolare disciplina gli strumenti con i quali
+il Gran Consiglio può esercitare il suo influsso negli ambiti di competenza del Consiglio di Stato.14
 § 94
 
 Presidenza
@@ -1591,15 +1599,14 @@ Commissioni
 
 § 95
 preparare le deliberazioni.
-2 Per adempiere i loro compiti, le commissioni hanno il diritto di farsi
 
-dare informazioni, di consultare i documenti e di condurre inchieste
-nei limiti fissati dalla legge.
-
-11
+13
+14
 
 Abrogata in votazione popolare il 27 nov. 2011, con effetto dal 1° lug. 2012. Garanzia
 dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
+Accettata in votazione popolare il 28 feb. 2016, in vigore dal 29 feb. 2016. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 1 1307).
 
 23
 
@@ -1607,6 +1614,10 @@ dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
 
 Costituzioni cantonali
 
+2 Per adempiere i loro compiti, le commissioni hanno il diritto di farsi
+
+dare informazioni, di consultare i documenti e di condurre inchieste
+nei limiti fissati dalla legge.
 § 96
 Pubblicità dei
 dibattiti
@@ -1642,7 +1653,7 @@ Organizzazione e 1 L’organizzazione e la procedura interna del Gran Consiglio,
 procedura
 
 suoi rapporti con il Consiglio di Stato, con i tribunali e con il difensore
-civico sono disciplinati dalla legge.12
+civico sono disciplinati dalla legge.15
 
 2 Il Gran Consiglio può emanare mediante decreto disposizioni di ese-
 
@@ -1661,7 +1672,7 @@ Gran Consiglio e presentargli proposte.
 Consiglio a titolo consultivo. Hanno il diritto di presentare proposte in
 merito a qualsiasi punto all’ordine del giorno.
 
-12
+15
 
 24
 
@@ -1827,7 +1838,7 @@ c.
 
 procede alle nomine che non siano di competenza di altri organi;
 
-d.13 conferisce la cittadinanza;
+d.16 conferisce la cittadinanza;
 e.
 
 presenta al Gran Consiglio un rendiconto annuale su tutti i settori dell’amministrazione cantonale;
@@ -1855,7 +1866,7 @@ Governo e alle direzioni dei dipartimenti.
 
 tonale.
 
-13
+16
 
 Accettata in votazione popolare il 27 nov. 2011, in vigore dal 1° lug. 2012. Garanzia
 dell’AF del 3 mar. 2016 (FF 2016 1975 art. 5, 2015 6231).
@@ -1896,7 +1907,7 @@ tamente per la giurisdizione penale minorile.
 
 nistrativo anche alle autorità amministrative cantonali o comunali. È
 fatto salvo il riesame in sede giudiziaria.
-§ 11514
+§ 11517
 Giurisdizione
 amministrativa
 
@@ -1908,8 +1919,8 @@ d’appello.
 Giurisdizione
 costituzionale
 
-14
-15
+17
+18
 
 28
 
@@ -1918,7 +1929,7 @@ costituzionale
 a.
 
 i ricorsi per violazione dei diritti costituzionali garantiti dalla
-Costituzione federale15 o dalla Costituzione cantonale, quando
+Costituzione federale18 o dalla Costituzione cantonale, quando
 non vi siano altri rimedi giuridici per farli valere;
 
 b.
@@ -1984,7 +1995,7 @@ nate competenze giurisdizionali a tribunali regionali.
 4 Il
 
 Tribunale d’appello esercita la vigilanza su tutti i tribunali di
-istanza inferiore.16
+istanza inferiore.19
 
 5 I tribunali fanno annualmente rapporto al Gran Consiglio.
 
@@ -2000,7 +2011,7 @@ Finanze e
 pianificazione
 finanziaria
 
-16
+19
 
 1 Le finanze del Cantone e dei Comuni devono essere gestite in modo
 
@@ -2434,7 +2445,7 @@ cantonale del
 
 1 La durata del mandato in corso dei presidenti dei tribunali, dei loro
 
-§ 15017
+§ 15020
 supplenti e dei giudici nominati secondo il diritto vigente è prorogata
 fino all’inizio del mandato dei presidenti dei tribunali e dei giudici da
 nominare secondo il nuovo diritto.
@@ -2444,7 +2455,7 @@ delle assicurazioni sociali è prorogata fino all’inizio del mandato dei
 giudici del Tribunale delle assicurazioni sociali da nominare secondo il
 nuovo diritto.
 
-17
+20
 
 36
 
@@ -2667,6 +2678,7 @@ Cittadinanza 39 ss
 – esercizio del diritto di voto 42
 – promozione del conferimento della
 39
+Collaboratori personali 71
 Commissione (i)
 – commissioni di ricorso 115
 – del Gran Consiglio 95
@@ -2685,13 +2697,13 @@ Tribunale
 85
 – proposta della 89
 – quorum delle 98
-Compiti 15 ss
-– adempimento statale dei suoi 15
 
 131.222.1
 
 Basilea Città
 
+Compiti 15 ss
+– adempimento statale dei suoi 15
 – alta vigilanza del Gran Consiglio
 90
 – altri compiti del Gran Consiglio 91
@@ -2747,9 +2759,9 @@ comunale 64
 – convocazione di seduta straordinaria del Gran Consiglio 97
 – costituzione di
 – consorzi 67
+
 – istituti intercomunali 67
 – diritto ad almeno un seggio 46
-
 – divisione del 58
 – esercizio del diritto di voto 42
 – esistenza del 58
@@ -2805,8 +2817,6 @@ Comunità religiose 126 ss
 – giustizia nelle 131
 – istituti subordinati 129
 – organizzazione degli 129
-– leggibilità nelle 128
-– non riconoscimento delle 132
 
 39
 
@@ -2814,6 +2824,8 @@ Comunità religiose 126 ss
 
 Costituzioni cantonali
 
+– leggibilità nelle 128
+– non riconoscimento delle 132
 – oneri delle 130
 – prestazioni dello Stato 136
 – referendum facoltativo 52
@@ -2869,11 +2881,11 @@ base a
 – emanazione in via d’ordinanza da
 parte del 146
 – giurisdizione costituzionale 116
-– incombenze governative 104
-– incompatibilità 71
 
 40
 
+– incombenze governative 104
+– incompatibilità 71
 – per parentela 72
 – mandati al 93
 – partecipazione nel Cantone 66
@@ -2926,14 +2938,14 @@ Costituzione
 – esercizio dei diritti di partecipazione conferiti ai Cantoni dalla 91
 – garanzie procedurali 12
 – giurisdizione costituzionale 116
-Difensore civico 118 ss
-– durata del mandato del 73
-– elezioni del 89
 
 131.222.1
 
 Basilea Città
 
+Difensore civico 118 ss
+– durata del mandato del 73
+– elezioni del 89
 – incompatibilità 71
 – rapporti del Gran Consiglio con 99
 – rendiconti annuali del 90
@@ -2987,9 +2999,9 @@ Consiglio 89
 – procedura elettorale 46
 Garanzia/e
 – dei diritti fondamentali 11
+
 – dell’autonomia comunale 59
 – procedurali 12
-
 Gran Consiglio 80 ss
 – alta vigilanza da parte del 90
 – annuale rapporto delle autorità
@@ -3043,8 +3055,6 @@ giudiziarie al 117
 – seduta
 – ordinaria 97
 – straordinaria 97
-– stato di emergenza 109
-– statuto del 80
 
 41
 
@@ -3052,6 +3062,8 @@ giudiziarie al 117
 
 Costituzioni cantonali
 
+– stato di emergenza 109
+– statuto del 80
 – urgenza 84
 Imposta (e)
 – principi dell’imposizione 123
@@ -3069,6 +3081,7 @@ Imposta (e)
 61
 – sugli utili fondiari 61
 – risorse finanziarie del Cantone 121
+Incompabilità 72, 78
 Indennità
 – responsabilità per danni 78
 – riparazione morale 78
@@ -3102,13 +3115,13 @@ Interesse pubblico
 – compiti dei Comuni patriziali 64
 – limitazione dei diritti fondamentali
 13
+
+42
+
 – prestazioni dello Stato alle
 – Chiese 136
 – comunità religiose 136
 – principi dell’attività dello Stato 5
-
-42
-
 Legge/i
 – altri compiti del Consiglio di Stato
 110
@@ -3136,7 +3149,7 @@ Legge/i
 – sulle proposte di 92
 – decisioni finanziarie del Consiglio
 di Stato 107
-– difensore civico
+– difensore civico 118
 – diritti delle
 – Chiese riconosciute 130
 – comunità religiose riconosciute
@@ -3164,15 +3177,15 @@ sull’attività della autorità 75
 – iniziativa popolare 47, 49
 – limitazione dei diritti fondamentali
 13
-– organizzazione
-– dei Comuni 65
-– dei tribunali 117
-– partecipazione nel Cantone 66
 
 131.222.1
 
 Basilea Città
 
+– organizzazione
+– dei Comuni 65
+– dei tribunali 117
+– partecipazione nel Cantone 66
 – pianificazione globale del Consiglio di Stato 86
 – procedura dinanzi ai tribunali 117
 – quoziente elettorale 46
@@ -3223,9 +3236,9 @@ Ordine del giorno 100
 Ordine pubblico
 – stato di emergenza 109
 – tutela dell’ordine pubblico 110
+
 Organizzazione/i
 – attività legislativa del Gran Consiglio 83
-
 – decisioni del Gran Consiglio che
 non sottostanno a referendum 52
 – divisione dei poteri 69
@@ -3264,6 +3277,7 @@ Popolo
 – parziale della Costituzione 139
 – totale della Costituzione 138
 – voto del 49
+Procuratore pubblico 71
 Progetti
 – controprogetto 50, 51
 – d’interesse
@@ -3278,10 +3292,6 @@ Proposta generica
 – iniziativa popolare 47
 Proporzionale
 – elezione del Gran Consiglio 46
-Proprietà
-– tutela della 11
-Pubblicità
-– bilancio di previsione 119
 
 43
 
@@ -3289,8 +3299,13 @@ Pubblicità
 
 Costituzioni cantonali
 
+Proprietà
+– tutela della 11
+Pubblicità
+– bilancio di previsione 119
 – conto di Stato 119
 – dei dibattiti 96
+Quadri superiori 71
 Referendum 51 ss
 – decisioni del Gran Consiglio che
 non sottostanno a referendum 52
@@ -3341,13 +3356,13 @@ professionali 21
 – statale delle 18
 – insegnamento religioso nelle 130
 – vigilanza sulle scuole non statali 20
+
+44
+
 Sede
 – giurisdizione penale 114
 Sesso
 – divieto di qualsivoglia discriminazione 8
-
-44
-
 Sistema
 – perequazione finanziaria 63
 – sistema
@@ -3400,17 +3415,17 @@ Stato
 popolazione 26
 – protezione
 – dell’ambiente 33
+
+131.222.1
+
+Basilea Città
+
 – della famiglia 25
 – di analoghe comunità di vita 25
 – sicurezza pubblica 24
 – sport 36
 – Stato
 – di diritto democratico 1
-
-131.222.1
-
-Basilea Città
-
 – liberale 1
 – membro della Confederazione
 Svizzera 2
@@ -3459,10 +3474,10 @@ Tribunale
 – civile 44
 – d’appello 44
 – delle assicurazioni sociali 44
+
 – penale 44
 – dei presidenti dei 44
 – presidenti supplenti dei 44
-
 – garanzie procedurali 12
 – giurisdizione
 – amministrativa 115

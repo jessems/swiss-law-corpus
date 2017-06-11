@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Constitution du canton de Bâle-Ville, du 23 mars 2005"
 lang: "fr"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160927-fr-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20170612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20170612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Bâle-Ville
-du 23 mars 2005 (Etat le 27 septembre 2016)2
+du 23 mars 2005 (Etat le 12 juin 2017)2
 
 Conscient de sa responsabilité envers la Création et des limites du pouvoir de l’être
 humain,
@@ -1287,14 +1287,14 @@ Incompatibilités
 
 1 Les fonctions de membre du Grand Conseil et du Conseil d’Etat, de
 
-chancelier d’Etat, de médiateur, de juge de toutes les autorités judiciaires, de greffier à la Cour d’appel, de procureur et de commissaire
-de la police judiciaire affecté au Ministère public sont incompatibles.
+chancelier d’Etat, de médiateur, de juge de toutes les autorités judiciaires, de président et de membre de toutes les autorités de conciliation, de greffier à la Cour d’appel et de procureur sont incompatibles.9
 2 Les cadres supérieurs de l’administration et les collaborateurs per-
 
 sonnels des conseillers d’Etat ou du Conseil d’Etat dans son ensemble
 qui participent de manière régulière et déterminante à la préparation et
 à la prise des décisions du Conseil d’Etat ne peuvent pas être membres
-du Grand Conseil.
+du Grand Conseil. L’interdiction s’applique aussi au responsable
+administratif de la Cour d’appel.10
 3 La loi règle les détails. Elle peut prévoir d’autres incompatibilités.
 
 § 72
@@ -1324,6 +1324,20 @@ concerne directement et personnellement.
 2 La récusation est obligatoire lors de la prise de décision, de la prépa-
 
 ration du dossier et de la délibération.
+9
+10
+
+Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er fév. 2017.
+Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er fév. 2017.
+Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+
+19
+
+131.222.1
+
+Constitutions cantonales
+
 § 75
 Information et
 accès aux
@@ -1333,12 +1347,6 @@ documents
 2 Le public a le droit de consulter les documents officiels, à moins que
 
 des intérêts publics ou privés prépondérants ne s’y opposent.
-19
-
-131.222.1
-
-Constitutions cantonales
-
 3 La loi règle les détails et garantit la confidentialité des données
 
 fiscales.
@@ -1384,6 +1392,12 @@ pour les propos qu’elles y tiennent.
 
 moins lever cette immunité s’il y a abus manifeste.
 
+20
+
+Bâle–Ville
+
+131.222.1
+
 2. Grand Conseil
 § 80
 Statut et
@@ -1394,13 +1408,7 @@ composition
 lance suprême du canton.
 2 Il se compose de 100 députés.
 
-20
-
-Bâle–Ville
-
-131.222.1
 § 81
-
 Indépendance
 
 1 Les députés au Grand Conseil délibèrent et votent sans instructions.
@@ -1457,6 +1465,13 @@ majorité de deux tiers des votants.
 2 Les lois et arrêtés urgents sont aussi sujets au référendum. Si le
 
 référendum est demandé, ils deviennent caducs si:
+
+21
+
+131.222.1
+
+Constitutions cantonales
+
 a.
 
 le vote sur la demande de référendum n’a pas eu lieu dans
@@ -1472,13 +1487,6 @@ Conventions
 1 Le Grand Conseil approuve les conventions portant sur des objets
 
 relevant de sa compétence.
-
-21
-
-131.222.1
-
-Constitutions cantonales
-
 2 Lors de la préparation de conventions internationales et intercanto-
 
 nales importantes soumises à son approbation, il peut conseiller le
@@ -1529,7 +1537,18 @@ Elections
 
 1 Sur proposition de sa commission, le Grand Conseil élit le médiateur
 
-et les juges, pour autant que la loi n’en dispose pas autrement.9
+et les juges, pour autant que la loi n’en dispose pas autrement.11
+
+11
+
+22
+
+Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015.
+Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+
+Bâle–Ville
+
+131.222.1
 2 La loi peut conférer au Grand Conseil d’autres compétences électo-
 
 rales.
@@ -1540,17 +1559,6 @@ Surveillance
 
 sur l’administration, sur les autorités judiciaires et sur les autres personnes investies de tâches publiques, dans la mesure où leurs tâches
 relèvent de la compétence de l’Etat.
-
-9
-
-22
-
-Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 30 déc. 2015.
-Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-
-Bâle–Ville
-
-131.222.1
 2 Il approuve les rapports annuels du Conseil d’Etat, des tribunaux, du
 
 médiateur et des services administratifs indépendants.
@@ -1562,7 +1570,7 @@ Autres tâches
 a.
 
 exerce les droits de participation conférés aux cantons par la
-Constitution fédérale10; sont exceptées les réponses aux procédures de consultation organisées par des autorités fédérales;
+Constitution fédérale12; sont exceptées les réponses aux procédures de consultation organisées par des autorités fédérales;
 
 b.
 
@@ -1581,7 +1589,7 @@ e.
 
 décide des rectifications de frontières cantonales ou municipales;
 
-f.11 …
+f.13 …
 g.
 
 décide de la recevabilité des initiatives populaires ou soumet
@@ -1599,6 +1607,9 @@ taires.
 Examen
 préalable
 
+12
+13
+
 1 Le Grand Conseil décide des propositions et des projets de lois et
 
 d’arrêtés sur la base:
@@ -1610,19 +1621,6 @@ b.
 
 d’un rapport d’une commission du Grand Conseil.
 
-2 Il peut renoncer à l’examen préalable lorsqu’il prend des décisions
-
-concernant sa procédure ou son organisation ou qu’il lance un référendum cantonal en matière fédérale.
-§ 93
-Mandats au
-Conseil d’Etat
-
-10
-11
-
-Le Grand Conseil peut donner des mandats au Conseil d’Etat. Si
-l’objet du mandat relève de la compétence exclusive du Conseil
-
 RS 101
 Abrogée en votation populaire du 27 nov. 2011, avec effet au 1er juil. 2012.
 Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
@@ -1633,9 +1631,19 @@ Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
 
 Constitutions cantonales
 
-d’Etat, celui-ci doit examiner le mandat et rendre compte de son
-travail au Grand Conseil.
+2 Il peut renoncer à l’examen préalable lorsqu’il prend des décisions
+
+concernant sa procédure ou son organisation ou qu’il lance un référendum cantonal en matière fédérale.
+§ 93
+Mandats au
+Conseil d’Etat
+
+Le Grand Conseil peut confier des mandats au Conseil d’Etat. La loi
+règle les modalités et définit notamment les instruments à l’aide
+desquels le Grand Conseil peut exercer une influence sur les domaines
+relevant de la compétence du Conseil d’Etat.14
 § 94
+
 Présidence
 
 Les députés élisent parmi leurs membres le président du Grand Conseil et son suppléant pour une année.
@@ -1665,6 +1673,10 @@ Conseil
 2 Il siège aussi souvent que les affaires le requièrent.
 3 Il se réunit en séance extraordinaire
 
+14
+
+24
+
 a.
 
 lorsqu’un quart de ses membres, le Conseil d’Etat ou les deux
@@ -1678,7 +1690,15 @@ b.
 la collectivité publique ou afin de réunir des informations sur
 de telles questions.
 
+Accepté en votation populaire du 28 fév. 2016, en vigueur depuis le
+29 fév. 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art 1,
+1383).
+
+Bâle–Ville
+
+131.222.1
 § 98
+
 Quorum
 
 Le plénum du Grand Conseil et ses commissions délibèrent valablement lorsque la moitié des membres sont présents.
@@ -1687,21 +1707,10 @@ Le plénum du Grand Conseil et ses commissions délibèrent valablement lorsque 
 Organisation et
 règlement
 
-12
-
-24
-
 1 L’organisation et le règlement du Grand Conseil, ainsi que ses rap-
 
 ports avec le Conseil d’Etat, les tribunaux et le médiateur, sont régis
-par la loi.12
-
-Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016.
-Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-
-Bâle–Ville
-
-131.222.1
+par la loi.15
 2 Le Grand Conseil peut édicter des dispositions d’exécution concer-
 
 nant son organisation et son règlement par voie d’arrêté.
@@ -1745,6 +1754,18 @@ Collégialité
 2 La loi peut confier certaines tâches aux membres du Conseil d’Etat
 
 et aux départements dont elles relèvent.
+
+15
+
+Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016.
+Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+
+25
+
+131.222.1
+
+Constitutions cantonales
+
 § 104
 Obligations
 gouvernementales
@@ -1763,12 +1784,6 @@ b.
 
 en planifiant et en coordonnant les activités cantonales et
 communales;
-
-25
-
-131.222.1
-
-Constitutions cantonales
 
 c.
 
@@ -1816,6 +1831,12 @@ compte d’Etat à l’intention du Grand Conseil.
 2 Il a la compétence de décider des dépenses de façon autonome dans
 
 les limites définies par la loi.
+
+26
+
+Bâle–Ville
+
+131.222.1
 3 Il a la compétence de contracter des emprunts dans les limites défi-
 
 nies par le Grand Conseil.
@@ -1826,17 +1847,12 @@ où ses compétences ne sont pas restreintes par la loi.
 Direction de
 l’administration
 
-26
-
 1 Le
 
 Conseil d’Etat dirige l’administration cantonale. Il exerce sa
 surveillance sur les autres personnes investies de tâches publiques et
 sur l’accomplissement de celles-ci.
 
-Bâle–Ville
-
-131.222.1
 2 Il veille à ce que l’administration travaille dans le respect de la loi de
 
 façon efficace et en étant proche des citoyens. Il définit l’organisation
@@ -1875,7 +1891,7 @@ c.
 
 les élections, à moins que d’autres organes n’en soient chargés;
 
-d.13 l’octroi du droit de cité cantonal;
+d.16 l’octroi du droit de cité cantonal;
 e.
 
 la présentation au Grand Conseil d’un rapport annuel portant
@@ -1886,6 +1902,16 @@ f.
 la constatation des résultats des votations cantonales.
 
 2 La loi peut confier d’autres tâches au Conseil d’Etat.
+16
+
+Acceptée en votation populaire du 27 nov. 2011, en vigueur depuis le 1er juil. 2012.
+Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
+
+27
+
+131.222.1
+
+Constitutions cantonales
 
 § 111
 Administration
@@ -1901,17 +1927,6 @@ dernier doit s’acquitter aussi de tâches administratives.
 4 Le Conseil d’Etat règle les questions de suppléance du président du
 
 Gouvernement et des chefs de départements.
-13
-
-Acceptée en votation populaire du 27 nov. 2011, en vigueur depuis le 1er juil. 2012.
-Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 5, 2015 6959).
-
-27
-
-131.222.1
-
-Constitutions cantonales
-
 5 La loi peut créer des entités administratives indépendantes.
 6 Elle règle l’engagement du personnel de l’administration cantonale.
 
@@ -1941,7 +1956,7 @@ juridiction pénale, notamment de la juridiction pénale des mineurs.
 loi peut attribuer des compétences en matière de droit pénal
 administratif aux autorités administratives cantonales ou communales.
 Le contrôle judiciaire est réservé.
-§ 11514
+§ 11517
 
 Juridiction
 administrative
@@ -1953,17 +1968,22 @@ placement à des fins d’assistance et de la Cour d’appel.
 Juridiction
 constitutionnelle
 
-14
-15
+17
 
 28
 
 1 La Cour d’appel connaît, en tant que cour constitutionnelle:
 
+Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016.
+Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
+
+Bâle–Ville
+
+131.222.1
 a.
 
 des recours formés pour violation de droits constitutionnels
-garantis par la Constitution fédérale15 ou par la Constitution
+garantis par la Constitution fédérale18 ou par la Constitution
 cantonale, lorsqu’il n’existe pas d’autres voies de droit pour
 les faire valoir;
 
@@ -1977,13 +1997,6 @@ c.
 des recours formés pour cause de non-prise en compte par le
 Grand Conseil du contenu et de l’objectif d’une initiative conçue en termes généraux;
 
-Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016.
-Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
-RS 101
-
-Bâle–Ville
-
-131.222.1
 d.
 
 des litiges portant sur la protection de l’autonomie des communes.
@@ -2028,18 +2041,13 @@ garanties.
 3 Dans le cadre de conventions d’ordre régional, la loi peut confier
 
 certaines compétences juridictionnelles à des tribunaux régionaux.
-4 La Cour d’appel exerce sa surveillance sur les tribunaux inférieurs.16
+4 La Cour d’appel exerce sa surveillance sur les tribunaux inférieurs.19
 5 Les tribunaux présentent au Grand Conseil un rapport annuel.
 
-5. Médiateur
-§ 118
-Médiateur
+18
+19
 
-16
-
-La loi institue un médiateur cantonal indépendant. Il établit les faits et
-intervient en cas de conflits entre administrés et services administratifs.
-
+RS 101
 Accepté en votation populaire du 15 nov. 2015, en vigueur depuis le 1er juil. 2016.
 Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
 
@@ -2048,6 +2056,13 @@ Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687 art. 1, 3547).
 131.222.1
 
 Constitutions cantonales
+
+5. Médiateur
+§ 118
+Médiateur
+
+La loi institue un médiateur cantonal indépendant. Il établit les faits et
+intervient en cas de conflits entre administrés et services administratifs.
 
 VII. Régime financier
 § 119
@@ -2105,11 +2120,16 @@ les emprunts qu’il contracte et les prêts qu’il octroie.
 Impôts et autres
 contributions
 
+30
+
 1 L’Etat
 
 prélève des impôts directs sur les revenus des personnes
 physiques et des personnes morales.
 
+Bâle–Ville
+
+131.222.1
 2 La loi fixe les impôts que l’Etat prélève et les contributions que
 
 l’Etat, les corporations ou les établissements de droit public peuvent
@@ -2118,15 +2138,9 @@ prélever.
 Principes de
 l’imposition
 
-30
-
 1 Le régime fiscal est aménagé compte tenu des principes de l’univer-
 
 salité, de l’égalité et de la capacité économique.
-
-Bâle–Ville
-
-131.222.1
 2 Les impôts directs sont calculés de sorte qu’ils ménagent les per-
 
 sonnes économiquement faibles, qu’ils encouragent la prévoyance
@@ -2176,6 +2190,13 @@ Autonomie
 1 Les Eglises et communautés religieuses reconnues de droit public
 
 s’organisent de manière autonome.
+
+31
+
+131.222.1
+
+Constitutions cantonales
+
 2 Elles se donnent une constitution, qui doit, tout comme ses modifica-
 
 tions, être adoptée par la majorité de leurs membres ayant le droit de
@@ -2187,13 +2208,6 @@ droit cantonal s’y opposent.
 
 dure d’approbation de la constitution et du régime fiscal ainsi que la
 haute surveillance sur la gestion du patrimoine.
-
-31
-
-131.222.1
-
-Constitutions cantonales
-
 § 128
 Appartenance,
 droit de vote
@@ -2239,6 +2253,12 @@ du Conseil d’Etat.
 2 Elles peuvent astreindre leurs membres au paiement d’impôts. Les
 
 règlements fiscaux sont soumis à l’approbation du Conseil d’Etat.
+
+32
+
+Bâle–Ville
+
+131.222.1
 3 La loi règle leurs autres droits et obligations, notamment en ce qui
 
 concerne l’enseignement religieux dans les écoles ou l’aumônerie
@@ -2250,12 +2270,6 @@ Juridiction
 1 Les Eglises et communautés religieuses reconnues de droit public
 
 déterminent la procédure de règlement des litiges.
-
-32
-
-Bâle–Ville
-
-131.222.1
 2 Les décisions que les Eglises et communautés religieuses reconnues
 
 de droit public ont prises en dernière instance peuvent être contestées
@@ -2308,6 +2322,13 @@ soumis au référendum.
 4 Les droits et les obligations de l’Eglise ou de la communauté reli-
 
 gieuse reconnue sont fixés dans l’arrêté de reconnaissance.
+
+33
+
+131.222.1
+
+Constitutions cantonales
+
 § 134
 Retrait de la
 reconnaissance
@@ -2317,12 +2338,6 @@ Le Grand Conseil peut retirer sa reconnaissance à l’Eglise ou à la
 communauté religieuse selon la procédure prévue au § 133, al. 3, si les
 conditions de la reconnaissance ne sont plus remplies ou si l’Eglise ou
 la communauté ne remplit pas les obligations lui incombant.
-
-33
-
-131.222.1
-
-Constitutions cantonales
 
 3. Dispositions communes
 § 135
@@ -2374,20 +2389,20 @@ ou sur des dispositions intrinsèquement liées.
 
 soutient une initiative formulée en termes généraux demandant une
 révision partielle, il peut soumettre son arrêté au peuple.
-§ 140
-Protection de
-l’autonomie des
-communes
-
 34
-
-Toute modification d’une disposition de la section consacrée à
-l’autonomie des communes doit être acceptée par la majorité des
-votants et par trois dixièmes des personnes ayant le droit de vote.
 
 Bâle–Ville
 
 131.222.1
+§ 140
+
+Protection de
+l’autonomie des
+communes
+
+Toute modification d’une disposition de la section consacrée à
+l’autonomie des communes doit être acceptée par la majorité des
+votants et par trois dixièmes des personnes ayant le droit de vote.
 
 X. Dispositions transitoires
 § 141
@@ -2435,16 +2450,15 @@ durée de fonction prévue par l’ancien droit.
 
 Grand Conseil
 
-Les nouvelles dispositions de la présente Constitution relatives au
-nombre des députés au Grand Conseil et au quorum déploient leurs
-effets dès la nouvelle législature.
-
 35
 
 131.222.1
 
 Constitutions cantonales
 
+Les nouvelles dispositions de la présente Constitution relatives au
+nombre des députés au Grand Conseil et au quorum déploient leurs
+effets dès la nouvelle législature.
 § 146
 Incompatibilités, 1 Les nouvelles dispositions régissant les incompatibilités (§ 71, al. 2),
 incompatibilités
@@ -2485,14 +2499,14 @@ Arrêtés financiers (§ 88, al. 2)
 Les arrêtés financiers qui ont été décidés selon l’ancien droit sans
 mandat de prestations restent en vigueur même si ces dépenses doivent être assorties d’un mandat de prestations en vertu du nouveau
 droit.
-§ 15017
+§ 15020
 
 Modification de
 la constitution
 cantonale du
 3 juin 2015
 
-17
+20
 
 36
 

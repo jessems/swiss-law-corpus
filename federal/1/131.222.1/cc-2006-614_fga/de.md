@@ -4,8 +4,8 @@ sr: "131.222.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/614_fga"
 title: "Verfassung des Kantons Basel-Stadt, vom 23. März 2005"
 lang: "de"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20160927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20160927-de-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/614_fga/20170612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-614_fga-20170612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Basel-Stadt
 
 131.222.1
 
-vom 23. März 2005 (Stand am 27. September 2016)1
+vom 23. März 2005 (Stand am 12. Juni 2017)1
 
 In Verantwortung gegenüber der Schöpfung und im Wissen um die Grenzen
 menschlicher Macht, gibt sich das Volk des Kantons Basel-Stadt die folgende
@@ -1269,24 +1269,30 @@ Unvereinbarkeit
 1 Die
 
 Mitglieder des Grossen Rates und des Regierungsrates, der
-Staatsschreiber oder die Staatschreiberin, der Beauftragte oder die
+Staatsschreiber oder die Staatsschreiberin, der Beauftragte oder die
 Beauftragte für das Beschwerdewesen, die Richter und Richterinnen
-aller richterlichen Behörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und
-Staatsanwältinnen und die der Staatsanwaltschaft zugeteilten Mitglieder des Kriminalkommissariates können nur einer dieser Behörden
-angehören.
+aller richterlichen Behörden, die Vorsitzenden und die Mitglieder aller
+Schlichtungsbehörden, die Gerichtsschreiber und Gerichtsschreiberinnen des Appellationsgerichtes sowie die Staatsanwälte und Staatsanwältinnen können nur einer diese Behörden angehören.8
 
 2 Personen, die in leitender Stellung in der Verwaltung oder als per-
 
 sönliche Mitarbeiter und Mitarbeiterinnen des Regierungsrates oder
-von Mitgliedern des Regierungsrates regelmässig und massgeblich den
-Regierungsrat bei seinen Beschlüssen und Entscheiden beraten und bei
+8
+
 18
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Febr. 2017.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 
 131.222.1
 
 Basel-Stadt
 
-deren Vorbereitung mitwirken, können dem Grossen Rat nicht angehören.
+von Mitgliedern des Regierungsrates regelmässig massgeblich den
+Regierungsrat bei seinen Beschlüssen und Entscheiden beraten und bei
+der Vorbereitung mitwirken, können dem Grossen Rat nicht angehören.
+Das gilt auch für die Verwaltungschefin oder den Verwaltungschef des
+Appellationsgerichtes.9
 3 Das Gesetz bestimmt das Nähere. Es kann weitere Unvereinbarkeiten
 
 für andere Behörden festlegen.
@@ -1340,10 +1346,11 @@ Amtssprache
 2 Behörden und Amtsstellen sind befugt, auch in anderen Sprachen zu
 
 verkehren.
-§ 77
-Verantwortlichkeit
 
-Das Gesetz regelt die Verantwortlichkeit der Behörden und des Personals der kantonalen Verwaltung.
+9
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Febr. 2017.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 
 19
 
@@ -1351,7 +1358,12 @@ Das Gesetz regelt die Verantwortlichkeit der Behörden und des Personals der kan
 
 Kantonsverfassungen
 
+§ 77
+Verantwortlichkeit
+
+Das Gesetz regelt die Verantwortlichkeit der Behörden und des Personals der kantonalen Verwaltung.
 § 78
+
 Haftung
 
 1 Der Kanton und die anderen Träger öffentlicher Aufgaben haften für
@@ -1396,6 +1408,13 @@ struktionen.
 2 Sie legen unter Vorbehalt des Berufsgeheimnisses ihre Interessen-
 
 bindungen offen.
+
+20
+
+131.222.1
+
+Basel-Stadt
+
 § 82
 Amtszeitbeschränkung
 
@@ -1405,13 +1424,6 @@ angehört hat, ist für die folgende Amtsperiode nicht wählbar.
 2 Angebrochene Amtsperioden werden vollen Amtsperioden gleichge-
 
 stellt.
-
-20
-
-131.222.1
-
-Basel-Stadt
-
 § 83
 Rechtsetzung
 
@@ -1469,6 +1481,13 @@ die in seine Zuständigkeit fallen.
 2 Bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmi-
 
 gung unterliegen, kann er den Regierungsrat durch seine Kommissionen begleiten und beraten.
+
+21
+
+131.222.1
+
+Kantonsverfassungen
+
 § 86
 Planung
 
@@ -1477,24 +1496,18 @@ Planung
 regierungsrätlichen Gesamtplanung mit.
 2 Er erlässt, genehmigt und behandelt Pläne, wo es das Gesetz vorsieht.
 
-21
-
-131.222.1
-
-Kantonsverfassungen
-
 § 87
 Wichtige
 Verwaltungsakte
 
 Der Grosse Rat entscheidet über wichtige Verwaltungsakte, wo es das
 Gesetz vorsieht.
-§ 88
 
 Finanzbeschlüsse
 
 1 Der Grosse Rat beschliesst:
 
+§ 88
 a.
 
 Ausgaben, soweit diese nicht in die alleinige Zuständigkeit des
@@ -1522,7 +1535,7 @@ Wahlen
 1 Der Grosse Rat wählt auf Antrag seiner Kommission den Beauftrag-
 
 ten oder die Be-auftragte für das Beschwerdewesen sowie die Richter
-und Richterinnen, sofern das Gesetz nichts anderes vorsieht.8
+und Richterinnen, sofern das Gesetz nichts anderes vorsieht.10
 2 Das Gesetz kann dem Grossen Rat weitere Wahlbefugnisse übertra-
 
 gen.
@@ -1536,28 +1549,28 @@ Aufgaben aus, soweit sie dem Kanton obliegende Aufgaben wahrnehmen.
 2 Er genehmigt die jährlichen Rechenschaftsberichte des Regierungs-
 
 rates, der Gerichte, der Ombudsstelle und der selbstständigen Verwaltungsbetriebe.
+
+10
+
+22
+
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+
+131.222.1
+
+Basel-Stadt
+
 § 91
 Weitere
 Aufgaben
-
-8
-9
-
-22
 
 1 Der Grosse Rat:
 
 a.
 
-übt die von der Bundesverfassung9 den Kantonen eingeräumten Mitwirkungsrechte aus. Ausgenommen davon sind Vernehmlassungen an Bundesbehörden;
-
-Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 30. Dez. 2015.
-Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-SR 101
-
-131.222.1
-
-Basel-Stadt
+übt die von der Bundesverfassung 11 den Kantonen eingeräumten Mitwirkungsrechte aus. Ausgenommen davon sind
+Vernehmlassungen an Bundesbehörden;
 
 b.
 
@@ -1576,7 +1589,7 @@ e.
 
 entscheidet über Grenzbereinigungen des Kantons- und Stadtgebietes;
 
-f.10 …
+f.12 …
 g.
 
 entscheidet über die Zulässigkeit von Volksinitiativen oder legt
@@ -1613,28 +1626,19 @@ Grossen Rates und der Beschluss über die Ergreifung des Kantonsreferendums.
 Aufträge an den
 Regierungsrat
 
-Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Soweit der
-Gegenstand des Auftrages in die abschliessende Kompetenz des
-Regierungsrates fällt, hat dieser den Auftrag zu prüfen und dazu dem
-Grossen Rat zu berichten.
-§ 94
+11
+12
+13
 
-Präsidium
+Der Grosse Rat kann dem Regierungsrat Aufträge erteilen. Das Gesetz
+regelt die Einzelheiten, insbesondere die Instrumente, mit welchen der
+Grosse Rat auf den Zuständigkeitsbereich des Regierungsrates einwirken kann.13
 
-Der Grosse Rat wählt aus seiner Mitte seinen Präsidenten oder seine
-Präsidentin und seinen Statthalter oder seine Statthalterin für ein Jahr.
-
-Kommissionen
-
-1 Der Grosse Rat bildet zur Vorbereitung seiner Beratungen Kommis-
-
-§ 95
-sionen.
-
-10
-
+SR 101
 Aufgehoben in der Volksabstimmung vom 27. Nov. 2011, mit Wirkung seit 8. März 2015.
 Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
+Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 29. Febr. 2016.
+Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 1 1499).
 
 23
 
@@ -1642,6 +1646,18 @@ Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
 
 Kantonsverfassungen
 
+§ 94
+Präsidium
+
+Der Grosse Rat wählt aus seiner Mitte seinen Präsidenten oder seine
+Präsidentin und seinen Statthalter oder seine Statthalterin für ein Jahr.
+§ 95
+
+Kommissionen
+
+1 Der Grosse Rat bildet zur Vorbereitung seiner Beratungen Kommis-
+
+sionen.
 2 Die Kommissionen verfügen zur Erfüllung ihrer Aufgaben über die
 
 vom Gesetz bezeichneten Auskunftsrechte, Einsichtsrechte und Untersuchungsbefugnisse.
@@ -1679,21 +1695,12 @@ Das Plenum des Grossen Rates und seine Kommissionen sind beschlussfähig, wenn d
 
 Organisation und 1 Der Grosse Rat wählt auf Antrag seiner Kommission den BeauftragGeschäftsordten oder die Beauftragte für das Beschwerdewesen sowie die Richter
 nung
-und Richterinnen, sofern das Gesetz nichts anderes vorsieht.11
+und Richterinnen, sofern das Gesetz nichts anderes vorsieht.14
 2 Ausführende Bestimmungen zu seiner Organisation und Geschäfts-
 
 ordnung kann der Grosse Rat durch Grossratsbeschluss erlassen.
-§ 100
-1 Der Regierungsrat hat das Recht, dem Grossen Rat Geschäfte zum
-Verhältnis des
-Regierungsrates
-zum Grossen Rat Beschluss vorzulegen und Anträge zu stellen.
-2 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des
 
-Grossen Rates mit beratender Stimme teil. Sie haben das Recht, zu
-jedem in Beratung liegenden Gegenstand Anträge zu stellen.
-
-11
+14
 
 24
 
@@ -1703,6 +1710,16 @@ Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 131.222.1
 
 Basel-Stadt
+
+§ 100
+1 Der Regierungsrat hat das Recht, dem Grossen Rat Geschäfte zum
+Verhältnis des
+Regierungsrates
+zum Grossen Rat Beschluss vorzulegen und Anträge zu stellen.
+2 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des
+
+Grossen Rates mit beratender Stimme teil. Sie haben das Recht, zu
+jedem in Beratung liegenden Gegenstand Anträge zu stellen.
 
 3. Regierungsrat und Verwaltung
 § 101
@@ -1757,6 +1774,12 @@ den Kanton und die Stadt Basel nach innen und aussen vertritt.
 2 Der Regierungsrat lässt sich in Fragen der nachhaltigen Entwicklung
 
 von unabhängigen Fachleuten beraten.
+25
+
+131.222.1
+
+Kantonsverfassungen
+
 § 105
 Rechtsetzung
 
@@ -1766,12 +1789,6 @@ Beschlussfassung des Grossen Rates mit.
 2 Der Regierungsrat erlässt rechtsetzende Bestimmungen in der Form
 
 der Verordnung, soweit er durch Verfassung oder Gesetz dazu ermächtigt ist.
-25
-
-131.222.1
-
-Kantonsverfassungen
-
 3 Das Gesetz kann vorsehen, dass der Regierungsrat weitere Bestim-
 
 mungen erlässt, soweit sich das Gesetzgebungsverfahren dafür nicht
@@ -1824,6 +1841,13 @@ zweckmässige Organisation.
 5 Er versagt Bestimmungen die Anwendung, wenn sie dem Bundes-
 
 recht oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
+
+26
+
+131.222.1
+
+Basel-Stadt
+
 § 109
 Notstand
 
@@ -1834,12 +1858,6 @@ ergreifen, um eingetretenen oder unmittelbar drohenden Störungen der
 2 Notstandsmassnahmen sind unverzüglich vom Grossen Rat geneh-
 
 migen zu lassen. Sie treten spätestens nach einem Jahr ausser Kraft.
-26
-
-131.222.1
-
-Basel-Stadt
-
 § 110
 Weitere
 Aufgaben
@@ -1859,10 +1877,7 @@ c.
 
 die Wahlen, soweit sie nicht anderen Organen übertragen sind;
 
-d.12
-
-die Verleihung des Kantonsbürgerrechts
-
+d.15 die Verleihung des Kantonsbürgerrechts
 e.
 
 die jährliche Rechenschaftsablage über alle Teile der kantonalen Verwaltung zuhanden des Grossen Rates;
@@ -1897,16 +1912,7 @@ werden.
 Gesetz regelt die Anstellung des Personals der kantonalen
 Verwaltung.
 
-4. Richterliche Behörden
-§ 112
-Allgemeines
-
-1 Die Gerichte sind unabhängig und einzig Recht und Gesetz unter-
-
-worfen.
-2 Die Justizverwaltung ist Sache der Gerichte.
-
-12
+15
 
 Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 8. März 2015.
 Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
@@ -1917,16 +1923,25 @@ Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301 Art. 5, 2015 7615).
 
 Kantonsverfassungen
 
+4. Richterliche Behörden
+§ 112
+Allgemeines
+
+1 Die Gerichte sind unabhängig und einzig Recht und Gesetz unter-
+
+worfen.
+2 Die Justizverwaltung ist Sache der Gerichte.
+
 § 113
 Zivilgerichtsbarkeit
 
 Die Zivilgerichtsbarkeit obliegt dem Zivilgericht und dem Appellationsgericht.
-§ 114
 
 Strafgerichtsbarkeit
 
 1 Die Strafgerichtsbarkeit obliegt dem Strafgericht und dem Appella-
 
+§ 114
 tionsgericht.
 2 Durch Gesetz können weitere strafrichterliche Behörden eingesetzt
 
@@ -1936,7 +1951,7 @@ werden, wie namentlich für die Jugendstrafgerichtsbarkeit.
 Gesetz können Verwaltungsstrafbefugnisse auch auf die
 Verwaltungsbehörden des Kantons und der Gemeinden übertragen
 werden. Die richterliche Überprüfung bleibt vorbehalten.
-§ 11513
+§ 11516
 
 Verwaltungsgerichtsbarkeit
 
@@ -1946,12 +1961,17 @@ Gericht für fürsorgerische Unterbringungen und dem Appellationsgericht.
 
 Verfassungsgerichtsbarkeit
 
+16
+17
+
+28
+
 1 Das Appellationsgericht beurteilt als Verfassungsgericht:
 
 a.
 
 Beschwerden wegen Verletzung von verfassungsmässigen
-Rechten der Bundesverfassung14 und der Kantonsverfassung,
+Rechten der Bundesverfassung17 und der Kantonsverfassung,
 soweit diese Rüge nicht mit einem anderen Rechtsmittel geltend gemacht werden kann;
 
 b.
@@ -1963,6 +1983,14 @@ c.
 Beschwerden wegen Missachtung von Inhalt und Zweck einer
 unformulierten Initiative durch den Grossen Rat;
 
+Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016.
+Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
+SR 101
+
+131.222.1
+
+Basel-Stadt
+
 d.
 
 Streitigkeiten betreffend den Schutz der Autonomie der Gemeinden.
@@ -1970,12 +1998,6 @@ Streitigkeiten betreffend den Schutz der Autonomie der Gemeinden.
 2 Beim Verfassungsgericht können durch Beschwerde nicht angefoch-
 
 ten werden:
-
-13
-14
-
-28
-
 a.
 
 Verfassungsbestimmungen;
@@ -1984,14 +2006,6 @@ b.
 
 Gesetze, ausgenommen im Fall ihrer Anwendung oder bei
 Anfechtungen gemäss Abs. 1 lit. d);
-
-Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016.
-Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
-SR 101
-
-131.222.1
-
-Basel-Stadt
 
 c.
 
@@ -2023,28 +2037,18 @@ und die organisatorische Selbstständigkeit der Gerichte müssen gewährleistet 
 Zuständigkeiten in Rechtsstreitigkeiten auf regionale Gerichte übertragen.
 4 Das Appellationsgericht übt die Aufsicht über die unteren Gerichte
 
-aus.15
+aus.18
 5 Die Gerichte erstatten dem Grossen Rat jährlich Bericht.
 
 5. Ombudsstelle
 § 118
 Ombudsstelle
 
+18
+
 Durch Gesetz wird eine weisungsunabhängige kantonale Ombudsstelle
 mit dem Beschwerdewesen beauftragt. Sie trifft Abklärungen und
 vermittelt in Konflikten von Einzelpersonen mit Verwaltungsstellen.
-
-VII. Finanzordnung
-§ 119
-Finanzhaushalt
-und Finanzplanung
-
-15
-
-1 Der Finanzhaushalt des Kantons und der Gemeinden ist sparsam,
-
-wirtschaftlich sowie konjunktur- und verursachergerecht zu führen und
-auf die Bedürfnisse der Volkswirtschaft auszurichten. Er ist mittelfristig im Gleichgewicht zu halten.
 
 Angenommen in der Volksabstimmung vom 15. Nov. 2015, in Kraft seit 1. Juli 2016.
 Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
@@ -2055,6 +2059,15 @@ Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 1, 3705).
 
 Kantonsverfassungen
 
+VII. Finanzordnung
+§ 119
+Finanzhaushalt
+und Finanzplanung
+
+1 Der Finanzhaushalt des Kantons und der Gemeinden ist sparsam,
+
+wirtschaftlich sowie konjunktur- und verursachergerecht zu führen und
+auf die Bedürfnisse der Volkswirtschaft auszurichten. Er ist mittelfristig im Gleichgewicht zu halten.
 2 Der Kanton und die Gemeinden sorgen für eine umfassende Finanz-
 
 planung.
@@ -2108,6 +2121,13 @@ Steuern.
 
 Abgaben, die Kanton, staatliche Körperschaften oder Anstalten des
 öffentlichen Rechts erheben können.
+
+30
+
+131.222.1
+
+Basel-Stadt
+
 § 123
 Grundsätze der
 Besteuerung
@@ -2120,24 +2140,17 @@ beachten.
 
 Schwachen geschont werden, die Selbstvorsorge gefördert wird sowie
 Leistungswille und Wettbewerbsfähigkeit erhalten bleiben.
-
-30
-
-131.222.1
-
-Basel-Stadt
-
 § 124
 Mittelverwendung
 
 Jede Verwendung von Staatsmitteln bedarf einer rechtlichen Grundlage
 sowie der Bewilligung durch die zuständige Behörde.
-§ 125
 
 Finanzkontrolle
 
 1 Die Aufsicht über die staatlichen Finanzen ist durch unabhängige
 
+§ 125
 Kontrollorgane sicherzustellen.
 2 Das
 
@@ -2174,6 +2187,13 @@ schaften ordnen ihre Verhältnisse selbstständig.
 
 der Zustimmung einer Mehrheit ihrer stimmenden Mitglieder und der
 Genehmigung des Regierungsrates.
+
+31
+
+131.222.1
+
+Kantonsverfassungen
+
 3 Der Regierungsrat erteilt die Genehmigung, wenn weder Bundesrecht
 
 noch kantonales Recht entgegenstehen.
@@ -2191,12 +2211,6 @@ Wahlrecht
 
 anerkannten Kirche oder Religionsgemeinschaft ihrer Konfession oder
 Religion an, wenn sie die in deren Verfassung genannten Voraussetzungen erfüllt.
-31
-
-131.222.1
-
-Kantonsverfassungen
-
 2 Der Austritt ist jederzeit mit schriftlicher Erklärung möglich.
 3 Die Verfassungen der öffentlichrechtlich anerkannten Kirchen und
 
@@ -2236,6 +2250,13 @@ nungen bedürfen der Genehmigung des Regierungsrates.
 
 für den Religionsunterricht in den Schulen, die Spital- und Gefängnisseelsorge sowie für Projekte und Institutionen, die von Staat und
 Kirchen oder Religionsgemeinschaften gemeinsam getragen werden.
+
+32
+
+131.222.1
+
+Basel-Stadt
+
 § 131
 Rechtspflege
 
@@ -2253,13 +2274,6 @@ Appellationsgericht angefochten werden.
 
 mit Bundesrecht und mit kantonalem Recht. Es überprüft ferner die
 Übereinstimmung mit dem Recht der öffentlichrechtlich anerkannten
-
-32
-
-131.222.1
-
-Basel-Stadt
-
 Kirchen und Religionsgemeinschaften, sofern es deren eigenes Recht
 vorsieht.
 
@@ -2312,6 +2326,13 @@ Anerkennung
 
 Sind die Voraussetzungen für die kantonale Anerkennung nicht mehr
 gegeben oder erfüllt die Kirche oder Religionsgemeinschaft die ihr
+
+33
+
+131.222.1
+
+Kantonsverfassungen
+
 obliegenden Auflagen nicht, so kann der Grosse Rat die Anerkennung
 nach dem Verfahren von § 133 Abs. 3 entziehen.
 
@@ -2322,14 +2343,8 @@ Kultus
 
 Alle Kirchen und Religionsgemeinschaften kommen grundsätzlich
 selbst für die Kosten des Kultus auf.
-
-33
-
-131.222.1
-
-Kantonsverfassungen
-
 § 136
+
 Staatliche
 Leistungen an
 Kirchen und
@@ -2370,6 +2385,13 @@ zusammenhängende Bestimmungen umfassen.
 3 Beschliesst der Grosse Rat eine Teilrevision oder lässt er sich auf eine
 
 unformulierte Initiative auf Teilrevision ein, so kann er diesen Beschluss den Stimmberechtigten zum Entscheid vorlegen.
+
+34
+
+131.222.1
+
+Basel-Stadt
+
 § 140
 Schutz der
 Gemeindeautonomie
@@ -2385,13 +2407,6 @@ Inkrafttreten
 2 Auf diesen Tag ist die Verfassung des Kantons Basel-Stadt vom
 
 2. Dezember 1889 aufgehoben.
-
-34
-
-131.222.1
-
-Basel-Stadt
-
 3 Aufgehoben sind ferner alle Bestimmungen des bis dahin geltenden
 
 kantonalen Rechts, die sich mit unmittelbar anwendbarem Recht dieser
@@ -2430,13 +2445,19 @@ Die neuen Bestimmungen dieser Verfassung über die Mitgliederzahl
 und die Beschlussfähigkeit des Grossen Rates werden auf die nächste
 Amtszeit wirksam.
 
+35
+
+131.222.1
+
+Kantonsverfassungen
+
+§ 146
 Unvereinbarkeit,
 Ausschluss,
 Regierungspräsidium
 
 1 Die neuen Bestimmungen über die Unvereinbarkeit (§ 71 Abs. 2), den
 
-§ 146
 Ausschluss von Verwandten und Angehörigen (§ 72), das Präsidium
 des Regierungsrates und die Schaffung eines Präsidialdepartements (§
 111) sind rechtzeitig auf die nächste Amtszeit zu erlassen.
@@ -2445,13 +2466,6 @@ des Regierungsrates und die Schaffung eines Präsidialdepartements (§
 nung, sofern diese nicht im ordentlichen oder dringlichen Gesetzgebungsverfahren so rechtzeitig beschlossen worden sind, dass sie vor
 dem Beginn des Wahlverfahrens in Kraft treten können. Solche Verordnungen sind nach den Wahlen ohne Verzug durch ordentliches
 Recht abzulösen.
-
-35
-
-131.222.1
-
-Kantonsverfassungen
-
 § 147
 Einzelrichter und
 Einzelrichterinnen in Bettingen
@@ -2477,7 +2491,7 @@ Ausgabenbeschlüsse
 Ausgabenbeschlüsse, die nach bisherigem Recht ohne Leistungsauftrag
 gefasst wurden, bleiben in Kraft, auch wenn das neue Recht solche
 Ausgaben an einen Leistungsauftrag bindet.
-§ 15016
+§ 15019
 
 Änderung der
 Kantonsverfassung vom
@@ -2497,7 +2511,7 @@ Ersatzrichterinnen und Ersatzrichter des Sozialversicherungsgerichts
 wird bis zum Beginn der Amtsdauer der nach neuem Recht zu wählenden Richterinnen und Richter des Sozialversicherungsgerichts
 verlängert.
 
-16
+19
 
 36
 
@@ -2912,6 +2926,8 @@ Staat
 Staatsgewalt 12
 Staatshaftung (Verantwortlichkeit) 77
 Staatsrechnung 522c, 881c, 1071, 1193, 1071
+Staatsschreiber
+– Unvereinbarkeit 71
 Stand der Eidgenossenschaft 2
 Steuern und andere Abgaben 62
 – Grundsätze 123
@@ -2923,12 +2939,12 @@ Strafverfolgung, Verbot doppelter 12h
 Tagesbetreuungseinrichtungen 18
 Treu und Glauben 10
 Übergangsbestimmungen 141 ff.
-Umweltschutz 33
-– Wiederverwertung von Abfällen 333
-– Schutz vor Lärm 334
 
 Basel-Stadt
 
+Umweltschutz 33
+– Wiederverwertung von Abfällen 333
+– Schutz vor Lärm 334
 Universität 21
 Unschuldsvermutung 12
 Unvereinbarkeit 71, 146
@@ -2953,14 +2969,14 @@ Versammlungsfreiheit 111m
 Versorgung, medizinische 262
 Verwaltung, kantonale 111
 Verwaltungsgerichtsbarkeit 115
+
+131.222.1
+
 Volksabstimmungen (s. Referendum)
 Volksbegehren (s. Initiative)
 Volksinitiative (s. Initiative)
 Volksrechte 39 ff.
 – Ausübung 42
-
-131.222.1
-
 Wahlen
 – Recht auf freie 111v
 – durch das Volk 44
