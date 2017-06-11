@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Costituzione del Cantone di Basilea Campagna, del 17 maggio 1984"
 lang: "it"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20160927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20160927-it-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20170612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20170612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Basilea Campagna
-del 17 maggio 1984 (Stato 27 settembre 2016)2
+del 17 maggio 1984 (Stato 12 giugno 2017)2
 
 Il Popolo del Cantone di Basilea Campagna,
 conscio di assumere davanti a Dio la propria responsabilità verso l’essere umano, la
@@ -1285,26 +1285,30 @@ accorda la grazia e l’amnistia.
 
 2 La legge può conferire ulteriori competenze al Gran Consiglio.
 
-§ 68
+§ 6830
 
 Costituzione
 
-Il Gran Consiglio designa fra i suoi membri i propri presidente e vicepresidente per
-la durata di un anno.
+Il Gran Consiglio designa fra i suoi membri il proprio presidente e i due vicepresidenti per la durata di un anno.
+
+30
+
+18
+
+Accettato in votazione popolare il 28 set. 2014, in vigore dal 1° lug. 2015. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 2 lett. b 1307).
+
+Basilea Campagna
+
 § 69
+
+131.222.2
 
 Commissioni e gruppi parlamentari
 
 1 Il Gran Consiglio può istituire al suo interno commissioni incaricate di preparare le
 
 deliberazioni.
-
-18
-
-Basilea Campagna
-
-131.222.2
-
 2 La legge può delegare alle commissioni determinate attribuzioni decisionali del
 
 Gran Consiglio.
@@ -1359,19 +1363,18 @@ e dell’amministrazione nel programma annuale, che presenta per conoscenza al G
 Consiglio contestualmente al bilancio di previsione.
 4 Sono fatte salve le attribuzioni degli aventi diritto di voto e del Gran Consiglio.
 
+19
+
+131.222.2
 § 74
+
+Costituzioni cantonali
 
 Attività normativa
 
 1 Il Consiglio di Stato sottopone al Gran Consiglio disegni di modifiche costituziona-
 
 li, di leggi e di decreti.
-19
-
-131.222.2
-
-Costituzioni cantonali
-
 2 Esso emana ordinanze in base e nei limiti fissati dalle leggi e dai trattati, per quanto
 
 la legge non autorizzi eccezionalmente il Gran Consiglio a emanare disposizioni di
@@ -1415,6 +1418,8 @@ Altre competenze
 
 1 Il Consiglio di Stato:
 
+20
+
 a.
 
 provvede alla tutela dell’ordine e della sicurezza pubblici;
@@ -1435,19 +1440,17 @@ e.
 
 procede alle nomine che non siano di competenza di altri organi;
 
+Basilea Campagna
+
 f.
+
+131.222.2
 
 conferisce la cittadinanza cantonale agli Svizzeri.
 
 2 La legge può conferire ulteriori competenze al Consiglio di Stato.
 
-20
-
-Basilea Campagna
-
 § 78
-
-131.222.2
 
 Autorità collegiale
 
@@ -1464,7 +1467,7 @@ Amministrazione cantonale
 
 1 L’amministrazione cantonale comprende cinque dipartimenti e la Cancelleria dello
 
-Stato.30
+Stato.31
 2 Ogni membro del Consiglio di Stato dirige un dipartimento.
 3 La Cancelleria dello Stato funge da segretariato generale del Gran Consiglio e del
 
@@ -1496,18 +1499,12 @@ a.
 
 le grandi linee dell’organizzazione del Consiglio di Stato e dell’amministrazione cantonale;
 
-b.31 le grandi linee della normativa concernente il personale;
+b.32 le grandi linee della normativa concernente il personale;
 c.
+31
+32
 
 la procedura e la giustizia amministrative.
-
-2 Altre disposizioni organizzative e procedurali figurano nel regolamento del Consi-
-
-glio di Stato e in ordinanze.
-
-30
-31
-
 Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° gen. 2014. Garanzia
 dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
 Accettata nella votazione popolare del 23 nov. 1997, in vigore dal 1° apr. 1998. Garanzia
@@ -1519,6 +1516,10 @@ dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
 
 Costituzioni cantonali
 
+2 Altre disposizioni organizzative e procedurali figurano nel regolamento del Consi-
+
+glio di Stato e in ordinanze.
+
 4. Tribunali
 § 82
 
@@ -1527,8 +1528,8 @@ Statuto e indipendenza
 1 Tutti i tribunali sottostanno al solo diritto e sono indipendenti nelle loro decisioni.
 2 Essi dirigono l’amministrazione giudiziaria. La legge può autorizzarli a emanare
 
-disposizioni di esecuzione.32
-3 Il Tribunale cantonale rappresenta i tribunali nei rapporti con altre autorità.33
+disposizioni di esecuzione.33
+3 Il Tribunale cantonale rappresenta i tribunali nei rapporti con altre autorità.34
 
 § 83
 
@@ -1540,8 +1541,11 @@ a.
 
 i giudici di pace;
 
-b.34 i tribunali circondariali civili;
-c.35 il Tribunale cantonale.
+b.35
+
+i tribunali circondariali civili;
+
+c.36 il Tribunale cantonale.
 2 La legge può prevedere che determinate controversie siano giudicate da tribunali
 
 speciali.
@@ -1549,7 +1553,7 @@ speciali.
 
 I lodi possono essere impugnati dinanzi ai tribunali del Cantone nella misura prevista
 dalla legge.
-§ 8436
+§ 8437
 
 Giustizia penale
 
@@ -1574,15 +1578,11 @@ il Tribunale cantonale.
 2 Le autorità incaricate del perseguimento penale sono la polizia, il pubblico ministe-
 
 ro e la procura dei minorenni.
-3 La legge disciplina la facoltà dei servizi amministrativi e delle autorità comunali
-
-d’infliggere multe.
-
-32
 33
 34
 35
 36
+37
 
 22
 
@@ -1599,9 +1599,12 @@ dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
 
 Basilea Campagna
 
-§ 8537
-
 131.222.2
+
+3 La legge disciplina la facoltà dei servizi amministrativi e delle autorità comunali
+d’infliggere multe.
+
+§ 8538
 
 Giurisdizione amministrativa
 
@@ -1623,7 +1626,7 @@ d.
 
 il Tribunale cantonale;
 
-e.38 il giudice dei provvedimenti coercitivi.
+e.39 il giudice dei provvedimenti coercitivi.
 2 I conflitti di competenza tra le autorità amministrative e il Tribunale cantonale sono
 decisi da quest’ultimo.
 
@@ -1631,8 +1634,8 @@ decisi da quest’ultimo.
 
 Giurisdizione costituzionale
 
-1 La giurisdizione costituzionale è esercitata dal Tribunale cantonale.39
-2 Come Corte costituzionale, il Tribunale cantonale pronuncia su:40
+1 La giurisdizione costituzionale è esercitata dal Tribunale cantonale.40
+2 Come Corte costituzionale, il Tribunale cantonale pronuncia su:41
 
 a.
 
@@ -1667,10 +1670,8 @@ Organizzazione e procedura
 
 1 La legge disciplina le grandi linee dell’organizzazione, nonché la competenza e la
 
-procedura dei tribunali. Dev’essere garantito un procedimento celere e affidabile.41
-2 Un tribunale può essere suddiviso in sezioni e operare in più ordini di giurisdizione.
+procedura dei tribunali. Dev’essere garantito un procedimento celere e affidabile.42
 
-37
 38
 39
 40
@@ -1684,8 +1685,6 @@ Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 
 23
 
@@ -1693,11 +1692,12 @@ dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 
 Costituzioni cantonali
 
+2 Un tribunale può essere suddiviso in sezioni e operare in più ordini di giurisdizione.
 3 Il Tribunale cantonale esercita la vigilanza sui tribunali del Cantone e ne riferisce
-annualmente al Gran Consiglio.42
+annualmente al Gran Consiglio.43
 4 La legge disciplina le condizioni e la competenza per l’elezione dei membri straor-
 
-dinari dei tribunali.43
+dinari dei tribunali.44
 
 5. Difensore civico
 § 88
@@ -1724,24 +1724,18 @@ Non può però né modificare, né annullare atti giuridici.
 3 Il difensore civico ha il diritto di prendere visione degli atti e di farsi dare tutte le
 
 informazioni necessarie. È tenuto al segreto come le autorità o i pubblici dipendenti
-che si sono occupati del caso.44
+che si sono occupati del caso.45
 4 Il difensore civico fa rapporto al Gran Consiglio almeno una volta all’anno.
-
-Sezione sesta: Compiti pubblici
-1. Principi
-§ 90
-
-Base costituzionale
-
-L’assunzione di nuovi compiti cantonali il cui adempimento non sia imposto al Cantone dal diritto federale richiede una modifica della Costituzione. Tale modifica è
-sottoposta al Popolo contestualmente alle disposizioni legali di esecuzione.
 
 42
 43
 44
+45
 
 24
 
+Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
+dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 1° gen. 2002. Garanzia
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
@@ -1751,9 +1745,17 @@ dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
 
 Basilea Campagna
 
-§ 91
-
 131.222.2
+
+Sezione sesta: Compiti pubblici
+1. Principi
+§ 90
+
+Base costituzionale
+
+L’assunzione di nuovi compiti cantonali il cui adempimento non sia imposto al Cantone dal diritto federale richiede una modifica della Costituzione. Tale modifica è
+sottoposta al Popolo contestualmente alle disposizioni legali di esecuzione.
+§ 91
 
 Collaborazione
 
@@ -1799,6 +1801,12 @@ determina le eccezioni.
 3 La frequentazione delle scuole pubbliche dev’essere possibile senza che ne risulti
 
 pregiudicata la libertà di credo e di coscienza.
+25
+
+131.222.2
+
+Costituzioni cantonali
+
 4 Il Cantone e i Comuni promuovono l’integrazione sociale dei minorenni disabili
 
 prevedendo per loro un’istruzione scolastica adeguata.
@@ -1812,12 +1820,6 @@ pubbliche che si occupano dell’istruzione o della formazione professionale.
 2 Il Cantone sostiene i Comuni nell’adempimento dei loro compiti nel settore scola-
 
 stico.
-25
-
-131.222.2
-
-Costituzioni cantonali
-
 3 Esso può concludere accordi con altri Cantoni e partecipare a scuole e istituti d’in-
 
 segnamento intercantonali.
@@ -1870,6 +1872,12 @@ iniziative e le attività culturali.
 2 Essi si adoperano per rendere accessibili a tutti le conoscenze e le prestazioni arti-
 
 stiche e scientifiche.
+26
+
+Basilea Campagna
+
+131.222.2
+
 3 Il Cantone e i Comuni possono gestire istituzioni con fini culturali e sostenere le
 
 iniziative volte a promuovere al meglio l’impiego del tempo libero.
@@ -1883,11 +1891,6 @@ ché la conservazione dei monumenti storici.
 2 Essi proteggono i siti e i paesaggi meritevoli d’essere conservati, nonché i monu-
 
 menti naturali e i beni culturali.
-26
-
-Basilea Campagna
-
-131.222.2
 
 4. Sicurezza sociale
 § 103
@@ -1928,29 +1931,13 @@ promuovono l’integrazione professionale e sociale dei disabili.
 
 Alloggio
 
-1 Il Cantone e i Comuni possono accordare agevolazioni in materia di pigioni.45
+1 Il Cantone e i Comuni possono accordare agevolazioni in materia di pigioni.46
 2 I Comuni aiutano le persone in cerca di alloggio e si prendono cura dei senzatetto.
-3 Il Cantone istituisce un ufficio di conciliazione per le controversie in materia di lo-
 
-cazione.
-§ 106a46
-
-Promozione dell’accesso alla proprietà per uso personale e della
-costruzione di abitazioni di utilità pubblica47
-
-1 Il Cantone promuove la costruzione di abitazioni, l’acquisto di appartamenti e case
-
-per uso personale e l’allestimento di spazi abitativi da parte di società di costruzione
-45
 46
-47
 
 Accettato nella votazione popolare del 19 ott. 2003, in vigore dal 1° nov. 2003. Garanzia
 dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 3 2579).
-Accettato nella votazione popolare del 19 ott. 2003, in vigore dal 1° nov. 2003. Garanzia
-dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 3 2579).
-Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2014. Garanzia
-dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 5, 2014 7845).
 
 27
 
@@ -1958,15 +1945,26 @@ dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 5, 2014 7845).
 
 Costituzioni cantonali
 
+3 Il Cantone istituisce un ufficio di conciliazione per le controversie in materia di lo-
+
+cazione.
+§ 106a47
+
+Promozione dell’accesso alla proprietà per uso personale e della
+costruzione di abitazioni di utilità pubblica48
+
+1 Il Cantone promuove la costruzione di abitazioni, l’acquisto di appartamenti e case
+
+per uso personale e l’allestimento di spazi abitativi da parte di società di costruzione
 di abitazioni d’utilità pubblica. Persegue questo obiettivo attenendosi al principio
 dell’utilizzazione parsimoniosa del suolo attraverso la concentrazione delle attività di
-costruzione e promuove le abitazioni per anziani.48
+costruzione e promuove le abitazioni per anziani.49
 2 Per le società di costruzione di abitazioni d’utilità pubblica il Cantone emana in
 
 particolare disposizioni che prevedano incentivi per la costruzione o l’acquisto di
 alloggi a prezzi moderati nel Cantone e per il finanziamento di ristrutturazioni di
 spazi abitativi nel Cantone, segnatamente nell’ambito del risparmio energetico e
-della protezione dell’ambiente.49
+della protezione dell’ambiente.50
 3 Il Cantone emana in particolare disposizioni sulle agevolazioni accordate in occa-
 
 sione del primo acquisto nel Cantone di un’abitazione per uso personale, nonché
@@ -1978,10 +1976,10 @@ debitori.
 
 incentivi alla costituzione di risparmi vincolati destinati al primo acquisto di una
 proprietà abitativa nel Cantone e al finanziamento di lavori di risparmio energetico e
-di protezione dell’ambiente in abitazioni già esistenti nel Cantone.50
+di protezione dell’ambiente in abitazioni già esistenti nel Cantone.51
 5 In particolare emana disposizioni per un’equilibrata determinazione del valore loca-
 
-tivo.51
+tivo.52
 § 107
 
 Famiglia, giovani, anziani
@@ -1992,25 +1990,19 @@ nità.
 2 In collaborazione con le organizzazioni private, essi si occupano dei bisogni dei
 
 giovani e degli anziani.
-§ 108
-
-Stranieri
-
-Il Cantone e i Comuni, in collaborazione con le organizzazioni private, favoriscono il
-benessere e l’integrazione degli stranieri.
-§ 109
-
-Nomadi
-
-Il Cantone e i Comuni aiutano i nomadi a trovare posti di stazionamento.
-
+47
 48
 49
 50
 51
+52
 
 28
 
+Accettato nella votazione popolare del 19 ott. 2003, in vigore dal 1° nov. 2003. Garanzia
+dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 3 2579).
+Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2014. Garanzia
+dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 5, 2014 7845).
 Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2014. Garanzia
 dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 5, 2014 7845).
 Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° mar. 2014. Garanzia
@@ -2022,7 +2014,19 @@ dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 5, 2014 7845).
 
 Basilea Campagna
 
+§ 108
+
 131.222.2
+
+Stranieri
+
+Il Cantone e i Comuni, in collaborazione con le organizzazioni private, favoriscono il
+benessere e l’integrazione degli stranieri.
+§ 109
+
+Nomadi
+
+Il Cantone e i Comuni aiutano i nomadi a trovare posti di stazionamento.
 
 5. Sanità
 § 110
@@ -2065,6 +2069,13 @@ Principi della protezione dell’ambiente
 lato, le forze naturali e la loro rinnovabilità e, dall’altro, la loro utilizzazione da parte
 dell’uomo.
 2 Essi proteggono l’uomo e il suo ambiente naturale dagli effetti nocivi o molesti.
+
+29
+
+131.222.2
+
+Costituzioni cantonali
+
 3 Vanno segnatamente preservate incontaminate la terra, l’aria e l’acqua, salvaguar-
 
 date la bellezza e la peculiarità dei paesaggi, protette la fauna e la flora dando loro
@@ -2081,12 +2092,7 @@ eliminati in modo ecocompatibile. Chi ha prodotto le acque luride o i rifiuti as
 la sua parte di responsabilità.
 2 I rifiuti devono essere riciclati per quanto possibile e ragionevole.
 
-29
-
-131.222.2
 § 114
-
-Costituzioni cantonali
 
 Approvvigionamento idrico
 
@@ -2108,7 +2114,7 @@ uso parsimonioso ed economico dell’energia.
 2 Il Cantone elabora un piano concettuale in cui siano ancorati i principi della politica
 
 energetica cantonale. Fa in modo che sul territorio cantonale e nelle sue vicinanze
-non vengano costruite centrali nucleari a fissione, impianti di ritrattamento di combustibile nucleare o depositi di scorie mediamente o altamente radioattive.52
+non vengano costruite centrali nucleari a fissione, impianti di ritrattamento di combustibile nucleare o depositi di scorie mediamente o altamente radioattive.53
 3 Il Cantone e i Comuni possono partecipare a impianti di approvvigionamento ener-
 
 getico e, in caso di necessità, costruire e gestire essi stessi impianti del genere.
@@ -2124,6 +2130,20 @@ lizzazione appropriata del suolo e il mantenimento di aree destinate al ristoro.
 2 Il Cantone elabora piani direttori in cui figurino gli obiettivi cantonali o regionali
 
 della pianificazione e in cui siano coordinate le misure pianificatorie del Cantone e
+
+53
+
+30
+
+Il cpv. 2 secondo per. é stato accettato con la riserva dell’art. 24quinquies della Cost. fed.
+[RU 1957 1065] e della legislazione federale che ne deriva (art. 1 del DF dell’11 giu. 1986
+– FF 1986 II 699). A tale disp. corrisponde ora l’art. 90 della Costituzione federale del 18
+apr. 1999 (RS 101).
+
+Basilea Campagna
+
+131.222.2
+
 dei Comuni, nonché piani di dettaglio destinati ad attuare gli obiettivi della pianificazione.
 3 I Comuni elaborano i piani regolatori nei limiti fissati dal piano direttore.
 4 I vantaggi e gli inconvenienti considerevoli risultanti dalla pianificazione sono ade-
@@ -2139,20 +2159,6 @@ Partecipazione alla pianificazione
 1 Nell’elaborazione dei piani, il Cantone e i Comuni tengono conto dell’opinione dei
 
 gruppi di popolazione interessati.
-
-52
-
-30
-
-Il cpv. 2 secondo per. é stato accettato con la riserva dell’art. 24quinquies della Cost. fed.
-[RU 1957 1065] e della legislazione federale che ne deriva (art. 1 del DF dell’11 giu. 1986
-– FF 1986 II 699). A tale disp. corrisponde ora l’art. 90 della Costituzione federale del 18
-apr. 1999 (RS 101).
-
-Basilea Campagna
-
-131.222.2
-
 2 I piani direttori e i piani di dettaglio sono elaborati in collaborazione con i Comuni,
 
 i Cantoni vicini e le regioni estere limitrofe. I Comuni partecipano inoltre alla stesura
@@ -2163,7 +2169,10 @@ Cose pubbliche
 
 1 Il Cantone emana prescrizioni sulle cose pubbliche.
 2 Esso esercita la sovranità sulle acque e sulle strade cantonali.
+3 Il Cantone può prevedere per legge agevolazioni di parcheggio a favore dei veicoli
 
+commerciali valide su tutte le strade comunali e cantonali; disciplina la riscossione
+dei relativi emolumenti.54
 § 119
 
 Costruzioni e misurazioni catastali
@@ -2180,6 +2189,17 @@ Trasporti
 
 possibile favorevole sotto il profilo dell’economia pubblica.
 3 Il Cantone, insieme con i Comuni, promuove i trasporti pubblici.
+
+54
+
+Accettato in votazione popolare il 18 mag. 2014, in vigore dal 1° gen 2015. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 2 lett. a 1307).
+
+31
+
+131.222.2
+
+Costituzioni cantonali
 
 8. Economia
 § 121
@@ -2209,12 +2229,6 @@ Agricoltura
 sano, nonché un’agricoltura produttiva.
 2 Esso promuove e sostiene in particolare:
 
-31
-
-131.222.2
-
-Costituzioni cantonali
-
 a.
 
 la formazione, la consulenza e la sperimentazione agricole;
@@ -2239,7 +2253,7 @@ f.
 
 la concessione di prestiti e il comparto assicurativo.
 
-§ 12453
+§ 12455
 
 Foreste
 
@@ -2251,7 +2265,18 @@ le loro funzioni.
 affinché l’economia forestale tenga conto del bene comune.
 3 I Comuni politici esercitano la vigilanza sulle foreste nell’ambito della loro sovranità territoriale.
 
+55
+
+32
+
+Accettato nella votazione popolare del 27 set. 1998, in vigore dal 1° gen. 1999. Garanzia
+dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
+
+Basilea Campagna
+
 § 125
+
+131.222.2
 
 Prescrizioni di polizia economica
 
@@ -2276,19 +2301,7 @@ zi.
 Banca cantonale
 
 Il Cantone gestisce una banca cantonale che ha segnatamente lo scopo di fornire capitali e di promuovere lo sviluppo economico e sociale.
-
-53
-
-32
-
-Accettato nella votazione popolare del 27 set. 1998, in vigore dal 1° gen. 1999. Garanzia
-dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
-
-Basilea Campagna
-
-§ 127a54
-
-131.222.2
+§ 127a56
 
 Porti renani
 
@@ -2319,7 +2332,17 @@ compiti pubblici.
 
 spesa vanno esaminati per accertarne la necessità e l’appropriatezza, nonché le
 conseguenze finanziarie e la sostenibilità.
+56
+
+Accettato nella votazione popolare del 6 dic. 1992, in vigore dal 1° ago. 1993. Garanzia
+dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 6 II 163).
+
+33
+
+131.222.2
 § 130
+
+Costituzioni cantonali
 
 Introiti
 
@@ -2355,18 +2378,7 @@ Imposte cantonali
 
 a.
 
-54
-
 un’imposta sul reddito e sulla sostanza delle persone fisiche;
-
-Accettato nella votazione popolare del 6 dic. 1992, in vigore dal 1° ago. 1993. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 6 II 163).
-
-33
-
-131.222.2
-
-Costituzioni cantonali
 
 b.
 
@@ -2392,11 +2404,11 @@ g.
 
 una tassa sui veicoli a motore;
 
-h.55
+h.57
 
 una tassa sugli apparecchi automatici da gioco, sulle sale da gioco e sulle case da gioco;
 
-i.56 una tassa di soggiorno.
+i.58 una tassa di soggiorno.
 2 L’introduzione di nuove imposte cantonali esige une modifica della Costituzione.
 
 Tale modifica dev’essere sottoposta al Popolo simultaneamente alle disposizioni legali di esecuzione.
@@ -2417,6 +2429,20 @@ un’imposta sugli utili e sul capitale delle persone giuridiche.
 2 Essi riscuotono tali imposte secondo il diritto cantonale. Ne stabiliscono l’aliquota
 
 nei limiti fissati dalla legge.
+57
+58
+
+34
+
+Accettata nella votazione popolare del 24 set. 2000, in vigore dal 1° gen. 2001. Garanzia
+dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 5 4365).
+Accettata nella votazione popolare del 3 mar. 2013, in vigore dal 1° gen. 2014. Garanzia
+dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 5 3183).
+
+Basilea Campagna
+
+131.222.2
+
 3 Per l’introduzione di altre imposte comunali occorre une base nella legislazione
 
 cantonale.
@@ -2425,11 +2451,6 @@ cantonale.
 Principi della riscossione delle imposte
 
 1 Nella strutturazione delle imposte vanno considerati:
-
-55
-56
-
-34
 
 a.
 
@@ -2456,14 +2477,6 @@ f.
 
 la parità di trattamento delle persone giuridiche, indipendentemente dalla loro forma giuridica, fatta salva l’esenzione fiscale prevista dalla legge in casi
 speciali.
-Accettata nella votazione popolare del 24 set. 2000, in vigore dal 1° gen. 2001. Garanzia
-dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 5 4365).
-Accettata nella votazione popolare del 3 mar. 2013, in vigore dal 1° gen. 2014. Garanzia
-dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 5 3183).
-
-Basilea Campagna
-
-131.222.2
 
 2 Devono essere favoriti fiscalmente in particolare:
 
@@ -2481,7 +2494,7 @@ l’uso personale dell’abitazione da parte del proprietario.
 
 3 La sottrazione e la frode fiscali devono essere combattute con sanzioni efficaci.
 
-§ 133a57
+§ 133a59
 
 Legge fiscale semplice, facilmente comprensibile e trasparente
 
@@ -2500,7 +2513,17 @@ Perequazione finanziaria e quote fiscali dei Comuni
 2 La perequazione finanziaria è volta a instaurare condizioni equilibrate nel carico
 fiscale e nelle prestazioni dei Comuni.
 
+59
+
+Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 28 nov. 2011. Garanzia
+dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 2 195).
+
+35
+
+131.222.2
 § 135
+
+Costituzioni cantonali
 
 Base legale
 
@@ -2527,17 +2550,6 @@ Autonomia delle Chiese nazionali
 1 Le Chiese nazionali regolano i loro affari autonomamente, nei limiti fissati dalla
 
 Costituzione e dalla legge.
-57
-
-Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 28 nov. 2011. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 2 195).
-
-35
-
-131.222.2
-
-Costituzioni cantonali
-
 2 Gli Statuti ecclesiastici e le loro modifiche richiedono il consenso della maggioranza dei membri delle Chiese che partecipano al voto e l’approvazione del Consiglio di
 Stato. Il Consiglio di Stato accorda l’approvazione se lo statuto o la modifica non
 contraddice né al diritto federale né a quello cantonale.
@@ -2565,7 +2577,13 @@ Statuto.
 2 Le parrocchie sono enti di diritto pubblico con propria personalità giuridica.
 3 Lo Statuto ecclesiastico determina il ruolo e l’organizzazione delle parrocchie. Disciplina altresì la procedura per la riunione e la divisione di parrocchie.
 
+36
+
+Basilea Campagna
+
 § 140
+
+131.222.2
 
 Finanze
 
@@ -2597,13 +2615,7 @@ parrocchie.
 4 Il Tribunale amministrativo esamina se l’atto o la decisione impugnata è conforme
 al diritto federale, al diritto cantonale e, per quanto lo Statuto ecclesiastico lo preveda, al diritto della Chiesa nazionale.
 
-36
-
-Basilea Campagna
-
 § 142
-
-131.222.2
 
 Diocesi
 
@@ -2628,6 +2640,13 @@ Revisione totale
 1 In ogni caso, spetta al Popolo decidere se occorra intraprendere una revisione to-
 
 tale.
+
+37
+
+131.222.2
+
+Costituzioni cantonali
+
 2 La revisione totale è elaborata da una Costituente eletta dal Popolo secondo le
 
 disposizioni sull’elezione del Gran Consiglio. Le prescrizioni sulle incompatibilità e
@@ -2657,17 +2676,11 @@ Entrata in vigore
 
 La presente Costituzione entra in vigore il 1° gennaio successivo alla sua accettazione in votazione popolare e al conferimento della garanzia da parte dell’Assemblea
 federale.
-
-37
-
-131.222.2
 § 147
-
-Costituzioni cantonali
 
 Abrogazione del diritto anteriore
 
-1 La Costituzione del Cantone di Basilea Campagna del 4 aprile 189258 è abrogata.
+1 La Costituzione del Cantone di Basilea Campagna del 4 aprile 189260 è abrogata.
 2 Le disposizioni di contenuto contrario alla presente Costituzione cessano di avere
 
 vigore.
@@ -2688,7 +2701,18 @@ soltanto in via legislativa.
 Emanazione di nuovo diritto
 
 Se dev’essere emanato nuovo diritto, le autorità devono elaborarlo senza indugio.
+
+60
+
+38
+
+[Übersicht Systematische Gesetzessammlung (SGS) Basel-Landschaft, GS 14 177]
+
+Basilea Campagna
+
 § 150
+
+131.222.2
 
 Referendum facoltativo
 
@@ -2723,18 +2747,7 @@ quelle complementari.
 3 Le nuove autorità previste dalla presente Costituzione devono essere elette senza
 
 indugio.
-
-58
-
-38
-
-[Übersicht Systematische Gesetzessammlung (SGS) Basel-Landschaft, GS 14 177]
-
-Basilea Campagna
-
 § 153
-
-131.222.2
 
 Giurisdizione costituzionale
 
@@ -2745,13 +2758,24 @@ di giurisdizione costituzionale si applica per analogia la legge sulla giustizia
 Base costituzionale
 
 Le disposizioni concernenti l’adempimento di compiti pubblici prive di base costituzionale conformemente al § 90 rimangono in vigore fintanto che non saranno modificate.
-§ 15559
+§ 15561
 
 Liquidazione patrimoniale concernente il Laufental
 
 Le spese che dovessero risultare per il Cantone di Basilea Campagna dalla liquidazione patrimoniale con il Cantone di Berna concernente il Laufental sono considerate
 definitivamente accettate.
-§ 15660
+
+61
+
+Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia
+dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1 I 805).
+
+39
+
+131.222.2
+§ 15662
+
+Costituzioni cantonali
 
 Riduzione del periodo amministrativo in seguito al passaggio al
 modello «pubblico ministero»
@@ -2765,7 +2789,7 @@ b.
 
 il capo dell’Ufficio speciale dei giudici istruttori.
 
-§ 15761
+§ 15763
 
 Periodo amministrativo del Tribunale di procedura in materia penale
 
@@ -2774,22 +2798,19 @@ periodo amministrativo 2010–2014 termina appena saranno conclusi tutti i proce
 subentrerà al Tribunale di procedura in materia penale, sempre che il diritto federale
 non preveda un’altra competenza giurisdizionale.
 
-59
-60
-61
+62
+63
 
-Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia
-dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1 I 805).
+40
+
 Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
 dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
 Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
 dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
-
-39
 
 131.222.2
 
-Costituzioni cantonali
+Basilea-Campagna
 
 Indice delle materie
 I numeri indicano i § e parti di § della Costituzione
@@ -2843,8 +2864,6 @@ Autorità
 – comunali 45
 – comunali infliggenti multe 84
 – direttoriale cantonale 71
-
-40
 
 – incaricata di pronunciare sui rapporti di
 diritto litigiosi 141
@@ -2901,8 +2920,9 @@ Cantone al Consiglio
 – liquidazione patrimoniale concernente il
 Laufental 155
 
-Basilea-Campagna
+41
 
+131.222.2
 – territorio cantonale 39
 Bilancio
 – allestimento del bilancio annuo di previsione 66
@@ -2961,7 +2981,10 @@ nell’adempimento dei compiti pubblici 91
 – formazione
 – continua 97
 
-131.222.2
+42
+
+Costituzioni cantonali
+
 – professionale 97
 – garanzia
 – dei mezzi di esistenza 16
@@ -3023,9 +3046,8 @@ Cantone 60
 – settore scolastico 96
 – sicurezza pubblica 92
 
-41
+Basilea-Campagna
 
-131.222.2
 – Stato sovrano nella Confederazione ingresso, 1
 – statuto del 1
 – stranieri
@@ -3083,10 +3105,7 @@ Commissione (i) 69 ss
 – commissioni del Gran Consiglio 60
 – responsabilità dei commissari delle 60
 
-42
-
-Costituzioni cantonali
-
+131.222.2
 – istituzione di commissioni 64, 69
 Compiti pubblici 90 ss
 – altri enti che svolgono compiti pubblici 80
@@ -3146,8 +3165,9 @@ politico 46
 – giurisdizione costituzionale 86
 – imposte comunali 132
 
-Basilea-Campagna
+43
 
+131.222.2
 – integrazione sociale 95
 – lingua ufficiale 57
 – mezzi di esistenza 16
@@ -3208,7 +3228,9 @@ Comuni 60
 – trasporti 120
 – vigilanza sui 45
 
-131.222.2
+44
+
+Costituzioni cantonali
 
 Comunità religiose
 – altre 136
@@ -3270,9 +3292,7 @@ Consorzi
 – imposte 130
 – tributi 130
 
-43
-
-131.222.2
+Basilea-Campagna
 
 Convenzioni
 – collaborazione
@@ -3282,6 +3302,7 @@ Convenzioni
 – Curia papale 142
 – Diocesi 142
 Corpo elettorale 22
+Cose pubbliche 118
 Costituente
 – elezione della 144
 – revisione totale della costituzione 144
@@ -3330,12 +3351,9 @@ Dignità umana
 – inammissibilità di
 – altri trattamenti contrari alla 15
 – tortura 15
+
+131.222.2
 – inviolabilità della 5
-
-44
-
-Costituzioni cantonali
-
 Diritto (i) ingresso
 – attività amministrativa 76
 – attuazione dei diritti fondamentali 14
@@ -3393,10 +3411,11 @@ Diritto (i) ingresso
 – proprietà 6
 – protezione
 – del domicilio 6
+
+45
+
+131.222.2
 – del segreto epistolare 6
-
-Basilea-Campagna
-
 – dall’abuso dei dati 6
 – della sfera privata 6
 – delle telecomunicazioni 6
@@ -3428,7 +3447,7 @@ Durata
 – degli Stati 24
 – nazionale 24
 – presidente del Gran Consiglio 68
-– vicepresidente del Gran Consiglio 68
+– vicepresidenti del Gran Consiglio 68
 Eleggibilità
 – condizioni di 50
 Elezioni e nomina
@@ -3454,9 +3473,12 @@ volontà del corpo elettorale 22
 – membri straordinari dei tribunali 87
 – partecipare alle elezioni 22
 – revisione totale 144
-– segreto del voto 23
 
-131.222.2
+46
+
+Costituzioni cantonali
+
+– segreto del voto 23
 – sistema
 – maggioritario 27
 – proporzionale 27
@@ -3513,11 +3535,10 @@ Gran Consiglio 61 ss
 – del 70
 – dei tribunali 87
 – partecipazione nel Cantone 49
+
+Basilea-Campagna
+
 – pianificazione 65, 73
-
-45
-
-131.222.2
 – procedura elettorale del 27
 – pubblicità dei dibattiti del 55
 – rapporto del difensore al 89
@@ -3575,12 +3596,9 @@ Imposte
 – riscossione delle imposte 133
 – imposta di culto 140
 Indennità
+
+131.222.2
 – a titolo di riparazione morale 13
-
-46
-
-Costituzioni cantonali
-
 – espropriazione o d’importante restrizione
 della proprietà 13
 Incompatibilità 51, 72
@@ -3632,10 +3650,11 @@ Libertà
 – protezione dei 6
 – diritto in caso di privazione della libertà di
 movimento 9
+
+47
+
+131.222.2
 – esame della privazione della 9
-
-Basilea-Campagna
-
 – libertà
 – d’azione 45
 – d’informazione 6
@@ -3691,10 +3710,13 @@ Organizzazione/i 44
 – politiche 35
 Pace
 – elezioni del giudice di 25
+
+48
+
+Costituzioni cantonali
+
 – giurisdizione civile 83
-
-131.222.2
-
+Parcheggio agevolato 1183
 Parità
 – dei sessi 8
 – di trattamento
@@ -3749,12 +3771,11 @@ Proprietà
 – d’importante restrizione della 13
 – espropriazione 13
 – promozione dell’accesso alla 106a
+
+Basilea-Campagna
+
 – protezione della 6
 Protezione
-
-47
-
-131.222.2
 – protezione
 – dall’abuso dei dati 6
 – dei lavoratori 104
@@ -3809,13 +3830,10 @@ Scuola (e)
 – misure compensative 100
 – scuole
 – specializzate 98
+
+131.222.2
 – universitarie 98
 – scuole
-
-48
-
-Costituzioni cantonali
-
 – non statali 99
 – sostegno delle 99
 – vigilanza 99
@@ -3868,11 +3886,12 @@ nazionali 141
 – decisioni di ultima istanza delle Chiese
 nazionali 141
 – elezione
+
+49
+
+131.222.2
 – degli altri membri dei tribunali cantonali 76
 – del presidente 76
-
-Basilea-Campagna
-
 – del vicepresidente 76
 – esamine della privazione della libertà 9
 – giurisdizione amministrativa 85
@@ -3927,7 +3946,9 @@ pubblici 76
 – vigilanza del Tribunale cantonale sui
 tribunali del Cantone 87
 
-131.222.2
+50
+
+Costituzioni cantonali
 
 Vita
 – garanzia del diritto alla 6
@@ -3970,10 +3991,14 @@ Voto
 – intero 1
 – obbligatorio 30
 
-49
+Basilea Campagna
 
 131.222.2
 
-50
+51
+
+131.222.2
+
+52
 
 Costituzioni cantonali
