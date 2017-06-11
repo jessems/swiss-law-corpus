@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 14 ottobre 2012 (Cost.-GE)"
 short: "Cost.-GE"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20130601-it-pdf-a.pdf"
+version: "2017-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20170612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20170612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ della Repubblica e Cantone di Ginevra
 131.234
 
 (Cost.-GE)
-del 14 ottobre 2012 (Stato 20 marzo 2014)1
+del 14 ottobre 2012 (Stato 12 giugno 2017)1
 
 Preambolo
 Il Popolo di Ginevra,
@@ -54,7 +54,6 @@ Esercizio della sovranità
 
 suoi rappresentanti eletti. Tutti i poteri politici e tutte le funzioni pubbliche non sono
 altro che una delega della suprema autorità del Popolo.
-
 Accettata nella votazione popolare del 14 ott. 2012, in vigore dal 1° giu. 2013. Garanzia
 federale del 20 mar. 2014 (FF 2014 2701, 2013 7969 7977).
 1
@@ -102,11 +101,8 @@ Diritto di cittadinanza
 La legge disciplina l’acquisto e la perdita della cittadinanza ginevrina.
 
 Art. 7
-
 Stemma e motto
-
 1 Lo stemma della Repubblica e Cantone di Ginevra rappresenta la
-
 fusione dell’aquila nera con testa coronata su fondo giallo e della
 chiave d’oro su fondo rosso. Il cimiero rappresenta un sole che si leva
 sul bordo superiore e che riporta il trigramma IHS in lettere greche.
@@ -396,6 +392,7 @@ Libertà sindacale
 2 Nessuno deve subire pregiudizi a causa della sua appartenenza a un sindacato o a
 
 causa della sua attività sindacale.
+3 Le informazioni sindacali sono consultabili sul posto di lavoro.
 
 6
 
@@ -403,7 +400,6 @@ causa della sua attività sindacale.
 
 Ginevra
 
-3 Le informazioni sindacali sono consultabili sul posto di lavoro.
 4 I conflitti sono innanzitutto composti in via negoziale o conciliativa.
 
 Art. 37
@@ -441,11 +437,8 @@ Garanzie procedurali
 
 ragionevole.
 2 Il diritto d’essere sentiti è garantito.
-
-Chi non dispone dei mezzi necessari ha diritto alla gratuità della procedura se la
+3 Chi non dispone dei mezzi necessari ha diritto alla gratuità della procedura se la
 sua causa non sembra priva di probabilità di successo.
-
-3
 
 Art. 41
 
@@ -465,18 +458,18 @@ tra privati.
 4 Lo Stato dispensa l’educazione al rispetto della dignità umana e dei diritti fonda-
 
 mentali.
-
-7
-
-131.234
 Art. 42
-
-Costituzioni cantonali
 
 Valutazione
 
 L’attuazione dei diritti fondamentali è valutata periodicamente in maniera indipendente.
+
+7
+
+131.234
 Art. 43
+
+Costituzioni cantonali
 
 Limitazioni dei diritti fondamentali
 
@@ -540,14 +533,14 @@ c)
 la scadenza del termine stabilito dalla Costituzione per la trattazione di
 un’iniziativa;
 
-131.234
-
-Ginevra
-
 d)
 
 l’accertamento da parte del Consiglio di Stato della riuscita formale di una
 domanda di referendum.
+
+131.234
+
+Ginevra
 
 Art. 47
 
@@ -611,11 +604,6 @@ il Gran Consiglio;
 b)
 
 il Consiglio di Stato;
-9
-
-131.234
-
-Costituzioni cantonali
 
 c)
 
@@ -624,8 +612,12 @@ i magistrati del potere giudiziario;
 d)
 
 la Corte dei conti;
+9
 
+131.234
 e)
+
+Costituzioni cantonali
 
 la deputazione ginevrina al Consiglio degli Stati.
 
@@ -688,19 +680,19 @@ Iniziativa costituzionale
 1 Il quattro per cento dei titolari dei diritti politici può presentare al Gran Consiglio
 
 una proposta di revisione totale o parziale della Costituzione.
+2 La
+
+proposta può rivestire la forma di progetto elaborato (iniziativa elaborata)
+oppure una forma generica, da elaborare mediante una revisione della Costituzione
+
 10
 
 131.234
 
 Ginevra
 
-2 La
-
-proposta può rivestire la forma di progetto elaborato (iniziativa elaborata)
-oppure una forma generica, da elaborare mediante una revisione della Costituzione
 (iniziativa non elaborata). Un’iniziativa parzialmente elaborata è considerata come
 non elaborata.
-
 3 Dopo la sua pubblicazione, un’iniziativa costituzionale non può essere trasformata
 
 in iniziativa legislativa.
@@ -883,18 +875,18 @@ Tali leggi entrano in vigore immediatamente.
 
 meno che nel frattempo non sia stata accettata dal corpo elettorale. La legge decaduta non può essere rinnovata secondo la procedura d’urgenza.
 
-13
-
-131.234
-
-Costituzioni cantonali
-
 Capitolo 5: Iniziativa popolare comunale
 Art. 71
 
 Principi
 
 1 Può chiedere al Consiglio comunale di deliberare su un oggetto determinato:
+
+13
+
+131.234
+
+Costituzioni cantonali
 
 a)
 
@@ -959,13 +951,6 @@ ha approvato l’iniziativa o ha deciso di opporvi un controprogetto.
 2 Tali termini sono imperativi. In caso di impugnazione sono sospesi fino al pronun-
 
 ciamento.
-
-14
-
-131.234
-
-Ginevra
-
 Art. 75
 
 Votazione
@@ -976,6 +961,12 @@ elettorale.
 2 L’iniziativa non ancora trattata dopo la scadenza del termine di cui all’articolo 74
 
 capoverso 1 lettera b o c è sottoposta al corpo elettorale.
+14
+
+131.234
+
+Ginevra
+
 3 Il controprogetto che il Consiglio comunale oppone a un’iniziativa è sottoposto al
 
 corpo elettorale se l’iniziativa non è ritirata. Il corpo elettorale si pronuncia separatamente sull’iniziativa e sul controprogetto, poi indica la propria preferenza rispondendo a una domanda sussidiaria.
@@ -1029,19 +1020,18 @@ Clausola d’urgenza
 
 urgenti con una decisione del Consiglio comunale presa a maggioranza dei due terzi
 dei voti espressi, senza contare le astensioni, ma almeno a maggioranza dei membri.
-
-15
-
-131.234
-
-Costituzioni cantonali
-
 2 Se è chiesto il referendum contro una delibera che verte su un regolamento o un
 
 decreto di portata generale, la delibera decade un anno dopo essere entrata in vigore,
 a meno che nel frattempo non sia stata accettata dal corpo elettorale. La delibera
 decaduta non può essere rinnovata secondo la procedura d’urgenza. Contro le altre
 delibere dichiarate urgenti è escluso il referendum.
+
+15
+
+131.234
+
+Costituzioni cantonali
 
 Titolo quarto: Autorità
 Capitolo 1: Gran Consiglio
@@ -1090,8 +1080,6 @@ dei conti.
 
 2 È altresì incompatibile con le seguenti funzioni:
 
-16
-
 a)
 
 stretto collaboratore dei consiglieri di Stato e del cancelliere dello Stato;
@@ -1105,10 +1093,6 @@ c)
 quadro superiore dell’amministrazione cantonale e degli istituti autonomi di
 diritto pubblico.
 
-131.234
-
-Ginevra
-
 Art. 84
 
 Indipendenza
@@ -1120,6 +1104,13 @@ pubblici i loro legami con gruppi d’interesse.
 
 hanno un conflitto di interessi oppure quando hanno collaborato all’elaborazione
 della proposta o del parere del Consiglio di Stato in veste di membri dell’amministrazione cantonale.
+
+16
+
+131.234
+
+Ginevra
+
 Art. 85
 
 Immunità
@@ -1173,19 +1164,21 @@ Commissioni
 1 Il Gran Consiglio costituisce commissioni al fine di preparare i propri dibattiti. La
 
 legge ne limita il numero.
-17
+2 Per via legislativa può delegare determinate decisioni alle commissioni. Può sem-
 
-131.234
-
-Costituzioni cantonali
-
-2 Per via legislativa può delegare determinate decisioni alle commissioni. Può sempre proporre un determinato oggetto.
+pre proporre un determinato oggetto.
 3 Le commissioni dispongono del personale e dei mezzi tecnici necessari allo svol-
 
 gimento del loro mandato.
 4 Possono procurarsi informazioni, consultare documenti, svolgere indagini e ottene-
 
 re la collaborazione attiva del potere esecutivo.
+
+17
+
+131.234
+
+Costituzioni cantonali
 
 Sezione 4:
 
@@ -1231,13 +1224,6 @@ Perseguimento penale
 Il perseguimento penale dei membri del Consiglio di Stato, dei magistrati del potere
 giudiziario e della Corte dei conti per infrazioni commesse nell’esercizio delle loro
 funzioni è sottoposta a previa autorizzazione del Gran Consiglio.
-
-18
-
-131.234
-
-Ginevra
-
 Art. 96
 
 Finanze
@@ -1251,6 +1237,13 @@ Voto del bilancio di previsione
 Nel votare il bilancio di previsione, il Gran Consiglio non può superare l’importo
 totale delle spese indicate nel progetto che gli è presentato se non prevede nel contempo la relativa copertura finanziaria. Il prestito non può essere considerato una
 copertura finanziaria.
+
+18
+
+131.234
+
+Ginevra
+
 Art. 98
 
 Alienazione di beni fondiari
@@ -1294,12 +1287,6 @@ Potere esecutivo
 
 Il Consiglio di Stato esercita il potere esecutivo.
 
-19
-
-131.234
-
-Costituzioni cantonali
-
 Sezione 2
 
 Composizione
@@ -1325,6 +1312,11 @@ ogni altro mandato elettivo;
 b)
 
 ogni altra attività lucrativa.
+19
+
+131.234
+
+Costituzioni cantonali
 
 2 L’impresa appartenente a un consigliere di Stato o in cui un consigliere di Stato
 
@@ -1364,12 +1356,6 @@ la proposta del Consiglio di Stato.
 timento è incaricato in particolare di curare le relazioni esterne, le relazioni con la
 Ginevra internazionale e la coerenza dell’operato governativo.
 
-20
-
-131.234
-
-Ginevra
-
 Sezione 4:
 
 Competenza
@@ -1390,6 +1376,13 @@ Presenta le modifiche al Gran Consiglio.
 5 Il Consiglio di Stato garantisce un’analisi sul lungo periodo, indipendentemente
 
 dalla durara della legislatura.
+
+20
+
+131.234
+
+Ginevra
+
 Art. 108
 
 Bilancio di previsione e rendiconto
@@ -1426,12 +1419,7 @@ Politica estera
 1 Il Consiglio di Stato attua la politica estera del Cantone.
 2 Sottopone al Gran Consiglio un piano d’azione per la durata della legislatura.
 
-21
-
-131.234
 Art. 112
-
-Costituzioni cantonali
 
 Sicurezza
 
@@ -1452,7 +1440,12 @@ provvedimenti necessari per proteggere la popolazione. Ne informa il Gran Consig
 3 Le misure disposte in stato di necessità permangono valide se il Gran Consiglio le
 
 approva. Altrimenti, decadono al più tardi un anno dopo.
+21
+
+131.234
 Art. 114
+
+Costituzioni cantonali
 
 Cancelleria di Stato
 
@@ -1484,8 +1477,6 @@ Organizzazione
 
 1 La giustizia è amministrata da:
 
-22
-
 a)
 
 il pubblico ministero;
@@ -1493,10 +1484,6 @@ il pubblico ministero;
 b)
 
 le giurisdizioni in materia costituzionale, amministrativa, civile e penale.
-
-131.234
-
-Ginevra
 
 2 I tribunali d’eccezione sono vietati.
 3 La giustizia è amministrata con diligenza.
@@ -1520,6 +1507,13 @@ Opinioni divergenti
 
 Le decisioni delle giurisdizioni di secondo grado possono comportare opinioni
 divergenti.
+
+22
+
+131.234
+
+Ginevra
+
 Art. 120
 
 Mediazione
@@ -1560,12 +1554,6 @@ gruppi professionali.
 
 in Svizzera per almeno otto anni, di cui almeno l’ultimo nel Cantone.
 
-23
-
-131.234
-
-Costituzioni cantonali
-
 Sezione 3:
 
 Corte costituzionale
@@ -1599,6 +1587,12 @@ Principi
 1 I magistrati del potere giudiziario sottostanno alla vigilanza del Consiglio superiore
 
 della magistratura.
+23
+
+131.234
+
+Costituzioni cantonali
+
 2 La legge può affidare le funzioni di Consiglio superiore della magistratura a un
 
 organo intercantonale.
@@ -1631,13 +1625,6 @@ privati sovvenzionati o nei quali i poteri pubblici esercitano un’influenza pr
 
 relazioni rese pubbliche che possono comportare raccomandazioni. Le relazioni
 sono comunicate al Consiglio di Stato, al Gran Consiglio e all’ente controllato.
-
-24
-
-131.234
-
-Ginevra
-
 3 La Corte dei conti esercita il proprio controllo in base ai criteri della legalità delle
 
 attività, della regolarità dei conti e del buon impiego dei fondi pubblici. È anche
@@ -1662,6 +1649,13 @@ Segreto d’ufficio
 1 Nessuno può far valere il segreto d’ufficio di fronte alla Corte dei conti. Sono fatti
 
 salvi il segreto fiscale e gli altri segreti istituiti dalla legge.
+
+24
+
+131.234
+
+Ginevra
+
 2 La Corte dei conti può chiedere lo scioglimento dai segreti previsti dalla legge
 
 mediante richiesta motivata che fissi i limiti e le finalità dell’indagine.
@@ -1695,13 +1689,7 @@ Partecipazione
 I Comuni promuovono la partecipazione della popolazione all’elaborazione della
 pianificazione e delle decisioni comunali. Le autorità riferiscono in merito nella
 motivazione delle loro decisioni.
-
-25
-
-131.234
 Art. 135
-
-Costituzioni cantonali
 
 Concertazione
 
@@ -1726,6 +1714,11 @@ Vigilanza
 
 I Comuni sottostanno alla vigilanza del Consiglio di Stato che provvede affinché
 esercitino le loro competenze conformemente a quanto stabilito dalla legge.
+25
+
+131.234
+
+Costituzioni cantonali
 
 Sezione 2:
 
@@ -1763,12 +1756,6 @@ Consiglio comunale
 zione del Comune.
 3 Il Consiglio comunale è eletto ogni cinque anni secondo il sistema proporzionale.
 
-26
-
-131.234
-
-Ginevra
-
 Art. 141
 
 Esecutivo comunale
@@ -1802,6 +1789,13 @@ tivo comunale.
 2 Il mandato di membro del Consiglio comunale è incompatibile con le funzioni
 
 seguenti:
+
+26
+
+131.234
+
+Ginevra
+
 a)
 
 stretto collaboratore dei membri dell’Esecutivo;
@@ -1839,12 +1833,7 @@ altri Cantoni e le regioni confinanti. Promuove le iniziative comunali e i parte
 tra attori pubblici e privati.
 3 I diritti di partecipazione democratica sono garantiti.
 
-27
-
-131.234
 Art. 145
-
-Costituzioni cantonali
 
 Politica regionale
 
@@ -1869,11 +1858,16 @@ una politica improntata alla solidarietà internazionale sostenendo la
 protezione e la realizzazione dei diritti umani, la pace, l’azione umanitaria e la
 cooperazione allo sviluppo.
 
-3
-Prende tutte le iniziative utili a tal fine e mette a disposizione i relativi mezzi,
+3 Prende tutte le iniziative utili a tal fine e mette a disposizione i relativi mezzi,
+
 coordinando le proprie attività con la Confederazione.
 
+27
+
+131.234
 Art. 147
+
+Costituzioni cantonali
 
 Accoglienza
 
@@ -1908,13 +1902,7 @@ Obiettivi sociali
 
 a)
 
-28
-
 sopperire ai propri bisogni e a quelli della propria famiglia con un lavoro appropriato, svolto in condizioni eque;
-
-131.234
-
-Ginevra
 
 b)
 
@@ -1936,11 +1924,15 @@ Valutazione
 1 Lo Stato valuta regolarmente la pertinenza, l’efficacia e l’efficenza della propria
 
 azione.
-2 Si assicura
+2 Si assicura che le ripercussioni finanziarie della propria attività siano sotto control-
 
-che le ripercussioni finanziarie della propria attività siano sotto con-
+lo.
 
-trollo.
+28
+
+131.234
+
+Ginevra
 
 Capitolo 2: Finanze pubbliche
 Art. 152
@@ -1985,12 +1977,7 @@ le donazioni e i legati.
 
 2 Lo Stato può far ricorso a prestiti.
 
-29
-
-131.234
 Art. 155
-
-Costituzioni cantonali
 
 Fiscalità
 
@@ -2017,9 +2004,13 @@ costituisca una minaccia per gli interessi delle generazioni future.
 2 Un preventivo di funzionamento deficitario può essere approvato solo dalla mag-
 
 gioranza dei membri del Gran Consiglio.
-3 Lo Stato verifica periodicamente l’efficacia, la necessità e la sostenibilità finanzia-
+29
 
-ria delle prestazioni che fornisce e delle sovvenzioni che accorda. Rinuncia alle
+131.234
+
+Costituzioni cantonali
+
+3 Lo Stato verifica periodicamente l’efficacia, la necessità e la sostenibilità finanziaria delle prestazioni che fornisce e delle sovvenzioni che accorda. Rinuncia alle
 prestazioni e alle sovvenzioni che non dovessero soddisfare tali condizioni.
 
 Capitolo 3: Compiti pubblici
@@ -2048,13 +2039,6 @@ Acqua
 
 idrico è garantito in modo che la qualità e la quantità
 dell’acqua siano sufficienti. La risorsa idrica deve essere preservata ed economizzata.
-
-30
-
-131.234
-
-Ginevra
-
 2 Fatti salvi i diritti privati validamente costituiti, il lago, i corsi d’acqua, le falde
 
 freatiche sotterranee principali e profonde, così come sono definiti dalla legge, sono
@@ -2080,6 +2064,12 @@ Caccia
 
 La caccia a mammiferi e uccelli è vietata. Sono fatti salvi i provvedimenti ufficiali di
 regolazione della fauna.
+
+30
+
+131.234
+
+Ginevra
 
 Sezione 2:
 
@@ -2115,12 +2105,6 @@ Accesso alle rive
 
 Lo Stato garantisce il libero accesso alle rive del lago e dei corsi d’acqua nel rispetto
 dell’ambiente e degli interessi pubblici e privati preponderanti.
-
-31
-
-131.234
-
-Costituzioni cantonali
 
 Sezione 3
 
@@ -2159,7 +2143,13 @@ sociali.
 3 La collaborazione tra lo Stato e le imprese private per il conseguimento di tali
 
 obiettivi è incoraggiata.
+
+31
+
+131.234
 Art. 168
+
+Costituzioni cantonali
 
 Servizi industriali
 
@@ -2192,12 +2182,6 @@ Sottosuolo e geotermia
 1 Il Cantone ha il diritto esclusivo di sfruttare le risorse del sottosuolo e la geotermia.
 2 Può esercitarlo direttamente o incaricare terzi.
 
-32
-
-131.234
-
-Ginevra
-
 Sezione 4:
 
 Sanità
@@ -2225,6 +2209,12 @@ globale ai pazienti.
 3 Coordina gli operatori del sistema sanitario e ne promuove la collaborazione affin-
 
 ché siano offerte prestazioni di qualità in un’ottica di efficienza.
+32
+
+131.234
+
+Ginevra
+
 Art. 173
 
 Professioni del settore sanitario
@@ -2257,13 +2247,7 @@ Art. 176
 Protezione contro il fumo passivo
 
 È vietato fumare nei luoghi pubblici interni o chiusi, in particolare quelli che sottostanno a un’autorizzazione di esercizio.
-
-33
-
-131.234
 Art. 177
-
-Costituzioni cantonali
 
 Cani pericolosi
 
@@ -2290,7 +2274,12 @@ te di abitazioni che rispondano alle diverse esigenze della popolazione.
 esigenze primarie della popolazione.
 5 Lotta contro la speculazione fondiaria.
 
+33
+
+131.234
 Art. 179
+
+Costituzioni cantonali
 
 Costruzione di abitazioni
 
@@ -2327,12 +2316,6 @@ Altre misure
 1 Lo Stato prende le misure necessarie a rimettere sul mercato alloggi lasciati vuoti a
 
 fini speculativi.
-34
-
-131.234
-
-Ginevra
-
 2 Vigila affinché sia sempre disponibile un numero minimo di abitazioni popolari.
 3 Prende tutte le misure atte a evitare che le persone vengano a trovarsi senza un
 alloggio, segnatamente in caso di evacuazione forzata.
@@ -2358,6 +2341,12 @@ Comuni.
 
 re il ricorso alla forza. Le persone interessate sono tenute a dare il loro contributo in
 tal senso.
+
+34
+
+131.234
+
+Ginevra
 
 Sezione 7:
 
@@ -2395,12 +2384,7 @@ biente e di prossimità.
 2 Promuove i prodotti agricoli del Cantone.
 3 Sostiene la formazione e l’impiego nell’agricoltura.
 
-35
-
-131.234
 Art. 188
-
-Costituzioni cantonali
 
 Consumo
 
@@ -2431,6 +2415,11 @@ ficatorie, energetiche, di protezione dell’ambiente e della circolazione.
 
 gli spostamenti puntando alla complementarietà, alla sicurezza e alla
 fluidità dei diversi mezzi di trasporto pubblici e privati.
+35
+
+131.234
+
+Costituzioni cantonali
 
 3 Garantisce la libertà individuale di scelta del modo di trasporto.
 4 Promuove la mobilità dolce.
@@ -2459,11 +2448,19 @@ trasporto pubblico e di mobilità dolce sono complementari ai progetti di costru
 di abitazioni e a quelli relativi all’impiego, al commercio e alle attività ricreative.
 3 Lo Stato può concludere accordi di partenariato con il settore privato.
 
-36
+Art. 192A2
 
-131.234
+Trasversale lacustre
 
-Ginevra
+1 Per ovviare ai problemi di capacità delle vie di comunicazione, accrescere la pro-
+
+sperità della regione e migliorare la qualità di vita, il Cantone realizza una Trasversale lacustre che permetta di completare la circonvallazione di Ginevra.
+2 Per accelerare la realizzazione dell’opera, è preso in considerazione, oltre al finan-
+
+ziamento da parte della Confederazione, un partenariato con il settore privato.
+3 Lo Stato adotta misure collaterali. In particolare, si basa sulla Trasversale lacustre
+
+per definire l’assetto delle rive d’intesa con i Comuni interessati, ridurre le immissioni nocive nelle aree urbane, accrescere l’efficienza dei trasporti pubblici, promuovere la mobilità dolce e creare nuovi spazi pubblici.
 
 Sezione 9:
 
@@ -2476,6 +2473,10 @@ Principi
 1 Lo Stato organizza e finanzia un insegnamento pubblico, laico e di qualità.
 2 L’insegnamento pubblico ha come obiettivi principali:
 
+2
+
+36
+
 a)
 
 la trasmissione e l’acquisizione di conoscenze e di competenze;
@@ -2483,6 +2484,13 @@ la trasmissione e l’acquisizione di conoscenze e di competenze;
 b)
 
 la promozione dei valori umanistici e della cultura scientifica;
+
+Accettato in votazione popolare il 5 giu. 2016, in vigore dal 2 lug. 2016. Garanzia dell’AF
+del 12 giu. 2017 (FF 2017 3803 art. 4 lett. b 1307).
+
+131.234
+
+Ginevra
 
 c)
 
@@ -2530,12 +2538,6 @@ Insegnamento privato
 Gli istituti privati contribuiscono all’offerta di formazione. La legge ne disciplina la
 procedura di autorizzazione e la vigilanza.
 
-37
-
-131.234
-
-Costituzioni cantonali
-
 Sezione 10: Custodia prescolastica e parascolastica
 Art. 200
 
@@ -2551,6 +2553,12 @@ Organizzazione
 2 Valutano le necessità, pianificano, coordinano e favoriscono la creazione di posti
 
 di custodia.
+37
+
+131.234
+
+Costituzioni cantonali
+
 3 Il Cantone è responsabile del controllo degli spazi di custodia diurna.
 
 Art. 202
@@ -2593,13 +2601,6 @@ economico delle famiglie.
 3 Garantisce, a complemento di quanto previsto dal diritto federale, un congedo di
 
 almeno 16 settimane in caso di maternità o di adozione.
-
-38
-
-131.234
-
-Ginevra
-
 Art. 206
 
 Solidarietà intergenerazionale
@@ -2619,6 +2620,12 @@ l’accesso dei fanciulli e dei giovani all’insegnamento artistico e alla
 
 cultura.
 3 Promuove la pratica sportiva di fanciulli e giovani.
+
+38
+
+131.234
+
+Ginevra
 
 Art. 208
 
@@ -2653,15 +2660,7 @@ Associazioni e volontariato
 
 collettiva.
 2 Rispetta l’autonomia delle associazioni.
-3
-
-Può stringere partenariati per attività di interesse generale.
-
-39
-
-131.234
-
-Costituzioni cantonali
+3 Può stringere partenariati per attività di interesse generale.
 
 Sezione 12: Azione sociale
 Art. 212
@@ -2687,7 +2686,13 @@ quelle delle assicurazioni sociali.
 3 Lo Stato mette in atto la propria azione sociale e offre aiuto sociale in collabora-
 
 zione con le istituzioni pubbliche e private.
+
+39
+
+131.234
 Art. 214
+
+Costituzioni cantonali
 
 Ospizio generale
 
@@ -2716,21 +2721,13 @@ Art. 216
 
 Arte e cultura
 
-1 Lo Stato promuove la creazione artistica e le attività culturali.
-
-Garantisce la loro
+1 Lo Stato promuove la creazione artistica e le attività culturali. Garantisce la loro
 
 diversificazione e accessibilità.
 2 A tale scopo mette a disposizione mezzi finanziari, spazi e strumenti di lavoro
 
 adeguati.
 3 Incoraggia gli scambi culturali.
-
-40
-
-131.234
-
-Ginevra
 
 Art. 217
 
@@ -2759,6 +2756,12 @@ Attività ricreative e sport
 
 1 Lo Stato agevola l’accesso della popolazione ad attività ricreative diversificate.
 2 Promuove e sostiene lo sport nelle sue pratiche educative, popolari e di alto livello.
+
+40
+
+131.234
+
+Ginevra
 
 Art. 220
 
@@ -2792,15 +2795,9 @@ Art. 222
 Controllo esterno e revisione
 
 1 Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
-2 La revisione dei conti dello Stato è assicurata da un organo esterno indipentente
+2 La revisione dei conti dello Stato è assicurata dalla Corte dei Conti.3
 
-designato dal Gran Consiglio. Può trattarsi della Corte dei Conti.
-41
-
-131.234
 Art. 223
-
-Costituzioni cantonali
 
 Segreto d’ufficio
 
@@ -2817,7 +2814,18 @@ Entrata in vigore
 2 Gli articoli 229 capoverso 2 e 231 entrano in vigore al momento dell’approvazione
 
 della presente Costituzione da parte del corpo elettorale.
+
+3
+
+Accettato in votazione popolare il 28 feb. 2016, in vigore dal 30 mar. 2016. Garanzia
+dell’AF del 12 giu. 2017 (FF 2017 3803 art. 4 lett. a 1307).
+
+41
+
+131.234
 Art. 225
+
+Costituzioni cantonali
 
 Abrogazione del diritto anteriore
 
@@ -2859,12 +2867,6 @@ Disposizione transitoria dell’articolo 48 capoverso 4
 
 ria di protezione degli adulti può sospendere i diritti politici giusta l’articolo 48
 capoverso 4. Decide in merito all’entità della sospensione.
-42
-
-131.234
-
-Ginevra
-
 2 Le persone private dei diritti politici al momento dell’entrata in vigore della pre-
 
 sente Costituzione restano prive di tali diritti fino alla decisione di un’autorità giudiziaria, ma al massimo per tre anni. Possono rivolgersi in qualsiasi momento all’autorità indicata nel capoverso precedente o all’autorità giudiziaria designata dalla legge
@@ -2875,14 +2877,20 @@ Art. 229
 Disposizione transitoria degli articoli 56‒64 e 71‒76
 (Iniziative popolari)
 
-1
+1 Alle
 
-Alle iniziative popolari pubblicate prima dell’entrata in vigore della presente
+iniziative popolari pubblicate prima dell’entrata in vigore della presente
 Costituzione si applica il diritto anteriore.
 
-2
+2 Le iniziative costituzionali pendenti sono trasformate dal Gran Consiglio in proget-
 
-Le iniziative costituzionali pendenti sono trasformate dal Gran Consiglio in progetti di revisione della presente Costituzione.(a)
+ti di revisione della presente Costituzione.(a)
+
+42
+
+131.234
+
+Ginevra
 
 Art. 230
 
@@ -2932,16 +2940,11 @@ Art. 231
 
 (a)
 
-Disposizione transitoria degli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1
+Disposizione transitoria degli articoli 56 capoverso 1, 57
+capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1
 
 Entro 30 giorni dall’entrata in vigore della presente Costituzione, il Consiglio di
 Stato definisce il numero di firme richieste per la riuscita di un’iniziativa o di una
-43
-
-131.234
-
-Costituzioni cantonali
-
 domanda di referendum conformememente agli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1.
 Art. 232
 
@@ -2960,6 +2963,12 @@ Disposizione transitoria dell’articolo 82
 
 Fino all’emanazione di una legislazione di applicazione, i deputati supplenti sono
 eletti conformemente ai seguenti principi:
+43
+
+131.234
+
+Costituzioni cantonali
+
 a)
 
 ogni lista che ha ottenuto dei seggi ha diritto a un numero di deputati supplenti pari a un terzo del numero di tali seggi;
@@ -3008,397 +3017,1019 @@ I verbali delle Commissioni dell’Assemblea costituente sono pubblici.
 
 Ginevra
 
-Indice
-Titolo primo: Disposizioni generali
-Repubblica e Cantone di Ginevra ...................................................Art. 1
-Esercizio della sovranità .................................................................Art. 2
-Laicità .............................................................................................Art. 3
-Territorio.........................................................................................Art. 4
-Lingua .............................................................................................Art. 5
-Diritto di cittadinanza .....................................................................Art. 6
-Stemma e motto ..............................................................................Art. 7
-Scopi ...............................................................................................Art. 8
-Principi dell’attività pubblica .........................................................Art. 9
-Sviluppo sostenibile......................................................................Art. 10
-Informazione.................................................................................Art. 11
-Responsabilità...............................................................................Art. 12
-Responsabilità individuale............................................................Art. 13
+Indice delle materie
+I numeri indicano gli art. e parti di art. della Costituzione
+Amministrazione
+– alta vigilanza del Gran Consiglio sull’
+94
+– astensione dei membri del Gran Consiglio 84
+– controllo da parte della corte dei conti
+dell’ 128
+– incompatibilità del mandato di membro
+– del Consiglio comunale 142
+– del Gran Consiglio 83
+– dell’Esecutivo comunale 142
+– organizzazione dell’106
+– organo di
+– mediazione 115
+– verifica interno vigilante sull’ 221
+– rapporti del Consiglio di Stato con 89
+– resoconto sull’attività dell’ 108
+Amnistia 100
+– generale 100
+– particolare 100
+Asili nido 203
+Associazione(i)
+– autonomia delle 211
+– di comuni 202
+– finanziamento 202
+– garanzia della libertà di 31
+– riconoscimento statale delle 211
+Autorità 80ss
+– aggregazioni 139
+– collaborazione per conseguire gli scopi
+dello Stato 2
+– del Comune 140
+– Consiglio comunale 140
+– esecutivo comunale 141
+– incompatibilità 142
+– dello Stato 2
+– diritti politici delle persone permanentemente incapaci di discernimento 48
+– diritto di petizione 33
+– disposizioni finali e transitorie 227
+– disposizione particolare 228
+– divisione dei poteri 2
+– rappresentanza d’ambo i sessi in seno
+alle 50
+– relazioni con le comunità religiose 3
+– sono
+– Consiglio di Stato 101ss
+– elezione del 102
+– competenza del 107ss
+– composizione del 102ss
+– immunità dei membri del 85
+– incompatibilità 103
+– indipendenza 104
 
-Titolo secondo: Diritti fondamentali
-Dignità ..........................................................................................Art. 14
-Uguaglianza giuridica ...................................................................Art. 15
-Diritti dei disabili ..........................................................................Art. 16
-Divieto dell’arbitrarietà e tutela della buona fede ........................Art. 17
-Diritto alla vita e all’integrità .......................................................Art. 18
-Diritto a un ambiente sano ............................................................Art. 19
-Libertà personale ..........................................................................Art. 20
-Protezione della sfera privata .......................................................Art. 21
-Matrimonio, famiglia e altri modi di vita .....................................Art. 22
-Diritti dei fanciulli ........................................................................Art. 23
-Diritto alla formazione .................................................................Art. 24
-Libertà di credo e di coscienza .....................................................Art. 25
-Libertà di opinione e di espressione .............................................Art. 26
-Libertà dei media ..........................................................................Art. 27
-Diritto all’informazione ................................................................Art. 28
-Libertà dell’arte ............................................................................Art. 29
-Libertà della scienza .....................................................................Art. 30
-Libertà d’associazione ..................................................................Art. 31
-Libertà di riunione e di manifestazione ........................................Art. 32
-Diritto di petizione ........................................................................Art. 33
+– organizzazione del 105ss
+– Consiglio superiore della magistratura 125ss
+– Corte costituzionale 124
+– Corte dei conti 128ss
+– Gran Consiglio 80ss
+– competenze 91ss
+– composizione 81
+– immunità dei membri del 85
+– incompatibilità 83
+– indipendenza 84
+– organizzazione del 86ss
+– supplenza 82
+– potere giudiziario 116ss
+– elezione del 122ss
+– organizzazione del 116
+– indipendenza del 117
+– opinioni divergenti 119
+– pubblicità 118
+– opinioni divergenti 119
+– suprema autorità del 2
+Bambini
+– custodia
+– parascolastica 204
+– prescolatica 200
+Banca cantonale 189
+– alienazione di beni fondiari di proprietà
+della 98
+Bilancio
+– di previsione 69
+– adozione da parte del Gran Consiglio del 96
+– del potere giudiziario 121
+– della Corte dei conti 130
+– pubblicità del 152
+– voto del 97
+– sottoposta del 108
+Cancelliere
+– dello Stato 83
+– nomina del 114
+Cantone
+– aggregazione di Comuni 138, 139
+– agricoltura 187
+– aperta del Cantone
+– al mondo 144
+– all’Europa 144
+– asili nido 203
+– collaborazione istituzionale transfrontaliera 145
+– compiti
+– legali del 133
+– del 133
+– dello Stato 148
+
 45
 
 131.234
-
-Costituzioni cantonali
-
-Garanzia della proprietà ............................................................... Art. 34
-Libertà economica ....................................................................... Art. 35
-Libertà sindacale .......................................................................... Art. 36
-Diritto di sciopero ........................................................................ Art. 37
-Diritto all’alloggio ....................................................................... Art. 38
-Diritto a un livello di vita adeguato ............................................. Art. 39
-Garanzie procedurali .................................................................... Art. 40
-Attuazione dei diritti fondamentali .............................................. Art. 41
-Valutazione .................................................................................. Art. 42
-Limitazioni dei diritti fondamentali ............................................. Art. 43
-
-Titolo terzo: Diritti politici
-Capitolo 1: Disposizioni generali
-Garanzia ....................................................................................... Art. 44
-Oggetto ........................................................................................ Art. 45
-Operazioni elettorali .................................................................... Art. 46
-Diritto di raccogliere firme .......................................................... Art. 47
-Titolarità ...................................................................................... Art. 48
-Preparazione alla cittadinanza ..................................................... Art. 49
-Rappresentanza femminile e maschile......................................... Art. 50
-Partiti politici ............................................................................... Art. 51
-
-Capitolo 2: Elezioni
-Elezioni cantonali ........................................................................ Art. 52
-Elezioni comunali ........................................................................ Art. 53
-Sistema proporzionale ................................................................. Art. 54
-Sistema maggioritario .................................................................. Art. 55
-
-Capitolo 3: Iniziativa popolare cantonale
-Iniziativa costituzionale ............................................................... Art. 56
-Iniziativa legislativa ..................................................................... Art. 57
-Clausola di ritiro .......................................................................... Art. 58
-Termine ........................................................................................ Art. 59
-Esame della validità ..................................................................... Art. 60
-Pronuncia sull’iniziativa .............................................................. Art. 61
-Procedura e termini ...................................................................... Art. 62
-Votazione ..................................................................................... Art. 63
-Concretizzazione di un’iniziativa non elaborata.......................... Art. 64
+– concertazione da parte del 135
+– controllo degli spazi di custodia diurna
+201
+– diritto esclusivo del Cantone di sfruttare
+– la geotermia 170
+– le risorse del sottosuolo 170
+– elezione al Consiglio
+– degli Stati di persone domiciliate
+all’estero 52
+– di Stato di persone domiciliate
+all’estero 52
+– energia nucleare 169
+– Giudici probiviri 123
+– infrastrutture necessarie allo sviluppo
+dell’agglomerato 192
+– monopolio della forza pubblica da parte
+del 184
+– motto del 7
+– organizzazione della custodia prescolastica 201
+– ospizio generale 215
+– politica estera del 111
+– pubblicità
+– dei conti del 152
+– del bilancio di previsione del 152
+– scopi del 8
+– sostegno finanziario dei Comuni 181
+– Stato di diritto democratico fondato
+sulla libertà, sulla giustizia, sulla responsabilità e sulla solidarietà 1
+– stemma del 7
+– sviluppo economico del 189
+– territorio del 4
+– titolarità dei diritti politici a livello
+cantonale 48
+Chiesa(e)
+– edifici ecclesiastici 218
+Cittadinanza
+– diritto di 6
+– preparazione alla 49
+Commissione(i) 90
+– del Gran Consiglio 90
+– delega di competenze 90
+– disposizione transitoria 230
+– organo di verifica interno 221
+Compiti
+– assunti dal Cantone 133
+– Collaborazione intercomunale per lo
+svolgimento di 136
+– complementari 133
+– congiunti 133
+– dei Comuni 133
+– del Cantone 133
+– dell’Ospizio generale 214, 215
+– dello Stato 148
+– diritti fondamentali nello svolgimento
+di compiti pubblici 41
+– pubblici 157
 
 46
 
-131.234
+Costituzioni cantonali
+
+– ripartizione delle responsabilità finanziarie 143
+– servizio pubblico 150
+Comune(i) 132ss
+– aggregazione dei 138
+– autorità deliberativa dei 140
+– Cantone 4
+– capitale sociale della Banca cantonale
+189
+– collaborazione intercomunale 136
+– compiti 148, 133
+– concertazione 135
+– controllo da parte della corte dei conti
+128
+– custodia diurna
+– costruzione di strutture di 202
+– manutenzione di strutture di 202
+– custodie diurne private
+– creazione di 203
+– gestione di strutture 203
+– edifici ecclesiastici 218
+– esecutivo comunale 141
+– forze dell’ordine 184
+– iniziativa popolare comunale 71
+– organizzazione della custodia prescolastica 201
+– partecipazione della popolazione
+all’elaborazione
+– della pianificazione 134
+– delle decisioni comunali 134
+– pubblicità di
+– bilancio di previsione dei 15
+– conti dei 152
+– referendum comunale 77
+– sistema di controllo interno 221
+– sostegno ai 181
+– statuto dei 132
+– titolarità dei diritti politici a livello
+cantonale 48
+– vigilanza sui 137
+Confederazione svizzera
+– attuazione della politica estera in
+collaborazione con la 144
+– cooperazione internazionale di Ginevra
+146
+– Ginevra quale Cantone sovrano della 1
+– prestazioni della 154
+– risorse di Ginevra 154
+– territorio del Cantone di Ginevra 4
+Consiglio degli Stati
+– deputazione ginevrina al 52
+– elezioni cantonali 52
+– incompatibilità del mandato di membro
+del Gran Consiglio con il mandato al
+83
+– presa di domicilio nel Cantone di 52
+– sistema maggioritario 55
 
 Ginevra
 
-Capitolo 4: Referendum cantonale
-Referendum obbligatorio ..............................................................Art. 65
-Referendum in materia di risanamento finanziario ......................Art. 66
-Referendum facoltativo ................................................................Art. 67
-Termini .........................................................................................Art. 68
-Bilancio di previsione ...................................................................Art. 69
-Clausola d’urgenza .......................................................................Art. 70
+Consiglio superiore della magistratura
+125ss
+– composizione del 126
+– organo intercantonale 125
+– preavviso del 127
+– vigilanza del 125
+Consiglio di Stato 101 ss
+– competenza del 107ss
+– bilancio di previsione 108
+– cancelleria di Stato 114
+– consultazione 110
+– politica estera 111
+– procedura legislativa 109
+– programma di legislatura 107
+– rendiconto 108 – sicurezza 112
+– stato di necessità 113
+– composizione del 102ss
+– elezione del 102
+– incompatibilità 103
+– indipendenza dei membri del 104
+– conflitto di interessi 84
+– disposizioni finali e transitorie 224ss
+– elezioni cantonali 52
+– esame della validità dell’iniziativa
+popolare
+– cantonale effettuata dal 51, 60
+– comunale effettuata dal 72
+– immunità dei membri del 85
+– operazioni elettorali 46
+– organi di vigilanza 221
+– organizzazione 105ss
+– collegialità del 105
+– dipartimenti 106
+– presidenza del 105
+– potere esecutivo 101
+– rapporti con l’amministrazione 89
+– relazioni esterne 89
+– sedute del Gran Consiglio 86
+– sistema maggioritario 55
+– vigilanza dei comuni da parte del 137
+Consiglio nazionale
+– elezione delle delegazione al 52
+– incompatibilità del mandato 83
+Corpo elettorale
+– aggregazione 139
+– clausola d’urgenza 70, 79
+– concretizzazione
+– cantonale di un’iniziativa non elaborata 64
+– comunale di
+– un controprogetto non elaborato
+76
+– un’iniziativa non elaborata 76
+– controprogetto opposto ad iniziativa 63
+– divisione 139
+– elezione
+– dei magistrati del potere giudiziario
+52
 
-Capitolo 5: Iniziativa popolare comunale
-Principi .........................................................................................Art. 71
-Esame della validità ......................................................................Art. 72
-Pronuncia sull’iniziativa ...............................................................Art. 73
-Procedura e termini.......................................................................Art. 74
-Votazione ......................................................................................Art. 75
-Concretizzazione ..........................................................................Art. 76
-
-Capitolo 6: Referendum comunale
-Delibere dei Consigli comunali ....................................................Art. 77
-Bilancio di previsione ...................................................................Art. 78
-Clausola d’urgenza .......................................................................Art. 79
-
-Titolo quarto: Autorità
-Capitolo 1: Gran Consiglio
-Sezione 1: Principio
-Potere legislativo ..........................................................................Art. 80
-
-Sezione 2: Composizione
-Elezione ........................................................................................Art. 81
-Supplenza .....................................................................................Art. 82
-Incompatibilità ..............................................................................Art. 83
-Indipendenza.................................................................................Art. 84
-Immunità.......................................................................................Art. 85
-
-Sezione 3: Organizzazione
-Sedute ...........................................................................................Art. 86
-Ufficio...........................................................................................Art. 87
-Segreteria ......................................................................................Art. 88
-Rapporti con l’amministrazione ...................................................Art. 89
-Commissioni .................................................................................Art. 90
+131.234
+– del
+– Consiglio comunale 53
+– Consiglio di Stato 52
+– Gran Consiglio 52
+– dei magistrati del potere giudiziario
+52
+– dell’Esecutivo comunale 53
+– della Corte dei conti 52
+– elezioni
+– cantonali 52
+– comunali 53
+– iniziativa
+– non ancora trattata dopo la scadenza
+del termine di cui all’art. 62 cpv. 1
+lett. b
+– respinta dal Gran Consiglio 63
+– referendum
+– comunale 77
+– facoltativo 67
+– in materia di risanamento finanziario 66
+– obbligatorio 65
+– revisioni della Costituzione 65
+– riassetto 139
+– votazione 75
+Costituente
+– pubblicità delle sedute dell’Assemblea
+237
+Costituzione
+– cantonale
+– autonomia comunale 132
+– compiti dello Stato 148
+– iniziativa 46
+– iniziativa costituzionale 56
+– referendum obbligatorio 65
+– revisioni della 91
+– federale 1
+Custodia diurna
+– creazione di strutture di 203
+– custodia parascolastica 204
+– finanziamento delle strutture di 202
+– gestione di strutture di 203
+– offerta di posti di 200
+– responsabilità del controllo degli spazi
+di 201
+Dignità
+– educazione al rispetto della 41
+– inviolabilità della 14
+Diritto(i)
+– abrogazione del 225
+– acqua 159
+– alienazione di beni fondiari 98
+– attuazione dei 41
+– Banca cantonale 189
+– bilancio di previsione 152
+– Cantone di Ginevra garante di 8
+– competenza della Corte costituzionale
+124
 
 47
 
 131.234
+– compiti dello Stato 148
+– congedo di almeno 16 settimane in caso
+di
+– adozione 205
+– maternità 205
+– conti 152
+– controllo 221
+– controllo da parte della Corte dei conti
+128
+– cooperazione internazionale 146
+– costruzione di abitazioni 179
+– dei pazienti 171
+– di
+– cittadinanza 6
+– grazia 99
+– partecipazione democratica 144
+– Dichiarazione universale dei preambolo
+– d’iniziativa dei membri del Gran
+Consiglio 91
+– diritti politici 44ss
+– di raccogliere firme 47
+– diritti politici 44ss
+– elezioni cantonali 52
+– elezioni comunali 53
+– iniziativa
+– costituzionale 56
+– legislativa 57
+– iniziativa popolare comunale 71ss
+– limitazione dei 44
+– referendum
+– comunale 77ss
+– facoltativo 67
+– obbligatorio 65
+– titolarità dei 48
+– esclusivo di sfruttare 170
+– federale preambolo, 9
+– fondamentali 14ss
+– a un ambiente sano 19
+– a un livello di vita adeguato 39
+– all’alloggio 38
+– all’informazione 28
+– all’integrità 18
+– alla formazione 24
+– alla vita 18
+– altri modi di vita 22
+– dei fanciulli 23
+– di petizione 33
+– di sciopero 37
+– dignità umana 14
+– diritti dei disabili 16
+– divieto dell’arbitrarietà 17
+– famiglia 22
+– garanzia della proprietà 34
+– garanzie procedurali 40
+– libertà d’associazione 31
+– libertà dei media 27
+– libertà dell’arte 29
+– libertà della scienza 30
+– libertà di credo 25
+
+48
 
 Costituzioni cantonali
 
-Sezione 4: Competenze
-Procedura parlamentare ............................................................... Art. 91
-Relazioni esterne .......................................................................... Art. 92
-Convenzioni intercantonali .......................................................... Art. 93
-Alta vigilanza ............................................................................... Art. 94
-Perseguimento penale .................................................................. Art. 95
-Finanze ......................................................................................... Art. 96
-Voto del bilancio di previsione .................................................... Art. 97
-Alienazione di beni fondiari ........................................................ Art. 98
-Diritto di grazia ............................................................................ Art. 99
-Amnistia ..................................................................................... Art. 100
-
-Capitolo 2: Consiglio di Stato
-Sezione 1: Principio
-Potere esecutivo ......................................................................... Art. 101
-
-Sezione 2 Composizione
-Elezione ..................................................................................... Art. 102
-Incompatibilità ........................................................................... Art. 103
-Indipendenza .............................................................................. Art. 104
-
-Sezione 3: Organizzazione
-Collegialità e presidenza ............................................................ Art. 105
-Dipartementi .............................................................................. Art. 106
-
-Sezione 4: Competenza
-Programma di legislatura ........................................................... Art. 107
-Bilancio di previsione e rendiconto ........................................... Art. 108
-Procedura legislativa .................................................................. Art. 109
-Consultazione ............................................................................ Art. 110
-Politica estera ............................................................................. Art. 111
-Sicurezza .................................................................................... Art. 112
-Stato di necessità........................................................................ Art. 113
-Cancelleria di Stato .................................................................... Art. 114
-Organo di mediazione ................................................................ Art. 115
-
-Capitolo 3: Potere giudiziario
-Sezione 1: Principi
-Organizzazione .......................................................................... Art. 116
-Indipendenza .............................................................................. Art. 117
-Pubblicità ................................................................................... Art. 118
-48
-
-131.234
+– libertà di coscienza 25
+– libertà di espressione 26
+– libertà di manifestazione 32
+– libertà di opinione 26
+– libertà di riunione 32
+– libertà economica 35
+– libertà personale 20
+– libertà sindacale 36
+– matrimonio 22
+– protezione della sfera privata 21
+– tutela della buona fede 17
+– uguaglianza giuridica 15
+– internazionale preambolo, 9
+– istituti autonomi di 83
+– limitazioni dei diritti 43
+– ospizio generale 214
+– principi dell’attività pubblica 9
+– pubblicazione delle norme di 11
+– Repubblica di Ginevra Stato di 1
+– rispetto del preambolo
+– statuto dei Comuni 132
+– strutture sanitarie pubbliche 174
+– trasporti pubblici 191
+– valutazione dell’applicazione dei 42
+– verifiche interni 221
+Disposizioni finali e transitorie 224
+Durata
+– del mandato del Presidente del
+– Consiglio di Stato 105
+– Gran Consiglio 87
+– Organo di mediazione 115
+– piano d’azione 111
+Edifici religiosi
+– spese di
+– conservazione degli 217
+– ristrutturazione degli edifici 217
+Eleggibilità
+– diritti politici 45
+Elezione(i) 52ss
+– cantonale
+– deputazione ginevrina al Consiglio
+degli Stati 52
+– Consiglio di Stato 52, 102
+– Corte dei conti 52, 129
+– Gran Consiglio 52, 102
+– magistrati del potere giudiziario 52,
+102ss
+– complementare 55
+– comunale
+– Consiglio comunale 53, 81
+– Esecutivo comunale 53, 81, 141
+– dei
+– giudici probiviri 123
+– magistrati del potere giudiziario
+122, 123, 127
+– del
+– Consiglio di Stato 102
+– Gran Consiglio 81, 102
 
 Ginevra
 
-Opinioni divergenti .....................................................................Art. 119
-Mediazione .................................................................................Art. 120
-Bilancio di previsione e rendiconto ............................................Art. 121
+– della Corte dei conti 129
+– dell’esecutivo comunale 141
+– diritti politici 45
+– partecipazione alle 45
+– preavviso del Consiglio superiore della
+magistratura valuta 127
+– sistema
+– maggioritario 55
+– proporzionale 54
+Famiglia
+– alloggio 178
+– diritto di fondare una 22
+– finanziamento delle strutture di custodia
+diurna 202
+– obiettivi sociali dello Stato 149
+– politica della 205
+– responsabilità individuale 13
+– sostegno di chi assiste membri della 173
+– uguaglianza giuridica 15
+Giudice(i)
+– probiviri 123
+Gran Consiglio 80ss
+– bilancio di previsione presentato annualmente dal Consiglio di Stato 108
+– clausola d’urgenza 70
+– commissioni del 90
+– competenze de1 90ss
+– alienazione di beni fondiari 98
+– alta vigilanza 94
+– amnistia 100
+– convenzioni intercantonali 93
+– diritto di grazia 99
+– finanze 96
+– perseguimento penale 95
+– procedura parlamentare 91
+– relazioni esterne 92
+– voto del bilancio di previsione 97
+– composizione del 81
+– concretizzazione di un’iniziativa non
+elaborata 64
+– controlli operati dalla Corte dei conti
+128
+– controprogetto ad una iniziativa 63
+– elezione
+– dei membri dell’ufficio del Presidente 87
+– dei magistrati del potere giudiziario
+122
+– del presidente del 87
+– energia nucleare 169
+– immunità dei membri del 85
+– incompatibilità 83
+– indipendenza dei membri del 84
+– iniziativa
+– costituzionale 56
+– legislativa 57
+– respinta dal 63
+– organo di mediazione 115
 
-Sezione 2: Elezioni
-Principi .......................................................................................Art. 122
-Giudici probiviri .........................................................................Art. 123
-
-Sezione 3: Corte costituzionale
-Competenze ................................................................................Art. 124
-
-Sezione 4: Consiglio superiore della magistratura
-Principi .......................................................................................Art. 125
-Composizione .............................................................................Art. 126
-Preavviso ....................................................................................Art. 127
-
-Capitolo 4: Corte dei conti
-Principi .......................................................................................Art. 128
-Elezione ......................................................................................Art. 129
-Bilancio di previsione e rendiconto ............................................Art. 130
-Segreto d’ufficio .........................................................................Art. 131
-
-Titolo quinto : Organizzazioni territoriali e relazioni
-esterne
-Capitolo 1: Comuni
-Sezione 1: Disposizioni generali
-Statuto .........................................................................................Art. 132
-Compiti .......................................................................................Art. 133
-Partecipazione.............................................................................Art. 134
-Concertazione .............................................................................Art. 135
-Collaborazione intercomunale ....................................................Art. 136
-Vigilanza.....................................................................................Art. 137
-
-Sezione 2: Aggregazione, divisione e riassetto
-Principi .......................................................................................Art. 138
-Procedura ....................................................................................Art. 139
-
-Sezione 3: Autorità
-Consiglio comunale ....................................................................Art. 140
-Esecutivo comunale ....................................................................Art. 141
-Incompatibilità ............................................................................Art. 142
+131.234
+– politica estera del Consiglio di Stato
+111
+– potere legislativo del 80
+– procedura
+– da seguire dopo l’accertamento della
+riuscita formale di una iniziativa
+62
+– legislativa 109
+– programma di legislatura del Consiglio
+di Stato 107
+– rapporti con l’amministrazione 89
+– referendum facoltativo 67
+– rendiconto presentato annualmente dal
+Consiglio di Stato 108
+– sedute del 86
+– pubblicità delle sedute del 86
+– segreteria del 88
+– Stato di necessità 113
+– supplenza 81
+Imposta(e)
+– bilancio di previsione 69, 78
+– contrapposizione di un aumento d’ 66
+– finanze 96
+– fiscalità 155
+– referendum facoltativo 67
+– risorse dello Stato 154
+– sulle persone fisiche 155
+Indennità
+– garanzia della proprietà 34
+Iniziativa
+– aggregazione 139
+– collaborazione intercomunale 136
+– comunali 144
+– cooperazione internazionale 146
+– diritto
+– d’ 91
+– di raccogliere firme per 47
+– firma delle domande d’ 45
+– fiscalità 155
+– operazioni elettorali 46
+– popolare
+– cantonale 56ss
+– clausola di ritiro 58
+– concretizzazione di un’iniziativa
+non elaborata 64
+– esame della validità 60
+– iniziativa costituzionale 56
+– iniziativa legislativa 57
+– pronuncia sull’iniziativa 61
+– pronuncia sull’iniziativa 62
+– termine 59
+– votazione 63
+– comunale 71ss
+– concretizzazione 76
+– esame della validità 72
+– procedura e termini 74
+– pronuncia sull’iniziativa 73
+– votazione 75
 
 49
 
 131.234
+– principi dell’attività pubblica 9
+– titolari dei diritti politici 48
+Insegnamento 193ss
+– fanciulli all’ 207
+– finanziamento dell’ 193
+– formazione obbligatoria 194
+– giovani all’ 207
+– libertà dell’ 30
+– obbiettivo dell’ 193
+– organizzazione dell’ 193
+– privato 199
+– promozione dell’ 5
+– strutture sanitarie pubbliche 174
+– superiore 194
+Interesse
+– attività di 211
+– del fanciullo 23
+– diritti dei fanciulli 23
+– generale 26, 211
+– gruppi di 84, 104
+– indipendenza dei membri del
+– Consiglio di Stato 104
+– Gran Consiglio 84
+– informazione 11
+– libertà di
+– espressione 26
+– opinione 26
+– limitazioni dei diritti fondamentali 43
+– principi dell’attività pubblica 9
+– pubblico 9, 11, 43
+Interesse generale
+– libertà di
+– espressione 26
+– opinione 26
+– partenariati per attività 211
+Inviolabilità
+– dei diritti fondamentali 43
+– della dignità umana 14
+Istruzione
+– diritto all’ 24
+Legge(i)
+– adozione di progetti di 109
+– autonomia dei Comuni 132
+– bilancio di previsione 69
+– carattere pubblico delle
+– sentenze 118
+– udienze 118
+– cittadinanza ginevrina
+– acquisto della 6
+– perdita della 6
+– clausola d’urgenza 70
+– collaborazione intercomunale 136
+– commissioni del Gran Consiglio 90
+– competenza della Corte costituzionale
+– compiti
+– del Cantone 133
+– dello Stato 148
+
+50
 
 Costituzioni cantonali
 
-Sezione 4: Finanze
-Principi ....................................................................................... Art. 143
-
-Capitolo 2: Relazioni esterne
-Principi ....................................................................................... Art. 144
-Politica regionale ....................................................................... Art. 145
-Cooperazione internazionale ..................................................... Art. 146
-Accoglienza ............................................................................... Art. 147
-
-Titolo sesto: Compiti e finanze pubbliche
-Capitolo 1: Disposizioni generali
-Principi ....................................................................................... Art. 148
-Obiettivi sociali .......................................................................... Art. 149
-Servizio pubblico ....................................................................... Art. 150
-Valutazione ................................................................................ Art. 151
-
-Capitolo 2: Finanze pubbliche
-Principi ....................................................................................... Art. 152
-Patrimonio pubblico................................................................... Art. 153
-Risorse ....................................................................................... Art. 154
-Fiscalità ...................................................................................... Art. 155
-Freno all’indebitamento ............................................................. Art. 156
-
-Capitolo 3: Compiti pubblici
-Sezione 1: Ambiente
-Principi ....................................................................................... Art. 157
-Clima.......................................................................................... Art. 158
-Acqua ......................................................................................... Art. 159
-Protezione della natura e del paesaggio ..................................... Art. 160
-Ecologia industriale ................................................................... Art. 161
-Caccia ........................................................................................ Art. 162
-
-Sezione 2: Pianificazione del territorio
-Principi ....................................................................................... Art. 163
-Spazi di prossimità ..................................................................... Art. 164
-Quartieri sostenibili ................................................................... Art. 165
-Accesso alle rive ........................................................................ Art. 166
-
-Sezione 3 Energie
-Principi ....................................................................................... Art. 167
-Servizi industriali ....................................................................... Art. 168
-50
-
-131.234
+– Consiglio superiore della magistratura
+– designazione del 125
+– funzione del 125
+– diritto
+– d’iniziativa 91
+– di sciopero 37
+– edifici ecclesiastici 218
+– elezione
+– complementare 55
+– dei magistrati del potere giudiziario
+122
+– emanazione delle 91
+– energia nucleare 169
+– esercizio
+– dei diritti politici 45
+– del diritto di iniziativa 71, 74
+– forze dell’ordine 184
+– immunità dei membri del
+– Consiglio di Stato 85
+– Gran Consiglio 85
+– incompatibilità 142
+– iniziativa 62
+– insegnamento privato 199
+– libertà di
+– manifestazione 32
+– riunione 32
+– limitazioni dei diritti fondamentali 43
+– numero dei membri del Consiglio
+comunale 140
+– ospizio generale 214
+– progetti di 109
+– promulgazione delle 109
+– referendum
+– facoltativo 67
+– in materia di risanamento finanziario 66
+– responsabilità
+– della sicurezza 112
+– statale per danni causati lecitamente
+12
+– segreti istituiti dalla 131
+– uguaglianza giuridica 15
+– vigilanza sui Comuni 317
+– voto
+– integrità del 44
+– segretezza del 44
+– sicurezza del 44
+Libertà
+– d’associazione 31
+– dei media 27
+– dell’arte 29
+– della scienza 30
+– di
+– coscienza 25
+– credo 25
+– espressione 26
+– manifestazione 32
+– movimento 20
+– opinione 26
 
 Ginevra
 
-Energia nucleare .........................................................................Art. 169
-Sottosuolo e geotermia ...............................................................Art. 170
+– riunione 32
+– economica 35
+– fondamento della Repubblica di Ginevra 1
+– individuale 190
+– personale 20
+– sindacale 36
+Lingua
+– dei segni 16
+– promozione della 5
+– ufficiale 5
+Maggioritario
+– elezione
+– dei magistrati del potere giudiziario
+122
+– del Consiglio di Stato 102
+– del Municipio 141
+– della Corte dei conti 129
+– sistema 55
+Mobilità 190–192A
+Motto del Cantone 7
+– Post tenebras lux 7
+Municipio
+– esecutivo comunale 141
+Nomine
+– del
+– cancelliere 114
+– presidente del Consiglio di Stato
+105
+Ordine pubblico
+– garanzia dell’ 183
+– responsabilità per 112
+Organizzazione(i)
+– del
+– Consiglio di Stato 105ss
+– gran Consiglio 86ss
+– della
+– custodia prescolastica 201
+– Giustizia 116
+– dell’amministrazione cantonale 106
+– territoriali 132ss
+Partiti 51
+– consultazione 110
+– contributo al funzionamento della
+democrazia 51
+– requisiti di trasparenza richiesti ai 51
+– sostegno dei 51
+Periodo
+– economia 185
+– programma di legislatura 107
+Petizione
+– diritto di 33
+Popolo
+– di Ginevra ingresso
+– sovranità del 2
 
-Sezione 4: Sanità
-Principi .......................................................................................Art. 171
-Promozione della salute ..............................................................Art. 172
-Professioni del settore sanitario ..................................................Art. 173
-Strutture sanitarie pubbliche .......................................................Art. 174
-Libera scelta................................................................................Art. 175
-Protezione contro il fumo passivo ..............................................Art. 176
-Cani pericolosi ............................................................................Art. 177
+131.234
 
-Sezione 5: Alloggio
-Principi .......................................................................................Art. 178
-Costruzione di abitazioni ............................................................Art. 179
-Accesso alla proprietà.................................................................Art. 180
-Sostegno ai Comuni ....................................................................Art. 181
-Altre misure ................................................................................Art. 182
-
-Sezione 6: Sicurezza
-Principio .....................................................................................Art. 183
-Forze dell’ordine ........................................................................Art. 184
-
-Sezione 7: Economia
-Principi .......................................................................................Art. 185
-Impiego .......................................................................................Art. 186
-Agricoltura ..................................................................................Art. 187
-Consumo .....................................................................................Art. 188
-Banca cantonale ..........................................................................Art. 189
-
-Sezione 8: Mobilità
-Principi .......................................................................................Art. 190
-Trasporti pubblici .......................................................................Art. 191
-Insfrastrutture .............................................................................Art. 192
-
-Sezione 9: Insegnamento e ricerca
-Principi .......................................................................................Art. 193
-Formazione obbligatoria .............................................................Art. 194
-Accesso alla formazione .............................................................Art. 195
-Insegnamento superiore ..............................................................Art. 196
-Ricerca ........................................................................................Art. 197
-Formazione continua ..................................................................Art. 198
+Potere giudiziario 1116ss
+– alta vigilanza sul 94
+– autonomia del 117
+– bilancio di previsione 121
+– Consiglio superiore della magistratura
+125
+– composizione del 126
+– preavviso 127
+– elezione dei magistrati del 52, 122
+– incompatibilità 83
+– organizzazione del 116
+– perseguimento penale dei magistrati del
+95
+– rendiconto 121
+Progetti
+– concretizzazione di un’iniziativa non
+elaborata 64
+– consultazione 110
+– costruzione di abitazioni 179
+– di
+– costruzione 92
+– legge 91, 109
+– dichiarati di pubblica utilità 98
+– elaborato 56, 61, 64, 109
+– iniziativa costituzionale 56
+– infrastrutture 192
+– stradali 98
+– voto del bilancio di previsione 97
+Proposta
+– di aggregazione 139
+– di revisione
+– parziale della Costituzione 56
+– totale della Costituzione 56
+– indipendenza 84
+– legislativa 57
+– modifica della composizione dei dipartimenti 106
+– proposta in forma
+– di progetto elaborato (iniziativa elaborata) 56
+– generica 56
+– referendum in materia di risanamento
+finanziario 66
+Proporzionale
+– elezione del
+– Consiglio Comunale 140
+– Gran Consiglio 81
+– sistema 54, 81, 140
+Proprietà
+– accesso alla 180
+– alienazione di beni fondiari 98
+– edifici ecclesiastici 218
+– garanzia della 34
+– indennità dovuta in caso
+– d’espropriazione della 34
+– di restrizione equivalente della 34
+Pubblicità
 
 51
 
 131.234
-
-Costituzioni cantonali
-
-Insegnamento privato................................................................. Art. 199
-
-Sezione 10: Custodia prescolastica e parascolastica
-Custodia prescolatica ................................................................. Art. 200
-Organizzazione .......................................................................... Art. 201
-Finanziamento............................................................................ Art. 202
-Partenariato ................................................................................ Art. 203
-Custodia parascolastica .............................................................. Art. 204
-
-Sezione 11: Coesione sociale
-Famiglia ..................................................................................... Art. 205
-Solidarietà intergenerazionale ................................................... Art. 206
-Giovani ...................................................................................... Art. 207
-Anziani ....................................................................................... Art. 208
-Disabili ....................................................................................... Art. 209
-Popolazione straniera ................................................................. Art. 210
-Associazioni e volontariato........................................................ Art. 211
-
-Sezione 12: Azione sociale
-Principi ....................................................................................... Art. 212
-Aiuto sociale .............................................................................. Art. 213
-Ospizio generale ........................................................................ Art. 214
-Finanziamento............................................................................ Art. 215
-
-Sezione 13: Cultura, patrimonio e tempo libero
-Arte e cultura ............................................................................. Art. 216
-Patrimonio culturale................................................................... Art. 217
-Edifici ecclesiastici .................................................................... Art. 218
-Attività ricreative e sport ........................................................... Art. 219
-Informazione .............................................................................. Art. 220
-
-Capitolo 4: Organi di vigilanza
-Controllo e verifiche interni....................................................... Art. 221
-Controllo esterno e revisione ..................................................... Art. 222
-Segreto d’ufficio ........................................................................ Art. 223
-
-Titolo settimo: Disposizioni finali e transitorie
-Capitolo 1: Disposizioni generali
-Entrata in vigore ........................................................................ Art. 224
-Abrogazione del diritto anteriore ............................................... Art. 225
-Legislazione di applicazione...................................................... Art. 226
+– delle
+– sedute dell’Assemblea costituente
+237
+– sentenze 118
+– udienze 118
+Referendum
+– a livello intercomunale 136
+– accertamento della riuscita formale di
+una domanda di 46
+– cantonale 65ss
+– facoltativo 67
+– in materia di risanamento finanziario 66
+– obbligatorio 65
+– comunale 77ss
+– diritti politici 45
+– diritto di utilizzare gratuitamente il
+suolo pubblico per la raccolta di firme
+per domande di 47
+– titolarità dei diritti pubblici 48
+Responsabilità
+– degli agenti del Cantone 148
+– dello Stato per danni illecitamente
+causati dai propri agenti nell’esercizio
+delle attività ufficiali 12
+– finanziarie 143
+– giuridica 87
+– immunità 87
+– individuale 9, 13
+– principi dell’attività pubblica 9
+– quale fondamento della Repubblica e
+Cantone di Ginevra 1
+Revisione della Costituzione
+– iniziativa non elaborata 56
+Scuola(e)
+– dell’obbligo pubblica 204
+– universitarie professionali 196
+Sistema
+– di controllo interno 221
+– elezione
+– del
+– Consiglio comunale 140
+– Consiglio di Stato 102
+– Gran Consiglio
+– 81 del Municipio
+– dei magistrati del potere giudiziario
+122
+– della Corte dei conti 129
+– maggioritario 55, 102, 122, 129, 141
+– promozione della salute 172
+– proporzionale 54, 81, 140
+– sanitario 171, 172
+Sovranità
+– esercizio della 2
+Stato
+– alienazione di beni fondiari 98
+– alloggio 178ss
 
 52
 
-131.234
+Costituzioni cantonali
+
+– ambiente 157ss
+– attività dell’amministrazione 108
+– autorità dello 2
+– azione sociale 212ss
+– Cancelleria di 114
+– cancelliere dello 83
+– coesione sociale 205ss
+– collaborazione tra autorità 2
+– compiti dello 148ss
+– condizioni d’accoglienza favorevoli agli
+operatori della cooperazione internazionale 147
+– controllo esterno dello 222
+– cultura, patrimonio e tempo libero
+216ss
+– custodia parascolastica 204
+– delle finanze 108
+– di
+– attuazione del programma di legislatura 107
+– bisogno 38
+– necessità 113
+– salute 39
+– diritti dei disabili 16
+– diritto
+– all’integrità 18
+– alla formazione 24
+– alla vita 18
+– economia 185ss
+– educazione al rispetto
+– dei diritti fondamentali 14
+– della dignità umana 41
+– energie 167ss
+– equilibrata rappresentanza d’ambo i
+sessi in seno alle autorità 50
+– equilibrio corrente delle finanze dello
+152
+– freno all’indebitamento 156
+– frode fiscale 155
+– incompatibilità 103
+– informazione da parte dello 11
+– insegnamento e ricerca 193ss
+– laicità dello 3
+– mediazione 120
+– mobilità 190ss
+– partiti politici 51
+– patrimonio pubblico 153
+– pianificazione
+– del territorio 163ss
+– finanziaria globale 152
+– preparazione alla cittadinanza 49
+– principi dell’attività pubblica 9
+– promozione dell’
+– insegnamento della lingua francese
+5
+– uso della lingua francese 5
+– Repubblica di Ginevra come 1
+– responsabilità dello 12
+– risorse dello stato 154
 
 Ginevra
 
-Autorità .......................................................................................Art. 227
+– sanità 171ss
+– segreto d’ufficio 223
+– sicurezza 183ss
+– sottrazione fiscale 155
+– strutture dello 2
+– valutazione dell’azione statale 151
+– vocazione internazionale di Ginevra
+146
+Stemma del Cantone 7
+Territorio 4
+– cani pericolosi 177
+– del Cantone 4
+– energia nucleare 169
+– pianificazione del 163ss
+– accesso alle rive 166
+– spazi di prossimità 164
+– quartieri sostenibili 165
+– sostegno ai Comuni 181
+Trasporti
+– agevolazione dei mezzi di 190
+– ente autonomo di diritto pubblico
+gerente i 191
+– garanzia della scelta del modo di 190
+– infrastrutture di 192
+– pubblici 191, 192A
+– rete dei 191
+– rispetto dell’ambiente 191
+Trasversale lacustre 192A
+Tribunali
+– divieto dei Tribunali d’eccezione 116
 
-Capitolo 2: Disposizioni particolari
-Disposizione transitoria dell’articolo 48 capoverso 4 (Titolarità)...........................................................................................Art. 228
-Disposizione transitoria degli articoli 56‒64 e 71‒76 (Iniziative popolari) ..........................................................................Art. 229
-Disposizione transitoria degli articoli 65‒70 e 77‒79 (Referendum) ...................................................................................Art. 230
-(a)
-Disposizione transitoria degli articoli 56 capoverso 1,
-57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1 ....................................................................................Art. 231
-Disposizione transitoria degli articoli 81 capoverso 2 e 102
-capoverso 2 (Data delle elezioni cantonali)................................Art. 232
-Disposizione transitoria dell’articolo 82 (Supplenza) ................Art. 233
-Disposizione transitoria dell’articolo 126 (Designazione
-del Consiglio superiore della magistratura) ................................Art. 234
-Disposizione transitoria degli articoli 138 e 139 (Aggregazione di Comuni) ........................................................................Art. 235
-Disposizione transitoria degli articoli 200‒203 (Custodia
-prescolastica) ..............................................................................Art. 236
-Pubblicità delle sedute dell’Assemblea costituente ....................Art. 237
+131.234
+
+Uguaglianza
+– di
+– diritto 115
+– fatto 115
+– fondamento del regime fiscale 155
+– giuridica 115
+Vigilanza
+– alta vigilanza del Gran Consiglio 94 su
+– amministrazione 94
+– Consiglio di Stato 94
+– Corte dei conti 94
+– gestione e l’amministrazione del potere giudiziario 94
+– istituzioni cantonali di diritto pubblico 94
+– del Consiglio
+– di Stato 137
+– superiore della magistratura 125
+– insegnamento privato 199
+– sui Comuni 137
+– sui magistrati del potere giudiziario 125
+– sulle professioni del settore sanitario
+173
+Voto
+– consuntivo del cancelliere 114
+– del bilancio di previsione 97
+– delibere dei Consigli comunali 77
+– garanzia dei diritti politici 44
+– indipendenza 84
+– segreto del 44
 
 53
 
