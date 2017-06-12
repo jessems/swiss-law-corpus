@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.700"
 title: "Verordnung über die Gebühren für die Bewilligung der Beschäftigung ausländischer Arbeitskräfte"
 lang: "de"
-version: "2008-11-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.700/versions/2799/show_as_json"
+version: "2017-06-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.700/versions/4896/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3485"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren für die Bewilligung der Beschäftigung ausländischer Arbeitskräfte
 
-Vom 18. November 2008 (Stand 23. November 2008)
+Vom 18. November 2008 (Stand 13. Juni 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -57,6 +57,10 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Wirtschaft und Arbeit kann in Härtefällen die Gebühren herabsetzen oder ganz erlassen.
 
+###### § 8a \*
+
+<sup>1</sup> Für eine arbeitsmarktliche Prüfung von anerkannten Flüchtlingen, vorläufig Aufgenommenen oder Schutzbedürftigen wird keine Gebühr erhoben.
+
 # 3. Schlussbestimmung
 
 ###### § 9
@@ -70,12 +74,14 @@ KB 22.11.2008
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 18.11.2008 | 23.11.2008 | Erlass | Erstfassung | KB 22.11.2008 |
+| 30.05.2017 | 13.06.2017 | § 8a | eingefügt | KB 08.06.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.11.2008 | 23.11.2008 | Erstfassung | KB 22.11.2008 |
+| § 8a | 30.05.2017 | 13.06.2017 | eingefügt | KB 08.06.2017 |
 
 [^1]: SG 153.800.
 [^2]: SR 142.209.
