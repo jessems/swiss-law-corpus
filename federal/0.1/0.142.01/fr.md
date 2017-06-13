@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2014-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20140509/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20140509-fr-pdf-a.pdf"
+version: "2017-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20170614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20170614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Acceptée le 19 octobre 19532 et amendée le 20 mai 1987
 Amendements approuvés par l’Assemblée fédérale le 29 septembre 19883
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(Etat le 9 mai 2014)
+(Etat le 14 juin 2017)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -41,8 +41,7 @@ que les besoins des pays en développement devraient être pris en considératio
 matière de coopération et d’autres activités internationales relatives à la migration,
 qu’il importe de promouvoir la coopération des Etats et des organisations internationales, gouvernementales et non gouvernementales, en matière de recherches et de
 consultations sur les questions de migration, non seulement en ce qui concerne le
-processus migratoire mais aussi la situation et les besoins spécifiques du migrant en
-tant qu’être humain,
+
 RO 1989 2488; FF 1988 I 1425
 1
 Anciennement: Constitution du Comité intergouvernemental pour les migrations
@@ -58,6 +57,8 @@ RO 1989 2487
 
 Migration
 
+processus migratoire mais aussi la situation et les besoins spécifiques du migrant en
+tant qu’être humain,
 que le mouvement des migrants devrait, dans la mesure du possible, être effectué par
 les services de transport réguliers, étant entendu qu’il est nécessaire en certaines
 circonstances de recourir à des facilités supplémentaires ou différentes,
@@ -95,8 +96,7 @@ c)
 de fournir, à la demande des Etats intéressés et avec leur accord, des services
 de migration tels que le recrutement, la sélection, la préparation à la migration, les cours de langues, le activités d’orientation, les examens médicaux,
 le placement, les activités facilitant l’accueil et l’intégration, des services de
-consultation en matière de migration, ainsi que toute autre assistance
-conforme aux buts de l’Organisation;
+consultation en matière de migration, ainsi que toute autre assistance conforme aux buts de l’Organisation;
 
 d)
 
@@ -108,7 +108,8 @@ e)
 
 d’offrir aux Etats, ainsi qu’aux organisations internationales et autres organisations, un forum pour des échanges de vues et d’expériences et pour la
 promotion de la coopération et de la coordination des efforts internationaux
-sur les questions de migration internationale, y compris des études sur de telles questions en vue de développer des solutions pratiques.
+sur les questions de migration internationale, y compris des études sur de
+telles questions en vue de développer des solutions pratiques.
 
 Organisation internationale pour les migrations. Constitution
 
@@ -274,7 +275,7 @@ FF 2012 8447).
 Migration
 
 Art. 11
-Le Conseil adopte son propre règlement.
+Le Conseil adopte son propre règlement..
 
 Chapitre V11
 Administration
@@ -304,7 +305,6 @@ et à ne pas chercher à les influencer dans l’exécution de leur tâche.
 3. Pour le recrutement et l’emploi du personnel, les capacités, la compétence et les
 qualités d’intégrité doivent être considérées comme des conditions primordiales;
 sauf circonstances spéciales, le personnel doit être recruté parmi les ressortissants
-
 11
 
 6
@@ -333,7 +333,8 @@ Siège
 Art. 18
 1. L’Organisation a son siège à Genève. Le Conseil peut décider, par un vote à la
 majorité des deux tiers, de transférer le siège dans un autre lieu.
-2. Les réunions du Conseil ont lieu à Genève, à moins que les deux tiers des membres du Conseil n’aient décidé de se réunir ailleurs.
+2. Les réunions du Conseil ont lieu à Genève, à moins que les deux tiers des
+membres du Conseil n’aient décidé de se réunir ailleurs.
 
 Chapitre VII13
 Finances
@@ -367,10 +368,9 @@ en espèces des Etats membres, qui seront dues au début de l’exercice financi
 
 b)
 
-en ce qui concerne la partie du budget relative aux opérations, par des
-contributions en espèces, en nature ou sous forme de services de Etats membres, d’autres Etats, d’organisations internationales, gouvernementales ou
-non gouvernementales, d’autres entités juridiques ou de personnes privées,
-contributions qui seront acquittées aussitôt que possible et en entier avant
+en ce qui concerne la partie du budget relative aux opérations, par des contributions en espèces, en nature ou sous forme de services de Etats membres,
+d’autres Etats, d’organisations internationales, gouvernementales ou non
+gouvernementales, d’autres entités juridiques ou de personnes privées, contributions qui seront acquittées aussitôt que possible et en entier avant
 l’expiration de l’exercice financier auquel elles se rapportent.
 
 2. Tout Etat membre doit verser à la partie administrative du budget de l’Organisation une contribution dont le taux sera convenu entre le Conseil et l’Etat membre
@@ -395,18 +395,25 @@ efficace et économique.
 Art. 21
 Un règlement financier est établi par le Conseil.
 
-8
-
-Organisation internationale pour les migrations. Constitution
-
-0.142.01
-
 Chapitre VIII14
 Statut juridique
 Art. 22
 L’Organisation possède la personnalité juridique. Elle jouit de la capacité juridique
 nécessaire pour exercer ses fonctions et atteindre ses objectifs, et en particulier de la
 capacité, selon les lois de l’Etat: a) de contracter; b) d’acquérir des biens meubles et
+
+14
+
+8
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+Organisation internationale pour les migrations. Constitution
+
+0.142.01
+
 immeubles et d’en disposer; c) de recevoir et de dépenser des fonds publics et privés; d) d’ester en justice.
 Art. 23
 1. L’Organisation jouira des privilèges et immunités qui sont nécessaires pour
@@ -427,24 +434,6 @@ subsidiaires sont prises à la majorité simple.
 règlements établis par le Conseil s’entendent des membres présents et votants.
 3. Un note n’est valable que si la majorité des membres du Conseil ou de l’organe
 subsidiaire intéressé est présente.
-
-14
-
-15
-
-Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
-FF 2012 8447).
-Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
-l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
-FF 2012 8447).
-
-9
-
-0.142.01
-
-Migration
-
 Art. 25
 1. Les textes des amendements proposés à la présente Constitution seront communiqués par le Directeur général aux gouvernements des Etats membres trois mois au
 moins avant qu’ils soient examinés par le Conseil.
@@ -455,6 +444,19 @@ acceptés par les deux tiers des Etats membres, conformément à leurs règles c
 si un amendement entraîne un changement fondamental dans la Constitution. Les
 autres amendements entreront en vigueur lorsqu’ils auront été adoptés par une
 décision du Conseil prise à la majorité des deux tiers.
+
+15
+
+Mise à jour selon l’annexe à la résolution du Conseil du 24 nov. 1998, approuvée par
+l’Ass. féd. le 21 juin 2013, en vigueur depuis le 21 nov. 2013 (RO 2014 739 737;
+FF 2012 8447).
+
+9
+
+0.142.01
+
+Migration
+
 Art. 26
 Tout différend concernant l’interprétation ou l’application de la présente Constitution qui n’aura pas été réglé par voie de négociation ou par une décision du Conseil
 prise à la majorité des deux tiers, sera déféré à la Cour internationale de Justice
@@ -476,20 +478,9 @@ conformément à leurs règles constitutionnelles respectives, le jour de la pre
 réunion dudit Comité après que:
 a)
 
-16
-
-10
-
 les deux tiers au moins des membres du Comité et
 
-Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
-30 nov. 1954.
-
-Organisation internationale pour les migrations. Constitution
-
 b)
-
-0.142.01
 
 un nombre de membres versant au moins 75 % des contributions à la partie
 administrative du budget,
@@ -502,14 +493,24 @@ pas notifié au Directeur leur acceptation dudit Acte, peuvent rester membres du
 Comité pendant une année à partir de cette date, s’ils apportent une contribution aux
 dépenses d’administration du Comité conformément aux termes de l’al. 2 de
 l’art. 25; ils conservent pendant cette période le droit d’accepter l’Acte constitutif.
-Art. 31
-Les textes français, anglais et espagnol de la présente Constitution sont considérés
-comme également authentiques.
 
+16
 17
+
+10
 
 Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
 30 nov. 1954.
+Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la Constitution le
+30 nov. 1954.
+
+Organisation internationale pour les migrations. Constitution
+
+0.142.01
+
+Art. 31
+Les textes français, anglais et espagnol de la présente Constitution sont considérés
+comme également authentiques.
 
 11
 
@@ -517,7 +518,7 @@ Les art. 29 et 30 ont été mis en œuvre lors de l’entrée en vigueur de la C
 
 Migration
 
-Champ d’application de la constitution le 9 mai 201418
+Champ d’application de la constitution le 14 juin 201718
 Etats parties
 
 Ratification
@@ -553,6 +554,7 @@ Cameroun
 Canada
 Cap-Vert
 Chili
+Chine
 Chypre
 Colombie
 Comores
@@ -561,7 +563,6 @@ Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
-Croatie
 
 4 juin
 25 novembre
@@ -593,6 +594,7 @@ Croatie
 23 mai
 27 novembre
 20 octobre
+30 juin
 28 mai
 19 septembre
 5 décembre
@@ -601,7 +603,6 @@ Croatie
 29 novembre
 29 mars
 7 juin
-23 novembre
 
 18
 
@@ -639,6 +640,7 @@ Entrée en vigueur
 1990
 2001
 1954
+2016
 1974
 1955
 2011
@@ -647,7 +649,6 @@ Entrée en vigueur
 1988
 1955
 2000
-1993
 
 4 juin
 25 novembre
@@ -679,6 +680,7 @@ Entrée en vigueur
 23 mai
 27 novembre
 30 novembre
+30 juin
 28 mai
 19 septembre
 5 décembre
@@ -687,7 +689,6 @@ Entrée en vigueur
 29 novembre
 29 mars
 7 juin
-23 novembre
 
 2004
 1997
@@ -719,6 +720,7 @@ Entrée en vigueur
 1990
 2001
 1954
+2016
 1974
 1955
 2011
@@ -727,9 +729,8 @@ Entrée en vigueur
 1988
 1955
 2000
-1993
 
-RO 1991 722, 2012 1653, 2014 1155.
+RO 1991 722, 2012 1653, 2014 1155, 2017 3607.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -740,12 +741,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Croatie
 Danemark
 Djibouti
 République dominicaine
 Egypte
 El Salvador
 Equateur
+Erythrée
 Espagne
 Estonie
 Etats-Unis
@@ -766,6 +769,7 @@ Haïti
 Hongrie
 Honduras
 Iles Marshall
+Iles Salomon
 Inde
 Iran
 Irlande
@@ -778,20 +782,19 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Lesotho
 Lettonie
 Libye
-Libéria
-Lituanie
-Luxembourg
-Madagascar
 
+23 novembre
 26 février
 5 décembre
 25 novembre
 26 novembre
 25 novembre
 12 novembre
+24 novembre
 8 juin
 30 novembre
 21 septembre
@@ -812,6 +815,7 @@ Madagascar
 26 novembre
 13 novembre
 26 novembre
+30 juin
 18 juin
 27 novembre
 5 juin
@@ -824,24 +828,23 @@ Madagascar
 2 décembre
 24 mai
 28 novembre
+24 novembre
 29 novembre
 30 novembre
 4 juin
-28 novembre
-23 novembre
-18 juillet
-27 novembre
 
 0.142.01
 
 Entrée en vigueur
 
+1993
 1954
 2011
 1968
 1991
 1968
 1959
+2015
 2006
 2004
 1954
@@ -862,6 +865,7 @@ Entrée en vigueur
 1991
 1967
 2013
+2016
 2008
 2001
 2002
@@ -874,20 +878,19 @@ Entrée en vigueur
 2002
 1985
 2000
+2015
 2010
 1999
 2004
-1995
-1998
-1956
-2001
 
+23 novembre
 30 novembre
 5 décembre
 25 novembre
 26 novembre
 25 novembre
 12 novembre
+24 novembre
 8 juin
 30 novembre
 30 novembre
@@ -908,6 +911,7 @@ Entrée en vigueur
 26 novembre
 13 novembre
 26 novembre
+30 juin
 18 juin
 27 novembre
 5 juin
@@ -920,20 +924,19 @@ Entrée en vigueur
 2 décembre
 24 mai
 28 novembre
+24 novembre
 29 novembre
 30 novembre
 4 juin
-28 novembre
-23 novembre
-18 juillet
-27 novembre
 
+1993
 1954
 2011
 1968
 1991
 1968
 1959
+2015
 2006
 2004
 1954
@@ -954,6 +957,7 @@ Entrée en vigueur
 1991
 1967
 2013
+2016
 2008
 2001
 2002
@@ -966,13 +970,10 @@ Entrée en vigueur
 2002
 1985
 2000
+2015
 2010
 1999
 2004
-1995
-1998
-1956
-2001
 13
 
 0.142.01
@@ -984,6 +985,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Libéria
+Lituanie
+Luxembourg
+Madagascar
 Malawi
 Maldives
 Mali
@@ -1021,15 +1026,15 @@ Royaume-Uni
 Rwanda
 République centrafricaine
 République tchèque
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Somalie
+Sainte-Lucie
+Sao Tomé-et-Principe
 
+28 novembre
+23 novembre
+18 juillet
+27 novembre
 14 juin
 5 décembre
 28 mai
@@ -1067,19 +1072,19 @@ Somalie
 2 décembre
 29 novembre
 28 novembre
+24 novembre
 27 novembre
-29 novembre
-27 novembre
-5 décembre
-7 novembre
-28 novembre
-28 novembre
-18 juin
+24 novembre
+24 novembre
 
 14
 
 Entrée en vigueur
 
+1995
+1998
+1956
+2001
 2013 A
 2011
 1998
@@ -1117,15 +1122,15 @@ Entrée en vigueur
 2002
 2010
 1995
+2015
 2012
-1994
-2001
-2011
-2001
-1995
-2000
-2008
+2015
+2015
 
+28 novembre
+23 novembre
+18 juillet
+27 novembre
 14 juin
 5 décembre
 28 mai
@@ -1163,15 +1168,15 @@ Entrée en vigueur
 2 décembre
 29 novembre
 28 novembre
+24 novembre
 27 novembre
-29 novembre
-27 novembre
-5 décembre
-7 novembre
-28 novembre
-28 novembre
-18 juin
+24 novembre
+24 novembre
 
+1995
+1998
+1956
+2001
 2013
 2011
 1998
@@ -1209,14 +1214,10 @@ Entrée en vigueur
 2002
 2010
 1995
+2015
 2012
-1994
-2001
-2011
-2001
-1995
-2000
-2008
+2015
+2015
 
 Organisation internationale pour les migrations. Constitution
 
@@ -1225,6 +1226,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Slovaquie
+Slovénie
+Somalie
 Soudan
 Soudan du Sud
 Sri Lanka
@@ -1238,9 +1246,11 @@ Tchad
 Thaïlande
 Timor-Leste
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
 Turquie
+Tuvalu
 Ukraine
 Uruguay
 Vanuatu
@@ -1250,6 +1260,13 @@ Yémen
 Zambie
 Zimbabwe
 
+29 novembre
+27 novembre
+5 décembre
+7 novembre
+28 novembre
+28 novembre
+18 juin
 23 novembre
 5 décembre
 27 novembre
@@ -1263,9 +1280,11 @@ Zimbabwe
 28 mai
 29 novembre
 29 novembre
+30 juin
 29 juin
 3 juin
 30 novembre
+30 juin
 27 novembre
 3 mai
 5 décembre
@@ -1279,6 +1298,13 @@ Zimbabwe
 
 Entrée en vigueur
 
+1994
+2001
+2011
+2001
+1995
+2000
+2008
 1998
 2011
 1990
@@ -1292,9 +1318,11 @@ Entrée en vigueur
 1986
 2010
 2005
+2016
 2009
 1999
 2004
+2016
 2001
 1965
 2011
@@ -1304,6 +1332,13 @@ Entrée en vigueur
 1992
 2002
 
+29 novembre
+27 novembre
+5 décembre
+7 novembre
+28 novembre
+28 novembre
+18 juin
 23 novembre
 5 décembre
 27 novembre
@@ -1317,9 +1352,11 @@ Entrée en vigueur
 28 mai
 29 novembre
 29 novembre
+30 juin
 29 juin
 3 juin
 30 novembre
+30 juin
 27 novembre
 3 mai
 5 décembre
@@ -1329,6 +1366,13 @@ Entrée en vigueur
 27 mai
 2 décembre
 
+1994
+2001
+2011
+2001
+1995
+2000
+2008
 1998
 2011
 1990
@@ -1342,9 +1386,11 @@ Entrée en vigueur
 1986
 2010
 2005
+2016
 2009
 1999
 2004
+2016
 2001
 1965
 2011
