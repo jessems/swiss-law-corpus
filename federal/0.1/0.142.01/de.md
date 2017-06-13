@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen"
 lang: "de"
-version: "2014-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20140509/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20140509-de-pdf-a.pdf"
+version: "2017-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20170614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20170614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Angenommen am 19. Oktober 19533 und geändert am 20. Mai 1987
 angenommen von der Schweiz am 2. Dezember 1988 und
 in Kraft getreten am 14. November 1989
 
-(Stand am 9. Mai 2014)
+(Stand am 14. Juni 2017)
 
 Präambel
 Die hohen Vertragsparteien,
@@ -509,7 +509,7 @@ durchgeführt.
 
 Migration
 
-Geltungsbereich am 9. Mai 201419
+Geltungsbereich am 14. Juni 201719
 Vertragsstaaten
 
 Annahme
@@ -540,6 +540,7 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
+China
 Costa Rica
 Côte d’Ivoire
 Dänemark
@@ -548,13 +549,11 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
+Eritrea
 Estland
 Fidschi
 Finnland
 Frankreich
-Gabun
-Gambia
-Georgien
 
 4. Juni
 26. November
@@ -581,6 +580,7 @@ Georgien
 7. Juni
 27. November
 20. Oktober
+30. Juni
 29. März
 7. Juni
 26. Februar
@@ -589,13 +589,11 @@ Georgien
 5. Dezember
 12. November
 25. November
+24. November
 30. November
 26. November
 26. November
 27. Mai
-9. Juni
-7. Juni
-7. Juni
 
 19
 
@@ -628,6 +626,7 @@ Inkrafttreten
 2000
 2007
 1954
+2016
 1955
 2000
 1954
@@ -636,13 +635,11 @@ Inkrafttreten
 2011
 1959
 1968
+2015
 2004
 2013
 1991
 1992
-2005
-2001
-2001
 
 4. Juni
 26. November
@@ -669,6 +666,7 @@ Inkrafttreten
 7. Juni
 27. November
 30. November
+30. Juni
 29. März
 7. Juni
 30. November
@@ -677,13 +675,11 @@ Inkrafttreten
 5. Dezember
 12. November
 25. November
+24. November
 30. November
 26. November
 26. November
 27. Mai
-9. Juni
-7. Juni
-7. Juni
 
 2004
 1991
@@ -710,6 +706,7 @@ Inkrafttreten
 2000
 2007
 1954
+2016
 1955
 2000
 1954
@@ -718,15 +715,15 @@ Inkrafttreten
 2011
 1959
 1968
+2015
 2004
 2013
 1991
 1992
-2005
-2001
-2001
 
-AS 1991 722, 2012 1653 und 2014 1155. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1991 722, 2012 1653, 2014 1155 und 2017 3607.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.142.01
 
@@ -737,6 +734,9 @@ Vertragsstaaten
 Annahme
 Beitritt (B)
 
+Gabun
+Gambia
+Georgien
 Ghana
 Griechenland
 Guatemala
@@ -762,6 +762,7 @@ Kap Verde
 Kasachstan
 Kenia
 Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -778,11 +779,10 @@ Madagaskar
 Malawi
 Malediven
 Mali
-Malta
-Marokko
-Marshallinseln
-Mauretanien
 
+9. Juni
+7. Juni
+7. Juni
 29. November
 8. Juli
 25. November
@@ -808,6 +808,7 @@ Mauretanien
 2. Dezember
 24. Mai
 28. November
+24. November
 19. September
 5. Dezember
 7. Juni
@@ -824,13 +825,12 @@ Mauretanien
 14. Juni
 5. Dezember
 28. Mai
-18. November
-23. November
-26. November
-13. Juni
 
 Inkrafttreten
 
+2005
+2001
+2001
 2005
 1954
 1986
@@ -856,6 +856,7 @@ Inkrafttreten
 2002
 1985
 2000
+2015
 1955
 2011
 2001
@@ -872,11 +873,10 @@ Inkrafttreten
 2013 B
 2011
 1998
-2003
-1998
-2013
-2003
 
+9. Juni
+7. Juni
+7. Juni
 29. November
 30. November
 25. November
@@ -902,6 +902,7 @@ Inkrafttreten
 2. Dezember
 24. Mai
 28. November
+24. November
 19. September
 5. Dezember
 7. Juni
@@ -918,11 +919,10 @@ Inkrafttreten
 14. Juni
 5. Dezember
 28. Mai
-18. November
-23. November
-26. November
-3. Juni
 
+2005
+2001
+2001
 2005
 1954
 1986
@@ -948,6 +948,7 @@ Inkrafttreten
 2002
 1985
 2000
+2015
 1955
 2011
 2001
@@ -964,10 +965,6 @@ Inkrafttreten
 2013
 2011
 1998
-2003
-1998
-2013
-2003
 13
 
 0.142.01
@@ -979,6 +976,10 @@ Vertragsstaaten
 Annahme
 Beitritt (B)
 
+Malta
+Marokko
+Marshallinseln
+Mauretanien
 Mauritius
 Mexiko
 Mikronesien
@@ -1007,7 +1008,9 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Salomoninseln
 Sambia
+São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
@@ -1018,13 +1021,11 @@ Simbabwe
 Slowakei
 Slowenien
 Somalia
-Spanien
-Sri Lanka
-Sudan
-Swasiland
-St. Vincent und die Grenadinen
-Südafrika
 
+18. November
+23. November
+26. November
+13. Juni
 8. Juni
 5. Juni
 5. Dezember
@@ -1053,7 +1054,9 @@ Südafrika
 17. November
 2. Dezember
 23. November
+30. Juni
 27. Mai
+24. November
 27. November
 7. April
 29. November
@@ -1064,17 +1067,15 @@ Südafrika
 28. November
 28. November
 18. Juni
-8. Juni
-27. November
-23. November
-29. November
-27. November
-25. November
 
 14
 
 Inkrafttreten
 
+2003
+1998
+2013
+2003
 2006
 2002
 2011
@@ -1103,7 +1104,9 @@ Inkrafttreten
 1975
 2002
 1998
+2016
 1992
+2015
 1990
 1954
 1994
@@ -1114,13 +1117,11 @@ Inkrafttreten
 1995
 2000
 2008
-2006
-1990
-1998
-2010
-2012
-1997
 
+18. November
+23. November
+26. November
+3. Juni
 8. Juni
 5. Juni
 5. Dezember
@@ -1149,7 +1150,9 @@ Inkrafttreten
 17. November
 2. Dezember
 23. November
+30. Juni
 27. Mai
+24. November
 1. Juli
 30. November
 29. November
@@ -1160,13 +1163,11 @@ Inkrafttreten
 28. November
 28. November
 18. Juni
-8. Juni
-27. November
-23. November
-29. November
-27. November
-25. November
 
+2003
+1998
+2013
+2003
 2006
 2002
 2011
@@ -1195,7 +1196,9 @@ Inkrafttreten
 1975
 2002
 1998
+2016
 1992
+2015
 1991
 1954
 1994
@@ -1206,12 +1209,6 @@ Inkrafttreten
 1995
 2000
 2008
-2006
-1990
-1998
-2010
-2012
-1997
 
 0.142.01
 
@@ -1222,6 +1219,14 @@ Vertragsstaaten
 Annahme
 Beitritt (B)
 
+Spanien
+Sri Lanka
+Sudan
+Swasiland
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
 Südsudan
 Suriname
 Tadschikistan
@@ -1229,11 +1234,13 @@ Tansania
 Thailand
 Timor-Leste
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
 Türkei
+Tuvalu
 Uganda
 Ukraine
 Ungarn
@@ -1246,6 +1253,14 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+8. Juni
+27. November
+23. November
+29. November
+24. November
+24. November
+27. November
+25. November
 5. Dezember
 14. Juni
 29. November
@@ -1253,11 +1268,13 @@ Zypern
 28. Mai
 29. November
 29. November
+30. Juni
 29. Juni
 5. Dezember
 28. November
 3. Juni
 30. November
+30. Juni
 27. Mai
 27. November
 26. November
@@ -1272,6 +1289,14 @@ Zypern
 
 Inkrafttreten
 
+2006
+1990
+1998
+2010
+2015
+2015
+2012
+1997
 2011
 2013
 1994
@@ -1279,11 +1304,13 @@ Inkrafttreten
 1986
 2010
 2005
+2016
 2009
 2011
 1995
 1999
 2004
+2016
 1992
 2001
 1991
@@ -1296,6 +1323,14 @@ Inkrafttreten
 2010
 1974
 
+8. Juni
+27. November
+23. November
+29. November
+24. November
+24. November
+27. November
+25. November
 5. Dezember
 14. Juni
 29. November
@@ -1303,11 +1338,13 @@ Inkrafttreten
 28. Mai
 29. November
 29. November
+30. Juni
 29. Juni
 5. Dezember
 28. November
 3. Juni
 30. November
+30. Juni
 27. Mai
 27. November
 26. November
@@ -1320,6 +1357,14 @@ Inkrafttreten
 29. November
 28. Mai
 
+2006
+1990
+1998
+2010
+2015
+2015
+2012
+1997
 2011
 2013
 1994
@@ -1327,11 +1372,13 @@ Inkrafttreten
 1986
 2010
 2005
+2016
 2009
 2011
 1995
 1999
 2004
+2016
 1992
 2001
 1991
