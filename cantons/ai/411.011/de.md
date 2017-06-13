@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/2400/de"
+version: "2017-06-14"
+source: "https://www.lexfind.ch/tolv/2402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -588,8 +588,8 @@ Gesetzessammlung Appenzell I. Rh. – Dezember 2016
 
 11
 
-Besoldung der Lehrpersonen für das Schuljahr 2016/2017
-(Entscheid der Schulrätekonferenz vom 15. Juni 2016)
+Besoldung der Lehrpersonen für das Schuljahr 2017/2018
+(Entscheid der Schulrätekonferenz vom 14. Juni 2017)
 Stufe
 
 Kindergarten /
@@ -631,67 +631,67 @@ Grundgehalt bei 29 Lektionen
 29
 30
 
-75'459
-75'459
-78'135
-80'812
-83'455
-86'389
-89'057
-91'591
-94'128
-96'676
-99'213
-102'637
-103'354
-104'944
-106'552
-108'159
-109'749
-111'358
-112'945
-114'554
-114'783
-114'783
-114'783
-114'783
-114'783
-114'783
-114'783
-116'261
-117'738
-119'570
+75'798
+75'798
+78'487
+81'176
+83'830
+86'778
+89'458
+92'003
+94'551
+97'111
+99'659
+103'099
+103'819
+105'416
+107'031
+108'645
+110'243
+111'859
+113'453
+115'070
+115'299
+115'299
+115'299
+115'299
+115'299
+115'299
+115'299
+116'784
+118'268
+120'108
 
-93'387
-93'387
-97'362
-101'321
-105'317
-109'607
-113'597
-116'665
-119'730
-122'765
-125'829
-128'878
-129'887
-130'907
-131'928
-132'935
-133'940
-134'946
-136'957
-136'957
-137'230
-137'230
-137'230
-137'230
-137'230
-137'230
-137'230
-138'025
-138'849
-140'060
+93'620
+93'620
+97'605
+101'575
+105'580
+109'881
+113'881
+116'957
+120'029
+123'072
+126'143
+129'200
+130'211
+131'235
+132'258
+133'267
+134'275
+135'283
+137'299
+137'299
+137'573
+137'573
+137'573
+137'573
+137'573
+137'573
+137'573
+138'370
+139'197
+140'410
 
 Stundenansatz für Hausaufgabenhilfe pro Stunde Fr. 34.– (inkl. Ferienentschädigung)
 HW/TW
@@ -699,11 +699,12 @@ HW/TW
 Primarstufe
 Sekundarstufe I
 
-Gehalt wie Primarlehrpersonen
-Gehalt wie Sekundarlehrpersonen
-
-Deutschlehrpersonen
-Gehalt wie Primarlehrpersonen
-Englischlehrpersonen für Neuzuzüger Gehalt entsprechend der zu unterrichtenden Stufe
+Deutschlehrkräfte
+Englischlehrkräfte für Neuzuzüger
 BBSS-Ausweis
+
+Gehalt wie Primarlehrkräfte
+Gehalt wie Sekundarlehrkräfte
+Gehalt wie Primarlehrlehrkräfte
+Gehalt entsprechend der zu unterrichtenden Stufe
 berechtigt zu einem Lohnzuschlag von 2%
