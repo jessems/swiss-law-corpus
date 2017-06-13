@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2015-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20150730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20150730-it-pdf-a.pdf"
+version: "2017-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20170614/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20170614-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 10 marzo 20092
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009
 Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 30 luglio 2015)
+(Stato 14 giugno 2017)
 
 Preambolo
 I Governi Parte del presente Accordo,
@@ -48,10 +48,10 @@ riconoscendo che un migliore accesso alle informazioni sul caffè e alle strateg
 gestione dei rischi del mercato può aiutare a evitare squilibri tra la produzione e il
 consumo di caffè, i quali potrebbero essere all’origine di una marcata instabilità del
 mercato che può essere pregiudizievole per i produttori e i consumatori; e
-
 RU 2011 4421; FF 2009 535
 1
-Dal testo originale francese.
+Il testo originale francese è pubblicato sotto lo stesso numero nell'edizione francese della
+presente Raccolta.
 2
 RU 2011 4419
 
@@ -232,8 +232,8 @@ cento dei voti espressi dai Membri esportatori presenti e votanti e almeno il
 
 10. Depositario definisce l’organizzazione intergovernativa o la Parte contraente
 dell’Accordo internazionale del 2001 sul caffè designata con decisione presa
-consensualmente dal Consiglio entro il 31 gennaio 2008 nell’ambito
-dell’Accordo internazionale del 2001 sul caffè. La decisione costituisce parte integrante del presente Accordo.
+consensualmente dal Consiglio entro il 31 gennaio 2008 nell’ambito dell’Accordo internazionale del 2001 sul caffè. La decisione costituisce parte
+integrante del presente Accordo.
 
 Capitolo III: Impegni generali dei Membri
 Art. 3
@@ -1150,6 +1150,7 @@ tutti ugualmente fede. Gli originali sono depositati presso il depositario.
 In fede di che, i sottoscritti, a tal fine debitamente autorizzati dai loro rispettivi
 Governi, hanno firmato il presente Accordo alle date che figurano a fronte della loro
 firma.
+
 (Seguono le firme)
 
 23
@@ -1160,27 +1161,30 @@ Produzione agricola
 
 Allegato
 
-Fattori di conversione per il caffè torrefatto, decaffeinato,
-liquido e solubile come definito nell’Accordo internazionale
-del 2001 sul caffè
+Fattori di conversione per il caffè torrefatto, decaffeinato, liquido
+e solubile come definito nell’Accordo internazionale del 2001 sul
+caffè
 Caffè torrefatto
 Per ottenere l’equivalente del caffè torrefatto in caffè verde occorre moltiplicare il
 peso netto del caffè torrefatto per 1,19.
+
 Caffè decaffeinato
 Per ottenere l’equivalente del caffè decaffeinato in caffè verde occorre moltiplicare
 il peso netto del caffè decaffeinato in forma verde, torrefatta o solubile per rispettivamente 1,00, 1,19 e 2,6.
+
 Caffè liquido
 Per ottenere l’equivalente del caffè liquido in caffè verde occorre moltiplicare per
 2,6 il peso netto dei solidi disidratati di caffè contenuti nel caffè liquido.
+
 Caffè solubile
 Per ottenere l’equivalente del caffè solubile in caffè verde occorre moltiplicare il
 peso netto del caffè solubile per 2,6.
 
 24
 
-0.916.117.1
-
 Acc. internazionale del 2007 sul caffè
+
+0.916.117.1
 
 Depositario
 dell’Accordo internazionale del 2007 sul caffè
@@ -1205,17 +1209,7 @@ il paragrafo 10) dell’articolo 2 dell’Accordo internazionale del 2007 sul ca
 Consiglio internazionale del caffè entro il 31 gennaio 2008 e che tale decisione
 costituisca parte integrante dell’Accordo del 2007,
 decide di:
-1. designare l’Organizzazione internazionale
-dell’Accordo internazionale del 2007 sul caffè;
-
-del
-
-caffè
-
-quale
-
-depositario
-
+1. designare l’Organizzazione internazionale del caffè quale depositario dell’Accordo internazionale del 2007 sul caffè;
 2. chiedere al Direttore esecutivo, in qualità di principale funzionario amministrativo dell’Organizzazione internazionale del caffè, di prendere le misure necessarie per
 vigilare sull’assolvimento, da parte dell’Organizzazione, delle sue funzioni di depositario dell’Accordo del 2007 conformemente alla Convenzione di Vienna del 1969
 sul diritto dei trattati, segnatamente:
@@ -1274,7 +1268,7 @@ internazionale del caffè.
 
 Acc. internazionale del 2007 sul caffè
 
-Campo d’applicazione il 30 luglio 201510
+Campo d’applicazione il 14 giugno 201710
 Stati partecipanti
 
 Ratifica
@@ -1286,6 +1280,7 @@ Brasile
 Burundi
 Camerun
 Colombia
+Congo (Kinshasa)
 Costa Rica
 Côte d’Ivoire
 Cuba
@@ -1308,8 +1303,9 @@ Messico
 Nicaragua
 Norvegia
 Panama
-Papua Nuova Guineaa
+Papua Nuova Guinea a
 Paraguay
+Perù
 Rep. Centrafricana
 Ruanda
 Russia
@@ -1317,15 +1313,32 @@ Sierra Leone
 Stati Uniti
 Svizzera
 Tanzania
-Thailandia
-Timor-Leste
 
 22 settembre
-22 settembre
+
+2009
+
+2 febbraio
+
+2011
+
 2 febbraio
 21 settembre
 17 settembre
-22 luglio
+
+2011
+2009
+2012
+
+2 febbraio
+2 febbraio
+17 settembre
+
+2011
+2011
+2012
+
+14 dicembre
 11 dicembre
 15 ottobre
 4 dicembre
@@ -1342,18 +1355,13 @@ Timor-Leste
 5 febbraio
 22 maggio
 6 ottobre
-26 novembre
+23 novembre
 18 luglio
 8 aprile
 12 agosto
 21 settembre
 12 marzo
 
-2009
-2014
-2011
-2009
-2012
 2015
 2009
 2008
@@ -1378,12 +1386,7 @@ Timor-Leste
 2010
 2009
 
-2 febbraio
-22 settembre
-2 febbraio
-2 febbraio
-17 settembre
-22 luglio
+14 dicembre
 2 febbraio
 2 febbraio
 2 febbraio
@@ -1400,18 +1403,13 @@ Timor-Leste
 2 febbraio
 2 febbraio
 2 febbraio
-26 novembre
+23 novembre
 18 luglio
 2 febbraio
 2 febbraio
 2 febbraio
 2 febbraio
 
-2011
-2014
-2011
-2011
-2012
 2015
 2011
 2011
@@ -1437,6 +1435,7 @@ Timor-Leste
 2011
 
 21 agosto
+14 dicembre
 24 agosto
 17 maggio
 24 aprile
@@ -1444,10 +1443,9 @@ Timor-Leste
 28 agosto
 11 settembre
 21 settembre
-4 agosto
-5 gennaio
 
 2013
+2015 A
 2010
 2012
 2015 A
@@ -1455,10 +1453,9 @@ Timor-Leste
 2008
 2009
 2010
-2009
-2009
 
 21 agosto
+14 dicembre
 2 febbraio
 17 maggio
 24 aprile
@@ -1466,15 +1463,12 @@ Timor-Leste
 2 febbraio
 2 febbraio
 2 febbraio
-2 febbraio
-2 febbraio
 
 2013
+2015
 2011
 2012
 2015
-2011
-2011
 2011
 2011
 2011
@@ -1484,7 +1478,7 @@ Timor-Leste
 
 Entrata in vigore
 
-RU 2011 4421, 2013 3035 e 2015 2737.
+RU 2011 4421, 2013 3035, 2015 2737 e 2017 3629.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1499,9 +1493,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Thailandia
+Timor-Leste
 Togo
 Tunisia
-Turchia
 Uganda
 Unione europea*
 Vietnam
@@ -1509,9 +1504,10 @@ Yemen
 Zambia
 Zimbabwe
 
+4 agosto
+5 gennaio
 21 settembre
 21 settembre
-28 marzo
 1° marzo
 17 giugno
 28 agosto
@@ -1519,16 +1515,12 @@ Zimbabwe
 3 agosto
 24 maggio
 
-*
-a
-
-28
-
 Entrata in vigore
 
+2009
+2009
 2010
 2010
-2011
 2010
 2008
 2008
@@ -1538,7 +1530,8 @@ Entrata in vigore
 
 2 febbraio
 2 febbraio
-28 marzo
+2 febbraio
+2 febbraio
 2 febbraio
 2 febbraio
 2 febbraio
@@ -1554,9 +1547,11 @@ Entrata in vigore
 2011
 2011
 2011
+2011
 2012
 
-Riserve e dichiarazioni. Le riserve e dichiarazioni non sono pubblicate nella RU. I testi
-francese e inglese sono ottenibili presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Applicazione provvisoria dell’Acc. dal 6 nov. 2009.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese sono ottenibili presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a Applicazione provvisoria dell’Acc. dal 6 nov. 2009.
+
+28

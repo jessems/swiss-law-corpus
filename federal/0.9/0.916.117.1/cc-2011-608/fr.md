@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2015-07-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20150730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20150730-fr-pdf-a.pdf"
+version: "2017-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20170614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20170614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 10 mars 20091
 Instrument de ratification suisse déposé le 11 septembre 2009
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 30 juillet 2015)
+(Etat le 14 juin 2017)
 
 Préambule
 Les Gouvernements Parties au présent Accord,
@@ -60,7 +60,7 @@ en œuvre des Accords internationaux de 19622, 19683, 19764, 19835, 19946 et 200
 sur le Café,
 sont convenus de ce qui suit:
 
-Chapitre 1
+Chapitre I
 
 Objet
 
@@ -82,53 +82,53 @@ son développement durable dans le cadre d’une économie de marché pour le bi
 
 1.
 
-Promouvoir la coopération internationale sur les questions ayant trait au
+promouvoir la coopération internationale sur les questions ayant trait au
 café;
 
 2.
 
-Fournir un cadre pour les consultations sur les questions ayant trait au café
+fournir un cadre pour les consultations sur les questions ayant trait au café
 entre les gouvernements et avec le secteur privé;
 
 3.
 
-Encourager les Membres à mettre en place un secteur caféier durable en
+encourager les Membres à mettre en place un secteur caféier durable en
 termes économiques, sociaux et environnementaux;
 
 4.
 
-Fournir un cadre pour des consultations en recherchant une entente quant
-aux conditions structurelles des marchés internationaux et aux tendances à
-long terme de la production et de la consommation qui équilibre l’offre et la
-demande et se traduise par des prix équitables tant pour les consommateurs
-que pour les producteurs;
+fournir un cadre pour des consultations en recherchant une entente quant aux
+conditions structurelles des marchés internationaux et aux tendances à long
+terme de la production et de la consommation qui équilibre l’offre et la demande et se traduise par des prix équitables tant pour les consommateurs que
+pour les producteurs;
 
 5.
 
-Faciliter l’expansion et la transparence du commerce international de tous
-les types et de toutes les formes de café et encourager l’élimination des
+faciliter l’expansion et la transparence du commerce international de tous les
+types et de toutes les formes de café et encourager l’élimination des
 obstacles au commerce;
 
 6.
 
-Recueillir, diffuser et publier des informations économiques, techniques et
+recueillir, diffuser et publier des informations économiques, techniques et
 scientifiques, des statistiques et des études, ainsi que les résultats de la
 recherche-développement sur les questions caféières;
 
 7.
 
-Promouvoir le développement de la consommation et des marchés pour tous
+promouvoir le développement de la consommation et des marchés pour tous
 les types et toutes les formes de café, y compris dans les pays producteurs de
 café;
 
 8.
 
-Elaborer et évaluer des projets dans l’intérêt des Membres et de l’économie
+élaborer et évaluer des projets dans l’intérêt des Membres et de l’économie
 caféière mondiale et en rechercher le financement;
 
 9.
 
-Promouvoir la qualité du café pour accroître la satisfaction du consommateur et les bénéfices des producteurs;
+promouvoir la qualité du café pour accroître la satisfaction du consommateur
+et les bénéfices des producteurs;
 
 [RO 1965 562]
 [RO 1968 1570]
@@ -141,13 +141,15 @@ Ac. international de 2007 sur le café
 
 0.916.117.1
 
-10. Encourager les Membres à élaborer des procédures appropriées de sécurité
+10. encourager les Membres à élaborer des procédures appropriées de sécurité
 alimentaire dans le secteur caféier;
-11. Promouvoir des programmes de formation et d’information afin de contribuer au transfert, vers les Membres, de technologies appropriées pour le
+11. promouvoir des programmes de formation et d’information afin de contribuer au transfert, vers les Membres, de technologies appropriées pour le
 café;
-12. Encourager les Membres à élaborer et à mettre en œuvre des stratégies
-visant à accroître la capacité des communautés locales et des petits producteurs à tirer profit de la production de café, ce qui pourrait contribuer à soulager la pauvreté; et
-13. Faciliter la mise à disposition d’information sur les outils et services financiers pouvant aider les producteurs de café, y compris l’accès au crédit et
+12. encourager les Membres à élaborer et à mettre en œuvre des stratégies visant
+à accroître la capacité des communautés locales et des petits producteurs à
+tirer profit de la production de café, ce qui pourrait contribuer à soulager la
+pauvreté, et
+13. faciliter la mise à disposition d’information sur les outils et services financiers pouvant aider les producteurs de café, y compris l’accès au crédit et
 aux méthodes de gestion des risques.
 
 Chapitre II Définitions
@@ -167,17 +169,17 @@ passage en revue, et si le Conseil n’est pas en mesure de statuer, les facteur
 de conversion sont ceux qui ont été utilisés dans l’Accord international de
 2001 sur le Café, lesquels sont énumérés dans l’Annexe du présent Accord.
 Sous réserve de ces dispositions, les termes figurant ci-dessous ont la signification suivante:
-a) Café vert désigne tout café en grain, déparché, avant torréfaction;
-b) Cerise de café séchée désigne le fruit séché du caféier; l’équivalent en
+a) café vert désigne tout café en grain, déparché, avant torréfaction;
+b) cerise de café séchée désigne le fruit séché du caféier; l’équivalent en
 café vert des cerises de café séchées s’obtient en multipliant par 0,50 le
 poids net des cerises séchées;
-c) Café en parche désigne le grain de café vert dans sa parche; l’équivalent en café vert du café en parche s’obtient en multipliant par 0,80 le
-poids net du café en parche;
-d) Café torréfié désigne le café vert torréfié à un degré quelconque et
-comprend le café moulu;
-e) Café décaféiné désigne le café vert, torréfié ou soluble, après extraction
+c) café en parche désigne le grain de café vert dans sa parche; l’équivalent
+en café vert du café en parche s’obtient en multipliant par 0,80 le poids
+net du café en parche;
+d) café torréfié désigne le café vert torréfié à un degré quelconque et comprend le café moulu;
+e) café décaféiné désigne le café vert, torréfié ou soluble, après extraction
 de caféine;
-f) Café liquide désigne les solides solubles dans l’eau obtenus à partir du
+f) café liquide désigne les solides solubles dans l’eau obtenus à partir du
 café torréfié et présentés sous forme liquide; et
 
 3
@@ -187,7 +189,7 @@ g)
 
 Production agricole
 
-Café soluble désigne les solides, déshydratés et solubles dans l’eau,
+café soluble désigne les solides, déshydratés et solubles dans l’eau,
 obtenus à partir du café torréfié.
 
 2.
@@ -324,16 +326,16 @@ Gouvernement hôte et l’Organisation.
 présent Accord. Toutefois, il prendrait fin:
 a)
 
-Par consentement mutuel du Gouvernement hôte et de l’Organisation;
+par consentement mutuel du Gouvernement hôte et de l’Organisation;
 
 b)
 
-Dans le cas où le siège de l’Organisation serait transféré hors du territoire du
+dans le cas où le siège de l’Organisation serait transféré hors du territoire du
 Gouvernement hôte; ou
 
 c)
 
-Dans le cas où l’Organisation cesserait d’exister.
+dans le cas où l’Organisation cesserait d’exister.
 
 4) L’Organisation peut conclure avec un ou plusieurs autres Membres des accords
 qui devront recevoir l’approbation du Conseil, portant sur les privilèges et immunités qui pourraient être nécessaires pour le bon fonctionnement du présent Accord.
@@ -475,14 +477,14 @@ des voix des Membres importateurs présents et votant, comptées séparément.
 majorité répartie des voix:
 a)
 
-Si la proposition n’obtient pas la majorité répartie des voix en raison du vote
+si la proposition n’obtient pas la majorité répartie des voix en raison du vote
 négatif d’un, deux ou trois Membres exportateurs ou d’un, deux ou trois
 Membres importateurs, elle est, si le Conseil en décide ainsi à la majorité des
-Membres présents, remise aux voix dans les 48 heures; et
+Membres présents, remise aux voix dans les 48 heures, et
 
 b)
 
-Si la proposition n’obtient toujours pas la majorité répartie des voix, elle est
+si la proposition n’obtient toujours pas la majorité répartie des voix, elle est
 considérée comme repoussée.
 
 3) Les Membres s’engagent à accepter comme obligatoires toutes les décisions que
@@ -655,16 +657,18 @@ pourraient, dans des proportions plus ou moins grandes, entraver l’augmentatio
 la consommation de café, en particulier:
 a)
 
-Certains régimes d’importation applicables au café, y compris les tarifs préférentiels ou autres, les contingents, les opérations des monopoles gouvernementaux ou des organismes officiels d’achat et autres règles administratives ou pratiques commerciales;
+certains régimes d’importation applicables au café, y compris les tarifs préférentiels ou autres, les contingents, les opérations des monopoles gouvernementaux ou des organismes officiels d’achat et autres règles administratives ou pratiques commerciales;
 
 b)
 
-Certains régimes d’exportation en ce qui concerne les subventions directes
-ou indirectes et autres règles administratives ou pratiques commerciales; et
+certains régimes d’exportation en ce qui concerne les subventions directes
+ou indirectes et autres règles administratives ou pratiques commerciales, et
 
 c)
 
-Certaines conditions intérieures de commercialisation et dispositions internes et régionales de caractère législatif et administratif qui pourraient affecter la consommation.
+certaines conditions intérieures de commercialisation et dispositions internes
+et régionales de caractère législatif et administratif qui pourraient affecter la
+consommation.
 
 3) Compte tenu des objectifs mentionnés ci-dessus et des dispositions du par. 4) du
 présent article, les Membres s’efforcent de poursuivre la réduction des tarifs sur le
@@ -761,14 +765,14 @@ désignés par le Conseil, toutes les deux années caféières; leur mandat peut
 reconduit. Le Conseil veille, dans la mesure du possible, à assurer la désignation:
 a)
 
-De deux associations ou organismes relevant du secteur caféier privé de
+de deux associations ou organismes relevant du secteur caféier privé de
 régions ou de pays exportateurs représentant chacun des quatre groupes de
 café, et représentant de préférence les producteurs et les exportateurs, ainsi
-qu’un ou plusieurs suppléants pour chaque représentant; et
+qu’un ou plusieurs suppléants pour chaque représentant, et
 
 b)
 
-De huit associations ou organismes relevant du secteur caféier privé de pays
+de huit associations ou organismes relevant du secteur caféier privé de pays
 importateurs, qu’ils soient Membres ou non membres, et représentant de préférence les importateurs et les torréfacteurs, ainsi qu’un ou plusieurs suppléants pour chaque représentant.
 
 4) Chaque membre du CCSP est habilité à désigner un ou plusieurs conseillers.
@@ -842,9 +846,9 @@ a)
 
 16
 
-Des informations statistiques sur la production, les prix, les exportations, les
+des informations statistiques sur la production, les prix, les exportations, les
 importations et les réexportations, la distribution et la consommation de café
-dans le monde, y compris des informations sur la production, la consommation, le commerce et les prix des cafés dans les diverses catégories de marchés et des produits contenant du café; et
+dans le monde, y compris des informations sur la production, la consommation, le commerce et les prix des cafés dans les diverses catégories de marchés et des produits contenant du café, et
 
 Ac. international de 2007 sur le café
 
@@ -852,7 +856,7 @@ b)
 
 0.916.117.1
 
-Dans la mesure où elle le juge approprié, des informations techniques sur la
+dans la mesure où elle le juge approprié, des informations techniques sur la
 culture, le traitement et l’utilisation du café.
 
 2) Le Conseil peut demander aux Membres de lui donner, en matière de café, les
@@ -908,7 +912,7 @@ de développement des marchés du café dans ses usages traditionnels et éventu
 3) L’information recueillie, classée, analysée et diffusée peut également comprendre, lorsque cela est techniquement réalisable:
 a)
 
-les volumes et les prix des cafés en fonction de facteurs comme les différences de zones géographiques et de conditions de production liées à la qualité; et
+les volumes et les prix des cafés en fonction de facteurs comme les différences de zones géographiques et de conditions de production liées à la qualité, et
 
 b)
 
@@ -1164,6 +1168,7 @@ Les textes du présent Accord en anglais, espagnol, français et portugais font 
 également foi. Les originaux sont déposés auprès du dépositaire.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leur gouvernement,
 ont signé le présent Accord aux dates qui figurent en regard de leur signature.
+
 (Suivent les signatures)
 
 23
@@ -1180,12 +1185,15 @@ de 2001 sur le café
 Café torréfié
 L’équivalent en café vert du café torréfié s’obtient en multipliant par 1,19 le poids
 net du café torréfié.
+
 Café décaféiné
 L’équivalent en café vert du café décaféiné s’obtient en multipliant par 1, 1,19 ou
 2,6 respectivement, le poids net du café décaféiné vert, torréfié ou soluble.
+
 Café liquide
 L’équivalent en café vert du café liquide s’obtient en multipliant par 2,6 le poids net
 des solides de café déshydratés contenus dans le café liquide.
+
 Café soluble
 L’équivalent en café vert du café soluble s’obtient en multipliant par 2,6 le poids net
 du café soluble.
@@ -1280,7 +1288,7 @@ En cas de questions au sujet de l’accomplissement des fonctions du dépositair
 
 Ac. international de 2007 sur le café
 
-Champ d’application le 30 juillet 20159
+Champ d’application le 14 juin 20179
 Etats parties
 
 Ratification
@@ -1292,9 +1300,10 @@ Brésil
 Burundi
 Cameroun
 Colombie
+Congo (Kinshasa)
 Costa Rica
-Cuba
 Côte d’Ivoire
+Cuba
 El Salvador
 Equateur
 Etats-Unis
@@ -1317,14 +1326,13 @@ Ouganda
 Panama
 Papouasie-Nouvelle-Guinée a
 Paraguay
+Pérou
 Philippines
 République centrafricaine
 Russie
 Rwanda
 Sierra Leone
 Suisse
-Tanzanie
-Thaïlande
 
 22 septembre
 22 septembre
@@ -1332,9 +1340,10 @@ Thaïlande
 21 septembre
 17 septembre
 22 juillet
+14 décembre
 11 décembre
-4 décembre
 15 octobre
+4 décembre
 4 décembre
 30 septembre
 28 août
@@ -1362,6 +1371,7 @@ Thaïlande
 2009
 2012
 2015
+2015
 2009
 2008
 2008
@@ -1392,6 +1402,7 @@ Thaïlande
 2 février
 17 septembre
 22 juillet
+14 décembre
 2 février
 2 février
 2 février
@@ -1422,6 +1433,7 @@ Thaïlande
 2011
 2012
 2015
+2015
 2011
 2011
 2011
@@ -1447,42 +1459,38 @@ Thaïlande
 2011
 
 21 août
+14 décembre
 29 mars
 24 août
 24 avril
 17 mai
 5 mai
 11 septembre
-21 septembre
-4 août
 
 2013
+2015 A
 2011 A
 2010
 2015 A
 2012
 2011 A
 2009
-2010
-2009
 
 21 août
+14 décembre
 29 mars
 2 février
 24 avril
 17 mai
 5 mai
 2 février
-2 février
-2 février
 
 2013
+2015
 2011
 2011
 2015
 2012
-2011
-2011
 2011
 2011
 
@@ -1490,7 +1498,7 @@ Thaïlande
 
 Entrée en vigueur
 
-RO 2011 4421, 2013 3035, 2015 2737.
+RO 2011 4421, 2013 3035, 2015 2737, 2017 3629.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1505,20 +1513,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tanzanie
+Thaïlande
 Timor-Leste
 Togo
 Tunisie
-Turquie
 Union européenne*
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+21 septembre
+4 août
 5 janvier
 21 septembre
 21 septembre
-28 mars
 17 juin
 28 août
 14 juillet
@@ -1527,10 +1537,11 @@ Zimbabwe
 
 Entrée en vigueur
 
+2010
+2009
 2009
 2010
 2010
-2011
 2008
 2008
 2010
@@ -1540,13 +1551,15 @@ Entrée en vigueur
 2 février
 2 février
 2 février
-28 mars
+2 février
+2 février
 2 février
 2 février
 2 février
 3 août
 24 mai
 
+2011
 2011
 2011
 2011
