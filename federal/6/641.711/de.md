@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170601-de-pdf-a.pdf"
+version: "2017-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.711
 
 (CO2-Verordnung)
-vom 30. November 2012 (Stand am 1. Juni 2017)
+vom 30. November 2012 (Stand am 15. Juni 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das CO2-Gesetz vom 23. Dezember 20111 (CO2-Gesetz),
@@ -4606,11 +4606,15 @@ Das durchschnittliche Leergewicht betrug im Jahr:
 
 1532 kg
 
+2016
+
+1563 kg
+
 147
 
 Bereinigt gemäss Ziff. I der V des UVEK vom 9. Mai 2014 (AS 2014 1103), vom
-5. März 2015 (AS 2015 1043) und vom 7. April 2016, in Kraft seit 1. Mai 2016
-(AS 2016 1161).
+25. März 2015 (AS 2015 1043), vom 7. April 2016 (AS 2016 1161) und vom
+16. Mai 2017, in Kraft seit 15. Juni 2017 (AS 2017 3327).
 148 SR 741.41
 
 64

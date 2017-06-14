@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170601-it-pdf-a.pdf"
+version: "2017-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.711
 
 (Ordinanza sul CO2)
-del 30 novembre 2012 (Stato 1° giugno 2017)
+del 30 novembre 2012 (Stato 15 giugno 2017)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 dicembre 20111 sul CO2 (legge sul CO2),
@@ -4586,11 +4586,13 @@ Il peso a vuoto medio era nel:
 2013 di 1492 kg
 2014 di 1507 kg
 2015 di 1532 kg
+2016 di 1563 kg
 
 146
 
-Aggiornato dai n. I delle O del DATEC del 9 mag. 2014 (RU 2014 1103), del 25 mar.
-2015 (RU 2015 1043) e del 7 apr. 2016, in vigore dal 1° mag. 2016 (RU 2016 1161).
+Aggiornato dai n. I delle O del DATEC del 9 mag. 2014 (RU 2014 1103), del
+25 mar. 2015 (RU 2015 1043), del 7 apr. 2016 (RU 2016 1161) e del 16 mag. 2017,
+in vigore dal 15 giu. 2017 (RU 2017 3327).
 147 RS 741.41
 
 63
@@ -4827,10 +4829,13 @@ Parametri di riferimento
 La quantità di diritti di emissione assegnati annualmente a titolo gratuito è
 calcolata in base ai seguenti parametri di riferimento relativi al prodotto:
 
+152
+
 Prodotto
 
 Parametro di riferimento
-(numero di diritti di emissione per t di prodotto)
+(numero di diritti di
+emissione per t di prodotto)
 
 Coke
 Minerale sinterizzato
@@ -4914,8 +4919,6 @@ Acciaio al carbonio da forni elettrici ad arco
 0,0295
 0,283
 
-152
-
 Aggiornato dai n. II delle O dell’8 ott. 2014 (RU 2014 3293) e del 22 giu. 2016, in vigore
 dal 1° ago. 2016 (RU 2016 2473).
 
@@ -4923,12 +4926,15 @@ dal 1° ago. 2016 (RU 2016 2473).
 
 641.711
 
+1.2
+
 Imposte
 
 Prodotto
 
 Parametro di riferimento
-(numero di diritti di emissione per t di prodotto)
+(numero di diritti di
+emissione per t di prodotto)
 
 Acciaio alto legato da forni elettrici ad arco
 Getto di ghisa
@@ -4955,8 +4961,6 @@ Ossido di etilene/glicoli etilenici
 8,85
 0,242
 0,512
-
-1.2
 
 Se non è applicabile alcun parametro di riferimento relativo al prodotto, la
 quantità dei diritti di emissione assegnati annualmente a titolo gratuito è calcolata in base al seguente parametro di riferimento relativo al calore:
