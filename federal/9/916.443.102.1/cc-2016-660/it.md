@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170518-it-pdf-a.pdf"
+version: "2017-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 18 maggio 2017)
+del 21 novembre 2016 (Stato 15 giugno 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -237,6 +237,7 @@ aviaria da taluni Stati membri dell’UE. O dell’USAV
 916.443.102.1
 
 Allegato15
+(art. 2–4)
 
 Stati membri e aree colpiti
 1
@@ -244,12 +245,9 @@ Stati membri e aree colpiti
 Stati membri dell’UE in cui sono istituite zone di protezione e
 zone di sorveglianza
 
-Germania
 Italia
+Lussemburgo
 Regno Unito
-Slovacchia
-Svezia
-Ungheria
 
 2
 
@@ -269,12 +267,12 @@ Decisione di esecuzione (UE) 2017/247 della Commissione, del
 9 febbraio 2017, relativa a misure di protezione contro i focolai di
 influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/819, GU L 122 del 13.5.2017, pag. 76.
+esecuzione (UE) 2017/977, GU L 146 del 9.6.2017, pag. 155.
 
 15
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 16 mag. 2017, in vigore dal 18 mag. 2017
-(RU 2017 3091).
+Nuovo testo giusta il n. I dell’O dell’USAV del 13 giu. 2017, in vigore dal 15 giu. 2017
+(RU 2017 3397).
 
 5
 

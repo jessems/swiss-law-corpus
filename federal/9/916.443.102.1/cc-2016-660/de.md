@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170518-de-pdf-a.pdf"
+version: "2017-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 18. Mai 2017)
+vom 21. November 2016 (Stand am 15. Juni 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -235,11 +235,8 @@ Betroffene Mitgliedstaaten und Gebiete
 Mitgliedstaaten der EU, in denen Schutz- und
 Überwachungszonen festgelegt sind
 
-Deutschland
 Italien
-Schweden
-Slowakei
-Ungarn
+Luxemburg
 Vereinigtes Königreich
 
 2
@@ -259,13 +256,13 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 9. Februar 2017 betreffend Massnahmen zum Schutz vor
 Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
 Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/819, ABl. L 122 vom
-13.5.2017, S. 76.
+durch Durchführungsbeschluss (EU) 2017/977, ABl. L 146 vom
+9.6.2017, S. 155.
 
 15
 
-Fassung gemäss Ziff. I der V des BLV vom 16. Mai 2017, in Kraft seit 18. Mai 2017
-(AS 2017 3091).
+Fassung gemäss Ziff. I der V des BLV vom 13. Juni 2017, in Kraft seit 15. Juni 2017
+(AS 2017 3397).
 
 5
 
