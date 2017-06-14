@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "rm"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/42810/rm"
+version: "2017-06-15"
+source: "https://www.lexfind.ch/tolv/42811/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Ordinaziun da la regenza davart la chatscha (ORCh)
-dals 27-03-2007 (versiun dals 01-03-2015)
+dals 27-03-2007 (versiun dals 15-06-2017)
 
 sa basond sin l'art. 38 da la lescha chantunala da chatscha dals 4 da zercladur 1989 1)
 relaschada da la regenza ils 27 da mars 2007
@@ -55,6 +55,14 @@ DG 740.000
 1
 
 740.020
+Art. 3a *
+Cartas da giasts
+1
+La persuna ospitanta sto retrair las cartas da giasts tar l'uffizi da chatscha e pestga.
+2
+La carta da giasts sto cuntegnair il num, il prenum, l'annada e l'adressa da la
+persuna ospitanta e dal giast da chatscha. La persuna ospitanta sto surdar questa
+carta al giast da chatscha.
 Art. 4
 Documents
 1
@@ -65,6 +73,12 @@ conferma suttascritta persunalmain ch'i n'existan nagins motivs da refusa tenor
 l'artitgel 7 da la lescha chantunala da chatscha. *
 a) * …
 b) * …
+1bis
+Il giast da chatscha sto cumprovar ch'el ha reussì in examen da chatscha en
+Svizra, sto emplenir e suttascriver il formular da conferma per giasts da chatscha sco
+er preschentar la carta da giasts ad in post d'emissiun da patentas. Il post d'emissiun
+da patentas notescha sin la carta da giasts il di da l'execuziun da la chatscha. Dal rest
+valan ils alineas 1 e 3 da questa disposiziun. *
 2
 Chatschadras e chatschaders cun domicil en ina vischnanca grischuna ston
 plinavant confermar en scrit sin il formular ch'ellas ed els han lur domicil en il
@@ -77,8 +91,9 @@ Art. 5
 Controlla da las indicaziuns
 1
 Sch'igl exista in suspect motivà che las indicaziuns na constattan betg, pon ils posts
-d'emissiun pretender ch'i vegnian inoltrads ulteriurs documents. Fin che la chaussa è
-sclerida vegn refusada la consegna da la patenta da chatscha.
+d'emissiun da patentas pretender ch'i vegnian inoltrads ulteriurs documents. Fin che
+la chaussa è sclerida, vegn refusada la consegna da la patenta da chatscha u
+l'annotaziun sin la carta da giasts. *
 2
 Sin dumonda da las persunas pertutgadas relascha l'uffizi da chatscha e pestga ina
 disposiziun davart l'existenza da las premissas per retrair la patenta (disposiziun da
@@ -90,7 +105,12 @@ Cun exequir la chatscha sto la chatschadra u il chatschader prender cun sai il
 cudeschet per las patentas, la patenta da chatscha e la glista da prelevaziun e, sch'ils
 organs da surveglianza da chatscha pretendan quai, sto ella u el preschentar quests
 documents.
+2
+Cun ir a chatscha sto il giast da chatscha avair cun sai ina carta da giasts valaivla e
+sto preschentar quella – sin dumonda – als organs da surveglianza da chatscha. *
+2
 
+740.020
 2. Armas da chatscha
 Art. 7
 
@@ -103,10 +123,6 @@ las disposiziuns ch'èn necessarias per quai.
 2
 Per la realisaziun da la controlla da las armas fa il chantun in'assicuranza da
 responsabladad correspundenta.
-
-2
-
-740.020
 Art. 8
 
 2. controlla ed inscripziun en il cudeschet per las patentas da
@@ -148,7 +164,12 @@ a)
 fin entaifer abitadis ch'èn segnads cun tavlas blau-alvas u nair-alvas;
 b)
 fin als ospizis da vias da pass;
+
+3
+
+740.020
 c)
+
 fin a las staziuns da partenza da telefericas, da telecabinas u da sutgeras ch'èn
 situadas per lung da vias naziunalas u chantunalas;
 d)
@@ -165,20 +186,16 @@ chatscha en il chantun Grischun.
 En las prescripziuns da chatscha po la regenza inditgar plazzas da parcar
 extraordinarias e relaschar regulaziuns divergentas davart il diever da vehichels a
 motor.
-3
-
-740.020
 Art. 12
 
 b) cumenzament e fin da la chatscha, transport da selvaschina
 d'ungla
 1
 Il di avant che la chatscha cumenza, il di avant che reprender la chatscha suenter
-ina interrupziun, il di da la rogaziun federala ed il di da la festa d'engraziament per la
-racolta dastgan chatschadras e chatschaders en armaziun da chatscha far diever
-davent da las 16.00 da vehichels a motor per il viadi en il territori da chatscha u il
-return cun l'arma da chatscha en lur sustas. Ils vehichels ston vegnir depositads anc
-la medema saira sin in parcadi permess. *
+ina interrupziun ed il di da la rogaziun federala dastgan chatschadras e chatschaders
+en armaziun da chatscha far diever davent da las 16.00 da vehichels a motor per il
+viadi en il territori da chatscha u il return cun l'arma da chatscha en lur sustas. Ils
+vehichels ston vegnir depositads anc la medema saira sin in parcadi permess. *
 2
 Avant in di senza chatscha ed a la fin da la chatscha auta e da la chatscha bassa
 dastgan vegnir duvrads vehichels a motor per turnar a chasa suenter che las uras da
@@ -187,6 +204,13 @@ sajettar èn terminadas.
 Per il transport da selvaschina d'ungla sajettada dastgan vegnir duvrads vehichels a
 motor. En quest cas dastgan las commembras ed ils commembers da la gruppa da
 chatscha er seser en il med da transport motorisà.
+Art. 12a *
+Giasts da chatscha
+1
+Ils giasts da chatscha dastgan sa render il di avant ch'ir a chatscha a partir da las
+16.00 en armaziun da chatscha tar la susta da la persuna ospitanta.
+2
+Per il diever da vehichels a motor vala l'artitgel 12 da questa ordinaziun.
 Art. 13
 
 c) excepziuns per chatschadras e per chatschaders cun in grev
@@ -201,6 +225,9 @@ respectiv. *
 L'uffizi decida davart las dumondas avant il cumenzament da la chatscha. Per
 garantir in exercizi da la chatscha regular, pon las permissiuns vegnir concedidas
 cun pretensiuns e cun cundiziuns.
+4
+
+740.020
 Art. 14
 Utilisaziun da meds da transport publics
 1
@@ -212,8 +239,8 @@ lingias da bus e.u.v.) sco er las pendicularas a Veulden, a Landarenca ed a Brag
 Art. 15
 Skis, gianellas e chalzers da naiv
 1
-L'utilisaziun da skis e d'urdains sumegliants a skis per exequir la chatscha è
-scumandada cun excepziun da la chatscha da guetta e da la chatscha cun traplas.
+L'utilisaziun da skis u d'urdains sumegliants a skis per exequir la chatscha è
+scumandada cun excepziun da la chatscha da guetta. *
 2
 Gianellas e chalzers da naiv dastgan vegnir duvrads sin tut las chatschas.
 Art. 16
@@ -221,11 +248,7 @@ Helicopters ed ulteriurs urdains da sgular
 1
 Il diever da helicopters u d'ulteriurs urdains da sgular (sguladers da delta,
 planegiaders ed urdains da sgular sumegliants) per intents da chatscha è scumandà.
-4
-
-740.020
 2
-
 En cas excepziunals dastgan vegnir duvrads helicopters, sch'ils organs da
 surveglianza da chatscha dattan ordavant lur consentiment per transportar davent
 selvaschina d'ungla.
@@ -238,6 +261,10 @@ signalisads.
 2
 Igl è scumandà da prender mesiras architectonicas per endrizzar plazzas da durmir
 sco er per far deposits u per magasinar provisiuns e chaussas sumegliantas.
+
+5
+
+740.020
 Art. 18
 Ulteriurs meds d'agid scumandads
 1
@@ -270,14 +297,6 @@ tir da ballins a plum maximalmain 40 m.
 2
 La chatscha sin utschleglia da chatscha da l'aua dastga vegnir exequida mo cun in
 chaun da chatscha che ha fatg l'examen e mo, sch'ins dovra ballins senza plum.
-
-1)
-
-CS 922.01
-
-5
-
-740.020
 Art. 21
 Cumportament suenter il culp
 1
@@ -296,7 +315,15 @@ Sche selvaschina vegn sajettada – exequind la chatscha cun chauns – da
 chatschadras u da chatschaders betg participads, appartegna ella a la manadra u al
 manader dal chaun. L'inscripziun en la glista da prelevaziun ha da far quella
 chatschadra u quel chatschader che ha sajettà la selvaschina.
+1)
+
+6
+
+CS 922.01
+
+740.020
 3
+
 Tar tschertgas posteriuras scada il dretg da la preda pir, cur ch'i vegn chalà da
 tschertgar.
 Art. 23
@@ -329,9 +356,6 @@ Protecziun da la selvaschina cunter disturbis
 Il diever da glischs da tschertga, da glischs d'alogen, da reflecturs e da
 sumegliantas funtaunas da glisch artifiziala per tschertgar e per observar selvaschina
 è scumandà durant l'entir onn.
-6
-
-740.020
 Art. 26
 Selvaschina malsauna e blessada, selvaschina disgraziada
 1
@@ -346,6 +370,13 @@ l'uffizi da chatscha e pestga.
 Annunzias davart la preparaziun da las spezias protegidas che vegnan menziunadas
 en l'artitgel 5 alinea 3 da l'ordinaziun federala da chatscha 1) ston medemamain vegnir
 fatgas a l'uffizi.
+1)
+
+CS 922.01
+
+7
+
+740.020
 Art. 28
 Marcar mammals ed utschels selvadis
 1
@@ -367,24 +398,16 @@ tschiffads u sajettads, sche quai è necessari per proteger ierts da chasa e cul
 agriculas.
 3
 Animals tschiffads u sajettads ston vegnir annunziads immediatamain a la
-guardiaselvaschina cumpetenta u al guardiaselvaschina cumpetent ubain a la
-survegliadra u al survegliader da chatscha.
+guardiaselvaschina cumpetenta u al guardiaselvaschina cumpetent. *
 Art. 30
 Premias da prelevaziun e da preda
 1
-Las vischnancas pon pajar premias per la prelevaziun u per la preda da tais, da
-vulps sco er da fiergnas noblas e da fiergnas alvas.
+Las vischnancas pon pajar premias per la prelevaziun da tais, da vulps sco er da
+fiergnas noblas e da fiergnas alvas. *
 2
 Ellas reglan las premissas per conceder las premias da prelevaziun e da preda e fan
 la controlla necessaria davart las prelevaziuns e davart las predas fatgas.
 
-1)
-
-CS 922.01
-
-7
-
-740.020
 7. Polizia da chatscha
 Art. 31
 Posiziun dals organs uffizials da surveglianza da chatscha
@@ -399,7 +422,20 @@ cuntravenziuns cunter la legislaziun da chatscha, da las qualas els han
 enconuschientscha, far las emprimas retschertgas tar il suspect d'in act chastiabel,
 constatar e segirar ils fastizs da l'act sco er prender tut las mesiras urgentas per eruir
 l'autura u l'autur dal delict.
+
+1)
+2)
+3)
+
+8
+
+DG 740.000
+CS 312.0
+DG 350.100
+
+740.020
 3
+
 Per quest intent han els spezialmain l'autorisaziun da sa laschar mussar las patentas
 da chatscha, da controllar ils vehichels, las bulschas, las tastgas da chatscha ed ils
 meds da transport sco er da segirar selvaschina sajettada illegalmain ed armas u
@@ -411,14 +447,13 @@ Chauns che giran senza vegnir survegliads en ils territoris nua che la selvaschi
 passenta l'enviern e che van suenter ils fastizs da selvaschina, che persequiteschan
 selvaschina, che chatschan u stgarpan selvaschina valan sco chauns fraudulants.
 2
-Chauns dastgan vegnir sajettads mo da guardiaselvaschinas sco er da survegliadras
-e da survegliaders da chatscha, sch'els han stgarpà selvaschina u sch'els han fraudulà
-repetidamain.
+Chauns dastgan vegnir sajettads mo da guardiaselvaschinas, sch'els han stgarpà
+selvaschina u sch'els han fraudulà repetidamain. *
 Art. 33
 Denunzia da sasez
 1
 Ina denunzia da sasez en il senn da l'artitgel 15 alinea 3 da la lescha chantunala da
-chatscha4) è avant maun, sche la chatschadra u il chatschader manifestescha sia
+chatscha1) è avant maun, sche la chatschadra u il chatschader manifestescha sia
 voluntad tras in cumportament correspundent. La preda sto vegnir registrada
 immediatamain cun la remartga "denunzia" sin la glista da prelevaziun, la
 selvaschina sto vegnir rutta si tenor l'urden e la denunzia sto vegnir fatga
@@ -427,20 +462,6 @@ immediatamain tar ils organs da surveglianza da chatscha.
 Sch'igl è intschert, sche l'animal sajettà è permess, sto vegnir registrada la preda
 cun la remartga "controlla" sin la glista da prelevaziun. Dal rest vala l'alinea 1 da
 questa disposiziun.
-
-1)
-2)
-3)
-4)
-
-8
-
-DG 740.000
-CS 312.0
-DG 350.100
-DG 740.000
-
-740.020
 Art. 34
 
 Giuditgar, sch'in animal è permess
@@ -462,11 +483,19 @@ custs.
 3
 Sch'il giudicament davart la permissiun vegn fatg d'ina instanza giuridica, decida
 quella davart l'adossament dals custs.
+
+1)
+
+DG 740.000
+
+9
+
+740.020
 Art. 36
 Rembursament da la valur
 1
-Il rembursament da la valur vegn fixà da l'autoritad penala tenor
-l'artitgel 52 alinea 2 da la lescha chantunala da chatscha1).
+Il rembursament da la valur tenor l'artitgel 52 da la lescha chantunala da chatscha 1)
+en cas da delicts vegn fixà da l'autoritad penala. *
 2
 Sche selvaschina ch'è vegnida sajettada illegalmain è gia vegnida utilisada sin
 fundament d'in act chastiabel u sch'ella na vegn betg appurtada or d'auters motivs,
@@ -486,11 +515,11 @@ Questa ordinaziun entra en vigur il 1. da zercladur 2007.
 1)
 2)
 
+10
+
 DG 740.000
 CUL 1990, 2274 e midadas tenor CUL 1994, 3057; CUL 1995, 3270; CUL 1996, 3775;
 CUL 1998, 4143; CUL 1998, 4284 e CUL FUC 2004, 2780
-
-9
 
 740.020
 
@@ -508,8 +537,17 @@ Conclus
 20-01-2015
 20-01-2015
 20-01-2015
-
-10
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
 
 Entrada en vigur
 01-06-2007
@@ -524,6 +562,17 @@ Entrada en vigur
 01-03-2015
 01-03-2015
 01-03-2015
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
+15-06-2017
 
 Element
 relasch
@@ -538,6 +587,17 @@ Art. 4 al. 1
 Art. 4 al. 1, a)
 Art. 4 al. 1, b)
 Art. 4 al. 3
+Art. 3a
+Art. 4 al. 1bis
+Art. 5 al. 1
+Art. 6 al. 2
+Art. 12 al. 1
+Art. 12a
+Art. 15 al. 1
+Art. 29 al. 3
+Art. 30 al. 1
+Art. 32 al. 2
+Art. 36 al. 1
 
 Modificaziun
 emprima versiun
@@ -552,6 +612,17 @@ midada
 aboliziun
 aboliziun
 integraziun
+integraziun
+integraziun
+midada
+integraziun
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2010, 4816
@@ -559,6 +630,19 @@ Publicaziun en la CUL
 2015-010
 2015-010
 2015-010
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+
+11
 
 740.020
 
@@ -568,62 +652,117 @@ relasch
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 3 al. 3
+Art. 3a
 Art. 4 al. 1
 Art. 4 al. 1, a)
 Art. 4 al. 1, b)
+Art. 4 al. 1bis
 Art. 4 al. 3
+Art. 5 al. 1
+Art. 6 al. 2
 Art. 12 al. 1
+Art. 12 al. 1
+Art. 12a
 Art. 13 al. 1
+Art. 15 al. 1
 Art. 20a
+Art. 29 al. 3
+Art. 30 al. 1
 Art. 31 al. 1
+Art. 32 al. 2
+Art. 36 al. 1
+
+12
 
 Conclus
 27-03-2007
 17-11-2009
 17-11-2009
 09-11-2010
+25-04-2017
 20-01-2015
 20-01-2015
 20-01-2015
+25-04-2017
 20-01-2015
+25-04-2017
+25-04-2017
 05-07-2011
+25-04-2017
+25-04-2017
 17-11-2009
+25-04-2017
 01-04-2014
+25-04-2017
+25-04-2017
 21-12-2010
+25-04-2017
+25-04-2017
 
 Entrada en vigur
 01-06-2007
 01-01-2010
 01-01-2010
 01-01-2011
+15-06-2017
 01-03-2015
 01-03-2015
 01-03-2015
+15-06-2017
 01-03-2015
+15-06-2017
+15-06-2017
 01-08-2011
+15-06-2017
+15-06-2017
 01-01-2010
+15-06-2017
 01-06-2014
+15-06-2017
+15-06-2017
 01-01-2011
+15-06-2017
+15-06-2017
 
 Modificaziun
 emprima versiun
 midada
 midada
 aboliziun
+integraziun
 midada
 aboliziun
 aboliziun
 integraziun
+integraziun
+midada
+integraziun
 midada
 midada
 integraziun
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
 midada
 
 Publicaziun en la CUL
+2017-015
 2015-010
 2015-010
 2015-010
+2017-015
 2015-010
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
 2010, 4816
-
-11
+2017-015
+2017-015
