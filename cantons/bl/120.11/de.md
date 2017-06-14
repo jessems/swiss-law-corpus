@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120.11"
 title: "Verordnung zum Gesetz über die politischen Rechte"
 lang: "de"
-version: "2009-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120.11/versions/1835/show_as_json"
+version: "2017-06-15"
+source: "https://bl.clex.ch/api/de/texts_of_law/120.11/versions/1836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3221"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die politischen Rechte
 
-Vom 17.12.1991 (Stand 01.09.2009)
+Vom 17.12.1991 (Stand 15.06.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -136,9 +136,13 @@ beschliesst:
 
 ###### § 13 Erläuterungen zu kantonalen Volksabstimmungen
 
-<sup>1</sup> Bei der Ansetzung der kantonalen Volksabstimmungen über Initiativen und Referenden legt der Regierungsrat den maximalen Umfang (Vorgabe) der gesamten Erläuterungen fest.
+<sup>1</sup> Die bezeichneten Direktionen erstellen pro Abstimmungsgegenstand: \*
 
-<sup>2</sup> Den Initiativ- und Referendumskomitees stehen für die Darstellung ihrer Standpunkte gesamthaft bei Initiativen maximal die Hälfte, bei Referenden maximal 1/3 der regierungsrätlichen Vorgabe, mindestens aber 40 Zeilen à 70 Anschläge (= 1 A4–Seite) zur Verfügung. Für ihre Texte, die inhaltlich nicht verändert werden dürfen, sind die Komitees alleinverantwortlich.
+- a. \* eine Zusammenfassung («Das Wichtigste in Kürze») im Umfang von in der Regel 1'500 Zeichen inkl. Leerzeichen, maximal bis 2'000 Zeichen inkl. Leerzeichen, gemäss Beschluss des Regierungsrates im Einzelfall. Die Zusammenfassung enthält sachliche Ausführungen über die Vorlage und eine Darstellung der gegensätzlichen Standpunkte;
+- b. \* die detaillierte Beschreibung des Abstimmungsgegenstandes («Die Vorlage im Detail») im Umfang von in der Regel maximal 4'000 Zeichen inkl. Leerzeichen sowie in der Regel maximal 1 Seite für Grafiken, Visualisierungen, Pläne, Tabellen und Listen. Bei komplexen Vorlagen kann der Regierungsrat den Umfang erhöhen;
+- c. \* die Darlegung der Standpunkte des Regierungsrats («Stellungnahme des Regierungsrates») im Umfang von maximal 4'000 Zeichen inkl. Leerzeichen.
+
+<sup>2</sup> Den Initiativ- und Referendumskomitees stehen für die Darstellung ihrer Standpunkte («Stellungnahme des Initiativkomitees» bzw. «Stellungnahme des Referendumskomitees») in der Regel maximal 4'000 Zeichen inkl. Leerzeichen zur Verfügung. Bei komplexen Vorlagen kann der Regierungsrat den Umfang erhöhen. Für ihre Texte, die inhaltlich nicht verändert werden dürfen, sind die Komitees allein verantwortlich. \*
 
 <sup>3</sup> Der Regierungsrat setzt den Initiativ- bzw. Referendumskomitees eine Frist von mindestens 14 Tagen für die Ablieferung ihrer Texte bei der Landeskanzlei. Werden innerhalb dieser Frist keine Texte abgeliefert, verzichten die Komitees damit stillschweigend auf das Recht zur Darstellung ihrer Standpunkte.
 
@@ -221,6 +225,11 @@ GS 30.773
 | 13.06.2006 | 01.08.2006 | § 14 Abs. 2 | geändert | GS 35.938 |
 | 17.03.2009 | 01.01.2009 | § 4 Abs. 2 | geändert | GS 36.980 |
 | 11.08.2009 | 01.09.2009 | § 8 | totalrevidiert | GS 36.1165 |
+| 30.05.2017 | 15.06.2017 | § 13 Abs. 1 | geändert | GS 2017.030 |
+| 30.05.2017 | 15.06.2017 | § 13 Abs. 1, Bst. a. | eingefügt | GS 2017.030 |
+| 30.05.2017 | 15.06.2017 | § 13 Abs. 1, Bst. b. | eingefügt | GS 2017.030 |
+| 30.05.2017 | 15.06.2017 | § 13 Abs. 1, Bst. c. | eingefügt | GS 2017.030 |
+| 30.05.2017 | 15.06.2017 | § 13 Abs. 2 | geändert | GS 2017.030 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -233,6 +242,11 @@ GS 30.773
 | § 7 Abs. 2 | 08.04.1997 | 08.04.1997 | geändert | GS 32.804 |
 | § 8 | 11.08.2009 | 01.09.2009 | totalrevidiert | GS 36.1165 |
 | § 12a | 22.01.2002 | 01.02.2002 | eingefügt | GS 34.405 |
+| § 13 Abs. 1 | 30.05.2017 | 15.06.2017 | geändert | GS 2017.030 |
+| § 13 Abs. 1, Bst. a. | 30.05.2017 | 15.06.2017 | eingefügt | GS 2017.030 |
+| § 13 Abs. 1, Bst. b. | 30.05.2017 | 15.06.2017 | eingefügt | GS 2017.030 |
+| § 13 Abs. 1, Bst. c. | 30.05.2017 | 15.06.2017 | eingefügt | GS 2017.030 |
+| § 13 Abs. 2 | 30.05.2017 | 15.06.2017 | geändert | GS 2017.030 |
 | § 13a | 13.06.2006 | 01.08.2006 | totalrevidiert | GS 35.938 |
 | § 13b | 06.09.2005 | 01.10.2005 | eingefügt | GS 35.653 |
 | § 14 Abs. 2 | 13.06.2006 | 01.08.2006 | geändert | GS 35.938 |
