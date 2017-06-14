@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "de"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/42810/de"
+version: "2017-06-15"
+source: "https://www.lexfind.ch/tolv/42811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Regierungsrätliche Jagdverordnung (RJV)
-Vom 27. März 2007 (Stand 1. März 2015)
+Vom 27. März 2007 (Stand 15. Juni 2017)
 
 Gestützt auf Art. 38 des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 27. März 2007
@@ -39,7 +39,10 @@ Jagdpatente können bei den vom Amt für Jagd und Fischerei bezeichneten Patenta
 Das Amt publiziert die Patentausgabestellen im Kantonsamtsblatt. *
 3
 …*
-
+Art. 3a *
+Gästekarten
+1
+Die gastgebende Person hat Gästekarten beim Amt für Jagd und Fischerei zu beziehen.
 1)
 
 BR 740.000
@@ -49,6 +52,10 @@ BR 740.000
 1
 
 740.020
+2
+
+Die Gästekarte muss den Namen, Vornamen, Jahrgang und die Adresse der gastgebenden Person und des Jagdgastes enthalten. Die gastgebende Person hat diese Karte
+dem Jagdgast zuzustellen.
 Art. 4
 Unterlagen
 1
@@ -57,6 +64,9 @@ Jagdpatentbüchlein und der Ausweis über die gesetzliche Haftpflichtversicherun
 vorzuweisen. Überdies ist das Formular mit der persönlich unterzeichneten Bestätigung einzureichen, dass keine Verweigerungsgründe gemäss Artikel 7 des kantonalen Jagdgesetzes vorliegen. *
 a) * …
 b) * …
+1bis
+Der Jagdgast hat nachzuweisen, dass er in der Schweiz eine Jagdprüfung bestanden hat, er muss das Bestätigungsformular für Jagdgäste ausfüllen und unterzeichnen sowie die Gästekarte einer Patentausgabestelle vorweisen. Die Patentausgabestelle vermerkt auf der Gästekarte den Tag der Jagdausübung. Im Übrigen gelten die
+Absätze 1 und 3 dieser Bestimmung. *
 2
 Jägerinnen und Jäger mit Wohnsitz in einer Bündner Gemeinde haben auf dem Formular überdies schriftlich zu bestätigen, dass sie seit drei aufeinanderfolgenden Monaten ihren Wohnsitz im Kanton Graubünden haben.
 3
@@ -66,7 +76,8 @@ Art. 5
 Überprüfung der Angaben
 1
 Besteht begründeter Verdacht, dass die Angaben nicht stimmen, können die Patentausgabestellen die Einreichung weiterer Unterlagen verlangen. Bis zur Klärung des
-Sachverhaltes wird die Abgabe des Patentes verweigert.
+Sachverhalts wird die Abgabe des Patentes oder der Vermerk des Jagdtages auf der
+Gästekarte verweigert. *
 2
 Auf Gesuch der Betroffenen erlässt das Amt für Jagd und Fischerei eine Verfügung
 über das Vorliegen der Patentbezugsvoraussetzungen (Feststellungsverfügung).
@@ -74,7 +85,12 @@ Art. 6
 Ausweise
 1
 Die Jägerin oder der Jäger hat bei der Jagdausübung das Patentbüchlein, das Jagd patent und die Abschussliste mitzuführen und auf Verlangen den Jagdaufsichtsorga nen vorzuweisen.
+2
+Die Gastjägerin oder der Gastjäger hat bei der Jagdausübung eine gültige Gästekarte mitzuführen und den Jagdaufsichtsorganen auf Verlangen vorzuweisen. *
 
+2
+
+740.020
 2. Jagdwaffen
 Art. 7
 
@@ -86,10 +102,6 @@ bezeichnet die zur Kontrolle ermächtigten Personen und erlässt die nötigen We
 2
 Für die Durchführung der Waffenkontrolle schliesst der Kanton eine entsprechende
 Haftpflichtversicherung ab.
-
-2
-
-740.020
 Art. 8
 2. Kontrolle und Eintrag im Jagdpatentbüchlein
 1
@@ -129,7 +141,11 @@ bis zu den an Bundes- oder Kantonsstrassen gelegenen Talstationen von
 Berg-, Kabinen-, Gondel- oder Sesselbahnen;
 d)
 bis zu den Bahnhöfen oder öffentlichen Haltestellen der SBB, RhB und MGB;
+3
+
+740.020
 e)
+
 bis zu den Endstationen von öffentlichen Strassentransportunternehmen (Postautokurse, Buslinien usw.), die ganzjährig fahrplanmässig verkehren.
 2
 Die Regelungen gemäss Absatz 1 dieser Bestimmung gelten auch für die Benützung von Motorfahrzeugen auf ausserkantonalem Gebiet, wenn das Parkieren zur
@@ -137,20 +153,24 @@ Jagdausübung im Kanton Graubünden erfolgt.
 3
 Die Regierung kann in den Jagdbetriebsvorschriften ausserordentliche Parkplätze
 bezeichnen und abweichende Regelungen über das Verwenden von Motorfahrzeugen erlassen.
-
-3
-
-740.020
 Art. 12
 b) Jagdbeginn, Jagdende, Transport von Schalenwild
 1
-Am Tag vor Jagdbeginn, am Tag vor Wiederaufnahme der Jagd nach einem Unterbruch, am Eidgenössischen Bettag und am Erntedankfest dürfen Jägerinnen und Jäger in Jagdausrüstung ab 16.00 Uhr Motorfahrzeuge für die Fahrt ins Jagdgebiet ver wenden oder mit der Jagdwaffe den Weg zu ihren Unterkünften antreten. Fahrzeuge
-müssen noch am gleichen Abend auf einem erlaubten Parkplatz abgestellt werden. *
+Am Tag vor Jagdbeginn, am Tag vor Wiederaufnahme der Jagd nach einem Unterbruch und am Eidgenössischen Bettag dürfen Jägerinnen und Jäger in Jagdausrüstung ab 16.00 Uhr Motorfahrzeuge für die Fahrt ins Jagdgebiet verwenden oder mit
+der Jagdwaffe den Weg zu ihren Unterkünften antreten. Fahrzeuge müssen noch am
+gleichen Abend auf einem erlaubten Parkplatz abgestellt werden. *
 2
 Vor einem jagdfreien Tag und am Ende der Hoch- und Niederjagd dürfen
 Motorfahrzeuge nach Ende der Schusszeit für die Heimfahrt verwendet werden.
 3
 Für den Transport von erlegtem Schalenwild dürfen Motorfahrzeuge benützt werden. Dabei dürfen die Mitglieder der Jagdgruppe mitfahren.
+Art. 12a *
+Jagdgäste
+1
+Jagdgäste dürfen sich am Vortag der Jagdausübung ab 16.00 Uhr in Jagdausrüstung
+zur Unterkunft der gastgebenden Person begeben.
+2
+Für die Verwendung von Motorfahrzeugen gilt Artikel 12 dieser Verordnung.
 Art. 13
 
 c) Ausnahmen für Jägerinnen und Jäger mit einer schweren Gehbehinderung
@@ -167,12 +187,15 @@ Benützung öffentlicher Verkehrsmittel
 Für die Fahrt ins Jagdgebiet dürfen fahrplanmässig verkehrende Eisenbahnen, öffentliche Strassentransportunternehmen (Postautokurse, Buslinien usw.) sowie die
 Seilbahnen nach Feldis/Veulden, Landarenca und Braggio benutzt werden.
 
+4
+
+740.020
 4. Hilfsmittel
 Art. 15
 Ski, Schneereifen und Schneeschuhe
 1
-Das Verwenden von Skiern und skiähnlichen Geräten zur Ausübung der Jagd ist
-mit Ausnahme der Pass- und Fallenjagd verboten.
+Das Verwenden von Skiern oder skiähnlichen Geräten zur Ausübung der Jagd ist
+mit Ausnahme der Passjagd verboten. *
 2
 Schneereifen und Schneeschuhe dürfen auf allen Jagden benutzt werden.
 Art. 16
@@ -182,10 +205,6 @@ Die Benützung von Helikoptern oder anderen Fluggeräten (Deltasegler, Hängegle
 2
 In Ausnahmefällen dürfen Helikopter mit vorgängiger Zustimmung der Wildhut für
 den Abtransport von Schalenwild verwendet werden.
-
-4
-
-740.020
 Art. 17
 Campieren und Biwakieren
 1
@@ -212,6 +231,14 @@ Art. 20
 Schusszeiten
 1
 Die Regierung regelt die Schusszeiten im Rahmen der Jagdbetriebsvorschriften.
+
+1)
+
+SR 922.01
+
+5
+
+740.020
 Art. 20a *
 Schussdistanzen, Bleischrot
 1
@@ -229,14 +256,6 @@ Verhalten nach dem Schuss
 Nach dem Schuss sind Verhalten und Fluchtweg des Tieres genau zu beobachten.
 Liegt das Wild nicht im Feuer, ist der eigene Standort und der Anschussort des Wil des zu kennzeichnen. Am Schussort ist vorsichtig nach Schusszeichen zu suchen.
 Sind die Schusszeichen ungünstig für das Auffinden des Tieres, ist ein Schweisshund anzufordern.
-
-1)
-
-SR 922.01
-
-5
-
-740.020
 Art. 22
 Eigentum an der Beute
 1
@@ -264,6 +283,9 @@ Art. 24
 Wechselt angeschossenes Wild in den Schweizerischen Nationalpark, ist die Parkdirektion zu benachrichtigen. Das Betreten des Parkes oder die Nachsuche darf erst
 nach deren Zustimmung erfolgen.
 
+6
+
+740.020
 6. Wildschutz, Selbsthilfemassnahmen, Abschuss- und
 Fangprämien
 Art. 25
@@ -281,11 +303,7 @@ Art. 27
 Präparation von geschützten Tieren
 1
 Wer Tiere geschützter Arten präparieren will, muss sich beim Amt für Jagd und Fi scherei registrieren lassen.
-6
-
-740.020
 2
-
 Meldungen zur Präparation der in Artikel 5 Absatz 3 der eidgenössischen Jagdverordnung1) aufgeführten geschützten Arten sind ebenfalls dem Amt zu erstatten.
 Art. 28
 Markierung wildlebender Säugetiere und Vögel
@@ -306,13 +324,22 @@ Raben- und Nebelkrähen, Kolkraben, Stare sowie Haus- und Feldsperlinge dürfen
 nur eingefangen oder erlegt werden, wenn dies zum Schutz von Hausgärten oder
 landwirtschaftlichen Kulturen notwendig ist.
 3
-Eingefangene oder erlegte Tiere sind umgehend dem zuständigen Wildhüter oder
-Jagdaufseher zu melden.
+Eingefangene oder erlegte Tiere sind umgehend dem zuständigen Wildhüter zu
+melden. *
 Art. 30
 Abschuss- und Fangprämien
 1
-Die Gemeinden können für den Abschuss oder den Fang von Dachsen, Füchsen sowie Edel- und Steinmardern Prämien entrichten.
+Die Gemeinden können für den Abschuss von Dachsen, Füchsen sowie Edel- und
+Steinmardern Prämien entrichten. *
+1)
+
+SR 922.01
+
+7
+
+740.020
 2
+
 Sie regeln die Voraussetzungen für die Gewährung der Abschuss- und Fangprämien
 und führen die hierfür notwendige Kontrolle über die getätigten Abschüsse und Fänge.
 
@@ -321,24 +348,9 @@ Art. 31
 Stellung der amtlichen Jagdaufsichtsorgane
 1
 Die Aufgaben und Befugnisse der Jagdaufsichtsorgane gemäss Artikel 44 Absatz 1
-des kantonalen Jagdgesetzes 2) richten sich nach der Strafprozessordnung 3) und der
-kantonalen Einführungsgesetzgebung4). *
-
-1)
-2)
-3)
-4)
-
-SR 922.01
-BR 740.000
-SR 312.0
-BR 350.100
-
-7
-
-740.020
+des kantonalen Jagdgesetzes 1) richten sich nach der Strafprozessordnung 2) und der
+kantonalen Einführungsgesetzgebung3). *
 2
-
 Die Jagdaufsichtsorgane haben namentlich alle ihnen zur Kenntnis gelangenden
 Widerhandlungen gegen die Jagdgesetzgebung anzuzeigen, bei Verdacht einer strafbaren Handlung die ersten Erhebungen vorzunehmen, die Spuren der Tat festzustellen und zu sichern sowie alle dringlichen Massnahmen zu treffen, um die Täterin
 oder den Täter zu ermitteln.
@@ -350,17 +362,30 @@ Wildernde Hunde
 1
 Hunde, die sich unbeaufsichtigt in den Wildeinständen herumtreiben und Wildspuren aufnehmen, Wild verfolgen, Wild hetzen oder reissen, gelten als wildernde Hunde.
 2
-Hunde dürfen nur von Wildhütern und Jagdaufsehern erlegt werden, wenn sie Wild
-gerissen oder wiederholt gewildert haben.
+Hunde dürfen nur von Wildhütern erlegt werden, wenn sie Wild gerissen oder wiederholt gewildert haben. *
 Art. 33
 Selbstanzeige
 1
-Eine Selbstanzeige im Sinne von Artikel 15 Absatz 3 des kantonalen Jagdgesetzes1) liegt vor, wenn die Jägerin oder der Jäger diesen Willen durch entsprechendes
+Eine Selbstanzeige im Sinne von Artikel 15 Absatz 3 des kantonalen Jagdgesetzes4) liegt vor, wenn die Jägerin oder der Jäger diesen Willen durch entsprechendes
 Verhalten bekundet. Der Abschuss ist sofort mit dem Vermerk „Anzeige“ in die Ab schussliste einzutragen, das Wild ordnungsgemäss aufzubrechen und die Anzeige
 unverzüglich der Wildhut zu erstatten.
 2
 Bestehen Zweifel an der Jagdbarkeit des erlegten Tieres, ist der Abschuss mit dem
 Vermerk „Kontrolle“ in die Abschussliste einzutragen. Im Übrigen gilt Absatz 1 dieser Bestimmung.
+
+1)
+2)
+3)
+4)
+
+8
+
+BR 740.000
+SR 312.0
+BR 350.100
+BR 740.000
+
+740.020
 Art. 34
 
 Beurteilung der Jagdbarkeit
@@ -380,17 +405,11 @@ anerkannt, hat die Jägerin oder der Jäger die Kosten zu übernehmen.
 3
 Erfolgt die Beurteilung der Jagdbarkeit durch eine richterliche Instanz, befindet
 diese über die Überbindung der Kosten.
-1)
-
-8
-
-BR 740.000
-
-740.020
 Art. 36
 Wertersatz
 1
-Der Wertersatz wird durch die Strafbehörde gemäss Artikel 52 Absatz 2 des kantonalen Jagdgesetzes1) festgelegt.
+Der Wertersatz bei Vergehen gemäss Artikel 52 des kantonalen Jagdgesetzes 1) wird
+durch die Strafbehörde festgelegt. *
 2
 Ist widerrechtlich erlegtes Wild aufgrund einer strafbaren Handlung bereits verwertet worden oder kann dieses aus anderen Gründen nicht beigebracht werden, ist der
 Wert eines gleichwertigen, lebenden Tieres zu bezahlen.
@@ -431,6 +450,17 @@ Beschluss
 20.01.2015
 20.01.2015
 20.01.2015
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
 
 10
 
@@ -447,6 +477,17 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
 
 Element
 Erlass
@@ -461,6 +502,17 @@ Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
 Art. 4 Abs. 3
+Art. 3a
+Art. 4 Abs. 1bis
+Art. 5 Abs. 1
+Art. 6 Abs. 2
+Art. 12 Abs. 1
+Art. 12a
+Art. 15 Abs. 1
+Art. 29 Abs. 3
+Art. 30 Abs. 1
+Art. 32 Abs. 2
+Art. 36 Abs. 1
 
 Änderung
 Erstfassung
@@ -475,6 +527,17 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2010, 4816
@@ -482,6 +545,17 @@ AGS Fundstelle
 2015-010
 2015-010
 2015-010
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
 
 740.020
 
@@ -491,62 +565,117 @@ Erlass
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
+Art. 3a
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
+Art. 4 Abs. 1bis
 Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 6 Abs. 2
 Art. 12 Abs. 1
+Art. 12 Abs. 1
+Art. 12a
 Art. 13 Abs. 1
+Art. 15 Abs. 1
 Art. 20a
+Art. 29 Abs. 3
+Art. 30 Abs. 1
 Art. 31 Abs. 1
+Art. 32 Abs. 2
+Art. 36 Abs. 1
 
 Beschluss
 27.03.2007
 17.11.2009
 17.11.2009
 09.11.2010
+25.04.2017
 20.01.2015
 20.01.2015
 20.01.2015
+25.04.2017
 20.01.2015
+25.04.2017
+25.04.2017
 05.07.2011
+25.04.2017
+25.04.2017
 17.11.2009
+25.04.2017
 01.04.2014
+25.04.2017
+25.04.2017
 21.12.2010
+25.04.2017
+25.04.2017
 
 Inkrafttreten
 01.06.2007
 01.01.2010
 01.01.2010
 01.01.2011
+15.06.2017
 01.03.2015
 01.03.2015
 01.03.2015
+15.06.2017
 01.03.2015
+15.06.2017
+15.06.2017
 01.08.2011
+15.06.2017
+15.06.2017
 01.01.2010
+15.06.2017
 01.06.2014
+15.06.2017
+15.06.2017
 01.01.2011
+15.06.2017
+15.06.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
+2017-015
 2015-010
 2015-010
 2015-010
+2017-015
 2015-010
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
 2010, 4816
+2017-015
+2017-015
 
 11

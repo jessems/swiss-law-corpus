@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "it"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/42810/it"
+version: "2017-06-15"
+source: "https://www.lexfind.ch/tolv/42811/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.020
 
 Ordinanza governativa sulla caccia (OGC)
-del 27 marzo 2007 (stato 1 marzo 2015)
+del 27 marzo 2007 (stato 15 giugno 2017)
 
 emanata dal Governo il 27 marzo 2007
 visto l'art. 38 della legge cantonale sulla caccia del 4 giugno 1989 1)
@@ -50,6 +50,13 @@ CSC 740.000
 1
 
 740.020
+Art. 3a *
+Permessi d'ospite
+1
+La persona ospitante deve richiedere i permessi d'ospite all'Ufficio per la caccia e
+la pesca.
+2
+Il permesso d'ospite deve indicare il cognome, il nome, l'anno di nascita e l'indirizzo della persona ospitante e del cacciatore ospite. La persona ospitante deve far pervenire questo permesso all'ospite.
 Art. 4
 Documentazione
 1
@@ -59,6 +66,11 @@ pugno circa l'assenza di motivi di rifiuto conformemente all'articolo 7 della le
 cantonale sulla caccia. *
 a) * …
 b) * …
+1bis
+Il cacciatore ospite deve provare di aver superato un esame di caccia in Svizzera,
+compilare e firmare il modulo di conferma per cacciatori ospiti nonché esibire il permesso d'ospite a un ufficio di rilascio delle licenze. L'ufficio di rilascio delle licenze
+annota sul permesso d'ospite il giorno in cui viene esercitata la caccia. Per il resto
+fanno stato i capoversi 1 e 3 della presente disposizione. *
 2
 I cacciatori domiciliati in un comune grigionese devono inoltre confermare per
 iscritto sul modulo di essere domiciliati nel Cantone dei Grigioni da tre mesi conse cutivi.
@@ -70,7 +82,8 @@ Verifica dei dati
 1
 Se esiste il fondato sospetto che i dati non siano corretti, gli uffici di rilascio delle
 licenze possono richiedere la presentazione di ulteriore documentazione. Il rilascio
-della licenza viene negato fino al chiarimento della fattispecie.
+della licenza o l'annotazione sul permesso d'ospite del giorno in cui viene esercitata
+la caccia vengono negati fino al chiarimento della fattispecie. *
 2
 Su domanda degli interessati l'Ufficio per la caccia e la pesca emana una decisione
 sull'esistenza dei presupposti per il rilascio della licenza (decisione d'accertamento).
@@ -78,7 +91,12 @@ Art. 6
 Documenti
 1
 Durante la caccia il cacciatore deve portare con sé il libretto per le licenze di cac cia, la licenza di caccia e l'elenco degli abbattimenti ed esibirli su richiesta agli orga ni di vigilanza sulla caccia.
+2
+Durante la caccia il cacciatore ospite deve portare con sé un permesso d'ospite vali do ed esibirlo su richiesta agli organi di vigilanza sulla caccia. *
 
+2
+
+740.020
 2. Armi da caccia
 Art. 7
 
@@ -96,14 +114,8 @@ Art. 8
 Le armi destinate alla caccia devono funzionare in modo ineccepibile e deve essere
 possibile mettere rispettivamente togliere la sicura. Prima di essere utilizzate devono
 essere controllate e registrate nel libretto per le licenze di caccia del cacciatore.
-
 2
-
-740.020
-2
-
 L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
-
 Art. 9
 Custodia di armi da caccia
 1
@@ -136,7 +148,12 @@ fino alle stazioni di valle, situate su strade federali o cantonali, di ferrovie
 montagna, cabinovie, funivie o seggiovie;
 d)
 fino alle stazioni ferroviarie o alle fermate delle FFS, della FR e della MGB;
+
+3
+
+740.020
 e)
+
 fino ai capolinea di imprese di trasporto pubblico stradale (corse di autopostali, linee di autobus, ecc.) con corse che viaggiano tutto l'anno in base all'ora rio.
 2
 Le regolamentazioni conformemente al capoverso 1 della presente disposizione
@@ -145,18 +162,12 @@ vengono parcheggiati allo scopo di esercitare la caccia nel Cantone dei Grigioni
 3
 Il Governo può designare parcheggi straordinari nelle prescrizioni per l'esercizio
 della caccia ed emanare regolamentazioni divergenti sull'utilizzo dei veicoli a moto re.
-
-3
-
-740.020
 Art. 12
 b) Inizio della caccia, fine della caccia, trasporto di ungulati
 1
 Il giorno prima dell'inizio della caccia, il giorno prima della ripresa della caccia
-dopo un'interruzione, il giorno della Festa federale di preghiera e quello della Festa
-di ringraziamento i cacciatori in assetto di caccia possono utilizzare a partire dalle
-ore 16.00 i veicoli a motore per recarsi nella zona di caccia o per ritornare con l'arma
-da caccia nei loro rifugi. I veicoli devono essere parcheggiati la sera stessa su un posteggio autorizzato. *
+dopo un'interruzione e il giorno della Festa federale di preghiera i cacciatori in assetto di caccia possono utilizzare a partire dalle ore 16.00 veicoli a motore per recarsi
+nella zona di caccia o per ritornare con l'arma da caccia nei loro alloggi. I veicoli de vono essere parcheggiati la sera stessa su un posteggio autorizzato. *
 2
 Prima di un giorno in cui non viene esercitata la caccia e alla fine della caccia alta
 o bassa i veicoli a motore possono essere utilizzati per rientrare a casa dopo gli orari
@@ -164,6 +175,13 @@ ammessi per la caccia.
 3
 I veicoli a motore possono essere utilizzati per il trasporto di ungulati abbattuti. Vi
 possono salire anche i membri del gruppo di cacciatori.
+Art. 12a *
+Cacciatori ospiti
+1
+I cacciatori ospiti possono recarsi in assetto di caccia all'alloggio della persona
+ospitante a partire dalle ore 16.00 del giorno precedente la caccia.
+2
+Per l'utilizzo di veicoli a motore fa stato l'articolo 12 della presente ordinanza.
 Art. 13
 c) Eccezioni per cacciatori con gravi disabilità motorie
 1
@@ -181,11 +199,15 @@ Per recarsi nella zona di caccia possono essere utilizzati i treni che viaggiano
 base all'orario, le imprese di trasporto pubblico stradale (corse di autopostali, linee di
 autobus, ecc.), nonché le funivie per Feldis/Veulden, Landarenca e Braggio.
 
+4
+
+740.020
 4. Mezzi ausiliari
 Art. 15
 Sci e racchette da neve
 1
-L'utilizzo di sci e attrezzi simili a sci è vietato per l'esercizio della caccia, fatta ec cezione per la caccia d'agguato e con le trappole.
+L'utilizzo di sci o di attrezzi simili a sci è vietato per l'esercizio della caccia, fatta
+eccezione per la caccia d'agguato. *
 2
 Le racchette da neve possono essere utilizzate per tutti i tipi di caccia.
 Art. 16
@@ -195,10 +217,6 @@ L'utilizzo di elicotteri o di altre attrezzature per il volo (deltaplani, parape
 2
 In casi eccezionali gli elicotteri possono essere utilizzati per il trasporto di ungulati
 previo consenso degli organi di vigilanza sulla caccia.
-
-4
-
-740.020
 Art. 17
 Campeggi e bivacchi
 1
@@ -226,6 +244,14 @@ Orari ammessi per la caccia
 1
 Il Governo disciplina gli orari ammessi per la caccia nell'ambito delle prescrizioni
 per l'esercizio della caccia.
+
+1)
+
+RS 922.01
+
+5
+
+740.020
 Art. 20a *
 Distanze di tiro, pallini di piombo
 1
@@ -237,14 +263,6 @@ per il tiro con pallini ad al massimo 40 m.
 2
 La caccia alla selvaggina acquatica può essere praticata solo con un cane da caccia
 appositamente addestrato e solo con pallini senza piombo.
-
-1)
-
-RS 922.01
-
-5
-
-740.020
 Art. 21
 Comportamento dopo il tiro
 1
@@ -279,16 +297,15 @@ Art. 24
 1
 Se la selvaggina colpita si rifugia nel Parco nazionale svizzero, deve esserne informata la direzione. È possibile entrare nel parco o iniziare la ricerca soltanto una volta ottenuto il consenso della direzione.
 
+6
+
+740.020
 6. Protezione della selvaggina, misure di autodifesa, premi di
 abbattimento e di cattura
 Art. 25
 Protezione della selvaggina da disturbi
 1
 Durante tutto l'anno è vietato l'utilizzo di luci orientabili, lampade alogene, rifletto ri e fonti luminose analoghe per la ricerca e l'osservazione della selvaggina.
-
-6
-
-740.020
 Art. 26
 Selvaggina malata, ferita o perita
 1
@@ -319,14 +336,11 @@ essere catturati o abbattuti soltanto se ciò si rivela necessario per protegger
 colture agricole.
 3
 Animali catturati o abbattuti devono essere notificati immediatamente al guardiano
-della selvaggina o al guardacaccia competente.
+della selvaggina competente. *
 Art. 30
 Premi di abbattimento e di cattura
 1
-I comuni possono versare premi per l'abbattimento o la cattura di tassi, volpi, non ché di martore e faine.
-2
-Essi disciplinano i presupposti per la concessione di premi di abbattimento e di cat tura ed eseguono il necessario controllo sugli abbattimenti e sulle catture effettuate.
-
+I comuni possono versare premi per l'abbattimento di tassi, volpi, nonché di marto re e faine. *
 1)
 
 RS 926.01
@@ -334,6 +348,10 @@ RS 926.01
 7
 
 740.020
+2
+
+Essi disciplinano i presupposti per la concessione di premi di abbattimento e di cat tura ed eseguono il necessario controllo sugli abbattimenti e sulle catture effettuate.
+
 7. Polizia della caccia
 Art. 31
 Funzione degli organi ufficiali di vigilanza sulla caccia
@@ -347,18 +365,31 @@ prove del reato, nonché adottare tutte le misure urgenti per scoprire l'autore 
 3
 Essi sono autorizzati in particolare a farsi mostrare i documenti sulla caccia, controllare i veicoli, esaminare il contenuto di zaini, carnieri e mezzi di trasporto, nonché a sequestrare la selvaggina abbattuta illegalmente e le armi, gli attrezzi da caccia
 e i mezzi ausiliari utilizzati illegalmente.
+
+1)
+2)
+3)
+
+8
+
+CSC 740.000
+RS 312.0
+CSC 350.100
+
+740.020
 Art. 32
 Cani randagi
 1
 I cani che si aggirano senza sorveglianza nelle zone di passaggio della selvaggina
 seguendone le tracce, dandole la caccia o sbranandola sono considerati cani randagi.
 2
-I cani possono essere abbattuti soltanto da guardiani della selvaggina e guardacaccia se hanno ripetutamente sbranato una o più volte selvaggina.
+I cani possono essere abbattuti soltanto da guardiani della selvaggina se hanno
+sbranato o attaccato ripetutamente selvaggina. *
 Art. 33
 Autodenuncia
 1
 Un'autodenuncia ai sensi dell'articolo 15 capoverso 3 della legge cantonale sulla
-caccia4) sussiste se il cacciatore esterna il proprio proposito con il suo comportamento. L'abbattimento deve subito essere registrato nell'apposito elenco con l'annotazione "autodenuncia", la selvaggina deve essere sventrata a regola d'arte e la denuncia
+caccia1) sussiste se il cacciatore esterna il proprio proposito con il suo comportamento. L'abbattimento deve subito essere registrato nell'apposito elenco con l'annotazione "autodenuncia", la selvaggina deve essere sventrata a regola d'arte e la denuncia
 deve essere sporta immediatamente agli organi di vigilanza sulla caccia.
 2
 Se sussistono dubbi sulla cacciabilità dell'animale abbattuto, l'abbattimento deve
@@ -371,19 +402,6 @@ Valutazione della cacciabilità
 1
 Se gli organi di vigilanza sulla caccia giudicano la selvaggina abbattuta non cacciabile e questa decisione non viene accettata, l'Ufficio per la caccia e la pesca richiede
 una perizia su domanda scritta del cacciatore.
-1)
-2)
-3)
-4)
-
-8
-
-CSC 740.000
-RS 312.0
-CSC 350.100
-CSC 740.000
-
-740.020
 Art. 35
 2. Spese
 1
@@ -397,31 +415,39 @@ decide sull'assunzione delle spese.
 Art. 36
 Rimborso del valore
 1
-Il rimborso del valore viene stabilito dall'autorità penale conformemente all'artico lo 52 capoverso 2 della legge cantonale sulla caccia1).
+Il rimborso del valore in caso di delitti conformemente all'articolo 52 della legge
+cantonale sulla caccia2) viene stabilito dall'autorità penale. *
 2
 Se della selvaggina abbattuta illegalmente è già stata utilizzata in seguito ad
 un'azione punibile oppure se questa non può essere presentata per altri motivi, deve
 essere rimborsato il valore di un animale vivo equivalente.
 
+1)
+2)
+
+CSC 740.000
+CSC 740.000
+
+9
+
+740.020
 8. Disposizioni finali
 Art. 37
 Abrogazione del diritto previgente
 1
 Sono abrogate le disposizioni di attuazione della legge cantonale sulla caccia del
-19 marzo 19902).
+19 marzo 19901).
 Art. 38
 Entrata in vigore
 1
 La presente ordinanza entra in vigore il 1° giugno 2007.
 
 1)
-2)
 
-CSC 740.000
+10
+
 AGS 1990, 2274 e modifiche giusta AGS 1994, 3057; AGS 1995, 3270; AGS 1996, 3775;
 AGS 1998, 4143; AGS 1998, 4284 e AGS FUC 2004, 2780
-
-9
 
 740.020
 
@@ -439,8 +465,17 @@ Decisione
 20.01.2015
 20.01.2015
 20.01.2015
-
-10
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
 
 Entrata in vigore
 01.06.2007
@@ -455,6 +490,17 @@ Entrata in vigore
 01.03.2015
 01.03.2015
 01.03.2015
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
 
 Elemento
 atto normativo
@@ -469,6 +515,17 @@ Art. 4 cpv. 1
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, b)
 Art. 4 cpv. 3
+Art. 3a
+Art. 4 cpv. 1bis
+Art. 5 cpv. 1
+Art. 6 cpv. 2
+Art. 12 cpv. 1
+Art. 12a
+Art. 15 cpv. 1
+Art. 29 cpv. 3
+Art. 30 cpv. 1
+Art. 32 cpv. 2
+Art. 36 cpv. 1
 
 Cambiamento
 prima versione
@@ -483,6 +540,17 @@ modifica
 abrogazione
 abrogazione
 introduzione
+introduzione
+introduzione
+modifica
+introduzione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2010, 4816
@@ -490,6 +558,19 @@ Rimando AGS
 2015-010
 2015-010
 2015-010
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+
+11
 
 740.020
 
@@ -499,62 +580,117 @@ atto normativo
 Art. 3 cpv. 1
 Art. 3 cpv. 2
 Art. 3 cpv. 3
+Art. 3a
 Art. 4 cpv. 1
 Art. 4 cpv. 1, a)
 Art. 4 cpv. 1, b)
+Art. 4 cpv. 1bis
 Art. 4 cpv. 3
+Art. 5 cpv. 1
+Art. 6 cpv. 2
 Art. 12 cpv. 1
+Art. 12 cpv. 1
+Art. 12a
 Art. 13 cpv. 1
+Art. 15 cpv. 1
 Art. 20a
+Art. 29 cpv. 3
+Art. 30 cpv. 1
 Art. 31 cpv. 1
+Art. 32 cpv. 2
+Art. 36 cpv. 1
+
+12
 
 Decisione
 27.03.2007
 17.11.2009
 17.11.2009
 09.11.2010
+25.04.2017
 20.01.2015
 20.01.2015
 20.01.2015
+25.04.2017
 20.01.2015
+25.04.2017
+25.04.2017
 05.07.2011
+25.04.2017
+25.04.2017
 17.11.2009
+25.04.2017
 01.04.2014
+25.04.2017
+25.04.2017
 21.12.2010
+25.04.2017
+25.04.2017
 
 Entrata in vigore
 01.06.2007
 01.01.2010
 01.01.2010
 01.01.2011
+15.06.2017
 01.03.2015
 01.03.2015
 01.03.2015
+15.06.2017
 01.03.2015
+15.06.2017
+15.06.2017
 01.08.2011
+15.06.2017
+15.06.2017
 01.01.2010
+15.06.2017
 01.06.2014
+15.06.2017
+15.06.2017
 01.01.2011
+15.06.2017
+15.06.2017
 
 Cambiamento
 prima versione
 modifica
 modifica
 abrogazione
+introduzione
 modifica
 abrogazione
 abrogazione
 introduzione
+introduzione
+modifica
+introduzione
 modifica
 modifica
 introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
 modifica
 
 Rimando AGS
+2017-015
 2015-010
 2015-010
 2015-010
+2017-015
 2015-010
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
+2017-015
 2010, 4816
-
-11
+2017-015
+2017-015
