@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170601-fr-pdf-a.pdf"
+version: "2017-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er juin 2017)
+du 30 novembre 2012 (Etat le 15 juin 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -4810,11 +4810,14 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 1532 kg
 
+2016
+
+1563 kg
+
 148
 
 Mise à jour selon le ch. I des O du DETEC du 9 mai 2014 (RO 2014 1103), du 25 mars
-2015 (RO 2015 1043) et du 7 avr. 2016, en vigueur depuis le 1er mai 2016
-(RO 2016 1161).
+2015 (RO 2015 1043), du 7 avr. 2016 (RO 2016 1161) et du 16 mai 2017, en vigueur depuis le 15 juin 2017 (RO 2017 3327).
 149 RS 741.41
 
 65

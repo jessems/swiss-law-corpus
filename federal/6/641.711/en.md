@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "en"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170601-en-pdf-a.pdf"
+version: "2017-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20170615/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20170615-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on the Reduction of CO2 Emissions
 (CO2 Ordinance)
-of 30 November 2012 (Status as of 1 January 2017)
+of 30 November 2012 (Status as of 15 June 2017)
 
 The Swiss Federal Council,
 on the basis of the CO2 Act of 23 December 20111 (CO2 Act),
@@ -4602,13 +4602,13 @@ In 2012 , 1493 kg
 In 2013, 1492 kg
 In 2014 , 1507 kg
 In 2015, 1532 kg
+In 2016, 1563 kg
 
 147
 
 Revised in accordance with No I of the DETEC Ordinance of 9 May 2014
-(AS 2014 1103), 5 March 2015 (AS 2015 1043) and 7 April 2016, in force since
-1 May 2016
-(AS 2016 1161).
+(AS 2014 1103), 25 March 2015 (AS 2015 1043), 7 April 2016 (AS 2016 1161) and
+16 May 2017, in force since 15 June 2017 (AS 2017 3327).
 148 SR 741.41
 
 62
@@ -5200,12 +5200,17 @@ Customs tariff
 number156
 
 2710.1211
+
 ex 2710.1211
 2710.1911
 2710.1912
+2710.2010
 2711.1110
 2711.2110
 ex 2711
+
+3824.9920
+3826.0010
 
 *
 **
@@ -5217,33 +5222,37 @@ Emissions factor
 Emissions factor
 t CO2 per 1000 kg t CO2 per TJ
 
-Emissions factor
-t CO2 per m3
-
-Petroleum spirit and
-fractions thereof,
-without aviation fuel
+Petroleum spirit and 3.15
+fractions thereof, and
+mineral oil content in
+mixtures of this number, not incuding
+aviation fuel
 Aviation fuel
-
-3.15
 3.17
-
 Petroleum oil, incl.
 aviation petrol
 
 3.14
 
-Diesel oil
-
-3.15
-
-Liquefied natural gas
+Diesel oil, and mineral 3.15
+oil content in mixtures
+of this number
+Mineral oil content in 3,15
+mixtures of this number
+Liquefied natural gas 2.58
 Natural gas in gaseous state
 
 2.58
-2.58
 
 LPG (butane, propane) 3.01
+
+Mineral oil content in 3,15
+mixtures of this number
+Mineral oil content in 3,15
+mixtures of this number
+
+Emissions factor
+t CO2 per m3
 
 73.80
 
@@ -5285,6 +5294,14 @@ at a calorific value
 with a density*
 of 830 kg/m3
 
+73,30
+
+2,62
+
+at a calorific value (Hu) with a density* of
+of 43,0 MJ/kg
+830 kg/m3
+
 56.4
 
 1.16
@@ -5315,14 +5332,29 @@ at a calorific value
 with a density*
 of 540 kg/m3
 
+73,80
+
+2,32
+
+73,30
+
+2,62
+
+at a calorific value (Hu) with a density* of
+of 42,6 MJ/kg
+737 kg/m3
+at a calorific value (Hu) with a density* of
+of 43,0 MJ/kg
+830 kg/m3
+
 at 15 °C
 at –161.5 °C
 at 0 °C, 1 bar
 
 155
 
-Amended by No II of the Ordinance of 22 June 2016, in force since 1 Jan. 2017
-(AS 2016 2473).
+Inserted by Annex 2 No 3 of the Ordinance of 29 March 2017 on the Federal Inventory of
+Landscapes and Natural Monuments, in force since 1 June 2017 (AS 2017 2815).
 156 SR 632.10 Annex
 
 73
