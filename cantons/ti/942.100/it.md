@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2015-02-10"
-source: "https://www.lexfind.ch/tolv/122580/it"
+version: "2017-06-15"
+source: "https://www.lexfind.ch/tolv/122585/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
 
-11.3.2.1
+942.100
+
 Legge
 sugli esercizi alberghieri e sulla ristorazione
 (Lear)
@@ -51,8 +52,7 @@ dello stato, alle scuole, ai pompieri, al penitenziario e agli altri servizi di 
 d) rifugi e capanne di montagna non raggiungibili direttamente con strade carrozzabili o con
 impianti di risalita;
 e) mescite aperte saltuariamente;
-1
-f) agriturismi ai sensi dell’art. 34a cpv. 1 della Legge sull’agricoltura del 3 dicembre 2002.
+f) agriturismi ai sensi dell’art. 34a cpv. 1 della legge sull’agricoltura del 3 dicembre 2002.1
 Definizioni
 1L’esercizio è un immobile o una parte ben definita di esso dove, in forma commerciale,
 Art. 4
@@ -73,7 +73,9 @@ c) locali notturni;
 1
 
 Lett. introdotta dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 32.
+1
 
+942.100
 d) esercizi provvisori.
 2Di regola allo stesso gerente è rilasciata una sola autorizzazione, la quale può essere munita di
 oneri e condizioni.
@@ -108,8 +110,7 @@ Motivi di esclusione e di revoca
 Art. 9
 a) è stato condannato per reati intenzionali alla pena detentiva o alla pena pecuniaria, finché
 l’iscrizione non è stata cancellata dal casellario giudiziale;
-2
-b) …
+b) …;2
 c) è affetto da malattie o colpito da infermità tali da impedirgli la normale conduzione
 dell’esercizio.
 2Il Dipartimento può consentire eccezioni alla lett. a) trattandosi di pene detentive o pene
@@ -133,8 +134,11 @@ Il diploma cantonale di esercente (in seguito: diploma), attesta che una persona
 possiede le conoscenze professionali necessarie per condurre un esercizio.
 2
 
+2
+
 Lett. abrogata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 32.
 
+942.100
 Diploma
 1Il Consiglio di Stato organizza l’esame per l’ottenimento del diploma.
 Art. 12
@@ -162,13 +166,16 @@ precedente capoverso o che siano da lui ritenute indesiderabili per fondata ragi
 CAPITOLO VII
 Orari di apertura e di chiusura
 Orari di apertura e chiusura degli esercizi
-1Gli esercizi, esclusi i locali notturni, devono rimanere aperti per un minimo di otto ore
-Art. 16
+Art. 163 1Gli esercizi, esclusi i locali notturni, devono rimanere aperti per un minimo di otto ore
 giornaliere, anche non consecutive, tra le ore 05:00 e la 01:00, durante almeno cinque giorni per
 settimana.
+1bisIl venerdì, il sabato e i giorni prefestivi gli esercizi pubblici, esclusi i locali notturni, possono
+rimanere aperti fino alle ore 02.00.
 2Il municipio può prevedere eccezioni all’obbligo di apertura di cui al cpv. 1.
 3I locali notturni possono aprire dalle ore 19:00 e devono chiudere entro le 05:00.
-4Il municipio può regolare la chiusura dei locali notturni tra le ore 03:00 e le 05:00.
+3bisIl venerdì, il sabato e i giorni prefestivi, i locali notturni possono rimanere aperti fino alle ore
+06.00.
+4Il municipio può regolare la chiusura dei locali notturni tra le ore 03:00 e le 06:00.
 Esercizi con alloggio
 Art. 17
 I datori di alloggio hanno la facoltà di accogliere i propri ospiti e di servire loro cibi e
@@ -188,19 +195,35 @@ Il municipio può concedere deroghe d’orario estese a tutto l’anno o a un de
 periodo agli esercizi inseriti nelle aree autostradali.
 CAPITOLO VIII
 Obblighi e facoltà del gerente
+
+3
+
+Art. modificato dalla L 11.4.2017; in vigore dal 15.6.2017 - BU 2017, 151.
+3
+
+942.100
 Responsabilità della conduzione
 1Il gerente è responsabile della conduzione dell’esercizio e garantisce, con la sua
 Art. 21
 presenza, il rispetto delle leggi e dei regolamenti.
 2Il regolamento fissa le modalità della sua presenza e reperibilità.
+Ordine e quiete pubblica
+Art. 21a4 1Il gerente è responsabile del mantenimento dell’ordine e della quiete pubblica tanto
+all’interno dei propri locali quanto nelle immediate vicinanze dell’esercizio pubblico.
+2Egli deve prendere tutte le misure necessarie affinché l’esercizio venga gestito senza generare
+disturbi all’ordine pubblico. In caso di necessità fa appello alla polizia comunale territorialmente
+competente.
+3Qualora le circostanze lo esigono, il municipio può imporre delle misure volte alla salvaguardia
+dell’ordine pubblico.
+4In caso di ripetute violazioni della quiete e dell’ordine pubblico, il Dipartimento, su richiesta del
+municipio, può ordinare che l’esercizio pubblico organizzi a sue spese un servizio d’ordine
+adeguato, affinché il mantenimento dell’ordine venga assicurato.
 Sostituzione
-
 1Il gerente in caso di assenza temporanea fino a 30 giorni è tenuto ad incaricare in sua
 Art. 22
 vece una persona in grado di assumersi le necessarie responsabilità.
 2Il gerente, assente per cause di forza maggiore deve chiedere al Dipartimento la sua sostituzione
 con una persona con adeguata pratica professionale per il periodo massimo di un anno.
-
 Limitazione della vendita di bevande alcoliche
 1Il gerente non deve servire bevande alcoliche:
 Art. 23
@@ -237,6 +260,14 @@ Obbligo di esposizione degli orari
 Art. 28
 Il gerente espone, in modo ben visibile dall’esterno, gli orari di apertura e di chiusura
 dell’esercizio.
+4
+
+4
+
+Art. introdotto dalla L 11.4.2017; in vigore dal 15.6.2017 - BU 2017, 151.
+
+942.100
+
 Accertamento età
 Art. 29
 In caso di dubbi circa l’età del cliente il gerente deve esigere la presentazione di un
@@ -244,12 +275,17 @@ documento ufficiale di legittimazione.
 CAPITOLO IX
 Permessi speciali
 Permessi speciali
-1Il municipio può rilasciare al gerente permessi speciali della durata massima di
-Art. 30
-quindici giorni consecutivi per la vendita di cibi e di bevande in occasioni straordinarie
-segnatamente manifestazioni ricreative.
-2Il municipio comunica la sua decisione all’autorità cantonale, alla polizia cantonale e al
-Laboratorio cantonale.
+Art. 305 1Il municipio può rilasciare al gerente permessi speciali della durata massima di tre
+mesi, da utilizzare in maniera consecutiva, per la vendita di cibi e di bevande in occasioni
+straordinarie segnatamente manifestazioni ricreative.
+2I permessi speciali devono essere legati ad una manifestazione ben precisa e sono rilasciati per
+un periodo definito, non rinnovabile. Esso dev’essere inoltre legato ad installazioni mobili o locali
+determinati. L’autorizzazione può essere munita di oneri e condizioni.
+3I permessi speciali sono rilasciati al gerente, il quale si occupa personalmente della gestione ed è
+responsabile dell’esercizio durante la manifestazione.
+4La decisione di rilascio del permesso da parte del municipio è subordinata al preavviso positivo
+da parte del Dipartimento. Il municipio dovrà inoltre informare obbligatoriamente il Laboratorio
+cantonale circa la richiesta di rilascio del permesso speciale.
 Controllo
 Art. 31
 
@@ -282,13 +318,20 @@ Art. 35
 adibiti ai fumatori.
 3Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi con alloggio.
 Interventi di controllo
-3
-Art. 36
-Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
+Art. 366 Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
 funzionari preposti dell’autorità cantonale possono:
 a) ispezionare gli esercizi;
 b) accertare l’identità di chi vi si trova;
 c) ordinare lo sgombero dell’esercizio, qualora si verificassero disordini.
+
+5
+6
+
+Art. modificato dalla L 11.4.2017; in vigore dal 15.6.2017 - BU 2017, 151.
+Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
+5
+
+942.100
 Limitazione da parte del municipio
 Art. 37
 Al fine di prevenire la violenza e i disordini il municipio
@@ -320,10 +363,6 @@ Per ogni controllo è prelevata una tassa da fr. 50.– a fr. 500.– tenuto con
 prestazioni fornite dall’autorità.
 CAPITOLO XII
 Sanzioni
-3
-
-Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
-
 Ammonimento
 Art. 43
 Le infrazioni di lieve gravità sono punibili con l’ammonimento.
@@ -355,10 +394,12 @@ Pubblicazione delle decisioni
 Art. 47
 giudicato inerenti alle violazioni delle norme previste dalla presente legge.
 2La pubblicazione avviene sul Foglio ufficiale.
+
+6
+
+942.100
 Competenze
-4
-1Il municipio punisce le infrazioni relative agli ambiti di sua competenza; è applicabile la
-Art. 48
+Art. 487 1Il municipio punisce le infrazioni relative agli ambiti di sua competenza; è applicabile la
 legge organica comunale del 10 marzo 1987.
 2Ogni altra infrazione è perseguita dal Dipartimento; è applicabile la legge del 20 aprile 2010 di
 procedura per le contravvenzioni.
@@ -377,26 +418,16 @@ le sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
 CAPITOLO XIV
 Procedura di ricorso
 In generale
-5
-1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato.
-Art. 50
+Art. 508 1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato.
 È riservato l’art. 52.
 2Le decisioni del Consiglio di Stato sono impugnabili davanti al Tribunale cantonale
 amministrativo.
-4
-5
-
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-
 Art. 51
 
-6
-
-…
-
+…9
 CAPITOLO XV
 Norme finali, transitorie e abrogative
+
 Competenze comunali
 Art. 52
 Il municipio disciplina mediante ordinanza le materie delegategli dalla presente legge.
@@ -420,7 +451,18 @@ Art. 55
 2I certificati di capacità professionale tipo 2, tipo 3 o tipo II dei titolari attivi professionalmente,
 mantengono la loro validità per la conduzione di un esercizio corrispondente al tipo di certificato
 rilasciato.
+
+Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+9 Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+7
+8
+
+7
+
+942.100
 3La validità dei certificati di capacità professionale tipo 2, tipo 3 o tipo II, decade se entro 2 anni
+
 dal mancato esercizio dell’attività, il loro titolare non ha assunto o ripreso la conduzione di un
 esercizio corrispondente al tipo di certificato rilasciato.
 d) agriturismo
@@ -428,9 +470,7 @@ Art. 56
 Gli operatori attivi nella conduzione di agriturismo sono tenuti ad acquisire il diploma
 cantonale di esercente entro 5 anni dall’entrata in vigore della presente legge.
 e) tasse di promozione
-7
-Art. 57
-Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 23
+Art. 5710 Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 23
 cpv. 4 della legge sul turismo del 25 giugno 2014 avviene sulla base del numero dei posti da essa
 stabilito.
 Norma abrogativa
@@ -440,14 +480,14 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul
 Art. 59
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 8
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.11
 
 Pubblicata nel BU 2011, 135.
 
-6
+10
+11
 
-Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
 8
+
+Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
 Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
-7
