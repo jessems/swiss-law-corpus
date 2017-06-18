@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2016-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20161020/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20161020-it-pdf-a.pdf"
+version: "2017-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20170619/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20170619-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ Entrato in vigore per la Svizzera il 28 agosto 1973
 Emendamenti adottati il 18 agosto 1994
 Entrata in vigore il 16 ottobre 1995
 
-(Stato 20 ottobre 2016)
+(Stato 19 giugno 2017)
 
 Preambolo
 Le Parti contraenti,
@@ -45,9 +45,10 @@ similmente omologati conformemente a dette prescrizioni dalle autorità competen
 di un’altra Parte contraente, hanno convenuto quanto segue:
 Art. 1
 1. Le Parti contraenti stabiliscono, mediante un Comitato d’amministrazione composto da tutte le Parti contraenti conformemente al regolamento interno riprodotto
-nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possoRU 1996 2158
+nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenRU 1996 2158
 1
-Dal testo originale francese.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
+della presente Raccolta.
 2
 Titolo precedente: Acc. del 20 mar. 1958 concernente l’accettazione di condizioni
 uniformi d’omologazione e il riconoscimento reciproco dell’omologazione degli
@@ -63,7 +64,7 @@ RU 1973 1468; FF 1972 II 205
 
 Circolazione stradale
 
-no essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
+ti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote. All’occorrenza, le prescrizioni tecniche
 comportano varianti e, nella misura del possibile, sono imperniate sulle prestazioni e
 prevedono metodi di prova. Condizioni concernenti la concessione di omologazioni
 di tipo e il loro riconoscimento reciproco sono previsti ad uso delle Parti contraenti
@@ -903,8 +904,8 @@ Il testo dei reg. e dei loro campi d’applicazione non sono pubblicati nella RU
 essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
 www.unece.org/trans/main/wp29/wp29regs.html, (reg.)
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html, (campi)
-o richiesti all’Ufficio federale delle strade (USTRA), 3003 Berna.
-(RU 2005 3765, 2011 891, 2014 2611, 2015 2435 e 2016 3693).
+o richiesti all’Ufficio federale delle strade, 3003 Berna.
+(RU 2005 3765, 2011 891, 2014 2611, 2015 2435, 2016 3693 e 2017 3793).
 
 17
 
@@ -1440,8 +1441,8 @@ veicoli delle classi M, N e O dotati di dispositivi di riscaldamento
 Applicato dalla Svizzera dal 18 gennaio 2006
 
 Regolamento n. 123 allegato all’accordo
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di sistemi
-di fari direzionali anteriori (AFS) per autoveicoli
+Prescrizioni uniformi sulle condizioni uniformi per l’omologazione di sistemi di
+fari direzionali anteriori (AFS) per autoveicoli
 Applicato dalla Svizzera dal 2 febbraio 2007
 
 Regolamento n. 124 allegato all’accordo
@@ -1472,8 +1473,7 @@ Applicato dalla Svizzera dal 17 novembre 2012
 
 Regolamento n. 128 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione di sorgenti luminose LED da
-utilizzare in unità di illuminazione omologate di veicoli a motore e loro
-rimorchi
+utilizzare in unità di illuminazione omologate di veicoli a motore e loro rimorchi
 Applicato dalla Svizzera dal 17 novembre 2012
 
 Regolamento n. 129 allegato all’accordo
@@ -1501,10 +1501,7 @@ di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
 0.741.411
 
 Regolamento n. 132 allegato all’accordo
-Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di
-controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e
-forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad
-accensione a compressione
+Prescrizioni uniformi relative all’omologazione dei dispositivi retrofit di controllo delle emissioni (REC) per veicoli utilitari pesanti, trattori agricoli e forestali nonché macchine e apparecchi mobili, equipaggiati di motori ad accensione a compressione
 Applicato dalla Svizzera dal 17 giugno 2014
 
 Regolamento n. 133 allegato all’accordo
@@ -1514,8 +1511,7 @@ Applicato dalla Svizzera dal 17 giugno 2014
 
 Regolamento n. 134 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli a motore e loro
-componenti per quanto concerne la normativa di sicurezza dei veicoli
-alimentati a idrogeno
+componenti per quanto concerne la normativa di sicurezza dei veicoli alimentati a idrogeno
 Applicato dalla Svizzera dal 15 giugno 2015
 
 Regolamento n. 135 allegato all’accordo
@@ -1525,8 +1521,7 @@ Applicato dalla Svizzera dal 15 giugno 2015
 
 Regolamento n. 136 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei veicoli della categorie L per
-quanto concerne le condizioni speciali applicabili al gruppo propulsione
-elettrico
+quanto concerne le condizioni speciali applicabili al gruppo propulsione elettrico
 Applicato dalla Svizzera dal 20 gennaio 2016
 
 33
@@ -1546,4 +1541,45 @@ Prescrizioni uniformi relative all’omologazione dei veicoli stradali silenzios
 per quanto concerne la loro percepibilità ridotta
 Applicato dalla Svizzera dal 5 ottobre 2016
 
+Regolamento n. 139 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle automobili per quanto
+concerne il dispositivo avanzato di frenata d’emergenza
+Applicato dalla Svizzera dal 22 gennaio 2017
+
+Regolamento n. 140 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle automobili per quanto
+concerne i sistemi elettronici di controllo della stabilità (ESC)
+Applicato dalla Svizzera dal 22 gennaio 2017
+
+Regolamento n. 141 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione degli autoveicoli per quanto
+concerne il loro sistema di controllo della pressione dei pneumatici
+Applicato dalla Svizzera dal 22 gennaio 2017
+
+Regolamento n. 142 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione delle automobili per quanto
+concerne il montaggio dei pneumatici
+Applicato dalla Svizzera dal 22 gennaio 2017
+
 34
+
+Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
+gli equipaggiamenti e i pezzi che possono essere installati o usati in
+veicoli a ruote, nonché le condizioni per il riconoscimento reciproco
+di omologazioni, rilasciate sulla base di tali prescrizioni. Acc.
+
+0.741.411
+
+Regolamento n. 143 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione di impianti di trasformazione
+(retrofit) a doppia alimentazione dei motori di veicoli pesanti (HDDF-ERS) da
+installare su veicoli e motori diesel pesanti
+Applicato dalla Svizzera dal 19 giugno 2017
+
+35
+
+0.741.411
+
+36
+
+Circolazione stradale
