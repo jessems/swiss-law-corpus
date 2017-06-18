@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2016-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20161020/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20161020-de-pdf-a.pdf"
+version: "2017-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20170619/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20170619-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ In Kraft getreten für die Schweiz am 28. August 1973
 Änderungen angenommen am 18. August 1994
 In Kraft getreten am 16. Oktober 1995
 
-(Stand am 20. Oktober 2016)
+(Stand am 19. Juni 2017)
 
 Präambel
 Die Vertragsparteien
@@ -44,7 +44,8 @@ haben folgendes vereinbart:
 
 AS 1996 2158
 1
-Übersetzung des französischen Originaltexts.
+Der französische Originaltext findet sich unter derselben Nummer in der entsprechenden
+Ausgabe dieser Sammlung.
 2
 Alte Bezeichnung des Übereink.: Übereinkommen vom 20. März 1958 über die Annahme
 einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile
@@ -875,7 +876,7 @@ der Vereinten Nationen eingesehen werden:
 www.unece.org/trans/main/wp29/wp29regs.html
 Der Geltungsbereich ist auf der Internetseite der Vereinten Nationen einsehbar:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(AS 2011 891, 2014 2611, 2015 2435, 2016 3693).
+(AS 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793).
 
 17
 
@@ -1320,14 +1321,15 @@ Einheitliche Vorschriften für die Genehmigung:
 I. eines airbag-Moduls für ein Ersatz-Airbag-System;
 II. eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines
 Airbag-Moduls;
-III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad
-eingebaut ist
+
 29
 
 0.741.411
 
 Strassenverkehr
 
+III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad
+eingebaut ist
 Angewendet durch die Schweiz seit dem 1. Februar 2003
 
 Reglement Nr. 115 zum Übereinkommen
@@ -1486,4 +1488,41 @@ Reglement Nr. 138 zum Übereinkommen
 Einheitliche Vorschriften für die Genehmigung von geräuscharmen Strassenfahrzeugen im Hinblick auf ihre reduzierte Wahrnehmbarkeit
 Angewendet durch die Schweiz seit dem 5. Oktober 2016
 
+Reglement Nr. 139 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Personenwagen hinsichtlich dem Bremsassistenzsystem
+Angewendet durch die Schweiz seit dem 22. Januar 2017
+
+Reglement Nr. 140 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Personenwagen hinsichtlich der elektronischen Fahrdynamik-Regelsysteme (ESC)
+Angewendet durch die Schweiz seit dem 22. Januar 2017
+
+Reglement Nr. 141 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich
+ihrem Reifendruck-Überwachungssystem
+Angewendet durch die Schweiz seit dem 22. Januar 2017
+
 34
+
+0.741.411
+Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
+Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder
+dafür verwendet werden können, und die Bedingungen für die gegenseitige
+Anerkennung von Genehmigungen, die nach diesen Vorschriften erteilt wurden. Übereink.
+
+Reglement Nr. 142 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Personenwagen hinsichtlich der Montage von Reifen
+Angewendet durch die Schweiz seit dem 22. Januar 2017
+
+Reglement Nr. 143 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Nachrüstsystemen
+für Dual-Fuel-Motoren von schweren Motorfahrzeugen, bestimmt zum Einbau
+in deren Dieselmotoren und schwere Motorfahrzeuge
+Angewendet durch die Schweiz seit dem 19. Juni 2017
+
+35
+
+0.741.411
+
+36
+
+Strassenverkehr
