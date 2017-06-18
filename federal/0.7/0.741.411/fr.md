@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2016-10-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20161020/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20161020-fr-pdf-a.pdf"
+version: "2017-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20170619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20170619-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,9 @@ Entré en vigueur pour la Suisse le 28 août 1973
 Amendements adoptés le 18 août 1994
 Entrés en vigueur le 16 octobre 1995
 
-(Etat le 20 octobre 2016)
+(Etat le 19
+
+juin 2017)
 
 Préambule
 Les Parties contractantes,
@@ -45,9 +47,9 @@ sont convenues de ce qui suit:
 
 RO 1996 2158
 1
-Ancien titre: Accord du 20 mars 1958 concernant l’adoption de conditions uniformes
-d’homologation et la reconnaissance réciproque de l’homologation des équipements
-et pièces de véhicules à moteur.
+Ancien titre: Ac. du 20 mars 1958 concernant l’adoption de conditions uniformes
+d’homologation et la reconnaissance réciproque de l’homologation des équipements et
+pièces de véhicules à moteur.
 2
 RO 1973 1468
 3
@@ -922,7 +924,7 @@ Le texte et le champ d’application des R suivants ne sont pas publiés au RO. 
 site Internet des Nations Unies: www.unece.org/trans/main/wp29/wp29regs.html.
 Le champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.htm
-(voir RO 2005 3765, 2011 891, 2014 2611, 2015 2435, 2016 3693).
+(RO 2005 3765, 2011 891, 2014 2611, 2015 2435, 2016 3693, 2017 3793).
 
 Adoption de prescriptions techniques uniformes applicables aux
 véhicules à roues, aux équipements et au pièces susceptibles d’être
@@ -1572,10 +1574,37 @@ Prescriptions uniformes relatives à l’homologation des véhicules à moteur
 silencieux en ce qui concerne leur audibilité réduite
 Mis en application par la Suisse le 5 octobre 2016
 
+Règlement no 139 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des voitures particulières
+en ce qui concerne le système d’assistance au freinage d’urgence (AFU)
+Mis en application par la Suisse le 22 janvier 2017
+
 33
 
 0.741.411
 
-34
-
 Circulation routière
+
+Règlement no 140 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des voitures particulières
+en ce qui concerne les systèmes de contrôle électronique de la stabilité (ESC)
+Mis en application par la Suisse le 22 janvier 2017
+
+Règlement no 141 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des véhicules en ce qui
+concerne leur système de surveillance de la pression des pneumatiques (TPMS)
+Mis en application par la Suisse le 22 janvier 2017
+
+Règlement no 142 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des voitures particulières
+en ce qui concerne le montage des pneumatiques
+Mis en application par la Suisse le 22 janvier 2017
+
+Règlement no 143 annexé à l’Accord
+Prescriptions uniformes relatives à l’homologation des systèmes d’adaptation
+des moteurs de véhicules utilitaires lourds à la bicarburation, conçus pour les
+moteurs diesel des véhicules utilitaires lourds et des véhicules utilitaires lourds
+à moteur diesel
+Mis en application par la Suisse le 19 juin 2017
+
+34
