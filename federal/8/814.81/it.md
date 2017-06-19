@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20170501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20170501-it-pdf-a.pdf"
+version: "2017-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20170620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20170620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° maggio 2017)
+del 18 maggio 2005 (Stato 20 giugno 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2,
@@ -4840,9 +4840,9 @@ i prodotti antiruggine.
 
 2 Per ingrediente si intende qualsiasi sostanza chimica, di origine artificiale o naturale,
 
-aggiunta intenzionalmente al detersivo. Ai fini del presente allegato, un profumo, un
-olio eterico o un colorante è considerato alla stregua di un singolo ingrediente se non
-contiene sostanze odorose allergeniche di cui al numero 3 capoverso 4.
+aggiunta intenzionalmente al prodotto di pulizia. Ai fini del presente allegato, un
+profumo, un olio eterico o un colorante è considerato alla stregua di un singolo
+ingrediente se non contiene sostanze odorose allergeniche di cui al numero 3 capoverso 4.
 
 2
 
@@ -4851,23 +4851,26 @@ Divieti
 1 I prodotti di pulizia non possono essere fabbricati per uso privato o immessi sul
 
 mercato se contengono:
-a.
 
 97
 
 68
 
-composti organici alogenati liquidi quali diclorometano (n. CAS 75-09-2),
-tricloroetilene (n. CAS 79-01-6), tetracloroetilene (n. CAS 127-18-4);
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I dell’O del 13 feb. 2008
 (RU 2008 561), dal n. 2 dell’all. all’ O del 14 gen. 2009 (RU 2009 401), dal n. I dell’O
 dell’UFAM del 19 ott. 2009 (RU 2009 5429), dal n. I 6 dell’O del 10 dic. 2010 (RU 2011
 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161) e dal n. II cpv. 2 dell’O del
-1° lug. 2015, in vigore dal 1° set. 2016 (RU 2015 2367).
+1° lug. 2015, in vigore dal 1° set. 2016 (RU 2015 2367). Correzione del 20 giu. 2017 (RU
+2017 3541).
 
 814.81
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+a.
+
+composti organici alogenati liquidi quali diclorometano (n. CAS 75-09-2),
+tricloroetilene (n. CAS 79-01-6), tetracloroetilene (n. CAS 127-18-4);
 
 b.
 
@@ -4919,13 +4922,6 @@ essere immessi sul mercato se il loro contenuto in massa di 1,4 diclorobenzene (
 CAS 106-46-7) è pari o superiore all’1 per cento.
 5 L’impiego di 1,4-diclorobenzene per scopi di cui al capoverso 4 è vietato.
 
-3
-
-Etichettatura particolare
-
-1 Per i prodotti di pulizia devono essere indicati i seguenti ingredienti se il contenuto
-
-in massa comporta più dello 0,2 per cento di:
 98
 
 99
@@ -4943,6 +4939,13 @@ International Union of Pure and Applied Chemistry.
 
 Protezione dell’equilibrio ecologico
 
+Etichettatura particolare
+
+3
+
+1 Per i prodotti di pulizia devono essere indicati i seguenti ingredienti se il contenuto
+
+in massa comporta più dello 0,2 per cento di:
 a.
 
 fosfati;
@@ -5047,12 +5050,7 @@ d.
 le sostanze odorose.
 
 3bis Se esiste una definizione INCI,100 i conservanti devono essere indicati secondo
-
 tale definizione.
-4 Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67, oppure
-
-da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n.
-
 100
 
 70
@@ -5063,6 +5061,9 @@ O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
+4 Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67, oppure
+
+da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n.
 1223/2009101 sono aggiunte in concentrazione superiore allo 0,01 per cento del peso,
 esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
 4bis Per i prodotti di pulizia occorre indicare il nome del prodotto nonché il nome,
@@ -5107,9 +5108,6 @@ Scheda dei dati relativi agli ingredienti
 
 all’organo di notifica (art. 77 OPChim) e all’autorità cantonale competente per
 l’esecuzione secondo l’articolo 13 una scheda dei dati relativi agli ingredienti.
-2 Su domanda, inoltre, i fabbricanti devono fornire immediatamente e gratuitamente,
-
-per scopi medici, la scheda dei dati relativi agli ingredienti ai medici e al loro personale ausiliario, i quali sono vincolati al segreto professionale.
 
 101
 
@@ -5124,6 +5122,9 @@ da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
 
 Protezione dell’equilibrio ecologico
 
+2 Su domanda, inoltre, i fabbricanti devono fornire immediatamente e gratuitamente,
+
+per scopi medici, la scheda dei dati relativi agli ingredienti ai medici e al loro personale ausiliario, i quali sono vincolati al segreto professionale.
 3 I medici e il loro personale ausiliario secondo il capoverso 2 devono trattare in modo
 
 confidenziale i dati loro forniti e possono utilizzarli esclusivamente per scopi medici.
@@ -8784,13 +8785,13 @@ cemento stesso devono essere muniti di un’etichetta con la dicitura «Contiene
 
 sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008154 oppure secondo i criteri di cui all’allegato II parte A
 della direttiva 1999/45/CE155 e che devono essere contrassegnati con la frase H317
-
 153
 
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I 6 dell’O del 10 dic.
 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161), dal n. II cpv.
 2 dell’O del 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O dell’UFAG del 27 ott. 2016, in
-vigore dal 1° dic. 2016 (RU 2016 4051).
+vigore dal 1° dic. 2016 (RU 2016 4051). La correzione del 20 giu. 2017 concerne soltanto il
+testo francese (RU 2017 3541).
 154 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
 16 dic. 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze
 e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
