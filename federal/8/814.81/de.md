@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20170501-de-pdf-a.pdf"
+version: "2017-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20170620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20170620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Mai 2017)
+vom 18. Mai 2005 (Stand am 20. Juni 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -3849,13 +3849,10 @@ oder Verwendungskategorien
 
 5.
 
-Benzylbutylphtalat
-(BBP)
-EG-Nr.: 201-622-7
+Benzylbutylphthalat Fortpflanzungs(BBP)
+gefährdend
+EG-Nr.: 201-622-7 (Kategorie 1B)
 CAS Nr.: 85-68-7
-
-Fortpflanzungsgefährdend
-(Kategorie 1B)
 
 21. Februar
 2015
@@ -3893,7 +3890,7 @@ Richtlinie
 
 7.
 
-Diisobutylphtalat
+Diisobutylphthalat
 (DIBP)
 EG-Nr.: 201-553-2
 CAS Nr.: 84-69-5
@@ -4681,7 +4678,6 @@ Verbote
 1 Reinigungsmittel dürfen nicht für den Eigengebrauch hergestellt oder in Verkehr
 
 gebracht werden, wenn sie enthalten:
-
 99
 
 68
@@ -4691,6 +4687,8 @@ Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V
 Ziff. I der V des BAFU vom 19. Okt. 2009 (AS 2009 5429), Ziff. I 6 der V vom
 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161)
 und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2367).
+Die Berichtigung vom 20. Juni 2017 betrifft nur den französischen und italienischen Text
+(AS 2017 3541).
 
 814.81
 
@@ -8502,7 +8500,8 @@ Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008154 oder nach den Kriteri
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I 6 der V vom
 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161),
 Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367) und Ziff. I der V des BAFU vom
-27. Okt. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 4051).
+27. Okt. 2016, in Kraft seit 1. Dez. 2016 (AS 2016 4051). Die Berichtigung vom 20. Juni
+2017 betrifft nur den französischen Text (AS 2017 3541).
 154 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
 Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG
