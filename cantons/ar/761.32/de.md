@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.32"
 title: "Gebührentarif zum EG SVG"
 lang: "de"
-version: "2016-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.32/versions/957/show_as_json"
+version: "2017-06-20"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.32/versions/1186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif<br>zum EG SVG
 
-vom 12.04.2016 (Stand 01.06.2016)
+vom 12.04.2016 (Stand 20.06.2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden
 
@@ -255,9 +255,11 @@ Motoreinachsern mit Anhängern werden folgende Gebühren erhoben:
   -  Duplikat
   -  Jede weitere Ausstellung im Kreditkartenformat
   -  Internationaler Führerausweis
-- d) \* Kontrollschilderabgabe
-  -  pro Paar
-  -  Einzelschild
+- d) \* Kontrollschilder
+  -  Abgabe Einzelschild
+  -  Abgabe Schilderpaar
+  -  Übertragung auf neuen Halter
+  -  Sammelübertragung mehrerer Kontrollschilder
 
 ###### Art. 13 Bewilligungen
 
@@ -318,6 +320,11 @@ Lf. Nr. / Abl. 1303 / 2016, S. 492
 | 17.05.2016 | 01.06.2016 | Art. 12 Abs. 1, d) | geändert | 1306 / 2016, S. 653 |
 | 17.05.2016 | 01.06.2016 | Art. 12 Abs. 1, d), 1. | geändert | 1306 / 2016, S. 653 |
 | 17.05.2016 | 01.06.2016 | Art. 12 Abs. 1, d), 2. | eingefügt | 1306 / 2016, S. 653 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d) | geändert | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 1. | geändert | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 2. | geändert | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 3. | eingefügt | 1338 / 2017, S. 788 |
+| 20.06.2017 | 20.06.2017 | Art. 12 Abs. 1, d), 4. | eingefügt | 1338 / 2017, S. 788 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -325,8 +332,13 @@ Lf. Nr. / Abl. 1303 / 2016, S. 492
 |---|---|---|---|---|
 | Erlass | 12.04.2016 | 01.06.2016 | Erstfassung | 1303 / 2016, S. 492 |
 | Art. 12 Abs. 1, d) | 17.05.2016 | 01.06.2016 | geändert | 1306 / 2016, S. 653 |
+| Art. 12 Abs. 1, d) | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
 | Art. 12 Abs. 1, d), 1. | 17.05.2016 | 01.06.2016 | geändert | 1306 / 2016, S. 653 |
+| Art. 12 Abs. 1, d), 1. | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
 | Art. 12 Abs. 1, d), 2. | 17.05.2016 | 01.06.2016 | eingefügt | 1306 / 2016, S. 653 |
+| Art. 12 Abs. 1, d), 2. | 20.06.2017 | 20.06.2017 | geändert | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 1, d), 3. | 20.06.2017 | 20.06.2017 | eingefügt | 1338 / 2017, S. 788 |
+| Art. 12 Abs. 1, d), 4. | 20.06.2017 | 20.06.2017 | eingefügt | 1338 / 2017, S. 788 |
 
 [^1]: EG SVG (bGS 761.11)
 [^2]: SR 741.31
