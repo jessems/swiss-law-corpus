@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.32"
 title: "Gebührentarif zum EG SVG"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/7081/de"
+version: "2017-06-20"
+source: "https://www.lexfind.ch/tolv/244362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gebührentarif
 zum EG SVG
-vom 12. April 2016 (Stand 1. Juni 2016)
+vom 12. April 2016 (Stand 20. Juni 2017)
 
 Der Regierungsrat von Appenzell Ausserrhoden
 gestützt auf Art. 7 Abs. 2 des Einführungsgesetzes vom 24. April 1983 zum
@@ -166,6 +166,9 @@ q)
 
 r)
 
+Art. 3
+1
+
 Gelenkmotorwagen
 1.
 Erste Inverkehrssetzung
@@ -186,9 +189,6 @@ Leicht-, Klein- und dreirädrige Motorfahrzeuge
 Erste Inverkehrssetzung
 2.
 Periodische Nachprüfung
-
-Art. 3
-1
 
 761.32
 
@@ -261,6 +261,25 @@ d)
 
 e)
 
+Art. 5
+1
+
+Fr. 60.Fr. 50.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 60.Fr. 50.Fr. 60.Fr. 60.-
+
+Anhänger
+
+Für die Prüfung von Anhängern werden folgende Gebühren erhoben:
+
+a)
+
+b)
+
+c)
+
+d)
+
+4
+
 Motorräder
 1.
 Erste Inverkehrssetzung
@@ -286,27 +305,6 @@ Motorfahrräder
 Erste Inverkehrssetzung
 2.
 Nach Polizeirapport
-
-Art. 5
-1
-
-Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 60.Fr. 50.Fr. 60.Fr. 60.-
-
-Anhänger
-
-Für die Prüfung von Anhängern werden folgende Gebühren erhoben:
-
-a)
-
-b)
-
-c)
-
-d)
-
-4
-
-Fr. 60.Fr. 50.-
 
 Anhänger bis 3500 kg
 1.
@@ -365,6 +363,9 @@ f)
 
 g)
 
+Art. 8
+1
+
 Motorkarren leicht
 1.
 Erste Inverkehrssetzung
@@ -401,9 +402,6 @@ Erste Inverkehrssetzung
 2.
 Periodische Nachprüfung
 
-Art. 8
-1
-
 Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 90.Fr. 60.Fr. 120.Fr. 60.Fr. 60.Fr. 60.-
 
 Zuschläge
@@ -429,8 +427,7 @@ Ausserrhodische Gesetzessammlung
 Periodische Nachprüfung
 Fr. 50.Für nicht typengeprüfte Fahrzeuge bei der ersten Inverkehrssetzung
 50 bis 100%
-Für Behindertenfahrzeuge, Abklärung und Überprüfung der Anpassung
-an die Behinderung
+Für Behindertenfahrzeuge, Abklärung und Überprüfung der Anpassung an die Behinderung
 kostenlos
 
 Art. 9
@@ -519,7 +516,8 @@ b)
 
 Nachprüfungen von Führern und Fahrzeugen infolge ungenügenden
 Prüfungsbefundes bis zu 100% der Gebühren
-Nichterscheinen oder Abmeldung später als 5 Arbeitstage vor der Führer- oder Fahrzeugprüfung
+Nichterscheinen oder Abmeldung später als 5 Arbeitstage vor der
+Führer- oder Fahrzeugprüfung
 
 Art. 12
 
@@ -531,9 +529,7 @@ Für die Ausstellung oder Änderung von Ausweisen und Kontrollschilder
 werden folgende Gebühren erhoben:
 a)
 
-b)
-
-1)
+2)
 
 Fahrzeugausweise
 1.
@@ -549,37 +545,42 @@ Motorfahrrad-Fahrzeugausweis (Mofa)
 Fr. 50.6.
 Duplikat Fahrzeugausweis
 Fr. 60.7.
-Änderung von Daten, Namensänderung, Adressänderung Fr. 30.8.
+Änderung von Daten, Namensänderung, Adressänderung Fr.
+30.8.
 Versicherungswechsel
 Fr. 30.9.
-Fahrzeugausweis befristet (Art. 16 ff. der Verkehrsversicherungsverordnung1))
-Fr. 60.10. Verlängerung befristeter Ausweis
-Fr. 50.11. Eintrag und Löschung Code 178 (Leasingfahrzeuge)
-Fr. 50.Lernfahrausweis
-1.
-Lernfahrausweis (inkl. Prüfung des Gesuches)
-Fr. 60.-
+Fahrzeugausweis befristet (Art. 16 ff. der Verkehrsversicherungsverordnung2))
+Fr. 60.10.
+Verlängerung befristeter Ausweis
+Fr. 50.11.
+Eintrag und Löschung Code 178 (Leasingfahrzeuge) Fr. 50.-
 
 SR 741.31
 
 7
 
 761.32
+b)
 
-Ausserrhodische Gesetzessammlung
+c)
 
-2.
+d) *
+
+Lernfahrausweis
+1.
+Lernfahrausweis (inkl. Prüfung des Gesuches)
+Fr. 60.2.
 Verlängerung der Gültigkeitsdauer
 Fr. 40.3.
 Umschrieb von einem anderen Kanton
 Fr. 30.4.
-Änderung von Daten, Namenänderung, Adressänderung Fr. 30.5.
+Änderung von Daten, Namenänderung, Adressänderung Fr.
+30.5.
 Duplikat
 Fr. 70.6.
-Duplikat von Zulassungsbewilligung für Theorieprüfungen Fr. 20.7.
-Duplikat Anmeldekarte zur praktischen Führerprüfung
-Fr. 20.c)
-Führerausweis
+Duplikat von Zulassungsbewilligung für Theorieprüfungen Fr.
+20.7.
+Duplikat Anmeldekarte zur praktischen Führerprüfung Fr. 20.Führerausweis
 1.
 Erstmalige Ausstellung im Kreditkartenformat
 Fr. 60.2.
@@ -588,11 +589,21 @@ Fr. 70.3.
 Jede weitere Ausstellung im Kreditkartenformat
 Fr. 40.4.
 Internationaler Führerausweis
-Fr. 40.d) * Kontrollschilderabgabe
-1. * pro Paar
-Fr. 45.2. * Einzelschild
-Fr. 30.Art. 13
+Fr. 40.Kontrollschilder
+1. *
+Abgabe Einzelschild
+Fr. 30.2. *
+Abgabe Schilderpaar
+Fr. 45.3. *
+Übertragung auf neuen Halter
+Fr. 150.4. *
+Sammelübertragung mehrerer Kontrollschilder
+Fr. 180.-
+
+Art. 13
 1
+
+Bewilligungen
 
 Für jede Bewilligung werden folgende Gebühren erhoben:
 
@@ -604,36 +615,37 @@ e)
 f)
 g)
 h)
-i)
-j)
-k)
-
 8
 
-Bewilligungen
+Ausserrhodische Gesetzessammlung
 
 Führer- oder Fahrzeugprüfungen ausserkantonal
-Fr. 35.Provisorische Fahrberechtigung (2-Phasenausbildung pro Tag) Fr. 20.Besondere Einrichtung, besondere Verwendung
+Fr. 35.Provisorische Fahrberechtigung (2-Phasenausbildung pro Tag) Fr.
+20.Besondere Einrichtung, besondere Verwendung
 Fr. 50.Ausbildungsbewilligung für Lastwagenchauffeusen und -chauffeure
 Fr. 70.Verlängerung der Ausbildungsbewilligung für Lastwagenchauffeusen
 und -chauffeure
 Fr. 50.Bestellung Ausweis 95
 Fr. 35.Garage-Selbstabnahme
 Fr. 200.Nachkontrolle bei Selbstabnehmern
-Fr. 120.Abklärung Kollektivfahrzeugausweise (Händlerschilder)
+Fr. 120.-
+
+Ausserrhodische Gesetzessammlung
+
+i)
+j)
+k)
+
+l)
+
+Abklärung Kollektivfahrzeugausweise (Händlerschilder)
 Fr. 200.Periodische Nachkontrolle bei Inhabern von Kollektivfahrzeugausweisen (Händlerschilder)
 Fr. 150.Werkinterner Verkehr:
 1.
 Prüfung des Gesuches
 Fr. 180.2.
 Jährliche Erneuerung
-Fr. 60.-
-
-Ausserrhodische Gesetzessammlung
-
-l)
-
-Sonderbewilligungen (vgl. verwaltungsinterner Tarif)
+Fr. 60.Sonderbewilligungen (vgl. verwaltungsinterner Tarif)
 1.
 Einzelbewilligungen
 Fr. 50.- bis Fr. 300.2.
@@ -664,13 +676,12 @@ k)
 
 Deponierung von Kontrollschildern
 Fr. 20.Wiederausgabe von deponierten Kontrollschildern (WIK)
-Fr. 20.Verlängerung der Hinterlegungsdauer von Kontrollschildern
-Fr. 50.Ausschreibungen im Ripol
+Fr. 20.Verlängerung der Hinterlegungsdauer von Kontrollschildern Fr. 50.Ausschreibungen im Ripol
 Fr. 50.Verweigerung von Ausweisen oder Bewilligungen Fr. 40.- bis Fr. 100.Bestätigung "Bewilligte Änderung"
 Fr. 40.Bestätigung für Italienischen Zoll (Zulassung)
 Fr. 100.Bestätigung über bestandene Führerprüfungen
-Fr. 35.Verfügung über den Entzug von Fahrzeugausweisen und Kontrollschildern infolge Nichtbezahlens von Steuern oder Gebühren, fehlendem
-Versicherungsschutz oder Nichtvorführens von Fahrzeugen Fr. 150.Verfügung / Auftrag über den Einzug von Ausweisen und Schildern
+Fr. 35.Verfügung über den Entzug von Fahrzeugausweisen und Kontrollschildern infolge Nichtbezahlens von Steuern oder Gebühren, fehlendem Versicherungsschutz oder Nichtvorführens von Fahrzeugen Fr.
+150.Verfügung / Auftrag über den Einzug von Ausweisen und Schildern
 Fr. 150.Mahnung bei Nichterfüllen von Auflagen im Führerausweis
 Fr. 50.-
 
@@ -682,25 +693,31 @@ Bei irrtümlicher oder unberechtigter Meldung über das Aufhören der Haftpflich
 Für besondere Amtshandlungen, Abklärungen, Nachforschungen und Bestätigungen, die noch nicht beschrieben wurden (z.B. technische Daten,
 Zahlungsverkehr etc.), wird ein Betrag von Fr. 60.- pro angebrochene halbe
 Stunde verrechnet.
+
+9
+
+761.32
 Art. 15
 1
+
+Ausserrhodische Gesetzessammlung
 
 Inkrafttreten
 
 Die Änderung tritt am 1. Juni 2016 in Kraft.
 
 Art. 16
+1
 
 Aufhebung des bisherigen Rechts
 
-1
-
 Der Gebührentarif zum EG SVG vom 28. November 1995 mit den Änderungen wird aufgehoben.
-9
 
-761.32
+10
 
 Ausserrhodische Gesetzessammlung
+
+761.32
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -715,7 +732,23 @@ Inkrafttreten
 
 01.06.2016
 
-10
+20.06.2017
+20.06.2017
+
+20.06.2017
+20.06.2017
+
+20.06.2017
+
+20.06.2017
+
+20.06.2017
+
+20.06.2017
+
+20.06.2017
+
+20.06.2017
 
 Element
 Art. 12 Abs. 1, d)
@@ -723,6 +756,15 @@ Art. 12 Abs. 1, d),
 1.
 Art. 12 Abs. 1, d),
 2.
+Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, d),
+1.
+Art. 12 Abs. 1, d),
+2.
+Art. 12 Abs. 1, d),
+3.
+Art. 12 Abs. 1, d),
+4.
 
 Änderung
 geändert
@@ -736,33 +778,76 @@ eingefügt
 
 1306 / 2016, S. 653
 
-Ausserrhodische Gesetzessammlung
+geändert
+geändert
+
+1338 / 2017, S. 788
+1338 / 2017, S. 788
+
+geändert
+
+1338 / 2017, S. 788
+
+eingefügt
+
+1338 / 2017, S. 788
+
+eingefügt
+
+1338 / 2017, S. 788
+
+11
 
 761.32
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, d)
+Art. 12 Abs. 1, d),
+1.
 Art. 12 Abs. 1, d),
 1.
 Art. 12 Abs. 1, d),
 2.
+Art. 12 Abs. 1, d),
+2.
+Art. 12 Abs. 1, d),
+3.
+Art. 12 Abs. 1, d),
+4.
+
+12
 
 Beschluss
 17.05.2016
+20.06.2017
 17.05.2016
 
 Inkrafttreten
 01.06.2016
+20.06.2017
 01.06.2016
 
 Änderung
 geändert
 geändert
+geändert
 
 Lf. Nr. / Abl.
 1306 / 2016, S. 653
+1338 / 2017, S. 788
 1306 / 2016, S. 653
+
+20.06.2017
+
+20.06.2017
+
+geändert
+
+1338 / 2017, S. 788
 
 17.05.2016
 
@@ -772,4 +857,26 @@ eingefügt
 
 1306 / 2016, S. 653
 
-11
+20.06.2017
+
+20.06.2017
+
+geändert
+
+1338 / 2017, S. 788
+
+20.06.2017
+
+20.06.2017
+
+eingefügt
+
+1338 / 2017, S. 788
+
+20.06.2017
+
+20.06.2017
+
+eingefügt
+
+1338 / 2017, S. 788
