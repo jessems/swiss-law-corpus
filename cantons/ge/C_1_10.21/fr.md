@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2017-05-03"
-source: "https://www.lexfind.ch/tolv/174882/fr"
+version: "2017-06-21"
+source: "https://www.lexfind.ch/tolv/174883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -200,10 +200,13 @@ Art. 12A(26) Formation professionnelle initiale – Enseignement général
 
 publique, du 17 septembre 2015.(31)
 2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître l’équivalence d’une autre formation professionnelle.
-Art. 12B(26) Critères d’admission à la formation initiale – Niveau d’exigence en langues
+Art. 12B(35) Critères d’admission à la formation initiale
 Pour être admis à la formation professionnelle initiale, le candidat à la fonction de maître généraliste du degré primaire doit, cumulativement :
 a) avoir réussi le test de français organisé par l’Université de Genève;
-b) avoir le niveau B2 en allemand et en anglais, selon l’échelle du cadre européen commun de référence.
+b) attester du niveau B2 en allemand et en anglais, selon l’échelle du cadre européen commun de référence;
+c) satisfaire aux conditions d’admission prévues par l’Université de Genève;
+d) si le nombre d’étudiants admissibles dépasse le nombre de places de stage déterminé par le département, avoir été retenu à l’issue de la procédure d’admission menée par
+l’Université de Genève.
 Art. 12C(26) Etudiants-stagiaires
 1 Les étudiants qui effectuent des stages ou qui participent à des temps de formation prévus dans le cursus universitaire, selon l’article 132 de la loi sur l’instruction publique, du 17
 septembre 2015, sont tenus de respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des sciences de l’éducation de l’Université
@@ -270,10 +273,10 @@ arrivée à Genève.
 particuliers ou handicapés, du 21 septembre 2011.
 Art. 21A(23) Inscriptions dans l'enseignement public en cours de scolarité obligatoire
 1 Les élèves qui intègrent l'école primaire publique en cours de scolarité obligatoire sont en principe placés dans l'année descolarité et le type de classe qui correspondent à leur âge.
+
 2 En cas de doute sur la capacité de l'élève à suivre l'enseignement, la direction de l'établissement concerné peut lui imposer un examen et un temps d'essai d'une durée maximum d'un
 trimestre. S'il apparaît que l'élève n'a pas acquis les objectifs d'apprentissage requis pour l'année de scolarité correspondant à sa classe d'âge, la direction de l'établissementconcerné
 inscrit l'élève dans l'année immédiatement inférieure à celle qu'il devrait suivre.
-
 Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de l'élève
 
 3 Sous réserve de l'alinéa 5, la direction générale de l'enseignement obligatoire peut autoriser l'admission d'un enfant dans une année de scolarité supérieure à celle de sa classe
@@ -351,6 +354,7 @@ Art. 29 Arrivées tardives
 Art. 32 Dispenses de certaines leçons
 1 Pour des motifs reconnus valables, la direction d’établissement peut accorder des dispenses de certaines leçons. (21)
 2 Le département peut exiger des attestations médicales et, le cas échéant, le service de santé de l'enfance et de la jeunesse (25) peut ordonner des examens complémentaires.
+
 Art. 32A(32) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions de la présente section, un rapport d'infraction peut être adressé par la direction de l'établissement à la direction générale de l’enseignement
 obligatoire, compétente pour prononcer les amendes selon l'article 39 de la loi sur l'instruction publique, du 17 septembre 2015.
@@ -435,6 +439,7 @@ faits, dans l'attente du prononcé d'une sanction disciplinaire.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou, le cas échéant, au sein de l'établissement scolaire;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique avec l'accord des parents. (32)
+
 4 La direction de l'établissement scolaire peut demander la contribution des services de l’office de l'enfance et de la jeunesse (25), de l'office médico‑pédagogique ou d'autres
 institutions.
 
@@ -524,10 +529,10 @@ Des épreuves cantonales sont organisées par le département à la fin de la 4 
 concernées par les épreuves cantonales.
 
 Section 3(10) Apprentissages dans la vie scolaire
+
 Art. 44(21) Modalités d'évaluation
 Au cycle élémentaire, dès le 2 e trimestre de la 1 re année primaire, et au cycle moyen, l'évaluation des apprentissages dans la vie scolaire fait l'objet d'appréciations exprimées selon
 les termes de l'article 41, alinéa 3. Elle repose sur les composantes suivantes :
-
 a) la prise en charge par l'élève de son travail personnel;
 b) la qualité des relations avec les autres élèves et les adultes;
 c) le respect des règles de vie commune;
@@ -605,9 +610,9 @@ le règlement du cycle d'orientation, du 9 juin 2010.(21)
 parents, d'un redoublement ou non de la 8e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite de cas en cas en concertation avec le
 cycle d'orientation et les écoles pré-professionnelles.(32)
 3 L'orientation de l'élève, admis ou admis par dérogation au cycle d'orientation, est de la responsabilité de ce dernier.
+
 Art. 54(32) Admission au cycle d'orientation
 Pour le surplus, l'admission au cycle d'orientation de l'enseignement secondaire est déterminée par le règlement du cycle d'orientation, du 9 juin 2010.
-
 Art. 55(10) Livret de scolarité obligatoire (21)
 1 Le suivi de la scolarité obligatoire est consigné dans le livret de scolarité obligatoire. (32)
 2 L'état civil de l'élève, ses changements de domicile, ses transferts au cours de la scolarité et les résultats de l'évaluation de son travail sont consignés dans ce livret. (32)
@@ -678,12 +683,12 @@ Le corps enseignant collabore dans le domaine de la santé bucco-dentaire des mi
 élèves, tels les cours théoriques et pratiques, contrôles et dépistages périodiques.
 
 Chapitre IX(18) Rôle et charges des communes
+
 Art. 72(10) Rôle et charges
 Dans le cadre de l’enseignement primaire, les autorités communales ont les compétences et charges suivantes :
 Application des lois et règlements
 
 a) elles doivent leur concours au département en veillant, dans la limite de leurs compétences, à l’observation des lois et règlements sur l’instruction publique et en signalant toute
-
 infraction à l’autorité scolaire;
 Locaux et mobiliers scolaires
 
@@ -833,6 +838,7 @@ n.t. : chap. I, 1, 2/1, 2/2, 2A, 3, 7, 9, 10 (note), 10/1, 10/2, 10/3, 10/4, 11/
 a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 33. n.t. : 13
 34. a. : 10/3 (d. : 10/4-5 >> 10/3-4)
+35. n.t. : 12B
 
 11.09.2013 18.09.2013
 11.11.2013 11.11.2013
@@ -844,3 +850,4 @@ a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63, 64, 65, 67
 
 27.07.2016 29.08.2016
 26.04.2017 03.05.2017
+14.06.2017 21.06.2017
