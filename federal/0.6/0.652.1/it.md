@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal suo protocollo"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170101-it-pdf-a.pdf"
+version: "2017-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170627/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170627-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 dicembre 20152
 Strumento di ratifica depositato dalla Svizzera il 26 settembre 2016
 Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-(Stato 1° gennaio 2017)
+(Stato 27 giugno 2017)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa e i Paesi membri dell’Organizzazione per
@@ -46,10 +46,10 @@ convinti pertanto che gli Stati dovrebbero prendere misure o fornire informazion
 tenendo conto della necessità di tutelare la confidenzialità delle informazioni nonché
 degli strumenti internazionali relativi alla tutela della sfera privata e ai flussi di dati
 di carattere personale;
-
 RU 2016 5071; FF 2015 4613
 1
-Dal testo originale francese.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta..
 2
 RU 2016 5059
 
@@ -876,7 +876,7 @@ trasmetteranno una copia autenticata a ogni Parte della Convenzione, come emenda
 
 Reciproca assistenza amministrativa in materia fiscale. Conv.
 
-Campo d’applicazione il 21 novembre 20163
+Campo d’applicazione il 27 giugno 20173
 Stati partecipanti
 
 Ratifica
@@ -900,6 +900,7 @@ Cile*
 Cina*
 Cipro* **
 Colombia*
+Cook, Isole*
 Corea del Sud*
 Costa Rica*
 Croazia*
@@ -912,16 +913,14 @@ Finlandia*
 Francia*
 Georgia*
 Ghana*
+Giappone*
 Grecia*
+Guatemala*
 India*
 Indonesia*
 Irlanda*
 Islanda*
 Israele*
-Italia*
-Giappone*
-Kazakistan*
-Lettonia*
 
 8 agosto
 28 agosto
@@ -942,6 +941,7 @@ Lettonia*
 16 ottobre
 19 dicembre
 19 marzo
+29 maggio
 26 marzo
 5 aprile
 28 febbraio
@@ -954,16 +954,14 @@ Lettonia*
 13 dicembre
 28 febbraio
 29 maggio
+28 giugno
 29 maggio
+9 giugno
 21 febbraio
 21 gennaio
 29 maggio
 28 ottobre
 31 agosto
-17 gennaio
-28 giugno
-8 aprile
-15 luglio
 
 3
 
@@ -988,6 +986,7 @@ Entrata in vigore
 2015
 2014
 2014
+2017
 2012
 2013
 2014
@@ -1001,15 +1000,13 @@ Entrata in vigore
 2011
 2013
 2013
+2013
+2017
 2012
 2015
 2013
 2011
 2016
-2012
-2013
-2015
-2014
 
 1° dicembre 2013
 1° dicembre 2016
@@ -1038,6 +1035,7 @@ Entrata in vigore
 2015
 1° luglio
 2014
+1° settembre 2017
 1° luglio
 2012
 1° agosto
@@ -1059,7 +1057,11 @@ Entrata in vigore
 1° giugno
 2011
 1° settembre 2013
+1° ottobre
+2013
 1° settembre 2013
+1° ottobre
+2017
 1° giugno
 2012
 1° maggio
@@ -1067,14 +1069,8 @@ Entrata in vigore
 1° settembre 2013
 1° febbraio 2012
 1° dicembre 2016
-1° maggio
-2012
-1° ottobre
-2013
-1° agosto
-2015
-1° novembre 2014
 
+RU 2016 5071 e 2017 3729
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1088,24 +1084,33 @@ Stati partecipanti
 
 Ratifica
 
+Italia*
+Kazakistan*
+Lettonia*
+Libano*
 Liechtenstein*
 Lituania*
 Lussemburgo*
+Malaysia*
 Malta*
+Marshall, Isole*
 Maurizio*
 Messico*
 Moldova*
+Monaco*
 Nauru*
-Nuova Zelanda*
 Nigeria*
 Niue*
 Norvegia*
+Nuova Zelanda*
 Paesi Bassi*
 Aruba*
 Curaçao*
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)*
 Sint Maarten*
+Pakistan*
+Panama*
 Polonia*
 Portogallo*
 Regno Unito*
@@ -1125,47 +1130,57 @@ Saint Kitts e Nevis*
 Saint Vincent e Grenadine*
 Samoa*
 San Marino*
-Senegal*
-Seicelle*
-Singapore*
-Slovacchia*
-Slovenia*
-Spagna*
 
+17 gennaio
+8 aprile
+15 luglio
+12 maggio
 22 agosto
 4 febbraio
 11 luglio
+3 gennaio
 29 maggio
+22 dicembre
 31 agosto
 23 maggio
 24 novembre
+14 dicembre
 28 giugno
-21 novembre
 29 maggio
 6 giugno
 18 febbraio
+21 novembre
 29 maggio
 29 maggio
 29 maggio
 
+2012
+2015
+2014
+2017
 2016
 2014
 2014
+2017
 2013
+2016
 2015
 2012
 2011
 2016
-2013
+2016
 2015
 2016
 2011
 2013
 2013
 2013
+2013
 
 29 maggio
 29 maggio
+14 dicembre
+16 marzo
 22 giugno
 17 novembre
 30 giugno
@@ -1185,15 +1200,11 @@ Spagna*
 31 agosto
 31 agosto
 28 agosto
-25 agosto
-25 giugno
-20 gennaio
-21 novembre
-31 gennaio
-28 settembre
 
 2013
 2013
+2016
+2017
 2011
 2014
 2011
@@ -1213,41 +1224,51 @@ Spagna*
 2016
 2016
 2015
-2016
-2015
-2016
-2013
-2011
-2012
 
 18
 
 Entrata in vigore
 
+1° maggio
+2012
+1° agosto
+2015
+1° novembre 2014
+1° settembre 2017
 1° dicembre 2016
 1° giugno
 2014
 1° novembre 2014
+1° maggio
+2017
 1° settembre 2013
+1° aprile
+2017
 1° dicembre 2015
 1° settembre 2012
 1° marzo
 2012
+1° maggio
+2017
 1° ottobre
 2016
-1° marzo
-2014
 1° settembre 2015
 1° ottobre
 2016
 1° giugno
 2011
+1° marzo
+2014
 1° settembre 2013
 1° settembre 2013
 1° settembre 2013
 2013
 1° settembre
 1° settembre 2013
+1° maggio
+2017
+1° luglio
+2017
 1° ottobre
 2011
 1° marzo
@@ -1279,16 +1300,6 @@ Entrata in vigore
 1° dicembre 2016
 1° dicembre 2016
 1° dicembre 2015
-1° dicembre 2016
-1° ottobre
-2015
-1° maggio
-2016
-1° marzo
-2014
-1° maggio
-2011
-1° gennaio 2013
 
 0.652.1
 
@@ -1298,6 +1309,15 @@ Stati partecipanti
 
 Ratifica
 
+Entrata in vigore
+
+Santa Lucia*
+Seicelle*
+Senegal*
+Singapore*
+Slovacchia*
+Slovenia*
+Spagna*
 Stati Uniti d’America4
 Sudafrica*
 Svezia*
@@ -1309,6 +1329,38 @@ Ungheria*
 Uruguay*
 
 21 novembre
+25 giugno
+25 agosto
+20 gennaio
+21 novembre
+31 gennaio
+28 settembre
+
+2016
+2015
+2016
+2016
+2013
+2011
+2012
+
+1° marzo
+1° ottobre
+1° dicembre
+1° maggio
+1° marzo
+1° maggio
+1° gennaio
+
+2017
+2015
+2016
+2016
+2014
+2011
+2013
+
+21 novembre
 27 maggio
 26 settembre
 31 ottobre
@@ -1316,11 +1368,6 @@ Uruguay*
 26 maggio
 7 novembre
 31 agosto
-
-*
-**
-
-Entrata in vigore
 
 2013
 2011
@@ -1349,12 +1396,11 @@ Entrata in vigore
 2015
 2016
 
-Riserve e dichiarazioni
-Obiezioni
-Riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. I testi francese e inglese possono essere consultati sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e
+dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito
+Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni5
 Svizzera
@@ -1380,14 +1426,6 @@ conformemente agli articoli 11–16 per le imposte di cui all’articolo 2 parag
 
 Conformemente all’articolo 30 paragrafo 1 lettera c la Svizzera non concede
 l’assistenza amministrativa per i crediti fiscali che esistono già al momento
-dell’entrata in vigore della Convenzione per la Svizzera; in caso di ritiro di
-una riserva secondo i numeri 1 e 2 la Svizzera non concede l’assistenza amministrativa per i crediti fiscali che esistono già al momento del ritiro della
-riserva per le imposte della rispettiva categoria.
-
-4.
-
-Conformemente all’articolo 30 paragrafo 1 lettera d la Svizzera non concede
-l’assistenza amministrativa per la notifica di documenti secondo l’articolo 17
 
 È stata ratificata soltanto la Conv. sulla reciproca assistenza in materia fiscale del
 25.1.1988. I testi francese e inglese possono essere consultati sul sito Internet del
@@ -1400,8 +1438,16 @@ DF del 18 dic. 2015 (RU 2016 5059).
 
 Assistenza amministrativa reciproca in materia fiscale
 
+dell’entrata in vigore della Convenzione per la Svizzera; in caso di ritiro di
+una riserva secondo i numeri 1 e 2 la Svizzera non concede l’assistenza amministrativa per i crediti fiscali che esistono già al momento del ritiro della
+riserva per le imposte della rispettiva categoria.
+4.
+
+Conformemente all’articolo 30 paragrafo 1 lettera d la Svizzera non concede
+l’assistenza amministrativa per la notifica di documenti secondo l’articolo 17
 paragrafo 1 della Convenzione per quanto concerne le imposte elencate
 nell’articolo 2 paragrafo 1.
+
 5.
 
 Conformemente all’articolo 30 paragrafo 1 lettera f la Svizzera applica
@@ -1426,10 +1472,9 @@ dell’autorità competente dello Stato richiedente ad assistere a controlli fis
 in Svizzera.
 
 Comunicazioni:
+1.
 
 20
-
-1.
 
 Le categorie d’imposta vanno elencate per la Svizzera nell’allegato A della
 Convenzione:
@@ -1441,6 +1486,18 @@ b. articolo 2 paragrafo 1 lettera b comma i;
 reddito del lavoro, reddito della sostanza, utili industriali e commerciali, utili di capitale e altri redditi),
 – le imposte cantonali e comunali sulla sostanza (sostanza complessiva, sostanza mobiliare e immobiliare, sostanza commerciale, capitale e riserve e altri elementi patrimoniali).
 
+Reciproca assistenza amministrativa in materia fiscale. Conv.
+
 2.
 
+0.652.1
+
 L’autorità svizzera competente che va menzionata nell’allegato B della Convenzione è il «capo del Dipartimento federale delle finanze o il suo supplente» (richiamo della comunicazione della Svizzera del 22 gennaio 2016).
+
+21
+
+0.652.1
+
+22
+
+Assistenza amministrativa reciproca in materia fiscale
