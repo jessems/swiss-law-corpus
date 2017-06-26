@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170101-de-pdf-a.pdf"
+version: "2017-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170627/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170627-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 20152
 Schweizerische Ratifikationsurkunde hinterlegt am 26. September 2016
 Für die Schweiz in Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2017)
+(Stand am 27. Juni 2017)
 
 Präambel
 Die Mitgliedstaaten des Europarats und die Mitgliedstaaten der Organisation für
@@ -41,11 +41,9 @@ die Steuerpflichtigen bei der Wahrnehmung ihrer Rechte zu unterstützen;
 in der Erwägung, dass die Grundprinzipien, nach denen jede Person bei der Feststellung ihrer Rechte und Pflichten Anspruch auf ein ordnungsgemässes rechtliches
 Verfahren hat, in allen Staaten als für Steuersachen geltend anerkannt werden sollen
 und dass sich die Staaten bemühen sollen, die berechtigten Interessen der Steuerpflichtigen zu schützen und auch einen angemessenen Schutz gegen Ungleichbehandlung und Doppelbesteuerung zu gewähren;
-in der Überzeugung demzufolge, dass die Staaten Massnahmen ergreifen oder Informationen erteilen sollen, wobei der Notwendigkeit, die Vertraulichkeit der Informationen zu wahren, Rechnung zu tragen ist und die völkerrechtlichen Übereinkünf-
-
-AS 2016 5071; BBl 2015 5585
+in der Überzeugung demzufolge, dass die Staaten Massnahmen ergreifen oder Informationen erteilen sollen, wobei der Notwendigkeit, die Vertraulichkeit der Informationen zu wahren, Rechnung zu tragen ist und die völkerrechtlichen ÜbereinkünfAS 2016 5071; BBl 2015 5585
 1
-Übersetzung des französischen Originaltexts.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2016 5059
 
@@ -884,7 +882,7 @@ Staaten beglaubigte Abschriften.
 
 Gegenseitige Amtshilfe in Steuersachen
 
-Geltungsbereich am 21. November 20163
+Geltungsbereich am 27. Juni 20173
 Vertragsstaaten
 
 Ratifikation
@@ -903,6 +901,7 @@ Brasilien*
 Bulgarien*
 Chile*
 China*
+Cook-Inseln*
 Costa Rica*
 Deutschland*
 Dänemark*
@@ -914,6 +913,7 @@ Frankreich*
 Georgien*
 Ghana*
 Griechenland*
+Guatemala*
 Indien*
 Indonesien*
 Irland*
@@ -928,10 +928,8 @@ Kolumbien*
 Korea (Süd-)*
 Kroatien*
 Lettland*
+Libanon*
 Liechtenstein*
-Litauen*
-Luxemburg*
-Malta*
 
 8. August
 2013
@@ -955,6 +953,8 @@ Malta*
 2016
 16. Oktober
 2015
+29. Mai
+2017
 5. April
 2013
 28. August
@@ -975,6 +975,8 @@ Malta*
 2013
 29. Mai
 2013
+9. Juni
+2017
 21. Februar
 2012
 21. Januar
@@ -1002,14 +1004,10 @@ Malta*
 2014
 15. Juli
 2014
+12. Mai
+2017
 22. August
 2016
-4. Februar
-2014
-11. Juli
-2014
-29. Mai
-2013
 
 1. Dezember 2013
 1. Dezember 2016
@@ -1028,6 +1026,7 @@ Malta*
 1. November 2016
 1. Februar
 2016
+1. September 2017
 1. August
 2013
 1. Dezember 2015
@@ -1046,6 +1045,8 @@ Malta*
 2011
 1. September 2013
 1. September 2013
+1. Oktober
+2017
 1. Juni
 2012
 1. Mai
@@ -1071,18 +1072,15 @@ Malta*
 1. Juni
 2014
 1. November 2014
+1. September 2017
 1. Dezember 2016
-1. Juni
-2014
-1. November 2014
-1. September 2013
 
 3
 
 18
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2016 5071 und 2017 3729. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.652.1
 
@@ -1094,9 +1092,15 @@ Ratifikation
 
 Inkrafttreten
 
+Litauen*
+Luxemburg*
+Malaysia*
+Malta*
+Marshallinseln*
 Mauritius*
 Mexiko*
 Moldau*
+Monaco*
 Nauru*
 Neuseeland*
 Niederlande*
@@ -1109,6 +1113,8 @@ Nigeria*
 Niue*
 Norwegen*
 Österreich*
+Pakistan*
+Panama*
 Polen*
 Portugal*
 Rumänien*
@@ -1125,27 +1131,29 @@ Slowakei*
 Slowenien*
 Spanien*
 St. Kitts und Nevis*
+St. Lucia*
 St. Vincent und die Grenadinen*
 Südafrika*
 Tschechische Republik*
 Tunesien*
 Uganda*
 Ukraine*
-Ungarn*
-Uruguay*
-Vereinigtes Königreich*
-Anguilla*
-Bermudas*
-Britische Jungferninseln*
-Gibraltar*
-Guernsey*
-Insel Man*
 
+4. Februar
+2014
+11. Juli
+2014
+3. Januar
+2017
+29. Mai
+2013
+22. Dezember 2016
 31. August
 2015
 23. Mai
 2012
 24. November 2011
+14. Dezember 2016
 28. Juni
 2016
 21. November 2013
@@ -1156,10 +1164,20 @@ Insel Man*
 29. Mai
 2013
 
+1. Juni
+2014
+1. November 2014
+1. Mai
+2017
+1. September 2013
+1. April
+2017
 1. Dezember 2015
 1. September 2012
 1. März
 2012
+1. Mai
+2017
 1. Oktober
 2016
 1. März
@@ -1180,6 +1198,9 @@ Insel Man*
 2011
 28. August
 2014
+14. Dezember 2016
+16. März
+2017
 22. Juni
 2011
 17. November 2014
@@ -1207,6 +1228,7 @@ Insel Man*
 28. September 2012
 25. August
 2016
+21. November 2016
 31. August
 2016
 21. November 2013
@@ -1218,23 +1240,6 @@ Insel Man*
 2016
 22. Mai
 2013
-7. November 2014
-31. August
-2016
-30. Juni
-2011
-1. März
-2014
-1. März
-2014
-1. März
-2014
-1. März
-2014
-1. August
-2014
-1. März
-2014
 
 1. September 2013
 1. September 2013
@@ -1244,6 +1249,10 @@ Insel Man*
 1. Juni
 2011
 1. Dezember 2014
+1. Mai
+2017
+1. Juli
+2017
 1. Oktober
 2011
 1. März
@@ -1270,6 +1279,8 @@ Insel Man*
 1. Januar
 2013
 1. Dezember 2016
+1. März
+2017
 1. Dezember 2016
 1. März
 2014
@@ -1279,6 +1290,59 @@ Insel Man*
 2014
 1. September 2016
 1. September 2013
+19
+
+0.652.1
+
+Gegenseitige Amtshilfe in Steuersachen
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Ungarn*
+Uruguay*
+Vereinigtes Königreich*
+Anguilla*
+Bermudas*
+Britische Jungferninseln*
+Gibraltar*
+Guernsey*
+Insel Man*
+Jersey*
+Kaimaninseln*
+Montserrat*
+Turks- und Caicosinseln*
+Vereinigte Staaten4
+Zypern* **
+
+7. November 2014
+31. August
+2016
+30. Juni
+2011
+1. März
+2014
+1. März
+2014
+1. März
+2014
+1. März
+2014
+1. August
+2014
+1. März
+2014
+1. Juni
+2014
+1. Januar
+2014
+1. Oktober
+2013
+1. Dezember 2013
+
 1. März
 2015
 1. Dezember 2016
@@ -1296,33 +1360,6 @@ Insel Man*
 2014
 1. März
 2014
-19
-
-0.652.1
-
-Gegenseitige Amtshilfe in Steuersachen
-
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-Jersey*
-Kaimaninseln*
-Montserrat*
-Turks- und Caicosinseln*
-Vereinigte Staaten4
-Zypern* **
-
-1. Juni
-2014
-1. Januar
-2014
-1. Oktober
-2013
-1. Dezember 2013
-
 1. Juni
 2014
 1. Januar
@@ -1335,17 +1372,14 @@ Zypern* **
 
 1. April
 
-*
-**
-
 2015
 
-Vorbehalte und Erklärungen.
-Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+* Vorbehalte, Erklärungen.
+** Einwendungen.
+Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz5
@@ -1373,15 +1407,6 @@ Amtshilfe bei der Vollstreckung von Steuerforderungen gemäss den Artikeln 11 bi
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe c leistet die Schweiz keine
 Amtshilfe in Bezug auf Steuerforderungen, die im Zeitpunkt des Inkrafttretens des Übereinkommens für die Schweiz bestehen; bei der Rücknahme
-eines Vorbehalts gemäss den Ziffern 1 und 2 leistet die Schweiz keine
-Amtshilfe in Bezug auf Steuerforderungen, die im Zeitpunkt der Rücknahme
-des Vorbehalts hinsichtlich Steuern der betreffenden Kategorie bestehen.
-
-4.
-
-Gestützt auf Artikel 30 Absatz 1 Buchstabe d leistet die Schweiz keine
-Amtshilfe bei der Zustellung von Schriftstücken gemäss Artikel 17 Absatz 1
-des Übereinkommens im Zusammenhang mit Steuern, die in Artikel 2 Absatz 1 aufgelistet sind.
 
 Ratifiziert wurde nur das Übereinkommen über die gegenseitige Amtshilfe in Steuersachen vom 25.1.1988. Der französische und englische Text können auf der Internetseite
 des Europarates eingesehen werden:
@@ -1390,9 +1415,18 @@ BB vom 18. Dez. 2015 (AS 2016 5059).
 
 Gegenseitige Amtshilfe in Steuersachen. Übereink.
 
-5.
-
 0.652.1
+
+eines Vorbehalts gemäss den Ziffern 1 und 2 leistet die Schweiz keine
+Amtshilfe in Bezug auf Steuerforderungen, die im Zeitpunkt der Rücknahme
+des Vorbehalts hinsichtlich Steuern der betreffenden Kategorie bestehen.
+4.
+
+Gestützt auf Artikel 30 Absatz 1 Buchstabe d leistet die Schweiz keine
+Amtshilfe bei der Zustellung von Schriftstücken gemäss Artikel 17 Absatz 1
+des Übereinkommens im Zusammenhang mit Steuern, die in Artikel 2 Absatz 1 aufgelistet sind.
+
+5.
 
 Gestützt auf Artikel 30 Absatz 1 Buchstabe f wendet die Schweiz Artikel 28
 Absatz 7 des Übereinkommens nur an:
@@ -1429,13 +1463,13 @@ Geschäftsvermögen, Kapital und Reserven und andere Vermögensteile).
 2.
 
 Als zuständige Schweizer Behörde ist in Anlage B des Übereinkommens der
-«Vorsteher des Eidgenössischen Finanzdepartements oder sein Stellvertreter» aufzuführen (Wiederholung der Mitteilung der Schweiz vom 22. Januar
-2016).
-
-21
+«Vorsteher des Eidgenössischen Finanzdepartements oder sein Stellvertre21
 
 0.652.1
 
-22
-
 Gegenseitige Amtshilfe in Steuersachen
+
+ter» aufzuführen (Wiederholung der Mitteilung der Schweiz vom 22. Januar
+2016).
+
+22

@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170101-fr-pdf-a.pdf"
+version: "2017-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20170627/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-806-20170627-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,13 @@ Approuvée par l’Assemblée fédérale le 18 décembre 20151
 Instrument de ratification déposé par la Suisse le 26 septembre 2016
 Entrée en vigueur pour la Suisse le 1er janvier 2017
 
-(Etat le 1er janvier 2017)
+(Etat le 27 juin 2017)
 
 Préambule
-Les Etats membres du Conseil de l’Europe et les pays membres de l’Organisation de
-Coopération et de Développement Economiques (OCDE), signataires de la présente
-Convention,
+Les Etats membres du Conseil de l’Europe
+et
+les pays membres de l’Organisation de Coopération et de Développement
+Economiques (OCDE), signataires de la présente Convention,
 considérant que le développement des mouvements internationaux de personnes, de
 capitaux, de biens et de services – par ailleurs largement bénéfique – a accru les
 possibilités d’évasion et de fraude fiscales, ce qui nécessite une coopération croissante entre les autorités fiscales;
@@ -46,7 +47,6 @@ convaincus dès lors que les Etats devraient prendre des mesures ou fournir des
 renseignements en tenant compte de la nécessité de protéger la confidentialité des
 renseignements ainsi que des instruments internationaux relatifs à la protection de la
 vie privée et au flux de données de caractère personnel;
-
 RO 2016 5071; FF 2015 5121
 1
 RO 2016 5059
@@ -896,7 +896,7 @@ pour devenir partie.
 
 Assistance administrative mutuelle en matière fiscale. Conv.
 
-Champ d’application le 21 novembre 20162
+Champ d’application le 27 juin 20172
 Etats parties
 
 Ratification
@@ -932,13 +932,12 @@ Estonie*
 Etats-Unis3
 Finlande*
 France*
+Géorgie*
 Ghana*
 Grèce*
-Géorgie*
+Guatemala*
 Hongrie*
-Inde*
-Indonésie*
-Irlande*
+Iles Cook*
 
 21 novembre
 8 août
@@ -1058,49 +1057,47 @@ Irlande*
 
 21 décembre
 13 décembre
-29 mai
-29 mai
 28 février
+29 mai
+29 mai
+6 juin
 7 novembre
-21 février
-21 janvier
 29 mai
 
 2010
 2011
-2013
-2013
 2011
-2014
-2012
-2015
 2013
+2013
+2017
+2014
+2017
 
 1er juin
 1er avril
-1er septembre
-1er septembre
 1er juin
+1er septembre
+1er septembre
+1er octobre
 1er mars
-1er juin
-1er mai
 1er septembre
 
 2011
 2012
-2013
-2013
 2011
-2015
-2012
-2015
 2013
+2013
+2017
+2015
+2017
 
 2
+
 3
 
 Entrée en vigueur
 
+RO 2016 5071, 2017 3729.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 Seule la Convention concernant l’assistance administrative mutuelle en matière fiscale du
@@ -1118,25 +1115,34 @@ Etats parties
 
 Ratification
 
+Iles Marshall*
+Inde*
+Indonésie*
+Irlande*
 Islande*
 Israël*
 Italie*
 Japon*
 Kazakhstan*
 Lettonie*
+Liban*
 Liechtenstein*
 Lituanie*
 Luxembourg*
+Malaisie*
 Malte*
 Maurice*
 Mexique*
 Moldova*
+Monaco*
 Nauru*
 Nigéria*
 Nioué*
 Norvège*
 Nouvelle-Zélande*
 Ouganda*
+Pakistan*
+Panama*
 Pays-Bas*
 Aruba*
 Curaçao*
@@ -1155,104 +1161,131 @@ Guernesey*
 Ile de Man*
 Iles Cayman*
 Iles Turques et Caïques*
-Iles Vierges britanniques*
-Jersey*
-Montserrat*
-Russie*
-Saint-Kitts-et-Nevis*
-Saint-Marin*
-Saint-Vincent-et-les Grenadines*
-Samoa*
-Seychelles*
 
+22 décembre
+21 février
+21 janvier
+29 mai
 28 octobre
 31 août
 17 janvier
 28 juin
 8 avril
 15 juillet
+12 mai
 22 août
 4 février
 11 juillet
+3 janvier
 29 mai
 31 août
 23 mai
 24 novembre
+14 décembre
 28 juin
 29 mai
 6 juin
 18 février
 21 novembre
 26 mai
+14 décembre
+16 mars
 29 mai
 29 mai
 29 mai
 
+2016
+2012
+2015
+2013
 2011
 2016
 2012
 2013
 2015
 2014
+2017
 2016
 2014
 2014
+2017
 2013
 2015
 2012
 2011
 2016
+2016
 2015
 2016
 2011
 2013
 2016
+2016
+2017
 2013
 2013
 2013
 
+1er avril
+1er juin
+1er mai
+1er septembre
 1er février
 1er décembre
 1er mai
 1er octobre
 1er août
 1er novembre
+1er septembre
 1er décembre
 1er juin
 1er novembre
+1er mai
 1er septembre
 1er décembre
 1er septembre
 1er mars
+1er mai
 1er octobre
 1er septembre
 1er octobre
 1er juin
 1er mars
 1er septembre
+1er mai
+1er juillet
 1er septembre
 1er septembre
 1er septembre
 
+2017
+2012
+2015
+2013
 2012
 2016
 2012
 2013
 2015
 2014
+2017
 2016
 2014
 2014
+2017
 2013
 2015
 2012
 2012
+2017
 2016
 2015
 2016
 2011
 2014
 2016
+2017
+2017
 2013
 2013
 2013
@@ -1271,15 +1304,6 @@ Seychelles*
 1er mars
 1er janvier
 1er décembre
-1er mars
-1er juin
-1er octobre
-4 mars
-25 août
-28 août
-31 août
-31 août
-25 juin
 
 2013
 2013
@@ -1295,15 +1319,6 @@ Seychelles*
 2014
 2014
 2013
-2014
-2014
-2013
-2015
-2016
-2015
-2016
-2016
-2015
 
 1er septembre
 1er septembre
@@ -1319,15 +1334,6 @@ Seychelles*
 1er mars
 1er janvier
 1er décembre
-1er mars
-1er juin
-1er octobre
-1er juillet
-1er décembre
-1er décembre
-1er décembre
-1er décembre
-1er octobre
 
 2013
 2013
@@ -1343,15 +1349,6 @@ Seychelles*
 2014
 2014
 2013
-2014
-2014
-2013
-2015
-2016
-2015
-2016
-2016
-2015
 
 18
 
@@ -1365,6 +1362,16 @@ Etats parties
 
 Ratification
 
+Iles Vierges britanniques*
+Jersey*
+Montserrat*
+Russie*
+Saint-Kitts-et-Nevis*
+Saint-Marin*
+Saint-Vincent-et-les Grenadines*
+Sainte-Lucie*
+Samoa*
+Seychelles*
 Singapour*
 Slovaquie*
 Slovénie*
@@ -1375,6 +1382,16 @@ Tunisie*
 Ukraine*
 Uruguay*
 
+1er mars
+1er juin
+1er octobre
+4 mars
+25 août
+28 août
+31 août
+21 novembre
+31 août
+25 juin
 20 janvier
 21 novembre
 31 janvier
@@ -1387,6 +1404,16 @@ Uruguay*
 
 Entrée en vigueur
 
+2014
+2014
+2013
+2015
+2016
+2015
+2016
+2016
+2016
+2015
 2016
 2013
 2011
@@ -1397,6 +1424,16 @@ Entrée en vigueur
 2013
 2016
 
+1er mars
+1er juin
+1er octobre
+1er juillet
+1er décembre
+1er décembre
+1er décembre
+1er mars
+1er décembre
+1er octobre
 1er mai
 1er mars
 1er mai
@@ -1407,6 +1444,16 @@ Entrée en vigueur
 1er septembre
 1er décembre
 
+2014
+2014
+2013
+2015
+2016
+2015
+2016
+2017
+2016
+2015
 2016
 2014
 2011
@@ -1419,10 +1466,9 @@ Entrée en vigueur
 
 * Réserves et déclarations
 ** Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception de celles
-de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des
+réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 Réserves et déclarations4
 Suisse
@@ -1446,18 +1492,6 @@ la Convention pour les impôts cités à l’art. 2, par. 1.
 Conformément à l’art. 30, par. 1, let. c, la Suisse n’accorde aucune assistance administrative en rapport avec des créances fiscales qui existent déjà à
 la date d’entrée en vigueur de la Convention pour la Suisse; en cas de retrait
 d’une réserve au sens des ch. 1 et 2, la Suisse n’accorde aucune assistance
-administrative en rapport avec des créances fiscales qui existent déjà à la
-date du retrait d’une telle réserve au sujet des impôts de la catégorie en question.
-
-4.
-
-Conformément à l’art. 30, par. 1, let. d, la Suisse n’accorde aucune assistance administrative en matière de notification de documents en vertu de
-l’art. 17, par. 1, de la Convention pour les impôts cités à l’art. 2, par. 1.
-
-5.
-
-Conformément à l’art. 30, par. 1, let. f, la Suisse applique l’art. 28, par. 7, de
-la Convention exclusivement:
 
 AF du 18 déc. 2016 (RO 2016 5059).
 
@@ -1467,15 +1501,22 @@ AF du 18 déc. 2016 (RO 2016 5059).
 
 Assistance administrative mutuelle en matière fiscale
 
-a.
+administrative en rapport avec des créances fiscales qui existent déjà à la
+date du retrait d’une telle réserve au sujet des impôts de la catégorie en question.
+4.
 
-b.
+Conformément à l’art. 30, par. 1, let. d, la Suisse n’accorde aucune assistance administrative en matière de notification de documents en vertu de
+l’art. 17, par. 1, de la Convention pour les impôts cités à l’art. 2, par. 1.
 
-s’il existe une période d’imposition, pour l’assistance administrative
+5.
+
+Conformément à l’art. 30, par. 1, let. f, la Suisse applique l’art. 28, par. 7, de
+la Convention exclusivement:
+a. s’il existe une période d’imposition, pour l’assistance administrative
 couvrant les périodes d’imposition qui débutent le 1er janvier, ou après
 le 1er janvier de la troisième année précédant celle où la Convention est
 entrée en vigueur à l’égard d’une Partie;
-s’il n’existe pas de période d’imposition, pour l’assistance administrative portant sur des obligations fiscales prenant naissance le 1er janvier,
+b. s’il n’existe pas de période d’imposition, pour l’assistance administrative portant sur des obligations fiscales prenant naissance le 1er janvier,
 ou après le 1er janvier de la troisième année précédant celle où la Convention est entrée en vigueur à l’égard d’une Partie.
 
 Déclarations prévues à l’art. 4, par. 3, et 9, par. 3, de la Convention:
