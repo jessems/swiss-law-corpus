@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22.05"
 title: "Règlement d’application de l’article 23 de la loi instituant la Caisse de prévoyance de l’Etat de Genève"
 lang: "fr"
-version: "2016-06-22"
-source: "https://www.lexfind.ch/tolv/180215/fr"
+version: "2017-06-28"
+source: "https://www.lexfind.ch/tolv/180216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31943"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Le présent règlement entre en vigueur le 1 er janvier 2014.
 Art. 9 Disposition transitoire
 Le présent règlement ne déploie aucun effet avant la mise en œuvre du nouveau plan de prestations de la Caisse de prévoyance de l’Etat de Genève selon l’article 65 de la loi.
 
-Annexe : Liste des activités à pénibilité physique (3)
+Annexe : Liste des activités à pénibilité physique (4)
 Agent – PSI
 Agent d’exploitation centre de contrôle
 Agent d’exploitation EUR (secteur EUR/entretien réseau primaire)
@@ -62,6 +62,7 @@ Agent de piste polyvalent
 Agent propreté et hygiène
 Agent sécurité et surveillance
 Aide à domicile
+Aide en soins et accompagnement
 Aide familial
 Aide hospitalier
 Aide-soignant
@@ -71,9 +72,10 @@ Animalier
 Appointé – PSI
 Appointé ambulancier-sapeur
 Appointé sapeur aviation
-Assistant de vol ambulancier
+Assistant de vol – ambulancier
 Assistant en soins et santé communautaire
 Assistant sécurité publique 3
+Assistant sécurité publique 4
 Assistant technique stérilisation
 Buandier / blanchisseur
 Cantonnier
@@ -87,12 +89,13 @@ Conducteur balayeuse/gros engin
 Conducteur de pont roulant (exploitation)
 Cuisinier
 Forestier-bûcheron
+
 Gardien de fourrière
 Horticulteur / jardinier
-
 Infirmier assistant
 Infirmier diplômé
 Infirmier spécialisé
+Mécanicien sur véhicules
 Nurse
 Pâtissier / boulanger
 Peseur-caissier
@@ -101,7 +104,9 @@ Sage-femme diplômée
 Sapeur aviation
 Sergent – PSI
 Sous-chef section feu
+Technicien en radiologie médicale
 Transporteur brancardier
+Transporteur distributeur
 
 RSG
 
@@ -122,12 +127,15 @@ Entrée en vigueur
 18.12.2013
 23.07.2014
 15.06.2016
+21.06.2017
 
 01.01.2014
 30.07.2014
 22.06.2016
+28.06.2017
 
 Modifications :
 1. n.t. : annexe
 2. n.t. : 5
 3. n.t. : annexe
+4. n.t. : annexe
