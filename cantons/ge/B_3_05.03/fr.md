@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 05.03"
 title: "Règlement relatif aux documents d'identité"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/176372/fr"
+version: "2017-06-28"
+source: "https://www.lexfind.ch/tolv/176373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31506"
 format: "pdf"
 ---
@@ -70,9 +70,10 @@ b) enfants jusqu'à 18 ans
 
 60 F
 
-c) déclaration de vol, perte ou destruction 30 F(8)
+c) déclaration de vol, perte ou destruction
 d) passeport provisoire
 
+40 F(10)
 150 F
 
 2. Carte d’identité
@@ -84,9 +85,15 @@ b) enfants jusqu'à 18 ans
 
 30 F
 
-c) déclaration de vol, perte ou destruction 30 F(8)
+c) déclaration de vol, perte ou destruction
+
+40 F(10)
+
 3. Passeport et carte d’identité (combiné)
-a) adultes, dès 18 ans révolus 148 F
+a) adultes, dès 18 ans révolus
+
+148 F
+
 b) enfants jusqu'à 18 ans
 
 68 F
@@ -138,8 +145,10 @@ Entrée en vigueur
 01.03.2015
 
 15.06.2016
+21.06.2017
 
 01.07.2016
+28.06.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12)
@@ -152,3 +161,4 @@ Modifications :
 8. n. : 2/5;
 n.t. : 2/2, 4, 6/1, 9, 10, 11/1 ch. 1/c, 11/1 ch. 2/c
 9. n.t. : 2/4
+10. n.t. : 11/1 ch. 1/c, 11/1 ch. 2/c
