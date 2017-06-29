@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2017-02-27"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/2363/show_as_json"
+version: "2017-06-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/2437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsbeschluss über den kantonalen Richtplan
 
-Vom 20.09.2011 (Stand 27.02.2017)
+Vom 20.09.2011 (Stand 30.06.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -64,7 +64,7 @@ Veröffentlichung: 16. Dezember 2011
 # Anhänge
 
 - [Anhang 01: Richtplan-Änderungen](#)
-- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/15935)
+- [Anhang 1: Anpassungen des kantonalen Richtplans](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/16998)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -95,6 +95,10 @@ Veröffentlichung: 16. Dezember 2011
 | 25.10.2016 | 27.02.2017 | Anhang 1 | Inhalt geändert | 2017/1-03 |
 | 13.12.2016 | 27.02.2017 | Anhang 1 | Inhalt geändert | 2017/1-07 |
 | 13.12.2016 | 27.02.2017 | Anhang 1 | Inhalt geändert | 2017/1-08 |
+| 21.03.2017 | 30.06.2017 | Anhang 1 | Inhalt geändert | 2017/5-18 |
+| 09.05.2017 | 30.06.2017 | Anhang 1 | Inhalt geändert | 2017/5-25 |
+| 09.05.2017 | 30.06.2017 | Anhang 1 | Inhalt geändert | 2017/5-26 |
+| 09.05.2017 | 30.06.2017 | Anhang 1 | Inhalt geändert | 2017/5-27 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -125,5 +129,9 @@ Veröffentlichung: 16. Dezember 2011
 | Anhang 1 | 25.10.2016 | 27.02.2017 | Inhalt geändert | 2017/1-03 |
 | Anhang 1 | 13.12.2016 | 27.02.2017 | Inhalt geändert | 2017/1-07 |
 | Anhang 1 | 13.12.2016 | 27.02.2017 | Inhalt geändert | 2017/1-08 |
+| Anhang 1 | 21.03.2017 | 30.06.2017 | Inhalt geändert | 2017/5-18 |
+| Anhang 1 | 09.05.2017 | 30.06.2017 | Inhalt geändert | 2017/5-25 |
+| Anhang 1 | 09.05.2017 | 30.06.2017 | Inhalt geändert | 2017/5-26 |
+| Anhang 1 | 09.05.2017 | 30.06.2017 | Inhalt geändert | 2017/5-27 |
 
 [^1]: SAR 713.100
