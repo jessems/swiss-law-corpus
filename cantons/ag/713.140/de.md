@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2017-02-27"
-source: "https://www.lexfind.ch/tolv/5882/de"
+version: "2017-06-30"
+source: "https://www.lexfind.ch/tolv/5883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 27. Februar 2017)
+Vom 20. September 2011 (Stand 30. Juni 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
@@ -97,6 +97,10 @@ Beschluss
 25.10.2016
 13.12.2016
 13.12.2016
+21.03.2017
+09.05.2017
+09.05.2017
+09.05.2017
 
 Inkrafttreten
 27.02.2012
@@ -123,10 +127,18 @@ Inkrafttreten
 27.02.2017
 27.02.2017
 27.02.2017
+30.06.2017
+30.06.2017
+30.06.2017
+30.06.2017
 
 Element
 Anhang 01
 Anhang 01
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -175,6 +187,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/1-2
@@ -192,15 +208,19 @@ AGS 2013/7-9
 AGS 2013/7-10
 AGS 2013/7-13
 AGS 2013/7-14
-AGS 2014/3-11
 AGS 2014/3-10
+AGS 2014/3-11
 AGS 2015/3-10
 AGS 2015/6-16
 AGS 2015/6-17
 AGS 2016/1-8
 AGS 2017/1-3
-AGS 2017/1-7
 AGS 2017/1-8
+AGS 2017/1-7
+AGS 2017/5-18
+AGS 2017/5-26
+AGS 2017/5-25
+AGS 2017/5-27
 
 3
 
@@ -210,6 +230,10 @@ AGS 2017/1-8
 Element
 Anhang 01
 Anhang 01
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -260,6 +284,10 @@ Beschluss
 25.10.2016
 13.12.2016
 13.12.2016
+21.03.2017
+09.05.2017
+09.05.2017
+09.05.2017
 
 Inkrafttreten
 27.02.2012
@@ -286,11 +314,19 @@ Inkrafttreten
 27.02.2017
 27.02.2017
 27.02.2017
+30.06.2017
+30.06.2017
+30.06.2017
+30.06.2017
 
 Änderung
 eingefügt
 aufgehoben
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -329,18 +365,22 @@ AGS 2013/7-9
 AGS 2013/7-10
 AGS 2013/7-13
 AGS 2013/7-14
-AGS 2014/3-11
 AGS 2014/3-10
+AGS 2014/3-11
 AGS 2015/3-10
 AGS 2015/6-16
 AGS 2015/6-17
 AGS 2016/1-8
 AGS 2017/1-3
-AGS 2017/1-7
 AGS 2017/1-8
+AGS 2017/1-7
+AGS 2017/5-18
+AGS 2017/5-26
+AGS 2017/5-25
+AGS 2017/5-27
 
 713.140
-Anhang 1) (Stand 27. Februar 2016)
+Anhang 1) (Stand 30. Juni 2017)
 
 Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
@@ -365,10 +405,14 @@ AGS 2016/1-8
 AGS 2017/1-3
 AGS 2017/1-7
 AGS 2017/1-8
+AGS 2017/5-18
+AGS 2017/5-25
+AGS 2017/5-26
+AGS 2017/5-27
 
 1
 
-) Anhang zum Grossratsbeschluss über den kantonalen Richtplan vom 20. September 2011
+Anhang zum Grossratsbeschluss über den kantonalen Richtplan vom 20. September 2011
 (SAR 713.140)
 
 1
