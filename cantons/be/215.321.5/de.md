@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/121145/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/121150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Grundstückdateninformationssystem (GRUDIS-Verordnung)
-vom 18.12.2002 (Stand 01.01.2016)
+vom 18.12.2002 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 bis 30 der Grundbuchverordnung des Bundesrates vom
@@ -897,6 +897,7 @@ Beschluss
 21.10.2015
 11.11.2015
 11.11.2015
+24.05.2017
 
 215.321.5
 Inkrafttreten
@@ -933,6 +934,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
 
 Element
 Art. 3
@@ -968,6 +970,7 @@ Art. 14 Abs. 5
 Anhang 2
 Art. 4 Abs. 2
 Anhang 1
+Anhang 2
 
 Änderung
 aufgehoben
@@ -1002,6 +1005,7 @@ geändert
 geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
@@ -1038,6 +1042,7 @@ BAG-Fundstelle
 15-82
 15-95
 15-95
+17-026
 
 215.321.5
 
@@ -1536,6 +1541,7 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
 
 14
 Beschluss
@@ -1572,6 +1578,7 @@ Beschluss
 04.09.2013
 23.10.2013
 21.10.2015
+24.05.2017
 
 Inkrafttreten
 01.01.2010
@@ -1607,6 +1614,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2016
+01.07.2017
 
 Änderung
 geändert
@@ -1629,6 +1637,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1677,6 +1686,7 @@ BAG-Fundstelle
 13-72
 13-85 | 14-13
 15-82
+17-026
 
 1
 
@@ -2044,7 +2054,7 @@ X X
 215.321.5-A2
 
 Anhang 2 zu Artikel 13
-(Stand 01.01.2016)
+(Stand 01.07.2017)
 
 Zuordnung der Benutzerprofile
 1.
@@ -2253,6 +2263,7 @@ Profile
 Gemeinde nach Art. 2 GG
 Einwohnergemeinden
 Einwohnergemeinden, Bauverwaltung
+X
 X
 Einwohnergemeinden, Steuerverwaltung
 X
