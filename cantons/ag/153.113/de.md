@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/6344/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/6346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrats
 (Delegationsverordnung, DelV)
-Vom 10. April 2013 (Stand 1. Mai 2017)
+Vom 10. April 2013 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
@@ -78,6 +78,7 @@ o) * die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung d
 VIACAR AG.
 § 2
 Zuständigkeit des Departements Bildung, Kultur und Sport
+1
 Das Departement Bildung, Kultur und Sport ist zuständig für
 a)
 den Entscheid über die Ausrichtung von Kantonsbeiträgen an Heime und Einrichtungen sozialer Art,
@@ -91,7 +92,6 @@ für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der Jahresrechnung
 der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
 d)
 die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Schulverlag Plus AG,
-1
 
 2
 
@@ -161,9 +161,7 @@ f)
 g)
 
 h)
-
 i)
-
 j)
 
 Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und
@@ -266,7 +264,6 @@ SAR 661.710
 c)
 d)
 e)
-
 f)
 g)
 
@@ -289,8 +286,8 @@ Zuständigkeit des Departements Bildung, Kultur und Sport
 Das Departement Bildung, Kultur und Sport ist zuständig für *
 a) * Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen respektive der Rektorin oder des Rektors der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
 b) * Beschwerden gegen Entscheide des Gemeinderats im Bereich Bewilligung
-und Aufsicht in der Familienpflege gemäss § 55e Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz
-(EG ZGB) vom 27. März 1911.
+und Aufsicht in der Familienpflege gemäss § 55e Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG
+ZGB) vom 27. März 1911.
 § 12
 Zuständigkeit des Departements Gesundheit und Soziales
 1
@@ -306,28 +303,28 @@ und Aufsicht in der Tagespflege sowie im Bereich Bewilligung und Aufsicht
 in der Tagesbetreuung gemäss § 55e Abs. 2 des Einführungsgesetzes zum
 Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom
 27. März 1911 2),
-
+d)
+Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39
+Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom
+28. August 2002 3),
 1)
 2)
+3)
 
 6
 
 SAR 253.111
 SAR 210.100
+SAR 851.211
 
 153.113
-d)
-
 e)
-f)
 
-Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39
-Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom
-28. August 2002 1),
 Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
-Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen
-Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung.
-
+f) * Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen
+Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
+g) * Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin
+beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete.
 § 13
 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 Das Departement Bau, Verkehr und Umwelt ist zuständig für
@@ -340,7 +337,7 @@ Wasserversorgung,
 2.
 in Anwendung der Gewässerschutzgesetzgebung,
 3.
-über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 2),
+über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984 1),
 4.
 über Verkehrsbeschränkungen und -anordnungen,
 b)
@@ -361,9 +358,19 @@ Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 
 § 14
 Instruktion und Entscheidfällung in nicht delegierten Bereichen
+1
 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
 gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
+
+1)
+
+SAR 991.100
+
+7
+
+153.113
 2
+
 Folgende Entscheide sind an die Departemente delegiert:
 a)
 Erklärung des Verzichts auf den Entscheid, wenn die Beschwerdeführenden
@@ -372,25 +379,12 @@ b)
 Fällung eines Nichteintretensentscheids bei Nichtbezahlung des Kostenvorschusses,
 c)
 Erteilung der Zustimmung zur Wiedererwägung,
-1
-
-1)
-2)
-
-SAR 851.211
-SAR 991.100
-
-7
-
-153.113
 d)
-e)
-
-f)
-
 Fällung eines Teil- oder Zwischenentscheids,
+e)
 Fällung eines Entscheids bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs sowie Verlegung der
 Verfahrens- und Parteikosten,
+f)
 Festlegung der Höhe der Parteikosten.
 
 3. Weitere Bestimmungen
@@ -413,7 +407,6 @@ Rechtsmittelverfahren geschützt hat.
 § 15 Abs. 1 gilt sinngemäss.
 § 16a * Verfahrensbeteiligung
 Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
-
 1
 
 4. Übergangs- und Schlussbestimmungen
@@ -426,7 +419,6 @@ Zuständigkeitsordnung zu Ende geführt.
 8
 
 153.113
-
 § 18
 Inkrafttreten
 Diese Verordnung tritt am 1. August 2013 in Kraft.
@@ -454,6 +446,8 @@ Beschluss
 10.04.2013
 29.04.2015
 15.03.2017
+17.05.2017
+17.05.2017
 
 10
 
@@ -465,6 +459,8 @@ Inkrafttreten
 01.01.2014
 01.07.2015
 01.05.2017
+01.07.2017
+01.07.2017
 
 Element
 § 2 Abs. 1, lit. g)
@@ -474,6 +470,8 @@ Element
 § 12 Abs. 1, lit. c)
 § 1 Abs. 1, lit. o)
 § 16a
+§ 12 Abs. 1, lit. f)
+§ 12 Abs. 1, lit. g)
 
 Änderung
 eingefügt
@@ -481,6 +479,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -492,6 +492,8 @@ AGS 2013/7-6
 AGS 2013/7-6
 AGS 2015/3-12
 AGS 2017/4-9
+AGS 2017/5-29
+AGS 2017/5-29
 
 153.113
 
@@ -503,6 +505,8 @@ Element
 § 11 Abs. 1, lit. a)
 § 11 Abs. 1, lit. b)
 § 12 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. f)
+§ 12 Abs. 1, lit. g)
 § 16a
 
 Beschluss
@@ -512,6 +516,8 @@ Beschluss
 10.04.2013
 10.04.2013
 10.04.2013
+17.05.2017
+17.05.2017
 15.03.2017
 
 Inkrafttreten
@@ -521,6 +527,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2017
+01.07.2017
 01.05.2017
 
 Änderung
@@ -530,6 +538,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -539,6 +549,8 @@ AGS 2013/7-6
 AGS 2013/7-6
 AGS 2013/7-6
 AGS 2013/7-6
+AGS 2017/5-29
+AGS 2017/5-29
 AGS 2017/4-9
 
 11
