@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/84897/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/84898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über das Grundbuch
-vom 7. Januar 2014 (Stand 1. März 2014)
+vom 7. Januar 2014 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -316,7 +316,7 @@ a) Gegenstände
 
 Auf Anmeldung der zuständigen Behörde werden im Grundbuch angemerkt:
 a) öffentlich-rechtliche Grundlasten;
-b) Nutzungsbeschränkungen, die bei Ausnahmebewilligungen als öffentlich-rechtliche Eigentumsbeschränkungen verfügt wurden;
+b) Nutzungsbeschränkungen, die bei Ausnahmebewilligungen als öffentlichrechtliche Eigentumsbeschränkungen verfügt wurden;
 c) Einbezug eines Grundstücks in eine Landumlegung;
 d) eingedeckte öffentliche Gewässer einschliesslich besondere Unterhaltspflichten;
 e) Grundwasserschutzzonen;
@@ -338,7 +338,7 @@ Anzeigen
 Das Grundbuchamt zeigt an:
 a) der Grundpfandgläubigerin oder dem Grundpfandgläubiger die Handänderungen unter Angabe, ob die Grundpfandschuld von der Erwerberin oder
 vom Erwerber übernommen wird;
-b) dem Amt für Umwelt und Energie den Übergang von verliehenen oder der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer eines Grundstücks
+b)* dem Amt für Wasser und Energie den Übergang von verliehenen oder der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer eines Grundstücks
 zustehenden Wasserrechten an öffentlichen Gewässern;
 c) der Leitung von Güterzusammenlegungen und Landumlegungen die während
 der Durchführung erfolgten Handänderungen und Änderungen von Dienstbarkeiten;
@@ -830,29 +830,39 @@ Art. 183 Abs. 3 EG-ZGB, sGS 911.1.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 22, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 2014–041
+2017-043
 
 Erlassdatum Vollzugsbeginn
 07.01.2014
 01.03.2014
+16.05.2017
+01.07.2017
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
 07.01.2014
 01.03.2014
+16.05.2017
+01.07.2017
 
 Bestimmung
 Erlass
+Art. 22, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
+geändert
 
 nGS-Fundstelle
 2014–041
+2017-043
 
 15
