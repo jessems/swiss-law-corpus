@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/56216/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/56219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10577"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 200
 Einführungsgesetz
 zum Schweizerischen Zivilgesetzbuch
 (EGZGB)
-vom 20. November 2000 (Stand 1. April 2017)
+vom 20. November 2000 (Stand 1. Juli 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 2000 1, *
@@ -127,7 +127,8 @@ b.
 Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB),
 c. * Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art.
 106 ZGB und Art. 9 PartG9,
-d. * Entscheid über die Adoption (Art. 268 Abs. 1 ZGB),
+d. * Verfahren für die Aufnahme von Kindern zur Adoption (Art. 264 ZGB und Art.
+316 Abs. 1bis ZGB) und Entscheid über die Adoption (Art. 268 Abs. 1 ZGB),
 e.
 Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht10 und Art. 16311 Zivilstandsverordnung12).
 1
@@ -790,6 +791,13 @@ Jede Kindes- und Erwachsenenschutzbehörde wird bei der Aufgabenerfüllung von e
 Die Kindes- und Erwachsenenschutzbehörde kann zur Aufgabenerfüllung, namentlich
 zur Sachverhaltsabklärung, weitere Personen beiziehen.
 
+§ 35a *
+
+Verwendung der AHV-Versichertennummer
+Die Kindes- und Erwachsenenschutzbehörde darf die AHV-Versichertennummer für
+die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden.
+1
+
 5.2.3 Beistand oder Beiständin *
 § 36 *
 
@@ -803,15 +811,15 @@ die vorgesehenen Aufgaben persönlich und fachlich geeignet ist und die dafür e
 Die Aufgaben des Beistands oder der Beiständin richten sich nach dem Bundesrecht
 und den Anordnungen der Kindes- und Erwachsenenschutzbehörde.
 
+14
+
+Nr. 200
+
 § 37 *
 
 Berufsbeistandschaft
 Die Gemeinden schaffen die Voraussetzungen für eine ausreichende Zahl von Berufsbeiständinnen und -beiständen.
 1
-
-14
-
-Nr. 200
 
 § 38 *
 
@@ -825,8 +833,7 @@ die Arbeitgeberin.
 
 2
 
-Können die Entschädigung und der Spesenersatz nicht aus dem Vermögen der betroffenen Person bezahlt werden, sind diese Kosten von der unterstützungspflichtigen
-Gemeinde zu tragen.
+Können die Entschädigung und der Spesenersatz nicht aus dem Vermögen der betroffenen Person bezahlt werden, sind diese Kosten vom unterstützungspflichtigen Gemeinwesen zu tragen. *
 3
 
 Der Regierungsrat regelt die Höhe der Entschädigung und den Spesenersatz.
@@ -984,112 +991,89 @@ Der Präsident oder die Präsidentin leitet das Verfahren. Die Verfahrensleitung
 § 49 *
 
 Einzelzuständigkeiten
-In Kindesschutzverfahren entscheidet ein Mitglied der Kindes- und Erwachsenenschutzbehörde über:
-a.
-Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder
-Trennungsgericht (Art. 134 Abs. 1 ZGB),
-b.
-Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge
-bei Einigkeit der Eltern oder Tod eines Elternteils (Art. 134 Abs. 3 und 287 ZGB),
-c.
-Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2b ZPO),
-d.
-Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB),
-e.
-Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption
-(Art. 265a Abs. 2 ZGB),
+In Kindes- oder Erwachsenenschutzverfahren entscheidet ein Mitglied der Kindes- und
+Erwachsenenschutzbehörde über: *
+a. * Festlegung der Mandatsentschädigung (Art. 404 Abs. 2 ZGB),
+b. * Aufnahme eines Inventars der zu verwaltenden Vermögenswerte und Aufnahme
+eines öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB),
+c. * Prüfung der Rechnung und des Berichts sowie deren Genehmigung oder Nichtgenehmigung (Art. 415 und 425 Abs. 2 ZGB),
+d. * Wechsel des Beistands oder der Beiständin beziehungsweise Wechsel des Vormunds oder der Vormundin (Art. 421 ff. ZGB),
+e. * Übertragung oder Übernahme einer bestehenden Massnahme (Art. 442 Abs. 5 und
+444 ZGB),
 1
 
 Nr. 200
-f.
+f. *
 
 17
 
-Übertragung der elterlichen Sorge an den anderen Elternteil auf gemeinsamen Antrag hin (Art. 298 Abs. 3 ZGB),
-g.
-Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag hin
-(Art. 298a Abs. 1 ZGB),
-h.
-Anordnung der Beistandschaft zur Vertretung der Kindesinteressen (Art. 306 Abs.
-2 ZGB),
-i.
-Anordnung der Beistandschaft zur Vaterschaftsabklärung und zur Regelung des
-Unterhaltes (Art. 309 Abs. 1 und 2, Art. 308 Abs. 2 ZGB),
-j.
-Entgegennahme des Kindsvermögensinventars nach Tod eines Elternteils (Art.
-318 Abs. 2 ZGB),
-k.
-Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und
-Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und 322 Abs. 2
-ZGB),
-l.
-Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB),
-m.
-Prüfung der Rechnung und des Berichts (Art. 415 ZGB),
-n.
-Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 Abs. 5 und 444 ZGB),
-o.
-Vollstreckungsverfügung (Art. 450g ZGB),
-p.
-Auskunftserteilung über das Bestehen einer Massnahme des Kindesschutzes
-(Art. 451 Abs. 2 ZGB),
-q.
-Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung
-erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB),
-r.
-Mitteilung an die zuständige Einwohnerkontrolle über die Zuteilung der elterlichen Sorge und die Bevormundung von Kindern,
-s.
-Mitteilung der Ernennung eines Beistandes oder einer Beiständin an das Betreibungsamt (Art. 68c des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 1889, SchKG16).
+Anordnung einer Vertretung für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde (Art. 314abis und 449a ZGB),
+g. * Entbindung der Berufsbeiständinnen und -beistände vom Amtsgeheimnis (Art.
+166 Abs. 1c der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008,
+ZPO; Art. 170 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober
+2007, StPO16),
+h. * Gewährung der unentgeltlichen Rechtspflege und Kostenerlass (§§ 204 und 205
+VRG).
+i. * …
+j. * …
+k. * …
+l. * …
+m. * …
+n. * …
+o. * …
+p. * …
+q. * …
+r. * …
+s. * …
 2
-In Erwachsenenschutzverfahren entscheidet ein Mitglied der Kindes- und Erwachsenenschutzbehörde über:
-a.
-Abklärung, ob ein Vorsorgeauftrag besteht, und Prüfung des Vorsorgeauftrags
-(Art. 363 Abs. 1 und 2 ZGB),
-b.
-Auslegung und Ergänzung des Vorsorgeauftrags (Art. 364 ZGB),
-c.
-Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
-d.
-Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB),
-e.
-Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381
-und 382 Abs. 3 ZGB),
-f.
-Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB),
-g.
-Prüfung der Rechnung und des Berichts (Art. 415 ZGB),
-h.
-Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 Abs. 5 und 444 ZGB),
-i.
-Mitteilung an das Zivilstandsamt über das Bestehen einer umfassenden Beistandschaft oder eines Vorsorgeauftrages (Art. 449c ZGB),
+In Kindesschutzverfahren entscheidet ein Mitglied der Kindes- und Erwachsenenschutzbehörde über: *
+a. * Neuregelung der elterlichen Sorge und der Obhut sowie Genehmigung eines Unterhaltsvertrages bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB),
+b. * Zustimmung zur Adoption des bevormundeten Kindes und Absehen von der Zustimmung zur Adoption (Art. 265 Abs. 3 und Art. 265d Abs. 1 ZGB),
+c. * Genehmigung von Unterhaltsverträgen (Art. 287 Abs. 1 und 2 ZGB),
+d. * Ernennung eines Vormunds oder einer Vormundin auf Anordnung des Gerichts
+(Art. 298 Abs. 3 ZGB),
+e. * Anordnung der Beistandschaft zur Vertretung der Kindesinteressen (Art. 306 Abs.
+2 ZGB),
+f. * geeignete Massnahmen zum Schutz des Kindes sowie Übertragung besonderer
+Befugnisse an den Beistand oder die Beiständin (Art. 307 Abs. 3 und 308 Abs. 2
+ZGB),
+g. * Massnahmen zum Schutz des Kindesvermögens (Art. 318 Abs. 3, 320 Abs. 2, 322
+Abs. 2, 324 und 325 ZGB),
+h. * Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung
+erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB),
+i. * Beistandschaft bei Adoption eines Kindes vor der Einreise sowie Vormundschaft
+bei Adoption eines Kindes nach der Einreise (Art. 17 und 18 des Bundesgesetzes
+zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des
+Kindes bei internationalen Adoptionen vom 22. Juni 2001, BG-HAÜ17),
 16
+17
 
-SR 281.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen
+SR 312.0
+SR 211.221.31
 
 18
 
 Nr. 200
 
-j.
-k.
-
-Vollstreckungsverfügung (Art. 450g ZGB),
-Auskunftserteilung über das Bestehen einer Massnahme des Erwachsenenschutzes
-(Art. 451 Abs. 2 ZGB),
-l.
-Mitteilung eingeschränkter oder entzogener Handlungsfähigkeit an die Schuldner
-(Art. 452 Abs. 2 ZGB),
-m.
-Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 ZGB),
-n.
-Mitteilung der Vermögensverwaltung durch einen Beistand oder eine Beiständin
-oder eine vorsorgebeauftragte Person an das Betreibungsamt (Art. 68d SchKG),
-o.
-Erhebung eines Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches, StGB17).
+Anrechnung der Erziehungsgutschriften (Art. 52fbis der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, AHVV18).
+k. * …
+l. * …
+m. * …
+n. * …
+o. * …
 3
+In Erwachsenenschutzverfahren entscheidet ein Mitglied der Kindes- und Erwachsenenschutzbehörde über: *
+a. * Gültigkeit und Wirksamkeit eines Vorsorgeauftrags, Eignung der beauftragten Person, Erteilung von Befugnissen, Auslegung und Ergänzung des Vorsorgeauftrags,
+Festlegung der Entschädigung der beauftragten Person (Art. 363, 364 und 366
+ZGB),
+b. * Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB),
+c. * Festlegung der Vertretungsbefugnis bei medizinischen Massnahmen und betreffend Betreuungsvertrag (Art. 381 und 382 Abs. 3 ZGB),
+d. * Erteilung der Postöffnungsbefugnis und Befugnis zum Betreten von Wohnräumen
+(Art. 391 Abs. 3 ZGB).
+4
 Ist vor der Kindes- und Erwachsenenschutzbehörde ein Verfahren hängig, kann diese
-auch über Geschäfte gemäss den Absätzen 1 und 2 entscheiden.
+auch über Geschäfte gemäss den Absätzen 1–3 entscheiden. *
+j. *
 
 § 50 *
 
@@ -1116,8 +1100,16 @@ Sie stellt der Gemeinde Entscheide über die Anordnung und die Aufhebung von Mas
 § 52 *
 1
 
+18
+
 Ausschluss der Öffentlichkeit
 Die Verfahren im Kindes- und Erwachsenenschutz sind nicht öffentlich.
+
+SR 831.101
+
+Nr. 200
+
+19
 
 5.2.7 Rechtsschutz *
 § 53 *
@@ -1126,14 +1118,6 @@ Entscheide der Kindes- und Erwachsenenschutzbehörde
 Entscheide der Kindes- und Erwachsenenschutzbehörde können mit Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) beim Kantonsgericht angefochten werden. Dem
 Kantonsgericht steht auch die Ermessenskontrolle zu.
 1
-
-17
-
-SR 311.0
-
-Nr. 200
-
-19
 
 § 54 *
 
@@ -1172,7 +1156,15 @@ Der Regierungsrat bezeichnet das zuständige Departement oder die zuständige Di
 2
 
 Dieses oder diese nimmt auch die Aufgaben als zentrale Behörde des Kantons gemäss
-dem Bundesgesetz über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 200718 wahr.
+dem Bundesgesetz über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 200719 wahr.
+
+19
+
+SR 211.222.32
+
+20
+
+Nr. 200
 
 5.2.9 Weitere Bestimmungen *
 § 56 *
@@ -1182,14 +1174,6 @@ Für bevormundete Kinder (Art. 25 Abs. 2 ZGB) und für Volljährige unter umfass
 Beistandschaft (Art. 26 ZGB) gilt als Sitz der Kindes- und Erwachsenenschutzbehörde
 die Gemeinde, in welcher sie ihren Lebensmittelpunkt haben.
 1
-
-18
-
-SR 211.222.32
-
-20
-
-Nr. 200
 
 § 57 *
 
@@ -1204,6 +1188,34 @@ und der Verwandten.
 
 Die Kosten für Massnahmen des Kindesschutzes sind in erster Linie von den Eltern
 und in zweiter Linie vom unterstützungspflichtigen Gemeinwesen zu tragen.
+3
+
+Ist streitig, welches Gemeinwesen unterstützungspflichtig ist, hat dasjenige Gemeinwesen, bei dem das Gesuch um Kostengutsprache zuerst gestellt wurde, bis zur Klärung der
+Zuständigkeit für die Kosten der Massnahme als Vorleistung aufzukommen. Solche Vorleistungen sind vom tatsächlich zuständigen Gemeinwesen zurückzuerstatten. *
+
+§ 57a *
+
+Unterstützungspflicht bei Eintritt in eine Betreuungs- oder Pflegeeinrichtung
+1
+Der Eintritt in eine Betreuungs- oder Pflegeeinrichtung begründet keine neue Zuständigkeit hinsichtlich der Unterstützungspflicht, insbesondere betreffend amtliche Kosten
+der Kindes- und Erwachsenenschutzbehörde sowie betreffend Entschädigung und Spesenersatz des Beistands oder der Beiständin.
+
+§ 57b *
+
+Entschädigung für ärztliche Unterbringungsentscheide nach einer Zurückbehaltung
+1
+Ordnet ein Arzt oder eine Ärztin eine fürsorgerische Unterbringung im Anschluss an
+eine Zurückbehaltung durch die ärztliche Leitung einer Einrichtung an (§ 41 Abs. 1b
+und 1c), entschädigt die zuständige Kindes- und Erwachsenenschutzbehörde den Arzt
+oder die Ärztin dafür.
+2
+
+Die Forderung des Arztes oder der Ärztin geht auf die Trägerschaft der Kindes- und Erwachsenenschutzbehörde über. Der Arzt oder die Ärztin ist im Zusammenhang mit dem
+Forderungsübergang vom Amts- und Berufsgeheimnis entbunden.
+
+Nr. 200
+
+21
 
 § 58 *
 
@@ -1219,7 +1231,7 @@ Haftet der Kanton für eine Schadenverursachung durch Angestellte eines andern
 Gemeinwesens, ersetzt ihm dieses die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Verfahrenskosten.
 3
 
-Im Übrigen gilt für den Rückgriff auf Organisationen und Personen das kantonale Haftungsgesetz vom 13. September 198819.
+Im Übrigen gilt für den Rückgriff auf Organisationen und Personen das kantonale Haftungsgesetz vom 13. September 198820.
 
 § 59 *
 
@@ -1247,15 +1259,8 @@ Gemeinden erheben den Bedarf und bestimmen die Art der Angebote. Sie können mit
 Privaten und anderen Gemeinwesen zusammenarbeiten. Sie regeln die Kostenbeteiligung der Eltern unter Berücksichtigung sozialer Aspekte. *
 
 § 61 *
-19
-
-SRL Nr. 23
 
 …
-
-Nr. 200
-
-21
 
 § 62 *
 
@@ -1268,6 +1273,14 @@ Nr. 200
 § 64 *
 
 …
+
+20
+
+SRL Nr. 23
+
+22
+
+Nr. 200
 
 § 65 *
 
@@ -1310,10 +1323,6 @@ eine Aufstellung über die Vermögenswerte und die Schulden der Erblasserin oder
 Erblassers enthalten.
 1
 
-22
-
-Nr. 200
-
 2
 
 Wer über die Vermögensverhältnisse der Erblasserin oder des Erblassers Angaben machen kann, ist zur wahrheitsgetreuen Auskunftserteilung verpflichtet. § 71 Absatz 3
@@ -1324,6 +1333,10 @@ VRG ist anwendbar.
 Siegelung der Erbschaft
 Die Teilungsbehörde ordnet die Siegelung der Erbschaft an, wenn sie dies als notwendig erachtet oder wenn eine erbberechtigte Person sie verlangt.
 1
+
+Nr. 200
+
+23
 
 6.3 Öffentliches Inventar
 § 74
@@ -1365,13 +1378,7 @@ Fällt die Erbschaft an das Gemeinwesen, finden die Bestimmungen über das öffe
 Die Teilungsbehörde hat zusätzlich zu den in Artikel 609 Absatz 1 ZGB erwähnten Fällen bei der Erbteilung mitzuwirken, wenn
 a.
 eine erbberechtigte Person es verlangt,
-
-Nr. 200
-b. *
-
-23
-
-Minderjährige, Personen unter umfassender Beistandschaft oder Personen mit unbekanntem Aufenthalt erbberechtigt sind.
+b. * Minderjährige, Personen unter umfassender Beistandschaft oder Personen mit unbekanntem Aufenthalt erbberechtigt sind.
 
 6.5 … *
 § 78 *
@@ -1382,6 +1389,10 @@ Minderjährige, Personen unter umfassender Beistandschaft oder Personen mit unbe
 
 …
 
+24
+
+Nr. 200
+
 § 80 *
 
 …
@@ -1391,7 +1402,7 @@ Minderjährige, Personen unter umfassender Beistandschaft oder Personen mit unbe
 1
 
 Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schatzungen werden nach den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni
-196120 durchgeführt.
+196121 durchgeführt.
 
 6.7 Aufsicht
 § 82
@@ -1414,14 +1425,6 @@ Zu den Aufgaben der Aufsichtsbehörde gehört insbesondere die Beurteilung von B
 
 Beschwerdeentscheide der Teilungsbehörde sind beim Justiz- und Sicherheitsdepartement anfechtbar. Dessen Entscheid ist endgültig. *
 
-20
-
-SRL Nr. 626
-
-24
-
-Nr. 200
-
 6.8 Rechtsschutz
 § 83 *
 1
@@ -1431,6 +1434,14 @@ Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an das Justi
 
 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Kantonsgericht zulässig. Dem Kantonsgericht
 steht auch die Ermessenskontrolle zu.
+
+21
+
+SRL Nr. 626
+
+Nr. 200
+
+25
 
 7 Sachenrecht
 7.1 Allgemeines
@@ -1472,13 +1483,7 @@ a.
 3 m für hoch- und 2 m für niederstämmige Obstbäume,
 b.
 6 m für Nuss-, Kastanien- und alle übrigen hochstämmigen Bäume,
-
-Nr. 200
-
-25
-
 c.
-
 0,5 m für Zwergbäume, Sträucher, Grünhecken und Reben sowie jegliche Pflanzungen gegenüber Wald.
 3
 Wachsen Zwergbäume, Sträucher, Grünhecken und Reben höher als 1 m, hat der
@@ -1491,6 +1496,10 @@ von der Nachbarin oder vom Nachbarn während zehn Jahren geduldet, gelten sie al
 5
 
 Vorbehalten bleiben anders lautende Bestimmungen des öffentlichen Rechts.
+
+26
+
+Nr. 200
 
 § 87
 
@@ -1530,10 +1539,6 @@ Grünhecke und dergleichen) notwendig macht, hat diese zu erstellen und zu unter
 
 Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer die Einfriedungen längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
 
-26
-
-Nr. 200
-
 7.3 Grund- und Fahrnispfandrecht *
 § 90 *
 
@@ -1545,6 +1550,10 @@ privaten Grundpfandrechten vor.
 2
 
 Sie stehen untereinander im gleichen Rang.
+
+Nr. 200
+
+27
 
 7.4 … *
 § 91
@@ -1583,10 +1592,6 @@ Die nicht im Privateigentum stehenden und die dem öffentlichen Gebrauch dienend
 Grundstücke sind wie die Grundstücke nach Artikel 943 ZGB in das Grundbuch aufzunehmen.
 1
 
-Nr. 200
-
-27
-
 2
 
 Die öffentlich-rechtlichen Beschränkungen des Grundeigentums bestehen unter Vorbehalt von Artikel 962 ZGB ohne Eintragung im Grundbuch.
@@ -1602,6 +1607,10 @@ Die Grundbuchführung mittels Informatik und der elektronische Geschäftsverkehr
 nach Massgabe des Bundesrechts zugelassen. Das Kantonsgericht regelt das Nähere
 durch Verordnung.
 1
+
+28
+
+Nr. 200
 
 2
 
@@ -1654,11 +1663,6 @@ den Behörden auf Verlangen Auskunft zu erteilen.
 
 Die Kosten der Bereinigung trägt der Kanton. In besonderen Fällen können die Kosten
 den Grundeigentümerinnen und -eigentümern überbunden werden.
-
-28
-
-Nr. 200
-
 4
 
 Das Kantonsgericht regelt das Nähere durch Verordnung. Es kann die Bereinigung weiter erleichtern oder vom Bundesrecht abweichende Vorschriften erlassen.
@@ -1669,6 +1673,10 @@ Das Kantonsgericht regelt das Nähere durch Verordnung. Es kann die Bereinigung 
 Grundbuchkreise
 Zur Führung des Grundbuchs wird das Kantonsgebiet in zwei Grundbuchkreise eingeteilt.
 1
+
+Nr. 200
+
+29
 
 2
 
@@ -1709,19 +1717,22 @@ die Abgabe berechnet sich nach dem Katasterwert, wenn die Vertragssumme niedrige
 b.
 für die Eintragung von Grundpfandrechten oder die Erhöhung der Pfandsumme
 2 Promille der entsprechenden Pfandsumme,
-1
-
-Nr. 200
-
-29
-
 c.
-
 für die Umwandlung einer Pfandart in eine andere, bei der Auswechslung der
 Pfandforderung und bei der Pfandrechtserneuerung 0,25 Promille der Pfandsumme.
 2
-Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag, durch Vermögensvertrag gemäss Partnerschaftsgesetz vom 18. Juni 200421 oder durch Veräusserung an den Ehegatten, an den eingetragenen Partner oder die eingetragene Partnerin oder an Verwandte in
+Wird Eigentum zu Lebzeiten durch Ehe- oder Erbvertrag, durch Vermögensvertrag gemäss Partnerschaftsgesetz vom 18. Juni 200422 oder durch Veräusserung an den Ehegatten, an den eingetragenen Partner oder die eingetragene Partnerin oder an Verwandte in
 auf- oder absteigender Linie übertragen, beträgt die Abgabe die Hälfte des Ansatzes gemäss Absatz 1. Wechselt das Eigentum infolge Erbgangs, beträgt die Abgabe ein Promille des Katasterwertes, höchstens aber 5000 Franken.
+1
+
+22
+
+SR 211.231
+
+30
+
+Nr. 200
+
 3
 
 Für die Eintragung einer Wasserrechtskonzession oder eines Bergwerks beträgt die Abgabe 100 bis 10 000 Franken.
@@ -1748,15 +1759,7 @@ Das Kantonsgericht entscheidet bei Beschwerden, welche die Grundbuchabgaben
 betreffen, in Einzelrichterbesetzung, wenn der Streitwert weniger als 10 000 Franken beträgt.
 3
 
-21
-
 Für das Verfahren vor Kantonsgericht gelten sinngemäss die Bestimmungen des VRG.
-
-SR 211.231
-
-30
-
-Nr. 200
 
 8 Obligationenrecht
 8.1 Amtliches Formular bei Abschluss eines Mietvertrags
@@ -1765,19 +1768,23 @@ Nr. 200
 
 Im Fall von Wohnungsmangel kann der Regierungsrat für den Abschluss neuer Mietverträge im ganzen Kantonsgebiet oder Teilen davon die Verwendung des Formulars gemäss Artikel 269d OR obligatorisch erklären.
 
+Nr. 200
+
+31
+
 8.2 Handelsregister
 § 95
 
 Aufsicht
 
-Das Justiz- und Sicherheitsdepartement 22 ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
+Das Justiz- und Sicherheitsdepartement 23 ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
 1
 
 § 96 *
 
 Rechtsschutz
 
-Entscheide der Dienststelle Handelsregister und Staatsarchiv 23 und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim
+Entscheide der Dienststelle Handelsregister und Staatsarchiv 24 und der Aufsichtsbehörde können innert 30 Tagen mit Verwaltungsgerichtsbeschwerde (§ 156 ff. VRG) beim
 Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessenskontrolle zu. *
 1
 
@@ -1785,28 +1792,9 @@ Kantonsgericht angefochten werden. Dem Kantonsgericht steht auch die Ermessensko
 
 Ordnungsbussen
 
-Die Dienststelle Handelsregister und Staatsarchiv 24 ist befugt, Ordnungsbussen gemäss
+Die Dienststelle Handelsregister und Staatsarchiv 25 ist befugt, Ordnungsbussen gemäss
 Artikel 943 OR zu verfügen. *
 1
-
-22
-
-23
-
-24
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
-Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
-«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
-Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
-Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
-«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
-Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
-
-Nr. 200
-
-31
 
 9 Verordnungen des Regierungsrates
 § 98
@@ -1829,10 +1817,31 @@ Pflegeverhältnisse,
 e. * …
 f. * das Kindes- und Erwachsenenschutzrecht, namentlich die Aufsicht, die Aufnahme
 des Inventars, die Rechnungsführung, die Rechnungsablage und die Berichterstattung,
-g. * …
+23
+
+24
+
+25
+
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
+«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
+Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+Gestützt auf § 23 Absatz 2 des Publikationsgesetzes vom 20. März 1984 wurde die Bezeichnung
+«Dienststelle Gemeinden, Handelsregister und Staatsarchiv» durch «Dienststelle Handelsregister und
+Staatsarchiv» ersetzt. Die Änderung trat am 1. April 2017 in Kraft.
+
+32
+
+Nr. 200
+
+g. *
 h.
-das Verfahren in Erbschaftsfällen,
 i.
+
+…
+das Verfahren in Erbschaftsfällen,
 das Verfahren bei freiwilligen öffentlichen Versteigerungen.
 
 10 Schlussbestimmungen
@@ -1842,73 +1851,43 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
 Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom
-10. Dezember 1907 im Kanton Luzern vom 21. März 1911 25,
+10. Dezember 1907 im Kanton Luzern vom 21. März 1911 26,
 b.
-Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 26,
+Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 27,
 c.
 Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom
-30. März 1911/18. Dezember 1936, vom 29. November 193727,
+30. März 1911/18. Dezember 1936, vom 29. November 193728,
 d.
-Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 28.
+Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 29.
 1
-
-25
-26
-27
-28
-
-G IX 186 (SRL Nr. 200)
-G XII 216 (SRL Nr. 220)
-G XII 142 (SRL Nr. 250)
-G XVIII 174 (SRL Nr. 859)
-
-32
-
-Nr. 200
 
 § 100
 
 Änderung von Erlassen
 
-Folgende Erlasse werden gemäss Anhang29 geändert:
+Folgende Erlasse werden gemäss Anhang30 geändert:
 a.
-Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 199530,
+Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 199531,
 b.
-Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197231,
+Gesetz über die Verwaltungsrechtspflege vom 3. Juli 197232,
 c.
-Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 198132,
+Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 198133,
 d.
-Dekret über die Grundbuchvermessung vom 18. Februar 193033,
+Dekret über die Grundbuchvermessung vom 18. Februar 193034,
 e.
-Gesetz über die Gerichtsorganisation vom 28. Januar 191334,
+Gesetz über die Gerichtsorganisation vom 28. Januar 191335,
 f.
-Gesetz über die Zivilprozessordnung vom 27. Juni 199435,
+Gesetz über die Zivilprozessordnung vom 27. Juni 199436,
 g.
-Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 36,
-h.
-Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 37,
-i.
-Gesetz betreffend das Berg-Regal vom 6. März 1918 38,
-k.
-Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März
-199839,
-l.
-Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 199740,
-m.
-Planungs- und Baugesetz vom 7. März 198941,
-n.
-Gesetz über den Feuerschutz vom 5. November 195742,
-o.
-Gebäudeversicherungsgesetz vom 29. Juni 197643,
-p.
-Strassengesetz vom 21. März 199544,
-q.
-Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 197945,
+Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 37,
 1
 
+26
+27
+28
 29
-
 30
+
 31
 32
 33
@@ -1916,15 +1895,11 @@ Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 
 35
 36
 37
-38
-39
-40
-41
-42
-43
-44
-45
 
+G IX 186 (SRL Nr. 200)
+G XII 216 (SRL Nr. 220)
+G XII 142 (SRL Nr. 250)
+G XVIII 174 (SRL Nr. 859)
 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil
 dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
 SRL Nr. 20
@@ -1934,29 +1909,38 @@ SRL Nr. 240
 SRL Nr. 260
 SRL Nr. 260a
 SRL Nr. 595
-SRL Nr. 630
-SRL Nr. 670
-SRL Nr. 700
-SRL Nr. 702
-SRL Nr. 735
-SRL Nr. 740
-SRL Nr. 750
-SRL Nr. 755
-SRL Nr. 760
 
 Nr. 200
-
-33
-
-Gesetz über die Nutzung des Grundwassers vom 14. September 1965 46,
-Wasserversorgungsgesetz vom 20. September 197147,
-Kantonales Landwirtschaftsgesetz vom 12. September 199548,
-Kantonales Waldgesetz vom 1. Februar 199949.
-
+h.
+i.
+k.
+l.
+m.
+n.
+o.
+p.
+q.
 r.
 s.
 t.
 u.
+
+33
+
+Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 38,
+Gesetz betreffend das Berg-Regal vom 6. März 1918 39,
+Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März
+199840,
+Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 199741,
+Planungs- und Baugesetz vom 7. März 198942,
+Gesetz über den Feuerschutz vom 5. November 195743,
+Gebäudeversicherungsgesetz vom 29. Juni 197644,
+Strassengesetz vom 21. März 199545,
+Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 197946,
+Gesetz über die Nutzung des Grundwassers vom 14. September 1965 47,
+Wasserversorgungsgesetz vom 20. September 197148,
+Kantonales Landwirtschaftsgesetz vom 12. September 199549,
+Kantonales Waldgesetz vom 1. Februar 199950.
 
 § 101
 
@@ -1970,14 +1954,48 @@ anerkannt, sofern der Regierungsrat ihre Statuten genehmigt hat.
 
 Naturschutzverordnungen
 
-Die in Anwendung von § 99 des EGZGB50 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
+Die in Anwendung von § 99 des EGZGB51 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
 1
+
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+
+SRL Nr. 630
+SRL Nr. 670
+SRL Nr. 700
+SRL Nr. 702
+SRL Nr. 735
+SRL Nr. 740
+SRL Nr. 750
+SRL Nr. 755
+SRL Nr. 760
+SRL Nr. 769
+SRL Nr. 770
+SRL Nr. 902
+SRL Nr. 945
+G IX 186 (SRL Nr. 200)
+
+34
+
+Nr. 200
 
 § 103
 
 Handänderungs- und Hypothekarwesen
 
-Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 51 bleibt
+Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 52 bleibt
 insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale
 Recht vorbehält.
 1
@@ -2008,25 +2026,8 @@ Bei der Löschung von Gülten und gültähnlichen Titeln des luzernischen Rechts
 …*
 
 § 107 *
-46
-47
-48
-49
-50
-51
 
 …
-
-SRL Nr. 769
-SRL Nr. 770
-SRL Nr. 902
-SRL Nr. 945
-G IX 186 (SRL Nr. 200)
-SRL Nr. 215
-
-34
-
-Nr. 200
 
 § 108
 1
@@ -2046,23 +2047,30 @@ Vollzug
 Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht erlassen sind, gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
 1
 
+52
+
+SRL Nr. 215
+
+Nr. 200
+
 § 111
 
+35
 Inkrafttreten
 
-Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund 52 am 1. Januar 2002
-in Kraft. Es unterliegt dem fakultativen Referendum 53.
+Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund 53 am 1. Januar 2002
+in Kraft. Es unterliegt dem fakultativen Referendum 54.
 1
 
-52
 53
+54
 
 Vom Bund genehmigt am 22. Januar 2001.
 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166).
 
-Nr. 200
+36
 
-35
+Nr. 200
 
 Änderungstabelle - nach Paragraf
 Element
@@ -2070,6 +2078,7 @@ Erlass
 Ingress
 §2
 § 5 Abs. 1, c.
+§ 5 Abs. 1, d.
 § 5 Abs. 1, d.
 §6
 § 6 Abs. 1
@@ -2112,10 +2121,12 @@ Titel 5.2.2
 § 33
 § 34
 § 35
+§ 35a
 Titel 5.2.3
 § 36
 § 37
 § 38
+§ 38 Abs. 2
 § 39
 Titel 5.2.4
 § 40
@@ -2123,9 +2134,6 @@ Titel 5.2.5
 § 41
 § 42
 § 43
-§ 44
-§ 45
-Titel 5.2.6
 
 Beschlussdatum
 20.11.2000
@@ -2133,6 +2141,7 @@ Beschlussdatum
 10.05.2010
 11.09.2006
 17.06.2013
+12.12.2016
 24.01.2005
 24.01.2005
 17.06.2013
@@ -2174,13 +2183,12 @@ Beschlussdatum
 13.12.2011
 13.12.2011
 13.12.2011
+12.12.2016
 13.12.2011
 13.12.2011
 13.12.2011
 13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
+12.12.2016
 13.12.2011
 13.12.2011
 13.12.2011
@@ -2195,6 +2203,7 @@ Inkrafttreten
 01.01.2011
 01.01.2007
 01.07.2014
+01.07.2017
 01.01.2006
 01.01.2006
 01.07.2014
@@ -2236,13 +2245,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2017
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.07.2017
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2253,6 +2261,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -2299,12 +2308,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
 eingefügt
 geändert
 geändert
@@ -2312,6 +2315,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 Fundstelle G
 K 2000 2916 | G 2001 1
@@ -2319,6 +2327,7 @@ G 2008 256
 G 2010 129
 G 2006 316
 G 2014 41
+G 2017-017
 G 2005 390
 G 2005 390
 G 2014 41
@@ -2360,13 +2369,12 @@ G 2012 45
 G 2012 45
 G 2012 45
 G 2012 45
+G 2017-017
 G 2012 45
 G 2012 45
 G 2012 45
 G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
+G 2017-017
 G 2012 45
 G 2012 45
 G 2012 45
@@ -2375,12 +2383,57 @@ G 2012 45
 G 2012 45
 G 2012 45
 
-36
+Nr. 200
 Element
+§ 44
+§ 45
+Titel 5.2.6
 § 46
 § 47
 § 48
 § 49
+§ 49 Abs. 1
+§ 49 Abs. 1, a.
+§ 49 Abs. 1, b.
+§ 49 Abs. 1, c.
+§ 49 Abs. 1, d.
+§ 49 Abs. 1, e.
+§ 49 Abs. 1, f.
+§ 49 Abs. 1, g.
+§ 49 Abs. 1, h.
+§ 49 Abs. 1, i.
+§ 49 Abs. 1, j.
+§ 49 Abs. 1, k.
+§ 49 Abs. 1, l.
+§ 49 Abs. 1, m.
+§ 49 Abs. 1, n.
+§ 49 Abs. 1, o.
+§ 49 Abs. 1, p.
+§ 49 Abs. 1, q.
+§ 49 Abs. 1, r.
+§ 49 Abs. 1, s.
+§ 49 Abs. 2
+§ 49 Abs. 2, a.
+§ 49 Abs. 2, b.
+§ 49 Abs. 2, c.
+§ 49 Abs. 2, d.
+§ 49 Abs. 2, e.
+§ 49 Abs. 2, f.
+§ 49 Abs. 2, g.
+§ 49 Abs. 2, h.
+§ 49 Abs. 2, i.
+§ 49 Abs. 2, j.
+§ 49 Abs. 2, k.
+§ 49 Abs. 2, l.
+§ 49 Abs. 2, m.
+§ 49 Abs. 2, n.
+§ 49 Abs. 2, o.
+§ 49 Abs. 3
+§ 49 Abs. 3, a.
+§ 49 Abs. 3, b.
+§ 49 Abs. 3, c.
+§ 49 Abs. 3, d.
+§ 49 Abs. 4
 § 50
 § 51
 § 52
@@ -2392,8 +2445,283 @@ Titel 5.2.8
 Titel 5.2.9
 § 56
 § 57
+§ 57 Abs. 3
+§ 57a
+§ 57b
 § 58
 § 59
+
+37
+Beschlussdatum
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+12.12.2016
+12.12.2016
+12.12.2016
+13.12.2011
+13.12.2011
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+
+Fundstelle G
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2012 45
+G 2017-017
+G 2017-017
+G 2017-017
+G 2012 45
+G 2012 45
+
+38
+Element
 § 60
 § 60
 § 60 Abs. 2
@@ -2442,26 +2770,13 @@ Titel 7.5.4
 § 98 Abs. 2, e.
 § 98 Abs. 2, f.
 § 98 Abs. 2, g.
+§ 103 Abs. 2
+§ 104
+§ 106 Abs. 2
+§ 107
 
 Nr. 200
 Beschlussdatum
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
-13.12.2011
 13.12.2011
 16.03.2015
 16.03.2015
@@ -2510,25 +2825,12 @@ Beschlussdatum
 13.12.2011
 13.12.2011
 13.12.2011
+19.05.2015
+19.05.2015
+19.05.2015
+19.05.2015
 
 Inkrafttreten
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2016
 01.01.2016
@@ -2577,26 +2879,13 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
 
 Änderung
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 Titel geändert
 eingefügt
 eingefügt
@@ -2643,26 +2932,13 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 
 Fundstelle G
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
-G 2012 45
 G 2012 45
 G 2015 253
 G 2015 253
@@ -2711,42 +2987,14 @@ G 2017-049
 G 2012 45
 G 2012 45
 G 2012 45
+G 2015 192
+G 2015 192
+G 2015 192
+G 2015 192
 
 Nr. 200
-Element
-§ 103 Abs. 2
-§ 104
-§ 106 Abs. 2
-§ 107
 
-37
-Beschlussdatum
-19.05.2015
-19.05.2015
-19.05.2015
-19.05.2015
-
-Inkrafttreten
-01.06.2015
-01.06.2015
-01.06.2015
-01.06.2015
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Fundstelle G
-G 2015 192
-G 2015 192
-G 2015 192
-G 2015 192
-
-38
-
-Nr. 200
+39
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -3059,7 +3307,7 @@ G 2012 45
 G 2012 45
 G 2012 45
 
-Nr. 200
+40
 Beschlussdatum
 13.12.2011
 13.12.2011
@@ -3127,7 +3375,7 @@ Beschlussdatum
 19.05.2015
 19.05.2015
 
-39
+Nr. 200
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3396,22 +3644,166 @@ G 2015 192
 G 2015 192
 G 2015 192
 
-40
+Nr. 200
 Beschlussdatum
 19.05.2015
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
+12.12.2016
 14.03.2017
 14.03.2017
 14.03.2017
 
-Nr. 200
+41
 Inkrafttreten
 01.06.2015
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 01.04.2017
 01.04.2017
 01.04.2017
 
 Element
 § 107
+§ 5 Abs. 1, d.
+§ 35a
+§ 38 Abs. 2
+§ 49 Abs. 1
+§ 49 Abs. 1, a.
+§ 49 Abs. 1, b.
+§ 49 Abs. 1, c.
+§ 49 Abs. 1, d.
+§ 49 Abs. 1, e.
+§ 49 Abs. 1, f.
+§ 49 Abs. 1, g.
+§ 49 Abs. 1, h.
+§ 49 Abs. 1, i.
+§ 49 Abs. 1, j.
+§ 49 Abs. 1, k.
+§ 49 Abs. 1, l.
+§ 49 Abs. 1, m.
+§ 49 Abs. 1, n.
+§ 49 Abs. 1, o.
+§ 49 Abs. 1, p.
+§ 49 Abs. 1, q.
+§ 49 Abs. 1, r.
+§ 49 Abs. 1, s.
+§ 49 Abs. 2
+§ 49 Abs. 2, a.
+§ 49 Abs. 2, b.
+§ 49 Abs. 2, c.
+§ 49 Abs. 2, d.
+§ 49 Abs. 2, e.
+§ 49 Abs. 2, f.
+§ 49 Abs. 2, g.
+§ 49 Abs. 2, h.
+§ 49 Abs. 2, i.
+§ 49 Abs. 2, j.
+§ 49 Abs. 2, k.
+§ 49 Abs. 2, l.
+§ 49 Abs. 2, m.
+§ 49 Abs. 2, n.
+§ 49 Abs. 2, o.
+§ 49 Abs. 3
+§ 49 Abs. 3, a.
+§ 49 Abs. 3, b.
+§ 49 Abs. 3, c.
+§ 49 Abs. 3, d.
+§ 49 Abs. 4
+§ 57 Abs. 3
+§ 57a
+§ 57b
 § 29 Abs. 1
 § 96 Abs. 1
 § 97 Abs. 1
@@ -3419,11 +3811,107 @@ Element
 Änderung
 aufgehoben
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 
 Fundstelle G
 G 2015 192
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
+G 2017-017
 G 2017-049
 G 2017-049
 G 2017-049
