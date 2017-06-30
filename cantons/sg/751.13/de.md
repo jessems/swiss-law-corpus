@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.13"
 title: "Verordnung über den Materialbezug aus öffentlichen Gewässern"
 lang: "de"
-version: "1996-03-01"
-source: "https://www.lexfind.ch/tolv/70485/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/185371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13946"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Materialbezug aus öffentlichen Gewässern
-vom 12. Dezember 1960 (Stand 15. Januar 1996)
+vom 12. Dezember 1960 (Stand 1. Juli 2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -28,7 +28,7 @@ Bewilligungspflicht
 
 Der Bezug von Kies, Steinen, Sand, Schlamm, Letten und anderem Material aus
 öffentlichen Gewässern3 und aus dem staatlichen Strandboden an den Seen 4 bedarf
-einer Bewilligung. 5
+einer Bewilligung.5
 1
 
 Art. 2*
@@ -42,8 +42,7 @@ Das Rheinunternehmen bewilligt den Materialbezug an den Binnenkanälen und
 am alten Rheinlauf für Bezüge bis 500 Kubikmeter.
 2
 
-Die Tiefbau- und Strassenverwaltung bewilligt den Materialbezug in den übrigen
-Fällen.
+Das Amt für Wasser und Energie bewilligt den Materialbezug in den übrigen Fällen.*
 3
 
 Art. 3
@@ -60,7 +59,6 @@ oder für den Strandboden keine Schäden oder Gefahren entstehen. 6
 3
 4
 5
-6
 
 sGS 751.1.
 nGS 1, 435; nGS 11–104. In Vollzug ab 1 . Januar 1961.
@@ -68,7 +66,6 @@ Vgl. Art. 2 GNG, sGS 751.1.
 Vgl. Art. 3 GNG, sGS 751.1.
 Art. 9 Ziff. 1 GNG, sGS 751.1; vgl. auch Art. 49 FV, sGS 854.11; über den Bezug von Schilf
 und Binsen aus öffentlichen Gewässern siehe Art. 9 NSV, sGS 671.1.
-Vgl. auch BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991, SR
 
 nGS 1, 435
 
@@ -130,6 +127,7 @@ Die Bewilligungsbehörde kann die Bewilligung jederzeit widerrufen, wenn wichtig
 Der Widerruf begründet keine Entschädigungspflicht.
 
 Art. 8*
+6
 
 7
 
@@ -137,7 +135,8 @@ Art. 8*
 
 …
 
-814.20; Allgemeine Gewässerschutzverordnung, SR 814.201 (aufgehoben), nunmehr eidg
+Vgl. auch BG über den Schutz der Gewässer (Gewässerschutzgesetz) vom 24. Januar 1991,
+SR 814.20; Allgemeine Gewässerschutzverordnung, SR 814.201 (aufgehoben), nunmehr eidg
 Gewässerschutzverordnung vom 28. Oktober 1998, SR 814.201; EG zum eidgenössischen
 Gewässerschutzgesetz, sGS 752.1; VV dazu, sGS 752.11.
 Art. 28 VRP, sGS 951.1.
@@ -152,7 +151,7 @@ Art. 10
 Vorbehalt internationalen Rechtes
 
 Für den Materialbezug aus dem Rhein von der Illmündung bis zum Bodensee
-bleiben die Bestimmungen der Staatsverträge8 und die Beschlüsse der Gemeinsamen Rheinkommission9 vorbehalten.
+bleiben die Bestimmungen der Staatsverträge 8 und die Beschlüsse der Gemeinsamen Rheinkommission 9 vorbehalten.
 1
 
 Art. 11
@@ -188,30 +187,35 @@ bGS 3, 546.
 Bestimmung
 Erlass
 Art. 2
+Art. 2, Abs. 3
 Art. 8
 Art. 9
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 aufgehoben
 aufgehoben
 
 nGS-Fundstelle
 1, 435
 31–31
+2017-043
 3, 339
 31–31
 
 Erlassdatum
 12.12.1960
 15.01.1996
+16.05.2017
 08.06.1965
 15.01.1996
 
 Vollzugsbeginn
 01.01.1961
 keine Angabe
+01.07.2017
 keine Angabe
 keine Angabe
 
@@ -220,12 +224,14 @@ Grunderlass
 aufgehoben
 geändert
 aufgehoben
+geändert
 
 nGS-Fundstelle
 1, 435
 3, 339
 31–31
 31–31
+2017-043
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -233,6 +239,7 @@ Erlassdatum
 08.06.1965
 15.01.1996
 15.01.1996
+16.05.2017
 
 4
 
@@ -241,9 +248,11 @@ Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+01.07.2017
 
 Bestimmung
 Erlass
 Art. 8
 Art. 2
 Art. 9
+Art. 2, Abs. 3
