@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.720"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.720/versions/4231/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.720/versions/4378/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4658"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den E
 
 (KBV)
 
-Vom 18. Dezember 2007 (Stand 1. Januar 2017)
+Vom 18. Dezember 2007 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -109,11 +109,13 @@ beschliesst:
 
 ###### § 13a \* Kosten für Pflege in einem Heim durch Anbieter mit einer kantonalen Spitexbewilligung
 
-<sup>1</sup> Kosten für Pflege in einem anerkannten Heim werden vergütet, wenn die Pflege nicht Aufgabe des Heimes ist und wenn sie infolge Alter, Invalidität, Unfall oder Krankheit notwendig ist.
+<sup>1</sup> Kosten für Pflege in einer anerkannten Institution gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006 werden vergütet, wenn die Pflegeleistungen durch eine Organisation oder eine Fachperson mit einer kantonalen Spitexbewilligung erbracht werden, die Kosten aus der Behindertenhilfe ausgeschieden sind und die Pflege in Folge Alter, Invalidität, Unfall oder Krankheit notwendig ist. \*
+
+<sup>2</sup> Der Höchstbetrag gemäss Art. 14 Abs. 3 lit. b ELG wird in Fällen nach Abs. 1 auf 9’000 Franken erhöht. \*
 
 ###### § 14 Kosten für Hilfe und Betreuung zu Hause durch Anbieter ohne kantonale Spitex-Bewilligung
 
-<sup>1</sup> Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden bis höchstens 25 Franken pro Stunde und höchstens 4800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche:
+<sup>1</sup> Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden pro Haushalt bis höchstens 27 Franken pro Stunde, höchstens 432 Franken pro Monat und höchstens 5'184 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche: \*
 
 - a) nicht im gleichen Haushalt lebt; oder
 - b) \* nicht über einen Anbieter mit einer kantonalen Spitex-Bewilligung eingesetzt wird; und
@@ -218,7 +220,10 @@ KB 22.12.2007
 | 29.11.2016 | 01.01.2017 | § 17 Abs. 1 | geändert | KB 29.12.2016 |
 | 29.11.2016 | 01.01.2017 | § 17 Abs. 3 | aufgehoben | KB 29.12.2016 |
 | 29.11.2016 | 01.01.2017 | § 18 Abs. 3 | geändert | KB 29.12.2016 |
-| 27.06.2017 | 01.01.2017 | § 14 Abs. 2 | geändert | KB 13.09.2017 |
+| 04.04.2017 | 01.04.2017 | § 13a Abs. 1 | geändert | KB 08.04.2017 |
+| 04.04.2017 | 01.04.2017 | § 13a Abs. 2 | eingefügt | KB 08.04.2017 |
+| 27.06.2017 | 01.07.2017 | § 14 Abs. 1 | geändert | KB 13.09.2017 |
+| 27.06.2017 | 01.07.2017 | § 14 Abs. 2 | geändert | KB 13.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -229,9 +234,12 @@ KB 22.12.2007
 | § 3 | 29.11.2016 | 01.01.2017 | aufgehoben | KB 29.12.2016 |
 | § 13 Abs. 1 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 13a | 25.10.2011 | 01.01.2012 | eingefügt | - |
+| § 13a Abs. 1 | 04.04.2017 | 01.04.2017 | geändert | KB 08.04.2017 |
+| § 13a Abs. 2 | 04.04.2017 | 01.04.2017 | eingefügt | KB 08.04.2017 |
+| § 14 Abs. 1 | 27.06.2017 | 01.07.2017 | geändert | KB 13.09.2017 |
 | § 14 Abs. 1, lit. b) | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 14 Abs. 1, lit. c) | 29.11.2016 | 01.01.2017 | eingefügt | KB 29.12.2016 |
-| § 14 Abs. 2 | 27.06.2017 | 01.01.2017 | geändert | KB 13.09.2017 |
+| § 14 Abs. 2 | 27.06.2017 | 01.07.2017 | geändert | KB 13.09.2017 |
 | § 14 Abs. 3 | 10.01.2012 | 01.01.2012 | eingefügt | - |
 | § 17 Abs. 1 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 17 Abs. 3 | 29.11.2016 | 01.01.2017 | aufgehoben | KB 29.12.2016 |
