@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2017-02-21"
-source: "https://www.lexfind.ch/tolv/179778/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/179779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -81,9 +81,9 @@ p) le conseil de surveillance du marché de l'emploi;
 q) la commission des mesures d'accompagnement;
 r) le conseil stratégique de la promotion économique;
 s) la commission d'examens instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement; (33)
-t) la commission consultative instituée par la loi sur les taxis et limousines;
-u) la commission d’examen instituée par la loi sur les taxis et limousines pour l’obtention de la carte professionnelle;
-v) la commission de discipline instituée par la loi sur les taxis et limousines;
+t) (41)
+u) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur; (41)
+v) (41)
 w) (36)
 x) la commission en matière d’honoraires d’avocat;
 y) la commission d'examens des notaires;
@@ -104,8 +104,8 @@ b) la commission d’attribution du fonds de compensation instituée par le règ
 c) la commission d'urbanisme;
 d) la commission d'architecture;
 e) la chambre des architectes et des ingénieurs;
-f) (34)
 
+f) (34)
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
 i) la commission du standard énergétique;
@@ -195,8 +195,8 @@ alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
-Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 
+Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
@@ -275,8 +275,8 @@ Art. 28 Remboursement de frais
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 11 (40).
-Art. 29 Membres de la fonction publique
 
+Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
@@ -410,11 +410,13 @@ Entrée en vigueur
 27.07.2016
 05.10.2016
 21.02.2017
+21.06.2017
 
 03.08.2016
 03.08.2016
 12.10.2016
 21.02.2017
+01.07.2017
 
 Modifications :
 1. n. : 7/k
@@ -462,3 +464,4 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 38. n.t. : 3/e
 39. n.t. : 3/a
 40. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+41. n.t. : 4/u; a. : 4/t, 4/v
