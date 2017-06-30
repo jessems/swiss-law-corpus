@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2017-03-08"
-source: "https://www.lexfind.ch/tolv/179890/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/179891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -572,7 +572,13 @@ d’énergie (LFDER), du 20 novembre 1998(4)
 passagère, totale ou partielle de travail – PCM
 
 J 2 20
+
+10 Fonds de mise en œuvre LTVTC
+
+H 1 31
+
 Loi en matière de chômage (LMC), du 11 novembre 1983 (4)
+Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC), du 13 octobre 2016 (5)
 
 RSG
 
@@ -603,8 +609,10 @@ Entrée en vigueur
 18.01.2017
 
 01.03.2017
+21.06.2017
 
 08.03.2017
+01.07.2017
 
 Modifications :
 1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A, annexe II (ch. 33, 34, 35, 36. 37, 38);
@@ -616,3 +624,4 @@ a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
 n.t. : 2/2, 6/1, 6/2, chap. V, 18/2, 20/2 phr. 1, 21, annexe I (tableau A, 5 e sous-titre), annexe II (intitulé, barre de titre);
 a. : 18/3
 4. n. : annexe IV (ch. 8, 9)
+5. n. : annexe IV (ch. 10)
