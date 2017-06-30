@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822b"
 title: "Patientenreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/61839/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/184848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11683"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822b
 Patientenreglement
 für die Luzerner Psychiatrie
-vom 18. Januar 2008 (Stand 1. Juli 2014)
+vom 18. Januar 2008 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -96,7 +96,7 @@ anwendbar.
 
 2
 
-Vorbehalten bleiben insbesondere die Bestimmungen des Gesetzes über die Strafprozessordnung4, des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5, des Gesetzes über die Betreuung Erwachsener 6 und des Bundesgesetzes über die Bekämpfung
+Vorbehalten bleiben insbesondere die Bestimmungen des Gesetzes über die Strafprozessordnung4, des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 5, des Gesetzes über die Betreuung Erwachsener6 und des Bundesgesetzes über die Bekämpfung
 übertragbarer Krankheiten des Menschen (Epidemiengesetz) 7.
 3
 
@@ -123,8 +123,7 @@ Nr. 822b
 
 Aufnahmeberechtigung
 Aufnahmeberechtigt sind in der Reihenfolge der Nennung:
-a.
-Bewohnerinnen und Bewohner des Kantons Luzern,
+a. * Bewohnerinnen und Bewohner der Kantone Luzern, Obwalden und Nidwalden,
 b.
 Bewohnerinnen und Bewohner eines Kantons mit dem ein entsprechender Vertrag
 besteht,
@@ -173,8 +172,7 @@ Die ärztlich angeordnete Unterbringung gegen den Willen der Patientinnen und Pa
 Die besonderen Vorschriften über die fürsorgerische Unterbringung und die medizinischen Zwangsmassnahmen sind zu beachten.
 3
 
-Die ärztlich angeordnete Unterbringung dauert höchstens sechs Wochen und fällt
-spätestens nach Ablauf dieser Dauer dahin, sofern nicht ein vollstreckbarer Unterbringungsentscheid der Kindes- und Erwachsenenschutzbehörde vorliegt.
+Die ärztlich angeordnete Unterbringung dauert höchstens sechs Wochen und fällt spätestens nach Ablauf dieser Dauer dahin, sofern nicht ein vollstreckbarer Unterbringungsentscheid der Kindes- und Erwachsenenschutzbehörde vorliegt.
 4
 
 Über die Entlassung entscheidet die Einrichtung, solange kein vollstreckbarer Entscheid der Kindes- und Erwachsenenschutzbehörde vorliegt.
@@ -192,8 +190,8 @@ Der Chefarzt oder die Chefärztin oder die Stellvertretung kann nach der ärztli
 2
 
 Nach Ablauf von sechs Wochen seit der ärztlichen Anordnung der Unterbringung oder
-bei Vorliegen eines vollstreckbaren Entscheides der Kindes- und Erwachsenenschutzbehörde über die Weiterführung der Massnahme ist die schriftliche
-Einwilligung nicht mehr möglich.
+bei Vorliegen eines vollstreckbaren Entscheides der Kindes- und Erwachsenenschutzbehörde über die Weiterführung der Massnahme ist die schriftliche Einwilligung nicht
+mehr möglich.
 
 § 11
 
@@ -227,7 +225,7 @@ die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der
 einweisenden Ärztin beziehungsweise der einweisenden Behörde.
 2
 Die Patientinnen und Patienten haben bei entsprechender Versicherung im Rahmen der
-betrieblichen Möglichkeiten Anspruch auf Unterbringung in der Privatabteilung.
+betrieblichen Möglichkeiten Anspruch auf entsprechende Zusatzleistungen. *
 1
 
 3
@@ -815,7 +813,8 @@ durch die kantonale Ethikkommission.
 Die Heranziehung zu Unterricht und Forschung ist auf das wissenschaftlich notwendige Mass zu beschränken.
 3
 
-An Patientinnen und Patienten, die sich für ein Forschungsprojekt zur Verfügung stellen, darf kein Entgelt ausgerichtet werden. Erlaubt sind Entschädigungen für entstandene Kosten und Erwerbsausfall.
+An Patientinnen und Patienten, die sich für ein Forschungsprojekt zur Verfügung stellen, darf kein Entgelt ausgerichtet werden. Erlaubt sind Entschädigungen für entstandene
+Kosten und Erwerbsausfall.
 4
 
 Im Übrigen sind die Richtlinien der Schweizerischen Akademie der medizinischen
@@ -944,10 +943,12 @@ Element
 Erlass
 §3
 § 5 Abs. 3
+§ 6 Abs. 1, a.
 § 8 Abs. 2
 §9
 § 10
 § 11 Abs. 1, b.
+§ 12 Abs. 2
 § 13 Abs. 2
 § 13 Abs. 3
 § 14 Abs. 4
@@ -974,10 +975,12 @@ Beschlussdatum
 18.01.2008
 10.04.2014
 15.12.2011
+18.05.2017
 13.12.2012
 13.12.2012
 13.12.2012
 13.12.2012
+18.05.2017
 13.12.2012
 13.12.2012
 13.12.2012
@@ -1004,10 +1007,12 @@ Inkrafttreten
 01.02.2008
 01.07.2014
 01.01.2012
+01.07.2017
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2017
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1041,6 +1046,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1064,10 +1071,12 @@ Fundstelle G
 G 2008 40
 G 2014 198
 G 2011 405
+G 2017-064
 G 2012 400
 G 2012 400
 G 2012 400
 G 2012 400
+G 2017-064
 G 2012 400
 G 2012 400
 G 2012 400
@@ -1124,6 +1133,8 @@ Beschlussdatum
 10.04.2014
 10.04.2014
 10.04.2014
+18.05.2017
+18.05.2017
 
 Inkrafttreten
 01.02.2008
@@ -1154,6 +1165,8 @@ Inkrafttreten
 01.07.2014
 01.07.2014
 01.07.2014
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -1184,6 +1197,8 @@ Erlass
 § 53
 § 54
 § 55
+§ 6 Abs. 1, a.
+§ 12 Abs. 2
 
 Änderung
 Erstfassung
@@ -1214,6 +1229,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 Fundstelle G
 G 2008 40
@@ -1244,3 +1261,5 @@ G 2014 198
 G 2014 198
 G 2014 198
 G 2014 198
+G 2017-064
+G 2017-064
