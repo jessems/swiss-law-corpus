@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20150201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20150201-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,13 +18,13 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 1er février 2015)
+du 6 décembre 1999 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
-du gouvernement et de l’administration (LOGA)1;
-vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration (OLOGA)2,
+vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation du
+gouvernement et de l’administration (LOGA)1;
+vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation du
+gouvernement et de l’administration (OLOGA)2,
 arrête:
 
 Chapitre 1
@@ -140,8 +140,7 @@ Introduite par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er nov. 
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er nov. 2000
 (RO 2000 2611).
 
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication. O
+Organisation du DETEC. O
 
 172.217.1
 
@@ -241,8 +240,8 @@ navigation sur le Rhin, dans le cadre de la coopération internationale.
 a.9 préparer et appliquer les décisions en vue d’une politique cohérente en
 matière de transports publics, à l’exception de l’aviation et de la construction
 des routes;
-abis.10 préparer et appliquer des décisions en vue d’une politique cohérente dans le
-domaine des voies navigables intérieures et de la navigation à fort tonnage
+abis.10 préparer et appliquer des décisions en vue d’une politique cohérente dans
+le domaine des voies navigables intérieures et de la navigation à fort tonnage
 en liaison avec la mer;
 b.
 
@@ -257,8 +256,11 @@ de transports publics et d’accès au marché du transport routier;
 d.
 
 gérer l’admission des entreprises de transport routier (trafics voyageurs et
-marchandises).
+marchandises);
 
+e.11 procéder aux approbations visées à l’art. 3 du Traité du 27 juillet 1852 entre
+la Confédération suisse et le Grand-Duché de Bade relativement à la continuation du chemin de fer badois sur le territoire suisse12, dans la mesure où
+les contrats à approuver sont de portée limitée.
 Art. 7
 
 Office fédéral de l’aviation civile
@@ -269,6 +271,15 @@ les questions relatives à l’aviation civile publique et privée.
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
+
+8
+9
+10
+11
+12
+
+4
+
 a.
 
 garantir un niveau de sécurité élevé dans l’aviation civile suisse;
@@ -279,7 +290,21 @@ garantir une offre attrayante et conforme aux besoins dans le domaine de
 l’aviation civile en renforçant la compétitivité des entreprises suisses de
 transport aérien aux niveaux national et international;
 
+Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Introduite par le ch. I de l’O du 10 mars 2017, en vigueur depuis le 1er juil. 2017
+(RO 2017 2199).
+RS 0.742.140.313.61
+
+Organisation du DETEC. O
+
 c.
+
+172.217.1
 
 faire en sorte que la Suisse joue à long terme un rôle actif dans le transport
 aérien international.
@@ -288,26 +313,8 @@ aérien international.
 
 a.
 
-8
-9
-10
-
-4
-
 préparer et appliquer les décisions en vue d’une politique cohérente dans le
 domaine de l’aviation civile suisse;
-
-Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication. O
-
-172.217.1
 
 b.
 
@@ -328,7 +335,7 @@ e.
 ordonner et contrôler les mesures de sécurité visant à prévenir les attentats
 dirigés contre l’aviation civile.
 
-Art. 811
+Art. 813
 Art. 9
 
 Office fédéral de l’énergie
@@ -347,9 +354,12 @@ b.
 
 optimiser l’utilisation de l’énergie et la part des agents renouvelables;
 
-c.12 garantir un niveau de sécurité élevé dans les domaines de l’utilisation de
+c.14
+
+garantir un niveau de sécurité élevé dans les domaines de l’utilisation de
 l’énergie nucléaire, des ouvrages d’accumulation, du transport et de la distribution d’électricité ainsi que des combustibles et carburants liquides ou
 gazeux;
+
 d.
 
 accroître le rendement de l’approvisionnement énergétique tout en préservant la compétitivité des entreprises chargées de l’approvisionnement en
@@ -359,22 +369,14 @@ accroître le rendement de l’approvisionnement énergétique tout en préserva
 
 a.
 
+13
+14
+
 préparer et appliquer des décisions en vue d’une politique énergétique cohérente, notamment en ce qui concerne la préparation et l’exécution d’actes
 législatifs et de programmes de politique énergétique;
 
-abis.13 préparer et appliquer des décisions en vue d’une politique cohérente dans le
-domaine de l’utilisation de la force hydraulique, y compris l’accumulation
-par pompage;
-
-11
-12
-13
-
-Abrogé par le ch. I de l’O du 26 oct. 2005, avec effet au 1er janv. 2006
-(RO 2005 5441).
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5441).
-Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+Abrogé par le ch. I de l’O du 26 oct. 2005, avec effet au 1er janv. 2006 (RO 2005 5441).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 
 5
@@ -383,6 +385,9 @@ Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv.
 
 Conseil fédéral et administration fédérale
 
+abis.15 préparer et appliquer des décisions en vue d’une politique cohérente dans le
+domaine de l’utilisation de la force hydraulique, y compris l’accumulation
+par pompage;
 b.
 
 encourager l’utilisation économe et rationnelle de l’énergie ainsi que des
@@ -394,7 +399,10 @@ c.
 
 étudier les questions d’économie et de technique énergétiques;
 
-d.14 préparer et accorder les autorisations;
+d.16
+
+préparer et accorder les autorisations;
+
 e.
 
 autoriser les installations de transport par conduites et assurer leur surveillance;
@@ -404,7 +412,7 @@ f.
 autoriser les installations électriques dans la mesure où elles ne relèvent pas
 de l’Inspection fédérale des installations à courant fort;
 
-g.15 exercer la surveillance de la sécurité des ouvrages d’accumulation.
+g.17 exercer la surveillance de la sécurité des ouvrages d’accumulation.
 Art. 10
 
 Office fédéral des routes
@@ -444,8 +452,9 @@ réduire les atteintes à l’environnement engendrées par le trafic routier.
 
 a.
 
-14
 15
+16
+17
 
 6
 
@@ -453,34 +462,31 @@ préparer et appliquer des décisions en vue d’une politique nationale et inte
 transport de marchandises, et de la sécurité, notamment en ce qui concerne la
 construction, l’entretien et l’exploitation des routes nationales, l’application
 de la réglementation relative à l’utilisation de la part de l’impôt sur les huiles
+Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur
+depuis le 1er janv. 2009 (RO 2008 5747).
+Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
+(RO 2005 5441).
+
+Organisation du DETEC. O
+
+172.217.1
+
 minérales destinée au trafic routier, les exigences posées aux véhicules et
 aux personnes participant au trafic, le comportement des usagers de la route,
 les chemins pour piétons et de randonnée pédestre, les pistes cyclables et les
 voies de communication historiques (trafic lent);
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale
-de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
-Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5441).
-
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication. O
-
-172.217.1
-
-b.16 construire, entretenir et exploiter les routes nationales et exercer la haute
+b.18 construire, entretenir et exploiter les routes nationales et exercer la haute
 surveillance sur l’achèvement de leur réseau tel qu’il a été décidé ainsi que
 sur les routes d’importance nationale.
-c.
-
-…17
-
+c.19 …
 4 L’OFROU a qualité pour recourir devant le Tribunal fédéral contre des décisions
 
 rendues en dernière instance cantonale concernant la législation en matière de circulation routière. Les autorités cantonales sont tenues de lui notifier ces décisions.
 Dans son domaine de compétence, l’OFROU est également habilité à recourir contre
 les décisions du Tribunal administratif fédéral relatives au droit des marchés
-publics.18 19
+publics.20 21
 Art. 11
 
 Office fédéral de la communication
@@ -488,7 +494,7 @@ Office fédéral de la communication
 1 L’Office fédéral de la communication (OFCOM) est l’autorité compétente pour
 
 toutes les questions relatives aux télécommunications, aux moyens électroniques de
-communication individuelle ou de masse et au secteur postal.20
+communication individuelle ou de masse et au secteur postal.22
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
 
 vants:
@@ -503,37 +509,31 @@ b.
 permettre une concurrence efficace destinée à accroître la compétitivité des
 services de télécommunication.
 
-c.21 garantir dans l’ensemble du pays un service universel comprenant les prestations du trafic des paiements.
+c.23 garantir dans l’ensemble du pays un service universel comprenant les prestations du trafic des paiements.
 3 Dans ce cadre, l’OFCOM exerce les fonctions suivantes:
 
 a.
 
-16
-17
 18
 19
 20
 21
+22
+23
 
 préparer et appliquer des décisions en vue d’une politique cohérente dans le
 domaine de la communication, notamment en ce qui concerne la surveillance
 des concessions en matière de radio et de télévision et le contrôle financier
-de la Société suisse de radiodiffusion et télévision ainsi que de l’organe
-d’encaissement des redevances de radio-télévision;
-
-Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
-nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+Nouvelle teneur selon le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
 Abrogée par le ch. II 12 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
 avec effet au 1er janv. 2007 (RO 2006 4705).
-Phrase introduite par le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes
-nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
+Phrase introduite par le ch. II 2 de l’annexe 4 à l’O du 7 nov. 2007 sur les routes nationales, en vigueur depuis le 1er janv. 2008 (RO 2007 5957).
 Introduit par le ch. II 12 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
 en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en
 vigueur depuis le 1er oct. 2012 (RO 2012 5009).
 Introduite par le ch. II 3 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur
-depuis le
-1er oct. 2012 (RO 2012 5009).
+depuis le 1er oct. 2012 (RO 2012 5009).
 
 7
 
@@ -541,6 +541,8 @@ depuis le
 
 Conseil fédéral et administration fédérale
 
+de la Société suisse de radiodiffusion et télévision ainsi que de l’organe
+d’encaissement des redevances de radio-télévision;
 b.
 
 assurer l’attribution des fréquences ainsi que les droits suisses d’utilisation et
@@ -558,13 +560,13 @@ d.
 préparer des décisions pour le compte de la Commission fédérale de la communication (art. 16), notamment en ce qui concerne les plans d’attribution
 des fréquences, l’octroi de ressources d’adressage, la portabilité des numéros, l’octroi des concessions aux fournisseurs de services de télécommunication, la «carrier selection» et l’interconnexion;
 
-e.22 assurer la conformité des appareils électriques et des installations fixes avec
+e.24 assurer la conformité des appareils électriques et des installations fixes avec
 les prescriptions relatives à la compatibilité électromagnétique et exercer la
 surveillance du marché dans ce domaine.
-f.23 préparer les décisions de manière à assurer une politique cohérente dans le
+f.25 préparer les décisions de manière à assurer une politique cohérente dans le
 secteur postal;
-g.24 accomplir les tâches liées à l’aide indirecte à la presse.
-Art. 1225
+g.26 accomplir les tâches liées à l’aide indirecte à la presse.
+Art. 1227
 
 Office fédéral de l’environnement
 
@@ -576,10 +578,10 @@ l’environnement.
 
 vants:
 
-22
-23
 24
 25
+26
+27
 
 8
 
@@ -597,8 +599,6 @@ les déchets, les sites contaminés et les accidents majeurs);
 c.
 
 protéger l’homme et les biens de valeur notable contre les dangers hydrologiques et géologiques, notamment contre les dangers liés aux crues, aux
-séismes, aux avalanches, aux glissements de terrain, aux différentes formes
-d’érosion et aux chutes de pierres.
 Introduite par le ch. II 1 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité
 électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 Introduite par le ch. II 3 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en vigueur
@@ -608,11 +608,12 @@ depuis le 1er oct. 2012 (RO 2012 5009).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication. O
+Organisation du DETEC. O
 
 172.217.1
 
+séismes, aux avalanches, aux glissements de terrain, aux différentes formes
+d’érosion et aux chutes de pierres.
 3 Dans ce cadre, l’OFEV exerce les fonctions suivantes:
 
 a.
@@ -627,11 +628,11 @@ b.
 en vue de la gestion des ressources, observer l’évolution de l’environnement
 et fournir des informations sur son état et les moyens de créer un juste équilibre entre l’exploitation et la protection des ressources naturelles;
 
-Art. 12a26
+Art. 12a28
 
 Office fédéral du développement territorial
 
-1 L’Office fédéral du développement territorial (ODT) est l’autorité compétente en
+1 L’Office fédéral du développement territorial (ARE) est l’autorité compétente en
 
 matière d’aménagement du territoire et pour les questions de coordination des transports et de développement durable.
 2 Conformément à son mandat politique, il poursuit notamment les objectifs sui-
@@ -663,9 +664,9 @@ f.
 
 coordonner les modes de transport.
 
-3 Dans ce cadre, l’ODT exerce les fonctions suivantes:
+3 Dans ce cadre, l’ARE exerce les fonctions suivantes:
 
-26
+28
 
 a.
 
@@ -684,8 +685,6 @@ c.
 il assure la coordination sur le plan fédéral des activités qui ont des effets sur
 l’organisation du territoire et les transports. En particulier: il participe à
 l’élaboration de conceptions et de plans sectoriels de la Confédération; il établit les données de base de la planification et de la politique des transports
-qui sont nécessaires à une politique des transports coordonnée de la Confé-
-
 Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er nov. 2000
 (RO 2000 2611).
 
@@ -695,7 +694,7 @@ Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er nov. 2
 
 Conseil fédéral et administration fédérale
 
-dération; il veille à ce que le principe du développement durable soit mieux
+qui sont nécessaires à une politique des transports coordonnée de la Confédération; il veille à ce que le principe du développement durable soit mieux
 pris en compte dans les politiques sectorielles de la Confédération;
 d.
 
@@ -721,35 +720,34 @@ Chapitre 3
 
 Unités de l’administration fédérale décentralisée
 
-Art. 1327
+Art. 1329
 
 Service suisse d’enquête de sécurité
 
 Le Service suisse d’enquête de sécurité (SESE) selon l’ordonnance du 17 décembre
-2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports28
+2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports30
 est rattachée administrativement au Secrétariat général.
-Art. 13a29
-Art. 1430
+Art. 13a31
+Art. 1432
 
 Commission de la poste
 
-La Commission de la poste (art. 20 de la loi du 17 déc. 2010 sur la poste31) est
+La Commission de la poste (art. 20 de la loi du 17 déc. 2010 sur la poste33) est
 rattachée administrativement au Secrétariat général.
-Art. 14a32
+Art. 14a34
 
 Inspection fédérale de la sécurité nucléaire
 
 L’Inspection fédérale de la sécurité nucléaire est rattachée administrativement au
 Secrétariat général.
 
-27
-
-28
 29
 
 30
 31
 32
+33
+34
 
 10
 
@@ -757,19 +755,17 @@ Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 17 déc. 2014 sur les e
 sécurité en cas d’incident dans le domaine des transports, en vigueur depuis le
 1er fév. 2015 (RO 2015 215).
 RS 742.161
-Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste (RO 2003 4753).
-Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010
-(RO 2010 3175).
+Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste (RO 2003 4753). Abrogé par le
+ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 29 août 2012 sur la poste, en
 vigueur depuis le 1er oct. 2012 (RO 2012 5009).
 RS 783.0
-Introduit par le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de la
-sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+Introduit par le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le
+1er janv. 2009 (RO 2008 5747).
 
-Organisation du Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication. O
+Organisation du DETEC. O
 
-Art. 1533
+Art. 1535
 
 172.217.1
 
@@ -777,25 +773,25 @@ Autorité indépendante d’examen des plaintes en matière
 de radio-télévision
 
 L’Autorité indépendante d’examen des plaintes en matière de radio-télévision
-(art. 82 à 85 de la LF du 24 mars 2006 sur la radio et la télévision34) est rattachée
+(art. 82 à 85 de la LF du 24 mars 2006 sur la radio et la télévision36) est rattachée
 administrativement au Secrétariat général.
-Art. 1635
+Art. 1637
 
 Commission de l’électricité
 
-La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité36) est rattachée administrativement au Secrétariat général.
-Art. 1737
+La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité38) est rattachée administrativement au Secrétariat général.
+Art. 1739
 
 Commission de la communication
 
 La Commission de la communication (art. 56 de la LF du 30 avril 1997 sur les
-télécommunications38) est rattachée administrativement au Secrétariat général.
-Art. 17a39
+télécommunications40) est rattachée administrativement au Secrétariat général.
+Art. 17a41
 
 Commission d’arbitrage dans le domaine des chemins de fer
 
 La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a de la LF du
-20 déc. 1957 sur les chemins de fer40) est rattachée administrativement au Secrétariat général.
+20 déc. 1957 sur les chemins de fer42) est rattachée administrativement au Secrétariat général.
 
 Chapitre 4
 
@@ -812,15 +808,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-33
-34
 35
 36
 37
 38
 39
-
 40
+41
+
+42
 
 Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
@@ -847,11 +843,11 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 12 juin 1995 sur le service hydrologique et
-géologique national41 est abrogée.
-2. à 13. …42
+géologique national43 est abrogée.
+2. à 13. …44
 
-41
-42
+43
+44
 
 12
 
