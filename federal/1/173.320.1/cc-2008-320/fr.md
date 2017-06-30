@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Règlement du 17 avril 2008 du Tribunal administratif fédéral (RTAF)"
 short: "RTAF"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20160701-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal administratif fédéral
 173.320.1
 
 (RTAF)
-du 17 avril 2008 (Etat le 1er juillet 2016)
+du 17 avril 2008 (Etat le 1er juillet 2017)
 
 Le Tribunal administratif fédéral,
 vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
@@ -380,14 +380,13 @@ Art. 14
 1 La Conférence des présidents se compose des présidents des cours. Le président du
 
 tribunal peut participer aux séances avec voix consultative.
+2 La Conférence des présidents est notamment compétente pour:
 
 5
 
 173.320.1
 
 Autorités judiciaires fédérales
-
-2 La Conférence des présidents est notamment compétente pour:
 
 a.
 
@@ -532,15 +531,6 @@ responsable de l’établissement des procès-verbaux.
 
 secrétariat général.
 
-Section 6
-
-Comité de conciliation
-
-Art. 16
-1 Un Comité de conciliation est créé pour aplanir les différends entre juges. Il se
-
-compose du président du tribunal et de cinq autres membres.
-
 5
 
 RS 173.320.4
@@ -551,6 +541,17 @@ RS 173.320.4
 
 Autorités judiciaires fédérales
 
+Section 6
+
+Organes de conciliation6
+
+Art. 16
+
+Comité de conciliation7
+
+1 Un Comité de conciliation est créé pour aplanir les différends entre juges. Il se
+
+compose du président du tribunal et de cinq autres membres.
 2 Les membres sont élus par la Cour plénière pour la période de fonction prévue à
 
 l’art. 9, al. 1, LTAF. Ils ne doivent pas appartenir à la Commission administrative ou
@@ -566,6 +567,54 @@ saires au règlement du différend, si celles-ci relèvent de leur compétence.
 
 se dote d’un règlement concernant la procédure devant lui; il le soumet à
 l’approbation de la Cour plénière.
+Art. 16a8
+
+Commission de conciliation
+
+1 La Commission de conciliation prévue par la loi du 24 mars 1995 sur l’égalité9 est
+
+composée d’un président et d’un vice-président de sexe différent ainsi que de quatre
+membres et de quatre membres suppléants, représentant paritairement l’employeur
+et les employés. Elle compte autant de femmes que d’hommes.
+2 L’employeur est représenté par un juge au moins et un collaborateur exerçant une
+
+fonction dirigeante, chacun de sexe différent. Il en va de même pour les deux
+membres suppléants. Les représentants de l’employeur sont désignés par la Commission administrative.
+3 La Commission du personnel désigne et élit deux membres de sexe différent et
+
+deux membres suppléants de sexe différent:un membre au moins est issu de la
+Commission du personnel..
+4 La présidence est assurée par un président et un vice-président de sexe différent. Ils
+
+sont désignés par la Commission administrative. Il est également possible de désigner des experts externes.
+5 Le choix des membres doit tenir compte de manière équilibrée des différentes
+
+langues officielles.
+6 La durée de fonction des membres de la Commission de conciliation, président et
+
+vice-président compris, est de quatre ans. La réélection n’est possible qu’une fois.
+6
+7
+8
+9
+
+8
+
+Nouvelle teneur selon le ch. I de la D du TAF du 21 mars 20176, en vigueur depuis le
+1er juil. 2017 (RO 2017 3401).
+Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017
+(RO 2017 3401).
+Introduit par le ch. I de la D du TAF du 21 mars 2017, en vigueur depuis le 1er juil. 2017
+(RO 2017 3401).
+RS 151.1
+
+Tribunal administratif fédéral. R
+
+173.320.1
+
+7 Les dispositions de l’ordonnance du 10 décembre 2004 concernant la commission
+
+de conciliation selon la loi sur l’égalité10 s’appliquent par analogie à la procédure.
 
 Section 7
 
@@ -596,24 +645,12 @@ Art. 18
 
 Nombre et composition
 
-1 Le tribunal se compose de six cours.6
+1 Le tribunal se compose de six cours.11
 2 Les cours se composent des juges qui leur ont été attribués par la Cour plénière.
 3 Les juges sont tenus de décharger d’autres cours, lorsque la Commission admi-
 
 nistrative le leur demande.
-
-6
-
-8
-
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-
-Tribunal administratif fédéral. R
-
 Art. 19
-
-173.320.1
 
 Constitution
 
@@ -626,7 +663,20 @@ sion administrative. Celle-ci invite les cours concernées à se déterminer.
 3 Un transfert dans une autre cour n’est possible avant l’échéance de la période de
 
 deux ans qu’en cas de vacance ou pour de justes motifs.
+
+10
+11
+
+RS 172.327.1
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
+
+9
+
+173.320.1
 Art. 20
+
+Autorités judiciaires fédérales
 
 Vacance
 
@@ -639,7 +689,7 @@ Organisation
 
 Les cours s’organisent elles-mêmes, dans la mesure où les tâches et l’organisation ne
 sont pas définies par la LTAF ou le présent règlement.
-Art. 227
+Art. 2212
 
 Cours réunies
 
@@ -660,7 +710,7 @@ n’est pas le cas, il lui appartient de trancher.
 réunies.
 6 Les Cours IV, V et VI règlent la procédure de leurs cours réunies. L’al. 1 ne
 
-s’applique pas à cette procédure.8
+s’applique pas à cette procédure.13
 Art. 23
 
 Compétences
@@ -668,35 +718,41 @@ Compétences
 1 La première cour traite les affaires concernant principalement les infrastructures,
 
 l’environnement, les redevances et le personnel. Elle exerce la surveillance de l’activité des commissions d’estimation et de leurs présidents.
-
-7
-8
-
-Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le
-1er avr. 2014 (RO 2014 695).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-
-9
-
-173.320.1
-
-Autorités judiciaires fédérales
-
 2 La
 
 deuxième cour traite les affaires concernant principalement l’économie, la
 concurrence et la formation.
 
 3 La troisième cour traite les affaires concernant principalement les assurances
-sociales et la santé.9
+sociales et la santé.14
 4 Les quatrième et cinquième cours traitent les affaires relevant principalement de
 
-l’asile.10
+l’asile.15
+
+12
+13
+14
+15
+
+10
+
+Nouvelle teneur selon le ch. I de la D du TAF du 18 mars 2014, en vigueur depuis le
+1er avr. 2014 (RO 2014 695).
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
+
+Tribunal administratif fédéral. R
+
+173.320.1
+
 5 La sixième cour traite les affaires concernant principalement le droit des étrangers
 
-et le droit de cité.11
-6 La répartition des affaires est détaillée dans l’annexe.12
+et le droit de cité.16
+6 La répartition des affaires est détaillée dans l’annexe.17
 
 Art. 24
 
@@ -733,33 +789,16 @@ est renoncé à la création de chambres.
 constitution des chambres est soumise à l’approbation de la Commission administrative.
 3 Le président de cour est aussi président d’une chambre. Le second président de
 
-chambre est choisi par les juges de la cour conformément à l’art. 20 LTAF; sa nomi9
-10
-11
-12
-
-10
-
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
-1er juil. 2016 (RO 2016 1373).
-Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016
-(RO 2016 1373).
-
-Tribunal administratif fédéral. R
-
-173.320.1
-
-nation doit être approuvée par la Commission administrative. Les chambres peuvent
+chambre est choisi par les juges de la cour conformément à l’art. 20 LTAF; sa nomination doit être approuvée par la Commission administrative. Les chambres peuvent
 en outre désigner un remplaçant à leur président.
 4 La limitation de la durée de fonction du président d’une cour (art. 20, al. 3, LTAF)
 
 s’applique aussi aux présidents de chambre. Lorsque l’un d’eux est nommé président
 de cour, la durée de sa précédente fonction n’est pas prise en compte.
 5 Les présidents de chambre sont compétents pour:
+
+16
+17
 
 a.
 
@@ -769,6 +808,17 @@ b.
 
 désigner le collège de juges appelé à statuer sur une affaire conformément à
 l’art. 32, al. 1;
+
+Nouvelle teneur selon le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le
+1er juil. 2016 (RO 2016 1373).
+Introduit par le ch. I de la D du TAF du 15 nov. 2015, en vigueur depuis le 1er juil. 2016
+(RO 2016 1373).
+
+11
+
+173.320.1
+
+Autorités judiciaires fédérales
 
 c.
 
@@ -826,12 +876,6 @@ autorisation à sa cour.
 saire à son exécution, n’empêche pas le juge de se consacrer pleinement à sa fonction. Les règles concernant l’incompatibilité (art. 6 LTAF) doivent dans tous les cas
 être respectées.
 
-11
-
-173.320.1
-
-Autorités judiciaires fédérales
-
 Section 4
 
 Greffiers
@@ -847,7 +891,13 @@ LTAF.
 
 a.
 
+12
+
 la tenue du procès-verbal lors des débats et des audiences;
+
+Tribunal administratif fédéral. R
+
+173.320.1
 
 b.
 
@@ -891,13 +941,7 @@ L’ordre d’entrée des affaires est déterminant pour la fixation de la clé.
 organes du tribunal, ainsi que d’autres critères, comme par exemple les compétences
 spécifiques d’une chambre ou du fait qu’un juge s’est déjà occupé d’une affaire.
 
-12
-
-Tribunal administratif fédéral. R
-
 Art. 32
-
-173.320.1
 
 Composition du collège de juges
 
@@ -920,6 +964,12 @@ prononce conformément à l’art. 21, al. 2, LTAF.
 a.
 
 des trois juges du collège ordinaire ;
+
+13
+
+173.320.1
+
+Autorités judiciaires fédérales
 
 b.
 
@@ -968,13 +1018,6 @@ Signature des arrêts
 1 Les arrêts sont signés par le juge qui préside le collège et par le greffier. En cas
 
 d’empêchement, un autre membre du collège signe.
-
-13
-
-173.320.1
-
-Autorités judiciaires fédérales
-
 2 Les arrêts rendus par un juge unique (art. 23 LTAF) sont signés par le juge qui a
 
 statué et par le greffier. En cas d’empêchement, l’arrêt est signé par un membre du
@@ -989,7 +1032,14 @@ Tenue vestimentaire
 
 Lors des audiences publiques du tribunal, les juges, les greffiers et les représentants
 des parties portent une tenue sombre et correcte.
+
+14
+
+Tribunal administratif fédéral. R
+
 Art. 37
+
+173.320.1
 
 Enregistrements audio et vidéo
 
@@ -1009,37 +1059,18 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral13 est abrogé.
-2 Le règlement du 6 août 2007 du Comité de conciliation du Tribunal administratif
+1 Le règlement du 11 décembre 2006 du Tribunal administratif fédéral18 est abrogé.
+2 …19
 
-fédéral14 est modifié comme suit:
-…15
 Art. 39
 
 Disposition transitoire concernant l’art. 19
 
 L’affectation des juges aux cours par la Commission judiciaire en vertu de l’art. 173,
-ch. 5, de la loi du 13 décembre 2002 sur le Parlement16 (disposition transitoire
+ch. 5, de la loi du 13 décembre 2002 sur le Parlement20 (disposition transitoire
 concernant l’art. 40a) est valable jusqu’au 31 décembre 2008. Sont réservés les
 transferts au sens de l’art. 19, al. 3.
-
-13
-14
-15
-16
-
-14
-
-[RO 2006 5287]
-RS 173.320.11.
-La mod. mentionnée ci-dessous est insérée dans ledit R.
-RS 171.10
-
-Tribunal administratif fédéral. R
-
 Art. 40
-
-173.320.1
 
 Disposition transitoire concernant l’art. 31
 
@@ -1052,7 +1083,7 @@ Disposition transitoire concernant les art. 32 et 35
 1 Le nouveau droit est applicable aux affaires pendantes.
 2 La composition des collèges de juges désignés selon l’art. 25, al. 1 à 3, du règle-
 
-ment du 11 décembre 2006 du Tribunal administratif fédéral17 avant l’entrée en
+ment du 11 décembre 2006 du Tribunal administratif fédéral21 avant l’entrée en
 vigueur du présent règlement n’est pas modifiée.
 Art. 42
 
@@ -1060,8 +1091,14 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juin 2008.
 
-17
+18
+19
+20
+21
 
+[RO 2006 5287]
+La mod. peut être consultée au RO 2008 2189.
+RS 171.10
 [RO 2006 5287]
 
 15
@@ -1070,7 +1107,7 @@ Le présent règlement entre en vigueur le 1er juin 2008.
 
 Autorités judiciaires fédérales
 
-Annexe18
+Annexe22
 (art. 23, al. 6)
 
 Répartition des affaires
@@ -1081,7 +1118,7 @@ Première cour
 Sont attribuées à la première cour les affaires concernant les domaines juridiques
 suivants:
 
-18
+22
 
 16
 
@@ -1310,6 +1347,7 @@ produits de construction;
 –
 
 encouragement du tourisme et des investissements;
+
 17
 
 173.320.1
@@ -1370,12 +1408,8 @@ déférées à une autre cour conformément à la présente annexe.
 
 Troisième cour
 
-1 Sont attribuées à la troisième cour les affaires concernant les domaines juridiques
-
+Sont attribuées à la troisième cour les affaires concernant les domaines juridiques
 suivants:
-
-18
-
 –
 
 substances thérapeutiques;
@@ -1413,11 +1447,7 @@ protection des monuments;
 assistance administrative ou entraide judiciaire, pour les affaires relevant de
 la compétence de la troisième cour.
 
-Tribunal administratif fédéral. R
-
 4
-
-173.320.1
 
 Quatrième et cinquième cours
 
@@ -1428,7 +1458,13 @@ domaine de l’asile, pour autant que la sixième cour ne soit pas compétente.
 
 –
 
+18
+
 de levée d’une admission provisoire prononcée dans le cadre d’une procédure d’asile;
+
+Tribunal administratif fédéral. R
+
+173.320.1
 
 –
 
@@ -1458,10 +1494,6 @@ soit pas compétente.
 2 La sixième cour connaît en outre des affaires relatives aux domaines juridiques
 
 suivants:
-
-19
-20
-
 –
 
 reconnaissance de l’apatridie;
@@ -1498,7 +1530,7 @@ l’étranger;
 –
 
 aide sociale conformément à la loi fédérale du 26 septembre 2014 sur les
-Suisses de l’étranger19;
+Suisses de l’étranger23;
 
 –
 
@@ -1509,15 +1541,7 @@ l’aéroport (droit des étrangers);
 
 interdiction de se rendre dans un pays donné conformément à la loi fédérale
 du 21 mars 1997 instituant des mesures visant au maintien de la sûreté
-intérieure20;
-RS 195.1
-RS 120
-
-19
-
-173.320.1
-
-Autorités judiciaires fédérales
+intérieure24;
 
 –
 
@@ -1534,4 +1558,16 @@ la compétence de la sixième cour.
 
 3 D’autres affaires relatives au droit d’asile peuvent être attribuées à la sixième cour.
 
+23
+24
+
+RS 195.1
+RS 120
+
+19
+
+173.320.1
+
 20
+
+Autorités judiciaires fédérales

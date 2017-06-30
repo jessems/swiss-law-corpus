@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Regolamento del 17 aprile 2008 del Tribunale amministrativo federale (RTAF)"
 short: "RTAF"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20160701-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-320-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del Tribunale amministrativo federale
 173.320.1
 
 (RTAF)
-del 17 aprile 2008 (Stato 1° luglio 2016)
+del 17 aprile 2008 (Stato 1° luglio 2017)
 
 Il Tribunale amministrativo federale,
 visto l’articolo 16 capoverso 1 lettera a della legge del 17 giugno 20051
@@ -533,8 +533,11 @@ RS 173.320.4
 
 Autorità giudiziarie federali
 
-Sezione 6: Comitato di conciliazione
+Sezione 6: Organi di conciliazione6
 Art. 16
+
+Comitato di conciliazione7
+
 1 Per la risoluzione di conflitti tra i giudici è costituito un Comitato di conciliazione.
 
 Esso si compone del presidente del Tribunale amministrativo federale e di altri
@@ -553,6 +556,54 @@ conciliazione presenta la relativa proposta.
 5 Il Comitato di conciliazione emana il regolamento riguardante la procedura e lo
 
 presenta per approvazione alla Corte plenaria.
+Art. 16a8
+
+Commissione di conciliazione
+
+1 La Commissione di conciliazione secondo la legge federale del 24 marzo 19959
+
+sulla parità dei sessi si compone di un presidente e un vicepresidente di sesso diverso nonché di quattro membri e quattro membri supplenti che rappresentano pariteticamente il datore di lavoro e i lavoratori. Essa conta un numero uguale di donne e di
+uomini.
+2 Il datore di lavoro è rappresentato da almeno un giudice e un collaboratore in
+posizione dirigenziale di sesso diverso. Devono essere nominati anche due membri
+supplenti di sesso diverso. I rappresentanti del datore di lavoro sono nominati dalla
+Commissione amministrativa.
+3 La Commissione del personale designa e nomina due membri e due membri sup-
+
+plenti di sesso diverso, tra cui almeno uno scelto al proprio interno.
+4 La presidenza della Commissione è esercitata dal presidente e dal vicepresidente di
+
+sesso diverso. Questi sono nominati dalla Commissione amministrativa. Possono
+essere nominati anche specialisti esterni.
+5 La rappresentanza delle varie lingue ufficiali va presa adeguatamente in considera-
+
+zione nell’ambito della nomina di tutti i membri.
+
+6
+7
+8
+9
+
+8
+
+Nuovo testo giusta il n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
+(RU 2017 3401).
+Introdotto dal n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
+(RU 2017 3401).
+Introdotto dal n. I della D del TAF del 21 mar. 2017, in vigore dal 1° lug. 2017
+(RU 2017 3401).
+RS 151.1
+
+Tribunale amministrativo federale. R
+
+173.320.1
+
+6 La durata del mandato dei membri, compreso quello del presidente e del vicepresi-
+
+dente è di quattro anni. La rielezione è ammessa una sola volta.
+7 La procedura è retta per analogia dalle disposizioni dell’ordinanza del 10 dicembre
+
+200410 sulla commissione di conciliazione secondo la legge sulla parità dei sessi.
 
 Sezione 7: Firme
 Art. 17
@@ -571,19 +622,13 @@ l’affare è di sua esclusiva competenza.
 
 tiva. Per determinati affari può delegare il diritto di firma ad altre persone.
 
-8
-
-Tribunale amministrativo federale. R
-
-173.320.1
-
 Capitolo 2: Organizzazione dell’attività giudiziaria
 Sezione 1: Corti
 Art. 18
 
 Numero e composizione
 
-1 Il Tribunale amministrativo federale consta di sei corti.6
+1 Il Tribunale amministrativo federale consta di sei corti.11
 2 Le corti sono composte dai giudici attribuiti loro dalla Corte plenaria.
 3 La Commissione amministrativa può ordinare ai giudici di prestare il loro concorso
 
@@ -598,6 +643,20 @@ corti per due anni e ne rende pubblica la composizione.
 2 Le domande di trasferimento ad un’altra corte vanno indirizzate alla Commissione
 
 amministrativa. Quest’ultima invita le corti interessate ad esprimersi in merito.
+
+10
+11
+
+RS 172.327.1
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+
+9
+
+173.320.1
+
+Autorità giudiziarie federali
+
 3 Un trasferimento ad un’altra corte prima della scadenza del periodo di due anni è
 
 possibile soltanto se un posto è divenuto vacante o se la Commissione amministrativa lo reputa necessario per motivi importanti.
@@ -612,7 +671,7 @@ Art. 21
 Organizzazione
 
 Le corti si organizzano autonomamente nella misura in cui i compiti e l’organizzazione non siano definiti dalla LTAF o dal presente regolamento.
-Art. 227
+Art. 2212
 
 Corti riunite
 
@@ -626,25 +685,10 @@ corte interessata.
 4 In caso di parità di voti è determinante il voto del presidente se egli partecipa alla
 
 votazione; altrimenti, la decisione gli spetta.
-
-6
-7
-
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
-(RU 2014 695).
-
-9
-
-173.320.1
-
-Autorità giudiziarie federali
-
 5 La Conferenza dei presidenti regola la procedura delle corti riunite in una direttiva.
 6 Le corti IV, V e VI regolano la procedura delle corti IV, V e VI riunite. A questa
 
-procedura non si applica il capoverso 1.8
+procedura non si applica il capoverso 1.13
 Art. 23
 
 Competenze
@@ -657,14 +701,32 @@ l’ambiente, i tributi e il personale. Esercita la vigilanza sull’attività d
 concorrenza e la formazione.
 3 La terza corte giudica le cause che riguardano principalmente le assicurazioni
 
-sociali e la sanità.9
+sociali e la sanità.14
+
+12
+13
+14
+
+10
+
+Nuovo testo giusta il n. I della D del TAF del 18 mar. 2014, in vigore dal 1° apr. 2014
+(RU 2014 695).
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+
+Tribunale amministrativo federale. R
+
+173.320.1
+
 4 La quarta e la quinta corte giudicano le cause che riguardano principalmente il
 
-diritto d’asilo.10
+diritto d’asilo.15
 5 La sesta corte giudica le cause che riguardano principalmente il diritto degli strani-
 
-eri e la cittadinanza.11
-6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.12
+eri e la cittadinanza.16
+6 La ripartizione delle cause è regolata dettagliatamente nell’allegato.17
 
 Art. 24
 
@@ -683,29 +745,6 @@ capoverso 1 e 2. In caso di disaccordo, decide il presidente del Tribunale ammin
 
 ripartire temporaneamente anche interi gruppi di cause, in deroga all’articolo 23 e
 relativo allegato, allo scopo d’equilibrare il volume del lavoro.
-
-8
-9
-10
-11
-12
-
-10
-
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
-Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
-Introdotto dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
-(RU 2016 1373).
-
-Tribunale amministrativo federale. R
-
-173.320.1
 
 Sezione 2: Camere
 Art. 25
@@ -728,6 +767,23 @@ deve essere approvata dalla Commissione amministrativa. Le camere possono inoltr
 LTAF) vale anche per i presidenti di camera. Allorquando uno di quest’ultimi è
 nominato presidente di corte, non è tenuto conto della durata della sua precedente
 carica di presidente di camera.
+15
+16
+17
+
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Nuovo testo giusta il n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+Introdotto dal n. I della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
+(RU 2016 1373).
+
+11
+
+173.320.1
+
+Autorità giudiziarie federali
+
 5 I presidenti di camera sono competenti per:
 
 a.
@@ -777,12 +833,7 @@ domanda, con il suo preavviso, alla Commissione amministrativa a destinazione
 della Corte plenaria.
 3 Non vi è alcun diritto alla modifica del grado d’occupazione.
 
-11
-
-173.320.1
 Art. 28
-
-Autorità giudiziarie federali
 
 Esercizio di un’attività al di fuori del Tribunale
 
@@ -796,6 +847,12 @@ nistrativa.
 
 necessario al suo adempimento, non impedisce al giudice di dedicarsi pienamente ai
 suoi doveri d’ufficio. In ogni caso, devono essere rispettate le regole sull’incompatibilità (art. 6 LTAF).
+
+12
+
+Tribunale amministrativo federale. R
+
+173.320.1
 
 Sezione 4: Cancellieri
 Art. 29
@@ -843,12 +900,6 @@ mento, attribuiscono le cause ad un giudice ai fini dell’istruzione e dell’e
 
 di riparto stabilita in precedenza dalle corti medesime. Questa chiave di riparto è
 sottoposta alla Commissione amministrativa per approvazione. L’ordine d’entrata
-12
-
-Tribunale amministrativo federale. R
-
-173.320.1
-
 delle cause è decisivo per stabilire la chiave di riparto. Occorre inoltre tenere adeguatamente conto delle lingue ufficiali, del grado d’occupazione dei giudici, della
 mole di lavoro loro occasionata da compiti che sono chiamati a svolgere in seno ad
 organi del Tribunale, nonché di altri criteri come le competenze specifiche di una
@@ -861,6 +912,13 @@ Composizione dei collegi giudicanti
 
 dente della camera designa il secondo e il terzo membro del collegio giudicante.
 L’articolo 31 capoverso 3 si applica per analogia.
+
+13
+
+173.320.1
+
+Autorità giudiziarie federali
+
 2 Fintanto che la sentenza non è stata pronunciata, ogni membro del collegio giudi-
 
 cante può chiedere che si giudichi nella composizione di cinque giudici. Il presidente
@@ -909,12 +967,6 @@ Approvazione della motivazione della sentenza
 1 Se una sentenza è resa in procedura per circolazione degli atti, è possibile modifi-
 
 care la motivazione della sentenza soltanto con il consenso di tutti i giudici interessati, riservate le modifiche di carattere meramente redazionale.
-13
-
-173.320.1
-
-Autorità giudiziarie federali
-
 2 Se una sentenza è pronunciata nell’ambito di una deliberazione, la motivazione
 
 scritta è messa in circolazione per approvazione presso i membri del collegio giudicante. Il capoverso 1 si applica per analogia.
@@ -929,6 +981,12 @@ caso d’impedimento, firma un altro membro del collegio giudicante.
 
 statuito e dal cancelliere. In caso d’impedimento, firma un membro del Tribunale
 designato come sostituto dal giudice che ha statuito.
+14
+
+Tribunale amministrativo federale. R
+
+173.320.1
+
 3 Il giudice dell’istruzione firma le decisioni incidentali; è fatto salvo l’articolo 29
 
 capoverso 3. In caso d’impedimento, firma un membro del Tribunale designato
@@ -955,31 +1013,16 @@ Art. 38
 
 Diritto previgente: abrogazione e modifica
 
-1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200613 è
+1 Il regolamento del Tribunale amministrativo federale dell’11 dicembre 200618 è
 
 abrogato.
-2 Il regolamento del 6 agosto 2007 concernente l’organo di conciliazione del Tribu-
-
-nale amministrativo federale qui appresso è modificato come segue:
-…14
-
-13
-14
-
-14
-
-[RU 2006 5287]
-La mod. può essere consultata alla RU 2008 2189.
-
-Tribunale amministrativo federale. R
+2 …19
 
 Art. 39
 
-173.320.1
-
 Disposizione transitoria dell’articolo 19
 
-L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200215 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
+L’attribuzione dei giudici alle Corti da parte della Commissione giudiziaria conformemente all’articolo 173 numero 5 della legge del 13 dicembre 200220 sul Parlamento (disposizione transitoria dell’art. 40a) è vincolante fino al 31 dicembre 2008.
 Sono fatti salvi trasferimenti per motivi rilevanti secondo l’articolo 19 capoverso 3.
 Art. 40
 
@@ -989,14 +1032,28 @@ Disposizione transitoria dell’articolo 31
 l’attribuzione delle cause che il Tribunale amministrativo federale riprende dalle
 commissioni federali di ricorso o d’arbitrato o dai servizi dei ricorsi dei dipartimenti
 federali conformemente all’articolo 53 capoverso 2 LTAF.
+
+18
+19
+20
+
+[RU 2006 5287]
+La mod. può essere consultata alla RU 2008 2189.
+RS 171.10
+
+15
+
+173.320.1
 Art. 41
+
+Autorità giudiziarie federali
 
 Disposizioni transitorie degli articoli 32 e 35
 
 1 Ai procedimenti pendenti si applica il nuovo diritto.
 2 I collegi giudicanti costituiti secondo l’articolo 25 capoversi 1–3 del regolamento
 
-dell’11 dicembre 200616 del Tribunale amministrativo federale prima dell’entrata in
+dell’11 dicembre 200621 del Tribunale amministrativo federale prima dell’entrata in
 vigore del presente regolamento rimangono intatti.
 Art. 42
 
@@ -1004,19 +1061,17 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-15
+21
+
 16
 
-RS 171.10
 [RU 2006 5287]
-
-15
 
 173.320.1
 
-Autorità giudiziarie federali
+Tribunale amministrativo federale. R
 
-Allegato17
+Allegato22
 (art. 23 cpv. 6)
 
 Ripartizione delle cause
@@ -1026,9 +1081,7 @@ Prima corte
 
 La prima corte giudica le cause in materia di:
 
-17
-
-16
+22
 
 –
 
@@ -1133,9 +1186,11 @@ radio e televisione;
 Nuovo testo giusta il n. II della D del TAF del 17 nov. 2015, in vigore dal 1° lug. 2016
 (RU 2016 1373).
 
-Tribunale amministrativo federale. R
+17
 
 173.320.1
+
+Autorità giudiziarie federali
 
 –
 
@@ -1159,6 +1214,8 @@ rapporti di lavoro dei giudici e del personale del Tribunale penale federale.
 Seconda corte
 
 1 La seconda corte giudica le cause in materia di:
+
+18
 
 –
 
@@ -1260,11 +1317,8 @@ lotterie, giochi d’azzardo e case da gioco, sempre che non si tratti di tribut
 –
 
 accreditamento e designazione di laboratori di prova e di organismi di valutazione della conformità, di registrazione e d’omologazione;
-17
 
-173.320.1
-
-Autorità giudiziarie federali
+Tribunale amministrativo federale. R
 
 –
 
@@ -1289,6 +1343,8 @@ Banca nazionale svizzera;
 –
 
 vigilanza sugli istituti di credito e sulle borse;
+
+173.320.1
 
 –
 
@@ -1358,8 +1414,6 @@ Quarta e quinta corte
 ria d’asilo, in quanto non sia competente la sesta corte.
 2 La quarta e la quinta corte sono inoltre competenti per:
 
-18
-
 –
 
 la revoca di un’ammissione provvisoria pronunciata nell’ambito della procedura d’asilo;
@@ -1369,11 +1423,12 @@ la revoca di un’ammissione provvisoria pronunciata nell’ambito della procedu
 il diniego provvisorio d’entrata in Svizzera e l’assegnazione di un luogo di
 soggiorno all’aeroporto (diritto d’asilo);
 
-Tribunale amministrativo federale. R
-
-–
+19
 
 173.320.1
+–
+
+Autorità giudiziarie federali
 
 l’assistenza amministrativa o giudiziaria (in quanto di competenza della
 quarta e quinta corte).
@@ -1426,7 +1481,7 @@ all’estero;
 
 –
 
-aiuto sociale giusta la legge federale del 26 settembre 201418 concernente
+aiuto sociale giusta la legge federale del 26 settembre 201423 concernente
 persone e istituzioni svizzere all’estero;
 
 –
@@ -1436,7 +1491,7 @@ soggiorno all’aeroporto (diritto degli stranieri);
 
 –
 
-divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199719
+divieto di lasciare la Svizzera giusta la legge federale del 21 marzo 199724
 sulle misure per la salvaguardia della sicurezza interna;
 
 –
@@ -1456,16 +1511,10 @@ corte).
 
 d’asilo.
 
-18
-19
-
-RS 195.1
-RS 120
-
-19
-
-173.320.1
+23
+24
 
 20
 
-Autorità giudiziarie federali
+RS 195.1
+RS 120
