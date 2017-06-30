@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170601-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juni 2017)
+vom 4. April 2007 (Stand am 1. Juli 2017)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -761,8 +761,8 @@ Fassung gemäss Ziff. I der V des EFD vom 16. März 2016 (AS 2016 1093). Bereini
 gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), der OZD vom
 20. Okt. 2016 (AS 2016 3569), des EFD vom 28. Okt. 2016 (AS 2016 4031), vom
 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS 2016 4035), vom
-23. Nov. 2016 (AS 2016 4155), vom 21. April 2017 (AS 2017 2645) und vom
-24. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3233).
+24. Mai 2017 (AS 2017 3233) und vom 21. Juni 2017, in Kraft seit 1. Juli 2017
+(AS 2017 3573).
 
 631.012
 
@@ -1219,10 +1219,10 @@ brutto
 
 frei
 1.50
-6.00
-6.00
-8.––
-6.00
+6.50
+6.50
+9.––
+6.50
 20.—
 20.—
 20.—
@@ -1306,7 +1306,9 @@ zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
 zur menschlichen Ernährung ohne Futtermittelanfall
-zur menschlichen Ernährung ohne Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
@@ -1369,7 +1371,7 @@ brutto
 10.—
 10.—
 10.—
-10.—
+10.20
 8.80
 —.60
 
@@ -1397,7 +1399,7 @@ Futtermittelanfall
 40.—
 —.35
 10.—
-12.00
+12.60
 
 15
 

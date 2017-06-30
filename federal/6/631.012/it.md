@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170601-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° giugno 2017)
+del 4 aprile 2007 (Stato 1° luglio 2017)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -779,9 +779,8 @@ peso lordo
 Nuovo testo giusta il n. I dell’O del DFF del 16 mar. 2016 (RU 2016 1093). Aggiornato
 dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), della DGD del 20 ott. 2016
 (RU 2016 3569), del DFF del 28 ott. 2016 (RU 2016 4031), del 28 ott. 2016 (RU 2016
-4033), della DGD dell’11 nov. 2016 (RU 2016 4035), del 23 nov. 2016 (RU 2016 4155),
-del 21 apr. 2017 (RU 2017 2645) e del 24 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017
-3233).
+4033), della DGD dell’11 nov. 2016 (RU 2016 4035), del 24 mag. 2017 (RU 2017 3233)
+e del 21 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 3573).
 
 11
 
@@ -1193,8 +1192,9 @@ di derrate alimentari,
 con residui per il
 foraggiamento
 per la fabbricazione
-di derrate alimentari, con
-residui per il foraggiamento
+di derrate alimentari,
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il
@@ -1296,13 +1296,13 @@ esente
 
 1.50
 
-6.00
+6.50
 
-6.00
+6.50
 
-8.––
+9.––
 
-6.00
+6.50
 
 20.—
 20.—
@@ -1411,17 +1411,17 @@ Altri cereali lavorati di avena
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-Altri cereali lavorati, di avena
+Altri cereali lavorati di avena
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
-Avena per farina, mondata, contenente ancora circa 10 per cento di grani
+con residui per il
+foraggiamento
+Avena per farina, mondata, contenen- per la fabbricazione di
+prodotti finiti di avena per
+te ancora circa 10 per cento di grani
+l’alimentazione umana
 non mondati
 Altri cereali lavorati di granoturco
-
-per la fabbricazione di
-prodotti finiti di avena per
-l’alimentazione umana
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1443,7 +1443,7 @@ peso lordo
 10.—
 10.—
 10.—
-8.80
+10.20
 
 —.60
 10.—
@@ -1481,8 +1481,8 @@ Altri cereali lavorati di miglio
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione
 Altri cereali lavorati di orzo
+per la fabbricazione
 di derrate alimentari,
 con residui per il
 foraggiamento
@@ -1491,7 +1491,7 @@ foraggiamento
 
 Altri cereali lavorati, di orzo
 
-10.00
+10.—
 
 1104.
 1104.
@@ -1583,8 +1583,8 @@ peso lordo
 40.—
 —.35
 
-10.00
-12.00
+10.—
+12.60
 
 10.—
 28.80
@@ -3498,8 +3498,8 @@ a riscaldamento elettrico)
 della voce di tariffa 6301
 o biancheria da letto della
 voce di tariffa 6302
-Indumenti in stoffa non tessuta di
 per utilizzo negli ospedali
+Indumenti in stoffa non tessuta di
 polipropilene o polietilene, utilizzabili e nelle cliniche
 una sola volta
 Altri manufatti confezionati in stoffa per utilizzo negli ospedali
