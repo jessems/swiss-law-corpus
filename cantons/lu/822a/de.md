@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822a"
 title: "Personalreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/61746/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/61747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11662"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822a
 Personalreglement
 für die Luzerner Psychiatrie
-vom 22. November 2007 (Stand 1. Januar 2016)
+vom 22. November 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -138,6 +138,13 @@ Praktika mit Ausbildungsvereinbarungen,
 e.
 Belegärztinnen und -ärzte sowie Médecins adjoints.
 
+3a Arbeitszeit *
+§ 3a *
+1
+
+Die allgemeine wöchentlich Arbeitszeit der Angestellten im Vollamt beträgt im Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Vorbehalten
+bleiben die Sonderbestimmungen für Ärztinnen und Ärzte gemäss Anhang 1 des Reglements.
+
 4 Rechte
 § 4
 
@@ -145,6 +152,10 @@ Dienstaltersgeschenk
 Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und
 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
 1
+
+4
+
+Nr. 822a
 
 2
 
@@ -161,10 +172,6 @@ auf das Dienstaltersgeschenk.
 
 Ordentlicher Ferienanspruch und Ferienbezug
 Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
-
-4
-
-Nr. 822a
 
 Massgebendes Alter:
 
@@ -210,6 +217,10 @@ In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
 
 Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In begründeten Fällen kann die Direktorin oder der Direktor Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
 
+Nr. 822a
+
+5
+
 § 4d *
 
 Überstunden
@@ -226,10 +237,6 @@ möglich, die ohne Zuschlag geleistet wird.
 3
 
 Der Anspruch auf Ausgleich oder Vergütung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
-
-Nr. 822a
-
-5
 
 § 5
 1
@@ -258,14 +265,17 @@ die Anteile.
 2
 
 Die Direktorin oder der Direktor wählt auf Amtsdauer eine Fonds-Kommission. Diese
-besteht aus je einer Vertretung des Personalmanagements und der Personalkommission
-sowie einer Vertretung des zuständigen Bereichs. *
+besteht aus je einer Vertretung des Geschäftsbereichs Human Resources (Geschäftsbereich HR) und der Personalkommission sowie einer Vertretung des zuständigen Bereichs. *
 3
 
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
-um Leistungen bis 10 000 Franken entscheidet die Leitung des Personalmanagements,
+um Leistungen bis 10 000 Franken entscheidet die Leitung des Geschäftsbereichs HR,
 bis 50 000 die Direktorin oder der Direktor und über höhere Leistungen der Spitalrat.
-Die Entscheide werden vom Personalmanagement vollzogen. *
+Die Entscheide werden vom Geschäftsbereich HR vollzogen. *
+
+6
+
+Nr. 822a
 
 § 7
 
@@ -293,10 +303,6 @@ den zukünftigen Erwerbsmöglichkeiten.
 § 7c *
 
 …
-
-6
-
-Nr. 822a
 
 5 Verschiedene Bestimmungen
 § 8
@@ -328,6 +334,10 @@ Die Direktorin oder der Direktor kann für die Lohnfortzahlung bei Krankheit ein
 Krankentaggeldversicherung abschliessen.
 1
 
+Nr. 822a
+
+7
+
 § 10b *
 
 Anerkennung
@@ -338,6 +348,43 @@ Die Direktorin oder der Direktor kann den Angestellten bei ausserordentlichem En
 
 Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
 
+§ 10c *
+
+Funktionszulage
+Den Angestellten kann eine Funktionszulage bis zu 25 Prozent des Lohns zugesprochen werden, wenn ihnen besonders qualifizierte Arbeiten oder eine zusätzliche Verantwortung übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+1
+
+2
+
+Die Höhe der Funktionszulage wird durch die entstehende Mehrbelastung, die zusätzliche Verantwortung sowie den Wert der zusätzlichen Arbeit bestimmt.
+3
+
+Die Funktionszulage wird in der Regel jeweils auf maximal zwei Jahre befristet. Sie
+wird erneuert, solange die damit verbundenen zusätzlichen Arbeiten oder die zusätzliche
+Verantwortung übertragen bleiben. Werden diese wesentlich verändert, kann die Zulage
+angepasst werden.
+
+§ 10d *
+
+Arbeitsmarktzulage
+Den Angestellten kann eine Arbeitsmarktzulage zur Gewinnung oder Erhaltung bis zu
+25 Prozent des Lohns zugesprochen werden.
+1
+
+2
+
+Die Zulage kann befristet oder unbefristet zugesprochen werden. Bei unbefristeten Zulagen wird regelmässig, mindestens jedoch alle zwei Jahre, geprüft, ob die Voraussetzungen noch erfüllt sind.
+
+§ 10e *
+
+Leistungszulage
+Den Angestellten kann eine Leistungszulage bis zu 25 Prozent des Lohns für ausserordentliche Leistungen, welche nicht bereits mit der individuellen Lohnanpassung abgegolten sind, ausgerichtet werden.
+1
+
+2
+
+Die Leistungszulage ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
+
 6 Zuständigkeit
 § 11
 
@@ -346,17 +393,19 @@ Zuständig für die Anstellung und die Entlassung von Chefärztinnen und -ärzte
 Spitalrat auf Antrag der Direktorin oder des Direktors.
 1
 
+8
+
+Nr. 822a
+
 2
 
 Für die Anstellung und Entlassung aller übrigen Mitarbeiter ist die Direktorin oder der
-Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personalmanagement delegieren. *
-
-Nr. 822a
+Direktor zuständig. Sie oder er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Geschäftsbereich HR delegieren. *
 
 § 12
 
 Übrige Personalentscheide
-Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an das Personalmanagement delegieren. *
+Zuständige Behörde für die übrigen Personalentscheide ist die Direktorin oder der Direktor. Sie oder er kann die Befugnis an den Geschäftsbereich HR delegieren. *
 1
 
 7 Sonderbestimmungen
@@ -373,23 +422,25 @@ Für das ärztliche Personal gelten im Weiteren die Bestimmungen gemäss Anhang.
 Inkrafttreten
 Das Personalreglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
-7
-
-8
-
 Nr. 822a
+
+9
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 § 1 Abs. 3
 § 1 Abs. 4
+Titel 3a
+§ 3a
 § 4a
 § 4b
 § 4c
 § 4d
 § 5 Abs. 3
 § 6 Abs. 2
+§ 6 Abs. 2
+§ 6 Abs. 3
 § 6 Abs. 3
 § 7a
 § 7a
@@ -399,7 +450,12 @@ Erlass
 § 7c
 § 10a
 § 10b
+§ 10c
+§ 10d
+§ 10e
 § 11 Abs. 2
+§ 11 Abs. 2
+§ 12 Abs. 1
 § 12 Abs. 1
 Anhang 1
 Anhang 1
@@ -409,13 +465,17 @@ Beschlussdatum
 22.11.2007
 12.11.2015
 12.11.2015
+18.05.2017
+18.05.2017
 12.11.2015
 12.11.2015
 12.11.2015
 12.11.2015
 12.11.2015
 12.11.2015
+18.05.2017
 12.11.2015
+18.05.2017
 21.11.2013
 12.11.2015
 21.11.2013
@@ -424,8 +484,13 @@ Beschlussdatum
 12.11.2015
 12.11.2015
 12.11.2015
+18.05.2017
+18.05.2017
+18.05.2017
 12.11.2015
+18.05.2017
 12.11.2015
+18.05.2017
 13.11.2014
 18.12.2014
 12.11.2015
@@ -434,13 +499,17 @@ Inkrafttreten
 01.01.2008
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
 01.01.2016
+01.07.2017
 01.01.2014
 01.01.2016
 01.01.2014
@@ -449,8 +518,13 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
 01.01.2016
+01.07.2017
 01.01.2016
+01.07.2017
 01.01.2015
 01.01.2015
 01.01.2016
@@ -464,6 +538,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -474,6 +552,11 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 Inhalt geändert
@@ -484,13 +567,17 @@ Fundstelle G
 G 2007 620
 G 2015 324
 G 2015 324
+G 2017-063
+G 2017-063
 G 2015 324
 G 2015 324
 G 2015 324
 G 2015 324
 G 2015 324
 G 2015 324
+G 2017-063
 G 2015 324
+G 2017-063
 G 2013 592
 G 2015 324
 G 2013 592
@@ -499,15 +586,20 @@ G 2013 592
 G 2015 324
 G 2015 324
 G 2015 324
+G 2017-063
+G 2017-063
+G 2017-063
 G 2015 324
+G 2017-063
 G 2015 324
+G 2017-063
 G 2014 386
 G 2015 14
 G 2015 324
 
-Nr. 822a
+10
 
-9
+Nr. 822a
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -534,6 +626,15 @@ Beschlussdatum
 12.11.2015
 12.11.2015
 12.11.2015
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
 
 Inkrafttreten
 01.01.2008
@@ -559,6 +660,15 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -584,6 +694,15 @@ Anhang 1
 § 11 Abs. 2
 § 12 Abs. 1
 Anhang 1
+Titel 3a
+§ 3a
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 10c
+§ 10d
+§ 10e
+§ 11 Abs. 2
+§ 12 Abs. 1
 
 Änderung
 Erstfassung
@@ -609,6 +728,15 @@ eingefügt
 geändert
 geändert
 Inhalt geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 
 Fundstelle G
 G 2007 620
@@ -634,6 +762,15 @@ G 2015 324
 G 2015 324
 G 2015 324
 G 2015 324
+G 2017-063
+G 2017-063
+G 2017-063
+G 2017-063
+G 2017-063
+G 2017-063
+G 2017-063
+G 2017-063
+G 2017-063
 
 Nr. 822a-A1
 
