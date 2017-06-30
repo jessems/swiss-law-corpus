@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2016-09-08"
-source: "https://www.lexfind.ch/tolv/13117/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/13119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 zum Gesetz über die Organisation und die
 Geschäftsführung des Landrats (Geschäftsordnung des
 Landrats)
-Vom 21. November 1994 (Stand 8. September 2016)
+Vom 21. November 1994 (Stand 1. Juli 2017)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 70 Absatz 2 der Kantonsverfassung1),
 beschliesst:
@@ -79,14 +79,13 @@ anderen Gründen, so informiert das Landratspräsidium den Landrat und veranlass
 § 7
 Dokumentation
 1
-Die Ratsmitglieder erhalten bei ihrem Amtsantritt die zur Beratung der Geschäfte notwendigen Unterlagen, das Handbuch des Landrats, das Amtsblatt
-mit der fortlaufenden Chronologischen Gesetzessammlung, den Amtskalender
-und auf Wunsch die Systematische Gesetzessammlung.
+Die Ratsmitglieder erhalten bei ihrem Amtsantritt die notwendigen Unterlagen
+und das Amtsblatt mit der fortlaufenden Chronologischen Gesetzessammlung. *
 § 8
 Weiterbildung
 1
-Die Geschäftsleitung organisiert für die Ratsmitglieder Kurse zur Einführung
-in die parlamentarische Arbeit und zur politischen Weiterbildung. *
+Die Landeskanzlei organisiert im Auftrag der Geschäftsleitung für die Ratsmitglieder Kurse zur Einführung in die parlamentarische Arbeit und zur politischen
+Weiterbildung. *
 2
 Sie kann Ratsmitgliedern die Teilnahme an Kursen ermöglichen, die von
 anderer Seite durchgeführt werden. *
@@ -110,8 +109,8 @@ Partei- und Öffentlichkeitsarbeit, Verpflegung, Erwerbsausfall, Betreuungsaufga
 3
 Sitzungsgelder werden für die Teilnahme an den Sitzungen des Landrats, der
 Geschäftsleitung, der Kommissionen und der Subkommissionen sowie für die
-Ausarbeitung von Kommissionsberichten ausgerichtet. Jede angebrochene
-Stunde wird als ganze entschädigt. *
+Ausarbeitung von Kommissionsberichten ausgerichtet. Angebrochene Stunden
+werden auf die nächste halbe Stunde aufgerundet. *
 4
 Als Wegentschädigung kann ein Jahresabonnement des regionalen Tarifverbundes bezogen werden.
 2
@@ -119,7 +118,8 @@ Als Wegentschädigung kann ein Jahresabonnement des regionalen Tarifverbundes be
 § 10
 Ausserordentliche Entschädigungen
 1
-Das Landratspräsidium und die Präsidien der Kommissionen und Subkommissionen erhalten das doppelte Sitzungsgeld. *
+Für die Sitzungsleitung erhalten das Landratspräsidium und die Präsidien der
+Kommissionen und Subkommissionen das doppelte Sitzungsgeld. *
 2
 Das Landratspräsidium bezieht zusätzlich eine jährliche Repräsentationsentschädigung von CHF 5'940. *
 3
@@ -254,14 +254,13 @@ Beizug von Sachverständigen
 1
 Die Kommissionen können unter Mitteilung an die Direktionsvorstehenden
 und das Gerichtspräsidium ausserhalb der Verwaltung und der Gerichte stehende Sachverständige einladen. *
+2
+Entstehen dadurch Kosten, sind diese vorgängig der Geschäftsleitung zur
+Genehmigung zu unterbreiten. *
 § 20 *
 
 …
 
-§ 21
-Unterlagen
-1
-Der Regierungsrat (in der Regel die zuständige Direktion) hat den Kommissionen auf deren Verlangen insbesondere die Vorentwürfe zu Rechtssetzungsarbeiten, die Vernehmlassungseingaben und die Gutachten von Sachverständigen vorzulegen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -270,12 +269,14 @@ GS 32.77
 
 131.1
 
-Die Landeskanzlei stellt den Kommissionen die Landratsprotokolle von
-Grundsatzdebatten, Eintretensdebatten und 1. Lesungen zu.
+§ 21
+Unterlagen
+1
+Der Regierungsrat (in der Regel die zuständige Direktion) hat den Kommissionen auf deren Verlangen insbesondere die Vorentwürfe zu Rechtssetzungsarbeiten, die Vernehmlassungseingaben und die Gutachten von Sachverständigen vorzulegen.
+2
+…*
 3
 Der Regierungsrat bringt der Finanzkommission und den zuständigen ständigen Kommissionen die Leistungsaufträge gemäss § 4 des Dekrets zum Finanzhaushaltsgesetz1) und deren Änderungen zusammen mit dem Voranschlag zur Kenntnis. *
-2
-
 § 22
 Zuweisung eines Geschäfts an mehrere Kommissionen
 1
@@ -303,11 +304,6 @@ Präsidien der Kommissionen sind für die zeit- und sachgerechte Erledigung der
 Aufträge verantwortlich. *
 3
 Die Kommissionen können das übrige Verfahren im Rahmen der Geschäftsordnung selbständig regeln.
-§ 25
-Stellvertretung
-1
-Die Fraktionen bestimmen für jede Kommission neben den ihnen zustehenden Mitgliedern 1 Stellvertreter oder 1 Stellvertreterin. Hat eine Fraktion Anspruch auf 3 Kommissionssitze oder mehr, bestimmt sie 2 Stellvertreter oder
-Stellvertreterinnen. *
 
 1) GS 32.587, SGS 310.1
 
@@ -319,13 +315,18 @@ GS 32.77
 
 131.1
 
+§ 25
+Stellvertretung
+1
+Die Fraktionen bestimmen für jede Kommission neben den ihnen zustehenden Mitgliedern 1 Stellvertreter oder 1 Stellvertreterin. Hat eine Fraktion Anspruch auf 3 Kommissionssitze oder mehr, bestimmt sie 2 Stellvertreter oder
+Stellvertreterinnen. *
 § 26
 Protokolle
 1
 Die Protokolle werden von den Kommissionen genehmigt. Sie werden neben
 den Kommissions- und Ersatzmitgliedern folgenden Personen regelmässig zugestellt:
 a. * Den Mitgliedern des Regierungsrats;
-b. * den Fraktionspräsidien auf deren Verlangen;
+b. * …
 c. * den Mitgliedern der Geschäftsleitung auf deren Verlangen;
 d.
 je einem Vertreter oder einer Vertreterin jener Parteien, die nicht Fraktionsgrösse erreichen, auf dessen oder deren Verlangen.
@@ -334,7 +335,8 @@ Die übrigen Ratsmitglieder können die Protokolle jederzeit einsehen und im
 Einzelfall beziehen.
 3
 Die Kommissionen sind befugt, ihre Protokolle ganz oder teilweise vertraulich
-zu erklären und den Kreis der einsichts- und bezugsberechtigten Personen einzuschränken.
+zu erklären und so den Kreis der einsichts- und bezugsberechtigten Personen
+einzuschränken. *
 § 26a
 Hinweis auf die Wahrung des Amtsgeheimnisses
 1
@@ -349,9 +351,9 @@ Hearings
 Die Kommissionen beraten und beschliessen in der Regel nach Abschluss
 der Hearings und in Abwesenheit der befragten Personen.
 2
-Wenn kantonale Beamtinnen und Beamte oder Angestellte zu einem Hearing
-eingeladen werden, ist die zuständige Direktion oder das zuständige Gericht
-davon in Kenntnis zu setzen.
+Wenn Mitarbeitende der kantonalen Verwaltung oder der Gerichte zu einem
+Hearing eingeladen werden, ist die zuständige Behörde davon in Kenntnis zu
+setzen. *
 § 28
 Information der Medien
 1
@@ -359,11 +361,7 @@ Die Kommissionen können durch Medieninformationen die Öffentlichkeit über
 ihre Verhandlungen orientieren.
 2
 Die Kommissionen können Medienkonferenzen durchführen. *
-§ 29
-Berichterstattung
-1
-Die Kommissionen bestimmen für jeden Beratungsgegenstand einen Berichterstatter oder eine Berichterstatterin. Liegen Minderheitsanträge vor, so sind
-sie mit Begründung in die Berichte aufzunehmen. Sie können durch einen Berichterstatter oder eine Berichterstatterin der Minderheit vor dem Landrat vertreten werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -372,6 +370,12 @@ GS 32.77
 
 131.1
 
+§ 29
+Berichterstattung
+1
+Die Kommissionen bestimmen für jeden Beratungsgegenstand einen Berichterstatter oder eine Berichterstatterin. Liegen Minderheitsanträge vor, so sind
+sie mit Begründung in die Berichte aufzunehmen. Sie können durch einen Berichterstatter oder eine Berichterstatterin der Minderheit vor dem Landrat vertreten werden.
+2
 Die Minderheiten haben das Recht, gleichzeitig mit dem Kommissionsbericht
 eigene Berichte zu veröffentlichen.
 3
@@ -380,8 +384,6 @@ Antrag auf Kenntnisnahme stellen.
 4
 Beschliesst eine Kommission, eine Vorlage vorläufig zurückzustellen, so hat
 sie dem Landrat einen entsprechenden Antrag zu unterbreiten.
-2
-
 3.2.2 Ständige Kommissionen
 § 30
 Bestand, Wahl und Amtsdauer
@@ -389,9 +391,7 @@ Bestand, Wahl und Amtsdauer
 Die ständigen Kommissionen des Landrats sind:
 a.
 die Bau- und Planungskommission;
-*
-b.
-die Bildungs- , Kultur- und Sportkommission;
+b. * die Bildungs- , Kultur- und Sportkommission;
 c.
 die Finanzkommission (vgl. § 62 des Landratsgesetzes);
 d.
@@ -421,18 +421,18 @@ c.
 den privaten und öffentlichen Verkehr;
 d.
 den Erwerb von Land und Liegenschaften für Bauvorhaben des Kantons.
-2
-... *
-3
-Die Bau- und Planungskommission besteht aus 13 Mitgliedern.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
-9
-
 131.1
+
+9
+2
+3
+
+... *
+Die Bau- und Planungskommission besteht aus 13 Mitgliedern.
 
 § 32
 Bildungs-, Kultur- und Sportkommission *
@@ -463,9 +463,7 @@ Die Finanzkommission behandelt zuhanden des Landrats:
 a. * Vorlagen, die das Steuerwesen betreffen;
 b.
 alle anderen Vorlagen, die in den Geschäftsbereich der Finanz- und Kirchendirektion fallen, soweit sie nicht das Personalwesen betreffen;
-*
-c.
-die Jahresrechnungen der Kantonalbank, der Basellandschaftlichen Pensionskasse, der staatlichen Fonds und Stiftungen und der unselbständigen öffentlich-rechtlichen Organisationen;
+c. * die Jahresrechnungen der Kantonalbank, der Basellandschaftlichen Pensionskasse, der staatlichen Fonds und Stiftungen und der unselbständigen öffentlich-rechtlichen Organisationen;
 d. * das Regierungsprogramm.
 2
 Im übrigen richten sich die Aufgaben der Finanzkommission nach § 62 des
@@ -484,35 +482,30 @@ Sie behandelt zuhanden des Landrates: *
 *
 a.
 ...
-b. * den Amtsbericht im Jahresbericht des Regierungsrates;
+b. * …
 c.
 die Vorlage des Regierungsrates über den Stand der Bearbeitung der
 Motionen und Postulate, die nicht innert der gesetzlichen Frist seit der
 Überweisung erfüllt worden sind.
-2
-Die Geschäftsprüfungskommission besteht aus 15 Mitgliedern.
-3
-…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
 10
+2
+3
 
 131.1
+
+Die Geschäftsprüfungskommission besteht aus 15 Mitgliedern.
+…*
 
 § 34a * Interparlamentarische Geschäftsprüfungskommissionen
 1
 Die Aufgaben der Interparlamentarischen Geschäftsprüfungskommissionen
 richten sich nach § 61a des Landratsgesetzes und den jeweiligen Staatsverträgen.
 2
-Sie behandeln insbesondere zuhanden des Landrates:
-a.
-Berichte über den Vollzug der Staatsverträge;
-b.
-Geschäftsberichte und Jahresrechnungen der interkantonalen Institutionen;
-c.
-Anträge zu Änderungen der Staatsverträge oder zu besonderen oberaufsichtsrechtlichen Massnahmen.
+…*
 § 35 *
 Justiz- und Sicherheitskommission
 1
@@ -557,6 +550,7 @@ Petitionskommission
 Die Petitionskommission prüft in der Regel die an den Landrat gerichteten Petitionen, Bürgerrechtsgesuche und Begnadigungsgesuche.
 2
 ... *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -670,12 +664,11 @@ sie vermittelt Arbeitsräume für die Ratsmitglieder;
 e.
 sie betreut Besucherinnen und Besucher, die den Landrat in Gruppen besuchen.
 2
-Die Landeskanzlei unterstützt die Kommissionen, Subkommissionen und soweit als möglich auch die Fraktionen, indem sie:
-a.
-administrative Aufgaben, insbesondere im Versandwesen, übernimmt;
-b. * für Präsidien sowie für Berichterstatter und Berichterstatterinnen Bürogeräte bereitstellt;
-c.
-bei der Erstellung von Kommissionsberichten mitwirkt.
+Die Landeskanzlei unterstützt die Kommissionen, Subkommissionen und so
+weit als möglich auch die Fraktionen, indem sie administrative Aufgaben übernimmt und bei der Erstellung von Kommissionsberichten mitwirkt. *
+a. * …
+b. * …
+c. * …
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -700,8 +693,7 @@ Motionen und Postulate sind bis 15 Minuten nach dem Beginn der Landratssitzung s
 können an der gleichen Sitzung mündlich begründet werden.
 *
 
-Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. Er kann sie jedoch
-vor diesem Entscheid an eine Kommission weisen.
+Der Landrat berät Motionen und Postulate an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob sie an den Regierungsrat überwiesen werden sollen. *
 2bis
 Beantragt der Regierungsrat die Ablehnung einer Motion oder eines Postulats, oder die Umwandlung einer Motion in ein Postulat, so hat er seinen Antrag
 schriftlich zu begründen. *
@@ -787,25 +779,23 @@ Adressaten oder Adressatinnen zugestellt.
 Fragestunde
 1
 Die Fragestunde findet zu Beginn der Nachmittagssitzung statt. Es können
-höchstens 3 Unterfragen gestellt werden. Diese sind knapp formuliert und unterzeichnet bis spätestens am Montag vor der jeweiligen Sitzung bei der
+höchstens 3 Unterfragen gestellt werden. Diese sind knapp formuliert bis spätestens am Montag, 17.00 Uhr, vor der jeweiligen Sitzung schriftlich bei der
 Landeskanzlei einzureichen. *
 2
 Die schriftlichen Fragen werden von der Landeskanzlei zusammengestellt
-und dem Landrat ausgeteilt. Sie werden vom Regierungsrat möglichst kurz beantwortet.
+und dem Landrat zusammen mit den Antworten des Regierungsrates ausgeteilt. *
 3
-Der Fragesteller oder die Fragestellerin ist berechtigt, nach der Antwort bis zu
-2 Zusatzfragen zu stellen. Jedes andere Ratsmitglied kann eine weitere Zusatzfrage stellen.
+Der Fragesteller oder die Fragestellerin ist berechtigt, bis zu 2 Zusatzfragen
+zu stellen. Jedes andere Ratsmitglied kann 1 weitere Zusatzfrage stellen. *
 4
-Die Fragestunde dauert in der Regel nicht länger als 30 Minuten. Fragen, die
-in der Fragestunde nicht mehr behandelt werden können, werden schriftlich beantwortet. Die Antwort wird dem Fragesteller oder der Fragestellerin zugestellt
-und dem Protokoll beigefügt. *
+Die Fragestunde dauert in der Regel nicht länger als 30 Minuten. *
 § 52
 Schriftliche Anfrage
 1
 Schriftliche Anfragen sind mit präzisen Fragen und kurzer Begründung bis
 15 Minuten nach dem Beginn der Landratssitzung unterzeichnet beim Landratspräsidium einzureichen. *
 2
-Die Antwort wird allen Ratsmitgliedern zugestellt.
+Die Antwort wird veröffentlicht. *
 4.2 Parlamentarische Initiative
 § 53
 Einreichung und Überweisung
@@ -815,7 +805,11 @@ Sie können an der gleichen Sitzung mündlich begründet werden. *
 2
 Der Landrat berät parlamentarische Initiativen an einer der folgenden Landratssitzungen im Anschluss an die Stellungnahme des Regierungsrats. Er entscheidet, ob die parlamentarische Initiative an eine Kommission überwiesen
 werden soll.
-
+§ 54
+Vorberatung durch die Kommission
+1
+Die Kommission berät die parlamentarische Initiative. Sie kann Änderungen
+vorschlagen oder einen Gegenvorschlag ausarbeiten.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -824,16 +818,12 @@ GS 32.77
 
 131.1
 
-§ 54
-Vorberatung durch die Kommission
-1
-Die Kommission berät die parlamentarische Initiative. Sie kann Änderungen
-vorschlagen oder einen Gegenvorschlag ausarbeiten.
-2
 Ist das Ratsmitglied, welches die parlamentarische Initiative eingereicht hat,
 nicht Mitglied der Kommission, so wird es von ihr angehört.
 3
 Die Kommission unterbreitet das Ergebnis ihrer Beratungen dem Regierungsrat und interessierten Kreisen zur Stellungnahme.
+2
+
 § 55
 Antrag der Kommission an den Landrat
 1
@@ -850,7 +840,7 @@ Der Regierungsrat nimmt in der Beratung Stellung zur Vorlage.
 § 57
 Frist
 1
-Vorlagen können beraten werden, wenn sie den Ratsmitgliedern 8 Tage vorher zugestellt worden sind.
+Vorlagen können beraten werden, wenn sie den Ratsmitgliedern 8 Tage vorher zugänglich gemacht worden sind. *
 2
 Der Landrat kann mit 2/3 der Stimmenden Ausnahmen von Absatz 1 beschliessen. *
 § 58
@@ -868,14 +858,17 @@ d.
 Erörterungen über die rechtlichen Auswirkungen der Vorlage;
 e.
 Ausführungen über die finanziellen, volkswirtschaftlichen und wesentlichen regionalen Auswirkungen der Vorlage;
-bis *
-e . Ausführungen über die finanziellen und die übrigen Auswirkungen der
+ebis. * Ausführungen über die finanziellen und die übrigen Auswirkungen der
 Vorlage auf die Gemeinden;
 f.
 einen Hinweis auf die Übereinstimmung oder Nichtübereinstimmung mit
 dem Regierungsprogramm oder mit dem Jahresprogramm;
 g.
 Ausführungen über die Behandlung parlamentarischer Vorstösse.
+*
+h.
+Ausführungen über allfällige Auswirkungen im Informatikbereich.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -884,8 +877,6 @@ GS 32.77
 
 17
 
-h. * Ausführungen über allfällige Auswirkungen im Informatikbereich.
-2
 Vorlagen zu Informatikprojekten müssen Auskunft geben über: *
 a.
 die federführende Direktion, die Projektleitung und den Steuerungsausschuss;
@@ -903,6 +894,8 @@ g.
 das interne und externe Projektcontrolling;
 h.
 die Risiken und den Umgang mit Risiken.
+2
+
 4.4 Regierungsplanung und Rechenschaftsberichte
 § 59
 Grundlegende Pläne staatlicher Tätigkeiten
@@ -963,6 +956,8 @@ b.
 die Vorlage zur Änderung oder Prüfung zurückzuweisen ist;
 c.
 die Vorlage durch Nichteintreten zu erledigen ist.
+1bis
+Ist der Kommissionsantrag ohne Gegenstimme erfolgt und ist Eintreten unbestritten, findet keine Eintretensdebatte statt. *
 2
 Wird kein Antrag auf Nichteintreten oder Rückweisung gestellt, so gilt Eintreten als beschlossen.
 2bis
@@ -985,10 +980,7 @@ Vorlagen beschlossen werden.
 Partnerschaftliche Vorlagen werden zweimal beraten, wenn der Landrat zu
 einem vorhergehenden Beschluss des Grossen Rates oder der Grosse Rat zu
 einem vorhergehenden Beschluss des Landrates eine Differenz schafft. *
-2
-Die beiden Lesungen finden in der Regel an 2 verschiedenen Sitzungstagen
-statt. Die Schlussabstimmung über die Annahme oder Verwerfung der Vorlage
-wird erst nach der letzten Beratung durchgeführt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -996,6 +988,11 @@ GS 32.77
 19
 
 131.1
+
+Die beiden Lesungen finden in der Regel an 2 verschiedenen Sitzungstagen
+statt. Die Schlussabstimmung über die Annahme oder Verwerfung der Vorlage
+wird erst nach der letzten Beratung durchgeführt.
+2
 
 4.6 Besondere Geschäfte
 § 67
@@ -1025,21 +1022,13 @@ koordinieren.
 § 70
 Berichte
 1
-Der Regierungsrat und die Kommissionen können dem Landrat Berichte zuleiten, die lediglich der Orientierung und der Standortbestimmung dienen und
-keine Anträge enthalten.
+Der Regierungsrat und die Kommissionen können dem Landrat Berichte vorlegen, die lediglich der Orientierung und der Standortbestimmung dienen. *
 2
 Der Landrat kann darüber auf Beschluss der Geschäftsleitung eine Debatte
 führen. *
 3
 Der Landrat kann Berichte zustimmend oder ablehnend zur Kenntnis nehmen. Mit der Kenntnisnahme ist das Geschäft erledigt. *
-§ 71
-Erklärungen
-1
-Der Regierungsrat kann zu wichtigen Ereignissen, zu eigenen Beschlüssen
-und zu Berichten aus der kantonalen Verwaltung oder von dritter Seite vor dem
-Landrat mündliche Erklärungen abgeben.
-2
-Der Landrat kann darüber eine Debatte durchführen.
+
 1) GS 29.704, SGS 160
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1049,6 +1038,15 @@ GS 32.77
 20
 
 131.1
+
+§ 71
+Erklärungen
+1
+Der Regierungsrat kann zu wichtigen Ereignissen, zu eigenen Beschlüssen
+und zu Berichten aus der kantonalen Verwaltung oder von dritter Seite vor dem
+Landrat mündliche Erklärungen abgeben.
+2
+Der Landrat kann darüber eine Debatte durchführen.
 
 5 Sitzungen des Landrats
 5.1 Einberufung und Beschlussfähigkeit
@@ -1071,7 +1069,7 @@ kann das Landratspräsidium eine Verlängerung um höchstens eine halbe Stunde a
 Verhandlungsfähigkeit
 1
 Wird während der Landratssitzung die Verhandlungsfähigkeit bezweifelt, so
-muss sie das Landratspräsidium feststellen lassen. Ist der Landrat nicht ver handlungsfähig, so hebt das Landratspräsidium die Sitzung auf. *
+muss sie das Landratspräsidium feststellen lassen. Ist der Landrat nicht ver handlungsfähig, so beendet das Landratspräsidium die Sitzung. *
 2
 Die Präsenz und die Verhandlungsfähigkeit werden durch den Landschreiber
 oder die Landschreiberin festgestellt.
@@ -1083,14 +1081,6 @@ Die Geschäftsleitung legt Inhalt und Reihenfolge der Traktandenliste für die
 nächste Landratssitzung nach der vorangehenden Landratssitzung fest. *
 1bis
 In zwingenden Fällen kann das Landratspräsidium am Sitzungstag eine Änderung der Reihenfolge der Traktandenliste anordnen. *
-2
-Am Sitzungstag können neue Geschäfte nur mit Zustimmung von 2/3 der
-Stimmenden aufgenommen werden. *
-3
-Am Sitzungstag können Geschäfte mit einfachem Mehr von der Traktandenliste abgesetzt werden. Parlamentarische Vorstösse können unter derselben
-Bedingung nur abgesetzt werden, wenn der Urheber oder die Urheberin des
-Vorstosses abwesend ist und keine Stellvertretung bestimmt worden ist.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1098,6 +1088,14 @@ GS 32.77
 21
 
 131.1
+
+Am Sitzungstag können neue Geschäfte nur mit Zustimmung von 2/3 der
+Stimmenden aufgenommen werden. *
+3
+Am Sitzungstag können Geschäfte mit einfachem Mehr von der Traktandenliste abgesetzt werden. Parlamentarische Vorstösse können unter derselben
+Bedingung nur abgesetzt werden, wenn der Urheber oder die Urheberin des
+Vorstosses abwesend ist und keine Stellvertretung bestimmt worden ist.
+2
 
 § 76
 Redeordnung
@@ -1135,17 +1133,13 @@ Sachanträge
 Sachanträge haben die Annahme, Änderung oder Verwerfung einer Vorlage
 oder einzelner Teile einer Vorlage zum Gegenstand.
 2
-Sachanträge sind dem Landratspräsidium schriftlich und unterzeichnet einzureichen. Sie werden nach Möglichkeit durch die Landeskanzlei vervielfältigt und
-ausgeteilt. *
+Sachanträge sind dem Landratspräsidium schriftlich einzureichen. *
 § 79
 Budgetanträge
 1
 Anträge zum Voranschlag bezwecken:
 a.
 die Aufnahme einer neuen Ausgabe oder
-b.
-die Änderung oder Streichung einer im Entwurf des Voranschlags enthaltenen Ausgabe.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1154,14 +1148,16 @@ GS 32.77
 
 131.1
 
+b.
+
+die Änderung oder Streichung einer im Entwurf des Voranschlags enthaltenen Ausgabe.
+2
 Sie sind spätestens an der 2. ordentlichen Oktober-Landratssitzung einzureichen. Sofern nur eine ordentliche Oktober-Landratssitzung stattfindet, sind sie
 spätestens an der ersten November-Landratssitzung einzureichen. Sie können
 an der Sitzung, an der sie dem Landrat bekanntgegeben werden, mündlich begründet werden. *
 3
 Regierungsrat und Finanzkommission haben bei der Beratung des Voranschlags dazu Stellung zu nehmen. Weitergehende Anträge zum Voranschlag
 können nicht mehr gestellt werden.
-2
-
 § 80
 Ordnungsanträge
 1
@@ -1174,11 +1170,10 @@ c.
 Rückweisung von Vorlagen nach beschlossenem Eintreten;
 d.
 Schluss der Rednerliste;
-*
-e.
-Rückkommen auf gefasste Beschlüsse nach Abschluss der Detailberatung und vor der Schlussabstimmung;
-f.
-Unterbrechung oder Aufhebung der Landratssitzung.
+bis *
+d . Schluss der Beratung gemäss § 82 Absatz 2;
+e. * Rückkommen auf gefasste Beschlüsse nach Abschluss der Detailberatung und vor der Schlussabstimmung;
+f. * Unterbrechung oder Beendigung der Landratssitzung.
 2
 Wird ein Ordnungsantrag während der Beratung eines Sachgeschäftes gestellt, so ist die Beratung auf diesen Ordnungsantrag zu beschränken und darüber abzustimmen, bevor die allgemeine Beratung weitergeführt wird.
 § 81
@@ -1195,11 +1190,6 @@ Das Landratspräsidium schliesst die Beratung, wenn die Rednerliste erschöpft i
 2
 Schluss der Beratung kann auf Antrag beschlossen werden, sofern die Vertreter oder Vertreterinnen der Fraktionen gesprochen haben und alle Anträge
 begründet sind.
-§ 83
-Protokoll der Landratssitzungen
-1
-Das Protokoll soll unter Hinweis auf die Akten der beratenen Geschäfte die
-Hauptgesichtspunkte der Diskussionsvoten, die Anträge, die Abstimmungsund Wahlergebnisse, die Beschlüsse sowie die Mitteilungen des Landratspräsidiums enthalten. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1209,16 +1199,19 @@ GS 32.77
 
 131.1
 
-Der Landrat kann die vollständige Aufzeichnung der Verhandlungen durch
-Tonband oder Stenographen und Stenographinnen beschliessen.
+§ 83
+Protokoll der Landratssitzungen
+1
+Das Protokoll soll unter Hinweis auf die Akten der beratenen Geschäfte die
+Hauptgesichtspunkte der Diskussionsvoten, die Anträge, die Abstimmungsund Wahlergebnisse, die Beschlüsse sowie die Mitteilungen des Landratspräsidiums enthalten. *
+2
+Der Landrat kann die vollständige Ton-Aufzeichnung der Verhandlungen beschliessen. *
 3
-Das Protokoll wird in der Regel an der nächsten Landratssitzung aufgelegt.
-Einsprachen sind unverzüglich bei der Geschäftsleitung einzureichen. Wenn
-die Geschäftsleitung einen Änderungsantrag abgelehnt hat, so hat sie den Antragsteller oder die Antragstellerin davon zu unterrichten. *
+Das Protokoll wird in der Regel vor der nächsten Landratssitzung veröffentlicht. Einsprachen sind unverzüglich bei der Geschäftsleitung einzureichen.
+Wenn die Geschäftsleitung einen Änderungsantrag abgelehnt hat, so hat sie
+den Antragsteller oder die Antragstellerin davon zu unterrichten. *
 4
 Der Antragsteller oder die Antragstellerin kann den Entscheid der Geschäftsleitung innert 5 Tagen seit Bekanntgabe beim Landrat anfechten. *
-2
-
 5.3 Abstimmungen
 § 84
 Fragestellung
@@ -1251,11 +1244,6 @@ unzweifelhaft ist oder ob die Stimmen gezählt werden müssen. Jedes Ratsmitglie
 8
 Das Landratspräsidium kann mitstimmen und gibt bei Stimmengleichheit den
 Stichentscheid. *
-§ 86 *
-Abstimmungen mit Namensliste
-1
-Bei einer Abstimmung gemäss § 85 Absatz 5 sind die Namen mit dem Entscheid der Stimmenden zu protokollieren.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -1264,6 +1252,10 @@ GS 32.77
 
 131.1
 
+§ 86 *
+Abstimmungen mit Namensliste
+1
+Bei einer Abstimmung gemäss § 85 Absatz 5 sind die Namen mit dem Entscheid der Stimmenden zu protokollieren.
 5.4 Wahlen
 § 87
 Verfahren
@@ -1306,22 +1298,20 @@ ein 2. Wahlgang statt, bei dem das relative Mehr gilt. Ergibt sich dabei Stimmen
 Unterstützung der Medien
 1
 Der Landrat und seine Organe unterstützen die Medien bei der Berichterstattung über die Tätigkeit des Landrates.
-2
-Zur Ausübung ihrer Tätigkeit stehen den Medien zur Verfügung:
-a.
-die Pressetribüne;
-b.
-Arbeitsräume;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
 
+25
+
 131.1
 
-25
-c.
-
-Schreibgeräte, Telephon, Fax und dergleichen.
+Zur Ausübung ihrer Tätigkeit stehen den Medien die Pressetribüne und
+Arbeitsräume zur Verfügung. *
+a. * …
+b. * …
+c. * …
+2
 
 6 Schlussbestimmungen
 § 91
@@ -3192,6 +3182,266 @@ Inhalt geändert
 
 GS 2016.041
 
+15.06.2017
+
+01.07.2017
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 9 Abs. 3
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 19 Abs. 2
+
+eingefügt
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 21 Abs. 2
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 26 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 26 Abs. 3
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 27 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 34 Abs. 1bis, lit. b.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 34a Abs. 2
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 43 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 43 Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 43 Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 43 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 45 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 51 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 51 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 51 Abs. 3
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 51 Abs. 4
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 52 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 57 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 64 Abs. 1bis
+
+eingefügt
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 70 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 74 Abs. 1
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 78 Abs. 2
+
+geändert
+
+GS 2017.035
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -3199,6 +3449,113 @@ GS 32.77
 131.1
 
 31
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.06.2017
+
+01.07.2017
+
+§ 80 Abs. 1, lit. dbis.
+
+eingefügt
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 80 Abs. 1, lit. f.
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 83 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 83 Abs. 3
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 90 Abs. 2
+
+geändert
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 90 Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 90 Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+§ 90 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2017.035
+
+15.06.2017
+
+01.07.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.035
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+32
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3321,6 +3678,16 @@ geändert
 
 GS 2014.100
 
+§ 7 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 8 Abs. 1
 
 10.04.2014
@@ -3330,6 +3697,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 8 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 8 Abs. 2
 
@@ -3371,6 +3748,16 @@ geändert
 
 GS 2014.100
 
+§ 9 Abs. 3
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 10 Abs. 1
 
 10.04.2014
@@ -3380,6 +3767,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 10 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 10 Abs. 2
 
@@ -3551,6 +3948,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 1, lit. a.
 
 10.04.2014
@@ -3590,23 +4004,6 @@ GS 2014.100
 geändert
 
 GS 2014.100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 13 Abs. 1, lit. e.
 
@@ -3728,6 +4125,16 @@ geändert
 
 GS 2014.100
 
+§ 19 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.035
+
 § 20
 
 10.04.2014
@@ -3737,6 +4144,16 @@ GS 2014.100
 aufgehoben
 
 GS 2014.100
+
+§ 21 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
 
 § 21 Abs. 3
 
@@ -3828,6 +4245,16 @@ geändert
 
 GS 2014.100
 
+§ 26 Abs. 1, lit. b.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
+
 § 26 Abs. 1, lit. c.
 
 10.04.2014
@@ -3837,6 +4264,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 26 Abs. 3
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 26a Abs. 1
 
@@ -3857,6 +4294,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 27 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 28 Abs. 2
 
@@ -3927,6 +4374,23 @@ GS 35.762
 Titel geändert
 
 GS 35.762
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+34
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 32 Abs. 1
 
@@ -4018,22 +4482,15 @@ geändert
 
 GS 37.384
 
-* Änderungstabellen am Schluss des Erlasses
+§ 34 Abs. 1bis, lit. b.
 
-GS 32.77
+15.06.2017
 
-131.1
+01.07.2017
 
-33
-Element
+aufgehoben
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 2017.035
 
 § 34 Abs. 3
 
@@ -4064,6 +4521,16 @@ GS 2014.100
 eingefügt
 
 GS 2014.100
+
+§ 34a Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
 
 § 35
 
@@ -4155,6 +4622,26 @@ geändert
 
 GS 2015.011
 
+§ 43 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
+§ 43 Abs. 2, lit. a.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
+
 § 43 Abs. 2, lit. b.
 
 10.04.2014
@@ -4164,6 +4651,26 @@ GS 2015.011
 geändert
 
 GS 2014.100
+
+§ 43 Abs. 2, lit. b.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
+
+§ 43 Abs. 2, lit. c.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
 
 § 44
 
@@ -4204,6 +4711,16 @@ GS 2014.100
 geändert
 
 GS 2016.021
+
+§ 45 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 45 Abs. 2bis
 
@@ -4285,6 +4802,23 @@ geändert
 
 GS 2014.100
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+35
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 47 Abs. 1
 
 16.06.2016
@@ -4365,6 +4899,36 @@ geändert
 
 GS 2014.100
 
+§ 51 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
+§ 51 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
+§ 51 Abs. 3
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 51 Abs. 4
 
 01.12.2005
@@ -4385,6 +4949,16 @@ geändert
 
 GS 2014.100
 
+§ 51 Abs. 4
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 52 Abs. 1
 
 10.04.2014
@@ -4405,6 +4979,16 @@ geändert
 
 GS 2016.021
 
+§ 52 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 53 Abs. 1
 
 10.04.2014
@@ -4424,6 +5008,16 @@ GS 2014.100
 geändert
 
 GS 2016.021
+
+§ 57 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 57 Abs. 2
 
@@ -4444,23 +5038,6 @@ GS 2014.100
 eingefügt
 
 GS 36.263
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-34
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 58 Abs. 1, lit. h.
 
@@ -4532,6 +5109,16 @@ geändert
 
 GS 2014.100
 
+§ 64 Abs. 1bis
+
+15.06.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.035
+
 § 64 Abs. 2bis
 
 01.12.2005
@@ -4582,6 +5169,16 @@ eingefügt
 
 GS 36.1130
 
+§ 70 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 70 Abs. 2
 
 10.04.2014
@@ -4631,6 +5228,33 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 74 Abs. 1
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 75 Abs. 1
 
@@ -4722,6 +5346,16 @@ geändert
 
 GS 2014.100
 
+§ 78 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 79 Abs. 2
 
 02.05.2002
@@ -4732,6 +5366,16 @@ geändert
 
 GS 34.521
 
+§ 80 Abs. 1, lit. dbis.
+
+15.06.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.035
+
 § 80 Abs. 1, lit. e.
 
 01.12.2005
@@ -4741,6 +5385,16 @@ GS 34.521
 geändert
 
 GS 35.762
+
+§ 80 Abs. 1, lit. f.
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 82 Abs. 1
 
@@ -4762,6 +5416,16 @@ geändert
 
 GS 2014.100
 
+§ 83 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
 § 83 Abs. 3
 
 10.04.2014
@@ -4771,6 +5435,16 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+§ 83 Abs. 3
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
 
 § 83 Abs. 4
 
@@ -4872,23 +5546,6 @@ geändert
 
 GS 2014.100
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.77
-
-131.1
-
-35
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 85 Abs. 8
 
 10.04.2014
@@ -4949,6 +5606,46 @@ geändert
 
 GS 2014.100
 
+§ 90 Abs. 2
+
+15.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.035
+
+§ 90 Abs. 2, lit. a.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
+
+§ 90 Abs. 2, lit. b.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
+
+§ 90 Abs. 2, lit. c.
+
+15.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.035
+
 § 91 Abs. 1
 
 10.04.2014
@@ -4958,6 +5655,23 @@ GS 2014.100
 geändert
 
 GS 2014.100
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.77
+
+131.1
+
+37
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 91 Abs. 2
 
@@ -4995,10 +5709,11 @@ Anhang 1
 
 01.07.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 2014.100
 
+dert
 Anhang 1
 
 12.02.2015
@@ -5039,6 +5754,16 @@ Inhalt geändert
 
 GS 2016.041
 
+Anhang 1
+
+15.06.2017
+
+01.07.2017
+
+Inhalt geändert
+
+GS 2017.035
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.77
@@ -5047,6 +5772,16 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 (Geschäftsordnung des Landrats)
 
 2
+01.12.2005
+
+35.762
+
+01.01.2006
+
+SGS-Nr.
+
+131.1
+
 23.09.2004
 
 35.251
@@ -5055,9 +5790,9 @@ Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats
 
 LRV 2004/080
 
-SGS-Nr.
+GS-Nr.
 
-131.1
+32.77
 
 02.05.2002
 
@@ -5067,9 +5802,7 @@ SGS-Nr.
 
 LRV 2002/058
 
-GS-Nr.
-
-32.77
+Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 
 07.02.2002
 
@@ -5079,7 +5812,7 @@ GS-Nr.
 
 LRV 2001/295
 
-Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
+In Kraft seit
 
 20.09.2001
 
@@ -5088,8 +5821,6 @@ Erlassdatum 21. November 1994 (Landratsprotokoll nicht elektronisch)
 01.01.2002
 
 LRV 2001/182
-
-In Kraft seit
 
 25.01.2001
 
@@ -5115,6 +5846,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+15.06.2017
+
+2017.035
+
+01.07.2017
+
+LRV 2017-135
 
 08.09.2016
 
@@ -5237,11 +5976,5 @@ mit Finanzkontrollgesetz
 35.900
 
 01.04.2006
-
-01.12.2005
-
-35.762
-
-01.01.2006
 
 LRV 2007/021
