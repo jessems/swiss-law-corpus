@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.11"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/8285/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/8288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2280"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Zivilstandswesen
-vom 20. Mai 2003 (Stand 1. Februar 2016)
+vom 20. Mai 2003 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches 1),
@@ -160,33 +160,12 @@ Einsicht in die Zivilstandsregister
 
 Die Einsichtnahme in die Zivilstandsregister
 Art. 92b Abs. 4 ZStV erfolgt im Staatsarchiv.
-Art. 7b *
 
 im
 
-Sinne
+Art. 7b *
 
-von
-
-Veröffentlichung von Zivilstandsereignissen
-
-1
-
-Die Gemeinden veröffentlichen die ihre Einwohnerinnen und Einwohner
-betreffenden Todesfälle. Sie können ferner Geburten, Trauungen und Eintragungen von Partnerschaften veröffentlichen.
-2
-
-Den Verzicht auf die Veröffentlichung verlangen können1):
-
-a)
-b)
-c)
-d)
-
-bei Geburten ein Elternteil;
-bei Todesfällen nächste Angehörige;
-bei Trauungen die Braut oder der Bräutigam;
-bei Eintragungen von Partnerschaften eine der Partnerinnen oder einer der Partner.
+…
 
 Art. 8 *
 
@@ -196,22 +175,13 @@ Art. 8a *
 
 Beurkundungen betreffend den Personenstand
 
+Sinne
+
+von
+
 1
 
 Ausländische Entscheidungen und Urkunden sowie Einbürgerungen, Bürgerrechtsentlassungen und -feststellungen werden vom zuständigen Zivilstandsamt beurkundet2) *
-
-1)
-2)
-
-Vgl. Art. 57 Abs. 2 ZStV
-Art. 22 Abs. 4 und Art. 23 Abs. 4 ZStV
-
-3
-
-212.11
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt
@@ -219,7 +189,7 @@ am Sitz des Gerichtes beurkundet3).
 3
 
 Namensänderungen, Adoptionen, die Anordung einer Vormundschaft und
-ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes2)
+ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes4)
 werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen
 Person beurkundet. *
 4
@@ -227,6 +197,21 @@ Person beurkundet. *
 Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die
 Entscheide an das für die Beurkundung zuständige Zivilstandsamt gemäss
 den Absätzen 1 bis 3. *
+
+2)
+3)
+4)
+
+Art. 22 Abs. 4 und Art. 23 Abs. 4 ZStV
+Art. 22 Abs. 4 ZStV
+Art. 260 Abs. 3 ZGB
+
+3
+
+212.11
+
+Ausserrhodische Gesetzessammlung
+
 Art. 9 *
 
 …
@@ -241,7 +226,7 @@ Wer beim Tod einer unbekannten Person zugegen war oder die Leiche einer solchen 
 2
 
 Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt
-schriftlich die Anzeige3).
+schriftlich die Anzeige1).
 Art. 10
 
 Anzeige eines Todesfalls bei der Wohngemeinde
@@ -257,25 +242,8 @@ Mit der Erstattung der Anzeige sind die ärztliche Todesbescheinigung sowie die 
 3
 
 Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamt
-schriftlich mitzuteilen4). Die Dokumente gemäss Abs. 2 sind beizulegen.
-
-3)
-
-Art. 22 Abs. 4 ZStV
-Art. 260 Abs. 3 ZGB
-3)
-Art. 34 ZStV
-4)
-Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
-2)
-
-4
-
-Ausserrhodische Gesetzessammlung
-
+schriftlich mitzuteilen2). Die Dokumente gemäss Abs. 2 sind beizulegen.
 Art. 11
-
-212.11
 
 Bestattungswesen
 
@@ -285,19 +253,36 @@ Die Zivilstandsämter haben jede Anzeige eines Todesfalls oder Leichenfundes zuh
 2
 
 Das Departement Gesundheit und Soziales erteilt die Bewilligung zur Bestattung oder zur Ausstellung eines Leichenpasses, wenn die Anzeige des
-Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist2).
+Todes oder des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist3).
 3
 
 Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der
 Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen
-für Schweizer Staatsangehörige3).
+für Schweizer Staatsangehörige4).
+
+1)
+
+Art. 34 ZStV
+Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
+3)
+Art. 86 Abs. 2 ZStV
+4)
+bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
+2)
+
+4
+
+Ausserrhodische Gesetzessammlung
+
 Art. 12
+
+212.11
 
 Findelkind
 
 1
 
-Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen4). Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres
+Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen1). Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres
 und Sicherheit.
 2
 
@@ -317,21 +302,7 @@ Weisungen
 
 Soweit das Bundesrecht und das kantonale Recht keine abschliessende
 Regelung vorsieht, sind die Weisungen der Aufsichtsbehörde bzw. der Fachstelle verbindlich. *
-
-2)
-3)
-4)
-
-Art. 86 Abs. 2 ZStV
-bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
-Art. 2 Ziff. 1 EG zum ZGB
-
-5
-
-212.11
 Art. 14
-
-Ausserrhodische Gesetzessammlung
 
 Rechtsmittel
 
@@ -349,9 +320,20 @@ Art. 15
 
 1
 
-Die Verzeichnisse über die von auswärts eingegangenen Geburts-, Todesund Ehescheine (B-Register) gemäss Art. 12 der Verordnung vom 7. Dezember 1987 über das Zivilstandswesen 1) werden noch bis zum 31. Dezember 2004 geführt.
+Die Verzeichnisse über die von auswärts eingegangenen Geburts-, Todesund Ehescheine (B-Register) gemäss Art. 12 der Verordnung vom 7. Dezember 1987 über das Zivilstandswesen 2) werden noch bis zum 31. Dezember 2004 geführt.
+1)
+2)
+
+Art. 2 Ziff. 1 EG zum ZGB
+lf. Nr. 259
+
+5
+
+212.11
 Art. 16
 1
+
+Ausserrhodische Gesetzessammlung
 
 Aufhebung bisherigen Rechts; Inkrafttreten
 
@@ -361,12 +343,10 @@ Die Verordnung über das Zivilstandswesen2) wird aufgehoben.
 
 Diese Verordnung tritt am 1. Juli 2003 in Kraft. Sie bedarf der Genehmigung des Bundes.
 
-1)
 2)
 
 6
 
-lf. Nr. 259
 bGS 212.11 (lf. Nr. 259)
 
 Ausserrhodische Gesetzessammlung
@@ -412,6 +392,7 @@ Beschluss
 26.01.2016
 26.01.2016
 26.01.2016
+04.07.2017
 
 Inkrafttreten
 01.01.2005
@@ -451,6 +432,7 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
+01.07.2017
 
 Element
 Ingress
@@ -490,6 +472,7 @@ Art. 12 Abs. 2
 Art. 2a
 Art. 8a Abs. 1
 Art. 8a Abs. 4
+Art. 7b
 
 Änderung
 geändert
@@ -529,6 +512,7 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 
 Lf. Nr. / Abl.
 892 / 2004, S. 1064
@@ -568,6 +552,7 @@ Lf. Nr. / Abl.
 1301 / 2016, S. 132
 1301 / 2016, S. 132
 1301 / 2016, S. 132
+1342 / 2017, S. 852
 
 7
 
@@ -599,6 +584,7 @@ Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 7
 Art. 7a
+Art. 7b
 Art. 7b
 Art. 8
 Art. 8 Abs. 1
@@ -641,6 +627,7 @@ Beschluss
 30.11.2004
 14.12.2010
 18.09.2012
+04.07.2017
 30.05.2012
 21.11.2006
 30.11.2004
@@ -680,6 +667,7 @@ Inkrafttreten
 01.01.2005
 01.01.2011
 01.01.2013
+01.07.2017
 01.06.2012
 01.01.2007
 01.01.2005
@@ -720,6 +708,7 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -758,6 +747,7 @@ Lf. Nr. / Abl.
 892 / 2004, S. 1064
 1183 / 2010, S. 1550
 1229 / 2012, S. 1093
+1342 / 2017, S. 852
 1221 / 2012, S. 652
 968 / 2006, S. 1044
 892 / 2004, S. 1064
