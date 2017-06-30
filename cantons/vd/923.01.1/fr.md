@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "923.01.1"
 title: "RÈGLEMENT d'application de la loi du 29 novembre 1978 sur la pêche"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5b00b7a4-fbc8-404a-acc3-c2d6f278f050/html"
+version: "2017-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5c7310b6-5678-4d86-8dc6-ae12bb62013b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21850"
 format: "portal-html"
 ---
@@ -75,22 +75,22 @@ Dans les lacs de Joux, Brenet et Ter, ainsi que dans le canal reliant le lac de 
 
 # Chapitre II Concession du droit de pêche
 
-###### Art. 7 Permis de pêche[^11]
+###### Art. 7 Permis de pêche (LPêche, art. 21)[^11]
 
-<sup>1</sup> Les permis de pêche sont délivrés par les préfectures.
+<sup>1</sup> Les permis de pêche journaliers et hebdomadaires peuvent être délivrés par voie électronique, par les préfectures ou les points de vente agréés par le service.
 
-<sup>2</sup> Le permis annuel de pêche dans le canal de la Broye, le permis journalier de pêche dans le lac de Bret ainsi que les permis mensuel, hebdomadaire et journalier peuvent également être délivrés par d'autres offices.
+<sup>2</sup> Les permis mensuels et annuels sont délivrés par les préfectures ou le service.
 
-###### Art. 8 Formalités de délivrance (13)[^12]
+###### Art. 8 Modalités de délivrance (LPêche, art. 13)[^12]
 
-<sup>1</sup> En demandant son permis, le requérant d'un permis de pêche de loisir doit :
+<sup>1</sup> Le permis de pêche est délivré avec le carnet ou la formule de pêche. Le département règle l'utilisation de ces documents.
 
-- a. restituer le carnet de pêche de l'année précédente, s'il a été titulaire d'un permis annuel ;
-- b. remettre une photographie format passeport qui sera apposée sur le permis.
+<sup>2</sup> En demandant son permis de pêche, le requérant doit :
 
-<sup>2</sup> Il doit signer son permis au moment où il le reçoit.
+- a. restituer le carnet de pêche de l'année précédente ;
+- b. prendre connaissance de la législation et des documents officiels concernant l'exercice de la pêche.
 
-<sup>3</sup> L'obligation d'apposer une photo sur le permis ne s'applique pas aux permis mensuels et journaliers, à condition toutefois que le titulaire soit porteur d'une pièce d'identité.
+<sup>3</sup> Le requérant doit signer son permis au moment où il le reçoit.
 
 ###### Art. 9 Retrait du permis de pêche (18, let. e)[^13]
 
@@ -121,9 +121,15 @@ Dans les lacs de Joux, Brenet et Ter, ainsi que dans le canal reliant le lac de 
 
 # Chapitre IV Fonds cantonal d'aménagement piscicole
 
-###### Art. 11 Part du produit des permis (58)[^15]
+###### Art. 11 Fonds cantonal d'aménagement piscicole (LPêche, art. 58)[^15]
 
-<sup>1</sup> Au minimum la moitié du prix des permis doit être versée au fonds d'aménagement piscicole.
+<sup>1</sup> La compétence pour décider du financement d'une opération appartient :
+
+- a. au service jusqu'à CHF 50'000.- ;
+- b. au département si le montant est compris entre CHF 50'001.- et CHF 250'000.- ;
+- c. au Conseil d'Etat si le montant dépasse CHF 250'000.-.
+
+<sup>2</sup> Le service est compétent pour prélever les fonds nécessaires à l'exécution des décisions prises.
 
 # Chapitre V Surveillance de la pêche
 
@@ -182,8 +188,8 @@ Dans les lacs de Joux, Brenet et Ter, ainsi que dans le canal reliant le lac de 
 [^8]: Concordat du 19.05.2003 sur la pêche dans le lac de Morat (BLV 923.97)
 [^9]: Directives sur l'exercice de la pêche dans les lacs de Joux, Brenet et Ter du 10 décembre 2010 (FAO 17.12.2010)
 [^10]: Historique: Modif. 2 du 26.06.2019 (Modification Al. 1; entrée en vigueur au 01.07.2019; Introduction Art. 8, Al. 4; entrée en vigueur au 01.07.2019)
-[^11]: Historique: Modif. 1 du 21.06.2017 (Modification Al. t,1,2; entrée en vigueur au 01.07.2017; Introduction Art. 11, Al. 2; entrée en vigueur au 01.07.2017) / Modif. 3 du 22.05.2024 (Introduction Art. 3, Al. 2-3; entrée en vigueur au 01.06.2024; Introduction Al. 3; entrée en vigueur au 01.06.2024; Introduction Art. 15a; entrée en vigueur au 01.06.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.06.2024)
-[^12]: Historique: Modif. 1 du 21.06.2017 (Modification Al. t,1-3; entrée en vigueur au 01.07.2017; Introduction Art. 11, Al. 2; entrée en vigueur au 01.07.2017) / Modif. 2 du 26.06.2019 (Abrogation Al. 3; entrée en vigueur au 01.07.2019; Introduction Al. 4; entrée en vigueur au 01.07.2019)
+[^11]: Historique: Modif. 1 du 21.06.2017 (Modification Al. t,1,2; entrée en vigueur au 01.07.2017) / Modif. 3 du 22.05.2024 (Introduction Art. 3, Al. 2-3; entrée en vigueur au 01.06.2024; Introduction Al. 3; entrée en vigueur au 01.06.2024; Introduction Art. 15a; entrée en vigueur au 01.06.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.06.2024)
+[^12]: Historique: Modif. 1 du 21.06.2017 (Modification Al. t,1-3; entrée en vigueur au 01.07.2017) / Modif. 2 du 26.06.2019 (Abrogation Al. 3; entrée en vigueur au 01.07.2019; Introduction Al. 4; entrée en vigueur au 01.07.2019)
 [^13]: Historique: Modif. 3 du 22.05.2024 (Introduction Art. 3, Al. 2-3; entrée en vigueur au 01.06.2024; Introduction Art. 7, Al. 3; entrée en vigueur au 01.06.2024; Modification Al. 1, c; entrée en vigueur au 01.06.2024; Abrogation Al. 1, d; entrée en vigueur au 01.06.2024; Modification Al. 1, e; entrée en vigueur au 01.06.2024; Introduction Art. 15a; entrée en vigueur au 01.06.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.06.2024)
 [^14]: Loi du 28.02.1989 sur la faune (BLV 922.03)
 [^15]: Historique: Modif. 1 du 21.06.2017 (Modification Al. t,1; entrée en vigueur au 01.07.2017; Introduction Al. 2; entrée en vigueur au 01.07.2017) / Modif. 3 du 22.05.2024 (Introduction Art. 3, Al. 2-3; entrée en vigueur au 01.06.2024; Introduction Art. 7, Al. 3; entrée en vigueur au 01.06.2024; Modification Al. 1, a-b; entrée en vigueur au 01.06.2024; Abrogation Al. 1, c; entrée en vigueur au 01.06.2024; Introduction Art. 15a; entrée en vigueur au 01.06.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.06.2024)
