@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1848/show_as_json"
+version: "2017-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20F/1/1/versions/1917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III F/1/1
 
 Kantonale Ordnungsbussenverordnung
 
-Vom 17.09.2013 (Stand 01.01.2016)
+Vom 17.09.2013 (Stand 01.07.2017)
 
 Der Regierungsrat,
 
@@ -170,8 +170,8 @@ verordnet:
 
 - 1. Nichtmitführen des Jagdpatents (Art. 21 Jagdverordnung)
 - 2. Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24 Jagdverordnung)
-- 3. Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung)
-- 4. Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung)
+- 3. \* Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung)
+- 4. \* Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6 Abs. 1 Bst. a Wildruhezonenverordnung)
 - 5. Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)[^21]
 - 6. Verstoss gegen das Führen von Hunden auf der Jagd (Art. 8 Jagdhundeverordnung)
 - 7. Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7 Abs. 3 Jagdgesetz,[^22] Jagdvorschriften)
@@ -180,6 +180,8 @@ verordnet:
 - 10. Verstoss gegen die Bestimmungen über die Benützung von Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 11. Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 - 12. Verstoss gegen die Kennzeichnungspflicht von Katasterfallen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
+- 13. \* Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung)
+- 14. \* Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30 Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung)
 
 ###### Art. 16 Fischerei
 
@@ -219,12 +221,20 @@ SBE 2013 36
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 01 |
 | 25.11.2014 | 28.01.2015 | Art. 16 Abs. 1, 12. | eingefügt | SBE 2015 01 |
 | 22.12.2015 | 01.01.2016 | Art. 16 Abs. 1, 11. | geändert | SBE 2015 59 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 3. | geändert | SBE 2016 31 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 4. | geändert | SBE 2016 31 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 13. | eingefügt | SBE 2016 31 |
+| 25.10.2016 | 01.07.2017 | Art. 15 Abs. 1, 14. | eingefügt | SBE 2016 31 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.09.2013 | 01.01.2014 | Erstfassung | SBE 2013 36 |
+| Art. 15 Abs. 1, 3. | 25.10.2016 | 01.07.2017 | geändert | SBE 2016 31 |
+| Art. 15 Abs. 1, 4. | 25.10.2016 | 01.07.2017 | geändert | SBE 2016 31 |
+| Art. 15 Abs. 1, 13. | 25.10.2016 | 01.07.2017 | eingefügt | SBE 2016 31 |
+| Art. 15 Abs. 1, 14. | 25.10.2016 | 01.07.2017 | eingefügt | SBE 2016 31 |
 | Art. 16 Abs. 1, 6. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 7. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
 | Art. 16 Abs. 1, 8. | 25.11.2014 | 28.01.2015 | geändert | SBE 2015 01 |
