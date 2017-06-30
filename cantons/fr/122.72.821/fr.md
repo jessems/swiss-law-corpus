@@ -1,113 +1,129 @@
 ---
 jurisdiction: "FR"
 number: "122.72.821"
-title: "Verordnung über die Einreihung subventionierter Funktionen"
+title: "Verordnung GSD-EKSD über die Einreihung subventionierter Funktionen"
 lang: "fr"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/29739/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/29744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6223"
 format: "pdf"
 ---
 
 122.72.821
-Ordonnance
-du 2 mai 2013
+Ordonnance DSAS–DICS concernant la classification de
+fonctions subventionnées
+du 31.08.2017 (version entrée en vigueur le 01.07.2017)
 
-concernant la classification de fonctions subventionnées
 La Direction de la santé et des affaires sociales et la Direction
-de l’instruction publique, de la culture et du sport
-Vu la loi du 17 octobre 2001 sur le personnel de l’Etat (LPers) ;
-Vu la loi du 17 novembre 1999 sur les subventions (LSub) ;
-Vu l’arrêté du 19 novembre 1990 concernant la classification des fonctions
-du personnel de l’Etat ;
-Vu le règlement du 11 juin 1991 relatif à la procédure d’évaluation et de
-classification des fonctions du personnel de l’Etat ;
-Vu l’arrêté du 29 juin 1999 fixant le système d’évaluation des fonctions du
-personnel de l’Etat ;
-Considérant :
-En date du 2 juillet 2012, le Conseil d’Etat a donné mandat à la
-Commission d’évaluation et de classification des fonctions (CEF) de
-procéder à une réévaluation technique de la fonction de régulateur/trice
-sanitaire, selon le système d’évaluation dénommé Evalfri.
-L’ordonnance du 14 décembre 2011 concernant la classification de
-fonctions subventionnées contient déjà un certain nombre de fonctions
-subventionnées qu’il convient de faire figurer dans la présente ordonnance
-afin qu’un tableau complet des fonctions subventionnées évaluées soit
-présenté.
+de l'instruction publique, de la culture et du sport
+Vu la loi du 17 octobre 2001 sur le personnel de l'Etat;
+Vu la loi du 17 novembre 1999 sur les subventions;
+Vu l'arrêté du 19 novembre 1990 concernant la classification des fonctions
+du personnel de l'Etat;
+Vu le règlement du 11 juin 1991 relatif à la procédure d'évaluation et de
+classification des fonctions du personnel de l'Etat;
+Vu l'arrêté du 29 juin 1999 fixant le système d'évaluation des fonctions du
+personnel de l'Etat;
+Considérant:
+En date du 23 juin 2014, le Conseil d'Etat a donné mandat à la Commission
+d'évaluation et de classification des fonctions (CEF) de procéder à une évaluation, selon le système dénommé Evalfri, de la fonction d'infirmier/ièrechef/fe d'un service d'aide et de soins à domicile.
+L'ordonnance du 2 mai 2013 concernant la classification de fonctions subventionnées contient déjà un certain nombre de fonctions subventionnées
+qu'il convient de faire figurer dans la présente ordonnance afin qu'un tableau complet des fonctions subventionnées évaluées soit présenté.
 
-Arrêtent :
+Arrêtent:
 Art. 1
-Dans les institutions subventionnées relevant de la compétence de la
-Direction de la santé et des affaires sociales et de la Direction de
-l’instruction publique, de la culture et du sport, les fonctions mentionnées
-ci-dessous sont subventionnées jusqu’à concurrence de la classification
-indiquée.
-
+1
+Dans les institutions subventionnées relevant de la compétence de la Di rection de la santé et des affaires sociales et de la Direction de l'instruction
+publique, de la culture et du sport, les fonctions mentionnées ci-dessous
+sont subventionnées, jusqu'à concurrence de la classification indiquée:
+a) fonctions ayant déjà fait l'objet d'une évaluation
+1.
+accompagnateur/trice pour personnes âgées: CL 8
+2.
+aide au Foyer: CL 5
 1
 
 122.72.821
-FONCTIONS AYANT DÉJÀ FAIT L’OBJET D’UNE ÉVALUATION
-CL
-Accompagnateur/trice pour personnes âgées
+3.
+4.
 
-8
+b)
 
-Aide au foyer
-
-5
-
-Aide familial/e
-
-10
-
-Aide-infirmier/ière
-(fonction de référence dans la classification des fonctions de
-l’Etat : aide soignant/e)
-
-5–7
-
-Ambulancier/ière
-
-17
-
-Animateur/trice
-
-5–7
-
-Educateur/trice spécialisé/e
-
-17–18
-
-Infirmier/ière chef/fe d’un établissement médico-social (EMS)
-
-23–25
-
-Maître/sse socio-professionnel/le
-
-16–17
-
-Responsable pédagogique dans les écoles spécialisées
-
-23–24
-
-Technicien/ne ambulancier/ière
-
-15–16
-
-FONCTION RÉÉVALUÉE
-Régulateur/trice sanitaire
-
-15–16
+aide familial/e: CL 10
+aide infirmier/ière (fonction de référence dans la classification
+des fonctions de l'Etat: aide-soignant/e): CL 5–7
+5.
+ambulancier/ière: CL 17
+6.
+animateur/trice: CL 5–7
+7.
+éducateur/trice spécialisé/e: CL 17–18
+8.
+infirmier/ière chef/fe d'un établissement médico-social (EMS):
+CL 23–25
+9.
+maître/sse socio-professionnel/le: CL 16–17
+10. régulateur/trice sanitaire: CL 15–16
+11. responsable pédagogique dans les écoles spécialisées: CL 23–24
+12. technicien/ne ambulancier/ière: CL 15–16
+fonction évaluée
+1.
+infirmier/ière-chef/fe d'un service d'aide et de soins à domicile:
+CL 21–24
 
 Art. 2
-La Direction de la santé et des affaires sociales et la Direction de
-l’instruction publique, de la culture et du sport émettent des directives
-d’application concernant la présente ordonnance.
+1
+La Direction de la santé et des affaires sociales et la Direction de l'instruc tion publique, de la culture et du sport émettent des directives d'application
+concernant la présente ordonnance.
 Art. 3
-L’ordonnance du 14 décembre 2011 concernant la classification de
-fonctions subventionnées (RSF 122.72.821) est abrogée.
+1
+L'ordonnance du 2 mai 2013 concernant la classification de fonctions subventionnées (RSF 122.72.821) est abrogée.
 Art. 4
-La présente ordonnance entre en vigueur avec effet rétroactif au 1er mars
-2013.
+1
+La présente ordonnance entre en vigueur avec effet rétroactif au 1 er juillet
+2017.
 
 2
+
+122.72.821
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+31.08.2017
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.07.2017
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.07.2017
+
+Source (ROF depuis 2002)
+
+2017_074
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+31.08.2017
+
+3
+
+2017_074
