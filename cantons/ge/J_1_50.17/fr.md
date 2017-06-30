@@ -1,139 +1,174 @@
 ---
 jurisdiction: "GE"
 number: "J 1 50.17"
-title: "Contrat-type de travail du commerce de détail"
+title: "Contrat-type de travail avec salaires minimaux impératifs pour le secteur du commerce de détail"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180131/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/180133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31920"
 format: "pdf"
 ---
 
-Contrat-type de travail du commerce de détail
+Contrat-type de travail avec salaires minimaux
+impératifs pour le secteur du commerce de détail
 (CTT-CD)
 
 J 1 50.17
 
 Tableau historique
-du 22 janvier 2013 (a)
-(Entrée en vigueur : 1 er février 2013)
+du 13 juin 2017 (a)
+(Entrée en vigueur : 1 er juillet 2017)
 
-Etat au 1 er janvier 2014
+Etat au 1 er janvier 2018
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999;
-vu la requête du Conseil de surveillance du marché de l’emploi agissant en tant que commission tripartite cantonale au sens de l’article 360b, alinéa 1, CO, du 23 novembre 2012;
-vu la sous-enchère salariale abusive et répétée observée dans le secteur du commerce de détail et l’absence de convention collective de travail dans le secteur du commerce de détail
-dès le 1er février 2013;
-attendu que la Chambre entend régler par le présent contrat-type de travail, dès le 1 er février 2013, l'ensemble des rapports de travail précédemment soumis à la convention collective
-de travail cadre conclue à Genève le 31 octobre 2011,
+vu la requête du Conseil de surveillance du marché de l’emploi du 25 avril 2017 demandant à la Chambre d’édicter un contrat-type de travail (CTT) avec salaires minimaux impératifs
+pour le secteur du commerce de détail au vu du vide d’extension intervenant dès le 1er juillet 2017;
+vu le rapport de l’office cantonal de l’inspection et des relations du travail constatant une sous-enchère salariale abusive et répétée dans ce secteur;
+attendu que la Chambre a entendu le 13 juin 2017 les parties signataires de la CCT cadre du commerce de détail 2013-2018 et pris note de leurs demandes et observations, qu'elle a
+traitées en édictant le présent contrat-type de travail;
+considérant que l’absence d’une réglementation obligatoire dans la branche entraîne des effets préjudiciables sur l’emploi;
+considérant qu’il convient de donner suite à la requête du CSME et de stabiliser les salaires au moyen d'un contrat-type de travail avec salaires minimaux impératifs jusqu'à ce que la
+branche soit de nouveau couverte par une convention collective de travail étendue;
+considérant qu'il convient de reprendre dans ce contrat-type de travail, conformément à la requête du CSME, le champ d'application de la convention collective cadre du commerce de
+détail actuellement en vigueur;
+considérant que le contrat-type de travail est un instrument de régulation du marché du travail et qu'il convient de maintenir les salaires minimaux convenus pour 2017 dans le cadre de
+la CCT cadre du commerce de détail, étant précisé que ladite CCT ne contient pas de salaires pour 2018;
+attendu que la Chambre rappelle que la législation applicable en matière sociale, et en matière d'ouverture des magasins (CO, LTr, LHOM) demeure applicable,
 édicte le présent contrat-type de travail :
 
 Chapitre I Dispositions générales
 Art. 1 Champ d’application
-1 Sont considérés comme travailleurs du commerce de détail au sens du présent contrat-type les travailleuses et travailleurs (ci-après : travailleurs) occupés, dans les entreprises
-actives dans le commerce de détail dans le canton de Genève, en qualité de personnel de vente et exerçant leur activité principale sur le lieu de vente, à savoir :
-a) le personnel de vente fixe à plein temps;
-b) le personnel de vente fixe à temps partiel;
-c) les apprentis;
-d) le personnel de vente temporaire (toute personne engagée par un contrat de durée déterminée qui n'excède pas quatre mois dans l'année, soit 120 jours, quel que soit le taux
-d'activité, la date d'entrée en vigueur du premier contrat faisant foi).
-2 Le présent contrat-type ne s’applique pas aux pharmaciens diplômés ni aux préparateurs en pharmacie.
-3 Le présent contrat-type ne s’applique pas non plus aux travailleurs soumis à une convention collective de travail étendue au secteur d'activité. (1)
-4 Sont également exclus du champ d’application :
-a) la vente par correspondance;
-b) la réparation d’articles personnels et domestiques;
-c) la réparation de vélos;
-d) la réparation et la retouche d’articles d’habillement;
-e) la réparation d’articles optiques et photographiques non professionnels;
-f) la copie de clés;
-g) la réparation de téléphones portables;
-h) l’accordage de pianos;
-i) les services « minute » y compris d’impression sur des articles en textile;
-j) l’entretien et la réparation d’appareils ménagers non électriques.
+Employeurs
+
+1 Le présent contrat-type de travail s’applique à toutes les entreprises du commerce de détail du canton de Genève, à l'exclusion des commerces suivants :
+– le commerce de détail de journaux et de périodiques, les kiosques;
+– la vente par correspondance;
+– la réparation d'articles personnels et domestiques, à savoir :
+– la réparation de vélos,
+– la réparation et la retouche d'articles d'habillement,
+– la réparation d'articles optiques et photographiques non professionnels,
+– la copie de clés,
+– la réparation de téléphones portables,
+– l'accordage de pianos,
+– les services « minute », y compris d'impression sur des articles en textile,
+– l'entretien et la réparation d'appareils ménagers non électriques.
+Employés
+
+2 Le présent contrat-type de travail s'applique :
+– au personnel de vente fixe à plein temps;
+– au personnel de vente fixe à temps partiel;
+– au personnel de vente au bénéfice d'un contrat de durée déterminée;
+– au personnel de vente employé par une entreprise bailleur de services au sens de la loi fédérale sur le service de l'emploi et la location de services, du 6 octobre 1989, lorsque
+le locataire de services est soumis au présent contrat-type de travail (art. 360d, al. 1, CO);
+– aux apprentis.
+On entend par personnel de vente les employés qui exercent leur activité principale de vente ou de préparation sur la surface de vente, y compris les zones de stock.
+3 Le contrat-type de travail ne s'applique ni aux pharmaciens diplômés, ni aux préparateurs en pharmacie.
+Conflits de normes
+
+4 Les employeurs soumis à une convention collective de travail de la branche (CCT d'entreprises notamment) continuent d'appliquer cette dernière. Ils ne peuvent toutefois pas déroger
+aux salaires minimaux prescrits à l'article 2 du présent contrat-type de travail en défaveur du travailleur (art. 360d, al. 2, CO).
+5 Le présent contrat-type de travail ne s'applique pas aux travailleurs soumis à une convention collective de travail étendue au secteur d’activité (principe de subsidiarité du contrattype).
 
 Chapitre II Obligations de l’employeur
-Art. 2 (1) Salaires (art. 322 et 360a CO)
-1 Le personnel de vente et les apprentis perçoivent un salaire minimum brut qui peut être versé en 12 ou 13 mensualités; pour une durée de travail hebdomadaire de 42 heures, les
-salaires minimaux sont les suivants :
-a) Personnel de vente
+Art. 2 Salaires (art. 322 et 360a CO)
+1 Les salaires minimaux annuels, respectivement mensuels bruts, dans le secteur du commerce de détail sont les suivants :
+Catégories
 
-F/12 mois F/13 mois
+Salaires
+annuels
 
-Employé-e sans CFC
+En 12 mensualités
 
-3 820 F
+En 13 mensualités
 
-3 526 F
+Sans qualification
 
-Employé-e sans CFC et 5 ans de pratique professionnelle
+47 280 F
 
-3 920 F
+3 940 F
 
-3 618 F
+3 636,90 F
 
-Employé-e avec diplôme d’assistant-e du commerce de détail
+Avec 5 ans d’expérience
 
-3 860 F
+48 480 F
 
-3 563 F
+4 040 F
 
-Employé-e avec diplôme d’assistant-e du commerce de détail et 5 ans de pratique professionnelle
+3 729,25 F
 
-3 960 F
+Diplôme/APF
 
-3 655 F
-
-Employé-e avec CFC
+47 760 F
 
 3 980 F
 
-3 674 F
+3 673,85 F
 
-Employé-e avec CFC et 5 ans de pratique professionnelle
+Avec 5 ans d’expérience
+
+48 960 F
 
 4 080 F
 
-3 766 F
+3 766,15 F
 
-b) Apprentis
-Employé-e en 1 re année d’apprentissage
+CFC
 
-766 F
+49 200 F
 
-Employé-e en 2 e année d’apprentissage
+4 100 F
 
-970 F
+3 784,60 F
 
-Employé-e en 3 e année d’apprentissage
+Avec 5 ans d’expérience
 
-1 175 F
+50 400 F
 
-2 En cas de travail à temps partiel, le salaire minimum est calculé prorata temporis.
-3 Les salaires minimaux prévus à l’alinéa 1 ont un caractère impératif au sens de l'article 360a CO.
-4 Le caractère impératif des salaires est prorogé jusqu’au 31 décembre 2014.
+4 200 F
+
+3 876,90 F
+
+Apprentis
+
+Par mois
+
+1 re année
+
+840 F
+
+2 e année
+
+1 051 F
+
+3 e année
+
+1 261 F
+
+2 Les salaires minimaux annuels, respectivement mensuels bruts figurant à l'alinéa 1 sont calculés pour une durée hebdomadaire de travail de 42 heures maximum; ils comprennent les
+gratifications, primes et commissions prévues contractuellement. Pour le personnel rémunéré à l’heure, le salaire est calculé en divisant les salaires annuels par 2 184 (42 heures x 52
+semaines). Pour le personnel fixe, les salaires mensuels peuvent être payés en 12 ou 13 mensualités selon la politique salariale de l’entreprise.
+3 Les salaires minimaux bruts ont un caractère impératif au sens de l’article 360a du code des obligations pour une durée d’une année et demie, soit jusqu’au 31 décembre 2018.
+Art. 3 Durée du travail
+La durée hebdomadaire de travail est répartie sur 5 jours au maximum. Sont réservées les exceptions prévues pour les boulangeries, pâtisseries, confiseries et les commerces soumis à
+une obligation légale de service de garde, pour l'accomplissement de ce service.
 
 Chapitre III Autorités
-Art. 3 Surveillance
+Art. 4 Surveillance
 1 L'office cantonal de l'inspection et des relations du travail est l'organe de surveillance.
 2 Il est chargé notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes gens et des personnes en formation.
-Art. 4 Juridiction
-Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type.
+Art. 5 Juridiction
+Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type de travail.
 
 Chapitre IV Disposition finale
-Art. 5 Entrée en vigueur
-Le présent contrat-type de travail entre en vigueur le 1 er février 2013.
+Art. 6 Entrée en vigueur
+Le présent contrat-type de travail entre en vigueur le 1 er juillet 2017.
 Certifié conforme
 Le président de la Chambre :
 Laurent MOUTINOT
-Annexe(1)
-Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante :
-
-http://www.ge.ch/legislation/rsg/f/rsg_j1_50p17.html
-Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant le salaire mensuel minimum brut par les 182 heures travaillées par mois
-correspondant à un horaire hebdomadaire de 42 heures (ex. employé sans CFC : 3 820 F/mois divisé par 182 heures = 21 F/heure).
-Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
-(suivre le lien « Contrats-types de travail »).
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation
 
 RSG
 
@@ -141,20 +176,13 @@ Intitulé
 
 J 1 50.17
 
-CTT du commerce de détail
-
-Date d'adoption
-
-Entrée en vigueur
-
-22.01.2013
-
-01.02.2013
-
-26.11.2013
-
-01.01.2014
+CTT avec salaires minimaux impératifs pour le secteur du commerce de détail
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
-Modifications :
-1. n.t. : 1/3, 2, annexe
+Modification : néant
+
+Date d'adoption
+13.06.2017
+
+Entrée en vigueur
+01.07.2017
