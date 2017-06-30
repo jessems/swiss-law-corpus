@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.130"
 title: "Dekret über die Löhne des kantonalen Personals"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/3033/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/3034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/954"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Löhne des kantonalen Personals (Lohndekret)
-Vom 30. November 1999 (Stand 1. Juli 2016)
+Vom 30. November 1999 (Stand 1. Juli 2017)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -22,9 +22,10 @@ beschliesst:
 1. Geltungsbereich
 § 1
 Geltungsbereich
-1
 Dieses Dekret gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons, soweit
 für sie nicht in einem Dekret besondere Bestimmungen vorgesehen sind.
+1
+
 § 2
 Spezielle Lohnregelungen
 1
@@ -51,23 +52,24 @@ AGS 1999 S. 397
 3
 
 Das oberste Organ einer selbstständigen Staatsanstalt kann in einem Reglement,
-das der Genehmigung durch den Regierungsrat unterliegt, vom Lohndekret abweichende Bestimmungen festlegen. Dabei sind die Gebote der Rechtsgleichheit zu beachten und die Rechtmässigkeit sicherzustellen.
+das der Genehmigung durch den Regierungsrat unterliegt, vom Lohndekret abweichende Bestimmungen festlegen. Dabei sind die Gebote der Rechtsgleichheit zu
+beachten und die Rechtmässigkeit sicherzustellen.
 
 2. Lohnstruktur und individuelle Löhne
 § 3
 Bemessungsbasis des Lohnes
-1
 Der Lohn wird für alle Mitarbeiterinnen und Mitarbeiter als Monatslohn ausbezahlt.
 2
-Der Monatslohn wird nach dem massgeblichen Jahreslohn und nach dem verein barten Beschäftigungsgrad festgelegt.
+Der Monatslohn wird nach dem massgeblichen Jahreslohn und nach dem vereinbarten Beschäftigungsgrad festgelegt.
 3
 Bei stundenweiser Beschäftigung ohne zum Voraus fest vereinbarten Beschäftigungsgrad kann gestützt auf eine entsprechende Vereinbarung der Monatslohn auf
 der Basis der effektiv geleisteten Stunden berechnet werden. In diesen Fällen wird
 der Ferienanspruch anteilmässig in Geldform ausbezahlt. Allfällige Lohnzahlungen
 unter besonderen Umständen gemäss §§ 17 ff. werden auf der Basis der durchschnittlichen Stundenzahl der letzten maximal 12 Vormonate berechnet.
+1
+
 § 4
 Lohnbestandteile
-1
 Der Lohn setzt sich zusammen aus
 a)
 einem Positionsanteil (§ 5),
@@ -75,6 +77,8 @@ b)
 einem Leistungsanteil (§ 6) und
 c)
 allfälligen Lohnzulagen (§§ 12 ff.).
+1
+
 § 5
 Positionsanteil und Arbeitsplatzbewertung
 1
@@ -96,16 +100,20 @@ Regierungsrat bildet der Bericht einer von diesem eingesetzten Bewertungskommiss
 4
 
 Auf der Basis des Berichtes und unter Berücksichtigung der Arbeitsmarktsituation
-legt der Grosse Rat in Anhang I den Lohnstufenplan und der Regierungsrat den Einreihungsplan fest.
+legt der Grosse Rat in Anhang I den Lohnstufenplan und der Regierungsrat den
+Einreihungsplan fest.
 5
 Einzelüberprüfungen oder die Schaffung neuer Positionen richten sich im Rahmen
 des Gesamtgefüges nach den gleichen Kriterien und Zuständigkeiten. *
 6
-Der Regierungsrat ordnet periodisch eine Überprüfung des Gesamtgefüges an. Ergeben sich daraus Änderungen des Lohnstufenplanes, ist dem Grossen Rat eine entsprechende Vorlage zu unterbreiten. *
+Der Regierungsrat ordnet periodisch eine Überprüfung des Gesamtgefüges an.
+Ergeben sich daraus Änderungen des Lohnstufenplanes, ist dem Grossen Rat eine
+entsprechende Vorlage zu unterbreiten. *
 § 5a * Besitzstand
 1
 Lohnstufensenkungen und Lohnkürzungen aus betrieblichen Gründen können die
-Departemente, die Staatskanzlei und die Justizbehörden mit der Gewährung des Besitzstands während maximal drei Jahren respektive längstens bis zum Ende einer
+Departemente, die Staatskanzlei und die Justizbehörden mit der Gewährung des
+Besitzstands während maximal drei Jahren respektive längstens bis zum Ende einer
 laufenden Amtsperiode abmildern.
 2
 Massgebend für die Dauer des gewährten Besitzstands sind Dienst- und Lebensalter, Leistung, Verhalten und Arbeitsmarktfähigkeit der Betroffenen.
@@ -114,7 +122,6 @@ Die Behörden holen vor ihrem Entscheid eine Stellungnahme des für das Personal
 zuständigen Departements ein.
 § 6
 Leistungsanteil und Beurteilung der Mitarbeiterinnen und Mitarbeiter
-1
 Der Regierungsrat beziehungsweise die Justizleitung oder die von diesen bezeichneten Stellen ermitteln jährlich auf Grund der Beurteilung und der bisherigen Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter den Leistungsanteil von höchstens
 40 % des Positionsanteils. *
 2
@@ -132,24 +139,27 @@ Das Beurteilungsgespräch bildet die Grundlage für die persönliche und berufli
 Förderung der Mitarbeiterinnen und Mitarbeiter. *
 4
 …*
+1
+
 § 7
 Eröffnung
 1
-Die Mitarbeiterinnen und Mitarbeiter werden jährlich über ihren persönlichen Lohn
-informiert. Sie können eine schriftliche Mitteilung sowie eine Begründung und eine
-beschwerdefähige Verfügung verlangen.
+Die Mitarbeiterinnen und Mitarbeiter werden jährlich über ihren persönlichen
+Lohn informiert. Sie können eine schriftliche Mitteilung sowie eine Begründung und
+eine beschwerdefähige Verfügung verlangen.
 
 3
 
 165.130
 § 8
 Anfangslohn
-1
 Bei der Festlegung des Anfangslohnes werden die für die vorgesehene Arbeit bedeutsamen Berufs- und Lebenserfahrungen im Leistungsanteil berücksichtigt.
 2
 Für Mitarbeiterinnen und Mitarbeiter, die bei ihrer Anstellung das für die Funktion
 massgebende Anforderungsprofil noch nicht voll erfüllen, kann der Anfangslohn
 ausnahmsweise für eine befristete Übergangszeit bis zu 15 % unter dem Positionslohn festgesetzt werden.
+1
+
 § 9
 Zuständigkeiten
 1
@@ -176,7 +186,6 @@ die Lohnentwicklung im Lehrbereich und in der Wirtschaft;
 e)
 die Entwicklung des Indexes der Konsumentenpreise.
 § 11 * Veränderung der Löhne des kantonalen Personals *
-1
 Die durch den Grossen Rat gemäss § 13 des Gesetzes über die wirkungsorientierte
 Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 1) beschlossene
 durchschnittliche prozentuale Veränderung der Löhne wird durch den Regierungsrat
@@ -184,9 +193,8 @@ in einen generellen und individuellen Anteil aufgeteilt. Sie wird auf der Basis 
 Summe der Positions- und Grundlöhne sowie der Leistungs- und Erfahrungsanteile
 gerechnet. Dabei sind die Löhne gemäss §§ 5 ff. und diejenigen gemäss § 22 in der
 durchschnittlichen Lohnentwicklung auf die Dauer gleich zu behandeln. Die Verteilung der individuellen Anteile wird gemäss § 6 beziehungsweise § 22 Abs. 2 vorgenommen.
-2
-Die Summe der veränderten Löhne sowie die Mittel für Zulagen und für neu zu
-schaffende Stellen bilden die Gesamtlohnsumme.
+1
+
 1)
 
 4
@@ -194,8 +202,11 @@ schaffende Stellen bilden die Gesamtlohnsumme.
 SAR 612.100
 
 165.130
-3
+2
 
+Die Summe der veränderten Löhne sowie die Mittel für Zulagen und für neu zu
+schaffende Stellen bilden die Gesamtlohnsumme.
+3
 Reduktionen der Minima der Lohnstufen gemäss Anhang I sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
 4
 Erhöhungen der Minima der Lohnstufen sind nachzuführen und mit periodischen
@@ -213,7 +224,7 @@ Dienstaltersgeschenke
 1
 Mitarbeiterinnen und Mitarbeiter erhalten bei genügenden Leistungen nach 15 und
 jeweils 5 weiteren Dienstjahren ein Dienstaltersgeschenk. Dieses entspricht nach 15
-und 30 Dienstjahren 4 Wochen und in den übrigen Fällen 2 Wochen bezahlten Ur laub. *
+und 30 Dienstjahren 4 Wochen und in den übrigen Fällen 2 Wochen bezahlten Urlaub. *
 2
 …*
 2bis
@@ -225,16 +236,20 @@ Urlaub einem Zwölftel des Lohns der letzten 12 Monate (ohne Kinder- und Ausbild
 Arbeitsmarktzulage
 1
 Lassen sich Anstellungsverträge bei Angehörigen bestimmter Berufsgruppen auf
-Grund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Lohnes neu abschliessen oder weiterführen, so kann für diese Berufsgruppen oder für einzelne Mitarbeiterinnen und Mitarbeiter eine zeitlich befristete Zulage zum Positionsanteil ermöglicht werden. Es ist eine periodische Neubeurteilung vorzunehmen. *
+Grund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Lohnes neu
+abschliessen oder weiterführen, so kann für diese Berufsgruppen oder für einzelne
+Mitarbeiterinnen und Mitarbeiter eine zeitlich befristete Zulage zum Positionsanteil
+ermöglicht werden. Es ist eine periodische Neubeurteilung vorzunehmen. *
 2
 Der Regierungsrat legt die maximale Höhe und Zeitdauer fest und erlässt die Ausführungsbestimmungen.
 § 15
 Funktionszulagen
-1
-Für eine vorübergehende zusätzliche Funktionsbelastung, die mehrere Monate dauert, kann eine Zulage gewährt werden. Dauert sie mehr als ein Jahr, ist eine Neubeurteilung der Funktion vorzunehmen.
+Für eine vorübergehende zusätzliche Funktionsbelastung, die mehrere Monate
+dauert, kann eine Zulage gewährt werden. Dauert sie mehr als ein Jahr, ist eine Neubeurteilung der Funktion vorzunehmen.
 2
 Bei der dauernden Übertragung einer Stellvertretungsfunktion bei Führungskräften
 wird eine Zulage von maximal 5 % des eigenen Positionslohns gewährt. *
+1
 
 5
 
@@ -242,13 +257,13 @@ wird eine Zulage von maximal 5 % des eigenen Positionslohns gewährt. *
 § 15a * …
 § 16
 Einmalige Prämien
-1
 Für ausserordentliche Leistungen oder spezielle Arbeiten können an einzelne Mitarbeiterinnen und Mitarbeiter sowie an Arbeitsteams einmalige Anerkennungsprämien ausgerichtet werden.
 2
 Die Prämien können in Form von Geldzahlungen, Freizeit, Naturalien oder besonderen Personalentwicklungsmassnahmen gewährt werden.
 3
 Der Regierungsrat legt die Voraussetzungen und Kriterien für die Ausrichtung der
 einmaligen Prämien fest.
+1
 
 5. Lohnzahlung unter besonderen Umständen
 § 17
@@ -259,7 +274,8 @@ Lohn während 6 Monaten in vollem Umfang ausgerichtet. *
 2
 Lohnersatzansprüche gegenüber Dritten, ausgenommen aus rein privaten Taggeldversicherungen, sind dem Kanton abzutreten.
 3
-Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der Anspruch gekürzt werden.
+Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann der
+Anspruch gekürzt werden.
 § 17a * Kranken- und Unfalltaggeld
 1
 Der Arbeitgeber stellt bei Krankheit und Unfall die Lohnersatzleistung für weitere
@@ -271,10 +287,10 @@ Die Lohnersatzleistung wird über eine obligatorische Taggeldversicherung ausger
 Die Mitarbeitenden bezahlen die Hälfte der dafür erforderlichen Prämien.
 § 18
 
-Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem
-Ersatzdienst
+Lohnzahlung bei Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst
 1
-Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst, zu welchem die Mitarbeiterinnen und Mitarbeiter auf Grund ihrer Einteilung und ihres Grades verpflichtet sind, wird der Lohn ausbezahlt.
+Während Militär-, Zivilschutz-, Feuerwehrdienst und zivilem Ersatzdienst, zu welchem die Mitarbeiterinnen und Mitarbeiter auf Grund ihrer Einteilung und ihres
+Grades verpflichtet sind, wird der Lohn ausbezahlt.
 2
 Mitarbeiterinnen und Mitarbeiter, welche die Rekrutenschule oder einen vergleichbaren Dienst absolviert haben und aus beruflichen Gründen, für welche der Kanton
 einzustehen hat, anschliessend keinen Dienst mehr leisten können, haben Anspruch
@@ -287,16 +303,17 @@ den Kanton bezahlt wurde, fallen an den Kanton.
 165.130
 § 19
 Lohnzahlung bei Schwangerschaft und Mutterschaft
-1
 Den Mitarbeiterinnen wird während Schwangerschafts- und Mutterschaftsurlaub
 der bisherige Lohn während 16 Wochen bezahlt.
 2
-Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des Anstellungsver hältnisses, erhält die Mitarbeiterin die Leistungen des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)
+Erfolgt die Niederkunft in den ersten 6 Monaten nach Antritt des Anstellungsverhältnisses, erhält die Mitarbeiterin die Leistungen des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG)
 vom 25. September 1952 1) ausbezahlt, im Minimum aber die Hälfte des Lohns. *
 3
 Lohnausfallentschädigungen aus einer staatlichen Mutterschaftsversicherung für
 die Zeit, während welcher der Lohn durch den Kanton bezahlt wurde, fallen an den
 Kanton.
+1
+
 § 20
 Urlaub
 1
@@ -311,13 +328,21 @@ Urlaub kann an Auflagen und Bedingungen geknüpft werden.
 § 21
 Leistungen im Todesfall
 1
-Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der Lohn bis zum Ende des
-6. Monats, der dem Sterbemonat folgt, weiter ausgerichtet.
+Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird an Hinterbliebene, welche die verstorbene Person regelmässig unterstützte, der Lohn für einen weiteren
+Monat und nach fünf Dienstjahren für zwei weitere Monate, gerechnet vom Todestag an, entrichtet. *
 2
 Anspruch auf Lohnfortzahlung hat in erster Linie die überlebende Ehepartnerin
 oder der überlebende Ehepartner bzw. die überlebende eingetragene Partnerin oder
 der überlebende eingetragene Partner, in zweiter Linie richtet sich die Anspruchsberechtigung der übrigen regelmässig unterstützten Hinterbliebenen nach den entsprechenden Bestimmungen der Personalvorsorgeeinrichtung, bei der die verstorbene
 Person vor ihrem Ableben versichert war. *
+
+1)
+
+SR 834.1
+
+7
+
+165.130
 
 6. Besondere Personalgruppen
 § 22
@@ -327,13 +352,6 @@ Für die folgenden Personalgruppen wird an Stelle des Positions- und Leistungsan
 a)
 die vom Volk oder vom Grossen Rat gewählten Richterinnen und Richter;
 b) * …
-1)
-
-SR 834.1
-
-7
-
-165.130
 c) * …
 d) * …
 e)
@@ -349,14 +367,14 @@ Parallel zu den periodischen Überprüfungen des Gesamtgefüges nach § 5 Abs. 6
 auch das Gefüge der Grundlöhne der besonderen Personalgruppen zu überprüfen.
 § 23
 Spezialfälle
-1
-Für besondere Aufgaben oder wenn spezielle Qualifikationen notwendig sind, kann
-der Regierungsrat ausnahmsweise durch öffentlich-rechtlichen Vertrag die Höhe des
-Lohnes in Abweichung vom vorliegenden Dekret festlegen.
+Für besondere Aufgaben oder wenn spezielle Qualifikationen notwendig sind,
+kann der Regierungsrat ausnahmsweise durch öffentlich-rechtlichen Vertrag die
+Höhe des Lohnes in Abweichung vom vorliegenden Dekret festlegen.
 2
 Diese Abweichungen sind der zuständigen Kommission des Grossen Rates zur
 Kenntnis zu bringen. Beträgt die Abweichung mehr als 10 % des nach dem Dekret
 möglichen Maximallohnes, so ist vorgängig ihre Stellungnahme einzuholen.
+1
 
 7. Verweisungen aus anderen Erlassen
 § 24
@@ -370,15 +388,6 @@ höher als die Entwicklung der Lohnsumme nach § 11.
 3
 Soweit in anderen Erlassen Verweisungen auf das bisherige Dekret über das
 Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) 1) vorgesehen sind, gelten die Bestimmungen des vorliegenden Dekrets sinngemäss.
-
-8. Lohnadministration
-§ 25
-Auszahlung des Lohnes
-1
-Der Lohn wird am Ende eines jeden Monats ausgerichtet.
-2
-Der 13. Teil des Jahreslohnes wird Ende Jahr als 13. Monatslohn ausbezahlt. Bei
-Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem Urlaub erfolgt die Auszahlung anteilmässig.
 1)
 
 8
@@ -386,13 +395,22 @@ Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem Urlaub erfolgt die A
 AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
 
 165.130
+8. Lohnadministration
+§ 25
+Auszahlung des Lohnes
+Der Lohn wird am Ende eines jeden Monats ausgerichtet.
+2
+Der 13. Teil des Jahreslohnes wird Ende Jahr als 13. Monatslohn ausbezahlt. Bei
+Ein- oder Austritt im Laufe des Jahres oder bei unbezahltem Urlaub erfolgt die Auszahlung anteilmässig.
+1
+
 § 26
 Abzüge; Lohnrückbehalt
 1
 Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Sozial- und Vorsorgeeinrichtungen sowie diejenigen an die obligatorische Kranken- und Unfalltaggeldversicherung werden vom Lohn abgezogen. *
 2
-Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein Zehntel, insgesamt jedoch nicht mehr als der Lohn für eine Arbeitswoche zurückbehalten
-werden.
+Zur Verrechnung einer anerkannten Forderung oder als Sicherheit für eine bestrittene Forderung aus dem Arbeitsverhältnis kann vom Monatslohn höchstens ein
+Zehntel, insgesamt jedoch nicht mehr als der Lohn für eine Arbeitswoche zurückbehalten werden.
 § 27
 Versicherungen
 1
@@ -400,8 +418,7 @@ Versicherungen
 2
 Der Kanton versichert die Mitarbeiterinnen und Mitarbeiter gegen die Unfallfolgen.
 3
-Die Prämien für die Nichtbetriebsunfallversicherung werden von den Mitarbeiterinnen und Mitarbeitern getragen. Soweit die Versicherungsprämien die Prämienansätze bei der Aargauischen Gebäudeversicherung (AGV) übersteigen, trägt der
-Kanton die Differenz. *
+Die Prämien für die Nichtbetriebsunfallversicherung werden von den Mitarbeiterinnen und Mitarbeitern getragen. Soweit die Versicherungsprämien die Prämienansätze bei der Aargauischen Gebäudeversicherung (AGV) übersteigen, trägt der Kanton die Differenz. *
 4
 Er versichert Pensionierte auf eigenen Antrag gegen Unfallfolgen, sofern sie die
 ganze Prämie bezahlen.
@@ -423,6 +440,9 @@ ganze Prämie bezahlen.
 
 …
 
+9
+
+165.130
 10. Änderung von Erlassen
 § 32
 Änderung des Lehrerbesoldungsdekrets I
@@ -430,13 +450,7 @@ ganze Prämie bezahlen.
 Das Dekret über das Dienstverhältnis und die Besoldung der Lehrer an öffentlichen
 Schulen (Lehrerbesoldungsdekret I) vom 24. November 1971 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-1)
 
-AGS Bd. 7 S. 743; aufgehoben (AGS 2004 S. 208)
-
-9
-
-165.130
 11. Schluss- und Übergangsbestimmungen
 § 33
 Publikation und Inkrafttreten
@@ -446,10 +460,10 @@ Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Januar
 § 34
 Aufhebung und Weitergeltung bisherigen Rechts
 1
-Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) aufgehoben.
+Auf den 1. Januar 2000 werden die §§ 20 und 40 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) aufgehoben.
 2
 Auf den 1. Mai 2000 werden § 30 des Dekrets über das Dienstverhältnis und die
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) sowie
+Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 3) sowie
 sämtliche Bestimmungen in kantonalen Besoldungserlassen, welche die Ausrichtung
 einer ordentlichen Dienstalterszulage vorsehen, unter Vorbehalt von § 32 aufgehoben.
 3
@@ -457,35 +471,23 @@ Auf den 1. April 2001 werden aufgehoben:
 a)
 die §§ 18, 19, 21–26, 28, 29, 31–33, 35–39, 41 und 42 sowie die Anhänge 1–3
 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten
-(Besoldungsdekret) vom 24. November 1971 3);
+(Besoldungsdekret) vom 24. November 1971 4);
 b)
 das Dekret über Kinderzulagen an das Staatspersonal und die Lehrerschaft
-vom 17. Januar 1989 4);
+vom 17. Januar 1989 5);
 c)
-das Dekret über die Besoldung des Polizeikorps vom 24. November 1971 5).
-4
-Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis und die
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 6) aufgehoben.
-5
-Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 7) aufgehoben.
-§ 35 *
+das Dekret über die Besoldung des Polizeikorps vom 24. November 1971 6).
+
 1)
-
 2)
-
 3)
-
 4)
 5)
-
 6)
-
-7)
 
 10
 
-…
-
+AGS Bd. 7 S. 743; aufgehoben (AGS 2004 S. 208)
 AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
 153, 459; 1995 S. 215; 1997 S. 71, 297
 AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
@@ -495,16 +497,23 @@ AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd.
 AGS Bd. 13 S. 7; Bd. 14 S. 13, 719; 1997 S. 74
 AGS Bd. 7 S. 759; Bd. 9 S. 651; Bd. 11 S. 179; Bd. 12 S. 133; Bd. 13 S. 365; Bd. 14 S. 14,
 459; 1995 S. 215
-AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
-153, 459; 1995 S. 215; 1997 S. 71, 297
-AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
-153, 459; 1995 S. 215; 1997 S. 71, 297
 
 165.130
+4
+
+Auf den 1. Januar 2002 wird § 43 des Dekrets über das Dienstverhältnis und die
+Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1) aufgehoben.
+5
+Auf den 1. Januar 2009 werden § 44 und Anhang 4 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2) aufgehoben.
+§ 35 *
+
+…
+
 § 36
 Vollzug
-1
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
+
+1
 
 Aarau, 30. November 1999
 
@@ -512,6 +521,14 @@ Präsident des Grossen Rates
 GLOOR
 Staatsschreiber
 i.V. MEIER
+
+1)
+2)
+
+AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
+153, 459; 1995 S. 215; 1997 S. 71, 297
+AGS Bd. 7 S. 728; Bd. 9 S. 639; Bd. 11 S. 173; Bd. 12 S. 123; Bd. 13 S. 353; Bd. 14 S. 14,
+153, 459; 1995 S. 215; 1997 S. 71, 297
 
 11
 
@@ -573,6 +590,7 @@ Beschluss
 05.01.2016
 05.01.2016
 05.01.2016
+06.12.2016
 
 12
 
@@ -631,6 +649,7 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.07.2017
 
 Element
 § 14 Abs. 1
@@ -687,6 +706,7 @@ Anhang II
 § 13 Abs. 2
 § 13 Abs. 2bis
 § 15a
+§ 21 Abs. 1
 
 Änderung
 geändert
@@ -743,6 +763,7 @@ Inhalt geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2001 S. 77
@@ -799,6 +820,7 @@ AGS 2012/5-5
 AGS 2016/2-10
 AGS 2016/2-10
 AGS 2016/2-11
+AGS 2017/5-14
 
 165.130
 
@@ -840,6 +862,7 @@ Element
 § 17 Abs. 1
 § 17a
 § 19 Abs. 2
+§ 21 Abs. 1
 § 21 Abs. 2
 § 22
 § 22 Abs. 1
@@ -896,6 +919,7 @@ Beschluss
 23.09.2008
 23.09.2008
 01.06.2010
+06.12.2016
 14.11.2006
 01.06.2010
 01.06.2010
@@ -952,6 +976,7 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.01.2011
+01.07.2017
 01.01.2007
 01.01.2011
 01.01.2011
@@ -1009,6 +1034,7 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -1064,6 +1090,7 @@ AGS 2008 S. 494
 AGS 2008 S. 494
 AGS 2008 S. 494
 AGS 2010/5-9
+AGS 2017/5-14
 AGS 2006 S. 248
 AGS 2010/5-9
 AGS 2010/5-9
