@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110658/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/110665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ Kanton Zug
 Gesetz
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsgesetz; GesG)
-Vom 30. Oktober 2008 (Stand 1. Januar 2017)
+Vom 30. Oktober 2008 (Stand 1. Juli 2017)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1), *
+gestützt auf § 41 Bst. b der Kantonsverfassung1), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -937,14 +937,10 @@ personals (Personalgesetz)3).
 
 6.3. … *
 6a.2. Weitere Aufgaben *
-§ 51
-Ambulante psychiatrische Versorgung *
-1
-Der Kanton stellt die ambulante psychiatrische Versorgung der Bevölke­
-rung sicher. Er kann dazu Tagesangebote bereitstellen. *
-2
-Der Regierungsrat kann die Aufgabe ganz oder teilweise an Dritte übertra­
-gen. *
+§ 51 *
+
+…*
+
 § 52 *
 
 …
@@ -962,7 +958,13 @@ spruchungen gemäss Abs. 1 Bst. a und b fest.
 3
 Die Gemeinde, in welcher die Schwangere oder Wöchnerin zur Zeit der
 Geburt Wohnsitz hat, richtet das Wartegeld aus.
-
+§ 54
+Palliative Medizin, Pflege und Begleitung
+1
+Die Gesundheitsdirektion unterstützt Massnahmen im Bereich der palliati­
+ven Medizin, Pflege und Begleitung. Sie kann mit öffentlichen oder priva­
+ten Organisationen zusammenarbeiten und Beiträge an deren Kosten der
+Massnahmen leisten.
 1)
 2)
 3)
@@ -974,14 +976,6 @@ BGS 154.11
 BGS 154.21
 
 821.1
-§ 54
-Palliative Medizin, Pflege und Begleitung
-1
-Die Gesundheitsdirektion unterstützt Massnahmen im Bereich der palliati­
-ven Medizin, Pflege und Begleitung. Sie kann mit öffentlichen oder priva­
-ten Organisationen zusammenarbeiten und Beiträge an deren Kosten der
-Massnahmen leisten.
-
 7. Krankheitsbekämpfung und Hygiene
 7.1. Übertragbare Krankheiten
 § 55
@@ -1012,14 +1006,6 @@ Kosten, die den Beauftragten dadurch entstehen.
 4
 Der Regierungsrat kann Institutionen unterstützen, die sich der Verhütung
 und Bekämpfung übertragbarer und anderer Krankheiten widmen.
-
-1)
-
-SR 818.101
-
-21
-
-821.1
 § 57
 Massnahmen gegen übertragbare Krankheiten – Massnahmen
 1
@@ -1032,7 +1018,15 @@ d) das Verbot, bestimmte Tätigkeiten oder Berufe auszuüben;
 e) das Verbot des Betretens und Verlassens bestimmter Gebäude;
 f)
 die Desinfektion von Räumen, Wohnungen und Gebäuden.
+1)
+
+SR 818.101
+
+21
+
+821.1
 2
+
 Der Regierungsrat ist zuständig, folgende Massnahmen zu verfügen:
 a) das Verbot oder die Einschränkung von Veranstaltungen;
 b) die Schliessung von Schulen, anderen öffentlichen Anstalten und pri­
@@ -1066,12 +1060,7 @@ Bewilligungspflicht
 Neu­ und Umbauten sowie der Betrieb von öffentlichen See­ und Flussbä­
 dern und von öffentlichen Bädern mit künstlichen Schwimmbecken bedür­
 fen einer Bewilligung der Gesundheitsdirektion.
-
-22
-
-821.1
 2
-
 Der Regierungsrat regelt die Anforderungen an die Qualität des Badewas­
 sers sowie an die Bäder in baulicher und betrieblicher Hinsicht.
 
@@ -1082,7 +1071,12 @@ Zuständigkeit
 Bestattungen sind Aufgabe der Gemeinden. Sie stellen genügend Grabstel­
 len für ihre Einwohnerinnen und Einwohner sowie geeignete Aufbahrungs­
 räume bereit.
+
+22
+
+821.1
 2
+
 Die Gemeinden erlassen ein Friedhofreglement, das von der Gesundheits­
 direktion zu genehmigen ist.
 
@@ -1112,20 +1106,25 @@ Der Regierungsrat wählt die Ethikkommission für klinische Versuche. Er
 kann ihr weitere Aufgaben zuweisen. Er kann eine Ethikkommission eines
 anderen Kantons für zuständig erklären.
 
-1)
-
-SR 812.21
-
-23
-
-821.1
 9. Lebensmittel und Chemikalien
 § 64
 Vollzug der Bundesgesetzgebung
 1
 Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetz­
-gebung über die Lebensmittel und Gebrauchsgegenstände1) sowie über den
-Schutz vor gefährlichen Stoffen und Zubereitungen2).
+gebung über die Lebensmittel und Gebrauchsgegenstände2) sowie über den
+Schutz vor gefährlichen Stoffen und Zubereitungen3).
+
+1)
+2)
+3)
+
+SR 812.21
+SR 817.0
+SR 813.1
+
+23
+
+821.1
 § 65
 Konsumentenschutz
 1
@@ -1153,19 +1152,7 @@ Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit
 Beschwerde an den Regierungsrat weitergezogen werden.
 3
 Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Ver­
-waltungssachen (Verwaltungsrechtspflegegesetz)3).
-
-1)
-2)
-3)
-
-24
-
-SR 817.0
-SR 813.1
-BGS 162.1
-
-821.1
+waltungssachen (Verwaltungsrechtspflegegesetz)1).
 § 67
 Beschwerderecht bei Zwangsmassnahmen
 1
@@ -1181,7 +1168,15 @@ such hin aufschiebende Wirkung erteilen.
 3
 Im Übrigen sind die Verfahrensvorschriften über die fürsorgerische
 Freiheitsentziehung sinngemäss anzuwenden.
+1)
+
+24
+
+BGS 162.1
+
+821.1
 4
+
 Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheits­
 entziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbu­
 ches1) angeordnet und ist gegen diese bereits eine Beschwerde beim Verwal­
@@ -1207,18 +1202,7 @@ Personen, die beim Inkrafttreten dieses Gesetzes einen bewilligungspflich­
 tigen Beruf des Gesundheitswesens ausüben und über 70 Jahre alt sind,
 müssen binnen drei Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch
 um Verlängerung der Bewilligung einreichen.
-
-1)
-2)
-
-SR 210
-BGS 312.1
-
-25
-
-821.1
 2
-
 Personen und Betriebe, die beim Inkrafttreten dieses Gesetzes über eine
 Berufsausübungsbewilligung bzw. über eine Betriebsbewilligung verfügen,
 müssen binnen drei Monaten nach Inkrafttreten dieses Gesetzes eine nach
@@ -1234,7 +1218,17 @@ Den Inhaberinnen und Inhabern einer Berufsausübungsbewilligung sowie
 den Betrieben des Gesundheitswesens wird eine Frist von einem Jahr ab
 dem Inkrafttreten dieses Gesetzes gewährt, um den Anforderungen über die
 Aufzeichnung gemäss § 36 nachzukommen.
+1)
+2)
+
+SR 210
+BGS 312.1
+
+25
+
+821.1
 5
+
 Für die Umsetzung der Bestimmungen über den Nichtraucherschutz (§ 48)
 und den Jugendschutz (§§ 49 f.) wird eine Übergangsfrist von einem Jahr
 nach Inkrafttreten dieses Gesetzes gewährt.
@@ -1479,6 +1473,8 @@ Beschluss
 25.08.2016
 25.08.2016
 25.08.2016
+02.03.2017
+02.03.2017
 
 28
 
@@ -1492,6 +1488,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2017
+01.07.2017
 
 Element
 § 50b
@@ -1503,6 +1501,8 @@ Titel 6a.2.
 § 51 Abs. 1
 § 51 Abs. 2
 § 52
+Ingress
+§ 51
 
 Änderung
 eingefügt
@@ -1513,6 +1513,8 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+aufgehoben
+geändert
 aufgehoben
 
 GS Fundstelle
@@ -1525,12 +1527,15 @@ GS 2016/045
 GS 2016/045
 GS 2016/045
 GS 2016/045
+GS 2017/023
+GS 2017/023
 
 821.1
 
 Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 § 7 Abs. 1
 § 19 Abs. 2
@@ -1565,11 +1570,11 @@ Titel 6.2.
 Titel 6a.
 Titel 6a.1.
 § 50a
-§ 50b
 
 Beschluss
 30.10.2008
 25.08.2016
+02.03.2017
 25.08.2016
 25.08.2016
 25.08.2016
@@ -1597,7 +1602,6 @@ Beschluss
 26.01.2012
 25.08.2016
 26.01.2012
-25.08.2016
 25.08.2016
 25.08.2016
 25.08.2016
@@ -1608,6 +1612,7 @@ Beschluss
 Inkrafttreten
 01.03.2009
 01.01.2017
+01.07.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1635,7 +1640,6 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2013
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1645,6 +1649,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -1679,11 +1684,11 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
-eingefügt
 
 GS Fundstelle
 GS 30, 1
 GS 2016/045
+GS 2017/023
 GS 2016/045
 GS 2016/045
 GS 2016/045
@@ -1711,7 +1716,6 @@ GS 31, 441
 GS 31, 441
 GS 2016/045
 GS 31, 441
-GS 2016/045
 GS 2016/045
 GS 2016/045
 GS 2016/045
@@ -1723,10 +1727,12 @@ GS 2016/045
 
 821.1
 Element
+§ 50b
 § 50c
 § 50d
 Titel 6.3.
 Titel 6a.2.
+§ 51
 § 51
 § 51 Abs. 1
 § 51 Abs. 2
@@ -1742,6 +1748,8 @@ Beschluss
 25.08.2016
 25.08.2016
 25.08.2016
+02.03.2017
+25.08.2016
 25.08.2016
 25.08.2016
 23.05.2013
@@ -1753,6 +1761,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.10.2013
@@ -1760,9 +1770,11 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 eingefügt
 Titel geändert
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -1774,6 +1786,8 @@ GS 2016/045
 GS 2016/045
 GS 2016/045
 GS 2016/045
+GS 2016/045
+GS 2017/023
 GS 2016/045
 GS 2016/045
 GS 2016/045
