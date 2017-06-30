@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.2"
 title: "Organisationsverordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/133950/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/133953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23921"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Generalleistet Führungsunterstützung für den/die Direktionsvorsteher/in, sekr
 koordiniert und unterstützt die Aufgabenerfüllung der unterstellten Verwaltungseinheiten,
 erfüllt die Aufgaben der Direktion, welche keiner Verwaltungseinheit zugewiesen sind.
 
-1. 4. 14 - 84
+1. 7. 17 - 97
 
 1
 
@@ -133,7 +133,7 @@ diejenigen des Bereichs Beglaubigungen im Namen der Staatskanzlei.
 3 Die Rekursabteilung erlässt zu den bei ihr eingegangenen Geschäften die verfahrensleitenden Anordnungen, vorsorglichen Massnahmen
 und Entscheide im Namen der Direktion.
 
-1. 4. 14 - 84
+1. 7. 17 - 97
 
 3
 
@@ -211,9 +211,11 @@ LS 170.4.
 6 LS 862.1.
 7 Fassung gemäss Vfg. vom 28. Januar 2014 (OS 69, 111; ABl 2014-02-07). In
 Kraft seit 1. März 2014.
+8 Fassung gemäss Vfg. vom 16. Mai 2017 (OS 72, 370; ABl 2017-05-26). In Kraft
+seit 1. Juli 2017.
 2
 
-1. 4. 14 - 84
+1. 7. 17 - 97
 
 5
 
@@ -221,7 +223,7 @@ Kraft seit 1. März 2014.
 
 Organisationsverordnung der Sicherheitsdirektion
 
-Anhang
+Anhang8
 Ausgabenkompetenzen
 1. Das Generalsekretariat und die Ämter verfügen im Rahmen des
 Budgets und der erforderlichen Beschlüsse über die folgenden
@@ -238,9 +240,11 @@ Neue oder gebundene wiederkehrende Ausgaben
 
 bis Fr. 50 000 pro Jahr
 
-Gebundene wiederkehrende Ausgaben, sofern sie
-zulasten eines der in Anhang 1 FCV aufgeführten
+Gebundene wiederkehrende Ausgaben, sofern
+sie zulasten eines der in Anhang 1 FCV5 aufgeführten
 Konten zu verbuchen sind
+(ohne Konten 3133, 3153, 3158)
+Konten 3133, 3153, 3158
 
 unbegrenzt
 
@@ -249,6 +253,7 @@ Ausgaben, sofern sie aufgrund einer der
 in Anhang 2 FCV aufgeführten Bestimmungen
 bewilligt werden
 
+bis Fr. 200 000 pro Jahr
 unbegrenzt
 
 2. Die Rekursabteilung und das Passbüro verfügen im Rahmen des
@@ -270,13 +275,13 @@ Gebundene wiederkehrende Ausgaben, sofern sie
 zulasten eines der in Anhang 1 FCV aufgeführten
 Konten zu verbuchen sind
 
-bis Fr. 100 000
+bis Fr. 80 000 pro Jahr
 
 Gebundene einmalige oder wiederkehrende
 Ausgaben, sofern sie aufgrund einer der
 in Anhang 2 FCV aufgeführten Bestimmungen
 bewilligt werden
 
-bis Fr. 100 000
+bis Fr. 80 000 pro Jahr
 
 6
