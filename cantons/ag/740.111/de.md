@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/5939/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/5940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Januar 2017)
+Vom 16. November 2011 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 19 Abs. 3,
@@ -66,11 +66,11 @@ Download-Dienst.
 2
 Allen Geobasisdaten des kantonalen Rechts wird ein eindeutiger alphanumerischer
 Identifikator zugeordnet. Der Identifikator wird im Anhang festgehalten.
-
 1
 
 § 3
 Bezugssystem, Bezugsrahmen
+1
 Der Lage- und Höhenbezug der Geobasisdaten des kantonalen Rechts richtet sich
 nach den für die Geobasisdaten des Bundesrechts geltenden Vorschriften und technischen Normen.
 2
@@ -79,8 +79,6 @@ ausdrücklichen Ermächtigung in einer Verordnung.
 3
 Wer für Geobasisdaten räumliche Bezugssysteme im Sinne von Absatz 2 verwendet, muss die Transformation in die Bezugssysteme und Bezugsrahmen gemäss
 Absatz 1 gewährleisten.
-1
-
 § 4
 Geodatenmodelle
 1
@@ -432,10 +430,9 @@ Pläne oder andere geeignete Grundlagen festgestellt werden, wenn die betroffene
 Grundeigentümerinnen und Grundeigentümer damit einverstanden sind.
 § 31
 Grenzen in öffentlichen Gewässern
+1
 Als Grenze der nicht vermarkten und nicht durch Uferschutzbauten eingefassten
 öffentlichen Gewässer gilt die Uferlinie des mittleren Sommerwasserstands beziehungsweise die Vegetationsgrenze.
-1
-
 § 32
 Neueintragung öffentlicher Gewässer
 1
@@ -611,7 +608,6 @@ b)
 Unternehmenskonzept: 50 %.
 § 44
 Leistungsvereinbarung
-1
 Die öffentlich-rechtliche Leistungsvereinbarung regelt mindestens
 a)
 die Bezeichnung der Person, welche die Funktion der Nachführungsgeometerin beziehungsweise des Nachführungsgeometers wahrnimmt,
@@ -634,6 +630,7 @@ die Sanktionen bei Schlecht- und Nichterfüllung.
 2
 Das Departement Volkswirtschaft und Inneres schliesst die Leistungsvereinbarung
 namens des Kantons ab.
+1
 
 12
 
@@ -831,6 +828,7 @@ Anhang 01
 19.10.2016
 19.10.2016
 26.10.2016
+17.05.2017
 
 01.01.2014
 01.01.2015
@@ -839,6 +837,7 @@ Anhang 01
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2017
 
 Anhang 03
 Anhang 01
@@ -846,6 +845,7 @@ Anhang 02
 Anhang 01
 Anhang 02
 Anhang 03
+Anhang 01
 Anhang 01
 
 16
@@ -873,6 +873,7 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -909,6 +910,7 @@ AGS 2016/7-24
 AGS 2016/7-24
 AGS 2016/7-24
 AGS 2016/7-35
+AGS 2017/5-30
 
 740.111
 
@@ -979,6 +981,7 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
 Anhang 02
 Anhang 02
 Anhang 02
@@ -989,6 +992,7 @@ Anhang 03
 05.11.2014
 19.10.2016
 26.10.2016
+17.05.2017
 31.10.2012
 05.11.2014
 19.10.2016
@@ -999,6 +1003,7 @@ Anhang 03
 01.01.2015
 01.01.2017
 01.01.2017
+01.07.2017
 01.01.2013
 01.01.2015
 01.01.2017
@@ -1036,6 +1041,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/7-27
@@ -1059,6 +1065,7 @@ AGS 2013/7-27
 AGS 2014/6-16
 AGS 2016/7-24
 AGS 2016/7-35
+AGS 2017/5-30
 AGS 2012/7-27
 AGS 2014/6-16
 AGS 2016/7-24
@@ -1069,7 +1076,7 @@ AGS 2016/7-24
 17
 
 740.111
-Anhang 1 1 (Stand 1. Januar 2017)
+Anhang 1 1 (Stand 1. Juli 2017)
 Katalog der Geobasisdaten nach kantonalem Recht
 
 3-AG Kantonales Objektregister
@@ -1127,6 +1134,7 @@ B
 Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November
 
 2011 (SAR 740.111)
+
 1
 
 740.111
@@ -1203,7 +1211,7 @@ A
 SAR 495.200 §§ 23 lit. c,
 24 lit. b, 40
 SAR 495.211 §§ 23
-Abs. 5, 30
+Abs. 5, 30a
 SAR 515.200 § 3 Abs. 2
 lit. a
 SAR 515.211 § 2 Abs. 1,
@@ -1212,7 +1220,9 @@ SAR 515.200 §§ 33-39
 
 BKS AK KA
 
-B
+A
+
+•
 
 DGS AMB
 
@@ -1233,7 +1243,9 @@ DVI KAPO
 A
 
 14-AG Aufgehoben.
-15-AG Inventar der archäologischen Hinterlassenschaften
+15-AG Archäologische
+Fundstellen
+
 16-AG Bevölkerungsschutzregionen
 
 17-AG Schutzbautenkataster
@@ -1277,6 +1289,8 @@ Aargauische Gebäudeversicherung
 24-AG Brandschutzkontrolle
 Aargauische Gebäudeversicherung
 25-AG Kaminfegerkreise
+26-AG Liegenschaften des
+Kantons
 
 SAR 581.111 § 11 Abs. 5
 SAR 581.111 § 24 Abs. 1
@@ -1307,34 +1321,21 @@ DFR IMAG
 
 A
 
-28-AG Gebäudebestand AGV
-
 SAR 673.100 §§ 7-10
 
 AGV
 
 B
 
-29-AG Schutzdekrete (kantonale
-
-SAR 713.100 § 10
-
-BVU ALG
-
-A
-
-26-AG Liegenschaften des
-Kantons
-
-•
-
 27-AG Aufgehoben.
+28-AG Gebäudebestand AGV
 
 4
 
 •
 
 740.111
+29-AG Schutzdekrete (kantonale
 Nutzungsplanung, Teil
 ALG)
 30-AG Fahrende (kantonale
@@ -1342,7 +1343,14 @@ Nutzungsplanung, Teil
 ARE)
 31-AG Nutzungsplanung (kommunal), Erweiterungen
 nach Kantonsrecht
-32-AG Regionale Sachpläne
+
+SAR 713.100 § 10
+
+BVU ALG
+
+A
+
+•
 
 SAR 713.100 § 10
 
@@ -1361,6 +1369,8 @@ SAR 713.100 §§ 13-15a
 A
 
 •
+
+32-AG Regionale Sachpläne
 
 SAR 713.100 § 12a
 
@@ -1407,40 +1417,39 @@ A
 
 •
 
-SAR 713.100 § 40
-
-[BVU ALG NL]
-
-A
-
-•
-
 35-AG Inventar der Natur-,
 Heimat- und
 Ortsbildschutzobjekte
 (kantonal)
-36-AG Inventar der Natur-,
-Heimat- und
-Ortsbildschutzobjekte
-
-•
 
 5
 
 740.111
+36-AG Inventar der Natur-,
+Heimat- und
+Ortsbildschutzobjekte
 (kommunal)
-
 37-AG Materialabbau
 
+SAR 713.100 § 40
+
+[BVU ALG NL]
+
 SAR 713.100 § 63
+
+SAR 713.100 § 63
+
+•
+
+A
+
+•
 
 BVU AfU
 
 A
 
 •
-
-SAR 713.100 § 63
 
 BVU AfB
 
@@ -1461,6 +1470,9 @@ SAR 751.100 § 2
 42-AG Basisdaten GemeindeSAR 713.100 §§ 80, 81,
 strassen
 84, 86 Abs. 1 lit. b
+43-AG Aufgehoben.
+
+6
 
 BVU ATB
 
@@ -1478,29 +1490,26 @@ A
 
 •
 
-BVU ATB
-
 A
 
 •
 
 BVU ATB
 
-A
-
-•
-
-43-AG Aufgehoben.
+740.111
 44-AG Rechtsgültige Projekte
 Kantonsstrassen
-6
+
+BVU ATB
+
+A
+
+•
+
+45-AG Baulinien Kantonsstrassen
 
 SAR 713.100 §§ 93
 Abs. 1, 94, 95
-
-740.111
-45-AG Baulinien Kantonsstrassen
-
 SAR 751.120 § 1
 SAR 713.100 §§ 10, 111
 
@@ -1534,16 +1543,6 @@ SAR 740.100 § 19
 
 DVI ARP VA
 
-•
-
-A
-
-•
-
-DVI ARP VA
-
-•
-
 A
 
 •
@@ -1553,24 +1552,22 @@ A
 49-AG Aufgehoben.
 50-AG Innerortsstrecken an
 Kantonsstrassen
-
 51-AG Bodenbedeckung (Erweiterungen und Mehranforderungen gemäss DM.01-AVAG)
 (Erweiterung von 55)
-52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
-rungen und Mehranforde-
+
+•
 
 7
 
 740.111
-rungen gemäss DM.01-AVAG)
+52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
+rungen und Mehranforderungen gemäss DM.01-AVAG)
 (Erweiterung von 56)
 53-AG Nachführungskreise der
 SAR 740.100 § 20
 amtlichen Vermessung
 
 DVI ARP VA
-
-A
 
 54-AG Übersichtsplan
 
@@ -1633,6 +1630,16 @@ SAR 773.200 § 14 Abs. 1
 [BVU AE]
 
 8
+
+•
+
+DVI ARP VA
+
+A
+
+•
+
+A
 
 •
 
@@ -1998,15 +2005,18 @@ Abs. 4, 23 Abs. 3
 SAR 773.211 § 31 Abs. 1
 SAR 773.200 §§ 21
 Abs. 4, 23 Abs. 3
-
-BVU AE
-B
-BVU AE
-B
-BVU AE
-B
-
 SAR 773.211 § 31 Abs. 1
+
+BVU AE
+
+BVU AE
+
+B
+
+B
+
+BVU AE
+B
 
 13
 
