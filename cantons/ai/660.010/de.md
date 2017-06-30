@@ -3,117 +3,122 @@ jurisdiction: "AI"
 number: "660.010"
 title: "Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187681/de"
+version: "2017-07-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/660.010/versions/1272/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/749"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+660.010
 
-551
+Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe \*
 
-Einführungsverordnung
-zum Bundesgesetz über die Wehrpflichtersatzabgabe
-(EV WPEG)1
-vom 28. Oktober 19962
+(EV WPEG)
+
+vom 28.10.1996 (Stand 01.07.2017)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 22 Abs. 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe
-vom 12. Juni 1959 (WPEG),
+
+gestützt auf Art. 22 Abs. 4 des Bundesgesetzes über die Wehrpflichtersatzabgabe vom 12. Juni 1959 (WPEG), \*
+
 beschliesst:
 
-I. Behörden
-Art. 13
-Zuständig für die Veranlagung und den Bezug des Wehrpflichtersatzes ist das
-Kreiskommando Appenzell I. Rh. (nachfolgend Kreiskommando genannt) als kantonale Wehrpflichtersatzverwaltung.
+# I. Behörden
 
-Kantonale
-Wehrpflichtersatzverwaltung
+###### Art. 1 \* Wehrpflichtersatzverwaltung
 
-Art. 24
-Rekurskommission im Sinne von Art. 22 Abs. 3 WPEG ist das Kantonsgericht, Abteilung Verwaltungsgericht.
+<sup>1</sup> Das Kreiskommando ist die kantonale Wehrpflichtersatzverwaltung und ist als solche für den Vollzug des Wehrpflichtersatzes zuständig.
 
-Rekurskommission
+<sup>2</sup> Die Standeskommission kann die Registerführung, die Veranlagung und den Bezug teilweise oder ganz einer anderen Stelle zuweisen.
 
-II. Veranlagung
-Art. 35
-Die Register der Ersatzpflichtigen im Inland werden geführt:
-a) vom Kreiskommando für den innern Landesteil;
-b) vom Sektionschef Oberegg für den äussern Landesteil.
+###### Art. 2 \* Rekurskommission
 
-1 Mit Revisionen vom 23. Juni 2003 und 23. Oktober 2006.
-2 Titel abgeändert durch GrRB vom 23. Juni 2003. Titel und Ingress abgeändert durch GrRB vom 23.
-Oktober 2006.
-3 Ergänzt durch GrRB vom 23. Oktober 2006.
-4 Abgeändert durch GrRB vom 23. Juni 2003 (Inkrafttreten 1. Januar 2004).
-5 Abgeändert (Abs. 1 lit. a) und aufgehoben (Abs. 2) durch GrRB vom 23. Juni 2003 (Inkrafttreten:
-1. Januar 2004). Lit. a abgeändert durch GrRB vom 23. Oktober 2006.
+<sup>1</sup> Rekurskommission im Sinne von Art. 22 Abs. 3 WPEG ist das Kantonsgericht, Abteilung Verwaltungsgericht.
 
-Registerführung
+# II. Veranlagung
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+###### Art. 3 \* …
 
-551
+###### Art. 4 Kantonale Steuerverwaltung
 
-2
+<sup>1</sup> Die kantonale Steuerverwaltung meldet der Wehrpflichtersatzverwaltung auf dem dafür vorgesehenen Formular von jedem im Kanton wohnhaften Ersatzpflichtigen:
 
-Art. 41
-Kantonale Steuerverwaltung
+- a) \* die für die Veranlagung der Ersatzabgaben massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer;
+- b) \* das Ergebnis von Revisionen für die direkte Bundessteuer;
+- c) die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundes- oder Staatssteuer.
 
-1
+<sup>2</sup> Sie gewährt der Wehrpflichtersatzverwaltung Einsicht in die Akten der direkten Bundes- und der Kantonssteuer von Ersatzpflichtigen und ermöglicht den Zugriff auf alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen Daten. \*
 
-Die kantonale Steuerverwaltung meldet der Wehrpflichtersatzverwaltung auf dem
-dafür vorgesehenen Formular von jedem im Kanton wohnhaften Ersatzpflichtigen:
-a) die für die Veranlagung der Ersatzabgaben massgebenden Einkommensbestandteile aufgrund der Einschätzung zur direkten Bundessteuer;
-b) das Ergebnis von Revisionen für die direkte Bundessteuer;
-c) die Eröffnung und das Ergebnis von Nachsteuerverfahren für die direkte Bundes- oder Staatssteuer.
-2
+###### Art. 5 \* …
 
-Sie gewährt der Wehrpflichtersatzverwaltung Einsicht in die Akten der direkten
-Bundes- und der Kantonssteuer von Ersatzpflichtigen und ermöglicht den Zugriff auf
-alle für die Veranlagung und den Bezug der Wehrpflichtersatzabgabe erforderlichen
-Daten.
-Art. 52
-Gebühr für die
-zweite Mahnung
+###### Art. 6 Stundung und Erlass
 
-Für die zweite Mahnung wird eine Gebühr von Fr. 50.— erhoben.
-Art. 6
+<sup>1</sup> Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten ist die kantonale Wehrpflichtersatzverwaltung.
 
-Stundung
-Erlass
+# III. Strafverfolgung
 
-und
+###### Art. 7 \* Strafbehörde
 
-Zuständig für die Stundung und den Erlass von Ersatzabgaben und Kosten ist die
-kantonale Wehrpflichtersatzverwaltung.
-III. Strafverfolgung
-Art. 73
+<sup>1</sup> Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist die Staatsanwaltschaft Appenzell I.Rh.
 
-Strafbehörde
+<sup>2</sup> Zuständig für die gerichtliche Beurteilung im Sinne von Art. 44 Abs. 4 WPEG ist das Bezirksgericht.
 
-1
+# IV. Schlussbestimmung
 
-Ordentliche Strafverfolgungsbehörde im Sinne von Art. 44 Abs. 2 WPEG ist die
-Staatsanwaltschaft Appenzell I.Rh.
-2
+###### Art. 8 \* Inkrafttreten
 
-Zuständig für die gerichtliche Beurteilung im Sinne von Art. 44 Abs. 4 WPEG ist das
-Bezirksgericht.
-IV. Schlussbestimmungen
-Art. 84
-Inkrafttreten
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1997 in Kraft.
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Januar 1997 in
-Kraft.
+cGS -
 
-1 Abgeändert (Abs. 1 lit. b und Abs. 2) durch GrRB vom 23. Juni 2003 (Inkrafttreten: 1. Januar 2004).
-Abs. 1 lit. a und b abgeändert durch GrRB vom 23. Oktober 2006.
-2 Neue Fassung durch GrRB vom 23. Juni 2003 (Inkrafttreten: 1. Januar 2004).
-3 Abgeändert (Abs. 1 und 3) durch GrRB vom 23. Juni 2003 (Inkrafttreten: 1. Januar 2004). Bisheriger
-Abs. 2 aufgehoben, bisheriger Abs. 3 abgeändert und Absatzzahl 3 in 2 abgeändert durch GrRB vom
-23. Oktober 2006.
-4 Aufgehoben (Abs. 2) durch GrRB vom 23. Juni 2003 (Inkrafttreten: 1. Januar 2004). Abgeändert
-durch GrRB vom 23. Oktober 2006.
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 28.10.1996 | 01.01.1997 | Erlass | Erstfassung | - |
+| 23.06.2003 | 23.06.2003 | Erlasstitel | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 2 | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 3 Abs. 1, a) | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 3 Abs. 2 | aufgehoben | - |
+| 23.06.2003 | 01.01.2004 | Art. 4 Abs. 1, b) | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 4 Abs. 2 | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 5 | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 7 | geändert | - |
+| 23.06.2003 | 01.01.2004 | Art. 8 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Erlasstitel | geändert | - |
+| 23.10.2006 | 23.10.2006 | Ingress | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 1 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 3 Abs. 1, a) | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 4 Abs. 1, a) | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 4 Abs. 1, b) | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 7 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 8 | geändert | - |
+| 26.06.2017 | 01.07.2017 | Art. 1 | geändert | - |
+| 26.06.2017 | 01.07.2017 | Art. 3 | aufgehoben | - |
+| 26.06.2017 | 01.07.2017 | Art. 5 | aufgehoben | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 28.10.1996 | 01.01.1997 | Erstfassung | - |
+| Erlasstitel | 23.06.2003 | 23.06.2003 | geändert | - |
+| Erlasstitel | 23.10.2006 | 23.10.2006 | geändert | - |
+| Ingress | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 1 | 26.06.2017 | 01.07.2017 | geändert | - |
+| Art. 2 | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 3 | 26.06.2017 | 01.07.2017 | aufgehoben | - |
+| Art. 3 Abs. 1, a) | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 3 Abs. 1, a) | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 3 Abs. 2 | 23.06.2003 | 01.01.2004 | aufgehoben | - |
+| Art. 4 Abs. 1, a) | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 4 Abs. 1, b) | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 4 Abs. 1, b) | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 4 Abs. 2 | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 5 | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 5 | 26.06.2017 | 01.07.2017 | aufgehoben | - |
+| Art. 7 | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 7 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 8 | 23.06.2003 | 01.01.2004 | geändert | - |
+| Art. 8 | 23.10.2006 | 23.10.2006 | geändert | - |
