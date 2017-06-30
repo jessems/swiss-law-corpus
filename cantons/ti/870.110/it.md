@@ -1,18 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "870.110"
-title: "Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps)"
+title: "Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali"
 lang: "it"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/118164/it"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/118172/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21460"
 format: "pdf"
 ---
 
-6.4.1.2.1
+870.110
+
 Regolamento
 sull’armonizzazione e il coordinamento
-delle prestazioni sociali (Laps)1
+delle prestazioni sociali1
 (del 17 dicembre 2002)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -25,72 +26,54 @@ Capitolo I
 Disposizioni di merito
 
 A. Unità di riferimento (art. 4 Laps)
-2
-I. Coniugi e genitori
-1
+I. Coniugi e genitori2
+1Non sono considerati coniugi ai sensi dell’art. 4 della legge i coniugi separati
 Art. 1
-Non sono considerati coniugi ai sensi dell’art. 4 della legge i coniugi separati
 legalmente.
 2È considerato genitore:
-3
-a) la persona con la quale il figlio ha un vincolo di filiazione ai sensi del Codice civile;
+a) la persona con la quale il figlio ha un vincolo di filiazione ai sensi del Codice civile;3
 b) la persona che accoglie il figlio in vista dell’adozione.
 3-6…4
 II. Autorità parentale
-5
-Art. 1a
-Se l’autorità parentale sui figli minorenni viene condivisa con una persona diversa da
+Art. 1a5 Se l’autorità parentale sui figli minorenni viene condivisa con una persona diversa da
 quelle menzionate all’art. 4 cpv. 1 lett. a - c della legge, il minorenne fa parte dell’unità di
 riferimento in cui vive il genitore con il quale condivide il domicilio.
 III. Minorenni con figli propri
-6
-Art. 1b
-I minorenni con figli propri costituiscono un’unità di riferimento propria.
+Art. 1b6 I minorenni con figli propri costituiscono un’unità di riferimento propria.
 IV. Persone in stato di carcerazione
-7
-1Le persone in stato di carcerazione vengono escluse dalla loro unità di riferimento fino
-Art. 1c
+Art. 1c7 1Le persone in stato di carcerazione vengono escluse dalla loro unità di riferimento fino
 al momento della liberazione se, alternativamente:
 a) si trovano in stato di detenzione preventiva da almeno tre mesi;
 b) stanno scontando una pena o una misura stazionaria superiore ai tre mesi.
 2Esse possono essere escluse dall’unità di riferimento con effetto immediato se la vittima del reato
 è membro della sua unità di riferimento.
 V. Domicilio
-8
-Art. 1d
+Art. 1d8
 
 La nozione di domicilio è quella dell’art. 23 e seguenti del Codice civile.
-9
 
-VI. Persone economicamente dipendenti
+VI. Persone economicamente dipendenti9
 1Una persona maggiorenne non è economicamente indipendente se, cumulativamente:
 Art. 2
 a) ha meno di 30 anni;
 b) non è sposata, legalmente divorziata, separata o vedova, non è o non è stata vincolata da
-10
-un’unione domestica registrata;
-1
-
+un’unione domestica registrata;10
 Titolo modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 21.
 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-3
-Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-4
-Cpv. abrogati dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-5
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-6
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-7
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-8
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-9
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-10
-Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 700.
+3 Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+4 Cpv. abrogati dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+5 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+6 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+7 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+8 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+9 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+10 Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 700.
+1
 2
 
+1
+
+870.110
 c) non ha figli;
 d) è in prima formazione.
 2Vi è prima formazione ai sensi del cpv. 1 lett. d) quando, senza interruzione del percorso
@@ -105,23 +88,18 @@ titolo di livello terziario;
 d) perfezionamento linguistico dopo una formazione di livello secondario 2.
 3…11
 VII. Partner conviventi
-12
-Art. 2a
-La convivenza è considerata stabile se, alternativamente:
+Art. 2a12 La convivenza è considerata stabile se, alternativamente:
 a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza è durata almeno 6 mesi.
 VIII. Frontalieri (art. 4d Laps)
-13
-Art. 2b
-Se il richiedente e il suo coniuge o partner convivente sono entrambi frontalieri, essi
+Art. 2b13 Se il richiedente e il suo coniuge o partner convivente sono entrambi frontalieri, essi
 hanno diritto alle prestazioni della legge se hanno intrapreso le formalità per l’ottenimento del
-permesso di dimora (permesso B) ai sensi della legge federale del 26 marzo 1931 concernente la
-dimora e il domicilio degli stranieri.
+permesso di dimora (permesso B) ai sensi della legge federale sugli stranieri del 16 dicembre
+2005 (LStr).
 B. Reddito computabile (art. 6 Laps)
-14
 1Per quanto concerne i minorenni, dal reddito computabile è escluso il reddito da lavoro
-Art. 3
+Art. 314
 dipendente, mentre ne fanno parte tutti gli altri redditi.
 2In caso di usufrutto o diritto di abitazione, il reddito della sostanza ai sensi dell’art. 6 cpv. 1 lett. a)
 della legge viene imputato all’usufruttuario o al beneficiario del diritto di abitazione.
@@ -129,9 +107,7 @@ della legge viene imputato all’usufruttuario o al beneficiario del diritto di 
 non viene computata.
 C. Rinuncia a redditi o sostanza
 (art. 6 cpv. 2 Laps)
-15
-1Sussiste rinuncia ai sensi dell’art. 6 cpv. 2 della legge allorquando, nei 5 anni
-Art. 3a
+Art. 3a15 1Sussiste rinuncia ai sensi dell’art. 6 cpv. 2 della legge allorquando, nei 5 anni
 precedenti la richiesta, il beneficiario ha rinunciato a redditi o a valori patrimoniali oppure a valersi
 interamente di diritti contrattuali senza obbligo legale o motivi imperativi e non è stata conclusa
 nessuna controprestazione di valore equivalente.
@@ -140,43 +116,38 @@ nessuna controprestazione di valore equivalente.
 gennaio 2006.
 3Gli elementi di reddito ai quali il beneficiario ha rinunciato sono interamente computati.
 D. Premio per l’assicurazione obbligatoria
-16
-contro le malattie (art. 8 Laps)
-17
-Art. 4
+contro le malattie (art. 8 Laps)16
+Art. 417
 Quale premio per l’assicurazione obbligatoria contro le malattie ai sensi dell’art. 8 cpv.
 1 lett. g) della legge va inteso il premio ordinario per singolo assicuratore approvato dall'autorità
 federale:
 a) per la rispettiva categoria di assicurato in base all'età attuale (fino a 18 anni, tra i 18 e 25
 anni, superiore a 25 anni);
 b) con franchigia ordinaria;
-c) con rischio di infortunio incluso;
-11
-
 Cpv. abrogato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-13
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-14
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-15
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-16
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-17
-Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 21.
+13 Art. modificato dal R 14.6.2017; in vigore dal 1.7.2017 - BU 2017, 176; precedente modifica: BU 2006,
+396.
+14 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+15 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+16 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+17 Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 21.
+11
 12
 
+2
+
+870.110
+c)
 d)
 
+con rischio di infortunio incluso;
 ponderato per regioni di premio ammesse dalla LAMal, in analogia a quanto previsto dall’art.
 29 cpv. 1 LCAMal.
 
 E. Spese per il conseguimento del reddito
 dei salariati (art. 8 cpv. 1 lett. a) Laps)
-18
-1Per spesa di trasporto si intende il trasferimento dal luogo di domicilio al luogo di
-Art. 4a
+Art. 4a18 1Per spesa di trasporto si intende il trasferimento dal luogo di domicilio al luogo di
 lavoro allorquando la distanza fra i due è di almeno due chilometri.
 2La spesa di doppia economia domestica è riconosciuta soltanto se il richiedente non può
 consumare il pasto principale al suo domicilio a causa della notevole distanza dal luogo di lavoro o
@@ -185,26 +156,20 @@ della brevità della pausa per il pasto impostagli dall’attività professional
 effettivamente sopportate dal richiedente.
 F. Interessi maturati su debiti
 (art. 8 cpv. 1 lett. b) Laps)
-19
-1In caso di debito precedente la costituzione dell’usufrutto o del diritto di abitazione gli
-Art. 4b
+Art. 4b19 1In caso di debito precedente la costituzione dell’usufrutto o del diritto di abitazione gli
 interessi passivi sono computati all’usufruttuario o al titolare del diritto di abitazione.
 2In caso di debito successivo alla costituzione dell’usufrutto o del diritto di abitazione gli interessi
 passivi sono computati al proprietario dell’abitazione.
 G. Spese di manutenzione della sostanza
 (art. 8 cpv. 2 Laps)
-20
-1Le spese di manuntenzione ordinaria della sostanza gravata da usufrutto o diritto di
-Art. 4c
+Art. 4c20 1Le spese di manuntenzione ordinaria della sostanza gravata da usufrutto o diritto di
 abitazione sono computate all’usufruttuario o al titolare del diritto di abitazione.
 2Le spese di manutenzione straordinaria della sostanza gravata da usufrutto o diritto di abitazione
 sono computate al proprietario dell’abitazione.
 H. Spesa per l’alloggio
-21
-(art. 9 Laps)
-22
+(art. 9 Laps)21
 1Riservati gli importi massimi di cui all’art. 9 cpv. 1 Laps, la spesa per l’alloggio è
-Art. 5
+Art. 522
 definita come segue:
 a) per l’inquilino, la pigione netta maggiorata del 15% per le spese accessorie;
 b) per il proprietario, il valore locativo dell’abitazione primaria, maggiorato del 15% per le spese
@@ -215,50 +180,39 @@ occupano l’appartamento o l’abitazione e la spesa per l’alloggio è comput
 pari alla quota-parte imputabile ai membri dell’unità di riferimento.
 I. Informazione e consulenza
 (art. 18 cpv. 3 Laps)
-23
-Art. 5a
-Possono essere fatturate le spese amministrative di cancelleria per la riproduzione di
+Art. 5a23 Possono essere fatturate le spese amministrative di cancelleria per la riproduzione di
 documenti. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16
 dell’ordinanza federale del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa
 (RS 172.041.0).
 L. Decorrenza delle prestazioni
-24
-(art. 23 Laps)
-25
-Art. 6
+(art. 23 Laps)24
+Art. 625
 Per il calcolo della decorrenza delle prestazioni fa stato la data in cui il richiedente si
 annuncia al Comune di domicilio per la domanda di prestazioni.
 
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+20 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+21 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+22 Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 568.
+23 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+24 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+25 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 18
-
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-20
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-21
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-22
-Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 568.
-23
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-24
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-25
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 19
 
+3
+
+870.110
 M. Revisione e riconsiderazione
-26
-(art. 24 Laps)
+(art. 24 Laps)26
 Art. 7
 È considerata di notevole importanza ai sensi dell’art. 24 cpv. 2 lett. b) della legge la
 modifica che comporta una variazione del reddito disponibile residuale dell’unità di riferimento di fr.
 600.-- annui almeno.
 N. Revisione periodica
-27
-(art. 27 cpv. 1 e cpv. 2 lett. a) Laps)
-28
-Art. 8
+(art. 27 cpv. 1 e cpv. 2 lett. a) Laps)27
+Art. 828
 Le revisioni periodiche sono effettuate:
 a) per le prestazioni di cui all’art. 2 cpv. 1 lett. f) Laps:
 1. dall’organo competente per la decisione, alla scadenza di un anno dalla decorrenza del
@@ -269,8 +223,7 @@ dalla decorrenza del diritto;
 c) per le prestazioni combinate di cui all’art. 2 cpv. 1 lett. f) e lett. h) Laps, dall’organo
 competente per la decisione almeno una volta ogni due anni dalla decorrenza del diritto.
 O. Accesso ai dati protetti
-29
-(art. 28 Laps)
+(art. 28 Laps)29
 1La protezione dei dati è garantita da un controllo degli accessi alla banca dati comune
 Art. 9
 tramite autorizzazioni personalizzate, concesse agli utenti dell’applicativo informatico sulla base
@@ -282,8 +235,7 @@ consultare i dati fiscali delle persone facenti parte dell’unità di riferimen
 4Tutte le operazioni di consultazione di dati fiscali e i nominativi di chi le effettua sono registrati dal
 sistema informatico.
 P. Notificazione in caso di cambiamento
-30
-delle condizioni (art. 30 Laps)
+delle condizioni (art. 30 Laps)30
 Art. 10
 È considerato cambiamento rilevante:
 a) un cambiamento pari ad un importo di almeno Fr. 1200.-- annui del reddito disponibile
@@ -292,8 +244,7 @@ b) una variazione della composizione dell’unità di riferimento.
 Q. Eccezioni all’obbligo del segreto
 (art. 31 Laps)
 I. Principio
-31
-Art. 10a 1Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di
+Art. 10a31 1Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di
 applicare la legge, nonché di controllarne o sorvegliarne l’esecuzione possono comunicare i dati,
 conformemente all’articolo 31 della legge:
 a) agli altri organi incaricati di applicare la legge, nonché di controllarne o sorvegliarne
@@ -306,22 +257,20 @@ responsabile.
 2Purchè nessun interesse privato preponderante vi si opponga, gli organi incaricati di applicare la
 legge, di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, conformemente
 all’articolo 31 della legge, in singoli casi, in particolare:
-26
-
 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Nota marginale modificata dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 569; precedente
 modifica: BU 2006, 396.
-28
-Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 569; precedente modifica: BU
+28 Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 569; precedente modifica: BU
 2006, 396.
-29
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-30
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-31
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+29 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+30 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+31 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+26
 27
 
+4
+
+870.110
 a)
 b)
 
@@ -355,13 +304,11 @@ condonato in caso di indigenza del richiedente o per altri gravi motivi.
 personali del 9 marzo 1987.
 II. Vertenze relative alle eccezioni
 all’obbligo del segreto
-32
-Art. 10b Alle vertenze relative alle eccezioni all’obbligo del segreto si applica la legge sulla
+Art. 10b32 Alle vertenze relative alle eccezioni all’obbligo del segreto si applica la legge sulla
 protezione dei dati personali del 9 marzo 1987.
 R. Versamento a terzi che hanno effettuato anticipi
 (art. 32 Laps)
-33
-Art. 10c 1L’organismo pubblico che ha beneficiato degli anticipi prende contatto con l’organismo
+Art. 10c33 1L’organismo pubblico che ha beneficiato degli anticipi prende contatto con l’organismo
 pubblico che ha versato gli anticipi.
 2L’organismo pubblico che ha versato gli anticipi comunica all’organismo che ne ha beneficiato:
 a) l’importo dell’anticipo effettuato;
@@ -370,12 +317,8 @@ b) il periodo per il quale ha effettuato l’anticipo.
 necessario rimborso.
 Capitolo II
 Procedura
-34
-
-A. Ruolo dei Comuni
-35
-1Prima di inoltrare una richiesta per l’ottenimento di una delle prestazioni sociali di cui
-Art. 11
+A. Ruolo dei Comuni34
+Art. 1135 1Prima di inoltrare una richiesta per l’ottenimento di una delle prestazioni sociali di cui
 all’art. 2 cpv. 1 lett. a), d), e), f), g) e h) il cittadino si rivolge al suo Comune di domicilio per
 ottenere le relative informazioni, raccogliere la documentazione e fissare l’appuntamento presso lo
 sportello competente.
@@ -383,16 +326,16 @@ sportello competente.
 3Il Comune trasmette allo sportello la documentazione completa almeno tre giorni prima
 dell’appuntamento allo sportello.
 
-32
-
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Art. introdotto dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
-34
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-35
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+34 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+35 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+32
 33
 
+5
+
+870.110
 B. Inoltro della richiesta
 I. Organi competenti
 1Per la compilazione e l’inoltro della richiesta il cittadino si rivolge:
@@ -408,8 +351,7 @@ ha solo il domicilio assistenziale nel Cantone;
 d) allo sportello competente negli altri casi (art. 19).
 2La richiesta di revisione ordinaria segue la procedura descritta dall’art. 11; la richiesta di revisione
 straordinaria ai sensi degli art. 24 cpv. 1 e 27 cpv. 5 lett. c) della legge va presentata all’organo
-36
-designato dalla legge speciale.
+designato dalla legge speciale.36
 II. Modulo di richiesta
 1A conclusione della procedura di determinazione dell’unità di riferimento e del reddito
 Art. 13
@@ -418,9 +360,7 @@ documento costituisce la richiesta di prestazione.
 2Con la firma il richiedente autorizza gli organi comunali e cantonali competenti ad accedere a
 tutte le informazioni necessarie all’accertamento del diritto.
 III. Documentazione
-37
-1Il richiedente deve fornire allo sportello ogni documento e informazione necessari
-Art. 14
+Art. 1437 1Il richiedente deve fornire allo sportello ogni documento e informazione necessari
 all’accertamento dell’unità di riferimento, del reddito disponibile residuale e del diritto alla
 prestazione richiesta.
 2Egli deve in particolare comprovare ogni cambiamento della situazione personale o finanziaria di
@@ -446,23 +386,21 @@ f) i rimedi di diritto.
 3Nel caso in cui non fosse rilevabile quale tipo di prestazione viene richiesta e,
 conseguentemente, quale siano la legge speciale applicabile e l’organo ivi designato, spetta al
 servizio centrale delle prestazioni sociali dell’Istituto delle assicurazioni sociali di applicare la
-38
-procedura di cui all’art. 14 cpv. 3 ed emanare la decisione di non entrata in materia.
+procedura di cui all’art. 14 cpv. 3 ed emanare la decisione di non entrata in materia.38
 4Contro la decisione sono dati i rimedi di diritto di cui all’art. 33 della legge, ricordato che il rimedio
-39
-va inoltrato contro ogni singola decisione.
+va inoltrato contro ogni singola decisione.39
 Capitolo III
 Organizzazione
-36
-
 Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-38
-Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-39
-Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+38 Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+39 Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+36
 37
 
+6
+
+870.110
 A. Principio
 1Il Consiglio di Stato vigila sulla corretta applicazione della Legge e dei suoi principi.
 Art. 16
@@ -483,8 +421,7 @@ b) Competenze
 Art. 18
 a) informare il richiedente sulle prestazioni sociali oggetto della legge;
 b) compilare la richiesta di prestazioni o di revisione periodica con il richiedente e ricevere la
-40
-stessa;
+stessa;40
 c) determinare l’unità di riferimento e il reddito disponibile residuale;
 d) trasmettere la richiesta all’organo competente per la decisione.
 2Lo sportello non ha competenze decisionali.
@@ -493,54 +430,50 @@ se i requisiti di legge per ottenere le prestazioni sociali manifestamente non s
 il diritto del richiedente di chiedere una decisione formale all’organo competente in virtù dell’art.
 21.
 c) Ubicazione e comprensori
-41
-1Gli sportelli sono così distribuiti:
-Art. 19
+Art. 1941 1Gli sportelli sono così distribuiti:
 1. Agno per i Comuni di Agno, Alto Malcantone (Breno), Aranno, Astano, Bedigliora, Bioggio,
 Cademario, Caslano, Croglio (Castelrotto), Curio, Magliaso, Miglieglia, Monteggio (Ponte
-Cremenaga), Neggio, Novaggio, Ponte Tresa, Pura, Sessa e Vernate;
-2. Biasca per i Comuni di Acquarossa, Airolo, Bedretto, Biasca, Blenio (Olivone), Bodio, Claro,
-Cresciano, Dalpe, Faido, Giornico, Iragna, Lodrino, Osogna, Personico, Pollegio, Prato
-Leventina (Rodi Fiesso), Quinto e Serravalle (Malvaglia);
-3. Bellinzona per i Comuni di Arbedo-Castione, Bellinzona, Gnosca, Gorduno, Lumino, Moleno
-e Preonzo;
-4. Capriasca per i Comuni di Capriasca, Origlio e Ponte Capriasca;
+Cremenaga), Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate;
+2. Biasca per i Comuni di Acquarossa, Airolo, Bedretto, Biasca, Blenio (Olivone), Bodio, Dalpe,
+Faido, Giornico, Personico, Pollegio, Prato Leventina (Rodi Fiesso), Quinto, Riviera,
+Serravalle (Malvaglia);
+3. Bellinzona per i Comuni di Arbedo-Castione, Bellinzona, Cadenazzo, Lumino, Sant’Antonino;
+4. Capriasca per i Comuni di Capriasca, Origlio, Ponte Capriasca;
 5. Chiasso per i Comuni di Balerna, Breggia (Morbio Superiore), Chiasso, Morbio Inferiore,
-Novazzano e Vacallo;
-6. Giubiasco per i Comuni di Cadenazzo, Camorino, Giubiasco, Gudo, Monte Carasso,
-Pianezzo, Sant’Antonino, Sant’Antonio e Sementina;
-7. Locarno per i Comuni di Avegno Gordevio (Gordevio), Bosco Gurin, Brione S/Minusio, Brione
+Novazzano, Vacallo;
+6. Locarno per i Comuni di Avegno Gordevio (Gordevio), Bosco Gurin, Brione S/Minusio, Brione
 Verzasca, Campo Vallemaggia, Cerentino, Cevio, Corippo, Cugnasco-Gerra (Cugnasco),
 Frasco, Gambarogno (Magadino), Gordola, Lavertezzo (Riazzino), Lavizzara (Prato Sornico),
-Linescio, Locarno, Maggia, Mergoscia, Minusio, Muralto, Orselina, Sonogno, Tenero-Contra e
+Linescio, Locarno, Maggia, Mergoscia, Minusio, Muralto, Orselina, Sonogno, Tenero-Contra,
 Vogorno;
-8. Losone per i Comuni di Ascona, Brissago, Centovalli (Intragna), Losone, Onsernone, Ronco
-S/Ascona e Terre di Pedemonte;
-9. Lugano per il Comune di Lugano;
-10. Massagno per i Comuni di Cadempino, Canobbio, Comano, Cureglia, Lamone, Massagno,
-Muzzano, Porza, Savosa, Sorengo e Vezia;
-11. Mendrisio per i Comuni di Brusino-Arsizio, Castel S. Pietro, Coldrerio, Mendrisio, Riva San
-Vitale e Stabio;
-12. Paradiso per i Comuni di Arogno, Bissone, Collina d’Oro, Grancia, Maroggia, Melano, Melide,
-Morcote, Paradiso, Rovio e Vico Morcote;
-40
-
+7. Losone per i Comuni di Ascona, Brissago, Centovalli (Intragna), Losone, Onsernone, Ronco
+S/Ascona, Terre di Pedemonte;
+8. Lugano per il Comune di Lugano;
+9. Massagno per i Comuni di Cadempino, Canobbio, Comano, Cureglia, Lamone, Massagno,
+Muzzano, Porza, Savosa, Sorengo, Vezia;
+10. Mendrisio per i Comuni di Brusino-Arsizio, Castel S. Pietro, Coldrerio, Mendrisio, Riva San
+Vitale, Stabio;
+11. Paradiso per i Comuni di Arogno, Bissone, Collina d’Oro, Grancia, Maroggia, Melano, Melide,
+Morcote, Paradiso, Rovio, Vico Morcote;
+12. Taverne-Torricella per i Comuni di Bedano, Gravesano, Isone, Manno, Mezzovico-Vira,
+Monteceneri (Rivera), Torricella-Taverne.
+2Sono inoltre istituiti degli Sportelli presso le sedi di Lugano e Locarno dell’Ufficio dell’assistenza
+riabilitativa e presso il penitenziario cantonale per l’inoltro delle domande dei loro utenti.
 Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Art. modificato dal R 20.4.2016; in vigore dal 1.7.2016 - BU 2016, 211; precedenti modifiche: BU
-2004, 164; BU 2006, 396; BU 2008, 219; BU 2013, 369.
+Art. modificato dal R 14.6.2017; in vigore dal 1.7.2017 - BU 2017, 176; precedenti modifiche: BU
+2004, 164; BU 2006, 396; BU 2008, 219; BU 2013, 369; BU 2016, 211.
+40
 41
 
-13. Taverne-Torricella per i Comuni di Bedano, Gravesano, Isone, Manno, Mezzovico-Vira,
-Monteceneri (Rivera) e Torricella-Taverne.
-2Sono inoltre istituiti degli sportelli presso le sedi di Lugano e Locarno dell’Ufficio del patronato e
-presso il penitenziario cantonale per l’inoltro delle domande dei loro utenti.
+7
+
+870.110
 3L’Ufficio delle borse di studio e dei sussidi funge da sportello per le richieste di aiuto sociale allo
+
 studio, di assegno di studio e di assegno complementare per il perfezionamento e la
 riqualificazione professionale.
 C. Servizio centrale delle prestazioni sociali
-42
-1Il Servizio centrale delle prestazioni sociali propone al Consiglio di Stato l’emanazione
-Art. 20
+Art. 2042 1Il Servizio centrale delle prestazioni sociali propone al Consiglio di Stato l’emanazione
 di direttive sull’applicazione della legge. A tale scopo esso si avvale di un comitato di
 coordinamento presieduto dal responsabile del Servizio e di cui fa parte almeno un rappresentante
 per ogni ufficio competente per l’erogazione delle prestazioni sociali interessate.
@@ -588,5 +521,7 @@ durata inferiore all’anno non vengono adeguate.
 Pubblicato nel BU 2003, 34.
 
 42
+
+8
 
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
