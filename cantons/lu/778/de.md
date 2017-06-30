@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/59311/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/59313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 778
 Verordnung
 über den Gebührenbezug des
 Strassenverkehrsamtes
-vom 30. Oktober 2001 (Stand 1. Februar 2016)
+vom 30. Oktober 2001 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 8 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941, Artikel 62 des Bundesgesetzes über
@@ -194,20 +194,20 @@ Kontrollgebühren
 Die Gebühr beträgt für die Kontrolle *
 a.
 des Prüfberichts (Form. 13.20 A) aus Selbstabnahme durch Garagen
+b.
+des Abnahmeprotokolls von Unternehmen des Bootsbaugewerbes
 1
 
+Fr. 20.–
 Fr. 20.–
 
 4
 
 Nr. 778
 
-b.
 c.
 d.
 
-des Abnahmeprotokolls von Unternehmen des Bootsbaugewerbes
-Fr. 20.–
 der Bestätigung über die Mängelbehebung
 Fr. 20.–
 der Dokumente direkt importierter Fahrzeuge oder der Bescheinigungen für die
@@ -230,6 +230,12 @@ Die Gebühren für Messungen und die Kontrolle technischer Änderungen an Fahrze
 2
 
 Plombierungen und die Kontrolle von Farbänderungen sind gebührenfrei.
+
+3
+
+Die Gebühr für technische Auskünfte im Zusammenhang mit Fahrzeugprüfungen wird
+nach Zeitaufwand gemäss dem Stundenansatz für Fahrzeugprüfungen gemäss § 8 Absatz
+1a festgesetzt. *
 
 § 13
 1
@@ -259,8 +265,17 @@ Fr. 120.–
 § 15
 
 Terminverschiebung
-Die Gebühr für die Verschiebung des Termins für die Theorieprüfung beträgt 10 Franken, für die praktische Prüfung 20 Franken.
+Die Gebühr für die Verschiebung des Termins für die Theorieprüfung beträgt 10 Franken, für die praktische Prüfung 20 Franken. Die Verschiebung des Termins für die Fahrzeugprüfung ist unter Vorbehalt der Regelung in Absatz 2 gebührenfrei. *
 1
+
+2
+
+Nimmt das Strassenverkehrsamt die Terminverschiebung auf Ersuchen hin vor, beträgt
+die Gebühr für die Verschiebung der Theorieprüfung oder der Fahrzeugprüfung 20 Franken, für die praktische Prüfung 30 Franken. *
+
+Nr. 778
+
+5
 
 § 16 *
 
@@ -272,10 +287,6 @@ Abmeldung, wegen fehlender Ausweise, wegen nicht vorschriftsgemässen Prüfungsf
 2
 
 Eine Abmeldung gilt als verspätet, wenn sie nicht spätestens 7 Tage vor dem Prüfungstermin schriftlich erfolgt. *
-
-Nr. 778
-
-5
 
 3 Zulassungsgebühren
 § 17 *
@@ -300,14 +311,10 @@ Fr. 45.–
 f. * den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts
 oder Änderungen irgendwelcher Art
 Fr. 25.–
-g.
-die Umschreibung eines ausländischen Führerausweises
-Fr. 90.–
+g. * die Umschreibung eines ausländischen Führerausweises
+Fr. 95.–
 2
-Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der
-Änderung der Staatsangehörigkeit, das Eintragen oder die Löschung von Auflagen sowie
-die freiwillige Löschung von Kategorien, ausgenommen bei gleichzeitigem Umtausch in
-einen FAK.
+…*
 1
 
 § 18 *
@@ -316,10 +323,8 @@ Ausweise für Fahrzeuge und Schiffe
 Die Gebühren betragen für *
 a. * das Ausstellen eines Fahrzeug- oder Schiffsausweises
 Fr. 30.–
-b.
-das Ausstellen eines Anhangs zum Fahrzeugausweis oder eines Duplikats, den
-Ersatz unleserlicher Ausweise sowie Änderungen in Ausweisen auf Veranlassung
-des Halters oder der Halterin
+b. * das Ausstellen eines Anhangs zum Fahrzeugausweis oder eines Duplikats, den
+Ersatz unleserlicher Ausweise sowie Änderungen in Ausweisen
 Fr. 25.–
 c.
 das Eintragen des Codes 178 «Halterwechsel verboten» zusätzlich zur Ausweisgebühr
@@ -331,19 +336,17 @@ e.
 das Ausstellen eines internationalen Zulassungsscheins
 Fr. 20.–
 2
-Gebührenfrei sind Adressänderungen innerhalb des Kantonsgebietes, das Eintragen der
-Änderung der Staatsangehörigkeit, das Eintragen (ausgenommen Code 178) oder die
-Löschung von Auflagen sowie die Verlängerung von befristeten Ausweisen. *
+…*
 1
+
+6
+
+Nr. 778
 
 3
 
 Vor Bezug des Tagesausweises kann zur Sicherstellung der Unkosten bei verspäteter
 Rückgabe der Kontrollschilder ein Depot bis 500 Franken verlangt werden.
-
-6
-
-Nr. 778
 
 § 19
 
@@ -403,47 +406,33 @@ die Durchführung von periodischen Inspektionen.
 Der Stundenansatz beträgt 130 Franken.
 1
 
+8
+
+SRL Nr. 777
+
+Nr. 778
+
 § 21 *
+
+7
 
 Verschiedene Gebühren
 Die Gebühren betragen für
 a.
 die Erstellung eines Duplikats der schriftlichen Anmeldung zur Führerprüfung
 Fr. 10.–
-1
-
-8
-
-SRL Nr. 777
-
-Nr. 778
-b. *
-c. *
+b. * …
+c. * …
 d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-l.
-m.
-n. *
-o. *
-2
-…*
-
-7
-
-…
-…
 die Ausschreibung von Kontrollschildern und Ausweisen im Ripol
 Fr. 20.–
+e.
 den technischen Beschrieb für den Fahrzeugexport
 Fr. 30.–
+f.
 Adressnachforschungen bei unbekanntem Wohnort
 Fr. 30.–
+g.
 schriftliche Halterauskünfte gemäss Artikel 126 VZV 9
 1.
 pro Anfrage
@@ -451,23 +440,32 @@ Fr. 10.–
 2.
 für jeden weiteren Halter
 Fr. 2.–
+h.
 Auskünfte an Versicherer (pro Fahrzeug)
 Fr. 8.–
+i.
 das Ausstellen der internationalen Versicherungskarte
 Fr. 20.–
+j.
 den Eignungstest nach dreimaligem Prüfungsversagen
 Fr. 230.–
+k.
 das Ausstellen der CE-Schiffsprüfungsprotokolle
 Fr. 40.–
+l.
 das Ausstellen von ADR/SDR-Zulassungsbescheinigungen
 Fr. 40.–
+m.
 die Verlängerung von ADR/SDR-Zulassungsbescheinigungen
 Fr. 20.–
-das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre
+n. * das Aufgebot zur periodischen Kontrolluntersuchung für Personen über 70 Jahre
 und Inhaberinnen und Inhaber von Ausweisen berufsmässiger Kategorien (medizinische Gruppen 1 und 2)
-Fr. 20.–
-das Ausstellen oder die Verlängerung einer Ärzteparkkarte
+Fr. 25.–
+o. * das Ausstellen oder die Verlängerung einer Ärzteparkkarte
 Fr. 50.–
+2
+…*
+1
 
 3
 
@@ -484,6 +482,14 @@ Verkehr auf öffentlichen Strassen sowie für die Erneuerung einer solchen Bewil
 beträgt 50 bis 500 Franken.
 1
 
+9
+
+Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR 741.51). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+8
+
+Nr. 778
+
 § 23
 
 Selbstabnahmebewilligung
@@ -494,23 +500,12 @@ erstmalige Erteilung der Bewilligung für Motorwagen und Schiffe inklusive Prüf
 Fr. 300.–
 b.
 erstmalige Erteilung der Bewilligung für Motorräder inklusive Prüfung des Gesuchs und der Einrichtungen sowie Instruktion des Abnahmepersonals Fr. 200.–
-1
-
-9
-
-Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR 741.51). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-
-8
-
-Nr. 778
-
-c. *
-
-Änderungen der Bewilligung (andere Fahrzeugmarken, andere Berechtigte)
+c. * Änderungen der Bewilligung (andere Fahrzeugmarken, andere Berechtigte)
 Fr. 20.– bis Fr. 100.–
 2
 Die Gebühr für die Kontrolle der abnahmeberechtigten Betriebe wird nach Aufwand
 erhoben. Der Stundenansatz beträgt 130 Franken. *
+1
 
 § 24 *
 
@@ -560,19 +555,6 @@ Fr. 50.–
 c.
 die Erteilung einer generellen Ersatzfahrzeugbewilligung
 Fr. 50.–
-d.
-die Erteilung einer Bewilligung für die Belassung ausserkantonaler Kontrollschilder
-Fr. 20.–
-e.
-die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen Fr. 20.–
-f.
-die Bewilligung zur Eröffnung einer Fahrschule (Art. 55 Abs. 2 VZV) Fr. 100.–
-g.
-die Behandlung eines Gesuchs um Steuererlass oder Steuerermässigung Fr. 50.–
-h. * die Kontrolle der Fahrschulen und des Verkehrskundeunterrichts
-Fr. 130.–
-i. * die Kontrolle der praktischen Grundschulung bei den Motorrädern
-Fr. 260.–
 1
 
 10
@@ -585,9 +567,21 @@ Nr. 778
 
 9
 
-j. *
+d.
 
-die Erteilung oder Änderung der Bewilligung zum Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen
+die Erteilung einer Bewilligung für die Belassung ausserkantonaler Kontrollschilder
+Fr. 20.–
+e.
+die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen Fr. 20.–
+f.
+die Bewilligung zur Eröffnung einer Fahrschule (Art. 55 Abs. 2 VZV) Fr. 100.–
+g.
+die Behandlung eines Gesuchs um Steuererlass oder Steuerermässigung Fr. 50.–
+h. * die Kontrolle der Fahrschulen und des Verkehrskundeunterrichts
+Fr. 130.–
+i. * die Kontrolle der praktischen Grundschulung bei den Motorrädern
+Fr. 260.–
+j. * die Erteilung oder Änderung der Bewilligung zum Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen
 Fr. 20.– bis Fr. 400.–
 k.
 die Abgabe der Parkkarte für behinderte Personen und Organisationen, die gehbehinderte Personen befördern
@@ -605,6 +599,12 @@ Die Gebühren für die Anordnung oder Aufhebung von Administrativmassnahmen (nam
 
 Die Gebühr für den Besuch des Verkehrsunterrichts wird nach Aufwand festgesetzt.
 
+2bis
+
+Die Gebühr für den Eintrag über den Abschluss der obligatorischen Fahrausbildung
+(Absolvierung des Verkehrskundeunterrichts oder praktische Motorradgrundschulung)
+beträgt 20 Franken. Einträge, welche elektronisch durch Fahrlehrerinnen oder Fahrlehrer
+vorgenommen werden, sind gebührenfrei. *
 3
 
 Die Gebühr für die Anordnung eines Entzugs oder einer Verweigerung des Fahrzeugoder Schiffsausweises oder der Kontrollschilder beträgt pro Fahrzeug oder Schiff
@@ -617,13 +617,16 @@ Die Gebühr für den Auftrag zum polizeilichen Einzug von Ausweisen oder Kontrol
 Die Gebühr für die Gewährung von Zahlungsaufschüben und Ratenzahlungen beträgt
 10 bis 50 Franken. *
 6
+7
 
 Die Gebühr für den Rückzug eines Betreibungsbegehrens beträgt 30 Franken. *
 
-7
-
 Für weitere Massnahmen und Dienstleistungen kann je nach Aufwand eine Gebühr von
 20 bis 300 Franken erhoben werden. *
+
+10
+
+Nr. 778
 
 6 Schlussbestimmungen
 § 28
@@ -631,10 +634,6 @@ Für weitere Massnahmen und Dienstleistungen kann je nach Aufwand eine Gebühr v
 Übergangsbestimmung
 Diese Verordnung ist auf alle Verfahren, die im Zeitpunkt des Inkrafttretens erstinstanzlich noch nicht abgeschlossen sind, anwendbar.
 1
-
-10
-
-Nr. 778
 
 § 29
 
@@ -678,9 +677,12 @@ Erlass
 § 9 Abs. 1, a.
 § 9 Abs. 1, f.
 § 10 Abs. 1
+§ 12 Abs. 3
 § 14
 § 14 Abs. 1
 § 14 Abs. 1, a., 3.
+§ 15 Abs. 1
+§ 15 Abs. 2
 § 16
 § 16 Abs. 2
 § 17
@@ -689,10 +691,14 @@ Erlass
 § 17 Abs. 1, b.
 § 17 Abs. 1, e.
 § 17 Abs. 1, f.
+§ 17 Abs. 1, g.
+§ 17 Abs. 2
 § 18
 § 18 Abs. 1
 § 18 Abs. 1, a.
+§ 18 Abs. 1, b.
 § 18 Abs. 1, d.
+§ 18 Abs. 2
 § 18 Abs. 2
 § 19 Abs. 1, a.
 § 19 Abs. 1, b.
@@ -709,6 +715,7 @@ Erlass
 § 21 Abs. 1, b.
 § 21 Abs. 1, c.
 § 21 Abs. 1, n.
+§ 21 Abs. 1, n.
 § 21 Abs. 1, o.
 § 21 Abs. 2
 § 22
@@ -717,14 +724,6 @@ Erlass
 § 24
 § 25
 § 25 Abs. 1, b.
-§ 25 Abs. 1, c.
-§ 26 Abs. 1
-§ 26 Abs. 1, h.
-§ 26 Abs. 1, i.
-§ 26 Abs. 1, j.
-§ 26 Abs. 1, l.
-§ 26 Abs. 1, m.
-§ 27
 
 Beschlussdatum
 30.10.2001
@@ -740,9 +739,12 @@ Beschlussdatum
 21.02.2003
 02.12.2005
 07.12.2004
+30.05.2017
 21.02.2003
 02.12.2005
 15.12.2009
+30.05.2017
+30.05.2017
 15.12.2009
 06.12.2011
 07.12.2004
@@ -751,11 +753,15 @@ Beschlussdatum
 26.11.2013
 26.11.2013
 26.11.2013
+30.05.2017
+30.05.2017
 21.02.2003
 15.12.2009
 06.12.2011
+30.05.2017
 06.12.2011
 07.12.2004
+30.05.2017
 09.12.2015
 09.12.2015
 18.11.2014
@@ -771,6 +777,7 @@ Beschlussdatum
 11.12.2007
 15.12.2009
 06.12.2011
+30.05.2017
 06.12.2011
 02.12.2005
 28.11.2006
@@ -779,14 +786,6 @@ Beschlussdatum
 16.12.2003
 07.12.2004
 18.02.2011
-18.02.2011
-21.02.2003
-07.12.2004
-07.12.2004
-07.12.2004
-15.12.2009
-04.04.2006
-07.12.2004
 
 Inkrafttreten
 01.01.2002
@@ -802,9 +801,12 @@ Inkrafttreten
 01.04.2003
 01.01.2006
 01.01.2005
+01.07.2017
 01.04.2003
 01.01.2006
 01.01.2010
+01.07.2017
+01.07.2017
 01.01.2010
 01.01.2012
 01.01.2005
@@ -813,11 +815,15 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.07.2017
+01.07.2017
 01.04.2003
 01.01.2010
 01.01.2012
+01.07.2017
 01.01.2012
 01.01.2005
+01.07.2017
 01.02.2016
 01.02.2016
 01.01.2015
@@ -833,6 +839,7 @@ Inkrafttreten
 01.01.2008
 01.01.2010
 01.01.2012
+01.07.2017
 01.01.2012
 01.01.2006
 01.01.2007
@@ -841,14 +848,6 @@ Inkrafttreten
 01.01.2004
 01.01.2005
 01.03.2011
-01.03.2011
-01.04.2003
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2010
-01.05.2006
-01.01.2005
 
 Änderung
 Erstfassung
@@ -864,9 +863,12 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -876,10 +878,14 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -895,21 +901,14 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 
 Fundstelle G
@@ -926,9 +925,12 @@ G 2015 365
 G 2003 27
 G 2005 481
 G 2004 583
+G 2017-061
 G 2003 27
 G 2005 481
 G 2009 464
+G 2017-061
+G 2017-061
 G 2009 464
 G 2011 393
 G 2004 583
@@ -937,11 +939,15 @@ G 2013 618
 G 2013 618
 G 2013 618
 G 2013 618
+G 2017-061
+G 2017-061
 G 2003 27
 G 2009 464
 G 2011 393
+G 2017-061
 G 2011 393
 G 2004 583
+G 2017-061
 G 2015 365
 G 2015 365
 G 2014 389
@@ -957,6 +963,7 @@ G 2004 583
 G 2007 542
 G 2009 464
 G 2011 393
+G 2017-061
 G 2011 393
 G 2005 481
 G 2006 356
@@ -965,17 +972,18 @@ G 2004 583
 G 2003 425
 G 2004 583
 G 2011 87
-G 2011 87
-G 2003 27
-G 2004 583
-G 2004 583
-G 2004 583
-G 2009 464
-G 2006 56
-G 2004 583
 
 12
 Element
+§ 25 Abs. 1, c.
+§ 26 Abs. 1
+§ 26 Abs. 1, h.
+§ 26 Abs. 1, i.
+§ 26 Abs. 1, j.
+§ 26 Abs. 1, l.
+§ 26 Abs. 1, m.
+§ 27
+§ 27 Abs. 2bis
 § 27 Abs. 3
 § 27 Abs. 4
 § 27 Abs. 5
@@ -984,6 +992,15 @@ Element
 
 Nr. 778
 Beschlussdatum
+18.02.2011
+21.02.2003
+07.12.2004
+07.12.2004
+07.12.2004
+15.12.2009
+04.04.2006
+07.12.2004
+30.05.2017
 06.12.2011
 06.12.2011
 06.12.2011
@@ -991,6 +1008,15 @@ Beschlussdatum
 09.12.2015
 
 Inkrafttreten
+01.03.2011
+01.04.2003
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2010
+01.05.2006
+01.01.2005
+01.07.2017
 01.01.2012
 01.01.2012
 01.01.2012
@@ -998,6 +1024,15 @@ Inkrafttreten
 01.02.2016
 
 Änderung
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1005,6 +1040,15 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2011 87
+G 2003 27
+G 2004 583
+G 2004 583
+G 2004 583
+G 2009 464
+G 2006 56
+G 2004 583
+G 2017-061
 G 2011 393
 G 2011 393
 G 2011 393
@@ -1333,6 +1377,15 @@ Beschlussdatum
 09.12.2015
 09.12.2015
 09.12.2015
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
 
 Nr. 778
 Inkrafttreten
@@ -1341,6 +1394,15 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 § 8 Abs. 1, d.
@@ -1348,12 +1410,30 @@ Element
 § 19 Abs. 1, b.
 § 27 Abs. 6
 § 27 Abs. 7
+§ 12 Abs. 3
+§ 15 Abs. 1
+§ 15 Abs. 2
+§ 17 Abs. 1, g.
+§ 17 Abs. 2
+§ 18 Abs. 1, b.
+§ 18 Abs. 2
+§ 21 Abs. 1, n.
+§ 27 Abs. 2bis
 
 Änderung
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
 
 Fundstelle G
@@ -1362,3 +1442,12 @@ G 2015 365
 G 2015 365
 G 2015 365
 G 2015 365
+G 2017-061
+G 2017-061
+G 2017-061
+G 2017-061
+G 2017-061
+G 2017-061
+G 2017-061
+G 2017-061
+G 2017-061
