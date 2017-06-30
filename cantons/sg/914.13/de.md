@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.13"
 title: "Verordnung über das Grundbuch"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/1559/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/914.13/versions/2251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17206"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Grundbuch
 
 (VGB)
 
-vom 07.01.2014 (Stand 01.03.2014)
+vom 07.01.2014 (Stand 01.07.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -174,7 +174,7 @@ als Verordnung:[^3]
 <sup>1</sup> Das Grundbuchamt zeigt an:
 
 - a) der Grundpfandgläubigerin oder dem Grundpfandgläubiger die Handänderungen unter Angabe, ob die Grundpfandschuld von der Erwerberin oder vom Erwerber übernommen wird;
-- b) dem Amt für Umwelt und Energie den Übergang von verliehenen oder der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer eines Grundstücks zustehenden Wasserrechten an öffentlichen Gewässern;
+- b)\* dem Amt für Wasser und Energie den Übergang von verliehenen oder der jeweiligen Eigentümerin oder dem jeweiligen Eigentümer eines Grundstücks zustehenden Wasserrechten an öffentlichen Gewässern;
 - c) der Leitung von Güterzusammenlegungen und Landumlegungen die während der Durchführung erfolgten Handänderungen und Änderungen von Dienstbarkeiten;
 - d) dem Perimeterunternehmen die Handänderungen im Perimeter.
 
@@ -414,12 +414,14 @@ nGS 2014–041
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2014–041 | 07.01.2014 | 01.03.2014 |
+| Art. 22, Abs. 1, b) | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 07.01.2014 | 01.03.2014 | Erlass | Grunderlass | 2014–041 |
+| 16.05.2017 | 01.07.2017 | Art. 22, Abs. 1, b) | geändert | 2017-043 |
 
 [^1]: sGS 911.1.
 [^2]: SR 211.432.1.
