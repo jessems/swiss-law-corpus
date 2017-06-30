@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.22"
 title: "Beschluss des Kantonsrates über die Stellenprozente sowie die Mindestzahl der Mitglieder der Bezirksgerichte"
 lang: "de"
-version: "2014-07-01"
-source: "https://zh.odat.ch/cc/212.22-085.html"
+version: "2017-07-01"
+source: "https://zh.odat.ch/cc/212.22-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21908"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Beschluss des Kantonsrates über die Stellenprozente sowie die Mindestzahl der Mitglieder der Bezirksgerichte
 
-(vom 8. Juli 2013)[^1]
+(vom 9. Januar 2017)[^1]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in die Anträge des Obergerichts vom 5. April 2013[^2] und der Justizkommission vom 18. Juni 2013[^3],
+nach Einsichtnahme in den Antrag des Obergerichts vom 29. Juni 2016[^2],
 
 beschliesst:
 
@@ -24,21 +24,20 @@ beschliesst:
 
 | Bezirksgericht | Stellenprozente | Mindestzahl Mitglieder |
 |---|---|---|
-| Affoltern | 240 | 5 |
+| Affoltern | 340 | 6 |
 | Andelfingen | 180 | 5 |
-| Bülach | 800 | 10 |
+| Bülach | 900 | 11 |
 | Dielsdorf | 505 | 7 |
-| Dietikon | 550 | 7 |
-| Hinwil | 444 | 7 |
-| Horgen | 680 | 9 |
-| Meilen | 800 | 9 |
+| Dietikon | 650 | 8 |
+| Hinwil | 544 | 8 |
+| Horgen | 780 | 10 |
+| Meilen | 900 | 10 |
 | Pfäffikon | 320 | 6 |
 | Uster | 800 | 10 |
-| Winterthur | 900 | 10 |
+| Winterthur | 1000 | 11 |
 | Zürich | 6200 | 66 |
 
-- II. Dieser Beschluss tritt per 1. Juli 2014 in Kraft. Gleichzeitig werden der Beschluss des Kantonsrates über die Stellenprozente sowie die Mindestzahl der Mitglieder der Bezirksgerichte für die Amtsdauer 2008– 2014 (Erneuerungswahlen) vom 12. Februar 2007 sowie der Beschluss des Kantonsrates vom 27. März 2006 über die Zahl der Mitglieder des Bezirksgerichts Dietikon aufgehoben.
+- II. Dieser Beschluss tritt am 1. Juli 2017 in Kraft. Gleichzeitig wird der Beschluss des Kantonsrates über die Stellenprozente sowie die Mindestzahl der Mitglieder der Bezirksgerichte vom 8. Juli 2013 aufgehoben.
 
-[^1]: OS 69, 18.
-[^2]: ABl 2013-04-19.
-[^3]: ABl 2013-06-28.
+[^1]: OS 72, 124.
+[^2]: ABl 2016-07-29.
