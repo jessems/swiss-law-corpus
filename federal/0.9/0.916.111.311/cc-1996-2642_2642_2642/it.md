@@ -4,29 +4,28 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20150701-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.916.111.311
 
-Accordo internazionale sui cereali
-del 1995
-(Stato 1° luglio 2015)
+Accordo internazionale
+sui cereali del 1995
+(Stato 1° luglio 2017)
 
 Preambolo
 I firmatari del presente Accordo,
-considerando che l’Accordo internazionale sul grano del 19492 è stato riveduto, rinnovato o prorogato più volte, per approdare alla conclusione dell’Accordo internazionale sul grano del 19863;
+considerando che l’Accordo internazionale sul grano del 19491 è stato riveduto, rinnovato o prorogato più volte, per approdare alla conclusione dell’Accordo internazionale sul grano del 19862;
 considerando che le disposizioni dell’Accordo internazionale sul grano del 1986,
-costituito, da un lato, dalla Convenzione sul commercio del grano del 19864 e,
-dall’altro, dalla Convenzione sull’aiuto alimentare del 19865, quali sono state prorogate, scadranno il 30 giugno 1995 e che è auspicabile concludere un accordo per un
+costituito, da un lato, dalla Convenzione sul commercio del grano del 19863 e,
+dall’altro, dalla Convenzione sull’aiuto alimentare del 19864, quali sono state prorogate, scadranno il 30 giugno 1995 e che è auspicabile concludere un accordo per un
 nuovo periodo;
-hanno convenuto che l’Accordo internazionale sul grano del 1986 sarà attualizzato
-e ridenominato Accordo internazionale sui cereali del 1995, comprendente due
-strumenti giuridici distinti:
+hanno convenuto che l’Accordo internazionale sul grano del 1986 sarà attualizzato e
+ridenominato Accordo internazionale sui cereali del 1995, comprendente due strumenti giuridici distinti:
 a)
 
 la Convenzione sul commercio dei cereali del 1995, e
@@ -41,15 +40,13 @@ ratifica, all’accettazione o all’approvazione dei governi interessati.
 
 RU 1996 2642; FF 1995 IV 1588
 1
-Dal testo originale francese.
-2
 [RU 1949 1656, 1953 611, 1957 553], [RU 1959 646], [RU 1963 71], [RU 1968 655],
 [RU 1972 419]
-3
+2
 [1987 1361]
-4
+3
 [RU 1987 1362, 1994 356]
-5
+4
 [RU 1986 2049]
 
 1
@@ -61,7 +58,7 @@ Produzione agricola
 Convenzione
 sul commercio dei cereali del 1995
 Conclusa a Londra il 7 dicembre 1994
-Approvata dall’Assemblea federale il 6 marzo 19966
+Approvata dall’Assemblea federale il 6 marzo 19965
 Ratificata dalla Svizzera con strumento depositato il 16 aprile 1996
 Entrata in vigore a titolo provvisorio per la Svizzera il 1° luglio 1995
 
@@ -102,7 +99,7 @@ Definizioni
 Ai fini della presente Convenzione:
 1. a)
 
-6
+5
 
 2
 
@@ -443,7 +440,7 @@ paragrafo 6;
 
 h)
 
-qualsiasi richiesta rivolta al segretario generale dell’UNCTAD7 per convocare una conferenza di negoziazione conformemente all’articolo 22;
+qualsiasi richiesta rivolta al segretario generale dell’UNCTAD6 per convocare una conferenza di negoziazione conformemente all’articolo 22;
 
 i)
 
@@ -476,7 +473,7 @@ dell’allegato.
 2. Ai fini della determinazione delle quote conformemente all’articolo 21, i voti dei
 membri sono basati su quelli indicati nell’allegato, con riserva delle disposizioni del
 presente articolo e delle modalità connesse del regolamento interno.
-7
+6
 
 8
 
@@ -499,8 +496,8 @@ delle quote in virtù dell’articolo 21, i voti dei membri sono ripartiti confo
 alle disposizioni dell’articolo 12.
 Art. 12
 
-Determinazione dei membri esportatori e dei membri importatori
-e ripartizione dei loro voti
+Determinazione dei membri esportatori e dei membri importatori e
+ripartizione dei loro voti
 
 1. Alla prima sessione tenuta in virtù della presente Convenzione, il Consiglio decide quali membri saranno esportatori e quali membri saranno importatori ai fini
 della Convenzione. Il Consiglio adotta questa decisione, tenendo conto della struttura degli scambi di cereali dei membri e del parere espresso dai membri stessi.
@@ -739,6 +736,12 @@ accordo internazionale o una nuova convenzione internazionale, che potrebbe cont
 il Consiglio invita il segretario generale dell’UNCTAD a convocare una conferenza
 di negoziazione.
 
+14
+
+Cereali. Acc. internazionale del 1995
+
+0.916.111.311
+
 Parte terza
 Disposizioni finali
 Art. 23
@@ -747,12 +750,6 @@ Depositario
 
 1. Il segretario generale dell’Organizzazione delle Nazioni Unite è designato come
 depositario della presente Convenzione.
-14
-
-Cereali. Acc. internazionale del 1995
-
-0.916.111.311
-
 2. Il depositario notifica a tutti i governi firmatari e aderenti ogni firma, ratifica,
 accettazione, approvazione, applicazione a titolo provvisorio della presente Convenzione, nonché ogni adesione, notifica e preavviso ricevuti conformemente alle disposizioni degli articoli 29 e 32.
 Art. 24
@@ -791,16 +788,16 @@ proroghe di tale termine a qualsiasi governo che non abbia depositato il proprio
 strumento a quella data.
 2. Dopo il 30 giugno 1995, i governi di tutti gli Stati possono aderire alla presente
 Convenzione alle condizioni che il Consiglio riterrà appropriate. L’adesione si effettua mediante il deposito di uno strumento di adesione presso il depositario. Gli
-strumenti di adesione devono indicare che il governo accetta tutte le condizioni fissate dal Consiglio.
-3. Quando è fatta menzione, ai fini dell’applicazione della presente Convenzione,
-dei membri elencati nell’allegato, ogni membro il cui governo ha aderito alla presente Convenzione alle condizioni fissate dal Consiglio conformemente al presente articolo si considera elencato nel suddetto allegato.
-
 15
 
 0.916.111.311
-Art. 28
 
 Produzione agricola
+
+strumenti di adesione devono indicare che il governo accetta tutte le condizioni fissate dal Consiglio.
+3. Quando è fatta menzione, ai fini dell’applicazione della presente Convenzione,
+dei membri elencati nell’allegato, ogni membro il cui governo ha aderito alla presente Convenzione alle condizioni fissate dal Consiglio conformemente al presente articolo si considera elencato nel suddetto allegato.
+Art. 28
 
 Entrata in vigore
 
@@ -838,6 +835,12 @@ di un membro che si è ritirato dalla presente Convenzione o che è stato esclus
 Consiglio o che, in qualunque modo, abbia cessato di essere parte della presente
 Convenzione. Il Consiglio conserva le somme già versate da tale membro. Quest’ultimo è tenuto a liquidare le somme dovute al Consiglio.
 2. Allo scadere della presente Convenzione, un membro che si trova nella condizione di cui al paragrafo 1 del presente articolo non ha diritto ad alcuna parte del
+16
+
+Cereali. Acc. internazionale del 1995
+
+0.916.111.311
+
 prodotto della liquidazione o di altri averi del Consiglio; esso non può essere tenuto
 a coprire alcuna parte del disavanzo del Consiglio.
 Art. 32
@@ -845,13 +848,7 @@ Art. 32
 Emendamento
 
 1. Il Consiglio può, con votazione speciale, raccomandare ai membri un emendamento della presente Convenzione. L’emendamento ha effetto 100 giorni dopo che il
-depositario ha ricevuto notifiche di accettazione da membri esportatori che dispon16
-
-Cereali. Acc. internazionale del 1995
-
-0.916.111.311
-
-gono dei due terzi dei voti dei membri esportatori e da membri importatori che
+depositario ha ricevuto notifiche di accettazione da membri esportatori che dispongono dei due terzi dei voti dei membri esportatori e da membri importatori che
 detengono i due terzi dei voti dei membri importatori o a una data ulteriore che il
 Consiglio fissa con votazione speciale. Il Consiglio può assegnare ai membri un
 termine per comunicare al depositario che essi accettano l’emendamento; se l’emendamento non è entrato in vigore allo scadere di tale termine, si considera ritirato. Il
@@ -866,7 +863,7 @@ Art. 33
 
 Durata, proroga e fine della Convenzione
 
-1. La presente Convenzione resta in vigore fino al 30 giugno 19988, a meno che non
+1. La presente Convenzione resta in vigore fino al 30 giugno 19987, a meno che non
 sia prorogata in applicazione del paragrafo 2 del presente articolo o non vi sia posto
 fine prima, in applicazione del paragrafo 3 del presente articolo, o non sia sostituita
 anteriormente alla suddetta data da un nuovo accordo negoziato in virtù dell’articolo
@@ -877,13 +874,7 @@ accettano una proroga in tal modo decisa della presente Convenzione lo comuniche
 Essi cessano di essere parte della presente Convenzione a decorrere dall’inizio del
 periodo di proroga ma non saranno esentati dagli obblighi derivanti dalla presente
 Convenzione e non assolti prima di tale data.
-3. Il Consiglio può in qualsiasi momento, con votazione speciale, decidere di porre
-fine alla presente Convenzione a decorrere dalla data e alle condizioni da esso stabilite.
-4. Allo scadere della presente Convenzione, il Consiglio continua ad esistere per il
-tempo necessario per procedere alla sua liquidazione, e a quel momento dispone dei
-poteri e esercita le funzioni necessarie a tale scopo.
-5. Il Consiglio notifica al depositario qualsiasi decisione adottata ai sensi del paragrafo 2 o paragrafo 3 del presente articolo.
-8
+7
 
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
@@ -891,15 +882,22 @@ internazionale dei cereali dell’11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2
 Dec. del Consiglio internazionale dei cereali dell’8 giu. 2009 (RU 2009 5385), fino al
 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali del 6 giu. 2011 (RU 2011
 3313), fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali dei 10/11
-giu. 2013 (RU 2013 2313) e fino al 30 giu. 2017 dalla Dec. del Consiglio internazionale
-dei cereali dell’8 giu. 2015 (RU 2015 2577).
+giu. 2013 (RU 2013 2313), fino al 30 giu. 2017 dalla Dec. del Consiglio internazionale
+dei cereali dell’8 giu. 2015 (RU 2015 2577) e fino al 30 giu. 2019 dalla Dec. del Consiglio internazionale dei cereali del 5 giu. 2017 (RU 2017 3965).
 
 17
 
 0.916.111.311
-Art. 34
 
 Produzione agricola
+
+3. Il Consiglio può in qualsiasi momento, con votazione speciale, decidere di porre
+fine alla presente Convenzione a decorrere dalla data e alle condizioni da esso stabilite.
+4. Allo scadere della presente Convenzione, il Consiglio continua ad esistere per il
+tempo necessario per procedere alla sua liquidazione, e a quel momento dispone dei
+poteri e esercita le funzioni necessarie a tale scopo.
+5. Il Consiglio notifica al depositario qualsiasi decisione adottata ai sensi del paragrafo 2 o paragrafo 3 del presente articolo.
+Art. 34
 
 Rapporti tra il preambolo e la Convenzione
 
@@ -922,6 +920,7 @@ Allegato
 
 Voti dei membri secondo l’articolo 11
 (dal 1° luglio 1995 al 30 giugno 1998)
+
 Sezione A
 Algeria
 Arabia Saudita
@@ -1015,11 +1014,12 @@ Colombia
 El Salvador
 Estonia
 Etiopia
+Filippine
 Ghana
-Guatemala
-Indonesia
 Giamaica
 Giordania
+Guatemala
+Indonesia
 Kazakistan
 Kenya
 Kuwait
@@ -1029,42 +1029,13 @@ Malaysia
 Messico
 Nigeria
 Nuova Zelanda
-Uzbekistan
-
-9
-5
-32
-7
-6
-5
-5
-5
-5
-5
-5
-5
-9
-5
-5
-5
-5
-5
-5
-5
-8
-28
-6
-5
-14
-
 Paraguay
 Perù
-Filippine
 Polonia
 Repubblica araba di Siria
+Repubblica ceca
 Repubblica Dominicana
 Repubblica popolare di Cina
-Repubblica ceca
 Romania
 Senegal
 Slovacchia
@@ -1077,20 +1048,42 @@ Thailandia
 Trinidad e Tobago
 Ucraina
 Uruguay
+Uzbekistan
 Venezuela
-Vietnam
-Zaire
-Zambia
-Zimbabwe
+20
 
+9
+5
+32
+7
+6
+5
+5
+5
+5
+5
+7
+5
+5
+5
 5
 9
-7
+5
+5
+5
+5
+5
+8
+28
+6
+5
+5
+9
 31
 7
+6
 5
 77
-6
 14
 5
 6
@@ -1103,13 +1096,24 @@ Zimbabwe
 5
 8
 5
+14
 13
+
+Cereali. Acc. internazionale del 1995
+
+Vietnam
+Zaire
+Zambia
+Zimbabwe
+
+0.916.111.311
+
 5
 5
 5
 5
 
-Campo d’applicazione della Convenzione il 1° agosto 19969
+Campo d’applicazione della Convenzione il 1° agosto 19968
 Una conferenza dei Governi, svoltasi a Londra il 6 luglio 1995, ha deciso di mettere
 in vigore la Convenzione a partire dal 1° luglio 1995 tra i governi e l’organizzazione
 integovernativa menzionati qui appresso, che hanno depositato uno strumento di
@@ -1119,16 +1123,12 @@ Algeria
 Argentina
 Australia
 Canada
+Comunità europea
 Corea (Sud)
 Cuba
 Giappone
 India
 Marocco
-
-9
-
-20
-
 Mauritius
 Norvegia
 Santa Sede
@@ -1137,18 +1137,24 @@ Svizzera
 Tunisia
 Turchia
 Ungheria
-Comunità europea
+
+8
 
 Il campo d’applicazione dettagliato sarà pubblicato all’entrata in vigore definitiva della
 Conv.
 
-Cereali. Acc. internazionale del 1995
+21
 
 0.916.111.311
 
-Convenzione sull’aiuto alimentare del 199910
+Produzione agricola
 
-10
+Convenzione
+sull’aiuto alimentare del 19999
+
+9
+
+22
 
 RU 2002 4110. Durante la centoseiesima sessione del Comitato dell’aiuto alimentare,
 tenutasi a Londra l’11 giu. 2012, gli Stati Parte hanno constatato che la Conv.
@@ -1156,11 +1162,3 @@ sull’aiuto alimentare scade il 30 giu. 2012 e hanno convenuto di non prorogarl
 (vedi RU 2012 7485). Pertanto essa ha cessato di essere in vigore il 30 giu. 2012.
 La Conv. sull’assistenza alimentare del 25 apr. 2012, entra in vigore il 1° gen. 2013
 (RS 0.916.111.312).
-
-21
-
-0.916.111.311
-
-22
-
-Produzione agricola
