@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.111"
 title: "Ausführungsbestimmungen über ökologische Ausgleichszahlungen"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/69131/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/236895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13509"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 786.111
 Ausführungsbestimmungen
 über ökologische Ausgleichszahlungen
-vom 3. September 2002 (Stand 1. Mai 2014)
+vom 3. September 2002 (Stand 1. Juli 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19681)
 sowie Artikel 21 Absatz 4 und Artikel 24 Absatz 2 der Naturschutzverordnung vom 30. März 19902), *
@@ -60,7 +60,7 @@ f.
 hochstämmige Obstbäume;
 Hecken, Feld- und Ufergehölze;
 Trockenmauern;
-Lebensräume geschützter Tier- und Pflanzenarten gemäss den Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten 3).
+Lebensräume geschützter Tier- und Pflanzenarten gemäss den Ausführungsbestimmungen über geschützte Tier- und Pflanzenarten3).
 
 Art. 3
 
@@ -68,13 +68,9 @@ Extensiv genutzte Wiesen und Weiden
 
 1
 
-Extensiv genutzte Wiesen und Weiden müssen folgende pflanzensoziologischen
-Einheiten
-aufweisen:
-Trespen-Halbtrockenrasen
-(Mesobromion), Trespen-Trockenrasen (Xerobromion), Blaugrasrasen
-(Seslerion), Rostseggenrasen (Caricetum ferrugineae), artenreiche Borstgrasrasen (Nardion), artenreiche Rotschwingel-Straussgraswiesen
-(Agrostio-Festucetum).
+Extensiv genutzte Wiesen und Weiden müssen folgende pflanzensoziologischen Einheiten aufweisen: Trespen-Halbtrockenrasen (Mesobromion), Trespen-Trockenrasen (Xerobromion), Blaugrasrasen (Seslerion),
+Rostseggenrasen (Caricetum ferrugineae), artenreiche Borstgrasrasen
+(Nardion), artenreiche Rotschwingel-Straussgraswiesen (Agrostio-Festucetum).
 2
 
 …*
@@ -242,8 +238,7 @@ bei zusätzlicher Beweidung;
 b. * …
 a.
 
-Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche
-eine beitragsberechtigte Landwirtschaftliche Nutzfläche nach DZV darstellt.
+Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitragsberechtigte Landwirtschaftliche Nutzfläche nach DZV darstellt.
 3
 
 Der Zuschlag für Mähhindernisse beträgt:
@@ -297,9 +292,11 @@ Weitere Pflegebeiträge
 1
 
 Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden,
-wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für den Schutz von Hochmooren, die
-Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum
-Erhalt von Lebensräumen seltener Pflanzen- und Tierarten. *
+wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für die Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum Erhalt von Lebensräumen
+seltener Pflanzen- und Tierarten. *
+2
+
+Pro Laufmeter Moorzaun zum Schutz von Hochmooren wird ein jährlicher Unterhaltsbeitrag von Fr. 1.50 entrichtet. *
 5. … *
 Art. 17 *
 
@@ -308,10 +305,6 @@ Art. 17 *
 Art. 18 *
 
 Beitragshöhe
-
-1
-
-…*
 
 6. Verfahren
 Art. 19
@@ -327,7 +320,8 @@ Die Geltungsdauer der Vereinbarungen beträgt höchstens:
 a.
 für Abgeltungsbeiträge zehn Jahre;
 b.
-für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige Obstbäume fünf Jahre;
+für Pflegebeiträge mit Ausnahme derjenigen für hochstämmige
+Obstbäume fünf Jahre;
 c.
 für Pflegebeiträge für hochstämmige Obstbäume 15 Jahre.
 3
@@ -335,19 +329,19 @@ für Pflegebeiträge für hochstämmige Obstbäume 15 Jahre.
 Die Kündigung einer Vereinbarung kann auf das Ende der Vereinbarungsdauer unter Beachtung einer Frist von einem halben Jahr erfolgen.
 Sie hat schriftlich zu erfolgen. Ohne Kündigung läuft die Vereinbarung jeweils um fünf Jahre weiter.
 Art. 20
+1
 
 Meldung
 
-1
-
 Die Bewirtschafterinnen oder Bewirtschafter melden die Ausführung der
 Pflegearbeiten bis spätestens Mitte Oktober.
-2
 
-Vertragsflächen, die erst nach diesem Datum geschnitten werden, werden mit der Abrechnung des folgenden Jahres abgegolten.
 6
 
 786.111
+2
+
+Vertragsflächen, die erst nach diesem Datum geschnitten werden, werden mit der Abrechnung des folgenden Jahres abgegolten.
 Art. 21
 
 Auszahlung und Abrechnung
@@ -398,7 +392,8 @@ geändert durch
 (OGS 2007, 26 und 35),
 - Nachtrag vom 9. Dezember 2008, in Kraft rückwirkend seit 1. Januar
 2008 (OGS 2008, 117),
-- Nachtrag vom 8. April 2014, in Kraft seit 1. Mai 2014 (OGS 2014, 16)
+- Nachtrag vom 8. April 2014, in Kraft seit 1. Mai 2014 (OGS 2014, 16),
+- Nachtrag vom 20. Juni 2017, in Kraft seit 1. Juli 2017 (OGS 2017, 39)
 
 8
 
@@ -534,12 +529,14 @@ OGS 2014, 16
 08.04.2014
 08.04.2014
 08.04.2014
+20.06.2017
 
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
 01.05.2014
+01.07.2017
 
 Art. 18
 Ingress
@@ -563,6 +560,7 @@ Titel 5.
 Art. 17
 Art. 18 Abs. 1
 Art. 22 Abs. 1
+Art. 16 Abs. 1
 
 OGS 2002, 43
 OGS 2007, 26
@@ -598,14 +596,39 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
 
 OGS 2014, 16
 OGS 2014, 16
 OGS 2014, 16
 OGS 2014, 16
 OGS 2014, 16
-
+OGS 2017, 39
 9
+
+786.111
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+20.06.2017
+
+01.07.2017
+
+Art. 16 Abs. 2
+
+eingefügt
+
+OGS 2017, 39
+
+10
 
 786.111
 
@@ -743,18 +766,26 @@ Art. 16 Abs. 1
 Titel geändert
 geändert
 
+Art. 16 Abs. 1
+Art. 16 Abs. 2
 Titel 5.
 Art. 17
 Art. 17 Abs. 2
 
+20.06.2017
+20.06.2017
 08.04.2014
 08.04.2014
 01.05.2007
 
+01.07.2017
+01.07.2017
 01.05.2014
 01.05.2014
 01.08.2007
 
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -783,14 +814,6 @@ totalrevidiert
 aufgehoben
 geändert
 
-Art. 22 Abs. 1
-
-08.04.2014
-
-01.05.2014
-
-geändert
-
 OGS 2007, 26
 und 35
 OGS 2007, 26
@@ -798,6 +821,8 @@ und 35
 OGS 2014, 16
 OGS 2007, 26
 und 35
+OGS 2017, 39
+OGS 2017, 39
 OGS 2014, 16
 OGS 2014, 16
 OGS 2007, 26
@@ -808,6 +833,28 @@ OGS 2008, 117
 OGS 2014, 16
 OGS 2007, 26
 und 35
+11
+
+786.111
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 22 Abs. 1
+
+08.04.2014
+
+01.05.2014
+
+geändert
+
 OGS 2014, 16
 
-10
+12
