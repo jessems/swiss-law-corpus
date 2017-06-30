@@ -4,278 +4,138 @@ sr: "672.202"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702"
 title: "Verordnung vom 14. Dezember 1962 über Massnahmen gegen die ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen des Bundes"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1622_1680_1702-20080101-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1622_1680_1702/20170701/de/xml/fedlex-data-admin-ch-eli-cc-1962-1622_1680_1702-20170701-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesratsbeschluss
-betreffend Massnahmen gegen
-die ungerechtfertigte Inanspruchnahme
-von Doppelbesteuerungsabkommen des Bundes
-
 672.202
 
-vom 14. Dezember 1962 (Stand am 1. Januar 2008)
+Verordnung <br>über Massnahmen gegen die ungerechtfertigte Inanspruchnahme von Doppelbesteuerungsabkommen des Bundes**[^1]**
+
+vom 14. Dezember 1962 (Stand am 1. Juli 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf den Bundesbeschluss vom 22. Juni 19511 über die Durchführung von
-zwischenstaatlichen Abkommen des Bundes zur Vermeidung der
-Doppelbesteuerung,
-in Ausführung der vom Bund abgeschlossenen Abkommen zur Vermeidung der
-Doppelbesteuerung,
+
+gestützt auf das Bundesgesetz vom 22. Juni 1951[^2] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung, <br>in Ausführung der vom Bund abgeschlossenen Abkommen zur Vermeidung der Doppelbesteuerung,[^3]
+
 bestimmt:
 
-Art. 1
-I. Ungerechtfertigte Inanspruchnahme
-einer Steuerentlastung
-1. Im
-allgemeinen
+# I. Ungerechtfertigte Inanspruchnahme einer Steuerentlastung
 
-1 Die in einem zwischenstaatlichen Abkommen des Bundes zur Ver-
+## 1. Im <br>allgemeinen
 
-meidung der Doppelbesteuerung (im folgenden Abkommen genannt)
-vom andern Vertragsstaat zugesicherte Herabsetzung von an der Quelle
-erhobenen Steuern (im folgenden Steuerentlastung genannt) darf nicht
-Personen zugute kommen, die darauf nach dem Abkommen keinen
-Anspruch haben (im folgenden nicht abkommensberechtigte Personen
-genannt).
-2 Als ungerechtfertigt gilt die Inanspruchnahme einer Steuerentlastung:
+###### Art. 1
 
-a.
+<sup>1</sup> Die in einem zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung (im folgenden Abkommen genannt) vom andern Vertragsstaat zugesicherte Herabsetzung von an der Quelle erhobenen Steuern (im folgenden Steuerentlastung genannt) darf nicht Personen zugute kommen, die darauf nach dem Abkommen keinen Anspruch haben (im folgenden nicht abkommensberechtigte Personen genannt).
 
-wenn die im Abkommen umschriebenen Voraussetzungen, wie
-insbesondere Wohnsitz oder Sitz in der Schweiz, Recht zur
-Nutzung, Versteuerung, nicht erfüllt sind;
+<sup>2</sup>
 
-b.
+Als ungerechtfertigt gilt die Inanspruchnahme einer Steuerentlastung:
 
-wenn sie missbräuchlich erfolgt.
+- a.[^4] …
+- b. wenn sie missbräuchlich erfolgt.
 
-Art. 2
-1 Eine Steuerentlastung wird von einer natürlichen oder juristischen
-2. Missbräuchliche InanspruchPerson oder Personengesellschaft mit Wohnsitz oder Sitz in der
-nahme einer
-Steuerentlastung Schweiz missbräuchlich beansprucht, wenn die Inanspruchnahme dazu
+## 2. Missbräuchliche Inanspruchnahme einer Steuerentlastung
 
-führen würde, dass die Steuerentlastung zu einem wesentlichen Teil
-direkt oder indirekt nicht abkommensberechtigten Personen zugute
-kommt.
-2 Eine Steuerentlastung wird insbesondere dann missbräuchlich bean-
+###### Art. 2
 
-sprucht, wenn sie Einkünfte betrifft,
-AS 1962 1622
-SR 672.2
+<sup>1</sup> Eine Steuerentlastung wird von einer natürlichen oder juristischen Person oder Personengesellschaft mit Wohnsitz oder Sitz in der Schweiz missbräuchlich beansprucht, wenn die Inanspruchnahme dazu führen würde, dass die Steuerentlastung zu einem wesentlichen Teil direkt oder indirekt nicht abkommensberechtigten Personen zugute kommt.
 
-1
+<sup>2</sup> Eine Steuerentlastung wird insbesondere dann missbräuchlich beansprucht, wenn sie Einkünfte betrifft,
 
-1
+- a. die zu einem wesentlichen Teil direkt oder indirekt zur Erfüllung von Ansprüchen nicht abkommensberechtigter Personen verwendet werden; der Erfüllung von Ansprüchen ist in der Regel gleichgestellt die Verwendung der Einkünfte zur Abschreibung von Vermögenswerten, deren Gegenwert direkt oder indirekt nicht abkommensberechtigten Personen zugekommen ist oder zukommt;
+- b. die einer juristischen Person mit Sitz in der Schweiz zugute kommen, an der nicht abkommensberechtigte Personen zu einem wesentlichen Teil direkt oder indirekt durch Beteiligung oder in anderer Weise interessiert sind und die keine angemessenen Gewinnausschüttungen vornimmt;
+- c. die auf Grund eines Treuhandverhältnisses einem nicht abkommensberechtigten Treugeber zugute kommen;
+- d. die einer Familienstiftung mit Sitz in der Schweiz oder einer Personengesellschaft mit Sitz aber ohne geschäftlichen Betrieb in der Schweiz zugute kommen, an denen nicht abkommensberechtigte Personen zu einem wesentlichen Teil interessiert sind.
 
-672.202
+# II. Verfahren
 
-Doppelbesteuerung
+## 1. Abklärung des Sachverhalts
 
-a.
+###### Art. 3
 
-die zu einem wesentlichen Teil direkt oder indirekt zur Erfüllung von Ansprüchen nicht abkommensberechtigter Personen
-verwendet werden; der Erfüllung von Ansprüchen ist in der
-Regel gleichgestellt die Verwendung der Einkünfte zur
-Abschreibung von Vermögenswerten, deren Gegenwert direkt
-oder indirekt nicht abkommensberechtigten Personen zugekommen ist oder zukommt;
+Die Steuerbehörden der Kantone und des Bundes sind befugt, von Personen, die einen Antrag auf Steuerentlastung stellen oder denen die Steuerentlastung zugute kommt, die erforderlichen Auskünfte, Bescheinigungen und Belege zu verlangen.
 
-b.
+## 2. Massnahmen
 
-die einer juristischen Person mit Sitz in der Schweiz zugute
-kommen, an der nicht abkommensberechtigte Personen zu
-einem wesentlichen Teil direkt oder indirekt durch Beteiligung
-oder in anderer Weise interessiert sind und die keine angemessenen Gewinnausschüttungen vornimmt;
+###### Art. 4
 
-c.
+<sup>1</sup> Stellt die zuständige Steuerbehörde selbst oder auf Grund der Meldung einer in- oder ausländischen Steuerbehörde fest, dass eine Steuerentlastung ungerechtfertigterweise beansprucht wird oder beansprucht worden ist, so hat sie
 
-die auf Grund eines Treuhandverhältnisses einem nicht
-abkommensberechtigten Treugeber zugute kommen;
+- a. die angeforderte Bescheinigung auf dem Antragsformular zu verweigern;
+- b. die Weiterleitung des Antragsformulars zu verweigern oder zu untersagen;
+- c. eine bereits abgegebene Bescheinigung zu widerrufen;
+- d. die Quellensteuer des Vertragsstaates im Ausmass der ungerechtfertigterweise beanspruchten Steuerentlastung zu Handen der Steuerbehörde dieses Vertragsstaates einzufordern;
+- e. der Steuerbehörde des Vertragsstaates von der Tatsache der ungerechtfertigten Inanspruchnahme einer Steuerentlastung Kenntnis zu geben, sofern auf andere Weise weder der Mangel behoben noch eine künftige ungerechtfertigte Inanspruchnahme der Steuerentlastung wirkungsvoll verhindert werden kann.
 
-d.
+<sup>2</sup> Die Steuerbehörden der Kantone und des Bundes melden sich gegenseitig die von ihnen festgestellten ungerechtfertigten Steuerentlastungen und die von ihnen beabsichtigten oder getroffenen Massnahmen.
 
-die einer Familienstiftung mit Sitz in der Schweiz oder einer
-Personengesellschaft mit Sitz aber ohne geschäftlichen Betrieb
-in der Schweiz zugute kommen, an denen nicht abkommensberechtigte Personen zu einem wesentlichen Teil interessiert
-sind.
+<sup>3</sup> Der Verkehr mit ausländischen Steuerbehörden (Abs. 1 Buchst. c und e) und die Einforderung ausländischer Quellensteuern (Abs. 1 Buchst. d) sind ausschliesslich Sache der Eidgenössischen Steuerverwaltung.
 
-Art. 3
-II. Verfahren
-1. Abklärung des
-Sachverhalts
+<sup>4</sup> Vorbehalten bleiben weitergehende Bestimmungen in Bundesratsbeschlüssen oder in Vereinbarungen mit ausländischen Behörden über die Durchführung von Abkommen sowie die strafrechtliche Verfolgung gemäss Artikel 6.
 
-Die Steuerbehörden der Kantone und des Bundes sind befugt, von Personen, die einen Antrag auf Steuerentlastung stellen oder denen die
-Steuerentlastung zugute kommt, die erforderlichen Auskünfte,
-Bescheinigungen und Belege zu verlangen.
-Art. 4
+## 3. Entscheide und Rechtsmittel
 
-2. Massnahmen
+###### Art. 5[^5]
 
-1 Stellt die zuständige Steuerbehörde selbst oder auf Grund der Mel-
+<sup>1</sup> Beabsichtigt die zuständige Steuerbehörde, eine Bescheinigung zu verweigern, einen Antrag nicht weiterzuleiten, eine erteilte Bescheinigung zu widerrufen, eine ausländische Steuer einzufordern oder einer ausländischen Steuerbehörde von der Tatsache der ungerechtfertigten Inanspruchnahme einer Steuerentlastung Kenntnis zu geben, so hat sie dies dem Betroffenen schriftlich mitzuteilen. Erhebt der Betroffene Einwendungen, so erlässt die zuständige Steuerbehörde einen Entscheid. Dieser ist zu begründen und hat eine Rechtsmittelbelehrung zu enthalten.
 
-dung einer in- oder ausländischen Steuerbehörde fest, dass eine Steuerentlastung ungerechtfertigterweise beansprucht wird oder beansprucht worden ist, so hat sie
+<sup>2</sup> Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-2
+<sup>3</sup> Rechtskräftige Entscheide der Eidgenössischen Steuerverwaltung über die Einforderung einer ausländischen Steuer (Art. 4 Abs. 1 Bst. d) stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^6] über Schuldbetreibung und Konkurs gleich.
 
-a.
+# III. Strafbestimmungen
 
-die angeforderte Bescheinigung auf dem Antragsformular zu
-verweigern;
+###### Art. 6
 
-b.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines anderen, eine ungerechtfertigte Steuerentlastung erwirkt, unterliegt den Strafdrohungen des Artikels 61 des Verrechnungssteuergesetzes.
 
-die Weiterleitung des Antragsformulars zu verweigern oder zu
-untersagen;
+<sup>2</sup> Wer ohne dass der Tatbestand von Absatz 1 erfüllt ist,
 
-c.
-
-eine bereits abgegebene Bescheinigung zu widerrufen;
-
-d.
-
-die Quellensteuer des Vertragsstaates im Ausmass der ungerechtfertigterweise beanspruchten Steuerentlastung zu Handen
-der Steuerbehörde dieses Vertragsstaates einzufordern;
-
-e.
-
-der Steuerbehörde des Vertragsstaates von der Tatsache der
-ungerechtfertigten Inanspruchnahme einer Steuerentlastung
-Kenntnis zu geben, sofern auf andere Weise weder der Mangel
-
-Massnahmen gegen die ungerechtfertigte Inanspruchnahme
-von Doppelbesteuerungsabkommen. BRB
-
-672.202
-
-behoben noch eine künftige ungerechtfertigte Inanspruchnahme der Steuerentlastung wirkungsvoll verhindert werden kann.
-2 Die Steuerbehörden der Kantone und des Bundes melden sich gegen-
-
-seitig die von ihnen festgestellten ungerechtfertigten Steuerentlastungen und die von ihnen beabsichtigten oder getroffenen Massnahmen.
-3 Der Verkehr mit ausländischen Steuerbehörden (Abs. 1 Buchst. c und
-
-e) und die Einforderung ausländischer Quellensteuern (Abs. 1 Buchst.
-d) sind ausschliesslich Sache der Eidgenössischen Steuerverwaltung.
-4 Vorbehalten bleiben weitergehende Bestimmungen in Bundesrats-
-
-beschlüssen oder in Vereinbarungen mit ausländischen Behörden über
-die Durchführung von Abkommen sowie die strafrechtliche Verfolgung gemäss Artikel 6.
-Art. 52
-3. Entscheide
-und Rechtsmittel
-
-1 Beabsichtigt die zuständige Steuerbehörde, eine Bescheinigung zu
-
-verweigern, einen Antrag nicht weiterzuleiten, eine erteilte Bescheinigung zu widerrufen, eine ausländische Steuer einzufordern oder einer
-ausländischen Steuerbehörde von der Tatsache der ungerechtfertigten
-Inanspruchnahme einer Steuerentlastung Kenntnis zu geben, so hat sie
-dies dem Betroffenen schriftlich mitzuteilen. Erhebt der Betroffene
-Einwendungen, so erlässt die zuständige Steuerbehörde einen Entscheid. Dieser ist zu begründen und hat eine Rechtsmittelbelehrung zu
-enthalten.
-2 Der Entscheid der Eidgenössischen Steuerverwaltung unterliegt der
-
-Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-3 Rechtskräftige
-
-Entscheide der Eidgenössischen Steuerverwaltung
-über die Einforderung einer ausländischen Steuer (Art. 4 Abs. 1 Bst. d)
-stehen vollstreckbaren Gerichtsurteilen im Sinne von Artikel 80 des
-Bundesgesetzes vom 11. April 1889 3 über Schuldbetreibung und
-Konkurs gleich.
-Art. 6
-III. Strafbestimmungen
-
-1 Wer vorsätzlich oder fahrlässig, zum eigenen oder zum Vorteil eines
-
-anderen, eine ungerechtfertigte Steuerentlastung erwirkt, unterliegt den
-Strafdrohungen des Artikels 61 des Verrechnungssteuergesetzes.
-2 Wer ohne dass der Tatbestand von Absatz 1 erfüllt ist,
-
-2
-
-3
-
-Fassung gemäss Ziff. II 49 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-SR 281.1
-
-3
-
-672.202
-
-Doppelbesteuerung
-
-a.
-
-in einem Antrag auf Steuerentlastung unwahre Angaben macht,
-erhebliche Tatsachen verschweigt oder unwahre Belege über
-erhebliche Tatsachen vorlegt,
-
-b.
-
-als Antragsteller unrichtige Auskünfte erteilt,
-
-c.
-
-Ansprüche geltend macht, die ihm nicht zustehen,
-
-d.
-
-die ordnungsgemässe Durchführung einer Buchprüfung oder
-anderen amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
-
-e.
-
-den Anordnungen über die Wiedereinzahlung ausländischer
-Quellensteuern nicht nachkommt,
+- a. in einem Antrag auf Steuerentlastung unwahre Angaben macht, erhebliche Tatsachen verschweigt oder unwahre Belege über erhebliche Tatsachen vorlegt,
+- b. als Antragsteller unrichtige Auskünfte erteilt,
+- c. Ansprüche geltend macht, die ihm nicht zustehen,
+- d. die ordnungsgemässe Durchführung einer Buchprüfung oder anderen amtlichen Kontrolle erschwert, behindert oder verunmöglicht,
+- e. den Anordnungen über die Wiedereinzahlung ausländischer Quellensteuern nicht nachkommt,
 
 unterliegt den Strafdrohungen des Artikels 62 des Verrechnungssteuergesetzes.
-3 Im Übrigen finden auf die Widerhandlungen die Vorschriften der
 
-Artikel 64 und 67 des Verrechnungssteuergesetzes sinngemäss
-Anwendung.
-Art. 7
-IV. Schlussbestimmungen
-1. Durchführung
+<sup>3</sup> Im Übrigen finden auf die Widerhandlungen die Vorschriften der Artikel 64 und 67 des Verrechnungssteuergesetzes sinngemäss Anwendung.
 
-1 Das
+# IV. Schlussbestimmungen
 
-Eidgenössische Finanz- und Zolldepartement ist befugt, die
-erforderlichen Verfahrensvorschriften aufzustellen.
+## 1. Durchführung
 
-2 Die Eidgenössische Steuerverwaltung trifft als zuständige schweize-
+###### Art. 7
 
-rische Verwaltungsbehörde im Sinne der Abkommen die für die
-gleichmässige und richtige Durchführung dieses Beschlusses erforderlichen Massnahmen und Anordnungen.
-Art. 84
-2. ...
+<sup>1</sup> Das Eidgenössische Finanz- und Zolldepartement ist befugt, die erforderlichen Verfahrensvorschriften aufzustellen.
 
-Art. 9
-3. Inkrafttreten
+<sup>2</sup> Die Eidgenössische Steuerverwaltung trifft die für die gleichmässige und richtige Durchführung dieser Verordnung erforderlichen Massnahmen und Anordnungen.[^7]
 
-1 Dieser Beschluss tritt am 31. Dezember 1962 in Kraft.
-2 Er
+## 2. …
 
-findet auf Steuerentlastungen Anwendung, die für nach dem
-31. Dezember 1961 fällig gewordene Einkünfte beansprucht werden.
+###### Art. 8[^8]
 
-3 Abweichend von Absatz 2 finden Anwendung
+## 3. Inkrafttreten
 
-4
+###### Art. 9
 
-4
+<sup>1</sup> Diese Verordnung[^9] tritt am 31. Dezember 1962 in Kraft.
 
-a.
+<sup>2</sup> Sie findet auf Steuerentlastungen Anwendung, die für nach dem 31. Dezember 1961 fällig gewordene Einkünfte beansprucht werden.
 
-Artikel 6 auf alle Tatbestände, die nach dem Inkrafttreten dieses
-Beschlusses eingetreten sind;
+<sup>3</sup> Abweichend von Absatz 2 finden Anwendung
 
-b.
+- a. Artikel 6 auf alle Tatbestände, die nach dem Inkrafttreten dieser Verordnung eingetreten sind;
+- b. Artikel 8 auf alle Entscheide der Eidgenössischen Steuerverwaltung, die nach dem Inkrafttreten dieser Verordnung eröffnet werden.
 
-Artikel 8 auf alle Entscheide der Eidgenössischen Steuerverwaltung, die nach dem Inkrafttreten dieses Beschlusses eröffnet
-werden.
-
-Aufgehoben durch Ziff. IV 17 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^1]: Fassung gemäss Ziff. I der V vom 24. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3343).
+[^2]: SR 672.2
+[^3]: Fassung gemäss Ziff. I der V vom 24. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3343).
+[^4]: Aufgehoben durch Ziff. I der V vom 24. Mai 2017, mit Wirkung seit 1. Juli 2017 (AS 2017 3343).
+[^5]: Fassung gemäss Ziff. II 49 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^6]: SR 281.1
+[^7]: Fassung gemäss Ziff. I der V vom 24. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3343).
+[^8]: Aufgehoben durch Ziff. IV 17 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^9]: Ausdruck gemäss Ziff. I der V vom 24. Mai 2017, in Kraft seit 1. Juli 2017 (AS 2017 3343). Die Anpassung wurde im ganzen Artikel vorgenommen.
