@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.31"
 title: "Verordnung über die Zulassung zum Studium an der Universität Zürich"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/124837/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/124839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22399"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ an der UZH zusätzlich immatrikulieren können.
 nen, die an einer anderen Universität in einen Joint-Degree-Studiengang Joint-Degreeimmatrikuliert sind und im Rahmen des betreffenden Joint-Degree- Studiengängen
 Studiengangs auch an Lehrveranstaltungen der UZH teilnehmen.
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 1
 
@@ -110,10 +110,15 @@ V über die Zulassung zum Studium an der Universität (VZS)
 2 Adressänderungen sind innert zehn Tagen der Universität bekannt
 zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht angezeigt wurde.
 
-§ 14. 1 Mit der Immatrikulation wird den Studierenden ein per- E-Mail-Konto
-sönliches UniAccess-Konto mit entsprechender E-Mail-Box zugeteilt,
-welches wöchentlich zu konsultieren ist.
-2 Informationen, welche das Studium betreffen, gelten als verbindlich zugestellt, sobald sie von der UniAccess-Mailbox abrufbar sind.
+§ 14.10 1 Für die Zulassung oder das Studium relevante Anordnun- Digitale
+gen und Entscheide der Universität (wie insbesondere der Leistungs- Infrastruktur
+ausweis) können postalisch oder elektronisch zugestellt werden. Weitere Informationen werden in geeigneter Weise bekannt gegeben.
+2 Die Universität stellt für die elektronische Zustellung die geeignete digitale Infrastruktur zur Verfügung.
+3 Die Studierenden sind verpflichtet, diese digitale Infrastruktur
+mindestens einmal wöchentlich zu nutzen und Dokumente bzw. Daten
+gemäss Abs. 1 abzurufen. Diese Daten gelten am siebten Tag, nachdem
+sie in der digitalen Infrastruktur abrufbar sind, als verbindlich zugestellt, wobei der Eingangstag nicht mitgezählt wird.
+4 Einzelheiten sind im Reglement über die Modalitäten des Immatrikulationsverfahrens und der Semestereinschreibung (RüMIS) geregelt.
 
 3. Abschnitt: Bestimmungen zur Immatrikulation und Zulassung
 § 15. 1 Die Immatrikulation ist die Voraussetzung für die Teilnahme Grundsätze
@@ -129,21 +134,25 @@ gegeben.
 3 Eine verspätete Anmeldung kann nur erfolgen, wenn für die Verspätung wichtige Gründe nachgewiesen werden. Als solche gelten insbesondere Krankheit und Unfall.
 4 Für die Bewerbung zur Anmeldung ist eine Anmeldegebühr zu
 entrichten.
-§ 17. 1 Bei Vorliegen einer ärztlich bescheinigten Behinderung Studium und
-oder chronischen Krankheit (gemäss Behindertengleichstellungsgesetz, Behinderung
-BehiG8, Art. 2) ist während des Immatrikulationsverfahrens bei der
-Beratungsstelle Studium und Behinderung ein Gesuch zur Prüfung der
-Auswirkung auf studienrelevante Aktivitäten einzureichen.
-2 Allfällig den Nachteil ausgleichende Massnahmen können nur
-nach erfolgter Prüfung semesterweise gewährt werden.
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 3
 
 415.31
 
 V über die Zulassung zum Studium an der Universität (VZS)
+
+Studium und
+Behinderung
+
+§ 17. 1 Bei Vorliegen einer ärztlich bescheinigten Behinderung
+oder chronischen Krankheit (gemäss Behindertengleichstellungsgesetz,
+BehiG8, Art. 2) ist während des Immatrikulationsverfahrens bei der
+Beratungsstelle Studium und Behinderung ein Gesuch zur Prüfung der
+Auswirkung auf studienrelevante Aktivitäten einzureichen.
+2 Allfällig den Nachteil ausgleichende Massnahmen können nur
+nach erfolgter Prüfung semesterweise gewährt werden.
 
 Immatrikulation
 
@@ -176,18 +185,16 @@ zu erwerben.
 3 Studierende in Weiterbildungsstudiengängen sind berechtigt, den
 dem jeweiligen Studiengang entsprechenden Abschluss zu erwerben.
 
-Immatrikulationsnachweis
-
-§ 21. 1 Personen, die Leistungen der Universität in Anspruch nehmen, sind verpflichtet, sich mittels Legitimationskarte über die Berechtigung zur Benutzung der Universität und ihrer Dienstleistungen auszuweisen.
-2 Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der
-entsprechenden Leistung ausgeschlossen.
-
 4
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
+§ 21. 1 Personen, die Leistungen der Universität in Anspruch neh- Immatrikumen, sind verpflichtet, sich mittels Legitimationskarte über die Berech- lationsnachweis
+tigung zur Benutzung der Universität und ihrer Dienstleistungen auszuweisen.
+2 Wer dieser Pflicht nicht nachkommt oder die Berechtigung, Leistungen in Anspruch zu nehmen, nicht nachweisen kann, wird von der
+entsprechenden Leistung ausgeschlossen.
 § 22. 1 Studierenden, die infolge Krankheit, Schwangerschaft, Kin- Urlaub
 derbetreuung, Militärdienst oder Zivildienst an der Teilnahme an Lehrveranstaltungen verhindert sind, kann ein maximal zwei Jahre dauernder Urlaub gewährt werden.
 2 Studierenden, die gleichzeitig in mehreren Studiengängen immatrikuliert sind (Mehrfachstudium § 30), kann der Urlaub nur für alle
@@ -208,18 +215,19 @@ während maximal zwei Semestern sistiert werden.
 2 Bei Studierenden, die im Rahmen eines Double-Degree-Programmes an einer anderen Universität ihr Studium fortsetzen, wird die Immatrikulation während des externen Aufenthalts sistiert. Im Abschlusssemester ist eine reguläre Immatrikulation wiederum notwendig.
 3 Studierenden, die gleichzeitig in mehreren Studiengängen immatrikuliert sind (Mehrfachstudium § 30), kann die Sistierung nur für alle
 Studiengänge gemeinsam gewährt werden.
-4 Die betreffenden Studierenden haben während der Sistierung
-keine Kollegiengeldpauschale und keine obligatorischen Semesterbeiträge zu entrichten. Sie erhalten eine entsprechende Bestätigung.
-5 Sistierungsgesuche sind zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss dem Reglement über die Modalitäten des Immatrikulationsverfahrens und der Semestereinschreibung
-einzureichen.
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 5
 
 415.31
 
 V über die Zulassung zum Studium an der Universität (VZS)
+
+4 Die betreffenden Studierenden haben während der Sistierung
+keine Kollegiengeldpauschale und keine obligatorischen Semesterbeiträge zu entrichten. Sie erhalten eine entsprechende Bestätigung.
+5 Sistierungsgesuche sind zusammen mit den entsprechenden Belegen innerhalb der Zahlungsfrist gemäss dem Reglement über die Modalitäten des Immatrikulationsverfahrens und der Semestereinschreibung
+einzureichen.
 
 Sprachkenntnisse
 
@@ -250,19 +258,16 @@ Bestimmungen der Fakultäten bestimmte Vorkenntnisse oder bestandene Prüfungen 
 wird.
 3 Die Fakultäten können den Besuch von Lehrveranstaltungen Studierenden eines bestimmten Studiengangs vorbehalten.
 
-4. Abschnitt: Exmatrikulation, Streichung
-Grundsatz
-
-§ 27. Durch Exmatrikulation oder durch Streichung aus der Liste
-der Studierenden erlöschen alle mit der Immatrikulation erworbenen
-Rechte.
-
 6
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
+4. Abschnitt: Exmatrikulation, Streichung
+§ 27. Durch Exmatrikulation oder durch Streichung aus der Liste Grundsatz
+der Studierenden erlöschen alle mit der Immatrikulation erworbenen
+Rechte.
 § 28. Die Exmatrikulation wird vorgenommen:
 Exmatrikulation
 a. durch die Universität nach erfolgreichem Abschluss eines Masterstudiengangs, eines Doktoratsstudiums, des Lehrdiploms sowie nach
@@ -291,13 +296,8 @@ einzelnen Studiengang die volle Kollegiengeldpauschale geschuldet.
 3 Abs. 2 gilt nicht für Studierende, die den Studiengang «Lehrdiplom für Maturitätsschulen» absolvieren, sofern sie gleichzeitig in den
 Masterstudiengang der entsprechenden Fachrichtung immatrikuliert
 sind.
-§ 31. 1 Ordentliche Studierende können in der Regel nicht gleich- Immatrikulation
-zeitig an mehreren Hochschulen immatrikuliert sein. Ausnahmen bedür- an mehreren
-fen der Bewilligung durch die Akademischen Dienste und die betrof- Hochschulen
-fene Fakultät. Eine Immatrikulation an mehreren Hochschulen ist erst
-nach dem Erlangen mindestens eines universitären Bachelorabschlusses möglich.
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 7
 
@@ -305,6 +305,12 @@ nach dem Erlangen mindestens eines universitären Bachelorabschlusses möglich.
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
+Immatrikulation
+an mehreren
+Hochschulen
+
+§ 31. 1 Ordentliche Studierende können in der Regel nicht gleichzeitig an mehreren Hochschulen immatrikuliert sein. Ausnahmen bedürfen der Bewilligung durch die Akademischen Dienste und die betroffene Fakultät. Eine Immatrikulation an mehreren Hochschulen ist erst
+nach dem Erlangen mindestens eines universitären Bachelorabschlusses möglich.
 2 Ein Studium des gleichen Studiengangs an mehreren Hochschulen
 ist in der Regel ausgeschlossen. Ausnahmen bedürfen der Bewilligung
 durch die Akademischen Dienste und die betroffene/n Fakultät/en.
@@ -341,16 +347,19 @@ besuchten, haben die Bescheinigung der Exmatrikulation einzureichen.
 Sie haben zu bestätigen, dass sie in der/den gewählten Studienrichtung/en
 nicht aus einer zuvor besuchten Hochschule definitiv ausgeschlossen
 wurden.
-3 Alle Unterlagen sind im Original einzureichen.
-4 Falls ein Ausweis nicht in deutscher, französischer, italienischer
-oder englischer Sprache abgefasst ist, ist ausserdem eine beglaubigte
-Übersetzung in eine der genannten Sprachen beizulegen.
-
 8
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
+
+3
+
+Alle Unterlagen sind im Original einzureichen.
+Falls ein Ausweis nicht in deutscher, französischer, italienischer
+oder englischer Sprache abgefasst ist, ist ausserdem eine beglaubigte
+Übersetzung in eine der genannten Sprachen beizulegen.
+4
 
 § 35. 1 Für Studiengänge mit Bachelorabschluss der Medizinischen Voranmeldung
 Fakultät und der Vetsuisse-Fakultät ist die Voranmeldung obligatorisch.
@@ -379,11 +388,8 @@ Ausweise:
 Zugang zu allen
 a. Eidgenössisch bzw. schweizerisch anerkannte gymnasiale Maturi- Fakultäten
 tätsausweise,
-b. Maturitätszeugnisse der Eidgenössischen bzw. Schweizerischen
-Maturitätskommission,
-c. Bachelordiplome, Masterdiplome, Lizenziate, Diplome einer universitären Hochschule,
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 9
 
@@ -391,6 +397,9 @@ c. Bachelordiplome, Masterdiplome, Lizenziate, Diplome einer universitären Hoch
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
+b. Maturitätszeugnisse der Eidgenössischen bzw. Schweizerischen
+Maturitätskommission,
+c. Bachelordiplome, Masterdiplome, Lizenziate, Diplome einer universitären Hochschule,
 d. Abschlusszeugnisse eines mindestens dreijährigen ordentlichen Studiengangs einer schweizerischen Fachhochschule gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen9.
 Schweizerische
 Ausweise mit
@@ -432,18 +441,15 @@ die bis zum Inkrafttreten der vorliegenden Verordnung zum Studium
 zugelassen waren, können sich weiterhin im Umfang ihrer damaligen
 Berechtigung immatrikulieren.
 
-Gaststudierende
-
-§ 42. 1 Sind die Zulassungsvoraussetzungen gemäss §§ 37–40 nicht
-erfüllt, werden Gesuchstellerinnen und Gesuchsteller für die Dauer
-von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
-
 10
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
+§ 42. 1 Sind die Zulassungsvoraussetzungen gemäss §§ 37–40 nicht Gaststudierende
+erfüllt, werden Gesuchstellerinnen und Gesuchsteller für die Dauer
+von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
 2 Die Zulassung als Gaststudierende beschränkt sich auf die bisherige Studienrichtung.
 3 Sie kann in begründeten Fällen auf höchstens vier Semester verlängert werden.
 
@@ -467,16 +473,18 @@ die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflage
 für die Zulassung zu einem Masterstudium Bedingungen gemäss § 43 in der Masterauferlegt wurden, werden in eine Mastervorbereitungsphase immatri- vorbereitungsphase
 kuliert.
 2 Sie sind nicht berechtigt, akademische Abschlüsse zu erwerben.
-3 Die zuständige Fakultät entscheidet über eine Zuweisung in den
-entsprechenden Bachelorstudiengang, wenn der Umfang der zu erfüllenden Bedingungen 60 ECTS Credits pro Studienprogramm des Bachelorabschlusses überschreiten würde.
-4 Eine entsprechende Immatrikulation ist auf vier Semester beschränkt.
-1. 10. 11 - 74
+
+1. 7. 17 - 97
 
 11
 
 415.31
 
 V über die Zulassung zum Studium an der Universität (VZS)
+
+3 Die zuständige Fakultät entscheidet über eine Zuweisung in den
+entsprechenden Bachelorstudiengang, wenn der Umfang der zu erfüllenden Bedingungen 60 ECTS Credits pro Studienprogramm des Bachelorabschlusses überschreiten würde.
+4 Eine entsprechende Immatrikulation ist auf vier Semester beschränkt.
 
 Ausländische
 Ausweise
@@ -506,13 +514,14 @@ Gaststudierende
 § 46. 1 Sind die Zulassungsvoraussetzungen gemäss §§ 43 und 45
 nicht erfüllt, können bei begründeten Ausnahmen Gesuchstellerinnen
 und Gesuchsteller für die Dauer von zwei Semestern zur Immatrikulation als Gaststudierende zugelassen werden, sofern sie bereits mindestens zwei Semester an einer anderen Universität studiert haben.
-2 Die Zulassung als Gaststudierende beschränkt sich auf die bisherige Studienrichtung.
 
 12
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
+
+2 Die Zulassung als Gaststudierende beschränkt sich auf die bisherige Studienrichtung.
 
 3. Teil: Doktorierende
 § 47. 1 Für die Anmeldung haben die Bewerberinnen und Bewer- Erforderliche
@@ -540,9 +549,8 @@ c. weitere Voraussetzungen, welche die Fakultäten in den Promotionsordnungen vo
 weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die
 im absolvierten Masterstudium nicht erworben wurden (Zulassung mit
 Auflagen).
-3 Für die Zulassung zu den Doktoratsprogrammen können zusätzliche, für alle Bewerberinnen und Bewerber identische Voraussetzungen festgelegt werden.
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 13
 
@@ -550,6 +558,7 @@ Auflagen).
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
+3 Für die Zulassung zu den Doktoratsprogrammen können zusätzliche, für alle Bewerberinnen und Bewerber identische Voraussetzungen festgelegt werden.
 4 Wenn es sich nicht um eine als gleichwertig anerkannte Vorbildung
 gemäss Abs. 1 handelt, kann vor der Zulassung der Erwerb zusätzlicher
 Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen). In diesen Fällen erfolgt die Zulassung in eine sogenannte Doktoratsvorbereitungsphase oder in einen Masterstudiengang.
@@ -582,21 +591,18 @@ Studiengängen haben die Bewerberinnen und Bewerber ein schriftliches Gesuch unt
 3 Einzelne Lehrprogramme können eigene Anmeldemodalitäten
 festlegen.
 
-Erforderliche
-Unterlagen
-
-§ 52. Mit dem Gesuch haben die Bewerberinnen und Bewerber
-folgende Unterlagen einzureichen:
-a. das ausgefüllte Anmeldeformular,
-b. die gemäss §§ 53 und 54 zur Immatrikulation berechtigenden Ausweise und Unterlagen im Original,
-c. ein Passfoto,
-
 14
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
 
+§ 52. Mit dem Gesuch haben die Bewerberinnen und Bewerber Erforderliche
+Unterlagen
+folgende Unterlagen einzureichen:
+a. das ausgefüllte Anmeldeformular,
+b. die gemäss §§ 53 und 54 zur Immatrikulation berechtigenden Ausweise und Unterlagen im Original,
+c. ein Passfoto,
 d. Nachweis über die Bezahlung der Anmeldegebühr,
 e. allfällige weitere von der Universität im Einzelfall verlangte Unterlagen,
 f. allfällige weitere von der jeweiligen Kursleitung verlangte Unterlagen.
@@ -615,18 +621,21 @@ Die Leitungen der Weiterbildungsstudiengänge melden der Universität die zur Im
 Unterlagen zur Immatrikulation überweist.
 2 Die Leitung des Weiterbildungsstudiengangs teilt den Studierenden in Weiterbildungsstudiengängen die vollzogene Immatrikulation
 mit.
-§ 57. 1 Studierende in einem Weiterbildungsstudiengang bezahlen Gebühren
-eine individuelle, durch das jeweilige Reglement des Weiterbildungsstudiengangs festgelegte Gebühr sowie die obligatorischen Semesterbeiträge.
-2 Mit der Immatrikulation zum Weiterbildungsstudiengang verpflichten sie sich grundsätzlich zur Bezahlung des gesamten, im jeweiligen
-Reglement vorgesehenen Betrages.
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 15
 
 415.31
 
 V über die Zulassung zum Studium an der Universität (VZS)
+
+Gebühren
+
+§ 57. 1 Studierende in einem Weiterbildungsstudiengang bezahlen
+eine individuelle, durch das jeweilige Reglement des Weiterbildungsstudiengangs festgelegte Gebühr sowie die obligatorischen Semesterbeiträge.
+2 Mit der Immatrikulation zum Weiterbildungsstudiengang verpflichten sie sich grundsätzlich zur Bezahlung des gesamten, im jeweiligen
+Reglement vorgesehenen Betrages.
 
 Exmatrikulation
 
@@ -666,20 +675,19 @@ oder des Dozierenden und des Dekanats der betreffenden Fakultät
 gestattet, soweit es sich nicht um Vorlesungen handelt, die von den
 Dekanaten der Medizinischen Fakultät oder der Vetsuisse-Fakultät
 semesterweise als öffentlich zugänglich erklärt werden.
-4 Der Besuch von Laboratorien bedarf der Zustimmung des zuständigen Instituts.
-5 Von Auditorinnen und Auditoren erbrachte Studienleistungen
-werden für ein Studium nicht angerechnet.
-
-Registrierung
-
-§ 62. Die Registrierung erfolgt semesterweise bei der Abteilung
-Rechnungswesen.
 
 16
 
 V über die Zulassung zum Studium an der Universität (VZS)
 
 415.31
+
+4 Der Besuch von Laboratorien bedarf der Zustimmung des zuständigen Instituts.
+5 Von Auditorinnen und Auditoren erbrachte Studienleistungen
+werden für ein Studium nicht angerechnet.
+
+§ 62. Die Registrierung erfolgt semesterweise bei der Abteilung Registrierung
+Rechnungswesen.
 
 7. Teil: Schlussbestimmungen
 § 63. 1 Für Studierende gemäss §§ 4–10, die sich in einem Stu- Übergangsdiengang befinden, welcher nicht gemäss den Bologna-Richtlinien der regelung
@@ -699,8 +707,10 @@ Inkrafttreten: 1. August 2011.
 7 LS 415.456.1.
 8 SR 151.3.
 9 SR 414.71.
+10 Fassung gemäss URB vom 10. April 2017 (OS 72, 380; ABl 2017-04-21). In
+Kraft seit 1. Juli 2017.
 2
 
-1. 10. 11 - 74
+1. 7. 17 - 97
 
 17
