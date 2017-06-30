@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.13"
 title: "Verordnung über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/30404/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/30411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6320"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 21. Juni 2016
 
 über den Schutz wildlebender Säugetiere und Vögel und
 ihrer Lebensräume (SchutzV)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel sowie die dazugehörige
@@ -34,40 +33,31 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Gegenstand
+
 Diese Verordnung bezweckt, das Gesetz über die Jagd sowie den Schutz
 wildlebender Säugetiere und Vögel und ihrer Lebensräume (JaG), mit
 Ausnahme der Bestimmungen über die Jagd und ihre Ausübung,
 auszuführen.
 Art. 2
-
-Amt für Wald, Wild und Fischerei (Art. 5 JaG)
-
+Amt für Wald und Natur (Art. 5 JaG)
 Zur Erfüllung der Aufgaben, die ihm die Jagdgesetzgebung überträgt,
-verfügt das Amt für Wald, Wild und Fischerei (das Amt) über
-wissenschaftliche
-Mitarbeiterinnen
-und
-Mitarbeiter,
-technische
+verfügt das Amt für Wald und Natur (das Amt) über wissenschaftliche
+Mitarbeiterinnen und Mitarbeiter, technische Mitarbeiterinnen und
 1
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-Mitarbeiterinnen
-und
 Mitarbeiter,
 Verwaltungspersonal
 und
-Wildhüterinnen-Fischereiaufseherinnen und Wildhüter-Fischereiaufseher.
+WildhüterinnenFischereiaufseherinnen und Wildhüter-Fischereiaufseher.
 Art. 3
-
 Konsultativkommission für die Jagd und das Wild
-
 1 Die Konsultativkommission für die Jagd und das Wild (die Kommission)
-
 nimmt die Befugnisse im Bereich des Schutzes wildlebender Säugetiere
 und Vögel und ihrer Lebensräume wahr, die ihr im Gesetz und in dieser
 Verordnung übertragen werden.
@@ -79,14 +69,14 @@ Art. 4
 
 Begriffe (Art. 9 und 10 JaG)
 
-1
-
 Als Lebensräume gelten die natürlichen Lebensräume, die den
 wildlebenden Tieren die erforderlichen Lebensgrundlagen bieten.
-2 Unter Gleichgewicht der wildlebenden Tiere ist das Vorkommen und die
+2 Unter Gleichgewicht der wildlebenden Tiere ist die Häufigkeit und die
 Verteilung einer Art im Verhältnis zu anderen Arten oder im Verhältnis zu
 ihren Lebensräumen sowie das ausgewogene Verhältnis der Geschlechter
 und Altersklassen zu verstehen.
+1
+
 Art. 5
 
 Aufgaben des Staates
@@ -111,6 +101,7 @@ b) Besondere Massnahmen (Art. 10 und 39 JaG)
 Erweiterung oder zum Unterhalt der Lebensräume der wildlebenden Tiere
 fördern.
 2 Namentlich folgende Massnahmen können gefördert werden:
+
 a) die Anlage von Dauergrünland, das für die wildlebenden Tiere günstig
 ist, insbesondere von Buntbrachen, auf landwirtschaftlich genutzten
 Flächen;
@@ -202,25 +193,25 @@ sowie ihre Fortpflanzung und die Lebensräume nicht beeinträchtigen.
 2 Das Amt kann vorübergehend örtliche Einschränkungen oder Verbote
 erlassen.
 Art. 9
+
 c) Markierung
-Das Markieren wildlebender Tiere und Vögel muss so durchgeführt
+
+1 Das Markieren wildlebender Säugetiere und Vögel muss so durchgeführt
+
 werden, dass die Tiere möglichst wenig gestört werden.
 2 Jede Person, die zur Markierung der Tiere befugt ist, muss sich zu Beginn
 der Markierungszeit bei der Wildhüterin-Fischereiaufseherin oder beim
 Wildhüter-Fischereiaufseher der Region melden, in der sie tätig ist.
 3 Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
-1
 
 4
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
-Art. 10
-
 922.13
 
+Art. 10
 d) Hunde
-
 Die Beamtinnen und Beamten der Wildhut können Hunde abschiessen, die
 sich nicht einfangen lassen, wenn sie:
 a) deren Halterin oder Halter nicht kennen und feststellen, dass diese
@@ -244,8 +235,7 @@ Sportanlässe und Feste mit mehr als 300 Teilnehmerinnen und Teilnehmern
 (in den eidgenössischen Jagdbanngebieten und den Wasser- und
 Zugvogelreservaten von internationaler und nationaler Bedeutung:
 50 Teilnehmerinnen und Teilnehmer), die ganz oder teilweise ausserhalb
-der Fahrwege oder im Wald stattfinden, müssen von der Direktion der
-Institutionen und der Land- und Forstwirtschaft (die Direktion) bewilligt
+der Fahrwege oder im Wald stattfinden, müssen vom Amt bewilligt
 werden.
 2 Anlässe mit mehr als 100 Teilnehmerinnen und Teilnehmern müssen von
 den
@@ -255,28 +245,27 @@ Organisatoren
 vorgängig
 der
 Forstkreisingenieurin oder dem Forstkreisingenieur gemeldet werden.
-3 Die Direktion bewilligt diese Veranstaltungen nur, wenn die wildlebenden
+3 Das Amt bewilligt diese Veranstaltungen nur, wenn die wildlebenden
 Tiere voraussichtlich nicht erheblich gestört werden und wenn die
 Veranstaltungen nicht während der Aufzuchtzeit der in der betreffenden
-Region lebenden seltenen Arten stattfinden. Sie informiert die Gemeinden,
+Region lebenden seltenen Arten stattfinden. Es informiert die Gemeinden,
 auf deren Gebiet der Anlass geplant ist.
 4 Die Benützung von Autos ausserhalb der Fahrwege wird in der
-Spezialgesetzgebung geregelt. Das Amt gibt eine Stellungnahme ab, die für
-die zuständige Behörde bindend ist.
-5 Die Direktion koordiniert ihre Entscheide mit den Entscheiden der für den
-Naturschutz und die forstlichen Belange zuständigen Behörden.
+Spezialgesetzgebung geregelt, und es braucht dazu eine Bewilligung des
+Amts.
+5 Das Amt koordiniert seine Entscheide mit den Entscheiden der für den
+Naturschutz zuständigen Behörden.
+Art. 13
+
+Projekte (Art. 11 JaG)
+
+1 Folgende Projekte bedürfen einer Stellungnahme des Amts:
 
 5
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
-Art. 13
-
 922.13
-
-Projekte (Art. 11 JaG)
-
-1 Folgende Projekte bedürfen einer Stellungnahme des Amts:
 
 a) Bauten und Anlagen, die der Umweltverträglichkeitsprüfung
 unterliegen;
@@ -298,9 +287,11 @@ Anlagen, welche die Lebensräume von wildlebenden Tieren gefährden
 können und für die andere Dienststellen des Staates eine Stellungnahme
 des Amts verlangen;
 k) die Klettersteige.
-2 Ausserdem kann das Amt zu folgenden Projekten, sofern sie die
+Ausserdem kann das Amt zu folgenden Projekten, sofern sie die
 Interessen der wildlebenden Tiere und ihre Lebensräume betreffen,
 Stellung nehmen:
+2
+
 a) zu den kantonalen Sachplänen;
 b) zu den kantonalen Nutzungsplänen;
 c) zu den regionalen Richtplänen.
@@ -314,22 +305,20 @@ Art. 15
 
 Wildsektoren (Art. 10 JaG)
 
-1
-
 Um die Wildbewirtschaftung zu gewährleisten, wird der Kanton in
 sogenannte Wildsektoren unterteilt.
+2 Die Direktion grenzt die Wildsektoren ab. Sie sind auf den Online-Karten
+des Kantons Freiburg und auf der topografischen Karte, die das Amt
+herausgibt, eingetragen (Art. 36).
+1
 
 6
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
-922.13
-
-2 Die Direktion grenzt die Wildsektoren ab. Sie sind auf den Online-Karten
-
-des Kantons Freiburg und auf der topografischen Karte, die das Amt
-herausgibt, eingetragen (Art. 36).
 Art. 16
+
+922.13
 
 Schutzgebiete (Art. 12 JaG)
 
@@ -340,6 +329,7 @@ eidgenössischen Jagdbanngebiete und Wasser- und Zugvogelreservate
 von internationaler und nationaler Bedeutung;
 b) die vom Kanton ausgeschiedenen Wildschutzgebiete.
 2 Die folgenden Bestimmungen gelten allgemein für die Schutzgebiete:
+
 a) Die Jagd ist ganz oder teilweise verboten.
 b) Es ist verboten, die Schutzgebiete ohne ausreichenden Grund mit einer
 Schusswaffe zu betreten.
@@ -356,7 +346,9 @@ Wiederansiedlung (Art. 13 JaG)
 1 Das Aussetzen von Tierarten, die nicht mehr im Kanton heimisch sind
 
 (Wiederansiedlung), bedarf einer Bewilligung der Direktion.
+
 2 Das Amt kann das Aussetzen einer bedrohten Tierart bewilligen, sofern:
+
 a) die Art nicht auf andere Weise erhalten werden kann;
 b) beim Aussetzen das natürliche Gleichgewicht berücksichtigt wird;
 c) die Lebensbedingungen der Art gesichert scheinen.
@@ -364,24 +356,26 @@ c) die Lebensbedingungen der Art gesichert scheinen.
 insbesondere Umfang, Zeitpunkt und Ort, sowie die Massnahmen zum
 Schutz der betreffenden Arten fest.
 4 Die Befugnisse des Bundes in diesem Bereich bleiben vorbehalten.
+
 Art. 18
+
 Fütterung (Art. 10 JaG)
-Fütterung von wildlebenden Säugetieren und die Einrichtung von
-ständigen oder vorübergehenden Futterstellen, insbesondere Futterkrippen,
-Salzlecken oder Luderplätzen, bedürfen der Bewilligung des Amts; ferner
 
 1 Die
 
+Fütterung von wildlebenden Säugetieren und die Einrichtung von
+ständigen oder vorübergehenden Futterstellen, insbesondere Futterkrippen,
+Salzlecken oder Luderplätzen, bedürfen der Bewilligung des Amts; ferner
+muss die Zustimmung der Grundeigentümerin oder des Grundeigentümers
+eingeholt werden, wenn Schäden an Wald oder Kulturen möglich sind.
+2 Die Luderplätze für Säugetiere und Vögel unterstehen ausserdem den
+gesetzlichen Bestimmungen über die Tierseuchen.
 7
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-muss die Zustimmung der Grundeigentümerin oder des Grundeigentümers
-eingeholt werden, wenn Schäden an Wald oder Kulturen möglich sind.
-2 Die Luderplätze für Säugetiere und Vögel unterstehen ausserdem den
-gesetzlichen Bestimmungen über die Tierseuchen.
 Art. 19
 
 Wildlebende Tiere
@@ -418,30 +412,21 @@ c) Einfangen und Erlegen verletzter, geschwächter oder kranker
 Tiere (Art. 14 JaG)
 Das Einfangen und Erlegen von verletzten, geschwächten oder kranken
 Tieren sowie von Tieren, die nicht ausgesetzt werden dürfen, entwichen
-oder verwildert sind, kann in Notfällen direkt von den Wildhüterinnen-
-
-8
-
-Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
-
-922.13
-
-Fischereiaufseherinnen
+oder verwildert sind, kann in Notfällen direkt von den WildhüterinnenFischereiaufseherinnen und Wildhütern-Fischereiaufsehern mündlich
 bewilligt werden.
-
-mündlich
-
 Art. 22
-
-und
-
-Wildhütern-Fischereiaufsehern
 
 d) Tot aufgefundene Tiere (Art. 5 und 15 JaG)
 
 1 Wer ein wildlebendes Tier oder einen Teil davon tot auffindet oder die
 
 Eier des Tieres findet, muss den nächsten Polizeiposten oder einen
+8
+
+Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
+
+922.13
+
 Wildhüter-Fischereiaufseher benachrichtigen oder das Tier dort abgeben
 und sich an die Anordnungen dieser Beamten halten. Das Tier kann auch
 dem Naturhistorischen Museum übergeben werden.
@@ -456,6 +441,7 @@ Naturhistorischen Museum einer Forschungs- oder Bildungsanstalt
 kann es der Person, die es aufgefunden hat, oder einer anderen
 interessierten Person unentgeltlich oder gegen Entgelt übergeben werden.
 5 Die Bestimmungen dieses Artikels gelten nicht für:
+
 a) folgende Säugetiere: Fuchs, Dachs, Steinmarder;
 b) folgende Vögel: Fasan, Kolkrabe, Rabenkrähe, Elster, Eichelhäher und
 andere Singvögel, Türkentaube, verwilderte Haustaube, Stockente,
@@ -472,27 +458,24 @@ Tiere, die widerrechtlich getötet, gefangen, gehalten, behalten oder
 präpariert werden, werden vom Amt beschlagnahmt. Dasselbe gilt für Teile
 von Tieren, die widerrechtlich behalten oder präpariert werden.
 Art. 24
-
 Präparieren von Tieren (Art. 16 JaG)
-
-1 Jede
-
-im Kanton wohnhafte Person, die Tiere präparieren möchte (die
+1 Jede im Kanton wohnhafte Person, die Tiere präparieren möchte (die
 Taxidermistin oder der Taxidermist), muss sich beim Amt registrieren
 lassen.
 2 Die Taxidermistin oder der Taxidermist muss jedes Tier, dessen
 Präparation gemäss der Jagdverordnung des Bundes meldepflichtig ist,
+innerhalb der Frist nach dieser Verordnung beim Amt melden. Er muss den
+Namen, Vornamen und Wohnsitz der Tierhalterin oder des Tierhalters, die
+Art und wenn möglich das Geschlecht des Tiers sowie den Ort und das
+Datum, an dem das Tier aufgefunden wurde, und die Todesursache
+angeben.
+
 9
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-innerhalb der Frist nach dieser Verordnung beim Amt melden. Er muss den
-Namen, Vornamen und Wohnsitz der Tierhalterin oder des Tierhalters, die
-Art und wenn möglich das Geschlecht des Tiers sowie den Ort und das
-Datum, an dem das Tier aufgefunden wurde, und die Todesursache
-angeben.
 3. KAPITEL
 Wildschaden
 Art. 25
@@ -529,24 +512,28 @@ Vertreibungsmassnahmen in den Rebbergen;
 g) die Selbsthilfemassnahmen im Sinne von Artikel 32 JaG und von
 Artikel 28 dieser Verordnung.
 2 Als erforderliche und zumutbare vorbeugende Massnahmen zum Schutze
+
 des Waldes vor Wildschäden im Sinne von Artikel 31 Abs. 1 und 33 Abs. 2
 JaG gelten:
 a) die Errichtung und der Unterhalt von Zäunen und der mechanische oder
 chemische Einzelschutz von jungen Bäumen;
+b) die Verbesserung des Lebensraums durch die Schaffung und den
+Unterhalt von Nebenbeständen für das Äsen, von natürlichen stufigen
+Waldrändern und von Wiesen im Wald;
+c) die Massnahmen, um die wildlebenden Tiere im Wald und in der
+Umgebung des Waldes vor Störung zu schützen.
 10
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-b) die Verbesserung des Lebensraums durch die Schaffung und den
-Unterhalt von Nebenbeständen für das Äsen, von natürlichen stufigen
-Waldrändern und von Wiesen im Wald;
-c) die Massnahmen, um die wildlebenden Tiere im Wald und in der
-Umgebung des Waldes vor Störung zu schützen.
-3 Die Umsetzung der in diesem Artikel aufgeführten vorbeugenden
+Die Umsetzung der in diesem Artikel aufgeführten vorbeugenden
 Massnahmen obliegt den Eigentümerinnen und Eigentümern und den
 übrigen Berechtigten.
+
+3
+
 Art. 26
 
 ab) Beiträge (Art. 31 und 39 JaG)
@@ -574,27 +561,28 @@ ihre Eigentümerin oder ihr Eigentümer sich nicht meldet. Der Erlös aus
 dem Verkauf dieser Tiere wird dem Fonds für das Wild überwiesen.
 5 Für die Durchführung dieser Massnahmen kann das Amt Jägerinnen und
 Jäger beiziehen.
+6 Die in Anwendung der Absätze 1 und 3 getroffenen Entscheide werden im
+Amtsblatt veröffentlicht.
 Art. 28
 c) Selbsthilfemassnahmen (Art. 32 JaG)
 1 Die jagdbaren Tierarten, gegen die mit einer Bewilligung des Amts
 Selbsthilfemassnahmen ergriffen werden dürfen, sind: Fuchs, Dachs,
 Steinmarder, Rabenkrähe, Elster, Eichelhäher, Türkentaube und verwilderte
 Haustaube.
-
+2 Die geschützten Tierarten, gegen die mit einer Bewilligung des Amts
+Selbsthilfemassnahmen ergriffen werden dürfen, werden in der
+Jagdverordnung des Bundes aufgeführt. Entsprechende Entscheide werden
+im Amtsblatt veröffentlicht.
 11
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-2 Die geschützten
+3 Füchse, Dachse und Steinmarder dürfen nur im Umkreis von 50 m um
 
-Tierarten, gegen die mit einer Bewilligung des Amts
-Selbsthilfemassnahmen ergriffen werden dürfen, werden in der
-Jagdverordnung des Bundes aufgeführt.
-3 Füchse, Dachse, Steinmarder und Baummarder dürfen nur im Umkreis
-von 50 m um Wohnhäuser und Ökonomiegebäude abgeschossen oder
-eingefangen werden. Der Abschuss dieser Tiere muss der WildhüterinFischereiaufseherin oder dem Wildhüter-Fischereiaufseher der Region
+Wohnhäuser und Ökonomiegebäude abgeschossen oder eingefangen
+werden. Der Abschuss dieser Tiere muss der WildhüterinFischereiaufseherin oder dem Wildhüter-Fischereiaufseher der Region
 innert 48 Stunden gemeldet werden.
 4 Ausser wenn eine ausserordentliche Situation vorliegt, können in den
 folgenden Zeiträumen keine Selbsthilfemassnahmen bewilligt werden:
@@ -603,6 +591,7 @@ b) Dachs: vom 16. Januar bis 15. Juni;
 c) Steinmarder: vom 16. Februar bis 31. August;
 d) Türkentaube: vom 16. Februar bis 31. Juli.
 5 Das Gesuch um Bewilligung von Selbsthilfemassnahmen ist schriftlich
+
 auf einem besonderen Formular beim Amt oder beim Oberamt
 einzureichen. In Notfällen kann bei einer Wildhüterin-Fischereiaufseherin
 oder einem Wildhüter-Fischereiaufseher ein mündliches Gesuch gestellt
@@ -628,14 +617,14 @@ Rio bis zur Brücke Le Lapé; dann die Strasse bis La Gueyre
 (Pkt. 1725); von da der Féguelenabach bis zum Rio du Gros-Mont;
 diesem Bach entlang bis zur Brücke Notre-Dame; dann der Grat des
 Vanil-de-l’Ardille, Vanil-du-Croset, Dent-de-Brenleires (Pkt. 2353);
+von da eine gerade Linie über die Ruinen der Alphütte Chaux-deBrenleires bis zur Brücke beim Eingang des Mortheys-Tales; dann die
+Kantonsgrenze über die Dent-de-Bimis bis zum Vanil-Noir; dann der
 12
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-von da eine gerade Linie über die Ruinen der Alphütte Chaux-deBrenleires bis zur Brücke beim Eingang des Mortheys-Tales; dann die
-Kantonsgrenze über die Dent-de-Bimis bis zum Vanil-Noir; dann der
 Grat bis zur Tête-de-l’Herbette; von da der Pass von Bounavalette,
 Tsermon (Pkt. 2140); dann der Grat über den Petit-Tsermon (Pkt. 1865)
 und eine gerade Linie bis zur Alphütte Curarda; dann der Weg bis zur
@@ -673,17 +662,16 @@ Fuchs, Dachs, Steinmarder und verwilderte Hauskatzen im Rahmen
 der allgemeinen Jagdvorschriften während der Rehjagd und bis zum
 31. Dezember gestattet. Die Jagd mit Hunden ist untersagt.
 4. Das Reservat Chevroux–Portalban
-
+Grenzen: Vom Ende der Ost-Mole des Hafens von Chevroux, diese
+Mole, dann die Strasse des Hafens bis zum nordwestlichen Rand des
+Strandwaldes; diesem Waldrand entlang bis zum Kanal von Gletterens,
+der parallel zum Seeufer verläuft; dann dem Strandweg entlang bis zu
 13
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-Grenzen: Vom Ende der Ost-Mole des Hafens von Chevroux, diese
-Mole, dann die Strasse des Hafens bis zum nordwestlichen Rand des
-Strandwaldes; diesem Waldrand entlang bis zum Kanal von Gletterens,
-der parallel zum Seeufer verläuft; dann dem Strandweg entlang bis zu
 den ersten Häusern von Portalban; dann entlang der Grenze zwischen
 dem Seggenbestand und dem Wald in gerader Linie bis zur Brücke,
 dann die Strasse bis zur Einmündung des Baches von Portalban in den
@@ -720,15 +708,15 @@ zurück nach Muntelier.
 und verwilderte Hauskatzen ist im Rahmen der allgemeinen
 Jagdvorschriften während der Rehjagd und bis zum 31. Dezember
 gestattet. Die Jagd mit Hunden ist untersagt.
+5b. Das Reservat Greyerzersee bei Broc
+Grenzen: Das Greyerzersee-Ufer von Bois-des-Crêts (dieser Wald
+ausgeschlossen) bis zur Brücke der Strasse Morlon–Broc über die
 14
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-5b. Das Reservat Greyerzersee bei Broc
-Grenzen: Das Greyerzersee-Ufer von Bois-des-Crêts (dieser Wald
-ausgeschlossen) bis zur Brücke der Strasse Morlon–Broc über die
 Saane; diese Strasse bis zur Kreuzung der Strasse Broc–Broc-Fabrique,
 dann die Strasse bis zum Elektrizitätswerk; von da der untere Waldrand,
 dann der Fuss der Böschung bis zum See; dann das Seeufer bis zur
@@ -747,8 +735,8 @@ Die kantonalen Wildschutzgebiete im Gebirge sind:
 Grenzen: Von der Brücke des Steinbruchs Brésil der Kamm der Vanilsdes-Raveires bis zum Maischüpfenspitz; von da der Kamm und der
 Schoresberg-Zug bis zur Kantonsstrasse Jaun–Charmey–Türleni; dann
 diese Strasse bis zur Brücke des Steinbruchs Brésil.
-– In diesem Reservat ist die Hirschjagd gemäss der jährlichen
-Verordnung über die Planung der Jagd erlaubt.
+– In diesem Reservat sind die Hirsch- und die Gamsjagd gemäss der
+jährlichen Verordnung über die Planung der Jagd erlaubt.
 7. Das Wildschutzgebiet Dents-Vertes
 Grenzen: Von der Wegkreuzung des Gros-Mont bei Pra-Jean eine
 gerade Linie bis zum Bauernhaus Gros-Fornis, dann der Weg über
@@ -760,22 +748,26 @@ nach Tissinèva-Derrey bis zum Bach, dann eine gerade Linie bis zum
 Grat der Morvaux (Pkt. 1713); dann der Grat der Dents-Vertes bis zur
 Brücke des Kieswerkes in Sous-les-Vanils; dann die Kantonsstrasse bis
 zur Wegkreuzung des Gros-Mont bei Pra-Jean.
+– In diesem Reservat ist die Gamsjagd gemäss der jährlichen
+Verordnung über die Planung der Jagd erlaubt.
 8. Das Wildschutzgebiet Weisse Fluh–Hohberg
 Grenzen: Der Gantrischweg von der Abzweigung SchönenbodenGantrisch (Spitz) bis zu den Alphütten Känel (Pkt. 1509) und Steinig
 Gantrisch; von dieser Alphütte in gerader Linie bis zum
 Widergalmgipfel; dann die Kämme bis zum Punkt 2096; von da der
 Ziebegg- und Schönenbodenegg-Grat bis Parkplatz Schönenboden
+(Pkt. 1322); dann der Weg bis zur Alphütte Steiners Hohberg und die
 15
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-(Pkt. 1322); dann der Weg bis zur Alphütte Steiners Hohberg und die
 Strasse über Unter Hohberg bis zur Ättenbergstrasse; diese Strasse und
 der Fussweg über die Alphütte Chli Ättenberg und die Forsthütte
 Oberer St. Ursenvorsatz bis zur Muscherenstrasse (Punkt 1133); von da
 diese Strasse bis zur Abzweigung Schönenboden-Gantrisch.
+– In diesem Reservat ist die Gamsjagd gemäss der jährlichen
+Verordnung über die Planung der Jagd erlaubt.
 9. Das Wildschutzgebiet Breccaschlund
 Grenzen: Vom Eingang von Wälschi Rippa (Pkt. 1210) in gerader Linie
 zum Punkt 1489; von da die Kämme der Recardets, Patraflon
@@ -784,6 +776,8 @@ Chörblispitz, Fochsenflue, Spitzflue (Pkt. 1954); von da über den
 Kamm bis zum Bärenloch; dann der Wanderweg über Rippetli,
 Stierenberg, Unterer Stierenberg und Wälschi Rippa bis zum Eingang
 von Wälschi Rippa (Pkt. 1210).
+– In diesem Reservat ist die Gamsjagd gemäss der jährlichen
+Verordnung über die Planung der Jagd erlaubt.
 10. Das Wildschutzgebiet Dent-du-Chamois
 Grenzen: Von der Brücke von Mausault über den Grat des Dent-deBroc und seinen Gipfel (Pkt. 1829) bis zum Punkt 1096 beim Fussweg
 nach Beauregard; der Fussweg zur Rotséhütte, der Weg bis zur Brücke
@@ -791,8 +785,8 @@ nach Beauregard; der Fussweg zur Rotséhütte, der Weg bis zur Brücke
 Alpstrasse nach Estavannens; von da der Fussweg zum Forclapass
 (Pkt. 1565) bis zur Alphütte Les Plans; dann der Draillardabach bis zum
 Rio du Motélon und diesem Bach entlang bis zur Brücke von Mausault.
-– In diesem Reservat ist die Hirschjagd gemäss der jährlichen
-Verordnung über die Planung der Jagd erlaubt.
+– In diesem Reservat sind die Hirsch- und die Gamsjagd gemäss der
+jährlichen Verordnung über die Planung der Jagd erlaubt.
 Art. 33
 
 Kantonale Wildschutzgebiete im Flachland
@@ -809,15 +803,15 @@ die Route des Maçons bis zur Route des Chenevières; diese Strasse bis
 zum Kreisel der Portes-de-Fribourg; die Kantonsstrasse bis zur Brücke
 über die Autobahn; diese Autobahn bis zum Schiffenensee; dann das
 Südufer dieses Sees bis zur Eisenbahnbrücke Grandfey; diese Brücke
-bis zum Nordufer des Sees; dieses Ufer bis zur Einmündung des
-Grabenholzbaches und dieser Bach bis zum Weiler Chastels; von da die
-Kantonsstrasse und dann der Weg über Vorder Bruch nach Uebewil bis
 16
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
+bis zum Nordufer des Sees; dieses Ufer bis zur Einmündung des
+Grabenholzbaches und dieser Bach bis zum Weiler Chastels; von da die
+Kantonsstrasse und dann der Weg über Vorder Bruch nach Uebewil bis
 zur Kantonsstrasse; diese Strasse über Bierhus, Tafers, Ameismühle,
 Tasberg und Römerswil bis Bürglen.
 – In diesem Wildschutzgebiet dürfen die Inhaber des Patentes E den
@@ -852,14 +846,13 @@ Weg und der Fussweg um das Rotmoos herum bis Herenschür.
 Grenzen: Von Ried die Kantonsstrasse bis zur Abzweigung der Strasse
 nach Bäriswil; dieser Strasse entlang bis Gassacher; von da in gerader
 Linie zur Hohi Zelg, dann der Weg nach Ried.
-18. Das Wildschutzgebiet Düdinger Moos
-
 17
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
+18. Das Wildschutzgebiet Düdinger Moos
 Grenzen: Die Strasse vom Weiler Ottisberg über Waldegg, die Brücke
 über die Autobahn, dann der Weg dem Chiemiwald entlang bis zur
 Strasse Räsch–Düdingen; diese Strasse bis zur Brücke über die
@@ -895,15 +888,16 @@ Kantonsgrenze an der südöstlichen Ecke des Berner Staatswaldes; von
 da die Kantonsstrasse bis zur Eisenbahnlinie Kerzers–Ins und diese bis
 zur Brücke über den Grossen Kanal.
 25. Das Wildschutzgebiet Perretengraben (Brand)
-Grenzen: Dieses Schutzgebiet wird durch Tafeln gekennzeichnet; dazu
-gehören die ca. 800 m lange Strecke der Eisenbahnlinie Murten–
-Kerzers, welche die südöstliche Grenze des Schutzgebietes bildet, und
+
 18
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
+Grenzen: Dieses Schutzgebiet wird durch Tafeln gekennzeichnet; dazu
+gehören die ca. 800 m lange Strecke der Eisenbahnlinie Murten–
+Kerzers, welche die südöstliche Grenze des Schutzgebietes bildet, und
 ebenso der Windschutzstreifen, der das Schutzgebiet gegen Südwesten
 abgrenzt.
 26. Das Wildschutzgebiet l’Ochère
@@ -937,16 +931,19 @@ den ersten Ferienhäusern bei Cheyres; dann senkrecht entlang einer
 geraden Linie bis zum Schilfbestand vor diesen Häusern; dann den
 Rand des Schilfbestandes (Landseite) entlang bis zum Seeufer vor dem
 Camping-Caravaning.
-– In diesem Reservat ist die Jagd auf Wildschweine gemäss der
-jährlichen Verordnung über die Planung der Jagd erlaubt.
-29. Das Wildschutzgebiet Grèves de La Corbière
 
 19
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
+–
+
 922.13
 
+In diesem Reservat ist die Jagd auf Wildschweine gemäss der
+jährlichen Verordnung über die Planung der Jagd erlaubt.
+
+29. Das Wildschutzgebiet Grèves de La Corbière
 Grenzen des westlichen Teils: Das Seeufer und der Rand des
 Schilfbestandes (Seeseite) vom Sicel-Kanal über den Strand von
 Estavayer-le-Lac bis zum Kanal in Saut-de-la-Pucelle; von da in
@@ -980,19 +977,19 @@ der Eisenbahnlinie Richtung Sugiez bis zum ersten Punkt 432, den
 Wanderweg bis Vor Moos, dem Waldrand entlang bis zum letzten
 Kanal vor Sugiez, diesen Kanal entlang durch den Wald bis zum
 Broyekanal.
-Art. 35
-
-Teilschutzgebiete (Art. 7, SGF 922.17)
-
-Die Teilschutzgebiete sind:
-34. Das Teilschutzgebiet Cousimbert
 
 20
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
+Art. 35
+
 922.13
 
+Teilschutzgebiete (Art. 7, SGF 922.17)
+
+Die Teilschutzgebiete sind:
+34. Das Teilschutzgebiet Cousimbert
 Grenzen: Von der Kreuzung der Craustrasse (Sur Martou, Pkt. 1118)
 die Forststrasse der Abteilung 9 bis zu ihrem Ende; von da eine gerade
 Linie bis zur Lienne (Pkt. 1077); vom Bauernhof Lienne eine gerade
@@ -1016,7 +1013,10 @@ Gipfel des Vanil-Noir; von da die Kantonsgrenze bis zur Tête-del’Herbette (Pk
 Bounavalettepass; von da der Kamm bis zum Tsermongipfel; dann eine
 gerade Linie bis zum Punkt 1822; von diesem Punkt der Kamm bis zur
 Tafel des Naturschutzgebietes oberhalb der Alphütte Coudré.
-– In diesem Teilschutzgebiet ist die Murmeltierjagd verboten.
+–
+
+In diesem Teilschutzgebiet ist die Murmeltierjagd verboten.
+
 37. Das Teilschutzgebiet Vallée de la Trême
 Grenzen: Vom Chalet Les Alpettes den Fussweg über das Kreuz von
 Les Alpettes zum Chalet bei Queue-des-Alpettes und zum Forsthaus
@@ -1028,18 +1028,16 @@ la Chia; dann den Fussweg über die Krete entlang bis zum Chalet
 Chalamala und über Les Maulatreys; von da den Weg und die
 Forststrasse entlang bis Gros-Plané und zum Chalet Le Villard; den
 Bach Mormotey entlang bis zur Furt bei La Raisse; dann die Strasse bis
-Rathvel entlang bis zum Skilift von Niremont und weiter den Skilift
-entlang bis zur Bergstation; dann den Weg über das NiremontGipfelkreuz bis zum Chalet Les Prévondes; von da über die Forststrasse
-zurück zum Chalet des Alpettes.
 21
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-–
-
-In diesem Teilschutzgebiet ist die Jagd auf Federwild verboten.
+Rathvel entlang bis zum Skilift von Niremont und weiter den Skilift
+entlang bis zur Bergstation; dann den Weg über das NiremontGipfelkreuz bis zum Chalet Les Prévondes; von da über die Forststrasse
+zurück zum Chalet des Alpettes.
+– In diesem Teilschutzgebiet ist die Jagd auf Federwild verboten.
 Vom 1. Dezember bis 31. August ist die Jagd verboten.
 Hundeproben sind verboten.
 38. Das Teilschutzgebiet Höllbach
@@ -1074,19 +1072,16 @@ Waldrand bis zur Eisenbahnlinie und diese bis oberhalb der ARA; von
 da der Waldrand bis zum Ruz-des-Vua und zur geteerten Strasse; diese
 Strasse bis zu den letzten Ferienhäusern westlich des Strandes in
 Estavayer-le-Lac; von da das Seeufer entlang bis zum Coppetbach bei
-Font; von da den Radfahrweg entlang bis zur SBB-Unterführung; dann
-die Bahnlinie (macht die Grenze) entlang bis zum Bahnübergang bei
-Vers-le-Moulin (Cheyres); dann die Strasse bis zur Kantonsstrasse.
-
 22
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-–
-
-In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
+Font; von da den Radfahrweg entlang bis zur SBB-Unterführung; dann
+die Bahnlinie (macht die Grenze) entlang bis zum Bahnübergang bei
+Vers-le-Moulin (Cheyres); dann die Strasse bis zur Kantonsstrasse.
+– In diesem Teilschutzgebiet ist ausschliesslich die Jagd auf
 Wildschweine gemäss der jährlichen Verordnung über die Planung
 der Jagd erlaubt.
 – Der Einsatz von Jagdhunden ist verboten; ausgenommen sind
@@ -1122,28 +1117,23 @@ der Jagd erlaubt.
 Schweisshunde für die Nachsuche von angeschossenem Wild.
 Ausserhalb der Jagdzeiten dürfen sich Fährtenhunde nicht im
 Teilschutzgebiet aufhalten. Hundeproben sind verboten.
-
 23
 
 Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
-Art. 36
-
 922.13
 
+Art. 36
 Topografische Karte
-
 1 Die in dieser Verordnung aufgezählten Schutzgebiete und Grenzen der
-
 Wildsektoren sind auf der topografischen Jagdkarte des Kantons Freiburg
 (die Jagdkarte) aufgeführt. Diese Karte wird vom Amt herausgegeben.
 2 Im Falle von Divergenzen ist der Text dieser Verordnung massgebend.
 3 Die Jagdkarte ist auf den Oberämtern und beim Amt erhältlich.
+
 Art. 37
 
 Wildtierkorridore
-
-1
 
 Die Wildtierkorridore sind Durchgangsflächen für Wildtiere und
 ermöglichen eine Verbindung zwischen den verschiedenen Lebensräumen.
@@ -1154,6 +1144,8 @@ verhältnismässige Ausgleichsmassnahmen in Übereinstimmung mit der
 Bundesgesetzgebung vorgeschlagen werden.
 3 Das Inventar der Wildtierkorridore wird vom Amt geführt und befindet
 sich in den Online-Karten des Kantons.
+1
+
 5. KAPITEL
 Fonds für das Wild
 1. Mittel
@@ -1167,11 +1159,8 @@ Verhütung von Wildschäden und die Entschädigung der Schadensfälle,
 b) von den bei Rechnungsabschluss zu leistenden Beträgen, und
 c) vom Vermögen des Fonds für das Wild.
 Art. 39
-
 Weitere Einlagen (Art. 40a JaG)
-
 1 Nebst den in Artikel 40a JaG vorgesehenen Einlagen wird der Fonds für
-
 das Wild durch folgende Mittel gespeist:
 a) Erlös aus dem Verkauf der vom Amt erlegten oder eingefangenen Tiere
 (Art. 27 Abs. 4);
@@ -1199,7 +1188,9 @@ vorsieht.
 2. Verwaltung und Aufsicht
 
 Art. 40
+
 Durch das Amt (Art. 41 JaG)
+
 Das Amt hat folgende Aufgaben:
 a) Es heisst vorbeugende Massnahmen, die zu Finanzhilfen Anlass geben
 können, gut oder empfiehlt sie und legt gegebenenfalls die
@@ -1271,16 +1262,19 @@ a) Im Allgemeinen
 Bst. a werden vom Amt gewährt, das über die Ergreifung von Massnahmen
 entscheidet. Der Staat und seine Anstalten erhalten keine Beiträge.
 2 Die Beiträge entsprechen:
+
 a) 30–50 % der Kosten für das Schutzmaterial;
 b) vom Amt festgelegten Pauschalen für die Errichtung und den Unterhalt
 von den in Artikel 25 Abs. 1 Bst. a erwähnten Zäunen unter Vorbehalt
 der im Fonds für das Wild verfügbaren Mittel.
 3 Es werden keine Beiträge gewährt:
+
 a) für Kulturen, wenn die angebauten Produkte vorwiegend für den
 Eigenverbrauch bestimmt sind;
 b) für Wälder, wenn es sich um Schutzwälder handelt. Der wirtschaftliche
 Schaden wird im Übrigen nicht berücksichtigt.
 4 Die Beiträge werden nur gewährt, wenn:
+
 a) die Massnahme vor ihrer Ausführung vom Amt bewilligt worden ist;
 
 27
@@ -1302,7 +1296,6 @@ Schadensverhütung knüpfen, um neue Schäden auf denselben Parzellen zu
 vermeiden.
 Art. 44
 b) In den Risikozonen (Art. 33 und 39 Abs. 1 Bst. b JaG)
-1
 Innerhalb der Risikozonen werden Kartoffelkulturen grundsätzlich
 systematisch eingezäunt. Das Amt führt die Massnahmen aus. Die
 entsprechenden Kosten, einschliesslich derjenigen für externe Mandate,
@@ -1312,13 +1305,21 @@ Wildschweinen fest; es kann jederzeit neue festlegen oder alte aufheben.
 3 Landwirte, die in Risikozonen Flächen bewirtschaften, werden darüber
 vom Amt insbesondere durch öffentlichen Anschlag in den betroffenen
 Gemeinden informiert.
+1
+
 4. Entschädigung von Wildschäden
 Art. 45
+
 Schätzung der Schäden (Art. 33 und 34 JaG)
+
 1 Wer um eine Entschädigung ersucht, muss nachweisen, dass der Schaden
+
 durch wildlebende Tiere verursacht wurde.
+
 2 Die Schäden werden mit einem Gutachten geschätzt.
-3 Das Amt bezeichnet die mit der Schätzung der Schäden beauftragten
+3 Das
+
+Amt bezeichnet die mit der Schätzung der Schäden beauftragten
 Expertinnen und Experten.
 Art. 46
 
@@ -1334,11 +1335,12 @@ Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 
 922.13
 
-2
-
 Die Schätzung der Schäden erfolgt gemäss den vom Schweizerischen
 Bauernverband festgelegten Grundsätzen und Ansätzen (letzte Ausgabe der
 Wegleitung für die Schätzung von Kulturschäden).
+
+2
+
 Art. 47
 
 Entschädigung (Art. 33, 34 und 39 JaG)
@@ -1346,7 +1348,7 @@ Entschädigung (Art. 33, 34 und 39 JaG)
 1 Die für den Schaden ausgerichtete Entschädigung entspricht grundsätzlich
 
 dem im Gutachten festgesetzten Betrag.
-2 Waldschäden können auch durch die Lieferung von jungen Bäumen
+Waldschäden können auch durch die Lieferung von jungen Bäumen
 behoben werden, sofern dies für die Verjüngung des betroffenen
 Waldbestandes unentbehrlich ist.
 3 Von Wildschweinen verursachte Schäden an Wiesen können auch an Ort
@@ -1356,11 +1358,15 @@ behoben werden.
 direkten Behebung des Schadens nach den Absätzen 2 und 3 Auflagen zur
 Schadensverhütung festsetzen, um neue Schäden auf denselben Parzellen
 zu vermeiden.
+2
+
 Art. 48
 
 Verweigerung oder Kürzung der Entschädigung (Art. 33 und 34
 JaG)
+
 1 Die Schäden werden nicht entschädigt, wenn:
+
 a) der Schaden pro Betrieb nicht mehr als 100 Franken pro Jahr beträgt;
 b) der Schaden nur Mehrarbeit bei der Ernte verursacht;
 c) es sich um Schäden an Kulturen in einer Entfernung von weniger als
@@ -1398,18 +1404,22 @@ eingehalten wurden;
 n) es sich um Schäden an Material, Maschinen oder Bauten handelt;
 o) der Schaden behoben wurde, ausser auf Alpweiden.
 2 Wenn die Umstände es rechtfertigen, kann die Entschädigung für die Fälle
+
 nach Absatz 1 Bst. d und e lediglich gekürzt werden.
+
 3 Im Übrigen gilt das Subventionsgesetz, namentlich für den Widerruf des
+
 Entscheids und die Rückforderung der Subvention.
+
 5. Ausbildung der Jägerinnen und Jäger und strukturierte
 Zusammenarbeit (Art. 39 Abs. 1 Bst. c JaG)
 Art. 49
 1 Unter Vorbehalt von Absatz 2 können die Kosten in Zusammenhang mit
-
 der Ausbildung der Jägerinnen und Jäger und mit Aktivitäten zur Förderung
 der strukturierten Zusammenarbeit vom Fonds für das Wild auf der
 Grundlage einer Leistungsvereinbarung ganz oder teilweise übernommen
 werden. insbesondere für:
+
 a) die Weiterbildung der Jägerinnen und Jäger;
 b) die regelmässigen Übungsschiessen;
 c) die Rehkitzrettung;
@@ -1433,10 +1443,14 @@ und Jäger wird in der Jagdverordnung geregelt.
 6. KAPITEL
 Information, Ausbildung und Forschung
 Art. 50
+
 Beiträge (Art. 35, 36 und 37 JaG)
-1 Der Staat kann den Gemeinden, den übrigen öffentlich-rechtlichen
+
+Der Staat kann den Gemeinden, den übrigen öffentlich-rechtlichen
 Körperschaften, den Organisationen des Privatrechts und Privaten Beiträge
 gewähren zur Unterstützung:
+1
+
 a) der Organisation von Ausbildungs- und Weiterbildungskursen;
 b) der Forschung über die wildlebenden Tiere und ihre Lebensräume.
 2 Die Hilfe kann in der Form von Beiträgen, der Bereitstellung von Personal
@@ -1476,7 +1490,9 @@ Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume – V
 7. KAPITEL
 Strafbestimmungen
 Art. 52
+
 Übertretungen (Art. 54 JaG)
+
 Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG
 gelten die Widerhandlungen gegen folgende Bestimmungen: Artikel 7–12,
 16–18, 22, 24, 28 und 30–35.
@@ -1504,7 +1520,9 @@ Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie
 folgt geändert:
 …
 Art. 57
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
 32
