@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/121145/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/121150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -16,30 +16,24 @@ format: "pdf"
 Ordonnance
 concernant le système d'information sur les données relatives aux
 immeubles (Ordonnance GRUDIS)
-du 18.12.2002 (état au 01.01.2016)
+du 18.12.2002 (état au 01.07.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 27 à 30 de l’ordonnance du Conseil fédéral du 23 septembre
 2011 sur le registre foncier (ORF)1), les articles 25, 34 et 36 de l'ordonnance du
-Conseil fédéral du 18 novembre 1992 sur la mensuration officielle (OMO) 2),
-l'article 46, alinéa 2, lettre c de la loi du 15 janvier 1996 sur la mensuration
-officielle (LMO)3), et les articles 155 et 215 de la loi du 21 mai 2000 sur les
-impôts (LI)4),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques, de la Direction des finances et de la Direction des
-travaux publics, des transports et de l'énergie, *
+Conseil fédéral du 18 novembre 1992 sur la mensuration officielle (OMO) 2), l'article 46, alinéa 2, lettre c de la loi du 15 janvier 1996 sur la mensuration officielle (LMO)3), et les articles 155 et 215 de la loi du 21 mai 2000 sur les impôts
+(LI)4),
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, de la Direction des finances et de la Direction des travaux publics, des transports et de l'énergie, *
 arrête:
 
 1 Dispositions générales
 Art. 1
 Objet
 1
-Le canton exploite un système d'information sur les données relatives aux
-immeubles (GRUDIS).
+Le canton exploite un système d'information sur les données relatives aux immeubles (GRUDIS).
 2
 
-La présente ordonnance réglemente la communication de données de
-GRUDIS. *
+La présente ordonnance réglemente la communication de données de GRUDIS. *
 Art. 2
 But
 1
@@ -93,8 +87,7 @@ Les maîtres des autres géodonnées sont les communes ou la Direction des
 travaux publics, des transports et de l'énergie. *
 3
 
-Le maître des données du registre foncier est la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques.
+Le maître des données du registre foncier est la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
 Art. 5
 Responsabilité
 1
@@ -139,9 +132,8 @@ RSB 152.04
 Art. 11
 Accès aux données
 1
-Les autorités n'ont accès qu'aux données qui leur sont nécessaires pour
-accomplir leurs tâches légales. L'étendue des droits d'accès est déterminée
-par les bases légales applicables dans chaque cas.
+Les autorités n'ont accès qu'aux données qui leur sont nécessaires pour accomplir leurs tâches légales. L'étendue des droits d'accès est déterminée par
+les bases légales applicables dans chaque cas.
 Art. 11a * Banques et institutions assimilées *
 1
 Les banques soumises au droit suisse de la protection des données qui ont
@@ -149,22 +141,17 @@ obtenu une autorisation au sens de l’article 3, alinéa 1 de la loi fédérale
 novembre 1934 sur les banques et les caisses d’épargne (loi sur les banques,
 LB)1) peuvent accéder en ligne à GRUDIS pour traiter les demandes et les
 contrats de crédit concernant des prêts garantis par un gage immobilier. Le
-droit d’accès s’étend par analogie aux données qui figurent sur un extrait du
-registre foncier au sens des articles 31 et 32 ORF. *
+droit d’accès s’étend par analogie aux données qui figurent sur un extrait du registre foncier au sens des articles 31 et 32 ORF. *
 2
 
 Les caisses de pension et les assurances sont assimilées aux banques. *
 
 Art. 11b * Recherche et développement
 1
-Sur requête motivée, les universités, les hautes écoles spécialisées et les
-institutions de formation comparables peuvent se voir accorder un droit d’accès
-à GRUDIS à des fins de recherche scientifique. La requête doit contenir les
-principales indications relatives au projet de recherche, son étendue
-géographique et son calendrier. Elle doit indiquer en outre, motifs à l’appui,
-quelles sont les données au sens de l’annexe 1 de la présente ordonnance
-auxquelles un accès est nécessaire. L’article 15 de la loi cantonale du 19
-février 1986 sur la protection des données (LCPD)2) est réservé.
+Sur requête motivée, les universités, les hautes écoles spécialisées et les institutions de formation comparables peuvent se voir accorder un droit d’accès à
+GRUDIS à des fins de recherche scientifique. La requête doit contenir les principales indications relatives au projet de recherche, son étendue géographique
+et son calendrier. Elle doit indiquer en outre, motifs à l’appui, quelles sont les
+données au sens de l’annexe 1 de la présente ordonnance auxquelles un accès est nécessaire. L’article 15 de la loi cantonale du 19 février 1986 sur la protection des données (LCPD)2) est réservé.
 2
 
 Un droit d’accès à GRUDIS peut être accordé sur requête à des autorités
@@ -194,8 +181,7 @@ b*
 
 4
 
-la mise en place et l’exploitation d’un système d’information
-géographique,
+la mise en place et l’exploitation d’un système d’information géographique,
 c * la tenue du registre foncier et sa surveillance,
 d * le premier relevé, le renouvellement, la mise à jour et l’entretien de la
 mensuration officielle, et la surveillance en la matière,
@@ -204,29 +190,24 @@ f * l’aménagement aux plans cantonal, régional et local,
 g * la projection, la construction, l’exploitation et la surveillance d’installations
 destinées au trafic privé et aux transports publics, ainsi que d’installations
 d’approvisionnement, de traitement et de protection,
-h * l’octroi de contributions et de prêts dans l’agriculture et pour des
-prestations écologiques,
+h * l’octroi de contributions et de prêts dans l’agriculture et pour des prestations écologiques,
 i * l’accomplissement de tâches relevant du droit de la construction, du droit
 de l’environnement et de la protection de la nature,
 k * l’accomplissement de tâches de police au sens de l’article 1, alinéa 1,
 lettres a à e et alinéa 2 de la loi du 8 juin 1997 sur la police (LPol) 1),
 l * l’accomplissement de tâches au sens de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite (LP) 2) et de l’ordonnance du
-Tribunal fédéral du 23 avril 1920 sur la réalisation forcée des immeubles
+sur la poursuite pour dettes et la faillite (LP) 2) et de l’ordonnance du Tribunal fédéral du 23 avril 1920 sur la réalisation forcée des immeubles
 (ORFI)3),
 m * l’appréciation de demandes en rapport avec la loi fédérale du 4 octobre
 1991 sur le droit foncier rural (LDFR)4),
 n * la justice administrative, la justice civile et la justice pénale,
 o * la tenue du registre du commerce et sa surveillance,
 p * la promotion économique,
-q * la gestion des immeubles du patrimoine financier et du patrimoine
-administratif,
+q * la gestion des immeubles du patrimoine financier et du patrimoine administratif,
 r * l’accomplissement des tâches en rapport avec la protection du patrimoine,
 l’archéologie et la protection des biens culturels,
-s * l’octroi de prêts garantis par un gage immobilier et de versements
-anticipés au sens de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP) 5) par des
-institutions de prévoyance de droit public bernois,
+s * l’octroi de prêts garantis par un gage immobilier et de versements anticipés au sens de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) 5) par des institutions de
+prévoyance de droit public bernois,
 
 1)
 2)
@@ -246,8 +227,7 @@ RS 831.40
 
 t*
 
-la fixation et le versement de prestations au sens de la loi du 27
-novembre 2008 portant introduction de la loi fédérale sur les prestations
+la fixation et le versement de prestations au sens de la loi du 27 novembre 2008 portant introduction de la loi fédérale sur les prestations
 complémentaires à l’AVS et à l’AI (LiLPC)2),
 u * la réception d’actes concernant des immeubles bernois par des notaires
 inscrits au registre des notaires du canton de Berne,
@@ -257,12 +237,9 @@ suisse (CCS)3), à la loi du 1er février 2012 sur la protection de l’enfant e
 de l’adulte (LPEA)4) et à l’ordonnance du Conseil fédéral du 4 juillet 2012
 sur la gestion du patrimoine dans le cadre d’une curatelle ou d’une tutelle
 (OGPCT)5),
-w * l’accomplissement du mandat d’examen et de conseil du Contrôle des
-finances défini aux articles 15 à 17 de la loi cantonale du 1 er décembre
+w * l’accomplissement du mandat d’examen et de conseil du Contrôle des finances défini aux articles 15 à 17 de la loi cantonale du 1 er décembre
 1999 sur le Contrôle des finances (LCCF)6).
-x * l’exécution de la loi fédérale du 4 octobre 1974 encourageant la
-construction et l’accession à la propriété de logements (LCAP) 7) et de la
-loi du 7 février 1978 concernant l’amélioration de l’offre de logements 8).
+x * l’exécution de la loi fédérale du 4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP) 7) et de la loi du 7 février 1978 concernant l’amélioration de l’offre de logements8).
 2
 Les autorités du canton et des communes dont l’activité n’est pas mentionnée
 à l’alinéa 1 peuvent demander l’attribution du profil d’utilisateur 11 (annexe 1). *
@@ -270,12 +247,10 @@ Art. 13
 Profils des utilisateurs
 1
 Les profils définissent les différents droits d'accès. Ils figurent aux annexes 1
-(profils des utilisateurs) et 2 (attribution des profils) de la présente
-ordonnance. *
+(profils des utilisateurs) et 2 (attribution des profils) de la présente ordonnance. *
 2
 
-Un sous-profil restreignant les droits d’accès par rapport au profil défini à
-l’annexe 1 peut être établi sur proposition d’une unité administrative à partir du
+Un sous-profil restreignant les droits d’accès par rapport au profil défini à l’annexe 1 peut être établi sur proposition d’une unité administrative à partir du
 profil qui lui a été attribué à l’annexe 2. *
 3
 
@@ -314,20 +289,16 @@ en règle générale sur les données du territoire communal. Ils peuvent être
 2
 
 Les avis de mutation sont mis à la disposition des communes bernoises dans
-GRUDIS. Les communes qui ne sont pas des utilisatrices de GRUDIS
-conformément à l’annexe 2 bénéficient gratuitement d’un droit d’accès restreint
-(profil d’utilisateur 18) leur permettant d’interroger les avis de mutation. Le droit
-d’accès est limité aux données du territoire communal.
+GRUDIS. Les communes qui ne sont pas des utilisatrices de GRUDIS conformément à l’annexe 2 bénéficient gratuitement d’un droit d’accès restreint (profil
+d’utilisateur 18) leur permettant d’interroger les avis de mutation. Le droit d’accès est limité aux données du territoire communal.
 Art. 14
 
 Octroi et administration des droits d’accès des collaborateurs et
 collaboratrices *
 1
-Les autorités au sens de l’article 2, alinéa 2 ainsi que les tiers au sens des
-articles 11a et 11b demandent l’accès à GRUDIS pour leurs collaborateurs et
-collaboratrices à l’Office de gestion et de surveillance, ou à l’Office de
-l’information géographique. La demande doit porter la signature de l’autorité
-requérante ou du tiers, ainsi que du collaborateur ou de la collaboratrice. *
+Les autorités au sens de l’article 2, alinéa 2 ainsi que les tiers au sens des articles 11a et 11b demandent l’accès à GRUDIS pour leurs collaborateurs et collaboratrices à l’Office de gestion et de surveillance, ou à l’Office de l’information
+géographique. La demande doit porter la signature de l’autorité requérante ou
+du tiers, ainsi que du collaborateur ou de la collaboratrice. *
 2
 
 L’office compétent au sens de l’alinéa 1 examine la demande et attribue le
@@ -352,9 +323,7 @@ Art. 15
 Décision
 1
 Si des autorités au sens de l’article 2, alinéa 2, lettres b à d ou des tiers au
-sens des articles 11a et 11b déposent pour la première fois une demande
-d’octroi de droit d’accès pour leurs collaborateurs et collaboratrices, l’Office de
-gestion et de surveillance rend une décision. *
+sens des articles 11a et 11b déposent pour la première fois une demande d’octroi de droit d’accès pour leurs collaborateurs et collaboratrices, l’Office de gestion et de surveillance rend une décision. *
 
 7
 
@@ -364,11 +333,8 @@ gestion et de surveillance rend une décision. *
 
 La décision mentionne au moins la base légale applicable, l’utilisation qui
 sera faite des données, les profils d’utilisateur attribués aux collaborateurs et
-collaboratrices de l’autorité requérante ainsi que l’émolument au sens de
-l’article 18. Elle fait en outre référence aux devoirs ayant trait à l’organisation et
-aux conséquences d’une utilisation abusive des données. Pour le reste, la
-procédure et la protection juridique sont régies par la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives (LPJA)1). *
+collaboratrices de l’autorité requérante ainsi que l’émolument au sens de l’article 18. Elle fait en outre référence aux devoirs ayant trait à l’organisation et
+aux conséquences d’une utilisation abusive des données. Pour le reste, la procédure et la protection juridique sont régies par la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1). *
 3
 
 …*
@@ -380,9 +346,8 @@ procédure et la juridiction administratives (LPJA)1). *
 Art. 15a * Renonciation aux droits d’accès
 1
 Les autorités requérantes ou les tiers au sens de l’article 14, alinéa 1 peuvent
-renoncer en tout temps aux droits d’accès qui leur sont attribués. La
-renonciation doit être annoncée par écrit pour la fin d’un mois, moyennant un
-préavis de trois mois, à l’Office de gestion et de surveillance.
+renoncer en tout temps aux droits d’accès qui leur sont attribués. La renoncia tion doit être annoncée par écrit pour la fin d’un mois, moyennant un préavis de
+trois mois, à l’Office de gestion et de surveillance.
 Art. 16
 Enregistrement des accès
 1
@@ -399,10 +364,8 @@ les dispositions de la législation cantonale sur la protection des données. *
 4 Sécurité des données
 Art. 17
 1
-En l'absence de prescriptions ou de directives cantonales détaillées sur la
-sécurité des données, les prescriptions et les directives concernant la sécurité
-des systèmes et des applications informatiques de la Confédération sont
-applicables par analogie.
+En l'absence de prescriptions ou de directives cantonales détaillées sur la sécurité des données, les prescriptions et les directives concernant la sécurité
+des systèmes et des applications informatiques de la Confédération sont applicables par analogie.
 
 1)
 
@@ -415,8 +378,7 @@ RSB 155.21
 5 Emoluments
 Art. 18
 1
-Sauf disposition contraire de la législation, un émolument est perçu pour
-l'accès à GRUDIS en application de l'ordonnance du 22 février 1995 fixant les
+Sauf disposition contraire de la législation, un émolument est perçu pour l'accès à GRUDIS en application de l'ordonnance du 22 février 1995 fixant les
 émoluments de l'administration cantonale (ordonnance sur les émoluments,
 OEmo)2).
 
@@ -428,12 +390,8 @@ La présente ordonnance entre en vigueur le 1er mars 2003.
 T1 Disposition transitoire de la modification du 20.06.2007 *
 Art. T1-1 *
 1
-L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est
-calculé en application de la présente modification à condition que cela soit plus
-favorable pour la commune. Dans le cas contraire, l'émolument de 2007 est
-déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait
-été accordé à la commune avant l'entrée en vigueur de la présente
-modification.
+L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est calculé en application de la présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire, l'émolument de 2007 est déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
+accordé à la commune avant l'entrée en vigueur de la présente modification.
 
 Berne, le 18 décembre 2002
 
@@ -495,8 +453,7 @@ Décision
 20.06.2007
 20.06.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.2003
 01.01.2005
 01.01.2005
@@ -719,8 +676,7 @@ Décision
 27.10.2010
 
 10
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.2007
 01.09.2007
 01.09.2007
@@ -944,10 +900,10 @@ Décision
 21.10.2015
 11.11.2015
 11.11.2015
+24.05.2017
 
 215.321.5
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2012
 01.04.2012
 01.04.2012
@@ -983,6 +939,7 @@ vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
 
 Elément
 
@@ -1025,6 +982,7 @@ Art. 14 al. 5
 Annexe 2
 Art. 4 al. 2
 Annexe 1
+Annexe 2
 
 modifié
 modifié
@@ -1060,6 +1018,7 @@ modifié
 modifié
 Contenu modifié
 modifié
+Contenu modifié
 Contenu modifié
 
 12-22 | 12-25
@@ -1097,6 +1056,7 @@ Contenu modifié
 15-82
 15-95
 15-95
+17-026
 
 215.321.5
 
@@ -1191,8 +1151,7 @@ Art. 12 al. 1, p
 20.06.2007
 27.10.2004
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.03.2003
 01.04.2012
 01.01.2005
@@ -1421,8 +1380,7 @@ Art. 14 al. 5
 21.10.2015
 20.06.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.2007
 01.01.2005
 01.09.2007
@@ -1605,6 +1563,7 @@ Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
+Annexe 2
 
 21.10.2015
 27.10.2004
@@ -1641,9 +1600,9 @@ Annexe 2
 04.09.2013
 23.10.2013
 21.10.2015
+24.05.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2016
 01.01.2005
 01.01.2010
@@ -1679,6 +1638,7 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2016
+01.07.2017
 
 Modification
 
@@ -1706,6 +1666,7 @@ introduit
 modifié
 introduit
 introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -1755,6 +1716,7 @@ Contenu modifié
 13-72
 13-85 | 14-13
 15-82
+17-026
 
 1
 
@@ -2128,7 +2090,7 @@ X X
 215.321.5-A2
 
 Annexe 2 à l'article 13
-(état au 01.01.2016)
+(état au 01.07.2017)
 
 Attribution des profils des utilisateurs
 1.
@@ -2379,6 +2341,7 @@ caisses de pension et assurances
 Communes au sens de l'article 2 LCo 1
 Communes municipales
 Communes municipales, administrations
+X
 X
 des constructions
 Communes municipales, intendances
