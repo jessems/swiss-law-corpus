@@ -5,323 +5,167 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/812"
 title: "Ordinanza sull'organizzazione del Consiglio federale del 29 novembre 2013 (OOrg-CF)"
 short: "OOrg-CF"
 lang: "it"
-version: "2014-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20140121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-812-20140121-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/812/20170701/it/xml/fedlex-data-admin-ch-eli-cc-2013-812-20170701-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’organizzazione del Consiglio federale
-
 172.111
+
+Ordinanza<br>sull’organizzazione del Consiglio federale
 
 (OOrg-CF)
-del 29 novembre 2013 (Stato 21 gennaio 2014)
+
+del 29 novembre 2013 (Stato 1° luglio 2017)
 
 Il Consiglio federale svizzero,
-visto l’articolo 24 della legge del 21 marzo 19971 sull’organizzazione del Governo e
-dell’Amministrazione (LOGA),
+
+visto l’articolo 24 della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA),
+
 ordina:
 
-Sezione 1: Collegio governativo
-Art. 1
+# Sezione 1: Collegio governativo
 
-Ordine di precedenza dei membri del Consiglio federale
+###### Art. 1 Ordine di precedenza dei membri del Consiglio federale
 
-1 L’ordine di precedenza dei membri del Consiglio federale è determinato dal mo-
+<sup>1</sup> L’ordine di precedenza dei membri del Consiglio federale è determinato dal momento della loro prima elezione.
 
-mento della loro prima elezione.
-2 Esso vale in particolare per la direzione del Collegio in caso di assenza del presi-
+<sup>2</sup> Esso vale in particolare per la direzione del Collegio in caso di assenza del presidente della Confederazione e del vicepresidente e per il turno di parola in Consiglio federale.[^2]
 
-dente della Confederazione e del vicepresidente e per il turno di parola in Consiglio
-federale.2
-Art. 2
+###### Art. 2 Ripartizione e preparazione dell’assunzione dei dipartimenti (art. 35 LOGA)
 
-Ripartizione e preparazione dell’assunzione dei dipartimenti
-(art. 35 LOGA)
+<sup>1</sup> Dopo il rinnovo integrale del Consiglio federale o l’elezione di un nuovo membro, il Consiglio federale nella sua nuova composizione ripartisce i dipartimenti.
 
-1 Dopo il rinnovo integrale del Consiglio federale o l’elezione di un nuovo membro,
+<sup>2</sup> Durante la prima seduta ordinaria nella sua nuova composizione, il Consiglio federale conferma formalmente la ripartizione dei dipartimenti e designa le supplenze.
 
-il Consiglio federale nella sua nuova composizione ripartisce i dipartimenti.
-2 Durante la prima seduta ordinaria nella sua nuova composizione, il Consiglio
+<sup>3</sup> Dopo la ripartizione, i dipartimenti interessati preparano la trasmissione degli affari in collaborazione con il nuovo capodipartimento.
 
-federale conferma formalmente la ripartizione dei dipartimenti e designa le supplenze.
-3 Dopo la ripartizione, i dipartimenti interessati preparano la trasmissione degli affari
-in collaborazione con il nuovo capodipartimento.
+###### Art. 3 Partecipazione alle deliberazioni del Consiglio federale (art. 18 LOGA)
 
-Art. 3
+<sup>1</sup> Se impossibilitati a partecipare alle deliberazioni del Collegio, i membri del Consiglio federale ne informano tempestivamente il cancelliere della Confederazione.
 
-Partecipazione alle deliberazioni del Consiglio federale
-(art. 18 LOGA)
+<sup>2</sup> Se non può partecipare alle deliberazioni, il cancelliere della Confederazione è rappresentato da un vicecancelliere.
 
-1 Se impossibilitati a partecipare alle deliberazioni del Collegio, i membri del Consi-
+###### Art. 4 Obbligo di ricusazione (art. 20 LOGA)
 
-glio federale ne informano tempestivamente il cancelliere della Confederazione.
-2 Se non può partecipare alle deliberazioni, il cancelliere della Confederazione è
+<sup>1</sup> Il presidente della Confederazione constata la ricusazione del membro interessato, del cancelliere della Confederazione o di un vicecancelliere. Se il presidente della Confederazione stesso è interessato da un motivo di ricusazione, spetta al vicepresidente constatare la ricusazione.
 
-rappresentato da un vicecancelliere.
+<sup>2</sup> Se la ricusazione è controversa, il Consiglio federale decide in assenza della persona interessata.
 
-RU 2013 4561
-1
-RS 172.010
-2
-Correzione del 21 gen. 2014 (RU 2014 241).
+<sup>3</sup> Le persone che hanno l’obbligo di ricusarsi non possono partecipare né alla preparazione della decisione né alla procedura di corapporto. Di norma la competenza per l’affare è affidata al supplente.
 
-1
+<sup>4</sup> Le persone che hanno l’obbligo di ricusarsi non possono essere presenti alle deliberazioni e non possono partecipare alla procedura decisionale.
 
-172.111
-Art. 4
+###### Art. 5 Messa a verbale delle sedute (art. 13 cpv. 3 e 32 lett. c LOGA)
 
-Consiglio federale e Amministrazione federale
+<sup>1</sup>
 
-Obbligo di ricusazione
-(art. 20 LOGA)
+Il verbale di una seduta del Consiglio federale si compone:
 
-1 Il presidente della Confederazione constata la ricusazione del membro interessato,
+- a. del verbale allargato delle decisioni;
+- b. degli allegati.
 
-del cancelliere della Confederazione o di un vicecancelliere. Se il presidente della
-Confederazione stesso è interessato da un motivo di ricusazione, spetta al vicepresidente constatare la ricusazione.
-2 Se la ricusazione è controversa, il Consiglio federale decide in assenza della persona interessata.
-3 Le persone che hanno l’obbligo di ricusarsi non possono partecipare né alla pre-
+<sup>2</sup>
 
-parazione della decisione né alla procedura di corapporto. Di norma la competenza
-per l’affare è affidata al supplente.
-4 Le persone che hanno l’obbligo di ricusarsi non possono essere presenti alle deli-
+Nel verbale allargato delle decisioni è sempre documentato per scritto il contenuto essenziale delle deliberazioni. Esso contiene in particolare informazioni sui seguenti oggetti in deliberazione:
 
-berazioni e non possono partecipare alla procedura decisionale.
-Art. 5
+- a. affari discussi o evasi singolarmente;
+- b. affari confidenziali;
+- c. affari trattati globalmente e approvati;
+- d. dibattiti;
+- e. rapporti delle delegazioni;
+- f. rapporti sulla politica estera;
+- g. rapporti dei dipartimenti;
+- h. inchieste.
 
-Messa a verbale delle sedute
-(art. 13 cpv. 3 e 32 lett. c LOGA)
+<sup>3</sup> Il verbale allargato delle decisioni è sottoposto per approvazione al Consiglio federale nel corso della seduta successiva.
 
-1 Il verbale di una seduta del Consiglio federale si compone:
+<sup>4</sup>
 
-a.
+Gli allegati comprendono:
 
-del verbale allargato delle decisioni;
+- a. i dispositivi delle decisioni del Consiglio federale adottate nella seduta considerata;
+- b. i verbali delle decisioni relative a tutte le liste degli affari del Consiglio federale;
+- c. l’elenco delle decisioni prese con procedura semplificata dall’ultima seduta ordinaria;
+- d. l’elenco delle decisioni presidenziali dall’ultima seduta ordinaria;
+- e. l’elenco delle note informative;
+- f. la versione approvata del verbale allargato delle decisioni della seduta precedente.
 
-b.
+<sup>5</sup> Il Consiglio federale può ordinare misure supplementari per la messa a verbale delle deliberazioni.[^3]
 
-degli allegati.
+###### Art. 6 Relazioni con l’estero
 
-2 Nel verbale allargato delle decisioni è sempre documentato per scritto il contenuto
+<sup>1</sup> Il Consiglio federale stabilisce regolarmente le priorità dei contatti con l’estero che rivestono un grande interesse nazionale.
 
-essenziale delle deliberazioni. Esso contiene in particolare informazioni sui seguenti
-oggetti in deliberazione:
-a.
+<sup>2</sup> I membri del Consiglio federale e il cancelliere della Confederazione comunicano tempestivamente al Dipartimento federale degli affari esteri (DFAE) le visite ufficiali all’estero pianificate e i ricevimenti ufficiali di ospiti stranieri previsti.
 
-affari discussi o evasi singolarmente;
+<sup>3</sup> Il Consiglio federale prende atto periodicamente di un elenco dei contatti intrattenuti con l’estero dal Consiglio federale, dai suoi membri e dal cancelliere della Confederazione.
 
-b.
+###### Art. 7 Documenti
 
-affari confidenziali;
+<sup>1</sup> I documenti redatti in nome del Consiglio federale sono firmati dal presidente della Confederazione e dal cancelliere della Confederazione.
 
-c.
+<sup>2</sup> Su mandato del Consiglio federale il cancelliere della Confederazione firma documenti designati dal Consiglio federale.
 
-affari trattati globalmente e approvati;
+###### Art. 8 Accettazione di omaggi
 
-d.
+<sup>1</sup> Nell’ambito della loro funzione di magistrati, ai membri del Consiglio federale e al cancelliere della Confederazione è proibito sollecitare, accettare o farsi promettere omaggi o altri vantaggi per sé o per terzi.
 
-dibattiti;
+<sup>2</sup> L’accettazione di vantaggi esigui conformi agli usi sociali non è considerata accettazione di omaggi ai sensi del capoverso 1.
 
-e.
+<sup>3</sup> Se, per motivi di cortesia e nell’interesse generale della Confederazione, i membri del Consiglio federale o il cancelliere della Confederazione non possono rifiutare un omaggio, esso è accettato quale omaggio a favore della Confederazione.
 
-rapporti delle delegazioni;
+<sup>4</sup> Il Consiglio federale decide in merito all’utilizzazione degli omaggi di cui al capoverso 3.
 
-f.
+# Sezione 2: Presidenza
 
-rapporti sulla politica estera;
+###### Art. 9 Compiti direttivi (art. 25 LOGA)
 
-g.
+Il presidente della Confederazione rappresenta il Consiglio federale nell’ambito delle deliberazioni parlamentari riguardanti:
 
-rapporti dei dipartimenti;
+- a. il programma di legislatura;
+- b. gli obiettivi annuali del Consiglio federale;
+- c. la presentazione del rapporto di gestione annuo sui temi che concernono il Consiglio federale quale Collegio.
 
-h.
+###### Art. 10 Attribuzione di mandati
 
-inchieste.
+<sup>1</sup> Il Consiglio federale può demandare al presidente della Confederazione la trattazione totale o parziale di affari importanti che rientrano nel settore di competenza di un altro membro del Consiglio federale o del cancelliere della Confederazione.
 
-3 Il verbale allargato delle decisioni è sottoposto per approvazione al Consiglio
+<sup>2</sup>
 
-federale nel corso della seduta successiva.
-4 Gli allegati comprendono:
+In un caso del genere, il Consiglio federale stabilisce in particolare:
 
-2
+- a. la durata del mandato, che non può eccedere il periodo di carica del presidente della Confederazione;
+- b. la ripartizione delle responsabilità fra il dipartimento competente e il dipartimento del presidente della Confederazione;
+- c. l’assegnazione di esperti;
+- d. la reciproca informazione dei dipartimenti interessati e l’informazione del Consiglio federale.
 
-a.
+###### Art. 11 Competenza per affari importanti in situazioni straordinarie
 
-i dispositivi delle decisioni del Consiglio federale adottate nella seduta considerata;
+Se in una situazione straordinaria la competenza per un affare importante è affidata al presidente della Confederazione nella sua funzione di capo di dipartimento, il Consiglio federale può decidere se:
 
-b.
+- a. il vicepresidente del Consiglio federale deve dirigere le deliberazioni del Consiglio federale riguardanti l’affare; o
+- b. il presidente della Confederazione deve affidare l’affare alla competenza di un altro membro del Consiglio federale.
 
-i verbali delle decisioni relative a tutte le liste degli affari del Consiglio
-federale;
+# Sezione 3: Disposizioni finali
 
-c.
-
-l’elenco delle decisioni prese con procedura semplificata dall’ultima seduta
-ordinaria;
-
-Organizzazione del Consiglio federale. O
-
-172.111
-
-d.
-
-l’elenco delle decisioni presidenziali dall’ultima seduta ordinaria;
-
-e.
-
-l’elenco delle note informative;
-
-f.
-
-la versione approvata del verbale allargato delle decisioni della seduta precedente.
-
-Art. 6
-
-Relazioni con l’estero
-
-1 Il Consiglio federale stabilisce regolarmente le priorità dei contatti con l’estero che
-
-rivestono un grande interesse nazionale.
-2 I membri del Consiglio federale e il cancelliere della Confederazione comunicano
-
-tempestivamente al Dipartimento federale degli affari esteri (DFAE) le visite ufficiali all’estero pianificate e i ricevimenti ufficiali di ospiti stranieri previsti.
-3 Il Consiglio federale prende atto periodicamente di un elenco dei contatti intratte-
-
-nuti con l’estero dal Consiglio federale, dai suoi membri e dal cancelliere della
-Confederazione.
-Art. 7
-
-Documenti
-
-1 I documenti redatti in nome del Consiglio federale sono firmati dal presidente della
-
-Confederazione e dal cancelliere della Confederazione.
-2 Su mandato del Consiglio federale il cancelliere della Confederazione firma docu-
-
-menti designati dal Consiglio federale.
-Art. 8
-
-Accettazione di omaggi
-
-1 Nell’ambito della loro funzione di magistrati, ai membri del Consiglio federale e al
-
-cancelliere della Confederazione è proibito sollecitare, accettare o farsi promettere
-omaggi o altri vantaggi per sé o per terzi.
-2 L’accettazione di vantaggi esigui conformi agli usi sociali non è considerata accet-
-
-tazione di omaggi ai sensi del capoverso 1.
-3 Se, per motivi di cortesia e nell’interesse generale della Confederazione, i membri
-
-del Consiglio federale o il cancelliere della Confederazione non possono rifiutare un
-omaggio, esso è accettato quale omaggio a favore della Confederazione.
-4 Il Consiglio federale decide in merito all’utilizzazione degli omaggi di cui al
-
-capoverso 3.
-
-Sezione 2: Presidenza
-Art. 9
-
-Compiti direttivi
-(art. 25 LOGA)
-
-Il presidente della Confederazione rappresenta il Consiglio federale nell’ambito
-delle deliberazioni parlamentari riguardanti:
-a.
-
-il programma di legislatura;
-3
-
-172.111
-
-Consiglio federale e Amministrazione federale
-
-b.
-
-gli obiettivi annuali del Consiglio federale;
-
-c.
-
-la presentazione del rapporto di gestione annuo sui temi che concernono il
-Consiglio federale quale Collegio.
-
-Art. 10
-
-Attribuzione di mandati
-
-1 Il Consiglio federale può demandare al presidente della Confederazione la tratta-
-
-zione totale o parziale di affari importanti che rientrano nel settore di competenza di
-un altro membro del Consiglio federale o del cancelliere della Confederazione.
-2 In un caso del genere, il Consiglio federale stabilisce in particolare:
-
-a.
-
-la durata del mandato, che non può eccedere il periodo di carica del presidente della Confederazione;
-
-b.
-
-la ripartizione delle responsabilità fra il dipartimento competente e il dipartimento del presidente della Confederazione;
-
-c.
-
-l’assegnazione di esperti;
-
-d.
-
-la reciproca informazione dei dipartimenti interessati e l’informazione del
-Consiglio federale.
-
-Art. 11
-
-Competenza per affari importanti in situazioni straordinarie
-
-Se in una situazione straordinaria la competenza per un affare importante è affidata
-al presidente della Confederazione nella sua funzione di capo di dipartimento, il
-Consiglio federale può decidere se:
-a.
-
-il vicepresidente del Consiglio federale deve dirigere le deliberazioni del
-Consiglio federale riguardanti l’affare; o
-
-b.
-
-il presidente della Confederazione deve affidare l’affare alla competenza di
-un altro membro del Consiglio federale.
-
-Sezione 3: Disposizioni finali
-Art. 12
-
-Modifica di altri atti normativi
+###### Art. 12 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato.
-Art. 13
 
-Entrata in vigore
+###### Art. 13 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-4
-
-Organizzazione del Consiglio federale. O
-
-172.111
 Allegato
+
 (art. 12)
 
-Modifica di altri atti normativi
-Le ordinanze qui appresso sono modificate come segue:
-…3
+# Modifica di altri atti normativi
 
-3
+…[^4]
 
-Le mod. possono essere consultate alla RU 2013 4561.
-
-5
-
-172.111
-
-6
-
-Consiglio federale e Amministrazione federale
+[^1]: RS 172.010
+[^2]: Correzione del 21 gen. 2014 (RU 2014 241).
+[^3]: Introdotto dal n. I dell’O del 17 mag. 2017, in vigore dal 1° lug. 2017 (RU 2017 3277).
+[^4]: Le mod. possono essere consultate alla RU 2013 4561.
