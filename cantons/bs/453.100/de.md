@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "453.100"
 title: "Verordnung über die Einführung des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/453.100/versions/2255/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/453.100/versions/4202/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4688"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Einführung des Bundesgesetzes über die Harmonisierung der
 
 (Registerharmonisierungsverordnung, EV RHG)
 
-Vom 23. Dezember 2008 (Stand 1. Januar 2009)
+Vom 23. Dezember 2008 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -56,61 +56,17 @@ beschliesst:
 
 # V. Einwohnerregister
 
-###### § 5 1. Meldepflicht bei Zuzug und Umzug
+###### § 5 \* …
 
-<sup>1</sup> Die zu- und umziehende Person hat die Daten nach Art. 6 des Registerharmonisierungsgesetzes sowie die Wohnungsnummer der Einwohnerkontrolle vollständig und wahrheitsgetreu anzugeben und, wenn erforderlich, ihre Angaben zu dokumentieren.
+###### § 6 \* …
 
-<sup>2</sup> Änderungen der Wohnadresse oder ein Wohnungswechsel innerhalb derselben Liegenschaft sind zusammen mit der Wohnungsnummer innert 14 Tagen der Einwohnerkontrolle mitzuteilen.
+###### § 7 \* …
 
-###### § 6 2. Mitteilungspflicht Dritter
-
-<sup>1</sup> Wer eine anmeldepflichtige Person unentgeltlich beherbergt oder einer solchen Person entgeltlich Unterkunft gewährt, hat der Einwohnerkontrolle innerhalb von 14 Tagen nach Eintritt der Anmeldebzw. Abmeldepflicht über Zu- und Wegzug sowie Wohnungswechsel Mitteilung zu machen.
-
-<sup>2</sup> Wird der Anmeldepflicht nach § 9 des Aufenthaltsgesetzes nicht nachgekommen, haben Arbeitgeberinnen oder Arbeitgeber der Einwohnerkontrolle auf Anfrage hin über die bei ihnen beschäftigten Personen unentgeltlich entsprechende Auskunft zu erteilen.
-
-<sup>3</sup> Die Industriellen Werke Basel und andere registerführende Stellen sowie Vermieterinnen oder Vermieter und Liegenschaftsverwaltungen sind verpflichtet, die Daten, die zur Bestimmung und Nachführung der Wohnungsnummer einer Person erforderlich sind, auf Anfrage der Einwohnerkontrolle hin unentgeltlich zur Verfügung zu stellen.
-
-###### § 7 3. Datenaustausch bei Zuzug und Wegzug
-
-<sup>1</sup> Die Einwohnerkontrolle tauscht die Daten nach Art. 6 des Registerharmonisierungsgesetzes bei Zu- und Wegzügen von Einwohnerinnen und Einwohnern mit den Einwohnerkontrollen anderer Gemeinden elektronisch und in verschlüsselter Form gemäss den Vorgaben des Bundes aus.
-
-###### § 8 4. Bereitstellung der Daten zu statistischen Zwecken
-
-<sup>1</sup> Die Einwohnerkontrolle stellt die nötigen Datenangaben zu statistischen Zwecken bereit.
+###### § 8 \* …
 
 # VI. Register für Kollektivhaushalte
 
-###### § 9
-
-<sup>1</sup> Kollektivhaushalte gemäss Art. 2 lit. a der Registerharmonisierungsverordnung (RHV) vom 21. November 2007 melden dem Einwohneramt mit Stichtag 31. Dezember eines jeden Jahres jeweils bis 15. Januar des Folgejahres alle Bewohnerinnen und Bewohner, die sich am Stichtag seit mindestens drei Monaten in ihrem Kollektivhaushalt aufhalten.
-
-<sup>2</sup> Die von Kollektivhaushalten zu meldenden Bewohnerdaten werden in einem separaten Register geführt und umfassen die folgenden Angaben:
-
-– AHV-Versichertennummer
-
-– Amtlicher Name
-
-– Vorname
-
-– Geburtsdatum
-
-– Geschlecht
-
-– Zivilstand
-
-– Staatsangehörigkeit
-
-– Zuzugsdatum
-
-– Datum des Einzugs in den Kollektivhaushalt
-
-– Gemeinde des Hauptwohnsitzes
-
-– Wohnadresse
-
-<sup>3</sup> Die Zugangsregelung zu diesem Register richtet sich nach den entsprechenden Bestimmungen des kantonalen Datenschutzgesetzes.
-
-<sup>4</sup> Die Meldungen sowie die registrierten Daten von Kollektivhaushalten werden vom Einwohneramt innerhalb von zwölf Monaten nach Datenlieferung gelöscht.
+###### § 9 \* …
 
 # VII. Gebäude- und Wohnungsregister
 
@@ -170,9 +126,7 @@ beschliesst:
 
 # VIII. Systematische Nutzung der neuen AHV-Versichertennummer als Personenidentifikator
 
-###### § 17
-
-<sup>1</sup> Amtsstellen, die berechtigt sind, Daten des Einwohnerregisters über den kantonalen Datenmarkt abzufragen, dürfen zur Erfüllung ihrer gesetzlichen Aufgaben die AHV-Versichertennummer systematisch als Personenidentifikator verwenden, sofern die Bestimmungen des Bundesrechts sowie der Verordnung über den kantonalen Datenmarkt vom 12. Juli 2005 erfüllt sind.
+###### § 17 \* …
 
 # IX. Schlussbestimmung
 
@@ -187,11 +141,23 @@ KB 31.12.2008
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 23.12.2008 | 01.01.2009 | Erlass | Erstfassung | KB 31.12.2008 |
+| 27.06.2017 | 01.07.2017 | § 5 | aufgehoben | KB 08.07.2017 |
+| 27.06.2017 | 01.07.2017 | § 6 | aufgehoben | KB 08.07.2017 |
+| 27.06.2017 | 01.07.2017 | § 7 | aufgehoben | KB 08.07.2017 |
+| 27.06.2017 | 01.07.2017 | § 8 | aufgehoben | KB 08.07.2017 |
+| 27.06.2017 | 01.07.2017 | § 9 | aufgehoben | KB 08.07.2017 |
+| 27.06.2017 | 01.07.2017 | § 17 | aufgehoben | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.12.2008 | 01.01.2009 | Erstfassung | KB 31.12.2008 |
+| § 5 | 27.06.2017 | 01.07.2017 | aufgehoben | KB 08.07.2017 |
+| § 6 | 27.06.2017 | 01.07.2017 | aufgehoben | KB 08.07.2017 |
+| § 7 | 27.06.2017 | 01.07.2017 | aufgehoben | KB 08.07.2017 |
+| § 8 | 27.06.2017 | 01.07.2017 | aufgehoben | KB 08.07.2017 |
+| § 9 | 27.06.2017 | 01.07.2017 | aufgehoben | KB 08.07.2017 |
+| § 17 | 27.06.2017 | 01.07.2017 | aufgehoben | KB 08.07.2017 |
 
 [^1]: SR 431.02.
