@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "782.311"
 title: "Gebührenordnung für Motorfahrzeuge und Motorfahrzeugführer nach Strassenverkehrsgesetz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/81501/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/81507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16535"
 format: "pdf-layout"
 ---
@@ -91,10 +91,10 @@ Die Berechnung der Gebühr für die Führerprüfung erfolgt nach Zeitaufwand. De
 
 - e) für die Ausstellung eines Fahrzeugausweises infolge Verlust, Namensänderung, Versicherungswechsel, Eintrag oder Aufhebung von Auflagen oder technischen Daten,
 
-| Ablauf der Gültigkeitsdauer | Fr. 30.— |
+| Ablauf der Gültigkeitsdauer | Fr. 30.-- |
 |---|---|
 
-| f) für die Ausstellung eines internationalen Fahrzeug- und Zulassungsscheines | Fr. 30.— |
+| f) für die Ausstellung eines internationalen Fahrzeug- und Zulassungsscheines | Fr. 30.-- |
 |---|---|
 | g) für die Ausstellung eines Mofa-Ausweises | Fr. 20.-- |
 
@@ -115,8 +115,12 @@ Es werden erhoben:
 
 | - Grundgebühr wegen Überschreitung der gesetzlichen Masse und Gewichte | Fr. 50.-- |
 |---|---|
+
 | - Zusatzgebühr bei Überschreitung des gesetzlichen Höchstgewichtes je weitere angebrochene 10 t | Fr. 20.-- |
+|---|---|
+
 | - Zusatzgebühr bei Überschreitung der gesetzlichen Höchstbreite je weiteren angebrochenen halben Meter | Fr. 10.-- |
+|---|---|
 
 Für die Retourfahrt innert vier Wochen wird die Grundgebühr nur einmal berechnet, die Zusatzgebühr jedoch auch für den Rücktransport.
 
@@ -135,7 +139,7 @@ Bei Konvoifahrten ist für jedes Fahrzeug eine Bewilligung mit den ganzen Ansät
 | - für werkinternen Verkehr auf öffentlichen Strassen (Fahrzeuge ohne Fahrzeugausweis und Kontrollschilder) | Fr. 50.-- |
 | - für die gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen (Schneeräumung, Kehrichtabfuhr usw.) | Fr. 100.-- |
 | - für Pisten- und Raupenfahrzeuge | Fr. 50.-- |
-| - für Schaustellerfahrzeuge | Fr. 100.— |
+| - für Schaustellerfahrzeuge | Fr. 100.-- |
 | e) für das Befahren von Strassen mit Beschränkungen |  |
 | - für ein bis zehn Tage | Fr. 50.-- |
 | - für einen Monat | Fr. 100.-- |
@@ -147,7 +151,7 @@ Bei Konvoifahrten ist für jedes Fahrzeug eine Bewilligung mit den ganzen Ansät
 | - für die Neuausstellung einer Bewilligung infolge Verlust | Fr. 20.-- |
 | g) für andere, nicht ausdrücklich genannte Sonderbewilligungen | Fr. 50.-- bis Fr. 1000.-- |
 
-| h) für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht | Fr. 30.-- |
+| für die erstmalige Erteilung einer Parkkarte für Behinderte oder für die Befreiung von der Gurten- oder Helmtragpflicht | Fr. 30.-- |
 |---|---|
 
 # D. Übrige Gebühren und Materialkosten[^13]
@@ -166,17 +170,22 @@ für ein Wunschschild oder ein besonderes Schild, unter Vorbehalt von § 12a Fr.
 | c) für eine Mofa-Vignette | Fr. 20.-- |
 | d) für Verfügungen (Fahrzeugausweis- und Schilderentzug) | Fr. 80.-- |
 
-| e) für den Einzugsauftrag von Ausweis und Schildern an die Polizei | Fr.120.-- |
-|---|---|
-
+- e) für den Einzugsauftrag von Ausweis und Schildern an die Polizei Fr. 120.--
 - f) für Administrativmassnahmen (Entzüge, Verweigerungen, Aberkennungen, Fahrverbote, Verwarnungen, Aufhebun-
 
 | gen usw.) Fr. 50.-- bis Fr. 750.-- |
 |---|
-| g) für Expertisen nach Zeitaufwand je Stunde Fr.130.-- |
+| g) für Expertisen nach Zeitaufwand je Stunde Fr. 130.-- |
 | h) für Halterabfragen per SMS oder Internet pro Abfrage Fr. 1.-- |
+| i) für die Kursdatenerfassung von VKU- und PGS-Kursen durch das Verkehrsamt (Fahrlehrer ohne SARI) pro Kurs Fr. 20.-- |
 
-- i) für andere im vorliegenden Beschluss nicht erwähnte Massnahmen und Dienstleistungen je nach Aufwand Fr. 30.-- bis Fr. 2000.--
+| j) für die Erfassung von Absolventen von VKU- und PGS-Kursen durch das Verkehrsamt (Fahrlehrer ohne SARI) pro Absolvent | Fr. | 5.-- |
+|---|---|---|
+
+| k) für die verspätete SARI-Eintragung oder Meldung von VKU- und PGS-Kursen sowie Kursabsolventen | Fr. 30.-- |
+|---|---|
+
+- l) für andere in dieser Gebührenordnung nicht erwähnte Massnahmen und Dienstleistungen je nach Aufwand Fr. 30.-- bis Fr. 2000.--
 
 <sup>2</sup> Versandkosten für Schilder, Expressporto, Drucksachen und Fotokopien werden gesondert verrechnet.
 
@@ -223,17 +232,17 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^5]: Fassung vom 23. Juni 2015.
 [^6]: Bst. a in der Fassung vom 6. Dezember 2005 und Bst. b in der Fassung vom 16. Dezember 2003.
 [^7]: Fassung vom 6. Dezember 2005.
-[^8]: Abs. 1 Einleitungssatz und Bst. b in der Fassung vom 23. Juni 2015; Abs. 1 Bst. a und Abs. 2 in der Fassung vom 21. März 2017.
+[^8]: Abs. 1 Einleitungssatz und Bst. b in der Fassung vom 23. Juni 2015; Abs. 1 Bst. a und Abs. 2 neu eingefügt am 21. März 2017.
 [^9]: Fassung vom 6. Juni 1989.
 [^10]: Abs. 1 in der Fassung vom 27. November 2007 und Abs. 2 in der Fassung vom 6. Juni 1989.
 [^11]: Abs. 1 Bst. b in der Fassung vom 27. November 2007 und Bst. c aufgehoben; bisherige Bst. d bis h werden zu Bst. c bis g. Abs. 2 in der Fassung vom 6. Dezember 2005.
 [^12]: Bst. f in der Fassung vom 27. November 2007; Bst. b in der Fassung vom 23. Juni 2015.
 [^13]: Fassung vom 6. Juni 1989.
-[^14]: Abs. 1 Bst. c neu eingefügt am 27. November 2007, bisherige Bst. c bis g werden zu Bst. d bis h; Abs. 1 Bst. a in der Fassung vom 29. Oktober 2013; Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 23. Juni 2015, bisheriger Bst. h wird zu Bst. i.
+[^14]: Abs. 1 Bst. c neu eingefügt am 27. November 2007, bisherige Bst. c bis g werden zu Bst. d bis h; Abs. 1 Bst. a in der Fassung vom 29. Oktober 2013; Abs. 1 Bst. f in der Fassung vom und Bst. h neu eingefügt am 23. Juni 2015, bisheriger Bst. h wird zu Bst. i; Abs 1 Bst. i in der Fassung vom und Bst. j bis l neu eingefügt am 21. März 2017, bisheriger Bst. i wird zu Bst. l.
 [^15]: Abs. 1 und Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 23. Juni 2015.
 [^16]: Abs. 1 in der Fassung vom 27. November 2007; Abs. 2 in der Fassung vom 23. Juni 2015.
 [^17]: Neu eingefügt am 29. Oktober 2013.
 [^18]: Fassung vom 17. Dezember 2013.
 [^19]: GS 15-444.
 [^20]: Fassung vom 17. Dezember 2013.
-[^21]: Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) und vom 21. März 2017 am 1. April 2017 (Abl 2017 658) in Kraft getreten.
+[^21]: Änderungen vom 2. November 1988 am 1. Januar 1989, vom 6. Juni 1989 am 1. Januar 1990, vom 8. Juni 1993 am 1. Januar 1994, vom 31. Mai 1994 am 1. Januar 1995, vom 7. Juni 1995 am 1. Januar 1996 (Abl 1995 906), vom 18. August 1998 am 1. Januar 1999 (Abl 1998 1189), vom 4. Dezember 2001 am 1. Januar 2002 (Abl 2001 1981), vom 10. September 2002 am 1. Oktober 2002 (Abl 2002 1524), vom 13. November 2002 am 1. Januar 2003 (Abl 2002 1930), vom 16. Dezember 2003 am 1. Januar 2004, vom 6. Dezember 2005 am 1. Januar 2006 (Abl 2005 2024), vom 27. November 2007 am 1. Januar 2008 (Abl 2007 2252), vom 29. Oktober am 1. Januar 2014 (Abl 2013 2563), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 23. Juni 2015 am 1. Juli 2015 (Abl 2015 1431) und vom 21. März 2017 am 1. April 2017 bzw. 1. Juli 2017 (Abl 2017 658) in Kraft getreten.
