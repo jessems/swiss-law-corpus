@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.171"
 title: "Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/674/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/156"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über Spesen, Sitzungsgelder und übrige Entschädigungen
-Vom 31. Januar 2001 (Stand 1. April 2016)
+Vom 31. Januar 2001 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 1 Abs. 3, 2 und 7 des Dekretes über Spesen, Sitzungsgelder und
@@ -23,24 +23,27 @@ beschliesst:
 1. Spesen
 § 1
 Vergütung für Verpflegung
-1
 Verpflegungen werden nach folgenden Ansätzen vergütet:
-a) * Fr. 25.– für eine Hauptmahlzeit, sofern die Abreise vor 12.30 Uhr beziehungsweise 18.30 Uhr und die Rückkehr nach 13.30 Uhr beziehungsweise 19.30
-Uhr erfolgt;
+a) * Fr. 25.– für eine Hauptmahlzeit, sofern die Abreise vor 12.30 Uhr beziehungsweise 18.30 Uhr und die Rückkehr nach 13.30 Uhr beziehungsweise
+19.30 Uhr erfolgt;
 b)
 Fr. 20.– für acht oder mehr Stunden Nachtdienst, sofern dieser ausserhalb des
 Arbeitsortes geleistet wird.
 2
 Mahlzeiten am Arbeitsort werden nur vergütet, wenn damit dienstliche Verpflichtungen verbunden sind.
+1
+
 § 2
 Vergütung für Übernachtung
 1
 Für Übernachtung mit Frühstück werden die tatsächlichen Auslagen in einem Mittelklasshotel bis maximal Fr. 200.– vergütet.
 § 3
 Auslagenersatz in besonderen Fällen
+Für Sitzungen, Veranstaltungen und Reisen, bei denen die Höhe der Auslagen
+nicht selbst bestimmt werden kann, werden sämtliche Auslagen ersetzt, sofern die
+Teilnahme von der vorgesetzten Stelle bewilligt bzw. angeordnet wurde.
 1
-Für Sitzungen, Veranstaltungen und Reisen, bei denen die Höhe der Auslagen nicht
-selbst bestimmt werden kann, werden sämtliche Auslagen ersetzt, sofern die Teilnahme von der vorgesetzten Stelle bewilligt bzw. angeordnet wurde.
+
 1)
 
 SAR 165.170
@@ -69,10 +72,10 @@ b) Dienstfahrten mit öffentlichen Verkehrsmitteln
 Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Auslagen für das
 Billett 2. Klasse vergütet. *
 2
-Bahn- und Busspesen, die im Rechnungsjahr den doppelten Betrag der Kosten eines einjährigen Halbtaxabonnementes übersteigen, werden zur Hälfte vergütet.
+Bahn- und Busspesen, die im Rechnungsjahr den doppelten Betrag der Kosten
+eines einjährigen Halbtaxabonnementes übersteigen, werden zur Hälfte vergütet.
 § 6
 c) Dienstfahrten mit privaten Motorfahrzeugen
-1
 Die Kilometerentschädigungen betragen:
 a)
 Personenwagen aller Kategorien:
@@ -90,29 +93,30 @@ bis 150 cm³ pro km
 über 150 cm³ pro km
 45 Rappen
 1bis
-Bei bewilligten Dienstfahrten mit privaten Motorfahrzeugen werden die Auslagen
-für Parkplätze vergütet. *
+Bei bewilligten Dienstfahrten mit privaten Motorfahrzeugen werden die Auslagen für Parkplätze vergütet. *
 2
 Durch die Kilometerentschädigung sind alle Kosten abgegolten. Beschädigungen
-privater Motorfahrzeuge anlässlich von Dienstfahrten sind durch eine vom Arbeitgeber abgeschlossene Kaskoversicherung abgedeckt. Vom Arbeitgeber wird der Selbstbehalt übernommen, sofern keine grobe Fahrlässigkeit vorliegt.
+privater Motorfahrzeuge anlässlich von Dienstfahrten sind durch eine vom Arbeitgeber abgeschlossene Kaskoversicherung abgedeckt. Vom Arbeitgeber wird der
+Selbstbehalt übernommen, sofern keine grobe Fahrlässigkeit vorliegt.
 3
-Mitarbeitende, die ihren Personenwagen vertraglich dauernd für dienstliche
-Zwecke zur Verfügung stellen müssen, haben für diese Stellungspflicht Anspruch
-auf eine Entschädigung von Fr. 1'000.– pro Jahr. Unter Vorbehalt von Absatz 1 bis
-sind mit dieser Entschädigung auch die am Arbeitsort anfallenden Parkplatzge bühren abgegolten. *
+…*
 4
-Angehörigen des Polizeikorps, Vollzugsangestellten der Justizvollzugsanstalt Lenzburg und der Bezirksgefängnisse sowie Betreuungspersonen des Jugendheims Aarburg wird auf der Kilometerentschädigung gemäss Absatz 1 lit. a ein Zuschlag von 5
-Rappen entschädigt. Für dienstlich bedingte Kurzstreckenfahrten werden minimal 10
-km angerechnet. *
+Angehörigen des Polizeikorps, Vollzugsangestellten der Justizvollzugsanstalt
+Lenzburg und der Bezirksgefängnisse sowie Betreuungspersonen des Jugendheims
+Aarburg wird auf der Kilometerentschädigung gemäss Absatz 1 lit. a ein Zuschlag
+von 5 Rappen entschädigt. Für dienstlich bedingte Kurzstreckenfahrten werden minimal 10 km angerechnet. *
+1
 
-2
-
-165.171
 § 7
 d) Bemessung der Reisespesen
 1
 Für die Bemessung der Reisespesen ist in der Regel der Arbeitsort massgebend.
+
 2
+
+165.171
+2
+
 Nimmt die Dienstreise ihren Anfang am Wohnsitz oder führt sie dorthin zurück,
 tritt, sofern dieser näher am Reiseziel liegt, für die Bemessung der Wohnsitz an die
 Stelle des Arbeitsortes.
@@ -157,9 +161,10 @@ Polizistinnen und Polizisten, die ihren Dienst in Zivil ausüben, erhalten eine 
 165.171
 § 13
 Maschinen und Geräte Staatswald
-1
-Für Maschinen, Geräte und Werkzeuge, die für die Bewirtschaftung des Staatswal des eingesetzt und von den Mitarbeitenden gestellt werden, bemessen sich die Entschädigungen nach den Richtlinien des Schweizerischen Waldwirtschaftsverbandes
+Für Maschinen, Geräte und Werkzeuge, die für die Bewirtschaftung des Staatswaldes eingesetzt und von den Mitarbeitenden gestellt werden, bemessen sich die Entschädigungen nach den Richtlinien des Schweizerischen Waldwirtschaftsverbandes
 bzw. des Verbandes Schweizerischer Forstunternehmungen.
+1
+
 § 14
 Diensthunde
 1
@@ -190,15 +195,14 @@ Aufhebung geltenden Rechts
 1
 Es werden aufgehoben:
 a)
-die Vollziehungsverordnung zum Dekret über die Festsetzung der Sitzungsgelder, Taggelder und Reiseentschädigungen (Entschädigungsverordnung) vom
-26. März 1971 1);
+die Vollziehungsverordnung zum Dekret über die Festsetzung der Sitzungsgelder, Taggelder und Reiseentschädigungen (Entschädigungsverordnung)
+vom 26. März 1971 1);
 b)
 die Verordnung über die Entschädigung von Funktionären des Staates für die
 Benützung von Privatautomobilen und Privatmotorrädern zu Dienstfahrten
 (Autoverordnung) vom 18. Dezember 1972 2);
 c)
-die Verordnung über die Reiseentschädigungen für Lehrkräfte der Volksschule
-(VREV) vom 9. Juli 1997 3);
+die Verordnung über die Reiseentschädigungen für Lehrkräfte der Volksschule (VREV) vom 9. Juli 1997 3);
 d)
 der Regierungsbeschluss über die Errichtung einer kantonalen Zentralstelle für
 Obstbau vom 23. November 1934 4).
@@ -218,9 +222,8 @@ AGS Bd. 2 S. 539
 165.171
 § 17
 Änderung geltenden Rechts
-1
-Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 8.
-November 1982 1) wird wie folgt geändert:
+Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
+8. November 1982 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 2
 Die Vollziehungsverordnung zum Bundesgesetz über die Änderung des Obligationenrechts (Miete und Pacht) vom 25. Juni 1990 2) wird wie folgt geändert:
@@ -250,11 +253,7 @@ Text im betreffenden Erlass eingefügt.
 Die Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht
 vom 10. Juli 1913 8) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-§ 18
-Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
-2001 in Kraft.
 
 1)
 
@@ -281,6 +280,13 @@ AGS Bd. 2 S. 43; Bd. 6 S. 535; 1999 S. 43 (SAR 957.110)
 5
 
 165.171
+
+§ 18
+Publikation und Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
+2001 in Kraft.
+1
+
 Aarau, 31. Januar 2001
 
 Regierungsrat Aargau
@@ -312,6 +318,8 @@ Beschluss
 04.11.2015
 11.11.2015
 11.11.2015
+10.08.2016
+10.08.2016
 
 Inkrafttreten
 01.03.2002
@@ -331,6 +339,8 @@ Inkrafttreten
 01.04.2016
 01.04.2016
 01.04.2016
+01.07.2017
+01.07.2017
 
 Element
 § 9 Abs. 2
@@ -350,6 +360,8 @@ Anhang II
 § 5 Abs. 1
 § 6 Abs. 1bis
 § 6 Abs. 3
+§ 6 Abs. 3
+Anhang II
 
 Änderung
 geändert
@@ -369,6 +381,8 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2002 S. 43
@@ -388,6 +402,8 @@ AGS 2012/5-9
 AGS 2016/1-3
 AGS 2016/1-4
 AGS 2016/1-4
+AGS 2017/5-3
+AGS 2017/5-3
 
 7
 
@@ -404,6 +420,7 @@ Element
 § 6 Abs. 1bis
 § 6 Abs. 3
 § 6 Abs. 3
+§ 6 Abs. 3
 § 6 Abs. 4
 § 9 Abs. 2
 § 9 Abs. 2
@@ -411,6 +428,7 @@ Element
 § 14 Abs. 1
 § 15
 § 15a
+Anhang II
 Anhang II
 
 8
@@ -425,6 +443,7 @@ Beschluss
 11.11.2015
 16.11.2011
 11.11.2015
+10.08.2016
 16.11.2011
 23.01.2002
 16.11.2011
@@ -433,6 +452,7 @@ Beschluss
 16.11.2011
 16.11.2011
 09.06.2010
+10.08.2016
 
 Inkrafttreten
 01.01.2012
@@ -444,6 +464,7 @@ Inkrafttreten
 01.04.2016
 01.01.2012
 01.04.2016
+01.07.2017
 01.01.2012
 01.03.2002
 01.01.2012
@@ -452,6 +473,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.07.2017
 
 Änderung
 geändert
@@ -463,6 +485,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -470,6 +493,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -482,6 +506,7 @@ AGS 2011/6-26
 AGS 2016/1-4
 AGS 2011/6-26
 AGS 2016/1-4
+AGS 2017/5-3
 AGS 2011/6-26
 AGS 2002 S. 43
 AGS 2011/6-26
@@ -490,6 +515,7 @@ AGS 2011/6-26
 AGS 2011/6-26
 AGS 2011/6-26
 AGS 2010 S. 205
+AGS 2017/5-3
 
 Anhang I
 
@@ -555,11 +581,9 @@ Departement Bildung, Kultur und Sport unverzüglich mitzuteilen.
 
 2
 
-Anhang II
-
 165.171
 
-Anhang II
+Anhang II 1 (Stand 1. Juli 2017)
 Ansätze jährlicher Spesenpauschalen
 1
 
@@ -567,36 +591,37 @@ Die jährliche Entschädigung beträgt:
 
 a)
 
-für Generalsekretärin/Generalsekretär,
-Abteilungsleiterin/Abteilungsleiter:
-– Spesenpauschale Fr. 4'000.–;
+für Generalsekretärin/Generalsekretär, Abteilungsleiterin/Abteilungsleiter:
+– Spesenpauschale Fr. 4'000.–,
 
 b)
 
-aufgehoben 1
+…
 
 c)
 
 für Angehörige des Polizeikorps:
-– Fahndungspauschale Fr. 2'000.–.
+– Fahndungspauschale Fr. 2'000.–,
+– Mitglieder der Sondereinheit "ARGUS" Fr. 1'000.–,
+– Hundeführerinnen/Hundeführer Fr. 1'000.–,
 
-Mit der Spesenpauschale gemäss Abs. 1 lit. a und b sind Dienstreisen mit öffentlichen Verkehrsmitteln und privaten Motorfahrzeugen, Vergütungen für
-Verpflegung und Übernachtung sowie alle Repräsentationsauslagen abgegolten.
-Auslagen im Zusammenhang mit Auslandreisen und Weiterbildungsveranstaltungen
-können separat in Rechnung gestellt werden.
-3
-Mit der Fahndungspauschale gemäss Abs. 1 lit. c werden dienstlich bedingte
+d)
+
+für Kontrollpersonen für Chemie, Messwesen, Lebensmittel, Trink- und
+Badewasser sowie Tierschutz und Tiergesundheit des Amtes für
+Verbraucherschutz Fr. 1‘000.–.
+
+2 Mit der Spesenpauschale gemäss Abs. 1 lit. a sind Dienstreisen mit öffentlichen
+Verkehrsmitteln und privaten Motorfahrzeugen, Vergütungen für Verpflegung und
+Übernachtung sowie alle Repräsentationsauslagen abgegolten. Auslagen im
+Zusammenhang mit Auslandreisen und Weiterbildungsveranstaltungen können
+separat in Rechnung gestellt werden.
+3 Mit der Fahndungspauschale gemäss Abs. 1 lit. c werden dienstlich bedingte
 Kleinauslagen sowie die Telefonabonnementsgebühren abgegolten.
-2
 
 1
 
-AGS 2010 S. 205
+Anhang II zur Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom
+31. Januar 2001 (SAR 165.171)
 
 1
-
-165.171
-
-2
-
-Anhang II
