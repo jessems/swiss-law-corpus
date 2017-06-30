@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2017-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2390/show_as_json"
+version: "2017-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.05.2017)
+Vom 10.04.2013 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -143,7 +143,8 @@ beschliesst:
 - c) \* Beschwerden gegen Entscheide des Gemeinderats im Bereich Meldepflicht und Aufsicht in der Tagespflege sowie im Bereich Bewilligung und Aufsicht in der Tagesbetreuung gemäss § 55e Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^18],
 - d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^19],
 - e) Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
-- f) Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung.
+- f) \* Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
+- g) \* Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete.
 
 ###### § 13 Zuständigkeit des Departements Bau, Verkehr und Umwelt
 
@@ -226,6 +227,8 @@ Grünenfelder
 | 10.04.2013 | 01.01.2014 | § 12 Abs. 1, lit. c) | geändert | 2013/7-06 |
 | 29.04.2015 | 01.07.2015 | § 1 Abs. 1, lit. o) | geändert | 2015/3-12 |
 | 15.03.2017 | 01.05.2017 | § 16a | eingefügt | 2017/4-09 |
+| 17.05.2017 | 01.07.2017 | § 12 Abs. 1, lit. f) | geändert | 2017/5-29 |
+| 17.05.2017 | 01.07.2017 | § 12 Abs. 1, lit. g) | eingefügt | 2017/5-29 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -238,6 +241,8 @@ Grünenfelder
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1, lit. b) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 12 Abs. 1, lit. c) | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
+| § 12 Abs. 1, lit. f) | 17.05.2017 | 01.07.2017 | geändert | 2017/5-29 |
+| § 12 Abs. 1, lit. g) | 17.05.2017 | 01.07.2017 | eingefügt | 2017/5-29 |
 | § 16a | 15.03.2017 | 01.05.2017 | eingefügt | 2017/4-09 |
 
 [^1]: SAR 153.100
