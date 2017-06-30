@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822b"
 title: "Patientenreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2014-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822b/versions/2213/show_as_json"
+version: "2017-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822b/versions/3076/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11683"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Patientenreglement<br>für die Luzerner Psychiatrie
 
-vom 18.01.2008 (Stand 01.07.2014)
+vom 18.01.2008 (Stand 01.07.2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Aufnahmeberechtigt sind in der Reihenfolge der Nennung:
 
-- a. Bewohnerinnen und Bewohner des Kantons Luzern,
+- a. \* Bewohnerinnen und Bewohner der Kantone Luzern, Obwalden und Nidwalden,
 - b. Bewohnerinnen und Bewohner eines Kantons mit dem ein entsprechender Vertrag besteht,
 - c. andere Personen, die einen entsprechenden Vertrag (Zusatzversicherung) abgeschlossen haben,
 - d. andere Personen im Rahmen der betrieblichen Möglichkeiten.
@@ -119,7 +119,7 @@ beschliesst:
 - b. die betrieblichen Möglichkeiten,
 - c. die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der einweisenden Ärztin beziehungsweise der einweisenden Behörde.
 
-<sup>2</sup> Die Patientinnen und Patienten haben bei entsprechender Versicherung im Rahmen der betrieblichen Möglichkeiten Anspruch auf Unterbringung in der Privatabteilung.
+<sup>2</sup> Die Patientinnen und Patienten haben bei entsprechender Versicherung im Rahmen der betrieblichen Möglichkeiten Anspruch auf entsprechende Zusatzleistungen. \*
 
 <sup>3</sup> Patientinnen und Patienten, die einen Klassenwechsel wünschen, haben dies schriftlich zu bestätigen.
 
@@ -491,10 +491,12 @@ G 2008 40
 | Erlass | 18.01.2008 | 01.02.2008 | Erstfassung | G 2008 40 |
 | § 3 | 10.04.2014 | 01.07.2014 | geändert | G 2014 198 |
 | § 5 Abs. 3 | 15.12.2011 | 01.01.2012 | geändert | G 2011 405 |
+| § 6 Abs. 1, a. | 18.05.2017 | 01.07.2017 | geändert | G 2017-064 |
 | § 8 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 9 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 10 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 11 Abs. 1, b. | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
+| § 12 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-064 |
 | § 13 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 13 Abs. 3 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
 | § 14 Abs. 4 | 13.12.2012 | 01.01.2013 | geändert | G 2012 400 |
@@ -549,6 +551,8 @@ G 2008 40
 | 10.04.2014 | 01.07.2014 | § 53 | aufgehoben | G 2014 198 |
 | 10.04.2014 | 01.07.2014 | § 54 | aufgehoben | G 2014 198 |
 | 10.04.2014 | 01.07.2014 | § 55 | aufgehoben | G 2014 198 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 1, a. | geändert | G 2017-064 |
+| 18.05.2017 | 01.07.2017 | § 12 Abs. 2 | geändert | G 2017-064 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
