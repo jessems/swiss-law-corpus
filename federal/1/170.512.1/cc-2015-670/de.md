@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Verordnung vom 7. Oktober 2015 über die Sammlungen des Bundesrechts und das Bundesblatt (Publikationsverordnung, PublV)"
 short: "PublV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170101-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und das Bundesblatt
 170.512.1
 
 (Publikationsverordnung, PublV)
-vom 7. Oktober 2015 (Stand am 1. Januar 2017)
+vom 7. Oktober 2015 (Stand am 1. Juli 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Publikationsgesetz vom 18. Juni 20041 (PublG),
@@ -205,29 +205,21 @@ c.
 Entscheid der erlassenden Behörde der richtige Wortlaut zu Grunde lag oder diese
 bei ihrem Entscheid vom richtigen Wortlaut ausging.
 
-2. Abschnitt: Geheim gehaltene Texte
-Art. 9
-1 Der Geschäftsprüfungsdelegation (Art. 53 des Parlamentsgesetzes vom 13. Dez.
-
-20029) werden Titel und Inhalt der Erlasse, der völkerrechtlichen Verträge und der
-Beschlüsse des internationalen Rechts mitgeteilt, die nach Artikel 6 PublG nicht
-veröffentlicht werden.
+2. Abschnitt: …
+Art. 99
 
 8
 9
 
 SR 172.010
-SR 171.10
+Aufgehoben durch Ziff. II der V vom 17. Mai 2017, mit Wirkung seit 1. Juli 2017
+(AS 2017 3275).
 
 3
 
 170.512.1
 
 Bundesbehörden im Allgemeinen
-
-2 Die Mitteilung erfolgt jährlich durch die Bundeskanzlei (BK) in Absprache mit der
-
-federführenden Behörde.
 
 3. Abschnitt: Ordentliche Veröffentlichung
 Art. 10
@@ -274,12 +266,6 @@ veröffentlicht, so wird auch die Uhrzeit des Inkrafttretens festgesetzt. Die Re
 
 auf der Publikationsplattform als solche.
 
-4
-
-Publikationsverordnung
-
-170.512.1
-
 5. Abschnitt: Veröffentlichung durch Verweis
 Art. 13
 
@@ -288,6 +274,12 @@ Zuständigkeit
 1 Die Veröffentlichung von Texten des Landesrechts durch Verweis nach Artikel 5
 
 Absatz 1 PublG wird von der erlassenden Behörde angeordnet.
+4
+
+Publikationsverordnung
+
+170.512.1
+
 2 Die Veröffentlichung völkerrechtlicher Verträge und Beschlüsse des internatio-
 
 nalen Rechts durch Verweis nach Artikel 5 Absatz 1 PublG wird von der federführenden Behörde des Bundes angeordnet.
@@ -340,12 +332,7 @@ b.
 der BK Texte nach Artikel 5 Absatz 1 PublG zur ausnahmsweisen Erstellung
 von Einzelausgaben (Art. 36) in elektronischer und druckfertiger Form liefern;
 
-5
-
-170.512.1
 c.
-
-Bundesbehörden im Allgemeinen
 
 dafür sorgen, dass die Texte nach Artikel 5 Absatz 2 PublG ab dem Datum
 der Veröffentlichung des Verweises in der AS jederzeit in den erforderlichen
@@ -355,6 +342,12 @@ ist.
 2 Sie gewährleistet die inhaltliche Richtigkeit der Konsolidierung von Texten nach
 
 Artikel 5 Absatz 1 PublG.
+
+5
+
+170.512.1
+
+Bundesbehörden im Allgemeinen
 
 6. Abschnitt: Ausserordentliche Veröffentlichung
 Art. 17
@@ -412,12 +405,6 @@ die BK die federführende Behörde darüber, dass der betroffene Text ausserorde
 2 Sie übermittelt den Text an die Einsichtnahmestellen nach Artikel 18 PublG.
 3 Der Text ist so bald als möglich in der AS zu veröffentlichen.
 
-6
-
-Publikationsverordnung
-
-170.512.1
-
 2. Kapitel: Systematische Sammlung des Bundesrechts
 Art. 20
 1 Nicht sinnverändernde Fehler, die nach Artikel 12 Absatz 1 PublG formlos berich-
@@ -428,6 +415,13 @@ inhaltlich bedeutungslos sind.
 
 angepasst werden Bezeichnungen von Verwaltungseinheiten, die sich
 aufgrund von Organisationsentscheiden des Bundesrates, der Departemente und der
+
+6
+
+Publikationsverordnung
+
+170.512.1
+
 Ämter nach Artikel 8 Absatz 1 RVOG10 ändern. Die Departemente melden anzupassende Bezeichnungen der BK.
 
 3. Kapitel: Bundesblatt
@@ -468,15 +462,8 @@ Veröffentlichung durch Verweis
 
 Nur mit Titel sowie Fundstelle oder Bezugsquelle (Art. 13 Abs. 3 PublG) werden
 namentlich die folgenden Texte im BBl veröffentlicht:
+
 10
-
-SR 172.010
-
-7
-
-170.512.1
-
-Bundesbehörden im Allgemeinen
 
 a.
 
@@ -490,6 +477,14 @@ die Botschaft zur Staatsrechnung der Schweizerischen Eidgenossenschaft;
 c.
 
 der Geschäftsbericht des Bundesrates.
+
+SR 172.010
+
+7
+
+170.512.1
+
+Bundesbehörden im Allgemeinen
 
 2. Abschnitt: Hinweise
 Art. 24
@@ -530,16 +525,13 @@ Art. 27
 Register und Verzeichnisse
 
 Die BK veröffentlicht:
-a.
 
 8
 
+a.
+
 ein systematisches Register der Texte der SR, ergänzt um ein Stichwortverzeichnis und eine Liste der Texte, die nach Artikel 5 Absatz 1 PublG durch
 Verweis veröffentlicht wurden;
-
-Publikationsverordnung
-
-170.512.1
 
 b.
 
@@ -550,7 +542,11 @@ c.
 ein Register, das sämtliche Rechtserlasse der Europäischen Union umfasst,
 die für die Schweiz anwendbar sind.
 
+Publikationsverordnung
+
 Art. 28
+
+170.512.1
 
 Suchmaschine und Direktzugriffe
 
@@ -600,13 +596,7 @@ Art. 32
 Benutzerführung für die elektronische Veröffentlichung
 
 Die Benutzerführung ist mindestens in den Amtssprachen anzubieten.
-
-9
-
-170.512.1
 Art. 33
-
-Bundesbehörden im Allgemeinen
 
 Ausnahmen von der Veröffentlichung in den Amtssprachen
 
@@ -617,6 +607,11 @@ Absatz 2 PublG.
 2 Die Texte der VPB werden nur in der Originalsprache des Dokuments mit einer
 
 Zusammenfassung in den anderen Amtssprachen veröffentlicht.
+9
+
+170.512.1
+
+Bundesbehörden im Allgemeinen
 
 4. Abschnitt: Erscheinungsweise
 Art. 34
@@ -665,14 +660,7 @@ Form von Einzelausgaben bezogen werden können.
 2 Die BK gibt nach Massgabe der voraussichtlichen Nachfrage Zusammenstellungen
 
 von Texten der AS, der SR und des BBl heraus.
-
-10
-
-Publikationsverordnung
-
 Art. 37
-
-170.512.1
 
 Mindestanzahl an gedruckten Exemplaren
 
@@ -685,6 +673,12 @@ Vertrieb
 
 Die Veröffentlichungen nach dem PublG sind beim Bundesamt für Bauten und
 Logistik erhältlich.
+
+10
+
+Publikationsverordnung
+
+170.512.1
 
 6. Abschnitt:
 Massnahmen zur Sicherstellung der rechtzeitigen Veröffentlichung
@@ -717,10 +711,6 @@ Texte des Landesrechts
 Die federführende Behörde muss der BK die folgenden Sprachfassungen der zu
 verabschiedenden Texte des Landesrechts spätestens in folgenden Zeitpunkten
 liefern:
-
-11
-12
-
 a.
 
 die deutsche und französische Fassung von Erlassentwürfen, zu denen eine
@@ -732,15 +722,6 @@ b.
 die deutsche und französische Fassung der übrigen Erlassentwürfe und der
 übrigen nach dem PublG zu veröffentlichenden Texte: im Zeitpunkt der Eröffnung der definitiven sprachlichen und rechtlichen Bereinigung
 (E-Circuit);
-
-SR 171.10
-SR 172.010.1
-
-11
-
-170.512.1
-
-Bundesbehörden im Allgemeinen
 
 c.
 
@@ -758,6 +739,19 @@ Völkerrechtliche Verträge und Beschlüsse des internationalen Rechts
 
 Die federführende Behörde muss der BK die folgenden Sprachfassungen spätestens
 in folgenden Zeitpunkten liefern:
+
+11
+12
+
+SR 171.10
+SR 172.010.1
+
+11
+
+170.512.1
+
+Bundesbehörden im Allgemeinen
+
 a.
 
 die deutsche und französische Fassung der Texte von völkerrechtlichen Verträgen und Beschlüssen des internationalen Rechts, die der Bundesrat selbstständig abschliessen kann: im Zeitpunkt der Eröffnung des Mitberichtsverfahrens (Art. 5 RVOV13) zur Genehmigung des Vertrages oder des
@@ -796,18 +790,6 @@ unmittelbar nach ihrer Verabschiedung in der AS veröffentlicht.
 nach den Absätzen 1–3, deren Inkrafttretensdatum noch nicht feststeht,
 werden unmittelbar nach dem Inkrafttretensbeschluss in der AS veröffentlicht.
 
-13
-14
-
-12
-
-SR 172.010.1
-SR 101
-
-Publikationsverordnung
-
-170.512.1
-
 5 Völkerrechtliche Verträge, die vor dem Inkrafttreten vorläufig angewendet werden,
 
 werden nach dem Beschluss über ihre vorläufige Anwendbarkeit so bald als möglich
@@ -819,6 +801,18 @@ Ein Text kann früher veröffentlicht werden, wenn dies für das rechtzeitige In
 7 Ein einfacher Bundesbeschluss wird nicht im BBl veröffentlicht, bevor der seine
 
 Rechtsgrundlage bildende Erlass in der AS veröffentlicht wird.
+
+13
+14
+
+12
+
+SR 172.010.1
+SR 101
+
+Publikationsverordnung
+
+170.512.1
 
 8. Abschnitt: Datensicherheit und Datenschutz
 Art. 43
@@ -869,12 +863,6 @@ Besonders schützenswerte Personendaten in Texten des BBl
 1 Texte nach Artikel 13 Absätze 1 Buchstabe g und 2 PublG, die besonders schüt-
 
 zenswerte Personendaten enthalten, sind auf der Publikationsplattform längstens
-13
-
-170.512.1
-
-Bundesbehörden im Allgemeinen
-
 während sechs Monaten ab der Veröffentlichung zugänglich und durch ihre Suchmaschine auffindbar. In besonderen Fällen kann die federführende Behörde den
 Zeitraum auf höchstens zwölf Monate verlängern.
 2 Nach Ablauf der Frist nach Absatz 1 sorgt die BK dafür, dass die Texte nicht mehr
@@ -885,6 +873,13 @@ oder nur noch in einer anonymisierten Fassung auf der Publikationsplattform zug�
 zugänglichen Text enthalten sind, kann bei der federführenden Behörde beantragen,
 dass diese Daten vor Ablauf der Fristen nach Absatz 1 von der Publikationsplattform
 entfernt werden, wenn:
+
+13
+
+170.512.1
+
+Bundesbehörden im Allgemeinen
+
 a.
 
 die betroffene Person bestätigt, dass sie von der Veröffentlichung Kenntnis
@@ -928,20 +923,16 @@ Aufbereitung der Daten für besondere Bedürfnisse besteht kein Anspruch.
 2 Das Herunterladen von Daten zu Verwertungszwecken ist unentgeltlich. Für Da-
 
 tenlieferungen werden Gebühren erhoben.
-
-14
-
-Publikationsverordnung
-
 Art. 49
-
-170.512.1
 
 Auflagen für die Verwertung von Daten
 
 1 Für die Verwertung von Daten nach Artikel 48 gelten die folgenden Bestimmun-
 
 gen:
+
+14
+
 a.
 
 Die Daten dürfen inhaltlich nicht verändert werden.
@@ -954,6 +945,10 @@ oder weiteren Zusätzen unterscheiden.
 c.
 
 Sie sind mit folgendem Hinweis zu versehen: «Dies ist keine amtliche Veröffentlichung. Massgebend ist allein die Veröffentlichung durch die Bundeskanzlei.»
+
+Publikationsverordnung
+
+170.512.1
 
 d.
 
@@ -1001,18 +996,22 @@ lichen Veröffentlichungen nach Artikel 7 Absatz 4 PublG eingesehen werden.
 
 die Publikationsplattform vorübergehend aus, so übermittelt die BK auf
 Anfrage Texte der AS und des BBl.
-
-15
-
-170.512.1
 Art. 51
-
-Bundesbehörden im Allgemeinen
 
 Gebühren
 
 Die Gebühren für den Bezug von elektronischen Daten nach Artikel 48 sowie von
 gedruckten Produkten nach den Artikeln 35 und 36 richten sich nach der Gebührenverordnung Publikationen vom 19. November 201415.
+
+15
+
+SR 172.041.11
+
+15
+
+170.512.1
+
+Bundesbehörden im Allgemeinen
 
 6. Kapitel: Schlussbestimmungen
 Art. 52
@@ -1062,13 +1061,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-15
 16
 17
 
 16
 
-SR 172.041.11
 [AS 2004 4937, 2005 5433 Art. 8 Abs. 2, 2008 5153 Anhang Ziff. 1, 2010 2645]
 Die Änderung kann unter AS 2015 3989 konsultiert werden.
 
