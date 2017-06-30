@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.11"
 title: "Verordnung über die kantonale Einwohnerdatenplattform"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/81340/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/81341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16481"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die kantonale Einwohnerdatenplattform
-vom 8. Oktober 2013 (Stand 1. Januar 2017)
+vom 8. Oktober 2013 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -69,8 +69,9 @@ nGS 2013-016
 15. Schulpsychologischer Dienst;
 16. Dienst für Informatikplanung;
 17. Amt für Raumentwicklung und Geoinformation;
-17bis.* Amt für Umwelt und Energie;
+17bis.* Amt für Umwelt;
 17ter.* Abteilung Wohnbauförderung im Generalsekretariat des Baudepartementes;
+17quater* Amt für Wasser und Energie;
 18. Ausweisstelle im Migrationsamt;
 19. Strassenverkehrs- und Schifffahrtsamt;
 20. Amt für Militär und Zivilschutz;
@@ -153,7 +154,9 @@ Erlass
 Art. 2, Abs. 1, 1bis.
 Art. 2, Abs. 1, 6bis.
 Art. 2, Abs. 1, 17bis.
+Art. 2, Abs. 1, 17bis.
 Art. 2, Abs. 1, 17ter.
+Art. 2, Abs. 1, 17quater
 Art. 2, Abs. 1, 20bis.
 Art. 2, Abs. 1, 22bis.
 Art. 2, Abs. 1, 24bis.
@@ -167,6 +170,8 @@ Grunderlass
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -181,7 +186,9 @@ nGS-Fundstelle
 2017-008
 2014-045
 2017-008
+2017-043
 2017-008
+2017-043
 2017-008
 2017-008
 2017-008
@@ -195,7 +202,9 @@ Erlassdatum
 22.11.2016
 29.04.2014
 22.11.2016
+16.05.2017
 22.11.2016
+16.05.2017
 22.11.2016
 22.11.2016
 22.11.2016
@@ -209,7 +218,9 @@ Vollzugsbeginn
 01.01.2017
 29.04.2014
 01.01.2017
+01.07.2017
 01.01.2017
+01.07.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -231,6 +242,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 2013-016
@@ -245,6 +258,8 @@ nGS-Fundstelle
 2017-008
 2017-008
 2017-008
+2017-043
+2017-043
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -260,6 +275,8 @@ Erlassdatum
 22.11.2016
 22.11.2016
 22.11.2016
+16.05.2017
+16.05.2017
 
 4
 
@@ -276,6 +293,8 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2017
+01.07.2017
 
 Bestimmung
 Erlass
@@ -290,3 +309,5 @@ Art. 2, Abs. 1, 24bis.
 Art. 2, Abs. 1, 28bis.
 Art. 3, Abs. 1
 Art. 3, Abs. 2
+Art. 2, Abs. 1, 17bis.
+Art. 2, Abs. 1, 17quater
