@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "10"
 title: "Stimmrechtsgesetz"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/57010/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/57013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10788"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 10
 Stimmrechtsgesetz
 (StRG)
-vom 25. Oktober 1988 (Stand 1. September 2015)
+vom 25. Oktober 1988 (Stand 1. Juli 2017)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985 1, *
@@ -324,8 +324,7 @@ Streichungen, sofern der Stimmberechtigte das Stimmrecht noch nicht ausgeübt
 hat und im Stimmregister zu streichen ist wegen
 1.
 Tod,
-2.
-rechtskräftiger Entmündigung nach Artikel 369 des Zivilgesetzbuches 7 oder
+2. * rechtskräftiger Errichtung einer umfassenden Beistandschaft wegen dauernder Urteilsunfähigkeit (Art. 398 ZGB7) oder
 3.
 nachgewiesener Aufgabe des politischen Wohnsitzes; vorbehalten bleibt
 § 6.
@@ -3330,6 +3329,7 @@ Titel 1
 § 13 Abs. 1, d.
 § 14
 § 15
+§ 16 Abs. 1, a., 2.
 § 18 Abs. 3
 § 18 Abs. 3
 § 19 Abs. 1
@@ -3363,7 +3363,6 @@ Titel 1
 § 33 Abs. 3
 § 33 Abs. 6
 § 34
-§ 36
 
 28.04.2008
 19.03.2007
@@ -3389,6 +3388,7 @@ Titel 1
 27.05.2002
 27.05.2002
 27.05.2002
+12.12.2016
 01.02.1999
 10.05.2010
 10.05.2010
@@ -3422,7 +3422,6 @@ Titel 1
 21.03.1994
 21.03.1994
 21.03.1994
-19.03.2007
 
 01.08.2008
 01.01.2008
@@ -3448,6 +3447,7 @@ Titel 1
 01.10.2002
 01.10.2002
 01.10.2002
+01.07.2017
 01.05.1999
 01.01.2011
 01.08.2010
@@ -3481,7 +3481,6 @@ Titel 1
 01.10.1994
 01.10.1994
 01.10.1994
-01.01.2008
 
 geändert
 geändert
@@ -3510,6 +3509,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3539,7 +3539,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 geändert
 
 Fundstelle G
@@ -3569,6 +3568,7 @@ G 1994 189
 G 2002 193
 G 2002 193
 G 2002 193
+G 2017-017
 G 1999 73
 G 2010 129
 G 2010 193
@@ -3602,10 +3602,10 @@ G 1994 189
 G 1994 189
 G 1994 189
 G 1994 189
-G 2007 108
 
 Nr. 10
 Element
+§ 36
 § 37
 § 37 Abs. 2, c.
 § 37 Abs. 4
@@ -3670,10 +3670,10 @@ Titel 4.2.6
 Titel 4.2.7
 § 70
 § 71 Abs. 2, c .
-§ 72
 
 55
 Beschlussdatum
+19.03.2007
 21.03.1994
 28.04.2008
 19.03.2007
@@ -3738,9 +3738,9 @@ Beschlussdatum
 27.05.2002
 27.05.2002
 27.05.2002
-21.03.1994
 
 Inkrafttreten
+01.01.2008
 01.10.1994
 01.08.2008
 01.01.2008
@@ -3805,12 +3805,12 @@ Inkrafttreten
 01.10.2002
 01.10.2002
 01.10.2002
-01.10.1994
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -3872,9 +3872,9 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
-geändert
 
 Fundstelle G
+G 2007 108
 G 1994 189
 G 2008 247
 G 2007 108
@@ -3939,10 +3939,10 @@ G 2010 193
 G 2002 193
 G 2002 193
 G 2002 193
-G 1994 189
 
 56
 Element
+§ 72
 § 72 Abs. 1
 § 72 Abs. 1, a.
 § 72 Abs. 1, d.
@@ -4007,10 +4007,10 @@ Titel 4.6.2
 § 112
 § 115 Abs. 3
 § 122
-§ 122 Abs. 3
 
 Nr. 10
 Beschlussdatum
+21.03.1994
 27.05.2002
 10.05.2010
 27.05.2002
@@ -4075,9 +4075,9 @@ Beschlussdatum
 21.03.1994
 19.03.2007
 21.03.1994
-27.05.2002
 
 Inkrafttreten
+01.10.1994
 01.10.2002
 01.08.2010
 01.10.2002
@@ -4142,9 +4142,9 @@ Inkrafttreten
 01.10.1994
 01.01.2008
 01.10.1994
-01.10.2002
 
 Änderung
+geändert
 geändert
 geändert
 eingefügt
@@ -4209,9 +4209,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 Fundstelle G
+G 1994 189
 G 2002 193
 G 2010 193
 G 2002 193
@@ -4276,10 +4276,10 @@ G 2007 108
 G 1994 189
 G 2007 108
 G 1994 189
-G 2002 193
 
 Nr. 10
 Element
+§ 122 Abs. 3
 § 123 Abs. 1
 § 123 Abs. 2
 § 125 Abs. 1, d.
@@ -4345,6 +4345,7 @@ Anhang 1
 
 57
 Beschlussdatum
+27.05.2002
 19.03.2007
 19.03.2007
 19.03.2007
@@ -4409,6 +4410,7 @@ Beschlussdatum
 18.06.2012
 
 Inkrafttreten
+01.10.2002
 01.01.2008
 01.01.2008
 01.01.2008
@@ -4477,6 +4479,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -4537,6 +4540,7 @@ aufgehoben
 Inhalt geändert
 
 Fundstelle G
+G 2002 193
 G 2007 108
 G 2007 108
 G 2007 108
@@ -5653,6 +5657,7 @@ Beschlussdatum
 17.06.2013
 16.03.2015
 16.03.2015
+12.12.2016
 
 61
 Inkrafttreten
@@ -5718,6 +5723,7 @@ Inkrafttreten
 01.07.2014
 01.09.2015
 01.06.2015
+01.07.2017
 
 Element
 Ingress
@@ -5782,6 +5788,7 @@ Anhang 1
 § 149 Abs. 3
 § 152 Abs. 1
 § 157 Abs. 3
+§ 16 Abs. 1, a., 2.
 
 Änderung
 geändert
@@ -5838,6 +5845,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
 geändert
 geändert
 geändert
@@ -5910,6 +5918,7 @@ G 2014 41
 G 2014 41
 G 2015 197
 G 2015 161
+G 2017-017
 
 Nr. 10-A1
 
