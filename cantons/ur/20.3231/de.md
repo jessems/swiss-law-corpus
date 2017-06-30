@@ -1,216 +1,185 @@
 ---
 jurisdiction: "UR"
 number: "20.3231"
-title: "KONKORDAT der Kantone Uri, Schwyz und Zug betreffend die Psychiatrische Klinik Oberwil-Zug"
+title: "Konkordat der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung"
 lang: "de"
-version: "1983-02-23"
-source: "https://www.lexfind.ch/tolv/90022/de"
+version: "2017-07-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.3231/versions/793/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18148"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.3231
-KONKORDAT
-der Kantone Uri, Schwyz und Zug
-betreffend die Psychiatrische Klinik Oberwil-Zug
-(Psychiatriekonkordat) 1
-(vom 29. April 1982 2 ; Stand am 1. Januar 2007)
-I.
 
-Allgemeine Bestimmungen
+Konkordat<br>der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung
 
-Artikel 1
+(Psychiatriekonkordat)
 
-Zweck
+Vom 17.03.2016 (Stand 01.07.2017)
 
-Die Kantone Uri, Schwyz und Zug schliessen sich zusammen, um gemeinsam die stationäre und ambulante psychiatrische Versorgung ihrer Bevölkerung nach zeitgemässen medizinischen Grundsätzen in Zusammenarbeit
-mit der Psychiatrischen Klinik Oberwil-Zug (nachstehend Klinik genannt)
-sicherzustellen.
-Artikel 2
+# 1 Zweck und Rechtsform
 
-Beteiligung
+###### Artikel 1 Zweck
 
-Die Beteiligung der einzelnen Kantone richtet sich nach Massgabe folgender reservierter Bettenzahlen:
-Uri
-15
-Schwyz
-50
-Zug
-85
-Artikel 3
+<sup>1</sup> Die Kantone Uri, Schwyz und Zug stellen gemeinsam die stationäre, teilstationäre und ambulante psychiatrische Versorgung sicher.
 
-Rechtsform
+###### Artikel 2 Rechtsform
 
-1 Uri, Schwyz und Zug bilden unter dem Namen «Konkordat betreffend die
+<sup>1</sup> Die Kantone bilden unter dem Namen «Konkordat der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung (Psychiatriekonkordat)» eine öffentlich-rechtliche Körperschaft.
 
-Psychiatrische Klinik Oberwil-Zug (Psychiatriekonkordat)» eine öffentlichrechtliche Körperschaft mit eigener Rechtspersönlichkeit.
-2 Sitz des Konkordates ist Zug.
-Artikel 4
+<sup>2</sup> Die Körperschaft hat eigene Rechtspersönlichkeit mit Sitz in Zug.
 
-Vertrag
+# 2 Organisation des Konkordats
 
-1 Das Konkordat schliesst mit der Kongregation der Barmherzigen Brüder,
+###### Artikel 3 Organe
 
-Zug (nachstehend Kongregation genannt), einen Vertrag ab.
-2 Die Kongregation garantiert im Vertrag die Unterbringung von Psychisch-
+<sup>1</sup> Organe des Konkordats sind:
 
-kranken in der Klinik nach Massgabe der Bedürfnisse der Konkordatskantone.
-3 Das Konkordat subventioniert im Rahmen des Vertrages:
-a) Betrieb und Anschaffungen der bestehenden Klinik;
-b) Planung, Bau, Betrieb und Anschaffungen des neuen Klinikbetriebes
-(Neubau und Umbau des Klinikgebäudes 3 .
-___________
-1
-2
-3
+- a) die Regierungen der drei Kantone
+- b) der Konkordatsrat
 
-Beitritt Uri mit LRB vom 23. Februar 1983
-AB vom 11. März 1983
-Beitritt Uri mit LRB vom 23. Februar 1983
+###### Artikel 4 Zusammensetzung des Konkordatsrats
 
-1
+<sup>1</sup> Der Konkordatsrat besteht aus sieben Mitgliedern.
 
-20.3231
-II. Beiträge der einzelnen Konkordatskantone
-Artikel 5
+<sup>2</sup> Uri und Schwyz bestellen je zwei, Zug drei Mitglieder. Die Kantone sind für deren Entschädigung zuständig.
 
-Aufteilung der Kosten
+<sup>3</sup> Die Präsidentin oder der Präsident des Konkordatsrats ist die Vorsteherin oder der Vorsteher der zuständigen Direktion des Kantons Zug. Diese führt auch das Sekretariat.
 
-Die Beiträge, die das Konkordat gemäss Vertrag leistet, werden unter die
-einzelnen Konkordatskantone wie folgt aufgeteilt:
-a) nach Massgabe der Anzahl Pflegetage aus den einzelnen Konkordatskantonen:
-1. Defizitbeiträge vor Inbetriebnahme des neuen Klinikbetriebes (Artikel
-3 des Vertrages);
-2. Anschaffungsbeiträge vor Inbetriebnahme des neuen Klinikbetriebes
-(Artikel 4 des Vertrages);
-b) nach Massgabe der reservierten Bettenzahl durch die einzelnen Kantone:
-1. Beiträge an die Planungskosten für den Neubau der Klinik und den
-Umbau des Klinikgebäudes 1 (Artikel 5 des Vertrages);
-2. Beiträge für Neu-, An- und Umbauten (Artikel 6 Absatz 1 des Vertrages);
-3. Anschaffungsbeiträge nach Inbetriebnahme des neuen Klinikbetriebes (Artikel 6 Absatz 2 des Vertrages);
-c) Defizitbeiträge nach Inbetriebnahme des neuen Klinikbetriebes (Artikel 7
-Absatz 2 des Vertrages): je 50 Prozent nach Massgabe der reservierten
-Bettenzahl und der Anzahl Pflegetage aus den Konkordatskantonen.
-Artikel 6
+###### Artikel 5 Aufgaben der Regierungen
 
-Standortbeitrag
+<sup>1</sup> Die Regierungen:
 
-Der Kanton Zug leistet einen einmaligen Standortbeitrag von 10 Prozent der
-gesamten Kosten für den Neubau der Klinik und den Umbau des Klinikgebäudes 1; mindestens aber drei Millionen Franken.
-III. Organisation
-Artikel 7
+- a) genehmigen die Leistungsaufträge des Konkordats und beschliessen die damit verbundenen Ausgaben
+- b) genehmigen die Geschäftsordnung des Konkordatsrats
+- c) gewähren Garantien für Verbindlichkeiten der Betriebsgesellschaft
+- d) sind für alle weiteren Geschäfte des Konkordats zuständig, die nicht ausdrücklich dem Konkordatsrat zugewiesen sind
 
-Organe
+<sup>2</sup> Ein Beschluss gemäss Absatz 1 benötigt die Zustimmung aller drei Regierungen.
 
-Organe des Konkordates sind:
-a) die Regierungen der Konkordatskantone;
-b) der Konkordatsrat;
-c) die Finanzkontrolle des Kantons Zug.
-Artikel 8
+<sup>3</sup> Die Regierungen entscheiden bei Geschäften gemäss Absatz 1 Buchstaben a bis c abschliessend.
 
-Aufgaben der Regierungen
+###### Artikel 6 Aufgaben des Konkordatsrats
 
-1 Die Regierungen der Konkordatskantone beschliessen über alle Geschäf-
+<sup>1</sup> Der Konkordatsrat:
 
-te, für die sie gemäss Vertrag und gemäss Konkordat zuständig sind.
-2
+- a) verabschiedet die psychiatrische Versorgungsplanung abschliessend
+- b) erteilt ausschliesslich die Leistungsaufträge im Rahmen des gemeinsam definierten Bedarfs
+- c) erlässt die Geschäftsordnung des Konkordatsrats
+- d) verabschiedet Bericht und Antrag an die Regierungen zur Gewährung von Garantien und zu weiteren Geschäften
+- e) unterbreitet den Regierungen zuhanden der Aktionariatsvertretungen Wahlvorschläge für die Mitglieder des Verwaltungsrats der Betriebsgesellschaft
 
-20.3231
-2 Ein
+<sup>2</sup> Ein Beschluss gemäss Absatz 1 benötigt die Mehrheit der Stimmenden.
 
-Beschluss liegt vor, wenn alle Konkordatsregierungen ihre Zustimmung gegeben haben.
+<sup>3</sup> Der Konkordatsrat entscheidet abschliessend über Ausgaben für die Vorbereitung der Geschäfte gemäss Absatz 1. Diese Ausgaben tragen die Kantone wie folgt:
 
-Artikel 9
+- a) Uri: 10 Prozent
+- b) Schwyz: 45 Prozent
+- c) Zug: 45 Prozent
 
-Zusammensetzung des Konkordatsrates
+# 3 Betriebsgesellschaft
 
-1 Der Konkordatsrat besteht aus 7 Mitgliedern.
-2 Die Kantone Uri und Schwyz bestellen je zwei, der Kanton Zug drei Vertre-
+###### Artikel 7 Sitz und Zweck
 
-ter (inkl. Präsident des Konkordatsrates).
-des Konkordatsrates ist von Amtes wegen der Vorsteher der
-Sanitätsdirektion des Kantons Zug, welche auch das Sekretariat besorgt.
-4 Die Entschädigung der Mitglieder ist Sache der abordnenden Kantone.
-3 Präsident
+<sup>1</sup> Die Kantone gründen eine gemeinnützige Aktiengesellschaft gemäss Artikel 620 Absatz 3 OR (SR 220) (Betriebsgesellschaft) mit Sitz in Zug.
 
-Artikel 10
+<sup>2</sup> Aktionäre sind Uri, Schwyz und Zug.
 
-Aufgaben des Konkordatsrates
+<sup>3</sup> Die Betriebsgesellschaft führt stationäre, teilstationäre und ambulante psychiatrische Einrichtungen und Dienste. Sie kann weitere Leistungen erbringen.
 
-1 Dem Konkordatsrat kommen folgende Aufgaben zu:
+###### Artikel 8 Aktienkapital und Aktien
 
-a) Beschluss über alle Geschäfte, für die gemäss Vertrag der Konkordatsrat zuständig ist;
-b) Bericht und Antrag zu Geschäften, für die gemäss Vertrag die Regierungen der Konkordatskantone zuständig sind.
-2 Beschlüsse werden mit dem absoluten Mehr der Stimmenden getroffen.
-3 Die Geschäftsordnung des Konkordates wird in einem Reglement geregelt, das der Genehmigung der Konkordatsregierungen bedarf.
-Artikel 11
+<sup>1</sup> Das Aktienkapital beträgt 5'000'000 Franken und ist wie folgt eingeteilt:
 
-Finanzkontrolle
+- a) 2000 Aktien Kategorie A zu 2'000 Franken Nennwert
+- b) 2000 Aktien Kategorie B zu 500 Franken Nennwert
 
-1 Die Finanzkontrolle des Kantons Zug prüft jährlich die Budgets und die
+<sup>2</sup> Alle Aktien lauten auf den Namen und sind voll einbezahlt.
 
-Rechnungen der Klinik zuhanden des Konkordatsrates.
-2 Die andern Konkordatskantone sind berechtigt, ein Mitglied ihrer Finanz-
+<sup>3</sup> Jede Aktie gibt das Recht auf eine Stimme und auf einen ihrem Nennwert entsprechenden Anteil am Liquidationsergebnis.
 
-kontrolle an die Prüfungen abzuordnen.
-3 Der Konkordatsrat arbeitet ein Pflichtenheft für die Finanzkontrolle aus, in
+###### Artikel 9 Liberierung und Aktienverteilung
 
-dem geregelt ist:
-1. der Umfang der Prüfungstätigkeit;
-2. der Inhalt der Revisionsberichte;
-3. das Verfahren bei festgestellten Unregelmässigkeiten;
-4. die Entschädigung der Finanzkontrolle der Konkordatskantone für ihre
-Prüfungstätigkeit an der Klinik.
+<sup>1</sup> Das Aktienkapital wird durch eine Bareinlage liberiert. Zur Liberierung leistet Uri eine Bareinlage von 500'000 Franken, Schwyz von 1'650'000 Franken und Zug von 2'850'000 Franken (total 5'000'000 Franken).
 
-3
+<sup>2</sup> Die Kantone erhalten Aktien wie folgt:
 
-20.3231
-IV. Verschiedene Bestimmungen
-Artikel 12
+- a) Uri: 200 Aktien Kategorie A und 200 Aktien Kategorie B
+- b) Schwyz: 500 Aktien Kategorie A und 1300 Aktien Kategorie B
+- c) Zug: 1300 Aktien Kategorie A und 500 Aktien Kategorie B
 
-Vertretung in der Betriebs- und in der Baukommission
+###### Artikel 10 Garantien
 
-Jedem Konkordatskanton steht das Recht zu, mindestens einen Vertreter in
-die Betriebskommission gemäss Artikel 16 des Vertrages und in die Baukommission gemäss Artikel 17 des Vertrages zu entsenden.
-Artikel 13
+<sup>1</sup> Die Regierungen können der Betriebsgesellschaft für ihre Verbindlichkeiten unentgeltliche Garantien gewähren.
 
-Aufnahme weiterer Kantone
+<sup>2</sup> Die Anteile tragen die Kantone wie folgt:
 
-1 Die Kantonsregierungen können weitere Kantone in das Konkordat auf-
+- a) Uri: 10 Prozent
+- b) Schwyz: 45 Prozent
+- c) Zug: 45 Prozent
 
-nehmen.
-stehen den neu aufgenommenen Kantonen dieselben Rechte und
-Pflichten zu wie den Kantonen Uri, Schwyz und Zug. Namentlich darf jeder
-neu aufgenommene Kanton zwei Vertreter in den Konkordatsrat entsenden.
-3 Sie haben einen Anteil an die bereits geleisteten Planungs- und Baubeiträge zu leisten, der von den Konkordatsregierungen festgelegt wird.
-2 Es
+# 4 Klinikgrundstück
 
-Artikel 14
+###### Artikel 11 Eigentum
 
-Verhältnis Konkordat-Vertrag
+<sup>1</sup> Zug kauft das Grundstück Nr. 4963, Gemeinde Zug, vom Verein Barmherzige Brüder Zug zu Alleineigentum, zum Preis von 18'000'000 Franken.
 
-1 Artikel 3-7, 16 und 17 des Vertrages sind integrierender Bestandteil des
+###### Artikel 12 Baurecht
 
-Konkordates.
-2 Im übrigen kann der Vertrag mit Zustimmung der Kongregation und aller
+<sup>1</sup> Auf dem Grundstück Nr. 4963 besteht für die gesamte Fläche und für alle Bauten und Anlagen ein selbstständiges und dauerndes Baurecht für 100 Jahre. Dieses wird entschädigungslos auf die Betriebsgesellschaft übertragen.
 
-Konkordatsregierungen abgeändert werden.
-Artikel 15
+<sup>2</sup> Zug verpflichtet sich, mit der Betriebsgesellschaft rechtzeitig vor Ablauf des Baurechts über eine Verlängerung um weitere 100 Jahre zu verhandeln (Artikel 779l ZGB, SR 210).
 
-Kündigung
+<sup>3</sup> Wird das Baurecht nicht erneuert, fallen die Bauten und Anlagen Zug anheim. Die Heimfallentschädigung (Artikel 779d ZGB) beträgt 100 Prozent des Verkehrswerts aller Bauten und Anlagen zum Zeitpunkt des Heimfalls.
 
-1 Das Konkordat kann unter Einhaltung einer 3jährigen Kündigungsfrist auf
+<sup>4</sup> Die Betriebsgesellschaft bezahlt jährlich einen Baurechtszins. Dieser berechnet sich jährlich auf der Basis des nominellen Kaufpreises von 18'000'000 Franken nach dem Jahresmittel der 10-Jahres-Kassazinssätze der Obligationen der Eidgenossenschaft. Es wird der Durchschnittswert für die zehn vorangehenden Jahre zugrunde gelegt.
 
-das Ende des Kalenderjahres gekündigt werden, frühestens aber 10 Jahre
-nach Inbetriebnahme der neuen Klinik.
-2 Austretende Kantone haben keinen Anspruch auf Rückerstattung bereits
-geleisteter Beiträge.
-Artikel 16
+# 5 Verschiedene Bestimmungen
 
-Rechtskraft
+###### Artikel 13 Übertragung des Klinikbetriebs und der Dienste
 
-Das Konkordat wird nach der Genehmigung durch die zuständigen Organe
-der Konkordatskantone und durch den Bundesrat am 1. Januar 1983
-rechtskräftig.
+<sup>1</sup> Der Klinikbetrieb wird mit ausgeglichener Bilanz zu Buchwerten und entschädigungslos auf die Betriebsgesellschaft übertragen.
 
-4
+<sup>2</sup> Die Kantone stellen sicher, dass die Dienste mit Sitz in ihrem Kanton mit ausgeglichener Bilanz zu Buchwerten und entschädigungslos auf die Betriebsgesellschaft übertragen werden. Davon ausgenommen sind Eventualverpflichtungen gegenüber der Personalvorsorgeeinrichtung der Betriebsgesellschaft. Jede Regierung entscheidet über allfällige Ausgaben zum Ausgleich der Bilanz abschliessend.
+
+###### Artikel 14 Kündigung des Konkordats
+
+<sup>1</sup> Jeder Kanton kann das Konkordat mit einer Kündigungsfrist von drei Jahren auf Ende eines Kalenderjahrs kündigen.
+
+<sup>2</sup> Ein austretender Kanton hat keinen Anspruch auf Rückerstattung bereits geleisteter Beiträge. Absätze 3 und 4 bleiben vorbehalten.
+
+<sup>3</sup> Ein austretender Kanton bietet seine Aktien zum Nennwert und nach Beteiligung am Aktienkapital den verbleibenden Kantonen an.
+
+<sup>4</sup> Nehmen die verbleibenden Kantone das Angebot an, wird das Konkordat entsprechend angepasst.
+
+<sup>5</sup> Lehnt einer der verbleibenden Kantone das Angebot ab, wird das Konkordat mit Ablauf der Kündigungsfrist aufgehoben. Die Betriebsgesellschaft wird verkauft oder liquidiert. Der Erlös wird den drei Kantonen im Verhältnis zu deren Beteiligungen am Aktienkapital verteilt.
+
+###### Artikel 15 Übergangsbestimmungen
+
+<sup>1</sup> Die zum Zeitpunkt des Inkrafttretens dieses Konkordats gültigen Leistungsaufträge der Konkordatskantone für ambulante, teilstationäre und stationäre psychiatrische Einrichtungen und Dienste bleiben bis zum Inkrafttreten der Leistungsaufträge des Konkordats gültig.
+
+<sup>2</sup> Der Konkordatsrat erteilt die Leistungsaufträge nach Artikel 6 Absatz 1 Buchstabe b erstmals bis spätestens am 31. Dezember 2018.
+
+<sup>3</sup> Der Konkordatsrat kann anstelle der Betriebsgesellschaft bis zu deren Gründung notwendige Rechtshandlungen vornehmen.
+
+###### Artikel 16 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Psychiatriekonkordat vom 29. April 1982 wird mit dem Inkrafttreten dieses Konkordats aufgehoben.
+
+###### Artikel 17 Inkrafttreten des Konkordats
+
+<sup>1</sup> Das Konkordat tritt nach Zustimmung der zuständigen Organe aller drei Kantone am 1. Juli 2017 in Kraft.
+
+AB 07.10.2016
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 17.03.2016 | 01.07.2017 | Erlass | Erstfassung | AB 07.10.2016 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.03.2016 | 01.07.2017 | Erstfassung | AB 07.10.2016 |
