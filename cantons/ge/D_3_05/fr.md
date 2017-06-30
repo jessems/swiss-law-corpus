@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/170881/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/170884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ c) des personnes physiques et des personnes morales, un impôt complémentaire s
 Chapitre I Impôts directs sur le revenu et la fortune des personnes physiques
 Section 1 Dispositions générales
 [Art. 2, 3, 4, 5, 6, 7, 8, 9] (204)
-Art. 10(161) Imposition des époux
+Art. 10(161)
 1 (203)
 [2 à 7 ] (210)
 8 (211)
@@ -1958,8 +1958,8 @@ a) jusqu’à 3 500 kg
 
 b) plus de 3 500 kg 153 F (95)
 
-Art. 421 (95) Taxis, ambulances
-L’impôt sur les taxis et les ambulances est de 128 F.
+Art. 421 (247) Ambulances
+L'impôt sur les ambulances est de 128 F.
 Art. 422 (95) Remorques
 1 Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à raison de 35 F par tranche ou fraction de tranche de 500 kg. (209)
 2 Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à raison de 10 F par tranche ou fraction de tranche de 500 kg. (209)
@@ -2314,7 +2314,7 @@ a. : 394/2
 48. n. : (d. : 355/2 >> 355/3) 355/2, 372;
 15.11.1958 01.04.1959
 n.t. : 111/1d
-Création du RSG
+Création du rs/GE
 49. n. : 424; n.t. : 423/1
 23.12.1958 01.01.1959
 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958)
@@ -2834,6 +2834,7 @@ a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 n.t. : 303/2, 314/2, 314/3, 315/1, 318B;
 a. : 312, 313/3, 313/4, 314/4
 246. n. : (d. : 295A/4 >> 295A/5) 295A/4
+247. n.t. : 421
 
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
@@ -2844,3 +2845,4 @@ a. : 312, 313/3, 313/4, 314/4
 15.10.2015 19.12.2015
 
 23.09.2016 19.11.2016
+13.10.2016 01.07.2017
