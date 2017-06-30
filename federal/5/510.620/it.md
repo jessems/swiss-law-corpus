@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20170101-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -719,7 +719,11 @@ servizio per la trasformazione tra i sistemi e i quadri di riferimento ufficiali
 
 e.
 
-accesso interconnesso ai geodati di base.
+accesso interconnesso ai geodati di base;
+
+f.6
+
+servizi degli indirizzi.
 
 Sezione 10: Scambio di dati tra autorità
 Art. 37
@@ -754,18 +758,23 @@ Protezione dei dati e tutela del segreto
 1 Il servizio ricevente è responsabile dell’osservanza delle prescrizioni in materia di
 
 protezione dei dati e di tutela del segreto.
+
+6
+
+10
+
+Introdotta n. II 2 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle
+abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+
+Geoinformazione. O
+
+510.620
+
 2 Il
 
 servizio mittente informa il servizio ricevente dell’esistenza di prescrizioni
 particolari.
-
-10
-
-Geoinformazione. O
-
 Art. 40
-
-510.620
 
 Comunicazione a terzi
 
@@ -811,7 +820,7 @@ c.
 
 entità stimata delle riscossioni di emolumenti.
 
-Art. 42a6
+Art. 42a7
 
 Organizzazioni internazionali
 
@@ -820,23 +829,9 @@ Organizzazioni internazionali
 diritto internazionale è considerato scambio di dati tra autorità.
 2 Esso è gratuito, sempre che il diritto internazionale non preveda un’indennità.
 
-Sezione 11:
-Principi su cui si fonda la riscossione dell’emolumento da parte della
-Confederazione
-Art. 437
-
-Campo di applicazione della sezione
-
-1 La presente sezione si applica a tutte le decisioni e a tutti i servizi per i quali sono
-
-riscossi emolumenti conformemente alla presente ordinanza.
-
-6
 7
 
 Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6189).
 
 11
 
@@ -844,17 +839,28 @@ Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 201
 
 Organizzazione e amministrazione militare
 
+Sezione 11:
+Principi su cui si fonda la riscossione dell’emolumento da parte della
+Confederazione
+Art. 438
+
+Campo di applicazione della sezione
+
+1 La presente sezione si applica a tutte le decisioni e a tutti i servizi per i quali sono
+
+riscossi emolumenti conformemente alla presente ordinanza.
 2 La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
 
 LGI né all’utilizzazione da parte di autorità nel quadro del rispettivo mandato legale.
 È fatto salvo l’articolo 41.
-Art. 43a8
+Art. 43a9
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Nella misura in cui la presente ordinanza non preveda disciplinamenti speciali, sono
-applicabili le disposizioni dell’ordinanza generale dell’8 settembre 20049 sugli emolumenti.
-Art. 4410
+applicabili le disposizioni dell’ordinanza generale dell’8 settembre 200410 sugli
+emolumenti.
+Art. 4411
 
 Calcolo dell’emolumento
 
@@ -896,17 +902,7 @@ ceduti nell’ambito dell’utilizzazione commerciale.
 lumento di base per l’utilizzazione commerciale indipendentemente dal fatto che i
 geodati di base impiegati siano stati ottenuti presso l’Ufficio federale competente o
 presso terzi.
-4 Chi è titolare di un’autorizzazione all’utilizzazione commerciale e non presenta un
 
-prodotto finale entro 12 mesi o entro un termine più lungo convenuto per contratto è
-tenuto al pagamento dell’emolumento di base conformemente al capoverso 2 lettera a.
-Art. 4511
-
-Sconti
-
-1 Nelle tariffe degli emolumenti del Dipartimento possono essere previsti sconti in
-
-base:
 8
 9
 10
@@ -914,15 +910,28 @@ base:
 
 12
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-RS 172.041.1
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+RS 172.041.1
 Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6189).
 
 Geoinformazione. O
 
+510.620
+
+4 Chi è titolare di un’autorizzazione all’utilizzazione commerciale e non presenta un
+
+prodotto finale entro 12 mesi o entro un termine più lungo convenuto per contratto è
+tenuto al pagamento dell’emolumento di base conformemente al capoverso 2 lettera a.
+Art. 4512
+
+Sconti
+
+1 Nelle tariffe degli emolumenti del Dipartimento possono essere previsti sconti in
+
+base:
 a.
 
 all’intensità dell’utilizzazione;
@@ -943,13 +952,11 @@ e.
 
 alla cifra d’affari.
 
-510.620
-
 2 Gli sconti sono calcolati moltiplicando l’emolumento di base per un fattore di
 
 sconto. Possono essere cumulati, tranne in presenza di diversi sconti in base a diversi
 generi particolari di utilizzazione.
-Art. 45a12
+Art. 45a13
 
 Sconti in caso di utilizzazione per uso privato
 
@@ -959,7 +966,7 @@ sità della loro utilizzazione per uso privato o in seguito a una loro trasforma
 concesso uno sconto.
 2 Per gli abbonati è applicato un fattore di sconto particolare.
 
-Art. 45b13
+Art. 45b14
 
 Sconti in caso di utilizzazione commerciale
 
@@ -970,6 +977,11 @@ a una loro trasformazione, è concesso uno sconto.
 2 Per i seguenti generi particolari di utilizzazione commerciale sono applicabili i
 
 fattori di sconto indicati qui di seguito. L’utente:
+
+12
+13
+14
+
 a.
 
 è un’istituzione o un’organizzazione di utilità pubblica esentata dall’obbligo
@@ -988,19 +1000,25 @@ d.
 
 utilizza i dati in mezzi didattici: 0,5;
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+
+13
+
+510.620
 e.
+
+Organizzazione e amministrazione militare
 
 utilizza i dati per trasmetterli ad abbonati: 0,3.
 
-Art. 45c14
+Art. 45c15
 
 Sconti in base alla quantità e alla cifra d’affari
 
 1 Sono concessi sconti di quantità in base:
-
-12
-13
-14
 
 a.
 
@@ -1014,22 +1032,12 @@ c.
 
 al numero di transazioni.
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-
-13
-
-510.620
-
-Organizzazione e amministrazione militare
-
 2 Per la rivendita di prodotti editoriali è concesso uno sconto sulla cifra d’affari in
 
 base alla cifra d’affari per anno civile.
 3 Gli sconti giusta il capoverso 1 lettere a e c non possono essere cumulati.
 
-Art. 45d15
+Art. 45d16
 
 Costi di approntamento fissi
 
@@ -1044,7 +1052,7 @@ b.
 approntamento in rete (online) in forma digitale: 30 franchi al massimo per
 ogni ordinazione pervenuta o 3000 franchi al massimo l’anno per ogni collegamento.
 
-Art. 45e16
+Art. 45e17
 
 Costi di approntamento variabili
 
@@ -1070,20 +1078,11 @@ del Dipartimento.
 3 Con gli abbonati e con gli utenti commerciali può essere convenuto per contratto
 
 un emolumento forfettario per un numero determinato o illimitato di unità di informazione o di utilizzazioni di un geoservizio.
-Art. 45f17
+Art. 45f18
 
 Costi di trasporto
 
 1 Le spese di porto sono fatturate conformemente alle tariffe della Posta svizzera.
-2 Se, per ragioni tecniche o su richiesta della persona che effettua l’ordinazione, il
-
-trasporto ha luogo da parte di altri fornitori di servizi di trasporto, sono fatturati i
-costi di trasporto effettivi.
-Art. 4618
-
-Emolumenti forfettari
-
-1 Sono riscossi emolumenti forfettari per:
 
 15
 16
@@ -1091,6 +1090,25 @@ Emolumenti forfettari
 18
 
 14
+
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+
+Geoinformazione. O
+
+510.620
+
+2 Se, per ragioni tecniche o su richiesta della persona che effettua l’ordinazione, il
+
+trasporto ha luogo da parte di altri fornitori di servizi di trasporto, sono fatturati i
+costi di trasporto effettivi.
+Art. 4619
+
+Emolumenti forfettari
+
+1 Sono riscossi emolumenti forfettari per:
 
 a.
 
@@ -1100,14 +1118,6 @@ b.
 
 casi particolari di pubblicazione di geodati di base;
 
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6189).
-
-Geoinformazione. O
-
 c.
 
 software;
@@ -1115,8 +1125,6 @@ software;
 d.
 
 rapporti e studi;
-
-510.620
 
 e.
 
@@ -1155,7 +1163,7 @@ i costi di trasporto conformemente all’articolo 45f.
 
 3 Le rimanenti disposizioni degli articoli 44–45f non sono applicabili.
 
-Art. 46a19
+Art. 46a20
 
 Tariffe degli emolumenti
 
@@ -1169,6 +1177,10 @@ Esenzione dagli emolumenti
 1 Sono esentati dagli emolumenti per l’utilizzazione dei geodati di base della Con-
 
 federazione, fatta eccezione per i costi di approntamento e di distribuzione:
+
+19
+20
+
 a.
 
 gli istituti di formazione pubblici della Confederazione, dei Cantoni e dei
@@ -1178,7 +1190,16 @@ b.
 
 gli istituti di ricerca della Confederazione e dei Cantoni: in caso di utilizzazione per uso privato;
 
+Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6189).
+Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
+
+15
+
+510.620
 c.
+
+Organizzazione e amministrazione militare
 
 le organizzazioni di utilità pubblica esentate dall’obbligo fiscale: per tutte le
 utilizzazioni, ad eccezione della trasmissione a terzi.
@@ -1192,25 +1213,16 @@ subiscono una profonda trasformazione e la loro esportazione è dimostrata; o
 
 b.
 
-subiscono una profonda trasformazione all’estero e sono ivi distribuiti.20
+subiscono una profonda trasformazione all’estero e sono ivi distribuiti.21
 
 2 Nei casi di cui al capoverso 1 può essere riscosso un emolumento se le domande di
 
 accesso e di utilizzazione:
 a.
-19
-20
 
 sono manifestamente insensate, abusive o di contenuto querulomane;
-Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6189).
-Introdotto dal n. I dell’O del 28 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1791).
 
-15
-
-510.620
 b.
-
-Organizzazione e amministrazione militare
 
 necessitano di un onere di elaborazione straordinario, ad esempio perché
 implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
@@ -1223,7 +1235,7 @@ Organo di coordinamento
 1 Per il coordinamento nel settore della geoinformazione della Confederazione è
 
 istituito un organo di coordinamento ai sensi dell’articolo 55 della legge del
-21 marzo 199721 sull’organizzazione del Governo e dell’Amministrazione.
+21 marzo 199722 sull’organizzazione del Governo e dell’Amministrazione.
 2 L’organo di coordinamento ha i compiti seguenti:
 
 a.
@@ -1259,23 +1271,26 @@ Art. 49
 Identificatore
 
 A tutti i geodati di base è attribuito un identificatore numerico univoco. L’identificatore è stabilito nell’allegato 1.
+
+21
+22
+
+16
+
+Introdotto dal n. I dell’O del 28 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1791).
+RS 172.010
+
+Geoinformazione. O
+
 Art. 50
+
+510.620
 
 Partecipazione dei Cantoni e consultazione di organizzazioni
 
 Nel quadro della preparazione di norme tecniche e di altri criteri stabiliti dalla Confederazione rientranti nel campo d’applicazione della presente ordinanza e non
 concernenti esclusivamente l’Amministrazione federale, la Confederazione assicura
 in maniera adeguata la partecipazione dei Cantoni e la consultazione delle organizzazioni partner.
-
-21
-
-16
-
-RS 172.010
-
-Geoinformazione. O
-
-510.620
 
 Sezione 13: Inosservanza di prescrizioni d’ordine
 Art. 51
@@ -1318,12 +1333,26 @@ Disposizioni transitorie
 di cinque anni dall’entrata in vigore della presente ordinanza. Se la presente ordinanza rimanda a norme e ad altri criteri tecnici non ancora esistenti al momento
 della sua entrata in vigore, il termine transitorio è valevole a partire dal momento in
 cui dette norme e direttive sono comunicate ai Cantoni.
-1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200922 sul
-Catasto delle restrizioni di diritto pubblico della proprietà.23
+1bis Per i geodati di base che rappresentano restrizioni di diritto pubblico della proprietà si applicano gli articoli 25–30 dell’ordinanza del 2 settembre 200923 sul
+Catasto delle restrizioni di diritto pubblico della proprietà.24
 2 Per
 
 il passaggio del sistema e del quadro di riferimento planimetrici da
 CH1903/MN03 a CH1903+/MN95 sono stabiliti i seguenti termini transitori:
+
+23
+24
+
+RS 510.622.4
+Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
+pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
+
+17
+
+510.620
+
+Organizzazione e amministrazione militare
+
 a.
 
 per il passaggio nell’ambito dei dati di riferimento: entro il 31 dicembre
@@ -1335,19 +1364,7 @@ per il passaggio nell’ambito dei rimanenti geodati di base: entro il 31 dicemb
 
 3 L’articolo 4 capoverso 1 lettera a sarà abrogato il 1° gennaio 2021.
 
-22
-23
-
-RS 510.622.4
-Introdotto dal n. 2 dell’all. all’O del 2 set. 2009 sul Catasto delle restrizioni di diritto
-pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
-
-17
-
-510.620
-Art. 53a24
-
-Organizzazione e amministrazione militare
+Art. 53a25
 
 Disposizioni transitorie della modifica del 18 novembre 2009
 
@@ -1364,7 +1381,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
-24
+25
 
 18
 
@@ -1374,7 +1391,7 @@ Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2
 
 Geoinformazione. O
 
-Allegato 125
+Allegato 126
 (art. 1 cpv. 2)
 
 Servizio
@@ -1459,29 +1476,10 @@ A
 
 5
 
-RS 210
-art. 949a cpv. 3,
-970 cpv. 2
-RS 211.432.1
-art. 26 cpv. 1
-lett. a, 27
-
-Cantoni
-[UFG]
-
-A
-
-7
-
 Dati della navigazione
 aerea
-Registro fondiario:
-designazione del fondo,
-descrizione del fondo,
-proprietario, forma di
-proprietà, data di acquisto
 
-25
+26
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -1503,8 +1501,9 @@ del 23 ott. 2013 sui sistemi d’informazione nel campo dell’agricoltura (RU 2
 dal n. II 2 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di
 conflitti armati, catastrofi e situazioni d’emergenza (RU 2014 3555), dal n. III dell’O del
 28 ott. 2015 (RU 2015 4581), dal n. 1 dell’all. 6 all’O del 4 dic. 2015 sui rifiuti (RU 2015
-5699) e dal n. II 1 dell’all. all’O del 17 ago. 2016, in vigore dal 1° gen. 2017 (RU 2016
-3215).
+5699), dal n. II 1 dell’all. all’O del 17 ago. 2016 (RU 2016 3215) e dal n. II 2 dell’all. 2
+all’O del 9 giu. 2017 sul Registro federale degli edifici e delle abitazioni, in vigore dal 1°
+lug. 2017 (RU 2017 3459).
 
 19
 
@@ -1515,26 +1514,51 @@ Organizzazione e amministrazione militare
 Cantoni
 [UFG]
 
+A
+
+7
+
+Registro fondiario:
+ulteriori dati conformemente a eGRISDM
+
+RS 210 art. 949a
+cpv. 3, 970
+RS 211.432.1
+art. 26 cpv. 1
+lett. b e c, 98,
+101 segg.
+
+Cantoni
+[UFG]
+
 B
 
+8
+
 Registro federale degli
-edifici e delle abitazioni
+edifici e delle abitazioni:
+dati con livello di
+autorizzazione all’accesso
+A secondo l’allegato 1
+dell’ordinanza del 9
+giugno 2017 sul Registro
+federale degli edifici e
+delle abitazioni
+Registro delle imprese e
+degli stabilimenti
 
 RS 431.01
 art. 10
 RS 431.841
-art. 1 segg.
+art. 1 ss.
 
 UST
 
-B
+A
 
 X
 
 9
-
-Registro delle imprese e
-degli stabilimenti
 
 RS 431.01
 art. 10
@@ -1620,6 +1644,59 @@ X
 
 15
 
+20
+
+Identificatore
+
+RS 210
+art. 949a cpv. 3,
+970 cpv. 2
+RS 211.432.1
+art. 26 cpv. 1
+lett. a, 27
+
+Servizio di telecaricamento
+
+Registro fondiario:
+designazione del fondo,
+descrizione del fondo,
+proprietario, forma di
+proprietà, data di acquisto
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
 Inventario federale delle
 vie di comunicazione
 storiche
@@ -1657,46 +1734,6 @@ A
 X
 
 17
-
-20
-
-Identificatore
-
-RS 210 art. 949a
-cpv. 3, 970
-RS 211.432.1
-art. 26 cpv. 1
-lett. b e c, 98,
-101 segg.
-
-Servizio di telecaricamento
-
-Registro fondiario:
-ulteriori dati conformemente a eGRISDM
-
-Livello di autorizzazione
-all'accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-8
-
-510.620
 
 Inventario federale dei
 RS 451 art. 5
@@ -1816,6 +1853,42 @@ UFC
 
 A
 
+Inventario federale dei siti
+di riproduzione di anfibi
+di importanza nazionale
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Geoinformazione. O
+
+25
+
+21
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
 Inventario cantonale delle
 zone golenali di importanza nazionale, regionale e
 locale
@@ -1851,54 +1924,6 @@ A
 X
 
 27
-
-Inventario federale dei siti
-di riproduzione di anfibi
-di importanza nazionale
-
-Geodati di riferimento
-
-Identificatore
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Base giuridica
-
-Livello di autorizzazione
-all'accesso
-
-Denominazione
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Geoinformazione. O
-
-25
-
-21
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
 
 Inventario cantonale delle
 paludi di importanza
@@ -2008,6 +2033,36 @@ X
 
 34
 
+22
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Organizzazione e amministrazione militare
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
 Ortofoto (misurazione
 nazionale)
 
@@ -2039,38 +2094,6 @@ swisstopo
 X
 
 A
-
-22
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Organizzazione e amministrazione militare
-
-36
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
 
 Foto satellitari
 (misurazione nazionale)
@@ -2183,12 +2206,27 @@ X
 
 42
 
-Atlante della Svizzera
+Catasto delle restrizioni di
+diritto pubblico della proprietà
 
-RS 510.62
-art. 22 segg.
-RS 510.626
-art. 23
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Geoinformazione. O
+
+36
+
+23
+
+510.620
+
+Organizzazione e amministrazione militare
 
 Politecnico federale di
 Zurigo
@@ -2210,36 +2248,6 @@ A
 
 44
 
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Geoinformazione. O
-
-23
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
 Carte geologiche
 
 RS 510.62
@@ -2250,10 +2258,6 @@ art. 23
 swisstopo
 
 A
-
-X
-
-46
 
 Carte geofisiche
 
@@ -2323,13 +2327,66 @@ art. 5
 Cantoni
 [D+M]
 
+24
+
+X
+
 X
 
 A
 
 X
 
+X
+
+Identificatore
+
+RS 510.62
+art. 22 segg.
+RS 510.626
+art. 23
+
+Servizio di telecaricamento
+
+Atlante della Svizzera
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+46
+
 51
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
 
 Piano di base–MU–CH
 (misurazione ufficiale)
@@ -2367,38 +2424,6 @@ A
 X
 
 53
-
-24
-
-X
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Organizzazione e amministrazione militare
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
 
 Punti fissi PFP2, PFA2,
 PFP3, PFA3 (misurazione
@@ -2507,10 +2532,6 @@ RS 510.62
 art. 29 segg.
 RS 211.432.2
 art. 6
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
 
 Cantoni
 [D+M]
@@ -2534,40 +2555,7 @@ X
 
 60
 
-Cantoni
-[D+M]
-
-X
-
-A
-
-X
-
-61
-
-RS 510.62
-art. 29 segg.
-RS 211.432.2
-art. 6
-
-Cantoni
-[D+M]
-
-X
-
-A
-
-X
-
-62
-
 Indirizzi di edifici
-(misurazione ufficiale)
-
-Spostamenti di terreno
-permanenti (misurazione
-ufficiale)
-Confini giurisdizionali
 (misurazione ufficiale)
 
 Catasto delle restrizioni di
@@ -2600,13 +2588,48 @@ Servizio di telecaricamento
 
 Identificatore
 
-Suddivisioni amministrative (misurazione
+Spostamenti di terreno
+permanenti (misurazione
 ufficiale)
 
 RS 510.62
 art. 29 segg.
 RS 211.432.2
 art. 6
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+61
+
+Confini giurisdizionali
+(misurazione ufficiale)
+
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 segg.
+RS 211.432.2
+art. 6
+
+Cantoni
+[D+M]
+
+X
+
+A
+
+X
+
+62
 
 Cantoni
 [D+M]
@@ -2707,7 +2730,24 @@ X
 
 68
 
-Piani direttori cantonali
+Suddivisioni amministrative (misurazione
+ufficiale)
+
+26
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Organizzazione e amministrazione militare
 
 RS 700
 art. 6 segg.
@@ -2733,32 +2773,15 @@ UFT
 
 A
 
-26
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Organizzazione e amministrazione militare
-
-69
-
-X
-
-71
+Piano settoriale dei
+trasporti, parte Strade
 
 RS 700 art. 13
 
 USTRA
 [ARE]
+
+A
 
 Piani di utilizzazione
 (cantonali/comunali)
@@ -2778,32 +2801,11 @@ art. 31 seg.
 Zone di pianificazione
 Agricoltura (dati di base)
 
-Servizio di telecaricamento
+69
 
-Piano settoriale dei
-trasporti, parte Strade
+X
 
-Livello di autorizzazione
-all'accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-A
+71
 
 72
 
@@ -2911,9 +2913,58 @@ UFE
 
 A
 
+Compendio degli impianti
+idroelettrici (WASTA)
+
+X
+
+Servizio di telecaricamento
+
+Piani direttori cantonali
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Identificatore
+
+510.620
+
+Geoinformazione. O
+
 X
 
 82
+
+27
+
+510.620
+
+Organizzazione e amministrazione militare
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
 
 Zone tutelate dall’OIFI
 
@@ -2921,12 +2972,6 @@ RS 721.821
 art. 5
 
 UFE
-
-A
-
-X
-
-85
 
 Strade nazionali
 
@@ -2937,14 +2982,11 @@ allegato
 
 USTRA
 
-A
-
-X
-
-86
-
 Zone di progettazione
 riservate per le strade
+nazionali
+Determinazione degli
+allineamenti per le strade
 nazionali
 
 RS 725.11
@@ -2952,32 +2994,8 @@ art. 14
 
 USTRA
 
-A
-
-X
-
-87
-
-Compendio degli impianti
-idroelettrici (WASTA)
-
-X
-
-Identificatore
-
-510.620
-
-Geoinformazione. O
-
-X
-
-X
-
-27
-
-510.620
-
-Organizzazione e amministrazione militare
+RS 725.11
+art. 22
 
 USTRA
 
@@ -3086,51 +3104,14 @@ X
 
 97
 
-Rete ferroviaria e stazioni
-per i trasporti pubblici
-
-RS 510.625
-art. 28
-RS 742.12026
-art.4
-RS 745.1 art. 13
-cpv. 2
-
-UFT
-
-A
-
-X
-
-98
-
-26
-
 28
-
-[RU 1999 689, 2009 5981 art. 26 lett. c].
-
-Identificatore
-
-RS 725.11
-art. 22
-
-Servizio di telecaricamento
-
-Determinazione degli
-allineamenti per le strade
-nazionali
 
 Livello di autorizzazione
 all'accesso
 
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
+Servizio di telecaricamento
+
+Identificatore
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
@@ -3141,6 +3122,26 @@ Geodati di riferimento
 
 Denominazione
 
+A
+
+X
+
+85
+
+A
+
+X
+
+86
+
+X
+
+A
+
+X
+
+87
+
 X
 
 A
@@ -3148,6 +3149,8 @@ A
 X
 
 88
+
+X
 
 X
 
@@ -3178,6 +3181,24 @@ della Confederazione]
 Servizio di telecaricamento
 
 Identificatore
+
+Rete ferroviaria e stazioni
+per i trasporti pubblici
+
+RS 510.625
+art. 28
+RS 742.12027
+art.4
+RS 745.1 art. 13
+cpv. 2
+
+UFT
+
+A
+
+X
+
+98
 
 Impianti di trasporto a
 fune soggetti a concessione federale
@@ -3305,12 +3326,29 @@ A
 
 107
 
-Piano delle zone di
-sicurezza
+27
 
-RS 748.0 art. 42
-RS 748.131.1
-art. 71–73
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Geoinformazione. O
+
+[RU 1999 689, 2009 5981 art. 26 lett. c].
+
+29
+
+510.620
+
+Organizzazione e amministrazione militare
 
 UFAC
 
@@ -3341,33 +3379,13 @@ B
 
 110
 
-Catasto delle restrizioni di
-diritto pubblico della proprietà
+Catasto delle antenne
+degli impianti delle reti
+pubbliche di telefonia
+mobile
 
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Geoinformazione. O
-
-X
-
-A
-
-X
-
-108
-
-29
-
-510.620
-
-Organizzazione e amministrazione militare
+RS 784.10
+art. 24 seg.
 
 UFCOM
 
@@ -3460,6 +3478,66 @@ X
 
 117
 
+30
+
+Identificatore
+
+RS 748.0 art. 42
+RS 748.131.1
+art. 71–73
+
+Servizio di telecaricamento
+
+Piano delle zone di
+sicurezza
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+X
+
+A
+
+X
+
+108
+
+510.620
+
+Base giuridica
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all'accesso
+
+Servizio di telecaricamento
+
+Identificatore
+
 Catasto dei siti inquinati
 nel settore degli aeroporti
 civili
@@ -3511,57 +3589,7 @@ art. 44
 
 UFAM
 
-30
-
 A
-
-Identificatore
-
-RS 784.10
-art. 24 seg.
-
-Servizio di telecaricamento
-
-Catasto delle antenne
-degli impianti delle reti
-pubbliche di telefonia
-mobile
-
-Livello di autorizzazione
-all'accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-120
-
-510.620
-
-Servizio di telecaricamento
-
-Identificatore
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
 
 Rete nazionale
 d’osservazione degli
@@ -3648,9 +3676,36 @@ UFT
 
 A
 
+Geodati di riferimento
+
+Denominazione
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Geoinformazione. O
+
+120
+
 X
 
 126
+
+31
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
 
 Registro delle emissioni di
 sostanze inquinanti e dei
@@ -3705,24 +3760,6 @@ X
 
 129
 
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Geoinformazione. O
-
-31
-
-510.620
-
 Settori di protezione delle
 acque
 
@@ -3734,6 +3771,12 @@ allegato 4
 
 Cantoni
 [UFAM]
+
+A
+
+X
+
+130
 
 Zone di protezione delle
 acque sotterranee
@@ -3754,22 +3797,6 @@ art. 57
 Cantoni
 [UFAM]
 
-Cantoni
-[UFAM]
-
-Aree di protezione delle
-acque sotterranee
-
-Qualità delle acque
-(rilevamenti di interesse
-nazionale)
-
-A
-
-X
-
-130
-
 X
 
 A
@@ -3777,6 +3804,9 @@ A
 X
 
 131
+
+Cantoni
+[UFAM]
 
 X
 
@@ -3794,29 +3824,24 @@ X
 
 133
 
-Geodati di riferimento
+Aree di protezione delle
+acque sotterranee
 
-Identificatore
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Base giuridica
-
-Livello di autorizzazione
-all'accesso
-
-Denominazione
+Qualità delle acque
+(rilevamenti di interesse
+nazionale)
 
 Catasto delle restrizioni di
 diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
 
 Organizzazione e amministrazione militare
 
@@ -3844,8 +3869,12 @@ UFAM
 
 A
 
-Condizioni idrologiche
-(ulteriori rilevamenti)
+32
+
+134
+X
+
+135
 
 RS 814.20
 art. 58
@@ -3879,35 +3908,6 @@ Cantoni
 
 B
 
-32
-
-134
-X
-
-135
-
-136
-
-X
-
-137
-
-138
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
 Inventario delle falde
 freatiche e degli impianti
 adibiti all’approvvigionamento idrico
@@ -3919,10 +3919,6 @@ Cantoni
 [UFAM]
 
 A
-
-X
-
-139
 
 Inventario dei prelievi
 d’acqua esistenti
@@ -3990,9 +3986,65 @@ Cantoni
 
 A
 
-Gradi di sensibilità al
-rumore (in zone
-d’utilizzazione)
+Servizio di telecaricamento
+
+Condizioni idrologiche
+(ulteriori rilevamenti)
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Identificatore
+
+510.620
+
+Geoinformazione. O
+
+136
+
+X
+
+137
+
+138
+
+X
+
+139
+
+140
+
+X
+
+141
+142
+
+X
+
+143
+
+144
+
+33
+
+510.620
 
 RS 814.41
 art. 43
@@ -4000,10 +4052,46 @@ art. 43
 Cantoni
 [UFAM]
 
-Elenco di tutte le emissioni sperimentali autorizzate
+Identificatore
 
-RS 814.911
-art. 56 cpv. 1
+Gradi di sensibilità al
+rumore (in zone
+d’utilizzazione)
+
+Servizio di telecaricamento
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all'accesso
+
+Base giuridica
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Denominazione
+
+Geodati di riferimento
+
+Organizzazione e amministrazione militare
+
+X
+
+A
+
+X
+
+145
+
+Elenco di tutte le emissio- RS 814.911
+ni sperimentali autorizzate art. 56 cpv. 1
 
 UFAM
 
@@ -4040,59 +4128,6 @@ A
 X
 
 150
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Geoinformazione. O
-
-X
-
-A
-
-140
-
-X
-
-141
-142
-
-X
-
-143
-
-144
-
-X
-
-145
-
-147
-
-33
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
 
 Catasto viticolo
 
@@ -4166,9 +4201,40 @@ all’obbligo di notifica
 RS 916.401
 art. 65
 
-USAV27
+USAV28
 
 A
+
+28
+
+34
+
+147
+
+155
+
+La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
+1° gen. 2014.
+
+510.620
+
+Base giuridica
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Livello di autorizzazione
+all'accesso
+
+Servizio di telecaricamento
+
+Identificatore
 
 Margine statico delle
 foreste
@@ -4238,33 +4304,13 @@ X
 
 161
 
-27
+Inventario forestale
+nazionale svizzero (basi)
 
-34
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Organizzazione e amministrazione militare
-
-155
-
-La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal
-1° gen. 2014.
-
-510.620
-
-Geoinformazione. O
+RS 921.0
+art. 33, 34
+RS 921.01
+art. 37a
 
 FNP
 [UFAM]
@@ -4324,23 +4370,25 @@ A
 
 166
 
-Catasto dei pericoli
+Geodati di riferimento
 
-RS 921.0
-art. 36
-RS 721.100
-art. 6
-RS 921.01
-art. 15 segg.
-RS 721.100.1
-art. 21, 27
+Denominazione
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Geoinformazione. O
+
+35
+
+510.620
+
+Organizzazione e amministrazione militare
 
 Cantoni
 [UFAM]
 
 A
-
-167
 
 Bandite di caccia
 (cantonali)
@@ -4371,54 +4419,6 @@ A
 X
 
 169
-
-Identificatore
-
-RS 921.0
-art. 33, 34
-RS 921.01
-art. 37a
-
-Servizio di telecaricamento
-
-Inventario forestale
-nazionale svizzero (basi)
-
-Livello di autorizzazione
-all'accesso
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-35
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
 
 Inventario federale delle
 bandite di caccia federali
@@ -4531,6 +4531,59 @@ A
 
 177
 
+36
+
+Identificatore
+
+RS 921.0
+art. 36
+RS 721.100
+art. 6
+RS 921.01
+art. 15 segg.
+RS 721.100.1
+art. 21, 27
+
+Servizio di telecaricamento
+
+Catasto dei pericoli
+
+Livello di autorizzazione
+all'accesso
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+167
+
+510.620
+
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
+
+Servizio di telecaricamento
+
+Identificatore
+
 Piani delle zone per la
 pianificazione delle
 misure di emergenza nei
@@ -4577,38 +4630,6 @@ UST
 
 A
 
-36
-
-Catasto delle restrizioni di
-diritto pubblico della proprietà
-
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Organizzazione e amministrazione militare
-
-180
-
-510.620
-
-Servizio
-competente
-(RS 510.62
-art. 8 cpv. 1)
-[servizio
-specializzato
-della Confederazione]
-
-Servizio di telecaricamento
-
-Identificatore
-
 Elenco ufficiale delle
 località con il numero
 postale d’avviamento e il
@@ -4620,10 +4641,6 @@ art. 24
 swisstopo
 
 A
-
-X
-
-181
 
 Banca dati sul radon
 
@@ -4701,19 +4718,46 @@ Cantoni
 
 A
 
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Geoinformazione. O
+
+180
+
+X
+
+181
+
+182
+
+185
+
+X
+
+186
+
 187
 
-Inventario cantonale dei
-beni culturali d’importanza regionale e locale
+37
 
-RS 520.31 art. 2
+510.620
+
+Organizzazione e amministrazione militare
 
 Cantoni
 [UFPP]
 
 A
-
-188
 
 Inventario cantonale dei
 prati e pascoli secchi
@@ -4768,33 +4812,16 @@ X
 
 191
 
-Catasto delle restrizioni di
-diritto pubblico della proprietà
+Pianificazione del risanamento nell’ambito della
+forza idrica e relativi
+rapporti
 
-Base giuridica
-
-Geodati di riferimento
-
-Denominazione
-
-Livello di autorizzazione
-all'accesso
-
-Geoinformazione. O
-
-182
-
-185
-
-X
-
-186
-
-37
-
-510.620
-
-Organizzazione e amministrazione militare
+RS 814.20
+art. 83b
+RS 814.201
+art. 41f, 42b
+RS 923.01
+art. 9b
 
 Cantoni
 [UFAM]
@@ -4807,7 +4834,7 @@ art. 2, 3 al. 2, 22,
 federale
 24
 RS 721.101.1
-art. 2928
+art. 2929
 
 UFE
 
@@ -4819,7 +4846,7 @@ X
 
 Impianti di accumulazione RS 721.101
 sottoposti a vigilanza
-art. 2, 23, 2429
+art. 2, 23, 2430
 cantonale
 
 Cantoni
@@ -4844,8 +4871,8 @@ X
 
 195
 
-28
 29
+30
 
 38
 
@@ -4854,18 +4881,12 @@ art. 4bis
 
 Identificatore
 
-RS 814.20
-art. 83b
-RS 814.201
-art. 41f, 42b
-RS 923.01
-art. 9b
+RS 520.31 art. 2
 
 Servizio di telecaricamento
 
-Pianificazione del risanamento nell’ambito della
-forza idrica e relativi
-rapporti
+Inventario cantonale dei
+beni culturali d’importanza regionale e locale
 
 Livello di autorizzazione
 all'accesso
@@ -4887,6 +4908,8 @@ Geodati di riferimento
 
 Denominazione
 
+188
+
 192
 
 I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
@@ -4894,24 +4917,78 @@ sulle pubblicazioni ufficiali (RS 170.512).
 I rimandi sono stati adeguati in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004
 sulle pubblicazioni ufficiali (RS 170.512).
 
-Geoinformazione. O
-
 510.620
-Allegato 2
-(art. 52)
 
-Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
-…30
+Servizio
+competente
+(RS 510.62
+art. 8 cpv. 1)
+[servizio
+specializzato
+della Confederazione]
 
-30
+Servizio di telecaricamento
 
-Le mod. possono essere consultate alla RU 2008 2809.
+Identificatore
+
+Elenco ufficiale delle vie
+
+RS 510.625
+art. 26a
+RS 510.625
+art. 26c
+
+swisstopo
+
+X
+
+A
+
+X
+
+196
+
+swisstopo
+
+X
+
+A
+
+X
+
+197
+
+Elenco ufficiale degli
+indirizzi degli edifici
+
+Catasto delle restrizioni di
+diritto pubblico della proprietà
+
+Base giuridica
+
+Geodati di riferimento
+
+Denominazione
+
+Livello di autorizzazione
+all'accesso
+
+Geoinformazione. O
 
 39
 
 510.620
 
+Organizzazione e amministrazione militare
+
+Allegato 2
+(art. 52)
+
+Modifica del diritto vigente
+…31
+
+31
+
 40
 
-Organizzazione e amministrazione militare
+Le mod. possono essere consultate alla RU 2008 2809.
