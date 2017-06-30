@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/28649/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/28654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -1922,21 +1922,42 @@ procédure d’enquête et d’opposition. Pour le surplus, le règlement
 d’exécution définit les objets dispensés de l’obligation de permis.
 4 Lorsqu'il s'agit de projets de grande envergure, la commune peut exiger
 du maître de l'ouvrage des justifications ou des garanties financières.
-Art. 136
-
-Autorisation spéciale
-
-Les constructions et installations sises hors de la zone à bâtir sont soumises
-à une autorisation spéciale de la Direction, délivrée lors de la procédure de
-permis de construire.
+Art. 135a Demandes
+1 La demande de permis de construire, de démolir ou d’implantation, ainsi
+que la demande préalable, avec les plans et les annexes est adressée à
+l’autorité compétente au moyen de l’application pour la gestion de la
+procédure de permis de construire mise à disposition par l’Etat.
+2 Les autorités administratives ont l’obligation de traiter ces demandes au
+moyen de l’application pour la gestion de la procédure de permis de
 
 38
 
 Aménagement du territoire et constructions – L
 
-Art. 137
-
 710.1
+
+construire. Sur demande motivée, d’autres autorités ou organes intéressés
+peuvent être autorisés à utiliser l’application.
+3 Le Conseil d’Etat détermine les conditions auxquelles une autorité
+administrative effectue, exceptionnellement et contre émolument, la saisie
+et la numérisation de la demande de permis de construire en lieu et place du
+requérant ou de la requérante.
+4 Le Conseil d’Etat peut exiger le dépôt de dossiers papier en nombre
+suffisant.
+5 Les citoyens et citoyennes ont la possibilité d’accéder à distance aux
+dossiers électroniques d’enquête publique.
+Art. 135b Application pour la gestion de la procédure de permis de
+construire
+1 L’Etat crée et exploite l’application pour la gestion de la procédure de
+permis de construire en tenant compte des besoins des personnes et
+autorités intervenant dans une procédure. Il supporte les frais y relatifs.
+2 Les communes supportent leurs frais d’équipement et de connexion, ainsi
+que d’éventuels travaux qu’elles délèguent à des tiers.
+Art. 136 Autorisation spéciale
+Les constructions et installations sises hors de la zone à bâtir sont soumises
+à une autorisation spéciale de la Direction, délivrée lors de la procédure de
+permis de construire.
+Art. 137
 
 Demande préalable
 
@@ -1956,6 +1977,13 @@ nécessaires à la détermination de l’état antérieur de l’immeuble, de la
 présence éventuelle d’éléments à protéger ou de la nécessité de faire des
 fouilles archéologiques.
 2 L’Etat prend en charge les frais des travaux qu’il ordonne.
+
+39
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 SECTION 2
 Permis de construire
 Art. 139 Autorités compétentes
@@ -1982,23 +2010,12 @@ par le dépôt d’un mémoire motivé auprès du secrétariat communal.
 L’article 84 est applicable par analogie.
 4 Lorsqu’un projet d’utilité publique au sens de l’article 116 est envisagé
 sur le bien-fonds d’autrui sans l’accord de ce dernier, le préfet se prononce,
-
-39
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 dans sa décision, sur l’utilité publique et l’intérêt public prépondérant de
 l’ouvrage.
 5 Le Conseil d’Etat fixe, dans le règlement d’exécution, la procédure de
 permis de construire.
-Art. 141
-
-Recours
-
+Art. 141 Recours
 1 Les décisions du préfet statuant sur les demandes de permis et sur les
-
 oppositions sont sujettes à recours au Tribunal cantonal.
 2 Sous réserve de l’alinéa 3, les décisions du conseil communal sont en
 principe sujettes à recours au préfet ; la décision du préfet est sujette à
@@ -2006,6 +2023,13 @@ recours au Tribunal cantonal, qui statue en la forme du prononcé
 présidentiel.
 3 Les décisions du conseil communal portant sur des constructions ou
 installations de minime importance sises hors de la zone à bâtir sont
+
+40
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 sujettes à recours au Tribunal cantonal lorsque la décision de la Direction
 portant sur l’autorisation spéciale est également attaquée.
 4 Ont qualité pour recourir les requérants, les opposants, la commune,
@@ -2036,14 +2060,7 @@ Préjudice
 
 l’effet suspensif s’il ou si elle a agi par dol ou par négligence grave.
 2 L’action en dommages-intérêts est intentée devant le ou la juge civil-e.
-
-40
-
-Aménagement du territoire et constructions – L
-
 Art. 144
-
-710.1
 
 Début anticipé des travaux
 
@@ -2062,7 +2079,14 @@ délivrance du permis, sous peine de déchéance.
 requérant ou de la requérante, accorder deux prolongations pour de justes
 motifs et dans la mesure où les conditions de l’octroi du permis n’ont pas
 changé. Au besoin, il peut requérir le préavis du Service.
+
+41
+
+Aménagement du territoire et constructions – L
+
 Art. 146
+
+710.1
 
 Révocation
 
@@ -2076,8 +2100,12 @@ Dérogations
 a) Compétences
 La compétence pour accorder des dérogations appartient à l’autorité
 compétente pour délivrer le permis de construire.
-Art. 148 b) Principes
+Art. 148
+
+b) Principes
+
 1 Des dérogations aux dispositions de la loi et du règlement d’exécution ou
+
 aux plans et à leur réglementation peuvent être accordées, à condition
 qu’elles soient justifiées par des circonstances particulières et qu’elles ne
 portent pas atteinte à des intérêts prépondérants publics ou privés.
@@ -2086,74 +2114,61 @@ voisins et voisines intéressés sont avisés par lettre recommandée.
 3 La dérogation peut être accordée à titre temporaire ou définitif.
 4 Les dispositions sur les dérogations figurant dans la législation spéciale
 sont réservées.
-Art. 149
-
-c) Indemnisation de tiers
-
+Art. 149 c) Indemnisation de tiers
 1 Lorsqu’un ou une propriétaire au bénéfice d’une dérogation se propose de
-
 réaliser une construction ou une installation qui cause un préjudice
 important aux propriétaires voisins, ceux-ci peuvent lui réclamer une
 indemnité.
-
-41
-
-Aménagement du territoire et constructions – L
-
-710.1
-
-2
-
-A défaut d’entente, l’indemnité est fixée par le ou la juge de
+2 A défaut d’entente, l’indemnité est fixée par le ou la juge de
 l’expropriation.
 SECTION 3
 Permis de démolir
-Art. 150
-
-Principes
-
+Art. 150 Principes
 1 Toute démolition est soumise à la procédure ordinaire, à l’exception de la
-
 démolition des objets de minime importance qui est dispensée de
 l’obligation de permis, sauf si ces objets sont des biens culturels protégés
 ou recensés.
 2 La démolition d’une construction ou d’une installation sise hors de la
 zone à bâtir n’est pas soumise à l’autorisation spéciale de la Direction.
-3 Le ou la bénéficiaire d’un permis de démolir ne peut en faire usage
-qu’après l’écoulement du délai de recours et, en cas de recours, que si
-l’effet suspensif n’a pas été ordonné.
-Art. 151 Conditions particulières
-1 Lorsque la démolition d’une construction est préjudiciable à son
-environnement, la commune peut exiger son remplacement, le dépôt
-simultané d’un projet de construction et de garanties financières pour sa
-réalisation.
-2 L’article 172 est réservé.
-SECTION 4
-Permis d’implantation
-Art. 152 Généralités
-1 Lorsqu’il s’agit d’un projet important ou présentant des problèmes
-particuliers, le requérant ou la requérante a la faculté de présenter une
-demande de permis d’implantation avant le dépôt de la demande de permis
-de construire.
-2 La commune peut exiger le dépôt d’une telle demande.
-Art. 153
-
-Procédure et validité du permis d’implantation
-
-1
-
-La procédure de demande de permis de construire est applicable, à
-l’exception de l’article 145 al. 2.
-
 42
 
 Aménagement du territoire et constructions – L
 
 710.1
 
-2
+3
 
-Le requérant ou la requérante qui est au bénéfice d’un permis
+Le ou la bénéficiaire d’un permis de démolir ne peut en faire usage
+qu’après l’écoulement du délai de recours et, en cas de recours, que si
+l’effet suspensif n’a pas été ordonné.
+Art. 151
+
+Conditions particulières
+
+1
+
+Lorsque la démolition d’une construction est préjudiciable à son
+environnement, la commune peut exiger son remplacement, le dépôt
+simultané d’un projet de construction et de garanties financières pour sa
+réalisation.
+2 L’article 172 est réservé.
+SECTION 4
+Permis d’implantation
+Art. 152
+
+Généralités
+
+1
+
+Lorsqu’il s’agit d’un projet important ou présentant des problèmes
+particuliers, le requérant ou la requérante a la faculté de présenter une
+demande de permis d’implantation avant le dépôt de la demande de permis
+de construire.
+2 La commune peut exiger le dépôt d’une telle demande.
+Art. 153 Procédure et validité du permis d’implantation
+1 La procédure de demande de permis de construire est applicable, à
+l’exception de l’article 145 al. 2.
+2 Le requérant ou la requérante qui est au bénéfice d’un permis
 d’implantation doit, sous peine de déchéance, présenter dans les douze
 mois sa demande de permis de construire.
 3 La demande de permis de construire ne peut pas faire l’objet d’opposition
@@ -2166,6 +2181,12 @@ décharges ou la modification d’une telle zone est subordonnée au dépôt
 simultané d’un permis de construire.
 2 L’ouverture ou l’extension d’une exploitation de matériaux doit être
 justifiée par un besoin tant de la région que de l’exploitant ou l'exploitante.
+43
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 Art. 155
 
 Autorisation d’exploitation
@@ -2194,15 +2215,7 @@ b) Adaptation et révocation
 La Direction peut modifier l’autorisation d’exploitation en cas de
 changement notable des circonstances, notamment en vue d’adapter les
 conditions d’exploitation au droit en vigueur.
-43
-
-Aménagement du territoire et constructions – L
-
-710.1
-
-2 La Direction peut révoquer l’autorisation d’exploitation en cas de non-
-
-respect des conditions du permis ou si un intérêt public prépondérant le
+2 La Direction peut révoquer l’autorisation d’exploitation en cas de nonrespect des conditions du permis ou si un intérêt public prépondérant le
 justifie. L’article 146 al. 2 est applicable.
 Art. 157
 
@@ -2220,6 +2233,13 @@ a) Types
 exige de l’exploitant ou de l’exploitante des garanties financières
 suffisantes pour assurer l’exécution de ses obligations, en particulier celles
 qui ont trait à la remise en état des terrains après exploitation. Le montant
+
+44
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 fixé couvre également les garanties exigées en application de la législation
 sur la protection de l’environnement.
 2 Des garanties financières suffisantes sont également exigées de
@@ -2238,25 +2258,13 @@ Les garanties financières font l’objet d’un réexamen lors de chaque
 demande d’autorisation d’exploitation.
 2 Elles sont libérées une fois que l’exploitant ou l’exploitante a exécuté ses
 obligations.
-Art. 160
-
-c) Assurance-responsabilité civile
-
-1
-
-Les exploitants et exploitantes et le ou la propriétaire sont tenus de
+Art. 160 c) Assurance-responsabilité civile
+1 Les exploitants et exploitantes et le ou la propriétaire sont tenus de
 contracter une assurance suffisante pour couvrir les risques découlant de
 leur responsabilité civile.
 2 Préalablement à l’octroi du permis, l’exploitant ou l’exploitante transmet
 à la Direction une attestation de l’assurance.
-
-44
-
-Aménagement du territoire et constructions – L
-
 Art. 161
-
-710.1
 
 Frais d’entretien des routes communales
 
@@ -2266,21 +2274,22 @@ La commune peut exiger le paiement d’une contribution aux frais
 d’entretien et de remise en état des routes communales provoqués par
 l’exploitation.
 2 Elle peut également exiger des sûretés pour en garantir le paiement.
-Art. 162
-
-Rapport annuel d’exploitation
-
+Art. 162 Rapport annuel d’exploitation
 L’état de l’exploitation fait l’objet d’un rapport annuel de la part de
 l’exploitant ou de l’exploitante à l’intention du Service.
-Art. 163
-
-Caractère public du remblayage
-
+Art. 163 Caractère public du remblayage
 Aux conditions fixées par l’autorisation d’exploitation et sur la base du
 programme d’exploitation, l’exploitant ou l’exploitante est tenu-e de
 garantir l’accès à son exploitation à toute entreprise pour le dépôt des
 matériaux d’excavation et déblais non pollués de celle-ci.
+
+45
+
+Aménagement du territoire et constructions – L
+
 Art. 164
+
+710.1
 
 Remise en état des terrains
 
@@ -2310,12 +2319,6 @@ Certificat de conformité
 
 Le certificat de conformité, établi par le maître de l’ouvrage avec le
 concours d’une personne qualifiée au sens de l’article 8, atteste que
-45
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 l’ouvrage est conforme aux plans approuvés et aux conditions d’octroi du
 permis.
 2 Ce certificat doit être accompagné d’une déclaration d’un ou d’une
@@ -2335,6 +2338,13 @@ des travaux.
 2 Dans les cas visés à l’alinéa 1 et lorsque des constructions ou installations
 illégales sont déjà réalisées, le préfet impartit un délai convenable au ou à
 la propriétaire pour déposer une demande de permis de construire en vue de
+
+46
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 la légalisation des travaux effectués, à moins qu’une telle légalisation
 n’apparaisse d’emblée exclue.
 3 Si le ou la propriétaire n’obtempère pas à l’ordre reçu ou si les travaux ne
@@ -2357,14 +2367,7 @@ extérieurs sont suffisamment avancés pour sauvegarder la sécurité et la
 santé des habitants et si les équipements nécessaires sont réalisés.
 3 La commune ou le préfet peut retirer le permis lorsque les locaux ne
 remplissent pas les conditions de sécurité et d’hygiène.
-
-46
-
-Aménagement du territoire et constructions – L
-
 Art. 169
-
-710.1
 
 Obligation d’entretien
 
@@ -2373,12 +2376,8 @@ Obligation d’entretien
 leurs propriétaires afin d’assurer la sécurité et la salubrité publiques.
 2 Les bâtiments mis sous protection doivent être entretenus de manière que
 la conservation des éléments à protéger soit assurée.
-Art. 170
-
-Mesures de police
-
+Art. 170 Mesures de police
 1 Si des raisons de sécurité, de salubrité ou de protection des biens culturels
-
 ou naturels l’exigent, le conseil communal peut, même en l’absence de
 règlement, ordonner à un ou une propriétaire :
 a) d’entretenir son immeuble construit ou non construit ;
@@ -2386,6 +2385,12 @@ b) de déblayer les ruines de son bâtiment ;
 c) de supprimer les dépôts de tout genre ou une installation hors d’usage ;
 d) de consolider, de réparer, d'assainir ou, le cas échéant, de démolir une
 construction ou installation menaçant ruine, délabrée ou insalubre ;
+47
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 e) de supprimer ou d'éloigner toute activité considérée comme excessive,
 eu égard à la situation et à la destination des immeubles ;
 f) de supprimer ou de réduire les émissions excessives émanant de sa
@@ -2393,13 +2398,8 @@ propriété ;
 g) d’évacuer les locaux occupés lorsque ceux-ci ne remplissent pas les
 conditions de sécurité et d’hygiène.
 2 Le préfet peut ordonner d’office l’une des mesures prévues à l’alinéa 1.
-Art. 171
-
-Exécution par substitution
-
-1
-
-Si, dans un délai convenable fixé par respectivement la Direction, le
+Art. 171 Exécution par substitution
+1 Si, dans un délai convenable fixé par respectivement la Direction, le
 préfet ou la commune, le ou la propriétaire n’obtempère pas à l’ordre reçu,
 en application des articles 164 al. 1, 167 et 170, l’autorité compétente fait
 exécuter les travaux aux frais du ou de la propriétaire.
@@ -2411,14 +2411,7 @@ sommation préalable.
 recours limité à l’arbitraire.
 4 Les frais d’exécution par substitution sont garantis par une hypothèque
 légale (art. 73 LACC).
-
-47
-
-Aménagement du territoire et constructions – L
-
 Art. 172
-
-710.1
 
 Reconstruction pour raison d’urbanisme
 
@@ -2436,6 +2429,13 @@ engager la procédure d’expropriation.
 même manière lorsqu’un ou une propriétaire n’a pas terminé une
 construction conformément aux plans approuvés, dans un délai de trois ans
 dès l’octroi du permis.
+
+48
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 CHAPITRE 12
 Dispositions pénales
 Art. 173
@@ -2458,12 +2458,6 @@ b) récidive ;
 c) travaux illicites réalisés sur des bâtiments protégés ou recensés.
 3 La confiscation des valeurs patrimoniales résultant d’une infraction
 mentionnée aux alinéas 1 et 2 ou une créance compensatrice de l’Etat pour
-48
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 un montant équivalent peut être prononcée. Les dispositions du code pénal
 suisse sont applicables par analogie.
 4 La peine est prononcée par le préfet conformément à la loi sur la justice.
@@ -2473,6 +2467,13 @@ soit à la personne morale ou à la société, soit aux personnes qui ont agi ou
 auraient dû agir pour elle.
 6 L’action pénale se prescrit par cinq ans à partir du moment où l’infraction
 a été commise.
+
+49
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 TITRE IV
 Dispositions transitoires et finales
 CHAPITRE 13
@@ -2504,12 +2505,6 @@ sur l’aménagement du territoire et les constructions.
 Art. 177 Délais pour l’obtention de l’autorisation d’exploitation
 Dans un délai de trois ans dès l’entrée en vigueur de la présente loi, les
 exploitants et exploitantes sont tenus de déposer auprès du Service les
-49
-
-Aménagement du territoire et constructions – L
-
-710.1
-
 pièces nécessaires en vue de l’obtention d’une autorisation d’exploitation.
 Sur la base de ces pièces, les Directions compétentes peuvent réévaluer les
 garanties financières au sens de l’article 158.
@@ -2523,7 +2518,14 @@ articles 66 al. 2 et 162 de la loi du 9 mai 1983 sur l’aménagement du
 territoire et les constructions, sont remplacés par les indices bruts
 d'utilisation du sol, et les valeurs correspondantes sont modifiées
 conformément à la liste figurant en annexe.
+50
+
+Aménagement du territoire et constructions – L
+
+710.1
+
 2 Dans un délai de trois ans dès l’entrée en vigueur de la présente loi, les
+
 communes sont tenues d’adapter leurs règlements sur l’évacuation et
 l’épuration des eaux, sur la distribution d’eau potable et sur la participation
 financière des propriétaires fonciers à l’aménagement et à la réfection des
@@ -2531,6 +2533,10 @@ routes et des ouvrages annexes, selon la procédure prévue par les articles 10
 al. 1 let. f et 148 de la loi sur les communes, dans la mesure où ces
 règlements se réfèrent à l’indice d’utilisation. La notion de l’indice qui y
 figure reste applicable jusqu’à l’entrée en force de leur adaptation.
+Art. 178a Introduction de l’application pour la gestion de la procédure de
+permis de construire
+La Direction peut mettre en œuvre l’application pour la gestion de la
+procédure de permis de construire par étapes.
 CHAPITRE 14
 Dispositions finales
 Art. 179
@@ -2548,22 +2554,21 @@ Art. 181 c) Loi sur l’expropriation
 La loi du 23 février 1984 sur l’expropriation (RSF 76.1) est modifiée
 comme il suit :
 …
+Art. 182 d) Loi sur l’énergie
+La loi du 9 juin 2000 sur l’énergie (RSF 770.1) est modifiée comme il suit :
+…
+Art. 183
 
-50
+e) Loi sur les transports
+
+La loi du 20 septembre 1994 sur les transports (RSF 780.1) est modifiée
+comme il suit :
+51
 
 Aménagement du territoire et constructions – L
 
-Art. 182
-
 710.1
 
-d) Loi sur l’énergie
-
-La loi du 9 juin 2000 sur l’énergie (RSF 770.1) est modifiée comme il suit :
-…
-Art. 183 e) Loi sur les transports
-La loi du 20 septembre 1994 sur les transports (RSF 780.1) est modifiée
-comme il suit :
 …
 Art. 184
 
@@ -2583,7 +2588,9 @@ Art. 186
 Entrée en vigueur et referendum
 
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
-2 La présente loi est soumise au referendum législatif. Elle n’est pas
+2
+
+La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
 1) Date d’entrée en vigueur : 1er janvier 2010 (ACE 27.1.2009).
 
@@ -2593,13 +2600,15 @@ Département fédéral de justice et police le 20.4.2009.
 La modification du 8.9.2011 a été approuvée par le Département fédéral de
 justice et police le 21.12.2011.
 
-ANNEXE
-La liste suivante indique les valeurs applicables pour les indices bruts
-d'utilisation du sol introduits par la présente loi.
-51
+52
 
 Aménagement du territoire et constructions – L
 
+710.1
+
+ANNEXE
+La liste suivante indique les valeurs applicables pour les indices bruts
+d'utilisation du sol introduits par la présente loi.
 Un indice d’utilisation du sol fixé
 dans le plan d’aménagement local
 à:
@@ -2615,8 +2624,6 @@ dans le plan d’aménagement local
 0,75
 0,80
 0,85
-
-710.1
 
 est remplacé, avec l’entrée en
 vigueur de la présente loi, par un
@@ -2634,4 +2641,4 @@ indice brut d'utilisation du sol de :
 1,07
 1,13
 
-52
+53
