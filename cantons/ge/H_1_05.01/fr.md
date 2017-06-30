@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2017-03-08"
-source: "https://www.lexfind.ch/tolv/170932/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/170934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -85,23 +85,28 @@ vendredi et de 9 h à 17 h, à l'exception des voitures automobiles des résiden
 durée du parcage des voitures automobiles sur la voie publique, à l'exception de celles des résidents ou identifiées par un macaron multizones.
 Art. 7B (9) Ayants droit
 Sont considérées comme voitures automobiles des résidents :
-a) les voitures automobiles dont le titulaire du permis de circulation a son domicile à l'intérieur du secteur et y réside effectivement (habitants);
+a) les voitures automobiles immatriculées à Genève dont le titulaire du permis de circulation a son domicile à l'intérieur du secteur et y réside effectivement (habitants) et ne
+dispose pas déjà d'une place de parking en tant que propriétaire ou locataire dans la zone de domicile (excepté les zones B et BB) et les zones adjacentes;(33)
 b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur, jusqu'à deux véhicules par exploitation. Le département, sur préavis
 du département de la sécurité et de l'économie(24), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures automobiles par exploitation. (12)
 Art. 7C (9) Macarons
-1 Les voitures automobiles des résidents sont identifiées par un macaron placé bien en vue sous le pare-brise qui comporte le numéro d'immatriculation, la désignation du secteur et la
 
-date de fin de validité de cette autorisation.
-2 La réglementation locale du trafic peut étendre la validité du macaron des résidents d’un secteur à un secteur adjacent.
-3 Un macaron interchangeable peut être établi pour deux voitures automobiles du même ayant droit.
-4 Le macaron ne donne aucun droit à une place de parc; l’application de l’article 8 du présent règlement est réservée.
+1 L'autorisation pour les voitures automobiles des résidents peut être délivrée soit sous forme électronique, soit sous forme papier. Elle est liée à un numéro d'immatriculation, comporte
+la désignation du secteur et une date de fin de validité.(33)
+2 L'autorisation pour les voitures en libre-service peut être délivrée soit sous forme électronique, soit sous forme papier. Elle est liée à un numéro d'immatriculation et comporte une date
+de fin de validité.(33)
+3 L'autorisation consistant en des macarons multizones « tout public » et « plus » peut être délivrée soit sous forme électronique, soit sous forme papier. (33)
+4 Les autorisations délivrées sous forme papier doivent être placées bien en vue sous le pare-brise. (33)
+5 La réglementation locale du trafic peut étendre la validité du macaron des résidents d’un secteur à un secteur adjacent. (33)
+6 Un macaron interchangeable peut être établi pour deux voitures automobiles du même ayant droit. (33)
+7 Le macaron ne donne aucun droit à une place de parc; l’application de l’article 8 du présent règlement est réservée. (33)
 Art. 7D (6) Procédure
 1 La gestion des macarons est effectuée par la Fondation des parkings. (9)
 2 Le département exerce une tâche de surveillance. Il rend au besoin une décision motivée et comportant l’indication de la voie de recours sur la qualité d’ayant droit; un émolument de
 100 F est perçu.
 Art. 7E(21) Tarif
 1 Les ayants droit peuvent obtenir un macaron valable 12 mois contre paiement d'une taxe de 200 F pour les habitants et de 400 F pour les exploitations.
-2 En cas de restitution anticipée du macaron la fraction de la taxe correspondant aux mois non utilisés est remboursée.
+2 En cas de restitution anticipée du macaron, la fraction de la taxe correspondant aux jours non utilisés est remboursée. Des frais administratifs d’un montant de 20 F sont facturés. (33)
 Art. 7F (6) Disposition pénale
 La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus
 remplies sont punissables.
@@ -116,7 +121,7 @@ en zone bleue et aux endroits où la durée de parcage est contrôlée au moyen 
 4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de 10 F à la demi-journée, et de 20 F à la journée.
 5 Des macarons multizones annuels « voitures en libre-service » peuvent, sur préavis du département, être délivrés aux entreprises proposant une offre de voitures automobiles en
 libre-service contre paiement d’une taxe de 480 F. Ces véhicules doivent être sérigraphiés. (30)
-6 Les articles 7C, alinéa 4, 7D et 7F sont réservés. (30)
+6 Les articles 7C, alinéas 2, 3, 4 et 7, 7D et 7F sont réservés. (33)
 
 Chapitre IIB(23) Gestion de la compensation
 Art. 7H (23) Définitions
@@ -165,6 +170,7 @@ circonstances particulières préalablement communiquées au comité de suivi, a
 n’intervient qu'à ce moment.
 Art. 7O(23) Comité de suivi
 1 Un comité de suivi sous l’égide du département, comprenant les villes de Genève et de Carouge, les membres du Conseil des déplacements, la Fondation des parkings, Socopark,
+
 des représentants de la Gérance immobilière municipale et de la Caisse de prévoyance de l’Etat de Genève, se réunit 2 fois par an pour examiner la mise en œuvre du principe de
 compensation. Sa composition évolue en fonction de l'extension de la zone dense.
 2 Le comité de suivi a un rôle consultatif et a pour mission d'examiner, suivant les projets urbains qui lui sont soumis, le dispositif de compensation à mettre en œuvre parmi les modes
@@ -256,9 +262,8 @@ Modification du 30 janvier 2008
 possibilité d'acquérir ladite vignette dès le 1er janvier de l'année de sa mise à disposition. La diminution du montant est de 5 F par mois de retard et intervient dès le 2 e jour de chaque
 mois. Les principales associations de défense des intérêts des personnes handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux
 semaines avant cette date.(15)
-Annexe 1
-
-Annexe 2
+Annexe 1 (33)
+Annexe 2 (23)
 
 RSG
 
@@ -326,6 +331,7 @@ Entrée en vigueur
 20.04.2016
 29.06.2016
 01.03.2017
+07.06.2017
 
 30.05.2006
 21.12.2006
@@ -347,6 +353,7 @@ Entrée en vigueur
 27.04.2016
 01.01.2017
 08.03.2017
+01.07.2017
 
 Modifications :
 1. n.t. : 8/2-3
@@ -385,3 +392,5 @@ n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
 30. n. : (d. : 7G/5 >> 7G/6) 7G/5
 31. n. : 1A
 32. n. : 7I/7; n.t. : 7I/1d, 7I/5, 7J
+33. n. : (d. : 7C/2-4 >> 7C/5-7) 7C/2, 7C/3, 7C/4;
+n.t. :7B/a, 7C/1, 7E/2, 7G/6, annexe 1
