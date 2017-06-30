@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/55517/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/184859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Kosten in Zivil-, Straf- und
 verwaltungsgerichtlichen Verfahren
 (Justiz-Kostenverordnung, JusKV)
-vom 26. März 2013 (Stand 1. Oktober 2016)
+vom 26. März 2013 (Stand 1. Juli 2017)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf § 94 Absatz 1 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren (Justizgesetz) vom 10. Mai
@@ -340,22 +340,20 @@ Im Verfahren vor Jugendgericht beträgt die Gerichtsgebühr 300 bis 2000 Franken
 
 Bezirksgericht
 Im Verfahren vor Bezirksgericht beträgt die Gerichtsgebühr
-a.
-vor dem Einzelrichter
+a. * vor dem Einzelrichter
 b.
 in den übrigen Verfahren
 1
 
-Fr. 500.– bis Fr. 2000.–
+Fr. 500.– bis Fr. 3000.–
 Fr. 500.– bis Fr. 4000.–
 
 § 19
 
 Kriminalgericht
 Im Verfahren vor Kriminalgericht beträgt die Gerichtsgebühr
-a.
-vor dem Einzelrichter
-Fr. 500.– bis Fr. 4000.–
+a. * vor dem Einzelrichter
+Fr. 500.– bis Fr. 6000.–
 b.
 in den übrigen Verfahren
 Fr. 1000.– bis Fr. 20 000.–
@@ -368,9 +366,8 @@ Im Verfahren vor dem Zwangsmassnahmengericht beträgt die Gerichtsgebühr
 a.
 in Jugendstrafsachen
 Fr. 300.– bis Fr. 1000.–
-b.
-in den übrigen Verfahren
-Fr. 300.– bis Fr. 2000.–
+b. * in den übrigen Verfahren
+Fr. 300.– bis Fr. 4000.–
 1
 
 § 21
@@ -420,7 +417,7 @@ Nr. 265
 
 § 23
 
-Zeuginnen und Zeugen
+Zeuginnen, Zeugen und Auskunftspersonen *
 Zeuginnen und Zeugen haben für jedes Erscheinen Anspruch auf ein Zeugengeld und
 auf Ersatz der belegten notwendigen Auslagen.
 1
@@ -437,6 +434,9 @@ der tatsächliche Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erw
 Zeuginnen und Zeugen werden für Reisen die Fahrtkosten öffentlicher Verkehrsmittel
 ersetzt. Wenn kein öffentliches Verkehrsmittel zur Verfügung steht oder dessen Verwendung nicht zumutbar oder nicht zweckmässig ist, werden bei Verwendung eines eigenen
 Motorfahrzeugs eine Kilometerentschädigung nach dem Ansatz für die Mitglieder staatlicher Kommissionen, in den übrigen Fällen die tatsächlichen Transportkosten ersetzt.
+5
+
+Für Auskunftspersonen gelten diese Bestimmungen sinngemäss. *
 
 § 24
 
@@ -560,6 +560,9 @@ beträgt die ordentliche Gebühr 75 bis 150 Prozent der Gebühr nach den §§ 15
 3
 
 Im Rechtsmittelverfahren beträgt die ordentliche Gebühr 50 bis 120 Prozent der Gebühr nach § 21.
+4
+
+Im Jugendstrafverfahren beträgt die ordentliche Gebühr 200 bis 4000 Franken. *
 
 1.3.2 Auslagen
 § 33
@@ -680,7 +683,7 @@ des Inkrafttretens rechtshängig sind.
 Soweit nach den Artikeln 404 ff. ZPO und 448 ff. StPO auf das Verfahren weiterhin
 das kantonale Prozessrecht anwendbar ist, ist die bis zum 31. Dezember 2010 geltende
 Fassung der Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren
-sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003 10 anwendbar.
+sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 200310 anwendbar.
 
 § 40
 1
@@ -692,7 +695,7 @@ sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003 10 anwendbar
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Juni 2013 in Kraft. 11 Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Juni 2013 in Kraft.11 Sie ist zu veröffentlichen.
 
 G 2010 450 (SRL Nr. 265)
 G 1976 187 (SRL Nr. 46)
@@ -708,22 +711,52 @@ Nr. 265
 Element
 Erlass
 § 13 Abs. 2
+§ 18 Abs. 1, a.
+§ 19 Abs. 1, a.
+§ 20 Abs. 1, b.
+§ 23
+§ 23 Abs. 5
+§ 32 Abs. 4
 
 Beschlussdatum
 26.03.2013
 19.09.2016
+12.06.2017
+12.06.2017
+12.06.2017
+12.06.2017
+12.06.2017
+12.06.2017
 
 Inkrafttreten
 01.06.2013
 01.10.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
 eingefügt
 
 Fundstelle G
 G 2013 116
 G 2016-43
+G 2017-069
+G 2017-069
+G 2017-069
+G 2017-069
+G 2017-069
+G 2017-069
 
 Nr. 265
 
@@ -733,19 +766,49 @@ Nr. 265
 Beschlussdatum
 26.03.2013
 19.09.2016
+12.06.2017
+12.06.2017
+12.06.2017
+12.06.2017
+12.06.2017
+12.06.2017
 
 Inkrafttreten
 01.06.2013
 01.10.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
 § 13 Abs. 2
+§ 18 Abs. 1, a.
+§ 19 Abs. 1, a.
+§ 20 Abs. 1, b.
+§ 23
+§ 23 Abs. 5
+§ 32 Abs. 4
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
 eingefügt
 
 Fundstelle G
 G 2013 116
 G 2016-43
+G 2017-069
+G 2017-069
+G 2017-069
+G 2017-069
+G 2017-069
+G 2017-069
