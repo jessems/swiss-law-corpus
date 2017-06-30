@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "III F/1/1"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/38972/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/38973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7642"
 format: "pdf"
 ---
 
 III F/1/1
 Kantonale Ordnungsbussenverordnung
-Vom 17. September 2013 (Stand 1. Januar 2016)
+Vom 17. September 2013 (Stand 1. Juli 2017)
 
 Der Regierungsrat,
 gestützt auf Artikel 28 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG
@@ -189,8 +189,7 @@ Ruhe, Ordnung, Sicherheit, Rechtspflege
 Übertretungen in diesem Bereich werden mit folgenden Bussen geahndet
 (alle Beträge in Bussenkatalog und -tarif in Fr.):
 1.
-Nichtbefolgen von Anordnungen, Verfahrensdisziplin (Art. 5 Einführungsgesetz zum Schweizerischen Strafgesetzbuch [EG StGB]) 1)
-150.–
+Nichtbefolgen von Anordnungen, Verfahrensdisziplin (Art. 5 Einführungsgesetz zum Schweizerischen Strafgesetzbuch [EG StGB]) 1) 150.–
 2.
 Nichtangabe des Namens (Art. 6 EG StGB)
 100.–
@@ -427,45 +426,45 @@ GS IX E/1/1
 GS IX D/1/1
 
 III F/1/1
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-
 Leisten von Jagdbeihilfe ohne Jagdberechtigung (Art. 24 Jagdverordnung)
 150.–
-Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung)
+3. * Unnötige Beunruhigung oder Störung des Wildes (Art. 33 Abs. 1 Jagdverordnung, Art. 5 Wildruhezonenverordnung)
 150.–
-Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung) 100.–
+4. * Verstoss gegen die Leinenpflicht (Art. 30 Abs. 1 Jagdverordnung, Art. 6
+Abs. 1 Bst. a Wildruhezonenverordnung)
+100.–
+5.
 Verstoss gegen den Einsatz von Jagdhunden (Art. 4 Jagdhundeverordnung)1)
 100.–
+6.
 Verstoss gegen das Führen von Hunden auf der Jagd (Art. 8 Jagdhundeverordnung)
 100.–
+7.
 Verstoss gegen die Vorweisungspflicht bei markierten Tieren (Art. 7
 Abs. 3 Jagdgesetz,2) Jagdvorschriften)
 100.–
+8.
 Unvollständiges Ausfüllen der Abschussmeldung ohne die zwingenden
 Angaben wie Geschlecht des Schalenwildes, Laktationszustand des
 Gesäuges (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 40.–
+9.
 Nichtmitführen der Abschussmeldung oder des Abschusskontrollbuches während dem Wildtransport (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 100.–
-Verstoss gegen die Bestimmungen über die Benützung von
+10. Verstoss gegen die Bestimmungen über die Benützung von
 Motorfahrzeugen (Art. 7 Abs. 3 Jagdgesetz; Jagdvorschriften)
 100.–
-Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3
+11. Verstoss gegen die Deklarationspflicht von Fahrzeugen inklusive unerlaubtes Parkieren auf Waldstrassen während der Jagd (Art. 7 Abs. 3
 Jagdgesetz; Jagdvorschriften)
 40.–
-Verstoss gegen die Kennzeichnungspflicht von Katasterfallen (Art. 7
+12. Verstoss gegen die Kennzeichnungspflicht von Katasterfallen (Art. 7
 Abs. 3 Jagdgesetz; Jagdvorschriften)
 50.–
+13. * Betreten der Wildruhezonen mit Hängegleitern, Fallschirmen und ähnlichen Fluggeräten (Art. 6 Abs. 1 Bst. c Wildruhezonenverordnung) 150.–
+14. * Starten, Landen und Überfliegen mit unbemannten Fluggeräten bis 30
+Kilogramm (Art. 6 Abs. 1 Bst. d Wildruhezonenverordnung)
+200.–
+2.
 
 Art. 16
 
@@ -488,29 +487,23 @@ Betreten und Befischen von Schilfgebieten in stehenden Gewässern
 4.
 Das freie Laufenlassen von Enten und Gänsen in öffentlichen Gewässern vom 1. Oktober bis 31. März (Art. 16 Kantonales Fischereigesetz)
 100.–
-5.
-Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über
-die Fischerei)3)
-40.–
-6. * Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur
-Fischereigesetzgebung4))
-150.–
+
 1)
 2)
-3)
-4)
 
 GS VI E/212/3
 GS VI E/211/1
-GS VI E/31/2
-GS VI E/31/3
 
 7
 
 III F/1/1
-7. *
-
-Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den
+Nichtmitführen des Fischereipatentes (Art. 10 Abs. 1 Verordnung über
+die Fischerei)3)
+40.–
+6. * Verstoss gegen die zulässige Anzahl Angelgeräte (Art. 1 Abs. 2 Verordnung über die Fischerei; Art. 6 Abs. 2 Verordnung über den Vollzug zur
+Fischereigesetzgebung2))
+150.–
+7. * Fischen von einem Boot oder einem anderen schwimmenden Gegenstand aus (ausser im Klöntalersee) (Art. 9 Abs. 1 Verordnung über den
 Vollzug zur Fischereigesetzgebung)
 100.–
 8. * Verstoss gegen das Wat- und Betretungsverbot (Art. 14 Abs. 2 Verordnung über den Vollzug zur Fischereigesetzgebung)
@@ -525,7 +518,7 @@ Abs. 1 Verordnung über den Vollzug zur Fischereigesetzgebung) 100.–
 12. * Verwendung unerlaubter Köder, Verwendung lebender Köderfische
 und Anfütterung der Fische (Art. 10 Abs. 1 bis 3 Verordnung über den
 Vollzug zur Fischereigesetzgebung)
-100.-
+100.5.
 
 4. Übergangsbestimmung
 Art. 17
@@ -534,7 +527,13 @@ Art. 17
 Das Ordnungsbussenverfahren ist anwendbar auf Übertretungen, die nach
 Inkrafttreten dieser Verordnung begangen werden.
 
+3)
+2)
+
 8
+
+GS VI E/31/2
+GS VI E/31/3
 
 III F/1/1
 
@@ -629,6 +628,46 @@ geändert
 
 SBE 2015 59
 
+25.10.2016
+
+01.07.2017
+
+Art. 15 Abs. 1, 3.
+
+geändert
+
+SBE 2016 31
+
+25.10.2016
+
+01.07.2017
+
+Art. 15 Abs. 1, 4.
+
+geändert
+
+SBE 2016 31
+
+25.10.2016
+
+01.07.2017
+
+Art. 15 Abs. 1, 13.
+
+eingefügt
+
+SBE 2016 31
+
+25.10.2016
+
+01.07.2017
+
+Art. 15 Abs. 1, 14.
+
+eingefügt
+
+SBE 2016 31
+
 9
 
 III F/1/1
@@ -643,6 +682,46 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 15 Abs. 1, 3.
+
+25.10.2016
+
+01.07.2017
+
+geändert
+
+SBE 2016 31
+
+Art. 15 Abs. 1, 4.
+
+25.10.2016
+
+01.07.2017
+
+geändert
+
+SBE 2016 31
+
+Art. 15 Abs. 1, 13.
+
+25.10.2016
+
+01.07.2017
+
+eingefügt
+
+SBE 2016 31
+
+Art. 15 Abs. 1, 14.
+
+25.10.2016
+
+01.07.2017
+
+eingefügt
+
+SBE 2016 31
 
 Art. 16 Abs. 1, 6.
 
