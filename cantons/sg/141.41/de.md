@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/79370/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/79373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juni 2017)
+vom 4. Januar 2011 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -165,6 +165,7 @@ Anhang 4
 Anhang 5
 Anhang 5
 Anhang 5
+Anhang 6
 Anhang 7
 Anhang 7
 Anhang 7
@@ -188,6 +189,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -203,6 +205,7 @@ nGS-Fundstelle
 2015-019
 2016-055
 2017-023
+2017-033
 2013-016
 2016-055
 2017-008
@@ -222,6 +225,7 @@ Erlassdatum
 27.01.2015
 17.05.2016
 14.03.2017
+16.05.2017
 08.10.2013
 17.05.2016
 22.11.2016
@@ -241,6 +245,7 @@ Vollzugsbeginn
 01.01.2015
 01.06.2016
 01.04.2017
+01.07.2017
 01.11.2013
 01.06.2016
 01.01.2017
@@ -263,7 +268,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -281,7 +285,6 @@ nGS-Fundstelle
 2016-055
 2017-008
 2017-017
-2017-023
 2017-023
 
 * Änderungstabelle - Nach Erlassdatum
@@ -301,7 +304,6 @@ Erlassdatum
 17.05.2016
 22.11.2016
 13.12.2016
-14.03.2017
 14.03.2017
 
 4
@@ -323,7 +325,6 @@ Vollzugsbeginn
 01.01.2017
 01.06.2017
 01.04.2017
-01.04.2017
 
 Bestimmung
 Erlass
@@ -342,9 +343,21 @@ Anhang 7
 Anhang 7
 Anhang 8
 Anhang 2
-Anhang 5
 
 141.41
+Erlassdatum Vollzugsbeginn
+14.03.2017
+01.04.2017
+16.05.2017
+01.07.2017
+
+Bestimmung
+Anhang 5
+Anhang 6
+
+Änderungstyp nGS-Fundstelle
+Inhalt geändert 2017-023
+Inhalt geändert 2017-033
 
 5
 
@@ -4524,22 +4537,6 @@ Leiter des Amtes
 für Raumentwicklung und
 Geoinformation
 
-BD.A.14
-
-Baudepartement
-
-Einreichung von
-Baugesuchen sowie
-Gestaltungs- und
-Überbauungspläne
-für kantonale
-Hochbauvorhaben
-bzw. für kantonales
-Grundeigentum
-
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-
 Nr.
 
 Zuständige
@@ -4547,10 +4544,10 @@ Dienststelle
 
 141.41
 Angelegenheit
-Nr.
-
 Zuständige
 Dienststelle
+
+Nr.
 
 Umschreibung
 
@@ -4560,33 +4557,50 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-BD.A.15
+BD.A.142
+
+Baudepartement
+
+Einreichung von
+Baugesuchen sowie
+Sondernutzungs­
+plänen für kantonale
+Hochbauvorhaben
+bzw. für kantonales
+Grundeigentum,
+ausgenommen über
+Grundstücke von
+Strassenprojekten
+und im Strassen­
+unterhalt
+
+Kantonsbaumeisterin oder
+Kantonsbaumeister
+
+BD.A.152
 
 Baudepartement
 
 Abschluss von Mietund Pachtverträgen
 für die Staatsverwaltung, ausgenommen
-über Liegenschaften
-im Bereich des
-Sondervermögens
-(Pensionskassen und
-Gebäudeversicherungsanstalt) und über
-Liegenschaften von
+über Grundstücke von
 Strassenprojekten und
 im Strassenunterhalt
 
 Kantonsbaumeisterin oder
 Kantonsbaumeister
 
-BD.A.16
+BD.A.162
 
 Baudepartement
 
 Erhebung und Rückzug von Einsprachen
 und Rechtsmitteln
-bei Baubewilligungsverfahren von Dritten, soweit kantonale
-Liegenschaften im
-Verwaltungsvermögen betroffen sind
+bei Baubewilligungsverfahren von D
+­ ritten, soweit kantonales
+Grundeigentum
+betroffen ist, ausge­nommen Grundstücke von Strassenprojekten und im
+Strassenunterhalt
 
 Kantonsbaumeisterin oder
 Kantonsbaumeister
@@ -4602,6 +4616,31 @@ Rechtsmittelverfahren betreffend
 Verfügungen über
 Baugesuche des
 Kantons
+
+2
+
+Art. 83 des
+Baugesetzes
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+Kantonsbaumeisterin oder
+Kantonsbaumeister
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 BD.A.18
 
@@ -4638,27 +4677,6 @@ und Mitarbeiter
 des Dienstes
 für Grundstückgeschäfte im
 Tiefbauamt
-
-Art. 83 des
-Baugesetzes
-
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 BD.A.20
 
@@ -4717,7 +4735,7 @@ Leiterin oder Leiter
 des Rechtsdienstes
 des Tiefbauamtes
 
-BD.A.24
+BD.A.243
 
 Baudepartement
 
@@ -4727,11 +4745,30 @@ Dienstbarkeitsverträge für das
 Rheinunternehmen
 bis Fr. 100 000.–
 
+3
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
 Leiterin oder
-Leiter der
-Abteilung
-Gewässer des
-Tiefbauamtes
+Leiter der Abteilung Rhein und
+Hydrometrie des
+Amtes für Wasser
+und Energie
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
 
 BD.A.25
 
@@ -4762,7 +4799,7 @@ Strasseninspektorin
 oder
 Strasseninspektor
 
-BD.A.27
+BD.A.274
 
 Baudepartement
 
@@ -4772,11 +4809,11 @@ nach Wasserbaugesetz
 Art. 25 des
 Wasserbaugesetzes
 
-Kantonsingenieurin
-oder
-Kantonsingenieur
+Leiterin oder Leiter
+des Amtes für
+Wasser und Energie
 
-BD.A.28
+BD.A.284
 
 Baudepartement
 
@@ -4788,25 +4825,12 @@ Art. 32 des
 Wasserbaugesetzes
 
 Leiterin oder Leiter
-des Rechtsdienstes
-des Tiefbauamtes
+des Amtes für
+Wasser und Energie
+und Leiterin oder
+Leiter des Rechtsdienstes des Tiefbauamtes
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.A.29
+BD.A.294
 
 Baudepartement
 
@@ -4821,11 +4845,11 @@ aus öffentlichen
 Gewässern
 
 Leiterin oder
-Leiter der Sektion
-Wasserbau des
-Tiefbauamtes
+Leiter der Abteilung Wasserbau des
+Amtes für Wasser
+und Energie
 
-BD.A.30
+BD.A.304
 
 Baudepartement
 
@@ -4834,8 +4858,7 @@ von Vereinbarungen
 über Zweck- und
 Gemeindeverbände
 im Zuständigkeitsbereich des Amtes
-für Umwelt und
-Energie
+für Umwelt
 
 Art. 4 Abs. 1 Bst. b
 des Gemeindegesetzes
@@ -4843,13 +4866,56 @@ des Gemeindegesetzes
 Leiterin oder
 Leiter des Amtes
 für Umwelt und
-Energie und
 Leiterin oder
 Leiter des Rechtsdienstes des Amtes
-für Umwelt und
+für Umwelt
+
+BD.A.30.015
+
+Baudepartement
+
+Genehmigung von
+Vereinbarungen
+über Zweck- und
+Gemeindeverbände
+im Zuständigkeitsbereich des Amtes
+für Wasser und
 Energie
 
-BD.A.31
+Art. 4 Abs. 1 Bst. b
+des Gemeinde­
+gesetzes
+
+Leiterin oder Leiter
+des Amtes für
+Wasser und Energie
+und Leiterin
+oder Leiter des
+Rechtsdienstes des
+Amtes für Umwelt
+
+4
+5
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BD.A.316
 
 Baudepartement
 
@@ -4863,10 +4929,10 @@ zur eidgenössischen Gewässerschutzgesetzgebung
 
 Leiterin oder
 Leiter des Amtes
-für Umwelt und
+für Wasser und
 Energie
 
-BD.A.32
+BD.A.326
 
 Baudepartement
 
@@ -4882,14 +4948,13 @@ zur eidgenössischen Gewässerschutzgesetzgebung
 
 Leiterin oder
 Leiter des Amtes
-für Umwelt und
+für Wasser und
 Energie und
 Leiterin oder
 Leiter des Rechtsdienstes des Amtes
-für Umwelt und
-Energie
+für Umwelt
 
-BD.A.33
+BD.A.336
 
 Baudepartement
 
@@ -4902,10 +4967,10 @@ Gewässerschutzgesetzgebung
 
 Leiterin oder
 Leiter des Amtes
-für Umwelt und
+für Wasser und
 Energie
 
-BD.A.34
+BD.A.346
 
 Baudepartement
 
@@ -4920,25 +4985,10 @@ Gewässerschutzgesetzgebung
 
 Leiterin oder
 Leiter des Amtes
-für Umwelt und
+für Wasser und
 Energie
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-BD.A.35
+BD.A.356
 
 Baudepartement
 
@@ -4956,7 +5006,12 @@ zum Vollzugsgesetz zur
 eidgenössischen
 Gewässerschutzgesetzgebung
 
-BD.A.36
+Leiterin oder
+Leiter des Amtes
+für Wasser und
+Energie
+
+BD.A.366
 
 Baudepartement
 
@@ -4967,11 +5022,11 @@ die Kantonsgrenze
 
 Art. 10 des Gesetzes Leiterin oder
 über die Gewässer- Leiter des Amtes
-für Umwelt und
+für Wasser und
 nutzung
 Energie
 
-BD.A.37
+BD.A.376
 
 Baudepartement
 
@@ -4980,11 +5035,30 @@ Wassernutzungsrechten
 
 Art. 13 des Gesetzes Leiterin oder
 über die Gewässer- Leiter des Amtes
-für Umwelt und
+für Wasser und
 nutzung
 Energie
 
-BD.A.38
+6
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+BD.A.387
 
 Baudepartement
 
@@ -4996,7 +5070,7 @@ Art. 20 Abs. 1 des
 Gesetzes über die
 Gewässernutzung
 
-BD.A.39
+BD.A.397
 
 Baudepartement
 
@@ -5006,11 +5080,11 @@ einer Verleihung
 
 Art. 23 des Gesetzes Leiterin oder
 über die Gewässer- Leiter des Amtes
-für Umwelt und
+für Wasser und
 nutzung
 Energie
 
-BD.A.40
+BD.A.407
 
 Baudepartement
 
@@ -5021,11 +5095,11 @@ Nutzungsanlagen
 
 Art. 51 des Gesetzes Leiterin oder
 über die Gewässer- Leiter des Amtes
-für Umwelt und
+für Wasser und
 nutzung
 Energie
 
-BD.A.41
+BD.A.417
 
 Baudepartement
 
@@ -5044,41 +5118,33 @@ Jugendstrafprozessordnung
 Leiterin oder
 Leiter des Amtes
 für Umwelt und
-Energie
-
-Leiterin oder
-Leiter des Amtes
-für Umwelt und
-Energie
-
-Leiterin oder
-Leiter des Amtes
-für Umwelt und
-Energie sowie
 Leiterin oder Leiter
-des Rechtsdienstes
-des Amtes
-für Umwelt und
-Energie, Kantonsingenieurin oder
-Kantonsingenieur
-sowie Leiterin
-oder Leiter des
-Rechtsdienstes
-des Tiefbauamtes
+des Amtes für
+Wasser und Energie
+sowie Leiterin oder
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
 
-141.41
-Angelegenheit
+BD.A.41.018
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
+Baudepartement
 
-Zuständige
-Dienststelle
+Herausgabe
+amtlicher Akten
+in Strafverfahren
 
-Umschreibung
+Art. 56quater des
+Vollzugsgesetzes
+zur eidgenössischen
+Gewässerschutz­
+gesetzgebung
+in Verbindung
+mit Art. 37 des
+Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung
 
-Grundlage
+Leiterin oder
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
 
 BD.B.01.01
 
@@ -5116,6 +5182,32 @@ Leiter Abteilung
 Bauen ausserhalb
 der Bauzonen
 
+7
+8
+
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+Leiterin oder
+Leiter des Amtes
+für Wasser und
+Energie
+
+141.41
+Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
 BD.B.01.03
 
 Amt für Raumentwicklung
@@ -5135,62 +5227,35 @@ Kantonsgeometerin
 oder
 Kantonsgeometer
 
-BD.B.02.01
+BD.B.02.019
 
-Tiefbauamt
+…
 
-Abschluss der
-Verträge für das
-Rheinunternehmen
+…
 
-Wasserbaugesetz
+…
 
-Leiterin oder
-Leiter der Abteilung Gewässer
+…
 
-BD.B.02.02
+BD.B.02.029
 
-Tiefbauamt
+…
 
-Sondernutzungsbewilligungen für
-Bauten und Anlagen
-über, in oder unter
-den Gewässern
-sowie auf oder
-über Strand- oder
-Seeboden
+…
 
-Art. 9 des Gesetzes
-über die Gewässernutzung; Art. 18
-Abs. 3 der Vollzugsverordnung zum
-Gesetz über die
-Gewässernutzung
+…
 
-Leiterin oder
-Leiter der Sektion
-Wasserbau
+…
 
-BD.B.02.03
+BD.B.02.039
 
-Tiefbauamt
+…
 
-Bewilligungen für
-den Materialbezug
-aus Oberflächengewässern
+…
 
-Art. 1 der Verordnung über den
-Materialbezug
-aus öffentlichen
-Gewässern;
-Art. 5 Bst. c der
-Verordnung zum
-Vollzugsgesetz zur
-eidgenössischen
-Gewässerschutzgesetzgebung
+…
 
-Leiterin oder
-Leiter der Sektion
-Wasserbau
+…
 
 BD.B.02.04
 
@@ -5209,7 +5274,53 @@ Leiterin oder
 Leiter des Dienstes
 für Grundstückgeschäfte
 
-Nr.
+BD.B.03.0110 Amt für
+Umwelt
+
+Verfügungen sowie
+Kontroll- und
+Abnahmeberichte
+im Zuständigkeitsbereich des Amtes
+für Umwelt
+
+Umwelt- und
+Gewässerschutzgesetzgebung;
+Rohrleitungsgesetzgebung;
+Landwirtschaftsgesetzgebung;
+Chemikaliengesetzgebung
+
+Abteilungsleiterin oder Abteilungsleiter und
+Sektionsleiterin
+oder Sektionsleiter
+des Amtes für
+Umwelt
+
+BD.B.03.0210 Amt für
+Umwelt
+
+Stellungnahmen
+und Anträge der
+Umweltschutzfachstelle
+
+Art. 10 c Abs. 1 des
+eidgenössischen
+Umweltschutzgesetzes; Art. 8
+Abs. 3 und Art. 13
+der eidgenössischen Verordnung
+über die Umweltverträglichkeitsprüfung
+
+Leiterin oder Leiter
+der Abteilung
+Recht und UVP
+sowie Leiterin oder
+Leiter der Sektion
+UVP und Planbeurteilung
+
+9
+10
+
+Aufgehoben durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+Geändert durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
 
 141.41
 Angelegenheit
@@ -5226,59 +5337,142 @@ Umschreibung
 
 Grundlage
 
-BD.B.03.01
-
-Amt für
+BD.B.03.03 11 Amt für
 Umwelt
+
+Entscheid über
+Einsprachen
+
+Art. 1 ff. des
+Gesetzes über
+Verfahrenskoordination in Bausachen in Verbindung mit Anhang 1
+Ziff. 1.3 der
+Verordnung über
+Verfahrenskoordination und Fristen
+in Bausachen
+
+Leiterin oder
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
+
+BD.B.04.01 11 Amt für Wasser
 und Energie
 
 Verfügungen sowie
 Kontroll- und
 Abnahmeberichte
 im Zuständigkeitsbereich des Amtes
-für Umwelt und
+für Wasser und
 Energie
 
 Umwelt-,
-Gewässerschutzund Energiegesetzgebung; Gesetzgebung über die
-Gewässernutzung;
-Rohrleitungsgesetzgebung;
-Landwirtschaftsgesetzgebung;
-Chemikaliengesetzgebung
+Gewässerschutzund Energiegesetzgebung;
+Gesetzgebung
+über die Gewässernutzung
 
-Abteilungsleiterin oder Abteilungsleiter und
-Sektionsleiterin
-oder Sektionsleiter
-des Amtes für
-Umwelt und
-Energie
+Abteilungsleiterin
+oder
+Abteilungsleiter
 
-BD.B.03.02
-
-Amt für
-Umwelt
+BD.B.04.02 11 Amt für Wasser
 und Energie
 
-Stellungnahmen
-und Anträge der
-Umweltschutzfachstelle
+Entscheid über
+Einsprachen
 
-Art. 10 c Abs. 1 des
-eidgenössischen
-Umweltschutzgesetzes; Art. 8
-Abs. 3 und Art. 13
-der eidgenössischen Verordnung
-über die Umweltverträglichkeitsprüfung; Art. 1
-des Regierungsbeschlusses zum
-Grossratsbeschluss
-über die Umweltverträglichkeitsprüfung
+Art. 1 ff. des
+Gesetzes über
+Verfahrenskoordination in Bausachen in Verbindung mit Anhang 1
+Ziff. 1.3 der
+Verordnung über
+Verfahrenskoordination und Fristen
+in Bausachen
+
+Leiterin oder
+Leiter des Rechtsdienstes des Amtes
+für Umwelt
+
+BD.B.04.03 11 Amt für Wasser
+und Energie
+
+Abschluss der
+Verträge für das
+Rheinunternehmen
+
+Wasserbaugesetz
 
 Leiterin oder Leiter
 der Abteilung
-Recht und UVP
-sowie Leiterin oder
-Leiter der Sektion
-UVP und Planbeurteilung
+Rhein und
+Hydrometrie
+
+BD.B.04.04 11 Amt für Wasser
+und Energie
+
+Sondernutzungs­
+bewilligungen für
+Bauten und Anlagen
+über, in oder unter
+den Gewässern
+sowie auf oder
+über Strand- oder
+Seeboden
+
+Art. 9 des Gesetzes
+über die Gewässernutzung;
+Art. 18 Abs. 3 der
+Vollzugsverordnung zum Gesetz
+über die Gewässernutzung
+
+Leiterin oder
+Leiter der Abteilung
+Wasserbau
+
+11
+
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+BD.B.04.05 12 Amt für Wasser
+und Energie
+
+12
+
+Umschreibung
+
+Grundlage
+
+Bewilligungen für
+den Materialbezug
+aus Oberflächen­
+gewässern
+
+Art. 1 der
+Verordnung über
+den Materialbezug
+aus öffentlichen
+Gewässern; Art. 1
+der Verordnung
+zum Vollzugsgesetz
+zur eidgenössischen
+Gewässerschutz­
+gesetzgebung
+
+Eingefügt durch VII. Nachtrag vom 16. Mai 2017, nGS 2017-033.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Leiterin oder
+Leiter der Abteilung
+Wasserbau
 
 141.41
 Anhang
