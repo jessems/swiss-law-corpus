@@ -4,8 +4,8 @@ sr: "702.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/887"
 title: "Zweitwohnungsverordnung vom 4. Dezember 2015 (ZWV)"
 lang: "rm"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20160101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20160101-rm-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20170701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20170701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
