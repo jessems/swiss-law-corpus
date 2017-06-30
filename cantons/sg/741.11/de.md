@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/78530/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/78533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15759"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 741.11
 
 Energieverordnung
-vom 27. März 2001 (Stand 1. November 2012)
+vom 27. März 2001 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -382,8 +382,8 @@ Schliessen sich Grossverbraucher zusammen, bezeichnen sie eine gemeinsame
 Vertretung.
 2
 
-Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für Umwelt und
-Energie.
+Der Austritt oder Ausschluss bedarf der Zustimmung des Amtes für Wasser und
+Energie.*
 3
 
 Art. 20a*
@@ -403,10 +403,10 @@ Art. 21*
 
 (3.1.)
 
-Amt für Umwelt und Energie
+Amt für Wasser und Energie*
 
-Das Amt für Umwelt und Energie ist zuständige Stelle des Kantons für den
-Vollzug der Energiegesetzgebung, soweit nichts anderes bestimmt ist.
+Das Amt für Wasser und Energie ist zuständige Stelle des Kantons für den
+Vollzug der Energiegesetzgebung, soweit nichts anderes bestimmt ist.*
 1
 
 2. Private Kontrolle21
@@ -459,7 +459,7 @@ Bestätigungen auf deren Rechtmässigkeit.
 
 2
 
-Sie meldet Unregelmässigkeiten unverzüglich dem Amt für Umwelt und Energie.
+Sie meldet Unregelmässigkeiten unverzüglich dem Amt für Wasser und Energie.*
 
 Art. 29*
 
@@ -512,8 +512,11 @@ Art. 18
 Art. 18a
 Art. 19
 Art. 20
+Art. 20, Abs. 3
 Art. 20a
 Art. 21
+Art. 21
+Art. 21, Abs. 1
 Art. 22
 Art. 23
 Art. 24
@@ -521,6 +524,7 @@ Art. 25
 Art. 26
 Art. 27
 Art. 28
+Art. 28, Abs. 2
 Art. 29
 
 Änderungstyp
@@ -544,7 +548,10 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
+Artikeltitel geändert
 geändert
 aufgehoben
 aufgehoben
@@ -552,6 +559,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 aufgehoben
 
@@ -576,16 +584,10 @@ nGS-Fundstelle
 45–19
 45–19
 42–101
+2017-043
 45–19
 42–101
-41–16
-41–16
-41–16
-41–16
-41–16
-41–16
-42–101
-41–16
+2017-043
 
 Erlassdatum
 27.03.2001
@@ -608,16 +610,10 @@ Erlassdatum
 08.12.2009
 08.12.2009
 30.10.2007
+16.05.2017
 08.12.2009
 30.10.2007
-13.12.2005
-13.12.2005
-13.12.2005
-13.12.2005
-13.12.2005
-13.12.2005
-30.10.2007
-13.12.2005
+16.05.2017
 
 Vollzugsbeginn
 01.07.2001
@@ -640,110 +636,121 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.07.2017
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.07.2017
 
-Änderungstyp
-Grunderlass
-aufgehoben
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-45–20
+2017-043
 41–16
 41–16
 41–16
+41–16
+41–16
+41–16
+42–101
+2017-043
+41–16
 
+16.05.2017
+13.12.2005
+13.12.2005
+13.12.2005
+13.12.2005
+13.12.2005
+13.12.2005
+30.10.2007
+16.05.2017
+13.12.2005
+
+01.07.2017
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.07.2017
+keine Angabe
+
+9
+
+741.11
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 27.03.2001
 13.12.2005
 13.12.2005
 13.12.2005
+13.12.2005
+13.12.2005
+13.12.2005
+13.12.2005
+30.10.2007
+30.10.2007
+30.10.2007
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+08.12.2009
+28.12.2009
+28.12.2009
+28.12.2009
+04.09.2012
+04.09.2012
+16.05.2017
+16.05.2017
 
 Vollzugsbeginn
 01.07.2001
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.11.2012
+01.11.2012
+01.07.2017
+01.07.2017
 
 Bestimmung
 Erlass
 Art. 22
 Art. 23
 Art. 24
-
-9
-
-741.11
-Erlassdatum
-13.12.2005
-13.12.2005
-13.12.2005
-13.12.2005
-30.10.2007
-30.10.2007
-30.10.2007
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-08.12.2009
-28.12.2009
-28.12.2009
-28.12.2009
-04.09.2012
-04.09.2012
-
-10
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.11.2012
-01.11.2012
-
-Bestimmung
 Art. 25
 Art. 26
 Art. 27
@@ -770,12 +777,29 @@ Art. 2a
 Art. 3
 Art. 4, Abs. 2
 Art. 4, Abs. 3
+Art. 20, Abs. 3
+Art. 21
+
+16.05.2017
+16.05.2017
+
+01.07.2017
+01.07.2017
+
+Art. 21, Abs. 1
+Art. 28, Abs. 2
+
+10
 
 Änderungstyp
+Grunderlass
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -798,8 +822,16 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
+45–20
+41–16
+41–16
+41–16
 41–16
 41–16
 41–16
@@ -826,6 +858,10 @@ nGS-Fundstelle
 45–19
 47–145
 47–145
+2017-043
+2017-043
+2017-043
+2017-043
 
 741.11
 Anhang 1
