@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.36"
 title: "Verordnung über die Gebühren und besonderen Abgaben der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/12480/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/188369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3109"
 format: "pdf"
 ---
@@ -16,46 +16,48 @@ format: "pdf"
 Verordnung
 über die Gebühren und besonderen Abgaben der
 Motorfahrzeugkontrolle *
-Vom 7. Dezember 2004 (Stand 1. Mai 2013)
+Vom 7. Dezember 2004 (Stand 1. Juli 2017)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 15 Absatz 2
-des Gesetzes vom 25. Juni 19811) über die Verkehrsabgaben sowie § 14 des
-Strassenverkehrsgesetzes Basel-Landschaft (SVG BL) vom 3. Mai 20122), beschliesst: *
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 1 des Gesetzes vom 17. Oktober 20131) über die Motorfahrzeugsteuer sowie § 14 des Strassenverkehrsgesetzes Basel-Landschaft (SVG BL)
+vom 3. Mai 20122), *
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1*
 Zuständigkeit
 1
-Die Motorfahrzeugkontrolle ist zuständig für die Erhebung der Gebühren gemäss dem Gesetz vom 25. Juni 19813) über die Verkehrsabgaben sowie der
-besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft (SVG BL) vom 3. Mai 2012 4).
+Die Motorfahrzeugkontrolle ist zuständig für die Erhebung der Gebühren gemäss dem Gesetz über die Motorfahrzeugsteuer3) sowie der besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft (SVG BL)
+vom 3. Mai 2012 4). *
 
 2 Gebühren und besondere Abgaben für Fahrzeugzulassungen *
 § 2
 Fahrzeugausweise
 1
 Die Gebühren betragen für:
-a.
-Fahrzeugausweise aller Kategorien: 60 Fr.
-b.
-Fahrzeugausweise für Ersatzfahrzeuge: 60 Fr.
-c.
-Fahrzeugausweise für Motorfahrräder (einschliesslich Kontrollschild):
-30 Fr.
-d.
-Tagesausweise (ohne Versicherungsprämie): 60 Fr.
-e.
-Duplikate eines Fahrzeugausweises: 30 Fr.
-f. * Duplikate eines Fahrzeugausweises für Motorfahrräder: 20 Fr.
-
+a. * Fahrzeugausweise aller Kategorien
+b. * Fahrzeugausweise für Ersatzfahrzeuge
+c. * Fahrzeugausweise für Motorfahrräder (einschliesslich
+Kontrollschild)
+d. * Tagesausweise (ohne Versicherungsprämie)
+e. * Duplikate eines Fahrzeugausweises
+f. * Duplikate eines Fahrzeugausweises für Motorfahrräder
 1)
 2)
 3)
 4)
 
-GS 27.762, SGS 341
-GS 37.1009, SGS 481
-GS 27.762, SGS 341
-GS 37.1009, SGS 481
+CHF 50.–;
+CHF 50.–;
+CHF 35.–;
+CHF 55.–;
+CHF 30.–;
+CHF 30.–.
+
+SGS 341
+SGS 481
+SGS 341
+SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -69,59 +71,64 @@ GS 35.0356
 Kontrollschilder
 1
 Die Gebühren und die besondere Abgabe für die Übertragung von Kontrollschildern betragen für: *
-a.
-die leihweise Abgabe einzelner Kontrollschilder für Motorfahrzeuge,
-Motorräder, Kleinmotorräder, landwirtschaftliche Fahrzeuge und Anhänger: 20 Fr.
-b.
-die leihweise Abgabe eines Kontrollschilderpaars für Motorfahrzeuge:
-40 Fr.
-c.
-den Verkauf einzelner befristeter Kontrollschilder für Motorfahrzeuge,
-Motorräder, Kleinmotorräder, landwirtschaftliche Fahrzeuge und Anhänger: 30 Fr.
+a. * die leihweise Abgabe einzelner Kontrollschilder für
+Motorfahrzeuge, Motorräder, Kleinmotorräder, landwirtschaftliche Fahrzeuge und Anhänger
+CHF 30.–;
+b. * die leihweise Abgabe eines Kontrollschilderpaars für
+Motorfahrzeuge
+CHF 35.–;
+c. * den Verkauf einzelner befristeter Kontrollschilder für
+Motorfahrzeuge, Motorräder, Kleinmotorräder, landwirtschaftliche Fahrzeuge und Anhänger
+CHF 35.–;
+*
 d.
-den Verkauf eines befristeten Kontrollschilderpaars: 60 Fr.
-e.
-die Wiedereinlösung deponierter Kontrollschilder (pro Schild): 20 Fr.
-f.
-die Verlängerung der Deponierungsdauer von Kontrollschildern um ein
-weiteres Jahr: 30 Fr.
-g.
-die Reservierung von Kontrollschilderserien (pro Jahr und pro Schild):
-20 Fr.
-h. * die Abgabe gefundener Kontrollschilder (pro Schild): 20 Fr.
-i. * die Übertragung von Kontrollschildern (besondere Abgabe gemäss § 14
-des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 2012 1)):
-140 Fr.
-k.
-die Anordnung des polizeilichen Entzugs von Kontrollschildern (ohne besonderen Aufwand): 100 Fr.
+den Verkauf eines befristeten Kontrollschilderpaars
+CHF 55.–;
+e. * die Wiedereinlösung deponierter Kontrollschilder (pro
+Schild)
+CHF 20.–;
+f. * die Verlängerung der Deponierungsdauer von Kontrollschildern um ein weiteres Jahr
+CHF 40.–;
+g. * die Reservierung von Kontrollschilderserien (pro Jahr und
+pro Schild)
+CHF 40.–;
+h. * die Abgabe gefundener Kontrollschilder (pro Schild)
+CHF 40.–;
+i. * die Übertragung von Kontrollschildern (besondere Abgabe
+gemäss § 14 des Strassenverkehrsgesetzes Basel-Landschaft vom 3. Mai 20121))
+CHF 140.–;
+*
+j.
+die Übertragung von Mofaschildern
+CHF 40.–;
+k. * die Anordnung des polizeilichen Entzugs von Kontrollschildern (ohne besonderen Aufwand)
+CHF 330.–.
 § 4
 Wunschkontrollschilder
 1
 Die besonderen Abgaben gemäss § 14 des Strassenverkehrsgesetzes BaselLandschaft vom 3. Mai 20122) betragen: *
 a.
 Motorwagen:
-1.
-BL 1 - 9: 4'000 Fr.
-2.
-BL 10 - 99: 3'000 Fr.
-3.
-BL 100 - 999: 2'000 Fr.
+1. * BL 1 - 9
+CHF 4'000.–;
+2. * BL 10 - 99
+CHF 3'000.–;
+3. * BL 100 - 999
+CHF 2'000.–;
+*
 4.
-BL 1'000 - 9'999: 1'000 Fr.
-5.
-BL 10'000 - 99'999: 240 Fr.
-6.
-Zuteilung von sechsstelligen Wunschkontrollschildern: 200 Fr.
+BL 1'000 - 9'999
+CHF 1'000.–;
+5. * BL 10'000 - 99'999
+CHF 240.–;
+6. * Zuteilung von 6-stelligen Wunschkontrollschildern
+CHF 200.–.
 b.
 Motorräder:
-1.
-BL 1 - 9: 2'000 Fr.
-2.
-BL 10 - 99: 1'500 Fr.
-3.
-BL 100 - 999: 500 Fr.
-1) GS 37.1009, SGS 481
-2) GS 37.1009, SGS 481
+1. * BL 1 - 9
+CHF 2'000.–;
+1) SGS 481
+2) SGS 481
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -131,59 +138,61 @@ GS 35.0356
 
 145.36
 
-4.
-BL 1'000 - 9'999: 200 Fr.
+2. * BL 10 - 99
+CHF 1'500.–;
+3. * BL 100 - 999
+CHF 500.–;
+4. * BL 1'000 - 9'999
+CHF 200.–;
+*
 5.
-Zuteilung eines fünfstelligen Wunschkontrollschilds: 200 Fr.
+Zuteilung eines 5-stelligen Wunschkontrollschilds:
+CHF 200.–.
 2
-In den Ansätzen gemäss Absatz 1 sind die Gebühren für den Fahrzeugausweis und die Kontrollschilder eingeschlossen.
+In den Ansätzen gemäss Abs. 1 sind die Gebühren für den Fahrzeugausweis
+und die Kontrollschilder eingeschlossen.
 3
-Die Ansätze gemäss Absatz 1 verstehen sich vorbehältlich einer Versteigerung der Kontrollschilder.
+Die Ansätze gemäss Abs. 1 verstehen sich vorbehältlich einer Versteigerung
+der Kontrollschilder.
 § 5
 Gesuchsbehandlungen
 1
 Die Gebühren betragen für:
-a.
-die erstmalige Abgabe eines Kollektiv-Fahrzeugausweises: 200 Fr.
-b.
-die Abgabe eines zweiten oder weiteren Kollektiv-Fahrzeugausweises:
-100 Fr.
-c.
-die Bewilligung gelber Gefahrenlichter: 20 Fr.
-d.
-die Bewilligung blauer Gefahrenlichter und eines Wechselklanghorns:
-20 Fr.
+a. * die erstmalige Abgabe eines Kollektiv-Fahrzeugausweises
+CHF 320.–;
+b. * die Abgabe eines zweiten oder weiteren Kollektiv-Fahrzeugausweises
+CHF 110.–;
+c. * die Bewilligung gelber Gefahrenlichter
+CHF 40.–;
+d. * die Bewilligung blauer Gefahrenlichter und eines Wechselklanghorns
+CHF 40.–.
 § 6
 Sonstige Gebühren
 1
 Weitere Gebühren betragen für:
-a.
-generelle Ersatzfahrzeugbewilligungen: 150 Fr.
-b.
-Nachträge und Ergänzungen im Fahrzeugausweis: 30 Fr.
-c.
-Versicherungswechsel: 30 Fr.
-d.
-die Ausstellung von ADR1)-Bescheinigungen: 50 Fr.
-e.
-die Verlängerung von ADR-Bescheinigungen: 30 Fr.
-f.
-Jahresvignetten für Motorfahrräder: 24 Fr.
-g.
-die Einleitung des Fahrzeugausweis- und Kontrollschilderentzugsverfahrens aufgrund von Versicherungskündigungen: 50 Fr.
-h.
-die Ausschreibung von Kontrollschildern im Fahndungsregister des Bundes (RIPOL) aufgrund von Versicherungskündigungen, Nichtvorführung
-von Fahrzeugen, missbräuchliche Verwendung von Kontrollschildern und
-Fahrzeugausweisen sowie Nichtbezahlung der Verkehrsabgaben
-und/oder der Gebühren der MFK: 50 Fr.
-i.
-die schriftliche Auskunftserteilung auf Gesuch hin von Angaben aus dem
-Fahrzeugausweis: 20 Fr.
-
-1) Europäisches Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR, SR
-0.741.621).
+a. * generelle Ersatzfahrzeugbewilligungen
+b. * Nachträge und Ergänzungen im Fahrzeugausweis
+c. * Versicherungswechsel
+d. * …
+e. * …
+f. * Jahresvignetten für Motorfahrräder
+g. * die Einleitung des Fahrzeugausweis- und Kontrollschilderentzugsverfahrens aufgrund von Versicherungskündigungen
+h. * die Ausschreibung von Kontrollschildern im Fahndungsregister des Bundes (RIPOL) aufgrund von Versicherungskündigungen, Nichtvorführung von Fahrzeugen, missbräuchliche Verwendung von Kontrollschildern und Fahrzeugausweisen sowie Nichtbezahlung der Verkehrsabgaben und/
+oder der Gebühren der MFK
+i. * die schriftliche Auskunftserteilung auf Gesuch hin von Angaben aus dem Fahrzeugausweis
 
 * Änderungstabellen am Schluss des Erlasses
+
+CHF 40.–;
+CHF 30.–;
+CHF 30.–;
+
+CHF 25.–;
+
+CHF 40.–;
+
+CHF 55.–;
+CHF 30.–.
 
 GS 35.0356
 
@@ -196,53 +205,63 @@ GS 35.0356
 Lernfahrausweise
 1
 Die Gebühren betragen für:
-a.
-Lernfahrausweise aller Kategorien: 40 Fr.
-b.
-Duplikate eines Lernfahrausweises: 40 Fr.
-c.
-Nachträge und Ergänzungen in Lernfahrausweisen: 30 Fr.
+a. * Lernfahrausweise aller Kategorien
+b. * Duplikate eines Lernfahrausweises
+c. * Nachträge und Ergänzungen in Lernfahrausweisen
 2
 Die Gebühren betragen für:
+a. * die Gesuchsbehandlung um Erteilung eines Lernfahrausweises der Kategorien A, A1, B, B1, BE, F und G (inkl.
+Strafregisterauszug und Unterlagen)
+bis *
 a.
-die Gesuchsbehandlung um Erteilung eines Lernfahrausweises der Kategorien A, A1, B, B1, BE, C, C1, C1E, CE, D, D1E, DE, F und G (inkl.
-Strafregisterauszug und Unterlagen): 65 Fr.
-b.
-die Gesuchsbehandlung der Kategorie M (inkl. Unterlagen): 35 Fr.
-c.
-die Gesuchsbehandlung um Erteilung einer Ausbildungsbewilligung für
-LKW-Lehrlinge: 65 Fr.
+die Gesuchsbehandlung um Erteilung eines Lernfahrausweises oder Zulassungsbewilligung der Kategorien C, C1,
+CE, C1E, D, D1, DE, D1E und BPT (inkl. Strafregisterauszug und Unterlagen)
+b. * die Gesuchsbehandlung der Kategorie M (inkl. Unterlagen)
+c. * die Gesuchsbehandlung um Erteilung einer Ausbildungsbewilligung für LKW-Lehrlinge
 § 8
 Führerausweise
 1
 Die Gebühren betragen für:
-a.
-die erste Ausstellung eines Führerausweises im Kreditkartenformat (FAK)
-der Kategorien A, A1, B, B1, BE, C, C1, CE, C1E, D, D1, DE, D1E, F und
-G: 75 Fr.
-b.
-die erste Ausstellung eines FAK der Kategorie M: 40 Fr.
-c.
-die Ausstellung eines weiteren FAK infolge Nachträgen und/oder Ergänzungen: 40 Fr.
-d.
-internationale Führerausweise: 40 Fr.
+a. * die 1. Ausstellung eines Führerausweises im Kreditkartenformat (FAK) der Kategorien A, A1, B, B1, BE, C, C1, CE,
+C1E, D, D1, DE, D1E, F und G
+b. * die erste Ausstellung eines Führerausweises im Kreditkartenformat der Kategorie M
+c. * die Ausstellung eines weiteren Führerausweises im Kreditkartenformat infolge Nachträgen und/oder Ergänzungen
+d. * internationale Führerausweise
 2
-Bei dringlicher Ausstellung eines FAK kann die Gebühr über den Gebührenrahmen hinaus um höchstens die Hälfte erhöht werden.
+…*
 3
 Die Gebühren betragen für:
-a.
-Gesuche um Umschrieb eines ausländischen Führerausweises in einen
-schweizerischen: 65 Fr.
+a. * Gesuche um Umschrieb eines ausländischen Führerausweises in einen schweizerischen
+*
 b.
-Gesuche für berufsmässigen Personentransport (BPT): 65 Fr.
-c. * Gesuche um erstmalige Erteilung eines Fahrlehrerausweises: 200 Fr.
-d. * Gesuche für die Fahlerhrerweiterbildung: 65 Fr.
-e. * Gesuche um Erweiterung einer Fahrlehrerkategorie: 65 Fr.
-f. * Gesuche um Erteilung einer Parkierungsbewilligung für Gehbehinderte:
-30 Fr.
-
+…
+c. * …
+d. * Gesuche für die Fahrlehrerweiterbildung
+e. * …
+f. * Gesuche um Erteilung einer Parkierungsbewilligung für
+Gehbehinderte
 * Änderungstabellen am Schluss des Erlasses
 
+CHF 35.–;
+CHF 35.–;
+CHF 35.–.
+
+CHF 40.–;
+
+CHF 70.–;
+CHF 35.–;
+CHF 55.–.
+
+CHF 60.–;
+CHF 45.–;
+CHF 40.–;
+CHF 45.–.
+
+CHF 70.–;
+
+CHF 70.–;
+
+CHF 30.–.
 GS 35.0356
 
 5
@@ -254,89 +273,147 @@ GS 35.0356
 Besondere Gebühren
 1
 Die Gebühren betragen für:
-a.
-Bestätigungen, Bewilligungen und Ersatzformulare: 20 Fr.
-b.
-die Bewilligung der ausserkantonalen Vorführung: 20 Fr.
+a. * Bestätigungen, Bewilligungen und Ersatzformulare
+CHF 30.–;
+b. * die Bewilligung der ausserkantonalen Vorführung
+CHF 30.–;
+*
 c.
-die Verlängerung befristeter Ausweise und Bewilligungen: 20 Fr.
-d. * die Parkierungsbewilligung für Gehbehinderte und Behindertentransporte:
-gebührenfrei
-e. * die Aufforderung zur Änderung der Adressen in Ausweisen: 20 Fr.
-f.
-die polizeiliche Zustellung von Verfügungen: 100 Fr.
-g.
-Fotokopien (bis drei Stück): 3 Fr.
+die Verlängerung befristeter Ausweise und Bewilligungen
+CHF 30.–;
+d. * die Parkierungsbewilligung für Gehbehinderte und Behindertentransporte
+gebührenfrei;
+e. * die Aufforderung zur Änderung der Adressen in Ausweisen
+CHF 30.–;
+f. * die polizeiliche Zustellung von Verfügungen
+CHF 370.–;
+g. * Fotokopien (bis 3 Stück)
+CHF 3.–;
+*
 h.
-die schriftliche Abgabe von 1 bis 5 Adressen: 5 Fr.
-i.
-die schriftliche Abgabe von 6 und mehr Adressen (pro Adresse): 50 Rp.
-k.
-Telefon- und Faxspesen im Ortsbereich: 5 Fr.
-l.
-die Einleitung des Betreibungsverfahrens wegen Nichtbezahlens von Verkehrsabgaben und/oder Gebühren der MFK : 50 Fr.
-m. den Versand einer Mahnung: 30 Fr.
-n.
-die Auslandsüberweisung: 15 Fr.
+die schriftliche Abgabe von 1 bis 5 Adressen
+CHF 5.–;
+i. * die schriftliche Abgabe von 6 und mehr Adressen (pro
+Adresse)
+CHF 0.50;
+k. * Telefon- und Faxspesen
+CHF 6.–;
+l. * die Einleitung des Betreibungsverfahrens wegen Nichtbezahlung von Verkehrsabgaben und/oder Gebühren der MFK
+CHF 55.–;
+m. * den Versand einer Mahnung
+CHF 20.–;
+n. * die Auslandsüberweisung
+CHF 15.–;
+*
 o.
-die Inlandsüberweisung: 6 Fr.
-p.
-die Zustellung eines weiteren ASR-Auszahlungschecks: 6 Fr.
-q.
-die erste Verschiebung der periodischen Prüfung: gebührenfrei
-r.
-die zweite und jede weitere Verschiebung der periodischen Prüfung:
-30 Fr.
+…
+p. * …
+q. * eine 1. zulässige Verschiebung der periodischen Prüfung,
+die nicht online verschoben werden kann
+gebührenfrei;
+r. * eine zulässige Verschiebung der periodischen Prüfung, die
+Kunden online verschieben könnten und von der
+Motorfahrzeugkontrolle verschoben wird, pro Fahrzeug
+CHF 10.–;
+s. * jede weitere zulässige Verschiebung der periodischen Prüfung, pro Fahrzeug
+CHF 10.–;
+t. * die Briefzustellung per A- oder B-Post
+gebührenfrei;
+u. * die Briefzustellung per A-Post-Plus
+CHF 5.–;
+v. * die Briefzustellung per Einschreiben
+CHF 10.–;
+w. * die Paketzustellung bis 1000 Gramm
+CHF 15.–;
+x. * die Paketzustellung per Einschreiben
+gemäss Auslagen;
+y. * anfallende Sondergebühren für die Zustellung, z.B. Express gemäss Auslagen;
+z. * Überprüfung und Bestätigung der Personalien in Zusammenhang mit der Gesuchsbehandlung für Lehrfahr-/Führerausweise
+CHF 10.–.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+6
+
+145.36
+
 2
-Bei der Abgabe von Tagesausweisen kann eine Kaution von bis zu 500 Fr.
-erhoben werden.
+
+Bei der Abgabe von Tagesausweisen kann eine Kaution von bis zu
+CHF 500.– erhoben werden. *
 3
 Die Kosten für ärztliche, psychologische und andere Untersuchungen gehen
-zu Lasten der Ausweisbewerberin / des Ausweisbewerbers oder der Ausweisinhaberin / des Ausweisinhabers.
+zulasten der Ausweisbewerberin / des Ausweisbewerbers oder der Ausweisinhaberin / des Ausweisinhabers.
 § 10
 Gebühren für den Erlass von Verfügungen
 1
 Verfügungen über den Entzug der Kontrollschilder und des Fahrzeugausweises aufgrund: *
-a.
-Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren gemäss Artikel 16 Absatz 1 und 4 SVG1)): 200 Fr.
+a. * Nichterfüllung der gesetzlichen Voraussetzungen (Verfahren gemäss Art. 16 Abs. 1 und 4 SVG1))
+CHF 140.–;
+*
 b.
-Annullation ohne Ausserverkehrsetzung (Verfahren gemäss Artikel 74 Absatz 5 VZV2)): 200 Fr.
+Annullation ohne Ausserverkehrsetzung (Verfahren gemäss
+Art. 74 Abs. 5 VZV2))
+CHF 140.–;
+*
+c.
+Verlust
+von
+Kontrollschildern
+(Verfahren
+gemäss
+Art. 87 Abs. 2 VZV3))
+CHF 140.–;
+*
+d.
+Aufforderung zur Fahrzeugvorführung (Verfahren gemäss
+Art. 106 VZV4))
+CHF 140.–;
+*
+e.
+Versicherungskündigung (Verfahren gemäss Art. 7 VVV5))
+CHF 140.–;
+f. * Nichterfüllung der Bedingungen betreffend Tagesausweise
+(Verfahren gemäss Art. 20 Abs. 6 VVV6))
+CHF 140.–.
+2
+Weitere Verfügungen: *
+a. * Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Art. 23a Abs. 1 und 2 VVV7))
+CHF 140.–;
+*
+b.
+Verfügungen über die Verweigerung des Umschriebs eines
+ungültigen ausländischen Führerausweises in einen schweizerischen (Art. 45 VZV8))
+CHF 140.–;
+c. * berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Art. 27 FV9))
+CHF 140.–;
+d. * Verfügungen auf Verlangen (Feststellungsverfügungen) CHF 200–400.–;
+e. * Ausnahmebewilligung für Weiterbildungskurse (Verfügung
+gemäss Art. 150 Abs. 6 VZV10))
+CHF 140.–.
+3
+Wird an Stelle einer Verfügung gemäss den Absätzen 1 und 2 eine Verwarnung ausgesprochen, beträgt die Gebühr CHF 40. *
+
 1) Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG; SR 741.01).
 2) Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+3) Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+4) Verkehrszulassungverordnung vom 27. Oktober 1976 (VZV, SR 741.51).
+5) Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+6) Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
+7) Verkehrsversicherungsverordnung vom 20.November 1959 (VVV, SR 741.31).
+8) Verkehrszulassungverordnung (VZV, SR 741.51).
+9) Fahrlehrerverordnung (FV, SR 741.522).
+10) Verkehrszulassungverordnung (VZV, SR 741.51).
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
 
+7
+
 145.36
 
-6
-c.
-
-Verlust von Kontrollschildern (Verfahren gemäss Artikel 87 Absatz 2
-VZV): 200 Fr.
-d.
-Aufforderung zur Fahrzeugvorführung (Verfahren gemäss Artikel 106
-VZV): 200 Fr.
-e.
-Versicherungskündigung (Verfahren gemäss Artikel 7 VVV1)): 200 Fr.
-f.
-Nichterfüllung der Bedingungen betreffend Tagesschilder (Verfahren gemäss Artikel 20 Absatz 6 VVV): 200 Fr.
-2
-Weitere Verfügungen: *
-a.
-Verfügungen über den Entzug von Kollektiv-Fahrzeugausweisen (Artikel
-23a Absatz 1 und 2 VVV): 200 Fr.
-b.
-Verfügungen über die Verweigerung des Umschriebs eines ungültigen
-ausländischen Führerausweises in einen schweizerischen: 200 Fr.
-c.
-berufliche Weiterbildung der Fahrlehrer (Verfügungen gemäss Artikel 61
-Absatz 3 VZV): 200 Fr.
-d.
-Verfügungen auf Verlangen (Feststellungsverfügungen): 200 - 400 Fr.
-3
-Wird an Stelle einer Verfügung gemäss den Absätzen 1 und 2 eine Verwarnung ausgesprochen, beträgt die Gebühr 100 Fr.
 § 11
 Gebühren nach Aufwand
 1
@@ -347,41 +424,34 @@ b.
 besonderen Aufwand für den polizeilichen Einzug von Kontrollschildern,
 c.
 Versicherungsprämien,
-d.
-besondere Leistungen der MFK.
+d. * besondere Leistungen der Motorfahrzeugkontrolle.
+2
+Für die Weiterverrechnung gilt ein Stundenansatz von CHF 160.–. *
+§ 11a * Zuständigkeit Gebührenerlass
+1
+Zuständig für den Gebührenerlass ist:
+a.
+bis CHF 5'000.– die Motorfahrzeugkontrolle;
+b.
+ab CHF 5'001.– der Regierungsrat.
 
 5 Schlussbestimmungen
 § 12
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 19. Juni 20012) über die Gebühren der Polizei Basel-Landschaft wird wie folgt geändert: ...3)
+Die Verordnung vom 19. Juni 2001 2) über die Gebühren der Polizei BaselLandschaft wird wie folgt geändert: ... 3)
 § 13
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 18. März 2003 4) über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
-
-1)
-2)
-3)
-4)
-
-Verkehrsversicherungsverordnung vom 20. November 1959 (VVV, SR 741.31).
-GS 34.137, SGS 145.35
-GS 35.361
-GS 34.876, SGS 145.36
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0356
-
-7
-
-145.36
-
+Die Verordnung vom 18. März 20034) über die Gebühren der Motorfahrzeugkontrolle wird aufgehoben.
 § 14
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+
+2) GS 34.137, SGS 145.35
+3) GS 35.361
+4) GS 34.876, SGS 145.36
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -602,6 +672,186 @@ geändert
 
 wg. GS 38.77
 
+20.12.2016
+
+01.07.2017
+
+Ingress
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 2 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 2 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 2 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 2 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 2 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. g.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. h.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. i.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. j.
+
+eingefügt
+
+GS 2016.082
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0356
@@ -609,6 +859,907 @@ GS 35.0356
 145.36
 
 9
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+20.12.2016
+
+01.07.2017
+
+§ 3 Abs. 1, lit. k.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. a., 1.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. a., 2.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. a., 3.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. a., 4.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. a., 5.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. a., 6.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. b., 1.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. b., 2.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. b., 3.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. b., 4.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 4 Abs. 1, lit. b., 5.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 5 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 5 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 5 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 5 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. g.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. h.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 6 Abs. 1, lit. i.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 2, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 2, lit. a.bis
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 2, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 7 Abs. 2, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 2
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 3, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 3, lit. b.
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 3, lit. c.
+
+aufgehoben
+
+GS 2016.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+10
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 3, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 3, lit. e.
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 8 Abs. 3, lit. f.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. g.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. h.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. i.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. k.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. l.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. m.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. n.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. o.
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. p.
+
+aufgehoben
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. q.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. r.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. s.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. t.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. u.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. v.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. w.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. x.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. y.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 1, lit. z.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 1, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 1, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 1, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 1, lit. e.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 1, lit. f.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 2, lit. a.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 2, lit. b.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 2, lit. c.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 2, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 2, lit. e.
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2016.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+11
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+20.12.2016
+
+01.07.2017
+
+§ 11 Abs. 1, lit. d.
+
+geändert
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 11 Abs. 2
+
+eingefügt
+
+GS 2016.082
+
+20.12.2016
+
+01.07.2017
+
+§ 11a
+
+eingefügt
+
+GS 2016.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+12
 
 Änderungstabelle - Nach Artikel
 Element
@@ -651,6 +1802,16 @@ geändert
 
 wg. GS 38.77
 
+Ingress
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 §1
 
 12.03.2013
@@ -660,6 +1821,16 @@ wg. GS 38.77
 totalrevidiert
 
 wg. GS 38.77
+
+§ 1 Abs. 1
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 Titel 2
 
@@ -671,6 +1842,56 @@ geändert
 
 wg. GS 38.77
 
+§ 2 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 2 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 2 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 2 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 2 Abs. 1, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 § 2 Abs. 1, lit. f.
 
 21.03.2006
@@ -681,6 +1902,16 @@ geändert
 
 GS 35.911
 
+§ 2 Abs. 1, lit. f.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 § 3 Abs. 1
 
 12.03.2013
@@ -700,6 +1931,76 @@ wg. GS 38.77
 geändert
 
 wg. GS 38.77
+
+§ 3 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. f.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. g.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 3 Abs. 1, lit. h.
 
@@ -711,6 +2012,16 @@ geändert
 
 GS 35.911
 
+§ 3 Abs. 1, lit. h.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 § 3 Abs. 1, lit. i.
 
 12.03.2013
@@ -721,6 +2032,36 @@ geändert
 
 wg. GS 38.77
 
+§ 3 Abs. 1, lit. i.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. j.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 3 Abs. 1, lit. k.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 § 4 Abs. 1
 
 12.03.2013
@@ -740,6 +2081,413 @@ wg. GS 38.77
 geändert
 
 wg. GS 38.77
+
+§ 4 Abs. 1
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. a., 1.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. a., 2.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. a., 3.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. a., 4.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. a., 5.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. a., 6.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+13
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 4 Abs. 1, lit. b., 1.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. b., 2.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. b., 3.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. b., 4.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 4 Abs. 1, lit. b., 5.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 5 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 5 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 5 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 5 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. f.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. g.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. h.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 6 Abs. 1, lit. i.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 7 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 7 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 7 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 7 Abs. 2, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 7 Abs. 2, lit. a.bis
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 7 Abs. 2, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 7 Abs. 2, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 8 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 8 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 8 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 8 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 8 Abs. 2
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
+§ 8 Abs. 3, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 8 Abs. 3, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
 
 § 8 Abs. 3, lit. c.
 
@@ -751,6 +2499,16 @@ geändert
 
 GS 35.911
 
+§ 8 Abs. 3, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
 § 8 Abs. 3, lit. d.
 
 21.03.2006
@@ -760,6 +2518,16 @@ GS 35.911
 eingefügt
 
 GS 35.911
+
+§ 8 Abs. 3, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 8 Abs. 3, lit. e.
 
@@ -771,6 +2539,16 @@ eingefügt
 
 GS 35.911
 
+§ 8 Abs. 3, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
 § 8 Abs. 3, lit. f.
 
 21.03.2006
@@ -780,6 +2558,63 @@ GS 35.911
 eingefügt
 
 GS 35.911
+
+§ 8 Abs. 3, lit. f.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 9 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 9 Abs. 1, lit. d.
 
@@ -791,6 +2626,16 @@ geändert
 
 GS 35.911
 
+§ 9 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 § 9 Abs. 1, lit. e.
 
 21.03.2006
@@ -800,6 +2645,226 @@ GS 35.911
 geändert
 
 GS 35.911
+
+§ 9 Abs. 1, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. f.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. g.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. h.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. i.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. k.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. l.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. m.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. n.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. o.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. p.
+
+20.12.2016
+
+01.07.2017
+
+aufgehoben
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. q.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. r.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. s.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. t.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. u.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. v.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. w.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. x.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. y.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 1, lit. z.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 9 Abs. 2
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
 
 § 10 Abs. 1
 
@@ -811,6 +2876,66 @@ geändert
 
 GS 35.911
 
+§ 10 Abs. 1, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 1, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 1, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 1, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 1, lit. f.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
 § 10 Abs. 2
 
 21.03.2006
@@ -820,6 +2945,113 @@ GS 35.911
 geändert
 
 GS 35.911
+
+§ 10 Abs. 2, lit. a.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 2, lit. b.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 2, lit. c.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 2, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 10 Abs. 2, lit. e.
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 10 Abs. 3
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0356
+
+145.36
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 11 Abs. 1, lit. d.
+
+20.12.2016
+
+01.07.2017
+
+geändert
+
+GS 2016.082
+
+§ 11 Abs. 2
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
+
+§ 11a
+
+20.12.2016
+
+01.07.2017
+
+eingefügt
+
+GS 2016.082
 
 * Änderungstabellen am Schluss des Erlasses
 
