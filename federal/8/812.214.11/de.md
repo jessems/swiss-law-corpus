@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170501-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Mai 2017)
+vom 9. November 2001 (Stand am 1. Juli 2017)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -33,7 +33,10 @@ Als Pharmakopöe gelten:
 a.
 
 Pharmacopoea Europaea, 9. Ausgabe7 (Ph. Eur. 9), vom November 2015,
-Nachtrag 9.1 zur Pharmacopoea Europaea vom März 2016 und die dringliche Änderung der Monographie Erythromycinethylsuccinat zur Pharmacopoea Europaea vom März 20178;
+Nachtrag 9.1 zur Pharmacopoea Europaea vom März 2016, die dringliche
+Änderung der Monographie Erythromycinethylsuccinat zur Pharmacopoea
+Europaea vom März 20178 und Nachtrag 9.2 zur Pharmacopoea Europaea
+vom Juni 2016;
 
 AS 2001 3008
 1
@@ -49,8 +52,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 23. März 2017, in Kraft seit
-1. Mai 2017 (AS 2017 2583).
+Fassung gemäss Ziff. I der V des Institutsrats vom 24. März 2017, in Kraft seit
+1. Juli 2017 (AS 2017 3329).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
