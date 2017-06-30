@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.551"
 title: "Benutzungsreglement Informatikmittel"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.551/versions/1829/show_as_json"
+version: "2017-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.551/versions/1838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3180"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Benutzungsreglement Informatikmittel
 
-Vom 16.12.2014 (Stand 01.01.2015)
+Vom 16.12.2014 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>1</sup> Im Sinne dieses Reglements gelten als:
 
-- a. «Informatikmittel»: die zur Erfüllung geschäftlicher Aufgaben genutzte Hard- und Software inkl. Telefonie, Zugänge zu den Netzwerken der kantonalen Verwaltung sowie Dienste und Dienstleistungen, die intern und/oder von Dritten angeboten werden (z. B. Cloud);
+- a. \* «Informatikmittel»: alle Geräte, Programme, Einrichtungen und Dienste, welche die Verarbeitung, Speicherung, Interpretation, Wiedergabe und den Transport von Daten ermöglichen;
 - b. «Hardware»: sämtliche technischen Geräte, welche die Bearbeitung, die Speicherung oder die Übermittlung von Daten ermöglichen (z. B. Computer, Notebooks, Memory Sticks, Mobiltelefone, Smartphones und Tablets);
 - c. «Software»: alle auf der Hardware zur Verfügung gestellten Betriebssysteme und Programme;
 - d. «Daten»: vom Kanton zur Erfüllung seiner Aufgaben bearbeitete oder dabei anfallende Informationen, unabhängig vom Datenträger (z. B. Festplatten, Memory Sticks, Notebooks);
@@ -151,9 +151,9 @@ beschliesst:
 
 <sup>2</sup> Die private Nutzung während der Arbeitszeit darf die Erfüllung zugewiesener Aufgaben nicht beeinträchtigen und ist auf das absolut Notwendige zu beschränken.
 
-<sup>3</sup> Ausserhalb der Arbeitszeit ist den Mitarbeitenden eine über das Notwendige hinausgehende Nutzung (Gespräche, Datenvolumen, Kurzmitteilungen etc.) erlaubt, wenn sie die Kosten übernehmen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Kosten für Nutzungen gemäss Absatz 3 sind von den Mitarbeitenden gemäss Instruktionen der Finanz- und Kirchendirektion als Negativspesen im ERP-System zu erfassen, wenn die private Nutzung eines Geräts den Betrag von monatlich 10 Franken übersteigt.
+<sup>4</sup> Die Kosten für die private Nutzung im Ausland sind von den Mitarbeitenden zu übernehmen und gemäss Instruktionen der Finanz- und Kirchendirektion abzurechnen. \*
 
 ###### § 18 Datenablage und -speicherung
 
@@ -233,12 +233,18 @@ GS 2014.123
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014.123 |
+| 06.06.2017 | 01.07.2017 | § 5 Abs. 1, Bst. a. | geändert | GS 2017.031 |
+| 06.06.2017 | 01.07.2017 | § 17 Abs. 3 | aufgehoben | GS 2017.031 |
+| 06.06.2017 | 01.07.2017 | § 17 Abs. 4 | geändert | GS 2017.031 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | GS 2014.123 |
+| § 5 Abs. 1, Bst. a. | 06.06.2017 | 01.07.2017 | geändert | GS 2017.031 |
+| § 17 Abs. 3 | 06.06.2017 | 01.07.2017 | aufgehoben | GS 2017.031 |
+| § 17 Abs. 4 | 06.06.2017 | 01.07.2017 | geändert | GS 2017.031 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 28.436, SGS 140
