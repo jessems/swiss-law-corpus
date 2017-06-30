@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/73905/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/73906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 1. Januar 2016)
+vom 17. September 2002 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -125,11 +125,9 @@ SR 916.171.
 e)* die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion.16
 Art. 4a*
 
-d) Amt für Umwelt und Energie
+d) Amt für Umwelt*
 
-Das Amt für Umwelt und Energie vollzieht die Vorschriften über die Düngung
-der Weideflächen in Sömmerungsgebieten nach der eidgenössischen Verordnung
-über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 201317.*
+Das Amt für Umwelt vollzieht die Vorschriften über die Düngung der Weideflächen in Sömmerungsgebieten nach der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 201317.*
 1
 
 1bis. Direktzahlungen*
@@ -1157,6 +1155,8 @@ Art. 4, Abs. 1, b)
 Art. 4, Abs. 1, c)
 Art. 4, Abs. 1, e)
 Art. 4a
+Art. 4a
+Art. 4a, Abs. 1
 Art. 4a, Abs. 1
 Gliederungstitel 1.1bis.
 Art. 4b
@@ -1184,9 +1184,6 @@ Art. 38
 Art. 39
 Art. 39, Abs. 1
 Art. 40
-Art. 41
-Art. 41a
-Art. 41b
 
 Änderungstyp
 Grunderlass
@@ -1198,6 +1195,8 @@ geändert
 geändert
 geändert
 eingefügt
+Artikeltitel geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1225,9 +1224,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 37–92
@@ -1239,7 +1235,34 @@ nGS-Fundstelle
 2015-041
 2015-041
 44–84
+2017-043
+
+Erlassdatum
+17.09.2002
+09.12.2014
+09.12.2014
+17.08.2010
+21.06.2011
+09.12.2014
+09.12.2014
+09.12.2014
+16.06.2009
+16.05.2017
+
+Vollzugsbeginn
+01.10.2002
+01.01.2015
+01.01.2015
+keine Angabe
+keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+keine Angabe
+01.07.2017
+
 2015-041
+2017-043
 2015-041
 2015-041
 2015-041
@@ -1266,21 +1289,9 @@ nGS-Fundstelle
 45–94
 2016-013
 45–94
-45–94
-45–94
-45–94
 
-Erlassdatum
-17.09.2002
 09.12.2014
-09.12.2014
-17.08.2010
-21.06.2011
-09.12.2014
-09.12.2014
-09.12.2014
-16.06.2009
-09.12.2014
+16.05.2017
 09.12.2014
 09.12.2014
 09.12.2014
@@ -1307,21 +1318,9 @@ Erlassdatum
 17.08.2010
 10.11.2015
 17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
 
-Vollzugsbeginn
-01.10.2002
 01.01.2015
-01.01.2015
-keine Angabe
-keine Angabe
-01.01.2015
-01.01.2015
-01.01.2015
-keine Angabe
-01.01.2015
+01.07.2017
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1348,14 +1347,14 @@ keine Angabe
 keine Angabe
 01.01.2016
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 19
 
 610.11
 Bestimmung
+Art. 41
+Art. 41a
+Art. 41b
 Art. 42
 Art. 42a
 Art. 42b
@@ -1375,6 +1374,9 @@ Anhang Bbis
 Anhang C
 
 Änderungstyp
+geändert
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
@@ -1400,6 +1402,9 @@ nGS-Fundstelle
 45–94
 45–94
 45–94
+45–94
+45–94
+45–94
 2015-041
 45–94
 2015-041
@@ -1419,6 +1424,9 @@ Erlassdatum
 17.08.2010
 17.08.2010
 17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
 09.12.2014
 17.08.2010
 09.12.2014
@@ -1432,6 +1440,9 @@ Erlassdatum
 09.12.2014
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1469,16 +1480,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
 37–92
 44–84
-45–94
-45–94
-45–94
 45–94
 45–94
 45–94
@@ -1500,9 +1505,6 @@ nGS-Fundstelle
 Erlassdatum
 17.09.2002
 16.06.2009
-17.08.2010
-17.08.2010
-17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1541,9 +1543,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1564,12 +1563,12 @@ Art. 38
 Art. 39
 Art. 40
 Art. 41
-Art. 41a
-Art. 41b
-Art. 42
 
 610.11
 Erlassdatum
+17.08.2010
+17.08.2010
+17.08.2010
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1605,6 +1604,7 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
+16.05.2017
 
 Vollzugsbeginn
 keine Angabe
@@ -1614,6 +1614,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1642,8 +1645,12 @@ keine Angabe
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
 
 Bestimmung
+Art. 41a
+Art. 41b
+Art. 42
 Art. 42a
 Art. 42b
 Art. 42c
@@ -1679,8 +1686,18 @@ Anhang C
 Art. 39, Abs. 1
 Anhang B
 Anhang Bbis
+Art. 4a
+
+16.05.2017
+
+01.07.2017
+
+Art. 4a, Abs. 1
 
 Änderungstyp
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1716,8 +1733,13 @@ eingefügt
 geändert
 Inhalt geändert
 eingefügt
+Artikeltitel geändert
+geändert
 
 nGS-Fundstelle
+45–94
+45–94
+45–94
 45–94
 45–94
 45–94
@@ -1753,6 +1775,8 @@ nGS-Fundstelle
 2016-013
 2016-013
 2016-013
+2017-043
+2017-043
 
 21
 
