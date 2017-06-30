@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.3"
 title: "Verordnung über das Angebot im öffentlichen Personenverkehr"
 lang: "de"
-version: "2009-03-01"
-source: "https://zh.odat.ch/cc/740.3-064.html"
+version: "2017-07-01"
+source: "https://zh.odat.ch/cc/740.3-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23104"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -53,7 +53,7 @@ Mit den Grundsätzen über die mittel- und langfristige Entwicklung des Angebots
 
 <sup>1</sup> Zusammenhängende, überbaute Siedlungsgebiete mit mindestens 300 Einwohnern, Arbeits- und Ausbildungsplätzen werden mit mindestens einer Haltestelle erschlossen. Noch nicht überbauten Bauzonen wird Rechnung getragen.
 
-<sup>2</sup> Der Wert gemäss Absatz 1 kann unterschritten werden, wenn ein Siedlungsgebiet mit geringem Aufwand erschlossen werden kann, wenn mehrere Siedlungsgebiete zusammen mit einem vertretbaren Aufwand erschlossen werden können oder wenn die zu erwartende Nachfrage die Erschliessung rechtfertigt.
+<sup>2</sup> Der Wert gemäss Abs. 1 kann unterschritten werden, wenn ein Siedlungsgebiet mit geringem Aufwand erschlossen werden kann, wenn mehrere Siedlungsgebiete zusammen mit einem vertretbaren Aufwand erschlossen werden können oder wenn die zu erwartende Nachfrage die Erschliessung rechtfertigt.
 
 <sup>3</sup> Die Siedlungsgebiete gelten als durch den öffentlichen Verkehr erschlossen, wenn die Luftlinienentfernungen zu einer Haltestelle, unter Vorbehalt besonderer topographischer Verhältnisse, folgende Werte nicht übersteigen:
 
@@ -62,7 +62,18 @@ Mit den Grundsätzen über die mittel- und langfristige Entwicklung des Angebots
 
 <sup>4</sup> Sind die Voraussetzungen für die Erschliessung eines Siedlungsgebietes mit dem öffentlichen Verkehr nicht erfüllt, ist an den geeigneten Haltestellen in der Region eine angemessene Zahl von Parkierungs- und Veloabstellplätzen bereitzustellen.
 
-###### § 5 b. Zusätzliche Verbindungen
+###### § 4a[^5] b. Ausnahmen
+
+<sup>1</sup> In Ausnahmefällen gilt der Wert gemäss § 4 Abs. 3 lit. b auch für Haltestellen von Linien, die der Feinerschliessung dienen.
+
+<sup>2</sup> Ein Ausnahmefall liegt insbesondere vor, wenn die Erschliessung
+
+- a. unverhältnismässige Kosten verursacht oder
+- b. den Grundsätzen der Netzgestaltung zuwiderläuft.
+
+<sup>3</sup> Neuerschliessungen können in allen Angebotsbereichen von wirtschaftlichen Kriterien abhängig gemacht werden. Die Wirtschaftlichkeit bestimmt sich insbesondere nach der Nachfrage, den Betriebskosten und der Eigenwirtschaftlichkeit.
+
+###### § 5 c. zusätzliche Verbindungen
 
 Wo es die Nachfrage rechtfertigt, können mit öffentlichen Verkehrsmitteln zusätzliche Verbindungen angeboten werden.
 
@@ -126,13 +137,17 @@ Neue Linien und Kurse können als Versuchsbetrieb eingeführt werden. Der Entsch
 
 <sup>2</sup> Erfordert es die Nachfrage, wird das Intervall weiter verkürzt. Dabei sind in der Regel Intervalle von 10, 7 <sup>1</sup>⁄<sub>2</sub> , 6 oder weniger Minuten zu wählen.
 
-<sup>3</sup> Bei mangelnder Nachfrage während den Nebenverkehrszeiten kann das Intervall auf 30 Minuten ausgedehnt werden.
+<sup>3</sup> Bei mangelnder Nachfrage während der Nebenverkehrszeiten kann das Intervall auf 30 Minuten ausgedehnt werden.
+
+###### § 13a[^5] Kursangebot an Samstagen und Sonntagen
+
+Das Kursangebot gemäss §§ 11–13 kann an Samstagen, Sonntagen und allgemeinen Feiertagen in Siedlungsgebieten gemäss § 4 Abs. 1 herabgesetzt oder vollständig eingestellt werden, wenn die Summe aus Einwohnerzahl und der Anzahl an diesen Tagen in der Regel belegter Arbeits- und Ausbildungsplätze weniger als 300 beträgt.
 
 # III. Angebot für mobilitätsbehinderte Personen[^3]
 
-###### § 13a[^3] Grundsätze
+###### § 13b[^6] Grundsätze
 
-<sup>1</sup> Das Verbundangebot steht langfristig nach Möglichkeit auch mobilitätsbehinderten Personen zur selbständigen Benützung zur Verfügung.
+<sup>1</sup> Das Verbundangebot steht langfristig nach Möglichkeit auch mobilitätsbehinderten Personen zur selbstständigen Benützung zur Verfügung.
 
 <sup>2</sup> Ersatzweise fördert der Verkehrsverbund einstweilen ein leistungsfähiges, nach wirtschaftlichen Grundsätzen geführtes, besonderes Verkehrsangebot für mobilitätsbehinderte Personen. Dieses leistet Zubringerdienste zu den Stationen und Bahnhöfen und ergänzt das Verbundangebot, wenn es die erforderlichen Dienstleistungen nicht bedürfnisgerecht erfüllen kann.
 
@@ -142,7 +157,7 @@ Neue Linien und Kurse können als Versuchsbetrieb eingeführt werden. Der Entsch
 
 <sup>5</sup> Der Verkehrsverbund richtet der Dachorganisation Subventionen aus. Die Beiträge von Staat und Gemeinden an das Verbundangebot bilden die Bemessungsgrundlage. Die Beiträge an die Dachorganisation sind proportional zum Anteil der Bevölkerung, für den das Verbundangebot nicht benutzbar ist.
 
-# IV. Schluss- und Übergangsbestimmungen[^5]
+# IV. Schluss- und Übergangsbestimmungen[^7]
 
 ###### § 14 Einführungsphase
 
@@ -161,11 +176,13 @@ Der Kantonsrat bestimmt mit den Grundsätzen über die mittel- und langfristige 
 
 ###### § 15 Inkrafttreten
 
-Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^6].
+Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^8].
 
 [^1]: OS 50, 566.
 [^2]: LS 740.1.
 [^3]: Eingefügt durch RRB vom 5. November 1997 (OS 54, 491). In Kraft seit 1. Juli 1999 (OS 55, 314).
 [^4]: Eingefügt durch RRB vom 28. Mai 2008 (OS 64, 31; ABl 2008, 781). In Kraft seit 1. März 2009.
-[^5]: Fassung gemäss RRB vom 5. November 1997 (OS 54, 491). In Kraft seit 1. Juli 1999 (OS 55, 314).
-[^6]: In Kraft seit 1. April 1989 (OS 50, 570).
+[^5]: Eingefügt durch RRB vom 7. Dezember 2016 (OS 72, 419; ABl 2016-12-23). In Kraft seit 1. Juli 2017.
+[^6]: Fassung gemäss RRB vom 7. Dezember 2016 (OS 72, 419; ABl 2016-12-23). In Kraft seit 1. Juli 2017.
+[^7]: Fassung gemäss RRB vom 5. November 1997 (OS 54, 491). In Kraft seit 1. Juli 1999 (OS 55, 314).
+[^8]: In Kraft seit 1. April 1989 (OS 50, 570).
