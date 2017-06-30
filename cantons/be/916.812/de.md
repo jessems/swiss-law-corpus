@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.812"
 title: "Verordnung über den Tierschutz und die Hunde"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/100723/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/100725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Tierschutz und die Hunde * (THV)
-vom 21.01.2009 (Stand 01.01.2013)
+vom 21.01.2009 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 42 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)1), die Artikel 13, 45 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG) 2) sowie die Artikel 5 Absatz 3, 6 Absatz 2, 9 Absatz 2 und 11 Absatz 2 des Hundegesetzes vom 27. März 2012 3),
@@ -35,8 +35,8 @@ Der Veterinärdienst ist die kantonale Fachstelle für Tierschutz im Sinne von
 Artikel 33 TSchG.
 2
 
-Er vollzieht die Tierschutzgesetzgebung, sofern durch die eidgenössische
-oder kantonale Gesetzgebung nicht andere Organe als zuständig erklärt werden.
+Er vollzieht die Tierschutz- und die Hundegesetzgebung, sofern durch die eidgenössische oder kantonale Gesetzgebung nicht andere Stellen als zuständig
+erklärt werden. *
 Art. 3
 Kantonspolizei
 1
@@ -434,12 +434,18 @@ Kenntnis zu bringen.
 Art. 28a * Datenerhebung und -zugriff
 1
 Die Kennzeichnung und Registrierung der Hunde und ihrer Halterinnen und
-Halter sowie der Zugriff auf die entsprechenden Daten richten sich nach Artikel
-13 der Kantonalen Tierseuchenverordnung vom 3. November 1999 (KTSV) 1).
+Halter sowie der Zugriff auf die entsprechenden Daten richten sich nach den
+Artikeln 13 bis 13b der Kantonalen Tierseuchenverordnung vom 3. November
+1999 (KTSV)1). *
 Art. 29 *
-Mindestdeckungssumme der Haftpflichtversicherung
+Haftpflichtversicherung *
 1
-Die Mindestdeckungssumme der Haftpflichtversicherung für Hundehalterinnen und -halter nach Artikel 11 des Hundegesetzes beträgt drei Millionen Franken.
+Die Mindestdeckungssumme der Haftpflichtversicherung für Hundehalterinnen und Hundehalter nach Artikel 11 des Hundegesetzes beträgt drei Millionen
+Franken. *
+2
+
+Die Gemeinden können das Vorhandensein der Haftpflichtversicherung
+kontrollieren und bei deren Fehlen die erforderlichen Massnahmen verfügen. *
 Art. 30
 Koordination des Leinenzwangs auf Gemeindeebene
 1
@@ -447,7 +453,7 @@ Benachbarte Gemeinden koordinieren ihre Anordnungen betreffend Leinenzwang in ge
 Gewässern.
 2
 
-Sie bringen ihre Anordnungen dem Veterinärdienst zur Kenntnis.
+…*
 
 Art. 31
 Kosten
@@ -455,11 +461,10 @@ Kosten
 Die Kosten für vom Veterinärdienst angeordnete Abklärungen und Massnahmen trägt die Hundehalterin oder der Hundehalter.
 
 7.2 Ausbildungsanforderungen und Bewilligung von Kunstbauen *
-Art. 32
-Hundehalterinnen und -halter
-1
-Hundehalterinnen und -halter haben auf Verlangen nachzuweisen, dass sie
-die erforderlichen Sachkundenachweise erbringen oder von diesen befreit sind.
+Art. 32 *
+
+…
+
 Art. 32a * Herdenschutzhunde
 1
 Als Herdenschutzhunde im Sinne von Artikel 5 Absatz 3 des Hundegesetzes
@@ -476,22 +481,49 @@ BSG 916.51
 Art. 32b * Ausführen von Hunden im Rudel
 1
 Mehr als drei Hunde, die älter als vier Monate sind, dürfen gleichzeitig ausgeführt werden, wenn
-a
+a*
 
-die ausführende Person über die Befähigung als Ausbilderin oder Ausbilder für Hundehalterinnen und Hundehalter nach Artikel 203 der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV)1) verfügt,
-b
-die ausführende Person als Spezialistin oder Spezialist zur Abklärung von
-Verhaltensauffälligkeiten bei Hunden im Sinne von Artikel 68 Absatz 2
-Buchstabe b TSchV tätig ist,
-c
-die ausführende Person über eine fachspezifische berufsunabhängige
-Ausbildung im Sinne von Artikel 192 Absatz 1 Buchstabe b TSchV betreffend die gewerbliche Zucht und Haltung von Hunden verfügt,
+die ausführende Person über die Befähigung als Ausbilderin oder Ausbilder für Hundehalterinnen und Hundehalter nach Artikel 203 TSchV verfügt,
+b * die ausführende Person über einen Hochschulabschluss in Veterinärmedizin, Zoologie, Biologie oder Ethologie und eine fachspezifische Weiterbildung als Verhaltensspezialistin oder Verhaltensspezialist für Hunde verfügt,
+c* …
 d
-die ausführende Person eine anerkannte Jagdprüfung erfolgreich abgeschlossen hat und die von ihr ausgeführten Hunde alle eine Gehorsamsprüfung im Sinne von Artikel 7 Absatz 1 Buchstabe b der Direktionsverordnung vom 27. März 2003 über die Jagd (JaDV)2) bestanden haben oder
-e
-die ausführende Person einen vom Bundesamt für Veterinärwesen anerkannten Sachkundenachweis für Schlittenhundehalterinnen und -halter
-mit dem entsprechenden Gespann erbracht hat.
+die ausführende Person eine anerkannte Jagdprüfung erfolgreich abgeschlossen hat und die von ihr ausgeführten Hunde alle eine Gehorsamsprüfung im Sinne von Artikel 7 Absatz 1 Buchstabe b der Direktionsverordnung vom 27. März 2003 über die Jagd (JaDV)1) bestanden haben oder
+e * die ausführende Person über eine Bewilligung des Veterinärdienstes verfügt.
+1a
+Eine Bewilligung des Veterinärdienstes erhält, wer *
+a
+b
+c
+
+1)
+
+seit mindestens drei Jahren nachweislich Hunde hält,
+keine Massnahmen wegen Vorfällen mit verhaltensauffälligen Hunden erfüllen muss oder musste und
+einen der nachfolgenden Nachweise erbringt:
+1. Bestätigung der abgeschlossenen Ausbildung zum Dogsitter / Dogwalker der Schweizerischen Kynologischen Gesellschaft oder einer
+Ausbildung mit vergleichbarem Inhalt und Zeitaufwand einer anderen
+Vereinigung,
+2. Bestätigung einer Ausbilderin oder eines Ausbilders für Hundehalterinnen und Hundehalter nach Artikel 203 TSchV oder einer Person
+nach Absatz 1 Buchstabe b, dass die Hunde im Rudel kontrolliert
+ausgeführt werden können,
+3. Bestätigung einer Teilnahme und Klassierung an mindestens drei
+hundesportlichen Wettbewerben in einem Jahr, bei denen die zusammen auszuführenden Hunde gleichzeitig teilgenommen haben.
+
+BSG 922.111.1
+
+11
+
+916.812
+
+1b
+
+Personen nach Absatz 1 Buchstabe a, b und d reichen dem Veterinärdienst
+Bestätigungen ihrer abgeschlossenen Ausbildungen ein, die anschliessend in
+die zentrale Hundedatenbank eingetragen werden. Ebenfalls werden die vom
+Veterinärdienst erteilten Bewilligungen nach Absatz 1 Buchstabe e in die
+zentrale Hundedatenbank eingetragen. *
 2
+
 Das Mitführen und der Einsatz von Hunden für das Treiben auf der Jagd gelten nicht als Ausführen im Rudel.
 Art. 33 *
 Bewilligung von Kunstbauen für die Bodenhundeausbildung
@@ -504,16 +536,6 @@ Art. 33a *
 Hilfs- und Begleithunde im Sinne von Artikel 13 Absatz 3 Buchstabe a des
 Hundegesetzes sind Blinden- oder Gehörlosenführhunde sowie die durch die
 Organisation «Le Copain» ausgebildeten Hilfshunde von motorisch Behinderten oder Epileptikerinnen und Epileptikern.
-
-1)
-2)
-
-SR 455.1
-BSG 922.111.1
-
-11
-
-916.812
 
 8 Wildtiere
 8.1 Wildtierhaltebewilligungen
@@ -537,6 +559,11 @@ der Wohnsitzgemeinde der Gesuchstellerin oder des Gesuchstellers ein Handlungsf�
 Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass eine
 Haftpflichtversicherung besteht, die das mit den gehaltenen Tieren verbundene
 Risiko einschliesst.
+
+916.812
+
+12
+
 Art. 35
 Bewilligung
 1
@@ -556,10 +583,6 @@ Veterinärdienst für Tierschutzfragen bei Tieren, für deren Haltung eine
 spezialgesetzliche, nicht aber eine tierschutzrechtliche Haltebewilligung nötig
 ist.
 
-916.812
-
-12
-
 8.2 Fische und Krebse
 Art. 37
 Angelfischereibetriebe
@@ -578,6 +601,15 @@ Art. 38
 Tierschutz bei der Fangausübung
 1
 Ausnahmen vom Verbot des Verwendens von lebenden einheimischen Köderfischen und von Angeln mit Widerhaken richten sich nach der Fischereigesetzgebung.
+
+1)
+
+SR 923.01
+
+13
+
+916.812
+
 Art. 39
 Fischereiberufe
 1
@@ -590,24 +622,11 @@ Verfügungen, die gestützt auf diese Verordnung erlassen werden, unterliegen
 der Beschwerde an die Volkswirtschaftsdirektion.
 2
 
-Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)2).
+Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
 Art. 41
 Änderung eines Erlasses
 1
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)3) wird wie folgt geändert:
-
-1)
-2)
-3)
-
-SR 923.01
-BSG 155.21
-BSG 154.21
-
-13
-
-916.812
-
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)2) wird wie folgt geändert:
 Art. 42
 Aufhebung von Erlassen
 1
@@ -625,15 +644,36 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. April 2009 in Kraft.
 
+T1 Übergangsbestimmungen der Änderung vom 17.05.2017 *
+Art. T1-1 * Anwendbarkeit von Art. 32b THV
+1
+Wer vor dem 1. Juli 2017 nach Artikel 32b Absatz 1 Buchstabe c und e berechtigt war, Hunde im Rudel auszuführen, bleibt weiterhin dazu berechtigt.
+
+1)
+2)
+
+BSG 155.21
+BSG 154.21
+
+916.812
+
+14
+
+2
+
+Wer sich vor dem 1. Juli 2017 zu einer Ausbildung nach Artikel 32b Absatz 1
+Buchstabe c angemeldet hat, ist nach Abschluss dieser Ausbildung berechtigt,
+Hunde im Rudel auszuführen.
+
 Bern, 21. Januar 2009
 
 Im Namen des Regierungsrates
 Der Vizepräsident: Käser
 Der Staatsschreiber: Nuspliger
 
-916.812
+15
 
-14
+916.812
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -654,6 +694,21 @@ Beschluss
 19.09.2012
 19.09.2012
 19.09.2012
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
 
 Inkrafttreten
 01.04.2009
@@ -673,6 +728,21 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -692,6 +762,21 @@ Art. 32b
 Art. 33
 Titel 7.3
 Art. 33a
+Art. 2 Abs. 2
+Art. 28a Abs. 1
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 2
+Art. 32
+Art. 32b Abs. 1, a
+Art. 32b Abs. 1, b
+Art. 32b Abs. 1, c
+Art. 32b Abs. 1, e
+Art. 32b Abs. 1a
+Art. 32b Abs. 1b
+Titel T1
+Art. T1-1
 
 Änderung
 Erstfassung
@@ -709,6 +794,21 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -730,10 +830,25 @@ BAG-Fundstelle
 12-92
 12-92
 12-92
-
-15
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
 
 916.812
+
+16
 
 Änderungstabelle - nach Artikel
 Element
@@ -741,66 +856,108 @@ Erlass
 Erlasstitel
 Ingress
 Art. 1
+Art. 2 Abs. 2
 Art. 4a
 Art. 4b
 Art. 6 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 28a
+Art. 28a Abs. 1
 Art. 29
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 2
 Titel 7.2
+Art. 32
 Art. 32a
 Art. 32b
+Art. 32b Abs. 1, a
+Art. 32b Abs. 1, b
+Art. 32b Abs. 1, c
+Art. 32b Abs. 1, e
+Art. 32b Abs. 1a
+Art. 32b Abs. 1b
 Art. 33
 Titel 7.3
 Art. 33a
+Titel T1
+Art. T1-1
 
 Beschluss
 21.01.2009
 19.09.2012
 19.09.2012
 19.09.2012
+17.05.2017
 27.10.2010
 27.10.2010
 19.09.2012
 19.09.2012
 19.09.2012
 19.09.2012
+17.05.2017
+19.09.2012
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+19.09.2012
+17.05.2017
+19.09.2012
+19.09.2012
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
 19.09.2012
 19.09.2012
 19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
+17.05.2017
+17.05.2017
 
 Inkrafttreten
 01.04.2009
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2017
 01.01.2011
 01.01.2011
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.01.2013
+01.07.2017
+01.01.2013
+01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.07.2017
+01.07.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
 eingefügt
@@ -809,6 +966,24 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 
@@ -817,16 +992,31 @@ BAG-Fundstelle
 12-92
 12-92
 12-92
+17-025
 10-102
 10-102
 12-92
 12-92
 12-92
 12-92
+17-025
+12-92
+17-025
+17-025
+17-025
+17-025
+12-92
+17-025
+12-92
+12-92
+17-025
+17-025
+17-025
+17-025
+17-025
+17-025
 12-92
 12-92
 12-92
-12-92
-12-92
-12-92
-12-92
+17-025
+17-025
