@@ -4,8 +4,8 @@ sr: "935.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/125"
 title: "Ordonnance du 18 février 2015 sur l'encouragement du secteur de l'hébergement"
 lang: "fr"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/125/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-125-20150401-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/125/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-125-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ sur l’encouragement du secteur de l’hébergement
 
 935.121
 
-du 18 février 2015 (Etat le 1er avril 2015)
+du 18 février 2015 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
-vu les art. 5, al. 2, 7, al. 2, et 12, al. 1, de la loi fédérale du 20 juin 2003
-sur l’encouragement du secteur de l’hébergement1 (loi),
+vu les art. 5, al. 2, 7, al. 2, et 12, al. 1, de la loi fédérale du 20 juin 2003 sur
+l’encouragement du secteur de l’hébergement1 (loi),
 arrête:
 
 Section 1
@@ -240,8 +240,8 @@ les conditions dans lesquelles des prêts peuvent exceptionnellement être
 accordés sans sûretés.
 
 Section 3
-Levée de fonds par la SCH et prise en charge des pertes de l’activité
-de prêt par la Confédération
+Levée de fonds par la SCH et prise en charge des pertes de l’activité de
+prêt par la Confédération
 Art. 11
 
 Levée de fonds par la SCH
@@ -251,8 +251,7 @@ dans les milieux intéressés ou sur le marché des capitaux s’ils sont utilis
 refinancement qui découlent de l’utilisation des fonds de tiers doivent être entièrement couverts par le rendement des fonds.
 Art. 12
 
-Prise en charge des pertes de l’activité de prêt
-par la Confédération
+Prise en charge des pertes de l’activité de prêt par la Confédération
 
 1 Le Secrétariat d’Etat à l’économie, en accord avec l’Administration fédérale des
 
@@ -518,164 +517,169 @@ La présente ordonnance entre en vigueur le 1er avril 2015.
 Encouragement du secteur de l’hébergement. O
 
 935.121
-Annexe
+Annexe4
 (art. 2)
 
 Régions touristiques et stations thermales
 Sont réputés régions touristiques ou stations thermales:
 1.
 
-Les cantons d’Appenzell Rhodes-Extérieures, d’Appenzell Rhodes-Intérieures, de Glaris, des Grisons, du Jura, de Lucerne, de Neuchâtel, de Nidwald, d’Obwald, de Saint-Gall, de Thurgovie, du Tessin, d’Uri et du Valais.
+les cantons d’Appenzell Rhodes-Extérieures, d’Appenzell Rhodes-Intérieures, de Glaris, des Grisons, du Jura, de Lucerne, de Neuchâtel, de Nidwald, d’Obwald, de Saint-Gall, de Thurgovie, du Tessin, d’Uri et du Valais.
 
 2.
 
-Dans le canton d’Argovie,
-– les communes suivantes: Aarau, Aarburg, Abtwil, Ammerswil, Aristau,
-Auenstein, Auw, Baden, Bad Zurzach, Baldingen, Beinwil am See,
-Beinwil Freiamt, Bettwil, Biberstein, Birmenstorf, Birr, Birrhard, Birrwil, Böbikon, Böttstein, Bözberg, Bözen, Boniswil, Boswil, Bottenwil,
-Brittnau, Brugg, Brunegg, Buchs, Bünzen, Burg, Buttwil, Densbüren,
-Dietwil, Dintikon, Döttingen, Dürrenäsch, Effingen, Egliswil, Ehrendingen, Eiken, Elfingen, Endingen, Ennetbaden, Erlinsbach, Fahrwangen, Fislisbach, Freienwil, Frick, Full-Reuenthal, Gansingen,
-Gebenstorf, Geltwil, Gipf-Oberfrick, Gontenschwil, Gränichen, Habsburg, Hallwil, Hausen, Hendschiken, Herznach, Hirschthal, Holderbank, Holziken, Hornussen, Hunzenschwil, Kaisten, Kallern, Klingnau,
-Koblenz, Kölliken, Küttigen, Laufenburg, Leibstadt, Leimbach, Lengnau, Lenzburg, Leuggern, Leutwil, Lupfig, Mägenwil, Mandach, Meisterschwanden, Mellikon, Menziken, Merenschwand, Mettauertal, Mönthal, Möriken-Wildegg, Mühlau, Mülligen, Münchwilen, Muhen, Murgenthal, Muri, Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden,
-Oberhof, Oberkulm, Oberrohrdorf, Oberrüti, Obersiggenthal,
-Oeschgen, Oftringen, Othmarsingen, Reinach, Rekingen, Remigen,
-Rheinfelden, Rietheim, Riniken, Rothrist, Rüfenach, Rümikon, Rupperswil, Safenwil, Schafisheim, Scherz, Schinznach, Schinznach-Bad,
-Schupfart, Schwaderloch, Seengen, Seon, Sins, Sisseln, Staufen, Stein,
-Strengelbach, Suhr, Tegerfelden, Teufenthal, Thalheim, Turgi, Ueken,
-Uerkheim, Unterentfelden, Unterkulm, Untersiggenthal, Veltheim, Villigen, Villnachern, Vordemwald, Waltenschwil, Wettingen, Windisch,
-Wislikofen, Wittnau, Wölflinswil, Würenlingen, Zeihen, Zetzwil,
-Zofingen.
+dans le canton d’Argovie, les communes suivantes:
+– Aarau, Aarburg, Abtwil, Ammerswil, Aristau, Auenstein, Auw, Baden,
+Bad Zurzach, Baldingen, Beinwil am See, Beinwil (Freiamt), Bettwil,
+Biberstein, Birmenstorf (AG), Birr, Birrhard, Birrwil, Böbikon, Böttstein, Bözberg, Bözen, Boniswil, Boswil, Bottenwil, Brittnau, Brugg,
+Brunegg, Buchs (AG), Bünzen, Burg (AG), Buttwil, Densbüren, Dietwil, Dintikon, Döttingen, Dürrenäsch, Effingen, Egliswil, Ehrendingen,
+Eiken, Elfingen, Endingen, Ennetbaden, Erlinsbach (AG), Fahrwangen,
+Fislisbach, Freienwil, Frick, Full-Reuenthal, Gansingen, Gebenstorf,
+Geltwil, Gipf-Oberfrick, Gontenschwil, Gränichen, Habsburg, Hallwil,
+Hausen (AG), Hendschiken, Herznach, Hirschthal, Holderbank (AG),
+Holziken, Hornussen, Hunzenschwil, Kaisten, Kallern, Klingnau, Koblenz, Kölliken, Küttigen, Laufenburg, Leibstadt, Leimbach (AG), Lengnau (AG), Lenzburg, Leuggern, Leutwil, Lupfig, Mägenwil, Mandach,
+Meisterschwanden, Mellikon, Menziken, Merenschwand, Mettauertal,
+Mönthal, Möriken-Wildegg, Mühlau, Mülligen, Münchwilen (AG),
+Muhen, Murgenthal, Muri (AG), Neuenhof, Niederlenz, Niederrohrdorf, Oberentfelden, Oberhof, Oberkulm, Oberrohrdorf, Oberrüti,
+Obersig-genthal, Oeschgen, Oftringen, Othmarsingen, Reinach (AG),
+Rekingen (AG), Remigen, Rheinfelden, Rietheim, Riniken, Rothrist,
+Rüfenach, Rümikon, Rupperswil, Safenwil, Schafisheim, Scherz,
+Schinznach, Schinznach-Bad, Schupfart, Schwaderloch, Seengen, Seon,
+Sins, Sis-seln, Staufen, Stein (AG), Strengelbach, Suhr, Tegerfelden,
+Teufenthal (AG), Thalheim (AG), Turgi, Ueken, Uerkheim, Unterentfelden, Unter-kulm, Untersiggenthal, Veltheim (AG), Villigen, Villnachern, Vordem-wald, Waltenschwil, Wettingen, Windisch, Wislikofen,
+Wittnau, Wölf-linswil, Würenlingen, Zeihen, Zetzwil, Zofingen.
 
 3.
 
-Dans le canton de Bâle-Campagne,
-– les communes suivantes: Anwil, Eptingen, Häfelfingen, Kilchberg
-(BL), Läufelfingen, Langenbruck, Liedertswil, Liesberg, Oltingen,
-Roggenburg, Rothenfluh, Waldenburg, Zeglingen.
+dans le canton de Bâle-Campagne, les communes suivantes:
+– Anwil, Eptingen, Häfelfingen, Kilchberg (BL), Läufelfingen, Langenbruck, Liedertswil, Liesberg, Oltingen, Roggenburg, Rothenfluh, Waldenburg, Zeglingen.
 
 4.
 
-Dans le canton de Berne,
-– les communes suivantes: Aarberg, Aarwangen, Adelboden, Aefligen,
-Aegerten, Aeschi bei Spiez, Affoltern im Emmental, Alchenstorf,
-Amsoldingen, Arch, Arni (BE), Attiswil, Auswil, Bannwil, Bargen
-(BE), Bätterkinden, Beatenberg, Bellmund, Belprahon, Berken, Betten9
+dans le canton de Berne, les communes suivantes:
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 29 mai 2017, en vigueur depuis le
+1er juil. 2017 (RO 2017 3347).
+
+9
 
 935.121
 
 Services
 
-hausen, Biel/Bienne, Bleienbach, Blumenstein, Boltigen, Bönigen,
-Bowil, Brenzikofen, Brienz (BE), Brienzwiler, Brügg, Brüttelen,
-Buchholterberg, Büetigen, Bühl, Büren an der Aare, Burgdorf, Burgistein, Busswil bei Melchnau, Champoz, Clavaleyres, Corcelles (BE),
-Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Därligen, Därstetten, Diemtigen, Diessbach bei Büren, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil, Eriz, Erlach, Erlenbach im Simmental,
-Ersigen, Eschert, Evilard, Fahrni, Farnern, Finsterhennen, ForstLängenbühl, Freimettigen, Frutigen, Gals, Gampelen, Golaten, Gondiswil, Graben, Grandval, Grindelwald, Grossaffoltern, Gsteig, Gsteigwiler, Guggisberg, Gündlischwand, Gurbrü, Gurzelen, Guttannen,
-Habkern, Hagneck, Hasle bei Burgdorf, Hasliberg, Heiligenschwendi,
-Heimberg, Heimenhausen, Heimiswil, Hellsau, Hermiswil, Hermrigen,
-Herzogenbuchsee, Hilterfingen, Höchstetten, Hofstetten bei Brienz,
-Homberg, Horrenbach-Buchen, Huttwil, Inkwil, Innertkirchen, Ins,
-Interlaken, Ipsach, Iseltwald, Jens, Kallnach, Kandergrund, Kandersteg,
-Kappelen, Kernenried, Kirchberg (BE), Koppigen, Krattigen, La Ferrière, La Neuveville, Landiswil, Langenthal, Langnau im Emmental,
-Lauenen, Lauperswil, Lauterbrunnen, Leissigen, Lengnau (BE), Lenk,
-Leuzigen, Ligerz, Linden, Lohnstorf, Lotzwil, Loveresse, Lüscherz,
-Lütschental, Lützelflüh, Lyss, Lyssach, Madiswil, Matten bei Interlaken, Meienried, Meinisberg, Meiringen, Melchnau, Merzligen, Mirchel,
-Mont-Tramelan, Mörigen, Mötschwil, Moutier, Münchenwiler, Müntschemier, Nidau, Niederbipp, Niederönz, Niederösch, Niederried bei
-Interlaken, Nods, Noflen, Oberbipp, Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen, Oberlangenegg, Oberösch, Oberried
-am Brienzersee, Obersteckholz, Oberthal, Oberwil bei Büren, Oberwil
-im Simmental, Ochlenberg, Oeschenbach, Orpund, Orvin, Perrefitte,
-Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Pohlern, Port,
-Rebévelier, Reconvilier, Reichenbach im Kandertal, Reisiswil, Renan
-(BE), Reutigen, Riggisberg, Ringgenberg (BE), Roches (BE), Roggwil
-(BE), Rohrbach, Rohrbachgraben, Romont (BE), Röthenbach im
-Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg, Rüegsau,
-Rumendingen, Rumisberg, Rüschegg, Rüti bei Büren, Rüti bei Lyssach,
-Rütschelen, Saanen, Safnern, Saicourt, Saint-Imier, Sauge, Saules (BE),
-Saxeten, Schangnau, Schattenhalb, Schelten, Scheuren, Schwadernau,
-Schwanden bei Brienz, Schwarzhäusern, Schwendibach, Seeberg, Seedorf (BE), Seehof, Seftigen, Signau, Sigriswil, Siselen, SoncebozSombeval, Sonvilier, Sorvilier, Spiez, St. Stephan, Steffisburg,
-Stocken-Höfen, Studen (BE), Sumiswald, Sutz-Lattrigen, Täuffelen,
-Tavannes, Teuffenthal (BE), Thierachern, Thörigen, Thun, Thunstetten,
-Trachselwald, Tramelan, Treiten, Trub, Trubschachen, Tschugg,
-Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Unterseen,
-Ursenbach, Utzenstorf, Valbirse, Villeret, Vinelz, Wachseldorn, Walkringen, Walliswil bei Niederbipp, Walliswil bei Wangen, Walperswil,
-Walterswil (BE), Wangen an der Aare, Wangenried, Wattenwil, Wengi,
-Wiedlisbach, Wilderswil, Wiler bei Utzenstorf, Wileroltigen, Willadin10
+–
+
+Aarberg, Aarwangen, Adelboden, Aefligen, Aegerten, Aeschi bei
+Spiez, Affoltern im Emmental, Alchenstorf, Amsoldingen, Arch, Arni
+(BE), Attiswil, Auswil, Bannwil, Bargen (BE), Bätterkinden, Beatenberg, Bellmund, Belprahon, Berken, Bettenhausen, Biel/ Bienne,
+Bleienbach, Blumenstein, Boltigen, Bönigen, Bowil, Brenzikofen,
+Brienz (BE), Brienzwiler, Brügg, Brüttelen, Buchholterberg, Büetigen,
+Bühl, Büren an der Aare, Burgdorf, Burgistein, Busswil bei Melchnau,
+Champoz, Clavaleyres, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court, Courtelary, Crémines, Därligen, Därstetten, Diemtigen,
+Diessbach bei Büren, Dotzigen, Dürrenroth, Eggiwil, Epsach, Eriswil,
+Eriz, Erlach, Erlenbach im Simmental, Ersigen, Eschert, Evilard, Fahrni, Farnern, Finsterhennen, Forst-Längenbühl, Freimettigen, Frutigen,
+Gals, Gampelen, Golaten, Gondiswil, Graben, Grandval, Grindelwald,
+Grossaffoltern, Gsteig, Gsteigwiler, Guggisberg, Gündlischwand,
+Gurbrü, Gurzelen, Guttannen, Habkern, Hagneck, Hasle bei Burgdorf,
+Hasliberg, Heiligenschwendi, Heimberg, Heimenhausen, Heimiswil,
+Hellsau, Hermrigen, Herzogenbuchsee, Hilterfingen, Höchstetten,
+Hofstetten bei Brienz, Homberg, Horrenbach-Buchen, Huttwil, Inkwil,
+Innertkirchen, Ins, Interlaken, Ipsach, Iseltwald, Jens, Kallnach, Kandergrund, Kandersteg, Kappelen, Kernenried, Kirchberg (BE), Koppigen, Krattigen, La Ferrière, La Neuveville, Landiswil, Langenthal,
+Langnau im Emmental, Lauenen, Lauperswil, Lauterbrunnen, Leissigen, Lengnau (BE), Lenk, Leuzigen, Ligerz, Linden, Lohnstorf, Lotzwil, Loveresse, Lüscherz, Lütschental, Lützelflüh, Lyss, Lyssach, Madiswil, Matten bei Interlaken, Meienried, Meinisberg, Meiringen,
+Melchnau, Merzligen, Mirchel, Mont-Tramelan, Mörigen, Mötschwil,
+Moutier, Münchenwiler, Müntschemier, Nidau, Niederbipp, Niederönz,
+Niederried bei Interlaken, Nods, Noflen, Oberbipp, Oberburg, Oberdiessbach, Oberhofen am Thunersee, Oberhünigen, Oberlangenegg,
+Oberried am Brienzersee, Obersteckholz, Oberthal, Oberwil bei Büren,
+Oberwil im Simmental, Ochlenberg, Oeschenbach, Orpund, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Pieterlen, Plateau de Diesse, Pohlern,
+Port, Rebévelier, Reconvilier, Reichenbach im Kandertal, Reisiswil,
+Renan (BE), Reutigen, Riggisberg, Ringgenberg (BE), Roches (BE),
+Roggwil (BE), Rohrbach, Rohrbachgraben, Romont (BE), Röthenbach
+im Emmental, Rüderswil, Rüdtligen-Alchenflüh, Rüeggisberg,
+Rüegsau, Rumendingen, Rumisberg, Rüschegg, Rüti bei Büren, Rüti
+bei Lyssach, Rütschelen, Saanen, Safnern, Saicourt, Saint-Imier, Sauge,
+Saules (BE), Saxeten, Schangnau, Schattenhalb, Schelten, Scheuren,
+Schwadernau, Schwanden bei Brienz, Schwarzhäusern, Schwendibach,
+Seeberg, Seedorf (BE), Seehof, Seftigen, Signau, Sigriswil, Siselen,
+Sonceboz-Sombeval, Sonvilier, Sorvilier, Spiez, St. Stephan, Steffisburg, Stocken-Höfen, Studen (BE), Sumiswald, Sutz-Lattrigen, Täuffelen, Tavannes, Teuffenthal (BE), Thierachern, Thörigen, Thun,
+Thunstetten, Trachselwald, Tramelan, Treiten, Trub, Trubschachen,
+Tschugg, Twann-Tüscherz, Uebeschi, Uetendorf, Unterlangenegg, Unterseen, Ursenbach, Utzenstorf, Valbirse, Villeret, Vinelz, Wachsel-
+
+10
 
 Encouragement du secteur de l’hébergement. O
 
 935.121
 
-gen, Wimmis, Wolfisberg, Worben, Wynau, Wynigen, Wyssachen, Zielebach, Zweisimmen, Zwieselberg.
+dorn, Walkringen, Walliswil bei Niederbipp, Walliswil bei Wangen,
+Walperswil, Walterswil (BE), Wangen an der Aare, Wangenried, Wattenwil, Wengi, Wiedlisbach, Wilderswil, Wiler bei Utzenstorf, Wileroltigen, Willadingen, Wimmis, Wolfisberg, Worben, Wynau, Wynigen, Wyssachen, Zielebach, Zweisimmen, Zwieselberg.
 5.
 
-Dans le canton de Fribourg,
-– les communes suivantes: Alterswil, Arconciel, Attalens, Autafond,
-Autigny, Avry, Barberêche, Bas-Intyamon, Bas-Vully, Belfaux, Billens-Hennens, Bossonnens, Botterens, Broc, Brünisried, Bulle, Bussy
-(FR), Châbles, Châtel-Saint-Denis, Châtel-sur-Montsalvens, Châtillon
-(FR), Châtonnaye, Cheiry, Chénens, Chésopelloz, Cheyres, Corbières,
-Corminboeuf, Corpataux-Magnedens, Corserey, Cottens (FR), Courgevaux, Courlevon, Courtepin, Cressier (FR), Crésuz, Cugy (FR), DelleyPortalban, Domdidier, Dompierre (FR), Düdingen, Echarlens, Ependes
-(FR), Estavayer-le-Lac, Farvagny, Ferpicloz, Fétigny, Fräschels, Fribourg, Galmiz, Giffers, Givisiez, Gletterens, Grandvillard, Granges
-(Veveyse), Granges-Paccot, Grangettes, Greng, Grolley, Gruyères,
-Gurmels, Hauterive (FR), Hauteville, Haut-Intyamon, Haut-Vully, Heitenried, Jaun, Jeuss, Kerzers, Kleinbösingen, La Brillaz, La Folliaz, La
-Roche, La Sonnaz, La Verrerie, Le Châtelard, Le Flon, Le Glèbe, Le
-Mouret, Le Pâquier (FR), Léchelles, Les Montets, Lully (FR), Lurtigen,
-Marly, Marsens, Massonnens, Matran, Ménières, Meyriez, Mézières
-(FR), Misery-Courtion, Montagny (FR), Morens (FR), Morlon, Muntelier, Murist, Murten, Neyruz (FR), Noréaz, Nuvilly, Oberschrot, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz, Ponthaux, Pont-la-Ville,
-Prévondavaux, Prez-vers-Noréaz, Rechthalten, Remaufens, Riaz, Ried
-bei Kerzers, Romont (FR), Rossens (FR), Rue, Rueyres-les-Prés, Russy, Saint-Aubin (FR), Saint-Martin (FR), Sâles, Salvenach, Schmitten
-(FR), Semsales, Senèdes, Sévaz, Siviriez, Sorens, St. Antoni, St. Silvester, St. Ursen, Surpierre, Tafers, Tentlingen, Torny, Treyvaux, Ursy,
-Val-de-Charmey, Vallon, Vaulruz, Vernay, Villarepos, Villarsel-surMarly, Villars-sur-Glâne, Villaz-Saint-Pierre, Villeneuve (FR), Villorsonnens, Vuadens, Vuissens, Vuisternens-devant-Romont, Vuisternens-en-Ogoz, Wallenried, Zumholz.
+dans le canton de Fribourg, les communes suivantes:
+– Alterswil, Arconciel, Attalens, Autigny, Avry, Bas-Intyamon, Belfaux,
+Belmont-Broye, Billens-Hennens, Bossonnens, Botterens, Broc,
+Brünisried, Bulle Châtel-Saint-Denis, Châtel-sur-Montsalvens, Châtillon (FR), Châtonnaye, Cheiry, Chénens, Cheyers-Châbles, Corbières,
+Corminboeuf, Corserey, Cottens (FR), Courgevaux, Courtepin, Cressier
+(FR), Crésuz, Cugy (FR), Delley-Portalban, Düdingen, Echarlens,
+Ependes (FR), Estavayer, Ferpicloz, Fétigny, Fräschels, Fribourg, Galmiz, Gibloux, Giffers, Givisiez, Gletterens, Grandvillard, Granges (Veveyse), Granges-Paccot, Grangettes, Greng, Grolley, Gruyères, Gurmels, Hauterive (FR), Hauteville, Haut-Intyamon, Heitenried, Jaun,
+Kerzers, Kleinbösingen, La Brillaz, La Folliaz, La Roche, La Sonnaz,
+La Verrerie, Le Châtelard, Le Flon, Le Mouret, Le Pâquier (FR),
+Léchelles, Les Montets, Lully (FR), Marly, Marsens, Massonnens,
+Matran, Ménières, Meyriez, Mézières (FR), Misery-Courtion, Montagny (FR), Mont-Vully, Morlon, Muntelier, Murten, Neyruz (FR),
+Noréaz, Nuvilly, Pierrafortscha, Plaffeien, Plasselb, Pont-en-Ogoz,
+Ponthaux, Pont-la-Ville, Prévondavaux, Prez-vers-Noréaz, Rechthalten,
+Remaufens, Riaz, Ried bei Kerzers, Romont (FR), Rue, Saint-Aubin
+(FR), Saint-Martin (FR), Sâles, Schmitten (FR), Semsales, Senèdes,
+Sévaz, Siviriez, Sorens, St. Antoni, St. Silvester, St. Ursen, Surpierre,
+Tafers, Tentlingen, Torny, Treyvaux, Ursy, Val-de-Charmey, Vallon,
+Vaulruz, Villarsel-sur-Marly, Villars-sur-Glâne, Villaz-Saint-Pierre,
+Villorsonnens, Vuadens, Vuisternens-devant-Romont.
 
 6.
 
-Dans le canton de Schaffhouse,
-– les communes suivantes: Bargen (SH), Beggingen, Beringen, Buch
-(SH), Büttenhardt, Dörflingen, Gächlingen, Hallau, Hemishofen, Lohn
-(SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Neunkirch,
-Oberhallau, Ramsen, Schaffhausen, Schleitheim, Siblingen, Stein am
-Rhein, Stetten (SH), Thayngen, Trasadingen, Wilchingen.
+dans le canton de Schaffhouse, les communes suivantes:
+– Bargen (SH), Beggingen, Beringen, Buch (SH), Büttenhardt, Dörflingen, Gächlingen, Hallau, Hemishofen, Lohn (SH), Löhningen, Merishausen, Neuhausen am Rheinfall, Neunkirch, Oberhallau, Ramsen,
+Schaffhausen, Schleitheim, Siblingen, Stein am Rhein, Stetten (SH),
+Thayngen, Trasadingen, Wilchingen.
 
 7.
 
-Dans le canton de Schwyz,
-– les communes suivantes: Alpthal, Altendorf, Arth, Einsiedeln, Galgenen, Gersau, Illgau, Ingenbohl, Innerthal, Küssnacht (SZ), Lachen,
-Lauerz, Morschach, Muotathal, Oberiberg, Reichenburg, Riemenstalden, Rothenthurm, Sattel, Schübelbach, Schwyz, Steinen, Steinerberg,
-Tuggen, Unteriberg, Vorderthal, Wangen (SZ).
+dans le canton de Schwyz, les communes suivantes:
+– Alpthal, Altendorf, Arth, Einsiedeln, Galgenen, Gersau, Illgau, Ingenbohl, Innerthal, Küssnacht (SZ), Lachen, Lauerz, Morschach, Muotathal, Oberiberg, Reichenburg, Riemenstalden, Rothenthurm, Sattel,
+Schübelbach, Schwyz, Steinen, Steinerberg, Tuggen, Unteriberg, Vorderthal, Wangen (SZ).
 
+8.
+
+dans le canton de Vaud, les communes suivantes:
+– Agiez, Aigle, Allaman, Arnex-sur-Orbe, Aubonne, Avenches, Ballaigues, Baulmes, Belmont-sur-Yverdon, Berolle, Bex, Bière, Blonay,
+Bofflens, Bonvillars, Bougy-Villars, Bretonnières, Buchillon, Bullet,
 11
 
 935.121
 
 Services
 
-8.
-
-Dans le canton de Vaud,
-– les communes suivantes: Agiez, Aigle, Allaman, Arnex-sur-Orbe,
-Aubonne, Avenches, Ballaigues, Baulmes, Belmont-sur-Yverdon,
-Berolle, Bex, Bière, Blonay, Bofflens, Bonvillars, Bougy-Villars,
-Brenles, Bretonnières, Buchillon, Bullet, Burtigny, Chamblon, Champagne, Champtauroz, Champvent, Chardonne, Château-d’Oex, Chavannes-le-Chêne, Chêne-Pâquier, Cheseaux-Noréaz, Chessel, Chevroux, Concise, Corbeyrier, Corcelles-près-Concise, Corcelles-prèsPayerne, Corseaux, Corsier-sur-Vevey, Cremin, Cronay, Cuarny,
-Cudrefin, Curtilles, Démoret, Dompierre (VD), Donneloye, Ependes
-(VD), Essertines-sur-Rolle, Essertines-sur-Yverdon, Essert-Pittet, Etoy,
-Faoug, Féchy, Fiez, Fontaines-sur-Grandson, Forel-sur-Lucens, Giez,
-Gimel, Grandcour, Grandevent, Grandson, Gryon, Henniez, Jongny,
-Juriens, La Praz, La Tour-de-Peilz, L’Abbaye, L’Abergement, LaveyMorcles, Lavigny, Le Chenit, Le Lieu, Les Clées, Leysin, Lignerolle,
-Lovatens, Lucens, Mathod, Mauborget, Missy, Moiry, Molondin, Montagny-près-Yverdon, Montcherand, Montherod, Mont-la-Ville, Montreux, Moudon, Mutrux, Novalles, Noville, Ollon, Onnens (VD),
-Oppens, Orbe, Orges, Ormont-Dessous, Ormont-Dessus, Orzens, Pailly, Payerne, Perroy, Pompaples, Pomy, Premier, Prévonloup, Provence,
-Rances, Rennaz, Roche (VD), Romainmôtier-Envy, Rossinière, Rougemont, Rovray, Sainte-Croix, Saint-Légier-La Chiésaz, Saint-Livres,
-Saint-Oyens, Sarzens, Saubraz, Sergey, Suchy, Suscévaz, Tartegnin,
-Tévenon, Trey, Treycovagnes, Treytorrens (Payerne), Ursins, Valbroye,
-Valeyres-sous-Montagny, Valeyres-sous-Rances, Valeyres-sous-Ursins,
-Vallorbe, Vaulion, Vevey, Veytaux, Villars-Epeney, Villars-le-Comte,
-Villarzel, Villeneuve (VD), Vugelles-La Mothe, Vuiteboeuf, Vully-lesLacs, Yverdon-les-Bains, Yvonand, Yvorne.
-
+Burtigny, Chamblon, Champagne, Champtauroz, Champvent, Chardonne, Château-d’Oex, Chavannes-le-Chêne, Chêne-Pâquier, Cheseaux-Noréaz, Chessel, Chevroux, Concise, Corbeyrier, Corcelles-prèsConcise, Corcelles-près-Payerne, Corseaux, Corsier-sur-Vevey, Cronay, Cuarny, Cudrefin, Curtilles, Démoret, Dompierre (VD), Donneloye, Ependes (VD), Essertines-sur-Rolle, Essertines-sur-Yverdon,
+Etoy, Faoug, Féchy, Fiez, Fontaines-sur-Grandson, Giez, Gimel,
+Grandcour, Grandevent, Grandson, Gryon, Henniez, Jongny, Juriens,
+La Praz, La Tour-de-Peilz, L’Abbaye, L’Abergement, Lavey-Morcles,
+Lavigny, Le Chenit, Le Lieu, Les Clées, Leysin, Lignerolle, Lovatens,
+Lucens, Mathod, Mauborget, Missy, Moiry, Molondin, Montagny-prèsYverdon, Montcherand, Montherod, Mont-la-Ville, Montreux, Moudon, Mutrux, Novalles, Noville, Ollon, Onnens (VD), Oppens, Orbe,
+Orges, Ormont-Dessous, Ormont-Dessus, Orzens, Pailly, Payerne, Perroy, Pompaples, Pomy, Premier, Prévonloup, Provence, Rances, Rennaz, Roche (VD), Romainmôtier-Envy, Rossinière, Rougemont,
+Rovray, Sainte-Croix, Saint-Légier-La Chiésaz, Saint-Livres, SaintOyens, Saubraz, Sergey, Suchy, Suscévaz, Tartegnin, Tévenon, Trey,
+Treycovagnes, Treytorrens (Payerne), Ursins, Valbroye, Valeyres-sousMontagny, Valeyres-sous-Rances, Valeyres-sous-Ursins, Vallorbe,
+Vaulion, Vevey, Veytaux, Villars-Epeney, Villars-le-Comte, Villarzel,
+Villeneuve (VD), Vugelles-La Mothe, Vuiteboeuf, Vully-les-Lacs,
+Yverdon-les-Bains, Yvonand, Yvorne.
 9.
 
-Dans le canton de Zurich,
-– les communes suivantes: Bauma, Fischenthal, Hofstetten, Schlatt, Turbenthal, Wald, Wila.
+dans le canton de Zurich, les communes suivantes:
+– Bauma, Fischenthal, Hofstetten, Schlatt, Turbenthal, Wald, Wila.
 
 10.
 
-Dans le canton de Zoug,
-– les communes suivantes: Oberägeri, Unterägeri, Walchwil.
+dans le canton de Zoug, les communes suivantes:
+– Oberägeri, Unterägeri, Walchwil.
 
 12
