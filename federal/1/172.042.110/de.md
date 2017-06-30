@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170101-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.042.110
 
 (ZStGV)
-vom 27. Oktober 1999 (Stand am 1. Januar 2015)
+vom 27. Oktober 1999 (Stand am 1. Juli 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 4 des Zivilgesetzbuches1 (ZGB),2
@@ -313,16 +313,13 @@ Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2
 
 Gebühren im Zivilstandswesen. V
 
-172.042.110
-
 b.
+
+172.042.110
 
 wenn die Dienstleistung im öffentlichen Interesse liegt oder einem gemeinnützigen Zweck dient;
 
-c.
-
-für einfache Auskünfte, kleinere Verrichtungen und Ombudsbriefe.
-
+c.24 für einfache Auskünfte und kleinere Verrichtungen.
 2 Auslagen, die im Zusammenhang mit einer Dienstleistung oder Tätigkeit im öf-
 
 fentlichen Interesse entstehen, trägt das Zivilstandsamt, wenn sie keiner nach Artikel 2 Absatz 1 gebührenpflichtigen Person angelastet werden können oder uneinbringlich sind.
@@ -335,7 +332,7 @@ Zwangsvollstreckung
 
 Gebührenverfügungen sind in der ganzen Schweiz den Gerichtsurteilen im Sinne
 von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 188924 gleichgestellt.
+11. April 188925 gleichgestellt.
 Art. 15
 
 Verjährung
@@ -361,7 +358,7 @@ Art. 17
 
 Änderung bisherigen Rechts
 
-…25
+…26
 Art. 18
 
 Inkrafttreten
@@ -370,7 +367,10 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 24
 25
+26
 
+Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017
+(AS 2016 3919 5109).
 SR 281.1
 Die Änderungen können unter AS 1999 3480 konsultiert werden.
 
@@ -380,11 +380,11 @@ Die Änderungen können unter AS 1999 3480 konsultiert werden.
 
 Bundesrat und Bundesverwaltung
 
-Anhang 126
+Anhang 127
 (Art. 4 Bst. a)
 
 Dienstleistungen der Zivilstandsämter
-Die Übertragung der Personenstandsdaten aus dem Familienregister in das Personenstandsregister (Art. 93 ZStV27) und die obligatorische Aufnahme von Daten
+Die Übertragung der Personenstandsdaten aus dem Familienregister in das Personenstandsregister (Art. 93 ZStV28) und die obligatorische Aufnahme von Daten
 (Art. 7, 8 ZStV) und Personen (Art. 15a Abs. 1 und 2 ZStV) in das Personenstandsregister sind gebührenfrei.
 Fr.
 I.
@@ -405,10 +405,14 @@ Dokumente nach den Ziffern 1.2 und 1.3
 
 30
 
+1.2
+
 Familienausweis oder Partnerschaftsausweis bei der Erstabgabe
 oder als Ersatz ohne Beurkundungsvorgang
 
 40
+
+1.3
 
 Ausweis über den registrierten Familienstand:
 – Grundgebühr, die ebenfalls die Erfassung der Angaben der
@@ -418,9 +422,6 @@ umfasst
 
 40
 10
-
-1.2
-1.3
 
 2.
 
@@ -435,24 +436,24 @@ Dokumente nach den Ziffern 2.2 und 2.3
 
 30
 
-2.2
-
 Familienschein:
 – Grundgebühr, die ebenfalls die Erfassung der Angaben der
-Bezugsperson und deren Eltern im Personenstandsregister
-umfasst
+Bezugsperson und deren Eltern im Personenstandsregister umfasst
 
 40
 
-26
+2.2
 
 27
+
+28
 
 6
 
 Fassung gemäss Ziff. II der V vom 4. Juni 2010 (AS 2010 3037). Bereinigt gemäss
-Ziff. II der V vom 7. Nov. 2012 (AS 2012 6451) und Ziff. I der V vom 14. Mai 2014, in
-Kraft seit 1. Juli 2014, für Ziff. II 5.3 zweiter Satzteil 1. Jan. 2015 (AS 2014 1325).
+Ziff. II der V vom 7. Nov. 2012 (AS 2012 6451), Ziff. I der V vom 14. Mai 2014
+(AS 2014 1325) und Ziff. II der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017
+(AS 2016 3919 5109).
 SR 211.112.2
 
 Gebühren im Zivilstandswesen. V
@@ -469,6 +470,7 @@ Richtigkeitsbescheinigung (Art. 47 Abs. 2 Bst. b ZStV):
 Eheurkunde auszufertigen ist
 – einer Eintragung im Legitimationsregister oder Anerkennungsregister
 
+Fr.
 10
 
 50
@@ -503,21 +505,15 @@ Registerbeleges:
 2
 30
 
-3.4
-
-Überprüfung des Zivilstandes, pro Person
-
-30
+3.3
 
 II.
 
 Entgegennahme von Erklärungen
-
-3.3
-
 In der Gebühr inbegriffen ist die Beratung und Information
 bezüglich Voraussetzungen und Rechtswirkungen sowie das
 allfällige Gesuch des Zivilstandsamtes an die zuständige Aufsichtsbehörde um Bewilligung der Entgegennahme
+
 4.
 
 Namensführung
@@ -552,12 +548,13 @@ Eheschliessung bzw. des Vorverfahrens zur Begründung der eingetragenen Partners
 
 172.042.110
 
+Bundesrat und Bundesverwaltung
+
+Fr.
 4.4
 
 4.5
 4.6
-
-Bundesrat und Bundesverwaltung
 
 Namenserklärung vor der Beurkundung der eingetragenen Partnerschaft (Art. 12a ZStV), wenn sie unabhängig vom Vorverfahren abgegeben wird:
 – wenn die Erklärung gemeinsam abgegeben wird
@@ -666,8 +663,7 @@ werden (Art. 69 Abs. 2 ZStV)
 
 9.3
 
-9.4
-
+Fr.
 150
 125
 100
@@ -693,11 +689,6 @@ Prüfung des Gesuches um Abkürzung der nach Artikel 100
 Absatz 2 ZGB vorgesehenen Frist und unverzügliche Durchführung der Trauung (Nottrauung)
 
 75
-
-Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen
-Vertreters (Art. 64 Abs. 2 und 75c Abs. 2 ZStV)
-
-30
 
 150
 125
@@ -769,6 +760,8 @@ in eigener Kompetenz der Zivilstandsbeamtin oder des Zivilstandsbeamten oder auf
 des Gerichts, wenn die betroffene Person ein Verschulden trifft,
 pro halbe Stunde
 
+Fr.
+
 50
 50
 50
@@ -836,6 +829,7 @@ Gebühren im Zivilstandswesen. V
 
 172.042.110
 
+Fr.
 20.
 
 Übermittlung einer Kopie per Fax oder mit elektronischer Post,
@@ -885,32 +879,25 @@ Zivilstandswesen erbracht werden, richten sich nach Anhang 2.
 
 Bundesrat und Bundesverwaltung
 
-Anhang 228
+Anhang 229
 (Art. 4 Bst. b)
 
 Dienstleistungen der kantonalen Aufsichtsbehörden im
 Zivilstandswesen
 Die Verfügung über die Anerkennung einer ausländischen Entscheidung oder Urkunde über den Zivilstand gemäss Artikel 32 Absatz 1 des Bundesgesetzes vom 18.
-Dezember 198729 über das Internationale Privatrecht (IPRG; Art. 45 Abs. 2 Ziff. 4
-ZGB; Art. 23 Abs. 1–2 ZStV30) und die Gutheissung der Beschwerde gegen die
+Dezember 198730 über das Internationale Privatrecht (IPRG; Art. 45 Abs. 2 Ziff. 4
+ZGB; Art. 23 Abs. 1–2 ZStV31) und die Gutheissung der Beschwerde gegen die
 Verfügung einer Zivilstandsbeamtin oder eines Zivilstandsbeamten (Art. 90 Abs. 1
 ZStV) sind gebührenfrei.
 Fr.
-
 I.
-
-Behandlung von Gesuchen
-
 1.
 
+Behandlung von Gesuchen
 Bewilligung der Eheschliessung ausländischer Staatsangehöriger,
-wenn:
-– keine der beiden betroffenen Personen ihren Wohnsitz in
+wenn keine der beiden betroffenen Personen ihren Wohnsitz in
 der Schweiz hat (Art. 43 Abs. 2 IPRG)
-– die Ehe nach den Voraussetzungen des Heimatrechts eines der
-Brautleute geschlossen werden soll (Art. 44 Abs. 2 IPRG)
 
-200
 200
 
 2.
@@ -965,14 +952,14 @@ pro halbe Stunde
 
 75
 
-28
 29
 30
+31
 
 12
 
-Fassung gemäss Ziff. II der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3037).
+Fassung gemäss Ziff. II der V vom 4. Juni 2010 (AS 2010 3037). Bereinigt gemäss
+Ziff. II der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3919 5109).
 SR 291
 SR 211.112.2
 
@@ -981,7 +968,6 @@ Gebühren im Zivilstandswesen. V
 172.042.110
 
 Fr.
-
 III.
 
 Dienstleistungen in Vertretung des Zivilstandsamtes
@@ -994,7 +980,7 @@ Zivilstandsamtes erbracht werden, richten sich nach Anhang 1.
 
 Bundesrat und Bundesverwaltung
 
-Anhang 331
+Anhang 332
 (Art. 4 Bst. c)
 
 Dienstleistungen der schweizerischen Vertretungen im Ausland
@@ -1041,7 +1027,7 @@ II.
 Entgegennahme von Erklärungen
 In der Gebühr inbegriffen ist die Beratung und Information
 bezüglich Voraussetzungen und Rechtswirkungen (Art. 5 Abs. 1
-Bst. a ZStV32)
+Bst. a ZStV33)
 
 3.
 
@@ -1066,8 +1052,8 @@ Namenserklärung nach Auflösung der Ehe (Art. 13 ZStV)
 
 3.2
 
-31
 32
+33
 
 14
 
@@ -1242,7 +1228,7 @@ den nötigen Abklärungen, pro halbe Stunde
 
 Gebühren im Zivilstandswesen. V
 
-Anhang 433
+Anhang 434
 (Art. 4 Bst. d)
 
 Dienstleistungen des Eidgenössischen Amtes
@@ -1304,7 +1290,7 @@ Behandlung von Auskunftsgesuchen
 4.1
 
 Auskunft über die Personalien des Samenspenders gemäss Artikel 27 des Fortpflanzungsmedizingesetzes vom 18. Dezember
-199834, pro halbe Stunde
+199835, pro halbe Stunde
 
 75
 
@@ -1324,8 +1310,8 @@ Erstellen von Fotokopien:
 2
 30
 
-33
 34
+35
 
 100
 
