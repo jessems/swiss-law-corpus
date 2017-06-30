@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2016-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2325/show_as_json"
+version: "2017-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen
 
 (VAB)
 
-vom 24.06.2011 (Stand 01.07.2016)
+vom 24.06.2011 (Stand 01.07.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -45,7 +45,7 @@ verordnet:
 
 <sup>1</sup> Bei der Berechnung des Ausbildungsbeitrags werden folgende Elemente hinzugezogen:
 
-- a) die anerkannten Höchstkosten je nach Art der Ausbildung gemäss Anhang 1 der vorliegenden Verordnung;
+- a) \* die anerkannten Höchstkosten je nach Art der Ausbildung gemäss Anhang 1 der vorliegenden Verordnung. Bei Ausbildungen im Ausland, in dem der Lebensstandard unter jenem in der Schweiz liegt, werden die anerkannten Höchstkosten an die Lebenshaltungskosten am Ausbildungsort angepasst;
 - b) die finanziellen Mittel des Antragstellers, namentlich:
   -  die persönlichen Einkünfte,
   -  fünf Prozent des Nettovermögens sowie,
@@ -170,11 +170,11 @@ verordnet:
 
 ###### Art. 15 Rückzahlung von Darlehen und Begleichung der Zinsen
 
-<sup>1</sup> Die Rückzahlungspflicht für Darlehen beginnt im dritten Jahr nach Abschluss des Studiums. \*
+<sup>1</sup> Die Rückzahlungspflicht für Darlehen beginnt im dritten Jahr nach Abschluss des Studiums. Der Abschluss des Studiums entspricht dem Abschluss der Ausbildung, für welche die Darlehen gewährt wurden; die Ausbildung ist nach Fachbereichen zu betrachten. Wird die Ausbildung länger als ein Jahr unterbrochen, so gilt sie als abgeschlossen, es sei denn, die Unterbrechung ist durch ausserordentliche Umstände gerechtfertigt. \*
 
-<sup>1<sup>bis</sup></sup> Für Doktoranden beginnt die Rückzahlungspflicht im sechsten Jahr nach Beginn des Doktorats. \*
+<sup>1<sup>bis</sup></sup> Für Doktorate beträgt die maximale Ausbildungsdauer drei Jahre. Danach wird die Ausbildung als abgeschlossen betrachtet. \*
 
-<sup>1<sup>ter</sup></sup> Die Rückerstattung der Darlehen muss innerhalb einer Frist von maximal zehn Jahren erfolgt sein. Die monatlichen Mindestraten werden von der für die Ausbildungsbeiträge zuständigen Dienststelle festgelegt. Die Monatsraten betragen mindestens 300 Franken für die ersten drei Jahre und von mindestens 400 Franken für die darauffolgenden Jahre. \*
+<sup>1<sup>ter</sup></sup> Die Rückerstattung der Darlehen muss innerhalb einer Frist von maximal zehn Jahren erfolgt sein. Sie wird auf der Grundlage einer linearen Rückerstattung über zehn Jahre berechnet, beträgt aber mindestens 3'600 Franken in den ersten drei Jahren und anschliessend mindestens 4'800 Franken. \*
 
 <sup>2</sup> Bis zum Beginn der Rückzahlungspflicht werden die Darlehen zinslos gewährt. Ab Beginn der Rückzahlungspflicht gilt ein Zinssatz von drei Prozent. \*
 
@@ -182,13 +182,13 @@ verordnet:
 
 <sup>3</sup> Der Zins wird am Ende jedes Jahres berechnet und dem Schuldner mitgeteilt. Die aufgelaufenen Zinsen werden jeweils nach Ablauf einer Frist von fünf Jahren nach Beginn der Rückzahlungspflicht aber spätestens nach Ablauf des Darlehensvertrags fällig.
 
-<sup>4</sup> Wenn ein Antragsteller, der nach Abschluss seiner Ausbildung mindestens zwei Jahre lang einer Erwerbstätigkeit nachgegangen ist, eine neue Ausbildung antritt, können die Monatsraten auf begründetes Gesuch hin ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen fällig. \*
+<sup>4</sup> Bei Wiederaufnahme einer Ausbildung können die Monatsraten auf begründetes Gesuch hin ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen fällig. \*
 
 # 4 Verfahren
 
 ###### Art. 16 Einreichen der Gesuche
 
-<sup>1</sup> Die Gesuche für Ausbildungsbeiträge müssen der für die Ausbildungsbeiträge zuständigen Dienststelle grundsätzlich vor Beginn der Ausbildung aber spätestens vor Ablauf folgender Fristen eingereicht werden: \*
+<sup>1</sup> Die Gesuche um Ausbildungsbeiträge müssen bei der zuständigen Dienststelle mittels der offiziellen Formulare für das jeweilige Ausbildungsjahr eingereicht werden. Dabei gelten folgende Fristen: \*
 
 - a) \* bis 30. November für das Herbstsemester oder für das ganze Schuljahr;
 - b) \* bis 31. März für das Frühlingssemester.
@@ -207,9 +207,11 @@ verordnet:
 
 <sup>6</sup> … \*
 
-###### Art. 17 Zustellung der Beschlüsse
+###### Art. 17 Zustellung der Beschlüsse und Überweisung \*
 
 <sup>1</sup> Grundsätzlich werden die Entscheide innerhalb von drei Monaten nach Einreichen des vollständigen Gesuchs eröffnet. \*
+
+<sup>2</sup> Der Ausbildungsbeitrag wird der begünstigten Person, ihrem gesetzlichen Vertreter oder ihren Eltern überwiesen. Dies mit Ausnahme der Sozialhilfeempfänger, für welche der Ausbildungsbeitrag der zuständigen sozialen Einrichtung überwiesen werden kann. \*
 
 ###### Art. 18 Schlussbestimmungen
 
@@ -260,21 +262,21 @@ verordnet:
 
 | Anzahl im Haushalt lebender Personen | Anerkannte Minimalbedürfnisse |
 |---|---|
-| 1 | Fr. 35'000 |
-| 2 | Fr. 46'500 |
-| 3 | Fr. 57'000 |
-| 4 | Fr. 66'000 |
-| 5 | Fr. 75'500 |
-| 6 | Fr. 83'500 |
-| 7 | Fr. 91'500 |
-| 8 | Fr. 99'500 |
-| 9 | Fr. 107'500 |
-| 10 | Fr. 115'500 |
-| 11 | Fr. 123'500 |
-| 12 | Fr. 132'500 |
-| 13 | Fr. 140'000 |
-| 14 | Fr. 148'000 |
-| 15 | Fr. 156'000 |
+| 1 | Fr. 38'000 \* |
+| 2 | Fr. 50'000 \* |
+| 3 | Fr. 60'000 \* |
+| 4 | Fr. 69'000 \* |
+| 5 | Fr. 78'000 \* |
+| 6 | Fr. 86'000 \* |
+| 7 | Fr. 94'000 \* |
+| 8 | Fr. 102'000 \* |
+| 9 | Fr. 110'000 \* |
+| 10 | Fr. 118'000 \* |
+| 11 | Fr. 126'000 \* |
+| 12 | Fr. 134'000 \* |
+| 13 | Fr. 142'000 \* |
+| 14 | Fr. 150'000 \* |
+| 15 | Fr. 158'000 \* |
 
 CSW BO/Abl. 27/2011
 
@@ -339,6 +341,29 @@ CSW BO/Abl. 27/2011
 | 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 1, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
 | 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 2, Tabelle, "Mittagessen zuhause" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
 | 22.06.2016 | 01.07.2016 | Art. A1-1 Abs. 2, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | geändert | BO/Abl. 27/2016 |
+| 23.08.2017 | 01.07.2017 | Art. 4 Abs. 1, a) | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 1 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 1<sup>bis</sup> | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 1<sup>ter</sup> | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 Abs. 4 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 16 Abs. 1 | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 17 | Titel geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 17 Abs. 2 | eingefügt | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "1" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "2" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "3" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "4" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "5" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "6" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "7" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "8" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "9" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "10" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "11" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "12" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "13" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "14" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 Abs. 1, Tabelle, "15" / "Anerkannte Minimalbedürfnisse" | geändert | BO/Abl. 35/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -348,6 +373,7 @@ CSW BO/Abl. 27/2011
 | Erlasstitel | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 3 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 4 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
+| Art. 4 Abs. 1, a) | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 5 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. 6 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. 6a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
@@ -382,17 +408,24 @@ CSW BO/Abl. 27/2011
 | Art. 13a | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 14 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. 15 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 15 Abs. 1 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 15 Abs. 1<sup>bis</sup> | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 15 Abs. 1<sup>bis</sup> | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 15 Abs. 1<sup>ter</sup> | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 15 Abs. 1<sup>ter</sup> | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 15 Abs. 2 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 15 Abs. 2<sup>bis</sup> | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
 | Art. 15 Abs. 4 | 03.09.2014 | 01.08.2014 | eingefügt | BO/Abl. 37/2014 |
+| Art. 15 Abs. 4 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 16 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 16 Abs. 1 | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
 | Art. 16 Abs. 1, a) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 16 Abs. 1, b) | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 16 Abs. 5 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
 | Art. 16 Abs. 6 | 03.09.2014 | 01.08.2014 | aufgehoben | BO/Abl. 37/2014 |
+| Art. 17 | 23.08.2017 | 01.07.2017 | Titel geändert | BO/Abl. 35/2017 |
 | Art. 17 Abs. 1 | 03.09.2014 | 01.08.2014 | geändert | BO/Abl. 37/2014 |
+| Art. 17 Abs. 2 | 23.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 35/2017 |
 | Art. A1-1 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
 | Art. A1-1 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
 | Art. A1-1 Abs. 1, Tabelle, "Mittagessen zuhause" / "Maximal anerkannte Kosten" | 22.06.2016 | 01.07.2016 | geändert | BO/Abl. 27/2016 |
@@ -401,3 +434,18 @@ CSW BO/Abl. 27/2011
 | Art. A1-1 Abs. 2, Tabelle, "Mittagessen auswärts" / "Maximal anerkannte Kosten" | 22.06.2016 | 01.07.2016 | geändert | BO/Abl. 27/2016 |
 | Art. A2-1 | 20.06.2012 | 01.09.2012 | totalrevidiert | BO/Abl. 27/2012 |
 | Art. A2-1 | 03.09.2014 | 01.08.2014 | totalrevidiert | BO/Abl. 37/2014 |
+| Art. A2-1 Abs. 1, Tabelle, "1" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "2" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "3" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "4" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "5" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "6" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "7" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "8" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "9" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "10" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "11" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "12" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "13" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "14" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |
+| Art. A2-1 Abs. 1, Tabelle, "15" / "Anerkannte Minimalbedürfnisse" | 23.08.2017 | 01.07.2017 | geändert | BO/Abl. 35/2017 |

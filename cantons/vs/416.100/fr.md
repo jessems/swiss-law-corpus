@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2325/show_as_json"
+version: "2017-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/416.100/versions/2327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les allocations de formation (bourses et prêts d'études) \*
 
 (OAF)
 
-du 24.06.2011 (état 01.07.2016)
+du 24.06.2011 (état 01.07.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -45,7 +45,7 @@ ordonne:
 
 <sup>1</sup> Les éléments pris en compte dans le calcul de l’allocation sont les suivants:
 
-- a) les frais maximums admis en fonction du type de formation figurant dans l'annexe 1 de la présente ordonnance;
+- a) \* les frais maximums admis en fonction du type de formation figurant dans l'annexe 1 de la présente ordonnance. Pour les formations s'effectuant à l'étranger, lorsque le niveau de vie y est inférieur à celui de la Suisse, le montant des frais maximums admis est adapté au niveau de vie du lieu de formation;
 - b) les ressources financières du requérant, soit:
   -  les revenus personnels,
   -  le cinq pour cent de la fortune nette,
@@ -170,11 +170,11 @@ ordonne:
 
 ###### Art. 15 Remboursement des prêts et paiement des intérêts
 
-<sup>1</sup> L’obligation de remboursement des prêts débute dès la troisième année civile suivant la fin des études. \*
+<sup>1</sup> L'obligation de remboursement des prêts débute dès la troisième année civile suivant la fin des études. La fin des études correspond à la fin de la formation pour laquelle les prêts ont été octroyés; la formation doit être considérée par domaine d'études. En cas d'interruption de la formation durant plus d'une année, la formation est considérée comme terminée, sauf si des circonstances exceptionnelles justifient l'interruption. \*
 
-<sup>1<sup>bis</sup></sup> Pour les doctorats, l’obligation de rembourser débute dès la sixième année civile après le début du doctorat. \*
+<sup>1<sup>bis</sup></sup> Pour les doctorats, la durée maximale de formation est de trois ans, après ce délai la formation est considérée comme terminée. \*
 
-<sup>1<sup>ter</sup></sup> Le remboursement des prêts doit être effectué dans un délai maximum de dix ans. Les mensualités minimales sont fixées par le Service en charge des allocations de formation. Les mensualités sont d’au moins 300 francs les trois premières années et d’au moins 400 francs par la suite. \*
+<sup>1<sup>ter</sup></sup> Le remboursement des prêts doit être effectué dans un délai maximum de dix ans. Le montant minimal à rembourser annuellement est fixé par le service en charge des allocations de formation. Il est calculé sur la base d'un remboursement linéaire sur dix ans mais est d'au moins 3'600 francs les trois premières années et d'au moins 4'800 francs par la suite. \*
 
 <sup>2</sup> Les prêts sont accordés sans intérêt jusqu’au début de l’obligation de remboursement. Dès le début de l’obligation de remboursement le taux d’intérêt est de trois pour cent. \*
 
@@ -182,13 +182,13 @@ ordonne:
 
 <sup>3</sup> L’intérêt est calculé à la fin de chaque année et communiqué à l’intéressé. Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter du début de l’obligation de rembourser mais au plus tard à l’échéance du contrat de prêt.
 
-<sup>4</sup> Pour un requérant ayant travaillé au moins deux ans après la fin de sa formation et qui débute une nouvelle formation, les mensualités peuvent être suspendues sur demande dûment motivée. Les intérêts des prêts dont les mensualités ont été suspendues continuent à courir. \*
+<sup>4</sup> En cas de reprise de formation, les mensualités peuvent être suspendues sur demande dûment motivée. Les intérêts des prêts dont les mensualités ont été suspendues continuent à courir. \*
 
 # 4 Procédure
 
 ###### Art. 16 Présentation des demandes
 
-<sup>1</sup> Les demandes d’allocation doivent être adressées au service en charge des allocations de formation, en principe, avant le début de la formation, mais au plus tard dans les délais suivants: \*
+<sup>1</sup> Les demandes d'allocation doivent être adressées au moyen des formulaires officiels de l'année de formation au service en charge des allocations, au plus tard dans les délais suivants: \*
 
 - a) \* jusqu'au 30 novembre pour l'année scolaire complète ou pour le semestre d'automne;
 - b) \* jusqu'au 31 mars pour le semestre de printemps.
@@ -207,9 +207,11 @@ ordonne:
 
 <sup>6</sup> … \*
 
-###### Art. 17 Notification des décisions
+###### Art. 17 Notification des décisions et versement \*
 
 <sup>1</sup> En principe, les décisions sont notifiées dans un délai de trois mois à compter du dépôt de la demande complète. \*
+
+<sup>2</sup> L'allocation est versée au bénéficiaire, à son représentant légal ou à ses parents, à l'exception des personnes au bénéfice de l'aide sociale pour lesquelles l'allocation peut être versée à l'institution sociale qui les suit. \*
 
 ###### Art. 18 Dispositions finales
 
@@ -260,21 +262,21 @@ ordonne:
 
 | Nombre de personnes dans le ménage | Besoins minimaux admis |
 |---|---|
-| 1 | Fr. 35'000 |
-| 2 | Fr. 46'500 |
-| 3 | Fr. 57'000 |
-| 4 | Fr. 66'000 |
-| 5 | Fr. 75'500 |
-| 8 | Fr. 83'500 |
-| 7 | Fr. 91'500 |
-| 8 | Fr. 99'500 |
-| 9 | Fr. 107'500 |
-| 10 | Fr. 115'500 |
-| 11 | Fr. 123'500 |
-| 12 | Fr. 132'000 |
-| 13 | Fr. 140'000 |
-| 14 | Fr. 148'000 |
-| 15 | Fr. 156'000 |
+| 1 | Fr. 38'000 \* |
+| 2 | Fr. 50'000 \* |
+| 3 | Fr. 60'000 \* |
+| 4 | Fr. 69'000 \* |
+| 5 | Fr. 78'000 \* |
+| 8 | Fr. 86'000 \* |
+| 7 | Fr. 94'000 \* |
+| 8 | Fr. 102'000 \* |
+| 9 | Fr. 110'000 \* |
+| 10 | Fr. 118'000 \* |
+| 11 | Fr. 126'000 \* |
+| 12 | Fr. 134'000 \* |
+| 13 | Fr. 142'000 \* |
+| 14 | Fr. 150'000 \* |
+| 15 | Fr. 158'000 \* |
 
 RCV BO/Abl. 27/2011
 
@@ -339,6 +341,29 @@ RCV BO/Abl. 27/2011
 | 22.06.2016 | 01.07.2016 | Art. A1-1 al. 1, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
 | 22.06.2016 | 01.07.2016 | Art. A1-1 al. 2, Tableau, "Repas de midi à domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
 | 22.06.2016 | 01.07.2016 | Art. A1-1 al. 2, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | modifié | BO/Abl. 27/2016 |
+| 23.08.2017 | 01.07.2017 | Art. 4 al. 1, a) | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 al. 1 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 al. 1<sup>bis</sup> | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 al. 1<sup>ter</sup> | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 15 al. 4 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 16 al. 1 | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 17 | titre modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. 17 al. 2 | introduit | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "1" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "2" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "3" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "4" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "5" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "8" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "7" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "8" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "9" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "10" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "11" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "12" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "13" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "14" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
+| 23.08.2017 | 01.07.2017 | Art. A2-1 al. 1, Tableau, "15" / "Besoins minimaux admis" | modifié | BO/Abl. 35/2017 |
 
 # Tableau des modifications par disposition
 
@@ -348,6 +373,7 @@ RCV BO/Abl. 27/2011
 | Titre de l'acte législatif | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 3 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 4 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. 4 al. 1, a) | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 5 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. 6 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. 6a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
@@ -382,17 +408,24 @@ RCV BO/Abl. 27/2011
 | Art. 13a | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 14 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. 15 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 15 al. 1 | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 15 al. 1<sup>bis</sup> | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 15 al. 1<sup>bis</sup> | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 15 al. 1<sup>ter</sup> | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 15 al. 1<sup>ter</sup> | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 15 al. 2 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 15 al. 2<sup>bis</sup> | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
 | Art. 15 al. 4 | 03.09.2014 | 01.08.2014 | introduit | BO/Abl. 37/2014 |
+| Art. 15 al. 4 | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 16 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 16 al. 1 | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
 | Art. 16 al. 1, a) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 16 al. 1, b) | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 16 al. 5 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
 | Art. 16 al. 6 | 03.09.2014 | 01.08.2014 | abrogé | BO/Abl. 37/2014 |
+| Art. 17 | 23.08.2017 | 01.07.2017 | titre modifié | BO/Abl. 35/2017 |
 | Art. 17 al. 1 | 03.09.2014 | 01.08.2014 | modifié | BO/Abl. 37/2014 |
+| Art. 17 al. 2 | 23.08.2017 | 01.07.2017 | introduit | BO/Abl. 35/2017 |
 | Art. A1-1 | 20.06.2012 | 01.09.2012 | révisé totalement | BO/Abl. 27/2012 |
 | Art. A1-1 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
 | Art. A1-1 al. 1, Tableau, "Repas de midi à domicile" / "Frais maximum admis" | 22.06.2016 | 01.07.2016 | modifié | BO/Abl. 27/2016 |
@@ -401,3 +434,18 @@ RCV BO/Abl. 27/2011
 | Art. A1-1 al. 2, Tableau, "Repas de midi hors domicile" / "Frais maximum admis" | 22.06.2016 | 01.07.2016 | modifié | BO/Abl. 27/2016 |
 | Art. A2-1 | 20.06.2012 | 01.09.2012 | révisé totalement | BO/Abl. 27/2012 |
 | Art. A2-1 | 03.09.2014 | 01.08.2014 | révisé totalement | BO/Abl. 37/2014 |
+| Art. A2-1 al. 1, Tableau, "1" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "2" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "3" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "4" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "5" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "8" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "7" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "8" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "9" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "10" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "11" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "12" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "13" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "14" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
+| Art. A2-1 al. 1, Tableau, "15" / "Besoins minimaux admis" | 23.08.2017 | 01.07.2017 | modifié | BO/Abl. 35/2017 |
