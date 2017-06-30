@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.616"
 title: "Reglement der Justizleitung über die Information der Öffentlichkeit und die Publikation von Entscheiden"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/6444/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/193656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1728"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement
 der Justizleitung über die Information der Öffentlichkeit
 und die Publikation von Entscheiden
 (Informationsreglement)
-Vom 19. Februar 2016 (Stand 1. Juli 2016)
+Vom 19. Februar 2016 (Stand 1. Juli 2017)
 
 Die Justizleitung des Kanton Aargau,
 gestützt auf § 10 Abs. 3 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
@@ -53,7 +53,7 @@ Spruchkörpers verantwortlich.
 SAR 155.200
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2016/3-18
+2016/3-18
 
 1
 
@@ -76,7 +76,7 @@ Ort der öffentlichen Verhandlungen.
 § 5
 Öffentliche Auflage
 1
-Nach ihrer Eröffnung werden Endentscheide während 30 Tagen in nicht anonymi sierter Form im Dispositiv auf der Kanzlei der urteilenden Gerichtsinstanz öffentlich
+Nach ihrer Eröffnung werden Endentscheide während 30 Tagen in nicht anonymisierter Form im Dispositiv auf der Kanzlei der urteilenden Gerichtsinstanz öffentlich
 aufgelegt.
 2
 Keine Auflage erfolgt in den Verfahren, die nach den geltenden Prozessrechten
@@ -115,9 +115,8 @@ Anwendbares Recht zur Akteneinsicht
 Das Recht auf Akteneinsicht richtet sich
 a)
 in hängigen Verfahren nach den geltenden Prozessrechten,
-b)
-in abgeschlossenen Verfahren nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober
-2006 1) und dem Reglement der Justizleitung über die Einsicht in und Archivierung von Akten abgeschlossener Verfahren,
+b) * in abgeschlossenen Verfahren nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober
+2006 1) und dem Reglement der Justizleitung über Akteneinsicht und Archivierung vom 28. April 2017 2),
 c)
 nach Ablieferung an das Staatsarchiv nach dem IDAG.
 § 10
@@ -157,15 +156,19 @@ a)
 auf Anfrage den Geschäftsbericht vor dessen Veröffentlichung,
 b)
 Einladungen zu Medienkonferenzen.
-3
-Medienmitteilungen werden auf der kantonalen Homepage veröffentlicht.
 1)
+2)
 
 SAR 150.700
+SAR 155.617
 
 3
 
 155.616
+3
+
+Medienmitteilungen werden auf der kantonalen Homepage veröffentlicht.
+
 § 13
 Bild- und Tonaufnahmen
 1
@@ -204,3 +207,43 @@ URS HODEL
 4
 
 SR 312.0
+
+155.616
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+28.04.2017
+
+Inkrafttreten
+01.07.2017
+
+Element
+§ 9 Abs. 1, lit. b)
+
+Änderung
+geändert
+
+AGS Fundstelle
+2017/5-19
+
+5
+
+155.616
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 9 Abs. 1, lit. b)
+
+6
+
+Beschluss
+28.04.2017
+
+Inkrafttreten
+01.07.2017
+
+Änderung
+geändert
+
+AGS Fundstelle
+2017/5-19
