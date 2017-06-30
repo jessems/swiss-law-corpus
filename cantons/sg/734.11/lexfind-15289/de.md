@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/76424/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/185352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15289"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 734.11
 
 Wasserbauverordnung
-vom 10. November 2009 (Stand 1. Januar 2010)
+vom 10. November 2009 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -36,9 +36,13 @@ Art. 2
 
 Zuständige Stelle
 
-Das Tiefbauamt ist zuständige Stelle des Kantons, soweit die Gesetzgebung über
-den Wasserbau nichts anderes bestimmt.
+Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit die
+Gesetzgebung über den Wasserbau nichts anderes bestimmt.*
 1
+
+Das Baudepartement ist zuständige Stelle des Kantons bei Einsprachen nach
+Art. 31 des Wasserbaugesetzes vom 17. Mai 20093 sowie bei der Prüfung der Umweltverträglichkeit von Vorhaben an kantonalen Gewässern 4.*
+2
 
 Art. 3
 
@@ -48,25 +52,27 @@ Die politische Gemeinde reicht der zuständigen Stelle des Kantons den Plan übe
 die Gemeindegewässer auf ihrem Gebiet ein.
 1
 
-Liegt zwischen Abschnitten des gleichen Gewässers, die nach Art. 4 des Wasserbaugesetzes vom 17. Mai 20093 als Gemeindegewässer eingeteilt werden, eine Strecke von weniger als 200 Meter, werden die Gewässerabschnitte vereinigt.
-2
-
-Die zuständige Stelle des Kantons nimmt zum Plan über die Gemeindegewässer
-Stellung. Anschliessend legt die politische Gemeinde den Plan fest.
-3
-
 1
 2
 3
+4
 
 sGS 734.1.
 Abgekürzt WBV. Im Amtsblatt veröffentlicht am 23. November 2009, ABl 2009, 3253; in
 Vollzug ab 1. Januar2010.
 sGS 734.1.
+Art. 15 f. des Einführungsgesetzes zur eidgenössischen Umweltschutzgesetzgebung, sGS
+672.1.
 
 nGS 45–18
 
 734.11
+Liegt zwischen Abschnitten des gleichen Gewässers, die nach Art. 4 des Wasserbaugesetzes vom 17. Mai 20095 als Gemeindegewässer eingeteilt werden, eine Strecke von weniger als 200 Meter, werden die Gewässerabschnitte vereinigt.
+2
+
+Die zuständige Stelle des Kantons nimmt zum Plan über die Gemeindegewässer
+Stellung. Anschliessend legt die politische Gemeinde den Plan fest.
+3
 
 II. Gewässerunterhalt
 Art. 4
@@ -96,7 +102,7 @@ Art. 6
 
 c) Ausschöpfen von Kiesfängen (Art. 9 Abs. 2 Bst. d WBG)
 
-Material aus Kiesfängen ist so weit als möglich in das Gewässersystem zurückzuführen.
+Material aus Kiesfängen ist so weit als möglich in das Gewässersystem zurückzu führen.
 1
 
 2
@@ -114,8 +120,15 @@ bauliche Massnahmen zum Erhalt der Bauwerke.
 
 2
 
+5
+
+2
+
 Der Ersatz von Schutzbauten oder Durchlässen gilt nicht als Unterhalt.
 
+sGS 734.1.
+
+734.11
 Art. 8
 
 Meldeverfahren
@@ -126,9 +139,6 @@ a) Beschreibung der Unterhaltsarbeiten;
 b) Situationsplan und Querprofile mit Eintrag der Massnahmen.
 1
 
-2
-
-734.11
 Art. 9
 
 b) Eingangsbestätigung und Vollständigkeitsprüfung
@@ -178,12 +188,15 @@ IV. Wasserbau
 
 Art. 12
 
-Projektierung bei Gemeindegewässern und übrigen Gewässern (Art. 17
-WBG)
+Projektierung bei Gemeindegewässern und übrigen Gewässern
+(Art. 17 WBG)
 
 Die politische Gemeinde prüft die Notwendigkeit des Gewässerausbaus vor Vergabe der Projektierungsarbeiten für das Auflageprojekt.
 1
 
+3
+
+734.11
 2
 
 Sie lässt die Beitragsberechtigung vom Baudepartement klären.
@@ -192,23 +205,19 @@ Die Entschädigung für die Projektleitung durch die zuständige kantonale Stell
 beträgt in der Regel 80 Prozent des Honoraransatzes des Schweizerischen Ingenieur- und Architektenvereins. Sie wird vor Beginn der Arbeiten vereinbart.
 3
 
-3
-
-734.11
 Art. 13
-
-Wasserbau- und Renaturierungsprogramm (Art. 19 WBG)
-
-Das Mehrjahresprogramm umfasst bedeutende Projekte für Kantonsgewässer,
-Gemeindegewässer und Renaturierungen.
 1
+
+Wasserbauprogramm (Art. 19 WBG)*
+
+Das Mehrjahresprogramm umfasst bedeutende Projekte für Kantonsgewässer.*
 
 Das Programm enthält für jedes Projekt:
 a) betroffene politische Gemeinde und Ortschaft;
 b) den betroffenen Gewässerabschnitt;
 c) die geplanten Massnahmen;
 d) die Grobkostenschätzung;
-e) die voraussichtliche Höhe der Beiträge von Bund und Kanton;
+e)* die voraussichtliche Höhe der Beiträge des Bundes;
 f) den voraussichtlichen Baubeginn;
 g) die Priorität des Projekts.
 2
@@ -249,14 +258,14 @@ Die Beiträge der Eigentümerinnen und Eigentümer der betroffenen Grundstücke,
 Bauten und Anlagen an die Kosten von Bau und Unterhalt der Gemeindegewässer
 und der übrigen Gewässer bemessen sich nach:
 a) der Grösse der gefährdeten Fläche;
-b) der Nutzungsmöglichkeit;
-c) der Gefährdungsintensität;
-d) dem besonderen für einzelne Grundstücke, Bauten und Anlagen zu erwartenden Nutzen.
 1
 
 4
 
 734.11
+b) der Nutzungsmöglichkeit;
+c) der Gefährdungsintensität;
+d) dem besonderen für einzelne Grundstücke, Bauten und Anlagen zu erwartenden Nutzen.
 2. Kostenverlegung
 Art. 17
 
@@ -307,21 +316,15 @@ c) Werke Dritter, die nicht wasserbaulichen Zwecken dienen;
 d) Gebühren.
 1
 
+5
+
+734.11
 Art. 21
 
 Bemessung der Kantonsbeiträge (Art. 54 WBG)
 
-Die Bemessung der Kantonsbeiträge richtet sich nach den Kriterien der Bundesgesetzgebung über den Wasserbau.4
+Die Bemessung der Kantonsbeiträge richtet sich nach den Kriterien der Bundesgesetzgebung über den Wasserbau.6
 1
-
-4
-
-BG über den Wasserbau vom 21. Juni 1991, SR 721.100; eidgV über den Wasserbau vom
-2. November 1994, SR 721.100.1.
-
-5
-
-734.11
 
 VI. Besondere Bestimmungen
 Art. 22
@@ -336,11 +339,11 @@ Grundeigentümerinnen und Grundeigentümer werden über bevorstehende Unterhalts
 VII. Schlussbestimmungen
 Art. 23
 
-5
+7
 
 Art. 24
 
-6
+8
 
 Art. 25
 
@@ -348,8 +351,7 @@ Aufhebung bisherigen Rechts
 
 (7.)
 
-Der Regierungsbeschluss über die Bezeichnung der zu ständigen Stelle des Staates
-nach dem Wasserbaugesetz vom 15. Januar 19967 wird aufgehoben.
+Der Regierungsbeschluss über die Bezeichnung der zu ständigen Stelle des Staates nach dem Wasserbaugesetz vom 15. Januar 19969 wird aufgehoben.
 1
 
 Art. 26
@@ -358,17 +360,36 @@ Art. 26
 a) Wasserbau- und Renaturierungsprogamm
 
 Bis zum Erlass des Wasserbau- und Renaturierungsprogramms nach Art. 18 des
-Wasserbaugesetzes vom 17. Mai 20098 werden die erforderlichen Kredite für Hochwasserschutz- und Renaturierungsmassnahmen jährlich mit dem Voranschlag eingeholt.
+Wasserbaugesetzes vom 17. Mai 200910 werden die erforderlichen Kredite für
+Hochwasserschutz- und Renaturierungsmassnahmen jährlich mit dem Voranschlag eingeholt.
 1
 
 Art. 27
 
 b) bestehende Perimeter
 
-Bestehende Perimeter nach dem Wasserbaugesetz vom 23. März 19699 werden
+Bestehende Perimeter nach dem Wasserbaugesetz vom 23. März 196911 werden
 angepasst, wenn sich die Verhältnisse massgeblich geändert haben.
 1
 
+6
+7
+8
+9
+10
+11
+
+6
+
+BG über den Wasserbau vom 21. Juni 1991, SR 721.100; eidgV über den Wasserbau vom
+2. November 1994, SR 721.100.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 31–49 (sGS 734.111).
+sGS 734.1.
+sGS 734.11.
+
+734.11
 Art. 28
 
 c) Plan über die Gemeindegewässer
@@ -378,21 +399,6 @@ Plan über die Gemeindegewässer auf ihrem Gebiet nach Art. 3 dieses Erlasses bi
 31. Dezember 2011 ein.
 1
 
-5
-6
-7
-8
-9
-
-6
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 31–49 (sGS 734.111).
-sGS 734.1.
-sGS 734.11.
-
-734.11
 Art. 29
 1
 
@@ -407,29 +413,89 @@ Dieser Erlass wird ab 1. Januar 2010 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 13
+Art. 13, Abs. 1
+Art. 13, Abs. 2, e)
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
 45–18
+2017-043
+2017-043
+2017-043
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 10.11.2009
+16.05.2017
+16.05.2017
+16.05.2017
+
+Vollzugsbeginn
 01.01.2010
+01.07.2017
+01.07.2017
+01.07.2017
+
+2017-043
+2017-043
+
+16.05.2017
+16.05.2017
+
+01.07.2017
+01.07.2017
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 10.11.2009
-01.01.2010
+16.05.2017
+16.05.2017
+16.05.2017
 
-8
+Vollzugsbeginn
+01.01.2010
+01.07.2017
+01.07.2017
+01.07.2017
 
 Bestimmung
 Erlass
+Art. 2, Abs. 1
+Art. 2, Abs. 2
+Art. 13
+
+16.05.2017
+16.05.2017
+
+01.07.2017
+01.07.2017
+
+Art. 13, Abs. 1
+Art. 13, Abs. 2, e)
+
+8
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
 
 nGS-Fundstelle
 45–18
+2017-043
+2017-043
+2017-043
+2017-043
+2017-043
