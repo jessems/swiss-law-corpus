@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.61"
 title: "Rahmenverordnung für den zweisprachigen Joint Degree Masterstudiengang in Rechtswissenschaft der Fakultät der Rechts-, Kriminal- und Verwaltungswissenschaften der Universität Lausanne und der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/133616/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/133617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23825"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Studienprogramme in einer gemeinsamen Studienordnung (Règlement
 conjoint; nachfolgend «Studienordnung» genannt).
 3 Fragen, die nicht in den in Abs. 2 genannten Bestimmungen geregelt sind, werden durch den gemeinsamen Ausschuss gemäss § 16 entschieden und in geeigneter Form bekannt gegeben.
 
-1. 7. 14 - 85
+1. 7. 17 - 97
 
 1
 
@@ -122,7 +122,7 @@ dienabschluss angerechnet werden.
 2 Studienleistungen anderer Universitäten können nicht an den
 Studienabschluss angerechnet werden.
 
-1. 7. 14 - 85
+1. 7. 17 - 97
 
 3
 
@@ -198,7 +198,7 @@ nehmerinnen und Teilnehmer des zweisprachigen Joint Degree Masterstudiengangs an
 unterstützen zudem die Vertreterinnen oder Vertreter ihrer Fakultät
 im gemeinsamen Ausschuss bei ihren Aufgaben.
 
-1. 7. 14 - 85
+1. 7. 17 - 97
 
 5
 
@@ -219,8 +219,8 @@ zweisprachigen
 Joint Degree
 Masterstudiengangs
 
-§ 19. 1 Für den zweisprachigen Joint Degree Masterabschluss müssen insgesamt 90 ECTS Credits erworben werden, mindestens 30 ECTS
-Credits an der Zürcher Fakultät und 30 ECTS Credits an der Lausanner Fakultät sowie 30 ECTS Credits als Masterarbeit an einer der beiden oder an beiden Partnerfakultäten.
+§ 19. 1 Für den zweisprachigen Joint Degree Masterabschluss müssen insgesamt 90 ECTS Credits erworben werden, mindestens 36 ECTS
+Credits an der Zürcher Fakultät und 36 ECTS Credits an der Lausanner Fakultät sowie 18 ECTS Credits als Masterarbeit an einer der beiden oder an beiden Partnerfakultäten.6
 2 Der zweisprachige Joint Degree Masterstudiengang umfasst eine
 Regelstudienzeit von drei Semestern im Vollzeitstudium. Bei einem
 Teilzeitstudium verlängert sich der Studiengang entsprechend.
@@ -287,13 +287,13 @@ den, regelt die Studienordnung oder ist im Vorlesungsverzeichnis festgelegt.
 4 oder höher ist genügend. Halb- und Viertelnoten sind zulässig, Halbnotenschritte werden bevorzugt.
 3 Werden Teilnoten gebildet, so sind auch diese in Halb- bzw. Viertelnoten anzugeben. Bei der Verrechnung von Teilnoten sind Halbbzw. Viertelnotenschritte einzuhalten.
 § 27. 1 An der Zürcher Fakultät sind Fehlversuche im Umfang Wiederholung
-von Leistungsvon maximal 18 ECTS Credits gestattet.
+von Leistungsvon maximal 24 ECTS Credits gestattet.6
 nachweisen
 2 Jeder nicht erfolgreich erbrachte Leistungsnachweis gilt als Fehlversuch. Diese Regel findet keine Anwendung auf Wahlpflichtmodule
 gemäss § 8 lit. b.
 3 Nicht erfolgreich erbrachte Leistungsnachweise können, unter Vorbehalt von Abs. 1 und 4, einmal wiederholt werden.
 
-1. 7. 14 - 85
+1. 7. 17 - 97
 
 7
 
@@ -393,7 +393,7 @@ täten, die Siegel der Universität Zürich und der Zürcher Fakultät sowie
 die Unterschriften der Dekanin bzw. des Dekans und der Rektorin
 bzw. des Rektors beider Universitäten.
 
-1. 7. 14 - 85
+1. 7. 17 - 97
 
 9
 
@@ -468,8 +468,10 @@ Inkrafttreten: 1. Mai 2014.
 3 LS 175.2.
 4 LS 415.11.
 5 LS 415.31.
+6 Fassung gemäss URB vom 10. April 2017 (OS 72, 381; ABl 2017-04-21). In
+Kraft seit 1. Juli 2017.
 2
 
-1. 7. 14 - 85
+1. 7. 17 - 97
 
 11
