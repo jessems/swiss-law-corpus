@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170601-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° giugno 2017)
+del 18 novembre 2015 (Stato 1° luglio 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -256,10 +256,10 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
 2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ott. 2016 (RU 2016 3437), del 13
 ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016
-3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 2017 471), dell’8 feb. 2017
-(RU 2017 515), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017 (RU 2017 1679), del
-29 mag. 2017 (RU 2017 3265) e del 30 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017
-3269).
+3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017
+(RU 2017 703), del 24 mar. 2017 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del
+30 mag. 2017 (RU 2017 3269) e del 27 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017
+3635).
 
 4
 
@@ -345,12 +345,12 @@ GU L 158 del 10.6.2013, pag. 234.
 Decisione 2000/572/CE della Commissione, dell’8 settembre 2000,
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’importazione da paesi terzi di carni macinate
 e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
-del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1832, GU L 280 del 18.10.2016, pag. 13.
+del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11.
 
 13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Conn. 999/2001
 siglio, del 22 maggio 2001, recante disposizioni per la prevenzione,
 il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal
-regolamento (UE) 2017/110, GU L 18 del 24.01.2017, pag. 42.
+regolamento (UE) 2017/893, GU L 138 del 25.5.2017, pag. 92.
 
 5
 
@@ -595,8 +595,8 @@ Decisione 2006/766/CE della Commissione, del 6 novembre 2006,
 che stabilisce gli elenchi dei paesi terzi e dei territori da cui sono
 autorizzate le importazioni di molluschi bivalvi, echinodermi, tunicati,
 gasteropodi marini e prodotti della pesca, GU L 320 del 18.11.2006,
-pag. 53; modificata da ultimo dalla decisione di esecuzione
-2014/472/UE, GU L 212 del 18.7.2014, pag. 19.
+pag. 53; modificata da ultimo dalla decisione di esecuzione (UE)
+2017/1089, GU L 156 del 20.6.2017, pag. 34.
 
 41. Decisione
 2007/25/CE
@@ -638,10 +638,8 @@ GU L 260 del 5.10.2007, pag. 21.
 Decisione 2007/777/CE della Commissione, del 29 novembre 2007,
 che definisce le condizioni sanitarie e di polizia sanitaria nonché i
 modelli dei certificati per le importazioni da paesi terzi di prodotti a
-base di carne e stomaci, vesciche e intestini trattati destinati al
-consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
-30.11.2007, pag. 49; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/193, GU L 31 del 4.2.2017, pag. 13.
+base di carne e stomaci, vesciche e intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
+30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11.
 
 46. Decisione
 2008/636/CE
@@ -766,8 +764,8 @@ n. 206/2010
 parti autorizzati a introdurre nell’Unione europea determinati animali
 e carni fresche e che definisce le condizioni di certificazione
 veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2017/384, GU L 59 del 7.3.2017,
-pag. 3.
+regolamento di esecuzione (UE) 2017/731, GU L 108 del 26.4.2017,
+pag. 7.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
@@ -799,18 +797,19 @@ di esecuzione (UE) 2015/261, GU L 52 del 24.2.2015, pag. 1.
 Decisione 2010/472/UE della Commissione, del 26 agosto 2010,
 relativa all’importazione di sperma, ovuli ed embrioni di animali delle
 specie ovina e caprina nell’Unione, GU L 228 del 31.8.2010, pag. 74;
-modificata da ultimo dalla decisione di esecuzione 2014/802/UE,
-GU L 331 del 18.11.2014, pag. 28.
+modificata da ultimo dalla decisione di esecuzione (UE) 2016/2002,
+GU L 308 del 16.11.2016, pag. 29.
 
-64. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del
+64. Regolamento (UE) Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio
 n. 142/2011
-25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio
-recante norme sanitarie relative ai sottoprodotti di origine animale e ai
-prodotti derivati non destinati al consumo umano, e della direttiva
-97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
-non sottoposti a controlli veterinari alla frontiera, GU L 54 del
-26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
-2017/786, GU L 119 del 9.5.2017, pag. 1.
+2011, recante disposizioni di applicazione del regolamento (CE)
+n. 1069/2009 del Parlamento europeo e del Consiglio recante norme
+sanitarie relative ai sottoprodotti di origine animale e ai prodotti
+derivati non destinati al consumo umano, e della direttiva 97/78/CE
+del Consiglio per quanto riguarda taluni campioni e articoli non
+sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011,
+pag. 1, modificato da ultimo dal regolamento (UE) 2017/893,
+GU L 138 del 25.5.2017, pag. 92.
 
 11
 
@@ -847,7 +846,7 @@ n. 28/2012
 transito attraverso di essa di alcuni prodotti composti e che modifica la
 decisione 2007/275/CE nonché il regolamento (CE) n. 1162/2009,
 GU L 12 del 14.1.2012, pag. 1; modificato da ultimo dal regolamento
-di esecuzione (UE) n. 468/2012, GU L 144 del 5.6.2012, pag. 1.
+di esecuzione (UE) 2017/731, GU L 108 del 26.4.2017, pag. 7.
 68. Decisione di
 esecuzione
 2012/137/UE
@@ -969,7 +968,7 @@ destinati al consumo umano e alla determinazione delle specifiche dei
 certificati, recante modifica del regolamento (CE) n. 2074/2005 e
 abrogazione della decisione 2003/812/CE, GU L 126 del 14.5.2016,
 pag. 13; modificato da ultimo dal regolamento di esecuzione (UE)
-2016/1793, GU L 274 del 11.10.2016, pag. 48.
+2017/731, GU L 108 del 26.4.2017, pag. 7.
 
 83. Regolamento (UE) Regolamento (UE) 2017/185 della Commissione, del 2 febbraio 2017,
 2017/185

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170601-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er juin 2017)
+du 18 novembre 2015 (Etat le 1er juillet 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -264,10 +264,10 @@ Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
 du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
 (RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 oct. 2016 (RO 2016 3437), du
 13 oct. 2016 (RO 2016 3441), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016
-(RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017 (RO 2017 471),
-du 8 fév. 2017 (RO 2017 515), du 9 mars 2017 (RO 2017 703), du 24 mars 2017
-(RO 2017 1679), du 29 mai 2017 (RO 2017 3265) et du 30 mai 2017, en vigueur depuis
-le 1er juin 2017 (RO 2017 3269).
+(RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du
+9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679), du 29 mai 2017
+(RO 2017 3265), du 30 mai 2017 (RO 2017 3269) et du 27 juin 2017, en vigueur depuis
+le 1er juil. 2017 (RO 2017 3635).
 
 4
 
@@ -347,8 +347,8 @@ Décision 2000/572/CE de la Commission du 8 septembre 2000 définissant les cond
 certification vétérinaire pour les importations de viande hachée et de
 préparations de viandes en provenance de pays tiers et abrogeant la
 décision 97/29/CE, JO L 240 du 23.9.2000, p. 19; modifiée en dernier
-lieu par le règlement d’exécution (UE) 2016/1832, JO L 280 du
-18.10.2016, p. 13.
+lieu par la décision d’exécution (UE) 2017/622, JO L 89 du 1.4.2017,
+p. 11.
 
 13. Règlement (CE)
 no 999/2001
@@ -356,7 +356,7 @@ no 999/2001
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil
 du 22 mai 2001 fixant des règles pour la prévention, le contrôle et
 l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
-règlement (UE) 2017/110, JO L 18 du 24.1.2017, p. 42.
+règlement (UE) 2017/893, JO L 138 du 25.5.2017, p. 92.
 
 5
 
@@ -626,7 +626,7 @@ Titre et date de publication du texte législatif et de l’acte modificateur
 Décision 2006/766/CE de la Commission du 6 novembre 2006 établissant les listes de pays tiers et territoires en provenance desquels
 l’importation de mollusques bivalves, d’échinodermes, de tuniciers et
 de gastéropodes marins et de produits de la pêche est autorisée,
-JO L 320 du 18.11.2006, p. 53; modifiée en dernier lieu par la décision d’exécution 2014/472/UE, JO L 212 du 18.7.2014, p. 19
+JO L 320 du 18.11.2006, p. 53; modifiée en dernier lieu par la décision d’exécution (UE) 2017/1089, JO L 156 du 20.6.2017, p. 34.
 
 41. Décision
 2007/25/CE
@@ -668,10 +668,10 @@ d’Albanie, version du JO L 260 du 5.10.2007, p. 21
 Décision 2007/777/CE de la Commission du 29 novembre 2007
 établissant les conditions sanitaires et de police sanitaire ainsi que les
 modèles de certificats pour l’importation de certains produits à base de
-viande et d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers, et abrogeant la décision
-2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée en dernier lieu
-par le règlement d’exécution (UE) 2017/193, JO L 31 du 4.2.2017,
-p. 13.
+viande et d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers, et abrogeant la
+décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée en
+dernier lieu par la décision d’exécution (UE) 2017/622, JO L 89 du
+1.4.2017, p. 11.
 
 46. Décision
 2008/636/CE
@@ -810,7 +810,7 @@ ou territoires en provenance desquels l’introduction dans l’Union
 européenne de certains animaux et viandes fraîches est autorisée, et
 définissant les exigences applicables en matière de certification
 vétérinaire, JO L 73 du 20.3.2010, p. 1; modifié en dernier lieu par
-le règlement d’exécution (UE) 2017/384, JO L 59 du 7.3.2017, p. 3.
+le règlement d’exécution (UE) 2017/731, JO L 108 du 26.4.2017, p. 7.
 
 60. Règlement (CE)
 no 605/2010
@@ -848,8 +848,8 @@ d’exécution (UE) 2015/261, JO L 52 du 24.2.2015, p. 1
 Décision 2010/472/UE de la Commission du 26 août 2010 relative aux
 importations dans l’Union de sperme, d’ovules et d’embryons d’ovins
 et de caprins, JO L 228 du 31.8.2010, p. 74; modifiée en dernier lieu
-par la décision d’exécution 2014/802/UE, JO L 331 du 18.11.2014,
-p. 28
+par la décision d’exécution (UE) 2016/2002, JO L 308 du 16.11.2016,
+p. 29.
 
 11
 
@@ -870,8 +870,8 @@ européen et du Conseil établissant des règles sanitaires applicables aux
 sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
-directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
-règlement (UE) no 2017/786, JO L 119 du 9.5.2017, p. 1.
+directive, JO L 54 du 26.2.2011, p. 1 ; modifié en dernier lieu par le
+règlement (UE) 2017/893, JO L 138 du 25.5.2017, p. 92.
 
 65. Décision
 2011/163/UE
@@ -898,7 +898,7 @@ Règlement (UE) no 28/2012 de la Commission du 11 janvier 2012
 fixant les exigences de certification applicables à certains produits
 composés importés dans l’Union ou transitant par celle-ci, et modifiant la décision 2007/275/CE et le règlement (CE) no 1162/2009,
 JO L 12 du 14.1.2012, p. 1; modifié en dernier lieu par le règlement
-d’exécution (UE) no 468/2012, JO L 144 du 5.6.2012, p. 1
+d’exécution (UE) 2017/731, JO L 108 du 26.4.2017, p. 7.
 
 68. Décision
 d’exécution
@@ -1019,8 +1019,8 @@ autoriser l’introduction dans l’Union de certains produits d’origine
 animale destinés à la consommation humaine, fixant les exigences en
 matière de certification, modifiant le règlement (CE) no 2074/2005 et
 abrogeant la décision 2003/812/CE, JO L 126 du 14.5.2016, p. 13;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 2016/1793, JO L 274 du 11.10.2016, p 48.
+modifié en dernier lieu par le règlement d’exécution (UE) 2017/731,
+JO L 108 du 26.4.2017, p. 7.
 
 83. Règlement (UE)
 2017/185
@@ -1266,8 +1266,8 @@ oléo-margarine et huile de suif
 Autres graisses et huiles animales et
 Tous
 leurs fractions
-Saucisses, saucissons et produits similaires,
 Tous
+Saucisses, saucissons et produits similaires,
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
 Tous

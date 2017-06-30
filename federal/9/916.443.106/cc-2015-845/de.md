@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170601-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Juni 2017)
+vom 18. November 2015 (Stand am 1. Juli 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -257,9 +257,9 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Okt. 2016 (AS 2016 3437), vom
 13. Okt. 2016 (AS 2016 3441), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016
 (AS 2016 3697), vom 4. Jan. 2017 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471),
-vom 8. Febr. 2017 (AS 2017 515), vom 9. März 2017 (AS 2017 703), vom 24. März 2017
-(AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265) und vom 30. Mai 2017, in Kraft seit
-1. Juni 2017 (AS 2017 3269).
+vom 9. März 2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679), vom
+29. Mai 2017 (AS 2017 3265), vom 30. Mai 2017 (AS 2017 3269) und vom
+27. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 3635).
 
 4
 
@@ -343,8 +343,8 @@ zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom
 Entscheidung 2000/572/EG der Kommission vom 8. September 2000
 zur Festlegung der Veterinärbedingungen und der Veterinärbescheinigungen für die Einfuhr von Hackfleisch/Faschiertem und Fleischzubereitungen aus Drittländern und zur Aufhebung der Entscheidung
 97/29/EG, ABl. L 240 vom 23.9.2000, S. 19; zuletzt geändert durch
-Durchführungsverordnung (EU) 2016/1832, ABl. L 280 vom
-18.10.2016, S. 13.
+Durchführungsbeschluss (EU) 2017/622, ABl. L 89 vom 1.4.2017,
+S. 11.
 
 5
 
@@ -363,7 +363,7 @@ Nr. 999/2001
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
 Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
 und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2017/110, ABl. L 18 vom 24.01.2017, S. 42.
+Verordnung (EU) 2017/893, ABl. L 138 vom 25.5.2017, S. 92.
 
 14. Verordnung (EG)
 Nr. 178/2002
@@ -623,8 +623,7 @@ Publikationsdaten
 Entscheidung 2006/766/EG der Kommission vom 6. November 2006
 zur Aufstellung der Listen der Drittländer und Gebiete, aus denen die
 Einfuhr von Muscheln, Stachelhäutern, Manteltieren und Meeresschnecken sowie Fischereierzeugnissen zulässig ist, ABl. L 320 vom
-18.11.2006, S. 53; zuletzt geändert durch Durchführungsbeschluss
-2014/472/EU, ABl. L 212 vom 18.7.2014, S. 19.
+18.11.2006, S. 53; zuletzt geändert durch Durchführungsbeschluss(EU) 2017/1089, ABl. L 156 vom 20.6.2017, S. 34.
 
 41. Entscheidung
 2007/25/EG
@@ -665,12 +664,11 @@ Fischereierzeugnissen aus Albanien, Fassung gemäss ABl. L 260 vom
 
 Entscheidung 2007/777/EG der Kommission vom 29. November 2007
 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der
-Musterveterinärbescheinigungen für die Einfuhr bestimmter
-Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den
+Musterveterinärbescheinigungen für die Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den
 menschlichen Verzehr aus Drittländern sowie zur Aufhebung der
 Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsverordnung (EU) 2017/193,
-ABl. L 31 vom 4.2.2017, S. 13.
+zuletzt geändert durch Durchführungsbeschluss (EU) 2017/622,
+ABl. L 89 vom 1.4.2017, S. 11.
 
 46. Entscheidung
 2008/636/EG
@@ -817,7 +815,7 @@ aus denen das Verbringen bestimmter Tiere und bestimmten frischen
 Fleisches in die Europäische Union zulässig ist, und zur Festlegung
 der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1; zuletzt geändert durch Durchführungsverordnung
-(EU) 2017/384, ABl. L 59 vom 7.3.2017, S. 3.
+(EU)2017/731, ABl. L 108 vom 26.4.2017, S. 7.
 
 60. Verordnung (EU)
 Nr. 605/2010
@@ -853,8 +851,8 @@ bezüglich der Bescheinigungsanforderungen, ABl. L 228 vom
 
 Beschluss 2010/472/EU der Kommission vom 26. August 2010 über
 die Einfuhr von Samen, Eizellen und Embryonen von Schafen und
-Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss 2014/802/EU, ABl. L 331 vom
-18.11.2014, S. 28.
+Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/2002, ABl. L 308 vom
+16.11.2016, S. 29.
 
 11
 
@@ -870,13 +868,13 @@ Publikationsdaten
 64. Verordnung (EU)
 Nr. 142/2011
 
-Verordnung (EU) Nr. 142/2011 der Kommission vom
-25. Februar 2011 zur Durchführung der Verordnung (EG)
-Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
-tierische Nebenprodukte sowie zur Durchführung der Richtlinie
-97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
-Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
-Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2017/786, ABl. L 119 vom 9.5.2017, S. 1.
+Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar
+2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des
+Europäischen Parlaments und des Rates mit Hygienevorschriften für
+nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates
+hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54
+vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
+2017/893, ABl. L 138 vom 25.5.2017, S. 92.
 
 65. Beschluss
 2011/163/EU
@@ -902,8 +900,8 @@ Verordnung (EU) Nr. 28/2012 der Kommission vom 11. Januar 2012
 mit Bescheinigungsanforderungen für die Einfuhr in und die Durchfuhr durch die Europäische Union bestimmter zusammengesetzter
 Erzeugnisse und zur Änderung der Entscheidung 2007/275/EG und
 der Verordnung (EG) Nr. 1162/2009, ABl. L 12 vom 14.1.2012, S. 1;
-zuletzt geändert durch Durchführungsverordnung (EU) Nr. 468/2012,
-ABl. L 144 vom 5.6.2012, S. 1.
+zuletzt geändert durch Durchführungsverordnung(EU) 2017/731,
+ABl. L 108 vom 26.4.2017, S. 7.
 
 68. Durchführungsbeschluss
 2012/137/EU
@@ -1002,11 +1000,9 @@ ABl. L 3 vom 6.1.2016, S. 5.
 
 Durchführungsverordnung (EU) 2016/759 der Kommission vom
 28. April 2016 zur Erstellung der Listen der Drittländer, Teile von
-Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den
-mensch¬lichen Verzehr in die Union zulassen, zur Festlegung der
-Bescheinigungsanforderungen, zur Änderung der Verordnung (EG)
-Nr. 2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
-ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Durchführungsverordnung (EU) 2016/1793, ABl. L 274 vom 11.10.2016, S. 48.
+Drittländern und Gebiete, aus denen die Mitgliedstaaten die Verbringung bestimmter Erzeugnisse tierischen Ursprungs für den menschlichen Verzehr in die Union zulassen, zur Festlegung der Bescheinigungsanforderungen, zur Änderung der Verordnung (EG) Nr.
+2074/2005 und zur Aufhebung der Entscheidung 2003/812/EG,
+ABl. L 126 vom 14.5.2016, S. 13; zuletzt geändert durch Durchführungsverordnung (EU) 2017/731, ABl. L 108 vom 26.4.2017, S. 7.
 
 83. Verordnung (EU)
 2017/185
