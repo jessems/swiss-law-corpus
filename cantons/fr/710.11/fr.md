@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/28097/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/28104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -1335,7 +1335,7 @@ routes et les ponts qui ne sont pas régis par la loi sur les routes ;
 g) l’exploitation de gravières, de décharges et de carrières ainsi que toutes
 les installations liées à ces exploitations ;
 bis
-g ) l’extraction de materiaux du domaine public des eaux soumise à notice
+g ) l’extraction de matériaux du domaine public des eaux soumise à notice
 d’impact (art. 58 RCEaux) ;
 h) les aménagements et installations destinés aux sports ou aux loisirs tels
 que places de sport, patinoires, ports, piscines publiques et plages,
@@ -1448,33 +1448,57 @@ SECTION 2
 Procédure de permis de construire (art. 137, 140, 144 et 147 à 149 LATeC)
 Art. 88
 Demande préalable (art. 137 LATeC)
-1 La demande préalable est déposée auprès de la commune. Le conseil
-communal préavise la demande et transmet le dossier au SeCA.
-2 Le SeCA requiert les préavis des services et organes intéressés. Il
-communique ces préavis, ainsi que le sien, au requérant ou à la requérante,
-à la commune et au préfet.
-3 La demande préalable est obligatoire pour les cas mentionnés à l’article
-155 LATeC.
+1 La demande préalable est déposée auprès de la commune au moyen de
+l’application pour la gestion de la procédure de permis de construire. Le
+conseil communal préavise la demande et transmet le dossier au SeCA.
+2 Toutes les pièces du dossier doivent être numérisées et remises au moyen
+de l’application pour la gestion de la procédure de permis de construire.
+3 La demande doit également être déposée sous forme papier. Des
+directives édictées par la Direction précisent le nombre de dossiers sur
+papier.
 
 32
 
 Aménagement du territoire et constructions – R
 
-Art. 89
-
 710.11
 
+4
+
+Le SeCA requiert les préavis des services et organes intéressés. Il
+communique ces préavis, ainsi que le sien, au requérant ou à la requérante,
+à la commune et au préfet.
+5 La demande préalable est obligatoire pour les cas mentionnés à l’article
+155 LATeC.
+Art. 89
 Dépôt de la demande de permis
-
 1 Le requérant ou la requérante engage la procédure par le dépôt d’une
-
-demande de permis de construire auprès de la commune.
-2 La demande doit contenir toutes les indications et tous les documents
+demande de permis de construire auprès de la commune au moyen de
+l’application pour la gestion de la procédure de permis de construire.
+2 Toutes les pièces du dossier doivent être numérisées et remises au moyen
+de l’application pour la gestion de la procédure de permis de construire.
+3 La demande doit également être déposée sous forme papier.
+4 La demande doit contenir toutes les indications et tous les documents
 nécessaires à son examen, conformément aux directives édictées par la
-Direction.
+Direction. Ces directives précisent également le nombre et le contenu des
+dossiers sur papier.
+Art. 89a
+
+Saisie des documents
+
+1 En principe, la demande, les plans et les annexes sont numérisés par le
+
+requérant ou la requérante, ou par la personne mandatée à cet effet.
+2 La commune, ou subsidiairement le SeCA, effectue la saisie complète ou
+partielle de la demande, des plans et des annexes si le requérant ou la
+requérante, ou la personne mandatée, ne dispose pas des moyens ou des
+connaissances techniques nécessaires.
 Art. 90
+
 Examen de la demande de permis
+
 1 La commune procède à l’examen de la conformité formelle et matérielle
+
 de la demande ; au besoin, elle requiert les compléments nécessaires.
 2 Si elle constate des vices d’ordre formel, elle renvoie la demande au
 requérant ou à la requérante pour correction. Elle n’entre pas en matière
@@ -1486,6 +1510,13 @@ biais d’une dérogation qui n’a pas été requise, la commune en avise par
 écrit le requérant ou la requérante ou son ou sa mandataire. La procédure
 est poursuivie lorsque, dans les trente jours dès notification de l’avis, le
 requérant ou la requérante ou son ou sa mandataire informe l’autorité
+
+33
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 communale du maintien de sa demande. Sinon, la demande est considérée
 comme retirée.
 Art. 91
@@ -1513,12 +1544,6 @@ procéder à la publication dans la Feuille officielle. Elle peut en outre
 publier l’avis par tout autre moyen de communication dont elle dispose.
 2 L’avis de mise à l’enquête ou, en cas de procédure simplifiée, la lettre
 recommandée mentionne le nom du requérant ou de la requérante, du ou de
-33
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 la propriétaire du fonds (le cas échéant, du ou de la bénéficiaire d’une
 promesse de vente), de l’architecte, de l’ingénieur-e ou de tout ou toute
 autre mandataire responsable du projet, les coordonnées cartographiques
@@ -1542,7 +1567,15 @@ a) dans la procédure ordinaire
 1 La commune préavise les demandes de permis et se détermine sur les
 éventuelles oppositions. Sauf circonstances particulières, elle transmet le
 dossier au SeCA dans un délai de vingt jours dès la clôture de l’enquête.
+
+34
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 2 Le SeCA consulte les services et organes intéressés qui formulent leur
+
 préavis dans un délai de trente jours dès réception du dossier. Si la
 complexité particulière ou la non-conformité du projet le justifie, une
 prolongation de quinze jours peut être accordée sur requête.
@@ -1553,11 +1586,8 @@ obtenues. Il transmet le dossier, avec son préavis de synthèse, au préfet
 pour décision.
 5 Pour le surplus, l’article 90 al. 1 et 2 est applicable par analogie.
 Art. 95
-
 b) dans la procédure simplifiée
-
 1
-
 Pour les objets relevant de la procédure simplifiée, le conseil communal
 recueille dans les plus brefs délais les préavis des services et organes
 nécessaires, notamment pour les objets ou sites protégés ou recensés, pour
@@ -1565,15 +1595,7 @@ des objets situés dans un périmètre archéologique, pour des objets situés
 dans des secteurs de dangers naturels, touchant aux cours d’eau et à leurs
 rives ou faisant l’objet d’une mesure de protection. Il s’assure que les
 éventuelles décisions préalables ont été obtenues.
-
-34
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 2 Les règles spéciales relatives aux boisements hors forêt sont réservées
-
 (art. 18 al. 1 let. b du règlement du 27 mai 2014 sur la protection de la
 nature et du paysage).
 Art. 96
@@ -1593,27 +1615,36 @@ aux lois et règlements ;
 b) le dossier est complet et ne présente pas une complexité particulière.
 3 La suspension d’une demande de permis est réservée.
 Art. 97
-
 Modification du projet
-
 1 Lorsqu’un projet est modifié pendant la procédure ou après la décision de
-
 l’autorité compétente, il est procédé à une nouvelle enquête selon les
 formes prévues à l’article 140 LATeC et à l’article 92.
-2 Lorsqu’il s’agit de modifications secondaires apportées durant la
+35
+
+Aménagement du territoire et constructions – R
+
+710.11
+
+2
+
+Lorsqu’il s’agit de modifications secondaires apportées durant la
 procédure, celle-ci peut suivre son cours sans nouvelle mise à l’enquête,
 dans la mesure où ces modifications ne touchent pas le droit des tiers.
 Art. 98
 
 Communication
 
-1 Le permis avec le dossier complet (plans, préavis, pièces annexes) est
+1
 
-communiqué au requérant ou à la requérante, à l’auteur-e des plans et, dans
-la procédure ordinaire, à la commune.
+Le permis avec le dossier est communiqué au requérant ou à la
+requérante, à l’auteur-e des plans et, dans la procédure ordinaire, à la
+commune.
 2 Dans la procédure simplifiée, le conseil communal communique une
 copie du permis au préfet, aux services qu’il a consultés et, pour les objets
 sis hors de la zone à bâtir, au SeCA.
+3 D’ordinaire, l’autorité adresse ses communications par transmission
+électronique. Les règles concernant la notification des décisions sont
+réservées.
 Art. 99
 
 Début anticipé des travaux (art. 144 LATeC)
@@ -1626,12 +1657,6 @@ autoriser le début anticipé des travaux, aux conditions suivantes :
 a) le requérant ou la requérante démontre qu’il ou elle subirait un
 préjudice excessif si les travaux ne pouvaient débuter de façon
 anticipée ;
-35
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 b) l’enquête publique ou restreinte est terminée ;
 c) aucune opposition n’a été déposée en relation avec les travaux faisant
 l’objet de la demande ;
@@ -1652,6 +1677,13 @@ Notion de début des travaux (art. 145 LATeC)
 1 Les travaux sont réputés avoir débuté lorsqu'il y a commencement concret
 
 et sérieux de travaux d’une certaine ampleur démontrant que le ou la
+
+36
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 propriétaire a engagé des frais importants pour leur début et leur poursuite,
 tels que notamment d’importants travaux de terrassement, d’exécution de
 fondations, de démolition d’un bâtiment en vue d’une nouvelle
@@ -1669,36 +1701,18 @@ demande de dérogation et formuler une éventuelle demande d’indemnité.
 Le délai est de trente jours dans les cas visés par l’article 3 al. 2.
 2 Si la dérogation est de la compétence du préfet, la commune se détermine
 dans son préavis sur la demande de permis.
-Art. 102
-
-b) Décision et effet du refus de la dérogation
-
+Art. 102 b) Décision et effet du refus de la dérogation
 1 Simultanément à sa décision sur le permis, l’autorité compétente rend une
-
 décision motivée sur la demande de dérogation. Elle la communique au
 requérant ou à la requérante, aux éventuels opposants et opposantes et, le
 cas échéant, à la commune, en leur indiquant la voie et le délai de recours.
-
-36
-
-Aménagement du territoire et constructions – R
-
-710.11
-
-2
-
-Lorsque la décision de refus de la dérogation est entrée en force, le
+2 Lorsque la décision de refus de la dérogation est entrée en force, le
 requérant ou la requérante qui a déjà déposé ses plans à l’enquête doit les
 modifier en conséquence. Une nouvelle mise à l’enquête n’est pas
 nécessaire si la modification ne consiste qu’à éliminer le point qui faisait
 l’objet de la demande de dérogation.
-Art. 103
-
-c) Indemnisation
-
-1
-
-La demande d’indemnité doit être formulée par écrit et contenir des
+Art. 103 c) Indemnisation
+1 La demande d’indemnité doit être formulée par écrit et contenir des
 conclusions. Elle doit être déposée ou adressée au secrétariat communal
 dans le délai prévu à l’article 101 al. 1.
 2 La demande d’indemnité est jointe par la suite au dossier de la demande
@@ -1707,7 +1721,15 @@ de permis de construire.
 compétente impartit simultanément aux voisins et voisines qui demandent
 une indemnité un délai de trente jours pour ouvrir action en indemnisation
 devant le ou la juge de l’expropriation.
+
+37
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 4 Le droit à l’indemnisation s’éteint si la demande d’indemnité n’a pas été
+
 déposée dans le délai fixé à l’article 101 al. 1 ou si l’action en
 indemnisation n’a pas été ouverte dans le délai fixé à l’alinéa 3.
 Art. 104
@@ -1716,7 +1738,6 @@ d) Renonciation
 
 1 Le ou la propriétaire peut renoncer en tout temps à la dérogation accordée.
 2 Si l’action en indemnisation a déjà été ouverte, elle devient caduque, et
-
 les frais sont mis à la charge du renonçant ou de la renonçante.
 3 Si l’action en indemnisation a fait l’objet d’un jugement, l’indemnité n’est
 due que si la construction qui l’a justifiée est réalisée. Dans le cas contraire,
@@ -1725,6 +1746,7 @@ demander au ou à la juge de statuer à nouveau sur les frais en la forme
 sommaire.
 4 Si un recours contre la décision octroyant le permis de construire est
 admis, les alinéas 2 et 3 sont applicables par analogie.
+
 CHAPITRE 9
 Exploitation des matériaux (art. 154ss LATeC)
 Art. 105
@@ -1733,14 +1755,7 @@ Dépôt de la demande de permis
 
 La demande de permis pour l’exploitation de matériaux doit être déposée
 par l’exploitant ou l’exploitante.
-
-37
-
-Aménagement du territoire et constructions – R
-
 Art. 106
-
-710.11
 
 Autorisation d’exploitation et renouvellement (art. 155 LATeC)
 
@@ -1762,7 +1777,15 @@ demande de renouvellement de l’autorisation d’exploitation.
 2 Les Directions compétentes en vertu de l’article 158 al. 1 et 2 LATeC
 exigent du nouvel exploitant ou de la nouvelle exploitante les garanties
 financières suffisantes.
-3 En coordination avec le préfet, la Direction consulte les services
+38
+
+Aménagement du territoire et constructions – R
+
+710.11
+
+3
+
+En coordination avec le préfet, la Direction consulte les services
 intéressés et la commune.
 Art. 108
 
@@ -1785,33 +1808,26 @@ d) l’indication du moment à partir duquel le remblayage peut débuter ;
 e) la nature des matériaux admissibles ;
 f) les moyens mis en place pour le contrôle des matériaux et leur
 provenance.
-38
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 2 Ce règlement est joint au dossier de la demande de permis.
 3 En cas de modification du règlement, celui-ci doit être transmis à la
 Direction pour validation.
-
 CHAPITRE 10
 Police des constructions (art. 165 et 166 LATeC)
-Art. 110
-
-Exécution des travaux
-
+Art. 110 Exécution des travaux
 1 Les travaux ne peuvent débuter avant que le permis qui les autorise n’ait
-
 été obtenu. Les articles 144 et 150 al. 3 LATeC sont réservés.
-
 2 Le maître d’ouvrage ou le ou la responsable de la conduite des travaux est
-
 tenu-e d’aviser par écrit le conseil communal ou son service technique
 compétent de l’état de l’avancement des travaux pour leur permettre
 d’effectuer les contrôles suivants :
 a) le banquetage (implantation et niveaux) ;
 b) la pose des canalisations extérieures ;
+39
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 c) le gros œuvre ;
 d) la fin des travaux ;
 e) les aménagements extérieurs.
@@ -1836,13 +1852,6 @@ Rétablissement des bornes et des points fixes
 remise du certificat de conformité, la commune doit exiger du ou de la
 propriétaire une déclaration attestant que le ou la géomètre chargé-e du
 contrôle du banquetage effectuera ces travaux.
-
-39
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 2 A l’achèvement des travaux, le ou la géomètre en informe la commune.
 
 Art. 112 Communication du certificat de conformité (art. 166 LATeC)
@@ -1858,9 +1867,18 @@ Les personnes qui ne sont pas encore inscrites dans un registre A ou B du
 REG et qui sont habilitées à déposer des dossiers d’aménagement ou des
 demandes de permis en vertu de la loi du 9 mai 1983 sur l’aménagement du
 territoire et les constructions disposent d’un délai de deux ans pour
+40
+
+Aménagement du territoire et constructions – R
+
+710.11
+
 s’inscrire au REG afin que leur qualification puisse être reconnue
 conformément aux articles 5 et 6.
-Art. 114 Modifications du droit en vigueur
+Art. 114
+
+Modifications du droit en vigueur
+
 Les règlements, arrêtés et ordonnances suivants sont modifiés selon les
 dispositions figurant dans l’annexe, qui fait partie intégrante du présent
 règlement :
@@ -1878,13 +1896,6 @@ l’utilisation des forces hydrauliques (RSF 773.11) ;
 protection contre les accidents majeurs (RSF 810.14) ;
 7. ordonnance du 2 juillet 2002 sur les études d’impact sur
 l’environnement et les procédures décisives (OEIEP) (RSF 810.15) ;
-
-40
-
-Aménagement du territoire et constructions – R
-
-710.11
-
 8. règlement du 20 janvier 1998 sur la gestion des déchets (RGD) (RSF
 810.21) ;
 9. règlement du 11 décembre 2001 sur les forêts et la protection contre les
@@ -1904,7 +1915,6 @@ Le présent règlement entre en vigueur le 1er janvier 2010.
 Approbation
 L’article 44 al. 3 de ce règlement a été approuvé par le Département fédéral
 de justice et police le 3.2.2010.
-
 41
 
 Aménagement du territoire et constructions – R
