@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "740c"
 title: "Verordnung über die Einteilung der Kaminfegerkreise"
 lang: "de"
-version: "2013-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/740c/versions/2432/show_as_json"
+version: "2017-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/740c/versions/2929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11343"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Einteilung der Kaminfegerkreise
 
-vom 28.09.1993 (Stand 01.07.2013)
+vom 28.09.1993 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -38,15 +38,15 @@ beschliesst:
 - l. Kreis 11: Gemeinden Buchrain, Dierikon, Ebikon, Gisikon, Honau, Inwil, Meierskappel und Root
 - m. Kreis 12: Gemeinden Aesch, Altwis, Ballwil, Ermensee, Eschenbach, Hitzkirch, Hochdorf, Hohenrain, Römerswil und Schongau
 - n. \* Kreis 13: Gemeinden Beromünster, Büron, Eich, Rickenbach und Schlierbach
-- o. Kreis 14: Gemeinden Geuensee, Nottwil, Oberkirch, Schenkon und Sursee
+- o. \* Kreis 14: Gemeinden Geuensee, Mauensee, Nottwil, Oberkirch, Schenkon und Sursee
 - p. Kreis 15: Gemeinden Hildisrieden, Neuenkirch, Rain, Rothenburg und Sempach
 - q. Kreis 16: Gemeinden Buttisholz, Ruswil und Wolhusen
 - r. Kreis 17: aufgehoben
-- s. Kreis 18: Gemeinden Hergiswil, Menznau und Willisau
-- t. \* Kreis 19: Gemeinden Alberswil, Ettiswil, Fischbach, Gettnau, Grossdietwil (ohne Enklaven), Luthern, Ufhusen und Zell
-- u. Kreis 20: Gemeinden Egolzwil, Grosswangen, Mauensee, Nebikon, Schötz und Wauwil
-- v. Kreis 21: Gemeinden Knutwil, Reiden (ohne Gemeindeteil Richenthal), Triengen und Wikon
-- w. Kreis 22: Gemeinden Altbüron, Altishofen, Dagmersellen, Ebersecken, Pfaffnau, Reiden (Gemeindeteil Richenthal) und Roggliswil sowie die beiden Enklaven der Gemeinde Grossdietwil
+- s. \* Kreis 18: Gemeinden Grosswangen, Hergiswil, Menznau und Willisau
+- t. \* Kreis 19: Gemeinden Alberswil, Altbüron, Altishofen, Ebersecken, Ettiswil, Fischbach, Gettnau, Grossdietwil, Luthern, Ufhusen und Zell
+- u. \* Kreis 20: Gemeinden Egolzwil, Knutwil, Nebikon, Schötz, Triengen und Wauwil
+- v. \* …
+- w. \* Kreis 22: Gemeinden Dagmersellen, Pfaffnau, Reiden, Roggliswil und Wikon
 - x. Kreis 23: Gemeinden Doppleschwand, Entlebuch, Hasle, Romoos und Werthenstein (ausgenommen Postkreis Schachen)
 - y. \* Kreis 24: Gemeinden Escholzmatt-Marbach, Flühli und Schüpfheim
 - z. Kreis 25: aufgehoben
@@ -68,7 +68,13 @@ G 1993 368
 | Erlass | 28.09.1993 | 01.10.1993 | Erstfassung | G 1993 368 |
 | § 1 | 08.05.2012 | 01.07.2013 | geändert | G 2012 113 |
 | § 1 Abs. 1, n. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 1 Abs. 1, o. | 28.06.2016 | 01.07.2017 | geändert | G 2016 122 |
+| § 1 Abs. 1, s. | 28.06.2016 | 01.07.2017 | geändert | G 2016 122 |
 | § 1 Abs. 1, t. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 1 Abs. 1, t. | 28.06.2016 | 01.07.2017 | geändert | G 2016 122 |
+| § 1 Abs. 1, u. | 28.06.2016 | 01.07.2017 | geändert | G 2016 122 |
+| § 1 Abs. 1, v. | 28.06.2016 | 01.07.2017 | aufgehoben | G 2016 122 |
+| § 1 Abs. 1, w. | 28.06.2016 | 01.07.2017 | geändert | G 2016 122 |
 | § 1 Abs. 1, y. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -80,6 +86,12 @@ G 1993 368
 | 04.12.2012 | 01.01.2013 | § 1 Abs. 1, n. | geändert | G 2012 349 |
 | 04.12.2012 | 01.01.2013 | § 1 Abs. 1, t. | geändert | G 2012 349 |
 | 04.12.2012 | 01.01.2013 | § 1 Abs. 1, y. | geändert | G 2012 349 |
+| 28.06.2016 | 01.07.2017 | § 1 Abs. 1, o. | geändert | G 2016 122 |
+| 28.06.2016 | 01.07.2017 | § 1 Abs. 1, s. | geändert | G 2016 122 |
+| 28.06.2016 | 01.07.2017 | § 1 Abs. 1, t. | geändert | G 2016 122 |
+| 28.06.2016 | 01.07.2017 | § 1 Abs. 1, u. | geändert | G 2016 122 |
+| 28.06.2016 | 01.07.2017 | § 1 Abs. 1, v. | aufgehoben | G 2016 122 |
+| 28.06.2016 | 01.07.2017 | § 1 Abs. 1, w. | geändert | G 2016 122 |
 
 [^1]: SRL Nr. 740
 [^2]: Der Beschluss wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
