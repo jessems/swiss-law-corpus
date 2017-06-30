@@ -5,731 +5,446 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/393"
 title: "Ordonnance du 21 mai 2008 sur les noms géographiques (ONGéo)"
 short: "ONGéo"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-393-20080701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20170701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-393-20170701-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur les noms géographiques
-
 510.625
+
+Ordonnance<br>sur les noms géographiques
 
 (ONGéo)
-du 21 mai 2008 (Etat le 1er juillet 2008)
+
+du 21 mai 2008 (Etat le 1<sup>er</sup> juillet 2017)
 
 Le Conseil fédéral suisse,
-vu l’art. 20 de la loi du 23 juin 2006 sur l’harmonisation de registres1,
-vu les art. 5, al. 2 et 3, 7, 22, al. 3, et 29, al. 3, de la loi du 5 octobre 2007 sur
-la géoinformation2,
-vu l’art. 6, al. 2, de la loi du 4 octobre 1985 sur les transports publics3,
+
+vu l’art. 20 de la loi du 23 juin 2006 sur l’harmonisation de registres[^1],
+
+vu les art. 5, al. 2 et 3, 7, 22, al. 3, et 29, al. 3, de la loi du 5 octobre 2007 sur la géoinformation[^2],
+
+vu l’art. 6, al. 2, de la loi du 4 octobre 1985 sur les transports publics[^3],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
-
-Art. 1
-
-But
+###### Art. 1 But
 
 Les noms géographiques doivent être utilisés uniformément dans les relations officielles, ainsi que dans tous les supports d’information officiels.
-Art. 2
 
-Objet
+###### Art. 2 Objet
 
-La présente ordonnance fixe la compétence, la procédure et la prise en charge des
-frais en matière de relevé, de détermination, de mise à jour et de gestion des noms
-géographiques.
-Art. 3
+La présente ordonnance fixe la compétence, la procédure et la prise en charge des frais en matière de relevé, de détermination, de mise à jour et de gestion des noms géographiques.
 
-Définitions
+###### Art. 3 Définitions
 
 Dans la présente ordonnance, on entend par:
-a.
 
-noms géographiques: noms des communes, des localités, des rues, des stations et des objets topographiques;
+- a.[^4] *noms géographiques:* noms des communes, des localités, des rues, des bâtiments, des stations et des objets topographiques;
+- b. *noms géographiques de la mensuration officielle:*noms des objets topographiques utilisés dans les couches d’information de la nomenclature (noms locaux, noms de lieux et lieux-dits), de la couverture du sol et des objets divers;
+- c. *noms géographiques de la mensuration nationale:*noms des objets topographiques, conformément au modèle topographique du paysage de la mensuration nationale;
+- d. *communes:* entités politiques les plus petites assumant les tâches dévolues à la commune politique par la législation cantonale et définies sans équivoque par un territoire et un nom;
+- e. *localités:* zones urbanisées, habitées et géographiquement délimitables, pourvues d’un nom et d’un code postal qui leur sont propres;
+- f. *rues:* rues, routes, chemins, ruelles, places et lieux dénommés servant de désignations de rues pour des adresses;
+- g. *stations:* gares, stations, y compris les stations amont, aval et intermédiaires, de même que les arrêts de toutes les courses régulières servant au transport des voyageurs visées à l’art. 1, al. 2, de l’ordonnance du 25 novembre 1998 sur les horaires[^5];
+- h. *objets topographiques:* cours d’eau et plans d’eau (par ex.: fleuves et rivières, ruisseaux, lacs, étangs, cascades, sources), glaciers, agglomérations (par ex.: villes, villages, quartiers, hameaux, fermes isolées), terrain (par ex.: montagnes et collines), paysages (par ex.: sites, vallées, alpages, champs, forêts), objets culturels (par ex.: châteaux forts, châteaux, couvents et monastères, églises, chapelles), constructions publiques (par ex.: écoles, hôpitaux, cabanes de montagne) et objets particuliers des voies de communication (par ex.: ponts, cols, tunnels, aérodromes).
 
-b.
+###### Art. 4 Principes
 
-noms géographiques de la mensuration officielle: noms des objets topographiques utilisés dans les couches d’information de la nomenclature (noms
-locaux, noms de lieux et lieux-dits), de la couverture du sol et des objets
-divers;
+<sup>1</sup> Les noms géographiques sont faciles à lire et à écrire et bénéficient d’une large acceptation.
 
-c.
+<sup>2</sup> Ils sont libellés sur le modèle de la langue écrite de la région linguistique concernée, pour autant que ce soit possible et judicieux.
 
-noms géographiques de la mensuration nationale: noms des objets topographiques, conformément au modèle topographique du paysage de la mensuration nationale;
+<sup>3</sup> Les noms géographiques et leur orthographe ne peuvent être modifiés que si l’intérêt public l’exige.
 
-RO 2008 2861
-1
-RS 431.02
-2
-RS 510.62
-3
-RS 742.40
+###### Art. 5 Directives toponymiques générales
 
-1
+L’Office fédéral de topographie édicte et publie des directives toponymiques générales, rédigées sur la base des recommandations émises par le Groupe d’experts des Nations Unies pour les noms géographiques.
 
-510.625
+###### Art. 6 Règles d’exécution
 
-Organisation et administration
+<sup>1</sup> L’Office fédéral de topographie édicte les règles applicables aux noms géographiques de la mensuration nationale et de la mensuration officielle. Elles comprennent en particulier les règles propres aux régions linguistiques du pays.
 
-d.
+<sup>2</sup>
 
-communes: entités politiques les plus petites assumant les tâches dévolues à
-la commune politique par la législation cantonale et définies sans équivoque
-par un territoire et un nom;
+Il édicte des recommandations portant sur l’orthographe:
 
-e.
+- a. des noms de communes;
+- b. des noms de localités;
+- c. des noms de rues et sur l’adressage des bâtiments.
 
-localités: zones urbanisées, habitées et géographiquement délimitables,
-pourvues d’un nom et d’un code postal qui leur sont propres;
+<sup>3</sup> L’Office fédéral des transports édicte des directives portant sur l’orthographe des noms de stations.
 
-f.
+# Section 2 Noms géographiques de la mensuration nationale
 
-rues: rues, routes, chemins, ruelles, places et lieux dénommés servant de
-désignations de rues pour des adresses;
+###### Art. 7
 
-g.
+<sup>1</sup>
 
-stations: gares, stations, y compris les stations amont, aval et intermédiaires,
-de même que les arrêts de toutes les courses régulières servant au transport
-des voyageurs visées à l’art. 1, al. 2, de l’ordonnance du 25 novembre 1998
-sur les horaires4;
+L’Office fédéral de topographie accomplit les tâches suivantes dans le domaine de la mensuration nationale:
 
-h.
+- a. relevé, détermination, mise à jour et gestion des noms d’objets topographiques relevant exclusivement des cartes nationales;
+- b. sélection pertinente de noms géographiques de la mensuration officielle pour la mensuration nationale topographique et cartographique;
+- c. gestion des noms géographiques de la mensuration nationale (modèle topographique du paysage).
 
-objets topographiques: cours d’eau et plans d’eau (par ex.: fleuves et rivières, ruisseaux, lacs, étangs, cascades, sources), glaciers, agglomérations (par
-ex.: villes, villages, quartiers, hameaux, fermes isolées), terrain (par ex.:
-montagnes et collines), paysages (par ex.: sites, vallées, alpages, champs,
-forêts), objets culturels (par ex.: châteaux forts, châteaux, couvents et
-monastères, églises, chapelles), constructions publiques (par ex.: écoles,
-hôpitaux, cabanes de montagne) et objets particuliers des voies de communication (par ex.: ponts, cols, tunnels, aérodromes).
+<sup>2</sup> Il rend accessible au public les travaux de recherche menés en toponymie et les publications consacrées à ce sujet, ainsi que d’autres informations de fond dans le domaine des noms géographiques.
 
-Art. 4
+# Section 3 Noms géographiques de la mensuration officielle
 
-Principes
+###### Art. 8 Compétence
 
-1 Les noms géographiques sont faciles à lire et à écrire et bénéficient d’une large
+<sup>1</sup> Les noms géographiques sont relevés, mis à jour et gérés par le service chargé de la mensuration officielle.
 
-acceptation.
-2 Ils sont libellés sur le modèle de la langue écrite de la région linguistique concer-
+<sup>2</sup> Les cantons désignent dans leur législation le service compétent pour déterminer les noms géographiques de la mensuration officielle.
 
-née, pour autant que ce soit possible et judicieux.
-3 Les
+###### Art. 9 Commission cantonale de nomenclature
 
-noms géographiques et leur orthographe ne peuvent être modifiés que si
-l’intérêt public l’exige.
-Art. 5
+<sup>1</sup> Le canton instaure une commission de nomenclature.
 
-Directives toponymiques générales
+<sup>2</sup> La commission de nomenclature constitue l’organe spécialisé du canton pour les noms géographiques de la mensuration officielle.
 
-L’Office fédéral de topographie édicte et publie des directives toponymiques générales, rédigées sur la base des recommandations émises par le Groupe d’experts des
-Nations Unies pour les noms géographiques.
-Art. 6
+<sup>3</sup> Elle vérifie la conformité linguistique de ces noms lors de leur relevé et de leur mise à jour, s’assure du respect des règles d’exécution visées à l’art. 6 et transmet ses conclusions et ses recommandations au service compétent pour la détermination des noms.
 
-Règles d’exécution
+<sup>4</sup> Si le service compétent n’entend pas suivre les recommandations de la commission de nomenclature, il demande l’avis de la Direction fédérale des mensurations cadastrales.
 
-1 L’Office fédéral de topographie édicte les règles applicables aux noms géographi-
+# Section 4 Communes
 
-ques de la mensuration nationale et de la mensuration officielle. Elles comprennent
-en particulier les règles propres aux régions linguistiques du pays.
+###### Art. 10 Principes
 
-4
+<sup>1</sup> Le nom d’une commune doit être univoque sur l’intégralité du territoire suisse et ne doit pas prêter à confusion avec le nom d’une autre commune.
 
-2
+<sup>2</sup>
 
-RS 742.151.4
+Il doit être pourvu d’un complément dans les cas suivants:
 
-Noms géographiques
+- a. plusieurs communes portent le même nom;
+- b. les noms de plusieurs communes présentent bien des orthographes différentes, mais ils se prononcent de la même manière.
 
-510.625
-
-2 Il édicte des recommandations portant sur l’orthographe:
-
-a.
-
-des noms de communes;
-
-b.
-
-des noms de localités;
-
-c.
-
-des noms de rues et sur l’adressage des bâtiments.
-
-3 L’Office fédéral des transports édicte des directives portant sur l’orthographe des
-
-noms de stations.
-
-Section 2
-
-Noms géographiques de la mensuration nationale
-
-Art. 7
-1 L’Office fédéral de topographie accomplit les tâches suivantes dans le domaine de
-
-la mensuration nationale:
-a.
-
-relevé, détermination, mise à jour et gestion des noms d’objets topographiques relevant exclusivement des cartes nationales;
-
-b.
-
-sélection pertinente de noms géographiques de la mensuration officielle pour
-la mensuration nationale topographique et cartographique;
-
-c.
-
-gestion des noms géographiques de la mensuration nationale (modèle topographique du paysage).
-
-2 Il rend accessible au public les travaux de recherche menés en toponymie et les
-
-publications consacrées à ce sujet, ainsi que d’autres informations de fond dans le
-domaine des noms géographiques.
-
-Section 3
-
-Noms géographiques de la mensuration officielle
-
-Art. 8
-
-Compétence
-
-1 Les noms géographiques sont relevés, mis à jour et gérés par le service chargé de
-
-la mensuration officielle.
-2 Les cantons désignent dans leur législation le service compétent pour déterminer
-
-les noms géographiques de la mensuration officielle.
-Art. 9
-
-Commission cantonale de nomenclature
-
-1 Le canton instaure une commission de nomenclature.
-2 La commission de nomenclature constitue l’organe spécialisé du canton pour les
-
-noms géographiques de la mensuration officielle.
-3 Elle vérifie la conformité linguistique de ces noms lors de leur relevé et de leur
-
-mise à jour, s’assure du respect des règles d’exécution visées à l’art. 6 et transmet
-ses conclusions et ses recommandations au service compétent pour la détermination
-des noms.
-3
-
-510.625
-
-Organisation et administration
-
-4 Si le service compétent n’entend pas suivre les recommandations de la commission
-
-de nomenclature, il demande l’avis de la Direction fédérale des mensurations cadastrales.
-
-Section 4
-
-Communes
-
-Art. 10
-
-Principes
-
-1 Le nom d’une commune doit être univoque sur l’intégralité du territoire suisse et
-
-ne doit pas prêter à confusion avec le nom d’une autre commune.
-2 Il doit être pourvu d’un complément dans les cas suivants:
-
-a.
-
-plusieurs communes portent le même nom;
-
-b.
-
-les noms de plusieurs communes présentent bien des orthographes différentes, mais ils se prononcent de la même manière.
-
-Art. 11
-
-Compétence
+###### Art. 11 Compétence
 
 L’Office fédéral de topographie est compétent pour:
-a.
 
-l’examen préalable des noms de communes;
+- a. l’examen préalable des noms de communes;
+- b. l’approbation de la détermination et de la modification de noms de communes.
 
-b.
-
-l’approbation de la détermination et de la modification de noms de communes.
-
-Art. 12
-
-Objets de l’examen préalable et de l’approbation
+###### Art. 12 Objets de l’examen préalable et de l’approbation
 
 L’examen préalable et l’approbation visent à vérifier:
-a.
 
-le respect des principes visés à l’art. 10;
+- a. le respect des principes visés à l’art. 10;
+- b. le respect des règles d’exécution visées à l’art. 6;
+- c. l’adéquation du nom.
 
-b.
+###### Art. 13 Procédure d’examen préalable
 
-le respect des règles d’exécution visées à l’art. 6;
+<sup>1</sup>
 
-c.
+L’autorité compétente selon le droit cantonal soumet à l’Office fédéral de topographie les modifications suivantes du nom des communes:
 
-l’adéquation du nom.
+- a. modification du nom d’une commune;
+- b. nom de la commune en cas de fusion de communes;
+- c. noms des communes en cas de scission de communes.
 
-Art. 13
+<sup>2</sup> La demande peut contenir plusieurs options. Elles sont examinées séparément.
 
-Procédure d’examen préalable
+<sup>3</sup> Les pièces préliminaires sont jointes à la demande d’examen préalable. Elles contiennent toutes les indications et tous les documents nécessaires à l’appréciation prévue à l’art. 12.
 
-1 L’autorité compétente selon le droit cantonal soumet à l’Office fédéral de topogra-
+<sup>4</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^6] (concentration des procédures d’élaboration des décisions). Le délai imparti aux services fédéraux pour prendre position est de 30 jours.
 
-phie les modifications suivantes du nom des communes:
-a.
+###### Art. 14 Décision au terme de l’examen préalable
 
-modification du nom d’une commune;
+<sup>1</sup>
 
-b.
+La décision prise au terme de l’examen préalable indique:
 
-nom de la commune en cas de fusion de communes;
+- a. si les noms proposés sont recevables;
+- b. le motif du rejet si un nom n’est pas jugé recevable.
 
-c.
+<sup>2</sup> La décision est communiquée au plus tard deux mois après le dépôt de la demande.
 
-noms des communes en cas de scission de communes.
+###### Art. 15 Procédure d’approbation
 
-2 La demande peut contenir plusieurs options. Elles sont examinées séparément.
-3 Les
+<sup>1</sup>
 
-pièces préliminaires sont jointes à la demande d’examen préalable. Elles
-contiennent toutes les indications et tous les documents nécessaires à l’appréciation
-prévue à l’art. 12.
+Le service compétent selon le droit cantonal dépose la demande d’approbation auprès de l’Office fédéral de topographie:
 
-4
+- a. après examen préalable du nom: au plus tard 30 jours avant la date prévue pour l’entrée en vigueur de la modification;
+- b. sans examen préalable du nom: au plus tard deux mois avant la date prévue pour l’entrée en vigueur de la modification.
 
-Noms géographiques
+<sup>2</sup> Les pièces préliminaires sont jointes à la demande. Elles contiennent toutes les indications et tous les documents nécessaires à l’appréciation visée à l’art. 12.
 
-510.625
+<sup>3</sup> Le service qui dépose la demande a qualité de partie dans la procédure.
 
-4 La procédure se déroule conformément aux art. 62a à 62c de la loi du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration5 (concentration des
-procédures d’élaboration des décisions). Le délai imparti aux services fédéraux pour
-prendre position est de 30 jours.
+<sup>4</sup> Si le nom de la commune est conforme à la décision arrêtée au terme de l’examen préalable, l’Office fédéral de topographie donne son approbation d’emblée. Dans tout autre cas, il mène une procédure d’approbation complète.
 
-Art. 14
+<sup>5</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^7] (concentration des procédures d’élaboration des décisions).
 
-Décision au terme de l’examen préalable
+###### Art. 16 Décision d’approbation
 
-1 La décision prise au terme de l’examen préalable indique:
+<sup>1</sup> La décision d’approbation est notifiée aux parties et publiée dans la Feuille fédérale.
 
-a.
+<sup>2</sup> Elle est communiquée aux services gérant un répertoire officiel dès son entrée en vigueur.
 
-si les noms proposés sont recevables;
+###### Art. 17 Recours
 
-b.
+<sup>1</sup> La décision d’approbation peut faire l’objet d’un recours auprès du Conseil fédéral. Ce dernier statue définitivement.
 
-le motif du rejet si un nom n’est pas jugé recevable.
+<sup>2</sup> Les offices fédéraux participant à la procédure d’approbation sont entendus dans le cadre de la procédure de recours.
 
-2 La décision est communiquée au plus tard deux mois après le dépôt de la demande.
-
-Art. 15
-
-Procédure d’approbation
-
-1 Le service compétent selon le droit cantonal dépose la demande d’approbation
-
-auprès de l’Office fédéral de topographie:
-a.
-
-après examen préalable du nom: au plus tard 30 jours avant la date prévue
-pour l’entrée en vigueur de la modification;
-
-b.
-
-sans examen préalable du nom: au plus tard deux mois avant la date prévue
-pour l’entrée en vigueur de la modification.
-
-2 Les pièces préliminaires sont jointes à la demande. Elles contiennent toutes les
-
-indications et tous les documents nécessaires à l’appréciation visée à l’art. 12.
-3 Le service qui dépose la demande a qualité de partie dans la procédure.
-4 Si le nom de la commune est conforme à la décision arrêtée au terme de l’examen
-
-préalable, l’Office fédéral de topographie donne son approbation d’emblée. Dans
-tout autre cas, il mène une procédure d’approbation complète.
-5 La procédure se déroule conformément aux art. 62a à 62c de la loi du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration6 (concentration des
-procédures d’élaboration des décisions).
-
-Art. 16
-
-Décision d’approbation
-
-1 La décision d’approbation est notifiée aux parties et publiée dans la Feuille fédé-
-
-rale.
-2 Elle est communiquée aux services gérant un répertoire officiel dès son entrée en
-
-vigueur.
-
-5
-6
-
-RS 172.010
-RS 172.010
-
-5
-
-510.625
-Art. 17
-
-Organisation et administration
-
-Recours
-
-1 La décision d’approbation peut faire l’objet d’un recours auprès du Conseil fédéral.
-
-Ce dernier statue définitivement.
-2 Les offices fédéraux participant à la procédure d’approbation sont entendus dans le
-
-cadre de la procédure de recours.
-Art. 18
-
-Obligation d’information
+###### Art. 18 Obligation d’information
 
 Le service cantonal compétent informe l’Office fédéral de topographie des modifications suivantes, au plus tard 30 jours avant la date de leur entrée en vigueur:
-a.
 
-modifications territoriales entre communes;
+- a. modifications territoriales entre communes;
+- b. suppression d’un nom de commune en cas de fusion ou de scission de communes;
+- c. modifications de noms de districts ou d’entités administratives comparables du canton;
+- d. modifications de l’appartenance de communes à un district ou à une entité administrative comparable du canton.
 
-b.
+###### Art. 19 Répertoire officiel des communes
 
-suppression d’un nom de commune en cas de fusion ou de scission de communes;
+<sup>1</sup>
 
-c.
+L’Office fédéral de la statistique:
 
-modifications de noms de districts ou d’entités administratives comparables
-du canton;
+- a. attribue un numéro obligatoire à chaque commune;
+- b. établit, gère et publie le répertoire officiel des communes de Suisse.
 
-d.
+<sup>2</sup> Le répertoire officiel des communes est subdivisé par canton et par district ou toute autre entité administrative comparable du canton.
 
-modifications de l’appartenance de communes à un district ou à une entité
-administrative comparable du canton.
+<sup>3</sup> Les noms et les numéros des communes du répertoire officiel ont force obligatoire pour les autorités.
 
-Art. 19
+# Section 5 Localités
 
-Répertoire officiel des communes
+###### Art. 20 Principes
 
-1 L’Office fédéral de la statistique:
+<sup>1</sup> Les zones urbanisées d’un seul tenant, géographiquement délimitables et d’importance nationale, pouvant également comporter des agglomérations secondaires, doivent être pourvues d’un nom de localité et d’un code postal univoques.
 
-a.
+<sup>2</sup> Toute localité se voit attribuer un code postal univoque, voire plusieurs codes postaux univoques dans certains cas fondés.
 
-attribue un numéro obligatoire à chaque commune;
+<sup>3</sup> L’orthographe des noms de localités et la délimitation géographique des localités (périmètre) de la mensuration officielle ont force obligatoire pour les autorités.
 
-b.
+###### Art. 21 Compétences
 
-établit, gère et publie le répertoire officiel des communes de Suisse.
+<sup>1</sup> Le service compétent selon le droit cantonal définit la localité après avoir entendu les communes concernées et La Poste Suisse (Poste), puis en fixe la délimitation, le nom et son orthographe.
 
-2 Le répertoire officiel des communes est subdivisé par canton et par district ou toute
+<sup>2</sup> Le service chargé de la mensuration officielle coordonne les modifications du périmètre avec les communes concernées et la Poste. Le service compétent selon le droit cantonal fixe ces modifications territoriales et les communique à l’Office fédéral de topographie.
 
-autre entité administrative comparable du canton.
-3 Les noms et les numéros des communes du répertoire officiel ont force obligatoire
+<sup>3</sup> La Poste fixe le code postal après avoir entendu le canton et les communes, puis le communique à l’Office fédéral de topographie.
 
-pour les autorités.
+###### Art. 22 Procédure
 
-Section 5
+Les prescriptions relatives à l’examen préalable et à l’approbation de noms de communes régissent également la détermination ou la modification du nom d’une localité.
 
-Localités
+###### Art. 23 Frais
 
-Art. 20
+<sup>1</sup> Les frais occasionnés par la détermination ou la modification d’un nom de localité sont à la charge du requérant.
 
-Principes
+<sup>2</sup> Aucun frais n’est facturé si la détermination ou la modification est la conséquence du développement de l’agglomération ou de contraintes organisationnelles dans le cadre du service universel au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste[^8].
 
-1 Les zones urbanisées d’un seul tenant, géographiquement délimitables et d’impor-
+<sup>3</sup> L’Office fédéral de topographie établit un devis consolidé dans le cadre de l’examen préalable, en collaboration avec les services de la Confédération concernés et la Poste, et le communique avec la décision prise au terme de l’examen préalable.
 
-tance nationale, pouvant également comporter des agglomérations secondaires,
-doivent être pourvues d’un nom de localité et d’un code postal univoques.
-2 Toute localité se voit attribuer un code postal univoque, voire plusieurs codes
+<sup>4</sup> Il fixe les frais dans la décision d’approbation.
 
-postaux univoques dans certains cas fondés.
-3 L’orthographe des noms de localités et la délimitation géographique des localités
+###### Art. 24 Répertoire officiel
 
-(périmètre) de la mensuration officielle ont force obligatoire pour les autorités.
+L’Office fédéral de topographie établit, gère et publie le répertoire officiel des localités avec le code postal et le périmètre associés à chacune d’elles.
 
-6
+# Section 6 Rues
 
-Noms géographiques
+###### Art. 25[^9] Principes
 
-Art. 21
+<sup>1</sup> Toutes les rues des localités et autres agglomérations habitées sont pourvues d’un nom.
 
-510.625
+<sup>2</sup> Des lieux dénommés peuvent être utilisés en l’absence de rues, de chemins ou de places susceptibles de porter un nom.
 
-Compétences
+<sup>3</sup> L’orthographe des noms de rues reprenant des éléments des noms géographiques de la mensuration officielle est harmonisée au niveau régional.
 
-1 Le service compétent selon le droit cantonal définit la localité après avoir entendu
+###### Art. 26 Compétence
 
-les communes concernées et La Poste Suisse (Poste), puis en fixe la délimitation, le
-nom et son orthographe.
-2 Le service chargé de la mensuration officielle coordonne les modifications du
+<sup>1</sup> Les cantons garantissent la dénomination complète des rues.
 
-périmètre avec les communes concernées et la Poste. Le service compétent selon le
-droit cantonal fixe ces modifications territoriales et les communique à l’Office
-fédéral de topographie.
-3 La Poste fixe le code postal après avoir entendu le canton et les communes, puis le
+<sup>2</sup> Ils règlent la compétence et la procédure en matière de détermination et d’harmonisation de noms de rues.
 
-communique à l’Office fédéral de topographie.
-Art. 22
+<sup>3</sup> Les noms de rues fixés sont communiqués au service cantonal du cadastre et à l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste[^10].
 
-Procédure
+###### Art. 26a[^11] Répertoire officiel
 
-Les prescriptions relatives à l’examen préalable et à l’approbation de noms de
-communes régissent également la détermination ou la modification du nom d’une
-localité.
-Art. 23
+<sup>1</sup> L’Office fédéral de topographie tient le répertoire officiel des rues.
 
-Frais
+<sup>2</sup>
 
-1 Les frais occasionnés par la détermination ou la modification d’un nom de localité
+Ce répertoire comprend les données suivantes pour toutes les rues au sens de l’art. 3, let. f:
 
-sont à la charge du requérant.
-2 Aucun frais n’est facturé si la détermination ou la modification est la conséquence
+- a. un identificateur univoque (ESID);
+- b. un nom de rue univoque par localité, éventuellement en plusieurs langues dans les régions multilingues;
+- c. le nom de la localité associée et son code postal issus du répertoire officiel des localités (art. 24);
+- d. le nom de la commune associée et son numéro issus du répertoire officiel des communes (art. 19);
+- e. la position géographique de la rue;
+- f. l’état de réalisation de la rue;
+- g. le statut de l’objet «rue».
 
-du développement de l’agglomération ou de contraintes organisationnelles dans le
-cadre du service universel au sens des art. 2 à 4 de la loi fédérale du 30 avril 1997
-sur la poste7.
-3 L’Office
+<sup>3</sup> L’Office fédéral de la statistique communique à l’Office fédéral de topographie les données indiquées à l’al. 2 et, périodiquement, tous les changements.
 
-fédéral de topographie établit un devis consolidé dans le cadre de
-l’examen préalable, en collaboration avec les services de la Confédération concernés
-et la Poste, et le communique avec la décision prise au terme de l’examen préalable.
+<sup>4</sup> Le répertoire officiel des rues a force obligatoire pour les autorités, à l’exception des données selon l’al. 2, let. e.
 
-4 Il fixe les frais dans la décision d’approbation.
+# Section 6a[^12] Adresses de bâtiments
 
-Art. 24
+###### Art. 26b Principes
 
-Répertoire officiel
+<sup>1</sup>
 
-L’Office fédéral de topographie établit, gère et publie le répertoire officiel des
-localités avec le code postal et le périmètre associés à chacune d’elles.
+L’adresse d’un bâtiment est définie par les données suivantes:
 
-Section 6
+- a. un identificateur univoque (EGAID);
+- b. l’identificateur du bâtiment (EGID) et les identificateurs des entrées (EDID) conformément au Registre fédéral des bâtiments et des logements (RegBL);
+- c. le numéro associé (numéro de police) conformément au droit cantonal;
+- d. le nom du bâtiment, pour autant qu’il porte un nom particulier, de notoriété publique;
+- e. le nom de la rue qui lui est associé conformément au répertoire officiel (art. 26*a*);
+- f. le nom de la localité associée et son code postal issus du répertoire officiel des localités (art. 24);
+- g. le nom de la commune associée et son numéro issus du répertoire officiel des communes (art. 19);
+- h. la position géographique (point de référence);
+- i. le statut de l’objet «adresse de bâtiment».
 
-Rues
+<sup>2</sup>
 
-Art. 25
+Chacun des bâtiments suivants au sens du RegBL se voit attribuer une ou plusieurs adresses:
 
-Principes
+- a. les bâtiments existants;
+- b. les bâtiments approuvés conformément au droit cantonal de la construction et de l’aménagement du territoire, à compter de la date d’entrée en vigueur de l’autorisation et jusqu’à son extinction éventuelle si elle reste inutilisée.
 
-1 Toutes les rues des localités et autres agglomérations habitées sont pourvues d’un
+<sup>3</sup> Des adresses de bâtiments peuvent en outre être attribuées à des objets de la mensuration officielle si le modèle de données le prévoit.
 
-nom.
+<sup>4</sup> Chaque adresse de bâtiment est unique à l’intérieur d’une localité.
 
-7
+###### Art. 26c Répertoire officiel
 
-RS 783.0
+<sup>1</sup> L’Office fédéral de topographie tient le répertoire officiel des adresses de bâtiments.
 
-7
+<sup>2</sup> L’Office fédéral de la statistique communique à l’Office fédéral de topographie les données provenant du RegBL (art. 26*b*) et du répertoire officiel des communes (art. 19) et, périodiquement, tous les changements.
 
-510.625
+<sup>3</sup> Les adresses de bâtiments ont force obligatoire pour les autorités.
 
-Organisation et administration
+# Section 7 Stations
 
-2 L’orthographe des noms de rues reprenant des éléments des noms géographiques
+###### Art. 27 Principes
 
-de la mensuration officielle est harmonisée au niveau régional.
-3 L’orthographe des noms de rues de la mensuration officielle a force obligatoire
+<sup>1</sup> Les noms de stations doivent être univoques sur l’intégralité du territoire suisse.
 
-pour les autorités.
-Art. 26
+<sup>2</sup> La station se voit attribuer le nom de la localité qu’elle dessert.
 
-Compétence
+3 Si une station dessert plusieurs localités ou n’en dessert aucune, le nom le plus pertinent pour le ou les réseaux de transport considérés lui est associé. En règle générale, elle ne porte qu’un seul nom.
 
-1 Les cantons garantissent la dénomination complète des rues.
-2 Ils règlent la compétence et la procédure en matière de détermination et d’harmo-
+<sup>4</sup> Si plusieurs stations desservent une même localité, elles sont distinguées les unes des autres par des compléments au nom de la localité. Le complément ne doit pas reprendre le nom d’une entreprise, sauf si ce dernier est identique à un nom géographique.
 
-nisation de noms de rues.
-3 Les noms de rues fixés sont communiqués au service cantonal du cadastre et à
+<sup>5</sup> Dans la mesure du possible, l’orthographe doit coïncider avec celle des autres noms géographiques.
 
-l’Office fédéral de la statistique, ainsi qu’aux fournisseurs de services universels au
-sens des art. 2 à 4 de la loi fédérale du 30 avril 1997 sur la poste8.
+###### Art. 28 Compétence
 
-Section 7
+<sup>1</sup> L’Office fédéral des transports fixe sur demande les noms des stations.
 
-Stations
+<sup>2</sup>
 
-Art. 27
+Peuvent déposer une demande:
 
-Principes
+- a. les entreprises de transport concessionnaires;
+- b. la commune sur le territoire de laquelle se trouve la station;
+- c. le canton sur le territoire duquel se trouve la station.
 
-1 Les noms de stations doivent être univoques sur l’intégralité du territoire suisse.
-2 La station se voit attribuer le nom de la localité qu’elle dessert.
-
-3 Si une station dessert plusieurs localités ou n’en dessert aucune, le nom le plus
-pertinent pour le ou les réseaux de transport considérés lui est associé. En règle
-générale, elle ne porte qu’un seul nom.
-4 Si plusieurs stations desservent une même localité, elles sont distinguées les unes
-des autres par des compléments au nom de la localité. Le complément ne doit pas
-reprendre le nom d’une entreprise, sauf si ce dernier est identique à un nom géographique.
-5 Dans la mesure du possible, l’orthographe doit coïncider avec celle des autres
-
-noms géographiques.
-Art. 28
-
-Compétence
-
-1 L’Office fédéral des transports fixe sur demande les noms des stations.
-2 Peuvent déposer une demande:
-
-8
-
-8
-
-a.
-
-les entreprises de transport concessionnaires;
-
-b.
-
-la commune sur le territoire de laquelle se trouve la station;
-
-c.
-
-le canton sur le territoire duquel se trouve la station.
-
-RS 783.0
-
-Noms géographiques
-
-Art. 29
-
-510.625
-
-Objet de la détermination
+###### Art. 29 Objet de la détermination
 
 La détermination vise à vérifier:
-a.
 
-le respect des principes visés à l’art. 27;
+- a. le respect des principes visés à l’art. 27;
+- b. le respect des directives de l’Office fédéral des transports visées à l’art. 6, al. 3.
 
-b.
+###### Art. 30 Procédure de détermination
 
-le respect des directives de l’Office fédéral des transports visées à l’art. 6,
-al. 3.
+<sup>1</sup> Les pièces préliminaires sont jointes à la demande de détermination ou de modification d’un nom de station. Elles contiennent toutes les indications et tous les documents nécessaires à l’appréciation visée à l’art. 29.
 
-Art. 30
+<sup>2</sup> La procédure se déroule conformément aux art. 62*a* à 62*c* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^13] (concentration des procédures d’élaboration des décisions).
 
-Procédure de détermination
-
-1 Les pièces préliminaires sont jointes à la demande de détermination ou de modifi-
-
-cation d’un nom de station. Elles contiennent toutes les indications et tous les documents nécessaires à l’appréciation visée à l’art. 29.
-2 La procédure se déroule conformément aux art. 62a à 62c de la loi du 21 mars
-1997 sur l’organisation du gouvernement et de l’administration9 (concentration des
-procédures d’élaboration des décisions).
-
-Art. 31
-
-Décision de détermination
+###### Art. 31 Décision de détermination
 
 La décision de détermination est notifiée aux parties concernées, à savoir les entreprises de transport concessionnaires, la commune et le canton.
-Art. 32
 
-Recours
+###### Art. 32 Recours
 
-1 La décision de détermination peut faire l’objet d’un recours auprès du Conseil
+<sup>1</sup> La décision de détermination peut faire l’objet d’un recours auprès du Conseil fédéral. Ce dernier statue définitivement.
 
-fédéral. Ce dernier statue définitivement.
-2 Les offices fédéraux participant à la procédure de détermination sont entendus dans
+<sup>2</sup> Les offices fédéraux participant à la procédure de détermination sont entendus dans le cadre de la procédure de recours.
 
-le cadre de la procédure de recours.
-Art. 33
+###### Art. 33 Frais
 
-Frais
+<sup>1</sup> Les frais occasionnés par la détermination ou la modification d’un nom de station sont à la charge du requérant.
 
-1 Les frais occasionnés par la détermination ou la modification d’un nom de station
+<sup>2</sup>
 
-sont à la charge du requérant.
-2 Aucun frais n’est facturé si la détermination ou la modification est la conséquence:
+Aucun frais n’est facturé si la détermination ou la modification est la conséquence:
 
-a.
+- a. du développement de l’agglomération;
+- b. de la modification du réseau de lignes;
+- c. des contraintes organisationnelles des entreprises de transport.
 
-du développement de l’agglomération;
+<sup>3</sup> L’Office fédéral des transports établit un devis consolidé à la demande du requérant, en collaboration avec les services de la Confédération concernés et les entreprises de transport.
 
-b.
+<sup>4</sup> Il fixe les frais dans la décision.
 
-de la modification du réseau de lignes;
+###### Art. 34[^14] Répertoire
 
-c.
+Le répertoire des noms de stations est publié dans le cadre de la parution officielle des horaires au sens des art. 9 et 10 de l’ordonnance du 4 novembre 2009 sur les horaires[^15].
 
-des contraintes organisationnelles des entreprises de transport.
+# Section 8 Coordination et participation
 
-3 L’Office fédéral des transports établit un devis consolidé à la demande du requé-
-
-rant, en collaboration avec les services de la Confédération concernés et les entreprises de transport.
-4 Il fixe les frais dans la décision.
-
-9
-
-RS 172.010
-
-9
-
-510.625
-Art. 34
-
-Organisation et administration
-
-Répertoire
-
-Le répertoire des noms de stations est publié dans le cadre de la publication
-officielle des horaires au sens de l’art. 10, al. 1, de l’ordonnance du 25 novembre
-1998 sur les horaires10.
-
-Section 8
-
-Coordination et participation
-
-Art. 35
-
-Coordination internationale
+###### Art. 35 Coordination internationale
 
 L’Office fédéral de topographie est compétent en matière de coordination internationale dans le domaine des noms géographiques.
-Art. 36
 
-Coordination nationale
+###### Art. 36 Coordination nationale
 
-1 L’Office fédéral de topographie coordonne les activités de la Confédération dans le
+<sup>1</sup> L’Office fédéral de topographie coordonne les activités de la Confédération dans le domaine des noms géographiques.
 
-domaine des noms géographiques.
-2 Il peut faire appel à d’autres services de la Confédération, à des entreprises de la
+<sup>2</sup> Il peut faire appel à d’autres services de la Confédération, à des entreprises de la Confédération et à des organes spécialisés des cantons.
 
-Confédération et à des organes spécialisés des cantons.
-Art. 37
+###### Art. 37 Participation des cantons, consultation des organisations
 
-Participation des cantons, consultation des organisations
+L’office fédéral compétent assure une participation adaptée des cantons et une consultation appropriée des organisations partenaires lors de l’élaboration de règles d’exécution.
 
-L’office fédéral compétent assure une participation adaptée des cantons et une
-consultation appropriée des organisations partenaires lors de l’élaboration de règles
-d’exécution.
+# Section 9 Dispositions finales
 
-Section 9
+###### Art. 37a[^16] Dispositions transitoires concernant la modification du 9 juin 2017
 
-Dispositions finales
+<sup>1</sup> Le répertoire officiel des rues (art. 26*a*) et le répertoire officiel des adresses de bâtiments (art. 26*c*) sont mis en place et entrent en service dans un délai de quatre ans à compter de l’entrée en vigueur de la modification du 9 juin 2017.
 
-Art. 38
+<sup>2</sup> Les cantons mettent gratuitement à la disposition de la Confédération les données nécessaires à la mise en place des répertoires.
 
-Abrogation du droit en vigueur
+<sup>3</sup> L’Office fédéral de topographie transmet les projets de répertoires aux cantons pour qu’ils les valident. Les cantons veillent à ce que la validation intervienne dans un délai maximal d’un an. La Confédération participe aux frais de validation; les modalités sont réglées dans l’accord de prestation de la mensuration officielle.
 
-L’ordonnance du 30 décembre 1970 concernant les noms des lieux, des communes
-et des gares11 est abrogée.
-Art. 39
+<sup>4</sup> L’orthographe des noms de rues de la mensuration officielle a force obligatoire pour les autorités dans la zone concernée jusqu’à l’existence d’un répertoire des rues validé.
 
-Entrée en vigueur
+###### Art. 38 Abrogation du droit en vigueur
 
-La présente ordonnance entre en vigueur le 1er juillet 2008.
+L’ordonnance du 30 décembre 1970 concernant les noms des lieux, des communes et des gares[^17] est abrogée.
 
-10
-11
+###### Art. 39 Entrée en vigueur
 
-10
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 
-RS 742.151.4
-[RO 1970 1651, 1991 370 annexe ch. 3, 1997 2779 ch. II 28, 1999 704 ch. II 14]
+[^1]: RS 431.02
+[^2]: RS 510.62
+[^3]: [RO 1986 1974, 1994 2290 ch. V, 1995 3517 ch. I 10 4093 annexe ch. 13, 1998 2856. RO 2009 5597 ch. III]. Voir actuellement la LF du 20 mars 2009 sur le transport de voyageurs (RS 745.1)
+[^4]: Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^5]: [RO 1999 698. RO 2009 6055 art. 15]. Voir actuellement l’art. 1 al. 1de l’O du 11 nov. 2009 sur les horaires (RS 745.13).
+[^6]: RS 172.010
+[^7]: RS 172.010
+[^8]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Actuellement: au sens de l’art. 14 de la L du 17 déc. 2010 sur la poste (SR 783.0).
+[^9]: Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^10]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645. RO 2012 4993 annexe ch. I]. Actuellement: les prestataires de services postaux enregistrés au sens de l’art. 4 de la L du 17 déc. 2010 sur la poste (RS 783.0).
+[^11]: Introduit par le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^12]: Introduite par le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^13]: RS 172.010
+[^14]: Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^15]: RS 745.13
+[^16]: Introduit par le ch. II 3 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^17]: [RO 1970 1651, 1991 370 annexe ch. 3, 1997 2779 ch. II 28, 1999 704 ch. II 14]
