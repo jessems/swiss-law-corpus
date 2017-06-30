@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/61874/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/184806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11690"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822d
 Tarifreglement
 für die Luzerner Psychiatrie
-vom 18. Januar 2008 (Stand 1. Januar 2016)
+vom 18. Januar 2008 (Stand 1. Juli 2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf die §§ 16 Absatz 2g und 23 Absatz 1 des Spitalgesetzes vom 11. September 20061, *
@@ -352,7 +352,7 @@ Für grundversicherte Patientinnen und Patienten gelten die Tarife, die in den T
 
 2
 
-Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
+Kommt kein Tarifvertrag zustande, setzt der zuständige Regierungsrat die Tarife fest. *
 
 3
 
@@ -501,20 +501,21 @@ Schwierigkeitsgrad der Leistung zu berücksichtigen.
 § 26 *
 
 Leistungen des Drop-in
-Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 88.–.
-Darin eingeschlossen sind die Medikamente. *
+Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 80.–.
+Zusätzlich werden die verwendeten Substitutionsmedikamente verrechnet. *
 1
 
 2
 
-Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale
-von Fr. 26.–. Darin eingeschlossen sind die Medikamente.
+Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von
+Fr. 28.–. Zusätzlich werden die verwendeten Substitutionsmedikamente verrechnet. *
 
 § 27 *
-1
 
 Leistungen der Tageskliniken
-Für Leistungen der Tageskliniken gilt eine Tagespauschale von Fr. 385.–.
+Für Leistungen der Tageskliniken im Kanton Luzern gilt eine Tagespauschale
+von Fr. 385.–. *
+1
 
 § 27a *
 
@@ -541,12 +542,16 @@ Ingress
 § 14 Abs. 1, a.
 § 14 Abs. 3
 § 17 Abs. 1
+§ 17 Abs. 2
 § 20 Abs. 1
 § 24
 § 24 Abs. 1, a.
 § 26
 § 26 Abs. 1
+§ 26 Abs. 1
+§ 26 Abs. 2
 § 27
+§ 27 Abs. 1
 § 27a
 
 Beschlussdatum
@@ -556,12 +561,16 @@ Beschlussdatum
 21.11.2013
 13.12.2012
 15.12.2011
+18.05.2017
 13.12.2012
 15.12.2011
 17.12.2015
 15.12.2011
 13.12.2012
+18.05.2017
+18.05.2017
 13.12.2012
+18.05.2017
 13.12.2012
 
 Inkrafttreten
@@ -571,12 +580,16 @@ Inkrafttreten
 01.01.2014
 01.01.2013
 01.01.2012
+01.07.2017
 01.01.2013
 01.01.2012
 01.01.2016
 01.01.2012
 01.01.2013
+01.07.2017
+01.07.2017
 01.01.2013
+01.07.2017
 01.01.2013
 
 Änderung
@@ -585,6 +598,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -601,12 +618,16 @@ G 2012 404
 G 2014 595
 G 2012 404
 G 2011 408
+G 2017-066
 G 2012 404
 G 2011 408
 G 2015 376
 G 2011 408 | G 2012 12
 G 2012 404
+G 2017-066
+G 2017-066
 G 2012 404
+G 2017-066
 G 2012 404
 
 Nr. 822d
@@ -628,6 +649,10 @@ Beschlussdatum
 13.12.2012
 21.11.2013
 17.12.2015
+18.05.2017
+18.05.2017
+18.05.2017
+18.05.2017
 
 Inkrafttreten
 01.02.2008
@@ -643,6 +668,10 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -658,6 +687,10 @@ Ingress
 § 27a
 § 14 Abs. 1, a.
 § 24 Abs. 1, a.
+§ 17 Abs. 2
+§ 26 Abs. 1
+§ 26 Abs. 2
+§ 27 Abs. 1
 
 Änderung
 Erstfassung
@@ -671,6 +704,10 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -688,3 +725,7 @@ G 2012 404
 G 2012 404
 G 2014 595
 G 2015 376
+G 2017-066
+G 2017-066
+G 2017-066
+G 2017-066
