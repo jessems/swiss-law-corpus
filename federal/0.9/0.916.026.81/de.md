@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2017-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20170201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20170201-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Februar 2017)
+(Stand am 1. Juli 2017)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -1596,8 +1596,8 @@ ausgenommen Speisezwiebeln, Pilze und
 Trüffeln
 frei(2)
 Äpfel, andere als Mostäpfel, frisch
-frei(2)
 Birnen und Quitten, frisch
+frei(2)
 Aprikosen/Marillen, frisch
 frei(2)
 Kirschen, andere als Sauerkirschen/Weichseln frei(2)
@@ -18784,10 +18784,10 @@ ein dem Schutz vorausgehendes Verfahren, das jeder natürlichen oder juristische
 durch Einlegen eines Einspruchs geltend zu machen, vor allem wenn diese
 Inhaber einer angesehenen, notorisch bekannten oder berühmten Marke sind,
 die es seit langem gibt.
+
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
-Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel (AS 2011 5149). Bereinigt gemäss
-Art. 1 der Beschlusses Nr. 1/2014 des Gemischten Ausschusses für Landwirtschaft vom
-9. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 1057).
+Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011 (
+AS 2011 5149).
 
 329
 
@@ -18853,13 +18853,13 @@ die betreffende Bezeichnung in Übersetzung, Transliteration oder Transkription 
 die Bezeichnung zusammen mit Ausdrücken wie «Art», «Typ», «Fasson»,
 «Nachahmung», «Verfahren» oder dergleichen verwendet wird.
 
+(4) Die g.A. sind unter anderem auch geschützt vor:
 330
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-(4) Die g.A. sind unter anderem auch geschützt vor:
 –
 
 allen falschen oder irreführenden Angaben, die sich auf den tatsächlichen
@@ -18921,15 +18921,15 @@ dieses Anhangs nicht entgegen:
 a)
 
 Munster;
+
+b)
+
+Taleggio;
 331
 
 0.916.026.81
 
 Landwirtschaftliche Produktion
-
-b)
-
-Taleggio;
 
 c)
 
@@ -18985,13 +18985,15 @@ einer Marke, auf die einer der in Artikel 7 aufgeführten Tatbestände zutrifft,
 in Anlage 1 genannten g.A. von Amts wegen oder auf Antrag der betroffenen Partei
 nach den Rechtsvorschriften jeder Partei abgelehnt oder für ungültig erklärt. Diese
 allgemeine Verpflichtung zielt insbesondere darauf ab, dass der Antrag auf Eintragung einer Marke, auf den der in Artikel 7 Absatz 2 Buchstabe a beschriebene
+Tatbestand zutrifft, nach den Rechtsvorschriften jeder Partei abgelehnt wird. Mar-
+
 332
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-Tatbestand zutrifft, nach den Rechtsvorschriften jeder Partei abgelehnt wird. Marken, die entgegen den vorstehenden Bestimmungen eingetragen werden, werden für
+ken, die entgegen den vorstehenden Bestimmungen eingetragen werden, werden für
 ungültig erklärt.
 (2) Eine Marke, auf deren Verwendung einer der in Artikel 7 aufgeführten Tatbestände zutrifft und die vor Inkrafttreten dieses Anhangs in gutem Glauben angemeldet, eingetragen oder, sofern dies nach den einschlägigen Rechtsvorschriften vorgesehen ist, durch Verwendung im Gebiet der betroffenen Partei erworben wurde, darf
 ungeachtet des Schutzes einer g.A. durch diesen Anhang unbeschadet des Artikels 16 Absatz 3 weiter verwendet werden, sofern für die Marke keine Gründe für
@@ -19031,6 +19033,7 @@ Massnahmen an der Grenze
 Die Parteien treffen alle erforderlichen Massnahmen, damit ihre jeweiligen Zollbehörden jegliche Erzeugnisse, auf denen der Verdacht haftet, dass sie widerrechtlich
 mit einer durch diesen Anhang geschützten g.A. gekennzeichnet wurden, und die für
 die Einfuhr in das Zollgebiet einer Partei, für die Ausfuhr aus dem Zollgebiet einer
+Partei, für die Wiedereinfuhr, für die Überführung in eine Freizone oder in ein
 119
 
 SR 0.632.20
@@ -19041,7 +19044,6 @@ SR 0.632.20
 
 Landwirtschaftliche Produktion
 
-Partei, für die Wiedereinfuhr, für die Überführung in eine Freizone oder in ein
 Freilager oder für die Überführung in eines der folgenden Zollverfahren vorgesehen
 sind, an der Grenze aufhalten können: internationaler Transitverkehr, Zolllager,
 aktive oder passive Veredelung oder vorübergehende Verwendung im Zollgebiet
@@ -19109,7 +19111,7 @@ jedoch nach einer Änderung des Anhangs diesen Bestimmungen nicht mehr entsprich
 
 Landwirtschaftliche Produktion
 
-Anlage 1
+Anlage 1120
 
 Listen der jeweiligen g.A., die von der anderen Partei
 geschützt sind
@@ -19118,311 +19120,247 @@ Erzeugnisart
 
 Name
 
-Schutz(1)
+Schutz (1)
 
-Gewürz:
-
-Munder Safran
-
-GUB
-
+Gewürze:
 Käse:
 
-Berner Alpkäse/Berner Hobelkäse
-
-GUB
-
+Munder Safran
+Berner Alpkäse / Berner Hobelkäse
 Formaggio d’alpe ticinese
-
-GUB
-
+Glarner Alpkäse
 L’Etivaz
-
-GUB
-
 Gruyère
-
-GUB
-
-Raclette du Valais/Walliser Raclette
-
-GUB
-
+Raclette du Valais / Walliser Raclette
 Sbrinz
-
-GUB
-
-Tête de Moine/Fromage de Bellelay
-
-GUB
-
+Tête de Moine, Fromage de Bellelay
 Vacherin fribourgeois
-
-GUB
-
 Vacherin Mont-d’Or
+Werdenberger Sauerkäse / Liechtensteiner
+Sauerkäse / Bloderkäse
+Poire à Botzi
+Cardon épineux genevois
+Glarner Kalberwurst
+Longeole
+Saucisse d’Ajoie
+Saucisson neuchâtelois / Saucisse neuchâteloise
+Saucisson vaudois
+Saucisse aux choux vaudoise
+St. Galler Bratwurst / St. Galler Kalbsbratwurst
+Bündnerfleisch
+Viande séchée du Valais
+Pain de seigle valaisan / Walliser Roggenbrot
+Rheintaler Ribel / Türggen Ribel
 
 GUB
-
-Werdenberger Sauerkäse/Liechtensteiner
-Sauerkäse/Bloderkäse
-
+GUB
+GUB
+GUB
+GUB
+GUB
+GUB
+GUB
+GUB
+GUB
+GUB
 GUB
 
 Obst:
-
-Poire à Botzi
-
-GUB
-
 Gemüse:
-
-Cardon épineux genevois
-
-GUB
-
-Fleisch- und Wurstwaren: Glarner Kalberwurst
-Longeole
-
-GGA
-GGA
-
-Saucisse d’Ajoie
-
-GGA
-
-Saucisson neuchâtelois/Saucisse
-neuchâteloise
-
-GGA
-
-Saucisson vaudois
-
-GGA
-
-Saucisse aux choux vaudoise
-
-GGA
-
-St. Galler Bratwurst/St. Galler
-Kalbsbratwurst
-
-GGA
-
-Bündnerfleisch
-
-GGA
-
-Viande séchée du Valais
-
-GGA
+Fleisch- und Wurstwaren:
 
 Backwaren:
-
-Pain de seigle valaisan/Walliser Roggenbrot
-
-GUB
-
 Mühlenerzeugnisse:
 
-Rheintaler Ribel/Türggen Ribel
-
+GUB
+GUB
+GGA
+GGA
+GGA
+GGA
+GGA
+GGA
+GGA
+GGA
+GGA
+GUB
 GUB
 
-(1) Gemäss dem geltenden schweizerischen Recht nach Anlage 2.
+(1) Gemäss den geltenden Schweizer Rechtsvorschriften nach Anlage 2.
+
+2.
+
+Liste der g.A. der Union
+
+Die Klassifizierung der Erzeugnisse ist in Anhang XI der Durchführungsverordnung
+(EU) Nr. 668/2014 der Kommission (ABl. L 179 vom 19.6.2014, S. 36) enthalten.
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Gailtaler Almkäse
+Gailtaler Speck
+120
 
 336
+
+Schutz (1)
+
+Erzeugnisart
+
+g.U.
+g.g.A.
+
+Käse
+Fleischerzeugnisse
+
+Fassung gemäss Art. 1 der Beschlusses Nr. 1/2017 des Gemischten Ausschusses für
+Landwirtschaft vom 22. Juli 2017, in Kraft seit 1. Juni 2017 (AS 2017 3985).
 
 0.916.026.81
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-2. List e der g.A. der Union
-Die Klassifizierung der Erzeugnisse ist in Anhang II der Verordnung (EG)
-Nr. 1898/2006 (ABl. L 369 vom 23.12.2006, S. 1) aufgeführt.
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
-
-Gailtaler Almkäse
-
-g.U.
-
-13
-
-Gailtaler Speck
-
-g.g.A.
-
-12
 
 Marchfeldspargel
 
 g.g.A.
 
-16
-
 Mostviertler Birnmost
 
 g.g.A.
-
-18
 
 Steirischer Kren
 
 g.g.A.
 
-16
-
 Steirisches Kürbiskernöl
 
 g.g.A.
 
-15
-
-Tiroler Almkäse; Tiroler Alpkäse
-
-g.U.
-
-13
-
+Tiroler Almkäse /
+Tiroler Alpkäse
 Tiroler Bergkäse
-
-g.U.
-
-13
-
 Tiroler Graukäse
-
-g.U.
-
-13
-
 Tiroler Speck
-
-g.g.A.
-
-12
-
 Vorarlberger Alpkäse
-
-g.U.
-
-13
-
 Vorarlberger Bergkäse
-
-g.U.
-
-13
-
 Wachauer Marille
 
 g.U.
 
-16
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
 
 Waldviertler Graumohn
 
 g.U.
 
-16
-
 Beurre d’Ardenne
 
 g.U.
-
-15
 
 Brussels grondwitloof
 
 g.g.A.
 
-16
-
 Fromage de Herve
-
-g.U.
-
-13
-
 Gentse azalea
-
-g.g.A.
-
-35
-
 Geraardsbergse Mattentaart
 
+g.U.
 g.g.A.
-
-24
+g.g.A.
 
 Jambon d’Ardenne
+Liers vlaaike
 
 g.g.A.
-
-12
+g.g.A.
 
 Pâté gaumais
 
 g.g.A.
 
-18
-
-Vlaams-Brabantse Tafeldruif
-
+g.U.
+g.U.
+g.g.A.
+g.U.
+g.U.
 g.U.
 
-16
-
-Горнооряховски суджук
-
-Gornooryahovski sudzhuk g.g.A.
-
-12
-
+Poperingse Hopscheuten /
+g.g.A.
+Poperingse Hoppescheuten
+Vlaams – Brabantse
+g.U.
+Tafeldruif
+Bulgarsko rozovo maslo
+g.g.A.
+Горнооряховски суджук Gornooryahovski sudzhuk g.g.A.
+Κουφέτα Αμυγδάλου
+Koufeta Amygdalou
+g.g.A.
+Γεροσκήπου
+Geroskipou
 Λουκούμι Γεροσκήπου
+Březnický ležák
 
 Loukoumi Geroskipou
 
-24
-
+g.g.A.
 g.g.A.
 
-Březnický ležák
+Käse
+Käse
+Fleischerzeugnisse
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Blumen und Zierpflanzen
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Ätherische Öle
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Bier
 
-g.g.A.
-
-21
-
-Brněnské pivo/Starobrněnské pivo
-
-g.g.A.
-
-21
-
-Budějovické pivo
-
-g.g.A.
-
-21
-
-Budějovický měšťanský var
-
-g.g.A.
-
-21
-
-Černá Hora
-
-g.g.A.
-
-21
 337
 
 0.916.026.81
@@ -19431,187 +19369,127 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
+Brněnské pivo /
+Starobrněnské pivo
+Budějovické pivo
+Budějovický měšťanský var
+Černá Hora
 České pivo
-
-g.g.A.
-
-21
-
 Českobudějovické pivo
-
-g.g.A.
-
-21
-
 Český kmín
 
-g.U.
+g.g.A.
 
-18
+Bier
+
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.U.
 
 Chamomilla bohemica
 
 g.U.
 
-18
-
+Chelčicko – Lhenické
+ovoce
 Chodské pivo
-
-g.g.A.
-
-21
-
 Hořické trubičky
 
 g.g.A.
 
-24
-
 Jihočeská Niva
-
-g.g.A.
-
-13
-
 Jihočeská Zlatá Niva
-
-g.g.A.
-
-13
-
 Karlovarské oplatky
 
 g.g.A.
-
-24
+g.g.A.
+g.g.A.
 
 Karlovarské trojhránky
 
 g.g.A.
 
-24
-
 Karlovarský suchar
 
 g.g.A.
-
-24
 
 Lomnické suchary
 
 g.g.A.
 
-24
-
 Mariánskolázeňské oplatky
 
 g.g.A.
-
-24
 
 Nošovické kysané zelí
 
 g.U.
 
-16
-
 Olomoucké tvarůžky
-
-g.g.A.
-
-13
-
 Pardubický perník
 
 g.g.A.
-
-24
+g.g.A.
 
 Pohořelický kapr
 
 g.U.
 
-17
-
 Štramberské uši
 
 g.g.A.
 
-24
-
-Třeboňský kapr
-
-g.g.A.
-
-17
-
-Všestarská cibule
-
-g.U.
-
-16
-
-Žatecký chmel
-
-g.U.
-
-18
-
-Znojemské pivo
-
-g.g.A.
-
-21
-
-Aachener Printen
-
-g.g.A.
-
-24
-
-Allgäuer Bergkäse
-
-g.U.
-
-13
-
-Altenburger Ziegenkäse
-
-g.U.
-
-13
-
-Ammerländer Dielenrauchschinken; Ammerländer Katenschinken
-
-g.g.A.
-
-12
-
-Ammerländer Schinken; Ammerländer Knochenschinken
-
-g.g.A.
-
-12
-
-Bayerischer Meerrettich; Bayerischer Kren
-
-g.g.A.
-
-16
-
-Bayerisches Bier
-
-g.g.A.
-
-21
+Bier
+Bier
+Bier
+Bier
+Bier
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Bier
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
 
 338
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
+g.g.A.
 
 0.916.026.81
 
@@ -19619,185 +19497,130 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Bayerisches Rindfleisch/ Rindfleisch aus Bayern
+Třeboňský kapr
 
 g.g.A.
 
-11
+VALAŠSKÝ FRGÁL
 
+g.g.A.
+
+Všestarská cibule
+
+g.U.
+
+Žatecký chmel
+
+g.U.
+
+Znojemské pivo
+Aachener Printen
+
+g.g.A.
+g.g.A.
+
+Abensberger Spargel /
+Abensberger Qualitätsspargel
+Aischgründer Karpfen
+
+g.g.A.
+
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Bier
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+Allgäuer Bergkäse
+Altenburger Ziegenkäse
+Ammerländer Dielenrauchschinken / Ammerländer
+Katenschinken
+Ammerländer Schinken /
+Ammerländer Knochenschinken
+Bamberger Hörnla /
+Bamberger Hörnle /
+Bamberger Hörnchen
+Bayerische Breze /
+Bayerische Brezn /
+Bayerische Brez’n /
+Bayerische Brezel
+Bayerischer Meerrettich /
+Bayerischer Kren
+Bayerisches Bier
+Bayerisches Rindfleisch /
+Rindfleisch aus Bayern
+Bornheimer Spargel /
+Spargel aus dem
+Anbaugebiet Bornheim
 Bremer Bier
-
-g.g.A.
-
-21
-
 Bremer Klaben
 
+g.U.
+g.U.
 g.g.A.
 
-24
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Käse
+Käse
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+g.g.A.
+
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Bier
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 Diepholzer Moorschnucke
 
 g.U.
 
-11
-
-Dortmunder Bier
-
 g.g.A.
 
-21
-
-Dresdner Christstollen/ Dresdner Stollen/ Dresdner Weihnachtsstollen
-
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
 g.g.A.
 
-24
-
-Feldsalat von der Insel Reichenau
-
-g.g.A.
-
-16
-
-Göttinger Feldkieker
-
-g.g.A.
-
-12
-
-Göttinger Stracke
-
-g.g.A.
-
-12
-
-Greussener Salami
-
-g.g.A.
-
-12
-
-Gurken von der Insel Reichenau
-
-g.g.A.
-
-16
-
-Halberstädter Würstchen
-
-g.g.A.
-
-12
-
-Hessischer Apfelwein
-
-g.g.A.
-
-18
-
-Hessischer Handkäse/ Hessischer Handkäs
-
-g.g.A.
-
-13
-
-Hofer Bier
-
-g.g.A.
-
-21
-
-Hofer Rindfleischwurst
-
-g.g.A.
-
-12
-
-Holsteiner Karpfen
-
-g.g.A.
-
-17
-
-Hopfen aus der Hallertau
-
-g.g.A.
-
-18
-
-Kölsch
-
-g.g.A.
-
-21
-
-Kulmbacher Bier
-
-g.g.A.
-
-21
-
-Lausitzer Leinöl
-
-g.g.A.
-
-15
-
-Lübecker Marzipan
-
-g.g.A.
-
-24
-
-Lüneburger Heidekartoffeln
-
-g.g.A.
-
-16
-
-Lüneburger Heidschnucke
-
-g.U.
-
-11
-
-Mainfranken Bier
-
-g.g.A.
-
-21
-
-Meissner Fummel
-
-g.g.A.
-
-24
-
-Münchener Bier
-
-g.g.A.
-
-21
-
-Nieheimer Käse
-
-g.g.A.
-
-13
-
-Nürnberger Bratwürste; Nürnberger Rostbratwürste
-
-g.g.A.
-
-12
+Bier
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleisch (und Schlachtnebenerzeugnisse), frisch
 
 339
 
@@ -19807,151 +19630,370 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Nürnberger Lebkuchen
+Dithmarscher Kohl
 
 g.g.A.
 
-24
+Dortmunder Bier
+Dresdner Christstollen /
+Dresdner Stollen / Dresdner
+Weihnachtsstollen
+Düsseldorfer Mostert /
+Düsseldorfer Senf Mostert /
+Düsseldorfer Urtyp
+Mostert / Aechter Düsseldorfer Mostert
+Elbe-Saale Hopfen
+
+g.g.A.
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Bier
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Senfpaste
+
+Eichsfelder Feldgieker /
+Eichsfelder Feldkieker
+Feldsalat von der Insel
+Reichenau
+Filderkraut / Filderspitzkraut
+Fränkischer Karpfen /
+Frankenkarpfen /
+Karpfen aus Franken
+Göttinger Feldkieker
+Göttinger Stracke
+Greussener Salami
+Gurken von der Insel
+Reichenau
+Halberstädter Würstchen
+Hessischer Apfelwein
+
+g.g.A.
+
+Hessischer Handkäse /
+Hessischer Handkäs
+Hofer Bier
+Hofer Rindfleischwurst
+Holsteiner Karpfen
+
+g.g.A.
+
+Holsteiner Katenschinken /
+Holsteiner Schinken /
+Holsteiner Katenrauchschinken / Holsteiner
+Knochenschinken
+Hopfen aus der Hallertau
+
+g.g.A.
+
+Höri Bülle
+
+g.g.A.
+
+Kölsch
+Kulmbacher Bier
+
+g.g.A.
+g.g.A.
+
+340
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
+
+g.g.A.
+
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+
+g.g.A.
+g.g.A.
+g.g.A.
+
+g.g.A.
+
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Käse
+Bier
+Fleischerzeugnisse
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
+
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Bier
+Bier
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Lausitzer Leinöl
+
+g.g.A.
+
+Lübecker Marzipan
+
+g.g.A.
+
+Lüneburger Heidekartoffeln
+
+g.g.A.
+
+Lüneburger Heidschnucke
+
+g.U.
+
+Mainfranken Bier
+Meissner Fummel
+
+g.g.A.
+g.g.A.
+
+Münchener Bier
+Nieheimer Käse
+Nürnberger Bratwürste /
+Nürnberger Rostbratwürste
+Nürnberger Lebkuchen
+
+g.g.A.
+g.g.A.
+g.g.A.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Bier
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Bier
+Käse
+Fleischerzeugnisse
 
 Oberpfälzer Karpfen
 
 g.g.A.
 
-17
-
 Odenwälder Frühstückskäse
-
-g.U.
-
-13
-
 Reuther Bier
-
-g.g.A.
-
-21
-
 Rheinisches Apfelkraut
 
+g.U.
+g.g.A.
 g.g.A.
 
-16
-
-Salate von der Insel Reichenau
-
-g.g.A.
-
-16
-
+Rheinisches Zuckerrübenkraut / Rheinischer Zuckerrübensirup / Rheinisches
+Rübenkraut
+Salate von der Insel
+Reichenau
 Salzwedeler Baumkuchen
 
 g.g.A.
 
-24
-
-Schrobenhausener Spargel/ Spargel aus dem Schrobenhausener
-Land/Spargel aus dem Anbaugebiet
+Schrobenhausener Spargel /
+Spargel aus dem Schrobenhausener Land / Spargel
+aus dem Anbaugebiet
 Schrobenhausen
-
-g.g.A.
-
-16
-
-Schwäbische Maultaschen; Schwäbische Suppenmaultaschen
-
-g.g.A.
-
-27
-
-Schwäbisch-Hällisches Qualitätsschweinefleisch
-
-g.g.A.
-
-11
-
+Schwäbische Maultaschen /
+Schwäbische Suppenmaultaschen
+Schwäbische Spätzle /
+Schwäbische Knöpfle
+Schwäbisch-Hällisches
+Qualitätsschweinefleisch
 Schwarzwälder Schinken
 
 g.g.A.
 
-12
+g.g.A.
+
+g.g.A.
+g.g.A.
+
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Käse
+Bier
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+g.g.A.
+
+Teigwaren
+
+g.g.A.
+
+Teigwaren
+
+g.g.A.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+
+g.g.A.
+
+341
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
 
 Schwarzwaldforelle
 
 g.g.A.
 
-17
+Spalt Spalter
 
+g.U.
+
+Spargel aus Franken /
+Fränkischer Spargel /
+Franken-Spargel
 Spreewälder Gurken
 
 g.g.A.
 
-16
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 Spreewälder Meerrettich
 
 g.g.A.
 
-16
+Stromberger Pflaume
+
+g.U.
 
 Tettnanger Hopfen
 
 g.g.A.
 
-18
-
 Thüringer Leberwurst
-
-g.g.A.
-
-12
-
 Thüringer Rostbratwurst
-
-g.g.A.
-
-12
-
 Thüringer Rotwurst
+Tomaten von der Insel
+Reichenau
+Walbecker Spargel
 
 g.g.A.
-
-12
-
-Tomaten von der Insel Reichenau
-
+g.g.A.
+g.g.A.
 g.g.A.
 
-16
+Weideochse vom
+Limpurger Rind
+Westfälischer
+Knochenschinken
+Westfälischer Pumpernickel
+
+g.U.
 
 Danablu
-
-g.g.A.
-
-13
-
 Esrom
-
-g.g.A.
-
-13
-
 Lammefjordsgulerod
 
 g.g.A.
+g.g.A.
+g.g.A.
 
-16
+Lammefjordskartofler
 
-Άγιος Ματθαίος Κέρκυρας
+g.g.A.
 
-Agios Mattheos Kerkyras g.g.A.
+Vadehavslam
 
-15
+g.g.A.
+
+Vadehavsstude
+
+g.g.A.
+
+g.g.A.
+
+g.g.A.
+
+g.g.A.
+g.g.A.
+
+Άγιος Ματθαίος Κέρκυρας Agios Mattheos Kerkyras g.g.A.
+Αγουρέλαιο Χαλκιδικής
+
+Agoureleo Chalkidikis
+
+g.U.
 
 Ακτινίδιο Πιερίας
 
@@ -19959,7 +20001,54 @@ Aktinidio Pierias
 
 g.g.A.
 
-16
+342
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
 
 Ακτινίδιο Σπερχειού
 
@@ -19967,147 +20056,95 @@ Aktinidio Sperchiou
 
 g.U.
 
-16
-
 Ανεβατό
-
-Anevato
-
-g.U.
-
-13
-
-Αποκορώνας Χανίων Κρήτης
-
-Apokoronas Chanion
-Kritis
-
-g.U.
-
-15
-
+Αποκορώνας Χανίων
+Κρήτης
 Αρνάκι Ελασσόνας
 
+Anevato
+Apokoronas Chanion
+Kritis
 Arnaki Elassonas
 
 g.U.
+g.U.
 
-11
-
-340
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
-
-Αρχάνες Ηρακλείου Κρήτης
-
-Arxanes Irakliou Kritis
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fette (Butter, Margarine,
+Öle usw.)
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
 
 g.U.
 
-15
+Αρχάνες Ηρακλείου
+Arxanes Irakliou Kritis
+Κρήτης
+Αυγοτάραχο Μεσολογγίου Avgotaracho
+Messolongiou
 
-Αυγοτάραχο Μεσολογγίου
+g.U.
 
-Avgotaracho Messolongi- g.U.
-ou
-
-17
-
-Βιάννος Ηρακλείου Κρήτης
+Βιάννος Ηρακλείου
+Κρήτης
+Βόρειος Μυλοπόταμος
+Ρεθύμνης Κρήτης
 
 Viannos Irakliou Kritis
 
 g.U.
 
-15
-
-Βόρειος Μυλοπόταμος Ρεθύμνης
-Κρήτης
-
-Vorios Mylopotamos
-Rethymnis Kritis
-
-g.U.
-
-15
-
-Γαλοτύρι
-
+Vorios
+Mylopotamos
+Rethymnis
+Kritis
 Galotyri
-
-g.U.
-
-13
-
-Γραβιέρα Αγράφων
-
 Graviera Agrafon
-
-g.U.
-
-13
-
-Γραβιέρα Κρήτης
-
 Graviera Kritis
-
-g.U.
-
-13
-
-Γραβιέρα Νάξου
-
 Graviera Naxou
-
-g.U.
-
-13
-
-Ελιά Καλαμάτας
-
 Elia Kalamatas
 
 g.U.
 
-16
+Γαλοτύρι
+Γραβιέρα Αγράφων
+Γραβιέρα Κρήτης
+Γραβιέρα Νάξου
+Ελιά Καλαμάτας
 
-Εξαιρετικό παρθένο ελαιόλαδο
-«Τροιζηνία»
+g.U.
 
-Exeretiko partheno eleola- g.U.
-do «Trizinia»
+g.U.
+g.U.
+g.U.
+g.U.
+g.U.
 
-15
-
-Εξαιρετικό παρθένο ελαιόλαδο
-Θραψανό
-
-Exeretiko partheno eleola- g.U.
-do Thrapsano
-
-15
-
-Εξαιρετικό Παρθένο Ελαιόλαδο
-Σέλινο Κρήτης
-
-Exeretiko Partheno Eleola- g.U.
-do Selino Kritis
-
-15
-
+Εξαιρετικό παρθένο
+Exeretiko partheno
+ελαιόλαδο «Τροιζηνία»
+eleolado «Trizinia»
+Εξαιρετικό παρθένο
+Exeretiko partheno
+ελαιόλαδο Θραψανό
+eleolado Thrapsano
+Εξαιρετικό Παρθένο
+Exeretiko Partheno
+Ελαιόλαδο Σέλινο Κρήτης Eleolado Selino Kritis
 Ζάκυνθος
-
 Zakynthos
 
-15
+g.U.
 
 Θάσος
 
@@ -20115,25 +20152,15 @@ Thassos
 
 g.g.A.
 
-15
-
-Θρούμπα Αμπαδιάς Ρεθύμνης
-Κρήτης
+Θρούμπα Αμπαδιάς
+Ρεθύμνης Κρήτης
+Θρούμπα Θάσου
 
 Throumpa Ampadias
 Rethymnis Kritis
-
-g.U.
-
-16
-
-Θρούμπα Θάσου
-
 Throumpa Thassou
 
 g.U.
-
-16
 
 Θρούμπα Χίου
 
@@ -20141,88 +20168,63 @@ Throumpa Chiou
 
 g.U.
 
-16
-
 Καλαθάκι Λήμνου
-
-Kalathaki Limnou
-
-g.U.
-
-13
-
 Καλαμάτα
 
+Kalathaki Limnou
 Kalamata
 
 g.U.
-
-15
+g.U.
 
 Κασέρι
-
-Kasseri
-
-g.U.
-
-13
-
 Κατίκι Δομοκού
-
-Katiki Domokou
-
-g.U.
-
-13
-
 Κατσικάκι Ελασσόνας
 
+Kasseri
+Katiki Domokou
 Katsikaki Elassonas
 
 g.U.
+g.U.
+g.U.
 
-11
-
-Κελυφωτό φυστίκι Φθιώτιδας
-
-Kelifoto fystiki Fthiotidas g.U.
-
-16
-
-Κεράσια τραγανά Ροδοχωρίου
-
-Kerassia Tragana Rodochoriou
+g.U.
+g.U.
+g.g.A.
 
 g.U.
 
-16
+Käse
+Käse
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
 
-Κεφαλογραβιέρα
-
-Kefalograviera
-
-g.U.
-
-13
-
-Κεφαλονιά
-
-Kefalonia
-
-g.g.A.
-
-Κολυμβάρι Χανίων Κρήτης
-
-Kolymvari Chanion Kritis g.U.
-
-g.g.A.
-
-Erzeugnisart
-
-15
-15
-
-341
+343
 
 0.916.026.81
 
@@ -20230,19 +20232,32 @@ Landwirtschaftliche Produktion
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Κελυφωτό φυστίκι
+Φθιώτιδας
+Κεράσια τραγανά
+Ροδοχωρίου
+Κεφαλογραβιέρα
+Κεφαλονιά
 
-Erzeugnisart
-
-Κονσερβολιά Αμφίσσης
-
-Konservolia Amfissis
+Kelifoto fystiki Fthiotidas g.U.
+Kerassia Tragana Rodochoriou
+Kefalograviera
+Kefalonia
 
 g.U.
 
-16
+Κολυμβάρι Χανίων
+Κρήτης
+Κονσερβολιά Αμφίσσης
+
+Kolymvari Chanion
+Kritis
+Konservolia Amfissis
+
+g.U.
 
 Κονσερβολιά Αρτας
 
@@ -20250,29 +20265,20 @@ Konservolia Artas
 
 g.g.A.
 
-16
-
 Κονσερβολιά Αταλάντης
 
 Konservolia Atalantis
 
 g.U.
 
-16
-
-Κονσερβολιά Πηλίου Βόλου
-
-Konservolia Piliou Volou g.U.
-
-16
-
+Κονσερβολιά Πηλίου
+Βόλου
 Κονσερβολιά Ροβίων
 
+Konservolia Piliou Volou g.U.
 Konservolia Rovion
 
 g.U.
-
-16
 
 Κονσερβολιά Στυλίδας
 
@@ -20280,30 +20286,18 @@ Konservolia Stylidas
 
 g.U.
 
-16
-
 Κοπανιστή
-
-Kopanisti
-
-g.U.
-
-13
-
-Κορινθιακή Σταφίδα Βοστίτσα
-
-Korinthiaki Stafida Vosti- g.U.
-tsa
-
-16
-
+Κορινθιακή Σταφίδα
+Βοστίτσα
 Κουμ Κουάτ Κέρκυρας
 
+Kopanisti
+Korinthiaki Stafida
+Vostitsa
 Koum kouat Kerkyras
 
-g.g.A.
-
-16
+g.U.
+g.U.
 
 Κρανίδι Αργολίδας
 
@@ -20311,15 +20305,11 @@ Kranidi Argolidas
 
 g.U.
 
-15
-
 Κρητικό παξιμάδι
 
 Kritiko paximadi
 
 g.g.A.
-
-24
 
 Κροκεές Λακωνίας
 
@@ -20327,39 +20317,26 @@ Krokees Lakonias
 
 g.U.
 
-15
-
 Κρόκος Κοζάνης
 
 Krokos Kozanis
 
 g.U.
 
-18
-
 Λαδοτύρι Μυτιλήνης
-
-Ladotyri Mytilinis
-
-g.U.
-
-13
-
 Λακωνία
 
+Ladotyri Mytilinis
 Lakonia
 
+g.U.
 g.g.A.
 
-15
+Λέσβος / Μυτιλήνη
 
-Λέσβος; Μυτιλήνη
-
-Lesvos; Mytilini
+Lesvos / Mytilini
 
 g.g.A.
-
-15
 
 Λυγουριό Ασκληπιείου
 
@@ -20367,15 +20344,14 @@ Lygourio Asklipiiou
 
 g.U.
 
-15
-
 Μανούρι
+Μανταρίνι Χίου
 
 Manouri
+Mandarini Chiou
 
 g.U.
-
-13
+g.g.A.
 
 Μαστίχα Χίου
 
@@ -20383,93 +20359,65 @@ Masticha Chiou
 
 g.U.
 
-25
+344
 
-Μαστιχέλαιο Χίου
-
-Mastichelaio Chiou
+Schutz (1)
 
 g.U.
-
-32
-
-Μέλι Ελάτης Μαινάλου Βανίλια
-
-Meli Elatis Menalou
-Vanilia
+g.g.A.
 
 g.U.
-
-18
-
-Μετσοβόνε
-
-Metsovone
-
-g.U.
-
-13
-
-Μήλα Ζαγοράς Πηλίου
-
-Mila Zagoras Piliou
-
-g.U.
-
-16
-
-Μήλα Ντελίσιους Πιλαφά
-Τριπόλεως
-
-Mila Delicious Pilafa
-Tripoleos
-
-g.U.
-
-16
-
-Μήλο Καστοριάς
-
-Milo Kastorias
 
 g.g.A.
 
-16
+Erzeugnisart
 
-Μπάτζος
-
-Batzos
-
-g.U.
-
-13
-
-Ξερά σύκα Κύμης
-
-Xera syka Kymis
-
-g.U.
-
-16
-
-Ξύγαλο Σητείας/Ξίγαλο Σητείας
-
-Xygalo Siteias/Xigalo
-Siteias
-
-g.U.
-
-13
-
-Ξυνομυζήθρα Κρήτης
-
-Xynomyzithra Kritis
-
-g.U.
-
-13
-
-342
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fette (Butter, Margarine,
+Öle usw.)
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Natürliche Gummis und
+Harze
 
 0.916.026.81
 
@@ -20477,33 +20425,94 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
+Μαστιχέλαιο Χίου
+Μέλι Ελάτης Μαινάλου
+Βανίλια
+Μεσσαρά
+
+Mastichelaio Chiou
+Meli Elatis Menalou
+Vanilia
+Messara
+
+g.U.
+g.U.
+
+Μετσοβόνε
+Μήλα Ζαγοράς Πηλίου
+
+Metsovone
+Mila Zagoras Piliou
+
+g.U.
+g.U.
+
+Μήλα Ντελίσιους Πιλαφά Mila Delicious Pilafa
+Τριπόλεως
+Tripoleos
+Μήλο Καστοριάς
+Milo Kastorias
+
+g.U.
+
+Μπάτζος
+Ξερά σύκα Κύμης
+
+g.U.
+g.U.
+
+Ξύγαλο Σητείας / Ξίγαλο
+Σητείας
+Ξηρά Σύκα Ταξιάρχη
+
+Batzos
+Xera syka
+Kymis
+Xygalo Siteias / Xigalo
+Siteias
+Xira Syka Taxiarchi
+
+Ätherische Öle
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+
+Ξυνομυζήθρα Κρήτης
 Ολυμπία
 
+Xynomyzithra Kritis
 Olympia
 
+g.U.
 g.g.A.
 
-15
-
-Πατάτα Κάτω Νευροκοπίου
-
-Patata Kato Nevrokopiou g.g.A.
-
-16
-
+Πατάτα Κάτω
+Νευροκοπίου
 Πατάτα Νάξου
 
+Patata Kato Nevrokopiou g.g.A.
 Patata Naxou
 
 g.g.A.
-
-16
 
 Πεζά Ηρακλείου Κρήτης
 
@@ -20511,39 +20520,28 @@ Peza Irakliou Kritis
 
 g.U.
 
-15
-
 Πέτρινα Λακωνίας
 
 Petrina Lakonias
 
 g.U.
 
-15
-
 Πηχτόγαλο Χανίων
-
-Pichtogalo Chanion
-
-g.U.
-
-13
-
-Πορτοκάλια Μάλεμε Χανίων
-Κρήτης
-
-Portokalia Maleme Chani- g.U.
-on Kritis
-
-16
-
+Πορτοκάλια Μάλεμε
+Χανίων Κρήτης
+Πράσινες Ελιές
+Χαλκιδικής
 Πρέβεζα
 
+Pichtogalo Chanion
+g.U.
+Portokalia Maleme
+g.U.
+Chanion Kritis
+Prasines Elies Chalkidikis g.U.
 Preveza
 
 g.g.A.
-
-15
 
 Ροδάκινα Νάουσας
 
@@ -20551,15 +20549,11 @@ Rodakina Naoussas
 
 g.U.
 
-16
-
 Ρόδος
 
 Rodos
 
 g.g.A.
-
-15
 
 Σάμος
 
@@ -20567,23 +20561,66 @@ Samos
 
 g.g.A.
 
-15
-
 Σαν Μιχάλη
-
-San Michali
-
-g.U.
-
-13
-
 Σητεία Λασιθίου Κρήτης
 
+San Michali
 Sitia Lasithiou Kritis
 
 g.U.
+g.U.
 
-15
+g.U.
+
+g.g.A.
+
+g.U.
+g.U.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+
+345
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
 
 Σταφίδα Ζακύνθου
 
@@ -20591,50 +20628,39 @@ Stafida Zakynthou
 
 g.U.
 
-16
-
 Σταφίδα Ηλείας
 
 Stafida Ilias
 
 g.g.A.
 
-16
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
-Σύκα Βραβρώνας Μαρκοπούλου
-Μεσογείων
-
-Syka Vavronas Markopoulou
+Σύκα Βραβρώνας
+Syka Vavronas
+Μαρκοπούλου Μεσογείων Markopoulou
 Messongion
+Σφέλα
+Sfela
+Τοματάκι Σαντορίνης
+Tomataki Santorinis
 
 g.g.A.
 
-16
-
-Σφέλα
-
-Sfela
-
-g.U.
-
-13
-
-Τσακώνικη μελιτζάνα Λεωνιδίου
+Τσακώνικη μελιτζάνα
+Λεωνιδίου
+Τσίχλα Χίου
 
 Tsakoniki Melitzana
 Leonidiou
-
-g.U.
-
-16
-
-Τσίχλα Χίου
-
 Tsikla Chiou
 
 g.U.
-
-25
 
 Φάβα Σαντορίνης
 
@@ -20642,77 +20668,67 @@ Fava Santorinis
 
 g.U.
 
-16
+g.U.
+g.U.
 
-Φασόλια (Γίγαντες Ελέφαντες)
-Πρεσπών Φλώρινας
+g.U.
 
-Fassolia Gigantes Elefan- g.g.A.
-tes Prespon Florinas
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Natürliche Gummis und
+Harze
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
-16
+Φασόλια Βανίλιες Φενεού Fasolia Vanilies Feneou
 
-Φασόλια (πλακέ μεγαλόσπερμα)
-Πρεσπών Φλώρινας
+g.g.A.
 
-Fassolia (plake megalo- g.g.A.
-sperma) Prespon Florinas
+Φασόλια (Γίγαντες
+Ελέφαντες) Πρεσπών
+Φλώρινας
 
-16
+Fassolia
+Gigantes
+Elefantes
+Prespon
+Florinas
+Fassolia (plake megalosperma) Prespon Florinas
 
-Φασόλια γίγαντες – ελέφαντες
-Καστοριάς
+g.g.A.
 
-Fassolia Gigantes Elefan- g.g.A.
-tes Kastorias
+g.g.A.
 
-16
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
-Φασόλια γίγαντες ελέφαντες
-Κάτω Νευροκοπίου
+g.g.A.
 
-Fassolia Gigantes Elefan- g.g.A.
-tes Kato Nevrokopiou
-
-16
-
-Φασόλια κοινά μεσόσπερμα
-Κάτω Νευροκοπίου
-
-Fassolia kina Messosper- g.g.A.
-ma Kato Nevrokopiou
-
-16
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 Φέτα
-
-Feta
-
-13
-
-g.U.
-
-343
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
-
-Erzeugnisart
-
 Φιρίκι Πηλίου
 
+Fassolia Gigantes
+Elefantes Kastorias
+Fassolia Gigantes
+Elefantes Kato
+Nevrokopiou
+Fassolia kina
+Messosperma Kato
+Nevrokopiou
+Feta
 Firiki Piliou
-
-g.U.
-
-16
 
 Φοινίκι Λακωνίας
 
@@ -20720,25 +20736,15 @@ Finiki Lakonias
 
 g.U.
 
-15
-
 Φορμαέλλα Αράχωβας
 Παρνασσού
+Φυστίκι Αίγινας
 
 Formaella Arachovas
 Parnassou
-
-g.U.
-
-13
-
-Φυστίκι Αίγινας
-
 Fystiki Eginas
 
 g.U.
-
-16
 
 Φυστίκι Μεγάρων
 
@@ -20746,722 +20752,190 @@ Fystiki Megaron
 
 g.U.
 
-16
-
 Χανιά Κρήτης
 
 Chania Kritis
 
 g.g.A.
 
-15
+Φασόλια (πλακέ
+μεγαλόσπερμα) Πρεσπών
+Φλώρινας
+Φασόλια γίγαντες –
+ελέφαντες Καστοριάς
+Φασόλια γίγαντες
+ελέφαντες Κάτω
+Νευροκοπίου
+Φασόλια κοινά
+μεσόσπερμα Κάτω
+Νευροκοπίου
+
+346
+
+g.g.A.
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+g.U.
+g.U.
+
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
 
 g.U.
 
-15
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
 
 Aceite Campo de Calatrava
+
+g.U.
+
 Aceite Campo de Montiel
 
 g.U.
-
-15
 
 Aceite de La Alcarria
 
 g.U.
 
-15
-
 Aceite de la Rioja
 
 g.U.
 
-15
-
-Aceite de Mallorca; Aceite mallorquín; Oli de Mallorca; Oli
-mallorquí
-
-g.U.
-
-15
-
-Aceite de Terra Alta;
+Aceite de la Comunitat
+Valenciana
+Aceite de Mallorca /
+Aceite mallorquín / Oli de
+Mallorca / Oli mallorquí
+Aceite de Terra Alta /
 Oli de Terra Alta
-
-g.U.
-
-15
-
-Aceite del Baix Ebre-Montsià;
-Oli del Baix Ebre-Montsià
-
-g.U.
-
-15
-
+Aceite del Baix EbreMontsià / Oli del Baix
+Ebre-Montsià
 Aceite del Bajo Aragón
 
 g.U.
 
-15
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+
+Aceite de Lucena
+
+g.U.
+
+Aceite de Navarra
+
+g.U.
 
 Aceite Monterrubio
 
 g.U.
 
-15
+Aceite Sierra del Moncayo
 
+g.U.
+
+Aceituna Aloreña de
+Málaga
+Aceituna de Mallorca /
+Aceituna Mallorquina /
+Oliva de Mallorca /
+Oliva Mallorquina
 Afuega’l Pitu
-
-g.U.
-
-13
-
-Ajo Morado de las Pedroñeras
-
-g.g.A.
-
-16
-
-Alcachofa de Benicarló; Carxofa de Benicarló
-
-g.U.
-
-16
-
+Ajo Morado de las
+Pedroñeras
+Alcachofa de Benicarló /
+Carxofa de Benicarló
 Alcachofa de Tudela
 
-g.g.A.
-
-16
+g.U.
 
 Alfajor de Medina Sidonia
 
 g.g.A.
 
-24
-
-Alubia de La Bãneza-León
+Almendra de Mallorca /
+Almendra Mallorquina /
+Ametlla de Mallorca /
+Ametlla Mallorquina
 
 g.g.A.
 
-16
-
-Antequera
+g.U.
+g.U.
+g.U.
+g.U.
 
 g.U.
 
-15
-
-Arroz de Valencia; Arròs de València
-
 g.U.
-
-16
-
-Arroz del Delta del Ebro; Arròs del Delta de l’Ebre
-
+g.g.A.
 g.U.
-
-16
-
-Arzùa-Ulloa
-
-g.U.
-
-13
-
-Avellana de Reus
-
-g.U.
-
-16
-
-Azafrán de la Mancha
-
-g.U.
-
-18
-
-344
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
-
-Erzeugnisart
-
-Baena
-
-g.U.
-
-15
-
-Berenjena de Almagro
-
 g.g.A.
 
-16
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
-Botillo del Bierzo
-
-g.g.A.
-
-12
-
-Caballa de Andalucia
-
-g.g.A.
-
-17
-
-Cabrales
-
-g.U.
-
-13
-
-Calasparra
-
-g.U.
-
-16
-
-Calçot de Valls
-
-g.g.A.
-
-16
-
-Carne de Ávila
-
-g.g.A.
-
-11
-
-Carne de Cantabria
-
-g.g.A.
-
-11
-
-Carne de la Sierra de Guadarrama
-
-g.g.A.
-
-11
-
-Carne de Morucha de Salamanca
-
-g.g.A.
-
-11
-
-Carne de Vacuno del País Vasco;
-Euskal Okela
-
-g.g.A.
-
-11
-
-Castaña de Galicia
-
-g.g.A.
-
-16
-
-Cebreiro
-
-g.U.
-
-13
-
-Cecina de León
-
-g.g.A.
-
-12
-
-Cereza del Jerte
-
-g.U.
-
-16
-
-Cerezas de la Montaña de Alicante
-
-g.g.A.
-
-16
-
-Chirimoya de la Costa tropical
-de Granada-Malaga
-
-g.U.
-
-16
-
-Chorizo de Cantimpalos
-
-g.g.A.
-
-12
-
-Chorizo Riojano
-
-g.g.A.
-
-12
-
-Chosco de Tineo
-
-g.g.A.
-
-12
-
-Chufa de Valencia
-
-g.U.
-
-18
-
-Cítricos Valencianos;
-Cítrics Valencians
-
-g.g.A.
-
-16
-
-Clementinas de las Tierras
-del Ebro; Clementines
-de les Terres de l’Ebre
-
-g.g.A.
-
-16
-
-Coliflor de Calahorra
-
-g.g.A.
-
-16
-
-Cordero de Extremadura
-
-g.g.A.
-
-11
-
-Cordero de Navarra; Nafarroako Arkumea
-
-g.g.A.
-
-11
-
-Cordero Manchego
-
-g.g.A.
-
-11
-345
-
-0.916.026.81
-
-Name
-
-Landwirtschaftliche Produktion
-
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
-
-Erzeugnisart
-
-Dehesa de Extremadura
-
-g.U.
-
-12
-
-Ensaimada de Mallorca; Ensaimada mallorquina
-
-g.g.A.
-
-24
-
-Espárrago de Huétor-Tájar
-
-g.g.A.
-
-16
-
-Espárrago de Navarra
-
-g.g.A.
-
-16
-
-Estepa
-
-g.U.
-
-15
-
-Faba Asturiana
-
-g.g.A.
-
-16
-
-Faba de Lourenzá
-
-g.g.A.
-
-16
-
-Gamoneu; Gamonedo
-
-g.U.
-
-13
-
-Garbanzo de Fuentesaúco
-
-g.g.A.
-
-16
-
-Gata-Hurdes
-
-g.U.
-
-15
-
-Grelos de Galicia
-
-g.g.A.
-
-16
-
-Guijuelo
-
-g.U.
-
-12
-
-Idiazábal
-
-g.U.
-
-13
-
-Jamón de Huelva
-
-g.U.
-
-12
-
-Jamón de Teruel
-
-g.U.
-
-12
-
-Jamón de Trevélez
-
-g.g.A.
-
-12
-
-Jijona
-
-g.g.A.
-
-24
-
-Judías de El Barco de Ávila
-
-g.g.A.
-
-16
-
-Kaki Ribera del Xúquer
-
-g.U.
-
-16
-
-Lacón Gallego
-
-g.g.A.
-
-11
-
-Lechazo de Castilla y León
-
-g.g.A.
-
-11
-
-Lenteja de La Armuña
-
-g.g.A.
-
-16
-
-Lenteja Pardina de Tierra
-de Campos
-
-g.g.A.
-
-16
-
-Les Garrigues
-
-g.U.
-
-15
-
-Los Pedroches
-
-g.U.
-
-12
-
-Mahón-Menorca
-
-g.U.
-
-13
-
-Mantecadas de Astorga
-
-g.g.A.
-
-24
-
-Mantecados de Estepa
-
-g.g.A.
-
-24
-
-Mantequilla de l’Alt Urgell
-y la Cerdanya; Mantega
-de l’Alt Urgell i la Cerdanya
-
-g.U.
-
-15
-
-346
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Name
-
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
-
-Erzeugnisart
-
-Mantequilla de Soria
-
-g.U.
-
-15
-
-Manzana de Girona;
-Poma de Girona
-
-g.g.A.
-
-16
-
-Manzana Reineta del Bierzo
-
-g.U.
-
-16
-
-Mazapán de Toledo
-
-g.g.A.
-
-24
-
-Mejillón de Galicia;
-Mexillón de Galicia
-
-g.U.
-
-17
-
-Melocotón de Calanda
-
-g.U.
-
-16
-
-Melón de la Mancha
-
-g.g.A.
-
-16
-
-Melva de Andalucia
-
-g.g.A.
-
-17
-
-Miel de Galicia; Mel de Galicia
-
-g.g.A.
-
-14
-
-Miel de Granada
-
-g.U.
-
-14
-
-Miel de La Alcarria
-
-g.U.
-
-14
-
-Mongeta del Ganxet
-
-g.U.
-
-16
-
-Montes de Granada
-
-g.U.
-
-15
-
-Montes de Toledo
-
-g.U.
-
-15
-
-Montoro-Adamuz
-
-g.U.
-
-15
-
-Nísperos Callosa d’En Sarriá
-
-g.U.
-
-16
-
-Pan de Cea
-
-g.g.A.
-
-24
-
-Pan de Cruz de Ciudad Real
-
-g.g.A.
-
-24
-
-Pataca de Galicia; Patata de Galicia
-
-g.g.A.
-
-16
-
-Patatas de Prades; Patates de Prades
-
-g.g.A.
-
-16
-
-Pemento da Arnoia
-
-g.g.A.
-
-16
-
-Pemento de Herbón
-
-g.U.
-
-16
-
-Pemento de Oímbra
-
-g.g.A.
-
-16
-
-Pemento do Couto
-
-g.g.A.
-
-16
-
-Pera de Jumilla
-
-g.U.
-
-16
-
-Pera de Lleida
-
-g.U.
-
-16
-
-Peras de Rincón de Soto
-
-g.U.
-
-16
-
-Picón Bejes-Tresviso
-
-g.U.
-
-13
-
-Pimentón de la Vera
-
-g.U.
-
-18
-
-Pimentón de Murcia
-
-g.U.
-
-18
-
-Pimiento Asado del Bierzo
-
-g.g.A.
-
-16
 347
 
 0.916.026.81
@@ -21470,189 +20944,142 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Pimiento de Gernika or Gernikako Piperra
+Alubia de La Bãneza-León
 
 g.g.A.
 
-16
+Antequera
 
-Pimiento Riojano
+g.U.
+
+Arroz de Valencia /
+Arròs de València
+Arroz del Delta del Ebro /
+Arròs del Delta de l’Ebre
+Arzùa-Ulloa
+Avellana de Reus
+
+g.U.
+
+Azafrán de la Mancha
+
+g.U.
+
+Baena
+
+g.U.
+
+Berenjena de Almagro
 
 g.g.A.
 
-16
+Botillo del Bierzo
+Caballa de Andalucia
 
-Pimientos del Piquillo de Lodosa
+g.g.A.
+g.g.A.
+
+Cabrales
+Calasparra
 
 g.U.
+g.U.
 
-16
-
-Pollo y Capón del Prat
+Calçot de Valls
 
 g.g.A.
 
-11
-
-Poniente de Granada
-
-g.U.
-
-15
-
-Priego de Córdoba
-
-g.U.
-
-15
-
-Queso Casin
-
-g.U.
-
-13
-
-Queso de Flor de Guía/Queso de
-Media Flor de Guía/Queso de Guía
-
-g.U.
-
-13
-
-Queso de La Serena
-
-g.U.
-
-13
-
-Queso de l’Alt Urgell
-y la Cerdanya
-
-g.U.
-
-13
-
-Queso de Murcia
-
-g.U.
-
-13
-
-Queso de Murcia al vino
-
-g.U.
-
-13
-
-Queso de Valdeón
+Carne de Ávila
 
 g.g.A.
 
-13
-
-Queso Ibores
-
-g.U.
-
-13
-
-Queso Majorero
-
-g.U.
-
-13
-
-Queso Manchego
-
-g.U.
-
-13
-
-Queso Nata de Cantabria
-
-g.U.
-
-13
-
-Queso Palmero; Queso de la Palma
-
-g.U.
-
-13
-
-Queso Tetilla
-
-g.U.
-
-13
-
-Queso Zamorano
-
-g.U.
-
-13
-
-Quesucos de Liébana
-
-g.U.
-
-13
-
-Roncal
-
-g.U.
-
-13
-
-Salchichón de Vic; Llonganissa de Vic
+Carne de Cantabria
 
 g.g.A.
 
-12
+Carne de la Sierra
+de Guadarrama
+Carne de Morucha
+de Salamanca
+Carne de Vacuno del País
+Vasco / Euskal Okela
+Castaña de Galicia
 
-San Simón da Costa
+g.g.A.
 
-g.U.
-
-13
-
-Sidra de Asturias; Sidra d’Asturies
-
-g.U.
-
-18
-
-Sierra de Cadiz
+Cebolla Fuentes de Ebro
 
 g.U.
 
-15
-
-Sierra de Cazorla
-
-g.U.
-
-15
-
-Sierra de Segura
+Cebreiro
+Cecina de León
+Cereza del Jerte
 
 g.U.
-
-15
-
-Sierra Mágina
-
+g.g.A.
 g.U.
 
-15
+Cerezas de la Montaña
+de Alicante
+
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 348
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.U.
+g.U.
+
+g.g.A.
+g.g.A.
+g.g.A.
 
 0.916.026.81
 
@@ -21660,192 +21087,150 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Siurana
+Chirimoya de la Costa
+tropical de Granada-Malaga
+Chorizo de Cantimpalos
+Chorizo Riojano
+Chosco de Tineo
+Chufa de Valencia
 
 g.U.
 
-15
-
-Sobao Pasiego
-
-g.g.A.
-
-24
-
-Sobrasada de Mallorca
+Cítricos Valencianos /
+Cítrics Valencians
+Clementinas de las Tierras
+del Ebro / Clementines
+de les Terres de l’Ebre
+Coliflor de Calahorra
 
 g.g.A.
 
-12
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
-Tarta de Santiago
-
-g.g.A.
-
-24
-
-Ternasco de Aragón
-
-g.g.A.
-
-11
-
-Ternera Asturiana
+Cordero de Extremadura
 
 g.g.A.
 
-11
-
-Ternera de Extremadura
-
-g.g.A.
-
-11
-
-Ternera de Navarra; Nafarroako Aratxea
+Cordero de Navarra /
+Nafarroako Arkumea
+Cordero Manchego
 
 g.g.A.
 
-11
+Cordero Segureño
+Dehesa de Extremadura
+Ensaimada de Mallorca /
+Ensaimada mallorquina
 
-Ternera Gallega
+g.g.A.
+g.U.
+g.g.A.
+
+Espárrago de Huétor-Tájar
 
 g.g.A.
 
-11
+Espárrago de Navarra
 
-Torta del Casar
+g.g.A.
+
+Estepa
 
 g.U.
 
-13
-
-Turrón de Agramunt;
-Torró d’Agramunt
+Faba Asturiana
 
 g.g.A.
 
-24
-
-Turrón de Alicante
+Faba de Lourenzá
 
 g.g.A.
 
-24
+Gamoneu / Gamonedo
+Garbanzo de Escacena
 
-Uva de mesa embolsada «Vinalopó»
+g.U.
+g.g.A.
+
+Garbanzo de Fuentesaúco
+
+g.g.A.
+
+Gata-Hurdes
 
 g.U.
 
-16
+Gofio Canario
 
-Vinagre de Jerez
+g.g.A.
+
+Grelos de Galicia
+
+g.g.A.
+
+Guijuelo
 
 g.U.
 
-18
-
-Vinagre del Condado de Huelva
-
+g.g.A.
+g.g.A.
+g.g.A.
 g.U.
 
-18
-
-Kainuun rönttönen
+g.g.A.
+g.g.A.
 
 g.g.A.
 
-24
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
 
-Lapin Poron kuivaliha
-
-g.U.
-
-12
-
-Lapin Poron kylmäsavuliha
-
-g.U.
-
-12
-
-Lapin Poron liha
-
-g.U.
-
-11
-
-Lapin Puikula
-
-g.U.
-
-16
-
-Abondance
-
-g.U.
-
-13
-
-Agneau de l’Aveyron
-
-g.g.A.
-
-11
-
-Agneau de Lozère
-
-g.g.A.
-
-11
-
-Agneau de Pauillac
-
-g.g.A.
-
-11
-
-Agneau du Périgord
-
-g.g.A.
-
-11
-
-Agneau de Sisteron
-
-g.g.A.
-
-11
-
-Agneau du Bourbonnais
-
-g.g.A.
-
-11
-
-Agneau du Limousin
-
-g.g.A.
-
-11
-
-Agneau du Poitou-Charentes
-
-g.g.A.
-
-11
-
-Agneau du Quercy
-
-g.g.A.
-
-11
 349
 
 0.916.026.81
@@ -21854,190 +21239,142 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Ail blanc de Lomagne
+Idiazábal
+Jamón de Huelva
+Jamón de Serón
+Jamón de Teruel /
+Paleta de Teruel
+Jamón de Trevélez
+Jijona
+
+g.U.
+g.U.
+g.g.A.
+g.U.
+
+Käse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.g.A.
+g.g.A.
+
+Judías de El Barco de Ávila
 
 g.g.A.
 
-16
+Kaki Ribera del Xúquer
 
-Ail de la Drôme
+g.U.
+
+Lacón Gallego
 
 g.g.A.
 
-16
-
-Ail rose de Lautrec
+Lechazo de Castilla y León
 
 g.g.A.
 
-16
-
-Anchois de Collioure
+Lenteja de La Armuña
 
 g.g.A.
 
-17
-
-Asperge des sables des Landes
-
-g.g.A.
-
-16
-
-Banon
-
-g.U.
-
-13
-
-Barèges-Gavarnie
-Beaufort
-
-–
-
-g.U.
-
-11
-
-g.U.
-
-13
-
-Bergamote(s) de Nancy
+Lenteja de Tierra
+de Campos
+Les Garrigues
 
 g.g.A.
 
-24
-
-Beurre Charentes-Poitou; Beurre des Charentes; Beurre des DeuxSèvres
-
-g.U.
-
-15
-
-Beurre d’Isigny
+Los Pedroches
+Mahón-Menorca
+Mantecadas de Astorga
 
 g.U.
-
-15
-
-Bleu d’Auvergne
-
 g.U.
+g.g.A.
 
-13
-
-Bleu de Gex Haut-Jura;
-Bleu de Septmoncel
-
-g.U.
-
-13
-
-Bleu des Causses
-
-g.U.
-
-13
-
-Bleu du Vercors-Sassenage
-
-g.U.
-
-13
-
-Bœuf charolais du Bourbonnais
+Mantecados de Estepa
 
 g.g.A.
 
-11
-
-Bœuf de Bazas
-
-g.g.A.
-
-11
-
-Bœuf de Chalosse
-
-g.g.A.
-
-11
-
-Bœuf de Vendée
-
-g.g.A.
-
-11
-
-Bœuf du Maine
-
-g.g.A.
-
-11
-
-Boudin blanc de Rethel
-
-g.g.A.
-
-12
-
-Brie de Meaux
+Mantequilla de l’Alt Urgell
+y la Cerdanya / Mantega de
+l’Alt Urgell i la Cerdanya
+Mantequilla de Soria
 
 g.U.
 
-13
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fette (Butter, Margarine,
+Öle usw.)
 
-Brie de Melun
-
-g.U.
-
-13
-
-Brioche vendéenne
+Manzana de Girona /
+Poma de Girona
+Manzana Reineta
+del Bierzo
+Mazapán de Toledo
 
 g.g.A.
 
-24
-
-Brocciu Corse; Brocciu
-
-g.U.
-
-13
-
-Camembert de Normandie
+Mejillón de Galicia /
+Mexillón de Galicia
 
 g.U.
 
-13
-
-Canard à foie gras du Sud-Ouest
-(Chalosse, Gascogne, Gers, Landes, Périgord, Quercy)
-
-g.g.A.
-
-12
-
-Cantal; Fourme de Cantal; Cantalet
+Melocotón de Calanda
 
 g.U.
-
-13
-
-Chabichou du Poitou
-
-g.U.
-
-13
 
 350
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+g.U.
+
+g.U.
+g.g.A.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 0.916.026.81
 
@@ -22045,178 +21382,145 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Chaource
-
-g.U.
-
-13
-
-Chasselas de Moissac
-
-g.U.
-
-16
-
-Chevrotin
-
-g.U.
-
-13
-
-Cidre de Bretagne; Cidre Breton
+Melón de la Mancha
 
 g.g.A.
 
-18
-
-Cidre de Normandie; Cidre Normand
+Melva de Andalucia
 
 g.g.A.
 
-18
-
-Clémentine de Corse
-
-g.g.A.
-
-16
-
-Coco de Paimpol
-
-g.U.
-
-16
-
-Comté
-
-g.U.
-
-13
-
-Coquille Saint-Jacques des Côtes
-d’Armor
+Miel de Galicia /
+Mel de Galicia
+Miel de Granada
 
 g.g.A.
 
-17
-
-Cornouaille
+Miel de La Alcarria
 
 g.U.
 
-18
-
-Crème d’Isigny
+Miel de Tenerife
 
 g.U.
 
-14
+Mongeta del Ganxet
 
-Crème fraîche fluide d’Alsace
+g.U.
+
+Montes de Granada
+
+g.U.
+
+Montes de Toledo
+
+g.U.
+
+Montoro-Adamuz
+
+g.U.
+
+Nísperos Callosa d’En
+Sarriá
+Pa de Pagès Català
+
+g.U.
+
+Pan de Alfacar
 
 g.g.A.
 
-14
-
-Crottin de Chavignol; Chavignol
-
-g.U.
-
-13
-
-Dinde de Bresse
-
-g.U.
-
-11
-
-Domfront
-
-g.U.
-
-18
-
-Epoisses
-
-g.U.
-
-13
-
-Farine de blé noir de Bretagne/
-Farine de blé noir de Bretagne –
-Gwinizh du Breizh
+Pan de Cea
 
 g.g.A.
 
-16
-
-Farine de châtaigne corse/ Farina castagnina corsa
-
-g.U.
-
-16
-
-Farine de Petit Epeautre
-de Haute Provence
+Pan de Cruz de Ciudad Real
 
 g.g.A.
 
-16
-
-Figue de Solliès
+Papas Antiguas de Canarias
 
 g.U.
 
-16
-
-Foin de Crau
+Pasas de Málaga
 
 g.U.
 
-31
-
-Fourme d’Ambert; Fourme de Montbrison
-
-g.U.
-
-13
-
-Fraise du Périgord
+Pataca de Galicia /
+Patata de Galicia
+Patatas de Prades /
+Patates de Prades
+Pemento da Arnoia
 
 g.g.A.
 
-16
-
-Génisse Fleur d’Aubrac
-
-g.g.A.
-
-11
-
-Haricot tarbais
-
-g.g.A.
-
-16
-
-Huile d’olive d’Aix-en-Provence
+Pemento de Herbón
 
 g.U.
 
-15
+Pemento de Mougán
 
-Huile d’olive de Corse; Huile
-d’olive de Corse-Oliu di Corsica
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 g.U.
 
-15
+g.g.A.
+
+g.g.A.
+g.g.A.
 
 351
 
@@ -22226,190 +21530,150 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Huile d’olive de Haute-Provence
-
-g.U.
-
-15
-
-Huile d’olive de la Vallée
-des Baux-de-Provence
-
-g.U.
-
-15
-
-Huile d’olive de Nice
-
-g.U.
-
-15
-
-Huile d’olive de Nîmes
-
-g.U.
-
-15
-
-Huile d’olive de Nyons
-
-g.U.
-
-15
-
-Huile essentielle de lavande
-de Haute-Provence
-
-g.U.
-
-15
-
-Huîtres Marennes Oléron
+Pemento de Oímbra
 
 g.g.A.
 
-18
-
-Jambon de Bayonne
+Pemento do Couto
 
 g.g.A.
 
-12
-
-Jambon de l’Ardèche
-
-g.g.A.
-
-12
-
-Jambon sec et noix de jambon sec
-des Ardennes
-
-g.g.A.
-
-12
-
-Kiwi de l’Adour
-
-g.g.A.
-
-16
-
-Laguiole
+Pera de Jumilla
 
 g.U.
 
-13
-
-Langres
+Pera de Lleida
 
 g.U.
 
-13
-
-Lentille vert du Puy
+Peras de Rincón de Soto
 
 g.U.
 
-16
+Picón Bejes-Tresviso
+Pimentón de la Vera
 
-Lentilles vertes du Berry
+g.U.
+g.U.
 
-g.g.A.
-
-16
-
-Lingot du Nord
-
-g.g.A.
-
-16
-
-Livarot
+Pimentón de Murcia
 
 g.U.
 
-13
-
-Mâche nantaise
+Pimiento Asado del Bierzo
 
 g.g.A.
 
-16
+Pimiento de FresnoBenavente
+Pimiento de Gernika oder
+Gernikako Piperra
+Pimiento Riojano
 
-Mâconnais
+g.g.A.
+
+Pimientos del Piquillo
+de Lodosa
+Plátano de Canarias
 
 g.U.
 
-13
+Pollo y Capón del Prat
 
-Maine-Anjou
+g.g.A.
+
+Poniente de Granada
 
 g.U.
 
-11
-
-Maroilles; Marolles
+Priego de Córdoba
 
 g.U.
 
-13
-
-Melon du Haut-Poitou
-
-g.g.A.
-
-16
-
-Melon du Quercy
-
-g.g.A.
-
-16
-
-Miel d’Alsace
-
-g.g.A.
-
-14
-
-Miel de Corse; Mele di Corsica
+Queso Camerano
+Queso Casin
+Queso de Flor de Guía /
+Queso de Media Flor de
+Guía / Queso de Guía
+Queso de La Serena
+Queso de l’Alt Urgell
+y la Cerdanya
+Queso de Murcia
+Queso de Murcia al vino
+Queso de Valdeón
+Queso Ibores
+Queso Los Beyos
 
 g.U.
-
-14
-
-Miel de Provence
-
-g.g.A.
-
-14
-
-Miel de sapin des Vosges
-
+g.U.
 g.U.
 
-14
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Käse
 
-Mirabelles de Lorraine
+g.U.
+g.U.
 
+Käse
+Käse
+
+g.U.
+g.U.
+g.g.A.
+g.U.
 g.g.A.
 
-16
-
-Mogette de Vendée
-
-g.g.A.
-
-16
+Käse
+Käse
+Käse
+Käse
+Käse
 
 352
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
+g.g.A.
+
+g.g.A.
 
 0.916.026.81
 
@@ -22417,185 +21681,142 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Mont d’or; Vacherin
-du Haut-Doubs
+Transkription in lateinischen
+Buchstaben
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
+Queso Majorero
+Queso Manchego
+Queso Nata de Cantabria
+Queso Palmero /
+Queso de la Palma
+Queso Tetilla
+Queso Zamorano
+Quesucos de Liébana
+Roncal
+Salchichón de Vic /
+Llonganissa de Vic
+San Simón da Costa
+Sidra de Asturias /
+Sidra d’Asturies
+Sierra de Cadiz
+
+g.U.
+g.U.
+g.U.
 g.U.
 
-13
+Käse
+Käse
+Käse
+Käse
 
-Morbier
+g.U.
+g.U.
+g.U.
+g.U.
+g.g.A.
+
+Käse
+Käse
+Käse
+Käse
+Fleischerzeugnisse
+
+g.U.
+g.U.
+
+Sierra de Cazorla
 
 g.U.
 
-13
-
-Moules de Bouchot de la Baie
-du Mont-Saint-Michel
+Sierra de Segura
 
 g.U.
 
-17
+Sierra Mágina
 
-Moutarde de Bourgogne
+g.U.
+
+Siurana
+
+g.U.
+
+Sobao Pasiego
 
 g.g.A.
 
-26
+Sobrasada de Mallorca
+Tarta de Santiago
 
-Munster; Munster-Géromé
+g.g.A.
+g.g.A.
 
-g.U.
-
-13
-
-Muscat du Ventoux
-
-g.U.
-
-16
-
-Neufchâtel
-
-g.U.
-
-13
-
-Noix de Grenoble
-
-g.U.
-
-16
-
-Noix du Périgord
-
-g.U.
-
-16
-
-Œufs de Loué
+Ternasco de Aragón
 
 g.g.A.
 
-14
-
-Oie d’Anjou
+Ternera Asturiana
 
 g.g.A.
 
-11
-
-Oignon doux des Cévennes
-
-g.U.
-
-16
-
-Olive de Nice
-
-g.U.
-
-16
-
-Olive de Nîmes
-
-g.U.
-
-16
-
-Olives cassées de la Vallée
-des Baux-de-Provence
-
-g.U.
-
-16
-
-Olives noires de la Vallée
-des Baux de Provence
-
-g.U.
-
-16
-
-Olives noires de Nyons
-
-g.U.
-
-16
-
-Ossau-Iraty
-
-g.U.
-
-13
-
-Pâtes d’Alsace
+Ternera de Extremadura
 
 g.g.A.
 
-27
-
-Pays d’Auge;
-Pays d’Auge-Cambremer
-
-g.U.
-
-18
-
-Pélardon
-
-g.U.
-
-13
-
-Petit Épeautre de Haute-Provence
+Ternera de Navarra /
+Nafarroako Aratxea
+Ternera Gallega
 
 g.g.A.
 
-16
-
-Picodon
-
-g.U.
-
-13
-
-Piment d’Espelette; Piment
-d’Espelette – Ezpeletako Biperra
-
-g.U.
-
-18
-
-Pintadeau de la Drôme
+Tomate La Cañada
 
 g.g.A.
 
-11
+Torta del Casar
+Turrón de Agramunt /
+Torró d’Agramunt
 
-Poireaux de Créances
+g.U.
+g.g.A.
+
+Käse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+
+g.U.
 
 g.g.A.
 
-16
-
-Pomme de terre de l’Île de Ré
-
-g.U.
-
-16
-
-Pomme du Limousin
-
-g.U.
-
-16
 353
 
 0.916.026.81
@@ -22604,196 +21825,134 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Pommes des Alpes
-de Haute Durance
+Turrón de Alicante
 
 g.g.A.
 
-16
-
-Pommes de terre de Merville
-
-g.g.A.
-
-16
-
-Pommes et poires de Savoie
-
-g.g.A.
-
-16
-
-Pont-l’Évêque
+Uva de mesa embolsada
+„Vinalopó“
+Vinagre de Jerez
 
 g.U.
 
-13
-
-Porc d’Auvergne
-
-g.g.A.
-
-11
-
-Porc de Franche-Comté
-
-g.g.A.
-
-11
-
-Porc de la Sarthe
-
-g.g.A.
-
-11
-
-Porc de Normandie
-
-g.g.A.
-
-11
-
-Porc de Vendée
-
-g.g.A.
-
-11
-
-Porc du Limousin
-
-g.g.A.
-
-11
-
-Pouligny-Saint-Pierre
+Vinagre del Condado
+de Huelva
+Kainuun rönttönen
 
 g.U.
 
-13
+Kitkan viisas
 
-Pruneaux d’Agen; Pruneaux
-d’Agen mi-cuits
+g.U.
+
+Lapin Poron kuivaliha
+Lapin Poron kylmäsavuliha
+Lapin Poron liha
+
+g.U.
+g.U.
+g.U.
+
+Lapin Puikula
+
+g.U.
+
+Puruveden muikku
 
 g.g.A.
 
-16
+Abondance
+Agneau de lait des Pyrénées
 
-Raviole du Dauphiné
+g.U.
+g.g.A.
+
+Agneau de l’Aveyron
 
 g.g.A.
 
-27
-
-Reblochon; Reblochon de Savoie
-
-g.U.
-
-13
-
-Riz de Camargue
+Agneau de Lozère
 
 g.g.A.
 
-16
-
-Rocamadour
-
-g.U.
-
-13
-
-Roquefort
-
-g.U.
-
-13
-
-Sainte-Maure de Touraine
-
-g.U.
-
-13
-
-Saint-Nectaire
-
-g.U.
-
-13
-
-Salers
-
-g.U.
-
-13
-
-Saucisse de Morteau/
-Jésus de Morteau
+Agneau de Pauillac
 
 g.g.A.
 
-12
-
-Saucisson de l’Ardèche
+Agneau du Périgord
 
 g.g.A.
 
-12
-
-Selles-sur-Cher
-
-g.U.
-
-13
-
-Taureau de Camargue
-
-g.U.
-
-11
-
-Tome des Bauges
-
-g.U.
-
-13
-
-Tomme de Savoie
+Agneau de Sisteron
 
 g.g.A.
 
-13
-
-Tomme des Pyrénées
+Agneau du Bourbonnais
 
 g.g.A.
 
-13
-
-Valençay
-
-g.U.
-
-13
-
-Veau de l’Aveyron et du Ségala
+Agneau du Limousin
 
 g.g.A.
 
-11
-
-Veau du Limousin
+Agneau du PoitouCharentes
+Agneau du Quercy
 
 g.g.A.
 
-11
+Ail blanc de Lomagne
+
+g.g.A.
+
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 354
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+g.g.A.
+
+g.g.A.
 
 0.916.026.81
 
@@ -22801,203 +21960,143 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Volailles d’Alsace
+Ail de la Drôme
 
 g.g.A.
 
-11
-
-Volailles d’Ancenis
+Ail fumé d’Arleux
 
 g.g.A.
 
-11
-
-Volailles d’Auvergne
+Ail rose de Lautrec
 
 g.g.A.
 
-11
-
-Volailles de Bourgogne
+Anchois de Collioure
 
 g.g.A.
 
-11
+Asperge des sables
+des Landes
+Banon
+Barèges-Gavarnie
 
-Volailles de Bresse
+g.g.A.
+
+Béa du Roussillon
 
 g.U.
 
-11
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fette (Butter, Margarine,
+Öle usw.)
 
-Volailles de Bretagne
+Beaufort
+Bergamote(s) de Nancy
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.U.
+
+–
+
+g.U.
+g.g.A.
+
+Beurre Charentes-Poitou /
+Beurre des Charentes /
+Beurre des Deux-Sèvres
+Beurre de Bresse
+
+g.U.
+
+Beurre d’Isigny
+
+g.U.
+
+Bleu d’Auvergne
+Bleu de Gex Haut-Jura /
+Bleu de Septmoncel
+Bleu des Causses
+Bleu du Vercors-Sassenage
+Bœuf charolais
+du Bourbonnais
+Bœuf de Bazas
+
+g.U.
+g.U.
+
+Bœuf de Chalosse
 
 g.g.A.
 
-11
+Bœuf de Charolles
 
-Volailles de Challans
+g.U.
 
-g.g.A.
-
-11
-
-Volailles de Cholet
+Bœuf de Vendée
 
 g.g.A.
 
-11
-
-Volailles de Gascogne
+Bœuf du Maine
 
 g.g.A.
 
-11
-
-Volailles de Houdan
-
-g.g.A.
-
-11
-
-Volailles de Janzé
+Boudin blanc de Rethel
+Brie de Meaux
+Brie de Melun
 
 g.g.A.
+g.U.
+g.U.
 
-11
+g.U.
 
-Volailles de la Champagne
-
+g.U.
+g.U.
+g.g.A.
 g.g.A.
 
-11
-
-Volailles de la Drôme
-
-g.g.A.
-
-11
-
-Volailles de l’Ain
-
-g.g.A.
-
-11
-
-Volailles de Licques
-
-g.g.A.
-
-11
-
-Volailles de l’Orléanais
-
-g.g.A.
-
-11
-
-Volailles de Loué
-
-g.g.A.
-
-11
-
-Volailles de Normandie
-
-g.g.A.
-
-11
-
-Volailles de Vendée
-
-g.g.A.
-
-11
-
-Volailles des Landes
-
-g.g.A.
-
-11
-
-Volailles du Béarn
-
-g.g.A.
-
-11
-
-Volailles du Berry
-
-g.g.A.
-
-11
-
-Volailles du Charolais
-
-g.g.A.
-
-11
-
-Volailles du Forez
-
-g.g.A.
-
-11
-
-Volailles du Gatinais
-
-g.g.A.
-
-11
-
-Volailles du Gers
-
-g.g.A.
-
-11
-
-Volailles du Languedoc
-
-g.g.A.
-
-11
-
-Volailles du Lauragais
-
-g.g.A.
-
-11
-
-Volailles du Maine
-
-g.g.A.
-
-11
-
-Volailles du plateau de Langres
-
-g.g.A.
-
-11
-
-Volailles du Val de Sèvres
-
-g.g.A.
-
-11
-
-Volailles du Velay
-
-g.g.A.
-
-11
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Käse
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+Käse
+Käse
 
 355
 
@@ -23007,173 +22106,144 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Budapesti szalámi/Budapesti téliszalámi
+Brioche vendéenne
 
 g.g.A.
 
-12
+Brocciu Corse / Brocciu
+Camembert de Normandie
+Canard à foie gras du
+Sud-Ouest (Chalosse,
+Gascogne, Gers, Landes,
+Périgord, Quercy)
+Cantal / Fourme de Cantal /
+Cantalet
+Chabichou du Poitou
+Chaource
+Charolais
+Chasselas de Moissac
 
-Csabai kolbász/Csabai vastagkolbász
-
+g.U.
+g.U.
 g.g.A.
 
-12
-
-Gönci kajszibarack
-
-g.g.A.
-
-16
-
-Gyulai kolbász/Gyulai pároskolbász
-
-g.g.A.
-
-12
-
-Hajdúsági torma
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Käse
+Fleischerzeugnisse
 
 g.U.
 
-16
+Käse
 
-Magyar szürkemarha hús
+g.U.
+g.U.
+g.U.
+g.U.
+
+Châtaigne d’Ardèche
+
+g.U.
+
+Chevrotin
+Cidre de Bretagne /
+Cidre Breton
+Cidre de Normandie /
+Cidre Normand
+Clémentine de Corse
+
+g.U.
+g.g.A.
+
+Coco de Paimpol
+
+g.U.
+
+Comté
+Coppa de Corse / Coppa de
+Corse – Coppa di Corsica
+Coquille Saint-Jacques
+des Côtes d’Armor
+
+g.U.
+g.U.
+
+Käse
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleischerzeugnisse
+
+Cornouaille
+
+g.U.
+
+Crème de Bresse
+
+g.U.
+
+Crème d’Isigny
+
+g.U.
+
+Crème fraîche fluide
+d’Alsace
+Crottin de Chavignol /
+Chavignol
+Dinde de Bresse
 
 g.g.A.
 
-11
-
-Makói vöröshagyma;
-Makói hagyma
+Domfront
 
 g.U.
-
-16
-
-Szegedi fűszerpaprikaőrlemény/Szegedi paprika
-
-g.U.
-
-18
-
-Szegedi szalámi; Szegedi téliszalámi
-
-g.U.
-
-12
-
-Clare Island Salmon
-
-g.g.A.
-
-17
-
-Connemara Hill lamb;
-Uain Sléibhe Chonamara
-
-g.g.A.
-
-11
-
-Imokilly Regato
-
-g.U.
-
-13
-
-Timoleague Brown Pudding
-
-g.g.A.
-
-12
-
-Abbacchio Romano
-
-g.g.A.
-
-11
-
-Acciughe Sotto Sale del Mar Ligure
-
-g.g.A.
-
-17
-
-Aceto balsamico di Modena
-
-g.g.A.
-
-18
-
-Aceto balsamico tradizionale
-di Modena
-
-g.U.
-
-18
-
-Aceto balsamico tradizionale
-di Reggio Emilia
-
-g.U.
-
-18
-
-Aglio Bianco Polesano
-
-g.U.
-
-16
-
-Aglio di Voghiera
-
-g.U.
-
-16
-
-Agnello di Sardegna
-
-g.g.A.
-
-11
-
-Alto Crotonese
-
-g.U.
-
-15
-
-Amarene Brusche di Modena
-
-g.g.A.
-
-16
-
-Aprutino Pescarese
-
-g.U.
-
-15
-
-Arancia del Gargano
-
-g.g.A.
-
-16
-
-Arancia di Ribera
-
-g.U.
-
-16
 
 356
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
+g.g.A.
+
+g.g.A.
+
+g.U.
+g.U.
+
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
 
 0.916.026.81
 
@@ -23181,207 +22251,127 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Arancia Rossa di Sicilia
+Époisses
+Farine de blé noir de
+Bretagne / Farine de blé
+noir de Bretagne – Gwinizh
+du Breizh
+Farine de châtaigne corse /
+Farina castagnina corsa
+Farine de Petit Epeautre
+de Haute Provence
+Figue de Solliès
+
+g.U.
+g.g.A.
+
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+g.U.
+
+Fin Gras / Fin Gras
+du Mézenc
+Foin de Crau
+Fourme d’Ambert /
+Fourme de Montbrison
+Fraise du Périgord
+
+g.U.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Heu
+Käse
+
+Fraises de Nîmes
 
 g.g.A.
 
-16
-
-Asiago
-
-g.U.
-
-13
-
-Asparago Bianco di Bassano
-
-g.U.
-
-16
-
-Asparago bianco di Cimadolmo
+Gâche vendéenne
 
 g.g.A.
 
-16
-
-Asparago di Badoere
+Génisse Fleur d’Aubrac
 
 g.g.A.
 
-16
-
-Asparago verde di Altedo
-
-g.g.A.
-
-16
-
-Basilico Genovese
-
-g.U.
-
-16
-
-Bergamotto di Reggio Calabria –
-Olio essenziale
-
-g.U.
-
-32
-
-Bitto
-
-g.U.
-
-13
-
-Bra
-
-g.U.
-
-13
-
-Bresaola della Valtellina
+Gruyère121
+Haricot tarbais
 
 g.g.A.
-
-12
-
-Brisighella
-
-g.U.
-
-15
-
-Brovada
-
-g.U.
-
-16
-
-Bruzio
-
-g.U.
-
-15
-
-Caciocavallo Silano
-
-g.U.
-
-13
-
-Canestrato di Moliterno
-
 g.g.A.
 
-13
-
-Canestrato Pugliese
-
-g.U.
-
-13
-
-Canino
-
-g.U.
-
-15
-
-Capocollo di Calabria
+Huile d’olive d’Aix-enProvence
+Huile d’olive de Corse /
+Huile d’olive de Corse-Oliu
+di Corsica
+Huile d’olive
+de Haute-Provence
+Huile d’olive de la Vallée
+des Baux-de-Provence
+Huile d’olive de Nice
 
 g.U.
 
-12
-
-Cappero di Pantelleria
-
-g.g.A.
-
-16
-
-Carciofo Brindisino
-
-g.g.A.
-
-16
-
-Carciofo di Paestum
-
-g.g.A.
-
-16
-
-Carciofo Romanesco del Lazio
-
-g.g.A.
-
-16
-
-Carciofo Spinoso di Sardegna
-Carota dell’Altopiano del Fucino
-
-–
+Huile d’olive de Nîmes
 
 g.U.
 
-16
+121
+
+Transkription in lateinischen
+Buchstaben
 
 g.g.A.
-
-16
-
-Carota Novella di Ispica
-
-g.g.A.
-
-16
-
-Cartoceto
-
 g.U.
 
-15
-
-Casatella Trevigiana
+g.U.
+g.U.
+g.g.A.
 
 g.U.
-
-13
-
-Casciotta d’Urbino
-
+g.U.
+g.U.
 g.U.
 
-13
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
 
-g.g.A.
-
-16
-
-Castagna del Monte Amiata
-
-g.g.A.
-
-16
-
-Castagna di Montella
-
-g.g.A.
-
-16
-
-Castagna Cuneo
-
-–
+Die Modalitäten für die Verwendung der g.g.A. Gruyère sind in den Erwägungsgründen 8
+und 9 der Durchführungsverordnung (EU) Nr. 110/2013 der Kommission vom 6. Februar
+2013 zur Eintragung einer Bezeichnung in das Verzeichnis der geschützten Ursprungsbezeichnungen und der geschützten geografischen Angaben [Gruyère (g.g.A.] (ABl. L 36
+vom 7.2.2013, S. 1) beschrieben.
 
 357
 
@@ -23391,207 +22381,153 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Castagna di Vallerano
+Huile d’olive de Nyons
 
 g.U.
 
-16
-
-Castelmagno
-
-g.U.
-
-13
-
-Chianti Classico
+Huile essentielle de lavande
+de Haute-Provence
+Huîtres Marennes Oléron
 
 g.U.
 
-15
+Jambon de Bayonne
+Jambon sec de Corse /
+Jambon sec de Corse –
+Prisuttu
+Jambon de l’Ardèche
+Jambon de Vendée
+Jambon sec et noix de
+jambon sec des Ardennes
+Kiwi de l’Adour
 
-Ciauscolo
+g.g.A.
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.g.A.
+g.g.A.
+g.g.A.
+
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
 
 g.g.A.
 
-12
-
-Cilento
-
-g.U.
-
-15
-
-Ciliegia dell’Etna
+Laguiole
+Langres
+Lentille vert du Puy
 
 g.U.
+g.U.
+g.U.
 
-16
-
-Ciliegia di Marostica
+Lentilles vertes du Berry
 
 g.g.A.
 
-16
-
-Cipolla Rossa di Tropea Calabria
+Lingot du Nord
 
 g.g.A.
 
-16
-
-Cipollotto Nocerino
+Livarot
+Lonzo de Corse /
+Lonzo de Corse – Lonzu
+Mâche nantaise
 
 g.U.
+g.U.
 
-16
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleischerzeugnisse
 
-Clementine del Golfo di Taranto
+Mâconnais
+Maine – Anjou
+
+g.U.
+g.U.
+
+Maroilles / Marolles
+Melon de Guadeloupe
+
+g.U.
+g.g.A.
+
+Melon du Haut-Poitou
 
 g.g.A.
 
-16
-
-Clementine di Calabria
+Melon du Quercy
 
 g.g.A.
 
-16
-
-Collina di Brindisi
-
-g.U.
-
-15
-
-Colline di Romagna
-
-g.U.
-
-15
-
-Colline Pontine
-
-g.U.
-
-15
-
-g.U.
-
-15
-
-g.U.
-
-15
-
-Colline Salernitane
-Colline Teatine
-
-–
-
-Coppa di Parma
+Miel d’Alsace
 
 g.g.A.
 
-12
-
-Coppa Piacentina
-
-g.U.
-
-12
-
-Coppia Ferrarese
-
-g.g.A.
-
-24
-
-Cotechino Modena
-
-g.g.A.
-
-12
-
-Crudo di Cuneo
+Miel de Corse /
+Mele di Corsica
+Miel de Provence
 
 g.U.
 
-12
-
-Culatello di Zibello
+Miel de sapin des Vosges
 
 g.U.
-
-12
-
-Dauno
-
-g.U.
-
-15
-
-Fagioli Bianchi di Rotonda
-
-g.U.
-
-16
-
-Fagiolo Cannellino di Atina
-
-g.U.
-
-16
-
-Fagiolo Cuneo
-
-g.g.A.
-
-16
-
-Fagiolo di Lamon della Vallata
-Bellunese
-
-g.g.A.
-
-16
-
-Fagiolo di Sarconi
-
-g.g.A.
-
-16
-
-Fagiolo di Sorana
-
-g.g.A.
-
-16
-
-Farina di castagne della Lunigiana
-
-g.U.
-
-16
-
-Farina di Neccio della Garfagnana
-
-g.U.
-
-16
-
-Farro di Monteleone di Spoleto
-
-g.U.
-
-16
 
 358
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
+
+g.g.A.
+
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
 
 0.916.026.81
 
@@ -23599,208 +22535,152 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Farro della Garfagnana
+Mirabelles de Lorraine
 
 g.g.A.
 
-16
-
-Fichi di Cosenza
-
-g.U.
-
-16
-
-Fico Bianco del Cilento
-
-g.U.
-
-16
-
-Ficodindia dell’Etna
-
-g.U.
-
-16
-
-Fiore Sardo
-
-g.U.
-
-13
-
-Fontina
-
-g.U.
-
-13
-
-Formaggella del Luinese
-
-g.U.
-
-13
-
-Formaggio di Fossa di Sogliano
-
-g.U.
-
-13
-
-Formai de Mut dell’Alta Valle
-Brembana
-
-g.U.
-
-13
-
-Fungo di Borgotaro
+Mogette de Vendée
 
 g.g.A.
 
-16
-
-Garda
-
-g.U.
-
-15
-
-Gorgonzola
+Mont d’or / Vacherin
+du Haut-Doubs
+Morbier
+Moules de Bouchot de la
+Baie du Mont-Saint-Michel
 
 g.U.
 
-13
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
 
-Grana Padano
+Moutarde de Bourgogne
+Munster / Munster-Géromé
+Muscat du Ventoux
+
+g.g.A.
+g.U.
+g.U.
+
+Neufchâtel
+Noisette de Cervione –
+Nuciola di Cervion
+Noix de Grenoble
+
+g.U.
+g.g.A.
+
+Noix du Périgord
 
 g.U.
 
-13
+Œufs de Loué
 
-Irpinia – Colline dell’Ufita
+g.g.A.
+
+Oie d’Anjou
+
+g.g.A.
+
+Oignon de Roscoff
 
 g.U.
 
-15
-
-Kiwi Latina
-
-g.g.A.
-
-16
-
-La Bella della Daunia
-
-–
+Oignon doux des Cévennes
 
 g.U.
 
-16
-
-Laghi Lombardi
-
-–
+Olive de Nice
 
 g.U.
 
-15
-
-Lametia
+Olive de Nîmes
 
 g.U.
 
-15
-
-Lardo di Colonnata
-
-g.g.A.
-
-12
-
-Lenticchia di Castelluccio di Norcia
-
-g.g.A.
-
-16
-
-Limone Costa d’Amalfi
-
-g.g.A.
-
-16
-
-Limone di Siracusa
-
-g.g.A.
-
-16
-
-Limone di Sorrento
-
-g.g.A.
-
-16
-
-Limone Femminello del Gargano
-
-g.g.A.
-
-16
-
-Limone Interdonato Messina
-
-g.g.A.
-
-16
-
-Liquirizia di Calabria
+Olives cassées de la Vallée
+des Baux-de-Provence
+Olives noires de la Vallée
+des Baux de Provence
+Olives noires de Nyons
 
 g.U.
 
-18
+Ossau-Iraty
+Pâté de Campagne Breton
+Pâtes d’Alsace
+Pays d’Auge / Pays
+d’Auge-Cambremer
+Pélardon
+Petit Épeautre de HauteProvence
 
-Lucca
+g.U.
+g.g.A.
+g.g.A.
+g.U.
+
+g.U.
+g.U.
 
 g.U.
 
-15
-
-Marrone della Valle di Susa
-
-g.g.A.
-
-16
-
-Marrone del Mugello
-
-g.g.A.
-
-16
-
-Marrone di Caprese Michelangelo
-
+g.U.
 g.U.
 
-16
-
-Marrone di Castel del Rio
-
+g.U.
 g.g.A.
 
-16
+Käse
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Senfpaste
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleischerzeugnisse
+Teigwaren
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
-Marrone di Combai
-
-g.g.A.
-
-16
 359
 
 0.916.026.81
@@ -23809,210 +22689,139 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Marrone di Roccadaspide
+Picodon
+Piment d’Espelette /
+Piment d’Espelette –
+Ezpeletako Biperra
+Pintadeau de la Drôme
+
+g.U.
+g.U.
+
+Käse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
 
 g.g.A.
 
-16
-
-Marrone di San Zeno
-
-g.U.
-
-16
-
-Marroni del Monfenera
+Poireaux de Créances
 
 g.g.A.
 
-16
-
-Mela Alto Adige; Südtiroler Apfel
+Pomelo de Corse
 
 g.g.A.
 
-16
+Pomme de terre de l’Île
+de Ré
+Pomme du Limousin
 
-Mela di Valtellina
+g.U.
+
+Pommes des Alpes
+de Haute Durance
+Pommes de terre
+de Merville
+Pommes et poires
+de Savoie
+Pont-l’Évêque
+Porc d’Auvergne
 
 g.g.A.
 
-16
-
-Mela Val di Non
-
-g.U.
-
-16
-
-Melannurca Campana
+Porc de Franche-Comté
 
 g.g.A.
 
-16
-
-Melanzana Rossa di Rotonda
-
-g.U.
-
-16
-
-Miele della Lunigiana
-
-g.U.
-
-14
-
-Miele delle Dolomiti Bellunesi
-
-g.U.
-
-14
-
-Molise
-
-g.U.
-
-15
-
-Montasio
-
-g.U.
-
-13
-
-Monte Etna
-
-g.U.
-
-15
-
-Monte Veronese
-
-g.U.
-
-13
-
-Monti Iblei
-
-g.U.
-
-15
-
-Mortadella Bologna
+Porc de la Sarthe
 
 g.g.A.
 
-11
-
-Mozzarella di Bufala Campana
-
-g.U.
-
-13
-
-Murazzano
-
-g.U.
-
-13
-
-Nocciola del Piemonte; Nocciola Piemonte
+Porc de Normandie
 
 g.g.A.
 
-16
-
-Nocciola di Giffoni
+Porc de Vendée
 
 g.g.A.
 
-16
-
-Nocciola Romana
-
-g.U.
-
-16
-
-Nocellara del Belice
-
-g.U.
-
-16
-
-Oliva Ascolana del Piceno
-
-g.U.
-
-16
-
-Pagnotta del Dittaino
-
-g.U.
-
-16
-
-Pancetta di Calabria
-
-g.U.
-
-12
-
-Pancetta Piacentina
-
-g.U.
-
-12
-
-Pane casareccio di Genzano
-
-–
+Porc du Limousin
 
 g.g.A.
 
-24
-
-Pane di Altamura
-
-–
-
-g.U.
-
-24
+Porc du Sud-Ouest
 
 g.g.A.
 
-24
-
-Pane di Matera
-Parmigiano Reggiano
-
-g.U.
-
-13
-
-Patata della Sila
+Poulet des Cévennes /
+Chapon des Cévennes
+Pouligny-Saint-Pierre
+Prés-salés de la baie
+de Somme
+Prés-salés du
+Mont-Saint-Michel
+Pruneaux d’Agen /
+Pruneaux d’Agen mi-cuits
+Raviole du Dauphiné
+Reblochon / Reblochon
+de Savoie
 
 g.g.A.
 
-16
-
-Patata di Bologna
-
-g.U.
-
-16
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Teigwaren
+Käse
 
 360
 
-–
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+g.g.A.
+g.g.A.
+g.U.
+g.g.A.
+
+g.U.
+g.U.
+g.U.
+g.g.A.
+g.g.A.
+g.U.
 
 0.916.026.81
 
@@ -24020,199 +22829,136 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Pecorino di Filiano
+Rigotte de Condrieu
+Rillettes de Tours
+Riz de Camargue
 
 g.U.
+g.g.A.
+g.g.A.
 
-13
-
-Pecorino Romano
-
-g.U.
-
-13
-
-Pecorino Sardo
-
-g.U.
-
-13
-
-Pecorino Siciliano
-
-g.U.
-
-13
-
-Pecorino Toscano
+Rocamadour
+Roquefort
+Sainte-Maure de Touraine
+Saint-Marcellin
+Saint-Nectaire
+Salers
+Saucisse de Montbéliard
+Saucisse de Morteau /
+Jésus de Morteau
+Saucisson de l’Ardèche
+Selles-sur-Cher
+Taureau de Camargue
 
 g.U.
+g.U.
+g.U.
+g.g.A.
+g.U.
+g.U.
+g.g.A.
+g.g.A.
 
-13
+Käse
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
+Fleischerzeugnisse
+Fleischerzeugnisse
 
-Penisola Sorrentina
+Tome des Bauges
+Tomme de Savoie
+Tomme des Pyrénées
+Valençay
+Veau de l’Aveyron et
+du Ségala
+Veau du Limousin
 
 g.U.
-
-15
-
-Peperone di Pontecorvo
-
+g.g.A.
+g.g.A.
 g.U.
+g.g.A.
 
-16
-
-Peperone di Senise
+Volailles d’Alsace
 
 g.g.A.
 
-16
-
-Pera dell’Emilia Romagna
+Volailles d’Ancenis
 
 g.g.A.
 
-16
-
-Pera mantovana
+Volailles d’Auvergne
 
 g.g.A.
 
-16
-
-Pesca di Leonforte
+Volailles de Bourgogne
 
 g.g.A.
 
-16
+Volailles de Bresse
 
-Pesca di Verona
+g.U.
+
+Volailles de Bretagne
 
 g.g.A.
 
-16
-
-Pesca e nettarina di Romagna
+Volailles de Challans
 
 g.g.A.
 
-16
-
-Piacentinu Ennese
-
-g.U.
-
-13
-
-Piave
-
-g.U.
-
-13
-
-Pistacchio verde di Bronte
-
-g.U.
-
-16
-
-Pomodorino del Piennolo
-del Vesuvio
-
-g.U.
-
-16
-
-Pomodoro di Pachino
+Volailles de Cholet
 
 g.g.A.
 
-16
-
-Pomodoro S. Marzano dell’Agro
-Sarnese-Nocerino
-
-g.U.
-
-16
-
-Porchetta di Ariccia
+Volailles de Gascogne
 
 g.g.A.
 
-12
-
-Pretuziano delle Colline Teramane
-
-g.U.
-
-15
-
-Prosciutto Amatriciano
+Volailles de Houdan
 
 g.g.A.
 
-12
-
-Prosciutto di Carpegna
-
+g.g.A.
 g.U.
-
-12
-
-Prosciutto di Modena
-
 g.U.
-
-12
-
-Prosciutto di Norcia
 
 g.g.A.
 
-12
+Fleischerzeugnisse
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Käse
+Käse
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
 
-Prosciutto di Parma
-
-g.U.
-
-12
-
-Prosciutto di Sauris
-
-g.g.A.
-
-12
-
-Prosciutto di S. Daniele
-
-g.U.
-
-11
-
-Prosciutto Toscano
-
-g.U.
-
-12
-
-Prosciutto Veneto Berico-Euganeo
-
-g.U.
-
-12
-
-Provolone del Monaco
-
-g.U.
-
-13
 361
 
 0.916.026.81
@@ -24221,201 +22967,137 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Provolone Valpadana
-
-g.U.
-
-13
-
-Quartirolo Lombardo
-
-g.U.
-
-13
-
-Radicchio di Chioggia
+Volailles de Janzé
 
 g.g.A.
 
-16
-
-Radicchio di Verona
+Volailles de la Champagne
 
 g.g.A.
 
-16
-
-Radicchio Rosso di Treviso
+Volailles de la Drôme
 
 g.g.A.
 
-16
-
-Radicchio Variegato
-di Castelfranco
+Volailles de l’Ain
 
 g.g.A.
 
-16
-
-Ragusano
-
-g.U.
-
-13
-
-Raschera
-
-g.U.
-
-13
-
-Ricciarelli di Siena
+Volailles de Licques
 
 g.g.A.
 
-24
-
-Ricotta di Bufala Campana
-
-g.U.
-
-14
-
-Ricotta Romana
-
-g.U.
-
-13
-
-Riso del Delta del Po
+Volailles de l’Orléanais
 
 g.g.A.
 
-16
-
-Riso di Baraggia Biellese
-e Vercellese
-
-g.U.
-
-16
-
-Riso Nano Vialone Veronese
+Volailles de Loué
 
 g.g.A.
 
-16
-
-Riviera Ligure
-
-g.U.
-
-15
-
-Robiola di Roccaverano
-
-g.U.
-
-13
-
-Sabina
-
-g.U.
-
-15
-
-Salame Brianza
-
-g.U.
-
-12
-
-Salame Cremona
+Volailles de Normandie
 
 g.g.A.
 
-12
-
-Salame di Varzi
+Volailles de Vendée
 
 g.g.A.
 
-12
-
-Salame d’oca di Mortara
+Volailles des Landes
 
 g.g.A.
 
-12
-
-Salame Piacentino
-
-g.U.
-
-12
-
-Salame S. Angelo
+Volailles du Béarn
 
 g.g.A.
 
-12
-
-Salamini italiani alla cacciatora
-
-g.U.
-
-12
-
-Salsiccia di Calabria
-
-g.U.
-
-12
-
-Salva Cremasco
-
-g.U.
-
-13
-
-Sardegna
-
-g.U.
-
-15
-
-Scalogno di Romagna
+Volailles du Berry
 
 g.g.A.
 
-16
-
-Sedano Bianco di Sperlonga
+Volailles du Charolais
 
 g.g.A.
 
-16
+Volailles du Forez
 
-Seggiano
+g.g.A.
+
+Volailles du Gatinais
+
+g.g.A.
+
+Volailles du Gers
+
+g.g.A.
+
+Volailles du Languedoc
+
+g.g.A.
+
+Volailles du Lauragais
+
+g.g.A.
+
+Volailles du Maine
+
+g.g.A.
+
+Volailles du plateau
+de Langres
+Volailles du Val de Sèvres
+
+g.g.A.
+
+Volailles du Velay
+
+g.g.A.
+
+Alföldi kamillavirágzat
 
 g.U.
 
-15
+Budapesti szalámi /
+Budapesti téliszalámi
 
-Soppressata di Calabria
+g.g.A.
 
-g.U.
-
-12
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleischerzeugnisse
 
 362
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
 
 0.916.026.81
 
@@ -24423,189 +23105,141 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Soprèssa Vicentina
-
-g.U.
-
-12
-
-Speck dell’Alto Adige; Südtiroler
-Markenspeck; Südtiroler Speck
+Csabai kolbász /
+Csabai vastagkolbász
+Gönci kajszibarack
 
 g.g.A.
 
-12
-
-Spressa delle Giudicarie
-
-g.U.
-
-13
-
-Stelvio; Stilfser
-
-g.U.
-
-13
-
-Taleggio
-
-g.U.
-
-13
-
-Tergeste
-
-g.U.
-
-15
-
-Terra di Bari
-
-g.U.
-
-15
-
-Terra d’Otranto
-
-g.U.
-
-15
-
-Terre Aurunche
-
-g.U.
-
-15
-
-Terre di Siena
-
-g.U.
-
-15
-
-Terre Tarentine
-
-g.U.
-
-15
-
-Tinca Gobba Dorata del Pianalto
-di Poirino
-
-g.U.
-
-17
-
-Toma Piemontese
-
-g.U.
-
-13
-
-Toscano
+Fleischerzeugnisse
 
 g.g.A.
 
-15
-
-Tuscia
-
-g.U.
-
-15
-
-Umbria
-
-g.U.
-
-15
-
-Uva da tavola di Canicattì
+Gyulai kolbász /
+Gyulai pároskolbász
+Hajdúsági torma
 
 g.g.A.
 
-16
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
 
-Uva da tavola di Mazzarrone
+Kalocsai fűszerpaprika
+örlemény
+Magyar szürkemarha hús
+
+g.U.
+
+Makói vöröshagyma /
+Makói hagyma
+Szegedi fűszerpaprikaőrlemény / Szegedi paprika
+Szegedi szalámi /
+Szegedi téliszalámi
+Szentesi paprika
+
+g.U.
+
+Szőregi rózsatő
+Clare Island Salmon
+
+g.g.A.
+g.g.A.
+
+Connemara Hill lamb /
+Uain Sléibhe Chonamara
+Imokilly Regato
+Timoleague Brown Pudding
+Waterford Blaa / Blaa
 
 g.g.A.
 
-16
-
-Val di Mazara
-
-g.U.
-
-15
-
-Valdemone
-
-g.U.
-
-15
-
-Valle d’Aosta Fromadzo
-
-g.U.
-
-13
-
-Valle d’Aosta Jambon de Bosses
-
-g.U.
-
-12
-
-Valle d’Aosta Lard d’Arnad
-
-g.U.
-
-12
-
-Valle del Belice
-
-g.U.
-
-15
-
-Valli Trapanesi
-
-g.U.
-
-15
-
-Valtellina Casera
-
-g.U.
-
-13
-
-Vastedda della valle del Belìce
-
-g.U.
-
-13
-
-Veneto Valpolicella, Veneto
-Euganei e Berici, Veneto del Grappa
-
-g.U.
-
-15
-
-Vitellone bianco dell’Appennino
-Centrale
+Abbacchio Romano
 
 g.g.A.
 
-11
+Acciughe Sotto Sale
+del Mar Ligure
+
+g.g.A.
+
+Aceto balsamico di Modena
+
+g.g.A.
+
+Aceto balsamico
+tradizionale di Modena
+Aceto balsamico tradizionale di Reggio Emilia
+Aglio Bianco Polesano
+
+g.U.
+
+Aglio di Voghiera
+
+g.U.
+
+Agnello del Centro Italia
+
+g.g.A.
+
+g.U.
+
+g.g.A.
+
+g.U.
+g.U.
+g.g.A.
+
+g.U.
+g.g.A.
+g.g.A.
+
+g.U.
+g.U.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Blumen und Zierpflanzen
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
 
 363
 
@@ -24615,187 +23249,151 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Zafferano dell’Aquila
+Agnello di Sardegna
+
+g.g.A.
+
+Alto Crotonese
 
 g.U.
 
-18
+Amarene Brusche
+di Modena
+Aprutino Pescarese
 
-Zafferano di San Gimignano
+g.g.A.
+
+Arancia del Gargano
+
+g.g.A.
+
+Arancia di Ribera
 
 g.U.
 
-18
+Arancia Rossa di Sicilia
 
-Zafferano di sardegna
+g.g.A.
+
+Asiago
+Asparago Bianco
+di Bassano
+Asparago bianco
+di Cimadolmo
+Asparago di Badoere
+
+g.U.
+g.U.
+
+Asparago verde di Altedo
+
+g.g.A.
+
+Basilico Genovese
 
 g.U.
 
-17
-
-Zampone Modena
-
-g.g.A.
-
-12
-
-Beurre rose – Marque nationale
-du Grand-Duché de Luxembourg
+Bergamotto di Reggio
+Calabria – Olio essenziale
+Bitto
+Bra
+Bresaola della Valtellina
+Brisighella
 
 g.U.
 
-15
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Ätherische Öle
 
-Miel – Marque nationale
-du Grand-Duché de Luxembourg
-
-g.U.
-
-14
-
-Salaisons fumées, marque nationale
-du Grand-Duché de Luxembourg
-
-g.g.A.
-
-12
-
-Viande de porc, marque nationale
-du Grand-Duché de Luxembourg
-
-g.g.A.
-
-11
-
-Boeren-Leidse met sleutels
-
-g.U.
-
-13
-
-Edam Holland
-
-g.g.A.
-
-13
-
-Gouda Holland
-
-g.g.A.
-
-13
-
-Kanterkaas; Kanternagelkaas;
-Kanterkomijnekaas
+Brovada
 
 g.U.
 
-13
-
-Noord-Hollandse Edammer
+Bruzio
 
 g.U.
 
-13
-
-Noord-Hollandse Gouda
-
-g.U.
-
-13
-
-Opperdoezer Ronde
+Caciocavallo Silano
+Canestrato di Moliterno
+Canestrato Pugliese
+Canino
 
 g.U.
-
-16
-
-Westlandse druif
-
 g.g.A.
-
-16
-
-Andruty Kaliskie
-
-g.g.A.
-
-24
-
-Bryndza Podhalańska
-
+g.U.
 g.U.
 
-13
-
-Chleb prądnicki
-
-g.g.A.
-
-24
-
-Fasola korczyńska
-
-g.g.A.
-
-16
-
-Fasola Piękny Jaś z Doliny
-Dunajca/Fasola z Doliny Dunajca
+Capocollo di Calabria
+Cappero di Pantelleria
 
 g.U.
-
-16
-
-Jabłka grójeckie
-
 g.g.A.
 
-16
-
-Jabłka łąckie
+Carciofo Brindisino
 
 g.g.A.
-
-16
-
-Karp zatorski
-
-g.U.
-
-17
-
-Kiełbasa lisiecka
-
-g.g.A.
-
-12
-
-Kołocz śląski/kołacz śląski
-
-g.g.A.
-
-24
-
-Miód drahimski
-
-g.g.A.
-
-14
-
-Miód kurpiowski
-
-g.g.A.
-
-14
 
 364
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+g.g.A.
+g.g.A.
+
+g.U.
+g.U.
+g.g.A.
+g.U.
+
+Käse
+Käse
+Fleischerzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
 
 0.916.026.81
 
@@ -24803,188 +23401,153 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Miód wrzosowy z Borów Dolnośląskich
+Carciofo di Paestum
 
 g.g.A.
 
-14
-
-Obwarzanek krakowski
-
-g.g.A.
-
-24
-
-Oscypek
-
-g.U.
-
-13
-
-Podkarpacki miód spadziowy
-
-g.U.
-
-14
-
-Redykołka
-
-g.U.
-
-13
-
-Rogal świętomarciński
+Carciofo Romanesco
+del Lazio
+Carciofo Spinoso
+di Sardegna
+Carota dell’Altopiano
+del Fucino
+Carota Novella di Ispica
 
 g.g.A.
 
-24
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
 
-Śliwka szydłowska
+g.U.
+–
+
+g.g.A.
+g.g.A.
+
+Cartoceto
+
+g.U.
+
+Casatella Trevigiana
+Casciotta d’Urbino
+Castagna Cuneo
+
+g.U.
+g.U.
+g.g.A.
+
+–
+
+Castagna del Monte Amiata
 
 g.g.A.
 
-16
-
-Suska sechlońska
+Castagna di Montella
 
 g.g.A.
 
-16
+Castagna di Vallerano
 
-Truskawka kaszubska lub Kaszëbskô malëna
+g.U.
+
+Castelmagno
+Chianti Classico
+
+g.U.
+g.U.
+
+Ciauscolo
+Cilento
+
+g.g.A.
+g.U.
+
+Ciliegia dell’Etna
+
+g.U.
+
+Ciliegia di Marostica
 
 g.g.A.
 
-16
-
-Wielkopolski ser smażony
+Ciliegia di Vignola
 
 g.g.A.
 
-13
-
-Wiśnia nadwiślanka
+Cinta Senese
 
 g.U.
 
-16
-
-Alheira de Barroso-Montalegre
+Cipolla Rossa di Tropea
+Calabria
+Cipollotto Nocerino
 
 g.g.A.
 
-12
-
-Alheira de Vinhais
-
-g.g.A.
-
-12
-
-Ameixa d’Elvas
-
-g.U.
-
-16
-
-Amêndoa Douro
-
-g.U.
-
-16
-
-Ananás dos Açores/São Miguel
-
-g.U.
-
-16
-
-Anona da Madeira
-
-g.U.
-
-16
-
-Arroz Carolino Lezírias Ribatejanas
+Clementine del Golfo
+di Taranto
+Clementine di Calabria
 
 g.g.A.
 
-16
-
-Azeite de Moura
+Collina di Brindisi
 
 g.U.
 
-15
-
-Azeite de Trás-os-Montes
-
 g.U.
-
-15
-
-Azeite do Alentejo Interior
-
-g.U.
-
-14
-
-Azeites da Beira Interior (Azeite da
-Beira Alta, Azeite da Beira Baixa)
-
-g.U.
-
-15
-
-Azeites do Norte Alentejano
-
-g.U.
-
-15
-
-Azeites do Ribatejo
-
-g.U.
-
-15
-
-Azeitona de conserva Negrinha
-de Freixo
-
-g.U.
-
-16
-
-Azeitonas de Conserva de Elvas
-e Campo Maior
-
-g.U.
-
-16
-
-Batata de Trás-os-montes
 
 g.g.A.
 
-16
-
-Batata doce de Aljezur
-
-g.g.A.
-
-16
-
-Borrego da Beira
-
-g.g.A.
-
-11
 365
 
 0.916.026.81
@@ -24993,195 +23556,149 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Borrego de Montemor-o-Novo
+Colline di Romagna
+
+g.U.
+
+Colline Pontine
+
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleischerzeugnisse
+Fisch, Muscheln und Schalentiere, frisch und Erzeugnisse daraus
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+Colline Salernitane
+
+Transkription in lateinischen
+Buchstaben
+
+–
+
+g.U.
+
+Colline Teatine
+
+g.U.
+
+Coppa di Parma
+Coppa Piacentina
+Coppia Ferrarese
+
+g.g.A.
+g.U.
+g.g.A.
+
+Cotechino Modena
+Cozza di Scardovari
+
+g.g.A.
+g.U.
+
+Crudo di Cuneo
+Culatello di Zibello
+Dauno
+
+g.U.
+g.U.
+g.U.
+
+Fagioli Bianchi di Rotonda
+
+g.U.
+
+Fagiolo Cannellino di Atina
+
+g.U.
+
+Fagiolo Cuneo
 
 g.g.A.
 
-11
-
-Borrego do Baixo Alentejo
-
-g.g.A.
-
-11
-
-Borrego do Nordeste Alentejano
+Fagiolo di Lamon della
+Vallata Bellunese
+Fagiolo di Sarconi
 
 g.g.A.
 
-11
-
-Borrego Serra da Estrela
-
-g.U.
-
-11
-
-Borrego Terrincho
-
-g.U.
-
-11
-
-Butelo de Vinhais; Bucho de Vinhais; Chouriço de Ossos de Vinhais
+Fagiolo di Sorana
 
 g.g.A.
 
-12
-
-Cabrito da Beira
-
-g.g.A.
-
-11
-
-Cabrito da Gralheira
-
-g.g.A.
-
-11
-
-Cabrito das Terras Altas do Minho
-
-g.g.A.
-
-11
-
-Cabrito de Barroso
-
-g.g.A.
-
-11
-
-Cabrito Transmontano
+Farina di castagne della
+Lunigiana
+Farina di Neccio della
+Garfagnana
+Farro di Monteleone
+di Spoleto
+Farro della Garfagnana
 
 g.U.
 
-11
-
-Cacholeira Branca de Portalegre
-
-g.g.A.
-
-12
-
-Carnalentejana
+Fichi di Cosenza
 
 g.U.
 
-11
-
-Carne Arouquesa
+Fico Bianco del Cilento
 
 g.U.
 
-11
-
-Carne Barrosã
+Ficodindia dell’Etna
 
 g.U.
-
-11
-
-Carne Cachena da Peneda
-
-g.U.
-
-11
-
-Carne da Charneca
-
-g.U.
-
-11
-
-Carne de Bísaro Transmonano;
-Carne de Porco Transmontano
-
-g.U.
-
-11
-
-Carne de Bovino Cruzado dos
-Lameiros do Barroso
-
-g.g.A.
-
-11
-
-Carne de Porco Alentejano
-
-g.U.
-
-11
-
-Carne dos Açores
-
-g.g.A.
-
-11
-
-Carne Marinhoa
-
-g.U.
-
-11
-
-Carne Maronesa
-
-g.U.
-
-11
-
-Carne Mertolenga
-
-g.U.
-
-11
-
-Carne Mirandesa
-
-g.U.
-
-11
-
-Castanha da Terra Fria
-
-g.U.
-
-16
-
-Castanha de Padrela
-
-g.U.
-
-16
-
-Castanha dos Soutos da Lapa
-
-g.U.
-
-16
-
-Castanha Marvão-Portalegre
-
-g.U.
-
-16
-
-Cereja da Cova da Beira
-
-g.g.A.
-
-16
 
 366
+
+g.g.A.
+
+g.U.
+g.U.
+g.g.A.
 
 0.916.026.81
 
@@ -25189,168 +23706,155 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Cereja de São Julião-Portalegre
+Ficodindia di San Cono
 
 g.U.
 
-16
+Fiore Sardo
+Fontina
+Formaggella del Luinese
+Formaggio di Fossa
+di Sogliano
+Formai de Mut dell’Alta
+Valle Brembana
+Fungo di Borgotaro
 
-Chouriça de carne
-de Barroso-Montalegre
+g.U.
+g.U.
+g.U.
+g.U.
 
-g.g.A.
-
-12
-
-Chouriça de Carne de Vinhais;
-Linguiça de Vinhais
-
-g.g.A.
-
-12
-
-Chouriça doce de Vinhais
-
-g.g.A.
-
-12
-
-Chouriço azedo de Vinhais; Azedo de Vinhais; Chouriço
-de Pão de Vinhais
-
-g.g.A.
-
-12
-
-Chouriço de Abóbora
-de Barroso-Montalegre
-
-g.g.A.
-
-12
-
-Chouriço de Carne de Estremoz
-e Borba
-
-g.g.A.
-
-12
-
-Chouriço de Portalegre
-
-g.g.A.
-
-12
-
-Chouriço grosso de Estremoz
-e Borba
-
-g.g.A.
-
-12
-
-Chouriço Mouro de Portalegre
-
-g.g.A.
-
-12
-
-Citrinos do Algarve
-
-g.g.A.
-
-16
-
-Cordeiro Bragançano
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Käse
+Käse
+Käse
 
 g.U.
 
-11
-
-Cordeiro de Barroso; Anho de Barroso; Cordeiro de leite de
-Barroso
+Käse
 
 g.g.A.
 
-11
-
-Farinheira de Estremoz e Borba
-
-g.g.A.
-
-12
-
-Farinheira de Portalegre
-
-g.g.A.
-
-12
-
-Linguiça de Portalegre
-
-g.g.A.
-
-12
-
-Linguiça do Baixo Alentejo; Chouriço de carne do Baixo Alentejo
-
-g.g.A.
-
-12
-
-Lombo Branco de Portalegre
-
-g.g.A.
-
-12
-
-Lombo Enguitado de Portalegre
-
-g.g.A.
-
-12
-
-Maçã Bravo de Esmolfe
+Garda
 
 g.U.
 
-16
+Gorgonzola
+Grana Padano
+Insalata di Lusia
 
-Maçã da Beira Alta
-
+g.U.
+g.U.
 g.g.A.
 
-16
-
-Maçã da Cova da Beira
-
-g.g.A.
-
-16
-
-Maçã de Alcobaça
-
-g.g.A.
-
-16
-
-Maçã de Portalegre
-
-g.g.A.
-
-16
-
-Maracujá dos Açores/S. Miguel
+Irpinia – Colline dell’Ufita
 
 g.U.
 
-16
+Kiwi Latina
+
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+
+La Bella della Daunia
+
+–
+
+g.U.
+
+Laghi Lombardi
+
+–
+
+g.U.
+
+Lametia
+
+g.U.
+
+Lardo di Colonnata
+Lenticchia di Castelluccio
+di Norcia
+Limone Costa d’Amalfi
+
+g.g.A.
+g.g.A.
+
+Limone di Rocca Imperiale
+
+g.g.A.
+
+Limone di Siracusa
+
+g.g.A.
+
+Limone di Sorrento
+
+g.g.A.
+
+Limone Femminello
+del Gargano
+Limone Interdonato
+Messina
+Liquirizia di Calabria
+
+g.g.A.
+
+Lucca
+
+g.U.
+
+g.g.A.
+
+g.g.A.
+g.U.
+
 367
 
 0.916.026.81
@@ -25359,182 +23863,153 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Mel da Serra da Lousã
+Maccheroncini
+di Campofilone
+Marrone della Valle di Susa
+
+g.g.A.
+
+Teigwaren
+
+g.g.A.
+
+Marrone del Mugello
+
+g.g.A.
+
+Marrone di Caprese
+Michelangelo
+Marrone di Castel del Rio
 
 g.U.
 
-14
+Marrone di Combai
 
-Mel da Serra de Monchique
+g.g.A.
+
+Marrone di Roccadaspide
+
+g.g.A.
+
+Marrone di San Zeno
 
 g.U.
 
-14
+Marroni del Monfenera
 
-Mel da Terra Quente
+g.g.A.
+
+Mela Alto Adige /
+Südtiroler Apfel
+Mela di Valtellina
+
+g.g.A.
+
+Mela Rossa Cuneo
+
+g.g.A.
+
+Mela Val di Non
 
 g.U.
 
-14
+Melannurca Campana
 
-Mel das Terras Altas do Minho
+g.g.A.
+
+Melanzana Rossa
+di Rotonda
+Melone Mantovano
 
 g.U.
 
-14
-
-Mel de Barroso
+Miele della Lunigiana
 
 g.U.
 
-14
-
-Mel do Alentejo
-
-g.U.
-
-14
-
-Mel do Parque de Montezinho
+Miele delle Dolomiti
+Bellunesi
+Miele Varesino
 
 g.U.
 
-14
-
-Mel do Ribatejo Norte (Serra
-d’Aire, Albufeira de Castelo de
-Bode, Bairro, Alto Nabão)
+Molise
 
 g.U.
 
-14
-
-Mel dos Açores
-
-g.U.
-
-14
-
-Morcela de Assar de Portalegre
-
-g.g.A.
-
-12
-
-Morcela de Cozer de Portalegre
-
-g.g.A.
-
-12
-
-Morcela de Estremoz e Borba
-
-g.g.A.
-
-12
-
-Ovos moles de Aveiro
-
-g.g.A.
-
-24
-
-Paio de Estremoz e Borba
-
-g.g.A.
-
-12
-
-Paia de Lombo de Estremoz
-e Borba
-
-g.g.A.
-
-12
-
-Paia de Toucinho de Estremoz
-e Borba
-
-g.g.A.
-
-12
-
-Painho de Portalegre
-
-g.g.A.
-
-12
-
-Paio de Beja
-
-g.g.A.
-
-12
-
-Pêra Rocha do Oeste
+Montasio
+Monte Etna
 
 g.U.
-
-16
-
-Pêssego da Cova da Beira
-
-g.g.A.
-
-16
-
-Presunto de Barrancos
-
 g.U.
 
-12
-
-Presunto de Barroso
-
-g.g.A.
-
-12
-
-Presunto de Camp Maior e Elvas;
-Paleta de Campo Maior e Elvas
-
-g.g.A.
-
-12
-
-Presunto de Santana da Serra;
-Paleta de Santana da Serra
-
-g.g.A.
-
-12
-
-Presunto de Vinhais/Presunto
-Bísaro de Vinhais
-
-g.g.A.
-
-12
-
-Presunto do Alentejo; Paleta do Alentejo
+Monte Veronese
+Monti Iblei
 
 g.U.
-
-12
-
-Queijo de Azeitão
-
 g.U.
 
-13
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
 
 368
+
+Transkription in lateinischen
+Buchstaben
+
+g.g.A.
+
+g.g.A.
+
+g.g.A.
+
+g.U.
 
 0.916.026.81
 
@@ -25542,188 +24017,145 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Queijo de cabra Transmontano
-
-g.U.
-
-13
-
-Queijo de Évora
-
-g.U.
-
-15
-
-Queijo de Nisa
-
-g.U.
-
-13
-
-Queijo do Pico
-
-g.U.
-
-13
-
-Queijo mestiço de Tolosa
+Mortadella Bologna
 
 g.g.A.
 
-13
-
-Queijo Rabaçal
-
-g.U.
-
-13
-
-Queijo São Jorge
+Mozzarella di Bufala
+Campana
+Murazzano
+Nocciola del Piemonte /
+Nocciola Piemonte
+Nocciola di Giffoni
 
 g.U.
 
-13
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
 
-Queijo Serpa
-
-g.U.
-
-13
-
-Queijo Serra da Estrela
+Nocciola Romana
 
 g.U.
 
-13
-
-Queijo Terrincho
+Nocellara del Belice
 
 g.U.
 
-13
+Nostrano Valtrompia
+Oliva Ascolana del Piceno
 
-Queijos da Beira Baixa (Queijo
-de Castelo Branco, Queijo Amarelo
-da Beira Baixa, Queijo Picante
-da Beira Baixa)
+g.U.
+g.U.
+
+Pagnotta del Dittaino
 
 g.U.
 
-13
+Pancetta di Calabria
+Pancetta Piacentina
+Pane casareccio
+di Genzano
 
-Requeijão Serra da Estrela
+–
+
+g.U.
+g.U.
+g.g.A.
+
+–
 
 g.U.
 
-14
+Pane di Altamura
 
-Salpicão de Barroso-Montalegre
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.g.A.
+g.g.A.
+
+Pane di Matera
 
 g.g.A.
 
-12
-
-Salpicão de Vinhais
+Panforte di Siena
 
 g.g.A.
 
-12
+Parmigiano Reggiano
+–
+Pasta di Gragnano
+Patata dell’Alto Viterbese
 
-Sangueira de Barroso-Montalegre
+g.U.
+g.g.A.
+g.g.A.
+
+Patata della Sila
 
 g.g.A.
 
-12
-
-Vitela de Lafões
-
-g.g.A.
-
-11
-
-Magiun de prune Topoloveni
-
-g.g.A.
-
-16
-
-Bruna bönor från Öland
-
-g.g.A.
-
-16
-
-Kalix Löjrom
+Patata di Bologna
 
 g.U.
 
-17
-
-Skånsk spettkaka
-
-g.g.A.
-
-24
-
-Svecia
-
-g.g.A.
-
-13
-
-Ekstra deviško oljčno olje Slovenske Istre
+Pecorino Crotonese
+Pecorino di Filiano
+Pecorino di Picinisco
+Pecorino Romano
+Pecorino Sardo
+Pecorino Siciliano
 
 g.U.
-
-15
-
-Kočevski gozdni med
-
+g.U.
+g.U.
+g.U.
+g.U.
 g.U.
 
-14
-
-Nanoški sir
-
-g.U.
-
-13
-
-Prleška tünka
-
-g.g.A.
-
-12
-
-Ptujski lük
-
-g.g.A.
-
-16
-
-Šebreljski želodec
-
-g.g.A.
-
-12
-
-Zgornjesavinjski želodec
-
-g.g.A.
-
-12
-
-Oravský korbáčik
-
-g.g.A.
-
-13
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Teigwaren
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
 
 369
 
@@ -25733,224 +24165,149 @@ Name
 
 Landwirtschaftliche Produktion
 
-Transkription in lateinischen Buchstaben
-
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Skalický trdelnik
+Pecorino Toscano
+Penisola Sorrentina
 
-g.g.A.
+g.U.
+g.U.
 
-24
-
-Slovenská bryndza
-
-g.g.A.
-
-13
-
-Slovenská parenica
-
-g.g.A.
-
-13
-
-Slovenský oštiepok
-
-g.g.A.
-
-13
-
-Tekovský salámový syr
-
-g.g.A.
-
-13
-
-Zázrivský korbáčik
-
-g.g.A.
-
-13
-
-Arbroath Smokies
-
-g.g.A.
-
-17
-
-Beacon Fell traditional Lancashire
-cheese
+Peperone di Pontecorvo
 
 g.U.
 
-13
+Peperone di Senise
 
-Bonchester cheese
+g.g.A.
+
+Pera dell’Emilia Romagna
+
+g.g.A.
+
+Pera mantovana
+
+g.g.A.
+
+Pescabivona
+
+g.g.A.
+
+Pesca di Leonforte
+
+g.g.A.
+
+Pesca di Verona
+
+g.g.A.
+
+Pesca e nettarina
+di Romagna
+Piacentinu Ennese
+Piadina Romagnola /
+Piada Romagnola
+
+g.g.A.
+
+Piave
+Pistacchio verde di Bronte
+
+g.U.
+g.U.
+
+Pomodorino del Piennolo
+del Vesuvio
+Pomodoro di Pachino
 
 g.U.
 
-13
-
-Buxton blue
-
-g.U.
-
-13
-
-Cornish Clotted Cream
-
-g.U.
-
-14
-
-Cornish Pasty
-
-g.g.A.
-
-24
-
-Cornish Sardines
-
-g.g.A.
-
-17
-
-Dorset Blue Cheese
-
-g.g.A.
-
-13
-
-Dovedale cheese
+Pomodoro S. Marzano
+dell’Agro Sarnese-Nocerino
+Porchetta di Ariccia
+Pretuziano delle Colline
+Teramane
+Prosciutto Amatriciano
+Prosciutto di Carpegna
+Prosciutto di Modena
+Prosciutto di Norcia
+Prosciutto di Parma
+Prosciutto di Sauris
+Prosciutto di S. Daniele
 
 g.U.
 
-13
-
-Exmoor Blue Cheese
-
-g.g.A.
-
-13
-
-Gloucestershire cider/perry
-
-g.g.A.
-
-18
-
-Herefordshire cider/perry
-
-g.g.A.
-
-18
-
-Isle of Man Manx Loaghtan Lamb –
+Prosciutto Toscano
+Prosciutto Veneto
+Berico-Euganeo
 
 g.U.
-
-11
-
-–
-
 g.U.
 
-16
-
-Kentish ale and Kentish strong ale –
-
-g.g.A.
-
-21
-
-Lough Neagh Eel
-
-g.g.A.
-
-17
-
-Melton Mowbray Pork Pie
-
-g.g.A.
-
-12
-
-Jersey Royal potatoes
-
-Native Shetland Wool
-
-g.U.
-
-36
-
-Orkney beef
-
-–
-
-g.U.
-
-11
-
-Orkney lamb
-
-–
-
-g.U.
-
-11
-
-Rutland Bitter
-
-–
-
-g.g.A.
-
-21
-
-Scotch Beef
-
-–
-
-g.g.A.
-
-11
-
-Scotch Lamb
-
-–
-
-g.g.A.
-
-11
-
-Scottish Farmed Salmon
-
-–
-
-g.g.A.
-
-17
-
-Shetland Lamb
-
-–
-
-g.U.
-
-11
-
-Single Gloucester
-
-–
-
-g.U.
-
-13
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+Fleischerzeugnisse
 
 370
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.g.A.
+
+g.g.A.
+
+g.g.A.
+g.U.
+g.g.A.
+g.U.
+g.U.
+g.g.A.
+g.U.
+g.g.A.
+g.U.
 
 0.916.026.81
 
@@ -25958,112 +24315,1954 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
-Transkription in lateinischen Buchstaben
+Transkription in lateinischen
+Buchstaben
 
-Schutz(1)
+Schutz (1)
 
 Erzeugnisart
 
-Staffordshire Cheese
+Provolone del Monaco
+Provolone Valpadana
+Puzzone di Moena /
+Spretz Tzaorì
+Quartirolo Lombardo
+Radicchio di Chioggia
 
-–
+g.U.
+g.U.
+g.U.
+
+Käse
+Käse
+Käse
+
+g.U.
+g.g.A.
+
+Radicchio di Verona
+
+g.g.A.
+
+Radicchio Rosso di Treviso
+
+g.g.A.
+
+Radicchio Variegato
+di Castelfranco
+Ragusano
+Raschera
+Ricciarelli di Siena
+
+g.g.A.
+
+Ricotta di Bufala Campana
 
 g.U.
 
-13
+Ricotta Romana
+Riso del Delta del Po
 
-Swaledale cheese; Swaledale ewes’ cheese
+g.U.
+g.g.A.
 
-–
+Riso di Baraggia Biellese
+e Vercellese
+Riso Nano Vialone
+Veronese
+Riviera Ligure
 
 g.U.
 
-13
+Robiola di Roccaverano
+Sabina
 
-Teviotdale Cheese
+g.U.
+g.U.
 
-g.g.A.
-
-13
-
-Traditional Cumberland Sausage
-
-g.g.A.
-
-12
-
-Traditional Grimsby Smoked Fish
-
-g.g.A.
-
-17
-
-Welsh Beef
+Salama da sugo
+Salame Brianza
+Salame Cremona
+Salame di Varzi
+Salame d’oca di Mortara
+Salame Felino
+Salame Piacentino
+Salame S. Angelo
+Salamini italiani alla
+cacciatora
+Salmerino del Trentino
 
 g.g.A.
-
-11
-
-Welsh lamb
-
+g.U.
 g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.U.
+g.g.A.
+g.U.
 
-11
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
 
-West Country farmhouse Cheddar cheese
+Salsiccia di Calabria
 
 g.U.
 
-13
-
-White Stilton cheese;
-Blue Stilton cheese
-
 g.U.
+g.U.
+g.g.A.
 
-13
-
-Whitstable oysters
+g.g.A.
+g.U.
 
 g.g.A.
 
-17
-
-Worcestershire cider/perry
-
-g.g.A.
-
-18
-
-Yorkshire Forced Rhubarb
-
-g.U.
-
-16
-
-(1) Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2.
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
 
 371
 
 0.916.026.81
 
+Name
+
 Landwirtschaftliche Produktion
 
-Anlage 2
+Schutz (1)
+
+Erzeugnisart
+
+Salva Cremasco
+Sardegna
+
+g.U.
+g.U.
+
+Scalogno di Romagna
+
+g.g.A.
+
+Sedano Bianco
+di Sperlonga
+Seggiano
+
+g.g.A.
+
+Soppressata di Calabria
+Soprèssa Vicentina
+Speck dell’Alto Adige /
+Südtiroler Markenspeck /
+Südtiroler Speck
+Spressa delle Giudicarie
+Squacquerone di Romagna
+Stelvio / Stilfser
+Strachitunt
+Susina di Dro
+
+g.U.
+g.U.
+g.g.A.
+
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+Taleggio
+Tergeste
+
+g.U.
+g.U.
+
+Terra di Bari
+
+g.U.
+
+Terra d’Otranto
+
+g.U.
+
+Terre Aurunche
+
+g.U.
+
+Terre di Siena
+
+g.U.
+
+Terre Tarentine
+
+g.U.
+
+Tinca Gobba Dorata
+del Pianalto di Poirino
+
+g.U.
+
+Toma Piemontese
+Torrone di Bagnara
+
+g.U.
+g.g.A.
+
+Toscano
+
+g.g.A.
+
+Trote del Trentino
+
+g.g.A.
+
+Tuscia
+
+g.U.
+
+372
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+g.U.
+g.U.
+g.U.
+g.U.
+g.U.
+
+Käse
+Käse
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fette (Butter, Margarine,
+Öle usw.)
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fette (Butter, Margarine,
+Öle usw.)
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Umbria
+
+g.U.
+
+Uva da tavola di Canicattì
+
+g.g.A.
+
+Uva da tavola
+di Mazzarrone
+Uva di Puglia
+
+g.g.A.
+
+Val di Mazara
+
+g.U.
+
+Valdemone
+
+g.U.
+
+Valle d’Aosta Fromadzo
+Valle d’Aosta Jambon
+de Bosses
+Valle d’Aosta Lard d’Arnad
+Valle del Belice
+
+g.U.
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Fleischerzeugnisse
+
+Valli Trapanesi
+
+g.U.
+
+Valtellina Casera
+Vastedda della valle
+del Belìce
+Veneto Valpolicella,
+Veneto Euganei e Berici,
+Veneto del Grappa
+Vitellone bianco
+dell’Appennino Centrale
+Vulture
+
+g.U.
+g.U.
+
+Zafferano dell’Aquila
+
+g.U.
+
+Zafferano di
+San Gimignano
+Zafferano di sardegna
+
+g.U.
+
+Zampone Modena
+Daujėnų naminė duona
+
+g.g.A.
+g.g.A.
+
+Lietuviškas varškės sūris
+Seinų / Lazdijų krašto
+medus / Miód
+z Sejneńszczyny /
+Łoździejszczyzny
+Stakliškės
+
+g.g.A.
+g.U.
+
+g.g.A.
+
+g.U.
+g.U.
+
+Fleischerzeugnisse
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+
+g.g.A.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fette (Butter, Margarine,
+Öle usw.)
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Sonstige Erzeugnisse
+tierischen Ursprungs
+
+g.U.
+
+g.U.
+
+g.g.A.
+
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+
+373
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Schutz (1)
+
+Erzeugnisart
+
+Beurre rose – Marque
+nationale du Grand-Duché
+de Luxembourg
+Miel – Marque nationale
+du Grand-Duché
+de Luxembourg
+Salaisons fumées, marque
+nationale du Grand-Duché
+de Luxembourg
+Viande de porc, marque
+nationale du Grand-Duché
+de Luxembourg
+Boeren-Leidse met sleutels
+Edam Holland
+Gouda Holland
+Kanterkaas / Kanternagelkaas / Kanterkomijnekaas
+Noord-Hollandse Edammer
+Noord-Hollandse Gouda
+Opperdoezer Ronde
+
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+
+g.U.
+
+Sonstige Erzeugnisse
+tierischen Ursprungs
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+
+g.U.
+g.g.A.
+g.g.A.
+g.U.
+
+Käse
+Käse
+Käse
+Käse
+
+g.U.
+g.U.
+g.U.
+
+Westlandse druif
+
+g.g.A.
+
+Andruty Kaliskie
+
+g.g.A.
+
+Bryndza Podhalańska
+Cebularz lubelski
+
+g.U.
+g.g.A.
+
+Chleb prądnicki
+
+g.g.A.
+
+Fasola korczyńska
+
+g.g.A.
+
+Fasola Piękny Jaś z Doliny
+Dunajca / Fasola z Doliny
+Dunajca
+Fasola Wrzawska
+
+g.U.
+
+Käse
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+Jabłka grójeckie
+
+g.g.A.
+
+Jabłka łąckie
+
+g.g.A.
+
+Jagnięcina podhalańska
+
+g.g.A.
+
+374
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Karp zatorski
+
+g.U.
+
+Kiełbasa lisiecka
+Kołocz śląski / kołacz śląski
+
+g.g.A.
+g.g.A.
+
+Miód drahimski
+
+g.g.A.
+
+Miód kurpiowski
+
+g.g.A.
+
+Miód wrzosowy z Borów
+Dolnośląskich
+Obwarzanek krakowski
+
+g.g.A.
+
+Oscypek
+Podkarpacki miód
+spadziowy
+Redykołka
+Rogal świętomarciński
+
+g.U.
+g.U.
+
+Ser koryciński swojski
+Śliwka szydłowska
+
+g.g.A.
+g.g.A.
+
+Suska sechlońska
+
+g.g.A.
+
+Truskawka kaszubska lub
+Kaszëbskô malëna
+Wielkopolski ser smażony
+Wiśnia nadwiślanka
+
+g.g.A.
+
+Alheira de BarrosoMontalegre
+Alheira de Vinhais
+Ameixa d’Elvas
+
+g.g.A.
+
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+
+Amêndoa Douro
+
+g.U.
+
+Ananás dos Açores /
+São Miguel
+Anona da Madeira
+
+g.U.
+
+Arroz Carolino Lezírias
+Ribatejanas
+
+g.g.A.
+
+g.g.A.
+
+g.U.
+g.g.A.
+
+g.g.A.
+g.U.
+
+g.g.A.
+g.U.
+
+g.U.
+
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+375
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Schutz (1)
+
+Erzeugnisart
+
+Azeite de Moura
+
+g.U.
+
+Azeite de Trás-os-Montes
+
+g.U.
+
+Azeite do Alentejo Interior
+
+g.U.
+
+Azeites da Beira Interior
+(Azeite da Beira Alta,
+Azeite da Beira Baixa)
+Azeites do Norte
+Alentejano
+Azeites do Ribatejo
+
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fette (Butter, Margarine,
+Öle usw.)
+
+Azeitona de conserva
+Negrinha de Freixo
+Azeitonas de Conserva
+de Elvas e Campo Maior
+Batata de Trás-os-montes
+
+g.U.
+
+Batata doce de Aljezur
+
+g.g.A.
+
+Borrego da Beira
+
+g.g.A.
+
+Borrego de Montemor-oNovo
+Borrego do Baixo Alentejo
+
+g.g.A.
+
+Borrego do Nordeste
+Alentejano
+Borrego Serra da Estrela
+
+g.g.A.
+
+Borrego Terrincho
+
+g.U.
+
+Butelo de Vinhais / Bucho
+de Vinhais / Chouriço
+de Ossos de Vinhais
+Cabrito da Beira
+
+g.g.A.
+
+Cabrito da Gralheira
+
+g.g.A.
+
+Cabrito das Terras Altas
+do Minho
+Cabrito de Barroso
+
+g.g.A.
+
+Cabrito do Alentejo
+
+g.g.A.
+
+Cabrito Transmontano
+
+g.U.
+
+376
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.U.
+
+g.U.
+g.g.A.
+
+g.g.A.
+
+g.U.
+
+g.g.A.
+
+g.g.A.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Fette (Butter, Margarine,
+Öle usw.)
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Cacholeira Branca
+de Portalegre
+Carnalentejana
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.U.
+
+Carne Arouquesa
+
+g.U.
+
+Carne Barrosã
+
+g.U.
+
+Carne Cachena da Peneda
+
+g.U.
+
+Carne da Charneca
+
+g.U.
+
+Carne de Bísaro Transmonano / Carne de Porco
+Transmontano
+Carne de Bovino Cruzado
+dos Lameiros do Barroso
+Carne de Bravo do Ribatejo
+
+g.U.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+
+Carne de Porco Alentejano
+
+g.U.
+
+Carne dos Açores
+
+g.g.A.
+
+Carne Marinhoa
+
+g.U.
+
+Carne Maronesa
+
+g.U.
+
+Carne Mertolenga
+
+g.U.
+
+Carne Mirandesa
+
+g.U.
+
+Castanha da Terra Fria
+
+g.U.
+
+Castanha de Padrela
+
+g.U.
+
+Castanha dos Soutos
+da Lapa
+Castanha MarvãoPortalegre
+Cereja da Cova da Beira
+
+g.U.
+
+Cereja de São JuliãoPortalegre
+Chouriça de carne
+de Barroso-Montalegre
+Chouriça de Carne
+de Vinhais / Linguiça
+de Vinhais
+
+g.U.
+
+g.g.A.
+
+g.g.A.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.U.
+
+g.U.
+g.g.A.
+
+377
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Schutz (1)
+
+Erzeugnisart
+
+Chouriça doce de Vinhais
+Chouriço azedo
+de Vinhais / Azedo
+de Vinhais / Chouriço
+de Pão de Vinhais
+Chouriço de Abóbora
+de Barroso-Montalegre
+Chouriço de Carne de
+Estremoz e Borba
+Chouriço de Portalegre
+Chouriço grosso
+de Estremoz e Borba
+Chouriço Mouro
+de Portalegre
+Citrinos do Algarve
+
+g.g.A.
+g.g.A.
+
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+g.g.A.
+
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Cordeiro Bragançano
+
+g.U.
+
+Cordeiro de Barroso /
+Anho de Barroso / Cordeiro
+de leite de Barroso
+Cordeiro Mirandês /
+Canhono Mirandês
+Farinheira de Estremoz
+e Borba
+Farinheira de Portalegre
+Linguiça de Portalegre
+Linguiça do Baixo Alentejo
+/ Chouriço de carne do
+Baixo Alentejo
+Lombo Branco
+de Portalegre
+Lombo Enguitado
+de Portalegre
+Maçã Bravo de Esmolfe
+
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+
+Maçã da Beira Alta
+
+g.g.A.
+
+Maçã da Cova da Beira
+
+g.g.A.
+
+Maçã de Alcobaça
+
+g.g.A.
+
+Maçã de Portalegre
+
+g.g.A.
+
+Maçã Riscadinha
+de Palmela
+Maracujá dos Açores /
+S. Miguel
+
+g.U.
+
+378
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.g.A.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+
+g.g.A.
+g.g.A.
+g.g.A.
+
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.U.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+g.U.
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Mel da Serra da Lousã
+
+g.U.
+
+Mel da Serra de Monchique
+
+g.U.
+
+Mel da Terra Quente
+
+g.U.
+
+Mel das Terras Altas
+do Minho
+Mel de Barroso
+
+g.U.
+
+Mel do Alentejo
+
+g.U.
+
+Mel do Parque
+de Montezinho
+Mel do Ribatejo Norte
+(Serra d’Aire, Albufeira
+de Castelo de Bode, Bairro,
+Alto Nabão)
+Mel dos Açores
+
+g.U.
+
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+
+Morcela de Assar
+de Portalegre
+Morcela de Cozer
+de Portalegre
+Morcela de Estremoz
+e Borba
+Ovos moles de Aveiro
+
+g.g.A.
+
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Paio de Estremoz e Borba
+Paia de Lombo de Estremoz
+e Borba
+Paia de Toucinho
+de Estremoz e Borba
+Painho de Portalegre
+Paio de Beja
+Pastel de Tentúgal
+
+g.g.A.
+g.g.A.
+
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+g.g.A.
+g.g.A.
+
+Pêra Rocha do Oeste
+
+g.U.
+
+Pêssego da Cova da Beira
+
+g.g.A.
+
+Presunto de Barrancos
+Presunto de Barroso
+Presunto de Camp Maior
+e Elvas / Paleta de Campo
+Maior e Elvas
+
+g.U.
+g.g.A.
+g.g.A.
+
+Fleischerzeugnisse
+Fleischerzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.U.
+
+g.U.
+
+g.U.
+
+379
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Schutz (1)
+
+Erzeugnisart
+
+Presunto de Santana
+da Serra / Paleta de Santana
+da Serra
+Presunto de Vinhais /
+Presunto Bísaro de Vinhais
+Presunto do Alentejo /
+Paleta do Alentejo
+Queijo de Azeitão
+Queijo de cabra
+Transmontano
+Queijo de Évora
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.g.A.
+
+Fleischerzeugnisse
+
+g.U.
+
+Fleischerzeugnisse
+
+g.U.
+g.U.
+
+Käse
+Käse
+
+g.U.
+
+Queijo de Nisa
+Queijo do Pico
+Queijo mestiço de Tolosa
+Queijo Rabaçal
+Queijo São Jorge
+Queijo Serpa
+Queijo Serra da Estrela
+Queijo Terrincho
+Queijos da Beira Baixa
+(Queijo de Castelo Branco,
+Queijo Amarelo da Beira
+Baixa, Queijo Picante
+da Beira Baixa)
+Requeijão da Beira Baixa
+
+g.U.
+g.U.
+g.g.A.
+g.U.
+g.U.
+g.U.
+g.U.
+g.U.
+g.U.
+
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
+
+Requeijão Serra da Estrela
+
+g.U.
+
+Salpicão de BarrosoMontalegre
+Salpicão de Vinhais
+Sangueira de BarrosoMontalegre
+Travia da Beira Baixa
+
+g.g.A.
+
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fleischerzeugnisse
+
+g.g.A.
+g.g.A.
+
+Fleischerzeugnisse
+Fleischerzeugnisse
+
+g.U.
+
+Vitela de Lafões
+
+g.g.A.
+
+Magiun de prune
+Topoloveni
+Bruna bönor från Öland
+
+g.g.A.
+
+Kalix Löjrom
+
+g.U.
+
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+
+380
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+
+g.g.A.
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Skånsk spettkaka
+
+g.g.A.
+
+Svecia
+Upplandskubb
+
+g.g.A.
+g.U.
+
+Bovški sir
+Ekstra deviško oljčno olje
+Slovenske Istre
+Kočevski gozdni med
+
+g.U.
+g.U.
+
+Kraška panceta
+Kraški med
+
+g.g.A.
+g.U.
+
+Kraški pršut
+Kraški zašink
+Mohant
+Nanoški sir
+Prekmurska šunka
+
+g.g.A.
+g.g.A.
+g.U.
+g.U.
+g.g.A.
+
+Prleška tünka
+Ptujski lük
+
+g.g.A.
+g.g.A.
+
+Šebreljski želodec
+Slovenski med
+
+g.g.A.
+g.g.A.
+
+Štajersko prekmursko
+bučno olje
+Tolminc
+Zgornjesavinjski želodec
+Oravský korbáčik
+Paprika Žitava / Žitavská
+paprika
+Skalický trdelnik
+
+g.g.A.
+
+Slovenská bryndza
+Slovenská parenica
+Slovenský oštiepok
+Tekovský salámový syr
+Zázrivské vojky
+Zázrivský korbáčik
+Arbroath Smokies
+
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+g.g.A.
+
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Fette (Butter, Margarine,
+Öle usw.)
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fleischerzeugnisse
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fleischerzeugnisse
+Fleischerzeugnisse
+Käse
+Käse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fleischerzeugnisse
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Fette (Butter, Margarine,
+Öle usw.)
+Käse
+Fleischerzeugnisse
+Käse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Käse
+Käse
+Käse
+Käse
+Käse
+Käse
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+
+g.U.
+
+g.U.
+g.g.A.
+g.g.A.
+g.U.
+g.g.A.
+
+381
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Schutz (1)
+
+Erzeugnisart
+
+Armagh Bramley Apples
+
+g.g.A.
+
+Beacon Fell traditional
+Lancashire cheese
+Bonchester cheese
+Buxton blue
+Cornish Clotted Cream
+
+g.U.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+
+Cornish Pasty
+
+g.g.A.
+
+Cornish Sardines
+
+g.g.A.
+
+Dorset Blue Cheese
+Dovedale cheese
+East Kent Goldings
+
+g.g.A.
+g.U.
+g.U.
+
+Exmoor Blue Cheese
+Fal Oyster
+
+g.g.A.
+g.U.
+
+Fenland Celery
+
+g.g.A.
+
+Gloucestershire cider /
+perry
+Herefordshire cider / perry
+
+g.g.A.
+
+Isle of Man Manx
+Loaghtan Lamb
+Jersey Royal potatoes
+
+Transkription in lateinischen
+Buchstaben
+
+g.U.
+g.U.
+g.U.
+
+g.g.A.
+–
+
+g.U.
+
+–
+
+g.U.
+
+Isle of Man Queenies
+Kentish ale and Kentish
+strong ale
+Lakeland Herdwick
+
+g.U.
+–
+
+g.g.A.
+g.U.
+
+Lough Neagh Eel
+
+g.g.A.
+
+Melton Mowbray Pork Pie
+Native Shetland Wool
+Newmarket Sausage
+New Season Comber
+Potatoes / Comber Earlies
+
+g.g.A.
+g.U.
+g.g.A.
+g.g.A.
+
+382
+
+Käse
+Käse
+Sonstige Erzeugnisse
+tierischen Ursprungs
+Backwaren, feine Backwaren, Süsswaren und
+Kleingebäck
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Käse
+Käse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Käse
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Bier
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleischerzeugnisse
+Wolle
+Fleischerzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Name
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Orkney beef
+
+–
+
+g.U.
+
+Orkney lamb
+
+–
+
+g.U.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+
+Orkney Scottish Island
+Cheddar
+Pembrokeshire Earlies /
+Pembrokeshire Early
+Potatoes
+Rutland Bitter
+Scotch Beef
+
+g.g.A.
+g.g.A.
+
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+
+–
+–
+
+g.g.A.
+g.g.A.
+
+Scotch Lamb
+
+–
+
+g.g.A.
+
+Scottish Farmed Salmon
+
+–
+
+g.g.A.
+
+Single Gloucester
+–
+Staffordshire Cheese
+–
+Stornoway Black Pudding
+Swaledale cheese /
+–
+Swaledale ewes’ cheese
+Teviotdale Cheese
+Traditional Cumberland
+Sausage
+Traditional Grimsby
+Smoked Fish
+
+g.U.
+g.U.
+g.g.A.
+g.U.
+
+Bier
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Käse
+Fleischerzeugnisse
+Käse
+
+g.g.A.
+g.g.A.
+
+Käse
+Fleischerzeugnisse
+
+g.g.A.
+
+Welsh Beef
+
+g.g.A.
+
+Welsh lamb
+
+g.g.A.
+
+West Country Beef
+
+g.g.A.
+
+West Country farmhouse
+Cheddar cheese
+West Country Lamb
+
+g.U.
+
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+
+White Stilton cheese /
+Blue Stilton cheese
+Whitstable oysters
+
+g.U.
+
+Scottish Wild Salmon
+Shetland Lamb
+
+g.g.A.
+–
+
+g.U.
+
+g.g.A.
+
+g.g.A.
+
+Fleisch (und Schlachtnebenerzeugnisse), frisch
+Käse
+Fisch, Muscheln und
+Schalentiere, frisch und
+Erzeugnisse daraus
+
+383
+
+0.916.026.81
+
+Name
+
+Landwirtschaftliche Produktion
+
+Transkription in lateinischen
+Buchstaben
+
+Schutz (1)
+
+Erzeugnisart
+
+Worcestershire cider / perry
+
+g.g.A.
+
+Yorkshire Forced Rhubarb
+
+g.U.
+
+Yorkshire Wensleydale
+
+g.g.A.
+
+Andere unter Anhang I
+AEUV fallende Erzeugnisse
+Obst, Gemüse und Getreide,
+unverarbeitet und verarbeitet
+Käse
+
+(1) Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2.
+
+384
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+Anlage 2122
 
 Rechtsvorschriften der Parteien
 Rechtsvorschriften der Europäischen Union
 Verordnung (EU) Nr. 1151/2012 des Europäischen Parlaments und des Rates vom
 21. November 2012 über Qualitätsregelungen für Agrarerzeugnisse und Lebensmittel (ABl. L 343 vom 14.12.2012, S. 1).
-Verordnung (EG) Nr. 1898/2006 der Kommission vom 14. Dezember 2006 mit
-Durchführungsbestimmungen zur Verordnung (EG) Nr. 510/2006 des Rates zum
-Schutz von geografischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel, zuletzt geändert durch die Verordnung (EG) Nr. 628/2008
-vom 2. Juli 2008 (ABl. L 173 vom 3.7.2008, S. 3).
+Delegierte Verordnung (EU) Nr. 664/2014 der Kommission vom 18. Dezember
+2013 zur Ergänzung der Verordnung (EU) Nr. 1151/2012 des Europäischen Parlaments und des Rates im Hinblick auf die Festlegung der EU-Zeichen für geschützte
+Ursprungsbezeichnungen, geschützte geografische Angaben und garantiert traditionelle Spezialitäten sowie im Hinblick auf bestimmte herkunftsbezogene Vorschriften, Verfahrensvorschriften und zusätzliche Übergangsvorschriften (ABl. L 179 vom
+19.6.2014, S. 17).
+Durchführungsverordnung (EU) Nr. 668/2014 der Kommission vom 13. Juni 2014
+mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 1151/2012 des Europäischen Parlaments und des Rates über Qualitätsregelungen für Agrarerzeugnisse und
+Lebensmittel (ABl. L 179 vom 19.6.2014, S. 36).
 
 Rechtsvorschriften der Schweizerischen Eidgenossenschaft
 Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und
-geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert am 1.1.2013 (SR 910.12; AS 2012
-3631).
+geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert am 1. Januar 2015 (SR 910.12,
+AS 2014 3903).»
+
+122
+
+Fassung gemäss Art. 1 der Beschlusses Nr. 1/2017 des Gemischten Ausschusses für
+Landwirtschaft vom 22. Juni 2017, in Kraft seit 1. Juni 2017 (AS 2017 3985).
+
+385
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
 
 Schlussakte
 
@@ -26083,12 +26282,6 @@ und Pulver von Früchten,
 Gemeinsame Erklärung zum Fleischsektor,
 Gemeinsame Erklärung zur Verwaltung der schweizerischen Zollkontingente für
 den Fleischsektor durch die Schweiz,
-372
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Gemeinsame Erklärung zur Durchführung des Anhangs 4 betreffend Pflanzenschutz,
 Gemeinsame Erklärung betreffend den Verschnitt von Weinbauerzeugnissen mit
 Ursprung in der Gemeinschaft, die im schweizerischen Gebiet vermarktet werden,
@@ -26103,6 +26296,12 @@ Erklärung der Europäischen Gemeinschaft zu den «Käsefondue» genannten Zuber
 Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
+386
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 
 Für die
@@ -26123,13 +26322,6 @@ der Europäischen Union und der Schweiz
 Die Europäische Gemeinschaft und die Schweiz erkennen an, dass die Bestimmungen der bilateralen Abkommen zwischen den Mitgliedstaaten der Europäischen
 Union und der Schweiz unbeschadet und unter Vorbehalt der Verpflichtungen aus
 der Mitgliedschaft der Vertragsparteien in der Europäischen Union und in der Welthandelsorganisation gelten.
-
-373
-
-0.916.026.81
-
-Landwirtschaftliche Produktion
-
 Im Übrigen versteht es sich, dass die Bestimmungen dieser Abkommen nur dann
 Geltung behalten, wenn sie mit dem Gemeinschaftsrecht, einschliesslich der von der
 Gemeinschaft geschlossenen internationalen Übereinkommen, vereinbar sind.
@@ -26148,6 +26340,13 @@ und der von bestimmten Mitgliedstaaten gegenüber Ausfuhren aus der Schweiz ergr
 Tonnen/netto getrocknetem Rindfleisch zum Wertzollsatz und unter Befreiung vom
 spezifischen Zoll, das bis zu einem Jahr nach Inkrafttreten des Abkommens gültig
 ist. Die Lage wird überprüft, wenn die Einfuhrbeschränkungen bestimmter Mitgliedstaaten gegenüber der Schweiz bis zu diesem Zeitpunkt nicht aufgehoben sind.
+
+387
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
 Im Gegenzug wird die Schweiz im selben Zeitraum ihre Zugeständnisse von 480
 Tonnen/netto Parma- und San-Daniele-Schinken, 50 Tonnen/netto Serrano-Schinken
 und 170 Tonnen/netto Bresaola zu den bisher geltenden Bedingungen aufrechterhalten.
@@ -26159,12 +26358,6 @@ Die Europäische Gemeinschaft und die Schweiz erklären ihre Absicht, insbesonde
 unter Berücksichtigung der WTO-Bestimmungen gemeinsam das Verfahren der
 Schweiz zur Verwaltung ihrer Zollkontingente für den Fleischsektor zu überprüfen,
 um ein Verfahren zu erzielen, das weniger Handelshemmnisse mit sich bringt.
-
-374
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
 
 Gemeinsame Erklärung zur Durchführung des Anhangs 4
 betreffend Pflanzenschutz
@@ -26190,13 +26383,19 @@ schaffen.
 Die Arbeitsgruppe «Pflanzenschutz» gemäss Artikel 10 des Anhangs 4 prüft unverzüglich die Änderungen der schweizerischen Rechtsvorschriften, um festzustellen,
 ob sie einen gegenüber den Rechtsvorschriften der Europäischen Gemeinschaft
 gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der Pflanzen und Pflanzenerzeugnisse bewirken. Sie trägt dafür Sorge, dass der
+388
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
 Anhang 4 schrittweise umgesetzt und alsbald auf möglichst viele in Anlage A dieser
 Erklärung aufgeführte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 angewandt wird.
 Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
 Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
 
-375
+389
 
 0.916.026.81
 
@@ -26216,7 +26415,7 @@ gebracht werden
 Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L120
+Prunus L123
 
 1.2
 
@@ -26248,9 +26447,9 @@ Pflanzen, ausgenommen Früchte und Samen
 
 Vitis L.
 
-120
+123
 
-376
+390
 
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
@@ -26309,18 +26508,18 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-377
-
-0.916.026.81
-
 2.3
-
-Landwirtschaftliche Produktion
 
 Pflanzen, bewurzelt oder mit anhaftendem oder beigefügtem
 Kultursubstrat
 
 Araceae
+391
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
 Marantaceae
 Musaceae
 Persea Mill.
@@ -26361,12 +26560,6 @@ Scilla L.
 Tigridia Juss.
 Tulipa L.
 
-378
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
 B. Pflanzen und Pflanzenerzeugnisse mit Ursprung in anderen
 als den unter Buchstabe A genannten Gebieten
 3
@@ -26385,8 +26578,14 @@ Murraya König ex L.
 Palma
 Poncirus Raf.
 
+392
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 4
 4.1
+
+0.916.026.81
 
 Samen
 Samen mit Ursprung in Argentinien, Australien, Bolivien, Chile,
@@ -26423,13 +26622,7 @@ Triticum
 Secale
 X Triticosecale
 
-379
-
-0.916.026.81
-
 5
-
-Landwirtschaftliche Produktion
 
 Pflanzen, ausgenommen Früchte und Samen
 
@@ -26447,7 +26640,13 @@ Populus L.
 Prunus L. (mit Ursprung in aussereuropäischen Ländern)
 Quercus L.
 
+393
+
+0.916.026.81
+
 7
+
+Landwirtschaftliche Produktion
 
 Früchte (mit Ursprung in aussereuropäischen Ländern)
 
@@ -26477,8 +26676,6 @@ erhalten ist, mit oder ohne Rinde, oder in Form von Plättchen,
 Schnitzeln, Spänen, Holzabfall oder Holzausschuss
 a)
 
-380
-
 ganz oder teilweise aus:
 – Castanea Mill.
 – Castanea Mill., Quercus L. (auch ohne seine natürliche Oberflächenrundung, mit Ursprung in nordamerikanischen Ländern)
@@ -26486,16 +26683,9 @@ ganz oder teilweise aus:
 Ländern, auch ohne seine natürliche Oberflächenrundung)
 – Pinus L. (auch ohne seine natürliche Oberflächenrundung)
 – Populus L. (mit Ursprung in nordamerikanischen Ländern)
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-–
-
-0.916.026.81
-
-Acer saccharum Marsh. (auch ohne seine natürliche Oberflächenrundung , mit Ursprung in nordamerikanischen Ländern)
-
+– Acer saccharum Marsh. (auch ohne seine natürliche Oberflächenrundung , mit Ursprung in nordamerikanischen Ländern)
 und
+
 b)
 
 wenn es einer der folgenden Bezeichnungen entspricht:
@@ -26505,18 +26695,8 @@ KN-Kode
 ex 4401 21
 4401 22
 4401 30
-ex 4430 20
 
-4403 91
-
-4403 99
-
-ex 4404 10
-ex 4404 20
-4406 10
-ex 4407 10
-
-ex 4407 91
+394
 
 Warenbezeichnung
 
@@ -26526,6 +26706,17 @@ Holz in Form von Plättchen oder Schnitzeln
 Holz in Form von Plättchen oder Schnitzeln
 – andere als Coniferales
 Sägespäne, Holzabfälle und Holzausschuss, nicht zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengesetzt
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+KN-Kode
+
+Warenbezeichnung
+
+ex 4430 20
+
 Rohholz, auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet
 – nicht mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt
 – von Coniferales mit Ursprung in aussereuropäischen Ländern
@@ -26553,19 +26744,6 @@ geschält, nicht gehobelt, geschliffen oder keilverzinkt, mit einer
 Dicke von mehr als 6 mm, insbesondere poutres, madriers, frises,
 planches, lattes
 – von Quercus L.
-
-381
-
-0.916.026.81
-
-Landwirtschaftliche Produktion
-
-KN-Kode
-
-Warenbezeichnung
-
-ex 4407 99
-
 Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder
 geschält, nicht gehobelt, geschliffen oder keilverzinkt, mit einer
 Dicke von mehr als 6 mm, insbesondere Balken, Bohlen, Friese,
@@ -26578,6 +26756,19 @@ Flachpaletten, Boxpaletten und andere Ladungsträger aus Holz mit
 Ursprung in aussereuropäischen Ländern
 Tröge aus Holz, einschliesslich Fassstäbe, von Quercus L.
 
+4403 91
+
+4403 99
+
+ex 4404 10
+ex 4404 20
+4406 10
+ex 4407 10
+
+ex 4407 91
+
+ex 4407 99
+
 ex 4415 10
 ex 4415 20
 ex 4416 00
@@ -26586,7 +26777,13 @@ Flachpaletten und Boxpaletten (KN-Kode ex 4415 20) sind auch freigestellt,
 wenn sie die Normen für «UIC»-Paletten erfüllen und ein entsprechendes
 Konformitätszeichen tragen.
 
+395
+
+0.916.026.81
+
 10
+
+Landwirtschaftliche Produktion
 
 Erde und Kultursubstrat
 a)
@@ -26600,7 +26797,7 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-382
+396
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26667,17 +26864,16 @@ Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe
 Entscheidung 93/359/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von bestimmten Vorschriften der
 Richtlinie 77/93/EWG des Rates vorzusehen
 
-383
+–
+
+Entscheidung 93/360/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in Kanada
+397
 
 0.916.026.81
 
 Landwirtschaftliche Produktion
 
-–
-
-Entscheidung 93/360/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in Kanada
 Ausnahmen von bestimmten Vorschriften der Richtlinie 77/93/EWG des Rates vorzusehen
-
 –
 
 Entscheidung 93/365/EWG der Kommisison vom 2. Juni 1993 zur Ermächtigung der Mitgliedstaaten, für wärmebehandeltes Nadelholz mit Ursprung
@@ -26727,18 +26923,18 @@ vom 29. November 1996
 Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der
 bakteriellen Ringfäule der Kartoffel
 
-384
+–
+
+Richtlinie 95/44/EG der Kommission vom 26. Juli 1995 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände gemäss den Anhängen I bis V der Richtlinie 77/93/EWG des Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft
+
+398
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-–
-
-Richtlinie 95/44/EG der Kommission vom 26. Juli 1995 mit den Bedingungen, unter denen bestimmte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände gemäss den Anhängen I bis V der Richtlinie 77/93/EWG des Rates zu Versuchs-, Forschungs- und Züchtungszwecken in die Gemeinschaft
 oder bestimmte Schutzgebiete derselben eingeführt oder darin verbracht
 werden dürfen, zuletzt geändert durch die Richtlinie 97/46/EG der Kommission vom 25. Juli 1997
-
 –
 
 Entscheidung 95/506/EG der Kommission vom 24. November 1995 zur Ermächtigung bestimmter Mitgliedstaaten, vorübergehend zusätzliche Massnahmen gegen die Verbreitung von Pseudomonas solanacearum (Smith)
@@ -26773,7 +26969,7 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-385
+399
 
 0.916.026.81
 
@@ -26817,7 +27013,7 @@ E-28002 Madrid
 Tel.: +34-1-3478254
 Fax: +34-1-3478263
 
-386
+400
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26861,7 +27057,7 @@ P-2780 Oeiras
 Tel.: +351-1-4435058/4430772/3
 Fax: +351-1-4420616/4430527
 
-387
+401
 
 0.916.026.81
 Swedish Board of Agriculture
@@ -26889,7 +27085,7 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-388
+402
 
 Landwirtschaftliche Produktion
 
@@ -26947,7 +27143,7 @@ Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken
 –
 
 Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
-389
+403
 
 0.916.026.81
 
@@ -27002,7 +27198,7 @@ beseitigen, kommen die Parteien wie folgt überein:
 Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die entsprechenden Rechtsvorschriften der Gemeinschaft anzugleichen und umgehend die hierfür vorgesehenen Verfahren einzuleiten, um spätestens drei Jahre nach Inkrafttreten
 des Abkommens die Rechtsvorschriften der Schweiz über die Begriffsbestimmung,
 
-390
+404
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -27041,7 +27237,7 @@ mit lebenden Tieren und tierischen Erzeugnissen
 Um eine geeignete Lösung zu finden, verfolgt die Kommission in Zusammenarbeit
 mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und
 die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In
-diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels391
+diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels405
 
 0.916.026.81
 
@@ -27085,7 +27281,7 @@ Die Schweiz erklärt, dass die bestehenden Rechtsvorschriften in einer Weise ang
 sicherstellt, um zu gewährleisten, dass Geflügel mit Ursprung in der Schweiz und
 solches mit Ursprung in der Gemeinschaft in lauterem Wettbewerb miteinander
 stehen. Die Schweiz trägt insbesondere dafür Sorge, dass die Verwendung von
-392
+406
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -27117,9 +27313,19 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 des EWR-Abkommens121 konsultieren.
+Artikels 100 des EWR-Abkommens124 konsultieren.
 
-Schlussakte zur Änderung vom 23. Dezember 2008122
+124
+
+BBl 1992 IV 668
+
+407
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Schlussakte zur Änderung vom 23. Dezember 2008125
 
 Die Bevollmächtigten
 der Europäischen Gemeinschaft
@@ -27127,21 +27333,6 @@ einerseits
 und
 der Schweizerischen Eidgenossenschaft
 andererseits,
-
-121
-122
-
-BBl 1992 IV 668
-Eingefügt durch das Abk. zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 4919, 2010 65).
-
-393
-
-0.916.026.81
-
-Landwirtschaftliche Produktion
-
 die am 23. Dezember zweitausendacht in Paris zusammengetreten sind, um das
 Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen
 Eidgenossenschaft zur Änderung des Anhangs 11 des Abkommens zwischen der
@@ -27171,15 +27362,28 @@ Die Schweiz erklärt, dass sie der endgültigen Entscheidung der Welthandelsorga
 Verwendung von Hormonen zur Leistungsförderung bei Tieren erzeugt wurde, zu
 verbieten, gebührend Rechnung tragen wird und dass sie daher ihre Vorschriften
 über die Einfuhr von Fleisch aus Ländern, in denen die Verwendung von Hormonen
-zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich gegebenenfalls den Gemeinschaftsregeln in diesem Bereich anschliessen wird.
 
-394
+125
+
+408
+
+Eingefügt durch das Abk. zwischen der Schweizerischen Eidgenossenschaft und
+der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 4919, 2010 65).
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-Schlussakte zur Änderung vom 14. Mai 2009123
+zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich gegebenenfalls den Gemeinschaftsregeln in diesem Bereich anschliessen wird.
+
+409
+
+0.916.026.81
+
+Landwirtschaftliche Produktion
+
+Schlussakte zur Änderung vom 14. Mai 2009126
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -27213,16 +27417,16 @@ Jacques de Watteville
 
 Milena Vicenová
 
-123
+126
+
+410
 
 Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit
 1. Juni 2009 (AS 2009 4925).
 
-395
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaftliche Produktion
 
 Gemeinsame Erklärung
 zur Aktualisierung der Anhänge 7 und 8 des Abkommens zwischen
@@ -27242,11 +27446,11 @@ sowie zum Schutz geografischer Angaben für Spirituosen (ABl. L 39 vom
 13.2.2008, S. 16) durch das Europäische Parlament und den Rat der Europäischen
 Union Rechnung getragen werden.
 
-396
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+411
 
 0.916.026.81
+
+Landwirtschaftliche Produktion
 
 Erklärung der Gemeinschaft
 zu den Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente
@@ -27269,13 +27473,13 @@ letztendlich zu einer Lösung dieser Frage führen. Angesichts der voraussichtli
 Dauer dieser Verhandlungen und der für die Umsetzung der Ergebnisse erforderlichen Zeit beantragt die Gemeinschaft jedoch, dass die Verfahren zur Verwaltung
 der Zollkontingente der Schweiz einstweilen angepasst werden, um Handelshemmnisse zu begrenzen.
 
-397
+412
 
 0.916.026.81
 
-Landwirtschaftliche Produktion
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Schlussakte zur Änderung vom 17. Mai 2011124
+Schlussakte zur Änderung vom 17. Mai 2011127
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -27301,17 +27505,17 @@ Johann N. Schneider-Ammann
 Sánder Fazekas
 Dacian Ciolos
 
-124
-
-398
+127
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
 (AS 2011 5149).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+413
 
 0.916.026.81
+
+Landwirtschaftliche Produktion
 
 Gemeinsame Erklärung
 über gleich lautende Bezeichnungen
@@ -27324,10 +27528,4 @@ Fällen informieren die Parteien einander im Voraus.
 Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel 16 eine Änderung des Artikels 8 zur Klärung der Sonderbestimmungen über
 gleich lautende Bezeichnungen in Erwägung ziehen.
 
-399
-
-0.916.026.81
-
-400
-
-Landwirtschaftliche Produktion
+414
