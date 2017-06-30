@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822c"
 title: "Finanzreglement der Luzerner Psychiatrie"
 lang: "de"
-version: "2012-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822c/versions/2214/show_as_json"
+version: "2017-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822c/versions/3077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11686"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzreglement<br>der Luzerner Psychiatrie
 
-vom 18.01.2008 (Stand 01.01.2012)
+vom 18.01.2008 (Stand 01.07.2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Das Rechnungswesen der Luzerner Psychiatrie orientiert sich an den gesetzlichen Vorschriften, an anerkannten Grundsätzen der Branche und an den reglementarischen Vorschriften der Luzerner Psychiatrie.
 
-<sup>3</sup> Der Spitalrat legt die Standards für das finanzielle und das betriebliche Rechnungswesen fest, soweit diese nicht durch den Kanton Luzern im Leistungsauftrag und in der Leistungsvereinbarung vorgegeben sind. \*
+<sup>3</sup> Der Spitalrat legt die Standards für das finanzielle und das betriebliche Rechnungswesen fest, soweit diese nicht durch den Kanton Luzern in der Eignerstrategie, im Leistungsauftrag und in der Leistungsvereinbarung vorgegeben sind. \*
 
 <sup>4</sup> Der Direktor oder die Direktorin organisiert das Rechnungswesen.
 
@@ -45,19 +45,19 @@ beschliesst:
 
 <sup>2</sup> Der Finanz- und Entwicklungsplan umfasst einen Planungshorizont von fünf Jahren und ist jährlich zu aktualisieren.
 
-<sup>3</sup> Für die Erarbeitung des Finanz- und Entwicklungsplans ist der Direktor oder die Direktorin zuständig. Der Spitalrat verabschiedet den Finanz- und Entwicklungsplan und unterbreitet diesen dem Gesundheits- und Sozialdepartement.
+<sup>3</sup> Für die Erarbeitung des Finanz- und Entwicklungsplans ist der Direktor oder die Direktorin zuständig. Der Spitalrat verabschiedet den Finanz- und Entwicklungsplan und unterbreitet diesen dem Gesundheits- und Sozialdepartement des Kantons Luzern. \*
 
 ###### § 4 Leistungsauftrag, Leistungsvereinbarung und Budget
 
 <sup>1</sup> ... \*
 
-<sup>2</sup> Der Direktor oder die Direktorin erstellt auf der Basis des Leistungsauftrags beziehungsweise der Leistungsvereinbarung mit dem Kanton Luzern, der unternehmerischen Zielsetzung sowie der finanziellen Planungsvorgaben das Budget.
+<sup>2</sup> Der Direktor oder die Direktorin erstellt auf der Basis der Eignerstrategie des Kantons Luzern, des Leistungsauftrags beziehungsweise der Leistungsvereinbarung mit dem Kanton Luzern, der unternehmerischen Zielsetzung sowie der finanziellen Planungsvorgaben das Budget. \*
 
-<sup>3</sup> Der Spitalrat beschliesst das Jahresbudget und gibt es dem Gesundheits- und Sozialdepartement zur Kenntnis. \*
+<sup>3</sup> Der Spitalrat beschliesst das Jahresbudget und gibt es dem Gesundheits- und Sozialdepartement des Kantons Luzern zur Kenntnis. \*
 
 ###### § 5 Berichterstattung und interne Kontrolle
 
-<sup>1</sup> Die Berichterstattung zuhanden des Gesundheits- und Sozialdepartementes erfolgt nach den Vorgaben aus dem Spitalgesetz, dem Leistungsauftrag und der Leistungsvereinbarung. \*
+<sup>1</sup> Die Berichterstattung zuhanden des Gesundheits- und Sozialdepartementes des Kantons Luzern erfolgt nach den Vorgaben des Spitalgesetzes und der Eignerstrategie des Kantons Luzern sowie des Leistungsauftrags und der Leistungsvereinbarung mit dem Kanton Luzern. \*
 
 <sup>2</sup> Der Spitalrat regelt das betriebsinterne Kontrollsystem und das Risikomanagement.
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### § 6 \* Liegenschaften
 
-<sup>1</sup> Die Rechte und Pflichten im Zusammenhang mit der Nutzung der Liegenschaften sind in den entsprechenden Vereinbarungen mit dem Kanton geregelt.
+<sup>1</sup> Die Rechte und Pflichten im Zusammenhang mit der Nutzung der Liegenschaften sind in den entsprechenden Vereinbarungen mit dem Kanton Luzern geregelt. \*
 
 # 3 Mittelherkunft, Mittelverwendung, finanzielle Kompetenzen
 
@@ -79,14 +79,14 @@ beschliesst:
 
 - a. Vergütungen der Patienten und Patientinnen,
 - b. Vergütungen der Versicherer,
-- c. Vergütungen anderer Kantone,
+- c. \* Vergütungen der Kantone,
 - d. Einnahmen aus Dienstleistungen für Dritte,
 - e. Fremdmitteln,
 - f. Dotationskapital,
 - g. \* ihrem Staatsbeitrag des Kantons,
 - h. Fonds, Drittmitteln und weiteren finanziellen Zuwendungen.
 
-<sup>2</sup> Für die Verwendung des Staatsbeitrages und der Eigenmittel gelten die Bestimmungen des Spitalgesetzes. \*
+<sup>2</sup> Für die Verwendung des Staatsbeitrages und der Eigenmittel gelten die Bestimmungen des Spitalgesetzes des Kantons Luzern. \*
 
 <sup>3</sup> Der Direktor oder die Direktorin regelt die finanziellen Vorgaben für die einzelnen Organisationseinheiten der Luzerner Psychiatrie, soweit sie nicht durch den Spitalrat vorgegeben sind.
 
@@ -96,7 +96,7 @@ beschliesst:
 
 <sup>2</sup> Es setzt sich zusammen aus Sach- und Bareinlagen.
 
-<sup>3</sup> Der Spitalrat beantragt bei ausgewiesenem Bedarf die Erhöhung des Dotationskapitals beim Regierungsrat. Die Eingabe umfasst einen Antrag zur Höhe und zum Bezug des Dotationskapitals sowie eine Begründung.
+<sup>3</sup> Der Spitalrat beantragt bei ausgewiesenem Bedarf die Erhöhung des Dotationskapitals beim Regierungsrat des Kantons Luzern. Die Eingabe umfasst einen Antrag zur Höhe und zum Bezug des Dotationskapitals sowie eine Begründung. \*
 
 ###### § 9 Fonds, Drittmittel und übrige finanzielle Zuwendungen
 
@@ -158,7 +158,7 @@ beschliesst:
 
 ###### § 15 Revisionsstelle
 
-<sup>1</sup> Die Revisionsstelle wird durch den Regierungsrat gewählt.
+<sup>1</sup> Die Revisionsstelle wird durch den Regierungsrat des Kantons Luzern gewählt. \*
 
 <sup>2</sup> Der Spitalrat und der Direktor oder die Direktorin stellen der Revisionsstelle alle erforderlichen Unterlagen zur Verfügung und erteilen die benötigten Auskünfte.
 
@@ -176,12 +176,22 @@ G 2008 58
 |---|---|---|---|---|
 | Erlass | 18.01.2008 | 01.02.2008 | Erstfassung | G 2008 58 |
 | § 2 Abs. 3 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 2 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 3 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 4 Abs. 1 | 15.12.2011 | 01.01.2012 | aufgehoben | G 2011 406 |
+| § 4 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 4 Abs. 3 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 4 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 5 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 5 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 6 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 6 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 7 Abs. 1, c. | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 | § 7 Abs. 1, g. | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
 | § 7 Abs. 2 | 15.12.2011 | 01.01.2012 | geändert | G 2011 406 |
+| § 7 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 8 Abs. 3 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
+| § 15 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-065 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -195,5 +205,15 @@ G 2008 58
 | 15.12.2011 | 01.01.2012 | § 6 | geändert | G 2011 406 |
 | 15.12.2011 | 01.01.2012 | § 7 Abs. 1, g. | geändert | G 2011 406 |
 | 15.12.2011 | 01.01.2012 | § 7 Abs. 2 | geändert | G 2011 406 |
+| 18.05.2017 | 01.07.2017 | § 2 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 3 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 4 Abs. 2 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 4 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 5 Abs. 1 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 6 Abs. 1 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 7 Abs. 1, c. | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 7 Abs. 2 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 8 Abs. 3 | geändert | G 2017-065 |
+| 18.05.2017 | 01.07.2017 | § 15 Abs. 1 | geändert | G 2017-065 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
