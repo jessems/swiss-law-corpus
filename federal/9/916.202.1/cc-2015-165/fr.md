@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/165"
 title: "Ordonnance de l'OFAG du 13 mars 2015 sur les mesures phytosanitaires à caractère temporaire (OMPT)"
 short: "OMPT"
 lang: "fr"
-version: "2016-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20160915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20160915-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance de l’OFAG
 sur les mesures phytosanitaires à caractère temporaire
 (OMPT)
-du 13 mars 2015 (Etat le 15 septembre 2016)
+du 13 mars 2015 (Etat le 1er juillet 2017)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu les art. 12, al. 1, et 52, al. 6, de l’ordonnance du 27 octobre 2010
@@ -848,8 +848,9 @@ d.
 Pursh., Aesculus californica (Spach) Nutt., Lithocarpus densiflorus (Hook.
 & Arn.) Rehd., Quercus spp. L. et Taxus brevifolia Nutt.
 
-Mise à jour selon le ch. I des O de l’OFAG du 31 mai 2016 (RO 2016 1693) et du
-24 août 2016, en vigueur depuis le 15 sept. 2016 (RO 2016 3071).
+Mise à jour selon le ch. I des O de l’OFAG du 31 mai 2016 (RO 2016 1693), du
+24 août 2016 (RO 2016 3071) et du 12 juin 2017, en vigueur depuis le 1er juil. 2017
+(RO 2017 3507).
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
@@ -1452,8 +1453,8 @@ la présence de l’organisme n’a été observé lors des inspections officiel
 ont été testés immédiatement avant leur transfert.
 
 Chapitre 5
-Epitrix cucumeris (Harris), Epitrix similaris (Gentner),
-Epitrix subcrinita (Lec.) et Epitrix tuberis (Gentner)
+Epitrix cucumeris (Harris), Epitrix papa sp. n., Epitrix subcrinita (Lec.) et
+Epitrix tuberis (Gentner)
 I
 Dans le présent chapitre, on entend par:
 a.
@@ -1462,8 +1463,8 @@ tubercules de pommes de terre: les tubercules de Solanum tuberosum L.;
 
 b.
 
-organismes spécifiés: Epitrix cucumeris (Harris), Epitrix similaris (Gentner),
-Epitrix subcrinita (Lec.) et Epitrix tuberis (Gentner).
+organismes spécifiés: Epitrix cucumeris (Harris), Epitrix papa sp. n., Epitrix
+subcrinita (Lec.) et Epitrix tuberis (Gentner).
 
 II
 L’introduction et la propagation en Suisse des organismes spécifiés sont interdites.
@@ -1494,9 +1495,8 @@ IV
 tubercules de pommes de terre originaires de zones délimitées en Suisse
 établies conformément aux dispositions visées au par. VIII ou de zone délimitées
 dans l’UE établies conformément aux dispositions de la décision d’exécution
-2012/270/UE13, conditionnés dans ces zones ou dans les installations visées au par.
-VI, ne peuvent être mis en circulation que s’ils remplissent les conditions énoncées à
-la section I, partie B, ch. 1, de l’appendice au présent chapitre.
+2012/270/UE13, conditionnés dans ces zones ou dans les installations visées au
+par. VI, ne peuvent être mis en circulation que s’ils remplissent les conditions énoncées à la section I, partie B, ch. 1, de l’appendice au présent chapitre.
 
 2 Les tubercules de pommes de terre originaires d’une zone délimitée peuvent être
 
@@ -1544,9 +1544,11 @@ manipuler les tubercules de pommes de terre, visées à l’al. 1, dans une inst
 
 30
 
-Décision d’exécution 2012/270/UE de la Commission, du 16 mai 2012, en ce qui concerne des mesures d’urgence destinées à prévenir l’introduction et la propagation dans
-l’Union d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita
-(Lec.) et d’Epitrix tuberis (Gentner) JO L 132 du 23.5.2012, p. 18, modifiée par la Décision d’exécution 2014/679/UE du 25 septembre 2014, JO L 283 du 27.9.2014, p. 61.
+Décision d’exécution 2012/270/UE de la Commission du 16 mai 2012 en ce qui concerne
+des mesures d’urgence destinées à prévenir l’introduction et la propagation dans l’Union
+d’Epitrix cucumeris (Harris), d’Epitrix similaris (Gentner), d’Epitrix subcrinita (Lec.) et
+d’Epitrix tuberis (Gentner), JO L 132 du 23.5.2012, p. 18; modifiée en dernier lieu par la
+décision d’exécution 2016/1359/UE du 8 août 2016, JO L 215 du 10.8.2016, p. 29.
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
@@ -1781,9 +1783,9 @@ Les zones délimitées se composent des parties suivantes:
 a. un périmètre infesté, qui comprend au moins les champs où la présence
 d’un organisme spécifié a été confirmée ainsi que les champs où les
 tubercules de pommes de terre infestés ont été cultivés; et
-b. une zone tampon d’une largeur minimale de 100 m au-delà de la limite
+b. une zone tampon d’une largeur minimale de 500 m au-delà de la limite
 d’un périmètre infesté; lorsqu’un champ se trouve en partie dans cette
-bande de 100 m de large, il est totalement intégré dans la zone tampon.
+bande de 500 m de large, il est totalement intégré dans la zone tampon.
 
 2.
 
@@ -2057,20 +2059,6 @@ Importation de végétaux spécifiés originaires d’Etats tiers
 Les végétaux spécifiés originaires d’Etats tiers ne peuvent être introduits en Suisse
 que s’ils remplissent les exigences particulières pour l’importation énoncées à
 l’appendice I au présent chapitre.
-IIIa
-Importation de végétaux spécifiés originaires de l’UE
-Les végétaux spécifiés originaires d’Etats membres de l’UE ne peuvent être introduits en Suisse que s’ils remplissent les exigences particulières pour … de la décision d’exécution 2012/756/EU19 et s’ils sont accompagnés d’un passeport phytosanitaire de l’UE établi conformément à la directive 92/105/CEE20.
-19
-
-20
-
-Décision d’exécution 2012/756/UE de la Commission du 5 décembre 2012 relative à des
-mesures visant à prévenir l’introduction et la propagation dans l’Union de Pseudomonas
-syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto, JO L 335 du
-7.12.2012, p. 49 (n’est plus en vigueur dans l’UE).
-Directive 92/105/CEE de la Commission, du 3 décembre 1992, établissant une certaine
-normalisation des passeports phytosanitaires à utiliser pour les mouvements de certains
-végétaux, produits végétaux ou autres objets à l’intérieur de la Communauté et fixant les
 
 39
 
@@ -2078,6 +2066,12 @@ végétaux, produits végétaux ou autres objets à l’intérieur de la Communa
 
 Production agricole
 
+IIIa
+Importation de végétaux spécifiés originaires de l’UE
+Les végétaux spécifiés originaires d’Etats membres de l’UE ne peuvent être introduits en Suisse que s’ils remplissent les exigences particulières pour la circulation à
+l’intérieur de l’UE prévues dans la décision d’exécution (UE) 2017/198/19 et s’ils
+sont accompagnés d’un passeport phytosanitaire de l’UE établi conformément à la
+directive 92/105/CEE20.
 IV
 Mise en circulation des végétaux spécifiés
 Les végétaux spécifiés ne peuvent être mis en circulation que s’ils remplissent les
@@ -2105,63 +2099,102 @@ certificat phytosanitaire visé à l’art. 11 et à l’annexe 7 OPV.
 
 Le certificat phytosanitaire mentionne sous la rubrique «Déclaration supplémentaire» que l’une des exigences suivantes est remplie:
 a. les végétaux spécifiés ont été cultivés en permanence dans un pays reconnu exempt de l’organisme spécifié;
-b. les végétaux spécifiés ont été cultivés en permanence dans une zone
-exempte de l’organisme spécifié, établie par l’organisation nationale de
-protection des végétaux du pays d’origine conformément à la norme internationale pour les mesures phytosanitaires no 4 (ci-après: «NIMP 4»)
-de la FAO21;
-c. les végétaux spécifiés ont été produits dans un lieu ou un site de production exempt de l’organisme spécifié, établi par l’organisation nationale de protection des végétaux conformément à la norme internationale pour les mesures phytosanitaires no 10 (ci-après: «NIMP 10») de la
-FAO22, à savoir:
+
+19
+
+20
+
+40
+
+Décision d’exécution (UE) 2017/198 de la Commission du 2 février 2017 relative à des
+mesures visant à prévenir l’introduction et la propagation dans l’Union de Pseudomonas
+syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto, JO L 31 du
+4.2.2017, p. 29.
+Directive 92/105/CEE de la Commission, du 3 décembre 1992, établissant une certaine
+normalisation des passeports phytosanitaires à utiliser pour les mouvements de certains
+végétaux, produits végétaux ou autres objets à l’intérieur de la Communauté et fixant les
+modalités relatives à la délivrance de tels passeports phytosanitaires, ainsi que les conditions et modalités de leur remplacement, JO L 4 du 8.1.1993, p. 22; modifiée en dernier
+lieu par la directive 2005/17/CE, JO L 57 du 3.3.2005, p. 23.
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+b.
+
+c.
+
+d.
 
 21
 
 22
 
-40
-
-modalités relatives à la délivrance de tels passeports phytosanitaires, ainsi que les conditions et modalités de leur remplacement, JO L 4 du 8.1.1993, p. 22; modifiée en dernier
-lieu par la directive 2005/17/CE, JO L 57 du 3.3.2005, p. 23.
-La NIMP no 4 «Exigences pour l’établissement de zones indemnes» (éd. 14.1.2016) peut
-être téléchargée gratuitement sous www.ippc.int > Core Activities > Standard Setting >
-Adopted Standards > ISPM 04 Requirements for the establishment of pest free areas > Fr.
-La NIMP no 10 «Exigences pour l’établissement de lieux et sites de production exempts
-d’organismes nuisibles» (éd. 14.1.2016) peut être téléchargée gratuitement sous
-www.ippc.int > Core Activities > Standard Setting > Adopted Standards > ISPM 10
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
 916.202.1
 
-i)
-
-d.
-
-que les végétaux spécifiés ont été cultivés dans une structure dont
+les végétaux spécifiés ont été cultivés en permanence dans une zone
+exempte de l’organisme spécifié, établie par l’organisation nationale de
+protection des végétaux du pays d’origine conformément à la norme internationale pour les mesures phytosanitaires no 4 (ci-après: «NIMP 4»)
+de la FAO21;
+les végétaux spécifiés ont été produits dans un lieu ou un site de production exempt de l’organisme spécifié, établi par l’organisation nationale de protection des végétaux conformément à la norme internationale pour les mesures phytosanitaires no 10 (ci-après: «NIMP 10») de la
+FAO22, à savoir:
+i) que les végétaux spécifiés ont été cultivés dans une structure dont
 le niveau d’isolement et de protection par rapport à l’environnement extérieur est tel qu’il exclut effectivement toute présence de
 l’organisme spécifié,
 ii) que les végétaux spécifiés ont été soumis à deux inspections officielles effectuées aux moments les plus propices à la détection de
 symptômes d’infection au cours de la dernière période complète de
 végétation précédant l’exportation et ont été trouvés exempts de
 l’organisme spécifié, et
-iii) que le lieu ou site de production est entouré d’une zone d’au moins
-500 m de rayon, où deux inspections officielles ont été effectuées
-aux moments les plus propices à la détection de symptômes
-d’infection au cours de la dernière période complète de végétation
-précédant l’exportation, et tous les végétaux qui présentaient ce
-type de symptômes lors desdites inspections ainsi que tous les
-végétaux spécifiés voisins qui se trouvaient dans un rayon de 5 m
-ont été immédiatement détruits;
+iii) le lieu ou site de production est entouré d’une zone d’au moins
+100 mètres de rayon remplissant l’une des conditions suivantes:
+– deux inspections officielles y ont été effectuées aux moments
+les plus propices à la détection de symptômes d’infection au
+cours de la dernière période complète de végétation antérieure
+à l’exportation, et tous les végétaux spécifiés qui présentaient
+ce type de symptômes lors des inspections ont été immédiatement détruits,
+– tous les végétaux spécifiés y ont été immédiatement détruits,
+ou
+– chaque végétal spécifié y a été régulièrement soumis à des
+analyses aux moments les plus propices et a été reconnu
+exempt de l’organisme spécifié;
 les végétaux spécifiés ont été produits dans un lieu de production
 exempt de l’organisme spécifié, établi par l’organisation nationale de
-protection des végétaux conformément à la NIMP 10, à savoir:
-i) que le lieu de production ainsi que la zone qui l’entoure dans un
-rayon de 4500 m ont été soumis à des inspections officielles, des
-échantillonnages et des analyses à deux reprises aux moments les
-plus propices à la détection de symptômes d’infection au cours de
-la dernière période complète de végétation précédant l’exportation,
-et
-ii) que les inspections officielles, les échantillonnages et les analyses
-n’ont pas permis de déceler la présence de l’organisme spécifié.
+protection des végétaux conformément à la NIMP no 10, en particulier:
+i) dans ce lieu, les végétaux spécifiés ont été soumis à deux reprises
+à des inspections officielles, des échantillonnages et des analyses
+aux moments les plus propices au cours de la dernière période
 
+La NIMP no 4 «Exigences pour l’établissement de zones indemnes» (éd. 14.1.2016) peut
+être téléchargée gratuitement sous www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards > ISPM 04 Requirements for the establishment of pest free areas > Fr.
+La NIMP no 10 «Exigences pour l’établissement de lieux et sites de production exempts
+d’organismes nuisibles» (éd. 14.1.2016) peut être téléchargée gratuitement sous
+www.ippc.int > Core Activities > Standard Setting > Adopted Standards > ISPM 10
+Requirements for the establishment of pest free places of production and pest free
+production > Fr.
+
+41
+
+916.202.1
+
+Production agricole
+
+complète de végétation antérieure à l’exportation et ont été reconnus exempts de l’organisme spécifié,
+ii) le lieu de production est entouré d’une zone de 4500 mètres de
+rayon remplissant l’une des conditions suivantes:
+– des inspections officielles, des échantillonnages et des analyses ont été réalisés dans l’ensemble de cette zone à deux reprises aux moments les plus propices au cours de la dernière
+période complète de végétation antérieure à l’exportation; les
+inspections officielles, les échantillonnages et les analyses
+n’ont pas permis de déceler la présence de l’organisme spécifié,
+– tous les végétaux spécifiés dans un rayon de 500 mètres autour du lieu de production ont été immédiatement détruits, ou
+– chaque végétal spécifié dans un rayon de 500 mètres autour
+du lieu de production a été régulièrement soumis à des analyses aux moments les plus propices et a été reconnu exempt
+de l’organisme spécifié,
+iii) dans le cas prévu aux deuxième et troisième tiret, tous les végétaux
+spécifiés de ladite zone situés à plus de 500 mètres et moins de
+4500 mètres du lieu de production ont été détruits ou soumis à des
+analyses sur la base d’un plan d’échantillonnage permettant de
+confirmer, avec une fiabilité de 99 %, que le taux de présence de
+l’organisme spécifié dans les végétaux spécifiés est inférieur à
+0,1 %.
 3.
 
 Lorsque le certificat phytosanitaire contient les informations visées au point
@@ -2180,14 +2213,6 @@ végétaux spécifiés est inférieur à 0,1 %.
 Lorsque le certificat phytosanitaire contient l’information visée au point 2,
 let. a, le nom de la zone exempte est indiqué dans le certificat sous la
 rubrique «Lieu d’origine».
-Requirements for the establishment of pest free places of production and pest free
-production > Fr.
-
-41
-
-916.202.1
-
-Production agricole
 
 II.
 
@@ -2197,12 +2222,19 @@ d’Etats tiers
 1.
 
 A moins qu’il ne ressorte du certificat ou du document phytosanitaire de
-transport ou de tout autre document, comme une lettre de voiture ou un bulletin de transit, conformément à l’art. 9, al. 1, OPV que les végétaux spécifiés originaires d’Etats tiers ont subi un contrôle phytosanitaire complet dans
+transport ou de tout autre document, comme une lettre de voiture ou un bul-
+
+42
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
+letin de transit, conformément à l’art. 9, al. 1, OPV que les végétaux spécifiés originaires d’Etats tiers ont subi un contrôle phytosanitaire complet dans
 un Etat membre de l’UE, lesdits végétaux font, lors de leur entrée en Suisse,
 l’objet d’un contrôle phytosanitaire conformément aux art. 15 et 16 OPV et,
 s’il y a lieu, sont soumis à des tests visant à déceler la présence de
 l’organisme spécifié conformément à l’art. 18 OPV.
-
 2.
 
 Les dispositions prévues à l’art. 22 OPV sont applicables aux végétaux
@@ -2236,47 +2268,78 @@ leur mise en circulation les végétaux spécifiés ont été soumis à
 deux inspections officielles aux moments les plus propices à la
 détection de symptômes d’infection et ont été reconnus exempts de
 l’organisme spécifié, et
-iii) le lieu est entouré d’une zone d’au moins 500 m de rayon, où deux
-inspections officielles ont été effectuées aux moments les plus
-propices à la détection de symptômes d’infection au cours de la
-dernière période complète de végétation antérieure au déplacement, et tous les végétaux qui présentaient ce type de symptômes
-lors des inspections ainsi que tous les végétaux spécifiés voisins
+iii) le lieu ou site de production est entouré d’une zone d’au moins
+100 mètres de rayon remplissant l’une des conditions suivantes:
+– deux inspections officielles y ont été effectuées aux moments
+les plus propices à la détection de symptômes d’infection au
+cours de la dernière période complète de végétation antérieure
+au déplacement, et tous les végétaux spécifiés qui présentaient ce type de symptômes lors des inspections ont été immédiatement détruits,
+– tous les végétaux spécifiés y ont été immédiatement détruits,
+ou
 
-42
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-c.
+43
 
 916.202.1
 
-qui se trouvaient dans un rayon de 5 m ont été immédiatement
-détruits.
-Ils ont été produits dans un lieu de production exempt de l’organisme
-spécifié, établi par le SPF conformément à la NIMP 10, notamment:
-i) les végétaux spécifiés du lieu de production et ceux situés dans la
-zone qui l’entoure dans un rayon de 500 m (ci-après la «zone environnante») ont été soumis à des inspections officielles, des échantillonnages et des analyses à deux reprises aux moments les plus
-propices à la détection de symptômes d’infection au cours de la
-dernière période complète de végétation précédant la mise en circulation des végétaux spécifiés; les inspections officielles, les
-échantillonnages et les analyses en question n’ont pas permis de
-déceler la présence de l’organisme spécifié, et
-ii) que dans la zone qui entoure la zone environnante sur une largeur
-de 4000 m, où, à la suite des inspections officielles, des échantillonnages et des analyses réalisés dans l’ensemble de la zone à
-deux reprises aux moments les plus propices à la détection de
-symptômes d’infection au cours de la dernière période complète de
-végétation précédant la mise en circulation des végétaux spécifiés,
-des mesures d’éradication ont été prises chaque fois que la présence de l’organisme spécifié a été décelée sur des végétaux spécifiés par la destruction immédiate des végétaux spécifiés infectés et
-de tous les végétaux spécifiés voisins se trouvant dans un rayon de
-5 m.
+Production agricole
+
+–
+
+c.
 
 3.
+
+44
+
+chaque végétal spécifié y a été régulièrement soumis à des
+analyses aux moments les plus propices et a été reconnu
+exempt de l’organisme spécifié.
+Les végétaux spécifiés ont été produits dans un lieu de production
+exempt de l’organisme spécifié, établi par le SPF conformément à la
+NIMP no 10, en particulier:
+i) dans le lieu de production, les végétaux spécifiés ont été soumis à
+deux reprises à des inspections officielles, des échantillonnages et
+des analyses aux moments les plus propices au cours de la dernière
+période complète de végétation antérieure au déplacement et ont
+été reconnus exempts de l’organisme spécifié,
+ii) le lieu de production est entouré d’une zone de 500 mètres de
+rayon, ci-après la «zone environnante», remplissant l’une des conditions suivantes:
+– des inspections officielles, des échantillonnages et des analyses ont été réalisés dans l’ensemble de la zone environnante
+à deux reprises aux moments les plus propices au cours de la
+dernière période complète de végétation antérieure au déplacement; les inspections officielles, les échantillonnages et les
+analyses n’ont pas permis de déceler la présence de l’organisme spécifié,
+– tous les végétaux spécifiés dans la zone environnante ont été
+immédiatement détruits, ou
+– chaque végétal spécifié dans la zone environnante a été régulièrement soumis à des analyses aux moments les plus propices et a été reconnu exempt de l’organisme spécifié, et
+iii) la zone environnante est entourée d’une zone de 4000 m de large
+remplissant l’une des conditions suivantes:
+– des inspections officielles, des échantillonnages et des analyses ont été réalisés dans l’ensemble de cette zone à deux
+reprises aux moments les plus propices à la détection de
+symptômes d’infection au cours de la dernière période complète de végétation antérieure au déplacement, et des mesures
+d’éradication ont été prises chaque fois que la présence de
+l’organisme spécifié a été décelée sur les végétaux spécifiés;
+ces mesures consistaient en la destruction immédiate des
+végétaux spécifiés infectés,
+– tous les végétaux spécifiés dans la zone ont été détruits, ou
+– tous les végétaux spécifiés dans la zone ont été soumis à des
+analyses sur la base d’un plan d’échantillonnage permettant
+de confirmer, avec une fiabilité de 99 %, que le taux de présence de l’organisme spécifié dans les végétaux spécifiés est
+inférieur à 0,1 %.
 
 Lorsque les exigences énoncées au point 2, let. b ou c, sont remplies, les
 végétaux spécifiés remplissent en outre l’une des exigences suivantes:
 a. Ils proviennent directement de plantes-mères cultivés dans des conditions conformes au point 2, let. a ou b.
-b. Ils proviennent directement de plantes-mères qui ont été soumises à des
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+b.
+c.
+
+916.202.1
+
+Ils proviennent directement de plantes-mères qui ont été soumises à des
 analyses individuelles préalables ayant confirmé l’absence de l’organisme spécifié.
-c. Ils ont été soumis à des analyses sur la base d’un plan d’échantillonnage
+Ils ont été soumis à des analyses sur la base d’un plan d’échantillonnage
 permettant de confirmer, avec une fiabilité de 99 %, que le taux de présence de l’organisme spécifié dans les végétaux spécifiés est inférieur à
 0,1 %.
 
@@ -2294,7 +2357,7 @@ exigences de l’appendice I ne peuvent être mis en circulation à l’intérie
 la Suisse que s’ils sont accompagnés d’un passeport phytosanitaire de l’UE
 visé au par. IIIa ou du passeport phytosanitaire suisse visé au point 1.
 
-43
+45
 
 916.202.1
 
@@ -2303,7 +2366,8 @@ Production agricole
 Annexe 323
 (art.4)
 
-Mesures particulières en cas de risque phytosanitaire accru
+Mesures particulières temporaires en cas de risque
+phytosanitaire accru
 Chapitre 1
 Mesures à l’encontre de Thrips palmi Karny, à l’égard de la Thaïlande
 Les fleurs coupées de la famille des Orchidaceae originaires de Thaïlande ne peuvent être importées que si les mesures définies à l’appendice du présent chapitre sont
@@ -2338,13 +2402,13 @@ Chapitre 2
 
 23
 
-44
+46
 
 …
 
 Mise à jour selon le ch. I des O de l’OFAG du 14 déc. 2015 (RO 2015 5801), du
-31 mai 2016 (RO 2016 1693 et du 24 août 2016, en vigueur depuis le 15 sept. 2016
-(RO 2016 3071).
+31 mai 2016 (RO 2016 1693), du 24 août 2016 (RO 2016 3071) et du 12 juin 2017, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3507).
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
@@ -2415,7 +2479,7 @@ La NIMP 5 «Glossaire des termes phytosanitaires» peut être téléchargée gra
 site www.ippc.int/fr/ > Core Activities > Standard Setting > Adopted Standards > ISPM
 05 Glossary of phytosanitary terms > Fr.
 
-45
+47
 
 916.202.1
 
@@ -2469,7 +2533,7 @@ VI
 d’A. chinensis dans une zone ou lorsque sa présence est établie par d’autres preuves,
 les cantons concernés établissent sans délai une zone délimitée qui se compose
 
-46
+48
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
@@ -2529,7 +2593,7 @@ OPV, et de l’annexe 4, partie A, chap. I, ch. 14, 15, 17, 18, 19.2, 20, 22.1,
 22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 et 46, OPV, les végétaux spécifiés originaires d’Etats tiers où la présence d’A. chinensis est connue doivent être accompagnés du certificat visé à l’annexe 7 et à l’art. 11
 OPV. A la rubrique «déclaration supplémentaire» du certificat il est mentionné que:
 
-47
+49
 
 916.202.1
 
@@ -2574,7 +2638,7 @@ c.
 
 25
 
-48
+50
 
 La NIMP no 4 «Exigences pour l’établissement de zones indemnes» (éd. 2005) peut être
 téléchargée gratuitement du site www.ippc.int/fr/ > Core Activities > Standard Setting >
@@ -2641,7 +2705,7 @@ Requirements for the establishment of pest free places of production and pest fr
 
 27
 
-49
+51
 
 916.202.1
 
@@ -2653,8 +2717,6 @@ c.
 
 d.
 2.
-
-50
 
 qui est enregistré et contrôlé par l’organisation nationale chinoise
 de protection des végétaux, et
@@ -2687,25 +2749,25 @@ tout signe d’A. chinensis, en particulier dans les racines et les troncs des
 végétaux. La taille de l’échantillon prélevé aux fins de l’inspection doit être
 telle qu’elle permet au moins la détection d’un niveau d’infestation de 1 %
 avec un degré de fiabilité de 99 %.
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 L’échantillonnage destructif susvisé est effectué au taux prévu dans le
 tableau ci-après:
+
+52
+
 Nombre de végétaux dans le lot
 
 Taux d’échantillonnage destructif
 (nombre de végétaux à couper)
 
 1 à 4500
-
-10 % de la taille du lot
-
 > 4500
 
+10 % de la taille du lot
 450
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
 
 II.
 
@@ -2733,6 +2795,17 @@ signe de ce ravageur; s’il y a lieu, ces inspections comprennent un
 être telle qu’elle permet au moins la détection d’un niveau
 d’infestation de 1 % avec un degré de fiabilité de 99 %, et
 iii) qui se trouve dans une zone délimitée où les végétaux ont été cultivés dans un site:
+– avec protection physique complète contre l’introduction
+d’A. chinensis, ou
+– avec application de traitements préventifs appropriés ou dans
+lequel chaque lot de végétaux spécifiés est soumis avant tout
+mouvement à un échantillonnage destructif ciblé au niveau
+indiqué dans le tableau de la section I, partie B, ch. 2, et, en
+tout état de cause, où des enquêtes officielles visant à détecter
+la présence ou des signes d’A. chinensis sont réalisées chaque
+année à des moments opportuns dans un rayon minimal de
+1 km autour du site sans révéler la présence ou des signes de
+ce ravageur; ou
 
 28
 
@@ -2748,27 +2821,14 @@ obligations auxquelles sont soumis les producteurs et importateurs de végétaux
 végétaux ou autres objets ainsi que les modalités de leur immatriculation, JO L 344 du
 26.11.1992, p. 38.
 
-51
+53
 
 916.202.1
 
 Production agricole
 
-–
-
 c.
 
-avec protection physique complète contre l’introduction
-d’A. chinensis, ou
-– avec application de traitements préventifs appropriés ou dans
-lequel chaque lot de végétaux spécifiés est soumis avant tout
-mouvement à un échantillonnage destructif ciblé au niveau
-indiqué dans le tableau de la section I, partie B, ch. 2, et, en
-tout état de cause, où des enquêtes officielles visant à détecter
-la présence ou des signes d’A. chinensis sont réalisées chaque
-année à des moments opportuns dans un rayon minimal de
-1 km autour du site sans révéler la présence ou des signes de
-ce ravageur; ou
 si les végétaux sont constitués de porte-greffes qui satisfont aux exigences des let. a et b et qui ont reçu des greffons qui n’ont pas été cultivés dans ces conditions si ceux-ci ne mesurent pas plus de 1 cm de
 diamètre en leur point le plus large.
 
@@ -2807,10 +2867,22 @@ zone infestée.
 La délimitation exacte des zones est fondée sur des principes scientifiques
 solides, sur la biologie d’A. chinensis, sur le niveau d’infestation, sur la
 répartition spécifique des plantes hôtes dans la zone concernée et sur les
+preuves de l’établissement du ravageur. Dans les cas où l’organisme officiel
+responsable conclut que l’éradication d’A. chinensis est possible compte
+tenu des circonstances d’apparition du foyer, des résultats d’une enquête
+spécifique ou de l’application immédiate de mesures d’éradication, le rayon
+de la zone tampon peut être réduit à une distance minimale de 1 km au-delà
+de la zone infestée. Dans les cas où l’éradication d’A. chinensis n’est plus
+possible, ce rayon ne peut être ramené à moins de 2 km.
+
+3.
+
+Si la présence d’A. chinensis est confirmée en dehors de la zone infestée, la
+délimitation de la zone infestée et de la zone tampon est réexaminée et modifiée en conséquence.
 
 30
 
-52
+54
 
 Directive 92/105/CEE de la Commission, du 3 décembre 1992, établissant une certaine
 normalisation des passeports phytosanitaires à utiliser pour les mouvements de certains
@@ -2820,21 +2892,9 @@ lieu par la directive 2005/17/CE, JO L 57 du 3.3.2005, p. 23.
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
-916.202.1
-
-preuves de l’établissement du ravageur. Dans les cas où l’organisme officiel
-responsable conclut que l’éradication d’A. chinensis est possible compte
-tenu des circonstances d’apparition du foyer, des résultats d’une enquête
-spécifique ou de l’application immédiate de mesures d’éradication, le rayon
-de la zone tampon peut être réduit à une distance minimale de 1 km au-delà
-de la zone infestée. Dans les cas où l’éradication d’A. chinensis n’est plus
-possible, ce rayon ne peut être ramené à moins de 2 km.
-3.
-
-Si la présence d’A. chinensis est confirmée en dehors de la zone infestée, la
-délimitation de la zone infestée et de la zone tampon est réexaminée et modifiée en conséquence.
-
 4.
+
+916.202.1
 
 Lorsque, dans une zone délimitée, les enquêtes visées au par. V, al. 1, et le
 suivi visé dans la partie C, ch. 1, let. h, du présent chapitre n’ont pas révélé
@@ -2870,26 +2930,22 @@ et à exclure toute possibilité qu’il se propage;
 b. suivi sur une période d’au moins quatre années consécutives couvrant
 au moins un cycle de vie d’A. chinensis plus une année supplémentaire,
 dans un rayon d’au moins 1 km autour des végétaux infestés ou du lieu
+où le ravageur a été découvert; pendant la première année au moins, ce
+suivi doit être régulier et intensif;
+c. destruction de tout matériel végétal infesté;
+d. identification de l’origine de l’infestation et, dans la mesure du possible, des végétaux en rapport avec le cas d’infestation concerné, lesquels sont soumis à un examen visant à rechercher des signes
+d’infestation; cet examen comprend un échantillonnage destructif ciblé;
+e. activités de sensibilisation du public à la menace que représente A.
+chinensis;
 
-53
+55
 
 916.202.1
 
-c.
-d.
-
-e.
-f.
-
 Production agricole
 
-où le ravageur a été découvert; pendant la première année au moins, ce
-suivi doit être régulier et intensif;
-destruction de tout matériel végétal infesté;
-identification de l’origine de l’infestation et, dans la mesure du possible, des végétaux en rapport avec le cas d’infestation concerné, lesquels sont soumis à un examen visant à rechercher des signes
-d’infestation; cet examen comprend un échantillonnage destructif ciblé;
-activités de sensibilisation du public à la menace que représente A.
-chinensis;
+f.
+
 toute autre mesure susceptible de contribuer à l’éradication d’A. chinensis, dans le respect de la NIMP no 931 et selon une approche intégrée
 conforme aux principes établis par la NIMP no 1432.
 
@@ -2920,6 +2976,12 @@ responsable décide qu’un tel abattage n’est pas indiqué, un examen
 individuel détaillé de tous les végétaux spécifiés non destinés à
 l’abattage qui se trouvent dans ce rayon en vue de détecter des signes
 d’infestation, et, le cas échéant, l’application de mesures visant à prévenir une éventuelle propagation d’A. chinensis à partir de ces végétaux;
+c. l’enlèvement, l’examen et l’élimination des végétaux abattus conformément aux let. a et b et de leurs racines; la prise de toutes les précautions nécessaires pour éviter la propagation d’A. chinensis pendant et
+après l’abattage;
+d. la prévention de tout mouvement de matériel potentiellement infesté
+hors de la zone délimitée;
+e. la détermination de l’origine de l’infestation et, dans la mesure du possible, l’identification des végétaux en rapport avec le cas d’infestation
+concerné, lesquels sont soumis à un examen en vue de la recherche de
 
 31
 
@@ -2933,14 +2995,9 @@ The use of integrated measures in a systems approach for pest risk management > 
 
 32
 
-54
+56
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-c.
-
-d.
-e.
 
 f.
 g.
@@ -2953,18 +3010,8 @@ j.
 
 k.
 
-33
-
-34
-
 916.202.1
 
-l’enlèvement, l’examen et l’élimination des végétaux abattus conformément aux let. a et b et de leurs racines; la prise de toutes les précautions nécessaires pour éviter la propagation d’A. chinensis pendant et
-après l’abattage;
-la prévention de tout mouvement de matériel potentiellement infesté
-hors de la zone délimitée;
-la détermination de l’origine de l’infestation et, dans la mesure du possible, l’identification des végétaux en rapport avec le cas d’infestation
-concerné, lesquels sont soumis à un examen en vue de la recherche de
 signes d’infestation; cet examen comprend un échantillonnage destructif ciblé;
 le cas échéant, le remplacement des végétaux spécifiés par d’autres
 végétaux;
@@ -2991,6 +3038,18 @@ en a la responsabilité;
 toute autre mesure susceptible de contribuer à l’éradication d’A. chinensis, dans le respect de la NIMP no 933 et selon une approche intégrée
 conforme aux principes établis par la NIMP no 1434.
 
+Les mesures visées aux let. a à k sont décrites dans le rapport visé au
+par. VII.
+2.
+
+Si les résultats des enquêtes visées au par. V confirment, pendant plus de
+quatre années consécutives, la présence d’A. chinensis dans une zone et s’il
+apparaît que le ravageur ne peut plus être éradiqué, l’organisme officiel responsable, en accord avec le SPF peut se limiter à des mesures visant à
+enrayer A. chinensis dans cette zone; ces mesures comprennent au minimum:
+a. l’abattage des végétaux infestés et des végétaux présentant des symptômes causés par A. chinensis, et leur déracinement complet; les mesures d’abattage doivent commencer immédiatement, mais dans les cas
+
+33
+
 La NIMP no 9 «Directives pour les programmes d’éradication des organismes nuisibles»(éd. 2005) peut être téléchargée gratuitement du site www.ippc.int/fr/ > Core Activities > Standard Setting > Adopted Standards > ISPM 09 Guidelines for pest eradication
 programmes > Fr.
 La NIMP no 14 «L’utilisation de mesures intégrées dans une approche systémique de
@@ -2998,23 +3057,26 @@ gestion du risque phytosanitaire» (éd. 2005) peut être téléchargée gratuit
 www.ippc.int/fr/ > Core Activities > Standard Setting > Adopted Standards > ISPM 14
 The use of integrated measures in a systems approach for pest risk management > Fr.
 
-55
+34
+
+57
 
 916.202.1
 
+b.
+c.
+d.
+e.
+f.
+
+g.
+
+h.
+
+i.
+
 Production agricole
 
-Les mesures visées aux let. a à k sont décrites dans le rapport visé au
-par. VII.
-2.
-
-56
-
-Si les résultats des enquêtes visées au par. V confirment, pendant plus de
-quatre années consécutives, la présence d’A. chinensis dans une zone et s’il
-apparaît que le ravageur ne peut plus être éradiqué, l’organisme officiel responsable, en accord avec le SPF peut se limiter à des mesures visant à
-enrayer A. chinensis dans cette zone; ces mesures comprennent au minimum:
-a. l’abattage des végétaux infestés et des végétaux présentant des symptômes causés par A. chinensis, et leur déracinement complet; les mesures d’abattage doivent commencer immédiatement, mais dans les cas
 où les végétaux infestés ont été découverts en dehors de la période de
 vol d’A. chinensis, l’abattage et l’enlèvement sont effectués avant le
 début de la saison de vol suivante; lorsque, dans des cas exceptionnels,
@@ -3023,36 +3085,32 @@ indiqué, une autre mesure d’éradication assurant le même niveau de
 protection contre la propagation d’A. chinensis peut être appliquée; les
 motifs d’une telle décision et la description de la mesure appliquée sont
 consignés dans le rapport visé au par. VII;
-b. l’enlèvement, l’examen et l’élimination des végétaux abattus et de leurs
+l’enlèvement, l’examen et l’élimination des végétaux abattus et de leurs
 racines; la prise des précautions nécessaires pour éviter la propagation
 d’A. chinensis après l’abattage;
-c. la prévention de tout mouvement de matériel potentiellement infesté
+la prévention de tout mouvement de matériel potentiellement infesté
 hors de la zone délimitée;
-d. le cas échéant, le remplacement des végétaux spécifiés par d’autres
+le cas échéant, le remplacement des végétaux spécifiés par d’autres
 végétaux;
-e. l’interdiction de planter de nouveaux végétaux spécifiés en plein air
+l’interdiction de planter de nouveaux végétaux spécifiés en plein air
 dans une zone infestée visée au par. III, partie A, ch. 1, let. a, à
 l’exception des lieux de production visés au par. II, ch. 2;
-f. un suivi intensif de la présence d’A. chinensis au moyen d’inspections
+un suivi intensif de la présence d’A. chinensis au moyen d’inspections
 annuelles des plantes hôtes réalisées à des moments opportuns et comprenant, le cas échéant, un échantillonnage destructif ciblé; le nombre
 des échantillons est indiqué dans le rapport visé au par. VII;
-g. des activités de sensibilisation du public à la menace représentée par
+des activités de sensibilisation du public à la menace représentée par
 A. chinensis et aux mesures adoptées pour prévenir son introduction et
 sa propagation, y compris aux conditions pour la mise en circulation de
 végétaux spécifiés en provenance de la zone délimitée établie en vertu
 du par. VI;
-h. s’il y a lieu, des mesures spécifiques axées sur toute particularité ou
+s’il y a lieu, des mesures spécifiques axées sur toute particularité ou
 complication raisonnablement envisageable, susceptible d’empêcher,
 d’entraver ou de retarder l’enrayement, notamment en ce qui concerne
 l’accessibilité à tous les végétaux infestés ou soupçonnés de l’être,
 indépendamment de leur localisation, de la nature publique ou privée de
 la propriété, ou de la personne ou entité qui en a la responsabilité;
-i. toute autre mesure susceptible de contribuer à l’enrayement d’A.
+toute autre mesure susceptible de contribuer à l’enrayement d’A.
 chinensis.
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
 
 Les mesures visées aux let. a à i sont décrites dans le rapport visé au
 par. VII.
@@ -3061,6 +3119,12 @@ Chapitre 4
 Xylella fastidiosa (Wells et al.)
 I
 Définitions
+58
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
 Dans le présent chapitre, on entend par:
 a.
 
@@ -3099,13 +3163,6 @@ prend toutes les mesures nécessaires pour confirmer cette présence.
 4 Les services phytosanitaires cantonaux veillent à ce que toute personne ayant sous
 
 son contrôle des végétaux susceptibles d’être infectés par l’organisme spécifié soit
-
-57
-
-916.202.1
-
-Production agricole
-
 immédiatement informée de la présence, soupçonnée ou réelle, de l’organisme
 spécifié, des conséquences et risques éventuels et des mesures à prendre.
 III
@@ -3118,6 +3175,12 @@ déceler la présence de l’organisme spécifié sur les végétaux spécifiés
 par l’organisme spécifié, le prélèvement d’échantillons et la réalisation d’analyses;
 les enquêtes se fondent sur des principes scientifiques et techniques fiables et sont
 effectuées à des moments de l’année propices à la détection de l’organisme spécifié.
+59
+
+916.202.1
+
+Production agricole
+
 IIIa
 Plan d’urgence
 1 Le SPF élabore un plan énonçant les actions à entreprendre sur son territoire con-
@@ -3163,12 +3226,6 @@ de l’organisme spécifié est confirmée, le canton concerné peut délimiter 
 fonction de ces sous-espèces uniquement.
 2 La zone délimitée se compose:
 
-58
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 a.
 
 d’un périmètre infesté, qui comprend tous les végétaux dont l’infestation par
@@ -3186,6 +3243,13 @@ infesté.
 La délimitation exacte de ces zones se fonde sur des principes scientifiques fiables,
 la biologie de l’organisme spécifié et de ses vecteurs, le niveau d’infestation, la
 présence des vecteurs et la répartition des végétaux spécifiés dans la zone concernée.
+
+60
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
 3 Si la présence de l’organisme spécifié est confirmée dans la zone tampon, la déli-
 
 mitation du périmètre infesté et de la zone tampon doit être revue immédiatement et
@@ -3234,12 +3298,6 @@ c.
 transmet au SPF les raisons pour lesquelles aucune zone délimitée n’a été
 établie et les résultats de l’enquête visée à la let. a, dès qu’ils sont disponibles.
 
-59
-
-916.202.1
-
-Production agricole
-
 V
 Interdiction de plantation de végétaux hôtes dans des périmètres infestés
 La plantation de végétaux hôtes dans des périmètres infestés est interdite, sauf dans
@@ -3253,6 +3311,12 @@ prend dans cette zone les mesures énoncées aux al. 2 à 11, excepté sur les s
 dédiés à la production de végétaux spécifiés destinés à être déplacés et qui pour ce
 faire ont besoin du passeport phytosanitaire visé au par. VII, al. 7; dans ce cas, les
 mesures sont prises par le SPF.
+61
+
+916.202.1
+
+Production agricole
+
 2 L’instance
 
 officielle compétente procède, dans un rayon de 100 m autour des
@@ -3292,18 +3356,6 @@ délimitée.
 
 des enquêtes annuelles à des moments opportuns; elle procède à des inspections
 visuelles des végétaux spécifiés et réalise des prélèvements d’échantillons et des
-35
-
-60
-
-La NIMP no 31 «Méthodes d’échantillonnage des envois» (éd. 14.1.2016) peut être
-téléchargée gratuitement sous www.ippc.int > Core Activities > Standard Setting >
-Adopted Standards > ISPM 31 Methodologies for sampling of consignments > Fr
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 analyses sur des végétaux symptomatiques, ainsi que sur des végétaux asymptomatiques se trouvant à proximité de ceux-ci.
 Dans les zones tampons, la superficie qui fait l’objet d’une enquête est quadrillée en
 carrés de 100 m de côté et des inspections visuelles sont réalisées dans chacun de ces
@@ -3317,7 +3369,21 @@ limites de la zone délimitée.
 
 raisonnablement envisageable et susceptible d’empêcher, d’entraver ou de retarder
 l’éradication de l’organisme spécifié, notamment en ce qui concerne l’accessibilité à
-tous les végétaux infectés ou soupçonnés de l’être, indépendamment de leur localisation, de la nature de la propriété (publique ou privée) ou de la personne ou entité qui
+tous les végétaux infectés ou soupçonnés de l’être, indépendamment de leur localisa-
+
+35
+
+62
+
+La NIMP no 31 «Méthodes d’échantillonnage des envois» (éd. 14.1.2016) peut être
+téléchargée gratuitement sous www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards > ISPM 31 Methodologies for sampling of consignments > Fr
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
+tion, de la nature de la propriété (publique ou privée) ou de la personne ou entité qui
 en a la responsabilité, ainsi que leur destruction appropriée.
 10 Elle prend toute autre mesure pouvant contribuer à l’éradication de l’organisme
 spécifié en tenant compte de la NIMP no 9 de la FAO36 et en suivant une méthode
@@ -3339,27 +3405,14 @@ délimitée établie conformément au par. IV est interdit.
 
 spécifiés ont été cultivés sur un site de production où toutes les conditions suivantes
 sont remplies:
-a.
 
 36
 
 37
 
+a.
+
 l’exploitant du site est agréé conformément à l’art. 30 OPV et le site est enregistré au sens de l’art. 34, al. 1, let. b, OPV auprès du SPF;
-
-La NIMP no 9 «Directives pour les programmes d’éradication des organismes nuisibles»
-(éd. 14.1.2016) peut être téléchargée gratuitement sous www.ippc.int > Core Activities >
-Standard Setting > Adopted Standards > ISPM 09 Guidelines for pest eradication programmes > Fr.
-La NIMP no 14 «L’utilisation de mesures intégrées dans une approche systémique de
-gestion du risque phytosanitaire» (éd. 14.1.2016) peut être téléchargée gratuitement sous
-www.ippc.int > Core Activities > Standard Setting > Adopted Standards > ISPM 14 The
-use of integrated measures in a systems approach for pest risk management > Fr.
-
-61
-
-916.202.1
-
-Production agricole
 
 b.
 
@@ -3382,6 +3435,20 @@ e.
 
 il fait l’objet de traitements phytosanitaires appropriés visant à maintenir
 l’absence de vecteurs de l’organisme spécifié; ces traitements peuvent inclure, s’il y a lieu, l’enlèvement de végétaux;
+
+La NIMP no 9 «Directives pour les programmes d’éradication des organismes nuisibles»
+(éd. 14.1.2016) peut être téléchargée gratuitement sous www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards > ISPM 09 Guidelines for pest eradication programmes > Fr.
+La NIMP no 14 «L’utilisation de mesures intégrées dans une approche systémique de
+gestion du risque phytosanitaire» (éd. 14.1.2016) peut être téléchargée gratuitement sous
+www.ippc.int > Core Activities > Standard Setting > Adopted Standards > ISPM 14 The
+use of integrated measures in a systems approach for pest risk management > Fr.
+
+63
+
+916.202.1
+
+Production agricole
 
 f.
 
@@ -3415,23 +3482,18 @@ no 31.
 4bis Par dérogation aux al. 1 et 4, les déplacements suivants des végétaux dormants
 de l’espèce Vitis destinés à la plantation, autres que les semences, sont autorisés:
 
-a.
-
 38
 
-62
+39
+
+64
+
+a.
 
 introduction à partir d’une zone délimitée dans l’UE si les exigences prévues
 dans la décision d’exécution (UE) 2015/78938 sont remplies;
 
-Décision d’exécution 2015/789 de la Commission du 18 mai 2015 relative à des mesures
-visant à éviter l’introduction et la propagation dans l’Union de Xylella fastidiosa (Wells et
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
 b.
-
-916.202.1
 
 déplacement en Suisse à l’intérieur de zones délimitées ou en dehors de
 celles-ci si les deux conditions suivantes sont remplies:
@@ -3442,6 +3504,17 @@ ont fait l’objet d’un traitement approprié par thermothérapie dans une
 installation de traitement agréée et supervisée par le SPF; au cours de ce
 traitement, les végétaux dormants sont immergés pendant 45 minutes
 dans de l’eau chauffée à 50 °C, conformément à la norme OEPP correspondante39.
+
+Décision d’exécution 2015/789 de la Commission du 18 mai 2015 relative à des mesures
+visant à éviter l’introduction et la propagation dans l’Union de Xylella fastidiosa (Wells et
+al.), JO L 125 du 21.5.2015, p. 36, modifiée en dernier lieu par la décision d’exécution
+2015/2417/UE du 17.12 2015, JO L 333 du 19.12.2015, p. 143.
+OEPP (Organisation européenne et méditerranéenne de protection des plantes), 2012. Hot
+water treatment of grapevine to control Grapevine flavescence dorée phytoplasma. Bulletin OEPP/EPPO Bulletin, 42(3), 490–492
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
 
 5 Avant le déplacement, les lots de végétaux spécifiés ont été soumis à des traite-
 
@@ -3475,20 +3548,6 @@ VIIa
 Déplacement de végétaux spécifiés qui ont été cultivés in vitro
 1 Les végétaux spécifiés qui ont été cultivés pendant toute la durée du cycle de
 production in vitro et pendant au moins une partie de leur existence dans une zone
-
-39
-
-al.), JO L 125 du 21.5.2015, p. 36, modifiée en dernier lieu par la décision d’exécution
-2015/2417/UE du 17.12 2015, JO L 333 du 19.12.2015, p. 143.
-OEPP (Organisation européenne et méditerranéenne de protection des plantes), 2012. Hot
-water treatment of grapevine to control Grapevine flavescence dorée phytoplasma. Bulletin OEPP/EPPO Bulletin, 42(3), 490–492
-
-63
-
-916.202.1
-
-Production agricole
-
 délimitée établie conformément au par. IV, ne peuvent être déplacés hors de la zone
 délimitée que si les conditions énoncées aux al. 2 à 5 sont remplies.
 2 Les végétaux spécifiés visés à l’al. 1 ont été cultivés sur un site de production où
@@ -3514,7 +3573,12 @@ d.
 
 Il fait l’objet, chaque année, d’au moins deux inspections officielles effectuées à des moments opportuns.
 
+65
+
+916.202.1
 e.
+
+Production agricole
 
 Tout au long de la période de culture des végétaux spécifiés, aucun symptôme de la présence de l’organisme spécifié ni aucun de ses vecteurs n’a été
 trouvé sur le site ou, si des symptômes suspects ont été observés, les analyses effectuées ont confirmé l’absence de l’organisme spécifié.
@@ -3555,12 +3619,6 @@ Traçabilité
 cultivés pendant au moins une partie de leur existence dans une zone délimitée ou y
 ayant été déplacés tiennent un relevé mentionnant chaque lot fourni et l’opérateur
 professionnel qui l’a reçu.
-64
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 2 Les opérateurs professionnels qui reçoivent des végétaux spécifiés ayant été culti-
 
 vés pendant au moins une partie de leur existence dans une zone délimitée ou y
@@ -3576,6 +3634,12 @@ série, de semaine ou de lot du passeport phytosanitaire ainsi que l’identité
 quantité du lot concerné.
 IX
 Contrôles officiels des déplacements de végétaux spécifiés
+66
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
 1 Le SPF ou, d’entente avec le SPF, le service phytosanitaire cantonal effectue
 
 régulièrement des contrôles officiels sur les végétaux spécifiés déplacés hors d’une
@@ -3613,13 +3677,6 @@ Liste des sites de production autorisés
 Le SPF établit et met à jour une liste de tous les sites autorisés conformément au
 par. VII, al. 2; il transmet ladite liste aux services phytosanitaires cantonaux et à la
 Commission de l’UE.
-
-65
-
-916.202.1
-
-Production agricole
-
 XI
 Mesures en cas de non-respect des dispositions
 Lorsque les contrôles visés au par. IX, al. 2, révèlent que les conditions prévues au
@@ -3632,6 +3689,12 @@ Campagnes de sensibilisation
 En fonction de leurs domaines de compétence, le SPF et les cantons mettent à la
 disposition du grand public, des voyageurs, des professionnels et des transporteurs
 internationaux des informations sur les risques que présente l’organisme spécifié
+67
+
+916.202.1
+
+Production agricole
+
 pour la Suisse et l’UE; ils mettent ces informations à disposition au moyen de campagnes de sensibilisation ciblées sur leurs sites internet respectifs.
 XII
 Rapport sur les mesures adoptées
@@ -3663,18 +3726,14 @@ des semences, originaires du Costa Rica ou du Honduras est interdite.
 originaires du Costa Rica ou du Honduras qui ont été importés avant le 1er juillet
 2015 ne peuvent être déplacés que par des opérateurs professionnels qui en ont
 dûment informé le SPF au préalable.
-
-66
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 XIV
 Importation de végétaux spécifiés originaires d’un Etat tiers où l’organisme spécifié
 n’est pas présent
 Des végétaux spécifiés originaires d’un Etat tiers où l’organisme spécifié n’est pas
 présent peuvent être importés si les conditions suivantes sont remplies:
+
+68
+
 a.
 
 l’organisation nationale de protection des végétaux du pays concerné a
@@ -3691,8 +3750,12 @@ c.
 
 à leur entrée en Suisse ou, le cas échéant, dans l’UE, les végétaux spécifiés
 ont été contrôlés par l’organisme officiel responsable conformément à
-l’art. 15, al. 1, OPV, et ni la présence de l’organisme spécifié ni des symptômes de sa présence n’ont été observés.
 
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
+l’art. 15, al. 1, OPV, et ni la présence de l’organisme spécifié ni des symptômes de sa présence n’ont été observés.
 XV
 Importation de végétaux spécifiés originaires d’un Etat tiers où la présence de
 l’organisme spécifié est connue
@@ -3731,13 +3794,6 @@ sous la rubrique «Lieu d’origine».
 3 Lorsque des végétaux spécifiés, autres que les végétaux qui ont été cultivés in vitro
 
 pendant toute la durée du cycle de production, sont originaires d’une région où la
-
-67
-
-916.202.1
-
-Production agricole
-
 présence de l’organisme spécifié est connue, le certificat phytosanitaire atteste, sous
 la rubrique «Déclaration supplémentaire», que:
 a.
@@ -3761,6 +3817,12 @@ d.
 des échantillons représentatifs de chaque espèce de végétaux spécifiés présents sur chaque site de production ont fait l’objet de tests annuels, au moment le plus opportun, et l’absence de l’organisme spécifié a été confirmée
 sur la base des analyses réalisées conformément aux méthodes d’analyse
 validées à l’échelon international;
+
+69
+
+916.202.1
+
+Production agricole
 
 e.
 
@@ -3789,8 +3851,6 @@ durée du cycle de production sont originaires d’une région où la présence 
 l’organisme spécifié est connue, le certificat phytosanitaire atteste, sous la rubrique
 «Déclaration supplémentaire», que:
 
-68
-
 a.
 
 Les végétaux spécifiés ont été cultivés dans un ou plusieurs sites remplissant
@@ -3808,11 +3868,7 @@ Les végétaux spécifiés ont été transportés dans des conditions stériles 
 un conteneur transparent qui exclut la possibilité d’une infection par
 l’organisme spécifié via ses vecteurs.
 
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
 d.
-
-916.202.1
 
 Les végétaux spécifiés satisfont à l’une des conditions suivantes:
 1. ils ont été cultivés à partir de semences;
@@ -3826,6 +3882,12 @@ l’organisme spécifié.
 Le certificat phytosanitaire visé à l’al. 1, let. a, indique, sous la rubrique «Lieu
 d’origine», l’identification du site visé à la let. a.
 4 Le site de production visé à l’al. 3, let. a, respecte les conditions suivantes:
+
+70
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
 
 a.
 
@@ -3874,14 +3936,8 @@ a.
 
 Il est reconnu par l’organisation nationale de protection des végétaux en tant
 que site exempt de l’organisme spécifié et de ses vecteurs, conformément
-
-69
-
-916.202.1
-
-Production agricole
-
 aux normes internationales concernant les mesures phytosanitaires applicables.
+
 b.
 
 Il est protégé physiquement contre l’introduction de l’organisme spécifié par
@@ -3899,8 +3955,14 @@ trouvé sur le site ou, si des symptômes suspects ont été observés, des anal
 
 XVI
 Contrôle officiels à l’importation
-1 Tous les lots de végétaux spécifiés importés à partir d’un Etat tiers font l’objet de
 
+71
+
+916.202.1
+
+Production agricole
+
+1 Tous les lots de végétaux spécifiés importés à partir d’un Etat tiers font l’objet de
 contrôles officiels à leur entrée en Suisse ou, le cas échéant, dans l’UE par
 l’organisme officiel responsable conformément à l’art. 15, al. 1, OPV et, le cas
 échéant, en application de l’al. 2 ou 3 et de l’al. 4.
@@ -3935,25 +3997,33 @@ d’identifier, avec une fiabilité de 99 %, un taux de présence de végétaux 
 5 L’al. 4 ne s’applique pas aux végétaux spécifiés qui ont été cultivés in vitro pendant toute la durée du cycle de production et sont transportés dans des conditions
 stériles dans des conteneurs transparents.
 
-70
+Appendice I ad chap. 4
+Liste des végétaux dont la sensibilité à la sous-espèce fastidiosa de
+l’organisme spécifié est connue («végétaux hôtes de Xylella fastidiosa
+subsp. fastidiosa»)
+Erysimum
+Nerium oleander L.
+Polygala myrtifolia L.
+Prunus avium L.
+Rosmarinus officinalis L.
+Streptocarpus
+
+72
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
 916.202.1
 
-Appendice I ad chap. 4
-Liste des végétaux dont la sensibilité à la sous-espèce fastidiosa de
-l’organisme spécifié est connue («végétaux hôtes de Xylella fastidiosa
-subsp. fastidiosa»)
-Nerium oleander L.
-
 Liste des végétaux dont la sensibilité à la sous-espèce multiplex de
 l’organisme spécifié est connue («végétaux hôtes de Xylella fastidiosa
 subsp. multiplex»)
-Acer pseudoplatanus L
+Acacia dealbata Link
+Acer pseudoplatanus L.
+Anthyllis hermanniae L.
 Artemisia arborescens L.
 Asparagus acutifolius L.
 Calicotome villosa (Poiret) Link
+Cistus creticus L.
 Cistus monspeliensis L.
 Cistus salviifolius L.
 Coronilla valentina L.
@@ -3964,7 +4034,7 @@ Genista ephedroides DC.
 Hebe
 Helichrysum italicum (Roth) G. Don
 Lavandula angustifolia Mill.
-Lavandula dentata L
+Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
 Metrosideros excelsa Sol. ex Gaertn.
@@ -3973,16 +4043,17 @@ Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Polygala myrtifolia L.
 Prunus cerasifera Ehrh.
+Prunus dulcis (Mill.) D.A Webb
 Quercus suber L.
 Rosa x floribunda
 Rosmarinus officinalis L.
-71
+Spartium junceum L.
+
+73
 
 916.202.1
 
 Production agricole
-
-Spartium junceum L.
 
 Liste des végétaux dont la sensibilité à la sous-espèce pauca de
 l’organisme spécifié est connue («végétaux hôtes de Xylella fastidiosa
@@ -3990,11 +4061,15 @@ subsp. pauca»)
 Acacia saligna (Labill.) Wendl.
 Asparagus acutifolius L.
 Catharanthus
+Chenopodium album L.
 Cistus creticus L.
 Dodonaea viscosa Jacq.
 Eremophila maculata F. Muell.
+Erigeron sumatrensis Retz.
+Erigeron bonariensis L.
 Euphorbia terracina L.
 Grevillea juniperina L.
+Heliotropium europaeum L.
 Laurus nobilis L.
 Lavandula angustifolia Mill.
 Lavandula stoechas L.
@@ -4002,6 +4077,7 @@ Myrtus communis L.
 Myoporum insulare R. Br.
 Nerium oleander L.
 Olea europaea L.
+Pelargonium x fragrans
 Phillyrea latifolia L.
 Polygala myrtifolia L.
 Prunus avium (L.) L.
@@ -4013,15 +4089,15 @@ Vinca
 Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
-Liste des végétaux dont la sensibilité à plusieurs sous-espèces de
-l’organisme spécifié est connue («végétaux hôtes de Xylella fastidiosa»
-Coffea
-
-72
+74
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
 916.202.1
+
+Liste des végétaux dont la sensibilité à plusieurs sous-espèces de
+l’organisme spécifié est connue («végétaux hôtes de Xylella fastidiosa»)
+Coffea
 
 Appendice II ad chap. 4
 Liste des végétaux dont la sensibilité aux isolats européens et non
@@ -4053,13 +4129,14 @@ Brachiaria plantaginea (Link) Hitchc.
 Brassica
 Bromus diandrus Roth
 Callicarpa americana L.
+
+75
+
+916.202.1
 Capsella bursa-pastoris (L.) Medik.
 Carex
 Carya illinoinensis (Wangenh.) K. Koch
 Cassia tora (L.) Roxb.
-73
-
-916.202.1
 Catharanthus
 Celastrus orbiculata Thunb.
 Celtis occidentalis L.
@@ -4090,11 +4167,7 @@ Datura wrightii Regel
 Digitaria horizontalis Willd.
 Digitaria insularis (L.) Ekman
 Digitaria sanguinalis (L.) Scop.
-Disphania ambrosioides (L.) Mosyakin & Clemants
-Dodonaea viscosa Jacq.
-Duranta erecta L.
-Echinochloa crus-galli (L.) P. Beauv.
-74
+76
 
 Production agricole
 
@@ -4102,6 +4175,10 @@ Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
 916.202.1
 
+Disphania ambrosioides (L.) Mosyakin & Clemants
+Dodonaea viscosa Jacq.
+Duranta erecta L.
+Echinochloa crus-galli (L.) P. Beauv.
 Encelia farinosa A. Gray ex Torr.
 Eriochloa contracta Hitchc.
 Erodium
@@ -4132,13 +4209,13 @@ Helianthus annuus L.
 Hemerocallis
 Heteromeles arbutifolia (Lindl.) M. Roem.
 Hibiscus schizopetalus (Masters) J.D. Hooker
+77
+
+916.202.1
 Hibiscus syriacus L.
 Hordeum murinum L.
 Hydrangea paniculata Siebold
 Ilex vomitoria Sol. ex Aiton
-75
-
-916.202.1
 Ipomoea purpurea (L.) Roth
 Iva annua L.
 Jacaranda mimosifolia D. Don
@@ -4169,11 +4246,7 @@ Melilotus
 Melissa officinalis L.
 Metrosideros excelsa Sol. ex Gaer
 Modiola caroliniana (L.) G. Don
-Montia linearis (Hook.) Greene
-Morus
-Myoporum insulare R. Br.
-Myrtus communis L.
-76
+78
 
 Production agricole
 
@@ -4181,6 +4254,10 @@ Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
 916.202.1
 
+Montia linearis (Hook.) Greene
+Morus
+Myoporum insulare R. Br.
+Myrtus communis L.
 Nandina domestica Murray
 Neptunia lutea (Leavenw.) Benth.
 Nerium oleander L.
@@ -4211,13 +4288,13 @@ Pyrus pyrifolia (Burm. f.) Nakai
 Quercus
 Ranunculus repens L.
 Ratibida columnifera (Nutt.) Wooton & Standl.
+79
+
+916.202.1
 Rhamnus alaternus L.
 Rhus
 Rosa californica Cham. & Schltdl.
 Rosa x floribunda
-77
-
-916.202.1
 Rosmarinus officinalis L.
 Rubus
 Rumex crispus L.
@@ -4248,11 +4325,7 @@ Tillandsia usneoides (L.) L.
 Toxicodendron diversilobum (Torr. & A. Gray) Greene
 Trifolium repens L.
 Ulmus
-Umbellularia californica (Hook. & Arn.) Nutt.
-Urtica dioica L.
-Urtica urens L.
-Vaccinium
-78
+80
 
 Production agricole
 
@@ -4260,6 +4333,10 @@ Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
 916.202.1
 
+Umbellularia californica (Hook. & Arn.) Nutt.
+Urtica dioica L.
+Urtica urens L.
+Vaccinium
 Verbena litoralis Kunth
 Veronica
 Vicia faba L.
@@ -4303,15 +4380,6 @@ ex
 4401.2200
 4401.3900
 
-ex
-
-4403.1090
-4403.9200
-
-ex
-
-4403.99
-
 Description
 
 Bois de chauffage en rondins, bûches, ramilles, fagots ou sous
@@ -4319,14 +4387,8 @@ formes similaires
 Bois en copeaux ou en particules autres que de conifères
 Autres déchets et débris de bois, non agglomérés sous forme
 de bûches, briquettes, boulettes ou sous formes similaires
-Bois bruts, enduits de peinture, de teinture, de créosote ou
-d’autres agents de conservation, même écorcés, désaubiérés
-ou grossièrement équarris
-Bois de hêtre (Fagus spp.) brut, même écorcé, désaubiéré ou
-grossièrement équarri
-Bois autres que de conifères, bruts, même écorcés, désaubiérés ou grossièrement équarris
 
-79
+81
 
 916.202.1
 
@@ -4338,6 +4400,12 @@ Description
 
 ex
 
+Bois bruts, enduits de peinture, de teinture, de créosote ou
+d’autres agents de conservation, même écorcés, désaubiérés
+ou grossièrement équarris
+Bois de hêtre (Fagus spp.) brut, même écorcé, désaubiéré ou
+grossièrement équarri
+Bois autres que de conifères, bruts, même écorcés, désaubiérés ou grossièrement équarris
 Échalas fendus autres que de conifères; pieux et piquets
 en bois, appointés, non sciés longitudinalement
 Traverses en bois pour voies ferrées
@@ -4350,6 +4418,15 @@ assemblage en bout, d’une épaisseur excédant 6 mm
 Bois autres que de conifères, sciés ou désossés longitudinalement, tranchés ou déroulés, même rabotés, poncés ou collés
 par assemblage en bout, d’une épaisseur excédant 6 mm
 Constructions préfabriquées en bois
+
+4403.1090
+4403.9200
+
+ex
+
+4403.99
+
+ex
 
 4404.2000
 4406
@@ -4385,23 +4462,14 @@ Importation des végétaux spécifiés
 1 Sans préjudice des dispositions visées aux art. 9, al. 1 et 4, 15, al. 1 et 6, et 16, al. 1
 
 et 2, OPV, les végétaux spécifiés originaires d’Etats tiers où la présence de l’organisme spécifié est connue, ne peuvent être introduits en Suisse que:
+a.
 
 40
 
-80
-
-a.
+82
 
 s’ils remplissent les exigences particulières à l’importation définies à
 l’appendice II, section I, partie A, ch. 1;
-
-b.
-
-si, au moment de leur entrée en Suisse, le SPF ou, le cas échéant, au lieu
-d’entrée dans l’UE, l’organisme officiel responsable a réalisé un contrôle
-visant à détecter la présence de l’organisme spécifié, conformément à
-l’appendice II, section I, partie A, ch. 2, a été effectué et qu’aucun signe
-dudit organisme n’a été observé.
 
 La NIMP 5 «Glossaire des termes phytosanitaires» (publié le 25.06.2015) peut être
 consultée gratuitement sous www.ippc.int > French > Activités principales > Normes
@@ -4409,7 +4477,15 @@ adoptées > ISPM 05 Glossary of phytosanitary terms > Fr.
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
+b.
+
 916.202.1
+
+si, au moment de leur entrée en Suisse, le SPF ou, le cas échéant, au lieu
+d’entrée dans l’UE, l’organisme officiel responsable a réalisé un contrôle
+visant à détecter la présence de l’organisme spécifié, conformément à
+l’appendice II, section I, partie A, ch. 2, a été effectué et qu’aucun signe
+dudit organisme n’a été observé.
 
 2 Les végétaux spécifiés originaires de zones délimitées dans l’UE conformément à
 
@@ -4447,19 +4523,13 @@ d’exécution (UE) 2015/893 et qu’ils sont accompagnés d’un passeport phyt
 
 l’UE conformément à l’art. 7 de la décision d’exécution (UE) 2015/893 ne peuvent
 être introduits en Suisse que:
-a.
-
 41
 
 42
 
 43
 44
-45
 
-s’ils ont subi l’un des traitements agréés spécifiés à l’annexe I de la norme
-internationale pour les mesures phytosanitaires no 15 de la FAO, intitulée
-«Réglementation des matériaux d’emballage en bois utilisés dans le commerce international»45; et
 Décision d’exécution (UE) 2015/893 de la Commission du 9 juin 2015 relative à des
 mesures destinées à éviter l’introduction et la propagation d’Anoplophora glabripennis
 (Motschulsky), version selon JO L 146 du 11.6.2015, p. 16.
@@ -4470,15 +4540,20 @@ modalités relatives à la délivrance de tels passeports phytosanitaires, ainsi
 lieu par la directive 2005/17/CE, JO L 57 du 3.3.2005, p. 23.
 Cf. note de bas de page relative à l’annexe 3, chap. 5, par. II, al. 2.
 Cf. note de bas de page relative à l’annexe 3, chap. 5, par. II, al. 2.
-La NIMP no 15 «Directives pour la réglementation de matériaux d’emballage à base de
-bois dans le commerce international» (publication du 15.11.2013) peut être consultée gra-
 
-81
+83
 
 916.202.1
-b.
 
 Production agricole
+
+a.
+
+s’ils ont subi l’un des traitements agréés spécifiés à l’annexe I de la norme
+internationale pour les mesures phytosanitaires no 15 de la FAO, intitulée
+«Réglementation des matériaux d’emballage en bois utilisés dans le commerce international»45; et
+
+b.
 
 qu’ils sont pourvus d’une marque telle que décrite à l’annexe II de la norme
 internationale susmentionnée, indiquant que le matériel d’emballage en bois
@@ -4513,22 +4588,24 @@ conformément au par. VII, ne peuvent circuler sur le territoire suisse que s’
 3 Les matériaux d’emballage en bois spécifiés originaires de zones délimitées établies conformément au par. VII ne peuvent circuler sur le territoire suisse que s’ils
 remplissent les conditions énoncées à l’appendice II, section 2, Partie C.
 
+45
+
+84
+
+La NIMP no 15 «Directives pour la réglementation de matériaux d’emballage à base de
+bois dans le commerce international» (publication du 15.11.2013) peut être consultée gratuitement sous www.ippc.int > French > Activités principales > Normes adoptées >
+ISPM 15 > Fr.
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
 VI
 Enquêtes concernant l’organisme spécifié
 1 Les services cantonaux compétents procèdent chaque année à des enquêtes offi-
 
 cielles visant à détecter la présence de l’organisme spécifié et à déceler d’éventuelles
 preuves d’infestation des plantes hôtes par cet organisme sur leur territoire.
-
-tuitement sous www.ippc.int > French > Activités principales > Normes adoptées >
-ISPM 15 > Fr.
-
-82
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 2 Ils transmettent les résultats de ces enquêtes au SPF au plus tard le 31 décembre de
 
 chaque année.
@@ -4564,17 +4641,18 @@ Appendice I ad chap. 5
 Espèces de végétaux hôtes visés au par. I, let. f
 Acer spp.
 Aesculus spp.
-Albizia spp.
-Alnus spp.
-Betula spp.
-Buddleja spp.
-Carpinus spp.
-83
+
+85
 
 916.202.1
 
 Production agricole
 
+Albizia spp.
+Alnus spp.
+Betula spp.
+Buddleja spp.
+Carpinus spp.
 Celtis spp.
 Cercidiphyllum spp.
 Corylus spp.
@@ -4604,21 +4682,25 @@ Partie A
 Végétaux spécifiés
 1.
 
-84
+86
 
 Les végétaux spécifiés originaires d’Etats tiers où la présence de l’organisme
 spécifié est connue doivent être accompagnés du certificat visé à l’art. 11 et
 à l’annexe 7 OPV, lequel indique, sous la rubrique «déclaration supplémentaire»:
-a. que les végétaux ont été cultivés en permanence dans un lieu de production enregistré et contrôlé par l’organisation nationale de protection
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+a.
+
+b.
+
+916.202.1
+
+que les végétaux ont été cultivés en permanence dans un lieu de production enregistré et contrôlé par l’organisation nationale de protection
 phytosanitaire du pays d’origine et situé dans une zone indemne de
 l’organisme, zone établie par cette organisation conformément aux
 normes internationales applicables pour les mesures phytosanitaires; le
 nom de cette zone est indiqué sous la rubrique «lieu d’origine»; ou
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-b.
-
 que les végétaux ont été cultivés pendant une période minimale de deux
 ans avant l’exportation ou, dans le cas de végétaux de moins de deux
 ans, ont été cultivés en permanence dans un lieu de production déclaré
@@ -4644,10 +4726,6 @@ signes de l’organisme spécifié avaient été constatés, un échantillonnage
 dans le tableau suivant:
 Nombre de végétaux dans le lot
 
-c.
-
-916.202.1
-
 Taux d’échantillonnage destructif
 (nombre de végétaux à détruire)
 
@@ -4660,6 +4738,15 @@ Taux d’échantillonnage destructif
 450
 
 ou
+
+87
+
+916.202.1
+
+Production agricole
+
+c.
+
 que les végétaux ont été cultivés à partir de porte-greffes répondant aux
 exigences de la let. b, par l’implantation de greffons qui:
 i) au moment de l’exportation avaient un diamètre inférieur ou égal à
@@ -4667,12 +4754,7 @@ i) au moment de l’exportation avaient un diamètre inférieur ou égal à
 ii) avaient fait l’objet d’une inspection conforme aux exigences de la
 let. b, pt. iv.
 
-85
-
-916.202.1
 2.
-
-Production agricole
 
 Les végétaux spécifiés importés conformément au ch. 1 sont méticuleusement inspectés officiellement au point d’entrée ou à un autre endroit approprié conformément à l’art. 15, al. 6, OPV. Les méthodes d’inspection utilisées garantissent la détection de tout signe de l’organisme spécifié, en
 particulier dans les troncs et les branches des végétaux. Cette inspection
@@ -4707,18 +4789,20 @@ a. que le bois provient de zones indemnes, telles qu’établies par l’organis
 le nom de la zone indemne de l’organisme doit être indiqué sous la
 rubrique «lieu d’origine»; ou
 b. que le bois est écorcé et a subi un traitement thermique approprié permettant d’assurer une température minimale de 56 °C pendant une
-durée ininterrompue d’au moins 30 minutes dans l’ensemble du bois (y
-compris en son cœur); ou.
-c. que le bois a été découpé en morceaux de 2,5 cm maximum d’épaisseur
-et de largeur.
 
-86
+88
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
+c.
 3.
 
 916.202.1
+
+durée ininterrompue d’au moins 30 minutes dans l’ensemble du bois (y
+compris en son cœur); ou.
+que le bois a été découpé en morceaux de 2,5 cm maximum d’épaisseur
+et de largeur.
 
 Les bois spécifiés importés conformément aux ch. 1 et 2 sont méticuleusement inspectés officiellement au point d’entrée ou à un autre endroit approprié conformément à l’art. 15, al. 6, OPV.
 
@@ -4762,20 +4846,19 @@ Les porte-greffes qui satisfont aux exigences du pt. i de la présente
 lettre peuvent recevoir des greffons qui n’ont pas été cultivés dans ces
 conditions, si ceux-ci ne mesurent pas plus de 1 cm de diamètre en leur
 point le plus large.
-2.
-
-Les végétaux spécifiés qui ne sont pas originaires de zones délimitées, mais
-qui sont introduits dans un lieu de production situé dans une telle zone, ne
-peuvent circuler sur le territoire suisse que si ce lieu de production est con-
-
-87
+89
 
 916.202.1
 
 Production agricole
 
-forme aux exigences énoncées au ch. 1, let. c, et s’ils sont accompagnés d’un
+2.
+
+Les végétaux spécifiés qui ne sont pas originaires de zones délimitées, mais
+qui sont introduits dans un lieu de production situé dans une telle zone, ne
+peuvent circuler sur le territoire suisse que si ce lieu de production est conforme aux exigences énoncées au ch. 1, let. c, et s’ils sont accompagnés d’un
 passeport phytosanitaire établi et délivré conformément à l’art. 34 OPV.
+
 3.
 
 Les végétaux spécifiés importés d’Etats tiers où la présence de l’organisme
@@ -4819,16 +4902,16 @@ Dans le cas des ch. 1 ou 2, si aucune installation de traitement ou de transform
 être déplacés, sous contrôle officiel et dans des conditions de confinement,
 de manière à assurer que l’organisme spécifié ne puisse se propager, jusqu’à
 l’installation la plus proche en dehors de la zone délimitée pour y être immédiatement traités ou transformés conformément à ces points.
-Les déchets résultant de la réalisation des ch. 1 et 2 doivent être éliminés de
-manière à assurer que l’organisme spécifié ne puisse se propager en dehors
-de la zone délimitée.
 
-88
+90
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
 
 916.202.1
 
+Les déchets résultant de la réalisation des ch. 1 et 2 doivent être éliminés de
+manière à assurer que l’organisme spécifié ne puisse se propager en dehors
+de la zone délimitée.
 L’organisme officiel responsable doit assurer une surveillance intensive à
 des moments opportuns pour détecter la présence de l’organisme spécifié, en
 effectuant des inspections sur les végétaux hôtes dans un rayon d’au moins
@@ -4873,34 +4956,31 @@ des moments opportuns pour détecter la présence de l’organisme spécifié, e
 effectuant des inspections sur les végétaux hôtes dans un rayon d’au moins
 1 km autour de l’installation de traitement.
 
-Appendice III ad chap. 5
-Partie A
-Etablissement de zones délimitées
-1.
-
 46
 
-Les zones délimitées se composent des parties suivantes:
-a. un foyer d’infestation, c’est-à-dire une zone une dans laquelle la présence de l’organisme spécifié a été confirmée, incluant tous les végétaux présentant des symptômes causés par cet organisme; et
 La NIMP no 15 «Directives pour la réglementation de matériaux d’emballage à base de
 bois dans le commerce international» (publication du 15.11.2013) peut être consultée
 gratuitement sous www.ippc.int > French > Activités principales > Normes adoptées >
 ISPM 15 > Fr.
 
-89
+91
 
 916.202.1
 
 Production agricole
 
-b.
+Appendice III ad chap. 5
+Partie A
+Etablissement de zones délimitées
+1.
 
-une zone focale qui s’étend sur au moins 200 m, mais au maximum
+Les zones délimitées se composent des parties suivantes:
+a. un foyer d’infestation, c’est-à-dire une zone une dans laquelle la présence de l’organisme spécifié a été confirmée, incluant tous les végétaux présentant des symptômes causés par cet organisme; et
+b. une zone focale qui s’étend sur au moins 200 m, mais au maximum
 500 m au-delà des limites du foyer d’infestation; et
-une zone tampon, entourant la zone focale, qui s’étend sur au moins
+c. une zone tampon, entourant la zone focale, qui s’étend sur au moins
 2 km au-delà des limites du foyer d’infestation.
 
-c.
 2.
 
 La délimitation exacte des zones est fondée sur des principes scientifiques
@@ -4935,7 +5015,7 @@ Partie B
 Conditions dans lesquelles une zone délimitée n’est pas nécessaire
 1.
 
-90
+92
 
 Conformément au par. VII, al. 2, il n’est pas nécessaire d’établir une zone
 délimitée au sens du par. VII, al. 1, lorsque les conditions suivantes sont
@@ -4944,18 +5024,21 @@ a. il existe des preuves indiquant que l’organisme spécifié a été introdui
 dans la zone avec les végétaux ou le bois sur lesquels il a été découvert
 et que ces végétaux ou ce bois étaient infestés avant leur introduction
 dans la zone concernée, ou qu’il s’agit d’un constat isolée, directement
-lié à un végétal spécifié ou à du bois spécifié ou non, qui ne devrait pas
-entraîner l’établissement de l’organisme, et
-b. il est vérifié qu’il n’y a pas d’établissement de l’organisme spécifié et
-que la propagation et la reproduction viable de l’organisme sont impossibles en raison de sa biologie et compte tenu des résultats d’une
-enquête spécifique et de mesures d’éradication pouvant consister dans
-l’abattage préventif et l’élimination des végétaux après leur examen.
 
 Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+b.
 
 2.
 
 916.202.1
+
+lié à un végétal spécifié ou à du bois spécifié ou non, qui ne devrait pas
+entraîner l’établissement de l’organisme, et
+il est vérifié qu’il n’y a pas d’établissement de l’organisme spécifié et
+que la propagation et la reproduction viable de l’organisme sont impossibles en raison de sa biologie et compte tenu des résultats d’une
+enquête spécifique et de mesures d’éradication pouvant consister dans
+l’abattage préventif et l’élimination des végétaux après leur examen.
 
 Lorsque les conditions énoncées au ch. 1 sont remplies, il n’est pas nécessaire d’établir des zones délimitées, à condition que le canton prenne les
 mesures suivantes:
@@ -4977,12 +5060,6 @@ Chapitre 6
 Phyllosticta citricarpa (McAlpine) Van der Aa
 I
 Objet
-Le présent chapitre définit des mesures concernant certains fruits originaires du
-Brésil, d’Afrique du Sud et d’Uruguay afin d’éviter l’introduction et la propagation
-dans l’Union de Phyllosticta citricarpa.
-II
-Définitions
-Dans le présent chapitre, on entend par:
 47
 
 48
@@ -4995,12 +5072,18 @@ La NIMP no 14 «L’utilisation de mesures intégrées dans une approche systém
 gestion du risque phytosanitaire» (publication du 8.1.2014) peut être consultée gratuitement sous www.ippc.int > French > Activités principales > Normes adoptées > ISPM 14
 The use of integrated measures in a systems approach for pest risk management > Fr.
 
-91
+93
 
 916.202.1
 
 Production agricole
 
+Le présent chapitre définit des mesures concernant certains fruits originaires du
+Brésil, d’Afrique du Sud et d’Uruguay afin d’éviter l’introduction et la propagation
+dans l’Union de Phyllosticta citricarpa.
+II
+Définitions
+Dans le présent chapitre, on entend par:
 a.
 
 Phyllosticta citricarpa: Phyllosticta citricarpa (McAlpine) Van der Aa, également connu sous le nom de Guignardia citricarpa Kiely dans l’OPV;
@@ -5033,7 +5116,11 @@ Importation de fruits spécifiés originaires d’Afrique du Sud et d’Uruguay
 Les fruits spécifiés originaires d’Afrique du Sud et d’Uruguay doivent être accompagnés d’un certificat phytosanitaire tel que visé à l’art. 11 et à l’annexe 7 OPV,
 dans lequel figurent les éléments suivants à la rubrique «Déclaration supplémentaire»:
 
-92
+94
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
 
 a.
 
@@ -5053,14 +5140,10 @@ c.
 une mention indiquant que, entre l’arrivée et le conditionnement des
 agrumes dans des installations prévues à cet effet, un échantillon d’au moins
 600 fruits de chaque espèce a été prélevé sur chaque lot égal ou inférieur à
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 30 tonnes, en choisissant autant que possible les fruits avec d’éventuels
 symptômes de Phyllosticta citricarpa et que tous ceux qui en présentaient
 ont été soumis à des tests et trouvés exempts de cet organisme nuisible;
+
 d.
 
 dans le cas de Citrus sinensis (L.) Osbeck «Valencia», outre les mentions
@@ -5093,6 +5176,12 @@ a.
 
 Le champ de production, les installations de conditionnement, les exportateurs et tout autre opérateur intervenant dans la manutention des fruits spécifiés ont été officiellement enregistrés à cet effet.
 
+95
+
+916.202.1
+
+Production agricole
+
 b.
 
 Durant leur transport du champ de production au point d’entrée dans l’UE
@@ -5104,12 +5193,6 @@ c.
 Dans le cas des fruits spécifiés originaires d’Afrique du Sud et d’Uruguay,
 en plus des exigences visées aux let. a et b, des informations détaillées sur
 les traitements préalables et postérieurs à la récolte ont été conservées.
-
-93
-
-916.202.1
-
-Production agricole
 
 VIII
 Importation et mise en circulation de fruits spécifiés destinés exclusivement à la
@@ -5154,19 +5237,18 @@ Exigences en matière de traçabilité et circulation des fruits spécifiés dan
 tiers d’origine
 A des fins de traçabilité, les fruits spécifiés ne sont importés que s’ils proviennent
 d’un lieu de production enregistré officiellement et que le transport de ces fruits du
+96
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
 lieu de production au point d’exportation vers la Suisse ou l’UE a été enregistré
 officiellement; le code de l’unité de production enregistrée est mentionné sur le
 certificat phytosanitaire visé a à l’art. 11 et à l’annexe 7 OPV, sous la rubrique
 «Déclaration supplémentaire».
 XI
 Points d’entrée des fruits spécifiés
-
-94
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
-
 1 Les fruits spécifiés qui arrivent en Suisse par une voie autre que par la voie
 
 aérienne transitent par des points d’entrée dans l’UE désignés d’entente avec les
@@ -5212,6 +5294,13 @@ les nom, adresse et lieu des installations visées au par. XV.
 2 Les importateurs informent les organismes officiels responsables visés à l’al. 1 de
 
 toute modification des informations figurant dans ledit alinéa, dès que ces modifications sont connues et, en tout état de cause, avant l’arrivée du lot au point d’entrée.
+
+97
+
+916.202.1
+
+Production agricole
+
 XIV
 Mise en circulation des fruits spécifiés après importation
 1 Les fruits spécifiés ne peuvent être déplacés vers un lieu autre que le lieu de desti-
@@ -5224,12 +5313,6 @@ transportés directement et sans délai dans les installations de transformation
 au par. XV ou dans une installation de stockage; tous les déplacements des fruits
 spécifiés sont effectués sous le contrôle de l’organisme officiel responsable du point
 d’entrée dans l’UE et du SPF.
-95
-
-916.202.1
-
-Production agricole
-
 XV
 Exigences relatives à la transformation des fruits spécifiés
 1 Les fruits spécifiés sont transformés en jus dans des installations situées exclusi-
@@ -5267,11 +5350,14 @@ par le SPF si l’installation est située en Suisse.
 pagation de Phyllosticta citricarpa.
 XVII
 Exigences concernant les conteneurs, les emballages et l’étiquetage
+98
+
+Mesures phytosanitaires à caractère temporaire. O de l’OFAG
+
+916.202.1
+
 Les fruits spécifiés ne peuvent être introduits en Suisse que s’ils remplissent les
 conditions suivantes:
-
-96
-
 a.
 
 Ils sont conditionnés dans des emballages individuels dans un conteneur.
@@ -5283,10 +5369,6 @@ sous let. a, sur laquelle figurent les informations suivantes:
 1. un numéro unique inscrit sur chaque emballage individuel;
 2. le poids net déclaré des fruits;
 3. l’indication: «fruits destinés exclusivement à la transformation industrielle en jus».
-
-Mesures phytosanitaires à caractère temporaire. O de l’OFAG
-
-916.202.1
 
 XVIII
 Rapport et communications
@@ -5300,10 +5382,10 @@ du rapport à la Commission européenne.
 
 ticta citricarpa; il en informe simultanément la Commission européenne.
 
-97
+99
 
 916.202.1
 
-98
+100
 
 Production agricole
