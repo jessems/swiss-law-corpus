@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "734.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.11/versions/1457/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/734.11/versions/2244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15289"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBV)
 
-vom 10.11.2009 (Stand 01.01.2010)
+vom 10.11.2009 (Stand 01.07.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -33,13 +33,15 @@ als Verordnung:[^2]
 
 ###### Art. 2 Zuständige Stelle
 
-<sup>1</sup> Das Tiefbauamt ist zuständige Stelle des Kantons, soweit die Gesetzgebung über den Wasserbau nichts anderes bestimmt.
+<sup>1</sup> Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit die Gesetzgebung über den Wasserbau nichts anderes bestimmt.\*
+
+<sup>2</sup> Das Baudepartement ist zuständige Stelle des Kantons bei Einsprachen nach Art. 31 des Wasserbaugesetzes vom 17. Mai 2009[^3] sowie bei der Prüfung der Umweltverträglichkeit von Vorhaben an kantonalen Gewässern[^4].\*
 
 ###### Art. 3 Gewässerplan (Art. 4 und 5 WBG)
 
 <sup>1</sup> Die politische Gemeinde reicht der zuständigen Stelle des Kantons den Plan über die Gemeindegewässer auf ihrem Gebiet ein.
 
-<sup>2</sup> Liegt zwischen Abschnitten des gleichen Gewässers, die nach Art. 4 des Wasserbaugesetzes vom 17. Mai 2009[^3] als Gemeindegewässer eingeteilt werden, eine Strecke von weniger als 200 Meter, werden die Gewässerabschnitte vereinigt.
+<sup>2</sup> Liegt zwischen Abschnitten des gleichen Gewässers, die nach Art. 4 des Wasserbaugesetzes vom 17. Mai 2009[^5] als Gemeindegewässer eingeteilt werden, eine Strecke von weniger als 200 Meter, werden die Gewässerabschnitte vereinigt.
 
 <sup>3</sup> Die zuständige Stelle des Kantons nimmt zum Plan über die Gemeindegewässer Stellung. Anschliessend legt die politische Gemeinde den Plan fest.
 
@@ -117,9 +119,9 @@ als Verordnung:[^2]
 
 <sup>3</sup> Die Entschädigung für die Projektleitung durch die zuständige kantonale Stelle beträgt in der Regel 80 Prozent des Honoraransatzes des Schweizerischen Ingenieur- und Architektenvereins. Sie wird vor Beginn der Arbeiten vereinbart.
 
-###### Art. 13 Wasserbau- und Renaturierungsprogramm (Art. 19 WBG)
+###### Art. 13 Wasserbauprogramm (Art. 19 WBG)\*
 
-<sup>1</sup> Das Mehrjahresprogramm umfasst bedeutende Projekte für Kantonsgewässer, Gemeindegewässer und Renaturierungen.
+<sup>1</sup> Das Mehrjahresprogramm umfasst bedeutende Projekte für Kantonsgewässer.\*
 
 <sup>2</sup> Das Programm enthält für jedes Projekt:
 
@@ -127,7 +129,7 @@ als Verordnung:[^2]
 - b) den betroffenen Gewässerabschnitt;
 - c) die geplanten Massnahmen;
 - d) die Grobkostenschätzung;
-- e) die voraussichtliche Höhe der Beiträge von Bund und Kanton;
+- e)\* die voraussichtliche Höhe der Beiträge des Bundes;
 - f) den voraussichtlichen Baubeginn;
 - g) die Priorität des Projekts.
 
@@ -195,7 +197,7 @@ als Verordnung:[^2]
 
 ###### Art. 21 Bemessung der Kantonsbeiträge (Art. 54 WBG)
 
-<sup>1</sup> Die Bemessung der Kantonsbeiträge richtet sich nach den Kriterien der Bundesgesetzgebung über den Wasserbau.[^4]
+<sup>1</sup> Die Bemessung der Kantonsbeiträge richtet sich nach den Kriterien der Bundesgesetzgebung über den Wasserbau.[^6]
 
 # (6.) VI. Besondere Bestimmungen
 
@@ -205,21 +207,21 @@ als Verordnung:[^2]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 23 [^5]
+###### Art. 23 [^7]
 
-###### Art. 24 [^6]
+###### Art. 24 [^8]
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Regierungsbeschluss über die Bezeichnung der zu ständigen Stelle des Staates nach dem Wasserbaugesetz vom 15. Januar 1996[^7] wird aufgehoben.
+<sup>1</sup> Der Regierungsbeschluss über die Bezeichnung der zu ständigen Stelle des Staates nach dem Wasserbaugesetz vom 15. Januar 1996[^9] wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen a) Wasserbau- und Renaturierungsprogamm
 
-<sup>1</sup> Bis zum Erlass des Wasserbau- und Renaturierungsprogramms nach Art. 18 des Wasserbaugesetzes vom 17. Mai 2009[^8] werden die erforderlichen Kredite für Hochwasserschutz- und Renaturierungsmassnahmen jährlich mit dem Voranschlag eingeholt.
+<sup>1</sup> Bis zum Erlass des Wasserbau- und Renaturierungsprogramms nach Art. 18 des Wasserbaugesetzes vom 17. Mai 2009[^10] werden die erforderlichen Kredite für Hochwasserschutz- und Renaturierungsmassnahmen jährlich mit dem Voranschlag eingeholt.
 
 ###### Art. 27 b) bestehende Perimeter
 
-<sup>1</sup> Bestehende Perimeter nach dem Wasserbaugesetz vom 23. März 1969[^9] werden angepasst, wenn sich die Verhältnisse massgeblich geändert haben.
+<sup>1</sup> Bestehende Perimeter nach dem Wasserbaugesetz vom 23. März 1969[^11] werden angepasst, wenn sich die Verhältnisse massgeblich geändert haben.
 
 ###### Art. 28 c) Plan über die Gemeindegewässer
 
@@ -236,19 +238,31 @@ nGS 45–18
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–18 | 10.11.2009 | 01.01.2010 |
+| Art. 2, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 2, Abs. 2 | eingefügt | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 13 | Artikeltitel geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 13, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 13, Abs. 2, e) | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 10.11.2009 | 01.01.2010 | Erlass | Grunderlass | 45–18 |
+| 16.05.2017 | 01.07.2017 | Art. 2, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 2, Abs. 2 | eingefügt | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 13 | Artikeltitel geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 13, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 13, Abs. 2, e) | geändert | 2017-043 |
 
 [^1]: sGS 734.1.
 [^2]: Abgekürzt WBV. Im Amtsblatt veröffentlicht am 23. November 2009, ABl 2009, 3253; in Vollzug ab 1. Januar2010.
 [^3]: sGS 734.1.
-[^4]: BG über den Wasserbau vom 21. Juni 1991, SR 721.100; eidgV über den Wasserbau vom 2. November 1994, SR 721.100.1.
-[^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^7]: nGS 31–49 (sGS 734.111).
-[^8]: sGS 734.1.
-[^9]: sGS 734.11.
+[^4]: Art. 15 f. des Einführungsgesetzes zur eidgenössischen Umweltschutzgesetzgebung, sGS 672.1.
+[^5]: sGS 734.1.
+[^6]: BG über den Wasserbau vom 21. Juni 1991, SR 721.100; eidgV über den Wasserbau vom 2. November 1994, SR 721.100.1.
+[^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^9]: nGS 31–49 (sGS 734.111).
+[^10]: sGS 734.1.
+[^11]: sGS 734.11.
