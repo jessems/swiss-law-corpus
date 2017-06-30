@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.12"
 title: "Verordnung über Förderungsbeiträge nach dem Energiegesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.12/versions/1940/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.12/versions/2246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Förderungsbeiträge nach dem Energiegesetz
 
 (EnFöV)
 
-vom 04.09.2012 (Stand 01.01.2015)
+vom 04.09.2012 (Stand 01.07.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -154,9 +154,9 @@ als Verordnung:[^2]
 
 ## (3.1.) 1. Zuständige Stelle des Kantons
 
-###### Art. 18 Amt für Umwelt und Energie
+###### Art. 18 Amt für Wasser und Energie\*
 
-<sup>1</sup> Das Amt für Umwelt und Energie ist zuständige Stelle des Kantons, soweit nicht besondere Vorschriften eine andere Zuständigkeit festlegen.
+<sup>1</sup> Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit nicht besondere Vorschriften eine andere Zuständigkeit festlegen.\*
 
 <sup>2</sup> Es beaufsichtigt die Erfüllung der nach diesem Erlass an Dritte übertragenen Aufgaben.
 
@@ -168,7 +168,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Die Übertragung des Vollzugs umfasst insbesondere die Zuständigkeit zum Erlass von Verfügungen und zur Vornahme von Ausführungskontrollen.
 
-<sup>3</sup> Der Vollzug erfolgt durch das Amt für Umwelt und Energie, wenn die Energieagentur St.Gallen GmbH selbst:
+<sup>3</sup> Der Vollzug erfolgt durch das Amt für Wasser und Energie, wenn die Energieagentur St.Gallen GmbH selbst:\*
 
 - a) Leistungen erbringt, die zum Bezug von Förderungsbeiträgen berechtigen;
 - b) als Gesuchstellerin auftritt.
@@ -204,6 +204,9 @@ nGS 47–145
 | Erlass | Grunderlass | 47–145 | 04.09.2012 | 01.11.2012 |
 | Art. 4, Abs. 3 | eingefügt | 2015-071 | 30.06.2015 | 01.01.2015 |
 | Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2015-071 | 30.06.2015 | 01.01.2015 |
+| Art. 18 | Artikeltitel geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 18, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 19, Abs. 3 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -212,6 +215,9 @@ nGS 47–145
 | 04.09.2012 | 01.11.2012 | Erlass | Grunderlass | 47–145 |
 | 30.06.2015 | 01.01.2015 | Art. 4, Abs. 3 | eingefügt | 2015-071 |
 | 30.06.2015 | 01.01.2015 | Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2015-071 |
+| 16.05.2017 | 01.07.2017 | Art. 18 | Artikeltitel geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 18, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 19, Abs. 3 | geändert | 2017-043 |
 
 [^1]: sGS 741.1.
 [^2]: Abgekürzt EnFöV. Im Amtsblatt veröffentlicht am 17. September 2012, ABl 2012, 2976 ff.; in Vollzug ab 1. November 2012.
