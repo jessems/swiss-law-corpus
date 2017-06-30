@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.11"
 title: "Vollzugsverordnung zum Gesetz über die Gewässernutzung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.11/versions/1612/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/751.11/versions/2247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14878"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zum Gesetz über die Gewässernutzung
 
-vom 01.11.1961 (Stand 30.10.2007)
+vom 01.11.1961 (Stand 01.07.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -49,7 +49,41 @@ als Verordnung:[^4]
 - b) Detailpläne über die projektierte Anlage;
 - c) ein kurzer Baubeschrieb.
 
-<sup>3</sup> Das Amt für Umwelt und Energie kann weitere Unterlagen verlangen.
+<sup>3</sup> Das Amt für Wasser und Energie kann weitere Unterlagen verlangen.\*
+
+###### Art. 3a\* a<sup>bis</sup> Zuständigkeit
+
+<sup>1</sup> Bewilligungen nach Art. 3 dieses Erlasses werden vom Amt für Wasser und Energie erteilt, soweit keine besonderen Vorschriften gelten.
+
+<sup>2</sup> Das Amt für Umwelt erteilt Bewilligungen für die vorübergehende Absenkung des Grundwassers[^6] bei:
+
+- a) industriellen, gewerblichen und gewerbeähnlichen Bauten, Anlagen und Nutzungen; davon ausgenommen sind damit in Verbindung stehende Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
+- b) Landwirtschaftsbetrieben und landwirtschaftlichen Nebenbetrieben, einschliesslich zugehöriger Nebenanlagen und Wohnbauten; davon ausgenommen sind damit in Verbindung stehende Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
+- c) Bauten und Anlagen für die gewerbliche oder gewerbeähnliche Haltung von Tieren, einschliesslich zugehöriger Nebenanlagen und Wohnbauten; davon ausgenommen sind damit in Verbindung stehende Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
+- d) folgenden Bauten und Anlagen der öffentlichen Hand:
+  -  Werkhöfen;
+  -  Bauten und Anlagen der Feuer- und Chemiewehr;
+  -  Verkehrsinfrastrukturanlagen, namentlich Strassen;
+  -  Schwimmbädern;
+  -  Kunsteisbahnen;
+  -  Spitälern, Kliniken, Alters- und Pflegeheimen;
+  -  Krematorien.
+- e) Anlagen und Nebenanlagen für die Ausbeutung von Kies, Sand und anderem Material[^7];
+- f) Anlagen und Nutzungen, für die eine Konzession nach dem Gesetz über den Bergbau vom 7. April 1919[^8] erforderlich ist, einschliesslich aller Nebenbauten und -anlagen; davon ausgenommen sind damit in Verbindung stehende Kleinkläranlagen zur Reinigung des häuslichen Abwassers;
+- g) Abfallanlagen, ausgenommen bei zentralen Abwasserreinigungsanlagen;
+- h) belasteten Standorten nach der Bundesgesetzgebung über den Umweltschutz[^9];
+- i) Terrainveränderungen und Bodenverbesserungen;
+- j) Anlagen mit wassergefährdenden Flüssigkeiten, ausgenommen bei zentralen Abwasserreinigungsanlagen;
+- k) Rohrleitungen nach der Bundesgesetzgebung über Rohrleitungsanlagen[^10];
+- l) Antennenanlagen, insbesondere Mobilfunkantennen und -anlagen;
+- m) Windenergieanlagen;
+- n) Solaranlagen;
+- o) Golfplätzen;
+- p) Seilbahnen und Skiliften;
+- q) Schiessanlagen;
+- r) privaten Strassen.
+
+<sup>3</sup> Bei Bauten und Anlagen, die sowohl einer gewerblichen oder gewerbeähnlichen Nutzung als auch einer anderweitigen Nutzung dienen, erteilt das Amt für Umwelt Bewilligungen für die vorübergehende Absenkung des Grundwassers.
 
 ###### Art. 4 b) Erteilung
 
@@ -59,7 +93,7 @@ als Verordnung:[^4]
 
 <sup>1</sup> Bewilligungen können nur zusammen mit dem betreffenden Grundstück oder Geschäftsbetrieb auf einen Dritten übertragen werden.
 
-<sup>2</sup> Die Übertragung bedarf der Zustimmung des Amtes für Umwelt und Energie. Die Zustimmung wird erteilt, wenn keine Gründe des öffentlichen Wohles entgegenstehen und der Erwerber Gewähr für die Erfüllung der mit der Bewilligung verbundenen Pflichten bietet.
+<sup>2</sup> Die Übertragung bedarf der Zustimmung der zuständigen Stelle des Kantons[^11]. Die Zustimmung wird erteilt, wenn keine Gründe des öffentlichen Wohles entgegenstehen und der Erwerber Gewähr für die Erfüllung der mit der Bewilligung verbundenen Pflichten bietet.\*
 
 ###### Art. 6 d) Änderungen
 
@@ -67,7 +101,7 @@ als Verordnung:[^4]
 
 ###### Art. 7\* e) Widerruf
 
-<sup>1</sup> Das Amt für Umwelt und Energie kann die Bewilligung jederzeit widerrufen, wenn wichtige öffentliche Interessen es verlangen.[^6]
+<sup>1</sup> Die zuständige Stelle des Kantons[^12] kann die Bewilligung jederzeit widerrufen, wenn wichtige öffentliche Interessen es verlangen.[^13]\*
 
 <sup>2</sup> Der Widerruf begründet keine Entschädigungspflicht.
 
@@ -83,7 +117,7 @@ als Verordnung:[^4]
 - b) Detailpläne über die projektierte Anlage;
 - c) ein ausführlicher technischer Bericht.
 
-<sup>3</sup> Das Baudepartement kann weitere Unterlagen verlangen und auf Kosten des Gesuchstellers[^7] Gutachten von Sachverständigen einholen.\*
+<sup>3</sup> Das Baudepartement kann weitere Unterlagen verlangen und auf Kosten des Gesuchstellers[^14] Gutachten von Sachverständigen einholen.\*
 
 # (3.) III. Gebühren, Wasserzinse und Nutzungsentschädigungen
 
@@ -107,7 +141,7 @@ als Verordnung:[^4]
 
 <sup>3</sup> Der im Wasserrechts- oder Grundwasserverzeichnis eingetragene Nutzungsberechtigte bleibt bis zum rechtswirksamen Verzicht auf das Wasserrecht oder bis zu dessen Übertragung auf einen Dritten gebührenpflichtig.
 
-<sup>4</sup> Der Verzicht ist dem Amt für Umwelt und Energie schriftlich zu melden. Er wird erst wirksam, nachdem die allfällig angeordneten Instandstellungsarbeiten durchgeführt worden sind.
+<sup>4</sup> Der Verzicht ist dem Amt für Wasser und Energie schriftlich zu melden. Er wird erst wirksam, nachdem die allfällig angeordneten Instandstellungsarbeiten durchgeführt worden sind.\*
 
 ###### Art. 12\* ...
 
@@ -115,7 +149,7 @@ als Verordnung:[^4]
 
 ###### Art. 13\* Wasserrechts- und Grundwasserverzeichnis (Art. 42 ff. GNG) a) im Allgemeinen
 
-<sup>1</sup> Das Amt für Umwelt und Energie führt ein Wasserrechtsverzeichnis und ein Grundwasserverzeichnis.
+<sup>1</sup> Das Amt für Wasser und Energie führt ein Wasserrechtsverzeichnis und ein Grundwasserverzeichnis.\*
 
 <sup>2</sup> Jedes dieser Verzeichnisse umfasst:
 
@@ -149,31 +183,31 @@ als Verordnung:[^4]
 
 ###### Art. 16\* d) Akteneinsicht
 
-<sup>1</sup> Die Karte über die öffentlichen Grundwasservorkommen und die öffentlichen Quellen kann auf dem Amt für Umwelt und Energie von jedermann eingesehen werden.
+<sup>1</sup> Die Karte über die öffentlichen Grundwasservorkommen und die öffentlichen Quellen kann auf dem Amt für Wasser und Energie von jedermann eingesehen werden.\*
 
-<sup>2</sup> Die Einsicht in die übrigen Teile des Wasserrechts- und des Grundwasserverzeichnisses steht dem Nutzungsberechtigten in der Regel ohne weiteres zu. Weiteren Interessenten wird sie gewährt, soweit sie ein begründetes Interesse glaubhaft machen können.
+<sup>2</sup> Die Einsicht in die übrigen Teile des Wasserrechts- und des Grundwasserverzeichnisses steht dem Nutzungsberechtigten in der Regel ohne weiteres zu. Weiteren Interessenten wird sie nach Massgabe der Bestimmungen des Öffentlichkeitsgesetzes vom 18. November 2014[^15] gewährt.\*
 
 ###### Art. 17 Bereinigung der Wasserrechte; Aufgebotsverfahren (Art. 45 GNG)
 
-<sup>1</sup> In dem gemäss der früheren Gesetzgebung[^8] geführten Wasserrechtsverzeichnis sind die verliehenen Wasserrechte und die ohne Verleihung anerkannten Wasserrechte an oberirdischen Gewässern eingetragen. Sie bleiben im eingetragenen Umfang anerkannt.
+<sup>1</sup> In dem gemäss der früheren Gesetzgebung[^16] geführten Wasserrechtsverzeichnis sind die verliehenen Wasserrechte und die ohne Verleihung anerkannten Wasserrechte an oberirdischen Gewässern eingetragen. Sie bleiben im eingetragenen Umfang anerkannt.
 
 <sup>2</sup> Wer im bisherigen Wasserrechtsverzeichnis nicht eingetragene Nutzungsrechte an einem öffentlichen Grundwasser oder an einer öffentlichen Quelle beansprucht, für die zur Zeit weder Wasserzinsen noch Katastergebühren entrichtet werden, hat das beanspruchte Recht unter Anführung der Rechtstitel bis zum 31. Dezember 1962 beim Baudepartement schriftlich anzumelden. Spätere Anmeldungen können mit den Kosten für allfällig entstehende Mehrarbeit belastet werden. Rechte, die bis zum 31. Dezember 1963 nicht angemeldet werden, gehen in jenem Zeitpunkt unter.
 
-<sup>3</sup> Der Regierungsrat erlässt Vorschriften über die Veröffentlichung dieser Bestimmungen im kantonalen Amtsblatt und in den amtlichen Publikationsorganen der politischen Gemeinden.
+<sup>3</sup> Die Regierung erlässt Vorschriften über die Veröffentlichung dieser Bestimmungen im kantonalen Amtsblatt und in den amtlichen Publikationsorganen der politischen Gemeinden.\*
 
 # (5.) V. Schlussbestimmungen
 
 ###### Art. 18\* Zuständigkeit
 
-<sup>1</sup> Alle Anordnungen, die das Gesetz dem zuständigen Departement überträgt, obliegen dem Baudepartement.[^9]
+<sup>1</sup> Alle Anordnungen, die das Gesetz dem zuständigen Departement überträgt, obliegen dem Baudepartement.[^17]
 
-<sup>2</sup> Das Amt für Umwelt und Energie ist zuständige Stelle des Kantons, soweit keine besonderen Vorschriften gelten.
+<sup>2</sup> Das Amt für Wasser und Energie ist zuständige Stelle des Kantons, soweit keine besonderen Vorschriften gelten.\*
 
-<sup>3</sup> Die Tiefbauamt ist zuständige Stelle des Kantons für Bewilligungen von Bauten und Anlagen auf oder über Strand- oder Seeboden, der unter Hoheit oder im Eigentum des Kantons steht.
+<sup>3</sup> …\*
 
 ###### Art. 19\* Anpassung der Wasserzinse (Art. 52 GNG)
 
-<sup>1</sup> Der nach den neuen Vorschriften geschuldete Wasserzins wird vom Amt für Umwelt und Energie für jede einzelne Nutzungsanlage festgesetzt. Gegen die Festsetzung kann innert 14 Tagen Rekurs an den Regierungsrat erhoben werden.[^10]
+<sup>1</sup> Der nach den neuen Vorschriften geschuldete Wasserzins wird vom Amt für Wasser und Energie für jede einzelne Nutzungsanlage festgesetzt. Gegen die Festsetzung kann innert 14 Tagen Rekurs an die Regierung erhoben werden.[^18]\*
 
 <sup>2</sup> Bis zum Vorliegen der rechtskräftigen Veranlagung wird der Wasserzins ab 1. Januar 1961 auf Grund einer vorläufigen Schätzung bezogen. Allfällige Differenzen sind auszugleichen, sobald die endgültige Festsetzung rechtskräftig geworden ist.
 
@@ -185,9 +219,9 @@ als Verordnung:[^4]
 
 <sup>1</sup> Heil- und Mineralquellen dürfen nicht zerstört, verdorben oder gefährdet werden, sofern nicht schutzwürdige Interessen eine Ausnahme rechtfertigen.
 
-<sup>2</sup> Grab- und Bohrarbeiten sowie Sprengungen an einer Heil- oder Mineralquelle oder in deren Nähe bedürfen der Bewilligung des Amtes für Umwelt und Energie.
+<sup>2</sup> Grab- und Bohrarbeiten sowie Sprengungen an einer Heil- oder Mineralquelle oder in deren Nähe bedürfen der Bewilligung des Amtes für Wasser und Energie.\*
 
-###### Art. 22 [^11]
+###### Art. 22 [^19]
 
 ###### Art. 23\* …
 
@@ -195,8 +229,8 @@ als Verordnung:[^4]
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 31. Dezember 1917;[^12]
-- b) das Regulativ für die Festsetzung und den Bezug der Wasserzinse, Konzessions- und Wasserrechtskatastergebühren vom 8. September 1906.[^13]
+- a) die Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 31. Dezember 1917;[^20]
+- b) das Regulativ für die Festsetzung und den Bezug der Wasserzinse, Konzessions- und Wasserrechtskatastergebühren vom 8. September 1906.[^21]
 
 ###### Art. 25 Vollzugsbeginn
 
@@ -210,16 +244,29 @@ nGS 2, 134
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2, 134 | 01.11.1961 | 01.11.1961 |
 | Art. 3 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 3, Abs. 3 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 3a | eingefügt | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 5 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 5, Abs. 2 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 7 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 7, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 8, Abs. 3 | geändert | 31–31 | 15.01.1996 | *keine Angabe* |
 | Art. 11 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 11, Abs. 4 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 12 | aufgehoben | 31–90 | 02.07.1996 | *keine Angabe* |
 | Art. 13 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 13, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 16 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 16, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 16, Abs. 2 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 17, Abs. 3 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 18 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 18, Abs. 2 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
+| Art. 18, Abs. 3 | aufgehoben | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 19 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 19, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 21 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 21, Abs. 2 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 23 | aufgehoben | nGS 3, 280 | 09.02.1965 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -239,17 +286,38 @@ nGS 2, 134
 | 30.10.2007 | *keine Angabe* | Art. 18 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 19 | geändert | 42–101 |
 | 30.10.2007 | *keine Angabe* | Art. 21 | geändert | 42–101 |
+| 16.05.2017 | 01.07.2017 | Art. 3, Abs. 3 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 3a | eingefügt | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 5, Abs. 2 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 7, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 11, Abs. 4 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 13, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 16, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 16, Abs. 2 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 17, Abs. 3 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 18, Abs. 2 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 18, Abs. 3 | aufgehoben | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 19, Abs. 1 | geändert | 2017-043 |
+| 16.05.2017 | 01.07.2017 | Art. 21, Abs. 2 | geändert | 2017-043 |
 
 [^1]: sGS 751.1.
 [^2]: SR 721.40 (aufgehoben).
 [^3]: sGS 751.13.
 [^4]: nGS 2, 134; nGS 10–118. In Vollzug ab 1. November 1961.
 [^5]: Überholt durch Art. 6 Abs. 2 GNG in der Fassung gemäss Art. 58 GschVG, sGS 752.2. Richtig lautet es: «höchstens 50 Minutenlitern».
-[^6]: Vgl. Art. 28 VRP, sGS 951.1.
-[^7]: Art. 34 Abs. 2 GNG, sGS 751.1.
-[^8]: Art. 16 des G über Benützung von Gewässern vom 1. Januar 1894, bGS 3, 523.
-[^9]: Art. 25 lit. d GeschR, sGS 141.3.
-[^10]: Für das Verfahren siehe Art. 43 ff. VRP, sGS 951.1.
-[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^12]: bGS 3, 542.
-[^13]: bGS 3, 534.
+[^6]: Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 2 GNG, sGS 751.1.
+[^7]: Art. 45 Abs. 1 GSchVG, sGS 752.2.
+[^8]: sGS 852.1.
+[^9]: SR 814.
+[^10]: SR 746.
+[^11]: Vgl. Art. 3a dieses Erlasses.
+[^12]: Vgl. Art. 3a dieses Erlasses.
+[^13]: Vgl. Art. 28 VRP, sGS 951.1.
+[^14]: Art. 34 Abs. 2 GNG, sGS 751.1.
+[^15]: Art. 11 ff. OeffG, sGS 140.2.
+[^16]: Art. 16 des G über Benützung von Gewässern vom 1. Januar 1894, bGS 3, 523.
+[^17]: Art. 25 lit. d GeschR, sGS 141.3.
+[^18]: Für das Verfahren siehe Art. 43 ff. VRP, sGS 951.1.
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: bGS 3, 542.
+[^21]: bGS 3, 534.
