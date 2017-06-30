@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "172.432"
-title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Strassen- und Flussbau festlegt"
+title: "Reglement welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt"
 lang: "de"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.432/versions/1513/show_as_json"
+version: "2017-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.432/versions/2323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18879"
 format: "lexwork"
 ---
 
 172.432
 
-Reglement<br>welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Strassen- und Flussbau festlegt
+Reglement<br>welches die verschiedenen Spesen- und Reiseentschädigungen für die Arbeiter und die Strassenwärter der Dienststelle für Mobilität festlegt \*
 
-vom 17.12.1997 (Stand 01.01.2011)
+vom 17.12.1997 (Stand 01.07.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -25,39 +25,46 @@ beschliesst:
 
 ###### Art. 1 Zweck der Entschädigungen
 
-<sup>1</sup> Die durch das vorliegende Reglement vorgesehenen Entschädigungen bezwecken, die Arbeiter sowie die Strassenwärter mit keinen zusätzlichen Auslagen zu belasten, die durch Arbeiten ausserhalb vom Besammlungsort (Werkhof oder zugewiesener Kreis), der im allgemeinen als der übliche Arbeitsplatz angesehen wird, verursacht werden.
+<sup>1</sup> Die durch das vorliegende Reglement vorgesehenen Entschädigungen bezwecken, die Arbeiter sowie die Strassenwärter mit keinen zusätzlichen Auslagen zu belasten, die durch Arbeiten ausserhalb vom Besammlungsort, der im allgemeinen als der übliche Arbeitsplatz angesehen wird, verursacht werden. \*
 
 ###### Art. 2 Reisespesen Arbeiter und Strassenwärter
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die ausserordentlichen Dienstfahrten mit dem Privatfahrzeug werden gemäss den im Anhang zum Reglement vom 24. Juni 2010, welches die an Staatsbeamte für Dienstfahrten und Benützung der Privatfahrzeuge auszubezahlenden Entschädigungen festlegt (Spesenreglement), geregelt. \*
+<sup>2</sup> Wenn für die ausserordentlichen Dienstfahrten, auf Abruf oder spezielle Anfrage, der Arbeiter oder Strassenwärter Fahrten mit einem Privatfahrzeug unternehmen muss, wird dieser gemäss den im Anhang zum Reglement vom 24. Juni 2010, welches die an Staatsbeamte für Dienstfahrten und Benützung der Privatfahrzeuge auszubezahlenden Entschädigungen festlegt (Spesenreglement), entschädigt. \*
 
 <sup>3</sup> Arbeiter, die nicht jeden Abend nach Hause zurückkehren können, haben ein Anrecht auf die Rückvergütung der Reisekosten vom Wohnort zum Werkhof und vom Werkhof zum Wohnort einmal pro Woche.
 
-<sup>4</sup> In allen anderen Fällen wird die Vergütung der Reisespesen für die Arbeitslage gemäss folgenden Vorschriften geregelt. Arbeiter, die auf Baustellen beschäftigt sind: der Transport der Arbeiter vom Werkhof auf die Baustellen erfolgt durch ein Dienstfahrzeug. Wenn ein Arbeiter mit seinem Privatfahrzeug andere Arbeiter mitnimmt, so hat dieser Anrecht auf eine Kilometerentschädigung, welche im Anhang zum Spesenreglement festgesetzt wird. Die Mitfahrer haben kein Anrecht auf Entschädigung. \*
+<sup>4</sup> In allen anderen Fällen wird die Vergütung der Reisespesen für die Arbeitslage gemäss folgenden Vorschriften geregelt: \*
+
+- a) \* der Transport der Arbeiter vom Werkhof auf die Baustellen erfolgt durch ein Dienstfahrzeug;
+- b) \* wenn ein Arbeiter mit seinem Privatfahrzeug andere Arbeiter mitnimmt, so hat nur dieser Anrecht auf eine Kilometerentschädigung, welche im Anhang 1 zum Spesenreglement vom 24. Juni 2010 festgesetzt wird.
 
 <sup>5</sup> Baustellenarbeiter, die nur gelegentlich im Werkhof arbeiten, während der Periode, in der die Baustelle eingestellt ist, haben das gleiche Anrecht auf Entschädigung der Reisespesen wie die Arbeiter des Werkhofes.
 
-<sup>6</sup> Innerhalb seines Kantonnements hat der Strassenwärter im Prinzip keinen Anspruch auf die Vergütung der Reisekosten.
+<sup>6</sup> … \*
 
-<sup>7</sup> Einem Strassenwärter, welcher über kein Dienstfahrzeug verfügt, wird eine pauschale Kantonnementsentschädigung von 140 Franken pro Monat gewährt. Für Strassenwärter mit Teilzeitbeschäftigung ist die pauschale Kantonnementsentschädigung entsprechend dem Beschäftigungsgrad des Strassenwärters zu berechnen. \*
+<sup>7</sup> … \*
 
-<sup>8</sup> Wenn der Strassenwärter für Ausnahmefahrten ausserhalb seines Kantonnements sein Privatfahrzeug gebrauchen muss, so hat er Anrecht auf die im Anhang zum Spesenreglement festgesetzten Kilometerentschädigungen; dies sofern kein Dienstfahrzeug verfügbar ist. \*
+<sup>8</sup> … \*
+
+<sup>9</sup> Die Reisekosten zwischen dem Wohnort und dem üblichen Arbeitsort werden nicht vergütet, auch nicht an Samstagen, Sonntagen, Feier- und Ferientagen. \*
 
 ###### Art. 3 Entschädigungen für Mahlzeiten und Unterkunft
 
 <sup>1</sup> Die Entschädigungen der Arbeiter für die Arbeitstage werden gemäss folgenden Weisungen geregelt:
 
 - a) Baustellen: die Verantwortlichen entscheiden, im Einverständnis mit dem Dienstchef, anhand der Entfernung vom gewöhnlichen Arbeitsort, wann die Arbeiter ein Anrecht auf die Entschädigung für die Mahlzeiten und das auswärtige Übernachten haben;
-- b) Werkhöfe:
+- b) \* Arbeiter:
   -  Arbeiter, die regelmässig im Werkhof arbeiten, haben kein Anrecht auf die Entschädigung der Mahlzeiten und Übernachtungen. Der Werkhof wird als ständiger Arbeitsort betrachtet,
   -  Arbeiter, die regelmässig im Werkhof arbeiten und für Arbeiten an einen anderen Arbeitsort beordert werden, haben ein Anrecht auf die Entschädigung der Mahlzeiten und Unterkunft,
   -  in Ausnahmefällen können die Arbeiter im Werkhof gratis untergebracht werden,
   -  Arbeiter, die nur gelegentlich im Werkhof arbeiten, während der Periode, in der die Baustelle eingestellt ist, haben das gleiche Anrecht auf Entschädigung der Mahlzeiten und Übernachtungen wie die Arbeiter, die ständig im Werkhof arbeiten;
-- c) Kantonnemente:
-  -  Innerhalb seines Kantonnements hat der Strassenwärter im Prinzip kein Anrecht auf Entschädigung für die Mahlzeiten,
-  -  Ausserhalb seines Kantonnements hat der Strassenwärter Anrecht auf die im Anhang zum Spesenreglement vom 24. Juni 2010 festgesetzten Mahlzeitentschädigungen.
+- c) \* Strassenwärter:
+  -  im Prinzip hat der Strassenwärter Anspruch auf eine Entschädigung für eine Mahlzeit, wenn diese ausserhalb seines Wohnortes eingenommen wird und die Distanz zwischen Baustelle und Besammlungsort mehr als 15 Minuten Fahrzeit beträgt,
+  -  ein Plan, welcher den Perimeter des Anspruches auf Entschädigung definiert, wird vom Strassenmeister erstellt und von der Direktion der Dienststelle genehmigt,
+  -  sämtliche, Entschädigungen müssen vom Strassenmeister kontrolliert und genehmigt werden,
+  -  für Sonderfälle wird die Kompetenz an den Strassenmeister delegiert.
 
 ###### Art. 4 Überstunden, Nachtarbeit, Arbeit an Sonn- und Feiertagen \*
 
@@ -80,11 +87,11 @@ beschliesst:
 - a) \* Ein Präsenzdienst: der Arbeiter muss sich am Arbeitsort befinden oder in einem bestimmten "Erholungsraum". Die Zeit der Intervention gilt als Arbeitszeit und wird durch 100 Prozent Freizeit ausgeglichen. Die Entschädigung wird auf sechs Franken pro Stunde festgelegt;
 - b) \* Ein Wartedienst: der Arbeiter muss sich an seinem Wohnsitz oder in dessen Umgebung zur Verfügung halten und muss erreichbar sein.
 
-<sup>4</sup> Wenn es die Lage erfordert, wird für die Strassenwärter pro Sektor ein Warte- oder Überwachungsdienst am Wohnsitz organisiert, im Rotationssystem gemäss Plan des Vorgesetzten. \*
+<sup>4</sup> Wenn es die Lage erfordert, wird für die Strassenwärter pro Sektor ein Pikettdienst am Wohnsitz organisiert, im Rotationssystem gemäss Plan des Vorgesetzten. \*
 
 <sup>5</sup> Für den Bereitschaftsdienst am Wohnsitz oder in dessen Umgebung erhalten die Arbeiter und Strassenwärter eine Pauschalentschädigung von 30 Franken pro ordentlichen Arbeitstag (während der Woche) und von 48 Franken für einen ganzen Tag (24 Stunden) am Wochenende, an Feiertagen oder arbeitsfreien Tagen. Die Vergütung für einzelne Stunden beträgt zwei Franken pro Stunde. \*
 
-<sup>6</sup> Die Reise- und Einsatzzeit wird zu 125 Prozent durch Freizeit ausgeglichen. Die Entschädigung für den Wartedienst wird im Falle eines Einsatzes während des Pikettdienstes ebenfalls verrechnet. \*
+<sup>6</sup> Die Reise- und Einsatzzeit wird zu 125 Prozent durch Freizeit ausgeglichen. Die Entschädigung für den Pikettdienst wird im Falle eines Einsatzes während des Pikettdienstes ebenfalls verrechnet. \*
 
 ###### Art. 6 Nachtverpflegung
 
@@ -92,7 +99,7 @@ beschliesst:
 
 ###### Art. 7 Bekleidung
 
-<sup>1</sup> Der Staat liefert den Arbeitern und den Strassenwärtern unentgeltlich die nötige Arbeitsbekleidung zur Ausübung ihrer Aufgaben. Der Arbeiter oder Strassenwärter erhält eine jährliche Pauschalentschädigung von 100 Franken für vorschriftsgemässe Sicherheitsschuhe (S3). Dieser Betrag wird alljährlich im Oktober vom Begünstigten auf seiner Spesenabrechnung erfasst. Spezialfälle und Ausnahmen werden von der Direktion der Dienststelle für Strassen- und Flussbau behandelt. \*
+<sup>1</sup> Der Staat liefert den Arbeitern und den Strassenwärtern unentgeltlich die nötige Arbeitsbekleidung zur Ausübung ihrer Aufgaben. Der Arbeiter oder Strassenwärter erhält eine jährliche Pauschalentschädigung von 100 Franken für vorschriftsgemässe Sicherheitsschuhe. Dieser Betrag wird alljährlich im Oktober vom Begünstigten auf seiner Spesenabrechnung erfasst. \*
 
 <sup>2</sup> Der Unterhalt der Arbeitsbekleidung geht zu Lasten der Arbeiter und Strassenwärter.
 
@@ -132,6 +139,25 @@ CSW RO/AGS 1998 f 277 | d 305
 | 22.12.2010 | 01.01.2011 | Art. 2 Abs. 8 | geändert | BO/Abl. 52/2010 |
 | 22.12.2010 | 01.01.2011 | Art. 3 Abs. 1, c), 2. | geändert | BO/Abl. 52/2010 |
 | 22.12.2010 | 01.01.2011 | Art. 9 Abs. 1 | geändert | BO/Abl. 52/2010 |
+| 16.08.2017 | 01.07.2017 | Erlasstitel | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 1 Abs. 1 | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 2 | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 4 | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 4, a) | eingefügt | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 4, b) | eingefügt | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 6 | aufgehoben | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 7 | aufgehoben | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 8 | aufgehoben | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 2 Abs. 9 | eingefügt | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 3 Abs. 1, b) | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 3 Abs. 1, c) | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 3 Abs. 1, c), 1. | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 3 Abs. 1, c), 2. | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 3 Abs. 1, c), 3. | eingefügt | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 3 Abs. 1, c), 4. | eingefügt | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 5 Abs. 4 | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 5 Abs. 6 | geändert | BO/Abl. 34/2017 |
+| 16.08.2017 | 01.07.2017 | Art. 7 Abs. 1 | geändert | BO/Abl. 34/2017 |
 | 22.12.2017 | 01.01.2011 | Art. 4 | Titel geändert | BO/Abl. 52/2010 |
 | 22.12.2017 | 01.01.2011 | Art. 4 Abs. 2 | geändert | BO/Abl. 52/2010 |
 | 22.12.2017 | 01.01.2011 | Art. 4 Abs. 3 | eingefügt | BO/Abl. 52/2010 |
@@ -142,12 +168,28 @@ CSW RO/AGS 1998 f 277 | d 305
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 17.12.1997 | 01.01.1998 | Erstfassung | RO/AGS 1998 f 277 \| d 305 |
+| Erlasstitel | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
+| Art. 1 Abs. 1 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 2 Abs. 1 | 07.07.1999 | 01.07.1999 | aufgehoben | RO/AGS 1999 f 262 \| 270 |
 | Art. 2 Abs. 2 | 22.12.2010 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
+| Art. 2 Abs. 2 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 2 Abs. 4 | 22.12.2010 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
+| Art. 2 Abs. 4 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
+| Art. 2 Abs. 4, a) | 16.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 34/2017 |
+| Art. 2 Abs. 4, b) | 16.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 34/2017 |
+| Art. 2 Abs. 6 | 16.08.2017 | 01.07.2017 | aufgehoben | BO/Abl. 34/2017 |
 | Art. 2 Abs. 7 | 14.03.2001 | 01.01.2001 | geändert | RO/AGS 2001 f 185 \| 189 |
+| Art. 2 Abs. 7 | 16.08.2017 | 01.07.2017 | aufgehoben | BO/Abl. 34/2017 |
 | Art. 2 Abs. 8 | 22.12.2010 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
+| Art. 2 Abs. 8 | 16.08.2017 | 01.07.2017 | aufgehoben | BO/Abl. 34/2017 |
+| Art. 2 Abs. 9 | 16.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 34/2017 |
+| Art. 3 Abs. 1, b) | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
+| Art. 3 Abs. 1, c) | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
+| Art. 3 Abs. 1, c), 1. | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 3 Abs. 1, c), 2. | 22.12.2010 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
+| Art. 3 Abs. 1, c), 2. | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
+| Art. 3 Abs. 1, c), 3. | 16.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 34/2017 |
+| Art. 3 Abs. 1, c), 4. | 16.08.2017 | 01.07.2017 | eingefügt | BO/Abl. 34/2017 |
 | Art. 4 | 22.12.2017 | 01.01.2011 | Titel geändert | BO/Abl. 52/2010 |
 | Art. 4 Abs. 2 | 22.12.2017 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
 | Art. 4 Abs. 3 | 22.12.2017 | 01.01.2011 | eingefügt | BO/Abl. 52/2010 |
@@ -156,8 +198,11 @@ CSW RO/AGS 1998 f 277 | d 305
 | Art. 5 Abs. 3, b) | 14.03.2001 | 01.01.2001 | geändert | RO/AGS 2001 f 185 \| 189 |
 | Art. 5 Abs. 3, b) | 23.04.2008 | 01.07.2008 | geändert | BO/Abl. 26/2008 |
 | Art. 5 Abs. 4 | 23.04.2008 | 01.07.2008 | geändert | BO/Abl. 26/2008 |
+| Art. 5 Abs. 4 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 5 Abs. 5 | 14.03.2001 | 01.01.2001 | geändert | RO/AGS 2001 f 185 \| 189 |
 | Art. 5 Abs. 5 | 23.04.2008 | 01.07.2008 | geändert | BO/Abl. 26/2008 |
 | Art. 5 Abs. 6 | 23.04.2008 | 01.07.2008 | geändert | BO/Abl. 26/2008 |
+| Art. 5 Abs. 6 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 7 Abs. 1 | 23.04.2008 | 01.07.2008 | geändert | BO/Abl. 26/2008 |
+| Art. 7 Abs. 1 | 16.08.2017 | 01.07.2017 | geändert | BO/Abl. 34/2017 |
 | Art. 9 Abs. 1 | 22.12.2010 | 01.01.2011 | geändert | BO/Abl. 52/2010 |
