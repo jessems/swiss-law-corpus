@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/53028/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/53029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Mai 2017)
+vom 24. September 2002 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -178,9 +178,9 @@ Nr. 52
 Praktikantinnen und Praktikanten
 Praktikantinnen und Praktikanten werden befristet in einem beiderseits auflösbaren
 Arbeitsverhältnis mit einer Probezeit von drei Monaten angestellt. Der Ferienanspruch
-beträgt fünf Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit
+beträgt sechs Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit
 und Unfall dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei Monate. Die Beendigungsfristen des Arbeitsverhältnisses richten sich nach den
-Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein Anspruch auf Dienstaltersgeschenke. *
 1
 
 § 8
@@ -188,10 +188,10 @@ Bestimmungen des Einzelarbeitsvertrages des Obligationenrechts. Es besteht kein 
 Auszubildende in einem Lehrverhältnis
 Das Arbeitsverhältnis von Auszubildenden in einem Lehrverhältnis wird durch Vertrag
 mit einer Probezeit von drei Monaten begründet. Die zwingenden Bestimmungen des
-Obligationenrechts zum Lehrvertrag sind einzuhalten. Der Ferienanspruch beträgt fünf
+Obligationenrechts zum Lehrvertrag sind einzuhalten. Der Ferienanspruch beträgt sechs
 Wochen pro Kalenderjahr. Die Fortzahlung der Besoldung bei Krankheit und Unfall
 dauert im ersten Ausbildungsjahr einen Monat, ab dem zweiten Ausbildungsjahr drei
-Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke.
+Monate. Es besteht kein Anspruch auf Dienstaltersgeschenke. *
 1
 
 § 8a *
@@ -245,9 +245,9 @@ Die Dienstverhältnisse für besondere Funktionen sind öffentlich-rechtlicher N
 
 Grundsatz
 Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im
-Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden. Die
+Jahresdurchschnitt 43,25 Stunden, die allgemeine tägliche Arbeitszeit 8,65 Stunden. Die
 Dienststelle Personal errechnet unter Berücksichtigung der allgemeinen wöchentlichen
-Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit.
+Arbeitszeit und der arbeitsfreien Tage die jährliche Soll-Arbeitszeit. *
 1
 
 2
@@ -367,7 +367,7 @@ unaufschiebbare private Verpflichtungen nach § 42 Absatz 1.
 
 2
 
-Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
+Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,65 Stunden und pro Halbtag 4,33 Stunden angerechnet. *
 
 § 17
 
@@ -406,15 +406,18 @@ Sonntage,
 
 Nr. 52
 
-b.
+b. *
 
-Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis,
-24. Dezember, Weihnachten, Stephanstag, 31. Dezember, Patroziniumsfest der
-Kirchgemeinde des Arbeitsortes,
-c.
-Nachmittag des Schmutzigen Donnerstags, Nachmittag des Güdismontags.
+Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag,
+c. * Nachmittage 24. und 31. Dezember.
+1bis
+Für andere öffentliche Ruhetage am Arbeitsort, die auf einen Arbeitstag fallen und an
+denen die Angestellten nicht arbeiten, muss die Soll-Arbeitszeit im Verlauf des Jahres
+vor- oder nachgeholt oder durch Ferientage kompensiert werden. *
 2
+
 Vorbehalten bleibt die besondere Regelung der Arbeitszeit gemäss § 12 Absatz 1.
+
 3
 
 Die Angestellten, welche die arbeitsfreien Tage ganz oder teilweise nicht beziehen können, haben Anspruch auf regelmässige freie Tage, insbesondere auf mindestens ein
@@ -687,13 +690,13 @@ Massgebendes Alter:
 Ferienanspruch:
 
 bis 20
-25 Arbeitstage
+30 Arbeitstage *
 ab 21
-20 Arbeitstage
+25 Arbeitstage *
 ab 50
-25 Arbeitstage
+30 Arbeitstage *
 ab 60
-30 Arbeitstage
+33 Arbeitstage *
 2
 Das massgebende Alter entspricht der Differenz zwischen dem laufenden Kalenderjahr
 und dem Geburtsjahr.
@@ -1825,9 +1828,12 @@ Ingress
 § 4 Abs. 1, g.
 §5
 § 5a
+§ 7 Abs. 1
+§ 8 Abs. 1
 § 8a
 § 8b
 § 9a
+§ 11 Abs. 1
 § 12 Abs. 3
 § 14 Abs. 2
 § 14 Abs. 3
@@ -1836,6 +1842,18 @@ Ingress
 § 15 Abs. 3
 § 15 Abs. 4
 § 15 Abs. 5
+§ 16 Abs. 2
+§ 18 Abs. 1, b.
+§ 18 Abs. 1, c.
+§ 18 Abs. 1bis
+§ 34 Abs. 1, Tabelle, "bis
+20" / "Ferienanspruch:"
+§ 34 Abs. 1, Tabelle, "ab
+21" / "Ferienanspruch:"
+§ 34 Abs. 1, Tabelle, "ab
+50" / "Ferienanspruch:"
+§ 34 Abs. 1, Tabelle, "ab
+60" / "Ferienanspruch:"
 § 41 Abs. 1, a.
 § 41 Abs. 2, a.
 § 44
@@ -1863,14 +1881,6 @@ Titel 9
 § 78 Abs. 2
 § 79 Abs. 2
 § 79 Abs. 3
-§ 79 Abs. 4
-§ 79 Abs. 4
-§ 81
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
 
 Beschlussdatum
 24.09.2002
@@ -1880,9 +1890,12 @@ Beschlussdatum
 05.07.2016
 22.11.2011
 21.09.2010
+17.01.2017
+17.01.2017
 22.11.2011
 05.07.2016
 01.10.2010
+17.01.2017
 22.11.2005
 22.11.2005
 22.11.2005
@@ -1891,6 +1904,120 @@ Beschlussdatum
 18.02.2014
 22.11.2005
 22.11.2005
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+
+Inkrafttreten
+01.01.2003
+01.01.2012
+01.08.2016
+01.08.2016
+01.08.2016
+01.01.2012
+01.01.2011
+01.07.2017
+01.07.2017
+01.01.2012
+01.08.2016
+01.11.2010
+01.07.2017
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.07.2014
+01.01.2006
+01.01.2006
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+Fundstelle G
+G 2002 342
+G 2011 316
+G 2016 118
+G 2016 118
+G 2016 118
+G 2011 316
+G 2010 224
+G 2017-010
+G 2017-010
+G 2011 316
+G 2016 118
+G 2010 239
+G 2017-010
+G 2005 412
+G 2005 412
+G 2005 412
+G 2005 412
+G 2005 412
+G 2014 80
+G 2005 412
+G 2005 412
+G 2017-010
+G 2017-010
+G 2017-010
+G 2017-010
+G 2017-010
+
+17.01.2017
+
+01.07.2017
+
+geändert
+
+G 2017-010
+
+17.01.2017
+
+01.07.2017
+
+geändert
+
+G 2017-010
+
+17.01.2017
+
+01.07.2017
+
+geändert
+
+G 2017-010
+
 01.12.2006
 01.12.2006
 07.06.2005
@@ -1918,34 +2045,7 @@ Beschlussdatum
 12.04.2016
 22.11.2005
 22.11.2005
-22.11.2005
-29.05.2007
-04.12.2012
-24.03.2015
-14.04.2016
-04.12.2012
-24.05.2016
-24.05.2016
 
-Inkrafttreten
-01.01.2003
-01.01.2012
-01.08.2016
-01.08.2016
-01.08.2016
-01.01.2012
-01.01.2011
-01.01.2012
-01.08.2016
-01.11.2010
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.07.2014
-01.01.2006
-01.01.2006
 01.01.2007
 01.01.2007
 01.07.2005
@@ -1973,34 +2073,7 @@ Inkrafttreten
 01.08.2016
 01.01.2006
 01.01.2006
-01.01.2006
-01.08.2007
-01.08.2013
-01.08.2015
-12.06.2016
-01.08.2015
-01.08.2016
-01.01.2017
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -2028,34 +2101,7 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
-Fundstelle G
-G 2002 342
-G 2011 316
-G 2016 118
-G 2016 118
-G 2016 118
-G 2011 316
-G 2010 224
-G 2011 316
-G 2016 118
-G 2010 239
-G 2005 412
-G 2005 412
-G 2005 412
-G 2005 412
-G 2005 412
-G 2014 80
-G 2005 412
-G 2005 412
 G 2006 377
 G 2006 377
 G 2005 127
@@ -2083,6 +2129,50 @@ G 2008 225
 G 2016 89
 G 2005 412
 G 2005 412
+
+Nr. 52
+Element
+§ 79 Abs. 4
+§ 79 Abs. 4
+§ 81
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+
+33
+Beschlussdatum
+22.11.2005
+29.05.2007
+04.12.2012
+24.03.2015
+14.04.2016
+04.12.2012
+24.05.2016
+24.05.2016
+
+Inkrafttreten
+01.01.2006
+01.08.2007
+01.08.2013
+01.08.2015
+12.06.2016
+01.08.2015
+01.08.2016
+01.01.2017
+
+Änderung
+eingefügt
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
 G 2005 412
 G 2007 173
 G 2012 377
@@ -2092,9 +2182,9 @@ G 2012 377
 G 2016 83
 G 2016 83
 
-Nr. 52
+34
 
-33
+Nr. 52
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2150,7 +2240,13 @@ Beschlussdatum
 05.07.2016
 05.07.2016
 05.07.2016
-04.04.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
+17.01.2017
 
 Inkrafttreten
 01.01.2003
@@ -2199,13 +2295,19 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
+01.08.2016
 01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
-01.05.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -2260,7 +2362,13 @@ Anhang 2
 § 4 Abs. 1, f.
 § 4 Abs. 1, g.
 § 8b
-§ 44 Abs. 6
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 11 Abs. 1
+§ 16 Abs. 2
+§ 18 Abs. 1, b.
+§ 18 Abs. 1, c.
+§ 18 Abs. 1bis
 
 Änderung
 Erstfassung
@@ -2316,6 +2424,12 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2002 342
@@ -2370,6 +2484,71 @@ G 2016 118
 G 2016 118
 G 2016 118
 G 2016 118
+G 2017-010
+G 2017-010
+G 2017-010
+G 2017-010
+G 2017-010
+G 2017-010
+G 2017-010
+
+Nr. 52
+
+35
+
+Beschlussdatum
+17.01.2017
+
+Inkrafttreten
+01.07.2017
+
+17.01.2017
+
+01.07.2017
+
+17.01.2017
+
+01.07.2017
+
+17.01.2017
+
+01.07.2017
+
+04.04.2017
+
+01.05.2017
+
+Element
+§ 34 Abs. 1, Tabelle, "bis
+20" / "Ferienanspruch:"
+§ 34 Abs. 1, Tabelle, "ab
+21" / "Ferienanspruch:"
+§ 34 Abs. 1, Tabelle, "ab
+50" / "Ferienanspruch:"
+§ 34 Abs. 1, Tabelle, "ab
+60" / "Ferienanspruch:"
+§ 44 Abs. 6
+
+Änderung
+geändert
+
+Fundstelle G
+G 2017-010
+
+geändert
+
+G 2017-010
+
+geändert
+
+G 2017-010
+
+geändert
+
+G 2017-010
+
+geändert
+
 G 2017-053
 
 Nr. 52-A1
