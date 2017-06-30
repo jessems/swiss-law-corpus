@@ -3,388 +3,413 @@ jurisdiction: "FR"
 number: "137.12"
 title: "Reglement über das Notariatspraktikum und die Anwalts- und Notariatsprüfungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25816/de"
+version: "2017-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.12/versions/5082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
-format: "pdf"
+format: "lexwork"
 ---
 
 137.12
-Reglement
-vom 13. Dezember 1977
 
-über das Notariatspraktikum und die Notariatsprüfungen
+Reglement über das Notariatspraktikum und die Notariatsprüfungen
+
+vom 13.12.1977 (Fassung in Kraft getreten am 01.07.2017)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Gesetz vom 20. September 1967 über das Notariat;
+
 auf Antrag der Direktion der Justiz, der Gemeinden und Pfarreien,
 
 beschliesst:
-ERSTES KAPITEL
-Praktikum
-Art. 1
-
-Bewilligung
-a) Bedingungen
-1 Die Zulassung zum Notariatspraktikum erfordert eine Bewilligung, die
-von der Sicherheits- und Justizdirektion (die Direktion) erteilt wird.
-2 Um diese Bewilligung zu erlangen, muss der Bewerber für ein
-Notariatspraktikum:
-a) handlungsfähig sein;
-b) einen guten Leumund besitzen;
-c) nicht wegen Handlungen verurteilt worden sein, die der Würde des
-Berufs widersprechen, ausser er sei rehabilitiert worden;
-d) das Rechtslizentiat einer schweizerischen Universität besitzen;
-e) für die Dauer des Praktikums auf einem oder mehreren der in Artikel 7
-angegebenen Büros angestellt sein.
-Art. 2
-b) Gesuch
-Der Bewerber für ein Notariatspraktikum hat ein schriftliches Gesuch
-einzureichen und folgende Ausweise vorzulegen:
-a) eine Bescheinigung darüber, dass er handlungsfähig ist;
-b) ein Leumundszeugnis;
-c) einen Auszug aus dem Strafregister;
-1
-
-Notariat, Praktika und Examen – R
-
-137.12
-
-d) sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
-e) Bescheinigungen über seine Anstellung als Praktikant.
-Art. 3
-c) Dauer
-1 Diese Bewilligung wird für die Dauer von drei Jahren erteilt. Sie kann,
-wenn ein ernsthafter Grund es rechtfertigt, einmal für die Dauer eines
-Jahres erneuert werden.
-2 Mit dem Praktikum kann erst nach Erhalt der Bewilligung gültig
-begonnen werden.
-Art. 4
-
-Vereidigung
-
-...
-Art. 5
-
-Dauer des Praktikums
-a) Im Allgemeinen
-1 Das Praktikum besteht in anhaltender Arbeit während einer Dauer von
-mindestens zwei Jahren.
-2 Die Direktion kann jedoch diese Dauer um acht Monate herabsetzen,
-wenn der Bewerber mindestens ein Jahr lang eine juristische Tätigkeit
-ausgeübt hat, die der Ausbildung zum Notar förderlich ist.
-Art. 6
-
-b) Unterbrüche
-
-1 Praktikumsunterbrüche, deren Dauer zwei Monate übersteigt, ziehen eine
-
-entsprechende Verlängerung des Praktikums nach sich.
-2 Sie sind der Direktion im Voraus zu melden.
-Art. 7
-
-Praktikumsstelle
-
-1 ...
-2 Das Notariatspraktikum ist während mindestens sechzehn Monaten auf
-
-dem Büro eines im Kanton niedergelassenen Notars zu absolvieren; der
-übrige Teil des Praktikums kann bei einem Grundbuchamt geleistet werden.
-3 Das Praktikum ist in der Regel auf einem einzigen Anwaltsbeziehungsweise Notariatsbüro zu absolvieren. Die Direktion kann auf
-begründetes, schriftliches Gesuch hin Ausnahmen bewilligen.
-Art. 8
-
-Notariatspraktikum des Rechtsanwalts
-
-...
-
-2
-
-Notariat, Praktika und Examen – R
-
-Art. 9
-
-137.12
-
-Bescheinigung
-
-Der Bewerber weist sich über sein Praktikum durch eine Bescheinigung
-aus, die von jeder Person, unter deren Leitung er gearbeitet hat, unter Eid
-auszustellen ist. Praktikumsunterbrüche von über zweimonatiger Dauer
-sind in der Bescheinigung zu erwähnen.
-II. KAPITEL
-Allgemeine Bestimmungen über die Examen
-Art. 10
-Zweck
-Das Examen soll ergeben, ob der Kandidat die zur Ausübung des Notariats
-erforderlichen Kenntnisse und Fähigkeiten besitzt.
-Art. 11
-Form und Sprache
-1 Das Examen umfasst schriftliche Prüfungen und eine mündliche Prüfung.
-2 Es wird nach der Wahl des Kandidaten in französischer oder in deutscher
-Sprache abgelegt.
-3 Die mündliche Prüfung ist öffentlich. In zwingenden Fällen kann jedoch
-die Öffentlichkeit ausgeschlossen werden.
-Art. 12
 
-Sessionen
+# 1 Praktikum
 
-1 Es finden jährlich drei Examenssessionen statt, die im Januar, im Mai und
-
-im September beginnen.
-2 Die Dauer einer Session beträgt höchstens fünf Monate.
-3 Die Direktion setzt die Prüfungsdaten fest.
-Art 13
-
-Zulassung
-a) Bedingungen
-1 Um zum Examen zugelassen zu werden, muss der Kandidat ein
-schriftliches Gesuch einreichen und die in Artikel 9 vorgesehenen
-Praktikumsbescheinigungen vorlegen.
-2 Das Zulassungsgesuch muss innert folgender Fristen an die Direktion
-gerichtet werden:
-a) vom 10. bis 28. Februar für die im Mai beginnende Session;
-b) vom 15. bis 30. Juni für die im September beginnende Session;
-c) vom 15. bis 31. Oktober für die im Januar beginnende Session.
-
-3
-
-Notariat, Praktika und Examen – R
-
-137.12
-
-3
-
-Der Kandidat, der ein einziges Examen wiederholen muss, kann ein
-Zulassungsgesuch für die nächste Session innert zehn Tagen seit der
-Bewertungssitzung stellen, an der sein Misserfolg festgestellt wurde.
-Art. 14
+###### Art. 1 Bewilligung – Bedingungen
 
-b) Gebühr
-
-1 Der zum Examen zugelassene Kandidat hat der Direktion innert der ihm
+<sup>1</sup> Die Zulassung zum Notariatspraktikum erfordert eine Bewilligung, die von der Notariatskommission erteilt wird.
 
-gesetzten Frist eine Gebühr zu entrichten, die zur Deckung der
-Examenskosten verwendet wird.
-2 Diese Gebühr beträgt:
-a) 400 Franken für die schriftlichen Prüfungen an sich, und zusätzlich 200
-Franken pro Prüfung.
-b) 600 Franken für die mündliche Prüfung.
-3 Zieht sich der Kandidat von den Prüfungen zurück, so entscheidet die
-Direktion, ob und in welchem Umfang die Gebühr zurückerstattet wird.
-Art. 15
+<sup>2</sup> Um diese Bewilligung zu erlangen, muss der Bewerber für ein Notariatspraktikum:
 
-Prüfungskommissionen
-a) Zusammensetzung im Allgemeinen
-1
-Die Prüfungskommission für die Notariatskandidaten (die
-Prüfungskommission) besteht aus 15 Mitgliedern, die vom Staatsrat für
-eine allgemeine Amtsperiode ernannt werden.
-1bis …
-2 Sie gliedert sich in eine französischsprachige und eine deutschsprachige
-Abteilung
-3 Sie hat ihre Adresse beim Amt für Justiz.
-Art. 16
+- a) handlungsfähig sein;
+- b) einen guten Leumund besitzen;
+- c) nicht wegen Handlungen verurteilt worden sein, die der Würde des Berufs widersprechen, ausser er sei rehabilitiert worden;
+- d) das Rechtslizentiat einer schweizerischen Universität besitzen;
+- e) für die Dauer des Praktikums auf einem oder mehreren der in Artikel 7 angegebenen Büros angestellt sein.
 
-b) Zusammensetzung zur Abnahme der Prüfungen
+###### Art. 2 Bewilligung – Gesuch
 
-1 Die Prüfungskommission setzt sich aus 5 Mitgliedern zusammen, darunter
+<sup>1</sup> Der Bewerber für ein Notariatspraktikum hat ein schriftliches Gesuch einzureichen und folgende Ausweise vorzulegen:
 
-mindestens zwei Notare.
-2 Die Direktion bestimmt für jede Session die Zusammensetzung der
-Prüfungskommission. Sie bezeichnet die Urheber der in den schriftlichen
-Prüfungen zu behandelnden Fälle und die Hauptexaminatoren für die
-Fächer der mündlichen Prüfung.
-Art. 17
-
-c) Sekretariat
-
-Das Amt für Justiz stellt das Sekretariat der Prüfungskommission.
-Art. 18
-
-d) Ausstand
-
-1 Es haben in den Ausstand zu treten:
-
-4
-
-Notariat, Praktika und Examen – R
-
-137.12
-
-a) Verwandte und Verschwägerte des Kandidaten in gerader Linie in allen
-Graden, und in der Seitenlinie bis zum sechsten Grad einschliesslich;
-b) Personen, unter deren Verantwortung das Praktikum ganz oder
-teilweise absolviert wurde.
-2 Zudem muss ein Mitglied oder der Sekretär der Prüfungskommission in
-den übrigen Fällen, die im Gesetz über die Verwaltungsrechtspflege
-vorgesehen sind, in den Ausstand treten.
-Art. 19
-
-Sitzungen
-
-1 Die Prüfungskommission tritt zur Bewertung der schriftlichen Prüfungen
-
-und zur Abnahme der mündlichen Prüfung zusammen. Die fünf Mitglieder
-müssen anwesend sein.
-1bis ...
-2 Die Beschlüsse der Prüfungskommission werden mit der Mehrheit der
-Stimmen gefasst. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
-
-Art. 20
-Auskünfte
-Kandidaten, die im Examen durchgefallen sind, können von der
-Prüfungskommission über die Gründe ihres Misserfolges Auskunft
-erhalten.
-Art. 21
-
-Beschwerde
-
-...
-III. KAPITEL
-Schriftliche Prüfungen
-Art. 22–25
-…
-Art. 26
-
-Gegenstand
-
-Die schriftlichen Prüfungen bestehen in der Abfassung von sechs
-notariellen Urkunden.
-Art. 27
-
-Bedingungen
-
-1
-
-Die Prüfungen werden in zwei Sitzungen abgelegt, in denen je drei
-Urkunden abzufassen sind. Diese Sitzungen dauern je acht Stunden und
-finden in der Regel in einem Abstand von einer Woche statt.
-2 Die Prüfungen erfolgen unter Klausur und ohne Unterbrechung.
-
-5
-
-Notariat, Praktika und Examen – R
-
-137.12
-
-3
-
-Der Kandidat verfügt über die erforderlichen Gesetzestexte in den
-üblichen Ausgaben. Er kann zudem die vom Urheber der zu behandelnden
-Fälle bezeichneten Werke benützen.
-Art. 28
-
-Bewertung der Arbeiten
-
-1 Die Arbeiten werden allen Examinatoren gleichzeitig zugesandt.
-2 Die gemäss Artikel 19 versammelte Prüfungskommission bestimmt
-bezüglich jeder Urkunde, ob sie der Form nach korrekt und dem Inhalt nach
-genügend ist.
-
-Art. 29
-Ergebnis
-1 Der Kandidat hat die Prüfungen bestanden, wenn jede Urkunde
-angenommen wird.
-2 Wer nicht bestanden hat und erneut zum Examen antritt, hat wiederum
-sechs Urkunden abzufassen; wurde jedoch nur eine Urkunde nicht
-angenommen, so sind nur noch drei Urkunden abzufassen.
-3 Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer
-Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als
-durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender
-Grund vorliegt und wieviele Urkunden gegebenenfalls noch abgefasst
-werden müssen.
-4 Nach einem dritten Misserfolg wird der Kandidat nicht mehr zu den
-Prüfungen zugelassen.
-5 Der Entscheid der Prüfungskommission wird dem Kandidaten schriftlich
-mitgeteilt.
-IV. KAPITEL
-Mündliche Prüfung
-Art. 30
-Zulassung
-Der Kandidat, der die schriftlichen Prüfungen bestanden hat, wird zur
-mündlichen Prüfung zugelassen.
-Art. 31
-…
-Art. 32
-
-Gegenstand
-
-1
-
-Die mündliche Prüfung des Notariatskandidaten erstreckt sich auf
-folgende Fächer:
-
-6
-
-Notariat, Praktika und Examen – R
-
-137.12
-
-a) Zivilrecht;
-b) Obligationen- und Handelsrecht;
-c) Steuerrecht;
-d) Gesetzgebung über das Notariat.
+- a) eine Bescheinigung darüber, dass er handlungsfähig ist;
+- b) ein Leumundszeugnis;
+- c) einen Auszug aus dem Strafregister;
+- d) sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
+- e) Bescheinigungen über seine Anstellung als Praktikant.
+
+###### Art. 3 Bewilligung – Dauer
+
+<sup>1</sup> Diese Bewilligung wird für die Dauer von drei Jahren erteilt. Sie kann, wenn ein ernsthafter Grund es rechtfertigt, einmal für die Dauer eines Jahres erneuert werden.
+
+<sup>2</sup> Mit dem Praktikum kann erst nach Erhalt der Bewilligung gültig begonnen werden.
+
+###### Art. 4 …
+
+###### Art. 5 Dauer des Praktikums – Im Allgemeinen
+
+<sup>1</sup> Das Praktikum besteht in anhaltender Arbeit während einer Dauer von mindestens zwei Jahren.
+
+<sup>2</sup> Die Notariatskommission kann jedoch diese Dauer um acht Monate herabsetzen, wenn der Bewerber mindestens ein Jahr lang eine juristische Tätigkeit ausgeübt hat, die der Ausbildung zum Notar förderlich ist.
+
+###### Art. 6 Dauer des Praktikums – Unterbrüche
+
+<sup>1</sup> Praktikumsunterbrüche, deren Dauer zwei Monate übersteigt, ziehen eine entsprechende Verlängerung des Praktikums nach sich.
+
+<sup>2</sup> Sie sind der Notariatskommission im Voraus zu melden.
+
+###### Art. 7 Praktikumsstelle
+
+<sup>1</sup> …
+
+<sup>2</sup> Das Notariatspraktikum ist während mindestens sechzehn Monaten auf dem Büro eines im Kanton niedergelassenen Notars zu absolvieren; der übrige Teil des Praktikums kann bei einem Grundbuchamt geleistet werden.
+
+<sup>3</sup> Das Praktikum ist in der Regel auf einem einzigen Anwalts- beziehungsweise Notariatsbüro zu absolvieren. Die Notariatskommission kann auf begründetes, schriftliches Gesuch hin Ausnahmen bewilligen.
+
+###### Art. 8 …
+
+###### Art. 9 Bescheinigung
+
+<sup>1</sup> Der Bewerber weist sich über sein Praktikum durch eine Bescheinigung aus, die von jeder Person, unter deren Leitung er gearbeitet hat, unter Eid auszustellen ist. Praktikumsunterbrüche von über zweimonatiger Dauer sind in der Bescheinigung zu erwähnen.
+
+# 2 Allgemeine Bestimmungen über die Examen
+
+###### Art. 10 Zweck
+
+<sup>1</sup> Das Examen soll ergeben, ob der Kandidat die zur Ausübung des Notariats erforderlichen Kenntnisse und Fähigkeiten besitzt.
+
+###### Art. 11 Form und Sprache
+
+<sup>1</sup> Das Examen umfasst schriftliche Prüfungen und eine mündliche Prüfung.
+
+<sup>2</sup> Es wird nach der Wahl des Kandidaten in französischer oder in deutscher Sprache abgelegt.
+
+<sup>3</sup> Die mündliche Prüfung ist öffentlich. In zwingenden Fällen kann jedoch die Öffentlichkeit ausgeschlossen werden.
+
+###### Art. 12 Sessionen
+
+<sup>1</sup> Es finden jährlich drei Examenssessionen statt, die im Januar, im Mai und im September beginnen.
+
+<sup>2</sup> Die Dauer einer Session beträgt höchstens fünf Monate.
+
+<sup>3</sup> Das Amt für Justiz (das Amt) setzt die Prüfungsdaten fest.
+
+###### Art. 13 Zulassung – Bedingungen
+
+<sup>1</sup> Um zum Examen zugelassen zu werden, muss der Kandidat ein schriftliches Gesuch einreichen und die in Artikel 9 vorgesehenen Praktikumsbescheinigungen vorlegen.
+
+<sup>2</sup> Das Zulassungsgesuch muss innert folgender Fristen an das Amt gerichtet werden:
+
+- a) vom 10. bis 28. Februar für die im Mai beginnende Session;
+- b) vom 15. bis 30. Juni für die im September beginnende Session;
+- c) vom 15. bis 31. Oktober für die im Januar beginnende Session.
+
+<sup>3</sup> Der Kandidat, der ein einziges Examen wiederholen muss, kann ein Zulassungsgesuch für die nächste Session innert zehn Tagen seit der Bewertungssitzung stellen, an der sein Misserfolg festgestellt wurde.
+
+###### Art. 14 Zulassung – Gebühr
+
+<sup>1</sup> Der zum Examen zugelassene Kandidat hat dem Amt innert der ihm gesetzten Frist eine Gebühr zu entrichten, die zur Deckung der Examenskosten verwendet wird.
+
+<sup>2</sup> Diese Gebühr beträgt:
+
+- a) 400 Franken für die schriftlichen Prüfungen an sich, und zusätzlich 200 Franken pro Prüfung.
+- b) 600 Franken für die mündliche Prüfung.
+
+<sup>3</sup> Zieht sich der Kandidat von den Prüfungen zurück, so entscheidet das Amt, ob und in welchem Umfang die Gebühr zurückerstattet wird.
+
+###### Art. 15 Prüfungskommissionen – Zusammensetzung im Allgemeinen
+
+<sup>1</sup> Die Prüfungskommission für die Notariatskandidaten (die Prüfungskommission) besteht aus 15 Mitgliedern, die vom Staatsrat ernannt werden; davon sind mindestens 8 Notare, die von der Notariatskammer vorgeschlagen werden.
+
+<sup>1<sup>bis</sup></sup> …
+
+<sup>2</sup> Sie gliedert sich in eine französischsprachige und eine deutschsprachige Abteilung
+
+<sup>3</sup> Sie hat ihre Adresse beim Amt.
+
+###### Art. 16 Prüfungskommissionen – Zusammensetzung zur Abnahme der Prüfungen
+
+<sup>1</sup> Die Prüfungskommission setzt sich aus 5 Mitgliedern zusammen, darunter mindestens zwei Notare.
+
+<sup>2</sup> Das Amt bestimmt für jede Session die Zusammensetzung der Prüfungskommission. Es bezeichnet die Urheber der in den schriftlichen Prüfungen zu behandelnden Fälle und die Hauptexaminatoren für die Fächer der mündlichen Prüfung.
+
+###### Art. 17 Prüfungskommissionen – Sekretariat
+
+<sup>1</sup> Das Amt stellt das Sekretariat der Prüfungskommission.
+
+###### Art. 18 Prüfungskommissionen – Ausstand
+
+<sup>1</sup> Es haben in den Ausstand zu treten:
+
+- a) Verwandte und Verschwägerte des Kandidaten in gerader Linie in allen Graden, und in der Seitenlinie bis zum sechsten Grad einschliesslich;
+- b) Personen, unter deren Verantwortung das Praktikum ganz oder teilweise absolviert wurde.
+
+<sup>2</sup> Zudem muss ein Mitglied oder der Sekretär der Prüfungskommission in den übrigen Fällen, die im Gesetz über die Verwaltungsrechtspflege vorgesehen sind, in den Ausstand treten.
+
+###### Art. 19 Sitzungen
+
+<sup>1</sup> Die Prüfungskommission tritt zur Bewertung der schriftlichen Prüfungen und zur Abnahme der mündlichen Prüfung zusammen. Die fünf Mitglieder müssen anwesend sein.
+
+<sup>1<sup>bis</sup></sup> …
+
+<sup>2</sup> Die Beschlüsse der Prüfungskommission werden mit der Mehrheit der Stimmen gefasst. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
+
+###### Art. 20 Auskünfte
+
+<sup>1</sup> Kandidaten, die im Examen durchgefallen sind, können von der Prüfungskommission über die Gründe ihres Misserfolges Auskunft erhalten.
+
+###### Art. 21 …
+
+# 3 Schriftliche Prüfungen
+
+###### Art. 22 …
+
+###### Art. 23 …
+
+###### Art. 24 …
+
+###### Art. 25 …
+
+###### Art. 26 Gegenstand
+
+<sup>1</sup> Die schriftlichen Prüfungen bestehen in der Abfassung von sechs notariellen Urkunden.
+
+###### Art. 27 Bedingungen
+
+<sup>1</sup> Die Prüfungen werden in zwei Sitzungen abgelegt, in denen je drei Urkunden abzufassen sind. Diese Sitzungen dauern je acht Stunden und finden in der Regel in einem Abstand von einer Woche statt.
+
+<sup>2</sup> Die Prüfungen erfolgen unter Klausur und ohne Unterbrechung.
+
+<sup>3</sup> Der Kandidat verfügt über die erforderlichen Gesetzestexte in den üblichen Ausgaben. Er kann zudem die vom Urheber der zu behandelnden Fälle bezeichneten Werke benützen.
+
+###### Art. 28 Bewertung der Arbeiten
+
+<sup>1</sup> Die Arbeiten werden allen Examinatoren gleichzeitig zugesandt.
+
+<sup>2</sup> Die gemäss Artikel 19 versammelte Prüfungskommission bestimmt bezüglich jeder Urkunde, ob sie der Form nach korrekt und dem Inhalt nach genügend ist.
+
+###### Art. 29 Ergebnis
+
+<sup>1</sup> Der Kandidat hat die Prüfungen bestanden, wenn jede Urkunde angenommen wird.
+
+<sup>2</sup> Wer nicht bestanden hat und erneut zum Examen antritt, hat wiederum sechs Urkunden abzufassen; wurde jedoch nur eine Urkunde nicht angenommen, so sind nur noch drei Urkunden abzufassen.
+
+<sup>3</sup> Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender Grund vorliegt und wieviele Urkunden gegebenenfalls noch abgefasst werden müssen.
+
+<sup>4</sup> Nach einem dritten Misserfolg wird der Kandidat nicht mehr zu den Prüfungen zugelassen.
+
+<sup>5</sup> Der Entscheid der Prüfungskommission wird dem Kandidaten schriftlich mitgeteilt.
+
+# 4 Mündliche Prüfung
+
+###### Art. 30 Zulassung
+
+<sup>1</sup> Der Kandidat, der die schriftlichen Prüfungen bestanden hat, wird zur mündlichen Prüfung zugelassen.
+
+###### Art. 31 …
+
+###### Art. 32 Gegenstand
+
+<sup>1</sup> Die mündliche Prüfung des Notariatskandidaten erstreckt sich auf folgende Fächer:
+
+- a) Zivilrecht;
+- b) Obligationen- und Handelsrecht;
+- c) Steuerrecht;
+- d) Gesetzgebung über das Notariat.
+
 Die Dauer der Befragung beträgt in der Regel dreissig Minuten pro Fach.
-2 Für Rechtsanwälte, die das Notariatsexamen ablegen, beschränkt sich die
-mündliche Prüfung auf das Steuerrecht und die Gesetzgebung über das
-Notariat.
-Art. 33
 
-Ergebnis
+<sup>2</sup> Für Rechtsanwälte, die das Notariatsexamen ablegen, beschränkt sich die mündliche Prüfung auf das Steuerrecht und die Gesetzgebung über das Notariat.
 
-1
+###### Art. 33 Ergebnis
 
-Der Kandidat hat das Examen bestanden, wenn das Ergebnis der
-mündlichen Prüfung als genügend bewertet wird.
-2 Wer die mündliche Prüfung nicht bestanden hat und erneut dazu antritt,
-hat sie nochmals in vollem Umfang abzulegen.
-3 Wer ohne genügenden Grund sich vom Examen zurückzieht, zur
-mündlichen Prüfung nicht antritt oder im Verlauf der Prüfung aufgibt, gilt
-als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender
-Grund vorliegt.
-4 Nach einem dritten Misserfolg wird der Kandidat nicht mehr zur
-mündlichen Prüfung zugelassen.
-5 Der Entscheid der Prüfungskommission wird dem Kandidaten noch
-während der Sitzung mitgeteilt und in der Folge schriftlich bestätigt.
-Art. 34
+<sup>1</sup> Der Kandidat hat das Examen bestanden, wenn das Ergebnis der mündlichen Prüfung als genügend bewertet wird.
 
-Befähigungsausweis
+<sup>2</sup> Wer die mündliche Prüfung nicht bestanden hat und erneut dazu antritt, hat sie nochmals in vollem Umfang abzulegen.
 
-Die Prüfungskommission stellt dem Kandidaten, der das Examen mit
-Erfolg bestanden hat, einen Befähigungsausweis aus.
-V. KAPITEL
-Schlussbestimmungen
-Art. 35
-Aufhebung
-Die Prüfungsordnung für Rechtsanwalts- und Notariatskandidaten vom 31.
-Januar 1947, abgeändert am 19. Juni 1970, 2. März 1971 und 19. Dezember
-1972, wird aufgehoben.
-Art. 36
-Inkrafttreten
-1 Dieses Reglement tritt am 1. Januar 1978 in Kraft.
-2 ... 1)
-7
+<sup>3</sup> Wer ohne genügenden Grund sich vom Examen zurückzieht, zur mündlichen Prüfung nicht antritt oder im Verlauf der Prüfung aufgibt, gilt als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender Grund vorliegt.
 
-137.12
+<sup>4</sup> Nach einem dritten Misserfolg wird der Kandidat nicht mehr zur mündlichen Prüfung zugelassen.
 
-Notariat, Praktika und Examen – R
-1) Gegenstandslos
+<sup>5</sup> Der Entscheid der Prüfungskommission wird dem Kandidaten noch während der Sitzung mitgeteilt und in der Folge schriftlich bestätigt.
 
-gewordene
-wiedergegeben wird.
+###### Art. 34 Befähigungsausweis
 
-Übergangsbestimmung,
+<sup>1</sup> Die Prüfungskommission stellt dem Kandidaten, der das Examen mit Erfolg bestanden hat, einen Befähigungsausweis aus.
 
-die
+# 5 Schlussbestimmungen
 
-hier
+###### Art. 35 Aufhebung
 
-nicht
+<sup>1</sup> Die Prüfungsordnung für Rechtsanwalts- und Notariatskandidaten vom 31. Januar 1947, abgeändert am 19. Juni 1970, 2. März 1971 und 19. Dezember 1972, wird aufgehoben.
 
-Art. 37
-Veröffentlichung
-Dieses Reglement ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+###### Art. 36 Inkrafttreten
 
-8
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 1978 in Kraft.
+
+<sup>2</sup> ... (gegenstandslos gewordenes Übergangsrecht)
+
+###### Art. 37 Veröffentlichung
+
+<sup>1</sup> Dieses Reglement ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+BL/AGS 1977 f 305 / d 312
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.12.1977 | Erlass | Grunderlass | 01.01.1978 | BL/AGS 1977 f 305 / d 312 |
+| 08.10.1985 | Art. 8 | aufgehoben | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| 08.10.1985 | Art. 12 | geändert | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| 08.10.1985 | Art. 13 | geändert | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| 08.10.1985 | Art. 14 | geändert | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| 08.10.1985 | Art. 16 | geändert | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| 08.10.1985 | Art. 19 | geändert | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| 03.12.1991 | Art. 18 | geändert | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| 03.12.1991 | Art. 21 | aufgehoben | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| 23.12.1991 | Art. 14 | geändert | 01.01.1992 | BL/AGS 1991 f 880 / d 895 |
+| 04.06.2002 | Art. 1 | geändert | 01.06.2002 | 2002_046 |
+| 04.06.2002 | Art. 2 | geändert | 01.06.2002 | 2002_046 |
+| 03.12.2002 | Art. 1 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 4 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 5 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 6 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 7 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 12 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 13 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 14 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 15 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 16 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 17 | geändert | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 19 | geändert | 01.01.2003 | 2002_132 |
+| 01.07.2003 | Erlasstitel | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Ingress | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Abschnitt 1 | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 1 | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 4 | aufgehoben | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 5 | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 7 | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 15 | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 16 | geändert | 01.07.2003 | 2003_095 |
+| 01.07.2003 | Art. 19 | geändert | 01.07.2003 | 2003_095 |
+| 03.11.2008 | Art. 31 | geändert | 01.01.2009 | 2008_123 |
+| 11.12.2012 | Erlasstitel | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Ingress | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Abschnitt 1 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 10 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 12 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 13 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 14 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 15 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 16 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 17 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 18 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 19 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 20 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Abschnitt 3 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 22 | aufgehoben | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 23 | aufgehoben | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 24 | aufgehoben | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 25 | aufgehoben | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 26 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 28 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 29 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 31 | aufgehoben | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 32 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 33 | geändert | 01.01.2013 | 2012_121 |
+| 11.12.2012 | Art. 34 | geändert | 01.01.2013 | 2012_121 |
+| 27.06.2017 | Art. 14 | geändert | 01.07.2017 | 2017_057 |
+| 27.06.2017 | Art. 1 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 5 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 6 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 7 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 12 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 13 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 15 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 16 | geändert | 01.07.2017 | 2017_059 |
+| 27.06.2017 | Art. 17 | geändert | 01.07.2017 | 2017_059 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.12.1977 | 01.01.1978 | BL/AGS 1977 f 305 / d 312 |
+| Erlasstitel | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Erlasstitel | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Ingress | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Ingress | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Abschnitt 1 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Abschnitt 1 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 1 | geändert | 04.06.2002 | 01.06.2002 | 2002_046 |
+| Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 1 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 1 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 2 | geändert | 04.06.2002 | 01.06.2002 | 2002_046 |
+| Art. 4 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 4 | aufgehoben | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 5 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 5 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 5 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 6 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 6 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 7 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 7 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 7 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 8 | aufgehoben | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| Art. 10 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 12 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| Art. 12 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 12 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 12 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 13 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| Art. 13 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 13 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 13 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 14 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| Art. 14 | geändert | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 880 / d 895 |
+| Art. 14 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 14 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 14 | geändert | 27.06.2017 | 01.07.2017 | 2017_057 |
+| Art. 15 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 15 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 15 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 15 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 16 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| Art. 16 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 16 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 16 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 16 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 17 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 17 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 17 | geändert | 27.06.2017 | 01.07.2017 | 2017_059 |
+| Art. 18 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Art. 18 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 19 | geändert | 08.10.1985 | 01.10.1985 | BL/AGS 1985 f 360 / d 367 |
+| Art. 19 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 19 | geändert | 01.07.2003 | 01.07.2003 | 2003_095 |
+| Art. 19 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 20 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 21 | aufgehoben | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Abschnitt 3 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 22 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 23 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 24 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 25 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 26 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 28 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 29 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 31 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 31 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 32 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 33 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 34 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
