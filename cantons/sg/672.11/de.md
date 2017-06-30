@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "672.11"
 title: "Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/71199/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/185273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14094"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur eidgenössischen
 Umweltschutzgesetzgebung
-vom 13. Dezember 2011 (Stand 1. November 2016)
+vom 13. Dezember 2011 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,47 +33,52 @@ Art. 1
 
 Umweltschutzfachstelle
 
-Das Amt für Umwelt und Energie ist kantonale Umweltschutzfachstelle.
+Das Amt für Umwelt ist kantonale Umweltschutzfachstelle.*
 
 Art. 2
 
 Zuständige Stellen
 a) Grundsatz
 
-Das Amt für Umwelt und Energie ist zuständige Stelle, soweit nicht besondere
-Vorschriften eine andere Zuständigkeit festlegen.
+Das Amt für Umwelt ist zuständige Stelle, soweit nicht besondere Vorschriften
+eine andere Zuständigkeit festlegen.*
 1
 
-Art. 3
+Art. 2a*
 
-b) Kantonsforstamt
+b) Amt für Wasser und Energie
 
-Das Kantonsforstamt ist zuständige Stelle für die Vermeidung von Bodenverdichtung und -erosion in der Forstwirtschaft nach der eidgenössischen Verordnung
-über Belastungen des Bodens vom 1. Juli 1998.3
+Das Amt für Wasser und Energie ist bei Anlagen nach Anhang 2 dieses Erlasses
+zuständige Stelle für den Vollzug der eidgenössischen Umweltschutzgesetzgebung
+über die Luftreinhaltung und über Abfälle.
 1
 
 1
 2
-3
 
 sGS 672.1.
-Im Amtsblatt veröffentlicht am 27. Dezember 2011, ABl 2011, 3593 ff.; in Vollzug ab 1. Januar
-2012.
-SR 814.12.
+Im Amtsblatt veröffentlicht am 27. Dezember 2011, ABl 2011, 3593 ff.; in Vollzug ab 1. Januar 2012.
 
 nGS 47–22
 
 672.11
+Art. 3
+
+c) Kantonsforstamt*
+
+Das Kantonsforstamt ist zuständige Stelle für die Vermeidung von Bodenverdichtung und -erosion in der Forstwirtschaft nach der eidgenössischen Verordnung über Belastungen des Bodens vom 1. Juli 1998.3
+1
+
 Art. 4
 
-c) Landwirtschaftsamt
+d) Landwirtschaftsamt*
 
 Das Landwirtschaftsamt ist zuständige Stelle für die Vermeidung von Bodenverdichtung und -erosion in der Landwirtschaft nach der eidgenössischen Verordnung über Belastungen des Bodens vom 1. Juli 1998.4
 1
 
 Art. 5
 
-d) Amt für Natur, Jagd und Fischerei
+e) Amt für Natur, Jagd und Fischerei*
 
 Das Amt für Natur, Jagd und Fischerei unterstützt und koordiniert Massnahmen
 zur Erfassung und Bekämpfung von verbotenen invasiven gebietsfremden Organismen nach der eidgenössischen Verordnung über den Umgang mit Organismen
@@ -82,7 +87,7 @@ in der Umwelt vom 10. September 2008.5
 
 Art. 6
 
-e) Tiefbauamt
+f) Tiefbauamt*
 
 Das Tiefbauamt ist zuständige Stelle für:
 a) die Erstellung des Lärmbelastungskatasters;
@@ -98,25 +103,25 @@ g) den Verkehr mit dem Bundesamt für Strassen und dem Bundesamt für Verkehr;
 h) den Schutz vor Erschütterungen bei Verkehrsanlagen des Kantons.
 1
 
+3
+4
+5
+
+2
+
+SR 814.12.
+SR 814.12.
+SR 814.911.
+
+672.11
 Art. 7
 
-f) Kantonspolizei
+g) Kantonspolizei*
 
 Die Kantonale Notrufzentrale der Kantonspolizei ist Meldestelle für Störfälle
 nach der eidgenössischen Verordnung über den Schutz vor Störfällen vom 27. Februar 1991.6
 1
 
-4
-5
-6
-
-2
-
-SR 814.12.
-SR 814.911.
-SR 814.012.
-
-672.11
 2. Politische Gemeinde St.Gallen
 Art. 8
 
@@ -161,7 +166,15 @@ Die politischen Gemeinden vollziehen die Vorschriften zum Schutz vor Erschütter
 
 2
 
+6
+
 Der Kanton unterstützt die politischen Gemeinden fachlich.
+
+SR 814.012.
+
+3
+
+672.11
 
 II. Gefahrenabwehr
 Art. 10
@@ -170,12 +183,9 @@ Art. 10
 
 Schadendienstorganisation
 
-Das Amt für Umwelt und Energie unterhält für Schadenereignisse mit Umweltgefährdung eine Schadendienstorganisation.
+Das Amt für Umwelt und das Amt für Wasser und Energie unterhalten für Schadenereignisse mit Umweltgefährdung eine gemeinsame Schadendienstorganisation.*
 1
 
-3
-
-672.11
 Die Schadendienstorganisation berät die Einsatzkräfte und die zuständigen
 Gemeindebehörden insbesondere über Massnahmen zur Minderung von mittelund langfristigen Schadenfolgen sowie über Entsorgungsmassnahmen.
 2
@@ -204,8 +214,7 @@ Das Amt für Umwelt und Energie führt Einigungsverhandlungen durch, wenn es
 Widersprüche zwischen den Stellungnahmen feststellt.
 1
 
-Es gibt eine widerspruchsfreie Gesamtbeurteilung ab, wenn keine Einigung erzielt
-wird, und weist auf die abweichenden Stellungnahmen hin.
+Es gibt eine widerspruchsfreie Gesamtbeurteilung ab, wenn keine Einigung erzielt wird, und weist auf die abweichenden Stellungnahmen hin.
 2
 
 IV. Massnahmen bei ausserordentlich hohen Luftbelastungen
@@ -221,10 +230,12 @@ a) wenigstens zwei Standorte des Ostschweizer Immissionsmessnetzes 24Stunden-Mit
 b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 1
 
-Es informiert die Bevölkerung über die Belastungssituation sowie deren Ursachen
-und gibt Verhaltensempfehlungen ab.
+Es informiert die Bevölkerung über die Belastungssituation sowie deren Ursachen und gibt Verhaltensempfehlungen ab.
 2
 
+4
+
+672.11
 Art. 14
 
 Interventionsstufe 1
@@ -232,12 +243,9 @@ a) Auslösung
 
 Das Baudepartement löst in Absprache mit den Nachbarkantonen die Interventionsstufe 1 aus, wenn:
 a) wenigstens zwei Standorte des Ostschweizer Immissionsmessnetzes 24Stunden-Mittelwerte über 100 µg/m³ Feinstaub (PM10) verzeichnen;
+b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 1
 
-4
-
-672.11
-b) die meteorologischen Vorhersagen ein Anhalten der Belastungssituation während mehrerer Tage erwarten lassen.
 Art. 15
 
 b) Massnahmen
@@ -277,6 +285,9 @@ Es bezeichnet unter Berücksichtigung der räumlichen Belastungssituation das
 Geltungsgebiet der Massnahmen.
 2
 
+5
+
+672.11
 Art. 18
 
 Aufhebung der Massnahmen
@@ -284,12 +295,9 @@ Aufhebung der Massnahmen
 Das Baudepartement hebt die Massnahmen in Absprache mit den Nachbarkantonen vollständig auf, wenn:
 a) die gemessenen Immissionen aller Standorte des Ostschweizer Immissionsmessnetzes den 24-Stunden-Mittelwert für Feinstaub (PM10) von 50 µg/m³
 wieder einhalten;
+b) für die nächsten Tage keine neue Belastungssituation zu erwarten ist.
 1
 
-5
-
-672.11
-b) für die nächsten Tage keine neue Belastungssituation zu erwarten ist.
 Art. 19
 
 Information von Bevölkerung und Behörden
@@ -341,35 +349,29 @@ Die Annahmepflicht ist je Betrieb und Kalenderjahr auf höchstens 1000 kg
 Sonder- und Giftabfälle einschliesslich Verpackung und Behälter beschränkt.
 1
 
+6
+
+672.11
 Art. 24
 
 c) Gebühren
 
-Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen
-mit bekannter Zusammensetzung:7
+Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen mit bekannter Zusammensetzung:7
 a) Nr. 1 Grundgebühr: Fr. 10.–
-1
-
-7
-
-6
-
-Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Nummern versehen.
-Die Buchstaben und Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
-
-672.11
 b) Nr. 2 Zuschlag je kg einschliesslich Verpackung und Behälter:
 1. Nr. 21 Altöle und Altfette: Fr. 1.–
 2. Nr. 22 nicht chlorierte Lösungsmittel, Emulsionen, Fotochemikalien:
 Fr. 1.50
 3. Nr. 23 wässrige Lösungsmittel, Säuren und Laugen (flüssig): Fr. 2.–
-4. Nr. 24 Farb-, Lack- und Klebstoffabfälle, chlorierte Lösungsmittel: Fr. 2.50
+4. Nr. 24 Farb-, Lack- und Klebstoffabfälle, chlorierte Lösungsmittel:
+Fr. 2.50
 5. Nr. 25 Medikamente (ausgenommen Quecksilberabfälle), Spraydosen:
 Fr. 5.–
 6. Nr. 26 Pestizide: Fr. 8.–
 7. Nr. 27 Laborchemikalien, andere Laborabfälle, Cyanide, Säuren und Laugen (fest), Polychlorierte Biphenyle (PCB), Quecksilberabfälle: Fr. 10.–
-Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen
-mit unbekannter Zusammensetzung Gebühren nach Aufwand.
+1
+
+Die regionale Sammelstelle erhebt für die Annahme von Sonder- und Giftabfällen mit unbekannter Zusammensetzung Gebühren nach Aufwand.
 2
 
 3
@@ -394,6 +396,16 @@ d) Bauschuttsortieranlagen;
 e) Zwischenlager für vermischte Abfälle und Strassenwischgut mit einer jährlichen Umschlagsmenge von mehr als 50 Tonnen.
 1
 
+7
+8
+
+Im ursprünglichen Erlasstext war die tabellarische Auflistung nur mit Nummern versehen.
+Die Buchstaben und Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
+Art. 48 und 66 EG-USG, sGS 672.1.
+
+7
+
+672.11
 Art. 26
 
 b) Bewilligungsgesuch
@@ -408,13 +420,6 @@ Der Betreiber legt im Betriebsreglement dar, wie er mit betrieblichen und organi
 Technik sicherstellt.
 2
 
-8
-
-Art. 48 und 66 EG-USG, sGS 672.1.
-
-7
-
-672.11
 Das Amt für Umwelt und Energie stellt ein Musterbetriebsreglement zur Verfügung.
 3
 
@@ -447,9 +452,6 @@ Staates für den Vollzug der eidgenössischen Lärmschutz-Verordnung vom
 13. November 1990;15
 e) der Regierungsratsbeschluss zum Grossratsbeschluss über den Lärmschutz
 vom 17. Mai 1994;16
-f) der Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen vom
-3. Oktober 1989;17
-g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.18
 1
 
 9
@@ -460,8 +462,6 @@ g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammels
 14
 15
 16
-17
-18
 
 8
 
@@ -473,16 +473,25 @@ nGS 42–128 (sGS 672.33).
 nGS 29–39 (sGS 672.351).
 nGS 43–26 (sGS 672.431).
 nGS 29–41 (sGS 672.432).
-nGS 43–73 (sGS 672.513).
-nGS 34–112 (sGS 672.533).
 
 672.11
+f)
+
+der Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen vom
+3. Oktober 1989;17
+g) der Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen vom 16. November 1999.18
 Art. 31
 1
 
 Vollzugsbeginn
 
 Dieser Erlass wird ab 1. Januar 2012 angewendet.
+
+17
+18
+
+nGS 43–73 (sGS 672.513).
+nGS 34–112 (sGS 672.533).
 
 9
 
@@ -491,45 +500,103 @@ Dieser Erlass wird ab 1. Januar 2012 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1
+Art. 2, Abs. 1
+Art. 2a
+Art. 3
+Art. 4
+Art. 5
+Art. 6
 Art. 6, Abs. 1, e)
+Art. 7
 Gliederungstitel 1.3.
 Art. 9a
+Art. 10, Abs. 1
+Anhang 1
+Anhang 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
 eingefügt
 
 nGS-Fundstelle
 47–22
-2016-014
-2016-096
-2016-096
+2017-041
+2017-041
+2017-041
+2017-041
 
 Erlassdatum
 13.12.2011
-24.11.2015
-27.09.2016
-27.09.2016
+16.05.2017
+16.05.2017
+16.05.2017
+16.05.2017
 
 Vollzugsbeginn
 01.01.2012
-01.01.2016
-01.11.2016
-01.11.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-eingefügt
+2017-041
 
-nGS-Fundstelle
-47–22
+16.05.2017
+
+01.07.2017
+
+2017-041
+
+16.05.2017
+
+01.07.2017
+
+2017-041
+
+16.05.2017
+
+01.07.2017
+
 2016-014
+2017-041
+
+24.11.2015
+16.05.2017
+
+01.01.2016
+01.07.2017
+
 2016-096
 2016-096
+2017-041
+2017-041
+2017-041
+
+27.09.2016
+27.09.2016
+16.05.2017
+16.05.2017
+16.05.2017
+
+01.11.2016
+01.11.2016
+01.07.2017
+01.07.2017
+01.07.2017
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -537,23 +604,115 @@ Erlassdatum
 24.11.2015
 27.09.2016
 27.09.2016
-
-10
+16.05.2017
+16.05.2017
+16.05.2017
+16.05.2017
 
 Vollzugsbeginn
 01.01.2012
 01.01.2016
 01.11.2016
 01.11.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Bestimmung
 Erlass
 Art. 6, Abs. 1, e)
 Gliederungstitel 1.3.
 Art. 9a
+Art. 1, Abs. 1
+Art. 2, Abs. 1
+Art. 2a
+Art. 3
+
+16.05.2017
+
+01.07.2017
+
+Art. 4
+
+16.05.2017
+
+01.07.2017
+
+Art. 5
+
+16.05.2017
+
+01.07.2017
+
+Art. 6
+
+16.05.2017
+
+01.07.2017
+
+Art. 7
+
+10
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+Artikeltitel geändert
+
+nGS-Fundstelle
+47–22
+2016-014
+2016-096
+2016-096
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+2017-041
+
+672.11
+Erlassdatum
+16.05.2017
+16.05.2017
+16.05.2017
+
+Vollzugsbeginn
+01.07.2017
+01.07.2017
+01.07.2017
+
+Bestimmung
+Art. 10, Abs. 1
+Anhang 1
+Anhang 2
+
+Änderungstyp
+geändert
+Inhalt geändert
+eingefügt
+
+nGS-Fundstelle
+2017-041
+2017-041
+2017-041
+
+11
 
 672.11
-Anhang
+Anhang 1
 Sonder- und Giftabfälle ohne Annahmepflicht (Art. 22 Abs. 2)
 Nr.
 
@@ -586,3 +745,23 @@ und Arztpraxen
 22 Druckgefässe, Gasflaschen und Gaskartuschen, Feuerlöscher
 23 Altöle und Altfette aus Haushaltungen
 24 Asche aus Holzfeuerungen
+
+672.11
+Anhang 21
+Bauten und Anlagen nach Art. 2a
+Bauten und Anlagen, für die das Amt für Wasser und Energie nach Art. 2a dieses
+Erlasses zuständige Stelle des Kantons für den Vollzug der eidgenössischen Umweltschutzgesetzgebung ist, sind:
+a)	zentrale Abwasserreinigungsanlagen, Kanalisationen und Sonderbauwerke;
+b) Kleinkläranlagen;
+c)	Schulhäuser;
+d) Sakralbauten;
+e) Wohnhäuser in der Bauzone;
+f) zonenfremde Wohnbauten ausserhalb der Bauzonen;
+g) Sportanlagen, ausgenommen Schwimmbäder, Kunsteisbahnen und Golfplätze;
+h) Beschneiungsanlagen;
+i)	Hafenanlagen, Bootsplätze und -stege;
+j)	Wasserkraftanlagen.
+
+1
+
+Eingefügt durch III. Nachtrag vom 16. Mai 2017, nGS 2017-041.
