@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/887"
 title: "Zweitwohnungsverordnung vom 4. Dezember 2015 (ZWV)"
 short: "ZWV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20160101-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zweitwohnungsverordnung
 702.1
 
 (ZWV)
-vom 4. Dezember 2015 (Stand am 1. Januar 2016)
+vom 4. Dezember 2015 (Stand am 1. Juli 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. März 20151 über Zweitwohnungen (Gesetz),
@@ -30,9 +30,10 @@ Aufgaben und Kompetenzen der Gemeinden
 
 1 Jede Gemeinde liefert dem Bundesamt für Statistik (BFS) ihre Einwohnerdaten
 
-jährlich mit Stichtag 31. Dezember bis spätestens zum 31. Januar des Folgejahres.
-Spätestens bis zum gleichen Termin führt sie ihre Daten mit Stichtag 31. Dezember
-im eidgenössischen Gebäude- und Wohnungsregister (GWR) nach.
+jährlich mit Stichtag 31. Dezember bis spätestens am 31. Januar des Folgejahres und
+führt das eidgenössische Gebäude- und Wohnungsregister (GWR) nach Artikel 10
+Absatz 1 der Verordnung vom 9. Juni 20172 über das eidgenössische Gebäude- und
+Wohnungsregister nach.3
 2 Die Gemeinde kann in den Kantonen mit anerkanntem Gebäude- und Wohnungs-
 
 register ihre Einwohnerdaten zusätzlich auch dem Kanton zur Verfügung stellen, um
@@ -61,6 +62,11 @@ Feststellung, ob der Zweitwohnungsanteil mehr als 20 Prozent beträgt oder nicht
 AS 2015 5669
 1
 SR 702
+2
+SR 431.841
+3
+Fassung gemäss Anhang 2 Ziff. II 4 der V vom 9. Juni 2017 über das eidgenössische
+Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
 
 1
 
@@ -93,9 +99,8 @@ des Gesetzes (Wohnung im Rahmen eines strukturierten Beherbergungsbetriebs).
 
 2 Die Anmerkung im Grundbuch umfasst zusätzlich zur jeweiligen Wohnung den
 
-Gebäude- und Wohnungsidentifikator (EGID und EWID) gemäss Artikel 5 Absatz 2
-Buchstaben a und b der Verordnung vom 31. Mai 20002 über das eidgenössische
-Gebäude- und Wohnungsregister.
+Gebäude- und den Wohnungsidentifikator nach Artikel 8 Absätze 2 Buchstabe a und
+3 Buchstabe a der Verordnung vom 9. Juni 20174 über das eidgenössische Gebäudeund Wohnungsregister.5
 3 Die Gemeinde kann die Nutzungsbeschränkung im GWR eintragen.
 
 Art. 4
@@ -127,7 +132,8 @@ Person in Auftrag zu geben. Die Bestimmung des Gutachters beziehungsweise der
 Gutachterin bedarf der Zustimmung der Baubewilligungsbehörde.
 2 In Fällen nach Artikel 8 Absatz 1 hat sich das Gutachten insbesondere zu äussern:
 
-2
+4
+5
 
 2
 
@@ -140,6 +146,8 @@ b.
 zur Querfinanzierung und Verwendung der Erträge.
 
 SR 431.841
+Fassung gemäss Anhang 2 Ziff. II 4 der V vom 9. Juni 2017 über das eidgenössische
+Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
 
 Zweitwohnungsverordnung
 
@@ -282,14 +290,14 @@ Art. 12
 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-…3
+…6
 Art. 13
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-3
+6
 
 Die Änderungen können unter AS 2015 5669 konsultiert werden.
 

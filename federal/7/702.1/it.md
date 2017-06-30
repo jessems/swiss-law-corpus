@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/887"
 title: "Ordinanza del 4 dicembre 2015 sulle abitazioni secondarie (OASec)"
 short: "OASec"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20160101-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle abitazioni secondarie
 702.1
 
 (OASec)
-del 4 dicembre 2015 (Stato 1° gennaio 2016)
+del 4 dicembre 2015 (Stato 1° luglio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 20 marzo 20151 sulle abitazioni secondarie (LASec),
@@ -32,9 +32,9 @@ Compiti e competenze dei Comuni
 1 Ogni Comune fornisce annualmente all’Ufficio federale di statistica (UST) i propri
 
 dati sugli abitanti con giorno di riferimento 31 dicembre al più tardi entro il
-31 gennaio dell’anno successivo. Entro lo stesso termine esso aggiorna i propri dati
-con giorno di riferimento 31 dicembre nel Registro federale degli edifici e delle
-abitazioni (REA).
+31 gennaio dell’anno successivo e aggiorna il Registro federale degli edifici e delle
+abitazioni (REA) conformemente all’articolo 10 capoverso 1 dell’ordinanza del
+9 giugno 20172 sul Registro federale degli edifici e delle abitazioni.3
 2 Nei Cantoni che dispongono di un registro degli edifici e delle abitazioni ricono-
 
 sciuto, il Comune può mettere i propri dati sugli abitanti anche a disposizione del
@@ -57,18 +57,23 @@ secondarie di ogni Comune supera o meno il 20 per cento.
 capoverso 1.
 4 Esso pubblica annualmente un elenco con i dati seguenti per ogni Comune: numero
 
-complessivo delle abitazioni, numero delle abitazioni primarie, quota delle abitazioni primarie nonché la constatazione se la quota di abitazione secondarie supera o
-meno il 20 cento.
-
-RU 2015 5669
+complessivo delle abitazioni, numero delle abitazioni primarie, quota delle abitaRU 2015 5669
 1
 RS 702
+2
+RS 431.841
+3
+Nuovo testo giusta il n. II 4 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli
+edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
 
 1
 
 702.1
 
 Sistemazione nazionale, regionale e locale del territorio
+
+zioni primarie nonché la constatazione se la quota di abitazione secondarie supera o
+meno il 20 cento.
 
 Sezione 2: Realizzazione di nuove abitazioni
 Art. 3
@@ -95,9 +100,8 @@ LASec (abitazione gestita nell’ambito di una struttura ricettiva organizzata).
 
 2 La menzione nel registro fondiario comprende inoltre l’identificatore dell’edificio
 
-e dell’abitazione (EGID e EWID) della rispettiva abitazione secondo l’articolo 5
-capoverso 2 lettere a e b dell’ordinanza del 31 maggio 20002 sul Registro federale
-degli edifici e delle abitazioni.
+(EGIG) e l’identificatore dell’abitazione (EWID) della rispettiva abitazione conformemente all’articolo 8 capoverso 2 lettera a e capoverso 3 lettera a dell’ordinanza
+del 9 giugno 20174 sul Registro federale degli edifici e delle abitazioni.5
 3 Il Comune può registrare la limitazione d’uso nel REA.
 
 Art. 4
@@ -130,6 +134,12 @@ alle autorizzazioni edilizie.
 2 Nei casi previsti dall’articolo 8 capoverso 1 la perizia deve esprimersi in modo
 
 particolare:
+
+4
+5
+
+2
+
 a.
 
 sulla redditività presente e futura della struttura o delle strutture;
@@ -138,14 +148,17 @@ b.
 
 sul finanziamento incrociato e sull’impiego dei proventi;
 
+RS 431.841
+Nuovo testo giusta il n. II 4 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli
+edifici e delle abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
+
+Abitazioni secondarie. O
+
+702.1
+
 3 Nei casi previsti dall’articolo 8 capoverso 4 la perizia deve esprimersi in modo
 
 particolare:
-
-2
-
-2
-
 a.
 
 sulla redditività presente e futura della struttura;
@@ -154,13 +167,7 @@ b.
 
 sulla durata della gestione; e
 
-RS 431.841
-
-Abitazioni secondarie. O
-
 c.
-
-702.1
 
 sulla questione se è stato un comportamento inadeguato del proprietario o
 del gestore a determinare che la struttura ricettiva organizzata non possa più
@@ -203,6 +210,13 @@ può prorogare tale durata di al massimo due anni se motivi validi lo giustifica
 2 Un’ulteriore continuazione della sospensione è ammissibile se sono soddisfatte le
 
 condizioni previste dall’articolo 9.
+
+3
+
+702.1
+
+Sistemazione nazionale, regionale e locale del territorio
+
 Art. 9
 
 Sospensione secondo l’articolo 14 capoverso 1 lettera b LASec
@@ -213,12 +227,6 @@ preposta alle autorizzazioni edilizie limita le sospensioni secondo
 l’articolo 14 capoverso 1 lettera b LASec al massimo a due anni. Essa proroga la
 sospensione se il proprietario fornisce la prova che le condizioni secondo l’articolo 14 capoverso 1 lettera b LASec continuano ad essere adempiute. Ogni proroga
 ha una durata massima di due anni.
-
-3
-
-702.1
-
-Sistemazione nazionale, regionale e locale del territorio
 
 2 Il proprietario deve sempre dimostrare che:
 
@@ -275,7 +283,6 @@ di abitazioni secondarie sia superiore al 20 per cento.
 2 La presunzione è confutata se un Comune dimostra che la quota di abitazioni se-
 
 condarie non supera il 20 per cento.
-
 4
 
 Abitazioni secondarie. O
@@ -287,9 +294,14 @@ Art. 12
 Modifica di altri atti normativi
 
 I seguenti atti normativi sono modificati come segue:
-...3
+...6
+Art. 13
 
-3
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2016.
+
+6
 
 Le mod. possono essere consultate alla RU 2015 5669.
 

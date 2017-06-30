@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/887"
 title: "Ordonnance du 4 décembre 2015 sur les résidences secondaires (ORSec)"
 short: "ORSec"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20160101-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/887/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-887-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les résidences secondaires
 702.1
 
 (ORSec)
-du 4 décembre 2015 (Etat le 1er janvier 2016)
+du 4 décembre 2015 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 20 mars 2015 sur les résidences secondaires (LRS)1,
@@ -31,9 +31,10 @@ Tâches et compétences des communes
 
 1 Chaque commune fournit annuellement à l’Office fédéral de la statistique (OFS)
 
-les données relatives à ses habitants au plus tard jusqu’au 31 janvier de l’année
-suivante. Au plus tard jusqu’à la même date, elle introduit ses données arrêtées au
-31 décembre dans le Registre fédéral des bâtiments et des logements (RegBL).
+les données relatives à ses habitants, arrêtées au 31 décembre, au plus tard jusqu’au
+31 janvier de l’année suivante et tient à jour les indications figurant dans le Registre
+fédéral des bâtiments et des logements (RegBL), conformément à l’art. 10, al. 1, de
+l’ordonnance du 9 juin 2017 sur le Registre des bâtiments et des logements2.3
 2 Dans les cantons qui possèdent un registre reconnu des bâtiments et des logements,
 
 la commune peut en outre communiquer au canton les données relatives à ses habitants afin de permettre l’identification automatique des résidences principales dans
@@ -54,22 +55,26 @@ chaque année, si la proportion de résidences secondaires est supérieure ou no
 3 L’ARE est habilité à vérifier d’office les données fournies par la commune con-
 
 formément à l’art. 1, al. 1.
-4 Il
-
-publie chaque année une liste qui comprend les indications suivantes pour
-chaque commune: le total des logements, le nombre de résidences principales, la
-proportion de résidences principales et la constatation, si la proportion de résidences
-secondaires est supérieure à 20 % ou non.
 
 RO 2015 5669
 1
 RS 702
+2
+RS 431.841
+3
+Nouvelle teneur selon le ch. II 4 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral
+des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
 
 1
 
 702.1
 
 Aménagement national, régional et local du territoire
+
+4 Il publie chaque année une liste qui comprend les indications suivantes pour
+chaque commune: le total des logements, le nombre de résidences principales, la
+proportion de résidences principales et la constatation, si la proportion de résidences
+secondaires est supérieure à 20 % ou non.
 
 Section 2
 
@@ -100,9 +105,8 @@ LRS (logement dans le cadre d’un établissement d’hébergement organisé).
 
 2 La mention au registre foncier doit en outre comprendre, pour chaque logement,
 
-les numéros d’identification (EGID et EWID), conformément à l’art. 5, al. 2, let. a et
-b, de l’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des
-logements2.
+les numéros d’identification, conformément à l’art. 8, al. 2, let. a, et 3, let. a, de
+l’ordonnance du 9 juin 2017 sur le Registre des bâtiments et des logements4.5
 3 La commune peut faire mention de la restriction d’utilisation dans le RegBL.
 
 Art. 4
@@ -131,6 +135,19 @@ Expertise
 désignation de l’expert nécessite l’accord de l’autorité compétente pour les autorisations de construire.
 2 Dans les cas relevant de l’art. 8, al. 1, LRS, l’expertise doit s’exprimer sur:
 
+4
+5
+
+2
+
+RS 431.841
+Nouvelle teneur selon le ch. II 4 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral
+des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+
+Résidences secondaires. O
+
+702.1
+
 a.
 
 la rentabilité présente et future de l’établissement ou des établissements;
@@ -141,10 +158,6 @@ le financement croisé et l’utilisation des revenus.
 
 3 Dans les cas relevant de l’art. 8, al. 4, LRS, l’expertise doit s’exprimer sur:
 
-2
-
-2
-
 a.
 
 la rentabilité présente et future de l’exploitation;
@@ -153,13 +166,7 @@ b.
 
 la durée de l’exploitation, et
 
-RS 431.841
-
-Résidences secondaires. O
-
 c.
-
-702.1
 
 la question, si un éventuel comportement fautif du propriétaire ou de
 l’exploitant a conduit à ce que l’établissement concerné ne peut plus être
@@ -203,6 +210,13 @@ justifient.
 2 Une nouvelle prolongation est admise si les conditions énoncées à l’art. 9 sont
 
 remplies.
+
+3
+
+702.1
+
+Aménagement national, régional et local du territoire
+
 Art. 9
 
 Suspension conformément à l’art. 14, al. 1, let. b, LRS
@@ -213,13 +227,6 @@ une durée de deux ans au plus, en vertu de l’art. 14, al. 1, let. b, LRS. Ell
 la suspension si le propriétaire fournit la preuve que les conditions énoncées à
 l’art. 14, al. 1 let. b, LRS sont toujours remplies. La prolongation est à chaque fois
 de deux ans au plus.
-
-3
-
-702.1
-
-Aménagement national, régional et local du territoire
-
 2 Le propriétaire doit attester dans chaque cas:
 
 a.
@@ -283,7 +290,6 @@ l’annexe, la part de résidences secondaires est supérieure à 20 %.
 2 Cette présomption tombe si une commune prouve que la part de résidences secon-
 
 daires n’excède pas 20 %.
-
 4
 
 Résidences secondaires. O
@@ -295,14 +301,14 @@ Art. 12
 Modification d’autres actes
 
 Les actes suivants sont modifiés comme suit:
-…3
+…6
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-3
+6
 
 Les mod. peuvent être consultées au RO 2015 5669.
 
