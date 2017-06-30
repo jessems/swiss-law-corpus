@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/101461/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/101474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.05.2017 (en vigueur)
+Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2017 (en vigueur)
 
 LOI
 sur le Grand Conseil
@@ -428,14 +428,14 @@ Statut du secrétaire général 7, 11
 La loi sur le personnel Aest applicable par analogie au secrétaire général du Grand Conseil, sous réserve des dispositions
 particulières prévues par la présente loi.
 2
-La rémunération du secrétaire général du Grand Conseil est fixée par voie de décretA.
+La rémunération du secrétaire général du Grand Conseil est fixée par voie de décret A.
 
 SECTION IV
 
 GROUPES
 
 Art. 32
-Constitution des groupes politiques en début de législature13
+Constitution des groupes politiques en début de législature 13
 1
 Les députés appartenant au même parti politique ou élus sur une même liste forment d'office un seul groupe politique.
 2
@@ -446,7 +446,7 @@ Un groupe politique ne peut être constitué que s'il est composé de cinq membr
 Les groupes sont reconnus par le Bureau du Grand Conseil en exercice avant le début de la législature et pour toute la
 durée de celle-ci.
 Art. 32a
-Groupes politiques en cours de législature13
+Groupes politiques en cours de législature 13
 1
 Aucun groupe ne peut être créé en cours de législature.
 2
@@ -640,7 +640,7 @@ COMMISSIONS EN MATIÈRE DE GESTION ET DE FINANCES
 Sous-section I
 Dispositions générales et communes aux commissions en matière de gestion et de finances
 Art. 46
-Nombre de membres, élection et composition13
+Nombre de membres, élection et composition 13
 1
 Les commissions en matière de gestion et de finances sont composées de 15 membres chacune, sans suppléants.
 2
@@ -702,7 +702,7 @@ demander à siéger temporairement hors la présence des membres du Conseil d'Et
 4
 L'article 43 est applicable aux autres objets traités par la Commission des finances.
 Art. 50
-Droit à l'information et moyens7, 10
+Droit à l'information et moyens 7, 10
 1
 Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les
 investigations, et notamment aux auditions, qu'elles jugent utiles.
@@ -779,7 +779,7 @@ Conseil d'Etat.
 Sous-section II
 Commission de gestion
 Art. 54
-Compétences6, 10
+Compétences 6, 10
 1
 La Commission de gestion :
 – examine la gestion actuelle et passée du Conseil d'Etat, de la Cour des comptes ainsi que celle du Secrétariat général
@@ -1148,7 +1148,7 @@ des propositions.
 Les articles 68, 72, 73, 76 à 79 s'appliquent par analogie aux autorités et aux collaborateurs et collaboratrices judiciaires,
 ainsi qu'au Ministère public.
 Art. 68
-Constitution et désignation des membres13
+Constitution et désignation des membres 13
 1
 La commission d'enquête est instituée sur requête de vingt députés, après que le Conseil d'Etat aura été entendu, par une
 décision du Grand Conseil qui en définit le mandat. Cette décision nécessite la majorité absolue des membres du Grand
@@ -1536,7 +1536,7 @@ L'indépendance des jugements est réservée.
 Le dépôt et le traitement d'une pétition n'a pas en soi d'effet suspensif sur les éventuelles procédures judiciaires ou
 administratives connexes en cours.
 Art. 106
-Annonce et examen préalable
+Annonce et examen préalable 16
 1
 Tout dépôt d'une pétition est annoncé lors de la prochaine séance du Grand Conseil. Dès cette annonce, les pétitions sont
 tenues à la disposition des députés au Secrétariat général du Grand Conseil.
@@ -2304,7 +2304,7 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 Entrée en vigueur : 01.07.2007
 
 en vigueur
-Etat au 01.05.2017
+Etat au 01.07.2017
 
 Tableau des modifications ( LGC )
 
