@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.616"
 title: "Reglement der Justizleitung über die Information der Öffentlichkeit und die Publikation von Entscheiden"
 lang: "de"
-version: "2016-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.616/versions/2262/show_as_json"
+version: "2017-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.616/versions/2417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1728"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>der Justizleitung über die Information der Öffentlichkeit und die
 
 (Informationsreglement)
 
-Vom 19.02.2016 (Stand 01.07.2016)
+Vom 19.02.2016 (Stand 01.07.2017)
 
 Die Justizleitung des Kanton Aargau,
 
@@ -84,7 +84,7 @@ beschliesst:
 <sup>1</sup> Das Recht auf Akteneinsicht richtet sich
 
 - a) in hängigen Verfahren nach den geltenden Prozessrechten,
-- b) in abgeschlossenen Verfahren nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2] und dem Reglement der Justizleitung über die Einsicht in und Archivierung von Akten abgeschlossener Verfahren,
+- b) \* in abgeschlossenen Verfahren nach dem Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^2] und dem Reglement der Justizleitung über Akteneinsicht und Archivierung vom 28. April 2017[^3],
 - c) nach Ablieferung an das Staatsarchiv nach dem IDAG.
 
 ###### § 10 Kosten
@@ -120,7 +120,7 @@ beschliesst:
 
 <sup>1</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen sowie im Gerichtsgebäude und bei dessen Zugängen sind ohne Bewilligung des Gerichts untersagt (§ 8 Abs. 3 GOG).
 
-<sup>2</sup> In Strafverfahren gilt Art. 71 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^3].
+<sup>2</sup> In Strafverfahren gilt Art. 71 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^4].
 
 ###### § 14 Sperrfrist und Auflagen
 
@@ -153,13 +153,16 @@ Urs Hodel
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.02.2016 | 01.07.2016 | Erlass | Erstfassung | 2016/3-18 |
+| 28.04.2017 | 01.07.2017 | § 9 Abs. 1, lit. b) | geändert | 2017/5-19 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.02.2016 | 01.07.2016 | Erstfassung | 2016/3-18 |
+| § 9 Abs. 1, lit. b) | 28.04.2017 | 01.07.2017 | geändert | 2017/5-19 |
 
 [^1]: SAR 155.200
 [^2]: SAR 150.700
-[^3]: SR 312.0
+[^3]: SAR 155.617
+[^4]: SR 312.0
