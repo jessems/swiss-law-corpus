@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.8.41"
 title: "Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/25787/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/25791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5683"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ vom 16. November 2010
 
 über die Entschädigung der Mitglieder der Kommissionen
 des Staates
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 53 und 64 des Gesetzes vom 16. Oktober 2001 über
 die Organisation des Staatsrates und der Verwaltung (SVOG);
@@ -24,8 +25,12 @@ auf Antrag der Sicherheits- und Justizdirektion und der Finanzdirektion,
 
 beschliesst:
 Art. 1
+
 Geltungsbereich
-1 Diese Verordnung regelt die Entschädigung der Mitglieder der
+
+1
+
+Diese Verordnung regelt die Entschädigung der Mitglieder der
 Kommissionen des Staates und der Mitglieder der vom Staatsrat
 eingesetzten Arbeitsgruppen.
 2 Unter Kommission sind die Kommissionen zu verstehen, die durch einen
@@ -52,75 +57,51 @@ Kommissionen des Staates, Entschädigung – V
 
 122.8.41
 
+2
+
 Die Mitglieder der vom Staatsrat für einen bestimmten Auftrag
 eingesetzten Arbeitsgruppen können eine Entschädigung erhalten, wenn die
 Wichtigkeit und die Spezifität der Aufgabe es rechtfertigen. Über die
 Entschädigung entscheidet der Staatsrat, nach Anhörung des Amtes für
 Personal und Organisation.
-3 Behörden und Personal des Staates und seiner Anstalten erhalten die
-Hälfte der Entschädigung eines Mitglieds, der Präsidentin oder des
-Präsidenten oder der Sekretärin oder des Sekretärs. Dasselbe gilt für
-Institutionen, die vom Staat subventioniert werden und derselben
-Besoldungsordnung wie der Staat unterstehen.
+3 Die Kantonsrichterinnen und Kantonsrichter sowie das Personal des
+Staates und seiner Anstalten erhalten die Hälfte der Entschädigung eines
+Mitglieds, der Präsidentin oder des Präsidenten oder der Sekretärin oder des
+Sekretärs. Dasselbe gilt für Institutionen, die vom Staat subventioniert
+werden und derselben Besoldungsordnung wie der Staat unterstehen.
+3bis Die Mitglieder des Staatsrats und die Oberamtspersonen erhalten keine
+Entschädigung für ihre Arbeit.
 4 Der Staatsrat passt die Entschädigungen dem Landesindex der
 Konsumentenpreise an. Die Berechnung dieser Anpassung erfolgt am Ende
 der Amtsperiode, im November (Basisindex: Dezember 2005 = 100
 Punkte); sie wird in der folgenden Periode wirksam.
-2
-
 Art. 3
-
 b) Grundentschädigungen
-
 1 Die Mitglieder der Kommissionen und der Arbeitsgruppen, die Anspruch
-
 auf eine Entschädigung haben, erhalten folgende Grundentschädigungen:
-
 Fr.
 
 a) Präsidentin oder Präsident, Sekretärin oder Sekretär
-–
-
-je Tag
-
+– je Tag
 240.–
-
-–
-
-je Halbtag
-
+– je Halbtag
 150.–
-
 b) Mitglieder
-–
-
-je Tag
-
+– je Tag
 190.–
-
-–
-
-je Halbtag
-
+– je Halbtag
 120.–
-
 2 Mit der Entschädigung sind auch die Vorbereitungsarbeiten für Sitzungen
-
 abgegolten.
 3
 Dauert eine Sitzung mehr als 4 Stunden, so wird eine
 Ganztagesentschädigung ausgerichtet, dauert die Sitzung 4 Stunden oder
 weniger als 4 Stunden eine Entschädigung für einen halben Tag.
 Art. 4
-
 c) Andere Entschädigungsformen
-
 1 Wenn Art und Schwierigkeitsstufe der Tätigkeit oder andere besondere
-
 Umstände es rechtfertigen, legt der Staatsrat im Ernennungsbeschluss oder
 in einem separaten Beschluss eine andere Entschädigungsform fest. Für die
-Arbeitsgruppen ist der Staatsrat zuständig, der nach Anhörung des Amtes
-für Personal und Organisation entscheidet.
 
 2
 
@@ -128,13 +109,13 @@ Kommissionen des Staates, Entschädigung – V
 
 122.8.41
 
-Unter den besonderen Umständen sind namentlich der Erwerbsausfall
+Arbeitsgruppen ist der Staatsrat zuständig, der nach Anhörung des Amtes
+für Personal und Organisation entscheidet.
+2 Unter den besonderen Umständen sind namentlich der Erwerbsausfall
 sowie die verlangten Erfahrungen und spezifischen Qualifikationen zu
 verstehen.
 3 Der Tarif der pauschalen Stundenentschädigungen ist im Anhang 1 zu
 dieser Verordnung aufgeführt.
-2
-
 Art. 5
 
 Entschädigung für besondere Arbeiten ausserhalb von
@@ -147,6 +128,8 @@ Stundenentschädigung ausgerichtet, die auch die Auslagen deckt.
 aufgeführt.
 3 Die Entschädigung wird durch die betroffene Direktion im Einvernehmen
 mit dem Amt für Personal und Organisation festgesetzt.
+4 Die Mitglieder des Staatsrats und die Oberamtspersonen erhalten keine
+Entschädigung für ihre Arbeit.
 Art. 6
 
 Spezialentschädigungen
@@ -155,14 +138,14 @@ Für die Verpflegungs- und Fahrkostenentschädigungen sowie die
 Entschädigungen im Schadensfall sind die Bestimmungen des
 Personalreglements des Staates sinngemäss anwendbar.
 Art. 7
+
 Auszahlung
+
 Die Auszahlung der Entschädigungen wird von den Direktionen oder den
 Dienststellen, denen die Kommissionen und Arbeitsgruppen angehören,
 angeordnet.
 Art. 8
-
 Kontrolle
-
 Die Finanzdirektion kontrolliert die Anwendung dieser Verordnung.
 Art. 9
 
@@ -173,6 +156,13 @@ Aufhebung bisherigen Rechts
 a) der Beschluss vom 28. November 1983 betreffend die Entschädigung
 der Mitglieder der Kommissionen der Staatsverwaltung (SGF
 122.8.41);
+
+3
+
+Kommissionen des Staates, Entschädigung – V
+
+122.8.41
+
 b) der
 Beschluss
 vom
@@ -184,19 +174,12 @@ die
 Stundenentschädigungen der Mitglieder gewisser Kommissionen des
 Staates für die ausserhalb von Sitzungen geleisteten Arbeiten sowie der
 mit einem Auftrag betrauten Person (SGF 122.8.42).
-
-3
-
-Kommissionen des Staates, Entschädigung – V
-
-122.8.41
-
 2 Im Übrigen werden alle nicht veröffentlichen Beschlüsse des Staatsrats
-
 über die Entschädigungen der Mitglieder von Kommissionen aufgehoben.
-
 Art. 10
+
 Änderungen bisherigen Rechts
+
 Die folgenden Erlasse werden gemäss dem Anhang 2, der Bestandteil
 dieser Verordnung ist, geändert:
 1. Verordnung vom 25. November 2003 über die Kommission für die
@@ -227,15 +210,14 @@ Befugnisse der kantonalen Kommission für Natur- und Heimatschutz
 Prävention (SGF 821.0.11);
 12. Beschluss vom 28. November 2000 über den Gesundheitsrat und die
 Kommission für Gesundheitsplanung (SGF 821.0.13);
-13. Verordnung vom 9. März 2010 über die Ethikkommission für
-Forschung (SGF 821.20.22);
-
 4
 
 Kommissionen des Staates, Entschädigung – V
 
 122.8.41
 
+13. Verordnung vom 9. März 2010 über die Ethikkommission für
+Forschung (SGF 821.20.22);
 14. Ausführungsbeschluss vom 18. Dezember 1990 zur Verordnung des
 Bundesrates über die Verhütung von Unfällen und Berufskrankheiten
 (BVUV) (SGF 842.3.11);
@@ -257,10 +239,8 @@ Kommissionen des Staates, Entschädigung – V
 ANHANG 1
 Tarif der pauschalen Stundenentschädigungen
 (Art. 4 Abs. 3 und Art. 5 Abs. 2 der Verordnung)
-Die Entschädigung je Arbeitsstunde
+Die Entschädigung je Arbeitsstunde wird
 Stundenansätze festgesetzt:
-
-wird
 
 im Rahmen
 
