@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.111"
 title: "Ausführungsbestimmungen über ökologische Ausgleichszahlungen"
 lang: "de"
-version: "2014-05-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/786.111/versions/857/show_as_json"
+version: "2017-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/786.111/versions/1232/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13509"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über ökologische Ausgleichszahlungen
 
-vom 03.09.2002 (Stand 01.05.2014)
+vom 03.09.2002 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -155,7 +155,9 @@ Der Grundbeitrag wird nicht ausgerichtet, wenn die beantragte Fläche eine beitr
 
 ###### Art. 16 Weitere Pflegebeiträge
 
-<sup>1</sup> Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden, wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für den Schutz von Hochmooren, die Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum Erhalt von Lebensräumen seltener Pflanzen- und Tierarten. \*
+<sup>1</sup> Weitere Pflegebeiträge können nach Aufwand ausgerichtet werden, wenn der Bund sich an der Finanzierung beteiligt und/oder die Schutzmassnahmen vom Amt für Wald und Landschaft angeordnet werden. Darunter fallen insbesondere Beiträge für die Instandhaltung von Trockensteinmauern und spezielle Massnahmen zum Erhalt von Lebensräumen seltener Pflanzen- und Tierarten. \*
+
+<sup>2</sup> Pro Laufmeter Moorzaun zum Schutz von Hochmooren wird ein jährlicher Unterhaltsbeitrag von Fr. 1.50 entrichtet. \*
 
 # 5. … \*
 
@@ -211,7 +213,8 @@ geändert durch
 
 - die Ausführungsbestimmungen über die Bereinigung des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August 2007 (OGS 2007, 26 und 35),
 - Nachtrag vom 9. Dezember 2008, in Kraft rückwirkend seit 1. Januar 2008 (OGS 2008, 117),
-- Nachtrag vom 8. April 2014, in Kraft seit 1. Mai 2014 (OGS 2014, 16)
+- Nachtrag vom 8. April 2014, in Kraft seit 1. Mai 2014 (OGS 2014, 16),
+- Nachtrag vom 20. Juni 2017, in Kraft seit 1. Juli 2017 (OGS 2017, 39)
 
 OGS 2002, 43
 
@@ -247,6 +250,8 @@ OGS 2002, 43
 | 08.04.2014 | 01.05.2014 | Art. 17 | aufgehoben | OGS 2014, 16 |
 | 08.04.2014 | 01.05.2014 | Art. 18 Abs. 1 | aufgehoben | OGS 2014, 16 |
 | 08.04.2014 | 01.05.2014 | Art. 22 Abs. 1 | geändert | OGS 2014, 16 |
+| 20.06.2017 | 01.07.2017 | Art. 16 Abs. 1 | geändert | OGS 2017, 39 |
+| 20.06.2017 | 01.07.2017 | Art. 16 Abs. 2 | eingefügt | OGS 2017, 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -272,6 +277,8 @@ OGS 2002, 43
 | Art. 14 Abs. 3 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
 | Art. 15 | 08.04.2014 | 01.05.2014 | Titel geändert | OGS 2014, 16 |
 | Art. 16 Abs. 1 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
+| Art. 16 Abs. 1 | 20.06.2017 | 01.07.2017 | geändert | OGS 2017, 39 |
+| Art. 16 Abs. 2 | 20.06.2017 | 01.07.2017 | eingefügt | OGS 2017, 39 |
 | Titel 5. | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
 | Art. 17 | 08.04.2014 | 01.05.2014 | aufgehoben | OGS 2014, 16 |
 | Art. 17 Abs. 2 | 01.05.2007 | 01.08.2007 | geändert | OGS 2007, 26 und 35 |
