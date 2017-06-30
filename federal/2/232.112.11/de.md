@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Verordnung des WBF vom 15. November 2016 über die Verwendung von schweizerischen Herkunftsangaben für Lebensmittel (HasLV-WBF)"
 short: "HasLV-WBF"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20170101-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Herkunftsangaben für Lebensmittel
 232.112.11
 
 (HasLV-WBF)
-vom 15. November 2016 (Stand am 1. Januar 2017)
+vom 15. November 2016 (Stand am 1. Juli 2017)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 gestützt auf die Artikel 8 und 9 Absatz 1 der Verordnung vom 2. September 20151
@@ -55,7 +55,7 @@ SR 232.112.1
 
 Gewerblicher Rechtsschutz
 
-Anhang 1
+Anhang 12
 (Art. 1)
 Naturprodukte
 
@@ -94,17 +94,48 @@ Eiweisspulver, Volleipulver und Eigelbpulver für die Verwen- 31.12.2018
 dung im Teig (zur Stabilisierung, als Überzug, in der Füllung)
 und in Eiweiss-Gebäcken.
 
+Erbsenfasern
+
+Nahrungsfasergehalt ab 89 % für die Verwendung in vegetari- 31.12.2018
+schen Lebensmitteln.
+
+Erbsenproteinkonzentrat
+
+Eiweissgehalt ab 55 % für die Verwendung in vegetarischen
+Lebensmitteln.
+
+31.12.2018
+
+Fababohnenprotein
+
+Eiweissgehalt ab 60 %, für die Verwendung in vegetarischen
+Lebensmitteln.
+
+31.12.2018
+
+Fasermix
+
+Aus Weizen, Karotten und Psyllium. Nahrungsfasergehalt
+min. 85 %, für die Verwendung in vegetarischen Lebensmitteln.
+
+31.12.2018
+
 Fruchtkonzentrat Fruchtpulpe- und Fruchtsaftkonzentrate.
 aus Brombeeren, Konzentrationsfaktor: 3–12
 Erdbeeren, roten Brix-Wert: 60°–75°
 und schwarzen Trägerstoffe / Säuerungsmittel: Zucker, Zitronensäure
 Johannisbeeren Fruchtzutaten sowie zur Aromatisierung und Färbung von
 Hart- und Weichbonbons, Gelée-Zuckerwaren und InstantGetränken.
+
+31.12.2018
+
 Fruchtpulver
 0,5–1,5 mm
 Partikelgrösse
 
-31.12.2018
+2
+
+2
 
 31.12.2018
 
@@ -117,6 +148,21 @@ Maltodextrin oder Stärke. Zur Färbung und Aromatisierung
 von Instant-Getränken, Traubenzuckern, Sorbittabletten,
 Xylittabletten und weiteren Süsswaren.
 
+Bereinigt gemäss Ziff. I 1 der V des WBF vom 7. Juni 2017, in Kraft seit 1. Juli 2017
+(AS 2017 3403).
+
+Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
+V des WBF
+
+232.112.11
+
+Naturprodukte
+
+Befristung
+der Ausnahme
+
+Spezifikation
+
 FruchtsaftVerhältnis Konzentrat : Frucht = ca. 1 : 7
 konzentrat aus
 Brix-Wert 50°–70°.
@@ -127,42 +173,25 @@ nisbeeren
 
 31.12.2018
 FruchtzubereiBrix-Wert: 40°, Stückchen: 45 %.
-tung aus schwar- Für die Verwendung in Speiseeis gemäss 5. Kap. der Verordzen Johannisbee- nung des EDI vom 23. November 20052 über Zuckerarten,
-ren mit Stückchen süsse Lebensmittel und Kakaoerzeugnisse.
+tung aus schwar- Für die Verwendung in Speiseeis gemäss 4. Kap. der Verordzen Johannisbee- nung des EDI vom 16. Dezember 20163 über Lebensmittel
+ren mit Stückchen pflanzlicher Herkunft, Pilze und Speisesalz (VLpH).
 Fructose
-
-2
-
-2
 
 Fructosegehalt: min. 99,5 %, Wassergehalt: max. 0,2 %,
 Asche: max. 0,1 %. Für die Verwendung in Glasur-Gels
 (Konditoreiware).
 
-SR 817.022.101
-
 31.12.2018
-
-Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
-V des WBF
-
-232.112.11
-
-Naturprodukte
-
-Spezifikation
-
-Befristung
-der Ausnahme
 
 Gelatine zur
 Herstellung von
 gelatinehaltigen
 Lebensmitteln
 
-Speisegelatine aus Rohmaterial vom Rind und Schwein gemäss den Art. 10 und 11 der Verordnung des EDI vom
-23. November 20053 über Lebensmittel tierischer Herkunft.
-Für die Verwendung in Gummibären und weiteren Gummiprodukten mit einem Gelatineanteil von 5–10 %.
+Speisegelatine aus Rohmaterial vom Rind und Schwein gemäss Art. 11 und 12 der Verordnung des EDI vom
+16. Dezember 20164 über Lebensmittel tierischer Herkunft
+(VLtH). Für die Verwendung in Gummibären und weiteren
+Gummiprodukten mit einem Gelatineanteil von 5–10 %.
 
 31.12.2018
 
@@ -179,25 +208,19 @@ Glacierpulver bestehend aus Zucker, Glukosesirup, Butter,
 Honig, Vollmilchpulver, Emulgatoren. Für die Verwendung
 in Feingebäck.
 
-31.12.2018
-
 Himbeerpüree
 
 Himbeerpüree mit und ohne Kerne. Für die Verwendung
-in Speiseeis gemäss 5. Kap. der Verordnung des EDI über
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse,
-Bäckereimarmeladen, Glasur-Gels und Dessert-Saucen.
-
 31.12.2018
+in Speiseeis gemäss 4. Kap. VLpH sowie in Bäckereimarmeladen, Glasur-Gels und Dessert-Saucen.
 
 Himbeerpüreekonzentrat
 
 Konzentrat aus Himbeerpüree mit und ohne Kerne.
 31.12.2018
 Brix-Wert 27°–30°. Für die Verwendung in Speiseeis gemäss
-5. Kap. der Verordnung des EDI über Zuckerarten, süsse
-Lebensmittel und Kakaoerzeugnisse, Bäckereimarmeladen,
-Glasur-Gels und Dessert-Saucen.
+4. Kap. VLpH sowie in Bäckereimarmeladen, Glasur-Gels und
+Dessert-Saucen.
 
 Himbeersaftkonzentrat
 
@@ -215,44 +238,25 @@ Industriewein
 zur Herstellung
 von Fonduezubereitungen
 
-Industriewein in gleichbleibender Qualität für die Verwendung in Fonduezubereitungen gemäss den Art. 43 und 44 der
-Verordnung des EDI über Lebensmittel tierischer Herkunft.
+Industriewein in gleichbleibender Qualität für die Verwendung in Fonduezubereitungen gemäss Art. 56, 58, 59 und 60
+VLtH.
 
 IndustrieIndustriell gefertigte Waffeln für Speiseeis-Cornets.
 Waffeln für
 Speiseeis-Cornets
 
-31.12.2018
-
-31.12.2018
-
-31.12.2018
-
-Isomaltulose
-
-6-O-α-D-Glucopyranosyl-D-Fructose. Für die Verwendung in 31.12.2018
-Instant-Getränken und Süsswaren.
-
-Karamellzucker
-in Pulverform
-
-Hellbraunes, hygroskopisches Pulver mit süssem Geschmack 31.12.2018
-und typischem Geruch nach karamellisiertem Zucker. Trockensubstanz 99 %, pH-Wert: 3,0–4,5. Für die Verwendung in
-hellen Milchschokolademassen.
-
-Kartoffelstärke
-
-Kartoffelstärke, Lebensmittelqualität. Für die Verwendung in 31.12.2018
-Feingebäck und zur Herstellung von Brotaufstrichen.
-
-Käsepulver
-
-Für die Verwendung als Füllung bei Gebäcken und als Geschmacksgeber.
-
 3
+4
 
 31.12.2018
 
+31.12.2018
+
+31.12.2018
+
+31.12.2018
+
+SR 817.022.17
 SR 817.022.108
 
 3
@@ -265,8 +269,42 @@ Naturprodukte
 
 Spezifikation
 
+Isomaltulose
+
+6-O-α-D-Glucopyranosyl-D-Fructose. Für die Verwendung in 31.12.2018
+Instant-Getränken und Süsswaren.
+
+Karamellpulver
+
+Aus Zucker, Fett und Milchzutaten. Fett 22 %, Eiweiss 8 %.
+Für die Verwendung in Schokolade.
+
+Karamellzucker
+in Pulverform
+
+Hellbraunes, hygroskopisches Pulver mit süssem Geschmack 31.12.2018
+und typischem Geruch nach karamellisiertem Zucker. Trockensubstanz 99 %, pH-Wert: 3,0–4,5. Für die Verwendung in
+hellen Milchschokolademassen.
+
+Kartoffelprotein Eiweissgehalt min. 92 %, für die Verwendung in vegetarischen Lebensmitteln.
+
 Befristung
 der Ausnahme
+
+31.12.2018
+
+31.12.2018
+
+Kartoffelstärke
+
+Kartoffelstärke, Lebensmittelqualität. Für die Verwendung in 31.12.2018
+Feingebäck und zur Herstellung von Brotaufstrichen.
+
+Käsepulver
+
+Für die Verwendung als Füllung bei Gebäcken und als Geschmacksgeber.
+
+31.12.2018
 
 Knusprige Gebäckflocken
 
@@ -279,8 +317,9 @@ substanz min. 89,5 %, Protein 82 %. Für die Verwendung in
 Schmelzkäse, Streichschmelzkäse, Schmelzkäsezubereitungen.
 Laktose
 
-Laktose in kristalliner Form, min. 99 % Trockensubstanzgehalt. Für die Verwendung in Schmelzkäse, Schmelzkäsezubereitungen, Milchbackmitteln, Süsswaren und Füllmassen in
-Backwaren.
+Laktose in kristalliner Form, min. 99 % Trockensubstanz31.12.2018
+gehalt, für die Verwendung in Schmelzkäse, Schmelzkäsezubereitungen, Milchbackmitteln, Süsswaren und Füllmassen
+in Backwaren.
 
 Mandelkaramell- Hauchdünne Mandelkaramellplättchen auf Basis von Zucker
 plättchen, hauch- und Mandeln. Leichtes Röstaroma, schmeckt nach Mandel
@@ -319,47 +358,9 @@ Milchfett/Magermilch-Emulsionen), Butterzopfmischungen.
 
 31.12.2018
 
-Schwarze Johan- Püree aus schwarzen Johannisbeeren mit max. 10 % Sacchanisbeerpüree
-rose. Für die Verwendung in Speiseeis gemäss 5. Kap. der
-Verordnung des EDI über Zuckerarten, süsse Lebensmittel
-und Kakaoerzeugnisse.
-
-31.12.2018
-
-Soja-WeizenFlakes
-
-Soja-Weizen-Flakes bestehend aus Weizenmehl, Sojamehl,
-Rohrzucker, Fruktose, Salz, Gerstenmalzmehl. Hergestellt
-mittels extrudieren, walzen und rösten.
-Wassergehalt: 4 %.
-Für die Verwendung in Cerealien-Mischungen.
-
-30.06.2017
-
-Trockeneiweiss
-
-Hoch aufschlagfähiges Hühnereiweisspulver für die Verwen- 31.12.2018
-dung in Meringue- und Schaum-Feingebäck.
-
-Weisse Bohnen
-
-Für die Verwendung in Backwaren.
-
-31.12.2018
-
-Weizenfasern
-
-Ballaststoffgehalt: ca. 97 % in der Trockenmasse, glutenfrei.
-Für die Verwendung in Füllungen in Backwaren.
-
-31.12.2018
-
-Weizengluten
-
-Protein (N x 6,25) min. 82 % in der Trockenmasse. Für die
-Verwendung in Mehl und vegetarischen Lebensmitteln.
-
-31.12.2018
+Schwarze Johan- Püree aus schwarzen Johannisbeeren mit max. 10 % Saccha- 31.12.2018
+nisbeerpüree
+rose. Für die Verwendung in Speiseeis gemäss 4. Kap. VLpH.
 
 4
 
@@ -374,6 +375,32 @@ Spezifikation
 
 Befristung
 der Ausnahme
+
+Trockeneiweiss
+
+Hoch aufschlagfähiges Hühnereiweisspulver für die Verwen- 31.12.2018
+dung in Meringue- und Schaum-Feingebäck.
+
+Weisse Bohnen
+
+Für die Verwendung in Backwaren.
+
+31.12.2018
+
+Weizenfasern
+
+Ballaststoffgehalt: ca. 97 % in der Trockenmasse, glutenfrei,
+für die Verwendung in Füllungen in Backwaren sowie in
+vegetarischen und veganen Lebensmitteln.
+
+31.12.2018
+
+Weizengluten
+
+Protein (N x 6,25) min. 82 % in der Trockenmasse. Für die
+Verwendung in Mehl und vegetarischen Lebensmitteln.
+
+31.12.2018
 
 Weizenkeime
 
@@ -402,9 +429,8 @@ Für die Verwendung in Cerealien-Mischungen.
 
 Weizenproteinisolat
 
-Protein (N x 6,25) min. 85,0 %. Für die Verwendung in Füllungen in Backwaren.
-
-31.12.2018
+Protein (N x 6,25) min. 85,0 %, für die Verwendung in Füllun- 31.12.2018
+gen in Backwaren sowie in vegetarischen und veganen Lebensmitteln.
 
 Weizenstärke
 
@@ -418,8 +444,11 @@ Für die Verwendung in Feingebäck.
 
 Gewerblicher Rechtsschutz
 
-Anhang 2
+Anhang 25
 (Art. 2)
+
+Für bestimmte Verwendungszwecke in der Schweiz nicht
+verfügbare Naturprodukte
 Naturprodukt
 
 Verwendungszweck
@@ -432,78 +461,76 @@ der Ausnahme
 Galactooligosaccharide
 
 Säuglingsanfangs- und
-Galactooligosaccharide > 57 % TS 31.12.2018
-Folgenahrung sowie
-Gehalt an Rückständen gemäss
-diätetische Lebensmitteln Anhang der Fremd- und Inhaltsfür besondere medizini- stoffverordnung des EDI vom
-sche Zwecke gemäss den 26. Juni 19955 und mikrobiologiArt. 17, 18, 19 und 20a
-sche Parameter gemäss den Anh. 1
-der Verordnung des EDI und 3 der Hygieneverordnung des
-vom 23. November 20054 EDI vom 23. November 20056.
-über Speziallebensmittel
-bzw. entsprechendem
+Galactooligosaccharide > 57 % TS; 31.12.2018
+Folgenahrung und diäteti- Gehalt an Rückständen gemäss den
+sche Lebensmittel für
+Anh. 2, 3 und 4 der Verordnung des
+besondere medizinische EDI vom 16. Dezember 20167 über
+Zwecke gemäss Kap. 2
+die Höchstgehalte für Pestizidrückund 3 der Verordnung des stände in oder auf Erzeugnissen
+EDI vom 16. Dezember pflanzlicher und tierischer Herkunft
+20166 über Lebensmittel (VPRH) und gemäss Art. 22 VLBE;
+für Personen
+mikrobiologische Parameter gemäss
+mit besonderem ErnähEDI
+rungsbedarf (VLBE) bzw. Anh. 1 der Hygieneverordnung
+8
+gemäss entsprechendem vom 16. Dezember 2016 (HyV).
 ausländischem Recht.
 
 Honig
 
-Industrielle Verarbeitung Honig gemäss Art. 76 der Verord- 31.12.2018
+Industrielle Verarbeitung Honig gemäss Art. 96 der Verord- 31.12.2018
 in Lebensmitteln
-nung des EDI vom 23. November
-20057 über Lebensmittel tierischer
+nung des EDI vom 16. Dezember
+20169 über Lebensmittel tierischer
 Herkunft. Homogen in der Konsistenz und im Geschmack. Industrielle
 Verarbeitbarkeit (z. B. Pumpfähigkeit).
 
-Kaliumcaseinat Speziallebensmittel, ins- Protein (N x 6,38) min. 88 %
+Kaliumcaseinat Speziallebensmittel, ins- Protein (N x 6,38) min. 88 %;
 31.12.2018
-besondere Säuglingsan- Laktose < 0,3 %.
+besondere Säuglingsan- Laktose < 0,3 %;
 fangs- und Folgenahrung
-sowie diätetischen Lebens- Gehalt an Rückständen gemäss
-Anhang der Fremd- und Inhaltsmitteln für besondere
-stoffverordnung des EDI und mikromedizinische Zwecke
-biologische Parameter gemäss den
-gemäss Art. 17, 18, 19
-und 20a der Verordnung Anh. 1 und 3 der Hygieneverordnung.
-des EDI über Speziallebensmittel bzw. entsprechendem ausländischem
-Recht.
+und diätetische Lebens- Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+mittel für besondere
+Art. 22 VLBE;
+medizinische Zwecke
+gemäss Kap. 2 und 3
+mikrobiologische Parameter gemäss
+VLBE bzw. gemäss
+Anh. 1 HyV.
+entsprechendem ausländischem Recht.
 Laktose für
 Säuglingsanfangs- und
-Speziallebens- Folgenahrung sowie diätmittel
-etischen Lebensmitteln
-für besondere medizinische Zwecke gemäss den
-Art. 17, 18, 19 und 20a
-der Verordnung des EDI
-über Speziallebensmittel
-bzw. entsprechendem
+Speziallebens- Folgenahrung und diätmittel
+etische Lebensmittel
+für besondere medizinische Zwecke gemäss
+Kap. 2 und 3 VLBE bzw.
+gemäss entsprechendem
 ausländischem Recht.
-
-min. 99 % m/m wasserfreie
-31.12.2018
-Laktose in der Trockenmasse
-Gehalt an Rückständen gemäss
-Anhang der Fremd- und Inhaltsstoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh. 1 und 3 sowie Art. 58d Abs. 3
-der Hygieneverordnung.
-
-Molkenprotein Fermentierte
-80 %
-Proteindrinks
-
-Protein min. 76 %, max. 80 %
-Fett < 9 % Mineralien < 3,5 %
-
-4
 5
 6
 7
+8
+9
 
 6
 
+min. 99 % m/m wasserfreie Laktose 31.12.2018
+in der Trockenmasse;
+Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 und Art. 69 Abs. 3 HyV.
+
+Fassung gemäss Ziff. I 2 der V des WBF vom 7. Juni 2017, in Kraft seit 1. Juli 2017
+(AS 2017 3403).
 SR 817.022.104
 SR 817.021.23
 SR 817.024.1
 SR 817.022.108
-
-31.12.2018
 
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
 V des WBF
@@ -512,84 +539,103 @@ Naturprodukt
 
 Verwendungszweck
 
-Molkenprotein- Säuglingsanfangs- und
-hydrolysat,
-Folgenahrung auf Basis
-hypoallergen
-von Proteinhydrolysaten
-gemäss den Art. 17 und
-18 der Verordnung des
-EDI über Speziallebensmittel bzw. entsprechendem ausländischem
-Recht.
-
-Technische Anforderungen
+Molkenprotein Fermentierte
+80 %
+Proteindrinks
 
 232.112.11
+
+Technische Anforderungen
 
 Befristung
 der Ausnahme
 
-Protein min. 82,5 %
+Protein min. 76 %, max. 80 %;
+Fett < 9 % Mineralien < 3,5 %;
+
 31.12.2018
-Laktose < 2,0 %
-Fett < 5,5 %.
-Gehalt an Rückständen gemäss
-Anhang der Fremd- und Inhaltsstoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh. 1 und 3 der Hygieneverordnung.
 
+Molkenprotein- Säuglingsanfangs- und
+Protein min. 82,5 %;
+31.12.2018
+hydrolysat,
+Folgenahrung auf Basis Laktose < 2,0 %;
+hypoallergen
+von Proteinhydrolysaten
+gemäss Kap. 2 Abschnitte Fett < 5,5 %;
+1 und 2 VLBE bzw.
+Gehalt an Rückständen gemäss den
+gemäss entsprechendem Anh. 2, 3 und 4 VPRH und gemäss
+ausländischem Recht.
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
 Molkenprotein- Speziallebensmittel,
-Protein (N x 6,38) min. 92 % in der 31.12.2018
 isolat mind.
-insbesondere Säuglings- Trockenmasse
-92 % Protein- anfangs- und Folgenah- Laktose < 0,2 %.
-gehalt
-rung gemäss Art. 20a der
-Verordnung des EDI über
-Speziallebensmittel bzw.
+insbesondere Säuglings92 % Protein- anfangs- und Folgenahgehalt
+rung gemäss Kap.
+3VLBE bzw. gemäss
 entsprechendem ausländischem Recht.
-Molkenprotein- Speziallebensmittel geisolat mind.
-mäss Art. 5 Abs. 2 und
-94 % Protein- Art. 20 der Verordnung
-gehalt
-des EDI über Speziallebensmittel.
 
-Protein (N x 6,38) min. 94 % in der 31.12.2018
-Trockenmasse
-Laktose < 0,1 %
-Fett < 0,3 %
+Protein (N x 6,38) min. 92 % in
+der Trockenmasse;
+Laktose < 0,2 %.
+
+31.12.2018
+
+Molkenprotein- Speziallebensmittel geProtein (N x 6,38) min. 94 % in
+isolat mind.
+mäss Art. 42 der Verord- der Trockenmasse;
+94 % Protein- nung des EDI vom
+Laktose < 0,1 %;
+gehalt
+16. Dezember 201610
+betreffend die Information Fett < 0,3 %.
+über Lebensmittel und
+gemäss Kap. 3 VLBE.
+
+31.12.2018
 
 Molkenprotein- Säuglingsanfangs- und
 konzentrat
-Folgenahrung sowie diätmind. 43 %
-etischen Lebensmitteln
+Folgenahrung und diätmind. 43 %
+etische Lebensmittel
 Proteingehalt für besondere medizinische Zwecke gemäss
-Art. 17, 18, 19 und 20a
-der Verordnung des EDI
-über Speziallebensmittel
-bzw. entsprechendem
+Kap. 2 und 3 VLBE bzw.
+gemäss entsprechendem
 ausländischem Recht.
 
-Protein (N x 6,38) min. 43 %
+Protein (N x 6,38) min. 43 %;
 31.12.2018
-Laktose < 45,5 %
-Fett < 4 %.
-Gehalt an Rückständen gemäss
-Anhang der Fremd- und Inhaltsstoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh.1 und 3 der Hygieneverordnung.
+Laktose < 45,5 %;
+Fett < 4 %;
+Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
 
 Molkenprotein- Säuglingsanfangs- und
-Protein (N x 6,38) min. 48 %
-31.12.2018
 konzentrat,
-Folgenahrung gemäss den Laktose 35 %
+Folgenahrung gemäss
 mind. 48 %
-Art. 17, 18, 19 und 20a
-Proteingehalt der Verordnung des EDI Fett < 6 %.
-über Speziallebensmittel, Gehalt an Rückständen gemäss
-bzw. entsprechendem
-Anhang der Fremd- und Inhaltsausländischem Recht.
-stoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh. 1 und 3 der Hygieneverordnung.
+Kap. 2 und 3 VLBE bzw.
+Proteingehalt gemäss entsprechendem
+ausländischem Recht.
+
+Protein (N x 6,38) min. 48 %;
+31.12.2018
+Laktose 35 %;
+Fett < 6 %;
+Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
+
+10
+
+SR 817.022.16
 
 7
 
@@ -609,41 +655,43 @@ der Ausnahme
 Molkenprotein- Speziallebensmittel,
 pulver mind.
 insbesondere Säuglings95 % Protein- anfangs- und Folgenahgehalt
-rung gemäss den Art. 17
-und 18 der Verordnung
-des EDI über Speziallebensmittel, bzw. entsprechendem ausländischem
-Recht.
+rung gemäss Kap. 2
+Abschnitte 1 und 2
+VLBE bzw. gemäss
+entsprechendem ausländischem Recht.
 
 Molkenproteinpulver aus chromato- 31.12.2018
 graphisch aufgetrennter Molke (aus
-Kuhmilch).
-Rohproteingehalt min. 95 g/100 g
-Asche < 3 g/100 g
-Rückstände gemäss Anhang der
-Fremd- und Inhaltsstoffverordnung
-des EDI und mikrobiologische
-Parameter gemäss den Anh. 1 und 3
-der Hygieneverordnung.
+Kuhmilch);
+Rohproteingehalt min. 95 g/100 g;
+Asche < 3 g/100 g;
+Rückstände gemäss den Anh. 2, 3
+und 4 VPRH und gemäss Art. 22
+VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
 
 Molkenprotein- Speziallebensmittel,
 pulver mind.
 insbesondere Säuglings87 % Protein- anfangs- und Folgenahgehalt
-rung gemäss den Art. 17
-und 18 der Verordnung
-des EDI über Speziallebensmittel, bzw. entsprechendem ausländischem
-Recht.
+rung gemäss Kap. 2
+Abschnitte 1 und 2
+VLBE bzw. gemäss
+entsprechendem ausländischem Recht.
 
 31.12.2018
 Durch Ultrafiltration und Sprühtrocknung gewonnenes Molkenproteinpulver aus pasteurisierter,
-frischer Süssmolke (aus Kuhmilch).
+frischer Süssmolke (aus Kuhmilch);
 Rohproteingehalt min. 87 g/100 g
 Laktose < 2 % in der Trockenmasse,
-als wasserfreie Laktose
-Protein Denaturierung < 70 %
-Asche < 3,5 g/100 g
-Gehalt an Rückständen gemäss
-Anhang der Fremd- und Inhaltsstoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh. 1 und 3 der Hygieneverordnung.
+als wasserfreie Laktose;
+Protein Denaturierung < 70 %;
+Asche < 3,5 g/100 g;
+Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
 
 Molkenpulver
 mind. 10,5 %
@@ -651,34 +699,38 @@ Proteingehalt,
 demineralisiert
 
 Säuglingsanfangs- und
-Protein (N x 6,38) min. 10,5 %
-31.12.2018
 Folgenahrung gemäss
-Laktose 80 %
-den Art. 17 und 18 der
-Verordnung des EDI über Fett < 1,5 %
-Speziallebensmittel bzw. Gehalt an Rückständen gemäss
-entsprechendem auslän- Anhang der Fremd- und Inhaltsdischem Recht.
-stoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh. 1 und 3 der Hygieneverordnung.
+Kap. 2 Abschnitte 1 und
+2 VLBE bzw. gemäss
+entsprechendem ausländischem Recht.
+
+Protein (N x 6,38) min. 10,5 %;
+31.12.2018
+Laktose 80 %;
+Fett < 1,5 %;
+Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
 
 Molkenpulver
 demineralisiert, sprühgetrocknet
 
 Speziallebensmittel,
-insbesondere Säuglingsanfangs- und Folgenahrung gemäss den Art. 17
-und 18 der Verordnung
-des EDI über Speziallebensmittel.
+Partiell demineralisiertes Molken- 31.12.2018
+insbesondere Säuglings- pulver sprühgetrocknet (aus Kuhanfangs- und Folgenah- milch);
+rung gemäss Kap. 2
+Rohproteingehalt 27,5–30,0 g/100 g;
+Abschnitte 1 und 2 VLBE.
+Asche < 2 g/100 g;
+Gehalt an Rückständen gemäss den
+Anh. 2, 3 und 4 VPRH und gemäss
+Art. 22 VLBE;
+mikrobiologische Parameter gemäss
+Anh. 1 HyV.
 
 8
-
-Partiell demineralisiertes Molken- 31.12.2018
-pulver sprühgetrocknet (aus Kuhmilch)
-Rohproteingehalt 27,5–30,0 g/100 g
-Asche < 2 g/100 g
-Gehalt an Rückständen gemäss
-Anhang der Fremd- und Inhaltsstoffverordnung des EDI und mikrobiologische Parameter gemäss den
-Anh. 1 und 3 der Hygieneverordnung.
 
 Verwendung von schweizerischen Herkunftsangaben für Lebensmittel.
 V des WBF
@@ -699,21 +751,20 @@ und freies
 Sterol
 
 Margarinen mit choleste- Pflanzensterole und Pflanzensterol- 31.12.2018
-rinsenkenden Eigenschaf- Ester: min. 99 %,
+rinsenkenden Eigenschaf- Ester: min. 99 %;
 ten
 Tocopherolhaltiges Extrakt (E306):
-max. 0,1 %,
+max. 0,1 %;
 Ascorbylpalmitat (E304):
-max. 0,1 %
+max. 0,1 %.
 
 Weichweizen
 mit hohem
 Proteingehalt
 
-Mehle für Tiefkühlback- Protein min. 14 %
-waren und Spezialitäten, Feuchtkleber mind. 32 %
-inkl. der dabei anfallenden
-Zweitmehle (Koppelprodukte)
+Mehle für Tiefkühlback- Protein min. 14 %;
+waren und Spezialitäten, Feuchtkleber mind. 32 %.
+inkl. der dabei anfallenden Zweitmehle (Koppelprodukte)
 
 31.12.2018
 
