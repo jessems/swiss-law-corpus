@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "726.01"
 title: "LOI sur les marchés publics"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/118600/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/118622/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21509"
 format: "pdf"
 ---
 
-Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.07.2012 (en vigueur)
+Adopté le 24.06.1996, entrée en vigueur le 01.12.1997 - Etat au 01.07.2017 (en vigueur)
 
 LOI
 sur les marchés publics
@@ -117,30 +117,33 @@ la plus avantageuse;
 g. traitement confidentiel des informations.
 h. transparence de la procédure.
 Art. 7
-Types de procédure 1
+Types de procédure 1, 6
 1
 Sont applicables les procédures de mise en concurrence suivantes:
-a. la procédure ouverte: l'adjudicateur lance un appel d'offres public pour
-le marché prévu. Chaque soumissionnaire peut présenter une offre;
-b. la procédure sélective: l'adjudicateur lance un appel d'offres public pour
-le marché prévu. Chaque candidat peut présenter une demande de
-participation. L'adjudicateur détermine, en fonction de critères
-d'aptitude, les candidats qui peuvent présenter une offre. Il peut limiter
-le nombre de candidats invités à présenter une offre si cela n'est pas
-compatible avec un fonctionnement efficace du mécanisme
-d'adjudication des marchés. Une concurrence réelle doit cependant être
-garantie;
-bbis. La procédure sur invitation : l'adjudicateur invite des soumissionnaires
-à présenter une offre dans un délai donné, sans publication.
-L'adjudicateur doit demander au moins trois offres. Un soumissionnaire
-au moins doit être extérieur à la commune du lieu d'exécution;
-c. la procédure de gré à gré: l'adjudicateur adjuge le marché directement à
-un soumissionnaire, sans procéder à un appel d'offres.
+a.
+
+la procédure ouverte : l'adjudicateur lance un appel d'offres public pour le marché
+prévu. Chaque soumissionnaire peut présenter une offre ;
+b. la procédure sélective : l'adjudicateur lance un appel d'offres public pour le marché
+prévu. Chaque candidat peut présenter une demande de participation. L'adjudicateur
+détermine, en fonction de critères d'aptitude, les candidats qui peuvent présenter une
+offre. Il peut limiter le nombre de candidats invités à présenter une offre si cela n'est
+pas compatible avec un fonctionnement efficace du mécanisme d'adjudication des
+marchés. Une concurrence réelle doit cependant être garantie ;
+bbis. La procédure sur invitation : l'adjudicateur invite des soumissionnaires à présenter une
+offre dans un délai donné, sans publication. L'adjudicateur doit demander au moins
+trois offres. Un soumissionnaire au moins doit être extérieur à la commune du lieu
+d'exécution ;
+c. la procédure de gré à gré : l'adjudicateur adjuge le marché directement à un
+soumissionnaire, sans procéder à un appel d'offres. Il peut demander des offres à des
+fins de comparaison et procéder à des négociations.
 2
+
 …
-3
 Pour les concours d'études ou les concours portant sur les études et la réalisation, le règlement peut se référer à des règles
 établies par des organisations professionnelles concernées.
+3
+
 Art. 7a
 Choix de la procédure 1
 1
@@ -188,7 +191,7 @@ TITRE III
 
 PROTECTION JURIDIQUE
 Art. 10
-Droit et délai de recours 1
+Droit et délai de recours 1, 3, 5
 1
 Les décisions suivantes peuvent faire l'objet d'un recours dans les dix jours dès leur notification ou leur publication :
 a. l'appel d'offres ;
@@ -202,25 +205,43 @@ g. le refus ou la radiation de l'inscription sur une liste permanente de soumiss
 Les féries judiciaires ne s'appliquent pas.
 3
 La loi sur la procédure administrative Aest applicable pour le surplus.
-Art. 11 1
+Art. 11 1, 5
 
 …
 
 Art. 12
-Effet suspensif 1
+Effet suspensif 1, 7
 1
 Le recours n'a pas d'effet suspensif.
 2
 Toutefois, l'autorité de recours peut, d'office ou sur demande, accorder l'effet suspensif à un recours pour autant que
 celui-ci paraisse suffisamment fondé et qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
+2bis
+La décision accordant l'effet suspensif devient caduque si l'autorité de recours n'a pas statué dans un délai de trois mois
+dès la clôture de l'instruction.
+2ter
+Si le marché porte sur un objet présentant un intérêt public majeur pour le canton ou résultant d'une obligation
+constitutionnelle ou légale, l'autorité de recours réexamine d'office la décision accordant l'effet suspensif à la clôture de
+l'instruction. Dans ce cadre, elle tient compte en particulier de l'intérêt public à la réalisation rapide de l'équipement
+concerné.
 3
-Si l'effet suspensif est octroyé sur demande du recourant et qu'il est de nature à causer un préjudice important, le recourant
-peut être astreint à fournir, dans un délai convenable, des sûretés pour les frais de procédure et une éventuelle indemnité de
-dépens. A défaut de versement dans le délai fixé par le juge, la décision accordant l'effet suspensif devient caduque.
+Si l'effet suspensif est octroyé sur demande du recourant et s'il est de nature à causer un préjudice important, le recourant
+peut être astreint à fournir, dans un délai convenable, des sûretés pour les frais de procédure, une éventuelle indemnité de
+dépens, ainsi que pour la réparation du préjudice. A défaut de versement dans le délai fixé par le juge, la décision accordant
+l'effet suspensif devient caduque.
+3bis
+Lorsqu'il ordonne la fourniture de sûretés en garantie du préjudice, le Tribunal cantonal fixe un délai aux parties
+intimées pour ouvrir une action devant la juridiction civile. Si celle-ci n'est pas ouverte à l'échéance du délai, les sûretés
+sont libérées.
 4
-Le recourant est tenu de réparer le préjudice causé par l'effet suspensif s'il a agi par dol ou par négligence grave.
+Le recourant est tenu de réparer le préjudice causé par l'effet suspensif s'il a agi de manière téméraire ou par légèreté.
+Art. 12a
+Délai pour statuer7
+1
+L'autorité de recours statue dans les six mois dès le dépôt du recours lorsque le marché porte sur un objet présentant un
+intérêt public majeur pour l'adjudicateur.
 Art. 13
-Décision sur recours
+Décision sur recours8
 1
 Si le contrat n'est pas encore conclu, l'autorité de recours peut, soit statuer au fond, soit renvoyer la cause au pouvoir
 adjudicateur dont elle annule la décision, au besoin avec des instructions impératives.
@@ -228,10 +249,18 @@ adjudicateur dont elle annule la décision, au besoin avec des instructions imp�
 Si le contrat est déjà conclu et que le recours soit jugé bien fondé, l'autorité de recours constate le caractère illicite de la
 décision.
 
+726.01
+
+L. marchés publics
+
+3
+
+Lorsque le recours est dirigé contre l'adjudication, celle-ci n'est annulée que si les irrégularités constatées ont une
+incidence sur le résultat de la procédure.
+
 TITRE IV
 
 SURVEILLANCE
-
 Art. 14
 Autorité cantonale et intercantonale de surveillance 1
 1
@@ -239,18 +268,12 @@ Les autorités déléguées dans l'accord intercantonal Aassurent la surveillanc
 2
 Le Département des infrastructures est l'autorité cantonale de surveillance pour l'application de la présente loi.
 Art. 14a
-Sanctions 1
+Sanctions 1, 4
 1
 Les violations, intentionnelles ou par négligence, des règles régissant les marchés publics par un soumissionnaire pendant
 la procédure d'adjudication ou l'exécution du contrat peuvent selon leur gravité être sanctionnées par l'adjudicateur par
 l'avertissement ou la révocation de l'adjudication.
-
-726.01
-
-L. marchés publics
-
 2
-
 Le Département des infrastructures, sur dénonciation, peut prononcer une amende allant jusqu'à 10% du prix final de
 l'offre et/ou l'exclusion de tout nouveau marché pour une durée maximale de cinq ans et l'exclusion de la liste permanente
 des soumissionnaires qualifiés. Il est également l'autorité compétente pour prononcer l'exclusion des futurs marchés publics
@@ -278,7 +301,7 @@ de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entré
 Entrée en vigueur : 01.12.1997
 
 en vigueur
-Etat au 01.07.2012
+Etat au 01.07.2017
 
 Tableau des modifications ( LMP-VD )
 
@@ -557,26 +580,19 @@ Modification
 Alinéa(s)
 2
 
-Actes liés
-
-historique
-
 726.01-05
 
 modif. en
 bloc le 28.10.2008
-
-(RA/FAO 11.11.2008)
 
 EMPL :
 Législature 2007-2012,
 TOME 6 Conseil d'Etat 368
 
 1er débat :
-TOME 6 Grand Conseil 356
-
 2ème débat :
-TOME 6 Grand Conseil 499
+TOME 6 Grand Conseil 356, TOME 6 Grand Conseil 499
+414
 
 Art.
 10
@@ -586,14 +602,32 @@ Alinéa(s)
 
 En vigueur le
 
+10
+
+3
+
+11
+
+726.01-06
+
+modif. en
+bloc le 28.03.2017
+
+(RA/FAO 11.11.2008)
+
+Actes liés
+
+historique
+
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+Actes liés
+
 Etat
 Modification
 
 historique
-
-10
-
-3
 
 Introduction
 
@@ -603,12 +637,83 @@ Abrogation
 
 historique
 
-11
+(RA/FAO 11.04.2017)
 
-ev le 01.01.2009
+ev le 01.07.2017
 
-(RA/FAO 30.12.2008)
+(RA/FAO 04.07.2017)
 Actes liés
+
+Art.
+7
+
+Alinéa(s)
+1c
+
+726.01-07
+
+En vigueur le
+
+modif. en
+bloc le 05.12.2017
+
+Etat
+Modification
+
+(RA/FAO 19.12.2017)
+
+historique
+
+ev le 01.04.2018
+
+(RA/FAO 13.03.2018)
+Actes liés
+
+Art.
+12
+
+Alinéa(s)
+3, 4
+
+12
+
+2bis,2ter,3bis
+
+726.01-08
+
+En vigueur le
+
+modif. en
+bloc le 05.12.2017
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+(RA/FAO 19.12.2017)
+
+ev le 01.04.2018
+
+(RA/FAO 13.03.2018)
+Actes liés
+
+Art.
+13
+
+Alinéa(s)
+3
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
 
 726.01
 
