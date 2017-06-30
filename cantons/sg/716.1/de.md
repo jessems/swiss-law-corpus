@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "716.1"
 title: "Verordnung zum eidgenössischen Rohrleitungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/716.1/versions/231/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/716.1/versions/2243/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14547"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum eidgenössischen Rohrleitungsgesetz
 
-vom 21.09.1993 (Stand 30.10.2007)
+vom 21.09.1993 (Stand 01.07.2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -27,7 +27,7 @@ als Verordnung:[^3]
 
 ###### Art. 1\* Zuständigkeit a) Bewilligung
 
-<sup>1</sup> Das Amt für Umwelt und Energie bewilligt Bau und Betrieb von Rohrleitungsanlagen.
+<sup>1</sup> Das Amt für Umwelt bewilligt Bau und Betrieb von Rohrleitungsanlagen.\*
 
 <sup>2</sup> Es erteilt einem Betreiber eines Gasverteilnetzes mit einem Betriebsdruck von höchstens 1 bar eine generelle Bewilligung für Bau und Betrieb, wenn dieser es beantragt und nachweist, dass er Gewähr für ordnungsgemässen Bau und Betrieb bietet.
 
@@ -51,6 +51,7 @@ nGS 28-79
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28-79 | 21.09.1993 | 01.10.1993 |
 | Art. 1 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 1, Abs. 1 | geändert | 2017-043 | 16.05.2017 | 01.07.2017 |
 | Art. 3 | aufgehoben | 34–13 | 24.11.1998 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -60,6 +61,7 @@ nGS 28-79
 | 21.09.1993 | 01.10.1993 | Erlass | Grunderlass | 28-79 |
 | 24.11.1998 | *keine Angabe* | Art. 3 | aufgehoben | 34–13 |
 | 30.10.2007 | *keine Angabe* | Art. 1 | geändert | 42–101 |
+| 16.05.2017 | 01.07.2017 | Art. 1, Abs. 1 | geändert | 2017-043 |
 
 [^1]: sGS 672.53.
 [^2]: SR 746.1.
