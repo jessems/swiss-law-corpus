@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.01.3"
 title: "RÈGLEMENT précisant les conditions à remplir par les établissements sanitaires privés pour être reconnus d'intérêt public au sens de la loi du 5 décembre 1978 sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/135581/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/135583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24228"
 format: "pdf"
 ---
 
-Adopté le 08.10.2008, entrée en vigueur le 01.01.2010 - Etat au 01.01.2016 (en vigueur)
+Adopté le 08.10.2008, entrée en vigueur le 01.01.2010 - Etat au 01.07.2017 (en vigueur)
 
 RÈGLEMENT
 810.01.3
@@ -52,10 +52,14 @@ Au sens du présent règlement, on entend par "directeur" ou "directeur généra
 l'établissement conformément à ses statuts et titulaire d'une autorisation de diriger conformément à la loi sur la santé
 publique A.
 Art. 4
-Barème applicable aux EMS3, 4
+Barème applicable aux EMS (art. 4b de la loi) 3
 1
 Le barème de rémunération des directeurs d'EMS est établi sur la base de la taille de l'établissement (nombre de lits) et
 figure en annexe I, qui fait partie intégrante du présent arrêté.
+1bis
+Lorsqu'un directeur exploite plusieurs EMS, la catégorie d'EMS déterminante pour sa rémunération est fixée en
+totalisant le nombre de lits bénéficiant d'une autorisation d'exploiter, émise par le service en charge de la santé publique, de
+tous ces EMS.
 2
 Lorsque le directeur ou la directrice est responsable d'un EMS qui exploite une unité d'accueil temporaire (UAT) au sens
 de la loi d'aide aux personnes recourant à l'action médico-sociale, le nombre de lits servant à déterminer la catégorie de
@@ -65,7 +69,7 @@ Sur demande motivée d'un établissement, le département peut tenir compte d'au
 mission générale de l'EMS, pour sa catégorie. Dans ce cadre, l'augmentation du nombre de lits équivalent ne peut pas être
 supérieure à 10 unités.
 Art. 5
-Barème applicable aux hôpitaux2
+Barème applicable aux hôpitaux 2
 1
 Le barème de rémunération des directeurs et directeurs généraux d'hôpitaux est établi sur la base des critères mentionnés
 en annexe II et figure en annexe III ; ces deux annexes font partie intégrante du présent arrêté.
@@ -78,16 +82,36 @@ Supplément temporaire pour tâche spéciale
 L'établissement peut octroyer au directeur ou au directeur général un supplément temporaire de rémunération aux
 conditions suivantes :
 a. le montant du supplément ne peut pas dépasser de plus de 10% le plafond du barème applicable à l'établissement
-concerné ;
-b. l'octroi est lié à l'exécution d'une tâche spéciale, telle que la mise en œuvre d'une restructuration ou la gestion de
-difficultés institutionnelles majeures ;
 
 810.01.3
 
 R. établissements sanitaires privés reconnus d'intérêt public
 
+concerné ;
+b. l'octroi est lié à l'exécution d'une tâche spéciale, telle que la mise en œuvre d'une restructuration ou la gestion de
+difficultés institutionnelles majeures ;
 c. le supplément est accordé pour une durée limitée en principe à 6 mois ;
 d. l'octroi est soumis à l'autorisation du département.
+Art. 6a
+Prestations hors barème de rémunération des directeurs d'EMS (art. 4b de la loi) 4
+1
+Ne sont pas inclus dans le barème de rémunération des directeurs d'EMS:
+a. les services de piquet donnant droit à des indemnités payées selon les conditions prévues dans la convention
+collective de travail du secteur sanitaire parapublic (CCT-San), qui sont accomplis par des directeurs
+d’EMS possédant un diplôme d’infirmier, pour autant qu’ils ne soient pas effectués simultanément par un autre
+collaborateur. Le décompte effectif des services de piquet réalisés par le directeur doit être produit ;
+b. les forfaits liés aux frais de représentation tels qu’admis par l’administration cantonale des impôts ;
+c. les primes ou gratifications d’ancienneté qui peuvent être versées tous les cinq ans, sur la base d’un règlement
+interne, applicable à tous les employés et validé par le conseil de fondation, le conseil d'administration ou l'autre
+organe en charge de la haute direction de l'établissement (ci-après : le Conseil). Le montant maximal en fin de
+carrière ne peut excéder un mois de salaire. Les primes et gratifications régulières font partie du barème de la
+rémunération ;
+d. les indemnités de séances versées aux directeurs d'EMS, selon les règles de bonne pratique en usage dans le
+domaine, notamment les règles de bonne gouvernance édictées par les associations faîtières d'EMS, au titre de la
+participation au Comité d'une association professionnelle d'EMS reconnue.
+2
+Sur demande motivée et circonstanciée, le département peut accorder des dérogations pour une durée maximale d’une
+année.
 Art. 7
 Indexation
 1
@@ -144,7 +168,13 @@ Distribution du bénéfice (art. 4d de la loi)
 1
 La distribution du bénéfice réalisé par les EMS exploités sous la forme d'une raison individuelle, d'une société de
 personnes physiques ou d'une société de capitaux est limitée conformément aux alinéas ci-après.
+
+Etablissements sanitaires en général
+
+810.01.3
+
 2
+
 Au sens du présent règlement, il faut entendre par bénéfice réalisé les résultats nets d'exploitation et d'investissement
 après salaire de l'exploitant et impôts mais avant répartition légale obligatoire, ceci en conformité avec les directives
 comptables fixées par le département.
@@ -163,19 +193,50 @@ années.
 L'établissement doit veiller à ce que la réserve spéciale soit mobilisable afin de couvrir des pertes d'exploitation ou
 permettre le financement de mesures d'exploitation d'ordre général ainsi que celui de l'investissement, ceci conformément à
 la mission de l'établissement.
+Art. 11a
+Conflits d'intérêts en cas de sous-traitance ou d'octroi de mandats commerciaux (art. 4 g de loi) 4
+1
+Il incombe à chaque membre du Conseil et de la direction de l'EMS d'annoncer ses mandats externes, d'identifier les
+conflits d'intérêts réels ou potentiels préjudiciables auxquels il est confronté et d'en informer sans tarder l'ensemble des
+membres du Conseil.
+2
+Est considérée comme préjudiciable toute activité des membres du Conseil, de la direction et des cadres de fonction
+directoriale qui peut occasionner des conflits d’intérêts, tels qu’en particulier :
+a. des activités et relations personnelles des membres du Conseil et de la direction influant sur leur indépendance et
+leurs tâches ;
+b. des intérêts personnels, familiaux et économiques, pouvant faire courir un risque financier à l’EMS ou portant
+atteinte à sa réputation ;
+c. des relations commerciales et des mandats conclus avec une entreprise appartenant à un ou des membres du Conseil
+ou de la direction ou à leurs proches, à des conditions plus favorables que celles qui s’appliquent à des tiers
+indépendants.
+3
+Les mandats ou relations commerciales pouvant occasionner un conflit d’intérêts ne peuvent être attribués que par le
+Conseil ; celui-ci en informe le département.
+4
+Le montant annuel des mandats commerciaux attribués aux sociétés appartenant aux membres de la direction ou à leurs
+proches ne doit pas excéder celui admis pour le supplément temporaire prévu à l’article 6, alinéa 1, lettre a. Sur demande
+préalable, le département peut accorder une dérogation.
+5
+En cas de conflit d’intérêts, le Conseil récuse la personne concernée et prend les mesures nécessaires afin d'y mettre un
+terme.
+6
+Le Conseil établit le registre des intérêts, mandats et des activités accessoires de la direction et de ses propres membres. Il
+le tient à jour et le fournit sur demande au département.
+Art. 11b
+Contrat de sous-traitance de la direction d'EMS (art. 4g de la loi) 4
+1
+En cas de sous-traitance de la direction d’un EMS, le Conseil établit un contrat de sous-traitance qui définit en particulier :
+a. le taux d’activité du directeur ;
+b. le montant de la rémunération annuelle brute, selon le barême applicable ;
+c. le montant des charges sociales conformément au taux alloué dans le tarifs socio-hôtelier.
 Art. 12
 Standard des prestations socio-hôtelières (art. 4 al. 1bis lettre a) de la loi)
 1
 Les prestations socio-hôtelières fournies par les EMS doivent répondre aux besoins physiques, psychiques et sociaux du
 résident. Elles sont comprises dans le standard officiel défini conformément à la législation sur l'aide aux personnes
 recourant à l'action médico-sociale A.
-
-Etablissements sanitaires en général
-
-810.01.3
-
 Art. 13
-Prestations supplémentaires (art. 4 al. 1bis lettre c) de la loi)3, 4
+Prestations supplémentaires (art. 4 al. 1bis lettre c) de la loi) 3, 4
 1
 Les EMS peuvent fournir deux types de prestations supplémentaires à usage personnel non comprises dans le standard
 officiel :
@@ -187,15 +248,20 @@ b. les "prestations supplémentaires à choix" (PSAC), de nature immobilière ou
 constituées de l'ensemble des prestations ou articles qui ne sont pas strictement nécessaires. Elles sont
 explicitement choisies par la personne, ou son répondant, afin d'augmenter son confort et lui sont facturées en
 sus des frais journaliers. Les PSAC ne sont pas prises en charge par les régimes sociaux.
+
+810.01.3
+
+R. établissements sanitaires privés reconnus d'intérêt public
+
 2
+
 Chaque EMS est tenu d'établir la liste des POS et des PSAC et des prix qu'il entend facturer à ses résidents. Ce document
 est joint en annexe au contrat d'hébergement. Il est remis au département pour information.
 3
 La liste et les prix maximaux des POS et des PSAC que peuvent facturer les EMS sont définis dans l'annexe IV, qui fait
 partie intégrante du présent règlement.
 4
-Chaque EMS est tenu d'établir la liste ainsi que les prix des POS et des PSAC qu'il entend facturer à ses résidents. Cette
-liste des prestations et des prix est remise au département pour information et annexée au contrat d'hébergement.
+…
 
 Chapitre IV
 
@@ -253,18 +319,14 @@ concernant, les établissements l'adaptent d'ici au 1er juillet 2010 afin qu'ell
 Les établissements peuvent solliciter une exception à une telle adaptation au 1er juillet 2010 en faisant valoir l'expérience
 ou l'ancienneté du directeur ou du directeur général ; le département statue.
 Art. 17
-1
 
 b) distribution du bénéfice 1
+
+1
 
 Les règles sur la distribution du bénéfice réalisé mentionnées à l'article 11 sont applicables dès l'exercice 2010. Toute
 convention ou tout contrat de société contraire aux dispositions prévues par cet article doit être mis en conformité par les
 établissements au plus tard le 1er juillet 2010.
-
-810.01.3
-
-R. établissements sanitaires privés reconnus d'intérêt public
-
 Art. 18
 Entrée en vigueur 1
 1
@@ -651,7 +713,7 @@ comme PSAC immobilière
 3
 
 en vigueur
-Etat au 01.01.2016
+Etat au 01.07.2017
 
 Tableau des modifications ( RCLPFES )
 
@@ -793,12 +855,15 @@ En vigueur le
 
 Inconnue
 
+modif. en
+bloc le 26.04.2017
+
 Etat
 Modification
 
 Caduc
 
-en suspens le 26.04.2017 (RA/FAO 16.05.2017)
+(RA/FAO 16.05.2017)
 
 Les conditions tarifaires
 historique
@@ -818,18 +883,13 @@ ev le 01.07.2017
 (RA/FAO 16.05.2017)
 Actes liés
 
-Cette modification a fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 juin 2017 (FAO 16.06.2017).
+Ce règlement fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 juin 2017 (FAO 16.06.2017), qui a été rejetée en date
+du 31 janvier 2018 (FAO 02.02.2018).
 Art.
 4
 
 Alinéa(s)
 t
-
-4
-
-1bis
-
-6a
 
 En vigueur le
 
@@ -838,9 +898,13 @@ Modification
 
 historique
 
+4
+
 Introduction
 
 historique
+
+6a
 
 Introduction
 
@@ -863,6 +927,8 @@ Abrogation
 historique
 
 13
+
+1bis
 
 4
 
