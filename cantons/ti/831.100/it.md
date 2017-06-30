@@ -3,16 +3,17 @@ jurisdiction: "TI"
 number: "831.100"
 title: "Legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/122876/it"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/122882/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22129"
 format: "pdf"
 ---
 
-9.2.1.1
+831.100
+
 Legge
-cantonale di applicazione della legge federale sulla protezione
-dell’ambiente (LALPAmb)
+cantonale di applicazione della legge federale sulla protezione dell’ambiente
+(LALPAmb)
 (del 24 marzo 2004)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -68,7 +69,9 @@ b) Delega consensuale
 Art. 5
 loro consenso, compiti di esecuzione, controllo e sorveglianza.
 2Esso può condizionare queste deleghe a requisiti minimi di formazione.
+1
 
+831.100
 3Le deleghe ai privati sono affidate a persone fisiche o giuridiche che garantiscono indipendenza e
 
 qualità sulla base di contratti di prestazione limitati nel tempo e sottoposti di regola a pubblico
@@ -98,9 +101,8 @@ Capitolo III
 Pianificazione cantonale in materia di protezione dell’ambiente
 Rapporto cantonale sulla protezione
 dell’ambiente
-1
 1Il Consiglio di Stato, sentiti i Comuni, gli altri enti pubblici e le organizzazioni
-Art. 7
+Art. 71
 interessate, esegue gli studi di base, elabora ed aggiorna il Rapporto cantonale sulla protezione
 dell’ambiente.
 2Il Rapporto sulla protezione dell’ambiente è sottoposto al Gran Consiglio unitamente alle Linee
@@ -125,12 +127,15 @@ della protezione dell’ambiente, lo stato del carico inquinante e le misure att
 2Fornisce inoltre agli enti pubblici e ai privati la consulenza sui provvedimenti e sulle tecniche che
 consentono di prevenire, diminuire o eliminare gli effetti dannosi o molesti sull’ambiente.
 3Esso collabora a tal fine con i Comuni, gli altri enti pubblici e le organizzazioni interessate.
-b) Formazione e aggiornamento professionale
 
 1
 
+2
+
 Art. modificato dalla L 7.11.2006; in vigore dal 1.1.2007 - BU 2006, 574.
 
+831.100
+b) Formazione e aggiornamento professionale
 1Il Consiglio di Stato promuove la formazione e l’aggiornamento professionale nel
 Art. 9
 campo della protezione dell’ambiente, in particolare dei funzionari e degli impiegati degli enti
@@ -138,7 +143,6 @@ pubblici attivi nel settore.
 2Esso veglia a che nei programmi di insegnamento scolastico l’educazione ambientale venga
 adeguatamente considerata e promuove l’inserimento di materie legate alla protezione
 dell’ambiente nei programmi degli altri istituti di formazione superiore nel Cantone.
-
 Ricerca scientifica
 1Il Cantone, in particolare in collaborazione con gli istituti tecnici e scientifici nel
 Art. 10
@@ -180,9 +184,7 @@ apprezzabile la situazione per quanto riguarda gli effetti considerati.
 nuovi che per il risanamento di impianti esistenti, pubblici e privati, fino ad un massimo del 20%
 dei costi d’investimento di tali provvedimenti.
 3Valgono per il resto le disposizioni di cui all’art. 23.
-2
-
-Art. 13a 1Il Cantone, in base agli obiettivi fissati nel Rapporto sulla protezione dell’ambiente,
+Art. 13a2 1Il Cantone, in base agli obiettivi fissati nel Rapporto sulla protezione dell’ambiente,
 promuove entro il 31 marzo 2018 il risanamento fonico delle strade cantonali e comunali.
 2I provvedimenti di prevenzione e di risanamento degli impianti stradali di proprietà del Cantone
 (strade cantonali) sono finanziati mediante un credito quadro quadriennale stanziato dal Gran
@@ -191,11 +193,13 @@ Consiglio con decreto legislativo sottoposto a referendum facoltativo.
 concessione dei singoli contributi o sussidi e per stabilire eventuali ordini di priorità.
 Capitolo V
 Smaltimento dei rifiuti
-Autorità competenti:
 2
 
 Art. introdotto dalla L 28.6.2012; in vigore dal 1.1.2013 - BU 2012, 417.
+3
 
+831.100
+Autorità competenti:
 I. Gran Consiglio
 1Il Gran Consiglio esercita i compiti riservatigli dalla Costituzione, segnatamente
 Art. 14
@@ -228,8 +232,7 @@ dell’importo del sussidio tiene conto della disponibilità finanziaria del Com
 f) può stabilire tasse per determinati tipi di rifiuti, in modo tale che queste consentano di
 finanziare pure la pianificazione e lo studio dei necessari interventi;
 g) sorveglia l’esecuzione dei compiti affidati agli altri enti pubblici e ai privati.
-3
-h) verifica periodicamente e può adeguare d’ufficio le tariffe applicate nelle discariche per
+h)3 verifica periodicamente e può adeguare d’ufficio le tariffe applicate nelle discariche per
 materiali inerti tenendo conto segnatamente dei seguenti criteri:
 - i principi di causalità, dell’equivalenza, della copertura dei costi e della trasparenza;
 - le prestazioni specifiche dell’esercente;
@@ -248,6 +251,20 @@ i rifiuti urbani non riciclabili e di quelli ad essi assimilabili, raccolti sull
 3Un analogo obbligo di consegna può essere imposto dal Consiglio di Stato anche ai privati o
 riguardare i rifiuti artigianali e industriali comparabili per genere ai rifiuti urbani e gli altri rifiuti il cui
 smaltimento è affidato all’ACR.
+4Per la raccolta dei rifiuti solidi urbani combustibili non riciclabili, i Comuni provvedono all’acquisto
+e alla distribuzione dei sacchi.4
+5Il compito specificato al paragrafo precedente può essere assunto in modo centralizzato dal
+Cantone tramite l’ACR.5
+
+Integrazione del DL sul controllo delle tariffe di smaltimento nelle discariche d’inerti del 19 aprile 2004
+(BU 2004, 258).
+4 Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+5 Cpv. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+3
+
+4
+
+831.100
 IV. Comuni:
 1. Compiti
 1I Comuni provvedono in particolare a:
@@ -257,19 +274,72 @@ b) organizzare la raccolta separata dei rifiuti urbani riciclabili e degli altri
 Consiglio di Stato prescrive questo tipo di raccolta ai fini di un più idoneo smaltimento e
 disporre del loro smaltimento;
 c) svolgere gli ulteriori compiti affidati loro dal Consiglio di Stato.
-3
-
-Integrazione del DL sul controllo delle tariffe di smaltimento nelle discariche d’inerti del 19 aprile 2004
-(BU 2004, 258).
-
 2I Comuni possono organizzare il servizio di raccolta in collaborazione con altri Comuni o affidarne
-
 l’esecuzione a terzi, anche privati.
 3Essi disciplinano i compiti di loro competenza mediante apposito regolamento.
 2. Finanziamento
-Art. 18
-I Comuni finanziano i costi sostenuti nel settore dei rifiuti mediante tasse conformi al
-principio di causalità.
+a) Principio6
+Art. 187 1Le spese ed i ricavi generati dalla gestione dei rifiuti urbani sono registrati in un centro
+costo appositamente dedicato della contabilità comunale.
+2I comuni coprono le spese di tale gestione mediante il prelievo di:
+a) tasse per i costi di raccolta dei rifiuti solidi urbani (RSU), e di raccolta e smaltimento dei
+rifiuti riciclabili o ingombranti e per gli altri costi fissi, determinate in funzione del detentore
+(tasse base);
+b) tasse per i costi di smaltimento dei rifiuti solidi urbani (RSU) combustibili non riciclabili,
+determinate in funzione del quantitativo dei rifiuti prodotti e prelevate mediante la vendita dei
+sacchi della spazzatura (tasse sul quantitativo);
+c) altre tasse causali definite conformemente all’art. 18c.
+3L’ammontare delle tasse incassate deve di principio corrispondere a quello delle spese
+sostenute. Nei casi in cui a consuntivo risultassero delle eccedenze o dei disavanzi, entro un anno
+dalla relativa approvazione l’importo delle tasse base dev’essere conseguentemente ridotto o
+aumentato.
+b) Tassa base
+Art. 18a8 1La tassa base serve a finanziare i costi fissi di gestione e segnatamente:
+a) quelli amministrativi e del personale;
+b) di informazione e sensibilizzazione;
+c) di raccolta dei rifiuti solidi urbani (RSU) e delle raccolte separate;
+d) di investimento;
+e) gli altri costi per i quali non è determinabile un nesso causale con i quantitativi di rifiuti
+prodotti.
+2Le persone fisiche e giuridiche residenti o aventi sede nel Comune sono assoggettate alla tassa
+indipendentemente dalla frequenza o dall’intensità con le quali esse fruiscono dei servizi comunali.
+3Il Municipio stabilisce mediante ordinanza l’ammontare della tassa base distinguendo almeno le
+seguenti categorie di detentori:
+a) economie domestiche;
+b) persone giuridiche.
+4Per le persone giuridiche l’ammontare della tassa è determinato in funzione dell’attività svolta e/o
+delle categorie di rifiuti prodotte.
+5Il Municipio può stabilire mediante ordinanza delle facilitazioni di carattere sociale, come ad
+esempio il diritto per alcune categorie di utenti di ottenere l’esenzione o la riduzione della tassa
+base.
+6Le basi di calcolo sono a disposizione del pubblico.
+c) Tassa sul quantitativo
+Art. 18b9 1La tassa sul quantitativo è destinata a finanziare i costi di smaltimento dei rifiuti solidi
+urbani (RSU) combustibili non riciclabili raccolti in sacchi della spazzatura.
+2Il suo ammontare è determinato in base al peso o al volume e tiene conto della tassa di
+smaltimento applicata dall’ACR ai Comuni (art. 24 cpv. 2 della legge concernente l’istituzione
+dell’azienda cantonale dei rifiuti LACR del 24 marzo 2004).
+Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+8 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+9 Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+6
+7
+
+5
+
+831.100
+3I relativi importi minimo e massimo sono pubblicati sul Foglio ufficiale a cura del Consiglio di
+
+Stato entro la fine di ottobre di ogni anno.
+4Il Municipio può stabilire mediante ordinanza delle facilitazioni di carattere sociale, come ad
+esempio il diritto per alcune categorie di utenti di ottenere periodicamente la fornitura gratuita di un
+adeguato numero di sacchi.
+d) Altre tasse causali
+Art. 18c10 1Il Municipio può prelevare delle tasse causali specifiche per il finanziamento di altri
+costi come ad esempio quelli relativi allo smaltimento degli scarti vegetali o dei rifiuti ingombranti.
+2Esso può inoltre fissare tasse speciali per i grandi produttori di rifiuti.
+3L’ammontare di queste tasse è determinato conformemente al principio di causalità.
 Sussidi per investimenti:
 a) Impianti di smaltimento pubblici
 1Per gli impianti pubblici per lo smaltimento dei rifiuti sussidiati dalla Confederazione è
@@ -307,29 +377,29 @@ d) Spese di esercizio
 Art. 22
 Per le spese di esercizio degli impianti, pubblici o privati, non è concesso alcun
 sussidio.
-4
-
-e) Diritto applicabile
-1…5
+e) Diritto applicabile11
+1…12
 Art. 23
 2Ai sussidi concessi con la partecipazione della Confederazione è applicabile la legge federale
 sugli aiuti finanziari e le indennità del 5 ottobre 1990; a quelli concessi senza, la legge sui sussidi
 cantonali del 22 giugno 1994.
 Capitolo VI
 Disposizioni esecutive e procedurali
+Art. introdotto dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
+12 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
+10
+11
+
+6
+
+831.100
 Tasse
 1Per l’esame di domande, la concessione di autorizzazioni e permessi, l’esecuzione di
 Art. 24
 controlli e di altre prestazioni specifiche connesse con l’applicazione della legislazione federale e
 delle relative disposizioni cantonali le autorità competenti percepiscono delle tasse.
-4
-5
-
-Nota marginale modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
-Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
-
 2Le spese per l’esecuzione di perizie, misurazioni, pubblicazioni e altre prestazioni di questo
-
 genere sono poste a carico di chi le ha rese necessarie.
 3Il regolamento stabilisce i criteri e le condizioni per il prelievo delle tasse, ritenuto un massimo di
 fr. 20'000.-- per singola tassa.
@@ -341,8 +411,7 @@ nell’ambito della quale la decisione viene emanata.
 a sua volta la procedura applicabile, contro le decisioni di autorità amministrative cantonali è dato
 ricorso al Consiglio di Stato.
 Le decisioni del Consiglio di Stato sono impugnabili al Tribunale cantonale amministrativo.
-6
-È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
+È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.13
 3Nella misura in cui le decisioni concernenti un medesimo oggetto vengono deferite a più autorità
 ricorsuali, queste provvedono a coordinare anche formalmente le loro decisioni.
 Esecuzione coattiva e sostitutiva
@@ -369,29 +438,39 @@ Procedura penale
 Art. 27
 giudiziaria.
 2Le contravvenzioni punite dalla legge federale (art. 61 LPAmb) sono perseguite dal Dipartimento,
-7
-giusta la legge del 20 aprile 2010 di procedura per le contravvenzioni.
+giusta la legge del 20 aprile 2010 di procedura per le contravvenzioni.14
 Capitolo VII
 Disposizioni transitorie e finali
-Regolamenti comunali
-Art. 28
-I Comuni provvedono ad adattare i regolamenti comunali alla presente legge ed in
-particolare all’art. 18 entro il termine fissato dal Consiglio di Stato.
-Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione
-Art. 29
-8
-della Confederazione, la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino
-ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data d’entrata in vigore. 9
-
-Pubblicata nel BU 2005, 333.
-6
+Norme transitorie15
+Art. 2816 1I Comuni provvedono ad adattare i regolamenti comunali alla presente legge entro il
+termine fissato dal Consiglio di Stato.
+2Fintanto che le spese derivanti dalla gestione dei rifiuti urbani non sono contabilizzate
+conformemente all’art. 18 cpv. 1, la copertura mediante i proventi delle tasse può scendere al
+disotto del 100% sino ad un minimo del 70%.
 
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 482.
 Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261.
-8
-Approvazione federale: 8 giugno 2004 - BU 2005, 341.
-9
-Entrata in vigore: 1.1.2006 - BU 2005, 341.
+15 Nota marginale modificata dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+16 Art. modificato dalla L 8.11.2016; in vigore dal 1.7.2017 - BU 2017, 159.
+13
+14
+
 7
+
+831.100
+Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione
+Art. 29
+della Confederazione,17 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino
+ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa la data d’entrata in vigore.18
+
+Pubblicata nel BU 2005, 333.
+
+17
+18
+
+8
+
+Approvazione federale: 8 giugno 2004 - BU 2005, 341.
+Entrata in vigore: 1.1.2006 - BU 2005, 341.
