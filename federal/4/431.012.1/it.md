@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20161201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20161201-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’esecuzione di rilevazioni statistiche federali
 431.012.1
 
 (Ordinanza sulle rilevazioni statistiche)1
-del 30 giugno 1993 (Stato 1° dicembre 2016)
+del 30 giugno 1993 (Stato 1° luglio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 6 capoverso 4, 10 capoverso 3quinquies,
@@ -724,8 +724,9 @@ dell’O del 18 ago. 2010 (RU 2010 3875), dai n. I delle O del 14 apr. 2010 (RU 
 1647), del 24 ago. 2011 (RU 2011 4035), del 12 ott. 2011 (RU 2011 4921), dal n. II
 dell’O del 23 mag. 2012 (RU 2012 3133), dai n. I delle O del 29 ago. 2012 (RU 2012
 4651), dal n. II dell’O del 18 dic. 2013 (RU 2013 5399), dai n. I delle O del 29 ott. 2014
-(RU 2014 3629), del 28 ott. 2015 (RU 2015 4311) e del 16 nov. 2016, in vigore dal 1°
-dic. 2016 (RU 2016 3957).
+(RU 2014 3629), del 28 ott. 2015 (RU 2015 4311), del 16 nov. 2016 (RU 2016 3957) e
+dal n. II 1 dell’all. 2 all’O del 9 giu. 2017 sul Registro federale degli edifici e delle
+abitazioni, in vigore dal 1° lug. 2017 (RU 2017 3459).
 
 11
 
@@ -2687,11 +2688,11 @@ Data della rilevazione:
 
 Periodicità:
 
-Trimestrale conformemente all’articolo 7
-capoverso 1 dell’ordinanza del 31 maggio
-2000 sul Registro federale degli edifici e
-delle abitazioni
-Annuale per i servizi di rilevazione selezionati
+Trimestrale conformemente all’articolo 10
+capoverso 1 dell’ordinanza del 9 giugno
+201737 sul Registro federale degli edifici e
+delle abitazioni; annuale per i servizi di
+rilevazione selezionati
 
 Partecipanti all’esecuzione:
 
@@ -2705,6 +2706,10 @@ Contiene anche informazioni secondo
 l’articolo 45 capoverso 2 dell’ordinanza del
 28 giugno 2000 sulla pianificazione del
 territorio, OPT (RS 700.1)
+
+37
+
+RS 431.841
 
 55
 
@@ -2745,9 +2750,9 @@ Data della rilevazione:
 
 Periodicità:
 
-Trimestrale conformemente all’articolo 7
-capoverso 1 dell’ordinanza del 31 maggio
-2000 sul Registro federale degli edifici e
+Trimestrale conformemente all’articolo 10
+capoverso 1 dell’ordinanza del 9 giugno
+201738 sul Registro federale degli edifici e
 delle abitazioni
 
 Partecipanti all’esecuzione:
@@ -2760,7 +2765,11 @@ Disposizioni speciali:
 
 –
 
+38
+
 56
+
+RS 431.841
 
 431.012.1
 
@@ -4041,13 +4050,13 @@ Partecipanti all’esecuzione:
 
 Cantoni, Comuni, Ufficio centrale di compensazione dell’AVS/AI, Ufficio federale
 delle assicurazioni sociali, SECO, Segreteria
-di Stato della migrazione37
+di Stato della migrazione39
 
 Disposizioni speciali:
 
 –
 
-37
+39
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’articolo 16
 capoverso 3 dell’ordinanza del 17 novembre 2004 sulle pubblicazioni ufficiali
@@ -8229,7 +8238,7 @@ Statistica
 Organo di rilevazione:
 
 Ufficio federale della sicurezza
-alimentare e di veterinaria38
+alimentare e di veterinaria40
 
 Oggetto della rilevazione:
 
@@ -8263,7 +8272,7 @@ Disposizioni speciali:
 
 –
 
-38
+40
 
 172
 

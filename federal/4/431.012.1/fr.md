@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2016-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20161201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20161201-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 concernant l’exécution des relevés statistiques fédéraux
 (Ordonnance sur les relevés statistiques)1
-du 30 juin 1993 (Etat le 1er décembre 2016)
+du 30 juin 1993 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, 6, al. 4, 10, al. 3quinquies, 14a, al. 1, 16, al. 2, et 25, al. 1, de la loi
@@ -787,7 +787,9 @@ le ch. II de l’O du 18 août 2010 (RO 2010 3875), le ch. I des O du 14 avr. 20
 (RO 2010 1647), du 24 août 2011 (RO 2011 4035), du 12 oct. 2011 (RO 2011 4921), le
 ch. II de l’O du 23 mai 2012 (RO 2012 3133), le ch. I de l’O du 29 août 2012
 (RO 2012 4651), le ch. II de l’O du 18 déc. 2013 (RO 2013 5399), le ch. I des O du
-29 oct. 2014 (RO 2014 3629), du 28 oct. 2015 (RO 2015 4311) et du 16 nov. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 3957).
+29 oct. 2014 (RO 2014 3629), du 28 oct. 2015 (RO 2015 4311), du 16 nov. 2016
+(RO 2016 3957) et le ch. II 1 de l’annexe 2 à l’O du 9 juin 2017 sur le Registre fédéral
+des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
 
 11
 
@@ -2764,11 +2766,11 @@ Date de l’enquête:
 
 Périodicité:
 
-trimestrielle en vertu de l’art. 7, al. 1, de
-l’ordonnance du 31 mai 2000 sur le
+trimestrielle en vertu de l’art. 10, al. 1, de
+l’ordonnance du 9 juin 2017 sur le
 Registre fédéral des bâtiments et des
-logements
-annuelle pour certains services d’enquête
+logements36; annuelle pour certains
+services d’enquête
 
 Milieux participant à l’enquête:
 
@@ -2784,6 +2786,10 @@ informations nécessaires conformément à
 l’art. 45, al. 2, de l’ordonnance du 28 juin
 2000 sur l’aménagement du territoire
 (OAT; RS 700.1).
+
+36
+
+RS 431.841
 
 51
 
@@ -2825,10 +2831,10 @@ Date de l’enquête:
 
 Périodicité:
 
-trimestrielle en vertu de l’art. 7, al. 1, de
-l’ordonnance du 31 mai 2000 sur le
+trimestrielle en vertu de l’art. 10, al. 1, de
+l’ordonnance du 9 juin 2017 sur le
 Registre fédéral des bâtiments et des
-logements
+logements37
 
 Milieux participant à l’enquête:
 
@@ -2841,7 +2847,11 @@ Dispositions particulières:
 
 –
 
+37
+
 52
+
+RS 431.841
 
 431.012.1
 
