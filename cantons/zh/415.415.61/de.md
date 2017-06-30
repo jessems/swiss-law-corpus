@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.61"
 title: "Rahmenverordnung für den zweisprachigen Joint Degree Masterstudiengang in Rechtswissenschaft der Fakultät der Rechts-, Kriminal- und Verwaltungswissenschaften der Universität Lausanne und der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2014-05-01"
-source: "https://zh.odat.ch/cc/415.415.61-085.html"
+version: "2017-07-01"
+source: "https://zh.odat.ch/cc/415.415.61-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23825"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -181,7 +181,7 @@ Der zweisprachige Joint Degree Masterstudiengang bietet den Studierenden die Mö
 
 ###### § 19 Aufbau des zweisprachigen Joint Degree Masterstudiengangs
 
-<sup>1</sup> Für den zweisprachigen Joint Degree Masterabschluss müssen insgesamt 90 ECTS Credits erworben werden, mindestens 30 ECTS Credits an der Zürcher Fakultät und 30 ECTS Credits an der Lausanner Fakultät sowie 30 ECTS Credits als Masterarbeit an einer der beiden oder an beiden Partnerfakultäten.
+<sup>1</sup> Für den zweisprachigen Joint Degree Masterabschluss müssen insgesamt 90 ECTS Credits erworben werden, mindestens 36 ECTS Credits an der Zürcher Fakultät und 36 ECTS Credits an der Lausanner Fakultät sowie 18 ECTS Credits als Masterarbeit an einer der beiden oder an beiden Partnerfakultäten.[^4]
 
 <sup>2</sup> Der zweisprachige Joint Degree Masterstudiengang umfasst eine Regelstudienzeit von drei Semestern im Vollzeitstudium. Bei einem Teilzeitstudium verlängert sich der Studiengang entsprechend.
 
@@ -234,7 +234,7 @@ Kandidatinnen und Kandidaten mit Behinderungen oder chronischen Krankheiten kön
 
 ###### § 27 Wiederholung von Leistungsnachweisen
 
-<sup>1</sup> An der Zürcher Fakultät sind Fehlversuche im Umfang von maximal 18 ECTS Credits gestattet.
+<sup>1</sup> An der Zürcher Fakultät sind Fehlversuche im Umfang von maximal 24 ECTS Credits gestattet.[^4]
 
 <sup>2</sup> Jeder nicht erfolgreich erbrachte Leistungsnachweis gilt als Fehlversuch. Diese Regel findet keine Anwendung auf Wahlpflichtmodule gemäss § 8 lit. b.
 
@@ -339,7 +339,7 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 
 <sup>3</sup> Die Leistungsbewertung wird auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
 
-<sup>4</sup> Entscheide des Fakultätsvorstands und der Beschluss der Fakultätsversammlung über die endgültige Abweisung unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen gemäss § 46 des Universitätsgesetzes[^4] und §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^5].
+<sup>4</sup> Entscheide des Fakultätsvorstands und der Beschluss der Fakultätsversammlung über die endgültige Abweisung unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen gemäss § 46 des Universitätsgesetzes[^5] und §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^6].
 
 # J. Schlussbestimmung
 
@@ -358,5 +358,6 @@ Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlus
 [^1]: OS 69, 142; Begründung siehe ABl 2014-02-07.
 [^2]: Inkrafttreten: 1. Mai 2014.
 [^3]: LS 415.31.
-[^4]: LS 415.11.
-[^5]: LS 175.2.
+[^4]: Fassung gemäss URB vom 10. April 2017 (OS 72, 381; ABl 2017-04-21). In Kraft seit 1. Juli 2017.
+[^5]: LS 415.11.
+[^6]: LS 175.2.
