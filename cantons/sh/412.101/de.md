@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.101"
 title: "Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/71509/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/71513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14148"
 format: "pdf"
 ---
@@ -31,7 +31,8 @@ a) sinngemäss Anwendung auf nicht dem Berufsbildungsgesetz Ausdehnung
 Geltungsunterstellte Bildungsgänge, die einer kantonalen Berufsbil- des
 bereiches
 dungsinstitution angeschlossen sind;
-b) Anwendung auf private Anbieter, mit welchen eine Leistungsvereinbarung abgeschlossen wurde, soweit die jeweiligen Bestimmungen in Zusammenhang mit der Erfüllung der übertragenen Aufgaben stehen.
+b) Anwendung auf private Anbieter, mit welchen eine Leistungsvereinbarung abgeschlossen wurde, soweit die jeweiligen
+Bestimmungen in Zusammenhang mit der Erfüllung der übertragenen Aufgaben stehen.
 
 II.
 
@@ -78,8 +79,7 @@ formal erworbener Bildung;
 f) Übertragung der Organisation und der Durchführung von Qualifikationsverfahren an Organisationen der Arbeitswelt oder an
 eine Berufsbildungsinstitution;
 g) Kenntnisnahme der Berichte der Abteilung Berufsbildung, der
-2)
-Abteilung Berufs-, Studien- und Laufbahnberatung , der kantonalen Berufsfach- und weiterführenden Schulen, der Prüfungskommissionen sowie der privaten Bildungsinstitutionen,
+Abteilung Berufs-, Studien- und Laufbahnberatung 2), der kantonalen Berufsfach- und weiterführenden Schulen, der Prüfungskommissionen sowie der privaten Bildungsinstitutionen,
 mit welchen eine Leistungsvereinbarung abgeschlossen wurde.
 2 Der Berufsbildungsrat wird einberufen durch seine Vorsitzende
 bzw. seinen Vorsitzenden, so oft es die Geschäfte erfordern, oder
@@ -122,9 +122,7 @@ an die Schulinspektoren und -inspektorinnen;
 Festlegung der Entschädigungen von Expertinnen und Experten in Qualifikationsverfahren.
 
 § 5
-2)
-
-Die Abteilung Berufsbildung sorgt für den unmittelbaren Vollzug Abteilung
+Die Abteilung Berufsbildung 2) sorgt für den unmittelbaren Vollzug Abteilung
 2)
 in der beruflichen Vor-, Grund- und Weiterbildung und ist zuständig Berufsbildung
 für das Beitragswesen.
@@ -183,9 +181,8 @@ c) Beratung von Jugendlichen, Lernenden sowie Erwachsenen
 bezüglich Aus- beziehungsweise Weiterbildungsmöglichkeiten.
 2
 Die Angebote der Berufs-, Studien- und Laufbahnberatung werden in einem Leistungskatalog festgelegt. Dieser bedarf der Genehmigung durch das Erziehungsdepartement.
-2)
 3
-Die Dienststelle Mittelschul- und Berufsbildung regelt die Zusammenarbeit der Berufs-, Studien- und Laufbahnberatung mit weiteren Amtsstellen.
+Die Dienststelle Mittelschul- und Berufsbildung 2) regelt die Zusammenarbeit der Berufs-, Studien- und Laufbahnberatung mit weiteren Amtsstellen.
 
 IV.
 
@@ -200,9 +197,7 @@ Zusammenarbeit
 
 4
 
-2)
-
-Die Abteilung Berufsbildung fördert die Zusammenarbeit aller Bildungspartner, insbesondere in den Berufsbildungs- und den Kurskommissionen.
+Die Abteilung Berufsbildung 2) fördert die Zusammenarbeit aller Bildungspartner, insbesondere in den Berufsbildungs- und den Kurskommissionen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -211,10 +206,8 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 412.101
 
 § 8
-2)
-
 1
-Die Abteilung Berufsbildung legt die Instrumente zur Qualitätssi- Qualitätsund
+Die Abteilung Berufsbildung 2) legt die Instrumente zur Qualitätssi- Qualitätsund
 cherung und –entwicklung im Bereich der beruflichen Grundausbil- sicherung
 -entwicklung
 dung für die Schulen, die Lehrbetriebe, die überbetrieblichen Kurse sowie die Kurse und Weiterbildungskurse für Berufsbildende
@@ -237,8 +230,7 @@ dungsträger.
 
 § 10
 Bei Vorliegen eines Ausbildungsvertrages weist die Abteilung Be- Zulassung
-2)
-rufsbildung die Lernenden den entsprechenden Lehrgängen zur
+rufsbildung 2) die Lernenden den entsprechenden Lehrgängen zur
 Vorbereitung auf die berufliche Grundbildung zu.
 2 In den übrigen Fällen entscheiden die Bildungsanbietenden.
 1
@@ -252,16 +244,12 @@ a)
 Allgemeine Vorschriften
 
 § 11
-2)
-
-Die Abteilung Berufsbildung betreibt ein Lehrstellenmarketing und Ausbildungstrifft in Zusammenarbeit mit den Organisationen der Arbeitswelt plätze
+Die Abteilung Berufsbildung 2) betreibt ein Lehrstellenmarketing und Ausbildungstrifft in Zusammenarbeit mit den Organisationen der Arbeitswelt plätze
 geeignete Massnahmen zur Schaffung von Lehrstellen, um ein
 möglichst ausreichendes und bedarfsgerechtes Angebot an Ausbildungsplätzen im Bereich der beruflichen Grundbildung zu erlangen.
 § 12
-2)
-
 1
-Die Abteilung Berufsbildung beaufsichtigt in Zusammenarbeit Aufsicht
+Die Abteilung Berufsbildung 2) beaufsichtigt in Zusammenarbeit Aufsicht
 mit den Organisationen der Arbeitswelt die Ausbildung in den Lehrbetrieben durch Betriebsbesuche, Gespräche mit den Lehrver-
 
 Schaffhauser Rechtsbuch 1997
@@ -273,38 +261,31 @@ Schaffhauser Rechtsbuch 1997
 412.101
 
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
-2)
 
-tragsparteien sowie durch Rückfragen bei Berufsfachschulen. Sie
+tragsparteien sowie durch Rückfragen bei Berufsfachschulen. Sie 2)
 überwacht und betreut insbesondere die Ausbildung in Betrieben,
 die erstmals oder unter veränderten Verhältnissen Lernende ausbilden oder die zu Beanstandungen Anlass gegeben haben. Der
-2)
-Abteilung Berufsbildung ist jederzeit von den Bildungspartnern
+Abteilung Berufsbildung 2) ist jederzeit von den Bildungspartnern
 über alle Belange des Ausbildungsverhältnisses Auskunft zu erteilen und Zutritt zu den betrieblichen Arbeits- und Unterkunftsräumen
 der Lernenden zu gewähren.
-2 Die Aufsicht über überbetriebliche Kurse erfolgt durch die Einsitz2)
-nahme von Vertretungen der Abteilung Berufsbildung in den
+2 Die Aufsicht über überbetriebliche Kurse erfolgt durch die Einsitznahme von Vertretungen der Abteilung Berufsbildung 2) in den
 Kurskommissionen.
 3 Die Aufsicht über die Berufsfachschulen erfolgt durch die jeweiligen Aufsichtskommissionen.
-4 In allen übrigen Bereichen obliegt die Aufsicht der Abteilung Be2)
-rufsbildung .
+4 In allen übrigen Bereichen obliegt die Aufsicht der Abteilung Berufsbildung 2).
 § 13
 Ausbildungskurse für
 Berufsbildende
 
-2)
-
-Die Abteilung Berufsbildung ist zuständig für die Organisation
+1
+Die Abteilung Berufsbildung 2) ist zuständig für die Organisation
 und Durchführung der obligatorischen Ausbildungskurse für Berufsbildende der beruflichen Praxis.
 2 Es beaufsichtigt die obligatorischen Ausbildungskurse von privaten Anbietenden.
 3
 Berufsbildende können bei entsprechender Vorbildung von der
-2)
-Abteilung Berufsbildung ganz oder teilweise von Ausbildungskursen dispensiert werden.
+Abteilung Berufsbildung 2) ganz oder teilweise von Ausbildungskursen dispensiert werden.
 4
 Der Berufsbildungsrat ist zuständig für die Übertragung von obligatorischen Kursen für Berufsbildende der beruflichen Praxis an
 Organisationen der Arbeitswelt.
-1
 
 § 14
 Weiterbildungskurse für
@@ -324,8 +305,7 @@ Lernende
 6
 
 Der Kursstandort der überbetrieblichen Kurse für Lernende wird
-von den Organisationen der Arbeitswelt in Absprache mit der Abtei2)
-lung Berufsbildung festgelegt.
+von den Organisationen der Arbeitswelt in Absprache mit der Abteilung Berufsbildung 2) festgelegt.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -334,9 +314,7 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
 412.101
 
-2)
-
-Die Abteilung Berufsbildung kann Lernende vom Besuch der obligatorischen überbetrieblichen Kurse befreien.
+Die Abteilung Berufsbildung 2) kann Lernende vom Besuch der obligatorischen überbetrieblichen Kurse befreien.
 
 2
 
@@ -354,14 +332,10 @@ b)
 Ausbildungsverhältnis
 
 § 17
-2)
-
-Die Abteilung Berufsbildung prüft die betrieblichen und perso- Bildungsnellen Voraussetzungen für die Ausbildung von Lernenden und teilt bewilligung
-2)
-den Entscheid schriftlich mit. Sie kann zur Abklärung Sachverständige beiziehen.
-2)
+Die Abteilung Berufsbildung 2) prüft die betrieblichen und perso- Bildungsnellen Voraussetzungen für die Ausbildung von Lernenden und teilt bewilligung
+den Entscheid schriftlich mit. Sie 2) kann zur Abklärung Sachverständige beiziehen.
 2
-Die Abteilung Berufsbildung kann die Bildungsbewilligung unter
+Die Abteilung Berufsbildung 2) kann die Bildungsbewilligung unter
 dem Vorbehalt erteilen, dass der Nachweis einer berufspädagogischen Qualifikation im Äquivalent von 100 Lernstunden bzw. 40
 Kursstunden gemäss der Berufsbildungsverordnung des Bundes
 innert einer Frist von zwei Jahren nachgereicht wird.
@@ -374,11 +348,9 @@ Bestimmungen nicht eingehalten oder die Bedingungen und Auflagen nicht erfüllt 
 1
 
 § 18
-2)
-
-Die Abteilung Berufsbildung führt Register, welche über die An- Register
-bietenden der beruflichen Praxis, die abgeschlossenen Ausbildungsverträge, Grund und Zeitpunkt allfälliger vorzeitiger Vertragsauflösungen, die Ergebnisse der Abschlussprüfungen sowie
-die Namen der verantwortlichen Ausbildenden Auskunft geben.
+Die Abteilung Berufsbildung 2) führt Register, welche über die An- Register
+bietenden der beruflichen Praxis, die abgeschlossenen Ausbildungsverträge, Grund und Zeitpunkt allfälliger vorzeitiger Vertragsauflösungen, die Ergebnisse der Abschlussprüfungen sowie die
+Namen der verantwortlichen Ausbildenden Auskunft geben.
 Schaffhauser Rechtsbuch 1997
 
 1/2015
@@ -391,8 +363,7 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
 Ausbildungsverträge
 
-Ausbildungsverträge wie Lehr-, Vorlehr-, Anlehr- und Praktikums2)
-verträge sind der Abteilung Berufsbildung in dreifacher Ausfertigung zur Genehmigung einzureichen. Ein Exemplar ist für das Amt
+Ausbildungsverträge wie Lehr-, Vorlehr-, Anlehr- und Praktikumsverträge sind der Abteilung Berufsbildung 2) in dreifacher Ausfertigung zur Genehmigung einzureichen. Ein Exemplar ist für das Amt
 und je eines für die Vertragsparteien bestimmt.
 2 Die Abteilung Berufsbildung 2) bezeichnet die zu verwendenden
 Vertragsformulare für die berufliche Ausbildung und die weiteren
@@ -425,14 +396,12 @@ Berufsfachschulen
 Berufsfachklassen und deren Zuweisung zu den Berufsfachschulen.
 2 Das Berufsbildungszentrum des Kantons Schaffhausen ist die
 kantonale Berufsfachschule für die gewerblich-industriellen Berufe
-sowie für die Gesundheitsberufe. Dem Berufsbildungszentrum zu5)
-sätzlich angegliedert sind:
+sowie für die Gesundheitsberufe. Dem Berufsbildungszentrum zusätzlich angegliedert sind: 5)
 a) die Lehrgänge auf Vorbereitung auf die berufliche Grundbildung;
 b) eine Berufsmittelschule;
 c) je eine höhere Fachschule in den Bereichen Technik und Pflege.
 3
-Die Führung einer Berufsfachschule für die kaufmännischen Berufe sowie die Berufe des Detailhandels wird mittels Leistungsvereinbarung auf den Kaufmännischen Verband Schaffhausen übertra5)
-gen. Der Handelsschule KVS sind zusätzlich angegliedert:
+Die Führung einer Berufsfachschule für die kaufmännischen Berufe sowie die Berufe des Detailhandels wird mittels Leistungsvereinbarung auf den Kaufmännischen Verband Schaffhausen übertragen. Der Handelsschule KVS sind zusätzlich angegliedert: 5)
 a) eine Handelsmittelschule;
 b) eine Berufsmittelschule;
 c) eine höhere Fachschule im Bereich Wirtschaft.
@@ -446,11 +415,9 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 § 23
 1
 Nach Genehmigung des Lehrvertrages weist die Abteilung Be- Zulassung
-2)
-rufsbildung die Lernenden der jeweiligen Berufsfachschule zu.
+rufsbildung 2) die Lernenden der jeweiligen Berufsfachschule zu.
 2 Über die Zulassung der übrigen Lernenden zur Berufsfachschule
-2)
-entscheidet die Abteilung Berufsbildung in Absprache mit der jeweiligen Schulleitung.
+entscheidet die Abteilung Berufsbildung 2) in Absprache mit der jeweiligen Schulleitung.
 
 § 24
 Die Aufsichtskommissionen bestehen aus höchstens 15 Mitglie- Aufsichtskommissionen über
@@ -458,8 +425,7 @@ dern. Sie setzen sich zusammen aus:
 Berufsfacha) höchstens elf Vertretungen der Organisationen der Arbeitswelt, schulen
 welche die verschiedenen Ausbildungsrichtungen angemessen
 vertreten;
-b) je einer Vertretung des Erziehungsdepartementes, der Abtei2)
-lung Berufsbildung , der Schulleitung sowie der Lehrenden.
+b) je einer Vertretung des Erziehungsdepartementes, der Abteilung Berufsbildung 2), der Schulleitung sowie der Lehrenden.
 2 Das Erziehungsdepartement bestimmt den Vorsitzenden bzw. die
 Vorsitzende. Im Übrigen konstituieren sich die Aufsichtskommissionen selbst.
 3
@@ -486,7 +452,7 @@ regelt das Mitspracherecht der Lehrenden und der Lernenden. Das
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2018
 
 9
 
@@ -504,42 +470,32 @@ sowie das Absenzenwesen. Sie wird den Lernenden bei Ausbildungsbeginn abgegeben.
 gegen die Hausordnung, insb. gegen das Absenzenwesen. Bei
 schweren Verstössen gegen die Hausordnung kann das Erziehungsdepartement auf Antrag der Schulleitung Bussen bis zu Fr.
 500.-- aussprechen oder Lernende vorübergehend oder dauerhaft
-von der Schule ausschliessen. Die Schulleitung informiert die Ab2)
-teilung Berufsbildung und die Vertragsparteien über schwere
+von der Schule ausschliessen. Die Schulleitung informiert die Abteilung Berufsbildung 2) und die Vertragsparteien über schwere
 Verstösse.
 § 26
 Schulleitungen
 
 Berufsmaturitätsschulen
 
+10
+
 Die Schulleitungen treffen die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen, soweit nicht eine andere Instanz zuständig
 ist, und erlassen Richtlinien und Weisungen.
 § 27
 Die Berufsfachschulen führen bei genügender Schülerzahl Berufsmaturitätsklassen. Die Berufsmaturitätsschule kann lehrbegleitend oder als Vollzeitschule absolviert werden.
 1bis Es können folgende Ausrichtungen von Berufsmaturitätsschulen
-6)
-geführt werden:
+geführt werden: 6)
 a) Technik, Architektur und Life Sciences;
 b) Wirtschaft und Dienstleistungen;
-c) Gesundheit und Soziales.
-2
-Der Schulbetrieb untersteht der Aufsicht jener Berufsfachschule,
+c) Gesundheit und Soziales;
+d) Natur, Landschaft und Lebensmittel; 7)
+e) Gestaltung und Kunst. 7)
+2 Der Schulbetrieb untersteht der Aufsicht jener Berufsfachschule,
 der die jeweilige Berufsmaturitätsabteilung angegliedert ist.
-3 Das Erziehungsdepartement entscheidet, an welcher Berufsmaturitätsschule die jeweiligen Berufsmaturitätsklassen zu führen sind.
+3
+Das Erziehungsdepartement entscheidet, an welcher Berufsmaturitätsschule die jeweiligen Berufsmaturitätsklassen zu führen sind.
 Klassen verschiedener Ausrichtungen können zusammengelegt
-5)
-werden.
-1
-
-§ 28
-Besuch
-ausserkantonaler
-Berufsmaturitätsschulen
-
-10
-
-Lernende, die für den Pflichtunterricht einer ausserkantonalen Berufsfachschule zugewiesen werden, können von der Abteilung Be2)
-rufsbildung den entsprechenden ausserkantonalen Berufsmaturitätsschulen zugewiesen werden.
+werden. 5)
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -548,13 +504,16 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
 412.101
 
-2 Lernende, die eine Fachrichtung besuchen, die im Kanton nicht
-2)
-angeboten wird, werden von der Abteilung Berufsbildung der entsprechenden, nächstgelegenen ausserkantonalen Berufsmaturitätsschule zugewiesen.
-3
-Über die Zuweisung von weiteren Lernenden an ausserkantonale
-2)
-Berufsmaturitätsschulen entscheidet die Abteilung Berufsbildung .
+§ 28
+1
+Lernende, die für den Pflichtunterricht einer ausserkantonalen Be- Besuch
+rufsfachschule zugewiesen werden, können von der Abteilung Be- ausserkantonaler
+rufsbildung 2) den entsprechenden ausserkantonalen Berufsmaturi- Berufsmaturitätsschulen
+tätsschulen zugewiesen werden.
+2 Lernende, die eine Ausrichtung besuchen, die im Kanton nicht
+angeboten wird, werden von der Abteilung Berufsbildung der entsprechenden, nächstgelegenen ausserkantonalen Berufsmaturitätsschule zugewiesen. 8)
+3 Über die Zuweisung von weiteren Lernenden an ausserkantonale
+Berufsmaturitätsschulen entscheidet die Abteilung Berufsbildung 2).
 
 § 29
 1 Die Berufsmaturitätskommission setzt sich zusammen aus:
@@ -562,35 +521,27 @@ Berufsmaturitätskommission
 a) zwei Vertretungen von Fachhochschulen;
 b) vier Vertretungen der Organisationen der Arbeitswelt, welche
 gleichzeitig Mitglieder der Aufsichtskommissionen einer Berufsfachschule sind;
-2)
-c) einer Vertretung der Abteilung Berufsbildung ;
+c) einer Vertretung der Abteilung Berufsbildung 2);
 d) je einer Vertretung einer Berufsfachschule im Kanton, welcher
 eine Berufsmaturitätsschule angeschlossen ist.
 2 Das Erziehungsdepartement bestimmt die Vorsitzende bzw. den
 Vorsitzenden. Im Übrigen konstituiert sich die Berufsmaturitätskommission selbst.
-3
-Die Leitungen der Berufsmaturitätsschulen nehmen an den Sitzungen der Berufsmaturitätskommission mit beratender Stimme
+3 Die Leitungen der Berufsmaturitätsschulen nehmen an den Sitzungen der Berufsmaturitätskommission mit beratender Stimme
 teil.
-4
-Die Berufsmaturitätskommission legt durch Reglement die Zulassungsbedingungen, die Aufnahmeverfahren, die Stundentafeln, die
+4 Die Berufsmaturitätskommission legt durch Reglement die Zulassungsbedingungen, die Aufnahmeverfahren, die Stundentafeln, die
 Promotionsbestimmungen und die Modalitäten der Abschlussprüfungen fest und beaufsichtigt die Einhaltung dieser Bestimmungen.
-5 Der Berufsmaturitätskommission obliegen weiter insbesondere:
+5
+Der Berufsmaturitätskommission obliegen weiter insbesondere:
 a) Bearbeitung von Grundsatzfragen zur Berufsmaturität;
 b) Pflege des Kontaktes zu den Fachhochschulen;
 c) Überwachung der Umsetzung der Vorschriften des Bundes;
 d) Genehmigung der Studienführer;
 e) Bestimmung der Prüfungsleitungen;
 f) Bestätigung der Prüfungsexpertinnen und Prüfungsexperten.
-§ 30
-1
-Lernende, welche die Abschlussprüfung erfolgreich absolviert ha- Berufsmaturitätsben, erhalten das Berufsmaturitätszeugnis, sofern sie auch das zeugnis
-Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis
-bestanden haben.
-2 … 4)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2018
 
 11
 
@@ -598,7 +549,16 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
+Berufsmaturitätszeugnis
+
+Lernende, welche die Abschlussprüfung erfolgreich absolviert haben, erhalten das Berufsmaturitätszeugnis, sofern sie auch das
+Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis
+bestanden haben.
+2 … 4)
 3 Das Berufsmaturitätszeugnis an Schaffhauser Berufsmaturitätsschulen wird vom Vorsteher bzw. der Vorsteherin des Erziehungsdepartementes und vom Präsidenten bzw. der Präsidentin der Berufsmaturitätskommission unterschrieben.
+
+§ 30
+1
 
 § 31
 Handelsmittelschulen
@@ -611,7 +571,9 @@ bezüglich der Berufsmaturitätsfächer nach denjenigen der Berufsmaturitätssch
 § 32
 Freifächer
 
-1 Von der Berufsfachschule werden als Ergänzung zum Pflichtunterricht Freifächer angeboten.
+12
+
+Von der Berufsfachschule werden als Ergänzung zum Pflichtunterricht Freifächer angeboten.
 2 Als Freifächer gelten auch in Absprache mit den Organisationen
 der Arbeitswelt angebotene branchenbezogene Zusatzunterrichtsstunden.
 3 Der Besuch von Freifächern setzt genügende Leistungen in der
@@ -619,35 +581,31 @@ Berufsfachschule und im Lehrbetrieb voraus. Im Einvernehmen mit
 dem Lehrbetrieb können diese von Lernenden ohne Lohnabzug
 besucht werden.
 4 Bei der stundenplanmässigen Festlegung der Freifächer ist bestmöglichst auf die Interessen der Lehrbetriebe Rücksicht zu nehmen.
-5 Bei Uneinigkeit zwischen den Bildungspartnern entscheidet die
-2)
-Abteilung Berufsbildung .
-6 Die zuständige Aufsichtskommission regelt das Nähere in einem
+5
+Bei Uneinigkeit zwischen den Bildungspartnern entscheidet die
+Abteilung Berufsbildung 2).
+6
+Die zuständige Aufsichtskommission regelt das Nähere in einem
 Reglement.
-
-§ 33
-Stützkurse
-
-12
-
-1 Die Berufsfachschule kann im Einvernehmen mit den Lehrbetrieben und mit den betreffenden Lernenden den Besuch von Stützkursen als unentgeltlicher befristeter Zusatzunterricht zur Vertiefung des Pflichtstoffes und zum Aufholen von schulischem Rückstand anordnen.
+1
 
 Schaffhauser Rechtsbuch 1997
 
-412.101
-
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
+412.101
+
+§ 33
+1
+Die Berufsfachschule kann im Einvernehmen mit den Lehrbetrie- Stützkurse
+ben und mit den betreffenden Lernenden den Besuch von Stützkursen als unentgeltlicher befristeter Zusatzunterricht zur Vertiefung des Pflichtstoffes und zum Aufholen von schulischem Rückstand anordnen.
 2 Bei Uneinigkeit zwischen den Bildungspartnern entscheidet die
-2)
-Abteilung Berufsbildung .
+Abteilung Berufsbildung 2).
 3 Die zuständige Aufsichtskommission regelt das Nähere in einem
 Reglement.
 
 § 34
-2)
-
-Die Abteilung Berufsbildung entscheidet über die Modalitäten ei- Lernbegleitung
+Die Abteilung Berufsbildung 2) entscheidet über die Modalitäten ei- Lernbegleitung
 ner fachkundigen, individuellen Lernbegleitung für Absolvierende
 einer zweijährigen Attestausbildung, deren Bildungserfolg gefährdet ist.
 § 35
@@ -655,7 +613,8 @@ Schullehr- und Stundenpläne sind den Bildungspartnern zugäng- Schullehr-,
 Semester- und
 lich zu machen.
 Stundenpläne
-2 Die Lehrenden haben aus den Schullehr- und den Stundenplänen
+2
+Die Lehrenden haben aus den Schullehr- und den Stundenplänen
 Semesterpläne zu erstellen. Diese sind der Aufsichtskommission
 auf Verlangen zur Kenntnisnahme vorzulegen.
 1
@@ -669,24 +628,13 @@ Schulen der Primarstufe und der Sekundarstufe I abzustimmen.
 2 Lernende haben ihre Ferien in der unterrichtsfreien Zeit zu beziehen. Ausnahmen bewilligt die Schulleitung auf Antrag beider Lehrvertragsparteien.
 
 § 37
-2)
-
-Das Erziehungsdepartement kann die Abteilung Berufsbildung Schulentwickoder die Berufsfachschulen mit der Durchführung von Schulent- lungsprojekte
+Das Erziehungsdepartement kann die Abteilung Berufsbildung 2) Schulentwickoder die Berufsfachschulen mit der Durchführung von Schulent- lungsprojekte
 wicklungsprojekten beauftragen. Diese unterstehen der Aufsicht
 der zuständigen Aufsichtskommissionen.
-§ 38
-Der schulärztliche Dienst jeder Berufsfachschule wird durch die Schulärztlicher
-Schulleitung im Einvernehmen mit dem zuständigen Schularzt bzw. Dienst
-der zuständigen Schulärztin organisiert.
-2
-Lernende haben Anspruch auf eine einmalige kostenlose schul2)
-ärztliche Untersuchung. Die Abteilung Berufsbildung regelt die
-Einzelheiten.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2018
 
 13
 
@@ -694,7 +642,19 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
+Schulärztlicher
+Dienst
+
+Der schulärztliche Dienst jeder Berufsfachschule wird durch die
+Schulleitung im Einvernehmen mit dem zuständigen Schularzt bzw.
+der zuständigen Schulärztin organisiert.
+2
+Lernende haben Anspruch auf eine einmalige kostenlose schulärztliche Untersuchung. Die Abteilung Berufsbildung 2) regelt die
+Einzelheiten.
 3 Alles Weitere ist durch separate Verordnung über die schulärztliche Tätigkeit geregelt.
+
+§ 38
+1
 
 d)
 
@@ -703,14 +663,12 @@ Qualifikationsverfahren
 § 39
 Zuständigkeiten
 
-Die Prüfungskommissionen sind zuständig für die ordnungsgemässe Vorbereitung und Durchführung von Qualifikationsverfahren
+1 Die Prüfungskommissionen sind zuständig für die ordnungsgemässe Vorbereitung und Durchführung von Qualifikationsverfahren
 zur Erlangung eines eidgenössischen Fähigkeitszeugnisses oder
 eines eidgenössischen Berufsattests.
 2 Für die Anerkennung und Validierung von kantonalen Qualifikationsverfahren, die zu einem anderen Abschluss führen, sowie von
-Verfahren aufgrund von nicht formal erworbener Bildung ist die Ab2)
-teilung Berufsbildung zuständig.
-3 Für nicht in Bildungsverordnungen geregelte Zwischenqualifizierungsverfahren in der Grundbildung ist die Abteilung Berufsbil2)
-dung zuständig.
+Verfahren aufgrund von nicht formal erworbener Bildung ist die Abteilung Berufsbildung 2) zuständig.
+3 Für nicht in Bildungsverordnungen geregelte Zwischenqualifizierungsverfahren in der Grundbildung ist die Abteilung Berufsbildung 2) zuständig.
 
 Zusammensetzung und
 Konstituierung
@@ -718,13 +676,10 @@ der
 Prüfungskommissionen
 
 Die Prüfungskommissionen bestehen aus höchstens neun Mitgliedern und setzen sich zusammen aus Vertreterinnen und Vertretern der Organisationen der Arbeitswelt sowie je einer Vertretung
-2)
-der Berufsfachschulen und der Abteilung Berufsbildung . Der Prüfungsleitung ist ein Sitz mit beratender Stimme zu gewähren.
+der Berufsfachschulen und der Abteilung Berufsbildung 2). Der Prüfungsleitung ist ein Sitz mit beratender Stimme zu gewähren.
 2
 Der Berufsbildungsrat bestimmt die Vorsitzende bzw. den Vorsitzenden. Im Übrigen konstituieren sich die Prüfungskommissionen
 selbst.
-
-1
 
 § 40
 1
@@ -733,19 +688,10 @@ selbst.
 Prüfungsexperten bzw.
 -expertinnen
 
-1
-Als Prüfungsexperten bzw. -expertinnen sind Fachpersonen sowie Lehrende an Berufsfachschulen einzusetzen, welche die Voraussetzungen an Berufsbildende erfüllen. Sie haben an Expertenkursen teilzunehmen.
-2 Die Abteilung Berufsbildung 2) koordiniert die Kurse für Prüfungsexperten und -expertinnen und entscheidet über die Teilnahme.
-
-§ 42
-Termine der
-Qualifikationsverfahren
-
 14
 
-Die Anmeldetermine für die Qualifikationsverfahren und die Fristen für deren Durchführungen werden durch das Prüfungsgremium
-festgelegt. Dieses stellt den Lehrbetrieben Anmeldeformulare mit
-den nötigen Informationen zu.
+Als Prüfungsexperten bzw. -expertinnen sind Fachpersonen sowie Lehrende an Berufsfachschulen einzusetzen, welche die Voraussetzungen an Berufsbildende erfüllen. Sie haben an Expertenkursen teilzunehmen.
+2 Die Abteilung Berufsbildung 2) koordiniert die Kurse für Prüfungsexperten und -expertinnen und entscheidet über die Teilnahme.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -754,6 +700,12 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
 412.101
 
+§ 42
+1
+Die Anmeldetermine für die Qualifikationsverfahren und die Fris- Termine der
+ten für deren Durchführungen werden durch das Prüfungsgremium Qualifikationsverfahren
+festgelegt. Dieses stellt den Lehrbetrieben Anmeldeformulare mit
+den nötigen Informationen zu.
 2 Die Ausbildungsbetriebe sind für die fristgerechte Anmeldung der
 Lernenden zu den Qualifikationsverfahren verantwortlich.
 
@@ -764,51 +716,37 @@ che von der zuständigen Prüfungsleitung dazu ermächtigt wurden. Qualifikation
 von Qualifikationsverfahren beauftragt sind, dürfen auf deren Ablauf in keiner Art und Weise Einfluss nehmen.
 
 § 44
-In begründeten Fällen kann die Abteilung Berufsbildung
+In begründeten Fällen kann die Abteilung Berufsbildung 2) Lernende Qualifikationsverfahren
 ausserkantonalen Prüfungsinstanzen zuweisen.
-
-2)
-
-Lernende Qualifikations-
-
-verfahren
 ausserhalb des
 Kantons
 
 § 45
-2)
-
-Die Abteilung Berufsbildung entscheidet über die Anrechnung be- Anrechnung
+Die Abteilung Berufsbildung 2) entscheidet über die Anrechnung be- Anrechnung
 reits erworbener Bildung. Dabei wird in der Regel auf interkantonal bereits
 erworbener
 anerkannte Grundsätze abgestellt.
 Bildung
 § 46
-2)
-
-Die Abteilung Berufsbildung ist zuständig für den Entscheid über Andere
+Die Abteilung Berufsbildung 2) ist zuständig für den Entscheid über Andere
 die Zulassung zu Qualifikationsverfahren bei nicht formal erworbe- Qualifikationsverfahren
 ner Bildung.
-2)
-2 Sie
-bezeichnet die nicht in Bildungserlassen geregelten Verfahren, die zur Feststellung der erforderlichen Qualifikationen geeignet
+2
+Sie 2) bezeichnet die nicht in Bildungserlassen geregelten Verfahren, die zur Feststellung der erforderlichen Qualifikationen geeignet
 sind.
-3
-Die Kosten solcher Verfahren werden den Gesuchsstellenden in
+3 Die Kosten solcher Verfahren werden den Gesuchsstellenden in
 der Regel weiterverrechnet.
 1
 
 § 47
-2)
-
-Die Abteilung Berufsbildung kann Lernenden, welche keinen eid- Kantonales
+Die Abteilung Berufsbildung 2) kann Lernenden, welche keinen eid- Kantonales
 genössisch anerkannten Abschluss erlangen konnten, ein kantona- Zeugnis
 les Zeugnis ausstellen. Dieses gibt Auskunft über den individuellen
 Ausbildungsstand.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2018
 
 15
 
@@ -860,8 +798,7 @@ den Höheren Fachschulen und der Arbeitswelt die Bedürfnisse der
 Praxis ab.
 2 Die Aufsichtskommissionen über Höhere Fachschulen setzen sich
 zusammen aus höchstens sechs Vertretungen der Organisationen
-der Arbeitswelt sowie je einer Vertretung der Abteilung Berufsbil2)
-dung , der Schulleitung und der Dozierenden. Das Erziehungsdepartement bestimmt die Vorsitzende bzw. den Vorsitzenden. Im
+der Arbeitswelt sowie je einer Vertretung der Abteilung Berufsbildung 2), der Schulleitung und der Dozierenden. Das Erziehungsdepartement bestimmt die Vorsitzende bzw. den Vorsitzenden. Im
 Übrigen konstituieren sie sich selbst.
 3 Den Aufsichtskommissionen über die Höheren Fachschulen obliegen weiter insbesondere:
 a) Beratung der Schulleitung bezüglich Grundsatzfragen der Höheren Berufsbildung;
@@ -893,10 +830,7 @@ VI.
 Weiterbildung
 
 § 51
-2)
-
-1 Die Abteilung Berufsbildung
-führt zur Koordination insbesondere Fachstelle
+1 Die Abteilung Berufsbildung 2) führt zur Koordination insbesondere Fachstelle
 der berufsorientierten Weiterbildung eine Fachstelle Erwachsenen- Erwachsenenbildung
 bildung.
 2 Insbesondere unterstützt die Fachstelle die Bildungsanbieter mit
@@ -909,14 +843,11 @@ VII.
 Interkantonale Zusammenarbeit
 
 § 52
-2)
-
-Die Abteilung Berufsbildung kann den Besuch eines ausserkan- Ausserkantotonalen Bildungsangebots bewilligen und die Kosten dafür ganz naler
+1 Die Abteilung Berufsbildung 2) kann den Besuch eines ausserkan- Ausserkantotonalen Bildungsangebots bewilligen und die Kosten dafür ganz naler
 Schulbesuch
 oder teilweise übernehmen, wenn kein entsprechendes Bildungsangebot im Kanton Schaffhausen besteht.
 2
 In Einzelfällen kann die Bewilligung auch aus anderen gewichtigen Gründen erteilt werden.
-1
 
 § 53
 Zuständig für die Erteilung der Bewilligung an ausserkantonale Schulbesuch
@@ -924,8 +855,7 @@ Lernende bzw. Studierende und Grenzgänger für den Besuch ei- ausserkantonaler 
 nes Bildungsangebots im Kanton im Rahmen der verfügbaren Plät- und
 Studierender
 ze ist:
-2)
-a) die Abteilung Berufsbildung für solche mit Ausbildungsvertrag im Bereich der beruflichen Grundbildung, einschliesslich
+a) die Abteilung Berufsbildung 2) für solche mit Ausbildungsvertrag im Bereich der beruflichen Grundbildung, einschliesslich
 der Lehrgänge zur Vorbereitung auf die berufliche Grundbildung;
 b) die zuständige Schulleitung in den übrigen Bereichen der Berufsbildung.
 Schaffhauser Rechtsbuch 1997
@@ -942,9 +872,7 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 Überbetriebliche
 Kurse
 
-2)
-
-Die Abteilung Berufsbildung legt den Kursort von überbetrieblichen Kursen in Absprache mit den betroffenen Organisationen der
+Die Abteilung Berufsbildung 2) legt den Kursort von überbetrieblichen Kursen in Absprache mit den betroffenen Organisationen der
 Arbeitswelt und Kantonen fest.
 
 VIII. Finanzierung
@@ -956,20 +884,16 @@ Grundsätze
 Vollzug der
 Beitragsleistungen
 
-2)
-
-Die Abteilung Berufsbildung ist für den Vollzug der Beitragsleistungen gemäss Gesetz und den nachfolgenden Bestimmungen zuständig.
+Die Abteilung Berufsbildung 2) ist für den Vollzug der Beitragsleistungen gemäss Gesetz und den nachfolgenden Bestimmungen zuständig.
 § 56
 
 Pauschalen
 
 1 Die Finanzierung der Bildungsangebote erfolgt in der Regel in
 Form von Pauschalen.
-2 Die konkrete Höhe der einzelnen Pauschalen wird von der Abtei2)
-lung Berufsbildung im gesetzlich vorgegebenen Rahmen und
+2 Die konkrete Höhe der einzelnen Pauschalen wird von der Abteilung Berufsbildung 2) im gesetzlich vorgegebenen Rahmen und
 gemäss der nachfolgend bei den einzelnen Leistungsangeboten
-2)
-geregelten Kriterien in einem Reglement festgelegt. Sie berücksichtigt interkantonale Richtlinien und Empfehlungen und bezieht
+geregelten Kriterien in einem Reglement festgelegt. Sie 2) berücksichtigt interkantonale Richtlinien und Empfehlungen und bezieht
 diese in den Entscheid mit ein.
 
 § 57
@@ -991,11 +915,8 @@ Beitragsgesuche
 
 18
 
-2)
-
-Gesuche um Beiträge sind der Abteilung Berufsbildung schriftlich
-2)
-einzureichen. Diese kann von den Gesuchstellenden sämtliche
+Gesuche um Beiträge sind der Abteilung Berufsbildung 2) schriftlich
+einzureichen. Diese 2) kann von den Gesuchstellenden sämtliche
 zum Entscheid notwendigen Unterlagen einfordern.
 
 Schaffhauser Rechtsbuch 1997
@@ -1006,27 +927,24 @@ Verordnung zum Einführungsgesetz zum Berufsbildungsgesetz
 
 § 60
 1
-Für bezogene Beiträge haben die Leistungsempfänger der Abtei- Abrechnungs2)
-pflicht
-lung Berufsbildung eine Abrechnung vorzulegen.
+Für bezogene Beiträge haben die Leistungsempfänger der Abtei- Abrechnungspflicht
+lung Berufsbildung 2) eine Abrechnung vorzulegen.
 2 Die Beiträge decken höchstens die ausgewiesenen Kosten. Zuviel
-2)
-bezogene Beiträge werden von der Abteilung Berufsbildung zurückgefordert oder mit der nächsten Beitragsleistung verrechnet.
+bezogene Beiträge werden von der Abteilung Berufsbildung 2) zurückgefordert oder mit der nächsten Beitragsleistung verrechnet.
 
 2.
 
 Finanzierung einzelner Leistungen
 
 § 61
-1 Es werden allen kantonalen Anbietenden Beiträge in gleicher Hö- Ausbildung von
+1 Es werden allen kantonalen Anbietenden Beiträge in gleicher HöAusbildung von
 he für Aus- und Weiterbildungskurse für Berufsbildende der berufli- Berufsbildenden
 chen Praxis ausgerichtet.
 2 An die obligatorischen Ausbildungskurse werden Pauschalen entrichtet, welche 50 Prozent der ausgewiesenen Kosten decken.
 3 An freiwillige Weiterbildungskurse werden Pauschalen entrichtet,
 welche 30 Prozent der ausgewiesenen Kosten decken.
-2)
 4
-Die von der Abteilung Berufsbildung für obligatorisch erklärten
+Die von der Abteilung Berufsbildung 2) für obligatorisch erklärten
 Lehrmeistertagungen werden kostendeckend finanziert.
 
 § 62
@@ -1065,12 +983,8 @@ Studiengelder und -gebühren sowie weitere Beiträge Dritter gedeckt werden.
 
 Weiterbildung
 
-2)
-
-entscheidet über die UnterstütDie Abteilung Berufsbildung
-zungswürdigkeit von besonderen Angeboten und Massnahmen.
-2)
-Sie beachtet dabei insbesondere die Bedürfnisse der Bildungspartner.
+Die Abteilung Berufsbildung 2) entscheidet über die Unterstützungswürdigkeit von besonderen Angeboten und Massnahmen.
+Sie 2) beachtet dabei insbesondere die Bedürfnisse der Bildungspartner.
 § 66
 
 Weitere
@@ -1106,9 +1020,8 @@ Qualifikationsverfahren
 Raummieten verrechnet.
 2 Muss ein gesondertes Qualifikationsverfahren durchgeführt werden, werden den Lernenden zusätzlich die Expertenhonorare und
 Administrativgebühren in Rechnung gestellt.
-2)
 3
-In Härtefällen kann die Abteilung Berufsbildung die Kosten im
+In Härtefällen kann die Abteilung Berufsbildung 2) die Kosten im
 Sinne von Abs. 1 und 2 ganz oder teilweise erlassen.
 
 Schaffhauser Rechtsbuch 1997
@@ -1195,8 +1108,7 @@ Einführungsgesetz zum Berufsbildungsgesetz vom 24. Januar
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-1)
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 1
 2
 
@@ -1223,9 +1135,13 @@ und Berufsmaturanden, die den Berufsmaturitätsunterricht vor dem
 1. Januar 2015 (Amtsblatt 2014, S. 1219). Für Berufsmaturandinnen
 und Berufsmaturanden, die den Berufsmaturitätsunterricht vor dem
 1. Januar 2015 begonnen haben, werden weiterhin die Berufsmaturitätsschulen technischer oder kaufmännischer Richtung nach bisherigem Recht geführt.
+7) Eingefügt durch RRB vom 23. Mai 2017, in Kraft getreten am 1. Juli
+2017 (Amtsblatt 2017, S. 828).
+8) Fassung gemäss RRB vom 23. Mai 2017, in Kraft getreten am 1. Juli
+2017 (Amtsblatt 2017, S. 828).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2018
 
 23
