@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "833.11"
 title: "Verordnung zum Ergänzungsleistungsgesetz zur AHV und IV"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/14621/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/14625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3492"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Ergänzungsleistungsgesetz zur AHV und IV
-Vom 18. Dezember 2007 (Stand 1. Januar 2017)
+Vom 18. Dezember 2007 (Stand 1. Juli 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 2, 2a Absatz 1, 2c Absatz 1 sowie 16 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 19731) zur AHV und IV,
 beschliesst:
@@ -129,10 +129,14 @@ Der anrechenbare Betrag für persönliche Auslagen der in Heimen oder Spitälern
 
 3.1 Allgemeine Bestimmungen
 § 6
-Regelungsbereich
+Regelungsbereich und Zuständigkeit *
 1
 Die §§ 7 - 24 regeln die Kosten, die gemäss Artikel 14 Absatz 1 die Bundesgesetzes vom 6. Oktober 20061) über die Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung (ELG) vergütet werden.
+2
+Die kantonale Ausgleichskasse legt die Vergütungen fest und richtet sie aus. *
+3
+Sie führt vor der Festlegung eine Bedarfsabklärung durch und kann dazu externe Fachpersonen beiziehen. *
 § 7
 Zeitlich massgebende Kosten
 1
@@ -151,34 +155,33 @@ Höchstbeiträge für Krankheits- und Behinderungskosten
 Für die zusätzlich zur jährlichen Ergänzungsleistung vergütungsberechtigten
 Krankheits- und Behinderungskosten gelten die in der Bundesgesetzgebung
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vorgesehenen Ansätze als Höchstbeträge.
-
 1) SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
 
-833.11
-
 4
+
+833.11
 
 § 10
 Verhältnis zu Leistungen anderer Versicherungen
 1
-Anspruch auf Vergütung der Kosten gemäss Artikel 14 ELG1) besteht nur im
+Anspruch auf Vergütung der Kosten gemäss Art. 14 ELG1) besteht nur im
 Rahmen einer einfachen, wirtschaftlichen und zweckmässigen Leistungserbringung sowie unter der Voraussetzung, dass nicht andere Versicherungen für die
-Kosten aufkommen. Nicht als Kosten-vergütung einer anderen Versicherung
-gilt der Bezug einer Hilflosenentschädigung der AHV, der IV, der Unfall- oder
-der Militärversicherung.
+Kosten aufkommen. *
 2
-Erhöht sich der Betrag der Kostenvergütung gemäss Artikel 14 Absatz 4
-ELG2) oder Artikel 19b der Verordnung vom 15. Januar 19713) über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV),
-so wird die Hilflosenentschädigung der IV und der Unfallversicherung von den
-ausgewiesenen Pflege- und Betreuungskosten gemäss den §§ 18 - 20 abgezogen. Der Höchstbetrag gemäss Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
+Von den anerkannten Kosten für die Betreuung gemäss den §§ 19a bis 19d
+werden die monatlichen Hilfslosenentschädigungen der AHV/IV und der Unfallversicherung sowie der monatliche Assistenzbeitrag der IV abgezogen. *
+2bis
+Kein Abzug gemäss Absatz 2 erfolgt, wenn die Hilflosenentschädigung an
+den Kantonsbeiträgen gemäss der Behindertenhilfegesetzgebung abgezogen
+worden ist. *
 3
 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der IV oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 4
-Bei Anwendung von Artikel 14 Absatz 5 ELG4) gilt Absatz 3 sinngemäss.
+Bei Anwendung von Artikel 14 Absatz 5 ELG2) gilt Absatz 3 sinngemäss.
 § 11
 Im Ausland entstandene Krankheits- und Hilfsmittelkosten
 1
@@ -193,15 +196,17 @@ Im Ausland entstandene Kosten für Badekuren und Rekonvaleszenzaufenthalte werde
 Wird ein nicht leihweise abzugebendes Hilfsmittel im Ausland angeschafft, so
 ist der in der Schweiz hiefür vorgesehene Preis massgebend, sofern er offensichtlich niedriger ist.
 
-1)
-2)
-3)
-4)
+3.2 Kosten für Kostenbeteiligungen, Zahnarzt, Ernährung und Kuren *
+§ 12 *
+Kostenbeteiligungen *
+1
+Die Beteiligung gemäss Artikel 64 des Bundesgesetzes vom 18. März 1994
+über die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, sowie der Kostenanteil der
+versicherten Person für ambulante Pflegeleistungen gemäss Artikel 25a Absatz
+5 KVG wird vergütet.
 
-SR 831.30
-SR 831.30
-SR 831.301
-SR 831.30
+1) SR 831.30
+2) SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -211,14 +216,6 @@ GS 36.0471
 
 833.11
 
-3.2 Kosten für Arzt, Zahnarzt, Arznei, Pflege und Betreuung
-§ 12 *
-Kostenbeteiligung
-1
-Die Beteiligung gemäss Artikel 64 des Bundesgesetzes vom 18. März 1994
-über die Krankenversicherung (KVG) an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, sowie der Kostenanteil der
-versicherten Person für ambulante Pflegeleistungen gemäss Artikel 25a Absatz
-5 KVG wird vergütet.
 § 13
 Versicherung mit wählbaren Franchisen
 1
@@ -250,58 +247,78 @@ Sie werden als jährlicher Pauschalbetrag von CHF 2'100 vergütet.
 § 16
 Kosten von Erholungskuren
 1
-Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in einem Heim oder Spital durchgeführt worden ist.
-1) SR 832.102
-2) Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-6
-
-833.11
-
-Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss Artikel 10 Absatz 2 Buchstabe a ELG1) begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
+Kosten für ärztlich verordnete Erholungskuren werden nach Abzug eines
+angemessenen Betrages für den Lebensunterhalt vergütet, wenn die Kur in ei nem Heim oder Spital durchgeführt worden ist.
 2
-
+Hat ein Kanton die Kosten für den Aufenthalt in einem Heim oder Spital gemäss Artikel 10 Absatz 2 Buchstabe a ELG3) begrenzt, so gilt diese Begrenzung sinngemäss auch für Erholungskuren.
 § 17
 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
 1
 Kosten für ärztlich verordnete Badekuren werden nach Abzug eines angemessenen Betrages für den Lebensunterhalt berücksichtigt, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle gestanden hat.
-§ 18
-Kosten für Hilfe, Pflege und Betreuung zu Hause
-1
-Kosten für Hilfe, Pflege und Betreuung, die wegen Alter, Invalidität, Unfall
-oder Krankheit notwendig sind und die von öffentlichen oder gemeinnützigen
-Trägern erbracht werden, werden vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. *
-2
-Wenden die Träger gemäss Absatz 1 einen nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif an, wird nur der tiefste Tarif angerechnet.
-3
-Pflege- und Betreuungskosten, die in einem öffentlichen oder gemeinnützigen
-Tagesheim, Tagesspital oder Ambulatorium entstanden sind, werden ebenfalls
-vergütet, sofern sie nicht in den Geltungsbereich der Behindertenhilfe fallen. *
-4
-Kosten für Leistungen privater Träger werden vergütet, sofern sie den Kosten
-öffentlicher oder gemeinnütziger Träger entsprechen.
-5
-Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt
-werden pro Haushalt bis höchstens CHF 5'500 pro Kalenderjahr vergütet,
-wenn die Hilfe von einer Person erbracht wird, welche: *
-a.
-nicht im gleichen Haushalt lebt, oder
-b. * nicht durch die Spitex eingesetzt ist, und
-c. * nicht im Rahmen der Behindertenhilfe vergütet werden kann.
+1) SR 832.102
+2) Zu beziehen bei der Schweizerischen Unfallversicherungsanstalt, Luzern.
+3) SR 831.30
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
 6
-Bei einer Vergütung gemäss Absatz 5 werden Kosten bis CHF 25 pro Stunde
-zuzüglich die Kosten für die obligatorischen Sozialversicherungen
-(AHV/IV/EO/ALV/UVG) angerechnet. Die Kosten für die obligatorischen Sozialversicherungen werden direkt an den entsprechenden Träger der Sozialversicherungen überwiesen. *
+
+3.2a Kosten für Hilfe und Betreuung wegen Alters, Hinterbliebenenschaft
+oder Behinderung *
+§ 18
+Kosten für die Hilfe im Haushalt *
+1
+Kosten für die Hilfe im Haushalt werden vergütet, wenn die Hilfe erbracht
+wird: *
+a. * von Familienangehörigen, die nicht im selben Haushalt wohnen;
+b. * von einer direkt angestellten Person;
+c. * von einem anderen Leistungserbringer.
+2
+Die Vergütungen betragen pro Haushalt: *
+a. * im Falle von Absatz 1 Buchstabe a bis CHF 25 pro Stunde;
+b. * im Falle von Absatz 1 Buchstabe b bis CHF 25 pro Stunde zuzüglich der
+Kosten
+für
+die
+obligatorischen
+Sozialversicherungen
+(AHV/IV/EO/ALV/UVG);
+c. * im Falle von Absatz 1 Buchstabe c bis CHF 27.90 pro Stunde;
+d. * in allen Fällen höchstens CHF 5‘500 pro Kalenderjahr.
+3
+Im Falle von Absatz 2 Buchstabe b werden die Kosten für die obligatorischen
+Sozialversicherungen direkt an den entsprechenden Träger der Sozialversicherungen überwiesen. *
+4
+…*
+5
+…*
+6
+…*
 7
-Bei Personen, die Hilfe, Pflege oder Betreuung durch eine gemäss § 27 des
-Gesetzes vom 29. September 20162) über die Behindertenhilfe (BHG) anerkannte Institution beziehen, werden die Kosten für die nicht personalen Leistungen vergütet. Der Höchstbetrag gemäss Artikel 14 Absatz 3 Buchstabe a
-Ziffer 1 ELG wird in diesen Fällen auf CHF 60'000 erhöht. *
-1) SR 831.30
-2) GS 2016.071, SGS 853
+…*
+§ 18a *
+
+…
+
+§ 19
+Kosten für die Betreuung zuhause *
+1
+Kosten für die Betreuung, die zuhause erbracht wird, werden nach Massgabe
+der §§ 19a bis 19c vergütet. *
+2
+…*
+§ 19a * Betreuung durch Familienangehörige
+1
+Wird die Betreuung gemäss § 19 durch eine familienangehörige Person erbracht, werden die Kosten nur vergütet, wenn die Person:
+a.
+nicht in der EL-Berechnung eingeschlossen ist; und
+b.
+durch die Betreuung eine länger dauernde, wesentliche Erwerbseinbusse
+erleidet.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -310,45 +327,44 @@ GS 36.0471
 833.11
 
 7
-§ 18a *
 
-Kosten für Pflege in einer Institution gemäss Bundesgesetz
-vom 6. Oktober 2006 über die Institutionen zur Förderung der
-Eingliederung von invaliden Personen (IFEG)
-1
-Kosten für Pflege in einer anerkannten Institution gemäss IFEG werden vergütet, wenn die Pflegeleistungen durch einen KVG-anerkannten Leistungserbringer erbracht werden, die Kosten aus der Behindertenhilfe ausgeschieden
-sind und die Leistungen in Folge Alter, Invalidität, Unfall oder Krankheit notwendig sind.
-§ 19
-Kosten für direkt angestelltes Pflegepersonal
-1
-Kosten für direkt angestelltes Pflegepersonal werden zu Hause lebenden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für denjenigen Teil der Pflege und Betreuung vergütet, der nicht durch die Spitex erbracht werden kann.
+Die Kosten werden im Umfang des Erwerbsausfalls vergütet, jedoch höchstens nach Massgabe des anrechenbaren Höchstlohnes gemäss der Unfallversicherungsgesetzgebung1).
 2
-Der Spitex-Verband Baselland legt die Pflege und Betreuung, die im konkreten Fall nicht von der Spitex erbracht werden kann, sowie das Anforderungsprofil der anzustellenden Person fest. Wird der Spitex-Verband Baselland nicht
-beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die
-Kosten nicht vergütet.
+
+§ 19b * Betreuung durch direkt angestellte Betreuungspersonen
+1
+Wird die Betreuung gemäss § 19 durch eine direkt angestellte Betreuungsperson erbracht, werden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit die Kosten nach Angemes senheit vergütet, jedoch nur für denjenigen Teil der Betreuung, der nicht durch
+eine Spitex-Organisation erbracht werden kann.
+§ 19c * Betreuung durch andere Leistungserbringer
+1
+Wird die Betreuung gemäss § 19 durch einen anderen als in den §§ 19a oder
+19b bezeichneten Leistungserbringer erbracht, werden die Kosten nach Angemessenheit vergütet.
+§ 19d * Kosten für die Betreuung in Tages- oder Nachtstrukturen
+1
+Kosten für die Betreuung, die in Tages- oder Nachtstrukturen erbracht wird,
+werden nach Angemessenheit vergütet.
+3.2b Kosten für Betreuung und Pflege wegen Behinderung, spezielle
+Bestimmungen *
 § 20
-Kosten für Pflege und Betreuung durch Familienangehörige
+Kosten für die Betreuung *
 1
-Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht werden, werden nur vergütet, wenn die betreffenden Familienangehörigen
-a.
-nicht in der EL-Berechnung eingeschlossen sind, und
-b.
-durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
+Kosten für die Betreuung durch einen Leistungserbringer, der gemäss § 27
+des Behindertenhilfegesetzes 2) anerkannt ist, werden im Umfang der nicht personalen Leistungen vergütet. *
+a. * …
+b. * …
 2
-Die Kosten werden höchstens im Umfang des Erwerbsausfalls vergütet.
+Keine Vergütung erfolgt, wenn die Kosten durch Kantonsbeiträge gemäss der
+Behindertenhilfegesetzgebung vergütet werden. *
+3
+Der Höchstbetrag gemäss Art. 14 Absatz 3 Buchstabe a Ziffer 1 ELG3) beträgt
+CHF 60‘000. *
 § 21 *
 
 …
 
-§ 22
-Transportkosten
-1
-Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz
-durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden
-sind.
-2
-Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den
-Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg ent sprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
+1) Art. 22 Abs. 1 UVV, SR 832.202
+2) Gesetz vom 29. September 2016 über die Behindertenhilfe, GS 2016,071, SGS 853.
+3) SR 831.30
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -358,22 +374,54 @@ GS 36.0471
 
 833.11
 
+§ 21a * Kosten für die Pflege in IFEG-Institutionen
+1
+Kosten für die Pflege in Institutionen, die gemäss Bundesgesetz vom 6. Oktober 20061) über die Institutionen zur Förderung der Eingliederung von invaliden
+Personen (IFEG) anerkannt sind, werden vergütet, wenn:
+a.
+die Pflegeleistungen durch einen KVG-anerkannten Leistungserbringer
+erbracht werden;
+b.
+die Kosten aus der Behindertenhilfe ausgeschieden sind; und
+c.
+die Leistungen infolge Alter, Invalidität, Unfall oder Krankheit notwendig
+sind.
+3.2c Kosten für Transport *
+§ 22
+Transportkosten
+1
+Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz
+durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden
+sind.
+2
+Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort. Vergütet werden die Kosten, die den
+Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg ent sprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet.
+3
 Tagesstrukturen gemäss § 21 sind den medizinischen Behandlungsorten gemäss Absatz 2 gleichgestellt.
 4
 Bei Personen mit Behinderung in anerkannten Heimen, die für den Transport
 zu und von Werkstätten und Tagesstätten auf private Anbieter für Behinderten transporte angewiesen sind, werden diese Kosten vergütet, sofern eine Bewilligung des Leistungsbezugs gemäss § 14 BHG für den Aufenthalt in der Werkoder Tagesstätte vorliegt. Der Höchstbetrag gemäss Artikel 14 Absatz 3 Buchstabe b ELG wird in diesen Fällen auf CHF 25'000 erhöht. *
-3
 
-3.3 Hilfsmittel und Hilfsgeräte
+3.3 Kosten für Hilfsmittel und Hilfsgeräte *
 § 23
 Anspruch
 1
-Bezüger von Ergänzungsleistungen haben im Rahmen vom Artikel 14 Absatz 1 Buchstabe f ELG1) Anspruch auf die Vergütung der Anschaffungskosten
+Bezüger von Ergänzungsleistungen haben im Rahmen vom Artikel 14 Absatz 1 Buchstabe f ELG2) Anspruch auf die Vergütung der Anschaffungskosten
 oder der Miete der im Anhang aufgeführten Hilfsmittel oder Hilfsgeräte (Pflegehilfsgeräte und Behandlungsgeräte). Für die im Anhang mit einem Stern (*) bezeichneten Hilfsmittel und Hilfsgeräte werden nur die Mietkosten vergütet.
-2
+1) SR 831.26
+2) SR 831.30
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+9
+
 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV bei Hilfsmitteln,
 a.
-die im Anhang zur Verordnung vom 28. August 1978 2) über die Abgabe
+die im Anhang zur Verordnung vom 28. August 1978 1) über die Abgabe
 von Hilfsmitteln durch die Altersversicherung aufgeführt sind; und
 b.
 an welche die AHV einen Kostenbeitrag geleistet hat.
@@ -389,29 +437,20 @@ Die Anschaffungs- oder Mietkosten werden vergütet, sofern die Ausführung
 des Hilfsmittels einfach und zweckmässig ist.
 6
 Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+2
+
 § 24
 Abklärung
 1
 Wo es zweifelhaft erscheint, ob ein Hilfsmittel oder Hilfsgerät notwendig oder
 dessen Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
 die Bescheinigung einer Ärztin oder eines Arztes, einer Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-1) SR 831.30
-2) SR 831.135.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0471
-
-9
-
-833.11
-
+2
 Bei Hörapparaten muss die Notwendigkeit und Zweckmässigkeit des Gerätes
 von einer von der Invalidenversicherung für die Begutachtung von Hörmitteln
 anerkannten Expertenperson bescheinigt sein.
 3
-Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG1).
-2
+Die Kosten für die Abklärungen gelten als Kosten im Sinne von Artikel 14 Absatz 1 Buchstabe f ELG2).
 
 4 Schlussbestimmungen
 § 25
@@ -419,18 +458,32 @@ Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-die Verordnung vom 23. Dezember 1997 2) über die Einführung eines Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung bezüglich Abklärung des Ergänzungsleistungsanspruches,
+die Verordnung vom 23. Dezember 1997 3) über die Einführung eines Freibetrages für selbstbewohnte Liegenschaften bei der Vermögensanrechung bezüglich Abklärung des Ergänzungsleistungsanspruches,
 b.
-die Verordnung vom 2. März 1999 3) zum Ergänzungsleistungsgesetz zur
+die Verordnung vom 2. März 1999 4) zum Ergänzungsleistungsgesetz zur
 AHV und IV.
+1)
+2)
+3)
+4)
+
+SR 831.135.1
+SR 831.30
+GS 32.1092, SGS 833.22
+GS 33.631, SGS 833.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+10
+
+833.11
+
 § 26
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-1) SR 831.30
-2) GS 32.1092, SGS 833.22
-3) GS 33.631, SGS 833.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -438,7 +491,7 @@ GS 36.0471
 
 833.11
 
-10
+11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -631,13 +684,450 @@ eingefügt
 
 GS 2016.072
 
+09.05.2017
+
+01.07.2017
+
+§6
+
+Titel geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 6 Abs. 2
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 6 Abs. 3
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 10 Abs. 2bis
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+Titel 3.2
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 12
+
+Titel geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+Titel 3.2a
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18
+
+Titel geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 1, lit. c.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 2
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 2, lit. a.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 2, lit. b.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 2, lit. c.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 2, lit. d.
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2017.027
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0471
 
 833.11
 
-11
+12
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 4
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 5
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 6
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18 Abs. 7
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 18a
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19
+
+Titel geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19 Abs. 2
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19a
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19b
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19c
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 19d
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+Titel 3.2b
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 20
+
+Titel geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 20 Abs. 1
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 20 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 20 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 20 Abs. 2
+
+geändert
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 20 Abs. 3
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+§ 21a
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+Titel 3.2c
+
+eingefügt
+
+GS 2017.027
+
+09.05.2017
+
+01.07.2017
+
+Titel 3.3
+
+geändert
+
+GS 2017.027
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+13
 
 Änderungstabelle - Nach Artikel
 Element
@@ -680,6 +1170,36 @@ totalrevidiert
 
 GS 37.393
 
+§6
+
+09.05.2017
+
+01.07.2017
+
+Titel geändert
+
+GS 2017.027
+
+§ 6 Abs. 2
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 6 Abs. 3
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
 § 8 Abs. 1, lit. a.
 
 16.09.2008
@@ -700,6 +1220,46 @@ totalrevidiert
 
 GS 37.393
 
+§ 10 Abs. 1
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 10 Abs. 2
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 10 Abs. 2bis
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+Titel 3.2
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
 § 12
 
 22.02.2011
@@ -709,6 +1269,36 @@ GS 37.393
 totalrevidiert
 
 GS 37.393
+
+§ 12
+
+09.05.2017
+
+01.07.2017
+
+Titel geändert
+
+GS 2017.027
+
+Titel 3.2a
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18
+
+09.05.2017
+
+01.07.2017
+
+Titel geändert
+
+GS 2017.027
 
 § 18 Abs. 1
 
@@ -720,6 +1310,96 @@ geändert
 
 GS 2016.072
 
+§ 18 Abs. 1
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 18 Abs. 1, lit. a.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18 Abs. 1, lit. b.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18 Abs. 1, lit. c.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18 Abs. 2
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 18 Abs. 2, lit. a.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18 Abs. 2, lit. b.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18 Abs. 2, lit. c.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 18 Abs. 2, lit. d.
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
 § 18 Abs. 3
 
 06.12.2016
@@ -730,6 +1410,26 @@ geändert
 
 GS 2016.072
 
+§ 18 Abs. 3
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 18 Abs. 4
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
 § 18 Abs. 5
 
 22.02.2011
@@ -739,6 +1439,16 @@ GS 2016.072
 geändert
 
 GS 37.393
+
+§ 18 Abs. 5
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
 
 § 18 Abs. 5, lit. b.
 
@@ -770,6 +1480,16 @@ geändert
 
 GS 37.393
 
+§ 18 Abs. 6
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
 § 18 Abs. 7
 
 16.09.2008
@@ -790,6 +1510,33 @@ geändert
 
 GS 2016.072
 
+§ 18 Abs. 7
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0471
+
+833.11
+
+14
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 18a
 
 06.12.2016
@@ -799,6 +1546,156 @@ GS 2016.072
 eingefügt
 
 GS 2016.072
+
+§ 18a
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
+§ 19
+
+09.05.2017
+
+01.07.2017
+
+Titel geändert
+
+GS 2017.027
+
+§ 19 Abs. 1
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 19 Abs. 2
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
+§ 19a
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 19b
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 19c
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 19d
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+Titel 3.2b
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+§ 20
+
+09.05.2017
+
+01.07.2017
+
+Titel geändert
+
+GS 2017.027
+
+§ 20 Abs. 1
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 20 Abs. 1, lit. a.
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
+§ 20 Abs. 1, lit. b.
+
+09.05.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.027
+
+§ 20 Abs. 2
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
+
+§ 20 Abs. 3
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
 
 § 21
 
@@ -820,6 +1717,26 @@ geändert
 
 GS 37.393
 
+§ 21a
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
+Titel 3.2c
+
+09.05.2017
+
+01.07.2017
+
+eingefügt
+
+GS 2017.027
+
 § 22 Abs. 4
 
 06.12.2016
@@ -829,6 +1746,16 @@ GS 37.393
 eingefügt
 
 GS 2016.072
+
+Titel 3.3
+
+09.05.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.027
 
 * Änderungstabellen am Schluss des Erlasses
 
