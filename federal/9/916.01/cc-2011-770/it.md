@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170601-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° giugno 2017)
+del 26 ottobre 2011 (Stato 1° luglio 2017)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -1069,10 +1069,10 @@ Allegato 143
 (art. 1 cpv. 1, 4, 5 cpv. 1, 7, 10, 13 cpv. 2, 27 cpv. 1, 32 cpv. 1, 34 e 37 cpv. 3)
 
 Elenco delle aliquote di dazio applicabili all’importazione
-di prodotti agricoli con indicazione dell’obbligo di PGI, dei valori
-indicativi d’importazione e dell’assegnazione alle prescrizioni
-specifiche di disciplinamento del mercato, ai gruppi dei prezzi
-soglia e ai contingenti doganali interi o parziali
+di prodotti agricoli con indicazione dell’obbligo di PGI,
+dei valori indicativi d’importazione e dell’assegnazione alle
+prescrizioni specifiche di disciplinamento del mercato, ai gruppi
+dei prezzi soglia e ai contingenti doganali interi o parziali
 1. Disciplinamento del mercato: animali della specie equina
 Per l’importazione degli animali della specie equina di seguito elencati non è necessario un PGI.
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute nell’articolo 27.
@@ -1119,8 +1119,9 @@ Aggiornato dal n. II cpv. 1 dell’O del 23 ott. 2013 (RU 2013 3931), dall’all
 apr. 2014 (RU 2014 979 1201), dal n. II dell’O del 29 ott. 2014 (RU 2014 4001), dal n. 11
 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale (RU 2016
 2445), dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3319), dal n. II dell’O del 26
-ott. 2016 (RU 2016 4083) e dal n. I dell’O dell’UFAG del 19 mag. 2017, in vigore dal 1°
-giu. 2017 (RU 2017 3235).
+ott. 2016 (RU 2016 4083), dal n. I dell’O del DEFR del 16 set. 2016 (RU 2016 3319), dal
+n. I dell’O dell’UFAG del 19 mag. 2017 (RU 2017 3235) e dal n. I dell’O del DEFR del
+9 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 3499).
 
 17
 
@@ -4930,8 +4931,8 @@ complementari
 21, 31
 21, 31
 
-14. Disciplinamento del mercato: cereali da semina, alimenti per
-animali, semi oleosi e merci dalla cui trasformazione si ottengono
+14. Disciplinamento del mercato: cereali da semina, alimenti
+per animali, semi oleosi e merci dalla cui trasformazione si ottengono
 alimenti per animali
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute negli
 articoli 28 a 33. Le importazioni dalle zone franche secondo il regolamento del
@@ -5069,14 +5070,14 @@ Gruppo 1
 Gruppo 1
 Gruppo 1
 
-60.00
+67.00
 47.00
 58.00
-63.00
+68.00
 56.00
-38.00
-38.00
-38.00
+40.00
+37.00
+37.00
 39.00
 
 [14-6]
@@ -5101,9 +5102,9 @@ PGI non necessario
 39.00
 39.00
 39.00
-38.00
-38.00
-38.00
+40.00
+40.00
+40.00
 
 41
 
@@ -5234,39 +5235,39 @@ Gruppo 2
 Valore indicativo
 d’importazione
 
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
-38.00
+40.00
+40.00
+40.00
 39.00
 39.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
+40.00
 39.00
 39.00
-37.00
-37.00
-34.00
-34.00
-34.00
-34.00
+40.00
+40.00
+35.00
+35.00
+35.00
+35.00
+35.00
+35.00
 54.00
 56.00
 54.00
 56.00
 35.00
 35.00
-45.00
-45.00
 35.00
-45.00
+35.00
+35.00
+35.00
 7.00
 91.00
 38.00
@@ -5458,33 +5459,33 @@ Gruppo 11
 Valore indicativo
 d’importazione
 
-36.00
+37.00
 78.00
 
 36.00
 86.00
 32.00
 712.00
+37.00
+38.00
+38.00
+38.00
 38.00
 36.00
 38.00
-40.00
-40.00
-36.00
-38.00
-33.00
-46.00
+34.00
+34.00
 38.00
 38.00
 82.00
 38.00
 38.00
+45.00
+49.00
 43.00
-40.00
-40.00
+49.00
+43.00
 41.00
-41.00
-39.00
 
 Informazioni complementari
 
@@ -5674,47 +5675,47 @@ Gruppo 4
 Gruppo 4
 Gruppo 4
 
-43.00
-43.00
-43.00
-43.00
-43.00
-42.00
-45.00
-44.00
-45.00
-43.00
-42.00
-45.00
 48.00
-43.00
-44.00
 49.00
 48.00
+46.00
+44.00
+46.00
+50.00
+44.00
+46.00
+45.00
 43.00
-42.00
-38.00
+45.00
+51.00
+46.00
+45.00
+46.00
+50.00
+43.00
+46.00
+39.00
+44.00
 44.00
 48.00
-46.00
+62.00
 48.00
-46.00
 40.00
 42.00
 42.00
-40.00
+35.00
 51.00
-37.00
-38.00
-39.00
-40.00
-40.00
-40.00
-38.00
-38.00
-40.00
-40.00
+44.00
+44.00
+44.00
+44.00
 41.00
+40.00
+36.00
+41.00
+41.00
+41.00
+36.00
 50.00
 
 [14-6]
@@ -5907,19 +5908,19 @@ d’importazione
 
 48.00
 
-48.00
+49.00
 
-43.00
+56.00
 
-43.00
+56.00
 
-43.00
+56.00
 
-43.00
+56.00
 
-40.00
+41.00
 
-46.00
+47.00
 
 44.00
 
@@ -6111,13 +6112,13 @@ Gruppo 4
 Valore indicativo
 d’importazione
 
-48.00
+38.00
 
 50.00
 
 48.00
 
-46.00
+55.00
 
 40.00
 
@@ -6315,10 +6316,10 @@ Gruppo 6
 Gruppo 6
 Gruppo 6
 
-51.00
-51.00
+50.00
+50.00
 26.00
-45.00
+62.00
 
 [14-6]
 [14-6]
@@ -6381,7 +6382,7 @@ PGI non necessario
 46.00
 24.00
 35.00
-31.00
+26.00
 40.00
 34.00
 40.00
@@ -6392,41 +6393,41 @@ PGI non necessario
 33.00
 35.00
 60.00
-76.00
-60.00
-76.00
-60.00
-76.00
-60.00
-76.00
-37.00
-60.00
-76.00
-76.00
 60.00
 60.00
 60.00
 60.00
-76.00
-37.00
 60.00
-76.00
+57.00
+57.00
+57.00
+57.00
+57.00
 60.00
-95.00
-76.00
-60.00
-95.00
-76.00
-60.00
-76.00
-60.00
-60.00
-86.00
-76.00
-60.00
-95.00
-76.00
-60.00
+63.00
+63.00
+63.00
+57.00
+57.00
+57.00
+57.00
+57.00
+62.00
+59.00
+59.00
+62.00
+59.00
+59.00
+62.00
+62.00
+62.00
+56.00
+54.00
+54.00
+63.00
+59.00
+62.00
+62.00
 
 47
 
@@ -6557,62 +6558,62 @@ Gruppo 9
 45.00
 Gruppo 10
 
-76.00
-60.00
-86.00
-76.00
-60.00
-86.00
-76.00
-60.00
-95.00
-60.00
-76.00
-60.00
-95.00
-60.00
-95.00
-95.00
-60.00
-95.00
-60.00
-95.00
-95.00
-95.00
-93.00
-93.00
-76.00
-76.00
-60.00
-76.00
-60.00
-40.00
-40.00
-40.00
-28.00
-40.00
-24.00
-16.00
-41.00
-47.00
-49.00
-52.00
-47.00
+62.00
 56.00
+54.00
+56.00
+56.00
+54.00
+56.00
+62.00
+54.00
+62.00
+62.00
+63.00
+59.00
+62.00
+59.00
+59.00
+62.00
+59.00
+62.00
+62.00
+59.00
+59.00
+54.00
+59.00
+54.00
+61.00
+62.00
+56.00
+61.00
+40.00
+40.00
+40.00
+34.00
+41.00
+32.00
+22.00
+47.00
 49.00
-59.00
-29.00
-29.00
-33.00
-29.00
-29.00
-59.00
-37.00
+49.00
 52.00
+28.00
+61.00
+48.00
+61.00
+45.00
+34.00
+35.00
+35.00
+30.00
+59.00
+28.00
+51.00
 34.00
 34.00
 45.00
-43.00
+47.00
 
 [14-6]
 [14-6]
@@ -6738,19 +6739,19 @@ Gruppo 6
 Gruppo 6
 Gruppo 6
 
-35.00
-36.00
-29.00
-30.00
-30.00
-29.00
-29.00
-38.00
-38.00
-21.00
-29.00
-25.00
 34.00
+31.00
+28.00
+34.00
+34.00
+26.00
+22.00
+31.00
+31.00
+21.00
+28.00
+21.00
+33.00
 28.00
 
 [14-6]
@@ -6783,10 +6784,10 @@ Gruppo 6
 
 41.00
 51.00
-51.00
-76.00
-76.00
-60.00
+41.00
+64.00
+63.00
+63.00
 
 14a. Merci per la fabbricazione di malto da birra o birra
 Per l’importazione dei prodotti di seguito elencati non è necessario un PGI.
@@ -8097,43 +8098,43 @@ lordi
 
 4.70
 3.70
-5.00 *
-0.50 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-5.00 *
+7.00 *
+0.70 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
+8.00 *
+0.80 *
+7.00 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-1.20
-1.20
-1.20
-2.75
+1.30 *
+1.30 *
+1.30 *
+3.00 *
 42.00
 0.00
-9.00 *
-16.00
-16.00
+9.00
+18.00 *
+18.00 *
 0.20
-16.00
+18.00 *
 3.00
-0.35
+0.40 *
 57.00
-16.00
-14.00
-17.00
-17.00
-18.00
-19.00
-14.70
-23.95
+18.00 *
+24.00 *
+19.00 *
+23.00 *
+22.00 *
+21.00 *
+18.00 *
+24.30 *
 
 Voce di Aliquota di
 tariffa dazio per
@@ -8183,16 +8184,16 @@ lordi
 1104.1993
 
 4.70
-4.00 *
-0.50 *
-5.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-5.00 *
+8.00 *
+0.70 *
+7.00 *
+8.00 *
+0.80 *
+7.00 *
+8.00 *
+0.80 *
+8.00 *
+8.00 *
 0.00
 0.00
 0.00
@@ -8202,25 +8203,25 @@ lordi
 40.00
 55.00
 51.50
-16.00
+18.00 *
 0.00
 43.00
-0.90 *
+0.90
 0.00
 0.00
-16.00
+18.00 *
 0.00
 0.10
-16.00
-16.00
-12.00
-23.20 *
-15.00
-17.00
-11.70
-17.00
+18.00 *
+18.00 *
+13.00 *
+23.20
+17.00 *
+21.00 *
+17.00 *
+20.00 *
 20.00
-23.00
+21.00 *
 
 Voce di Aliquota di
 tariffa dazio per
@@ -8270,43 +8271,43 @@ lordi
 1104.2220
 
 0.00
-9.00 *
-5.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-5.00 *
-0.50 *
+9.00
+7.00 *
+8.00 *
+0.80 *
+8.00 *
+8.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
 0.00
 0.00
 0.00
 0.00
 0.00
-16.00
-16.00
-16.00
-6.00
-12.00
-16.00
-2.25 *
-16.00
-16.00
-16.00
+18.00 *
+18.00 *
+18.00 *
+6.50 *
+13.00 *
+18.00 *
+2.25
+18.00 *
+18.00 *
+18.00 *
 3.00
 0.00
-16.00
-12.00
-16.00
-0.35
-11.00 *
+18.00 *
+13.00 *
+18.00 *
+0.40 *
+15.00 *
 1.70
-14.00 *
+16.00 *
 20.00
-18.00
-17.00
+19.00 *
+21.00 *
 20.00
 
 Voce di Aliquota di
@@ -8357,47 +8358,47 @@ lordi
 1104.2230
 
 3.70
-9.00 *
-5.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.50 *
-5.00 *
+9.00
+7.00 *
+0.80 *
+8.00 *
+7.00 *
+0.80 *
+8.00 *
+8.00 *
+0.70 *
+8.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00
-12.00
-12.00
-0.35
-1.80
+13.00 *
+13.00 *
+13.00 *
+0.40 *
+1.95 *
 0.00
-16.00
+18.00 *
 0.00
 0.00
 7.00
 0.10
-16.00
-12.00
-0.35
-1.60
-17.00
-19.00
-17.00
-24.50 *
+18.00 *
+13.00 *
+0.40 *
+1.80 *
+20.00 *
+29.00 *
+24.00 *
+24.50
 0.00
-19.00
-20.00
-14.70
+20.00 *
+22.00 *
+17.00 *
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 19 mag. 2017, in vigore dal 1° giu. 2017
-(RU 2017 3209).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 19 giu. 2017, in vigore dal 1° lug. 2017
+(RU 2017 3603).
 
 59
 
@@ -8469,14 +8470,14 @@ lordi
 60
 
 8.00
-23.95
+24.30 *
 2.70
-7.70 *
-2.70
+10.00 *
+1.70 *
 0.00
 3.70
 24.35
-0.00 *
+0.00
 43.75
 0.10
 0.10
@@ -8583,11 +8584,11 @@ lordi
 1512.1110
 1512.2910
 
-26.25 *
-20.00
+26.25
+21.00 *
 0.00
 0.00
-3.70
+1.70 *
 0.00
 4.70
 18.65
@@ -8597,10 +8598,10 @@ lordi
 6.70
 0.10
 50.05
-0.00
+7.00 *
 0.10
 60.00
-0.00
+7.00 *
 0.10
 60.00
 0.00
@@ -8698,13 +8699,13 @@ lordi
 1512.1911
 1513.1110
 
-16.00
-22.00
+21.00 *
+19.00 *
 8.70
-9.70
-4.70
+19.70 *
+1.70 *
 1.70
-0.00 *
+0.00
 0.10
 0.10
 0.10
@@ -8740,7 +8741,7 @@ lordi
 13.70
 5.70
 0.00
-4.00
+5.00 *
 0.00
 0.00
 0.00
@@ -8828,10 +8829,10 @@ lordi
 0.00
 0.10
 52.90
-0.00
+7.00 *
 0.10
 52.90
-0.00
+7.00 *
 0.10
 58.30
 1.70
@@ -8907,13 +8908,13 @@ lordi
 0.00
 0.00
 0.00
+1.00 *
 0.00
 0.00
-0.00
-9.00
-0.00
+15.00 *
 0.00
 0.00
+2.00 *
 11.70
 8.70
 0.00
@@ -8956,16 +8957,16 @@ lordi
 0.00
 0.00
 0.00
-0.00
+1.00 *
 8.70
-0.00
+15.00 *
 0.00
 4.00
 0.00
+2.00 *
 0.00
-0.00
-5.00 *
-161.20
+4.00 *
+161.45 *
 11.70
 0.00
 
@@ -9006,14 +9007,14 @@ lordi
 0.00
 0.00
 0.00
-9.00
+14.00 *
 0.00
-1.00
+3.00 *
 0.00
 0.00
 2.70
-0.00 *
-6.90 *
+0.00
+7.75 *
 17.70
 
 Voce di Aliquota di
@@ -9050,17 +9051,17 @@ lordi
 0.00
 0.00
 0.00
-1.70
+9.00 *
 0.00
 0.00
-13.00
-12.00 *
+15.00 *
+3.00 *
 0.00
 0.00
-7.00
+2.00 *
 0.00
-6.90 *
-6.90 *
+7.75 *
+7.75 *
 0.00
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9820,7 +9821,6 @@ Allegato 7
 (art. 53)
 
 Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
 …49
 
 49
