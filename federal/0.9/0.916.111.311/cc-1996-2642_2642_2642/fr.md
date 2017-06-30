@@ -4,17 +4,18 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20150701-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.916.111.311
 Texte original
+
+0.916.111.311
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2015)
+(Etat le 1er juillet 2017)
 
 Préambule
 Les signataires du présent Accord,
@@ -881,26 +882,26 @@ qu’il le faut pour procéder à sa liquidation et il dispose alors des pouvoir
 les fonctions nécessaires à cette fin.
 5) Le Conseil notifie au dépositaire toute décision prise au titre du par. 2 ou du
 par. 3 du présent article.
-Art. 34
 
-Rapports entre le Préambule et la Convention
-
-La présente Convention comprend le Préambule de l’Accord international sur les
-céréales de 1995.
 6
 
 Prorogée par les D du Conseil international des céréales des 13/14 juin 2005, jusqu’au
 30 juin 2007 (RO 2005 2597), du 11 juin 2007, jusqu’au 30 juin 2009 (RO 2007 3349),
 du 8 juin 2009, jusqu’au 30 juin 2011 (RO 2009 5385), du 6 juin 2011, jusqu’au
-30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 (RO 2013 2313) et du 8 juin 2015,
-jusqu'au 30 juin 2017 (RO 2015 2577).
+30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 (RO 2013 2313), du 8 juin 2015, jusqu'au 30 juin 2017 (RO 2015 2577) et du 5 juin 2017 jusqu'au 30 juin 2019
+(RO 2017 3965).
 
 17
 
 0.916.111.311
+Art. 34
 
 Production agricole
 
+Rapports entre le Préambule et la Convention
+
+La présente Convention comprend le Préambule de l’Accord international sur les
+céréales de 1995.
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leur gouvernement,
 ont signé la présente Convention à la date qui figure en regard de leur signature.
 Etabli à Londres, le septième jour de décembre mille neuf cent quatre-vingt-quatorze, les textes de la présente Convention en langues anglaise, espagnole, française
@@ -913,10 +914,11 @@ et russe faisant également foi.
 
 Céréales. Ac. international de 1995
 
-Annexe de la Convention sur le commerce des céréales de 1995
+Annexe
 
 Voix des membres conformément à l’art. 11
 (du 1er juillet 1995 au 30 juin 1998)
+
 Section A
 Afrique du sud
 Algérie
@@ -1120,6 +1122,7 @@ Algérie
 Argentine
 Australie
 Canada
+Communauté européenne
 Corée (Sud)
 Cuba
 Hongrie
@@ -1132,7 +1135,6 @@ Saint-Siège
 Suisse
 Tunisie
 Turquie
-Communauté européenne
 
 7
 
@@ -1153,7 +1155,8 @@ relative à l’aide alimentaire de 19998
 22
 
 [RO 2002 4110]. Lors de la cent sixième session du Comité de l’aide alimentaire, tenue à
-Londres, le 11 juin 2012, le Comité et les Etats parties ont constaté que la Convention relative à l’aide alimentaire de 1999 expire le 30 juin 2012 et ont convenu d’y mettre fin.
-Par conséquent la Convention est abrogée à partir du 30 juin 2012 (voir RO 2012 7485).
-La Convention du 25 avril 2012 relative à l’assistance alimentaire entre en vigueur
-le 1er janv. 2013 (RS 0.916.111.312).
+Londres, le 11 juin 2012, le Comité et les Etats parties ont constaté que la Conv. relative à
+l’aide alimentaire de 1999 expire le 30 juin 2012 et ont convenu d’y mettre fin. Par
+conséquent la Conv. est abrogée à partir du 30 juin 2012 (voir RO 2012 7485).
+La Conv. du 25 avril 2012 relative à l’assistance alimentaire entre en vigueur le
+1er janv. 2013 (RS 0.916.111.312).
