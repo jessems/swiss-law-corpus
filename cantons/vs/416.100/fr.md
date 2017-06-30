@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/94715/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/94716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 sur les allocations de formation (bourses et
 prêts d'études) *
 (OAF)
-du 24.06.2011 (état 01.07.2016)
+du 24.06.2011 (état 01.07.2017)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi sur les allocations de formation du 18 novembre 2010;
@@ -59,11 +59,11 @@ Calcul de l'allocation
 Les éléments pris en compte dans le calcul de l’allocation sont les suivants:
 1
 
-a)
+a) * les frais maximums admis en fonction du type de formation figurant
+dans l'annexe 1 de la présente ordonnance. Pour les formations s'effectuant à l'étranger, lorsque le niveau de vie y est inférieur à celui de
+la Suisse, le montant des frais maximums admis est adapté au niveau
+de vie du lieu de formation;
 b)
-
-les frais maximums admis en fonction du type de formation figurant
-dans l'annexe 1 de la présente ordonnance;
 les ressources financières du requérant, soit:
 1.
 les revenus personnels,
@@ -71,7 +71,6 @@ les revenus personnels,
 le cinq pour cent de la fortune nette,
 3.
 la contribution des parents.
-
 L’allocation est calculée sur la base des frais maximums admis, déduction
 faite des ressources financières du requérant.
 2
@@ -337,17 +336,22 @@ Art. 15
 
 Remboursement des prêts et paiement des intérêts
 
-L’obligation de remboursement des prêts débute dès la troisième année
-civile suivant la fin des études. *
+L'obligation de remboursement des prêts débute dès la troisième année
+civile suivant la fin des études. La fin des études correspond à la fin de la
+formation pour laquelle les prêts ont été octroyés; la formation doit être
+considérée par domaine d'études. En cas d'interruption de la formation durant plus d'une année, la formation est considérée comme terminée, sauf si
+des circonstances exceptionnelles justifient l'interruption. *
 1
 
-Pour les doctorats, l’obligation de rembourser débute dès la sixième année civile après le début du doctorat. *
+Pour les doctorats, la durée maximale de formation est de trois ans,
+après ce délai la formation est considérée comme terminée. *
 1bis
 
 Le remboursement des prêts doit être effectué dans un délai maximum
-de dix ans. Les mensualités minimales sont fixées par le Service en charge
-des allocations de formation. Les mensualités sont d’au moins 300 francs
-les trois premières années et d’au moins 400 francs par la suite. *
+de dix ans. Le montant minimal à rembourser annuellement est fixé par le
+service en charge des allocations de formation. Il est calculé sur la base
+d'un remboursement linéaire sur dix ans mais est d'au moins 3'600 francs
+les trois premières années et d'au moins 4'800 francs par la suite. *
 1ter
 
 Les prêts sont accordés sans intérêt jusqu’au début de l’obligation de
@@ -364,10 +368,9 @@ Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter
 du contrat de prêt.
 3
 
-Pour un requérant ayant travaillé au moins deux ans après la fin de sa
-formation et qui débute une nouvelle formation, les mensualités peuvent
-être suspendues sur demande dûment motivée. Les intérêts des prêts dont
-les mensualités ont été suspendues continuent à courir. *
+En cas de reprise de formation, les mensualités peuvent être suspendues
+sur demande dûment motivée. Les intérêts des prêts dont les mensualités
+ont été suspendues continuent à courir. *
 4
 
 7
@@ -378,9 +381,8 @@ Art. 16
 
 Présentation des demandes
 
-Les demandes d’allocation doivent être adressées au service en charge
-des allocations de formation, en principe, avant le début de la formation,
-mais au plus tard dans les délais suivants: *
+Les demandes d'allocation doivent être adressées au moyen des formulaires officiels de l'année de formation au service en charge des allocations,
+au plus tard dans les délais suivants: *
 1
 
 a) * jusqu'au 30 novembre pour l'année scolaire complète ou pour le semestre d'automne;
@@ -415,11 +417,15 @@ En principe, les demandes sont traitées dans leur ordre d’arrivée. *
 
 Art. 17
 
-Notification des décisions
+Notification des décisions et versement *
 
 En principe, les décisions sont notifiées dans un délai de trois mois à
 compter du dépôt de la demande complète. *
 1
+
+L'allocation est versée au bénéficiaire, à son représentant légal ou à ses
+parents, à l'exception des personnes au bénéfice de l'aide sociale pour lesquelles l'allocation peut être versée à l'institution sociale qui les suit. *
+2
 
 Art. 18
 
@@ -525,63 +531,63 @@ Besoins minimaux admis
 
 1
 
-Fr. 35'000
+Fr. 38'000 *
 
 2
 
-Fr. 46'500
+Fr. 50'000 *
 
 3
 
-Fr. 57'000
+Fr. 60'000 *
 
 4
 
-Fr. 66'000
+Fr. 69'000 *
 
 5
 
-Fr. 75'500
+Fr. 78'000 *
 
 8
 
-Fr. 83'500
+Fr. 86'000 *
 
 7
 
-Fr. 91'500
+Fr. 94'000 *
 
 8
 
-Fr. 99'500
+Fr. 102'000 *
 
 9
 
-Fr. 107'500
+Fr. 110'000 *
 
 10
 
-Fr. 115'500
+Fr. 118'000 *
 
 11
 
-Fr. 123'500
+Fr. 126'000 *
 
 12
 
-Fr. 132'000
+Fr. 134'000 *
 
 13
 
-Fr. 140'000
+Fr. 142'000 *
 
 14
 
-Fr. 148'000
+Fr. 150'000 *
 
 15
 
-Fr. 156'000
+Fr. 158'000 *
 
 10
 
@@ -902,6 +908,34 @@ Art. A2-1
 
 01.07.2016
 
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
 Art. A1-1 al. 1,
 Tableau, "Repas
 de midi à
@@ -922,6 +956,26 @@ Tableau, "Repas
 de midi hors
 domicile" / "Frais
 maximum admis"
+Art. 4 al. 1, a)
+Art. 15 al. 1
+Art. 15 al. 1bis
+Art. 15 al. 1ter
+Art. 15 al. 4
+Art. 16 al. 1
+Art. 17
+Art. 17 al. 2
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Besoins minimaux
+admis"
 
 12
 
@@ -982,8 +1036,193 @@ modifié
 
 BO/Abl. 27/2016
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
 BO/Abl. 37/2014
 BO/Abl. 27/2016
+
+416.100
+Décision
+23.08.2017
+
+Entrée en
+vigueur
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+Elément
+
+Modification
+
+Source publication
+
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "11" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "12" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "13" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "14" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "15" /
+"Besoins minimaux
+admis"
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+modifié
+
+BO/Abl. 35/2017
+
+13
 
 416.100
 
@@ -1015,10 +1254,13 @@ Art. 4
 01.08.2014
 01.08.2014
 
+Art. 4 al. 1, a)
 Art. 5
 
+23.08.2017
 03.09.2014
 
+01.07.2017
 01.08.2014
 
 Art. 6
@@ -1127,25 +1369,24 @@ Art. 14
 01.08.2014
 
 Art. 15 al. 1
+Art. 15 al. 1
+Art. 15 al. 1bis
 Art. 15 al. 1bis
 Art. 15 al. 1ter
-Art. 15 al. 2
-Art. 15 al. 2bis
-Art. 15 al. 4
 
 03.09.2014
+23.08.2017
 03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
+23.08.2017
 03.09.2014
 
 01.08.2014
+01.07.2017
 01.08.2014
+01.07.2017
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
+
+14
 
 Modification
 
@@ -1160,6 +1401,7 @@ BO/Abl. 27/2011
 modifié
 révisé
 totalement
+modifié
 révisé
 totalement
 révisé
@@ -1198,10 +1440,9 @@ introduit
 révisé
 totalement
 modifié
-introduit
-introduit
 modifié
 introduit
+modifié
 introduit
 
 BO/Abl. 37/2014
@@ -1209,6 +1450,7 @@ BO/Abl. 37/2014
 
 BO/Abl. 37/2014
 
+BO/Abl. 35/2017
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1243,43 +1485,64 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+BO/Abl. 35/2017
 BO/Abl. 37/2014
+BO/Abl. 35/2017
 BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-
-13
 
 416.100
 Elément
 
 Décision
 
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2bis
+Art. 15 al. 4
+Art. 15 al. 4
+Art. 16 al. 1
 Art. 16 al. 1
 Art. 16 al. 1, a)
 Art. 16 al. 1, b)
 Art. 16 al. 5
 Art. 16 al. 6
+Art. 17
 Art. 17 al. 1
+Art. 17 al. 2
 Art. A1-1
 
+23.08.2017
+03.09.2014
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
 03.09.2014
 03.09.2014
 03.09.2014
 03.09.2014
+23.08.2017
 03.09.2014
-03.09.2014
+23.08.2017
 20.06.2012
 
 Entrée en
 vigueur
+01.07.2017
+01.08.2014
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
 01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2017
 01.08.2014
-01.08.2014
+01.07.2017
 01.09.2012
 
 Art. A1-1
@@ -1312,29 +1575,22 @@ Art. A2-1
 
 22.06.2016
 
-Art. A2-1
-
-14
-
-Modification
-
-Source publication
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 27/2012
-
 01.07.2016
 
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 abrogé
+titre modifié
 modifié
+introduit
 révisé
 totalement
 révisé
@@ -1371,16 +1627,230 @@ BO/Abl. 27/2016
 
 BO/Abl. 27/2012
 
+Art. A2-1
+
 03.09.2014
 
 01.08.2014
 
-révisé
-totalement
-révisé
-totalement
+Art. A2-1 al. 1,
+23.08.2017
+Tableau, "1" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+23.08.2017
+Tableau, "2" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+23.08.2017
+Tableau, "3" /
+"Besoins minimaux
+admis"
 
+01.07.2017
+
+révisé
+totalement
+révisé
+totalement
+modifié
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+ter
+
+Modification
+
+Source publication
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 27/2012
 BO/Abl. 37/2014
 BO/Abl. 27/2016
 
 BO/Abl. 37/2014
+BO/Abl. 35/2017
+
+15
+
+416.100
+Elément
+
+Décision
+
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "11" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "12" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "13" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "14" /
+"Besoins minimaux
+admis"
+Art. A2-1 al. 1,
+Tableau, "15" /
+"Besoins minimaux
+admis"
+
+16
+
+Modification
+
+Source publication
+
+23.08.2017
+
+Entrée en
+vigueur
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+modifié
+
+BO/Abl. 35/2017

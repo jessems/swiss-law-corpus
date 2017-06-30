@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Ausbildungsbeiträge (Stipendien und Ausbildungsdarlehen)"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/94715/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/94716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Ausbildungsbeiträge (Stipendien und
 Ausbildungsdarlehen) *
 (VAB)
-vom 24.06.2011 (Stand 01.07.2016)
+vom 24.06.2011 (Stand 01.07.2017)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Gesetz über die Ausbildungsbeiträge vom 18. November
@@ -60,10 +60,10 @@ Bei der Berechnung des Ausbildungsbeitrags werden folgende Elemente
 hinzugezogen:
 1
 
-a)
+a) * die anerkannten Höchstkosten je nach Art der Ausbildung gemäss Anhang 1 der vorliegenden Verordnung. Bei Ausbildungen im Ausland, in
+dem der Lebensstandard unter jenem in der Schweiz liegt, werden die
+anerkannten Höchstkosten an die Lebenshaltungskosten am Ausbildungsort angepasst;
 b)
-
-die anerkannten Höchstkosten je nach Art der Ausbildung gemäss Anhang 1 der vorliegenden Verordnung;
 die finanziellen Mittel des Antragstellers, namentlich:
 1.
 die persönlichen Einkünfte,
@@ -71,7 +71,6 @@ die persönlichen Einkünfte,
 fünf Prozent des Nettovermögens sowie,
 3.
 der Beitrag der Eltern.
-
 Der Ausbildungsbeitrag errechnet sich gestützt auf die anerkannten
 Höchstkosten nach Abzug der finanziellen Mittel des Antragstellers.
 2
@@ -100,18 +99,18 @@ Stipendien, wobei eine Franchise von 30 Prozent, mindestens
 aber 6'000 Franken abgezogen werden. Erfüllt ein Antragsteller
 die Bestimmungen von Artikel 12 der vorliegenden Verordnung,
 liegt die Mindestfranchise bei 30'000 Franken,
-2.
-Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete
-Bruttoeinkommen sowie das erwirtschaftete Einkommen seines
-Partners für jenes Jahr, für das eine Hilfe beantragt wird; dies
-nach Abzug einer Franchise von 50 Prozent, wobei aber mindestens 12'000 Franken abgezogen werden; Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000 Franken,
 
 416.100
-3.
+2.
 
 b)
 c)
 
+Falls es sich um einen verheirateten oder in eingetragener Partnerschaft lebenden Antragsteller handelt: das erwirtschaftete
+Bruttoeinkommen sowie das erwirtschaftete Einkommen seines
+Partners für jenes Jahr, für das eine Hilfe beantragt wird; dies
+nach Abzug einer Franchise von 50 Prozent, wobei aber mindestens 12'000 Franken abgezogen werden; Erfüllt ein Antragsteller die Bestimmungen von Artikel 12 der vorliegenden Verordnung, liegt die Mindestfranchise bei 45'000 Franken,
+3.
 Falls es sich um einen Vollwaisen handelt: das erwirtschaftete
 Bruttoeinkommen für jenes Jahr, für das eine Hilfe beantragt
 wird; dies nach Abzug einer Franchise von 30 Prozent, wobei
@@ -153,13 +152,13 @@ der beiden Elternteile separat berechnet.
 Leistet ein Elternteil gerichtlich festgelegte Unterhaltsbeiträge an den Antragsteller, so wird das Einkommen dieses Elternteils nicht berücksichtigt.
 4
 
+3
+
+416.100
 Vorbehalten bleibt die massgebende Steuerperiode bei Sondergesuchen
 gemäss Artikel 6b der vorliegenden Verordnung.
 5
 
-3
-
-416.100
 Art. 6a *
 
 Aufgewertetes Brutto- und Nettovermögen
@@ -337,26 +336,25 @@ Art. 15
 
 Rückzahlung von Darlehen und Begleichung der Zinsen
 
-Die Rückzahlungspflicht für Darlehen beginnt im dritten Jahr nach Abschluss des Studiums. *
+Die Rückzahlungspflicht für Darlehen beginnt im dritten Jahr nach Abschluss des Studiums. Der Abschluss des Studiums entspricht dem Abschluss der Ausbildung, für welche die Darlehen gewährt wurden; die Ausbildung ist nach Fachbereichen zu betrachten. Wird die Ausbildung länger
+als ein Jahr unterbrochen, so gilt sie als abgeschlossen, es sei denn, die
+Unterbrechung ist durch ausserordentliche Umstände gerechtfertigt. *
 1
 
-Für Doktoranden beginnt die Rückzahlungspflicht im sechsten Jahr nach
-Beginn des Doktorats. *
+Für Doktorate beträgt die maximale Ausbildungsdauer drei Jahre. Danach wird die Ausbildung als abgeschlossen betrachtet. *
 1bis
 
 Die Rückerstattung der Darlehen muss innerhalb einer Frist von maximal
-zehn Jahren erfolgt sein. Die monatlichen Mindestraten werden von der für
-die Ausbildungsbeiträge zuständigen Dienststelle festgelegt. Die Monatsraten betragen mindestens 300 Franken für die ersten drei Jahre und von
-mindestens 400 Franken für die darauffolgenden Jahre. *
+zehn Jahren erfolgt sein. Sie wird auf der Grundlage einer linearen Rückerstattung über zehn Jahre berechnet, beträgt aber mindestens 3'600 Franken in den ersten drei Jahren und anschliessend mindestens 4'800 Franken. *
 1ter
-
-Bis zum Beginn der Rückzahlungspflicht werden die Darlehen zinslos
-gewährt. Ab Beginn der Rückzahlungspflicht gilt ein Zinssatz von drei Prozent. *
-2
 
 7
 
 416.100
+Bis zum Beginn der Rückzahlungspflicht werden die Darlehen zinslos
+gewährt. Ab Beginn der Rückzahlungspflicht gilt ein Zinssatz von drei Prozent. *
+2
+
 Der in Absatz 2 des vorliegenden Artikels erwähnte Zinssatz ist mit den
 von den Banken angewandten Zinssätzen für Ausbildungskredite nach Artikel 21 Absatz 3 des GAB zu vergleichen. *
 2bis
@@ -365,8 +363,7 @@ Der Zins wird am Ende jedes Jahres berechnet und dem Schuldner mitgeteilt. Die a
 fünf Jahren nach Beginn der Rückzahlungspflicht aber spätestens nach Ablauf des Darlehensvertrags fällig.
 3
 
-Wenn ein Antragsteller, der nach Abschluss seiner Ausbildung mindestens
-zwei Jahre lang einer Erwerbstätigkeit nachgegangen ist, eine neue Ausbildung antritt, können die Monatsraten auf begründetes Gesuch hin ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen fällig. *
+Bei Wiederaufnahme einer Ausbildung können die Monatsraten auf begründetes Gesuch hin ausgesetzt werden. Die Zinsen der sistierten Monatsraten bleiben hingegen fällig. *
 4
 
 4 Verfahren
@@ -374,8 +371,7 @@ Art. 16
 
 Einreichen der Gesuche
 
-Die Gesuche für Ausbildungsbeiträge müssen der für die Ausbildungsbeiträge zuständigen Dienststelle grundsätzlich vor Beginn der Ausbildung
-aber spätestens vor Ablauf folgender Fristen eingereicht werden: *
+Die Gesuche um Ausbildungsbeiträge müssen bei der zuständigen Dienststelle mittels der offiziellen Formulare für das jeweilige Ausbildungsjahr eingereicht werden. Dabei gelten folgende Fristen: *
 1
 
 a) * bis 30. November für das Herbstsemester oder für das ganze Schuljahr;
@@ -411,11 +407,16 @@ Die Gesuche werden grundsätzlich in der Reihenfolge ihres Eingangs bearbeitet. 
 416.100
 Art. 17
 
-Zustellung der Beschlüsse
+Zustellung der Beschlüsse und Überweisung *
 
 Grundsätzlich werden die Entscheide innerhalb von drei Monaten nach
 Einreichen des vollständigen Gesuchs eröffnet. *
 1
+
+Der Ausbildungsbeitrag wird der begünstigten Person, ihrem gesetzlichen
+Vertreter oder ihren Eltern überwiesen. Dies mit Ausnahme der Sozialhilfeempfänger, für welche der Ausbildungsbeitrag der zuständigen sozialen
+Einrichtung überwiesen werden kann. *
+2
 
 Art. 18
 
@@ -458,14 +459,6 @@ Maximal anerkannte Kosten
 Mittagessen zuhause
 
 Fr. 4'000 *
-
-Mittagessen auswärts
-
-Fr. 6'000 *
-
-Unterkunft und Verpflegung ausser- Fr. 10'500
-halb der Familie im Kanton
-
 9
 
 416.100
@@ -473,6 +466,12 @@ Kosten für die Ausbildung inklusive
 
 Maximal anerkannte Kosten
 
+Mittagessen auswärts
+
+Fr. 6'000 *
+
+Unterkunft und Verpflegung ausser- Fr. 10'500
+halb der Familie im Kanton
 Unterkunft und Verpflegung ausser- Fr. 12'000
 halb des Kantons
 Tertiäre Schulen (namentlich Fachhochschulen, Universitäten, eidg. Technische Hochschulen):
@@ -516,68 +515,68 @@ Anzahl im Haushalt lebender Per- Anerkannte Minimalbedürfnisse
 sonen
 1
 
-Fr. 35'000
+Fr. 38'000 *
 
 2
 
-Fr. 46'500
-
-3
-
-Fr. 57'000
-
-4
-
-Fr. 66'000
-
-5
-
-Fr. 75'500
+Fr. 50'000 *
 
 10
 
 416.100
 Anzahl im Haushalt lebender Per- Anerkannte Minimalbedürfnisse
 sonen
+3
+
+Fr. 60'000 *
+
+4
+
+Fr. 69'000 *
+
+5
+
+Fr. 78'000 *
+
 6
 
-Fr. 83'500
+Fr. 86'000 *
 
 7
 
-Fr. 91'500
+Fr. 94'000 *
 
 8
 
-Fr. 99'500
+Fr. 102'000 *
 
 9
 
-Fr. 107'500
+Fr. 110'000 *
 
 10
 
-Fr. 115'500
+Fr. 118'000 *
 
 11
 
-Fr. 123'500
+Fr. 126'000 *
 
 12
 
-Fr. 132'500
+Fr. 134'000 *
 
 13
 
-Fr. 140'000
+Fr. 142'000 *
 
 14
 
-Fr. 148'000
+Fr. 150'000 *
 
 15
 
-Fr. 156'000
+Fr. 158'000 *
 
 11
 
@@ -874,6 +873,34 @@ Inkrafttreten
 
 01.07.2016
 
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+23.08.2017
+
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
 Element
 Art. A1-1
 Art. A2-1
@@ -905,6 +932,29 @@ auswärts" /
 "Maximal
 anerkannte
 Kosten"
+Art. 4 Abs. 1, a)
+Art. 15 Abs. 1
+Art. 15 Abs. 1bis
+Art. 15 Abs. 1ter
+Art. 15 Abs. 4
+Art. 16 Abs. 1
+Art. 17
+Art. 17 Abs. 2
+Art. A2-1 Abs. 1,
+Tabelle, "1" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "2" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "3" /
+"Anerkannte
+Minimalbedürfnisse
+"
 
 Änderung
 totalrevidiert
@@ -928,7 +978,208 @@ geändert
 
 BO/Abl. 27/2016
 
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
 13
+
+416.100
+Beschluss
+23.08.2017
+
+Inkrafttreten
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+23.08.2017
+
+01.07.2017
+
+14
+
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "4" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "5" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "6" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "7" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "8" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "9" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "11" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "12" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "13" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "14" /
+"Anerkannte
+Minimalbedürfnisse
+"
+
+Änderung
+geändert
+
+Quelle Publikation
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+geändert
+
+BO/Abl. 35/2017
+
+416.100
+Beschluss
+23.08.2017
+
+Inkrafttreten
+01.07.2017
+
+Element
+Änderung
+Art. A2-1 Abs. 1,
+geändert
+Tabelle, "15" /
+"Anerkannte
+Minimalbedürfnisse
+"
+
+Quelle Publikation
+BO/Abl. 35/2017
+
+15
 
 416.100
 
@@ -938,6 +1189,7 @@ Erlass
 Erlasstitel
 Art. 3 Abs. 1
 Art. 4
+Art. 4 Abs. 1, a)
 Art. 5
 Art. 6
 Art. 6a
@@ -972,27 +1224,27 @@ Art. 13
 Art. 13a
 Art. 14
 Art. 15 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 1bis
+Art. 15 Abs. 1bis
+Art. 15 Abs. 1ter
 Art. 15 Abs. 1ter
 Art. 15 Abs. 2
 Art. 15 Abs. 2bis
 Art. 15 Abs. 4
+Art. 15 Abs. 4
+Art. 16 Abs. 1
 Art. 16 Abs. 1
 Art. 16 Abs. 1, a)
-Art. 16 Abs. 1, b)
-Art. 16 Abs. 5
-Art. 16 Abs. 6
-Art. 17 Abs. 1
-Art. A1-1
-Art. A1-1
 
-14
+16
 
 Beschluss
 24.06.2011
 03.09.2014
 03.09.2014
 03.09.2014
+23.08.2017
 03.09.2014
 03.09.2014
 03.09.2014
@@ -1027,18 +1279,17 @@ Beschluss
 03.09.2014
 03.09.2014
 03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
 03.09.2014
 03.09.2014
 03.09.2014
+23.08.2017
 03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-03.09.2014
-20.06.2012
+23.08.2017
 03.09.2014
 
 Inkrafttreten
@@ -1046,6 +1297,7 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1080,18 +1332,17 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
 01.08.2014
 01.08.2014
 01.08.2014
+01.07.2017
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.09.2012
+01.07.2017
 01.08.2014
 
 Änderung
@@ -1099,6 +1350,7 @@ Erstfassung
 geändert
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 totalrevidiert
 eingefügt
@@ -1133,25 +1385,25 @@ aufgehoben
 eingefügt
 totalrevidiert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
 
 Quelle Publikation
 BO/Abl. 27/2011
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+BO/Abl. 35/2017
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
@@ -1186,22 +1438,29 @@ BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
 BO/Abl. 37/2014
 BO/Abl. 37/2014
 BO/Abl. 37/2014
+BO/Abl. 35/2017
 BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 37/2014
-BO/Abl. 27/2012
+BO/Abl. 35/2017
 BO/Abl. 37/2014
 
 416.100
 Element
+Art. 16 Abs. 1, b)
+Art. 16 Abs. 5
+Art. 16 Abs. 6
+Art. 17
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. A1-1
+Art. A1-1
 Art. A1-1 Abs. 1,
 Tabelle,
 "Mittagessen
@@ -1232,17 +1491,64 @@ anerkannte
 Kosten"
 Art. A2-1
 Art. A2-1
+Art. A2-1 Abs. 1,
+Tabelle, "1" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "2" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "3" /
+"Anerkannte
+Minimalbedürfnisse
+"
 
 Beschluss
+03.09.2014
+03.09.2014
+03.09.2014
+23.08.2017
+03.09.2014
+23.08.2017
+20.06.2012
+03.09.2014
 22.06.2016
 
 Inkrafttreten
+01.08.2014
+01.08.2014
+01.08.2014
+01.07.2017
+01.08.2014
+01.07.2017
+01.09.2012
+01.08.2014
 01.07.2016
 
 Änderung
 geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
 
 Quelle Publikation
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 37/2014
+BO/Abl. 35/2017
+BO/Abl. 27/2012
+BO/Abl. 37/2014
 BO/Abl. 27/2016
 
 22.06.2016
@@ -1271,14 +1577,207 @@ BO/Abl. 27/2016
 
 20.06.2012
 03.09.2014
+23.08.2017
 
 01.09.2012
 01.08.2014
+01.07.2017
 
 totalrevidiert
 totalrevidiert
+geändert
 
 BO/Abl. 27/2012
 BO/Abl. 37/2014
+BO/Abl. 35/2017
 
-15
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+17
+
+416.100
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "4" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "5" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "6" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "7" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "8" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "9" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "11" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "12" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "13" /
+"Anerkannte
+Minimalbedürfnisse
+"
+Art. A2-1 Abs. 1,
+Tabelle, "14" /
+"Anerkannte
+Minimalbedürfnisse
+"
+
+18
+
+Beschluss
+23.08.2017
+
+Inkrafttreten
+01.07.2017
+
+Änderung
+geändert
+
+Quelle Publikation
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+23.08.2017
+
+01.07.2017
+
+geändert
+
+BO/Abl. 35/2017
+
+416.100
+Element
+Beschluss
+Art. A2-1 Abs. 1,
+23.08.2017
+Tabelle, "15" /
+"Anerkannte
+Minimalbedürfnisse
+"
+
+Inkrafttreten
+01.07.2017
+
+Änderung
+geändert
+
+Quelle Publikation
+BO/Abl. 35/2017
+
+19
