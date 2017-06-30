@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.2"
 title: "Organisationsverordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2014-03-01"
-source: "https://zh.odat.ch/cc/172.110.2-084.html"
+version: "2017-07-01"
+source: "https://zh.odat.ch/cc/172.110.2-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23921"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -90,7 +90,7 @@ Die Verordnung schafft die Voraussetzungen für die Erfüllung der folgenden Dir
 
 <sup>1</sup> Die Leiter/innen der Ämter und der Rekursabteilung sind dem/der Direktionsvorsteher/in unterstellt.
 
-<sup>2</sup> Die Leiter/innen der Vollzugsaufgaben sind dem/der Stellvertreter/in des Generalsekretärs / der Generalsekretärin unterstellt. Davon ausgenommen sind die Eichämter, für welche er/sie die entsprechende Aufsicht sicherstellt.[^4]
+<sup>2</sup> Die Leiter/innen der Vollzugsaufgaben sind dem/der Stellvertreter/in des Generalsekretärs /der Generalsekretärin unterstellt. Davon ausgenommen sind die Eichämter, für welche er/sie die entsprechende Aufsicht sicherstellt.[^4]
 
 ###### § 6 Orientierung der Direktion
 
@@ -166,7 +166,7 @@ Nähere Einzelheiten zur Zusammenarbeit zwischen Direktion und Verwaltungseinhei
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-# Anhang
+# Anhang[^8]
 
 # Ausgabenkompetenzen
 
@@ -176,7 +176,7 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 |---|---|
 | Neue oder gebundene einmalige Ausgaben | bis Fr. 250 000 |
 | Neue oder gebundene wiederkehrende Ausgaben | bis Fr. 50 000 pro Jahr |
-| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV aufgeführten Konten zu verbuchen sind | unbegrenzt |
+| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV<sup>[^5]</sup> aufgeführten Konten zu verbuchen sind (ohne Konten 3133, 3153, 3158) Konten 3133, 3153, 3158 | unbegrenzt bis Fr. 200 000 pro Jahr |
 | Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden | unbegrenzt |
 
 - 2. Die Rekursabteilung und das Passbüro verfügen im Rahmen des Budgets und der erforderlichen Beschlüsse über die folgenden Ausgabenkompetenzen:
@@ -185,8 +185,8 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 |---|---|
 | Neue oder gebundene einmalige Ausgaben | bis Fr. 100 000 |
 | Neue oder gebundene wiederkehrende Ausgaben | bis Fr. 20 000 pro Jahr |
-| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV aufgeführten Konten zu verbuchen sind | bis Fr. 100 000 |
-| Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden | bis Fr. 100 000 |
+| Gebundene wiederkehrende Ausgaben, sofern sie zulasten eines der in Anhang 1 FCV aufgeführten Konten zu verbuchen sind | bis Fr. 80 000 pro Jahr |
+| Gebundene einmalige oder wiederkehrende Ausgaben, sofern sie aufgrund einer der in Anhang 2 FCV aufgeführten Bestimmungen bewilligt werden | bis Fr. 80 000 pro Jahr |
 
 [^1]: OS 67, 574; Begründung siehe ABl 2012-10-12.
 [^2]: LS 172.11.
@@ -195,3 +195,4 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 [^5]: LS 611.2.
 [^6]: LS 177.111.
 [^7]: LS 170.4.
+[^8]: Fassung gemäss Vfg. vom 16. Mai 2017 (OS 72, 370; ABl 2017-05-26). In Kraft seit 1. Juli 2017.
