@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.31"
 title: "Verordnung über die Zulassung zum Studium an der Universität Zürich"
 lang: "de"
-version: "2011-08-01"
-source: "https://zh.odat.ch/cc/415.31-074.html"
+version: "2017-07-01"
+source: "https://zh.odat.ch/cc/415.31-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22399"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,11 +88,15 @@ Als Studierende in Weiterbildungsstudiengängen gelten Personen, die für einen 
 
 <sup>2</sup> Adressänderungen sind innert zehn Tagen der Universität bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht angezeigt wurde.
 
-###### § 14 E-Mail-Konto
+###### § 14[^4] Digitale Infrastruktur
 
-<sup>1</sup> Mit der Immatrikulation wird den Studierenden ein persönliches UniAccess-Konto mit entsprechender E-Mail-Box zugeteilt, welches wöchentlich zu konsultieren ist.
+<sup>1</sup> Für die Zulassung oder das Studium relevante Anordnungen und Entscheide der Universität (wie insbesondere der Leistungsausweis) können postalisch oder elektronisch zugestellt werden. Weitere Informationen werden in geeigneter Weise bekannt gegeben.
 
-<sup>2</sup> Informationen, welche das Studium betreffen, gelten als verbindlich zugestellt, sobald sie von der UniAccess-Mailbox abrufbar sind.
+<sup>2</sup> Die Universität stellt für die elektronische Zustellung die geeignete digitale Infrastruktur zur Verfügung.
+
+<sup>3</sup> Die Studierenden sind verpflichtet, diese digitale Infrastruktur mindestens einmal wöchentlich zu nutzen und Dokumente bzw. Daten gemäss Abs. 1 abzurufen. Diese Daten gelten am siebten Tag, nachdem sie in der digitalen Infrastruktur abrufbar sind, als verbindlich zugestellt, wobei der Eingangstag nicht mitgezählt wird.
+
+<sup>4</sup> Einzelheiten sind im Reglement über die Modalitäten des Immatrikulationsverfahrens und der Semestereinschreibung (RüMIS) geregelt.
 
 ## 3. Abschnitt: Bestimmungen zur Immatrikulation und Zulassung
 
@@ -116,7 +120,7 @@ Als Studierende in Weiterbildungsstudiengängen gelten Personen, die für einen 
 
 ###### § 17 Studium und Behinderung
 
-<sup>1</sup> Bei Vorliegen einer ärztlich bescheinigten Behinderung oder chronischen Krankheit (gemäss Behindertengleichstellungsgesetz, BehiG[^4], Art. 2) ist während des Immatrikulationsverfahrens bei der Beratungsstelle Studium und Behinderung ein Gesuch zur Prüfung der Auswirkung auf studienrelevante Aktivitäten einzureichen.
+<sup>1</sup> Bei Vorliegen einer ärztlich bescheinigten Behinderung oder chronischen Krankheit (gemäss Behindertengleichstellungsgesetz, BehiG[^5], Art. 2) ist während des Immatrikulationsverfahrens bei der Beratungsstelle Studium und Behinderung ein Gesuch zur Prüfung der Auswirkung auf studienrelevante Aktivitäten einzureichen.
 
 <sup>2</sup> Allfällig den Nachteil ausgleichende Massnahmen können nur nach erfolgter Prüfung semesterweise gewährt werden.
 
@@ -214,7 +218,7 @@ Die Exmatrikulation wird vorgenommen:
 
 - a. durch die Universität nach erfolgreichem Abschluss eines Masterstudiengangs, eines Doktoratsstudiums, des Lehrdiploms sowie nach Ablauf des Mobilitätsaufenthalts,
 - b. von der oder dem betreffenden Studierenden, mit Ausnahme der Studierenden in Weiterbildungsstudiengängen, durch schriftliche Erklärung oder persönliche Vorsprache bei der Universität auf Ende des Semesters,
-- c. durch Verfügung der Erweiterten Universitätsleitung aufgrund von Verstössen gegen die Weisungen der Universität, basierend auf der Disziplinarordnung[^5] bzw. dem Reglement zum Schutz vor sexueller Belästigung[^6], oder durch die Universitätsleitung im Falle einer ärztlich attestierten Studierunfähigkeit. Die Universitätsleitung ist befugt, auf Antrag der Fakultät eine vertrauensärztliche Untersuchung anzuordnen und einzuleiten. Wird diese verweigert, entscheidet die Universitätsleitung abschliessend.
+- c. durch Verfügung der Erweiterten Universitätsleitung aufgrund von Verstössen gegen die Weisungen der Universität, basierend auf der Disziplinarordnung[^6] bzw. dem Reglement zum Schutz vor sexueller Belästigung[^7], oder durch die Universitätsleitung im Falle einer ärztlich attestierten Studierunfähigkeit. Die Universitätsleitung ist befugt, auf Antrag der Fakultät eine vertrauensärztliche Untersuchung anzuordnen und einzuleiten. Wird diese verweigert, entscheidet die Universitätsleitung abschliessend.
 
 ###### § 29 Streichung aus der Liste der Studierenden
 
@@ -248,7 +252,7 @@ Werden die Zahlungsfristen für die Bezahlung der Kollegiengeldpauschale und der
 
 ###### § 33 Zulassungsbeschränkung
 
-<sup>1</sup> Für die Zulassung zur Medizinischen Fakultät und zur Vetsuisse-Fakultät gilt zusätzlich die Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich[^7].
+<sup>1</sup> Für die Zulassung zur Medizinischen Fakultät und zur Vetsuisse-Fakultät gilt zusätzlich die Verordnung über die Zulassungsbeschränkungen zu den medizinischen Studiengängen der Universität Zürich[^8].
 
 <sup>2</sup> Die Zulassung kann für Fächer mit Zulassungsbeschränkung verweigert werden.
 
@@ -290,7 +294,7 @@ Werden die Zahlungsfristen für die Bezahlung der Kollegiengeldpauschale und der
 
 ###### § 37 Voraussetzungen
 
-<sup>1</sup> Für die Zulassung müssen die Bedingungen gemäss § 13 Abs. 2 des Universitätsgesetzes[^8] erfüllt sein:
+<sup>1</sup> Für die Zulassung müssen die Bedingungen gemäss § 13 Abs. 2 des Universitätsgesetzes[^9] erfüllt sein:
 
 - a. Besitz eines eidgenössischen bzw. schweizerischen oder eidgenössisch bzw. schweizerisch anerkannten gymnasialen Maturitätsausweises oder
 - b. Ausweis über eine als gleichwertig anerkannte Vorbildung oder
@@ -307,7 +311,7 @@ Zur Zulassung an allen Fakultäten berechtigen folgende Ausweise:
 - a. Eidgenössisch bzw. schweizerisch anerkannte gymnasiale Maturitätsausweise,
 - b. Maturitätszeugnisse der Eidgenössischen bzw. Schweizerischen Maturitätskommission,
 - c. Bachelordiplome, Masterdiplome, Lizenziate, Diplome einer universitären Hochschule,
-- d. Abschlusszeugnisse eines mindestens dreijährigen ordentlichen Studiengangs einer schweizerischen Fachhochschule gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen[^9].
+- d. Abschlusszeugnisse eines mindestens dreijährigen ordentlichen Studiengangs einer schweizerischen Fachhochschule gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen[^10].
 
 ###### § 39 Schweizerische Ausweise mit Zugang zu einzelnen Fakultäten
 
@@ -529,9 +533,10 @@ Die Registrierung erfolgt semesterweise bei der Abteilung Rechnungswesen.
 [^1]: OS 66, 408; Begründung siehe ABl 2011, 1443.
 [^2]: Inkrafttreten: 1. August 2011.
 [^3]: LS 415.456.1.
-[^4]: SR 151.3.
-[^5]: LS 415.33.
-[^6]: LS 415.116.
-[^7]: LS 415.432.
-[^8]: LS 415.11.
-[^9]: SR 414.71.
+[^4]: Fassung gemäss URB vom 10. April 2017 (OS 72, 380; ABl 2017-04-21). In Kraft seit 1. Juli 2017.
+[^5]: SR 151.3.
+[^6]: LS 415.33.
+[^7]: LS 415.116.
+[^8]: LS 415.432.
+[^9]: LS 415.11.
+[^10]: SR 414.71.
