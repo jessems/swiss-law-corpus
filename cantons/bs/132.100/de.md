@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2016-04-24"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3901/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/4589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 24. April 2016)
+Vom 21. April 1994 (Stand 1. Juli 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -440,15 +440,13 @@ beschliesst:[^3]
 
 <sup>1</sup> Die Verteilung der Sitze in einem Wahlkreis auf die einzelnen Listen erfolgt im Verhältnis der Stimmenzahlen, die jede Liste in diesem Wahlkreis erhalten hat.
 
-###### § 51 \* Quorum
+###### § 51 \* …
 
-<sup>1</sup> Listen, die das Quorum von 4% der Stimmen in einem Wahlkreis nicht erreicht haben, sind im jeweiligen Wahlkreis von der Sitzverteilung ausgeschlossen.
+###### § 52 Erste Verteilung
 
-###### § 52 \* Erste Verteilung
+<sup>1</sup> Die Summe aller Listenstimmen wird durch die Zahl der zu vergebenden Mandate geteilt. Die auf den Quotienten folgende ganze Zahl gilt als Wahlzahl. \*
 
-<sup>1</sup> Nach der Ausscheidung gemäss § 51 wird die Summe aller Listenstimmen durch die Zahl der zu vergebenden Mandate geteilt. Die auf den Quotienten folgende ganze Zahl gilt als Wahlzahl.
-
-<sup>2</sup> Jeder Liste werden so viele Sitze zugeteilt, als die Wahlzahl in ihrer Gesamtstimmenzahl enthalten ist.
+<sup>2</sup> Jeder Liste werden so viele Sitze zugeteilt, als die Wahlzahl in ihrer Gesamtstimmenzahl enthalten ist. \*
 
 ###### § 53 \* Weitere Verteilungen
 
@@ -780,8 +778,7 @@ KB 16.11.1994
 | 08.06.2011 | *keine Angabe* | § 44 | totalrevidiert | - |
 | 08.06.2011 | *keine Angabe* | § 45 | totalrevidiert | - |
 | 08.06.2011 | *keine Angabe* | § 50 | totalrevidiert | - |
-| 08.06.2011 | *keine Angabe* | § 51 | totalrevidiert | - |
-| 08.06.2011 | *keine Angabe* | § 52 | totalrevidiert | - |
+| 08.06.2011 | *keine Angabe* | § 52 Abs. 2 | geändert | - |
 | 08.06.2011 | *keine Angabe* | § 53 | totalrevidiert | - |
 | 08.06.2011 | *keine Angabe* | § 55 | aufgehoben | - |
 | 21.09.2011 | 06.11.2011 | § 5 Abs. 2 | aufgehoben | - |
@@ -814,6 +811,8 @@ KB 16.11.1994
 | 03.06.2015 | 30.12.2015 | § 31 Abs. 1, lit. c) | geändert | KB 06.06.2015 |
 | 09.03.2016 | 24.04.2016 | § 36 Abs. 5 | eingefügt | KB 12.03.2016 |
 | 09.03.2016 | 24.04.2016 | § 72 Abs. 2 | geändert | KB 12.03.2016 |
+| 13.04.2016 | 01.07.2017 | § 51 | aufgehoben | KB 02.06.2018 |
+| 13.04.2016 | 01.07.2017 | § 52 Abs. 1 | geändert | KB 02.06.2018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -857,8 +856,9 @@ KB 16.11.1994
 | § 45 | 08.06.2011 | *keine Angabe* | totalrevidiert | - |
 | § 46a | 27.06.2007 | 04.02.2009 | eingefügt | - |
 | § 50 | 08.06.2011 | *keine Angabe* | totalrevidiert | - |
-| § 51 | 08.06.2011 | *keine Angabe* | totalrevidiert | - |
-| § 52 | 08.06.2011 | *keine Angabe* | totalrevidiert | - |
+| § 51 | 13.04.2016 | 01.07.2017 | aufgehoben | KB 02.06.2018 |
+| § 52 Abs. 1 | 13.04.2016 | 01.07.2017 | geändert | KB 02.06.2018 |
+| § 52 Abs. 2 | 08.06.2011 | *keine Angabe* | geändert | - |
 | § 53 | 08.06.2011 | *keine Angabe* | totalrevidiert | - |
 | § 55 | 08.06.2011 | *keine Angabe* | aufgehoben | - |
 | § 58a | 27.06.2007 | 04.02.2009 | eingefügt | - |
