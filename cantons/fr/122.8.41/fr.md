@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.8.41"
 title: "Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/25787/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/25791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5683"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 16 novembre 2010
 
 concernant la rémunération des membres des commissions
 de l’Etat
+
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 53 et 64 de la loi sur l’organisation du Conseil d’Etat et de
 l’administration (LOCEA) ;
@@ -25,10 +26,8 @@ Direction des finances,
 
 Arrête :
 Art. 1
-
 Champ d’application
-
-La présente ordonnance règle la rémunération des membres des
+1 La présente ordonnance règle la rémunération des membres des
 commissions de l’Etat et des membres des groupes de travail institués par
 le Conseil d’Etat.
 2 Par commission, on entend les commissions instituées par un acte
@@ -43,7 +42,6 @@ déterminée.
 établissements de l’Etat dotés de la personnalité juridique sont soumises à
 la présente ordonnance dans la mesure où la législation spéciale n’en
 dispose pas autrement.
-1
 
 1
 
@@ -61,67 +59,52 @@ effectuent en séance.
 mandat déterminé peuvent être rémunérés si l’importance et la spécificité
 de la tâche le justifient. La rémunération est décidée par le Conseil d’Etat,
 après consultation du Service du personnel et d’organisation.
-3 Les magistrats ou magistrates ainsi que le personnel de l’Etat et de ses
+3 Les juges cantonaux ainsi que le personnel de l’Etat et de ses
 établissements reçoivent la moitié de l’indemnité de membre, de président
 ou présidente ou de secrétaire. Il en va de même des institutions
 subventionnées par l’Etat appliquant les mêmes normes salariales que
 celui-ci.
+3bis Les membres du Conseil d’Etat ainsi que les préfets ne sont pas
+rémunérés pour leurs travaux.
 4 Le Conseil d’Etat adapte les indemnités à l’évolution de l’indice des prix
 à la consommation. Cette adaptation est calculée à la fin de la période
 administrative, en novembre (indice de base : décembre 2005 = 100 pts) ;
 elle prend effet pour la période suivante.
 Art. 3
+
 b) Indemnités de base
+
 1 Les membres des commissions et des groupes de travail qui ont droit à
+
 une rémunération perçoivent les indemnités de base suivantes :
+
 Fr.
 
 a) Président ou présidente, secrétaire
-–
-
-la journée
-
+– la journée
 240.–
-
-–
-
-la demi-journée
-
+– la demi-journée
 150.–
-
 b) Membres
-–
-
-la journée
-
+– la journée
 190.–
-
-–
-
-la demi-journée
-
+– la demi-journée
 120.–
-
 2 La rémunération comprend les travaux préparatoires aux séances.
 3 Le montant de l’indemnité est calculé sur une journée si la séance dure
-
 plus de quatre heures et sur une demi-journée si la séance dure quatre
 heures et moins.
 Art. 4
-
 c) Autre mode de rémunération
-
 1 Si la nature de l’activité, le degré de difficulté de celle-ci, ou si d’autres
-
 circonstances spéciales le justifient, le Conseil d’Etat fixe dans l’acte de
-nomination ou dans un acte séparé un autre mode de rémunération. Pour les
-
 2
 
 Commissions de l'Etat, rémunération – O
 
 122.8.41
 
+nomination ou dans un acte séparé un autre mode de rémunération. Pour les
 groupes de travail, cette compétence appartient au Conseil d’Etat, après
 consultation du Service du personnel et d’organisation.
 2 Par circonstances spéciales, on entend notamment la perte de gain ainsi
@@ -129,19 +112,19 @@ que l’expérience et les qualifications spécifiques exigées.
 3 Le tarif des indemnités forfaitaires horaires figure dans l'annexe 1 à la
 présente ordonnance.
 Art. 5
+
 Rémunération pour travaux spéciaux hors séance
-Pour des travaux particuliers hors séance dûment ordonnés par la
-commission ou le groupe de travail, ou leur président ou présidente, une
-indemnité forfaitaire horaire, couvrant aussi les débours, est accordée.
 
 1
 
+Pour des travaux particuliers hors séance dûment ordonnés par la
+commission ou le groupe de travail, ou leur président ou présidente, une
+indemnité forfaitaire horaire, couvrant aussi les débours, est accordée.
 2 Le tarif de ces indemnités figure dans l'annexe 1 à la présente ordonnance.
-
-L’indemnité est fixée par la Direction concernée, en accord avec le
+3 L’indemnité est fixée par la Direction concernée, en accord avec le
 Service du personnel et d’organisation.
-3
-
+4 Les membres du Conseil d’Etat ainsi que les préfets ne sont pas
+rémunérés pour leurs travaux.
 Art. 6
 
 Indemnités spéciales
@@ -150,11 +133,15 @@ Les dispositions du règlement du personnel de l’Etat s’appliquent par
 analogie aux indemnités de subsistance, aux indemnités de transport et aux
 indemnités en cas de dommages.
 Art. 7
+
 Paiement
+
 Le paiement des indemnités est ordonné par les Directions ou les services
 dont relèvent les commissions et les groupes de travail.
 Art. 8
+
 Contrôle
+
 La Direction des finances est chargée du contrôle de l’application de la
 présente ordonnance.
 Art. 9
@@ -169,8 +156,6 @@ b) l’arrêté du 28 décembre 1984 fixant la rémunération horaire pour les
 travaux hors séance des membres de certaines commissions de l’Etat et
 les travaux de personnes chargées d’exécuter un mandat (RSF
 122.8.42).
-2 Tous les arrêtés du Conseil d’Etat non publiés fixant la rémunération de
-membres de commissions de l’Etat sont en outre abrogés.
 
 3
 
@@ -178,8 +163,13 @@ Commissions de l'Etat, rémunération – O
 
 122.8.41
 
+2 Tous les arrêtés du Conseil d’Etat non publiés fixant la rémunération de
+
+membres de commissions de l’Etat sont en outre abrogés.
 Art. 10
+
 Modifications
+
 Les textes suivants sont modifiés selon les dispositions figurant dans
 l'annexe 2, qui fait partie intégrante de la présente ordonnance.
 1. ordonnance du 25 novembre 2003 instituant une Commission pour
@@ -212,9 +202,6 @@ prévention (RSF 821.0.11) ;
 de planification sanitaire (RSF 821.0.13) ;
 13. ordonnance du 9 mars 2010 sur la Commission d’éthique de recherche
 (RSF 821.20.22) ;
-14. arrêté du 18 décembre 1990 d’exécution de l’ordonnance fédérale sur la
-prévention des accidents et des maladies professionnelles (AOPA)
-(RSF 842.3.11) ;
 
 4
 
@@ -222,12 +209,13 @@ Commissions de l'Etat, rémunération – O
 
 122.8.41
 
+14. arrêté du 18 décembre 1990 d’exécution de l’ordonnance fédérale sur la
+prévention des accidents et des maladies professionnelles (AOPA)
+(RSF 842.3.11) ;
 15. règlement du 5 février 1990 d’exécution de la loi instituant un Office de
 conciliation en matière de conflits collectifs de travail (RSF 862.21).
 Art. 11
-
 Entrée en vigueur
-
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 5
