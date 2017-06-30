@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.551"
 title: "Benutzungsreglement Informatikmittel"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/12879/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/212966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3180"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ format: "pdf"
 140.551
 
 Benutzungsreglement Informatikmittel
-Vom 16. Dezember 2014 (Stand 1. Januar 2015)
+Vom 16. Dezember 2014 (Stand 1. Juli 2017)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), § 4 Absatz 1 des Gesetzes vom 6. Juni 19832) über die Organisation des Regierungsrates und der kantonalen Verwaltung und § 8 Absatz 3
@@ -25,15 +26,16 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Dieses Reglement gilt für die Mitarbeitenden der kantonalen Verwaltung (exkl.
-Schulen), die Mitglieder des Regierungsrates, die Mitarbeitenden der Finanzkontrolle, der Aufsichtsstelle Datenschutz, des Ombudsman sowie der Gerichte
-des Kantons Basel-Landschaft (nachfolgend «Mitarbeitende»).
+Dieses Reglement gilt für die Mitarbeitenden der kantonalen Verwaltung
+(exkl. Schulen), die Mitglieder des Regierungsrates, die Mitarbeitenden der Finanzkontrolle, der Aufsichtsstelle Datenschutz, des Ombudsman sowie der
+Gerichte des Kantons Basel-Landschaft (nachfolgend «Mitarbeitende»).
 2
 Das Reglement ist von allen Mitarbeitenden, die Informatikmittel nutzen, zu
 unterschreiben. Die vorgesetzten Stellen regeln das Vorgehen zur Unterzeichnung.
 3
 Änderungen des Reglements sind den Mitarbeitenden in geeigneter Weise zu
-kommunizieren, haben für diese jedoch auch ohne schriftliche Bestätigung Gültigkeit, sofern nicht ein anderer Erlass dies erfordert.
+kommunizieren, haben für diese jedoch auch ohne schriftliche Bestätigung
+Gültigkeit, sofern nicht ein anderer Erlass dies erfordert.
 § 2
 Zweck
 1
@@ -57,7 +59,7 @@ GS 2014.123
 § 3
 Verantwortung
 1
-Die Mitarbeitenden sind für die Verwendung der durch sie genutzten Informatikmittel im Rahmen der geltenden Rechtsordnung und dieses Reglements persönlich verantwortlich.
+Die Mitarbeitenden sind für die Verwendung der durch sie genutzten Informa tikmittel im Rahmen der geltenden Rechtsordnung und dieses Reglements persönlich verantwortlich.
 2
 Die Vorgesetzten und die Projektleitenden sind verantwortlich für die Kommunikation und Durchsetzung des Reglements.
 § 4
@@ -70,11 +72,9 @@ vom 4. Dezember 20122) zum Gesetz über die Information und den Datenschutz sowi
 Begriffe
 1
 Im Sinne dieses Reglements gelten als:
-a.
-«Informatikmittel»: die zur Erfüllung geschäftlicher Aufgaben genutzte
-Hard- und Software inkl. Telefonie, Zugänge zu den Netzwerken der
-kantonalen Verwaltung sowie Dienste und Dienstleistungen, die intern
-und/oder von Dritten angeboten werden (z. B. Cloud);
+a. * «Informatikmittel»: alle Geräte, Programme, Einrichtungen und Dienste,
+welche die Verarbeitung, Speicherung, Interpretation, Wiedergabe und
+den Transport von Daten ermöglichen;
 b.
 «Hardware»: sämtliche technischen Geräte, welche die Bearbeitung, die
 Speicherung oder die Übermittlung von Daten ermöglichen (z. B. Computer, Notebooks, Memory Sticks, Mobiltelefone, Smartphones und Tablets);
@@ -116,8 +116,9 @@ Daten zur Folge hat.
 Die vom Kanton getroffenen Sicherheitsvorkehrungen dürfen nicht manipuliert
 oder entfernt werden.
 3
-Wenn eine Mitarbeitende bzw. ein Mitarbeitender ein Informatikmittel nicht unmittelbar in Gebrauch hat, ist der Zugang hierzu so zu sperren, dass dieser nur
-mit der persönlichen Zugangskennung entsperrt werden kann.
+Wenn eine Mitarbeitende bzw. ein Mitarbeitender ein Informatikmittel nicht
+unmittelbar in Gebrauch hat, ist der Zugang hierzu so zu sperren, dass dieser
+nur mit der persönlichen Zugangskennung entsperrt werden kann.
 4
 Die Mitarbeitenden haben sicherzustellen, dass ausgedruckte Dokumente mit
 besonderen Personendaten oder anderem schützenswertem Inhalt nicht von
@@ -129,7 +130,7 @@ Die Mitarbeitenden sind für den sachgerechten Gebrauch der vorhandenen
 Zugangskontrolleinrichtungen und -massnahmen (z. B. Passwortwahl und –
 verwahrung, Zertifikate, SmartCard) verantwortlich.
 2
-Passwörter zu persönlichen Identifikationsmitteln wie z.B. Benutzerkennungen oder SmartCard sind vertraulich zu behandeln und dürfen nicht weiterge geben werden.
+Passwörter zu persönlichen Identifikationsmitteln wie z.B. Benutzerkennungen oder SmartCard sind vertraulich zu behandeln und dürfen nicht weitergegeben werden.
 § 8
 Beschaffung, Installation und Rückgabe von Informatikmitteln
 1
@@ -206,10 +207,10 @@ GS 2014.123
 
 140.551
 
-Die Generalsekretären-Konferenz legt fest, wer die technische Berechtigung
-für einen solchen Versand erhält.
 2
 
+Die Generalsekretären-Konferenz legt fest, wer die technische Berechtigung
+für einen solchen Versand erhält.
 § 14
 Nutzung des Kalenders
 1
@@ -248,12 +249,12 @@ und -volumen) vernachlässigbar sind.
 Die private Nutzung während der Arbeitszeit darf die Erfüllung zugewiesener
 Aufgaben nicht beeinträchtigen und ist auf das absolut Notwendige zu beschränken.
 3
-Ausserhalb der Arbeitszeit ist den Mitarbeitenden eine über das Notwendige
-hinausgehende Nutzung (Gespräche, Datenvolumen, Kurzmitteilungen etc.) erlaubt, wenn sie die Kosten übernehmen.
+…*
 4
-Die Kosten für Nutzungen gemäss Absatz 3 sind von den Mitarbeitenden gemäss Instruktionen der Finanz- und Kirchendirektion als Negativspesen im
-ERP-System zu erfassen, wenn die private Nutzung eines Geräts den Betrag
-von monatlich 10 Franken übersteigt.
+Die Kosten für die private Nutzung im Ausland sind von den Mitarbeitenden
+zu übernehmen und gemäss Instruktionen der Finanz- und Kirchendirektion
+abzurechnen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.123
@@ -291,7 +292,7 @@ nach dem 4-Augen-Prinzip.
 Der Vorgang wird protokolliert. Das Protokoll wird der abwesenden Person
 nach deren Rückkehr ausgehändigt.
 4
-Falls möglich, ist die abwesende Person vorgängig über den Zugriff zu infor mieren.
+Falls möglich, ist die abwesende Person vorgängig über den Zugriff zu informieren.
 
 3 Meldepflicht
 § 20
@@ -364,12 +365,13 @@ GS 2014.123
 
 140.551
 
+5
+
 Wird aufgrund der personenbezogenen Prüfung ein Missbrauch festgestellt,
 wird die zuständige Dienststelle bzw. die Strafverfolgungsbehörde informiert.
 6
 Die vorgesetzte Person darf die geschäftlichen Daten überprüfen, soweit dies
 für ihre Aufsichtstätigkeit notwendig ist. Besondere Geheimhaltungsbestimmungen sowie die Bestimmungen über das Amtsgeheimnis bleiben vorbehalten.
-5
 
 5 Schlussbestimmungen
 § 24
@@ -413,6 +415,36 @@ Erstfassung
 
 GS 2014.123
 
+06.06.2017
+
+01.07.2017
+
+§ 5 Abs. 1, lit. a.
+
+geändert
+
+GS 2017.031
+
+06.06.2017
+
+01.07.2017
+
+§ 17 Abs. 3
+
+aufgehoben
+
+GS 2017.031
+
+06.06.2017
+
+01.07.2017
+
+§ 17 Abs. 4
+
+geändert
+
+GS 2017.031
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2014.123
@@ -441,6 +473,36 @@ Erlass
 Erstfassung
 
 GS 2014.123
+
+§ 5 Abs. 1, lit. a.
+
+06.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.031
+
+§ 17 Abs. 3
+
+06.06.2017
+
+01.07.2017
+
+aufgehoben
+
+GS 2017.031
+
+§ 17 Abs. 4
+
+06.06.2017
+
+01.07.2017
+
+geändert
+
+GS 2017.031
 
 * Änderungstabellen am Schluss des Erlasses
 
