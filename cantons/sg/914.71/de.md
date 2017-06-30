@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "914.71"
 title: "Verordnung zum Gesetz über die amtliche Vermessung"
 lang: "de"
-version: "2008-12-02"
-source: "https://www.lexfind.ch/tolv/73962/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/73964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14636"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Gesetz über die amtliche Vermessung
-vom 15. Januar 1996 (Stand 2. Dezember 2008)
+vom 15. Januar 1996 (Stand 1. Juli 2017)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -463,8 +463,8 @@ a) das Kantonsforstamt über forstliche Einrichtungen, Rodungsbewilligungen
 und Aufforstungen;
 b) der kantonale Rebbaukommissär über den Rebkataster;
 c) das kantonale Amt fürNatur, Jagd und Fischerei über Hoch- und Flachmoore;
-d) das Tiefbauamt über Kantonsstrassen erster und zweiter Klasse 21 sowie über
-Gewässerbauten;
+d)* das Tiefbauamt über Kantonsstrassen erster und zweiter Klasse 21;
+dbis)* das Amt für Wasser und Energie über Gewässerbauten;
 1
 
 17
@@ -478,7 +478,7 @@ Siehe Art. 8 dieser V.
 Vgl. Art. 6 Abs. 2 der eidgV über die amtliche Vermessung vom 18. November 1992, SR
 211.432.2 und Art. 2 des VermG, sGS 914.7.
 Art. 29 dieser V.
-Art. 5StrG, sGS 732.1.
+Art. 5 StrG, sGS 732.1.
 
 7
 
@@ -496,7 +496,7 @@ Art. 31
 b) Meldefrist
 
 Die Meldung erfolgt innert vierzehn Tagen nach dem Abschluss:
-a) des Bewilligungsverfahrens für eine vorgesehene Veränderung. Keiner Meldung bedarf es bei Staatsstrassen;
+a)* des Bewilligungsverfahrens für eine vorgesehene Veränderung. Keiner Meldung bedarf es bei Kantonsstrassen;
 b) der bewilligten Veränderung.
 1
 
@@ -506,8 +506,9 @@ Verkehr zwischen Nachführungsgeometer und Amtsstellen
 a) Auftragserteilung
 
 Das Grundbuchamt beauftragt den Nachführungsgeometer mit der laufenden
-Nachführung, die Tiefbau- und Strassenverwaltung mit der Nachführung von
-Staatsstrassen erster und zweiter Klasse 23 sowie von Gewässerbauten.
+Nachführung, das Tiefbauamt mit der Nachführung von Kantonsstrassen erster
+und zweiter Klasse23 sowie das Amt für Wasser und Energie mit der Nachführung
+von Gewässerbauten.*
 1
 
 Vorbehalten bleibt die Auftragserteilung durch die Schweizerischen Bundesbahnen und die Privatbahnen.
@@ -533,6 +534,15 @@ Dieser trägt die Gültigkeit der Mutation in den Daten und Akten der amtlichen
 Vermessung in der Regel innert vierzehn Tagen ein.
 3
 
+22
+23
+
+8
+
+Art. 29 dieser V.
+Art. 5 StrG, sGS 732.1.
+
+914.71
 Art. 34
 
 2. übrige Informationsebenen
@@ -540,21 +550,9 @@ Art. 34
 Das Grundbuchamt sorgt dafür, dass der Nachführungsgeometer die laufenden
 Nachführungen innert folgender Fristen seit Eingang der Meldung erledigt:
 a) sechs Monate in den Toleranzstufen 1 und 2;24
+b) zwölf Monate in den übrigen Gebieten.
 1
 
-22
-23
-24
-
-8
-
-Art. 29 dieser V.
-Art. 5StrG, sGS 732.1.
-Vgl. Art. 3 der Technischen Verordnung des VBS über die amtliche Vermessung vom 10. Juni
-1994, SR 211.432.21.
-
-914.71
-b) zwölf Monate in den übrigen Gebieten.
 Der Nachführungsgeometer führt die Informationsebene administrative und
 technische Einteilung innert angemessener Frist nach.
 2
@@ -592,6 +590,21 @@ Er meldet die geplante periodische Nachführung dem Amt für Raumentwicklung
 und Geoinformation.
 2
 
+24
+25
+26
+27
+
+Vgl. Art. 3 der Technischen Verordnung des VBS über die amtliche Vermessung vom 10. Juni
+1994, SR 211.432.21.
+Art. 32 dieser V.
+Vgl. Art. 15 Abs. 1 Bst. a des VermG, sGS 914.7, und Art. 28 dieser V.
+Art. 29 dieser V.
+
+9
+
+914.71
+
 VI. Einsicht und Abgabe
 
 (6.)
@@ -604,28 +617,13 @@ Art. 38
 
 Form der Daten
 
-Die Daten der amtlichen Vermessung können bei der Datenausgabestelle eingesehen und in numerischer Form oder als Pläne bezogen werden.
+Die Daten28 der amtlichen Vermessung können bei der Datenausgabestelle eingesehen und in numerischer Form oder als Pläne bezogen werden.
 1
-
-28
 
 Die Einsicht ist auf Daten beschränkt, die ohne weitere Bearbeitung einsehbar
 sind.
 2
 
-25
-26
-27
-28
-
-Art. 32 dieser V.
-Vgl. Art. 15 Abs. 1 Bst. a des VermG, sGS 914.7, und Art. 28 dieser V.
-Art. 29 dieser V.
-Vgl. Art. 2 dieser V.
-
-9
-
-914.71
 Art. 39*
 
 Datenausgabestelle
@@ -658,6 +656,19 @@ b) die missbräuchliche Verwendung der Daten zu verhindern;
 c) die Gebühreneinnahmen sicherzustellen.
 1
 
+28
+29
+30
+
+10
+
+Vgl. Art. 2 dieser V.
+Vgl. insbesondere Art. 6 Abs. 2 der eidgV über die amtliche Vermessung vom 18. November
+1992, SR 211.432.2.
+Vgl. Art. 6 Abs. 2 Bst. d der eidgV über die amtliche Vermessung vom 18. November 1992,
+SR 211.432.2.
+
+914.71
 Art. 41
 
 Datenaustausch
@@ -674,25 +685,11 @@ a) Bewilligung
 Die Reproduktion der Daten der amtlichen Vermessung zu gewerblichen
 Zwecken bedarf der Bewilligung, ausgenommen:
 a) die Reproduktion in Druckerzeugnissen mit einer Auflage unter 100 Exemplaren;
-1
-
-29
-30
-31
-
-10
-
-Vgl. insbesondere Art. 6 Abs. 2 der eidgV über die amtliche Vermessung vom 18. November
-1992, SR 211.432.2.
-Vgl. Art. 6 Abs. 2 Bst. d der eidgV über die amtliche Vermessung vom 18. November 1992,
-SR 211.432.2.
-Technische Verordnung des VBS über die amtliche Vermessung vom 10. Juni 1994, SR
-211.432.21.
-
-914.71
 b) die Reproduktion in amtlichen Veröffentlichungen des Kantons und der
 Gemeinden, wie Erläuterungen zu Gesetzes- oder Abstimmungsvorlagen;
 c) die Erstellung von groben, nicht massstäblichen Skizzen.
+1
+
 Das Amt für Raumentwicklung und Geoinformation ist Bewilligungsbehörde. Es
 erteilt die Bewilligung, wenn:
 1. der Gesuchsteller Gewähr bietet, dass er die Daten nicht missbräuchlich verwendet;
@@ -716,6 +713,18 @@ Das Amt für Raumentwicklung und Geoinformation überweist die Gebühr der
 zuständigen politischen Gemeinde.
 3
 
+31
+32
+33
+
+Technische Verordnung des VBS über die amtliche Vermessung vom 10. Juni 1994, SR
+211.432.21.
+SR 510.622.
+SR 510.626.
+
+11
+
+914.71
 Art. 43*
 
 Bewilligung für den direkten Zugrif
@@ -742,15 +751,6 @@ a) den geplanten Verwendungszweck der Daten;
 b) den geographischen und sachlichen Umfang.
 2
 
-32
-33
-
-SR 510.622.
-SR 510.626.
-
-11
-
-914.71
 3
 
 Die politische Gemeinde entscheidet nach Anhören der Datenausgabestelle.
@@ -790,6 +790,9 @@ b) das ganze Baugebiet einer politischen Gemeinde.
 Der Vertrag kann mit dem Amt für Raumentwicklung und Geoinformation abgeschlossen werden, wenn der Datenbezug das Gebiet von wenigstens zehn politischen Gemeinden betrifft und die betroffenen politischen Gemeinden der Datenausgabe durch das Amt für Raumentwicklung und Geoinformation zustimmen.
 3
 
+12
+
+914.71
 Art. 46bis*
 1
 
@@ -806,9 +809,6 @@ schuldet dieser bei einem späteren Bezug von numerischen Daten der amtlichen
 Vermessung der vertraglich vereinbarten Fläche keine Gebühr für die Investitionskosten.
 3
 
-12
-
-914.71
 Art. 47*
 
 Freier Bezüger
@@ -848,10 +848,17 @@ a) Bezüger
 
 Der Dauerbezüger bezahlt:
 a) eine einmalige Gebühr für die Investitionskosten;34
-b) eine jährliche Gebühr für die Betriebskosten;35
-c) die Bearbeitungskosten.
 1
 
+34
+
+Ziff. 201 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
+
+13
+
+914.71
+b) eine jährliche Gebühr für die Betriebskosten;35
+c) die Bearbeitungskosten.
 Einem Dauerbezüger nach Art. 45 Abs. 1 in Verbindung mit Art. 46 Abs. 3 dieses
 Erlasses kann die Gebühr nach Art. 49 Abs. 1 Bst. a dieses Erlasses teilweise erlassen werden. Die Einzelheiten werden durch Vertrag geregelt.
 2
@@ -863,15 +870,6 @@ Art. 50
 
 Der freie Bezüger bezahlt die Bearbeitungskosten.
 
-34
-35
-
-Ziff. 201 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
-Ziff. 211 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
-
-13
-
-914.71
 Art. 51*
 
 3. gelegentlicher Bezüger
@@ -910,6 +908,22 @@ Art. 53
 Für den Bezug der Koordinaten einzelner Fixpunkte und für Liegenschaftsbeschriebe einzelner Parzellen werden nur die Bearbeitungskosten erhoben.
 1
 
+35
+36
+37
+38
+39
+
+14
+
+Ziff. 211 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
+Ziff. 201 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
+Ziff. 212 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
+sGS 914.711.
+Vgl. Art. 3 der Technischen Verordnung des VBS über die amtliche Vermessung vom 10. Juni
+1994, SR 211.432.21.
+
+914.71
 Art. 54*
 
 3. Daten im Rasterformat
@@ -922,22 +936,6 @@ Die Gebühr für die Betriebskosten wird für Dauerbezüger in Prozenten der Geb
 als Pauschalbetrag erhoben.
 2
 
-36
-37
-38
-39
-40
-
-14
-
-Ziff. 201 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
-Ziff. 212 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
-sGS 914.711.
-Vgl. Art. 3 der Technischen Verordnung des VBS über die amtliche Vermessung vom 10. Juni
-1994, SR 211.432.21.
-Ziff. 22 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
-
-914.71
 Art. 55*
 
 c) Abstufung nach Bezügern
@@ -977,6 +975,15 @@ Für besondere Planausgaben, die vom Plan für das Grundbuch abweichen, wird
 die eineinhalbfache Gebühr für das grösste Planformat (ab Format A 2) erhoben.
 3
 
+40
+41
+
+Ziff. 22 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
+Ziff. 3 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
+
+15
+
+914.71
 Art. 58
 
 b) Anrechnung
@@ -995,13 +1002,6 @@ a) wer Pläne bis und mit Format A 3 (297 x 420 mm) eines nicht zusammenhän gen
 b) der Dauerbezüger, wenn er Pläne der vertraglich vereinbarten Fläche bezieht.
 1
 
-41
-
-Ziff. 3 des Gebührentarifs für die amtliche Vermessung, sGS 914.711.
-
-15
-
-914.71
 Art. 60*
 
 Gemeinsame Bestimmungen
@@ -1041,6 +1041,13 @@ Die Datenausgabestelle erhält die Entschädigung für die Bearbeitungskosten.
 Die politische Gemeinde erhält die Gebühr für die Investitions- und die Betriebskosten. Sie kann mit der Datenausgabestelle eine Vereinbarung über die Entschädigung der Betriebskosten der Datenausgabestelle abschliessen.
 2
 
+42
+
+16
+
+Art. 21 Bst. c GeschR, sGS 141.3.
+
+914.71
 Art. 63
 
 d) Abrechnung
@@ -1061,14 +1068,6 @@ Beitragssätze
 
 Die Beitragssätze für die Staatsbeiträge an Vermessungsvorhaben werden im Anhang dieser Verordnung festgelegt.
 1
-
-42
-
-16
-
-Art. 21 Bst. c GeschR, sGS 141.3.
-
-914.71
 
 VIII. Schlussbestimmungen
 Art. 65
@@ -1098,6 +1097,19 @@ nach, bis die für die Ablösung erforderlichen Daten aus dem Grunddatensatz zur
 Verfügung stehen.
 1
 
+43
+44
+45
+46
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 19–116 (sGS 914.7).
+nGS 12–63 (sGS 914.711).
+nGS 30–66 (sGS 914.72).
+
+17
+
+914.71
 Art. 68
 
 b) Submissionsverfahren
@@ -1112,21 +1124,13 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. März 1996 angewendet.
 
-43
-44
-45
-46
 47
 48
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 19–116 (sGS 914.7).
-nGS 12–63 (sGS 914.711).
-nGS 30–66 (sGS 914.72).
+18
+
 Vgl. Art. 11 Abs. 1 dieser V.
 nGS 20–65 (sGS 736.1).
-
-17
 
 914.71
 
@@ -1148,6 +1152,10 @@ Art. 22
 Art. 24
 Art. 27
 Art. 30
+Art. 30, Abs. 1, d)
+Art. 30, Abs. 1, dbis)
+Art. 31, Abs. 1, a)
+Art. 32, Abs. 1
 Art. 37
 Art. 39
 Art. 42
@@ -1167,11 +1175,6 @@ Art. 56
 Art. 57
 Art. 59
 Art. 60
-Art. 61
-Art. 62
-Art. 67
-
-18
 
 Änderungstyp
 Grunderlass
@@ -1191,6 +1194,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1198,9 +1205,6 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1230,6 +1234,10 @@ nGS-Fundstelle
 39–125
 42–101
 42–101
+2017-043
+2017-043
+2017-043
+2017-043
 42–101
 42–101
 44–33
@@ -1247,9 +1255,6 @@ nGS-Fundstelle
 35–29
 35–29
 35–29
-35–29
-42–101
-42–101
 35–29
 42–101
 
@@ -1270,6 +1275,10 @@ Erlassdatum
 31.08.2004
 30.10.2007
 30.10.2007
+16.05.2017
+16.05.2017
+16.05.2017
+16.05.2017
 30.10.2007
 30.10.2007
 02.12.2008
@@ -1287,9 +1296,6 @@ Erlassdatum
 15.02.2000
 15.02.2000
 15.02.2000
-15.02.2000
-30.10.2007
-30.10.2007
 15.02.2000
 30.10.2007
 
@@ -1310,9 +1316,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1333,7 +1340,108 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+19
+
 914.71
+Bestimmung
+Art. 61
+Art. 62
+Art. 67
+
+Änderungstyp
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+42–101
+35–29
+42–101
+
+Erlassdatum
+30.10.2007
+15.02.2000
+30.10.2007
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+44–34
+33–50
+35–29
+35–29
+35–29
+35–29
+35–29
+35–29
+35–29
+39–125
+39–125
+39–125
+39–125
+40–63
+40–63
+40–79
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+42–101
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 15.01.1996
@@ -1371,15 +1479,11 @@ Erlassdatum
 30.10.2007
 30.10.2007
 30.10.2007
-30.10.2007
-02.12.2008
-02.12.2008
+
+20
 
 Vollzugsbeginn
 01.03.1996
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1451,91 +1555,54 @@ Art. 45
 Art. 46
 Art. 60
 Art. 61
+
+914.71
+Erlassdatum
+30.10.2007
+02.12.2008
+02.12.2008
+16.05.2017
+16.05.2017
+16.05.2017
+16.05.2017
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+
+Bestimmung
 Art. 67
 Art. 42
 Art. 42bis
+Art. 30, Abs. 1, d)
+Art. 30, Abs. 1, dbis)
+Art. 31, Abs. 1, a)
+Art. 32, Abs. 1
 
 Änderungstyp
-Grunderlass
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
-44–34
-33–50
-35–29
-35–29
-35–29
-35–29
-35–29
-35–29
-35–29
-39–125
-39–125
-39–125
-39–125
-40–63
-40–63
-40–79
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
-42–101
 42–101
 44–33
 44–33
+2017-043
+2017-043
+2017-043
+2017-043
 
-19
+21
 
 914.71
 Anhang1
