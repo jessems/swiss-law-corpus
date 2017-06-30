@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.250"
 title: "Loi sur le fonds cantonal des eaux"
 lang: "fr"
-version: "2008-08-15"
-source: "https://www.lexfind.ch/tolv/53024/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/53027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9972"
 format: "pdf"
 ---
@@ -18,28 +18,35 @@ Loi
 sur le fonds cantonal des eaux
 
 Etat au
-15 août 2008
+er
+1 juillet 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi sur les eaux, du 24 mars 19531);
-vu la loi sur la protection des eaux, du 15 octobre 19842);
-vu la loi concernant le traitement des déchets, du 13 octobre 19863);
-vu la loi sur les finances, du 21 octobre 19804);
-vu la loi sur les subventions, du 1er février 19995);
-sur la proposition du Conseil d'Etat, du 26 mai 1999,
+vu la loi fédérale sur la protection de l’environnement (LPE), du 7 octobre
+19831);
+vu l’ordonnance sur l'assainissement des sites pollués (OSites), du 26 août
+19982);
+vu la loi sur la protection et la gestion des eaux (LPGE), du 2 octobre 20123);
+vu la loi concernant le traitement des déchets (LTD), du 13 octobre 19864);
+vu loi sur les finances de l'État et des communes (LFinEC), du 24 juin 20145);
+vu la loi sur les subventions (LSub), du 1er février 19996);
+sur la proposition du Conseil d'État, du 26 mai 1999 et du 27 mars 2017,
 décrète:
+
 Buts
 
-Article premier 1Il est créé un fonds cantonal des eaux (ci-après: le fonds),
+Article premier7) 1Il est créé un fonds cantonal des eaux (ci-après: le fonds),
 destiné à financer les études, les mesures d'organisation du territoire, les
-ouvrages et installations nécessaires à:
+travaux nécessaires à:
 a) l'alimentation en eau potable;
-b) l'évacuation et l'épuration des eaux.
+b) l'évacuation et l'épuration des eaux;
+c) l’assainissement des sites pollués qui incombe à l’Etat en vertu de la loi.
 2
 
-Le fonds peut couvrir une partie des prestations du service de la protection de
-l'environnement, effectuées dans les domaines de l'alimentation en eau
-potable, de l'évacuation et de l'épuration des eaux.
+Le fonds peut couvrir une partie des prestations du service cantonal désigné
+par le Conseil d’Etat effectuées dans les domaines de l'alimentation en eau
+potable, de l'évacuation et de l'épuration des eaux et de l’assainissement des
+sites pollués.
 Ressources
 
 Art. 2 Le fonds est alimenté par les ressources suivantes:
@@ -50,7 +57,7 @@ c) les revenus de ses capitaux.
 
 Utilisation
 
-Art. 36)
+Art. 38)
 
 1
 
@@ -60,29 +67,34 @@ Le Conseil d'Etat est chargé d'établir un règlement d'utilisation.
 
 A terme, il veille à équilibrer les ressources du fonds et les dépenses
 permettant d'atteindre les buts visés.
-3
+o
 
-Demeurent réservées les dispositions de la législation cantonale en matière
-d'eau, de protection des eaux, de traitement des déchets, de finances et de
-subventions.
-
-FO 1999 No 50
+FO 1999 N 50
 1)
-RSN 731.101
+RS 814.01; teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
 2)
-RSN 805.10
+RS 814.680; teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
 3)
-RSN 805.30; introduit par L du 19 février 2008 (FO 2008 N° 19) avec effet au 15 août 2008
+RSN 805.10; teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
 4)
-RSN 601
+RSN 805.30; teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
 5)
-RSN 601.8
+RSN 601; teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
 6)
+RSN 601.8; teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
+7)
+Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1er juillet 2017
+8)
 Teneur selon L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 
 1
 
 731.250
+3
+
+Demeurent réservées les dispositions de la législation cantonale en matière
+d'eau, de protection des eaux, de traitement des déchets, de finances et de
+subventions.
 Redevance
 Art. 4 1La redevance due à l'Etat est fixée par le Conseil d'Etat.
 cantonale sur l'eau
