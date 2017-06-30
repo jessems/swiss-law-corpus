@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170101-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les émoluments en matière d’état civil
 172.042.110
 
 (OEEC)
-du 27 octobre 1999 (Etat le 1er janvier 2015)
+du 27 octobre 1999 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 du code civil (CC)1,2
@@ -335,11 +335,7 @@ b.
 
 lorsque la prestation sert l’intérêt public ou un but d’utilité publique;
 
-c.
-
-pour les simples renseignements, les travaux de peu d’importance et les
-lettres de médiation.
-
+c.23 pour les simples renseignements et les travaux de peu d’importance.
 2 Les débours qui résultent d’une prestation ou d’une activité d’intérêt public sont
 
 supportés par l’office de l’état civil s’ils ne peuvent être mis à la charge d’un assujetti en vertu de l’art. 2, al. 1, ou s’ils sont irrécouvrables.
@@ -352,7 +348,7 @@ Exécution
 
 Les décisions d’émolument sont assimilées dans toute la Suisse à des jugements au
 sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite23.
+faillite24.
 Art. 15
 
 Prescription
@@ -377,14 +373,17 @@ Art. 17
 
 Modification du droit en vigueur
 
-…24
+…25
 
 22
 23
 24
+25
 
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3919 5109).
 RS 281.1
 Les mod. peuvent être consultées au RO 1999 3480.
 
@@ -401,15 +400,16 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 6
 
+172.042.110
+
 Emoluments en matière d’état civil. O
 
-172.042.110
-Annexe 125
-(art. 4, let. a)
+Annexe 126
+(art. 4, al. 1, let. a)
 
 Prestations des offices de l’état civil
 Aucun émolument n’est perçu pour le transfert des données du registre des familles
-au registre de l’état civil (art. 93 OEC26) et pour la saisie obligatoire de données
+au registre de l’état civil (art. 93 OEC27) et pour la saisie obligatoire de données
 (art. 7 et 8 OEC) et de personnes (art. 15a, al. 1 et 2, OEC) dans le registre de l’état
 civil.
 Fr.
@@ -473,14 +473,14 @@ Acte de famille
 40
 10
 
-25
-
 26
 
+27
+
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010 (RO 2010 3037). Mise à jour selon le
-ch. II de l’O du 7 nov. 2012 (RO 2012 6451) et le ch. I de l’O du 14 mai 2014, en vigueur
-depuis le 1er juil. 2014, sauf le ch. II 5.3 2e partie du 1er par, en vigueur depuis le
-1er janv. 2015 (RO 2014 1325).
+ch. II de l’O du 7 nov. 2012 (RO 2012 6451), le ch. I de l’O du 14 mai 2014
+(RO 2014 1325) et le ch. II de l’O du 26 oct. 2016, en vigueur depuis le 1er juil. 2017
+(RO 2016 3919 5109).
 RS 211.112.2
 
 7
@@ -533,12 +533,6 @@ justificative archivée
 2
 30
 
-3.4
-
-Vérification de l’état civil, par personne
-
-30
-
 II.
 
 Réception de déclarations d’état civil
@@ -561,20 +555,19 @@ indépendamment de la procédure préparatoire du mariage:
 75
 60
 
-4.2
-
 Déclaration concernant le nom après dissolution du mariage (art. 13
 OEC)
 
 75
-
-4.3
 
 Déclaration de soumission du nom au droit national faite indépendamment de l’annonce d’une naissance ou avant la clôture de la
 procédure préparatoire du mariage ou de la procédure préliminaire
 à l’enregistrement du partenariat (art. 14, al. 1, OEC)
 
 75
+
+4.2
+4.3
 
 8
 
@@ -657,9 +650,6 @@ Déclaration des données d’état civil non litigieuses (art. 41 CC et
 
 8.
 
-III. Mariage et partenariat enregistré
-Les conseils et les informations sur les conditions et les conséquences légales du mariage ou du partenariat enregistré sont compris dans l’émolument.
-
 9
 
 172.042.110
@@ -668,6 +658,8 @@ Conseil fédéral et administration fédérale
 
 Fr.
 
+III. Mariage et partenariat enregistré
+Les conseils et les informations sur les conditions et les conséquences légales du mariage ou du partenariat enregistré sont compris dans l’émolument.
 9.
 
 Procédure préparatoire du mariage et procédure préliminaire de la
@@ -697,7 +689,6 @@ l’office de l’état civil auprès duquel la demande a été déposée
 –
 
 9.3
-9.4
 10.
 
 si seule une des deux déclarations relatives aux conditions est
@@ -706,23 +697,17 @@ si les deux déclarations relatives aux conditions sont remises
 avec une demande d’exécution en la forme écrite (art. 75h,
 al. 2, OEC)
 
-150
-125
-100
-
-150
-125
-100
-
 Examen de la demande d’abréger le délai prévu (art. 100, al. 2, CC)
 et de célébrer le mariage immédiatement (mariage in extremis)
 
+150
+125
+100
+
+150
+125
+100
 75
-
-Consentement du représentant légal (art. 64, al. 2, et 75c, al. 2,
-OEC)
-
-30
 
 Autorisation de célébrer le mariage ou de conclure le partenariat
 enregistré
@@ -902,33 +887,27 @@ d’une délégation de compétence de l’autorité cantonale de surveillance d
 
 Emoluments en matière d’état civil. O
 
-Annexe 227
-(art. 4, let. b)
+Annexe 228
+(art. 4, al. 1, let. b)
 
 Prestations des autorités cantonales de surveillance de l’état civil
 Aucun émolument n’est perçu pour la reconnaissance d’une décision ou d’un acte
 étranger concernant l’état civil selon l’art. 32, al. 1, de la loi fédérale du
-18 décembre 1987 sur le droit international privé (LDIP)28 (art. 45, al. 2, ch. 4, CC
-et 23, al. 1 et 2, OEC29) et l’admission du recours contre une décision d’un officier
+18 décembre 1987 sur le droit international privé (LDIP)29 (art. 45, al. 2, ch. 4, CC
+et 23, al. 1 et 2, OEC30) et l’admission du recours contre une décision d’un officier
 de l’état civil (art. 90, al. 1, OEC).
 Fr.
 
 I.
-
-Traitement des demandes
-
 1.
 
-Autorisation de célébrer le mariage de fiancés étrangers
-– si aucun des fiancés n’est domicilié en Suisse
-(art. 43, al. 2, LDIP)
-– si le mariage doit être célébré conformément au droit national
-de l’un des fiancés (art. 44, al. 2, LDIP)
+Traitement des demandes
+Autorisation de célébrer le mariage de fiancés étrangers si aucun
+des fiancés n’est domicilié en Suisse (art. 43, al. 2, LDIP)
+
+200
 
 2.
-
-200
-200
 
 Décision relative à la rectification, au complément, à la radiation et
 au nouvel enregistrement de données, si la faute incombe à
@@ -936,10 +915,14 @@ l’assujetti (art. 43 CC et 29 OEC), par demi-heure
 
 75
 
+3.
+
 Autorisation de recevoir la déclaration de données d’état civil non
 litigieuses, en application de l’art. 41 CC
 
 75
+
+4.
 
 Renseignements sur l’identité des parents biologiques
 (art. 268c CC), par demi-heure
@@ -961,11 +944,6 @@ Prestations diverses
 Rejet d’un recours contre la décision d’un officier de l’état civil, au
 plus
 
-3.
-4.
-
-1000
-
 7.
 
 Avis de droit et renseignements juridiques, par demi-heure
@@ -978,15 +956,19 @@ Vérification de l’état civil en cas de naturalisation, par demi-heure
 
 75
 
+1000
+
 III. Prestations en suppléance d’un office de l’état civil
 Les émoluments perçus pour des prestations effectuées en suppléance d’un office de l’état civil sont régis par l’annexe 1.
 
-27
 28
+
 29
+30
 
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3037).
+(RO 2010 3037). Mise à jour selon le ch. II de l’O du 26 oct. 2016, en vigueur depuis le
+1er juil. 2017 (RO 2016 3919 5109).
 RS 291
 RS 211.112.2
 
@@ -996,7 +978,7 @@ RS 211.112.2
 
 Conseil fédéral et administration fédérale
 
-Annexe 330
+Annexe 331
 (art. 4, let. c)
 
 Prestations des représentations de la Suisse à l’étranger
@@ -1041,7 +1023,7 @@ II.
 Réception de déclarations
 Les conseils et les informations sur les conditions et conséquences
 légales des déclarations sont compris dans l’émolument (art. 5,
-al. 1, let. a, OEC31)
+al. 1, let. a, OEC32)
 
 3.
 
@@ -1073,9 +1055,9 @@ Déclaration de soumission du nom au droit national faite indépendamment de la 
 
 75
 
-30
-
 31
+
+32
 
 14
 
@@ -1225,7 +1207,7 @@ parents biologiques (art. 268c CC) et collaboration lors des investigations néc
 Emoluments en matière d’état civil. O
 
 172.042.110
-Annexe 432
+Annexe 433
 (art. 4, let. d)
 
 Prestations de l’Office fédéral de l’état civil
@@ -1290,7 +1272,7 @@ Traitement de demandes de renseignements
 4.1
 
 Renseignements sur l’identité du donneur de sperme selon l’art. 27
-de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée33, par demi-heure
+de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée34, par demi-heure
 
 75
 
@@ -1318,8 +1300,8 @@ Mise en demeure écrite de l’assujetti au terme du délai de paiement
 
 6.
 
-32
 33
+34
 
 100
 
