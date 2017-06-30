@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/680"
 title: "Ordonnance du 19 novembre 2003 concernant les obligations militaires (OOMi)"
 short: "OOMi"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20141001-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les obligations militaires
 512.21
 
 (OOMi)
-du 19 novembre 2003 (Etat le 1er octobre 2014)
+du 19 novembre 2003 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire1
@@ -94,7 +94,7 @@ Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv
 
 512.21
 
-Instruction
+Instruction militaire
 
 f.
 
@@ -126,8 +126,8 @@ l’appendice 1.7
 «le candidat», «le commandant», «le supérieur», etc. sont utilisées, elles s’appliquent tant aux militaires masculins que féminins.
 
 Titre 2
-Durée des obligations militaires pour les spécialistes, le
-personnel militaire ainsi que les personnes attribuées et affectées9
+Durée des obligations militaires pour les spécialistes, le personnel
+militaire ainsi que les personnes attribuées et affectées9
 Art. 4
 
 Spécialistes
@@ -201,7 +201,7 @@ lorsque leur maintien n’a plus lieu d’être.
 
 Art. 812
 
-Montant de la libération
+Moment de la libération
 
 1 Les libérations mentionnées dans ce titre ainsi qu’à l’art. 8c s’effectuent à la fin de
 
@@ -244,7 +244,7 @@ Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil.
 
 512.21
 
-Instruction
+Instruction militaire
 
 2 La prolongation des obligations militaires dure au plus jusqu’à la fin de l’année au
 
@@ -408,7 +408,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1
 
 512.21
 
-Instruction
+Instruction militaire
 
 5bis Les militaires promus au grade d’adjudant sous-officier avant le 1er janvier 2004
 accomplissent 200 jours au maximum dans des services de perfectionnement de la
@@ -555,8 +555,7 @@ les règlements du DDPS concernant l’imputation des services volontaires;
 
 b.
 
-les règlements de la présente ordonnance concernant l’imputation des
-congés.
+les règlements de la présente ordonnance concernant l’imputation des congés.
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6751).
@@ -573,7 +572,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1
 
 512.21
 
-Instruction
+Instruction militaire
 
 2 Les jours de voyage sont imputés sur la durée totale des services d’instruction pour
 
@@ -727,7 +726,7 @@ Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil.
 
 512.21
 
-Instruction
+Instruction militaire
 
 Art 15a37
 
@@ -894,7 +893,7 @@ Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil.
 
 512.21
 
-Instruction
+Instruction militaire
 
 d.
 
@@ -1042,7 +1041,7 @@ figurant sur la mise sur pied publique de l’armée;
 
 512.21
 
-Instruction
+Instruction militaire
 
 c.
 
@@ -1134,12 +1133,10 @@ tableau militaire de convocation.
 2 Les militaires sont convoqués annuellement à des services d’instruction des for-
 
 mations jusqu’à ce qu’ils aient accompli l’ensemble des services obligatoires.
-3 Les
+3 Les militaires qui accomplissent les services d’assistance à l’instruction sont con-
 
-militaires qui accomplissent les services d’assistance à l’instruction sont
-convoqués pour le même nombre de jours de service qu’ils auraient à effectuer au
-sein de leur formation.54
-
+voqués pour le même nombre de jours de service qu’ils auraient à effectuer au sein
+de leur formation.54
 4 Les services d’instruction peuvent être accomplis en plusieurs parties:
 
 a.
@@ -1203,7 +1200,7 @@ Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
 512.21
 a.
 
-Instruction
+Instruction militaire
 
 lorsqu’un acte punissable relevant de la juridiction militaire ou civile est fortement soupçonné et que la présence du suspect à la troupe n’est plus tolérable;
 
@@ -1274,8 +1271,8 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1
 (RO 2009 4291 5887).
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 4291 5887).
-Abrogé par le ch. I de l’O du 19 août 2009, avec effet au 1er janv. 2010
-(RO 2009 4291 5887).
+Abrogé par le ch. I de l’O du 19 août 2009, avec effet au 1er janv. 2010 (RO 2009 4291
+5887).
 
 Obligations militaires. O
 
@@ -1347,7 +1344,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1
 
 512.21
 
-Instruction
+Instruction militaire
 
 a.
 
@@ -1384,7 +1381,9 @@ relatifs à l’accomplissement du service pratique d’entente avec les service
 5 Seuls les militaires ayant accompli le service pratique comme lieutenant peuvent
 être convoqués aux stages de formation d’Etat-major et aux stages de formation de
 commandement I.
-6 Seuls les sous-officiers et les officiers ayant accompli le stage de formation technique peuvent être convoqués aux stages de formation d’Etat-major I et II; le commandement de la Formation supérieure des cadres de l’armée décide des exceptions.70
+6 Seuls les sous-officiers et les officiers ayant accompli le stage de formation tech-
+
+nique peuvent être convoqués aux stages de formation d’Etat-major I et II; le commandement de la Formation supérieure des cadres de l’armée décide des exceptions.70
 7 Les futurs commandants accomplissent le stage de formation technique au plus
 
 tard avant d’accomplir le service pratique qui s’y réfère. L’Etat-major de conduite de
@@ -1492,7 +1491,7 @@ Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008 (RO 
 
 512.21
 
-Instruction
+Instruction militaire
 
 Art. 3275
 
@@ -1572,9 +1571,9 @@ Obligations militaires. O
 
 512.21
 
-3 Il garantit une pratique uniforme de décision et peut à cet effet établir des directi-
+3 Il garantit une pratique uniforme de décision et peut à cet effet établir des direc-
 
-ves à l’intention des organes cantonaux concernés.
+tives à l’intention des organes cantonaux concernés.
 
 Section 5
 
@@ -1589,8 +1588,7 @@ Principes
 a.
 
 lorsqu’eux-mêmes et leur employeur ou l’office régional de placement
-auprès duquel les militaires sans emploi se sont inscrits ont donné leur
-consentement par écrit; et
+auprès duquel les militaires sans emploi se sont inscrits ont donné leur consentement par écrit; et
 
 b.
 
@@ -1656,7 +1654,7 @@ Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil.
 
 512.21
 
-Instruction
+Instruction militaire
 
 3 L’accomplissement
 
@@ -1804,7 +1802,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 nov. 2005, en vigueur depuis le 1er
 
 512.21
 
-Instruction
+Instruction militaire
 
 Art. 40
 
@@ -1955,7 +1953,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1
 
 512.21
 
-Instruction
+Instruction militaire
 
 Art. 4698
 
@@ -1970,8 +1968,9 @@ a.
 le besoin de l’armée est prouvé;
 
 b.99 le militaire est apte et compétent pour l’exercice de cette fonction et a en
-particulier les connaissances orales et écrites requises d’une deuxième langue officielle. Les supérieurs doivent pouvoir se faire comprendre dans les
-langues officielles des subordonnés;
+particulier les connaissances orales et écrites requises d’une deuxième
+langue officielle. Les supérieurs doivent pouvoir se faire comprendre dans
+les langues officielles des subordonnés;
 c.
 
 les services d’instruction nécessaires à la prise en charge de la fonction figurant dans l’appendice 4 ont été accomplis;
@@ -2095,7 +2094,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 
 512.21
 
-Instruction
+Instruction militaire
 
 5 L’attribution de la fonction de chef de domaine de base de conduite ad interim aux
 
@@ -2139,7 +2138,8 @@ troupe sont accomplis,
 si aucun avancement n’est prévu:
 1.
 
-quatre à huit ans pour les capitaines et les officiers supérieurs des Grandes Unités, durant lesquels ils accomplissent des services de perfectionnement de la troupe,
+quatre à huit ans pour les capitaines et les officiers supérieurs des
+Grandes Unités, durant lesquels ils accomplissent des services de perfectionnement de la troupe,
 
 2.
 
@@ -2234,7 +2234,7 @@ le ch. I de l’O du 3 sept. 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2
 
 512.21
 
-Instruction
+Instruction militaire
 
 Art. 53107
 
@@ -2386,7 +2386,7 @@ Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 
 512.21
 a.
 
-Instruction
+Instruction militaire
 
 le besoin de l’armée est prouvé;
 
@@ -2533,7 +2533,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 
 512.21
 
-Instruction
+Instruction militaire
 
 Art. 62
 
@@ -2700,7 +2700,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1
 
 512.21
 
-Instruction
+Instruction militaire
 
 dbis.131 les motifs d’empêchement de la remise de l’arme personnelle;
 e.132 d’autres circonstances remettant en question l’aptitude du militaire astreint à
@@ -2730,9 +2730,9 @@ prolonger le délai ou, sur demande, le réduire;
 
 c.
 
-une peine pécuniaire ferme de plus de 30 jours-amende, à une peine privative de liberté ferme, à un travail d’intérêt général ferme de plus de 120 heures
-ou à une mesure entraînant une privation de liberté: au plus tôt cinq ans
-après l’exécution de la sanction;
+une peine pécuniaire ferme de plus de 30 jours-amende, à une peine privative de liberté ferme, à un travail d’intérêt général ferme de plus de
+120 heures ou à une mesure entraînant une privation de liberté: au plus tôt
+cinq ans après l’exécution de la sanction;
 
 d.
 
@@ -2865,7 +2865,7 @@ Nouvelle teneur selon le ch. I 10 de l’O du 3 déc. 2010, en vigueur depuis le
 
 512.21
 
-Instruction
+Instruction militaire
 
 3 Si, par ses actes, elle s’est rendue indigne d’un grade quelconque, elle est exclue de
 l’armée sans les honneurs et après avoir été déchue de tout grade.
@@ -2983,8 +2983,9 @@ a.
 
 sont des théologiens protestants ou membres d’une Eglise évangélique libre,
 ordonnés ou consacrés, et qui, de par leur installation, revêtent un ministère
-ecclésiastique reconnu par la Fédération des Eglises protestantes de la Suisse, par une de ses Eglises membres ou par une des Eglises membres de la
-Fédération d’Eglises et oeuvres évangéliques en Suisse; les ecclésiastiques
+ecclésiastique reconnu par la Fédération des Eglises protestantes de la
+Suisse, par une de ses Eglises membres ou par une des Eglises membres de
+la Fédération d’Eglises et oeuvres évangéliques en Suisse; les ecclésiastiques
 qui assument un enseignement ne sont pas exemptés;
 
 Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -2994,7 +2995,7 @@ Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 
 
 512.21
 
-Instruction
+Instruction militaire
 
 b.
 
@@ -3112,8 +3113,8 @@ les personnes engagées dans les services de sécurité ou chargées de la surve
 
 Art. 79
 
-Services postaux, entreprises de télécommunication et entreprises
-de transport concessionnaires
+Services postaux, entreprises de télécommunication et entreprises de
+transport concessionnaires
 
 1 En vertu de l’art. 18, al. 1, let. h, LAAM, sont considérés comme:
 
@@ -3131,15 +3132,14 @@ RS 832.102
 512.21
 b.
 
-Instruction
+Instruction militaire
 
 entreprise de télécommunication: Swisscom SA en tant que fournisseur principal;
 
 c.146 entreprises de transport concessionnaires de la Confédération: toutes les
 entreprises de transport concessionnaires telles que les entreprises de chemins de fer, de funiculaires, de trolleybus, d’autobus et de navigation ainsi
 que les entreprises de chemins de fer qui assurent régulièrement le transport
-de marchandises sur la base d’une autorisation d’accès au réseau suisse
-conformément à l’art. 9a de la loi du 20 décembre 1957 sur les chemins de
+de marchandises sur la base d’une autorisation d’accès au réseau suisse conformément à l’art. 9a de la loi du 20 décembre 1957 sur les chemins de
 fer147;
 d.148 employés indispensables pour la coopération nationale en matière de sécurité
 dans des situations extraordinaires: les personnes qui assurent dans de telles
@@ -3271,7 +3271,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1
 
 512.21
 
-Instruction
+Instruction militaire
 
 3 Une dispense est accordée seulement:
 
@@ -3364,8 +3364,7 @@ Obligations militaires. O
 2 La demande de dispense doit être adressée le plus tôt possible, mais au plus tard
 
 sept jours après la convocation à un service d’appui ou à un service actif. La
-demande de congé doit être présentée dès que les raisons qui la motivent sont
-connues.
+demande de congé doit être présentée dès que les raisons qui la motivent sont connues.
 3 La convocation reste dans tous les cas valable jusqu’à ce que la demande fasse
 
 l’objet d’une décision exécutoire.
@@ -3432,7 +3431,7 @@ des domaines civils de la défense générale157;
 512.21
 d.
 
-Instruction
+Instruction militaire
 
 l’ordonnance du 27 février 1985 concernant le cours d’introduction relatif au
 système de direction des feux de l’artillerie Fargo 83158.
@@ -3463,8 +3462,62 @@ b.
 lorsqu’il n’est plus possible de renoncer à un service planifié avant l’entrée
 en vigueur de la modification du 1er juin 2012.
 
-Art. 87 à 88161
-Art. 88a162
+Art. 87161
+
+Obligations militaires durant la transition vers le développement
+de l’armée
+
+1 Les officiers supérieurs qui sont incorporés dans un autre état-major d’une Grande
+
+Unité à partir du 1er janvier 2018 peuvent être convoqués entre le 1er juillet 2017 et
+le 31 décembre 2017 dans leur future fonction pour suivre un cours d’état-major de
+cinq jours au maximum permettant la préparation des services d’instruction des
+formations ou l’entraînement des états-majors des Grandes Unités en 2018. Les
+commandants des Grandes Unités dans lesquelles les officiers supérieurs concernés
+sont incorporés veillent à ce que les dispositions de l’art. 9a, al. 1, relatives à la
+limite du nombre de jours de service soient respectées lors de la planification des
+services.
+2 Quiconque a réussi l’école de sous-officiers, le stage de formation de chefs de
+
+cuisine, de sergents-majors ou de fourriers ou l’école d’officiers, et qui n’a pas
+encore accompli, ou accompli seulement en partie, le stage pratique correspondant,
+sera promu avant le 31 décembre 2017 au grade prévu pour l’accomplissement du
+stage pratique, pour autant que soient remplies les conditions prévues à l’art. 57,
+al. 2, let. a, b, d et e.
+
+158
+159
+160
+
+[RO 1985 283]
+La mod. peut être consultée au RO 2003 4609.
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 3415).
+161 Nouvelle teneur selon le ch. I 3 de l’O du 25 janv. 2017 concernant les obligations militaires durant la transition vers le développement de l’armée, en vigueur depuis le
+1er juil. 2017 (RO 2017 487).
+
+46
+
+Obligations militaires. O
+
+512.21
+
+3 Quiconque n’a pas réussi à terminer un service d’instruction de base avant le
+
+31 décembre 2017 en raison d’une libération anticipée sera promu, pour autant que
+soient remplies les conditions prévues à l’art. 57, al. 2, let. a, b, d et e, au grade:
+a.
+
+de sergent, s’il a accompli au minimum 27 jours de service d’instruction à
+l’école de sous-officiers;
+
+b.
+
+de fourrier ou de sergent-major chef, s’il a accompli au minimum 40 jours
+de service d’instruction au stage de formation de fourriers ou de sergentsmajors.
+
+Art. 88162
+Art. 88a163
 Art. 89
 
 Exemption du service
@@ -3479,25 +3532,20 @@ Entrée en vigueur
 Art. 90
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-158
-159
-160
+162
 
-[RO 1985 283]
-La mod. peut être consultée au RO 2003 4609.
-Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er juil. 2012
-(RO 2012 3415).
-161 Abrogés par le ch. I de l’O du 19 août 2009, avec effet au 1er janv. 2010
+Abrogé par le ch. I de l’O du 19 août 2009, avec effet au 1er janv. 2010
 (RO 2009 4291 5887).
-162 Introduit par le ch. I de l’O du 21 nov. 2007 (RO 2007 6751). Abrogé par le ch. I de l’O
+163 Introduit par le ch. I de l’O du 21 nov. 2007 (RO 2007 6751). Abrogé par le ch. I de l’O
 du 19 août 2009, avec effet au 1er janv. 2010 (RO 2009 4291 5887).
 
-46
-
-Obligations militaires. O
+47
 
 512.21
-Appendice 1163
+
+Instruction militaire
+
+Appendice 1164
 (art. 3)
 
 Définitions et abréviations
@@ -3507,23 +3555,23 @@ Section 1
 
 Définitions
 
-Académie suisse intégrée de médeci- Sert à l’avancement et au perfectionnement
-ne militaire et de catastrophe
-des médecins et du reste du personnel médical.
+Académie suisse intégrée de médecine militaire et de catastrophe
 (ASIMC)
+
+Sert à l’avancement et au perfectionnement
+des médecins et du reste du personnel médical.
+
 Aides de commandement
 (aides cdmt)
 
 Of EMG incorporés dans des Etats-majors et
-autres officiers chargés d’un domaine
-technique particulier (chefs de service), des
-sous-officiers supérieurs des Etats-majors
-(adjudant EM, adjudant-major et adjudantchef) ainsi que des officiers affectés.
+autres officiers chargés d’un domaine technique particulier (chefs de service), des sous-officiers supérieurs des Etats-majors (adjudant
+EM, adjudant-major et adjudant-chef) ainsi
+que des officiers affectés.
 
 Cadres
 
-Officiers, sous-officiers et militaires avec
-grades de troupe qui exercent des fonctions de
+Officiers, sous-officiers et militaires avec grades de troupe qui exercent des fonctions de
 sous-officiers.
 
 Changement de commandement
@@ -3563,20 +3611,18 @@ Service d’instruction de base pour les cadres
 dans le domaine de la médecine, de la
 médecine dentaire et de la pharmacie.
 
-163
+164
+
+48
 
 Nouvelle teneur selon le ch. II de l’O du 21 nov. 2007 (RO 2007 6751). Mise à jour selon
-le ch. II des O du 19 août 2009 (RO 2009 4291 5887) et du 21 août 2013, en vigueur
-depuis le 1er oct. 2013 (RO 2013 2735).
+le ch. II des O du 19 août 2009 (RO 2009 4291 5887) et du 21 août 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 2735).
 
-47
+Obligations militaires. O
 
 512.21
 
-Instruction
-
-Cours de reconversion
-(C reconv)
+Cours de reconversion (C reconv)
 
 Service d’instruction lors de réorganisation ou
 d’introduction d’un nouvel équipement dans
@@ -3585,36 +3631,27 @@ une unité.
 Cours de répétition (CR)
 
 Service d’instruction des formations. L’accent
-principal de l’instruction est mis non
-seulement sur la répétition et l’amélioration de
-l’instruction de base en général, mais
-également sur l’instruction des unités.
+principal de l’instruction est mis non seulement sur la répétition et l’amélioration de
+l’instruction de base en général, mais également sur l’instruction des unités.
 
 Cours de spécialistes (C spéc)
 
-Sert au perfectionnement technique de
-certaines fonctions.
+Sert au perfectionnement technique de certaines fonctions.
 
-Cours d’introduction
-(C intro)
+Cours d’introduction (C intro)
 
 Introduction dans une autre fonction dans le
 cadre de l’obligation d’accomplir les services
 d’instruction.
 
-Cours pour moniteurs de sport
-militaire (C sport mil)
-
-Service d’instruction complémentaire des
-responsables des activités sportives militaires
+Cours pour moniteurs de sport mili- Service d’instruction complémentaire des restaire (C sport mil)
+ponsables des activités sportives militaires
 dans les cours, imputé sur l’obligation
 d’accomplir les services d’instruction.
-
 Cours préparatoire (C prép)
 
-Service d’instruction des spécialistes,
-qui précède immédiatement, en règle générale,
-un service d’instruction d’une formation.
+Service d’instruction des spécialistes, qui précède immédiatement, en règle générale, un
+service d’instruction d’une formation.
 
 Cours préparatoire de cadres (CC)
 
@@ -3642,26 +3679,23 @@ L’école centrale fait partie de la formation
 supérieure des cadres de l’armée. L’instruction
 de base des cadres supérieurs de milice constitue la principale tâche de l’EC. Elle regroupe
 les écoles suivantes: stages de formation
-d’officiers, d’Etat-major, de
-commandement et technique pour adjudants et
-officiers du renseignement. Elle est responsable respectivement partiellement responsable
-de la formation de conduite militaire des
-futures chefs de section et leurs remplaçants,
-des commandants d’unité et des aides de
-commandement.
+d’officiers, d’Etat-major, de commandement et
+technique pour adjudants et officiers du renseignement. Elle est responsable respectivement partiellement responsable de la formation
+de conduite militaire des futures chefs de
+section et leurs remplaçants, des commandants
+d’unité et des aides de commandement.
 
-48
-
-Obligations militaires. O
+49
 
 512.21
+
+Instruction militaire
 
 Ecole de recrues
 
 Service d’instruction de base pour intégrer la
 recrue au sein de la communauté militaire et
-pour lui dispenser l’instruction de base
-générale, l’instruction de base à la fonction et
+pour lui dispenser l’instruction de base générale, l’instruction de base à la fonction et
 l’instruction en formation.
 
 Ecole de sous-officiers (ESO)
@@ -3714,33 +3748,30 @@ le Centre d’entraînement tactique.
 
 Militaire astreint
 
-Tout Suisse depuis le moment où il a été
-recruté et toute Suissesse apte au service et
-prête à assumer la fonction prévue pour elle,
-jusqu’à la libération des obligations militaires.
+Tout Suisse depuis le moment où il a été recruté et toute Suissesse apte au service et prête
+à assumer la fonction prévue pour elle, jusqu’à
+la libération des obligations militaires.
 
-Militaire en service long
-(mil SL)
+Militaire en service long (mil SL)
 
 Militaire accomplissant volontairement ses
 services d’instruction sans interruption.
 
 Nomination
 
-Transmission de fonctions d’officier à des
-militaires avec grades de la troupe et à des
-sous-officiers.
+Transmission de fonctions d’officier à des militaires avec grades de la troupe et à des sousofficiers.
 
 Nouvelle incorporation
 
 Changement d’incorporation d’un militaire au
 sein de la même arme ou du même service
 auxiliaire.
-49
+
+50
 
 512.21
 
-Instruction
+Obligations militaires. O
 
 Promotion (prom)
 
@@ -3764,15 +3795,11 @@ d’instruction.
 Service compétent
 
 Grande Unité ou service de même rang pour
-les services auxiliaires, chargé des affaires
-relatives au personnel et au contrôle de
-l’accomplissement de l’instruction.
-Les dispositions de l’Etat-major de conduite de
-l’armée s’appliquent aux militaires qui ne sont
-pas incorporés dans des formations.
+les services auxiliaires, chargé des affaires relatives au personnel et au contrôle de
+l’accomplissement de l’instruction. Les dispositions de l’Etat-major de conduite de l’armée
+s’appliquent aux militaires qui ne sont pas incorporés dans des formations.
 
-Service d’arbitrage
-(S arb)
+Service d’arbitrage (S arb)
 
 Service accompli dans une direction
 d’exercice, destiné à observer et à évaluer les
@@ -3781,18 +3808,17 @@ activités de la troupe et de l’Etat-major.
 Service d’assistance à l’instruction
 (SAI)
 
-Services accomplis en dehors de leur
-formation par des militaires qui sont engagés
-selon leurs aptitudes dans le cadre de leur
-obligation d’accomplir les services
-d’instruction comme personnel enseignant,
-pour l’exploitation des installations
-d’instruction (soutien à l’infrastructure et à
-l’instruction pendant les services d’instruction
-de base), pour l’entretien des appareils, des
-véhicules, des installations et de l’infrastructure nécessaires à l’instruction ou, en cas
-de besoin impératif au sens de l’art. 59, al. 3,
-LAAM, dans l’administration militaire.
+Services accomplis en dehors de leur formation par des militaires qui sont engagés selon
+leurs aptitudes dans le cadre de leur obligation
+d’accomplir les services d’instruction comme
+personnel enseignant, pour l’exploitation des
+installations d’instruction (soutien à
+l’infrastructure et à l’instruction pendant les
+services d’instruction de base), pour l’entretien
+des appareils, des véhicules, des installations
+et de l’infrastructure nécessaires à l’instruction
+ou, en cas de besoin impératif au sens de l’art.
+59, al. 3, LAAM, dans l’administration militaire.
 
 Services de perfectionnement de
 la troupe (S perf trp)
@@ -3806,68 +3832,54 @@ Service de promotion de la paix
 (SPP)
 
 Type d’engagement ordonné sur la base d’un
-mandat délivré par l’ONU ou l’OSCE. Le
-service de promotion de la paix est un service
+mandat délivré par l’ONU ou l’OSCE. Le service de promotion de la paix est un service
 volontaire. Les conditions d’engagement des
 volontaires sont déterminées par l’ordonnance
 y relative.
 
-50
-
-Obligations militaires. O
+51
 
 512.21
 
-Service d’instruction
-complémentaire (SIC)
+Instruction militaire
 
-Servent à l’entraînement des militaires dans
-un domaine technique nouveau ou complémentaire.
+Service d’instruction complémentaire (SIC)
 
-Service d’instruction
-(S instr)
+Servent à l’entraînement des militaires dans un
+domaine technique nouveau ou complémentaire.
+
+Service d’instruction (S instr)
 
 Tous les services selon le tableau militaire de
-convocation arrêté annuellement; ils
-comprennent les services d’instruction de base
-(SIB) et les services de perfectionnement de la
-troupe (SP trp).
+convocation arrêté annuellement; ils comprennent les services d’instruction de base (SIB) et
+les services de perfectionnement de la troupe
+(SP trp).
 Services des militaires astreints:
 a. selon l’art. 44 LAAM (services volontaires);
-b. selon des dispositions particulières,
-notamment à l’art. 45 LAAM;
+b. selon des dispositions particulières, notamment à l’art. 45 LAAM;
 c. selon l’art. 53 de la LAAM et l’appendice 3
 de la présente ordonnance.
 
-Service militaire
-(SM)
+Service militaire (SM)
 
 Comprend les devoirs hors du service, les
 services d’instruction, le service de promotion
 de la paix, le service d’appui et le service actif.
 
-Service pratique
-(S prat)
+Service pratique (S prat)
 
 Sert à mettre en pratique la matière apprise
-dans une école de cadres. Est accompli
-normalement dans l’instruction dans le cadre
-de la formation 1 dans une école de recrues.
-Fait partie du service d’instruction de base
-destiné aux cadres.
+dans une école de cadres. Est accompli normalement dans l’instruction dans le cadre de la
+formation 1 dans une école de recrues. Fait
+partie du service d’instruction de base destiné
+aux cadres.
 
-Services d’instruction de base
-(SIB)
-
-Instruction de base pour les recrues et
-instruction pour les sous-officiers et les
-officiers en vue d’un grade supérieur ou d’une
-nouvelle fonction. Est accompli en général
-dans une école, sous forme de stage ou dans un
-cours technique.
-
-Services d’instruction
-des formations (SIF)
+Services d’instruction de base (SIB) Instruction de base pour les recrues et instruction pour les sous-officiers et les officiers en
+vue d’un grade supérieur ou d’une nouvelle
+fonction. Est accompli en général dans une
+école, sous forme de stage ou dans un cours
+technique.
+Services d’instruction des formations (SIF)
 
 Services accomplis dans le cadre d’un Etatmajor ou d’une unité, y compris les travaux
 préparatoires et de licenciement, également en
@@ -3876,9 +3888,8 @@ dehors de la troupe.
 Sous-officiers supérieurs des
 Etats-majors (sof sup EM)
 
-Sous-officiers supérieurs (adjudant EM,
-adjudant-major et adjudant-chef) incorporés
-dans des Etats-majors.
+Sous-officiers supérieurs (adjudant EM, adjudant-major et adjudant-chef) incorporés dans
+des Etats-majors.
 
 Stage
 
@@ -3887,11 +3898,11 @@ futur sous-officier, sous-officier supérieur ou
 officier subalterne de consolider et d’approfondir dans la pratique, avant le service pratique (instruction en formation), le savoir-faire
 qu’il a acquis en matière de commandement.
 
-51
+52
+
+Obligations militaires. O
 
 512.21
-
-Instruction
 
 Stage de formation d’Etat-major
 (SFEM)
@@ -3917,17 +3928,13 @@ au futur officier subalterne les connaissances
 de base, les capacités et les qualités d’un
 officier de l’armée suisse.
 
-Stage de formation technique
-(SFT)
-
-Service d’instruction de base pour cadres dans
+Stage de formation technique (SFT) Service d’instruction de base pour cadres dans
 le domaine technique.
-
 Tableau militaire de convocation
 (tab mil convoc)
 
-Règlement militaire arrêté annuellement par
-le chef de l’armée. Il indique les dates des
+Règlement militaire arrêté annuellement par le
+chef de l’armée. Il indique les dates des
 services d’instruction de base et des services
 de perfectionnement des formations.
 
@@ -3938,22 +3945,26 @@ dans une autre arme ou dans un autre service
 auxiliaire.
 
 Section 2
-…
-
-52
 
 Abréviations
 
-Obligations militaires. O
+…
+
+53
 
 512.21
-Appendice 2164
+
+Instruction militaire
+
+Appendice 2165
 (art. 4 et 8a)
 
 Spécialistes
 Sont spécialistes:
 
-164
+165
+
+54
 
 a.
 
@@ -4012,11 +4023,9 @@ le ch. 9 de l’annexe à l’O du 12 nov. 2008 sur l’IFSN (RO 2008 5747), le 
 (RO 2013 2735) et le ch. II al. 1 de l’O du 3 sept. 2014, en vigueur depuis le 1er oct. 2014
 (RO 2014 2849).
 
-53
+Obligations militaires. O
 
 512.21
-
-Instruction
 
 5.
 
@@ -4048,13 +4057,13 @@ ne peut pas être remplie correctement par des militaires astreints au service e
 qui ont donné leur accord pour prolonger volontairement la durée de leurs
 obligations militaires.
 
-54
+55
 
 512.21
 
-Obligations militaires. O
+Instruction militaire
 
-Appendice 3165
+Appendice 3166
 (art. 14)
 
 Aperçu des genres de services d’instruction
@@ -4089,14 +4098,16 @@ Stage pratique (stage prat)
 Service pratique (S prat)
 Cours technique (C tech)
 
-165
+166
+
+56
 
 Services de perfectionnement de la troupe (SP trp)
 Services d’instruction
 des formations (SIF)
 
-Services
-spéciaux (S spéc)
+Services spéciaux
+(S spéc)
 
 Services d’instruction
 complémentaires (SIC)
@@ -4108,13 +4119,16 @@ de cadres (CC)
 Cours de répétition
 (CR)
 Cours d’entraînement (C entr)
-Cours de reconversion (C reconv)
+Cours de
+reconversion (C
+reconv)
 Cours préparatoire
 (C prép)
 Cours de spécialistes (C spéc)
-Service d’instruction des militaires
-en service long
-(SI mil SL)
+Service
+d’instruction des
+militaires en service
+long (SI mil SL)
 Service d’assistance
 à l’instruction (SAI)
 Cours d’état-major
@@ -4134,45 +4148,44 @@ moniteurs de sport
 militaire (C sport
 Contrôle (contr)
 mil)
-Instruction au
+Instruction
 Cours de base pour
-simulateur
+au simulateur
 l’engagement dans le
 (instr sim)
 service de promotion
-Remise de comman- de la paix (CB SPP)
-dement
+Remise de
+de la paix (CB SPP)
+commandement
 Cours de sélection
 (remise cdmt)
 détachement de
 Service d’arbitrage reconnaissance de
 (S arb)
 l’armée (C sél DRA)
-Entraînement individuel (EI)
+Entraînement
+individuel (EI)
 Visite et examen
 sanitaires (VES)
-Audition pour contrôle de sécurité élargi
-(ACS)
-Recrutement complémentaire (RC)
+Audition pour
+contrôle de sécurité
+élargi (ACS)
+Recrutement
+complémentaire (RC)
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 3 sept. 2014, en vigueur depuis le 1er oct.
-2014 (RO 2014 2849).
-
-55
+Nouvelle teneur selon le ch. II al. 2 de l’O du 3 sept. 2014, en vigueur depuis le
+1er oct. 2014 (RO 2014 2849).
 
 512.21
 
-Instruction
+Obligations militaires. O
 
-Appendice 4166
-(art. 15, 46, 57, 58 et 59)
+Appendice 4167
+(art. 11, 15, 46, 57, 58 et 59)
 
 Services d’instruction
 Aperçu
-
-I
-
-Services d’instruction de base
+I Services d’instruction de base
 
 1
 
@@ -4180,15 +4193,23 @@ Ecole de recrues/Cours techniques/Formation des sous-officiers
 (sans sous-officiers supérieurs)
 
 1.1
-1.2
-1.3
-1.4
-1.5
 
 Ecole de recrues
+
+1.2
+
 Cours techniques
+
+1.3
+
 Carrière réglementaire: formation des caporaux
+
+1.4
+
 Carrière réglementaire: formation des sergents (chefs de groupe)
+
+1.5
+
 Carrière réglementaire: formation des sergents-chefs
 
 2
@@ -4196,77 +4217,104 @@ Carrière réglementaire: formation des sergents-chefs
 Formation des sous-officiers supérieurs
 
 2.1
-2.2
-2.3
-2.4
-2.5
 
 Carrière réglementaire: formation des sergents-majors (sof tech)
+
+2.2
+
 Formation des fourriers (fourriers d’unité)
+
+2.3
+
 Formation des sergents-majors chefs (sergents-majors d’unité)
+
+2.4
+
 Carrière réglementaire: formation des adjudants sous-officiers
+
+2.5
+
 Carrière réglementaire: formation des adjudants d’Etat-major (aides de
 commandement à l’échelon bat/gr/esca)
-Carrière réglementaire: formation des adjudants-majors (aides de commandement à l’échelon br/FOAP, cdmt BA) et des adjudants-chefs (aides de
-commandement à l’échelon rég ter/EM eng)
 
 2.6
+
+Carrière réglementaire: formation des adjudants-majors (aides de commandement à l’échelon br/FOAP, cdmt BA) et des adjudants-chefs (aides de
+commandement à l’échelon rég ter/EM eng)
 
 3
 
 Carrière réglementaire: formation des officiers subalternes
 
 3.1
-3.1bis
-3.2
 
 Formation des lieutenants (chefs de section)
+
+3.1bis
+
 Formation des lieutenants (quartiers-maîtres)
+
+3.2
+
 Formation des premiers-lieutenants
 
 4
 
-Formation aux fonctions de commandants (y compris rempl cdt) et
-des officiers généraux
+Formation aux fonctions de commandants (y compris rempl cdt)
+et des officiers généraux
 
 4.1
-4.2
-4.3
-4.4
-4.5
-4.6
 
 Carrière réglementaire: cdt U (cap et cap/maj)
+
+4.2
+
 Carrière réglementaire: rempl cdt bat/gr (maj)
-Carrière réglementaire: cdt bat/gr (lt col)
-Carrière réglementaire: cdt (col)
-Carrière réglementaire: rempl cdt GU (col)
-Carrière réglementaire: of gén (br, div ou cdt C)
 
-166
+167
 
-56
+Nouvelle teneur selon le ch. II de l’O du 19 août 2009 (RO 2009 4291 5887). Mise à jour
+selon le ch. II des O du 30 nov. 2011 (RO 2011 6183), du 21 août 2013 (RO 2013 2735
+3037), le ch. II al. 1 de l’O du 3 sept. 2014 (RO 2014 2849) et le ch. I 3 de l’O du
+25 janv. 2017 concernant les obligations militaires durant la transition vers le développement de l’armée, en vigueur depuis le 1er juil. 2017 (RO 2017 487).
 
-Nouvelle teneur selon le ch. II de l’O du 19 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4291 5887). Mise à jour selon le ch. II des O du 30 nov. 2011 (RO 2011 6183),
-du 21 août 2013 (RO 2013 2735 3037) et le ch. II al. 1 de l’O du 3 sept. 2014, en vigueur
-depuis le 1er oct. 2014 (RO 2014 2849).
-
-Obligations militaires. O
+57
 
 512.21
 
+Instruction militaire
+
+4.3
+
+Carrière réglementaire: cdt bat/gr (lt col)
+
+4.4
+
+Carrière réglementaire: cdt (col)
+
+4.5
+
+Carrière réglementaire: rempl cdt GU (col)
+
+4.6
+
+Carrière réglementaire: of gén (br, div ou cdt C)
+
 5
 
-Formation des officiers d’Etat-major général (valable pour toutes
-les fonctions selon les tableaux d’effectifs réglementaires)
+Formation des officiers d’Etat-major général (valable pour
+toutes les fonctions selon les tableaux d’effectifs réglementaires)
 
 5.1
-5.2
-5.3
 
 Formation de base of EMG (cap EMG, maj EMG et lt col EMG)
+
+5.2
+
 Perfectionnement of EMG pour la fonction de cdt bat/gr/esca (lt col EMG)
+
+5.3
+
 Perfectionnement of EMG pour la fonction de SCEM, CEM et rempl cdt
 GU, ainsi que pour les autres fonctions du grade de col EMG
 
@@ -4279,100 +4327,209 @@ Formation des aides de commandement
 Carrière réglementaire: aides de commandement des corps de troupes
 (cap/maj et maj/lt col) et aides de commandements des Grandes Unités
 (y compris EM li ter), Quartier général de l’armée, des centres de compétences et des formations d’instruction et de support (cap/maj)
-Carrière réglementaire: aides de commandement des Grandes Unités
-(y compris EM li ter), Quartier général de l’armée, des centres de compétences et des formations d’instruction et de support (maj/lt col et lt col/col)
 
 6.2
+
+Carrière réglementaire: aides de commandement des Grandes Unités
+(y compris EM li ter), Quartier général de l’armée, des centres de compétences et des formations d’instruction et de support (maj/lt col et lt col/col)
 
 7
 
 Formation des soldats de carrière (sdt carr)
 
 7.1
-7.2
 
 Soldats de carrière appointés (app Séc mil)
+
+7.2
+
 Soldats de carrière appointé-chefs (app chef Séc mil)
 
 8
 
-Formation des sous-officiers spécialistes de carrière (sof spéc carr) et
-des sous-officiers de carrière (sof carr)
+Formation des sous-officiers spécialistes de carrière (sof spéc
+carr) et des sous-officiers de carrière (sof carr)
 
 8.1
-Sous-officiers spécialistes de carrière
-8.1.1 Sous-officiers spécialistes de carrière (sgt) Séc mil
-8.1.2 Sous-officiers spécialistes de carrière (sgt) dét expl A
-8.1.3 Sous-officiers spécialistes de carrière (sgt chef) Séc mil
-8.1.4 Sous-officiers spécialistes de carrière (sgt chef) dét expl A
-8.2
-Sous-officiers supérieurs spécialistes de carrière
-8.2.1 Sous-officiers spécialistes de carrière (sgtm) dét expl A
-8.2.2 Sous-officiers spécialistes de carrière (sgtm) Séc mil
-8.2.3 Sous-officiers spécialistes de carrière (sgtm chef) Séc mil
-8.2.3.1 Sous-officiers spécialistes de carrière (sgtm chef) Séc mil (PM mob)
-8.2.4 Sous-officiers spécialistes de carrière (sgtm chef) instr en faveur FOAP
-8.2.5 Sous-officiers spécialistes de carrière (sgtm chef) dét expl A
-8.2.6 Sous-officiers spécialistes de carrière (adj sof) Séc mil / dét expl A
-8.2.7 Sous-officiers spécialistes de carrière (adj sof) instr en faveur FOAP
-8.2.8 Sous-officiers spécialistes de carrière (adj EM) Séc mil / dét expl A
-8.3
-Fonctions de sous-officiers de carrière
-8.3.1 Fonctions de sous-officiers de carrière du groupe d’engagement E 1 (adj sof)
-8.3.2 Fonctions de sous-officiers de carrière du groupe d’engagement E 2 (adj sof)
-8.3.3 Fonctions de sous-officiers de carrière du groupe d’engagement E3 (adj EM)
-8.3.4 Fonctions de sous-officiers de carrière du groupe d’engagement E4 (adj maj)
-8.3.5 Fonctions de sous-officiers de carrière du groupe d’engagement E5 (adj chef)
 
-57
+Sous-officiers spécialistes de carrière
+
+8.1.1
+
+Sous-officiers spécialistes de carrière (sgt) Séc mil
+
+8.1.2
+
+Sous-officiers spécialistes de carrière (sgt) dét expl A
+
+8.1.3
+
+Sous-officiers spécialistes de carrière (sgt chef) Séc mil
+
+8.1.4
+
+Sous-officiers spécialistes de carrière (sgt chef) dét expl A
+
+8.2
+
+Sous-officiers supérieurs spécialistes de carrière
+
+8.2.1
+
+Sous-officiers spécialistes de carrière (sgtm) dét expl A
+
+8.2.2
+
+Sous-officiers spécialistes de carrière (sgtm) Séc mil
+
+8.2.3
+
+Sous-officiers spécialistes de carrière (sgtm chef) Séc mil
+
+8.2.3.1 Sous-officiers spécialistes de carrière (sgtm chef) Séc mil (PM mob)
+8.2.4
+
+Sous-officiers spécialistes de carrière (sgtm chef) instr en faveur FOAP
+
+8.2.5
+
+Sous-officiers spécialistes de carrière (sgtm chef) dét expl A
+
+58
+
+Obligations militaires. O
 
 512.21
 
-9
+8.2.6
 
-Instruction
+Sous-officiers spécialistes de carrière (adj sof) Séc mil / dét expl A
+
+8.2.7
+
+Sous-officiers spécialistes de carrière (adj sof) instr en faveur FOAP
+
+8.2.8
+
+Sous-officiers spécialistes de carrière (adj EM) Séc mil / dét expl A
+
+8.3
+
+Fonctions de sous-officiers de carrière
+
+8.3.1
+
+Fonctions de sous-officiers de carrière du groupe d’engagement E 1 (adj sof)
+
+8.3.2
+
+Fonctions de sous-officiers de carrière du groupe d’engagement E 2 (adj sof)
+
+8.3.3
+
+Fonctions de sous-officiers de carrière du groupe d’engagement E3 (adj EM)
+
+8.3.4
+
+Fonctions de sous-officiers de carrière du groupe d’engagement E4 (adj maj)
+
+8.3.5
+
+Fonctions de sous-officiers de carrière du groupe d’engagement E5 (adj chef)
+
+9
 
 Formation des officiers spécialistes de carrière (of spéc carr) et
 des officiers de carrière (of carr)
 
 9.1
-9.1.1
 
 Officiers spécialistes de carrière
+
+9.1.1
+
 Fonction d’officier spécialiste de carrière (of spéc) PM, com SSPM, chef sct
 dét prot PM
-9.1.2 Fonction d’officier spécialiste de carrière (lt) Séc mil
-9.1.3 Fonction d’officier spécialiste de carrière (lt) dét expl A
-9.1.4 Fonction d’officier spécialiste de carrière (plt) Séc mil
-9.1.5 Fonction d’officier spécialiste de carrière (plt) dét expl A
-9.1.6 Fonctions d’officier spécialiste de carrière (cap/maj) Séc mil
-9.1.7 Fonctions d’officier spécialiste de carrière (maj/lt col et lt col/col)
+
+9.1.2
+
+Fonction d’officier spécialiste de carrière (lt) Séc mil
+
+9.1.3
+
+Fonction d’officier spécialiste de carrière (lt) dét expl A
+
+9.1.4
+
+Fonction d’officier spécialiste de carrière (plt) Séc mil
+
+9.1.5
+
+Fonction d’officier spécialiste de carrière (plt) dét expl A
+
+9.1.6
+
+Fonctions d’officier spécialiste de carrière (cap/maj) Séc mil
+
+9.1.7
+
+Fonctions d’officier spécialiste de carrière (maj/lt col et lt col/col)
+
 9.2
+
 Officiers de carrière
-9.2.1 Fonctions d’officier de carrière du groupe d’engagement E 1 (cap)
-9.2.2 Fonction d’officier de carrière du groupe d’engagement E 2 (maj ou maj
+
+9.2.1
+
+Fonctions d’officier de carrière du groupe d’engagement E 1 (cap)
+
+9.2.2
+
+Fonction d’officier de carrière du groupe d’engagement E 2 (maj ou maj
 EMG)
-9.2.3 Fonction d’officier de carrière du groupe d’engagement E 3 (lt col)
+
+9.2.3
+
+Fonction d’officier de carrière du groupe d’engagement E 3 (lt col)
+
 9.2.3.1 Fonction d’officier de carrière du groupe d’engagement E 3 (aide cdmt lt col
 EMG)
 9.2.3.2 Fonction d’officier de carrière du groupe d’engagement E 3 (cdt bat/gr lt col
 EMG)
-9.2.4 Fonction d’officier de carrière du groupe d’engagement E 4 (col ou col
+9.2.4
+
+Fonction d’officier de carrière du groupe d’engagement E 4 (col ou col
 EMG)
-9.2.5 Fonction d’officier de carrière du groupe d’engagement E 5 (col ou col
+
+9.2.5
+
+Fonction d’officier de carrière du groupe d’engagement E 5 (col ou col
 EMG)
+
 10
 
 Formation des militaires contractuels
 
 10.1
-10.2
-10.3
-10.4
 
 Sous-officier contractuel (sgtm)
+
+59
+
+512.21
+
+Instruction militaire
+
+10.2
+
 Sous-officier contractuel (four)
+
+10.3
+
 Sous-officier contractuel (sgtm chef)
+
+10.4
+
 Officier contractuel (cap)
 
 II
@@ -4380,11 +4537,11 @@ II
 Services de perfectionnement de la troupe (SP trp);
 sans rec/CC/CR/SAI et S spéc
 
-58
-
-512.21
+60
 
 Obligations militaires. O
+
+512.21
 
 Durée, participants ou candidats et responsabilité des services d’instruction
 Remarques fondamentales:
@@ -4396,14 +4553,13 @@ répétition (comme les promotions dans les fonctions de grade multiple).
 *
 = Service d’instruction devant impérativement être accompli avant d’exercer une fonction selon l’art. 49.
 OF
-= Organes responsables de la formation au sein des FT et des FA, tels que les formations d’application, écoles, stages de formation, cours ou
-centres de compétences, qui édictent chaque année, d’entente avec l’EM cond A J1, des directives concernant les participants/candidats, le
-système de convocation et de rapport.
-Jours
-= Nombre maximal de jours de service d’instruction selon le tableau militaire de convocation. En cas de fractionnement du service d’instruction, le
-nombre de fins de semaine non imputables est déduit de ce nombre. Les longs congés généraux (c’est-à-dire sans les congés de fins de semaine)
-ne sont pas pris en compte. Si plusieurs services d’instruction de base sont accomplis d’une seule traite, les jours de congé de fin de semaine
-entre deux services d’instruction de base s’ajoutent à ce nombre.
+= Organes responsables de la formation au sein des FT et des FA, tels que les formations d’application, écoles, stages de formation, cours ou centres de
+compétences, qui édictent chaque année, d’entente avec l’EM cond A J1, des directives concernant les participants/candidats, le système de convocation
+et de rapport.
+Jours = Nombre maximal de jours de service d’instruction selon le tableau militaire de convocation. En cas de fractionnement du service d’instruction, le nombre
+de fins de semaine non imputables est déduit de ce nombre. Les longs congés généraux (c’est-à-dire sans les congés de fins de semaine) ne sont pas pris
+en compte. Si plusieurs services d’instruction de base sont accomplis d’une seule traite, les jours de congé de fin de semaine entre deux services
+d’instruction de base s’ajoutent à ce nombre.
 Formations sans possibilités d’avancement
 Sous réserve des fonctions fixées par les directives du chef de l’armée concernant les services d’instruction pour la remise d’une fonction ou pour l’avancement,
 aucune promotion n’est possible dans les formations suivantes (5 fonctions au maximum):
@@ -4416,23 +4572,14 @@ Sur requête de la Commission des carrières militaires de la Défense, le chef 
 ou dans le cas de promotions au grade supérieur par rapport au groupe d’engagement.
 Sur requête de la Commission des carrières militaires de la défense, le chef de l’armée peut décider des exceptions ou des reprises de fonctions, en particulier dans
 le cas d’une personne n’ayant pas l’âge requis pour une carrière réglementaire d’officier.
-I. Services d’instruction de base
 
-Jours
-
-Participants ou candidats
-
-Remarques
-
-Responsable
-
-59
+61
 
 512.21
 
 I. Services d’instruction de base
 
-Instruction
+Instruction militaire
 
 Jours
 
@@ -4477,7 +4624,7 @@ instr spéc langues
 – Sdt exploit san (sdt san); ER accomplie en 56 jours
 – Sdt exploit/cond C1; ER accomplie en 70 jours
 
-60
+62
 
 OF
 
@@ -4520,42 +4667,109 @@ OF
 
 – Caporaux avec ER de 18 semaines
 Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la durée totale du service
-1.4 Carrière réglementaire: formation des sergents (chefs de groupe)
+1.4 Carrière réglementaire: formation de sergent (chef de groupe)
 – ER
 47*
 – Recr
-61*
-89*
+117
 – ESO
-– Stage pratique
-
-– Service pratique
-
 61*
-89*
-94*
-
 – Sdt
+33
+– Stage pratique
+89*
 – App chef
 
-54*
-
-– Sgt
-
 OF
-– recr gren avec ER de 25 semaines
-– Sgt éclr pch et sgt éclr gren
+– Avec début d’ER à partir du 1er juillet 2017
+– Avec début d’ESO à partir du1er juillet 2017
 
-– Sgt éclr pch (89 jours de stage pratique et 5 jours
-de cours technique)
-
-61
+63
 
 512.21
 
 I. Services d’instruction de base
 
-Instruction
+Instruction militaire
+
+Jours
+
+Participants ou candidats
+
+Remarques
+
+54*
+– Sgt
+33*
+– Chef de groupe avec ER de 18 semaines
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
+1.4bis Carrière réglementaire: formation de sergent (chef de groupe grenadiers)
+– ER
+61*
+– Recr
+– Recr gren avec ER de 25 semaines
+173
+– Avec début d’ER à partir du 1er juillet 2017
+– ESO
+61*
+– Sdt
+– Stage pratique
+40
+– App chef
+– Service pratique
+68*
+– Sgt
+– Après 89 jours de stage, avant le 1er juillet 2017
+117
+– A partir du 1er juillet 2017, après 61 jours d’ESO
+et 40 jours de stage pratique
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
+1.4ter Carrière réglementaire: formation de sergent (chef de groupe éclaireurs parachutistes)
+– ER
+89*
+– Recr
+– ESO
+61*
+– Sdt
+– Stage pratique
+94*
+– App chef
+– 89 jours de stage et 5 jours de cours technique
+– Service pratique
+54*
+– Sgt
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
+
+Responsable
+
+– Service pratique
+
+1.4quater Carrière réglementaire: formation de sergent (chef de cuisine)
+– ER
+47*
+– Recr
+89
+– SF chef cuis
+54
+– Sdt
+– CC et stage pratique
+96*
+– App chef
+
+64
+
+OF
+
+OF
+
+OF
+– Avec début d’ER à partir du 1er juillet 2017
+
+512.21
+
+Obligations militaires. O
+
+I. Services d’instruction de base
 
 Jours
 
@@ -4565,11 +4779,13 @@ Remarques
 
 Responsable
 
+– Service pratique
+
+54*
+– Sgt
 33*
-– Chefs de groupe avec ER de 18 semaines
-68*
-– Sgt gren avec ER de 25 semaines
-Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la durée totale du service
+– Avec 18 semaines d’ER
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
 1.5 Carrière réglementaire: formation des sergents-chefs
 – SFT rempl chef sct
 5
@@ -4596,80 +4812,85 @@ max. 54 – Sgtm
 OF
 Autres conditions: min. 2 CR en qualité de cpl/sgt
 
-2.2 Formation des fourriers (fourriers d’unité)
+2.2 Formation de fourrier
 – ER
-47
-– Recr
 – SF four
-54*
-– Sdt
 – CC et stage pratique
+– Service pratique
+
+47
+89
+54*
+
+– Recr
+– Sdt
+
+OF
+OF
+
+– Avec début d’ER à partir du 1er juillet 2017
+– 40 jours si le participant ou l’aspirant est sgt
+(chef de groupe)
+
 96*
 – Sgt
-– Service pratique
 54*
 – Four
 33*
 – Four avec 18 semaines d’ER gren
 68*
 – Four avec 25 semaines d’ER gren
-Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la durée totale du service
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
 
-62
-
-OF
-OF
 FOAP log
 OF
 
+65
+
 512.21
 
-Obligations militaires. O
-
 I. Services d’instruction de base
+
+Instruction militaire
 
 Jours
 
 Participants ou candidats
 
-Remarques
-
 2.3 Formation des sergents-majors chefs (sergents-majors d’unité)
 – ER
 47
 – Recr
+89
 – SF sgtm
 54*
 – Sdt
+
+Remarques
+
+OF
+– Avec début d’ER à partir du1er juillet 2017
+– 40 jours si le participant ou l’aspirant est sgt
+(chef de groupe)
+
 – CC et stage pratique
+– Service pratique
+
 96*
 – Sgt
-– Service pratique
 54*
 – Sgtm chef
 33*
 – Sgtm U avec 18 semaines d’ER gren
 68*
 – Sgtm U avec 25 semaines d’ER gren
-Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la durée totale du service
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
 2.4 Carrière réglementaire: formation des adjudants sous-officiers
 – SIB sof
 – Instr tech
 max. 46 – Sgt, sgtm, four, sgtm chef
 – Service pratique
-
-max. 89
-
-Responsable
-
-OF
-FOAP log
-OF
-
-OF
-
-– Adj sof
-
+max. 89 – Adj sof
 2.5 Carrière réglementaire: formation des adjudants d’Etat-major (aides de commandement à l’échelon bat/gr/esca)
 – SFT pour adj EM
 19*
@@ -4682,17 +4903,24 @@ Autres conditions
 – min. 3 CR comme sgtm chef
 – Le CdA peut ordonner un service pratique de 26 jours au maximum pour certaines fonctions
 
+66
+
+Responsable
+
+FOAP log
+OF
+
+OF
+
 OF
 Cdmt FSCA
 Cdt U
 
-63
-
 512.21
 
-I. Services d’instruction de base
+Obligations militaires. O
 
-Instruction
+I. Services d’instruction de base
 
 Jours
 
@@ -4715,51 +4943,147 @@ Cdmt FSCA
 / OF
 
 3 Carrière réglementaire: formation des officiers subalternes
-3.1 Formation des lieutenants (chefs de section)
+3.1 Formation de lieutenant (chefs de section)
 – ER
 47*
-– Recr
+117
+– ESO
 61*
+33
+– SFO/EO
+26*/77
+– Stage pratique/EO
+
+– Recr
+
+OF
+– Avec début d’ER à partir du1er juillet 2017
+
+– Sdt
+– App chef
+
+40/103
+
+– A partir du 1er juillet 2017
+– A l’exception des futurs médecins, pharmaciens,
+médecins-dentistes et médecins en chirurgie
+maxillo-faciale
+– A partir du 1er juillet 2017, après avoir passé
+avec succès l’ESO de 61 jours
+
+Cdmt
+FSCA/OF
+OF
+
+– Stage pratique
+– Service pratique avec CC
+
+89*
+– Sgt chef
+54*
+– Lt
+33
+– Chef sct avec ER de 18 semaines
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
+
+3.1bis Formation de lieutenant (quartier-maîtres)*
+– ER
+47
+– Recr
+117
+
+OF
+– Avec début d’ER à partir du 1er juillet 2017
+
+67
+
+512.21
+
+I. Services d’instruction de base
+
+–
+–
+–
+–
+–
+–
+
+SF four
+ESO
+SF qm
+EO
+Stage pratique
+Service pratique
+
+Instruction militaire
+
+Jours
+
+54
+33
+33
+82
+89
+54
+40
+Dérogations possibles durant la période transitoire
+
+Participants ou candidats
+
+Remarques
+
+– Sdt
+– A partir du 1er juillet 2017
+– Sgt
+– A partir du 1er juillet 2017
+
+FOAP log
+OF
+FOAP log
+OF
+
+– Sgt chef
+– Lt
+– Qm avec 25 semaines d’ER
+
+3.1ter Formation de lieutenant (chef de section grenadiers et éclaireurs parachutistes)
+– ER
+61*/89
+– Recr
+– Gren avec ER de 25 semaines/éclr pch
+173
+– Gren avec début d’ER à partir du1er juillet 2017
 – ESO
 61*
 – Sdt
 – SFO
 26*
 – App chef
-– Ecole d’officiers avec stage
+– EO
+82
+– Gren
+– Stage
+40
+– Sgt chef
+– Gren
+183*
+– App chef/sgt chef
+– Eclr pch
+– EO avec stage pratique/service
 pratique
-
-166*
-173*
-178*
-185*
-
-– Service pratique
-
-– App chef / sgt chef
-
-OF
-– Recr grenadier avec ER de 25 semaines
-A l’exception des candidats médecins, pharmaciens, Cdmt FSCA
-médecins-dentistes et médecins en chirurgie maxillofaciale
-– 24 semaines instr + 1 semaine de congé général
-OF
-plus long
-– EO gren et EO gren expl
-– Of éclr pch (173 jours EO avec stage pratique et
-5 jours de cours technique)
-– Of gren (173 jours EO avec stage pratique et
-12 jours de cours technique)
-
-54*
+– Service pratique avec CC
+117
 – Lt
-33*
-– Chef sct avec ER de 18 semaines
-68*
-– Chef sct gren avec ER de 25 semaines
-Les subordonnés directs du CdA peuvent déroger à cette règle sans changer la durée totale du service
+– Gren à partir du1er juillet 2017
+54*
+– Eclr pch
+Les subordonnés directs du CdA peuvent déroger à la règle, sans toutefois changer la durée totale du service.
 
-64
+68
+
+Responsable
+
+OF
 
 512.21
 
@@ -4771,36 +5095,7 @@ Jours
 
 Participants ou candidats
 
-3.1bis Formation des lieutenants (quartiers-maîtres)*
-– ER
-47
-– Recr
-– SF four
-54
-– Sdt
-– SF Qm
-33
-– Sgt
-– Ecole d’officiers avec stage
-166
-– Sgt / sgt chef
-pratique
-– Service pratique
-54
-– Lt
-40
-Dérogations possibles durant la période transitoire
-
 Remarques
-
-Responsable
-
-OF
-FOAP log
-FOAP log
-OF
-
-– Qm avec ER de 25 semaines
 
 3.2 Formation des premiers lieutenants
 – La promotion a lieu après la formation au grade de lieutenant (service pratique inclus) et après 2 CR ou 4 ans de grade en qualité de lieutenant.
@@ -4809,6 +5104,8 @@ SI mil SL (IFO 2).
 – La promotion au grade de quartier-maître (plt) a lieu après l’accomplissement du SFEM 1 (1re partie), après 4 ans de grade en qualité de
 lieutenant ou après 2 CR pour Qm à des postes d’of sub.
 – L’ajournement de la promotion est réservé en cas de situation personnelle irrégulière.
+
+Responsable
 
 EM cond A
 
@@ -4821,10 +5118,6 @@ EM cond A
 max. 26 –
 –
 –
-– Service pratique y compris CC
-
-max. 61
-max. 40
 
 Adj sof (chef sct log)
 Of sub
@@ -4839,24 +5132,11 @@ de fonction ou la promotion.
 Cdmt FSCA
 OF
 
+– Service pratique y compris CC
+
+max. 61
+max. 40
 – Pour aspirants avec ER de 18 semaines
-
-65
-
-512.21
-
-I. Services d’instruction de base
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
-Responsable
-
 max. 96
 – Pour cdt gren, cdt expl gren et cdt éclr pch
 – L’avancement à la fonction de cdt U ne peut avoir lieu qu’après le 1er CR comme of sub (lt/plt) ou 4 CR comme adj sof (chef sct log).
@@ -4870,8 +5150,34 @@ max. 96
 max. 12 –
 –
 –
+
+Cap/maj aides cdmt (ancien cdt U)
+Of radar DCA (cap/maj)
+Of spéc mont (cap)
+Cap cdt U
+Cap/maj cdt U
+
+– En deux parties
+– En plusieurs parties
+– Pour des fonctions spéciales, le CdA décide de
+l’accomplissement d’un SFT dans les directives
+concernant les services d’instruction pour la prise
+de fonction ou la promotion.
+
+Cdmt FSCA
+
+69
+
+512.21
+
+I. Services d’instruction de base
+
 – Service pratique (comme cdt
 bat/gr) y compris CC
+
+Instruction militaire
+
+Jours
 
 *
 
@@ -4883,11 +5189,7 @@ bat/gr) y compris CC
 
 – Service pratique
 
-Cap/maj aides cdmt (ancien cdt U)
-Of radar DCA (cap/maj)
-Of spéc mont (cap)
-Cap cdt U
-Cap/maj cdt U
+Participants ou candidats
 
 – Aides cdmt cap à lt col (ancien cdt
 U)
@@ -4898,21 +5200,14 @@ max. 12
 
 *
 
-– Min. 2 ans en qualité de rempl cdt (non valable pour of EM et cdt DPCF/SSPM)
-– Age minimum pour la promotion: 35 ans révolus (art. 61)
+Remarques
 
-66
+Responsable
 
-– En deux parties
-– En plusieurs parties
-– Pour des fonctions spéciales, le CdA décide de
-l’accomplissement d’un SFT dans les directives
-concernant les services d’instruction pour la prise
-de fonction ou la promotion.
 * Le CdA peut ordonner un service pratique de
 26 jours au maximum pour certaines fonctions.
 
-Cdmt FSCA
+OF
 
 – En plusieurs parties
 
@@ -4927,9 +5222,29 @@ de fonction ou la promotion.
 
 OF
 
-OF
+– Avant la prise de la fonction de rempl cdt GU,
+40 jours de service d’instruction doivent avoir été
+accomplis dans un EM d’une GU au moins pendant 3 ans. Les of EMG ne sont pas concernés
+par cette prescription.
+
+Cdmt HKA
 
 AOF
+
+– Min. 2 ans en qualité de rempl cdt (non valable pour of EM et cdt DPCF/SSPM)
+– Age minimum pour la promotion: 35 ans révolus (art. 61)
+4.4 Carrière réglementaire: cdt (col)
+– Conformément aux directives du chef de l’armée
+– Age minimum pour la promotion: 42 ans révolus (art. 61)
+4.5 Carrière réglementaire: rempl cdt GU (col)
+– Selon directives spéc
+– Lt col/col aides cdmt
+(ancien cdt C trp)
+– Lt col rempl cdt
+– Lt col/col cdt
+– Age minimum pour la promotion: 42 ans révolus (art. 61)
+
+70
 
 512.21
 
@@ -4943,25 +5258,6 @@ Participants ou candidats
 
 Remarques
 
-Responsable
-
-– Avant la prise de la fonction de rempl cdt GU,
-40 jours de service d’instruction doivent avoir été
-accomplis dans un EM d’une GU au moins pendant 3 ans. Les of EMG ne sont pas concernés
-par cette prescription.
-
-Cdmt HKA
-
-4.4 Carrière réglementaire: cdt (col)
-– Conformément aux directives du chef de l’armée
-– Age minimum pour la promotion: 42 ans révolus (art. 61)
-4.5 Carrière réglementaire: rempl cdt GU (col)
-– Selon directives spéc
-– Lt col/col aides cdmt
-(ancien cdt C trp)
-– Lt col rempl cdt
-– Lt col/col cdt
-– Age minimum pour la promotion: 42 ans révolus (art. 61)
 4.6 Carrière réglementaire: of gén (br, div ou cdt C)
 – Selon directives spéc
 – Lt col/col aides cdmt (ancien cdt C
@@ -4969,6 +5265,8 @@ prévu pour devenir cdt GU)
 – Rempl cdt lt col/col
 – Cdt lt col/col
 – La promotion au grade de commandant de corps n’est possible que pour les br et les div.
+
+Responsable
 
 Cdmt FSCA
 
@@ -4993,22 +5291,6 @@ jours de SIF doivent être accomplis dans l’EM
 d’une GU (selon la fonction)
 * Le SFEMG III est accompli en 2 parties
 
-67
-
-512.21
-
-I. Services d’instruction de base
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
-Responsable
-
 – SFC II accompli
 – Commandement d’une U pendant au moins 3 CR; of pil/op bord: 3 ans de grade en qualité de cap.
 – La promotion au grade de maj EMG a lieu au terme du SFEMG II, pour autant que le candidat ait alors revêtu un grade d’officier pendant 8 ans au moins (art.
@@ -5020,12 +5302,35 @@ EMG et qu’après accomplissement du SFEMG III.
 5.2 Perfectionnement of EMG pour la fonction de cdt bat/gr/esca (lt col EMG)
 – SFT II
 max. 12 – Maj EMG/lt col EMG
+
 – SFT: selon chiffre 4.3
+
+OF
+
+71
+
+512.21
+
+I. Services d’instruction de base
+
+Instruction militaire
+
+Jours
+
+Participants ou candidats
+
+Remarques
+
 – Service pratique
 *
 – S prat: selon chiffre 4.3
 – La promotion au grade de lt col EMG ne peut avoir lieu qu’au terme de la formation de base pour of EMG (SFEMG III).
 – Age minimum pour la promotion: 35 ans révolus (art. 61).
+
+Responsable
+
+OF
+
 5.3 Perfectionnement of EMG pour la fonction de SCEM, CEM et rempl cdt GU, ainsi que pour les autres fonctions du grade de col EMG
 – SFEMG IV
 19
@@ -5044,11 +5349,15 @@ autant que l’engagement comme SCEM soit planifié; généralement 4 ans après
 – (Lt col EMG)/col EMG
 – Pour CEM, cdt BA et rempl cdt GU
 (ancien cdt C trp)
+– En cas de reprise d’une fonction ouverte à tous les aides cdmt (y compris les of non EMG), le cdt GU décide quel SFT doit être accompli; demeure réservé
+l’accomplissement impératif du SFT pour les fonctions conformément aux directives du CdA concernant les services d’instruction pour la prise de fonction ou
+la promotion.
+– Le chef de l’armée décide au cas par cas si un candidat qui n’a pas conduit de corps de troupe peut participer au SFEMG V.
+– L’avancement à la fonction de CEM (col EMG) n’est possible qu’à partir du grade de lt col EMG.
+– Seuls des anciens SCEM ayant accompli le SFEMG IV et SFEMG V peuvent être incorporés comme CEM.
+– Age minimum pour la promotion au grade de colonel EMG: 42 ans révolus (voir art. 61).
 
-68
-
-OF
-OF
+72
 
 512.21
 
@@ -5064,14 +5373,6 @@ Remarques
 
 Responsable
 
-– En cas de reprise d’une fonction ouverte à tous les aides cdmt (y compris les of non EMG), le cdt GU décide quel SFT doit être accompli; demeure réservé
-l’accomplissement impératif du SFT pour les fonctions conformément aux directives du CdA concernant les services d’instruction pour la prise de fonction ou
-la promotion.
-– Le chef de l’armée décide au cas par cas si un candidat qui n’a pas conduit de corps de troupe peut participer au SFEMG V.
-– L’avancement à la fonction de CEM (col EMG) n’est possible qu’à partir du grade de lt col EMG.
-– Seuls des anciens SCEM ayant accompli le SFEMG IV et SFEMG V peuvent être incorporés comme CEM.
-– Age minimum pour la promotion au grade de colonel EMG: 42 ans révolus (voir art. 61).
-
 6 Formation des aides de commandement
 6.1 Carrière réglementaire: aides de commandement des corps de troupes (cap/maj et maj/lt col) et aides de commandement des Grandes Unités (y
 compris EM li ter), du Quartier général de l’armée, des centres de compétences et des formations d’instruction et de support (cap/maj)
@@ -5085,10 +5386,10 @@ FSCA
 concernant les services d’instruction pour la prise
 – Cap/maj aide cdmt
 de fonction ou la promotion.
-Cdmt FSCA
 – SFEM I
 max. 24* – Maj cdt rempl
 – En plusieurs parties
+Cdmt FSCA
 – Cap/maj cdt U
 – Les anciens cdt U (cap ou maj) qui ont accompli
 le SFC I n’effectuent pas le SFEM I. Exception:
@@ -5096,10 +5397,10 @@ le SFC I n’effectuent pas le SFEM I. Exception:
 les cdt U qui ont accompli moins de 3 cours de
 répétition comme cdt effectuent uniquement
 la 1re partie du SFEM I.
+OF
 – Service pratique
 *
 * Le CdA peut ordonner un service pratique de
-OF
 26 jours au maximum pour certaines fonctions.
 – Le perfectionnement ne peut avoir lieu qu’après le 1er CR en qualité d’of sub (lt/plt) ou le 3e CR en qualité cdt d’U (sans SFEM I) ou le 4e CR en qualité d’adj
 sof (chef sct log).
@@ -5107,23 +5408,6 @@ sof (chef sct log).
 accomplis.
 – Aides cdmt avec double grade selon les tableaux d’effectifs réglementaires: promotion après 4 ans au grade inférieur.
 – Age minimum pour la promotion au grade de lt col: 38 ans révolus (art. 61).
-
-69
-
-512.21
-
-I. Services d’instruction de base
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
-Responsable
-
 6.2 Carrière réglementaire: aides de commandement des Grandes Unités (y compris EM lit ter), du Quartier général de l’armée, des centres
 de compétences et des formations d’instruction et de support (maj/lt col et lt col/col)
 OF
@@ -5136,13 +5420,33 @@ l’accomplissement d’un SFT dans les directives
 concernant les services d’instruction pour la prise
 – Cap/maj/lt col cdt Cap/maj/lt col
 de fonction ou la promotion.
-Cdmt FSCA
+
+73
+
+512.21
+
+Instruction militaire
+
+I. Services d’instruction de base
+
+Jours
+
 – SFEM II
+
 max. 31*
+
+Participants ou candidats
+
+Remarques
+
+Responsable
+
 * En deux parties. Entre-temps, il est prévu
 d’accomplir le SFT spécifique à la fonction.
 – Aides cdmt avec double grade selon les tableaux d’effectifs réglementaires: promotion après 4 ans au grade inférieur.
 – Age minimum pour la promotion au grade de lt col: 38 ans révolus; au grade de colonel: 42 ans révolus (art. 61).
+
+Cdmt FSCA
 
 7 Formation des soldats de carrière (sdt carr)
 7.1 Soldats de carrière appointés (app Séc mil)
@@ -5165,8 +5469,6 @@ Séc mil
 8.1.1 Sous-officiers spécialistes de carrière (sgt) Séc mil
 – App / app chef
 
-70
-
 Formation:
 
 – DEMUNEX: E PM, partie A +
@@ -5174,6 +5476,19 @@ instr base DEMUNEX
 – PM mob: E PM, parties A+C
 
 Séc mil
+
+8.1.2 Sous-officiers spécialistes de carrière (sgt) dét expl A
+– Sdt, app, app chef
+
+Formation:
+
+– Cours de base dét expl A
+– Après la promotion au grade de
+sgt, 40 jours de service supplémentaires au plus
+
+Cdmt CFS
+
+74
 
 512.21
 
@@ -5185,16 +5500,14 @@ Jours
 
 Participants ou candidats
 
-8.1.2 Sous-officiers spécialistes de carrière (sgt) dét expl A
-– Sdt, app, app chef
-
 Remarques
 
-– Cours de base dét expl A
-– Après la promotion au grade de
-sgt, 40 jours de service supplémentaires au plus
+8.1.3 Sous-officiers spécialistes de carrière (sgt chef) Séc mil
+– Sgt
+8.1.4 Sous-officiers spécialistes de carrière (sgt chef) dét expl A
+– Sgt
 
-Cdmt CFS
+Responsable
 
 3 ans comme sgt
 
@@ -5233,12 +5546,8 @@ Séc mil
 
 Formation:
 
-8.1.3 Sous-officiers spécialistes de carrière (sgt chef) Séc mil
-– Sgt
-8.1.4 Sous-officiers spécialistes de carrière (sgt chef) dét expl A
-– Sgt
-
-Responsable
+– PM mob: E PM, parties A+C
+– PM ter: E PM, parties A+B
 
 8.2 Sous-officiers supérieurs spécialistes de carrière
 8.2.1 Sous-officiers spécialistes de carrière (sgtm) dét expl A
@@ -5250,18 +5559,6 @@ Responsable
 – App / app chef / sgt /
 sgt chef
 
-71
-
-512.21
-
-I. Services d’instruction de base
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
 8.2.3.1 Sous-officiers spécialistes de carrière (sgtm chef) Séc mil (PM mob)
 – SF sgtm
 54
@@ -5270,9 +5567,22 @@ Participants ou candidats
 – Service pratique
 33
 
-Remarques
+FOAP log
+Séc mil
 
-Formation:
+75
+
+512.21
+
+I. Services d’instruction de base
+
+Instruction militaire
+
+Jours
+
+Participants ou candidats
+
+Remarques
 
 8.2.4 Sous-officiers spécialistes de carrière (sgtm chef) et instr en faveur FOAP
 – Sgt, sgt chef, sgtm
@@ -5280,9 +5590,6 @@ Formation:
 Expérience professionnelle:
 
 Responsable
-
-– PM mob: E PM, parties A+C
-– PM ter: E PM, parties A+B
 
 – Cours de formateur pour adultes
 niveau 1
@@ -5318,11 +5625,16 @@ Instr tech 1 sof PM
 – Sgtm chef
 
 Expérience professionnelle:
+8.2.7 Sous-officiers spécialistes de carrière (adj sof) instr en faveur FOAP
+– Sgtm chef
 
-72
+76
 
-FOAP log
-Séc mil
+Expérience professionnelle:
+
+– 4 ans dans la fonction instr en
+faveur FOAP avec le grade de
+sgtm chef
 
 FOAP
 
@@ -5332,6 +5644,8 @@ Cdmt CFS
 
 Cdmt FSCA
 Séc mil
+
+FOAP
 
 512.21
 
@@ -5343,9 +5657,6 @@ Jours
 
 Participants ou candidats
 
-8.2.7 Sous-officiers spécialistes de carrière (adj sof) instr en faveur FOAP
-– Sgtm chef
-
 8.2.8 Sous-officiers spécialistes de carrière (adj EM) Séc mil / dét expl A
 – SFT pour adj EM
 19
@@ -5355,18 +5666,12 @@ Participants ou candidats
 
 Remarques
 
-Expérience professionnelle:
-
 – En deux parties
 Formation:
 
 Expérience professionnelle:
 
 Responsable
-
-– 4 ans dans la fonction instr en
-faveur FOAP avec le grade de
-sgtm chef
 
 – Instr tech 3 sof PM
 – PM ter, S spéc: E PM, parties
@@ -5375,8 +5680,6 @@ A+B
 – DEMUNEX: E PM, partie A,
 cours technique III (CEM1)
 – Instr tech 1 et 2 sof PM
-
-FOAP
 
 FOAP log
 Cdmt FSCA
@@ -5406,13 +5709,22 @@ changement de groupe eng au plus
 tôt 4 ans après la fin de
 l’instruction de base à l’ESCA
 
-73
+8.3.3 Fonctions de sous-officiers de carrière du groupe d’engagement E3 (adj EM)
+– SFC I ou SFEM I
+26*/24
+– Adj sof
+SFEM I effectué en deux parties
+(selon future fonction)
+
+Cdmt FSCA
+
+77
 
 512.21
 
 I. Services d’instruction de base
 
-Instruction
+Instruction militaire
 
 Jours
 
@@ -5420,33 +5732,35 @@ Participants ou candidats
 
 Remarques
 
-Responsable
-
-8.3.3 Fonctions de sous-officiers de carrière du groupe d’engagement E3 (adj EM)
-– SFC I ou SFEM I
-26*/24
-– Adj sof
-SFEM I effectué en deux parties
-(selon future fonction)
-– Places libres selon planification
 Contingent:
-des postes
 Formation:
-– SFS 1 ESCA
-Expérience profession- – Engagement de plusieurs années
-nelle:
-dans des fonctions du groupe eng
-2
-– Age minimum: 35 ans révolus
-– Procédure de sélection réussie
+Expérience professionnelle:
+
 8.3.4 Fonctions de sous-officiers de carrière du groupe d’engagement E4 (adj maj)
 – Adj EM
 Contingent:
 Formation:
 Expérience professionnelle:
 
-74
+8.3.5 Fonctions de sous-officiers du groupe d’engagement E5 (adj chef)
+– Adj maj
 
+Contingent:
+Formation:
+Expérience professionnelle:
+
+78
+
+Responsable
+
+– Places libres selon planification
+des postes
+– SFS 1 ESCA
+– Engagement de plusieurs années
+dans des fonctions du groupe eng
+2
+– Age minimum: 35 ans révolus
+– Procédure de sélection réussie
 – Places libres selon planification
 des postes
 – SFS 2 ESCA
@@ -5455,8 +5769,14 @@ dans des fonctions du groupe eng
 3
 – Age minimum: 42 ans révolus
 – Procédure de sélection réussie
-
-Cdmt FSCA
+– Places libres selon planification
+des postes
+– Selon les besoins
+– Engagement de plusieurs années
+dans des fonctions du groupe eng
+4
+– Age minimum: 48 ans révolus
+– Procédure de sélection réussie
 
 512.21
 
@@ -5468,25 +5788,9 @@ Jours
 
 Participants ou candidats
 
-8.3.5 Fonctions de sous-officiers du groupe d’engagement E5 (adj chef)
-– Adj maj
-
 Remarques
 
-Contingent:
-Formation:
-Expérience professionnelle:
-
 Responsable
-
-– Places libres selon planification
-des postes
-– Selon les besoins
-– Engagement de plusieurs années
-dans des fonctions du groupe eng
-4
-– Age minimum: 48 ans révolus
-– Procédure de sélection réussie
 
 9 Formation des officiers spécialistes de carrière (of spéc carr) et des officiers de carrière (of carr)
 9.1 Officiers spécialistes de carrière
@@ -5495,6 +5799,11 @@ dans des fonctions du groupe eng
 Formation:
 la troupe ou sof
 Expérience professionnelle:
+
+– Instr tech of spéc PM
+– Instr spéc
+– 400 jours d’engagement PM
+
 9.1.2 Fonction d’officier spécialiste de carrière (lt) Séc mil
 – Stage de formation d’officiers
 26
@@ -5505,40 +5814,9 @@ sgtm chef
 61
 – Lt
 
-– Instr tech of spéc PM
-– Instr spéc
-– 400 jours d’engagement PM
-
-Séc mil
-
 Cdmt FSCA
 
-Séc mil
-
-75
-
-512.21
-
-I. Services d’instruction de base
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
 Formation:
-
-Responsable
-
-– Instr tech 1 of PM
-– Le cdt Séc mil fixe la durée
-de l’E PM
-– Instr forensique
-– DEMUNEX: E PM, partie A,
-cours tech III (CEM1)
 
 9.1.3 Fonction d’officier spécialiste de carrière (lt) dét expl A
 – Stage de formation d’officier
@@ -5550,17 +5828,44 @@ chef
 – Service pratique
 61
 – Lt
-9.1.4 Fonction d’officier spécialiste de carrière (plt) Séc mil
-– Lt
 
+Séc mil
+
+– Instr tech 1 of PM
+– Le cdt Séc mil fixe la durée
+de l’E PM
+– Instr forensique
+– DEMUNEX: E PM, partie A,
+cours tech III (CEM1)
+
+Séc mil
 Séc mil
 
 Cdmt FSCA
 Cdmt CFS
 
+79
+
+512.21
+
+I. Services d’instruction de base
+
+Instruction militaire
+
+Jours
+
+Participants ou candidats
+
+9.1.4 Fonction d’officier spécialiste de carrière (plt) Séc mil
+– Lt
+
+Remarques
+
 Formation:
 
 Expérience professionnelle:
+
+Responsable
 
 – Instr tech 1 of PM
 – Le cdt Séc mil fixe en détail la durée
@@ -5579,10 +5884,23 @@ Séc mil
 – Of sub
 – Cap
 
-76
-
 Cdmt FSCA
 / Séc mil
+Formation:
+
+Expérience professionnelle:
+
+80
+
+– Instr tech 1 of PM
+– Instr tech 2 of PM
+– Le cdt Séc mil fixe en détail la
+durée de l’E PM
+– Instr forensique
+– DEMUNEX: E PM, partie A,
+cours tech III (CEM1)
+– Au moins 4 ans comme of (en vue
+de la promotion au grade de cap)
 
 512.21
 
@@ -5596,27 +5914,13 @@ Participants ou candidats
 
 Remarques
 
-Formation:
-
-Expérience professionnelle:
-
-Responsable
-
-– Instr tech 1 of PM
-– Instr tech 2 of PM
-– Le cdt Séc mil fixe en détail la
-durée de l’E PM
-– Instr forensique
-– DEMUNEX: E PM, partie A,
-cours tech III (CEM1)
-– Au moins 4 ans comme of (en vue
-de la promotion au grade de cap)
-
 9.1.7 Fonction d’officier spécialiste de carrière (maj/lt col et lt col/col)
 – SIB selon chiffres 4.4, 4.6 et 6.1
 – Cap
 – Maj
 – Lt col
+
+Responsable
 
 Cdmt FSCA
 / Séc mil
@@ -5646,24 +5950,6 @@ Particularités:
 mais pas avant l’âge de 34 ans
 révolus et 6 ans au grade de cap
 
-Cdmt
-FSCA/
-OF
-
-77
-
-512.21
-
-I. Services d’instruction de base
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
 9.2.2 Fonctions d’officier de carrière du groupe d’engagement E2 (maj ou maj EMG)
 Diplôme ACAMIL ou Bachelor d’officier de carrière
 ACAMIL/EPFZ:
@@ -5675,6 +5961,27 @@ Changement de groupe
 d’engagement au plus tôt 4 ans
 après la fin de la formation de
 base à l’ACAMIL
+
+Cdmt
+FSCA/
+OF
+
+OF
+
+81
+
+512.21
+
+I. Services d’instruction de base
+
+Instruction militaire
+
+Jours
+
+Participants ou candidats
+
+Remarques
+
 Diplômés de l’Ecole militaire 1 (ACAMIL):
 Formation:
 – Ecole militaire 2 (ACAMIL)
@@ -5696,18 +6003,33 @@ après la fin de l’Ecole militaire 1
 12
 – Stage pratique
 
-78
-
 *
 
 Selon chiffre 4 ou 6
 * Le CdA peut ordonner un service pratique de 26 jours au
 maximum pour certaines fonctions
+Contingent:
+– Places libres selon planification
+des postes
+Formation:
+– SFS 1 ACAMIL
+Expérience profession- – Plusieurs années d’engagement et
+nelle:
+aptitudes confirmées dans différentes fonctions du groupe
+d’engagement E2
+– Age minimum: 38 ans révolus
+(art. 61)
+– Procédure de sélection réussie
+
+9.2.3.1 Fonctions d’officier de carrière du groupe d’engagement E3 (aide cdmt lt col EMG)
+– SFEMG I
+26
+– Maj rempl cdt
+
+82
 
 Responsable
 
-OF
-
 Cdmt FSCA
 
 OF
@@ -5715,6 +6037,8 @@ OF
 Cdmt FSCA
 OF
 OF
+
+– SFEMG
 
 512.21
 
@@ -5726,41 +6050,30 @@ Jours
 
 Participants ou candidats
 
-Remarques
-
-Contingent:
-Formation:
-Expérience professionnelle:
-
-Responsable
-
-– Places libres selon planification
-des postes
-– SFS 1 ACAMIL
-– Plusieurs années d’engagement et
-aptitudes confirmées dans différentes fonctions du groupe
-d’engagement E2
-– Age minimum: 38 ans révolus
-(art. 61)
-– Procédure de sélection réussie
-
-9.2.3.1 Fonctions d’officier de carrière du groupe d’engagement E3 (aide cdmt lt col EMG)
-– SFEMG I
-26
-– Maj rempl cdt
-– Cap/maj cdt
 – SFEMG II
+
 26
+
+– Cap/maj cdt
+
 – SFEMG III
 
 24
+
+Remarques
 
 Le SFEMG III est effectué en deux parties
 Contingent:
 Formation:
 Expérience professionnelle:
 
-– SFEMG
+–
+–
+–
+–
+
+Responsable
+
 I
 – SFEMG
 II
@@ -5775,25 +6088,6 @@ d’engagement E2
 – Age minimum: 38 ans révolus
 (art. 61)
 – Procédure de sélection réussie
-
-79
-
-512.21
-
-I. Services d’instruction de base
-
-–
-–
-–
-–
-
-Instruction
-
-Jours
-
-Participants ou candidats
-
-Remarques
 
 SFC II accompli.
 Commandement d’une unité pendant au moins 3 CR.
@@ -5811,6 +6105,27 @@ SFT: selon chiffre 4.3
 – Service pratique
 *
 S prat: selon chiffre 4.3
+
+OF
+Cdmt FSCA
+OF
+
+83
+
+512.21
+
+I. Services d’instruction de base
+
+Instruction militaire
+
+Jours
+
+Participants ou candidats
+
+Remarques
+
+Responsable
+
 Contingent:
 
 – Places libres selon planification des postes
@@ -5825,27 +6140,6 @@ d’engagement E2
 (art. 61)
 – Procédure de sélection réussie
 – La promotion au grade de lt col EMG ne peut avoir lieu qu’au terme de la formation de base d’of EMG (SFEMG III).
-
-80
-
-Responsable
-
-OF
-Cdmt FSCA
-OF
-
-512.21
-
-Obligations militaires. O
-
-I. Services d’instruction de base
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
 9.2.4 Fonctions d’officier de carrière du groupe d’engagement E4 (col ou col EMG)
 – Lt col aides cdmt
 Contingent:
@@ -5864,15 +6158,29 @@ d’engagement E3
 – Procédure de sélection réussie
 – Les of EMG doivent en outre suivre la formation correspondant au grade et à la fonction selon le chiffre 5.
 
-Responsable
+84
 
 Cdmt FSCA
+
+512.21
+
+Obligations militaires. O
+
+I. Services d’instruction de base
+
+Jours
+
+Participants ou candidats
+
+Remarques
+
+Responsable
 
 9.2.5 Fonctions d’officier de carrière du groupe d’engagement E5 (col ou col EMG)
 Contingent:
 
-Cdmt FSCA
 – Places libres selon planification
+Cdmt FSCA
 des postes
 Expérience profession- – Formation complémentaire pour la
 nelle:
@@ -5887,16 +6195,59 @@ groupe d’engagement E4
 10.1 Sous-officier contractuel (sgtm)
 – SFT tech
 26
+– Service pratique
+54
 
 – Sgt
+– Sgtm
 
 OF
 
-81
+10.2 Sous-officier contractuel (four)
+– ER
+– SF four
+– CC et stage pratique
+– Service pratique
+
+–
+–
+–
+–
+
+OF
+
+47
+54
+96
+54 (33)
+
+10.3 Sous-officier contractuel (sgtm chef)
+– ER
+47
+– SF sgtm
+54
+– CC et stage pratique
+96
+
+Recr
+Sdt
+Sgt
+Four
+
+– Recr
+– Sdt
+– Sgt
+
+(Four avec ER de 18 semaines)
+
+OF
+OF
+
+85
 
 512.21
 
-Instruction
+Instruction militaire
 
 I. Services d’instruction de base
 
@@ -5906,61 +6257,13 @@ Participants ou candidats
 
 – Service pratique
 
-54
-
-– Sgtm
-
-10.2 Sous-officier contractuel (four)
-– ER
-– SF four
-– CC et stage pratique
-– Service pratique
-
-47
-54
-96
 54 (33)
 
-–
-–
-–
-–
-
-Recr
-Sdt
-Sgt
-Four
-
-10.3 Sous-officier contractuel (sgtm chef)
-– ER
-47
-– SF sgtm
-54
-– CC et stage pratique
-96
-– Service pratique
-54 (33)
-
-–
-–
-–
-–
-
-Recr
-Sdt
-Sgt
-Sgtm chef
+– Sgtm chef
 
 Remarques
 
 Responsable
-
-OF
-
-(Four avec ER de 18 semaines)
-
-OF
-OF
 
 (Sgtm chef avec ER de 18 semaines)
 
@@ -5987,36 +6290,20 @@ II. C spéc, C entr, C reconv, C intro
 
 Responsable
 
-82
-
 Jours
 
 Participants ou candidats
 
 Remarques
-
-512.21
-
-Obligations militaires. O
-
-II. C spéc, C entr, C reconv, C intro
-
-Jours
-
-Participants ou candidats
-
-Remarques
-
-Responsable
 
 II. Cours de spécialistes, cours d’entraînement, cours de reconversion et cours d’introduction
 Selon les directives du chef de l’armée
 
-83
+86
 
 512.21
 
-Instruction
+Obligations militaires. O
 
 Appendice 5
 (art. 34)
@@ -6062,32 +6349,114 @@ Services
 d’instruction de
 base
 
-84
-
 Commandement cdmt recrutement
-Autorités militaires du cdmt recrutement
 d’arrondissement
-canton de domicile
 du domicile
-recr, mil avec
-Autorités militaiEM cond A
-sdt, sof et of:
-grades de la troupe, res du canton de
-cdt d’incorporation
-sof et sof sub (sauf domicile
+Autorités milirecr, mil avec
+grades de la troupe, taires du canton
+sof et sof sub (sauf de domicile
 les of sub et sof sup
 incorporés dans des
 EM, ou les of sub
 incorporés dans une
 fonction de cap)
-cap (y. c. of sub et EM cond A p v h cdt supérieur: deman- EM cond A
+
+7
+
+Autorités militaires du cdmt recrutement
+canton de domicile
+EM cond A
+
+sdt, sof et of:
 cdt d’incorporation
-sof sup incorporés
-de
+
+87
+
+512.21
+
+Instruction militaire
+
+Colonne n
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+Genre de service
+
+Auteur de la demande
+
+Destinataire de la
+demande
+
+Services impliqués
+
+Décision
+
+Destinataire copie ou annonce Remarques
+protocolaire PISA sur décision
+«déplacement»
+
+EM cond A
+
+cdt d’incorporation
+
+cap (y. c. of sub et EM cond A p v h cdt supérieur: desof sup incorporés
+mande
 dans des EM, ou of
 sub incorporés a i
 dans une fonction de
 cap) et of EM
+3. Service
+d’instruction des
+formations
+
+mil avec grades de Autorités milila troupe
+taires du canton
+de domicile
+
+sof (sauf sof sup
+Autorités miliincorporés dans des taires du canton
+EM),
+de domicile
+
+spécialistes et mil Autorités miliavec fonction-clé taires du canton
+de domicile
+ainsi que of sub
+(sans of sub incorporés dans une
+fonction de cap)
+
+88
+
+Autorités militaires du Commandant de formacanton de domicile
+tion d’incorporation ou
+commandant de la formation avec laquelle les
+conscrits devraient
+accomplir le service
+év. commandant de EM cond A ou autori- Commandant de formatés militaires du canton tion d’incorporation ou
+formation
+commandant de la formad’incorporation pour de domicile
+prise de position/ pour
+tion avec laquelle les
+demande
+conscrits devraient
+accomplir le service
+Commandant de formaév. commandant de EM cond A
+tion d’incorporation ou
+formation
+commandant de la formad’incorporation pour
+prise de position/ pour
+tion avec laquelle les
+demande
+conscrits devraient
+accomplir le service
 
 7
 
@@ -6123,53 +6492,12 @@ Destinataire copie ou annonce Remarques
 protocolaire PISA sur décision
 «déplacement»
 
-3.
+EM cond A
 
-mil avec grades de Autorités militaila troupe
-res du canton de
-domicile
+cdt supérieur p v h
 
-Service
-d’instruction des
-formations
-
-Autorités militaires du Commandant de formacanton de domicile
-tion d’incorporation ou
-commandant de la formation avec laquelle les
-conscrits devraient
-accomplir le service
-sof (sauf sof sup
-Autorités militai- év. commandant de EM cond A ou autori- Commandant de formaincorporés dans des res du canton de formation
-tés militaires du canton tion d’incorporation ou
-EM),
-domicile
-d’incorporation pour de domicile
-commandant de la formaprise de position/ pour
-tion avec laquelle les
-demande
-conscrits devraient
-accomplir le service
-spécialistes et mil Autorités militai- év. commandant de EM cond A
-Commandant de formaavec fonction-clé res du canton de formation
-tion d’incorporation ou
-domicile
-d’incorporation pour
-commandant de la formaainsi que of sub
-prise de position/ pour
-tion avec laquelle les
-(sans of sub incordemande
-conscrits devraient
-porés dans une
-accomplir le service
-fonction de cap)
-
-Service
-d’instruction des
-formations
-
-cap (y. c. of sub et EM cond A p v h cdt supérieur: deman- EM cond A
-sof sup incorporés
-de
+cap (y. c. of sub et EM cond A p v h cdt supérieur: desof sup incorporés
+mande
 dans des EM, ou of
 sub incorporés a i
 dans une fonction de
@@ -6177,12 +6505,10 @@ capitaine) et of EM
 
 7
 
-cdt supérieur p v h
-
-85
+89
 
 512.21
 
-86
+90
 
 Instruction
