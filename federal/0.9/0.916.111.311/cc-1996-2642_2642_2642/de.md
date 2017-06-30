@@ -4,25 +4,25 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20150701-de-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20170701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.916.111.311
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 1. Juli 2015)
+(Stand am 1. Juli 2017)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
-in der Erwägung, dass das Internationale Weizen-Übereinkommen von 19492
-mehrmals revidiert, erneuert oder verlängert wurde und zum Abschluss der Internationalen Weizen-Übereinkunft von 19863 führte,
+in der Erwägung, dass das Internationale Weizen-Übereinkommen von 19491
+mehrmals revidiert, erneuert oder verlängert wurde und zum Abschluss der Internationalen Weizen-Übereinkunft von 19862 führte,
 in der Erwägung, dass das Internationale Weizen-Abkommen von 1986, bestehend
-aus dem Weizenhandels-Übereinkommen von 19864 einerseits und dem Nahrungsmittelhilfe-Übereinkommen von 19865 andererseits, in der verlängerten Fassung, am
+aus dem Weizenhandels-Übereinkommen von 19863 einerseits und dem Nahrungsmittelhilfe-Übereinkommen von 19864 andererseits, in der verlängerten Fassung, am
 30. Juni 1995 ausser Kraft treten wird und dass es wünschenswert ist, eine Übereinkunft für einen neuen Zeitabschnitt zu schliessen –
 sind übereingekommen, dass das Internationale Weizen-Abkommen von 1986 auf
 den neuesten Stand gebracht und in Internationales Getreide-Abkommen von 1995
@@ -42,16 +42,13 @@ Verfahren vorgelegt wird.
 
 AS 1996 2642; BBl 1995 IV 1732
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
-2
 [AS 1949 1624], [AS 1953 767], [AS 1957 535], [AS 1959 644], [AS 1963 70],
 [AS 1968 640], [AS 1972 487]
-3
+2
 [1987 1361]
-4
+3
 [AS 1987 1362, 1994 357]
-5
+4
 [AS 1986 2049]
 
 1
@@ -62,12 +59,11 @@ Landwirtschaftliche Produktion
 
 Getreidehandels-Übereinkommen von 1995
 Abgeschlossen in London am 7. Dezember 1994
-Von der Bundesversammlung genehmigt am 6. März 19966
+Von der Bundesversammlung genehmigt am 6. März 19965
 Schweizerische Ratifikationsurkunde hinterlegt am 16. April 1996
 Vorläufig in Kraft getreten für die Schweiz am 1. Juli 1995
 
-Teil I
-Allgemeine Bestimmungen
+Teil I Allgemeine Bestimmungen
 Art. 1
 
 Zweck
@@ -111,6 +107,10 @@ i) «Mitglied»: eine Vertragspartei des Übereinkommens;
 ii) «Ausfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
 iii) «Einfuhrmitglied»: ein in Artikel 12 als solches bezeichnetes Mitglied;
 
+5
+
+2
+
 c)
 
 «Exekutivausschuss»: den nach Artikel 15 eingesetzten Ausschuss;
@@ -118,10 +118,6 @@ c)
 d)
 
 «Ausschuss für die Marktlage»: den nach Artikel 16 eingesetzten Ausschuss;
-
-6
-
-2
 
 AS 1996 2641
 
@@ -136,12 +132,7 @@ Weizen und deren Erzeugnisse sowie alles sonstige Getreide und alle sonstigen Er
 
 f)
 
-i) «Kauf»: je nach Sachlage ein Kauf von Getreide zur Einfuhr oder die
-Menge des so gekauften Getreides;
-ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr oder die Menge des so verkauften Getreides;
-iii) wenn im Übereinkommen von «Kauf» oder «Verkauf» die Rede ist,
-sind darunter nicht nur Käufe oder Verkäufe zwischen den betreffenden
-Regierungen, sondern auch zwischen Privathändlern und zwischen einem Privathändler und der betreffenden Regierung zu verstehen.
+i)
 
 g)
 
@@ -157,6 +148,13 @@ h)
 i)
 
 «Arbeitstag»: ein Arbeitstag am Sitz des Rates;
+
+«Kauf»: je nach Sachlage ein Kauf von Getreide zur Einfuhr oder die
+Menge des so gekauften Getreides;
+ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr oder die Menge des so verkauften Getreides;
+iii) wenn im Übereinkommen von «Kauf» oder «Verkauf» die Rede ist,
+sind darunter nicht nur Käufe oder Verkäufe zwischen den betreffenden
+Regierungen, sondern auch zwischen Privathändlern und zwischen einem Privathändler und der betreffenden Regierung zu verstehen.
 
 2. jeder Verweis im Übereinkommen auf eine «Regierung» oder «Regierungen»
 oder ein «Mitglied» auch einen Verweis auf die Europäische Gemeinschaft (im folgenden als «EG» bezeichnet). Entsprechend gilt jede Bezugnahme im Übereinkommen auf die «Unterzeichnung», die «Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunden», eine «Beitrittsurkunde» oder eine «Erklärung über
@@ -254,7 +252,8 @@ e)
 Tauschgeschäfte
 i) die das Ergebnis staatlicher Einflussnahme sind und bei denen Getreide
 zu anderen als zu üblichen Weltmarktpreisen ausgetauscht wird oder
-ii) die im Rahmen eines staatlichen Kaufprogramms gefördert werden, sofern sich der Getreidekauf nicht aus einem Tauschgeschäft ergibt, bei
+ii) die im Rahmen eines staatlichen Kaufprogramms gefördert werden,
+sofern sich der Getreidekauf nicht aus einem Tauschgeschäft ergibt, bei
 dem das letzte Bestimmungsland nicht im ursprünglichen Tauschvertrag genannt war;
 
 f)
@@ -277,14 +276,14 @@ Richtlinien für Vorzugsgeschäfte
 (1) Die Mitglieder verpflichten sich, bei der Durchführung von Vorzugsgeschäften
 mit Getreide darauf zu achten, dass schädigende Eingriffe in die normalen Strukturen der Erzeugung und des internationalen kommerziellen Handels vermieden werden.
 (2) Zu diesem Zweck treffen sowohl Liefer- als auch Empfängermitglieder angemessene Massnahmen, um zu gewährleisten, dass die Vorzugsgeschäfte zusätzlich
-zu den kommerziellen Verkäufen getätigt werden, die in Ermangelung von Vorzugsgeschäften normalerweise zu erwarten wären, und den Verbrauch oder die Vorräte im Empfängerland erhöhen. Diese Massnahmen müssen bei Ländern, die Mitglieder der FAO7 sind, den FAO-Grundsätzen und Leitlinien für die Verwendung
+zu den kommerziellen Verkäufen getätigt werden, die in Ermangelung von Vorzugsgeschäften normalerweise zu erwarten wären, und den Verbrauch oder die Vorräte im Empfängerland erhöhen. Diese Massnahmen müssen bei Ländern, die Mitglieder der FAO6 sind, den FAO-Grundsätzen und Leitlinien für die Verwendung
 von Überschüssen und den Konsultativverpflichtungen von FAO-Mitgliedern entsprechen und können vorschreiben, dass das Empfängerland eine mit ihm vereinbarte bestimmte Menge kommerzieller Getreideeinfuhren aus allen anderen Ländern
 beibehält. Bei der Festsetzung oder Anpassung dieser Menge sind der Umfang der
 kommerziellen Einfuhren während eines repräsentativen Zeitabschnitts, jüngste
 Trends in bezug auf Verwendung und Einfuhren sowie die Wirtschaftslage des
 Empfängerlandes, insbesondere seine Zahlungsbilanzlage, voll zu berücksichtigen.
 
-7
+6
 
 Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
 
@@ -358,8 +357,7 @@ Wird durch diese Konsultationen die Angelegenheit nicht geregelt, so unterzieht 
 Rat sie einer weiteren Prüfung; er kann Empfehlungen an die beteiligten Mitglieder
 richten.
 
-Teil II
-Verwaltungsbestimmungen
+Teil II Verwaltungsbestimmungen
 Art. 9
 
 Zusammensetzung des Rates
@@ -399,7 +397,8 @@ Beschlüsse über Angelegenheiten nach Artikel 8;
 
 b)
 
-Überprüfung der Stimmen der im Anhang aufgeführten Mitglieder nach Artikel 11;
+Überprüfung der Stimmen der im Anhang aufgeführten Mitglieder nach
+Artikel 11;
 
 c)
 
@@ -424,7 +423,7 @@ zeitweiliger Entzug der Stimmrechte eines Mitglieds nach Artikel 21 Absatz 6;
 
 h)
 
-Ersuchen an den Generalsekretär der UNCTAD8, eine Verhandlungskonferenz nach Artikel 22 einzuberufen;
+Ersuchen an den Generalsekretär der UNCTAD7, eine Verhandlungskonferenz nach Artikel 22 einzuberufen;
 
 i)
 
@@ -456,7 +455,7 @@ Absatz 1 hat jede Regierung die ihr in Teil A des Anhangs zugeteilte Stimmenzahl
 (2) Zum Zwecke der Festsetzung der Beiträge nach Artikel 21 beruhen die Stimmen
 der Mitglieder auf den im Anhang angegebenen Stimmen; jedoch gelten die Bestimmungen dieses Artikels und die diesbezüglichen Verfahrensregeln.
 
-8
+7
 
 8
 
@@ -720,8 +719,7 @@ Empfehlungen macht, die er für geeignet hält. Gelangt man zu der Auffassung, d
 eine solche Verhandlung erfolgreich abgeschlossen werden könnte, so ersucht der
 Rat den Generalsekretär der Konferenz der Vereinten Nationen für Handel und Entwicklung, eine Verhandlungskonferenz einzuberufen.
 
-Teil III
-Schlussbestimmungen
+Teil III Schlussbestimmungen
 Art. 23
 
 Depositar
@@ -849,7 +847,7 @@ Art. 33
 
 Geltungsdauer, Verlängerung und Ausserkraftsetzung
 
-(1) Dieses Übereinkommen bleibt bis zum 30. Juni 19989 in Kraft, sofern es nicht
+(1) Dieses Übereinkommen bleibt bis zum 30. Juni 19988 in Kraft, sofern es nicht
 nach Absatz 2 verlängert, nach Absatz 3 früher ausser Kraft gesetzt oder nach Artikel 22 vor diesem Zeitpunkt durch eine neue Übereinkunft oder ein neues Übereinkommen ersetzt wird.
 (2) Der Rat kann durch besondere Abstimmung dieses Übereinkommen über den
 30. Juni 1998 hinaus um Zeitabschnitte von jeweils höchstens zwei Jahren verlängern. Ein Mitglied, das eine solche Verlängerung des Übereinkommens nicht annimmt, unterrichtet den Rat spätestens dreissig Tage vor Inkrafttreten der Verlängerung davon. Ein solches Mitglied hört mit Beginn der Verlängerungsfrist auf, Vertragspartei des Übereinkommens zu sein, wird jedoch dadurch nicht von den Verpflichtungen aus dem Übereinkommen befreit, die bis zu diesem Zeitpunkt noch
@@ -861,15 +859,16 @@ bestehen, wie es zu seiner Auflösung notwendig ist; er hat alle Befugnisse und
 nimmt alle Aufgaben wahr, die für diesen Zweck erforderlich sind.
 (5) Der Rat notifiziert dem Depositar alle nach Absatz 2 oder 3 getroffenen Massnahmen.
 
-9
+8
 
 Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Juni 2005
 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007
 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009
 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011
 (AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013
-(AS 2013 2313) bis zum 30. Juni 2015 und durch den Beschluss vom 8. Juni 2015
-(AS 2015 2577) bis zum 30. Juni 2017.
+(AS 2013 2313) bis zum 30. Juni 2015, durch den Beschluss vom 8. Juni 2015
+(AS 2015 2577) bis zum 30. Juni 2017 und durch den Beschluss vom 5. Juni 2017
+(AS 2017 3965) bis zum 30. Juni 2019.
 
 17
 
@@ -895,6 +894,7 @@ Anhang
 
 Stimmen der Mitglieder nach Artikel 11
 (vom 1. Juli 1995 bis 30. Juni 1998)
+
 Teil A
 Ägypten, Arabische Republik
 Algerien
@@ -1023,7 +1023,7 @@ Tschechische Republik
 Ukraine
 Uruguay
 Usbekistan
-
+Venezuela
 20
 
 5
@@ -1071,24 +1071,23 @@ Usbekistan
 8
 5
 14
+13
+
+0.916.111.311
 
 Internationales Getreide-Abkommen von 1995
 
-Venezuela
 Vietnam
 Zaire
 Zimbabwe
 Zypern
 
-0.916.111.311
-
-13
 5
 5
 5
 5
 
-Geltungsbereich des Übereinkommens am 1. August 199610
+Geltungsbereich des Übereinkommens am 1. August 19969
 Am 6. Juli 1995 hat die in London tagende Regierungs-Konferenz beschlossen, das
 Übereinkommen zwischen den Regierungen und der zwischenstaatlichen Organisation, die eine Ratifikations-, Annahme-, Genehmigungs-, Beitrittsurkunde oder eine
 vorläufige Anwendungserklärung hinterlegt haben und welche nachstehend erwähnt
@@ -1097,6 +1096,7 @@ in Kraft zu setzen:
 Algerien
 Argentinien
 Australien
+Europäische Gemeinschaft
 Heiliger Stuhl
 Indien
 Kanada
@@ -1111,9 +1111,8 @@ Südafrika
 Tunesien
 Türkei
 Ungarn
-Europäische Gemeinschaft
 
-10
+9
 
 Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
 Übereink. veröffentlicht werden.
@@ -1124,14 +1123,15 @@ Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
 
 Landwirtschaftliche Produktion
 
-Nahrungsmittelhilfe-Übereinkommen von 199911
+Nahrungsmittelhilfe-Übereinkommen von 199910
 
-11
+10
 
 22
 
 AS 2002 4110. An ihrer am 11. Juni 2012 in London abgehaltenen hundertsechsten
 Tagung haben der Nahrungsmittelhilfe-Ausschuss und die Vertragsstaaten des Nahrungsmittelhilfe-Übereinkommens von 1999 festgestellt, dass das Übereinkommen am
-30. Juni 2012 ausläuft und sind übereingekommen, dieses nicht zu verlängern. Es ist daher am 30. Juni 2012 ausser Kraft getreten (siehe AS 2012 7485).
+30. Juni 2012 ausläuft und sind übereingekommen, dieses nicht zu verlängern. Es ist
+daher am 30. Juni 2012 ausser Kraft getreten (siehe AS 2012 7485).
 Das Ernährungshilfe-Übereinkommen vom 25. April 2012 (SR 0.916.111.312) tritt am
 1. Jan. 2013 in Kraft.
