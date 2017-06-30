@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.08"
 title: "Règlement sur l'organe de médiation de la police"
 lang: "fr"
-version: "2017-02-08"
-source: "https://www.lexfind.ch/tolv/180394/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/180395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32001"
 format: "pdf"
 ---
@@ -21,13 +21,14 @@ du 24 février 2016
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 62 et 64 de la loi sur la police, du 9 septembre 2014,
 arrête :
-Art. 1 Missions
-1 L’organe de médiation de la police (ci-après : l'organe de médiation) dispense un service en faveur des citoyens et des membres de la police. Il propose le règlement extrajudiciaire
-des différends entre citoyens et membres de la police. Au besoin, il procède en engageant une médiation.
-2 L’organe de médiation est en outre chargé d’assurer une meilleure compréhension par la population de l’activité de la police.
+Art. 1 (2) Missions
+1 L’organe de médiation de la police (ci-après : l'organe de médiation) dispense un service en faveur des citoyens, des membres de la police et des membres des polices municipales.
+Il propose le règlement extrajudiciaire des différends entre, d’une part, les citoyens et, d’autre part, les membres de la police et les membres des polices municipales. Au besoin, il
+procède en engageant une médiation.
+2 L’organe de médiation est en outre chargé d’assurer une meilleure compréhension par la population de l’activité de la police et des polices municipales.
 Art. 2 Attributions
-1 L’organe de médiation reçoit et traite les doléances et griefs émanant des citoyens et dirigés contre les membres de la police et inversement. Il documente les situations qui lui sont
-soumises.
+1 L’organe de médiation reçoit et traite les doléances et griefs émanant des citoyens et dirigés contre les membres de la police et contre les membres des polices municipales, et
+inversement. Il documente les situations qui lui sont soumises. (2)
 2 Avec l’accord des personnes concernées, l’organe de médiation organise des séances de médiation.
 Art. 3 Indépendance
 1 L’indépendance de l’organe de médiation est garantie.
@@ -42,8 +43,8 @@ mandat dont les modalités ressortissent au département.
 3 Les périodes d’engagement mentionnées aux alinéas 1 et 2 correspondent.
 4 Le médiateur principal et ses adjoints doivent disposer d’une expérience avérée en matière de prévention et de résolution de conflits et de médiation.
 5 La composition pluridisciplinaire de l’organe de médiation garantit que des compétences relevant des domaines juridique, psychologique et social y sont exercées.
-Art. 5 Incompatibilités
-Les membres et anciens membres du personnel de la police ne peuvent être investis des qualités de médiateur principal ou d'adjoint au médiateur principal.
+Art. 5 (2) Incompatibilités
+Les membres et anciens membres du personnel de la police et des polices municipales ne peuvent être investis des qualités de médiateur principal ou d'adjoint au médiateur principal.
 Art. 6 Serment
 Le médiateur principal et ses adjoints prêtent le serment suivant devant le chef du département :
 « Je jure ou je promets solennellement :
@@ -70,9 +71,12 @@ Art. 9 Organisation
 missions.
 Art. 10 Gratuité
 L’organe de médiation fournit ses prestations gratuitement.
-Art. 11 Rapport au chef du département
-L’organe de médiation dresse annuellement, sous forme de rapport adressé au chef du département, un bilan des situations qui lui ont été soumises. L’identité des personnes
+Art. 11 Rapport annuel(2)
+1 L’organe de médiation dresse annuellement, sous forme de rapport adressé au chef du département, un bilan des situations qui lui ont été soumises. L’identité des personnes
 concernées n’y figure pas, ni d’aucune manière des éléments qui permettraient de les identifier.
+2 Un extrait du rapport annuel recensant le bilan des situations concernant les membres des polices municipales est adressé, pour chaque commune pour les situations qui la
+concernent, au magistrat communal chargé de la police municipale. L’identité des personnes concernées n’y figure pas, ni d’aucune manière des éléments qui permettraient de les
+identifier.(2)
 Art. 12 Relations avec le commandant de la police
 1 L’organe de médiation entretient des relations régulières avec le commandant de la police (ci-après : commandant) qu’il rencontre aussi souvent que nécessaire mais au moins deux
 fois l’an.
@@ -84,23 +88,40 @@ connaissance. L'identité des personnes concernées ne figure pas dans les rense
 5 Le commandant peut soumettre au médiateur principal, pour avis, toute situation générale ou particulière éventuellement contraire aux réglementations en vigueur ou aux règles de
 bonne conduite qui parviendrait à sa connaissance ou lui serait signalée. L’identité des personnes concernées ne figure pas dans les renseignements transmis au médiateur principal,
 ni d’aucune manière des éléments qui permettraient de les identifier.
+Art. 12A(2) Relations avec les magistrats communaux
+1 L’organe de médiation entretient des relations régulières avec les magistrats communaux chargés de la police municipale, ou la personne déléguée à cet effet, qu’il rencontre aussi
+souvent que nécessaire.
+2 Les recommandations adressées par l’organe de médiation à chaque commune pour les situations qui la concernent, par l'intermédiaire du magistrat communal chargé de la police
+municipale, peuvent porter sur des situations particulières ou des constats généraux. L’identité des personnes concernées n’y figure pas, ni d’aucune manière des éléments qui
+
+permettraient de les identifier.
+3 Les recommandations de l’organe de médiation revêtent la forme écrite.
+4 L’organe de médiation informe le magistrat communal chargé de la police municipale de toute situation éventuellement contraire aux réglementations en vigueur ou aux règles de
+bonne conduite qui serait parvenue à sa connaissance et qui concernerait la commune. L'identité des personnes concernées ne figure pas dans les renseignements transmis, ni
+d'aucune manière des éléments qui permettraient de les identifier.
+5 Pour chaque commune, le magistrat communal chargé de la police municipale peut soumettre au médiateur principal, pour avis, toute situation générale ou particulière
+éventuellement contraire aux réglementations en vigueur ou aux règles de bonne conduite qui parviendrait à sa connaissance ou lui serait signalée. L’identité des personnes
+concernées ne figure pas dans les renseignements transmis au médiateur principal, ni d’aucune manière des éléments qui permettraient de les identifier.
 Art. 13 Saisine
 1 Peuvent saisir l’organe de médiation, par écrit ou oralement :
-a) toute personne s’estimant lésée par l’action de la police, qu’il s’agisse d’une décision, à l'exclusion de celles faisant l'objet d'une procédure, d’un acte, d'une omission ou d’un
-comportement physique ou verbal;
+a) toute personne s’estimant lésée par l’action de la police ou des polices municipales, qu’il s’agisse d’une décision, à l'exclusion de celles faisant l'objet d'une procédure, d’un
+acte, d'une omission ou d’un comportement physique ou verbal;(2)
 b) tout membre de la police s’estimant lésé par une ou des personnes dans l'exercice de ses fonctions, qu’il s’agisse d’un acte, d'une omission ou d’un comportement physique ou
 verbal;
-c) le chef du département, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation;
-d) le commandant, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation;
-e) le Ministère public, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation au sens de l'article 34A de la loi d'application du code
-pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009;
-f) le Tribunal des mineurs, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation au sens de l'article 17 de la loi fédérale sur la
-
-procédure pénale applicable aux mineurs, du 20 mars 2009. (1)
+c) tout membre d'une police municipale s’estimant lésé dans l'exercice de ses fonctions par une ou des personnes, qu’il s’agisse d’un acte, d'une omission ou d’un comportement
+physique ou verbal; (2)
+d) le chef du département, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation; (2)
+e) le commandant, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation; (2)
+f) les magistrats communaux chargés de la police municipale pour des situations concernant leur commune parvenues à leur connaissance et susceptibles de se résoudre par la
+médiation;(2)
+g) le Ministère public, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation au sens de l'article 34A de la loi d'application du code
+pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009;(2)
+h) le Tribunal des mineurs, pour des situations parvenues à sa connaissance et susceptibles de se résoudre par la médiation au sens de l'article 17 de la loi fédérale sur la
+procédure pénale applicable aux mineurs, du 20 mars 2009. (2)
 2 L'organe de médiation n'a pas compétence pour examiner une affaire qui fait l'objet d'une procédure pénale en cours, à moins que cette dernière soit suspendue en vue d'un
 règlement à l'amiable devant lui.
-3 L’organe de médiation ne connaît pas des conflits internes à la police, de ceux qui concernent les relations de travail entre l'administration et ses collaborateurs ni de ceux qui lui sont
-signalés de façon anonyme.
+3 L’organe de médiation ne connaît pas des conflits internes à la police ou aux polices municipales, ni de ceux survenant entre la police et les polices municipales, ni de ceux qui
+concernent les relations de travail entre l'administration et ses collaborateurs, ni de ceux qui lui sont signalés de façon anonyme.(2)
 Art. 14 Accès à l'information
 1 Pour comprendre l’objet du différend et établir les faits, le médiateur peut notamment :
 a) requérir des renseignements écrits ou oraux;
@@ -109,8 +130,10 @@ c) s’entretenir avec des tiers dont l’audition est nécessaire.
 2 Tout collaborateur des entités concernées, quel que soit son niveau hiérarchique, doit prêter appui au médiateur, en particulier en lui fournissant tous les renseignements ou
 documents nécessaires, ainsi qu'en lui donnant accès aux données ou en lui facilitant un tel accès. Le secret de fonction n’est pas opposable à l'organe de médiation dans les limites
 de l'objet du litige.
-3 En cas de procédure pénale, l'accord préalable de la direction de la procédure doit être recueilli.
-4 En outre, les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, sont réservées.
+3 Si l'objet du différend concerne un membre d'une police municipale, le médiateur peut requérir des renseignements oraux ou écrits auprès du magistrat chargé de la police municipale
+ou de la personne désignée par celui-ci, selon le même processus. (2)
+4 En cas de procédure pénale, l'accord préalable de la direction de la procédure doit être recueilli. (2)
+5 En outre, les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, sont réservées. (2)
 Art. 15 Fin de la procédure
 1 L'organe de médiation informe l'entité qui l'a saisi de la clôture du dossier.
 2 Dans le cas où une médiation a été menée et où celle-ci a abouti, l'accord passé revêt la forme écrite; il est signé par les personnes concernées et le médiateur et transmis en copie à
@@ -137,8 +160,12 @@ Entrée en vigueur
 01.05.2016
 
 01.02.2017
+31.05.2017
 
 08.02.2017
+01.07.2017
 
-Modification :
+Modifications :
 1. n. : 13/1f
+2. n. : 11/2, 12A, ( d. : 13/1c, 13/1d, 13/1e, 13/1f >> 13/1d, 13/1e, 13/1g, 13/1h) 13/1c, 13/1f, ( d. : 14/3-4 >> 14/4-5) 14/3;
+n.t. : 1, 2/1, 5, 11 (note), 13/1a, 13/3
