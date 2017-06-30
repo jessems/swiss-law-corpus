@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.31.1"
 title: "RÈGLEMENT fixant les normes relatives à la comptabilité, au contrôle des comptes et à l’analyse des établissements médico-sociaux, des lits de type C des hôpitaux et des centres de traitement et de réadaptation, reconnus d’intérêt public, ainsi que des homes non médicalisés"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/93464/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/93465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18585"
 format: "pdf"
 ---
 
-Adopté le 07.05.2008, entrée en vigueur le 01.07.2008 - Etat au 01.07.2008 (en vigueur)
+Adopté le 07.05.2008, entrée en vigueur le 01.07.2008 - Etat au 01.07.2017 (en vigueur)
 
 RÈGLEMENT
 810.31.1
@@ -17,7 +17,7 @@ fixant les normes relatives à la comptabilité, au contrôle des comptes et à 
 établissements médico-sociaux, des lits de type C des hôpitaux et des centres de
 traitement et de réadaptation, reconnus d’intérêt public, ainsi que des homes non
 médicalisés
-(RCCMS )
+(RCCMS)
 du 7 mai 2008
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
@@ -109,12 +109,14 @@ Le SASH examine annuellement l’opportunité de modifier la formule de reportin
 Art. 7
 Documents remis1
 1
-Les établissements et les entités doivent fournir au SASH :
-a. la formule de reporting et ses annexes sur support papier, validée par la déclaration d’intégralité, dûment datée et
-signée par la direction de l’établissement ou de l’entité ;
+Sur la base de la directive édictée par le SASH, les établissements et les entités doivent lui fournir :
+a. la formule de reporting et ses annexes (y compris la déclaration d’intégralité) sous formats informatique et papier ;
 b. les comptes annuels approuvés par l’organe suprême de l’établissement ou de l’entité ;
-c. le rapport écrit de l’organe de révision des comptes annuels, tel que défini par l’article 12 du présent règlement ;
-d. la formule de reporting sous forme de fichier informatique.
+c. le rapport écrit de l’organe de révision des comptes annuels, tel que défini par l’article 12 du règlement ;
+d. ...
+2
+Le certificat de salaire du directeur, tel que fourni à l’administration cantonale des impôts, est adressé sous pli séparé au
+Chef de service du SASH.
 Art. 8
 Délai pour la remise des documents
 1
@@ -344,7 +346,7 @@ AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
 Page 2/2
 
 en vigueur
-Etat au 01.07.2008
+Etat au 01.07.2017
 
 Tableau des modifications ( RCCMS )
 
@@ -354,7 +356,7 @@ Règlement fixant les normes relatives à la comptabilité, au contrôle
 des comptes et à l’analyse des établissements médico-sociaux, des
 lits de type C des hôpitaux et des centres de traitement et de
 réadaptation, reconnus d’intérêt public, ainsi que des homes non
-médicalisés (RCCMS )
+médicalisés (RCCMS)
 
 810.31.1-01
 
@@ -376,7 +378,8 @@ ev le 01.07.2017
 (RA/FAO 16.05.2017)
 Actes liés
 
-Ce règlement fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 juin 2017 (FAO 16.06.2017).
+Ce règlement fait l'objet d'une requête à la Cour constitutionnelle enregistrée le 7 juin 2017 (FAO 16.06.2017), qui a été rejetée en date
+du 19 décembre 2017 (FAO 29.12.2017).
 Art.
 7
 
@@ -407,7 +410,7 @@ historique
 
 810.31.1
 
-Tableau des commentaires (RCCMS )
+Tableau des commentaires (RCCMS)
 
 en vigueur
 
@@ -416,7 +419,7 @@ lien vers acte en vigueur
 Règlement fixant les normes relatives à la comptabilité, au contrôle des
 comptes et à l’analyse des établissements médico-sociaux, des lits de type C
 des hôpitaux et des centres de traitement et de réadaptation, reconnus d’intérêt
-public, ainsi que des homes non médicalisés (RCCMS )
+public, ainsi que des homes non médicalisés (RCCMS)
 du 07.05.2008
 
 Art. 2 lien vers article
