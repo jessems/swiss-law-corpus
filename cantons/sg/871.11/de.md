@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.11"
 title: "Vollzugsverordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/78404/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/185472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Vollzugsverordnung
 zum Gesetz über den Feuerschutz
-vom 9. Dezember 1969 (Stand 1. Juni 2016)
+vom 9. Dezember 1969 (Stand 1. Juli 2017)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -45,8 +45,7 @@ Art. 2*
 Zusammenarbeit von Gemeinden
 
 Die Gemeinden arbeiten zusammen:
-a) mit anderen Gemeinden, wenn dadurch der öffentliche Feuerschutz verbessert
-wird;
+a) mit anderen Gemeinden, wenn dadurch der öffentliche Feuerschutz verbessert wird;
 b) mit den regionalen Feuerwehrstützpunkten;
 c) mit der kantonalen Notrufzentrale.
 1
@@ -114,8 +113,8 @@ Art. 6
 Orientierung der Gemeinden
 
 Das kantonale Amt für Feuerschutz orientiert die zuständigen Organe der
-Gemeinden laufend über die von ihm erlassenen Verfügungen und Weisungen von
-allgemeinem Interesse.
+Gemeinden laufend über die von ihm erlassenen Verfügungen und Weisungen
+von allgemeinem Interesse.
 1
 
 2
@@ -267,7 +266,7 @@ Werden während der Bauausführung Mängel festgestellt, so verfügt das Kontrol
 
 Weist das fertige Bauwerk Feuerschutzmängel auf und behebt sie der Bauherr
 nicht innert angemessener Frist, so finden die Bestimmungen des Gesetzes über
-die Verwaltungsrechtspflege über die Vollstreckung 7 Anwendung.
+die Verwaltungsrechtspflege über die Vollstreckung7 Anwendung.
 2
 
 3. Feuerschau
@@ -375,7 +374,8 @@ a) Anlagen mit Gebläsebrenner bis 70 kW Nennleistung: flüssige Brennstoffe 1ma
 6
 
 871.11
-b) Anlagen mit Gebläsebrenner über 70 kW Nennleistung: flüssige Brennstoffe 2mal
+b) Anlagen mit Gebläsebrenner über 70 kW Nennleistung: flüssige Brennstoffe
+2-mal
 c) Ölverdampferbrenner: flüssige Brennstoffe 2-mal
 d) Naturzugfeuerungen: feste Brennstoffe 2-mal
 e) gebläsegestützte Feuerungen: feste Brennstoffe 2-mal
@@ -402,8 +402,8 @@ Art. 29bis*
 
 b) Gasheizungen
 
-Anlagen, die ausschliesslich mit gasförmigen Brennstoffen betrieben werden, sind
-wie folgt zu kontrollieren und bei Bedarf zu reinigen:
+Anlagen, die ausschliesslich mit gasförmigen Brennstoffen betrieben werden,
+sind wie folgt zu kontrollieren und bei Bedarf zu reinigen:
 a) Anlagen mit Gebläsebrenner bis 70 kW Nennleistung: 1-mal alle zwei Jahre
 b) Anlagen mit Gebläsebrenner über 70 kW Nennleistung: 1-mal je Jahr
 c) Anlagen mit atmosphärischem Brenner: 1-mal alle zwei Jahre
@@ -425,7 +425,8 @@ Art. 33*
 
 Verbrennungsanlagen für Siedlungsabfälle und Heizzentralen
 
-Die Reinigung von Verbrennungsanlagen für Siedlungsabfälle bleibt eigenem Personal oder besonderen Reinigungsdiensten vorbehalten. 8
+Die Reinigung von Verbrennungsanlagen für Siedlungsabfälle bleibt eigenem
+Personal oder besonderen Reinigungsdiensten vorbehalten. 8
 1
 
 Mit Gas oder Öl betriebene Heizzentralen, die der Fernwärme dienen, werden
@@ -450,8 +451,7 @@ und an ihren Anlagen in den vorgeschriebenen Intervallen durchführen zu lassen.
 1
 
 Bei Anständen über die Notwendigkeit der Reinigung, über Reinigungstermine
-sowie über die Tarifanwendung verfügt die Feuerschutzkommission oder das dafür
-eingesetzte Gemeindeorgan.
+sowie über die Tarifanwendung verfügt die Feuerschutzkommission oder das dafür eingesetzte Gemeindeorgan.
 2
 
 Art. 34bis*
@@ -507,7 +507,8 @@ Art. 38*
 
 Geltungsbereich
 
-Welche Gebäudearten, Gebäudegrössen und Gebäudenutzungen eine Blitzschutzanlage erfordern, bezeichnen die schweizerischen Brandschutzvorschriften VKF.
+Welche Gebäudearten, Gebäudegrössen und Gebäudenutzungen eine Blitzschutzanlage erfordern, bezeichnen die schweizerischen Brandschutzvorschriften
+VKF.
 1
 
 Art. 39*
@@ -539,7 +540,9 @@ Art. 42*
 Neuanlagen
 a) Projektprüfung
 
-Für neue oder in wesentlichen Teilen zu ändernde Blitzschutzanlagen holt der Ersteller vor Baubeginn mit den erforderlichen Unterlagen die Begutachtung des zuständigen Regionalaufsehers ein.
+Für neue oder in wesentlichen Teilen zu ändernde Blitzschutzanlagen holt der
+Ersteller vor Baubeginn mit den erforderlichen Unterlagen die Begutachtung des
+zuständigen Regionalaufsehers ein.
 1
 
 Der Regionalaufseher tritt für Begutachtungen und Abnahmen von Anlagen, die
@@ -609,7 +612,9 @@ Art. 47bis*
 
 b) besondere Anlagen
 
-Blitzschutzanlagen, die aus korrodierenden Werkstoffen ausgeführt sind, und Anlagen an Bauten mit explosionsgefährdeten Bereichen werden alle drei Jahre überprüft.
+Blitzschutzanlagen, die aus korrodierenden Werkstoffen ausgeführt sind, und
+Anlagen an Bauten mit explosionsgefährdeten Bereichen werden alle drei Jahre
+überprüft.
 1
 
 Art. 48*
@@ -667,7 +672,8 @@ Einsatzbereitschaft
 
 Die Einsatzbereitschaft muss ununterbrochen sichergestellt sein.
 
-An Wochenenden und Feiertagen muss innert nützlicher Frist einsatzbereit sein:*
+An Wochenenden und Feiertagen muss innert nützlicher Frist einsatzbereit
+sein:*
 a) in Gemeinden mit erheblichem Gefahrenpotential ein der Gefährdung entsprechendes Pikett;
 b) in Gemeinden mit 1500 bis 3000 Einwohnern ein Pikett von mindestens einem Offizier und einer weiteren Person;
 c) in Gemeinden mit über 3000 Einwohnern ein Pikett von mindestens einem
@@ -725,8 +731,10 @@ Art. 56b*
 
 Reglement über Betriebsfeuerwehren
 
-Das kantonale Amt für Feuerschutz erlässt im Einvernehmen mit dem kantonalen Amt für Umwelt und Energie ein Reglement über Organisation, Einordnung in
-Stufen11, Aufgaben und Ausrüstung der Betriebsfeuerwehren und der Betriebslöschgruppen.
+Das kantonale Amt für Feuerschutz erlässt im Einvernehmen mit dem Amt für
+Wasser und Energie und dem Amt für Umwelt ein Reglement über Organisation,
+Einordnung in Stufen11, Aufgaben und Ausrüstung der Betriebsfeuerwehren und
+der Betriebslöschgruppen.*
 1
 
 bbis) Regionale Stützpunkte*
@@ -744,7 +752,7 @@ d) Rapperswil-Jona;
 e)* …
 1
 
-Das Einsatzgebiet des regionalen Stützpunktes wird durch Weisungen des kantonalen Amtes für Feuerschutz festgelegt. Vorbehalten bleiben besondere interkantonale und internationale Vereinbarungen.12*
+Das Einsatzgebiet des regionalen Stützpunktes wird durch Weisungen des kantonalen Amtes für Feuerschutz festgelegt. Vorbehalten bleiben besondere interkantonale und internationale Vereinbarungen. 12*
 2
 
 9
@@ -758,6 +766,7 @@ Art. 33 Abs. 2 FSG, sGS 871.1.
 Vgl. Art. 86 dieser VV.
 Vgl. Schweizerische Richtlinien für die Feuerwehren.
 Übereinkommen über den Schutz des Bodensees gegen Verunreinigung vom 27. Oktober
+1960, SR 0.814.283.
 
 871.11
 3
@@ -768,7 +777,7 @@ Art. 57a*
 
 Aufgaben
 
-Der regionale Stützpunkt leistet Hilfe bei grösseren Störfällen: 13
+Der regionale Stützpunkt leistet Hilfe bei grösseren Störfällen:13
 a) in Betrieben;
 b) bei Transporten gefährlicher Güter auf Strasse und Schiene;
 c) auf dem Wasser.
@@ -817,7 +826,6 @@ sachgemäss.
 13
 14
 
-1960, SR 0.814.283.
 Art. 2 Abs. 4 der eidgV über den Schutz vor Störfällen (Störfallverordnung) vom 27. Februar
 1991, SR 814.012.
 sGS 871.1.
@@ -878,8 +886,9 @@ Art. 57g*
 
 Ausrüstung
 
-Das kantonale Amt für Feuerschutz legt im Einvernehmen mit dem Amt für Umwelt und Energie die Mindestanforderungen an die Ausrüstung des regionalen
-Stützpunktes fest.*
+Das kantonale Amt für Feuerschutz legt im Einvernehmen mit dem Amt für
+Wasser und Energie und dem Amt für Umwelt die Mindestanforderungen an die
+Ausrüstung des regionalen Stützpunktes fest.*
 a)* …
 1
 
@@ -935,8 +944,9 @@ Art. 58
 
 Feuerwehrinspektorat
 
-Das kantonale Amt für Feuerschutz überprüft periodisch Organisation, Alarmwesen, Führung, Ausbildung, Löschmittel, Geräte, Ausrüstung, Versicherung, Feuerwehrhaushalt, Bussenwesen und allgemeine Bereitschaft der Gemeinde- und der
-Betriebsfeuerwehren.
+Das kantonale Amt für Feuerschutz überprüft periodisch Organisation, Alarmwesen, Führung, Ausbildung, Löschmittel, Geräte, Ausrüstung, Versicherung,
+Feuerwehrhaushalt, Bussenwesen und allgemeine Bereitschaft der Gemeinde- und
+der Betriebsfeuerwehren.
 1
 
 Art. 59
@@ -1159,8 +1169,8 @@ Art. 75*
 
 Abgelegene Gemeindegebiete und besondere Risiken
 
-Besonders abgelegene Gemeindegebiete und besondere Risiken sollen gegen angemessene Entschädigung einer andern Gemeinde zugeteilt werden, wenn damit
-ein rascherer und wirkungsvollerer Feuerwehreinsatz gewährleistet ist.
+Besonders abgelegene Gemeindegebiete und besondere Risiken sollen gegen
+angemessene Entschädigung einer andern Gemeinde zugeteilt werden, wenn damit ein rascherer und wirkungsvollerer Feuerwehreinsatz gewährleistet ist.
 1
 
 Die Zuteilung wird auf Antrag der Feuerschutzkommission durch die Gemeinderäte der beteiligten Gemeinden vereinbart.
@@ -1195,8 +1205,8 @@ Art. 77*
 Vorschlagsrecht
 a) Gemeindefeuerwehr
 
-Für die Ernennung und Beförderung zum Offizier steht dem Kommandanten, für
-die Unteroffiziere den Zugführern das Vorschlagsrecht zu.
+Für die Ernennung und Beförderung zum Offizier steht dem Kommandanten,
+für die Unteroffiziere den Zugführern das Vorschlagsrecht zu.
 1
 
 Art. 78
@@ -1220,11 +1230,10 @@ Art. 79*
 Dienstgrade
 
 Für die Verleihung von Dienstgraden gilt folgende Regelung:
-
 Funktion
 Kommandant eines A-Stützpunktes22
-Kommandant eines B-Stützpunktes23 oder
-eines Autobahn-Stützpunktes
+Kommandant eines B-Stützpunktes23
+oder eines Autobahn-Stützpunktes
 Kommandant einer Gemeindefeuerwehr
 Kommandant einer Betriebsfeuerwehr
 Zugführer und Stabsoffizier
@@ -1233,7 +1242,6 @@ Chef einer Löschgruppe und Gruppenführer
 Grad
 Oberstleutnant
 Major
-
 Major oder Hauptmann
 Oberleutnant
 Oberleutnant oder Leutnant
@@ -1274,6 +1282,14 @@ Die Gemeinden sind verpflichtet, den Kursteilnehmern für den Verdienstausfall
 eine angemessene Soldzulage zu gewähren und die Spesen zu vergüten.
 2
 
+Art. 82
+
+Instruktoren
+
+Zur Aus- und Weiterbildung von Instruktoren veranstaltet das kantonale Amt
+für Feuerschutz besondere Kurse.
+1
+
 22
 23
 24
@@ -1287,14 +1303,6 @@ Art. 60 und 84 dieser VV.
 Art. 60 und 84 dieser VV.
 
 871.11
-Art. 82
-
-Instruktoren
-
-Zur Aus- und Weiterbildung von Instruktoren veranstaltet das kantonale Amt für
-Feuerschutz besondere Kurse.
-1
-
 Die Ausgaben für Verpflegung, Unterkunft, Sold und Reiseentschädigung für Instruktoren und Kursteilnehmer gehen zulasten der Feuerschutzrechnung der Gebäudeversicherung.*
 2
 
@@ -1346,9 +1354,6 @@ Dem Kommandanten des regionalen Stützpunktes obliegt die Ausbildung der
 Stützpunkt-Mannschaft.
 2
 
-21
-
-871.11
 Art. 86*
 
 Anzahl und Dauer der Übungen
@@ -1361,6 +1366,9 @@ Gefahrenpotential abzustimmen. Jährlich sind mindestens acht, für Ersteinsatze
 
 Als Übung gilt eine Arbeitszeit von in der Regel mindestens zwei Stunden.
 
+21
+
+871.11
 Art. 87*
 
 Grundausbildung
@@ -1411,11 +1419,14 @@ Der Übungsplan hat die Daten der Übungen, den Übungsstoff und die verantwortl
 …*
 
 Art. 91a*
-1
 
 Sorgfaltspflichten bei Übungen
 
-In Übungen gelten die gleichen Sorgfaltspflichten wie bei Einsätzen im Ernstfall. 26
+In Übungen gelten die gleichen Sorgfaltspflichten wie bei Einsätzen im Ernstfall.26
+1
+
+Feuerwehrübungen sind so anzulegen, dass die Emissionen so gering wie möglich sind.
+2
 
 26
 
@@ -1424,10 +1435,6 @@ In Übungen gelten die gleichen Sorgfaltspflichten wie bei Einsätzen im Ernstfa
 Art. 108 dieser VV.
 
 871.11
-Feuerwehrübungen sind so anzulegen, dass die Emissionen so gering wie möglich
-sind.
-2
-
 Art. 92
 
 Pflicht zum Besuch der Kurse
@@ -1512,7 +1519,7 @@ Art. 98*
 Feuerlöschpumpen und Motorspritzen
 
 Feuerlöschpumpen der Tanklöschfahrzeuge und Motorspritzen müssen den
-Richtlinien des Schweizerischen Feuerwehrverbandes27 entsprechen.
+Richtlinien des Schweizerischen Feuerwehrverbandes 27 entsprechen.
 1
 
 Das kantonale Amt für Feuerschutz unterzieht neue Pumpen einer Abnahmeprüfung.
@@ -1552,8 +1559,7 @@ Das Material, das auf dem Schadenplatz gebraucht wird, muss verladen sein, sowei
 
 24
 
-Technische Information für die Herstellung, Typenprüfung, Abnahme von FeuerwehrMotorspritzen und Pumpen von Tanklöschfahrzeugen (TLF) vom Oktober 1989; zu beziehen
-beim Schweizerischen Feuerwehrverband, Bern.
+Technische Information für die Herstellung, Typenprüfung, Abnahme von FeuerwehrMotorspritzen und Pumpen von Tanklöschfahrzeugen (TLF) vom Oktober 1989; zu beziehen beim Schweizerischen Feuerwehrverband, Bern.
 
 871.11
 Art. 102
@@ -1611,7 +1617,8 @@ Art. 106
 
 Anforderung von Hilfe
 
-Vermag in Ernstfällen die örtliche Feuerwehr voraussichtlich allein nicht zu genügen, so hat der Schadenplatz-Kommandant rechtzeitig weitere Feuerwehren beizuziehen.
+Vermag in Ernstfällen die örtliche Feuerwehr voraussichtlich allein nicht zu genügen, so hat der Schadenplatz-Kommandant rechtzeitig weitere Feuerwehren
+beizuziehen.
 1
 
 25
@@ -1685,14 +1692,16 @@ Art. 112
 
 Wiederherstellung der Dienstbereitschaft
 
-Der Kommandant hat nach jedem Einsatz für die möglichst rasche Wiederherstellung der Dienstbereitschaft und nötigenfalls für die Wiederbeschaffung der verbrauchten Löschmittel zu sorgen.
+Der Kommandant hat nach jedem Einsatz für die möglichst rasche Wiederherstellung der Dienstbereitschaft und nötigenfalls für die Wiederbeschaffung der
+verbrauchten Löschmittel zu sorgen.
 1
 
 Art. 113*
 
 Berichterstattung
 
-Über den Verlauf eines Feuerwehreinsatzes hat der Kommandant innert zehn Tagen den zuständigen Gemeindebehörden und dem kantonalen Amt für Feuerschutz den Einsatzrapport zu erstatten.
+Über den Verlauf eines Feuerwehreinsatzes hat der Kommandant innert zehn
+Tagen den zuständigen Gemeindebehörden und dem kantonalen Amt für Feuerschutz den Einsatzrapport zu erstatten.
 1
 
 Das kantonale Amt für Feuerschutz leitet den Rapport im Bedarfsfall an die zuständigen Stellen weiter.
@@ -1760,13 +1769,16 @@ Löschwasserversorgung
 In den ständig bewohnten Gebieten einer Gemeinde oder für besonders brandgefährdete Objekte müssen die für einen wirkungsvollen Einsatz der Feuerwehr erforderlichen Wasserbezugsorte erstellt und sorgfältig unterhalten werden.
 1
 
-In besiedelten Gebieten sind dem Brandrisiko angepasste Hydrantenanlagen oder
-zentrale Löschwasserversorgungsanlagen zu erstellen. Dabei ist auf eine zonengerechte Erschliessung zu achten. Die Gebäudeversicherung erlässt Richtlinien.*
+In besiedelten Gebieten sind dem Brandrisiko angepasste Hydrantenanlagen
+oder zentrale Löschwasserversorgungsanlagen zu erstellen. Dabei ist auf eine zonengerechte Erschliessung zu achten. Die Gebäudeversicherung erlässt Richtlinien.*
 2
 
 Wo in schwach besiedelten Gebieten der hohen Kosten wegen weder der
-Gemeinde noch den direkt betroffenen Gebäudeeigentümern der Bau einer zentralen Löschwasserversorgung zugemutet werden kann, sind entweder Kleinlöschwasseranlagen oder stets betriebsbereite, geschlossene und frostsichere Feuerweiher zu erstellen. Derartige zusätzliche Wasserbezugsorte sind auch dort zu schaffen, wo die Hydrantenanlage zu wenig leistungsfähig und ein Ausbau nicht oder
-nur mit unverhältnismässig hohem Aufwand möglich ist.*
+Gemeinde noch den direkt betroffenen Gebäudeeigentümern der Bau einer
+zentralen Löschwasserversorgung zugemutet werden kann, sind entweder Kleinlöschwasseranlagen oder stets betriebsbereite, geschlossene und frostsichere
+Feuerweiher zu erstellen. Derartige zusätzliche Wasserbezugsorte sind auch dort
+zu schaffen, wo die Hydrantenanlage zu wenig leistungsfähig und ein Ausbau
+nicht oder nur mit unverhältnismässig hohem Aufwand möglich ist.*
 3
 
 Art. 119
@@ -1774,7 +1786,8 @@ Art. 119
 Duldung von Wasserbezugsorten
 
 Die Grundeigentümer haben die Erstellung, den Bestand, den Unterhalt und die
-Benützung der erforderlichen Wasserbezugsorte für die Feuerwehr, wie Hydranten, Feuerweiher und ähnliche Einrichtungen mit Zu- und Ableitungen, gegen angemessene Vergütung von Schäden zu dulden.*
+Benützung der erforderlichen Wasserbezugsorte für die Feuerwehr, wie Hydranten, Feuerweiher und ähnliche Einrichtungen mit Zu- und Ableitungen, gegen
+angemessene Vergütung von Schäden zu dulden.*
 1
 
 Art. 120
@@ -1782,16 +1795,17 @@ Art. 120
 Grösse des Löschwasservorrates
 
 Das Fassungsvermögen der Löschwasserbehälter von Hydrantenanlagen und der
-Feuerweiher und die Leistungsfähigkeit anderer Wasserbezugsorte sind dem grössten Brandrisiko anzupassen. Der Löschwasserbezug ist für eine angemessene Einsatzdauer, die den im Einzugsgebiet vorhandenen Risiken entspricht, mindestens
-jedoch für eine Dauer von zwei Stunden zu gewährleisten.*
+Feuerweiher und die Leistungsfähigkeit anderer Wasserbezugsorte sind dem
+grössten Brandrisiko anzupassen. Der Löschwasserbezug ist für eine angemessene
+Einsatzdauer, die den im Einzugsgebiet vorhandenen Risiken entspricht, mindestens jedoch für eine Dauer von zwei Stunden zu gewährleisten.*
 1
-
-Die Mindestgrösse für neue Löschbehälter und Feuerweiher beträgt 100 m³. Ausnahmen bedürfen der Bewilligung des kantonalen Amtes für Feuerschutz.*
-2
 
 28
 
 871.11
+Die Mindestgrösse für neue Löschbehälter und Feuerweiher beträgt 100 m³. Ausnahmen bedürfen der Bewilligung des kantonalen Amtes für Feuerschutz.*
+2
+
 Der Löschwasservorrat darf nur für den Löscheinsatz der Feuerwehr verwendet
 werden. Müssen Löschwasserbehälter oder Feuerweiher aus anderen Gründen entleert werden, so sind das Gemeindamt und der Feuerwehrkommandant vorgängig
 zu orientieren.
@@ -1813,7 +1827,9 @@ Die Kontrolle über die Bereitschaft aller Löscheinrichtungen obliegt dem
 Gemeinderat oder den von ihm hiefür bestimmten Feuerschutzorganen.
 1
 
-Periodisch zu überprüfen sind: Löschwasserbehälter, Hydranten, Schieber, Löschwasserpumpen, Fernsteuerungen und andere der Löschwasserversorgung dienende Einrichtungen.
+Periodisch zu überprüfen sind: Löschwasserbehälter, Hydranten, Schieber,
+Löschwasserpumpen, Fernsteuerungen und andere der Löschwasserversorgung
+dienende Einrichtungen.
 2
 
 Die Hydranten und andere Löschwasserbezugsorte sind stets betriebsbereit zu
@@ -1821,8 +1837,8 @@ halten und gut sichtbar zu kennzeichnen.*
 3
 
 Gemeinden, die nicht Träger der Löschwasserversorgung sind, haben mit den
-Eigentümern von Löschanlagen oder den Trägern der LöschwasserversorgungVereinbarungen über deren Wartung und den Unterhalt sowie über die Kostentragung
-abzuschliessen, wenn diese Punkte nicht im Gemeindefeuerschutzreglement geordnet sind.*
+Eigentümern von Löschanlagen oder den Trägern der LöschwasserversorgungVereinbarungen über deren Wartung und den Unterhalt sowie über die Kostentragung abzuschliessen, wenn diese Punkte nicht im Gemeindefeuerschutzreglement
+geordnet sind.*
 4
 
 Art. 123*
@@ -1849,21 +1865,18 @@ Art. 125*
 Gebühren für besondere Massnahmen
 
 Der Inhaber einer Baute oder Anlage wird gebührenpflichtig, wenn:
-a) die in der Baute oder Anlage vorhandenen Stoffe, Erzeugnisse und Sonderabfälle eine bestimmte Menge ihrer festgelegten Mengenschwelle 29 erreichen und
-dadurch die Bereitstellung besonderer Massnahmen 30 erfordern;
+a) die in der Baute oder Anlage vorhandenen Stoffe, Erzeugnisse und Sonderabfälle eine bestimmte Menge ihrer festgelegten Mengenschwelle 29 erreichen
+und dadurch die Bereitstellung besonderer Massnahmen30 erfordern;
 b) in der Baute oder Anlage zwar keine Stoffe, Erzeugnisse und Sonderabfälle mit
 festgelegter Mengenschwelle31 vorhanden sind, für die Baute oder Anlage aber
 infolge anderer Gefährdung, wie hoher Brandbelastung, Lagerung von feuergefährlichen Materialien oder besonderer Personengefährdung, besondere
 Massnahmen32 bereitgestellt werden müssen.
 1
 
-Art. 125a*
-
-Besondere Massnahmen
+Art. 125a* Besondere Massnahmen
 a) Gefährdungsklassen
-
 Die Gemeinde ermittelt anhand der Gefahrenpotentiale der Bauten und Anlagen
-in ihrem Einsatzgebiet die besonderen Massnahmen. 33
+in ihrem Einsatzgebiet die besonderen Massnahmen.33
 1
 
 Sie teilt die Bauten und Anlagen nach Art. 125 dieser Verordnung in Gefährdungsklassen ein und erhebt für ihre Aufwendungen Gebühren.
@@ -1873,10 +1886,7 @@ Sie teilt die Bauten und Anlagen nach Art. 125 dieser Verordnung in Gefährdungs
 
 Die Gebühren werden nach Gefährdungsklassen abgestuft.
 
-Art. 125b*
-
-b) Gefährdungsklassen 1 bis 3
-
+Art. 125b* b) Gefährdungsklassen 1 bis 3
 Bauten und Anlagen nach Art. 125 dieser Verordnung, für die besondere Massnahmen nach Art. 51 lit. b bis d des Gesetzes über den Feuerschutz 34 bereitzustellen sind, werden in die Gefährdungsklasse 1, 2 oder 3 eingeteilt.
 1
 
@@ -1921,8 +1931,8 @@ Bauten und Anlagen nach Art. 125 dieser Verordnung, für die besondere Massnahme
 sind, werden in besondere Gefährdungsklassen eingeteilt.
 1
 
-Die Einteilung erfolgt nach dem Umfang der besonderen Massnahmen, insbesondere nach den verursachten Mehrkosten in Form von Sonderinvestitionen oder
-bereits geleisteten Vorinvestitionen.
+Die Einteilung erfolgt nach dem Umfang der besonderen Massnahmen, insbesondere nach den verursachten Mehrkosten in Form von Sonderinvestitionen
+oder bereits geleisteten Vorinvestitionen.
 2
 
 Art. 125d* Abgaben an Korporationen
@@ -1944,19 +1954,16 @@ vergüten.
 2
 
 3. Wasserwehr*
-Art. 126a*
-
-…
-
-IIIbis. Feuerschutzabgabe*
-Art. 126b*
 
 (3.3.)
 
+Art. 126a* …
+
+IIIbis. Feuerschutzabgabe*
+
 (3bis.)
 
-Höhe
-
+Art. 126b* Höhe
 Die Feuerschutzabgabe beträgt 10 Rappen je tausend Franken des versicherten
 Gebäudewertes.
 1
@@ -1983,8 +1990,10 @@ Aufhebung bisherigen Rechtes
 Es werden aufgehoben:
 a) die Vollzugsverordnung zum Gesetz über die Feuerpolizei vom 18. April
 1936;36
-b) die Verordnung betreffend feuerpolizeiliche Vorschriften bei Wind und Föhnwetter vom 23. August 1892;37
-c) die Verordnung über die Erstellung und den Betrieb von Ölfeuerungen für Beheizung von Wohn- und Arbeitsräumen vom 23. Juni 1925;38
+b) die Verordnung betreffend feuerpolizeiliche Vorschriften bei Wind und
+Föhnwetter vom 23. August 1892;37
+c) die Verordnung über die Erstellung und den Betrieb von Ölfeuerungen für
+Beheizung von Wohn- und Arbeitsräumen vom 23. Juni 1925;38
 d) die Verordnung über Einstellräume und Reparaturwerkstätten für
 Motorfahrzeuge vom 23. Juni 1925;39
 e) die Verordnung über die Hausinstallationen für Gas vom 9. Mai 1936;40
@@ -2002,8 +2011,9 @@ Art. 129
 
 b) bestehende Bauten und Anlagen43
 
-Bestehende Bauten, Anlagen und Einrichtungen, die den Vorschriften dieser Verordnung nicht entsprechen, sind zulässig, wenn sie nach den zur Zeit der Erstellung geltenden Vorschriften errichtet wurden. Bilden sie eine besondere Gefahr,
-insbesondere wenn sie unter Art. 14 dieser Verordnung fallen, so kann die Anpassung an die Vorschriften dieser Verordnung verfügt werden.
+Bestehende Bauten, Anlagen und Einrichtungen, die den Vorschriften dieser
+Verordnung nicht entsprechen, sind zulässig, wenn sie nach den zur Zeit der Erstellung geltenden Vorschriften errichtet wurden. Bilden sie eine besondere Gefahr, insbesondere wenn sie unter Art. 14 dieser Verordnung fallen, so kann die
+Anpassung an die Vorschriften dieser Verordnung verfügt werden.
 1
 
 Werden bestehende Bauten, Anlagen und Einrichtungen geändert oder einem
@@ -2080,6 +2090,7 @@ Art. 29
 Art. 29bis
 Art. 30
 Art. 31
+Art. 32
 
 Änderungstyp
 Grunderlass
@@ -2120,6 +2131,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 nGS-Fundstelle
 6, 353
@@ -2175,6 +2187,7 @@ keine Angabe
 38-26
 26–149
 26–149
+26–149
 
 10.11.2015
 15.12.2009
@@ -2209,12 +2222,14 @@ keine Angabe
 17.12.2002
 19.11.1991
 19.11.1991
+19.11.1991
 
 01.06.2016
 keine Angabe
 01.06.2016
 01.06.2016
 01.06.2016
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2248,7 +2263,6 @@ keine Angabe
 
 871.11
 Bestimmung
-Art. 32
 Art. 33
 Art. 34
 Art. 34bis
@@ -2275,6 +2289,7 @@ Art. 55
 Art. 56
 Art. 56a
 Art. 56b
+Art. 56b, Abs. 1
 Gliederungstitel 3.1.2bis.
 Art. 57
 Art. 57, Abs. 1, e)
@@ -2290,14 +2305,13 @@ Art. 57e
 Art. 57f
 Art. 57g
 Art. 57g, Abs. 1
-Art. 57g, Abs. 1, a)
+Art. 57g, Abs. 1
 
 34
 
 Änderungstyp
 geändert
 geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -2322,6 +2336,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -2337,10 +2352,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-aufgehoben
+geändert
 
 nGS-Fundstelle
-26–149
 26–149
 42-141
 32-110
@@ -2367,6 +2381,7 @@ nGS-Fundstelle
 26-149
 26-149
 42-101
+2017-043
 26-149
 45-22
 2015-090
@@ -2382,10 +2397,9 @@ nGS-Fundstelle
 26–149
 42-101
 2015-090
-2015-090
+2017-043
 
 Erlassdatum
-19.11.1991
 19.11.1991
 30.10.2007
 18.11.1997
@@ -2412,6 +2426,7 @@ Erlassdatum
 19.11.1991
 19.11.1991
 30.10.2007
+16.05.2017
 19.11.1991
 15.12.2009
 16.02.2015
@@ -2427,10 +2442,9 @@ Erlassdatum
 19.11.1991
 30.10.2007
 16.02.2015
-16.02.2015
+16.05.2017
 
 Vollzugsbeginn
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2457,6 +2471,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.07.2017
 keine Angabe
 keine Angabe
 01.12.2015
@@ -2472,10 +2487,11 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.12.2015
-01.12.2015
+01.07.2017
 
 871.11
 Bestimmung
+Art. 57g, Abs. 1, a)
 Art. 57g, Abs. 1, b)
 Art. 57g, Abs. 1, c)
 Art. 57g, Abs. 1, d)
@@ -2518,7 +2534,6 @@ Art. 83, Abs. 2
 Art. 83, Abs. 3
 Art. 84, Abs. 1
 Art. 85
-Art. 86
 
 Änderungstyp
 aufgehoben
@@ -2527,6 +2542,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -2561,11 +2577,11 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2015-090
 2015-090
 2015-090
 2015-090
@@ -2608,9 +2624,9 @@ nGS-Fundstelle
 26–149
 26–149
 26–149
-26–149
 
 Erlassdatum
+16.02.2015
 16.02.2015
 16.02.2015
 16.02.2015
@@ -2653,7 +2669,6 @@ Erlassdatum
 19.11.1991
 19.11.1991
 19.11.1991
-19.11.1991
 
 Vollzugsbeginn
 01.12.2015
@@ -2663,6 +2678,7 @@ Vollzugsbeginn
 01.12.2015
 01.12.2015
 01.12.2015
+01.12.2015
 keine Angabe
 keine Angabe
 01.06.2016
@@ -2694,7 +2710,6 @@ keine Angabe
 01.06.2016
 keine Angabe
 01.06.2016
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2704,6 +2719,7 @@ keine Angabe
 
 871.11
 Bestimmung
+Art. 86
 Art. 87
 Art. 88
 Art. 91, Abs. 3
@@ -2746,18 +2762,18 @@ Art. 126a
 Gliederungstitel 3bis.
 Gliederungstitel 3bis.
 Art. 126b
-Art. 126b, Abs. 2
 
 36
 
 Änderungstyp
 geändert
 geändert
-aufgehoben
-eingefügt
-aufgehoben
 geändert
 aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -2791,11 +2807,11 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+26–149
 26–149
 26–149
 26–149
@@ -2838,9 +2854,9 @@ nGS-Fundstelle
 31-131
 2016-021
 35-65
-2016-021
 
 Erlassdatum
+19.11.1991
 19.11.1991
 19.11.1991
 19.11.1991
@@ -2883,7 +2899,6 @@ Erlassdatum
 27.08.1996
 10.11.2015
 07.11.2000
-10.11.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -2903,55 +2918,60 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.06.2016
 keine Angabe
 01.06.2016
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.06.2016
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 01.06.2016
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.06.2016
+keine Angabe
 
 871.11
 Bestimmung
+Art. 126b, Abs. 2
 Art. 128
 Anhang 1
 Anhang 2
 
 Änderungstyp
+geändert
 aufgehoben
 aufgehoben
 Inhalt geändert
 
 nGS-Fundstelle
+2016-021
 26-149
 2015-090
 26–147
 
 Erlassdatum
+10.11.2015
 19.11.1991
 16.02.2015
 08.11.1990
 
 Vollzugsbeginn
+01.06.2016
 keine Angabe
 01.12.2015
 keine Angabe
@@ -3715,7 +3735,9 @@ Art. 4
 10.11.2015
 10.11.2015
 10.11.2015
+10.11.2015
 
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -3735,6 +3757,7 @@ Art. 59, Abs. 1
 Art. 59, Abs. 2
 Art. 61, Abs. 1
 Art. 63, Abs. 1
+Art. 81, Abs. 1
 
 40
 
@@ -3781,6 +3804,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 42-141
@@ -3815,6 +3839,7 @@ nGS-Fundstelle
 2015-090
 2015-090
 2015-090
+2016-021
 2016-021
 2016-021
 2016-021
@@ -3834,7 +3859,8 @@ Erlassdatum
 10.11.2015
 10.11.2015
 10.11.2015
-10.11.2015
+16.05.2017
+16.05.2017
 
 Vollzugsbeginn
 01.06.2016
@@ -3843,18 +3869,21 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
-01.06.2016
+01.07.2017
+01.07.2017
 
 Bestimmung
-Art. 81, Abs. 1
 Art. 82, Abs. 2
 Art. 104bis, Abs. 1
 Art. 110, Abs. 1
 Art. 118, Abs. 2
 Gliederungstitel 3bis.
 Art. 126b, Abs. 2
+Art. 56b, Abs. 1
+Art. 57g, Abs. 1
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -3870,7 +3899,8 @@ nGS-Fundstelle
 2016-021
 2016-021
 2016-021
-2016-021
+2017-043
+2017-043
 
 41
 
