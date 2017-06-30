@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822d"
 title: "Tarifreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2016-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/822d/versions/2631/show_as_json"
+version: "2017-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/822d/versions/3078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11690"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarifreglement<br>für die Luzerner Psychiatrie
 
-vom 18.01.2008 (Stand 01.01.2016)
+vom 18.01.2008 (Stand 01.07.2017)
 
 Der Spitalrat der Luzerner Psychiatrie,
 
@@ -178,7 +178,7 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 <sup>1</sup> Für grundversicherte Patientinnen und Patienten gelten die Tarife, die in den Tarifverträgen zwischen der Luzerner Psychiatrie und den Versicherern vereinbart wurden, sofern diese die Kosten übernehmen müssen. \*
 
-<sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der Regierungsrat die Tarife fest.
+<sup>2</sup> Kommt kein Tarifvertrag zustande, setzt der zuständige Regierungsrat die Tarife fest. \*
 
 <sup>3</sup> Muss ein haftpflichtiger Dritter oder dessen Versicherung die Kosten ganz oder teilweise übernehmen, gelten die §§ 14 und 15.
 
@@ -261,13 +261,13 @@ Die anderen Patientinnen und Patienten gelten als ambulante Patientinnen und Pat
 
 ###### § 26 \* Leistungen des Drop-in
 
-<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 88.–. Darin eingeschlossen sind die Medikamente. \*
+<sup>1</sup> Für die heroingestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 80.–. Zusätzlich werden die verwendeten Substitutionsmedikamente verrechnet. \*
 
-<sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 26.–. Darin eingeschlossen sind die Medikamente.
+<sup>2</sup> Für die methadongestützte Behandlung im Drop-in gilt eine Tagespauschale von Fr. 28.–. Zusätzlich werden die verwendeten Substitutionsmedikamente verrechnet. \*
 
 ###### § 27 \* Leistungen der Tageskliniken
 
-<sup>1</sup> Für Leistungen der Tageskliniken gilt eine Tagespauschale von Fr. 385.–.
+<sup>1</sup> Für Leistungen der Tageskliniken im Kanton Luzern gilt eine Tagespauschale von Fr. 385.–. \*
 
 ###### § 27a \* Leistungen der gemeindeintegrierten Akutpsychiatrie
 
@@ -291,12 +291,16 @@ G 2008 64
 | § 14 Abs. 1, a. | 21.11.2013 | 01.01.2014 | geändert | G 2014 595 |
 | § 14 Abs. 3 | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
 | § 17 Abs. 1 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
+| § 17 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 | § 20 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
 | § 24 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 |
 | § 24 Abs. 1, a. | 17.12.2015 | 01.01.2016 | geändert | G 2015 376 |
 | § 26 | 15.12.2011 | 01.01.2012 | geändert | G 2011 408 \| G 2012 12 |
 | § 26 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 26 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
+| § 26 Abs. 2 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 | § 27 | 13.12.2012 | 01.01.2013 | geändert | G 2012 404 |
+| § 27 Abs. 1 | 18.05.2017 | 01.07.2017 | geändert | G 2017-066 |
 | § 27a | 13.12.2012 | 01.01.2013 | eingefügt | G 2012 404 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -316,6 +320,10 @@ G 2008 64
 | 13.12.2012 | 01.01.2013 | § 27a | eingefügt | G 2012 404 |
 | 21.11.2013 | 01.01.2014 | § 14 Abs. 1, a. | geändert | G 2014 595 |
 | 17.12.2015 | 01.01.2016 | § 24 Abs. 1, a. | geändert | G 2015 376 |
+| 18.05.2017 | 01.07.2017 | § 17 Abs. 2 | geändert | G 2017-066 |
+| 18.05.2017 | 01.07.2017 | § 26 Abs. 1 | geändert | G 2017-066 |
+| 18.05.2017 | 01.07.2017 | § 26 Abs. 2 | geändert | G 2017-066 |
+| 18.05.2017 | 01.07.2017 | § 27 Abs. 1 | geändert | G 2017-066 |
 
 [^1]: SRL Nr. 800a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SR 832.10
