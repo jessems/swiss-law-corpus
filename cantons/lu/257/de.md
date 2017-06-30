@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "257"
 title: "Verordnung über die Prüfung der Notare"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/55715/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/55717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10495"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 257
 Verordnung
 über die Prüfung der Notare
-vom 24. November 1973 (Stand 1. Juni 2013)
+vom 24. November 1973 (Stand 1. Juli 2017)
 
 Das Obergericht des Kantons Luzern,
 in Vollziehung von § 6 Abs. 4 des Gesetzes über die öffentlichen Beurkundungen vom
@@ -46,10 +46,9 @@ Gesuche um Zulassung zur Prüfung sind dem Kantonsgericht je bis 1. Februar und
 Dem Gesuch sind beizulegen:
 a.
 der Ausweis, dass der Bewerber ein kantonales Anwaltspatent oder das luzernische Fähigkeitszeugnis als Gemeindeschreiber besitzt,
-b.
-der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+b. * der Nachweis über die Bezahlung der Prüfungsgebühr.
 4
-Das Kantonsgericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten der Prüfungskommission.
+Der Präsident der Prüfungskommission entscheidet über das Gesuch. *
 
 1
 2
@@ -206,6 +205,8 @@ Element
 Erlass
 § 2 Abs. 1
 § 2 Abs. 2
+§ 2 Abs. 3, b.
+§ 2 Abs. 4
 § 3 Abs. 1, a.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 4.
@@ -222,6 +223,8 @@ Beschlussdatum
 24.11.1973
 03.11.1997
 03.11.1997
+12.06.2017
+12.06.2017
 03.11.1997
 03.11.1997
 03.11.1997
@@ -238,6 +241,8 @@ Inkrafttreten
 01.01.1974
 01.01.1998
 01.01.1998
+01.07.2017
+01.07.2017
 01.01.1998
 01.01.1998
 01.01.1998
@@ -259,6 +264,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -270,6 +277,8 @@ Fundstelle G
 V XVIII 778
 G 1997 376
 G 1997 376
+G 2017-068
+G 2017-068
 G 1997 376
 G 1997 376
 G 1997 376
@@ -302,6 +311,8 @@ Beschlussdatum
 03.11.1997
 18.05.2005
 31.03.2008
+12.06.2017
+12.06.2017
 
 Inkrafttreten
 01.01.1974
@@ -318,6 +329,8 @@ Inkrafttreten
 01.01.1998
 01.07.2005
 01.01.2009
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -334,6 +347,8 @@ Erlass
 § 4a
 § 6 Abs. 2
 §7
+§ 2 Abs. 3, b.
+§ 2 Abs. 4
 
 Änderung
 Erstfassung
@@ -348,6 +363,8 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -366,3 +383,5 @@ G 1997 376
 G 1997 376
 G 2005 120
 G 2008 141
+G 2017-068
+G 2017-068
