@@ -4,8 +4,8 @@ sr: "0.232.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/942_941_941"
 title: "Règlement d'exécution du 19 juin 1970 du Traité de coopération en matière de brevets"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20160701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20160701-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 14 septembre 1977
 Entré en vigueur pour la Suisse le 24 janvier 1978
 Texte en vigueur à partir du 1er juillet 20102
 
-(Etat le 1er juillet 2016)
+(Etat le 1er juillet 2017)
 
 Partie A
 
@@ -70,12 +70,12 @@ Art. 1er ch. 2 de l’AF du 29 nov. 1976 (RO 1977 1709)
 2
 Modifié par l’Assemblée de l’Union internationale de coopération en matière de brevets
 (Assemblée du PCT) le 14 avril 1978, le 3 oct. 1978, le 1er mai 1979, le 16 juin 1980, le
-26 sept. 1980, le 3 juil. 1981, le 10 sept. 1982, le 4 oct. 1983, le 3 fév. 1984,
-le 28 sep. 1984, le 1er oct. 1985, le 12 juil. 1991, le 2 oct. 1991, le 29 sept. 1992,
-le 29 sept. 1993, le 3 oct. 1995, le 1er oct. 1997, le 15 sept. 1998, le 29 sept. 1999,
-le 17 mars 2000, le 3 oct. 2000, le 3 oct. 2001, le 1er oct. 2002, le 1er oct. 2003,
-le 5 oct. 2004, le 5 oct. 2005, le 3 oct. 2006, le 12 nov. 2007, le 15 mai 2008,
-le 29 sept. 2008 et le 1er oct. 2009 (RO 2011 4129).
+26 sept. 1980, le 3 juil. 1981, le 10 sept. 1982, le 4 oct. 1983, le 3 fév. 1984, le
+28 sep. 1984, le 1er oct. 1985, le 12 juil. 1991, le 2 oct. 1991, le 29 sept. 1992, le
+29 sept. 1993, le 3 oct. 1995, le 1er oct. 1997, le 15 sept. 1998, le 29 sept. 1999, le
+17 mars 2000, le 3 oct. 2000, le 3 oct. 2001, le 1er oct. 2002, le 1er oct. 2003, le
+5 oct. 2004, le 5 oct. 2005, le 3 oct. 2006, le 12 nov. 2007, le 15 mai 2008, le
+29 sept. 2008 et le 1er oct. 2009 (RO 2011 4129).
 
 1
 
@@ -140,11 +140,11 @@ i) le nombre total des feuilles de la demande internationale et le nombre
 des feuilles de chaque élément de cette demande: requête, description
 (en indiquant séparément le nombre de feuilles de toute partie de la
 description réservée au listage des séquences), revendications, dessins,
-abrégé,
+abrégé;
 ii) le cas échéant, qu’à la demande internationale telle que déposée sont
 joints un pouvoir (c’est-à-dire un document désignant un mandataire ou
 un représentant commun), une copie d’un pouvoir général, un document de priorité, un listage des séquences sous forme électronique, un
-document relatif au paiement des taxes ou tout autre document (à préciser dans le bordereau),
+document relatif au paiement des taxes ou tout autre document (à préciser dans le bordereau);
 
 Traité de coopération en matière de brevets. R d’ex.
 
@@ -173,19 +173,19 @@ Contenu obligatoire et contenu facultatif; signature
 a)
 
 La requête doit comporter:
-i) une pétition,
-ii) le titre de l’invention,
-iii) des indications concernant le déposant et, le cas échéant, le mandataire,
+i) une pétition;
+ii) le titre de l’invention;
+iii) des indications concernant le déposant et, le cas échéant, le mandataire;
 iv) des indications relatives à l’inventeur, lorsque la législation nationale
 d’un Etat désigné au moins exige la communication du nom de l’inventeur lors du dépôt d’une demande nationale.
 
 b)
 
 La requête doit comporter, le cas échéant:
-i) une revendication de priorité,
+i) une revendication de priorité;
 ii) les indications relatives à une recherche antérieure prévues aux
-règles 4.12.i) et 12bis.1.c) et f),
-iii) la mention d’une demande principale ou d’un brevet principal,
+règles 4.12.i) et 12bis.1.c) et f);
+iii) la mention d’une demande principale ou d’un brevet principal;
 iv) l’indication de l’administration compétente chargée de la recherche
 internationale choisie par le déposant.
 
@@ -194,14 +194,14 @@ c)
 La requête peut comporter:
 i) des indications relatives à l’inventeur lorsque la législation nationale
 d’aucun Etat désigné n’exige la communication du nom de l’inventeur
-lors du dépôt d’une demande nationale,
+lors du dépôt d’une demande nationale;
 ii) une requête adressée à l’office récepteur afin qu’il établisse le document de priorité et le transmette au Bureau international lorsque la
 demande dont la priorité est revendiquée a été déposée auprès de
 l’office national ou de l’administration intergouvernementale qui est
-l’office récepteur,
-iii) les déclarations prévues à la règle 4.17,
-iv) une déclaration prévue à la règle 4.18,
-v) une requête en restauration du droit de priorité,
+l’office récepteur;
+iii) les déclarations prévues à la règle 4.17;
+iv) une déclaration prévue à la règle 4.18;
+v) une requête en restauration du droit de priorité;
 vi) une déclaration prévue à la règle 4.12.ii).
 
 d)
@@ -264,7 +264,7 @@ Déposant
 a)
 
 La requête doit indiquer
-i) le nom,
+i) le nom;
 ii) l’adresse, et
 iii) la nationalité et le domicile du déposant ou, s’il y a plusieurs déposants,
 de chacun d’eux.
@@ -339,13 +339,13 @@ Désignation d’Etats, titres de protection, brevets nationaux et régionaux
 
 a)
 
-Le dépôt d’une requête
+Le dépôt d’une requête:
 i) vaut désignation de tous les Etats contractants qui sont liés par le traité
-à la date du dépôt international,
+à la date du dépôt international;
 ii) vaut indication du fait que la demande internationale doit être traitée, à
 l’égard de chaque Etat désigné auquel l’art. 43 ou 44 s’applique,
 comme une demande tendant à la délivrance de tout titre de protection
-disponible au moyen de la désignation de cet Etat,
+disponible au moyen de la désignation de cet Etat;
 iii) vaut indication du fait que la demande internationale doit être traitée, à
 l’égard de chaque Etat désigné auquel l’art. 45.1) s’applique, comme
 une demande tendant à la délivrance d’un brevet régional et, sauf si
@@ -382,14 +382,14 @@ dans ou pour tout pays partie à la Convention de Paris pour la protection de
 la propriété industrielle, soit dans ou pour tout membre de l’Organisation
 mondiale du commerce qui n’est pas partie à ladite convention. Toute
 revendication de priorité doit figurer dans la requête; elle consiste à revendiquer la priorité d’une demande antérieure et elle doit indiquer:
-i) la date à laquelle la demande antérieure a été déposée,
-ii) le numéro de la demande antérieure,
+i) la date à laquelle la demande antérieure a été déposée;
+ii) le numéro de la demande antérieure;
 iii) lorsque la demande antérieure est une demande nationale, le pays partie
 à la Convention de Paris pour la protection de la propriété industrielle,
 ou le membre de l’Organisation mondiale du commerce qui n’est pas
-partie à ladite convention, où elle a été déposée,
+partie à ladite convention, où elle a été déposée;
 iv) lorsque la demande antérieure est une demande régionale, l’administration chargée de la délivrance de brevets régionaux en vertu du traité
-régional sur les brevets applicable,
+régional sur les brevets applicable;
 v) lorsque la demande antérieure est une demande internationale, l’office
 récepteur auprès duquel elle a été déposée.
 
@@ -399,7 +399,7 @@ En plus de toute indication requise en vertu de l’al. a)iv) ou v),
 i) lorsque la demande antérieure est une demande régionale ou une
 demande internationale, la revendication de priorité peut indiquer un ou
 plusieurs pays parties à la Convention de Paris pour la protection de la
-propriété industrielle pour lesquels cette demande a été déposée,
+propriété industrielle pour lesquels cette demande a été déposée;
 ii) lorsque la demande antérieure est une demande régionale et que l’un au
 moins des pays parties au traité régional sur les brevets applicable n’est
 ni partie à la Convention de Paris pour la protection de la propriété
@@ -413,20 +413,13 @@ l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
 Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
-
 c)
+
+0.232.141.11
 
 Aux fins des al. a) et b), l’art. 2.vi) n’est pas applicable.
 
-d)
-
-Si, au 29 septembre 1999, les al. a) et b) tels que modifiés avec effet au
-1er janvier 2000 ne sont pas compatibles avec la législation nationale appliquée par un office désigné, ils continuent, tels qu’ils sont en vigueur
-jusqu’au 31 décembre 1999, de s’appliquer après cette date pour ce qui concerne l’office désigné en question tant que, tels que modifiés, ils restent incompatibles avec ladite législation, à condition que l’office en question en
-informe le Bureau international le 31 octobre 1999 au plus tard. Le Bureau
-international publie à bref délai dans la gazette les informations reçues.
-
+d)4 …
 4.11
 
 Mention d’une demande de «continuation» ou de «continuation-in-part» ou
@@ -434,19 +427,15 @@ d’une demande principale ou d’un brevet principal
 
 a)
 
-Si
-i)
-
-ii)
-
-le déposant a l’intention d’indiquer, conformément à la règle 49bis.1.a)
+Si:
+i) le déposant a l’intention d’indiquer, conformément à la règle 49bis.1.a)
 ou b), qu’il souhaite que la demande internationale soit traitée, dans
-tout Etat désigné, comme une demande de brevet d’addition, de certificat d’addition, de certificat d’auteur d’invention additionnel ou de certificat d’utilité additionnel; ou
-le déposant a l’intention d’indiquer, conformément à la règle 49bis.1.d),
+tout Etat désigné, comme une demande de brevet d’addition, de certificat d’addition, de certificat d’auteur d’invention additionnel ou de certificat d’utilité additionnel, ou
+ii) le déposant a l’intention d’indiquer, conformément à la règle 49bis.1.d),
 qu’il souhaite que la demande internationale soit traitée, dans tout Etat
 désigné, comme une demande de «continuation» ou de «continuationin-part» d’une demande antérieure,
-
 la requête doit l’indiquer et indiquer la demande principale, le brevet principal ou le titre principal correspondant.
+
 b)
 4.12
 
@@ -472,20 +461,27 @@ laquelle la demande internationale est identique, ou pratiquement identique,
 à cette demande antérieure, mais est déposée dans une langue différente.
 
 4.13 et 4.14
+4.14bis
 
 [Supprimées]
+
+Choix de l’administration chargée de la recherche internationale
+
+Si plusieurs administrations chargées de la recherche internationale sont compétentes pour procéder à la recherche pour la demande internationale, le déposant doit
+indiquer dans la requête l’administration chargée de la recherche internationale qu’il
+choisit.
+
+4
+
+Abrogée par la mod. adoptée par l’Assemblée du PCT le 11 oct. 2016, avec effet au
+1er juil. 2017 (RO 2017 3527).
 
 7
 
 0.232.141.11
+4.155
 
 Propriété industrielle
-
-4.14bis Choix de l’administration chargée de la recherche internationale
-Si plusieurs administrations chargées de la recherche internationale sont compétentes pour procéder à la recherche pour la demande internationale, le déposant doit
-indiquer dans la requête l’administration chargée de la recherche internationale qu’il
-choisit.
-4.154
 
 Signature
 
@@ -537,7 +533,13 @@ Déclaration d’incorporation par renvoi
 Lorsque la demande internationale, à la date à laquelle un ou plusieurs des éléments
 mentionnés à l’art. 11.1)iii) ont été initialement reçus par l’office récepteur, revendique la priorité d’une demande antérieure, la requête peut comporter une déclaration selon laquelle, lorsqu’un élément de la demande internationale visé à
 l’art. 11.1)iii)d) ou e) ou une partie de la description, des revendications ou des
-4
+dessins visée à la règle 20.5.a) n’est pas contenu dans la demande internationale
+mais figure intégralement dans la demande antérieure, cet élément ou cette partie
+est, sous réserve d’une confirmation selon la règle 20.6, incorporé par renvoi dans la
+demande internationale aux fins de la règle 20.6. Dans le cas où elle ne figure pas
+dans la requête à cette date, une telle déclaration peut y être ajoutée si, et seulement
+
+5
 
 8
 
@@ -548,11 +550,6 @@ Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
-dessins visée à la règle 20.5.a) n’est pas contenu dans la demande internationale
-mais figure intégralement dans la demande antérieure, cet élément ou cette partie
-est, sous réserve d’une confirmation selon la règle 20.6, incorporé par renvoi dans la
-demande internationale aux fins de la règle 20.6. Dans le cas où elle ne figure pas
-dans la requête à cette date, une telle déclaration peut y être ajoutée si, et seulement
 si, elle était par ailleurs contenue dans la demande internationale à cette date, ou
 présentée avec celle-ci.
 4.19
@@ -595,6 +592,10 @@ réaliser l’invention, mais se contente de la description d’une manière
 quelconque de la réaliser (que cette manière soit ou non la meilleure
 que le déposant ait pu envisager), le fait de ne pas décrire la meilleure
 manière envisagée n’a pas d’effet dans cet Etat;
+vi) indiquer, d’une façon explicite, dans le cas où cela ne résulte pas à
+l’évidence de la description ou de la nature de l’invention, la manière
+dont l’objet de l’invention est susceptible d’exploitation dans l’industrie
+et la manière dont il peut être produit et utilisé, ou, s’il peut être seulement utilisé, la manière dont il peut être utilisé; le terme «industrie»
 
 9
 
@@ -602,10 +603,6 @@ manière envisagée n’a pas d’effet dans cet Etat;
 
 Propriété industrielle
 
-vi) indiquer, d’une façon explicite, dans le cas où cela ne résulte pas à
-l’évidence de la description ou de la nature de l’invention, la manière
-dont l’objet de l’invention est susceptible d’exploitation dans l’industrie
-et la manière dont il peut être produit et utilisé, ou, s’il peut être seulement utilisé, la manière dont il peut être utilisé; le terme «industrie»
 doit être entendu dans son sens le plus large, comme dans la Convention de Paris pour la protection de la propriété industrielle.
 b)
 
@@ -618,7 +615,6 @@ Sous réserve de l’al. b), chaque élément énuméré à l’al. a) doit de p
 être précédé d’un titre approprié, conformément aux recommandations figurant dans les instructions administratives.
 
 5.2
-a)
 
 Lorsque la demande internationale contient la divulgation d’une ou plusieurs
 séquences de nucléotides ou d’acides aminés, la description doit comporter
@@ -656,6 +652,8 @@ fixé dans les instructions administratives.
 
 Divulgation de séquences de nucléotides ou d’acides aminés
 
+a)
+
 Références à d’autres parties de la demande internationale
 
 a)
@@ -670,13 +668,13 @@ b)
 
 Lorsque la demande internationale contient des dessins, les caractéristiques
 techniques mentionnées dans les revendications doivent de préférence être
+suivies de signes de référence relatifs à ces caractéristiques. Lorsqu’ils sont
+utilisés, les signes de référence doivent, de préférence, être placés entre parenthèses. Si l’inclusion de signes de référence ne facilite pas particulièrement une compréhension plus rapide d’une revendication, elle ne doit pas
 
 Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
-suivies de signes de référence relatifs à ces caractéristiques. Lorsqu’ils sont
-utilisés, les signes de référence doivent, de préférence, être placés entre parenthèses. Si l’inclusion de signes de référence ne facilite pas particulièrement une compréhension plus rapide d’une revendication, elle ne doit pas
 être faite. Des signes de référence peuvent être retirés par un office désigné,
 aux fins de publication par cet office.
 6.3
@@ -726,17 +724,17 @@ b)
 
 Toute revendication dépendante doit être conçue de manière à inclure toutes
 les limitations contenues dans la revendication à laquelle elle se réfère ou, si
+elle est une revendication dépendante multiple, à inclure toutes les limitations figurant dans celle des revendications avec laquelle elle est prise en
+considération.
+
 11
 
 0.232.141.11
-
-Propriété industrielle
-
-elle est une revendication dépendante multiple, à inclure toutes les limitations figurant dans celle des revendications avec laquelle elle est prise en
-considération.
 c)
 
 6.5
+
+Propriété industrielle
 
 Toutes les revendications dépendantes se référant à une revendication antérieure unique et toutes les revendications dépendantes se référant à plusieurs
 revendications antérieures doivent être groupées autant que possible et de la
@@ -786,23 +784,22 @@ b)
 
 L’abrégé doit être aussi concis que l’exposé le permet (de préférence de cinquante à cent cinquante mots lorsqu’il est établi ou traduit en anglais).
 
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 c)
 
 L’abrégé ne doit pas contenir de déclarations relatives aux mérites ou à la
 valeur allégués de l’invention dont la protection est demandée ni à ses applications supputées.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 d)
+
+8.2
+
+0.232.141.11
 
 Chacune des principales caractéristiques techniques mentionnées dans
 l’abrégé et illustrées par un dessin figurant dans la demande internationale
 doit être suivie d’un signe de référence figurant entre parenthèses.
-
-8.2
-
 Figure
 
 a)
@@ -849,20 +846,20 @@ quant aux mérites ou à la validité de demandes ou de brevets d’un tiers (de
 simples comparaisons avec l’état de la technique ne sont pas considérées
 comme dénigrantes en soi);
 iv) de déclarations ou d’autres éléments manifestement non pertinents ou superflus en l’espèce.
-
-13
-
-0.232.141.11
 9.2
-
-Propriété industrielle
 
 Observation quant aux irrégularités
 
 L’office récepteur, l’administration chargée de la recherche internationale, l’administration indiquée pour la recherche supplémentaire et le Bureau international
-peuvent faire observer que la demande internationale ne répond pas aux prescriptions de la règle 9.1 et proposer au déposant de la corriger volontairement en conséquence, auquel cas l’office récepteur, l’administration compétente chargée de la
+peuvent faire observer que la demande internationale ne répond pas aux prescriptions de la règle 9.1 et proposer au déposant de la corriger volontairement en consé13
+
+0.232.141.11
+
+Propriété industrielle
+
+quence, auquel cas l’office récepteur, l’administration compétente chargée de la
 recherche internationale, l’administration compétente indiquée pour la recherche
-supplémentaire et le Bureau international, selon le cas, sont informés de la proposition.5
+supplémentaire et le Bureau international, selon le cas, sont informés de la proposition.6
 9.3
 
 Référence à l’art. 21.6)
@@ -913,32 +910,33 @@ par une virgule.
 Constance
 
 La terminologie et les signes de la demande internationale doivent être constants.
+Règle 11
+11.1
 
-5
+Nombre d’exemplaires
+
+a)
+
+6
 
 14
+
+Conditions matérielles de la demande internationale
+
+Sous réserve de l’al. b), la demande internationale et chacun des documents
+mentionnés dans le bordereau (règle 3.3.a)ii)) doivent être déposés en un
+seul exemplaire.
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
 vigueur depuis le 1er juil. 2016 (RO 2016 3491).
 
 Traité de coopération en matière de brevets. R d’ex.
 
-Règle 11
-11.1
+b)
+
+11.2
 
 0.232.141.11
-
-Conditions matérielles de la demande internationale
-
-Nombre d’exemplaires
-
-a)
-
-Sous réserve de l’al. b), la demande internationale et chacun des documents
-mentionnés dans le bordereau (règle 3.3.a)ii)) doivent être déposés en un
-seul exemplaire.
-
-b)
 
 Tout office récepteur peut exiger que la demande internationale et chacun
 des documents mentionnés dans le bordereau (règle 3.3.a)ii)), à l’exclusion
@@ -946,9 +944,6 @@ du reçu pour les taxes payées ou du chèque destiné au paiement des taxes,
 soient déposés en deux ou trois exemplaires. Dans ce cas, l’office récepteur
 a la responsabilité de vérifier que chaque copie est identique à l’exemplaire
 original.
-
-11.2
-
 Possibilité de reproduction
 
 a)
@@ -1003,21 +998,19 @@ récepteur peut accepter des demandes internationales présentées sur des feuil
 autre format, à condition que l’exemplaire original, tel qu’il est transmis au Bureau
 international, ainsi que, si l’administration compétente chargée de la recherche
 internationale le désire, la copie de recherche, soient de format A4.
-
-15
-
-0.232.141.11
 11.6
-
-Marges
-
 a)
 
+Marges
 Les marges minimales des feuilles contenant la description, les revendications et l’abrégé doivent être les suivantes:
 – marge du haut: 2 cm
 – marge de gauche: 2,5 cm
 – marge de droite: 2 cm
-– marge du bas:
+15
+
+0.232.141.11
+–
+
 2 cm
 
 b)
@@ -1072,30 +1065,34 @@ Les numéros doivent être placés en milieu de ligne, en haut ou en bas de la
 feuille, mais pas dans la marge.
 
 11.8
+
+Numérotation des lignes
+
+a)
+
+Il est vivement recommandé de numéroter chaque feuille de la description et
+chaque feuille de revendications de cinq en cinq lignes.
+
+b)
+
+Les numéros devraient apparaître dans la moitié de droite de la marge de
+gauche.
+
+11.9
 a)
 
 16
 
+marge du bas:
+
 Propriété industrielle
 
-Numérotation des lignes
-Il est vivement recommandé de numéroter chaque feuille de la description et
-chaque feuille de revendications de cinq en cinq lignes.
+Modes d’écriture des textes
+La requête, la description, les revendications et l’abrégé doivent être dactylographiés ou imprimés.
 
 Traité de coopération en matière de brevets. R d’ex.
 
-b)
-11.9
-
 0.232.141.11
-
-Les numéros devraient apparaître dans la moitié de droite de la marge de
-gauche.
-Modes d’écriture des textes
-
-a)
-
-La requête, la description, les revendications et l’abrégé doivent être dactylographiés ou imprimés.
 
 b)
 
@@ -1156,20 +1153,18 @@ b)
 
 Chaque mot utilisé doit être placé de manière que, s’il est traduit, sa traduction puisse être collée sur lui sans cacher une seule ligne des dessins.
 
+11.12 Corrections, etc.
+Aucune feuille ne doit être gommée plus qu’il n’est raisonnable ni contenir de corrections, de surcharges ni d’interlinéations. Des dérogations à cette règle peuvent
+être autorisées si l’authenticité du contenu n’est pas en cause et si elles ne nuisent
+pas aux conditions nécessaires à une bonne reproduction.
+
 17
 
 0.232.141.11
 
 Propriété industrielle
 
-11.12 Corrections, etc.
-Aucune feuille ne doit être gommée plus qu’il n’est raisonnable ni contenir de corrections, de surcharges ni d’interlinéations. Des dérogations à cette règle peuvent
-être autorisées si l’authenticité du contenu n’est pas en cause et si elles ne nuisent
-pas aux conditions nécessaires à une bonne reproduction.
 11.13 Conditions spéciales pour les dessins
-
-18
-
 a)
 
 Les dessins doivent être exécutés en lignes et traits durables, noirs, suffisamment denses et foncés, uniformément épais et bien délimités, sans couleurs ni lavis.
@@ -1234,18 +1229,20 @@ l)
 Des signes de référence non mentionnés dans la description ne doivent pas
 apparaître dans les dessins, et vice versa.
 
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 m) Les signes de référence des mêmes éléments doivent être identiques dans
 toute la demande internationale.
 n)
+
+18
 
 Si les dessins contiennent un grand nombre de signes de référence, il est
 vivement recommandé de joindre à la demande internationale une feuille
 distincte qui énumère tous les signes de référence et tous les éléments qui les
 portent.
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
 
 11.14 Documents ultérieurs
 Les règles 10 et 11.1 à 11.13 s’appliquent également à tous documents – par
@@ -1291,20 +1288,20 @@ traduction.
 Toute indication relative à du matériel biologique déposé donnée en vertu de la
 règle 13bis.4 doit être rédigée dans la langue dans laquelle la demande internationale
 est déposée; toutefois, lorsqu’une traduction de la demande internationale est requise
-19
-
-0.232.141.11
-
-Propriété industrielle
-
 en vertu de la règle 12.3.a) ou 12.4.a), toute indication de ce type doit être donnée à
 la fois dans la langue dans laquelle la demande est déposée et dans la langue de cette
 traduction.
+
+19
+
+0.232.141.11
 12.2
+
+Propriété industrielle
 
 Langue des changements apportés à la demande internationale
 
-a)6 Toute modification de la demande internationale doit être rédigée dans la
+a)7 Toute modification de la demande internationale doit être rédigée dans la
 langue dans laquelle cette demande est déposée, sous réserve des règles 46.3
 et 55.3.
 b)
@@ -1333,7 +1330,7 @@ de la traduction.
 
 12.3
 
-6
+7
 
 20
 
@@ -1346,8 +1343,8 @@ pas acceptée par l’administration qui sera chargée de la recherche internati
 compter de la date de réception de la demande internationale par l’office
 récepteur, remet à cet office une traduction de la demande internationale
 dans une langue qui est à la fois
-i) une langue acceptée par cette administration,
-ii) une langue de publication et
+i) une langue acceptée par cette administration;
+ii) une langue de publication, et
 iii) une langue acceptée par l’office récepteur en vertu de la règle 12.1.a), à
 moins que la demande internationale ait été déposée dans une langue de
 publication.
@@ -1357,21 +1354,25 @@ b)
 L’al. a) ne s’applique pas à la requête ni à la partie de la description réservée
 au listage des séquences.
 
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
-vigueur depuis le 1er juil. 2011 (RO 2011 4311).
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 c)
 
 Lorsque, au moment où l’office récepteur envoie au déposant la notification
 prévue à la règle 20.2.c), le déposant n’a pas remis une traduction requise en
 vertu de l’al. a), l’office récepteur invite le déposant, de préférence en même
-temps qu’il adresse cette notification,
-i) à remettre la traduction requise dans le délai prescrit à l’al. a);
-ii) dans le cas où la traduction requise n’est pas remise dans le délai prescrit à l’al. a), à la remettre et à acquitter, le cas échéant, la taxe pour
+temps qu’il adresse cette notification:
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
+vigueur depuis le 1er juil. 2011 (RO 2011 4311).
+
+Traité de coopération en matière de brevets. R d’ex.
+
+i)
+ii)
+
+0.232.141.11
+
+à remettre la traduction requise dans le délai prescrit à l’al. a);
+dans le cas où la traduction requise n’est pas remise dans le délai prescrit à l’al. a), à la remettre et à acquitter, le cas échéant, la taxe pour
 remise tardive visée à l’al. e), dans un délai d’un mois à compter de la
 date de l’invitation ou de deux mois à compter de la date de la réception
 de la demande internationale par l’office récepteur, le délai qui expire le
@@ -1427,15 +1428,15 @@ Lorsque le déposant n’a pas, dans le délai visé à l’al. c), remis la tra
 requise et acquitté le cas échéant la taxe pour remise tardive, la demande
 internationale est considérée comme retirée et l’office récepteur le déclare.
 Toute traduction et tout paiement reçus par l’office récepteur avant que cet
+office ait fait la déclaration prévue à la phrase précédente et avant
+l’expiration d’un délai de 17 mois à compter de la date de priorité sont considérés comme reçus avant l’expiration de ce délai.
+
 21
 
 0.232.141.11
+e)
 
 Propriété industrielle
-
-office ait fait la déclaration prévue à la phrase précédente et avant
-l’expiration d’un délai de 17 mois à compter de la date de priorité sont considérés comme reçus avant l’expiration de ce délai.
-e)
 
 La remise d’une traduction après l’expiration du délai prescrit à l’al. a) peut
 être subordonnée par l’office récepteur au paiement, à son profit, d’une taxe
@@ -1443,12 +1444,15 @@ pour remise tardive égale à 25 % de la taxe internationale de dépôt visée a
 point 1 du barème de taxes, non compris toute taxe pour chaque feuille de la
 demande internationale à compter de la trente et unième.
 
-Règle 12bis
+Règle 12bis 8
 
-Copie des résultats d’une recherche antérieure et d’une demande
-antérieure; traduction
+Communication par le déposant de documents relatifs
+à une recherche antérieure
 
-12bis.1 Copie des résultats d’une recherche antérieure et d’une demande antérieure; traduction
+12bis.1 Remise par le déposant de documents relatifs à une recherche antérieure
+en cas de requête selon la règle 4.12
+
+8
 
 22
 
@@ -1456,7 +1460,7 @@ a)
 
 Lorsque le déposant a, conformément à la règle 4.12, demandé à l’administration chargée de la recherche internationale de prendre en considération
 les résultats d’une recherche effectuée antérieurement par cette même administration ou une autre administration chargée de la recherche internationale
-ou par un office national, il doit, sous réserve des al. c) à f), remettre à
+ou par un office national, il doit, sous réserve des al. b) à d), remettre à
 l’office récepteur, en même temps que la demande internationale, une copie
 des résultats de la recherche antérieure, quelle que soit la forme sous laquelle
 ils sont présentés par l’administration ou l’office concerné (par exemple,
@@ -1464,53 +1468,74 @@ sous la forme d’un rapport de recherche, d’une liste des éléments cités c
 
 b)
 
-L’administration chargée de la recherche internationale peut, sous réserve
-des al. c) à f), inviter le déposant à lui remettre, dans un délai raisonnable en
-l’espèce,
-i) une copie de la demande antérieure concernée;
-ii) lorsque la demande antérieure est rédigée dans une langue qui n’est pas
-acceptée par l’administration chargée de la recherche internationale,
-une traduction de la demande antérieure dans une langue acceptée par
-cette administration;
-iii) lorsque les résultats de la recherche antérieure sont rédigés dans une
-langue qui n’est pas acceptée par l’administration chargée de la recherche internationale, une traduction de ces résultats dans une langue
-acceptée par cette administration;
-iv) une copie de tout document cité dans les résultats de la recherche antérieure.
+Lorsque la recherche antérieure a été effectuée par l’office qui agit en qualité
+d’office récepteur, le déposant peut, au lieu de remettre la copie visée à
+l’al. a), demander à l’office récepteur que celui-ci l’établisse et la transmette
+à l’administration chargée de la recherche internationale. Cette demande doit
+être formulée dans la requête et peut être subordonnée par l’office récepteur
+au paiement d’une taxe à son profit.
 
 c)
 
-Si la recherche antérieure a été effectuée par l’office qui agit en qualité
-d’office récepteur, le déposant peut, au lieu de remettre les copies visées aux
-al. a) et b)i) et iv), demander à l’office récepteur que celui-ci les établisse et
-les transmette à l’administration chargée de la recherche internationale.
-Cette demande doit être formulée dans la requête et peut être subordonnée
-par l’office récepteur au paiement d’une taxe.
+Lorsque la recherche antérieure a été effectuée par la même administration
+chargée de la recherche internationale ou par l’office qui agit en qualité
+d’administration chargée de la recherche internationale, aucune copie visée à
+l’al. a) n’est requise en vertu dudit alinéa.
+
+d)
+
+Lorsqu’une copie visée à l’al. a) est à la disposition de l’office récepteur ou
+de l’administration chargée de la recherche internationale sous une forme et
+d’une manière qu’il ou elle accepte, par exemple auprès d’une bibliothèque
+numérique, et que le déposant l’indique dans la requête, aucune copie n’est
+requise en vertu dudit alinéa.
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande
+internationale dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure.
 
 Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
-d)
+12bis.2 Invitation par l’administration chargée de la recherche internationale à remettre des documents relatifs à une recherche antérieure en cas de requête
+selon la règle 4.12
+a)
 
-Si la recherche antérieure a été effectuée par la même administration chargée
-de la recherche internationale ou par l’office qui agit en qualité d’administration chargée de la recherche internationale, aucune copie ou traduction
-visées aux al. a) et b) ne sont requises en vertu desdits alinéas.
+L’administration chargée de la recherche internationale peut, sous réserve
+des al. b) et c), inviter le déposant à lui remettre, dans un délai raisonnable
+en l’espèce,
+i) une copie de la demande antérieure concernée;
+ii) lorsque la demande antérieure est rédigée dans une langue qui n’est
+pasacceptée par l’administration chargée de la recherche internationale,
+une traduction de la demande antérieure dans une langue acceptée par
+cette administration;
+iii) lorsque les résultats de la recherche antérieure sont rédigés dans une
+langue qui n’est pas acceptée par l’administration chargée de la
+recherche internationale, une traduction de ces résultats dans une langue
+acceptée par cette administration;
+iv) une copie de tout document cité dans les résultats de la recherche antérieure.
 
-e)
+b)
+
+Lorsque la recherche antérieure a été effectuée par la même administration
+chargée de la recherche internationale ou par l’office qui agit en qualité
+d’administration chargée de la recherche internationale, ou lorsqu’une copie
+ou une traduction visées à l’al. a) sont à la disposition de l’administration
+chargée de la recherche internationale sous une forme et d’une manière
+qu’elle accepte, par exemple auprès d’une bibliothèque numérique ou sous la
+forme du document de priorité, aucune copie ni aucune traduction visées à
+l’al. a) ne sont requises en vertu dudit alinéa.
+
+c)
 
 Lorsque la requête contient une déclaration visée à la règle 4.12.ii) selon
 laquelle la demande internationale est identique, ou pratiquement identique,
 à la demande pour laquelle la recherche antérieure a été effectuée, ou selon
 laquelle la demande internationale est identique, ou pratiquement identique,
 à cette demande antérieure, mais a été déposée dans une langue différente,
-aucune copie ou traduction visées aux al. b)i) et ii) ne sont requises en vertu
-desdits alinéas.
-
-f)
-
-Lorsqu’une copie ou une traduction visées aux al. a) et b) sont à la disposition de l’administration chargée de la recherche internationale sous une
-forme et d’une manière qu’elle accepte, par exemple auprès d’une bibliothèque numérique ou sous la forme du document de priorité, et que le déposant l’indique dans la requête, aucune copie ou traduction ne sont requises en
-vertu desdits alinéas.
+aucune copie ni aucune traduction visées aux points i) et ii) de l’al. a) ne
+sont requises en vertu desdits points.
 
 Règle 13
 13.1
@@ -1528,6 +1553,12 @@ Cas dans lesquels l’exigence d’unité de l’invention est réputée observ�
 
 Lorsqu’une pluralité d’inventions est revendiquée dans la même demande internationale, l’exigence d’unité de l’invention visée à la règle 13.1 n’est observée que s’il
 existe entre ces inventions une relation technique portant sur un ou plusieurs éléments techniques particuliers identiques ou correspondants. L’expression «éléments
+23
+
+0.232.141.11
+
+Propriété industrielle
+
 techniques particuliers» s’entend des éléments techniques qui déterminent une
 contribution de chacune des inventions revendiquées, considérée comme un tout, par
 rapport à l’état de la technique.
@@ -1546,13 +1577,6 @@ Revendications dépendantes
 
 Sous réserve de la règle 13.1, il est permis d’inclure dans la même demande internationale un nombre raisonnable de revendications dépendantes, concernant des
 formes spécifiques de l’invention objet d’une revendication indépendante, même
-
-23
-
-0.232.141.11
-
-Propriété industrielle
-
 lorsque les caractéristiques d’une ou de plusieurs revendications dépendantes peuvent être considérées comme constituant en elles-mêmes une invention.
 13.5
 
@@ -1565,12 +1589,10 @@ pour adapter sa demande internationale aux exigences desdites dispositions de la
 législation nationale, d’un délai de deux mois au moins à compter de l’expiration du
 délai applicable selon l’art. 22.
 Règle 13bis
-13bis.1
 
 Inventions relatives à du matériel biologique
 
-Définition
-
+13bis.1 Définition
 Aux fins de la présente règle, on entend par «référence à du matériel biologique
 déposé» les informations données dans une demande internationale au sujet du dépôt
 de matériel biologique auprès d’une institution de dépôt ou au sujet du matériel
@@ -1581,16 +1603,22 @@ de la législation nationale de chaque Etat désigné.
 13bis.3 Références: contenu; omission de la référence ou d’une indication
 a)
 
-La référence à du matériel biologique déposé indique
+24
+
+La référence à du matériel biologique déposé indique:
 i) le nom et l’adresse de l’institution de dépôt auprès de laquelle le dépôt
 a été effectué;
 ii) la date du dépôt du matériel biologique auprès de cette institution;
-iii) le numéro d’ordre attribué au dépôt par cette institution; et
+iii) le numéro d’ordre attribué au dépôt par cette institution, et
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 iv) toute information supplémentaire qui a fait l’objet d’une notification au
 Bureau international conformément à la règle 13bis.7.a)i), pour autant
 que le fait d’exiger cette information ait été publié dans la gazette conformément à la règle 13bis.7.c) au moins deux mois avant le dépôt de la
 demande internationale.
-
 b)
 
 Le fait d’omettre une référence à du matériel biologique déposé ou
@@ -1600,15 +1628,8 @@ visée à l’al. a) n’a aucune conséquence dans tout Etat désigné dont la 
 13bis.4 Références: délai pour donner les indications
 a)
 
-24
-
 Sous réserve des al. b) et c), si une indication visée à la règle 13bis.3.a) n’est
 pas donnée dans la référence à du matériel biologique déposé qui figure dans
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 la demande internationale telle qu’elle a été déposée mais est donnée au
 Bureau international
 i) dans un délai de 16 mois à compter de la date de priorité, cette indication est considérée par tout office désigné comme ayant été donnée
@@ -1617,6 +1638,7 @@ ii) après l’expiration du délai de 16 mois à compter de la date de priorit�
 cette indication est considérée par tout office désigné comme ayant été
 donnée le dernier jour de ce délai si elle parvient au Bureau international avant l’achèvement de la préparation technique de la publication
 internationale.
+
 b)
 
 Si la législation nationale applicable par un office désigné l’exige en ce qui
@@ -1640,6 +1662,11 @@ Le Bureau international notifie au déposant la date à laquelle il a reçu tout
 indication donnée conformément à l’al. a) et,
 i) si l’indication a été reçue avant l’achèvement de la préparation technique de la publication internationale, publie l’indication donnée conformément à l’al. a) et sa date de réception, en même temps que la demande internationale;
 ii) si l’indication a été reçue après l’achèvement de la préparation technique de la publication internationale, notifie cette date et les renseignements pertinents extraits de cette indication aux offices désignés.
+25
+
+0.232.141.11
+
+Propriété industrielle
 
 13bis.5 Références et indications aux fins d’un ou de plusieurs Etats désignés;
 différents dépôts pour différents Etats désignés; dépôts auprès d’institutions
@@ -1661,12 +1688,6 @@ Tout office désigné peut ne pas tenir compte d’un dépôt effectué auprès
 d’une institution de dépôt autre qu’une institution ayant fait l’objet d’une
 notification de sa part en vertu de la règle 13bis.7.b).
 
-25
-
-0.232.141.11
-
-Propriété industrielle
-
 13bis.6 Remise d’échantillons
 Conformément aux art. 23 et 40, il ne sera pas remis, sauf avec l’autorisation du
 déposant, d’échantillons du matériel biologique déposé auquel il est fait référence
@@ -1678,6 +1699,9 @@ Nonobstant la disposition précédente, la remise d’échantillons du matériel
 office désigné dès que, en vertu de cette législation, la publication internationale a
 les effets de la publication nationale obligatoire d’une demande nationale non examinée.
 13bis.7 Exigences nationales: notification et publication
+
+26
+
 a)
 
 Tout office national peut notifier au Bureau international toute exigence de
@@ -1696,7 +1720,11 @@ dépôt auprès desquelles la législation nationale permet que des dépôts de
 matériel biologique soient effectués aux fins de la procédure en matière de
 brevets devant cet office ou, le cas échéant, le fait que la législation nationale ne prévoit pas ou ne permet pas de tels dépôts.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 c)
+
+0.232.141.11
 
 Le Bureau international publie à bref délai dans la gazette les exigences qui
 lui ont été notifiées en vertu de l’al. a) et les informations qui lui ont été
@@ -1718,15 +1746,9 @@ recherche internationale peut inviter le déposant à lui fournir, aux fins de l
 recherche internationale, un listage des séquences sous forme électronique
 conforme à la norme prévue dans les instructions administratives, à moins
 qu’elle n’ait déjà accès à ce listage sous forme électronique sous une forme
-
-26
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 et d’une manière qu’elle accepte, et le cas échéant à lui payer, dans le délai
 fixé dans l’invitation, la taxe pour remise tardive visée à l’al. c).
+
 b)
 
 Lorsqu’une partie au moins de la demande internationale est déposée sur
@@ -1766,9 +1788,14 @@ Un listage des séquences qui ne figure pas dans la demande internationale
 telle qu’elle a été déposée, qu’il ait été fourni en réponse à une invitation
 selon l’al. a) ou b) ou d’une autre manière, ne fait pas partie de la demande
 internationale; toutefois, le présent alinéa n’empêche pas le déposant de
+27
+
+0.232.141.11
+
+Propriété industrielle
+
 modifier la description à l’égard d’un listage des séquences conformément à
 l’art. 34.2)b).
-
 f)
 
 Lorsque l’administration chargée de la recherche internationale constate que
@@ -1781,13 +1808,6 @@ Bureau international.
 13ter.2 Procédure au sein de l’administration chargée de l’examen préliminaire
 international
 La règle 13ter.1 s’applique mutatis mutandis à la procédure au sein de l’administration chargée de l’examen préliminaire international.
-
-27
-
-0.232.141.11
-
-Propriété industrielle
-
 13ter.3 Listage des séquences pour l’office désigné
 Aucun office désigné ne peut exiger du déposant qu’il lui fournisse un listage des
 séquences autre qu’un listage des séquences conforme à la norme prévue dans les
@@ -1844,6 +1864,10 @@ b)
 La taxe internationale de dépôt doit être payée dans la monnaie ou l’une des
 monnaies prescrites par l’office récepteur («monnaie prescrite»).
 
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 c)
 
 Lorsque la monnaie prescrite est le franc suisse, l’office récepteur transfère à
@@ -1860,11 +1884,6 @@ par l’Assemblée, et le montant dans cette monnaie est transféré à bref
 délai par l’office récepteur au Bureau international;
 ii) n’est pas librement convertible en francs suisses, l’office récepteur est
 chargé de convertir en francs suisses le montant de la taxe internationale de dépôt exprimé dans la monnaie prescrite et il transfère à bref
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 délai au Bureau international le montant de cette taxe en francs suisses
 indiqué dans le barème de taxes. Ou alors, si l’office récepteur le souhaite, il peut convertir en euros ou en dollars des Etats-Unis la taxe
 internationale de dépôt exprimée dans la monnaie prescrite et transférer
@@ -1872,6 +1891,7 @@ internationale de dépôt exprimée dans la monnaie prescrite et transférer
 en euros ou en dollars des Etats-Unis établi par le Directeur général
 conformément aux directives énoncées par l’Assemblée mentionnées au
 point i).
+
 15.3
 
 Délai de paiement; montant dû
@@ -1886,7 +1906,7 @@ Remboursement
 L’office récepteur rembourse la taxe internationale de dépôt au déposant:
 i)
 
-si la constatation visée à l’art. 11.1) est négative,
+si la constatation visée à l’art. 11.1) est négative;
 
 ii)
 
@@ -1913,6 +1933,11 @@ b)
 
 La taxe de recherche est perçue par l’office récepteur. Elle doit être payée
 dans la monnaie prescrite par cet office («monnaie prescrite»).
+29
+
+0.232.141.11
+
+Propriété industrielle
 
 c)
 
@@ -1929,17 +1954,8 @@ i) est librement convertible dans la monnaie fixée, le Directeur général
 de recherche dans cette monnaie, un montant équivalent de cette taxe
 dans la monnaie prescrite conformément aux directives énoncées par
 l’Assemblée, et le montant dans cette monnaie est transféré à bref délai
-
-29
-
-0.232.141.11
-
-ii)
-
-Propriété industrielle
-
 par l’office récepteur à l’administration chargée de la recherche internationale;
-n’est pas librement convertible dans la monnaie fixée, l’office récepteur
+ii) n’est pas librement convertible dans la monnaie fixée, l’office récepteur
 est chargé de convertir dans la monnaie fixée le montant de la taxe de
 recherche exprimé dans la monnaie prescrite et il transfère à bref délai à
 l’administration chargée de la recherche internationale le montant de
@@ -1968,7 +1984,7 @@ Remboursement
 L’office récepteur rembourse la taxe de recherche au déposant
 i)
 
-si la constatation visée à l’art. 11.1) est négative,
+si la constatation visée à l’art. 11.1) est négative;
 
 ii)
 
@@ -1985,28 +2001,30 @@ Lorsque l’administration chargée de la recherche internationale prend en cons
 cadre de la recherche internationale, ladite administration rembourse la taxe de
 recherche qui a été payée en relation avec la demande internationale, dans la mesure
 et aux conditions établies dans l’accord mentionné à l’art. 16.3)b).
+30
+
+Traité de coopération en matière de brevets. R d’ex.
+
 Règle 16bis
 16bis.1
-a)
 
-30
+0.232.141.11
 
 Prorogation des délais de paiement des taxes
 
 Invitation de l’office récepteur
+
+a)
+
 Si, au moment où la taxe de transmission, la taxe internationale de dépôt et
 la taxe de recherche sont dues en vertu des règles 14.1.c), 15.3 et 16.1.f),
 l’office récepteur constate qu’aucune taxe ne lui a été payée ou encore que le
 montant acquitté auprès de lui est insuffisant pour couvrir la taxe de transmission, la taxe internationale de dépôt et la taxe de recherche, il invite le
 déposant, sous réserve de l’al. d), à lui payer, dans un délai d’un mois à
 compter de la date de l’invitation, le montant nécessaire pour couvrir ces
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 taxes, majoré, le cas échéant, de la taxe pour paiement tardif visée à la règle
 16bis.2.
+
 b)
 
 [Supprimé]
@@ -2050,7 +2068,12 @@ Cependant, le montant de la taxe pour paiement tardif n’est jamais supérieur
 du barème de taxes, non compris toute taxe pour chaque feuille de la
 demande internationale à compter de la trente et unième.
 
+31
+
+0.232.141.11
 Règle 17
+
+Propriété industrielle
 
 Document de priorité
 
@@ -2068,14 +2091,9 @@ laquelle la priorité est revendiquée, et sous réserve des al. b) et bbis), ê
 présentée par le déposant au Bureau international ou à l’office récepteur au
 plus tard à l’expiration d’un délai de 16 mois à compter de la date de priorité; toutefois, toute copie de cette demande antérieure qui parvient au
 Bureau international après l’expiration de ce délai est réputée avoir été reçue
-31
-
-0.232.141.11
-
-Propriété industrielle
-
 par le Bureau international le dernier jour de ce délai si elle lui parvient
 avant la date de publication internationale de la demande internationale.
+
 b)
 
 Si le document de priorité est délivré par l’office récepteur, le déposant peut,
@@ -2085,9 +2103,14 @@ formulée au plus tard à l’expiration d’un délai de 16 mois à compter de 
 date de priorité et peut être soumise par l’office récepteur au paiement d’une
 taxe.
 
-bbis)7 Si le document de priorité est, conformément aux instructions administratives, mis à la disposition du Bureau international auprès d’une bibliothèque
+bbis)9 Si le document de priorité est, conformément aux instructions administratives, mis à la disposition du Bureau international auprès d’une bibliothèque
 numérique avant la date de publication internationale de la demande internationale, le déposant peut, au lieu de remettre le document de priorité,
 demander au Bureau international, avant la date de publication internationale, de se procurer le document de priorité auprès de la bibliothèque numérique.
+
+9
+
+32
+
 c)
 
 Si les conditions d’aucun des trois alinéas précédents ne sont remplies, tout
@@ -2101,11 +2124,14 @@ d)
 Aucun office désigné ne peut décider de ne pas tenir compte de la revendication de priorité en vertu de l’al. c) si la demande antérieure visée à l’al. a) a
 été déposée auprès de l’office en sa qualité d’office national ou si le document de priorité est, conformément aux instructions administratives, accessible à l’office auprès d’une bibliothèque numérique.
 
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
+depuis le 1er juil. 2012 (RO 2012 3541).
+
+Traité de coopération en matière de brevets. R d’ex.
+
 17.2
 
-7
-
-32
+0.232.141.11
 
 Obtention de copies
 
@@ -2127,11 +2153,6 @@ b)
 Le Bureau international ne met pas à la disposition du public des copies du
 document de priorité avant la publication internationale de la demande internationale.
 
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
-depuis le 1er juil. 2012 (RO 2012 3541).
-
-Traité de coopération en matière de brevets. R d’ex.
-
 c)
 
 Lorsque la demande internationale a été publiée conformément à l’art. 21, le
@@ -2144,8 +2165,6 @@ en vertu de la règle 26bis.2.b), comme n’ayant pas été présentée.
 
 Règle 18
 18.1
-
-0.232.141.11
 
 Déposant
 
@@ -2174,6 +2193,11 @@ de l’Etat contractant intéressé ou à l’office agissant pour cet Etat de t
 la question visée à l’al. a). Le Bureau international informe le déposant de
 toute demande faite dans ce sens. Le déposant a la possibilité de soumettre
 ses arguments directement à l’office national. Celui-ci tranche ladite question à bref délai.
+33
+
+0.232.141.11
+
+Propriété industrielle
 
 18.2
 
@@ -2196,18 +2220,15 @@ c)
 Le Bureau international publie de temps à autre des informations relatives
 aux diverses législations nationales, précisant qui, aux termes de ces législations, a qualité (inventeur, ayant cause de l’inventeur, titulaire de l’invention, etc.) pour déposer une demande nationale; il joint à ces informations
 l’avertissement que les effets de la demande internationale dans un Etat
-33
-
-0.232.141.11
-
-Propriété industrielle
-
 désigné peuvent dépendre de la question de savoir si la personne indiquée
 dans la demande internationale en tant que déposant aux fins de cet Etat est
 habilitée, selon la législation nationale de cet Etat, à déposer une demande
 nationale.
+
 Règle 19
 19.1
+
+34
 
 Office récepteur compétent
 
@@ -2216,9 +2237,9 @@ Où déposer
 a)
 
 Sous réserve de l’al. b), la demande internationale est déposée, au choix du
-déposant,
+déposant:
 i) auprès de l’office national de l’Etat contractant où il est domicilié ou de
-l’office agissant pour cet Etat,
+l’office agissant pour cet Etat;
 ii) auprès de l’office national de l’Etat contractant dont il est le national ou
 de l’office agissant pour cet Etat, ou
 iii) indépendamment de l’Etat contractant où il est domicilié ou dont il est
@@ -2244,7 +2265,11 @@ les Etats déterminés par l’Assemblée ou par des nationaux de ces Etats.
 Cette désignation exige l’accord préalable de cet office national ou de cette
 organisation intergouvernementale.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 19.2
+
+0.232.141.11
 
 Plusieurs déposants
 
@@ -2264,19 +2289,15 @@ en vertu de la règle 19.1.a)iii) si l’un au moins des déposants est domicili
 dans un Etat contractant ou est le national d’un tel Etat.
 
 19.3
-a)
-
-34
 
 Publication du fait de la délégation des tâches de l’office récepteur
+
+a)
+
 Tout accord visé à la règle 19.1.b) est notifié à bref délai au Bureau international par l’Etat contractant qui délègue les tâches d’office récepteur à
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 l’office national d’un autre Etat contractant ou à l’office agissant pour ce
 dernier, ou encore à une organisation intergouvernementale.
+
 b)
 
 Le Bureau international publie à bref délai la notification dans la gazette.
@@ -2311,6 +2332,9 @@ transmission qu’il exige en vertu de la règle 14. La demande internationale
 ainsi transmise est réputée avoir été reçue par le Bureau international agissant en tant qu’office récepteur en vertu de la règle 19.1.a)iii) à la date de sa
 réception par cet office national.
 
+35
+
+0.232.141.11
 c)
 
 Aux fins des règles 14.1.c), 15.3 et 16.1.f), lorsque la demande internationale est transmise au Bureau international en vertu de l’al. b), la date de
@@ -2320,6 +2344,8 @@ fins du présent alinéa, la dernière phrase de l’al. b) n’est pas applicab
 
 Règle 20
 20.1
+
+36
 
 Date du dépôt international
 
@@ -2333,16 +2359,9 @@ demande internationale, l’office récepteur détermine si ces documents rempli
 b)
 
 Aux fins de l’art. 11.1)iii)c), il suffit d’indiquer le nom du déposant de
-manière à permettre d’en établir l’identité, même si ce nom est mal ortho-
-
-35
-
-0.232.141.11
-
-Propriété industrielle
-
-graphié, si les prénoms ne sont pas complets ou, dans le cas d’une personne
+manière à permettre d’en établir l’identité, même si ce nom est mal orthographié, si les prénoms ne sont pas complets ou, dans le cas d’une personne
 morale, si l’indication du nom est abrégée ou incomplète.
+
 c)
 
 Aux fins de l’art. 11.1) ii), il suffit que la partie qui semble constituer une
@@ -2356,9 +2375,13 @@ d)
 Si, le 1er octobre 1997, l’al. c) n’est pas compatible avec la législation
 nationale appliquée par l’office récepteur, il ne s’applique pas à celui-ci tant
 qu’il reste incompatible avec ladite législation, à condition que ledit office
-en informe le Bureau international le 31 décembre 1997 au plus tard. Celuici publie à bref délai dans la gazette les renseignements reçus.8
+en informe le Bureau international le 31 décembre 1997 au plus tard. Celuici publie à bref délai dans la gazette les renseignements reçus.10
 
 20.2
+
+10
+
+Propriété industrielle
 
 Constatation positive en vertu de l’art. 11.1)
 
@@ -2383,36 +2406,30 @@ au Bureau international une copie de la notification envoyée au déposant,
 sauf s’il a déjà envoyé ou envoie en même temps l’exemplaire original au
 Bureau international en vertu de la règle 22.1.a).
 
-20.3
-
-Irrégularités en vertu de l’art. 11.1)
-
-a)
-
-Lorsque, au moment de déterminer si les documents supposés constituer une
-demande internationale remplissent les conditions énoncées à l’art. 11.1),
-l’office récepteur constate qu’une exigence visée à l’art. 11.1) n’est pas ou
-ne semble pas être remplie, il invite à bref délai le déposant, au choix de ce
-dernier:
-i) à remettre la correction requise en vertu de l’art. 11.2); ou
-ii) lorsque les conditions visées se rapportent à un élément mentionné à
-l’art. 11.1)iii)d) ou e), à confirmer, conformément à la règle 20.6.a), que
-l’élément a été incorporé par renvoi en vertu de la règle 4.18;
-et à présenter des observations, le cas échéant, dans le délai visé à la
-règle 20.7. Si ce délai expire plus de 12 mois après la date du dépôt de toute
-
-8
-
-36
-
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
 Traité de coopération en matière de brevets. R d’ex.
 
+20.3
+a)
+
 0.232.141.11
 
+Irrégularités en vertu de l’art. 11.1)
+Lorsque, au moment de déterminer si les documents supposés constituer une
+demande internationale remplissent les conditions énoncées à l’art. 11.1),
+l’office récepteur constate qu’une exigence visée à l’art. 11.1) n’est pas ou
+ne semble pas être remplie, il invite à bref délai le déposant, au choix de ce
+dernier:
+i) à remettre la correction requise en vertu de l’art. 11.2), ou
+ii) lorsque les conditions visées se rapportent à un élément mentionné à
+l’art. 11.1)iii)d) ou e), à confirmer, conformément à la règle 20.6.a), que
+l’élément a été incorporé par renvoi en vertu de la règle 4.18;
+et à présenter des observations, le cas échéant, dans le délai visé à la
+règle 20.7. Si ce délai expire plus de 12 mois après la date du dépôt de toute
 demande dont la priorité est revendiquée, l’office récepteur porte cette circonstance à l’attention du déposant.
+
 b)
 
 Lorsque, à la suite d’une invitation selon l’al. a) ou pour une autre raison:
@@ -2453,6 +2470,12 @@ ii)
 
 notifie au Bureau international que le numéro qu’il a apposé sur les documents ne sera pas utilisé en tant que numéro de demande internationale;
 
+37
+
+0.232.141.11
+
+Propriété industrielle
+
 iii) conserve les documents constituant ce qui est supposé constituer la demande
 internationale et toute correspondance y relative conformément à la règle
 93.1; et
@@ -2467,21 +2490,17 @@ Lorsque, au moment de déterminer si les documents supposés constituer une
 demande internationale remplissent les conditions énoncées à l’art. 11.1),
 l’office récepteur constate qu’une partie de la description, des revendications
 ou des dessins manque ou semble manquer, y compris lorsque tous les dessins manquent ou semblent manquer, mais à l’exclusion du cas où un
-
-37
-
-0.232.141.11
-
-Propriété industrielle
-
 élément entier visé à l’art. 11.1)iii)d) ou e) manque ou semble manquer, il
 invite à bref délai le déposant, au choix de ce dernier:
 i) à compléter ce qui est supposé constituer la demande internationale en
-remettant la partie manquante; ou
+remettant la partie manquante, ou
 ii) à confirmer, conformément à la règle 20.6.a), que la partie a été incorporée par renvoi en vertu de la règle 4.18;
 et à présenter des observations, le cas échéant, dans le délai visé à la
 règle 20.7. Si ce délai expire plus de 12 mois après la date du dépôt de toute
 demande dont la priorité est revendiquée, l’office récepteur porte cette circonstance à l’attention du déposant.
+
+38
+
 b)
 
 Lorsque, à la suite d’une invitation selon l’al. a) ou pour une autre raison, le
@@ -2509,10 +2528,16 @@ Lorsque, à la suite d’une invitation selon l’al. a) ou pour une autre raiso
 une partie visée à l’al. a) est, en vertu de la règle 20.6.b), considérée comme
 ayant été contenue dans ce qui est supposé constituer la demande internationale à la date à laquelle un ou plusieurs des éléments visés à l’art. 11.1)iii)
 ont été initialement reçus par l’office récepteur, ce dernier attribue comme
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 date du dépôt international la date à laquelle toutes les conditions énoncées à
 l’art. 11.1) sont remplies et prend les mesures prévues à la règle 20.2.b) et c).
-
 e)
+
+20.6
 
 Lorsque la date du dépôt international a été corrigée en vertu de l’al. c), le
 déposant peut, dans une communication adressée à l’office récepteur dans un
@@ -2520,20 +2545,12 @@ délai d’un mois à compter de la date de la notification en vertu de l’al. 
 demander qu’il ne soit pas tenu compte de la partie manquante concernée,
 auquel cas cette dernière est considérée comme n’ayant pas été remise et la
 correction de la date du dépôt international en vertu de cet alinéa est considérée comme n’ayant pas été effectuée, et l’office récepteur prend les mesures prévues dans les instructions administratives.
+Confirmation de l’incorporation par renvoi d’éléments ou de parties
 
-20.6
 a)
 
-38
-
-Confirmation de l’incorporation par renvoi d’éléments ou de parties
 Le déposant peut adresser à l’office récepteur, dans le délai applicable en
 vertu de la règle 20.7, une communication écrite confirmant qu’un élément
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 ou une partie est incorporé par renvoi dans la demande internationale en vertu de la règle 4.18, accompagnée
 i) de la ou des feuilles dans lesquelles figure l’intégralité de l’élément tel
 qu’il apparaît dans la demande antérieure ou dans lesquelles figure la
@@ -2547,11 +2564,12 @@ demande antérieure dans cette langue, ou, lorsqu’une traduction de la
 demande internationale est exigée en vertu de la règle 12.3.a) ou
 12.4.a), d’une traduction de la demande antérieure à la fois dans la
 langue dans laquelle la demande internationale a été déposée et dans la
-langue de cette traduction; et
+langue de cette traduction, et
 iv) dans le cas d’une partie de la description, des revendications ou des
 dessins, d’une indication de l’endroit où cette partie figure dans la
 demande antérieure et, le cas échéant, dans toute traduction visée au
 point iii).
+
 b)
 
 Lorsque l’office récepteur constate que les conditions énoncées à la
@@ -2568,11 +2586,17 @@ règle 4.18 ou à l’al. a) n’a pas été remplie, ou que l’élément ou la
 mentionné à l’al. a) ne figure pas intégralement dans la demande antérieure
 concernée, il procède de la manière prévue à la règle 20.3.b)i), 20.5.b)
 ou 20.5.c), selon le cas.
+39
 
+0.232.141.11
 20.7
-a)
+
+Propriété industrielle
 
 Délai
+
+a)
+
 Le délai applicable visé aux règles 20.3.a) et b), 20.4, 20.5.a), b) et c),
 et 20.6.a) est:
 i) lorsqu’une invitation en vertu de la règle 20.3.a) ou 20.5.a), selon le
@@ -2582,13 +2606,7 @@ ii) lorsqu’il n’a pas été envoyé d’invitation au déposant, de deux moi
 compter de la date à laquelle l’office récepteur a reçu initialement au
 moins l’un des éléments indiqués à l’art. 11.1)iii).
 
-39
-
-0.232.141.11
-
-Propriété industrielle
-
-b)9 Lorsque aucune correction selon l’art. 11.2) ni aucune communication selon
+b)11 Lorsque aucune correction selon l’art. 11.2) ni aucune communication selon
 la règle 20.6.a) confirmant l’incorporation par renvoi d’un élément mentionné à l’art. 11.1)iii)d) ou e) n’est reçue par l’office récepteur avant l’expiration du délai applicable en vertu de l’al. a), toute correction ou communication de ce type qui parvient à cet office après l’expiration dudit délai mais
 avant qu’il ait envoyé au déposant une notification en vertu de la règle
 20.4.i) est considérée comme ayant été reçue dans ce délai.
@@ -2604,7 +2622,7 @@ appliquée par l’office récepteur, la règle concernée ne s’applique pas �
 demande internationale déposée auprès de cet office récepteur tant qu’elle
 reste incompatible avec cette législation, à condition que l’office en question
 en informe le Bureau international le 5 avril 2006 au plus tard. Le Bureau
-international publie à bref délai dans la gazette les informations reçues.10
+international publie à bref délai dans la gazette les informations reçues.12
 
 abis) Lorsqu’un élément manquant ou une partie manquante ne peut pas être incorporé par renvoi dans la demande internationale selon les règles 4.18
 et 20.6 en raison de l’application de l’al. a) de la présente règle, l’office
@@ -2612,14 +2630,12 @@ récepteur procède de la manière prévue à la règle 20.3.b)i), 20.5.b) ou
 20.5.c), selon le cas. Lorsque l’office récepteur procède de la manière prévue
 à la règle 20.5.c), le déposant peut procéder de la manière prévue à la
 règle 20.5.e).
+b)
 
-9
-10
 11
+12
 
 40
-
-b)
 
 Si, le 5 octobre 2005, l’une quelconque des règles 20.3.a)ii) et b)ii),
 20.5.a)ii) et d), et 20.6 n’est pas compatible avec la législation nationale
@@ -2627,8 +2643,17 @@ appliquée par l’office désigné, la règle concernée ne s’applique pas à
 office en rapport avec une demande internationale à l’égard de laquelle les
 actes visés à l’art. 22 ont été accomplis auprès de cet office tant qu’elle reste
 incompatible avec cette législation, à condition que l’office en question en
-informe le Bureau international le 5 avril 2006 au plus tard. Le Bureau international publie à bref délai dans la gazette les informations reçues.11
 
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
+depuis le 1er juil. 2012 (RO 2012 3541).
+Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
+l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+informe le Bureau international le 5 avril 2006 au plus tard. Le Bureau international publie à bref délai dans la gazette les informations reçues.13
 c)
 
 Lorsqu’un élément ou une partie est considéré comme ayant été incorporé
@@ -2639,19 +2664,8 @@ de dépôt international avait été accordée selon la règle 20.3.b)i) ou 20.5
 ou corrigée selon la règle 20.5.c), selon le cas, étant entendu que la
 règle 82ter.1.c) et d) s’applique mutatis mutandis.
 
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
-depuis le 1er juil. 2012 (RO 2012 3541).
-Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
-l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
-Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
-l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
-
-Traité de coopération en matière de brevets. R d’ex.
-
 Règle 21
 21.1
-
-0.232.141.11
 
 Préparation de copies
 
@@ -2685,11 +2699,13 @@ ainsi que de toutes corrections y relatives.
 Règle 22
 22.1
 
-Transmission de l’exemplaire original et de la traduction
-
 Procédure
 
 a)
+
+13
+
+Transmission de l’exemplaire original et de la traduction
 
 Si la constatation prévue à l’art. 11.1) est positive et si les prescriptions relatives à la défense nationale n’empêchent pas la demande internationale
 d’être traitée comme telle, l’office récepteur transmet l’exemplaire original
@@ -2698,8 +2714,21 @@ après réception de la demande internationale ou, si un contrôle doit être
 effectué du point de vue de la défense nationale, dès que l’autorisation
 nécessaire a été obtenue. En tout cas, l’office récepteur doit transmettre
 l’exemplaire original suffisamment à temps pour qu’il parvienne au Bureau
-international à l’expiration du treizième mois à compter de la date de priorité. Si la transmission se fait par voie postale, l’office récepteur doit procéder à l’expédition de l’exemplaire original cinq jours au plus tard avant
+international à l’expiration du treizième mois à compter de la date de prio-
+
+Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
+l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
+
+41
+
+0.232.141.11
+
+Propriété industrielle
+
+rité. Si la transmission se fait par voie postale, l’office récepteur doit procéder à l’expédition de l’exemplaire original cinq jours au plus tard avant
 l’expiration du treizième mois à compter de la date de priorité.
+
+42
 
 b)
 
@@ -2719,15 +2748,9 @@ d)
 
 Après l’expiration du quatorzième mois à compter de la date de priorité, le
 déposant peut demander à l’office récepteur de certifier conforme à la
-
-41
-
-0.232.141.11
-
-Propriété industrielle
-
 demande internationale déposée une copie de sa demande internationale et
 peut transmettre cette copie certifiée conforme au Bureau international.
+
 e)
 
 Toute certification selon l’al. d) est gratuite et ne peut être refusée que pour
@@ -2763,6 +2786,8 @@ l’exemplaire original visé à l’al. a) ou, si l’office récepteur a déj�
 l’exemplaire original au Bureau international en vertu de cet alinéa, à bref
 délai après réception de la traduction.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 22.2
 
 [Supprimée]
@@ -2771,12 +2796,12 @@ délai après réception de la traduction.
 
 Délai visé à l’art. 12.3)
 
+0.232.141.11
+
 Le délai visé à l’art. 12.3) est de trois mois à compter de la date de la notification
 envoyée par le Bureau international au déposant en vertu de la règle 22.1.c) ou g).
 Règle 23
 23.1
-
-42
 
 Transmission de la copie de recherche, de la traduction et du listage
 des séquences
@@ -2795,22 +2820,121 @@ transmise à bref délai après le paiement de la taxe de recherche.
 b)
 
 Lorsqu’une traduction de la demande internationale est remise en vertu de la
-règle 12.3, une copie de cette traduction et une copie de la requête, consi-
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
-dérées ensemble comme constituant la copie de recherche au sens de
+règle 12.3, une copie de cette traduction et une copie de la requête, considérées ensemble comme constituant la copie de recherche au sens de
 l’art. 12.1), sont transmises par l’office récepteur à l’administration chargée
 de la recherche internationale, à moins que la taxe de recherche n’ait pas été
 acquittée. Dans ce cas, lesdites copies sont transmises à bref délai après le
 paiement de la taxe de recherche.
+
 c)
 
 Tout listage des séquences sous forme électronique qui est fourni aux fins de
 la règle 13ter mais qui est remis à l’office récepteur au lieu de l’administration chargée de la recherche internationale doit être transmis à bref
 délai par cet office à ladite administration.
+
+Règle 23bis 14 Transmission de documents relatifs à une recherche
+ou un classement antérieurs
+23bis.1 Transmission de documents relatifs à une recherche antérieure en cas de
+requête selon la règle 4.12
+a)
+
+14
+
+L’office récepteur transmet à l’administration chargée de la recherche internationale, en même temps que la copie de recherche, toute copie visée à la
+règle 12bis.1.a) relative à une recherche antérieure à l’égard de laquelle le
+déposant a présenté une requête selon la règle 4.12, pour autant que ladite
+copie:
+i) ait été soumise par le déposant à l’office récepteur en même temps que
+la demande internationale;
+ii) ait fait l’objet d’une requête du déposant invitant l’office récepteur à
+l’établir et à la transmettre à ladite administration, ou
+
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande internationale
+dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure.
+
+43
+
+0.232.141.11
+
+Propriété industrielle
+
+iii) soit à la disposition de l’office récepteur sous une forme et d’une manière qu’il accepte, par exemple auprès d’une bibliothèque numérique,
+conformément à la règle 12bis.1.d).
+b)
+
+Si elle n’accompagne pas la copie des résultats de la recherche antérieure
+visée à la règle 12bis.1.a), l’office récepteur transmet également à l’administration chargée de la recherche internationale, en même temps que la copie
+de recherche, une copie des résultats de tout classement antérieur effectué
+par ledit office, si ces derniers sont déjà disponibles.
+
+23bis.2 Transmission de documents relatifs à une recherche ou un classement antérieurs aux fins de la règle 41.2
+a)15 Aux fins de la règle 41.2, lorsque la demande internationale revendique la
+priorité d’une ou plusieurs demandes antérieures déposées auprès de l’office
+agissant en qualité d’office récepteur et que ledit office a effectué antérieurement une recherche ou un classement à l’égard d’une telle demande antérieure, l’office récepteur transmet à l’administration chargée de la recherche
+internationale, sous réserve de l’art. 30.2)a) applicable en vertu de
+l’art. 30.3) et des al. b), d) et e), en même temps que la copie de recherche,
+une copie des résultats de cette recherche antérieure, quelle que soit la forme
+sous laquelle ils sont à la disposition de l’office (par exemple, sous la forme
+d’un rapport de recherche, d’une liste des éléments cités compris dans l’état
+de la technique ou d’un rapport d’examen), ainsi qu’une copie des résultats
+du classement antérieur effectué par ledit office, si ces derniers sont déjà
+disponibles. L’office récepteur peut également, sous réserve de l’art. 30.2)a)
+applicable en vertu de l’art. 30.3), transmettre à l’administration chargée de
+la recherche internationale tout autre document relatif à une telle recherche
+antérieure qu’il considère utile à ladite administration aux fins de la recherche internationale.
+
+15
+
+44
+
+b)
+
+Nonobstant l’al. a), l’office récepteur peut notifier au Bureau international
+au plus tard le 14 avril 2016 qu’il peut, sur requête du déposant présentée
+avec la demande internationale, décider de ne pas transmettre les résultats
+d’une recherche antérieure à l’administration chargée de la recherche internationale. Le Bureau international publie toute notification reçue en vertu de
+la présente disposition dans la gazette.
+
+c)
+
+Au choix de l’office récepteur, l’al. a) s’applique mutatis mutandis lorsque la
+demande internationale revendique la priorité d’une ou plusieurs demandes
+antérieures déposées auprès d’un office autre que celui qui agit en qualité
+d’office récepteur, que cet autre office a effectué antérieurement une recherche ou un classement à l’égard d’une telle demande antérieure et que les
+résultats de cette recherche ou de ce classement sont à la disposition de
+l’office récepteur sous une forme et d’une manière qu’il accepte, par
+exemple auprès d’une bibliothèque numérique.
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 11 oct. 2016, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3527). Les mod. s’appliqueront à toute
+demande internationale dont la date de dépôt international est le 1er juillet 2017 ou une
+date postérieure.
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+d)
+
+Les al. a) et c) ne s’appliquent pas lorsque la recherche antérieure a été
+effectuée par la même administration chargée de la recherche internationale
+ou par l’office qui agit en qualité d’administration chargée de la recherche
+internationale, ou lorsque l’office récepteur a connaissance du fait qu’une
+copie des résultats de la recherche ou du classement antérieurs est à la disposition de l’administration chargée de la recherche internationale sous une
+forme et d’une manière qu’elle accepte, par exemple auprès d’une bibliothèque numérique.
+
+e)
+
+Dans la mesure où, le 14 octobre 2015, la transmission sans le consentement
+du déposant des copies visées à l’al. a), ou de telles copies sous une forme
+particulière comme celles mentionnées à l’al. a), n’est pas compatible avec
+la législation nationale appliquée par l’office récepteur, cet alinéa ne s’applique pas à la transmission de telles copies, ou à la transmission de telles
+copies sous la forme particulière concernée, à l’égard de toute demande
+internationale déposée auprès dudit office récepteur tant qu’une telle transmission sans le consentement du déposant reste incompatible avec ladite
+législation, à condition que ledit office en informe le Bureau international,
+au plus tard le 14 avril 2016. Le Bureau international publie à bref délai dans
+la gazette les informations reçues.
 
 Règle 24
 
@@ -2848,8 +2972,13 @@ Si le Bureau international reçoit l’exemplaire original après l’expiration
 délai fixé à la règle 22.3, il le notifie à bref délai au déposant, à l’office
 récepteur et à l’administration chargée de la recherche internationale.
 
+45
+
+0.232.141.11
 Règle 25
 25.1
+
+Propriété industrielle
 
 Réception de la copie de recherche par l’administration chargée de la
 recherche internationale
@@ -2859,14 +2988,8 @@ Notification de la réception de la copie de recherche
 L’administration chargée de la recherche internationale notifie à bref délai au
 Bureau international, au déposant et – sauf si cette administration est l’office récepteur – à l’office récepteur la réception de la copie de recherche et la date de cette
 réception.
-
-43
-
-0.232.141.11
 Règle 26
 26.1
-
-Propriété industrielle
 
 Contrôle et correction de certains éléments de la demande
 internationale auprès de l’office récepteur
@@ -2898,13 +3021,13 @@ la demande internationale auprès de l’office récepteur.
 
 26.3
 
-44
+46
 
 Contrôle des conditions matérielles au sens de l’art. 14.1)a)v)
 
 a)
 
-Lorsque la demande internationale est déposée dans une langue de publication, l’office récepteur contrôle
+Lorsque la demande internationale est déposée dans une langue de publication, l’office récepteur contrôle:
 i) la conformité de la demande internationale aux conditions matérielles
 mentionnées à la règle 11 seulement dans la mesure où ces conditions
 doivent être remplies aux fins d’une publication internationale raisonnablement uniforme;
@@ -2915,29 +3038,37 @@ conditions doivent être remplies aux fins d’une reproduction satisfaisante.
 b)
 
 Lorsque la demande internationale est déposée dans une langue qui n’est pas
-une langue de publication, l’office récepteur contrôle
-i) la conformité de la demande internationale aux conditions matérielles
-mentionnées à la règle 11 seulement dans la mesure où ces conditions
-doivent être remplies aux fins d’une reproduction satisfaisante;
-ii) la conformité de toute traduction remise en vertu de la règle 12.3
-ou 12.4 et des dessins aux conditions matérielles mentionnées à la
-règle 11 dans la mesure où ces conditions doivent être remplies aux fins
-d’une publication internationale raisonnablement uniforme.
+une langue de publication, l’office récepteur contrôle:
 
 Traité de coopération en matière de brevets. R d’ex.
 
+i)
+ii)
+
 0.232.141.11
+
+la conformité de la demande internationale aux conditions matérielles
+mentionnées à la règle 11 seulement dans la mesure où ces conditions
+doivent être remplies aux fins d’une reproduction satisfaisante;
+la conformité de toute traduction remise en vertu de la règle 12.3
+ou 12.4 et des dessins aux conditions matérielles mentionnées à la
+règle 11 dans la mesure où ces conditions doivent être remplies aux fins
+d’une publication internationale raisonnablement uniforme.
 
 26.3bis Invitation selon l’art. 14.1)b) à corriger des irrégularités selon la règle 11
 L’office récepteur n’est pas tenu d’adresser l’invitation selon l’art. 14.1)b) à corriger
 une irrégularité visée à la règle 11 si les conditions matérielles mentionnées à cette
 règle sont remplies dans la mesure requise en vertu de la règle 26.3.
 26.3ter Invitation à corriger des irrégularités en vertu de l’art. 3.4)i)
+
+16
+17
+
 a)
 
 Lorsque l’abrégé ou tout texte contenu dans les dessins est déposé dans une
 langue qui est différente de celle de la description et des revendications,
-l’office récepteur, sauf
+l’office récepteur, sauf:
 i) si une traduction de la demande internationale est exigée en vertu de la
 règle 12.3.a) ou
 ii) si l’abrégé ou le texte contenu dans les dessins est rédigé dans la langue
@@ -2953,7 +3084,7 @@ b)
 Si, le 1er octobre 1997, l’al. a) n’est pas compatible avec la législation nationale appliquée par l’office récepteur, il ne s’applique pas à celui-ci tant qu’il
 reste incompatible avec ladite législation, à condition que ledit office en
 informe le 31 décembre 1997 au plus tard le Bureau international. Celui-ci
-publie à bref délai dans la gazette les renseignements reçus.12
+publie à bref délai dans la gazette les renseignements reçus.16
 
 c)
 
@@ -2966,9 +3097,19 @@ d)
 Si, le 1er octobre 1997, l’al. c) n’est pas compatible avec la législation
 nationale appliquée par l’office récepteur, il ne s’applique pas à celui-ci tant
 qu’il reste incompatible avec ladite législation, à condition que ledit office
-en informe le 31 décembre 1997 au plus tard le Bureau international. Celuici publie à bref délai dans la gazette les renseignements reçus.13
+en informe le 31 décembre 1997 au plus tard le Bureau international. Celuici publie à bref délai dans la gazette les renseignements reçus.17
 
+Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
+l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
+Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
+l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
+
+47
+
+0.232.141.11
 26.4
+
+Propriété industrielle
 
 Procédure
 
@@ -2978,21 +3119,6 @@ porter atteinte à la clarté et à la possibilité de reproduction directe de l
 laquelle la correction doit être reportée. Si tel n’est pas le cas, et dans le cas d’une
 correction de tout élément de la demande internationale autre que la requête, le
 déposant doit soumettre une feuille de remplacement comprenant la correction; la
-
-12
-13
-
-Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
-l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
-Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
-l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
-
-45
-
-0.232.141.11
-
-Propriété industrielle
-
 lettre d’accompagnement devra attirer l’attention sur les différences entre la feuille
 remplacée et la feuille de remplacement.
 26.5
@@ -3010,11 +3136,12 @@ internationale raisonnablement uniforme.
 [Supprimée]
 
 Règle 26bis
-26bis.1
 
 Correction ou adjonction de revendications de priorité
 
-Correction ou adjonction de revendications de priorité
+26bis.1 Correction ou adjonction de revendications de priorité
+
+48
 
 a)
 
@@ -3038,23 +3165,20 @@ c)
 Lorsque la correction ou l’adjonction d’une revendication de priorité entraîne une modification de la date de priorité, tout délai calculé à partir de la
 date de priorité précédemment applicable qui n’a pas encore expiré est calculé à partir de la date de priorité ainsi modifiée.
 
-26bis.2 Irrégularités dans les revendications de priorité
-a)
-
-46
-
-Lorsque l’office récepteur ou, à défaut, le Bureau international, constate à
-propos d’une revendication de priorité
-i) que la demande internationale a une date de dépôt international qui est
-postérieure à la date d’expiration du délai de priorité et qu’une requête
-en restauration du droit de priorité selon la règle 26bis.3 n’a pas été présentée;
-ii) que la revendication de priorité ne satisfait pas aux conditions énoncées
-à la règle 4.10; ou
-
 Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
+26bis.2 Irrégularités dans les revendications de priorité
+a)
+
+Lorsque l’office récepteur ou, à défaut, le Bureau international, constate à
+propos d’une revendication de priorité:
+i) que la demande internationale a une date de dépôt international qui est
+postérieure à la date d’expiration du délai de priorité et qu’une requête
+en restauration du droit de priorité selon la règle 26bis.3 n’a pas été présentée;
+ii) que la revendication de priorité ne satisfait pas aux conditions énoncées
+à la règle 4.10, ou
 iii) que l’une quelconque des indications figurant dans la revendication de
 priorité n’est pas conforme à l’indication correspondante figurant dans
 le document de priorité;
@@ -3066,6 +3190,7 @@ récepteur ou le Bureau international, selon le cas, notifie également au
 déposant la possibilité de présenter une requête en restauration du droit
 de priorité selon la règle 26bis.3, à moins que l’office récepteur n’ait
 avisé le Bureau international en vertu de la règle 26bis.3.j) de l’incompatibilité de la règle 26bis.3.a) à i) avec la législation nationale appliquée par cet office.
+
 b)
 
 Si le déposant ne soumet pas, avant l’expiration du délai fixé à la règle
@@ -3084,7 +3209,7 @@ i) parce que l’indication du numéro de la demande antérieure visé à la
 règle 4.10.a)ii) est manquante;
 ii) parce qu’une indication figurant dans la revendication de priorité n’est
 pas conforme à l’indication correspondante figurant dans le document
-de priorité; ou
+de priorité, ou
 iii) parce que la demande internationale a une date de dépôt international
 qui est postérieure à la date d’expiration du délai de priorité, à condition
 que la date du dépôt international s’inscrive dans un délai de deux mois
@@ -3093,19 +3218,19 @@ que la date du dépôt international s’inscrive dans un délai de deux mois
 d)
 
 Lorsque l’office récepteur ou le Bureau international a fait une déclaration
-en vertu de l’al. b) ou lorsque la revendication de priorité n’a pas été considérée comme nulle uniquement par suite de l’application de l’al. c), le
+en vertu de l’al. b) ou lorsque la revendication de priorité n’a pas été consi49
+
+0.232.141.11
+
+Propriété industrielle
+
+dérée comme nulle uniquement par suite de l’application de l’al. c), le
 Bureau international publie avec la demande internationale des renseignements concernant la revendication de priorité conformément aux prescriptions des instructions administratives, ainsi que tous renseignements communiqués par le déposant concernant cette revendication de priorité qui
 parviennent au Bureau international avant l’achèvement de la préparation
 technique de la publication internationale. Ces renseignements sont insérés
 dans la communication selon l’art. 20 lorsque, en vertu de l’art. 64.3), la
 demande internationale n’est pas publiée.
-
-47
-
-0.232.141.11
 e)
-
-Propriété industrielle
 
 Lorsque le déposant souhaite corriger ou ajouter une revendication de priorité mais que le délai prévu à la règle 26bis.1 est expiré, il peut, avant l’expiration d’un délai de 30 mois à compter de la date de priorité et sous réserve
 du paiement d’une taxe spéciale dont le montant est fixé dans les instructions administratives, demander au Bureau international de publier des
@@ -3125,15 +3250,15 @@ i) bien que la diligence requise en l’espèce ait été exercée, ou
 ii) bien que l’inobservation du délai n’ait pas été intentionnelle.
 Chaque office récepteur applique au moins un de ces critères et peut appliquer les deux.
 
-48
+50
 
 b)
 
 Une requête selon l’al. a)
 i) est présentée auprès de l’office récepteur dans le délai applicable selon
-l’al. e),
+l’al. e);
 ii) expose les motifs pour lesquels la demande internationale n’a pas été
-déposée dans le délai de priorité, et,
+déposée dans le délai de priorité, et
 iii) de préférence, est assortie de toute déclaration ou autres preuves exigées selon l’al. f).
 
 c)
@@ -3147,8 +3272,12 @@ La présentation d’une requête selon l’al. a) peut être subordonnée par
 l’office récepteur au paiement, à son profit, d’une taxe pour requête en restauration, payable dans le délai applicable en vertu de l’al. e). Le montant de
 cette taxe éventuelle est fixé par l’office récepteur. Le délai applicable pour
 le paiement de la taxe peut être prorogé, au choix de l’office récepteur, d’une
-période de deux mois au maximum à compter de l’expiration du délai applicable en vertu de l’al. e).
 
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+période de deux mois au maximum à compter de l’expiration du délai applicable en vertu de l’al. e).
 e)
 
 Le délai visé aux al. b)i), c) et d) est de deux mois à compter de la date
@@ -3156,11 +3285,7 @@ d’expiration du délai de priorité; toutefois, lorsque le déposant a présen
 une demande de publication anticipée conformément à l’art. 21.2)b), toute
 requête selon l’al. a) ou toute communication visée à l’al. c) qui a été soumise ou encore toute taxe visée à l’al. d) qui a été acquittée après l’achèvement de la préparation technique de la publication internationale est considérée comme n’ayant pas été soumise ou acquittée à temps.
 
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
-f)14 L’office récepteur peut exiger qu’une déclaration ou d’autres preuves à
+f)18 L’office récepteur peut exiger qu’une déclaration ou d’autres preuves à
 l’appui de l’exposé des motifs visé à l’al. b)ii) lui soient remises dans un
 délai raisonnable en l’espèce.
 g)
@@ -3178,34 +3303,25 @@ A bref délai, l’office récepteur:
 i) notifie au Bureau international la réception d’une requête présentée
 selon l’al. a);
 ii) se prononce sur la requête;
-iii)15 notifie au déposant et au Bureau international sa décision et indique le
+iii)19 notifie au déposant et au Bureau international sa décision et indique le
 critère de restauration sur lequel se fonde la décision;
-iv)16 sous réserve de l’al. hbis), transmet au Bureau international tous les
+iv)20 sous réserve de l’al. hbis), transmet au Bureau international tous les
 documents reçus du déposant relatifs à la requête visée à l’al. a) (y
 compris une copie de la requête proprement dite, tout exposé des motifs
 visé à l’al. b)ii) et toute déclaration ou autres preuves visées à l’al. f)).
 
-hbis)17 L’office récepteur, sur requête motivée du déposant ou sur sa propre décision, ne transmet pas de documents ou de parties de documents reçus dans le
+hbis)21 L’office récepteur, sur requête motivée du déposant ou sur sa propre décision, ne transmet pas de documents ou de parties de documents reçus dans le
 cadre de la requête visée à l’al. a), s’il constate que
 i) ce document ou cette partie de document ne sert manifestement pas à
 informer le public sur la demande internationale;
 ii) la publication de ce document ou de cette partie de document, ou
 l’accès du public à ce document ou à cette partie de document, porterait
 clairement atteinte aux intérêts personnels ou économiques d’une personne donnée, et
-iii) l’intérêt du public d’avoir accès à ce document ou à cette partie de
-document ne prévaut pas.
-Lorsque l’office récepteur décide de ne pas transmettre de documents ou de
-parties de documents au Bureau international, il notifie sa décision au Bureau international.
-i)
+18
+19
+20
+21
 
-14
-15
-16
-17
-
-Chaque office récepteur indique au Bureau international le ou les critères de
-restauration qu’il applique et tout changement ultérieur à cet égard. Le
-Bureau international publie à bref délai cette information dans la gazette.
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
 vigueur depuis le 1er juil. 2016 (RO 2016 3491).
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
@@ -3215,17 +3331,28 @@ le 1er juil. 2016 (RO 2016 3491).
 Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
 le 1er juil. 2016 (RO 2016 3491).
 
-49
+51
 
 0.232.141.11
-j)
 
 Propriété industrielle
+
+iii) l’intérêt du public d’avoir accès à ce document ou à cette partie de
+document ne prévaut pas.
+Lorsque l’office récepteur décide de ne pas transmettre de documents ou de
+parties de documents au Bureau international, il notifie sa décision au Bureau international.
+i)
+
+Chaque office récepteur indique au Bureau international le ou les critères de
+restauration qu’il applique et tout changement ultérieur à cet égard. Le
+Bureau international publie à bref délai cette information dans la gazette.
+
+j)
 
 Si, le 5 octobre 2005, les al. a) à i) ne sont pas compatibles avec la législation nationale appliquée par l’office récepteur, ces alinéas ne s’appliquent
 pas à l’égard de cet office tant qu’ils restent incompatibles avec cette législation, à condition que ledit office en informe le Bureau international le
 5 avril 2006 au plus tard. Le Bureau international publie à bref délai dans la
-gazette les informations reçues.18
+gazette les informations reçues.22
 
 Règle 26ter
 
@@ -3255,36 +3382,36 @@ fait au déposant et procède de la manière prévue dans les instructions admin
 Règle 27
 27.1
 
-18
-
-50
-
-Défaut de paiement de taxes
-
 Taxes
 
 a)
 
+22
+
+52
+
+Défaut de paiement de taxes
+
 Aux fins de l’art. 14.3)a), on entend par «taxes prescrites par l’art. 3.4)iv)»
 la taxe de transmission (règle 14), la taxe internationale de dépôt
-(règle 15.1), la taxe de recherche (règle 16) et, lorsqu’elle est exigée, la taxe
-pour paiement tardif (règle 16bis.2).
-
-b)
-
-Aux fins de l’art. 14.3)a) et b), on entend par «taxe prescrite par l’art. 4.2)»
-la taxe internationale de dépôt (règle 15.1) et, lorsqu’elle est exigée, la taxe
-pour paiement tardif (règle 16bis.2).
 
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
 Traité de coopération en matière de brevets. R d’ex.
 
+0.232.141.11
+
+(règle 15.1), la taxe de recherche (règle 16) et, lorsqu’elle est exigée, la taxe
+pour paiement tardif (règle 16bis.2).
+b)
+
+Aux fins de l’art. 14.3)a) et b), on entend par «taxe prescrite par l’art. 4.2)»
+la taxe internationale de dépôt (règle 15.1) et, lorsqu’elle est exigée, la taxe
+pour paiement tardif (règle 16bis.2).
+
 Règle 28
 28.1
-
-0.232.141.11
 
 Note relative à certaines irrégularités
 
@@ -3336,6 +3463,12 @@ v)
 il n’est pas procédé à la publication internationale de la demande internationale si la notification de ladite déclaration transmise par l’office récepteur
 parvient au Bureau international avant l’achèvement de la préparation technique de la publication internationale.
 
+53
+
+0.232.141.11
+
+Propriété industrielle
+
 29.2
 
 [Supprimée]
@@ -3347,19 +3480,16 @@ Indication de certains faits à l’office récepteur
 Lorsque le Bureau international ou l’administration chargée de la recherche internationale estime que l’office récepteur devrait faire une constatation au sens de
 l’art. 14.4), il indique à ce dernier les faits pertinents.
 29.4
-a)
 
 Notification de l’intention de faire une déclaration selon l’art. 14.4)
+
+a)
+
 Avant de faire une déclaration selon l’art. 14.4), l’office récepteur notifie au
 déposant son intention et ses motifs. Le déposant peut, s’il n’est pas
-51
-
-0.232.141.11
-
-Propriété industrielle
-
 d’accord avec la constatation provisoire de l’office récepteur, présenter ses
 observations dans un délai de deux mois à compter de la date de la notification.
+
 b)
 
 Lorsque l’office récepteur a l’intention de faire une déclaration selon
@@ -3387,6 +3517,8 @@ international.
 Règle 31
 31.1
 
+54
+
 Copies visées à l’art. 13
 
 Demande de copies
@@ -3404,7 +3536,11 @@ b)
 
 Les demandes de remise de copies selon l’art. 13.2)b) sont sujettes au paiement d’une taxe couvrant les frais de préparation et d’expédition des copies.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 31.2
+
+0.232.141.11
 
 Préparation de copies
 
@@ -3412,26 +3548,22 @@ Le Bureau international est responsable de la préparation des copies visées à
 l’art. 13.
 Règle 32
 32.1
-a)
-
-52
 
 Extension des effets d’une demande internationale à certains
 Etats successeurs
 
 Extension d’une demande internationale à l’Etat successeur
+
+a)
+
 Les effets d’une demande internationale dont la date de dépôt international
 se situe pendant la période définie à l’al. b) sont étendus à un Etat (dit «Etat
 successeur») dont le territoire faisait partie, avant l’indépendance de cet Etat,
 du territoire d’un Etat contractant désigné dans la demande internationale
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 qui a par la suite cessé d’exister (dit «Etat prédécesseur»), à condition que
 l’Etat successeur soit devenu Etat contractant en déposant, auprès du Directeur général, une déclaration de continuation qui aura pour effet l’application
 du traité par l’Etat successeur.
+
 b)
 
 La période mentionnée à l’al. a) commence le jour qui suit le dernier jour de
@@ -3469,6 +3601,9 @@ L’Etat successeur peut fixer un délai qui expire plus tard que celui prévu �
 l’al. a)ii). Le Bureau international publie des informations sur ce délai dans
 la gazette.
 
+55
+
+0.232.141.11
 Règle 33
 33.1
 
@@ -3488,19 +3623,25 @@ ait eu lieu avant la date du dépôt international.
 b)
 
 Lorsqu’une divulgation écrite se réfère à une divulgation orale, à un usage, à
-une exposition, ou à tous autres moyens par lesquels le contenu de la divulgation écrite a été rendu accessible au public, et lorsque cette mise à la disposition du public a eu lieu à une date antérieure à celle du dépôt internatio53
-
-0.232.141.11
-
-Propriété industrielle
-
-nal, le rapport de recherche internationale mentionne séparément ce fait et la
+une exposition, ou à tous autres moyens par lesquels le contenu de la divulgation écrite a été rendu accessible au public, et lorsque cette mise à la disposition du public a eu lieu à une date antérieure à celle du dépôt international, le rapport de recherche internationale mentionne séparément ce fait et la
 date à laquelle il a eu lieu, si la date à laquelle la mise à la disposition du
 public de la divulgation écrite a eu lieu est identique ou postérieure à celle
 du dépôt international.
+
 c)
 
+Toute demande publiée et tout brevet dont la date de publication est identique ou postérieure, mais dont la date de dépôt – ou, le cas échéant, la date
+de priorité revendiquée – est antérieure, à la date du dépôt international de la
+demande internationale faisant l’objet de la recherche, et qui feraient partie
+de l’état de la technique pertinent aux fins de l’art. 15.2) s’ils avaient été
+publiés avant la date du dépôt international, sont spécialement mentionnés
+dans le rapport de recherche internationale.
+
 33.2
+
+56
+
+Propriété industrielle
 
 Domaines que la recherche internationale doit couvrir
 
@@ -3531,16 +3672,9 @@ La recherche internationale doit embrasser tous les éléments que l’on consid
 protection est demandée pour toutes ou certaines de ses caractéristiques,
 même si, dans ses détails, l’invention telle que décrite dans la demande internationale est différente.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 33.3
-
-54
-
-Toute demande publiée et tout brevet dont la date de publication est identique ou postérieure, mais dont la date de dépôt – ou, le cas échéant, la date
-de priorité revendiquée – est antérieure, à la date du dépôt international de la
-demande internationale faisant l’objet de la recherche, et qui feraient partie
-de l’état de la technique pertinent aux fins de l’art. 15.2) s’ils avaient été
-publiés avant la date du dépôt international, sont spécialement mentionnés
-dans le rapport de recherche internationale.
 
 Orientation de la recherche internationale
 
@@ -3554,12 +3688,10 @@ b)
 Dans toute la mesure où cela est possible et raisonnable, la recherche internationale doit couvrir la totalité des éléments qu’impliquent les revendications ou dont on peut raisonnablement s’attendre qu’ils y seront impliqués
 une fois lesdites revendications modifiées.
 
-Traité de coopération en matière de brevets. R d’ex.
-
 Règle 34
 34.1
 
-19
+23
 
 0.232.141.11
 
@@ -3590,7 +3722,7 @@ de brevets»:
 i) les brevets délivrés à partir de 1920 par l’ancien Reichspatentamt allemand, les Etats-Unis d’Amérique, la France, le Japon, le Royaume-Uni,
 la Suisse (en langues allemande et française seulement) et l’ex-Union
 soviétique;
-ii)19 les brevets délivrés par la Fédération de Russie, la République de
+ii)23 les brevets délivrés par la Fédération de Russie, la République de
 Corée, la République fédérale d’Allemagne et la République populaire
 de Chine;
 iii) les demandes de brevets, s’il y en a, publiées à partir de 1920 dans les
@@ -3600,11 +3732,20 @@ v) les certificats d’utilité délivrés par la France ainsi que les demandes
 publiées de tels certificats;
 vi) les brevets délivrés après 1920 par tout autre pays, s’ils sont rédigés en
 allemand, en anglais, en espagnol ou en français et s’ils ne contiennent
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
+depuis le 1er juil. 2012 (RO 2012 3541).
+
+57
+
+0.232.141.11
+
+Propriété industrielle
+
 aucune revendication de priorité, ainsi que les demandes de tels brevets
 publiées après 1920, à condition que l’office national du pays en cause
 trie ces brevets et ces demandes et les mette à la disposition de chaque
 administration chargée de la recherche internationale.
-
 d)
 
 Lorsqu’une demande est publiée à nouveau (par exemple, publication d’une
@@ -3614,22 +3755,13 @@ conserver toutes les versions dans sa documentation; par conséquent, chaque
 administration chargée de la recherche internationale est autorisée à n’en
 conserver qu’une version. Par ailleurs, lorsqu’une demande est acceptée et
 aboutit à la délivrance d’un brevet ou d’un certificat d’utilité (France),
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
-depuis le 1er juil. 2012 (RO 2012 3541).
-
-55
-
-0.232.141.11
-
-Propriété industrielle
-
 aucune administration chargée de la recherche internationale n’a l’obligation
 de conserver dans sa documentation à la fois la demande et le brevet ou le
 certificat d’utilité (France); par conséquent, chaque administration chargée
 de la recherche internationale est autorisée à garder dans ses dossiers soit la
 demande, soit le brevet ou le certificat d’utilité (France).
-e)20 Chaque administration chargée de la recherche internationale dont la langue
+
+e)24 Chaque administration chargée de la recherche internationale dont la langue
 officielle ou l’une des langues officielles n’est pas le chinois, le coréen,
 l’espagnol, le japonais ou le russe est autorisée à ne pas faire figurer dans sa
 documentation les éléments de la documentation de brevets de la République
@@ -3656,6 +3788,17 @@ compétente
 
 Chaque office récepteur indique au Bureau international, conformément aux termes
 de l’accord applicable visé à l’art. 16.3)b), quelle est l’administration chargée de la
+24
+
+58
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
+depuis le 1er juil. 2012 (RO 2012 3541).
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 recherche internationale qui est compétente pour procéder à la recherche à l’égard
 des demandes internationales déposées auprès dudit office; le Bureau international
 publie cette information à bref délai.
@@ -3669,29 +3812,10 @@ a)
 Tout office récepteur peut, conformément aux termes de l’accord applicable
 visé à l’art. 16.3)b), désigner plusieurs administrations chargées de la
 recherche internationale:
-
-20
-
-56
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur
-depuis le 1er juil. 2012 (RO 2012 3541).
-
-Traité de coopération en matière de brevets. R d’ex.
-
-i)
-ii)
-
-b)
-
-35.3
-
-0.232.141.11
-
-en déclarant toutes ces administrations compétentes pour toute demande
+i) en déclarant toutes ces administrations compétentes pour toute demande
 internationale déposée auprès de lui et en laissant le choix entre ces
 administrations au déposant, ou
-en déclarant une ou plusieurs de ces administrations compétentes pour
+ii) en déclarant une ou plusieurs de ces administrations compétentes pour
 certains types de demandes internationales déposées auprès de lui et en
 déclarant une ou plusieurs autres administrations compétentes pour
 d’autres types de demandes internationales déposées auprès de lui, étant
@@ -3699,7 +3823,12 @@ entendu que, pour les types de demandes internationales pour lesquelles
 plusieurs administrations chargées de la recherche internationale sont
 déclarées compétentes, le choix appartiendra au déposant.
 
+b)
+
 Tout office récepteur faisant usage de la faculté indiquée à l’al. a) en informe à bref délai le Bureau international et ce dernier publie cette information à bref délai.
+
+35.3
+
 Lorsque le Bureau international est office récepteur en vertu de la
 règle 19.1.a)iii)
 
@@ -3734,8 +3863,12 @@ i)
 
 l’office national ou l’organisation intergouvernementale doit avoir au moins
 cent employés à plein temps possédant des qualifications techniques suffisantes pour procéder aux recherches;
+59
 
+0.232.141.11
 ii)
+
+Propriété industrielle
 
 cet office ou cette organisation doit avoir en sa possession au moins la
 documentation minimale de la règle 34, ou avoir accès à cette documentation minimale, laquelle doit être disposée d’une manière adéquate aux fins
@@ -3744,12 +3877,6 @@ de la recherche et se présenter sur papier, sur microforme ou sur un support
 
 iii) cet office ou cette organisation doit disposer d’un personnel capable de procéder à la recherche dans les domaines techniques sur lesquels la recherche
 doit porter et possédant les connaissances linguistiques nécessaires à la
-57
-
-0.232.141.11
-
-Propriété industrielle
-
 compréhension au moins des langues dans lesquelles la documentation
 minimale de la règle 34 est rédigée ou traduite;
 iv) cet office ou cette organisation doit disposer d’un système de gestion de la
@@ -3793,7 +3920,14 @@ Si la demande internationale ne contient pas d’abrégé et que l’office réc
 notifié à l’administration chargée de la recherche internationale le fait qu’il a invité
 le déposant à corriger cette irrégularité, ladite administration procède à la recherche
 internationale, à moins qu’elle ne reçoive notification du fait que la demande internationale est considérée comme retirée.
+
+60
+
+Traité de coopération en matière de brevets. R d’ex.
+
 38.2
+
+0.232.141.11
 
 Etablissement de l’abrégé
 
@@ -3804,14 +3938,7 @@ elle-même un abrégé. Cet abrégé est établi dans la langue dans laquelle la
 internationale doit être publiée ou, si une traduction dans une autre langue a été
 transmise en vertu de la règle 23.1.b) et que l’administration chargée de la recherche
 internationale le souhaite, dans la langue de cette traduction.
-
-58
-
-Traité de coopération en matière de brevets. R d’ex.
-
 38.3
-
-0.232.141.11
 
 Modification de l’abrégé
 
@@ -3859,8 +3986,14 @@ simples présentations d’informations;
 vi) programmes d’ordinateurs dans la mesure où l’administration chargée de la
 recherche internationale n’est pas outillée pour procéder à la recherche de
 l’état de la technique au sujet de tels programmes.
+
+61
+
+0.232.141.11
 Règle 40
 40.1
+
+Propriété industrielle
 
 Absence d’unité de l’invention (recherche internationale)
 
@@ -3874,19 +4007,15 @@ précise les raisons pour lesquelles il est considéré que la demande internati
 ii)
 
 invite le déposant à payer les taxes additionnelles dans un délai d’un mois à
-compter de la date de l’invitation et indique le montant de ces taxes à payer;
+compter de la date de l’invitation et indique le montant de ces taxes à payer,
 et
-
-59
-
-0.232.141.11
-
-Propriété industrielle
 
 iii) invite le déposant à acquitter, le cas échéant, la taxe de réserve visée à la
 règle 40.2.e) dans un délai d’un mois à compter de la date de l’invitation et
 indique le montant à payer.
 40.2
+
+62
 
 Taxes additionnelles
 
@@ -3927,25 +4056,27 @@ recherche internationale le déclare. La taxe de réserve est remboursée au
 déposant si l’organe de réexamen mentionné à l’al. c) estime que la réserve
 était entièrement justifiée.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 Règle 41
 41.1
 
-Prise en considération des résultats d’une recherche antérieure
+0.232.141.11
 
-Prise en considération des résultats d’une recherche antérieure
+Prise en considération des résultats d’une recherche et
+d’un classement antérieurs25
+
+Prise en considération des résultats d’une recherche antérieure en cas de
+requête selon la règle 4.1226
 
 Lorsque le déposant a, conformément à la règle 4.12, demandé à l’administration
 chargée de la recherche internationale de prendre en considération les résultats d’une
-recherche antérieure et s’est conformé aux dispositions de la règle 12bis.1, et que
+recherche antérieure et s’est conformé aux dispositions de la règle 12bis.1, et que:
 i)
-
-60
 
 la recherche antérieure a été effectuée par la même administration chargée
 de la recherche internationale ou par l’office qui agit en qualité d’administration chargée de la recherche internationale, l’administration chargée de
 la recherche internationale, dans la mesure du possible, prend en considération ces résultats dans le cadre de la recherche internationale;
-
-Traité de coopération en matière de brevets. R d’ex.
 
 ii)
 
@@ -3954,10 +4085,54 @@ de la recherche internationale ou par un office qui n’est pas celui qui agit e
 qualité d’administration chargée de la recherche internationale, l’administration chargée de la recherche internationale peut prendre en considération ces
 résultats dans le cadre de la recherche internationale.
 
-Règle 42
-42.1
+41.227 Prise en considération des résultats d’une recherche et d’un classement
+antérieurs dans d’autres cas
+
+25
+
+26
+
+27
+
+a)
+
+Lorsque la demande internationale revendique la priorité d’une ou plusieurs
+demandes antérieures à l’égard desquelles une recherche antérieure a été
+effectuée par la même administration chargée de la recherche internationale
+ou par l’office qui agit en qualité d’administration chargée de la recherche
+internationale, l’administration chargée de la recherche internationale, dans
+la mesure du possible, prend en considération les résultats de ladite
+recherche antérieure dans le cadre de la recherche internationale.
+
+b)
+
+Lorsque l’office récepteur a transmis à l’administration chargée de la
+recherche internationale une copie des résultats de toute recherche ou de tout
+classement effectués antérieurement en vertu de la règle 23bis.2.a) ou b), ou
+lorsqu’une telle copie est à la disposition de l’administration chargée de la
+recherche internationale sous une forme et d’une manière qu’elle accepte,
+par exemple auprès d’une bibliothèque numérique, l’administration chargée
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande
+internationale dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure.
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande
+internationale dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure.
+Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande internationale
+dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure.
+
+63
 
 0.232.141.11
+
+Propriété industrielle
+
+de la recherche internationale peut prendre en considération ces résultats
+dans le cadre de la recherche internationale.
+Règle 42
+42.1
 
 Délai pour la recherche internationale
 
@@ -4005,6 +4180,9 @@ Langue
 Tout rapport de recherche internationale et toute déclaration faite en vertu de
 l’art. 17.2)a) sont établis dans la langue dans laquelle doit être publiée la demande
 internationale à laquelle ils se rapportent; toutefois,
+
+64
+
 i)
 
 si une traduction de la demande internationale dans une autre langue a été
@@ -4013,18 +4191,21 @@ recherche internationale le souhaite, le rapport de recherche internationale et
 toute déclaration faite en vertu de l’art. 17.2)a) peuvent être établis dans la
 langue de cette traduction;
 
-61
-
-0.232.141.11
 ii)
-
-43.5
 
 si la demande internationale doit être publiée dans la langue d’une traduction
 remise en vertu de la règle 12.4 qui n’est pas une langue acceptée par
-l’administration chargée de la recherche internationale et que celle-ci le souhaite, le rapport de recherche internationale et toute déclaration faite en vertu
+l’administration chargée de la recherche internationale et que celle-ci le sou-
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+haite, le rapport de recherche internationale et toute déclaration faite en vertu
 de l’art. 17.2)a) peuvent être établis dans une langue qui est à la fois une
 langue acceptée par cette administration et une langue de publication mentionnée à la règle 48.3.a).
+43.5
+
 Citations
 
 a)
@@ -4055,10 +4236,6 @@ particulièrement, ces passages sont signalés, sauf si cela n’est pas réalis
 
 43.6
 
-62
-
-Propriété industrielle
-
 Domaines sur lesquels la recherche a porté
 
 a)
@@ -4087,18 +4264,23 @@ base de données électronique, le rapport de recherche internationale peut
 indiquer le nom de la base de données et, lorsque cela est considéré comme
 utile pour les tiers et réalisable, les termes de recherche utilisés.
 
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 43.6bis Prise en considération des rectifications d’erreurs évidentes
 a)
 
 La rectification d’une erreur évidente autorisée en vertu de la règle 91.1 doit,
-sous réserve de l’al. b), être prise en considération par l’administration chargée de la recherche internationale aux fins de la recherche internationale et le
-rapport de recherche internationale l’indique.
+sous réserve de l’al. b), être prise en considération par l’administration char-
 
+65
+
+0.232.141.11
+
+Propriété industrielle
+
+gée de la recherche internationale aux fins de la recherche internationale et le
+rapport de recherche internationale l’indique.
 b)
+
+43.7
 
 La rectification d’une erreur évidente n’a pas à être prise en considération
 par l’administration chargée de la recherche internationale aux fins de la
@@ -4108,9 +4290,6 @@ rapport de recherche internationale, auquel cas le rapport l’indique, dans la
 mesure du possible, faute de quoi l’administration chargée de la recherche
 internationale notifie cette information au Bureau international et celui-ci
 procède de la manière prévue dans les instructions administratives.
-
-43.7
-
 Remarques concernant l’unité de l’invention
 
 Si le déposant a payé des taxes additionnelles pour la recherche internationale, le
@@ -4140,13 +4319,7 @@ permettront pas d’inclure de tels éléments.
 43.10 Forme
 Les conditions matérielles de forme du rapport de recherche internationale sont
 fixées dans les instructions administratives.
-
-63
-
-0.232.141.11
 Règle 43bis
-
-Propriété industrielle
 
 Opinion écrite de l’administration chargée de la
 recherche internationale
@@ -4154,16 +4327,26 @@ recherche internationale
 43bis.1 Opinion écrite
 a)
 
+66
+
 Sous réserve de la règle 69.1.bbis), l’administration chargée de la recherche
 internationale établit, en même temps que le rapport de recherche internationale ou la déclaration visée à l’art. 17.2)a), une opinion écrite concernant
-i) la question de savoir si l’invention semble nouvelle, impliquer une
+
+Traité de coopération en matière de brevets. R d’ex.
+
+i)
+ii)
+
+0.232.141.11
+
+la question de savoir si l’invention semble nouvelle, impliquer une
 activité inventive (être non évidente) et susceptible d’application industrielle;
-ii) la question de savoir si la demande internationale remplit les conditions
+la question de savoir si la demande internationale remplit les conditions
 du traité et du présent règlement d’exécution dans la mesure où elles
 sont contrôlées par l’administration chargée de la recherche internationale.
+
 L’opinion écrite est accompagnée de toute autre observation prévue par le
 présent règlement d’exécution.
-
 b)
 
 Aux fins de l’établissement de l’opinion écrite, les art. 33.2) à 6) et 35.2)
@@ -4202,14 +4385,7 @@ Ou bien le rapport de recherche internationale indique que l’administration ch
 de la recherche internationale approuve le titre et l’abrégé soumis par le déposant, ou
 bien il est accompagné du titre et de l’abrégé que cette dernière a établis selon les
 règles 37 et 38.
-
-64
-
-Traité de coopération en matière de brevets. R d’ex.
-
 44.3
-
-0.232.141.11
 
 Copies de documents cités
 
@@ -4221,9 +4397,16 @@ années à compter de la date du dépôt international de la demande internation
 b)
 
 L’administration chargée de la recherche internationale peut exiger du déposant ou de l’office désigné qui lui a adressé la requête le paiement du coût de
-la préparation et de l’expédition des copies. Le montant de ce coût sera établi dans les accords visés à l’art. 16.3)b), conclus entre les administrations
-chargées de la recherche internationale et le Bureau international.
+la préparation et de l’expédition des copies. Le montant de ce coût sera éta-
 
+67
+
+0.232.141.11
+
+Propriété industrielle
+
+bli dans les accords visés à l’art. 16.3)b), conclus entre les administrations
+chargées de la recherche internationale et le Bureau international.
 c)
 
 [Supprimé]
@@ -4274,13 +4457,10 @@ communique à bref délai à cet office une copie de l’opinion écrite établi
 l’administration chargée de la recherche internationale en vertu de la
 règle 43bis.1.
 
-65
-
-0.232.141.11
-
-Propriété industrielle
-
 44bis.3 Traduction à l’intention des offices désignés
+
+68
+
 a)
 
 Tout Etat désigné peut, si un rapport a été établi en vertu de la règle 44bis.1
@@ -4292,6 +4472,10 @@ dans la gazette.
 b)
 
 Toute traduction exigée en vertu de l’al. a) est établie par le Bureau international ou sous sa responsabilité.
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
 
 c)
 
@@ -4308,7 +4492,7 @@ de réception de la demande de traduction.
 44bis.4 Observations sur la traduction
 Le déposant peut présenter des observations écrites sur l’exactitude de la traduction
 visée à la règle 44bis.3.b) ou d); dans ce cas, il doit adresser copie de ces observations à chacun des offices désignés intéressés et au Bureau international.
-Règle 44ter 21
+Règle 44ter 28
 Règle 45
 45.1
 
@@ -4323,35 +4507,42 @@ Règle 45bis
 Recherches internationales supplémentaires
 
 45bis.1 Demande de recherche supplémentaire
-a)
-
-21
-
-66
-
-Le déposant peut, à tout moment avant l’expiration d’un délai de 19 mois à
+a)29 Le déposant peut, à tout moment avant l’expiration d’un délai de 22 mois à
 compter de la date de priorité, demander qu’une recherche internationale
 supplémentaire soit effectuée à l’égard de la demande internationale par une
 administration chargée de la recherche internationale qui est compétente à
 cet effet en vertu de la règle 45bis.9. Cette demande peut être présentée à
 l’égard de plusieurs de ces administrations.
-
-Abrogée par la mod. adoptée par l’Assemblée du PCT le 2 oct. 2013, en vigueur depuis le
-1er juil. 2014 (RO 2014 2387).
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 b)
+
+28
+29
 
 Une demande selon l’al. a) («demande de recherche supplémentaire») doit
 être présentée au Bureau international et doit indiquer:
 i) le nom et l’adresse du déposant et du mandataire (le cas échéant), le
 titre de l’invention, la date du dépôt international et le numéro de la
 demande internationale;
-ii) l’administration chargée de la recherche internationale à laquelle il est
-demandé d’effectuer la recherche internationale supplémentaire («administration indiquée pour la recherche supplémentaire»); et
+
+Abrogée par la mod. adoptée par l’Assemblée du PCT le 2 oct. 2013, avec effet au
+1er juil. 2014 (RO 2014 2387).
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 11 oct. 2016, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3527). La mod. s’appliquera à toute demande
+internationale, quelle que soit sa date de dépôt international, à l’égard de laquelle le délai
+prévu pour présenter une demande de recherche internationale supplémentaire selon la
+règle 45bis.1a), telle qu’elle est en vigueur jusqu’au 30 juin 2017, n’a pas encore expiré au
+1er juillet 2017.
+
+69
+
+0.232.141.11
+
+Propriété industrielle
+
+ii)
+
+l’administration chargée de la recherche internationale à laquelle il est
+demandé d’effectuer la recherche internationale supplémentaire («administration indiquée pour la recherche supplémentaire»), et
 iii) lorsque la demande internationale a été déposée dans une langue qui
 n’est pas acceptée par cette administration, si toute traduction remise à
 l’office récepteur en vertu de la règle 12.3 ou 12.4 doit servir de base à
@@ -4376,13 +4567,16 @@ inventions identifiées par l’administration chargée de la recherche internat
 e)
 
 La demande de recherche supplémentaire est réputée n’avoir pas été présentée, et le Bureau international le déclare,
-i) si elle est reçue après l’expiration du délai mentionné à l’al. a); ou
+i) si elle est reçue après l’expiration du délai mentionné à l’al. a), ou
 ii) si l’administration indiquée pour la recherche supplémentaire n’a pas
 déclaré, dans l’accord applicable en vertu de l’art. 16.3)b), qu’elle est
 disposée à effectuer de telles recherches ou si elle n’est pas compétente
 pour le faire en vertu de la règle 45bis.9.b).
 
 45bis.2 Taxe de traitement de la recherche supplémentaire
+
+70
+
 a)
 
 La demande de recherche supplémentaire est soumise au paiement au profit
@@ -4393,20 +4587,19 @@ b)
 La taxe de traitement de la recherche supplémentaire doit être payée dans la
 monnaie dans laquelle la taxe est fixée dans le barème de taxes ou dans toute
 autre monnaie prescrite par le Bureau international. Le montant dans cette
-67
-
-0.232.141.11
-
-Propriété industrielle
-
 autre monnaie est l’équivalent, en chiffres ronds, établi par le Bureau
 international, du montant fixé dans le barème de taxes et est publié dans la
 gazette.
+
 c)
 
 La taxe de traitement de la recherche supplémentaire est due au Bureau international dans un délai d’un mois à compter de la date de réception de la
-demande de recherche supplémentaire. Le montant dû est le montant applicable à la date du paiement.
 
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+demande de recherche supplémentaire. Le montant dû est le montant applicable à la date du paiement.
 d)
 
 Le Bureau international rembourse la taxe de traitement de la recherche
@@ -4453,16 +4646,10 @@ d’irrégularités; paiement tardif des taxes; transmission à l’administrati
 indiquée pour la recherche supplémentaire
 a)
 
-68
-
 À bref délai après réception d’une demande de recherche supplémentaire, le
 Bureau international vérifie si celle-ci remplit les conditions énoncées à la
 règle 45bis.1.b) et c)i) et invite le déposant à corriger toute irrégularité dans
 un délai d’un mois à compter de la date de l’invitation.
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
 
 b)
 
@@ -4471,6 +4658,11 @@ Bureau international constate que la taxe de traitement de la recherche supplém
 intégralement, il invite le déposant à lui payer, dans un délai d’un mois à
 compter de la date de l’invitation, le montant nécessaire pour couvrir ces
 taxes, ainsi que la taxe pour paiement tardif visée à l’al. c).
+71
+
+0.232.141.11
+
+Propriété industrielle
 
 c)
 
@@ -4496,7 +4688,7 @@ avant l’expiration d’un délai de 17 mois à compter de la date de priorité
 ce fait se produit en premier, une copie de chacun des documents suivants:
 i) la demande de recherche supplémentaire;
 ii) la demande internationale;
-iii) tout listage des séquences remis en vertu de la règle 45bis.1.c)ii); et
+iii) tout listage des séquences remis en vertu de la règle 45bis.1.c)ii), et
 iv) toute traduction remise en vertu de la règle 12.3, 12.4 ou 45bis.1.c)i) qui
 doit servir de base à la recherche internationale supplémentaire;
 et, en même temps, ou à bref délai après leur réception ultérieure par le
@@ -4516,25 +4708,22 @@ anglais par le Bureau international ou sous sa responsabilité. Le Bureau
 international transmet à cette administration, en même temps qu’au déposant, dans un délai de deux mois à compter de la date de réception de la
 demande de traduction, une copie de la traduction.
 
-69
-
-0.232.141.11
-
-Propriété industrielle
-
 45bis.5 Commencement, base et portée de la recherche internationale supplémentaire
-
-70
-
 a)
+
+72
 
 L’administration indiquée pour la recherche supplémentaire commence la
 recherche internationale supplémentaire à bref délai après réception des
 documents indiqués à la règle 45bis.4.e)i) à iv); toutefois, l’administration
 peut, à son choix, différer le commencement de la recherche jusqu’à ce
 qu’elle ait également reçu les documents mentionnés à la règle 45bis.4.e)v)
-ou jusqu’à l’expiration d’un délai de 22 mois à compter de la date de priorité, si ce fait se produit en premier.
 
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+ou jusqu’à l’expiration d’un délai de 22 mois à compter de la date de priorité, si ce fait se produit en premier.
 b)
 
 La recherche internationale supplémentaire doit être effectuée sur la base de
@@ -4584,11 +4773,7 @@ ou d’une condition visée à la règle 45bis.9.a), autre qu’une limitation p
 l’administration le déclare et en informe à bref délai le déposant et le Bureau
 international.
 
-Traité de coopération en matière de brevets. R d’ex.
-
 h)
-
-0.232.141.11
 
 En application d’une limitation ou d’une condition visée à la règle 45bis.9.a),
 l’administration indiquée pour la recherche supplémentaire peut décider de
@@ -4601,12 +4786,22 @@ a)
 Si l’administration indiquée pour la recherche supplémentaire estime que la
 demande internationale ne satisfait pas à l’exigence d’unité de l’invention,
 elle
-i) établit le rapport de recherche internationale supplémentaire sur les parties de la demande internationale qui ont trait à l’invention mentionnée
+73
+
+0.232.141.11
+
+Propriété industrielle
+
+i)
+
+établit le rapport de recherche internationale supplémentaire sur les parties de la demande internationale qui ont trait à l’invention mentionnée
 en premier lieu dans les revendications («invention principale»);
 ii) notifie au déposant son opinion selon laquelle la demande internationale ne satisfait pas à l’exigence d’unité de l’invention et précise les
 raisons de cette opinion; et
 iii) informe le déposant de la possibilité de demander, dans le délai visé à
 l’al. c), un réexamen de cette opinion.
+
+74
 
 b)
 
@@ -4646,12 +4841,8 @@ celui de la décision y relative sont communiqués aux offices désignés avec
 le rapport de recherche internationale supplémentaire. Le déposant doit
 remettre toute traduction de ce dernier en même temps que la traduction de
 la demande internationale requise en vertu de l’art. 22.
-71
 
-0.232.141.11
 f)
-
-Propriété industrielle
 
 Les al. a) à e) sont applicables mutatis mutandis lorsque l’administration
 indiquée pour la recherche supplémentaire décide de restreindre la recherche
@@ -4660,9 +4851,13 @@ règle 45bis.5.b) ou en vertu de la règle 45bis.5.h), étant entendu que toute
 mention dans lesdits alinéas de la «demande internationale» s’entend comme
 une mention des parties de la demande internationale se rapportant à
 l’invention indiquée par le déposant en vertu de la règle 45bis.1.d) ou se rapportant aux revendications et aux parties de la demande internationale à
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 l’égard desquelles l’administration effectue une recherche internationale
 supplémentaire, respectivement.
-
 45bis.7 Rapport de recherche internationale supplémentaire
 a)
 
@@ -4702,17 +4897,11 @@ ii) au sujet de la portée de la recherche internationale supplémentaire.
 45bis.8 Transmission et effet du rapport de recherche internationale supplémentaire
 a)
 
-72
-
 L’administration indiquée pour la recherche supplémentaire transmet, le
 même jour, au Bureau international et au déposant une copie du rapport de
 recherche internationale supplémentaire ou de la déclaration selon laquelle
 aucun rapport de recherche internationale supplémentaire ne sera établi,
 selon le cas.
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
 
 b)
 
@@ -4725,6 +4914,12 @@ c)
 Un rapport de recherche internationale supplémentaire ne doit pas nécessairement être pris en considération par l’administration chargée de l’examen
 préliminaire international aux fins de l’établissement d’une opinion écrite ou
 du rapport d’examen préliminaire international s’il est reçu par cette administration après qu’elle a commencé à établir cette opinion ou ce rapport.
+
+75
+
+0.232.141.11
+
+Propriété industrielle
 
 45bis.9 Administrations chargées de la recherche internationale compétentes pour
 effectuer une recherche internationale supplémentaire
@@ -4768,13 +4963,7 @@ Où déposer
 
 Les modifications effectuées en vertu de l’art. 19 doivent être déposées directement
 auprès du Bureau international.
-
-73
-
-0.232.141.11
 46.3
-
-Propriété industrielle
 
 Langue des modifications
 
@@ -4782,23 +4971,27 @@ Si la demande internationale a été déposée dans une langue autre que celle d
 publication, toute modification selon l’art. 19 doit être effectuée dans la langue de
 publication.
 46.4
-
-Déclaration
-
 a)
 
+76
+
+Déclaration
 La déclaration mentionnée à l’art. 19.1) doit être établie dans la langue de
 publication de la demande internationale et ne doit pas excéder cinq cents
-mots si elle est établie ou traduite en anglais. Cette déclaration doit être identifiée comme telle par un titre, en utilisant de préférence les mots «Déclaration selon l’art. 19.1)» ou leur équivalent dans la langue de la déclaration.
+mots si elle est établie ou traduite en anglais. Cette déclaration doit être iden-
 
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+tifiée comme telle par un titre, en utilisant de préférence les mots «Déclaration selon l’art. 19.1)» ou leur équivalent dans la langue de la déclaration.
 b)
+
+46.5
 
 La déclaration ne doit contenir aucun commentaire dénigrant relatif au rapport de recherche internationale ou à la pertinence de citations que ce dernier
 contient. Elle ne peut se référer à des citations se rapportant à une revendication donnée et contenues dans le rapport de recherche internationale qu’en
 relation avec une modification de cette revendication.
-
-46.5
-
 Forme des modifications
 
 a)
@@ -4820,11 +5013,13 @@ iii) doit indiquer la base des modifications dans la demande telle qu’elle a
 
 Règle 47
 47.1
-a)
 
 Communication aux offices désignés
 
 Procédure
+
+a)
+
 La communication prévue à l’art. 20 est envoyée par le Bureau international
 à chaque office désigné, conformément à la règle 93bis.1, mais, sous réserve
 de la règle 47.4, pas avant la publication internationale de la demande internationale.
@@ -4832,26 +5027,34 @@ de la règle 47.4, pas avant la publication internationale de la demande interna
 abis) Le Bureau international notifie à chaque office désigné, conformément à la
 règle 93bis.1, la réception de l’exemplaire original et la date de cette réception ainsi que la réception de tout document de priorité et la date de cette
 réception.
-
-74
-
-Traité de coopération en matière de brevets. R d’ex.
-
 b)
-
-0.232.141.11
 
 Le Bureau international communique à bref délai aux offices désignés toute
 modification qu’il a reçue dans le délai prescrit à la règle 46.1 et qui n’était
 pas comprise dans la communication prévue à l’art. 20, et notifie ce fait au
 déposant.
 
-c)22 Le Bureau international adresse au déposant, à bref délai après l’expiration
+c)30 Le Bureau international adresse au déposant, à bref délai après l’expiration
 d’un délai de 28 mois à compter de la date de priorité, un avis indiquant
-i) les offices désignés qui ont demandé que la communication prévue à
+30
+
+Note de l’éditeur: La règle 47.1.c) et e) s’applique à toute demande internationale dont la
+date de dépôt international est le 1er janv. 2004 ou une date postérieure, et pour ce qui
+concerne tout office désigné qui a envoyé une notification en vertu de l’al. 2) des déci-
+
+77
+
+0.232.141.11
+i)
+ii)
+
+Propriété industrielle
+
+les offices désignés qui ont demandé que la communication prévue à
 l’art. 20 soit effectuée en vertu de la règle 93bis.1 et la date de cette
 communication à ces offices; et
-ii) les offices désignés qui n’ont pas demandé que la communication prévue à l’art. 20 soit effectuée en vertu de la règle 93bis.1.
+les offices désignés qui n’ont pas demandé que la communication prévue à l’art. 20 soit effectuée en vertu de la règle 93bis.1.
+
 cbis) L’avis visé à l’al. c) est accepté par les offices désignés
 i) dans le cas d’un office désigné visé à l’al. c)i), comme preuve déterminante du fait que la communication prévue à l’art. 20 a été effectuée à
 la date précisée dans l’avis;
@@ -4864,16 +5067,18 @@ Chaque office désigné reçoit, sur sa demande, les rapports de recherche
 internationale et les déclarations visées à l’art. 17.2)a) également dans leur
 traduction selon la règle 45.1.
 
-e)23 Si un office désigné n’a pas, avant l’expiration d’un délai de 28 mois à
-compter de la date de priorité, demandé au Bureau international, conformé-
+e)31 Si un office désigné n’a pas, avant l’expiration d’un délai de 28 mois à
+compter de la date de priorité, demandé au Bureau international, conformément à la règle 93bis.1, d’effectuer la communication prévue à l’art. 20,
+l’Etat contractant pour lequel cet office agit en qualité d’office désigné est
+considéré comme ayant notifié au Bureau international, conformément à la
+règle 49.1.abis), qu’il n’exige pas du déposant qu’il remette une copie de la
+demande internationale selon l’art. 22.
 
-22
+31
 
-23
+78
 
-Note de l’éditeur: La règle 47.1.c) et e) s’applique à toute demande internationale dont la
-date de dépôt international est le 1er janv. 2004 ou une date postérieure, et pour ce qui
-concerne tout office désigné qui a envoyé une notification en vertu de l’al. 2) des décisions de l’Assemblée figurant à l’annexe IV du document PCT/A/30/7 (indiquant que, le
+sions de l’Assemblée figurant à l’annexe IV du document PCT/A/30/7 (indiquant que, le
 3 oct. 2001, la modification du délai fixé à l’art. 22.1) n’était pas compatible avec la législation nationale appliquée par cet office) et qui n’a pas retiré cette notification en vertu
 de l’al. 3) desdites décisions, comme si la référence faite dans la règle 47.1.c) et e) à
 «28 mois» était une référence à «19 mois»; il en résulte que deux notifications faites en
@@ -4890,19 +5095,15 @@ de l’al. 3) desdites décisions, comme si la référence faite dans la règle 
 «28 mois» était une référence à «19 mois»; il en résulte que deux notifications faites en
 vertu de la règle 47.1.c) devront, le cas échéant, être envoyées en ce qui concerne une
 telle demande.
+Les informations reçues par le Bureau international concernant une telle incompatibilité
+sont publiées dans la gazette et sur le site Internet de l’OMPI à l’adresse suivante:
+www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
-75
+Traité de coopération en matière de brevets. R d’ex.
+
+47.2
 
 0.232.141.11
-
-Propriété industrielle
-
-ment à la règle 93bis.1, d’effectuer la communication prévue à l’art. 20,
-l’Etat contractant pour lequel cet office agit en qualité d’office désigné est
-considéré comme ayant notifié au Bureau international, conformément à la
-règle 49.1.abis), qu’il n’exige pas du déposant qu’il remette une copie de la
-demande internationale selon l’art. 22.
-47.2
 
 Copies
 
@@ -4941,11 +5142,9 @@ Forme et moyen
 La forme sous laquelle et le moyen par lequel les demandes internationales sont
 publiées sont fixés dans les instructions administratives.
 48.2
-
-Contenu
-
 a)
 
+Contenu
 La publication de la demande internationale contient:
 i) une page normalisée de couverture;
 ii) la description;
@@ -4955,23 +5154,19 @@ v) sous réserve de l’al. g), le rapport de recherche internationale ou la
 déclaration mentionnée à l’art. 17.2)a);
 vi) toute déclaration déposée selon l’art. 19.1), sauf si le Bureau international considère que la déclaration n’est pas conforme aux dispositions de
 la règle 46.4;
-
-Les informations reçues par le Bureau international concernant une telle incompatibilité
-sont publiées dans la gazette et sur le site Internet de l’OMPI à l’adresse suivante:
-www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
-
-76
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 vii) lorsque la demande de publication selon la règle 91.3.d) a été reçue par
 le Bureau international avant l’achèvement de la préparation technique
 de la publication internationale, toute requête en rectification d’une erreur évidente, tous motifs et toutes observations visés à la règle 91.3.d);
 viii) les indications relatives à du matériel biologique déposé, données en
 vertu de la règle 13bis indépendamment de la description, et l’indication
 de la date à laquelle le Bureau international les a reçues;
+
+79
+
+0.232.141.11
+
+Propriété industrielle
+
 ix) tous renseignements concernant une revendication de priorité visée à la
 règle 26bis.2.d);
 x) toute déclaration visée à la règle 4.17, et toute correction de celle-ci en
@@ -4981,9 +5176,13 @@ xi) tous renseignements concernant une requête en restauration du droit de
 priorité présentée en vertu de la règle 26bis.3 et la décision de l’office
 récepteur relative à cette requête, y compris des renseignements quant
 au critère de restauration sur lequel se fonde la décision.
-b)
 
-24
+32
+33
+
+80
+
+b)
 
 Sous réserve de l’al. c), la page de couverture comprend:
 i) des indications reprises de la requête et toutes autres indications déterminées par les instructions administratives;
@@ -5001,21 +5200,12 @@ sur la conformité avec les dispositions de la règle 17.1.a), b) ou bbis) relat
 de la demande antérieure concernée;
 vi) le cas échéant, une indication selon laquelle la demande internationale
 publiée contient des renseignements selon la règle 26bis.2.d);
-vii)24 le cas échéant, une indication selon laquelle la demande internationale
+32
+vii) le cas échéant, une indication selon laquelle la demande internationale
 publiée contient des renseignements relatifs à une requête en restauration du droit de priorité présentée selon la règle 26bis.3 et la décision de
 l’office récepteur en ce qui concerne cette requête.
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
-vigueur depuis le 1er juil. 2016 (RO 2016 3491).
-
-77
-
-0.232.141.11
-viii)25
-
-Propriété industrielle
-
 …
+viii)33
 
 c)
 
@@ -5027,6 +5217,15 @@ d)
 La ou les figures mentionnées à l’al. b)ii) sont choisies de la manière prévue
 à la règle 8.2. La reproduction de cette figure ou de ces figures sur la page de
 couverture peut être une reproduction en format réduit.
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2016 (RO 2016 3491).
+Abrogé par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, avec effet au
+1er juil. 2016 (RO 2016 3491).
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
 
 e)
 
@@ -5062,45 +5261,40 @@ déposée, cette déclaration est également publiée, à moins que le Bureau
 international n’estime que la déclaration n’est pas conforme aux dispositions
 de la règle 46.4.
 
-i)26 Si l’autorisation donnée par l’office récepteur, l’administration chargée de la
+i)34 Si l’autorisation donnée par l’office récepteur, l’administration chargée de la
 recherche internationale ou le Bureau international de rectifier une erreur
 évidente dans la demande internationale en vertu de la règle 91.1 est reçue
 ou, le cas échéant, donnée par le Bureau international après l’achèvement de
 la préparation technique de la publication internationale, une déclaration
 indiquant toutes les rectifications est publiée avec les feuilles contenant les
 rectifications, ou les feuilles de remplacement et la lettre fournie en vertu de
-
-25
-26
-
-78
-
-Abrogé par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, avec effet au
-1er juil. 2016 (RO 2016 3491).
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
-vigueur depuis le 1er juil. 2011 (RO 2011 4311).
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 la règle 91.2, selon le cas, et la page de couverture fait l’objet d’une nouvelle
 publication.
 j)
+
+34
 
 Si, à la date d’achèvement de la préparation technique de la publication
 internationale, une requête en restauration du droit de priorité selon la
 règle 26bis.3 est encore en instance, la demande internationale publiée contient, à la place de la décision rendue par l’office récepteur en ce qui concerne cette requête, une indication selon laquelle cette décision n’est pas
 disponible mais sera publiée séparément lorsqu’elle le deviendra.
 
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
+vigueur depuis le 1er juil. 2011 (RO 2011 4311).
+
+81
+
+0.232.141.11
 k)
+
+Propriété industrielle
 
 Si une demande de publication selon la règle 91.3.d) est reçue par le Bureau
 international après l’achèvement de la préparation technique de la publication internationale, la requête en rectification, tous motifs et toutes observations visés à cette règle sont publiés à bref délai après la réception de cette
 demande de publication, et la page de couverture fait l’objet d’une nouvelle
 publication;
 
-l)27 Sur requête motivée du déposant reçue par le Bureau international avant
+l)35 Sur requête motivée du déposant reçue par le Bureau international avant
 l’achèvement de la préparation technique de la publication internationale, le
 Bureau international exclut de la publication tout renseignement, s’il constate que
 i) ce renseignement ne sert manifestement pas à informer le public sur la
@@ -5111,35 +5305,23 @@ iii) l’intérêt du public d’avoir accès à ce renseignement ne prévaut pa
 La règle 26.4 s’applique mutatis mutandis quant à la procédure à suivre par
 le déposant pour présenter les renseignements faisant l’objet d’une requête
 soumise en vertu du présent alinéa.
-m)28 Lorsque l’office récepteur, l’administration chargée de la recherche internationale, l’administration indiquée pour la recherche supplémentaire ou le
+m)36 Lorsque l’office récepteur, l’administration chargée de la recherche internationale, l’administration indiquée pour la recherche supplémentaire ou le
 Bureau international constate la présence de renseignements remplissant les
 critères énoncés à l’al. l), cet office, administration ou bureau peut proposer
 au déposant d’en demander l’exclusion de la publication internationale conformément à l’al. l).
-n)29 Lorsque le Bureau international a exclu de la publication internationale des
+n)37 Lorsque le Bureau international a exclu de la publication internationale des
 renseignements conformément à l’al. l) et que ces renseignements figurent
 aussi dans le dossier de la demande internationale détenu par l’office récepteur, l’administration chargée de la recherche internationale, l’administration
 indiquée pour la recherche supplémentaire ou l’administration chargée de
-
-27
-28
-29
-
-Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-
-79
-
-0.232.141.11
-
-Propriété industrielle
-
 l’examen préliminaire international, le Bureau international en informe à
 bref délai cet office ou cette administration.
 48.3
+
+35
+36
+37
+
+82
 
 Langues de publication
 
@@ -5153,19 +5335,29 @@ laquelle elle a été déposée.
 b)
 
 Si la demande internationale n’est pas déposée dans une langue de publication et qu’une traduction dans une langue de publication a été remise en
+
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 vertu de la règle 12.3 ou 12.4, cette demande est publiée dans la langue de
 cette traduction.
-
 c)
+
+48.4
 
 Si la demande internationale est publiée dans une langue autre que l’anglais,
 le rapport de recherche internationale, dans la mesure où il est publié selon
 la règle 48.2.a)v), ou la déclaration visée à l’art. 17.2)a), le titre de
 l’invention, l’abrégé et tout texte appartenant à la ou aux figures accompagnant l’abrégé sont publiés dans cette autre langue et en anglais. Les traductions, si elles ne sont pas remises par le déposant en vertu de la règle 12.3,
 sont préparées sous la responsabilité du Bureau international.
-
-48.4
-
 Publication anticipée à la demande du déposant
 
 a)
@@ -5191,8 +5383,6 @@ réglementée par l’art. 64.3)c)ii), l’office national, à bref délai aprè
 publication nationale mentionnée dans cette disposition, le notifie au Bureau international.
 48.6
 
-80
-
 Publication de certains faits
 
 a)
@@ -5209,13 +5399,9 @@ b)
 c)
 
 Si la demande internationale, la désignation d’un Etat désigné ou la revendication de priorité est retirée en vertu de la règle 90bis après l’achèvement de
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 la préparation technique de la publication internationale, un avis de retrait
 est publié dans la gazette.
+
 Règle 49
 49.1
 a)
@@ -5226,9 +5412,18 @@ Notification
 Tout Etat contractant exigeant la remise d’une traduction ou le paiement
 d’une taxe nationale, ou les deux, selon l’art. 22, doit notifier au Bureau
 international:
-i) les langues pour lesquelles il exige une traduction et la langue de cette
+
+83
+
+0.232.141.11
+i)
+ii)
+
+Propriété industrielle
+
+les langues pour lesquelles il exige une traduction et la langue de cette
 dernière;
-ii) le montant de la taxe nationale.
+le montant de la taxe nationale.
 
 abis) Tout Etat contractant n’exigeant pas que le déposant remette, en vertu de
 l’art. 22, une copie de la demande internationale (même si la communication
@@ -5262,16 +5457,9 @@ S’il y a plusieurs langues officielles et si une traduction doit être fournie
 peut choisir l’une quelconque de ces langues. Nonobstant les dispositions du présent
 alinéa qui précèdent, s’il y a plusieurs langues officielles mais si la législation nationale prescrit l’utilisation de l’une de ces langues par les étrangers, une traduction
 dans cette langue peut être exigée.
-
-81
-
-0.232.141.11
-
-Propriété industrielle
+49.3
 
 Déclarations selon l’art. 19; indications selon la règle 13bis.4
-
-49.3
 
 Aux fins de l’art. 22 et de la présente règle, toute déclaration faite selon l’art. 19.1)
 et toute indication donnée selon la règle 13bis.4 sont, sous réserve des règles 49.5.c)
@@ -5283,23 +5471,27 @@ Utilisation d’un formulaire national
 Aucun déposant n’est tenu d’utiliser un formulaire national lorsqu’il accomplit les
 actes visés à l’art. 22.
 49.5
-
-Contenu et conditions matérielles de la traduction
-
 a)
 
+84
+
+Contenu et conditions matérielles de la traduction
 Aux fins de l’art. 22, la traduction de la demande internationale porte sur la
 description (sous réserve de l’al. abis)), les revendications, le texte éventuel
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 des dessins et l’abrégé. En outre, si l’office désigné l’exige, la traduction,
 sous réserve des al. b), cbis) et e),
 i) porte sur la requête,
-ii)30 porte, si les revendications ont été modifiées selon l’art. 19, sur les
+ii)38 porte, si les revendications ont été modifiées selon l’art. 19, sur les
 revendications telles que déposées et sur les revendications telles que
 modifiées (les revendications telles que modifiées doivent être fournies
 sous la forme d’une traduction de la série complète des revendications
 soumise en vertu de la règle 46.5.a) afin de remplacer toutes les revendications initialement déposées), et
 iii) est accompagnée d’une copie des dessins.
-
 abis) Aucun office désigné ne peut exiger du déposant qu’il lui fournisse la traduction d’un élément de texte figurant dans la partie de la description réservée
 au listage des séquences si cette partie de la description est conforme à la
 règle 12.1.d) et si la description est conforme à la règle 5.2.b).
@@ -5322,17 +5514,6 @@ vertu de l’art. 19.1), l’office désigné peut ne pas tenir compte de cette 
 cbis) Lorsque le déposant ne remet, à un office désigné qui exige, en application
 de l’al. a)ii), la traduction des revendications telles qu’elles ont été déposées
 et telles qu’elles ont été modifiées, qu’une seule des deux traductions requises, l’office désigné peut faire abstraction des revendications dont la traduction n’a pas été remise ou inviter le déposant à remettre la traduction
-30
-
-82
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
-vigueur depuis le 1er juil. 2011 (RO 2011 4311).
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 manquante dans un délai qui doit être raisonnable en l’espèce et qui est fixé
 dans l’invitation. Si l’office désigné décide d’inviter le déposant à remettre
 la traduction manquante et que celle-ci n’est pas remise dans le délai fixé
@@ -5340,7 +5521,7 @@ dans l’invitation, l’office désigné peut faire abstraction des revendicati
 dont la traduction n’a pas été remise ou considérer la demande internationale
 comme retirée.
 
-31
+38
 
 d)
 
@@ -5352,8 +5533,22 @@ e)
 
 Tout office désigné exigeant en vertu de l’al. a) la remise d’une copie des
 dessins doit, lorsque le déposant n’a pas remis cette copie dans le délai
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
+vigueur depuis le 1er juil. 2011 (RO 2011 4311).
+
+85
+
+0.232.141.11
+
+Propriété industrielle
+
 applicable selon l’art. 22, inviter le déposant à remettre cette copie dans un
 délai qui doit être raisonnable en l’espèce et qui est fixé dans l’invitation.
+
+39
+
+86
 
 f)
 
@@ -5393,20 +5588,19 @@ l)
 Si, au 12 juillet 1991, l’al. c-bis) ou l’al. k) n’est pas compatible avec la législation nationale appliquée par l’office désigné, il ne s’applique pas à celui-ci
 tant qu’il reste incompatible avec ladite législation, à condition que l’office
 en question en informe le Bureau international le 31 décembre 1991 au plus
-tard. Le Bureau international publie à bref délai dans la gazette les informations reçues.31
+tard. Le Bureau international publie à bref délai dans la gazette les informations reçues.39
 
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
-83
+Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
 49.6
 
-Propriété industrielle
+0.232.141.11
 
 Rétablissement des droits en cas d’inaccomplissement des actes visés à
-l’art. 2232
+l’art. 2240
 
 a)
 
@@ -5430,9 +5624,7 @@ de l’art. 22;
 pour autant que le déposant puisse présenter la requête à tout moment par la
 suite si la législation nationale applicable par l’office désigné le permet.
 
-32
-
-84
+40
 
 c)
 
@@ -5450,26 +5642,25 @@ internationale dont la date de dépôt international est antérieure au 1er janv
 entendu que:
 i)
 ces alinéas s’appliquent, sous réserve du point iii), à toute demande internationale
-dont la date de dépôt international est antérieure au 1er janv. 2003 et à l’égard de
-laquelle le délai applicable en vertu de l’art. 22 expire le 1er janv. 2003 ou
-ultérieurement;
+dont la date de dépôt international est antérieure au 1er janv. 2003 et à l’égard de laquelle le délai applicable en vertu de l’art. 22 expire le 1er janv. 2003 ou ultérieurement;
 ii) dans la mesure où ces alinéas s’appliquent en vertu de la règle 76.5, cette dernière
 s’applique, sous réserve du point iii), à toute demande internationale dont la date de
 dépôt international est antérieure au 1er janv. 2003 et à l’égard de laquelle le délai
 applicable en vertu de l’art. 39.1) expire le 1er janv. 2003 ou ultérieurement;
 iii) si un office désigné informe le Bureau international, en vertu de l’al. f) de la
-règle 49.6, que les al. a) à e) de cette règle ne sont pas compatibles avec la
-législation nationale appliquée par cet office, les points i) et ii) du présent
-paragraphe s’appliquent à l’égard de cet office, sous réserve que chaque référence
-faite sous ces points à la date du 1er janv. 2003 s’entende comme une référence à la
-date d’entrée en vigueur de la règle 49.6.a) à e) à l’égard de cet office.
+règle 49.6, que les al. a) à e) de cette règle ne sont pas compatibles avec la législation nationale appliquée par cet office, les points i) et ii) du présent paragraphe
+s’appliquent à l’égard de cet office, sous réserve que chaque référence faite sous ces
+points à la date du 1er janv. 2003 s’entende comme une référence à la date d’entrée
+en vigueur de la règle 49.6.a) à e) à l’égard de cet office.
 Les informations reçues par le Bureau international concernant une telle incompatibilité
 sont publiées dans la gazette et sur le site Internet de l’OMPI à l’adresse suivante:
 www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
-Traité de coopération en matière de brevets. R d’ex.
+87
 
 0.232.141.11
+
+Propriété industrielle
 
 e)
 
@@ -5482,7 +5673,7 @@ f)
 Si, le 1er octobre 2002, les al. a) à e) ne sont pas compatibles avec la législation nationale appliquée par l’office désigné, ils ne s’appliquent pas à celuici tant qu’ils restent incompatibles avec ladite législation, à condition que
 l’office en question en informe le Bureau international le 1er janvier 2003 au
 plus tard. Le Bureau international publie à bref délai cette information dans
-la gazette.33
+la gazette.41
 
 Règle 49bis
 
@@ -5491,7 +5682,9 @@ national
 
 49bis.1 Choix de certains titres de protection
 
-33
+41
+
+88
 
 a)
 
@@ -5533,11 +5726,9 @@ taxe est réputé valoir indication du fait que le déposant souhaite que la
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
-85
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
-
-Propriété industrielle
 
 demande internationale soit traitée comme une demande tendant à la délivrance de ce titre de protection, et l’office désigné en informe le déposant.
 49bis.2 Délai pour donner les indications
@@ -5561,9 +5752,6 @@ Effet de la restauration du droit de priorité par l’office récepteur;
 restauration du droit de priorité par l’office désigné
 
 49ter.1 Effet de la restauration du droit de priorité par l’office récepteur
-
-86
-
 a)
 
 Lorsque l’office récepteur a restauré un droit de priorité en vertu de la
@@ -5603,10 +5791,11 @@ e)
 Aucun Etat désigné n’est lié par la décision prise par l’office récepteur de
 rejeter une requête en restauration du droit de priorité en vertu de la
 règle 26bis.3.
-
-Traité de coopération en matière de brevets. R d’ex.
+89
 
 0.232.141.11
+
+Propriété industrielle
 
 f)
 
@@ -5621,7 +5810,7 @@ Si, le 5 octobre 2005, les al. a) à d) ne sont pas compatibles avec la législa
 à l’égard de cet office tant qu’ils restent incompatibles avec cette législation,
 à condition que ledit office en informe le Bureau international le 5 avril 2006
 au plus tard. Le Bureau international publie à bref délai dans la gazette les
-informations reçues.34
+informations reçues.42
 
 49ter.2 Restauration du droit de priorité par l’office désigné
 a)
@@ -5636,13 +5825,15 @@ ii) bien que l’inobservation du délai n’ait pas été intentionnelle.
 Chaque office désigné applique au moins un de ces critères et peut appliquer
 les deux.
 
-34
-35
+42
+43
+
+90
 
 b)
 
 La requête visée à l’al. a)
-i)35 est présentée auprès de l’office désigné dans un délai d’un mois à
+i)43 est présentée auprès de l’office désigné dans un délai d’un mois à
 compter du délai applicable en vertu de l’art. 22 ou, lorsque le déposant
 adresse à l’office désigné une requête expresse en vertu de l’art. 23.2),
 dans un délai d’un mois à compter de la date de réception de cette
@@ -5669,9 +5860,8 @@ l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 30 sept. 2014, en
 vigueur depuis le 1er juil. 2015 (RO 2015 4287).
 
-87
+Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
 e)
 
 L’office désigné ne peut pas rejeter, en totalité ou en partie, une requête visée à l’al. a) sans donner au déposant la possibilité de présenter, dans un délai raisonnable en l’espèce, des observations sur le rejet envisagé. L’avis de
@@ -5701,16 +5891,14 @@ Si, le 5 octobre 2005, les al. a) à g) ne sont pas compatibles avec la législa
 à l’égard de cet office tant qu’ils restent incompatibles avec cette législation,
 à condition que ledit office en informe le Bureau international le 5 avril 2006
 au plus tard. Le Bureau international publie à bref délai dans la gazette les
-informations reçues.36
+informations reçues.44
 
 Règle 50
 50.1
 
-36
+44
 
-88
-
-Propriété industrielle
+0.232.141.11
 
 Faculté selon l’art. 22.3)
 
@@ -5742,12 +5930,13 @@ cette date ultérieure.
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
-Traité de coopération en matière de brevets. R d’ex.
+91
 
+0.232.141.11
 Règle 51
 51.1
 
-0.232.141.11
+Propriété industrielle
 
 Révision par des offices désignés
 
@@ -5773,24 +5962,26 @@ Règle 51bis
 51bis.1
 a)
 
-37
+45
+
+92
 
 Certaines exigences nationales admises en vertu de l’art. 27
 
 Certaines exigences nationales admises
 Sous réserve de la règle 51bis.2, la législation nationale applicable par
 l’office désigné peut, conformément à l’art. 27, exiger que le déposant fournisse, en particulier:
-i) tout document relatif à l’identité de l’inventeur,
+i) tout document relatif à l’identité de l’inventeur;
 ii) tout document relatif au droit du déposant de demander ou d’obtenir un
-brevet,
+brevet;
 iii) tout document contenant une preuve du droit du déposant de revendiquer la priorité d’une demande antérieure si le déposant n’est pas celui
 qui a déposé la demande antérieure ou si son nom a changé depuis la
-date à laquelle la demande antérieure a été déposée,
-iv)37 lorsque la demande internationale désigne un Etat dont la législation
+date à laquelle la demande antérieure a été déposée;
+iv)45 lorsque la demande internationale désigne un Etat dont la législation
 nationale exige, le 9 octobre 2012, la présentation d’une attestation sous
 serment ou d’une déclaration relative à la qualité d’inventeur, tout
 document contenant une attestation sous serment ou une déclaration
-relative à la qualité d’inventeur,
+relative à la qualité d’inventeur;
 v) toute justification concernant des divulgations non opposables ou des
 exceptions au défaut de nouveauté, telles que des divulgations résultant
 d’abus, des divulgations lors de certaines expositions et des divulgations par le déposant qui sont intervenues au cours d’une certaine
@@ -5803,15 +5994,9 @@ l’égard de tout déposant pour l’Etat désigné.
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 9 oct. 2012, en vigueur
 depuis le 1er janv. 2013 (RO 2013 823).
 
-89
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
-
-38
-
-90
-
-Propriété industrielle
 
 b)
 
@@ -5853,22 +6038,20 @@ d’une partie de la description, des revendications ou des dessins, une
 indication de l’endroit où cette partie figure dans la traduction du
 document de priorité.
 
-f)
+f)46 …
 
-Si, le 17 mars 2000, la restriction énoncée à l’al. e) n’est pas compatible
-avec la législation nationale appliquée par l’office désigné, cette restriction
-ne s’applique pas à l’égard de cet office aussi longtemps qu’elle reste
-incompatible avec cette législation, à condition que l’office en informe le
-Bureau international au plus tard le 30 novembre 2000. Le Bureau international publie à bref délai dans la gazette les informations reçues.38
+46
 
-Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
-l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
+Abrogée par la mod. adoptée par l’Assemblée du PCT le 11 oct. 2016, avec effet au
+1er juil. 2017 (RO 2017 3527).
 
-Traité de coopération en matière de brevets. R d’ex.
+93
 
 0.232.141.11
 
-51bis.239 Certaines circonstances dans lesquelles des documents ou des preuves ne
+Propriété industrielle
+
+51bis.247 Certaines circonstances dans lesquelles des documents ou des preuves ne
 peuvent pas être exigés
 L’office désigné ne peut, à moins qu’il puisse raisonnablement douter de la véracité
 des indications ou de la déclaration en question, exiger de document ou de preuve:
@@ -5896,7 +6079,9 @@ d’inventeur, faite conformément à la règle 4.17.iv), figure dans la requêt
 est présentée directement à l’office désigné.
 51bis.3 Possibilité de satisfaire aux exigences nationales
 
-39
+47
+
+94
 
 a)
 
@@ -5926,13 +6111,11 @@ reste incompatible avec cette législation, à condition que l’office en infor
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 9 oct. 2012, en vigueur
 depuis le 1er janv. 2013 (RO 2013 823).
 
-91
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
-Propriété industrielle
-
-le Bureau international au plus tard le 30 novembre 2000. Le Bureau international publie à bref délai dans la gazette les informations reçues.40
+le Bureau international au plus tard le 30 novembre 2000. Le Bureau international publie à bref délai dans la gazette les informations reçues.48
 Règle 52
 52.1
 
@@ -5991,21 +6174,21 @@ Contenu
 
 a)
 
-40
-
-92
+48
 
 La demande d’examen préliminaire international doit comporter:
 i) une pétition;
+ii) des indications concernant le déposant et, le cas échéant, le mandataire;
 
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 
-Traité de coopération en matière de brevets. R d’ex.
+95
 
 0.232.141.11
 
-ii) des indications concernant le déposant et, le cas échéant, le mandataire;
+Propriété industrielle
+
 iii) des indications concernant la demande internationale à laquelle elle a
 trait;
 iv) le cas échéant, une déclaration concernant les modifications.
@@ -6045,7 +6228,7 @@ Election d’Etats
 
 Le dépôt d’une demande d’examen préliminaire international vaut élection de tous
 les Etats contractants désignés qui sont liés par le chap. II du traité.
-53.841 Signature
+53.849 Signature
 La demande d’examen préliminaire international doit être signée par le déposant ou,
 s’il y a plusieurs déposants, par tous les déposants qui la présentent.
 53.9
@@ -6054,22 +6237,23 @@ Déclaration concernant les modifications
 
 a)
 
-41
+49
+
+96
 
 Lorsque des modifications ont été effectuées en vertu de l’art. 19, la déclaration concernant les modifications doit indiquer si, aux fins de l’examen préliminaire international, le déposant souhaite que ces modifications:
-i)42 soient prises en considération, auquel cas une copie des modifications
+i)50 soient prises en considération, auquel cas une copie des modifications
 et de la lettre requise en vertu de la règle 46.5.b) doit de préférence être
-présentée avec la demande d’examen préliminaire international; ou
+présentée avec la demande d’examen préliminaire international, ou
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 9 oct. 2012, en vigueur
 depuis le 1er janv. 2013 (RO 2013 823).
 
-93
+Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
 ii)
 
-Propriété industrielle
+0.232.141.11
 
 soient considérées comme écartées par une modification effectuée en
 vertu de l’art. 34.
@@ -6127,16 +6311,16 @@ en tant qu’office récepteur
 
 Si la demande internationale est déposée auprès du Bureau international agissant en
 tant qu’office récepteur en vertu de la règle 19.1.a)iii), celui-ci est réputé, aux fins de
-42
-
-94
+50
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
 vigueur depuis le 1er juil. 2011 (RO 2011 4311).
 
-Traité de coopération en matière de brevets. R d’ex.
+97
 
 0.232.141.11
+
+Propriété industrielle
 
 l’art. 31.2)a), agir pour l’Etat contractant où le déposant est domicilié ou dont il est
 le national.
@@ -6189,6 +6373,8 @@ cette traduction.
 55.2
 a)
 
+98
+
 Traduction de la demande internationale
 Lorsque ni la langue dans laquelle la demande internationale est déposée ni
 la langue dans laquelle elle est publiée n’est acceptée par l’administration
@@ -6196,12 +6382,12 @@ chargée de l’examen préliminaire international qui effectuera l’examen pr�
 avec la demande d’examen préliminaire international une traduction de la
 demande internationale dans une langue qui est à la fois
 i) une langue acceptée par cette administration et
-95
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 ii)
 
-Propriété industrielle
+0.232.141.11
 
 une langue de publication.
 
@@ -6240,11 +6426,9 @@ réputé avoir satisfait à l’exigence en question. Dans le cas contraire, la
 demande d’examen préliminaire international est considérée comme n’ayant
 pas été présentée et l’administration chargée de l’examen préliminaire international le déclare.
 
-55.343 Langue et traduction des modifications et des lettres
+55.351 Langue et traduction des modifications et des lettres
 
-43
-
-96
+51
 
 a)
 
@@ -6263,11 +6447,12 @@ i) toute modification et toute lettre visée à l’al. a), et
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
 vigueur depuis le 1er juil. 2011 (RO 2011 4311).
 
-Traité de coopération en matière de brevets. R d’ex.
-
-ii)
+99
 
 0.232.141.11
+ii)
+
+Propriété industrielle
 
 toute modification effectuée en vertu de l’art. 19 qui doit être prise en
 considération en vertu de la règle 66.1.c) ou d) et toute lettre visée à la
@@ -6329,21 +6514,21 @@ d)
 
 Lorsque la monnaie prescrite est une monnaie autre que le franc suisse et
 que cette monnaie:
+i) est librement convertible en francs suisses, le Directeur général établit,
+pour chaque administration qui prescrit le paiement de la taxe de traitement dans cette monnaie, un montant équivalent de cette taxe dans la
+monnaie prescrite conformément aux directives énoncées par l’Assem-
 
-97
+100
 
-0.232.141.11
-i)
+Traité de coopération en matière de brevets. R d’ex.
 
 ii)
 
 57.3
 
-Propriété industrielle
+0.232.141.11
 
-est librement convertible en francs suisses, le Directeur général établit,
-pour chaque administration qui prescrit le paiement de la taxe de traitement dans cette monnaie, un montant équivalent de cette taxe dans la
-monnaie prescrite conformément aux directives énoncées par l’Assemblée, et le montant dans cette monnaie est transféré à bref délai par
+blée, et le montant dans cette monnaie est transféré à bref délai par
 l’administration au Bureau international;
 n’est pas librement convertible en francs suisses, l’administration est
 chargée de convertir en francs suisses le montant de la taxe de traitement exprimé dans la monnaie prescrite et elle transfère à bref délai au
@@ -6387,9 +6572,6 @@ Remboursement
 
 L’administration chargée de l’examen préliminaire international rembourse au
 déposant la taxe de traitement
-
-98
-
 i)
 
 si la demande d’examen préliminaire international est retirée avant d’avoir
@@ -6400,25 +6582,24 @@ ii)
 si la demande d’examen préliminaire international est considérée, en vertu
 de la règle 54.4 ou 54bis.1.b), comme n’ayant pas été présentée.
 
-Traité de coopération en matière de brevets. R d’ex.
-
 Règle 58
 58.1
-
-0.232.141.11
+a)
 
 Taxe d’examen préliminaire
 
 Droit de demander une taxe
-
-a)
-
 Chaque administration chargée de l’examen préliminaire international peut
 exiger du déposant le paiement, à son profit, d’une taxe («taxe d’examen
+101
+
+0.232.141.11
+
+Propriété industrielle
+
 préliminaire») pour l’exécution de l’examen préliminaire international et
 pour l’accomplissement de toutes les autres tâches confiées aux administrations chargées de l’examen préliminaire international par le traité et par le
 présent règlement d’exécution.
-
 b)
 
 Le montant de la taxe d’examen préliminaire est fixé, s’il y a lieu, par
@@ -6453,7 +6634,10 @@ Règle 58bis
 
 Prorogation des délais de paiement des taxes
 
-58bis.1 Invitation par l’administration chargée de l’examen préliminaire international
+58bis.1
+
+Invitation par l’administration chargée de l’examen préliminaire international
+
 a)
 
 Si l’administration chargée de l’examen préliminaire international constate
@@ -6466,22 +6650,22 @@ elle invite le déposant à lui payer, dans un délai d’un mois à compter de 
 date de l’invitation, le montant nécessaire pour couvrir ces taxes, majoré, le
 cas échéant, de la taxe pour paiement tardif visée à la règle 58bis.2.
 
-99
-
-0.232.141.11
-
-Propriété industrielle
-
 b)
+
+102
 
 Si l’administration chargée de l’examen préliminaire international a adressé
 une invitation conformément à l’al. a) et si le déposant n’a pas, dans le délai
 mentionné dans cet alinéa, payé intégralement le montant dû, y compris, le
 cas échéant, la taxe pour paiement tardif visée à la règle 58bis.2, la demande
 d’examen préliminaire international est, sous réserve de l’al. c), réputée ne
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 pas avoir été présentée et l’administration chargée de l’examen préliminaire
 international le déclare.
-
 c)
 
 Tout paiement reçu par l’administration chargée de l’examen préliminaire
@@ -6532,16 +6716,15 @@ b)
 
 Si la demande internationale a été déposée auprès du Bureau international
 agissant en tant qu’office récepteur en vertu de la règle 19.1.a)iii), la
-
-100
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 règle 35.3.a) et b) s’applique mutatis mutandis. L’al. a) de la présente règle
 ne s’applique pas au Bureau international agissant en tant qu’office récepteur en vertu de la règle 19.1.a)iii).
+
+103
+
+0.232.141.11
 59.2
+
+Propriété industrielle
 
 Demandes d’examen préliminaire international visées à l’art. 31.2)b)
 
@@ -6595,15 +6778,14 @@ e)
 
 Lorsque la demande d’examen préliminaire international est transmise à
 l’administration compétente en application de l’al. c), elle est réputée avoir
-101
-
-0.232.141.11
-
-Propriété industrielle
-
 été reçue pour le compte de cette administration à la date qui y a été apposée
 conformément à l’al. a) ou b), selon le cas, et la demande d’examen préliminaire international ainsi transmise est réputée avoir été reçue par ladite
 administration à cette date.
+
+104
+
+Traité de coopération en matière de brevets. R d’ex.
+
 f)
 
 Lorsque l’office ou l’administration qui reçoit la demande d’examen préliminaire international dans les conditions prévues à l’al. a) décide de la
@@ -6614,6 +6796,8 @@ mutandis.
 Règle 60
 60.1
 a)
+
+0.232.141.11
 
 Irrégularités dans la demande d’examen préliminaire international
 
@@ -6654,18 +6838,15 @@ Si l’irrégularité est constatée par le Bureau international, ce dernier att
 l’attention de l’administration chargée de l’examen préliminaire international sur cette irrégularité; cette administration procède alors de la manière
 prévue aux al. a) à c).
 
-102
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 f)
 
 Si la demande d’examen préliminaire international ne contient pas de déclaration concernant les modifications, l’administration chargée de l’examen
 préliminaire international procède comme prévu aux règles 66.1 et 69.1.a)
 ou b).
 
+105
+
+0.232.141.11
 g)
 
 Lorsque la déclaration concernant les modifications indique que des modifications sont présentées en vertu de l’art. 34 avec la demande d’examen
@@ -6677,6 +6858,8 @@ règle 69.1.e).
 
 Règle 61
 61.1
+
+Propriété industrielle
 
 Notification de la demande d’examen préliminaire international et
 des élections
@@ -6723,18 +6906,20 @@ Lorsque, avant la publication internationale de la demande internationale, le
 déposant adresse à un office élu une requête expresse en vertu de l’art. 40.2),
 le Bureau international envoie à bref délai à cet office, sur demande du déposant ou de l’office élu, la communication prévue à l’art. 20.
 
-103
-
-0.232.141.11
 61.3
-
-Propriété industrielle
 
 Information du déposant
 
 Le Bureau international informe le déposant par écrit de la notification visée à la
 règle 61.2 et des offices élus auxquels elle a été faite conformément à l’art. 31.7).
+
+106
+
+Traité de coopération en matière de brevets. R d’ex.
+
 61.4
+
+0.232.141.11
 
 Publication dans la gazette
 
@@ -6742,7 +6927,7 @@ Le Bureau international publie dans la gazette, à bref délai après la présen
 demande d’examen préliminaire international mais pas avant la publication internationale de la demande internationale, des indications relatives à la demande
 d’examen préliminaire international et aux Etats élus concernés, conformément aux
 instructions administratives.
-Règle 6244
+Règle 6252
 
 62.1
 
@@ -6782,18 +6967,17 @@ règle 46.5.b). En tout état de cause, le Bureau international transmet à bref
 cette administration une copie des modifications, de la déclaration et de la lettre en
 question.
 
-44
-
-104
+52
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
 vigueur depuis le 1er juil. 2011 (RO 2011 4311).
 
-Traité de coopération en matière de brevets. R d’ex.
-
-Règle 62bis
+107
 
 0.232.141.11
+Règle 62bis
+
+Propriété industrielle
 
 Traduction de l’opinion écrite de l’administration chargée de la
 recherche internationale destinée à l’administration chargée de
@@ -6846,16 +7030,17 @@ qualité et de dispositions internes en matière d’évaluation conformément a
 règles communes de l’examen préliminaire international;
 v)
 
+108
+
 cet office ou cette organisation doit être nommé en qualité d’administration
 chargée de la recherche internationale.
 
-105
+Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
 Règle 64
 64.1
 
-Propriété industrielle
+0.232.141.11
 
 Etat de la technique aux fins de l’examen préliminaire international
 
@@ -6907,11 +7092,11 @@ de l’art. 33.2) et 3) s’il avait été publié avant la date pertinente ment
 règle 64.1, a été publié à la date pertinente ou à une date postérieure mais a été
 déposé avant la date pertinente ou revendique la priorité d’une demande antérieure
 déposée avant la date pertinente, cette demande publiée ou ce brevet publié n’est pas
-106
-
-Traité de coopération en matière de brevets. R d’ex.
+109
 
 0.232.141.11
+
+Propriété industrielle
 
 considéré comme faisant partie de l’état de la technique aux fins de l’art. 33.2) et 3).
 Toutefois, le rapport d’examen préliminaire international doit mentionner une telle
@@ -6969,12 +7154,13 @@ sous réserve de la règle 66.4bis, être prise en considération par
 l’administration chargée de l’examen préliminaire international aux fins de
 l’examen préliminaire international.
 
-107
+110
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 e)
 
-Propriété industrielle
+0.232.141.11
 
 Il n’est pas nécessaire de procéder à un examen préliminaire international
 pour les revendications relatives à des inventions pour lesquelles aucun rapport de recherche internationale n’a été établi.
@@ -6993,7 +7179,7 @@ notifier au Bureau international que l’al. a) ne s’applique pas à sa propre
 procédure à l’égard des opinions écrites établies en vertu de la règle 43bis.1
 par l’administration chargée de la recherche internationale ou les administrations indiquées dans la notification, étant entendu que cette notification ne
 s’applique pas dans le cas où l’office national ou l’organisation intergouvernementale qui a agi en tant qu’administration chargée de la recherche internationale agit également en tant qu’administration chargée de l’examen préliminaire international. Le Bureau international publie à bref délai toute
-notification de ce type dans la gazette.45
+notification de ce type dans la gazette.53
 
 c)
 
@@ -7011,7 +7197,7 @@ règle 66.2.a) doit néanmoins être prise en considération par l’administrat
 chargée de l’examen préliminaire international dans la procédure visée à la
 règle 66.2.a).
 
-66.1ter 46 Recherches complémentaires
+66.1ter 54 Recherches complémentaires
 L’administration chargée de l’examen préliminaire international effectue une
 recherche («recherche complémentaire») afin de découvrir les documents visés à la
 règle 64 qui ont été publiés ou sont devenus accessibles à ladite administration à des
@@ -7020,19 +7206,19 @@ fins de recherche après la date à laquelle le rapport de recherche internation
 l’administration constate que l’une des situations visées à l’art. 34.3) ou 4) ou à la
 règle 66.1.e) existe, la recherche complémentaire porte uniquement sur les parties de
 la demande internationale qui font l’objet de l’examen préliminaire international.
-45
-46
-
-108
+53
+54
 
 Note de l’éditeur: Ces informations sont aussi publiées sur le site Internet de l’OMPI à
 l’adresse suivante: www.wipo.int/pct/fr/texts/reservations/res_incomp.html.
 Introduit par la mod. adoptée par l’Assemblée du PCT le 2 oct. 2013, en vigueur depuis le
 1er juil. 2014 (RO 2014 2387).
 
-Traité de coopération en matière de brevets. R d’ex.
+111
 
 0.232.141.11
+
+Propriété industrielle
 
 66.2
 
@@ -7041,20 +7227,20 @@ Opinion écrite de l’administration chargée de l’examen préliminaire inter
 a)
 
 Si l’administration chargée de l’examen préliminaire international
-i) considère que l’une des situations visées à l’art. 34.4) existe,
+i) considère que l’une des situations visées à l’art. 34.4) existe;
 ii) considère que le rapport d’examen préliminaire international devrait
 être négatif à l’égard de l’une quelconque des revendications pour le
 motif que l’invention qui en fait l’objet ne semble pas être nouvelle, ne
 semble pas impliquer une activité inventive (ne semble pas être non
-évidente), ou ne semble pas être susceptible d’application industrielle,
+évidente), ou ne semble pas être susceptible d’application industrielle;
 iii) constate que la demande internationale est incorrecte quant à sa forme
-ou à son contenu, selon le traité ou le présent règlement d’exécution,
+ou à son contenu, selon le traité ou le présent règlement d’exécution;
 iv) considère qu’une modification va au-delà de l’exposé de l’invention
-figurant dans la demande internationale telle qu’elle a été déposée,
+figurant dans la demande internationale telle qu’elle a été déposée;
 v) désire joindre au rapport d’examen préliminaire international des
 observations relatives à la clarté des revendications, de la description ou
 des dessins, ou à la question de savoir si les revendications se basent
-entièrement sur la description,
+entièrement sur la description;
 vi) considère qu’une revendication porte sur une invention pour laquelle
 aucun rapport de recherche internationale n’a été établi et a décidé de
 ne pas effectuer l’examen préliminaire international pour cette revendication, ou
@@ -7088,13 +7274,14 @@ de cette date lorsque le rapport de recherche internationale est transmis en
 même temps que la notification. Sous réserve de l’al. e), il ne doit pas être
 supérieur à trois mois à compter de ladite date.
 
-109
+112
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 e)
 66.3
 
-Propriété industrielle
+0.232.141.11
 
 Le délai pour répondre à la notification peut être prolongé si le déposant en
 fait la demande avant son expiration.
@@ -7160,13 +7347,11 @@ a)
 
 Si une copie de la demande antérieure dont la priorité est revendiquée dans
 la demande internationale est nécessaire à l’administration chargée de
-l’examen préliminaire international, le Bureau international la lui commu-
-
-110
-
-Traité de coopération en matière de brevets. R d’ex.
+l’examen préliminaire international, le Bureau international la lui commu113
 
 0.232.141.11
+
+Propriété industrielle
 
 nique à bref délai, sur requête. Si cette copie n’est pas remise à l’administration chargée de l’examen préliminaire international parce que le déposant ne
 s’est pas conformé aux prescriptions de la règle 17.1, et si ladite demande
@@ -7214,14 +7399,15 @@ en vertu du présent alinéa remplace toutes les revendications initialement
 déposées ou précédemment modifiées en vertu des art. 19 ou 34, selon le
 cas.
 
-111
+114
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 66.9
 
-Propriété industrielle
+0.232.141.11
 
-…47
+…55
 
 Règle 67
 67.1
@@ -7274,16 +7460,16 @@ pas satisfait à l’exigence d’unité de l’invention et décide d’inviter
 choix de ce dernier, à limiter les revendications ou à payer des taxes additionnelles,
 l’invitation
 
-47
-
-112
+55
 
 Abrogée par la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, avec effet au
 1er juil. 2011 (RO 2011 4311).
 
-Traité de coopération en matière de brevets. R d’ex.
+115
 
 0.232.141.11
+
+Propriété industrielle
 
 i)
 
@@ -7341,12 +7527,13 @@ préliminaire international le déclare. La taxe de réserve est remboursée au
 déposant si l’organe de réexamen mentionné à l’al. c) estime que la réserve
 était entièrement justifiée.
 
-113
+116
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 68.4
 
-Propriété industrielle
+0.232.141.11
 
 Procédure en cas de limitation insuffisante des revendications
 
@@ -7396,11 +7583,11 @@ pas nécessaire que cet office ou cette organisation intergouvernementale, en
 sa qualité d’administration chargée de la recherche internationale, établisse
 l’opinion écrite visée à la règle 43bis.1.
 
-114
-
-Traité de coopération en matière de brevets. R d’ex.
+117
 
 0.232.141.11
+
+Propriété industrielle
 
 c)
 
@@ -7457,12 +7644,13 @@ Définition
 Au sens de la présente règle, il faut entendre par «rapport» le rapport d’examen
 préliminaire international.
 
-115
+118
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 70.2
 
-Propriété industrielle
+0.232.141.11
 
 Base du rapport
 
@@ -7485,7 +7673,7 @@ comme si cette modification n’avait pas été faite, et le rapport l’indique
 indique également les raisons pour lesquelles ladite administration considère
 que la modification va au-delà dudit exposé.
 
-cbis)48 Si les revendications, la description ou les dessins ont été modifiés mais
+cbis)56 Si les revendications, la description ou les dessins ont été modifiés mais
 que la ou les feuilles de remplacement n’étaient pas accompagnées d’une
 lettre indiquant la base de la modification dans la demande telle qu’elle a été
 déposée, comme l’exige la règle 46.5.b)iii), la règle 46.5.b)iii) étant applicable en vertu de la règle 66.8.c), ou la règle 66.8.a), selon le cas, le rapport
@@ -7506,7 +7694,7 @@ l’indique, dans la mesure du possible, faute de quoi l’administration charg�
 de l’examen préliminaire international le notifie au Bureau international et
 celui-ci procède de la manière prévue dans les instructions administratives.
 
-f)49 Le rapport indique la date à laquelle une recherche complémentaire visée à
+f)57 Le rapport indique la date à laquelle une recherche complémentaire visée à
 la règle 66.1ter a été effectuée ou au contraire qu’aucune recherche complémentaire n’a été effectuée.
 70.3
 
@@ -7520,19 +7708,19 @@ l’identification de la demande internationale, le numéro de celle-ci, le nom 
 Dates
 
 Le rapport indique:
-48
-49
-
-116
+56
+57
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
 vigueur depuis le 1er juil. 2011 (RO 2011 4311).
 Introduite par la mod. adoptée par l’Assemblée du PCT le 2 oct. 2013, en vigueur depuis
 le 1er juil. 2014 (RO 2014 2387).
 
-Traité de coopération en matière de brevets. R d’ex.
+119
 
 0.232.141.11
+
+Propriété industrielle
 
 i)
 
@@ -7609,12 +7797,13 @@ faciles à imaginer sur la base de la consultation du document cité;
 iii) en règle générale, des explications doivent être données dans le cas prévu à
 la dernière phrase de la règle 70.6.b).
 
-117
+120
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 70.9
 
-Propriété industrielle
+0.232.141.11
 
 Divulgations non écrites
 
@@ -7662,11 +7851,11 @@ celles sur lesquelles il n’a pas porté. Le rapport contient les indications p
 règle 68.1, si l’administration chargée de l’examen préliminaire international a
 décidé de ne pas inviter le déposant à limiter les revendications ou à payer des taxes
 additionnelles.
-118
-
-Traité de coopération en matière de brevets. R d’ex.
+121
 
 0.232.141.11
+
+Propriété industrielle
 
 70.14 Fonctionnaire autorisé
 Le rapport indique le nom du fonctionnaire de l’administration chargée de l’examen
@@ -7681,10 +7870,7 @@ b)
 Le rapport porte le titre de «rapport préliminaire international sur la brevetabilité (chap. II du Traité de coopération en matière de brevets)» ainsi qu’une
 mention indiquant qu’il s’agit du rapport d’examen préliminaire international établi par l’administration chargée de l’examen préliminaire international.
 
-70.1650 Annexes du rapport
-
-50
-
+70.1658 Annexes du rapport
 a)
 
 Les feuilles de remplacement et lettres ci-après doivent être annexées au
@@ -7713,17 +7899,20 @@ Nonobstant l’al. a), chaque feuille de remplacement visée dans cet alinéa qu
 a été remplacée ou écartée et toute lettre visée dans cet alinéa portant sur une
 feuille ainsi remplacée ou écartée est aussi annexée au rapport lorsque:
 i) l’administration chargée de l’examen préliminaire international considère que la modification ultérieure, dans l’un ou l’autre cas de figure,
-va au-delà de l’exposé de l’invention figurant dans la demande internationale telle qu’elle a été déposée et le rapport contient l’indication visée à la règle 70.2.c),
+va au-delà de l’exposé de l’invention figurant dans la demande internationale telle qu’elle a été déposée et le rapport contient l’indication visée à la règle 70.2.c);
+
+58
+
+122
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
 vigueur depuis le 1er juil. 2011 (RO 2011 4311).
 
-119
+Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
 ii)
 
-Propriété industrielle
+0.232.141.11
 
 la modification, dans l’un ou l’autre cas de figure, n’était pas accompagnée d’une lettre indiquant la base de la modification dans la
 demande telle qu’elle a été déposée et le rapport est établi comme si la
@@ -7774,8 +7963,6 @@ Règle 72
 72.1
 a)
 
-120
-
 Traduction du rapport d’examen préliminaire international et
 de l’opinion écrite de l’administration chargée de la
 recherche internationale
@@ -7785,12 +7972,13 @@ Tout Etat élu peut exiger que le rapport d’examen préliminaire international
 établi dans une langue autre que la langue officielle ou l’une des langues
 officielles de son office national soit traduit en anglais.
 
-Traité de coopération en matière de brevets. R d’ex.
+123
 
+0.232.141.11
 b)
 72.2
 
-0.232.141.11
+Propriété industrielle
 
 Une telle exigence doit être notifiée au Bureau international, qui la publie à
 bref délai dans la gazette.
@@ -7846,9 +8034,11 @@ ii) si le rapport d’examen préliminaire international n’a pas été transmi
 Bureau international en vertu de la règle 71.1, transmet à bref délai à
 cet office une copie de l’opinion écrite établie par l’administration
 chargée de la recherche internationale en vertu de la règle 43bis.1.
-121
 
-0.232.141.11
+124
+
+Traité de coopération en matière de brevets. R d’ex.
+
 c)
 
 Si le déposant a retiré la demande d’examen préliminaire international ou
@@ -7860,7 +8050,7 @@ préliminaire international.
 Règle 74
 74.1
 
-Propriété industrielle
+0.232.141.11
 
 Traduction et transmission des annexes du rapport d’examen
 préliminaire international
@@ -7908,16 +8098,16 @@ Les règles 13ter.3, 20.8.c), 22.1.g), 47.1, 49, 49bis, 49ter et 51bis s’appli
 entendu que:
 i)
 
-122
-
 toute mention qui y est faite de l’office désigné ou de l’Etat désigné s’entend
 comme une mention de l’office élu ou de l’Etat élu, respectivement;
 
-Traité de coopération en matière de brevets. R d’ex.
+125
 
 0.232.141.11
 
-ii)51 toute mention qui y est faite de l’art. 22, de l’art. 23.2) ou de l’art. 24.2)
+Propriété industrielle
+
+ii)59 toute mention qui y est faite de l’art. 22, de l’art. 23.2) ou de l’art. 24.2)
 s’entend comme une mention de l’art. 39.1), de l’art. 40.2) ou de l’art. 39.3),
 respectivement;
 iii) les mots «des demandes internationales déposées» qui figurent à la
@@ -7931,6 +8121,8 @@ renvoi à la règle 61.2.d).
 
 Règle 77
 77.1
+
+Faculté selon l’art. 39.1)b)
 
 Exercice de la faculté
 
@@ -7959,16 +8151,16 @@ une date ultérieure, à cette date ultérieure.
 Règle 78
 78.1
 
-Modification des revendications, de la description et des dessins
-auprès des offices élus
-
 Délai
 
 a)
 
-51
+59
 
-Faculté selon l’art. 39.1)b)
+126
+
+Modification des revendications, de la description et des dessins
+auprès des offices élus
 
 Le déposant qui désire exercer le droit, accordé par l’art. 41, de modifier les
 revendications, la description et les dessins auprès de l’office élu en question
@@ -7983,12 +8175,11 @@ de l’Etat en cause le permet.
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 30 sept. 2014, en
 vigueur depuis le 1er juil. 2015 (RO 2015 4287).
 
-123
+Traité de coopération en matière de brevets. R d’ex.
 
-0.232.141.11
 b)
 
-Propriété industrielle
+0.232.141.11
 
 Dans tout Etat élu dont la législation nationale prévoit que l’examen ne
 commence que sur requête spéciale, la législation nationale peut prévoir que
@@ -8049,13 +8240,12 @@ l’événement considéré a eu lieu et expire, dans le mois ultérieur à pren
 toutefois, si le mois ultérieur à prendre en considération n’a pas de jour ayant le
 même quantième, le délai considéré expire le dernier jour de ce mois.
 
-124
-
-Traité de coopération en matière de brevets. R d’ex.
-
-80.3
+127
 
 0.232.141.11
+80.3
+
+Propriété industrielle
 
 Délais exprimés en jours
 
@@ -8118,12 +8308,13 @@ date qu’il porte, l’office national ou l’organisation intergouvernementale
 que le délai courant à compter de la date du document ou de la lettre est prorogé
 d’un nombre de jours égal au délai de réception de ce document ou de cette lettre
 au-delà de sept jours après la date qu’il porte.
-125
+128
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 80.7
 
-Propriété industrielle
+0.232.141.11
 
 Fin d’un jour ouvrable
 
@@ -8205,17 +8396,16 @@ Règle 82
 82.1
 a)
 
-126
-
 Perturbations dans le service postal
 
 Retards ou perte du courrier
 Toute partie intéressée peut faire la preuve qu’elle a posté le document ou la
 lettre cinq jours avant l’expiration du délai. Sauf lorsque le courrier par voie
-
-Traité de coopération en matière de brevets. R d’ex.
+129
 
 0.232.141.11
+
+Propriété industrielle
 
 terrestre ou maritime arrive normalement à destination dans les deux jours
 suivant son expédition, ou lorsqu’il n’y a pas de courrier par voie aérienne,
@@ -8260,14 +8450,15 @@ notification, ou
 ii) même si cet office ou cette organisation n’a pas envoyé au Bureau
 international de notification en vertu de l’al. d).
 
-127
+130
 
-0.232.141.11
+Traité de coopération en matière de brevets. R d’ex.
+
 82.2
 
-Propriété industrielle
+0.232.141.11
 
-…52
+…60
 
 Règle 82bis
 
@@ -8302,6 +8493,9 @@ Bureau international
 
 82ter.1 Erreurs concernant la date du dépôt international et la revendication de
 priorité
+
+60
+
 a)
 
 Si le déposant prouve à la satisfaction de tout office désigné ou élu que la
@@ -8319,16 +8513,14 @@ b)
 Lorsque la date du dépôt international a été attribuée par l’office récepteur
 en vertu de la règle 20.3.b)ii) ou 20.5.d) sur la base de l’incorporation par
 
-52
-
-128
-
 Abrogé par la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, avec effet au
 1er juil. 2012 (RO 2012 3541).
 
-Traité de coopération en matière de brevets. R d’ex.
+131
 
 0.232.141.11
+
+Propriété industrielle
 
 renvoi d’un élément ou d’une partie en vertu des règles 4.18 et 20.6, mais
 que l’office désigné ou élu constate
@@ -8360,31 +8552,31 @@ partie est considérée comme n’ayant pas été remise et cet office n’instr
 pas la demande internationale comme si la date du dépôt international avait
 été corrigée.
 
-Règle 82quater 53
+Règle 82quater 61
 
 Excuse de retard dans l’observation de délais
 
 82quater.1 Excuse de retard dans l’observation de délais
-a)54 Toute partie intéressée peut faire la preuve qu’un délai prévu dans le règlement d’exécution pour l’accomplissement d’un acte devant l’office récepteur, l’administration chargée de la recherche internationale, l’administration
+a)62 Toute partie intéressée peut faire la preuve qu’un délai prévu dans le règlement d’exécution pour l’accomplissement d’un acte devant l’office récepteur, l’administration chargée de la recherche internationale, l’administration
 indiquée pour la recherche supplémentaire, l’administration chargée de
 l’examen préliminaire international ou le Bureau international n’a pas été
 respecté en raison de guerre, de révolution, de désordre civil, de grève, de
-calamité naturelle, d’une indisponibilité générale des services de communi53
-54
+calamité naturelle, d’une indisponibilité générale des services de communi61
+62
+
+132
 
 Introduite par la mod. adoptée par l’Assemblée du PCT le 5 oct. 2011, en vigueur depuis
 le 1er juil. 2012 (RO 2012 3541).
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
 vigueur depuis le 1er juil. 2016 (RO 2016 3491). Cette mod. s’applique à également aux
-demandes internationales dont la date de dépôt international est antérieure au 1er juil.
-2016, lorsque l’événement visé à la règle 82quater.1a) modifiée se produit le 1er juil. 2016
-ou après cette date.
+demandes internationales dont la date de dépôt international est antérieure au
+1er juil. 2016, lorsque l’événement visé à la règle 82quater.1a) modifiée se produit le
+1er juil. 2016 ou après cette date.
 
-129
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
-
-Propriété industrielle
 
 cation électronique ou d’autres raisons semblables, dans la localité où la partie intéressée a son domicile, son siège ou sa résidence, et que les mesures
 nécessaires ont été prises dès que cela a été raisonnablement possible.
@@ -8446,9 +8638,11 @@ b)
 Une telle information lie le Bureau international, l’administration chargée de
 la recherche internationale ou l’administration chargée de l’examen préliminaire international, selon le cas.
 
-130
+133
 
-Traité de coopération en matière de brevets. R d’ex.
+0.232.141.11
+
+Propriété industrielle
 
 Partie E
 
@@ -8459,8 +8653,6 @@ Règle 84
 Dépenses des délégations
 
 84.1
-
-0.232.141.11
 
 Dépenses supportées par les gouvernements
 
@@ -8502,23 +8694,30 @@ aux administrations chargées de la recherche internationale et aux administrati
 
 iii) les notifications dont la publication est exigée par le traité ou le présent
 règlement d’exécution;
-iv) toutes informations fournies au Bureau international par les offices désignés
-ou élus, relatives à la question de savoir si les actes mentionnés aux art. 22
-ou 39 ont été accomplis à l’égard des demandes internationales désignant ou
-élisant l’office intéressé;
+iv)63 toutes informations concernant des actes accomplis dans les offices désignés
+et élus et notifiés au Bureau international en vertu de la règle 95.1, en rapport avec des demandes internationales publiées;
+
+63
+
+134
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande
+internationale dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure et également à toute demande internationale dont la date de dépôt international est
+antérieure au 1er juil. 2017, à l’égard de laquelle les actes visés à l’art. 22 ou à l’art. 39
+sont accomplis le 1er juil. 2017 ou après cette date.
+
+Traité de coopération en matière de brevets. R d’ex.
+
 v)
+
+86.2
+
+0.232.141.11
 
 toutes autres informations utiles prévues par les instructions administratives,
 pour autant que l’accès à de telles informations ne soit pas interdit selon le
 traité ou le présent règlement d’exécution.
-
-131
-
-0.232.141.11
-86.2
-
-Propriété industrielle
-
 Langues; forme et moyen de publication; délai
 
 a)
@@ -8576,8 +8775,14 @@ publiée, la gazette et toute autre publication d’intérêt général publiée
 international en relation avec le traité ou le présent règlement d’exécution aux administrations chargées de la recherche internationale, aux administrations chargées de
 l’examen préliminaire international et aux offices nationaux sur demande de l’administration ou de l’office intéressé. D’autres détails relatifs à la forme et au moyen de
 communication des publications sont fixés dans les instructions administratives.
+
+135
+
+0.232.141.11
 Règle 88
 88.1
+
+Propriété industrielle
 
 Modification du règlement d’exécution
 
@@ -8587,15 +8792,9 @@ La modification des dispositions ci-après du présent règlement d’exécution
 qu’aucun Etat ayant le droit de vote au sein de l’Assemblée ne vote contre la modification proposée:
 i)
 
-132
-
 règle 14.1 (taxe de transmission);
 
-Traité de coopération en matière de brevets. R d’ex.
-
 ii)
-
-0.232.141.11
 
 [supprimé]
 
@@ -8638,38 +8837,37 @@ communiquée à tous les Etats contractants deux mois au moins avant l’ouvertu
 la session de l’Assemblée qui doit prendre une décision au sujet de ladite proposition.
 Règle 89
 89.1
+a)
+
+136
 
 Instructions administratives
 
 Objet
-
-a)
-
 Les instructions administratives contiennent des dispositions concernant:
 i) les questions à l’égard desquelles le présent règlement d’exécution renvoie expressément auxdites instructions;
 ii) tous détails relatifs à l’application du présent règlement d’exécution.
 
+Traité de coopération en matière de brevets. R d’ex.
+
 b)
+
+89.2
+
+0.232.141.11
 
 Les instructions administratives ne peuvent être en contradiction avec le
 traité, le présent règlement d’exécution ou tout accord conclu par le Bureau
 international avec une administration chargée de la recherche internationale
 ou une administration chargée de l’examen préliminaire international.
+Source
 
-89.2
 a)
 
-Source
 Les instructions administratives sont rédigées et promulguées par le Directeur général, après consultation des offices récepteurs, des administrations
-
-133
-
-0.232.141.11
-
-Propriété industrielle
-
 chargées de la recherche internationale et des administrations chargées de
 l’examen préliminaire international.
+
 b)
 
 Elles peuvent être modifiées par le Directeur général après consultation des
@@ -8727,19 +8925,18 @@ déposées, en tout ou en partie, sous forme électronique ou par des moyens
 électroniques, y compris les dispositions et conditions applicables en ce qui
 concerne l’accusé de réception, les procédures relatives à l’attribution d’une
 date de dépôt international, les conditions matérielles et les conséquences de
+137
+
+0.232.141.11
+
+Propriété industrielle
+
 l’inobservation de ces conditions, la signature des documents, les moyens
 d’authentification des documents et d’identification des correspondants des
 offices et des administrations, et les modalités d’application des dispositions
 de l’art. 12 à l’égard de la copie pour l’office récepteur, de l’exemplaire original et de la copie de recherche, et peuvent prévoir différentes dispositions
 et conditions pour les demandes internationales déposées dans des langues
 différentes.
-
-134
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 d)
 
 Aucun office national ou organisation intergouvernementale n’est tenu de
@@ -8762,17 +8959,17 @@ d’une demande internationale, d’une notification, d’une communication, d�
 de correspondance ou d’un autre document d’un office national ou d’une organisation intergouvernementale à un autre office ou une autre organisation, cette communication peut, lorsque l’expéditeur et le destinataire en sont convenus, être effectuée
 sous forme électronique ou par des moyens électroniques.
 Règle 89ter
-89ter.1
 
 Copies sous forme électronique de documents déposés sur papier
 
-Copies sous forme électronique de documents déposés sur papier
-
+89ter.1 Copies sous forme électronique de documents déposés sur papier
 Tout office national ou organisation intergouvernementale peut prévoir que, lorsqu’une demande internationale ou un autre document relatif à une demande internationale est déposé sur papier, le déposant peut en remettre une copie sous forme
 électronique conformément aux instructions administratives.
 Règle 90
 90.1
 a)
+
+138
 
 Mandataires et représentants communs
 
@@ -8780,16 +8977,16 @@ Désignation d’un mandataire
 Le déposant peut désigner une personne qui a le droit d’exercer auprès de
 l’office national auprès duquel la demande internationale est déposée ou, si
 la demande internationale est déposée auprès du Bureau international, une
-personne qui a le droit d’exercer, en ce qui concerne la demande internationale, auprès du Bureau international agissant en tant qu’office récepteur,
-pour le représenter comme mandataire auprès de l’office récepteur, du
-Bureau international, de l’administration chargée de la recherche internationale, le cas échéant, de l’administration indiquée pour la recherche supplémentaire et de l’administration chargée de l’examen préliminaire international.
+personne qui a le droit d’exercer, en ce qui concerne la demande internatio-
 
-135
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
-b)
 
-Propriété industrielle
+nale, auprès du Bureau international agissant en tant qu’office récepteur,
+pour le représenter comme mandataire auprès de l’office récepteur, du
+Bureau international, de l’administration chargée de la recherche internationale, le cas échéant, de l’administration indiquée pour la recherche supplémentaire et de l’administration chargée de l’examen préliminaire international.
+b)
 
 Le déposant peut désigner une personne qui a le droit d’exercer auprès de
 l’office national ou de l’organisation intergouvernementale agissant en qualité d’administration chargée de la recherche internationale pour le représenter comme mandataire spécialement auprès de cette administration.
@@ -8824,30 +9021,27 @@ internationale, en qualité d’administration indiquée pour la recherche
 supplémentaire ou en qualité d’administration chargée de l’examen préliminaire international, selon le cas.
 
 90.2
-
-Représentant commun
-
 a)
 
+Représentant commun
 Lorsqu’il y a plusieurs déposants et qu’ils n’ont pas désigné un mandataire
 pour les représenter tous («mandataire commun») en vertu de la
+139
+
+0.232.141.11
+
+Propriété industrielle
+
 règle 90.1.a), l’un des déposants qui est habilité à déposer une demande
 internationale conformément à l’art. 9 peut être désigné par les autres déposants comme leur représentant commun.
-
 b)
 
 Lorsqu’il y a plusieurs déposants et qu’ils n’ont pas tous désigné un mandataire commun en vertu de la règle 90.1.a) ou un représentant commun en
 vertu de l’al. a), est considéré comme le représentant commun de tous les
-
-136
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 déposants celui d’entre eux qui, parmi ceux qui sont habilités, conformément
 à la règle 19.1, à déposer une demande internationale auprès de l’office
 récepteur, est nommé en premier dans la requête.
+
 90.3
 
 Effets des actes effectués par les mandataires et les représentants communs
@@ -8864,12 +9058,10 @@ Si plusieurs mandataires représentent le ou les mêmes déposants, tout acte
 effectué par l’un quelconque de ces mandataires ou à son intention a les
 effets d’un acte effectué par ledit ou lesdits déposants ou à leur intention.
 
-c)55 Sous réserve de la règle 90bis.5, deuxième phrase, tout acte effectué par un
+c)64 Sous réserve de la règle 90bis.5, deuxième phrase, tout acte effectué par un
 représentant commun ou son mandataire ou à leur intention a les effets d’un
 acte effectué par tous les déposants ou à leur intention.
 90.4
-
-55
 
 Mode de désignation d’un mandataire ou d’un représentant commun
 
@@ -8901,25 +9093,27 @@ Sous réserve de l’al. e), tout office récepteur, toute administration charg�
 la recherche internationale, toute administration compétente pour effectuer
 des recherches supplémentaires, toute administration chargée de l’examen
 préliminaire international et le Bureau international peuvent renoncer à
-l’exigence énoncée à l’al. b) selon laquelle un pouvoir distinct doit leur être
-remis, auquel cas l’al. c) ne s’applique pas.
 
-e)
+64
 
-Si le mandataire ou le représentant commun remet une déclaration de retrait
-visée aux règles 90bis.1 à 90bis.4, l’exigence énoncée à l’al. b) concernant un
-pouvoir distinct ne peut pas faire l’objet d’une renonciation selon l’al. d).
+140
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 30 sept. 2014, en
 vigueur depuis le 1er juil. 2015 (RO 2015 4287).
 
-137
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
+
+l’exigence énoncée à l’al. b) selon laquelle un pouvoir distinct doit leur être
+remis, auquel cas l’al. c) ne s’applique pas.
+e)
+
 90.5
 
-Propriété industrielle
-
+Si le mandataire ou le représentant commun remet une déclaration de retrait
+visée aux règles 90bis.1 à 90bis.4, l’exigence énoncée à l’al. b) concernant un
+pouvoir distinct ne peut pas faire l’objet d’une renonciation selon l’al. d).
 Pouvoir général
 
 a)
@@ -8947,7 +9141,7 @@ Tout office récepteur, toute administration chargée de la recherche internatio
 copie du pouvoir général doit être jointe, selon le cas, à la requête, à la
 demande d’examen préliminaire international ou à la déclaration séparée.
 
-d)56 Nonobstant l’al. c), si le mandataire remet une déclaration de retrait visée à
+d)65 Nonobstant l’al. c), si le mandataire remet une déclaration de retrait visée à
 l’une des règles 90bis.1 à 90bis.4 à l’office récepteur, à l’administration
 indiquée pour la recherche supplémentaire, à l’administration chargée de
 l’examen préliminaire international ou au Bureau international, selon le cas.
@@ -8958,28 +9152,28 @@ Révocation et renonciation
 
 a)
 
+65
+
 Toute désignation d’un mandataire ou d’un représentant commun peut être
 révoquée par les personnes qui ont procédé à la désignation ou par leurs
 ayants cause, auquel cas toute désignation d’un mandataire secondaire, qui a
 été faite en vertu de la règle 90.1.d) par un mandataire ainsi révoqué, est
 aussi considérée comme révoquée. Toute désignation d’un mandataire
-secondaire en vertu de la règle 90.1.d) peut aussi être révoquée par le déposant intéressé.
-
-b)
-
-Sauf indication contraire, la désignation d’un mandataire en vertu de la
-règle 90.1.a) a pour effet de révoquer toute désignation antérieure d’un mandataire faite en vertu de la même règle.
-
-56
-
-138
 
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 30 sept. 2014, en
 vigueur depuis le 1er juil. 2015 (RO 2015 4287).
 
-Traité de coopération en matière de brevets. R d’ex.
+141
 
 0.232.141.11
+
+Propriété industrielle
+
+secondaire en vertu de la règle 90.1.d) peut aussi être révoquée par le déposant intéressé.
+b)
+
+Sauf indication contraire, la désignation d’un mandataire en vertu de la
+règle 90.1.a) a pour effet de révoquer toute désignation antérieure d’un mandataire faite en vertu de la même règle.
 
 c)
 
@@ -8996,10 +9190,12 @@ e)
 La règle 90.4.b) et c) s’applique mutatis mutandis à tout document qui contient une révocation ou renonciation effectuée en vertu de la présente règle.
 
 Règle 90bis
+90bis.1
 
 Retraits
 
-90bis.1 Retrait de la demande internationale
+Retrait de la demande internationale
+
 a)
 
 Le déposant peut retirer la demande internationale à tout moment avant
@@ -9042,16 +9238,16 @@ Le retrait est effectif dès réception d’une déclaration, adressée par le d
 l’art. 39.1) s’applique, à l’administration chargée de l’examen préliminaire
 international.
 
+142
+
+Traité de coopération en matière de brevets. R d’ex.
+
 e)
-
-Il n’est pas procédé à la publication internationale de la désignation si la déclaration de retrait envoyée par le déposant ou transmise par l’office récepteur ou l’administration chargée de l’examen préliminaire international parvient au Bureau international avant l’achèvement de la préparation technique
-de la publication internationale.
-
-139
 
 0.232.141.11
 
-Propriété industrielle
+Il n’est pas procédé à la publication internationale de la désignation si la déclaration de retrait envoyée par le déposant ou transmise par l’office récepteur ou l’administration chargée de l’examen préliminaire international parvient au Bureau international avant l’achèvement de la préparation technique
+de la publication internationale.
 
 90bis.3 Retrait de revendications de priorité
 a)
@@ -9100,6 +9296,12 @@ déclaration ne parvient pas à l’administration indiquée pour la recherche
 supplémentaire à temps pour empêcher la transmission du rapport ou de la
 déclaration visée à l’al. a), la communication de ce rapport ou de cette déclaration selon l’art. 20.1) applicable en vertu de la règle 45bis.8.b) est néanmoins effectuée.
 
+143
+
+0.232.141.11
+
+Propriété industrielle
+
 90bis.4 Retrait de la demande d’examen préliminaire international ou d’élections
 a)
 
@@ -9111,17 +9313,11 @@ b)
 
 Le retrait est effectif dès réception d’une déclaration, adressée par le déposant au Bureau international.
 
-140
-
-Traité de coopération en matière de brevets. R d’ex.
-
 c)
-
-0.232.141.11
 
 Si la déclaration de retrait est remise par le déposant à l’administration chargée de l’examen préliminaire international, celle-ci y inscrit la date de réception et transmet la déclaration à bref délai au Bureau international. La déclaration est réputée avoir été remise au Bureau international à ladite date.
 
-90bis.557 Signature
+90bis.566 Signature
 Toute déclaration de retrait visée dans l’une des règles 90bis.1 à 90bis.4 doit être
 signée par le déposant ou, s’il y a plusieurs déposants, par chacun d’eux. Un déposant qui est considéré comme étant le représentant commun en vertu de la règle
 90.2.b) n’est pas habilité à signer une telle déclaration au nom des autres déposants.
@@ -9158,29 +9354,29 @@ b)
 
 La notification visée à l’al. a) est publiée à bref délai par le Bureau international dans la gazette et a effet à l’égard des demandes internationales déposées plus d’un mois après la date de cette publication.
 
+66
+
+144
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 9 oct. 2012, en vigueur
+depuis le 1er janv. 2013 (RO 2013 823).
+
+Traité de coopération en matière de brevets. R d’ex.
+
 Règle 91
 91.1
+
+0.232.141.11
+
+Rectification d’erreurs évidentes figurant dans la demande
+internationale ou dans d’autres documents
 
 Rectification d’erreurs évidentes
 
 a)
 
-57
-
-Rectification d’erreurs évidentes figurant dans la demande
-internationale ou dans d’autres documents
-
 Une erreur évidente figurant dans la demande internationale ou dans un autre
 document présenté par le déposant peut être rectifiée conformément à la présente règle si le déposant le demande.
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 9 oct. 2012, en vigueur
-depuis le 1er janv. 2013 (RO 2013 823).
-
-141
-
-0.232.141.11
-
-Propriété industrielle
 
 b)
 
@@ -9222,25 +9418,23 @@ correction ou le document en question, ainsi que tout autre document soumis
 avec la requête, la correction ou le document, selon le cas, tout document de
 priorité à l’égard de la demande internationale qui peut être consulté par
 l’administration conformément aux instructions administratives et tout autre
+145
+
+0.232.141.11
+
+Propriété industrielle
+
 document figurant dans le dossier de la demande internationale détenu par
 l’administration à la date applicable en vertu de l’al. f).
-
 f)
 
 Aux fins des al. c) et e), la date applicable est la suivante:
 i) en cas d’erreur dans une partie de la demande internationale telle
 qu’elle a été déposée – la date du dépôt international;
 ii) en cas d’erreur dans un document autre que la demande internationale
-telle qu’elle a été déposée, y compris dans une correction ou une modi-
-
-142
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
-fication apportée à la demande internationale – la date à laquelle le
+telle qu’elle a été déposée, y compris dans une correction ou une modification apportée à la demande internationale – la date à laquelle le
 document a été remis.
+
 g)
 
 Une erreur n’est pas rectifiable en vertu de la présente règle
@@ -9273,18 +9467,22 @@ Une requête en rectification en vertu de la règle 91.1 doit être présentée 
 l’administration compétente dans un délai de 26 mois à compter de la date de priorité. Elle doit préciser l’erreur à rectifier et la rectification proposée et peut, au choix
 du déposant, contenir une explication succincte. La règle 26.4 s’applique, mutatis mutandis, à la procédure à suivre pour indiquer la rectification proposée.
 91.3
-
-Autorisation et effet des rectifications
-
 a)
 
+146
+
+Autorisation et effet des rectifications
 L’administration compétente décide à bref délai soit d’autoriser soit de refuser d’autoriser une rectification en vertu de la règle 91.1 et notifie à bref
 délai sa décision au déposant et au Bureau international, en la motivant s’il
 s’agit d’un refus. Le Bureau international procède de la manière prévue dans
 les instructions administratives, y compris, le cas échéant, en notifiant son
 autorisation ou son refus à l’office récepteur, à l’administration chargée de la
-recherche internationale, à l’administration chargée de l’examen préliminaire international et aux offices désignés et élus.
 
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+recherche internationale, à l’administration chargée de l’examen préliminaire international et aux offices désignés et élus.
 b)
 
 Lorsque la rectification d’une erreur évidente a été autorisée en vertu de la
@@ -9295,17 +9493,8 @@ c)
 
 Lorsque la rectification d’une erreur évidente a été autorisée, elle prend
 effet:
-
-143
-
-0.232.141.11
-i)
-ii)
-
-Propriété industrielle
-
-en cas d’erreur dans la demande internationale telle qu’elle a été déposée, à la date du dépôt international;
-en cas d’erreur dans un document autre que la demande internationale
+i) en cas d’erreur dans la demande internationale telle qu’elle a été déposée, à la date du dépôt international;
+ii) en cas d’erreur dans un document autre que la demande internationale
 telle qu’elle a été déposée, y compris dans une correction ou une modification apportée à la demande internationale, à la date à laquelle ce
 document a été remis.
 
@@ -9339,18 +9528,22 @@ l’intention de l’office de ne pas tenir compte de la rectification.
 
 Règle 92
 92.1
+a)
 
 Correspondance
 
 Lettre d’accompagnement et signature
-
-a)
-
 Tout document, autre que la demande internationale elle-même, soumis par
 le déposant au cours de la procédure internationale prévue dans le traité et le
 présent règlement d’exécution, doit – s’il ne constitue pas une lettre – être
 accompagné d’une lettre permettant d’identifier la demande internationale
 qu’il concerne. La lettre doit être signée du déposant.
+
+147
+
+0.232.141.11
+
+Propriété industrielle
 
 b)
 
@@ -9359,26 +9552,20 @@ avisé et invité à remédier à l’omission dans le délai fixé dans l’inv
 délai ainsi fixé doit être raisonnable en l’espèce; même si le délai ainsi fixé
 expire après le délai applicable à la remise du document (ou même si ce dernier délai est déjà expiré), il ne peut être inférieur à dix jours ni supérieur à
 un mois à compter de l’envoi de l’invitation; s’il est remédié à l’omission
-dans le délai fixé dans l’invitation, il n’est pas tenu compte de cette omis-
+dans le délai fixé dans l’invitation, il n’est pas tenu compte de cette omission; sinon, le déposant est avisé que le document n’est pas pris en considération.
 
-144
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
-sion; sinon, le déposant est avisé que le document n’est pas pris en considération.
 c)
-
-92.2
 
 Si l’inobservation des conditions prévues à l’al. a) n’a pas été relevée, et si le
 document est pris en considération dans la procédure internationale,
 l’inobservation de ces conditions est sans effet pour la poursuite de cette
 procédure.
+
+92.2
+
 Langues
 
-a)58 Sous réserve des règles 55.1 et 55.3 et de l’al. b) de la présente règle, toute
+a)67 Sous réserve des règles 55.1 et 55.3 et de l’al. b) de la présente règle, toute
 lettre ou tout document remis par le déposant à l’administration chargée de
 la recherche internationale ou à l’administration chargée de l’examen préliminaire international doit être rédigé dans la même langue que la demande
 internationale qu’il concerne. Cependant, si une traduction de la demande
@@ -9393,7 +9580,7 @@ c)
 
 [Supprimé]
 
-d)59 Toute lettre du déposant au Bureau international doit être rédigée en français, en anglais ou dans toute autre langue de publication autorisée par les
+d)68 Toute lettre du déposant au Bureau international doit être rédigée en français, en anglais ou dans toute autre langue de publication autorisée par les
 instructions administratives.
 e)
 
@@ -9406,7 +9593,22 @@ Expéditions postales effectuées par les offices nationaux et les organisations
 intergouvernementales
 
 Tout document ou lettre émanant d’un office national ou d’une organisation intergouvernementale ou transmis par eux et constituant un événement à partir duquel
-court un délai en vertu du traité ou du présent règlement d’exécution doit être expédié par courrier aérien; le courrier par voie terrestre ou maritime peut être utilisé à la
+court un délai en vertu du traité ou du présent règlement d’exécution doit être expé67
+68
+
+148
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
+vigueur depuis le 1er juil. 2011 (RO 2011 4311).
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2016 (RO 2016 3491). Cette mod s’applique également à la correspondance reçue par le Bureau international le 1er juil. 2016 ou après cette date concernant des demandes internationales dont la date de dépôt international est antérieure au
+1er juil. 2016, dans les conditions prévues lors de la publication des instructions administratives adoptées au titre de cette règle.
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+dié par courrier aérien; le courrier par voie terrestre ou maritime peut être utilisé à la
 place du courrier aérien, soit lorsqu’il arrive normalement à destination dans les
 deux jours suivant l’expédition, soit lorsqu’il n’y a pas de courrier aérien.
 92.4
@@ -9415,31 +9617,12 @@ Utilisation de télégraphes, téléimprimeurs, télécopieurs, etc.
 
 a)
 
-58
-59
-
 Un document constituant la demande internationale, et tout document ou
-correspondance ultérieurs s’y rapportant, peuvent, nonobstant les disposi-
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 29 sept. 2010, en
-vigueur depuis le 1er juil. 2011 (RO 2011 4311).
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
-vigueur depuis le 1er juil. 2016 (RO 2016 3491). Cette mod s’applique également à la
-correspondance reçue par le Bureau international le 1er juil. 2016 ou après cette date
-concernant des demandes internationales dont la date de dépôt international est antérieure
-au 1er juil. 2016, dans les conditions prévues lors de la publication des instructions
-administratives adoptées au titre de cette règle.
-
-145
-
-0.232.141.11
-
-Propriété industrielle
-
-tions des règles 11.14 et 92.1.a), mais sous réserve de ce qui est indiqué à
+correspondance ultérieurs s’y rapportant, peuvent, nonobstant les dispositions des règles 11.14 et 92.1.a), mais sous réserve de ce qui est indiqué à
 l’al. h), être transmis, dans la mesure où cela est réalisable, par télégraphe,
 téléimprimeur ou télécopieur ou par tout autre moyen de communication
 aboutissant au dépôt d’un document imprimé ou écrit.
+
 b)
 
 Une signature figurant sur un document transmis par télécopieur est reconnue aux fins du traité et du présent règlement d’exécution comme une signature en bonne et due forme.
@@ -9480,27 +9663,24 @@ f)
 
 Lorsque la remise de l’original d’un document n’est pas exigée en vertu de
 l’al. d) mais que l’office national ou l’organisation intergouvernementale
+149
+
+0.232.141.11
+
+Propriété industrielle
+
 estime nécessaire de recevoir l’original dudit document, il peut adresser au
 déposant une invitation conformément à l’al. e)ii).
-
 g)
 
 Si le déposant ne se conforme pas à l’invitation visée à l’al. e)ii) ou f),
 i) lorsque le document en question est la demande internationale, celle-ci
 est considérée comme retirée et l’office récepteur déclare qu’elle est
 retirée;
-
-146
-
-Traité de coopération en matière de brevets. R d’ex.
-
-ii)
-h)
-
-0.232.141.11
-
-lorsque le document en question est un document postérieur à la
+ii) lorsque le document en question est un document postérieur à la
 demande internationale, il est considéré comme n’ayant pas été remis.
+
+h)
 
 Aucun office national ni aucune organisation intergouvernementale n’est tenu d’accepter la remise d’un document par un moyen visé à l’al. a) à moins
 qu’il ait notifié au Bureau international le fait qu’il est disposé à recevoir un
@@ -9552,7 +9732,13 @@ b)
 
 Les dossiers et registres de base du Bureau international sont conservés indéfiniment.
 
+150
+
+Traité de coopération en matière de brevets. R d’ex.
+
 93.3
+
+0.232.141.11
 
 Administrations chargées de la recherche internationale et administrations
 chargées de l’examen préliminaire international
@@ -9560,13 +9746,7 @@ chargées de l’examen préliminaire international
 Chaque administration chargée de la recherche internationale et chaque administration chargée de l’examen préliminaire international conserve le dossier de chaque
 demande internationale pendant dix années au moins à compter de la date du dépôt
 international.
-
-147
-
-0.232.141.11
 93.4
-
-Propriété industrielle
 
 Reproductions
 
@@ -9575,13 +9755,11 @@ sous forme de reproductions photographiques, électroniques ou autres, à condit
 que ces reproductions permettent le respect des obligations énoncées aux règles 93.1
 à 93.3 quant à la conservation des dossiers, copies et registres.
 Règle 93bis
-93bis.1
 
 Mode de communication des documents
 
-Communication sur demande; communication par l’intermédiaire d’une
+93bis.1 Communication sur demande; communication par l’intermédiaire d’une
 bibliothèque numérique
-
 a)
 
 Lorsque le traité, le présent règlement d’exécution ou les instructions administratives prévoient la communication, la notification ou la transmission
@@ -9601,22 +9779,46 @@ sous forme électronique, conformément aux instructions administratives,
 auprès d’une bibliothèque numérique où ledit office est habilité à se procurer
 ce document.
 
-Règle 9460
+151
+
+0.232.141.11
+Règle 9469
 94.1
+
+Propriété industrielle
+
+Accès aux dossiers
 
 Accès au dossier détenu par le Bureau international
 
 a)
 
-60
-
-148
-
-Accès aux dossiers
-
 Sur requête du déposant ou de toute personne autorisée par le déposant, le
 Bureau international délivre, contre remboursement du coût du service, des
 copies de tout document contenu dans son dossier.
+
+b)70 Le Bureau international, sur requête de toute personne mais pas avant la
+publication internationale de la demande internationale, et sous réserve de
+l’art. 38 et des al. d) à g), délivre des copies de tout document contenu dans
+son dossier. La délivrance de copies peut être subordonnée au remboursement du coût du service.
+c)71 Sur requête d’un office élu, le Bureau international délivre au nom de cet
+office des copies du rapport d’examen préliminaire international en vertu de
+l’al. b). Le Bureau international publie à bref délai dans la gazette les informations relatives à toute requête de ce type.72
+d)73 Le Bureau international ne permet pas l’accès à tout renseignement contenu
+dans son dossier qui a été exclu de la publication en vertu de la règle 48.2.l)
+et à tout document contenu dans son dossier en rapport avec une requête
+soumise en vertu de cette règle.
+
+69
+
+70
+71
+
+72
+
+73
+
+152
 
 Note de l’éditeur: La règle 94 en vigueur à partir du 1er juil. 1998 s’applique seulement
 aux demandes internationales déposées le 1er juil. 1998 ou ultérieurement. La règle 94 en
@@ -9631,45 +9833,6 @@ international et l’administration chargée de l’examen préliminaire interna
 contre remboursement du coût du service, des copies de tout document contenu dans le
 dossier de la demande internationale ou de la prétendue demande internationale du
 déposant.»
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
-b)61 Le Bureau international, sur requête de toute personne mais pas avant la
-publication internationale de la demande internationale, et sous réserve de
-l’art. 38 et des al. d) à g), délivre des copies de tout document contenu dans
-son dossier. La délivrance de copies peut être subordonnée au remboursement du coût du service.
-c)62 Sur requête d’un office élu, le Bureau international délivre au nom de cet
-office des copies du rapport d’examen préliminaire international en vertu de
-l’al. b). Le Bureau international publie à bref délai dans la gazette les informations relatives à toute requête de ce type.63
-d)64 Le Bureau international ne permet pas l’accès à tout renseignement contenu
-dans son dossier qui a été exclu de la publication en vertu de la règle 48.2.l)
-et à tout document contenu dans son dossier en rapport avec une requête
-soumise en vertu de cette règle.
-e)65 Sur requête motivée du déposant, le Bureau international ne permet pas
-l’accès à tout renseignement contenu dans son dossier et à tout document
-contenu dans son dossier en rapport avec cette requête, s’il constate que
-i) ce renseignement ne sert manifestement pas à informer le public sur la
-demande internationale;
-ii) l’accès du public à ce renseignement porterait clairement atteinte aux
-intérêts personnels ou économiques d’une personne donnée, et
-iii) l’intérêt du public d’avoir accès à ce renseignement ne prévaut pas.
-La règle 26.4 s’applique mutatis mutandis quant à la procédure à suivre par
-le déposant pour présenter les renseignements faisant l’objet d’une requête
-soumise en vertu du présent alinéa.
-f)66 Lorsque le Bureau international a exclu l’accès par le public aux renseignements visés à l’al. d) ou e) et que ces renseignements figurent aussi dans le
-dossier de la demande internationale détenu par l’office récepteur, l’administration chargée de la recherche internationale, l’administration indiquée
-pour la recherche supplémentaire ou l’administration chargée de l’examen
-61
-62
-
-63
-
-64
-65
-66
-
 Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
 vigueur depuis le 1er juil. 2016 (RO 2016 3491).
 Note de l’éditeur: La règle 94.1.c) en vigueur à partir du 1er janv. 2004 s’applique aux
@@ -9683,23 +9846,37 @@ nom sont aussi publiées sur le site Internet de l’OMPI à l’adresse suivant
 www.wipo.int/pct/fr/texts/access_iper.html.
 Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
 le 1er juil. 2016 (RO 2016 3491).
-Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
 
-149
+Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
-Propriété industrielle
-
+e)74 Sur requête motivée du déposant, le Bureau international ne permet pas
+l’accès à tout renseignement contenu dans son dossier et à tout document
+contenu dans son dossier en rapport avec cette requête, s’il constate que
+i) ce renseignement ne sert manifestement pas à informer le public sur la
+demande internationale;
+ii) l’accès du public à ce renseignement porterait clairement atteinte aux
+intérêts personnels ou économiques d’une personne donnée, et
+iii) l’intérêt du public d’avoir accès à ce renseignement ne prévaut pas.
+La règle 26.4 s’applique mutatis mutandis quant à la procédure à suivre par
+le déposant pour présenter les renseignements faisant l’objet d’une requête
+soumise en vertu du présent alinéa.
+f)75 Lorsque le Bureau international a exclu l’accès par le public aux renseignements visés à l’al. d) ou e) et que ces renseignements figurent aussi dans le
+dossier de la demande internationale détenu par l’office récepteur, l’administration chargée de la recherche internationale, l’administration indiquée
+pour la recherche supplémentaire ou l’administration chargée de l’examen
 préliminaire international, le Bureau international en informe à bref délai cet
 office ou cette administration.
-g)67 Le Bureau international ne permet pas l’accès à tout document contenu dans
+g)76 Le Bureau international ne permet pas l’accès à tout document contenu dans
 son dossier qui a été établi uniquement pour un usage interne par le Bureau
 international.
 94.1bis Accès au dossier détenu par l’office récepteur
+
+74
+75
+76
+77
+
 a)
 
 Sur requête du déposant ou de toute personne autorisée par le déposant,
@@ -9719,7 +9896,22 @@ c)
 
 L’office récepteur ne permet pas l’accès visé à l’al. b) à tout renseignement
 au sujet duquel le Bureau international l’a informé qu’il a été exclu de la publication conformément à la règle 48.2.l) ou que le public n’y a pas accès
-conformément à la règle 94.1.d) ou e).68
+conformément à la règle 94.1.d) ou e).77
+
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+
+153
+
+0.232.141.11
+
+Propriété industrielle
 
 94.1ter Accès au dossier détenu par l’administration chargée de la recherche
 internationale
@@ -9748,24 +9940,7 @@ règle 94.1.d) ou e).
 d)
 
 Les al. a) à c) s’appliquent mutatis mutandis à l’administration indiquée pour
-la recherche supplémentaire.69
-
-67
-68
-69
-
-150
-
-Introduite par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
+la recherche supplémentaire.78
 
 94.2
 
@@ -9790,14 +9965,28 @@ c)
 L’administration chargée de l’examen préliminaire international ne permet
 pas l’accès visé à l’al. b) à tout renseignement au sujet duquel le Bureau international l’a informée qu’il a été exclu de la publication conformément à la
 règle 48.2.l) ou que le public n’y a pas accès conformément à la
-règle 94.1.d) ou e).70
+règle 94.1.d) ou e).79
 
 94.2bis Accès au dossier détenu par l’office désigné
 Si la législation nationale applicable par un office désigné autorise l’accès de tiers au
 dossier d’une demande nationale, cet office peut donner accès à tout document ayant
 trait à la demande internationale contenu dans son dossier, dans la même mesure que
-le prévoit la législation nationale en ce qui concerne l’accès au dossier d’une demande nationale, mais pas avant celle des dates visées à l’art. 30.2)a) qui intervient
-la première. La délivrance de copies de documents peut être subordonnée au remboursement du coût du service.71
+le prévoit la législation nationale en ce qui concerne l’accès au dossier d’une de78
+79
+
+154
+
+Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2016 (RO 2016 3491).
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
+mande nationale, mais pas avant celle des dates visées à l’art. 30.2)a) qui intervient
+la première. La délivrance de copies de documents peut être subordonnée au remboursement du coût du service.80
 94.3
 
 Accès au dossier détenu par l’office élu
@@ -9808,37 +9997,60 @@ trait à la demande internationale, y compris à tout document se rapportant à
 l’examen préliminaire international, contenu dans son dossier, dans la même mesure
 que le prévoit la législation nationale en ce qui concerne l’accès au dossier d’une
 demande nationale, mais pas avant celle des dates visées à l’art. 30.2)a) qui intervient la première. La délivrance de copies de documents peut être subordonnée au
-remboursement du coût du service.72
-
-70
-71
-72
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
-vigueur depuis le 1er juil. 2016 (RO 2016 3491).
-Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
-le 1er juil. 2016 (RO 2016 3491).
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
-vigueur depuis le 1er juil. 2016 (RO 2016 3491).
-
-151
-
-0.232.141.11
-Règle 95
+remboursement du coût du service.81
+Règle 9582
 95.1
 
-Propriété industrielle
+Informations et traductions fournies par les offices désignés et élus
 
-Obtention de copies de traductions
+Informations concernant des actes accomplis dans les offices désignés et
+élus
+
+Tout office désigné ou élu doit notifier au Bureau international les informations
+ci-après concernant une demande internationale dans un délai de deux mois à compter de la date à laquelle l’un des actes ci-après a été accompli, ou dès que cela est
+raisonnablement possible après l’expiration de ce délai:
+i)
+
+après que le déposant a accompli les actes visés aux art. 22 ou 39, la date à
+laquelle le déposant a accompli ces actes et le numéro de demande nationale
+qui a été attribué à la demande internationale;
+
+ii)
+
+lorsque l’office désigné ou élu publie expressément la demande internationale en vertu de sa législation ou de sa pratique nationale, le numéro et la
+date de cette publication nationale;
+
+iii) lorsqu’un brevet est délivré, la date de délivrance du brevet et, lorsque
+l’office désigné ou élu publie expressément la demande internationale sous
+la forme sous laquelle elle est acceptée en vertu de sa législation nationale,
+le numéro et la date de cette publication nationale.
+95.2
 
 Obtention de copies de traductions
 
 a)
 
+80
+81
+82
+
 Sur requête du Bureau international, tout office désigné ou élu lui délivre
 une copie de la traduction de la demande internationale communiquée audit
 office par le déposant.
 
+Introduit par la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en vigueur depuis
+le 1er juil. 2016 (RO 2016 3491).
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2016 (RO 2016 3491).
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 14 oct. 2015, en
+vigueur depuis le 1er juil. 2017 (RO 2017 3521). Cette mod. s’applique à toute demande
+internationale dont la date de dépôt international est le 1er juil. 2017 ou une date postérieure et également à toute demande internationale dont la date de dépôt international est
+antérieure au 1er juil. 2017, à l’égard de laquelle les actes visés à l’art. 22 ou à l’art. 39
+sont accomplis le 1er juil. 2017 ou après cette date.
+
+155
+
+0.232.141.11
 b)
 
 Le Bureau international peut, sur requête et contre remboursement du coût,
@@ -9848,6 +10060,8 @@ l’al. a).
 Règle 96
 96.1
 
+Propriété industrielle
+
 Barème de taxes
 
 Barème de taxes reproduit en annexe au règlement d’exécution
@@ -9855,13 +10069,13 @@ Barème de taxes reproduit en annexe au règlement d’exécution
 Le montant des taxes visées aux règles 15, 45bis.2 et 57 est exprimé en monnaie
 suisse. Il est indiqué dans le barème de taxes annexé au présent règlement d’exécution et qui en fait partie intégrante.
 
-152
+156
 
 0.232.141.11
 
 Traité de coopération en matière de brevets. R d’ex.
 
-Annexe73
+Annexe83
 
 Barème de taxes
 Taxes
@@ -9891,16 +10105,32 @@ Réductions
 
 4. La taxe internationale de dépôt est réduite du
 montant suivant si la demande internationale
-est, conformément aux instructions administratives, déposée:
+est, conformément aux instructions
+administratives, déposée:
 a) sous forme électronique, la requête n’étant
 pas en format à codage de caractères:
 100 francs suisses
-b) sous forme électronique, la requête étant en
-format à codage de caractères:
+b) sous forme électronique, la requête étant
+en format à codage de caractères:
 200 francs suisses
-c) sous forme électronique, la requête, la description, les revendications et l’abrégé
+c) sous forme électronique, la requête, la
+description, les revendications et l’abrégé
 étant en format à codage de caractères:
 300 francs suisses
+
+83
+
+Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 30 sept. 2014, en
+vigueur depuis le 1er juil. 2015 (RO 2015 4287).
+
+157
+
+0.232.141.11
+
+Propriété industrielle
+
+Réductions
+
 5. La taxe internationale de dépôt prévue au point 1 (compte tenu, le cas échéant, de
 la réduction prévue au point 4), la taxe de traitement de la recherche supplémentaire prévue au point 2 et la taxe de traitement prévue au point 3 sont réduites de
 90 % si la demande internationale est déposée par:
@@ -9913,17 +10143,6 @@ ressortissants et les résidents qui sont des personnes physiques ont déposé
 moins de 10 demandes internationales par an (pour un million de personnes)
 ou moins de 50 demandes internationales par an (en chiffres absolus) d’après
 les données les plus récentes publiées par le Bureau international concernant
-73
-
-Nouvelle teneur selon la mod. adoptée par l’Assemblée du PCT le 30 sept. 2014, en
-vigueur depuis le 1er juil. 2015 (RO 2015 4287).
-
-153
-
-0.232.141.11
-
-Propriété industrielle
-
 le nombre moyen de dépôts annuels sur cinq ans; ou
 b) un déposant, personne physique ou non, qui est ressortissant d’un Etat, et est
 domicilié dans un Etat, qui figure sur la liste des Etats classés par l’Organisation des Nations Unies dans la catégorie des pays les moins avancés,
@@ -9933,7 +10152,7 @@ critères énoncés au point 5.a) ou au point 5.b). Les listes d’Etats visées
 conformément aux directives données par l’Assemblée. Les critères énoncés aux
 points 5.a) et 5.b) sont réexaminés par l’Assemblée au moins tous les cinq ans.
 
-154
+158
 
 Traité de coopération en matière de brevets. R d’ex.
 
@@ -9975,13 +10194,13 @@ régionaux
 4.14bis Choix de l’administration chargée de la recherche
 internationale
 4.15 Signature
-155
+4.16 Translittération et traduction de certains mots
+159
 
 0.232.141.11
 
 Propriété industrielle
 
-4.16 Translittération et traduction de certains mots
 4.17 Déclarations relatives aux exigences nationales visées à la
 règle 51bis.1.a)i) à v)
 4.18 Déclaration d’incorporation par renvoi
@@ -10020,13 +10239,13 @@ Règle 11 Conditions matérielles de la demande internationale
 11.8 Numérotation des lignes
 11.9 Modes d’écriture des textes
 11.10 Dessins, formules et tableaux dans les textes
-156
+11.11 Textes dans les dessins
+160
 
 Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
-11.11 Textes dans les dessins
 11.12 Corrections, etc.
 11.13 Conditions spéciales pour les dessins
 11.14 Documents ultérieurs
@@ -10039,10 +10258,13 @@ recherche internationale et de la publication internationale
 12.2 Langue des changements apportés à la demande internationale
 12.3 Traduction aux fins de la recherche internationale
 12.4 Traduction aux fins de la publication internationale
-Règle 12bis Copie des résultats d’une recherche antérieure et d’une
-demande antérieure; traduction
-12bis.1 Copie des résultats d’une recherche antérieure et d’une
-demande antérieure; traduction
+Règle 12bis Communication par le déposant de documents relatifs
+à une recherche antérieure
+12bis.1 Remise par le déposant de documents relatifs à une recherche
+antérieure en cas de requête selon la règle 4.12
+12bis.2 Invitation par l’administration chargée de la recherche internationale
+à remettre des documents relatifs à une recherche antérieure en cas de
+requête selon la règle 4.12
 Règle 13 Unité de l’invention
 13.1 Exigence
 13.2 Cas dans lesquels l’exigence d’unité de l’invention est réputée
@@ -10063,15 +10285,15 @@ auprès d’institutions de dépôt non notifiées
 13bis.6 Remise d’échantillons
 13bis.7 Exigences nationales: notification et publication
 Règle 13ter Listage des séquences de nucléotides ou d’acides aminés
-13ter.1 Procédure au sein de l’administration chargée de la recherche
-internationale
 
-157
+161
 
 0.232.141.11
 
 Propriété industrielle
 
+13ter.1 Procédure au sein de l’administration chargée de la recherche
+internationale
 13ter.2 Procédure au sein de l’administration chargée de l’examen
 préliminaire international
 13ter.3 Listage des séquences pour l’office désigné
@@ -10109,15 +10331,15 @@ récepteur
 Règle 20 Date du dépôt international
 20.1 Constatation en vertu de l’art. 11.1)
 20.2 Constatation positive en vertu de l’art. 11.1)
-20.3 Irrégularités en vertu de l’art. 11.1)
-20.4 Constatation négative en vertu de l’art. 11.1)
 
-158
+162
 
 Traité de coopération en matière de brevets. R d’ex.
 
 0.232.141.11
 
+20.3 Irrégularités en vertu de l’art. 11.1)
+20.4 Constatation négative en vertu de l’art. 11.1)
 20.5 Parties manquantes
 20.6 Confirmation de l’incorporation par renvoi d’éléments ou de
 parties
@@ -10133,6 +10355,12 @@ Règle 22 Transmission de l’exemplaire original et de la traduction
 Règle 23 Transmission de la copie de recherche, de la traduction et du
 listage des séquences
 23.1 Procédure
+Règle 23bis Transmission de documents relatifs à une recherche
+ou un classement antérieurs
+23bis.1 Transmission de documents relatifs à une recherche antérieure
+en cas de requête selon la règle 4.12
+23bis.2 Transmission de documents relatifs à une recherche ou un
+classement antérieurs aux fins de la règle 41.2
 Règle 24 Réception de l’exemplaire original par le Bureau international
 24.1 [Supprimée]
 24.2 Notification de la réception de l’exemplaire original
@@ -10150,6 +10378,12 @@ internationale auprès de l’office récepteur
 la règle 11
 26.3ter Invitation à corriger des irrégularités en vertu de l’art. 3.4)i)
 26.4 Procédure
+163
+
+0.232.141.11
+
+Propriété industrielle
+
 26.5 Décision de l’office récepteur
 Règle 26bis Correction ou adjonction de revendications de priorité
 26bis.1 Correction ou adjonction de revendications de priorité
@@ -10157,13 +10391,6 @@ Règle 26bis Correction ou adjonction de revendications de priorité
 26bis.3 Restauration du droit de priorité par l’office récepteur
 Règle 26ter Correction ou adjonction de déclarations selon la règle 4.17
 26.1 Correction ou adjonction de déclarations
-
-159
-
-0.232.141.11
-
-Propriété industrielle
-
 26ter.2 Traitement des déclarations
 Règle 27 Défaut de paiement de taxes
 27.1 Taxes
@@ -10196,6 +10423,13 @@ Règle 35 Administration compétente chargée de la recherche
 internationale
 35.1 Lorsqu’une seule administration chargée de la recherche
 internationale est compétente
+
+164
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 35.2 Lorsque plusieurs administrations chargées de la recherche
 internationale sont compétentes
 35.3 Lorsque le Bureau international est office récepteur en vertu de la
@@ -10203,13 +10437,6 @@ règle 19.1.a)iii)
 Règle 36 Exigences minimales pour les administrations chargées de la
 recherche internationale
 36.1 Définition des exigences minimales
-
-160
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 Règle 37 Titre manquant ou défectueux
 37.1 Titre manquant
 37.2 Etablissement du titre
@@ -10222,8 +10449,12 @@ Règle 39 Objet selon l’art. 17.2)a)i)
 Règle 40 Absence d’unité de l’invention (recherche internationale)
 40.1 Invitation à payer des taxes additionnelles; délai
 40.2 Taxes additionnelles
-Règle 41 Prise en considération des résultats d’une recherche antérieure
-41.1 Prise en considération des résultats d’une recherche antérieure
+Règle 41 Prise en considération des résultats d’une recherche et
+d’un classement antérieurs
+41.1 Prise en considération des résultats d’une recherche antérieure en
+cas de requête selon la règle 4.12
+41.2 Prise en considération des résultats d’une recherche et d’un
+classement antérieurs dans d’autres cas
 Règle 42 Délai pour la recherche internationale
 42.1 Délai pour la recherche internationale
 Règle 43 Rapport de recherche internationale
@@ -10238,6 +10469,13 @@ Règle 43 Rapport de recherche internationale
 43.8 Fonctionnaire autorisé
 43.9 Eléments supplémentaires
 43.10 Forme
+
+165
+
+0.232.141.11
+
+Propriété industrielle
+
 Règle 43bis Opinion écrite de l’administration chargée de la recherche
 internationale
 43bis.1 Opinion écrite
@@ -10249,12 +10487,6 @@ l’opinion écrite, etc.
 Règle 44bis [Supprimée]
 Règle 44ter Caractère confidentiel de l’opinion écrite, du rapport, de la
 traduction et des observations
-161
-
-0.232.141.11
-
-Propriété industrielle
-
 44ter.1 Caractère confidentiel
 Règle 45 Traduction du rapport de recherche internationale
 45.1 Langues
@@ -10284,6 +10516,12 @@ Règle 47 Communication aux offices désignés
 47.1 Procédure
 47.2 Copies
 47.3 Langues
+166
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 47.4 Requête expresse selon l’art. 23.2) avant la publication
 internationale
 Règle 48 Publication internationale
@@ -10295,12 +10533,6 @@ Règle 48 Publication internationale
 48.6 Publication de certains faits
 Règle 49 Copie, traduction et taxe selon l’art. 22
 49.1 Notification
-162
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 49.2 Langues
 49.3 Déclarations selon l’art. 19; indications selon la règle 13bis.4
 49.4 Utilisation d’un formulaire national
@@ -10330,6 +10562,12 @@ Règle 52 Modification des revendications, de la description et des dessins
 auprès des offices désignés
 52.1 Délai
 
+167
+
+0.232.141.11
+
+Propriété industrielle
+
 Partie C: Règles relatives au chapitre II du traité
 Règle 53 Demande d’examen préliminaire international
 53.1 Forme
@@ -10339,13 +10577,6 @@ Règle 53 Demande d’examen préliminaire international
 53.5 Mandataire ou représentant commun
 53.6 Identification de la demande internationale
 53.7 Election d’Etats
-
-163
-
-0.232.141.11
-
-Propriété industrielle
-
 53.8 Signature
 53.9 Déclaration concernant les modifications
 Règle 54 Déposant autorisé à présenter une demande d’examen
@@ -10376,6 +10607,12 @@ Règle 58 Taxe d’examen préliminaire
 58.2 [Supprimée]
 58.3 Remboursement
 Règle 58bis Prorogation des délais de paiement des taxes
+168
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 58bis.1 Invitation par l’administration chargée de l’examen
 préliminaire international
 58bis.2 Taxe pour paiement tardif
@@ -10385,13 +10622,6 @@ international
 l’art. 31.2)a)
 59.2 Demandes d’examen préliminaire international visées à
 l’art. 31.2)b)
-
-164
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 59.3 Transmission de la demande d’examen préliminaire international
 à l’administration compétente
 Règle 60 Irrégularités dans la demande d’examen préliminaire
@@ -10424,6 +10654,12 @@ international
 64.1 Etat de la technique
 64.2 Divulgations non écrites
 64.3 Certains documents publiés
+169
+
+0.232.141.11
+
+Propriété industrielle
+
 Règle 65 Activité inventive ou non-évidence
 65.1 Relation avec l’état de la technique
 65.2 Date pertinente
@@ -10432,13 +10668,6 @@ préliminaire international
 66.1 Base de l’examen préliminaire international
 66.1bis Opinion écrite de l’administration chargée de la recherche
 internationale
-
-165
-
-0.232.141.11
-
-Propriété industrielle
-
 66.2 Opinion écrite de l’administration chargée de l’examen
 préliminaire international
 66.3 Réponse formelle à l’administration chargée de l’examen
@@ -10471,6 +10700,12 @@ d’examen préliminaire international)
 70.2 Base du rapport
 70.3 Identification
 70.4 Dates
+170
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 70.5 Classification
 70.6 Déclaration selon l’art. 35.2)
 70.7 Citations selon l’art. 35.2)
@@ -10479,12 +10714,6 @@ d’examen préliminaire international)
 70.10 Certains documents publiés
 70.11 Mention de modifications
 70.12 Mention de certaines irrégularités et d’autres éléments
-166
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 70.13 Remarques concernant l’unité de l’invention
 70.14 Fonctionnaire autorisé
 70.15 Forme; titre
@@ -10517,6 +10746,12 @@ règles aux procédures au sein des offices élus
 76.4 Délai pour la traduction du document de priorité
 76.5 Application de certaines règles aux procédures au sein des offices
 élus
+171
+
+0.232.141.11
+
+Propriété industrielle
+
 Règle 77 Faculté selon l’art. 39.1)b)
 77.1 Exercice de la faculté
 Règle 78 Modification des revendications, de la description et des dessins
@@ -10524,12 +10759,6 @@ auprès des offices élus
 78.1 Délai
 78.2 [Supprimée]
 78.3 Modèles d’utilité
-
-167
-
-0.232.141.11
-
-Propriété industrielle
 
 Partie D: Règles relatives au chapitre III du traité
 Règle 79 Calendrier
@@ -10561,6 +10790,13 @@ revendication de priorité
 Règle 82quater Excuse de retard dans l’observation de délais
 82quater.1 Excuse de retard dans l’observation de délais.
 Règle 83 Droit d’exercer auprès d’administrations internationales
+
+172
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 83.1 Preuve du droit
 83.1bis Cas où le Bureau international est l’office récepteur
 83.2 Information
@@ -10568,13 +10804,6 @@ Règle 83 Droit d’exercer auprès d’administrations internationales
 Partie E: Règles relatives au chapitre V du traité
 Règle 84 Dépenses des délégations
 84.1 Dépenses supportées par les gouvernements
-
-168
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 Règle 85 Quorum non atteint à l’Assemblée
 85.1 Vote par correspondance
 Règle 86 Gazette
@@ -10605,6 +10834,13 @@ moyens électroniques
 89bis.3 Communication entre offices
 Règle 89ter Copies sous forme électronique de documents déposés sur
 papier
+
+173
+
+0.232.141.11
+
+Propriété industrielle
+
 89ter.1 Copies sous forme électronique de documents déposés sur
 papier
 Règle 90 Mandataires et représentants communs
@@ -10614,12 +10850,6 @@ Règle 90 Mandataires et représentants communs
 communs ou à leur intention
 90.4 Mode de désignation d’un mandataire ou d’un représentant
 commun
-169
-
-0.232.141.11
-
-Propriété industrielle
-
 90.5 Pouvoir général
 90.6 Révocation et renonciation
 Règle 90bis Retraits
@@ -10651,6 +10881,12 @@ Règle 93 Dossiers et registres
 93.2 Bureau international
 93.3 Administrations chargées de la recherche internationale et
 administrations chargées de l’examen préliminaire international
+174
+
+Traité de coopération en matière de brevets. R d’ex.
+
+0.232.141.11
+
 93.4 Reproductions
 Règle 93bis Mode de communication des documents
 93bis.1 Communication sur demande; communication par
@@ -10658,30 +10894,26 @@ l’intermédiaire d’une bibliothèque numérique
 Règle 94 Accès aux dossiers
 94.1 Accès au dossier détenu par le Bureau international
 94.1bis Accès au dossier détenu par l’office récepteur
-
-170
-
-Traité de coopération en matière de brevets. R d’ex.
-
-0.232.141.11
-
 94.1ter Accès au dossier détenu par l’administration chargée de la
 recherche internationale
 94.2 Accès au dossier détenu par l’administration chargée de l’examen
 préliminaire international
 94.2bis Accès au dossier détenu par l’office désigné
 94.3 Accès au dossier détenu par l’office élu
-Règle 95 Obtention de copies de traductions
-95.1 Obtention de copies de traductions
+Règle 95 Informations et traductions fournies par les offices désignés et
+élus
+95.1 Informations concernant des actes accomplis dans les offices
+désignés et élus
+95.2 Obtention de copies de traductions
 Règle 96 Barème de taxes
 96.1 Barème de taxes reproduit en annexe au règlement d’exécution
 Annexe
 Barème de taxes
 
-171
+175
 
 0.232.141.11
 
-172
+176
 
 Propriété industrielle
