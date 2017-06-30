@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4230/show_as_json"
+version: "2017-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Januar 2017)
+Vom 12. Dezember 1989 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -73,11 +73,11 @@ beschliesst:
 
 <sup>2</sup> Bleibt ein Heimplatz wegen vorübergehenden Spitalaufenthalts frei, wird während höchstens 60 Tagen die Reservationstaxe berücksichtigt. Längere Freihaltungen werden bei Bezügerinnen und Bezügern von AHV-Leistungen nur mit Zustimmung des Gesundheitsdepartements, Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern von IV-Leistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales und Umwelt, Abteilung Behindertenhilfe, anerkannt. \*
 
-###### § 8 \* Nichtvertragsheime
+###### § 8 Nichtvertragsheime \*
 
-<sup>1</sup> Für Aufenthalte in Nichtvertragsheimen kann für Unterkunft und Verpflegung ein nachgewiesener Aufwand von höchstens CHF 79, unter Einbezug der Leichtpflege von höchstens CHF 105, unter Einbezug von mittlerer Pflege von CHF 132 und unter Einbezug von voller Pflege von höchstens CHF 158 pro Tag berücksichtigt werden.
+<sup>1</sup> Für Aufenthalte in Nichtvertragsheimen kann für Unterkunft, Verpflegung und Betreuung höchstens 130 Franken pro Tag und für die Pflege ein allfälliger Eigenbeitrag von höchstens 21.60 Franken pro Tag berücksichtigt werden. \*
 
-<sup>2</sup> Der Pflegebedarf gemäss Abs. 1 ist anhand eines anerkannten Pflegebedarfserfassungssystems nachzuweisen. Das Amt für Sozialbeiträge kann die Berücksichtigung der erhöhten Taxe von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen.
+<sup>2</sup> Der Pflegebedarf gemäss Abs. 1 ist anhand eines anerkannten Pflegebedarfserfassungssystems nachzuweisen. Das Amt für Sozialbeiträge kann die Berücksichtigung der erhöhten Taxe von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig machen. \*
 
 ###### § 9 \* …
 
@@ -199,8 +199,6 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1990 wirksam.
 
-Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2017 wirksam.
-
 KB 30.12.1989
 
 # Änderungstabelle - Nach Beschluss
@@ -224,7 +222,8 @@ KB 30.12.1989
 | 18.12.2007 | 01.01.2008 | § 4 Abs. 1 | geändert | - |
 | 18.12.2007 | 01.01.2008 | § 4 Abs. 2 | geändert | - |
 | 18.12.2007 | 01.01.2008 | § 5 | eingefügt | - |
-| 18.12.2007 | 01.01.2008 | § 8 | eingefügt | - |
+| 18.12.2007 | 01.01.2008 | § 8 | Titel geändert | - |
+| 18.12.2007 | 01.01.2008 | § 8 Abs. 2 | geändert | - |
 | 18.12.2007 | 01.01.2008 | § 9 | aufgehoben | - |
 | 18.12.2007 | 01.01.2008 | § 10 | eingefügt | - |
 | 18.12.2007 | 01.01.2008 | § 11 | aufgehoben | - |
@@ -241,6 +240,7 @@ KB 30.12.1989
 | 09.12.2014 | 01.01.2015 | § 12 | totalrevidiert | - |
 | 29.11.2016 | 01.01.2017 | § 5 Abs. 2 | geändert | KB 29.12.2016 |
 | 27.06.2017 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 13.09.2017 |
+| 27.06.2017 | 01.07.2017 | § 8 Abs. 1 | geändert | KB 13.09.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -260,7 +260,9 @@ KB 30.12.1989
 | § 5 Abs. 2 | 29.11.2016 | 01.01.2017 | geändert | KB 29.12.2016 |
 | § 6 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 7 Abs. 2 | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 8 | 18.12.2007 | 01.01.2008 | eingefügt | - |
+| § 8 | 18.12.2007 | 01.01.2008 | Titel geändert | - |
+| § 8 Abs. 1 | 27.06.2017 | 01.07.2017 | geändert | KB 13.09.2017 |
+| § 8 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
 | § 9 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 10 | 18.12.2007 | 01.01.2008 | eingefügt | - |
 | § 11 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
