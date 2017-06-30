@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/40006/it"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/40012/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.110
 
 Ordinanza cantonale sulle foreste (OCFo)
-del 3 dicembre 2012 (stato 1 gennaio 2016)
+del 3 dicembre 2012 (stato 1 luglio 2017)
 
 emanata dal Governo il 3 dicembre 2012
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e gli art. 9, 14 cpv. 1, 25, 35, 42 e
@@ -30,9 +30,9 @@ Art. 2
 1
 Quale compensazione in natura vengono di regola riconosciute le estensioni naturali del bosco e le superfici rimboschite volontariamente. Per i rimboschimenti devono essere utilizzate piante adatte al luogo.
 2
-Nel caso di dissodamenti con una durata superiore a dieci anni, l'Ufficio può far
-menzionare nel registro fondiario l'obbligo di compensazione. Le spese del registro
-fondiario sono a carico del richiedente.
+Nel caso di dissodamenti con una durata superiore a dieci anni, di misure a favore
+della protezione della natura e del paesaggio nonché di rimboschimento compensativo a posteriori a seguito di destinazione a un'altra utilizzazione conformemente
+all'articolo 7 capoverso 4 della legge federale sulle foreste, l'Ufficio può far menzio nare nel registro fondiario l'obbligo di compensazione. Le spese del registro fondiario sono a carico del richiedente. *
 Art. 3
 
 Garanzia
@@ -203,8 +203,10 @@ Art. 19
 Danni alla foresta
 1. Concetto
 1
-Si è in presenza di danni alla foresta quando alberi e arbusti sono direttamente o in direttamente influenzati dall'uomo, da organismi e virus o da eventi naturali in modo
-tale che non sono più garantite le funzioni della foresta.
+Sono considerati danni al bosco i danni che pregiudicano notevolmente il bosco
+nelle sue funzioni e che sono provocati da: *
+a) * eventi naturali come tempeste, incendi boschivi o siccità;
+b) * organismi nocivi come determinati virus, batteri, vermi, insetti, funghi o piante.
 Art. 20
 2. Vigilanza
 1
@@ -247,6 +249,9 @@ non rientrano nei piani per la cura della selvaggina.
 2
 La pascolazione in boschi pascolati, su pascoli boscati o in selve non è considerata
 utilizzazione nociva.
+3
+Per quanto riguarda il divieto di foraggiamento della selvaggina vale l'articolo 29a
+della legge cantonale sulla caccia. La rimozione di mangiatoie per la selvaggina illegali si conforma all'articolo 29c della legge cantonale sulla caccia. *
 Art. 25
 Sostanze pericolose per l'ambiente
 1
@@ -279,15 +284,14 @@ Principio
 1
 Dev'essere garantita la rigenerazione naturale della foresta con sufficienti alberi
 adatti al luogo.
+6
+
+920.110
 Art. 30
 Boschi pascolati e selve
 1
 I boschi pascolati sono superfici boschive che servono anche alla pascolazione.
-6
-
-920.110
 2
-
 Le selve sono zone boscate di castagni e noci che servono contemporaneamente al
 ricavo di legna, frutta e fieno oppure come pascoli.
 Art. 31
@@ -333,7 +337,6 @@ Art. 35
 1
 Le riserve forestali di protezione vengono di regola delimitate nel quadro dei piani
 di sviluppo forestale. *
-
 7
 
 920.110
@@ -519,6 +522,11 @@ Decisione
 08.09.2015
 08.09.2015
 08.09.2015
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
 
 12
 
@@ -531,6 +539,11 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Elemento
 atto normativo
@@ -541,6 +554,11 @@ Art. 15 cpv. 3
 Art. 15 cpv. 4
 Art. 35 cpv. 1
 Art. 53a
+Art. 2 cpv. 2
+Art. 19 cpv. 1
+Art. 19 cpv. 1, a)
+Art. 19 cpv. 1, b)
+Art. 24 cpv. 3
 
 Cambiamento
 prima versione
@@ -551,6 +569,11 @@ introduzione
 introduzione
 modifica
 introduzione
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-034
@@ -560,42 +583,67 @@ Rimando AGS
 2015-034
 2015-034
 2015-034
+2017-018
+2017-018
+2017-018
+2017-018
+2017-018
 
 920.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 2
 Art. 8a
 Art. 15 cpv. 1
 Art. 15 cpv. 2
 Art. 15 cpv. 3
 Art. 15 cpv. 4
+Art. 19 cpv. 1
+Art. 19 cpv. 1, a)
+Art. 19 cpv. 1, b)
+Art. 24 cpv. 3
 Art. 35 cpv. 1
 Art. 53a
 
 Decisione
 03.12.2012
+25.04.2017
 08.09.2015
 08.09.2015
 08.09.2015
 08.09.2015
 08.09.2015
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
 08.09.2015
 08.09.2015
 
 Entrata in vigore
 01.01.2013
+01.07.2017
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 01.01.2016
 01.01.2016
 
 Cambiamento
 prima versione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
 introduzione
 modifica
 introduzione
@@ -605,11 +653,16 @@ modifica
 introduzione
 
 Rimando AGS
+2017-018
 2015-034
 2015-034
 2015-034
 2015-034
 2015-034
+2017-018
+2017-018
+2017-018
+2017-018
 2015-034
 2015-034
 
