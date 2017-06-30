@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "801.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 octobre 2009 sur l'Association vaudoise d'aide et de soins à domicile"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/88429e5a-3195-4717-bdec-fab07b3eb3e3/html"
+version: "2017-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/801.11.1?id=67b520a7-0294-4dc6-9ca7-ce8c3bc6b13f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22678"
 format: "portal-html"
 ---
@@ -51,7 +51,7 @@ arrête
 
 ###### Art. 6 Composition du conseil d'administration (art. 10 loi)[^4]
 
-<sup>1</sup> Les deux représentants de l'Etat au sein du conseil d'administration de l'AVASAD sont le chef du Service de la santé publique et le chef du Service des assurances sociales et de l'hébergement. Ils peuvent se faire représenter en cas d'impossibilité, par la personne qu'ils auront désignée.
+<sup>1</sup> Les deux représentants de l'Etat au sein du conseil d'administration de l'AVASAD sont, sur proposition du chef du département, désignés par le Conseil d'Etat. Ils peuvent se faire représenter en cas d'impossibilité par la personne qu'ils auront désignée.
 
 ###### Art. 7 Relations entre le Conseil d'Etat et le conseil d'administration (art. 11 loi)
 
