@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.24"
 title: "Convention collective pour la retraite anticipée dans la métallurgie du bâtiment"
 lang: "fr"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/173100/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/190603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31205"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ J 1 50.24
 
 Tableau historique
 du 3 mai 2004
-(Entrée en vigueur : 1 er juillet 2004)
+(Entrée en vigueur : 1er juillet 2004)
 
 Conclue entre :
 l’Association des Maîtres Ferblantiers et Installateurs Sanitaires du canton de Genève (AMFIS)
@@ -96,19 +96,19 @@ b) un montant complémentaire servant à participer au financement de la cotisat
 c) un montant complémentaire servant à participer au financement des bonifications vieillesse 2 e pilier;
 d) des prestations de remplacement dans les cas de rigueur.
 Article 10 Rente de base temporaire
+
 1 Le droit aux prestations de retraite anticipée prend naissance au plus tôt 4 ans avant l’âge ordinaire de la retraite au sens de la LAVS.
 Pour avoir droit à des prestations, l’assuré doit remplir les conditions cumulatives suivantes :
 a) il a travaillé dans le canton de Genève, en qualité de personnel d’exploitation, dans une entreprise visée par le champ d’application de la CCRAMB pendant au moins 240 mois
 et de manière ininterrompue pendant les 10 dernières années précédant le versement des prestations;
 b) il renonce définitivement à toute activité lucrative, sous réserve de l’article 13. (2)
 2 Le travailleur qui a travaillé à Genève les 10 dernières années précédant le versement des prestations en qualité de personnel d’exploitation dans une entreprise visée par le champ
-
 d’application de la CCRAMB, mais qui ne remplit pas le critère d’occupation de 240 mois, peut faire valoir son droit à une rente temporaire réduite proportionnellement.
 3 Le droit à la rente temporaire cesse dès que le travailleur atteint l’âge ordinaire de la retraite au sens de la LAVS. (2)
 Article 11(2) Rente de base temporaire complète
 La rente temporaire complète s’élève à 75% de la moyenne du salaire déterminant au sens de l’AVS acquis en exerçant en qualité de personnel d’exploitation dans une entreprise visée
-par le champ d’application de la CCRAMB au cours des deux dernières années précédant le versement de la rente temporaire, mais au maximum 4 850 F par mois et au minimum
-3 850 F par mois.
+par le champ d’application de la CCRAMB au cours des deux dernières années précédant le versement de la rente temporaire, mais au maximum 4 850 francs par mois et au minimum
+3 850 francs par mois.
 Article 12 Rente de base temporaire réduite
 La rente temporaire du travailleur qui a travaillé les 10 dernières années précédant le versement des prestations en qualité de personnel d’exploitation dans une entreprise visée par le
 champ d’application de la CCRAMB, mais qui ne remplit pas le critère d’occupation de 240 mois sera réduite de 1/240e par mois manquant.
@@ -126,7 +126,8 @@ proportionnellement.
 Article 16 Maintien de l’affiliation à l’institution de prévoyance
 L’ayant-droit doit indiquer à la Fondation RAMB s’il peut maintenir son affiliation à son institution de prévoyance professionnelle ou s’il doit s’affilier auprès d’une autre institution de librepassage.
 Article 17 Participation au financement de la cotisation AVS
-1 Afin d’éviter des lacunes de cotisations, la Fondation RAMB participe au financement de la cotisation AVS à hauteur de 180 F par mois. Ce montant est payé directement à l’ayantdroit de la rente s’il est domicilié en Suisse.
+1 Afin d’éviter des lacunes de cotisations, la Fondation RAMB participe au financement de la cotisation AVS à hauteur de 180 francs par mois. Ce montant est payé directement à
+l’ayant-droit de la rente s’il est domicilié en Suisse.
 2 Si le bénéficiaire de la rente est domicilié à l’étranger, ce montant est versé à son institution de prévoyance professionnelle ou sur un compte de libre-passage.
 3 En cas de versement de rente temporaire réduite, cette participation est réduite proportionnellement.
 Article 18 Prestations de remplacement dans les cas de rigueur
@@ -149,7 +150,7 @@ elles lui confèrent tous les droits nécessaires.
 3 La Fondation a la responsabilité des contrôles. Elle peut confier à des tiers les activités de contrôle, notamment aux commissions paritaires professionnelles des métiers de la
 Métallurgie du bâtiment à Genève.
 Article 22 Sanctions en cas de violation de la convention
-1 La violation des obligations découlant de la présente convention peut être sanctionnée par les instances d’application par une amende conventionnelle de 10 000 F au plus par
+1 La violation des obligations découlant de la présente convention peut être sanctionnée par les instances d’application par une amende conventionnelle de 10 000 francs au plus par
 infraction.
 2 Le montant de l’amende est arrêté notamment selon les critères suivants :
 a) gravité de la faute;
@@ -171,17 +172,17 @@ Article 24 Travailleurs ayant été occupés dans des entreprises non convention
 faire valoir leur droit aux prestations avant l’entrée en vigueur de l’extension de la présente Convention.
 2 Les travailleurs pour lesquels la condition d’occupation de 20 ans est réalisée car ils ont été occupés durant cette période dans des entreprises non conventionnées, ne pourront pas
 faire valoir leur droit à la rente temporaire complète avant l’entrée en vigueur de l’extension de la présente Convention.
+
 3 Le droit à la rente temporaire complète ne sera en aucun cas rétroactif.
 
 6. Dispositions finales
 Article 25 Entrée en vigueur et durée de la convention
-1 La CCRAMB entre en vigueur le 1 er juillet 2004, avec le règlement de la Fondation RAMB, mais au plus tôt lorsque l’Autorité de surveillance des fondations et des institutions de
-prévoyance aura approuvé ces documents.
+1 La CCRAMB entre en vigueur le 1 er juillet 2004, avec le règlement de la Fondation RAMB, mais au plus tôt lorsque l’Autorité cantonale de surveillance des fondations aura approuvé
+ce dernier document.(3)
 2 La CCRAMB est conclue pour une durée indéterminée. Elle peut être résiliée par lettre recommandée pour le 30 juin de chaque année par les parties contractantes en respectant un
 délai de 6 mois, la première fois en juin 2009.
 3 La date d’entrée en vigueur des modifications décidées lors de la séance du conseil de fondation du 10 décembre 2012 est la même que celle de l’arrêté du Conseil d’Etat genevois
 en étendant le champ d’application.(2)
-
 Genève, le 3 mai 2004
 
 RSG
@@ -202,10 +203,13 @@ Entrée en vigueur
 
 29.06.2011
 19.06.2013
+10.05.2017
 
 01.09.2011
 01.09.2013
+01.07.2017
 
 Modifications :
 1. n.t. : 11
 2. n. : 25/3; n.t. : 5, 8, 10/1, 10/3, 11, 18/1
+3. n.t. : 25/1
