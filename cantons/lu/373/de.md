@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "373"
 title: "Verordnung über den Gebührenbezug im Zivilschutz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/54275/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/54277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10202"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 373
 Verordnung
 über den Gebührenbezug im Zivilschutz
-vom 24. Juni 1988 (Stand 1. Januar 2004)
+vom 24. Juni 1988 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, und § 194
@@ -43,8 +43,8 @@ Die Bemessung der Gebühr erfolgt nach festen Ansätzen oder nach Zeitaufwand.
 
 2
 
-Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von 100
-Franken pro Person auszugehen. *
+Wird die Gebühr nach Zeitaufwand berechnet, ist von einem Stundenansatz von
+120 Franken pro Person auszugehen. *
 
 1
 2
@@ -79,33 +79,25 @@ Für jede Verfügung wird eine Gebühr von mindestens 200 Franken erhoben.
 
 Abnahmegebühren
 Für die Abnahme der Schutzräume beträgt die Gebühr je nach Anzahl der Schutzplätze:
-a.
-bis 25:
-Fr. 100.–
-b.
-bei 26–50:
-Fr. 120.–
-c.
-bei 51–75:
-Fr. 140.–
-d.
-bei 76–100:
-Fr. 150.–
-e.
-bei 101–150:
-Fr. 175.–
-f.
-bei 151–200:
-Fr. 200.–
+a. * bis 50:
+Fr. 250.–
+b. * bei 51–100:
+Fr. 280.–
+c. * bei 101–150:
+Fr. 350.–
+d. * bei 151–200:
+Fr. 380.–
+e. * …
+f. * …
 2
-Für jede Nachkontrolle wird eine Gebühr von 100 Franken erhoben.
+Für jede Nachkontrolle wird eine Gebühr von mindestens 200 Franken erhoben. *
 1
 
 § 7*
 
 Nachkontrolle bei periodischer Schutzraumkontrolle
 Für jede Nachkontrolle der kantonalen Behörde, die nach der periodischen Schutzraumkontrolle durch die Organe des Zivilschutzes der Gemeinden nötig wird, beträgt die
-Gebühr 100 Franken.
+Gebühr mindestens 200 Franken. *
 1
 
 3…*
@@ -144,11 +136,20 @@ Element
 Erlass
 Ingress
 § 3 Abs. 2
+§ 3 Abs. 2
 §4
 Titel 2
 §5
 §6
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, b.
+§ 6 Abs. 1, c.
+§ 6 Abs. 1, d.
+§ 6 Abs. 1, e.
+§ 6 Abs. 1, f.
+§ 6 Abs. 2
 §7
+§ 7 Abs. 1
 Titel 3
 §8
 §9
@@ -157,11 +158,20 @@ Beschlussdatum
 24.06.1988
 16.12.1997
 16.12.2003
+30.05.2017
 16.12.1997
 16.12.1997
 16.12.2003
 16.12.2003
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
 16.12.2003
+30.05.2017
 16.06.1995
 16.06.1995
 16.06.1995
@@ -170,11 +180,20 @@ Inkrafttreten
 01.09.1988
 01.01.1998
 01.01.2004
+01.07.2017
 01.01.1998
 01.01.1998
 01.01.2004
 01.01.2004
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 01.01.2004
+01.07.2017
 01.07.1995
 01.07.1995
 01.07.1995
@@ -188,6 +207,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -196,11 +224,20 @@ Fundstelle G
 G 1988 113
 G 1997 451
 G 2003 411
+G 2017-060
 G 1997 451
 G 1997 451
 G 2003 411
 G 2003 411
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
 G 2003 411
+G 2017-060
 G 1995 250
 G 1995 250
 G 1995 250
@@ -222,6 +259,15 @@ Beschlussdatum
 16.12.2003
 16.12.2003
 16.12.2003
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
+30.05.2017
 
 Inkrafttreten
 01.09.1988
@@ -235,6 +281,15 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -248,6 +303,15 @@ Titel 2
 §5
 §6
 §7
+§ 3 Abs. 2
+§ 6 Abs. 1, a.
+§ 6 Abs. 1, b.
+§ 6 Abs. 1, c.
+§ 6 Abs. 1, d.
+§ 6 Abs. 1, e.
+§ 6 Abs. 1, f.
+§ 6 Abs. 2
+§ 7 Abs. 1
 
 Änderung
 Erstfassung
@@ -259,6 +323,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 
@@ -274,3 +347,12 @@ G 2003 411
 G 2003 411
 G 2003 411
 G 2003 411
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
+G 2017-060
