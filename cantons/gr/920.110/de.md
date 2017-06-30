@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/40006/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/40012/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.110
 
 Kantonale Waldverordnung (KWaV)
-Vom 3. Dezember 2012 (Stand 1. Januar 2016)
+Vom 3. Dezember 2012 (Stand 1. Juli 2017)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1), Art. 9, 14 Abs. 1, 25, 35, 42
 und 56 Abs. 2 des kantonalen Waldgesetzes2)
@@ -32,8 +32,9 @@ Art. 2
 Als Realersatz werden in der Regel natürlich einwachsende oder freiwillig aufgeforstete Flächen anerkannt. Bei Aufforstungen sind standortgerechte Pflanzen zu
 verwenden.
 2
-Bei Rodungen mit einer Laufzeit von mehr als zehn Jahren kann das Amt die Verpflichtung zum Ersatz im Grundbuch anmerken lassen. Die grundbuchamtlichen
-Kosten hat die Gesuchstellerin oder der Gesuchsteller zu übernehmen.
+Bei Rodungen mit einer Laufzeit von mehr als zehn Jahren, bei Massnahmen zugunsten des Natur- und Landschaftsschutzes sowie beim nachträglichen Rodungsersatz infolge Nutzungsänderungen gemäss Artikel 7 Absatz 4 des Bundesgesetzes
+über den Wald kann das Amt die Verpflichtung zum Ersatz im Grundbuch anmerken
+lassen. Die grundbuchamtlichen Kosten hat die Gesuchstellerin oder der Gesuchsteller zu übernehmen. *
 Art. 3
 
 Sicherstellung
@@ -41,7 +42,6 @@ Sicherstellung
 1
 Für Rodungen ist eine Sicherstellung des Ersatzes zu leisten. Dies erfolgt durch
 Abschluss einer Leistungsverpflichtung oder durch eine finanzielle Sicherstellung.
-
 1)
 2)
 
@@ -196,9 +196,10 @@ Art. 19
 Waldschäden
 1. Begriff
 1
-Waldschäden liegen vor, wenn Waldbäume und Sträucher durch den Menschen,
-durch Organismen und Viren oder durch Naturereignisse direkt oder indirekt so stark
-beeinflusst werden, dass die Waldfunktionen nicht mehr gewährleistet sind.
+Als Waldschäden gelten Schäden, die den Wald in seinen Funktionen erheblich ge fährden und die verursacht werden durch: *
+a) * Naturereignisse wie Sturm, Waldbrand oder Trockenheit;
+b) * Schadorganismen wie gewisse Viren, Bakterien, Würmer, Insekten, Pilze oder
+Pflanzen.
 Art. 20
 2. Überwachung
 1
@@ -243,6 +244,10 @@ Als nachteilige Nutzungen gelten namentlich die Waldbeweidung, die Waldsuperfizi
 2
 Die Beweidung in Weidwäldern, auf bestockten Weiden oder in Selven gilt nicht
 als nachteilige Nutzung.
+3
+Für das Verbot der Wildfütterung gilt Artikel 29a des kantonalen Jagdgesetzes. Die
+Beseitigung widerrechtlicher Wildfutterstellen richtet sich nach Artikel 29c des
+kantonalen Jagdgesetzes. *
 Art. 25
 Umweltgefährdende Stoffe
 1
@@ -275,16 +280,15 @@ Art. 29
 Grundsatz
 1
 Die natürliche Verjüngung des Waldes mit ausreichend standortgerechten Baumarten ist sicherzustellen.
-Art. 30
-Weidwälder und Selven
-1
-Weidwälder sind Waldflächen, die auch der Beweidung dienen.
 
 6
 
 920.110
+Art. 30
+Weidwälder und Selven
+1
+Weidwälder sind Waldflächen, die auch der Beweidung dienen.
 2
-
 Selven sind Edelkastanien- oder Nussbaumbestockungen, die gleichzeitig der
 Holz-, Frucht- und Heugewinnung oder als Weide dienen.
 Art. 31
@@ -325,7 +329,6 @@ Art. 35
 1
 Naturwaldreservate werden in der Regel im Rahmen der Waldentwicklungspläne
 ausgeschieden. *
-
 7
 
 920.110
@@ -512,6 +515,11 @@ Beschluss
 08.09.2015
 08.09.2015
 08.09.2015
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
 
 12
 
@@ -524,6 +532,11 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -534,6 +547,11 @@ Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 35 Abs. 1
 Art. 53a
+Art. 2 Abs. 2
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a)
+Art. 19 Abs. 1, b)
+Art. 24 Abs. 3
 
 Änderung
 Erstfassung
@@ -544,6 +562,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2015-034
@@ -553,42 +576,67 @@ AGS Fundstelle
 2015-034
 2015-034
 2015-034
+2017-018
+2017-018
+2017-018
+2017-018
+2017-018
 
 920.110
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 2
 Art. 8a
 Art. 15 Abs. 1
 Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 15 Abs. 4
+Art. 19 Abs. 1
+Art. 19 Abs. 1, a)
+Art. 19 Abs. 1, b)
+Art. 24 Abs. 3
 Art. 35 Abs. 1
 Art. 53a
 
 Beschluss
 03.12.2012
+25.04.2017
 08.09.2015
 08.09.2015
 08.09.2015
 08.09.2015
 08.09.2015
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
 08.09.2015
 08.09.2015
 
 Inkrafttreten
 01.01.2013
+01.07.2017
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
 01.01.2016
 01.01.2016
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -598,11 +646,16 @@ geändert
 eingefügt
 
 AGS Fundstelle
+2017-018
 2015-034
 2015-034
 2015-034
 2015-034
 2015-034
+2017-018
+2017-018
+2017-018
+2017-018
 2015-034
 2015-034
 

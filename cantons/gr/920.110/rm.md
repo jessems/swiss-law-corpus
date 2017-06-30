@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/40006/rm"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/40012/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 920.110
 
 Ordinaziun chantunala davart il guaud (OCG)
-dals 03-12-2012 (versiun dals 01-01-2016)
+dals 03-12-2012 (versiun dals 01-07-2017)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1), sin ils art. 9, 14 al. 1, 25,
 35, 42 e 56 al. 2 da la lescha chantunala davart il guaud 2),
@@ -33,9 +33,12 @@ Sco cumpensaziun reala vegnan renconuschidas per regla surfatschas ch'èn
 creschidas en en moda natirala u ch'èn vegnidas replantadas facultativamain. Per
 replantaziuns ston vegnir duvradas plantas confurmas al lieu.
 2
-Per runcadas cun ina durada da pli che 10 onns po l'uffizi laschar inscriver
-l'obligaziun da cumpensaziun en il register funsil. Ils custs da l'uffizi dal register
-funsil sto surpigliar la petenta u il petent.
+Per runcadas cun ina durada da pli che 10 onns, per mesiras a favur da la
+protecziun da la natira e da la cuntrada sco er per la cumpensaziun posteriura da la
+runcada pervia da midadas d'utilisaziun tenor l'artitgel 7 alinea 4 da la lescha
+federala davart il guaud po l'uffizi laschar inscriver l'obligaziun da cumpensaziun en
+il register funsil. Ils custs da l'uffizi dal register funsil sto surpigliar la petenta u il
+petent. *
 Art. 3
 
 Garanzia
@@ -43,7 +46,6 @@ Garanzia
 1
 Per runcadas sto vegnir prestada ina garanzia per la cumpensaziun. Quai vegn fatg
 cun concluder in'obligaziun da prestaziun u tras ina garanzia finanziala.
-
 1)
 2)
 
@@ -231,9 +233,11 @@ Art. 19
 Donns da guaud
 1. noziun
 1
-Donns da guaud datti, sche bostgs e chaglias dal guaud vegnan influenzads
-directamain u indirectamain da l'uman, d'organissems e da virus u d'eveniments da la
-natira uschè ferm, che las funcziuns dal guaud n'èn betg pli garantidas.
+Sco donns da guaud valan donns che pericliteschan considerablamain il guaud en
+sias funcziuns e che vegnan chaschunads da: *
+a) * eveniments da la natira sco stemprads, incendis da guaud u setgiras;
+b) * organissems nuschaivels sco tscherts virus, bacterias, verms, insects, bulieus u
+plantas.
 Art. 20
 2. surveglianza
 1
@@ -260,12 +264,13 @@ L'uffizi ordinescha las mesiras necessarias per prevegnir e per reparar donns e
 surveglia l'execuziun da questas mesiras. Sch'i vegn tralaschà da prender las mesiras,
 po l'uffizi ordinar l'execuziun d'uffizi tras terzas persunas a quint da las proprietarias
 u dals proprietaris da guaud negligents.
-3
-Sche l'adempliment persistent da la funcziun da protecziun pretenda quai, valan ils
-alineas 1 e 2 da questa disposiziun er per reservats da guaud.
 5
 
 920.110
+3
+
+Sche l'adempliment persistent da la funcziun da protecziun pretenda quai, valan ils
+alineas 1 e 2 da questa disposiziun er per reservats da guaud.
 Art. 23
 5. eveniments extraordinaris
 1
@@ -280,6 +285,10 @@ manar plazzas da pavlar ordaifer ils concepts da tgira.
 2
 La pasculaziun en guauds da pastgira, sin pastgiras stajadas u en selvas na vala
 betg sco utilisaziun dischavantagiusa.
+3
+Per il scumond da pavlar selvaschina vala l'artitgel 29a da la lescha chantunala da
+chatscha. L'allontanament d'indrizs da pavlar selvaschina illegals sa drizza tenor
+l'artitgel 29c da la lescha chantunala da chatscha. *
 Art. 25
 Substanzas privlusas per l'ambient
 1
@@ -310,15 +319,15 @@ Ils scumonds da traffic sin las vias da guaud ston vegnir signalisads a norma da
 legislaziun federala e chantunala davart il traffic sin via, e quai sin fundament d'ina
 disposiziun da l'autoritad cumpetenta.
 
+6
+
+920.110
 6. Cultivaziun dal guaud
 Art. 29
 Princip
 1
 La regiuvinaziun natirala dal guaud cun avunda spezias da bostgs confurmas al lieu
 sto vegnir garantida.
-6
-
-920.110
 Art. 30
 Guauds da pastgira e selvas
 1
@@ -358,6 +367,10 @@ Promoziun da la vendita
 En cas da blera laina po il chantun conceder a l'economia forestala e da laina
 contribuziuns per mesiras limitadas e cuminaivlas a favur da la reclama e da la
 promoziun da la vendita.
+
+7
+
+920.110
 Art. 34
 
 Reservats da guaud
@@ -372,10 +385,6 @@ natiral dal guaud.
 Reservats da guaud spezials èn guauds, en ils quals vegnan promovidas – cun
 intervenziuns forestalas – furmas da guaud, biocenosas u spezias d'animals e da
 plantas spezialas.
-
-7
-
-920.110
 Art. 35
 2. determinaziun da reservats da guaud
 1
@@ -410,6 +419,10 @@ l'instrucziun.
 2
 La scolaziun da basa obligatorica vegn fatga en collavuraziun cun las federaziuns
 professiunalas e cun las organisaziuns interessadas.
+
+8
+
+920.110
 Art. 39
 2. purschida da curs
 1
@@ -426,10 +439,6 @@ Sche las finamiras da l'instrucziun n'èn betg vegnidas cuntanschidas, po vegnir
 dumandada ina valitaziun definitiva tar l'uffizi entaifer il termin dad 1 onn. Las
 persunas spezialisadas èn en quest cas las expertas ed ils experts da l'examen final da
 l'emprendissadi forestal. L'uffizi decida davart la realisaziun da la valitaziun.
-
-8
-
-920.110
 Art. 41
 Conferma 1. curs frequentads
 1
@@ -467,6 +476,10 @@ Scolaziun mancanta
 1
 Per la lavur da taglialaina e per la racolta da laina dastgan vegnir engaschads mo
 lavurantas e lavurants da guaud che han ina scolaziun correspundenta.
+
+9
+
+920.110
 Art. 45
 2. excepziuns
 1
@@ -479,10 +492,6 @@ cumenzà cun la lavur.
 2
 Per l'agen basegn dastgan vegnir utilisads maximalmain 30 meters cubic laina per
 persuna senza scolaziun da basa minimala e per onn.
-
-9
-
-920.110
 Art. 46
 Controlla
 1
@@ -519,6 +528,10 @@ Denunzia penala
 Las selviculturas ed ils selviculturs ch'èn engaschads tar il chantun, tar ina
 vischnanca u tar ina instituziun responsabla per il revier èn obligads da denunziar las
 cuntravenziuns cunter la legislaziun forestala.
+
+10
+
+920.110
 Art. 50
 2. cuntravenziuns minimalas
 1
@@ -527,9 +540,6 @@ ordinar e cun exequir la restituziun.
 2
 En cas da recidiva ston vegnir denunziads er cas da bagatella.
 
-10
-
-920.110
 9. Disposiziuns finalas
 Art. 51
 Aboliziun dal dretg vertent
@@ -588,6 +598,11 @@ Conclus
 08-09-2015
 08-09-2015
 08-09-2015
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
 
 12
 
@@ -600,6 +615,11 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-07-2017
+01-07-2017
+01-07-2017
+01-07-2017
+01-07-2017
 
 Element
 relasch
@@ -610,6 +630,11 @@ Art. 15 al. 3
 Art. 15 al. 4
 Art. 35 al. 1
 Art. 53a
+Art. 2 al. 2
+Art. 19 al. 1
+Art. 19 al. 1, a)
+Art. 19 al. 1, b)
+Art. 24 al. 3
 
 Modificaziun
 emprima versiun
@@ -620,6 +645,11 @@ integraziun
 integraziun
 midada
 integraziun
+midada
+midada
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-034
@@ -629,42 +659,67 @@ Publicaziun en la CUL
 2015-034
 2015-034
 2015-034
+2017-018
+2017-018
+2017-018
+2017-018
+2017-018
 
 920.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 2 al. 2
 Art. 8a
 Art. 15 al. 1
 Art. 15 al. 2
 Art. 15 al. 3
 Art. 15 al. 4
+Art. 19 al. 1
+Art. 19 al. 1, a)
+Art. 19 al. 1, b)
+Art. 24 al. 3
 Art. 35 al. 1
 Art. 53a
 
 Conclus
 03-12-2012
+25-04-2017
 08-09-2015
 08-09-2015
 08-09-2015
 08-09-2015
 08-09-2015
+25-04-2017
+25-04-2017
+25-04-2017
+25-04-2017
 08-09-2015
 08-09-2015
 
 Entrada en vigur
 01-01-2013
+01-07-2017
 01-01-2016
 01-01-2016
 01-01-2016
 01-01-2016
 01-01-2016
+01-07-2017
+01-07-2017
+01-07-2017
+01-07-2017
 01-01-2016
 01-01-2016
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+midada
+integraziun
+integraziun
 integraziun
 midada
 integraziun
@@ -674,11 +729,16 @@ midada
 integraziun
 
 Publicaziun en la CUL
+2017-018
 2015-034
 2015-034
 2015-034
 2015-034
 2015-034
+2017-018
+2017-018
+2017-018
+2017-018
 2015-034
 2015-034
 
