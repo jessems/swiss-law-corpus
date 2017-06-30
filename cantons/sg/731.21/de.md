@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.21"
 title: "Verordnung über Verfahrenskoordination und Fristen in Bausachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/74267/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/74268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14701"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Verfahrenskoordination und Fristen in Bausachen
-vom 24. November 1998 (Stand 1. Januar 2013)
+vom 24. November 1998 (Stand 1. Juli 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -213,6 +213,8 @@ Gliederungstitel 2.
 Art. 2bis
 Art. 3
 Art. 5
+Anhang 1
+Anhang 3
 
 Änderungstyp
 Grunderlass
@@ -221,6 +223,8 @@ geändert
 eingefügt
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 34–13
@@ -229,6 +233,8 @@ nGS-Fundstelle
 40–28
 45–18
 40–28
+2017-042
+2017-042
 
 Erlassdatum
 24.11.1998
@@ -237,6 +243,8 @@ Erlassdatum
 21.12.2000
 10.11.2009
 21.12.2004
+16.05.2017
+16.05.2017
 
 Vollzugsbeginn
 01.04.1999
@@ -245,6 +253,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.07.2017
+01.07.2017
 
 Änderungstyp
 Grunderlass
@@ -253,6 +263,8 @@ geändert
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 34–13
@@ -261,6 +273,8 @@ nGS-Fundstelle
 40–28
 40–28
 45–18
+2017-042
+2017-042
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -270,6 +284,8 @@ Erlassdatum
 21.12.2004
 21.12.2004
 10.11.2009
+16.05.2017
+16.05.2017
 
 4
 
@@ -280,6 +296,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.07.2017
+01.07.2017
 
 Bestimmung
 Erlass
@@ -288,6 +306,8 @@ Art. 1
 Gliederungstitel 2.
 Art. 5
 Art. 3
+Anhang 1
+Anhang 3
 
 731.21
 Anhang 11
@@ -301,7 +321,7 @@ Vorhaben
 1.2.	
 Baute oder Anlage im Rahmen einer
 Sondernutzungsplanung . . . . . . . . . . . . .
-1.3.	Baute oder Anlage innerhalb der Bauzonen bzw. bei rechtskräftigen Sondernutzungsplänen, wenn ein Vorhaben
+1.3.3	Baute oder Anlage innerhalb der Bauzonen bzw. bei rechtskräftigen Sondernutzungsplänen, wenn ein Vorhaben
 nach der Gesetzgebung über Umweltschutz (einschliesslich Gewässerschutz),
 Feuerschutz oder Arbeitnehmerschutz
 zu beurteilen ist . . . . . . . . . . . . . . . . . . . .
@@ -313,47 +333,47 @@ Geoinformation
 Amt für Raumentwicklung und
 Geoinformation
 
-Amt für Umwelt und Energie
+Amt für Umwelt
 
 2. Sonderfälle
 Vorhaben
 
-2.1.	Vorhaben, das der Gesetzgebung über
-die Gewässernutzung oder über den
-Bergbau untersteht  . . . . . . . . . . . . . . . . .
-2.2. …
-2.3. Rohrleitung  . . . . . . . . . . . . . . . . . . . . . . .
-2.4.	
-Nutzung auf oder über Strand- oder
-Seeboden oder Materialentnahme aus
-Gewässern  . . . . . . . . . . . . . . . . . . . . . . . .
-2.5. Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-2.6.	Anderes wasserbaupolizeilich relevantes
-Vorhaben inner- und ausserhalb der
-Bauzonen (einschliesslich Eindolungen,
-Korrektionen, Einleitungen usw.)  . . . . .
-2.7. Skilift oder Kleinluftseilbahn  . . . . . . . . .
-
 Federführende Stelle
 
-Amt für Umwelt und Energie
-Amt für Umwelt und Energie
-
-Tiefbauamt
-Tiefbauamt
-
-Tiefbauamt
-Amt für Raumentwicklung und
-Geoinformation
-
+2.1.4	Vorhaben, das der Gesetzgebung über
+die Gewässernutzung untersteht  . . . . . .  Amt für Wasser und Energie
+2.1.1.5	Vorhaben, das der Gesetzgebung über
+den Bergbau untersteht . . . . . . . . . . . . . .  	Amt für Umwelt
+2.2. …
+2.3.6 Rohrleitung  . . . . . . . . . . . . . . . . . . . . . . .  Amt für Umwelt
+Nutzung auf oder über Strand- oder
+2.4.7	
+Seeboden oder Materialentnahme aus
+Gewässern  . . . . . . . . . . . . . . . . . . . . . . . .  Amt für Wasser und Energie
+2.5. Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .  Tiefbauamt
 1
 Geändert durch VI. Nachtrag zum GeschR vom 30. Oktober 2007, nGS 42–101 (sGS 141.3).
 2	sGS 731.21.
+3
+Geändert durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
+4
+Geändert durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
+5
+Eingefügt durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
+6
+Geändert durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
+7
+Geändert durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
 
 731.21
 Vorhaben
 
-2.81	Reklamen im Bereich von National- und
+2.6.1	Anderes wasserbaupolizeilich relevantes
+Vorhaben inner- und ausserhalb der
+Bauzonen (einschliesslich Eindolungen,
+Korrektionen, Einleitungen usw.)  . . . . .
+2.7. Skilift oder Kleinluftseilbahn  . . . . . . . . .
+2.82	Reklamen im Bereich von National- und
 Kantonsstrassen . . . . . . . . . . . . . . . . . . . .
 2.9. …
 2.10.	Vorhaben innerhalb der Bauzone, für das
@@ -364,13 +384,18 @@ Abs. 2 des Baugesetzes vom 6. Juni 1972
 
 Federführende Stelle
 
+Amt für Wasser und Energie
+Amt für Raumentwicklung und
+Geoinformation
 Polizeikommando
 
 Amt für Raumentwicklung und
 Geoinformation
 Landwirtschaftsamt
 
-1	Geändert durch IX. Nachtrag zur EV zum eidg Strassenverkehrsgesetz vom 11. September
+1
+Geändert durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
+2	Geändert durch IX. Nachtrag zur EV zum eidg Strassenverkehrsgesetz vom 11. September
 2012, nGS 47–140 (sGS 711.1).
 
 731.21
@@ -716,18 +741,15 @@ Raumentwicklung und Geoinformation
 Amt für
 Raumentwicklung und Geoinformation
 Amt für
-Umwelt und
-Energie
+Umwelt
+
+1	sGS 731.1.
+2	Geändert durch II. Nachtrag vom 16. Mai 2017, nGS 2017-042.
+3
+sGS 672.1.
 
 Zustellung der
 vollständigen
 Gesuchsunterlagen
 an das Amt für
-Umwelt und
-Energie
-
-1	sGS 731.1.
-2	Eingefügt durch V zum EG zur eidg Umweltschutzgesetzgebung vom 13. Dezember 2011,
-nGS 47–22 (sGS 672.11).
-3
-sGS 672.1.
+Umwelt
