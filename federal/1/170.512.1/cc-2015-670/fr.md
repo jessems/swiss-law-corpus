@@ -5,19 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Ordonnance du 7 octobre 2015 sur les recueils du droit fédéral et la Feuille fédérale (Ordonnance sur les publications officielles, OPubl)"
 short: "OPubl"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170101-fr-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur les recueils du droit fédéral
-et la Feuille fédérale
-
 170.512.1
-
+Ordonnance
+sur les recueils du droit fédéral et la Feuille fédérale
 (Ordonnance sur les publications officielles, OPubl)
-du 7 octobre 2015 (Etat le 1er janvier 2017)
+du 7 octobre 2015 (Etat le 1er juillet 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 18 juin 2004 sur les publications officielles (LPubl)1,
@@ -65,6 +62,11 @@ accords d’exécution d’accords internationaux, selon l’art. 48a, al. 1, de
 fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)6
 concernant l’instruction à l’étranger ou avec des troupes étrangères;
 
+e.
+
+conventions internationales selon l’art. 66b, al. 2, LAAM nécessaires à
+l’exécution des engagements pour la promotion de la paix;
+
 RO 2015 3989
 1
 RS 170.512
@@ -84,11 +86,6 @@ RS 510.10
 170.512.1
 
 Disp. générales des autorités fédérales
-
-e.
-
-conventions internationales selon l’art. 66b, al. 2, LAAM nécessaires à
-l’exécution des engagements pour la promotion de la paix;
 
 f.
 
@@ -147,7 +144,12 @@ RO.
 tantes, ainsi que les objections de la Suisse, sont signalées uniquement dans la liste
 des champs d’application. Il y est fait mention du service auprès duquel les textes
 correspondants peuvent être obtenus ou consultés.
+Art. 6
 
+Annexes
+
+L’annexe d’un texte publié dans le RO doit y être publiée également si ledit texte y
+renvoie.
 7
 
 2
@@ -156,15 +158,9 @@ RS 172.010
 
 O sur les publications officielles
 
-Art. 6
+Art. 7
 
 170.512.1
-
-Annexes
-
-L’annexe d’un texte publié dans le RO doit y être publiée également si ledit texte y
-renvoie.
-Art. 7
 
 Communications
 
@@ -221,26 +217,9 @@ libellé correct.
 
 Section 2
 
-Textes tenus secrets
+…
 
-Art. 9
-1 Les titres et le contenu des actes et des traités et décisions de droit international
-
-qui, en vertu de l’art. 6 LPubl, ne sont pas publiés, sont communiqués à la Délégation des Commissions de gestion (art. 53 de la loi du 13 décembre 2002 sur le Parlement9).
-8
-9
-
-RS 172.010
-RS 171.10
-
-3
-
-170.512.1
-
-Disp. générales des autorités fédérales
-
-2 La communication est faite chaque année par la Chancellerie fédérale (ChF),
-d’entente avec l’autorité responsable.
+Art. 99
 
 Section 3
 
@@ -253,6 +232,19 @@ Date de la publication
 1 Le délai fixé à l’art. 7, al. 1, LPubl ne comprend ni le jour de la publication dans le
 
 RO ni celui de l’entrée en vigueur.
+
+8
+9
+
+RS 172.010
+Abrogé par le ch. II de l’O du 17 mai 2017, avec effet au 1er juil. 2017 (RO 2017 3275).
+
+3
+
+170.512.1
+
+Disp. générales des autorités fédérales
+
 2 Lorsque
 
 l’acte considéré et ses conséquences ont une grande portée, ou qu’il
@@ -297,10 +289,6 @@ découlant de l’acte concerné naissent au plus tôt au moment de la publicati
 
 publications urgentes.
 
-4
-
-O sur les publications officielles
-
 Section 5
 
 Publication par renvoi
@@ -308,8 +296,6 @@ Publication par renvoi
 Art. 13
 
 Compétence
-
-170.512.1
 
 1 La publication d’un texte du droit interne sous forme de renvoi telle que prévue à
 
@@ -325,6 +311,12 @@ Présentation
 1 Les publications sous forme de renvoi selon l’art. 5, al. 1, LPubl sont présentées
 
 sous la forme d’une page distincte dans le RO.
+4
+
+O sur les publications officielles
+
+170.512.1
+
 2 Les publications sous forme de renvoi selon l’art. 5, al. 2, LPubl sont intégrées
 
 dans le texte ou dans les notes de bas de page.
@@ -377,12 +369,6 @@ existe, soit accessible;
 
 LPubl.
 
-5
-
-170.512.1
-
-Disp. générales des autorités fédérales
-
 Section 6
 
 Publication extraordinaire
@@ -406,6 +392,11 @@ communication à la radio et à la télévision par la Société suisse de radio
 c.
 
 envoi aux services désignés par les cantons conformément à l’art. 18 LPubl;
+5
+
+170.512.1
+
+Disp. générales des autorités fédérales
 
 d.
 
@@ -453,13 +444,6 @@ Art. 20
 
 LPubl, notamment les erreurs de grammaire, d’orthographe ou de présentation qui
 n’ont pas d’incidence sur le contenu, sont corrigées sans procédure formelle.
-
-6
-
-O sur les publications officielles
-
-170.512.1
-
 2 Sont adaptées sans procédure formelle les dénominations des unités administra-
 
 tives qui ont été modifiées à la suite de décisions de nature organisationnelle prises
@@ -478,6 +462,16 @@ Textes soumis à l’Assemblée fédérale pour approbation
 
 Si un texte accompagné d’un message, tel qu’un traité ou une décision de droit
 international (art. 3 LPubl), est soumis pour approbation à l’Assemblée fédérale, le
+10
+
+6
+
+RS 172.010
+
+O sur les publications officielles
+
+170.512.1
+
 texte et le message sont publiés simultanément dans la Feuille fédérale (FF). Cette
 règle s’applique aussi aux constitutions cantonales.
 Art. 22
@@ -511,9 +505,6 @@ Publication sous forme de renvoi
 
 Sont notamment publiés dans la FF avec mention uniquement du titre et de la référence ou du nom de l’organisme auprès duquel le texte peut être obtenu (art. 13,
 al. 3, LPubl):
-
-10
-
 a.
 
 le message sur le budget de la Confédération et ses suppléments;
@@ -525,14 +516,6 @@ le message sur le compte d’Etat de la Confédération;
 c.
 
 le rapport de gestion du Conseil fédéral.
-
-RS 172.010
-
-7
-
-170.512.1
-
-Disp. générales des autorités fédérales
 
 Section 2
 
@@ -556,8 +539,13 @@ Un acte de l’Assemblée fédérale est dans un premier temps publié dans la F
 mention uniquement de son titre et de la date de son adoption si sa publication
 intégrale doit être différée, notamment lorsque la base juridique ou le traité international sur lequel il se fonde n’est pas encore entré en vigueur. Il est alors précisé
 qu’il sera publié ultérieurement dans le RO ou dans la FF.
+7
+
+170.512.1
 
 Chapitre 4
+
+Disp. générales des autorités fédérales
 
 Autres textes publiés sur la plate-forme
 
@@ -582,9 +570,6 @@ Art. 27
 Répertoires et index
 
 La ChF publie:
-
-8
-
 a.
 
 un répertoire systématique des textes du RS, contenant une table alphabétique et une liste des textes publiés sous forme de renvoi conformément à
@@ -599,11 +584,7 @@ c.
 un répertoire de tous les textes juridiques de l’Union européenne qui sont
 applicables à la Suisse.
 
-O sur les publications officielles
-
 Art. 28
-
-170.512.1
 
 Moteur de recherche et accès direct
 
@@ -633,7 +614,13 @@ sont définies au ch. 1 de l’annexe.
 3 La version contenue dans les documents publiés au format PDF fait foi.
 4 Le RO, le RS et la FF ont une présentation unifiée.
 
+8
+
+O sur les publications officielles
+
 Art. 30
+
+170.512.1
 
 Signature électronique
 
@@ -668,13 +655,6 @@ Dérogations au principe de la publication dans les langues officielles
 
 de déroger à l’obligation de publier dans les langues officielles prévues à l’art. 14,
 al. 2, LPubl sont remplies.
-
-9
-
-170.512.1
-
-Disp. générales des autorités fédérales
-
 2 Les textes de la JAAC sont publiés dans la langue originale du document, et
 
 accompagnés d’un résumé rédigé dans les autres langues officielles.
@@ -692,6 +672,12 @@ du RO et de la FF mentionne cette adresse.
 saire pour effectuer des publications urgentes, il paraît plusieurs fois par semaine. Le
 RO paraît uniquement les jours ouvrables.
 3 La version en ligne du RS est tenue à jour.
+
+9
+
+170.512.1
+
+Disp. générales des autorités fédérales
 
 Section 5
 
@@ -738,14 +724,7 @@ Nombre minimal d’exemplaires imprimés
 Le RO et la FF sont imprimés en trois exemplaires au moins; n’en font pas partie les
 textes qui y sont publiés sous forme de renvoi. La ChF s’assure que ces exemplaires
 sont entreposés dans trois bâtiments distincts au moins.
-
-10
-
-O sur les publications officielles
-
 Art. 38
-
-170.512.1
 
 Diffusion
 
@@ -766,6 +745,12 @@ Obligations de la ChF et de l’autorité responsable
 
 Direction du droit international public du Département fédéral des affaires étrangères à temps avant leur entrée en vigueur, dans la langue originale et, sous forme
 électronique, dans les langues officielles requises.
+10
+
+O sur les publications officielles
+
+170.512.1
+
 4 Lorsqu’il n’est pas possible de publier à temps les messages et les rapports visés à
 
 l’art. 149 de la loi du 13 décembre 2002 sur le Parlement11, l’autorité responsable se
@@ -806,15 +791,7 @@ textes ci-après dans les délais suivants au plus tard:
 
 11
 12
-
-RS 171.10
-RS 172.010.1
-
-11
-
-170.512.1
-
-Disp. générales des autorités fédérales
+13
 
 a.
 
@@ -840,7 +817,17 @@ d.
 à une date fixée d’entente avec la ChF, en italien: les textes visés aux let. a
 à c.
 
+RS 171.10
+RS 172.010.1
+RS 172.010.1
+
+11
+
+170.512.1
+
 Section 7
+
+Disp. générales des autorités fédérales
 
 Date de la publication
 
@@ -872,18 +859,6 @@ puisse entrer en vigueur à temps.
 
 base juridique ait été publié dans le RO.
 
-13
-14
-
-12
-
-RS 172.010.1
-RS 101
-
-O sur les publications officielles
-
-170.512.1
-
 Section 8
 Sécurité des publications électroniques et protection des données
 Art. 43
@@ -906,12 +881,21 @@ leur intégrité sont notamment assurées par les mesures suivantes:
 
 a.
 
+14
+
+12
+
 sont conservées toutes les données relatives aux textes publiés sur la plateforme qui sont nécessaires pour rétablir ces textes dans la version dans laquelle ils ont initialement été publiés sur la plate-forme (données clôturées);
 les données clôturées sont enregistrées sur plusieurs serveurs situés dans
 plusieurs emplacements différents et séparés du réseau public par des
+RS 101
+
+O sur les publications officielles
+
+170.512.1
+
 mesures techniques adéquates; au moins un des emplacements est situé dans
 un lieu protégé des catastrophes;
-
 b.
 
 en cas de divergence entre les données clôturées et le texte publié sur la
@@ -951,12 +935,7 @@ b.
 
 si l’anonymisation du texte ne lèse pas les intérêts d’un tiers.
 
-13
-
-170.512.1
 Art. 45
-
-Disp. générales des autorités fédérales
 
 Textes du RO et du RS contenant des données sensibles
 
@@ -981,7 +960,13 @@ Art. 47
 Données utilisées pour un usage personnel
 
 La consultation gratuite de la plate-forme prévue par l’art. 19, al. 1, LPubl comprend
-notamment le téléchargement des textes pour son usage personnel. Par usage personnel, on entend également le fait de citer ou de commenter ces textes dans des
+notamment le téléchargement des textes pour son usage personnel. Par usage per13
+
+170.512.1
+
+Disp. générales des autorités fédérales
+
+sonnel, on entend également le fait de citer ou de commenter ces textes dans des
 travaux ou publications scientifiques.
 Art. 48
 
@@ -999,8 +984,6 @@ Art. 49
 Exigences applicables à l’exploitation des données
 
 1 L’exploitation des données visées à l’art. 48 obéit aux exigences suivantes:
-
-14
 
 a.
 
@@ -1025,10 +1008,6 @@ e.
 
 ni la publicité, ni l’emballage, ni le support de données, ni le média électronique ne doivent donner l’impression qu’il s’agit d’une publication officielle;
 
-O sur les publications officielles
-
-170.512.1
-
 f.
 
 les données sensibles contenues dans les textes du RO ou du RS, y compris
@@ -1050,6 +1029,10 @@ rémunération.
 
 gences précitées.
 
+14
+
+O sur les publications officielles
+
 Section 10
 
 Consultation et remise
@@ -1057,6 +1040,8 @@ Consultation et remise
 Art. 50
 
 Consultation
+
+170.512.1
 
 1 Le contenu de la plate-forme peut être consulté en ligne auprès des services dési-
 
@@ -1090,17 +1075,6 @@ Exécution
 1 La ChF désigne le service chargé des publications selon la LPubl et fixe ses attri-
 
 butions en matière d’instructions et de coordination par rapport aux autorités responsables, notamment:
-
-15
-
-RS 172.041.11
-
-15
-
-170.512.1
-
-Disp. générales des autorités fédérales
-
 a.
 
 en vue de garantir que les textes seront publiés à temps et conformément aux
@@ -1132,6 +1106,19 @@ Art. 53
 Abrogation et modification d’autres actes
 
 1 L’ordonnance du 17 novembre 2004 sur les publications officielles16 est abrogée.
+
+15
+16
+
+RS 172.041.11
+[RO 2004 4937, 2005 5433 art. 8 al. 2, 2008 5153 annexe ch. 1, 2010 2645]
+
+15
+
+170.512.1
+
+Disp. générales des autorités fédérales
+
 2 ...17
 
 Art. 54
@@ -1140,12 +1127,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-16
 17
 
 16
 
-[RO 2004 4937, 2005 5433 art. 8 al. 2, 2008 5153 annexe ch. 1, 2010 2645]
 La mod. peut être consultée au RO 2015 3989.
 
 170.512.1
