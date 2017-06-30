@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/165"
 title: "Ordinanza dell'UFAG del 13 marzo 2015 concernente le misure fitosanitarie a carattere temporaneo (OMFT)"
 short: "OMFT"
 lang: "it"
-version: "2016-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20160915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20160915-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente le misure fitosanitarie a carattere temporaneo
 (OMFT)
-del 13 marzo 2015 (Stato 15 settembre 2016)
+del 13 marzo 2015 (Stato 1° luglio 2017)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 12 capoverso 1 e 52 capoverso 6 dell’ordinanza del 27 ottobre 20101
@@ -820,8 +820,9 @@ cortecce sensibili: cortecce isolate di Acer macrophyllum Pursh., Aesculus
 californica (Spach) Nutt., Lithocarpus densiflorus (Hook. & Arn.) Rehd.,
 Quercus spp. L. e Taxus brevifolia Nutt.
 
-Aggiornato dai n. I delle O dell’UFAG del 31 mag. 2016 (RU 2016 1693) e del
-24 ago. 2016, in vigore dal 15 set. 2016 (RU 2016 3071).
+Aggiornato dai n. I delle O dell’UFAG del 31 mag. 2016 (RU 2016 1693), del
+24 ago. 2016 (RU 2016 3071) e del 12 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017
+3507).
 
 15
 
@@ -1417,8 +1418,8 @@ o immediatamente prima dell’esportazione.
 Produzione agricola
 
 Sezione 5:
-Epitrix cucumeris (Harris), Epitrix similaris (Gentner),
-Epitrix subcrinita (Lec.) e Epitrix tuberis (Gentner)
+Epitrix cucumeris (Harris), Epitrix papa sp. n., Epitrix subcrinita (Lec.) e
+Epitrix tuberis (Gentner)
 I
 Ai fini della presente sezione, si intende per:
 a.
@@ -1427,7 +1428,8 @@ tuberi di patate: tuberi di Solanum tuberosum L.;
 
 b.
 
-organismi specificati: Epitrix cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) e Epitrix tuberis (Gentner)
+organismi specificati: Epitrix cucumeris (Harris), Epitrix papa sp. n., Epitrix
+subcrinita (Lec.) e Epitrix tuberis (Gentner)
 
 II
 Sono vietate l’introduzione e la diffusione degli organismi specificati.
@@ -1445,9 +1447,9 @@ provenienti da Stati terzi devono essere controllati e autorizzati dal SFF, conf
 IV
 1 I tuberi di patate originari delle zone delimitate in Svizzera, conformemente alle
 
-disposizioni di cui al paragrafo VII, o delle zone delimitate all’interno dell’UE,
+disposizioni di cui al paragrafo VIII, o delle zone delimitate all’interno dell’UE,
 conformemente alla decisione di esecuzione 2012/270/UE14, imballati in tali zone o
-negli impianti di cui al paragrafo IV, possono essere messi in commercio solo se
+negli impianti di cui al paragrafo VI, possono essere messi in commercio solo se
 soddisfano le condizioni fissate nel paragrafo I parte B punto 1 dell’appendice della
 presente sezione.
 2 I tuberi di patate originari di una zona delimitata possono essere trasportati da tale
@@ -1456,14 +1458,15 @@ nel paragrafo VI e ubicato nelle vicinanze di tale zona delimitata, purché sian
 soddisfatte le condizioni fissate nel paragrafo I parte B punto 2 dell’appendice della
 presente sezione. I tuberi di patate possono essere immagazzinati in detto impianto
 se il servizio fitosanitario cantonale svolge:
-
 14
 
 28
 
-Decisione di esecuzione della Commissione, del 16 maggio 2012, relativa alle misure
-d’emergenza per impedire l’introduzione e la diffusione nell’Unione di Epitrix cucumeris
-(Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner), GU L 132 del 23.5.2012, pag. 18.
+Decisione di esecuzione 2012/270/UE della Commissione, del 16 maggio 2012, relativa
+alle misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione di Epitrix
+cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) ed Epitrix tuberis (Gentner), GU L 132 del 23.5.2012, pag. 18; modificata da ultimo dalla decisione di
+esecuzione (UE) 2016/1359 della Commissione dell’8 agosto 2016, GU L 215 del
+10.8.2016, pag. 29.
 
 Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
@@ -1694,7 +1697,7 @@ Le zone delimitate sono costituite da:
 a. una zona infestata comprendente almeno i campi in cui è stata accertata
 la presenza di un organismo specificato nonché quelli in cui sono stati
 coltivati tuberi di patate infestati; e
-b. una zona cuscinetto che si estende almeno 100 m al di là del confine
+b. una zona cuscinetto che si estende almeno 500 m al di là del confine
 della zona infestata; laddove una parte di un campo rientri in tale estensione, l’intero campo entrerà a far parte della zona cuscinetto.
 
 2.
@@ -1932,7 +1935,7 @@ c. l’introduzione di un protocollo d’igiene per tutti i macchinari utilizzat
 in agricoltura e acquacoltura che possano entrare in contatto con
 l’organismo specificato e diffonderlo.
 
-Sezione 7:
+Sezione 7
 Pseudomonas syringae pv. actinidiae Takikawa, Serizawa, Ichikawa,
 Tsuyumu & Goto
 I
@@ -1964,9 +1967,11 @@ Produzione agricola
 
 IIIa
 Importazione di piante specificate originarie dell’UE
-Le piante specificate originarie di Paesi membri dell’UE possono essere importate in
-Svizzera soltanto se soddisfano le esigenze specifiche relative al trasferimento
-all’interno dell’UE secondo la decisione di esecuzione 2012/756/UE20 e sono scortate da un passaporto fitosanitario UE conformemente alla direttiva 92/105/CEE21.
+Le piante specificate originarie di Stati membri dell’UE possono essere importate
+in Svizzera soltanto se soddisfano le esigenze specifiche relative al trasferimento
+all’interno dell’UE secondo la decisione di esecuzione (UE) 2017/19820 e sono
+scortate da un passaporto fitosanitario UE conformemente alla direttiva
+92/105/CEE21.
 IV
 Messa in commercio di piante specificate
 Le piante specificate possono essere messe in commercio soltanto se soddisfano le
@@ -1997,18 +2002,16 @@ Il certificato indica alla rubrica «Dichiarazione supplementare» che una delle
 seguenti esigenze è soddisfatta:
 a. le piante specificate sono state coltivate per tutto il loro ciclo di vita in
 un Paese notoriamente indenne dall’organismo specificato;
-b. le piante specificate sono state coltivate per tutto il loro ciclo di vita in
-una zona riconosciuta indenne dall’organismo specificato dall’orga-
 
 20
 
-Decisione di esecuzione 2012/756/UE della Commissione, del 5 dicembre 2012, relativa
+Decisione di esecuzione (UE) 2017/198 della Commissione, del 2 febbraio 2017, relativa
 alle misure per impedire l’introduzione e la diffusione nell’Unione di Pseudomonas
-syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Gotoo, GU L 335 del
-7.12.2012, pag. 49 (non più in vigore nell’UE).
+syringae pv. actinidiae Takikawa, Serizawa, Ichikawa, Tsuyumu & Goto, GU L 31 del
+4.2.2017, pag. 29.
 Direttiva 92/105/CEE della Commissione, del 3 dicembre 1992, relativa ad una limitata
 uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della Comunità e che stabilisce le procedure
-per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell’8.1.1993, pag. 22, modificata da ultimo dalla direttiva 2005/17/CE,
+per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell’8.1.1993, pag. 22; modificata da ultimo dalla direttiva 2005/17/CE,
 GU L 57 del 3.3.2005, pag. 23.
 
 21
@@ -2017,11 +2020,11 @@ GU L 57 del 3.3.2005, pag. 23.
 
 Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
+b.
+
 c.
 
 d.
-
-3.
 
 22
 
@@ -2029,43 +2032,42 @@ d.
 
 916.202.1
 
-nismo nazionale per la protezione dei vegetali del Paese di origine in
+le piante specificate sono state coltivate per tutto il loro ciclo di vita in
+una zona riconosciuta indenne dall’organismo specificato dall’organismo nazionale per la protezione dei vegetali del Paese di origine in
 conformità della norma internazionale per le misure fitosanitarie n. 4
 dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) (ISPM n. 422); o
 le piante specificate sono state coltivate in un luogo o in un sito di produzione riconosciuto indenne dall’organismo specificato dall’organismo nazionale per la protezione dei vegetali del Paese di origine in
-conformità della norma ISPM n. 1023, segnatamente:
+conformità della norma ISPM n. 1023, e:
 i) le piante specificate sono state coltivate in una struttura con un
 grado di isolamento e protezione dall’ambiente esterno che esclude
 efficacemente la penetrazione dell’organismo specificato, e
 ii) in tale luogo le piante specificate sono state oggetto di controlli ufficiali due volte nel periodo più idoneo per la constatazione di sintomi di un’infestazione durante l’ultimo ciclo vegetativo completo
 prima dell’esportazione e sono risultate indenni dall’organismo
 specificato, e
-iii) tale luogo di produzione è circondato da una zona con un raggio di
-almeno 500 m, in cui sono stati effettuati controlli ufficiali due
-volte nel periodo più idoneo per la constatazione di sintomi di
-un’infestazione durante l’ultimo ciclo vegetativo completo prima
-dell’esportazione e tutte le piante che nel corso dei controlli hanno
-mostrato sintomi di infestazione, come pure tutte le piante specificate adiacenti entro un raggio di 5 m, sono state immediatamente
-distrutte;
+iii) il luogo o il sito di produzione è circondato da una zona avente un
+raggio di almeno 100 m in cui una delle seguenti condizioni è stata
+soddisfatta:
+– sono state effettuate ispezioni ufficiali due volte nei momenti
+più opportuni per il rilevamento di sintomi di infezione durante l’ultimo ciclo vegetativo completo prima dell’esportazione
+e tutte le piante specificate sulle quali sono stati riscontrati
+sintomi di infezione nel corso di tali ispezioni sono state immediatamente distrutte,
+– tutte le piante specificate sono state immediatamente distrutte,
+o
+– ciascuna pianta specificata è stata regolarmente sottoposta ad
+analisi nei momenti più opportuni ed è risultata indenne
+dall’organismo specificato;
 le piante specificate sono state coltivate in un luogo o in un sito di produzione riconosciuto indenne dall’organismo specificato dall’organismo nazionale per la protezione dei vegetali del Paese di origine in
 conformità della norma ISPM n. 10, segnatamente:
-i) il luogo di produzione e la zona che lo circonda con un raggio di
-4500 m sono stati sottoposti a controlli ufficiali, campionamenti e
-analisi due volte nel periodo più idoneo per la constatazione di sintomi di un’infestazione durante l’ultimo ciclo vegetativo completo
-prima dell’esportazione, e
-ii) i controlli ufficiali, i campionamenti e le analisi non hanno consentito di rilevare la presenza dell’organismo specificato.
+i) in tale luogo le piante specificate sono state sottoposte a ispezioni
+ufficiali, campionamenti e analisi due volte nei momenti più opportuni durante l’ultimo ciclo vegetativo completo prima
+dell’esportazione e sono risultate indenni dall’organismo specificato,
 
-Laddove il certificato fitosanitario contiene le informazioni di cui al numero
-2 lettera c o d, alla rubrica «Dichiarazione supplementare» è riportata altresì
-l’informazione che una delle seguenti esigenze è soddisfatta:
-a. le piante specificate provengono in linea diretta da piante madri coltivate in condizioni conformi al numero 2 lettera a, b o c;
 La norma di riferimento ISPM n. 4 «Requirements for the establishment of pest free
 areas» (edizione del 14.1.2016) può essere consultata gratuitamente su www.ippc.int >
 CoreActivities > Adopted Standards.
-La norma di riferimento ISPM n. 10 «Guidelines for the export, shipment, import and
-release of biological control agents and other beneficial organisms» (edizione del
-14.1.2016) può essere consultata gratuitamente su www.ippc.int > CoreActivities >
-Adopted Standards.
+La norma di riferimento ISPM n. 10 «Requirements for the establishment of pest free
+places of production and pest free production sites» (edizione del 14.1.2016) può essere
+consultata gratuitamente su www.ippc.int > Core Activities > Adopted Standards.
 
 39
 
@@ -2073,14 +2075,38 @@ Adopted Standards.
 
 Produzione agricola
 
-b.
+ii)
 
-le piante specificate provengono in linea diretta da piante madri preventivamente sottoposte ad analisi individuali e ritenute esenti dall’organismo specificato;
-le piante specificate sono state oggetto di un programma di campionamento in grado di confermare con un’affidabilità del 99 per cento che il
+il luogo di produzione è circondato da una zona avente un raggio
+di 4500 m in cui una delle seguenti condizioni è stata soddisfatta:
+– le ispezioni ufficiali, i campionamenti e le analisi sono stati
+effettuati in tale zona due volte nei momenti più opportuni
+durante l’ultimo ciclo vegetativo completo prima dell’esportazione; le ispezioni ufficiali, i campionamenti e le analisi non
+hanno rilevato l’organismo specificato,
+– tutte le piante specificate nel raggio di 500 m da tale luogo di
+produzione sono state immediatamente distrutte, o
+– ciascuna pianta specificata nel raggio di 500 m da tale luogo
+di produzione è stata regolarmente sottoposta ad analisi nei
+momenti più opportuni ed è risultata indenne dall’organismo
+specificato,
+iii) nei casi di cui al primo e secondo trattino tutte le piante specificate
+di tale zona situate a una distanza tra 500 m e 4500 m dal luogo di
+produzione sono state distrutte o sottoposte ad analisi secondo un
+programma di campionamento in grado di confermare con
+un’affidabilità del 99 per cento che il livello di presenza
+dell’organismo specificato nelle piante specificate è inferiore allo
+0,1 per cento.
+
+3.
+
+Laddove il certificato fitosanitario contiene le informazioni di cui al numero
+2 lettera c o d, alla rubrica «Dichiarazione supplementare» è riportata altresì
+l’informazione che una delle seguenti esigenze è soddisfatta:
+a. le piante specificate provengono in linea diretta da piante madri coltivate in condizioni conformi al numero 2 lettera a, b o c;
+b. le piante specificate provengono in linea diretta da piante madri preventivamente sottoposte ad analisi individuali e ritenute esenti dall’organismo specificato;
+c. le piante specificate sono state oggetto di un programma di campionamento in grado di confermare con un’affidabilità del 99 per cento che il
 livello di presenza dell’organismo specificato nelle piante specificate è
 inferiore a 0,1 per cento.
-
-c.
 
 4.
 
@@ -2098,10 +2124,17 @@ A meno che non emerga dal certificato fitosanitario o da qualsiasi altro
 documento, come lettere di vettura o bollette di transito, o dal documento fitosanitario di circolazione conformemente all’articolo 9 capoverso 1 OPV
 che le piante specificate originarie di Paesi terzi sono state oggetto di un
 controllo fitosanitario completo in uno Stato membro dell’UE, tali piante,
-all’atto dell’importazione in Svizzera, devono essere sottoposte a un controllo fitosanitario e, ove previsto, ad analisi per rilevare la presenza
+all’atto dell’importazione in Svizzera, devono essere sottoposte a un control-
+
+40
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+lo fitosanitario e, ove previsto, ad analisi per rilevare la presenza
 dell’organismo specificato conformemente agli articoli 15 e 16 OPV e, se
 del caso, all’articolo 18 OPV.
-
 2.
 
 Le disposizioni di cui all’articolo 22 OPV sono applicabili alle piante specificate originarie di Paesi terzi che giungono in Svizzera per via aerea e non
@@ -2121,46 +2154,72 @@ Le piante specificate devono soddisfare una delle seguenti esigenze:
 a. sono state coltivate per tutto il loro ciclo di vita in una zona riconosciuta indenne dall’organismo specificato dal SFF conformemente alla
 norma ISPM numero 4;
 b. sono state coltivate in un luogo o in un sito di produzione riconosciuto
-indenne dall’organismo specificato dal SFF conformemente alla norma
-ISPM numero 10, segnatamente:
-
-40
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
-i)
-
-c.
-
-sono state coltivate in una struttura con un grado di isolamento e
+indenne dall’organismo specificato dal SFF in conformità della norma
+ISPM n. 10, segnatamente:
+i) sono state coltivate in una struttura con un grado di isolamento e
 protezione dall’ambiente esterno che esclude efficacemente la penetrazione dell’organismo specificato,
 ii) sono state oggetto di controlli ufficiali due volte nel periodo più
 idoneo per la constatazione di sintomi di un’infestazione durante
 l’ultimo ciclo vegetativo completo prima del trasferimento e sono
 risultate indenni dall’organismo specificato, e
-iii) il luogo di produzione è circondato da una zona con un raggio di
-almeno 500 m dove sono stati svolti controlli ufficiali due volte
-nel periodo più idoneo per la constatazione di sintomi di
-un’infestazione durante l’ultimo ciclo vegetativo completo prima
-del trasferimento e dove tutte le piante che nel corso dei controlli
-hanno mostrato sintomi di infestazione, come pure tutte le piante
-specificate adiacenti entro un raggio di 5 m, sono state immediatamente distrutte;
+iii) il luogo o il sito di produzione è circondato da una zona avente un
+raggio di almeno 100 m in cui una delle seguenti condizioni è stata
+soddisfatta:
+– sono state effettuate ispezioni ufficiali due volte nei momenti
+più opportuni per il rilevamento di sintomi di infezione durante l’ultimo ciclo vegetativo completo prima del trasferimento
+e tutte le piante specificate sulle quali sono stati riscontrati
+sintomi di infezione nel corso di tali ispezioni sono state immediatamente distrutte,
+– tutte le piante specificate sono state immediatamente distrutte,
+o
+– ciascuna pianta specificata è stata regolarmente sottoposta ad
+analisi nei momenti più opportuni ed è risultata indenne
+dall’organismo specificato;
+
+41
+
+916.202.1
+
+Produzione agricola
+
+c.
+
 sono state coltivate in un luogo di produzione riconosciuto indenne
-dall’organismo specificato dal SFF conformemente alla norma ISPM
-numero 10, segnatamente:
-i) il luogo di produzione è circondato da una zona con un raggio di
-500 m, in seguito «zona circostante»; sia il luogo di produzione sia
-la zona circostante sono stati sottoposti a controlli ufficiali, campionamenti e analisi due volte nel periodo più idoneo per la constatazione di sintomi di un’infestazione durante l’ultimo ciclo vegetativo completo prima del trasferimento, in occasione dei quali
-non è stata rilevata la presenza dell’organismo specificato, e
-ii) nella zona avente un raggio di 4000 m che circonda la zona circostante, nella quale sono stati effettuati controlli ufficiali, campionamenti e analisi due volte nel periodo più idoneo per la constatazione di sintomi di un’infestazione durante l’ultimo ciclo
-vegetativo completo prima del trasferimento, sono state adottate
-misure di eradicazione in tutti i casi in cui l’organismo specificato
-è stato riscontrato nelle piante specificate; tali misure hanno comportato la distruzione immediata delle piante specificate infestate e
-di tutte le piante specificate adiacenti entro un raggio di 5 m.
+dall’organismo specificato dal SFF in conformità della norma ISPM
+n. 10, segnatamente:
+i) in tale luogo le piante specificate sono state sottoposte a ispezioni
+ufficiali, campionamenti e analisi due volte nei momenti più opportuni durante l’ultimo ciclo vegetativo completo prima del trasferimento e sono risultate indenni dall’organismo specificato,
+ii) il luogo di produzione è circondato da una zona avente un raggio
+di 500 m, di seguito denominata «la zona circostante», in cui una
+delle seguenti condizioni è stata soddisfatta:
+– le ispezioni ufficiali, i campionamenti e le analisi sono stati
+effettuati nella zona circostante due volte nei momenti più
+opportuni durante l’ultimo ciclo vegetativo completo prima
+del trasferimento; le ispezioni ufficiali, i campionamenti e le
+analisi non hanno rilevato l’organismo specificato,
+– tutte le piante specificate nella zona circostante sono state
+immediatamente distrutte, o
+– ciascuna pianta specificata nella zona circostante è stata regolarmente sottoposta ad analisi nei momenti più opportuni ed è
+risultata indenne dall’organismo specificato, e
+iii) la zona circostante è a sua volta circondata da una zona avente una
+larghezza di 4000 m in cui una delle seguenti condizioni è stata
+soddisfatta:
+– in seguito a ispezioni ufficiali, campionamenti e analisi effettuati due volte nei momenti più opportuni per il rilevamento
+dei sintomi di infezione durante l’ultimo ciclo vegetativo
+completo prima del trasferimento, sono state adottate misure
+di eradicazione in tutti i casi in cui l’organismo specificato è
+stato riscontrato nelle piante specificate; tali misure hanno
+comportato la distruzione immediata delle piante specificate
+infette,
+– tutte le piante specificate di tale zona sono state distrutte, o
+– tutte le piante specificate di tale zona sono state sottoposte ad
+analisi secondo un programma di campionamento in grado di
+confermare con un’affidabilità del 99 per cento che il livello
+di presenza dell’organismo specificato nelle piante specificate
+è inferiore allo 0,1 per cento.
 
 3.
+
+42
 
 Laddove sono soddisfatte le esigenze di cui al numero 2 lettera b o c, le
 piante specificate devono altresì adempiere una delle esigenze seguenti:
@@ -2168,30 +2227,30 @@ a. provengono in linea diretta da piante madri coltivate in condizioni conformi 
 b. provengono in linea diretta da piante madri preventivamente sottoposte
 ad analisi individuali e ritenute esenti dall’organismo specificato;
 c. sono state oggetto di un programma di campionamento in grado di confermare con un’affidabilità del 99 per cento che il livello di presenza
-dell’organismo specificato nelle piante specificate è inferiore allo 0,1
-per cento.
 
-4.
-
-Le piante specificate originarie dell’UE possono essere messe in commercio
-in Svizzera soltanto se sono scortate da un passaporto fitosanitario UE con41
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
 
-Produzione agricola
+dell’organismo specificato nelle piante specificate è inferiore allo 0,1
+per cento.
+4.
 
-formemente al paragrafo IIIa oppure, in situazioni di cui all’articolo 36 capoverso 1 lettera a o b OPV, da un passaporto fitosanitario svizzero sostitutivo ai sensi di detto articolo.
+Le piante specificate originarie dell’UE possono essere messe in commercio
+in Svizzera soltanto se sono scortate da un passaporto fitosanitario UE conformemente al paragrafo IIIa oppure, in situazioni di cui all’articolo 36 capoverso 1 lettera a o b OPV, da un passaporto fitosanitario svizzero sostitutivo ai sensi di detto articolo.
+
 5.
-
-42
 
 Le piante specificate originarie di Stati terzi conformemente all’appendice I
 possono essere messe in commercio in Svizzera soltanto se scortate da un
 passaporto fitosanitario UE di cui al paragrafo IIIa o da un passaporto fitosanitario svizzero di cui al numero 1 della presente appendice.
 
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+43
 
 916.202.1
+
+Produzione agricola
+
 Allegato 324
 (art. 4)
 
@@ -2235,14 +2294,15 @@ Sezione 2: ...
 
 24
 
-Aggiornato dai n. I delle O dell’UFAG del 14 dic. 2015 (RU 2015 5801), del 31 mag.
-2016 (RU 2016 1639) e del 24 ago. 2016, in vigore dal 15 set. 2016 (RU 2016 3071).
+44
 
-43
+Aggiornato dai n. I delle O dell’UFAG del 14 dic. 2015 (RU 2015 5801), del 31 mag.
+2016 (RU 2016 1639), del 24 ago. 2016 (RU 2016 3071) e del 12 giu. 2017, in vigore dal
+1° lug. 2017 (RU 2017 3507).
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 Sezione 3:
 Anoplophora chinensis (Forster)
@@ -2289,8 +2349,6 @@ Svizzera solo se:
 
 25
 
-44
-
 a.
 
 soddisfano le esigenze particolari relative all’importazione di cui al paragrafo I parte B punto 1 dell’appendice della presente sezione;
@@ -2306,11 +2364,12 @@ La norma ISPM n. 5 «Glossary of phytosanitary terms» (versione del 17.08.2012)
 essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting >
 Adopted Standards.
 
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-c.
+45
 
 916.202.1
+c.
+
+Produzione agricola
 
 il luogo di produzione di dette piante:
 i) è identificato da un unico numero di registrazione assegnato dall’organismo nazionale cinese per la protezione dei vegetali,
@@ -2352,11 +2411,11 @@ entro il 15 aprile dell’anno seguente.
 2 I Cantoni notificano immediatamente al SFF la presenza di A. chinensis in una
 zona in cui questa non era precedentemente nota, o dove si riteneva che tale organismo fosse stato eradicato, o dove l’infestazione è stata rilevata su una specie vegetale non nota come pianta ospite.
 
-45
+46
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 VI
 1 Se i risultati delle indagini di cui al paragrafo V capoverso 1 confermano la presenza di A. chinensis in una determinata zona, o se si rilevano indizi della sua presenza con altri mezzi, i Cantoni definiscono senza indugio una zona delimitata, che
@@ -2398,11 +2457,11 @@ un elenco aggiornato di tutte le zone delimitate definite conformemente al parag
 VI, la loro descrizione, informazioni circa la loro posizione, mappe che ne indicano i
 confini nonché le misure che hanno adottato o intendono adottare.
 
-46
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+47
 
 916.202.1
+
+Produzione agricola
 
 Appendice della sezione 3
 I.
@@ -2452,15 +2511,15 @@ La norma ISPM n. 10 «Requirements for the establishment of pest free places of 
 
 27
 
-47
+48
 
-916.202.1
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 c.
 
 2.
 
-Produzione agricola
+916.202.1
 
 iv) in cui, immediatamente prima dell’esportazione, le piante sono state oggetto di un’ispezione ufficiale approfondita per rilevare
 l’eventuale presenza di A. chinensis, in particolare nelle radici e
@@ -2509,15 +2568,15 @@ La norma ISPM n. 10 «Requirements for the establishment of pest free places of 
 
 29
 
-48
+49
 
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+916.202.1
 
 c.
 
 d.
 
-916.202.1
+Produzione agricola
 
 tutto il loro ciclo di vita in un luogo di produzione esente da
 A. chinensis ai sensi delle norme ISPM n. 430 e n. 1031:
@@ -2566,11 +2625,11 @@ La norma ISPM n. 10 «Requirements for the establishment of pest free places of 
 
 31
 
-49
+50
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 Il campionamento distruttivo summenzionato va effettuato al livello definito
 nella tabella seguente:
@@ -2624,8 +2683,6 @@ un sito:
 
 33
 
-50
-
 Direttiva 92/105/CEE della Commissione, del 3 dicembre 1992, relativa ad una limitata
 uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della Comunità e che stabilisce le procedure
 per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell’8.1.1993, pag. 22; modificata da ultimo dalla direttiva 2005/17/CE, GU L
@@ -2635,9 +2692,11 @@ ai quali sono sottoposti i produttori e gli importatori di vegetali, prodotti ve
 voci e che fissa norme dettagliate per la loro registrazione, GU L 344 del 26.11.1992,
 pag. 38.
 
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+51
 
 916.202.1
+
+Produzione agricola
 
 –
 
@@ -2692,11 +2751,11 @@ uniformazione dei passaporti delle piante da utilizzare per il trasporto di dete
 per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell’8.1.1993, pag. 22; modificata da ultimo dalla direttiva 2005/17/CE, GU L
 57, del 3.3.2005, pag. 23.
 
-51
+52
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 cazioni sulla presenza di A. chinensis. Nei casi in cui l’organismo ufficiale
 competente conclude che è possibile eradicare A. chinensis, tenendo conto
@@ -2745,16 +2804,16 @@ b. monitoraggio per un periodo di tempo pari ad almeno un ciclo di vita di
 A. chinensis, più un anno, ovvero almeno quattro anni consecutivi, nel
 raggio di almeno 1 km intorno alle piante infestate o al luogo dove è
 
-52
+53
 
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+916.202.1
 
 c.
 d.
 e.
 f.
 
-916.202.1
+Produzione agricola
 
 stato rilevato l’organismo specificato; almeno per il primo anno il
 monitoraggio deve essere regolare e intensivo;
@@ -2801,9 +2860,9 @@ www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
 36
 
-53
+54
 
-916.202.1
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 c.
 
@@ -2819,7 +2878,7 @@ j.
 
 k.
 
-Produzione agricola
+916.202.1
 
 misure volte a impedire la diffusione di A. chinensis a partire da queste
 piante;
@@ -2867,11 +2926,11 @@ www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
 38
 
-54
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+55
 
 916.202.1
+
+Produzione agricola
 
 essere eradicato, l’organismo ufficiale competente, d’intesa con il SFF, può
 limitarsi ad adottare misure volte al contenimento di A. chinensis nella zona
@@ -2911,11 +2970,11 @@ i. qualunque altra misura in grado di contribuire al contenimento di
 A. chinensis.
 Le misure di cui alle lettere a–i sono descritte nel rapporto conformemente al paragrafo VII.
 
-55
+56
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 Sezione 4:
 Xylella fastidiosa (Wells et al.)
@@ -2963,11 +3022,11 @@ controllo piante che possono essere state colpite dall’organismo specificato s
 immediatamente informata della presenza o della presenza sospetta dell’organismo
 specificato, delle possibili conseguenze, dei rischi e delle misure da adottare.
 
-56
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+57
 
 916.202.1
+
+Produzione agricola
 
 III
 Indagini sull’organismo specificato
@@ -3025,14 +3084,16 @@ zona in relazione solo a quella o quelle sottospecie.
 
 a.
 
+58
+
 una zona infetta comprendente tutte le piante notoriamente infestate
 dall’organismo specificato, tutte le piante che presentano sintomi tali da indicare la possibile infestazione da parte dell’organismo specificato, tutte le
 altre piante che possono essere infestate da tale organismo a causa della loro
-vicinanza alle piante infestate o perché provenienti da un luogo di produzio57
+vicinanza alle piante infestate o perché provenienti da un luogo di produzio-
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 ne comune, se noto, a quello delle piante infestate, nonché perché trattasi di
 piante ottenute da queste ultime; e
@@ -3097,15 +3158,17 @@ Divieto di impianto delle piante ospiti nelle zone infette
 protetti fisicamente contro l’introduzione dell’organismo specificato da parte dei
 suoi vettori.
 
-58
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+59
 
 916.202.1
 
+Produzione agricola
+
 VI
 Misure di eradicazione
-1 Il servizio fitosanitario cantonale che ha stabilito la zona delimitata di cui al paragrafo IV adotta in tale zona le misure di cui ai capoversi 2–11, ad eccezione dei siti
+1 Il servizio fitosanitario cantonale che ha stabilito la zona delimitata di cui al para-
+
+grafo IV adotta in tale zona le misure di cui ai capoversi 2–11, ad eccezione dei siti
 dove le piante specificate sono prodotte in vista dell’immissione sul mercato e
 necessitano pertanto di un passaporto fitosanitario a norma del paragrafo VII capoverso 7; in tali siti si attuano le corrispettive misure del SFF.
 2 Il servizio ufficiale competente, entro un raggio di 100 m attorno alle piante che
@@ -3155,14 +3218,14 @@ impedirne l’introduzione e la diffusione in Svizzera. Installano una segnaleti
 stradale indicante la delimitazione della rispettiva zona delimitata.
 39
 
+60
+
 La norma di riferimento ISPM n. 31 «Methodologies for sampling of consignments»
 (edizione del 14.1.2016) può essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
-59
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 9 Se necessario, il servizio ufficiale competente adotta misure tese ad affrontare
 
@@ -3190,8 +3253,6 @@ ficate sono state coltivate in un sito in cui sono soddisfatte tutte le seguenti
 
 41
 
-60
-
 a.
 
 l’azienda è omologata ai sensi dell’articolo 30 OPV e il sito è notificato al
@@ -3218,9 +3279,11 @@ La norma di riferimento ISPM n. 9 «Guidelines for pest eradication programmes»
 La norma di riferimento ISPM n. 14 «The use of integrated measures in a systems
 approach for pest risk management» (edizione del 14.1.2016) può essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
 
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+61
 
 916.202.1
+
+Produzione agricola
 
 e.
 
@@ -3260,6 +3323,8 @@ all’impianto, ad eccezione delle sementi, possono:
 
 43
 
+62
+
 a.
 
 essere importate da una zona delimitata dell’UE se sono soddisfatte le pertinenti condizioni di cui alla decisione di esecuzione 2015/78942;
@@ -3282,11 +3347,9 @@ esecuzione 2015/2417/UE, GU L 333 del 19.12.2015, pag. 143.
 EPPO (Organizzazione europea e mediterranea per la protezione delle piante), 2012. Hot
 water treatment of grapevine to control Grapevine flavescence dorée phytoplasma (Trattamento della vite con acqua calda per il contenimento del fitoplasma Grapevine flavescence dorée). Bollettino EPPO, 42(3), 490–492.
 
-61
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 5 Prima del trasferimento i lotti di piante specificate sono stati oggetto di un tratta-
 
@@ -3322,9 +3385,6 @@ sono soddisfatte le condizioni di cui ai capoversi 2-5.
 2 Le piante specificate di cui al capoverso 1 sono state coltivate da un’azienda e in
 
 un sito in cui sono soddisfatte tutte le seguenti condizioni:
-
-62
-
 a.
 
 l’azienda è omologata conformemente all’articolo 30 OPV e il sito è notificato al SFF ai sensi dell’articolo 34 capoverso 1 lettera b OPV;
@@ -3346,10 +3406,11 @@ periodi idonei;
 e.
 
 per tutto il periodo di crescita delle piante specificate non sono stati riscontrati nel sito né sintomi dell’organismo specificato né suoi vettori oppure, se
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+63
 
 916.202.1
+
+Produzione agricola
 
 sono stati osservati sintomi sospetti, le analisi effettuate hanno confermato
 l’assenza dell’organismo specificato.
@@ -3407,11 +3468,11 @@ Controlli ufficiali sui trasferimenti di piante specificate
 
 ufficiali regolari sulle piante specificate che sono trasferite al di fuori di una zona
 
-63
+64
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 delimitata, o da una zona infetta ad una zona cuscinetto. Tali controlli devono essere
 effettuati almeno:
@@ -3463,11 +3524,11 @@ merito alla minaccia costituita dall’organismo specificato per la Svizzera e l
 Essi rendono accessibili tali informazioni al pubblico sotto forma di campagne di
 sensibilizzazione mirata sui rispettivi siti web.
 
-64
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+65
 
 916.202.1
+
+Produzione agricola
 
 XII
 Relazione sulle misure
@@ -3502,6 +3563,9 @@ Importazione in Svizzera di piante specificate originarie di Paesi terzi nei qua
 l’organismo specificato non è presente
 Le piante specificate originarie di Paesi terzi nei quali l’organismo specificato non è
 presente possono essere importate in Svizzera solo se soddisfano le seguenti condizioni:
+
+66
+
 a.
 
 l’organismo nazionale per la protezione dei vegetali del Paese terzo interessato ha comunicato per scritto all’UFAG o alla Commissione dell’UE che
@@ -3520,11 +3584,9 @@ piante specificate sono state controllate dal servizio ufficiale competente
 conformemente all’articolo 15 capoverso 1 OPV e né la presenza né sintomi
 dell’organismo specificato sono stati rilevati.
 
-65
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 XV
 Importazione di piante specificate originarie di Paesi terzi in cui l’organismo specificato è notoriamente presente
@@ -3566,9 +3628,6 @@ il nome di tale zona è indicato nel certificato fitosanitario nella rubrica
 
 vitro e sono originarie di una zona in cui l’organismo specificato è notoriamente
 presente, il certificato fitosanitario riporta nella rubrica «Dichiarazione supplementare» le seguenti indicazioni:
-
-66
-
 a.
 
 le piante specificate sono state prodotte in uno o più siti che soddisfano le
@@ -3597,10 +3656,11 @@ e.
 le piante specificate sono state trasportate in contenitori o imballaggi chiusi,
 atti a prevenire l’infestazione dall’organismo specificato o dai suoi vettori
 noti;
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+67
 
 916.202.1
+
+Produzione agricola
 
 f.
 
@@ -3655,15 +3715,15 @@ Il certificato fitosanitario di cui al capoverso 1 lettera a deve indicare nella
 
 a.
 
+68
+
 essere certificato dall’organismo nazionale per la protezione dei vegetali
 come indenne dall’organismo specificato e dai suoi vettori in conformità alle
 pertinenti norme internazionali per le misure fitosanitarie;
 
-67
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
 
 916.202.1
-
-Produzione agricola
 
 b.
 
@@ -3728,11 +3788,11 @@ Controlli ufficiali al momento dell’importazione
 ufficialmente controllate al loro ingresso in Svizzera o eventualmente al punto
 d’entrata nell’UE dal servizio ufficiale competente conformemente all’articolo 15
 capoverso 1 OPV e, se del caso, ai sensi del capoverso 2 o 3 e ai sensi del capoverso 4.
-68
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+69
 
 916.202.1
+
+Produzione agricola
 
 2 Nel caso di piante specificate originarie di un Paese terzo in cui l’organismo speci-
 
@@ -3771,35 +3831,43 @@ condizioni sterili.
 
 Appendice I della sezione 4
 Elenco delle piante notoriamente sensibili alla sottospecie fastidiosa
-dell’organismo specificato («piante ospiti» di Xylella fastidiosa subsp.
-fastidiosa)
+dell’organismo specificato («piante ospiti di Xylella fastidiosa subsp.
+fastidiosa»)
+Erysimum
 Nerium oleander L.
+Polygala myrtifolia L.
+Prunus avium L.
+Rosmarinus officinalis L.
+Streptocarpus
 
 Elenco delle piante notoriamente sensibili alla sottospecie multiplex
-dell’organismo specificato («piante ospiti» di Xylella fastidiosa subsp.
-multiplex)
-Acer pseudoplatanus L
+dell’organismo specificato («piante ospiti di Xylella fastidiosa subsp.
+multiplex»)
+Acacia dealbata Link
+Acer pseudoplatanus L.
+Anthyllis hermanniae L.
 Artemisia arborescens L.
+
+70
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 Asparagus acutifolius L.
 Calicotome villosa (Poiret) Link
+Cistus creticus L.
 Cistus monspeliensis L.
 Cistus salviifolius L.
 Coronilla valentina L.
 Cytisus scoparius (L.) Link
 Genista x spachiana (syn. Cytisus racemosus Broom)
-
-69
-
-916.202.1
-
-Produzione agricola
-
 Genista corsica (Loisel.) DC.
 Genista ephedroides DC.
 Hebe
 Helichrysum italicum (Roth) G. Don
 Lavandula angustifolia Mill.
-Lavandula dentata L
+Lavandula dentata L.
 Lavandula stoechas L.
 Lavandula x allardii (syn. Lavandula x heterophylla)
 Metrosideros excelsa Sol. ex Gaertn.
@@ -3808,36 +3876,42 @@ Pelargonium graveolens L’Hér
 Phagnalon saxatile (L.) Cass.
 Polygala myrtifolia L.
 Prunus cerasifera Ehrh.
+Prunus dulcis (Mill.) D.A Webb
 Quercus suber L.
 Rosa x floribunda
 Rosmarinus officinalis L.
 Spartium junceum L.
 
 Elenco delle piante notoriamente sensibili alla sottospecie pauca
-dell’organismo specificato («piante ospiti» di Xylella fastidiosa subsp.
-pauca)
+dell’organismo specificato («piante ospiti di Xylella fastidiosa subsp.
+pauca»)
 Acacia saligna (Labill.) Wendl.
 Asparagus acutifolius L.
 Catharanthus
+
+71
+
+916.202.1
+
+Produzione agricola
+
+Chenopodium album L.
 Cistus creticus L.
 Dodonaea viscosa Jacq.
 Eremophila maculata F. Muell.
+Erigeron sumatrensis Retz.
+Erigeron bonariensis L.
 Euphorbia terracina L.
 Grevillea juniperina L.
+Heliotropium europaeum L.
 Laurus nobilis L.
 Lavandula angustifolia Mill.
 Lavandula stoechas L.
 Myrtus communis L.
-
-70
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 Myoporum insulare R. Br.
 Nerium oleander L.
 Olea europaea L.
+Pelargonium x fragrans
 Phillyrea latifolia L.
 Polygala myrtifolia L.
 Prunus avium (L.) L.
@@ -3850,8 +3924,14 @@ Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 
 Elenco delle piante notoriamente sensibili a più sottospecie
-dell’organismo specificato («piante ospiti» di Xylella fastidiosa)
+dell’organismo specificato («piante ospiti di Xylella fastidiosa»)
 Coffea
+
+72
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
 
 Appendice II della sezione 4
 Elenco delle piante notoriamente sensibili agli isolati europei e
@@ -3869,12 +3949,6 @@ Ambrosia acanthicarpa Hook.
 Ambrosia
 Ampelopsis arborea (L.) Koehne
 Ampelopsis cordata Michx.
-71
-
-916.202.1
-
-Produzione agricola
-
 Artemisia arborescens L.
 Artemisia douglasiana Hook.
 Artemisia vulgaris var. heterophylla (H.M. Hall & Clements) Jepson
@@ -3893,6 +3967,10 @@ Capsella bursa-pastoris (L.) Medik.
 Carex
 Carya illinoinensis (Wangenh.) K. Koch
 Cassia tora (L.) Roxb.
+
+73
+
+916.202.1
 Catharanthus
 Celastrus orbiculata Thunb.
 Celtis occidentalis L.
@@ -3909,12 +3987,6 @@ Coelorachis cylindrica (Michx.) Nash
 Coffea
 Commelina benghalensis L.
 Conium maculatum L.
-72
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 Convolvulus arvensis L.
 Conyza canadensis (L.) Cronquist
 Cornus florida L.
@@ -3933,6 +4005,14 @@ Disphania ambrosioides (L.) Mosyakin & Clemants
 Dodonaea viscosa Jacq.
 Duranta erecta L.
 Echinochloa crus-galli (L.) P. Beauv.
+74
+
+Produzione agricola
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 Encelia farinosa A. Gray ex Torr.
 Eriochloa contracta Hitchc.
 Erodium
@@ -3949,9 +4029,6 @@ Fragaria vesca L.
 Fraxinus americana L.
 Fraxinus dipetala Hook. & Arn.
 Fraxinus latifolia Benth.
-73
-
-916.202.1
 Fraxinus pennsylvanica Marshall
 Fuchsia magellanica Lam.
 Genista ephedroides DC.
@@ -3970,6 +4047,9 @@ Hibiscus syriacus L.
 Hordeum murinum L.
 Hydrangea paniculata Siebold
 Ilex vomitoria Sol. ex Aiton
+75
+
+916.202.1
 Ipomoea purpurea (L.) Roth
 Iva annua L.
 Jacaranda mimosifolia D. Don
@@ -3986,14 +4066,6 @@ Ligustrum lucidum L.
 Lippia nodiflora (L.) Greene
 Liquidambar styraciflua L.
 Liriodendron tulipifera L.
-74
-
-Produzione agricola
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 Lolium perenne L.
 Lonicera japonica (L.) Thunb.
 Ludwigia grandiflora (Michx.) Greuter & Burdet
@@ -4012,6 +4084,14 @@ Montia linearis (Hook.) Greene
 Morus
 Myoporum insulare R. Br.
 Myrtus communis L.
+76
+
+Produzione agricola
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 Nandina domestica Murray
 Neptunia lutea (Leavenw.) Benth.
 Nerium oleander L.
@@ -4028,9 +4108,6 @@ Pinus taeda L.
 Pistacia vera L.
 Plantago lanceolata L.
 Platanus
-75
-
-916.202.1
 Pluchea odorata (L.) Cass.
 Poa annua L.
 Polygala x grandiflora nana
@@ -4049,6 +4126,9 @@ Rhamnus alaternus L.
 Rhus
 Rosa californica Cham. & Schltdl.
 Rosa x floribunda
+77
+
+916.202.1
 Rosmarinus officinalis L.
 Rubus
 Rumex crispus L.
@@ -4065,14 +4145,6 @@ Silybum marianum (L.) Gaertn.
 Simmondsia chinensis (Link) C. K. Schneid.
 Sisymbrium irio L.
 Solanum americanum Mill.
-76
-
-Produzione agricola
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 Solanum elaeagnifolium Cav.
 Solanum lycopersicum L.
 Solanum melongena L.
@@ -4091,6 +4163,14 @@ Umbellularia californica (Hook. & Arn.) Nutt.
 Urtica dioica L.
 Urtica urens L.
 Vaccinium
+78
+
+Produzione agricola
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 Verbena litoralis Kunth
 Veronica
 Vicia faba L.
@@ -4101,12 +4181,6 @@ Westringia fruticosa (Willd.) Druce
 Westringia glabra L.
 Xanthium spinosum L.
 Xanthium strumarium L.
-
-77
-
-916.202.1
-
-Produzione agricola
 
 Sezione 5:
 Anoplophora glabripennis (Motschulsky)
@@ -4139,21 +4213,6 @@ ex
 4403.1090
 4403.9200
 
-ex
-
-4403.99
-
-ex
-
-4404.2000
-4406
-4407.92
-
-4407.93
-4407.95
-
-78
-
 Descrizione
 
 Legna da ardere in tondelli, ceppi, ramaglie, fascine o in
@@ -4167,6 +4226,25 @@ squadrato, trattato con tinte, vernici, creosoto o altri agenti
 di conservazione
 Legno di faggio (Fagus spp.) grezzo, anche scortecciato,
 privato dell’alburno o squadrato
+
+79
+
+916.202.1
+
+Produzione agricola
+
+Codice NC
+
+Descrizione
+
+ex
+
+4403.99
+
+ex
+
+4404.2000
+
 Legno grezzo diverso da quello di conifere, anche scortecciato, privato dell’alburno o squadrato
 Pali spaccati; pioli e picchetti di legno diverso da quello
 di conifere, appuntiti, non segati per il lungo
@@ -4182,22 +4260,19 @@ Legno di frassino (Fraxinus spp.), segato o tagliato per il
 lungo, tranciato o sfogliato, anche piallato, levigato o
 incollato con giunture di testa, di spessore superiore a 6
 mm
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
-Codice NC
-
-Descrizione
-
-ex
-
 Legno diverso da quello di conifere, segato o tagliato per il
 lungo, tranciato o sfogliato, anche piallato, levigato o
 incollato con giunture di testa, di spessore superiore a 6
 mm
 Costruzioni prefabbricate in legno
+
+4406
+4407.92
+
+4407.93
+4407.95
+
+ex
 
 4407.99
 
@@ -4227,6 +4302,11 @@ Importazione delle piante specificate
 
 16 capoversi 1 e 2 OPV, le piante specificate importate da Stati terzi, dove
 l’organismo specificato è notoriamente presente, possono essere importate in Svizzera solo se:
+
+44
+
+80
+
 a.
 
 sono conformi alle prescrizioni specifiche relative all’importazione di cui
@@ -4237,36 +4317,22 @@ b.
 al loro ingresso in Svizzera o eventualmente al loro punto d’entrata nell’UE
 sono state controllate rispettivamente dal SFF o dall’organismo ufficiale
 competente conformemente all’appendice II sezione 1 parte A numero 2 per
-verificare la presenza dell’organismo specificato e non viene riscontrata alcuna traccia di tale organismo.
 
+La norma ISPM n. 5 «Glossary of phytosanitary terms» (versione del 25.6.2015) può
+essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards.
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
+verificare la presenza dell’organismo specificato e non viene riscontrata alcuna traccia di tale organismo.
 2 Le piante specificate originarie delle zone delimitate all’interno dell’UE in con-
 
 formità all’articolo 7 della decisione di esecuzione 2015/893/UE45 o ivi introdotte
 possono essere importate in Svizzera solo se soddisfano le condizioni previste
 all’articolo 4 della decisione di esecuzione 2015/893/UE e sono accompagnate da un
 passaporto fitosanitario CE conformemente alla direttiva 92/105/CEE46.
-44
-
-45
-
-46
-
-La norma ISPM n. 5 «Glossary of phytosanitary terms» (versione del 25.6.2015) può
-essere consultata gratuitamente su www.ippc.int > Core Activities > Standard Setting >
-Adopted Standards.
-Decisione di esecuzione 2015/893/UE della Commissione del 9 giugno 2015 relativa alle
-misure atte a impedire l’introduzione e la diffusione nell’Unione di Anoplophora glabripennis (Motschulsky), versione GU L 146 del 11.6.2015, pag. 16.
-Direttiva 92/105/CEE della Commissione del 3 dicembre 1992 relativa ad una limitata
-uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della Comunità e che stabilisce le procedure
-per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell’8.1.1993, pag. 22; modificata da ultimo dalla direttiva 2005/17/CE, GU
-L 57 del 3.3.2005, pag. 23.
-
-79
-
-916.202.1
-
-Produzione agricola
-
 III
 Importazione di legname specificato e di materiale da imballaggio di legno specificato
 1 Ferme restando le disposizioni degli articoli 9 capoversi 1 e 4, 15 capoversi 1 e 6 e
@@ -4300,11 +4366,27 @@ accompagnato da un passaporto fitosanitario CE conformemente alla direttiva
 all’interno dell’UE in conformità all’articolo 7 della decisione di esecuzione
 2015/893/UE, può essere importato in Svizzera solo se:
 
+45
+
+46
+
 47
 48
-49
 
-80
+Decisione di esecuzione 2015/893/UE della Commissione del 9 giugno 2015 relativa alle
+misure atte a impedire l’introduzione e la diffusione nell’Unione di Anoplophora glabripennis (Motschulsky), versione GU L 146 del 11.6.2015, pag. 16.
+Direttiva 92/105/CEE della Commissione del 3 dicembre 1992 relativa ad una limitata
+uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della Comunità e che stabilisce le procedure
+per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, GU L 4 dell’8.1.1993, pag. 22; modificata da ultimo dalla direttiva 2005/17/CE, GU
+L 57 del 3.3.2005, pag. 23.
+Cfr. nota a piè di pagina relativa all’allegato 3 Sez. 5 par. II cpv. 2.
+Cfr. nota a piè di pagina relativa all’allegato 3 Sez. 5 par. II cpv. 2.
+
+81
+
+916.202.1
+
+Produzione agricola
 
 a.
 
@@ -4319,19 +4401,11 @@ b.
 internazionale, che segnala che il materiale da imballaggio di legno specificato è stato sottoposto a un trattamento fitosanitario approvato in conformità
 a tale norma.
 
-Cfr. nota a piè di pagina relativa all’allegato 3 Sez. 5 par. II cpv. 2.
-Cfr. nota a piè di pagina relativa all’allegato 3 Sez. 5 par. II cpv. 2.
-La norma ISPM n. 15 «Regulation of wood packaging material in international trade»
-(versione del 15.11.2013) può essere consultata gratuitamente su www.ippc.int > Core
-Activities > Standard Setting > Adopted Standards.
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 IV
 Spostamenti di piante specificate
-1 Le piante specificate originarie delle zone delimitate di cui al paragrafo VII possono essere spostate all’interno della Svizzera solo se soddisfano le condizioni previste
+1 Le piante specificate originarie delle zone delimitate di cui al paragrafo VII posso-
+
+no essere spostate all’interno della Svizzera solo se soddisfano le condizioni previste
 nell’appendice II sezione 2 parte A numero 1.
 2 Le piante specificate coltivate al di fuori di zone delimitate, ma ivi introdotte,
 
@@ -4358,6 +4432,19 @@ sezione 2 parte B numeri 1 e 3.
 
 cui al paragrafo VII può essere spostato all’interno della Svizzera solo se soddisfa le
 condizioni previste nell’appendice II sezione 2 parte C.
+
+49
+
+82
+
+La norma ISPM n. 15 «Regulation of wood packaging material in international trade»
+(versione del 15.11.2013) può essere consultata gratuitamente su www.ippc.int > Core
+Activities > Standard Setting > Adopted Standards.
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 VI
 Ispezioni dell’organismo specificato
 1 I servizi competenti dei Cantoni effettuano ispezioni ufficiali annuali per rilevare
@@ -4372,12 +4459,6 @@ Zone delimitate
 1 Se i risultati delle ispezioni di cui al paragrafo VI capoverso 1 confermano la
 
 presenza dell’organismo specificato in una determinata zona, o se si rilevano indizi
-81
-
-916.202.1
-
-Produzione agricola
-
 della presenza di tale organismo nocivo con altri mezzi, conformemente all’appendice III parte A numero 1, il Cantone interessato definisce senza indugio una zona
 delimitata, che comprende la zona infestata, la zona focolaio e una zona cuscinetto.
 2 Qualora siano soddisfatte le condizioni di cui all’appendice III parte B numero 1
@@ -4405,6 +4486,12 @@ Specie di piante ospiti di cui al paragrafo I lettera f
 Acer spp.
 Aesculus spp.
 Albizia spp.
+83
+
+916.202.1
+
+Produzione agricola
+
 Alnus spp.
 Betula spp.
 Buddleja spp.
@@ -4415,13 +4502,6 @@ Corylus spp.
 Elaeagnus spp.
 Fagus spp.
 Fraxinus spp.
-
-82
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 Hibiscus spp.
 Koelreuteria spp.
 Malus spp.
@@ -4445,29 +4525,32 @@ Parte A
 Piante specificate
 1.
 
+84
+
 Le piante specificate originarie di Stati terzi nei quali l’organismo specificato è notoriamente presente devono essere accompagnate da un certificato
 fitosanitario di cui all’allegato 7 e all’articolo 11 OPV, attestante alla voce
 «Dichiarazione supplementare» che:
-a. le piante sono state coltivate per tutto il loro ciclo di vita in un luogo di
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+a.
+
+b.
+
+916.202.1
+
+le piante sono state coltivate per tutto il loro ciclo di vita in un luogo di
 produzione registrato e controllato dall’organismo nazionale per la protezione dei vegetali del Paese di origine e situate in una zona ritenuta
 indenne da organismi nocivi da detto organismo conformemente alle
 pertinenti norme internazionali per le misure fitosanitarie. Il nome della
 zona indenne da organismi nocivi va indicato alla voce «Luogo
 d’origine»; oppure
-b. le piante sono state coltivate, per un periodo di almeno due anni prima
+le piante sono state coltivate, per un periodo di almeno due anni prima
 di essere esportate o, nel caso di piante di età inferiore ai due anni, per
 tutto il loro ciclo di vita in un luogo di produzione esente dall’organismo specificato ai sensi delle pertinenti norme internazionali per le
 misure fitosanitarie; e
 i) che è registrato e controllato dall’organismo nazionale per la protezione dei vegetali nel Paese di origine, e
-83
-
-916.202.1
-
-Produzione agricola
-
-ii)
-
-che è stato sottoposto ad almeno due ispezioni ufficiali annuali
+ii) che è stato sottoposto ad almeno due ispezioni ufficiali annuali
 approfondite per rilevare eventuali tracce dell’organismo specificato, effettuate a intervalli opportuni, nelle quali non ne è stata
 rilevata la presenza, e
 iii) dove le piante sono state coltivate in un sito,
@@ -4485,13 +4568,6 @@ originarie di siti che, al momento della loro produzione, erano
 situati in una zona cuscinetto in cui erano state rilevate la presenza
 o tracce dell’organismo specificato, è effettuato un campionamento distruttivo delle piante di tale partita al livello definito nella
 tabella seguente:
-
-c.
-
-2.
-
-84
-
 Numero di piante nella partita
 
 Livello di campionamento distruttivo (numero di piante da tagliare)
@@ -4505,6 +4581,15 @@ Livello di campionamento distruttivo (numero di piante da tagliare)
 450
 
 oppure
+
+85
+
+916.202.1
+
+Produzione agricola
+
+c.
+
 le piante sono state coltivate a partire da portinnesti che soddisfano i
 requisiti di cui alla lettera b, innestati con marze che:
 i) all’atto dell’esportazione avevano un diametro inferiore o uguale a
@@ -4512,14 +4597,12 @@ i) all’atto dell’esportazione avevano un diametro inferiore o uguale a
 ii) sono oggetto di un’ispezione conformemente alla lettera b punto
 iv.
 
+2.
+
 Le piante specificate importate conformemente al numero 1 sono oggetto di
 un’ispezione ufficiale approfondita al punto d’entrata o in un altro luogo
 idoneo ai sensi dell’articolo 15 capoverso 6 OPV. I metodi di controllo
 applicati assicurano il rilevamento di eventuali tracce dell’organismo specificato, in particolare nel fusto e nei rami delle piante. Detta ispezione comprende un campionamento distruttivo mirato, se del caso.
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
 
 Parte B
 Legname specificato
@@ -4550,24 +4633,28 @@ Paese d’origine conformemente alle pertinenti norme internazionali per
 le misure fitosanitarie, notoriamente indenni dall’organismo specificato.
 Il nome della zona indenne da organismi nocivi va indicato alla rubrica
 «Luogo d’origine»; oppure
-b. il legname è stato scortecciato e sottoposto a un trattamento termico
+
+86
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+b.
+
+c.
+3.
+
+916.202.1
+
+il legname è stato scortecciato e sottoposto a un trattamento termico
 adeguato durante il quale è stata raggiunta una temperatura minima di
 56 °C per un periodo di almeno 30 minuti senza interruzioni nell’intero
 profilo del legname (compresa la parte più interna); oppure
-c. il legname è stato lavorato in pezzi di dimensioni non superiori a 2,5 cm
+il legname è stato lavorato in pezzi di dimensioni non superiori a 2,5 cm
 di spessore e larghezza.
-
-3.
 
 Il legname specificato importato conformemente ai numeri 1 e 2 è oggetto di
 un’ispezione ufficiale approfondita al punto d’entrata o in un altro luogo
 idoneo ai sensi dell’articolo 15 capoverso 6 OPV.
-
-85
-
-916.202.1
-
-Produzione agricola
 
 2. Condizioni per gli spostamenti
 Parte A
@@ -4604,6 +4691,12 @@ Livello di campionamento distruttivo (numero di piante da tagliare)
 
 I portinnesti che soddisfano i requisiti del punto i della presente lettera
 possono essere innestati con marze non coltivate in queste condizioni,
+87
+
+916.202.1
+
+Produzione agricola
+
 purché il loro diametro non superi 1 cm nel loro punto di massimo
 spessore.
 2.
@@ -4619,13 +4712,6 @@ OPV.
 
 Le piante specificate importate a norma della sezione 1 parte A da Stati terzi
 nei quali l’organismo specificato è notoriamente presente possono essere
-
-86
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 spostate all’interno della Svizzera solo se accompagnate da un passaporto
 fitosanitario redatto e rilasciato conformemente all’articolo 34 OPV.
 
@@ -4663,16 +4749,18 @@ b. è stato lavorato in pezzi di dimensioni non superiori a 2,5 cm di spessore e
 Nei casi di cui ai numeri 1 o 2, qualora non siano disponibili impianti di
 trattamento o di trasformazione nella zona delimitata, il legname specificato
 può essere spostato sotto controllo ufficiale e in ambiente chiuso, in modo da
+
+88
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 garantire che l’organismo specificato non possa diffondersi, fino al più vicino impianto al di fuori della zona delimitata al fine di effettuare immediatamente il trattamento o la trasformazione conformemente a tali punti.
 I materiali di scarto derivanti dall’adempimento dei numeri 1 e 2 devono
 essere smaltiti in modo da garantire che l’organismo specificato non possa
 diffondersi al di fuori di una zona delimitata.
 L’organismo ufficiale competente effettua al momento opportuno un monitoraggio intensivo per verificare la presenza dell’organismo specificato tramite ispezioni sulle piante ospiti entro un raggio di almeno 1 km dal suddetto impianto di trattamento o di trasformazione.
-87
-
-916.202.1
-
-Produzione agricola
 
 Parte C
 Materiale da imballaggio di legno specificato
@@ -4705,14 +4793,22 @@ diffondersi al di fuori di una zona delimitata.
 
 L’organismo ufficiale competente effettua al momento opportuno un monitoraggio intensivo per verificare la presenza dell’organismo specificato tramite ispezioni sulle piante ospiti entro un raggio di almeno 1 km dall’impianto di trattamento.
 
+50
+
+La norma ISPM n. 15 «Regulation of wood packaging material in international trade»
+(versione del 15.11.2013) può essere consultata gratuitamente su www.ippc.int > Core
+Activities > Standard Setting > Adopted Standards.
+
+89
+
+916.202.1
+
+Produzione agricola
+
 Appendice III alla sezione 5
 Parte A
 Definizione delle zone delimitate
 1.
-
-50
-
-88
 
 Le zone delimitate sono costituite da:
 a. una zona infestata dove la presenza dell’organismo specificato è stata
@@ -4722,14 +4818,6 @@ b. una zona focolaio, con un raggio di almeno 200 m e al massimo 500 m
 al di là del confine della zona infestata; e
 c. una zona cuscinetto, che include la zona focolaio, con un raggio di
 almeno 2 km al di là del confine della zona infestata.
-
-La norma ISPM n. 15 «Regulation of wood packaging material in international trade»
-(versione del 15.11.2013) può essere consultata gratuitamente su www.ippc.int > Core
-Activities > Standard Setting > Adopted Standards.
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
 
 2.
 
@@ -4761,30 +4849,30 @@ Parte B
 Condizioni in cui non è necessaria la definizione di zone delimitate
 1.
 
+90
+
 Conformemente al paragrafo VII capoverso 2 non si deve definire una zona
 delimitata a norma del paragrafo VII capoverso 1 se sono soddisfatte le
 seguenti condizioni:
 a. vi sono prove che l’organismo specificato è stato introdotto nella zona
 dove si trovano le piante o il legname su cui è stato rilevato e vi è motivo di credere che tali piante o tale legname fossero infestati prima di
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+b.
+
+916.202.1
+
 essere introdotti nella zona in questione, o che si tratti di un rilevamento
 isolato, immediatamente associato a una pianta o a un legname specificati o no, o che presumibilmente non porterà a un insediamento; e
-b. è stato accertato che non vi è alcun insediamento dell’organismo specificato e che la diffusione e la riproduzione dell’organismo nocivo non è
+è stato accertato che non vi è alcun insediamento dell’organismo specificato e che la diffusione e la riproduzione dell’organismo nocivo non è
 possibile data la sua biologia e in base ai risultati di un’indagine specifica e di misure di eradicazione che possono comprendere l’abbattimento e la distruzione precauzionali di piante specificate, dopo che
 queste sono state esaminate.
 
 2.
 
 Qualora siano rispettate le condizioni di cui al numero 1, non si deve definire una zona delimitata, a condizione che il Cantone adotti le misure seguenti:
-
-89
-
-916.202.1
-
-Produzione agricola
-
-a.
-
-misure immediate per garantire la rapida eradicazione dell’organismo
+a. misure immediate per garantire la rapida eradicazione dell’organismo
 specificato ed escludere la possibilità che esso si diffonda;
 b. monitoraggio per un periodo di tempo pari ad almeno un ciclo di vita
 dell’organismo specificato più un anno, ovvero almeno quattro anni
@@ -4801,6 +4889,23 @@ ISPM n. 1452.
 Le misure di cui alle lettere a–f sono descritte in un rapporto conformemente
 al paragrafo VIII.
 
+51
+
+La norma ISPM n. 9 «Guidelines for pest eradication programmes» (versione del
+15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards.
+La norma ISPM n. 14 «The use of integrated measures in a systems approach for pest risk
+management» (versione dell’8.1.2014) può essere consultata gratuitamente su
+www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
+
+52
+
+91
+
+916.202.1
+
+Produzione agricola
+
 Sezione 6
 Phyllosticta citricarpa (McAlpine) Van der Aa
 I
@@ -4813,27 +4918,10 @@ Definizioni
 Ai fini della presente sezione si intende per:
 a.
 
-51
-
-52
-
-90
-
 Phyllosticta citricarpa: l’organismo Phyllosticta citricarpa (McAlpine) Van
 der Aa, anche denominato Guignardia citricarpa Kiely a norma dell’OPV;
 
-La norma ISPM n. 9 «Guidelines for pest eradication programmes» (versione del
-15.12.2011) può essere consultata gratuitamente su www.ippc.int > Core Activities >
-Standard Setting > Adopted Standards.
-La norma ISPM n. 14 «The use of integrated measures in a systems approach for pest risk
-management» (versione dell’8.1.2014) può essere consultata gratuitamente su
-www.ippc.int > Core Activities > Standard Setting > Adopted Standards.
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
 b.
-
-916.202.1
 
 frutti specificati: frutti di Citrus L., Fortunella Swingle, Poncirus Raf., e
 relativi ibridi, esclusi i frutti di Citrus aurantium L. e Citrus latifolia Tanaka,
@@ -4859,6 +4947,13 @@ presenza di Phyllosticta citricarpa è stato osservato nel luogo di produzione
 dall’inizio dell’ultimo ciclo vegetativo e nessuno dei frutti raccolti nel luogo di
 produzione ha evidenziato, nel corso di un adeguato esame ufficiale, alcun sintomo
 di detto organismo.
+
+92
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 V
 Importazione di frutti specificati originari del Sudafrica e dell’Uruguay
 I frutti specificati originari del Sudafrica e dell’Uruguay devono essere scortati dal
@@ -4879,12 +4974,8 @@ c.
 una dichiarazione attestante che è stato prelevato un campione, fra il momento dell’arrivo e quello dell’imballaggio nell’impianto di imballaggio, di
 almeno 600 frutti di ogni specie per 30 tonnellate, o relativa parte, selezionato per quanto possibile in base a ogni eventuale sintomo di Phyllosticta citricarpa, e che tutti i frutti oggetto di campionamento che mostravano sintomi
 sono stati sottoposti a test e sono risultati indenni da tale organismo nocivo;
-91
 
-916.202.1
 d.
-
-Produzione agricola
 
 nel caso di Citrus sinensis (L.) Osbeck «Valencia», oltre alle dichiarazioni di
 cui alle lettere a, b e c: la dichiarazione che un campione per 30 tonnellate, o
@@ -4904,6 +4995,12 @@ di cui al capoverso 1, la presenza dell’organismo nocivo deve essere confermat
 esclusa da prove effettuate sui frutti che manifestano sintomi di infezione.
 3 Se la presenza di Phyllosticta citricarpa è confermata, il lotto da cui è stato prelevato il campione è sottoposto al rifiuto di ingresso, a prescindere dal fatto che
 l’ispezione abbia avuto luogo in Svizzera o nell’UE.
+
+93
+
+916.202.1
+
+Produzione agricola
 
 VII
 Esigenze relative alla rintracciabilità
@@ -4931,12 +5028,6 @@ Importazione e trasferimento di frutti specificati destinati esclusivamente alla
 1 In deroga all’allegato 4 parte A sezione I numero 16.4 lettera d OPV, i frutti speci-
 
 ficati destinati esclusivamente alla trasformazione industriale in succo possono
-92
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 essere importati e trasferiti all’interno della Svizzera o dell’UE soltanto conformemente ai paragrafi IX-XVII della presente sezione.
 2 Il
 
@@ -4969,6 +5060,12 @@ in succo».
 2 Il certificato fitosanitario riporta i numeri di identificazione dei contenitori e i
 numeri unici delle etichette sugli imballaggi individuali di cui al paragrafo XVII.
 
+94
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 X
 Esigenze relative alla rintracciabilità e al trasferimento dei frutti specificati
 all’interno del Paese di origine
@@ -4986,13 +5083,6 @@ trovano tali punti d’entrata.
 2 Il SFF comunica con sufficiente anticipo alla Commissione e ai Paesi terzi interes-
 
 sati i punti d’entrata designati, unitamente al nome e all’indirizzo del servizio ufficiale di ogni punto d’entrata.
-
-93
-
-916.202.1
-
-Produzione agricola
-
 XII
 Ispezioni ai punti d’entrata dei frutti specificati
 1 I frutti specificati sono sottoposti a esame visivo da parte del servizio ufficiale
@@ -5026,6 +5116,12 @@ d.
 
 i nomi, gli indirizzi e la sede delle aziende di cui al paragrafo XV.
 
+95
+
+916.202.1
+
+Produzione agricola
+
 2 Gli importatori comunicano ai servizi ufficiali competenti di cui al capoverso 1
 
 qualsiasi modifica apportata alle informazioni elencate in tale capoverso non appena
@@ -5042,16 +5138,10 @@ direttamente e immediatamente trasportati negli impianti di trasformazione di cu
 paragrafo XV o in un deposito di cui al paragrafo XVI. Qualsiasi trasferimento dei
 frutti specificati è effettuato sotto il controllo del servizio ufficiale competente del
 punto d’entrata nell’UE e del SFF.
-
-94
-
-Misure fitosanitarie a carattere temporaneo. O dell’UFAG
-
-916.202.1
-
 XV
 Esigenze relative alla trasformazione dei frutti specificati
 1 I frutti specificati sono trasformati in succo esclusivamente in aziende situate a
+
 nord delle Alpi. Le aziende devono essere ufficialmente registrate e riconosciute a
 tal fine dal SFF.
 2 I rifiuti e i sottoprodotti dei frutti specificati sono utilizzati o distrutti esclusiva-
@@ -5083,6 +5173,12 @@ dal SFF se lo stabilimento è situato in Svizzera.
 3 I frutti specificati vanno stoccati in modo da evitare ogni potenziale rischio di
 
 diffusione di Phyllosticta citricarpa.
+96
+
+Misure fitosanitarie a carattere temporaneo. O dell’UFAG
+
+916.202.1
+
 XVII
 Esigenze relative ai contenitori, agli imballaggi e all’etichettatura al momento
 dell’importazione
@@ -5100,16 +5196,23 @@ un’etichetta recante le seguenti informazioni:
 2. il peso netto dichiarato della frutta,
 3. la menzione: «frutta destinata esclusivamente alla trasformazione industriale in succo».
 
-95
-
-916.202.1
-
-Produzione agricola
-
 XVIII
 Resoconto e notifiche
 1 Entro il 31 dicembre di ogni anno, il SFF stila un rapporto contenente informazioni
 
 sui quantitativi di frutti specificati importati a norma della presente sezione durante
+la stagione di importazione precedente, sul volume di frutta trasformata, sul volume
+di rifiuti e sottoprodotti distrutti nonché informazioni in merito al loro uso o alla loro
+distruzione. Ne trasmette una copia alla Commissione europea.
+2 Il SFF notifica immediatamente al Paese terzo interessato i casi confermati di
 
-96
+presenza di Phyllosticta citricarpa e parallelamente ne informa la Commissione
+europea.
+
+97
+
+916.202.1
+
+98
+
+Produzione agricola
