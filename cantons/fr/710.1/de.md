@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/28649/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/28654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -2102,15 +2102,53 @@ Objekte, für die keine Bewilligung erforderlich ist.
 4 Soweit es sich um Projekte von grosser Tragweite handelt, kann die
 Gemeinde von der Bauherrschaft finanzielle Nachweise oder Sicherheiten
 verlangen.
-Art. 136
+Art. 135a Gesuche
+1
 
-Sonderbewilligung
+Das Gesuch um eine Bau-, Abbruch- oder Standortbewilligung
+beziehungsweise das Vorprüfungsgesuch wird zusammen mit den Plänen
+und Anhängen mit der durch den Staat zur Verfügung gestellten
+Informatikanwendung für das Baubewilligungsverfahren bei der
+zuständigen Behörde eingereicht.
+2 Die Verwaltungsbehörden sind verpflichtet, diese Gesuche mit der
+Informatikanwendung für das Baubewilligungsverfahren zu behandeln. Auf
+begründetes Gesuch können weitere Behörden und Organe ermächtigt
+werden, die Anwendung zu benutzen.
+3
+Der Staatsrat legt die Bedingungen fest, unter denen eine
+Verwaltungsbehörde ausnahmsweise und gegen Gebühr das Gesuch
+anstelle der Gesuchstellerin oder des Gesuchstellers elektronisch erfasst.
 
+39
+
+Raumplanungs- und Baugesetz
+
+710.1
+
+4
+
+Der Staatsrat kann die Einreichung von Unterlagen in Papierform in
+genügender Anzahl fordern.
+5 Die Bürgerinnen und Bürger haben die Möglichkeit, über eine
+Fernverbindung auf die elektronischen Unterlagen für die öffentliche
+Auflage zuzugreifen.
+Art. 135b Informatikanwendung für das Baubewilligungsverfahren
+1 Der Staat entwickelt und betreibt eine Anwendung für das
+Baubewilligungsverfahren; dabei berücksichtigt er die Bedürfnisse der
+Personen und Behörden, die im Verfahren mitwirken. Er trägt die
+entsprechenden Kosten.
+2 Die Gemeinden tragen ihre Ausrüstungs- und Verbindungskosten sowie
+allfällige Kosten für Arbeiten, die sie an Dritte delegieren.
+Art. 136 Sonderbewilligung
 Für Bauten und Anlagen ausserhalb der Bauzone ist eine
 Sonderbewilligung der Direktion erforderlich, die im Rahmen der
 Baubewilligung erteilt wird.
-Art. 137 Vorprüfungsgesuch
+Art. 137
+
+Vorprüfungsgesuch
+
 1 Jedes Bauprojekt kann Gegenstand eines Vorprüfungsgesuchs sein mit
+
 dem Zweck, die gesuchstellende Person über die Zulässigkeit des Projekts
 zu informieren.
 2 Das Baubewilligungsverfahren bleibt vorbehalten.
@@ -2120,17 +2158,18 @@ Untersuchungen und Sondierungen an geschützten oder ins
 Verzeichnis aufgenommenen Kulturgütern
 1 Bei jedem Bauprojekt, das sich auf ein geschütztes oder ins Verzeichnis
 aufgenommenes Kulturgut bezieht, muss die Bauherrschaft die
-39
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 Untersuchungen und Sondierungen dulden, die nötig sind, um den früheren
 Zustand des Grundstücks oder der Baute, das Vorhandensein
 schützenswerter Elemente oder die Notwendigkeit archäologischer
 Ausgrabungen abzuklären.
 2 Der Staat trägt die Kosten für die Arbeiten, die er veranlasst.
+
+40
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 2. ABSCHNITT
 Baubewilligung
 Art. 139 Zuständige Behörden
@@ -2175,20 +2214,18 @@ Beschwerde
 1 Gegen die Entscheide der Oberamtsperson über Baubewilligungsgesuche
 
 und Einsprachen kann beim Kantonsgericht Beschwerde erhoben werden.
-
-40
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 2 Mit Ausnahme der Fälle nach Absatz 3 kann gegen die Entscheide des
-
 Gemeinderats grundsätzlich bei der Oberamtsperson Beschwerde erhoben
 werden; der Entscheid der Oberamtsperson kann mit Beschwerde ans
 Kantonsgericht angefochten werden; dieses fällt einen Präsidialentscheid.
 3 Die Entscheide des Gemeinderats über geringfügige Bauten und Anlagen
 ausserhalb der Bauzone sind mit Beschwerde ans Kantonsgericht
+41
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 anzufechten, wenn der Entscheid der Direktion über die Sonderbewilligung
 ebenfalls angefochten wird.
 4
@@ -2215,8 +2252,13 @@ kann die zu leistende Sicherheit nachträglich erhöhen, herabsetzen oder
 aufheben.
 2 Werden die Sicherheiten nicht in der vom Gericht festgelegten Frist
 geleistet, so wird die verfügte aufschiebende Wirkung hinfällig.
-Art. 143 Schaden
-1 Die beschwerdeführende Partei muss den durch die aufschiebende
+Art. 143
+
+Schaden
+
+1
+
+Die beschwerdeführende Partei muss den durch die aufschiebende
 Wirkung entstandenen Schaden ersetzen, wenn sie arglistig oder
 grobfahrlässig gehandelt hat.
 2 Die Schadenersatzklage ist beim Zivilgericht zu erheben.
@@ -2227,28 +2269,27 @@ Vorzeitiger Baubeginn
 Ausnahmsweise kann die zuständige Baubewilligungsbehörde den
 vorzeitigen Baubeginn unter den im Ausführungsreglement festgelegten
 Voraussetzungen bewilligen.
-
-41
+Art. 145 Gültigkeit der Bewilligung
+1 Die Arbeiten müssen innert 2 Jahren nach der Erteilung der Bewilligung
+begonnen werden; läuft diese Frist unbenützt ab, so wird die Bewilligung
+hinfällig.
+2 Die Oberamtsperson kann die Baubewilligung auf schriftliches Begehren
+der gesuchstellenden Person und nach Begutachtung durch die Gemeinde
+42
 
 710.1
 
 Raumplanungs- und Baugesetz
 
-Art. 145
-
-Gültigkeit der Bewilligung
-
-1 Die Arbeiten müssen innert 2 Jahren nach der Erteilung der Bewilligung
-
-begonnen werden; läuft diese Frist unbenützt ab, so wird die Bewilligung
-hinfällig.
-2 Die Oberamtsperson kann die Baubewilligung auf schriftliches Begehren
-der gesuchstellenden Person und nach Begutachtung durch die Gemeinde
 zweimal verlängern, wenn wichtige Gründe vorliegen und die Bedingungen
 der Baubewilligung nicht geändert haben. Bei Bedarf kann sie die
 Stellungnahme des Amts einholen.
-Art. 146 Widerruf
+Art. 146
+
+Widerruf
+
 1 Eine Baubewilligung kann von der Behörde, die sie erteilt hat, widerrufen
+
 werden, sofern ein überwiegendes öffentliches Interesse es rechtfertigt.
 2 Das Recht auf Entschädigung bleibt vorbehalten.
 Art. 147
@@ -2259,7 +2300,6 @@ Abweichungen
 werden
 von
 Baubewilligungsbehörde zugelassen.
-Art. 148
 
 der
 
@@ -2267,10 +2307,8 @@ jeweils
 
 zuständigen
 
-b) Grundsätze
-
+Art. 148 b) Grundsätze
 1
-
 Abweichungen von den Bestimmungen des Gesetzes, des
 Ausführungsreglements oder den Plänen und ihren Vorschriften können
 zugelassen werden, soweit sie durch besondere Umstände gerechtfertigt
@@ -2282,28 +2320,23 @@ benachrichtigt.
 3 Die Abweichung kann vorübergehend oder endgültig bewilligt werden.
 4 Die in der Spezialgesetzgebung enthaltenen Bestimmungen über
 Abweichungen bleiben vorbehalten.
-Art. 149
-
-c) Entschädigung Dritter
-
+Art. 149 c) Entschädigung Dritter
 1 Wer von einer benachbarten Person, die mit einer Ausnahmebewilligung
-
 eine Baute oder Anlage erstellen will, einen erheblichen Nachteil erleidet,
 kann von dieser Person eine Entschädigung verlangen.
 2 Kann keine Einigung erzielt werden, so wird die Entschädigung vom
 Enteignungsgericht festgelegt.
-
-42
-
-Raumplanungs- und Baugesetz
-
-710.1
-
 3. ABSCHNITT
 Abbruchbewilligung
 Art. 150 Grundsätze
 1 Der Abbruch unterliegt dem ordentlichen Verfahren. Ausgenommen von
 der Bewilligungspflicht ist der Abbruch von Bauten geringfügiger
+43
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 Bedeutung, es sei denn, es handle sich um geschützte oder ins Verzeichnis
 aufgenommene Kulturgüter.
 2 Der Abbruch einer Baute oder Anlage ausserhalb der Bauzone bedarf
@@ -2342,7 +2375,8 @@ Baubewilligungsgesuch eingereicht wird, wird hinfällig.
 3 Gegen Elemente des Baubewilligungsgesuchs, über die bereits bei der
 Erteilung der Standortbewilligung entschieden wurde, kann keine
 Einsprache erhoben werden.
-43
+
+44
 
 Raumplanungs- und Baugesetz
 
@@ -2389,7 +2423,7 @@ Bedingungen der Bewilligung nicht eingehalten werden oder ein
 überwiegendes öffentliches Interesse es rechtfertigt. Artikel 146 Abs. 2 ist
 anwendbar.
 
-44
+45
 
 Raumplanungs- und Baugesetz
 
@@ -2451,7 +2485,7 @@ Die Gemeinde kann für Unterhalts- und Instandstellungskosten an
 Gemeindestrassen, die durch den Materialabbau verursacht worden sind,
 einen Beitrag verlangen.
 
-45
+46
 
 Raumplanungs- und Baugesetz
 
@@ -2508,7 +2542,7 @@ Art. 166
 1 Die Bauherrschaft muss unter Mitwirkung einer befähigten Person nach
 
 Artikel 8 einen Übereinstimmungsnachweis erstellen, der bestätigt, dass
-46
+47
 
 Raumplanungs- und Baugesetz
 
@@ -2563,7 +2597,7 @@ Erschliessung verwirklicht ist.
 3 Die Gemeinde oder die Oberamtsperson kann die Bezugsbewilligung
 entziehen, wenn die Räume den Sicherheits- und Hygienevorschriften nicht
 entsprechen.
-47
+48
 
 Raumplanungs- und Baugesetz
 
@@ -2615,7 +2649,7 @@ Eigentümerschaft ihre Verpflichtung innert angemessener Frist nicht selber
 erfüllen will oder kann, so kann die Ersatzvornahme ohne vorgängige
 Androhung durchgeführt werden.
 
-48
+49
 
 Raumplanungs- und Baugesetz
 
@@ -2659,7 +2693,7 @@ macht.
 2 Es kann eine Busse bis 500 000 Franken ausgesprochen werden in
 schweren Fällen, namentlich wenn:
 
-49
+50
 
 Raumplanungs- und Baugesetz
 
@@ -2705,7 +2739,7 @@ Sinne von Artikel 53 des Raumplanungs- und Baugesetzes vom 9. Mai
 Siedlungsgebiete aufgehoben und die darin enthaltenen Flächen werden als
 Landwirtschaftszonen betrachtet.
 
-50
+51
 
 Raumplanungs- und Baugesetz
 
@@ -2745,6 +2779,10 @@ Instandsetzung von Strassen und Nebenanlagen, soweit sie sich auf die
 Ausnützungsziffer beziehen, anpassen. Bis zum Inkrafttreten der
 Änderungen bleiben diese Vorschriften über die Ausnützungsziffer
 anwendbar.
+Art. 178a Einführung der Informatikanwendung für das
+Baubewilligungsverfahren
+Die Direktion kann die Anwendung für das Baubewilligungsverfahren in
+Etappen einführen.
 14. KAPITEL
 Schlussbestimmungen
 Art. 179
@@ -2753,17 +2791,16 @@ Art. 179
 a) Gesetz über den Schutz der Kulturgüter
 Das Gesetz vom 7. November 1991 über den Schutz der Kulturgüter (SGF
 482.1) wird wie folgt geändert:
-…
-
-Art. 180 b) Strassengesetz
-Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt
-geändert:
-51
+52
 
 Raumplanungs- und Baugesetz
 
 710.1
 
+…
+Art. 180 b) Strassengesetz
+Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt
+geändert:
 ...
 Art. 181 c) Gesetz über die Enteignung
 Das Gesetz vom 23. Februar 1984 über die Enteignung (SGF 76.1) wird
@@ -2803,13 +2840,19 @@ nicht dem Finanzreferendum.
 
 1) Datum des Inkrafttretens: 1. Januar 2010 (StRB 27.1.2009).
 
+53
+
+Raumplanungs- und Baugesetz
+
+710.1
+
 Genehmigung
 Die Artikel 69 Abs. 3, 74 Abs. 4 und 131 Abs. 1 sind vom Eidgenössischen
 Justiz- und Polizeidepartement am 20.4.2009 genehmigt worden.
 Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
 Polizeidepartement am 21.12.2011 genehmigt worden.
 
-52
+54
 
 Raumplanungs- und Baugesetz
 
@@ -2849,4 +2892,4 @@ Geschossflächenziffer von:
 1,07
 1,13
 
-53
+55
