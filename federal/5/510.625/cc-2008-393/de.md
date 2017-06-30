@@ -5,695 +5,442 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/393"
 title: "Verordnung vom 21. Mai 2008 über die geografischen Namen (GeoNV)"
 short: "GeoNV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-393-20080701-de-pdf-a.pdf"
-format: "pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/393/20170701/de/xml/fedlex-data-admin-ch-eli-cc-2008-393-20170701-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über die geografischen Namen
-
 510.625
+
+Verordnung<br>über die geografischen Namen
 
 (GeoNV)
-vom 21. Mai 2008 (Stand am 1. Juli 2008)
+
+vom 21. Mai 2008 (Stand am 1. Juli 2017)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 20 des Registerharmonisierungsgesetzes vom 23. Juni 20061,
-die Artikel 5 Absätze 2 und 3, 7, 22 Absatz 3 und 29 Absatz 3 des
-Geoinformationsgesetzes vom 5. Oktober 20072
-und Artikel 6 Absatz 2 des Transportgesetzes vom 4. Oktober 19853,
+
+gestützt auf Artikel 20 des Registerharmonisierungsgesetzes vom 23. Juni 2006[^1], <br>die Artikel 5 Absätze 2 und 3, 7, 22 Absatz 3 und 29 Absatz 3 des <br>Geoinformationsgesetzes vom 5. Oktober 2007[^2]<br>und Artikel 6 Absatz 2 des Transportgesetzes vom 4. Oktober 1985[^3],
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
 Geografische Namen sollen im amtlichen Verkehr sowie in allen amtlichen Informationsträgern einheitlich verwendet werden.
-Art. 2
 
-Gegenstand
+###### Art. 2 Gegenstand
 
-Diese Verordnung regelt die Zuständigkeit, das Verfahren und die Kostentragung für
-das Erheben, Festlegen, Nachführen und Verwalten geografischer Namen.
-Art. 3
+Diese Verordnung regelt die Zuständigkeit, das Verfahren und die Kostentragung für das Erheben, Festlegen, Nachführen und Verwalten geografischer Namen.
 
-Begriffe
+###### Art. 3 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
 
-geografische Namen: Namen von Gemeinden, Ortschaften, Strassen, Stationen und von topografischen Objekten;
+- a.[^4] *geografische Namen:* Namen von Gemeinden, Ortschaften, Strassen, Gebäuden, Stationen und topografischen Objekten;
+- b. *geografische Namen der amtlichen Vermessung:*Namen der topografischen Objekte, die in den Informationsebenen Nomenklatur (Flurnamen, Ortsnamen und Geländenamen), Bodenbedeckung und Einzelobjekte verwendet werden;
+- c. *geografische Namen der Landesvermessung:*Namen der topografischen Objekte gemäss topografischem Landschaftsmodell der Landesvermessung;
+- d. *Gemeinden*: die kleinsten politischen Einheiten, die nach der kantonalen Gesetzgebung die Aufgaben der politischen Gemeinde wahrnehmen und durch ein Hoheitsgebiet und einen Namen eindeutig bestimmt sind;
+- e. *Ortschaften:* bewohnte geografisch abgrenzbare Siedlungsgebiete mit eigenem Namen und eigener Postleitzahl;
+- f. *Strassen:* Strassen, Wege, Gassen, Plätze und benannte Gebiete, die als Strassenbezeichnungen für Adressen dienen;
+- g. *Stationen:* Bahnhöfe, Stationen, einschliesslich Tal-, Berg- und Zwischenstationen, sowie Haltestellen aller regelmässigen, der Personenbeförderung dienenden Fahrten nach Artikel 1 Absatz 2 der Fahrplanverordnung vom 25. November 1998[^5];
+- h. *topografische Objekte:* Gewässer (z.B. Flüsse, Bäche, Seen, Weiher, Wasserfälle, Quellen), Gletscher, Siedlungen (z.B. Stadt, Dorf, Quartier, Weiler, Einzelhöfe), Gelände (z.B. Berge und Hügel), Landschaften (z.B. Gebiete, Täler, Alpen, Fluren, Wälder), kulturelle Objekte (z.B. Burgen, Schlösser, Klöster, Kirchen, Kapellen), öffentliche Bauten (z.B. Schulhäuser, Spitäler, Berghütten) sowie besondere Objekte von Verkehrsverbindungen (z.B. Brücken, Pässe, Tunnels, Flugplätze).
 
-b.
+###### Art. 4 Grundsätze
 
-geografische Namen der amtlichen Vermessung: Namen der topografischen
-Objekte, die in den Informationsebenen Nomenklatur (Flurnamen, Ortsnamen und Geländenamen), Bodenbedeckung und Einzelobjekte verwendet
-werden;
+<sup>1</sup> Geografische Namen sind einfach schreib- und lesbar und werden allgemein akzeptiert.
 
-c.
+<sup>2</sup> Sie werden, soweit möglich und sinnvoll, in Anlehnung an die Standardsprache (Schriftsprache) der Sprachregion formuliert.
 
-geografische Namen der Landesvermessung: Namen der topografischen
-Objekte gemäss topografischem Landschaftsmodell der Landesvermessung;
+<sup>3</sup> Geografische Namen und ihre Schreibweise dürfen nur aus öffentlichem Interesse geändert werden.
 
-d.
+###### Art. 5 Allgemeine Toponymische Richtlinien
 
-Gemeinden: die kleinsten politischen Einheiten, die nach der kantonalen
-Gesetzgebung die Aufgaben der politischen Gemeinde wahrnehmen und
-durch ein Hoheitsgebiet und einen Namen eindeutig bestimmt sind;
+Das Bundesamt für Landestopografie erlässt auf der Grundlage der Empfehlungen der UN-Sachverständigengruppe für geografische Namen die Allgemeinen Toponymischen Richtlinien und veröffentlicht diese.
 
-AS 2008 2861
-1
-SR 431.02
-2
-SR 510.62
-3
-SR 742.40
+###### Art. 6 Vollzugsregelungen
 
-1
+<sup>1</sup> Das Bundesamt für Landestopografie erlässt Regeln für die geografischen Namen der Landesvermessung und der amtlichen Vermessung. Diese bestehen insbesondere aus den Regelungen für die Sprachregionen.
 
-510.625
+<sup>2</sup>
 
-Organisation und Verwaltung
+Es erlässt Empfehlungen zur Schreibweise:
 
-e.
+- a. der Gemeindenamen;
+- b. der Ortschaftsnamen;
+- c. der Strassennamen und der Gebäudeadressierungen.
 
-Ortschaften: bewohnte geografisch abgrenzbare Siedlungsgebiete mit eigenem Namen und eigener Postleitzahl;
+<sup>3</sup> Das Bundesamt für Verkehr erlässt Richtlinien zur Schreibweise der Stationsnamen.
 
-f.
+# 2. Abschnitt: Geografische Namen der Landesvermessung
 
-Strassen: Strassen, Wege, Gassen, Plätze und benannte Gebiete, die als
-Strassenbezeichnungen für Adressen dienen;
+###### Art. 7
 
-g.
+<sup>1</sup>
 
-Stationen: Bahnhöfe, Stationen, einschliesslich Tal-, Berg- und Zwischenstationen, sowie Haltestellen aller regelmässigen, der Personenbeförderung
-dienenden Fahrten nach Artikel 1 Absatz 2 der Fahrplanverordnung vom
-25. November 19984;
+Das Bundesamt für Landestopografie erfüllt im Bereich der Landesvermessung folgende Aufgaben:
 
-h.
+- a. Erheben, Festlegen, Nachführen und Verwalten der Namen von topografischen Objekten, die ausschliesslich Gegenstand des Landeskartenwerkes sind;
+- b. geeignete Auswahl von geografischen Namen der amtlichen Vermessung für die topografische und die kartografische Landesvermessung;
+- c. Verwaltung der geografischen Namen der Landesvermessung (topografisches Landschaftsmodell).
 
-topografische Objekte: Gewässer (z.B. Flüsse, Bäche, Seen, Weiher, Wasserfälle, Quellen), Gletscher, Siedlungen (z.B. Stadt, Dorf, Quartier, Weiler,
-Einzelhöfe), Gelände (z.B. Berge und Hügel), Landschaften (z.B. Gebiete,
-Täler, Alpen, Fluren, Wälder), kulturelle Objekte (z.B. Burgen, Schlösser,
-Klöster, Kirchen, Kapellen), öffentliche Bauten (z.B. Schulhäuser, Spitäler,
-Berghütten) sowie besondere Objekte von Verkehrsverbindungen (z.B. Brücken, Pässe, Tunnels, Flugplätze).
+<sup>2</sup> Es macht toponymische Forschungsarbeiten und Publikationen sowie weitere Hintergrundinformationen im Bereich der geografischen Namen öffentlich zugänglich.
 
-Art. 4
+# 3. Abschnitt: Geografische Namen der amtlichen Vermessung
 
-Grundsätze
+###### Art. 8 Zuständigkeit
 
-1 Geografische
+<sup>1</sup> Die geografischen Namen werden von der für die amtliche Vermessung zuständigen Stelle erhoben, nachgeführt und verwaltet.
 
-Namen sind einfach schreib- und lesbar und werden allgemein
+<sup>2</sup> Die Kantone bestimmen durch Rechtsakt, wer für die Festlegung der geografischen Namen der amtlichen Vermessung zuständig ist.
 
-akzeptiert.
-2 Sie werden, soweit möglich und sinnvoll, in Anlehnung an die Standardsprache
+###### Art. 9 Kantonale Nomenklaturkommission
 
-(Schriftsprache) der Sprachregion formuliert.
-3 Geografische Namen und ihre Schreibweise dürfen nur aus öffentlichem Interesse
+<sup>1</sup> Der Kanton setzt eine Nomenklaturkommission ein.
 
-geändert werden.
-Art. 5
+<sup>2</sup> Die Nomenklaturkommission ist Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
 
-Allgemeine Toponymische Richtlinien
+<sup>3</sup> Sie überprüft diese Namen beim Erheben und Nachführen auf ihre sprachliche Richtigkeit und Übereinstimmung mit den Vollzugsregelungen nach Artikel 6 und teilt der für das Festlegung der Namen zuständigen Stelle ihren Befund und ihre Empfehlungen mit.
 
-Das Bundesamt für Landestopografie erlässt auf der Grundlage der Empfehlungen
-der UN-Sachverständigengruppe für geografische Namen die Allgemeinen Toponymischen Richtlinien und veröffentlicht diese.
-Art. 6
+<sup>4</sup> Will die zuständige Stelle den Empfehlungen der Nomenklaturkommission nicht folgen, so holt sie dazu eine Stellungnahme der Eidgenössischen Vermessungsdirektion ein.
 
-Vollzugsregelungen
+# 4. Abschnitt: Gemeinden
 
-1 Das Bundesamt für Landestopografie erlässt Regeln für die geografischen Namen
+###### Art. 10 Grundsätze
 
-der Landesvermessung und der amtlichen Vermessung. Diese bestehen insbesondere
-aus den Regelungen für die Sprachregionen.
-2 Es erlässt Empfehlungen zur Schreibweise:
+<sup>1</sup> Der Name einer Gemeinde muss im ganzen Gebiet der Schweiz eindeutig sein und darf zu keiner Verwechslung mit dem Namen einer anderen Gemeinde Anlass geben.
 
-a.
+<sup>2</sup>
 
-der Gemeindenamen;
+In folgenden Fällen muss dem Gemeindenamen ein Zusatz beigefügt werden:
 
-b.
+- a. Der gleiche Name wird für mehrere Gemeinden verwendet.
+- b. Der Name von mehreren Gemeinden wird zwar unterschiedlich geschrieben, aber gleich ausgesprochen.
 
-der Ortschaftsnamen;
-
-c.
-
-der Strassennamen und der Gebäudeadressierungen.
-
-3 Das Bundesamt für Verkehr erlässt Richtlinien zur Schreibweise der Stations-
-
-namen.
-4
-
-2
-
-SR 742.151.4
-
-Geografische Namen
-
-510.625
-
-2. Abschnitt: Geografische Namen der Landesvermessung
-Art. 7
-1 Das Bundesamt für Landestopografie erfüllt im Bereich der Landesvermessung
-
-folgende Aufgaben:
-a.
-
-Erheben, Festlegen, Nachführen und Verwalten der Namen von topografischen Objekten, die ausschliesslich Gegenstand des Landeskartenwerkes
-sind;
-
-b.
-
-geeignete Auswahl von geografischen Namen der amtlichen Vermessung für
-die topografische und die kartografische Landesvermessung;
-
-c.
-
-Verwaltung der geografischen Namen der Landesvermessung (topografisches Landschaftsmodell).
-
-2 Es
-
-macht toponymische Forschungsarbeiten und Publikationen sowie weitere
-Hintergrundinformationen im Bereich der geografischen Namen öffentlich zugänglich.
-
-3. Abschnitt: Geografische Namen der amtlichen Vermessung
-Art. 8
-
-Zuständigkeit
-
-1 Die geografischen Namen werden von der für die amtliche Vermessung zustän-
-
-digen Stelle erhoben, nachgeführt und verwaltet.
-2 Die Kantone bestimmen durch Rechtsakt, wer für die Festlegung der geografischen
-
-Namen der amtlichen Vermessung zuständig ist.
-Art. 9
-
-Kantonale Nomenklaturkommission
-
-1 Der Kanton setzt eine Nomenklaturkommission ein.
-2 Die
-
-Nomenklaturkommission ist Fachstelle des Kantons für die geografischen
-Namen der amtlichen Vermessung.
-
-3 Sie überprüft diese Namen beim Erheben und Nachführen auf ihre sprachliche
-
-Richtigkeit und Übereinstimmung mit den Vollzugsregelungen nach Artikel 6 und
-teilt der für das Festlegung der Namen zuständigen Stelle ihren Befund und ihre
-Empfehlungen mit.
-4 Will die zuständige Stelle den Empfehlungen der Nomenklaturkommission nicht
-
-folgen, so holt sie dazu eine Stellungnahme der Eidgenössischen Vermessungsdirektion ein.
-
-3
-
-510.625
-
-Organisation und Verwaltung
-
-4. Abschnitt: Gemeinden
-Art. 10
-
-Grundsätze
-
-1 Der Name einer Gemeinde muss im ganzen Gebiet der Schweiz eindeutig sein und
-
-darf zu keiner Verwechslung mit dem Namen einer anderen Gemeinde Anlass
-geben.
-2 In folgenden Fällen muss dem Gemeindenamen ein Zusatz beigefügt werden:
-
-a.
-
-Der gleiche Name wird für mehrere Gemeinden verwendet.
-
-b.
-
-Der Name von mehreren Gemeinden wird zwar unterschiedlich geschrieben,
-aber gleich ausgesprochen.
-
-Art. 11
-
-Zuständigkeit
+###### Art. 11 Zuständigkeit
 
 Das Bundesamt für Landestopografie ist zuständig für:
-a.
 
-die Vorprüfung von Gemeindenamen;
+- a. die Vorprüfung von Gemeindenamen;
+- b. die Genehmigung der Festlegung und Änderung von Gemeindenamen.
 
-b.
-
-die Genehmigung der Festlegung und Änderung von Gemeindenamen.
-
-Art. 12
-
-Gegenstand von Vorprüfung und Genehmigung
+###### Art. 12 Gegenstand von Vorprüfung und Genehmigung
 
 Gegenstand der Vorprüfung und Genehmigung sind:
-a.
 
-die Einhaltung der Grundsätze nach Artikel 10;
+- a. die Einhaltung der Grundsätze nach Artikel 10;
+- b. die Einhaltung der Vollzugsregelungen nach Artikel 6;
+- c. die Gebrauchsfähigkeit des Namens.
 
-b.
+###### Art. 13 Vorprüfungsverfahren
 
-die Einhaltung der Vollzugsregelungen nach Artikel 6;
+<sup>1</sup>
 
-c.
+Die nach kantonalem Recht zuständige Behörde unterbreitet dem Bundesamt für Landestopografie folgende vorgesehene Änderungen von Gemeindenamen:
 
-die Gebrauchsfähigkeit des Namens.
+- a. die Namensänderung einer Gemeinde;
+- b. den Gemeindenamen im Falle einer Zusammenlegung von Gemeinden;
+- c. die Gemeindenamen im Falle einer Aufteilung von Gemeinden.
 
-Art. 13
+<sup>2</sup> Das Gesuch kann mehrere Varianten enthalten. Diese werden einzeln geprüft.
 
-Vorprüfungsverfahren
+<sup>3</sup> Dem Vorprüfungsgesuch werden die Vorakten beigelegt. Sie enthalten alle für die Beurteilung nach Artikel 12 notwendigen Angaben und Unterlagen.
 
-1 Die nach kantonalem Recht zuständige Behörde unterbreitet dem Bundesamt für
+<sup>4</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^6] über das konzentrierte Entscheidverfahren. Die Frist für die Stellungnahme der Bundesstellen beträgt 30 Tage.
 
-Landestopografie folgende vorgesehene Änderungen von Gemeindenamen:
-a.
+###### Art. 14 Vorprüfungsentscheid
 
-die Namensänderung einer Gemeinde;
+<sup>1</sup>
 
-b.
+Der Vorprüfungsentscheid enthält:
 
-den Gemeindenamen im Falle einer Zusammenlegung von Gemeinden;
+- a. die Feststellung, ob die vorgeschlagenen Namen genehmigungsfähig sind;
+- b. eine Begründung der Ablehnung, falls ein Name nicht genehmigungsfähig ist.
 
-c.
+<sup>2</sup> Der Entscheid wird spätestens zwei Monate nach der Einreichung des Gesuchs eröffnet.
 
-die Gemeindenamen im Falle einer Aufteilung von Gemeinden.
+###### Art. 15 Genehmigungsverfahren
 
-2 Das Gesuch kann mehrere Varianten enthalten. Diese werden einzeln geprüft.
-3 Dem Vorprüfungsgesuch werden die Vorakten beigelegt. Sie enthalten alle für die
+<sup>1</sup>
 
-Beurteilung nach Artikel 12 notwendigen Angaben und Unterlagen.
-4 Das Verfahren richtet sich nach den Artikeln 62a–62c des Regierungs- und Ver-
+Die nach kantonalem Recht zuständige Stelle reicht dem Bundesamt für Landestopografie das Gesuch um Genehmigung ein:
 
-waltungsorganisationsgesetzes vom 21. März 19975 über das konzentrierte Entscheidverfahren. Die Frist für die Stellungnahme der Bundesstellen beträgt 30 Tage.
+- a. nach Vorprüfung des Namens: spätestens 30 Tage vor dem Zeitpunkt, ab dem die Änderung gelten soll;
+- b. ohne Vorprüfung des Namens: spätestens zwei Monate vor dem Zeitpunkt, ab dem die Änderung gelten soll.
 
-5
+<sup>2</sup> Dem Gesuch werden die Vorakten beigelegt. Sie enthalten alle für die Beurteilung nach Artikel 12 notwendigen Angaben und Unterlagen.
 
-4
+<sup>3</sup> Die einreichende Stelle hat im Verfahren Parteistellung.
 
-SR 172.010
+<sup>4</sup> Entspricht der Gemeindename dem Vorprüfungsentscheid, so erteilt das Bundesamt für Landestopografie ohne weiteres die Genehmigung. Andernfalls wird ein vollständiges Genehmigungsverfahren durchgeführt.
 
-Geografische Namen
+<sup>5</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^7] über das konzentrierte Entscheidverfahren.
 
-Art. 14
+###### Art. 16 Genehmigungsentscheid
 
-510.625
+<sup>1</sup> Der Genehmigungsentscheid wird den Parteien eröffnet und im Bundesblatt veröffentlicht.
 
-Vorprüfungsentscheid
+<sup>2</sup> Er wird nach Eintritt der Rechtskraft den Stellen mitgeteilt, die ein amtliches Verzeichnis führen.
 
-1 Der Vorprüfungsentscheid enthält:
+###### Art. 17 Beschwerde
 
-a.
+<sup>1</sup> Gegen den Genehmigungsentscheid ist die Beschwerde an den Bundesrat zulässig. Dieser entscheidet endgültig.
 
-die Feststellung, ob die vorgeschlagenen Namen genehmigungsfähig sind;
+<sup>2</sup> Die am Genehmigungsverfahren beteiligten Bundesämter werden im Beschwerdeverfahren angehört.
 
-b.
-
-eine Begründung der Ablehnung, falls ein Name nicht genehmigungsfähig
-ist.
-
-2 Der Entscheid wird spätestens zwei Monate nach der Einreichung des Gesuchs
-
-eröffnet.
-Art. 15
-
-Genehmigungsverfahren
-
-1 Die nach kantonalem Recht zuständige Stelle reicht dem Bundesamt für Landes-
-
-topografie das Gesuch um Genehmigung ein:
-a.
-
-nach Vorprüfung des Namens: spätestens 30 Tage vor dem Zeitpunkt, ab
-dem die Änderung gelten soll;
-
-b.
-
-ohne Vorprüfung des Namens: spätestens zwei Monate vor dem Zeitpunkt,
-ab dem die Änderung gelten soll.
-
-2 Dem Gesuch werden die Vorakten beigelegt. Sie enthalten alle für die Beurteilung
-
-nach Artikel 12 notwendigen Angaben und Unterlagen.
-3 Die einreichende Stelle hat im Verfahren Parteistellung.
-4 Entspricht der Gemeindename dem Vorprüfungsentscheid, so erteilt das Bundes-
-
-amt für Landestopografie ohne Weiteres die Genehmigung. Andernfalls wird ein
-vollständiges Genehmigungsverfahren durchgeführt.
-5 Das Verfahren richtet sich nach den Artikeln 62a–62c des Regierungs- und Ver-
-
-waltungsorganisationsgesetzes vom 21. März 19976 über das konzentrierte Entscheidverfahren.
-Art. 16
-
-Genehmigungsentscheid
-
-1 Der Genehmigungsentscheid wird den Parteien eröffnet und im Bundesblatt veröf-
-
-fentlicht.
-2 Er wird nach Eintritt der Rechtskraft den Stellen mitgeteilt, die ein amtliches
-
-Verzeichnis führen.
-Art. 17
-
-Beschwerde
-
-1 Gegen den Genehmigungsentscheid ist die Beschwerde an den Bundesrat zulässig.
-
-Dieser entscheidet endgültig.
-2 Die am Genehmigungsverfahren beteiligten Bundesämter werden im Beschwerde-
-
-verfahren angehört.
-
-6
-
-SR 172.010
-
-5
-
-510.625
-Art. 18
-
-Organisation und Verwaltung
-
-Meldepflicht
+###### Art. 18 Meldepflicht
 
 Die zuständige kantonale Stelle teilt dem Bundesamt für Landestopografie spätestens 30 Tage vor dem Zeitpunkt, ab dem die Änderungen gelten, folgende Veränderungen mit:
-a.
 
-Gebietsveränderungen zwischen Gemeinden;
+- a. Gebietsveränderungen zwischen Gemeinden;
+- b. den Wegfall eines Gemeindenamens im Fall einer Zusammenlegung oder Aufteilung von Gemeinden;
+- c. die Änderungen des Namens von Bezirken oder vergleichbaren administrativen Einheiten des Kantons;
+- d. die Änderungen der Zugehörigkeit von Gemeinden zu einem Bezirk oder zu einer vergleichbaren administrativen Einheit des Kantons.
 
-b.
+###### Art. 19 Amtliches Gemeindeverzeichnis
 
-den Wegfall eines Gemeindenamens im Fall einer Zusammenlegung oder
-Aufteilung von Gemeinden;
+<sup>1</sup>
 
-c.
+Das Bundesamt für Statistik:
 
-die Änderungen des Namens von Bezirken oder vergleichbaren administrativen Einheiten des Kantons;
+- a. vergibt für jede Gemeinde eine verbindliche Nummer;
+- b. erstellt, verwaltet und veröffentlicht das amtliche Gemeindeverzeichnis der Schweiz.
 
-d.
+<sup>2</sup> Das amtliche Gemeindeverzeichnis ist nach Kantonen sowie nach Bezirken oder einer vergleichbaren administrativen Einheit des Kantons gegliedert.
 
-die Änderungen der Zugehörigkeit von Gemeinden zu einem Bezirk oder zu
-einer vergleichbaren administrativen Einheit des Kantons.
+<sup>3</sup> Die Gemeindenamen und Gemeindenummern des amtlichen Gemeindeverzeichnisses sind behördenverbindlich.
 
-Art. 19
+# 5. Abschnitt: Ortschaften
 
-Amtliches Gemeindeverzeichnis
+###### Art. 20 Grundsätze
 
-1 Das Bundesamt für Statistik:
+<sup>1</sup> Geografisch abgrenzbare, zusammenhängende Siedlungsgebiete von landesweiter Bedeutung, die auch untergeordnete Siedlungen einschliessen können, sind mit einem eindeutigen Ortschaftsnamen und einer eindeutigen Postleitzahl zu bezeichnen.
 
-a.
+<sup>2</sup> Jede Ortschaft erhält eine eindeutige Postleitzahl, in begründeten Fällen mehrere eindeutige Postleitzahlen.
 
-vergibt für jede Gemeinde eine verbindliche Nummer;
+<sup>3</sup> Die Schreibweise der Ortschaftsnamen und die geografische Abgrenzung der Ortschaften (Perimeter) der amtlichen Vermessung sind behördenverbindlich.
 
-b.
+###### Art. 21 Zuständigkeiten
 
-erstellt, verwaltet und veröffentlicht das amtliche Gemeindeverzeichnis der
-Schweiz.
+<sup>1</sup> Die nach kantonalem Recht zuständige Stelle bestimmt nach Anhörung der betroffenen Gemeinden und der Schweizerischen Post (Post) die Ortschaft und legt die Abgrenzung, den Namen und die Schreibweise fest.
 
-2 Das amtliche Gemeindeverzeichnis ist nach Kantonen sowie nach Bezirken oder
+<sup>2</sup> Die für die amtliche Vermessung zuständige Stelle koordiniert Änderungen des Perimeters mit den betroffenen Gemeinden und der Post. Die nach kantonalem Recht zuständige Stelle legt die Änderungen räumlich fest und meldet sie dem Bundesamt für Landestopografie.
 
-einer vergleichbaren administrativen Einheit des Kantons gegliedert.
-3 Die Gemeindenamen und Gemeindenummern des amtlichen Gemeindeverzeich-
+<sup>3</sup> Die Post legt die Postleitzahl nach Anhörung von Kanton und Gemeinde fest und teilt sie dem Bundesamt für Landestopografie mit.
 
-nisses sind behördenverbindlich.
+###### Art. 22 Verfahren
 
-5. Abschnitt: Ortschaften
-Art. 20
+Für die Festlegung und Änderung eines Ortschaftsnamens gelten die Vorschriften über die Vorprüfung und Genehmigung bei Gemeindenamen sinngemäss.
 
-Grundsätze
+###### Art. 23 Kosten
 
-1 Geografisch abgrenzbare, zusammenhängende Siedlungsgebiete von landesweiter
+<sup>1</sup> Wer ein Gesuch um Festlegung oder Änderung eines Ortschaftsnamens stellt, trägt die Kosten.
 
-Bedeutung, die auch untergeordnete Siedlungen einschliessen können, sind mit
-einem eindeutigen Ortschaftsnamen und einer eindeutigen Postleitzahl zu bezeichnen.
-2 Jede Ortschaft erhält eine eindeutige Postleitzahl, in begründeten Fällen mehrere
+<sup>2</sup> Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung eine Folge der Siedlungsentwicklung oder betrieblicher Bedürfnisse im Rahmen des Universaldienstes nach den Artikeln 2–4 des Postgesetzes vom 30. April 1997[^8] ist.
 
-eindeutige Postleitzahlen.
-3 Die
+<sup>3</sup> Das Bundesamt für Landestopografie erstellt zusammen mit den betroffenen Stellen des Bundes und der Post im Rahmen der Vorprüfung einen konsolidierten Voranschlag und eröffnet diesen mit dem Vorprüfungsentscheid.
 
-Schreibweise der Ortschaftsnamen und die geografische Abgrenzung der
-Ortschaften (Perimeter) der amtlichen Vermessung sind behördenverbindlich.
-Art. 21
+<sup>4</sup> Es legt die Kosten im Genehmigungsentscheid fest.
 
-Zuständigkeiten
-
-1 Die nach kantonalem Recht zuständige Stelle bestimmt nach Anhörung der betrof-
-
-fenen Gemeinden und der Schweizerischen Post (Post) die Ortschaft und legt die
-Abgrenzung, den Namen und die Schreibweise fest.
-
-6
-
-Geografische Namen
-
-510.625
-
-2 Die für die amtliche Vermessung zuständige Stelle koordiniert Änderungen des
-
-Perimeters mit den betroffenen Gemeinden und der Post. Die nach kantonalem
-Recht zuständige Stelle legt die Änderungen räumlich fest und meldet sie dem
-Bundesamt für Landestopografie.
-3 Die Post legt die Postleitzahl nach Anhörung von Kanton und Gemeinde fest und
-
-teilt sie dem Bundesamt für Landestopografie mit.
-Art. 22
-
-Verfahren
-
-Für die Festlegung und Änderung eines Ortschaftsnamens gelten die Vorschriften
-über die Vorprüfung und Genehmigung bei Gemeindenamen sinngemäss.
-Art. 23
-
-Kosten
-
-1 Wer ein Gesuch um Festlegung oder Änderung eines Ortschaftsnamens stellt, trägt
-
-die Kosten.
-2 Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung eine Folge
-
-der Siedlungsentwicklung oder betrieblicher Bedürfnisse im Rahmen des Universaldienstes nach den Artikeln 2–4 des Postgesetzes vom 30. April 19977 ist.
-3 Das Bundesamt für Landestopografie erstellt zusammen mit den betroffenen Stel-
-
-len des Bundes und der Post im Rahmen der Vorprüfung einen konsolidierten Voranschlag und eröffnet diesen mit dem Vorprüfungsentscheid.
-4 Es legt die Kosten im Genehmigungsentscheid fest.
-
-Art. 24
-
-Amtliches Verzeichnis
+###### Art. 24 Amtliches Verzeichnis
 
 Das Bundesamt für Landestopografie erstellt, verwaltet und veröffentlicht das amtliche Ortschaftenverzeichnis mit Postleitzahl und Perimeter.
 
-6. Abschnitt: Strassen
-Art. 25
+# 6. Abschnitt: Strassen
 
-Grundsätze
+###### Art. 25[^9] Grundsätze
 
-1 Alle Strassen in Ortschaften und anderen bewohnten Siedlungen werden benannt.
-2 Die Schreibweise der Strassennamen, die Elemente der geografischen Namen der
+<sup>1</sup> Alle Strassen in Ortschaften und anderen bewohnten Siedlungen werden benannt.
 
-amtlichen Vermessung übernehmen, wird auf regionaler Ebene harmonisiert.
-3 Die Schreibweise der Strassennamen der amtlichen Vermessung ist behördenver-
+<sup>2</sup> Benannte Gebiete dürfen verwendet werden, wenn keine Strassen, Wege oder Plätze bestehen, die benannt werden können.
 
-bindlich.
+<sup>3</sup> Die Schreibweise der Strassennamen, die Elemente der geografischen Namen der amtlichen Vermessung übernehmen, wird auf regionaler Ebene harmonisiert.
 
-7
+###### Art. 26 Zuständigkeit
 
-SR 783.0
+<sup>1</sup> Die Kantone gewährleisten die umfassende Benennung von Strassen.
 
-7
+<sup>2</sup> Sie regeln die Zuständigkeit und das Verfahren für die Festlegung und Harmonisierung der Strassennamen.
 
-510.625
-Art. 26
+<sup>3</sup> Die festgelegten Strassennamen werden der kantonalen Vermessungsaufsicht, dem Bundesamt für Statistik sowie den Anbieterinnen von Universaldiensten nach den Artikeln 2–4 des Postgesetzes vom 30. April 1997[^10] mitgeteilt.
 
-Organisation und Verwaltung
+###### Art. 26a[^11] Amtliches Verzeichnis
 
-Zuständigkeit
+<sup>1</sup> Das Bundesamt für Landestopografie führt das amtliche Verzeichnis der Strassen.
 
-1 Die Kantone gewährleisten die umfassende Benennung von Strassen.
-2 Sie regeln die Zuständigkeit und das Verfahren für die Festlegung und Harmonisie-
+<sup>2</sup>
 
-rung der Strassennamen.
-3 Die festgelegten Strassennamen werden der kantonalen Vermessungsaufsicht, dem
+Dieses enthält für alle Strassen im Sinne von Artikel 3 Buchstabe f die folgenden Daten:
 
-Bundesamt für Statistik sowie den Anbieterinnen von Universaldiensten nach den
-Artikeln 2–4 des Postgesetzes vom 30. April 19978 mitgeteilt.
+- a. einen eindeutigen Identifikator (ESID);
+- b. einen pro Ortschaft eindeutigen Strassennamen, in mehrsprachigen Gebieten allenfalls in mehreren Sprachen;
+- c. den zugehörigen Ortschaftsnamen und die Postleitzahl aus dem amtlichen Ortschaftsverzeichnis (Art. 24);
+- d. den zugehörigen Gemeindenamen und die Gemeindenummer aus dem amtlichen Gemeindeverzeichnis (Art. 19);
+- e. die geografische Lage der Strasse;
+- f. den Realisierungsstand der Strasse;
+- g. den Status des Objekts «Strasse».
 
-7. Abschnitt: Stationen
-Art. 27
-Grundsätze
-1 Stationsnamen müssen für das ganze Gebiet der Schweiz eindeutig sein.
-2 Die Station erhält den Namen der Ortschaft, die sie bedient.
-3 Bedient eine Station mehrere Ortschaften oder keine Ortschaft, so erhält sie den
+<sup>3</sup> Das Bundesamt für Statistik teilt dem Bundesamt für Landestopografie die Daten der Strassen nach Absatz 2 und periodisch alle Änderungen mit.
 
-Namen, der für die Verkehrsbedürfnisse am geeignetsten ist. In der Regel trägt sie
-nur einen Namen.
-4 Bedienen mehrere Stationen dieselbe Ortschaft, so werden sie durch Beifügungen
-zum Ortschaftsnamen unterschieden. Die Beifügung darf nicht aus dem Namen
-eines Unternehmens bestehen, es sei denn, dieser sei identisch mit einem geografischen Namen.
-5 Die
+<sup>4</sup> Das amtliche Verzeichnis der Strassen ist behördenverbindlich, ausgenommen sind die Daten nach Absatz 2 Buchstabe e.
 
-Schreibweise soll nach Möglichkeit mit jener der anderen geografischen
-Namen übereinstimmen.
-Art. 28
+# 6a. Abschnitt:[^12] Gebäudeadressen
 
-Zuständigkeit
+###### Art. 26b Grundsätze
 
-1 Das Bundesamt für Verkehr legt auf Gesuch die Stationsnamen fest.
-2 Ein Gesuch können stellen:
+<sup>1</sup>
 
-a.
+Die Gebäudeadresse wird durch die folgenden Daten bestimmt:
 
-konzessionierte Transportunternehmen;
+- a. einen eindeutigen Identifikator (EGAID);
+- b. der Gebäudeidentifikator (EGID) und die Eingangsidentifikatoren (EDID) aus dem eidgenössischen Gebäude- und Wohnungsregister (GWR);
+- c. die Hausnummer (Polizeinummer) gemäss kantonalem Recht;
+- d. den Gebäudenamen, sofern das Gebäude einen besonderen, allgemein bekannten Namen hat;
+- e. den zugehörigen Strassennamen aus dem amtlichen Verzeichnis (Art. 26*a*);
+- f. den zugehörigen Ortschaftsnamen und die Postleitzahl aus dem amtlichen Ortschaftsverzeichnis (Art. 24);
+- g. den zugehörigen Gemeindenamen und die Gemeindenummer aus dem amtlichen Gemeindeverzeichnis (Art. 19);
+- h. die geografische Lage (Referenzpunkt);
+- i. den Status des Objekts «Gebäudeadresse».
 
-b.
+<sup>2</sup>
 
-die Gemeinde, auf deren Gebiet die Station liegt;
+Jedes der folgenden Gebäude im Sinne des GWR erhält eine oder mehrere Gebäudeadressen:
 
-c.
+- a. bestehende Gebäude;
+- b. nach kantonalem Bau- und Planungsrecht bewilligte Gebäude, ab dem Zeitpunkt der Rechtskraft der Bewilligung bis zur allfälligen Löschung der unbenutzten Bewilligung.
 
-der Kanton, auf dessen Gebiet die Station liegt.
+<sup>3</sup> Zusätzlich können Objekte der amtlichen Vermessung Gebäudeadressen erhalten, wenn das Datenmodell dies vorsieht.
 
-Art. 29
+<sup>4</sup> Jede Gebäudeadresse ist innerhalb einer Ortschaft eindeutig.
 
-Gegenstand der Festlegung
+###### Art. 26c Amtliches Verzeichnis
+
+<sup>1</sup> Das Bundesamt für Landestopografie führt das amtliche Verzeichnis der Gebäudeadressen.
+
+<sup>2</sup> Das Bundesamt für Statistik teilt dem Bundesamt für Landestopografie die aus dem GWR und aus dem amtlichen Gemeindeverzeichnis (Art. 19) stammenden Daten nach Artikel 26*b* sowie periodisch alle Änderungen mit.
+
+<sup>3</sup> Die Gebäudeadressen sind behördenverbindlich.
+
+# 7. Abschnitt: Stationen
+
+###### Art. 27 Grundsätze
+
+<sup>1</sup> Stationsnamen müssen für das ganze Gebiet der Schweiz eindeutig sein.
+
+<sup>2</sup> Die Station erhält den Namen der Ortschaft, die sie bedient.
+
+<sup>3</sup> Bedient eine Station mehrere Ortschaften oder keine Ortschaft, so erhält sie den Namen, der für die Verkehrsbedürfnisse am geeignetsten ist. In der Regel trägt sie nur einen Namen.
+
+<sup>4</sup> Bedienen mehrere Stationen dieselbe Ortschaft, so werden sie durch Beifügungen zum Ortschaftsnamen unterschieden. Die Beifügung darf nicht aus dem Namen eines Unternehmens bestehen, es sei denn, dieser sei identisch mit einem geografischen Namen.
+
+<sup>5</sup> Die Schreibweise soll nach Möglichkeit mit jener der anderen geografischen Namen übereinstimmen.
+
+###### Art. 28 Zuständigkeit
+
+<sup>1</sup> Das Bundesamt für Verkehr legt auf Gesuch die Stationsnamen fest.
+
+<sup>2</sup>
+
+Ein Gesuch können stellen:
+
+- a. konzessionierte Transportunternehmen;
+- b. die Gemeinde, auf deren Gebiet die Station liegt;
+- c. der Kanton, auf dessen Gebiet die Station liegt.
+
+###### Art. 29 Gegenstand der Festlegung
 
 Gegenstand der Festlegung sind:
 
-8
+- a. die Einhaltung der Grundsätze nach Artikel 27;
+- b. die Einhaltung der Richtlinien des Bundesamts für Verkehr nach Artikel 6 Absatz 3.
 
-8
+###### Art. 30 Festlegungsverfahren
 
-a.
+<sup>1</sup> Dem Gesuch um Festlegung oder Änderung eines Stationsnamens werden die Vorakten beigelegt. Sie enthalten alle für die Beurteilung nach Artikel 29 notwendigen Angaben und Unterlagen.
 
-die Einhaltung der Grundsätze nach Artikel 27;
+<sup>2</sup> Das Verfahren richtet sich nach den Artikeln 62*a*–62*c* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^13] über das konzentrierte Entscheidverfahren.
 
-b.
-
-die Einhaltung der Richtlinien des Bundesamts für Verkehr nach Artikel 6
-Absatz 3.
-
-SR 783.0
-
-Geografische Namen
-
-Art. 30
-
-510.625
-
-Festlegungsverfahren
-
-1 Dem Gesuch um Festlegung oder Änderung eines Stationsnamens werden die
-
-Vorakten beigelegt. Sie enthalten alle für die Beurteilung nach Artikel 29 notwendigen Angaben und Unterlagen.
-2 Das Verfahren richtet sich nach den Artikeln 62a–62c des Regierungs- und Ver-
-
-waltungsorganisationsgesetzes vom 21. März 19979 über das konzentrierte Entscheidverfahren.
-Art. 31
-
-Festlegungsentscheid
+###### Art. 31 Festlegungsentscheid
 
 Der Festlegungsentscheid wird den betroffenen konzessionierten Transportunternehmen sowie der Gemeinde und dem Kanton eröffnet.
-Art. 32
 
-Beschwerde
+###### Art. 32 Beschwerde
 
-1 Gegen den Festlegungsentscheid ist die Beschwerde an den Bundesrat zulässig.
+<sup>1</sup> Gegen den Festlegungsentscheid ist die Beschwerde an den Bundesrat zulässig. Dieser entscheidet endgültig.
 
-Dieser entscheidet endgültig.
-2 Die am Festlegungsverfahren beteiligten Bundesämter werden im Beschwerdever-
+<sup>2</sup> Die am Festlegungsverfahren beteiligten Bundesämter werden im Beschwerdeverfahren angehört.
 
-fahren angehört.
-Art. 33
+###### Art. 33 Kosten
 
-Kosten
+<sup>1</sup> Wer ein Gesuch um Festlegung oder Änderung eines Stationsnamens stellt, trägt die Kosten.
 
-1 Wer ein Gesuch um Festlegung oder Änderung eines Stationsnamens stellt, trägt
+<sup>2</sup>
 
-die Kosten.
-2 Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung die Folge ist:
+Keine Kosten werden auferlegt, wenn die Festlegung oder Änderung die Folge ist:
 
-a.
+- a. der Siedlungsentwicklung;
+- b. der Änderung des Liniennetzes;
+- c. der betrieblichen Bedürfnisse der Transportunternehmen.
 
-der Siedlungsentwicklung;
+<sup>3</sup> Das Bundesamt für Verkehr erstellt zusammen mit den betroffenen Stellen des Bundes und den Transportunternehmen auf Antrag des Gesuchstellers oder der Gesuchstellerin einen konsolidierten Voranschlag.
 
-b.
+<sup>4</sup> Es legt die Kosten im Entscheid fest.
 
-der Änderung des Liniennetzes;
+###### Art. 34[^14] Verzeichnis
 
-c.
+Das Verzeichnis der Stationsnamen wird in der offiziellen Publikation der Fahrpläne nach den Artikeln 9 und 10 der Fahrplanverordnung vom 4. November 2009[^15] veröffentlicht.
 
-der betrieblichen Bedürfnisse der Transportunternehmen.
+# 8. Abschnitt: Koordination und Mitwirkung
 
-3 Das Bundesamt für Verkehr erstellt zusammen mit den betroffenen Stellen des
-
-Bundes und den Transportunternehmen auf Antrag des Gesuchstellers oder der
-Gesuchstellerin einen konsolidierten Voranschlag.
-4 Es legt die Kosten im Entscheid fest.
-
-Art. 34
-
-Verzeichnis
-
-Das Verzeichnis der Stationsnamen wird in der offiziellen Publikation der Fahrpläne
-nach Artikel 10 Absatz 1 der Fahrplanverordnung vom 25. November 199810 veröffentlicht.
-
-9
-10
-
-SR 172.010
-SR 742.151.4
-
-9
-
-510.625
-
-Organisation und Verwaltung
-
-8. Abschnitt: Koordination und Mitwirkung
-Art. 35
-
-Koordination auf internationaler Ebene
+###### Art. 35 Koordination auf internationaler Ebene
 
 Das Bundesamt für Landestopografie ist zuständig für die internationale Koordination im Bereich der geografischen Namen.
-Art. 36
 
-Koordination auf nationaler Ebene
+###### Art. 36 Koordination auf nationaler Ebene
 
-1 Das Bundesamt für Landestopografie koordiniert die Tätigkeiten des Bundes im
+<sup>1</sup> Das Bundesamt für Landestopografie koordiniert die Tätigkeiten des Bundes im Bereich der geografischen Namen.
 
-Bereich der geografischen Namen.
-2 Es kann andere Stellen des Bundes, Unternehmen des Bundes sowie kantonale
+<sup>2</sup> Es kann andere Stellen des Bundes, Unternehmen des Bundes sowie kantonale Fachstellen beiziehen.
 
-Fachstellen beiziehen.
-Art. 37
+###### Art. 37 Mitwirkung der Kantone, Anhörung der Organisationen
 
-Mitwirkung der Kantone, Anhörung der Organisationen
+Bei der Erarbeitung von Vollzugsregelungen stellt das zuständige Bundesamt die Mitwirkung der Kantone und die Anhörung der Partnerorganisationen auf geeignete Weise sicher.
 
-Bei der Erarbeitung von Vollzugsregelungen stellt das zuständige Bundesamt die
-Mitwirkung der Kantone und die Anhörung der Partnerorganisationen auf geeignete
-Weise sicher.
+# 9. Abschnitt: Schlussbestimmungen
 
-9. Abschnitt: Schlussbestimmungen
-Art. 38
+###### Art. 37a[^16] Übergangsbestimmungen zur Änderung vom 9. Juni 2017
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Das amtliche Verzeichnis der Strassen (Art. 26*a*) und das amtliche Verzeichnis der Gebäudeadressen (Art. 26*c*) werden innert vier Jahren nach dem Inkrafttreten der Änderung vom 9. Juni 2017 aufgebaut und in Betrieb genommen.
 
-Die Verordnung vom 30. Dezember 197011 über Orts-, Gemeinde- und Stationsnamen wird aufgehoben.
-Art. 39
+<sup>2</sup> Die Kantone stellen dem Bund die zum Aufbau der Verzeichnisse notwendigen Daten unentgeltlich zur Verfügung.
 
-Inkrafttreten
+<sup>3</sup> Das Bundesamt für Landestopografie stellt den Kantonen die Entwürfe der Verzeichnisse zur Validierung zu. Die Kantone sorgen für eine Validierung innert längstens eines Jahres. Der Bund beteiligt sich an den Validierungskosten. Die Einzelheiten werden in der Leistungsvereinbarung für die amtliche Vermessung festgelegt.
+
+<sup>4</sup> Bis zum Bestehen des validierten Verzeichnisses der Strassen ist für das betreffende Gebiet die Schreibweise der Strassennamen der amtlichen Vermessung behördenverbindlich.
+
+###### Art. 38 Aufhebung bisherigen Rechts
+
+Die Verordnung vom 30. Dezember 1970[^17] über Orts-, Gemeinde- und Stationsnamen wird aufgehoben.
+
+###### Art. 39 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-11
-
-10
-
-[AS 1970 1651, 1991 370 Anhang Ziff. 3, 1997 2779 Ziff. II 28, 1999 704 Ziff. II 14]
+[^1]: SR 431.02
+[^2]: SR 510.62
+[^3]: [AS 1986 1974, 1994 2290 Ziff. V, 1995 3517 Ziff. I 10 4093 Anhang Ziff. 13, 1998 2856. AS 2009 5597 Ziff. III]. Siehe heute: das Personenbeförderungsgesetz vom 20. März 2009 (SR 745.1).
+[^4]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^5]: [AS 1999 698. AS 2009 6055 Art. 15]. Siehe heute: Art. 1 Abs. 1 der Fahrplanverord-nung vom 11. Nov. 2009 (SR 745.13).
+[^6]: SR 172.010
+[^7]: SR 172.010
+[^8]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Heute: im Rahmen der Grundversorgung nach Art. 14 des Postgesetzes vom 17. Dez. 2010 (SR 783.0).
+[^9]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^10]: [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85, 2007 5645. AS 2012 4993 Anhang Ziff. I]. Heute: den registrierten Anbietern von Postdiensten im Sinne von Art. 4 des Postgesetzes vom 17. Dez. 2010 (SR 783.0).
+[^11]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^12]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^13]: SR 172.010
+[^14]: Fassung gemäss Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^15]: SR 745.13
+[^16]: Eingefügt durch Anhang 2 Ziff. II 3 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^17]: [AS 1970 1651, 1991 370 Anhang Ziff. 3, 1997 2779 Ziff. II 28, 1999 704 Ziff. II 14]
