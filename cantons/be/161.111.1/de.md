@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.111.1"
 title: "Reglement der Justizleitung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132731/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/132735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23645"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Reglement
 der Justizleitung (JLR)
-vom 26.05.2010 (Stand 01.01.2011)
+vom 26.05.2010 (Stand 01.07.2017)
 
 Die Justizleitung des Kantons Bern,
 in Ausführung von Artikel 12 und Artikel 17 Absatz 3 des Gesetzes vom 11. Juni
@@ -163,18 +163,16 @@ Vorsitz
 Die Mitglieder der Justizleitung wählen aus ihren Reihen die Vorsitzende oder
 den Vorsitzenden.
 2
+3
 
-Die Amtsdauer beträgt zwei Jahre. Eine sofortige Wiederwahl ist zulässig.
-Eine weitere Wiederwahl ist erst nach einem Unterbruch von mindestens zwei
-Jahren möglich.
+Die Amtsdauer beträgt zwei Jahre. Wiederwahl ist zulässig. *
+
+Die oder der Vorsitzende vertritt die Justizleitung gegen aussen und insbesondere gegenüber dem Grossen Rat im Sinn von Artikel 18 Absatz 1 Buchstabe f GSOG.
 
 161.111.1
 
 4
 
-3
-
-Die oder der Vorsitzende vertritt die Justizleitung gegen aussen und insbesondere gegenüber dem Grossen Rat im Sinn von Artikel 18 Absatz 1 Buchstabe f GSOG.
 4
 
 Sie oder er sorgt dafür, dass die Aufgaben der Justizleitung zeitgerecht,
@@ -186,7 +184,7 @@ Die Mitglieder der Justizleitung wählen aus ihren Reihen die Stellvertreterin
 oder den Stellvertreter der oder des Vorsitzenden.
 2
 
-Die Amtsdauer beträgt ein Jahr. Eine sofortige Wiederwahl ist unzulässig.
+Die Amtsdauer beträgt ein Jahr. Wiederwahl ist zulässig. *
 
 3
 
@@ -228,11 +226,6 @@ vertreten.
 Sind auch die ordentlichen Stellvertreterinnen oder Stellvertreter verhindert,
 bestimmt das verhinderte Mitglied eine ausserordentliche Vertreterin oder
 einen ausserordentlichen Vertreter.
-
-5
-
-161.111.1
-
 Art. 16
 Beschlussfassung
 1
@@ -241,6 +234,11 @@ Die Justizleitung fasst ihre Beschlüsse einstimmig.
 
 Die Beschlussfassung der Justizleitung erfordert die Anwesenheit aller drei
 Mitglieder bzw. derer Stellvertreterinnen oder Stellvertreter.
+
+5
+
+161.111.1
+
 3
 
 Die Justizleitung kann ausnahmsweise einen Beschluss im Zirkulationsverfahren fassen, sofern keines der Mitglieder die ordentliche Behandlung des Geschäfts verlangt.
@@ -290,22 +288,23 @@ koordiniert die Information der Öffentlichkeit über die Tätigkeit der Justiz,
 stellt auf Stabsebene die Verbindung der Justiz gegen aussen sicher,
 sorgt im Rahmen dieses Reglements für sinnvolle Abläufe.
 
-161.111.1
-
-6
-
 Art. 21
 Querschnitts- und Dienstleistungsaufgaben
 1
 Die Stabsstelle für Ressourcen
 a
+
+sichert Planung, Vollzug, Controlling und Berichterstattung bezüglich der
+Aufgaben und Ressourcen der Justiz,
+
+161.111.1
 b
 c
 d
 e
 
-sichert Planung, Vollzug, Controlling und Berichterstattung bezüglich der
-Aufgaben und Ressourcen der Justiz,
+6
+
 betreut das Finanz- und Rechnungswesen der Justiz,
 betreut das zentrale Personalwesen der Justiz,
 koordiniert die Aufgaben und Bedürfnisse im Bereich Infrastruktur,
@@ -347,18 +346,28 @@ Cappis
 Änderungstabelle - nach Beschluss
 Beschluss
 26.05.2010
+12.01.2017
+12.01.2017
 
 Inkrafttreten
 01.01.2011
+01.07.2017
+01.07.2017
 
 Element
 Erlass
+Art. 11 Abs. 2
+Art. 12 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 10-88
+17-005
+17-005
 
 161.111.1
 
@@ -367,15 +376,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 11 Abs. 2
+Art. 12 Abs. 2
 
 Beschluss
 26.05.2010
+12.01.2017
+12.01.2017
 
 Inkrafttreten
 01.01.2011
+01.07.2017
+01.07.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 10-88
+17-005
+17-005
