@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/709"
 title: "Ordinanza del DEFR del 15 novembre 2016 sull'utilizzo di indicazioni di provenienza svizzere per le derrate alimentari (OIPSDA-DEFR)"
 short: "OIPSDA-DEFR"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20170101-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/709/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-709-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DEFR
 sull’utilizzo di indicazioni di provenienza svizzere
 per le derrate alimentari
 (OIPSDA-DEFR)
-del 15 novembre 2016 (Stato 1° gennaio 2017)
+del 15 novembre 2016 (Stato 1° luglio 2017)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 visti gli articoli 8 e 9 capoverso 1 dell’ordinanza del 2 settembre 20151 sull’utilizzo
@@ -53,8 +53,10 @@ RS 232.112.1
 
 Proprietà industriale
 
-Allegato 1
+Allegato 12
 (art. 1)
+
+Prodotti naturali temporaneamente non disponibili
 Prodotto naturale
 
 Specifica
@@ -86,10 +88,8 @@ Per l’utilizzo nella pasta frolla.
 Caramello in
 polvere
 
-Polvere igroscopica di colore marrone chiaro, dal sapore
-dolce e dal tipico odore di zucchero caramellato.
-Sostanza secca 99 %, valore pH: 3,0–4,5. Per l’utilizzo in
-masse di cioccolato al latte chiare.
+Di zucchero, grasso e succedanei del latte. Grasso 22 %,
+proteine 8 %. Per l’utilizzo nel cioccolato.
 
 31.12.2018
 
@@ -140,12 +140,13 @@ di purea
 di lamponi
 
 Concentrato da purea di lamponi con e senza semi.
-31.12.2018
 Valore Brix 27°–30°. Per l’utilizzo nel gelato commestibile
-conformemente al capitolo 5 dell’ordinanza del DFI del
-23 novembre 20052 sulle sorte di zuccheri, le derrate alimentari
-dolci e i prodotti di cacao, in marmellate di panetteria, gel per
-glassare e salse da dessert.
+conformemente al capitolo 4 dell’ordinanza del DFI del 16
+dicembre 20163 sulle derrate alimentari di origine vegetale, i
+funghi e il sale commestibile (ODOV) e in marmellate di
+panetteria, gel per glassare e salse da dessert.
+
+31.12.2018
 
 Concentrato di
 succo di frutta
@@ -156,6 +157,34 @@ Valore Brix 50°–70°.
 Per l’utilizzo in caramelle.
 
 31.12.2018
+
+2
+3
+
+2
+
+Aggiornato dal n. I cpv. 1 dell’O del DEFR del 7 giu. 2017, in vigore dal 1° lug. 2017
+(RU 2017 3403).
+RS 817.022.17
+
+Utilizzo di indicazioni di provenienza svizzere
+per le derrate alimentari. O del DEFR
+
+232.112.11
+
+Prodotto naturale
+
+Specifica
+
+Termine
+dell’esclusione
+
+Concentrato
+di proteine del
+pisello
+
+Tenore di proteine: > 55 %, per l’utilizzo in derrate alimentari 31.12.2018
+vegetariane.
 
 Concentrato
 di succo
@@ -172,37 +201,23 @@ Per l’utilizzo in prodotti di panetteria.
 
 31.12.2018
 
-2
-
-2
-
-RS 817.022.101
-
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
-
-232.112.11
-
-Prodotto naturale
-
-Termine
-dell’esclusione
-
-Specifica
-
 Fecola di patate Fecola di patate, qualità alimentare. Per l’utilizzo in prodotti
 di panetteria fine e per la produzione di prodotti da spalmare
 sul pane.
 
 31.12.2018
 
-Fibre
-di frumento
+Fibre di
+frumento
 
-Contenuto di fibre: ca. 97 % nella sostanza secca, senza
-glutine. Per l’utilizzo in farciture di prodotti di panetteria.
+Contenuto di fibre: ca. 97 % nella sostanza secca, senza glutine, 31.12.2018
+per l'utilizzo in farciture di prodotti di panetteria, nonché in
+derrate alimentari vegetariane e vegane.
 
-31.12.2018
+Fibre di pisello
+
+Contenuto di fibre: > 89 %, per l’utilizzo in derrate alimentari 31.12.2018
+vegetariane.
 
 Fiocchi
 di biscotti
@@ -222,21 +237,13 @@ Per l’utilizzo in miscele di cereali.
 
 31.12.2018
 
-Fiocchi di soia
-e frumento
-
-Fiocchi di soia e frumento a base di farina di frumento, farina 30.06.2017
-di soia, zucchero di canna, fruttosio, sale, farina di malto
-d’orzo, ottenuti mediante estrusione, essiccazione su cilindri e
-tostatura.
-Tenore di acqua: 4 %.
-Per l’utilizzo in miscele di cereali.
-
 Formaggio in
 polvere
 
 Per l’utilizzo come farcitura per prodotti di panetteria e come
 insaporitore.
+
+31.12.2018
 
 Fruttosio
 
@@ -248,12 +255,12 @@ Gelatina per
 la produzione
 di derrate alimentari contenenti gelatina
 
-31.12.2018
 Gelatina commestibile da materie prime di bovino e suino
-conformemente agli articoli 10 e 11 dell’ordinanza del DFI del
-23 novembre 20053 sulle derrate alimentari di origine animale.
-Per l’utilizzo in orsetti gommosi e altri prodotti gommosi con
-una percentuale di gelatina del 5–10 %.
+31.12.2018
+conformemente agli articoli 11 e 12 dell’ordinanza del DFI del
+16 dicembre 20164 sulle derrate alimentari di origine animale
+(ODOA). Per l’utilizzo in orsetti gommosi e altri prodotti
+gommosi con una percentuale di gelatina del 5–10 %.
 
 Germe
 di frumento
@@ -261,6 +268,25 @@ di frumento
 Germe di frumento per ulteriore trasformazione in derrate
 alimentari, ottenuto mediante estrusione. Tenore di acqua:
 max. 5 %, non sottoposto a trattamento con radiazioni ionizzanti, senza OGM. Per l’utilizzo in miscele di cereali.
+
+4
+
+31.12.2018
+
+RS 817.022.108
+
+3
+
+232.112.11
+
+Proprietà industriale
+
+Prodotto naturale
+
+Specifica
+
+Termine
+dell’esclusione
 
 Germe
 di frumento
@@ -281,27 +307,6 @@ Glassa in polvere composta di zucchero, sciroppo di glucosio, 31.12.2018
 burro, miele, latte intero in polvere, emulsionanti. Per l’utilizzo
 in prodotti di panetteria fine.
 
-3
-
-31.12.2018
-
-31.12.2018
-
-RS 817.022.108
-
-3
-
-232.112.11
-
-Proprietà industriale
-
-Prodotto naturale
-
-Specifica
-
-Termine
-dell’esclusione
-
 Glassa in
 polvere, grasso
 vegetale
@@ -313,15 +318,14 @@ panetteria fine.
 Glutine
 di frumento
 
-Proteine (N x 6,25) min. 82 % nella sostanza secca. Per l’utilizzo nella farina e in derrate alimentari vegetali.
+Proteine (N x 6,25) min. 82 % nella sostanza secca. Per l’utilizzo nella farina e in derrate alimentari vegetariane.
 
 31.12.2018
 
-Isolato di protei- Proteine (N x 6,25) min. 85,0 %. Per l’utilizzo in farciture di
-ne del frumento prodotti di panetteria.
-
+Isolato di protei- Proteine (N x 6,25) min. 85,0 %. Per l'utilizzo in farciture di
 31.12.2018
-
+ne del frumento prodotti di panetteria, nonché in derrate alimentati vegetariane e
+vegane.
 Isomaltulosio
 
 6-O-α-D-glucopyranosyl-D-fruttosio. Per l’utilizzo in bevande istantanee e prodotti di confetteria.
@@ -331,10 +335,14 @@ Isomaltulosio
 Lattosio
 
 Lattosio in forma cristallina, tenore di sostanza secca min.
-99 %. Per l’utilizzo in formaggio fuso, preparati di formaggio
+99 %. Per l'utilizzo in formaggio fuso, preparati di formaggio
 fuso, miglioratori di panetteria a base di latte, prodotti di
 confetteria e farce in prodotti di panetteria.
 
+31.12.2018
+
+Miscela di fibre Di frumento, carote e psyllium. Contenuto di fibre: min. 85 %, 31.12.2018
+per l’utilizzo in derrate alimentari vegetariane.
 Paracaseina
 in polvere
 
@@ -361,12 +369,25 @@ a base di frutta
 da ribes nero,
 con pezzettini
 
+4
+
 Valore Brix: 40°, pezzettini: 45 %
 Per l’utilizzo nel gelato commestibile conformemente al
-capitolo 5 dell’ordinanza del DFI sulle sorte di zuccheri,
-le derrate alimentari dolci e i prodotti di cacao.
+capitolo 4 dell’ODOV.
 
 31.12.2018
+
+Utilizzo di indicazioni di provenienza svizzere
+per le derrate alimentari. O del DEFR
+
+232.112.11
+
+Prodotto naturale
+
+Specifica
+
+Termine
+dell’esclusione
 
 Proteina del
 siero di latte in
@@ -396,38 +417,31 @@ formaggio.
 
 31.12.2018
 
-Purea
-di lamponi
+Proteina della
+fava
+
+Tenore di proteine: > 60 %, per l’utilizzo in derrate alimentari 31.12.2018
+vegetariane.
+
+Proteina della
+patata
+
+Tenore di proteine: min. 92 %, per l’utilizzo in derrate alimen- 31.12.2018
+tari vegetariane.
+
+Purea di
+lamponi
 
 Purea di lamponi con e senza semi. Per l’utilizzo nel gelato
-commestibile conformemente al capitolo 5 dell’ordinanza del
-DFI sulle sorte di zuccheri, le derrate alimentari dolci e i
-prodotti di cacao, in marmellate di panetteria, gel per glassare
-e salse da dessert.
-
-31.12.2018
-
-4
-
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
-
-232.112.11
-
-Prodotto naturale
-
-Specifica
-
-Termine
-dell’esclusione
+commestibile conformemente al capitolo 4 dell’ODOV e in
+marmellate di panetteria, gel per glassare e salse da dessert.
 
 Purea di ribes
 nero
 
 Purea di ribes nero con max. 10 % di saccarosio. Per l’utilizzo 31.12.2018
-nel gelato commestibile conformemente al capitolo 5
-dell’ordinanza del DFI sulle sorte di zuccheri, le derrate
-alimentari dolci e i prodotti di cacao.
+nel gelato commestibile conformemente al capitolo 4
+dell’ODOV.
 
 Sfoglia
 di mandorle
@@ -440,6 +454,8 @@ cioccolato.
 
 31.12.2018
 
+31.12.2018
+
 Uova in polvere Albume in polvere, uovo intero in polvere e tuorlo d’uovo in 31.12.2018
 polvere per l’utilizzo in impasti (per stabilizzare, come copertura, nella farcitura) e nella pasticceria a base di albume.
 Vino industriale Vino industriale bianco e rosso destinato alla produzione di
@@ -449,8 +465,8 @@ zione di aceto
 31.12.2018
 
 Vino industriale Vino industriale di qualità stabile per l’utilizzo in preparati
-per la produzio- di fondue conformemente agli articoli 43 e 44 dell’ordinanza
-ne di preparati del DFI sulle derrate alimentari di origine animale.
+per la produzio- di fondue conformemente agli articoli 56, 58, 59 e 60
+ne di preparati dell’ODOA.
 di fondue
 
 31.12.2018
@@ -460,6 +476,29 @@ per l’utilizzo in prodotti biologici.
 co biologico
 da barbabietole
 da zucchero
+Zucchero caramellato in
+polvere
+
+Polvere igroscopica di colore marrone chiaro, dal sapore
+dolce e dal tipico odore di zucchero caramellato.
+Sostanza secca 99 %, valore pH: 3,0–4,5. Per l’utilizzo in
+masse di cioccolato al latte chiare.
+
+31.12.2018
+
+5
+
+232.112.11
+
+Prodotto naturale
+
+Proprietà industriale
+
+Specifica
+
+Termine
+dell’esclusione
+
 Zucchero casso- Zucchero candito chiaro da barbabietole da zucchero.
 nade chiaro
 Per l’utilizzo in prodotti di panetteria fine.
@@ -472,14 +511,18 @@ Per l’utilizzo in prodotti di panetteria fine.
 
 31.12.2018
 
-5
+6
+
+Utilizzo di indicazioni di provenienza svizzere
+per le derrate alimentari. O del DEFR
 
 232.112.11
 
-Proprietà industriale
-
-Allegato 2
+Allegato 25
 (art. 2)
+
+Prodotti naturali non disponibili in Svizzera per determinati
+scopi d’utilizzo
 Prodotto naturale
 
 Scopo d’utilizzo
@@ -492,89 +535,73 @@ dell’esclusione
 Caseinato
 di potassio
 
-Alimenti speciali, in par- Proteine (N x 6,38) min. 88 %
+Alimenti speciali, in par- Proteine (N x 6,38) min. 88 %;
 31.12.2018
-ticolare alimenti per lat- Lattosio < 0,3 %.
+ticolare alimenti per lat- Lattosio < 0,3 %;
 tanti e di proseguimento
 e alimenti dietetici a fini Tenore di residui conformemente
-del DFI
-medici speciali conforme- all’allegato dell’ordinanza
-mente agli articoli 17, 18, del 26 giugno 19955 sulle sostanze
-estranee e sui componenti presenti
-19 e 20a dell’ordinanza
-del DFI del 23 novembre negli alimenti nonché criteri microbiologici conformemente agli
-20054 sugli alimenti
-allegati 1 e 3 dell’ordinanza del DFI
-speciali o secondo il
-del 23 novembre 20056 sui requisiti
-corrispondente diritto
-igienici.
+medici speciali conforme- agli allegati 2, 3 e 4 dell’ordinanza
+del DFI del 16 dicembre 20167
+mente ai capitoli 2 e 3
+concernente i livelli massimi per i
+dell’ordinanza del DFI
+residui di antiparassitari nei o sui
+del 16 dicembre 20166
+prodotti di origine vegetale e animasulle derrate alimentari
+destinate alle persone con le (OAOVA) e all’articolo 22
+particolari esigenze nutri- dell’ODPPE;
+zionali (ODPPE) o secon- Criteri microbiologici conformedo il corrispondente diritto mente all’allegato 1 dell’ordinanza
 estero.
+del DFI del 16 dicembre 20168 sui
+requisiti igienici per il trattamento
+delle derrate alimentari.
 
 Concentrato
-Alimenti per lattanti e di Proteine (N x 6,38) min. 43 %
+Alimenti per lattanti e di Proteine (N x 6,38) min. 43 %;
 31.12.2018
 di proteine
-proseguimento e alimenti Lattosio < 45,5 %
+proseguimento e alimenti Lattosio < 45,5 %;
 di siero di latte, dietetici a fini medici
-tenore di pro- speciali conformemente Grasso < 4 %.
-teine min. 43 % agli articoli 17, 18, 19 e Tenore di residui conformemente
-20a dell’ordinanza del
-all’allegato dell’ordinanza del DFI
-DFI sugli alimenti speciali sulle sostanze estranee e sui compoo secondo il corrisponden- nenti presenti negli alimenti nonché
+tenore di pro- speciali conformemente ai Grasso < 4 %;
+teine min. 43 % capitoli 2 e 3 dell’ODPPE Tenore di residui conformemente
+o secondo il corrisponden- agli allegati 2, 3 e 4 dell’OAOVA e
 te diritto estero.
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 Concentrato
+Alimenti per lattanti e di Proteine (N x 6,38) min. 48 %;
 31.12.2018
-Alimenti per lattanti e di Proteine (N x 6,38) min. 48 %
-proseguimento conforme- Lattosio 35 %
 di proteine
-di siero di latte, mente agli articoli 17, 18,
-Grasso < 6 %.
-tenore di pro- 19 e 20a dell’ordinanza
-teine min. 48 % del DFI sugli alimenti
+proseguimento conforme- Lattosio 35 %;
+di siero di latte, mente ai capitoli 2 e 3
+tenore di pro- dell’ODPPE o secondo il Grasso < 6 %;
+teine min. 48 % corrispondente diritto
 Tenore di residui conformemente
-speciali o secondo il
-all’allegato dell’ordinanza del DFI
-corrispondente diritto
-sulle sostanze estranee e sui compoestero.
-nenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
-Galattoligosac- Alimenti per lattanti e di
-caridi
-proseguimento e alimenti
-dietetici a fini medici
-speciali conformemente
-agli articoli 17, 18, 19 e
-20a dell’ordinanza del
-DFI sugli alimenti speciali o secondo il corrispondente diritto estero.
+estero.
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 
-4
 5
 6
+7
+8
 
-6
-
+Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 7 giu. 2017, in vigore dal 1° lug.
+2017 (RU 2017 3403).
 RS 817.022.104
 RS 817.021.23
 RS 817.024.1
 
-Galattoligosaccaridi > 57 % sostan- 31.12.2018
-za secca
-Tenore di residui conformemente
-all’allegato dell’ordinanza del DFI
-sulle sostanze estranee e sui componenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
-
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
+7
 
 232.112.11
 
 Prodotto naturale
+
+Proprietà industriale
 
 Scopo d’utilizzo
 
@@ -582,6 +609,24 @@ Requisiti tecnici
 
 Termine
 dell’esclusione
+
+Galattoligosac- Alimenti per lattanti e di
+proseguimento e alimenti
+caridi
+dietetici a fini medici
+speciali conformemente
+ai capitoli 2 e 3
+dell’ODPPE o secondo il
+corrispondente diritto
+estero.
+
+Galattoligosaccaridi > 57 % sostan- 31.12.2018
+za secca;
+Tenore di residui conformemente
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 
 Grano tenero
 con elevato
@@ -594,10 +639,8 @@ farina che avanza dalla
 macinazione (prodotti
 derivati).
 
-Proteine min. 14 %
-Glutine umido min. 32 %
-
-31.12.2018
+Proteine min. 14 %;
+Glutine umido min. 32 %.
 
 Idrolizzato
 proteico del
@@ -607,22 +650,21 @@ ipoallergenico
 Alimenti per lattanti e di
 proseguimento a base di
 idrolizzati proteici
-conformemente agli
-articoli 17 e 18
-dell’ordinanza del DFI
-sugli alimenti speciali o
-secondo il corrispondente
-diritto estero.
+conformemente al
+capitolo 2 sezioni 1 e 2
+dell’ODPPE o secondo il
+corrispondente diritto
+estero.
 
-Proteine min. 82,5 %
+Proteine min. 82,5 %;
 31.12.2018
-Lattosio < 2,0 %
-Grasso < 5,5 %.
+Lattosio < 2,0 %;
+Grasso < 5,5 %;
 Tenore di residui conformemente
-all’allegato dell’ordinanza del DFI
-sulle sostanze estranee e sui componenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 
 Isolato di proteine di siero
 di latte, tenore
@@ -632,12 +674,10 @@ min. 92 %
 Alimenti speciali, in
 Proteine (N x 6,38) min. 92 %
 particolare alimenti per
-nella sostanza secca
+nella sostanza secca;
 lattanti e di proseguiLattosio < 0,2 %.
-mento conformemente
-all’articolo 20a
-dell’ordinanza del DFI
-sugli alimenti speciali o
+mento conformemente al
+capitolo 3 dell’ODPPE o
 secondo il corrispondente
 diritto estero.
 
@@ -648,16 +688,12 @@ di latte, tenore
 di proteine
 min. 94 %
 
-Alimenti speciali conformemente all’articolo
-5 capoverso 2
-e all’articolo 20
-dell’ordinanza del DFI
-sugli alimenti speciali.
-
-Proteine (N x 6,38) min. 94 %
-nella sostanza secca
-Lattosio < 0,1 %
-Grasso < 0,3 %.
+Alimenti speciali confor- Proteine (N x 6,38) min. 94 %
+memente all’articolo 42 nella sostanza secca;
+dell’ordinanza del DFI del Lattosio < 0,1 %;
+16 dicembre 20169 concernente le informazioni Grasso < 0,3 %.
+sulle derrate alimentari e al
+capitolo 3 dell’ODPPE.
 
 31.12.2018
 
@@ -665,29 +701,28 @@ Lattosio
 per alimenti
 speciali
 
-Alimenti per lattanti e di
-proseguimento e alimenti
-dietetici a fini medici
-speciali conformemente
-agli articoli 17, 18, 19 e
-20a dell’ordinanza del
-DFI sugli alimenti speciali o secondo il corrispondente diritto estero.
-
-Min. 99 % m/m lattosio anidro
+Alimenti per lattanti e di Min. 99 % m/m lattosio anidro
 31.12.2018
-nella sostanza secca
+proseguimento e alimenti nella sostanza secca;
+dietetici a fini medici
 Tenore di residui conformemente
-all’allegato dell’ordinanza del DFI
-sulle sostanze estranee e sui componenti presenti negli alimenti
-Criteri microbiologici conformemente agli allegati 1 e 3 e
-all’articolo 58d capoverso 3
-dell’ordinanza sui requisiti igienici.
+speciali conformemente ai agli allegati 2, 3 e 4 dell’OAOVA e
+capitoli 2 e 3 dell’ODPPE all’articolo 22 dell’ODPPE;
+o secondo il corrispondenCriteri microbiologici conformete diritto estero.
+mente all’allegato 1 e all’articolo 69
+capoverso 3 dell’ordinanza del DFI
+sui requisiti igienici.
 
-7
+9
 
-232.112.11
+8
 
-Proprietà industriale
+RS 817.022.16
+
+31.12.2018
+
+Utilizzo di indicazioni di provenienza svizzere
+per le derrate alimentari. O del DEFR
 
 Prodotto naturale
 
@@ -695,8 +730,8 @@ Scopo d’utilizzo
 
 Miele
 
-Trasformazione industria- Miele conformemente all’artile nelle derrate alimentari colo 76 dell’ordinanza del DFI del
-23 novembre 20057 sulle derrate
+Trasformazione industria- Miele conformemente all’artile nelle derrate alimentari colo 96 dell’ordinanza del DFI del
+16 dicembre 201610 sulle derrate
 alimentari di origine animale.
 Consistenza e sapore omogenei.
 Trasformabile industrialmente
@@ -711,8 +746,8 @@ siero di latte
 Bevande proteiche
 fermentate
 
-Proteine min. 76%, max. 80%
-Grasso < 9 %
+Proteine min. 76 %, max. 80 %;
+Grasso < 9 %;
 Minerali < 3,5 %.
 
 31.12.2018
@@ -725,28 +760,28 @@ min. 87 %
 
 Alimenti speciali, in
 particolare alimenti per
-lattanti e di proseguimento conformemente agli
-articoli 17 e 18
-dell’ordinanza del DFI
-sugli alimenti speciali o
-secondo il corrispondente
-diritto estero.
+lattanti e di proseguimento conformemente al
+capitolo 2 sezioni 1 e 2
+dell’ODPPE o secondo il
+corrispondente diritto
+estero.
 
 Proteina del siero di latte in polvere 31.12.2018
 ottenuta mediante ultrafiltrazione
 ed essiccazione per atomizzazione
 da latticello fresco pastorizzato
-(di latte vaccino).
+(di latte vaccino);
 Tenore di proteina grezza min.
-87 g/100 g, lattosio < 2 % nella
-sostanza secca, come lattosio anidro
-Denaturazione proteine < 70 %
-Ceneri < 3,5 g/100 g
+87 g/100 g;
+Lattosio < 2 % nella sostanza secca,
+come lattosio anidro;
+Denaturazione proteine < 70 %;
+Ceneri < 3,5 g/100 g;
 Tenore di residui conformemente
-all’allegato dell’ordinanza del DFI
-sulle sostanze estranee e sui componenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 
 Proteina del
 siero di latte in
@@ -756,39 +791,41 @@ min. 95 %
 
 Alimenti speciali, in
 particolare alimenti per
-lattanti e di proseguimento conformemente agli
-articoli 17 e 18
-dell’ordinanza del DFI
-sugli alimenti speciali o
-secondo il corrispondente
-diritto estero.
+lattanti e di proseguimento conformemente al
+capitolo 2 sezioni 1 e 2
+dell’ODPPE o secondo il
+corrispondente diritto
+estero.
 
-Proteina del siero di latte in polvere 31.12.2018
-ottenuta mediante separazione
-cromatografica del siero (di latte
-vaccino).
+Proteina del siero di latte in
+31.12.2018
+polvere ottenuta mediante separazione cromatografica del siero (di
+latte vaccino);
 Tenore di proteina grezza min.
-95 g/100 g
-Ceneri < 3 g/100 g
+95 g/100 g;
+Ceneri < 3 g/100 g;
 Tenore di residui conformemente
-all’allegato dell’ordinanza del DFI
-sulle sostanze estranee e sui componenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 
-7
-
-8
-
-RS 817.022.108
+10
 
 Requisiti tecnici
+
+232.112.11
 
 Termine
 dell’esclusione
 
-Utilizzo di indicazioni di provenienza svizzere
-per le derrate alimentari. O del DEFR
+RS 817.022.108
+
+9
+
+232.112.11
+
+Proprietà industriale
 
 Prodotto naturale
 
@@ -796,64 +833,65 @@ Scopo d’utilizzo
 
 Requisiti tecnici
 
-232.112.11
+Siero di latte
+in polvere,
+tenore di proteine
+min. 10,5 %,
+demineralizzato
 
-Termine
-dell’esclusione
+Alimenti per lattanti e di
+proseguimento
+conformemente al
+capitolo 2 sezioni 1 e 2
+dell’ODPPE o secondo il
+corrispondente diritto
+estero.
 
-Siero di latte in Alimenti per lattanti e di Proteine (N x 6,38) min. 10,5 %
+Proteine (N x 6,38) min. 10,5 %;
 31.12.2018
-polvere, tenore proseguimento conforme- Lattosio 80 %
-di proteine
-mente agli articoli 17 e 18
-Grasso < 1,5 %
-min. 10,5%,
-dell’ordinanza del DFI
-demineralizzato sugli alimenti speciali o Tenore di residui conformemente
-secondo il corrispondente all’allegato dell’ordinanza del DFI
-diritto estero.
-sulle sostanze estranee e sui componenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
+Lattosio 80 %;
+Grasso < 1,5 %;
+Tenore di residui conformemente
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
+
 Siero di latte in Alimenti speciali, in
 polvere demi- particolare alimenti per
 neralizzato,
 lattanti e di proseguimenessiccato per
-to conformemente agli
-atomizzazione articoli 17 e 18
-dell’ordinanza del DFI
-sugli alimenti speciali.
+to conformemente al
+atomizzazione capitolo 2 sezioni 1 e 2
+dell’ODPPE.
 
-31.12.2018
 Siero di latte in polvere (da latte
+31.12.2018
 vaccino) parzialmente demineralizzato, ottenuto mediante essiccazione
-per atomizzazione
+per atomizzazione;
 Tenore di proteina grezza
-27,5–30,0 g/100 g
-Ceneri < 2 g/100 g
+27,5–30,0 g/100 g;
+Ceneri < 2 g/100 g;
 Tenore di residui conformemente
-all’allegato dell’ordinanza del DFI
-sulle sostanze estranee e sui componenti presenti negli alimenti nonché
-criteri microbiologici conformemente agli allegati 1 e 3 dell’ordinanza
-sui requisiti igienici.
+agli allegati 2, 3 e 4 dell’OAOVA e
+all’articolo 22 dell’ODPPE;
+Criteri microbiologici conformemente all’allegato 1 dell’ordinanza
+del DFI sui requisiti igienici.
 
 Steroli esterificati e steroli
 liberi
 
 Steroli vegetali e steroli vegetali
 31.12.2018
-esterificati: min. 99 %
+esterificati: min. 99 %;
 Estratto ricco di tocoferolo (E306):
-max. 0,1 %
+max. 0,1 %;
 Palmitato di ascorbile (E304):
 max. 0,1 %.
 
-Margarine con proprietà di riduzione del colesterolo
-
-9
-
-232.112.11
-
 10
 
-Proprietà industriale
+Margarine con proprietà di riduzione del colesterolo
+
+Termine
+dell’esclusione
