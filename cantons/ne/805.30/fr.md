@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.30"
 title: "Loi concernant le traitement des déchets"
 lang: "fr"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/59273/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/59275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11218"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le traitement des déchets (LTD)
 
 Etat au
 er
-1 février 2013
+1 juillet 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux, du 8 octobre 19711);
@@ -294,8 +294,8 @@ lorsque le détenteur du site n’assume pas de frais si, en appliquant le devoi
 de diligence, il n’a pu avoir connaissance de la pollution.
 2
 
-Les frais incombant à l’Etat sont financés par le biais d'une demande de crédit
-au Grand Conseil.
+Abrogé.
+
 Mesures
 provisionnelles
 
@@ -323,6 +323,11 @@ son insoumission.
 
 Les frais d’exécution font l’objet d’une décision.
 
+Inscription d’une
+hypothèque légale
+
+Art. 16g18) Les frais d’exécution par substitution peuvent être garantis par une
+hypothèque légale inscrite au registre foncier conformément aux articles 836
 11)
 
 Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
@@ -332,10 +337,8 @@ Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 14)
 Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 15)
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et modifiée par
 er
-er
-L du 1 octobre 2008 (FO 2008 N° 48) avec effet au 1 février 2009
+Teneur selon L du 27 juin 2017 (FO 2017 N° 27) avec effet au 1 juillet 2017
 16)
 Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 17)
@@ -345,14 +348,8 @@ Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008
 4
 
 805.30
-Inscription d’une
-hypothèque légale
-
-Art. 16g18) Les frais d’exécution par substitution peuvent être garantis par une
-hypothèque légale inscrite au registre foncier conformément aux articles 836
 du code civil suisse19) et 99 de la loi concernant l’introduction du code civil
 suisse (LI-CC), du 22 mars 191020).
-
 Mesures
 d'information
 
@@ -404,7 +401,12 @@ dans le règlement d'exécution les modalités.
 
 Les communes publient chaque année les éléments et les chiffres sur
 lesquels elles se basent pour déterminer le montant et les modalités des taxes.
+b) taxe à la
+quantité
 
+Art. 22a24) 1La taxe, proportionnelle au volume, est prélevée sur les sacs
+poubelles qui font l’objet, pour les diverses contenances, d’un modèle unique
+pour l’ensemble du canton ou par conteneur.
 18)
 
 Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et modifié par
@@ -426,16 +428,13 @@ er
 Teneur selon L du 23 juin 1999 (FO 1999 N° 50) avec effet au 1 janvier 2001 et L 29
 er
 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
+24)
+er
+Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
 
 5
 
 805.30
-b) taxe à la
-quantité
-
-Art. 22a24) 1La taxe, proportionnelle au volume, est prélevée sur les sacs
-poubelles qui font l’objet, pour les diverses contenances, d’un modèle unique
-pour l’ensemble du canton ou par conteneur.
 2
 
 La taxe, proportionnelle au poids, est calculée sur la base des résultats du
@@ -502,14 +501,17 @@ urbains, en très grandes quantités, ou que ces déchets sont difficiles à tra
 par la commune en fonction des équipements à disposition, la commune peut
 autoriser, voire obliger l'entreprise à les éliminer elle-même à ses frais et
 l’exempter de la taxe à la quantité et de la taxe de base.
-24)
+2
+
+En outre, s’il s’agit d’un centre commercial, ou d’une entreprise analogue, la
+commune peut également exiger qu’il mette, à ses frais, à disposition de ses
+clients les installations nécessaires à la collecte, au tri et à l’élimination des
+déchets provenant du genre de produits qu’il vend.
+25)
 
 er
 
 Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
-er
-Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
-26)
 er
 Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
 27)
@@ -518,17 +520,11 @@ Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 20
 28)
 er
 Introduit par L du 29 septembre 2010 (FO 2010 N° 41) avec effet au 1 janvier 2012
-25)
+26)
 
 6
 
 805.30
-2
-
-En outre, s’il s’agit d’un centre commercial, ou d’une entreprise analogue, la
-commune peut également exiger qu’il mette, à ses frais, à disposition de ses
-clients les installations nécessaires à la collecte, au tri et à l’élimination des
-déchets provenant du genre de produits qu’il vend.
 e) échéance
 
 Art. 22f29)
@@ -584,6 +580,14 @@ de ses propres compétences et de celles des communes.
 
 Le pouvoir de décision peut être délégué à une autorité subordonnée.
 
+Communes
+
+Art. 26 1Les communes exécutent les tâches qui leur incombent en vertu de
+la présente loi et de ses dispositions d'exécution.
+2
+
+Elles peuvent par voie de règlement:
+
 29)
 
 er
@@ -600,14 +604,6 @@ avec effet au 1 janvier 2012
 7
 
 805.30
-Communes
-
-Art. 26 1Les communes exécutent les tâches qui leur incombent en vertu de
-la présente loi et de ses dispositions d'exécution.
-2
-
-Elles peuvent par voie de règlement:
-
 a) fixer les droits et obligations des administrés;
 b) percevoir des émoluments permettant de couvrir les frais de ramassage et
 de traitement des déchets.
@@ -672,6 +668,14 @@ de droit
 
 Art. 3335) 1La procédure et les voies de droit sont régies par la loi sur la
 procédure et la juridiction administratives (LPJA), du 27 juin 197936).
+2
+
+Les décisions des autorités communales ou de l'autorité subordonnée au
+département peuvent faire l'objet de recours au département.
+3
+
+Les décisions du département peuvent faire l'objet de recours au Tribunal
+cantonal.
 
 32)
 
@@ -690,14 +694,6 @@ RSN 152.130
 8
 
 805.30
-2
-
-Les décisions des autorités communales ou de l'autorité subordonnée au
-département peuvent faire l'objet de recours au département.
-3
-
-Les décisions du département peuvent faire l'objet de recours au Tribunal
-cantonal.
 Droit de recours
 du canton
 
@@ -760,6 +756,10 @@ Si à cette date une commune n'a pas édicté un arrêté instituant une taxe
 conforme à la présente loi et à sa réglementation d'exécution, son Conseil
 général sera tenu d'adopter un tel arrêté d'urgence, sous la seule réserve de la
 sanction du Conseil d'Etat.
+2
+
+A défaut, le Conseil d'Etat édictera un arrêté qui restera applicable jusqu'à
+l'entrée en vigueur d'un nouvel arrêté communal en bonne et due forme.
 
 37)
 
@@ -772,11 +772,3 @@ FO 1999 N° 50
 38)
 
 9
-
-805.30
-2
-
-A défaut, le Conseil d'Etat édictera un arrêté qui restera applicable jusqu'à
-l'entrée en vigueur d'un nouvel arrêté communal en bonne et due forme.
-
-10
