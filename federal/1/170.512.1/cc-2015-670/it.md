@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/670"
 title: "Ordinanza del 7 ottobre 2015 sulle raccolte del diritto federale e sul Foglio federale (Ordinanza sulle pubblicazioni ufficiali, OPubb)"
 short: "OPubb"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170101-it-pdf-a.pdf"
+version: "2017-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/670/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-670-20170701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e sul Foglio federale
 170.512.1
 
 (Ordinanza sulle pubblicazioni ufficiali, OPubb)
-del 7 ottobre 2015 (Stato 1° gennaio 2017)
+del 7 ottobre 2015 (Stato 1° luglio 2017)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 giugno 20041 sulle pubblicazioni ufficiali (LPubb),
@@ -203,30 +203,8 @@ gli errori di traduzione e le divergenze terminologiche.
 l’autorità che ha emanato l’atto ha preso la decisione sulla base del testo corretto o
 che l’ha presa partendo dal testo corretto.
 
-Sezione 2: Testi tenuti segreti
-Art. 9
-1 Alla
-
-Delegazione delle Commissioni della gestione (art. 53 della legge del
-13 dicembre 20029 sul Parlamento) sono comunicati i titoli e i contenuti degli atti
-normativi e dei trattati e risoluzioni internazionali che non sono pubblicati secondo
-l’articolo 6 LPubb.
-
-2 La comunicazione è fatta ogni anno dalla Cancelleria federale (CaF) d’intesa con
-
-l’autorità competente.
-
-8
-9
-
-RS 172.010
-RS 171.10
-
-3
-
-170.512.1
-
-Disposizioni generali delle autorità federali
+Sezione 2: ...
+Art. 99
 
 Sezione 3: Pubblicazione ordinaria
 Art. 10
@@ -236,10 +214,23 @@ Momento della pubblicazione
 1 Il termine di cui all’articolo 7 capoverso 1 LPubb non comprende né il giorno della
 
 pubblicazione nella RU né quello dell’entrata in vigore.
-2 Se l’atto normativo e i suoi effetti sono di grande portata o è necessario adottare
 
+8
+9
+
+RS 172.010
+Abrogato dal n. II dell’O del 17 mag. 2017, con effetto dal 1° lug. 2017 (RU 2017 3275).
+
+3
+
+170.512.1
+
+Disposizioni generali delle autorità federali
+
+2 Se l’atto normativo e i suoi effetti sono di grande portata o è necessario adottare
 disposizioni d’esecuzione, l’autorità competente provvede, in collaborazione con la
 CaF, affinché la pubblicazione abbia luogo con sufficiente anticipo.
+
 Art. 11
 
 Inosservanza del termine
@@ -283,17 +274,17 @@ Competenza
 1 La pubblicazione di testi del diritto interno mediante rimando secondo l’articolo 5
 
 capoverso 1 LPubb è ordinata dall’autorità che ha emanato il testo in questione.
+2 La pubblicazione di trattati e risoluzioni internazionali mediante rimando secondo
+
+l’articolo 5 capoverso 1 LPubb è ordinata dall’autorità competente della Confederazione.
 
 4
 
 O sulle pubblicazioni ufficiali
 
-170.512.1
-
-2 La pubblicazione di trattati e risoluzioni internazionali mediante rimando secondo
-
-l’articolo 5 capoverso 1 LPubb è ordinata dall’autorità competente della Confederazione.
 Art. 14
+
+170.512.1
 
 Modalità
 
@@ -350,12 +341,6 @@ accessibile.
 2 L’autorità competente garantisce che il consolidamento dei testi di cui all’articolo
 5 capoverso 1 LPubb sia corretto dal punto di vista del contenuto.
 
-5
-
-170.512.1
-
-Disposizioni generali delle autorità federali
-
 Sezione 6: Pubblicazione straordinaria
 Art. 17
 
@@ -367,6 +352,11 @@ avviene segnatamente in una o più di una delle forme seguenti:
 a.
 
 su una pagina Internet dell’Amministrazione federale diversa dalla piattaforma di pubblicazione;
+5
+
+170.512.1
+
+Disposizioni generali delle autorità federali
 
 b.
 
@@ -422,15 +412,18 @@ grammaticali, ortografici e di presentazione senza incidenza sul contenuto.
 2 Sono adeguate in modo informale le designazioni di unità amministrative che sono
 
 modificate in seguito a una decisione di natura organizzativa presa dal Consiglio
+federale, da un dipartimento o da un ufficio in virtù dell’articolo 8 capoverso 1
+LOGA10. I dipartimenti segnalano le designazioni da adeguare alla CaF.
+
+10
 
 6
+
+RS 172.010
 
 O sulle pubblicazioni ufficiali
 
 170.512.1
-
-federale, da un dipartimento o da un ufficio in virtù dell’articolo 8 capoverso 1
-LOGA10. I dipartimenti segnalano le designazioni da adeguare alla CaF.
 
 Capitolo 3: Foglio federale
 Sezione 1: Contenuti
@@ -468,9 +461,6 @@ Pubblicazione mediante rimando
 Nel FF sono pubblicati soltanto con il titolo, corredato di un rimando o
 dell’indicazione dell’ente presso cui possono essere ottenuti (art. 13 cpv. 3 LPubb),
 segnatamente i testi seguenti:
-
-10
-
 a.
 
 il messaggio sul preventivo della Confederazione Svizzera e le relative aggiunte;
@@ -483,14 +473,6 @@ c.
 
 il rapporto di gestione del Consiglio federale.
 
-RS 172.010
-
-7
-
-170.512.1
-
-Disposizioni generali delle autorità federali
-
 Sezione 2: Menzioni
 Art. 24
 
@@ -502,7 +484,12 @@ rimando alla RU e l’eventuale indicazione del termine di referendum.
 2 La menzione nel FF appare contemporaneamente alla pubblicazione del testo di
 
 legge nella RU.
+7
+
+170.512.1
 Art. 25
+
+Disposizioni generali delle autorità federali
 
 Menzione degli atti normativi dell’Assemblea federale pubblicati
 in un secondo tempo
@@ -532,9 +519,6 @@ Art. 27
 Indici
 
 La CaF pubblica:
-
-8
-
 a.
 
 un indice sistematico dei testi della RS, completato da un indice alfabetico e
@@ -550,16 +534,15 @@ c.
 un indice comprendente gli atti normativi dell’Unione europea applicabili
 per la Svizzera.
 
-O sulle pubblicazioni ufficiali
-
 Art. 28
-
-170.512.1
 
 Motore di ricerca e accesso diretto
 
 Sulla piattaforma di ricerca i testi sono accessibili segnatamente mediante i seguenti
 mezzi ausiliari:
+
+8
+
 a.
 
 un motore di ricerca;
@@ -568,6 +551,10 @@ b.
 
 l’accesso diretto ai testi vigenti della RS attraverso il numero della RS,
 l’abbreviazione del titolo e l’articolo, specificandone il numero.
+
+O sulle pubblicazioni ufficiali
+
+170.512.1
 
 Sezione 2: Dati elettronici
 Art. 29
@@ -615,11 +602,6 @@ pubblicazione in tutte le lingue ufficiali ai sensi dell’articolo 14 capoverso
 2 I testi della GAAC sono pubblicati soltanto nella lingua originale del documento,
 
 unitamente a un riassunto nelle altre lingue ufficiali.
-9
-
-170.512.1
-
-Disposizioni generali delle autorità federali
 
 Sezione 4: Modalità di pubblicazione
 Art. 34
@@ -633,6 +615,11 @@ pubblicazione
 è
 www.dirittofederale.admin.ch. Ogni edizione della RU e del FF rimanda a questo
 indirizzo.
+9
+
+170.512.1
+
+Disposizioni generali delle autorità federali
 
 2 La RU è pubblicata una volta alla settimana, contemporaneamente al FF. Se si
 
@@ -688,11 +675,6 @@ Distribuzione
 
 Le pubblicazioni secondo la LPubb sono ottenibili presso l’Ufficio federale delle
 costruzioni e della logistica.
-10
-
-O sulle pubblicazioni ufficiali
-
-170.512.1
 
 Sezione 6: Misure volte ad assicurare la pubblicazione tempestiva
 Art. 39
@@ -700,6 +682,13 @@ Art. 39
 Obblighi della CaF e dell’autorità competente
 
 1 La CaF assicura la pubblicazione tempestiva dei testi soggetti alla LPubb.
+
+10
+
+O sulle pubblicazioni ufficiali
+
+170.512.1
+
 2 I testi destinati alla pubblicazione devono essere forniti tempestivamente alla CaF
 
 in forma elettronica, nella versione definitiva e nelle lingue ufficiali richieste.
@@ -744,26 +733,17 @@ Art. 41
 Trattati e risoluzioni internazionali
 
 L’autorità competente fornisce alla CaF, al più tardi alle scadenze indicate, le seguenti versioni linguistiche:
-a.
 
 11
 12
 13
 
+a.
+
 le versioni tedesca e francese dei trattati e delle risoluzioni internazionali che
 il Consiglio federale può concludere autonomamente: al momento dell’avvio
 della procedura di corapporto (art. 5 OLOGA13) in vista dell’approvazione
 del trattato o della risoluzione;
-
-RS 171.10
-RS 172.010.1
-RS 172.010.1
-
-11
-
-170.512.1
-
-Disposizioni generali delle autorità federali
 
 b.
 
@@ -775,8 +755,16 @@ c.
 le versioni tedesca e francese dei trattati e delle risoluzioni internazionali a
 proposito dei quali deve essere elaborato un messaggio: al momento
 dell’avvio della procedura di corapporto (art. 5 OLOGA) in vista dell’adozione del messaggio;
+RS 171.10
+RS 172.010.1
+RS 172.010.1
 
+11
+
+170.512.1
 d.
+
+Disposizioni generali delle autorità federali
 
 la versione italiana dei testi di cui alle lettere a–c: d’intesa con la CaF.
 
@@ -816,19 +804,9 @@ Sicurezza dei dati
 
 a.
 
-14
-
-12
-
 autenticità: la certezza che un testo è stato pubblicato dalla CaF;
 
-RS 101
-
-O sulle pubblicazioni ufficiali
-
 b.
-
-170.512.1
 
 integrità: la certezza che un testo non è stato modificato indebitamente o involontariamente dopo la sua pubblicazione.
 
@@ -837,12 +815,21 @@ integrità: la certezza che un testo non è stato modificato indebitamente o inv
 pubblicazione sono assicurate segnatamente mediante le seguenti misure:
 a.
 
+14
+
+12
+
 dei testi pubblicati sulla piattaforma di pubblicazione sono conservati tutti i
 dati necessari per ripristinare i testi nello stato in cui sono stati pubblicati per
 la prima volta sulla piattaforma di pubblicazione (dati definitivi); i dati definitivi sono conservati al di fuori delle reti di comunicazione accessibili al
+RS 101
+
+O sulle pubblicazioni ufficiali
+
+170.512.1
+
 pubblico in ubicazioni separate nello spazio; almeno una delle ubicazioni è
 protetta contro le catastrofi;
-
 b.
 
 se si constata una divergenza tra i dati definitivi e il testo pubblicato sulla
@@ -892,13 +879,7 @@ della RS
 I dati personali degni di particolare protezione contenuti in testi della RU e della RS,
 compresi i testi in essi pubblicati mediante rimando secondo l’articolo 5 capoverso 1
 LPubb, sono rimossi se lo ordina l’autorità competente.
-
-13
-
-170.512.1
 Art. 46
-
-Disposizioni generali delle autorità federali
 
 Dati personali degni di particolare protezione nelle edizioni stampate
 e nei dati definitivi
@@ -906,6 +887,12 @@ e nei dati definitivi
 Nelle edizioni stampate sono mantenute le versioni contenenti dati personali, mentre
 nei dati definitivi sono mantenute sia le versioni che contengono dati personali sia
 quelle che non ne contengono.
+
+13
+
+170.512.1
+
+Disposizioni generali delle autorità federali
 
 Sezione 9: Sfruttamento di dati da parte di terzi
 Art. 47
@@ -933,9 +920,6 @@ Oneri per lo sfruttamento di dati
 1 Per lo sfruttamento di dati secondo l’articolo 48 si applicano le seguenti disposi-
 
 zioni:
-
-14
-
 a.
 
 il contenuto dei dati non può essere modificato;
@@ -967,11 +951,7 @@ della RS, compresi i testi in essi pubblicati mediante rimando secondo
 l’articolo 5 capoverso 1 LPubb, devono essere rimossi non appena la CaF
 non li pubblica più o li pubblica soltanto in forma anonimizzata;
 
-O sulle pubblicazioni ufficiali
-
 g.
-
-170.512.1
 
 i dati personali degni di particolare protezione contenuti in testi diversi da
 quelli di cui alla lettera f non possono essere sfruttati o diffusi.
@@ -980,6 +960,12 @@ quelli di cui alla lettera f non possono essere sfruttati o diffusi.
 
 contro rimunerazione soltanto in forma elaborata.
 3 In caso di inosservanza degli oneri, la CaF può rifiutare ulteriori forniture di dati.
+
+14
+
+O sulle pubblicazioni ufficiali
+
+170.512.1
 
 Sezione 10: Consultazione e ottenimento dei dati
 Art. 50
@@ -1014,9 +1000,6 @@ Esecuzione
 
 stabilisce le competenze in materia di istruzioni e coordinamento nei confronti delle
 autorità competenti, segnatamente ai fini:
-
-15
-
 a.
 
 di una pubblicazione dei testi tempestiva e conforme ai criteri qualitativi;
@@ -1028,14 +1011,6 @@ della forma di elaborazione, presentazione e trasmissione dei testi;
 c.
 
 della tecnica da utilizzare.
-
-RS 172.041.11
-
-15
-
-170.512.1
-
-Disposizioni generali delle autorità federali
 
 2 La CaF gestisce applicazioni specifiche nel settore delle pubblicazioni secondo la
 
@@ -1056,20 +1031,26 @@ Abrogazione e modifica di altri atti normativi
 
 1 L’ordinanza del 17 novembre 200416 sulle pubblicazioni ufficiali è abrogata.
 2 ...17
+15
+16
+17
 
+RS 172.041.11
+[RU 2004 4937, 2005 5433 art. 8 cpv. 2, 2008 5153 all. n. 1, 2010 2645]
+La mod. può essere consultata alla RU 2015 3989.
+
+15
+
+170.512.1
 Art. 54
+
+Disposizioni generali delle autorità federali
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
 16
-17
-
-16
-
-[RU 2004 4937, 2005 5433 art. 8 cpv. 2, 2008 5153 all. n. 1, 2010 2645]
-La mod. può essere consultata alla RU 2015 3989.
 
 O sulle pubblicazioni ufficiali
 
