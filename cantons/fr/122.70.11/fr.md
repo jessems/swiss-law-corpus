@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/23116/fr"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/23122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2311,23 +2311,48 @@ grave du collaborateur ou de la collaboratrice.
 3 La Direction ou l’établissement concerné décide de l’application de la
 présente disposition, en accord avec le Service du personnel et
 d’organisation.
-5. Adaptation des indemnités
-Art. 132
-1 Les montants des indemnités prévues aux articles 48, 51, 57, 58 et 136 à
-138 du présent règlement sont adaptés tous les deux ans à l’évolution de
-l’indice des prix à la consommation, pour autant que cet indice ait subi une
-modification d’au moins 10 %. Toutefois, après consultation du personnel
-au sens de l’article 123 LPers, il peut être décidé de ne compenser que
-partiellement le renchérissement, compte tenu de la situation économique et
-de l’état des finances cantonales.
+4a. Indemnités de représentation
+Art. 131a
+1 Le collaborateur ou la collaboratrice représentant l’Etat ou d’autres
+intérêts cantonaux au sein d’un conseil d’administration ou de fondation ou
+au sein d’autres organes exécutifs de personnes morales de droit privé ou
+de droit public renonce, en faveur de l’Etat, à l’intégralité des indemnités
+(indemnités fixes, jetons de présence et tout autre avantage en argent ou
+sous forme de participation) touchées à ce titre.
+
 47
 
 Personnel de l'Etat – R
 
 122.70.11
 
-2 Les montants prévus aux articles 118 et 129 sont adaptés tous les trois ans
+2 Les montants reçus à titre de défraiement (indemnités de déplacement, de
 
+repas, de nuitées et de matériel liées à l’exercice du mandat) lui demeurent
+toutefois acquis.
+3 Le collaborateur ou la collaboratrice veille à ce que le versement des
+indemnités visées par l’alinéa 1 soit effectué directement sur le compte
+bancaire de l’Etat, avec indication de la personne et du mandat concernés.
+L’Administration des finances comptabilise les montants récupérés dans les
+comptes de l’unité dans laquelle le collaborateur ou la collaboratrice exerce
+sa fonction.
+4 Les dispositions qui précèdent sont applicables à la rémunération des
+membres des organes exécutifs institués en application du droit fédéral,
+dans la mesure où cette rémunération relève de la compétence des autorités
+fribourgeoises, ainsi que dans les cas où le droit cantonal prescrit que la
+qualité de membre des organes précités est rattachée à la titularité d’une
+fonction déterminée.
+5. Adaptation des indemnités
+Art. 132
+1 Les montants des indemnités prévues aux articles 48, 51, 57, 58 et 136 à
+
+138 du présent règlement sont adaptés tous les deux ans à l’évolution de
+l’indice des prix à la consommation, pour autant que cet indice ait subi une
+modification d’au moins 10 %. Toutefois, après consultation du personnel
+au sens de l’article 123 LPers, il peut être décidé de ne compenser que
+partiellement le renchérissement, compte tenu de la situation économique et
+de l’état des finances cantonales.
+2 Les montants prévus aux articles 118 et 129 sont adaptés tous les trois ans
 depuis le 1er janvier 2000, sur la base d’études de marché dans les domaines
 concernés, après consultation du personnel au sens de l’article 123 LPers.
 L’adaptation des montants prévus aux articles 129a et 129b a lieu, selon les
@@ -2340,33 +2365,6 @@ Art. 133
 1 Le loyer du logement de service que le collaborateur ou la collaboratrice
 
 est tenu-e d’occuper est fixé par le Service des bâtiments, conformément au
-prix du marché et compte tenu d’éventuels avantages ou inconvénients de
-service.
-2 Il est adapté tous les deux ans à l’évolution du prix du marché.
-7. Prestation en cas de décès consécutif à un accident professionnel ou à
-une maladie professionnelle
-
-Art. 134
-L’Etat prend en charge les frais d’inhumation du collaborateur ou de la
-collaboratrice victime d’un accident professionnel ou d’une maladie
-professionnelle.
-CHAPITRE IX
-Dispositions particulières relatives à certaines catégories de personnel
-Art. 135
-
-Champ d’application
-
-Le présent chapitre ne concerne que les catégories de personnel pour
-lesquelles des réglementations spéciales n’ont pas été adoptées.
-Art. 136
-
-Agents et agentes de détention des prisons
-
-Les agents et agentes de détention au service de la Prison centrale le 1er
-janvier 1992 reçoivent une indemnité de service forfaitaire mensuelle dont
-le montant est fixé dans l’annexe III du présent règlement. Les indemnités
-ponctuelles prévues à l’article 48 pour le travail accompli, dans le cadre de
-l’horaire ordinaire, la nuit, le dimanche ou un jour chômé ne sont versées à
 
 48
 
@@ -2374,6 +2372,26 @@ Personnel de l'Etat – R
 
 122.70.11
 
+prix du marché et compte tenu d’éventuels avantages ou inconvénients de
+service.
+2 Il est adapté tous les deux ans à l’évolution du prix du marché.
+7. Prestation en cas de décès consécutif à un accident professionnel ou à
+une maladie professionnelle
+Art. 134
+L’Etat prend en charge les frais d’inhumation du collaborateur ou de la
+collaboratrice victime d’un accident professionnel ou d’une maladie
+professionnelle.
+CHAPITRE IX
+Dispositions particulières relatives à certaines catégories de personnel
+Art. 135 Champ d’application
+Le présent chapitre ne concerne que les catégories de personnel pour
+lesquelles des réglementations spéciales n’ont pas été adoptées.
+Art. 136 Agents et agentes de détention des prisons
+Les agents et agentes de détention au service de la Prison centrale le 1er
+janvier 1992 reçoivent une indemnité de service forfaitaire mensuelle dont
+le montant est fixé dans l’annexe III du présent règlement. Les indemnités
+ponctuelles prévues à l’article 48 pour le travail accompli, dans le cadre de
+l’horaire ordinaire, la nuit, le dimanche ou un jour chômé ne sont versées à
 ces agents et agentes de détention que pour le montant dépassant
 l’indemnité forfaitaire mensuelle.
 Art. 137
@@ -2386,15 +2404,19 @@ gardes-faune touchent une indemnité forfaitaire mensuelle dont le montant
 est fixé dans l’annexe III du présent règlement.
 2…
 3…
-Art. 138
 
-Personnel soignant et médico-technique
-
+Art. 138 Personnel soignant et médico-technique
 La Direction ou l’établissement auquel est rattachée une catégorie de
 personnel soignant peut octroyer à celle-ci une heure de congé pour cinq
 heures de piquet en lieu et place de l’indemnité de piquet prévue à l’article
 57.
+49
+
+Personnel de l'Etat – R
+
 Art. 139
+
+122.70.11
 
 Personnel agricole
 
@@ -2422,13 +2444,7 @@ heure et demie de congé pour une heure de travail.
 5 Les heures supplémentaires visées à l’alinéa 3 qui n’ont pas pu être
 compensées sont rémunérées au taux horaire du traitement mensuel,
 augmenté de 50 %.
-49
-
-Personnel de l'Etat – R
-
 Art. 141
-
-122.70.11
 
 b) Indemnité kilométrique
 
@@ -2445,6 +2461,12 @@ Voies de droit
 Art. 141a
 La Commission de conciliation en matière d’égalité des sexes dans les
 rapports de travail peut être appelée à rendre un avis sur un recours dirigé
+50
+
+Personnel de l'Etat – R
+
+122.70.11
+
 contre une décision de première instance portant sur les rapports de service
 de droit public et comprenant une discrimination au sens de la loi fédérale
 du 24 mars 1995 sur l’égalité entre femmes et hommes invoquée par la
@@ -2468,12 +2490,6 @@ même après l’entrée en vigueur de la LPers.
 qu’agents et agentes des services publics. Dans ces cas, la reconnaissance
 n’est octroyée au plus tôt qu’au terme du délai fixé par l’avertissement.
 Toutefois, si à ce terme, à la suite d’une évaluation, la personne continue de
-50
-
-Personnel de l'Etat – R
-
-122.70.11
-
 ne pas donner satisfaction, ses rapports de service sont résiliés dans un
 délai de trois mois.
 Art. 143
@@ -2490,7 +2506,15 @@ est reportée au terme d’un délai fixé par l’autorité d’engagement et
 précédée d’une nouvelle évaluation. Durant ce nouveau délai, les rapports
 de service peuvent être résiliés de part et d’autre trois mois d’avance pour
 la fin d’un mois.
+
+51
+
+Personnel de l'Etat – R
+
+122.70.11
+
 3 Reste réservée l’ouverture éventuelle d’une procédure de résiliation selon
+
 l’article 60 LStP avant l’entrée en vigueur de la LPers ; dans ce cas, la
 procédure se poursuit selon les règles de la LStP, même après l’entrée en
 vigueur de la LPers.
@@ -2519,13 +2543,6 @@ a) au service de l’Etat depuis un an et plus
 1 Le collaborateur ou la collaboratrice au service de l’Etat depuis un an et
 plus bénéficie de la reconnaissance officielle d’agent ou agente des services
 publics au 1er janvier 2003, pour autant qu’il ou elle ait fait auparavant
-
-51
-
-Personnel de l'Etat – R
-
-122.70.11
-
 l’objet d’une évaluation démontrant que ses prestations répondent aux
 exigences du poste.
 2 Si l’évaluation a démontré une insuffisance, la reconnaissance officielle
@@ -2544,6 +2561,13 @@ b) au service de l’Etat depuis moins d’un an
 1 Le collaborateur ou la collaboratrice au service de l’Etat depuis moins
 
 d’un an est considéré-e au 1er janvier 2003 comme étant en période
+
+52
+
+Personnel de l'Etat – R
+
+122.70.11
+
 probatoire au sens de l’article 31 LPers. Toutefois, le délai de résiliation est
 fixé d’emblée à un mois dès le 1er janvier 2003.
 2 Au terme d’une année d’activité depuis son entrée au service de l’Etat,
@@ -2572,12 +2596,6 @@ engagé respectivement à moins de 50 % ou pour une durée limitée sont
 applicables au personnel soumis à un statut particulier tel que celui des
 assistants ou assistantes à l’Université ou des médecins-assistants. Les
 dispositions spéciales sont en outre réservées.
-
-52
-
-Personnel de l'Etat – R
-
-122.70.11
 er
 
 2. Décompte des années de service pour la période précédant le 1 janvier
@@ -2594,6 +2612,12 @@ interruption de plus de deux mois depuis le 1er janvier 1994.
 d’activité déployées, sous un autre statut, sans interruption de plus de deux
 mois depuis le 1er janvier 1994 sont ajoutées aux années déjà reconnues.
 Elles ne peuvent toutefois pas fonder un droit à la prime de fidélité.
+
+53
+
+Personnel de l'Etat – R
+
+122.70.11
 
 3. Garantie de poste
 Art. 150
@@ -2615,31 +2639,26 @@ n’est pas limité à une date antérieure au 1er janvier 2004 ou qu’il ou el
 pas donné sa démission avant le 1er janvier 2003.
 2 Le collaborateur ou la collaboratrice est soumis-e à l’examen médical
 prévu aux articles 25 et suivants.
-
-53
-
-Personnel de l'Etat – R
-
-122.70.11
-
 3 Le collaborateur ou la collaboratrice soumis-e à une obligation de rachat
-
 en vertu de l’article 42 de la loi sur la Caisse de prévoyance du personnel
 de l’Etat a le choix de rester au régime LPP. La Caisse de prévoyance
 communique au collaborateur ou à la collaboratrice le montant du rachat
 obligatoire et impartit à celui-ci ou à celle-ci un délai pour se déterminer.
 5. Passage au nouveau système salarial
-Art. 152
-
-Fixation du traitement dans la nouvelle échelle générale
-
+Art. 152 Fixation du traitement dans la nouvelle échelle générale
 1 Au 1er janvier 2004, le passage de l’ancienne échelle des traitements à la
-
 nouvelle échelle générale se fait sur la base des principes suivants :
 a) lorsque l’ancien traitement était fixé en classe de fonction, le nouveau
 traitement est fixé dans la nouvelle échelle, à la classe correspondante
 (numérotation identique de la classe), au niveau du palier supérieur le
 plus proche de l’ancien traitement ;
+
+54
+
+Personnel de l'Etat – R
+
+122.70.11
+
 b) lorsque l’ancien traitement était fixé en classe initiale ou en classe de
 sélection, le nouveau traitement est fixé dans la nouvelle échelle à la
 classe correspondant à l’ancienne classe de fonction, au niveau du
@@ -2667,16 +2686,7 @@ traitements initiaux, le nouveau traitement est fixé dans la nouvelle
 échelle à la classe correspondant à l’ancienne classe normalement
 attribuée à la fonction, au niveau du palier supérieur le plus proche de
 l’ancien traitement.
-
-54
-
-Personnel de l'Etat – R
-
-122.70.11
-
-2
-
-Lorsque le contrat d’engagement prévoit un droit à l’augmentation
+2 Lorsque le contrat d’engagement prévoit un droit à l’augmentation
 annuelle, celle-ci est octroyée selon les articles 103 à 106 du présent
 règlement après que le passage a été effectué conformément à l’alinéa 1.
 Art. 154
@@ -2693,8 +2703,18 @@ au 1er juillet ou au 1er septembre 2004, elle bénéficie au 1er janvier 2004 de
 l’octroi d’un palier supplémentaire.
 3 Le passage dans les nouvelles échelles de traitements s’effectue ensuite
 conformément aux articles 152 et 153.
-Art. 155 Prime de fidélité (art. 137 LPers)
+55
+
+Personnel de l'Etat – R
+
+Art. 155
+
+122.70.11
+
+Prime de fidélité (art. 137 LPers)
+
 1 Le montant de la prime de fidélité dû au 31 décembre 2003 est gelé à son
+
 niveau acquis par le collaborateur ou la collaboratrice.
 2 Ce montant est versé chaque année au mois de décembre, en fonction du
 taux moyen d’activité sur l’année.
@@ -2704,13 +2724,8 @@ diminué de la moitié de l’augmentation. La diminution est calculée au
 prorata du taux d’activité du collaborateur ou de la collaboratrice.
 CHAPITRE XI
 Dispositions finales
-Art. 156
-
-Abrogations
-
-1
-
-Le règlement du 10 juillet 1985 du personnel de l’Etat (RPE ; RSF
+Art. 156 Abrogations
+1 Le règlement du 10 juillet 1985 du personnel de l’Etat (RPE ; RSF
 122.70.11) est abrogé, sous réserve des articles 135 à 145 qui restent
 applicables jusqu’à l’entrée en vigueur de l’ordonnance relative à la
 formation continue et à l’introduction d’un système d’encouragement des
@@ -2718,13 +2733,6 @@ inventions et suggestions du personnel.
 2 Sont en outre abrogés :
 a) le règlement du 23 avril 1991 fixant les rapports de service du
 personnel auxiliaire et temporaire (RSF 122.70.42) ;
-
-55
-
-122.70.11
-
-Personnel de l'Etat – R
-
 b) l’arrêté du 23 avril 1991 concernant les compétences d’engagement du
 personnel de l’Etat non soumis à la loi sur le statut du personnel de
 l’Etat (RSF 122.70.41) ;
@@ -2733,6 +2741,12 @@ engagé sous contrat de droit privé (RSF 122.70.53).
 Art. 157 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 2003, à l’exception des
 articles 36 et 76 à 157 qui entrent en vigueur le 1er janvier 2004.
+
+56
+
+122.70.11
+
+Personnel de l'Etat – R
 
 ANNEXE I
 Barème pour le calcul de la durée des vacances
@@ -2793,31 +2807,18 @@ Nombre de kilomètres parcourus
 en déplacement de service
 depuis le début de l’année civile
 
+Centimes par kilomètre
+(état au 01.01.2011)
+
 de
 
 0
-
-Centimes par kilomètre
-(état au 01.01.2011)
 
 à
 
 2 000
 
 74
-
-56
-
-122.70.11
-
-Personnel de l'Etat – R
-
-Nombre de kilomètres parcourus
-en déplacement de service
-depuis le début de l’année civile
-
-Centimes par kilomètre
-(état au 01.01.2011)
 
 de
 
@@ -2873,12 +2874,17 @@ dès
 
 12 001
 
-56
-
 En cas d’octroi de l’indemnité
 forfaitaire prévue à l’article 126 al. 2
 
+56
 32
+
+57
+
+122.70.11
+
+Personnel de l'Etat – R
 
 ANNEXE III
 Indemnités diverses
@@ -2912,10 +2918,6 @@ Indemnité de garde (art. 58)
 indice de novembre 2007
 indice de novembre 2007
 
-57
-
-Personnel de l'Etat – R
-
 Indemnité de déménagement (art. 118)
 – pour le collaborateur ou
 la collaboratrice marié-e,
@@ -2930,6 +2932,14 @@ son ménage
 collaborateur ou toute
 338 francs
 autre collaboratrice
+
+état au 1.1.2000
+état au 1.1.2000
+
+58
+
+Personnel de l'Etat – R
+
 Indemnité de subsistance (art. 129)
 – pour le petit déjeuner
 7 fr. 90
@@ -2937,9 +2947,6 @@ Indemnité de subsistance (art. 129)
 23 francs
 
 122.70.11
-
-état au 1.1.2000
-état au 1.1.2000
 
 état au 1.1.2000
 état au 1.1.2000
@@ -2971,13 +2978,6 @@ janvier 1992,
 par mois
 473 francs
 indice de novembre 2007
-
-58
-
-Personnel de l'Etat – R
-
-122.70.11
-
 Indemnité de service des gardes-faune (art. 137)
 – par mois
 491 francs

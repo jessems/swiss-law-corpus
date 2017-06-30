@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/23116/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/23122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -2476,10 +2476,40 @@ kann der Staat für den Schaden ganz oder teilweise aufkommen.
 indessen jegliche Beteiligung des Staates.
 3 Über die Anwendung dieser Bestimmung entscheidet die Direktion oder
 Anstalt im Einvernehmen mit dem Amt für Personal und Organisation.
+4a. Vertretungsentschädigungen
+Art. 131a
+1 Mitarbeiterinnen und Mitarbeiter, die den Staat oder andere kantonale
+
+Interessen in einem Verwaltungs- oder Stiftungsrat oder anderen
+Exekutivorganen von juristischen Personen des Privatrechts oder des
+öffentlichen Rechts vertreten, verzichten zugunsten des Staates
+vollumfänglich auf die dafür vorgesehenen Entschädigungen (feste
+Entschädigungen, Sitzungsgelder und sonstige geldwerte Vorteile oder
+Vorteile in Form von Beteiligungen).
+2 Spesen (Reiseentschädigungen, Entschädigungen für Mahlzeiten,
+Übernachtungen und Material in Zusammenhang mit der Amtsausübung)
+sind jedoch von der Rückerstattungspflicht ausgenommen.
+3 Die betroffenen Mitarbeiterinnen und Mitarbeiter sorgen dafür, dass die
+Entschädigungen nach Absatz 1 mit Angabe der Person und des
+49
+
+Staatspersonal – R
+
+122.70.11
+
+betreffenden Mandats direkt auf das Bankkonto des Staates überwiesen
+werden. Die Finanzverwaltung verbucht die so eingenommenen Beträge in
+den Konten der Einheit, in der die betroffene Mitarbeiterin oder der
+betroffene Mitarbeiter die Funktion ausübt.
+4
+Die obigen Bestimmungen gelten für die Entschädigung der Mitglieder
+der in Anwendung des Bundesrechts eingesetzten Exekutivorgane, soweit
+die Freiburger Behörden für diese Entschädigung zuständig sind, und in
+den Fällen, in denen das kantonale Recht vorschreibt, dass eine bestimmte
+Funktion mit der Eigenschaft als Mitglied der genannten Organe verbunden
+ist.
 5. Anpassung der Entschädigungen
 Art. 132
-1
-
 Die Beträge der in den Artikeln 48, 51, 57, 58 und 136–138 dieses
 Reglements vorgesehenen Entschädigungen werden alle zwei Jahre an den
 Landesindex der Konsumentenpreise angepasst, sofern dieser um
@@ -2491,28 +2521,27 @@ Finanzlage des Kantons nur teilweise gewährt wird.
 1. Januar 2000 alle drei Jahre angepasst, und zwar auf der Grundlage von
 Marktstudien in den betroffenen Bereichen und nach Konsultation des
 Personals im Sinne von Artikel 123 StPG. Die Beträge nach den Artikeln
-
-49
-
-Staatspersonal – R
-
-122.70.11
-
 129a und 129b werden nach denselben Modalitäten ab dem 1. Januar 2007
 alle drei Jahre angepasst.
 3 Der Betrag der Kilometerentschädigung (Art. 126) bezieht sich auf die
 durchschnittlichen Kosten für die Benützung eines Personenwagens mit
 einem Hubraum von 1600 cm3 am 1. Januar 2000. Er wird regelmässig der
 Kostenentwicklung angepasst.
-6. Dienstwohnung
-Art. 133
 1
 
-Der Mietpreis für die von der Mitarbeiterin oder vom Mitarbeiter zu
+6. Dienstwohnung
+Art. 133
+1 Der Mietpreis für die von der Mitarbeiterin oder vom Mitarbeiter zu
 benützende Dienstwohnung wird vom Hochbauamt aufgrund der
 Marktpreise und mit Rücksicht auf allfällige dienstliche Vor- und Nachteile
 festgesetzt.
 2 Er wird alle zwei Jahre der Marktpreisentwicklung angepasst.
+50
+
+Staatspersonal – R
+
+122.70.11
+
 7. Leistung bei Todesfall durch Berufsunfall oder Berufskrankheit
 Art. 134
 Der Staat übernimmt die Beerdigungskosten der Mitarbeiterin oder des
@@ -2520,16 +2549,10 @@ Mitarbeiters, die oder der Opfer eines Berufsunfalls oder einer
 Berufskrankheit geworden ist.
 9. KAPITEL
 Besondere Bestimmungen für gewisse Personalkategorien
-Art. 135
-
-Geltungsbereich
-
+Art. 135 Geltungsbereich
 Dieses Kapitel betrifft nur diejenigen Personalkategorien, für die keine
 besonderen Regelungen getroffen wurden.
-Art. 136
-
-Fachleute für Justizvollzug in den Gefängnissen
-
+Art. 136 Fachleute für Justizvollzug in den Gefängnissen
 Die Fachleute für Justizvollzug, die am 1. Januar 1992 im Dienste des
 Zentralgefängnisses standen, erhalten eine monatliche Dienstentschädigung
 nach Anhang III dieses Reglements. Die punktuellen Entschädigungen nach
@@ -2537,13 +2560,6 @@ Artikel 48 für den im Rahmen der ordentlichen Arbeitszeit geleisteten
 Nachtdienst, Dienst an Sonntagen oder dienstfreien Tagen werden den
 Fachleuten für Justizvollzug nur in dem Betrag ausgerichtet, der die
 monatliche Pauschalentschädigung übersteigt.
-
-50
-
-Staatspersonal – R
-
-122.70.11
-
 Art. 137
 
 Wildhüterinnen-Fischereiaufseherinnen und WildhüterFischereiaufseher
@@ -2560,7 +2576,17 @@ Die Direktion oder Anstalt kann einer ihr angegliederten Personalkategorie
 den Pikettdienst mit Urlaub statt mit der in Artikel 57 vorgesehenen
 Entschädigung vergüten, wobei fünf Stunden Pikettdienst einer Stunde
 Urlaub entsprechen.
-Art. 139 Landwirtschaftliches Personal
+
+51
+
+Staatspersonal – R
+
+Art. 139
+
+122.70.11
+
+Landwirtschaftliches Personal
+
 Die Direktion oder Anstalt kann die Arbeitsdauer einer ihr angegliederten
 Personalkategorie
 bis
@@ -2591,15 +2617,7 @@ hinaus Überstunden zu leisten.
 4 Überstunden, die unter den in Absatz 3 vorgesehenen ausserordentlichen
 Umständen geleistet werden, sind mit eineinhalb Stunden Urlaub pro
 Stunde Arbeit auszugleichen.
-
-51
-
-Staatspersonal – R
-
-122.70.11
-
 5 Die in Absatz 3 genannten Überstunden, die nicht ausgeglichen werden
-
 konnten, werden zum Stundenansatz des um 50 % erhöhten Monatsgehalts
 entschädigt.
 Art. 141
@@ -2613,9 +2631,15 @@ Kilometerentschädigung für die Fahrten zwischen Wohn- und Arbeitsort.
 Die Kilometerentschädigung entspricht dem in Anhang II dieses
 Reglements festgesetzten Betrag.
 2 Die vier ersten Kilometer jeder Fahrt werden jedoch nicht entschädigt.
+
+52
+
+Staatspersonal – R
+
+122.70.11
+
 9a. KAPITEL
 Rechtsmittel
-
 Art. 141a
 Die Schlichtungskommission für die Gleichstellung der Geschlechter im
 Erwerbsleben kann ersucht werden, zu einer Beschwerde gegen einen
@@ -2644,15 +2668,7 @@ Dienstverhältnisses vor Inkrafttreten des neuen StPG gemäss den Artikeln
 8g Abs. 2, 26, 55, 56, 58b oder 58d altes StPG; in diesem Fall richtet sich
 das Verfahren auch nach Inkrafttreten des neuen StPG nach den
 Vorschriften des alten StPG.
-
-52
-
-Staatspersonal – R
-
-122.70.11
-
 3 Wer im Sinne der Artikel 8f Abs. 4 oder 57 Abs. 2 altes StPG verwarnt
-
 worden ist, wird nicht offiziell als Mitarbeiterin oder Mitarbeiter des
 öffentlichen Dienstes anerkannt. In diesem Fall wird die Anerkennung
 frühestens nach Ablauf der mit der Verwarnung gesetzten Frist gewährt.
@@ -2666,6 +2682,12 @@ a) Seit einem Jahr und länger im Staatsdienst
 1 Mitarbeiterinnen und Mitarbeiter, die seit einem Jahr und länger im
 Staatsdienst tätig sind, werden auf den 1. Januar 2003 offiziell als
 Mitarbeiterinnen und Mitarbeiter des öffentlichen Dienstes anerkannt,
+53
+
+Staatspersonal – R
+
+122.70.11
+
 sofern sie zuvor einer Personalbeurteilung unterzogen worden sind, die
 ergeben hat, dass sie den Anforderungen der Stelle entsprechen.
 2 Ist das Ergebnis der Beurteilung ungenügend, so wird die offizielle
@@ -2698,12 +2720,6 @@ Art. 145
 
 Dem Reglement über das Dienstverhältnis des Hilfspersonal
 und des vorübergehend angestellten Personals (HPR)
-53
-
-Staatspersonal – R
-
-122.70.11
-
 unterstelltes Personal
 a) Seit einem Jahr und länger im Staatsdienst
 1 Mitarbeiterinnen und Mitarbeiter, die seit einem Jahr und länger im
@@ -2716,7 +2732,16 @@ Anerkennung auf einen von der Anstellungsbehörde festgesetzten Zeitpunkt
 verschoben, mit vorheriger Neubeurteilung. In diesem Zeitraum kann das
 Dienstverhältnis von jeder Partei mit einer Kündigungsfrist von drei
 Monaten auf das Ende eines Monats gekündigt werden.
-3 Vorbehalten bleibt die Eröffnung eines Verfahrens zur Auflösung des
+
+54
+
+Staatspersonal – R
+
+122.70.11
+
+3
+
+Vorbehalten bleibt die Eröffnung eines Verfahrens zur Auflösung des
 Dienstverhältnisses gemäss Artikel 49 ff. HPR vor Inkrafttreten des neuen
 StPG; in diesem Fall richtet sich das Verfahren nach den Vorschriften des
 HPR, auch nach Inkrafttreten des neuen StPG.
@@ -2743,14 +2768,7 @@ StPG gültigen Anstellungsverfügung oder im Vertrag vorgesehenen
 Kündigungsfristen und das Ende des Dienstverhältnisses bleiben in Kraft.
 2 Die Vertragsverlängerung richtet sich nach den Bestimmungen des neuen
 StPG, insbesondere nach den Artikeln 30 und 36.
-
-54
-
-Staatspersonal – R
-
 Art. 148
-
-122.70.11
 
 Personal in einem besonderen Dienstverhältnis
 
@@ -2765,7 +2783,15 @@ Art. 149
 1 Die Dienstjahre, die das nach dem alten StPG angestellte Personal vor
 dem 1. Januar 2003 geleistet hat, werden gemäss altem StPG berechnet.
 Der Absatz 3 bleibt vorbehalten.
+
+55
+
+Staatspersonal – R
+
+122.70.11
+
 2 Für die Berechnung der Dienstjahre des Personals, das nicht nach dem
+
 alten StPG angestellt wurde, werden alle Dienstjahre berücksichtigt, die seit
 dem 1. Januar 1994 ohne Unterbrechung von mehr als zwei Monaten
 geleistet wurden.
@@ -2776,7 +2802,6 @@ Unterbrechung von mehr als zwei Monaten in einem anderen
 Dienstverhältnis geleisteten Dienstjahre den bereits anerkannten
 Dienstjahren hinzugerechnet. Sie begründen jedoch keinen Anspruch auf
 die Treueprämie.
-
 3. Stellengarantie
 Art. 150
 1 Die Stellengarantie im Sinne von Artikel 33 entspricht dem in der
@@ -2790,12 +2815,6 @@ Gegebenenfalls kommen die Artikel 33 und 34 zur Anwendung.
 3 Das teilzeitbeschäftigte Lehrpersonal hat in keinem Fall Anspruch auf
 eine Beibehaltung der Unterrichtszeit über das laufende Schuljahr hinaus.
 Artikel 33 Abs. 1 Bst. d und e ist anwendbar.
-55
-
-Staatspersonal – R
-
-122.70.11
-
 4. Wechsel von der BVG-Vorsorgeregelung zur PensionsVorsorgeregelung
 Art. 151
 1 Die in der BVG-Vorsorgeregelung versicherten Mitarbeiterinnen und
@@ -2807,16 +2826,18 @@ auf den 1. Januar 2003 in die Pensions-Vorsorgeregelung überführt.
 3 Die Mitarbeiterinnen und Mitarbeiter, die sich nach Artikel 42 des
 Gesetzes über die Pensionskasse des Staatspersonals in die Pensionskasse
 einkaufen müssen, können in der BVG-Vorsorgeregelung bleiben. Die
+56
+
+Staatspersonal – R
+
+122.70.11
+
 Pensionskasse teilt der Mitarbeiterin oder dem Mitarbeiter die Höhe der
 obligatorischen Einkaufssumme mit und setzt ihr oder ihm eine
 Bedenkfrist.
 5. Wechsel zum neuen Gehaltssystem
-Art. 152
-
-Festsetzung des Gehalts in der neuen allgemeinen Gehaltsskala
-
+Art. 152 Festsetzung des Gehalts in der neuen allgemeinen Gehaltsskala
 1 Am 1. Januar 2004 erfolgt der Wechsel von der alten Gehaltsskala zur
-
 neuen allgemeinen Gehaltsskala nach den folgenden Grundsätzen:
 a) War das bisherige Gehalt in der Funktionsklasse festgesetzt, so wird
 das neue Gehalt in der neuen allgemeinen Gehaltsskala in der
@@ -2834,14 +2855,7 @@ Gehaltsskala in der entsprechenden Klasse festgesetzt, und zwar auf der
 dem bisherigen Gehalt am nächsten liegenden höheren Gehaltsstufe.
 2 Die Gewährung der jährlichen Gehaltserhöhung gemäss den Artikeln
 103–106 StPR erfolgt nach dem Wechsel gemäss Absatz 1.
-
-56
-
-Staatspersonal – R
-
 Art. 153
-
-122.70.11
 
 Festsetzung des Gehalts in der neuen Sondergehaltsskala
 
@@ -2859,7 +2873,14 @@ Klasse festgesetzt, so wird das neue Gehalt in der neuen allgemeinen
 Gehaltsskala in der ordentlichen für die Funktion vorgesehenen Klasse
 festgesetzt, und zwar auf der dem bisherigen Gehalt am nächsten
 liegenden höheren Gehaltsstufe.
+57
+
+Staatspersonal – R
+
+122.70.11
+
 2
+
 Sieht der Anstellungsvertrag einen Anspruch auf jährliche
 Gehaltserhöhung vor, so wird diese nach dem Wechsel gemäss Absatz 1
 nach den Artikeln 103–106 dieses Reglements gewährt.
@@ -2889,28 +2910,24 @@ Mitarbeiter geschuldeten Treueprämie wird auf diesem Stand eingefroren.
 Abhängigkeit vom durchschnittlichen jährlichen Beschäftigungsgrad.
 3 Solange das Gehalt jedes Jahr nach Artikel 93 dieses Reglements erhöht
 wird, wird der Betrag der Treueprämie um die Hälfte des Betrags der
-
-57
-
-122.70.11
-
-Staatspersonal – R
-
 Erhöhung gekürzt. Die Kürzung wird im Verhältnis zum
 Beschäftigungsgrad der Mitarbeiterin oder des Mitarbeiters berechnet.
 11. KAPITEL
 Schlussbestimmungen
-Art. 156
-
-Aufhebung bisherigen Rechts
-
+Art. 156 Aufhebung bisherigen Rechts
 1 Das Reglement vom 10. Juli 1985 für das Staatspersonal (altes StPR; SGF
-
 122.70.11) wird aufgehoben, unter Vorbehalt der folgenden
 Bestimmungen: die Artikel 135–145 gelten weiter bis zum Inkrafttreten der
 Verordnungen über die Weiterbildung und über die Einführung eines
 Systems zur Förderung von Erfindungen und Vorschlägen des Personals.
 2 Aufgehoben werden auch:
+
+58
+
+122.70.11
+
+Staatspersonal – R
+
 a) das Reglement vom 23. April 1991 über das Dienstverhältnis des
 Hilfspersonals und des vorübergehend angestellten Personals (SGF
 122.70.42);
@@ -2919,7 +2936,10 @@ Anstellung des Personals, das dem Gesetz über das Dienstverhältnis des
 Staatspersonals nicht unterstellt ist (SGF 122.70.41);
 c) der Beschluss vom 17. November 1981 über das privatrechtlich
 angestellte Reinigungspersonal (SGF 122.70.53).
-Art. 157 Inkrafttreten
+Art. 157
+
+Inkrafttreten
+
 Dieses Reglement tritt am 1. Januar 2003 in Kraft, mit Ausnahme der
 Artikel 36 und 76–157, die am 1. Januar 2004 in Kraft treten.
 
@@ -2973,18 +2993,24 @@ pro Arbeitstag
 
 0,1154
 
-58
-
-122.70.11
-
-Staatspersonal – R
-
 Bei der Berechnung des Ferienanspruchs gemäss oben stehender Tabelle
 wird das Ergebnis auf den nächsten Halbtag aufgerundet.
 
 ANHANG II
 Berechnungstabelle für die Kilometerentschädigung (Art.
 126)
+
+Gefahrene km für Dienstfahrten
+seit Kalenderjahrbeginn
+
+Rp. pro km
+(Stand am 01.01.2011)
+
+59
+
+122.70.11
+
+Staatspersonal – R
 
 Gefahrene km für Dienstfahrten
 seit Kalenderjahrbeginn
@@ -3080,12 +3106,6 @@ Index November 2007
 
 Index November 2007
 
-59
-
-122.70.11
-
-Staatspersonal – R
-
 Nachts, an Sonntagen und dienstfreien Tagen geleistete Überstunden
 (Art. 51)
 – Je Stunde
@@ -3102,7 +3122,21 @@ Entschädigung für Pikettdienst (Art. 57)
 Index November 2010
 
 Entschädigung für Präsenzdienst (Art. 58)
-– Für jede in der Nacht
+– Für
+
+jede
+
+in
+
+der
+
+Nacht
+60
+
+122.70.11
+
+Staatspersonal – R
+
 geleistete Stunde
 – Für jede am Tag geleistete
 Stunde
@@ -3153,12 +3187,6 @@ Stand am 1.1.2000
 Entschädigungen für die Verpflegung am Arbeitsort
 1. Entschädigung für ein Mittagessen bei Tagesarbeit mit mobilem
 Arbeitsort (Art.129a)
-60
-
-122.70.11
-
-Staatspersonal – R
-
 – ausserhalb eines
 Restaurants
 20 Franken
@@ -3174,10 +3202,20 @@ Stand am 1.1.2000
 Nachtarbeit
 4 Franken
 Stand am 1.1.2007
+
+61
+
+122.70.11
+
+Staatspersonal – R
+
 – Hauptmahlzeit bei
 Nachtarbeit
+
 11.50 Fr.
+
 Stand am 1.1.2007
+
 Dienstentschädigung der Fachleute für Justizvollzug beim Amt für
 Gefängnisse (Art. 136)
 – Für die Fachleute für
@@ -3197,7 +3235,7 @@ Wildhüter-Fischereiaufseher (Art. 137)
 
 Index November 2007
 
-61
+62
 
 Staatspersonal – R
 
@@ -3234,4 +3272,4 @@ Die in den Artikel 143 und 144 vorgesehenen Entscheide werden nach
 Stellungnahme durch die ständige beratende Kommission für
 Personalfragen und auf Antrag der betreffenden Direktion getroffen.
 
-62
+63
