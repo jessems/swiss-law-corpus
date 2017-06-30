@@ -3,16 +3,17 @@ jurisdiction: "LU"
 number: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/58908/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/58911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11145"
 format: "pdf"
 ---
 
 Nr. 820a
 Personalreglement
-für das Luzerner Kantonsspital
-vom 20. November 2007 (Stand 1. Januar 2016)
+für das Luzerner Kantonsspital *
+(Personalreglement LUKS)
+vom 20. November 2007 (Stand 1. Juli 2017)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -79,7 +80,8 @@ Die Mitarbeitenden des LUKS sind eigenverantwortliche Persönlichkeiten, die
 selbständig mitdenken, im Sinne des Luzerner Kantonsspitals handeln und eine
 hohe Leistungsbereitschaft zeigen. Sie sind gesprächsbereit, konfliktfähig und offen für Neues. Sie nutzen den ihnen zur Verfügung gestellten Freiraum und nehmen ihre Verantwortung wahr.
 c.
-Das LUK ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So können
+Das LUKS ist ein fairer und verlässlicher Arbeitgeber, der den Mitarbeitenden
+herausfordernde Arbeit zu attraktiven Anstellungsbedingungen bietet. So können
 kompetente Mitarbeitende gewonnen und erhalten werden.
 d.
 Das LUKS pflegt einen kooperativen Führungsstil. Die Zusammenarbeit basiert
@@ -104,7 +106,8 @@ ein Gleichgewicht zwischen Beruf und Freizeit.
 k.
 Das LUKS unterstützt die Eingliederung von Mitarbeitenden mit reduzierter Leistungsfähigkeit.
 l.
-Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen.
+Das LUKS sorgt dafür, dass Frauen und Männer die gleichen Chancen für die
+berufliche Entwicklung haben. Auf Mitarbeitende, die Familienpflichten wahrnehmen, wird im Rahmen der betrieblichen Möglichkeiten Rücksicht genommen.
 
 Nr. 820a
 
@@ -140,6 +143,20 @@ Praktika mit Ausbildungsvereinbarungen,
 e.
 Belegärztinnen und -ärzte sowie Médecins adjoints.
 
+§ 3a *
+
+Arbeitszeit
+Die allgemeine wöchentliche Arbeitszeit der Angestellten im Vollamt beträgt im
+Jahresdurchschnitt 42 Stunden, die allgemeine tägliche Arbeitszeit 8,4 Stunden.
+1
+
+2
+
+Bei besoldeten Abwesenheiten, insbesondere bei Arbeitsverhinderung infolge Krankheit oder Unfall bei Schichtarbeit und bei Arbeit nach Dienstplan (inklusive Kompensationstagen), werden pro Tag maximal 8,4 Stunden und pro Halbtag 4,2 Stunden angerechnet.
+3
+
+Vorbehalten bleiben die Sonderbestimmungen für Ärztinnen und Ärzte in Anhang 1.
+
 4 Rechte
 § 4
 
@@ -147,6 +164,10 @@ Dienstaltersgeschenk
 Die Angestellten erhalten nach 10 und 15 Dienstjahren 5 Arbeitstage, nach 20, 25 und
 35 Dienstjahren 10 Arbeitstage sowie nach 30 und 40 Dienstjahren 20 Arbeitstage besoldeten Urlaub. In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen in Form von Geld ausgerichtet werden.
 1
+
+4
+
+Nr. 820a
 
 2
 
@@ -165,10 +186,6 @@ auf das Dienstaltersgeschenk.
 § 4b *
 
 …
-
-4
-
-Nr. 820a
 
 § 4c *
 
@@ -192,7 +209,11 @@ ab 50
 29 Arbeitstage
 ab 60
 34 Arbeitstage
+1bis
+Auszubildende in einem Lehrverhältnis oder in einem Praktikumsverhältnis haben
+unabhängig vom Alter einen Ferienanspruch von 29 Arbeitstagen. *
 2
+
 Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs bis
 Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
 3
@@ -216,6 +237,10 @@ Ein unbesoldeter Urlaub ist grundsätzlich nur für die (Mindest-)Dauer einer Wo
 Interesse und stehen keine betrieblichen Gründe dagegen, kann ausnahmsweise unbesoldeter Urlaub von einzelnen Tagen von der vorgesetzten Stelle beantragt werden.
 1
 
+Nr. 820a
+
+5
+
 § 4g *
 
 Arbeitszeitsaldo
@@ -231,10 +256,6 @@ bewilligen. *
 3
 
 Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit den Angestellten unbesoldeten Urlaub bewilligen.
-
-Nr. 820a
-
-5
 
 § 4h *
 
@@ -277,6 +298,10 @@ geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals ve
 die Anteile.
 1
 
+6
+
+Nr. 820a
+
 2
 
 Der Direktor oder die Direktorin wählt auf Amtsdauer eine Fonds-Kommission. Diese
@@ -287,15 +312,6 @@ einer Vertretung des zuständigen Bereiches.
 Die Fonds-Kommission begutachtet die Hilfsgesuche und stellt Antrag. Über Gesuche
 um Leistungen bis 10 000 Franken entscheidet die HR-Abteilung, bis 50 000 Franken
 der Direktor oder die Direktorin und über höhere Leistungen der Spitalrat. Die Entscheide werden von der HR-Abteilung vollzogen.
-
-5
-
-Gemäss Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 10), wurde
-in den §§ 6, 11 und 12 die Bezeichnung «Personaldienst» durch «HR-Abteilung» ersetzt.
-
-6
-
-Nr. 820a
 
 § 7
 
@@ -316,7 +332,8 @@ den zukünftigen Erwerbsmöglichkeiten.
 § 8
 
 Personalkommission und Personalorganisationen
-Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Personalkommission, deren Mitglieder Mitarbeitende des Luzerner Kantonsspitals sind, gewährleistet.
+Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Personalkommission, deren Mitglieder Mitarbeitende des Luzerner Kantonsspitals sind,
+gewährleistet.
 1
 
 2
@@ -332,8 +349,17 @@ Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die
 § 10
 1
 
+5
+
 Besondere Versicherung für leitende Angestellte
 Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
+
+Gemäss Änderung vom 19. Dezember 2013, in Kraft seit dem 1. Januar 2014 (G 2014 10), wurde
+in den §§ 6, 11 und 12 die Bezeichnung «Personaldienst» durch «HR-Abteilung» ersetzt.
+
+Nr. 820a
+
+7
 
 § 10a *
 
@@ -347,10 +373,6 @@ Besondere Bestimmungen zum Besoldungssystem
 Die Löhne innerhalb einer Lohnklasse werden im Rahmen der verfügbaren Mittel in einem Lohnband leistungs- und erfahrungsabhängig gestreut. Der Spitalrat kann die Steigerung des Lohnbandes bis maximal 28,75 Prozent festlegen. Diese ist abhängig von der
 Zunahme der nutzbaren Erfahrung. Es bestehen 25 degressiv zunehmende Erfahrungsstufen.
 1
-
-Nr. 820a
-
-7
 
 § 10c *
 
@@ -392,6 +414,10 @@ Leistungszulage
 Den Angestellten kann eine Leistungszulage bis zu 25 Prozent des Lohns für ausserordentliche Leistungen, welche nicht bereits mit der individuellen Lohnanpassung abgegolten sind, ausgerichtet werden.
 1
 
+8
+
+Nr. 820a
+
 2
 
 Die Zulage ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet
@@ -406,10 +432,6 @@ Den Angestellten kann bei ausserordentlichem Engagement oder Erfolg eine Anerken
 2
 
 Die Anerkennung ist ereignisbezogen und kann zu einem beliebigen Zeitpunkt ausgerichtet werden.
-
-8
-
-Nr. 820a
 
 6 Zuständigkeit
 § 11
@@ -453,8 +475,10 @@ Nr. 820a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 3
 § 1 Abs. 4
+§ 3a
 § 4a
 § 4a
 § 4b
@@ -462,6 +486,7 @@ Erlass
 § 4c
 § 4c
 § 4d
+§ 4d Abs. 1bis
 § 4e
 § 4f
 § 4g
@@ -481,8 +506,10 @@ Anhang 1
 
 Beschlussdatum
 20.11.2007
+27.04.2017
 18.06.2015
 18.06.2015
+27.04.2017
 08.11.2012
 18.06.2015
 08.11.2012
@@ -490,6 +517,7 @@ Beschlussdatum
 08.11.2012
 18.06.2015
 08.11.2012
+27.04.2017
 08.11.2012
 08.11.2012
 08.11.2012
@@ -509,8 +537,10 @@ Beschlussdatum
 
 Inkrafttreten
 01.01.2008
+01.07.2017
 01.01.2016
 01.01.2016
+01.07.2017
 01.07.2013
 01.01.2016
 01.07.2013
@@ -518,6 +548,7 @@ Inkrafttreten
 01.01.2013
 01.01.2016
 01.01.2013
+01.07.2017
 01.01.2013
 01.01.2013
 01.01.2013
@@ -537,14 +568,17 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -565,8 +599,10 @@ Inhalt geändert
 
 Fundstelle G
 G 2007 574
+G 2017-056
 G 2015 217
 G 2015 217
+G 2017-056
 G 2012 312
 G 2015 217
 G 2012 312
@@ -574,6 +610,7 @@ G 2015 217
 G 2012 312
 G 2015 217
 G 2012 312
+G 2017-056
 G 2012 312
 G 2012 312
 G 2012 312
@@ -623,6 +660,9 @@ Beschlussdatum
 18.06.2015
 18.06.2015
 18.06.2015
+27.04.2017
+27.04.2017
+27.04.2017
 
 Inkrafttreten
 01.01.2008
@@ -651,6 +691,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2017
+01.07.2017
+01.07.2017
 
 Element
 Erlass
@@ -679,6 +722,9 @@ Anhang 1
 § 10f
 § 10g
 Anhang 1
+Erlasstitel
+§ 3a
+§ 4d Abs. 1bis
 
 Änderung
 Erstfassung
@@ -707,6 +753,9 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2007 574
@@ -735,6 +784,9 @@ G 2015 217
 G 2015 217
 G 2015 217
 G 2015 217
+G 2017-056
+G 2017-056
+G 2017-056
 
 Nr. 820a-A1
 
