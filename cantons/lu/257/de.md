@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "257"
 title: "Verordnung über die Prüfung der Notare"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/257/versions/2743/show_as_json"
+version: "2017-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/257/versions/3080/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10495"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung der Notare
 
-vom 24.11.1973 (Stand 01.06.2013)
+vom 24.11.1973 (Stand 01.07.2017)
 
 Das Obergericht des Kantons Luzern,
 
@@ -36,9 +36,9 @@ beschliesst:
 <sup>3</sup> Dem Gesuch sind beizulegen:
 
 - a. der Ausweis, dass der Bewerber ein kantonales Anwaltspatent oder das luzernische Fähigkeitszeugnis als Gemeindeschreiber besitzt,
-- b. der Ausweis der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+- b. \* der Nachweis über die Bezahlung der Prüfungsgebühr.
 
-<sup>4</sup> Das Kantonsgericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten der Prüfungskommission.
+<sup>4</sup> Der Präsident der Prüfungskommission entscheidet über das Gesuch. \*
 
 ###### § 3 Prüfungsfächer
 
@@ -119,6 +119,8 @@ V XVIII 778
 | Erlass | 24.11.1973 | 01.01.1974 | Erstfassung | V XVIII 778 |
 | § 2 Abs. 1 | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
 | § 2 Abs. 2 | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
+| § 2 Abs. 3, b. | 12.06.2017 | 01.07.2017 | geändert | G 2017-068 |
+| § 2 Abs. 4 | 12.06.2017 | 01.07.2017 | geändert | G 2017-068 |
 | § 3 Abs. 1, a. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
 | § 3 Abs. 1, c., 2. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
 | § 3 Abs. 1, c., 4. | 03.11.1997 | 01.01.1998 | geändert | G 1997 376 |
@@ -149,6 +151,8 @@ V XVIII 778
 | 03.11.1997 | 01.01.1998 | § 4a | eingefügt | G 1997 376 |
 | 18.05.2005 | 01.07.2005 | § 6 Abs. 2 | geändert | G 2005 120 |
 | 31.03.2008 | 01.01.2009 | § 7 | geändert | G 2008 141 |
+| 12.06.2017 | 01.07.2017 | § 2 Abs. 3, b. | geändert | G 2017-068 |
+| 12.06.2017 | 01.07.2017 | § 2 Abs. 4 | geändert | G 2017-068 |
 
 [^1]: SRL Nr. 255
 [^2]: SRL Nr. 255
