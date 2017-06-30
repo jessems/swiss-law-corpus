@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.211"
 title: "Verordnung zum Kulturgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/5394/de"
+version: "2017-07-01"
+source: "https://www.lexfind.ch/tolv/5396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1441"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Kulturgesetz (VKG)
-Vom 4. November 2009 (Stand 1. Januar 2017)
+Vom 4. November 2009 (Stand 1. Juli 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10 Abs. 2, 16 Abs. 2, 27 Abs. 3, 43 Abs. 3, 47 Abs. 4 und 55 des
@@ -56,7 +56,6 @@ durch Werk, Tätigkeit oder in anderer Weise mit dem Kulturleben im Kanton
 in besonderer Beziehung stehen.
 § 3
 Förderkriterien
-1
 Die Kulturförderung durch den Kanton erfolgt nach folgenden qualitativen und
 kulturpolitischen Kriterien:
 a)
@@ -78,6 +77,8 @@ angemessene Kulturvermittlung.
 Über Anwendung und Gewichtung der einzelnen Kriterien in den Förderbereichen
 beziehungsweise bei einzelnen Fördermassnahmen entscheiden die zuständigen
 Gremien. Sie können weitere Kriterien ergänzend anwenden.
+1
+
 § 4
 Kriterien zur Feststellung der kantonalen Bedeutung
 1
@@ -294,9 +295,10 @@ Bibliotheken anschliessen.
 
 § 18
 Zusammenarbeit bei Archivierung
-1
 Die langfristige Archivierung von gedruckten und elektronischen Publikationen
 kann in Zusammenarbeit mit anderen Institutionen erfolgen.
+1
+
 § 19
 
 Bibliothekskommission
@@ -393,13 +395,15 @@ aufgehende Bauten und Bauteile aus Mittelalter und Neuzeit,
 h)
 Fundgegenstände insbesondere aus Stein, Metall, Ton, Glas, Knochen, Leder
 oder Holz.
+
 § 24
 Aufgaben von Denkmalpflege und Archäologie
-1
 Denkmalpflege bezweckt die Erforschung, Dokumentation, Erhaltung, Restaurierung und Pflege von Baudenkmälern und beweglichen Kulturgütern sowie den Umgebungsschutz bei Baudenkmälern.
 2
 Archäologie bezweckt die Erforschung, Dokumentation, Erhaltung, Restaurierung,
 Pflege, Ausstellung und in besonderen Fällen die Rekonstruktion von archäologischen Hinterlassenschaften sowie den Umgebungsschutz bei archäologischen Stätten.
+1
+
 § 25
 Kommission für Denkmalpflege und Archäologie
 1
@@ -491,11 +495,34 @@ beweglichen archäologischen Objekte im Eigentum des Kantons.
 Bei den geschützten archäologischen Stätten enthält das Inventar eine Beschreibung der Stätten. Zusätzlich können Angaben zum Schutzumfang, zu den getroffenen Schutzvorkehrungen und Nutzungsbeschränkungen sowie zum Umgebungsschutz gemacht werden.
 1
 
+§ 30a * Archäologische Fundstellenkarte
+1
+Die archäologische Fundstellenkarte umfasst Teile des Inventars der archäologischen Hinterlassenschaften,
+a)
+die bei raumwirksamen Tätigkeiten und Bauvorhaben zu berücksichtigen sind,
+und
+b)
+an denen aus historischen oder wissenschaftlichen Gründen ein Interesse der
+Öffentlichkeit besteht.
+2
+Die archäologische Fundstellenkarte erleichtert insbesondere die
+a)
+Prüfung von Bauvorhaben bezüglich der Gefährdung von archäologischen
+Hinterlassenschaften,
+b)
+Wahrnehmung der Meldepflicht gemäss § 41 KG.
+3
+Die archäologische Fundstellenkarte ist elektronisch öffentlich zugänglich.
 § 31
 Archäologische Untersuchungen
 1
 Archäologische Untersuchungen sind wissenschaftliche Ausgrabungen und Untersuchungen an archäologischen Hinterlassenschaften. Als archäologische Untersuchung gilt auch das systematische Suchen nach beweglichen archäologischen Objekten.
+
+10
+
+495.211
 2
+
 Archäologische Untersuchungen haben zum Ziel, Stätten zu erkennen und Bodenfunde zu bergen, diese zu dokumentieren sowie historische und wissenschaftliche
 Erkenntnisse zu gewinnen.
 3
@@ -508,15 +535,11 @@ Bei archäologischen Untersuchungen durch Dritte sind Eigentum und Urheberrechte
 Weitere Bestimmungen
 1
 Die Bestimmungen der §§ 27–29 finden bei den archäologischen Hinterlassenschaften analog Anwendung.
-
-10
-
-495.211
 § 33
 Ausfuhr aus der Schweiz
-1
 Bewegliche archäologische Objekte im Eigentum des Kantons dürfen nur von der
 Kantonsarchäologie oder mit deren Zustimmung aus der Schweiz ausgeführt werden. Bei Objekten, die für das kulturelle Erbe des Kantons von herausragender Bedeutung sind, ist die Zustimmung des Regierungsrats erforderlich.
+1
 
 4.3. Leistungen des Gemeinwesens
 § 34
@@ -541,7 +564,12 @@ sind die Absätze 5–7. *
 2
 Die kantonale Denkmalpflege stuft die Bedeutung der Objekte ein. Maximal können 12 Punkte vergeben werden. Kriterien sind dabei die künstlerische, historische,
 volkskundliche, typologische und ortsbildliche Bedeutung.
+
+11
+
+495.211
 3
+
 Als denkmalpflegerische Mehrkosten gelten der denkmalpflegerisch bedingte
 Aufwand für Substanz erhaltende Massnahmen. Im Anhang sind die prozentualen
 Anteile an den ausgewiesenen Kosten für die verschiedenen Arbeitsgattungen festgelegt.
@@ -555,10 +583,6 @@ Bei Planungen, Erforschung und Dokumentation sowie beim Erwerb von Baudenkmäler
 7
 Bei Unterhaltsarbeiten einfacher Art können Beiträge bis zu einem Betrag von
 Fr. 3'000.– pauschalisiert werden.
-
-11
-
-495.211
 § 36
 c) Bemessung bei archäologischen Hinterlassenschaften
 Der Beitrag des Kantons an die fachgerecht dokumentierte Restaurierung von archäologischen Hinterlassenschaften, die am Fundort belassen werden, beträgt 50 %
@@ -580,6 +604,7 @@ e) Ausnahmen
 In Härtefällen und Notsituationen kann über die in den §§ 35–37 festgelegten Beitragsansätze hinausgegangen werden.
 § 39
 Zusprechung und Auszahlung
+1
 Das Departement BKS ist im Rahmen der beschlossenen Verpflichtungskredite
 und der beschlossenen Budgetmittel zuständig für die Zusprechung, Bemessung und
 Auszahlung der Beiträge im Einzelfall. *
@@ -587,22 +612,22 @@ Auszahlung der Beiträge im Einzelfall. *
 Die Beitragszusprechung verliert ihre Gültigkeit, wenn mit den Arbeiten nicht
 innerhalb von zwei Jahren seit Zusprechung begonnen wird oder die Abrechnung
 oder die verlangte Dokumentation nicht innerhalb von drei Jahren nach Fertigstellung der Arbeiten eingereicht wird.
+12
+
+495.211
 3
+
 Die Auszahlung der zugesprochenen Beiträge erfolgt in der Regel in einer einmaligen Zahlung nach anerkannter Abrechnung und Ablieferung der verlangten Dokumentation.
 4
 Bei grösseren Vorhaben können die Beiträge auf mehrere Jahre verteilt zugesprochen und Akontozahlungen gemäss Baufortschritt geleistet werden.
-1
 
 4.4. Weitere Bestimmung
 § 40
 Anmerkung im Nutzungsplan
-Die Gemeinden nehmen die archäologischen Stätten und die vom Kanton unter
-Schutz gestellten Baudenkmäler als Informationsinhalt in den kommunalen Nutzungsplan auf.
+Die Gemeinden nehmen die vom Kanton unter Schutz gestellten Baudenkmäler
+und archäologischen Stätten als Informationsinhalt in den kommunalen Nutzungsplan auf. *
 1
 
-12
-
-495.211
 5. Schlussbestimmung
 § 41
 Publikation und Inkrafttreten
@@ -632,6 +657,8 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
+17.05.2017
+17.05.2017
 
 14
 
@@ -644,6 +671,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2017
+01.07.2017
 
 Element
 § 39 Abs. 1
@@ -654,6 +683,8 @@ Element
 § 35 Abs. 1
 § 35 Abs. 6
 Anhang 1
+§ 30a
+§ 40 Abs. 1
 
 Änderung
 geändert
@@ -664,6 +695,8 @@ eingefügt
 geändert
 geändert
 Inhalt geändert
+eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2013/1-17
@@ -674,6 +707,8 @@ AGS 2016/7-46
 AGS 2016/7-46
 AGS 2016/7-46
 AGS 2016/7-46
+AGS 2017/5-30
+AGS 2017/5-30
 
 495.211
 
@@ -683,9 +718,11 @@ Element
 § 14 Abs. 1, lit. f)
 § 14 Abs. 1, lit. f)
 § 14 Abs. 1, lit. g)
+§ 30a
 § 35 Abs. 1
 § 35 Abs. 6
 § 39 Abs. 1
+§ 40 Abs. 1
 Anhang 1
 
 Beschluss
@@ -693,9 +730,11 @@ Beschluss
 09.12.2015
 09.11.2016
 09.11.2016
+17.05.2017
 09.11.2016
 09.11.2016
 05.12.2012
+17.05.2017
 09.11.2016
 
 Inkrafttreten
@@ -703,9 +742,11 @@ Inkrafttreten
 01.08.2016
 01.01.2017
 01.01.2017
+01.07.2017
 01.01.2017
 01.01.2017
 01.08.2013
+01.07.2017
 01.01.2017
 
 Änderung
@@ -713,6 +754,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -723,9 +766,11 @@ AGS 2016/3-13
 AGS 2016/3-13
 AGS 2016/7-46
 AGS 2016/7-46
+AGS 2017/5-30
 AGS 2016/7-46
 AGS 2016/7-46
 AGS 2013/1-17
+AGS 2017/5-30
 AGS 2016/7-46
 
 15
