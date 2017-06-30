@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "575a"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2017-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/2949/show_as_json"
+version: "2017-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/575a/versions/3133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9843"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
 (Stipendienverordnung)
 
-vom 20.05.2014 (Stand 01.01.2017)
+vom 20.05.2014 (Stand 01.07.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
 gestützt auf die §§ 4 Absatz 1, 9 Absatz 1, 10 Absatz 4, 13 Absatz 2, 14 Absatz 5, 17 Absatz 4, 19 Absatz 2, 20 Absatz 5, 21 und 22 Absatz 2 des Gesetzes über Ausbildungsbeiträge vom 4. November 2013[^1],
 
-auf Antrag des Bildungs-und Kulturdepartementes,
+auf Antrag des Bildungs- und Kulturdepartementes,
 
 beschliesst:
 
@@ -161,9 +161,9 @@ beschliesst:
 
 <sup>1</sup> Vom Differenzbetrag zwischen den finanziellen Mitteln und den anerkannten Ausgaben werden zur Berechnung der zumutbaren Elternleistung ein pauschaler und ein prozentualer Freibetrag abgezogen.
 
-<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 10 400 Franken und einem Zuschlag von 2000 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. \*
+<sup>2</sup> Der pauschale Freibetrag besteht aus einem Grundbetrag von 4200 Franken und einem Zuschlag von 800 Franken für jedes unterhaltsberechtigte Kind. Werden für die Eltern zwei Familienbudgets erstellt, wird der pauschale Freibetrag je hälftig angerechnet. \*
 
-<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 25 Prozent reduziert.
+<sup>3</sup> Nach Abzug des pauschalen Freibetrags wird der absolute Betrag des Restbetrags um 20 Prozent reduziert. \*
 
 ###### § 18 Zumutbare Elternleistung
 
@@ -199,8 +199,8 @@ beschliesst:
 
 <sup>3</sup> Der Person in Ausbildung wird in jedem Fall ein jährlicher Mindesterwerb angerechnet:
 
-- a. für die Erstausbildung auf Sekundarstufe II
-- b. für alle übrigen Ausbildungen
+- a. \* für die Erstausbildung auf Sekundarstufe II
+- b. \* für alle übrigen Ausbildungen
 
 <sup>4</sup> Für die Einkommensanrechnung einer Ehegattin oder eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners sowie einer Konkubinatspartnerin oder eines Konkubinatspartners bei gemeinsamem Haushalt und gemeinsamen Kindern gelten die Absätze 1 und 2 sinngemäss.
 
@@ -302,6 +302,10 @@ beschliesst:
 
 <sup>1</sup> Für am 1. Januar 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. April 2016[^3].
 
+###### § 32b \* Übergangsbestimmung der Änderung vom 27. Juni 2017
+
+<sup>1</sup> Für am 1. Juli 2017 hängige Gesuche gelten die Bestimmungen dieser Verordnung in der Fassung vom 1. Januar 2017[^4].
+
 ###### § 33 Inkrafttreten
 
 <sup>1</sup> Die Verordnung tritt rückwirkend auf den 19. Mai 2014 in Kraft. Sie ist zu veröffentlichen.
@@ -351,7 +355,7 @@ Zur Region 3 gehören alle übrigen Luzerner Gemeinden.
 
 ###### § A1-3 Gesundheitskosten (§ 15)
 
-<sup>1</sup> Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^4] erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
+<sup>1</sup> Es werden die aktuellen, gestützt auf die Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung vom 12. Dezember 1995[^5] erlassenen Richtprämien nach Altersgruppe und Prämienregion angerechnet. Bei ausserkantonalem Wohnsitz gelten die Richtprämien der Prämienregion 2 des Kantons Luzern.
 
 ## A1.2 Pauschalen im Budget der Person in Ausbildung (§§ 20–28)
 
@@ -406,11 +410,16 @@ G 2014 227
 |---|---|---|---|---|
 | Erlass | 20.05.2014 | 19.05.2014 | Erstfassung | G 2014 227 |
 | § 17 Abs. 2 | 20.12.2016 | 01.01.2017 | geändert | G 2016-71 |
+| § 17 Abs. 2 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
+| § 17 Abs. 3 | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
+| § 21 Abs. 3, a. | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
+| § 21 Abs. 3, b. | 27.06.2017 | 01.07.2017 | geändert | K 2017 1877 \| G 2017-078 |
 | § 24 Abs. 3 | 08.03.2016 | 01.04.2016 | eingefügt | G 2016 18 |
 | § 26 Abs. 1 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 27 Abs. 1 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 29 Abs. 2 | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § 32a | 20.12.2016 | 01.01.2017 | eingefügt | G 2016-71 |
+| § 32b | 27.06.2017 | 01.07.2017 | eingefügt | K 2017 1877 \| G 2017-078 |
 | § A1-6 Abs. 1, a. | 08.03.2016 | 01.04.2016 | geändert | G 2016 18 |
 | § A1-7 Abs. 1 | 08.03.2016 | 01.04.2016 | aufgehoben | G 2016 18 |
 | § A1-8 | 08.03.2016 | 01.04.2016 | eingefügt | G 2016 18 |
@@ -429,8 +438,14 @@ G 2014 227
 | 08.03.2016 | 01.04.2016 | § A1-8 | eingefügt | G 2016 18 |
 | 20.12.2016 | 01.01.2017 | § 17 Abs. 2 | geändert | G 2016-71 |
 | 20.12.2016 | 01.01.2017 | § 32a | eingefügt | G 2016-71 |
+| 27.06.2017 | 01.07.2017 | § 17 Abs. 2 | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 17 Abs. 3 | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 21 Abs. 3, a. | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 21 Abs. 3, b. | geändert | K 2017 1877 \| G 2017-078 |
+| 27.06.2017 | 01.07.2017 | § 32b | eingefügt | K 2017 1877 \| G 2017-078 |
 
 [^1]: SRL Nr. 575 (G 2014 217)
 [^2]: G 2003 46 (SRL Nr. 575a)
 [^3]: SRL Nr. 575a, Fassung in Kraft seit dem 1. April 2016 (G 2016 18)
-[^4]: SRL Nr. 866a
+[^4]: SRL Nr. 575a, Fassung in Kraft seit dem 1. Januar 2017 (G 2016-71)
+[^5]: SRL Nr. 866a
