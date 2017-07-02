@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20130503/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20130503-de-pdf-a.pdf"
+version: "2017-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20170703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20170703-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 3. Mai 2013)
+(Stand am 3. Juli 2017)
 
 Die Vertragsparteien,
 in dem Wunsch, den Rechtsschutz für ausübende Künstler und Hersteller von Tonträgern in möglichst wirksamer und gleichmässiger Weise fortzuentwickeln und
@@ -616,7 +616,7 @@ die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt mutatis mutandis
 
 WIPO-Vertrag über Darbietungen und Tonträger
 
-Geltungsbereich am 3. Mai 20135
+Geltungsbereich am 3. Juli 20175
 Vertragsstaaten
 
 Ratifikation
@@ -626,6 +626,7 @@ Nachfolgeerklärung (N)
 Inkrafttreten
 
 Albanien
+Algerien
 Argentinien
 Armenien
 Aserbaidschan
@@ -636,6 +637,7 @@ Belgien*
 Benin
 Bosnien und Herzegowina
 Botsuana
+Brunei
 Bulgarien
 Burkina Faso
 Chile*
@@ -664,6 +666,8 @@ Italien
 
 17. Mai
 2001 B
+31. Oktober
+2013 B
 19. November 1999
 6. Dezember 2004 B
 11. Januar
@@ -681,6 +685,8 @@ Italien
 2009 B
 27. Oktober
 2004 B
+2. Februar
+2017 B
 29. März
 2001 B
 19. Juli
@@ -722,6 +728,8 @@ Italien
 
 20. Mai
 2002
+31. Januar
+2014
 20. Mai
 2002
 6. März
@@ -740,6 +748,8 @@ Italien
 25. November 2009
 27. Januar
 2005
+2. Mai
+2017
 20. Mai
 2002
 20. Mai
@@ -793,7 +803,7 @@ Italien
 
 5
 
-AS 2008 2515, 2009 2503, 2010 1457 und 2013 1373.
+AS 2008 2515, 2009 2503, 2010 1457, 2013 1373 und 2017 3725.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -814,6 +824,7 @@ Inkrafttreten
 Jamaika
 Japan*
 Jordanien
+Kanada
 Kasachstan
 Katar
 Kirgisistan
@@ -824,6 +835,7 @@ Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Madagaskar
 Malaysia
 Mali
 Malta
@@ -852,7 +864,6 @@ Serbien
 Singapur*
 Slowakei
 Slowenien
-Spanien
 
 12. März
 2002 B
@@ -860,6 +871,8 @@ Spanien
 2002 B
 24. Februar
 2004 B
+13. Mai
+2014
 12. August
 2004
 28. Juli
@@ -877,6 +890,7 @@ Spanien
 26. Januar
 2001 B
 14. Dezember 2009
+24. November 2014 B
 27. September 2012 B
 22. Oktober
 2001 B
@@ -920,7 +934,6 @@ Spanien
 14. Januar
 2000
 19. November 1999
-14. Dezember 2009
 
 12. Juni
 2002
@@ -928,6 +941,8 @@ Spanien
 2002
 24. Mai
 2004
+13. August
+2014
 12. November 2004
 28. Oktober
 2005
@@ -947,6 +962,8 @@ Spanien
 2002
 14. März
 2010
+24. Februar
+2015
 27. Dezember 2012
 20. Mai
 2002
@@ -1001,8 +1018,6 @@ Spanien
 2002
 20. Mai
 2002
-14. März
-2010
 
 14
 
@@ -1018,6 +1033,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Spanien
 St. Lucia
 St. Vincent und die Grenadinen
 Tadschikistan
@@ -1033,6 +1049,7 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+14. Dezember 2009
 24. November 1999 B
 12. November 2010 B
 24. Mai
@@ -1055,6 +1072,8 @@ Zypern
 14. Dezember 2009
 2. September 2005 B
 
+14. März
+2010
 20. Mai
 2002
 12. Februar
@@ -1081,15 +1100,11 @@ Zypern
 2010
 2. Dezember 2005
 
-*
-
-a
-
-Vorbehalte und Erklärungen
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
 Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen oder
 bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Dieser Vertag gilt nicht für Macau.
+a Dieser Vertag gilt nicht für Macau.
 
 Erklärung
 Schweiz
