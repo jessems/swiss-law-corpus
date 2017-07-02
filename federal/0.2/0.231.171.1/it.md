@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20130503/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20130503-it-pdf-a.pdf"
+version: "2017-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20170703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20170703-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,16 +22,16 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 3 maggio 2013)
+(Stato 3 luglio 2017)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
-artisti interpreti o esecutori e dei produttori di fonogrammi,
+artisti interpreti o esecutori e dei produttori di fonogrammi;
 riconoscendo la necessità di nuove norme internazionali che risolvano in maniera
-adeguata le questioni attinenti agli sviluppi economici, sociali, culturali e tecnologici,
+adeguata le questioni attinenti agli sviluppi economici, sociali, culturali e tecnologici;
 riconoscendo quanto profondamente incidano sulla produzione e sull’utilizzazione
 delle esecuzioni e dei fonogrammi lo sviluppo e la convergenza delle tecnologie
-dell’informazione e della comunicazione,
+dell’informazione e della comunicazione;
 riconoscendo la necessità di istituire un equilibrio fra i diritti degli artisti interpreti o
 esecutori e dei produttori di fonogrammi e un superiore pubblico interesse, in particolare in materia di istruzione, ricerca e accesso all’informazione,
 hanno convenuto quanto segue:
@@ -246,9 +246,8 @@ Diritto di distribuzione
 1. I produttori di fonogrammi hanno il diritto esclusivo di autorizzare la messa a
 disposizione del pubblico dell’originale dei loro fonogrammi o di esemplari dello
 stesso, mediante vendita o altra cessione dei diritti di proprietà.
-2. Nessuna disposizione del presente trattato pregiudica la facoltà delle Parti contraenti di determinare le condizioni in cui la prima vendita o altra cessione dei diritti di
-proprietà del fonogramma originale o di un esemplare dello stesso, con il consenso
-del produttore, esauriscono il diritto di cui al paragrafo 1.
+2. Nessuna disposizione del presente trattato pregiudica la facoltà delle Parti contraenti di determinare le condizioni in cui la prima vendita o altra cessione dei diritti
+di proprietà del fonogramma originale o di un esemplare dello stesso, con il consenso del produttore, esauriscono il diritto di cui al paragrafo 1.
 Art. 13
 
 Diritto di noleggio
@@ -271,8 +270,8 @@ Capo IV
 Disposizioni comuni
 Art. 15
 
-Diritto a un equo compenso per la radiodiffusione
-e la comunicazione al pubblico
+Diritto a un equo compenso per la radiodiffusione e la
+comunicazione al pubblico
 
 1. Quando un fonogramma pubblicato a fini di commercio è utilizzato direttamente
 o indirettamente per la radiodiffusione o per una qualunque comunicazione al pubblico, gli artisti interpreti o esecutori e i produttori di fonogrammi hanno diritto a un
@@ -612,13 +611,14 @@ gestione dei diritti) del presente trattato.
 
 Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
 
-Campo d’applicazione il 3 maggio 20135
+Campo d’applicazione il 3 luglio 20175
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Algeria
 Argentina
 Armenia
 Australia*
@@ -630,8 +630,10 @@ Belgio*
 Benin
 Bosnia ed Erzegovina
 Botswana
+Brunei
 Bulgaria
 Burkina Faso
+Canada
 Ceca, Repubblica
 Cile*
 Cina* a
@@ -654,11 +656,9 @@ Gabon
 Georgia
 Germania*
 Ghana
-Giamaica
-Giappone*
-Giordania
 
 17 maggio
+31 ottobre
 19 novembre
 6 dicembre
 26 aprile
@@ -670,8 +670,10 @@ Giordania
 16 gennaio
 25 agosto
 27 ottobre
+2 febbraio
 29 marzo
 19 luglio
+13 maggio
 10 ottobre
 11 aprile
 9 marzo
@@ -694,15 +696,13 @@ Giordania
 4 luglio
 14 dicembre
 16 novembre
-12 marzo
-9 luglio
-24 febbraio
 
 5
 
 Entrata in vigore
 
 2001 A
+2013 A
 1999
 2004 A
 2007 A
@@ -714,8 +714,10 @@ Entrata in vigore
 2006 A
 2009 A
 2004 A
+2017 A
 2001 A
 1999
+2014
 2001 A
 2001
 2007 A
@@ -738,11 +740,9 @@ Entrata in vigore
 2001 A
 2009
 2012
-2002 A
-2002 A
-2004 A
 
 20 maggio
+31 gennaio
 20 maggio
 6 marzo
 26 luglio
@@ -754,8 +754,10 @@ Entrata in vigore
 16 aprile
 25 novembre
 27 gennaio
+2 maggio
 20 maggio
 20 maggio
+13 agosto
 20 maggio
 20 maggio
 9 giugno
@@ -778,11 +780,9 @@ Entrata in vigore
 20 maggio
 14 marzo
 16 febbraio
-12 giugno
-9 ottobre
-24 maggio
 
 2002
+2014
 2002
 2005
 2007
@@ -794,8 +794,10 @@ Entrata in vigore
 2006
 2009
 2005
+2017
 2002
 2002
+2014
 2002
 2002
 2007
@@ -818,11 +820,8 @@ Entrata in vigore
 2002
 2010
 2013
-2002
-2002
-2004
 
-RU 2008 2515, 2009 2503, 2010 1457 e 2013 1373.
+Completa quelli in RU 2008 2515, 2009 2503, 2010 1457, 2013 1373 e 2017 3725.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -837,6 +836,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Giamaica
+Giappone*
+Giordania
 Grecia
 Guatemala
 Guinea
@@ -851,6 +853,7 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia*
+Madagascar
 Malaysia
 Mali
 Malta
@@ -878,11 +881,10 @@ Serbia
 Singapore*
 Slovacchia
 Slovenia
-Spagna
-Stati Uniti
-Svezia*
-Svizzera*
 
+12 marzo
+9 luglio
+24 febbraio
 14 dicembre
 8 ottobre
 25 febbraio
@@ -897,6 +899,7 @@ Svizzera*
 26 gennaio
 14 dicembre
 20 dicembre
+24 novembre
 27 settembre
 22 ottobre
 14 dicembre
@@ -924,15 +927,14 @@ Svizzera*
 17 gennaio
 14 gennaio
 19 novembre
-14 dicembre
-14 settembre
-14 dicembre
-31 marzo
 
 14
 
 Entrata in vigore
 
+2002 A
+2002 A
+2004 A
 2009
 2002 A
 2002 A
@@ -947,6 +949,7 @@ Entrata in vigore
 2001 A
 2009
 2004 A
+2014 A
 2012 A
 2001 A
 2009 A
@@ -974,11 +977,10 @@ Entrata in vigore
 2005 A
 2000
 1999
-2009
-1999
-2009
-2008
 
+12 giugno
+9 ottobre
+24 maggio
 14 marzo
 8 gennaio
 25 maggio
@@ -993,6 +995,7 @@ Entrata in vigore
 20 maggio
 14 marzo
 20 marzo
+24 febbraio
 27 dicembre
 20 maggio
 14 marzo
@@ -1020,11 +1023,10 @@ Entrata in vigore
 17 aprile
 20 maggio
 20 maggio
-14 marzo
-20 maggio
-14 marzo
-1° luglio
 
+2002
+2002
+2004
 2010
 2003
 2002
@@ -1039,6 +1041,7 @@ Entrata in vigore
 2002
 2010
 2005
+2015
 2012
 2002
 2010
@@ -1066,10 +1069,6 @@ Entrata in vigore
 2005
 2002
 2002
-2010
-2002
-2010
-2008
 
 0.231.171.1
 
@@ -1080,6 +1079,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Spagna
+Stati Uniti
+Svezia*
+Svizzera*
 Tagikistan
 Togo
 Trinidad e Tobago
@@ -1089,6 +1092,10 @@ Ungheria
 Unione europea
 Uruguay
 
+14 dicembre
+14 settembre
+14 dicembre
+31 marzo
 24 maggio
 21 febbraio
 28 agosto
@@ -1100,6 +1107,10 @@ Uruguay
 
 Entrata in vigore
 
+2009
+1999
+2009
+2008
 2011 A
 2003
 2008 A
@@ -1109,6 +1120,10 @@ Entrata in vigore
 2009
 2008
 
+14 marzo
+20 maggio
+14 marzo
+1° luglio
 24 agosto
 21 maggio
 28 novembre
@@ -1118,6 +1133,10 @@ Entrata in vigore
 14 marzo
 28 agosto
 
+2010
+2002
+2010
+2008
 2011
 2003
 2008

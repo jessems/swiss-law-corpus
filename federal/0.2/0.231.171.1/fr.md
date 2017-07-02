@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Traité de l'OMPI du 20 décembre 1996 sur les interprétations et exécutions et les phonogrammes (WPPT) (avec décl.)"
 short: "WPPT"
 lang: "fr"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20130503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20130503-fr-pdf-a.pdf"
+version: "2017-07-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20170703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20170703-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 3 mai 2013)
+(Etat le 3 juillet 2017)
 
 Les Parties contractantes,
 désireuses de développer et d’assurer la protection des droits des artistes interprètes
@@ -39,7 +39,9 @@ général, notamment en matière d’enseignement, de recherche et d’accès à
 sont convenues de ce qui suit:
 
 Chapitre I
+
 Dispositions générales
+
 Art. 1
 
 Rapports avec d’autres conventions
@@ -49,7 +51,10 @@ les Parties contractantes les unes à l’égard des autres en vertu de la Conve
 internationale sur la protection des artistes interprètes ou exécutants, des producteurs
 de phonogrammes et des organismes de radiodiffusion2, faite à Rome le 26 octobre
 1961 (ci-après la «Convention de Rome»).
-
+2. La protection prévue par le présent traité laisse intacte et n’affecte en aucune
+façon la protection du droit d’auteur sur les oeuvres littéraires et artistiques. En
+conséquence, aucune disposition du présent traité ne pourra être interprétée comme
+portant atteinte à cette protection.
 RO 2008 2515; FF 2006 3263
 1
 Art. 1 al. 1 let. b de l’AF du 5 oct. 2007 (RO 2008 2497).
@@ -62,10 +67,6 @@ RS 0.231.171
 
 Droit d’auteur
 
-2. La protection prévue par le présent traité laisse intacte et n’affecte en aucune
-façon la protection du droit d’auteur sur les oeuvres littéraires et artistiques. En
-conséquence, aucune disposition du présent traité ne pourra être interprétée comme
-portant atteinte à cette protection.
 3. Le présent traité n’a aucun lien avec d’autres traités et s’applique sans préjudice
 des droits et obligations découlant de tout autre traité.
 Art. 2
@@ -73,9 +74,6 @@ Art. 2
 Définitions
 
 Aux fins du présent traité, on entend par:
-
-2
-
 a.
 
 «artistes interprètes ou exécutants» les acteurs, chanteurs, musiciens, danseurs et autres personnes qui représentent, chantent, récitent, déclament,
@@ -119,38 +117,39 @@ représentations de sons fixés sur un phonogramme. Aux fins de l’art. 15, le
 terme «communication au public» comprend aussi le fait de rendre audibles
 par le public les sons ou représentations de sons fixés sur un phonogramme.
 
-Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
-
 Art. 3
-
-0.231.171.1
 
 Bénéficiaires de la protection prévue par le présent traité
 
 1. Les Parties contractantes accordent la protection prévue par le présent traité aux
 artistes interprètes ou exécutants et aux producteurs de phonogrammes qui sont
 ressortissants d’autres Parties contractantes.
+
+2
+
+Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
+
+0.231.171.1
+
 2. Par «ressortissants d’autres Parties contractantes» il faut entendre les artistes
 interprètes ou exécutants ou les producteurs de phonogrammes qui répondraient aux
 critères requis pour bénéficier de la protection prévue par la Convention de Rome si
-toutes les Parties contractantes dans le cadre du présent traité étaient des Etats
-contractants au sens de cette convention. En ce qui concerne ces critères de protection, les Parties contractantes appliquent les définitions pertinentes de l’art. 2 du
-présent traité.
+toutes les Parties contractantes dans le cadre du présent traité étaient des Etats contractants au sens de cette convention. En ce qui concerne ces critères de protection,
+les Parties contractantes appliquent les définitions pertinentes de l’art. 2 du présent
+traité.
 3. Toute Partie contractante qui fait usage de la faculté prévue à l’art. 5, al. 3 de la
-Convention de Rome ou, aux fins de l’art. 5 de cette convention, à son art. 17 adresse une notification dans les conditions prévues dans ces dispositions au directeur
-général de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI).
+Convention de Rome ou, aux fins de l’art. 5 de cette convention, à son art. 17
+adresse une notification dans les conditions prévues dans ces dispositions au directeur général de l’Organisation Mondiale de la Propriété Intellectuelle (OMPI).
 Art. 4
 
 Traitement national
 
-1. Chaque Partie contractante accorde aux ressortissants d’autres Parties contractantes, au sens de l’art. 3, al. 2, le traitement qu’elle accorde à ses propres ressortissants
-en ce qui concerne les droits exclusifs expressément reconnus dans le présent traité
-et le droit à rémunération équitable prévu à l’art. 15 de ce traité.
+1. Chaque Partie contractante accorde aux ressortissants d’autres Parties contractantes, au sens de l’art. 3, al. 2, le traitement qu’elle accorde à ses propres ressortissants en ce qui concerne les droits exclusifs expressément reconnus dans le présent
+traité et le droit à rémunération équitable prévu à l’art. 15 de ce traité.
 2. L’obligation prévue à l’al. 1 ne s’applique pas dans la mesure où une autre Partie
 contractante fait usage des réserves autorisées aux termes de l’art. 15, al. 3 du présent traité.
 
-Chapitre II
-Droits des artistes interprètes ou exécutants
+Chapitre II Droits des artistes interprètes ou exécutants
 Art. 5
 
 Droit moral des artistes interprètes ou exécutants
@@ -165,18 +164,17 @@ interprétations ou exécutions, préjudiciables à sa réputation.
 Partie contractante où la protection est réclamée donne qualité. Toutefois, les Parties
 contractantes dont la législation, en vigueur au moment de la ratification du présent
 traité ou de l’adhésion à celui-ci, ne contient pas de dispositions assurant la protection après la mort de l’artiste interprète ou exécutant de tous les droits reconnus en
-3
-
-0.231.171.1
-
-Droit d’auteur
-
 vertu de l’alinéa précédent ont la faculté de prévoir que certains de ces droits ne sont
 pas maintenus après la mort de l’artiste interprète ou exécutant.
 3. Les moyens de recours pour sauvegarder les droits reconnus dans le présent
 article sont réglés par la législation de la Partie contractante où la protection est
 réclamée.
+3
+
+0.231.171.1
 Art. 6
+
+Droit d’auteur
 
 Droits patrimoniaux des artistes interprètes ou exécutants sur leurs
 interprétations ou exécutions non fixées
@@ -223,13 +221,7 @@ des Parties contractantes, même après la distribution de ceux-ci par les artis
 artistes interprètes ou exécutants pour la location de copies de leurs interprétations
 ou exécutions fixées sur phonogrammes peut maintenir ce système à condition que
 la location commerciale de phonogrammes ne compromette pas de manière substantielle les droits exclusifs de reproduction des artistes interprètes ou exécutants.
-4
-
-Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
-
 Art. 10
-
-0.231.171.1
 
 Droit de mettre à disposition des interprétations ou exécutions fixées
 
@@ -237,9 +229,13 @@ Les artistes interprètes ou exécutants jouissent du droit exclusif d’autoris
 la disposition du public, par fil ou sans fil, de leurs interprétations ou exécutions
 fixées sur phonogrammes, de manière que chacun puisse y avoir accès de l’endroit
 et au moment qu’il choisit individuellement.
+4
 
-Chapitre III
-Droits des producteurs de phonogrammes
+Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
+
+0.231.171.1
+
+Chapitre III Droits des producteurs de phonogrammes
 Art. 11
 
 Droit de reproduction
@@ -262,11 +258,13 @@ Art. 13
 Droit de location
 
 1. Les producteurs de phonogrammes jouissent du droit exclusif d’autoriser la
-location commerciale au public de l’original et d’exemplaires de leurs phonogrammes, même après la distribution de ceux-ci par les producteurs eux-mêmes ou avec
-leur autorisation.
+location commerciale au public de l’original et d’exemplaires de leurs phonogrammes, même après la distribution de ceux-ci par les producteurs eux-mêmes ou
+avec leur autorisation.
 2. Nonobstant les dispositions de l’al. 1, une Partie contractante qui appliquait au
 15 avril 1994 et continue d’appliquer un système de rémunération équitable des
-producteurs de phonogrammes pour la location d’exemplaires de leurs phonogrammes peut maintenir ce système à condition que la location commerciale de phonogrammes ne compromette pas de manière substantielle les droits exclusifs de reproduction des producteurs de phonogrammes.
+producteurs de phonogrammes pour la location d’exemplaires de leurs phonogrammes peut maintenir ce système à condition que la location commerciale de
+phonogrammes ne compromette pas de manière substantielle les droits exclusifs de
+reproduction des producteurs de phonogrammes.
 Art. 14
 
 Droit de mettre à disposition des phonogrammes
@@ -275,21 +273,21 @@ Les producteurs de phonogrammes jouissent du droit exclusif d’autoriser la mis
 disposition du public, par fil ou sans fil, de leurs phonogrammes de manière que
 chacun puisse y avoir accès de l’endroit et au moment qu’il choisit individuellement.
 
+Chapitre IV Dispositions communes
+Art. 15
+
+Droit à rémunération au titre de la radiodiffusion et de la
+communication au public
+
+1. Les artistes interprètes ou exécutants et les producteurs de phonogrammes ont
+droit à une rémunération équitable et unique lorsque des phonogrammes publiés à
+
 5
 
 0.231.171.1
 
 Droit d’auteur
 
-Chapitre IV
-Dispositions communes
-Art. 15
-
-Droit à rémunération au titre de la radiodiffusion et de
-la communication au public
-
-1. Les artistes interprètes ou exécutants et les producteurs de phonogrammes ont
-droit à une rémunération équitable et unique lorsque des phonogrammes publiés à
 des fins de commerce sont utilisés directement ou indirectement pour la radiodiffusion ou pour une communication quelconque au public.
 2. Les Parties contractantes peuvent prévoir dans leur législation nationale que la
 rémunération équitable unique doit être réclamée à l’utilisateur par l’artiste interprète ou exécutant ou par le producteur du phonogramme, ou par les deux. Les
@@ -325,12 +323,6 @@ de la fin de l’année où l’interprétation ou exécution a été fixée sur
 2. La durée de la protection à accorder aux producteurs de phonogrammes en vertu
 du présent traité ne doit pas être inférieure à une période de 50 ans à compter de la
 fin de l’année où le phonogramme a été publié ou, à défaut d’une telle publication
-6
-
-Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
-
-0.231.171.1
-
 dans un délai de 50 ans à compter de la fixation du phonogramme, à compter de la
 fin de l’année de la fixation.
 Art. 18
@@ -338,8 +330,15 @@ Art. 18
 Obligations relatives aux mesures techniques
 
 Les Parties contractantes doivent prévoir une protection juridique appropriée et des
-sanctions juridiques efficaces contre la neutralisation des mesures techniques efficaces qui sont mises en oeuvre par les artistes interprètes ou exécutants ou les producteurs de phonogrammes dans le cadre de l’exercice de leurs droits en vertu du présent traité et qui restreignent l’accomplissement, à l’égard de leurs interprétations ou
-exécutions ou de leurs phonogrammes, d’actes qui ne sont pas autorisés par les
+sanctions juridiques efficaces contre la neutralisation des mesures techniques efficaces qui sont mises en oeuvre par les artistes interprètes ou exécutants ou les pro6
+
+Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
+
+0.231.171.1
+
+ducteurs de phonogrammes dans le cadre de l’exercice de leurs droits en vertu du
+présent traité et qui restreignent l’accomplissement, à l’égard de leurs interprétations
+ou exécutions ou de leurs phonogrammes, d’actes qui ne sont pas autorisés par les
 artistes interprètes ou exécutants ou les producteurs de phonogrammes concernés ou
 permis par la loi.
 Art. 19
@@ -376,18 +375,18 @@ Art. 20
 Formalités
 
 La jouissance et l’exercice des droits prévus dans le présent traité ne sont subordonnés à aucune formalité.
-
-7
-
-0.231.171.1
 Art. 21
-
-Droit d’auteur
 
 Réserves
 
 Sauf dans le cas prévu à l’art. 15, al. 3, aucune réserve au présent traité n’est admise.
+
+7
+
+0.231.171.1
 Art. 22
+
+Droit d’auteur
 
 Application dans le temps
 
@@ -407,8 +406,7 @@ permettre une action efficace contre tout acte qui porterait atteinte à ces dro
 compris des mesures propres à prévenir rapidement toute atteinte et des mesures
 propres à éviter toute atteinte ultérieure.
 
-Chapitre V
-Dispositions administratives et clauses finales
+Chapitre V Dispositions administratives et clauses finales
 Art. 24
 1. a.
 
@@ -425,9 +423,8 @@ c.
 Les dépenses de chaque délégation sont supportées par la Partie contractante
 qui l’a désignée. L’Assemblée peut demander à l’OMPI d’accorder une
 assistance financière pour faciliter la participation de délégations des Parties
-contractantes qui sont considérées comme des pays en développement
-conformément à la pratique établie de l’Assemblée générale des Nations
-unies ou qui sont des pays en transition vers une économie de marché.
+contractantes qui sont considérées comme des pays en développement conformément à la pratique établie de l’Assemblée générale des Nations unies
+ou qui sont des pays en transition vers une économie de marché.
 
 2. a.
 
@@ -437,16 +434,6 @@ b.
 
 L’Assemblée s’acquitte du rôle qui lui est attribué aux termes de l’art. 26,
 al. 2 en examinant la possibilité d’autoriser certaines organisations intergouvernementales à devenir parties au présent traité.
-
-3
-
-8
-
-RS 0.231.12/.15
-
-Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
-
-0.231.171.1
 
 c.
 
@@ -458,7 +445,17 @@ général de l’OMPI pour la préparation de celle-ci.
 
 Chaque Partie contractante qui est un Etat dispose d’une voix et vote uniquement en son propre nom.
 
+3
+
+8
+
+RS 0.231.12/.15
+
+Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
+
 b.
+
+0.231.171.1
 
 Toute Partie contractante qui est une organisation intergouvernementale peut
 participer au vote, à la place de ses Etats membres, avec un nombre de voix
@@ -500,13 +497,7 @@ Signature du traité
 
 Le présent traité est ouvert à la signature jusqu’au 31 décembre 1997 et peut être
 signé par tout Etat membre de l’OMPI et par la Communauté européenne.
-
-9
-
-0.231.171.1
 Art. 29
-
-Droit d’auteur
 
 Entrée en vigueur du traité
 
@@ -517,6 +508,13 @@ Art. 30
 Date de la prise d’effet des obligations découlant du traité
 
 Le présent traité lie:
+
+9
+
+0.231.171.1
+
+Droit d’auteur
+
 i.
 
 les 30 Etats visés à l’art. 29 à compter de la date à laquelle le présent traité
@@ -561,6 +559,7 @@ Dépositaire
 
 Le directeur général de l’OMPI est le dépositaire du présent traité.
 (Suivent les signatures)
+
 10
 
 Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
@@ -594,16 +593,15 @@ contractante du présent traité, au ressortissant d’un des pays membres de ce
 Concernant l’art. 3, al. 2
 Aux fins de l’application de l’art. 3, al. 2, il est entendu que par «fixation» on entend
 la mise au point finale de la bande mère.
-
-11
+Concernant les art. 7, 11 et 16
+Le droit de reproduction énoncé aux art. 7 et 11 et les exceptions dont il peut être
+assorti en vertu de l’art. 16 s’appliquent pleinement dans l’environnement numé11
 
 0.231.171.1
 
 Droit d’auteur
 
-Concernant les art. 7, 11 et 16
-Le droit de reproduction énoncé aux art. 7 et 11 et les exceptions dont il peut être
-assorti en vertu de l’art. 16 s’appliquent pleinement dans l’environnement numérique, en particulier à l’utilisation des interprétations et exécutions et des phonogrammes sous forme numérique. Il est entendu que le stockage d’une interprétation
+rique, en particulier à l’utilisation des interprétations et exécutions et des phonogrammes sous forme numérique. Il est entendu que le stockage d’une interprétation
 ou exécution protégée, ou d’un phonogramme protégé, sous forme numérique sur un
 support électronique constitue une reproduction au sens de ces articles.
 Concernant l’art. 15
@@ -636,13 +634,14 @@ Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
 
 0.231.171.1
 
-Champ d’application le 3 mai 20134
+Champ d’application le 3 juillet 20174
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Algérie
 Allemagne*
 Argentine
 Arménie
@@ -655,8 +654,10 @@ Belgique*
 Bénin
 Bosnie et Herzégovine
 Botswana
+Brunéi
 Bulgarie
 Burkina Faso
+Canada
 Chili*
 Chine* a
 Hong Kong
@@ -678,11 +679,9 @@ Gabon
 Géorgie
 Ghana
 Grèce
-Guatemala
-Guinée
-Honduras
 
 17 mai
+31 octobre
 14 décembre
 19 novembre
 6 décembre
@@ -695,8 +694,10 @@ Honduras
 16 janvier
 25 août
 27 octobre
+2 février
 29 mars
 19 juillet
+13 mai
 11 avril
 9 mars
 23 septembre
@@ -718,15 +719,13 @@ Honduras
 4 juillet
 16 novembre
 14 décembre
-8 octobre
-25 février
-20 février
 
 4
 
 Entrée en vigueur
 
 2001 A
+2013 A
 2009
 1999
 2004 A
@@ -739,8 +738,10 @@ Entrée en vigueur
 2006 A
 2009 A
 2004 A
+2017 A
 2001 A
 1999
+2014
 2001
 2007 A
 2008
@@ -762,11 +763,9 @@ Entrée en vigueur
 2001 A
 2012
 2009
-2002 A
-2002 A
-2002 A
 
 20 mai
+31 janvier
 14 mars
 20 mai
 6 mars
@@ -779,8 +778,10 @@ Entrée en vigueur
 16 avril
 25 novembre
 27 janvier
+2 mai
 20 mai
 20 mai
+13 août
 20 mai
 9 juin
 1er octobre
@@ -802,11 +803,9 @@ Entrée en vigueur
 20 mai
 16 février
 14 mars
-8 janvier
-25 mai
-20 mai
 
 2002
+2014
 2010
 2002
 2005
@@ -819,8 +818,10 @@ Entrée en vigueur
 2006
 2009
 2005
+2017
 2002
 2002
+2014
 2002
 2007
 2008
@@ -842,11 +843,8 @@ Entrée en vigueur
 2002
 2013
 2010
-2003
-2002
-2002
 
-RO 2008 2515, 2009 2503, 2010 1457, 2013 1373.
+RO 2008 2515, 2009 2503, 2010 1457, 2013 1373, 2017 3725.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -861,6 +859,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Guatemala
+Guinée
+Honduras
 Hongrie
 Indonésie
 Irlande
@@ -875,6 +876,7 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine*
+Madagascar
 Malaisie
 Mali
 Malte
@@ -902,11 +904,10 @@ Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Sénégal
 Serbie
-Singapour*
-Slovaquie
-Slovénie
-Suède*
 
+8 octobre
+25 février
+20 février
 27 novembre
 15 novembre
 14 décembre
@@ -921,6 +922,7 @@ Suède*
 26 janvier
 14 décembre
 20 décembre
+24 novembre
 27 septembre
 22 octobre
 14 décembre
@@ -948,15 +950,14 @@ Suède*
 24 novembre
 18 février
 13 mars
-17 janvier
-14 janvier
-19 novembre
-14 décembre
 
 14
 
 Entrée en vigueur
 
+2002 A
+2002 A
+2002 A
 1998
 2004
 2009
@@ -971,6 +972,7 @@ Entrée en vigueur
 2001 A
 2009
 2004 A
+2014 A
 2012 A
 2001 A
 2009 A
@@ -998,11 +1000,10 @@ Entrée en vigueur
 1999 A
 2002
 2003 A
-2005 A
-2000
-1999
-2009
 
+8 janvier
+25 mai
+20 mai
 20 mai
 15 février
 14 mars
@@ -1017,6 +1018,7 @@ Entrée en vigueur
 20 mai
 14 mars
 20 mars
+24 février
 27 décembre
 20 mai
 14 mars
@@ -1044,11 +1046,10 @@ Entrée en vigueur
 20 mai
 20 mai
 13 juin
-17 avril
-20 mai
-20 mai
-14 mars
 
+2003
+2002
+2002
 2002
 2005
 2010
@@ -1063,6 +1064,7 @@ Entrée en vigueur
 2002
 2010
 2005
+2015
 2012
 2002
 2010
@@ -1090,10 +1092,6 @@ Entrée en vigueur
 2002
 2002
 2003
-2005
-2002
-2002
-2010
 
 Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
 
@@ -1102,6 +1100,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Singapour*
+Slovaquie
+Slovénie
+Suède*
 Suisse*
 Tadjikistan
 Togo
@@ -1111,6 +1113,10 @@ Ukraine
 Union européenne
 Uruguay
 
+17 janvier
+14 janvier
+19 novembre
+14 décembre
 31 mars
 24 mai
 21 février
@@ -1120,14 +1126,14 @@ Uruguay
 14 décembre
 28 mai
 
-*
-
-a
-
 0.231.171.1
 
 Entrée en vigueur
 
+2005 A
+2000
+1999
+2009
 2008
 2011 A
 2003
@@ -1137,6 +1143,10 @@ Entrée en vigueur
 2009
 2008
 
+17 avril
+20 mai
+20 mai
+14 mars
 1er juillet
 24 août
 21 mai
@@ -1146,6 +1156,10 @@ Entrée en vigueur
 14 mars
 28 août
 
+2005
+2002
+2002
+2010
 2008
 2011
 2003
@@ -1155,13 +1169,13 @@ Entrée en vigueur
 2010
 2008
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-de l’Organisation mondiale de la propriété intellectuelle :
-www.wipo.int/treaties/fr ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne
-Le traité ne s’applique pas à Macao.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au RO.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de
+l’Organisation mondiale de la propriété intellectuelle : www.wipo.int/treaties/fr ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne
+a Le traité ne s’applique pas à Macao.
 
 Réserves et déclarations
 Suisse
