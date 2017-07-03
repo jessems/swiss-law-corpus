@@ -4,8 +4,8 @@ sr: "0.916.111.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/899"
 title: "Ernährungshilfe-Übereinkommen vom 25. April 2012"
 lang: "de"
-version: "2014-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20140515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20140515-de-pdf-a.pdf"
+version: "2017-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20170704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20170704-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Abgeschlossen in London am 25. April 2012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Oktober 2012
 In Kraft getreten für die Schweiz am 1. Januar 2013
 
-(Stand am 15. Mai 2014)
+(Stand am 4. Juli 2017)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -42,12 +42,11 @@ Unter Hinweis auf das humanitäre Völkerrecht und die humanitären Grundsätze 
 Menschlichkeit, Unparteilichkeit, Neutralität und Unabhängigkeit;
 Unter Hinweis auf die am 17. Juni 2003 in Stockholm beschlossenen «Grundsätze
 und bewährte Verfahren für die humanitäre Hilfe»;
-
 AS 2012 7487
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-[AS 2002 4110, 2003 290 3232, 2005 2597, 2007 3349, 2008 3763, 2009 5385,
+[AS 2002 4109, 2003 290 3232, 2005 2597, 2007 3349, 2008 3763, 2009 5385,
 2010 3171, 2011 3313]
 
 1
@@ -99,9 +98,9 @@ Ernährungshilfe-Übereinkommen
 Nährstoffbedürfnisse der vulnerabelsten Bevölkerungsgruppen ist.
 (ii) Bei der Bereitstellung von Ernährungshilfe sind die langfristigen Aufbau- und Entwicklungsziele der Empfängerländer zu berücksichtigen
 und das globalere Ziel der Erreichung der Ernährungssicherheit zu unterstützen, wann immer dies angemessen ist.
-(iii) Ernährungshilfe ist so zu leisten, dass die Existenzgrundlage der vulnerabelsten Bevölkerungsgruppen und der lokalen Bevölkerung geschützt
-und deren Eigenständigkeit und Widerstandsfähigkeit gestärkt wird und
-Ernährungssicherheitskrisen verhindert, antizipiert, abgefedert und bewältigt werden können.
+(iii) Ernährungshilfe ist so zu leisten, dass die Existenzgrundlage der vulnerabelsten Bevölkerungsgruppen und der lokalen Bevölkerung geschützt und deren Eigenständigkeit und Widerstandsfähigkeit gestärkt
+wird und Ernährungssicherheitskrisen verhindert, antizipiert, abgefedert
+und bewältigt werden können.
 (iv) Ernährungshilfe ist so zu leisten, dass Abhängigkeiten vermieden und
 direkte und indirekte negative Auswirkungen auf die Empfänger und
 weitere Kreise möglichst gering gehalten werden.
@@ -485,16 +484,25 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Über
 Geschehen zu London am 25. April 2012.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 15. Mai 20143
+12
+
+0.916.111.312
+
+Ernährungshilfe-Übereinkommen
+
+Geltungsbereich am 4. Juli 20173
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
-Dänemarka
+Australien
+Dänemark a
 Europäische Union
 Finnland
+Frankreich
 Japan
 Kanada
 Luxemburg
@@ -503,11 +511,16 @@ Russland
 Schweden
 Schweiz
 Slowenien
+Spanien
 Vereinigte Staaten
 
+24. Juni
+2014
 6. November 2012
 28. November 2012
 21. Dezember 2012
+23. Juni
+2017
 24. Juli
 2012
 23. November 2012
@@ -523,41 +536,51 @@ Vereinigte Staaten
 2012
 8. Mai
 2014 B
+5. Dezember 2014 B
 26. September 2012
 
+24. Juni
+2014
 1. Januar
+2013
 1. Januar
+2013
 1. Januar
+2013
+23. Juni
+2017
 1. Januar
+2013
 1. Januar
+2013
 29. April
+2014
 29. Januar
+2013
 3. April
+2014
 12. Mai
+2014
 1. Januar
+2013
 8. Mai
+2014
+5. Dezember 2014
 1. Januar
-
-2013
-2013
-2013
-2013
-2013
-2014
-2013
-2014
-2014
-2013
-2014
 2013
 
 a
 
-Das Übereinkommen gilt nicht für Grönland und die Färöer.
-
 3
 
-AS 2012 7487 und 2014 1229. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+Das Übereinkommen gilt nicht für Grönland und die Färöer.
 
-12
+AS 2012 7487, 2014 1229 und 2017 3733. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+13
+
+0.916.111.312
+
+14
+
+Landwirtschaftliche Produktion
