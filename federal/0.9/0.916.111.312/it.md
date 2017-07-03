@@ -4,8 +4,8 @@ sr: "0.916.111.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/899"
 title: "Convenzione del 25 aprile 2012 sull'assistenza alimentare"
 lang: "it"
-version: "2014-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20140515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20140515-it-pdf-a.pdf"
+version: "2017-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20170704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20170704-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclusa a Londra il 25 aprile 2012
 Ratificata dalla Svizzera con strumento depositato il 10 ottobre 2012
 Entrata in vigore per la Svizzera il 1° gennaio 2013
 
-(Stato 15 maggio 2014)
+(Stato 4 luglio 2017)
 
 Preambolo
 Le Parti della presente Convenzione,
@@ -41,15 +41,13 @@ adottate dal Consiglio della FAO nel novembre 2004;
 incoraggiando i governi dei Paesi che soffrono d’insicurezza alimentare a elaborare
 e ad attuare strategie nazionali intese ad affrontare le ragioni profonde di tale insicurezza mediante l’adozione di misure a lungo termine nonché a garantire collegamenti adeguati tra le attività di aiuto, recupero e sviluppo;
 tenendo conto del diritto umanitario internazionale e dei principi umanitari fondamentali di umanità, imparzialità, neutralità e indipendenza;
-tenendo conto dei Principi e buone prassi del donatore umanitario approvati a
-Stoccolma il 17 giugno 2003;
-
+tenendo conto dei Principi e buone prassi del donatore umanitario approvati a Stoccolma il 17 giugno 2003;
 RU 2012 7487
 1
-Traduzione dai testi originali francese e inglese. Il testo originale francese é pubblicato
-sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese é pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
-[RU 2002 4110, 2003 290 3232, 2005 2597, 2007 3349, 2008 3763, 2009 5385, 2010
+[RU 2002 4109, 2003 290 3232, 2005 2597, 2007 3349, 2008 3763, 2009 5385, 2010
 3171, 2011 3313]
 
 1
@@ -70,6 +68,7 @@ nella Dichiarazione di Parigi sull’efficacia dell’aiuto allo sviluppo dell�
 determinate ad agire conformemente ai loro obblighi derivanti dall’appartenenza
 all’Organizzazione mondiale del commercio (OMC) e soprattutto a tutte le discipline dell’OMC in materia di aiuto alimentare,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Finalità
@@ -92,8 +91,7 @@ su principi condivisi;
 c)
 
 facilitando lo scambio di informazioni, la cooperazione e il coordinamento e
-offrendo un forum di discussione inteso a migliorare l’impiego efficace,
-efficiente e coerente delle risorse delle Parti per sopperire al fabbisogno.
+offrendo un forum di discussione inteso a migliorare l’impiego efficace, efficiente e coerente delle risorse delle Parti per sopperire al fabbisogno.
 
 Art. 2
 
@@ -125,9 +123,11 @@ di doni;
 b)
 
 principi di un’assistenza alimentare efficace:
-(i) al fine di aumentare l’importo disponibile per finanziare l’assistenza alimentare destinata alle popolazioni vulnerabili e di promuovere l’efficienza, ridurre il più possibile i costi connessi,
+(i) al fine di aumentare l’importo disponibile per finanziare l’assistenza
+alimentare destinata alle popolazioni vulnerabili e di promuovere l’efficienza, ridurre il più possibile i costi connessi,
 (ii) cercare attivamente di cooperare, coordinare e scambiare informazioni
-per migliorare l’efficacia e l’efficienza dei programmi di assistenza alimentare e la coerenza tra l’assistenza alimentare e i settori e gli strumenti di politica correlati,
+per migliorare l’efficacia e l’efficienza dei programmi di assistenza
+alimentare e la coerenza tra l’assistenza alimentare e i settori e gli strumenti di politica correlati,
 (iii) acquistare gli alimenti e gli altri componenti dell’assistenza alimentare
 sui mercati locali o regionali, ove possibile e appropriato,
 (iv) fornire in misura crescente un’assistenza alimentare svincolata in contanti, ove sia possibile e risponda al fabbisogno,
@@ -156,7 +156,8 @@ Produzione agricola
 (ii) coinvolgere i beneficiari, e se del caso le altre parti interessate, nella valutazione del loro fabbisogno e nella concezione, attuazione, controllo e
 valutazione dell’assistenza alimentare,
 (iii) fornire un’assistenza alimentare che sia conforme alle norme applicabili
-in materia di sicurezza sanitaria e di qualità e che rispetti le abitudini alimentari locali e culturali nonché il fabbisogno nutrizionale dei beneficiari,
+in materia di sicurezza sanitaria e di qualità e che rispetti le abitudini
+alimentari locali e culturali nonché il fabbisogno nutrizionale dei beneficiari,
 (iv) rispettare la dignità dei beneficiari dell’assistenza alimentare;
 d)
 
@@ -251,14 +252,13 @@ indicati nel rapporto annuale di ciascuna Parte.
 8. Le Parti si impegnano a effettuare tutte le operazioni di assistenza alimentare
 oggetto della presente Convenzione in modo da evitare qualsiasi interferenza con le
 normali strutture della produzione e degli scambi internazionali.
-
+9. Le Parti devono garantire che la fornitura di assistenza alimentare non sia collegata direttamente o indirettamente, in modo formale o informale, esplicitamente o
 5
 
 0.916.111.312
 
 Produzione agricola
 
-9. Le Parti devono garantire che la fornitura di assistenza alimentare non sia collegata direttamente o indirettamente, in modo formale o informale, esplicitamente o
 implicitamente, a esportazioni commerciali di prodotti agricoli o di altri beni e
 servizi verso i Paesi beneficiari.
 10. Per adempiere il proprio impegno annuale minimo, indipendentemente dal fatto
@@ -292,14 +292,7 @@ della presente Convenzione.
 3. Le Parti dovrebbero, su una base di continuità, scambiare informazioni sulle
 rispettive politiche e i programmi in materia di assistenza alimentare nonché sui
 risultati delle loro valutazioni di dette politiche e programmi.
-
-6
-
-Assistenza alimentare. Conv.
-
 Art. 7
-
-0.916.111.312
 
 Comitato per l’assistenza alimentare
 
@@ -307,6 +300,12 @@ Comitato per l’assistenza alimentare
 tutte le Parti della presente Convenzione.
 2. Il Comitato prende le decisioni in occasione delle sue sessioni ufficiali ed espleta
 le funzioni necessarie per attuare le disposizioni della presente Convenzione conformemente ai principi e agli obiettivi della medesima.
+6
+
+Assistenza alimentare. Conv.
+
+0.916.111.312
+
 3. Il Comitato adotta le sue norme relative alla procedura; può inoltre adottare
 norme che precisano le disposizioni della presente Convenzione per garantirne la
 corretta attuazione. Il documento FAC(11/12)1 – 25 aprile 2012 del comitato per
@@ -355,12 +354,6 @@ d)
 sottoporre per approvazione al Comitato l’ordine del giorno provvisorio
 all’inizio di ciascuna sessione ufficiale o riunione informale;
 
-7
-
-0.916.111.312
-
-Produzione agricola
-
 e)
 
 dirigere i dibattiti e assicurare l’osservanza delle norme relative alla procedura e all’attuazione;
@@ -376,6 +369,11 @@ deliberare sulle eventuali mozioni d’ordine conformemente alle norme relative 
 h)
 
 rivolgere domande e annunciare le decisioni.
+7
+
+0.916.111.312
+
+Produzione agricola
 
 3. In caso di assenza del presidente a una sessione ufficiale o a una riunione informale o a parte di esse o in caso di impossibilità temporanea dello stesso a esercitare
 le proprie funzioni, il vicepresidente lo sostituisce. In caso di assenza sia del presidente che del vicepresidente, il Comitato designa un presidente ad interim.
@@ -411,14 +409,7 @@ internazionale dei cereali (CIC) che il segretariato di quest’ultimo funga ini
 norme relative alla procedura e all’attuazione, si occupa dei compiti amministrativi,
 comprese l’elaborazione e la distribuzione della documentazione e dei rapporti, ed
 esercita le altre funzioni identificate dal Comitato.
-
-8
-
-Assistenza alimentare. Conv.
-
 Art. 11
-
-0.916.111.312
 
 Composizione delle controversie
 
@@ -426,7 +417,14 @@ Il Comitato si adopera per comporre ogni controversia insorta fra le Parti relat
 all’interpretazione o all’applicazione della presente Convenzione o delle norme
 relative alla procedura e all’attuazione, compreso ogni presunto inadempimento
 degli obblighi menzionati nella presente Convenzione.
+
+8
+
+Assistenza alimentare. Conv.
+
 Art. 12
+
+0.916.111.312
 
 Firma e ratifica, accettazione o approvazione
 
@@ -462,13 +460,6 @@ Ciascuno degli Stati menzionati nell’articolo 12, o l’Unione europea, che in
 ratificare, accettare o approvare la presente Convenzione o aderirvi, o ciascuno Stato
 o territorio doganale a sé stante giudicato ammissibile all’adesione per decisione del
 Comitato conformemente all’articolo 13 paragrafo 2, ma che non ha ancora depositato il suo strumento, può depositare in qualsiasi momento una notifica di applicazione provvisoria della presente Convenzione presso il depositario. La Convenzione
-
-9
-
-0.916.111.312
-
-Produzione agricola
-
 si applica provvisoriamente a questo Stato, territorio doganale a sé stante o
 all’Unione europea a partire dalla data di deposito della sua notifica.
 Art. 15
@@ -478,6 +469,12 @@ Entrata in vigore
 1. La presente Convenzione entra in vigore il 1° gennaio 2013 a condizione che,
 entro il 30 novembre 2012, cinque firmatari abbiano depositato strumenti di ratifica,
 di accettazione o di approvazione.
+9
+
+0.916.111.312
+
+Produzione agricola
+
 2. Qualora la presente Convenzione non entri in vigore conformemente al paragrafo 1, i firmatari della presente Convenzione che avranno depositato strumenti di
 ratifica, di accettazione o di approvazione, come pure gli Stati o l’Unione europea
 che avranno depositato strumenti di adesione conformemente all’articolo 13 paragrafo 1, potranno decidere all’unanimità che essa entrerà in vigore fra di essi.
@@ -513,18 +510,19 @@ Recesso e fine
 notificando per iscritto il suo recesso al depositario e al Comitato almeno novanta
 giorni prima della fine dell’anno in questione. La Parte non sarà tuttavia dispensata
 dal suo impegno annuale minimo o dai suoi obblighi relativi alla stesura dei rapporti
-10
-
-Assistenza alimentare. Conv.
-
-0.916.111.312
-
 che ha contratto ai sensi della presente Convenzione quando ne era Parte e che non
 ha assolto prima della fine dell’anno in questione.
 2. Ciascuna Parte può proporre di porre fine alla presente Convenzione in qualsiasi
 momento dalla sua entrata in vigore. Tale proposta è comunicata per scritto al segretariato che la trasmette a tutte le Parti almeno sei mesi prima che sia sottoposta
 all’esame del Comitato.
+
+10
+
+Assistenza alimentare. Conv.
+
 Art. 18
+
+0.916.111.312
 
 Depositario
 
@@ -550,46 +548,61 @@ Fatto a Londra, il 25 aprile 2012.
 
 Produzione agricola
 
-Campo d’applicazione il 15 maggio 20143
+Campo d’applicazione il 4 luglio 20173
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Australia
 Austria
 Canada
-Danimarcaa
+Danimarca a
 Finlandia
+Francia
 Giappone
 Lussemburgo
 Russia
 Slovenia
+Spagna
 Stati Uniti
 Svezia
 Svizzera
 Unione europea
 
+24 giugno
 29 gennaio
 23 novembre
 6 novembre
 21 dicembre
+23 giugno
 24 luglio
 29 aprile
 3 aprile
 8 maggio
+5 dicembre
 26 settembre
 12 maggio
 10 ottobre
 28 novembre
 
+a
+
+3
+
+12
+
 Entrata in vigore
 
+2014
 2013
 2012
 2012
 2012
+2017
 2012
 2014
+2014 A
 2014 A
 2014 A
 2012
@@ -597,36 +610,36 @@ Entrata in vigore
 2012
 2012
 
+24 giugno
 29 gennaio
 1° gennaio
 1° gennaio
 1° gennaio
+23 giugno
 1° gennaio
 29 aprile
 3 aprile
 8 maggio
+5 dicembre
 1° gennaio
 12 maggio
 1° gennaio
 1° gennaio
 
-a
-
 La Conv. non si applica né alla Groenlandia né alle Isole Faeröer.
 
-3
+RU 2012 7487, 2014 1229 e 2017 3733.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
-RU 2012 7487 e 2014 1229.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
-
-12
-
+2014
 2013
 2013
 2013
 2013
+2017
 2013
+2014
 2014
 2014
 2014

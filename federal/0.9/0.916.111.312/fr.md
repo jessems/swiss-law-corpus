@@ -4,8 +4,8 @@ sr: "0.916.111.312"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/899"
 title: "Convention du 25 avril 2012 relative à l'assistance alimentaire"
 lang: "fr"
-version: "2014-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20140515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20140515-fr-pdf-a.pdf"
+version: "2017-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/899/20170704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-899-20170704-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclue à Londres le 25 avril 2012
 Instrument de ratification déposé par la Suisse le 10 octobre 2012
 Entrée en vigueur pour la Suisse le 1er janvier 2013
 
-(Etat le 15 mai 2014)
+(Etat le 4 juillet 2017)
 
 Préambule
 Les Parties à la présente Convention,
@@ -27,29 +27,28 @@ confirmant leur engagement continu à l’égard des objectifs toujours valables
 Convention relative à l’aide alimentaire de 19991, visant à contribuer à la sécurité
 alimentaire mondiale et à améliorer la capacité de la communauté internationale à
 répondre aux situations d’urgence alimentaire et aux autres besoins alimentaires des
-pays en développement;
+pays en développement,
 souhaitant améliorer l’efficacité, l’efficience et la qualité de l’assistance alimentaire
 destinée à préserver la vie et à alléger les souffrances des populations les plus vulnérables, en particulier dans les situations d’urgence, en renforçant la coopération et la
-coordination internationales, notamment entre les Parties et les parties prenantes;
-reconnaissant que les populations vulnérables ont des besoins alimentaires et nutritionnels particuliers;
-affirmant que c’est aux Etats qu’incombe la responsabilité première d’assurer leur
+coordination internationales, notamment entre les Parties et les parties prenantes,
+reconnaissant que les populations vulnérables ont des besoins alimentaires et nutritionnels particuliers,
+affirmant que c’est aux États qu’incombe la responsabilité première d’assurer leur
 propre sécurité alimentaire nationale et, par conséquent, la concrétisation progressive du droit à une alimentation adéquate énoncé dans les Directives volontaires à
 l’appui de la concrétisation progressive du droit à une alimentation adéquate dans
 le contexte de la sécurité alimentaire nationale de l’Organisation des Nations Unies
 pour l’alimentation et l’agriculture (FAO), adoptées par le Conseil de la FAO en
-novembre 2004;
+novembre 2004,
 encourageant les gouvernements des pays qui souffrent d’insécurité alimentaire à
 élaborer et à mettre en œuvre des stratégies nationales destinées à s’attaquer aux
 causes profondes de cette insécurité au moyen de mesures à long terme, ainsi qu’à
-assurer des liens adéquats entre les activités de secours, de redressement et de développement;
-se référant au droit international humanitaire et aux principes humanitaires fondamentaux que sont l’humanité, l’impartialité, la neutralité et l’indépendance;
+assurer des liens adéquats entre les activités de secours, de redressement et de développement,
+se référant au droit international humanitaire et aux principes humanitaires fondamentaux que sont l’humanité, l’impartialité, la neutralité et l’indépendance,
 se référant aux Principes et bonnes pratiques pour l’aide humanitaire, approuvés à
-Stockholm le 17 juin 2003;
-reconnaissant que les Parties ont leurs propres politiques en matière d’octroi
-d’assistance alimentaire dans les situations urgentes et non-urgentes;
+Stockholm le 17 juin 2003,
+
 RO 2012 7487
 1
-[RO 2002 4110, 2003 290 3232, 2005 2597, 2007 3349, 2008 3763, 2009 5385,
+[RO 2002 4109, 2003 290 3232, 2005 2597, 2007 3349, 2008 3763, 2009 5385,
 2010 3171, 2011 2213]
 
 1
@@ -58,20 +57,23 @@ RO 2012 7487
 
 Production agricole
 
+reconnaissant que les Parties ont leurs propres politiques en matière d’octroi
+d’assistance alimentaire dans les situations urgentes et non-urgentes,
 considérant le Plan d’action du Sommet mondial de l’alimentation adopté à Rome
 en 1996, ainsi que les cinq Principes de Rome pour une sécurité alimentaire mondiale durable énoncés dans la Déclaration du Sommet mondial sur la sécurité alimentaire de 2009, et en particulier l’engagement de parvenir à la sécurité alimentaire
 à l’échelle mondiale et l’effort continu pour réduire la pauvreté et éradiquer la faim,
 qui a été réaffirmé par l’Assemblée générale des Nations Unies dans sa Déclaration
-du Millénaire;
+du Millénaire,
 considérant les engagements pris par les pays donateurs et bénéficiaires en vue
 d’améliorer l’efficacité de l’aide au développement en appliquant les principes
 énoncés dans la Déclaration de Paris sur l’efficacité de l’aide au développement de
 l’Organisation de coopération et de développement économiques (OCDE) adoptée
-en 2005;
+en 2005,
 déterminées à agir conformément à leurs obligations dans le cadre de l’Organisation
 mondiale du commerce (OMC), en particulier à toute discipline de l’OMC en
-matière d’aide alimentaire;
+matière d’aide alimentaire,
 sont convenues de ce qui suit:
+
 Art. 1
 
 Objectifs
@@ -109,13 +111,15 @@ a)
 2
 
 principes généraux d’assistance alimentaire:
-(i) fournir une assistance alimentaire seulement lorsqu’il s’agit du moyen
-le plus efficace et le mieux adapté pour répondre aux besoins alimentaires ou nutritionnels des populations les plus vulnérables,
 
 Assistance alimentaire. Conv.
 
 0.916.111.312
 
+(i)
+
+fournir une assistance alimentaire seulement lorsqu’il s’agit du moyen
+le plus efficace et le mieux adapté pour répondre aux besoins alimentaires ou nutritionnels des populations les plus vulnérables,
 (ii) fournir une assistance alimentaire en tenant compte des objectifs de
 réhabilitation et de développement à long terme des pays bénéficiaires,
 tout en soutenant l’objectif plus large d’assurer la sécurité alimentaire,
@@ -145,21 +149,22 @@ les domaines et instruments de politique connexes,
 approprié,
 (iv) fournir de plus en plus une assistance alimentaire déliée en espèces,
 lorsque cela est possible et correspond aux besoins,
-(v) monétiser l’aide alimentaire seulement lorsqu’un besoin précis le justifie, et pour améliorer la sécurité alimentaire des populations vulnérables; fonder la monétisation sur une analyse objective et transparente du
-marché et éviter tout détournement commercial,
+(v) monétiser l’aide alimentaire seulement lorsqu’un besoin précis le justifie, et pour améliorer la sécurité alimentaire des populations vulnérables; fonder la monétisation sur une analyse objective et transparente
+du marché et éviter tout détournement commercial,
 (vi) faire en sorte que l’assistance alimentaire ne soit pas utilisée pour promouvoir les objectifs de développement des marchés des Parties,
 (vii) éviter dans la plus large mesure possible la réexportation de l’aide alimentaire, sauf pour prévenir une situation d’urgence ou pour y réagir;
 réexporter l’aide alimentaire seulement d’une manière qui permet
 d’éviter tout détournement commercial,
-(viii) reconnaître, s’il y a lieu, que c’est aux autorités compétentes ou aux
-parties prenantes concernées qu’incombent la tâche et la responsabilité
-premières d’organiser, de coordonner et de mettre en œuvre les opérations d’assistance alimentaire;
+
 3
 
 0.916.111.312
 
 Production agricole
 
+(viii) reconnaître, s’il y a lieu, que c’est aux autorités compétentes ou aux
+parties prenantes concernées qu’incombent la tâche et la responsabilité
+premières d’organiser, de coordonner et de mettre en œuvre les opérations d’assistance alimentaire;
 c)
 
 principes relatifs à la fourniture de l’assistance alimentaire:
@@ -169,8 +174,7 @@ nutritionnels des populations les plus vulnérables,
 la conception, à la mise en œuvre, à la surveillance et à l’évaluation de
 l’assistance alimentaire,
 (iii) fournir une assistance alimentaire qui satisfait aux normes applicables
-en matière de sécurité sanitaire et de qualité, et qui respecte les habitudes alimentaires locales et culturelles ainsi que les besoins nutritionnels
-des bénéficiaires,
+en matière de sécurité sanitaire et de qualité, et qui respecte les habitudes alimentaires locales et culturelles ainsi que les besoins nutritionnels des bénéficiaires,
 (iv) respecter la dignité des bénéficiaires de l’assistance alimentaire;
 
 d)
@@ -203,16 +207,15 @@ procédure et de mise en œuvre.
 vulnérables de tout pays admissible.
 3. L’expression «produits admissibles» s’entend des produits destinés à la consommation humaine qui sont conformes aux politiques et aux dispositions législatives
 nationales pertinentes du pays où se déroulent les opérations, y compris, le cas
-échéant, aux normes internationales applicables en matière de sécurité sanitaire et de
-qualité des aliments, ainsi que des produits qui contribuent à la satisfaction des
-besoins alimentaires et à la protection des moyens de subsistance dans les situations
-
 4
 
 Assistance alimentaire. Conv.
 
 0.916.111.312
 
+échéant, aux normes internationales applicables en matière de sécurité sanitaire et de
+qualité des aliments, ainsi que des produits qui contribuent à la satisfaction des
+besoins alimentaires et à la protection des moyens de subsistance dans les situations
 d’urgence et de redressement rapide. La liste des produits admissibles est fournie
 dans les Règles de procédure et de mise en œuvre.
 4. Les activités admissibles aux fins de l’exécution de l’engagement annuel minimum d’une Partie conformément à l’art. 5 sont conformes à l’article premier et
@@ -240,9 +243,8 @@ Art. 5
 Engagement
 
 1. Pour atteindre les objectifs de la présente Convention, chaque Partie accepte de
-prendre un engagement annuel en matière d’assistance alimentaire, établi en
-conformité avec ses lois et règlements. L’engagement pris par chaque Partie est
-appelé «engagement annuel minimum».
+prendre un engagement annuel en matière d’assistance alimentaire, établi en conformité avec ses lois et règlements. L’engagement pris par chaque Partie est appelé
+«engagement annuel minimum».
 2. L’engagement annuel minimum est exprimé en termes de valeur ou de quantité,
 comme le précisent les Règles de procédure et de mise en œuvre. Pour exprimer son
 engagement, une Partie peut utiliser une valeur ou une quantité minimales, ou encore une combinaison de ces deux éléments.
@@ -259,21 +261,21 @@ qui précède le changement.
 6. Le Secrétariat communique les engagements annuels minima à jour à toutes les
 Parties le plus rapidement possible et au plus tard le premier jour de janvier de
 chaque année.
-7. Les contributions destinées à remplir les engagements annuels minima devraient
-être faites exclusivement sous forme de dons, lorsque cela est possible. En ce qui
-concerne l’assistance alimentaire comptée pour l’exécution de l’engagement d’une
-Partie, au minimum 80 pour cent de l’assistance destinée aux pays admissibles et
+
 5
 
 0.916.111.312
 
 Production agricole
 
+7. Les contributions destinées à remplir les engagements annuels minima devraient
+être faites exclusivement sous forme de dons, lorsque cela est possible. En ce qui
+concerne l’assistance alimentaire comptée pour l’exécution de l’engagement d’une
+Partie, au minimum 80 pour cent de l’assistance destinée aux pays admissibles et
 aux populations vulnérables admissibles, comme le précisent les Règles de procédure et de mise en œuvre, est versée exclusivement sous forme de dons. Dans la
 mesure du possible, les Parties s’efforcent de dépasser progressivement ce pourcentage. Les contributions qui ne sont pas faites exclusivement sous forme de dons
 devraient être indiquées dans le rapport annuel de chaque Partie.
-8. Les Parties s’engagent à effectuer toutes leurs transactions d’assistance alimentaire au titre de la présente Convention de manière à éviter tout préjudice à la structure
-normale de production et du commerce international.
+8. Les Parties s’engagent à effectuer toutes leurs transactions d’assistance alimentaire au titre de la présente Convention de manière à éviter tout préjudice à la structure normale de production et du commerce international.
 9. Les Parties font en sorte que l’octroi de l’assistance alimentaire ne soit pas lié
 directement ou indirectement, officiellement ou officieusement, de manière expresse
 ou tacite, à des exportations commerciales de produits agricoles ou autres marchandises et services à destination des pays bénéficiaires.
@@ -303,15 +305,14 @@ Art. 6
 Rapports annuels et échange d’information
 
 1. Dans les 90 jours suivant la fin de l’année civile, chaque Partie présente au Secrétariat, conformément aux Règles de procédure et de mise en œuvre, un rapport
-annuel qui précise comment elle a rempli l’engagement annuel minimum pris au
-titre de la présente Convention.
-
 6
 
 Assistance alimentaire. Conv.
 
 0.916.111.312
 
+annuel qui précise comment elle a rempli l’engagement annuel minimum pris au
+titre de la présente Convention.
 2. Ce rapport annuel contient une partie narrative qui peut comprendre des renseignements sur la façon dont les politiques, les programmes et les opérations de la
 Partie en matière d’assistance alimentaire contribuent aux objectifs et aux principes
 de la présente Convention.
@@ -334,8 +335,7 @@ peut ultérieurement décider de modifier ces Règles de procédure et de mise e
 exprimé d’opposition formelle à l’égard de la proposition de décision du Comité sur
 une question débattue lors d’une session officielle. Une opposition formelle peut être
 exprimée lors de la session officielle ou dans les trente jours suivant la distribution
-du compte rendu de session officielle contenant les propositions de décisions
-concernées.
+du compte rendu de session officielle contenant les propositions de décisions concernées.
 5. Pour chacune des années, le Secrétariat prépare à l’intention du Comité un rapport sommaire qui est rédigé, adopté et publié conformément aux Règles de procédure et de mise en œuvre.
 6. Le Comité devrait servir de forum aux débats entre les Parties concernant les
 questions relatives à l’assistance alimentaire, telles que la nécessité d’obtenir des
@@ -345,18 +345,18 @@ de crise particulières. Il devrait faciliter l’échange d’information avec 
 parties prenantes et sa diffusion auprès de celles-ci, et consulter ces parties prenantes
 et en recevoir de l’information pour alimenter ses débats.
 7. Chaque Partie désigne un représentant chargé de recevoir les avis et autres communications du Secrétariat.
+
+7
+
+0.916.111.312
 Art. 8
+
+Production agricole
 
 Président et vice-président du Comité
 
 1. Au cours de la dernière session officielle de chaque année, le Comité désigne un
 président et un vice-président pour l’année suivante.
-7
-
-0.916.111.312
-
-Production agricole
-
 2. Le président exerce les fonctions suivantes:
 a)
 
@@ -418,16 +418,16 @@ Règles de procédure et de mise en œuvre.
 et de mise en œuvre.
 6. L’ordre du jour des sessions officielles et des réunions informelles est établi
 conformément aux Règles de procédure et de mise en œuvre.
-7. Le compte rendu d’une session officielle, qui comprend toutes les propositions de
-décisions du Comité, est distribué dans les trente jours suivant la session en question.
 
 8
 
 Assistance alimentaire. Conv.
 
-Art. 10
-
 0.916.111.312
+
+7. Le compte rendu d’une session officielle, qui comprend toutes les propositions de
+décisions du Comité, est distribué dans les trente jours suivant la session en question.
+Art. 10
 
 Secrétariat
 
@@ -452,44 +452,47 @@ Signature et ratification, acceptation ou approbation
 La présente Convention sera ouverte à la signature de l’Argentine, de l’Australie, de
 la République d’Autriche, du Royaume de Belgique, de la République de Bulgarie,
 du Canada, de la République de Croatie, de la République de Chypre, de la République tchèque, du Royaume de Danemark, de l’Union européenne, de la République
-d’Estonie, de la République de Finlande, de la République française, de la République fédérale d’Allemagne, de la République hellénique, de la Hongrie, de l’Irlande,
-de la République italienne, du Japon, de la République de Lettonie, de la République
-de Lituanie, du Grand-Duché de Luxembourg, de la République de Malte, du
-Royaume des Pays-Bas, du Royaume de Norvège, de la République de Pologne, de
-la République portugaise, de la Roumanie, de la République slovaque, de la République de Slovénie, du Royaume d’Espagne, du Royaume de Suède, de la Confédération suisse, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord ainsi que
-des Etats-Unis d’Amérique, au Siège de l’Organisation des Nations Unies à New
-York, du 11 juin 2012 au 31 décembre 2012. La présente Convention est soumise à
-la ratification, à l’acceptation ou à l’approbation de chaque signataire. Les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du dépositaire.
+d’Estonie, de la République de Finlande, de la République française, de la République fédérale d’Allemagne, de la République hellénique, de la Hongrie, de
+l’Irlande, de la République italienne, du Japon, de la République de Lettonie, de la
+République de Lituanie, du Grand-Duché de Luxembourg, de la République de
+Malte, du Royaume des Pays-Bas, du Royaume de Norvège, de la République de
+Pologne, de la République portugaise, de la Roumanie, de la République slovaque,
+de la République de Slovénie, du Royaume d’Espagne, du Royaume de Suède, de la
+Confédération suisse, du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord
+ainsi que des États-Unis d’Amérique, au Siège de l’Organisation des Nations Unies
+à New York, du 11 juin 2012 au 31 décembre 2012. La présente Convention est
+soumise à la ratification, à l’acceptation ou à l’approbation de chaque signataire. Les
+instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du
+dépositaire.
 Art. 13
 
 Adhésion
 
-1. Tout Etat mentionné à l’art. 12 qui n’a pas signé la présente Convention avant la
+1. Tout État mentionné à l’art. 12 qui n’a pas signé la présente Convention avant la
 clôture de la période de signature, ou l’Union européenne si elle ne l’a pas signée
 dans ce délai, peut adhérer à la présente Convention en tout temps après la fin de
 cette période. Les instruments d’adhésion sont déposés auprès du dépositaire.
-2. Une fois entrée en vigueur conformément à l’art. 15, la présente Convention sera
-ouverte à l’adhésion de tout Etat qui n’est pas mentionné à l’art. 12, ou de tout
-territoire douanier distinct jouissant d’une entière autonomie dans la conduite de ses
-
 9
 
 0.916.111.312
 
 Production agricole
 
+2. Une fois entrée en vigueur conformément à l’art. 15, la présente Convention sera
+ouverte à l’adhésion de tout État qui n’est pas mentionné à l’art. 12, ou de tout
+territoire douanier distinct jouissant d’une entière autonomie dans la conduite de ses
 relations commerciales extérieures qui est jugé admissible par décision du Comité.
 Les instruments d’adhésion sont déposés auprès du dépositaire.
 Art. 14
 
 Notification d’application à titre provisoire
 
-Tout Etat mentionné à l’art. 12, ou l’Union européenne, qui entend ratifier, accepter
-ou approuver la présente Convention ou y adhérer, ou tout Etat ou territoire douanier
+Tout État mentionné à l’art. 12, ou l’Union européenne, qui entend ratifier, accepter
+ou approuver la présente Convention ou y adhérer, ou tout État ou territoire douanier
 distinct jugé admissible à l’adhésion par décision du Comité conformément à
 l’art. 13, par. 2, mais qui n’a pas encore déposé son instrument, peut, en tout temps,
 déposer une notification d’application à titre provisoire de la présente Convention
-auprès du dépositaire. La Convention s’applique à titre provisoire à cet Etat, à ce
+auprès du dépositaire. La Convention s’applique à titre provisoire à cet État, à ce
 territoire douanier distinct ou à l’Union européenne à partir de la date du dépôt de sa
 notification.
 Art. 15
@@ -500,10 +503,10 @@ Entrée en vigueur
 2012, cinq signataires ont déposé des instruments de ratification, d’acceptation ou
 d’approbation.
 2. Si la présente Convention n’entre pas en vigueur conformément au par. 1, les
-signataires de la présente Convention qui auront déposé des instruments de ratification, d’acceptation ou d’approbation, ainsi que les Etats ou l’Union européenne qui
+signataires de la présente Convention qui auront déposé des instruments de ratification, d’acceptation ou d’approbation, ainsi que les États ou l’Union européenne qui
 auront déposé des instruments d’adhésion conformément à l’art. 13, par. 1, pourront
 décider unanimement qu’elle entrera en vigueur entre eux.
-3. Lorsqu’un Etat, un territoire douanier distinct ou l’Union européenne ratifie,
+3. Lorsqu’un État, un territoire douanier distinct ou l’Union européenne ratifie,
 accepte, approuve la présente Convention ou adhère à celle-ci après son entrée en
 vigueur, la présente Convention entre en vigueur à son égard à la date du dépôt de
 son instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
@@ -511,7 +514,7 @@ Art. 16
 
 Procédure d’évaluation et d’amendement
 
-1. A tout moment après l’entrée en vigueur de la présente Convention, une Partie
+1. À tout moment après l’entrée en vigueur de la présente Convention, une Partie
 peut proposer une évaluation de la pertinence de la présente Convention ou proposer
 des amendements à celle-ci. Toute proposition d’amendement est communiquée par
 le Secrétariat à toutes les Parties au moins six mois à l’avance, et elle est débattue à
@@ -523,15 +526,15 @@ tout amendement adopté à toutes les Parties.
 3. La notification d’acceptation d’un amendement est envoyée au dépositaire.
 L’amendement adopté entre en vigueur, à l’égard des Parties qui ont envoyé cette
 notification, 90 jours après la date à laquelle le dépositaire a reçu les notifications de
-Parties représentant au moins quatre cinquièmes du nombre des Parties à la présente
-Convention à la date de l’adoption de la proposition d’amendement par le Comité.
-L’amendement entre en vigueur à l’égard de toute autre Partie 90 jours après que
 10
 
 Assistance alimentaire. Conv.
 
 0.916.111.312
 
+Parties représentant au moins quatre cinquièmes du nombre des Parties à la présente
+Convention à la date de l’adoption de la proposition d’amendement par le Comité.
+L’amendement entre en vigueur à l’égard de toute autre Partie 90 jours après que
 celle-ci a déposé sa notification auprès du dépositaire. Le Comité peut décider qu’un
 seuil différent soit utilisé pour le nombre de notifications requises afin de déclencher
 l’entrée en vigueur d’un amendement donné. Le Secrétariat communique cette
@@ -545,7 +548,7 @@ notifiant son retrait par écrit au dépositaire et au Comité au moins 90 jours
 fin de l’année en question. Cette Partie n’est pas de ce fait libérée de son engagement annuel minimum ou des obligations en matière de rapports qu’elle a contractés
 au titre de la présente Convention alors qu’elle était une Partie à celle-ci et qui n’ont
 pas été exécutés avant la fin de l’année en question.
-2. A tout moment après l’entrée en vigueur de la présente Convention, une Partie
+2. À tout moment après l’entrée en vigueur de la présente Convention, une Partie
 peut proposer qu’il y soit mis fin. Cette proposition est communiquée par écrit au
 Secrétariat, qui la transmet à toutes les Parties au moins six mois avant qu’elle ne
 soit soumise à l’examen du Comité.
@@ -576,16 +579,20 @@ Fait à Londres, le 25 avril 2012.
 
 Production agricole
 
-Champ d’application le 15 mai 20142
-Etats parties
+Champ d’application le 4 juillet 20172
+États parties
 
 Ratification
+Adhésion (A)
 
+Australie
 Autriche
 Canada
 Danemarka
-Etats-Unis
+Espagne
+États-Unis
 Finlande
+France
 Japon
 Luxembourg
 Russie
@@ -594,11 +601,14 @@ Suède
 Suisse
 Union européenne
 
+24 juin
 29 janvier
 23 novembre
 6 novembre
+5 décembre
 26 septembre
 21 décembre
+23 juin
 24 juillet
 29 avril
 3 avril
@@ -607,13 +617,22 @@ Union européenne
 10 octobre
 28 novembre
 
+a
+
+2
+
+12
+
 Entrée en vigueur
 
+2014
 2013
 2012
 2012
+2014 A
 2012
 2012
+2017
 2012
 2014
 2014 A
@@ -622,11 +641,14 @@ Entrée en vigueur
 2012
 2012
 
+24 juin
 29 janvier
 1er janvier
 1er janvier
+5 décembre
 1er janvier
 1er janvier
+23 juin
 1er janvier
 29 avril
 3 avril
@@ -635,11 +657,14 @@ Entrée en vigueur
 1er janvier
 1er janvier
 
+2014
 2013
 2013
 2013
+2014
 2013
 2013
+2017
 2013
 2014
 2014
@@ -647,15 +672,9 @@ Entrée en vigueur
 2014
 2013
 2013
-
-a
 
 La Convention ne s’appliquera ni au Groenland ni aux îles Féroé.
 
-2
-
-RO 2012 7487, 2014 1229.
+RO 2012 7487, 2014 1229, 2017 3733.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
-
-12
