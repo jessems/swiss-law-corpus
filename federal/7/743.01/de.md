@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (Seilbahngesetz, SebG)"
 short: "SebG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20160101-de-pdf-a.pdf"
+version: "2017-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20170704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20170704-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 743.01
 
 (Seilbahngesetz, SebG)
-vom 23. Juni 2006 (Stand am 1. Januar 2016)
+vom 23. Juni 2006 (Stand am 4. Juli 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 87 der Bundesverfassung1,
@@ -666,8 +666,9 @@ Art. 2518
 
 Vergehen
 
-1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
+lich:19
 a.
 
 eine Seilbahn ohne die dafür erforderliche Plangenehmigung (Art. 9) oder,
@@ -681,17 +682,20 @@ betreibt oder betreiben lässt.
 2 Wer fahrlässig handelt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 
 18
+19
 
 10
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
+Die Berichtigung der RedK der BVers vom 21. Juni 2017, veröffentlicht am 4. Juli 2017,
+betrifft nur den französischen Text. (AS 2017 3671).
 
 743.01
 
 Seilbahngesetz
 
-Art. 25a19
+Art. 25a20
 
 Übertretungen
 
@@ -702,7 +706,7 @@ Abs. 2) verletzt.
 2 Der Bundesrat kann Widerhandlungen gegen Ausführungsbestimmungen für straf-
 
 bar erklären.
-Art. 25b20
+Art. 25b21
 
 Ausübung einer sicherheitsrelevanten Tätigkeit
 in dienstunfähigem Zustand
@@ -720,7 +724,7 @@ im Seilbahnbereich eine sicherheitsrelevante Tätigkeit ausübt, wird mit Freihe
 3 Die vorgesetzte Person, die vorsätzlich eine nach Absatz 1 oder 2 strafbare Hand-
 
 lung veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen Strafandrohung.
-Art. 25c21
+Art. 25c22
 
 Vereitelung von Massnahmen zur Feststellung der Dienstunfähigkeit
 
@@ -733,17 +737,17 @@ gerechnet werden musste, oder einer zusätzlichen ärztlichen Untersuchung wider
 
 veranlasst oder nicht nach ihren Möglichkeiten verhindert, untersteht der gleichen
 Strafandrohung.
-Art. 25d22
+Art. 25d23
 
 Verfolgung von Amtes wegen
 
-Nach dem Strafgesetzbuch23 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
+Nach dem Strafgesetzbuch24 strafbare Handlungen werden von Amtes wegen verfolgt, wenn sie gegen folgende Personen während deren Dienstausübung begangen
 werden:
-19
 20
 21
 22
 23
+24
 
 Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016
 (AS 2015 3205; BBl 2013 7185).
@@ -766,14 +770,14 @@ a.
 Angestellte von Seilbahnunternehmen mit einer Bewilligung nach Artikel 3
 Absatz 1 oder 2 dieses Gesetzes oder einer Konzession oder Bewilligung
 nach den Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März
-200924;
+200925;
 
 b.
 
 Personen, die anstelle von Angestellten nach Buchstabe a mit einer Aufgabe
 betraut sind.
 
-Art. 25e25
+Art. 25e26
 
 Strafverfolgung
 
@@ -820,8 +824,8 @@ Art. 29
 
 von der nach bisherigem Recht zuständigen Behörde nach bisherigem Recht beurteilt.
 
-24
 25
+26
 
 12
 
@@ -843,9 +847,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 200726
+Datum des Inkrafttretens: 1. Januar 200727
 
-26
+27
 
 BRB vom 21. Dez. 2006
 
@@ -860,9 +864,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-…27
+…28
 
-27
+28
 
 14
 
