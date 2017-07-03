@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Loi fédérale du 23 juin 2006 sur les installations à câbles transportant des personnes (Loi sur les installations à câbles, LICa)"
 short: "LICa"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20160101-fr-pdf-a.pdf"
+version: "2017-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20170704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20170704-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur les installations à câbles transportant des personnes*
 (Loi sur les installations à câbles, LICa)
-du 23 juin 2006 (Etat le 1er janvier 2016)
+du 23 juin 2006 (Etat le 4 juillet 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 87 de la Constitution1,
@@ -140,7 +140,9 @@ conformes aux exigences essentielles.
 
 ou fabriqués conformément aux normes techniques sont présumés satisfaire aux
 exigences essentielles.
+3 Quiconque met en service une installation à câbles ou entend mettre sur le marché
 
+des sous-systèmes ou des composants de sécurité qui ne sont pas conformes aux
 3
 4
 
@@ -156,9 +158,6 @@ L sur les installations à câbles
 
 743.01
 
-3 Quiconque met en service une installation à câbles ou entend mettre sur le marché
-
-des sous-systèmes ou des composants de sécurité qui ne sont pas conformes aux
 normes techniques doit pouvoir apporter la preuve qu’ils répondent d’une autre
 manière aux exigences essentielles.
 4 Lorsqu’aucune exigence essentielle n’a été définie, la preuve doit pouvoir être
@@ -704,11 +703,12 @@ Art. 2518
 
 Délits
 
-1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une amende
+1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-quiconque, de manière intentionnelle:
+niaire quiconque, de manière intentionnelle:19
 
 18
+19
 
 10
 
@@ -724,6 +724,7 @@ exploite ou fait exploiter une installation à câbles sans disposer d’une aut
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+Erratum de la CdR de l’Ass. féd. du 21 juin 2017, publié le 4 juil. 2017 (RO 2017 3671).
 
 L sur les installations à câbles
 
@@ -732,7 +733,7 @@ L sur les installations à câbles
 2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
 
 amende au plus.
-Art. 25a19
+Art. 25a20
 
 Contraventions
 
@@ -744,7 +745,7 @@ gence, contrevient à son devoir de diligence (art. 18) ou à son obligation d�
 
 Conseil fédéral peut déclarer punissables les infractions aux dispositions
 d’exécution.
-Art. 25b20
+Art. 25b21
 
 Exercice d’une activité déterminante pour la sécurité dans un état
 d’incapacité d’assurer le service
@@ -763,7 +764,7 @@ d’une peine pécuniaire.
 3 Tout supérieur qui provoque intentionnellement un des actes visés aux al. 1 et 2 ou
 
 ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
-Art. 25c21
+Art. 25c22
 
 Entrave aux mesures de constatation de l’incapacité d’assurer
 le service
@@ -778,9 +779,9 @@ d’une peine privative de liberté de trois ans au plus ou d’une peine pécun
 
 fait pas tout son possible pour l’empêcher est puni des mêmes peines.
 
-19
 20
 21
+22
 
 Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le
 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
@@ -795,23 +796,23 @@ Introduit par le ch. 4 de l’annexe à la LF du 26 sept. 2014, en vigueur depui
 
 Installation à câbles
 
-Art. 25d22
+Art. 25d23
 
 Poursuite d’office
 
-Les actes punissables en vertu du code pénal23 sont poursuivis d’office lorsqu’ils
+Les actes punissables en vertu du code pénal24 sont poursuivis d’office lorsqu’ils
 sont commis contre les personnes suivantes dans l’exercice de leurs fonctions:
 a.
 
 les employés des entreprises de transport à câbles titulaires d’une autorisation au sens de l’art. 3, al. 1 ou 2 de la présente loi ou disposant d’une concession ou d’une autorisation au sens des art. 6 à 8 de la loi du 20 mars 2009
-sur le transport de voyageurs24;
+sur le transport de voyageurs25;
 
 b.
 
 les personnes qui sont chargées d’une tâche à la place des employés visés à
 la let. a.
 
-Art. 25e25
+Art. 25e26
 
 Poursuite pénale
 
@@ -857,10 +858,10 @@ Modification du droit en vigueur
 
 Les modifications du droit en vigueur sont réglées en annexe.
 
-22
 23
 24
 25
+26
 
 12
 
@@ -893,9 +894,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200726
+Date de l’entrée en vigueur: 1er janvier 200727
 
-26
+27
 
 ACF du 21 déc. 2006
 
@@ -909,9 +910,9 @@ Annexe
 (art. 28)
 
 Modification du droit en vigueur
-…27
+…28
 
-27
+28
 
 14
 

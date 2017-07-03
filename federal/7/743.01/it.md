@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/853"
 title: "Legge federale del 23 giugno 2006 sugli impianti a fune adibiti al trasporto di persone (Legge sugli impianti a fune, LIFT)"
 short: "LIFT"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20160101-it-pdf-a.pdf"
+version: "2017-07-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/853/20170704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-853-20170704-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti a fune adibiti al trasporto di persone
 743.01
 
 (Legge sugli impianti a fune, LIFT)
-del 23 giugno 2006 (Stato 1° gennaio 2016)
+del 23 giugno 2006 (Stato 4 luglio 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 87 della Costituzione federale1;
@@ -144,7 +144,7 @@ Nuova espr. giusta il n. II 18 della LF del 20 mar. 2009 sulla Riforma delle fer
 in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457). Di detta
 mod. é tenuto conto in tutto il presente testo.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
 
 L sugli impianti a fune
 
@@ -681,7 +681,7 @@ Delitti
 
 1 È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiun-
 
-que, intenzionalmente:
+que, intenzionalmente:20
 a.
 
 costruisce o fa costruire un impianto a fune senza la necessaria approvazione
@@ -699,15 +699,18 @@ gestisce o fa gestire un impianto a fune senza l’autorizzazione d’esercizio
 quote giornaliere.
 
 19
+20
 
 10
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
+La correzione del 21 giu. 2017 della C. Red. dell’AF, pubblicata il 4 lug. 2017, concerne
+solamente il testo francese (RU 2017 3671).
 
 L sugli impianti a fune
 
-Art. 25a20
+Art. 25a21
 
 743.01
 
@@ -721,10 +724,10 @@ cpv. 1) o all’obbligo di collaborazione (art. 24 cpv. 2).
 
 Consiglio federale può dichiarare punibili le violazioni delle disposizioni
 d’esecuzione.
-Art. 25b21
+Art. 25b22
 
-Svolgimento di un’attività rilevante per la sicurezza in uno stato
-non idoneo a prestare servizio
+Svolgimento di un’attività rilevante per la sicurezza in uno stato non
+idoneo a prestare servizio
 
 1 Chiunque in stato di ebrietà svolge un’attività rilevante per la sicurezza nel settore
 
@@ -739,7 +742,7 @@ una pena detentiva fino a tre anni o con una pena pecuniaria.
 non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di
 pena.
 
-Art. 25c22
+Art. 25c23
 
 Elusione di misure per accertare l’inidoneità a prestare servizio
 
@@ -753,17 +756,17 @@ con una pena pecuniaria.
 2 Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non
 
 lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
-Art. 25d23
+Art. 25d24
 
 Perseguimento d’ufficio
 
-I reati previsti dal Codice penale24 sono perseguiti d’ufficio se sono commessi
+I reati previsti dal Codice penale25 sono perseguiti d’ufficio se sono commessi
 contro le seguenti persone durante il loro servizio:
-20
 21
 22
 23
 24
+25
 
 Introdotto dal n. 4 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016
 (RU 2015 3205; FF 2013 6175).
@@ -785,13 +788,13 @@ a.
 
 gli impiegati delle imprese di trasporto a fune titolari di un’autorizzazione
 secondo l’articolo 3 capoverso 1 o 2 della presente legge o di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20 marzo
-200925 sul trasporto di viaggiatori;
+200926 sul trasporto di viaggiatori;
 
 b.
 
 le persone incaricate di un compito in luogo degli impiegati di cui alla lettera a.
 
-Art. 25e26
+Art. 25e27
 
 Perseguimento penale
 
@@ -838,8 +841,8 @@ Disposizioni transitorie
 
 trattate secondo il diritto anteriore dall’autorità competente in virtù del medesimo.
 
-25
 26
+27
 
 12
 
@@ -861,9 +864,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200727
+Data dell’entrata in vigore: 1° gennaio 200728
 
-27
+28
 
 DCF del 21 dic. 2006.
 
@@ -877,9 +880,9 @@ Allegato
 (art. 28)
 
 Modifica del diritto vigente
-…28
+…29
 
-28
+29
 
 14
 
