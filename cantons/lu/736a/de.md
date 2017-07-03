@@ -1,0 +1,107 @@
+---
+jurisdiction: "LU"
+number: "736a"
+title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
+lang: "de"
+version: "2017-07-04"
+source: "https://www.lexfind.ch/tolv/62779/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
+format: "pdf"
+---
+
+Nr. 736a
+Beschluss
+über die gemeindeweise Inkraftsetzung von neuen
+Bestimmungen im Planungs- und Baurecht
+vom 4. Juli 2017 (Stand 4. Juli 2017)
+
+Der Regierungsrat des Kantons Luzern,
+gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
+und auf § 69 Absatz 2 der Planungs- und Bauverordnung vom 29. Oktober 20132,
+beschliesst:
+
+Ziff. 1
+1
+
+In den folgenden Gemeinden gelten die §§ 23–25, 27, 28, 75 Absätze 1 und 2, 112a
+Absatz 1, 120–126, 130, 132, 138 und 139 des Planungs- und Baugesetzes 3 gemäss Änderung vom 17. Juni 2013 sowie die §§ 11–18 und 34–36 der Planungs- und Bauverordnung4 vom 29. Oktober 2013, während die älteren Bestimmungen gemäss den Anhängen 1 der beiden Erlasse nicht mehr gelten:
+Gemeinde
+
+Beschlussfassung Gemeinde
+
+Eich
+
+18. Januar 2017
+
+1
+
+2
+3
+4
+5
+6
+
+*
+
+5
+
+Inkrafttreten
+
+6
+
+4. Juli 2017
+
+G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über
+die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das
+Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und
+Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des
+PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen
+der PBV, Stand 1. Oktober 2011.
+SRL Nr. 736
+SRL Nr. 735
+SRL Nr. 736
+gemäss § 63 PBG
+gemäss § 64 Abs. 4 PBG
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 2017 1947 | G 2017-084
+
+2
+
+Nr. 736a
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+
+Beschlussdatum
+04.07.2017
+
+Inkrafttreten
+04.07.2017
+
+Änderung
+Erstfassung
+
+Fundstelle G
+K 2017 1947 | G 2017084
+
+Nr. 736a
+
+3
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+04.07.2017
+
+Inkrafttreten
+04.07.2017
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+Fundstelle G
+K 2017 1947 | G 2017084
