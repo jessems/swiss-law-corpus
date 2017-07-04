@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convention internationale de 1989 sur l'assistance, du 28 avril 1989"
 lang: "fr"
-version: "2012-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20120927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20120927-fr-pdf-a.pdf"
+version: "2017-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20170705/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20170705-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 14 juillet 1996
 
-(Etat le 27 septembre 2012)
+(Etat le 5 juillet 2017)
 
 Les Etats Parties à la présente Convention,
 reconnaissant qu’il est souhaitable de fixer par voie de convention des règles internationales uniformes concernant les opérations d’assistance,
@@ -128,11 +128,11 @@ d’assistance.
 Convention est déterminée par la législation de l’Etat où cette autorité est située.
 2
 
-0.747.363.4
-
-Assistance
+Assistance. Conv. internationale de 1989
 
 Art. 6
+
+0.747.363.4
 
 Contrats d’assistance
 
@@ -148,7 +148,7 @@ Annulation et modification des contrats
 Un contrat ou l’une quelconque de ses clauses peut être annulé ou modifié si:
 a)
 
-le contrat a été conclu sous une pression abusive ou sous l’influence du danger et que ses clauses ne sont pas équitables; ou si
+le contrat a été conclu sous une pression abusive ou sous l’influence du danger et que ses clauses ne sont pas équitables, ou si
 
 b)
 
@@ -173,7 +173,7 @@ pour prévenir ou limiter les dommages à l’environnement;
 c)
 
 chaque fois que les circonstances l’exigent raisonnablement, de chercher à
-obtenir l’aide d’autres assistants; et
+obtenir l’aide d’autres assistants, et
 
 d)
 
@@ -190,7 +190,7 @@ de coopérer pleinement avec lui pendant les opérations d’assistance;
 b)
 
 ce faisant, d’agir avec le soin voulu pour prévenir ou limiter les dommages à
-l’environnement; et
+l’environnement, et
 
 c)
 
@@ -226,9 +226,9 @@ Coopération
 
 Chaque fois qu’il édicte des règles ou prend des décisions sur des questions relatives
 à des opérations d’assistance, telles que l’admission dans les ports de navires en
-détresse ou la fourniture de moyens aux assistants, un Etat Partie prend en considération la nécessité d’une coopération entre les assistants, les autres parties intéressées
-et les autorités publiques, afin d’assurer une exécution efficace et réussie des opérations d’assistance pour sauver des vies ou des biens en danger, aussi bien que pour
-prévenir les dommages à l’environnement en général.
+détresse ou la fourniture de moyens aux assistants, un Etat Partie prend en considération la nécessité d’une coopération entre les assistants, les autres parties intéressées et les autorités publiques, afin d’assurer une exécution efficace et réussie des
+opérations d’assistance pour sauver des vies ou des biens en danger, aussi bien que
+pour prévenir les dommages à l’environnement en général.
 
 Chapitre III Droits des assistants
 Art. 12
@@ -245,18 +245,16 @@ Critères d’évaluation de la rémunération
 
 1. La rémunération est fixée en vue d’encourager les opérations d’assistance compte
 tenu des critères suivants, sans égard à l’ordre dans lequel ils sont présentés ci-dessous:
-
-4
-
-0.747.363.4
-
-Assistance
-
 a)
+4
 
 la valeur du navire et des autres biens sauvés;
 
+Assistance. Conv. internationale de 1989
+
 b)
+
+0.747.363.4
 
 l’habileté et les efforts des assistants pour prévenir ou limiter les dommages
 à l’environnement;
@@ -323,14 +321,13 @@ jusqu’à un maximum de 30 % des dépenses engagées par l’assistant. Toutefo
 tribunal le juge équitable et juste, compte tenu des critères pertinents énoncés au
 par. 1 de l’art. 13, il peut encore augmenter cette indemnité spéciale, mais l’augmentation totale ne doit en aucun cas représenter plus de 100 % des dépenses engagées
 par l’assistant.
-
+3. Les dépenses de l’assistant visent, aux fins des par. 1 et 2, les débours raisonnablement engagés par l’assistant dans les opérations d’assistance ainsi qu’une somme
 5
 
 0.747.363.4
 
 Navigation
 
-3. Les dépenses de l’assistant visent, aux fins des par. 1 et 2, les débours raisonnablement engagés par l’assistant dans les opérations d’assistance ainsi qu’une somme
 équitable pour le matériel et le personnel effectivement et raisonnablement utilisés
 dans les opérations d’assistance, compte tenu des critères énoncés aux al. h), i) et j)
 du par. 1 de l’art. 13.
@@ -376,13 +373,14 @@ Un assistant peut être privé de la totalité ou d’une partie du paiement dû
 la présente Convention dans la mesure où les opérations d’assistance ont été rendues
 nécessaires ou plus difficiles par sa faute ou sa négligence, ou s’il est rendu coupable
 de fraude ou de malhonnêteté.
+
 6
 
-0.747.363.4
-
-Assistance
+Assistance. Conv. internationale de 1989
 
 Art. 19
+
+0.747.363.4
 
 Défense d’effectuer des opérations d’assistance
 
@@ -412,9 +410,7 @@ son mieux pour obtenir des propriétaires de la cargaison, avant que celle-ci ne
 libérée, une garantie suffisante au titre des créances formées contre eux, intérêts et
 frais compris.
 3. Le navire et les autres biens sauvés ne doivent pas, sans le consentement de
-l’assistant, être enlevés du premier port ou lieu où ils sont arrivés après l’achèvement
-des opérations d’assistance, jusqu’à ce qu’ait été constituée une garantie suffisante
-au titre de la créance de l’assistant sur le navire ou les biens concernés.
+l’assistant, être enlevés du premier port ou lieu où ils sont arrivés après l’achèvement des opérations d’assistance, jusqu’à ce qu’ait été constituée une garantie suffisante au titre de la créance de l’assistant sur le navire ou les biens concernés.
 Art. 22
 
 Paiement provisoire
@@ -477,23 +473,24 @@ Signature, ratification, acceptation, approbation et adhésion
 1. La présente Convention est ouverte à la signature au Siège de l’Organisation du
 1er juillet 1989 au 30 juin 1990. Elle reste ensuite ouverte à l’adhésion.
 2. Les Etats peuvent exprimer leur consentement à être liés par la présente Convention par:
-a)
 
 8
 
-signature sans réserve quant à la ratification, l’acceptation ou l’approbation;
+a)
+
+signature sans réserve quant à la ratification, l’acceptation ou l’approbation,
 ou
-
-0.747.363.4
-
-Assistance
 
 b)
 
 signature sous réserve de ratification, d’acceptation ou d’approbation, suivie
-de ratification, d’acceptation ou d’approbation; ou
+de ratification, d’acceptation ou d’approbation, ou
+
+Assistance. Conv. internationale de 1989
 
 c)
+
+0.747.363.4
 
 adhésion.
 
@@ -547,17 +544,16 @@ Dénonciation
 laquelle la présente Convention entre en vigueur à l’égard de cet Etat.
 2. La dénonciation s’effectue au moyen du dépôt d’un instrument de dénonciation
 auprès du Secrétaire général.
+3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
+reçu l’instrument de dénonciation ou à l’expiration de tout délai plus long énoncé
+dans cet instrument.
 
 9
 
 0.747.363.4
+Art. 32
 
 Navigation
-
-3. La dénonciation prend effet un an après la date à laquelle le Secrétaire général a
-reçu l’instrument de dénonciation ou à l’expiration de tout délai plus long énoncé
-dans cet instrument.
-Art. 32
 
 Révision et amendement
 
@@ -579,12 +575,12 @@ informe tous les Etats qui ont signé la présente Convention ou y ont adhéré
 ainsi que tous les Membres de l’Organisation:
 i) de toute nouvelle signature ou de tout dépôt d’un nouvel instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion, ainsi que de
-leur date;
-ii) de la date de l’entrée en vigueur de la présente Convention;
+leur date,
+ii) de la date de l’entrée en vigueur de la présente Convention,
 iii) du dépôt de tout instrument de dénonciation de la présente Convention,
 ainsi que de la date à laquelle il a été reçu et de la date à laquelle la
-dénonciation prend effet;
-iv) de tout amendement adopté conformément à l’art. 32;
+dénonciation prend effet,
+iv) de tout amendement adopté conformément à l’art. 32,
 v) de la réception de toute réserve, déclaration ou notification faite en vertu de la présente Convention;
 
 b)
@@ -602,13 +598,14 @@ Langues
 
 La présente Convention est établie en un seul exemplaire original en langues
 anglaise, arabe, chinoise, espagnole, française et russe, chaque texte faisant également foi.
+
 3
 
 10
 
 RS 0.120
 
-Assistance
+Assistance. Conv. internationale de 1989
 
 0.747.363.4
 
@@ -623,7 +620,7 @@ Fait à Londres ce vingt-huit avril mil neuf cent quatre-vingt-neuf.
 
 Navigation
 
-Champ d’application le 27 septembre 20124
+Champ d’application le 5 juillet 20174
 Etats parties
 
 Ratification
@@ -644,6 +641,7 @@ Hong Kong* a
 Congo (Brazzaville)
 Croatie*
 Danemark
+Djibouti
 Dominique
 Egypte
 Emirats arabes unis
@@ -651,6 +649,7 @@ Equateur*
 Espagne
 Estonie*
 Etats-Unis
+Fidji
 Finlande
 France*
 Géorgie
@@ -663,11 +662,9 @@ Iran*
 Irlande*
 Islande
 Italie
+Jamaïque
 Jordanie
 Kenya
-Kiribati
-Lettonie
-Libéria
 
 14 juin
 26 mars
@@ -684,6 +681,7 @@ Libéria
 7 septembre
 10 septembre
 30 mai
+12 octobre
 31 août
 14 mars
 4 octobre
@@ -691,6 +689,7 @@ Libéria
 27 janvier
 31 juillet
 27 mars
+8 mars
 12 janvier
 21 décembre
 25 août
@@ -703,11 +702,9 @@ Libéria
 6 janvier
 21 mars
 14 juillet
+28 novembre
 3 octobre
 21 juillet
-5 février
-17 mars
-18 septembre
 
 4
 
@@ -730,6 +727,7 @@ Entrée en vigueur
 2004 A
 1998 A
 1995
+2015 A
 2001 A
 1991 A
 1993 A
@@ -737,6 +735,7 @@ Entrée en vigueur
 2005
 2001 A
 1992
+2016 A
 2007
 2001 A
 1995 A
@@ -749,11 +748,9 @@ Entrée en vigueur
 1995
 2002 A
 1995
+2013 A
 1995 A
 1999 A
-2007 A
-1999 A
-2008 A
 
 14 juin
 26 mars
@@ -770,6 +767,7 @@ Entrée en vigueur
 7 septembre
 10 septembre
 14 juillet
+12 octobre
 31 août
 14 juillet
 14 juillet
@@ -777,6 +775,7 @@ Entrée en vigueur
 27 janvier
 31 juillet
 14 juillet
+8 mars
 12 janvier
 21 décembre
 25 août
@@ -789,14 +788,12 @@ Entrée en vigueur
 14 juillet
 21 mars
 14 juillet
+28 novembre
 3 octobre
 21 juillet
-5 février
-17 mars
-18 septembre
 
 2007
-2012
+2013
 2002
 1996
 1998
@@ -810,6 +807,7 @@ Entrée en vigueur
 2005
 1999
 1996
+2016
 2002
 1996
 1996
@@ -818,6 +816,7 @@ Entrée en vigueur
 
 2002
 1996
+2017
 2008
 2002
 1996
@@ -830,31 +829,39 @@ Entrée en vigueur
 1996
 2003
 1996
+2014
 1996
 2000
-2008
-2000
-2009
 
-RO 1996 1635, 2005 1317, 2008 99, 2009 617 et 2012 5793.
+RO 1996 1635, 2005 1317, 2008 99, 2009 617, 2012 5793, 2017 3797.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.747.363.4
 
-Assistance
+Assistance. Conv. internationale de 1989
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Kiribati
+5 février
+Lettonie
+17 mars
+Libéria
+18 septembre
 Lituanie*
 15 novembre
+Maroc
+25 février
 Maurice
 17 décembre
 Mexique*
 10 octobre
+Mongolie
+2 septembre
 Monténégro
 19 avril
 Nigéria
@@ -918,20 +925,17 @@ Saint-Kitts-et-Nevis
 7 octobre
 Sierra Leone
 26 juillet
-Slovénie
-23 décembre
-Suède*
-19 décembre
-Suisse
-12 mars
-Syrie*
-19 mars
 
 Entrée en vigueur
 
+2007 A
 1999 A
+2008 A
+1999 A
+2016 A
 2002 A
 1991
+2015 A
 2012 A
 1990
 2012 A
@@ -942,9 +946,14 @@ Entrée en vigueur
 2011 A
 1997
 
+5 février
+17 mars
+18 septembre
 15 novembre
+25 février
 17 décembre
 14 juillet
+2 septembre
 19 avril
 14 juillet
 27 juin
@@ -955,9 +964,14 @@ Entrée en vigueur
 29 septembre
 10 décembre
 
+2008
 2000
+2009
+2000
+2017
 2003
 1996
+2016
 2013
 1996
 2013
@@ -1035,29 +1049,16 @@ Entrée en vigueur
 1999
 2004 A
 2001 A
-2005 A
-1995
-1993
-2002 A
 
 22 juillet
 25 mai
 7 octobre
 26 juillet
-23 décembre
-19 décembre
-14 juillet
-19 mars
 
 1998
 2000
 2005
 2002
-2006
-1996
-1996
-2003
-
 13
 
 0.747.363.4
@@ -1069,49 +1070,73 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Slovénie
+Suède*
+Suisse
+Syrie*
 Tonga
 Tunisie*
+Turquie*
+Ukraine
 Vanuatu
 Yémen
 
+23 décembre
+19 décembre
+12 mars
+19 mars
 18 septembre
 5 mai
+27 juin
+15 juin
 18 février
 23 septembre
-
-*
-
-a
-
-b
-
-14
 
 Entrée en vigueur
 
+2005 A
+1995
+1993
+2002 A
 2003 A
 1999 A
+2014 A
+2017 A
 1999 A
 2008 A
 
+23 décembre
+19 décembre
+14 juillet
+19 mars
 18 septembre
 5 mai
+27 juin
+15 juin
 18 février
 23 septembre
 
+2006
+1996
+1996
+2003
 2004
 2000
+2015
+2018
 2000
 2009
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
-consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
-www.imo.org/ ou obtenus à la Direction du droit international public (DDIP), Section des
-traités internationaux, 3003 Berne.
-Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
+au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
+l’Organisation maritime internationale (OMI): www.imo.org/ ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-La Convention s’applique au Royaume en Europe.
+b La Convention s’applique au Royaume en Europe.
+
+14
