@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et des migrations et les communes"
 lang: "fr"
-version: "2015-03-01"
-source: "https://www.lexfind.ch/tolv/169638/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/169639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -80,12 +80,18 @@ personnelles, du 5 octobre 2001.
 Art. 9 (23) Communication de listes de données personnelles à des fins politiques
 L'office est autorisé à fournir des listes de données personnelles contenant des informations sur le nom, le prénom, l'année de naissance et l'adresse d’électeurs sur territoire genevois,
 aux partis politiques, aux groupements, aux associations ou particuliers démontrant qu'ils entendent en user dans le cadre d'une campagne de votation ou d'élection.
+Art. 9A (27) Liste des personnes décédées
+1 L'office est autorisé à transmettre à la Chambre des notaires de Genève des listes de données personnelles contenant des informations sur le nom, le prénom, la date et le lieu de
+naissance, l'état civil, le sexe, le canton d'origine (Suisses) ou la nationalité (étrangers), l'adresse, la date et le lieu de décès, nécessaires à l'accomplissement des tâches légales des
+notaires.
+2 Ces données sont à l'usage exclusif des notaires et leur divulgation à des tiers est interdite.
 
 Chapitre IV(23) Taxes
 Art. 10(23) Dispositions générales
 Compétences
 
 1 L'office et les communes sont chargés de percevoir les taxes afférentes au séjour et au domicile des Confédérés.
+
 2 Pour une demande de reconsidération, une taxe de 100 F est perçue. (26)
 Encaissement
 
@@ -94,7 +100,6 @@ ou la réduction des taxes.
 Majoration
 
 4 Les taxes prélevées en application du présent règlement pour les prestations d'une étendue extraordinaire ou présentant des difficultés particulières, peuvent être majorées jusqu'à
-
 concurrence de 50% du montant de base.
 Art. 11(23) Taxes générales
 1 Les frais d’acheminement postal sont à la charge du destinataire, sauf en cas d’envoi par lettre standard au tarif de base du courrier B (gratuit).
@@ -209,11 +214,11 @@ g, et, d’autre part, à l’établissement et à la production du titre de sé
 9 Les ressortissants d’un Etat qui n’est ni partie à l’ALCP ni membre de l’AELE, membres de la famille d’un ressortissant d’un Etat partie à l’ALCP ou d’un Etat membre de l’AELE, qui
 sont célibataires, ont moins de 18 ans et ont obtenu un droit de demeurer au sens de l’annexe I, article 4, de l’ALCP ou de l’annexe K, appendice 1, article 4, de la convention instituant
 l’Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 30 F au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation
+
 en vertu de l’alinéa 1, lettres a à g, et, d’autre part, à l’établissement et à la production du titre de séjour visés à l’alinéa 2, lettre a, et à l’alinéa 3.(26)
 10 Pour les décisions et les prestations concernant plus de 12 personnes réunies, un émolument de groupe est perçu. Il s'élève au montant correspondant à 12 émoluments visés aux
 alinéas 1, 4, 5 et 7.(26)
 11 Les changements d’adresse annoncés en ligne sur le site Internet de l’office sont gratuits. (26)
-
 Art. 16(23) Autres taxes pour les étrangers
 Les taxes suivantes sont en outre perçues pour :
 a) l'envoi du titre de séjour en courrier recommandé
@@ -267,21 +272,30 @@ Art. 19(23) Tarifs
 Les tarifs sont les suivants pour :
 a) tarif de base :
 1° listes jusqu’à 500 administrés et par tranche de 500
-2° listes en application de l’article 9, dans les 3 mois précédant une opération électorale
 
 500 F
+
+2° listes en application de l’article 9, dans les 3 mois précédant une opération électorale
+
 100 F (26)
+
+3° listes en application de l'article 9A
+
+50 F(27)
 
 b) suppléments :
 1° impression d'étiquettes autocollantes :
 jusqu'à 500 étiquettes et par tranche de 500
+
+200 F
+
 2° travaux de développement informatique,
 par personne et par heure
 
-200 F
 250 F
 
 3° travaux de traitement informatique, par heure
+
 375 F
 
 Chapitre V(23) Dispositions finales et transitoires
@@ -374,6 +388,10 @@ vigueur
 15.05.2014
 01.03.2015
 
+28.06.2017
+
+05.07.2017
+
 Modifications :
 1. n.t. : 4/c
 2. n.t. : 4-5, 7
@@ -412,3 +430,4 @@ Renumérotation des articles et chapitre :
 26. n. : (d. : 15/9 >> 15/10) 15/9, 15/11, 18/6;
 n.t. : 3/2, 3/3, 5/1, 10/2, 12, 15/4, 15/5, 15/7, 15/8, 18 (note), 18/1, 18/2, 18/3, 18/4, 19/a;
 a. : 16/f, 16/g, 19/c
+27. n. : 9A, 19/a 3°
