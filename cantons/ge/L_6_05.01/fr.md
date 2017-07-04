@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/173397/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/173400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -20,7 +20,9 @@ du 17 décembre 2007
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'accord intercantonal sur les marchés publics, du 25 novembre 1994;
-vu la loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997, (7)
+vu la loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997; (7)
+vu l'article 52A de la loi en matière de chômage, du 11 novembre 1983; (14)
+vu l'article 7A de la loi sur l'intégration des personnes handicapées, du 16 mai 2003, (14)
 arrête :
 
 Titre I Dispositions générales et champ d'application
@@ -44,7 +46,9 @@ i) candidat : tout prestataire participant à une procédure de passation d'un m
 j) soumissionnaire : le candidat est désigné ci-après soumissionnaire lorsqu'il a déposé une offre;
 k) adjudicataire : le candidat est désigné ci-après adjudicataire lorsqu'il a obtenu le marché;
 l) entreprise générale : toute entreprise adjudicataire chargée d'exécuter l'ensemble des prestations nécessaires à la réalisation d'un ouvrage; l'autorité adjudicatrice n'adjuge
-qu'un seul marché pour l'ensemble des prestations.
+qu'un seul marché pour l'ensemble des prestations;
+m) entreprise exécutante : toute entreprise ou personne indépendante participant à l’exécution du marché, notamment en qualité d’adjudicataire, de sous-traitant ou d'entreprise
+pratiquant une forme de location de services au sens de l'article 27 de l'ordonnance fédérale sur le service de l'emploi et la location de services, du 16 janvier 1991. (13)
 Art. 3 Champ d'application
 1 Le présent règlement régit la passation de tous les marchés soumis ou non soumis aux traités internationaux. Le titre IV institue des dispositions complémentaires applicables aux
 seuls marchés soumis aux traités internationaux.
@@ -65,7 +69,7 @@ b) aux marchés de services, selon l'annexe 4;
 c) aux marchés de fournitures, soit l'acquisition de biens mobiliers, notamment sous forme d'achat, de crédit-bail, de leasing, de bail à loyer, de bail à ferme ou de location-vente.
 Art. 7 Autorités adjudicatrices
 1 Sont assujettis au présent règlement :
-a) l'Etat, les communes et leurs établissements ou fondations de droit public, dans la mesure où ils n'ont pas un caractère purement commercial ou industriel;
+a) l'Etat, les communes et leurs établissements ou fondations de droit public, dans la mesure où ils n'ont pas un caractère commercial ou industriel; (14)
 b) les entreprises publiques ayant pour but l'accomplissement de tâches cantonales ou communales;
 c) les privés pour les projets et prestations subventionnés à plus de 50% du coût total par des fonds publics;
 d) les organismes et entreprises privés ou publics opérant au moyen d'une concession ou d'un monopole de droit dans les domaines de l'approvisionnement en eau, en énergie et
@@ -74,7 +78,8 @@ e) les autres autorités adjudicatrices, selon les traités internationaux en vi
 f) les organisations communes, quelle que soit leur forme juridique, composées d'autorités adjudicatrices assujetties.
 2 Ne sont pas assujetties au présent règlement, les autorités adjudicatrices au bénéfice d'une décision d'exemption prise en application de l'article 3, paragraphe 5, de l'accord bilatéral
 entre la Communauté européenne et la Confédération suisse sur certains aspects relatifs aux marchés publics.
-3 De même, lorsque les caisses de pension publiques exercent une activité commerciale ou industrielle en concurrence directe avec des entités privées, elles ne sont pas assujetties.
+3 De même, lorsque les caisses de pension publiques, ou les fondations immobilières de droit public, exercent une activité commerciale ou industrielle en concurrence directe avec des
+entités privées, elles ne sont pas assujetties.(14)
 
 Titre II Choix de la procédure
 Chapitre I Estimation de la valeur du marché
@@ -91,13 +96,13 @@ hormis les prestations de services liées à la réalisation de l'ouvrage et les
 2 Pour déterminer si un marché de construction dépasse les seuils de l'annexe 2, on tient compte de la valeur estimée du marché à adjuger.
 3 Si plusieurs marchés de fournitures ou de services identiques sont passés ou si un marché de fournitures ou de services est subdivisé en plusieurs marchés séparés de nature
 identique, la valeur du marché est calculée :
+
 a) soit selon la valeur totale effective des marchés répétitifs passés au cours des 12 derniers mois;
 b) soit selon la valeur estimée des marchés répétitifs au cours de l'exercice ou dans les 12 mois qui suivent le premier marché.
 4 Si un marché de construction, de fournitures ou de services contient des options sur des marchés ultérieurs, la valeur globale est déterminante.
 5 Pour les marchés de fournitures et de services sous la forme de leasing, location ou location-vente, de même que pour tous les autres marchés ne prévoyant pas expressément un
 prix global, la valeur du marché représente :
 a) pour les contrats de durée déterminée, la valeur globale estimée pour la durée du contrat, dans la mesure où celle-ci s'élève jusqu'à 12 mois, ou la valeur globale, y compris la
-
 valeur résiduelle estimée, lorsque la durée s'élève à plus de 12 mois;
 b) pour les contrats de durée indéterminée, le taux mensuel multiplié par 48.
 6 La valeur d'un concours se compose :
@@ -168,24 +173,26 @@ sauf dans la procédure de gré à gré.
 Art. 19 Récusation
 Les personnes appelées à préparer ou à rendre une décision en matière de marchés publics doivent se récuser aux conditions de l'article 15 de la loi sur la procédure administrative, du
 12 septembre 1985.
-Art. 20(5) Respect des conditions de travail locales
-1 Pour le personnel appelé à travailler sur le territoire genevois, les soumissionnaires et les sous-traitants doivent respecter les dispositions relatives à la protection sociale des
-travailleurs et aux conditions de travail applicables à Genève dans leur secteur d'activité.(8)
-2 L'office cantonal de l'inspection et des relations du travail (ci-après : l’office cantonal) est l'autorité compétente chargée du contrôle des prestataires concernés conformément à l'article
-5, alinéa 3, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.
-3 Les autorités adjudicatrices visées à l'article 7, alinéa 1, du présent règlement sont tenues de mettre à la disposition de l'office cantonal, à sa demande et par tout moyen approprié,
-les données utiles concernant les prestataires au bénéfice de marchés publics dans une période déterminée; les alinéas 6 et 7 sont réservés.(8)
-4 Par données utiles, il faut entendre la raison sociale du prestataire ainsi que le montant des marchés obtenus.
-5 S'agissant d'un marché ou d'un prestataire en particulier, les autorités adjudicatrices peuvent être amenées à fournir à l'office cantonal des renseignements complémentaires
-concernant notamment la nature des marchés ainsi que la sous-traitance.
-6 Pour les marchés de construction, les autorités sont tenues de transmettre spontanément à l’office cantonal les données nécessaires à la mise en œuvre de l’article 5, alinéa 4, de la
-loi fédérale sur les mesures d'accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail, du 8 octobre
-1999.(8)
-7 Par données nécessaires, il faut entendre les raisons sociales de l’entreprise contractante et de tout sous-traitant annoncé au sens de l’article 35, alinéa 2, du présent règlement; pour
-la transmission de ces informations, l’office cantonal met à la disposition des autorités un formulaire électronique.(8)
+Art. 20(14) Respect des conditions de travail
+1 Pour le personnel appelé à travailler sur le territoire genevois, les soumissionnaires et les entreprises exécutantes doivent respecter les dispositions relatives à la protection sociale
+des travailleurs et aux conditions de travail applicables à Genève dans leur secteur d'activité.
+2 L’office cantonal de l’inspection et des relations du travail (ci-après : l’office cantonal) établit les usages en la matière, conformément à l’article 23 de la loi sur l’inspection et les
+relations du travail, du 12 mars 2004.
+3 Les organes visés à l’article 5, alinéa 3, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997, sont chargés du contrôle des
+soumissionnaires et entreprises exécutantes.
+4 Les autorités adjudicatrices visées à l'article 7, alinéa 1, du présent règlement sont tenues de mettre à la disposition des organes de contrôle des conditions de travail, à leur demande
+et par tout moyen approprié, les données utiles concernant les adjudicataires au bénéfice de marchés publics dans une période déterminée.
+5 Par données utiles, il faut entendre la raison sociale de l’adjudicataire ainsi que le montant des marchés obtenus.
 
-Art. 21 Egalité entre femmes et hommes
-Les soumissionnaires doivent respecter le principe de l'égalité entre femmes et hommes.
+6 S'agissant d'un marché ou d'un adjudicataire en particulier, les autorités adjudicatrices doivent fournir, sur demande des organes de contrôle des conditions de travail, les
+renseignements complémentaires concernant notamment la nature des marchés ainsi que tout renseignement sur les entreprises exécutantes.
+Art. 20A(14) Paiement des salaires et des charges sociales
+1 Dans ses contrats, l'autorité adjudicatrice peut conditionner le paiement du prix à la preuve du paiement des salaires et charges sociales des travailleurs ayant participé à la réalisation
+du marché.
+2 L’autorité adjudicatrice prévoit les dispositions contractuelles permettant le règlement d'éventuelles créances de salaire impayé des travailleurs ayant participé à la réalisation du
+marché sur territoire genevois.
+Art. 21(14) Egalité entre femmes et hommes
+Les soumissionnaires et les entreprises exécutantesdoivent respecter le principe de l'égalité entre femmes et hommes.
 Art. 22 Confidentialité et droits d'auteur
 1 Les informations mises à disposition par les soumissionnaires, en particulier les secrets d’affaires et de fabrication, sont traitées de façon confidentielle.
 2 L’autorité adjudicatrice ne peut faire usage ou transmettre à des tiers les offres écartées ou non retenues qu'avec l'accord des intéressés.
@@ -197,6 +204,9 @@ Les documents concernant les procédures de passation des marchés publics sont 
 Art. 24 Choix des critères
 L'autorité adjudicatrice choisit des critères objectifs, vérifiables et pertinents par rapport au marché. Elle doit les énoncer clairement et par ordre d'importance au moment de l'appel
 d'offres.
+Art. 24A(14) Engagement en faveur de l'emploi lors de procédures de gré à gré
+Pour l'attribution d'un marché public de gré à gré selon l'article 15, l'autorité adjudicatrice peut prendre en considération l'engagement des entreprises en faveur de l'emploi au sens de
+l'article 43, alinéa 4.
 
 Chapitre II Appel d'offres
 Art. 25(12) Publication
@@ -258,11 +268,13 @@ une offre et pour quels motifs.
 Art. 32 Conditions de participation
 1 Ne sont prises en considération que les offres accompagnées, pour le soumissionnaire et ses sous-traitants, des documents suivants :
 a) attestations justifiant que la couverture du personnel en matière d'assurances sociales est assurée conformément à la législation en vigueur au siège du soumissionnaire et
+
 que ce dernier est à jour avec le paiement de ses cotisations;
 b) attestation certifiant pour le personnel appelé à travailler sur territoire genevois :
 1° soit que le soumissionnaire est lié par la convention collective de travail de sa branche, applicable à Genève,
-2° soit qu’il a signé, auprès de l’office cantonal, un engagement à respecter les usages de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture
-du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accident et d’allocations familiales;
+2° soit qu’il a signé, auprès de l’office cantonal, un engagement à respecter les usages en vigueur à Genève qui lui sont applicables, notamment en ce qui concerne les
+salaires minimaux,la couverture du personnel en matière de retraite, y compris retraite anticipée , de perte de gain en cas de maladie, d’assurance-accidents et d’allocations
+familiales, ainsi que la contribution professionnelle; (14)
 c) attestation de l’autorité fiscale compétente justifiant que le soumissionnaire s’est acquitté de ses obligations en matière d’impôt à la source retenu sur les salaires de son
 personnel ou qu'il n'a pas de personnel soumis à cet impôt;
 d) déclaration du soumissionnaire s’engageant à respecter le principe de l’égalité entre femmes et hommes.
@@ -272,11 +284,10 @@ b) signer un engagement officiel à respecter ces usages à l'égard de son pers
 c) remettre à l’office cantonal lors de la signature dudit engagement les attestations de l’alinéa 1, lettre a.
 3 Pour être valables, les attestations visées à l'alinéa 1 ne doivent pas être antérieures de plus de 3 mois à la date fixée pour leur production, sauf dans les cas où elles ont, par leur
 contenu, une durée de validité supérieure.
-
 4 Si le soumissionnaire prouve que les documents exigés par l'autorité adjudicatrice n'existent pas à son siège, des moyens de preuve équivalents peuvent être acceptés.
 5 Si le soumissionnaire n'emploie pas de personnel, il doit prouver son statut d'indépendant. Dans ce cas, il est délivré de l'obligation de fournir les attestations concernant le personnel.
 Art. 33 Critères d'aptitude
-L'autorité adjudicatrice définit des critères d'aptitude conformément à l'article 24. Elle peut exiger des soumissionnaires des justificatifs attestant leur capacité sur les plans financier,
+1 L'autorité adjudicatrice définit des critères d'aptitude conformément à l'article 24. Elle peut exiger des soumissionnaires des justificatifs attestant leur capacité sur les plans financier,
 économique, technique, organisationnel et du respect des composantes du développement durable, tels que :
 a) preuve que le candidat exerce une activité en rapport avec celle dont relève la soumission, par exemple sous forme d'un extrait du registre du commerce ou d'un registre
 professionnel;
@@ -284,6 +295,9 @@ b) déclaration indiquant l'effectif de la main-d'œuvre permanente et le nombre
 c) extrait du registre des poursuites et faillites;
 d) pièces comptables;
 e) certificat de qualité.
+2 Pour les marchés de construction, les entreprises doivent justifier qu’elles disposent du nombre d’employés fixes nécessaires à la réalisation de la prestation en équivalence plein
+temps, le nombre d'employés annoncés aux assurances sociales faisant foi.(13)
+3 Pour les marchés de construction, les entreprises doivent être actives depuis plus de 3 ans. (14)
 
 Chapitre IV Offres
 Art. 34 Offre commune
@@ -291,25 +305,68 @@ Art. 34 Offre commune
 d'offres.
 2 Ne sont prises en considération que les offres communes pour lesquelles chaque membre du groupe satisfait à l'ensemble des dispositions du présent règlement, notamment aux
 articles 31 à 33; à défaut, l'offre commune est écartée.
-Art. 35 Sous-traitance
-1 Les soumissionnaires doivent indiquer, lors de la remise de leur offre, le type et la part des prestations qui seront sous-traitées, ainsi que le nom et le domicile ou le siège de leurs
-sous-traitants; les alinéas 2 à 4 sont réservés.(8)
-2 Pour les marchés de construction, l’entreprise contractante doit annoncer à l’autorité adjudicatrice tout sous-traitant participant à l’exécution de la prestation, durant toute la durée
-d’exécution du contrat. L’annonce doit être faite avant le début prévu des travaux sous-traités; elle doit indiquer, outre les éléments visés à l’alinéa 1, le lieu de la prestation et le début
-prévu des travaux sous-traités.(8)
-3 En cas de violation de l’obligation d’annonce de l’alinéa 2, l’autorité adjudicatrice ordonne au sous-traitant de suspendre immédiatement ses travaux et le contraint à quitter le lieu de la
-prestation. A titre exceptionnel, sur requête de l’autorité adjudicatrice, le Conseil d’Etat peut renoncer à la mesure, notamment lorsque l’arrêt des travaux est de nature à compromettre
-un intérêt public prépondérant.(8)
-4 La suspension des travaux dure jusqu’à ce que l’entreprise contractante ait fait l’annonce du sous-traitant prévu à l’alinéa 2 et que l’office cantonal, ou la commission paritaire
-concernée chargée du contrôle par délégation, ait pu établir que le sous-traitant respecte les conditions de travail locales.(8)
-5 Tout sous-traitant doit satisfaire à l'ensemble des dispositions du présent règlement, notamment aux articles 31 à 33. (8)
-6 L’autorité adjudicatrice peut exiger au surplus des soumissionnaires qu’ils fournissent, pièces justificatives à l’appui, toutes indications utiles quant aux conditions auxquelles ils
-envisagent de faire appel à des sous-traitants.(8)
-7 Un soumissionnaire peut être exclu s’il subsiste à l’encontre de l’un de ses sous-traitants un motif d’exclusion au sens de l’article 42. Il en va de même de la révocation de
-l’adjudication au sens de l’article 48.(8)
-Art. 36 Entreprise générale
-Dans le cadre des marchés de construction adjugés à une entreprise générale, l’entrepreneur général se conforme aux exigences de l’article 35 et s’engage par écrit à exiger de ses
-prestataires qu’ils remplissent les conditions des articles 31 à 33.
+Art. 35(14) Sous-traitance
+En général
+
+1 Les soumissionnaires doivent indiquer, lors de la remise de leur offre, le type et la part des prestations qui sont appelées à être sous-traitées, ainsi que le nom et le domicile ou le
+siège de leurs sous-traitants.
+2 Tout sous-traitant doit satisfaire à l'ensemble des dispositions du présent règlement, notamment aux articles 20, 21 et 31 à 33.
+3 Les soumissionnaires doivent s'assurer, lors du dépôt de leur offre, lors de la conclusion de leur contrat et pendant son exécution, du respect par tous les sous-traitants des
+dispositions relatives à la protection sociale des travailleurs et des conditions de travail applicables à Genève dans leur secteur d'activité.
+4 L’autorité adjudicatrice peut exiger au surplus des soumissionnaires qu’ils fournissent, pièces justificatives à l’appui, toutes indications utiles quant aux conditions auxquelles ils
+envisagent de faire appel à des sous-traitants.
+5 Un soumissionnaire peut être exclu s’il subsiste à l’encontre d'un des sous‑traitants participant à l'exécution du marché un motif d’exclusion au sens de l’article 42. L'adjudication peut
+être révoquée au sens de l'article 48, s'il existe à l'encontre d'un des sous-traitants participant à l'exécution du marché un motif d'exclusion au sens de l'article 42.
+6 La sous-traitance au deuxième degré est interdite, sauf si elle est justifiée par des raisons techniques ou organisationnelles. Les soumissionnaires doivent s'assurer du respect de
+cette interdiction par leurs sous-traitants lors de la conclusion et pendant l'exécution du contrat.
+Dans les marchés de construction
+
+7 Au surplus, pour les marchés de construction, l'adjudicataire doit annoncer à l’autorité adjudicatrice tout sous-traitant participant à l’exécution de la prestation, durant toute la durée
+d’exécution du contrat. L’annonce doit être faite avant le début prévu des travaux sous-traités; elle doit indiquer, outre les éléments visés à l’article 35, alinéa 1, le lieu de la prestation et
+le début prévu des travaux sous-traités.
+8 En cas de violation de l’obligation d’annonce, l’autorité adjudicatrice ordonne au sous-traitant de suspendre immédiatement ses travaux et le contraint à quitter le lieu de la prestation.
+A titre exceptionnel, sur requête de l’autorité adjudicatrice, le Conseil d’Etat peut renoncer à la mesure, notamment lorsque l’arrêt des travaux est de nature à compromettre un intérêt
+public prépondérant.
+9 La suspension des travaux dure jusqu’à ce que l’adjudicataire ait fait l’annonce du sous-traitant prévu à l’alinéa 1 et que les organes de contrôle des conditions de travail aient pu
+établir que le sous-traitant respecte les prescriptions en la matière.
+Art. 35A(13) Travail temporaire
+1 Sur les marchés de construction, le recours au travail temporaire est soumis aux règles prévues dans le présent article. Celles-ci s’appliquent à toute entreprise participant à
+l'exécution du marché.
+2 Selon le nombre d’employés fixes sur le chantier concerné, le nombre de travailleurs temporaires admissibles par entreprise exécutante est établi comme suit :
+a) de 1 à 4 employés fixes, 2 travailleurs temporaires;
+b) de 5 à 8 employés fixes, 3 travailleurs temporaires;
+c) de 9 à 12 employés fixes, 4 travailleurs temporaires;
+d) de 13 à 20 employés fixes, 5 travailleurs temporaires;
+e) dès 21 employés fixes, 20% de travailleurs temporaires, arrondi à l'unité supérieure.
+3 Exceptionnellement, ces plafonds peuvent être dépassés pendant la durée nécessaire à la réalisation des travaux pour les motifs ci-après :
+a) poste de spécialiste ne faisant pas partie de l’effectif standard de l’entreprise;
+b) travaux devant être exécutés impérativement pendant la période des vacances scolaires;
+c) circonstances imprévues non imputables à l’entreprise; dans ce cas, le dépassement du nombre de travailleurs temporaires ne peut excéder 100% du plafond autorisé.
+4 Les motifs de dérogation visés à l'alinéa 3 doivent faire l’objet d’une annonce formelle auprès de l’autorité adjudicatrice. Il est interdit de faire intervenir les travailleurs temporaires
+supplémentaires sur le chantier avant l’accomplissement de cette démarche.
+5 L’autorité adjudicatrice peut en tout temps procéder à l’examen de la licéité d’un dépassement des valeurs fixées à l’alinéa 2. Elle est tenue de procéder à cet examen sur demande
+des organes de contrôle des conditions de travail et de leur communiquer sa détermination.
+6 Lorsque l'entreprise refuse de collaborer à l'établissement des faits ou lorsque l’autorité adjudicatrice constate que les conditions d’une dérogation ne sont pas réunies, elle ordonne à
+l’entreprise concernée de retirer immédiatement du chantier les travailleurs temporaires excédentaires et prononce l’amende visée à l’article 2, alinéa 1, lettre c, de la loi autorisant le
+Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997.
+7 Le montant de l’amende tient compte de l’importance du dépassement des valeurs fixées à l’alinéa 2 ainsi que des circonstances. Le défaut de l’annonce prévu à l’alinéa 4 constitue
+un facteur aggravant.
+Art. 35B(13) Mise à disposition occasionnelle de travailleurs
+1 La mise à disposition occasionnelle de travailleurs au sens de l'article 27, alinéa 4, de l'ordonnance fédérale sur le service de l'emploi et la location de services, du 16 janvier 1991, est
+admise à condition que le personnel concerné ne provienne pas d'une entreprise ayant fait l'objet d'une sanction ou d'une mesure en vigueur visée à l'article 42, alinéa 1, lettre f, du
+présent règlement.
+2 L'entreprise locataire a l'obligation de s'en assurer avant l'entrée en service du personnel mis à disposition. Elle peut consulter à cet effet la liste des entreprises en infraction aux
+conditions de travail en usage publiée sur le site Internet de l'office cantonal de l'inspection et des relations du travail.
+3 En cas de violation de cette obligation, l'autorité adjudicatrice ordonne à l’entreprise concernée de retirer immédiatement du chantier les travailleurs mis à disposition et prononce
+l’amende visée à l’article 2, alinéa 1, lettre c, de la loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997.
+Art. 36(13) Entreprise générale
+1 Dans le cadre des marchés de construction adjugés à une entreprise générale, l’entrepreneur général se conforme aux exigences des articles 35, 35A et 35B et s’engage par écrit à
+exiger de ses prestataires qu’ils remplissent les conditions des articles 31 à 33.
+
+2 L’entrepreneur général doit s’assurer, au moment de la soumission et pendant toute la durée des travaux, que ses prestataires respectent les règles instituées aux articles 35, 35A et
+35B, notamment au moyen de contrôles réguliers.
+3 En cas de violation des articles 35, 35A ou 35B par un de ses prestataires, l’autorité adjudicatrice prononce à l’encontre de l’entreprise générale l’amende visée à l’article 2, alinéa 1,
+lettre c, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.
 Art. 37 Remise des offres
 1 Les offres sont rendues selon la forme requise par l'autorité adjudicatrice et parviennent, sous pli fermé, à l'adresse et pour la date et l'heure indiquées dans les documents d'appel
 d'offres. Elles sont datées et signées par le soumissionnaire ou, en cas d'offre commune, par chacun des membres du groupe.
@@ -339,26 +396,33 @@ e) n'a pas justifié les prix d'une offre anormalement basse, conformément à l
 f) fait l'objet, à la date du dépôt de l'offre ou en cours de procédure :
 1° d'une sanction entrée en force prononcée en application de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin
 2005,
-2° d'une sanction entrée en force prononcée en application de l'article 9, alinéa 2, lettre b, de la loi fédérale sur les mesures d'accompagnement applicables aux travailleurs
-détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail(9), du 8 octobre 1999, ou
+2° d'une sanction entrée en force prononcée en application de l'article 9, alinéa 2, lettres b, chiffre 2, c ou e, de la loi fédérale sur les mesures d'accompagnement applicables
+aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail, du 8 octobre 1999, ou(14)
 3° d’une mesure exécutoire prononcée en application de l’article 45, alinéa 1, lettre a ou c, de la loi sur l’inspection et les relations du travail, du 12 mars 2004. (11)
 2 L'autorité adjudicatrice peut également écarter l'offre d'un soumissionnaire qui :
 a) n'est pas à jour dans le paiement de ses impôts;
 b) ne respecte pas les prescriptions concernant la santé et la sécurité au travail;
 c) ne remplit pas les garanties de bienfacture, de solvabilité et de correction en affaires;
 d) ne respecte pas les obligations légales en matière de protection de l'environnement;
-e) a commis des infractions graves dans le cadre de son activité professionnelle.
+e) a commis des infractions graves dans le cadre de son activité professionnelle;
+f) ne respecte pas la liberté d'association ou le droit de grève. (14)
 3 Les offres écartées ne sont pas évaluées. L'autorité adjudicatrice rend une décision d'exclusion motivée, notifiée par courrier à l'intéressé, avec mention des voies de recours.
 
 Chapitre V Adjudication
 Art. 43 Critères d'adjudication
-1 L'évaluation est faite selon les critères prédéfinis conformément à l'article 24 et énumérés dans l'avis d'appel d'offres et/ou les documents d'appel d'offres.
+1 L'évaluation des offres dans les procédures visées aux articles 12 à 14 est faite selon les critères prédéfinis conformément à l'article 24 et énumérés dans l'avis d'appel d'offres et/ou
+les documents d'appel d'offres.(14)
 2 Le résultat de l'évaluation des offres fait l'objet d'un tableau comparatif.
 3 Le marché est adjugé au soumissionnaire ayant déposé l'offre économiquement la plus avantageuse, c'est-à-dire celle qui présente le meilleur rapport qualité/prix. Outre le prix, les
 critères suivants peuvent notamment être pris en considération : la qualité, les délais, l'adéquation aux besoins, le service après-vente, l'esthétique, l'organisation, le respect de
 l'environnement.
-4 L'adjudication de biens largement standardisés peut intervenir selon le critère du prix le plus bas.
-
+4 Pour les marchés publics non soumis aux traités internationaux, l'autorité adjudicatrice peut prendre en considération l'engagement des soumissionnaires en faveur de l'emploi,
+notamment :
+a) le recrutement de demandeurs d'emploi inscrits dans un office régional de placement;
+b) une collaboration active avec un office régional de placement, dont l'annonce des postes vacants à un tel office;
+c) l'emploi de personnes handicapées pouvant exercer une activité lucrative;
+d) la stabilité du personnel de l'entreprise. (14)
+5 L'adjudication de biens largement standardisés peut intervenir selon le critère du prix le plus bas. (14)
 Art. 44 Partage du marché
 L'autorité adjudicatrice peut partager le marché entre plusieurs soumissionnaires. Si cette dernière possibilité n'a pas été prévue dans les documents d'appel d'offres, le
 soumissionnaire peut refuser l'adjudication de sa part du marché.
@@ -416,10 +480,11 @@ c) le nom et l'adresse de l'adjudicataire;
 d) le montant de l'adjudication, pour autant que le volume du marché soit connu.
 
 Titre V Sanctions et voies de recours
-Art. 54 Sanctions
-1 L'autorité adjudicatrice est compétente pour prononcer, à l'encontre des candidats et des soumissionnaires, les sanctions prévues à l'article 2 de la loi autorisant le Conseil d'Etat à
-adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.
-2 L'autorité adjudicatrice rend une décision motivée, notifiée par courrier à l'intéressé, avec mention des voies de recours.
+Art. 54(14) Sanctions
+1 Les sanctions infligées par l'adjudicateur, respectivement par l'office cantonal ou le Conseil d'Etat, en application de l'article 2 de la loi autorisant le Conseil d'Etat à adhérer à l'accord
+intercantonal sur les marchés publics, du 12 juin 1997, font l'objet d'une décision motivée, notifiée par courrier à l'intéressé, avec mention des voies de recours.
+2 L'exclusion de la participation à tous les marchés publics pendant une période n'excédant pas 5 ans doit, en outre, être rendue accessible à toutes les autorités adjudicatrices du
+canton, dès qu'elle est exécutoire.
 Art. 55 Décisions sujettes à recours
 Sont réputées décisions sujettes à recours :
 a) l'appel d'offres;
@@ -431,19 +496,20 @@ f) la révocation de l'adjudication;
 g) la sanction.
 Art. 56 Délais de recours
 1 Le recours est adressé à la chambre administrative de la Cour de justice (4) dans les 10 jours dès la notification de la décision.
-2 Pour les décisions prononçant une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics,
-du 12 juin 1997, le délai de recours à la chambre administrative de la Cour de justice(4) est de 30 jours.
+2 Pour les décisions prononçant une sanction prévue à l'article 2, alinéas 1, lettre c, 2 et 3, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés
+publics, du 12 juin 1997, le délai de recours à la chambre administrative de la Cour de justice est de 30 jours.(14)
 Art. 57 Motifs de recours
 1 Le recours peut être formé :
 a) pour violation du droit, y compris l'excès ou l'abus de pouvoir d'appréciation;
 b) pour constatation inexacte ou incomplète de faits pertinents.
 2 Le grief d'inopportunité ne peut pas être invoqué.
 Art. 58 Effet suspensif
-1 Le recours n'a pas d'effet suspensif, sauf le recours contre une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord
-intercantonal sur les marchés publics, du 12 juin 1997.
+1 Le recours n'a pas d'effet suspensif, sauf le recours contre une sanction prévue à l'article 2, alinéas 1, lettre c, et 3, de la loi autorisant le Conseil d'Etat à adhérer à l'accord
+intercantonal sur les marchés publics, du 12 juin 1997. (14)
 2 L'effet suspensif peut être accordé par la chambre administrative de la Cour de justice (4) pour autant que le recours paraisse suffisamment fondé et qu'aucun intérêt public ou privé
-
 prépondérant ne s'y oppose.
+3 Demeurent réservées les dispositions spéciales de la loi sur l’inspection et les relations du travail, du 12 mars 2004, pour l'effet suspensif des sanctions visées à l'article 2, alinéa 2,
+de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997. (14)
 
 Titre VI Dispositions finales et transitoires
 Art. 59(10) Commission consultative
@@ -459,13 +525,18 @@ conditions de travail :
 b) d'un membre proposé par la Ville de Genève;
 c) d'un membre proposé par l'Association des communes genevoises;
 d) d'un membre proposé par l'Aéroport international de Genève;
-e) d'un membre proposé par le secrétariat des fondations immobilières de droit public;
-f) d'un membre proposé par les Services industriels de Genève;
-g) de 5 membres proposés par l'Union des associations patronales genevoises;
-h) de 5 membres proposés par la Communauté genevoise d'action syndicale.
+e) d'un membre proposé par les Services industriels de Genève; (14)
+f) de 5 membres proposés par l'Union des associations patronales genevoises; (14)
+g) de 5 membres proposés par la Communauté genevoise d'action syndicale. (14)
 3 La commission consultative est présidée par le conseiller d’Etat chargé du département des finances ou par un haut fonctionnaire désigné par lui.
 4 La commission fixe ses règles de fonctionnement conformément à la loi sur les commissions officielles, du 18 septembre 2009.
-5 Les membres visés à l'alinéa 2, lettres g et h, sont rémunérés.
+5 Les membres visés à l’alinéa 2, lettres f et g, sont rémunérés. (14)
+Art. 59A(14) Compétences de la commission pour la surveillance des marchés publics
+
+1 La commission pour la surveillance des marchés publics instituée par l’article 16, alinéa 2, de la loi sur le service de l’emploi et la location de services, du 18 septembre 1992,
+coordonne les actions à entreprendre en cas de violation importante des conditions de travail ou de salaire par des entreprises exécutantes.
+2 Lorsqu’un cas soulève des aspects généraux, la commission pour la surveillance des marchés publics peut porter ses constats devant la commission consultative visée à l’article 59
+du présent règlement et émettre des propositions.
 Art. 60 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur la passation des marchés publics en matière de construction, du 19 novembre 1997;
@@ -500,14 +571,15 @@ construction
 Cantons
 
 (5 000 000 DTS)
-8 700 000 F
-
-Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
-
-(5 000 000 DTS)
 
 (200 000 DTS) (200 000 DTS)
+
+8 700 000 F
+Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
+
 700 000 F
+
+(5 000 000 DTS)
 
 700 000 F
 
@@ -516,20 +588,68 @@ Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergi
 ANNEXE 1b(3)
 Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
 Marchés de
-Autorités adjudicatrices
+Marchés
+de
 
-construction
+Marchés
+de
+
 (valeur totale de
 l'ouvrage)
+
+fournitures
+
+services
+
+8 700 000 F
+
+350 000 F
+
+350 000 F
+
+(6 000 000 €)
+
+(240 000 €) (240 000 €)
+
+8 700 000 F
+
+700 000 F
+
+(6 000 000 €)
+
+(480 000 €) (480 000 €)
+
+construction
+
+Autorités adjudicatrices
 
 Communes
 
 Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
 
+700 000 F
+
+8 000 000 F
+
+640 000 F
+
 Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
 énergétique (approvisionnement en gaz et en chaleur)
 
+(5 000 000 €)
+
+(400 000 €) (400 000 €)
+
+8 000 000 F
+
+960 000 F
+
 Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
+
+(5 000 000 €)
+
+(600 000 €) (600 000 €)
+
 1 Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
 
 ANNEXE 2
@@ -547,67 +667,21 @@ procédure
 
 fournitures
 
+services
+
 œuvre
 
 et génie civil
 
-services
-
-Marchés
-de
-
-Marchés
-de
-
-fournitures
-
-services
-
-350 000 F
-
-8 700 000 F
-
-350 000 F
-
-(6 000 000 €)
-
-(240 000 €) (240 000 €)
-
-8 700 000 F
-
-700 000 F
-
-(6 000 000 €)
-
-(480 000 €) (480 000 €)
-
-8 000 000 F
-
-640 000 F
-
-(5 000 000 €)
-
-(400 000 €) (400 000 €)
-
-8 000 000 F
-
-960 000 F
-
-(5 000 000 €)
-
-(600 000 €) (600 000 €)
-
-700 000 F
-
-640 000 F
-
-960 000 F
+jusqu’à
 
 jusqu’à
 
 jusqu’à
 
 jusqu’à
+
+100 000 F
 
 150 000 F 150 000 F
 
@@ -627,11 +701,9 @@ jusqu’à
 
 500 000 F
 
-Procédure de gré à gré 100 000 F
+Procédure de gré à gré
 
 Procédure sur invitation
-
-jusqu’à
 
 dès
 Procédure ouverte /
@@ -655,6 +727,10 @@ n° de référence
 1. Préparation des sites et des chantiers de construction
 
 511
+
+640 000 F
+
+960 000 F
 
 2. Construction de bâtiments
 
@@ -689,22 +765,25 @@ Liste des marchés de services soumis aux traités internationaux
 Classification centrale
 des produits (CPC)
 n° de référence
-1.
+1. Entretien au sens large (entretien, inspection, réparations)
+
+6112, 6122, 633, 886
+
 2.
-3.
+
+712 (sauf 71235), 7512,
+87304
+
+Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
+
+3. Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
 4.
 
-Entretien au sens large (entretien, inspection, réparations)
-Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
-Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
 Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 
 5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
 satellite)
 
-6112, 6122, 633, 886
-712 (sauf 71235), 7512,
-87304
 73 (sauf 7321)
 71235, 7321
 752 (sauf 7524, 7525,
@@ -713,52 +792,58 @@ satellite)
 6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
 titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
 811, 812, 814
-7.
-8.
-9.
-10.
-11.
-
-Services informatiques et services connexes
-Services comptables, d'audit et de tenue de livres
-Etudes de marché et sondages
-Conseil en gestion et services connexes
-Architecture, aménagement urbain et architecture paysagère
-
-12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
-concernant des projets de construction
-13.
-
-Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
-
-14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques
-pour autant qu'ils ne concernent pas des projets de construction
-15.
-
-Publicité, information et relations publiques
-
-16. Nettoyage de bâtiments et gestion de propriétés
-17.
-18.
-
-Edition et impression
-Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
-*à l'exclusion des services d'arbitrage et de conciliation
+7. Services informatiques et services connexes
 
 84
 
+8. Services comptables, d'audit et de tenue de livres
+
 862
+
+9. Etudes de marché et sondages
+
 864
+
+10. Conseil en gestion et services connexes
+
 865, 866*
+
+11. Architecture, aménagement urbain et architecture paysagère
+
 867
+
+12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
+concernant des projets de construction
+
 867
+
+13. Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
+
 867
+
+14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques
+pour autant qu'ils ne concernent pas des projets de construction
+
 867
+
+15. Publicité, information et relations publiques
+
 871
+
+16. Nettoyage de bâtiments et gestion de propriétés
+
 874, 82201
 à 82206
+
+17. Edition et impression
+
 88442
+
+18. Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
+
 94
+
+*à l'exclusion des services d'arbitrage et de conciliation
 
 RSG
 
@@ -806,6 +891,10 @@ Entrée en vigueur
 01.07.2015
 01.01.2017
 
+28.06.2017
+
+05.07.2017
+
 Modifications :
 1. n. : 42/1f
 2. n.t. : 42/1f
@@ -822,3 +911,5 @@ n.t. : 20/1, 20/3, 35/1
 11. n.t. : 42/1f 3°
 12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2 phr. 1;
 a. : 51
+13. n. : 2/m, 33/2, 35A, 35B; n.t. : 36
+(Décision de la chambre constitutionnelle de la Cour de justice du 2 octobre 2017 sur effet suspensif ACST/19/2017)
