@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2016-05-17"
-source: "https://www.lexfind.ch/tolv/169729/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/169730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -141,7 +141,7 @@ e) à l'intérieur du périmètre de la réserve d'oiseaux d'eau et de migrateur
 de protection ne sont pas remis en cause, la direction générale de l'agriculture et de la nature peut lever ces restrictions en tout ou partie;(3)
 f) en forêt, du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne possède pas la stricte maîtrise de son animal. La direction générale de l'agriculture et de la nature peut
 désigner des secteurs et fixer des conditions, en vue d'assouplir cette obligation;(3)
-g) dans les installations de camping.
+g) dans les campings. (4)
 Art. 15 Accès libres
 1 Les chiens peuvent être laissés en liberté, sous la maîtrise et la responsabilité de leur détenteur, dans tous les espaces identifiés par le département.
 2 Ces espaces sont représentés sur un plan mis à disposition du public auprès du service, de la direction générale de l'agriculture et de la nature, ainsi que des administrations
@@ -185,7 +185,6 @@ de la police en collaboration avec le service.
 4 Dès qu'il est mis fin aux rapports de travail entre l'entreprise de sécurité et le moniteur canin, ce dernier perd automatiquement son agrément.
 
 Chapitre VI Chiens errants
-
 Art. 20 Dommages causés par les chiens errants
 1 L'étendue de la couverture à titre subsidiaire par l'Etat des dommages causés par les chiens errants est de 50 000 F par sinistre, sans dépasser 20 000 F par victime et 8 000 F pour
 les dégâts matériels.
@@ -257,12 +256,15 @@ Entrée en vigueur
 28.11.2012
 18.12.2013
 25.11.2015
+28.06.2017
 
 05.12.2012
 25.12.2013
 17.05.2016
+05.07.2017
 
 Modifications :
 1. n. : (d. : 13/3 >> 13/4) 13/3; n.t. : 13/1g
 2. n. : 24/2
 3. n.t. : 1/2, 2/1b, 13/1l, 13/4, 14/e, 14/f, 15/2
+4. n.t. : 14/g
