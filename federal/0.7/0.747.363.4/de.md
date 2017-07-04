@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989"
 lang: "de"
-version: "2012-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20120927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20120927-de-pdf-a.pdf"
+version: "2017-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20170705/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20170705-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 Inkrafttreten für die Schweiz am 14. Juli 1996
 
-(Stand am 27. September 2012)
+(Stand am 5. Juli 2017)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in der Erkenntnis, dass es wünschenswert ist, durch eine Übereinkunft einheitliche
@@ -122,9 +122,9 @@ und Rechtsbehelfe zu, die dieses Übereinkommen für Bergungsmassnahmen vorsieht
 
 2
 
-0.747.363.4
+Bergung. Übereink. von 1989
 
-Bergung
+0.747.363.4
 
 3. Inwieweit die in diesem Übereinkommen vorgesehenen Rechte und Rechtsbehelfe einer zur Durchführung von Bergungsmassnahmen verpflichteten Behörde
 zustehen, wird durch das Recht des Staates bestimmt, in dem sich diese Behörde
@@ -240,9 +240,7 @@ zur allgemeinen Verhütung von Umweltschäden sicherzustellen.
 
 4
 
-0.747.363.4
-
-Bergung
+Bergung. Übereink. von 1989
 
 Kapitel III
 
@@ -251,6 +249,8 @@ Rechte der Berger
 Art. 12
 
 Voraussetzungen für den Anspruch auf Bergelohn
+
+0.747.363.4
 
 1. Erfolgreiche Bergungsmassnahmen begründen einen Anspruch auf Bergelohn.
 2. Für Bergungsmassnahmen, die ohne Erfolg geblieben sind, wird eine Zahlung
@@ -287,8 +287,7 @@ von Menschenleben;
 
 f)
 
-die von den Bergern aufgewendete Zeit sowie die ihnen entstandenen
-Unkosten und Verluste;
+die von den Bergern aufgewendete Zeit sowie die ihnen entstandenen Unkosten und Verluste;
 
 g)
 
@@ -362,11 +361,11 @@ Berger und seinen Bediensteten anzuwenden ist.
 
 6
 
-0.747.363.4
-
-Bergung
+Bergung. Übereink. von 1989
 
 Art. 16
+
+0.747.363.4
 
 Rettung von Menschen
 
@@ -463,11 +462,11 @@ Bergungsmassnahmen nach den allgemein anerkannten Grundsätzen des Völkerrechts
 solche Ladung herangezogen werden.
 8
 
-0.747.363.4
-
-Bergung
+Bergung. Übereink. von 1989
 
 Art. 26
+
+0.747.363.4
 
 Ladung für humanitäre Zwecke
 
@@ -582,11 +581,11 @@ gilt als auf das Übereinkommen in seiner geänderten Fassung bezogen.
 
 10
 
-0.747.363.4
-
-Bergung
+Bergung. Übereink. von 1989
 
 Art. 33
+
+0.747.363.4
 
 Depositar
 
@@ -594,8 +593,7 @@ Depositar
 2. Der Generalsekretär
 a)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind, sowie alle Mitglieder der Organisation
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind, sowie alle Mitglieder der Organisation
 i) von jeder weiteren Unterzeichnung oder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde unter Angabe
 des Zeitpunkts;
 ii) vom Zeitpunkt des Inkrafttretens dieses Übereinkommens;
@@ -632,7 +630,7 @@ SR 0.120
 
 Seeschifffahrt
 
-Geltungsbereich am 27. September 20125
+Geltungsbereich am 5. Juli 20175
 Vertragsstaaten
 
 Ratifikation
@@ -651,8 +649,10 @@ Hongkong* a
 Dänemark
 Deutschland*
 Dominica
+Dschibuti
 Ecuador*
 Estland*
+Fidschi
 Finnland
 Frankreich*
 Georgien
@@ -664,6 +664,7 @@ Iran*
 Irland*
 Island
 Italien
+Jamaika
 Jemen
 Jordanien
 Kanada*
@@ -688,8 +689,10 @@ Litauen*
 30. Mai
 8. Oktober
 31. August
+12. Oktober
 16. Februar
 31. Juli
+8. März
 12. Januar
 21. Dezember
 25. August
@@ -701,6 +704,7 @@ Litauen*
 6. Januar
 21. März
 14. Juli
+28. November
 23. September
 3. Oktober
 14. November
@@ -731,8 +735,10 @@ Inkrafttreten
 1995
 2001
 2001 B
+2015 B
 2005 B
 2001 B
+2016 B
 2007
 2001 B
 1995 B
@@ -744,6 +750,7 @@ Inkrafttreten
 1995
 2002 B
 1995
+2013 B
 2008 B
 1995 B
 1994
@@ -756,200 +763,186 @@ Inkrafttreten
 1999 B
 
 14. Juli
+1996
 14. Juni
+2007
 26. März
+2013
 12. Juni
+2007
 8. Januar
+1998
 30. Juni
+2005
 29. Juli
-14. März
-14. Juli
-1. Juli
-14. Juli
-8. Oktober
-31. August
-16. Februar
-31. Juli
-12. Januar
-21. Dezember
-25. August
-3. Juni
-2. Oktober
-10. Dezember
-18. Oktober
-14. Juli
-14. Juli
-21. März
-14. Juli
-23. September
-3. Oktober
-14. Juli
-21. Juli
-5. Februar
-7. September
-10. September
-17. März
-18. September
-15. November
-
-1996
-2007
-2012
-2007
-1998
-2005
 2010
+14. März
 2006
+14. Juli
 1996
+1. Juli
 1997
+14. Juli
 1996
+8. Oktober 2002
+31. August 2002
+12. Oktober 2016
+16. Februar 2006
+31. Juli
 2002
-2002
-2006
-2002
+8. März
+2017
+12. Januar
 2008
-2002
-1996
+21. Dezember 2002
+25. August 1996
+3. Juni
 1997
+2. Oktober 2003
+10. Dezember 1998
+18. Oktober 1996
+14. Juli
+1996
+14. Juli
+1996
+21. März
 2003
-1998
+14. Juli
 1996
+28. November2014
+23. September2009
+3. Oktober 1996
+14. Juli
 1996
-1996
-2003
-1996
-2009
-1996
-1996
+21. Juli
 2000
-2008
-2005
-1999
+5. Februar 2008
+7. September2005
+10. September1999
+17. März
 2000
-2009
-2000
+18. September2009
+15. November2000
 
-AS 1996 1635, 2005 1317, 2008 99, 2009 617 und 2012 5793.
+AS 1996 1635, 2005 1317, 2008 99, 2009 617, 2012 5793 und 2017 3797.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
 0.747.363.4
 
-Bergung
+Bergung. Übereink. von 1989
+
+Inkrafttreten
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Marokko
 Marshallinseln
-16. Oktober
 Mauritius
-17. Dezember
 Mexiko*
-10. Oktober
+Mongolei
 Montenegro
-19. April
 Neuseeland*
-16. Oktober
 Tokelau
-16. Oktober
 Niederlande* b
-10. Dezember
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
-10. Oktober
 Nigeria
-11. Oktober
 Niue
-27. Juni
 Norwegen*
-3. Dezember
 Oman
-14. Oktober
 Palau
-29. September
 Polen
-16. Dezember
 Rumänien
-18. Mai
 Russland*
-25. Mai
 Saudi-Arabien*
-16. Dezember
 Schweden*
-19. Dezember
 Schweiz
-12. März
 Sierra Leone
-26. Juli
 Slowenien
-23. Dezember
 Spanien
-27. Januar
 St. Kitts und Nevis
-7. Oktober
 Syrien*
-19. März
 Tonga
-18. September
 Tunesien*
-5. Mai
+Türkei*
+Ukraine
 Vanuatu
-18. Februar
-Vereinigte Arabische Emirate 4. Oktober
+Vereinigte Arabische Emirate
 Vereinigte Staaten
-27. März
 Vereinigtes Königreich*
-29. September
 Anguilla*
-22. Juli
 Britische Jungferninseln*
-22. Juli
 Britisches AntarktisTerritorium*
-22. Juli
 Britisches Territorium im
 Indischen Ozean*
-22. Juli
 Falkland-Inseln und
 abhängige Gebiete
 (Südgeorgien und Südliche
 Sandwich-Inseln)*
-29. September
-Guernsey
-14. September
-Insel Man*
-29. September
-Jersey*
-29. September
-Kaimaninseln*
-22. Juli
 
-Inkrafttreten
+25. Februar
+16. Oktober
+17. Dezember
+10. Oktober
+2. September
+19. April
+16. Oktober
+16. Oktober
+10. Dezember
 
+2016 B
 1995 B
 2002 B
 1991
+2015 B
 2012 B
 2002 B
 2002 B
 1997
 
-16. Oktober
-17. Dezember
+25. Februar 2017
+16. Oktober 1996
+17. Dezember 2003
 14. Juli
+1996
+2. September2016
 19. April
-16. Oktober
-16. Oktober
-10. Dezember
-
-1996
-2003
-1996
 2013
-2003
-2003
-1998
+16. Oktober 2003
+16. Oktober 2003
+10. Dezember 1998
+
+10. Oktober
+11. Oktober
+27. Juni
+3. Dezember
+14. Oktober
+29. September
+16. Dezember
+18. Mai
+25. Mai
+16. Dezember
+19. Dezember
+12. März
+26. Juli
+23. Dezember
+27. Januar
+7. Oktober
+19. März
+18. September
+5. Mai
+27. Juni
+15. Juni
+18. Februar
+4. Oktober
+27. März
+29. September
+22. Juli
+22. Juli
 
 2010
 1990
@@ -970,6 +963,8 @@ Inkrafttreten
 2002 B
 2003 B
 1999 B
+2014 B
+2017 B
 1999 B
 1993 B
 1992
@@ -977,57 +972,53 @@ Inkrafttreten
 1998
 1998
 
-1. Oktober
+1. Oktober 2010
 14. Juli
+1996
 27. Juni
-3. Dezember
-14. Juli
-29. September
-16. Dezember
-18. Mai
-25. Mai
-14. Juli
-19. Dezember
-14. Juli
-26. Juli
-23. Dezember
-27. Januar
-7. Oktober
-19. März
-18. September
-5. Mai
-18. Februar
-14. Juli
-14. Juli
-14. Juli
-22. Juli
-22. Juli
-
-2010
-1996
 2013
-1997
+3. Dezember 1997
+14. Juli
 1996
-2012
-2006
+29. September2012
+16. Dezember 2006
+18. Mai
 2002
+25. Mai
 2000
+14. Juli
 1996
+19. Dezember 1996
+14. Juli
 1996
-1996
+26. Juli
 2002
+23. Dezember 2006
+27. Januar
 2006
-2006
-2005
+7. Oktober 2005
+19. März
 2003
-2004
+18. September2004
+5. Mai
 2000
-2000
+27. Juni
+2015
+15. Juni
+2018
+18. Februar 2000
+14. Juli
 1996
+14. Juli
 1996
+14. Juli
 1996
+22. Juli
 1998
+22. Juli
 1998
+
+22. Juli
 
 1998
 
@@ -1035,73 +1026,79 @@ Inkrafttreten
 
 1998
 
+22. Juli
+
 1998
 
 22. Juli
 
 1998
 
+29. September
+
 1994
-2001
-1994
-1994
-1998
 
 14. Juli
-14. September
-14. Juli
-14. Juli
-22. Juli
 
 1996
-2001
-1996
-1996
-1998
 13
 
 0.747.363.4
 
 Vertragsstaaten
 
+Guernsey
+Insel Man*
+Jersey*
+Kaimaninseln*
+Montserrat*
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)*
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)*
+Turks- und Caicosinseln*
+
 Seeschifffahrt
 
 Ratifikation
 Beitritt (B)
 
-Montserrat*
-29. September
-Pitcairn-Inseln (Ducie,
-Oeno, Henderson und
-Pitcairn)*
-22. Juli
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)*
-22. Juli
-Turks- und Caicosinseln* 22. Juli
-*
-
-a
-
-b
-
-14
-
 Inkrafttreten
 
+14. September
+29. September
+29. September
+22. Juli
+29. September
+
+2001
+1994
+1994
+1998
 1994
 
+14. September2001
 14. Juli
-
+1996
+14. Juli
+1996
+22. Juli
+1998
+14. Juli
 1996
 
+22. Juli
+
 1998
 
 22. Juli
 
 1998
 
+22. Juli
+22. Juli
+
 1998
 1998
 
@@ -1111,14 +1108,16 @@ Inkrafttreten
 1998
 1998
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation
-(OMI): http://www.imo.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 29. Mai 1997 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
+Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Vom 29. Mai 1997 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Das Übereink. gilt für das Königreich in Europa.
+b Das Übereink. gilt für das Königreich in Europa.
+
+14
