@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convenzione internazionale del 1989 sull'assistenza, del 28 aprile 1989"
 lang: "it"
-version: "2012-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20120927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20120927-it-pdf-a.pdf"
+version: "2017-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20170705/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20170705-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 28 settembre 19922
 Istrumento di ratificazione depositato dalla Svizzera il 12 marzo 1993
 Entrata in vigore per la Svizzera il 14 luglio 1996
 
-(Stato 27 settembre 2012)
+(Stato 5 luglio 2017)
 
 Gli Stati Parte della presente Convenzione,
 riconoscendo che è auspicabile stabilire per mezzo di una convenzione regole internazionali unificate concernenti le operazioni di assistenza,
@@ -59,8 +59,8 @@ e intenzionale al litorale e che faccia parte del carico in pericolo;
 
 RU 1996 1635; FF 1992 II 1313
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
+della presente Raccolta.
 2
 Art. 1 cpv. 1 lett. c del DF del 28 set. 1992 (RU 1993 1909).
 3
@@ -133,7 +133,7 @@ stabilita dalla legislazione dello Stato in cui risiede tale autorità.
 
 2
 
-Assistenza. Conv. internazionale
+Assistenza. Conv. internazionale del 1989
 
 Art. 6
 
@@ -254,7 +254,7 @@ la nave assistita e la nave che presta assistenza appartengono allo stesso propr
 
 4
 
-Assistenza. Conv. internazionale
+Assistenza. Conv. internazionale del 1989
 
 Art. 13
 
@@ -371,7 +371,7 @@ Servizi resi secondo contratti esistenti
 Nessun pagamento è dovuto conformemente alle disposizioni della presente Convenzione, a meno che i servizi resi vadano oltre quella che può esser ragionevolmente considerata la normale esecuzione di un contratto concluso prima che intervenisse il danno.
 6
 
-Assistenza. Conv. internazionale
+Assistenza. Conv. internazionale del 1989
 
 Art. 18
 
@@ -471,7 +471,7 @@ pubblicazione delle sentenze arbitrali pronunciate in materia di assistenza.
 
 8
 
-Assistenza. Conv. internazionale
+Assistenza. Conv. internazionale del 1989
 
 0.747.363.4
 
@@ -595,7 +595,7 @@ b)
 trasmette copie certificate conformi della presente Convenzione a tutti gli
 Stati che l’hanno firmata o che vi hanno aderito.
 
-Assistenza. Conv. internazionale
+Assistenza. Conv. internazionale del 1989
 
 0.747.363.4
 
@@ -625,7 +625,7 @@ RS 0.120
 
 Navigazione
 
-Campo d’applicazione il 27 settembre 20125
+Campo d’applicazione il 5 luglio 20175
 Stati partecipanti
 
 Ratifica
@@ -641,7 +641,6 @@ Brasile
 Bulgaria*
 Canada*
 Cina*
-Hong Kong* a
 Congo (Brazzaville)
 Croazia*
 Danimarca
@@ -650,14 +649,18 @@ Ecuador*
 Egitto
 Emirati Arabi Uniti
 Estonia*
+Figi
 Finlandia
 Francia*
 Georgia
 Germania*
+Giamaica
+Gibuti
 Giordania
 Grecia
 Guinea
 Guyana
+Hong Kong* a
 India
 Iran*
 Irlanda*
@@ -667,7 +670,6 @@ Italia
 Kenya
 Kiribati
 Lettonia
-Liberia
 
 14 giugno
 26 marzo
@@ -679,7 +681,6 @@ Liberia
 14 marzo
 14 novembre
 30 marzo
-5 giugno
 7 settembre
 10 settembre
 30 maggio
@@ -688,14 +689,18 @@ Liberia
 14 marzo
 4 ottobre
 31 luglio
+8 marzo
 12 gennaio
 21 dicembre
 25 agosto
 8 ottobre
+28 novembre
+12 ottobre
 3 ottobre
 3 giugno
 2 ottobre
 10 dicembre
+5 giugno
 18 ottobre
 1° agosto
 6 gennaio
@@ -705,7 +710,6 @@ Liberia
 21 luglio
 5 febbraio
 17 marzo
-18 settembre
 
 5
 
@@ -723,7 +727,6 @@ Entrata in vigore
 2005 A
 1994
 1994 A
-1997
 2004 A
 1998 A
 1995
@@ -732,14 +735,18 @@ Entrata in vigore
 1991 A
 1993 A
 2001 A
+2016 A
 2007
 2001 A
 1995 A
 2001
+2013 A
+2015 A
 1995 A
 1996 A
 2002 A
 1997 A
+1997
 1995 A
 1994 A
 1995
@@ -749,7 +756,6 @@ Entrata in vigore
 1999 A
 2007 A
 1999 A
-2008 A
 
 14 giugno
 26 marzo
@@ -761,7 +767,6 @@ Entrata in vigore
 14 marzo
 14 luglio
 14 luglio
-1° luglio
 7 settembre
 10 settembre
 14 luglio
@@ -770,14 +775,18 @@ Entrata in vigore
 14 luglio
 14 luglio
 31 luglio
+8 marzo
 12 gennaio
 21 dicembre
 25 agosto
 8 ottobre
+28 novembre
+12 ottobre
 3 ottobre
 3 giugno
 2 ottobre
 10 dicembre
+1° luglio
 18 ottobre
 14 luglio
 14 luglio
@@ -787,14 +796,13 @@ Entrata in vigore
 21 luglio
 5 febbraio
 17 marzo
-18 settembre
 
-RU 1996 1635, 2005 1317, 2008 99, 2009 617 e 2012 5793.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1996 1635, 2005 1317, 2008 99, 2009 617, 2012 5793 e 2017 3797.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 2007
-2012
+2013
 1996
 1998
 2007
@@ -803,7 +811,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2006
 1996
 1996
-1997
 2005
 1999
 1996
@@ -812,14 +819,18 @@ DFAE (www.dfae.admin.ch/trattati).
 1996
 1996
 2002
+2017
 2008
 2002
 1996
 2002
+2014
+2016
 1996
 1997
 2003
 1998
+1997
 1996
 1996
 1996
@@ -829,23 +840,28 @@ DFAE (www.dfae.admin.ch/trattati).
 2000
 2008
 2000
-2009
 
 0.747.363.4
 
-Assistenza. Conv. internazionale
+Assistenza. Conv. internazionale del 1989
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Liberia
+18 settembre
 Lituania*
 15 novembre
+Marocco
+25 febbraio
 Maurizio
 17 dicembre
 Messico*
 10 ottobre
+Mongolia
+2 settembre
 Montenegro
 19 aprile
 Nigeria
@@ -891,7 +907,7 @@ Jersey*
 29 settembre
 Montserrat*
 29 settembre
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da Cunha)* 22 luglio
 Terra antartica britannica*
 22 luglio
@@ -917,14 +933,15 @@ Spagna
 27 gennaio
 Stati Uniti
 27 marzo
-Svezia*
-19 dicembre
 
 Entrata in vigore
 
+2008 A
 1999 A
+2016 A
 2002 A
 1991
+2015 A
 2012 A
 1990
 2012 A
@@ -934,9 +951,12 @@ Entrata in vigore
 1991 A
 1997
 
+18 settembre
 15 novembre
+25 febbraio
 17 dicembre
 14 luglio
+2 settembre
 19 aprile
 14 luglio
 27 giugno
@@ -946,9 +966,12 @@ Entrata in vigore
 14 luglio
 10 dicembre
 
+2009
 2000
+2017
 2003
 1996
+2016
 2013
 1996
 2013
@@ -1027,7 +1050,6 @@ Entrata in vigore
 2005 A
 2005
 1992
-1995
 
 22 luglio
 18 maggio
@@ -1038,7 +1060,6 @@ Entrata in vigore
 23 dicembre
 27 gennaio
 14 luglio
-19 dicembre
 
 1998
 2002
@@ -1049,8 +1070,6 @@ Entrata in vigore
 2006
 2006
 1996
-1996
-
 13
 
 0.747.363.4
@@ -1062,53 +1081,63 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svezia*
 Svizzera
 Tonga
 Tunisia*
+Turchia*
+Ucraina
 Vanuatu
 Yemen
 
+19 dicembre
 12 marzo
 18 settembre
 5 maggio
+27 giugno
+15 giugno
 18 febbraio
 23 settembre
 
-*
-
-a
-
-b
-
-14
-
 Entrata in vigore
 
+1995
 1993
 2003 A
 1999 A
+2014 A
+2017 A
 1999 A
 2008 A
 
+19 dicembre
 14 luglio
 18 settembre
 5 maggio
+27 giugno
+15 giugno
 18 febbraio
 23 settembre
 
 1996
+1996
 2004
 2000
+2015
+2018
 2000
 2009
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. Il testo inglese può essere
-consultato sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+* Riserve e dichiarazioni.
+Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo inglese può essere consultato sul sito Internet dell’Organizzazione internazionale
+per la navigazione marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese de 5 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
-Per il Regno in Europa.
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese de 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+b Per il Regno in Europa.
+
+14
