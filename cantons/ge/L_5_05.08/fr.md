@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.08"
 title: "Règlement concernant les ascenseurs et monte-charges"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173654/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/173655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31261"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 30 avril 2003
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la sécurité des produits, du 12 juin 2009;
-vu l'ordonnance fédérale sur la sécurité des ascenseurs, du 23 juin 1999 (ci‑après : l’ordonnance fédérale);
+vu l'ordonnance fédérale sur la sécurité des ascenseurs, du 25 novembre 2015 (ci-après : l'ordonnance fédérale); (11)
 vu l’ordonnance fédérale sur la sécurité des produits, du 19 mai 2010;
 vu l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988, (6)
 arrête :
@@ -32,14 +32,8 @@ de personnes.
 Art. 2 Définition des ascenseurs et monte-charges(3)
 1 On entend par ascenseur de personnes, ascenseur de charge et installations assimilées, avec ou sans transport de personnes, tout système correspondant à la définition selon
 l'ordonnance fédérale.
-Exceptions
-
-2 Ne relèvent pas de ce règlement :
-a) les ascenseurs et monte-charges (3) de chantier installés provisoirement;
-b) les élévateurs de bateaux;
-c) les élévateurs d'automobiles jusqu'à 2 m de hauteur de levage au maximum;
-d) les convoyeurs et appareils de levage utilisés pour l'alimentation de machines, fours, réservoirs ou installation analogues;
-e) les funiculaires, téléphériques, télésièges, télécabines et téléskis.
+2 Les articles 4 à 6, 16, 18 et 19 du présent règlement sont également applicables aux escaliers et trottoirs mécaniques, aux monte-charges interdits au transport de personnes et aux
+plateformes élévatrices pour personnes à mobilité réduite couverts par l'ordonnance fédérale sur la sécurité des machines, du 2 avril 2008. (11)
 Art. 3 Loi et règlement sur les constructions
 Sous réserve du présent règlement, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de son règlement d'application, du 27 février 1978,
 sont applicables.
@@ -53,17 +47,15 @@ avec indication du numéro de commande.
 Art. 6 Autorisation d'installer
 1 Le département statue dans le délai de 30 jours à dater du jour de l’enregistrement de la demande. Tout refus est motivé. Aucun travail, sauf le gros œuvre, ne doit être commencé
 avant que l’autorisation d'installer ait été délivrée.
-Conditions d'autorisation
+Conditions d’autorisation
 
-2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur au sens de l'article 12 de l'ordonnance fédérale ou si l'installation projetée n'est pas adaptée aux
-caractéristiques du bâtiment, notamment pour une utilisation par les sapeurs-pompiers ou par les personnes à mobilité réduite.
+2 L'autorisation est délivrée sauf si le projet nuit à la valeur historique d'un ascenseur ou si l'installation projetée n'est pas adaptée aux caractéristiques du bâtiment, notamment pour
+une utilisation par les sapeurs-pompiers ou par les personnes à mobilité réduite.(11)
 Autorisation périmée
 
 3 L’autorisation d'installer est périmée si, dans le délai de 2 ans, les travaux d’installation n’ont pas commencé; sur demande motivée, présentée un mois avant son échéance, le
 département peut en prolonger la validité d’une année.
-Art. 7 (2) Mise en service
-A la mise sur le marché de l'installation ou lors de la modification de son contenu, une copie de la déclaration attestant la conformité aux exigences essentielles de sécurité et de santé
-doit être fournie à l’office cantonal de la protection de la population et des affaires militaires(8).
+Art. 7 (11)
 
 Chapitre II Mesures de sécurité
 Art. 8 Précautions contre l'incendie
@@ -100,12 +92,12 @@ Portes de cage avec clé
 3 Lorsque les portes de cage s'ouvrent au moyen d'une clé, la cabine ne doit pas pouvoir être mise en marche quand la clé est dans la serrure du côté de la cage.
 
 Chapitre III Service, contrôle et entretien
-
 Art. 14 Service, contrôle et entretien
 Les propriétaires d'ascenseurs et monte-charges (3) existant au moment de l'entrée en vigueur du présent règlement sont tenus de faire modifier, adapter ou remplacer leurs
 installations de manière à garder un niveau de sécurité optimal lorsque :
 a) par sa vétusté, une installation n'offre plus la sécurité requise;
 b) un accident est dû au fait que l'installation ne répond pas aux exigences en vigueur en matière de sécurité.
+
 Art. 15 Assainissement
 1 Les vitrages des regards des portes palières d'ascenseurs et monte-charges (3) dont les dimensions ne sont pas conformes à la norme SIA 370/10, édition 1979, doivent être
 remplacés par un matériau garantissant une sécurité optimale.
@@ -125,13 +117,16 @@ Art. 16 Entretien
 vérifications et aux travaux d'entretien nécessaires.
 2 Les spécialistes chargés des travaux de vérification et d'entretien devront être au bénéfice d'une autorisation pour les installations spéciales, conformément à l'article 14 de
 l'ordonnance fédérale sur les installations électriques à basse tension, du 7 novembre 2001, délivrée par l'inspection fédérale des installations à courant fort.
-3 La périodicité du nombre de visites d'entretien par année des installations est régie par les normes SIA correspondant à leur date de construction (SIA 106 éditions 1960 et SIA
-370/10 édition 1979).
-4 Les modalités d'entretien seront consignées dans un registre déposé dans le local des machines.
+3 La périodicité du nombre de visites d'entretien par année des installations est régie par les normes SIA correspondant à leur date de construction. (11)
+4 Les modalités d'entretien sont consignées dans un registre déposé dans le local des machines ou l'armoire de commandes. (11)
 5 Sur demande du département, le propriétaire de l'installation peut être contraint de fournir une copie du contrat d'entretien.
-Art. 17 Dérangements
-En cas de dérangement, doivent être prises toutes mesures utiles à la protection des occupants de la cabine et des intervenants, le cas échéant par le déclenchement de l'interrupteur
-principal.
+Art. 17(11) Dérangements
+En cas de dérangement, doivent être prises toutes mesures utiles à la protection des occupants de la cabine et des intervenants.
+Art. 17A(11) Libération de personnes
+1 Des instructions rédigées en français et facilement compréhensibles sur l'exécution de la manœuvre de secours pour libérer des personnes enfermées dans la cabine doivent être
+affichées dans le local des machines ou l'armoire de commandes.
+2 Les services de secours officiels habilités à procéder à la manœuvre de secours peuvent requérir et obtenir, en tout temps, l'appui technique de l'entreprise chargée de la
+maintenance de l'installation pour les assister.
 Art. 18 Contrôle du département
 1 Le département peut faire procéder en tout temps à des contrôles et à des essais des installations. Il prescrit les mesures jugées nécessaires pour l’entretien et le bon fonctionnement
 des appareils ainsi que pour la sécurité des personnes.
@@ -183,6 +178,7 @@ Entrée en vigueur
 04.03.2013
 03.06.2013
 15.05.2014
+28.06.2017
 
 28.02.2006
 01.01.2007
@@ -194,6 +190,7 @@ Entrée en vigueur
 04.03.2013
 03.06.2013
 15.05.2014
+05.07.2017
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
@@ -206,3 +203,6 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (7)
 9. n.t. : rectification selon 7C/1, B 2 05 (4)
 10. n.t. : rectification selon 7C/1, B 2 05 (4)
+11. n. : 17A;
+n.t. : 2°cons., 2/2, 6/2, 16/3, 16/4, 17;
+a. : 7
