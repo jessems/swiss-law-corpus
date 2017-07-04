@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2017-04-22"
-source: "https://www.lexfind.ch/tolv/174595/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/174597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -399,10 +399,10 @@ Art. 44 Signalisation des prises d’eau pour l’incendie
 
 2 Les hydrantes souterraines sont signalées, aux frais de la commune, par une plaque officielle jaune, triangulaire, de 25 cm
 de côté, posée la pointe en bas.
-3 La plaque porte les indications suivantes : service du feu, le numéro de l’hydrante, le diamètre de la conduite avant
+3 La plaque porte les indications suivantes : service du feu, le numéro de l'hydrante, le diamètre de la conduite avant
+branchement de l'appareil, une flèche circulaire indiquant le sens d'ouverture, ainsi que les coordonnées en mètres et
+décimètres nécessaires à repérer l'emplacement de l'hydrante.(31)
 
-branchement de l’appareil et le type de réseau, ainsi que les coordonnées en mètres et décimètres nécessaires à repérer
-l’emplacement de l’hydrante.
 4 La plaque est fixée au plus près de l’hydrante, contre une façade ou sur un potelet, à une hauteur pouvant varier entre
 1,50 m et 2 m.
 5 Les propriétaires sont tenus de laisser les communes poser des plaques aux endroits voulus, choisis en fonction des
@@ -531,15 +531,23 @@ Cheminements de fuite, voies d’évacuation, sorties de secours
 ¤ Cheminements, voies (vert)
 ¤ Sorties de secours (vert)
 
-1.10. Modèle pour un établissement qui n'est pas équipé de détection automatique d'incendie
+1.10.(32) Modèle pour un établissement qui n'est pas équipé de détection automatique d'incendie
 
-1.11. Modèle pour un établissement qui est équipé de détection automatique d'incendie
+1.11.(32) Modèle pour un établissement qui est équipé de détection automatique d'incendie
 
-1.12. Modèle pour établissements hospitaliers
+1.12.(32) Modèle pour établissements hospitaliers
 
-1.13. Modèle à l'intention des concierges des bâtiments scolaires
+1.13.(32) Modèle à l'intention des responsables des bâtiments scolaires qui ne sont pas équipés de détection
+incendie automatique
 
-1.14. Modèle à l'intention du corps enseignant
+1.13.1.(32) Modèle à l'intention des responsables des bâtiments scolaires qui sont équipés de détection incendie
+automatique
+
+1.14.(32) Modèle à l'intention du corps enseignant des bâtiments scolaires qui ne sont pas équipés de détection
+incendie automatique
+
+1.14.1.(32) Modèle à l'intention du corps enseignant des bâtiments scolaires qui sont équipés de détection
+incendie automatique
 
 1.15 Exemple schématique pouvant être utile à l'élaboration d'une information complémentaire en matière de
 prévention et sécurité incendie
@@ -631,6 +639,7 @@ construction(30).
 Le message est diffusé au moyen d’un circuit numérisé, par exemple sur supports « EPROM », « REPROM », « CD », etc. ou
 tout autre système passif ne pouvant pas être effacé par l’utilisateur.
 Le lecteur est exclusivement destiné à cet usage.
+
 Le message est clair et concis. Il est précédé et intercalé par un son percutant d’une durée de 7 à 10 secondes et de 2
 secondes entre chaque répétition destiné à attirer l’attention. Si nécessaire, le message est traduit en plusieurs langues et,
 dans ce cas, le français est diffusé au départ de l’annonce et inséré entre chaque communication étrangère.
@@ -640,7 +649,6 @@ Exemple de message :
 de notre personnel. »
 Un microphone doit pouvoir être utilisé à condition d’être enclenché au moyen d’un bouton-poussoir type « impulsion ». Ce
 dernier relâché, le message continue automatiquement.
-
 2.5. Trompes-klaxons
 Le son est intermittent, d’une fréquence d’une seconde environ. Il doit être audible dans l’ensemble des locaux.
 2.6. Gongs
@@ -716,11 +724,9 @@ Service de défense interne
 Intervention, évacuation
 3.1. Bases légales
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
-
 10, lettre d;
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
 du 25 juillet 1990, articles 4, 5, 12, alinéa 1, 13 à 16 et 47(25);
-
 – directive N° 2;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).(7)
@@ -786,6 +792,7 @@ Dans les établissements hospitaliers et assimilés, quel que soit l’effectif 
 toujours direct.
 3.9. Mission générale
 L’équipe d’intervention réagit rapidement à toute alarme la concernant et intervient à l’aide des moyens appropriés mis à sa
+
 disposition. Son chef informe le responsable de l’évacuation sur l’état de la situation.
 Dès l’arrivée des secours officiels (sapeurs-pompiers professionnels et non permanents), l’équipe d’intervention leur est
 subordonnée. Elle doit notamment :
@@ -860,6 +867,7 @@ moyens d’alarme et des consignes, le dégagement des voies d’évacuation et 
 extérieur, doivent être particulièrement traités et rappelés.
 3.22. Exercices
 Des exercices doivent être organisés périodiquement, mais au moins une fois l’an. Ces exercices sont généralement
+
 combinés avec la participation de l’équipe d’intervention.
 
 Selon le type et l’importance de l’entreprise, l’office cantonal de la protection de la population et des affaires militaires(24)
@@ -889,23 +897,22 @@ sur leur territoire. Le service de garde nécessaire est assuré par le service 
 Dans des cas exceptionnels et sur autorisation de l’office cantonal de la protection de la population et des affaires
 militaires(24), le service de garde peut être assuré par du personnel dûment formé par ce dernier.
 Le personnel assurant le service de garde doit avoir une bonne connaissance des lieux dont il assure la garde.
-4.3. Obligation d’assurer une garde
+
+4.3.(31) Obligation d’assurer une garde
 Une garde doit être obligatoirement commandée :
-– pour les « scènes complètes » (> 150 m2 ) définie dans la norme de l’AEAI (art. 129);
-
-− lorsque les « petites scènes » (< 100 m2) et les « moyennes scènes » (< 150 m2 ) définies dans la norme AEAI
-(art. 42, al. 3, et art. 121) ne correspondent pas aux critères de construction de cette dernière;
-– lors d’expositions importantes;
-– lorsque la manifestation est prévue avec des feux ouverts;
-– par assimilation lors de représentations de cirques, pour autant que l’organisateur ne possède pas déjà une équipe
-de sécurité et des moyens de première intervention reconnus par l’office cantonal de la protection de la population et
-des affaires militaires(24).
-
+– lorsque la manifestation est prévue avec des feux ouverts, à l'exception des bougies posées sur un support
+incombustible et ne pouvant pas se renverser;
+– lors de l'utilisation d'engins pyrotechniques;
+– lors de l'utilisation d'éléments de décors de catégorie de réaction au feu RF2cr ou inférieure, au sens de la directive
+de protection incendie « Matériaux et éléments de construction » (réf. 13-15fr);
+– lors de l'utilisation d'installations temporaires à gaz liquéfié;
+– lors de l'utilisation temporaire d'appareils générant une chaleur pouvant enflammer des matériaux combustibles;
+– en cas d'absence d'équipement de protection incendie dans des locaux recevant un grand nombre de personnes (>
+300).
 4.4. Disposition particulière
 Les communes peuvent commander une garde de préservation pour tout autre genre de manifestations ou chaque fois
 qu’elles le jugent nécessaire.
 L’office cantonal de la protection de la population et des affaires militaires(24) peut exiger une garde de préservation en
-
 fonction des risques et comme mesure compensatoire.
 
 4.5. Missions
@@ -920,9 +927,9 @@ Elles contrôlent notamment :
 – la visibilité de la signalisation des premiers moyens d’intervention, des voies d’évacuation et des sorties de secours.
 Les gardes n’assurent, en aucun cas, l’évacuation du public; cette dernière doit être exécutée par le personnel d’exploitation
 ou d’organisation.
-4.6. Effectif
-Il est fixé par la commune mais doit compter au moins un sous-officier (chef de garde) et un appointé ou un sapeur. Selon
-l’importance de la garde ou de la mission, un officier peut en assurer le commandement.
+4.6.(31) Effectif
+Il est fixé par la commune mais doit compter au moins un chef de garde et un sapeur-pompier. Selon l'importance de la
+garde ou de la mission, un officier peut en assurer le commandement.
 4.7. Tenue
 Elle est fixée par la commune et peut être indifféremment de sortie ou de feu. Les factionnaires doivent pouvoir disposer
 rapidement de casques et de bottes.
@@ -939,6 +946,7 @@ La consigne type doit être approuvée par l’office cantonal de la protection 
 affichée près du local de garde, à défaut près des emplacements de factions.
 4.9. Responsabilité et instruction
 Les commandants des corps de sapeurs-pompiers sont responsables dans leur commune de l’application des consignes et
+
 instruisent leur personnel en conséquence.
 
 Directive No 5(9) Prévention et sécurité incendie
@@ -947,14 +955,13 @@ d'enfants et tous lieux où des cours sont donnés)
 5.1. Bases légales
 – loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
 10, lettres a et d;
-
 – règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-
 du 25 juillet 1990, articles 4, 5, alinéa 2, lettre e, et 47(25);
 – demeurent réservées, les dispositions de la loi sur les constructions et les installations diverses, du 14 avril 1988, et
 de son règlement d’application, du 27 février 1978;
 – norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
 (AEAI).
+
 5.2. Assujettissement
 Les bâtiments scolaires et assimilés sont classés en deux catégories :
 – catégorie 1 : bâtiments jusqu’à 8 locaux occupés;
@@ -1016,6 +1023,7 @@ construction(30).
 En aucun cas ces contrôles ne remplacent les contrats d’entretien obligatoires conclus auprès des fournisseurs agréés.
 La consigne officielle « en cas de sinistre » est affichée en permanence à proximité des moyens d’alarme (bouton-poussoir,
 appareil téléphonique).
+
 5.9. Formation du personnel
 Le personnel chargé de l’entretien doit être formé à la lutte contre le feu.
 Le personnel enseignant, le personnel soignant, les concierges et tous les responsables qui ont la charge d’élèves, de
@@ -1025,7 +1033,6 @@ d’évacuation du bâtiment qu’ils occupent.
 Les moyens d’alarme sont décrits dans la directive N° 2; ils sont étendus et adaptés lors de constructions annexes ou
 provisoires.
 5.11. Exercices
-
 Des exercices d’évacuation doivent être organisés annuellement dans tous les cas au début de la période scolaire
 (septembre-octobre).
 L’office cantonal de la protection de la population et des affaires militaires(24) est avisé de la date de ces exercices en
@@ -1089,14 +1096,15 @@ Compétences :
 – police.
 Dans les manifestations importantes, des accès réservés à l’intervention des services du feu peuvent être exigés (directive
 N° 7).
-La largeur des portails est de 3 mètres et la hauteur de 4 mètres au minimum afin de permettre le passage des véhicules
-des services du feu.
+La largeur des portails est de 3,50 mètres et la hauteur de 4,50 mètres au minimum afin de permettre le passage des
+véhicules des services du feu.(31)
 6.7. Lutte contre le feu
 
 Compétence : office cantonal de la protection de la population et des affaires militaires(24).
 Les moyens d’alarme sont toujours visibles, indiqués sur les plans et leur emplacement connu des responsables de la lutte
 incendie désignés ainsi que des exploitants. Le numéro d’appel des services de secours est indiqué visiblement à côté de
 chaque appareil téléphonique.
+
 Les moyens d’intervention tels que postes incendie, extincteurs, vannes et tableaux synoptiques d’installation automatique
 sont libres d’accès.
 Les extincteurs sont répartis judicieusement, en suffisance et signalés au moyen des signes conventionnels visibles de loin.
@@ -1107,7 +1115,6 @@ Compétences :
 – en ville de Genève : service d’incendie et de secours;
 – dans les communes : autorité communale.
 Les organisateurs font appel aux autorités susmentionnées pour obtenir une garde de préservation.
-
 Dans tous les cas, les sapeurs-pompiers de garde ou en intervention ne sont pas responsables de l’évacuation du public.
 6.9. Evacuation
 
@@ -1179,6 +1186,7 @@ Rayon intérieur (r) égal ou supérieur à : Largeur minimum de la chaussée (e
 
 – la hauteur libre de passage doit être de 4,50 m,
 – un dévers de 5% maximum est possible;
+
 c) déclivité : la pente de la voie d'accès doit être de 15% au maximum;
 d) changement de pente :
 – rayon vertical convexe : min. 15 m,
@@ -1189,7 +1197,6 @@ e) divers :
 – la voie d'accès peut être réalisée en deux bandes de roulement de 1,25 m chacune au minimum et d'une bande
 de verdure centrale de maximum 1 m,
 – si la voie d'accès est réalisée en pavés perforés ou similaire, ses bordures seront clairement délimitées.
-
 7.5. Place de travail
 
 a) résistance : la résistance du sol de la zone de travail doit être de 8 kg/cm2 (pose des vérins);
@@ -1228,7 +1235,6 @@ Légende
 
 a = min. 5 m de largeur (zone de travail)
 b = distance entre la façade et l'axe de la zone de travail :
-
 – min. 5 m à max. 12 m si h < 9 m
 – min. 5 m à max. 10 m si h < 22 m
 – min. 5 m à max. 8 m si h < 26 m
@@ -1507,3 +1513,11 @@ construction » : 1/3, 6/1, 7, directives 1.2, 1.3, 1.4, 2.3, 2.7, 2.8, 2.11, 2.
 12.04.2017
 
 22.04.2017
+
+31. n.t. : 44/3,
+4.3, 4.6 de la directive N° 4,
+6.6 de la directive N° 6
+
+28.06.2017
+
+05.07.2017
