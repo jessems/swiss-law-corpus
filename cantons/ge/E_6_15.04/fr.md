@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175384/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/175385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -34,10 +34,16 @@ Art. 3 Inscription
 1 Sont admises à s’inscrire les personnes qui remplissent les conditions de l’article 4 de la loi ainsi que celles qui, sans avoir réussi l’examen prévu à la lettre d, ont présenté une
 demande au département pour le subir. (13)
 2 A la demande d’inscription sont joints :
-a) un certificat de bonne vie et mœurs;
-b) les certificats attestant l’accomplissement du stage prévu à l’article 4, lettre c, de la loi; (13)
-c) le cas échéant, le certificat constatant la réussite de l’examen d’admission.
-3 A la clôture de l’inscription, le département organise, le cas échéant, une session pour les candidats qui ont demandé à subir l’examen. (8)
+a) un curriculum vitae détaillé, documents à l'appui, justifiant d'une formation et d'une expérience pratique suffisantes, correspondant notamment à 2 ans d'activité professionnelle,
+dont au moins 18 mois auprès d'un huissier judiciaire, et comportant notamment la rédaction d'actes et de constats, la signification et la notification d'actes, l'exécution de
+jugements, ainsi que l'organisation de ventes aux enchères;
+b) un certificat de bonne vie et mœurs datant de moins de 3 mois;
+c) un extrait du casier judiciaire datant de moins de 3 mois;
+d) un extrait avec un relevé des poursuites et /ou acte de défaut de biens conformément à l'article 8a de la loi fédérale sur la poursuite pour dettes et la faillite datant de moins de
+3 mois;
+e) une attestation de domicile;
+f) une copie d'une pièce d'identité. (16)
+3 A la clôture de l'inscription, la commission organise, le cas échéant, une session pour les candidats qui ont demandé à subir l'examen. (16)
 Art. 4 (8)
 
 Chapitre II Examen
@@ -67,7 +73,8 @@ Art. 10 Commission d’examen
 2 Elle siège selon les besoins. (13)
 3 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l’examen.(5)
-4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (10)
+4 La commission peut se subdiviser en sous-commissions de 2 membres pour apprécier les épreuves orales et de 3 membres pour apprécier les épreuves écrites. Les souscommissions pour l'épreuve écrite mentionnée à l'article 6, lettre a, et l'épreuve orale mentionnée à l'article 7, lettre e, doivent comporter au moins un huissier judiciaire.(16)
+5 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (16)
 Art. 11(8) Emolument
 Un émolument de 250 F doit être versé au département préalablement à tout examen.
 Art. 11A(8) Délivrance du brevet d'huissier judiciaire
@@ -80,13 +87,13 @@ Art. 12 Devoirs du ministère
 1 Les huissiers doivent faire dans toute l’étendue du canton tous les actes dont la loi les charge. Ils sont tenus d’exercer leur ministère toutes les fois qu’ils en sont requis et sans
 acception de personne, sous réserve des prohibitions prévues par la loi.(13)
 2 Ils ont cependant le droit d’exiger le paiement préalable de leurs émoluments et déboursés, conformément au tarif.
+
 Art. 13 Secret de fonction
 1 Les huissiers sont tenus d’observer le secret dans tous les actes de leur ministère, notamment lorsqu’il s’agit de mesures provisionnelles.
 2 Il leur est interdit de donner connaissance, directement ou indirectement, à la partie contre laquelle ils sont chargés d’instrumenter, des mesures requises contre elle avant leur
 exécution.
 Art. 14 Légitimation
 Toutes les fois qu’ils exécutent les actes de leur ministère, les huissiers doivent, sur demande, exhiber leur carte de légitimation avant de commencer leur mission.
-
 Art. 15(3) Ventes aux enchères
 En matière de ventes volontaires aux enchères publiques, les obligations des huissiers judiciaires sont déterminées par la loi sur les ventes volontaires aux enchères publiques, du 24
 juin 1983, et par le règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques, du 19 octobre 1983.
@@ -165,9 +172,11 @@ Entrée en vigueur
 
 03.09.2012
 15.05.2014
+28.06.2017
 
 03.09.2012
 15.05.2014
+05.07.2017
 
 Modifications :
 1. n.t. : 1
@@ -188,3 +197,4 @@ a. : 4
 a. : 9A
 14. n.t. : rectification selon 7C/1, B 2 05 (1A)
 15. n.t. : rectification selon 7C/1, B 2 05 (1A)
+16. n. : (d. : 10/4 >> 10/5) 10/4; n.t. : 3/2, 3/3
