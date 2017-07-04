@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-04-22"
-source: "https://www.lexfind.ch/tolv/176305/fr"
+version: "2017-07-05"
+source: "https://www.lexfind.ch/tolv/176306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -1545,64 +1545,19 @@ Communauté domestique
 3 L’utilisation des roulottes, caravanes ou autres véhicules semblables comme logement n’est permise qu’aux forains
 professionnels et aux personnes vivant avec eux en communauté domestique.
 
-Section 6 Camps et installations de campement
-Art. 217 Généralités
+Section 6(125) Campings
+Art. 217(125) Généralités
+1 Les campings sont soumis aux dispositions du règlement sur les campings, du 28 juin 2017.
 
-Champ d’application
+2 Une installation de camping, particulièrement une caravane, laissée à demeure sur un terrain, lors même qu’elle ne serait
+pas occupée de manière continue, peut être considérée, selon les cas, comme habitation.
 
-1 Le présent règlement s’applique à tout emplacement affecté durant toute l’année, ou une partie de l’année seulement, à
-l’installation, à titre d’habitation temporaire, de tentes, caravanes et véhicules assimilés.
-2 Une installation de campement, particulièrement une caravane, laissée à demeure sur un terrain, lors même qu’elle ne
-serait pas occupée de manière continue, peut être considérée, selon les cas, comme habitation.
-
-Art. 218 Autorisation
-La création et la modification d’un camp sont soumises à l’octroi d’une autorisation de construire, à teneur de l’article 1 de la
-loi.
-Art. 219 Occupation du terrain
-1 Le taux d’occupation maximum d’un camp est de 33 personnes pour 1000 m2 de terrain utilisable (chemins et
-
-installations sanitaires compris).
-2 On compte en moyenne 3 personnes par installation, ce qui détermine donc une surface de 90 m2 par installation.
-Art. 220 Accès
-1 L’accès au camp doit être prévu de manière à faciliter le passage des automobiles et des caravanes.
-Limites
-
-2 Le camp doit également être délimité.
-Art. 221 Eclairage
-1 Lorsqu’un camp peut accueillir 300 personnes au moins, il doit être pourvu d’un éclairage suffisant.
-
-2 On doit veiller plus particulièrement à éclairer le parc à voitures, les installations sanitaires ainsi que leur accès.
-Art. 222 Salubrité et sécurité
-
-Installations sanitaires
-
-1 En fonction du nombre maximum de ses occupants, un camp doit comporter :
-a) aménagés séparément pour hommes et femmes :
-
-1° un lavabo pour 30 personnes,
-2° un W.-C. pour 40 personnes,
-3° une douche pour 60 personnes;
-b) un urinoir pour 300 personnes;
-c) un bac à laver pour 50 personnes;
-d) une poubelle ou un conteneur de 75 litres de capacité, pour 35 personnes.
-
-2 Les prescriptions des lettres a, b et c peuvent être adaptées en fonction de la nature particulière du camp (notamment
-camp de week-end, camp réservé aux caravanes).
-
-Art. 223 Eaux usées
-1 Un camp doit être établi sur un terrain desservi soit par un égout conduisant les eaux usées à une station d’épuration
-suffisante, soit par l’un des émissaires suivants : Rhône, Arve, Laire, Aire, Allondon, Versoix.
-2 Dans le second cas, soit lorsque le camp est desservi par un émissaire, il doit comporter une station biologique et un
-
-effluent conformes aux normes en vigueur en la matière. Le département peut exiger un contrat d’entretien et de vidange.
-3 Toutefois, selon les circonstances, et lorsque le camp est conçu pour 90 occupants au maximum, la station biologique
-peut être remplacée par une fosse digestive, à raison de 2 m3 par occupant.
-
-Art. 224(123)Extincteurs
-Le nombre, le type et l'emplacement des extincteurs doivent être adaptés au risque.
-Art. 225 Responsable du camp
-Une personne spécialement désignée, ou à défaut, le propriétaire du terrain répond de l’entretien des diverses installations
-mises à disposition des campeurs, ainsi que de l’évacuation des déchets et détritus.
+Art. 218(125) Autorisation
+La création, la modification et l'agrandissement d’un camping sont soumis à l’octroi d’une autorisation de construire, à
+teneur de l’article 1 de la loi.
+Art. 219(125) Extincteurs
+Le nombre, le type et l’emplacement des extincteurs doivent être adaptés au risque.
+[Art. 220, 221, 222, 223, 224, 225](125)
 
 Chapitre VII Dispositions applicables dans les différentes zones
 Section 1 Première zone
@@ -1617,8 +1572,8 @@ que :
 a) des murs en attente;
 b) des constructions basses;
 c) des constructions de peu d’importance;
-d) des constructions en sous-sol.
 
+d) des constructions en sous-sol.
 2 Restent réservées les dispositions sur les droits de jour et celles des plans d’aménagement et d’extension.
 Art. 228 Constructions sur cour
 1 Des constructions basses peuvent être édifiées sur cour, à proximité de façades où s’ouvrent des jours, à condition :
@@ -1659,8 +1614,8 @@ c) qu’elles soient inscrites dans un gabarit limité par une ligne faisant un 
 base inférieure des jours (croquis n° IV).(123)
 
 2 Des constructions de peu d’importance peuvent être édifiées sur cour, aux conditions prévues à l’alinéa précédent.
-Art. 233 Cour couverte
 
+Art. 233 Cour couverte
 Le croquis n° II indique la réduction possible de la distance sur cour entre un bâtiment et la limite de propriété, si la cour est
 couverte de constructions sur toute sa surface.
 
@@ -1698,6 +1653,7 @@ Section 4 Quatrième zone
 Art. 238 Gabarits de hauteur
 Tant sur rue que sur cour, les constructions ne doivent pas dépasser les gabarits figurés au croquis n° III (voir également :
 modes de calcul, articles 20 à 31).
+
 Art. 239(123) Profondeur des constructions
 La profondeur des constructions autorisées en limite de propriété, selon les dispositions de l’article 33, alinéa 1, de la loi, est
 mesurée selon les indications du croquis n° V.
@@ -1739,7 +1695,6 @@ que :
 
 a) des serres s’inscrivant dans un gabarit limité par :
 1° une ligne verticale dont la hauteur n’excède pas 2,50 m;
-
 2° une ligne oblique formant, avec l’horizontale partant du sommet de la ligne verticale, un angle de 30°;
 3° une ligne horizontale de faîtage située à 6 m du sol au maximum.
 Pour les serres édifiées en cinquième zone, l’approbation écrite du propriétaire est nécessaire.(39)
@@ -1774,6 +1729,7 @@ autoriser la construction de porcheries fermières en quatrième zone rurale et 
 pour le voisinage. Elle est interdite dans les villages et hameaux.(39)
 3 Demeurent réservées les dispositions du règlement d’exécution de la loi sur les eaux, du 15 mars 2006.(91)
 Art. 249(28)
+
 Art. 249A(25) Cabane à outils
 1 En zone agricole, le département peut, sur requête, tolérer à bien plaire la pose de cabanes amovibles sans fenêtres, de
 
@@ -1815,8 +1771,8 @@ s’il s’agit de constructions basses ou en cas d’accord entre voisins.
 Chapitre VIII Emoluments
 Art. 254 Principe
 1 Le département perçoit, lors de la constitution des dossiers et notamment pour toute autorisation ou refus d'autorisation
-qu’il délivre en application de la loi et de ses règlements d’application, les émoluments calculés selon les dispositions du
 
+qu’il délivre en application de la loi et de ses règlements d’application, les émoluments calculés selon les dispositions du
 présent chapitre. Exceptionnellement, l'émolument peut être réduit lorsqu'il parait manifestement trop important par rapport
 à l'objet de la demande d'autorisation de construire. L'autorité statue librement. L'émolument relatif aux remises de copies
 et aux recherches de documents est calculé conformément aux articles 10 et 10A du règlement sur les émoluments de
@@ -1908,9 +1864,11 @@ dérogation, d'exécution ou de prolongation d'un délai et pour le renvoi d'un 
 présenté, en matière d'isolation des embrasures en façade.
 2 Le tarif des émoluments est le suivant :
 a) octroi d'une dérogation, selon la complexité du dossier
-b) notification d'une décision d'exécution
 
 de 500 à 5 000 F
+
+b) notification d'une décision d'exécution
+
 100 F
 
 c) octroi d'une prolongation de délai
@@ -1951,6 +1909,7 @@ Elimination
 
 2 A défaut, ils sont réputés renoncer à la restitution des choses conservées qui sont dès lors éliminées sans délai.
 Art. 264(93) Tarif
+
 Le montant des frais est calculé conformément au tarif ci-après :
 a)
 
@@ -2006,8 +1965,8 @@ Modifications du 5 novembre 2014
 Modifications du 28 janvier 2015
 
 3 Les modifications du 28 janvier 2015 s'appliquent à toutes les demandes d'autorisation déposées après leur entrée en
-
 vigueur.(119)
+
 Annexes : Croquis I à IX(123)
 Croquis I
 
@@ -3134,3 +3093,10 @@ construction » : 6/2, 105A/1, 105B/1, 105E/1, 157
 12.04.2017
 
 22.04.2017
+
+125. n.t. : section 6 du chap. VI, 217, 218, 219;
+a. : 220, 221, 222, 223, 224, 225
+
+28.06.2017
+
+05.07.2017
