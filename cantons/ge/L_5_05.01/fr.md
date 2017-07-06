@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2017-07-05"
-source: "https://www.lexfind.ch/tolv/176306/fr"
+version: "2017-07-07"
+source: "https://www.lexfind.ch/tolv/176307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -304,9 +304,10 @@ constructions voisines, pour permettre d’apprécier l’intégration du projet
 4 Pour les établissements dont les constructions et les installations sont soumises à la loi fédérale sur le travail dans
 l’industrie, l’artisanat et le commerce, du 13 mars 1964, ou à la loi fédérale sur l’assurance-accidents, du 20 mars 1981, une
 série complète des documents et plans énumérés à l’alinéa 2, lettres f, k, l et o, doit porter le visa d’examen de l’office
-cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).
+cantonal de l’inspection et des relations du travail (département de la sécurité et de l’économie(115)).(111)
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les plans des soussols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande doivent porter le visa
 d'approbation accordé par l’office cantonal de la protection de la population et des affaires militaires.(109)
+
 6 (111)
 
 7 Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétrant de plus de 4 mètres en dessous du niveau
@@ -982,7 +983,7 @@ Art. 62(86) Locaux pour conteneurs et emplacements pour la levée
 
 sélectif des déchets ménagers adaptés à la taille de l'immeuble et au mode de collecte des déchets choisi par la commune.
 Les communes établissent des directives en accord avec le département de l’environnement, des transports et de
-l’agriculture(115).
+l’agriculture(115).(111)
 
 2 Lors de la transformation d'un immeuble non doté d'un local à conteneurs, le département peut exiger la création d'un tel
 local lorsque les circonstances le permettent.
@@ -1837,12 +1838,8 @@ Travaux de transformation, de rénovation ou d’assainissement
 9 Lorsque l'autorisation délivrée porte sur des travaux de transformation, de rénovation ou d'assainissement, sans création
 de surface de plancher utile supplémentaire, l'émolument d'autorisation s'élève à la moitié de celui fixé aux alinéas 3 à
 7.(123)
-Demandes de renseignement
+10 (126)
 
-10 Pour les réponses relatives à une demande de renseignement, l'émolument est calculé sur la base d’un forfait de
-
-10 000 F auquel s’ajoute une somme de 500 F par unité de 1 000 m2 des surfaces des parcelles concernées; il est
-indivisible.(123)
 Suite à une demande préalable ou de démolition
 
 11 Lorsque l'autorisation de construire est délivrée à la suite d'une demande de démolition ou d'une demande préalable,
@@ -1909,18 +1906,16 @@ Elimination
 
 2 A défaut, ils sont réputés renoncer à la restitution des choses conservées qui sont dès lors éliminées sans délai.
 Art. 264(93) Tarif
-
 Le montant des frais est calculé conformément au tarif ci-après :
 a)
 
 transport (manutention incluse)
 
+selon débours
+
 b)
 
 entrepôt (à l’avantage de la marchandise) :
-
-selon débours
-
 1° 100 kg par mois
 
 0,70 F
@@ -3100,3 +3095,9 @@ a. : 220, 221, 222, 223, 224, 225
 28.06.2017
 
 05.07.2017
+
+126. a. : 257/10 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/12/2017)
+
+07.07.2017
+
+07.07.2017
