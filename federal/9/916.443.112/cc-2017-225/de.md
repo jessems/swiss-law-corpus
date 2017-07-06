@@ -4,8 +4,8 @@ sr: "916.443.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/225"
 title: "Verordnung des BLV vom 10. April 2017 über Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/225/20170412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-225-20170412-de-pdf-a.pdf"
+version: "2017-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/225/20170707/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-225-20170707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Dermatitis nodularis (Lumpy skin disease) aus
 bestimmten Mitgliedstaaten der Europäischen Union
-vom 10. April 2017 (Stand am 12. April 2017)
+vom 10. April 2017 (Stand am 7. Juli 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -108,13 +108,10 @@ g.
 
 die zuständige Behörde des Ausfuhrstaates ein Impfprogramm gegen Dermatitis nodularis gemäss den Bedingungen in Anhang II des Durchführungsbeschlusses (EU) 2016/20084 durchgeführt und abgeschlossen hat;
 
-h.
-
-die Sendung von einer Gesundheitsbescheinigung begleitet wird, die folgenden Hinweis enthält:
-«Das Sperma, die Eizellen und/oder Embryonen (Zutreffendes angeben) entspricht/entsprechen Artikel 7 Absatz 2 des Durchführungsbeschlusses
+h.5 die Sendung von einer Gesundheitsbescheinigung begleitet wird, die folgenden Hinweis enthält:
+«Das Sperma, die Eizellen und/oder Embryonen (Zutreffendes angeben) entspricht/entsprechen Artikel 7 Absatz 3 des Durchführungsbeschlusses
 (EU) 2016/2008 der Kommission mit tierseuchenrechtlichen Massnahmen
 zur Bekämpfung der Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten».
-
 3 Die erste Impfung muss mindestens 60 Tage vor der Entnahme des Spermas, der
 
 Eizellen oder der Embryonen und weitere Impfungen müssen gemäss Angaben des
@@ -126,21 +123,25 @@ frei von Dermatitis nodularis, wenn beide Testresultate negativ sind.
 5 In einem Umkreis von 20 km um die Tierhaltungen darf während mindestens
 
 3 Monaten vor der Entnahme kein Ausbruch von Dermatitis nodularis festgestellt
-worden sein. Trat die Krankheit zu einem früheren Zeitpunkt in diesem Umkreis auf,
-so müssen alle empfänglichen Tiere getötet und entsorgt worden sein.
 4
+
+5
 
 2
 
 Durchführungsbeschluss (EU) 2016/2008 der Kommission vom 15. November 2016
 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Lumpy-Skin-Krankheit in
 bestimmten Mitgliedstaaten, Fassung gemäss ABl. L 310 vom 17.11.2016, S. 51.
+Fassung gemäss Ziff. I der V des BLV vom 5. Juli 2017, in Kraft seit 7. Juli 2017
+(AS 2017 3677).
 
 Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis
 (Lumpy skin disease) aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 916.443.112
 
+worden sein. Trat die Krankheit zu einem früheren Zeitpunkt in diesem Umkreis auf,
+so müssen alle empfänglichen Tiere getötet und entsorgt worden sein.
 6 Die Risikobewertung nach Absatz 2 Buchstabe f muss vor Versendung des Sper-
 
 mas, der Eizellen oder der Embryonen von allen Durchfuhrstaaten sowie dem BLV
@@ -158,34 +159,6 @@ Einfuhr von behandelten Häuten und Fellen
 
 Die Einfuhr von behandelten Häuten und Fellen aus den Impf- und Sperrzonen nach
 dem Anhang ist erlaubt, wenn:
-a.
-
-sie von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach
-der Richtlinie 92/119/EWG5 betreffend Dermatitis nodularis unterliegen;
-
-b.
-
-sie eine der folgenden Behandlungen erfahren haben:
-1. eine Behandlung nach Anhang I Nummer 28 Buchstabe b, c, d oder e
-der Verordnung (EU) Nr. 142/20116, oder
-2. eine Behandlung nach Anhang III Abschnitt XIV Kapitel I Nummer 4
-Buchstabe b Ziffer ii der Verordnung (EG) Nr. 853/20047; und
-
-c.
-
-alle erforderlichen Vorsichtsmassnahmen getroffen wurden, um eine Rekontamination der Häute und Felle mit Krankheitserregern nach der Behandlung
-zu verhindern.
-
-Art. 6
-
-Einfuhr von unbehandelten Häuten und Fellen
-
-1 Die Einfuhr von unbehandelten Häuten und Fellen aus den Impf- und Sperrzonen
-
-nach dem Anhang ist erlaubt, wenn sie:
-a.
-
-5
 
 6
 
@@ -193,8 +166,24 @@ a.
 
 8
 
-von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach
-der Richtlinie 92/119/EWG8 betreffend Dermatitis nodularis unterliegen;
+a.
+
+sie von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach
+der Richtlinie 92/119/EWG6 betreffend Dermatitis nodularis unterliegen;
+
+b.
+
+sie eine der folgenden Behandlungen erfahren haben:
+1. eine Behandlung nach Anhang I Nummer 28 Buchstabe b, c, d oder e
+der Verordnung (EU) Nr. 142/20117, oder
+2. eine Behandlung nach Anhang III Abschnitt XIV Kapitel I Nummer 4
+Buchstabe b Ziffer ii der Verordnung (EG) Nr. 853/20048; und
+
+c.
+
+alle erforderlichen Vorsichtsmassnahmen getroffen wurden, um eine Rekontamination der Häute und Felle mit Krankheitserregern nach der Behandlung
+zu verhindern.
+
 Richtlinie 92/119/EWG des Rates vom 17. Dezember 1992 mit allgemeinen Gemeinschaftsmassnahmen zur Bekämpfung bestimmter Tierseuchen sowie besonderen Massnahmen bezüglich der vesikulären Schweinekrankheit, ABl. L 62 vom 15.3.1993, S. 69;
 zuletzt geändert durch Entscheidung 2009/470/EG, ABl. L 155 vom 18.6.2009, S. 30.
 Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung
@@ -205,17 +194,27 @@ und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU
 Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom
 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. L 139 vom 30.4.2004, S. 56; zuletzt geändert durch Verordnung (EU)
 2017/185, ABl. L 29 vom 3.2.2017, S. 21.
-Siehe Fussnote zu Art. 5 Bst. a.
 
 3
 
 916.443.112
+Art. 6
 
 Landwirtschaftliche Produktion
 
+Einfuhr von unbehandelten Häuten und Fellen
+
+1 Die Einfuhr von unbehandelten Häuten und Fellen aus den Impf- und Sperrzonen
+
+nach dem Anhang ist erlaubt, wenn sie:
+a.
+
+von Tieren aus Tierhaltungen stammen, die keinen Beschränkungen nach
+der Richtlinie 92/119/EWG9 betreffend Dermatitis nodularis unterliegen;
+
 b.
 
-im Kanalisierungsverfahren nach den Artikeln 11 und 12 des Durchführungsbeschlusses (EU) 2016/20089 transportiert werden;
+im Kanalisierungsverfahren nach den Artikeln 11 und 12 des Durchführungsbeschlusses (EU) 2016/200810 transportiert werden;
 
 c.
 
@@ -246,35 +245,25 @@ Verwendung als Tierfutter bestimmt sind.
 laubt, wenn:
 a.
 
-sie eine Behandlung nach Anhang IX Teil A Nummern 1.1–1.5 der Richtlinie 2003/85/EG10 erfahren haben;
+sie eine Behandlung nach Anhang IX Teil A Nummern 1.1–1.5 der Richtlinie 2003/85/EG11 erfahren haben;
 
 b.
 
 die Sendung von einer Gesundheitsbescheinigung nach dem Anhang der
-Verordnung (EG) Nr. 599/200411 begleitet wird, die folgenden Hinweis enthält:
+Verordnung (EG) Nr. 599/200412 begleitet wird, die folgenden Hinweis enthält:
 «Das Kolostrum, die Milch oder die Milcherzeugnisse entspricht/entsprechen Artikel 10 des Durchführungsbeschlusses (EU) 2016/2008 der
 Kommission mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der
 Lumpy-Skin-Krankheit in bestimmten Mitgliedstaaten».
 
-Art. 8
-
-Einfuhr von tierischen Nebenprodukten
-
-1 Die
-
-Einfuhr von unverarbeiteten tierischen Nebenprodukten von Rindern und
-Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
-
-2 Für die Einfuhr von verarbeiteten tierischen Nebenprodukten von Rindern und
-
-Wildwiederkäuern aus den Sperrzonen nach dem Anhang gilt die Verordnung des
 9
 10
-
 11
+
+12
 
 4
 
+Siehe Fussnote zu Art. 5 Bst. a.
 Siehe Fussnote zu Art. 3 Abs. 2 Bst. g.
 Richtlinie 2003/85/EG des Rates vom 29. September 2003 über Massnahmen der Gemeinschaft zur Bekämpfung der Maul- und Klauenseuche, zur Aufhebung der Richtlinien
 85/511/EWG sowie der Entscheidungen 89/531/EWG und 91/665/EWG und zur Änderung der Richtlinie 92/46/EWG, ABl. L 306 vom 22.11.2003, S. 1; zuletzt geändert durch
@@ -286,15 +275,27 @@ ABl. L 94 vom 31.3.2004, S. 44.
 Massnahmen zur Verhinderung der Einschleppung der Dermatitis nodularis
 (Lumpy skin disease) aus bestimmten Mitgliedstaaten der EU. V des BLV
 
+Art. 8
+
 916.443.112
 
-EDI vom 18. November 201512 über die Ein-, Durch- und Ausfuhr von Tieren und
+Einfuhr von tierischen Nebenprodukten
+
+1 Die
+
+Einfuhr von unverarbeiteten tierischen Nebenprodukten von Rindern und
+Wildwiederkäuern aus den Impf- und Sperrzonen nach dem Anhang ist verboten.
+
+2 Für die Einfuhr von verarbeiteten tierischen Nebenprodukten von Rindern und
+
+Wildwiederkäuern aus den Sperrzonen nach dem Anhang gilt die Verordnung des
+EDI vom 18. November 201513 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen.
 Art. 9
 
 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 20. Juli 201613 über Massnahmen zur Verhinderung
+Die Verordnung des BLV vom 20. Juli 201614 über Massnahmen zur Verhinderung
 der Einschleppung der Dermatitis nodularis (Lumpy skin disease) aus Bulgarien und
 Griechenland wird aufgehoben.
 Art. 10
@@ -303,8 +304,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 12. April 2017 in Kraft.
 
-12
 13
+14
 
 SR 916.443.111
 [AS 2016 2631 2811]
@@ -315,7 +316,7 @@ SR 916.443.111
 
 Landwirtschaftliche Produktion
 
-Anhang
+Anhang15
 (Art. 2–8)
 
 Betroffene Mitgliedstaaten und Gebiete
@@ -330,7 +331,9 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2016/2008 der Kommission vo
 (EU) 2016/2008
 15. November 2016 mit tierseuchenrechtlichen Massnahmen zur
 Bekämpfung der Lumpy-Skin-Krankheit in bestimmten
-Mitgliedstaaten, Fassung gemäss ABl. L 310 vom 17.11.2016, S. 51.
+Mitgliedstaaten, ABl. L 310 vom 17.11.2016, S. 51, zuletzt geändert
+durch Durchführungsbeschluss (EU) 2017/1178, ABl. L 170, vom
+1.7.2017, S. 98.
 
 1
 
@@ -341,14 +344,20 @@ und als «Seuchenfreie Zonen mit Impfschutz» bezeichnet werden. Solche Gebiete
 sind in folgenden EU-Mitgliedstaaten festgelegt:
 Bulgarien
 Kroatien
+Griechenland
 
 2
 
 EU-Mitgliedstaaten, in denen Sperrzonen festgelegt sind
 
-Die Sperrzonen sind die von Dermatitis nodularis betroffenen Gebiete, die in Anhang I Teil II des oben genannten Durchführungsbeschlusses festgelegt und als
-«Infektionsgebiete» bezeichnet werden. Solche Gebiete sind in folgenden EUMitgliedstaaten festgelegt:
+Die Sperrzonen sind die von Dermatitis nodularis betroffenen Gebiete, die in Anhang I Teil II des oben genannten Durchführungsbeschlusses festgelegt und
+als «Befallszonen» bezeichnet werden. Solche Gebiete sind in folgenden EU-Mitgliedstaaten festgelegt:
 Bulgarien
 Griechenland
 
+15
+
 6
+
+Fassung gemäss Ziff. II der V des BLV vom 5. Juli 2017, in Kraft seit 7. Juli 2017
+(AS 2017 3677).

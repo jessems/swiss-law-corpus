@@ -4,8 +4,8 @@ sr: "916.443.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/225"
 title: "Ordonnance de l'OSAV du 10 avril 2017 instituant des mesures destinées à prévenir l'introduction en Suisse de la dermatose nodulaire contagieuse (lumpy skin disease) présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2017-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/225/20170412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-225-20170412-fr-pdf-a.pdf"
+version: "2017-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/225/20170707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2017-225-20170707-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction en Suisse
 de la dermatose nodulaire contagieuse (lumpy skin disease) présente
 dans certains États membres de l’Union européenne
-du 10 avril 2017 (Etat le 12 avril 2017)
+du 10 avril 2017 (Etat le 7 juillet 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -112,27 +112,27 @@ f.
 
 g.
 
-h.
+h.5 le lot est accompagné d’un certificat sanitaire sur lequel doit figurer la mention suivante:
 
-le lot est accompagné d’un certificat sanitaire sur lequel doit figurer la mention suivante:
 «Sperme, ovules et/ou embryons (indiquer selon le cas) conforme(s) à
-l’art. 7, par. 2, de la décision d’exécution (UE) 2016/2008 de la Commission
+l’art. 7, par. 3, de la décision d’exécution (UE) 2016/2008 de la Commission
 concernant des mesures zoosanitaires de lutte contre la dermatose nodulaire
 contagieuse dans certains États membres».
-
 3 Le premier vaccin doit avoir été administré au moins 60 jours avant la date de
 
 collecte du sperme, des ovules ou des embryons et les autres vaccins, conformément
 aux instructions du fabricant du vaccin utilisé.
-4 Deux tests sérologiques visant à détecter les anticorps spécifiques au virus de la
 
-dermatose nodulaire contagieuse sont réalisés le jour de la collecte et 28 jours plus
 4
+
+5
 
 2
 
 Décision d’exécution (UE) 2016/2008 de la Commission du 15 novembre 2016 concernant des mesures zoosanitaires de lutte contre la dermatose nodulaire contagieuse dans
 certains États membres, version du JO L 310 du 17.11.2016, p. 51.
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 juil. 2017, en vigueur depuis le
+7 juil. 2017 (RO 2017 3677).
 
 Mesures destinées à prévenir l’introduction en Suisse
 de la dermatose nodulaire contagieuse (lumpy skin disease) présente
@@ -140,6 +140,9 @@ dans certains États membres de l’UE. O de l’OSAV
 
 916.443.112
 
+4 Deux tests sérologiques visant à détecter les anticorps spécifiques au virus de la
+
+dermatose nodulaire contagieuse sont réalisés le jour de la collecte et 28 jours plus
 tard. Les animaux sont considérés comme indemnes de la maladie si les résultats des
 deux tests sont négatifs.
 5 Aucun foyer de dermatose nodulaire contagieuse ne doit avoir été confirmé dans
@@ -164,23 +167,23 @@ Importation de cuirs et de peaux traités
 L’importation de cuirs et de peaux traités en provenance des zones de vaccination et
 des zones réglementées figurant dans l’annexe est admise aux conditions suivantes:
 
-5
-
 6
 
 7
 
+8
+
 a.
 
-ils proviennent d’animaux détenus dans des exploitations qui ne sont soumises à aucune des restrictions concernant la dermatose nodulaire contagieuse décrites dans la directive 92/119/CEE5;
+ils proviennent d’animaux détenus dans des exploitations qui ne sont soumises à aucune des restrictions concernant la dermatose nodulaire contagieuse décrites dans la directive 92/119/CEE6;
 
 b.
 
 ils ont fait l’objet d’un des traitements suivants:
 1. un traitement décrit à l’annexe I, ch. 28, let. b, c, d ou e, du règlement
-(UE) no 142/20116,
+(UE) no 142/20117,
 2. un traitement décrit à l’annexe III, section XIV, chap. I, ch. 4, let. b,
-ch. ii, du règlement (CE) no 853/20047;
+ch. ii, du règlement (CE) no 853/20048;
 
 Directive 92/119/CEE du Conseil du 17 décembre 1992 établissant des mesures communautaires générales de lutte contre certaines maladies animales ainsi que des mesures spécifiques à l’égard de la maladie vésiculeuse du porc, JO L 62 du 15.3.1993, p. 69; modifiée en dernier lieu par la décision 2009/470/CEE, JO L 155 du 18.6.2009, p. 30.
 Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
@@ -214,12 +217,12 @@ tion et des zones réglementées figurant dans l’annexe est admise si les cond
 suivantes sont réunies:
 a.
 
-ils proviennent d’animaux détenus dans des exploitations qui ne sont soumises à aucune des restrictions concernant la dermatose nodulaire contagieuse décrites dans la directive 92/119/CEE8;
+ils proviennent d’animaux détenus dans des exploitations qui ne sont soumises à aucune des restrictions concernant la dermatose nodulaire contagieuse décrites dans la directive 92/119/CEE9;
 
 b.
 
 ils ont été transportés selon une procédure d’acheminement conforme aux
-art. 11 et 12 de la décision d’exécution (UE) 2016/20089;
+art. 11 et 12 de la décision d’exécution (UE) 2016/200810;
 
 c.
 
@@ -247,14 +250,14 @@ dans l’annexe et destinés à l’alimentation animale est interdite.
 admise si les conditions suivantes sont réunies:
 a.
 
-8
 9
 10
+11
 
 4
 
 ils ont été soumis à un des traitements décrits à l’annexe IX, partie A, ch. 1.1
-à 1.5, de la directive 2003/85/CE10;
+à 1.5, de la directive 2003/85/CE11;
 
 Cf. note de bas de page relative à l’art. 5, let. a.
 Cf. note de bas de page relative à l’art. 3, al. 2, let. g.
@@ -271,7 +274,7 @@ b.
 916.443.112
 
 le lot est accompagné d’un certificat sanitaire décrit à l’annexe du règlement
-(CE) n° 599/200411 et portant la mention suivante:
+(CE) n° 599/200412 et portant la mention suivante:
 «Colostrum, lait ou produits laitiers conformes à l’art. 10 de la décision
 d’exécution (UE) 2016/2008 de la Commission concernant des mesures zoosanitaires de lutte contre la dermatose nodulaire contagieuse dans certains
 États membres».
@@ -289,25 +292,25 @@ dans l’annexe est interdite.
 sauvages en provenance des zones réglementées figurant dans l’annexe est soumise
 aux dispositions de l’ordonnance du DFI du 18 novembre 2015 réglant les échanges
 d’importation, de transit et d’exportation d’animaux et de produits animaux avec les
-États membres de l’UE, l’Islande et la Norvège12.
+États membres de l’UE, l’Islande et la Norvège13.
 Art. 9
 
 Abrogation d’un autre acte
 
 L’ordonnance de l’OSAV du 20 juillet 2016 instituant des mesures destinées à
 prévenir l’introduction en Suisse de la dermatose nodulaire contagieuse (lumpy skin
-disease) présente en Bulgarie et en Grèce13 est abrogée.
+disease) présente en Bulgarie et en Grèce14 est abrogée.
 Art. 10
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 12 avril 201714.
-
-11
+La présente ordonnance entre en vigueur le 12 avril 201715.
 
 12
+
 13
 14
+15
 
 Règlement (CE) n° 599/2004 de la Commission du 30 mars 2004 relatif à l’adoption d’un
 modèle harmonisé de certificat et de compte rendu d’inspection liés aux échanges intracommunautaires d’animaux et de produits d’origine animale, version du JO L 94 du
@@ -323,7 +326,7 @@ officielles (RS 170.512)
 
 Production agricole
 
-Annexe
+Annexe16
 (art. 2 à 8)
 
 États membres et zones concernés
@@ -338,7 +341,8 @@ Décision d’exécution
 Décision d’exécution (UE) 2016/2008 de la Commission du
 15 novembre 2016 concernant des mesures zoosanitaires de lutte
 contre la dermatose nodulaire contagieuse dans certains États
-membres, version du JO L 310 du 17.11.2016, p. 51.
+membres, JO L 310 du 17.11.2016, p. 51, modifiée en dernier lieu par
+la décision d’exécution (UE) 2017/1178, JO L 170 du 1.7.2017, p. 98.
 
 1
 
@@ -351,6 +355,7 @@ l’annexe I, partie I, de la décision d’exécution susmentionnée et qui son
 membres de l’UE suivants:
 Bulgarie
 Croatie
+Grèce
 
 2
 
@@ -361,4 +366,9 @@ dans les États membres de l’UE suivants:
 Bulgarie
 Grèce
 
+16
+
 6
+
+Nouvelle teneur selon le ch. II de l’O de l’OSAV du 5 juil. 2017, en vigueur depuis le
+7 juil. 2017 (RO 2017 3677).
