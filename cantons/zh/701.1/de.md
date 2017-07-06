@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.1"
 title: "Beschluss des Kantonsrates über die Festsetzung des revidierten kantonalen Richtplans"
 lang: "de"
-version: "2015-08-24"
-source: "https://zh.odat.ch/cc/701.1-084.html"
+version: "2017-07-07"
+source: "https://zh.odat.ch/cc/701.1-104.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23051"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,12 +18,21 @@ Der Richtplan wird weder in der Offiziellen Gesetzessammlung (OS) noch in der Lo
 
 Er kann eingesehen werden unter www.richtplan.zh.ch.
 
-Fundstelle in der Offiziellen Gesetzessammlung:
+Fundstellen in der Offiziellen Gesetzessammlung:
 
 OS 69, 209
 
-Änderungen:
-
-Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4.7.1 «Flughafen Zürich») vom 24. März 2014
+und
 
 OS 69, 210
+
+| Änderungen: Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4 Verkehr, Groberschliessungsstrasse für öffentliche Bauten und Anlagen sowie Glattalbahn und Kapitel 6 öffentliche Bauten und Anlagen, Gebietsplanung Nationaler Innovationspark, Hubstandort Dübendorf sowie Heliport mit Bundesbasis, Wangen-Brüttisellen) vom 29. Juni 2015 | OS 72, 181 |
+|---|---|
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 6.3 öffentliche Bauten und Anlagen – Bildung und Forschung, Eintrag Universität Zürich-Zentrum, Ersatzneubau Plattenstrasse 14–22) vom 24. August 2015 | OS 72, 182 |
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Glattalautobahn) vom 27. März 2017 | OS 74, 163 |
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Ausbau A1, Baltenswil–Töss) vom 27. März 2017 | OS 74, 164 |
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Depot Limmattalbahn) vom 27. März 2017 | OS 74, 165 |
+
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Lückenschliessung Oberlandautobahn) vom 29. Mai 2017 | OS 74, 166 |
+|---|---|
+| Beschluss des Kantonsrates über die Teilrevision des kantonalen Richtplans (Kapitel 4, Verkehr, Zentrumserschliessung Neuhegi-Grüze) vom 7. Juli 2017 | OS 74, 167 |
