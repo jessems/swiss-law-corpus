@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2016-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20161021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20161021-fr-pdf-a.pdf"
+version: "2017-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20170710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20170710-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 21 octobre 2016)
+(Etat le 10
+
+juillet 2017)
 
 Les Etats parties à la présente Convention,
 considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -92,6 +94,9 @@ ou de tout acte commis par n’importe quelle personne qui constitue une complic
 ou une participation à l’acte de torture.
 2. Tout Etat partie rend ces infractions passibles de peines appropriées qui prennent
 en considération leur gravité.
+Art. 5
+1. Tout Etat partie prend les mesures nécessaires pour établir sa compétence aux
+fins de connaître des infractions visées à l’art. 4 dans les cas suivants:
 
 2
 
@@ -100,21 +105,18 @@ Conv.
 
 0.105
 
-Art. 5
-1. Tout Etat partie prend les mesures nécessaires pour établir sa compétence aux
-fins de connaître des infractions visées à l’art. 4 dans les cas suivants:
 a)
 
-Quand l’infraction a été commise sur tout territoire sous la juridiction dudit
+quand l’infraction a été commise sur tout territoire sous la juridiction dudit
 Etat ou à bord d’aéronefs ou de navires immatriculés dans cet Etat;
 
 b)
 
-Quand l’auteur présumé de l’infraction est un ressortissant dudit Etat;
+quand l’auteur présumé de l’infraction est un ressortissant dudit Etat;
 
 c)
 
-Quand la victime est un ressortissant dudit Etat et que ce dernier le juge
+quand la victime est un ressortissant dudit Etat et que ce dernier le juge
 approprié.
 
 2. Tout Etat partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître desdites infractions dans le cas où l’auteur présumé de
@@ -140,18 +142,17 @@ Art. 7
 infraction visée à l’art. 4 est découvert, s’il n’extrade pas ce dernier, soumet
 l’affaire, dans les cas visés à l’art. 5, à ses autorités compétentes pour l’exercice de
 l’action pénale.
-
+2. Ces autorités prennent leur décision dans les mêmes conditions que pour toute
+infraction de droit commun de caractère grave en vertu du droit de cet Etat. Dans les
+cas visés au par. 2 de l’art. 5, les règles de preuve qui s’appliquent aux poursuites et
+à la condamnation ne sont en aucune façon moins rigoureuses que celles qui
+s’appliquent dans les cas visés au paragraphe 1 de l’art. 5.
 3
 
 0.105
 
 Droits de l’homme et libertés fondamentales
 
-2. Ces autorités prennent leur décision dans les mêmes conditions que pour toute
-infraction de droit commun de caractère grave en vertu du droit de cet Etat. Dans les
-cas visés au par. 2 de l’art. 5, les règles de preuve qui s’appliquent aux poursuites et
-à la condamnation ne sont en aucune façon moins rigoureuses que celles qui
-s’appliquent dans les cas visés au paragraphe 1 de l’art. 5.
 3. Toute personne poursuivie pour l’une quelconque des infractions visées à l’art. 4
 bénéficie de la garantie d’un traitement équitable à tous les stades de la procédure.
 Art. 8
@@ -182,7 +183,11 @@ l’interrogatoire ou le traitement de tout individu arrêté, détenu ou empris
 quelque façon que ce soit.
 2. Tout Etat partie incorpore ladite interdiction aux règles ou instructions édictées
 en ce qui concerne les obligations et les attributions de telles personnes.
-
+Art. 11
+Tout Etat partie exerce une surveillance systématique sur les règles, instructions,
+méthodes et pratiques d’interrogatoire et sur les dispositions concernant la garde et
+le traitement des personnes arrêtées, détenues ou emprisonnées de quelque façon que
+ce soit sur tout territoire sous sa juridiction, en vue d’éviter tout cas de torture.
 4
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
@@ -190,11 +195,6 @@ Conv.
 
 0.105
 
-Art. 11
-Tout Etat partie exerce une surveillance systématique sur les règles, instructions,
-méthodes et pratiques d’interrogatoire et sur les dispositions concernant la garde et
-le traitement des personnes arrêtées, détenues ou emprisonnées de quelque façon que
-ce soit sur tout territoire sous sa juridiction, en vue d’éviter tout cas de torture.
 Art. 12
 Tout Etat partie veille à ce que les autorités compétentes procèdent immédiatement à
 une enquête impartiale chaque fois qu’il y a des motifs raisonnables de croire qu’un
@@ -221,20 +221,18 @@ Art. 16
 d’autres actes constitutifs de peines ou traitements cruels, inhumains ou dégradants
 qui ne sont pas des actes de torture telle qu’elle est définie à l’article premier lorsque
 de tels actes sont commis par un agent de la fonction publique ou toute autre personne agissant à titre officiel, ou à son instigation ou avec son consentement exprès
-ou tacite. En particulier, les obligations énoncées aux art. 10, 11, 12 et 13 sont appli-
+ou tacite. En particulier, les obligations énoncées aux art. 10, 11, 12 et 13 sont applicables moyennant le remplacement de la mention de la torture par la mention
+d’autres formes de peines ou traitements cruels, inhumains ou dégradants.
+2. Les dispositions de la présente Convention sont sans préjudice des dispositions de
+tout autre instrument international ou de la loi nationale qui interdisent les peines ou
+traitements cruels, inhumains ou dégradants, ou qui ont trait à l’extradition ou à
+l’expulsion.
 
 5
 
 0.105
 
 Droits de l’homme et libertés fondamentales
-
-cables moyennant le remplacement de la mention de la torture par la mention
-d’autres formes de peines ou traitements cruels, inhumains ou dégradants.
-2. Les dispositions de la présente Convention sont sans préjudice des dispositions de
-tout autre instrument international ou de la loi nationale qui interdisent les peines ou
-traitements cruels, inhumains ou dégradants, ou qui ont trait à l’extradition ou à
-l’expulsion.
 
 Deuxième partie
 Art. 17
@@ -267,6 +265,13 @@ mentionnée au par. 3 du présent article.
 mesure pour quelque autre raison de s’acquitter de ses attributions au Comité, l’Etat
 partie qui l’a désigné nomme parmi ses ressortissants un autre expert qui siège au
 Comité pour la partie du mandat restant à courir, sous réserve de l’approbation de la
+majorité des Etats parties. Cette approbation est considérée comme acquise à moins
+que la moitié des Etats parties ou davantage n’émettent une opinion défavorable
+dans un délai de six semaines à compter du moment où ils ont été informés par le
+Secrétaire général de l’Organisation des Nations Unies de la nomination proposée.
+7. Les Etats parties prennent à leur charge les dépenses des membres du Comité
+pour la période ou ceux-ci s’acquittent de fonctions au Comité.
+
 6
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
@@ -274,12 +279,6 @@ Conv.
 
 0.105
 
-majorité des Etats parties. Cette approbation est considérée comme acquise à moins
-que la moitié des Etats parties ou davantage n’émettent une opinion défavorable
-dans un délai de six semaines à compter du moment où ils ont été informés par le
-Secrétaire général de l’Organisation des Nations Unies de la nomination proposée.
-7. Les Etats parties prennent à leur charge les dépenses des membres du Comité
-pour la période ou ceux-ci s’acquittent de fonctions au Comité.
 Art. 18
 1. Le Comité élit son bureau pour une période de deux ans. Les membres du bureau
 sont rééligibles.
@@ -287,11 +286,11 @@ sont rééligibles.
 contenir notamment les dispositions suivantes:
 a)
 
-Le quorum est de six membres;
+le quorum est de six membres;
 
 b)
 
-Les décisions du Comité sont prises à la majorité des membres présents.
+les décisions du Comité sont prises à la majorité des membres présents.
 
 3. Le Secrétaire général de l’Organisation des Nations Unies met à la disposition du
 Comité le personnel et les installations matérielles qui lui sont nécessaires pour
@@ -316,17 +315,18 @@ tous les Etats parties.
 3. Chaque rapport est étudié par le Comité, qui peut faire les commentaires d’ordre
 général sur le rapport qu’il estime appropriés et qui transmet lesdits commentaires à
 l’Etat partie intéressé. Cet Etat partie peut communiquer en réponse au Comité toutes observations qu’il juge utiles.
+4. Le Comité peut, à sa discrétion, décider de reproduire dans le rapport annuel qu’il
+établit conformément à l’art. 24 tous commentaires formulés par lui en vertu du par.
+3 du présent article, accompagnés des observations reçues à ce sujet de l’Etat partie
+intéressé. Si l’Etat partie intéressé le demande, le Comité peut aussi reproduire le
+rapport présenté au titre du par. 1 du présent article.
+
 7
 
 0.105
 
 Droits de l’homme et libertés fondamentales
 
-4. Le Comité peut, à sa discrétion, décider de reproduire dans le rapport annuel qu’il
-établit conformément à l’art. 24 tous commentaires formulés par lui en vertu du par.
-3 du présent article, accompagnés des observations reçues à ce sujet de l’Etat partie
-intéressé. Si l’Etat partie intéressé le demande, le Comité peut aussi reproduire le
-rapport présenté au titre du par. 1 du présent article.
 Art. 20
 1. Si le Comité reçoit des renseignements, crédibles qui lui semblent contenir des
 indications bien fondées que la torture est pratiquée systématiquement sur le territoire d’un Etat partie, il invite ledit Etat à coopérer dans l’examen des renseignements et, à cette fin, à lui faire part de ses observations à ce sujet.
@@ -348,70 +348,70 @@ Art. 21
 que si elles émanent d’un Etat partie qui a fait une déclaration reconnaissant, en ce
 qui le concerne, la compétence du Comité. Le Comité ne reçoit aucune communication intéressant un Etat partie qui n’a pas fait une telle déclaration. La procédure
 ci-après s’applique à l’égard des communications reçues en vertu du présent article:
-a)
 
 8
 
-Si un Etat partie à la présente Convention estime qu’un autre Etat également
+a)
+
+si un Etat partie à la présente Convention estime qu’un autre Etat également
 partie à la Convention n’en applique pas les dispositions, il peut appeler, par
 communication écrite, l’attention de cet Etat sur la question. Dans un délai
 de trois mois à compter de la date de réception de la communication, l’Etat
-destinataire fera tenir à l’Etat qui a adressé la communication des explica-
+destinataire fera tenir à l’Etat qui a adressé la communication des explications ou toutes autres déclarations écrites élucidant la question, qui devront
+comprendre, dans toute la mesure possible et utile, des indications sur ses
+règles de procédure et sur les moyens de recours, soit déjà utilisés, soit en
+instance, soit encore ouverts;
+
+b)
+
+si, dans un délai de six mois à compter de la date de réception de la communication originale par l’Etat destinataire, la question n’est pas réglée à la
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
 Conv.
 
 0.105
 
-tions ou toutes autres déclarations écrites élucidant la question, qui devront
-comprendre, dans toute la mesure possible et utile, des indications sur ses
-règles de procédure et sur les moyens de recours, soit déjà utilisés, soit en
-instance, soit encore ouverts;
-b)
-
-Si, dans un délai de six mois à compter de la date de réception de la communication originale par l’Etat destinataire, la question n’est pas réglée à la
 satisfaction des deux Etats parties intéressés, l’un comme l’autre auront le
 droit de la soumettre au Comité, en adressant une notification au Comité,
 ainsi qu’à l’autre Etat intéressé;
-
 c)
 
-Le Comité ne peut connaître d’une affaire qui lui est soumise en vertu du
-présent article qu’après s’être assuré que tous les recours internes disponibles ont été utilisés et épuisés, conformément aux principes de droit international généralement reconnus. Cette règle ne s’applique pas dans les cas
-où les procédures de recours excèdent des délais raisonnables ni dans les cas
-où il est peu probable que les procédures de recours donneraient satisfaction
-à la personne qui est la victime de la violation de la présente Convention;
+le Comité ne peut connaître d’une affaire qui lui est soumise en vertu du présent article qu’après s’être assuré que tous les recours internes disponibles
+ont été utilisés et épuisés, conformément aux principes de droit international
+généralement reconnus. Cette règle ne s’applique pas dans les cas où les procédures de recours excèdent des délais raisonnables ni dans les cas où il est
+peu probable que les procédures de recours donneraient satisfaction à la personne qui est la victime de la violation de la présente Convention;
 
 d)
 
-Le Comité tient ses séances à huis clos lorsqu’il examine les communications prévues au présent article;
+le Comité tient ses séances à huis clos lorsqu’il examine les communications
+prévues au présent article;
 
 e)
 
-Sous réserve des dispositions de l’al. c), le Comité met ses bons offices à la
+sous réserve des dispositions de l’al. c), le Comité met ses bons offices à la
 disposition des Etats parties intéressés, afin de parvenir à une solution amiable de la question, fondée sur le respect des obligations prévues par la présente Convention. A cette fin, le Comité peut, s’il l’estime opportun, établir
 une commission de conciliation ad hoc;
 
 f)
 
-Dans toute affaire qui lui est soumise en vertu du présent article, le Comité
+dans toute affaire qui lui est soumise en vertu du présent article, le Comité
 peut demander aux Etats parties intéressés, visés à l’al. b), de lui fournir tout
 renseignement pertinent;
 
 g)
 
-Les Etats parties intéressés, visés à l’al. b), ont le droit de se faire représenter
+les Etats parties intéressés, visés à l’al. b), ont le droit de se faire représenter
 lors de l’examen de l’affaire par le Comité et de présenter des observations
 oralement ou par écrit, ou sous l’une et l’autre forme;
 
 h)
 
-Le Comité doit présenter un rapport dans un délai de douze mois à compter
+le Comité doit présenter un rapport dans un délai de douze mois à compter
 du jour où il a reçu la notification visée à l’al. b);
-i) Si une solution a pu être trouvée conformément aux dispositions de
+i) si une solution a pu être trouvée conformément aux dispositions de
 l’al. e), le Comité se borne dans son rapport à un bref exposé des faits et
 de la solution intervenue;
-ii) Si une solution n’a pu être trouvée conformément aux dispositions de
+ii) si une solution n’a pu être trouvée conformément aux dispositions de
 l’alinéa e), le Comité se borne, dans son rapport, à un bref exposé des
 faits; le texte des observations écrites et le procès-verbal des observations orales présentées par les Etats parties intéressés sont joints au rapport.
 Pour chaque affaire, le rapport est communiqué aux Etats parties intéressés.
@@ -419,16 +419,17 @@ Pour chaque affaire, le rapport est communiqué aux Etats parties intéressés.
 2. Les dispositions du présent article entreront en vigueur lorsque cinq Etats parties
 à la présente Convention auront fait la déclaration prévue au par. 1 du présent article.
 Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
+l’Organisation des Nations Unies, qui en communique copie aux autres Etats parties.
+Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
+qui fait l’objet d’une communication déjà transmise en vertu du présent article;
+aucune autre communication d’un Etat partie ne sera reçue en vertu du présent
+
 9
 
 0.105
 
 Droits de l’homme et libertés fondamentales
 
-l’Organisation des Nations Unies, qui en communique copie aux autres Etats parties.
-Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
-qui fait l’objet d’une communication déjà transmise en vertu du présent article;
-aucune autre communication d’un Etat partie ne sera reçue en vertu du présent
 article après que le Secrétaire général aura reçu notification du retrait de la déclaration, à moins que l’Etat partie intéressé ait fait une nouvelle déclaration.
 Art. 22
 1. Tout Etat partie à la présente Convention peut, en vertu du présent article, déclarer à tout moment qu’il reconnaît la compétence du Comité pour recevoir et examiner des communications présentées par ou pour le compte de particuliers relevant de
@@ -466,6 +467,9 @@ prévues dans le présent article.
 8. Les dispositions du présent article entreront en vigueur lorsque cinq Etats parties
 à la présente Convention auront fait la déclaration prévue au par. 1 du présent article.
 Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
+l’Organisation des Nations Unies, qui en communique copie aux autres Etats parties.
+Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
+qui fait l’objet d’une communication déjà transmise en vertu du présent article; aucune autre communication soumise par ou pour le compte d’un particulier ne sera
 10
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
@@ -473,9 +477,6 @@ Conv.
 
 0.105
 
-l’Organisation des Nations Unies, qui en communique copie aux autres Etats parties.
-Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
-qui fait l’objet d’une communication déjà transmise en vertu du présent article; aucune autre communication soumise par ou pour le compte d’un particulier ne sera
 reçue en vertu du présent article après que le Secrétaire général aura reçu notification du retrait de la déclaration, à moins que l’Etat partie intéressé ait fait une nouvelle déclaration.
 Art. 23
 Les membres du Comité et les membres des commissions de conciliation ad hoc qui
@@ -504,6 +505,7 @@ instrument de ratification ou d’adhésion.
 vingtième instrument de ratification ou d’adhésion, la Convention entrera en vigueur
 le trentième jour après la date du dépôt par cet Etat de son instrument de ratification
 ou d’adhésion.
+
 11
 
 0.105
@@ -568,17 +570,17 @@ Membres de l’Organisation des Nations Unies et à tous les Etats qui auront si
 présente Convention ou y auront adhéré:
 a)
 
-Les signatures, les ratifications et les adhésions reçues en application des
+les signatures, les ratifications et les adhésions reçues en application des
 art. 25 et 26;
 
 b)
 
-La date d’entrée en vigueur de la Convention en application de l’art. 27 et la
+la date d’entrée en vigueur de la Convention en application de l’art. 27 et la
 date d’entrée en vigueur de tout amendement en application de l’art. 29;
 
 c)
 
-Les dénonciations reçues en application de l’art. 31.
+les dénonciations reçues en application de l’art. 31.
 
 Art. 33
 1. La présente Convention, dont les textes anglais, arabe, chinois, espagnol, français
@@ -592,15 +594,16 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 21 octobre 20163
+Champ d’application le 10 juillet 20173
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification (Si)
+Signature
+sans réserve de
+ratification (Si)
 
 Afghanistan*
 Afrique du Sud*
@@ -636,7 +639,6 @@ Chili*
 Chine*
 Hong Kong a
 Macao b
-Chypre
 
 1er avril
 10 décembre
@@ -672,7 +674,6 @@ Chypre
 4 octobre
 6 juin
 13 décembre
-18 juillet
 
 3
 
@@ -714,7 +715,6 @@ Entrée en vigueur
 1988
 1997
 1999
-1991
 
 26 juin
 9 janvier
@@ -750,7 +750,6 @@ Entrée en vigueur
 3 novembre
 1er juillet
 20 décembre
-17 août
 
 1987
 1999
@@ -786,10 +785,10 @@ Entrée en vigueur
 1988
 1997
 1999
-1991
 
 RO 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801.
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801,
+2017 3749.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -802,10 +801,13 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification (Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Chypre
 Colombie
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -844,10 +846,10 @@ Irlande**
 Islande
 Israël*
 Italie**
-Japon
-Jordanie
 
+18 juillet
 8 décembre
+25 mai
 30 juillet
 18 mars
 9 janvier
@@ -886,14 +888,14 @@ Jordanie
 23 octobre
 3 octobre
 12 janvier
-29 juin
-13 novembre
 
 0.105
 
 Entrée en vigueur
 
+1991
 1987
+2017
 2003 A
 1996 A
 1995 A
@@ -932,10 +934,10 @@ Entrée en vigueur
 1996
 1991
 1989
-1999 A
-1991 A
 
+17 août
 7 janvier
+24 juin
 29 août
 17 avril
 8 février
@@ -974,10 +976,10 @@ Entrée en vigueur
 22 novembre
 2 novembre
 11 février
-29 juillet
-13 décembre
 
+1991
 1988
+2017
 2003
 1996
 1995
@@ -1016,8 +1018,6 @@ Entrée en vigueur
 1996
 1991
 1989
-1999
-1991
 15
 
 0.105
@@ -1030,9 +1030,12 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification (Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Japon
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1073,9 +1076,9 @@ Ouganda
 Ouzbékistan
 Pakistan*
 Palestine
-Panama*
-Paraguay
 
+29 juin
+13 novembre
 26 août
 21 février
 5 septembre
@@ -1116,13 +1119,13 @@ Paraguay
 28 septembre
 23 juin
 2 avril
-24 août
-12 mars
 
 16
 
 Entrée en vigueur
 
+1999 A
+1991 A
 1998 A
 1997 A
 1997 A
@@ -1163,9 +1166,9 @@ Entrée en vigueur
 1995 A
 2010
 2014 A
-1987
-1990
 
+29 juillet
+13 décembre
 25 octobre
 23 mars
 5 octobre
@@ -1206,9 +1209,9 @@ Entrée en vigueur
 28 octobre
 23 juillet
 2 mai
-23 septembre
-11 avril
 
+1999
+1991
 1998
 1997
 1997
@@ -1249,15 +1252,11 @@ Entrée en vigueur
 1995
 2010
 2014
-1987
-1990
 
 0.105
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
 Conv.
-
-Entrée en vigueur
 
 Etats parties
 
@@ -1265,9 +1264,14 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification (Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Entrée en vigueur
+
+Panama*
+Paraguay
 Pays-Bas* ** c
 Aruba
 Curaçao
@@ -1305,23 +1309,29 @@ Rwanda
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
 Sénégal
-Serbie
-Seychelles*
-Sierra Leone
 
+24 août
+12 mars
 21 décembre
 21 décembre
 21 décembre
 
+1987
+1990
 1988
 1988
 1988
 
+23 septembre
+11 avril
 20 janvier
 20 janvier
 20 janvier
 
+1987
+1990
 1989
 1989
 1989
@@ -1436,10 +1446,8 @@ Sierra Leone
 27 novembre
 26 juin
 1er août
+10 janvier
 21 août
-12 mars
-5 mai
-25 avril
 
 1988
 1987
@@ -1447,10 +1455,8 @@ Sierra Leone
 2006
 2002 A
 2001 A
+2017
 1986
-2001 S
-1992 A
-2001
 
 7 janvier
 26 juin
@@ -1458,10 +1464,8 @@ Sierra Leone
 27 décembre
 26 juillet
 31 août
+9 février
 26 juin
-27 avril
-4 juin
-25 mai
 
 1989
 1987
@@ -1469,10 +1473,8 @@ Sierra Leone
 2006
 2002
 2001
+2017
 1987
-1992
-1992
-2001
 17
 
 0.105
@@ -1485,9 +1487,13 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans
-réserve de ratification (Si)
+Signature
+sans réserve de
+ratification (Si)
 
+Serbie
+Seychelles*
+Sierra Leone
 Slovaquie**
 Slovénie
 Somalie
@@ -1513,6 +1519,9 @@ Vietnam*
 Yémen
 Zambie
 
+12 mars
+5 mai
+25 avril
 28 mai
 16 juillet
 24 janvier
@@ -1540,6 +1549,9 @@ Zambie
 
 Entrée en vigueur
 
+2001 S
+1992 A
+2001
 1993 S
 1993 A
 1990 A
@@ -1565,6 +1577,9 @@ Entrée en vigueur
 1991 A
 1998 A
 
+27 avril
+4 juin
+25 mai
 1er janvier
 15 août
 23 février
@@ -1590,6 +1605,9 @@ Entrée en vigueur
 5 décembre
 6 novembre
 
+1992
+1992
+2001
 1993
 1993
 1990
@@ -1624,35 +1642,53 @@ Direction du droit international public (DDIP), Section des traités internation
 a Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
-vertu de la déclaration chinoise du 13 déc. 1999, la convention est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
-c Pour le Royaume en Europe.
 
 18
 
 Torture et autres peines ou traitements cruels, inhumains ou dégradants.
 Conv.
 
+Etats parties
+
+b
+
+c
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature
+sans réserve de
+ratification (Si)
+
 0.105
 
-Etats ayant déclaré reconnaître la compétence du Comité
-contre la torture, conformément aux art. 21 et 22 de la convention
+Entrée en vigueur
+
+Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En
+vertu de la déclaration chinoise du 13 déc. 1999, la convention est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
+Pour le Royaume en Europe.
+
+19
+
+0.105
+
+Droits de l’homme et libertés fondamentales
+
+Etats ayant déclarés reconnaître la compétence du Comité contre
+la torture, conformément à l’art. 21 de la Convention4
 Afrique du Sud
 Algérie
 Allemagne
 Andorre
 Argentine
 Australie
-Autriche
-Azerbaïdjan
 Belgique
 Bolivie
-Bosnie-Herzégovine
-Brésil
 Bulgarie
-Burundi
 Cameroun
 Canada
 Chili
@@ -1669,22 +1705,22 @@ France
 Géorgie
 Ghana
 Grèce
-Guatemala
 Guinée-Bissau
 Hongrie
 Irlande
 Islande
 Italie
 Japon
-Kazakhstan
 
 4
+5
 
+20
+
+Kazakhstan
 Liechtenstein
 Luxembourg
 Malte
-Maroc
-Mexique
 Moldova
 Monaco
 Monténégro
@@ -1702,24 +1738,106 @@ Russie
 Saint-Marin
 Sénégal
 Serbie
+Slovaquie
+Slovénie
+Suède
+Suisse5
+Togo
+Tunisie
+Turquie
+Ukraine
+Uruguay
+Venezuela
+
+RO 2017 3749
+Art. 1, al. 2, de l’AF du 6 oct. 1986 (RO 1987 1306).
+
+Torture et autres peines ou traitements cruels, inhumains ou dégradants.
+Conv.
+
+0.105
+
+Etats ayant déclarés reconnaître la compétence du Comité contre
+la torture, conformément à l’art. 22 de la Convention6
+Afrique du Sud
+Algérie
+Allemagne
+Andorre
+Argentine
+Australie
+Azerdaïdjan
+Belgique
+Bolivie
+Bosnie et Herzégovine
+Brésil
+Bulgarie
+Burundi
+Cameroun
+Canada
+Chili
+Chypre
+Corée (Sud)
+Costa Rica
+Croatie
+Danemark
+Equateur
+Espagne
+Finlande
+France
+Géorgie
+Ghana
+Grèce
+Guatemala
+Guinée-Bissau
+Hongrie
+Irlande
+Islande
+Italie
+
+6
+7
+
+Kazakhstan
+Liechtenstein
+Luxembourg
+Malte
+Maroc
+Mexique
+Moldova
+Monaco
+Monténégro
+Norvège
+Nouvelle-Zélande
+Paraguay
+Pays-Bas
+Pérou
+Pologne
+Portugal
+République tchèque
+Russie
+Saint-Marin
+Sénégal
+Serbie
 Seychelles
 Slovaquie
 Slovénie
 Sri Lanka
 Suède
-Suisse4
+Suisse7
 Togo
 Tunisie
 Turquie
+Ukraine
 Uruguay
 Venezuela
 
-Art. 1 al. 2 de l’AF du 6 oct. 1986 (RO 1987 1306)
+RO 2017 3749
+Art. 1, al. 2, de l’AF du 6 oct. 1986 (RO 1987 1306)
 
-19
+21
 
 0.105
 
-20
+22
 
 Droits de l’homme et libertés fondamentales
