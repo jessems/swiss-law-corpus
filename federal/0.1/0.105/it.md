@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2016-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20161021/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20161021-it-pdf-a.pdf"
+version: "2017-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20170710/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20170710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 21 ottobre 2016)
+(Stato 10 luglio 2017)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -595,7 +595,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 21 ottobre 20164
+Campo d’applicazione il 10 luglio 20174
 Stati partecipanti
 
 Ratifica
@@ -638,9 +638,8 @@ Centrafricana, Repubblica
 Ciad
 Cile*
 Cina*
-Hong Konga
-Macaob
-Cipro
+Hong Kong a
+Macao b
 
 1° aprile
 11 maggio
@@ -677,7 +676,6 @@ Cipro
 4 ottobre
 6 giugno
 13 dicembre
-18 luglio
 
 4
 
@@ -720,7 +718,6 @@ Entrata in vigore
 1988
 1997
 1999
-1991
 
 26 giugno
 10 giugno
@@ -757,7 +754,6 @@ Entrata in vigore
 3 novembre
 1° luglio
 20 dicembre
-17 agosto
 
 1987
 1994
@@ -794,10 +790,10 @@ Entrata in vigore
 1988
 1997
 1999
-1991
 
 RU 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589 e 2016 3801.
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801 e
+2017 3749.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -814,7 +810,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Cipro
 Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -854,10 +852,10 @@ Iraq
 Irlanda**
 Islanda
 Israele*
-Italia**
-Kazakstan
 
+18 luglio
 8 dicembre
+25 maggio
 30 luglio
 18 marzo
 9 gennaio
@@ -897,12 +895,12 @@ Kazakstan
 11 aprile
 23 ottobre
 3 ottobre
-12 gennaio
-26 agosto
 
 Entrata in vigore
 
+1991
 1987
+2017
 2003 A
 1996 A
 1995 A
@@ -942,10 +940,10 @@ Entrata in vigore
 2002
 1996
 1991
-1989
-1998 A
 
+17 agosto
 7 gennaio
+24 giugno
 29 agosto
 17 aprile
 8 febbraio
@@ -985,10 +983,10 @@ Entrata in vigore
 11 maggio
 22 novembre
 2 novembre
-11 febbraio
-25 ottobre
 
+1991
 1988
+2017
 2003
 1996
 1995
@@ -1028,8 +1026,6 @@ Entrata in vigore
 2002
 1996
 1991
-1989
-1998
 15
 
 0.105
@@ -1045,6 +1041,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Italia**
+Kazakstan
 Kenya
 Kirghizistan
 Kuwait*
@@ -1085,9 +1083,9 @@ Aruba
 Curaçao
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
-Sint Maarten
-Pakistan*
 
+12 gennaio
+26 agosto
 21 febbraio
 5 settembre
 8 marzo
@@ -1127,6 +1125,8 @@ Pakistan*
 21 dicembre
 21 dicembre
 
+1989
+1998 A
 1997 A
 1997 A
 1996 A
@@ -1166,6 +1166,8 @@ Pakistan*
 1988
 1988
 
+11 febbraio
+25 ottobre
 23 marzo
 5 ottobre
 7 aprile
@@ -1205,6 +1207,8 @@ Pakistan*
 20 gennaio
 20 gennaio
 
+1989
+1998
 1997
 1997
 1996
@@ -1245,20 +1249,12 @@ Pakistan*
 1989
 
 21 dicembre
-21 dicembre
-23 giugno
 
 1988
-1988
-2010
 
 20 gennaio
-20 gennaio
-23 luglio
 
 1989
-1989
-2010
 
 16
 
@@ -1279,6 +1275,8 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Sint Maarten
+Pakistan*
 Palestina
 Panama*
 Paraguay
@@ -1309,6 +1307,7 @@ Russia
 Saint Vincent e Grenadine
 San Marino
 Santa Sede*
+São Tomé e Príncipe
 Seicelle*
 Senegal
 Serbia
@@ -1318,10 +1317,9 @@ Slovacchia**
 Slovenia
 Somalia
 Spagna**
-Sri Lanka
-Stati Uniti d’America* **
-Sudafrica*
 
+21 dicembre
+23 giugno
 2 aprile
 24 agosto
 12 marzo
@@ -1334,6 +1332,8 @@ Sudafrica*
 8 dicembre
 8 dicembre
 
+1988
+2010
 2014 A
 1987
 1990
@@ -1346,6 +1346,8 @@ Sudafrica*
 1992
 1988
 
+20 gennaio
+23 luglio
 2 maggio
 23 settembre
 11 aprile
@@ -1358,6 +1360,8 @@ Sudafrica*
 8 dicembre
 7 gennaio
 
+1989
+2010
 2014
 1987
 1990
@@ -1417,6 +1421,7 @@ Sudafrica*
 1° agosto
 27 novembre
 26 giugno
+10 gennaio
 5 maggio
 21 agosto
 12 marzo
@@ -1426,9 +1431,6 @@ Sudafrica*
 16 luglio
 24 gennaio
 21 ottobre
-3 gennaio
-21 ottobre
-10 dicembre
 
 1988
 1990 A
@@ -1437,6 +1439,7 @@ Sudafrica*
 2001 A
 2006
 2002 A
+2017
 1992 A
 1986
 2001 S
@@ -1446,9 +1449,6 @@ Sudafrica*
 1993 A
 1990 A
 1987
-1994 A
-1994
-1998
 
 7 gennaio
 17 gennaio
@@ -1457,6 +1457,7 @@ Sudafrica*
 31 agosto
 27 dicembre
 26 luglio
+9 febbraio
 4 giugno
 26 giugno
 27 aprile
@@ -1466,9 +1467,6 @@ Sudafrica*
 15 agosto
 23 febbraio
 20 novembre
-2 febbraio
-20 novembre
-9 gennaio
 
 1989
 1991
@@ -1477,6 +1475,7 @@ Sudafrica*
 2001
 2006
 2002
+2017
 1992
 1987
 1992
@@ -1486,9 +1485,6 @@ Sudafrica*
 1993
 1990
 1987
-1994
-1994
-1999
 17
 
 0.105
@@ -1504,6 +1500,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Sri Lanka
+Stati Uniti d’America* **
+Sudafrica*
 Sudan del Sud
 Svezia**
 Svizzera**
@@ -1526,6 +1525,9 @@ Vietnam*
 Yemen
 Zambia
 
+3 gennaio
+21 ottobre
+10 dicembre
 30 aprile
 8 gennaio
 2 dicembre
@@ -1550,6 +1552,9 @@ Zambia
 
 Entrata in vigore
 
+1994 A
+1994
+1998
 2015 A
 1986
 1986
@@ -1572,6 +1577,11 @@ Entrata in vigore
 1991 A
 1998 A
 
+2 febbraio
+1994
+20 novembre 1994
+9 gennaio
+1999
 30 maggio
 2015
 26 giugno
@@ -1612,11 +1622,9 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione delle
+riserve e delle dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong
 dal 1° lug. 1997.
@@ -1629,27 +1637,21 @@ Tortura ed altre pene o trattamenti crudeli, inumani o degradanti. Conv.
 
 0.105
 
-Stati che hanno dichiarato di riconoscere la competenza del Comitato
-contro la tortura, conformemente agli articoli 21 e 22 della
-Convenzione
-Andorra
+Stato che ha dichiarato di riconoscere la competenza del Comitato
+contro la tortura, conformemente all’articolo 21 della Convenzione5
 Algeria
+Andorra
 Argentina
 Australia
-Austria
-Kazakstan
-Azerbaigian
 Belgio
 Bolivia
-Bosnia-Erzegovina
-Brasile
 Bulgaria
-Burundi
 Camerun
 Canada
+Ceca, Repubblica
 Cile
 Cipro
-Corea (Sud)
+Corea del Sud
 Costa Rica
 Croazia
 Danimarca
@@ -1661,14 +1663,99 @@ Germania
 Ghana
 Giappone
 Grecia
+Guinea-Bissau
+Irlanda
+Islanda
+Italia
+Kazakistan
+Liechtenstein
+Lussemburgo
+
+5
+6
+
+Malta
+Moldova
+Monaco
+Montenegro
+Norvegia
+Nuova Zelanda
+Paesi Bassi
+Paraguay
+Perù
+Polonia
+Portogallo
+Regno Unito
+Russia
+San Marino
+Senegal
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti d’America
+Sudafrica
+Svezia
+Svizzera6
+Togo
+Tunisia
+Turchia
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Venezuela
+
+RU 2017 3749
+Art. 1 cpv. 2 del DF del 6 ott. 1986 (RU 1987 1306).
+
+19
+
+0.105
+
+Diritti dell’uomo e libertà fondamentali
+
+Stato che ha dichiarato di riconoscere la competenza del Comitato
+contro la tortura, conformemente all’articolo 22 della Convenzione7
+Algeria
+Andorra
+Argentina
+Australia
+Azerbaigian
+Belgio
+Bolivia
+Bosnia ed Erzegovina
+Brasile
+Bulgaria
+Burundi
+Camerun
+Canada
+Ceca, Repubblica
+Cile
+Cipro
+Corea del Sud
+Costa Rica
+Croazia
+Danimarca
+Ecuador
+Finlandia
+Francia
+Georgia
+Germania
+Ghana
+Grecia
 Guatemala
 Guinea-Bissau
 Irlanda
 Islanda
 Italia
+Kazakistan
 Liechtenstein
 
-5
+7
+8
+
+20
 
 Lussemburgo
 Malta
@@ -1684,35 +1771,25 @@ Paraguay
 Perù
 Polonia
 Portogallo
-Regno Unito
-Repubblica Ceca
 Russia
 San Marino
+Seicelle
 Senegal
 Serbia
-Seychelles
 Slovacchia
 Slovenia
 Spagna
 Sri Lanka
-Stati Uniti
 Sudafrica
 Svezia
-Svizzera5
+Svizzera8
 Togo
 Tunisia
 Turchia
-Uganda
+Ucraina
 Ungheria
 Uruguay
 Venezuela
 
+RU 2017 3749
 Art. 1 cpv. 2 del DF del 6 ott. 1986 (RU 1987 1306).
-
-19
-
-0.105
-
-20
-
-Diritti dell’uomo e libertà fondamentali
