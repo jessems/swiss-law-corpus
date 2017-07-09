@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2016-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20161021/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20161021-de-pdf-a.pdf"
+version: "2017-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20170710/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20170710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 21. Oktober 2016)
+(Stand am 10. Juli 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -589,7 +589,7 @@ oder Strafe. Übereink.
 
 0.105
 
-Geltungsbereich am 21. Oktober 20165
+Geltungsbereich am 10. Juli 20175
 Vertragsstaaten
 
 Ratifikation
@@ -752,9 +752,8 @@ Deutschland* **
 5
 
 AS 1987 1307, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589 und 2016 3801.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+2005 1907, 2006 2967, 2008 647, 2011 509 6529, 2012 5507, 2015 589, 2016 3801 und
+2017 3749. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -809,11 +808,11 @@ Katar*
 Kenia
 Kirgisistan
 Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
-Kuba*
 
 24. Januar
 2012
@@ -878,6 +877,8 @@ Kuba*
 1997 B
 5. September 1997 B
 8. Dezember 1987
+25. Mai
+2017
 30. Juli
 2003 B
 18. März
@@ -886,8 +887,6 @@ Kuba*
 1995 B
 12. Oktober
 1992 N
-17. Mai
-1995
 
 23. Februar
 2012
@@ -951,6 +950,8 @@ Kuba*
 1997
 7. Januar
 1988
+24. Juni
+2017
 29. August
 2003
 17. April
@@ -959,8 +960,6 @@ Kuba*
 1995
 8. Oktober
 1991
-16. Juni
-1995
 
 16
 
@@ -979,6 +978,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Kuba*
 Kuwait*
 Laos*
 Lesotho
@@ -1019,8 +1019,9 @@ Niger
 Nigeria
 Norwegen**
 Österreich* **
-Pakistan*
 
+17. Mai
+1995
 8. März
 1996 B
 26. September 2012
@@ -1069,6 +1070,8 @@ Pakistan*
 21. Dezember 1988
 21. Dezember 1988
 
+16. Juni
+1995
 7. April
 1996
 26. Oktober
@@ -1139,8 +1142,6 @@ Pakistan*
 1986
 29. Juli
 1987
-23. Juni
-2010
 
 20. Januar
 1989
@@ -1153,8 +1154,6 @@ Pakistan*
 1987
 28. August
 1987
-23. Juli
-2010
 17
 
 0.105
@@ -1171,6 +1170,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Pakistan*
 Palästina
 Panama*
 Paraguay
@@ -1183,6 +1183,7 @@ Rumänien**
 Russland
 Sambia
 San Marino
+São Tomé und Príncipe
 Saudi-Arabien*
 Schweden**
 Schweiz**
@@ -1211,9 +1212,9 @@ Türkei*
 Turkmenistan
 Uganda
 Ukraine*
-Ungarn**
-Uruguay
 
+23. Juni
+2010
 2. April
 2014 B
 24. August
@@ -1235,6 +1236,8 @@ Uruguay
 7. Oktober
 1998 B
 27. November 2006
+10. Januar
+2017
 23. September 1997 B
 8. Januar
 1986
@@ -1285,11 +1288,9 @@ Uruguay
 3. November 1986 B
 24. Februar
 1987
-15. April
-1987
-24. Oktober
-1986
 
+23. Juli
+2010
 2. Mai
 2014
 23. September 1987
@@ -1311,6 +1312,8 @@ Uruguay
 1987
 6. November 1998
 27. Dezember 2006
+9. Februar
+2017
 23. Oktober
 1997
 26. Juni
@@ -1362,10 +1365,6 @@ Uruguay
 1987
 26. Juni
 1987
-26. Juni
-1987
-26. Juni
-1987
 
 18
 
@@ -1384,6 +1383,8 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Ungarn**
+Uruguay
 Usbekistan
 Vanuatu
 Venezuela
@@ -1410,6 +1411,10 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+15. April
+1987
+24. Oktober
+1986
 28. September 1995 B
 12. Juli
 2011 B
@@ -1431,6 +1436,10 @@ Zypern
 8. Dezember 1988
 8. Dezember 1988
 
+26. Juni
+1987
+26. Juni
+1987
 28. Oktober
 1995
 11. August
@@ -1488,9 +1497,10 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 a Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
@@ -1499,39 +1509,45 @@ seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 b Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit
-dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-c Für das Königreich in Europa.
 
 19
 
 0.105
 
+Vertragsstaaten
+
 Menschenrechte und Grundfreiheiten
 
-Staaten, die nach Artikel 21 und 22 des Übereinkommens erklärt
-haben, die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+c Für das Königreich in Europa.
+
+Staaten, die nach Artikel 21 des Übereinkommens erklärt haben,
+die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
 Algerien
 Andorra
 Argentinien
-Aserbaidschan
 Australien
 Belgien
 Bolivien
-Bosnien und Herzegowina
-Brasilien
 Bulgarien
-Burundi
 Chile
 Costa Rica
-Dänemark
 Deutschland
+Dänemark
 Ecuador
 Finnland
 Frankreich
 Georgien
 Ghana
 Griechenland
-Guatemala
 Guinea-Bissau
 Irland
 Island
@@ -1545,20 +1561,17 @@ Kroatien
 Liechtenstein
 Luxemburg
 Malta
-Marokko
+Moldau
 
 6
 
 20
 
-Mexiko
-Moldau
 Monaco
 Montenegro
 Neuseeland
 Niederlande
 Norwegen
-Österreich
 Paraguay
 Peru
 Polen
@@ -1567,6 +1580,87 @@ Russland
 San Marino
 Schweden
 Schweiz6
+Senegal
+Serbien
+Slowakei
+Slowenien
+Spanien
+Südafrika
+Togo
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Staaten
+Vereinigtes Königreich
+Zypern
+
+Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
+
+Folter und andere grausame, unmenschliche oder erniedrigende Behandlung
+oder Strafe. Übereink.
+
+0.105
+
+Staaten, die nach Artikel 22 des Übereinkommens erklärt haben,
+die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
+Algerien
+Andorra
+Argentinien
+Aserbaidschan
+Australien
+Belgien
+Bolivien
+Bosnien und Herzegowina
+Brasilien
+Bulgarien
+Burundi
+Chile
+Costa Rica
+Deutschland
+Dänemark
+Ecuador
+Finnland
+Frankreich
+Georgien
+Ghana
+Griechenland
+Guatemala
+Guinea-Bissau
+Irland
+Island
+Italien
+Kamerun
+Kanada
+Kasachstan
+Korea (Süd-)
+Kroatien
+Liechtenstein
+Luxemburg
+Malta
+
+7
+
+Marokko
+Mexiko
+Moldau
+Monaco
+Montenegro
+Neuseeland
+Niederlande
+Norwegen
+Paraguay
+Peru
+Polen
+Portugal
+Russland
+San Marino
+Schweden
+Schweiz7
 Senegal
 Serbien
 Seychellen
@@ -1579,12 +1673,18 @@ Togo
 Tschechische Republik
 Tunesien
 Türkei
-Uganda
 Ungarn
+Ukraine
 Uruguay
 Venezuela
-Vereinigtes Königreich
-Vereinigte Staaten
 Zypern
 
 Art. 1 Abs. 2 des BB vom 6. Okt. 1986 (AS 1987 1306).
+
+21
+
+0.105
+
+22
+
+Menschenrechte und Grundfreiheiten
