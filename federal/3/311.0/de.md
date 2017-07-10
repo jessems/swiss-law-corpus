@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20170101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20170101-de-pdf-a.pdf"
+version: "2017-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20170711/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20170711-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-vom 21. Dezember 1937 (Stand am 1. Januar 2017)
+vom 21. Dezember 1937 (Stand am 11. Juli 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 Absätze 1 und 3 der Bundesverfassung1,2 nach Einsicht in
@@ -1463,7 +1463,7 @@ ten und Einrichtungen dieses Gesetzes getrennt zu führen.
 3 Dem Täter sollen die Fähigkeiten vermittelt werden, selbstverantwort-
 
 lich und straffrei zu leben. Insbesondere ist seine berufliche Aus- und
-Weiterbildung35 zu fördern.
+Weiterbildung zu fördern.
 4 Der mit der Massnahme verbundene Freiheitsentzug beträgt höchstens
 
 vier Jahre. Er darf im Falle der Rückversetzung nach bedingter Entlassung die Höchstdauer von insgesamt sechs Jahren nicht überschreiten.
@@ -1495,25 +1495,21 @@ Behandlung, der Bewährungshilfe oder der Weisungen notwendig, um
 der Gefahr weiterer mit dem Zustand des bedingt Entlassenen in Zusammenhang stehender Verbrechen und Vergehen zu begegnen, so
 kann das Gericht auf Antrag der Vollzugsbehörde die Probezeit wie
 folgt verlängern:
-a.
-
-35
 
 22
 
-bei der bedingten Entlassung aus einer Massnahme nach Artikel 59 jeweils um ein bis fünf Jahre;
-Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft
-seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text
-(AS 2016 689; BBl 2013 3729).
+a.
 
-Schweizerisches Strafgesetzbuch
+bei der bedingten Entlassung aus einer Massnahme nach Artikel 59 jeweils um ein bis fünf Jahre;
 
 b.
 
-311.0
-
 bei der bedingten Entlassung aus einer Massnahme nach den
 Artikeln 60 und 61 um ein bis drei Jahre.
+
+Schweizerisches Strafgesetzbuch
+
+311.0
 
 5 Die Probezeit nach der bedingten Entlassung aus einer Massnahme
 
@@ -1579,6 +1575,7 @@ ein bis drei Jahre verlängern.
 6 Entzieht sich der bedingt Entlassene der Bewährungshilfe oder miss-
 
 achtet er die Weisungen, so ist Artikel 95 Absätze 3–5 anwendbar.
+
 23
 
 311.0
@@ -1637,7 +1634,7 @@ der Vollzugsbehörde die Verwahrung anordnen.
 
 die zuständige Behörde bei Aufhebung der Massnahme eine
 Massnahme des Erwachsenenschutzes für angezeigt, so teilt sie dies der
-Erwachsenenschutzbehörde mit.36
+Erwachsenenschutzbehörde mit.35
 
 6 Das Gericht kann ferner eine stationäre therapeutische Massnahme
 
@@ -1645,7 +1642,7 @@ vor oder während ihres Vollzugs aufheben und an deren Stelle eine
 andere stationäre therapeutische Massnahme anordnen, wenn zu erwarten ist, mit der neuen Massnahme lasse sich der Gefahr weiterer mit
 dem Zustand des Täters in Zusammenhang stehender Verbrechen und
 Vergehen offensichtlich besser begegnen.
-36
+35
 
 24
 
@@ -1791,7 +1788,7 @@ Schweizerisches Strafgesetzbuch
 
 fünf oder mehr Jahren bedrohte Tat begangen hat, durch die er die
 physische, psychische oder sexuelle Integrität einer andern Person
-schwer beeinträchtigt hat oder beeinträchtigen wollte, und wenn:37
+schwer beeinträchtigt hat oder beeinträchtigen wollte, und wenn:36
 a.
 
 auf Grund der Persönlichkeitsmerkmale des Täters, der Tatumstände und seiner gesamten Lebensumstände ernsthaft zu
@@ -1807,7 +1804,7 @@ nach Artikel 59 keinen Erfolg verspricht.
 1bis Das Gericht ordnet die lebenslängliche Verwahrung an, wenn der
 Täter einen Mord, eine vorsätzliche Tötung, eine schwere Körperverletzung, einen Raub, eine Vergewaltigung, eine sexuelle Nötigung,
 eine Freiheitsberaubung oder Entführung, eine Geiselnahme, ein Verschwindenlassen, Menschenhandel, Völkermord, ein Verbrechen gegen
-die Menschlichkeit oder ein Kriegsverbrechen (Zwölfter Titelter) begangen hat und wenn die folgenden Voraussetzungen erfüllt sind:38
+die Menschlichkeit oder ein Kriegsverbrechen (Zwölfter Titelter) begangen hat und wenn die folgenden Voraussetzungen erfüllt sind:37
 
 a.
 
@@ -1823,13 +1820,13 @@ erneut eines dieser Verbrechen begeht.
 c.
 
 Der Täter wird als dauerhaft nicht therapierbar eingestuft, weil
-die Behandlung langfristig keinen Erfolg verspricht.39
+die Behandlung langfristig keinen Erfolg verspricht.38
 
 2 Der
 
 Vollzug der Freiheitsstrafe geht der Verwahrung voraus. Die
 Bestimmungen über die bedingte Entlassung aus der Freiheitsstrafe
-(Art. 86–88) sind nicht anwendbar.40
+(Art. 86–88) sind nicht anwendbar.39
 
 3 Ist schon während des Vollzugs der Freiheitsstrafe zu erwarten, dass
 
@@ -1838,11 +1835,11 @@ Entlassung aus der Freiheitsstrafe frühestens auf den Zeitpunkt hin, an
 welchem der Täter zwei Drittel der Freiheitsstrafe oder 15 Jahre der
 lebenslänglichen Freiheitsstrafe verbüsst hat. Zuständig ist das Gericht,
 
+36
 37
-38
 
+38
 39
-40
 
 Fassung gemäss Ziff. I des BG vom 24. März 2006 (Korrekturen am Sanktions- und
 Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689).
@@ -1860,7 +1857,7 @@ Strafregisterrecht), in Kraft seit 1. Jan. 2007 (AS 2006 3539; BBl 2005 4689).
 
 Schweizerisches Strafgesetzbuch
 
-das die Verwahrung angeordnet hat. Im Übrigen ist Artikel 64a anwendbar.41
+das die Verwahrung angeordnet hat. Im Übrigen ist Artikel 64a anwendbar.40
 4 Die Verwahrung wird in einer Massnahmevollzugseinrichtung oder in
 
 einer Strafanstalt nach Artikel 76 Absatz 2 vollzogen. Die öffentliche
@@ -1872,7 +1869,7 @@ Entlassung
 
 1 Der Täter wird aus der Verwahrung nach Artikel 64 Absatz 1 bedingt
 
-entlassen, sobald zu erwarten ist, dass er sich in der Freiheit bewährt.42
+entlassen, sobald zu erwarten ist, dass er sich in der Freiheit bewährt.41
 Die Probezeit beträgt zwei bis fünf Jahre. Für die Dauer der Probezeit
 kann Bewährungshilfe angeordnet und können Weisungen erteilt werden.
 2 Erscheint bei Ablauf der Probezeit eine Fortführung der Bewährungs-
@@ -1891,13 +1888,13 @@ achtet er die Weisungen, so ist Artikel 95 Absätze 3–5 anwendbar.
 5 Hat sich der bedingt Entlassene bis zum Ablauf der Probezeit be-
 
 währt, so ist er endgültig entlassen.
-Art. 64b43
+Art. 64b42
 Prüfung der
 Entlassung
 
+40
 41
 42
-43
 
 28
 
@@ -1944,7 +1941,7 @@ d.
 
 die Anhörung des Täters.
 
-Art. 64c44
+Art. 64c43
 Prüfung der
 Entlassung aus
 der lebenslänglichen
@@ -1983,7 +1980,7 @@ betreut haben.
 6 Die Absätze 1 und 2 gelten auch während des Vollzugs der Freiheits-
 
 strafe, welcher der lebenslänglichen Verwahrung vorausgeht. Die
-lebenslängliche Verwahrung wird frühestens gemäss Absatz 3 aufge44
+lebenslängliche Verwahrung wird frühestens gemäss Absatz 3 aufge43
 
 Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Lebenslängliche Verwahrung extrem
 gefährlicher Straftäter), in Kraft seit 1. Aug. 2008 (AS 2008 2961; BBl 2006 889).
@@ -2002,14 +1999,14 @@ der Sanktion
 1 Sind bei einem Verurteilten vor oder während des Vollzuges einer
 
 Freiheitsstrafe oder einer Verwahrung nach Artikel 64 Absatz 1 die
-Voraussetzungen einer stationären therapeutischen Massnahme gegeben, so kann das Gericht diese Massnahme nachträglich anordnen.45
+Voraussetzungen einer stationären therapeutischen Massnahme gegeben, so kann das Gericht diese Massnahme nachträglich anordnen.44
 Zuständig ist das Gericht, das die Strafe ausgesprochen oder die Verwahrung angeordnet hat. Der Vollzug einer Reststrafe wird aufgeschoben.
 2 Ergibt sich bei einem Verurteilten während des Vollzuges der Frei-
 
 heitsstrafe aufgrund neuer Tatsachen oder Beweismittel, dass die Voraussetzungen der Verwahrung gegeben sind und im Zeitpunkt der
 Verurteilung bereits bestanden haben, ohne dass das Gericht davon
 Kenntnis haben konnte, so kann das Gericht die Verwahrung nachträglich anordnen. Zuständigkeit und Verfahren bestimmen sich nach den
-Regeln, die für die Wiederaufnahme gelten.46
+Regeln, die für die Wiederaufnahme gelten.45
 
 Zweiter Abschnitt: Andere Massnahmen
 Art. 66
@@ -2034,8 +2031,8 @@ Sie wird wie eine kurze Freiheitsstrafe vollzogen (Art. 79).
 
 Jahren, nachdem er die Sicherheit geleistet hat, so verfällt die Sicherheit dem Staate. Andernfalls wird sie zurückgegeben.
 
+44
 45
-46
 
 30
 
@@ -2048,14 +2045,14 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-Art. 66a47
+Art. 66a46
 1a. Landesverweisung.
 a. Obligatorische
 Landesverweisung
 
-47
+46
 
-48
+47
 
 1 Das Gericht verweist den Ausländer, der wegen einer der folgenden
 
@@ -2093,7 +2090,7 @@ oder der Sozialhilfe, unrechtmässiger Bezug von Leistungen einer Sozialversiche
 f.
 
 Betrug (Art. 146 Abs. 1), Leistungs- und Abgabebetrug (Art. 14
-Abs. 1, 2 und 4 des BG vom 22. März 197448 über das Verwaltungsstrafrecht) oder Steuerbetrug, Veruntreuung von Quellensteuern oder eine andere Straftat im Bereich der öffentlichrechtlichen Abgaben, die mit einer Höchststrafe von einem Jahr
+Abs. 1, 2 und 4 des BG vom 22. März 197447 über das Verwaltungsstrafrecht) oder Steuerbetrug, Veruntreuung von Quellensteuern oder eine andere Straftat im Bereich der öffentlichrechtlichen Abgaben, die mit einer Höchststrafe von einem Jahr
 Freiheitsstrafe oder mehr bedroht ist;
 
 g.
@@ -2150,18 +2147,18 @@ Waffen (Art. 260quater), Finanzierung des Terrorismus (Art.
 
 m.. Völkermord (Art. 264), Verbrechen gegen die Menschlichkeit
 (Art. 264a), schwere Verletzungen der Genfer Konventionen
-vom 12. August 194949 (Art. 264c), andere Kriegsverbrechen
+vom 12. August 194948 (Art. 264c), andere Kriegsverbrechen
 (Art. 264d–264h);
 n.
 
 vorsätzliche Widerhandlung gegen Artikel 116 Absatz 3 oder
 Artikel 118 Absatz 3 des Ausländergesetzes vom 16. Dezember
-200550;
+200549;
 
 o.
 
 Widerhandlung gegen Artikel 19 Absatz 2 oder 20 Absatz 2 des
-Betäubungsmittelgesetzes vom 3. Oktober 195151 (BetmG).
+Betäubungsmittelgesetzes vom 3. Oktober 195150 (BetmG).
 
 2 Das Gericht kann ausnahmsweise von einer Landesverweisung abse-
 
@@ -2172,9 +2169,9 @@ aufgewachsen sind.
 3 Von einer Landesverweisung kann ferner abgesehen werden, wenn
 
 die Tat in entschuldbarer Notwehr (Art. 16 Abs. 1) oder in entschuldbarem Notstand (Art. 18 Abs. 1) begangen wurde.
+48
 49
 50
-51
 
 32
 
@@ -2186,7 +2183,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-Art. 66abis 52
+Art. 66abis 51
 b. Nicht
 obligatorische
 Landesverweisung
@@ -2194,7 +2191,7 @@ Landesverweisung
 Das Gericht kann einen Ausländer für 3–15 Jahre des Landes verweisen, wenn er wegen eines Verbrechens oder Vergehens, das nicht von
 Artikel 66a erfasst wird, zu einer Strafe verurteilt oder gegen ihn eine
 Massnahme nach den Artikeln 59–61 oder 64 angeordnet wird.
-Art. 66b53
+Art. 66b52
 
 c. Gemeinsame
 Bestimmungen.
@@ -2208,7 +2205,7 @@ Landesverweisung nach Artikel 66a erfüllt, so ist die neue Landesverweisung auf
 
 wenn der Verurteilte die neue Tat begeht, solange die für die frühere
 Tat ausgesprochene Landesverweisung noch wirksam ist.
-Art. 66c54
+Art. 66c53
 d. Zeitpunkt des
 Vollzugs
 
@@ -2227,11 +2224,11 @@ und Massnahmenvollzug in ihr Heimatland überstellt, so gilt die Landesverweisun
 
 dem die verurteilte Person die Schweiz verlassen hat.
 
+51
+
 52
 
 53
-
-54
 
 Eingefügt durch Ziff. I 1 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6
 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit
@@ -2249,14 +2246,14 @@ BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft 
 
 Schweizerisches Strafgesetzbuch
 
-Art. 66d55
+Art. 66d54
 e. Aufschub des
 Vollzugs der
 obligatorischen Landesverweisung
 
 1 Der Vollzug der obligatorischen Landesverweisung nach Artikel 66a
 
-kann nur aufgeschoben werden, wenn:
+kann nur aufgeschoben werden, wenn:55
 a.
 
 der Betroffene ein von der Schweiz anerkannter Flüchtling ist
@@ -2296,13 +2293,10 @@ organisierten ausserberuflichen Tätigkeit, die einen regelmässigen
 Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst, weitere Straftaten dieser Art begeht, so kann
 ihm das Gericht die betreffende Tätigkeit für ein Jahr bis zehn Jahre
 verbieten.
-3 Wird
 
-jemand wegen einer der nachfolgenden Straftaten zu einer
-Freiheitsstrafe von über sechs Monaten, einer Geldstrafe von über 180
+54
 
 55
-
 56
 57
 
@@ -2311,6 +2305,8 @@ Freiheitsstrafe von über sechs Monaten, einer Geldstrafe von über 180
 Eingefügt durch Ziff. I 1 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6
 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit
 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+Die Berichtigung vom 21. Juni 2017, veröffentlicht am 11. Juli 2017 betrifft nur den
+französischen Text (AS 2017 3695).
 SR 142.31
 Fassung gemäss Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das
 Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
@@ -2319,6 +2315,10 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
+3 Wird
+
+jemand wegen einer der nachfolgenden Straftaten zu einer
+Freiheitsstrafe von über sechs Monaten, einer Geldstrafe von über 180
 Tagessätzen oder einer Massnahme nach den Artikeln 59–61 oder 64
 verurteilt, so verbietet ihm das Gericht für zehn Jahre jede berufliche
 und jede organisierte ausserberufliche Tätigkeit, die einen regelmässigen Kontakt zu Minderjährigen umfasst:
@@ -2359,8 +2359,6 @@ länglich verhängen, wenn zu erwarten ist, dass die Dauer von zehn
 Jahren nicht ausreicht, um zu gewährleisten, dass vom Täter keine
 Gefahr mehr ausgeht. Es kann die befristeten Verbote nach den Absätzen 2, 3 und 4 auf Antrag der Vollzugsbehörde jeweils um höchstens
 fünf Jahre verlängern, wenn dies notwendig ist, um den Täter von
-weiteren solchen Verbrechen und Vergehen, wie sie Anlass für das
-Verbot waren, abzuhalten.
 58
 
 Art. 197 hat heute eine neue Fassung.
@@ -2371,6 +2369,8 @@ Art. 197 hat heute eine neue Fassung.
 
 Schweizerisches Strafgesetzbuch
 
+weiteren solchen Verbrechen und Vergehen, wie sie Anlass für das
+Verbot waren, abzuhalten.
 7 Das Gericht kann für die Dauer der Verbote Bewährungshilfe anord-
 
 nen. Es ordnet in jedem Fall Bewährungshilfe an, wenn ein Verbot
@@ -2417,7 +2417,7 @@ a.
 36
 
 mit einer oder mehreren bestimmten Personen oder mit Personen einer bestimmten Gruppe direkt oder über Drittpersonen
-Kontakt aufzunehmen, namentlich auf telefonischem, schriftlichem oder elektronischem Weg, sie zu beschäftigen, zu beherbergen, auszubilden, zu beaufsichtigen, zu pflegen oder in anderer Weise mit ihnen zu verkehren;
+Kontakt aufzunehmen, namentlich auf telefonischem, schriftlichem oder elektronischem Weg, sie zu beschäftigen, zu beher-
 
 Fassung gemäss Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das
 Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
@@ -2428,6 +2428,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
+bergen, auszubilden, zu beaufsichtigen, zu pflegen oder in anderer Weise mit ihnen zu verkehren;
 b.
 
 sich einer bestimmten Person zu nähern oder sich in einem bestimmten Umkreis ihrer Wohnung aufzuhalten;
@@ -2489,11 +2490,6 @@ bei einem befristeten Verbot nach Artikel 67 Absatz 2: nach der
 Hälfte der Verbotsdauer, jedoch frühestens nach drei Jahren des
 Vollzugs;
 
-c.
-
-bei einem befristeten Verbot nach Artikel 67 Absatz 3 oder 4:
-nach fünf Jahren des Vollzugs;
-
 Eingefügt durch Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das
 Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
 
@@ -2502,6 +2498,11 @@ Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 881
 311.0
 
 Schweizerisches Strafgesetzbuch
+
+c.
+
+bei einem befristeten Verbot nach Artikel 67 Absatz 3 oder 4:
+nach fünf Jahren des Vollzugs;
 
 d.
 
@@ -2556,7 +2557,6 @@ Art. 67e63
 
 Hat der Täter ein Motorfahrzeug zur Begehung eines Verbrechens oder
 Vergehens verwendet und besteht Wiederholungsgefahr, so kann das
-Gericht neben einer Strafe oder einer Massnahme nach den Artikeln
 
 Eingefügt durch Ziff. I 1 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das
 Kontakt- und Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
@@ -2566,6 +2566,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
+Gericht neben einer Strafe oder einer Massnahme nach den Artikeln
 59–64 den Entzug des Lernfahr- oder Führerausweises für die Dauer
 von einem Monat bis zu fünf Jahren anordnen.
 Art. 68
