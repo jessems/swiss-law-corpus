@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuti del 27 settembre 1970 dell'Organizzazione mondiale del turismo (OMT) (con All.)"
 short: "OMT"
 lang: "it"
-version: "2015-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20151218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20151218-it-pdf-a.pdf"
+version: "2017-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20170711/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20170711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvati dall’Assemblea federale il 18 dicembre 19752
 Adottati dalla Svizzera con strumento depositato il 12 gennaio 1976
 Entrati in vigore per la Svizzera il 12 gennaio 1976
 
-(Stato 18 dicembre 2015)
+(Stato 11 luglio 2017)
 
 Costituzione
 Art. 1
@@ -268,8 +268,8 @@ Art. 14
 1. Il Consiglio si compone di Membri effettivi eletti dall’Assemblea in ragione di un
 Membro per cinque Membri effettivi, conformemente al Regolamento emanato
 dall’Assemblea, al fine di conseguire una ripartizione geografica giusta ed equa.
-2. Un membro associato, designato dai Membri associati dell’Organizzazione, può
-partecipare ai lavori del Consiglio, senza diritto di voto.
+1bis. Lo Stato in cui ha sede l’Organizzazione dispone di un seggio permanente
+supplementare al Consiglio esecutivo, dotato del diritto di voto e non soggetto alla
 
 5
 
@@ -277,6 +277,10 @@ partecipare ai lavori del Consiglio, senza diritto di voto.
 
 Servizi
 
+procedura di cui al paragrafo 1 per quanto riguarda la ripartizione geografica dei
+seggi dell’Organizzazione.3
+2. Un membro associato, designato dai Membri associati dell’Organizzazione, può
+partecipare ai lavori del Consiglio, senza diritto di voto.
 3. Un rappresentante del Comitato dei Membri affiliati può partecipare lavori del
 Consiglio, senza diritto di voto.
 Art. 15
@@ -292,6 +296,11 @@ Art. 18
 Il Consiglio adotta il suo proprio Regolamento.
 Art. 19
 Il Consiglio, oltre alle funzioni per altro conferitegli nei presenti Statuti:
+
+3
+
+6
+
 a.
 
 Prende, previa consultazione con il Segretario generale, tutti i provvedimenti
@@ -323,17 +332,19 @@ g.
 
 Esercita qualsiasi altra funzione che possa essergli affidata dall’Assemblea.
 
+Introdotto dalla mod. dell’Assembea generale del 14 ott. 1983. Nuovo testo giusta la mod.
+dell’Assembea generale del 24 ott. 1997, in vigore provvisoriamente dal 24 ott. 1997 (RU
+2017 3803).
+
+Organizzazione mondiale del turismo. Statuti
+
+0.935.21
+
 Art. 20
 Fra le sessione dell’Assemblea e salvo disposizione contraria dei presenti Statuti, il
 Consiglio prende le decisioni d’ordine amministrativo e tecnico che possono essere
 necessarie, nell’ambito delle attribuzioni e delle risorse finanziarie dell’Organizzazione, e fa rapporto alla prossima sessione dell’Assemblea, per approvazione, sulle
 decisioni prese.
-
-6
-
-Organizzazione mondiale del turismo. Statuti
-
-0.935.21
 
 Segretariato
 Art. 21
@@ -480,9 +491,8 @@ Organizzazione mondiale del turismo. Statuti
 0.935.21
 
 Lingue ed interpretazione
-Art. 38
-Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, lo spagnolo e il
-russo.
+Art. 384
+Le lingue ufficiali dell’Organizzazione sono il francese, l’inglese, l’arabo, lo spagnolo e il russo.
 Art. 39
 I testi francese, inglese, spagnolo e russo dei presenti Statuti fanno parimente fede.
 
@@ -508,8 +518,10 @@ gruppi di territori non responsabili delle loro relazioni esterne ma i cui organ
 nazionali del turismo erano Membri effettivi dell’UIOUT al momento dell’accettazione dei presenti Statuti, e che, conseguentemente, hanno diritto alla qualità di
 Membro associato e hanno accettato i presenti Statuti con riserva d’approvazione da
 parte dello Stato che assume la responsabilità delle loro relazioni esterne, possono
-partecipare alle attività dell’Organizzazione beneficiando dei diritti e degli obblighi
-inerenti alla qualità di Membro associato.
+4
+
+Nuovo testo giusta la mod. dell’OMT del 25 set. 1979, in vigore dal 18 giu. 2008
+(RU 2017 3395).
 
 11
 
@@ -517,6 +529,8 @@ inerenti alla qualità di Membro associato.
 
 Servizi
 
+partecipare alle attività dell’Organizzazione beneficiando dei diritti e degli obblighi
+inerenti alla qualità di Membro associato.
 Art. 44
 A contare dall’entrata in vigore dei presenti Statuti, i diritti e gli obblighi
 dell’UIOUT sono devoluti all’Organizzazione.
@@ -529,19 +543,22 @@ Il Presidente
 dell’Assemblea generale straordinaria,
 Presidente dell’Unione internazionale
 degli organismi ufficiali del turismo:
-Georges Faddoul
-
-12
 
 Il Segretario generale
 dell’Unione internazionale
-degli organismi ufficiali del turismo:
+degli organismi ufficiali
+del turismo:
+
+Georges Faddoul
+
 Robert C. Lonati
+
+12
 
 Organizzazione mondiale del turismo. Statuti
 
 0.935.21
-Allegato
+Allegato5
 
 Norme di finanziamento
 1. Il periodo finanziario dell’Organizzazione è di due anni.
@@ -550,9 +567,10 @@ dicembre.
 3. Il Bilancio di previsione è finanziato per mezzo dei contributi dei Membri,
 secondo un metodo di ripartizione da determinare dall’Assemblea e fondato sul
 livello di sviluppo economico, come anche sull’importanza del turismo internazionale di ciascun Paese e per mezzo di altre entrate dell’Organizzazione.
-4. Il Bilancio di previsione sarà formulato in dollari degli Stati Uniti. La moneta di
-pagamento dei contributi dei Membri è il dollaro degli Stati Uniti. Tuttavia, il Segretario generale può accettare altre monete per il pagamento dei contributi dei Membri
-fino a concorrenza della somma autorizzata dall’Assemblea.
+4. Il bilancio di previsione è formulato in euro. La moneta di pagamento dei contributi dei Membri è l’euro o qualsiasi altra moneta o combinazione di monete stabilita
+dall’Assemblea. Tuttavia, il Segretario generale può accettare altre monete per il
+pagamento dei contributi dei Membri fino a concorrenza della somma autorizzata
+dall’Assemblea.
 5. È costituito un Fondo generale. Tutti i contributi effettuati in qualità di Membro
 conformemente al paragrafo 3, le diverse risorse e qualsiasi anticipo sul Fondo
 rotativo saranno accreditate al Fondo generale. Le spese d’amministrazione e quelle
@@ -576,8 +594,10 @@ della riunioni corrispondente dell’Assemblea.
 10. L’Assemblea approva il bilancio di previsione annuale per un periodo biennale,
 ne approva la ripartizione per ogni anno, come anche i conti di gestione per ogni
 anno.
-11. I conti dell’Organizzazione per l’esercizio finanziario trascorso sono comunicate dal Segretario generale ai Revisori dei conti e all’organo competente del Consiglio.
-I Revisori dei conti fanno rapporto al Consiglio e all’Assemblea.
+
+5
+
+Aggiornato dalla mod. dell’Assembea generale del 29 set. 2001, in vigore provvisoriamente dal 29 set. 2001 (RU 2017 3803).
 
 13
 
@@ -585,6 +605,8 @@ I Revisori dei conti fanno rapporto al Consiglio e all’Assemblea.
 
 Servizi
 
+11. I conti dell’Organizzazione per l’esercizio finanziario trascorso sono comunicate dal Segretario generale ai Revisori dei conti e all’organo competente del Consiglio.
+I Revisori dei conti fanno rapporto al Consiglio e all’Assemblea.
 12. I Membri dell’Organizzazione effettuano il versamento del loro contributo nel
 primo mese dell’esercizio finanziario per cui tale contributo è dovuto. L’importo di
 questo contributo, deciso dall’Assemblea, è comunicato ai Membri sei mesi prima
@@ -607,20 +629,23 @@ Il Presidente
 dell’Assemblea generale straordinaria,
 Presidente dell’Unione internazionale
 degli organismi ufficiali del turismo:
-Georges Faddoul
-
-14
 
 Il Segretario generale
 dell’Unione internazionale
-degli organismi ufficiali del turismo:
+degli organismi ufficiali
+del turismo:
+
+Georges Faddoul
+
 Robert C. Lonati
+
+14
 
 0.935.21
 
 Organizzazione mondiale del turismo. Statuti
 
-Campo d’applicazione il 18 dicembre 20153
+Campo d’applicazione il 11 luglio 20176
 Stati partecipanti
 
 Ratifica
@@ -635,7 +660,6 @@ Angola
 Arabia Saudita
 Argentina
 Armenia
-Australia
 Austria
 Azerbaigian
 Bahamas
@@ -673,7 +697,6 @@ Macao a c
 17 giugno
 13 giugno
 24 settembre
-23 settembre
 22 dicembre
 29 settembre
 24 maggio
@@ -690,7 +713,6 @@ Macao a c
 2002
 1972
 1997
-2004
 1975
 2001
 2005
@@ -707,7 +729,6 @@ Macao a c
 17 giugno
 2 gennaio
 24 ottobre
-23 settembre
 22 dicembre
 29 settembre
 24 maggio
@@ -724,7 +745,6 @@ Macao a c
 2002
 1975
 1997
-2004
 1975
 2001
 2005
@@ -817,12 +837,12 @@ Macao a c
 1999
 1981
 
-3
+6
 
 Entrata in vigore
 
 RU 1976 96, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986, 2005
-2097, 2008 2385 e 2016 469.
+2097, 2008 2385, 2016 469 e 2017 3803.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1087,7 +1107,6 @@ Mali
 Malta
 Marocco
 Mauritania
-Maurizio
 Messico
 Myanmar
 Moldova
@@ -1110,6 +1129,10 @@ Sint Maartena
 Pakistan
 Panama
 Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
 
 24 settembre
 2 settembre
@@ -1129,7 +1152,6 @@ Papua Nuova Guinea
 2 agosto
 7 luglio
 9 luglio
-26 luglio
 20 novembre
 1° giugno
 2 settembre
@@ -1165,7 +1187,6 @@ Papua Nuova Guinea
 1978
 1971
 1976
-1973
 1970
 2012
 1993
@@ -1202,7 +1223,6 @@ Papua Nuova Guinea
 2 gennaio
 9 luglio
 2 gennaio
-2 gennaio
 1° giugno
 8 ottobre
 1° gennaio
@@ -1238,7 +1258,6 @@ Papua Nuova Guinea
 1975
 1976
 1975
-1975
 2012
 1993
 2001
@@ -1260,25 +1279,40 @@ Papua Nuova Guinea
 2 aprile
 17 ottobre
 2 dicembre
+26 giugno
+30 maggio
+10 febbraio
+11 novembre
 
 1979
 1979
 1971
 1996
 2005
+1992
+1974
+1976
+1976
 
 5 settembre
 5 settembre
 2 gennaio
 17 ottobre
 2 dicembre
+26 giugno
+2 gennaio
+10 febbraio
+11 novembre
 
 1979
 1979
 1975
 1996
 2005
-
+1992
+1975
+1976
+1976
 17
 
 0.935.21
@@ -1291,10 +1325,6 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Paraguay
-Perù
-Polonia
-Portogallo
 Madera a
 Qatar
 Rep. Centrafricana
@@ -1333,11 +1363,12 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
 
-26 giugno
-30 maggio
-10 febbraio
-11 novembre
 21 novembre
 1° gennaio
 29 settembre
@@ -1358,10 +1389,6 @@ Uruguay
 4 luglio
 5 dicembre
 
-1992
-1974
-1976
-1976
 1994
 2002
 1995
@@ -1382,10 +1409,6 @@ Uruguay
 1974
 1972
 
-26 giugno
-2 gennaio
-10 febbraio
-11 novembre
 21 ottobre
 1° gennaio
 21 ottobre
@@ -1406,10 +1429,6 @@ Uruguay
 2 gennaio
 2 gennaio
 
-1992
-1975
-1976
-1976
 1995
 2002
 1995
@@ -1453,6 +1472,11 @@ Uruguay
 12 dicembre
 8 settembre
 18 maggio
+2 settembre
+8 ottobre
+20 giugno
+26 marzo
+9 marzo
 
 2007
 1972
@@ -1467,6 +1491,11 @@ Uruguay
 1974
 1975
 1977
+1993
+2009
+1974
+1981
+1971
 
 20 maggio
 12 aprile
@@ -1486,6 +1515,11 @@ Uruguay
 2 gennaio
 8 settembre
 18 maggio
+8 ottobre
+8 ottobre
+2 gennaio
+17 settembre
+2 gennaio
 
 2002
 1994
@@ -1505,6 +1539,11 @@ Uruguay
 1975
 1975
 1977
+1993
+2009
+1975
+1981
+1975
 
 18
 
@@ -1520,19 +1559,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemen
 Zambia
 Zimbabwe
 
-2 settembre
-8 ottobre
-20 giugno
-26 marzo
-9 marzo
 31 agosto
 30 giugno
 
@@ -1543,27 +1572,12 @@ d
 
 Entrata in vigore
 
-1993
-2009
-1974
-1981
-1971
 1973
 1981
 
-8 ottobre
-8 ottobre
-2 gennaio
-17 settembre
-2 gennaio
 2 gennaio
 17 settembre
 
-1993
-2009
-1975
-1981
-1975
 1975
 1981
 
