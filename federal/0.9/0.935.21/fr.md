@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/96_95_95"
 title: "Statuts du 27 septembre 1970 de l'Organisation mondiale du tourisme (OMT) (avec annexe)"
 short: "OMT"
 lang: "fr"
-version: "2015-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20151218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20151218-fr-pdf-a.pdf"
+version: "2017-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/96_95_95/20170711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-96_95_95-20170711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvés par l’Assemblée fédérale le 18 décembre 19751
 Instrument d’adoption déposé par la Suisse le 12 janvier 1976
 Entrés en vigueur pour la Suisse le 12 janvier 1976
 
-(Etat le 18 décembre 2015)
+(Etat le 11 juillet 2017)
 
 Constitution
 Art. 1
@@ -267,6 +267,9 @@ l’Assemblée, en vue d’atteindre une répartition géographique juste et éq
 
 Services
 
+1bis. L’Etat hôte du siège de l’Organisation dispose de façon permanente d’un siège
+supplémentaire au Conseil exécutif, doté du droit de vote, et qui n’est pas affecté par
+la procédure prévue au par. 1 précédent en ce qui concerne la répartition géographique des sièges de l’Organisation.2
 2. Un membre associé, désigné par les Membres associés de l’Organisation, peut
 participer aux travaux du Conseil, sans droit de vote.
 3. Un représentant du Comité des Membres affiliés peut participer aux travaux du
@@ -285,6 +288,8 @@ Art. 18
 Le Conseil adopte son propre Règlement.
 Art. 19
 Les fonctions du Conseil, outre celles qui lui sont par ailleurs conférées dans les présents Statuts, sont les suivantes:
+
+2
 
 6
 
@@ -306,6 +311,14 @@ d)
 examiner le programme général de travail de l’Organisation élaboré par le
 Secrétaire général, avant sa présentation à l’Assemblée;
 
+Introduit par la D de l’Assemblée générale du 14 oct. 1983. Nouvelle teneur selon la mod.
+de l’Assemblée générale du 24 oct. 1997, appliquée provisoirement depuis le 24 oct. 1997
+(RO 2017 3803).
+
+Organisation mondiale du tourisme. Statuts
+
+0.935.21
+
 e)
 
 soumettre à l’Assemblée des rapports et des recommandations portant sur les
@@ -318,10 +331,6 @@ créer tout organe subsidiaire nécessaire aux activités du Conseil;
 g)
 
 exercer toute autre fonction qui peut lui être confiée par l’Assemblée.
-
-Organisation mondiale du tourisme. Statuts
-
-0.935.21
 
 Art. 20
 Dans l’intervalle des sessions de l’Assemblée, et en l’absence de toute disposition
@@ -352,17 +361,17 @@ d’emploi du personnel doit être la nécessité d’assurer à l’Organisatio
 personnes possédant les plus hautes qualités d’efficacité, de compétence technique et
 d’intégrité. Conformément à cette considération, sera dûment observée l’importance
 d’un recrutement effectuée sur une base géographique aussi large que possible.
-4. Dans l’accomplissement de leurs devoirs, le Secrétaire général et le personnel ne
-sollicitent ni n’acceptent d’instructions d’aucun gouvernement ni d’aucune autorité
-extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur
-situation de fonctionnaires internationaux et ne sont responsables qu’envers
-l’Organisation.
-
 7
 
 0.935.21
 
 Services
+
+4. Dans l’accomplissement de leurs devoirs, le Secrétaire général et le personnel ne
+sollicitent ni n’acceptent d’instructions d’aucun gouvernement ni d’aucune autorité
+extérieure à l’Organisation. Ils s’abstiennent de tout acte incompatible avec leur
+situation de fonctionnaires internationaux et ne sont responsables qu’envers
+l’Organisation.
 
 Budget et dépenses
 Art. 25
@@ -388,9 +397,6 @@ qu’il y ait quorum aux réunions du Conseil.
 Vote
 Art. 28
 Chaque Membre effectif dispose d’une voix.
-Art. 29
-1. Sous réserve de dispositions contraires des présents Statuts, les décisions en toutes matières sont prises à l’Assemblée, à la majorité simple des Membres effectifs
-présents et votants.
 
 8
 
@@ -398,6 +404,9 @@ Organisation mondiale du tourisme. Statuts
 
 0.935.21
 
+Art. 29
+1. Sous réserve de dispositions contraires des présents Statuts, les décisions en toutes matières sont prises à l’Assemblée, à la majorité simple des Membres effectifs
+présents et votants.
 2. Pour les décisions sur des questions entraînant des obligations budgétaires et
 financières pour les Membres, ainsi que sur le lieu du siège de l’Organisation, et
 pour toute autre question que la majorité simple des Membres effectifs estime d’une
@@ -426,16 +435,16 @@ Membres effectifs présents et votants.
 3. Un amendement entre en vigueur pour tous les Membres lorsque les deux tiers
 des Etats Membres ont notifié leur approbation de celui-ci au Gouvernement dépositaire.
 
-Suspension
-Art. 34
-1. Si l’Assemblée estime qu’un Membre persiste à poursuivre une politique contraire à l’objectif fondamental de l’Organisation, tel qu’il est décrit à l’art. 3 des
-Statuts, l’Assemblée peut, par une résolution adoptée à la majorité des deux tiers des
 9
 
 0.935.21
 
 Services
 
+Suspension
+Art. 34
+1. Si l’Assemblée estime qu’un Membre persiste à poursuivre une politique contraire à l’objectif fondamental de l’Organisation, tel qu’il est décrit à l’art. 3 des
+Statuts, l’Assemblée peut, par une résolution adoptée à la majorité des deux tiers des
 Membres effectifs présents et votants, suspendre ce Membre, le privant de l’exercice
 des droits et de la jouissance des privilèges inhérents à la qualité de Membre.
 2. La suspension sera maintenue jusqu’à ce que l’Assemblée reconnaisse qu’un
@@ -463,7 +472,6 @@ Art. 37
 1. Les présents Statuts ainsi que toutes les déclarations d’acceptation des obligations
 inhérentes à la qualité de Membre doivent être déposés à titre provisoire auprès du
 Gouvernement suisse.
-2. Le Gouvernement suisse informe tous les Etats habilités à recevoir cette notification, de la réception de telles déclarations et de la date d’entrée en vigueur des présents Statuts.
 
 10
 
@@ -471,10 +479,11 @@ Organisation mondiale du tourisme. Statuts
 
 0.935.21
 
+2. Le Gouvernement suisse informe tous les Etats habilités à recevoir cette notification, de la réception de telles déclarations et de la date d’entrée en vigueur des présents Statuts.
+
 Langues et interprétation
-Art. 38
-Les langues officielles de l’Organisation sont le français, l’anglais, l’espagnol et le
-russe.
+Art. 383
+Les langues officielles de l’Organisation sont le français, l’anglais, l’arabe, l’espagnol et le russe.
 Art. 39
 Les textes français, anglais, espagnol et russe des présents Statuts font également foi.
 
@@ -493,6 +502,18 @@ dont les organismes nationaux de tourisme étaient Membres effectifs de l’UIOO
 moment de l’adoption des présents Statuts et qui ont adopté les présents Statuts sous
 réserve d’approbation, sont admis à participer aux activités de l’Organisation avec
 tous les droits et obligations d’un Membre effectif.
+
+3
+
+Nouvelle teneur selon la mod. du 25 sept. 1979, en vigueur depuis le 18 juin 2008
+(RO 2017 3395).
+
+11
+
+0.935.21
+
+Services
+
 Art. 43
 Au cours de l’année qui suit l’entrée en vigueur des présents Statuts, les territoires
 ou groupes de territoires non responsables de leurs relations extérieures mais dont
@@ -501,13 +522,6 @@ moment de l’adoption des présents Statuts, et qui par conséquent, ont droit 
 d’approbation par l’Etat qui assume la responsabilité de leurs relations extérieures,
 peuvent participer aux activités de l’Organisation en bénéficiant des droits et des
 obligations inhérents à la qualité de Membre associé.
-
-11
-
-0.935.21
-
-Services
-
 Art. 44
 A partir de l’entrée en vigueur des présents Statuts, les droits et obligations de
 l’UIOOT sont dévolus à l’Organisation.
@@ -535,7 +549,7 @@ Robert C. Lonati
 Organisation mondiale du tourisme. Statuts
 
 0.935.21
-Annexe
+Annexe4
 
 Règles de financement
 1. La période financière de l’Organisation est de deux ans.
@@ -544,10 +558,11 @@ Règles de financement
 3. Le budget est financé au moyen des contributions des Membres selon une
 méthode de répartition à déterminer par l’Assemblée et basée sur le niveau de développement économique ainsi que sur l’importance du tourisme international de
 chaque pays, et au moyen d’autres recettes de l’Organisation.
-4. Le budget sera formulé en dollars des Etats-Unis. La monnaie de paiement des
-contributions des Membres est le dollar des Etats-Unis. Toutefois, le Secrétaire
-général peut accepter d’autres monnaies pour le paiement des contributions des
-Membres, jusqu’à concurrence du montant autorisé par l’Assemblée.
+4. Le budget est formulé en euros. La monnaie de paiement des contributions des
+Membres est l’euro ou toute autre monnaie ou combinaison de monnaies stipulée par
+l’Assemblée. Toutefois, le Secrétaire général peut accepter d’autres monnaies pour
+le paiement des contributions des Membres jusqu’à concurrence du montant autorisé
+par l’Assemblée.
 5. Un Fonds général est établi. Toutes les contributions effectuées en qualité de
 Membre conformément au par. 3, les ressources diverses et toute avance sur le
 Fonds de roulement seront créditées au Fonds général. Les dépenses d’administration et les dépenses relatives au programme général seront effectuées par le débit
@@ -569,9 +584,10 @@ l’Assemblée. Les prévisions du Conseil sont communiquées au moins trois moi
 avant la date de la réunion correspondante de l’Assemblée.
 10. L’Assemblée approuve le budget par année pour la période de deux ans et sa
 répartition pour chaque année ainsi que les comptes de gestion pour chaque année.
-11. Les comptes de l’Organisation pour l’exercice financier écoulé sont communiqués par le Secrétaire général aux Commissaires aux comptes ainsi qu’à l’organe
-compétent du Conseil.
-Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
+
+4
+
+Mise à jour selon la mod. de l’Assemblée générale du 29 sept. 2001, appliquée provisoirement depuis le 29 sept. 2001 (RO 2017 3803).
 
 13
 
@@ -579,6 +595,9 @@ Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
 
 Services
 
+11. Les comptes de l’Organisation pour l’exercice financier écoulé sont communiqués par le Secrétaire général aux Commissaires aux comptes ainsi qu’à l’organe
+compétent du Conseil.
+Les Commissaires aux comptes font rapport au Conseil et à l’Assemblée.
 12. Les Membres de l’Organisation effectuent le versement de leur contribution
 dans le premier mois de l’exercice financier pour lequel elle est due. Le montant de
 cette contribution, décidé par l’Assemblée, sera communiqué aux Membres six mois
@@ -618,7 +637,7 @@ Robert C. Lonati
 
 Organisation mondiale du tourisme. Statuts
 
-Champ d’application le 18 décembre 20152
+Champ d’application le 11 juillet 20175
 Etats parties
 
 Ratification
@@ -635,7 +654,6 @@ Angola
 Arabie Saoudite
 Argentine
 Arménie
-Australie
 Autriche
 Azerbaïdjan
 Bahamas
@@ -660,9 +678,10 @@ Cameroun
 Cap-Vert
 Chili
 Chine
-Hong Konga b
-Macaoa c
+Hong Kong a b
+Macao a c
 Chypre
+Colombie
 
 8 mai
 12 avril
@@ -674,7 +693,6 @@ Chypre
 17 juin
 13 juin
 24 septembre
-23 septembre
 22 décembre
 29 septembre
 24 mai
@@ -693,7 +711,6 @@ Chypre
 2002
 1972
 1997
-2004
 1975
 2001
 2005
@@ -712,7 +729,6 @@ Chypre
 17 juin
 2 janvier
 24 octobre
-23 septembre
 22 décembre
 29 septembre
 24 mai
@@ -731,7 +747,6 @@ Chypre
 2002
 1975
 1997
-2004
 1975
 2001
 2005
@@ -759,6 +774,7 @@ Chypre
 17 septembre
 8 avril
 4 septembre
+12 juin
 
 1997
 1974
@@ -779,6 +795,7 @@ Chypre
 1999
 1980
 1974
+1971
 
 24 octobre
 2 janvier
@@ -799,6 +816,7 @@ Chypre
 1er octobre
 17 septembre
 12 janvier
+2 janvier
 
 1997
 1975
@@ -819,13 +837,14 @@ Chypre
 1999
 1981
 1975
+1975
 
-2
+5
 
 Entrée en vigueur
 
 RO 1976 95, 1978 1431, 1982 1904, 1985 952, 1988 590, 1989 2378, 1992 986,
-2005 2097, 2008 2385, 2016 469.
+2005 2097, 2008 2385, 2016 469, 2017 3803.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -841,13 +860,12 @@ Ratification
 Déclaration de
 succession (S)
 
-Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Djibouti
@@ -857,7 +875,7 @@ Equateur
 Erythrée
 Espagne
 Etats-Unis
-Porto Ricoa
+Porto Rico a
 Ethiopie
 Fidji
 France
@@ -885,8 +903,8 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Koweït
 
-12 juin
 29 juillet
 20 janvier
 28 août
@@ -902,7 +920,6 @@ Kirghizistan
 14 mars
 4 juillet
 
-1971
 1977
 1972
 1987
@@ -918,7 +935,6 @@ Kirghizistan
 1995
 1974
 
-2 janvier
 20 septembre
 2 janvier
 1er octobre
@@ -934,7 +950,6 @@ Kirghizistan
 21 octobre
 2 janvier
 
-1975
 1979
 1975
 1987
@@ -978,6 +993,7 @@ Kirghizistan
 2 septembre
 24 septembre
 2 septembre
+3 mars
 
 2002
 1975
@@ -1007,6 +1023,7 @@ Kirghizistan
 1993
 1971
 1993
+2003
 
 20 mai
 22 mai
@@ -1036,6 +1053,7 @@ Kirghizistan
 8 octobre
 2 janvier
 8 octobre
+3 mars
 
 2002
 1975
@@ -1065,6 +1083,7 @@ Kirghizistan
 1993
 1975
 1993
+2003
 
 16
 
@@ -1082,7 +1101,6 @@ succession (S)
 
 Entrée en vigueur
 
-Koweït
 Laos
 Lesotho
 Liban
@@ -1097,7 +1115,6 @@ Maldives
 Mali
 Malte
 Maroc
-Maurice
 Mauritanie
 Mexique
 Moldova
@@ -1119,15 +1136,16 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Arubaa
-Curaçaoa
+Aruba a
+Curaçao a
 Partie caraïbe (Bonaire,
-Sint Eustatius et Saba)a
-Sint Maartena
+Sint Eustatius et Saba) a
+Sint Maarten a
 Pérou
 Philippines
+Pologne
+Portugal
 
-3 mars
 27 septembre
 11 juillet
 18 juin
@@ -1142,7 +1160,6 @@ Philippines
 17 juin
 2 août
 7 juillet
-26 juillet
 9 juillet
 20 novembre
 2 septembre
@@ -1167,7 +1184,6 @@ Philippines
 14 août
 19 février
 
-2003
 1973
 1980
 1974
@@ -1182,7 +1198,6 @@ Philippines
 1974
 1978
 1971
-1973
 1976
 1970
 1993
@@ -1207,7 +1222,6 @@ Philippines
 1987
 1979
 
-3 mars
 2 janvier
 17 septembre
 2 janvier
@@ -1221,7 +1235,6 @@ Philippines
 17 septembre
 2 janvier
 2 août
-2 janvier
 2 janvier
 9 juillet
 2 janvier
@@ -1247,7 +1260,6 @@ Philippines
 1er octobre
 5 septembre
 
-2003
 1975
 1981
 1975
@@ -1261,7 +1273,6 @@ Philippines
 1981
 1975
 1978
-1975
 1975
 1976
 1975
@@ -1291,21 +1302,29 @@ Philippines
 19 février
 30 mai
 23 octobre
+10 février
+11 novembre
 
 1979
 1979
 1974
 1991
+1976
+1976
 
 5 septembre
 5 septembre
 2 janvier
 23 octobre
+10 février
+11 novembre
 
 1979
 1979
 1975
 1991
+1976
+1976
 17
 
 0.935.21
@@ -1318,9 +1337,7 @@ Ratification
 Déclaration de
 succession (S)
 
-Pologne
-Portugal
-Madèrea
+Madère a
 Qatar
 République centrafricaine
 République dominicaine
@@ -1329,7 +1346,7 @@ Roumanie
 Russie
 Rwanda
 Saint-Marin
-Saint-Sièged
+Saint-Siège d
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -1359,11 +1376,7 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
-Zambie
-Zimbabwe
 
-10 février
-11 novembre
 21 novembre
 1er janvier
 29 septembre
@@ -1386,8 +1399,6 @@ Zimbabwe
 5 décembre
 12 janvier
 
-1976
-1976
 1994
 2002
 1995
@@ -1427,8 +1438,6 @@ Zimbabwe
 20 juin
 26 mars
 9 mars
-31 août
-30 juin
 
 1971
 2007
@@ -1447,19 +1456,11 @@ Zimbabwe
 1974
 1981
 1971
-1973
-1981
-
-a
 
 18
 
-Membre associé en application de l’art. 6, par. 2.
-
 Entrée en vigueur
 
-10 février
-11 novembre
 21 octobre
 1er janvier
 21 octobre
@@ -1499,11 +1500,7 @@ Entrée en vigueur
 2 janvier
 17 septembre
 2 janvier
-2 janvier
-17 septembre
 
-1976
-1976
 1995
 2002
 1995
@@ -1543,25 +1540,38 @@ Entrée en vigueur
 1975
 1981
 1975
-1975
-1981
+
+0.935.21
 
 Organisation mondiale du tourisme. Statuts
 
 Etats parties
 
-b
-c
-d
-
 Ratification
 Déclaration de
 succession (S)
 
-0.935.21
+Zambie
+Zimbabwe
+
+31 août
+30 juin
+
+a
+b
+c
+d
 
 Entrée en vigueur
 
+1973
+1981
+
+2 janvier
+1975
+17 septembre 1981
+
+Membre associé en application de l’art. 6, par. 2.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
 (RAS) de la République populaire de Chine.
 A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS)
