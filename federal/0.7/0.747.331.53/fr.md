@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes, du 19 novembre 1976"
 lang: "fr"
-version: "2013-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20130725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20130725-fr-pdf-a.pdf"
+version: "2017-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20170711/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20170711-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,22 +14,24 @@ format: "pdf"
 Texte original
 
 Convention de 1976
-sur la limitation de la responsabilité
-en matière de créances maritimes
+sur la limitation de la responsabilité en matière
+de créances maritimes
 Conclue à Londres le 19 novembre 1976
 Approuvée par l’Assemblée fédérale le 20 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 1er avril 1988
 
-(Etat le 25 juillet 2013)
+(Etat le 11 juillet 2017)
 
 Les Etats Parties à la présente Convention,
 ayant reconnu l’utilité de fixer d’un commun accord certaines règles uniformes relatives à la limitation de la responsabilité en matière de créances maritimes;
-ont décidé de conclure une convention à cet effet, et, en conséquence, sont convenus
-de ce qui suit:
+ont décidé de conclure une convention à cet effet, et, en conséquence,
+sont convenus de ce qui suit:
 
-Chapitre 1
+Chapitre I
+
 Le droit à limitation
+
 Art. 1
 
 Personnes en droit de limiter leur responsabilité
@@ -43,6 +45,8 @@ directe avec les opérations d’assistance ou de sauvetage. Ces opérations com
 4. Si l’une quelconque des créances prévues à l’art. 2 est formée contre toute personne dont les faits, négligences et fautes entraînent la responsabilité du propriétaire
 ou de l’assistant, cette personne est en droit de se prévaloir de la limitation de la responsabilité prévue dans la présente Convention.
 5. Dans la présente Convention l’expression «responsabilité du propriétaire de navire» comprend la responsabilité résultant d’une action formée contre le navire luimême.
+6. L’assureur qui couvre la responsabilité à l’égard des créances soumises à limitation conformément aux règles de la présente Convention est en droit de se prévaloir
+de celle-ci dans la même mesure que l’assuré lui-même.
 
 RO 1988 1615; FF 1986 II 741
 1
@@ -54,8 +58,6 @@ RO 1988 1614
 
 Navigation
 
-6. L’assureur qui couvre la responsabilité à l’égard des créances soumises à limitation conformément aux règles de la présente Convention est en droit de se prévaloir
-de celle-ci dans la même mesure que l’assuré lui-même.
 7. Le fait d’invoquer la limitation de la responsabilité n’emporte pas la reconnaissance de cette responsabilité.
 Art. 2
 
@@ -78,8 +80,9 @@ de la cargaison, des passagers ou de leurs bagages;
 
 c)
 
-créances pour d’autres préjudices résultant de l’atteinte à tous droits de source extracontractuelle, et survenus en relation directe avec l’exploitation du
-navire ou avec des opérations d’assistance ou de sauvetage;
+créances pour d’autres préjudices résultant de l’atteinte à tous droits de
+source extracontractuelle, et survenus en relation directe avec l’exploitation
+du navire ou avec des opérations d’assistance ou de sauvetage;
 
 d)
 
@@ -117,12 +120,13 @@ b)
 
 aux créances pour dommages dus à la pollution par les hydrocarbures au
 sens de la Convention internationale sur la responsabilité civile pour les
+dommages dus à la pollution par les hydrocarbures en date du 29 novembre
 
-Limitation de la responsabilité en matière de créances maritimes
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
 
 0.747.331.53
 
-dommages dus à la pollution par les hydrocarbures en date du 29 novembre
 19692, ou de tout amendement ou de tout protocole à celle-ci qui est en vigueur;
 c)
 
@@ -160,8 +164,7 @@ Convention a contre son créancier une créance née du même événement, leurs
 créances respectives se compensent et les dispositions de la présente Convention ne
 s’appliquent qu’au solde éventuel.
 
-Chapitre II
-Limites de la responsabilité
+Chapitre II Limites de la responsabilité
 Art. 6
 
 Limites générales
@@ -174,25 +177,24 @@ a)
 s’agissant des créances pour mort ou lésions corporelles,
 i) à 333 000 unités de compte pour un navire dont la jauge ne dépasse pas
 500 tonneaux;
+ii) pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
+suivant qui vient s’ajouter au montant indiqué à l’al. i):
 
 RS 0.814.291
 
 3
 
 0.747.331.53
-ii)
-
-b)
 
 Navigation
 
-pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
-suivant qui vient s’ajouter au montant indiqué à l’al. i):
 pour chaque tonneau de 501 à 3000 tonneaux, 500 unités de compte;
 pour chaque tonneau de 3001 à 30 000 tonneaux, 333 unités de compte;
-pour chaque tonneau de 30 001 à 70 000 tonneaux, 250 unités de compte;
+pour chaque tonneau de 30 001 à 70 000 tonneaux, 250 unités de
+compte;
 et pour chaque tonneau au-dessus de 70 000 tonneaux, 167 unités de
 compte,
+b)
 
 s’agissant de toutes les autres créances,
 i) à 167 000 unités de compte pour un navire dont la jauge ne dépasse pas
@@ -200,7 +202,8 @@ i) à 167 000 unités de compte pour un navire dont la jauge ne dépasse pas
 ii) pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
 suivant qui vient s’ajouter au montant indiqué à l’al. i):
 pour chaque tonneau de 501 à 30 000 tonneaux, 167 unités de compte;
-pour chaque tonneau de 30 001 à 70 000 tonneaux, 125 unités de compte,
+pour chaque tonneau de 30 001 à 70 000 tonneaux, 125 unités de
+compte,
 et pour chaque tonneau au-dessus de 70 000 tonneaux, 83 unités de
 compte.
 
@@ -224,13 +227,15 @@ Limite applicable aux créances des passagers
 1. Dans le cas de créances résultant de la mort ou de lésions corporelles des passagers d’un navire et nées d’un même événement, la limite de la responsabilité du propriétaire du navire est fixée à un montant de 46 666 unités de compte multipliées par
 le nombre de passagers que le navire est autorisé à transporter conformément à son
 certificat, mais ne peut dépasser 25 millions d’unités de compte.
+
 3
 
 4
 
 RS 0.747.305.412
 
-Limitation de la responsabilité en matière de créances maritimes
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
 
 0.747.331.53
 
@@ -280,18 +285,21 @@ b)
 
 en ce qui concerne l’al. b) du par. 1 de l’art. 6:
 i) à 2,5 millions d’unités monétaires pour un navire dont la jauge ne dépasse pas 500 tonneaux;
-ii) pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
-suivant qui vient s’ajouter au montant indiqué à l’al. i):
+
 5
 
 0.747.331.53
+ii)
+
+c)
 
 Navigation
 
+pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
+suivant qui vient s’ajouter au montant indiqué à l’al. i):
 pour chaque tonneau de 501 à 30 000 tonneaux, 2500 unités monétaires;
 pour chaque tonneau de 30 001 à 70 000 tonneaux, 1850 unités monétaires;
 et pour chaque tonneau au-dessus de 70 000 tonneaux, 1250 unités monétaires; et
-c)
 
 en ce qui concerne le par. 1 de l’art. 7 à un montant de 700 000 unités monétaires multiplié par le nombre de passagers que le navire est autorisé à transporter conformément à son certificat, mais ne dépassant pas 375 millions
 d’unités monétaires.
@@ -336,7 +344,8 @@ ou agissant uniquement à bord du navire auquel ou à l’égard duquel des serv
 faits, négligences ou fautes entraînent la responsabilité de celui-ci ou de
 ceux-ci.
 
-Limitation de la responsabilité en matière de créances maritimes
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
 
 0.747.331.53
 
@@ -360,8 +369,7 @@ limitation, les dispositions de l’art. 12 s’appliquent à l’avenant.
 3. Les règles de procédure concernant l’application du présent article sont régies par
 la législation nationale de l’Etat Partie dans lequel l’action est intentée.
 
-Chapitre III
-Le fonds de limitation
+Chapitre III Le fonds de limitation
 Art. 11
 
 Constitution du fonds
@@ -441,7 +449,8 @@ si ce dernier est effectivement disponible et librement transférable en ce qui 
 
 8
 
-Limitation de la responsabilité en matière de créances maritimes
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
 
 Art. 14
 
@@ -453,8 +462,7 @@ Sous réserve des dispositions du présent chapitre, les règles relatives à la
 en rapport avec elles, sont régies par la loi de l’Etat Partie dans lequel le fonds est
 constitué.
 
-Chapitre IV
-Champ d’application
+Chapitre IV Champ d’application
 Art. 15
 1. La présente Convention s’applique chaque fois qu’une personne mentionnée à
 l’article premier cherche à limiter sa responsabilité devant le tribunal d’un Etat Partie, tente de faire libérer un navire ou tout autre bien saisi ou de faire lever toute autre garantie fournie devant la juridiction dudit Etat. Néanmoins, tout Etat Partie a le
@@ -492,13 +500,13 @@ b)
 lorsque cet Etat est devenu Partie à une convention internationale qui fixe le
 régime de responsabilité applicable à ces navires.
 
+Dans le cas où s’applique l’al. a) ci-dessus, cet Etat en informe le dépositaire.
 9
 
 0.747.331.53
 
 Navigation
 
-Dans le cas où s’applique l’al. a) ci-dessus, cet Etat en informe le dépositaire.
 5. La présente Convention ne s’applique pas:
 a)
 
@@ -509,8 +517,7 @@ b)
 aux plates-formes flottantes destinées à l’exploration ou à l’exploitation des
 ressources naturelles des fonds marins et de leur sous-sol.
 
-Chapitre V
-Clauses finales
+Chapitre V Clauses finales
 Art. 16
 
 Signature, ratification et adhésion
@@ -549,7 +556,8 @@ d’adhésion.
 ratification, l’acceptation ou l’approbation après que les conditions régissant l’entrée
 en vigueur de la Convention ont été remplies mais avant la date de son entrée en vigueur, la ratification, l’acceptation, l’approbation ou l’adhésion ou la signature sans
 réserve quant à la ratification, l’acceptation ou l’approbation prend effet à la date de
-l’entrée en vigueur de la Convention ou le premier jour du mois qui suit le quatre-
+l’entrée en vigueur de la Convention ou le premier jour du mois qui suit le quatrevingt-dixième jour après la date de la signature ou du dépôt de l’instrument, si cette
+dernière date est postérieure.
 
 4
 
@@ -558,12 +566,11 @@ l’entrée en vigueur de la Convention ou le premier jour du mois qui suit le q
 Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime
 Internationale».
 
-Limitation de la responsabilité en matière de créances maritimes
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
 
 0.747.331.53
 
-vingt-dixième jour après la date de la signature ou du dépôt de l’instrument, si cette
-dernière date est postérieure.
 3. Pour tout Etat qui ultérieurement devient Partie à la présente Convention, la
 Convention entre en vigueur le premier jour du mois qui suit l’expiration d’une période de quatre-vingt-dix jours à compter de la date à laquelle cet Etat a déposé son
 instrument.
@@ -596,6 +603,12 @@ tout moment après un an à compter de la date à laquelle la Convention entre e
 2. La dénonciation s’effectue par le dépôt d’un instrument auprès du Secrétaire général.
 3. La dénonciation prend effet le premier jour du mois qui suit l’expiration d’une
 année à compter de la date du dépôt de l’instrument ou à l’expiration de toute période plus longue qui pourrait être spécifiée dans cet instrument.
+Art. 20
+
+Révision et amendement
+
+1. L’Organisation peut convoquer une conférence ayant pour objet de réviser ou
+d’amender la présente Convention.
 
 5
 
@@ -604,14 +617,9 @@ RS 0.747.331.52
 11
 
 0.747.331.53
-Art. 20
 
 Navigation
 
-Révision et amendement
-
-1. L’Organisation peut convoquer une conférence ayant pour objet de réviser ou
-d’amender la présente Convention.
 2. L’Organisation convoque une conférence des Etats Parties à la présente Convention ayant pour objet de la réviser ou de l’amender à la demande du tiers au moins
 des Parties.
 3. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après la date d’entrée en vigueur d’un amendement à la présente Convention
@@ -619,8 +627,8 @@ est réputé s’appliquer au texte modifié de la Convention, à moins qu’une
 contraire ne soit stipulée dans l’instrument.
 Art. 21
 
-Révision des montants de limitation et de l’unité de compte
-ou de l’unité monétaire
+Révision des montants de limitation et de l’unité de compte ou de
+l’unité monétaire
 
 1. Nonobstant les dispositions de l’art. 20, une conférence ayant pour seul objet de
 réviser les montants fixés aux art. 6 et 7 et au par. 2 de l’art. 8, ou de remplacer l’une
@@ -659,19 +667,24 @@ i) de toute signature nouvelle, de tout dépôt d’instrument et de toute rése
 dépôt sont intervenus;
 ii) de la date d’entrée en vigueur de la présente Convention ou de tout
 amendement à ladite convention;
-
-Limitation de la responsabilité en matière de créances maritimes
-
-0.747.331.53
-
 iii) de toute dénonciation de la présente Convention et de la date à laquelle
 celle-ci prend effet;
 iv) de tout amendement adopté conformément aux art. 20 ou 21;
-v) de toute communication requise par l’un quelconque des articles de la
+
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
+
+v)
+
+0.747.331.53
+
+de toute communication requise par l’un quelconque des articles de la
 présente Convention.
-3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général en adresse une copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies
-en vue de son enregistrement et de sa publication conformément à l’Article 102 de la
-Charte des Nations Unies6.
+
+3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général en
+adresse une copie certifiée conforme au Secrétariat de l’Organisation des Nations
+Unies en vue de son enregistrement et de sa publication conformément à l’Article
+102 de la Charte des Nations Unies6.
 Art. 23
 
 Langues
@@ -692,7 +705,7 @@ RS 0.120
 
 Navigation
 
-Champ d’application le 25 juillet 20137
+Champ d’application le 11 juillet 20177
 Etats parties
 
 Ratification
@@ -701,11 +714,9 @@ Adhésion (A)
 Albanie
 Algérie
 Antigua-et-Barbuda
-Australie
 Azerbaïdjan
 Bahamas
 Barbade
-Belgique*
 Bénin
 Bulgarie
 Chine*
@@ -716,7 +727,6 @@ Croatie
 Dominique
 Egypte
 Emirats arabes unis
-Espagne
 Estonie*
 France*
 Géorgie
@@ -727,6 +737,7 @@ Hongrie
 Iles Cook
 Iles Marshall
 Inde
+Iran*
 Irlande*
 Jamaïque
 Kiribati
@@ -737,108 +748,102 @@ Luxembourg
 Maurice
 Mexique
 Mongolie
+Nigéria
+Nioué
 
 7 juin
 4 août
 12 octobre
-20 février
 16 juillet
 7 juin
 6 mai
-15 juin
 1er novembre
 4 juillet
+
+7
+
+14
+
+Entrée en vigueur
 
 2004 A
 2004 A
 2009 A
-1991 A
 2004 A
 1983 A
 1994 A
-1989 A
 1985 A
 2005 A
 
 1er octobre
 1er décembre
 1er février
-1er juin
 1er novembre
 1er décembre
 1er septembre
-1er octobre
 1er décembre
 1er novembre
 
 2004
 2004
 2010
-1991
 2004
 1986
 1994
-1989
 1986
 2005
 
 5 juin
-23 décembre
-7 septembre
-2 mars
-31 août
-30 mars
-19 novembre
-13 novembre
-23 octobre
-1er juillet
-20 février
-3 juillet
-24 avril
-10 décembre
-4 juillet
-12 mars
-29 novembre
-20 août
-24 février
-17 août
-5 février
-13 juillet
-17 février
-3 mars
-21 novembre
-17 décembre
-13 mai
-28 septembre
-
 1997
-2005 A
-2004 A
+23 décembre 2005 A
+7 septembre 2004 A
+2 mars
 1993 A
+31 août
 2001 A
+30 mars
 1988 A
-1997 A
-1981
+19 novembre 1997 A
+23 octobre
 2002 A
+1er juillet
 1981
+20 février
 1996 A
+3 juillet
 1991 A
+24 avril
 1996 A
-1997 A
+10 décembre 1997 A
+4 juillet
 2008 A
+12 mars
 2007 A
-1994 A
+29 novembre 1994 A
+20 août
 2002 A
+1er septembre 2015 A
+24 février
 1998 A
+17 août
 2005 A
+5 février
 2007 A
+13 juillet
 1999 A
+17 février
 1981 A
+3 mars
 2004 A
-2005
-2002 A
+21 novembre 2005
+17 décembre 2002 A
+13 mai
 1994 A
-2011 A
+28 septembre 2011 A
+24 février
+2004 A
+27 juin
+2012 A
 
 1er juillet
 1er avril
@@ -847,7 +852,6 @@ Mongolie
 4 décembre
 1er juillet
 1er mars
-1er décembre
 1er février
 1er décembre
 1er juin
@@ -858,6 +862,7 @@ Mongolie
 1er juillet
 1er mars
 1er décembre
+1er décembre
 1er juin
 1er décembre
 1er juin
@@ -868,6 +873,8 @@ Mongolie
 1er avril
 1er septembre
 1er janvier
+1er juin
+1er octobre
 
 1997
 2006
@@ -876,7 +883,6 @@ Mongolie
 2001
 1988
 1998
-1986
 2003
 1986
 1996
@@ -887,6 +893,7 @@ Mongolie
 2007
 1995
 2002
+2015
 1998
 2005
 2007
@@ -897,28 +904,21 @@ Mongolie
 2003
 1994
 2012
+2004
+2012
 
-7
-
-14
-
-Entrée en vigueur
-
-RO 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199, 2013 2491.
+RO 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199, 2013 2491, 2017 3795.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-Limitation de la responsabilité en matière de créances maritimes
+Limitation de la responsabilité en matière de créances maritimes.
+Conv. de 1976
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Nigéria
-Nioué
-Norvège*
-Nouvelle-Zélande b
 Pologne*
 Roumanie
 Sainte-Lucie
@@ -932,12 +932,8 @@ Trinité-et-Tobago
 Turquie
 Tuvalu
 Vanuatu
-Yémen c
+Yémen b
 
-24 février
-27 juin
-30 mars
-14 février
 28 avril
 12 mars
 20 mai
@@ -953,21 +949,10 @@ Yémen c
 14 septembre
 6 mars
 
-*
-
-a
-
-b
-c
-
 0.747.331.53
 
 Entrée en vigueur
 
-2004 A
-2012 A
-1984
-1994 A
 1986 A
 2007 A
 2004 A
@@ -983,10 +968,6 @@ Entrée en vigueur
 1992 A
 1979 A
 
-1er juin
-1er octobre
-1er décembre
-1er juin
 1er décembre
 1er juillet
 1er septembre
@@ -1002,10 +983,6 @@ Entrée en vigueur
 1er janvier
 1er décembre
 
-2004
-2012
-1986
-1994
 1986
 2007
 2004
@@ -1021,19 +998,18 @@ Entrée en vigueur
 1993
 1986
 
-Réserves et déclarations.
-Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais pourront être consultés à l’adresse du site Internet de
-l’Organisation maritime internationale (OMI): http://www.imo.org ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Du 1er decembre 1986 au 30 juin 1997, la Convention était applicable à Hong Kong sur
-la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
-1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention
-est également applicable à la RAS Hong Kong à partir du 1er juillet 1997
-Pas applicable à Tokelau.
-22.05.1990: Unification de la République Arabe du Yémen et la République
-démocratique populaire du Yémen en la République du Yémen.
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
+au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de
+l’Organisation maritime internationale (OMI): www.imo.org ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a Du 1er decembre 1986 au 30 juin 1997, la Convention était applicable à Hong Kong sur la
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
+1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+b 22.05.1990: Unification de la République Arabe du Yémen et la République démocratique
+populaire du Yémen en la République du Yémen.
 
 15
 
