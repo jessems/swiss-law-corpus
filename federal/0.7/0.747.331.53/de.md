@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, vom 19. November 1976"
 lang: "de"
-version: "2013-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20130725/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20130725-de-pdf-a.pdf"
+version: "2017-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20170711/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20170711-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 1. April 1988
 
-(Stand am 25. Juli 2013)
+(Stand am 11. Juli 2017)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erkenntnis der Zweckmässigkeit einer vertraglichen Festlegung einheitlicher
@@ -109,7 +109,7 @@ soweit sie ein mit dem Haftpflichtigen vertraglich vereinbartes Entgelt betreffe
 
 2
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 Art. 3
 
@@ -222,7 +222,7 @@ von 19694 enthaltenen Bestimmungen über die Vermessung des Raumgehalts.
 
 SR 0.747.305.412
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 Art. 7
 
@@ -330,7 +330,7 @@ c)
 gegen Berger oder Retter, die nicht von einem Schiff aus arbeiten oder die
 ausschliesslich auf dem Schiff arbeiten, für das Bergungs- oder Hilfeleistungsdienste geleistet werden, sowie gegen jeden, für dessen Handeln, Unterlassen oder Verschulden Berger oder Retter haften.
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 0.747.331.53
 
@@ -435,7 +435,7 @@ wenn der Fonds für den Anspruch tatsächlich zur Verfügung steht und frei tran
 
 8
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 Art. 14
 
@@ -469,8 +469,8 @@ b)
 
 die weniger als 300 Tonnen haben.
 
-Ein Vertragsstaat, der von der in diesem Absatz vorgesehenen Möglichkeit
-Gebrauch macht, hat dem Depositar die in seinen innerstaatlichen Rechtsvorschriften bestimmten Haftungshöchstbeträge mitzuteilen oder ihn zu unterrichten, dass es
+Ein Vertragsstaat, der von der in diesem Absatz vorgesehenen Möglichkeit Gebrauch macht, hat dem Depositar die in seinen innerstaatlichen Rechtsvorschriften
+bestimmten Haftungshöchstbeträge mitzuteilen oder ihn zu unterrichten, dass es
 solche Höchstbeträge nicht gibt.
 3. Ein Vertragsstaat kann durch besondere Vorschriften des innerstaatlichen Rechts
 die Haftungsbeschränkung für Ansprüche regeln, die in Fällen entstehen, in denen
@@ -550,7 +550,7 @@ Inkrafttretens des Übereinkommens oder am ersten Tag des Monats wirksam, der
 
 Die Organisation führt ab 22. Mai 1982 den Namen «Internationale SeeschifffahrtsOrganisation».
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 0.747.331.53
 
@@ -642,8 +642,7 @@ anderen Staaten, die diesem Übereinkommen beitreten, beglaubigte Abschriften de
 
 b)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
-oder ihm beigetreten sind,
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
 i) von jeder weiteren Unterzeichnung und von jeder Hinterlegung einer
 Urkunde und von jedem dabei gemachten Vorbehalt unter Angabe des
 Zeitpunkts,
@@ -652,7 +651,7 @@ ii) vom Zeitpunkt des Inkrafttretens dieses Übereinkommens oder einer
 iii) von jeder Kündigung dieses Übereinkommens unter Angabe des Zeitpunkts, zu dem sie wirksam wird,
 iv) von jeder nach Artikel 20 oder 21 angenommenen Änderung,
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 v)
 
@@ -684,7 +683,7 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 25. Juli 20138
+Geltungsbereich am 11. Juli 20178
 Vertragsstaaten
 
 Ratifikation
@@ -698,10 +697,8 @@ Algerien
 Antigua und Barbuda
 Äquatorialguinea
 Aserbaidschan
-Australien
 Bahamas
 Barbados
-Belgien*
 Benin
 Bulgarien
 China*
@@ -714,6 +711,7 @@ Georgien
 Griechenland
 Guyana
 Indien
+Iran*
 Irland*
 Jamaika
 Jemenb
@@ -728,9 +726,10 @@ Marshallinseln
 Mauritius
 Mexiko
 Mongolei
-Neuseelandc
 Nigeria
 Niue
+Polen*
+Rumänien
 
 30. März
 1988 B
@@ -744,14 +743,10 @@ Niue
 1996 B
 16. Juli
 2004 B
-20. Februar
-1991 B
 7. Juni
 1983 B
 6. Mai
 1994 B
-15. Juni
-1989 B
 1. November 1985 B
 4. Juli
 2005 B
@@ -766,12 +761,8 @@ Niue
 1. August
 1996
 1. November 2004
-1. Juni
-1991
 1. Dezember 1986
 1. September 1994
-1. Oktober
-1989
 1. Dezember 1986
 1. November 2005
 
@@ -792,6 +783,7 @@ Niue
 10. Dezember 1997 B
 20. August
 2002 B
+1. September 2015 B
 24. Februar
 1998 B
 17. August
@@ -815,12 +807,14 @@ Niue
 13. Mai
 1994 B
 28. September 2011 B
-14. Februar
-1994 B
 24. Februar
 2004 B
 27. Juni
 2012 B
+28. April
+1986 B
+12. März
+2007 B
 
 1. Juli
 1997
@@ -836,6 +830,7 @@ Niue
 1. April
 1998
 1. Dezember 2002
+1. Dezember 2015
 1. Juni
 1998
 1. Dezember 2005
@@ -860,21 +855,22 @@ Niue
 1. Januar
 2012
 1. Juni
-1994
-1. Juni
 2004
 1. Oktober
 2012
+1. Dezember 1986
+1. Juli
+2007
 
 8
 
 14
 
-AS 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199 und 2013 2491.
+AS 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199, 2013 2491 und 2017 3795.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
 des EDA (www.eda.admin.ch/vertraege).
 
-Beschränkung der Haftung für Seeforderungen
+Beschränkung der Haftung für Seeforderungen. Übereink. von 1976
 
 0.747.331.53
 
@@ -885,14 +881,10 @@ Beitritt (B)
 
 Inkrafttreten
 
-Norwegen*
-Polen*
-Rumänien
 Samoa
 Schweiz*
 Sierra Leone
 Singapur*
-Spanien
 St. Lucia
 Syrien
 Tonga
@@ -904,12 +896,6 @@ Vanuatu
 Vereinigte Arabische Emirate
 Zypern
 
-30. März
-1984
-28. April
-1986 B
-12. März
-2007 B
 18. Mai
 2004 B
 15. Dezember 1987 B
@@ -917,7 +903,6 @@ Zypern
 2001 B
 24. Januar
 2005 B
-13. November 1981
 20. Mai
 2004 B
 2. September 2005 B
@@ -934,17 +919,12 @@ Zypern
 19. November 1997 B
 23. Dezember 2005 B
 
-1. Dezember 1986
-1. Dezember 1986
-1. Juli
-2007
 1. September 2004
 1. April
 1988
 1. November 2001
 1. Mai
 2005
-1. Dezember 1986
 1. September 2004
 1. Juni
 2006
@@ -964,24 +944,16 @@ Zypern
 1. April
 2006
 
-*
-
-a
-
-b
-c
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
-Seeschifffahrtsorganisation (IMO): www.imo.org eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 1. Dez. 1986 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
-1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit
-dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen.
-Gilt nicht für Tokelau.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der
+Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Vom 1. Dez. 1986 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
+bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997
+auch in der SAR Hongkong anwendbar.
+b 22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen
+Volksrepublik Jemen zur Republik Jemen.
 
 Erklärung der Schweiz
 Der schweizerische Bundesrat erklärt, mit Bezug auf Artikel 8 Absätze 1 und 4 des

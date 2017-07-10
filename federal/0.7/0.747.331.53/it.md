@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976"
 lang: "it"
-version: "2013-07-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20130725/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20130725-it-pdf-a.pdf"
+version: "2017-07-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20170711/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20170711-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 1o aprile 1988
 
-(Stato 25 luglio 2013)
+(Stato 11 luglio 2017)
 
 Gli Stati Parti della presente Convenzione,
 Avendo riconosciuto l’opportunità di definire, tramite accordo, alcune norme uniformi relative alla limitazione della responsabilità in materia di rivendicazioni marittime,
@@ -103,8 +103,7 @@ rivendicazioni relative alla rimozione, distruzione o volte a rendere inoffensiv
 
 f)
 
-rivendicazioni presentate da una persona diversa da quella responsabile,
-relativamente a provvedimenti presi al fine di prevenire o ridurre al minimo i
+rivendicazioni presentate da una persona diversa da quella responsabile, relativamente a provvedimenti presi al fine di prevenire o ridurre al minimo i
 danni per i quali la persona responsabile può limitare la propria responsabilità,
 conformemente alla presente Convenzione, e gli ulteriori danni causati da tali
 provvedimenti.
@@ -127,7 +126,7 @@ rivendicazioni relative alle operazioni di salvataggio o ai contributi per avari
 comune;
 
 Limitazione della responsabilità
-in materia di rivendicazioni marittime
+in materia di rivendicazioni marittime. Conv. del 1976
 
 0.747.331.53
 
@@ -201,10 +200,9 @@ Navigazione
 per quanto riguarda le rivendicazioni relative a morte o lesioni personali:
 i) 333 000 unità di conto per una nave di tonnellaggio non superiore alle
 500 tonnellate;
-ii) per una nave di tonnellaggio superiore, l’ammontare seguente, in
-aggiunta a quello citato al punto i):
-per ogni tonnellata dalle 501 alle 3000 tonnellate, 500 unità di conto;
-per ogni tonnellata dalle 3001 alle 30 000 tonnellate, 333 unità di conto;
+ii) per una nave di tonnellaggio superiore, l’ammontare seguente, in aggiunta a quello citato al punto i):
+per ogni tonnellata dalle 501 alle 3000 tonnellate, 500 unità di conto; per
+ogni tonnellata dalle 3001 alle 30 000 tonnellate, 333 unità di conto;
 per ogni tonnellata dalle 30 001 alle 70 000 tonnellate, 250 unità di conto;
 e
 per ogni tonnellata superiore alle 70 000 tonnellate, 167 unità di conto;
@@ -217,8 +215,8 @@ i) 167 000 unità di conto per una nave di tonnellaggio non superiore alle
 ii) per una nave con un tonnellaggio superiore, l’ammontare seguente, in
 aggiunta a quello citato al punto i):
 per ogni tonnellata dalle 501 alle 30 000 tonnellate, 167 unità di conto;
-per ogni tonnellata dalle 30 001 alle 70 000, 125 unità di conto; e
-per ogni tonnellata superiore alle 70 000 tonnellate, 83 unità di conto.
+per ogni tonnellata dalle 30 001 alle 70 000, 125 unità di conto; e per
+ogni tonnellata superiore alle 70 000 tonnellate, 83 unità di conto.
 
 2. Qualora l’ammontare calcolato in conformità con il paragrafo 1 lettera a) sia insufficiente a saldare interamente le rivendicazioni ivi previste, l’ammontare calcolato in
 conformità con il paragrafo 1 lettera b) sarà disponibile per il pagamento della rimanenza non saldata delle rivendicazioni di cui al paragrafo 1 lettera a), e tale rimanenza
@@ -247,7 +245,7 @@ morte o a lesioni personali arrecate ai passeggeri di una nave, il limite della 
 RS 0.747.305.412
 
 Limitazione della responsabilità
-in materia di rivendicazioni marittime
+in materia di rivendicazioni marittime. Conv. del 1976
 
 0.747.331.53
 
@@ -280,8 +278,7 @@ Parte che sia membro del Fondo Monetario Internazionale verrà calcolato con il
 metodo di valutazione applicato dal Fondo Monetario Internazionale, in vigore alla
 data in questione, per le sue operazioni e transazioni. Il valore di una valuta nazionale,
 in termini di Diritto Speciale di Prelievo di uno Stato Parte che non sia membro del
-Fondo
-Monetario Internazionale verrà calcolato nel modo fissato da tale Stato Parte.
+Fondo Monetario Internazionale verrà calcolato nel modo fissato da tale Stato Parte.
 2. Ciò nonostante, gli Stati che non sono membri del Fondo Monetario Internazionale
 e la cui legislazione non permetta l’applicazione delle disposizioni del paragrafo 1
 potranno, al momento della firma senza riserva per quanto attiene alla ratifica,
@@ -292,8 +289,7 @@ a)
 per quanto riguarda l’articolo 6 paragrafo 1 lettera a) ad un ammontare di:
 i) 5 milioni di unità monetarie per una nave di tonnellaggio non superiore
 alle 500 tonnellate;
-ii) per una nave di tonnellaggio superiore, l’ammontare che segue in
-aggiunta a quello citato al punto i):
+ii) per una nave di tonnellaggio superiore, l’ammontare che segue in aggiunta a quello citato al punto i):
 per ogni tonnellata dalle 501 alle 3000 tonnellate, 7500 unità monetarie;
 per ogni tonnellata dalle 3001 alle 30 000 tonnellate, 5000 unità monetarie;
 per ogni tonnellata dalle 30 001 alle 70 000 tonnellate, 3750 unità monetarie; e
@@ -314,9 +310,8 @@ alle 500 tonnellate;
 ii) per una nave con un tonnellaggio superiore, l’ammontare che segue in
 aggiunta a quello citato al punto i):
 per ogni tonnellata dalle 501 alle 30 000 tonnellate, 2500 unità monetarie;
-per ogni tonnellata dalle 30 001 alle 70 000, 1850 unità monetarie; e
-per ogni tonnellata superiore alle 70 000 tonnellate, 1250 unità monetarie;
-e
+per ogni tonnellata dalle 30 001 alle 70 000, 1850 unità monetarie; e per
+ogni tonnellata superiore alle 70 000 tonnellate, 1250 unità monetarie; e
 
 c)
 
@@ -361,17 +356,17 @@ tale nave e dell’addetto o addetti alle operazioni di salvataggio che agiscono
 da tale nave e ogni persona delle cui azioni, negligenza o inadempienza egli o
 essi siano responsabili; oppure
 
-Limitazione della responsabilità
-in materia di rivendicazioni marittime
-
 c)
-
-0.747.331.53
 
 nei confronti dell’addetto o addetti al salvataggio che non agiscano da una
 nave o che stiano agendo esclusivamente a bordo della nave alla quale o per la
 quale vengono prestati i servizi dei salvataggio ed ogni persona delle cui
 azioni, negligenza o inadempienza egli o essi siano responsabili.
+
+Limitazione della responsabilità
+in materia di rivendicazioni marittime. Conv. del 1976
+
+0.747.331.53
 
 2. I limiti della responsabilità determinati conformemente all’articolo 7 si applicheranno all’insieme delle rivendicazioni ivi contemplate e derivanti da uno stesso evento
 nei confronti della persona o delle persone di cui al paragrafo 2 dell’articolo 1 rispetto
@@ -411,15 +406,15 @@ solo per il pagamento delle rivendicazioni per le quali può essere invocata la 
 2. Si potrà costituire un fondo o con il deposito della somma, o fornendo una garanzia
 che sia accettabile, ai sensi della legislazione dello Stato Parte ove viene costituito il
 fondo, e sia considerata adeguata dal Tribunale o da altra autorità competente.
+3. Un fondo costituito da una delle persone di cui al paragrafo 1 lettera a), b) o c) o al
+paragrafo 2 dell’articolo 9 o dal suo assicuratore verrà ritenuto costituito, rispettivamente, da tutte le persone di cui al paragrafo 1 lettera a), b) o c) o al paragrafo 2.
+
 7
 
 0.747.331.53
+Art. 12
 
 Navigazione
-
-3. Un fondo costituito da una delle persone di cui al paragrafo 1 lettera a), b) o c) o al
-paragrafo 2 dell’articolo 9 o dal suo assicuratore verrà ritenuto costituito, rispettivamente, da tutte le persone di cui al paragrafo 1 lettera a), b) o c) o al paragrafo 2.
-Art. 12
 
 Ripartizione del fondo
 
@@ -454,9 +449,6 @@ Parte per una rivendicazione che possa essere presentata nei confronti del fondo
 ogni garanzia fornita, potranno essere oggetto di revoca per ordine del tribunale o di
 un’altra autorità competente di tale Stato. Tuttavia, tale revoca dovrà sempre essere
 disposta se il fondo di limitazione è stato costituito:
-
-8
-
 a)
 
 nel porto ove l’evento ha avuto luogo, o, se si è verificato fuori del porto, al
@@ -467,9 +459,6 @@ b)
 nel porto di sbarco, relativamente a rivendicazioni per morte o lesioni personali;
 o
 
-Limitazione della responsabilità
-in materia di rivendicazioni marittime
-
 c)
 
 nel porto di scarico relativamente ai danni al carico; o
@@ -478,13 +467,18 @@ d)
 
 nello Stato ove viene effettuato il sequestro.
 
-0.747.331.53
-
 3. Le norme dei paragrafi 1 e 2 si applicheranno solo se il ricorrente può presentare
 una rivendicazione nei confronti del fondo di limitazione dinanzi al tribunale che
 amministra tale fondo e se il fondo è realmente disponibile e liberamente trasferibile
 in relazione a tale rivendicazione.
+8
+
+Limitazione della responsabilità
+in materia di rivendicazioni marittime. Conv. del 1976
+
 Art. 14
+
+0.747.331.53
 
 Legislazione applicabile
 
@@ -523,12 +517,6 @@ nazionale o del fatto che non ve ne sono.
 3. Uno Stato Parte potrà regolare, attraverso disposizioni specifiche di legislazione
 nazionale, il sistema di limitazione della responsabilità da applicarsi alle rivendicazioni derivanti da eventi in casi in cui gli interessi di persone che sono cittadini di altri
 Stati Parte non sono in alcun modo coinvolti.
-9
-
-0.747.331.53
-
-Navigazione
-
 4. I tribunali di uno Stato Parte non applicheranno la presente Convenzione a navi
 costruite per, o adottate per e impiegate in trivellazioni sottomarine:
 a)
@@ -541,6 +529,11 @@ b)
 
 qualora tale Stato sia divenuto parte di una convenzione internazionale che
 regola il sistema della responsabilità applicabile a tali navi.
+9
+
+0.747.331.53
+
+Navigazione
 
 In un caso in cui si applichi il comma a), tale Stato Parte ne informerà conformemente
 il depositario.
@@ -589,6 +582,13 @@ Entrata in vigore
 scadere di un periodo di un a anno dopo la data in cui dodici Stati l’avranno firmata
 senza riserva relativamente alla ratifica, accettazione o approvazione, o avranno
 depositato il necessario strumento di ratifica, accettazione, approvazione o adesione.
+2. Per uno Stato che depositi uno strumento di ratifica, accettazione, approvazione o
+adesione, o firmi senza riserva relativamente alla ratifica, accettazione, approvazione
+o adesione, dopo che siano stati soddisfatti i requisiti per l’entrata in vigore della
+presente Convenzione, ma prima della data della sua entrata in vigore, la ratifica,
+accettazione, approvazione o adesione o la firma senza riserva di ratifica, accettazione, approvazione o adesione avrà effetto alla data dell’entrata in vigore della
+Convenzione, o il primo giorno del mese successivo al novantesimo giorno dopo la
+data della firma o del deposito dello strumento, qualunque sia la data posteriore.
 5
 
 10
@@ -597,17 +597,10 @@ Dopo il 22 mag. 1982, l’Organizzazione porta il nome di: «Organizzazione Mari
 Internazionale».
 
 Limitazione della responsabilità
-in materia di rivendicazioni marittime
+in materia di rivendicazioni marittime. Conv. del 1976
 
 0.747.331.53
 
-2. Per uno Stato che depositi uno strumento di ratifica, accettazione, approvazione o
-adesione, o firmi senza riserva relativamente alla ratifica, accettazione, approvazione
-o adesione, dopo che siano stati soddisfatti i requisiti per l’entrata in vigore della
-presente Convenzione, ma prima della data della sua entrata in vigore, la ratifica,
-accettazione, approvazione o adesione o la firma senza riserva di ratifica, accettazione, approvazione o adesione avrà effetto alla data dell’entrata in vigore della
-Convenzione, o il primo giorno del mese successivo al novantesimo giorno dopo la
-data della firma o del deposito dello strumento, qualunque sia la data posteriore.
 3. Per ogni Stato che diventi successivamente Parte della presente Convenzione, la
 Convenzione entrerà in vigore il primo giorno del mese successivo allo scadere dei
 novanta giorni dopo la data in cui tale Stato ha depositato il proprio strumento.
@@ -641,17 +634,6 @@ momento, dopo un anno dalla data in cui la Convenzione è entrata in vigore per 
 Parte.
 2. La denuncia verrà effettuata per mezzo del deposito di uno strumento presso il
 Segretario Generale.
-
-6
-
-RS 0.747.331.52
-
-11
-
-0.747.331.53
-
-Navigazione
-
 3. La denuncia avrà effetto il primo giorno del mese successivo allo scadere di un
 anno dopo la data del deposito dello strumento, o dopo quel periodo più lungo che
 possa essere specificato nello strumento.
@@ -663,6 +645,17 @@ Revisione ed emendamenti
 emendare la presente Convenzione.
 2. L’Organizzazione convocherà una Conferenza degli Stati Parti alla presente
 Convenzione per rivederla o emendarla, su richiesta di almeno un terzo delle Parti.
+
+6
+
+RS 0.747.331.52
+
+11
+
+0.747.331.53
+
+Navigazione
+
 3. Dopo la data di entrata in vigore di un emendamento alla presente Convenzione,
 ogni strumento di ratifica, accettazione, approvazione o adesione depositato verrà
 ritenuto applicarsi alla Convenzione come emendata, salvo che nello strumento venga
@@ -692,9 +685,6 @@ Depositario
 
 1. La presente Convenzione verrà depositata presso il Segretario Generale.
 2. Il Segretario Generale dovrà:
-
-12
-
 a)
 
 trasmettere copie certificate e conformi della presente Convenzione a tutti gli
@@ -708,21 +698,22 @@ informare tutti gli Stati che hanno firmato o aderito alla presente Convenzione
 circa:
 i) ogni nuova firma e ogni deposito di uno strumento ed ogni riserva
 formulata e le relative date;
-
-Limitazione della responsabilità
-in materia di rivendicazioni marittime
-
-0.747.331.53
-
-ii)
-
-la data di entrata in vigore della presente Convenzione o di ogni suo
+ii) la data di entrata in vigore della presente Convenzione o di ogni suo
 emendamento;
 iii) ogni denuncia della presente Convenzione e la data in cui ha effetto;
 iv) ogni emendamento adottato conformemente agli articoli 20 e 21;
 v) ogni comunicazione richiesta ai sensi di uno qualsiasi degli articoli della
 presente Convenzione.
+
 3. Al momento dell’entrata in vigore della presente Convenzione, una copia certificata e conforme della stessa verrà trasmessa dal Segretario Generale al Segretariato
+
+12
+
+Limitazione della responsabilità
+in materia di rivendicazioni marittime. Conv. del 1976
+
+0.747.331.53
+
 delle Nazioni Unite per la registrazione e la pubblicazione, conformemente all’articolo 102 dello Statuto delle Nazioni Unite7.
 Art. 23
 
@@ -745,7 +736,7 @@ RS 0.120
 
 Navigazione
 
-Campo di applicazione il 25 luglio 20138
+Campo d’applicazione l’11 luglio 20178
 Stati partecipanti
 
 Ratifica
@@ -756,11 +747,9 @@ Entrata in vigore
 Albania
 Algeria
 Antigua e Barbuda
-Australia
 Azerbaigian
 Bahamas
 Barbados
-Belgio*
 Benin
 Bulgaria
 Cina*
@@ -780,6 +769,7 @@ Grecia
 Guinea equatoriale
 Guyana
 India
+Iran*
 Irlanda*
 Isole Marshall
 Kiribati
@@ -792,6 +782,7 @@ Messico
 Mongolia
 Nigeria
 Niue
+Polonia*
 
 7 giugno
 2004 A
@@ -799,16 +790,12 @@ Niue
 2004 A
 12 ottobre
 2009 A
-20 febbraio
-1991 A
 16 luglio
 2004 A
 7 giugno
 1983 A
 6 maggio
 1994 A
-15 giugno
-1989 A
 1° novembre 1985 A
 4 luglio
 2005 A
@@ -817,13 +804,9 @@ Niue
 2004
 1° dicembre 2004
 1° febbraio 2010
-1° giugno
-1991
 1° novembre 2004
 1° dicembre 1986
 1° settembre 1994
-1° ottobre
-1989
 1° dicembre 1986
 1° novembre 2005
 
@@ -843,6 +826,7 @@ Niue
 24 aprile
 10 dicembre
 20 agosto
+1° settembre
 24 febbraio
 29 novembre
 5 febbraio
@@ -855,6 +839,7 @@ Niue
 28 settembre
 24 febbraio
 27 giugno
+28 aprile
 
 1° luglio
 1997
@@ -881,6 +866,7 @@ Niue
 1° aprile
 1998
 1° dicembre 2002
+1° dicembre 2015
 1° giugno
 1998
 1° marzo
@@ -901,6 +887,7 @@ Niue
 2004
 1° ottobre
 2012
+1° dicembre 1986
 
 8
 
@@ -922,6 +909,7 @@ Niue
 1996 A
 1997 A
 2002 A
+2015 A
 1998 A
 1994 A
 2007 A
@@ -934,31 +922,28 @@ Niue
 2011 A
 2004 A
 2012 A
+1986 A
 
-RU 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199 e 2013 2491.
+RU 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199, 2013 2491 e 2017 3749.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (www.dfae.admin.ch/trattati).
 
 0.747.331.53
 
 Limitazione della responsabilità
-in materia di rivendicazioni marittime
+in materia di rivendicazioni marittime. Conv. del 1976
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Norvegia*
-Nuova Zelandab
-Polonia*
 Romania
 Saint Lucia
 Samoa
 Sierra Leone
 Singapore*
 Siria
-Spagna
 Svizzera*
 Tonga
 Trinidad e Tobago
@@ -966,18 +951,14 @@ Turchia
 Tuvalu
 Ungheria
 Vanuatu
-Yemenc
+Yemen b
 
-30 marzo
-14 febbraio
-28 aprile
 12 marzo
 20 maggio
 18 maggio
 26 luglio
 24 gennaio
 2 settembre
-13 novembre
 15 dicembre
 18 settembre
 6 marzo
@@ -989,16 +970,12 @@ Yemenc
 
 Entrata in vigore
 
-1984
-1994 A
-1986 A
 2007 A
 2004 A
 2004 A
 2001 A
 2005 A
 2005 A
-1981
 1987 A
 2003 A
 2000 A
@@ -1008,10 +985,6 @@ Entrata in vigore
 1992 A
 1979 A
 
-1° dicembre 1986
-1° giugno
-1994
-1° dicembre 1986
 1° luglio
 2007
 1° settembre 2004
@@ -1021,7 +994,6 @@ Entrata in vigore
 2005
 1° giugno
 2006
-1° dicembre 1986
 1° aprile
 1988
 1° gennaio 2004
@@ -1035,25 +1007,15 @@ Entrata in vigore
 1° gennaio 1993
 1° dicembre 1986
 
-*
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quella della Svizzera, non sono pubblicate nella
-RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale
-per la navigazione marittima (IMO): http://www.imo.org/ od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale
+marittima (IMO): www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Dal 1 dic. 1986 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
 1° lug. 1997.
-b Non si applica a Tokelau.
-c 22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
-
-15
-
-0.747.331.53
-
-Navigazione
+b 22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
 
 Dichiarazioni della Svizzera
 Il Consiglio federale dichiara, in riferimento all’articolo 8 paragrafi 1 e 4 della
@@ -1065,4 +1027,10 @@ mercato dei cambi di Zurigo. Il controvalore in franchi svizzeri di un DSP è de
 Basandosi su questi valori, la BNS calcola un corso medio in termini DSP che
 pubblicherà nel proprio Bollettino mensile.
 
+15
+
+0.747.331.53
+
 16
+
+Navigazione
