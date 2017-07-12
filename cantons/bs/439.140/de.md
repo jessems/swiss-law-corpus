@@ -3,92 +3,87 @@ jurisdiction: "BS"
 number: "439.140"
 title: "Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und Abschlussprüfungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/18141/de"
+version: "2017-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/439.140/versions/4207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4241"
-format: "pdf"
+format: "lexwork"
 ---
 
-Prüfungsentschädigungsverordnung
-
 439.140
 
-Verordnung betreffend die Entschädigungen für die
-Mitwirkung an Aufnahme- und Abschlussprüfungen
+Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und Abschlussprüfungen
+
 (Prüfungsentschädigungsverordnung)
-Vom 19. Februar 2008 (Stand 1. Januar 2017)
+
+Vom 19. Februar 2008 (Stand 13. Juli 2017)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 1 Abs. 2 des Lohngesetzes vom 18. Januar 1995 1), auf
-Antrag des Erziehungsrates,
+
+gestützt auf § 1 Abs. 2 des Lohngesetzes vom 18. Januar 1995[^1], auf Antrag des Erziehungsrates,
+
 beschliesst:
 
-§ 1.
-Diese Verordnung regelt die Entschädigungen für die Mitwirkung an
-den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule
-zum Allgemeinen Hochschulzugang sowie den Höheren Fachschulen. 2)
-1
+###### § 1
 
-§ 2.
+<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Mitwirkung an den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule oder der Fachmaturitätsschule zum allgemeinen Hochschulzugang sowie den höheren Fachschulen. \*
 
-Aufnahmeprüfungen
+###### § 2 Aufnahmeprüfungen
 
-Für die Mitwirkung bei den Aufnahmeprüfungen erhalten die Examinatorinnen und Examinatoren folgende Entschädigungen ausgerichtet:
+<sup>1</sup> Für die Mitwirkung bei den Aufnahmeprüfungen erhalten die Examinatorinnen und Examinatoren folgende Entschädigungen ausgerichtet:
+
 CHF 60 pro Arbeitsstunde für die Stellung der schriftlichen Aufgaben
+
 CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur.
-1
 
-§ 3.
+###### § 3 Abschlussprüfungen \*
 
-Abschlussprüfungen 3)
+<sup>1</sup> Die Tätigkeit der Examinatorinnen und Examinatoren bei den Abschlussprüfungen ist mit dem Lohn abgegolten. \*
 
-Die Tätigkeit der Examinatorinnen und Examinatoren bei den Abschlussprüfungen ist mit dem Lohn abgegolten. 4)
-2
-Das Erstellen von Nachprüfungen bei schriftlichen Abschlussprüfungen wird mit CHF 60 pro Arbeitsstunde entschädigt.
-1
+<sup>2</sup> Das Erstellen von Nachprüfungen bei schriftlichen Abschlussprüfungen wird mit CHF 60 pro Arbeitsstunde entschädigt.
 
-§ 4. 5)
-§ 5.
-Die Expertinnen und Experten bei den Abschlussprüfungen werden
-wie folgt entschädigt:
-1
+###### § 4 \* …
 
-SG 164.100.
-Fassung vom 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB 22.10.2016)
-Fassung vom 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB 22.10.2016)
-4)
-Fassung vom 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB 22.10.2016)
-5)
-Aufgehoben am 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB
-22.10.2016)
-1)
-2)
-3)
+###### § 5
 
-1
-
-439.140
-
-Lehrerprüfungen
+<sup>1</sup> Die Expertinnen und Experten bei den Abschlussprüfungen werden wie folgt entschädigt:
 
 CHF 60 pro Arbeitsstunde für Vorbereitung, Einsatz und Korrektur;
-CHF 60 pro Arbeitsstunde für die Begutachtung der schriftlichen Aufgaben. 6)
-§ 6. 7)
-§ 7.
 
-Schlussbestimmung
+CHF 60 pro Arbeitsstunde für die Begutachtung der schriftlichen Aufgaben. \*
 
-Durch die vorliegende Verordnung wird die Verordnung betreffend
-die Entschädigungen für die Mitwirkung an den kantonalen Lehrerund Maturitätsprüfungen sowie an den Prüfungen der Berufsmittelschule vom 13. November 1973 aufgehoben.
-2
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 8)
-1
+###### § 6 \* …
 
-Fassung vom 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB 22.10.2016)
-Aufgehoben am 18. Oktober 2016, wirksam seit 1. Januar 2017 (KB
-22.10.2016)
-8)
-Wirksam seit 24. 2. 2008.
-6)
-7)
+###### § 7 Schlussbestimmung
 
-2
+<sup>1</sup> Durch die vorliegende Verordnung wird die Verordnung betreffend die Entschädigungen für die Mitwirkung an den kantonalen Lehrer- und Maturitätsprüfungen sowie an den Prüfungen der Berufsmittelschule vom 13. November 1973 aufgehoben.
+
+<sup>2</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
+
+KB 23.02.2008
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.02.2008 | 24.02.2008 | Erlass | Erstfassung | KB 23.02.2008 |
+| 18.10.2016 | 01.01.2017 | § 3 | Titel geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 4 | aufgehoben | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 22.10.2016 |
+| 18.10.2016 | 01.01.2017 | § 6 | aufgehoben | KB 22.10.2016 |
+| 04.07.2017 | 13.07.2017 | § 1 Abs. 1 | geändert | KB 08.07.2017 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.02.2008 | 24.02.2008 | Erstfassung | KB 23.02.2008 |
+| § 1 Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 3 | 18.10.2016 | 01.01.2017 | Titel geändert | KB 22.10.2016 |
+| § 3 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 4 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
+| § 5 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 6 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
+
+[^1]: SG 164.100.
+[^2]: Wirksam seit 24. 2. 2008.
