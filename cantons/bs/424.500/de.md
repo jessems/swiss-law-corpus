@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BS"
 number: "424.500"
-title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
+title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.500/versions/3958/show_as_json"
+version: "2017-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/424.500/versions/4208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "lexwork"
 ---
 
 424.500
 
-Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen
+Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen \*
 
 (Passerelleverordnung)
 
-Vom 21. Juni 2011 (Stand 1. Januar 2017)
+Vom 21. Juni 2011 (Stand 13. Juli 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -29,13 +29,13 @@ beschliesst:
 
 <sup>1</sup> Am Gymnasium Kirschgarten (GKG) wird ein Passerelle-Lehrgang mit Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen angeboten.
 
-<sup>2</sup> Der Passerelle-Lehrgang bereitet Inhaberinnen und Inhaber eines Berufsmaturitätszeugnisses auf die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen vor.
+<sup>2</sup> Der Passerelle-Lehrgang bereitet Inhaberinnen und Inhaber eines Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses auf die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen vor. \*
 
-<sup>3</sup> Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätszeugnis zur Zulassung zu den universitären Hochschulen.
+<sup>3</sup> Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätszeugnis oder einem gesamtschweizerisch anerkannten Fachmaturitätszeugnis zur Zulassung zu den universitären Hochschulen. \*
 
 ###### § 2 Organisation und Durchführung
 
-<sup>1</sup> Der Passerelle-Lehrgang und die Ergänzungsprüfungen richten sich nach dem Passerellereglement der EDK vom 17. März 2011 sowie den Richtlinien der Schweizerischen Maturitätskommission zu Prüfungsinhalten und -verfahren der Passerelle «Berufsmatur – universitäre Hochschulen».
+<sup>1</sup> Der Passerelle-Lehrgang und die Ergänzungsprüfungen richten sich nach dem Passerellereglement der EDK vom 17. März 2011 sowie den Richtlinien der Schweizerischen Maturitätskommission zu Prüfungsinhalten und -verfahren der Passerelle «Berufsmaturität/Fachmaturität – universitäre Hochschulen». \*
 
 <sup>2</sup> Der Passerelle-Lehrgang mit Ergänzungsprüfungen ist eine Abteilung des GKG.
 
@@ -77,12 +77,12 @@ beschliesst:
 
 <sup>1</sup> Voraussetzungen für die Aufnahme in den Passerelle-Lehrgang sind:
 
-- a) ein Berufsmaturitätszeugnis und
+- a) \* ein Berufsmaturitätszeugnis oder ein gesamtschweizerisch anerkanntes Fachmaturitätszeugnis und
 - b) ein Aufnahmegespräch mit der Schulleitung.
 
 <sup>2</sup> Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen und das Aufnahmegespräch über die Aufnahme.
 
-<sup>3</sup> Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im Berufsmaturitätszeugnis zuerst berücksichtigt.
+<sup>3</sup> Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im Berufsmaturitäts- oder Fachmaturitätszeugnis zuerst berücksichtigt. \*
 
 ###### § 9
 
@@ -100,7 +100,7 @@ beschliesst:
 
 ###### § 12 Ergänzungsprüfungen
 
-<sup>1</sup> Prüfungsfächer und -inhalte, Prüfungsart und Bestehensnormen richten sich nach dem Reglement über die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen der EDK vom 17. März 2011.
+<sup>1</sup> Prüfungsfächer und -inhalte, Prüfungsart und Bestehensnormen richten sich nach dem Reglement über die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen der EDK vom 17. März 2011. \*
 
 ###### § 13 Zulassung
 
@@ -132,14 +132,28 @@ KB 25.06.2011
 | 07.01.2014 | 12.01.2014 | § 14 | totalrevidiert | - |
 | 18.10.2016 | 01.01.2017 | § 4 Abs. 3 | geändert | KB 22.10.2016 |
 | 18.10.2016 | 01.01.2017 | § 7 | aufgehoben | KB 22.10.2016 |
+| 04.07.2017 | 13.07.2017 | Erlasstitel | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 1 Abs. 2 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 1 Abs. 3 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 2 Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 8 Abs. 1, lit. a) | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 8 Abs. 3 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 12 Abs. 1 | geändert | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.06.2011 | 01.08.2011 | Erstfassung | KB 25.06.2011 |
+| Erlasstitel | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 1 Abs. 2 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 1 Abs. 3 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 2 Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 4 Abs. 3 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
 | § 7 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
+| § 8 Abs. 1, lit. a) | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 8 Abs. 3 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 12 Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 14 | 07.01.2014 | 12.01.2014 | totalrevidiert | - |
 
 [^1]: EDK Sammlung der Rechtsgrundlagen 4.2.1.3. (http://www.edk.ch).
