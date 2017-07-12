@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.270"
 title: "Verordnung über die Information und den Datenschutz"
 lang: "de"
-version: "2014-02-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.270/versions/6144/show_as_json"
+version: "2017-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.270/versions/6145/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4772"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Information und den Datenschutz (Informations- und Datenschutzverordnung, IDV)
 
-Vom 9. August 2011 (Stand 16. Februar 2014)
+Vom 9. August 2011 (Stand 13. Juli 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -155,19 +155,23 @@ beschliesst:
 
 ###### § 9a \* Abrufverfahren
 
-<sup>1</sup> Abrufverfahren sind automatisierte Verfahren, die es öffentlichen Organen und/oder Dritten ermöglichen, auf Informationen, die sich im Zuständigkeitsbereich von mindestens einem öffentlichen Organ befinden, online zuzugreifen.
+<sup>1</sup> Als Datenbekanntgabe im Abrufverfahren gelten: \*
 
-###### § 9b \* Schriftliches Gesuch
+- a) \* die Bekanntgabe über Daten via eine Benutzungsoberfläche (Onlinezugriff),
+- b) \* das Zurverfügungstellen von Daten via einen Webservice und
+- c) \* das periodische und automatisierte Zurverfügungstellen von Listen.
 
-<sup>1</sup> Bezieht sich ein Abrufverfahren auf Personendaten, ist dieses mittels schriftlichen Gesuchs beim verantwortlichen Organ im Sinn von § 6 IDG zu beantragen.
+###### § 9b \* Autorisierung \*
 
-<sup>2</sup> Das verantwortliche Organ überprüft das erhaltene Gesuch auf die Vereinbarkeit mit den datenschutzrechtlichen Vorgaben und teilt dem antragstellenden öffentlichen Organ und/oder den anstragstellenden Dritten sein Prüfergebnis schriftlich mit.
+<sup>1</sup> Die Bekanntgabe von Personendaten mittels Abrufverfahren bedarf einer Autorisierung durch die Dateneignerin oder den Dateneigner, d.h. durch das verantwortliche öffentliche Organ im Sinne von § 6 IDG. \*
 
-<sup>3</sup> Hat das verantwortliche Organ die Personendaten, auf welche sich der beantragte Zugriff bezieht, seinerseits vollständig oder teilweise mittels Abrufverfahren bezogen, ist es nicht befugt, diese ohne Einwilligung des öffentlichen Organs, von dem es die beantragten Personendaten bezogen hat, mittels Abrufverfahren weiterzugeben.
+<sup>2</sup> Die Autorisierung ist der oder dem Datenschutzbeauftragten zur Vorabkontrolle vorzulegen. \*
+
+<sup>3</sup> Hat das verantwortliche Organ die Personendaten, auf welche sich das Gesuch bezieht, seinerseits vollständig oder teilweise mittels Abrufverfahren bezogen, ist es nicht befugt, diese ohne Einwilligung des öffentlichen Organs, von dem es die beantragten Personendaten bezogen hat, mittels Abrufverfahren weiterzugeben. \*
 
 ###### § 9c \* Mustervorlagen
 
-<sup>1</sup> Für die Gesuchstellung bzw. die Gesuchgenehmigung im Sinne von § 9b Abs. 1 und 2 sind die kantonalen Mustervorlagen zu verwenden.
+<sup>1</sup> Für die Gesuchstellung bzw. die Autorisierung im Sinne von § 9b Abs. 1 und 2 sind die kantonalen Mustervorlagen zu verwenden. \*
 
 <sup>2</sup> In begründeten Fällen kann von dieser Regelung abgewichen werden.
 
@@ -465,6 +469,15 @@ KB 13.08.2011
 | 11.02.2014 | 16.02.2014 | § 9b | eingefügt | - |
 | 11.02.2014 | 16.02.2014 | § 9c | eingefügt | - |
 | 11.02.2014 | 16.02.2014 | Titel I. 4.2. | eingefügt | - |
+| 04.07.2017 | 13.07.2017 | § 9a Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9a Abs. 1, lit. a) | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9a Abs. 1, lit. b) | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9a Abs. 1, lit. c) | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9b | Titel geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9b Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9b Abs. 2 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9b Abs. 3 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 13.07.2017 | § 9c Abs. 1 | geändert | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -482,8 +495,17 @@ KB 13.08.2011
 | § 2 Abs. 1, lit. f) | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | Titel I. 4.1. | 11.02.2014 | 16.02.2014 | eingefügt | - |
 | § 9a | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 9a Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 9a Abs. 1, lit. a) | 04.07.2017 | 13.07.2017 | eingefügt | KB 08.07.2017 |
+| § 9a Abs. 1, lit. b) | 04.07.2017 | 13.07.2017 | eingefügt | KB 08.07.2017 |
+| § 9a Abs. 1, lit. c) | 04.07.2017 | 13.07.2017 | eingefügt | KB 08.07.2017 |
 | § 9b | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 9b | 04.07.2017 | 13.07.2017 | Titel geändert | KB 08.07.2017 |
+| § 9b Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 9b Abs. 2 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
+| § 9b Abs. 3 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 9c | 11.02.2014 | 16.02.2014 | eingefügt | - |
+| § 9c Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | Titel I. 4.2. | 11.02.2014 | 16.02.2014 | eingefügt | - |
 
 [^1]: SG 153.260.
