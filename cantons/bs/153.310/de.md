@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.310"
 title: "Verordnung über den Datenmarkt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.310/versions/3176/show_as_json"
+version: "2017-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.310/versions/4216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4499"
 format: "lexwork"
 ---
@@ -13,76 +13,115 @@ format: "lexwork"
 
 Verordnung über den Datenmarkt
 
-Vom 12. Juli 2005 (Stand 1. Januar 2012)
+(Datenmarktverordnung, DMV)
+
+Vom 4. Juli 2017 (Stand 13. Juli 2017)
+
+*Vorwort*
+
+*Am 4. Juli 2017 hat der Regierungsrat die Verordnung über den Datenmarkt (Datenmarktverordnung, DMV) verabschiedet. Mit Ausnahme von § 7 der Datenmarktverordnung hat der Regierungsrat die Inkraftsetzung auf den 13. Juli 2017 festgelegt. Es sind nachfolgend die in Kraft getretenen Bestimmungen publiziert.*
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 4 des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976[^1],[^2]
+gestützt auf § 4 des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976[^1] sowie § 6 Abs. 2 und § 9 des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^2], unter Verweis auf seine Erläuterungen Nr. P171012,
 
 beschliesst:
 
-###### § 1 Geltungsbereich
+###### § 1 Gegenstand
 
-<sup>1</sup> Die Verordnung regelt den Betrieb des Datenmarktes.
+<sup>1</sup> Die Verordnung regelt Organisation, Betrieb und Weiterentwicklung des Datenmarktes der kantonalen Verwaltung.
 
-###### § 2 Inhalt und Funktion des Datenmarktes
+###### § 2 Zweck und Inhalt des Datenmarkts
 
-<sup>1</sup> Der Datenmarkt enthält eine Sammlung von Personen-, Gebäude- und Grundstücksdaten sowie weiteren personenbezogenen Daten aus anderen Datensammlungen, welche von mehr als einem Organ benutzt werden.
+<sup>1</sup> Im Datenmarkt werden den öffentlichen Organen gemäss § 3 Abs. 1 IDG Personen- und Sachdaten, die von mehr als einem öffentlichen Organ zur Erfüllung seiner gesetzlichen Aufgaben benötigt werden, tagesaktuell auf einer zentralen Plattform zur Verfügung gestellt.
 
-<sup>2</sup> Der Datenmarkt stellt deren Haltung, Transport und Bewirtschaftungssysteme sicher.
+###### § 3 Gesamtverantwortung
 
-###### § 3 Betreiberin des Datenmarktes
+<sup>1</sup> Die Konferenz für Organisation und Informatik (KOI) trägt als Vertreterin der dateneinliefernden Organe die Verantwortung für den kantonalen Datenmarkt.
 
-<sup>1</sup> Die Zentrale Informatik-Dienststelle ist für den technischen Betrieb und die technische Sicherheit zuständig und stellt die Integrität der Daten innerhalb des Datenmarktes sicher.
+<sup>2</sup> Die KOI koordiniert die Nutzung des Gesamtsystems und erlässt Vorgaben für die Nutzung.
 
-<sup>2</sup> Die Systemadministration und die Zugriffsverwaltung dürfen nicht bei derselben Person liegen. Die Zugriffsverwaltung arbeitet mit der Datenschutzaufsichtsstelle zusammen.
+<sup>3</sup> Die KOI hat insbesondere folgende Aufgaben:
 
-###### § 4 Datenlieferungspflicht
+- a) Festlegung der Anforderungen, welche das Gesamtsystem erfüllen muss und Sicherstellung der Einhaltung dieser Anforderungen;
+- b) Festlegung der Qualitätsstandards;
+- c) Sicherstellung des Verfahrens zur Vernichtung von Daten;
+- d) Festlegung des vorzuhaltenden Schutzes des Gesamtsystems;
+- e) Risikomanagement;
+- f) Sicherstellung der Gewährleistung der Rechte der betroffenen Personen;
+- g) Sicherstellung der Berücksichtigung von Sperrcodes;
+- h) Sicherstellung, dass allen Daten eine Dateneignerin oder ein Dateneigner zugewiesen wird;
+- i) Sicherstellung eines bedarfsgerechten Abrufverfahrens;
+- j) Sicherstellung der Einhaltung der Rechte und Pflichten der Dateneignerin oder des Dateneigners.
 
-<sup>1</sup> Die öffentlichen Organe sind verpflichtet, Daten, die von mehr als von einem Organ benutzt werden, auf Verlangen in der bei ihnen vorhandenen Form dem Datenmarkt kostenlos zur Verfügung zu stellen.
+###### § 4 Dateneinlieferung
 
-###### § 5 Datenverantwortliche
+<sup>1</sup> Die öffentlichen Organe gemäss § 3 Absatz 1 IDG sind verpflichtet, Daten, die sie aufgrund eines gesetzlichen Auftrages in einer Fachanwendung generieren und die auch von einem anderen öffentlichen Organ oder von mehreren anderen öffentlichen Organen zur Erfüllung ihrer gesetzlichen Aufgaben benötigt werden, dem Datenmarkt kostenlos zur Verfügung zu stellen.
 
-<sup>1</sup> Für den Datenschutz ist jedes Organ verantwortlich, das Personendaten zur Erfüllung seiner gesetzlichen Aufgaben bearbeitet oder bearbeiten lässt.
+<sup>2</sup> Die dateneinliefernden öffentlichen Organe haben insbesondere folgende Aufgaben:
 
-###### § 6 Einsichtsberechtigung von öffentlichen Organen
+- a) Festlegung des Schutzbedarfs der gelieferten Daten;
+- b) Sicherstellung der inhaltlichen Richtigkeit der Daten und der geforderten Qualität der Daten;
+- c) Entscheid über Autorisierungsgesuche gemäss § 5 Absatz 2.
 
-<sup>1</sup> Der Umfang der Einsichtsberechtigung von Organen auf im Datenmarkt gespeicherte Daten bestimmt sich nach Massgabe des Datenschutzgesetzes und ist technisch und organisatorisch auf geeignete Weise sicherzustellen.
+###### § 5 Datenauslieferung
 
-<sup>2</sup> Auf im Datenmarkt gespeicherte Daten können nur registrierte Benutzerinnen und Benutzer mittels einer User-ID und eines Passwortes unter Berücksichtigung des Autorisierungsverfahrens zugreifen.
+<sup>1</sup> Die Datenauslieferung erfolgt:
 
-###### § 7 Rechte der betroffenen Personen
+- a) im Abrufverfahren
+  -  als Datenbekanntgabe über eine Benutzungsoberfläche (Onlinezugriff),
+  -  durch Zurverfügungstellen von Daten via Webservice oder
+  -  durch periodisches und automatisiertes Zurverfügungstellen von Listen;
+- b) durch eine Einzelauslieferung im Auftrag des dateneinliefernden Organs.
 
-<sup>1</sup> Die Rechte einer betroffenen Person in Bezug auf die im Datenmarkt gespeicherten Daten und das Verfahren richten sich nach dem Datenschutzgesetz.
+<sup>2</sup> Datenauslieferungen im Sinne von Absatz 1 lit. a bedürfen einer Autorisierung durch die Dateneignerin oder den Dateneigner.
 
-###### § 8 Vernichtung oder Archivierung
+<sup>3</sup> Autorisierungen sind der oder dem Datenschutzbeauftragten zur Vorabkontrolle vorzulegen.
 
-<sup>1</sup> Die im Datenmarkt gespeicherten Daten sind zu vernichten, sobald alle beteiligten Organe sie nicht mehr benötigen. Vorbehalten bleiben die Bestimmungen des Archivgesetzes.
+<sup>4</sup> Für den Zugriff auf im Datenmarkt gespeicherte oder vom Datenmarkt bezogene Daten müssen sich Benutzerinnen und Benutzer mittels eines dem Schutzbedarf entsprechenden Verfahrens authentisieren.
 
-<sup>2</sup> Die Vernichtung der Daten wird durch die Betreiberin des Datenmarktes vorgenommen.
+<sup>5</sup> Sie dürfen die Daten ausschliesslich zu dem Zweck verwenden, der in der Autorisierung durch die Dateneignerin oder den Dateneigner angegeben ist.
 
-###### § 9 Datenschutzfreundliche Technologien
+###### § 6 Leistungserbringerin
 
-<sup>1</sup> Bei der Beschaffung von Informatikmitteln für den Datenmarkt ist die Datenschutzfreundlichkeit der Technologien angemessen zu berücksichtigen.
+<sup>1</sup> Die Zentralen Informatikdienste (ZID) sind als Leistungserbringerin des Datenmarktes insbesondere zuständig für
 
-###### § 10 Schlussbestimmung
+- a) den technischen Betrieb und die technische Sicherheit der zentralen Plattform;
+- b) den Aufbau und die Weiterentwicklung der zentralen Plattform;
+- c) die Qualitätssicherung, insbesondere Dublettenbereinigung;
+- d) die Freischaltung von Daten gestützt auf ein genehmigtes Gesuch um Abruf.
 
-<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^3]
+<sup>2</sup> Zur Erfüllung der Aufgaben gemäss Abs. 1 wird eine Servicevereinbarung zwischen den ZID und der KOI abgeschlossen.
 
-KB 27.08.2005
+<sup>3</sup> Die Funktionen Entwicklung, Systemadministration und Qualitätssicherung dürfen nicht durch die für die Zugriffsverwaltung und das Autorisierungsverfahren zuständigen Personen wahrgenommen werden.
+
+###### § 7 ...
+
+###### § 8 Umgang mit nicht mehr benötigten Personendaten
+
+<sup>1</sup> Nicht mehr benötigte Personendaten sind zu vernichten.
+
+###### § 9 Auflösung des Datenmarkts
+
+<sup>1</sup> Wird der Datenmarkt aufgelöst, sind die darin enthaltenen Informationsbestände zu vernichten.
+
+*Schlussbestimmung*
+
+Diese Verordnung ist zu publizieren; sie tritt mit Ausnahme von § 7 am fünften Tag nach der Publikation in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über den Datenmarkt vom 12. Juli 2005 aufgehoben. Bezüglich § 7 bestimmt der Regierungsrat den Zeitpunkt des Inkrafttretens.
+
+KB 08.07.2017
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 12.07.2005 | 28.08.2005 | Erlass | Erstfassung | KB 27.08.2005 |
+| 04.07.2017 | 13.07.2017 | Erlass | Erstfassung | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 12.07.2005 | 28.08.2005 | Erstfassung | KB 27.08.2005 |
+| Erlass | 04.07.2017 | 13.07.2017 | Erstfassung | KB 08.07.2017 |
 
 [^1]: SG 153.100.
-[^2]: Ingress in der Fassung von § 31 Ziff. 1 der Informations- und Datenschutzverordnung (IDV) vom 9. 8. 2011 (wirksam seit 1. 1. 2012, SG 153.270).
-[^3]: Wirksam seit 28. 8. 2005.
+[^2]: SG 153.260.
