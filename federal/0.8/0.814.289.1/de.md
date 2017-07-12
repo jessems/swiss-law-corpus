@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage)"
 lang: "de"
-version: "2012-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20120202/de/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20120202-de-xml.xml"
+version: "2017-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20170713/de/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20170713-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 2. Februar 2012)
+(Stand am 13. Juli 2017)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -165,6 +165,7 @@ Geltungsbereich am 2. Februar 2012
 | Italien | 1. Oktober | 1982 | 30. März | 1983 |
 | Jamaika | 13. März | 1991 B | 11. Juni | 1991 |
 | Jemen | 6. März | 1979 B | 30. März | 1983 |
+| Kongo (Kinshasa) | 19. Mai | 2014 | 17. August | 2014 |
 | Kroatien | 27. Juli | 1992 N | 8. Oktober | 1991 |
 | Lettland | 9. August | 2001 B | 7. November | 2001 |
 | Liberia | 17. Februar | 1981 B | 30. März | 1983 |
@@ -176,6 +177,7 @@ Geltungsbereich am 2. Februar 2012
 | Monaco | 31. März | 2005 B | 29. Juni | 2005 |
 | Montenegro | 3. Juni | 2006 N | 3. Juni | 2006 |
 | Namibia | 12. März | 2004 B | 10. Juni | 2004 |
+| Neuseeland <sup>b</sup> | 4. April | 2014 | 3. Juli | 2014 |
 | Nicaragua | 15. November | 1994 B | 13. Februar | 1995 |
 | Niederlande | 10. September | 1980 | 30. März | 1983 |
 | Aruba | 24. Dezember | 1985 | 1. Januar | 1986 |
@@ -197,6 +199,7 @@ Geltungsbereich am 2. Februar 2012
 | St. Vincent und die Grenadinen | 12. Mai | 1999 B | 10. August | 1999 |
 | Südafrika | 25. September | 1997 B | 24. Dezember | 1997 |
 | Tansania | 23. November | 2006 B | 21. Februar | 2007 |
+| Togo | 10. Oktober | 2016 B | 8. Januar | 2016 |
 | Tonga | 1. Februar | 1996 B | 1. Mai | 1996 |
 | Tunesien | 4. Mai | 1976 B | 30. März | 1983 |
 | Vanuatu | 14. September | 1992 B | 13. Dezember | 1992 |
@@ -216,6 +219,7 @@ Geltungsbereich am 2. Februar 2012
 | Turks- und Caicosinseln | 9. September | 1982 | 30. März | 1983 |
 | * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht publiziert. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| <sup>b</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: Art. 3 Bst. b des BB vom 9. März 1987 (AS 1988 1240).
 [^2]: SR 0.814.289
