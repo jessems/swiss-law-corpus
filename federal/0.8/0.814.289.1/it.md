@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocollo del 1973 del 2 novembre 1973 sull'intervento in alto mare in caso di inquinamento da sostanze diverse dagli idrocarburi (con All.)"
 lang: "it"
-version: "2012-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20120202/it/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20120202-it-xml.xml"
+version: "2017-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20170713/it/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20170713-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,13 @@ format: "akn"
 
 <sup></sup>RU **1988** 1498; FF **1986** II 541
 
+Traduzione
+
 Protocollo del 1973<br>sull’intervento in alto mare in caso di inquinamento<br>da sostanze diverse dagli idrocarburi
 
 Concluso a Londra il 2 novembre 1973<br>Approvato dall’Assemblea federale il 9 marzo 1987[^1]<br>Ratificato dalla Svizzera con strumento depositato il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 2 febbraio 2012)
+(Stato 13 luglio 2017)
 
 Le Parti del presente Protocollo,
 
@@ -44,7 +46,7 @@ hanno convenuto quanto segue:
 
 ###### Art. II
 
-<sup>1.</sup> Le disposizioni dell’articolo I paragrafo 2 e degli articoli da II a VIII della <br>Convenzione internazionale sull’intervento in alto mare in caso di incidente che provoca o può provocare un inquinamento da idrocarburi, 1969[^4], nonché le disposizioni dell’Allegato della Convenzione stessa, che si riferiscono agli idrocarburi, si applicano. alle sostanze previste all’articolo I del presente Protocollo.
+<sup>1.</sup> Le disposizioni dell’articolo I paragrafo 2 e degli articoli da II a VIII della Convenzione internazionale sull’intervento in alto mare in caso di incidente che provoca o può provocare un inquinamento da idrocarburi, 1969[^4], nonché le disposizioni dell’Allegato della Convenzione stessa, che si riferiscono agli idrocarburi, si applicano. alle sostanze previste all’articolo I del presente Protocollo.
 
 <sup>2.</sup> Ai fini del presente Protocollo, la lista di esperti di cui all’articolo III paragrafo c) e all’articolo IV della Convenzione deve essere estesa al fine di includere gli esperti qualificati a fornire pareri sulle sostanze diverse dagli idrocarburi. Gli Stati membri dell’Organizzazione e le Parti al presente Protocollo possono sottoporre dei nomi per la compilazione della lista.
 
@@ -88,7 +90,7 @@ hanno convenuto quanto segue:
 
 ###### Art. VII
 
-<sup>1.</sup> Il presente Protocollo può essere denunciato da una qualsiasi delle Parti in ogni momento, a partire dalla data in cui il presente Protocollo entra in vigore nei <br>confronti di tale Parte.
+<sup>1.</sup> Il presente Protocollo può essere denunciato da una qualsiasi delle Parti in ogni momento, a partire dalla data in cui il presente Protocollo entra in vigore nei confronti di tale Parte.
 
 <sup>2.</sup> La denuncia si effettua mediante il deposito di uno strumento a tale scopo presso il Segretario generale dell’Organizzazione.
 
@@ -137,7 +139,7 @@ Seguono le firme
 
 Allegato
 
-Campo d’applicazione il 2 febbraio 2012
+Campo d’applicazione il 13 luglio 2017
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -151,6 +153,7 @@ Campo d’applicazione il 2 febbraio 2012
 | Cile | 28 febbraio | 1995 A | 29 maggio | 1995 |
 | Cina | 23 febbraio | 1990 A | 24 maggio | 1990 |
 | Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
+| Congo (Kinshasa) | 19 maggio | 2014 | 17 agosto | 2014 |
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Danimarca | 9 maggio | 1983 | 7 agosto | 1983 |
 | Egitto | 3 febbraio | 1989 A | 4 maggio | 1989 |
@@ -175,6 +178,7 @@ Campo d’applicazione il 2 febbraio 2012
 | Namibia | 12 marzo | 2004 A | 10 giugno | 2004 |
 | Nicaragua | 15 novembre | 1994 A | 13 febbraio | 1995 |
 | Norvegia | 15 luglio | 1980 A | 30 marzo | 1983 |
+| Nuova Zelanda <sup>b</sup> | 4 aprile | 2014 | 3 luglio | 2014 |
 | Oman | 24 gennaio | 1985 A | 24 aprile | 1985 |
 | Paesi Bassi | 10 settembre | 1980 | 30 marzo | 1983 |
 | Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
@@ -190,11 +194,11 @@ Campo d’applicazione il 2 febbraio 2012
 | Bermuda | 5 maggio | 1981 | 30 marzo | 1983 |
 | Isola di Man | 27 giugno | 1995 | 27 giugno | 1995 |
 | Isole Caimane | 9 settembre | 1982 | 30 marzo | 1983 |
-| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole<br> Sandwich del Sud) | 9 settembre | 1982 | 30 marzo | 1983 |
+| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Isole Turche e Caicos | 9 settembre | 1982 | 30 marzo | 1983 |
 | Isole Vergini britanniche | 9 settembre | 1982 | 30 marzo | 1983 |
 | Montserrat | 9 settembre | 1982 | 30 marzo | 1983 |
-| Sant’Elena e dipendenze <br> (Ascension e Tristan da <br> Cunha) | 9 settembre | 1982 | 30 marzo | 1983 |
+| Sant’Elena e dipendenze<br> (Ascension e Tristan da<br> Cunha) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Terra antartica britannica | 9 settembre | 1982 | 30 marzo | 1983 |
 | gruppo Pitcairn (Ducie, <br> Oeno, Henderson e Pitcairn) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Russia | 30 dicembre | 1982 | 30 marzo | 1983 |
@@ -208,11 +212,12 @@ Campo d’applicazione il 2 febbraio 2012
 | Svezia | 28 giugno | 1976 | 30 marzo | 1983 |
 | Svizzera | 15 dicembre | 1987 A | 14 marzo | 1988 |
 | Tanzania | 23 novembre | 2006 A | 21 febbraio | 2007 |
+| Togo | 10 ottobre | 2016 A | 8 gennaio | 2016 |
 | Tonga | 1° febbraio | 1996 A | 1° maggio | 1996 |
 | Tunisia | 4 maggio | 1976 A | 30 marzo | 1983 |
 | Vanuatu | 14 settembre | 1992 A | 13 dicembre | 1992 |
 | Yemen | 6 marzo | 1979 A | 30 marzo | 1983 |
-| * Riserve e dichiarazione, vedi qui appresso.<sup>a</sup> Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazione, vedi qui appresso.<sup>a</sup> Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: Art. 3 lett. b del DF del 9 mar. 1987 (RU 1988 1240).
 [^2]: RS 0.814.289
