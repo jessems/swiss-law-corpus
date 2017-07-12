@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "439.140"
 title: "Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und Abschlussprüfungen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/439.140/versions/3959/show_as_json"
+version: "2017-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/439.140/versions/4207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4241"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend die Entschädigungen für die Mitwirkung an Aufnahme- und 
 
 (Prüfungsentschädigungsverordnung)
 
-Vom 19. Februar 2008 (Stand 1. Januar 2017)
+Vom 19. Februar 2008 (Stand 13. Juli 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Mitwirkung an den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule zum Allgemeinen Hochschulzugang sowie den Höheren Fachschulen. \*
+<sup>1</sup> Diese Verordnung regelt die Entschädigungen für die Mitwirkung an den Aufnahme- und Abschlussprüfungen der Gymnasien, der Berufsmaturitäts-, Fachmaturitäts- und Handelsmittelschule, der Maturitätskurse für Berufstätige, der Passerelle von der Berufsmaturitätsschule oder der Fachmaturitätsschule zum allgemeinen Hochschulzugang sowie den höheren Fachschulen. \*
 
 ###### § 2 Aufnahmeprüfungen
 
@@ -66,19 +66,19 @@ KB 23.02.2008
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.02.2008 | 24.02.2008 | Erlass | Erstfassung | KB 23.02.2008 |
-| 18.10.2016 | 01.01.2017 | § 1 Abs. 1 | geändert | KB 22.10.2016 |
 | 18.10.2016 | 01.01.2017 | § 3 | Titel geändert | KB 22.10.2016 |
 | 18.10.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | KB 22.10.2016 |
 | 18.10.2016 | 01.01.2017 | § 4 | aufgehoben | KB 22.10.2016 |
 | 18.10.2016 | 01.01.2017 | § 5 Abs. 1 | geändert | KB 22.10.2016 |
 | 18.10.2016 | 01.01.2017 | § 6 | aufgehoben | KB 22.10.2016 |
+| 04.07.2017 | 13.07.2017 | § 1 Abs. 1 | geändert | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.02.2008 | 24.02.2008 | Erstfassung | KB 23.02.2008 |
-| § 1 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
+| § 1 Abs. 1 | 04.07.2017 | 13.07.2017 | geändert | KB 08.07.2017 |
 | § 3 | 18.10.2016 | 01.01.2017 | Titel geändert | KB 22.10.2016 |
 | § 3 Abs. 1 | 18.10.2016 | 01.01.2017 | geändert | KB 22.10.2016 |
 | § 4 | 18.10.2016 | 01.01.2017 | aufgehoben | KB 22.10.2016 |
