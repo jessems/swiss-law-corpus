@@ -3,15 +3,16 @@ jurisdiction: "TI"
 number: "900.110"
 title: "Regolamento sulla legge per l’innovazione economica"
 lang: "it"
-version: "2016-02-05"
-source: "https://www.lexfind.ch/tolv/119793/it"
+version: "2017-07-14"
+source: "https://www.lexfind.ch/tolv/119798/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21702"
 format: "pdf"
 ---
 
-11.3.3.1.1
+900.110
 Regolamento
-sulla legge per l’innovazione economica (RLInn)
+sulla legge per l’innovazione economica
+(RLInn)
 (del 17 febbraio 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -66,6 +67,9 @@ Art. 5
 misure previste all’art. 13 LInn.
 2Progetti di autoimprenditorialità non rientrano nel campo di applicazione della LInn.
 
+1
+
+900.110
 Aziende beneficiarie (art. 5 LInn)
 1Le aziende del terziario avanzato devono soddisfare cumulativamente almeno le
 Art. 6
@@ -83,11 +87,11 @@ a) verifica preliminare del rispetto dei criteri d’accesso determinati nel dec
 Consiglio di Stato;
 b) valutazione del grado innovativo e della sostenibilità economica del progetto;
 c) analisi delle ricadute a livello territoriale.
-2Le misure previste agli art. 7 cpv. 1 lett. c e 9 LInn vengono valutate con procedura agevolata che
-comprende:
+2Le misure previste all’art. 7 cpv. 1 lett. a) LInn, limitatamente a progetti di start-up, come pure agli
+art. 7 cpv. 1 lett. c) e 9 LInn, sono valutate con procedura agevolata che comprende:
 a) verifica preliminare del rispetto dei criteri d’accesso determinati nel decreto esecutivo del
 Consiglio di Stato;
-b) verifica della conformità della richiesta.
+b) verifica della conformità della richiesta.1
 3Le ricadute a livello territoriale sono valutate in base ai seguenti aspetti:
 a) struttura del personale;
 b) gettito fiscale;
@@ -126,12 +130,19 @@ Agevolazioni fiscali cantonali (art. 11 LInn)
 Art. 11
 a) le aziende che, al momento della richiesta d’agevolazione, sono iscritte da meno di un anno
 nel registro dei contribuenti del Cantone;
-b) le aziende che operano un cambiamento essenziale dell’attività, in particolare se, entro un
+1
+
+2
+
+Cpv. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+
+900.110
+b)
+
+le aziende che operano un cambiamento essenziale dell’attività, in particolare se, entro un
 massimo di 3 anni, effettuano dei sostanziali cambiamenti nella composizione della cifra
 d’affari, dei costi di gestione e nelle qualifiche del personale.
-
 2L’importo esentato sarà computato sulle imposte dell’azienda entro la fine del periodo agevolato,
-
 pena la decadenza della parte di agevolazione non usufruita.
 3Il limite massimo d’importo esentato non può superare un milione di franchi per tutta la durata del
 periodo esentato.
@@ -189,9 +200,12 @@ Norme particolari (art. 19 LInn)
 Art. 16
 ammissibilità definiti nel decreto esecutivo sia al momento della richiesta che annualmente per un
 periodo di 10 anni dalla decisione di aiuto.
-2L’Ufficio dell’amministrazione e del controlling procede a campione a una verifica del rispetto dei
-criteri.
+3
 
+900.110
+2L’Ufficio dell’amministrazione e del controlling procede a campione a una verifica del rispetto dei
+
+criteri.
 TITOLO V
 Disposizioni finali
 Abrogazione (art. 22 LInn)
@@ -201,12 +215,13 @@ Il regolamento di applicazione della legge per l’innovazione economica del 28 
 Entrata in vigore (art. 23 LInn)
 Art. 18
 Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
-1
-immediatamente, in concomitanza all’entrata in vigore della legge per l’innovazione economica
+immediatamente,2 in concomitanza all’entrata in vigore della legge per l’innovazione economica
 (LInn) del 14 dicembre 2015.
 
 Pubblicato nel BU 2016, 85.
 
-1
+2
+
+4
 
 Entrata in vigore: 5 febbraio 2016 - BU 2016, 85.
