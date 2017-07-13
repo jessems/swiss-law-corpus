@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "901.110"
 title: "Regolamento della legge cantonale di applicazione della legge federale sulla politica regionale"
 lang: "it"
-version: "2011-05-13"
-source: "https://www.lexfind.ch/tolv/106321/it"
+version: "2017-07-14"
+source: "https://www.lexfind.ch/tolv/106328/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20227"
 format: "pdf"
 ---
 
-11.3.1.1.1
+901.110
+
 Regolamento
 della legge cantonale di applicazione della legge federale
 sulla politica regionale
@@ -19,12 +20,13 @@ DELLA REPUBBLICA E CANTONE TICINO
 vista la legge cantonale di applicazione della legge federale sulla politica regionale del 22 giugno
 2009 (in seguito: Legge),
 decreta:
-Competenze del Consiglio di Stato:
+Competenza:
 a) In generale
-(art. 4 cpv. 1 Legge)
-Art. 1
-Il Dipartimento delle finanze e dell’economia (in seguito: Dipartimento) è incaricato
-dell’esecuzione della legislazione federale e cantonale sulla politica regionale.
+(art. 4 cpv. 1 Legge)1
+Art. 12
+L’applicazione della legislazione federale e cantonale sulla politica regionale è affidata
+al Dipartimento delle finanze e dell’economia (in seguito: Dipartimento) qualora determinate
+competenze non siano espressamente riservate ad altri organi.
 b) Grado di raggiungimento degli obiettivi
 (art. 4 cpv. 2 lett. d Legge)
 Art. 2
@@ -63,12 +65,18 @@ designati negli organi direttivi.
 comprendente almeno i rispettivi centri urbani (Lugano, Locarno, Bellinzona e Mendrisio-Chiasso).
 Le modifiche statutarie e i cambiamenti nella composizione degli organi direttivi sono da notificare
 al Consiglio di Stato nel termine di un mese dalla relativa decisione.
+1
+2
+
+Nota marginale modificata dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 208.
+Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 208.
+1
+
+901.110
+
 Agenzie regionali per lo sviluppo:
 a) Compiti
 (art. 7 lett. a, c, d Legge)
-
-1
-
 1Nell’esercizio della loro attività le Agenzie regionali per lo sviluppo (in seguito:
 Art. 6
 Agenzie) devono in particolare:
@@ -79,7 +87,6 @@ c) assicurare la partecipazione di un loro rappresentante ad almeno una delle pi
 tematiche.
 2L’ERS e i Comuni possono attribuire all’Agenzia altri compiti che esulano dal campo
 d’applicazione della legge, assicurandone il finanziamento.
-
 b) Contratto di prestazione
 (art. 12 Legge)
 1Il contratto di prestazione definisce i compiti e gli obiettivi dell’Agenzia
@@ -99,7 +106,7 @@ finanze e dell’economia e 3 esperti tematici.
 3Ciascun ERS è rappresentato dal presidente.
 4Il Gruppo strategico viene nominato dal Consiglio di Stato per il periodo di validità della
 Convenzione di programma.
-5L’Ufficio per lo sviluppo economico (in seguito: Ufficio) assicura il segretariato. 1
+5L’Ufficio per lo sviluppo economico (in seguito: Ufficio) assicura il segretariato.3
 Piattaforme tematiche
 a) Identificazione
 (art. 8 cpv. 2 lett. c Legge)
@@ -112,8 +119,7 @@ b) Composizione, riconoscimento e funzionamento
 (art. 9 Legge)
 1Alle piattaforme tematiche partecipano esperti del campo di attività, un rappresentante
 Art. 10
-2
-delle Agenzie e funzionari dell’Ufficio e dei servizi cantonali interessati.
+delle Agenzie e funzionari dell’Ufficio e dei servizi cantonali interessati.4
 2Gli esperti sono proposti dal Gruppo strategico, mentre il rappresentante delle Agenzie è
 proposto dagli ERS.
 3Un membro della piattaforma assicura i compiti di coordinamento e di segretariato.
@@ -125,19 +131,20 @@ Art. 11
 strategico e un rappresentante di ciascuna Agenzia.
 2La commissione consultiva viene nominata dal Consiglio di Stato per il periodo di validità della
 Convenzione di programma.
-3L’Ufficio assicura il segretariato. 3
+
+3
+4
+
+2
+
+Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+
+901.110
+3L’Ufficio assicura il segretariato.5
+
 Progetti
 (art. 11 Legge):
-1
-
-Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-3
-Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-2
-
-2
-
 a) Modalità di presentazione
 1I progetti identificabili con una regione funzionale devono essere presentati per il
 Art. 12
@@ -152,27 +159,22 @@ b) Idea di progetto
 1Di regola il promotore sottopone un’idea di progetto.
 Art. 13
 2Su preavviso della piattaforma tematica l’Ufficio può stanziare un contributo a fondo perso per
-4
-l’approfondimento di un’idea di progetto attraverso uno studio di fattibilità.
+l’approfondimento di un’idea di progetto attraverso uno studio di fattibilità.6
 c) Elaborazione progetto
 (art. 7 cpv. 2 lett. b Legge)
 1I promotori di progetto possono avvalersi dei servizi delle Agenzie per
 Art. 14
 l’accompagnamento e il sostegno:
-5
-a) nei contatti con i Comuni, l’Ufficio e la piattaforma tematica;
+a) nei contatti con i Comuni, l’Ufficio e la piattaforma tematica;7
 b) nell’elaborazione dello studio di fattibilità;
 c) nell’approfondimento dei diversi aspetti del progetto, compreso il piano degli affari;
 d) nella messa a punto del progetto definitivo;
-6
-e) nell’allestimento del dossier da presentare all’Ufficio;
+e) nell’allestimento del dossier da presentare all’Ufficio;8
 f) nella fase di realizzazione.
 2Le Agenzie possono fatturare ai promotori le prestazioni di servizio fornite in relazione a progetti
 che esulano dal campo d’applicazione della legge.
 d) Preavvisi
-7
-1L’Agenzia trasmette i progetti identificabili con una regione funzionale all’Ufficio, con
-Art. 15
+Art. 159 1L’Agenzia trasmette i progetti identificabili con una regione funzionale all’Ufficio, con
 una proposta di aiuto finanziario.
 2Ogni progetto viene valutato tenendo in considerazione i progetti già realizzati, in divenire o in
 fase di realizzazione.
@@ -183,14 +185,30 @@ b) di eventuali altri uffici cantonali.
 sostenibilità economica del progetto e formula una proposta di aiuto finanziario.
 e) Commissione consultiva
 (art. 10 cpv. 2 Legge)
-8
-Art. 16
-La commissione consultiva tiene conto dei preavvisi e delle proposte preliminari e si
+Art. 1610 La commissione consultiva tiene conto dei preavvisi e delle proposte preliminari e si
 esprime entro 60 giorni dalla trasmissione della documentazione completa di progetto all’Ufficio.
 f) Decisioni
-Art. 17
-Il riconoscimento degli aiuti finanziari previsti dalla legge è deciso dal Dipartimento fino
-ad un importo massimo di fr. 500’000.-- per singolo aiuto finanziario.
+Art. 1711 1Il riconoscimento, rispettivamente la restituzione degli aiuti finanziari previsti dalla
+legge sono decisi dall’Ufficio fino ad un importo massimo di 500'000.-- franchi per singolo aiuto
+finanziario.
+
+Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+7 Lett. modificata dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+8 Lett. modificata dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+9 Art. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+10 Art. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
+11 Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 208.
+5
+6
+
+3
+
+901.110
+2Le operazioni di gestione relative al versamento, alla restituzione e, in caso di mutui, al rimborso
+
+degli aiuti finanziari, nonché la sottoscrizione dei contratti di mutuo sono di competenza dell’Ufficio
+dell’amministrazione e del controlling.
 g) Inizio lavori
 1La realizzazione del progetto non può iniziare prima della decisione di concessione dei
 Art. 18
@@ -198,26 +216,10 @@ sussidi.
 2In casi particolari, il Consiglio di Stato può autorizzare l’inizio anticipato della realizzazione del
 progetto; restano impregiudicate la decisione di concessione dei sussidi e le decisioni di altre
 istanze chiamate a decidere in questioni di loro competenza.
-
-4
-
-Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-Lett. modificata dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-6
-Lett. modificata dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-7
-Art. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-8
-Art. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
-5
-
-3
-
 h) Controllo
 1I dati raccolti dall’Ufficio e necessari per la verifica dello sviluppo e dell’andamento
 Art. 19
-9
-economico dei progetti sono messi a disposizione delle Agenzie.
+economico dei progetti sono messi a disposizione delle Agenzie.12
 2I dati raccolti possono essere utilizzati dalle Agenzie anche per le analisi e le verifiche da
 sottoporre all’ERS.
 Abrogazione
@@ -229,15 +231,14 @@ raccolta delle leggi, di cui all’allegato al Regolamento sulle deleghe di comp
 Entrata in vigore
 Art. 21
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-10
-esecutivi ed entra immediatamente in vigore.
+esecutivi ed entra immediatamente in vigore.13
 
 Pubblicato nel BU 2010, 155.
 
-9
-10
+12
+13
+
+4
 
 Cpv. modificato dal R 10.5.2011; in vigore dal 13.5.2011 - BU 2011, 287.
 Entrata in vigore: 23 aprile 2010 - BU 2010, 155.
-
-4
