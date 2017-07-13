@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "184.310"
 title: "Regolamento sulla perequazione finanziaria intercomunale"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/120362/it"
+version: "2017-07-14"
+source: "https://www.lexfind.ch/tolv/120367/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21777"
 format: "pdf"
 ---
@@ -463,24 +463,26 @@ Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
 36
 Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+37
+Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 207 e 311; precedenti modifiche:
+BU 2005, 450; BU 2011, 119.
 31
 
 Distretto di Mendrisio: Breggia e Castel San Pietro (limitatamente alle frazioni di Monte, Casima e
 Campora).
 Distretto di Lugano: Alto Malcantone, Aranno, Arogno, Bioggio (limitatamente alla frazione di Iseo),
-Bogno, Cademario, Capriasca, Certara, Cimadera, Miglieglia, Monteceneri (limitatamente alla
-frazione di Medeglia), Rovio e Valcolla.
+Cademario, Capriasca, Lugano (limitatamente ai comprensori degli ex comuni di Bogno, Certara,
+Cimadera e Valcolla), Miglieglia, Monteceneri (limitatamente alla frazione di Medeglia) e Rovio.
 Distretto di Locarno: Brione Verzasca, Centovalli, Corippo, Cugnasco-Gerra (limitatamente alla
-frazione di Gerra Valle), Frasco, Gambarogno (limitatamente alla frazione di Indemini), Gresso,
-Isorno, Lavertezzo (limitatamente alla frazione di Valle), Mergoscia, Mosogno, Onsernone,
-Sonogno, Vergeletto e Vogorno.
+frazione di Gerra Valle), Frasco, Gambarogno (limitatamente alla frazione di Indemini), Lavertezzo
+(limitatamente alla frazione di Valle), Mergoscia, Onsernone, Sonogno e Vogorno.
 Distretto di Vallemaggia: Avegno Gordevio, Bosco Gurin, Campo Vallemaggia, Cerentino, Cevio,
 Lavizzara, Linescio e Maggia.
-Distretto di Bellinzona: Isone, Pianezzo e Sant’Antonio.
-Distretto di Blenio: Acquarossa, Blenio, Ludiano, Malvaglia e Semione.
-Distretto di Leventina: Airolo, Anzonico, Bedretto, Bodio, Calpiogna, Campello, Cavagnago,
-Chironico, Dalpe, Faido, Giornico, Mairengo, Osco, Personico, Pollegio, Prato Leventina, Quinto e
-Sobrio.
+Distretto di Bellinzona: Bellinzona (limitatamente ai comprensori degli ex comuni di Pianezzo e
+Sant’Antonio) e Isone.
+Distretto di Blenio: Acquarossa, Blenio, Serravalle.
+Distretto di Leventina: Airolo, Bedretto, Bodio, Dalpe, Faido, Giornico, Personico, Pollegio, Prato
+Leventina e Quinto.
 38
 
 Art. 26-28 ...
@@ -516,23 +518,18 @@ inoltre:
 
 dove:
 ak
-Hk
-37
-
 = altitudine del CB
+Hk
 = altitudine del nucleo abitato sito alla quota maggiore
-
-Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedente modifica: BU 2005,
-450.
-38
-Art. abrogati dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
-39
-Art. modificato dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 430; precedenti modifiche: BU
-2005, 450; BU 2011, 119.
-
 hk
 = altitudine del nucleo abitato sito alla quota minore
 Calcolo del fattore relativo all’altitudine del CB:
+38
+
+Art. abrogati dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
+Art. modificato dal R 26.10.2016; in vigore dal 28.10.2016 - BU 2016, 430; precedenti modifiche: BU
+2005, 450; BU 2011, 119.
+39
 
 dove:
 fk
@@ -591,6 +588,8 @@ segretario.
 La commissione è composta di:
 a) 5 rappresentanti dei comuni;
 b) 4 rappresentanti dello Stato.
+2Nella designazione dei rappresentanti dei comuni si tiene conto di un’equa distribuzione fra i
+comuni che finanziano i fondi di perequazione e i comuni che ne beneficiano.
 40
 
 Nota marginale modificata dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119.
@@ -598,16 +597,12 @@ Art. modificato dal R 1.3.2011; in vigore dal 4.3.2011 - BU 2011, 119; precedent
 450; BU 2008, 527.
 41
 
-2Nella designazione dei rappresentanti dei comuni si tiene conto di un’equa distribuzione fra i
-
-comuni che finanziano i fondi di perequazione e i comuni che ne beneficiano.
 Facoltà del presidente
 Art. 33
 Il presidente della commissione ha inoltre la facoltà:
 a) di chiamare ai lavori commissionali, quando se ne presenti l’opportunità e a titolo consultivo,
 anche altre persone;
 b) di indire sopralluoghi o sedute fuori sede, quando le singole pratiche lo esigono.
-
 Compiti
 42
 1La commissione dà il proprio preavviso al Consiglio di Stato:
