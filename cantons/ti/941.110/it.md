@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.110"
 title: "Regolamento della legge sul turismo"
 lang: "it"
-version: "2016-02-19"
-source: "https://www.lexfind.ch/tolv/121401/it"
+version: "2017-07-14"
+source: "https://www.lexfind.ch/tolv/121405/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21945"
 format: "pdf"
 ---
@@ -20,6 +20,7 @@ Capitolo primo
 Competenze
 
 Competenze USE (art. 13 lett. d, f LTur)
+1
 Art. 1
 I seguenti compiti sono delegati all’Ufficio per lo sviluppo economico (USE):
 a) stanziare annualmente il contributo all’Agenzia turistica ticinese SA (ATT) in base al piano
@@ -27,17 +28,22 @@ strategico e finanziario quadriennale, aggiornato annualmente;
 b) valutare le richieste di sussidio;
 c) concedere gli aiuti finanziari fino a un importo massimo di fr. 500'000.– per singolo aiuto
 finanziario e stabilire l’importo, la forma, le condizioni, gli oneri, l’ammortamento e le eventuali
-garanzie e/o contropartite richieste al beneficiario.
+garanzie e/o contropartite richieste al beneficiario;
+d) decidere la restituzione degli aiuti finanziari di cui alla lett. c);
+e) emanare la direttiva sui contenuti minimi del rapporto dell’organo di controllo esterno delle
+Organizzazioni turistiche regionali (OTR).
 Competenze UAC (art. 13 lett. d, f e art. 36 LTur)
+2
 Art. 2
 I seguenti compiti sono delegati all’Ufficio dell’amministrazione e del controlling (UAC):
-a) erogare il contributo all’ATT, in sei rate annue;
-b) erogare gli aiuti finanziari ai sensi della legge;
-c) monitorare e, se necessario, istruire le pratiche per la restituzione dei sussidi concessi ai
+a) versare il contributo all’ATT, di regola in sei rate annue;
+b) eseguire le operazioni di gestione relative al versamento e, in caso di mutui, al rimborso dei
+sussidi ai sensi della legge;
+c) sottoscrivere i contratti di mutuo;
+d) monitorare e, se necessario, istruire le pratiche per la restituzione dei sussidi concessi ai
 sensi dell’art. 34 LTur;
-d) comminare ai sensi dell’art. 36 LTur le sanzioni previste per infrazioni agli art. 20, 21 cpv. 3, 5
-e 6 e art. 23 LTur, dopo l’istruzione delle procedure da parte delle Organizzazioni turistiche
-regionali (OTR).
+e) comminare ai sensi dell’art. 36 LTur le sanzioni previste per infrazioni agli art. 20, 21 cpv. 3, 5
+e 6 e art. 23 LTur, dopo l’istruzione delle procedure da parte delle OTR.
 Competenze SPA (art. 13 lett. i LTur)
 Art. 3
 La Sezione polizia amministrativa (SPA) è l’autorità competente per il prelevamento e il
@@ -48,7 +54,7 @@ Competenze SF (art. 13 lett. j LTur)
 Art. 4
 quota parte della tassa cantonale sulle case da gioco, pari allo 0.9% del prodotto lordo.
 2Il versamento è effettuato quattro volte all’anno sulla base dei dati finanziari intimati al Cantone
-1
+3
 dalla Commissione federale delle case da gioco.
 Competenze OTR (art. 36 LTur)
 Art. 5
@@ -56,16 +62,20 @@ Le OTR sono le autorità competenti per l’istruzione delle procedure contravve
 previste per infrazioni agli art. 20, 21 cpv. 3, 5 e 6 e art. 23 LTur.
 Capitolo secondo
 Organizzazione
+
+1
+
+Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+Art. modificato dal R 11.7.2017; in vigore dal 14.7.2017 - BU 2017, 212.
+3
+Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
+2
+
 Azionisti ATT (art. 7 cpv. 3 LTur)
 Art. 6
 Le tre associazioni di categoria che possono detenere azioni dell’ATT sono
 Hotelleriesuisse Ticino, GastroTicino (Federazione Esercenti Albergatori Ticino) e Associazione
 Campeggi Ticinesi.
-
-1
-
-Cpv. modificato dal R 17.2.2016; in vigore dal 19.2.2016 - BU 2016, 90.
-
 Consiglio d’amministrazione ATT (art. 10 cpv. 5 LTur)
 Art. 7
 Il Consiglio di Stato ha diritto di delegare quali suoi rappresentanti due persone nel
@@ -121,9 +131,10 @@ criteri uniformi d’imposizione nel loro comprensorio o in zone particolari del
 delle condizioni di cui all’art. 21 cpv. 5 LTur.
 2Il proprietario e l’ospite di appartamenti e di case di vacanze sottoposti all’importo annuale fisso
 sono tenuti a versare la tassa all’OTR entro il 30 aprile dell’anno di tassazione.
-3I proprietari di appartamenti o case di vacanza sono tenuti a permettere alle persone designate
-dalle OTR di procedere con eventuali controlli riguardanti il numero dei posti letto.
 
+3I proprietari di appartamenti o case di vacanza sono tenuti a permettere alle persone designate
+
+dalle OTR di procedere con eventuali controlli riguardanti il numero dei posti letto.
 Tassa di promozione (art. 14 cpv. 2 lett. l LTur)
 Art. 14
 Le OTR sono tenute a riversare almeno trimestralmente all’ATT il 20% della tassa di
@@ -181,6 +192,7 @@ a garanzia esclusiva del rimborso del mutuo concesso.
 valore di reddito del progetto sussidiato.
 Capitolo sesto
 Disposizioni finali
+
 Abrogazione
 Art. 22
 
