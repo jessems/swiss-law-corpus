@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170101-it-pdf-a.pdf"
+version: "2017-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle categorie speciali di aeromobili
 748.941
 
 (OACS)1
-del 24 novembre 1994 (Stato 1° gennaio 2017)
+del 24 novembre 1994 (Stato 18 luglio 2017)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC)2,
@@ -510,18 +510,15 @@ a titolo complementare le disposizioni della presente ordinanza.
 
 2 Agli aeromodelli si applicano le norme di circolazione seguenti:
 
-a.
-
-dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
+a.36 dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
 SERA.3101, 3115, 3120 e 3145;
-
 b.
 
 a titolo complementare le disposizioni della presente ordinanza.
 
 Sezione 7:
 Aeromobili senza occupanti, di peso inferiore o uguale a 30 kg
-Art. 14b36
+Art. 14b37
 
 Norme di circolazione
 
@@ -529,35 +526,36 @@ Norme di circolazione
 
 eccezione delle disposizioni sulle quote minime di volo, le norme di circolazione
 seguenti:
-a.
 
 35
 36
+37
 
 8
 
-in primo luogo le norme di cui al regolamento di esecuzione (UE)
-n. 923/2012;
 Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
 circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+La correzione del 18 lug. 2017 concerne soltanto il testo francese (RU 2017 3737).
 Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
 circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
 
 Categorie speciali di aeromobili. O del DATEC
 
-b.
-
 748.941
+
+a.
+
+in primo luogo le norme di cui al regolamento di esecuzione (UE)
+n. 923/2012;
+
+b.
 
 a titolo complementare le disposizioni della presente ordinanza.
 
 2 Agli aeromodelli si applicano le norme di circolazione seguenti:
 
-a.
-
-dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
+a.38 dal regolamento di esecuzione (UE) n. 923/2012, esclusivamente le norme
 SERA.3101, 3115, 3120 e 3145;
-
 b.
 
 a titolo complementare le disposizioni della presente ordinanza.
@@ -575,7 +573,7 @@ b.
 
 ad una distanza inferiore a 3 km dalle piste di un aerodromo civile o militare.
 
-Art. 1637
+Art. 1639
 
 Restrizioni per palloni liberi senza occupanti
 
@@ -614,23 +612,21 @@ d.
 
 i palloni non possono essere legati l’uno all’altro.
 
-Art. 1738
+Art. 1740
 
 Restrizioni per aeromodelli
 
 1 Chi utilizza un aeromodello fino a 30 kg di peso deve mantenere costantemente un
 
-contatto visivo diretto con l’aeromobile e assicurarne la guida in qualsiasi momento.39
+contatto visivo diretto con l’aeromobile e assicurarne la guida in qualsiasi momento.41
 2 È proibito utilizzare aeromodelli il cui peso è compreso tra 0,5 e 30 kg:
 
-a.
-
-37
 38
 39
+40
+41
 
-ad una distanza inferiore a 5 km dalle piste di un aerodromo civile o militare;
-
+La correzione del 18 lug. 2017 concerne soltanto il testo francese (RU 2017 3737).
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
@@ -641,14 +637,17 @@ Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1�
 9
 
 748.941
+a.
 
 Aviazione
 
-b.40 nelle CTR attive, ad un’altezza superiore a 150 m sopra il suolo;
-c.41 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
+ad una distanza inferiore a 5 km dalle piste di un aerodromo civile o militare;
+
+b.42 nelle CTR attive, ad un’altezza superiore a 150 m sopra il suolo;
+c.43 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
 sempre che non si tratti di manifestazioni aeronautiche pubbliche ai sensi
 dell’articolo 4.
-Art. 1842
+Art. 1844
 
 Eccezioni alle restrizioni
 
@@ -663,7 +662,7 @@ della circolazione aerea, d’intesa con la direzione dell’aerodromo,
 
 b.
 
-alle restrizioni previste agli articoli 15 lettera a, 16 capoverso 1 e 17 capoversi 1 e 2 lettera c: l’UFAC.43
+alle restrizioni previste agli articoli 15 lettera a, 16 capoverso 1 e 17 capoversi 1 e 2 lettera c: l’UFAC.45
 
 2 Tali eccezioni possono essere autorizzate solamente se gli altri utenti dello spazio
 
@@ -686,10 +685,10 @@ Assicurazione responsabilità civile
 una copertura assicurativa di almeno un milione di franchi.
 2 Tale copertura assicurativa non è necessaria per:
 
-40
-41
 42
 43
+44
+45
 
 10
 
@@ -702,9 +701,6 @@ b.
 
 i palloni frenati il cui carico utile è inferiore a 0,5 kg, la cui capacità è inferiore a 30 m3 e la cui altezza ascensionale è inferiore a 60 m;
 
-c.
-
-i palloni liberi il cui carico utile è inferiore a 0,5 kg e la cui capacità è inferiore a 30 m3;
 Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
 Introdotta dal n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
@@ -716,9 +712,13 @@ Nuovo testo giusta il n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1�
 
 Categorie speciali di aeromobili. O del DATEC
 
-d.
-
 748.941
+
+c.
+
+i palloni liberi il cui carico utile è inferiore a 0,5 kg e la cui capacità è inferiore a 30 m3;
+
+d.
 
 gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
@@ -726,7 +726,7 @@ gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
 responsabilità civile.
 
-Sezione 7a:44 Ammissione del tipo di aeromodelli
+Sezione 7a:46 Ammissione del tipo di aeromodelli
 Art. 20a
 
 Ammissione del tipo di aeromodelli
@@ -735,10 +735,10 @@ Ammissione del tipo di aeromodelli
 2 La procedura di ammissione e le esigenze di navigabilità si basano per analogia
 
 sugli articoli 9 capoversi 1 e 2 e 10 dell’ordinanza del DATEC del 18 settembre
-199545 concernente la navigabilità degli aeromobili.
+199547 concernente la navigabilità degli aeromobili.
 
-Sezione 7b:46 Disposizione penale
-Art. 20b47
+Sezione 7b:48 Disposizione penale
+Art. 20b49
 Chi viola uno degli obblighi di cui all’articolo 10 è punito in virtù dell’articolo 91
 capoverso 1 lettera i LNA.
 
@@ -748,27 +748,21 @@ Art. 21
 Diritto previgente: abrogazione
 
 Sono abrogate:
-a.
 
-l’ordinanza del 14 marzo 198848 sugli alianti da pendio e taluni altri aeromobili;
-
-b.
-
-l’ordinanza del 14 marzo 198849 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
-
-Art. 22
-
-Diritto vigente: modifica
-
-…50
-
-44
-45
 46
 47
 48
 49
 50
+51
+
+a.
+
+l’ordinanza del 14 marzo 198850 sugli alianti da pendio e taluni altri aeromobili;
+
+b.
+
+l’ordinanza del 14 marzo 198851 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
 
 Introdotta dal n. I dell’O del DATEC del 10 ago. 2016, in vigore dal 1° gen. 2017
 (RU 2016 2999).
@@ -778,14 +772,18 @@ Originaria sez. 7a. Introdotta dal n. I 8 dell’O del DATEC del 4 mar. 2011, in
 Originario art. 20a.
 [RU 1988 549]
 [RU 1988 554, 1992 548]
-Le mod. possono essere consultate alla RU 1994 3076.
 
 11
 
 748.941
-Art. 23
+Art. 22
 
 Aviazione
+
+Diritto vigente: modifica
+
+…52
+Art. 23
 
 Disposizione transitoria
 
@@ -797,4 +795,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
+52
+
 12
+
+Le mod. possono essere consultate alla RU 1994 3076.
