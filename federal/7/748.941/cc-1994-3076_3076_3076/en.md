@@ -4,8 +4,8 @@ sr: "748.941"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170101-en-pdf-a.pdf"
+version: "2017-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/en/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-en-pdf-a.pdf"
 format: "pdf"
 ---
 
