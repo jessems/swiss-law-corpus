@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales (OACS)"
 short: "OACS"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170101-fr-pdf-a.pdf"
+version: "2017-07-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20170718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20170718-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les aéronefs de catégories spéciales
 748.941
 
 (OACS)1
-du 24 novembre 1994 (Etat le 1er janvier 2017)
+du 24 novembre 1994 (Etat le 18 juillet 2017)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC)2,
@@ -539,11 +539,8 @@ b.
 
 2 Les règles de l’air suivantes s’appliquent aux modèles réduits d’aéronefs:
 
-a.
-
-les règles figurant dans le règlement d’exécution (UE) no 923/2012 à
-l’exception des règles SERA.3101, 3115, 3120 et 3145;
-
+a.36 exclusivement les règles SERA.3101, 3115, 3120 et 3145 figurant dans le
+règlement d’exécution (UE) no 923/2012;
 b.
 
 à titre complémentaire les règles figurant dans la présente ordonnance.
@@ -552,7 +549,7 @@ Section 7
 
 Aéronefs sans occupants, d’un poids allant jusqu’à 30 kg
 
-Art. 14b36
+Art. 14b37
 
 Règles de l’air
 
@@ -560,6 +557,13 @@ Règles de l’air
 
 n’excédant pas 30 kg, sauf en ce qui concerne les prescriptions sur les hauteurs
 minimales de vol:
+
+35
+36
+37
+
+8
+
 a.
 
 en premier lieu les règles figurant dans le règlement d’exécution (UE)
@@ -569,14 +573,9 @@ b.
 
 à titre complémentaire les règles figurant dans la présente ordonnance.
 
-2 Les règles de l’air suivantes s’appliquent aux modèles réduits d’aéronefs:
-35
-36
-
-8
-
 Introduit par l’app. 2 de l’O du DETEC du 20 mai 2015 concernant les règles de l’air
 applicables aux aéronefs, en vigueur depuis le 15 juin 2015 (RO 2015 1643).
+Erratum du 18 juil. 2017 (RO 2017 3737).
 Introduit par l’app. 2 de l’O du DETEC du 20 mai 2015 concernant les règles de l’air
 applicables aux aéronefs, en vigueur depuis le 15 juin 2015 (RO 2015 1643).
 
@@ -584,11 +583,10 @@ Aéronefs de catégories spéciales. O du DETEC
 
 748.941
 
-a.
+2 Les règles de l’air suivantes s’appliquent aux modèles réduits d’aéronefs:
 
-les règles figurant dans le règlement d’exécution (UE) no 923/2012 à
-l’exception des règles SERA.3101, 3115, 3120 et 3145;
-
+a.38 exclusivement les règles SERA.3101, 3115, 3120 et 3145 figurant dans le
+règlement d’exécution (UE) no 923/2012;
 b.
 
 à titre complémentaire les règles figurant dans la présente ordonnance.
@@ -608,7 +606,7 @@ b.
 
 à une distance de moins de 3 km des pistes d’un aérodrome civil ou militaire.
 
-Art. 1637
+Art. 1639
 
 Restrictions applicables aux ballons libres
 
@@ -646,22 +644,21 @@ d.
 
 des ballons attachés les uns aux autres.
 
-Art. 1738
+Art. 1740
 
 Restrictions applicables aux modèles réduits d’aéronefs
 
 1 Celui qui utilise un modèle réduit d’aéronefs d’un poids allant jusqu’à 30 kg doit
 
 avoir constamment un contact visuel direct avec celui-ci et pouvoir en assurer la
-conduite en tout temps.39
-2 Il est interdit d’utiliser des modèles réduits d’aéronefs d’un poids compris entre 0,5
+conduite en tout temps.41
 
-et 30 kg:
-
-37
 38
 39
+40
+41
 
+Erratum du 18 juil. 2017 (RO 2017 3737).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2009, en vigueur depuis le
@@ -672,16 +669,20 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur de
 9
 
 748.941
-a.
 
 Aviation
 
+2 Il est interdit d’utiliser des modèles réduits d’aéronefs d’un poids compris entre 0,5
+
+et 30 kg:
+a.
+
 à une distance de moins de 5 km des pistes d’un aérodrome civil ou militaire;
 
-b.40 dans les CTR actives, s’ils dépassent une hauteur de 150 m au-dessus du sol;
-c.41 à moins de 100 m de rassemblements de personnes en plein air autres que les
+b.42 dans les CTR actives, s’ils dépassent une hauteur de 150 m au-dessus du sol;
+c.43 à moins de 100 m de rassemblements de personnes en plein air autres que les
 manifestations publiques d’aviation mentionnées à l’art. 4.
-Art. 1842
+Art. 1844
 
 Exceptions aux restrictions
 
@@ -698,7 +699,7 @@ aérienne,
 b.
 
 restrictions visées aux art. 15, let. a, 16, al. 1, et 17, al. 1 et 2, let. c: par
-l’OFAC.43
+l’OFAC.45
 
 2 De telles exceptions ne peuvent être autorisées que si elles ne mettent pas en dan-
 
@@ -721,22 +722,17 @@ Assurance responsabilité civile
 rance responsabilité civile d’une somme de 1 million de francs au moins.
 2 La couverture de la responsabilité civile n’est pas nécessaire pour:
 
-40
-41
+a.
+
 42
 43
+44
+45
 
 10
 
-a.
-
 les cerfs-volants et les parachutes ascensionnels dont le poids est inférieur à
 1 kg et la hauteur ascensionnelle inférieure à 60 m;
-
-b.
-
-les ballons captifs dont la charge utile est inférieure à 0,5 kg, la capacité
-inférieure à 30 m3 et la hauteur ascensionnelle inférieure à 60 m;
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
@@ -751,6 +747,11 @@ Aéronefs de catégories spéciales. O du DETEC
 
 748.941
 
+b.
+
+les ballons captifs dont la charge utile est inférieure à 0,5 kg, la capacité
+inférieure à 30 m3 et la hauteur ascensionnelle inférieure à 60 m;
+
 c.
 
 les ballons libres dont la charge utile est inférieure à 0,5 kg et la capacité
@@ -764,7 +765,7 @@ les modèles réduits d’aéronefs dont le poids est inférieur à 0,5 kg.
 
 sabilité civile.
 
-Section 7a44
+Section 7a46
 Art. 20a
 
 Certification de type des modèles réduits d’aéronefs
@@ -775,10 +776,10 @@ Certification de type des modèles réduits d’aéronefs
 de l’OFAC.
 2 La procédure de certification et les exigences de navigabilité sont régies par les art.
 
-9, al. 1 et 2, et 10 de l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs45.
+9, al. 1 et 2, et 10 de l’ordonnance du DETEC du 18 septembre 1995 sur la navigabilité des aéronefs47.
 
-Section 7b46 Disposition pénale
-Art. 20b47
+Section 7b48 Disposition pénale
+Art. 20b49
 Quiconque enfreint l’une des obligations prévues à l’art. 10 est puni conformément à
 l’art. 91, al. 1, let. i, LA.
 
@@ -792,22 +793,22 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-44
-45
 46
 47
 48
 49
+50
+51
 
 a.
 
 l’ordonnance du 14 mars 1988 sur les planeurs de pente et certains autres
-aéronefs48;
+aéronefs50;
 
 b.
 
 l’ordonnance du 14 mars 1988 sur les restrictions applicables à certains
-appareils volants et projectiles49.
+appareils volants et projectiles51.
 
 Introduite par le ch. I de l’O du DETEC du 10 août 2016, en vigueur depuis le
 1er janv. 2017 (RO 2016 2999).
@@ -827,7 +828,7 @@ Aviation
 
 Modification du droit en vigueur
 
-…50
+…52
 Art. 23
 
 Disposition transitoire
@@ -840,7 +841,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-50
+52
 
 12
 
