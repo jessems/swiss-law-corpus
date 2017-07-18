@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170708/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170708-de-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 8. Juli 2017)
+vom 21. Oktober 2014 (Stand am 19. Juli 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -207,8 +207,8 @@ Durchführungsbeschluss Durchführungsbeschluss 2014/709/EU der Kommission vom
 Bekämpfung der Afrikanischen Schweinepest in bestimmten
 Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses
 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/1196, ABl. L 172 vom
-5.7.2017, S. 18.
+durch Durchführungsbeschluss (EU) 2017/1265, ABl. L 182 vom
+13.7.2017, S.42.
 
 1
 
@@ -236,8 +236,8 @@ Polen
 
 4
 
-Fassung gemäss Ziff. I der V des BLV vom 7. Juli 2017, in Kraft seit 8. Juli 2017
-(AS 2017 3681).
+Fassung gemäss Ziff. I der V des BLV vom 17. Juli 2017, in Kraft seit 19. Juli 2017
+(AS 2017 3739).
 
 Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
 Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
