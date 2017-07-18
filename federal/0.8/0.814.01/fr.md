@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2013-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20131003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20131003-fr-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20170719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20170719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 23 septembre 19931
 Instrument de ratification déposé par la Suisse le 10 décembre 1993
 Entrée en vigueur pour la Suisse le 21 mars 1994
 
-(Etat le 3
+(Etat le 19
 
-octobre 2013)
+juillet 2017)
 
 Les Parties à la présente Convention,
 conscientes que les changements du climat de la planète et leurs effets néfastes sont
@@ -46,10 +46,15 @@ efficace et appropriée, selon leurs responsabilités communes mais différenci�
 leurs capacités respectives et leur situation sociale et économique,
 rappelant les dispositions pertinentes de la Déclaration de la Conférence des Nations
 Unies sur l’environnement adoptée à Stockholm le 16 juin 1972,
+rappelant que, conformément à la Charte des Nations Unies2 et aux principes du
+droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur propre politique d’environnement et de développement, et ont le
+devoir de faire en sorte que les activités exercées dans les limites de leur juridiction
 
 RO 1994 1052
 1
 RO 1994 1051
+2
+RS 0.120
 
 1
 
@@ -57,9 +62,6 @@ RO 1994 1051
 
 Protection de l’équilibre écologique
 
-rappelant que, conformément à la Charte des Nations Unies2 et aux principes du
-droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur propre politique d’environnement et de développement, et ont le
-devoir de faire en sorte que les activités exercées dans les limites de leur juridiction
 ou sous leur contrôle ne causent pas de dommage à l’environnement dans d’autres
 Etats ou dans des régions ne relevant d’aucune juridiction nationale,
 réaffirmant que le principe de la souveraineté des Etats doit présider à la coopération
@@ -84,23 +86,6 @@ conscientes des utiles travaux d’analyse menés par nombre d’Etats sur les c
 météorologique mondiale, le Programme des Nations Unies pour l’environnement et
 d’autres organes, organisations et organismes des Nations Unies, ainsi que par
 d’autres organismes internationaux et intergouvernementaux, à l’échange des résultats de la recherche scientifique et à la coordination de la recherche,
-
-2
-3
-4
-5
-
-2
-
-RS 0.120
-RS 0.814.02
-RS 0.814.021
-RO 1993 1078
-
-Changements climatiques
-
-0.814.01
-
 conscientes que les mesures permettant de comprendre les changements climatiques
 et d’y faire face auront une efficacité pour l’environnement et une efficacité sociale
 et économique maximales si elles se fondent sur les considérations scientifiques,
@@ -109,6 +94,20 @@ lumière des nouveaux progrès réalisés dans ces domaines,
 sachant que diverses mesures prises pour faire face aux changements climatiques
 peuvent trouver en elles-mêmes leur justification économique et peuvent aussi
 contribuer à résoudre d’autres problèmes d’environnement,
+3
+4
+5
+
+2
+
+RS 0.814.02
+RS 0.814.021
+RO 1993 1078
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
 sachant également que les pays développés doivent agir immédiatement et avec
 souplesse sur la base de priorités clairement définies, ce qui constituera une première
 étape vers des stratégies d’ensemble aux niveaux mondial, national et éventuellement régional, ces stratégies de riposte devant tenir compte de tous les gaz à effet de
@@ -133,12 +132,7 @@ des technologies nouvelles dans des conditions avantageuses du point de vue éco
 résolues à préserver le système climatique pour les générations présentes et futures,
 sont convenues de ce qui suit:
 
-3
-
-0.814.01
 Art. 1
-
-Protection de l’équilibre écologique
 
 Définitions
 
@@ -155,8 +149,14 @@ bien-être de l’homme.
 
 On entend par «changements climatiques» des changements de climat qui
 sont attribués directement ou indirectement à une activité humaine altérant la
-composition de l’atmosphère mondiale et qui viennent s’ajouter à la variabilité naturelle du climat observée au cours de périodes comparables.
 
+3
+
+0.814.01
+
+Protection de l’équilibre écologique
+
+composition de l’atmosphère mondiale et qui viennent s’ajouter à la variabilité naturelle du climat observée au cours de périodes comparables.
 3.
 
 On entend par «système climatique» un ensemble englobant l’atmosphère,
@@ -197,19 +197,11 @@ Art. 2
 
 Objectif
 
-L’objectif ultime de la présente Convention et de tous instruments juridiques
-connexes que la Conférence des Parties pourrait adopter est de stabiliser, conformément aux dispositions pertinentes de la Convention, les concentrations de gaz à effet
-de serre dans l’atmosphère à un niveau qui empêche toute perturbation anthropique
+L’objectif ultime de la présente Convention et de tous instruments juridiques connexes que la Conférence des Parties pourrait adopter est de stabiliser, conformément
+aux dispositions pertinentes de la Convention, les concentrations de gaz à effet de
+serre dans l’atmosphère à un niveau qui empêche toute perturbation anthropique
 dangereuse du système climatique. Il conviendra d’atteindre ce niveau dans un délai
-suffisant pour que les écosystèmes puissent s’adapter naturellement aux change-
-
-4
-
-Changements climatiques
-
-0.814.01
-
-ments climatiques, que la production alimentaire ne soit pas menacée et que le
+suffisant pour que les écosystèmes puissent s’adapter naturellement aux changements climatiques, que la production alimentaire ne soit pas menacée et que le
 développement économique puisse se poursuivre d’une manière durable.
 Art. 3
 
@@ -220,12 +212,18 @@ appliquer les dispositions, les Parties se laisseront guider, entre autres, par 
 suit:
 1.
 
+4
+
 Il incombe aux Parties de préserver le système climatique dans l’intérêt des
 générations présentes et futures, sur la base de l’équité et en fonction de
 leurs responsabilités communes mais différenciées et de leurs capacités respectives. Il appartient, en conséquence, aux pays développés Parties d’être à
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
 l’avant-garde de la lutte contre les changements climatiques et leurs effets
 néfastes.
-
 2.
 
 Il convient de tenir pleinement compte des besoins spécifiques et de la situation spéciale des pays en développement Parties, notamment de ceux qui
@@ -261,31 +259,31 @@ Il appartient aux Parties de travailler de concert à un système économique
 international qui soit porteur et ouvert et qui mène à une croissance économique et à un développement durables de toutes les Parties, en particulier
 des pays en développement Parties, pour leur permettre de mieux s’attaquer
 aux problèmes posés par les changements climatiques. Il convient d’éviter
+que les mesures prises pour lutter contre les changements climatiques, y
+compris les mesures unilatérales, constituent un moyen d’imposer des discriminations arbitraires ou injustifiables sur le plan du commerce international, ou des entraves déguisées à ce commerce.
+
+Art. 4
+
+Engagements
+
+1. Toutes les Parties, tenant compte de leurs responsabilités communes mais différenciées et de la spécificité de leurs priorités nationales et régionales de développement, de leurs objectifs et de leur situation:
+a)
+
+établissent, mettent à jour périodiquement, publient et mettent à la disposition de la Conférence des Parties, conformément à l’art. 12, des inventaires
 5
 
 0.814.01
 
 Protection de l’équilibre écologique
 
-que les mesures prises pour lutter contre les changements climatiques, y
-compris les mesures unilatérales, constituent un moyen d’imposer des discriminations arbitraires ou injustifiables sur le plan du commerce international, ou des entraves déguisées à ce commerce.
-Art. 4
-
-Engagements
-
-1. Toutes les Parties, tenant compte de leurs responsabilités communes mais différenciées et de la spécificité de leurs priorités nationales et régionales de développement, de leurs objectifs et de leur situation:
-
-6
-
-6
-
-a)
-
-établissent, mettent à jour périodiquement, publient et mettent à la disposition de la Conférence des Parties, conformément à l’art. 12, des inventaires
 nationaux des émissions anthropiques par leurs sources et de l’absorption par
 leurs puits de tous les gaz à effet de serre non réglementés par le Protocole
 de Montréal6, en recourant à des méthodes comparables qui seront
 approuvées par la Conférence des Parties;
+
+6
+
+6
 
 b)
 
@@ -321,16 +319,11 @@ la désertification, notamment en Afrique, et par les inondations;
 f)
 
 tiennent compte, dans la mesure du possible, des considérations liées aux
-changements climatiques dans leurs politiques et actions sociales, économiques et environnementales et utilisent des méthodes appropriées, par exemRS 0.814.021
-
-Changements climatiques
-
-0.814.01
-
-ple des études d’impact, formulées et définies sur le plan national, pour
+changements climatiques dans leurs politiques et actions sociales, économiques et environnementales et utilisent des méthodes appropriées, par exemple des études d’impact, formulées et définies sur le plan national, pour
 réduire au minimum les effets – préjudiciables à l’économie, à la santé
 publique et à la qualité de l’environnement – des projets ou mesures qu’elles
 entreprennent en vue d’atténuer les changements climatiques ou de s’y adapter;
+
 g)
 
 encouragent et soutiennent par leur coopération les travaux de recherche
@@ -340,6 +333,12 @@ système climatique permettant de mieux comprendre les causes, les effets,
 l’ampleur et l’échelonnement dans le temps des changements climatiques,
 ainsi que les conséquences économiques et sociales des diverses stratégies
 de riposte, et de réduire et dissiper les incertitudes qui subsistent à cet égard;
+
+RS 0.814.021
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
 
 h)
 
@@ -360,9 +359,10 @@ l’application, conformément à l’art.12.
 
 2. Les pays développés Parties et les autres Parties figurant à l’annexe 1 prennent
 les engagements spécifiques prévus ci-après:
-a)
 
 7
+
+a)
 
 chacune de ces Parties adopte des politiques nationales7 et prend en conséquence les mesures voulues pour atténuer les changements climatiques en
 limitant ses émissions anthropiques de gaz à effet de serre et en protégeant et
@@ -371,24 +371,14 @@ mesures démontreront que les pays développés prennent l’initiative de modif
 l’objectif de la Convention, reconnaissant que le retour, d’ici à la fin de la
 présente décennie, aux niveaux antérieurs d’émissions anthropiques de
 dioxyde de carbone et d’autres gaz à effet de serre non réglementés par le
-Protocole de Montréal contribuerait à une telle modification et, tenant compte des différences entre ces Parties quant à leur point de départ et à leur approche, à leur structure économique et à leur base de ressources, de la nécessité de maintenir une croissance économique forte et durable, des technologies disponibles et des autres circonstances propres à chaque cas, ainsi
+Protocole de Montréal contribuerait à une telle modification et, tenant
+compte des différences entre ces Parties quant à leur point de départ et à leur
+approche, à leur structure économique et à leur base de ressources, de la nécessité de maintenir une croissance économique forte et durable, des technologies disponibles et des autres circonstances propres à chaque cas, ainsi
 que de la nécessité pour chacune de ces Parties de contribuer de façon
 appropriée et équitable à l’effort entrepris à l’échelle mondiale pour atteindre
 cet objectif. Ces Parties peuvent appliquer de telles politiques et mesures en
-
-Ce terme s’entend aussi des politiques et mesures adoptées par les organisations
-d’intégration économique régionale.
-
-7
-
-0.814.01
-
-Protection de l’équilibre écologique
-
 association avec d’autres Parties et aider d’autres Parties à contribuer à
 l’objectif de la Convention, en particulier à celui du présent alinéa;
-
-8
 
 b)
 
@@ -402,8 +392,17 @@ Protocole de Montréal, pour la période visée à l’al. a), dans le but de ra
 individuellement ou conjointement à leurs niveaux de 1990 les émissions
 anthropiques de dioxyde de carbone et d’autres gaz à effet de serre non
 réglementés par le Protocole de Montréal. La Conférence des Parties passera
-ces informations en revue, à sa première session puis à intervalles périodiques, conformément à l’art. 7;
 
+Ce terme s’entend aussi des politiques et mesures adoptées par les organisations
+d’intégration économique régionale.
+
+7
+
+0.814.01
+
+Protection de l’équilibre écologique
+
+ces informations en revue, à sa première session puis à intervalles périodiques, conformément à l’art. 7;
 c)
 
 il conviendra que le calcul, aux fins de l’al. b), des quantités de gaz à effet de
@@ -441,11 +440,7 @@ tard, les informations disponibles afin de statuer sur les modifications qu’il
 aurait lieu d’apporter aux listes figurant aux annexes I et II, avec l’accord de
 la Partie intéressée;
 
-Changements climatiques
-
 g)
-
-0.814.01
 
 toute Partie ne figurant pas à l’annexe I pourra, dans son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment par la
 suite, notifier au Dépositaire son intention d’être liée par les dispositions des
@@ -460,6 +455,12 @@ de l’exécution de leurs obligations découlant de l’art. 12, par. 1. Ils fo
 technologie, les ressources financières en question, qui leur sont nécessaires pour
 couvrir la totalité des coûts supplémentaires convenus entraînés par l’application des
 mesures visées au par. 1 du présent article et sur lesquels un pays en développement
+8
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
 Partie se sera entendu avec l’entité ou les entités internationales visées à l’art. 11,
 conformément audit article. L’exécution de ces engagements tient compte du fait
 que les apports de fonds doivent être adéquats et prévisibles, ainsi que de l’importance d’un partage approprié de la charge entre les pays développés Parties.
@@ -477,17 +478,11 @@ transition vers une économie de marché, pour les mettre mieux à même de fair
 aux changements climatiques, une certaine latitude dans l’exécution de leurs engagements au titre du par. 2, notamment en ce qui concerne le niveau historique, qui
 sera choisi comme référence, des émissions anthropiques de gaz à effet de serre non
 réglementés par le Protocole de Montréal.
-7. La mesure dans laquelle les pays en développement Parties s’acquitteront effectivement de leurs engagements au titre de la Convention dépendra de l’exécution efficace pour les pays développés Parties de leurs propres engagements en ce qui
-concerne les ressources financières et le transfert de technologie et tiendra pleinement compte du fait que le développement économique et social et l’éradication de
-la pauvreté sont les priorités premières et essentielles des pays en développement
+7. La mesure dans laquelle les pays en développement Parties s’acquitteront effectivement de leurs engagements au titre de la Convention dépendra de l’exécution efficace pour les pays développés Parties de leurs propres engagements en ce qui concerne les ressources financières et le transfert de technologie et tiendra pleinement
+compte du fait que le développement économique et social et l’éradication de la
+pauvreté sont les priorités premières et essentielles des pays en développement
 Parties.
 8. Aux fins de l’exécution des engagements énoncés dans le présent article, les Parties étudient les mesures – concernant notamment le financement, l’assurance et le
-9
-
-0.814.01
-
-Protection de l’équilibre écologique
-
 transfert de technologie – qui doivent être prises dans le cadre de la Convention pour
 répondre aux besoins et préoccupations spécifiques des pays en développement Parties face aux effets néfastes des changements climatiques et à l’impact des mesures
 de riposte, notamment dans les pays suivants:
@@ -515,6 +510,11 @@ les pays ayant des zones sujettes à la sécheresse et à la désertification;
 f)
 
 les pays ayant des zones de forte pollution de l’atmosphère urbaine;
+9
+
+0.814.01
+
+Protection de l’équilibre écologique
 
 g)
 
@@ -549,16 +549,10 @@ Lorsqu’elles s’acquittent de leurs engagements en vertu de l’art. 4, par. 
 Parties:
 a)
 
-10
-
 soutiennent et, selon le cas, développent davantage les organisations ou les
 programmes et réseaux internationaux et intergouvernementaux dont le but
 est de définir, réaliser, évaluer et financer des travaux de recherche, de collecte de données et d’observation systématique, en tenant compte de la
 nécessité de limiter le plus possible les doubles emplois;
-
-Changements climatiques
-
-0.814.01
 
 b)
 
@@ -578,6 +572,12 @@ Education, formation et sensibilisation du public
 
 Lorsqu’elles s’acquittent de leurs engagements en vertu de l’art. 4, par. 1 i), les
 Parties:
+10
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
 a)
 
 s’emploient à encourager et à faciliter aux niveaux national et, le cas
@@ -587,7 +587,8 @@ i) l’élaboration et l’application de programmes d’éducation et de sensib
 ii) l’accès public aux informations concernant les changements climatiques
 et leurs effets,
 iii) la participation publique à l’examen des changements climatiques et de
-leurs effets et à la mise au point de mesures appropriées pour y faire face, et
+leurs effets et à la mise au point de mesures appropriées pour y faire
+face, et
 iv) la formation de personnel scientifique, technique et de gestion;
 
 b)
@@ -608,13 +609,6 @@ Conférence des Parties
 2. En tant qu’organe suprême de la présente Convention, la Conférence des Parties
 fait régulièrement le point de l’application de la Convention et de tous autres instruments juridiques connexes qu’elle pourrait adopter et prend, dans les limites de son
 mandat, les décisions nécessaires pour favoriser l’application effective de la Convention. A cet effet:
-
-11
-
-0.814.01
-
-Protection de l’équilibre écologique
-
 a)
 
 elle examine périodiquement les obligations des Parties et les arrangements
@@ -642,11 +636,16 @@ d)
 
 elle encourage et dirige, conformément à l’objectif et aux dispositions de la
 Convention, l’élaboration et le perfectionnement périodique de méthodes
+11
+
+0.814.01
+
+Protection de l’équilibre écologique
+
 comparables, dont conviendra la Conférence des Parties, visant notamment à
 inventorier les émissions de gaz à effet de serre par les sources et leur
 absorption par les puits, ainsi qu’à évaluer l’efficacité des mesures prises
 pour limiter ces émissions et renforcer l’absorption de ces gaz;
-
 e)
 
 elle évalue, sur la base de toutes les informations qui lui sont communiquées
@@ -656,8 +655,7 @@ l’objectif de la Convention;
 
 f)
 
-elle examine et adopte des rapports périodiques sur l’application de la
-Convention et en assure la publication;
+elle examine et adopte des rapports périodiques sur l’application de la Convention et en assure la publication;
 
 g)
 
@@ -671,8 +669,7 @@ l’art. 4, par. 3, 4 et 5, et à l’art. 11;
 
 i)
 
-elle crée les organes subsidiaires jugés nécessaires à l’application de la
-Convention;
+elle crée les organes subsidiaires jugés nécessaires à l’application de la Convention;
 
 j)
 
@@ -690,12 +687,6 @@ le cas échéant, elle sollicite et utilise les services et le concours des orga
 m) elle exerce les autres fonctions nécessaires pour atteindre l’objectif de la
 Convention, ainsi que toutes les autres fonctions qui lui sont conférées par la
 Convention.
-12
-
-Changements climatiques
-
-0.814.01
-
 3. La Conférence des Parties adopte, à sa première session, son propre règlement
 intérieur et ceux des organes subsidiaires créés en application de la Convention; lesdits règlements comprennent la procédure de prise de décisions applicable aux questions pour lesquelles la Convention ne prévoit pas déjà de procédure à cet égard.
 Cette procédure peut préciser la majorité requise pour l’adoption de telle ou telle
@@ -707,6 +698,13 @@ n’en décide autrement, tient des sessions ordinaires une fois par an.
 qu’elle juge nécessaire, ou si une Partie en fait la demande par écrit, à condition que
 cette demande soit appuyée par un tiers au moins des Parties, dans les six mois qui
 suivent sa communication aux Parties par le secrétariat.
+
+12
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
 6. L’Organisation des Nations Unies, les institutions spécialisées des Nations Unies
 et l’Agence internationale de l’énergie atomique, ainsi que tous Etats membres d’une
 de ces organisations ou observateurs auprès d’une de ces organisations qui ne sont
@@ -734,8 +732,7 @@ compiler et diffuser les rapports qu’il reçoit;
 c)
 
 sur demande, aider les Parties, et en particulier, parmi elles, les pays en
-développement, à compiler et diffuser les informations requises par la
-Convention;
+développement, à compiler et diffuser les informations requises par la Convention;
 
 d)
 
@@ -750,15 +747,11 @@ f)
 
 prendre, sous la supervision de la Conférence des Parties, les dispositions
 administratives et contractuelles que peut requérir l’accomplissement efficace de ses fonctions; et
-13
 
-0.814.01
 g)
 
-Protection de l’équilibre écologique
-
-exercer les autres fonctions de secrétariat qui lui sont dévolues par la
-Convention ou par l’un quelconque de ses protocoles, et toutes autres fonctions que la Conférence des Parties peut lui assigner.
+exercer les autres fonctions de secrétariat qui lui sont dévolues par la Convention ou par l’un quelconque de ses protocoles, et toutes autres fonctions
+que la Conférence des Parties peut lui assigner.
 
 3. A sa première session, la Conférence des Parties désignera un secrétariat permanent et prendra les dispositions voulues pour son fonctionnement.
 Art. 9
@@ -768,7 +761,15 @@ Organe subsidiaire de conseil scientifique et technologique
 1. Il est créé un organe subsidiaire de conseil scientifique et technologique, chargé
 de fournir en temps opportun à la Conférence des Parties et, le cas échéant, à ses
 autres organes subsidiaires des renseignements et des avis sur les aspects scientifiques et technologiques de la Convention. Cet organe, ouvert à la participation de
-toutes les Parties, est multidisciplinaire. Il est composé de représentants des gouvernements faisant autorité dans leur domaine de compétence. Il rend régulièrement
+toutes les Parties, est multidisciplinaire. Il est composé de représentants des gouver-
+
+13
+
+0.814.01
+
+Protection de l’équilibre écologique
+
+nements faisant autorité dans leur domaine de compétence. Il rend régulièrement
 compte de tous les aspects de ses travaux à la Conférence des Parties.
 2. L’organe, agissant sous l’autorité de la Conférence des Parties et s’appuyant sur
 les travaux des organes internationaux compétents, a pour fonctions:
@@ -804,13 +805,6 @@ Organe subsidiaire de mise en œuvre
 1. Il est créé un organe subsidiaire de mise en œuvre, chargé d’aider la Conférence
 des Parties à suivre et évaluer l’application effective de la Convention. Cet organe,
 ouvert à la participation de toutes les Parties, est composé de représentants des gouvernements, experts dans le domaine des changements climatiques. Il rend régulièrement compte de tous les aspects de ses travaux à la Conférence des Parties.
-
-14
-
-Changements climatiques
-
-0.814.01
-
 2. L’organe, agissant sous l’autorité de la Conférence des Parties, a pour fonctions:
 a)
 
@@ -835,7 +829,15 @@ Mécanisme financier
 
 1. Un mécanisme chargé de fournir des ressources financières sous forme de dons
 ou à des conditions de faveur, notamment pour le transfert de technologies, est ici
-défini. Ce mécanisme relève de la Conférence des Parties devant laquelle il est responsable et qui définit ses politiques, les priorités de son programme et les critères
+défini. Ce mécanisme relève de la Conférence des Parties devant laquelle il est res-
+
+14
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
+ponsable et qui définit ses politiques, les priorités de son programme et les critères
 d’éligibilité liés à la Convention. Son fonctionnement est confié à une ou plusieurs
 entités internationales existantes.
 2. Le mécanisme financier et constitué sur la base d’une représentation équitable et
@@ -870,17 +872,15 @@ ces dispositions. Ensuite, et dans les quatre ans, elle fera le point du fonctio
 du mécanisme et prendra les mesures appropriées.
 5. Les pays développés Parties pourront également fournir, et les pays en développement Parties pourront obtenir, des ressources financières par voie bilatérale,
 régionale ou multilatérale aux fins de l’application de la Convention.
-15
-
-0.814.01
 Art. 12
-
-Protection de l’équilibre écologique
 
 Communication d’informations concernant l’application
 
 1. Conformément à l’art. 4, par. 1, chacune des Parties communique à la Conférence
 des Parties, par l’intermédiaire du secrétariat, les éléments d’information ci-après:
+
+8
+
 a)
 
 un inventaire national des émissions anthropiques par ses sources, et de
@@ -897,9 +897,17 @@ c)
 
 toute autre information que la Partie juge utile pour atteindre l’objectif de la
 Convention et propre à figurer dans sa communication, y compris, dans la
+
+RS 0.814.021
+
+15
+
+0.814.01
+
+Protection de l’équilibre écologique
+
 mesure du possible, des données utiles à la détermination des tendances des
 émissions dans le monde.
-
 2. Chacun des pays développés Parties et chacune des autres Parties inscrites à
 l’annexe I fait figurer dans sa communication les éléments d’information ci-après:
 a)
@@ -926,20 +934,10 @@ peut en attendre.
 l’annexe 1 présentera sa communication initiale dans les six mois qui suivront
 l’entrée en vigueur de la Convention à son égard. Chacune des Parties qui ne figurent pas sur cette liste présentera sa communication initiale dans les trois ans de
 l’entrée en vigueur de la Convention à son égard ou de la mise à disponibilité des
-ressources financières conformément à l’art. 4, par. 3. Les Parties qui sont au nombre des pays les moins avancés seront libres du choix de la date de leur communication initiale. Par la suite, la fréquence des communications de toutes les Parties sera
-
-8
-
-16
-
-RS 0.814.021
-
-Changements climatiques
-
-0.814.01
-
-fixée par la Conférence des Parties, qui tiendra compte des différences d’échéance
-indiquées dans le présent paragraphe.
+ressources financières conformément à l’art. 4, par. 3. Les Parties qui sont au
+nombre des pays les moins avancés seront libres du choix de la date de leur communication initiale. Par la suite, la fréquence des communications de toutes les Parties
+sera fixée par la Conférence des Parties, qui tiendra compte des différences
+d’échéance indiquées dans le présent paragraphe.
 6. Les informations communiquées par les Parties en application du présent article
 seront transmises dans les meilleurs délais par le secrétariat à la Conférence des Parties et aux organes subsidiaires compétents. La Conférence des Parties pourra au
 besoin revoir les procédures de transmission des informations.
@@ -949,7 +947,13 @@ techniques et financiers nécessaires à l’exécution des projets proposés et
 Parties, par les organisations internationales compétentes et par le secrétariat, selon
 qu’il conviendra.
 8. Tout groupe de Parties peut, sous réserve de se conformer aux directives de la
-Conférence des Parties et d’en aviser au préalable celle-ci, s’acquitter des obligations énoncées dans le présent article en présentant une communication conjointe, à
+Conférence des Parties et d’en aviser au préalable celle-ci, s’acquitter des obliga16
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
+tions énoncées dans le présent article en présentant une communication conjointe, à
 condition d’y faire figurer des informations sur la façon dont chacune de ces Parties
 s’est acquittée des obligations que la Convention lui impose en propre.
 9. Les informations reçues par le secrétariat et dont la Partie qui les fournit aura
@@ -976,13 +980,6 @@ par voie de négociation ou par tout autre moyen pacifique de leur choix.
 moment par la suite, une Partie qui n’est pas une organisation régionale d’intégration
 économique peut déclarer dans un instrument écrit soumis au Dépositaire que pour
 ce qui est de tout différend lié à l’interprétation ou à l’application de la Convention,
-
-17
-
-0.814.01
-
-Protection de l’équilibre écologique
-
 elle reconnaît comme obligatoire de plein droit et sans convention spéciale, à l’égard
 de toute Partie acceptant la même obligation:
 a)
@@ -1003,6 +1000,13 @@ mois à compter de la date à laquelle notification écrite de la révocation de
 déclaration aura été déposée auprès du Dépositaire.
 4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien une procédure engagée
 devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties au différend n’en conviennent autrement.
+
+17
+
+0.814.01
+
+Protection de l’équilibre écologique
+
 5. Sous réserve du par. 2, si, à l’expiration d’un délai de 12 mois à compter de la
 date à laquelle une Partie a notifié à une autre Partie l’existence d’un différend entre
 elles, les Parties concernées ne sont pas parvenues à régler leur différend en utilisant
@@ -1014,8 +1018,7 @@ chaque partie concernée et d’un président choisi conjointement par les membr
 désignés par les parties. La Commission émet une recommandation, que les parties
 examinent de bonne foi.
 7. La Conférence des Parties adoptera, dès que possible, une procédure complémentaire de conciliation dans une annexe consacrée à la conciliation.
-8. Les dispositions du présent article s’appliquent à tout instrument juridique
-connexe que la Conférence des Parties pourra adopter, à moins que l’instrument n’en
+8. Les dispositions du présent article s’appliquent à tout instrument juridique connexe que la Conférence des Parties pourra adopter, à moins que l’instrument n’en
 dispose autrement.
 Art. 15
 
@@ -1028,12 +1031,6 @@ est communiqué aux Parties par le secrétariat six mois au moins avant la réun
 laquelle il est proposé pour adoption. Le secrétariat communique aussi les propositions d’amendement aux signataires de la Convention et, pour information, au Dépositaire.
 3. Les Parties n’épargnent aucun effort pour parvenir à un accord par consensus sur
 toute proposition d’amendement à la Convention. Si tous les efforts dans ce sens
-18
-
-Changements climatiques
-
-0.814.01
-
 demeurent vains et qu’aucun accord n’intervienne, l’amendement est adopté en dernier recours par un vote à la majorité des trois quarts des Parties présentes et votantes. L’amendement adopté est communiqué par le secrétariat au Dépositaire, qui le
 transmet à toutes les Parties pour acceptation.
 4. Les instruments d’acceptation des amendements sont déposés auprès du Dépositaire. Tout amendement adopté conformément au par. 3 entre en vigueur à l’égard
@@ -1044,7 +1041,14 @@ Parties à la Convention.
 instrument d’acceptation dudit amendement.
 6. Aux fins du présent article, l’expression «Parties présentes et votantes» s’entend
 des Parties qui sont présentes et qui votent pour ou contre.
+
+18
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
 Art. 16
+
+0.814.01
 
 Adoption et amendement d’annexes de la Convention
 
@@ -1075,12 +1079,6 @@ Protocoles
 adopter des protocoles à la Convention.
 2. Le texte de tout protocole proposé est communiqué aux Parties par le secrétariat
 six mois au moins avant la session.
-19
-
-0.814.01
-
-Protection de l’équilibre écologique
-
 3. Les règles régissant l’entrée en vigueur de tout protocole sont définies par le
 protocole lui-même.
 4. Seules les Parties à la Convention peuvent être Parties à un protocole.
@@ -1095,7 +1093,13 @@ du par. 2 ci-après.
 nombre de leurs Etats membres qui sont Parties à la Convention. Ces organisations
 n’exercent pas leur droit de vote si l’un quelconque de leurs Etats membres exerce le
 sien, et inversement.
+
+19
+
+0.814.01
 Art. 19
+
+Protection de l’équilibre écologique
 
 Dépositaire
 
@@ -1124,17 +1128,7 @@ techniques objectifs. D’autres organes scientifiques compétents pourront auss
 consultés.
 3. Le Fonds pour l’environnement mondial du Programme des Nations Unies pour
 le développement, du Programme des Nations Unies pour l’environnement et de la
-Banque internationale pour la reconstruction et le développement sera l’entité inter9
-
-20
-
-RS 0.193.501
-
-Changements climatiques
-
-0.814.01
-
-nationale chargée d’assurer à titre provisoire le fonctionnement du mécanisme financier visé à l’art. 11. Il conviendra, à cet égard, que le Fonds soit réaménagé de la
+Banque internationale pour la reconstruction et le développement sera l’entité internationale chargée d’assurer à titre provisoire le fonctionnement du mécanisme financier visé à l’art. 11. Il conviendra, à cet égard, que le Fonds soit réaménagé de la
 manière voulue et que la composition de ses membres devienne universelle, pour
 qu’il puisse répondre aux exigences de l’art. 11.
 Art. 22
@@ -1149,6 +1143,16 @@ signature. Les instruments de ratification, d’acceptation, d’approbation ou 
 Convention sans qu’aucun de ses Etats membres y soit Partie est liée par toutes les
 obligations découlant de la Convention. Lorsqu’un ou plusieurs Etats membres
 d’une telle organisation sont Parties à la Convention, cette organisation et ses Etats
+9
+
+20
+
+RS 0.193.501
+
+Changements climatiques. Conv.-cadre des Nations Unies
+
+0.814.01
+
 membres conviennent de leurs responsabilités respectives dans l’exécution des obligations que leur impose la Convention. En pareil cas, l’organisation et ses Etats
 membres ne sont pas habilités à exercer concurremment les droits découlant de la
 Convention.
@@ -1169,19 +1173,14 @@ Convention entrera en vigueur le quatre-vingt-dixième jour suivant la date du d
 par cet Etat ou cette organisation de son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion.
 3. Aux fins des par. 1 et 2, l’instrument déposé par une organisation d’intégration
-économique régionale n’est pas compté en sus de ceux déposés par ses Etats membres.
+économique régionale n’est pas compté en sus de ceux déposés par ses Etats
+membres.
 Art. 24
 
 Réserves
 
 Aucune réserve ne peut être faite à la présente Convention.
-
-21
-
-0.814.01
 Art. 25
-
-Protection de l’équilibre écologique
 
 Dénonciation
 
@@ -1198,6 +1197,13 @@ Textes faisant foi
 
 L’original de la présente Convention, dont les textes anglais, arabe, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général
 de l’Organisation des Nations Unies.
+
+21
+
+0.814.01
+
+Protection de l’équilibre écologique
+
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
 Fait à New York le neuf mai mil neuf cent quatre-vingt-douze.
@@ -1205,11 +1211,11 @@ Fait à New York le neuf mai mil neuf cent quatre-vingt-douze.
 
 22
 
+Changements climatiques. Conv.-cadre des Nations Unies
+
 0.814.01
-
-Changements climatiques
-
 Annexe I10
+
 Allemagne
 Australie
 Autriche
@@ -1255,9 +1261,7 @@ Suisse
 Turquie
 Ukraine*
 
-*
-
-Pays en transition vers une économie de marché
+* Pays en transition vers une économie de marché
 
 10
 
@@ -1303,9 +1307,9 @@ Turquie
 
 0.814.01
 
-Changements climatiques
+Changements climatiques. Conv.-cadre des Nations Unies
 
-Champ d’application le 3 octobre 201311
+Champ d’application le 19 juillet 201711
 Etats parties
 
 Ratification
@@ -1346,7 +1350,7 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
+Canada*
 Cap-Vert
 Chili
 
@@ -1502,7 +1506,7 @@ Entrée en vigueur
 1995
 1995
 
-RO 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533.
+RO 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533, 2017 3831.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1543,7 +1547,7 @@ Equateur
 Erythrée
 Espagne
 Estonie
-Etats-Unis
+Etats-Unis*
 Ethiopie
 Fidji
 Finlande
@@ -1561,6 +1565,8 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
+Hongrie*
+Iles Cook
 
 5 janvier
 8 avril
@@ -1604,6 +1610,8 @@ Honduras
 29 août
 25 septembre
 19 octobre
+24 février
+20 avril
 
 26
 
@@ -1651,6 +1659,8 @@ Entrée en vigueur
 1994
 1996
 1995
+1994
+1993
 
 21 mars
 8 avril
@@ -1694,6 +1704,8 @@ Entrée en vigueur
 27 novembre
 24 décembre
 17 janvier
+25 mai
+21 mars
 
 1994
 2003
@@ -1737,10 +1749,12 @@ Entrée en vigueur
 1994
 1996
 1996
+1994
+1994
 
 0.814.01
 
-Changements climatiques
+Changements climatiques. Conv.-cadre des Nations Unies
 
 Etats parties
 
@@ -1749,10 +1763,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Hongrie*
-Iles Cook
 Iles Marshall
 Iles Salomon*
 Inde
@@ -1761,7 +1771,7 @@ Iran
 Iraq
 Irlande
 Islande
-Israël
+Israël*
 Italie
 Jamaïque
 Japon
@@ -1793,83 +1803,103 @@ Mauritanie
 Mexique
 Micronésie
 Moldova
+Monaco*
+Mongolie
+Monténégro
+Mozambique
 
-24 février
-1994
-20 avril
-1993
 8 octobre
-1992
-28 décembre 1994
-1er novembre 1993
+28 décembre
+1er novembre
 23 août
-1994
 18 juillet
-1996
 28 juillet
-2009 A
 20 avril
-1994
 16 juin
-1993
 4 juin
-1996
 15 avril
-1994
 6 janvier
-1995
 28 mai
-1993
-12 novembre 1993
+12 novembre
 17 mai
-1995
 30 août
-1994
 25 mai
-2000 A
 7 février
-1995
-28 décembre 1994 A
+28 décembre
 4 janvier
-1995 A
 7 février
-1995
 23 mars
-1995
-15 décembre 1994
-5 novembre 2002
+15 décembre
+5 novembre
 14 juin
-1999
 22 juin
-1994
 24 mars
-1995
 9 mai
-1994
 28 janvier
-1998 A
 2 juin
-1999
 13 juillet
-1994
 21 avril
-1994
-9 novembre 1992
-28 décembre 1994
+9 novembre
+28 décembre
 17 mars
-1994
-28 décembre 1995
-4 septembre 1992
+28 décembre
+4 septembre
 20 janvier
-1994
 11 mars
-1993
-18 novembre 1993
+18 novembre
 9 juin
+20 novembre
+30 septembre
+23 octobre
+25 août
+
+Entrée en vigueur
+
+1992
+1994
+1993
+1994
+1996
+2009 A
+1994
+1993
+1996
+1994
+1995
+1993
+1993
+1995
+1994
+2000 A
+1995
+1994 A
+1995 A
+1995
+1995
+1994
+2002
+1999
+1994
+1995
+1994
+1998 A
+1999
+1994
+1994
+1992
+1994
+1994
+1995
+1992
+1994
+1993
+1993
+1995
+1992
+1993
+2006 S
 1995
 
-25 mai
-21 mars
 21 mars
 28 mars
 21 mars
@@ -1910,9 +1940,11 @@ Moldova
 21 mars
 21 mars
 7 septembre
+21 mars
+21 mars
+3 juin
+23 novembre
 
-1994
-1994
 1994
 1995
 1994
@@ -1953,7 +1985,10 @@ Moldova
 1994
 1994
 1995
-
+1994
+1994
+2006
+1995
 27
 
 0.814.01
@@ -1967,10 +2002,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Monaco*
-Mongolie
-Monténégro
-Mozambique
 Myanmar
 Namibie
 Nauru
@@ -1986,6 +2017,7 @@ Ouganda
 Ouzbékistan
 Pakistan
 Palaos
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
@@ -2009,11 +2041,12 @@ Iles Falkland
 Jersey
 Russie
 Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Samoa
 
-20 novembre
-30 septembre
-23 octobre
-25 août
 25 novembre
 16 mai
 11 novembre
@@ -2029,6 +2062,7 @@ Rwanda
 20 juin
 1er juin
 10 décembre
+18 décembre
 23 mai
 16 mars
 24 février
@@ -2052,15 +2086,16 @@ Rwanda
 8 décembre
 28 décembre
 18 août
+14 juin
+7 janvier
+28 octobre
+2 décembre
+29 novembre
 
 28
 
 Entrée en vigueur
 
-1992
-1993
-2006 S
-1995
 1994
 1995
 1993
@@ -2076,6 +2111,7 @@ Entrée en vigueur
 1993 A
 1994
 1999 A
+2015 A
 1995
 1993
 1994
@@ -2099,11 +2135,12 @@ Entrée en vigueur
 1993
 1994
 1998
+1993
+1993
+1994
+1996 A
+1994
 
-21 mars
-21 mars
-3 juin
-23 novembre
 23 février
 14 août
 21 mars
@@ -2119,6 +2156,7 @@ Entrée en vigueur
 21 mars
 30 août
 9 mars
+17 mars
 21 août
 21 mars
 25 mai
@@ -2142,11 +2180,12 @@ Entrée en vigueur
 21 mars
 28 mars
 16 novembre
+21 mars
+21 mars
+26 janvier
+2 mars
+27 février
 
-1994
-1994
-2006
-1995
 1995
 1995
 1994
@@ -2162,6 +2201,7 @@ Entrée en vigueur
 1994
 1994
 2000
+2016
 1995
 1994
 1994
@@ -2185,10 +2225,15 @@ Entrée en vigueur
 1994
 1995
 1998
+1994
+1994
+1995
+1997
+1995
 
 0.814.01
 
-Changements climatiques
+Changements climatiques. Conv.-cadre des Nations Unies
 
 Etats parties
 
@@ -2197,13 +2242,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -2214,6 +2252,7 @@ Slovaquie*
 Slovénie*
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -2239,80 +2278,89 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
+Zambie
+Zimbabwe
 
-14 juin
-1993
-7 janvier
-1993
-28 octobre
-1994
-2 décembre 1996 A
-29 novembre 1994
-29 septembre 1999
+29 septembre
 17 octobre
-1994
 12 mars
-2001 A
-22 septembre 1992
+22 septembre
 22 juin
-1995
 29 mai
-1997
 25 août
-1994
-1er décembre 1995
-11 septembre 2009 A
-19 novembre 1993
-23 novembre 1993
+1er décembre
+11 septembre
+19 novembre
+17 février
+23 novembre
 23 juin
-1993
-10 décembre 1993
+10 décembre
 14 octobre
-1997
 7 octobre
-1996
 4 janvier
-1996 A
 7 janvier
-1998 A
 17 avril
-1996
 7 juin
-1994
-28 décembre 1994
+28 décembre
 10 octobre
-2006 A
 8 mars
-1995
 20 juillet
-1998 A
 24 juin
-1994
 15 juillet
-1993
 5 juin
-1995 A
 24 février
-2004 A
 26 octobre
-1993
 13 mai
-1997
-21 décembre 1993
+21 décembre
 18 août
-1994
 25 mars
-1993
-28 décembre 1994
-16 novembre 1994
+28 décembre
+16 novembre
 21 février
-1996
+28 mai
+3 novembre
 
-21 mars
-21 mars
-26 janvier
-2 mars
-27 février
+Entrée en vigueur
+
+1999
+1994
+2001 A
+1992
+1995
+1997
+1994
+1995
+2009 A
+1993
+2014 A
+1993
+1993
+1993
+1997
+1996
+1996 A
+1998 A
+1996
+1994
+1994
+2006 A
+1995
+1998 A
+1994
+1993
+1995 A
+2004 A
+1993
+1997
+1993
+1994
+1993
+1994
+1994
+1996
+1993
+1992
+
 28 décembre
 15 janvier
 12 mars
@@ -2323,6 +2371,7 @@ Yémen
 29 février
 10 décembre
 21 mars
+18 mai
 21 mars
 21 mars
 21 mars
@@ -2348,12 +2397,9 @@ Yémen
 28 mars
 14 février
 21 mai
+21 mars
+21 mars
 
-1994
-1994
-1995
-1997
-1995
 1999
 1995
 2001
@@ -2364,6 +2410,7 @@ Yémen
 1996
 2009
 1994
+2014
 1994
 1994
 1994
@@ -2389,27 +2436,19 @@ Yémen
 1995
 1995
 1996
+1994
+1994
+
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 29
 
 0.814.01
 
-Protection de l’équilibre écologique
-
 Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Zambie
-Zimbabwe
-
-28 mai
-3 novembre
-
-*
 
 a
 
@@ -2417,25 +2456,16 @@ b
 
 30
 
+Protection de l’équilibre écologique
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Entrée en vigueur
 
-1993
-1992
-
-21 mars
-21 mars
-
-1994
-1994
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-Du 28 juin 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 15 déc. 1999, la conv. est également applicable
-à la RAS Macao à partir du 20 déc. 1999.
+Du 28 juin 1999 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue
+une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu
+de la déclaration chinoise du 15 déc. 1999, la Conv. est également applicable à la RAS Macao à partir du 20 déc. 1999.
 Pour le Royaume en Europe
