@@ -4,12 +4,12 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protokoll von 1992 vom 27. November 1992 zur Änderung des Internationalen Übereinkommens von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (mit Anlage)"
 lang: "de"
-version: "2014-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20140218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20140218-de-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20170719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20170719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.814.291.2
 
@@ -18,39 +18,40 @@ zur Änderung des Internationalen Übereinkommens
 von 1969 über die zivilrechtliche Haftung
 für Ölverschmutzungsschäden
 Abgeschlossen in London am 27. November 1992
-Von der Bundesversammlung genehmigt am 11. Dezember 19952
+Von der Bundesversammlung genehmigt am 11. Dezember 19951
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Juli 1997
 
-(Stand am 18. Februar 2014)
+(Stand am 19. Juli 2017)
 
 Die Vertragsparteien dieses Protokolls,
-nach Prüfung des Internationalen Übereinkommens von 19693 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und des Protokolls dazu von 1984,
+nach Prüfung des Internationalen Übereinkommens von 19692 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und des Protokolls dazu von 1984,
 im Hinblick darauf, dass das Protokoll von 1984 zu dem genannten Übereinkommen, das einen grösseren Anwendungsbereich und einen weitergehenden Schadenersatz vorsieht, nicht in Kraft getreten ist, in Bestätigung dessen, dass es wichtig ist,
 die Brauchbarkeit der internationalen Regelungen über die Haftung und Entschädigung für Ölverschmutzungsschäden zu erhalten,
 in dem Bewusstsein, dass sichergestellt werden muss, dass der Inhalt des Protokolls
 von 1984 so bald wie möglich in Kraft tritt, in der Erkenntnis, dass zur Einführung
-entsprechender Änderungen des Internationalen Übereinkommens von 19714 über
+entsprechender Änderungen des Internationalen Übereinkommens von 19713 über
 die Errichtung eines internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden besondere Bestimmungen erforderlich sind,
 sind wie folgt übereingekommen:
+
 Art. 1
 Das Übereinkommen, das durch dieses Protokoll geändert wird, ist das Internationale Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden, im Folgenden als «Haftungsübereinkommen von 1969» bezeichnet.
-Für Vertragsstaaten des Protokolls von 19765 zum Haftungsübereinkommen von
+Für Vertragsstaaten des Protokolls von 19764 zum Haftungsübereinkommen von
 1969 bezeichnet dieser Ausdruck das Haftungsübereinkommen von 1969 in der
 durch das genannte Protokoll geänderten Fassung.
-
-AS 1998 1031; BBl 1995 IV 241
+Art. 2–10
+…5
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
 2
-Art. 1 Abs 1 Bst. c des BB vom 11. Dez. 1995 (AS 1998 1015).
 3
-SR 0.814.291
 4
-[AS 1998 1046]
 5
+
+Art. 1 Abs 1 Bst. c des BB vom 11. Dez. 1995 (AS 1998 1015).
+SR 0.814.291
+[AS 1998 1046]
 [AS 1988 1464]
+Die Änderungen können unter AS 1998 1031 konsultiert werden.
 
 1
 
@@ -58,8 +59,6 @@ SR 0.814.291
 
 Schutz des ökologischen Gleichgewichts
 
-Art. 2–10
-…6
 Art. 11
 (1) Das Haftungsübereinkommen von 1969 und dieses Protokoll sind im Verhältnis
 zwischen den Vertragsparteien dieses Protokolls als ein Vertragswerk zu betrachten
@@ -97,21 +96,17 @@ diesen Staat in Kraft tritt.
 Haftungsübereinkommens von 1969 ist, ist durch die Bestimmungen des Haftungsübereinkommens von 1969 in der durch dieses Protokoll geänderten Fassung im
 Verhältnis zu den anderen Vertragsparteien dieses Protokolls gebunden; er ist aber
 nicht durch die Bestimmungen des Haftungsübereinkommens von 1969 im Verhältnis zu dessen Vertragsparteien gebunden.
-
-6
-
-2
-
-Die Änderungen können unter AS 1998 1031 konsultiert werden.
-
-Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
-
-0.814.291.2
-
 (6) Jede Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde, die nach
 Inkrafttreten einer Änderung des Haftungsübereinkommens von 1969 in der durch
 dieses Protokoll geänderten Fassung hinterlegt wird, gilt für das so geänderte Übereinkommen in der Fassung der Änderung.
+
+2
+
+Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
+
 Art. 13
+
+0.814.291.2
 
 Inkrafttreten
 
@@ -149,18 +144,17 @@ Art. 15
 (1) Auf Ersuchen von mindestens einem Viertel der Vertragsstaaten wird jeder Vorschlag zur Änderung der Haftungshöchstbeträge, die in Artikel V Absatz 1 des Haftungsübereinkommens von 1969 in der durch dieses Protokoll geänderten Fassung
 vorgesehen sind, vom Generalsekretär allen Mitgliedern der Organisation und allen
 Vertragsstaaten übermittelt.
-
+(2) Jede vorgeschlagene und auf die obige Weise übermittelte Änderung wird dem
+Rechtsausschuss der Organisation frühestens sechs Monate nach dem Tag der
+Übermittlung zur Beratung vorgelegt.
+(3) Alle Vertragsstaaten des Haftungsübereinkommens von 1969 in der durch dieses
+Protokoll geänderten Fassung, gleichviel ob sie Mitglieder der Organisation sind
 3
 
 0.814.291.2
 
 Schutz des ökologischen Gleichgewichts
 
-(2) Jede vorgeschlagene und auf die obige Weise übermittelte Änderung wird dem
-Rechtsausschuss der Organisation frühestens sechs Monate nach dem Tag der
-Übermittlung zur Beratung vorgelegt.
-(3) Alle Vertragsstaaten des Haftungsübereinkommens von 1969 in der durch dieses
-Protokoll geänderten Fassung, gleichviel ob sie Mitglieder der Organisation sind
 oder nicht, sind berechtigt, an dem Verfahren des Rechtsausschusses zur Beratung
 von Änderungen und zur Beschlussfassung darüber teilzunehmen.
 (4) Änderungen sind mit Zweidrittelmehrheit der Vertragsstaaten zu beschliessen,
@@ -201,18 +195,17 @@ haben, dass sie die Änderung nicht annehmen; in diesem Fall ist die Änderung
 abgelehnt und wird nicht wirksam.
 (8) Eine nach Absatz 7 als angenommen geltende Änderung tritt achtzehn Monate
 nach ihrer Annahme in Kraft.
-
+(9) Alle Vertragsstaaten sind durch die Änderung gebunden, sofern sie nicht dieses
+Protokoll nach Artikel 16 Absätze 1 und 2 spätestens sechs Monate vor Inkrafttreten
+der Änderung kündigen. Die Kündigung wird mit Inkrafttreten der Änderung wirksam.
+(10) Ist eine Änderung vom Rechtsausschuss beschlossen worden, die Frist von
+achtzehn Monaten für ihre Annahme jedoch noch nicht abgelaufen, so ist ein Staat,
 4
 
 Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
 
 0.814.291.2
 
-(9) Alle Vertragsstaaten sind durch die Änderung gebunden, sofern sie nicht dieses
-Protokoll nach Artikel 16 Absätze 1 und 2 spätestens sechs Monate vor Inkrafttreten
-der Änderung kündigen. Die Kündigung wird mit Inkrafttreten der Änderung wirksam.
-(10) Ist eine Änderung vom Rechtsausschuss beschlossen worden, die Frist von
-achtzehn Monaten für ihre Annahme jedoch noch nicht abgelaufen, so ist ein Staat,
 der während dieser Frist Vertragsstaat wird, durch die Änderung gebunden, falls sie
 in Kraft tritt. Ein Staat, der nach Ablauf dieser Frist Vertragsstaat wird, ist durch
 eine Änderung, die nach Absatz 7 angenommen worden ist, gebunden. In den in diesem Absatz genannten Fällen ist ein Staat durch eine Änderung gebunden, sobald
@@ -250,6 +243,11 @@ beigetreten sind,
 i) von jeder weiteren Unterzeichnung oder Hinterlegung einer Urkunde
 unter Angabe des Zeitpunkts;
 ii) von jeder Erklärung und Notifikation nach Artikel 13 und jeder Erklärung und Mitteilung nach Artikel V Absatz 9 des Haftungsübereinkommens von 1992;
+iii) vom Zeitpunkt des Inkrafttretens dieses Protokolls;
+iv) von jedem Vorschlag zur Änderung der Haftungshöchstbeträge, der
+nach Artikel 15 Absatz 1 gemacht worden ist;
+v) von jeder Änderung, die nach Artikel 15 Absatz 4 beschlossen worden
+ist;
 
 5
 
@@ -257,11 +255,6 @@ ii) von jeder Erklärung und Notifikation nach Artikel 13 und jeder Erklärung u
 
 Schutz des ökologischen Gleichgewichts
 
-iii) vom Zeitpunkt des Inkrafttretens dieses Protokolls;
-iv) von jedem Vorschlag zur Änderung der Haftungshöchstbeträge, der
-nach Artikel 15 Absatz 1 gemacht worden ist;
-v) von jeder Änderung, die nach Artikel 15 Absatz 4 beschlossen worden
-ist;
 vi) von jeder Änderung, die nach Artikel 15 Absatz 7 als angenommen gilt,
 unter Angabe des Zeitpunkts, zu dem diese Änderung nach Artikel 15
 Absätze 8 und 9 in Kraft treten wird;
@@ -276,18 +269,17 @@ b)
 
 (3) Sobald dieses Protokoll in Kraft tritt, übermittelt der Generalsekretär der Organisation dem Sekretariat der Vereinten Nationen den Wortlaut des Protokolls zur
 Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten
-Nationen7.
+Nationen6.
 Art. 18
 
 Sprachen
 
 Dieses Protokoll ist in einer Urschrift in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
-
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu London am 27. November 1992.
 (Es folgen die Unterschriften)
 
-7
+6
 
 6
 
@@ -297,7 +289,7 @@ SR 0.120
 
 Zivilrechtliche Haftung für Ölverschmutzungsschäden. Prot. von 1992
 
-Geltungsbereich am 18. Februar 20148
+Geltungsbereich am 19. Juli 20177
 Vertragsstaaten
 
 Ratifikation
@@ -343,6 +335,7 @@ Georgien
 Ghana
 Grenada
 Griechenland**
+Guatemala
 Guinea
 
 21. April
@@ -414,6 +407,8 @@ Guinea
 1998 B
 9. Oktober
 1995
+2. August
+2016 B
 2. Oktober
 2002 B
 
@@ -488,12 +483,14 @@ Guinea
 1999
 9. Oktober
 1996
+2. August
+2017
 2. Oktober
 2003
 
-8
+7
 
-AS 1998 1031, 2005 1673 5011, 2008 27 753, 2011 1607 und 2014 555.
+AS 1998 1031, 2005 1673 5011, 2008 27 753, 2011 1607, 2014 555, 2017 3835.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -520,6 +517,7 @@ Italien
 Jamaika
 Japan
 Jemen
+Jordanien
 Kambodscha
 Kamerun
 Kanada
@@ -552,8 +550,8 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
-Neuseeland*
 
 15. November 1999 B
 6. Juli
@@ -571,6 +569,8 @@ Neuseeland*
 24. August
 1994 B
 20. September 2006 B
+27. Mai
+2015 B
 8. Juni
 2001 B
 15. Oktober
@@ -629,9 +629,9 @@ Neuseeland*
 29. November 2011 B
 26. April
 2002 B
+12. Juli
+2016 B
 18. Dezember 2002 B
-25. Juni
-1998 B
 
 15. November 2000
 6. Juli
@@ -649,6 +649,8 @@ Neuseeland*
 30. Mai
 1996
 20. September 2007
+27. Mai
+2016
 8. Juni
 2002
 15. Oktober
@@ -707,9 +709,9 @@ Neuseeland*
 29. November 2012
 26. April
 2003
+12. Juli
+2017
 18. Dezember 2003
-25. Juni
-1999
 
 8
 
@@ -724,7 +726,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Neuseeland* a
+Nicaragua
 Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
 Niue
 Norwegen
@@ -759,18 +768,34 @@ St. Vincent und die Grenadinen
 Südafrika
 Syrien
 Tansania
+Thailand
 Togo
 Tonga
-Trinidad und Tobago
-Tunesien
-Türkei* **
-Turkmenistan
-Tuvalu
-Ukraine
-Ungarn
-Uruguay
 
+25. Juni
+1998 B
+4. April
+2014 B
 15. November 1996 B
+12. April
+2006
+10. Oktober
+2010
+
+25. Juni
+1999
+4. April
+2015
+15. November 1997
+12. April
+2006
+10. Oktober
+2010
+
+10. Oktober
+2010
+10. Oktober
+2010
 24. Mai
 2002 B
 27. Juni
@@ -832,25 +857,16 @@ Uruguay
 22. Februar
 2005 B
 19. November 2002 B
+7. Juli
+2017 B
 23. April
 2012 B
 10. Dezember 1999 B
-6. März
-2000 B
-29. Januar
-1997 B
-17. August
-2001 B
-21. September 2009 B
-30. Juni
-2004 B
-29. November 2007 B
-30. März
-2007 B
-9. Juli
-1997 B
 
-15. November 1997
+10. Oktober
+2010
+10. Oktober
+2010
 24. Mai
 2003
 27. Juni
@@ -911,23 +927,11 @@ Uruguay
 22. Februar
 2006
 19. November 2003
+7. Juli
+2018
 23. April
 2013
 10. Dezember 2000
-6. März
-2001
-29. Januar
-1998
-17. August
-2002
-21. September 2010
-30. Juni
-2005
-29. November 2008
-30. März
-2008
-9. Juli
-1998
 9
 
 0.814.291.2
@@ -941,6 +945,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Trinidad und Tobago
+Tunesien
+Türkei* **
+Turkmenistan
+Tuvalu
+Ukraine
+Ungarn
+Uruguay
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
@@ -970,6 +982,20 @@ Turks- und Caicosinseln
 Vietnam
 Zypern
 
+6. März
+2000 B
+29. Januar
+1997 B
+17. August
+2001 B
+21. September 2009 B
+30. Juni
+2004 B
+29. November 2007 B
+30. März
+2007 B
+9. Juli
+1997 B
 18. Februar
 1999 B
 22. Juli
@@ -985,6 +1011,20 @@ Zypern
 20. Februar
 1998
 
+6. März
+2001
+29. Januar
+1998
+17. August
+2002
+21. September 2010
+30. Juni
+2005
+29. November 2008
+30. März
+2008
+9. Juli
+1998
 18. Februar
 2000
 22. Juli
@@ -1075,7 +1115,8 @@ Zypern
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/About/Conventions/Pages/Home.aspx eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/About/Conventions/Pages/Home.aspx eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+a Das Protokoll gilt nicht für Tokelau.
 
 10
