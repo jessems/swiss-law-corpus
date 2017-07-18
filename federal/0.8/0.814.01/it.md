@@ -4,23 +4,23 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.)"
 lang: "it"
-version: "2013-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20131003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20131003-it-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20170719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20170719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.814.01
 
 Convenzione quadro delle Nazioni Unite
 sui cambiamenti climatici
 Conclusa a New York il 9 maggio 1992
-Approvata dall’Assemblea federale il 23 settembre 19932
+Approvata dall’Assemblea federale il 23 settembre 19931
 Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993
 Entrata in vigore per la Svizzera il 21 marzo 1994
 
-(Stato 3 ottobre 2013)
+(Stato 19 luglio 2017)
 
 Le Parti alla Convenzione,
 consapevoli che i cambiamenti di clima del pianeta e i relativi effetti negativi costituiscono un motivo di preoccupazione per il genere umano;
@@ -38,18 +38,15 @@ consapevoli che la portata mondiale dei cambiamenti climatici richiede la più v
 cooperazione possibile di tutti i Paesi e la loro partecipazione ad un’azione internazionale adeguata ed efficace in rapporto alle loro responsabilità comuni ma differenziate, alle rispettive capacità e alle loro condizioni economiche e sociali;
 ricordando le pertinenti disposizioni della Dichiarazione della Conferenza delle
 Nazioni Unite sull’ambiente umano adottata a Stoccolma il 16 giugno 1972;
-ricordando anche che in conformità alla Carta delle Nazioni Unite3 e ai principi del
+ricordando anche che in conformità alla Carta delle Nazioni Unite2 e ai principi del
 diritto internazionale gli Stati hanno il diritto sovrano di sfruttare le loro risorse in
 rapporto alle loro politiche nel campo dell’ambiente e dello sviluppo, e che hanno la
-responsabilità di garantire che le attività svolte nel territorio soggetto alla loro giuri-
-
+responsabilità di garantire che le attività svolte nel territorio soggetto alla loro giurisdizione o al loro controllo non causino danni all’ambiente di altri Stati o di regioni
+al di fuori della loro giurisdizione nazionale;
 RU 1994 1052; FF 1993 II 109
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 RU 1994 1051
-3
+2
 RS 0.120
 
 1
@@ -58,8 +55,6 @@ RS 0.120
 
 Protezione dell’equilibrio ecologico
 
-sdizione o al loro controllo non causino danni all’ambiente di altri Stati o di regioni
-al di fuori della loro giurisdizione nazionale;
 confermando il principio della sovranità degli Stati nella cooperazione internazionale per far fronte ai cambiamenti climatici;
 riconoscendo che gli Stati devono adottare un’efficace normativa ambientale e che le
 norme ambientali, gli obiettivi e le priorità di gestione devono riflettere lo stato
@@ -78,8 +73,8 @@ basso livello, e le pertinenti disposizioni della risoluzione dell’Assemblea g
 n. 44/172 del 19 dicembre 1989 sull’attuazione del piano di azione per combattere la
 desertificazione;
 ricordando inoltre la Convenzione di Vienna per la protezione dello strato di ozono
-del 19854 e il protocollo di Montreal sulle sostanze che riducono lo strato di ozono
-del 19875, quali adeguati e modificati il 29 giugno 19906;
+del 19853 e il protocollo di Montreal sulle sostanze che riducono lo strato di ozono
+del 19874, quali adeguati e modificati il 29 giugno 19905;
 prendendo atto della dichiarazione ministeriale della seconda Conferenza mondiale
 sul clima, adottata il 7 novembre 1990;
 consapevoli del rilevante lavoro analitico che viene svolto da molti Stati sui cambiamenti climatici, e degli importanti contributi che l’Organizzazione meteorologica
@@ -92,9 +87,11 @@ possono essere di per sé giustificate sul piano economico e che possono inoltre
 essere utili per risolvere altri problemi ambientali;
 riconoscendo anche che è necessario che i Paesi sviluppati agiscano immediatamente
 in modo flessibile e sulla base di priorità chiaramente definite, come primo passo
+verso strategie generali di intervento sul piano mondiale, nazionale ed eventualmen-
+
+3
 4
 5
-6
 
 2
 
@@ -102,11 +99,11 @@ RS 0.814.02
 RS 0.814.021
 RU 1993 1078
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
-verso strategie generali di intervento sul piano mondiale, nazionale ed eventualmente regionale, che tengano conto di tutti i gas ad effetto serra e prendano nella debita
+te regionale, che tengano conto di tutti i gas ad effetto serra e prendano nella debita
 considerazione il loro relativo contributo all’aggravamento dell’effetto serra;
 riconoscendo inoltre che i Paesi situati a basso livello ed i Paesi che sono piccole
 isole, i Paesi con zone costiere situate a basso livello, aride e semiaride oppure con
@@ -131,21 +128,26 @@ che le rendono economicamente e socialmente vantaggiose;
 decisi a proteggere il sistema climatico a beneficio della presente e delle future
 generazioni,
 hanno convenuto quanto segue:
+
 Art. 1
 
-Definizioni7
+Definizioni6
 
 Ai fini della presente Convenzione s’intende per:
-1. «effetti negativi dei cambiamenti climatici»: i cambiamenti dell’ambiente fisico o
-della vita animale e vegetale dovuti a cambiamenti climatici, che hanno rilevanti
-effetti deleteri per la composizione, la capacità di recupero o la produttività di ecosistemi naturali e gestiti per il funzionamento dei sistemi socioeconomici oppure per la
-sanità e il benessere del genere umano;
-2. «cambiamenti c limatici»: qualsiasi cambiamento di clima attribuito direttamente
-o indirettamente ad attività umane, il quale altera la composizione dell’atmosfera
-mondiale e si aggiunge alla variabilità naturale del clima osservata in periodi di
-tempo comparabili;
 
-7
+6
+
+1.
+
+«effetti negativi dei cambiamenti climatici»: i cambiamenti dell’ambiente
+fisico o della vita animale e vegetale dovuti a cambiamenti climatici, che
+hanno rilevanti effetti deleteri per la composizione, la capacità di recupero o
+la produttività di ecosistemi naturali e gestiti per il funzionamento dei sistemi socioeconomici oppure per la sanità e il benessere del genere umano;
+
+2.
+
+«cambiamenti c limatici»: qualsiasi cambiamento di clima attribuito direttamente o indirettamente ad attività umane, il quale altera la composizione
+dell’atmosfera mondiale e si aggiunge alla variabilità naturale del clima osservata in periodi di tempo comparabili;
 
 I titoli degli art. sono indicati soltanto per facilitare la lettura.
 
@@ -155,20 +157,41 @@ I titoli degli art. sono indicati soltanto per facilitare la lettura.
 
 Protezione dell’equilibrio ecologico
 
-3. «sistema climatico»: l’insieme dell’atmosfera, idrosfera, biosfera, geosfera e delle
-relative interazioni;
-4. «emissioni»: emissione di gas ad effetto serra e/o dei loro precursori nell’atmosfera al di sopra di una determinata zona e in un determinato periodo di tempo;
-5. «gas ad effetto serra»: i gas di origine naturale o prodotti da attività umana, che
-fanno parte dell’atmosfera e assorbono e riflettono i raggi infrarossi;
-6. «organizzazione regionale di integrazione economica»: qualsiasi organizzazione
-costituita da Stati sovrani di una determinata regione, che è competente per le materie trattate dalla presente Convenzione o dai relativi protocolli e che è stata debitamente autorizzata, in conformità delle sue procedure interne, a firmare, ratificare,
-accettare, approvare relativi strumenti o ad accedervi;
-7. «serbatoio»: una o più componenti del sistema climatico, in cui è immagazzinato
-un gas ad effetto serra o un precursore di un gas ad effetto serra;
-8. «pozzo»: qualsiasi processo, attività o meccanismo che elimina dall’atmosfera un
-gas ad effetto serra, un aerosol o un precursore di un gas ad effetto serra;
-9. «fonte»: qualsiasi processo o attività, che immette nell’atmosfera un gas ad
+3.
+
+«sistema climatico»: l’insieme dell’atmosfera, idrosfera, biosfera, geosfera e
+delle relative interazioni;
+
+4.
+
+«emissioni»: emissione di gas ad effetto serra e/o dei loro precursori
+nell’atmosfera al di sopra di una determinata zona e in un determinato periodo di tempo;
+
+5.
+
+«gas ad effetto serra»: i gas di origine naturale o prodotti da attività umana,
+che fanno parte dell’atmosfera e assorbono e riflettono i raggi infrarossi;
+
+6.
+
+«organizzazione regionale di integrazione economica»: qualsiasi organizzazione costituita da Stati sovrani di una determinata regione, che è competente per le materie trattate dalla presente Convenzione o dai relativi protocolli
+e che è stata debitamente autorizzata, in conformità delle sue procedure interne, a firmare, ratificare, accettare, approvare relativi strumenti o ad accedervi;
+
+7.
+
+«serbatoio»: una o più componenti del sistema climatico, in cui è immagazzinato un gas ad effetto serra o un precursore di un gas ad effetto serra;
+
+8.
+
+«pozzo»: qualsiasi processo, attività o meccanismo che elimina
+dall’atmosfera un gas ad effetto serra, un aerosol o un precursore di un gas
+ad effetto serra;
+
+9.
+
+«fonte»: qualsiasi processo o attività, che immette nell’atmosfera un gas ad
 effetto serra, un aerosol o un precursore di un gas ad effetto serra.
+
 Art. 2
 
 Obiettivo
@@ -187,42 +210,53 @@ Principi
 Nello svolgimento delle azioni intese a raggiungere l’obiettivo della Convenzione e
 ad adempierne le disposizioni, le Parti devono basarsi, inter alia, sui principi qui di
 seguito esposti:
-1. Le Parti devono proteggere il sistema climatico a beneficio della presente e delle
-future generazioni, su una base di equità e in rapporto alle loro comuni ma differenziate responsabilità e alle rispettive capacità. Pertanto i Paesi sviluppati che sono
-Parti alla Convenzione, devono prendere l’iniziativa nella lotta contro i cambiamenti
-climatici e i relativi effetti negativi.
-2. Le esigenze specifiche e le circostanze speciali dei Paesi in sviluppo che sono
-Parti alla Convenzione, in particolar modo di quelli che sono facilmente vulnerabili
-agli effetti negativi dei cambiamenti di clima, e di quelle Parti, soprattutto dei Paesi
-in sviluppo, che dovrebbero sostenere un onere sproporzionato o abnorme ai sensi
-della Convenzione, devono essere prese in completa considerazione.
 
 4
 
-Cambiamenti climatici
+1.
+
+Le Parti devono proteggere il sistema climatico a beneficio della presente e
+delle future generazioni, su una base di equità e in rapporto alle loro comuni
+ma differenziate responsabilità e alle rispettive capacità. Pertanto i Paesi sviluppati che sono Parti alla Convenzione, devono prendere l’iniziativa nella
+lotta contro i cambiamenti climatici e i relativi effetti negativi.
+
+2.
+
+Le esigenze specifiche e le circostanze speciali dei Paesi in sviluppo che sono Parti alla Convenzione, in particolar modo di quelli che sono facilmente
+vulnerabili agli effetti negativi dei cambiamenti di clima, e di quelle Parti,
+
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
-3. Le Parti devono adottare misure precauzionali per rilevare in anticipo, prevenire
-o ridurre al minimo le cause dei cambiamenti climatici e per mitigarne gli effetti
-negativi. Qualora esistano rischi di danni gravi o irreversibili, la mancanza di
-un’assoluta certezza scientifica non deve essere addotta come pretesto per rinviare
-l’adozione di tali misure, tenendo presente che le politiche e i provvedimenti necessari per far fronte ai cambiamenti climatici devono essere il più possibili efficaci in
-rapporto ai costi, in modo da garantire vantaggi mondiali al più basso costo possibile. A tal fine si devono elaborare politiche e provvedimenti che riflettano diversi
-contesti socioeconomici, siano completi, riguardino tutte le fonti pertinenti, i pozzi e
-i serbatoi di gas ad effetto serra, prevedano l’adeguamento e comprendano tutti i
-settori economici. Le azioni necessarie per fronteggiare i cambiamenti climatici
-possono essere attuate in cooperazione dalle Parti interessate.
-4. Le Parti hanno il diritto e il dovere di promuovere uno sviluppo sostenibile. Le
-politiche e i provvedimenti per proteggere il sistema climatico dai cambiamenti,
-causati dalle attività umane, devono essere adattati alle specifiche condizioni di
-ciascuna Parte e devono essere integrati nel programmi nazionali di sviluppo, tenendo conto che lo sviluppo economico è essenziale per l’adozione di misure necessarie
-per far fronte ai cambiamenti climatici.
-5. Le Parti collaborano per promuovere un sistema economico internazionale aperto
-e cooperativo, che porti ad una crescita e ad uno sviluppo economico sostenibile in
-tutte le Parti, in particolar modo nelle Parti che sono Paesi in sviluppo che potrebbero così lottare meglio contro i problemi dei cambiamenti climatici. Le misure adottate per combattere i cambiamenti climatici, ivi comprese quelle unilaterali, non
-devono costituire un mezzo di discriminazione arbitraria o ingiustificabile oppure
-una restrizione dissimulata degli scambi internazionali.
+soprattutto dei Paesi in sviluppo, che dovrebbero sostenere un onere sproporzionato o abnorme ai sensi della Convenzione, devono essere prese in
+completa considerazione.
+3.
+
+Le Parti devono adottare misure precauzionali per rilevare in anticipo, prevenire o ridurre al minimo le cause dei cambiamenti climatici e per mitigarne gli effetti negativi. Qualora esistano rischi di danni gravi o irreversibili, la
+mancanza di un’assoluta certezza scientifica non deve essere addotta come
+pretesto per rinviare l’adozione di tali misure, tenendo presente che le politiche e i provvedimenti necessari per far fronte ai cambiamenti climatici devono essere il più possibili efficaci in rapporto ai costi, in modo da garantire
+vantaggi mondiali al più basso costo possibile. A tal fine si devono elaborare
+politiche e provvedimenti che riflettano diversi contesti socioeconomici, siano completi, riguardino tutte le fonti pertinenti, i pozzi e i serbatoi di gas ad
+effetto serra, prevedano l’adeguamento e comprendano tutti i settori economici. Le azioni necessarie per fronteggiare i cambiamenti climatici possono
+essere attuate in cooperazione dalle Parti interessate.
+
+4.
+
+Le Parti hanno il diritto e il dovere di promuovere uno sviluppo sostenibile.
+Le politiche e i provvedimenti per proteggere il sistema climatico dai cambiamenti, causati dalle attività umane, devono essere adattati alle specifiche
+condizioni di ciascuna Parte e devono essere integrati nel programmi nazionali di sviluppo, tenendo conto che lo sviluppo economico è essenziale per
+l’adozione di misure necessarie per far fronte ai cambiamenti climatici.
+
+5.
+
+Le Parti collaborano per promuovere un sistema economico internazionale
+aperto e cooperativo, che porti ad una crescita e ad uno sviluppo economico
+sostenibile in tutte le Parti, in particolar modo nelle Parti che sono Paesi in
+sviluppo che potrebbero così lottare meglio contro i problemi dei cambiamenti climatici. Le misure adottate per combattere i cambiamenti climatici,
+ivi comprese quelle unilaterali, non devono costituire un mezzo di discriminazione arbitraria o ingiustificabile oppure una restrizione dissimulata degli
+scambi internazionali.
+
 Art. 4
 
 Obblighi
@@ -231,23 +265,20 @@ Obblighi
 specifiche priorità nazionali e regionali di sviluppo, dei loro obiettivi e delle diverse
 circostanze, tutte le Parti:
 
-8
+7
 
 a)
 
 elaborano, aggiornano periodicamente, pubblicano e mettono a disposizione
 della Conferenza delle Parti, in conformità dell’articolo 12, inventari nazionali delle emissioni, causate dall’uomo, di gas ad effetto serra suddivise per
 fonti e delle eliminazioni suddivise per pozzi, qualora tali gas non siano
-inclusi nel protocollo di Montreal8, applicando metodologie comparabili che
+inclusi nel protocollo di Montreal7, applicando metodologie comparabili che
 devono essere stabilite di comune accordo dalla Conferenza delle Parti;
 
 b)
 
 formulano, attuano, pubblicano e aggiornano regolarmente programmi
 nazionali e, se del caso, regionali, che stabiliscono misure intese a mitigare i
-cambiamenti climatici, tenendo conto delle emissioni, causate dall’uomo,
-suddivise per fonte e delle eliminazioni suddivise per pozzi di tutti i gas ad
-effetto serra non inclusi nel protocollo di Montreal, e misure intese a facilitare un adeguato adattamento ai cambiamenti climatici;
 
 RS 0.814.021
 
@@ -256,6 +287,12 @@ RS 0.814.021
 0.814.01
 
 Protezione dell’equilibrio ecologico
+
+cambiamenti climatici, tenendo conto delle emissioni, causate dall’uomo,
+suddivise per fonte e delle eliminazioni suddivise per pozzi di tutti i gas ad
+effetto serra non inclusi nel protocollo di Montreal, e misure intese a facilitare un adeguato adattamento ai cambiamenti climatici;
+
+6
 
 c)
 
@@ -310,19 +347,17 @@ j)
 
 comunicano alla Conferenza delle Parti le informazioni relative all’attuazione in conformità dell’articolo 12.
 
-2. Le Parti che sono Paesi sviluppati e le altre Parti elencate nell’allegato 1 assumono gli obblighi di seguito specificati.
-
-6
-
-Cambiamenti climatici
-
-9
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
+2. Le Parti che sono Paesi sviluppati e le altre Parti elencate nell’allegato 1 assumono gli obblighi di seguito specificati.
+
+8
+
 a)
 
-Ciascuna di queste Parti adotta politiche nazionali9 e prende corrispondenti
+Ciascuna di queste Parti adotta politiche nazionali8 e prende corrispondenti
 provvedimenti per mitigare i cambiamenti climatici, limitando le emissioni
 causate dall’uomo di gas ad effetto serra e proteggendo e incrementando i
 suoi pozzi e serbatoi di gas ad effetto serra. Queste politiche e provvedimenti
@@ -361,8 +396,7 @@ seguito le riesamina regolarmente.
 d)
 
 La Conferenza delle Parti esamina durante la sua prima sessione l’adeguatezza dei precedenti sottoparagrafi a) e b). L’esame deve essere svolto
-tenendo presenti le migliori informazioni scientifiche e le migliori valutazioni disponibili dei cambiamenti climatici e dei relativi impatti, nonché le pertinenti informazioni tecniche, sociali ed economiche. In base a questo esame
-la Conferenza delle Parti decide gli opportuni interventi, tra cui eventual-
+tenendo presenti le migliori informazioni scientifiche e le migliori valutazioni disponibili dei cambiamenti climatici e dei relativi impatti, nonché le per-
 
 Incluse le politiche e le misure adottate da organizzazioni regionali d’integrazione
 economica.
@@ -373,7 +407,8 @@ economica.
 
 Protezione dell’equilibrio ecologico
 
-mente l’adozione di emendamenti degli obblighi di cui ai precedenti sottoparagrafi a) e b). Durante la prima sessione la Conferenza delle Parti stabilisce
+tinenti informazioni tecniche, sociali ed economiche. In base a questo esame
+la Conferenza delle Parti decide gli opportuni interventi, tra cui eventualmente l’adozione di emendamenti degli obblighi di cui ai precedenti sottoparagrafi a) e b). Durante la prima sessione la Conferenza delle Parti stabilisce
 inoltre i criteri per l’applicazione congiunta come indicato al precedente sottoparagrafo a). Un secondo esame dei sottoparagrafi a) e b) avrà luogo entro
 il 31 dicembre 1988 ed in seguito ad intervalli regolari, stabiliti dalla Conferenza delle Parti, finché sarà raggiunto l’obiettivo della Convenzione.
 e)
@@ -415,14 +450,14 @@ vulnerabili agli effetti negativi dei cambiamenti climatici, un contributo per s
 5. Le Parti che sono Paesi sviluppati e le altre Parti sviluppate incluse nell’allegato
 Il assumono tutte le iniziative possibili per promuovere, facilitare e, se necessario,
 finanziare l’accesso di altre Parti, in particolare le Parti che sono Paesi in sviluppo,
-alle tecnologie innocue per l’ambiente e alle conoscenze tecniche oppure il trasferimento di tali tecnologie e conoscenze a dette Parti, in modo che possano ottemperare
-alle disposizioni della Convenzione. In questo processo le Parti che sono Paesi
-8
+alle tecnologie innocue per l’ambiente e alle conoscenze tecniche oppure il trasferi8
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
+mento di tali tecnologie e conoscenze a dette Parti, in modo che possano ottemperare
+alle disposizioni della Convenzione. In questo processo le Parti che sono Paesi
 sviluppati devono sostenere lo sviluppo e l’incremento delle capacità e delle tecnologie proprie delle Parti che sono Paesi in sviluppo. Le altre Parti ed organizzazioni
 che sono in grado di intervenire in questo senso, possono anche prestare assistenza
 per facilitare il trasferimento di tali tecnologie.
@@ -483,14 +518,15 @@ Paesi senza sbocco sul mare e Paesi di transito.
 
 Inoltre la Conferenza delle Parti può svolgere, se opportuno, azioni in merito alle
 disposizioni del presente paragrafo.
-9. Nell’esecuzione di azioni concernenti il finanziamento e il trasferimento di tecnologia, le Parti prendono nella massima considerazione le esigenze specifiche e le
-situazioni speciali dei Paesi meno sviluppati.
+
 9
 
 0.814.01
 
 Protezione dell’equilibrio ecologico
 
+9. Nell’esecuzione di azioni concernenti il finanziamento e il trasferimento di tecnologia, le Parti prendono nella massima considerazione le esigenze specifiche e le
+situazioni speciali dei Paesi meno sviluppati.
 10. Nell’adempimento degli obblighi stabiliti dalla Convenzione, le Parti prendono
 in considerazione, in conformità dell’articolo 10, la situazione delle Parti, in particolare delle Parti che sono Paesi in sviluppo, le cui economie sono vulnerabili agli
 effetti negativi dell’attuazione di provvedimenti adottati per far fronte ai cambiamenti climatici. Tale disposizione si applica soprattutto alle Parti le cui economie
@@ -528,10 +564,9 @@ Art. 6
 Educazione, formazione e sensibilizzazione del pubblico
 
 Nell’adempimento degli obblighi di cui all’articolo 4, paragrafo 1 i), le Parti:
+a)
 
 10
-
-a)
 
 promuovono e facilitano a livello nazionale e, se opportuno, a livello regionale e provinciale, in conformità delle leggi e dei regolamenti nazionali e nei
 limiti delle rispettive capacità:
@@ -542,21 +577,17 @@ iii) la partecipazione del pubblico all’esame dei cambiamenti climatici e dei
 relativi effetti, e all’elaborazione di adeguati interventi;
 iv) la formazione del personale scientifico, tecnico e direttivo;
 
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
+
 b)
-
-cooperano e si impegnano ad incrementare a livello internazionale, ricorrendo, se opportuno, ad organismi esistenti:
-
-Cambiamenti climatici
-
-i)
-ii)
 
 Art. 7
 
 0.814.01
 
-lo sviluppo e lo scambio di materiale di educazione e di sensibilizzazione del pubblico ai cambiamenti climatici ed ai relativi effetti;
-lo sviluppo e l’attuazione dei programmi di educazione e di formazione,
+cooperano e si impegnano ad incrementare a livello internazionale, ricorrendo, se opportuno, ad organismi esistenti:
+i) lo sviluppo e lo scambio di materiale di educazione e di sensibilizzazione del pubblico ai cambiamenti climatici ed ai relativi effetti;
+ii) lo sviluppo e l’attuazione dei programmi di educazione e di formazione,
 ivi compreso il rafforzamento di organismi nazionali e lo scambio o
 l’invio di personale per formare esperti in questo campo, in particolare
 per i Paesi in sviluppo.
@@ -609,15 +640,16 @@ f)
 esamina ed adotta relazioni regolari sull’attuazione della Convenzione e
 provvede alla loro pubblicazione;
 
-g)
-
-formula raccomandazioni su qualsiasi problema relativo all’attuazione della
-Convenzione;
 11
 
 0.814.01
 
 Protezione dell’equilibrio ecologico
+
+g)
+
+formula raccomandazioni su qualsiasi problema relativo all’attuazione della
+Convenzione;
 
 h)
 
@@ -664,7 +696,7 @@ un terzo delle Parti. L’ammissione e la partecipazione degli osservatori sono 
 
 12
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 Art. 8
 
@@ -796,7 +828,7 @@ per dare effetto ai precedenti paragrafi. Tali disposizioni comprendono:
 
 14
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
@@ -839,7 +871,7 @@ a)
 
 un inventario nazionale delle emissioni, causate dall’uomo, suddivise per
 fonti e delle eliminazioni suddivise per pozzi di tutti i gas ad effetto serra
-non inclusi nel protocollo di Montreal10; ciascuna Parte deve compilare
+non inclusi nel protocollo di Montreal9; ciascuna Parte deve compilare
 l’inventario nella misura delle sue capacità, utilizzando metodologie comparabili, che la Conferenza delle Parti deve concordare e promuovere;
 
 b)
@@ -856,7 +888,7 @@ tendenze mondiali delle emissioni.
 
 2. Ciascuna Parte che è un Paese sviluppato e ciascuna altra Parte elencata nell’allegato I deve includere nella comunicazione le seguenti informazioni:
 a)
-10
+9
 
 una descrizione particolareggiata delle politiche e dei provvedimenti che ha
 adottato per adempiere l’obbligo di cui all’articolo 4, paragrafo 2 a) e 2 b);
@@ -907,7 +939,7 @@ disposizione di qualsiasi ente deputato a comunicare ed esaminare le informazion
 
 16
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
@@ -1002,7 +1034,7 @@ procedurale o amministrativo.
 procedura stabilita dall’articolo 15, paragrafi 2, 3 e 4.
 18
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 
@@ -1057,7 +1089,7 @@ o delle agenzie specializzate delle Nazioni Unite, degli Stati che sono Parti al
 
 Protezione dell’equilibrio ecologico
 
-statuto della Corte internazionale di giustizia11 e delle organizzazioni regionali di
+statuto della Corte internazionale di giustizia10 e delle organizzazioni regionali di
 integrazione economica a Rio de Janeiro, durante la Conferenza delle Nazioni Unite
 sull’ambiente e lo sviluppo, e successivamente alla sede delle Nazioni Unite a New
 York dal 20 giugno 1992 al 19 giugno 1993.
@@ -1098,13 +1130,13 @@ dalla Convenzione.
 3. Negli strumenti di ratifica, accettazione, approvazione o adesione, le organizzazioni regionali di integrazione economica devono dichiarare l’estensione delle loro
 competenze riguardo alle materie disciplinate dalla Convenzione. Inoltre tali organizzazioni devono informare il depositario, che a sua volta ne informa le Parti, di
 qualsiasi modifica sostanziale della estensione delle loro competenze.
-11
+10
 
 20
 
 RS 0.193.501
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 Art. 23
 
@@ -1152,7 +1184,7 @@ Fatto a New York, il nove maggio millenovecentonovantadue.
 
 Protezione dell’equilibrio ecologico
 
-Allegato I12
+Allegato I11
 Australia
 Austria
 Belgio
@@ -1198,18 +1230,16 @@ Turchia
 Ucraina*
 Ungheria*
 
-*
+* Paesi che si trovano in un processo di transizione verso un’economia di mercato.
 
-Paesi che si trovano in un processo di transizione verso un’economia di mercato.
+11
 
-12
+22
 
 Aggiornato delle mod. adottata l’11 dic. 1997 (RU 2005 1581) e l’11 dic. 2011, in vigore
 per la Svizzera dal 9 gen. 2013 (RU 2013 2037).
 
-22
-
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 0.814.01
 Allegato II
@@ -1248,7 +1278,7 @@ Turchia
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 3 ottobre 201313
+Campo d’applicazione il 19 luglio 201712
 Stati partecipanti
 
 Ratifica
@@ -1287,7 +1317,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
+Canada*
 Capo Verde
 Ceca, Repubblica*
 Ciad
@@ -1330,7 +1360,7 @@ Cile
 7 giugno
 22 dicembre
 
-13
+12
 
 24
 
@@ -1410,7 +1440,7 @@ Entrata in vigore
 5 settembre
 22 marzo
 
-RU 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533.
+RU 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533, 2017 3831.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1453,7 +1483,7 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.814.01
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 Stati partecipanti
 
@@ -1706,7 +1736,7 @@ Irlanda
 Islanda
 Isole Cook
 Isole Marshall
-Israele
+Israele*
 Italia
 Kazakstan*
 Kenya
@@ -1901,7 +1931,7 @@ Monaco*
 
 0.814.01
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 Stati partecipanti
 
@@ -1927,6 +1957,7 @@ Oman
 Paesi Bassi* b
 Pakistan
 Palau
+Palestina
 Panama
 Papua Nuova Guinea*
 Paraguay
@@ -1951,7 +1982,6 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole*
 Samoa
-San Marino
 
 30 settembre
 23 ottobre
@@ -1970,6 +2000,7 @@ San Marino
 20 dicembre
 1° giugno
 10 dicembre
+18 dicembre
 23 maggio
 16 marzo
 24 febbraio
@@ -1994,7 +2025,6 @@ San Marino
 2 dicembre
 28 dicembre
 29 novembre
-28 ottobre
 
 Entrata in vigore
 
@@ -2015,6 +2045,7 @@ Entrata in vigore
 1993
 1994
 1999 A
+2015 A
 1995
 1993
 1994
@@ -2039,7 +2070,6 @@ Entrata in vigore
 1996 A
 1994
 1994
-1994
 
 21 marzo
 3 giugno
@@ -2058,6 +2088,7 @@ Entrata in vigore
 21 marzo
 30 agosto
 9 marzo
+17 marzo
 21 agosto
 21 marzo
 25 maggio
@@ -2082,7 +2113,6 @@ Entrata in vigore
 2 marzo
 28 marzo
 27 febbraio
-26 gennaio
 
 1994
 2006
@@ -2101,6 +2131,7 @@ Entrata in vigore
 1994
 1994
 2000
+2016
 1995
 1994
 1994
@@ -2125,7 +2156,6 @@ Entrata in vigore
 1997
 1995
 1995
-1995
 
 27
 
@@ -2140,6 +2170,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -2152,12 +2183,13 @@ Slovenia*
 Somalia
 Spagna
 Sri Lanka
-Stati Uniti
+Stati Uniti d’America*
 Sudafrica
 Sudan
+Sudan del Sud
 Suriname
 Svezia
-Svizzera*
+Svizzera
 Swaziland
 Tagikistan
 Tanzania
@@ -2181,6 +2213,7 @@ Venezuela
 Vietnam
 Yemen
 
+28 ottobre
 29 settembre
 22 settembre
 17 ottobre
@@ -2196,6 +2229,7 @@ Yemen
 15 ottobre
 29 agosto
 19 novembre
+17 febbraio
 14 ottobre
 23 giugno
 10 dicembre
@@ -2226,6 +2260,7 @@ Yemen
 
 Entrata in vigore
 
+1994
 1999
 1992
 1994
@@ -2241,6 +2276,7 @@ Entrata in vigore
 1992
 1997
 1993
+2014 A
 1997
 1993
 1993
@@ -2267,6 +2303,7 @@ Entrata in vigore
 1994
 1996
 
+26 gennaio
 28 dicembre
 21 marzo
 15 gennaio
@@ -2282,6 +2319,7 @@ Entrata in vigore
 21 marzo
 27 novembre
 21 marzo
+18 maggio
 12 gennaio
 21 marzo
 21 marzo
@@ -2308,6 +2346,7 @@ Entrata in vigore
 14 febbraio
 21 maggio
 
+1995
 1999
 1994
 1995
@@ -2323,6 +2362,7 @@ Entrata in vigore
 1994
 1997
 1994
+2014
 1998
 1994
 1994
@@ -2351,7 +2391,7 @@ Entrata in vigore
 
 0.814.01
 
-Cambiamenti climatici
+Cambiamenti climatici. Conv. quadro delle Nazioni Unite
 
 Stati partecipanti
 

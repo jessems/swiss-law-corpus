@@ -4,23 +4,23 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)"
 lang: "de"
-version: "2013-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20131003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20131003-de-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20170719/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20170719-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.814.01
 
 Rahmenübereinkommen
 der Vereinten Nationen über Klimaänderungen
 Abgeschlossen in New York am 9. Mai 1992
-Von der Bundesversammlung genehmigt am 23. September 19932
+Von der Bundesversammlung genehmigt am 23. September 19931
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Dezember 1993
 In Kraft getreten für die Schweiz am 21. März 1994
 
-(Stand am 3. Oktober 2013)
+(Stand am 19. Juli 2017)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Änderungen des Erdklimas und ihre nachteiligen Auswirkungen die ganze Menschheit mit Sorge erfüllen,
@@ -43,13 +43,11 @@ einem wirksamen und angemessenen internationalen Handeln entsprechend ihren
 gemeinsamen, aber unterschiedlichen Verantwortlichkeiten, ihren jeweiligen Fähigkeiten sowie ihrer sozialen und wirtschaftlichen Lage zu beteiligen,
 unter Hinweis auf die einschlägigen Bestimmungen der am 16. Juni 1972 in Stockholm angenommenen Erklärung der Konferenz der Vereinten Nationen über die
 Umwelt des Menschen,
-
-AS 1994 1052; BBl 1993 II 121
+sowie unter Hinweis darauf, dass die Staaten nach der Charta der Vereinten Nationen2 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigeAS 1994 1052; BBl 1993 II 121
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1994 1051
+2
+SR 0.120
 
 1
 
@@ -57,7 +55,7 @@ AS 1994 1051
 
 Schutz des ökologischen Gleichgewichts
 
-sowie unter Hinweis darauf, dass die Staaten nach der Charta der Vereinten Nationen3 und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Ressourcen gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
+nen Ressourcen gemäss ihrer eigenen Umwelt- und Entwicklungspolitik zu nutzen,
 sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die innerhalb ihres
 Hoheitsbereichs oder unter ihrer Kontrolle ausgeübt werden, der Umwelt in anderen
 Staaten oder in Gebieten ausserhalb der nationalen Hoheitsbereiche kein Schaden
@@ -79,9 +77,9 @@ eines Ansteigens des Meeresspiegels auf Inseln und Küstengebiete, insbesondere
 tiefliegende Küstengebiete, sowie die einschlägigen Bestimmungen der Resolution
 44/172 der Generalversammlung vom 19. Dezember 1989 über die Durchführung
 des Aktionsplans zur Bekämpfung der Wüstenbildung,
-ferner unter Hinweis auf das Wiener Übereinkommen von 19854 zum Schutz der
-Ozonschicht sowie das Montrealer Protokoll von 19875 über Stoffe, die zu einem
-Abbau der Ozonschicht führen, in seiner am 29. Juni 19906 angepassten und geänderten Fassung,
+ferner unter Hinweis auf das Wiener Übereinkommen von 19853 zum Schutz der
+Ozonschicht sowie das Montrealer Protokoll von 19874 über Stoffe, die zu einem
+Abbau der Ozonschicht führen, in seiner am 29. Juni 19905 angepassten und geänderten Fassung,
 in Anbetracht der am 7. November 1990 angenommenen Ministererklärung der
 Zweiten Weltklimakonferenz,
 im Bewusstsein der wertvollen analytischen Arbeit, die von vielen Staaten im
@@ -89,25 +87,22 @@ Bereich der Klimaänderungen geleistet wird, und der wichtigen Beiträge der Wel
 anderer Organe, Organisationen und Gremien der Vereinten Nationen sowie anderer
 internationaler und zwischenstaatlicher Gremien zum Austausch der Ergebnisse der
 wissenschaftlichen Forschung und zur Koordinierung der Forschung,
-
-3
+in der Erkenntnis, dass die für das Verständnis und die Behandlung des Problems der
+Klimaänderungen notwendigen Schritte für die Umwelt sowie sozial und wirtschaftlich am wirksamsten sind, wenn sie auf einschlägigen wissenschaftlichen, techni3
 4
 5
-6
 
 2
 
-SR 0.120
 SR 0.814.02
 SR 0.814.021
 AS 1993 1078
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
-in der Erkenntnis, dass die für das Verständnis und die Behandlung des Problems der
-Klimaänderungen notwendigen Schritte für die Umwelt sowie sozial und wirtschaftlich am wirksamsten sind, wenn sie auf einschlägigen wissenschaftlichen, technischen und wirtschaftlichen Erwägungen beruhen und unter Berücksichtigung neuer
+schen und wirtschaftlichen Erwägungen beruhen und unter Berücksichtigung neuer
 Erkenntnisse in diesen Bereichen laufend neu bewertet werden,
 in der Erkenntnis, dass verschiedene Massnahmen zur Bewältigung der Klimaänderungen ihre wirtschaftliche Berechtigung in sich selbst haben und ausserdem zur
 Lösung anderer Umweltprobleme beitragen können,
@@ -138,12 +133,7 @@ Bedingungen,
 entschlossen, das Klimasystem für heutige und künftige Generationen zu schützen –
 sind wie folgt übereingekommen:
 
-3
-
-0.814.01
 Art. 1
-
-Schutz des ökologischen Gleichgewichts
 
 Begriffsbestimmungen
 
@@ -152,10 +142,15 @@ Im Sinne dieses Übereinkommens
 
 bedeutet «nachteilige Auswirkungen der Klimaänderungen» die sich aus den
 Klimaänderungen ergebenden Veränderungen der belebten oder unbelebten
+3
+
+0.814.01
+
+Schutz des ökologischen Gleichgewichts
+
 Umwelt, die erhebliche schädliche Wirkungen auf die Zusammensetzung,
 Widerstandsfähigkeit oder Produktivität naturbelassener und vom Menschen
 beeinflusster Ökosysteme oder auf die Funktionsweise des sozioökonomischen Systems oder die Gesundheit und das Wohlergehen des Menschen haben;
-
 2.
 
 bedeutet «Klimaänderungen» Änderungen des Klimas, die unmittelbar oder
@@ -202,14 +197,15 @@ Art. 2
 Ziel
 
 Das Endziel dieses Übereinkommens und aller damit zusammenhängenden Rechtsinstrumente, welche die Konferenz der Vertragsparteien beschliesst, ist es, in Übereinstimmung mit den einschlägigen Bestimmungen des Übereinkommens die Stabilisierung der Treibhausgaskonzentrationen in der Atmosphäre auf einem Niveau zu
+erreichen, auf dem eine gefährliche anthropogene Störung des Klimasystems verhindert wird. Ein solches Niveau sollte innerhalb eines Zeitraums erreicht werden, der
+ausreicht, damit sich die Ökosysteme auf natürliche Weise den Klimaänderungen
+
 4
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
-erreichen, auf dem eine gefährliche anthropogene Störung des Klimasystems verhindert wird. Ein solches Niveau sollte innerhalb eines Zeitraums erreicht werden, der
-ausreicht, damit sich die Ökosysteme auf natürliche Weise den Klimaänderungen
 anpassen können, die Nahrungsmittelerzeugung nicht bedroht wird und die wirtschaftliche Entwicklung auf nachhaltige Weise fortgeführt werden kann.
 Art. 3
 
@@ -248,27 +244,30 @@ Anpassungsmassnahmen erfassen sowie alle Wirtschaftsbereiche einschliessen. Bem�
 
 4.
 
-Die Vertragsparteien haben das Recht, eine nachhaltige Entwicklung zu fördern, und sollten dies tun. Politiken und Massnahmen zum Schutz des Klimasystems vor vom Menschen verursachten Veränderungen sollen den speziellen Verhältnissen jeder Vertragspartei angepasst sein und in die
-nationalen Entwicklungsprogramme eingebunden werden, wobei zu berücksichtigen ist, dass wirtschaftliche Entwicklung eine wesentliche Voraussetzung für die Annahme von Massnahmen zur Bekämpfung der Klimaänderungen ist.
+Die Vertragsparteien haben das Recht, eine nachhaltige Entwicklung zu fördern, und sollten dies tun. Politiken und Massnahmen zum Schutz des Klimasystems vor vom Menschen verursachten Veränderungen sollen den speziellen Verhältnissen jeder Vertragspartei angepasst sein und in die nationalen Entwicklungsprogramme eingebunden werden, wobei zu berücksichtigen
+ist, dass wirtschaftliche Entwicklung eine wesentliche Voraussetzung für die
+Annahme von Massnahmen zur Bekämpfung der Klimaänderungen ist.
+
+5.
+
+Die Vertragsparteien sollen zusammenarbeiten, um ein tragfähiges und offenes internationales Wirtschaftssystem zu fördern, das zu nachhaltigem Wirtschaftswachstum und nachhaltiger Entwicklung in allen Vertragsparteien,
 5
 
 0.814.01
-5.
-
-Art. 4
 
 Schutz des ökologischen Gleichgewichts
 
-Die Vertragsparteien sollen zusammenarbeiten, um ein tragfähiges und offenes internationales Wirtschaftssystem zu fördern, das zu nachhaltigem Wirtschaftswachstum und nachhaltiger Entwicklung in allen Vertragsparteien,
 insbesondere denjenigen, die Entwicklungsländer sind, führt und sie damit in
 die Lage versetzt, die Probleme der Klimaänderungen besser zu bewältigen.
 Massnahmen zur Bekämpfung der Klimaänderungen, einschliesslich einseitiger Massnahmen, sollen weder ein Mittel willkürlicher oder ungerechtfertigter Diskriminierung noch eine verschleierte Beschränkung des internationalen Handels sein.
+Art. 4
+
 Verpflichtungen
 
 1. Alle Vertragsparteien werden unter Berücksichtigung ihrer gemeinsamen, aber
 unterschiedlichen Verantwortlichkeiten und ihrer speziellen nationalen und regionalen Entwicklungsprioritäten, Ziele und Gegebenheiten
 
-7
+6
 
 6
 
@@ -276,7 +275,7 @@ a)
 
 nach Artikel 12 nationale Verzeichnisse erstellen, in regelmässigen Abständen aktualisieren, veröffentlichen und der Konferenz der Vertragsparteien
 zur Verfügung stellen, in denen die anthropogenen Emissionen aller nicht
-durch das Montrealer Protokoll7 geregelten Treibhausgase aus Quellen und
+durch das Montrealer Protokoll6 geregelten Treibhausgase aus Quellen und
 der Abbau solcher Gase durch Senken aufgeführt sind, wobei von der Konferenz der Vertragsparteien zu vereinbarende, vergleichbare Methoden
 anzuwenden sind;
 
@@ -294,23 +293,22 @@ Montrealer Protokoll geregelten Treibhausgasen in allen wichtigen Bereichen, ein
 
 d)
 
-die nachhaltige Bewirtschaftung fördern sowie die Erhaltung und gegebenenfalls Verbesserung von Senken und Speichern aller nicht durch das
-Montrealer Protokoll geregelten Treibhausgase, darunter Biomasse, Wälder
-und Meere sowie andere Ökosysteme auf dem Land, an der Küste und im
-Meer, fördern und dabei zusammenarbeiten;
+die nachhaltige Bewirtschaftung fördern sowie die Erhaltung und gegebenenfalls Verbesserung von Senken und Speichern aller nicht durch das Montrealer Protokoll geregelten Treibhausgase, darunter Biomasse, Wälder und
+Meere sowie andere Ökosysteme auf dem Land, an der Küste und im Meer,
+fördern und dabei zusammenarbeiten;
 
 e)
 
 bei der Vorbereitung auf die Anpassung an die Auswirkungen der Klimaänderungen zusammenarbeiten; angemessene integrierte Pläne für die
 Bewirtschaftung von Küstengebieten, für Wasservorräte und die Landwirtschaft sowie für den Schutz und die Wiederherstellung von Gebieten, die
+von Dürre und Wüstenbildung – vor allem in Afrika – sowie von Überschwemmungen betroffen sind, entwickeln und ausarbeiten;
 
 SR 0.814.021
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
-von Dürre und Wüstenbildung – vor allem in Afrika – sowie von Überschwemmungen betroffen sind, entwickeln und ausarbeiten;
 f)
 
 in ihre einschlägigen Politiken und Massnahmen in den Bereichen Soziales,
@@ -349,16 +347,16 @@ Durchführung des Übereinkommens zuleiten,
 aufgeführten Vertragsparteien übernehmen folgende spezifischen Verpflichtungen:
 a)
 
-8
+7
 
-Jede dieser Vertragsparteien beschliesst nationale8 Politiken und ergreift entsprechende Massnahmen zur Abschwächung der Klimaänderungen, indem
+Jede dieser Vertragsparteien beschliesst nationale7 Politiken und ergreift entsprechende Massnahmen zur Abschwächung der Klimaänderungen, indem
 sie ihre anthropogenen Emissionen von Treibhausgasen begrenzt und ihre
 Treibhausgassenken und -speicher schützt und erweitert. Diese Politiken und
 Massnahmen werden zeigen, dass die entwickelten Länder bei der Änderung
 der längerfristigen Trends bei anthropogenen Emissionen in Übereinstimmung mit dem Ziel des Übereinkommens die Führung übernehmen, und
-zwar in der Erkenntnis, dass eine Rückkehr zu einem früheren Niveau
-anthropogener Emissionen von Kohlendioxid und anderen nicht durch das
-Montrealer Protokoll geregelten Treibhausgasen bis zum Ende dieses Jahrzehnts zu einer solchen Änderung beitragen würde; sie berücksichtigen die
+zwar in der Erkenntnis, dass eine Rückkehr zu einem früheren Niveau anthropogener Emissionen von Kohlendioxid und anderen nicht durch das Montrealer Protokoll geregelten Treibhausgasen bis zum Ende dieses Jahrzehnts
+zu einer solchen Änderung beitragen würde; sie berücksichtigen die unterschiedlichen Ausgangspositionen und Ansätze sowie die unterschiedlichen
+Wirtschaftsstrukturen und Ressourcen dieser Vertragsparteien und tragen der
 
 Dies schliesst die von Organisationen der regionalen Wirtschaftsintegration
 beschlossenen Politiken und Massnahmen ein.
@@ -369,11 +367,11 @@ beschlossenen Politiken und Massnahmen ein.
 
 Schutz des ökologischen Gleichgewichts
 
-unterschiedlichen Ausgangspositionen und Ansätze sowie die unterschiedlichen Wirtschaftsstrukturen und Ressourcen dieser Vertragsparteien und tragen der Notwendigkeit, ein starkes und nachhaltiges Wirtschaftswachstum
-aufrechtzuerhalten, den verfügbaren Technologien und anderen Einzelumständen sowie der Tatsache Rechnung, dass jede dieser Vertragsparteien zu
-dem weltweiten Bemühen um die Verwirklichung des Zieles gerechte und
-angemessene Beiträge leisten muss. Diese Vertragsparteien können solche
-Politiken und Massnahmen gemeinsam mit anderen Vertragsparteien durchführen und können andere Vertragsparteien dabei unterstützen, zur Verwirklichung des Zieles des Übereinkommens und insbesondere dieses Buchstabens beizutragen;
+Notwendigkeit, ein starkes und nachhaltiges Wirtschaftswachstum aufrechtzuerhalten, den verfügbaren Technologien und anderen Einzelumständen
+sowie der Tatsache Rechnung, dass jede dieser Vertragsparteien zu dem
+weltweiten Bemühen um die Verwirklichung des Zieles gerechte und angemessene Beiträge leisten muss. Diese Vertragsparteien können solche Politiken und Massnahmen gemeinsam mit anderen Vertragsparteien durchführen
+und können andere Vertragsparteien dabei unterstützen, zur Verwirklichung
+des Zieles des Übereinkommens und insbesondere dieses Buchstabens beizutragen;
 
 8
 
@@ -412,16 +410,21 @@ erfolgen weitere Überprüfungen in von der Konferenz der Vertragsparteien
 festgelegten regelmässigen Abständen, bis das Ziel des Übereinkommens
 verwirklicht ist;
 
-Klimaänderungen
-
-0.814.01
-
 e)
 
 jede dieser Vertragsparteien
-i) koordiniert, soweit dies angebracht ist, mit den anderen oben genannten
+
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
+
+i)
+
+ii)
+
+0.814.01
+
+koordiniert, soweit dies angebracht ist, mit den anderen oben genannten
 Vertragsparteien einschlägige Wirtschafts- und Verwaltungsinstrumente, die im Hinblick auf die Verwirklichung des Zieles des Übereinkommens entwickelt wurden;
-ii) bestimmt und überprüft in regelmässigen Abständen ihre eigenen Politiken und Praktiken, die zu Tätigkeiten ermutigen, die zu einem höheren
+bestimmt und überprüft in regelmässigen Abständen ihre eigenen Politiken und Praktiken, die zu Tätigkeiten ermutigen, die zu einem höheren
 Niveau der anthropogenen Emissionen von nicht durch das Montrealer
 Protokoll geregelten Treibhausgasen führen, als sonst entstünde;
 
@@ -459,13 +462,13 @@ aufgeführten entwickelten Vertragsparteien ergreifen alle nur möglichen Massna
 andere Vertragsparteien, insbesondere solche, die Entwicklungsländer sind, oder den
 Zugang dazu, soweit dies angebracht ist, zu fördern, zu erleichtern und zu finanzieren, um es ihnen zu ermöglichen, die Bestimmungen des Übereinkommens durchzuführen. Dabei unterstützen die Vertragsparteien, die entwickelte Länder sind, die
 Entwicklung und Stärkung der im Land vorhandenen Fähigkeiten und Technologien
+der Vertragsparteien, die Entwicklungsländer sind. Andere Vertragsparteien und
 9
 
 0.814.01
 
 Schutz des ökologischen Gleichgewichts
 
-der Vertragsparteien, die Entwicklungsländer sind. Andere Vertragsparteien und
 Organisationen, die dazu in der Lage sind, können auch zur Erleichterung der Weitergabe solcher Technologien beitragen.
 6. Die Konferenz der Vertragsparteien gewährt den in Anlage I aufgeführten Vertragsparteien, die sich im Übergang zur Marktwirtschaft befinden, ein gewisses
 Mass an Flexibilität bei der Erfüllung ihrer in Absatz 2 genannten Verpflichtungen,
@@ -522,7 +525,7 @@ Darüber hinaus kann die Konferenz der Vertragsparteien gegebenenfalls Massnahme
 
 10
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
@@ -627,7 +630,7 @@ d)
 
 sie fördert und leitet in Übereinstimmung mit dem Ziel und den Bestimmungen des Übereinkommens die Entwicklung und regelmässige Verfeinerung
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
@@ -750,7 +753,7 @@ Konferenz der Vertragsparteien zugewiesen werden.
 
 14
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 Art. 9
 
@@ -866,15 +869,14 @@ nachvollziehbarer Weise.
 zur Durchführung der obigen Bestimmungen, wobei sie die in Artikel 21 Absatz 3
 vorgesehenen vorläufigen Regelungen überprüft und berücksichtigt, und entscheidet,
 ob diese vorläufigen Regelungen beibehalten werden sollen. Innerhalb der darauffolgenden vier Jahre überprüft die Konferenz der Vertragsparteien den Finanzierungsmechanismus und ergreift angemessene Massnahmen.
-
+5. Die Vertragsparteien, die entwickelte Länder sind, können auch finanzielle Mittel
+im Zusammenhang mit der Durchführung des Übereinkommens auf bilateralem,
 16
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
-5. Die Vertragsparteien, die entwickelte Länder sind, können auch finanzielle Mittel
-im Zusammenhang mit der Durchführung des Übereinkommens auf bilateralem,
 regionalem oder multilateralem Weg zur Verfügung stellen, welche die Vertragsparteien, die Entwicklungsländer sind, in Anspruch nehmen können.
 Art. 12
 
@@ -885,7 +887,7 @@ des Übereinkommens
 a)
 
 ein nationales Verzeichnis der anthropogenen Emissionen aller nicht durch
-das Montrealer Protokoll9 geregelten Treibhausgase aus Quellen und des
+das Montrealer Protokoll8 geregelten Treibhausgase aus Quellen und des
 Abbaus solcher Gase durch Senken, soweit es die ihr zur Verfügung stehenden Mittel erlauben, unter Verwendung vergleichbarer Methoden, die von
 der Konferenz der Vertragsparteien gefördert und vereinbart werden;
 
@@ -925,8 +927,10 @@ Technologien, Materialien, Ausrüstungen, Techniken oder Verfahren, die zur Durc
 Schätzung aller Mehrkosten, der Verringerung von Emissionen von Treibhausgasen
 und des zusätzlichen Abbaus solcher Gase sowie einer Schätzung der sich daraus
 ergebenden Vorteile.
-
-9
+5. Jede Vertragspartei, die ein entwickeltes Land ist, und jede andere in Anlage I
+aufgeführte Vertragspartei übermittelt ihre erste Mitteilung innerhalb von sechs
+Monaten nach Inkrafttreten des Übereinkommens für diese Vertragspartei. Jede
+8
 
 SR 0.814.021
 
@@ -936,9 +940,6 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-5. Jede Vertragspartei, die ein entwickeltes Land ist, und jede andere in Anlage I
-aufgeführte Vertragspartei übermittelt ihre erste Mitteilung innerhalb von sechs
-Monaten nach Inkrafttreten des Übereinkommens für diese Vertragspartei. Jede
 nicht darin aufgeführte Vertragspartei übermittelt ihre erste Mitteilung innerhalb von
 drei Jahren nach Inkrafttreten des Übereinkommens für diese Vertragspartei oder
 nach der Bereitstellung finanzieller Mittel gemäss Artikel 4 Absatz 3. Vertragsparteien, die zu den am wenigsten entwickelten Ländern gehören, können ihre erste
@@ -976,9 +977,10 @@ Lösung von Fragen der Durchführung des Übereinkommens
 Die Konferenz der Vertragsparteien prüft auf ihrer ersten Tagung die Einführung
 eines mehrseitigen Beratungsverfahrens zur Lösung von Fragen der Durchführung
 des Übereinkommens, das den Vertragsparteien auf Ersuchen zur Verfügung steht.
+
 18
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 Art. 14
 
@@ -1075,7 +1077,7 @@ Zeitraums schriftlich notifiziert haben, dass sie die Anlage nicht annehmen. Fü
 
 20
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 
@@ -1128,7 +1130,7 @@ Umwelt und Entwicklung in Rio de Janeiro und danach vom 20. Juni 1992 bis zum
 
 Schutz des ökologischen Gleichgewichts
 
-der Vereinten Nationen oder einer ihrer Spezialorganisationen oder für Vertragsstaaten des Statuts des Internationalen Gerichtshofs10 sowie für Organisationen der
+der Vereinten Nationen oder einer ihrer Spezialorganisationen oder für Vertragsstaaten des Statuts des Internationalen Gerichtshofs9 sowie für Organisationen der
 regionalen Wirtschaftsintegration zur Unterzeichnung auf.
 Art. 21
 
@@ -1161,13 +1163,13 @@ nicht berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuübe
 3. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer
 Zuständigkeiten in bezug auf die durch das Übereinkommen erfassten Angelegenheiten. Diese Organisationen teilen auch jede wesentliche Änderung des Umfangs
 ihrer Zuständigkeiten dem Depositar mit, der seinerseits die Vertragsparteien unterrichtet.
-10
+9
 
 22
 
 SR 0.193.501
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 Art. 23
 
@@ -1213,7 +1215,7 @@ Geschehen zu New York am 9. Mai 1992
 
 Schutz des ökologischen Gleichgewichts
 
-Anlage I11
+Anlage I10
 Australien
 Belarus*
 Belgien
@@ -1263,14 +1265,14 @@ Zypern
 
 Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
-11
+10
 
 Bereinigt durch die Änd. vom 11. Dez. 1997 (AS 2005 1581) und 11. Dez. 2011, in Kraft
 für die Schweiz seit 9. Jan. 2013 (AS 2013 2037).
 
 24
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 0.814.01
 Anlage II
@@ -1309,10 +1311,10 @@ Grossbritannien und Nordirland
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 3. Oktober 201312
+Geltungsbereich am 19. Juli 201711
 Vertragsstaaten
 
-Ratifikation,
+Ratifikation
 Beitritt (B),
 Nachfolgeerklärung
 (N)
@@ -1494,21 +1496,21 @@ Dänemark
 21. März
 1994
 
-12
+11
 
 26
 
-AS 1994 1052, 2005 1581, 2007 4469, 2010 583 und 2013 3533.
+AS 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533, 2017 3831.
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
 (www.eda.admin.ch/vertraege).
 
 0.814.01
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 Vertragsstaaten
 
-Ratifikation,
+Ratifikation
 Beitritt (B),
 Nachfolgeerklärung
 (N)
@@ -1545,7 +1547,7 @@ Irak
 Iran
 Irland
 Island
-Israel
+Israel*
 Italien
 Jamaika
 Japan
@@ -1553,7 +1555,7 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada
+Kanada*
 Kap Verde
 Kasachstan*
 Katar
@@ -1725,7 +1727,7 @@ Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
-Ratifikation,
+Ratifikation
 Beitritt (B),
 Nachfolgeerklärung
 (N)
@@ -1939,11 +1941,11 @@ Niederlandeb *
 
 0.814.01
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 Vertragsstaaten
 
-Ratifikation,
+Ratifikation
 Beitritt (B),
 Nachfolgeerklärung
 (N)
@@ -1958,6 +1960,7 @@ Oman
 Österreich
 Pakistan
 Palau
+Palästina
 Panama
 Papua-Neuguinea*
 Paraguay
@@ -1992,8 +1995,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
-Suriname
-Swasiland
+Südsudan
 
 25. Juli
 1995
@@ -2010,6 +2012,7 @@ Swasiland
 1. Juni
 1994
 10. Dezember 1999 B
+18. Dezember 2015 B
 23. Mai
 1995
 16. März
@@ -2063,10 +2066,8 @@ Swasiland
 29. August
 1997
 19. November 1993
-14. Oktober
-1997
-7. Oktober
-1996
+17. Februar
+2014 B
 
 23. Oktober
 1995
@@ -2083,6 +2084,8 @@ Swasiland
 1994
 9. März
 2000
+17. März
+2016
 21. August
 1995
 21. März
@@ -2144,10 +2147,8 @@ Swasiland
 27. November 1997
 21. März
 1994
-12. Januar
-1998
-5. Januar
-1997
+18. Mai
+2014
 29
 
 0.814.01
@@ -2156,13 +2157,15 @@ Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
-Ratifikation,
+Ratifikation
 Beitritt (B),
 Nachfolgeerklärung
 (N)
 
 Inkrafttreten
 
+Suriname
+Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -2185,7 +2188,7 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staaten
+Vereinigte Staaten*
 Vereinigtes Königreich
 Bermudas
 Falklandinseln
@@ -2195,7 +2198,13 @@ Insel Man
 Jersey
 Kaimaninseln
 Vietnam
+Zentralafrikanische Republik
+Zypern
 
+14. Oktober
+1997
+7. Oktober
+1996
 4. Januar
 1996 B
 7. Januar
@@ -2252,7 +2261,15 @@ Vietnam
 7. März
 2007
 16. November 1994
+10. März
+1995
+15. Oktober
+1997
 
+12. Januar
+1998
+5. Januar
+1997
 3. April
 1996
 7. April
@@ -2313,51 +2330,34 @@ Vietnam
 2007
 14. Februar
 1995
+8. Juni
+1995
+13. Januar
+1998
 
 30
 
 0.814.01
 
-Klimaänderungen
+Klimaänderungen. Rahmenübereinkommen der Vereinten Nationen
 
 Vertragsstaaten
 
-Ratifikation,
+Ratifikation
 Beitritt (B),
 Nachfolgeerklärung
 (N)
 
-Zentralafrikanische Republik
-Zypern
-
-10. März
-15. Oktober
-
-*
-
-a
-
-b
-
 Inkrafttreten
 
-1995
-1997
-
-8. Juni
-13. Januar
-
-1995
-1998
-
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
-Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
-der SAR Macau anwendbar.
-Für das Königreich in Europa.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau ei-ne
+Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der
+SAR Macau anwendbar.
+b Für das Königreich in Europa.
 
 31
 
