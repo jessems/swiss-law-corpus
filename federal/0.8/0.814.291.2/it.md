@@ -4,12 +4,12 @@ sr: "0.814.291.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031"
 title: "Protocollo del 1992 del 27 novembre 1992 che modifica la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi (con allegato)"
 lang: "it"
-version: "2014-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20140218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20140218-it-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1031_1031_1031/20170719/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1031_1031_1031-20170719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.814.291.2
 
@@ -18,44 +18,43 @@ che modifica la Convenzione internazionale del 1969
 sulla responsabilità civile per i danni derivanti
 da inquinamento da idrocarburi
 Concluso a Londra il 27 novembre 1992
-Approvato dall’Assemblea federale l’11 dicembre 19952
+Approvato dall’Assemblea federale l’11 dicembre 19951
 Ratificato dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 luglio 1997
 
-(Stato 18 febbraio 2014)
+(Stato 19 luglio 2017)
 
 Le Parti del presente Protocollo,
-avendo esaminato la Convenzione internazionale del 19693 sulla responsabilità
+avendo esaminato la Convenzione internazionale del 19692 sulla responsabilità
 civile per i danni derivanti da inquinamento da idrocarburi e il relativo Protocollo
-del 1984,
+del 1984;
 considerando che il Protocollo del 1984 relativo a tale Convenzione, che ne amplia
-la portata e fissa un indennizzo più elevato, non è ancora entrato in vigore,
+la portata e fissa un indennizzo più elevato, non è ancora entrato in vigore;
 affermando l’importanza di preservare la viabilità del sistema internazionale di
-responsabilità e di indennizzo per l’inquinamento da idrocarburi,
+responsabilità e di indennizzo per l’inquinamento da idrocarburi;
 consci della necessità di garantire appena possibile l’entrata in vigore del contenuto
-del Protocollo del 1984,
-riconoscendo la necessità di adottare disposizioni speciali per introdurre emendamenti relativi alla Convenzione internazionale del 19714 sull’istituzione di un Fondo
+del Protocollo del 1984;
+riconoscendo la necessità di adottare disposizioni speciali per introdurre emendamenti relativi alla Convenzione internazionale del 19713 sull’istituzione di un Fondo
 internazionale per l’indennizzo dei danni derivanti da inquinamento da idrocarburi,
 hanno convenuto quanto segue:
+
 Art. 1
-La Convenzione modificata dalle disposizioni del presente Protocollo è la Convenzione internazionale del 19695 sulla responsabilità civile per i danni derivanti da
+La Convenzione modificata dalle disposizioni del presente Protocollo è la Convenzione internazionale del 19694 sulla responsabilità civile per i danni derivanti da
 inquinamento da idrocarburi, qui di seguito denominata «Convenzione del 1969
-sulla responsabilità». Per gli Stati parte del Protocollo del 19766 della Convenzione
+sulla responsabilità». Per gli Stati parte del Protocollo del 19765 della Convenzione
 del 1969 sulla responsabilità, tale espressione designa la Convenzione del 1969 sulla
 responsabilità nella versione modificata dal presente Protocollo.
-RU 1998 1031; FF 1995 IV 229
+
 1
-Il testo originale francese è pubblicato, sotto lo stesso numero, nell’ediz. franc. della
-presente Raccolta.
 2
-Art. 1 cpv. 1 let. c del DF del 11 dic. 1995 (RU 1998 1015).
 3
-RS 0.814.291
 4
-[RU 1998 1046]
 5
+
+Art. 1 cpv. 1 let. c del DF del 11 dic. 1995 (RU 1998 1015).
 RS 0.814.291
-6
+[RU 1998 1046]
+RS 0.814.291
 [RU 1988 1464]
 
 1
@@ -65,7 +64,7 @@ RS 0.814.291
 Protezione dell’equilibrio ecologico
 
 Art. 2 a 10
-...7
+...6
 Art. 11
 1. La Convenzione del 1969 sulla responsabilità e il presente Protocollo sono, tra le
 Parti del presente Protocollo, considerati e interpretati come un solo strumento.
@@ -108,7 +107,7 @@ del 1969 sulla responsabilità è vincolato dalle disposizioni della Convenzione
 confronti degli altri Stati parte del Protocollo, ma non è vincolato dalle disposizioni
 della Convenzione del 1969 sulla responsabilità nei confronti degli Stati parte di tale
 Convenzione.
-7
+6
 
 2
 
@@ -292,7 +291,7 @@ che l’hanno firmato o che vi hanno aderito.
 
 3. All’entrata in vigore del presente Protocollo, il Segretario generale dell’Organizzazione ne trasmette una copia al Segretariato dell’Organizzazione delle Nazioni
 Unite per la sua registrazione e pubblicazione, conformemente all’articolo 102 dello
-Statuto delle Nazioni Unite8.
+Statuto delle Nazioni Unite7.
 Art. 18
 
 Lingue
@@ -304,7 +303,7 @@ In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai rispett
 Fatto a Londra, il 27 novembre 1992.
 (Seguono le firme)
 
-8
+7
 
 6
 
@@ -315,7 +314,7 @@ Prot. del 1992
 
 0.814.291.2
 
-Campo d’applicazione il 18 febbraio 20149
+Campo d’applicazione il 19 luglio 20178
 Stati partecipanti
 
 Ratifica
@@ -399,7 +398,7 @@ Emirati Arabi Uniti
 2 gennaio
 19 novembre
 
-9
+8
 
 Entrata in vigore
 
@@ -519,7 +518,7 @@ Entrata in vigore
 2003
 1998
 
-RU 1998 1031, 2005 1673 5011, 2008 27 753, 2011 1607 e 2014 555.
+RU 1998 1031, 2005 1673 5011, 2008 27 753, 2011 1607, 2014 555, 2017 3835.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -546,8 +545,10 @@ Ghana
 Giamaica
 Giappone
 Gibuti
+Giordania
 Grecia**
 Grenada
+Guatemala
 Guinea
 India
 Indonesia
@@ -577,8 +578,6 @@ Messico
 Moldova
 Monaco
 Mongolia
-Montenegro
-Mozambico
 
 8 agosto
 30 novembre
@@ -592,8 +591,10 @@ Mozambico
 6 giugno
 24 agosto
 8 gennaio
+27 maggio
 9 ottobre
 7 gennaio
+2 agosto
 2 ottobre
 15 novembre
 6 luglio
@@ -623,8 +624,6 @@ Mozambico
 11 ottobre
 8 novembre
 8 agosto
-29 novembre
-26 aprile
 
 8
 
@@ -642,8 +641,10 @@ Entrata in vigore
 1997 A
 1994 A
 2001 A
+2015 A
 1995
 1998 A
+2016 A
 2002 A
 1999 A
 1999 A
@@ -673,8 +674,6 @@ Entrata in vigore
 2005 A
 1996
 2008 A
-2011 A
-2002 A
 
 8 agosto
 30 novembre
@@ -688,8 +687,10 @@ Entrata in vigore
 6 giugno
 30 maggio
 8 gennaio
+27 maggio
 9 ottobre
 7 gennaio
+2 agosto
 2 ottobre
 15 novembre
 6 luglio
@@ -719,8 +720,6 @@ Entrata in vigore
 11 ottobre
 8 novembre
 8 agosto
-29 novembre
-26 aprile
 
 2005
 2000
@@ -734,8 +733,10 @@ Entrata in vigore
 1998
 1996
 2002
+2016
 1996
 1999
+2017
 2003
 2000
 2000
@@ -765,8 +766,6 @@ Entrata in vigore
 2006
 1997
 2009
-2012
-2003
 
 Responsabilità civile per i danni derivanti da inquinamento da idrocarburi.
 Prot. del 1992
@@ -776,20 +775,37 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Montenegro
+29 novembre
+Mozambico
+26 aprile
+Myanmar
+12 luglio
 Namibia
 18 dicembre
+Nicaragua
+4 aprile
 Nigeria
 24 maggio
 Niue
 27 giugno
 Norvegia
 3 aprile
-Nuova Zelanda*
+Nuova Zelanda a
 25 giugno
 Oman
 8 luglio
 Paesi Bassi
 15 novembre
+Aruba
+12 aprile
+Curaçao
+10 ottobre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+10 ottobre
+Sint Maarten
+10 ottobre
 Pakistan
 2 marzo
 Palau
@@ -840,35 +856,55 @@ Terra antartica britannica
 Territorio britannico dell’Oceano
 Indiano
 20 febbraio
-Gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-20 febbraio
-Romania
-27 novembre
-Russia*
-20 marzo
-Saint Kitts e Nevis
-7 ottobre
-Saint Lucia
-20 maggio
-Saint Vincent e Grenadine
-9 ottobre
-Salomone, Isole
-30 giugno
-Samoa
-1° febbraio
 
 0.814.291.2
 
 Entrata in vigore
 
+2011 A
 2002 A
+2016 A
+2002 A
+2014 A
 2002 A
 2012 A
 1995
 1998 A
 1994 A
 1996 A
+2006
+2010
+
+29 novembre
+26 aprile
+12 luglio
+18 dicembre
+4 aprile
+24 maggio
+27 giugno
+30 maggio
+25 giugno
+30 maggio
+15 novembre
+12 aprile
+10 ottobre
+
+2012
+2003
+2017
+2003
+2015
+2003
+2013
+1996
+1999
+1996
+1997
+2006
+2010
+
+2010
+2010
 2005
 2011 A
 1999 A
@@ -882,13 +918,8 @@ Entrata in vigore
 1998
 1998
 
-18 dicembre
-24 maggio
-27 giugno
-30 maggio
-25 giugno
-30 maggio
-15 novembre
+10 ottobre
+10 ottobre
 2 marzo
 29 settembre
 18 marzo
@@ -902,13 +933,8 @@ Entrata in vigore
 20 febbraio
 20 febbraio
 
-2003
-2003
-2013
-1996
-1999
-1996
-1997
+2010
+2010
 2006
 2012
 2000
@@ -966,44 +992,21 @@ Entrata in vigore
 20 febbraio
 
 1998
-
-1998
-2000 A
-2000 A
-2004 A
-2004 A
-2001 A
-2004 A
-2002 A
-
-20 febbraio
-27 novembre
-20 marzo
-7 ottobre
-20 maggio
-9 ottobre
-30 giugno
-1° febbraio
-
-1998
-2001
-2001
-2005
-2005
-2002
-2005
-2003
 9
 
 0.814.291.2
 
-Protezione dell’equilibrio ecologico
-
 Stati partecipanti
 
-Ratifica
-Adesione (A)
-
+Gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+Romania
+Russia*
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
 Seicelle
 Senegal
 Serbia
@@ -1018,6 +1021,7 @@ Sudafrica
 Svezia
 Svizzera
 Tanzania
+Thailandia
 Togo
 Tonga
 Trinidad e Tobago
@@ -1033,6 +1037,21 @@ Venezuela
 Vietnam
 Yemen
 
+10
+
+Protezione dell’equilibrio ecologico
+
+Ratifica
+Adesione (A)
+
+20 febbraio
+27 novembre
+20 marzo
+7 ottobre
+20 maggio
+9 ottobre
+30 giugno
+1° febbraio
 23 luglio
 2 agosto
 25 maggio
@@ -1047,6 +1066,7 @@ Yemen
 25 maggio
 4 luglio
 19 novembre
+7 luglio
 23 aprile
 10 dicembre
 6 marzo
@@ -1062,11 +1082,16 @@ Yemen
 17 giugno
 20 settembre
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-
 Entrata in vigore
 
+1998
+2000 A
+2000 A
+2004 A
+2004 A
+2001 A
+2004 A
+2002 A
 1999 A
 2011
 2011 A
@@ -1081,6 +1106,7 @@ Entrata in vigore
 1995
 1996 A
 2002 A
+2017 A
 2012 A
 1999 A
 2000 A
@@ -1096,6 +1122,14 @@ Entrata in vigore
 2003 A
 2006 A
 
+20 febbraio
+27 novembre
+20 marzo
+7 ottobre
+20 maggio
+9 ottobre
+30 giugno
+1° febbraio
 23 luglio
 2 agosto
 25 dicembre
@@ -1110,6 +1144,7 @@ Entrata in vigore
 30 maggio
 4 luglio
 19 novembre
+7 luglio
 23 aprile
 10 dicembre
 6 marzo
@@ -1125,6 +1160,14 @@ Entrata in vigore
 17 giugno
 20 settembre
 
+1998
+2001
+2001
+2005
+2005
+2002
+2005
+2003
 2000
 2012
 2012
@@ -1139,6 +1182,7 @@ Entrata in vigore
 1996
 1997
 2003
+2018
 2013
 2000
 2001
@@ -1154,9 +1198,29 @@ Entrata in vigore
 2004
 2007
 
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare al sito dell'Organizzazione marittima mondiale (OMI):
-http://www.imo.org/About/Conventions/Pages/Home.aspx ed ottenere presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Responsabilità civile per i danni derivanti da inquinamento da idrocarburi.
+Prot. del 1992
 
-10
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+0.814.291.2
+
+Entrata in vigore
+
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si possono consultare al sito dell'Organizzazione marittima mondiale (OMI):
+www.imo.org/About/Conventions/Pages/Home.aspx ed ottenere presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a Il protocollo non si applica a Tokelau.
+
+11
+
+0.814.291.2
+
+12
+
+Protezione dell’equilibrio ecologico
