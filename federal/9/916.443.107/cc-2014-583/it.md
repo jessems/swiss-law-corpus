@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordinanza delll'USAV del 21 ottobre 2014 che istituisce provvedimenti per prevenire l'introduzione della peste suina africana da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170708/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170708-it-pdf-a.pdf"
+version: "2017-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dellʼUSAV
 che istituisce provvedimenti per prevenire lʼintroduzione
 della peste suina africana da taluni Stati membri
 dell’Unione europea
-del 21 ottobre 2014 (Stato 8 luglio 2017)
+del 21 ottobre 2014 (Stato 19 luglio 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto lʼarticolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -190,8 +190,8 @@ Decisione di esecuzione 2014/709/UE della Commissione, del
 9 ottobre 2014, recante misure di protezione contro la peste suina
 africana in taluni Stati membri e che abroga la decisione di esecuzione
 2014/178/UE della Commissione, GU L 295 dell’11.10.2014, pag. 63;
-modificata da ultimo dalla decisione di esecuzione (UE) 2017/1196,
-GU L 172 del 5.7.2017, p. 18.
+modificata da ultimo dalla decisione di esecuzione (UE) 2017/1265,
+GU L 182 del 13.7.2017, pag. 42.
 
 1
 
@@ -221,8 +221,8 @@ Polonia
 
 4
 
-Nuovo testo giusta il n. I dellʼO dellʼUSAV del 7 lug. 2017, in vigore dall’8 lug. 2017
-(RU 2017 3681).
+Nuovo testo giusta il n. I dellʼO dellʼUSAV del 17 lug. 2017, in vigore dal 19 lug. 2017
+(RU 2017 3739).
 
 Provvedimenti per prevenire lʼintroduzione della peste suina africana
 da taluni Stati membri dell’UE. O dellʼUSAV
