@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2017-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20170616/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20170616-it-pdf-a.pdf"
+version: "2017-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20170720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20170720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 16 giugno 2017)
+dell’8 giugno 2012 (Stato 20 luglio 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -110,8 +110,7 @@ cui ai capoversi da 1–3 per:
 a.
 
 beni e servizi destinati esclusivamente al sostegno della Forza di disimpegno
-degli osservatori delle Nazioni Unite oppure all’utilizzo da parte di tale
-Forza;
+degli osservatori delle Nazioni Unite oppure all’utilizzo da parte di tale Forza;
 
 b.
 
@@ -210,8 +209,9 @@ e la liquefazione di gas naturale
 1 È vietato vendere, fornire, trasferire o esportare, direttamente o indirettamente, le
 
 attrezzature o le tecnologie elencate nell’allegato 3 a qualsiasi persona, entità o organismo siriani, o per un uso in Siria.
-2 È vietato fornire assistenza tecnica o servizi di intermediazione relativi alle
-attrezzature e tecnologie elencate di cui al capoverso 1.
+2 È vietato fornire assistenza tecnica o servizi di intermediazione relativi alle attrez-
+
+zature e tecnologie elencate di cui al capoverso 1.
 3 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe ai
 
 divieti di cui ai capoversi 1 e 2 per rispettare i contratti esistenti o adempiere a scopi
@@ -249,8 +249,7 @@ Divieti concernenti la produzione di energia elettrica
 
 1 È vietato concedere prestiti o crediti finanziari nonché fornire assistenza tecnica e
 
-finanziaria a qualsiasi persona, entità o organismo siriani che partecipa alla
-costruzione di nuove centrali per la produzione di energia elettrica.
+finanziaria a qualsiasi persona, entità o organismo siriani che partecipa alla costruzione di nuove centrali per la produzione di energia elettrica.
 2 È vietato acquisire o aumentare partecipazioni a imprese siriane attive nella costru-
 
 zione di nuove centrali per la produzione di energia elettrica in Siria e costituire joint
@@ -693,11 +692,9 @@ colo 17.
 4 L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di
 
 cui all’articolo 9a.
-5 Il
+5 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
-controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
-
+ne.
 22
 23
 
@@ -928,8 +925,7 @@ Allegato 2
 (art. 3 cpv. 1)
 
 Petrolio e prodotti petroliferi
-Voce di tariffa
-doganale:
+Voce di tariffa doganale:
 
 Designazione delle merci
 
@@ -1323,8 +1319,7 @@ Apparecchiature per la sorveglianza delle radiofrequenze.
 
 –
 
-Apparecchiature per interferenza nelle reti radio e nelle comunicazioni
-satellitari.
+Apparecchiature per interferenza nelle reti radio e nelle comunicazioni satellitari.
 
 –
 
@@ -1343,9 +1338,7 @@ di telefonia mobile, integrato nella carta SIM, che consente di identificare que
 – MSISDN (Mobile Subscriber Integrated Services Digital Network
 Number): numero di rete digitale integrata nei servizi dell’abbonato
 mobile. Numero unico per l’identificazione di un abbonamento ad una
-rete mobile GSM o UMTS. In altri termini, è il numero di telefono
-attribuito alla carta SIM di un telefono mobile e pertanto identifica un
-abbonato mobile nonché l’IMSI, ma per instradare le chiamate tramite
+rete mobile GSM o UMTS. In altri termini, è il numero di telefono attribuito alla carta SIM di un telefono mobile e pertanto identifica un abbonato mobile nonché l’IMSI, ma per instradare le chiamate tramite
 l’abbonato.
 – IMEI (International Mobile Equipment Identity): identificatore internazionale apparecchiature mobili). Numero, solitamente unico, che permette di identificare i telefoni mobili GSM, WCDMA e IDEN- e alcuni
 telefoni satellitari. Di solito si trova stampato all’interno dello scomparto della batteria del telefono. L’intercettazione (telefonica) può essere
@@ -1374,9 +1367,9 @@ multiplo a divisione di codice), PSTN (Public Switch Telephone Networks:
 rete telefonica pubblica commutata).
 –
 
-Apparecchiature per intercettazione e controllo di informazioni DHCP
-(Dinamyc Host Configuration Protocol: protocollo di configurazione dinamica tramite host), SMTP (Simple Mail Transfer Protocol: protocollo semplice per il trasferimento di posta) und GTP (GPRS Tunneling Protocol:
-protocollo di tunneling per il GPRS).
+Apparecchiature per intercettazione e controllo di informazioni DHCP (Dinamyc Host Configuration Protocol: protocollo di configurazione dinamica
+tramite host), SMTP (Simple Mail Transfer Protocol: protocollo semplice
+per il trasferimento di posta) und GTP (GPRS Tunneling Protocol: protocollo di tunneling per il GPRS).
 
 –
 
@@ -1396,8 +1389,7 @@ Apparecchiature per la violazione di codici WEP e WPA.
 
 –
 
-Apparecchiature per l’intercettazione di protocollo VoIP proprietario e
-standard.
+Apparecchiature per l’intercettazione di protocollo VoIP proprietario e standard.
 
 2. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
 delle apparecchiature di cui al numero 1
@@ -1415,8 +1407,9 @@ contenuto di una chiamata o dei dati della rete.
 Sono esclusi dalle disposizioni dei numeri 1–3:
 a.
 
-software che sono progettati per essere installati dall’utilizzatore senza
-ulteriore significativa assistenza da parte del fornitore e che sono generalmente disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei punti di vendita al dettaglio, in uno dei seguenti modi:
+software che sono progettati per essere installati dall’utilizzatore senza ulteriore significativa assistenza da parte del fornitore e che sono generalmente
+disponibili al pubblico in quanto venduti direttamente, senza restrizioni, nei
+punti di vendita al dettaglio, in uno dei seguenti modi:
 1. in contanti,
 2. per corrispondenza,
 25
@@ -1452,8 +1445,7 @@ Diamanti, anche lavorati, ma non montati né incastonati:
 
 7106
 
-Argento (compreso l’argento dorato e l’argento platinato)
-greggio o semilavorato, o in polvere.
+Argento (compreso l’argento dorato e l’argento platinato) greggio o semilavorato, o in polvere.
 
 7108
 
@@ -1499,11 +1491,8 @@ interessate dalle sanzioni finanziarie
 28
 
 L’all. non é pubblicato nella RU (RU 2013 255 583 1369 3675, 2014 1891 2477 2941
-4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493, 2017 2169 e
-3399). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della
-SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
-economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
+4699, 2015 807 987 1681 2081 2227, 2016 267 1779 3433 3811 4147 4493, 2017 2169
+3399 e 3743). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
 Svizzera.
 
 Provvedimenti nei confronti della Siria. O
@@ -1808,8 +1797,7 @@ b.
 
 collezioni ed esemplari provenienti da collezioni di zoologia, botanica,
 mineralogia, anatomia;
-collezioni aventi interesse storico, paleontologico, etnografico o
-numismatico;
+collezioni aventi interesse storico, paleontologico, etnografico o numismatico;
 
 Introdotto dal n. II dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 
