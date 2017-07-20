@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2017-07-14"
-source: "https://www.lexfind.ch/tolv/123413/it"
+version: "2017-07-21"
+source: "https://www.lexfind.ch/tolv/123416/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -1544,6 +1544,24 @@ Sezione Amministrativa DECS
 
 NO
 
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
+DECS
+
+NO
+
+CdS
+
+DECS
+
+NO
+
 VOLUME 5
 Atto
 
@@ -1570,24 +1588,6 @@ L
 
 stipulazione dei contratti di prestazione
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
-DECS
-
-NO
-
-CdS
-
-DECS
-
-NO
-
 DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
 VOLUME 2
 Atto No.
@@ -1596,11 +1596,7 @@ Art.
 
 L
 
-2.5.4.1.4
-
 4
-
-L
 
 2.5.4.1.4
 
@@ -1692,21 +1688,6 @@ perseguimento penale dell’alienazione di patrimonio
 Legge
 germinale umano o prodotti di embrioni o feti
 sanitaria in
-
-CdS
-
-Ufficio di sanità coadiuvato dal Medico NO
-cantonale, salvo i casi di particolare
-gravità, di competenza del Ministero
-
-VOLUME 6
-
-DSS fino a fr. 100'000.–
-NO
-Divisione fino a fr. 30'000.–
-Ufficio del medico cantonale fino a fr.
-10'000.–
-
 combinazio
 ne con art
 32 cpv. 2
@@ -1716,6 +1697,11 @@ sulla
 procreazion
 e
 
+CdS
+
+Ufficio di sanità coadiuvato dal Medico NO
+cantonale, salvo i casi di particolare
+gravità, di competenza del Ministero
 pubblico
 
 L
@@ -1745,18 +1731,26 @@ L
 
 6.1.1.1
 
+13 cpv. 1
+
 Ufficio di sanità coadiuvato dal Medico NO
-cantonale, salvo i casi di particolare
-gravità, di competenza del Ministero
-pubblico
 
 L
 
-6.1.1.1
+2.5.4.1.4
 
-13 cpv. 1
+VOLUME 6
+
 contravvenzioni alla Legge sulla medicina sulla
+
 CdS
+
+DSS fino a fr. 100'000.–
+NO
+Divisione fino a fr. 30'000.–
+Ufficio del medico cantonale fino a fr.
+10'000.–
+
 Legge
 procreazione
 sanitaria in
@@ -1772,9 +1766,33 @@ nulla osta per il rilascio del numero RCC per la
 DSS
 fatturazione LAMal in ambito di moratoria (art. 55a LAMal)
 
+cantonale, salvo i casi di particolare
+gravità, di competenza del Ministero
+pubblico
+
 Ufficio di sanità
 
 NO
+
+DSS
+
+Ufficio di sanità
+
+NO
+
+nulla osta al libero esercizio di una professione medica
+DSS
+universitaria da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare liberamente per
+un periodo non superiore ai 90 giorni
+
+Ufficio di sanità
+
+NO
+
+L
+
+6.1.1.1
 
 L
 
@@ -1789,12 +1807,6 @@ combinazio
 ne con 34
 LPMed
 
-Ufficio di sanità
-
-NO
-
-DSS
-
 L
 
 6.1.1.1
@@ -1807,16 +1819,6 @@ combinazio
 ne con 35
 cpv. 3
 LPMed
-
-nulla osta al libero esercizio di una professione medica
-DSS
-universitaria da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare liberamente per
-un periodo non superiore ai 90 giorni
-
-Ufficio di sanità
-
-NO
 
 L
 
@@ -1866,15 +1868,17 @@ combinazio
 ne con 42
 LPMed
 
+L
+
+6.1.1.1
+
+L
+
 DSS
 
 Ufficio di sanità
 
 NO
-
-L
-
-6.1.1.1
 
 23 cpv. 1
 misure disciplinari per violazione degli obblighi professionali DSS
@@ -1890,8 +1894,6 @@ Commissione di vigilanza sanitaria
 
 NO
 
-L
-
 6.1.1.1
 
 23 cpv. 1
@@ -1902,14 +1904,14 @@ combinazio
 ne con 58
 LPMed
 
+DSS
+
 Ufficio di sanità coadiuvato dal
 NO
 Medico, dal Farmacista e dal
 Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
-
-DSS
 
 L
 
@@ -2011,23 +2013,18 @@ L
 6.1.1.1
 
 23 cpv. 1
-Legge
-
-DSS
-
 ordine di provvedere alla misurazione della concentrazione DSS
+Legge
 di radon
+sanitaria in
+combinazio
+ne con 111
+ORap
 
 Ufficio di sanità
 
 NO
 
-NO
-
-sanitaria in
-combinazio
-ne con 111
-ORap
 L
 
 6.1.1.1
@@ -2064,6 +2061,10 @@ ORap
 DSS
 
 Ufficio di sanità
+
+NO
+
+DSS
 
 NO
 
@@ -2113,16 +2114,16 @@ Legge
 attuate le misure di risanamento
 sanitaria in
 combinazio
+ne con 116
+cpv. 2
+ORap
+
+DSS
 
 Ufficio di sanità
 
 NO
 
-DSS
-
-ne con 116
-cpv. 2
-ORap
 L
 
 6.1.1.1
@@ -2217,11 +2218,11 @@ L
 
 concessione autorizzazioni eccezionali
 
-CdS
-
 Ufficio di sanità
 
 NO
+
+CdS
 
 L
 
@@ -2329,11 +2330,11 @@ L
 
 autorizzazione per supplenze
 
+DSS
+
 Ufficio di sanità
 
 NO
-
-DSS
 
 L
 
@@ -2481,6 +2482,12 @@ L
 
 85 cpv. 4
 
+L
+
+6.1.1.1
+
+L
+
 revoca dell’autorizzazione
 
 CdS
@@ -2488,10 +2495,6 @@ CdS
 DSS
 
 NO
-
-L
-
-6.1.1.1
 
 90 Legge
 autorizzazione a fabbricare medicamenti secondo la
@@ -2506,8 +2509,6 @@ CdS
 Ufficio di sanità
 
 NO
-
-L
 
 6.1.1.1
 
@@ -2533,6 +2534,11 @@ L
 90 Legge
 autorizzazione alla vendita per corrispondenza di
 sanitaria in medicamenti
+combinazio
+ne con 27
+cpv. 4
+LATer, art.
+29 OM
 
 CdS
 
@@ -2540,11 +2546,6 @@ Ufficio di sanità
 
 NO
 
-combinazio
-ne con 27
-cpv. 4
-LATer, art.
-29 OM
 L
 
 6.1.1.1
@@ -2586,11 +2587,6 @@ L
 90 Legge
 controllo successivo di dispositivi medici
 sanitaria in
-combinazio
-ne con 58
-LATer, art.
-24 cpv. 2
-ODmed
 
 CdS
 
@@ -2598,6 +2594,16 @@ Farmacista cantonale
 
 NO
 
+sorveglianza sulla legalità della fabbricazione, dello
+smercio, della dispensazione e della pubblicità di agenti
+terapeutici; diritto di ottenere prelievi gratuiti; notificazione
+all’Istituto
+
+combinazio
+ne con 58
+LATer, art.
+24 cpv. 2
+ODmed
 L
 
 6.1.1.1
@@ -2631,13 +2637,6 @@ Farmacista cantonale /
 Ufficio di sanità
 
 NO
-
-sorveglianza sulla legalità della fabbricazione, dello
-smercio, della dispensazione e della pubblicità di agenti
-terapeutici; diritto di ottenere prelievi gratuiti; notificazione
-all’Istituto
-
-CdS
 
 L
 
@@ -2681,20 +2680,26 @@ L
 6.1.1.1
 
 90 Legge
-divieto della dispensazione di agenti terapeutici, la loro
-CdS
-sanitaria in importazione ed esportazione e ordine di ritiro immediato di
-combinazio agenti terapeutici dal mercato o la diffusione di
-ne con 66 raccomandazioni concernenti il comportamento da
-cpv. 2 lett. e assumere al fine di prevenire danni
-e cpv. 3
-LATer
+sanitaria in
+combinazio
+ne con 66
 
 Farmacista cantonale /
 Ufficio di sanità
 
 NO
 
+CdS
+
+divieto della dispensazione di agenti terapeutici, la loro
+CdS
+importazione ed esportazione e ordine di ritiro immediato di
+agenti terapeutici dal mercato o la diffusione di
+raccomandazioni concernenti il comportamento da
+
+cpv. 2 lett. e assumere al fine di prevenire danni
+e cpv. 3
+LATer
 L
 
 6.1.1.1
@@ -2738,8 +2743,6 @@ L
 
 95 cpv. 4
 
-multe
-
 CdS
 
 Ufficio di sanità
@@ -2747,24 +2750,20 @@ Ufficio di sanità
 NO
 
 L
+L
 
+6.1.1.1
 6.1.1.1
 
 96 cpv. 1
-
 confisca e altre misure
+97 cpv. 1, 2
 
 DSS
 
 Ufficio di sanità
 
 NO
-
-L
-
-6.1.1.1
-
-97 cpv. 1, 2
 
 L
 
@@ -2859,6 +2858,8 @@ Sezione istituti e aiuto domiciliare
 
 SI
 
+multe
+
 L
 
 6.4.5.1
@@ -2942,33 +2943,6 @@ Ufficio del veterinario cantonale
 
 NO
 
-VOLUME 8
-Atto
-
-No.
-
-Art.
-
-Oggetto
-
-L
-
-8.3.1.1
-
-11 cpv. 2
-
-multe
-
-DIPARTIMENTO DELLE ISTITUZIONI (DI)
-
-Atto
-
-No.
-
-Art.
-
-Oggetto
-
 Competenza
 originaria
 CdS
@@ -3009,6 +2983,31 @@ Dipartimento fino a fr. 30’000.–
 
 NO
 
+VOLUME 8
+Atto
+
+No.
+
+Art.
+
+Oggetto
+
+L
+
+8.3.1.1
+
+11 cpv. 2
+
+multe
+
+DIPARTIMENTO DELLE ISTITUZIONI (DI)
+Atto
+
+No.
+
+Art.
+
+Oggetto
 acquisto, manutenzione, sostituzione attrezzature
 tecniche dell’Ufficio tecnico della Sezione della
 circolazione
@@ -3090,6 +3089,10 @@ Ufficiale Capoarea fino a fr. 10’000.– NO
 Comandante fino a fr. 30’000.–
 Dipartimento fino a fr. 100’000.–
 
+R
+
+1.4.2.1.1
+
 spese detenuti, rimpatrio stranieri e servizio di
 CdS
 sorveglianza strade nazionali, indennità a interpreti,
@@ -3102,6 +3105,10 @@ Ufficiale Capoarea fino a fr. 10’000.– NO
 Comandante fino a fr. 30’000.–
 Dipartimento fino a fr. 100’000.–
 
+R
+
+1.4.2.1.4
+
 2
 
 acquisto e manutenzione apparecchi tecnici
@@ -3111,6 +3118,8 @@ CdS
 Ufficiale Capoarea fino a fr. 10’000.– NO
 Comandante fino a fr. 30’000.–
 Dipartimento fino a fr. 100’000.–
+
+L
 
 1.5.4.1
 
@@ -3304,16 +3313,6 @@ DI
 SMPP
 
 NO
-
-R
-
-1.4.2.1.1
-
-R
-
-1.4.2.1.4
-
-L
 
 L
 
@@ -4557,10 +4556,7 @@ Delega a
 
 Reclamo
 
-Ufficio pericoli naturali, incendi e
-progetti
-
-NO
+Servizi generali
 
 NO
 
@@ -4575,25 +4571,12 @@ Oggetto
 
 L
 
-7.1.1.2
-
-9a
-
-menzione sul Registro Fondiario dei territori esposti a
-pericoli naturali
-
-L
-
 7.1.2.1
 
 7 cpv. 1
 
 decisioni ed opposizioni di competenza cantonale sulle
 licenze edilizie
-
-DT
-
-Servizi generali
 
 L
 
@@ -4832,16 +4815,6 @@ chiusura strade periodo invernale
 
 CdS
 
-Area dell’esercizio e della
-manutenzione
-DC
-Area dell’esercizio e della
-manutenzione
-
-NO
-
-NO
-
 L
 
 7.2.1.2
@@ -4852,7 +4825,17 @@ chiusura strade per lavori
 
 DT
 
+Area dell’esercizio e della
+manutenzione
 DC
+Area dell’esercizio e della
+manutenzione
+
+NO
+
+DC
+
+NO
 
 NO
 
@@ -5043,10 +5026,11 @@ Sezione forestale
 
 NO
 
+VOLUME 8
+
 multe per infrazioni alla legge sulle funi metalliche sino a CdS
 fr. 500.– (1000.– per la recidiva)
 
-VOLUME 8
 Atto
 
 No.
@@ -5082,20 +5066,6 @@ L
 30, 31
 
 concessione sussidi per opere forestali
-
-CdS
-
-DA/DC fino a fr. 100’000.–
-
-NO
-
-L
-
-8.4.1.1
-
-30, 31
-
-concessione sussidi per opere di arginatura
 
 CdS
 
@@ -5898,5 +5868,5 @@ BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43;
 285; BU 2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU
 2013, 117; BU 2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301;
 BU 2014, 366; BU 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU
-2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209.
-L’allegato è aggiornato al 14 luglio 2017.
+2016, 19; BU 2016, 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227.
+L’allegato è aggiornato al 21 luglio 2017.
