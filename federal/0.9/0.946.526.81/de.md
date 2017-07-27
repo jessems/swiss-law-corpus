@@ -4,8 +4,8 @@ sr: "0.946.526.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/276"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2015-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20150414/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20150414-de-pdf-a.pdf"
+version: "2017-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/276/20170728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-276-20170728-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 14. April 2015)
+(Stand am 28. Juli 2017)
 
 Die Schweizerische Eidgenossenschaft, im Folgenden «Schweiz» genannt,
 und
@@ -122,8 +122,14 @@ Abschnitt II:
 
 Konformitätsbewertungsstellen,
 
-Abschnitt III: Benennende Behörden,
-Abschnitt IV: besondere Grundsätze für die Benennung der Konformitätsbewertungsstellen,
+Abschnitt III:
+
+Benennende Behörden,
+
+Abschnitt IV:
+
+besondere Grundsätze für die Benennung der Konformitätsbewertungsstellen,
+
 Abschnitt V:
 
 gegebenenfalls zusätzliche Bestimmungen.
@@ -194,7 +200,8 @@ Zuständigkeit dieser Vertragspartei unterstellten Konformitätsbewertungsstelle
 anzufechten.
 Eine solche Anfechtung ist in einem an die andere Vertragspartei gerichteten
 Schreiben mit objektiven und sachdienlichen Argumenten zu begründen …12.
-
+(2) Sind die Vertragsparteien hierüber uneinig und wird diese Uneinigkeit durch
+den Ausschuss bestätigt, so nehmen die Vertragsparteien unter Beteiligung der
 9
 10
 11
@@ -215,8 +222,6 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-(2) Sind die Vertragsparteien hierüber uneinig und wird diese Uneinigkeit durch
-den Ausschuss bestätigt, so nehmen die Vertragsparteien unter Beteiligung der
 betroffenen zuständigen Behörden eine gemeinsame Überprüfung der fachlichen
 Kompetenz der betreffenden Konformitätsbewertungsstelle auf Grund der vorgeschriebenen Anforderungen vor.
 Der Ausschuss berät über das Ergebnis der Überprüfung mit dem Ziel, so bald wie
@@ -241,7 +246,13 @@ Vertragsparteien vorgesehen sind, beteiligen sich die anerkannten Konformitätsb
 durchgeführt werden. Die benennenden Behörden bemühen sich nach besten Kräften
 darum, zu gewährleisten, dass die anerkannten Konformitätsbewertungsstellen in
 geeigneter Weise zusammenarbeiten.16
+Art. 10
 
+Ausschuss
+
+(1) Ein aus Vertretern der Vertragsparteien bestehender Ausschuss für gegenseitige
+Anerkennung der Konformitätsbewertung, nachstehend «Ausschuss» genannt, wird
+eingesetzt, der mit der Verwaltung dieses Abkommens betraut wird und für dessen
 13
 14
 15
@@ -259,15 +270,9 @@ Zweiter Satz eingefügt durch Art. 1 Ziff. 8 ii des Abk. vom 22. Dez. 2006, in K
 5
 
 0.946.526.81
-Art. 10
 
 Aussenhandel
 
-Ausschuss
-
-(1) Ein aus Vertretern der Vertragsparteien bestehender Ausschuss für gegenseitige
-Anerkennung der Konformitätsbewertung, nachstehend «Ausschuss» genannt, wird
-eingesetzt, der mit der Verwaltung dieses Abkommens betraut wird und für dessen
 ordnungsgemässes Funktionieren sorgt. Zu diesem Zweck gibt er Empfehlungen ab
 und fasst in den in diesem Abkommen vorgesehenen Fällen Beschlüsse. Er beschliesst einvernehmlich.
 (2) Der Ausschuss gibt sich eine Geschäftsordnung, die unter anderem die Modalitäten für die Einberufung der Sitzungen, die Ernennung des Vorsitzenden und die
@@ -303,7 +308,9 @@ Anhangs 1.17
 Abkommens ändern.
 Art. 1118
 
-Anerkennung, Rücknahme der Anerkennung, Änderung des Tätigkeitsbereichs und Aussetzung der Anerkennung von Konformitätsbewertungsstellen
+Anerkennung, Rücknahme der Anerkennung, Änderung des
+Tätigkeitsbereichs und Aussetzung der Anerkennung von
+Konformitätsbewertungsstellen
 
 (1) Für die Anerkennung von Konformitätsbewertungsstellen gilt in Bezug auf die
 in den einschlägigen Kapiteln in Anhang 1 festgelegten Anforderungen folgendes
@@ -314,15 +321,6 @@ Verfahren:
 
 6
 
-Fassung gemäss Art. 1 Ziff. 9 des Abk. vom 22. Dez. 2006, in Kraft seit
-1. Febr. 2007 (AS 2007 713).
-Fassung gemäss Art. 1 Ziff. 10 des Abk. vom 22. Dez. 2006, in Kraft seit
-1. Febr. 2007 (AS 2007 713).
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 a)
 
 Die Vertragspartei, die die Anerkennung einer Konformitätsbewertungsstelle
@@ -332,8 +330,17 @@ Informationen beizufügen.
 b)
 
 Stimmt die andere Vertragspartei dem Vorschlag zu oder erhebt keinen Einspruch innerhalb von sechzig Tagen nach der Notifizierung des Vorschlags,
-so ist die Konformitätsbewertungsstelle als anerkannte Konformitätsbewertungsstelle gemäss Artikel 5 zu betrachten.
 
+Fassung gemäss Art. 1 Ziff. 9 des Abk. vom 22. Dez. 2006, in Kraft seit
+1. Febr. 2007 (AS 2007 713).
+Fassung gemäss Art. 1 Ziff. 10 des Abk. vom 22. Dez. 2006, in Kraft seit
+1. Febr. 2007 (AS 2007 713).
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+so ist die Konformitätsbewertungsstelle als anerkannte Konformitätsbewertungsstelle gemäss Artikel 5 zu betrachten.
 c)
 
 Erhebt die andere Vertragspartei innerhalb dieser Frist von sechzig Tagen
@@ -363,6 +370,15 @@ Informationsaustausch
 
 (1) Die Vertragsparteien tauschen alle zweckdienlichen Informationen über die
 Umsetzung und Anwendung der in Anhang 1 aufgeführten Rechts- und Verwaltungsvorschriften aus.
+(2) Jede Vertragspartei unterrichtet die andere Vertragspartei über beabsichtigte
+Änderungen der Rechts- und Verwaltungsvorschriften, die für dieses Abkommen
+von Bedeutung sind, und notifiziert der anderen Vertragspartei schriftlich19 die
+neuen Bestimmungen spätestens sechzig Tage vor deren Inkrafttreten.
+
+19
+
+Wortlaut eingefügt durch Art. 1 Ziff. 11i des Abk. vom 22. Dez. 2006, in Kraft seit
+1. Febr. 2007 (AS 2007 713).
 
 7
 
@@ -370,10 +386,6 @@ Umsetzung und Anwendung der in Anhang 1 aufgeführten Rechts- und Verwaltungsvor
 
 Aussenhandel
 
-(2) Jede Vertragspartei unterrichtet die andere Vertragspartei über beabsichtigte
-Änderungen der Rechts- und Verwaltungsvorschriften, die für dieses Abkommen
-von Bedeutung sind, und notifiziert der anderen Vertragspartei schriftlich19 die
-neuen Bestimmungen spätestens sechzig Tage vor deren Inkrafttreten.
 (2a) Jede Vertragspartei notifiziert der anderen Vertragspartei schriftlich Änderungen bei ihren benennenden Behörden oder zuständigen Behörden.20
 (3) Sofern die Rechtsvorschriften einer Vertragspartei vorsehen, dass bestimmte
 Informationen von einer in ihrem Gebiet ansässigen Person für die zuständige Behörde zur Verfügung gehalten werden müssen, kann die zuständige Behörde sich
@@ -406,26 +418,24 @@ Vertragspartei dieses Abkommens ist, für die andere Vertragspartei keinerlei Ve
 Berichte, Bescheinigungen und Kennzeichen einer Konformitätsbewertungsstelle
 dieses Drittlandes mit sich bringt, ausgenommen in den Fällen, in denen zwischen
 den Vertragsparteien eine ausdrückliche Vereinbarung hierüber getroffen wurde.
-19
+Art. 16
+
+Anhänge
+
+Die Anhänge sind Bestandteile dieses Abkommens.
+
 20
 
 8
 
-Wortlaut eingefügt durch Art. 1 Ziff. 11i des Abk. vom 22. Dez. 2006, in Kraft seit
-1. Febr. 2007 (AS 2007 713).
 Eingefügt durch Art. 1 Ziff. 11ii des Abk. vom 22. Dez. 2006, in Kraft seit
 1. Febr. 2007 (AS 2007 713).
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
-Art. 16
+Art. 17
 
 0.946.526.81
-
-Anhänge
-
-Die Anhänge sind Bestandteile dieses Abkommens.
-Art. 17
 
 Räumlicher Geltungsbereich
 
@@ -466,6 +476,8 @@ Monats in Kraft, der auf die letzte Notifikation der Hinterlegung der Ratifikati
 
 21
 22
+23
+24
 
 –
 
@@ -479,15 +491,6 @@ Abkommen über die Freizügigkeit21,
 
 Abkommen über den Luftverkehr22,
 
-SR 0.142.112.681
-SR 0.748.127.192.68
-
-9
-
-0.946.526.81
-
-Aussenhandel
-
 –
 
 Abkommen über den Güter- und Personenverkehr auf Schiene und Strasse23,
@@ -495,6 +498,17 @@ Abkommen über den Güter- und Personenverkehr auf Schiene und Strasse23,
 –
 
 Abkommen über den Handel mit landwirtschaftlichen Erzeugnissen24,
+
+SR 0.142.112.681
+SR 0.748.127.192.68
+SR 0.740.72
+SR 0.916.026.81
+
+9
+
+0.946.526.81
+
+Aussenhandel
 
 –
 
@@ -518,30 +532,22 @@ Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig i
 und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
 Für die
-
-Für die
-
 Schweizerische Eidgenossenschaft:
 
+Für die
 Europäische Gemeinschaft:
 
 Pascal Couchepin
-
-Joschka Fischer
-
 Joseph Deiss
 
+Joschka Fischer
 Hans van den Broek
 
-23
-24
 25
 26
 
 10
 
-SR 0.740.72
-SR 0.916.026.81
 SR 0.172.052.68
 SR 0.420.513.1
 
@@ -562,7 +568,7 @@ Persönliche Schutzausrüstungen
 
 Kapitel 3
 
-Spielzeug
+Spielzeuge
 
 Kapitel 4
 
@@ -582,11 +588,13 @@ Funkanlagen und Telekommunikationsendgeräte
 
 Kapitel 8
 
-Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
+Geräte und Schutzsysteme zur bestimmungsgemässen
+Verwendung in explosionsgefährdeten Bereichen
 
 Kapitel 9
 
-Elektrische Betriebsmittel und elektromagnetische Verträglichkeit
+Elektrische Betriebsmittel und
+elektromagnetische Verträglichkeit
 
 Kapitel 10
 
@@ -610,8 +618,8 @@ Gute Laborpraxis (GLP)
 
 Kapitel 15
 
-Inspektion der guten Herstellungspraxis für Arzneimittel (GMP) und
-Zertifizierung der Chargen
+Inspektion der guten Herstellungspraxis (GMP)
+für Arzneimittel und Zertifizierung der Chargen
 
 Kapitel 16
 
@@ -623,7 +631,7 @@ Aufzüge
 
 Kapitel 18
 
-Biozid-Produkte
+Biozidprodukte
 
 Kapitel 19
 
@@ -639,8 +647,9 @@ Fassung gemäss Ziff. 1 des Beschlusses Nr. 2/2008 des Ausschusses vom 16. Mai 2
 (AS 2009 4621). Bereinigt gemäss Beschlüssen des Ausschusses Nr. 1/2009 vom
 21. Dez. 2009 (AS 2010 4003), gemäss Nr. 1/2010 vom 18. Okt. 2010 (AS 2011 1355),
 gemäss Nr. 1/2011 vom 20. Dez. 2011 (AS 2012 2379), gemäss Nr. 1/2012 vom
-17. Dez. 2012 (AS 2013 2039), gemäss Nr. 1/2014 vom 1. April 2014 (AS 2014 3065)
-und gemäss Nr. 1/2015 vom 14. April 2015, in Kraft seit 14. April 2015 (AS 2015 2645).
+17. Dez. 2012 (AS 2013 2039), gemäss Nr. 1/2014 vom 1. April 2014 (AS 2014 3065),
+gemäss Nr. 1/2015 vom 14. April 2015 (AS 2015 2645) und gemäss Nr. 1/2017 vom
+28. Juli 2017, in Kraft für die Schweiz seit 28. Juli 2017 (AS 2018 437).
 
 11
 
@@ -648,10 +657,8 @@ und gemäss Nr. 1/2015 vom 14. April 2015, in Kraft seit 14. April 2015 (AS 2015
 
 Aussenhandel
 
-Kapitel 1
-Maschinen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Kapitel 1 Maschinen
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Union
@@ -662,10 +669,9 @@ Richtlinie 2006/42/EG des Europäischen Parlaments und des
 Rates vom 17. Mai 2006 über Maschinen und zur Änderung
 der Richtlinie 95/16/EG (Neufassung) (ABl. L 157 vom
 9.6.2006, S. 24), zuletzt geändert mit der Richtlinie
-2009/127/EG des Europäischen Parlaments und des Rates
-vom 21. Oktober 2009 zur Änderung der Richtlinie
-2006/42/EG betreffend Maschinen zur Ausbringung von
-Pestiziden (ABl. L 310 vom 25.11.2009, S. 29)
+2009/127/EG des Europäischen Parlaments und des Rates vom
+21. Oktober 2009 zur Änderung der Richtlinie 2006/42/EG betreffend Maschinen zur Ausbringung von Pestiziden
+(ABl. L 310 vom 25.11.2009, S. 29)
 
 Schweiz
 
@@ -673,18 +679,15 @@ Schweiz
 (AS 2010 2573)
 101. Verordnung vom 19. Mai 2010 über die Produktesicherheit
 (AS 2010 2583)
-102. Verordnung vom 2. April 2008 über die Sicherheit von
-Maschinen (AS 2008 1785), zuletzt geändert am 20. April
-2011 (AS 2011 1755)
+102. Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (AS 2008 1785), zuletzt geändert am 20. April 2011
+(AS 2011 1755)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
 wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
@@ -701,8 +704,7 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Gebrauchtmaschinen
 Die Rechts- und Verwaltungsvorschriften nach Abschnitt I gelten nicht für Gebrauchtmaschinen.
 Der Grundsatz des Artikels 1 Absatz 2 dieses Abkommens gilt jedoch für Maschinen, die im Gebiet einer Vertragspartei rechtmässig in Verkehr gebracht und/oder in
@@ -728,23 +730,20 @@ im Gebiet einer Vertragspartei zuständige Person sind nicht verpflichtet, eine 
 Erstellung der technischen Unterlagen befugte Person zu benennen, die im Gebiet
 der anderen Vertragspartei niedergelassen ist.
 
-Kapitel 2
-Persönliche Schutzausrüstungen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Kapitel 2 Persönliche Schutzausrüstungen
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Union
 
 1.
 
-Richtlinie 89/686/EWG des Rates vom 21. Dezember 1989
-zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-für persönliche Schutzausrüstungen (ABl. L 399 vom
-30.12.1989, S. 18), zuletzt geändert mit der Verordnung
-(EU) Nr. 1025/2012 des Europäischen Parlaments und des
-Rates vom 25. Oktober 2012 (ABl. L 316 vom 14.11.2012,
-S. 12)
+Richtlinie 89/686/EWG des Rates vom 21. Dezember 1989 zur
+Angleichung der Rechtsvorschriften der Mitgliedstaaten für
+persönliche Schutzausrüstungen (ABl. L 399 vom 30.12.1989,
+S. 18), zuletzt geändert mit der Verordnung (EU) Nr.
+1025/2012 des Europäischen Parlaments und des Rates vom
+25. Oktober 2012 (ABl. L 316 vom 14.11.2012, S. 12)
 
 13
 
@@ -759,14 +758,12 @@ Aussenhandel
 101. Verordnung vom 19. Mai 2010 über die Produktesicherheit
 (AS 2010 2583)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
 wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
@@ -777,58 +774,52 @@ Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
 Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
 sowie die in Anhang V der Richtlinie 89/686/EWG festgelegten Kriterien.
 
-Kapitel 3
-Spielzeug
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Kapitel 3 Spielzeuge
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Union
 
 1.
 
-Schweiz
-
-100. Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
-Gebrauchsgegenstände (AS 1995 1469), zuletzt geändert am
-9. November 2011 (AS 2011 5227)
-
-14
-
 Richtlinie 2009/48/EG des Europäischen Parlaments und des
 Rates vom 18. Juni 2009 über die Sicherheit von Spielzeug
-(ABl. L 170 vom 30.6.2009, S. 1), zuletzt geändert mit der
-Verordnung (EU) Nr. 681/2013 der Kommission (ABl.
-L 195 vom 18.7.2013, S. 16) (im Folgenden «Richtlinie
+(ABl. L 170 vom 30.6.2009, S. 1), zuletzt geändert durch die
+Richtlinie (EU) Nr. 2017/898 der Kommission (ABl. L 138
+vom 25.5.2017, S. 128) (im Folgenden «Richtlinie
 2009/48/EG»)
+
+Schweiz
+
+100. Bundesgesetz vom 20. Juni 2014 über Lebensmittel und
+Gebrauchsgegenstände (AS 2017 249)
+101. Lebensmittel- und Gebrauchsgegenständeverordnung vom
+16. Dezember 2016 (AS 2017 283), zuletzt geändert am
+2. Mai 2017 (AS 2017 2695)
+102. Verordnung des Eidgenössischen Departements des Innern
+(EDI) vom 15. August 2012 über die Sicherheit von Spiel-
+
+14
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-101. Lebensmittel und Gebrauchsgegenständeverordnung vom
-23. November 2005 (AS 2005 5451), zuletzt geändert am
-23 Oktober 2013 (AS 2013 3669)
-102. Verordnung des EDI vom 15. August 2012 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS) (AS 2012
-4717), zuletzt geändert am 25. November 2013 (AS 2013
-5297)
-103. Verordnung des EDI vom 23. November 2005 über den
-Vollzug der Lebensmittelgesetzgebung (AS 2005 6555),
-zuletzt geändert am 15. August 2012 (AS 2012 4855)
+zeug (AS 2012 4717), zuletzt geändert am 1. Mai 2017
+(AS 2017 1525)
+103. Verordnung vom 16. Dezember 2016 über den Vollzug der
+Lebensmittelgesetzgebung (AS 2017 359)
 104. Verordnung vom 17. Juni 1996 über das schweizerische
-Akkreditierungssystem und die Bezeichnung von Prüf-,
-Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
-(AS 1996 1904), zuletzt geändert am 1. Juni 2012 (AS 2012
-2887)
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 20. April 2016
+(AS 2016 261)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
 Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
 von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
 fortgeschrieben.
@@ -840,14 +831,7 @@ Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
 Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
 sowie den Artikel 24 der Richtlinie 2009/48/EG.
 
-15
-
-0.946.526.81
-
-Aussenhandel
-
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Informationsaustausch betreffend die Konformitätsbescheinigung
 und die technischen Unterlagen
 Die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz können
@@ -857,6 +841,13 @@ Hersteller auf einen begründeten Antrag hin um technische Unterlagen oder die
 Mitgliedstaats oder der Schweiz können einen in der Schweiz oder in der Europäischen Union niedergelassenen Hersteller um die Übersetzung des massgeblichen
 Teils der technischen Unterlagen in eine Amtssprache der antragstellenden Behörde
 oder ins Englische ersuchen.
+
+15
+
+0.946.526.81
+
+Aussenhandel
+
 Wenn eine Marktüberwachungsbehörde die technischen Unterlagen oder eine Übersetzung von Teilen davon von einem Hersteller anfordert, kann sie dafür eine Frist
 von 30 Tagen setzen, sofern nicht eine kürzere Frist gerechtfertigt ist, weil ein
 ernstes und unmittelbares Risiko vorliegt.
@@ -882,12 +873,6 @@ Die nationalen Behörden der Schweiz können am Erfahrungsaustausch zwischen
 den nationalen Behörden der Mitgliedstaaten, die für das Notifizierungsverfahren
 nach Artikel 37 der Richtlinie 2009/48/EG zuständig sind, teilnehmen.
 
-16
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 5. Koordinierung der benannten Stellen
 Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus beziehungsweise den sektoralen Gruppen
 notifizierter Stellen im Sinne des Artikels 38 der Richtlinie 2009/48/EG direkt oder
@@ -896,6 +881,12 @@ notifizierter Stellen im Sinne des Artikels 38 der Richtlinie 2009/48/EG direkt 
 6. Marktzugang
 In der Europäischen Union oder der Schweiz niedergelassene Einführer geben ihren
 Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke
+16
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 und ihre Kontaktanschrift entweder auf dem Spielzeug selbst oder, wenn dies nicht
 möglich ist, auf der Verpackung oder in den dem Spielzeug beigefügten Unterlagen
 an.
@@ -922,9 +913,19 @@ Schweiz tätig geworden sind oder sie hinreichende Gründe zu der Annahme haben,
 dass ein unter Abschnitt 1 dieses Kapitel fallendes Spielzeug die Gesundheit oder
 Sicherheit von Menschen gefährdet, oder sie der Auffassung sind, dass sich die
 Nichtkonformität nicht auf ihr Hoheitsgebiet beschränkt, unterrichten sie nach
+Artikel 12 Absatz 4 dieses Abkommens einander und die Europäische Kommission
+unverzüglich:
 
 28
 
+–
+
+über die Ergebnisse der von ihnen durchgeführten Beurteilung und die Massnahmen, zu denen sie den betreffenden Wirtschaftsakteur aufgefordert haben;
+
+–
+
+über die vorläufigen Massnahmen, die sie ergreifen, um die Bereitstellung
+des Spielzeugs auf ihrem nationalen Markt zu untersagen oder einzuschränken, das Spielzeug vom Markt zu nehmen oder zurückzurufen, sofern der
 Dieses Verfahren verpflichtet die Europäischen Union nicht, der Schweiz nach Art. 12
 Abs. 4 der Richtlinie 2001/95/EG des Europäischen Parlaments und des Rates vom
 3. Dez. 2001 über die allgemeine Produktsicherheit (ABl. L 11 vom 15.1.2002, S. 4)
@@ -937,20 +938,9 @@ zu gewähren.
 
 Aussenhandel
 
-Artikel 12 Absatz 4 dieses Abkommens einander und die Europäische Kommission
-unverzüglich:
-–
-
-über die Ergebnisse der von ihnen durchgeführten Beurteilung und die Massnahmen, zu denen sie den betreffenden Wirtschaftsakteur aufgefordert haben;
-
-–
-
-über die vorläufigen Massnahmen, die sie ergreifen, um die Bereitstellung
-des Spielzeugs auf ihrem nationalen Markt zu untersagen oder einzuschränken, das Spielzeug vom Markt zu nehmen oder zurückzurufen, sofern der
 betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen
 ergreift. Dies umfasst die Angaben nach Artikel 42 Absatz 5 der Richtlinie
 2009/48/EG.
-
 Die Marktaufsichtsbehörden der Mitgliedstaaten oder der Schweiz, ausser der Behörde, die das Verfahren eingeleitet hat, unterrichten die Europäische Kommission
 und die übrigen nationalen Behörden unverzüglich über alle erlassenen Massnahmen
 und jede weitere ihnen vorliegende Information über die Nichtkonformität des
@@ -978,10 +968,6 @@ Stellt der Ausschuss fest, dass die Massnahme:
 
 18
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 a)
 
 nicht gerechtfertigt ist, so muss die nationale Behörde des Mitgliedstaats oder der Schweiz, die sie ergriffen hat, die Massnahme zurücknehmen;
@@ -991,6 +977,10 @@ b)
 gerechtfertigt ist, so ergreifen die Vertragsparteien die erforderlichen Massnahmen, um sicherzustellen, dass das nicht konforme Spielzeug vom Markt
 genommen wird.
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 Erklärung der Europäischen Kommission
 Zur Gewährleistung einer wirksamen Durchführung des Kapitels 3 (Spielzeug) und
 im Einklang mit der Erklärung des Rates zur Teilnahme der Schweiz an den Ausschüssen29 wird die Europäische Kommission Schweizer Fachleute an der Ausarbeitung jener Massnahmenentwürfe, die anschliessend dem nach Artikel 47 Absatz 1
@@ -998,9 +988,8 @@ der Richtlinie 2009/48/EG eingesetzten Ausschuss zu unterbreiten sind, beteilige
 
 Kapitel 4
 Medizinprodukte
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 2
+Abschnitt I Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
@@ -1010,30 +999,47 @@ Union
 
 Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-aktive implantierbare medizinische Geräte, geändert mit der
-Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. September 2003 (ABl. L 284
-vom 31.10.2003, S. 1)
+aktive implantierbare medizinische Geräte, zuletzt geändert
+durch die Verordnung (EG) Nr. 1882/2003 des Europäischen
+Parlaments und des Rates vom 29. September 2003
+(ABl. L 284 vom 31.10.2003, S. 1)
 
 2.
 
 Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über
-Medizinprodukte, geändert mit der Verordnung (EG)
-Nr. 1882/2003 des Europäischen Parlaments und des Rates
-vom 29. September 2003 (ABl. L 284 vom 31.10.2003, S. 1)
+Medizinprodukte, zuletzt geändert durch die Verordnung
+(EG) Nr. 1882/2003 des Europäischen Parlaments und des
+Rates vom 29. September 2003 (ABl. L 284 vom 31.10.2003,
+S. 1)
 
 3.
 
 Richtlinie 98/79/EG des Europäischen Parlaments und des
 Rates vom 27. Oktober 1998 über In-vitro-Diagnostika
-(ABl. L 331 vom 7.12.1998, S. 1), geändert mit der Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und
-des Rates vom 29. September 2003 (ABl. L 284 vom
-31.10.2003, S. 1)
+(ABl. L 331 vom 7.12.1998, S. 1), zuletzt geändert durch die
+Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. September 2003 (ABl. L 284
+vom 31.10.2003, S. 1) sowie berichtigt im ABl. L 22 vom
+29.1.1999, S. 75, und im ABl. L 6 vom 10.1.2002, S. 70)
 
 4.
 
 Entscheidung 2002/364/EG der Kommission vom 7. Mai
-2002 über Gemeinsame Technische Spezifikationen für
-In-Vitro-Diagnostika (ABl. L 131 vom 16.5.2002, S. 17)
+2002 über Gemeinsame Technische Spezifikationen für InVitro-Diagnostika (ABl. L 131 vom 16.5.2002, S. 17)
+
+5.
+
+Richtlinie 2003/12/EG der Kommission vom 3. Februar 2003
+zur Neuklassifizierung von Brustimplantaten im Rahmen der
+Richtlinie 93/42/EWG über Medizinprodukte (ABl. L 28
+vom 4.2.2003, S. 43)
+
+6.
+
+Verordnung (EU) Nr. 722/2012 der Kommission vom
+8. August 2012 über besondere Anforderungen betreffend die
+in der Richtlinie 90/385/EWG bzw. 93/42/EWG des Rates
+festgelegten Anforderungen an unter Verwendung von Gewebe tierischen Ursprungs hergestellte aktive implantierbare
+medizinische Geräte und Medizinprodukte (ABl. L 212 vom
 
 ABl. L 114 vom 30.4.2002, S. 429.
 
@@ -1041,24 +1047,11 @@ ABl. L 114 vom 30.4.2002, S. 429.
 
 0.946.526.81
 
-20
-
 Aussenhandel
 
-5.
+9.8.2012, S. 3)
 
-Richtlinie 2003/12/EG der Kommission vom 3. Februar
-2003 zur Neuklassifizierung von Brustimplantaten im Rahmen der Richtlinie 93/42/EWG über Medizinprodukte
-(ABl. L 28 vom 4.2.2003, S. 43)
-
-6.
-
-Verordnung (EU) Nr. 722/2012 der Kommission vom
-8. August 2012 über besondere Anforderungen betreffend
-die in der Richtlinie 90/385/EWG bzw. 93/42/EWG des
-Rates festgelegten Anforderungen an unter Verwendung von
-Gewebe tierischen Ursprungs hergestellte aktive implantierbare medizinische Geräte und Medizinprodukte (ABl. L 22
-vom 9.8.2012, S. 3)
+20
 
 7.
 
@@ -1073,19 +1066,17 @@ S. 41)
 Verordnung (EG) Nr. 2007/2006 der Kommission vom
 22. Dezember 2006 zur Durchführung der Verordnung (EG)
 Nr. 1774/2002 des Europäischen Parlaments und des Rates
-hinsichtlich der Einfuhr und Durchfuhr bestimmter aus
-Material der Kategorie 3 gewonnener Zwischenerzeugnisse
-für technische Verwendungszwecke in Medizinprodukten,
-In- vitro-Diagnostika und Laborreagenzien sowie zur Änderung der genannten Verordnung (ABl. L 379 vom
-28.12.2006, S. 98)
+hinsichtlich der Einfuhr und Durchfuhr bestimmter aus Material der Kategorie 3 gewonnener Zwischenerzeugnisse für
+technische Verwendungszwecke in Medizinprodukten, Invitro-Diagnostika und Laborreagenzien sowie zur Änderung
+der genannten Verordnung (ABl. L 379 vom 28.12.2006,
+S. 98)
 
 9.
 
 Richtlinie 2007/47/EG des Europäischen Parlaments und des
 Rates vom 5. September 2007 zur Änderung der Richtlinien
-90/385/EWG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare
-medizinische Geräte und 93/42/EWG des Rates über Medizinprodukte sowie der Richtlinie 98/8/EG über das Inverkehrbringen von Biozid-Produkten (ABl. L 247 vom
-21.9.2007, S. 21)
+90/385/EWG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte und 93/42/EWG des Rates über Medizinprodukte sowie der Richtlinie 98/8/EG über das Inverkehrbringen von Biozid-Produkten (ABl. L 247 vom 21.9.2007,
+S. 21)
 
 10.
 
@@ -1099,12 +1090,6 @@ Richtlinie 2011/100/EU der Kommission vom 20. Dezember
 2011 zur Änderung der Richtlinie 98/79/EG des Europäischen Parlaments und des Rates über In-vitro-Diagnostika
 (ABl. L 341 vom 22.12.2011, S. 50)
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-Schweiz
-
-0.946.526.81
-
 12.
 
 Richtlinie 2011/65/EU des Europäischen Parlaments und des
@@ -1113,121 +1098,126 @@ bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten (ABl. L 174 v
 
 13.
 
-Beschluss 2010/227/EU der Kommission vom 19. April
-2010 über die Europäische Datenbank für Medizinprodukte
-(Eudamed) (ABl. L 102 vom 23.4.2010, S. 45)
+Beschluss 2010/227/EU der Kommission vom 19. April 2010
+über die Europäische Datenbank für Medizinprodukte (Eudamed) (ABl. L 102 vom 23.4.2010, S. 45)
 
 14.
 
-Verordnung (EU) Nr. 207/2012 der Kommission vom
-9. März 2012 über elektronische Gebrauchsanweisungen für
-Medizinprodukte (ABl. L 72 vom 10.3.2012, S. 28)
+Verordnung EU) Nr. 207/2012 der Kommission vom 9. März
+2012 über elektronische Gebrauchsanweisungen für Medizinprodukte (ABl. L 72 vom 10.3.2012, S. 28)
 
 15.
 
-Durchführungsverordnung (EU) Nr. 920/2013 der Kommission vom 24. September 2013 über die Benennung und
-Beaufsichtigung benannter Stellen gemäss der Richtlinie
+Durchführungsverordnung (EU) Nr. 920/2013 der Kommission vom 24. September 2013 über die Benennung und Beaufsichtigung benannter Stellen gemäss der Richtlinie
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 90/385/EWG des Rates über aktive implantierbare medizinische Geräte und der Richtlinie 93/42/EWG des Rates über
 Medizinprodukte (ABl. L 253 vom 25.9.2013, S. 8)
+Schweiz
 
-100. Bundesgesetz über Arzneimittel und Medizinprodukte
-(Heilmittelgesetz, HMG) vom 15. Dezember 2000 (AS 2001
-2790), zuletzt geändert am 14. Dezember 2012 (AS 2013
-1493)
+100. Bundesgesetz vom 15. Dezember 2000 über Arzneimittel
+und Medizinprodukte (AS 2001 2790), zuletzt geändert am
+1. Januar 2014 (AS 2013 4137)
 101. Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen
-Schwach- und Starkstromanlagen (AS 19 259 und BS 4
-766), zuletzt geändert am 20. März 2008 (AS 2008 3437)
+Schwach- und Starkstromanlagen (AS 19 252 und SR 4 798),
+zuletzt geändert am 20. März 2008 (AS 2008 3437)
 102. Bundesgesetz vom 9. Juni 1977 über das Messwesen
 (AS 1977 2394), zuletzt geändert am 17. Juni 2011
 (AS 2012 6235)
-103. Strahlenschutzgesetz vom 22. März 1991 (AS 1994 1933),
-zuletzt geändert am 10. Dezember 2004 (AS 2004 5391)
+103. Bundesgesetz vom 22. März 1991 über den Strahlenschutz
+(AS 1994 1933), zuletzt geändert am 10. Dezember 2004
+(AS 2004 5391)
 104. Medizinprodukteverordnung (MepV) vom 17. Oktober 2001
-(AS 2001 3487), zuletzt geändert am 11. Juni 2010
-(AS 2010 2749)
+(AS 2001 3487), zuletzt geändert am 15. April 2015
+(AS 2015 999)
 105. Verordnung vom 18. April 2007 über die Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten (EDAV) (AS 2007
-1847), zuletzt geändert am 4. September 2013 (AS 2013
-3041)
+Ausfuhr von Tieren und Tierprodukten (EDAV)
+(AS 2007 1847), zuletzt geändert am 4. September 2013
+(AS 2013 3041)
 106. Verordnung vom 17. Juni 1996 über das schweizerische
-Akkreditierungssystem und die Bezeichnung von Prüf-,
-Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
-(Akkreditierungs- und Bezeichnungsverordnung, AkkBV)
-(AS 1996 1904), zuletzt geändert am 15. Juni 2012 (AS 2012
-3631)
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)
+(AS 1996 1904), zuletzt geändert am 15. Juni 2012
+(AS 2012 3631)
+107. Bundesgesetz vom 19. Juni 1992 über den Datenschutz
+(DSG) (AS 1992 1945), zuletzt geändert am 30. September
+2011 (AS 2013 3215)
 
+Abschnitt II
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
 21
 
 0.946.526.81
 
 Aussenhandel
 
-107. Bundesgesetz vom 19. Juni 1992 über den Datenschutz
-(DSG) (AS 1992 1945), zuletzt geändert am 30. September
-2011 (AS 2013 3215)
-
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
-
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
 Abschnitt IV
-Besondere Grundsätze für die Benennung der
-Konformitätsbewertungsstellen
-Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die allgemeinen Grundsätze des Anhangs 2 dieses Abkommens sowie die
-Kriterien, die in Anhang XI der Richtlinie 93/42/EWG, in Anhang 8 der Richtlinie 90/385/EWG und in Anhang IX der Richtlinie 98/79/EG in Bezug auf die im
-Rahmen dieser Richtlinien benannten Stellen festgelegt sind
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Für die Benennung der Konformitätsbewertungsstellen gemäss diesem Kapitel
+beachten die benennenden Behörden die allgemeinen Grundsätze des Anhangs 2
+dieses Abkommens sowie, im Einklang mit der Verordnung 920/2013, die Bewertungskriterien, die in Anhang XI der Richtlinie 93/42/EWG, in Anhang 8 der Richtlinie 90/385/EWG und in Anhang IX der Richtlinie 98/79/EG festgelegt sind.
+Die Schweiz stellt Begutachter für den im Einklang mit der Verordnung 920/2013
+eingerichteten Pool zur Verfügung.
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Registrierung der für das Inverkehrbringen der Produkte
 verantwortlichen Person
-Der Hersteller oder sein Bevollmächtigter, der die in Artikel 14 der Richtlinie
-93/42/EWG oder in Artikel 10 der Richtlinie 98/79/EG genannten Medizinprodukte
-im Gebiet einer Vertragspartei in Verkehr bringt, teilt den zuständigen Behörden der
-Vertragspartei, in deren Gebiet er seinen Sitz hat, alle in diesen Artikeln vorgesehenen Informationen mit. Die Vertragsparteien anerkennen gegenseitig diese Registrierung. Der Hersteller ist nicht verpflichtet, eine im Gebiet der anderen Vertragspartei
-ansässige und für das Inverkehrbringen verantwortliche Person zu benennen.
+Der Hersteller oder sein Bevollmächtigter, der die in Artikel 14 der Richtlinie 93/42/EWG oder in Artikel 10 der Richtlinie 98/79/EG genannten Medizinprodukte im Gebiet einer Vertragspartei in Verkehr bringt, teilt den zuständigen Behörden der Vertragspartei, in deren Gebiet er seinen Sitz hat, alle in diesen Artikeln
+vorgesehenen Informationen mit. Die Vertragsparteien erkennen diese Registrierung
+gegenseitig an. Der Hersteller ist nicht verpflichtet, eine im Gebiet der anderen
+Vertragspartei ansässige und für das Inverkehrbringen verantwortliche Person zu
+benennen.
 
 2. Kennzeichnung der Medizinprodukte
-Zur Kennzeichnung der Medizinprodukte gemäss Anhang I Nummer 13.3 Buchstabe a der Richtlinie 93/42/EWG und der In-vitro-Diagnostika gemäss Anhang I
+Zur Kennzeichnung der Medizinprodukte gemäss Anhang 1 Nummer 13.3 Buchstabe a der Richtlinie 93/42/EWG und der In-vitro-Diagnostika gemäss Anhang 1
+Nummer 8.4 Buchstabe a der Richtlinie 98/79/EG geben die Hersteller der beiden
+Vertragsparteien ihren Namen oder ihren Handelsnamen sowie ihre Anschrift an. Sie
+sollen nicht verpflichtet werden, in der Kennzeichnung, auf der äusseren Verpackung oder in der Gebrauchsanweisung den Namen und die Anschrift der für das
+Inverkehrbringen verantwortlichen Person, des im Gebiet der anderen Vertragspartei
+niedergelassenen Bevollmächtigten oder des dort niedergelassenen Importeurs
+anzugeben.
+Im Fall von Produkten, die aus Drittländern eingeführt werden, um in der Union und
+der Schweiz vertrieben zu werden, enthält entweder die Kennzeichnung, die äussere
+Verpackung oder die Gebrauchsanweisung Namen und Anschrift des in der Union
+oder der Schweiz ansässigen einzigen Bevollmächtigten des Herstellers.
+
+3. Informationsaustausch
+Gemäss Artikel 9 des Abkommens tauschen die Vertragsparteien insbesondere die
+in Artikel 8 der Richtlinie 90/385/EWG, in Artikel 10 der Richtlinie 93/42/EWG, in
 22
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Nummer 8.4 Buchstabe a der Richtlinie 98/79/EG geben die Hersteller der beiden
-Vertragsparteien ihren Namen oder ihre Firma sowie ihre Anschrift an. Sie sollen
-nicht verpflichtet werden, in der Kennzeichnung, auf der äusseren Verpackung oder
-in der Gebrauchsanweisung den Namen und die Anschrift der für das Inverkehrbringen verantwortlichen Person, des im Gebiet der anderen Vertragspartei niedergelassenen Bevollmächtigten oder des dort niedergelassenen Importeurs anzugeben.
-Im Fall von Produkten, die aus Drittländern eingeführt werden, um in der Gemeinschaft und der Schweiz vertrieben zu werden, enthält entweder die Kennzeichnung,
-die äussere Verpackung oder die Gebrauchsanweisung Namen und Anschrift des in
-der Gemeinschaft oder der Schweiz ansässigen einzigen Bevollmächtigten des
-Herstellers.
+Artikel 11 der Richtlinie 98/79/EG und in Artikel 3 der Verordnung 920/2013 vorgesehenen Informationen aus.
 
-3. Informationsaustausch
-Gemäss Artikel 9 des Abkommens tauschen die Vertragsparteien insbesondere die
-in Artikel 8 der Richtlinie 90/385/EWG, in Artikel 10 der Richtlinie 93/42/EWG
-und in Artikel 11 der Richtlinie 98/79/EG vorgesehenen Informationen aus.
+4. Europäische Datenbanken
+Die zuständigen schweizerischen Behörden haben Zugang zu den mit Artikel 12 der
+Richtlinie 98/79/EG, mit Artikel 14a der Richtlinie 93/42/EWG bzw. mit Artikel 3
+der Verordnung 920/2013 eingerichteten europäischen Datenbanken. Sie übermitteln
+der Kommission und/oder der für die Verwaltung der Datenbanken zuständigen
+Stelle die in den vorgenannten Artikeln vorgesehenen Daten für die Schweiz zwecks
+Aufnahme in die europäischen Datenbanken.
 
-4. Europäische Datenbank
-Die zuständigen schweizerischen Behörden haben Zugang zu der mit Artikel 12 der
-Richtlinie 98/79/EG beziehungsweise mit Artikel 14a der Richtlinie 93/42/EWG
-eingerichteten europäischen Datenbank. Sie übermitteln der Kommission und/oder
-der für die Verwaltung der Datenbank zuständigen Stelle die in den vorgenannten
-Artikeln vorgesehenen Daten für die Schweiz zwecks Aufnahme in die Datenbank.
-
-Kapitel 5
-Gasverbrauchseinrichtungen und Heizkessel
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Kapitel 5 Gasverbrauchseinrichtungen und Heizkessel
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 1
 Europäische
 Union
@@ -1240,9 +1230,7 @@ Wirkungsgrade von mit flüssigen oder gasförmigen Brennstoffen beschickten neue
 
 Schweiz
 
-100. Luftreinhalte-Verordnung vom 16. Dezember 1985
-(Anhänge 3 und 4) (SR 814.318.142.1) und spätere
-Änderungen
+100. Luftreinhalte-Verordnung vom 16. Dezember 1985 (Anhänge 3 und 4) (SR 814.318.142.1) und spätere Änderungen
 
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
@@ -1253,27 +1241,25 @@ Union
 Richtlinie 2009/142/EG des Europäischen Parlaments und
 des Rates vom 30. November 2009 über Gasverbrauchseinrichtungen (ABl. L 330 vom 16.12.2009, S. 10)
 
-23
-
-0.946.526.81
-
 Schweiz
-
-Aussenhandel
 
 101. Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit
 (AS 2010 2573)
 102. Verordnung vom 19. Mai 2010 über die Produktesicherheit
 (AS 2010 2583)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+23
+
+0.946.526.81
+
+Aussenhandel
+
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
 wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
@@ -1286,36 +1272,26 @@ sowie die in Anhang V der Richtlinie 90/396/EWG festgelegten Kriterien.
 
 Kapitel 6
 Druckgeräte
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
-24
+Schweiz
 
 1.
 
-Richtlinie 2009/105/EG des Europäischen Parlaments und
-des Rates vom 16. September 2009 über einfache Druckbehälter (ABl. L 264 vom 8.10.2009, S. 12), zuletzt geändert
-mit der Verordnung (EU) Nr. 1025/2012 des Europäischen
-Parlaments und des Rates vom 25. Oktober 2012 (ABl.
-L 316 vom 14.11.2012, S. 12)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-Schweiz
-
-0.946.526.81
+Richtlinie 2014/29/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 über die Harmonisierung der
+Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung einfacher Druckbehälter auf dem Markt (ABl. L 96
+vom 29.3.2014, S. 45)
 
 2.
 
-Richtlinie 97/23/EG des Europäischen Parlaments und des
-Rates vom 29. Mai 1997 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Druckgeräte (ABl. L 181
-vom 9.7.1997, S. 1), zuletzt geändert mit der Verordnung
-(EG) Nr. 1882/2003 des Europäischen Parlaments und des
-Rates vom 29. September 2003 (ABl. L 284 vom
-31.10.2003, S. 1)
+Richtlinie 2014/68/EU des Europäischen Parlaments und des
+Rates vom 15. Mai 2014 über die Harmonisierung der
+Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung von Druckgeräten auf dem Markt (ABl. L 189 vom
+27.6.2014, S. 164)
 
 3.
 
@@ -1332,25 +1308,59 @@ Richtlinie 2008/68/EG des Europäischen Parlaments und des
 Rates vom 24. September 2008 über die Beförderung gefährlicher Güter im Binnenland (ABl. L 260 vom 30.9.2008,
 S. 13)
 
-100. Bundesgesetz über die Produktesicherheit vom 12. Juni 2009
-(PrSG) (AS 2010 2573)
+100. Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit
+(AS 2010 2573)
 101. Verordnung über die Produktesicherheit (PrSV) vom 19. Mai
 2010 (AS 2010 2583), zuletzt geändert am 15. Juni 2012
 (AS 2012 3631)
-102. Verordnung über die Sicherheit von einfachen Druckbehältern (Druckbehälterverordnung) vom 20. November 2002
-(AS 2003 107), zuletzt geändert am 19. Mai 2010 (AS 2010
-2583)
-103. Verordnung über die Sicherheit von Druckgeräten (Druckgeräteverordnung) vom 20. November 2002 (AS 2003 38),
-zuletzt geändert am 19. Mai 2010 (AS 2010 2583)
-104. Verordnung über das Inverkehrbringen und die Marktüberwachung von Gefahrgutumschliessungen (Gefahrgutumschliessungsverordnung, GGUV) vom 31. Oktober 2012
+102. Verordnung vom 25. November 2015 über die Sicherheit von
+
+24
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+einfachen Druckbehältern (AS 2016 227)
+103. Verordnung vom 25. November 2015 über die Sicherheit von
+Druckgeräten (AS 2016 233)
+104. Verordnung vom 31. Oktober 2012 über das Inverkehrbringen und die Marktüberwachung von Gefahrgutumschliessungen (Gefahrgutumschliessungsverordnung, GGUV)
 (AS 2012 6607)
-105. Verordnung über die Beförderung gefährlicher Güter auf der
-Strasse (SDR) vom 29. November 2002 (AS 2002 4212),
+105. Verordnung vom 29. November 2002 über die Beförderung
+gefährlicher Güter auf der Strasse (SDR) (AS 2002 4212),
 zuletzt geändert am 31. Oktober 2012 (AS 2012 6535 und
 6537)
-106. Verordnung über die Beförderung gefährlicher Güter mit
-Eisenbahnen und Seilbahnen (RSD) vom 31. Oktober 2012
+106. Verordnung vom 31. Oktober 2012 über die Beförderung
+gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)
 (AS 2012 6541)
+107. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
+
+Abschnitt II
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
+
+Abschnitt IV
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
+Behörden die allgemeinen Grundsätze in Anhang 2 dieses Abkommens sowie die
+Bewertungskriterien gemäss Kapitel 4 der Richtlinie 2014/29/EU, Kapitel 4 der
+Richtlinie 2014/68/EU oder Kapitel 4 der Richtlinie 2010/35/EU.
 
 25
 
@@ -1358,91 +1368,87 @@ Eisenbahnen und Seilbahnen (RSD) vom 31. Oktober 2012
 
 Aussenhandel
 
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
-Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
-Abkommens aufgestellt und fortgeschrieben.
-
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
-von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
-fortgeschrieben.
-
-Abschnitt IV
-Besondere Grundsätze für die Benennung der
-Konformitätsbewertungsstellen
-Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die allgemeinen Grundsätze in Anhang 2 dieses Abkommens, ferner die
-Bewertungskriterien in Anhang III der Richtlinie 2009/105/EG, in den Anhängen IV
-beziehungsweise V der Richtlinie 97/23/EG oder in Kapitel 4 der Richtlinie
-2010/35/EU.
-
 Abschnitt V
-Zusätzliche Bestimmungen
-1. Einfache Druckbehälter und Druckgeräte
-Hinsichtlich der von den nationalen Behörden zu Kontrollzwecken benötigten technischen Unterlagen genügt es, wenn die Hersteller, ihre Bevollmächtigten oder, falls
-sie nicht präsent sind, die für das Inverkehrbringen verantwortlichen Personen diese
-Unterlagen mindestens zehn Jahre, gerechnet vom letzten Herstellungsdatum an, im
-Gebiet einer der Vertragsparteien zur Verfügung halten. Die Vertragsparteien verpflichten sich, den Behörden der anderen Vertragspartei auf Antrag alle einschlägigen Unterlagen vorzulegen.
-
-2. Ortsbewegliche Druckgeräte
-1.
+Zusätzlichen Bestimmungen
+1. Wirtschaftsakteure
+1.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
 
 26
 
-Marktzugang
-1. Nach der Richtlinie 2010/35/EU beziehungsweise den einschlägigen
-schweizerischen Rechtsvorschriften hat der Bevollmächtigte seinen
-Namen und seine Anschrift in der Konformitätsbescheinigung anzugeben. Im Sinne dieser Verpf lichtung bezeichnet der Ausdruck «Bevollmächtigter» jede in der Europäischen Union oder in der Schweiz
-ansässige natürliche oder juristische Person, die vom Hersteller schrift-
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-2.
-
-3.
-2.
-
-0.946.526.81
-
-lich ermächtigt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen.
-Nach der Richtlinie 2010/35/EU beziehungsweise den einschlägigen
-schweizerischen Rechtsvorschriften hat der Einführer seinen Namen
-und seine Anschrift, unter der er kontaktiert werden kann, in der Konformitätsbescheinigung oder in einer dieser Bescheinigung beigefügten
-Unterlage anzugeben. Im Sinne dieser Verpflichtung bezeichnet der
-Ausdruck «Einführer» jede in der Europäischen Union oder in der
-Schweiz ansässige natürliche oder juristische Person, die aus einem
-Drittstaat ortsbewegliche Druckgeräte oder Teile davon auf dem Markt
-der Europäischen Union oder der Schweiz in Verkehr bringt.
-Für die Zwecke der Absätze 1 und 2 genügt es, wenn entweder der Einführer oder der Bevollmächtigte angegeben wird.
-
-Informationsaustausch über technische Unterlagen und Zusammenarbeit bei
-Korrekturmassnahmen
-Wirtschaftsteilnehmer aus der Schweiz oder einem Mitgliedstaat müssen der
-zuständigen nationalen Behörde der Schweiz oder eines Mitgliedstaats neben einem begründeten Antrag alle Informationen und Unterlagen, die zum
-Nachweis der Konformität des ortsbeweglichen Druckgeräts mit der Richtlinie 2010/35/EU oder den einschlägigen schweizerischen Rechtsvorschriften
-erforderlich sind, in einer Sprache vorlegen, die von dieser Behörde ohne
-Weiteres verstanden wird, oder auf Englisch. Sie arbeiten mit dieser Behörde auf deren Ersuchen bei allen Massnahmen zusammen, die zur Abwendung von Gefahren ergriffen werden, welche von dem ortsbeweglichen
-Druckgerät ausgehen, das sie in den Verkehr gebrachten haben.
-
-3. Identifizierung der Wirtschaftsakteure
-Die Wirtschaftsakteure benennen die Marktüberwachungsbehörde eines EU-Mitgliedstaats oder der Schweiz für einen Zeitraum von mindestens 10 Jahren
 a)
 
-jeden Wirtschaftsakteur, von dem sie ortsbewegliche Druckgeräte bezogen
-haben,
+Für die Zwecke der Pflichten gemäss Artikel 6 Absatz 3 der Richtlinie 2010/35/EU beziehungsweise Artikel 6 Absatz 6 und Artikel 8 Absatz 3
+der Richtlinie 2014/29/EU oder Artikel 6 Absatz 6 und Artikel 8 Absatz 3
+der Richtlinie 2014/68/EU und den entsprechenden schweizerischen Bestimmungen genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Herstellers. In den Fällen, in denen der Hersteller nicht in der Europäischen
+Union oder in der Schweiz ansässig ist, genügt die Angabe des Namens, des
+eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie
+der Kontaktanschrift eines im Gebiet der Europäischen Union oder der
+Schweiz ansässigen Einführers.
 
 b)
 
-jeden Wirtschaftsakteur, an den sie ortsbewegliche Druckgeräte geliefert haben.
+Für die Zwecke der Pflichten gemäss Artikel 4 Absatz 3 und Artikel 6 Absatz 6 der Richtlinie 2010/35/EU beziehungsweise Artikel 6 Absatz 3 und
+Artikel 8 Absatz 8 der Richtlinie 2014/29/EU oder Artikel 6 Absatz 3 und
+Artikel 8 Absatz 8 der Richtlinie 2014/68/EU und den entsprechenden
+schweizerischen Bestimmungen genügt es, wenn der im Gebiet der Europäischen Union oder der Schweiz ansässige Hersteller die technischen Unterlagen und die EU-Konformitätserklärung, bzw. gegebenenfalls die Konformitätsbescheinigung, zehn Jahre, gerechnet vom Inverkehrbringen in der
+Europäischen Union oder in der Schweiz, zur Verfügung hält. In den Fällen,
+in denen der Hersteller nicht in der Europäischen Union oder in der Schweiz
+ansässig ist, genügt es, wenn der in der Europäischen Union oder in der
+Schweiz ansässige Einführer eine Kopie der EU-Konformitätserklärung,
+bzw. gegebenenfalls der Konformitätsbescheinigung, zur Vorlage bei den
+Marktüberwachungsbehörden zur Verfügung hält und sicherstellt, dass die
+technischen Unterlagen diesen Behörden auf Verlangen in einem Zeitraum
+von zehn Jahren, gerechnet vom Inverkehrbringen des Produkts in der Europäischen Union oder in der Schweiz, zur Verfügung gestellt werden können.
 
-4. Amtshilfe der Marktüberwachungsbehörden
-Um eine effiziente Zusammenarbeit bei Tätigkeiten in Bezug auf in einem Mitgliedstaat oder in der Schweiz ansässige Wirtschaftsakteure zu gewährleisten, leisten die
-Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz einander Amtshilfe in angemessenem Umfang, indem sie Informationen oder Unterlagen bereitstellen, geeignete Untersuchungen oder andere angemessene Massnahmen durchführen,
-sich an Untersuchungen beteiligen, die von der anderen Vertragspartei eingeleitet
-werden.
+c)
+
+Für die Zwecke der Pflichten gemäss Artikel 6 Absatz 4, Unterabsatz zwei
+und Artikel 8 Absatz 6 der Richtlinie 2014/29/EU bzw. Artikel 6 Absatz 4,
+Unterabsatz zwei und Artikel 8 Absatz 6 der Richtlinie 2014/68/EU und den
+entsprechenden schweizerischen Bestimmungen genügt es, wenn solche
+Verpflichtungen von den im Gebiet der Europäischen Union oder der
+Schweiz ansässigen Herstellern, bzw. in dem Fall, dass der Hersteller nicht
+in der Europäischen Union oder der Schweiz ansässig ist, von dem im Ge-
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+biet der Europäischen Union oder der Schweiz ansässigen Einführer eingehalten werden.
+
+1.2. Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 5 Absatz 2 der Richtlinie 2010/35/EU,
+bzw. Artikel 7 Absatz 2 der Richtlinie 2014/29/EU oder Artikel 7 Absatz 2 der
+Richtlinie 2014/68/EU und den entsprechenden schweizerischen Bestimmungen
+bezeichnet der Ausdruck «Bevollmächtigter» jede in der Europäischen Union oder
+in der Schweiz ansässige natürliche oder juristische Person, die vom Hersteller
+schriftlich ermächtigt wurde, im Einklang mit Artikel 5 Absatz 1 der Richtlinie 2010/35/EU, bzw. Artikel 7 Absatz 1 der Richtlinie 2014/29/EU oder Artikel 7
+Absatz 1 der Richtlinie 2014/68/EU oder den entsprechenden schweizerischen
+Bestimmungen in seinem Namen Aufgaben wahrzunehmen.
+
+1.3. Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität eines Produkts mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+Die Behörde kann den im Gebiet der anderen Vertragspartei ansässigen Wirtschaftsakteur direkt oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann Hersteller, oder
+gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die Unterlagen in
+einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur Abwendung
+von Gefahren ergriffen werden, welche von dem Produkt ausgehen.
+
+2. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 28 der Richtlinie
+2010/35/EG, Artikel 32 der Richtlinie 2014/29/EU und Artikel 37 der Richtlinie
+2014/68/EG teilnehmen.
+
+3. Koordinierung der Konformitätsbewertungsstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 29 der Richtlinie
+2010/35/EG, Artikel 33 der Richtlinie 2014/29/EU und Artikel 38 der Richtlinie
+2014/68/EG direkt oder über benannte Bevollmächtigte beteiligen.
 
 27
 
@@ -1450,158 +1456,151 @@ werden.
 
 Aussenhandel
 
-5. Verfahren zur Behandlung ortsbeweglicher Druckgeräte, die eine
-Gefahr darstellen, auf nationaler Ebene
+4. Amtshilfe der Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaustausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz
+ansässigen Wirtschaftsakteuren bereitstellen.
+
+5. Verfahren für die Behandlung von Produkten, die ein nicht
+auf das nationale Hoheitsgebiet beschränktes Risiko darstellen
+Sind die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz tätig
+geworden oder haben sie die begründete Annahme, dass ein Produkt im Sinne dieses
+Kapitels ein Risiko für die Gesundheit oder Sicherheit von Menschen oder für
+andere Aspekte des Schutzes der öffentlichen Interessen im Sinne der einschlägigen
+Rechtsvorschriften in Abschnitt I dieses Kapitels darstellt, und sind sie ferner der
+Auffassung, dass sich die Nichtkonformität nicht auf ihr Hoheitsgebiet beschränkt,
+so unterrichten sie die Kommission, die übrigen Mitgliedstaaten und die Schweiz
+nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+den betreffenden Wirtschaftsakteur verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen des Produkts auf ihrem heimischen Markt zu untersagen oder zu beschränken, das Produkt vom Markt zu nehmen oder zurückzurufen,
+falls der betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung des nichtkonformen Produkts, zu seinem Ursprung, zur
+Art der angeblichen Nichtkonformität und zu der von dem Gerät ausgehenden Gefahr; ferner sind die Art und Dauer der ergriffenen nationalen Massnahmen und die
+von dem betreffenden Wirtschaftsakteur vorgebrachten Argumente anzugeben.
+Insbesondere ist anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass das Produkt die Anforderungen hinsichtlich der Gesundheit oder der
+Sicherheit von Menschen oder hinsichtlich anderer öffentlicher Schutzinteressen im Sinne der Rechtsvorschriften des Abschnitts I nicht erfüllt; oder
+
+–
+
+dass Unzulänglichkeiten in den harmonisierten Normen, auf die in den
+Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten, ausser dem Mitgliedstaat, der das Verfahren
+eingeleitet hat, teilen der Kommission und den anderen nationalen Behörden unverzüglich alle ihrerseits ergriffenen Massnahmen sowie ferner alle ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität des betreffenden Produkts mit.
 
 28
-
-1.
-
-Sind die Marktüberwachungsbehörden eines Mitgliedstaats oder der
-Schweiz tätig geworden oder haben sie die begründete Annahme, dass ein
-ortsbewegliches Druckgerät im Sinne dieses Kapitels eine Gefahr für die
-Gesundheit oder Sicherheit von Personen oder für andere Aspekte des
-Schutzes der öffentlichen Interessen im Sinne der Richtlinie 2010/35/EU beziehungsweise der einschlägigen schweizerischen Rechtsvorschriften darstellt, und sind sie ferner der Auffassung, dass sich die Nichtkonformität
-nicht auf ihr Hoheitsgebiet beschränkt, so unterrichten sie die Kommission,
-die übrigen Mitgliedstaaten und die Schweiz nach Artikel 12 Absatz 4 dieses
-Abkommens unverzüglich:
-– über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie den betreffenden Wirtschaftsakteur verpf lichtet haben;
-– über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das
-Inverkehrbringen des ortsbeweglichen Druckgeräts auf ihrem heimischen Markt zu untersagen oder zu beschränken, die Geräte vom Markt
-zu nehmen oder zurückzurufen, falls der betreffende Wirtschaftsakteur
-keine angemessenen Korrekturmassnahmen ergreift.
-
-2.
-
-Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere Angaben zur Identifizierung des nichtkonformen ortsbeweglichen
-Druckgeräts, zu seiner Herkunft, zur Art der angeblichen Nichtkonformität
-und zu der von dem Gerät ausgehenden Gefahr; ferner sind die Art und Dauer der ergriffenen nationalen Massnahmen und die von dem betreffenden
-Wirtschaftsakteur vorgebrachten Argumente anzugeben. Ausserdem ist anzugeben, ob die Nichtkonformität darauf zurückzuführen ist,
-– dass das ortsbewegliche Druckgerät die Anforderungen hinsichtlich der
-Gesundheit oder der Sicherheit von Personen oder hinsichtlich anderer
-öffentlicher Schutzinteressen im Sinne der Rechtsvorschriften des Abschnitts I nicht erfüllt oder
-– dass Unzulänglichkeiten in den Normen oder technischen Regelwerken,
-auf die in den Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
-
-3.
-
-Die Schweiz oder die Mitgliedstaaten ausser jenem, der das Verfahren eingeleitet hat, teilen der Kommission und den anderen nationalen Behörden
-unverzüglich alle ihrerseits erlassenen Massnahmen mit, ferner alle ihnen
-gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität des betreffenden ortsbeweglichen Druckgeräts.
-
-4.
-
-Die Mitgliedstaaten und die Schweiz tragen dafür Sorge, dass unverzüglich
-geeignete Beschränkungen hinsichtlich des betreffenden ortsbeweglichen
-Druckgeräts eingeführt werden, beispielsweise die Rücknahme der Geräte
-von ihrem Markt.
-
-5.
-
-Die Schweiz notifiziert der Europäischen Union über den mit Artikel 10 dieses Abkommens eingesetzten Ausschuss die Kontaktangaben ihrer Marktaufsichtsbehörde; dies gilt auch für alle diesbezüglichen Änderungen.
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-6. Verfahren bei Schutzmassnahmen
-Sollte ein Mitgliedstaat oder die Schweiz mit einer notifizierten nationalen Massnahme nicht einverstanden sein, so setzt er beziehungsweise sie die Europäische
-Kommission über seine beziehungsweise ihre Einwände in Kenntnis.
-1.
+Die Mitgliedstaaten und die Schweiz gewährleisten, dass unverzüglich geeignete
+restriktive Massnahmen hinsichtlich des betreffenden Produkts getroffen werden,
+wie etwa die Rücknahme des Produkts von ihrem Markt.
 
-Einwände gegen nationale Massnahmen
-Erhebt ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens
-nach Punkt 5 Nummer 3 Einwände gegen eine Massnahme der Schweiz beziehungsweise eines Mitgliedstaats oder gelangt die Europäische Kommission zu der Auffassung, dass diese nationale Massnahme mit den in Abschnitt I genannten Rechtsvorschriften unvereinbar ist, so konsultiert die
-Europäische Kommission unverzüglich die Mitgliedstaaten, die Schweiz und
-die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung
-der nationalen Massnahme vor, um zu befinden, ob die nationale Massnahme gerechtfertigt ist oder nicht. Lautet das Ergebnis, dass die nationale Massnahme:
-– gerechtfertigt ist, so tun alle Mitgliedstaaten und die Schweiz das Nötige, um das nichtkonforme ortsbewegliche Druckgerät von ihrem Markt
-zu nehmen, und unterrichten die Kommission entsprechend;
-– ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise die Schweiz die Massnahme zurück.
+6. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Sollte ein Mitgliedstaat oder die Schweiz mit einer notifizierten nationalen Massnahme gemäss Absatz 5 nicht einverstanden sein, so setzt er beziehungsweise sie
+innerhalb von drei Monaten nach Erhalt der Informationen die Europäische Kommission über seine beziehungsweise ihre Einwände in Kenntnis.
+Erhebt ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens nach
+Absatz 5 Einwände gegen eine Massnahme der Schweiz beziehungsweise eines
+Mitgliedstaats oder gelangt die Europäische Kommission zu der Auffassung, dass
+diese nationale Massnahme mit den in Abschnitt I genannten einschlägigen Rechtsvorschriften unvereinbar ist, so konsultiert die Europäische Kommission unverzüglich die Mitgliedstaaten und die Schweiz, sowie über die schweizerischen Behörden
+die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der
+nationalen Massnahme vor, um zu befinden, ob die nationale Massnahme gerechtfertigt ist oder nicht. Lautet das Ergebnis, dass die nationale Massnahme:
+–
 
-2.
+gerechtfertigt ist, so ergreifen alle Mitgliedstaaten und die Schweiz die erforderlichen Massnahmen, um zu gewährleisten, dass das nichtkonforme
+Produkt vom Markt genommen wird, und unterrichten die Kommission entsprechend;
 
-Meinungsverschiedenheit zwischen den Vertragsparteien
-Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien, so
-wird die Angelegenheit an den Gemischten Ausschuss verwiesen; dieser entscheidet über ein angemessenes Vorgehen, was die Möglichkeit einschliesst,
-ein Sachverständigengutachten anfertigen zu lassen.
-Kommt der Ausschuss zu dem Ergebnis, dass die Massnahme:
-– gerechtfertigt ist, so tun die Vertragsparteien das Nötige, um das nichtkonforme ortsbewegliche Druckgerät von ihrem Markt zu nehmen;
-– ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise die Schweiz die Massnahme zurück.
+–
 
-7. Freier Verkehr ortsbeweglicher Druckgeräte
-Unbeschadet der Verfahren nach den Punkten 3 und 4 sehen die Mitgliedstaaten und
-die Schweiz davon ab, den freien Verkehr, die Marktbereitstellung und die Nutzung
-ortsbeweglicher Druckgeräte auf ihrem Hoheitsgebiet zu untersagen, zu beschränken
-oder zu behindern, die die Anforderungen der Rechtsvorschriften in Abschnitt I
-erfüllen.
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die betreffende Massnahme zurück.
 
-29
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+7. Konforme Produkte, die ein Risiko darstellen
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass ein von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestelltes Produkt
+zwar mit den in Abschnitt I dieses Kapitels aufgeführten Rechtsvorschriften konform ist, jedoch ein Risiko für die Gesundheit oder Sicherheit von Menschen oder
+für andere Aspekte des Schutzes der öffentlichen Interessen im Sinne der einschlägigen Rechtsvorschriften in Abschnitt I dieses Kapitels darstellt, so ergreifen sie alle
+geeigneten Massnahmen und unterrichten die Kommission, die übrigen Mitgliedstaaten und die Schweiz unverzüglich. Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die zur Identifizierung des betreffenden Produkts erforderlichen Daten sowie Daten zu seinem Ursprung, seiner Lieferkette, zur
+Art des Risikos sowie zur Art und Dauer der ergriffenen nationalen Massnahmen.
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; aus29
 
 0.946.526.81
 
 Aussenhandel
 
+serdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+8. Schutzklauselverfahren bei andauernder Uneinigkeit zwischen
+den Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Absätzen 6 und 7, so wird die Angelegenheit an
+den Ausschuss verwiesen; dieser entscheidet über ein angemessenes Vorgehen, was
+die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen.
+Kommt der Ausschuss zu dem Ergebnis, dass die Massnahme:
+a)
+
+gerechtfertigt ist, so ergreifen die Vertragsparteien die erforderlichen Massnahmen, um sicherzustellen, dass das Produkt vom Markt genommen wird;
+
+b)
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück.
+
 Kapitel 7
 Funkanlagen und Telekommunikationsendgeräte
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 2
+Abschnitt I Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
 30
 
+30
+
 1.
 
-Richtlinie 1999/5/EG des Europäischen Parlaments und des
-Rates vom 9. März 1999 über Funkanlagen und Telekommunikationsendeinrichtungen und die gegenseitige Anerkennung ihrer Konformität, zuletzt geändert mit der Verordnung
-(EG) Nr. 1882/2003 des Europäischen Parlaments und des
-Rates vom 29. September 2003 (ABl. L 284 vom
-31.10.2003, S. 1)
+Richtlinie 2014/53/EU des Europäischen Parlaments und des
+Rates vom 16. April 2014 über die Harmonisierung der
+Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der
+Richtlinie 1999/5/EG (ABl. L 153 vom 22.5.2014, S. 62)
 
 2.
 
 Entscheidung 2000/299/EG der Kommission vom 6. April
 2000 über die Festlegung einer vorläufigen Einstufung von
-Funkanlagen und Telekommunikationsendeinrichtungen
-sowie der entsprechenden Kennungen (ABl. L 97 vom
-19.4.2000, S. 13)
+Funkanlagen und Telekommunikationsendeinrichtungen sowie der entsprechenden Kennungen (ABl. L 97 vom
+19.4.2000, S. 13)30
 
 3.
 
 Entscheidung 2000/637/EG der Kommission vom
-22. September 2000 über die Anwendung von Artikel 3
-Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen (ABl. L 269 vom 21.10.2000,
+22. September 2000 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen (ABl. L 269 vom 21.10.2000,
 S. 50)
 
-4.
-
-Entscheidung 2001/148/EG der Kommission vom
-21. Februar 2001 über die Anwendung von Artikel 3 Absatz
-3 Buchstabe e der Richtlinie 1999/5/EG auf Lawinenverschüttetensuchgeräte (ABl. L 55 vom 24.2.2001, S. 65)
-
-5.
-
-Entscheidung 2005/53/EG der Kommission vom 25. Januar
-2005 über die Anwendung von Artikel 3 Absatz 3 Buchstabe
-e der Richtlinie 1999/5/EG des Europäischen Parlaments und
-des Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS) (ABl. L 22 vom 26.1.2005, S. 14)
-
-6.
-
-Entscheidung 2005/631/EG der Kommission vom
-29. August 2005 über grundlegende Anforderungen in Sinne
-der Richtlinie 1999/5/EG des Europäischen Parlaments und
-des Rates zur Sicherstellung des Zugangs von CospasSarsat-Ortungsbaken zu Notfalldiensten (ABl. L 225 vom
-31.8.2005, S. 28)
-
-7.
-
-Entscheidung 2013/638/EU der Kommission vom
-12. August 2013 über grundlegende Anforderungen an
-Seefunkanlagen, die auf nicht dem SOLAS-Übereinkommen
-unterliegenden Schiffen installiert werden und am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen sollen (ABl. L 296 vom 7.11.2013, S. 22)
+Der Verweis auf die Geräteklassen-Kennung in Artikel 2 der Entscheidung 2000/299 der
+Kommission findet keine Anwendung.
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
@@ -1609,41 +1608,61 @@ Schweiz
 
 0.946.526.81
 
-100. Fernmeldegesetz vom 30. April 1997 (FMG) (AS 1997
-2187), zuletzt geändert am 12. Juni 2009 (AS 2010 2617)
-101. Verordnung vom 14. Juni 2002 über Fernmeldeanlagen
-(FAV) (AS 2002 2086), zuletzt geändert am 31. Oktober
-2012 (AS 2012 6561)
+4.
+
+Entscheidung 2001/148/EG der Kommission vom
+21. Februar 2001 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Lawinenverschüttetensuchgeräte (ABl. L 55 vom 24.2.2001, S. 65)
+
+5.
+
+Entscheidung 2005/53/EG der Kommission vom 25. Januar
+2005 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG des Europäischen Parlaments
+und des Rates auf Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS) (ABl. L 22 vom 26.1.2005,
+S. 14)
+
+6.
+
+Entscheidung 2005/631/EG der Kommission vom 29. August
+2005 über grundlegende Anforderungen im Sinne der Richtlinie 1999/5/EG des Europäischen Parlaments und des Rates
+zur Sicherstellung des Zugangs von Cospas-Sarsat-Ortungsbaken zu Notfalldiensten (ABl. L 225 vom 31.8.2005, S. 28)
+
+7.
+
+Entscheidung 2013/638/EU der Kommission vom 12. August
+2013 über grundlegende Anforderungen an Seefunkanlagen,
+die auf nicht dem SOLAS-Übereinkommen unterliegenden
+Schiffen installiert werden und am weltweiten Seenot- und
+Sicherheitsfunksystem (GMDSS) teilnehmen sollen
+(ABl. L 296 vom 7.11.2013, S. 22)
+
+8.
+
+Richtlinie 2014/35/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung
+elektrischer Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen auf dem Markt (ABl. L 96 vom
+29.3.2014, S. 357)31
+
+9.
+
+Richtlinie 2014/30/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische
+Verträglichkeit (ABl. L 96 vom 29.3.2014, S. 79)32
+
+100. Fernmeldegesetz vom 30. April 1997 (FMG)
+(AS 1997 2187), zuletzt geändert am 12. Juni 2009
+(AS 2010 2617)
+101. Verordnung vom 25. November 2015 über Fernmeldedienste
+(FDV) (AS 2016 179)
 102. Verordnung des Bundesamtes für Kommunikation
-(BAKOM) vom 14. Juni 2002 über Fernmeldeanlagen
-(AS 2002 2111), zuletzt geändert am 12. August 2013
-(AS 2013 2649)
-103. Anhang 1 der BAKOM-Verordnung über Fernmeldeanlagen
-(AS 2002 2115), zuletzt geändert am 21. November 2005
-(AS 2005 5139)
-104. Liste der im Bundesblatt veröffentlichten technischen Normen mit Überschriften und Referenzen, zuletzt geändert am
-28. Dezember 2012 (BBl 2012 9084)
-105. Verordnung vom 9. März 2007 über Fernmeldedienste
-(AS 2007 945), zuletzt geändert am 9. Dezember 2011
-(AS 2012 367)
+(BAKOM) vom 26. Mai 2016 über Fernmeldeanlagen
+(AS 016 1673), zuletzt geändert am 15. Juni 2017
+(AS 2017 3201)
 
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
+31
+32
 
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
-Abschnitt IV
-Besondere Grundsätze für die Benennung der
-Konformitätsbewertungsstellen
-Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
-sowie die in Anhang VI der Richtlinie 1999/5/EG festgelegten Kriterien.
+Unbeschadet des Kapitels 9.
+Unbeschadet des Kapitels 9.
 
 31
 
@@ -1651,38 +1670,45 @@ sowie die in Anhang VI der Richtlinie 1999/5/EG festgelegten Kriterien.
 
 Aussenhandel
 
+103. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
+104. Verordnung vom 9. März 2007 über Fernmeldedienste
+(AS 2007 945), zuletzt geändert am 5. November 2014
+(AS 2014 4035)
+
+Abschnitt II
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
+
+Abschnitt IV
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
+Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
+sowie die in Anhang IV der Richtlinie 2014/53/EU festgelegten Kriterien.
+
 Abschnitt V
-Zusätzliche Bestimmungen
-1. TCAM
-Die Schweiz nimmt an den Arbeiten des TCAM und seiner Untergruppen als Beobachter teil.
-
-2. Marktüberwachung
-Jede Vertragspartei unterrichtet die andere Vertragspartei über die Behörden in
-ihrem Gebiet, die für die Überwachung der Anwendung ihrer in Abschnitt I aufgeführten Rechtsvorschriften zuständig sind.
-Jede Vertragspartei unterrichtet die andere Vertragspartei über ihre Aktivitäten im
-Bereich der Marktüberwachung im Rahmen der einschlägigen Einrichtungen.
-
-3. Geregelte Schnittstellen
-Jede Vertragspartei unterrichtet die andere Vertragspartei über die Schnittstellen, für
-die in ihrem Gebiet Regelungen festgelegt wurden. Bei der Bestimmung der
-Gleichwertigkeit der notifizierten Schnittstellen und der Festlegung der einzelnen
-Geräteklassen-Kennungen berücksichtigt die Europäische Gemeinschaft die geregelten Schnittstellen der Schweiz.
-
-4. Von den Betreibern öffentlicher Telekommunikationsnetze
-angebotene Schnittstellen
-Jede Vertragspartei unterrichtet die andere Vertragspartei über die von den Betreibern öffentlicher Telekommunikationsnetze in ihrem Gebiet angebotenen Schnittstellen.
-
-5. Anwendung grundlegender Anforderungen
-Erwägt die Kommission die Annahme eines Beschlusses zur Anwendung einer in
-Artikel 3 Absatz 3 der Richtlinie 1999/5/EG enthaltenen Anforderung, so konsultiert
-sie die Schweiz hierzu vor der formellen Vorlage des Beschlussentwurfes im Ausschuss.
-Erwägt die Schweiz die Annahme einer technischen Vorschrift oder einer Verwaltungsvorschrift zur Anwendung einer in Artikel 7 Absatz 4 der Verordnung über
-Fernmeldeanlagen (FAV) vorgesehenen Anforderung, so konsultiert sie die Kommission hierzu vor der formellen Vorlage des Entwurfs im Ausschuss.
-
-6. Abschalterlaubnis
-Ist eine der Vertragsparteien der Auffassung, dass ein Gerät, dessen Übereinstimmung mit den Bestimmungen der einschlägigen Rechtsvorschriften bescheinigt
-wurde, ernsthaften Schaden an einem Netz verursacht oder funktechnische Störungen bewirkt oder für das Netz oder den Netzbetrieb eine schädliche Wirkung hat,
-und hat die Vertragspartei dem Betreiber erlaubt, den Anschluss des Gerätes zu
+Zusätzlichen Bestimmungen
+1. Änderungen der Rechts- und Verwaltungsvorschriften in Abschnitt I
+Unbeschadet des Artikels 12 Absatz 2 dieses Abkommens notifiziert die Europäische Union der Schweiz die gemäss der Richtlinie 2014/53/EU nach dem 13. Juni
+2016 erlassenen Durchführungsrechtsakte und delegierten Rechtsakte der Kommission unverzüglich nach deren Veröffentlichung im Amtsblatt der Europäischen
+Union.
+Die Schweiz notifiziert der Europäischen Union unverzüglich die einschlägigen
+Änderungen der Schweizer Rechtsakte.
 
 32
 
@@ -1690,99 +1716,98 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-verweigern, die Verbindung aufzuheben oder den Dienst einzustellen, so unterrichtet
-sie die andere Vertragspartei von dieser Erlaubnis.
+2. Wirtschaftsakteure
+2.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
+a)
 
-7. Harmonisierte Normen
-Vertritt die Schweiz die Auffassung, dass die Übereinstimmung mit einer harmonisierten Norm die Einhaltung der in den Rechtsvorschriften in Abschnitt I festgelegten grundlegenden Anforderungen nicht gewährleistet, so unterrichtet sie den Ausschuss hiervon unter Angabe von Gründen.
-Der Ausschuss prüft den Fall und kann die Europäische Gemeinschaft auffordern,
-nach dem Verfahren des Artikels 5 der Richtlinie 1999/5/EG vorzugehen. Der
-Ausschuss wird über das Ergebnis des Verfahrens informiert.
+für die Zwecke der Pflichten gemäss Artikel 10 Absatz 7 und Artikel 12 Absatz 3 der Richtlinie 2014/53/EU und den entsprechenden schweizerischen
+Bestimmungen genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift
+eines im Gebiet der Europäischen Union oder der Schweiz ansässigen Herstellers. In den Fällen, in denen der Hersteller nicht in der Europäischen
+Union oder in der Schweiz ansässig ist, genügt die Angabe des Namens, des
+eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie
+der Kontaktanschrift eines im Gebiet der Europäischen Union oder der
+Schweiz ansässigen Einführers;
 
-8. Gegenseitige Information über vorschriftsgemässe Funkanlagen, die
-nicht für die Verwendung im Frequenzspektrum einer der
-Vertragsparteien
-bestimmt sind
-Ergreift eine der Vertragsparteien geeignete Massnahmen zum Verbot oder zur
-Einschränkung des Inverkehrbringens und/oder zur Rücknahme vom Markt von
-Funkanlagen einschliesslich von solchen Anlagen, die funktechnische Störungen –
-unter anderem Interferenzen mit bestehenden oder vorgesehenen Funkdiensten in
-den im nationalen Bereich zugewiesenen Frequenzbändern – verursacht haben oder
-von denen man annimmt, dass sie solche Störungen verursachen könnten, so unterrichtet sie die andere Vertragspartei hiervon unter Angabe der Gründe und der
-betroffenen Länder.
+b)
 
-9. Schutzklausel betreffend gewerbliche Produkte
-9.1.
+für die Zwecke der Pflichten gemäss Artikel 10 Absatz 4 und Artikel 12 Absatz 8 der Richtlinie 2014/53/EU und den entsprechenden schweizerischen
+Bestimmungen genügt es, wenn der im Gebiet der Europäischen Union oder
+der Schweiz ansässige Hersteller die technischen Unterlagen und die EUKonformitätserklärung bzw. gegebenenfalls die Konformitätsbescheinigung
+zehn Jahre lang, gerechnet vom Inverkehrbringen der Funkanlagen in der
+Europäischen Union oder in der Schweiz, aufbewahrt. In den Fällen, in denen der Hersteller nicht in der Europäischen Union oder in der Schweiz ansässig ist, genügt es, wenn der in der Europäischen Union oder in der
+Schweiz ansässige Einführer eine Kopie der EU-Konformitätserklärung,
+bzw. gegebenenfalls der Konformitätsbescheinigung, zur Vorlage bei den
+Marktüberwachungsbehörden zur Verfügung hält und sicherstellt, dass die
+technischen Unterlagen diesen Behörden auf Verlangen in einem Zeitraum
+von zehn Jahren, gerechnet vom Inverkehrbringen der Funkanlagen in der
+Europäischen Union oder in der Schweiz, zur Verfügung gestellt werden
+können;
 
-Ergreift eine Vertragspartei Massnahmen zum Verbot des Inverkehrbringens
-einer als mit der Richtlinie 1999/5/EG konform erklärten Telekommunikationseinrichtung, so unterrichtet sie unverzüglich die andere Vertragspartei
-hiervon, wobei sie die Gründe für ihre Entscheidung nennt und angibt, wie
-die Nichtkonformität festgestellt wurde.
+c)
 
-9.2.
+für die Zwecke der Pflichten gemäss Artikel 10 Absatz 5, Unterabsatz zwei
+und Artikel 12 Absatz 6 der Richtlinie 2014/53/EU und den entsprechenden
+schweizerischen Bestimmungen genügt es, wenn solche Verpflichtungen
+von den im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Herstellern, bzw. in dem Fall, dass der Hersteller nicht in der Europäischen
+Union oder der Schweiz ansässig ist, von dem im Gebiet der Europäischen
+Union oder der Schweiz ansässigen Einführer eingehalten werden.
 
-Die Vertragsparteien prüfen die Massnahme und die ihnen zur Kenntnis
-gebrachten Beweise und unterrichten einander über die Ergebnisse ihrer Untersuchungen.
-
-9.3.
-
-Bei Einigkeit über die Ergebnisse ihrer Untersuchungen ergreifen die Vertragsparteien geeignete Massnahmen, um sicherzustellen, dass solche Produkte nicht in Verkehr gebracht werden.
-
-9.4.
-
-Besteht Uneinigkeit über die Ergebnisse ihrer Untersuchungen, so wird die
-Angelegenheit an den Ausschuss verwiesen, der beschliessen kann, ein Gutachten erstellen zu lassen.
-
-9.5.
-
-Stellt der Ausschuss fest, dass die Massnahme:
-a) nicht gerechtfertigt ist, so muss die nationale Behörde der Vertragspartei, die sie ergriffen hat, die Massnahme zurücknehmen;
 33
 
 0.946.526.81
-b)
 
 Aussenhandel
 
-gerechtfertigt ist, so ergreifen die Vertragsparteien geeignete Massnahmen, um sicherzustellen, dass solche Produkte nicht in Verkehr gebracht werden.
+2.2. Bereitstellung von Informationen zu Funkanlagen und Software
+durch die Hersteller
+a)
 
-Kapitel 8
-Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten
-Bereichen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 2
-Europäische
-Union
+Die Hersteller gewährleisten, dass Funkanlagen so konstruiert sind, dass sie
+in mindestens einem Mitgliedstaat oder in der Schweiz betrieben werden
+können, ohne die geltenden Vorschriften über die Nutzung der Funkfrequenzen zu verletzen. Bei Beschränkungen in Bezug auf das Inverkehrbringen
+oder bei Anforderungen bezüglich der Zulassung der Verwendung von
+Funkanlagen geben die Informationen auf der Verpackung die in der
+Schweiz, in den Mitgliedstaaten oder in bestimmten geografischen Gebieten
+in ihrem Hoheitsgebiet geltenden Beschränkungen an.
 
-1.
+b)
 
-Richtlinie 94/9/EG des Europäischen Parlaments und des
-Rates vom 23. März 1994 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Geräte und Schutzsysteme
-zur bestimmungsgemässen Verwendung in explosionsgefährdeten Bereichen, zuletzt geändert mit der Verordnung
-(EU) Nr. 1025/2012 des Europäischen Parlaments und des
-Rates vom 25. Oktober 2012 (ABl. L 316 vom 14.11.2012,
-S. 12)
+Für Funkanlagen im Sinne von Artikel 4 der Richtlinie 2014/53/EU und der
+entsprechenden schweizerischen Bestimmungen stellen die Hersteller von
+Funkanlagen und von Software, die eine bestimmungsgemässe Verwendung
+der Funkanlagen ermöglicht, wenn es gemäss den unter Abschnitt I aufgeführten Rechtsvorschriften erforderlich ist, den Mitgliedstaaten, der Schweiz
+und der Kommission Informationen zur Konformität der beabsichtigten
+Kombinationen von Funkanlagen und Software mit den grundlegenden Anforderungen gemäss Richtlinie 2014/53/EU und den entsprechenden schweizerischen Bestimmungen in der Form eines Hinweises zur Konformität, der
+Elemente einer Konformitätserklärung beinhaltet zur Verfügung und halten
+diese stets auf dem neuesten Stand.
 
-Schweiz
+c)
 
-100. Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen
-Schwach- und Starkstromanlagen (AS 19 259 und BS 4
-766), zuletzt geändert am 20. März 2008 (AS 2008 3437)
-101. Verordnung vom 2. März 1998 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen
-(AS 1998 963), zuletzt geändert am 11. Juni 2010 (AS 2010
-2749)
-102. Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit
-(AS 2010 2573)
-103. Verordnung über die Produktesicherheit (PrSV) vom 19. Mai
-2010 (AS 2010 2583), zuletzt geändert am 15. Juni 2012
-(AS 2012 3631)
+Ab dem 12. Juni 2018 registrieren die Hersteller, wenn es gemäss den unter
+Abschnitt I aufgeführten Rechtsvorschriften erforderlich ist, vor dem Inverkehrbringen von Funkanlagen, die von der Europäischen Kommission in die
+Kategorie mit einem geringen Mass an Konformität eingestuft wurden, ihre
+Produkttypen in dem zentralen System gemäss Artikel 5 der Richtlinie
+2014/53/EU. Die Europäische Kommission ordnet jedem registriertem
+Funkanlagentyp eine Registrierungsnummer zu, die von den Herstellern auf
+den in Verkehr gebrachten Funkanlagen angebracht wird.
 
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
+Die Vertragspartien tauschen Informationen über registrierte Funkanlagentypen mit
+einem geringen Mass an Konformität aus.
+Die Vertragsparteien berücksichtigen die von der Schweiz und den Mitgliedstaaten
+bereitgestellten Informationen zur Konformität von Funkanlagen bei der Festlegung
+von Kategorien von Funkanlagen mit einem geringen Mass an Konformität.
+
+2.3. Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 11 Absatz 2 der Richtlinie 2014/53/EU
+und den entsprechenden schweizerischen Bestimmungen bezeichnet der Ausdruck
+«Bevollmächtigter» jede in der Europäischen Union oder in der Schweiz ansässige
+natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde,
+im Einklang mit Artikel 11 Absatz 1 der Richtlinie 2014/34/EU oder den entsprechenden schweizerischen Bestimmungen in seinem Namen Aufgaben wahrzunehmen.
 
 34
 
@@ -1790,48 +1815,472 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
+2.4. Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität einer Funkanlage mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+Diese Behörde kann den im Hoheitsgebiet der anderen Vertragspartei ansässigen
+Wirtschaftsakteur auf direktem Wege oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann
+Hersteller, oder gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die
+Unterlagen in einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie
+kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur
+Abwendung von Gefahren ergriffen werden, welche von der Funkanlage ausgehen.
 
-Abschnitt IV
-Besondere Grundsätze für die Benennung der
-Konformitätsbewertungsstellen
-Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die in Anhang 2 des Abkommens enthaltenen allgemeinen Grundsätze
-sowie die in Anhang XI der Richtlinie 94/9/EG festgelegten Kriterien.
+3. Zuteilung von Funkanlagenklassen
+Die Mitgliedstaaten und die Schweiz unterrichten einander über die Schnittstellen,
+die sie in ihrem Hoheitsgebiet in den in Artikel 8 Absatz 1 der Richtlinie
+2014/53/EU vorgesehenen Fällen zu regulieren beabsichtigen. Bei der Bestimmung
+der Äquivalenz der regulierten Funkschnittstellen und der Zuteilung der einzelnen
+Funkanlagenklassen berücksichtigt die Europäische Union die geregelten Funkschnittstellen der Schweiz.
 
-Abschnitt V
-Zusätzliche Bestimmungen
-1. Informationsaustausch
-Die nach diesem Abkommen anerkannten Konformitätsbewertungsstellen stellen
-den übrigen Konformitätsbewertungsstellen Angaben über ausgestellte und zurückgezogene EG-Baumusterprüfbescheinigungen und deren Ergänzungen bzw. über
-ausgestellte und zurückgezogene Zulassungen für Qualitätssicherungssysteme bereit,
-so wie dies in Anhang III Nummer 7, Anhang IV Nummer 6 bzw. Anhang VII
-Nummer 6 der Richtlinie 94/9/EG vorgesehen ist. Zusätzlich halten sie für die
-übrigen Konformitätsbewertungsstellen die Anhänge der ausgestellten EG-Baumusterprüfbescheinigungen zur Verfügung, so wie dies in Anhang III Nummer 8 der
-Richtlinie 94/9/EG vorgesehen ist.
+4. Von den Betreibern öffentlicher Telekommunikationsnetze
+angebotene Schnittstellen
+Jede Vertragspartei unterrichtet die andere Vertragspartei über die von den Betreibern öffentlicher Telekommunikationsnetze in ihrem Gebiet angebotenen Schnittstellen.
 
-2. Technische Unterlagen
-Hinsichtlich der von den nationalen Behörden zu Kontrollzwecken benötigten technischen Unterlagen genügt es, wenn die Hersteller, ihre Bevollmächtigten oder, falls
-diese nicht präsent sind, die für das Inverkehrbringen verantwortlichen Personen
-diese Unterlagen mindestens zehn Jahre, gerechnet vom letzten Herstellungsdatum
-an, im Gebiet einer der Vertragsparteien zur Verfügung halten.
-Die Vertragsparteien verpflichten sich, alle einschlägigen technischen Unterlagen
-auf Antrag der Behörden der anderen Vertragspartei zu übermitteln.
+5. Anwendung von grundlegenden Anforderungen, Inverkehrbringen
+und Verwendung
+a)
 
+Erwägt die Kommission die Annahme einer Anforderung in Bezug auf Kategorien oder Klassen von Funkanlagen gemäss Artikel 2 Absatz 6, Artikel 3
+Absatz 3, Artikel 4 Absatz 2 und Artikel 5 Absatz 2 der Richtlinie
+2014/53/EU, so konsultiert sie die Schweiz hierzu vor der formellen Vorlage
+der Anforderung im Ausschuss, es sei denn der Ausschuss für Konformitätsbewertung von Telekommunikationsgeräten und Marktüberwachung wurde
+bereits konsultiert.
+
+b)
+
+Die Mitgliedstaaten und die Schweiz erlauben das Inverkehrbringen und die
+Verwendung von Funkanlagen, wenn diese konform mit den Rechtsvorschriften in Abschnitt I und ordnungsgemäss installiert und gewartet sind
+und bestimmungsgemäss verwendet werden. Zusätzliche Anforderungen an
 35
 
 0.946.526.81
 
 Aussenhandel
 
+das Inverkehrbringen und/oder die Verwendung von Funkanlagen dürfen nur
+aus Gründen im Zusammenhang mit der wirksamen und effizienten Nutzung
+der Funkfrequenzen, der Vermeidung schädlicher Interferenzen und elektromagnetischer Störungen sowie mit der öffentlichen Gesundheit eingeführt
+werden.
+
+6. Von den Betreibern öffentlicher Telekommunikationsnetze
+angebotene Schnittstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 38 der Richtlinie 2014/53/EU direkt oder über benannte Bevollmächtigte beteiligen.
+Die Konformitätsbewertungsstellen stellen den übrigen nach diesem Kapitel anerkannten Stellen Informationen über abgelehnte, widerrufene, aufgehobene oder
+eingeschränkte Baumusterprüfbescheinigungen sowie auf Verlangen Informationen
+über ausgestellte Bescheinigungen zur Verfügung.
+Die Konformitätsbewertungsstellen unterrichten die Mitgliedstaaten und die
+Schweiz über die ausgestellten Baumusterprüfbescheinigungen und/oder deren
+Ergänzungen in den Fällen, in denen harmonisierte Normen nicht oder nicht in
+vollem Umfang Anwendung gefunden haben. Auf Verlangen können die Mitgliedstaaten, die Schweiz, die Europäische Kommission und andere Einrichtungen eine
+Kopie der Baumusterprüfbescheinigungen und/oder deren Ergänzungen eine Kopie
+der technischen Dokumentation sowie die Ergebnisse der durchgeführten Prüfungen
+erhalten.
+
+7. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 37 der Richtlinie
+2014/53/EU teilnehmen.
+
+8. Ausschuss für Konformitätsbewertung von
+Telekommunikationsgeräten und Marktüberwachung
+Die Schweiz nimmt als Beobachter an den Arbeiten des Ausschusses für Konformitätsbewertung von Telekommunikationsgeräten und Marktüberwachung und seiner
+Untergruppen teil.
+
+9. Zusammenarbeit zwischen den Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaus36
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+tausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz ansässigen Wirtschaftsakteuren bereitstellen.
+
+10. Einwände gegen harmonisierte Normen
+Vertritt die Schweiz die Auffassung, dass die Übereinstimmung mit einer harmonisierten Norm die Einhaltung der in den Rechtsvorschriften in Abschnitt I festgelegten grundlegenden Anforderungen nicht gewährleistet, so unterrichtet sie den Ausschuss hiervon unter Angabe von Gründen.
+Der Ausschuss prüft die Angelegenheit und kann die Europäische Kommission
+auffordern, nach dem Verfahren gemäss Artikel 11 der Verordnung (EU)
+Nr. 1025/2012 tätig zu werden. Der Ausschuss wird über das Ergebnis des Verfahrens informiert.
+
+11. Verfahren für die Behandlung von Produkten, die ein nicht auf das
+nationale Hoheitsgebiet beschränktes Risiko darstellen
+Haben die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz
+festgestellt, dass eine Anlage im Sinne dieses Kapitels die Anforderungen der
+Rechtsvorschriften in Abschnitt I dieses Kapitels nicht erfüllt, und sind sie ferner der
+Auffassung, dass sich die Nichtkonformität nicht auf ihr Hoheitsgebiet beschränkt,
+so unterrichten sie die Kommission, die übrigen Mitgliedstaaten und die Schweiz
+nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+die betreffenden Wirtschaftsakteure verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen der Anlage auf ihrem heimischen Markt zu untersagen oder
+zu beschränken, die Anlage zurückzunehmen oder zurückzurufen, falls der
+betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen
+ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung der Anlagen, zu ihrem Ursprung, zur Art der angeblichen Nichtkonformität und zu der von den Anlagen ausgehenden Gefahr; ferner sind
+die Art und Dauer der ergriffenen nationalen Massnahmen und die von dem betreffenden Wirtschaftsakteur vorgebrachten Argumente anzugeben. Insbesondere ist
+anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass die Funkanlage die grundlegenden Anforderungen im Sinne der
+Rechtsvorschriften des Abschnitts I nicht erfüllt; oder
+
+–
+
+dass Mängel in den harmonisierten Normen, auf die in den Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten teilen der Kommission und den anderen
+nationalen Behörden unverzüglich alle ihrerseits erlassenen Massnahmen sowie alle
+37
+
+0.946.526.81
+
+Aussenhandel
+
+ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität der betreffenden Anlage mit.
+Die Mitgliedstaaten und die Schweiz gewährleisten, dass unverzüglich geeignete
+restriktive Massnahmen hinsichtlich der betreffenden Anlage getroffen werden, wie
+etwa die Rücknahme der Anlage von ihrem Markt.
+
+12. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Stimmt die Schweiz oder ein Mitgliedstaat der nationalen Massnahme nach Absatz 11 nicht zu, unterrichtet sie/er die Europäische Kommission binnen drei Monaten nach Empfang der Unterrichtung über ihre/seine Einwände.
+Hat ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens gemäss
+Absatz 11 Einwände gegen eine Massnahme der Schweiz oder eines Mitgliedstaats
+erhoben oder ist die Kommission der Auffassung, dass eine nationale Massnahme
+nicht mit den einschlägigen Rechtsvorschriften nach Abschnitt I vereinbar ist, konsultiert die Europäische Kommission unverzüglich die Mitgliedstaaten, die Schweiz
+und, über die schweizerischen Behörden, den beziehungsweise die betroffenen
+Wirtschaftsakteur(e). Sie nimmt eine Evaluierung der nationalen Massnahme vor,
+um festzustellen, ob diese gerechtfertigt ist oder nicht. Lautet das Ergebnis, dass die
+nationale Massnahme:
+–
+
+gerechtfertigt ist, so ergreifen alle Mitgliedstaaten und die Schweiz die erforderlichen Massnahmen, um zu gewährleisten, dass die nichtkonforme Anlage vom Markt genommen wird, und unterrichten die Kommission entsprechend;
+
+–
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die betreffende Massnahme zurück.
+
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 14 an den nach Artikel 10 dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+13. Konforme Funkanlagen, die ein Risiko darstellen
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass eine von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestellte Funkanlage zwar mit den in Abschnitt I dieses Kapitels aufgeführten Rechtsvorschriften
+konform ist, jedoch eine Gefahr für die Gesundheit oder Sicherheit von Menschen
+oder für andere Aspekte des Schutzes der öffentlichen Interessen darstellt, so ergreifen sie alle geeigneten Massnahmen und unterrichten die Kommission, die übrigen
+Mitgliedstaaten und die Schweiz unverzüglich. Aus diesen Informationen gehen alle
+verfügbaren Angaben hervor, insbesondere die zur Identifizierung des betreffenden
+Produkts erforderlichen Daten sowie Daten zu seinem Ursprung, seiner Lieferkette,
+zur Art des Risikos sowie zur Art und Dauer der ergriffenen nationalen Massnahmen.
+
+38
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 14 an den nach Artikel 10 dieses Abkommens eingerichteten Ausschuss weiterleiten.
+
+14. Schutzklauselverfahren bei andauernder Uneinigkeit zwischen
+den Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Absätzen 10 und 11, so wird die Angelegenheit
+an den gemäss Artikel 10 dieses Abkommens eingerichteten Ausschuss verwiesen;
+dieser entscheidet über ein angemessenes Vorgehen, was die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen.
+Stellt der Ausschuss fest, dass die Massnahme:
+a)
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück;
+
+b)
+
+gerechtfertigt ist, so ergreifen die Vertragsparteien geeignete Massnahmen,
+um sicherzustellen, dass solche Produkte vom Markt genommen oder zurückgerufen werden.
+
+Kapitel 8
+Geräte und Schutzsysteme zur bestimmungsgemässen Verwendung
+in explosionsgefährdeten Bereichen
+Abschnitt I Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 2
+Europäische
+Union
+
+1.
+
+Richtlinie 2014/34/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten für Geräte und Schutzsysteme zur bestimmungsgemässen Verwendung in explosionsgefährdeten Bereichen (ABl. L 96 vom 29.3.2014, S. 309)
+
+Schweiz
+
+100. Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen
+Schwach- und Starkstromanlagen (AS 19 252 und SR 4 798),
+zuletzt geändert am 20. März 2008 (AS 2008 3437)
+101. Verordnung vom 25. November 2015 über Geräte und
+Schutzsysteme zur Verwendung in explosionsgefährdeten
+Bereichen (AS 2016 143)
+102. Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit
+(AS 2010 2573)
+
+39
+
+0.946.526.81
+
+Aussenhandel
+
+103. Verordnung über die Produktesicherheit (PrSV) vom 19. Mai
+2010 (AS 2010 2583), zuletzt geändert am 15. Juni 2012
+(AS 2012 3631)
+104. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
+
+Abschnitt II
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
+
+Abschnitt IV
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
+Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
+sowie die in Kapitel 4 der Richtlinie 2014/34/EG festgelegten Kriterien.
+
+Abschnitt V
+Zusätzlichen Bestimmungen
+1. Wirtschaftsakteure
+1.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
+a)
+
+40
+
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 7 und Artikel 8 Absatz 3 der Richtlinie 2014/34/EU und den entsprechenden schweizerischen
+Bestimmungen genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift
+eines im Gebiet der Europäischen Union oder der Schweiz ansässigen Her-
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+stellers. Falls der Hersteller nicht in der Europäischen Union oder in der
+Schweiz ansässig ist, genügt die Angabe des Namens, des eingetragenen
+Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Einführers;
+b)
+
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 3 und Artikel 8 Absatz 8 der Richtlinie 2014/34/EU und den entsprechenden schweizerischen
+Bestimmungen genügt es, wenn der im Gebiet der Europäischen Union oder
+der Schweiz ansässige Hersteller die technischen Unterlagen und die EUKonformitätserklärung bzw. gegebenenfalls die Konformitätsbescheinigung
+zehn Jahre lang, gerechnet vom Inverkehrbringen des Produkts in der Europäischen Union oder in der Schweiz, aufbewahrt. In den Fällen, in denen der
+Hersteller nicht in der Europäischen Union oder in der Schweiz ansässig ist,
+genügt es, wenn der in der Europäischen Union oder in der Schweiz ansässige Einführer eine Kopie der EU-Konformitätserklärung, bzw. gegebenenfalls der Konformitätsbescheinigung, zur Vorlage bei den Marktüberwachungsbehörden zur Verfügung hält und sicherstellt, dass die technischen
+Unterlagen diesen Behörden auf Verlangen in einem Zeitraum von zehn Jahren, gerechnet vom Inverkehrbringen des Produkts in der Europäischen Union oder in der Schweiz, zur Verfügung gestellt werden können;
+
+c)
+
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 4 Unterabsatz zwei
+und Artikel 8 Absatz 6 der Richtlinie 2014/34/EU und den entsprechenden
+schweizerischen Bestimmungen genügt es, wenn solche Verpflichtungen
+von den im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Herstellern, bzw. in dem Fall, dass der Hersteller nicht in der Europäischen
+Union oder der Schweiz ansässig ist, von dem im Gebiet der Europäischen
+Union oder der Schweiz ansässigen Einführer eingehalten werden.
+
+1.2. Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 7 Absatz 2 der Richtlinie 2014/34/EU
+und den entsprechenden schweizerischen Bestimmungen bezeichnet der Ausdruck
+«Bevollmächtigter» jede in der Europäischen Union oder in der Schweiz ansässige
+natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde,
+im Einklang mit Artikel 7 Absatz 1 der Richtlinie 2014/34/EU oder den entsprechenden schweizerischen Bestimmungen in seinem Namen Aufgaben wahrzunehmen.
+
+1.3. Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität eines Produkts mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+41
+
+0.946.526.81
+
+Aussenhandel
+
+Diese Behörde kann den im Hoheitsgebiet der anderen Vertragspartei ansässigen
+Wirtschaftsakteur auf direktem Wege oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann
+Hersteller, oder gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die
+Unterlagen in einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie
+kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur
+Abwendung von Gefahren ergriffen werden, welche von dem Produkt ausgehen.
+
+2. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 32 der Richtlinie
+2014/34/EU teilnehmen.
+
+3. Koordinierung der Konformitätsbewertungsstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 33 der Richtlinie
+2014/34/EU direkt oder über benannte Bevollmächtigte beteiligen.
+Die Konformitätsbewertungsstellen übermitteln den übrigen gemäss diesem Kapitel
+anerkannten Stellen, die ähnlichen Konformitätsbewertungstätigkeiten nachgehen
+und dieselben Produkte abdecken, einschlägige Informationen über die negativen
+und auf Verlangen auch über die positiven Ergebnisse von Konformitätsbewertungen.
+Die Kommission, die Mitgliedstaaten, die Schweiz und andere gemäss diesem
+Kapitel anerkannte Stellen können um die Bereitstellung einer Kopie der Baumusterprüfbescheinigungen und ihrer Zusatzunterlagen ersuchen. Auf Verlangen können
+die Kommission, die Mitgliedstaaten und die Schweiz eine Kopie der technischen
+Dokumentation sowie der Ergebnisse der durch eine nach diesem Kapitel anerkannte
+Stelle durchgeführten Prüfungen erhalten.
+
+4. Amtshilfe der Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaustausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz
+ansässigen Wirtschaftsakteuren bereitstellen.
+
+42
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+5. Verfahren für die Behandlung von Produkten, die ein nicht
+auf das nationale Hoheitsgebiet beschränktes Risiko darstellen
+Haben die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz
+festgestellt, dass ein Produkt im Sinne dieses Kapitels die Anforderungen der
+Rechtsvorschriften in Abschnitt I dieses Kapitels nicht erfüllt, und sind sie ferner der
+Auffassung, dass sich die Nichtkonformität nicht auf ihr Hoheitsgebiet beschränkt,
+so unterrichten sie die Kommission, die übrigen Mitgliedstaaten und die Schweiz
+nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+die betreffenden Wirtschaftsakteure verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen der Produkte auf ihrem heimischen Markt zu untersagen oder zu beschränken, die Produkte zurückzunehmen oder zurückzurufen, falls
+der betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung des Produkts, zu seinem Ursprung, zur Art der angeblichen Nichtkonformität und zu der von dem Produkt ausgehenden Gefahr; ferner sind
+die Art und Dauer der ergriffenen nationalen Massnahmen und die von dem betreffenden Wirtschaftsakteur vorgebrachten Argumente anzugeben. Insbesondere ist
+anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass das Produkt die Anforderungen hinsichtlich der Gesundheit oder der
+Sicherheit von Menschen oder hinsichtlich des Schutzes von Haus- und
+Nutztieren und Gütern im Sinne der Rechtsvorschriften des Abschnitts I
+nicht erfüllt; oder
+
+–
+
+dass Mängel in den harmonisierten Normen, auf die in den Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten teilen der Kommission und den anderen
+nationalen Behörden unverzüglich alle ihrerseits erlassenen Massnahmen sowie
+ferner alle ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der
+Nichtkonformität des betreffenden Produkts mit.
+Die Mitgliedstaaten und die Schweiz gewährleisten, dass unverzüglich geeignete
+restriktive Massnahmen hinsichtlich des betreffenden Produkts getroffen werden,
+wie etwa die Rücknahme des Produkts von ihrem Markt.
+
+6. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Stimmt die Schweiz oder ein Mitgliedstaat der nationalen Massnahme nach Absatz 5
+nicht zu, unterrichtet sie/er die Europäische Kommission binnen drei Monaten nach
+Empfang der Unterrichtung über ihre/seine Einwände.
+Hat ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens gemäss
+Absatz 5 Einwände gegen eine Massnahme der Schweiz oder eines Mitgliedstaats
+43
+
+0.946.526.81
+
+Aussenhandel
+
+erhoben oder ist die Kommission der Auffassung, dass eine nationale Massnahme
+nicht mit den einschlägigen Rechtsvorschriften nach Abschnitt I vereinbar ist, konsultiert die Europäische Kommission unverzüglich die Mitgliedstaaten, die Schweiz
+und, über die schweizerischen Behörden, den beziehungsweise die betroffenen
+Wirtschaftsakteur(e). Sie nimmt eine Evaluierung der nationalen Massnahme vor,
+um festzustellen, ob diese gerechtfertigt ist oder nicht.
+Lautet das Ergebnis, dass die nationale Massnahme:
+–
+
+gerechtfertigt ist, so ergreifen alle Mitgliedstaaten und die Schweiz die erforderlichen Massnahmen, um zu gewährleisten, dass das nichtkonforme
+Produkt zurückgenommen wird, und unterrichten die Kommission entsprechend;
+
+–
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die betreffende Massnahme zurück.
+
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+7. Konforme Produkte, die ein Risiko darstellen
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass ein von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestelltes Produkt
+zwar mit den in Abschnitt I dieses Kapitels aufgeführten Rechtsvorschriften konform ist, jedoch ein Risiko für die Gesundheit oder Sicherheit von Menschen oder
+von Haus- und Nutztieren oder Gütern darstellt, so ergreifen sie alle geeigneten
+Massnahmen und unterrichten die Kommission, die übrigen Mitgliedstaaten und die
+Schweiz unverzüglich. Aus diesen Informationen gehen alle verfügbaren Angaben
+hervor, insbesondere die zur Identifizierung des betreffenden Produkts erforderlichen Daten sowie Daten zu seinem Ursprung, seiner Lieferkette, zur Art des Risikos
+sowie zur Art und Dauer der ergriffenen nationalen Massnahmen.
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+8. Schutzklauselverfahren bei andauernder Uneinigkeit zwischen den
+Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Absätzen 6 und 7, so wird die Angelegenheit an
+den gemäss Artikel 10 dieses Abkommens eingerichteten Ausschuss verwiesen;
+dieser entscheidet über ein angemessenes Vorgehen, was die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen.
+44
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+Kommt der Ausschuss zu dem Ergebnis, dass die Massnahme:
+a)
+
+gerechtfertigt ist, so ergreifen die Vertragsparteien die erforderlichen Massnahmen, um sicherzustellen, dass das Produkt vom Markt genommen wird;
+
+b)
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück.
+
 Kapitel 9
-Elektrische Betriebsmittel und elektromagnetische Verträglichkeit
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 2
+Elektrischen Betriebsmittel und elektromagnetische Verträglichkeit
+Abschnitt I Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
@@ -1839,106 +2288,277 @@ Schweiz
 
 1.
 
-Richtlinie 2006/95/EG des Europäischen Parlaments und des
-Rates vom 12. Dezember 2006 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend elektrische
-Betriebsmittel zur Verwendung innerhalb bestimmter
-Spannungsgrenzen (kodifizierte Fassung); (ABl. L 374 vom
-27.12.2006, S. 10)
+Richtlinie 2014/35/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung
+elektrischer Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen auf dem Markt (ABl. L 96 vom
+29.3.2014, S. 357)
 
 2.
 
-Richtlinie 2004/108/EG des Europäischen Parlaments und
-des Rates vom 15. Dezember 2004 zur Angleichung der
-Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit und zur Aufhebung der Richtlinie 89/336/EWG (ABl. L 390 vom 31.12.2004, S. 24)
+Richtlinie 2014/30/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische
+Verträglichkeit (ABl. L 96 vom 29.3.2014, S. 79)
 
 100. Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen
-Schwach- und Starkstromanlagen (AS 19 259 und BS 4
-766), zuletzt geändert am 20. März 2008 (AS 2008 3437)
+Schwach- und Starkstromanlagen (AS 19 252 und SR 4 798),
+zuletzt geändert am 20. März 2008 (AS 2008 3437)
 101. Verordnung vom 30. März 1994 über elektrische Schwachstromanlagen (AS 1994 1185), zuletzt geändert am
-16. November 2011 (AS 2011 6243)
-102. Verordnung vom 30. März 1994 über elektrische Starkstromanlagen (AS 1994 1199), zuletzt geändert am
-16. November 2011 (AS 2011 6233)
-103. Verordnung vom 9. April 1997 über elektrische Niederspannungserzeugnisse (AS 1997 1016), zuletzt geändert am
-11. Juni 2010 (AS 2010 2749)
-104. Verordnung vom 18. November 2009 über die elektromagnetische Verträglichkeit (AS 2009 6243), zuletzt geändert
-am 24. August 2010 (AS 2010 3619)
-105. Verordnung vom 14. Juni 2002 über Fernmeldeanlagen
-(FAV) (AS 2002 2086), zuletzt geändert am 31. Oktober
-2012 (AS 2012 6561)
-106. Liste der im Bundesblatt veröffentlichten technischen Normen mit Überschriften und Referenzen, zuletzt geändert am
-6. November 2012 (BBl 2012 7968)
+25. November 2015 (AS 2016 625)
+102. Verordnung vom 30. März 1994 über elektrische Starkstromanlagen (AS 1994 1199), zuletzt geändert am 25. November
+2015 (AS 2016 19)
+103. Verordnung vom 25. November 2015 über die Sicherheit von
+Druckgeräten (AS 2016 105)
+104. Verordnung vom 25. November 2015 über elektromagnetische Verträglichkeit (AS 2016 119)
+105. Verordnung vom 25. November 2015 über Fernmeldeanlagen (FAV) (AS 2016 179)
+106. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
 
-36
+45
+
+0.946.526.81
+
+Abschnitt II
+
+Aussenhandel
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
+
+Abschnitt IV
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
+Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
+sowie die in Kapitel 4 der Richtlinie 2014/30/EG festgelegten Kriterien.
+
+Abschnitt V
+Zusätzlichen Bestimmungen
+1. Wirtschaftsakteure
+1.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
+
+46
+
+a)
+
+für die Zwecke der Pflichten gemäss Artikel 7 Absatz 6 und Artikel 9 Absatz 3 der Richtlinie 2014/30/EU beziehungsweise Artikel 6 Absatz 6 und
+Artikel 8 Absatz 3 der Richtlinie 2014/35/EU und den entsprechenden
+schweizerischen Bestimmungen genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der
+Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz
+ansässigen Herstellers. Falls der Hersteller nicht in der Europäischen Union
+oder in der Schweiz ansässig ist, genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der
+Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz
+ansässigen Einführers;
+
+b)
+
+für die Zwecke der Pflichten gemäss Artikel 7 Absatz 3 und Artikel 9 Absatz 7 der Richtlinie 2014/30/EU beziehungsweise Artikel 6 Absatz 3 und
+Artikel 8 Absatz 8 der Richtlinie 2014/35/EU und den entsprechenden
+schweizerischen Bestimmungen genügt es, wenn der im Gebiet der Europäi-
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
+schen Union oder der Schweiz ansässige Hersteller die technischen Unterlagen und die EU-Konformitätserklärung, bzw. gegebenenfalls die Konformitätsbescheinigung, zehn Jahre, gerechnet vom Inverkehrbringen der Betriebsmittel in der Europäischen Union oder in der Schweiz, zur Verfügung
+hält. In den Fällen, in denen der Hersteller nicht in der Europäischen Union
+oder in der Schweiz ansässig ist, genügt es, wenn der in der Europäischen
+Union oder in der Schweiz ansässige Einführer eine Kopie der EUKonformitätserklärung, bzw. gegebenenfalls der Konformitätsbescheinigung, zur Vorlage bei den Marktüberwachungsbehörden zur Verfügung hält
+und sicherstellt, dass die technischen Unterlagen diesen Behörden auf Verlangen in einem Zeitraum von zehn Jahren, gerechnet vom Inverkehrbringen
+der Betriebsmittel in der Europäischen Union oder in der Schweiz, zur Verfügung gestellt werden können;
+c)
 
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 4, Unterabsatz zwei
+und Artikel 8 Absatz 6, Unterabsatz zwei der Richtlinie 2014/35/EU und den
+entsprechenden schweizerischen Bestimmungen genügt es, wenn solche
+Verpflichtungen von den im Gebiet der Europäischen Union oder der
+Schweiz ansässigen Herstellern, bzw. in dem Fall, dass der Hersteller nicht
+in der Europäischen Union oder der Schweiz ansässig ist, von dem im Gebiet der Europäischen Union oder der Schweiz ansässigen Einführer eingehalten werden.
 
-Abschnitt IV
-Besondere Grundsätze für die Benennung der
-Konformitätsbewertungsstellen
-Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
-sowie die in Anhang VI der Richtlinie 2004/108/EG festgelegten Kriterien.
+1.2. Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 8 Absatz 2 der Richtlinie 2014/30/EU,
+bzw. Artikel 7 Absatz 2 der Richtlinie 2014/35/EU und den entsprechenden schweizerischen Bestimmungen bezeichnet der Ausdruck «Bevollmächtigter» jede in der
+Europäischen Union oder in der Schweiz ansässige natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde, im Einklang mit Artikel 8
+Absatz 1 der Richtlinie 2014/30/EU bzw. Artikel 7 Absatz 1 der Richtlinie
+2014/35/EU oder den entsprechenden schweizerischen Bestimmungen in seinem
+Namen Aufgaben wahrzunehmen.
 
-Abschnitt V
-Zusätzliche Bestimmungen
-1. Technische Unterlagen
-Hinsichtlich der von den nationalen Behörden zu Kontrollzwecken benötigten technischen Unterlagen genügt es, wenn die Hersteller, ihre Bevollmächtigten oder die
-für das Inverkehrbringen verantwortlichen Personen diese Unterlagen mindestens
-zehn Jahre, gerechnet vom letzten Herstellungsdatum an, im Gebiet einer der Vertragsparteien zur Verfügung halten.
-Die Vertragsparteien verpflichten sich, alle einschlägigen Unterlagen auf Antrag der
-Behörden der anderen Vertragspartei zu übermitteln.
-
-2. Angabe von Name und Anschrift des Herstellers
-Für die Hersteller, ihre Bevollmächtigten oder, falls diese nicht präsent sind, die im
-Gebiet einer der Vertragsparteien ansässige und für das Inverkehrbringen verantwortliche Person genügt es, ihren Namen und ihre Anschrift gemäss Artikel 9 Absatz 2 der Richtlinie 2004/108/EG anzugeben. Um diese Bestimmung zu erfüllen,
-sind sie nicht verpflichtet, im Gebiet der Vertragspartei, in dem das Produkt in
-Verkehr gebracht wird, niedergelassen zu sein oder dort einen Vertreter zu ernennen.
-
-37
+1.3. Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität eines Betriebsmittels mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+Diese Behörde kann den im Hoheitsgebiet der anderen Vertragspartei ansässigen
+Wirtschaftsakteur auf direktem Wege oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann
+Hersteller, oder gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die
+47
 
 0.946.526.81
 
 Aussenhandel
 
-3. Normungsorganisationen
-Die Vertragsparteien unterrichten einander gemäss Artikel 11 der Richtlinie
-2006/95/EG darüber, welche in Artikel 5 der Richtlinie genannten Stellen mit der
-Festlegung der Normen betraut sind.
+Unterlagen in einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie
+kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur
+Abwendung von Gefahren ergriffen werden, welche von den Betriebsmitteln ausgehen.
 
-4. Benannte Stellen
-Die Vertragsparteien unterrichten einander über die mit der Erstellung der technischen Berichte und/oder der Ausstellung der Bescheinigungen gemäss Artikel 8
-Absatz 2 und Artikel 9 Absatz 3 der Richtlinie 2006/95/EG beauftragten Stellen
-und erkennen diese gegenseitig an; dies gilt auch für die Stellen, die mit den in
-Anhang III der Richtlinie 2004/108/EG beschriebenen Aufgaben beauftragt sind.
+2. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 35 der Richtlinie
+2014/30/EU teilnehmen.
 
-5. Schutzklausel
-Ergreift eine Vertragspartei Massnahmen zum Verbot des Inverkehrbringens eines
-als mit der Richtlinie 2004/108/EG konform erklärten Produkts, so unterrichtet sie
-unverzüglich die andere Vertragspartei hiervon, wobei sie die Gründe für ihre Entscheidung nennt und angibt, wie die Nichtkonformität festgestellt wurde.
-Die Vertragsparteien prüfen die Massnahme und die ihnen zur Kenntnis gebrachten
-Beweise und unterrichten einander über die Ergebnisse ihrer Untersuchungen.
-Bei Einigkeit über die Ergebnisse ihrer Untersuchungen ergreifen die Vertragsparteien geeignete Massnahmen, um sicherzustellen, dass solche Produkte nicht in
-Verkehr gebracht werden.
-Besteht Uneinigkeit über die Ergebnisse ihrer Untersuchungen, so wird die Angelegenheit an den Ausschuss verwiesen, der beschliessen kann, ein Gutachten erstellen
-zu lassen.
-Stellt der Ausschuss fest, dass die Massnahme:
+3. Koordinierung der Konformitätsbewertungsstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 36 der Richtlinie 2014/30/EU direkt oder über benannte Bevollmächtigte beteiligen.
+
+4. Ausschuss für elektromagnetische Verträglichkeit und Ausschuss für
+elektrische Betriebsmittel
+Die Schweiz nimmt als Beobachter an den Arbeiten des Ausschusses für elektromagnetische Verträglichkeit und des Ausschusses für elektrische Betriebsmittel und
+ihrer Untergruppen teil.
+
+5. Normen
+Für die Zwecke dieses Kapitels und gemäss Artikel 14 der Richtlinie 2014/35/EU
+und den entsprechenden schweizerischen Bestimmungen erachten die zuständigen
+Behörden der Mitgliedstaaten und der Schweiz auch solche elektrischen Betriebsmittel als mit den Sicherheitszielen für elektrische Betriebsmittel im Geltungsumfang der Richtlinie 2014/35/EU übereinstimmend, die im Einklang mit den Sicherheitsbestimmungen der in den Mitgliedstaaten oder in der Schweiz geltenden
+Normen hergestellt wurden, wenn sie ein Sicherheitsniveau bieten, das dem in ihrem
+eigenen Hoheitsgebiet geforderten Niveau entspricht.
+
+6. Konformitätsbewertungsstellen
+Die Vertragsparteien unterrichten einander über die für die Durchführung der in
+Anhang III der Richtlinie 2014/30/EU genannten Aufgaben zuständigen Stellen und
+erkennen diese gegenseitig an.
+Die Konformitätsbewertungsstellen übermitteln den übrigen gemäss diesem Kapitel
+anerkannten Stellen, die ähnlichen Konformitätsbewertungstätigkeiten nachgehen
+und dieselben Betriebsmittel abdecken, einschlägige Informationen über die negati-
+
+48
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+ven und auf Verlangen auch über die positiven Ergebnisse von Konformitätsbewertungen.
+Die Kommission, die Mitgliedstaaten, die Schweiz und andere gemäss diesem
+Kapitel anerkannte Stellen können um die Bereitstellung einer Kopie der Baumusterprüfbescheinigungen und ihrer Zusatzunterlagen ersuchen. Auf Verlangen können
+die Kommission, die Mitgliedstaaten und die Schweiz eine Kopie der technischen
+Dokumentation sowie der Ergebnisse der durch eine nach diesem Kapitel anerkannte
+Stelle durchgeführten Prüfungen erhalten.
+
+7. Zusammenarbeit zwischen den Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaustausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz
+ansässigen Wirtschaftsakteuren bereitstellen.
+
+8. Verfahren für die Behandlung von Produkten, die ein nicht
+auf das nationale Hoheitsgebiet beschränkte Risiko darstellen
+Sind die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz tätig
+geworden oder haben sie die begründete Annahme, dass ein Betriebsmittel im Sinne
+dieses Kapitels eine Gefahr für Aspekte des Schutzes der öffentlichen Interessen im
+Sinne der einschlägigen Rechtsvorschriften in Abschnitt I dieses Kapitels darstellt,
+und sind sie ferner der Auffassung, dass sich die Nichtkonformität nicht auf ihr
+Hoheitsgebiet beschränkt, so unterrichten sie die Kommission, die übrigen Mitgliedstaaten und die Schweiz nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+die betreffenden Wirtschaftsakteure verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen der Betriebsmittel auf ihrem heimischen Markt zu untersagen oder zu beschränken, die Betriebsmittel zurückzunehmen oder zurückzurufen, falls der betreffende Wirtschaftsakteur keine angemessenen
+Korrekturmassnahmen ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung der Anlagen, zu ihrem Ursprung, zur Art der angeblichen Nichtkonformität und zu der von den Anlagen ausgehenden Gefahr; ferner sind
+die Art und Dauer der ergriffenen nationalen Massnahmen und die von dem betreffenden Wirtschaftsakteur vorgebrachten Argumente anzugeben. Insbesondere ist
+anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass die Betriebsmittel die grundlegenden Anforderungen im Sinne der
+Rechtsvorschriften des Abschnitts I nicht erfüllen; oder
+49
+
+0.946.526.81
+–
+
+Aussenhandel
+
+dass Mängel in den Normen, auf die in den Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten teilen der Kommission und den anderen
+nationalen Behörden unverzüglich alle ihrerseits erlassenen Massnahmen sowie alle
+ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität der betreffenden Betriebsmittel mit.
+Die Mitgliedstaaten und die Schweiz gewährleisten, dass unverzüglich geeignete
+restriktive Massnahmen hinsichtlich der betreffenden Betriebsmittel getroffen werden, wie etwa die Rücknahme der Betriebsmittel von ihrem Markt.
+
+9. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Stimmt die Schweiz oder ein Mitgliedstaat der nationalen Massnahme nach Absatz 8
+nicht zu, unterrichtet sie/er die Europäische Kommission binnen drei Monaten nach
+Empfang der Unterrichtung über ihre/seine Einwände.
+Hat ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens gemäss
+Absatz 8 Einwände gegen eine Massnahme der Schweiz oder eines Mitgliedstaats
+erhoben oder ist die Kommission der Auffassung, dass eine nationale Massnahme
+nicht mit den einschlägigen Rechtsvorschriften nach Abschnitt I vereinbar ist, konsultiert die Europäische Kommission unverzüglich die Mitgliedstaaten, die Schweiz
+und, über die schweizerischen Behörden, den beziehungsweise die betroffenen
+Wirtschaftsakteur(e). Sie nimmt eine Evaluierung der nationalen Massnahme vor,
+um festzustellen, ob diese gerechtfertigt ist oder nicht.
+Lautet das Ergebnis, dass die nationale Massnahme:
+–
+
+gerechtfertigt ist, so ergreifen alle Mitgliedstaaten und die Schweiz die erforderlichen Massnahmen, um zu gewährleisten, dass die nichtkonforme Anlage zurückgenommen wird, und unterrichten die Kommission entsprechend;
+
+–
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die betreffende Massnahme zurück.
+
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 11 an den nach Artikel 10 dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+10. Konforme Betriebsmittel, die ein Risiko darstellen
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass ein von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestelltes Betriebsmittel im Geltungsumfang der Richtlinie 2014/35/EU zwar mit den in Abschnitt I
+dieses Kapitels aufgeführten Rechtsvorschriften konform ist, jedoch ein Risiko für
+die Gesundheit oder Sicherheit von Menschen bzw. von Haus- und Nutztieren oder
+Gütern darstellt, so ergreifen sie alle geeigneten Massnahmen und unterrichten die
+Kommission, die übrigen Mitgliedstaaten und die Schweiz unverzüglich. Aus diesen
+50
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+Informationen gehen alle verfügbaren Angaben hervor, insbesondere die für die
+Identifizierung der betreffenden Betriebsmittel erforderlichen Daten, Daten zu ihrem
+Ursprung, ihrer Lieferkette, zur Art des Risikos sowie zur Art und Dauer der ergriffenen nationalen Massnahmen.
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 11 an den nach Artikel 10 dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+11. Schutzklausel bei andauernder Uneinigkeit zwischen
+den Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Absätzen 9 und 10, so wird die Angelegenheit
+an den gemäss Artikel 10 dieses Abkommens eingerichteten Ausschuss verwiesen;
+dieser entscheidet über ein angemessenes Vorgehen, was die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen. Stellt der Ausschuss
+fest, dass die Massnahme:
 a)
 
-nicht gerechtfertigt ist, so muss die nationale Behörde der Vertragspartei, die
-sie ergriffen hat, die Massnahme zurücknehmen;
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück;
 
 b)
 
@@ -1946,42 +2566,36 @@ gerechtfertigt ist, so ergreifen die Vertragsparteien geeignete Massnahmen,
 um sicherzustellen, dass solche Produkte nicht in Verkehr gebracht werden.
 
 Kapitel 10 Baugeräte und Baumaschinen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Union
 
-38
-
 1.
 
 Richtlinie 2000/14/EG des Europäischen Parlaments und des
-Rates vom 8. Mai 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über umweltbelastende
-Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen (ABl. L 162 vom
-3.7.2000, S. 1), geändert durch die Richtlinie 2005/88/EG
+Rates vom 8. Mai 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über umweltbelastende Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen (ABl. L 162 vom 3.7.2000,
+S. 1), geändert durch die Richtlinie 2005/88/EG des Europäischen Parlaments und des Rates vom 14. Dezember 2005
+(ABl. L 344 vom 27.12.2005, S. 44) und berichtigt im
+ABl. L 311 vom 12.12.2000, S. 50
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-des Europäischen Parlaments und des Rates vom
-14. Dezember 2005 (ABl. L 344 vom 27.12.2005, S. 44) und
-berichtigt im ABl. L 311 vom 12.12.2000, S. 50
 Schweiz
 
 100. Verordnung vom 22. Mai 2007 über die Lärmemissionen
-von Geräten und Maschinen, die im Freien verwendet
-werden (AS 2007 2827)
+von Geräten und Maschinen, die im Freien verwendet werden (AS 2007 2827)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+51
+
+0.946.526.81
+
+Aussenhandel
+
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
 wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
@@ -1993,8 +2607,7 @@ Behörden die allgemeinen Grundsätze des Anhangs 2 dieses Abkommens sowie die
 Kriterien des Anhangs IX der Richtlinie 2000/14/EG des Europäischen Parlaments
 und des Rates.
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Sitz des Herstellers
 Abweichend von Artikel 4 der Richtlinie 2000/14/EG genügt es, wenn der Hersteller, sein Bevollmächtigter oder, falls diese nicht präsent sind, die für das Inverkehrbringen der Geräte und Maschinen oder für deren Inbetriebnahme verantwortliche
 Person auf dem Gebiet einer der Vertragsparteien ansässig ist.
@@ -2003,30 +2616,28 @@ Person auf dem Gebiet einer der Vertragsparteien ansässig ist.
 Gemäss Artikel 9 dieses Abkommens tauschen die Vertragsparteien insbesondere
 die in Artikel 9 und in Artikel 14 Absatz 3 der Richtlinie 2000/14/EG vorgesehenen
 Informationen aus.
-
-39
-
-0.946.526.81
-
-Aussenhandel
-
 Darüber hinaus stellen die nach diesem Abkommen anerkannten Konformitätsbewertungsstellen den übrigen Konformitätsbewertungsstellen gemäss Anhang VIII
 Nummer 6 der Richtlinie 2000/14/EG die Angaben über die ausgestellten und zurückgezogenen Zulassungen für Qualitätssicherungssysteme bereit.
 
 3. Sammlung lärmbezogener Daten
 Die zuständigen schweizerischen Behörden haben Zugang zu der gemäss Artikel 16
 der Richtlinie 2000/14/EG eingerichteten Datenbank. Sie übermitteln der Kommission und/oder der für die Verwaltung der Datenbank zuständigen Stelle die in dem
+52
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 vorgenannten Artikel vorgesehenen Daten für die Schweiz zwecks Aufnahme in die
 Datenbank.
 
 Kapitel 11 Messgeräte und Fertigpackungen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 1
+Abschnitt I Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 1
 Europäische
 Union
 
-40
+Schweiz
 
 1.
 
@@ -2052,7 +2663,7 @@ vom 6.6.1986, S. 48) und spätere Änderungen
 4.
 
 Richtlinie 75/107/EWG des Rates vom 19. Dezember 1974
-zur Angleichung der Rechts-vorschriften der Mitgliedstaaten
+zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
 über Flaschen als Massbehältnisse (ABl. L 42 vom
 15.2.1975, S. 14) und spätere Änderungen
 
@@ -2064,18 +2675,12 @@ die Abfüllung bestimmter Erzeugnisse nach Gewicht oder
 Volumen in Fertigpackungen (ABl. L 46 vom 21.2.1976,
 S. 1) und spätere Änderungen
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
 6.
 
-Schweiz
-
-0.946.526.81
-
 Richtlinie 2007/45/EG des Europäischen Parlaments und des
-Rates vom 5. September 2007 zur Festlegung von Nennfüllmengen für Erzeugnisse in Fertigpackungen, zur Auf-hebung
-der Richtlinien 75/106/EWG und 80/232/EWG des Rates
-und zur Änderung der Richtlinie 76/211/EWG des Rates
+Rates vom 5. September 2007 zur Festlegung von Nennfüllmengen für Erzeugnisse in Fertigpackungen, zur Aufhebung
+der Richtlinien 75/106/EWG und 80/232/EWG des Rates und
+zur Änderung der Richtlinie 76/211/EWG des Rates
 (ABl. L 247 vom 21.9.2007, S. 17), gültig ab 11. April 2009
 
 100. Verordnung vom 5. September 2012 über die Mengenangabe
@@ -2084,9 +2689,19 @@ im Offenverkauf und auf Fertigpackungen (Mengenangabeverordnung, MeAV) (SR 941.2
 Mengenangabe im Offenverkauf und auf Fertigpackungen
 (MeAV-EJPD) (SR 941.204.1) und spätere Änderungen
 
-Bestimmungen des Artikels 1 Absatz 2
-Europäische
+Bestimmungen im Sinne des Artikels 1 Absatz 2
+53
+
+0.946.526.81
+
+«Europäische
 Union
+
+Schweiz
+
+54
+
+Aussenhandel
 
 1.
 
@@ -2100,7 +2715,8 @@ Richtlinie 71/317/EWG des Rates vom 26. Juli 1971 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Blockgewichte der mittleren Fehlergrenzenklasse von 5 bis
 50 Kilogramm und über zylindrische Gewichtsstücke der
-mittleren Fehlergrenzenklasse von 1 Gramm bis 10 Kilogramm (ABl. L 202 vom 6.9.1971, S. 14)
+mittleren Fehlergrenzenklasse von 1 Gramm bis
+10 Kilogramm (ABl. L 202 vom 6.9.1971, S. 14)
 
 3.
 
@@ -2124,175 +2740,381 @@ Richtlinie 76/766/EWG des Rates vom 27. Juli 1976 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Alkoholtafeln (ABl. L 262 vom 27.9.1976, S. 149)
 
-41
-
-0.946.526.81
-
-Schweiz
-
-Aussenhandel
-
 6.
 
-Richtlinie 2009/23/EG des Europäischen Parlaments und des
-Rates vom 23. April 2009 über nichtselbsttätige Waagen
-(ABl. L 122 vom 16.5.2009, S. 6), zuletzt geändert mit der
-Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 (ABl. L 316
-vom 14.11.2012, S. 12)
+Richtlinie 2014/31/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten betreffend die Bereitstellung
+nichtselbsttätiger Waagen auf dem Markt (ABl. L 96 vom
+29.3.2014, S. 107)
 
 7.
 
-Richtlinie 2004/22/EG des Europäischen Parlaments und des
-Rates vom 31. März 2004 über Messgeräte (ABl. L 135 vom
-30.4.2004, S. 1)
+Richtlinie 2014/32/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von
+Messgeräten auf dem Markt (ABl. L 96 vom 29.3.2014,
+S. 149)
+
+8.
+
+Richtlinie 2011/17/EU des Europäischen Parlaments und des
+Rates vom 9. März 2011 zur Aufhebung der Richtlinien
+71/317/EWG, 71/347/EWG, 71/349/EWG, 74/148/EWG,
+75/33/EWG, 76/765/EWG, 76/766/EWG und 86/217/EWG
+des Rates über das Messwesen (ABl. L 71 vom 18.3.2011,
+S. 1)
 
 102. Bundesgesetz vom 17. Juni 2011 über das Messwesen
 (Messgesetz, MessG) (AS 2012 6235)
-103. Einheitenverordnung vom 23. November 1994 (AS 1994
-3109), zuletzt geändert am 7. Dezember 2012 (AS 2012
-7193)
-104. Messmittelverordnung vom 15. Februar 2006 (AS 2006
-1453), zuletzt geändert am 7. Dezember 2012 (AS 2012
-7207)
-105. Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (AS 2004 2093), zuletzt geändert am
-7. Dezember 2012 (AS 2012 7183)
-106. Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (AS 2006 1433), zuletzt geändert am 7. Dezember 2012 (AS 2012 7183)
-107. Verordnung des EJPD vom 19. März 2006 über Raummasse
-(AS 2006 1525), zuletzt geändert am 7. Dezember 2012
-(AS 2012 7183)
-108. Verordnung des EJPD vom 19. März 2006 über Messanlagen für Flüssigkeiten ausser Wasser (AS 2006 1533), zuletzt
-geändert am 7. Dezember 2012 (AS 2012 7183)
-109. Verordnung des EJPD vom 19. März 2006 über selbsttätige
-Waagen (AS 2006 1545), zuletzt geändert am 7. Dezember
-2012 (AS 2012 7183)
-100. Verordnung des EJPD vom 19. März 2006 über Messmittel
-für thermische Energie (AS 2006 1569), zuletzt geändert am
-7. Dezember 2012 (AS 2012 7183)
-111. Verordnung des EJPD vom 19. März 2006 über Gasmengenmessmittel (AS 2006 1591), zuletzt geändert am
-7. Dezember 2012 (AS 2012 7183)
-112. Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (AS 2006 1599),
-zuletzt geändert am 7. Dezember 2012 (AS 2012 7183)
-
-42
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
+103. Einheitenverordnung vom 23. November 1994
+(AS 1994 3109), zuletzt geändert am 7. Dezember 2012
+(AS 2012 7193)
+104. Messmittelverordnung vom 15. Februar 2006
+(AS 2006 1453), zuletzt geändert am 25. November 2015
+(AS 2015 5835)
+105. Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (AS 2004 2093), zuletzt geändert am
+25. November 2015 (AS 2015 5849)
+106. Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (AS 2006 1433), zuletzt geändert am
+7. Dezember 2012 (AS 2012 7183)
+107. Verordnung des EJPD vom 19. März 2006 über Raummasse
+(AS 2006 1525), zuletzt geändert am 7. Dezember 2012
+(AS 2012 7183)
+108. Verordnung des EJPD vom 19. März 2006 über Messanlagen
+für Flüssigkeiten ausser Wasser (AS 2006 1533), zuletzt geändert am 7. Dezember 2012 (AS 2012 7183)
+109. Verordnung des EJPD vom 19. März 2006 über selbsttätige
+Waagen (AS 2006 1545), zuletzt geändert am 7. Dezember
+2012 (AS 2012 7183)
+110. Verordnung des EJPD vom 19. März 2006 über Messmittel
+für thermische Energie (AS 2006 1569), zuletzt geändert am
+7. Dezember 2012 (AS 2012 7183)
+111. Verordnung des EJPD vom 19. März 2006 über Gasmengenmessmittel (AS 2006 1591), zuletzt geändert am
+7. Dezember 2012 (AS 2012 7183)
+112. Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (AS 2006 1599), zuletzt geändert am 19. November 2014 (AS 2014 4551)
 113. Verordnung des EJPD vom 19. März 2006 über Messmittel
 für elektrische Energie und Leistung (AS 2006 1613), zuletzt
 geändert am 7. Dezember 2012 (AS 2012 7183)
 114. Verordnung des EJPD vom 15. August 1986 über Gewichtstücke (AS 1986 2022), zuletzt geändert am 7. Dezember
 2012 (AS 2012 7183)
-
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
-
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
-Abschnitt IV
-Besondere Bestimmungen für die Benennung
-Konformitätsbewertungsstellen
-Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die allgemeinen Grundsätze in Anhang 2 dieses Abkommens sowie die
-Bewertungskriterien in Anhang V der Richtlinie 2009/23/EG und in Artikel 12 der
-Richtlinie 2004/22/EG, soweit sie die unter diese Richtlinien fallenden Produkte
-betreffen.
-
-Abschnitt V
-Zusätzliche Bestimmungen
-1. Informationsaustausch
-Die nach diesem Abkommen anerkannten Konformitätsbewertungsstellen stellen
-den Mitgliedstaaten und den zuständigen schweizerischen Behörden in regelmässigen Zeitabständen die Informationen nach Anhang II Nummer 1.5 der Richtlinie
-2009/23/EG zur Verfügung.
-Die nach diesem Abkommen anerkannten Konformitätsbewertungsstellen können
-die Informationen nach Anhang II Nummer 1.6 der Richtlinie 2009/23/EG anfordern.
-
-43
+115. Verordnung des EJPD vom 5. November 2013 über Taxameter (AS 2013 4333), zuletzt geändert am 19. November 2014
+(AS 2014 4547)
+116. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+55
 
 0.946.526.81
 
 Aussenhandel
 
-2. Fertigpackungen
-Beim Inverkehrbringen von Fertigpackungen der Europäischen Union in der
-Schweiz erkennt die Schweiz die Kontrollen an, die von einer nach diesem Abkommen anerkannten Stelle der Europäischen Union im Einklang mit den in Abschnitt I
-aufgeführten Rechtsvorschriften der Europäischen Union durchgeführt wurden.
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
+
+Abschnitt II
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
+
+Abschnitt IV
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
+Behörden die allgemeinen Grundsätze in Anhang 2 dieses Abkommens sowie die
+Bewertungskriterien in Kapitel 4 der Richtlinie 2014/31/EU und in Kapitel 4 der
+Richtlinie 2014/32/EU, soweit sie die unter diese Richtlinien fallenden Produkte
+betreffen.
+
+Abschnitt V
+Zusätzlichen Bestimmungen
+1. Fertigpackungen
+Beim Inverkehrbringen von Fertigpackungen der Union in der Schweiz erkennt die
+Schweiz die Kontrollen an, die von einer nach diesem Abkommen anerkannten
+Stelle der Union im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften
+der Union durchgeführt wurden.
 Bei der statistischen Kontrolle der Mengenangaben auf Fertigpackungen erkennt die
-Europäische Union an, dass die in Anhang 3 Punkt 7 der Verordnung vom 5. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen
-(Mengenangabeverordnung, MeAV) (SR 941.204) festgelegte schweizerische Methode mit der Methode der Europäischen Union gleichwertig ist, die in den Anhängen II der Richtlinien 75/106/EWG und 76/211/EWG, geändert mit der Richtlinie
-78/891/EWG, festgelegt ist. Die schweizerischen Hersteller, deren Fertigpackungen
-die Vorschriften der Europäischen Union erfüllen und auf der Grundlage der
-schweizerischen Methode kontrolliert wurden, bringen das Kennzeichen «e» auf
-ihren in die EU ausgeführten Waren an.
+Europäische Union an, dass die in Anhang 3 Punkt 7 der Verordnung vom
+5. September 2012 über die Mengenangabe im Offenverkauf und auf Fertigpackungen (Mengenangabeverordnung, MeAV) (SR 941.204) festgelegte schweizerische
+Methode mit der Methode der Europäischen Union gleichwertig ist, die in den
+Anhängen II der Richtlinien 75/106/EWG und 76/211/EWG, geändert mit der Richtlinie 78/891/EWG, festgelegt ist. Die schweizerischen Hersteller, deren Fertigpackungen die Vorschriften der Union erfüllen und auf der Grundlage der schweizerischen Methode kontrolliert wurden, bringen das Kennzeichen «e» auf ihren in die
+EU ausgeführten Waren an.
 
-3. Kennzeichnung
-3.1
-
-Für die Zwecke dieses Abkommens gilt die Richtlinie 2009/34/EG des Rates
-vom 23. April 2009 mit folgenden Anpassungen:
-a) In Anhang I Nummer 3.1 erster Gedankenstrich und in Anhang II
-Nummer 3.1.1.1 Buchstabe a erster Gedankenstrich wird der Text in
-Klammern durch folgenden Wortlaut ergänzt: «CH für die Schweiz».
-b) Die Zeichnungen, auf die in Anhang II Nummer 3.2.1 Bezug genommen wird, werden durch die folgende Zeichnung ergänzt:
-
-3.2
-
-Abweichend von Artikel 1 dieses Abkommens gelten folgende Regeln für
-die Kennzeichnung der in der Schweiz in Verkehr gebrachten Messgeräte:
-Als Kennzeichnung ist das CE-Zeichen sowie eine zusätzliche Metrologie-Kennzeichnung oder das nationale Kennzeichen des jeweiligen EG-Mitgliedstaats gemäss Anhang I Nummer 3.1 erster Gedankenstrich und Anhang II Nummer 3.1.1.1 erster Gedankenstrich der Richtlinie 2009/34/EG
-vom 23. April 2009 anzubringen.
-
-44
+56
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-4. Messgeräte, die unter die Richtlinie 2004/22/EG fallen
-4.1
+2. Kennzeichnung
+2.1. Die Richtlinie 2009/34/EG des Rates vom 23. April 2009 gilt für die
+Zwecke dieses Abkommens mit folgenden Anpassungen:
+a)
 
-Informationsaustausch, Marktaufsicht und Zusammenarbeit der Behörden
-Gemäss Artikel 18 der Richtlinie 2004/22/EG unterstützen sich die zuständigen Behörden der Mitgliedstaaten und der Schweiz gegenseitig bei der Erfüllung ihrer Verpflichtungen hinsichtlich der Marktaufsicht.
-Insbesondere tauschen die zuständigen Behörden Folgendes aus:
-– Informationen darüber, inwieweit die von ihnen geprüften Geräte den
-Bestimmungen der Richtlinie 2004/22/EG entsprechen, und die Ergebnisse solcher Prüfungen;
-– von den benannten Stellen ausgestellte EG-Baumusterprüfbescheinigungen und EG-Entwurfsprüfbescheinigungen und dazugehörige Anlagen sowie Ergänzungen, Änderungen und Widerrufe früherer Bescheinigungen;
-– von den benannten Stellen erteilte Zulassungen für Qualitätssicherungssysteme sowie Informationen über abgelehnte oder widerrufene Qualitätssicherungssysteme;
-– von den benannten Stellen erstellte Bewertungsberichte, wenn von anderen Behörden angefordert.
-Die Mitgliedstaaten und die Schweiz stellen sicher, dass den von ihnen
-benannten Stellen alle erforderlichen Informationen über Bescheinigungen
-und über Zulassungen für Qualitätssicherungssysteme zugänglich gemacht
-werden.
-Jede Vertragspartei teilt der anderen Vertragspartei mit, welche zuständigen
-Behörden für den Informationsaustausch bestimmt wurden.
+In Anhang I Nummer 3.1 erster Gedankenstrich und in Anhang II Nummer 3.1.1.1 Buchstabe a erster Gedankenstrich wird der Text in Klammern
+durch folgenden Wortlaut ergänzt: «CH für die Schweiz».
 
-4.2
+b)
 
-Technische Unterlagen und Konformitätserklärung
-Hinsichtlich der von den nationalen Behörden zu Kontrollzwecken benötigten technischen Unterlagen und Konformitätserklärungen genügt es, wenn
-die Hersteller, ihre Bevollmächtigten oder die für das Inverkehrbringen verantwortliche Person diese Unterlagen mindestens zehn Jahre, gerechnet vom
-letzten Herstellungsdatum an, im Gebiet einer der Vertragsparteien zur Verfügung halten.
-Die Vertragsparteien verpflichten sich, alle einschlägigen Unterlagen auf
-Antrag der Behörden der anderen Vertragspartei zu übermitteln.
+Die Zeichnungen, auf die in Anhang II Nummer 3.2.1 Bezug genommen
+wird, werden durch die folgende Zeichnung ergänzt:
 
-45
+33
+
+0,183
+0,12
+8
+
+0,0
+
+6
+
+0,27
+
+0,0
+6
+
+0,0
+
+8
+
+0,12
+
+8
+
+0,12
+0,165
+
+33
+
+0,0
+
+0,156
+
+2.2. Abweichend von Artikel 1 dieses Abkommens gelten folgende
+Regeln für die Kennzeichnung der in der Schweiz in Verkehr
+gebrachten Messgeräte:
+Als Kennzeichnung ist das CE-Zeichen sowie eine zusätzliche MetrologieKennzeichnung oder das nationale Kennzeichen des jeweiligen EG-Mitgliedstaats
+gemäss Anhang I Nummer 3.1 erster Gedankenstrich und Anhang II Nummer
+3.1.1.1 erster Gedankenstrich der Richtlinie 2009/34/EG vom 23. April 2009 anzubringen.
+
+57
 
 0.946.526.81
 
 Aussenhandel
 
+3. Nichtselbsttätige Waagen im Sinne der Richtlinie 2014/31/EU und
+Messgeräte im Sinne der Richtlinie 2014/32/EU
+3.1. Wirtschaftsakteure
+3.1.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
+
+58
+
+a)
+
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 6 und Artikel 8 Absatz 3 der Richtlinie 2014/31/EU beziehungsweise Artikel 8 Absatz 6 und
+Artikel 10 Absatz 3 der Richtlinie 2014/32/EU und der entsprechenden
+schweizerischen Bestimmungen genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der
+Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz
+ansässigen Herstellers. Falls der Hersteller nicht in der Europäischen Union
+oder in der Schweiz ansässig ist, genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der
+Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz
+ansässigen Einführers;
+
+b)
+
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 3 und Artikel 8 Absatz 8 der Richtlinie 2014/31/EU beziehungsweise Artikel 8 Absatz 3 und
+Artikel 10 Absatz 8 der Richtlinie 2014/32/EU und der entsprechenden
+schweizerischen Bestimmungen genügt es, wenn der im Gebiet der Europäischen Union oder der Schweiz ansässige Hersteller die technischen Unterlagen und die EU-Konformitätserklärung, bzw. gegebenenfalls die Konformitätsbescheinigung, zehn Jahre, gerechnet vom Inverkehrbringen des Geräts
+in der Europäischen Union oder in der Schweiz, zur Verfügung hält. In den
+Fällen, in denen der Hersteller nicht in der Europäischen Union oder in der
+Schweiz ansässig ist, genügt es, wenn der in der Europäischen Union oder in
+der Schweiz ansässige Einführer eine Kopie der EU-Konformitätserklärung,
+bzw. gegebenenfalls der Konformitätsbescheinigung, zur Vorlage bei den
+Marktüberwachungsbehörden zur Verfügung hält und sicherstellt, dass die
+technischen Unterlagen diesen Behörden auf Verlangen in einem Zeitraum
+von zehn Jahren, gerechnet vom Inverkehrbringen des Geräts in der Europäischen Union oder in der Schweiz, zur Verfügung gestellt werden können;
+
+c)
+
+für die Zwecke der Pflichten gemäss Artikel 6 Absatz 4 Unterabsatz zwei
+und Artikel 8 Absatz 6 der Richtlinie 2014/31/EU bzw. Artikel 8 Absatz 4
+Unterabsatz zwei und Artikel 10 Absatz 6 der Richtlinie 2014/32/EU und
+der entsprechenden schweizerischen Bestimmungen genügt es, wenn solche
+Verpflichtungen von den im Gebiet der Europäischen Union oder der
+Schweiz ansässigen Herstellern, bzw. in dem Fall, dass der Hersteller nicht
+in der Europäischen Union oder der Schweiz ansässig ist, von dem im Gebiet der Europäischen Union oder der Schweiz ansässigen Einführer eingehalten werden.
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+3.1.1.2 Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 7 Absatz 2 der Richtlinie 2014/31/EU,
+bzw. Artikel 9 Absatz 2 der Richtlinie 2014/32/EU und der entsprechenden schweizerischen Bestimmungen bezeichnet der Ausdruck «Bevollmächtigter» jede in der
+Europäischen Union oder in der Schweiz ansässige natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde, im Einklang mit Artikel 7
+Absatz 1 der Richtlinie 2014/31/EU bzw. Artikel 9 Absatz 1 der Richtlinie
+2014/32/EU oder den entsprechenden schweizerischen Bestimmungen in seinem
+Namen Aufgaben wahrzunehmen.
+
+3.1.1.3 Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität eines Geräts mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+Die Behörde kann den im Gebiet der anderen Vertragspartei ansässigen Wirtschaftsakteur direkt oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann Hersteller, oder
+gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die Unterlagen in
+einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur Abwendung
+von Gefahren ergriffen werden, welche von dem Gerät ausgehen.
+
+3.2. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 34 der Richtlinie
+2014/31/EU und Artikel 39 der Richtlinie 2014/32/EG teilnehmen.
+
+3.3. Koordinierung der Konformitätsbewertungsstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 35 der Richtlinie
+2014/31/EU bzw. Artikel 40 der Richtlinie 2014/32/EU direkt oder über benannte
+Bevollmächtigte beteiligen.
+
+3.4. Amtshilfe der Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaus59
+
+0.946.526.81
+
+Aussenhandel
+
+tausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz ansässigen Wirtschaftsakteuren bereitstellen.
+
+3.5. Verfahren für die Behandlung von Geräten, die ein nicht
+auf das nationale Hoheitsgebiet beschränkt Risiko aufgrund
+von Nichtkonformität darstellen
+Sind die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz tätig
+geworden oder haben sie hinreichend Grund zu der Annahme, dass ein Gerät im
+Sinne dieses Kapitels eine Gefahr für Aspekte des Schutzes der öffentlichen Interessen im Sinne der Richtlinie 2014/31/EU, der Richtlinie 2014/32/EU oder der entsprechenden schweizerischen Bestimmungen darstellt, und sind sie ferner der Auffassung, dass sich die Nichtkonformität nicht auf ihr Hoheitsgebiet beschränkt, so
+unterrichten sie die Europäische Kommission, die übrigen Mitgliedstaaten und die
+Schweiz nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+die betreffenden Wirtschaftsakteure verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen der Geräte auf ihrem heimischen Markt zu untersagen oder
+zu beschränken, die Geräte vom Markt zu nehmen oder zurückzurufen, falls
+der betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung des nichtkonformen Geräts, seiner Herkunft, zur Art
+der angeblichen Nichtkonformität und zu der von dem Gerät ausgehenden Gefahr;
+ferner sind die Art und Dauer der ergriffenen nationalen Massnahmen und die von
+dem betreffenden Wirtschaftsakteur vorgebrachten Argumente anzugeben. Insbesondere ist anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass das Gerät die Anforderungen im Zusammenhang mit den Aspekten des
+Schutzes der öffentlichen Interessen im Sinne der Richtlinie 2014/31/EU,
+der Richtlinie 2014/32/EU bzw. der entsprechenden schweizerischen Bestimmungen nicht erfüllt; oder
+
+–
+
+dass Unzulänglichkeiten in den harmonisierten Normen, auf die in der Richtlinie 2014/31/EU, der Richtlinie 2014/32/EU bzw. den entsprechenden
+schweizerischen Bestimmungen verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten teilen der Kommission und den anderen
+nationalen Behörden unverzüglich alle ihrerseits erlassenen Massnahmen mit, ferner
+alle ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität des betreffenden Geräts.
+Die Mitgliedstaaten und die Schweiz gewährleisten, dass unverzüglich geeignete
+restriktive Massnahmen hinsichtlich des betreffenden Geräts getroffen werden, wie
+etwa die Rücknahme des Geräts von ihrem Markt.
+
+60
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+3.6. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Sollte ein Mitgliedstaat oder die Schweiz mit einer notifizierten nationalen Massnahme nicht einverstanden sein, so setzt er beziehungsweise sie innerhalb von drei
+Monaten nach Erhalt der Informationen die Europäische Kommission über seine
+beziehungsweise ihre Einwände in Kenntnis.
+Hat ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens gemäss
+Absatz 3.4 Einwände gegen eine Massnahme der Schweiz oder eines Mitgliedstaats
+erhoben oder ist die Kommission der Auffassung, dass eine nationale Massnahme
+nicht mit der Richtlinie 2014/31/EU, der Richtlinie 2014/32/EU bzw. den entsprechenden schweizerischen Bestimmungen vereinbar ist, konsultiert die Europäische
+Kommission unverzüglich die Mitgliedstaaten, die Schweiz und, über die schweizerischen Behörden, den beziehungsweise die betroffenen Wirtschaftsakteur(e). Sie
+nimmt eine Evaluierung der nationalen Massnahme vor, um festzustellen, ob diese
+gerechtfertigt ist oder nicht.
+Lautet das Ergebnis, dass die nationale Massnahme:
+–
+
+gerechtfertigt ist, so ergreifen alle Mitgliedstaaten und die Schweiz die erforderlichen Massnahmen, um zu gewährleisten, dass das nichtkonforme
+Gerät zurückgenommen wird, und unterrichten die Kommission entsprechend;
+
+–
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die betreffende Massnahme zurück.
+
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 3.8 an den nach Artikel 10 dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+3.7. Gefährdung von Gesundheit und Sicherheit durch konforme
+Geräte
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass ein von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestelltes Gerät
+zwar mit der Richtlinie 2014/31/EU, der Richtlinie 2014/32/EU bzw. den entsprechenden schweizerischen Bestimmungen konform ist, jedoch eine Gefahr für Aspekte des Schutzes der öffentlichen Interessen darstellt, so ergreifen sie alle geeigneten
+Massnahmen und unterrichten die Kommission, die übrigen Mitgliedstaaten und die
+Schweiz unverzüglich. Aus diesen Informationen gehen alle verfügbaren Angaben
+hervor, insbesondere die Daten für die Identifizierung des betreffenden Geräts, seine
+Herkunft, seine Lieferkette, die Art des Risikos sowie die Art und Dauer der ergriffenen nationalen Massnahmen.
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+
+61
+
+0.946.526.81
+
+Aussenhandel
+
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 3.8 an den nach Artikel 10 dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+3.8. Schutzklausel bei andauernder Uneinigkeit zwischen
+den Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Unterabsätzen 3.6 und 3.7, so wird die Angelegenheit an den Ausschuss verwiesen; dieser entscheidet über ein angemessenes
+Vorgehen, was die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen.
+Kommt der Ausschuss zu dem Ergebnis, dass die Massnahme:
+a)
+
+gerechtfertigt ist, so ergreifen die Vertragsparteien die erforderlichen Massnahmen, um sicherzustellen, dass das Gerät vom Markt genommen wird;
+
+b)
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück.
+
 Kapitel 12 Kraftfahrzeuge
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatz 2
-«Europäische
+Europäische
 Union
 
 1.
@@ -2300,38 +3122,35 @@ Union
 Richtlinie 2007/46/EG des Europäischen Parlaments und des
 Rates vom 5. September 2007 zur Schaffung eines Rahmens
 für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie) (ABl. L 263 vom 9.10.2007, S. 1), zuletzt
-geändert mit der Verordnung (EU) Nr. 195/2013 der Kommission vom 7. März 2013 (ABl. L 65 vom 8.3.2013, S. 1),
-und unter Berücksichtigung der in Anhang IV der Richtlinie
-2007/46/EG aufgeführten Rechtsakte unter Berücksichtigung
-der bis zum 1. Dezember 2013 geänderten Fassungen
-(im Folgenden insgesamt «Rahmenrichtlinie 2007/46/EG»)
+geändert durch die Verordnung (EU) 2015/758 des Europäischen Parlaments und des Rates vom 29. April 2015
+(ABl. L 123 vom 19.5.2015, S.77), und unter Berücksichtigung der in Anhang IV der Richtlinie 2007/46/EG aufgeführten Rechtsakte unter Berücksichtigung der bis zum 29. April
+2015 geänderten Fassungen (im Folgenden insgesamt «Rahmenrichtlinie 2007/46/EG»)
 
 Schweiz
 
-100. Verordnung vom 19. Juni 1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (TAFV 1)
-(AS 1995 4145), unter Berücksichtigung der geänderten
-Fassungen bis zum 30. November 2012 (AS 2012 7137)
+100. Verordnung vom 19. Juni 1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (AS 1995
+4145), unter Berücksichtigung der bis zum 16. November
+2016 geänderten Fassungen (AS 2016 5195)
 101. Verordnung vom 19. Juni 1995 über die Typengenehmigung
-von Strassenfahrzeugen (AS 1995 3997), unter Berücksichtigung der geänderten Fassungen bis zum 7. Dezember 2012
-(AS 2012 7065) sowie unter Berücksichtigung der Änderungen, die nach dem Verfahren des Abschnitts V Absatz 1
-angenommen wurden
+von Strassenfahrzeugen (AS 1995 3997), unter Berücksichtigung der bis zum 16. November 2016 geänderten Fassungen
+(AS 2016 5213) sowie unter Berücksichtigung der Änderungen, die nach dem Verfahren des Abschnitts V Absatz 1 an-
 
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
-Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
-Abkommens aufgestellt und fortgeschrieben.
-
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekanntgegebenen benennenden Behörden
-wird von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
-46
+62
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
+
+genommen wurden
+
+Abschnitt II Konformitätsbewertungsstellen
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III Benennende Behörden
+Die Liste der von den Vertragsparteien bekanntgegebenen benennenden Behörden
+wird von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -2339,16 +3158,15 @@ Konformitätsbewertungsstellen
 Bei der Benennung der Konformitätsbewertungsstellen stützen sich die benennenden
 Behörden auf ihre in Abschnitt I genannten Rechts- und Verwaltungsvorschriften.
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 Die Bestimmungen dieses Abschnitts gelten ausschliesslich für die Beziehungen
 zwischen der Schweiz und der Europäischen Union.
 
 1. Änderungen des Anhangs IV beziehungsweise der in Anhang IV der
 Richtlinie 2007/46/EG aufgeführten Rechtsakte
 Unbeschadet des Artikels 12 Absatz 2 notifiziert die Europäische Union der Schweiz
-die nach dem 1. Dezember 2013 erfolgten Änderungen des Anhangs IV der Richtlinie 2007/46/EG beziehungsweise der darin aufgeführten Rechtsakte unverzüglich
-nach deren Veröffentlichung im Amtsblatt der Europäischen Union.
+die nach dem 29. April 2015 erfolgten Änderungen des Anhangs IV der Richtlinie
+2007/46/EG und der darin aufgeführten Rechtsakte unverzüglich nach deren Veröffentlichung im Amtsblatt der Europäischen Union.
 Die Schweiz notifiziert der Europäischen Union die einschlägigen Änderungen der
 schweizerischen Rechtsvorschriften unverzüglich, spätestens jedoch am Tag des
 Wirksamwerdens dieser Änderungen in der Europäischen Union.
@@ -2356,6 +3174,13 @@ Wirksamwerdens dieser Änderungen in der Europäischen Union.
 2. Informationsaustausch
 Die für die Typgenehmigung zuständigen Behörden in der Schweiz und in
 den Mitgliedstaaten tauschen insbesondere die Informationen nach Artikel 8 Absätze 5–8 der Rahmenrichtlinie 2007/46/EG aus.
+
+63
+
+0.946.526.81
+
+Aussenhandel
+
 Verweigert die Schweiz oder ein Mitgliedstaat die Typgenehmigung nach Artikel 8
 Absatz 3 der Rahmenrichtlinie 2007/46/EG, so übermittelt das betreffende Land den
 anderen Mitgliedstaaten, der Schweiz und der Kommission unverzüglich ausführliche Unterlagen mit einer Begründung seiner Entscheidung und Belegen für seine
@@ -2369,13 +3194,6 @@ vom 21. Juni 2007 (ABl. L 161 vom 22.6.2007, S. 60), erteilt wurden und in der
 Europäischen Union noch gelten.
 Die Europäische Union erkennt die von der Schweiz erteilten Fahrzeug-Typgenehmigungen an, sofern die schweizerischen Anforderungen als den Anforderungen der
 Rahmenrichtlinie 2007/46/EG gleichwertig befunden werden.
-
-47
-
-0.946.526.81
-
-Aussenhandel
-
 Die Anerkennung der von der Schweiz erteilten Fahrzeug-Typgenehmigungen wird
 ausgesetzt, wenn die Schweiz es versäumt, ihre Rechtsvorschriften an das jeweils
 geltende Recht der Europäischen Union anzupassen.
@@ -2394,6 +3212,13 @@ Kommission unter Angabe der Gründe für die Entscheidung.
 2. Die Kommission und die Schweiz hören die betroffenen Vertragsparteien, insbesondere ihre jeweiligen Genehmigungsbehörden, die die Typgenehmigung erteilt
 haben, so bald wie möglich an. Der Ausschuss wird laufend unterrichtet und führt
 erforderlichenfalls Konsultationen durch, um eine Lösung herbeizuführen.
+
+64
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 Nicht mit dem genehmigten Typ übereinstimmende Fahrzeuge, Systeme, Bauteile
 und selbstständige technische Einheiten
 1. Hat ein Mitgliedstaat oder die Schweiz eine Typgenehmigung erteilt und stellt
@@ -2407,13 +3232,7 @@ Typgenehmigungsbogen oder in der Beschreibungsmappe als Nichtübereinstimmung mi
 Eine Abweichung des Fahrzeugs vom genehmigten Typ liegt nicht vor, wenn die
 nach den einschlägigen Rechtsakten zulässigen Toleranzen eingehalten werden.
 3. Weist ein Mitgliedstaat oder die Schweiz nach, dass neue Fahrzeuge, Bauteile
-oder selbstständige technische Einheiten, die mit einer Übereinstimmungsbescheinigung oder einem Genehmigungszeichen versehen sind, nicht mit dem genehmig48
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-ten Typ übereinstimmen, so kann das betreffende Land den Mitgliedstaat, der die
+oder selbstständige technische Einheiten, die mit einer Übereinstimmungsbescheinigung oder einem Genehmigungszeichen versehen sind, nicht mit dem genehmigten Typ übereinstimmen, so kann das betreffende Land den Mitgliedstaat, der die
 Typgenehmigung erteilt hat, oder die Schweiz, falls sie die Typgenehmigung erteilt
 hat, auffordern, sich zu vergewissern, dass die hergestellten Fahrzeuge, Systeme,
 Bauteile oder selbstständigen technischen Einheiten weiterhin mit dem jeweils
@@ -2436,6 +3255,12 @@ b)
 im Falle einer Mehrstufen-Typgenehmigung, wenn die Nichtübereinstimmung eines vervollständigten Fahrzeugs ausschliesslich auf die Nichtübereinstimmung eines Systems, eines Bauteils oder einer selbstständigen technischen Einheit, das/die Bestandteil des unvollständigen Fahrzeugs ist, oder
 auf die Nichtübereinstimmung des unvollständigen Fahrzeugs selbst zurückzuführen ist.
 
+65
+
+0.946.526.81
+
+Aussenhandel
+
 Bei Erhalt einer derartigen Aufforderung ergreift der betroffene Mitgliedstaat beziehungsweise die Schweiz möglichst bald, auf jeden Fall aber innerhalb von sechs
 Monaten ab dem Tag der Aufforderung die hierzu notwendigen Massnahmen, erforderlichenfalls unter Mitwirkung des auffordernden Mitgliedstaats beziehungsweise
 der Schweiz. Wird eine Nichtübereinstimmung festgestellt, so ergreift die Genehmigungsbehörde des Landes (Mitgliedstaat oder Schweiz), das die Typgenehmigung
@@ -2448,28 +3273,20 @@ Mitgliedstaaten und die Schweiz darum, die Unstimmigkeiten auszuräumen. Der
 Ausschuss wird laufend unterrichtet und führt erforderlichenfalls Konsultationen
 durch, um eine Lösung herbeizuführen.
 
-49
-
-0.946.526.81
-
-Aussenhandel
-
 Kapitel 13 Land- und forstwirtschaftliche Zugmaschinen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
-50
+66
 
 1.
 
 Richtlinie 76/432/EWG des Rates vom 6. April 1976 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-die Bremsanlagen von land- und forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie
-97/54/EG des Europäischen Parlaments und des Rates vom
-23. September 1997 (ABl. L 277 vom 10.10.1997, S. 24)
+die Bremsanlagen von land- und forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie 97/54/EG
+des Europäischen Parlaments und des Rates vom 23. September 1997 (ABl. L 277 vom 10.10.1997, S. 24)
 
 2.
 
@@ -2483,112 +3300,110 @@ die Beifahrersitze von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern
 
 Richtlinie 77/537/EWG des Rates vom 28. Juni 1977 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
-Massnahmen gegen die Emission verunreinigender Stoffe
-aus Dieselmotoren zum Antrieb von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit
-Richtlinie 97/54/EG des Europäischen Parlaments und des
-Rates vom 23. September 1997 (ABl. L 277 vom
-10.10.1997, S. 24)
+Massnahmen gegen die Emission verunreinigender Stoffe aus
+Dieselmotoren zum Antrieb von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie
+97/54/EG des Europäischen Parlaments und des Rates vom
+23. September 1997 (ABl. L 277 vom 10.10.1997, S. 24)
 
 4.
 
 Richtlinie 78/764/EWG des Rates vom 25. Juli 1978 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 den Führersitz von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 2006/96/EG der Kommission vom 20. November 2006
 (ABl. L 363 vom 20.12.2006, S. 81)
-
 5.
 
 Richtlinie 80/720/EWG des Rates vom 24. Juni 1980 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 Betätigungsraum, Zugänge zum Fahrersitz sowie Türen und
-Fenster von land- und forstwirtschaftlichen Zugmaschinen
-auf Rädern, zuletzt geändert mit Richtlinie 2010/62/EU der
-Kommission vom 8. September 2010 (ABl. L 238 vom
-9.9.2010, S. 7)
+Fenster von land- und forstwirtschaftlichen Zugmaschinen auf
+Rädern, zuletzt geändert mit Richtlinie 2010/62/EU der Kommission vom 8. September 2010 (ABl. L 238 vom 9.9.2010,
+S. 7)
 
 6.
 
 Richtlinie 86/297/EWG des Rates vom 26. Mai 1986 zur
 Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die Zapfwellen und ihre Schutzvorrichtungen an land- und
-forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt
-geändert mit der Richtlinie 2012/24/EU der Kommission
-vom 8. Oktober 2012 (ABl. L 274 vom 9.10.2012, S. 24)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
+forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit der Richtlinie 2012/24/EU der Kommission vom
+8. Oktober 2012 (ABl. L 274 vom 9.10.2012, S. 24)
 
 7.
 
 Richtlinie 86/298/EWG des Rates vom 26. Mai 1986 über
-hinten angebrachte Umsturzschutzvorrichtungen an landund forstwirtschaftlichen Schmalspurzugmaschinen auf
-Rädern, zuletzt geändert mit Richtlinie 2010/22/EU der
-Kommission vom 15. März 2010 (ABl. L 91 vom 10.4.2010,
-S. 1)
+hinten angebrachte Umsturzschutzvorrichtungen an land- und
+forstwirtschaftlichen Schmalspurzugmaschinen auf Rädern,
+zuletzt geändert mit Richtlinie 2010/22/EU der Kommission
+vom 15. März 2010 (ABl. L 91 vom 10.4.2010, S. 1)
 
 8.
 
 Richtlinie 86/415/EWG des Rates vom 24. Juli 1986 über
-Einbau, Position, Funktionsweise und Kennzeichnung der
-Betätigungseinrichtungen von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie 2010/22/EU der Kommission vom 15. März 2010
-(ABl. L 91 vom 10.4.2010, S. 1)
+Einbau, Position, Funktionsweise und Kennzeichnung der Betätigungseinrichtungen von land- oder forstwirtschaftlichen
+Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie
+2010/22/EU der Kommission vom 15. März 2010 (ABl. L 91
+vom 10.4.2010, S. 1)
 
 9.
 
-Richtlinie 87/402/EWG des Rates vom 25. Juni 1987 über
-vor dem Führersitz angebrachte Umsturzschutzvorrichtungen
-an land- und forstwirtschaftlichen Schmalspurzugmaschinen
-auf Rädern, zuletzt geändert mit Richtlinie 2010/22/EU der
-Kommission vom 15. März 2010 (ABl. L 91 vom 10.4.2010,
-S. 1)
+Richtlinie 87/402/EWG des Rates vom 25. Juni 1987 über vor
+dem Führersitz angebrachte Umsturzschutzvorrichtungen an
+land- und forstwirtschaftlichen Schmalspurzugmaschinen auf
+Rädern, zuletzt geändert mit Richtlinie 2010/22/EU der Kommission vom 15. März 2010 (ABl. L 91 vom 10.4.2010, S. 1)
 
 10.
 
 Richtlinie 2000/25/EG des Europäischen Parlaments und des
 Rates vom 22. Mai 2000 über Massnahmen zur Bekämpfung
-der Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Motoren, die für den Antrieb von landund forstwirtschaftlichen Zugmaschinen bestimmt sind, und
-zur Änderung der Richtlinie 74/150/EWG des Rates, zuletzt
-geändert mit Richtlinie 2011/87/EU des Europäischen Parlaments und des Rates vom 16. November 2011 (ABl. L 301
-vom 18.11.2011, S. 1)
+der Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Motoren, die für den Antrieb von land- und
+forstwirtschaftlichen Zugmaschinen bestimmt sind, und zur
+Änderung der Richtlinie 74/150/EWG des Rates, zuletzt geändert mit Richtlinie 2011/87/EU des Europäischen Parlaments
+und des Rates vom 16. November 2011 (ABl. L 301 vom
+18.11.2011, S. 1)
 
 11.
 
 Richtlinie 2003/37/EG des Europäischen Parlaments und des
 Rates vom 26. Mai 2003 über die Typgenehmigung für landoder forstwirtschaftliche Zugmaschinen, ihre Anhänger und
 die von ihnen gezogenen auswechselbaren Maschinen sowie
-für Systeme, Bauteile und selbstständige technische Einheiten dieser Fahrzeuge und zur Aufhebung der Richtlinie
-74/150/EWG, zuletzt geändert mit Richtlinie 2010/62/EU
-der Kommission vom 8. September 2010 (ABl. L 238 vom
-9.9. 2010, S. 7)
+für Systeme, Bauteile und selbstständige technische Einheiten
+67
+
+0.946.526.81
+
+Aussenhandel
+
+dieser Fahrzeuge und zur Aufhebung der Richtlinie
+74/150/EWG, zuletzt geändert mit Richtlinie 2010/62/EU der
+Kommission vom 8. September 2010 (ABl. L 238 vom
+9.9.2010, S. 7)
+
+68
 
 12.
 
 Richtlinie 2008/2/EG des Europäischen Parlaments und des
-Rates vom 15. Januar 2008 über das Sichtfeld und die Scheibenwischer von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern ABl. L 24 vom 29.1.2008, S. 30)
+Rates vom 15. Januar 2008 über das Sichtfeld und die Scheibenwischer von land- oder forstwirtschaftlichen Zugmaschinen
+auf Rädern ABl. L 24 vom 29.1.2008, S. 30)
 
 13.
 
 Richtlinie 2009/57/EG des Europäischen Parlaments und des
-Rates vom 13. Juli 2009 über Umsturzschutzvorrichtungen
-für land- und forstwirtschaftliche Zugmaschinen auf Rädern
+Rates vom 13. Juli 2009 über Umsturzschutzvorrichtungen für
+land- und forstwirtschaftliche Zugmaschinen auf Rädern
 (ABl. L 261 vom 3.10.2009, S. 1)
-
-51
-
-0.946.526.81
-
-52
-
-Aussenhandel
 
 14.
 
 Richtlinie 2009/58/EG des Europäischen Parlaments und des
 Rates vom 13. Juli 2009 über die Abschleppeinrichtung und
-den Rückwärtsgang von land- oder forstwirtschaftlichen
-Zugmaschinen auf Rädern (ABl. L 198 vom 30.7.2009, S. 4)
+den Rückwärtsgang von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern (ABl. L 198 vom 30.7.2009, S. 4)
 
 15.
 
@@ -2600,8 +3415,9 @@ vom 30.7.2009, S. 9)
 16.
 
 Richtlinie 2009/60/EG des Europäischen Parlaments und des
-Rates vom 13. Juli 2009 über die bauartbedingte Höchstgeschwindigkeit und die Ladepritschen von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert
-mit Richtlinie 2010/62/EU der Kommission vom 8. September 2010 (ABl. L 238 vom 9.9.2010, S. 7)
+Rates vom 13. Juli 2009 über die bauartbedingte Höchstgeschwindigkeit und die Ladepritschen von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit
+Richtlinie 2010/62/EU der Kommission vom 8. September
+2010 (ABl. L 238 vom 9.9.2010, S. 7)
 
 17.
 
@@ -2613,12 +3429,14 @@ S. 19)
 
 Richtlinie 2009/63/EG des Europäischen Parlaments und des
 Rates vom 13. Juli 2009 über bestimmte Bestandteile und
-Merkmale von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern (ABl. L 214 vom 19.8.2009, S. 23)
+Merkmale von land- oder forstwirtschaftlichen Zugmaschinen
+auf Rädern (ABl. L 214 vom 19.8.2009, S. 23)
 
 19.
 
 Richtlinie 2009/64/EG des Europäischen Parlaments und des
-Rates vom 13. Juli 2009 über die Funkentstörung (elektromagnetische Verträglichkeit) von land- und forstwirtschaftlichen Zugmaschinen (ABl. L 216 vom 20.8.2009, S. 1)
+Rates vom 13. Juli 2009 über die Funkentstörung (elektromagnetische Verträglichkeit) von land- und forstwirtschaftlichen
+Zugmaschinen (ABl. L 216 vom 20.8.2009, S. 1)
 
 20.
 
@@ -2627,74 +3445,76 @@ Rates vom 13. Juli 2009 über die Lenkanlage von land- oder
 forstwirtschaftlichen Zugmaschinen auf Rädern (ABl. L 201
 vom 1.8.2009, S. 11)
 
-21.
-
-Richtlinie 2009/68/EG des Europäischen Parlaments und des
-Rates vom 13. Juli 2009 über die Typgenehmigung für
-Bauteile betreffend Beleuchtungs- und Lichtsignaleinrichtungen für land- oder forstwirtschaftliche Zugmaschinen auf
-Rädern (ABl. L 203 vom 5.8.2009, S. 52)
-
-22.
-
-Richtlinie 2009/75/EG des Europäischen Parlaments und des
-Rates vom 13. Juli 2009 über Umsturzschutzvorrichtungen
-für land- und forstwirtschaftliche Zugmaschinen auf Rädern
-(statische Prüfungen) (ABl. L 261 vom 3.10.2009, S. 40)
-
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 Schweiz
 
 0.946.526.81
 
+21.
+
+Richtlinie 2009/68/EG des Europäischen Parlaments und des
+Rates vom 13. Juli 2009 über die Typgenehmigung für Bauteile betreffend Beleuchtungs- und Lichtsignaleinrichtungen für
+land- oder forstwirtschaftliche Zugmaschinen auf Rädern
+(ABl. L 203 vom 5.8.2009, S. 52)
+
+22.
+
+Richtlinie 2009/75/EG des Europäischen Parlaments und des
+Rates vom 13. Juli 2009 über Umsturzschutzvorrichtungen für
+land- und forstwirtschaftliche Zugmaschinen auf Rädern (statische Prüfungen) (ABl. L 261 vom 3.10.2009, S. 40)
+
 23.
 
 Richtlinie 2009/76/EG des Europäischen Parlaments und des
-Rates vom 13. Juli 2009 über den Geräuschpegel in Ohrenhöhe der Fahrer von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern (ABl. L 201 vom 1.8.2009, S. 18)
+Rates vom 13. Juli 2009 über den Geräuschpegel in Ohrenhöhe
+der Fahrer von land- oder forstwirtschaftlichen Zugmaschinen
+auf Rädern (ABl. L 201 vom 1.8.2009, S. 18)
 
 24.
 
-Richtlinie 2009/144/EG des Europäischen Parlaments und
-des Rates vom 30. November 2009 über bestimmte Bauteile
-und Merkmale von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern, zuletzt geändert mit Richtlinie
-2013/8/EU der Kommission vom 26. Februar 2013
-(ABl. L 56 vom 28.2.2013, S. 8)
+Richtlinie 2009/144/EG des Europäischen Parlaments und des
+Rates vom 30. November 2009 über bestimmte Bauteile und
+Merkmale von land- oder forstwirtschaftlichen Zugmaschinen
+auf Rädern, zuletzt geändert mit Richtlinie 2013/8/EU der
+Kommission vom 26. Februar 2013 (ABl. L 56 vom
+28.2.2013, S. 8)
 
 25.
 
-Verordnung (EU) Nr. 167/2013 des Europäischen Parlaments und des Rates vom 5. Februar 2013 über die Genehmigung und Marktüberwachung von land- und forstwirtschaftlichen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 1)
+Verordnung (EU) Nr. 167/2013 des Europäischen Parlaments
+und des Rates vom 5. Februar 2013 über die Genehmigung
+und Marktüberwachung von land- und forstwirtschaftlichen
+Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 1)
 
 100. Verordnung vom 19. Juni 1995 über technische Anforderungen an landwirtschaftliche Traktoren und deren Anhänger
-(TAFV 2) (AS 1995 4171), zuletzt geändert am 2. März
-2012 (AS 2012 1915)
+(TAFV 2) (AS 1995 4171), zuletzt geändert am 2. März 2012
+(AS 2012 1915)
 101. Verordnung vom 19. Juni 1995 über die Typengenehmigung
 von Strassenfahrzeugen (AS 1995 3997), zuletzt geändert am
 7. Dezember 2012 (AS 2012 7065)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
 wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
+
+69
+
+0.946.526.81
+
+Aussenhandel
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
 Konformitätsbewertungsstellen
 Für die Benennung der Konformitätsbewertungsstellen beziehen sich die benennenden Behörden auf ihre Rechts- und Verwaltungsvorschriften in Abschnitt I.
 
-53
-
-0.946.526.81
-
-Aussenhandel
-
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 Die Bestimmungen dieses Abschnitts gelten ausschliesslich für die Beziehungen
 zwischen der Schweiz und der Europäischen Gemeinschaft.
 
@@ -2717,6 +3537,12 @@ Die Europäische Gemeinschaft erkennt die von der Schweiz erteilte Typgenehmigun
 Die Anerkennung der von der Schweiz erteilten Typgenehmigung wird ausgesetzt,
 wenn die Schweiz es versäumen sollte, ihre Rechtsvorschriften an das jeweils geltende Gemeinschaftsrecht für die Typgenehmigung anzupassen.
 
+70
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 3. Schutzklauseln für die Fahrzeug-Typgenehmigung
 Zulassung und Inbetriebnahme
 1. Jeder Mitgliedstaat und die Schweiz ermöglichen die Zulassung bzw. gestatten
@@ -2724,13 +3550,6 @@ den Verkauf oder die Inbetriebnahme von neuen Zugmaschinen hinsichtlich ihrer
 Bau- und Wirkungsweise nur dann, wenn sie mit einer gültigen Konformitätsbescheinigung versehen sind.
 2. Jeder Mitgliedstaat und die Schweiz gestatten den Verkauf oder die Inbetriebnahme von selbständigen technischen Einheiten nur dann, wenn sie den Bestimmungen der jeweiligen Einzelrichtlinie bzw. den Anforderungen der schweizerischen
 Rechtsvorschriften, die der jeweiligen Einzelrichtlinie entsprechen, genügen.
-
-54
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 3. Stellt ein Mitgliedstaat oder die Schweiz fest, dass Zugmaschinen eines bestimmten Typs die Sicherheit des Strassenverkehrs oder die Sicherheit bei der Arbeit
 gefährden, obwohl sie mit einer gültigen Konformitätsbescheinigung versehen sind,
 so kann er/sie für eine Dauer von höchstens sechs Monaten die Zulassung neuer
@@ -2750,6 +3569,13 @@ Einstellung der Produktion und jeder Veränderung der in den Beschreibungsbogen
 aufgeführten Merkmale unterrichtet wird. Vertritt der betreffende Staat die Auffassung, dass eine im Beschreibungsbogen vorgenommene Änderung neue Prüfungen
 oder neue Tests rechtfertigt und es daher notwendig ist, den vorhandenen Typgenehmigungsbogen zu ändern oder einen neuen Typgenehmigungsbogen auszustellen, so unterrichten die zuständigen Behörden des betreffenden Staates den Hersteller hiervon und übermitteln den zuständigen Behörden der anderen Mitgliedstaaten
 bzw. der Schweiz die neuen Dokumente innerhalb eines Monats nach ihrer Ausstellung.
+
+71
+
+0.946.526.81
+
+Aussenhandel
+
 Nichtübereinstimmung mit dem genehmigten Typ
 1. Eine Nichtübereinstimmung mit dem genehmigten Typ liegt vor, wenn Abweichungen von den Merkmalen im EG-Typgenehmigungsbogen und/oder den Beschreibungsbogen festgestellt werden, die von dem Mitgliedstaat oder der Schweiz,
 der/die die Typgenehmigung erteilt hat, nicht gemäss Artikel 5 Absatz 3 der letzten
@@ -2760,12 +3586,6 @@ erteilt hat, fest, dass eine Anzahl Fahrzeuge, Systeme, Bauteile oder selbständ
 technische Einheiten, die mit einer Konformitätsbescheinigung oder einem EG-Typgenehmigungszeichen versehen sind, nicht mit dem Typ übereinstimmen, für den
 die Genehmigung erteilt wurde, so trifft er/sie die notwendigen Massnahmen,
 um sicherzustellen, dass die hergestellten Modelle wieder mit dem genehmigten
-55
-
-0.946.526.81
-
-Aussenhandel
-
 Typ übereinstimmen. Die Genehmigungsbehörden dieses Mitgliedstaates oder der
 Schweiz unterrichten die Genehmigungsbehörden der anderen Mitgliedstaaten
 und/oder der Schweiz von den getroffenen Massnahmen, die bis zum Entzug der
@@ -2780,7 +3600,7 @@ Staaten (Mitgliedstaaten bzw. die Schweiz) um die Beilegung des Streitfalls. Die
 Kommission und der Ausschuss werden laufend über den Sachstand unterrichtet und
 führen erforderlichenfalls Konsultationen, um eine Lösung herbeizuführen.
 
-Kapitel 14 Gute Laborpraxis (GLP)
+Kapitel 14 Gute Laborpraxis – GLP
 Anwendungs- und Geltungsbereich
 Die Bestimmungen dieses Kapitels gelten für die Prüfung der unter die Rechts- und
 Verwaltungsvorschriften nach Abschnitt I fallenden Chemikalien (chemische Substanzen oder Präparate) nach Massgabe der GLP. Für die Zwecke dieses Kapitels
@@ -2791,6 +3611,12 @@ Soweit keine anderen Begriffsbestimmungen angegeben sind, gelten die Begriffsbes
 sowie der Ratsbeschluss-Empfehlung vom 2. Oktober 1989 [C(89)87(Final)], geändert am 9. März 1995 [C(95)8(Final)], und der «GLP Consensus documents, OECD
 Series on Principles of Good Laboratory Practice and Compliance Monitoring»
 sowie deren Änderungen.
+72
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 Die Vertragsparteien anerkennen die Programme der jeweils anderen Vertragspartei
 zur Überwachung der guten Laborpraxis als gleichwertig, die mit den vorgenannten
 Beschlüssen und Empfehlungen der OECD und mit den Rechts- und Verwaltungsvorschriften und den Grundsätzen nach Abschnitt IV im Einklang stehen.
@@ -2802,27 +3628,20 @@ Die Vertragsparteien anerkennen gegenseitig die Ergebnisse der Überprüfungen d
 Untersuchungen (Prüfungsaudit) und Inspektionen der Prüfeinrichtungen, die von
 den GLP-Überwachungsbehörden durchgeführt werden.
 
-56
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Für die Prüfung der Chemikalien nach Massgabe der GLP gelten die entsprechenden
 Teile der folgenden Rechts- und Verwaltungsvorschriften.
 Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
-Lebens- und Futtermittel
+Lebens- und Futtermittel:
 1.
 
 Verordnung (EG) Nr. 429/2008 der Kommission vom
 25. April 2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments
 und des Rates hinsichtlich der Erstellung und Vorlage von
-Anträgen sowie der Bewertung und Zulassung von Futtermittelzusatzstoffen (ABl. L 133 vom 22.5.2008, S. 1)
+Anträgen sowie der Bewertung und Zulassung von Futtermittelzusatzstoffen (ABl. L 133 vom 22.5.2008, S. 1–65)
 
 2.
 
@@ -2830,196 +3649,176 @@ Verordnung (EU) Nr. 234/2011 der Kommission vom
 10. März 2011 zur Durchführung der Verordnung (EG)
 Nr. 1331/2008 des Europäischen Parlaments und des Rates
 über ein einheitliches Zulassungsverfahren für Lebensmittelzusatzstoffe, -enzyme und -aromen (ABl. L 64 vom
-11.3.2011, S. 15), zuletzt geändert mit der Durchführungsverordnung (EU) Nr. 562/2012 der Kommission (ABl. L 168
-vom 28.6.2012, S. 21)
+11.3.2011, S. 15–24)
 
 3.
 
 Durchführungsverordnung (EU) Nr. 503/2013 der Kommission vom 3. April 2013 über Anträge auf Zulassung genetisch veränderter Lebens- und Futtermittel gemäss der Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments
 und des Rates und zur Änderung der Verordnungen (EG)
 Nr. 641/2004 und (EG) Nr. 1981/2006 der Kommission
-(ABl. L 157 vom 8.6.2013, S. 1)
-Neue und bestehende Chemikalien
+(ABl. L 157 vom 8.6.2013, S. 1–48)
 
+Neue und bestehende Chemikalien:
 4.
 
-Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur
-Angleichung der Rechts- und Verwaltungsvorschriften für
-die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, zuletzt geändert mit der Richtlinie 92/32/EWG
-des Rates vom 30. April 1992 (ABl. L 154 vom 5.6.1992,
-S. 1)
-
-5.
-
-Verordnung (EG) Nr. 1907/2006 des Europäischen
-Parlaments und des Rates vom 18. Dezember 2006 zur
-Registrierung, Bewertung, Zulassung und Beschränkung
-chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der
-Richtlinie 1999/45/EG und zur Aufhebung der Verordnung
-(EWG) Nr. 793/93 des Rates, der Verordnung (EG)
-Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG
-des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG,
-57
+Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
+Stoffe (REACH), zur Schaffung einer Europäischen Agentur
+für chemische Stoffe, zur Änderung der Richtlinie
+73
 
 0.946.526.81
 
 Aussenhandel
 
-93/105/EG und 2000/21/EG der Kommission (ABl. L 396
-vom 30.12.2006, S. 1), zuletzt geändert mit der Verordnung
-(EU) Nr. 895/2014 der Kommission vom 14. August 2014
-(ABl. L 244 vom 19.8.2014, S. 6)
-6.
+1999/45/EG und zur Aufhebung der Verordnung (EWG)
+Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der
+Kommission, der Richtlinie 76/769/EWG des Rates sowie
+der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
+2000/21/EG der Kommission (ABl. L 396 vom 30.12.2006,
+S. 1-851), zuletzt geändert durch die Verordnung (EU)
+Nr. 348/2013 der Kommission vom 17. April 2013
+(ABl. L 108 vom 18.4.2013, S. 1–5)
+5.
 
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die
-Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der
+Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und
+Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der
 Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom
-31.12.2008, S. 1), zuletzt geändert mit der Verordnung (EU)
-Nr. 605/2014 der Kommission vom 5. Juni 2014 (ABl. L 167
-vom 6.6.2014, S. 36)
+31.12.2008, S. 1-1355), zuletzt geändert durch die Verordnung (EU) Nr. 944/2013 der Kommission vom 2. Oktober
+2013 (ABl. L 261 vom 3.10.2013, S. 5–22)
 
-7.
-
-Richtlinie 1999/45/EG des Europäischen Parlaments und des
-Rates vom 31. Mai 1999 zur Angleichung der Rechts- und
-Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (ABl. L 200 vom 30.7.1999, S. 1), zuletzt geändert
-mit der Richtlinie 2006/08/EG vom 23. Januar 2006 (ABl.
-L 19 vom 24.1.2006, S. 12)
-
-8.
-
-Richtlinie 2004/10/EG des Europäischen Parlaments und des
-Rates vom 11. Februar 2004 zur Angleichung der Rechtsund Verwaltungsvorschriften für die Anwendung der
-Grundsätze der Guten Laborpraxis und zur Kontrolle ihrer
-Anwendung bei Versuchen mit chemischen Stoffen (ABl.
-L 50 vom 20.2.2004, S. 44)
-Arzneimittel
-
-58
-
-9.
+Arzneimittel:
+6.
 
 Richtlinie 2001/83/EG des Europäischen Parlaments und des
 Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel (ABl. L 311 vom
-28.11.2001, S. 67), zuletzt geändert mit der Richtlinie
-2012/26/EU des Europäischen Parlaments und des Rates
-vom 25. Oktober 2012 (ABl. L 299 vom 27.10.2012, S. 1).
-Anmerkung: Die Richtlinie 2001/83/EG wurde geändert; die
-GLP-Anforderungen sind nun im Kapitel «Einführung und
-allgemeine Grundlagen» der Richtlinie 2003/63/EG der
-Kommission vom 25. Juni 2003 zur Änderung der Richtlinie
-2001/83/EG des Europäischen Parlaments und des Rates zur
-Schaffung eines Gemeinschaftskodexes für Humanarzneimittel» (ABl. L 159 vom 27.6.2003, S. 46) enthalten.
+28.11.2001, S. 67), zuletzt geändert durch die Richtlinie
+2012/26/EU des Europäischen Parlaments und des Rates vom
+25. Oktober 2012 (ABl. L 299 vom 27.10.2012, S. 1-4). Anmerkung: Die Richtlinie 2001/83/EG wurde geändert; die
+Anforderung der guten Laborpraxis ist nun im Kapitel «Einleitung und allgemeine Grundlagen» der Richtlinie
+2003/63/EG der Kommission vom 25. Juni 2003 zur Änderung der Richtlinie 2001/83/EG des Europäischen Parlaments
+und des Rates zur Schaffung eines Gemeinschaftskodexes für
+Humanarzneimittel (ABl. L 159 vom 27.6.2003, S. 46) enthalten
 
-10.
+7.
 
-Verordnung (EU) Nr. 536/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über klinische
-Prüfungen mit Humanarzneimitteln und zur Aufhebung der
-Richtlinie 2001/20/EG (ABl. L 158 vom 27.5.2014, S. 1)
+Verordnung (EU) Nr. 536/2014 des Europäischen Parlaments
+und des Rates vom 16. April 2014 über klinische Prüfungen
+mit Humanarzneimitteln und zur Aufhebung der Richtlinie
+2001/20/EG (ABl. L 158 vom 27.5.2014, S. 1–76)
+
+Tierarzneimittel:
+8.
+
+Richtlinie 2001/82/EG des Europäischen Parlaments und des
+Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. L 311 vom
+28.11.2001, S. 1), zuletzt geändert durch die Richtlinie
+2009/9/EG des Europäischen Parlaments und des Rates vom
+10. Februar 2009 (ABl. L 44 vom 14.2.2009, S. 10–61)
+
+Pflanzenschutzmittel:
+
+74
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Tierarzneimittel
-11.
-
-Richtlinie 2001/82/EG des Europäischen Parlaments und des
-Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. L 311 vom
-28.11.2001, S. 1), zuletzt geändert mit der Richtlinie
-2009/9/EG der Kommission vom 10. Februar 2009 (ABl.
-L 44 vom 14.2.2009, S. 10)
-Pflanzenschutzmittel
-
-12.
+9.
 
 Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung
 der Richtlinien 79/117/EWG und 91/414/EWG des Rates
-(ABl. L 309 vom 24.11.2009, S. 1)
+(ABl. L 309 vom 24.11.2009, S. 1–50)
 
-13.
+10.
 
 Verordnung (EU) Nr. 283/2013 der Kommission vom
 1. März 2013 zur Festlegung der Datenanforderungen für
 Wirkstoffe gemäss der Verordnung (EG) Nr. 1107/2009 des
-Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln (ABl. L 93 vom
-3.4.2013, S. 1)
+Europäischen Parlaments und des Rates über das Inverkehrbringen von Pflanzenschutzmitteln (ABl. L 93 vom 3.4.2013,
+S. 1–84)
 
-14.
+11.
 
 Verordnung (EU) Nr. 284/2013 der Kommission vom
 1. März 2013 zur Festlegung der Datenanforderungen für
-Pflanzenschutzmittel gemäss der Verordnung (EG)
-Nr. 1107/2009 des Europäischen Parlaments und des Rates
-über das Inverkehrbringen von Pflanzenschutzmitteln (ABl.
-L 93 vom 3.4.2013, S. 85)
+Pflanzenschutzmittel gemäss der Verordnung
+(EG) Nr. 1107/2009 des Europäischen Parlaments und des
+Rates über das Inverkehrbringen von Pflanzenschutzmitteln
+(ABl. L 93 vom 3.4.2013, S. 85–152)
 
+Biozidprodukte:
+12.
+
+Verordnung (EG) Nr. 528/2012 des Europäischen Parlaments
+und des Rates vom 22. Mai 2012 über die Bereitstellung auf
+dem Markt und die Verwendung von Biozidprodukten
+(ABl. L 167 vom 27.6.2012, S. 1–123)
+
+Kosmetische Mittel:
+13.
+
+Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel (ABl. L 342 vom 22.12.2009, S. 59–209)
+
+Detergenzien:
+14.
+
+Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments
+und des Rates vom 31. März 2004 über Detergenzien
+(ABl. L 104 vom 8.4.2004, S. 1–35)
+
+Medizinprodukte:
 15.
-
-Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1)
-
-16.
-
-Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel (ABl. L 342 vom 22.12.2009, S. 59)
-
-Biozidprodukte
-
-Kosmetische Mittel
-
-Detergenzien
-17.
 
 Schweiz
 
-Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 über Detergenzien
-(ABl. L 104 vom 8.4.2004, S. 1)
+Verordnung (EU) Nr. 2017/745 des Europäischen Parlaments
+und des Rates vom 5. April 2017 über Medizinprodukte, zur
+Änderung der Richtlinie 2001/83/EG, der Verordnung (EG)
+Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und
+zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG
+des Rates (ABl. L 117 vom 5.5.2017, S. 1–175)
 
 100. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
-(AS 1984 1122), zuletzt geändert am 22. März 2013
-(BBl 2012 8671)
-59
+(AS 1984 1122), zuletzt geändert am 20. Juni 2014
+(AS 2016 689)
+101. Bundesgesetz vom 15. Dezember 2000 über den Schutz vor
+gefährlichen Stoffen und Zubereitungen (AS 2004 4763), zu75
 
 0.946.526.81
 
 Aussenhandel
 
-101. Bundesgesetz vom 15. Dezember 2000 über den Schutz vor
-gefährlichen Stoffen und Zubereitungen (AS 2004 4763),
-zuletzt geändert am 17. Juni 2005 (AS 2006 2197)
-102. Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (AS 2005 2721), zuletzt
-geändert am 20. Juni 2014 (AS 2014 2073)
+letzt geändert am 20. Juni 2014 (AS 2016 689)
+102. Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (AS 2015 1903), zuletzt geändert am 22. März 2017 (AS 2017 2593)
 103. Verordnung vom 18. Mai 2005 über das Inverkehrbringen
 von und den Umgang mit Biozidprodukten (AS 2005 2821),
-zuletzt geändert am 15. Juli 2014 (AS 2014 2073)
-104. Verordnung vom 18. Mai 2005 über das Inverkehrbringen
-von Pflanzenschutzmitteln (AS 2005 3035), zuletzt geändert
-am 11. Dezember 2012 (AS 2013 249)
+zuletzt geändert am 28. März 2017 (AS 2017 2441)
+104. Verordnung vom 12. Mai 2010 über das Inverkehrbringen
+von Pflanzenschutzmitteln (AS 2010 2331), zuletzt geändert
+am 22. März 2017 (AS 2017 2593)
 105. Bundesgesetz vom 15. Dezember 2000 über Arzneimittel
 und Medizinprodukte (AS 2001 2790), zuletzt geändert am
 21. Juni 2013 (AS 2013 4137)
 106. Verordnung vom 17. Oktober 2001 über die Arzneimittel
-(AS 2001 3420), zuletzt geändert am 8. September 2010
-(AS 2010 4039)
+(AS 2001 3420), zuletzt geändert am 23. März 2016
+(AS 2016 1171)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Für die Zwecke dieses sektoralen Kapitels bedeutet der Begriff «Konformitätsbewertungsstellen» die im Rahmen der GLP-Überwachungsprogramme jeder Vertragspartei anerkannten Prüfeinrichtungen.
 Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Für die Zwecke dieses sektoralen Anhangs bedeutet der Begriff «Benennende Behörden» die GLP-Überwachungsbehörden der Vertragsparteien. Die Daten für die
 Kontaktaufnahme mit den GLP-Überwachungsbehörden der Mitgliedstaaten der
 Europäischen Union und der Schweiz finden sich auf den nachstehenden Websites:
-Europäische Gemeinschaft:
-http://ec.europa.eu/growth/sectors/chemicals/good-laboratory-practice/index_en.htm
+Für die Europäische Union:
+http://ec.europa.eu/growth/sectors/chemicals/good-laboratory-practice_en
 Schweiz:
 www.glp.admin.ch
 
-60
+76
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
@@ -3044,8 +3843,8 @@ Schweiz
 Richtlinie 2004/10/EG des Europäischen Parlaments und des
 Rates vom 11. Februar 2004 zur Angleichung der Rechtsund Verwaltungsvorschriften für die Anwendung der
 Grundsätze der Guten Laborpraxis und zur Kontrolle ihrer
-Anwendung bei Versuchen mit chemischen Stoffen (ABl.
-L 50 vom 20.2.2004, S. 44).
+Anwendung bei Versuchen mit chemischen Stoffen
+(ABl. L 50 vom 20.2.2004, S. 44).
 
 2.
 
@@ -3057,8 +3856,7 @@ Rates vom 11. Februar 2004 über die Inspektion und Überprüfung der Guten Labo
 (AS 1984 1122), zuletzt geändert am 22. März 2013
 (BBl 2012 8671).
 101. Bundesgesetz vom 15. Dezember 2000 über den Schutz vor
-gefährlichen Stoffen und Zubereitungen (AS 2004 4763),
-zuletzt geändert am 17. Juni 2005 (AS 2006 2197)
+gefährlichen Stoffen und Zubereitungen (AS 2004 4763), zuletzt geändert am 17. Juni 2005 (AS 2006 2197)
 102. Bundesgesetz vom 15. Dezember 2000 über Arzneimittel
 und Medizinprodukte (AS 2001 2790), zuletzt geändert am
 21. Juni 2013 (AS 2013 4137).
@@ -3066,14 +3864,14 @@ und Medizinprodukte (AS 2001 2790), zuletzt geändert am
 (AS 2005 2795), zuletzt geändert am 11. November 2012
 (AS 2012 6103).
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Informationsaustausch
 Die Vertragsparteien übermitteln einander gemäss Artikel 12 dieses Abkommens
 zumindest einmal jährlich insbesondere eine Liste der Prüfeinrichtungen, die nach
 den Ergebnissen der Inspektionen und Überprüfungen von Untersuchungen (Prüfungsaudits) die Anforderungen an die Gute Laborpraxis erfüllen, sowie Angaben
 zum Zeitpunkt der Inspektionen oder Überprüfungen und zur Konformität der Einrichtungen.
-61
+
+77
 
 0.946.526.81
 
@@ -3109,7 +3907,7 @@ auf Antrag und mit Zustimmung der betreffenden Prüfeinrichtung als Beobachter a
 einer von den Behörden der anderen Vertragspartei durchgeführten Inspektion einer
 Prüfeinrichtung teilnehmen.
 
-62
+78
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
@@ -3119,19 +3917,29 @@ Kapitel 15
 Inspektion der guten Herstellungspraxis (GMP) für Arzneimittel und
 Zertifizierung der Chargen
 Anwendungs- und Geltungsbereich
-Dieses sektorale Kapitel gilt für alle Arzneimittel, die in der Schweiz oder in der
-Europäischen Gemeinschaft industriell hergestellt werden und für die die Anforderungen an die gute Herstellungspraxis (GMP) gelten.
+Dieses sektorale Kapitel gilt für alle Arzneimittel, die industriell hergestellt werden
+und für die die Anforderungen an die gute Herstellungspraxis (GMP) gelten.
 Für die unter dieses Kapitel fallenden Arzneimittel erkennt jede Vertragspartei die
-Ergebnisse der von den zuständigen Inspektoraten der anderen Vertragspartei durchgeführten Inspektionen der Hersteller und die von den zuständigen Behörden der
-anderen Vertragspartei erteilten Herstellungsgenehmigungen an.
+Ergebnisse der von den zuständigen Inspektoraten der anderen Vertragspartei bei
+den Herstellern durchgeführten Inspektionen und die von den zuständigen Behörden
+der anderen Vertragspartei erteilten Herstellungsgenehmigungen an. Dazu gehört,
+dass jede Vertragspartei die Ergebnisse der von den zuständigen Inspektoraten der
+anderen Vertragspartei bei Herstellern in Drittländern durchgeführten Inspektionen
+(unter anderem im Rahmen der Europäischen Direktion für Arzneimittelqualität und
+Gesundheitsfürsorge – EDQM) anerkennt.
+Um die Inspektionsressourcen bestmöglich zu nutzen, arbeiten die Vertragsparteien
+durch angemessene Lastenverteilung zusammen.
 Die vom Hersteller vorgenommene Zertifizierung der Konformität jeder Charge mit
 ihren Spezifikationen wird von der anderen Vertragspartei ohne erneute Kontrolle
-bei der Einfuhr anerkannt.
+bei der Einfuhr anerkannt. Für Produkte, die aus einem Drittland eingeführt und
+weiter in das Gebiet der anderen Vertragspartei ausgeführt werden, gilt diese Vorschrift nur dann, wenn (1) jede der Arzneimittelchargen im Gebiet einer der Vertragsparteien einer erneuten Kontrolle unterzogen wurde, und (2) wenn der Hersteller in dem Drittland von der zuständigen Behörde der jeweiligen Vertragspartei einer
+Inspektion unterzogen wurde, die ergab, dass der Hersteller bei den Produkten bzw.
+in der Produktkategorie die Bedingungen der guten Herstellungspraxis erfüllt. Werden die vorstehenden Bedingungen nicht erfüllt, kann jede Vertragspartei eine
+erneute Kontrolle in ihrem Hoheitsgebiet verlangen.
 Ferner werden die amtlichen Freigaben der Chargen durch die Behörden der ausführenden Vertragspartei von der anderen Vertragspartei anerkannt.
-«Arzneimittel» sind alle Produkte, die unter die in Abschnitt I dieses Kapitels aufgeführten Arzneimittelvorschriften der Europäischen Gemeinschaft und der Schweiz
-fallen. Die Definition der Arzneimittel umfasst alle Human- und Tierarzneimittel
-wie z. B. chemische und biologische Arzneimittel, immunologische Arzneimittel,
-Radiopharmaka, stabile Arzneimittel aus menschlichem Blut oder aus menschlichem
+«Arzneimittel» sind alle Produkte, die unter die in Abschnitt I dieses Kapitels aufgeführten Arzneimittelvorschriften der Europäischen Union und der Schweiz fallen.
+Die Definition der Arzneimittel umfasst alle Human- und Tierarzneimittel wie z. B.
+chemische und biologische Arzneimittel, immunologische Arzneimittel, Radiopharmaka, stabile Arzneimittel aus menschlichem Blut oder aus menschlichem
 Plasma, Vormischungen für die Herstellung von Tierarzneifuttermitteln und gegebenenfalls Vitamine, Mineralien, pflanzliche und homöopathische Arzneimittel.
 «GMP» ist jener Teil der Qualitätssicherung, durch den sichergestellt wird, dass die
 Produkte durchweg nach den Qualitätsnormen für ihre beabsichtigte Verwendung
@@ -3140,19 +3948,18 @@ Kapitels umfasst sie auch das System, bei dem der Hersteller vom Inhaber oder
 Antragsteller der Genehmigung für das Inverkehrbringen die Spezifikation des
 Produkts und des Verfahrens erhält und sicherstellt, dass das Arzneimittel gemäss
 dieser Spezifikation hergestellt wird.
-Bei Arzneimitteln, die unter die Rechtsvorschriften einer Vertragspartei, aber nicht
-unter diejenigen der anderen Vertragspartei fallen, kann der Hersteller für die Zwecke dieses Abkommens eine Inspektion durch das örtlich zuständige Inspektorat
-beantragen. Diese Bestimmung gilt unter anderem für die Herstellung von pharmazeutischen Wirkstoffen, Zwischenprodukten und Arzneimitteln für klinische Versuche sowie für Inspektionen vor dem Inverkehrbringen. Die Durchführungsbestimmungen sind in Abschnitt III Nummer 3 enthalten.
-Zertifizierung der Hersteller
-Auf Antrag eines Ausführers, eines Einführers oder der zuständigen Behörde der
-anderen Vertragspartei bescheinigen die für die Erteilung der Herstellungsgenehmigungen und die Überwachung der Herstellung von Arzneimitteln zuständigen
-Behörden, dass der Hersteller:
-63
+79
 
 0.946.526.81
 
 Aussenhandel
 
+Bei Arzneimitteln, die unter die Rechtsvorschriften einer Vertragspartei, aber nicht
+unter diejenigen der anderen Vertragspartei fallen, kann der Hersteller für die Zwecke dieses Abkommens eine Inspektion durch das örtlich zuständige Inspektorat
+beantragen. Diese Bestimmung gilt unter anderem für die Herstellung von pharmazeutischen Wirkstoffen, Zwischenprodukten und Arzneimitteln für klinische Versuche sowie für Inspektionen vor dem Inverkehrbringen. Die Durchführungsbestimmungen sind in Abschnitt III Absatz 3 enthalten.
+Zertifizierung der Hersteller
+Auf Antrag eines Ausführers, eines Einführers oder der zuständigen Behörde der
+anderen Vertragspartei bescheinigen die für die Erteilung der Herstellungsgenehmigungen und die Überwachung der Herstellung von Arzneimitteln zuständigen Behörden, dass der Hersteller:
 –
 
 eine ordnungsgemässe Genehmigung zur Herstellung des betreffenden Arzneimittels oder zur Durchführung des betreffenden Herstellungsvorgangs besitzt;
@@ -3166,11 +3973,15 @@ regelmässig von den Behörden kontrolliert wird; und
 den nationalen GMP-Anforderungen nach Abschnitt I dieses Kapitels genügt, die von den beiden Vertragsparteien als gleichwertig anerkannt werden. Wird auf andere GMP-Anforderungen Bezug genommen, so wird dies
 auf dem Zertifikat vermerkt.
 
+Bei Inspektionen in Drittländern bescheinigen die für die Inspektion zuständigen
+Behörden auf Antrag eines Ausführers, eines Einführers oder der zuständigen Behörde der anderen Vertragspartei, dass der Hersteller die GMP-Anforderungen
+erfüllt, die von den beiden Vertragsparteien als gleichwertig anerkannt und in Abschnitt I dieses Kapitels aufgeführt werden, bzw. dass dies nicht der Fall ist.
 Die Zertifikate weisen ferner den (die) Herstellungsstandort(e) (und gegebenenfalls
-die vertraglich verpflichteten Laboratorien für die Qualitätskontrolle) aus.
+die vertraglich verpflichteten Laboratorien für die Qualitätskontrolle) sowie das
+Datum der Inspektion aus.
 Die Zertifikate werden rasch ausgestellt, spätestens jedoch innerhalb von dreissig
 Kalendertagen. In Ausnahmefällen, wenn z. B. eine neue Inspektion durchgeführt
-werden muss, darf diese Frist auf 60 Tage verlängert werden.
+werden muss, darf diese Frist auf neunzig Tage verlängert werden.
 Zertifizierung der Chargen
 Jede exportierte Charge wird von einem Zertifikat begleitet, das der Hersteller
 (Selbstzertifizierung) nach einer vollständigen qualitativen Analyse, einer quantitativen Analyse aller Wirkstoffe und nach Durchführung aller anderen Tests oder
@@ -3181,9 +3992,17 @@ der zuständigen Behörde vorgelegt.
 Der Hersteller stellt das Zertifikat nach den Bestimmungen des derzeit geltenden
 WHO-Zertifizierungssystems für die Qualität der Arzneimittel im internationalen
 Handelsverkehr aus. Auf dem Zertifikat werden die detaillierten Spezifikationen des
+80
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
 Produkts, die Referenz der Analysemethode und die Analyseergebnisse vermerkt.
-Ferner wird darin erklärt, dass die Aufzeichnungen über die Herstellung und Verpackung der Charge überprüft wurden und der GMP entsprechen. Die Bescheinigung wird von der für die Freigabe der Charge zum Verkauf oder zur Auslieferung
-verantwortlichen Person unterzeichnet, bei der es sich in der Europäischen Gemeinschaft um die in Artikel 48 der Richtlinie 2001/83/EG und in Artikel 52 der Richtlinie 2001/82/EG genannte «sachkundige Person» und in der Schweiz um die in den
+Ferner wird darin erklärt, dass die Aufzeichnungen über die Herstellung und Verpackung der Charge überprüft wurden und der GMP entsprechen. Die Bescheinigung
+wird von der für die Freigabe der Charge zum Verkauf oder zur Auslieferung verantwortlichen Person unterzeichnet, bei der es sich in der Europäischen Union um
+die in Artikel 48 der Richtlinie 2001/83/EG und in Artikel 52 der Richtlinie
+2001/82/EG genannte «sachkundige Person» und in der Schweiz um die in den
 Artikeln 5 und 10 der Verordnung über die Bewilligungen im Arzneimittelbereich
 genannte «fachtechnisch verantwortliche Person» handelt.
 Behördliche Freigabe der Chargen
@@ -3191,53 +4010,53 @@ Wird ein behördliches Verfahren zur Freigabe der Chargen angewandt, so wird die
 behördliche Freigabe der Charge durch eine (in Abschnitt II aufgeführte) Behörde
 der ausführenden Vertragspartei von der anderen Vertragspartei anerkannt. Der
 Hersteller legt das Zertifikat über die behördliche Freigabe der Charge vor.
-Für die Europäische Gemeinschaft ist das behördliche Verfahren zur Freigabe der
-Chargen in dem Dokument «Control Authority Batch Release of Vaccination and
-Blood Products, 2001» oder dessen nachfolgenden Fassungen und in verschiedenen
-spezifischen Chargenfreigaberegelungen festgelegt. Für die Schweiz ist das amtliche
-64
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
+Für die Europäische Union ist das behördliche Verfahren zur Freigabe der Chargen
+in dem Dokument «Control Authority Batch Release of Vaccination and Blood
+Products, 2001» oder dessen nachfolgenden Fassungen und in verschiedenen spezifischen Chargenfreigaberegelungen festgelegt. Für die Schweiz ist das amtliche
 Chargenfreigabeverfahren in Artikel 17 des Bundesgesetzes über Arzneimittel und
-Medizinprodukte und in den Artikeln 18–21 der Verordnung des Schweizerischen
+Medizinprodukte und in den Artikeln 18 bis 21 der Verordnung des Schweizerischen
 Heilmittelinstituts über die Anforderungen an die Zulassung von Arzneimitteln
 festgelegt.
 
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
 1.
 
-Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von
-Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136
-vom 30.4.2004, S. 1), zuletzt geändert mit der Verordnung
-(EU) Nr. 1027/2012 des Europäischen Parlaments und des
-Rates vom 25. Oktober 2012 zur Änderung der Verordnung
-(EG) Nr. 726/2004 hinsichtlich der Pharmakovigilanz (ABl.
-L 316 vom 14.11.2012, S. 38)
+Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments
+und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung
+einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom
+30.4.2004, S. 1), zuletzt geändert durch die Verordnung (EU)
+Nr. 1027/2012 des Europäischen Parlaments und des Rates
+vom 25. Oktober 2012 zur Änderung der Verordnung (EG)
+Nr. 726/2004 hinsichtlich der Pharmakovigilanz (ABl. L 316
+vom 14.11.2012, S. 38)
 
 2.
 
 Richtlinie 2001/83/EG des Europäischen Parlaments und des
 Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel (ABl. L 311 vom
 28.11.2001, S. 67), zuletzt geändert mit Richtlinie
-2012/26/EU des Europäischen Parlaments und des Rates
-vom 25. Oktober 2012 zur Änderung der Richtlinie
-2001/83/EG hinsichtlich der Pharmakovigilanz (ABl. L 299
-vom 27.10.2012, S. 1)
+2012/26/EU des Europäischen Parlaments und des Rates vom
+25. Oktober 2012 zur Änderung der Richtlinie 2001/83/EG
+hinsichtlich der Pharmakovigilanz (ABl. L 299 vom
+27.10.2012, S. 1)
+
+81
+
+0.946.526.81
+
+82
+
+Aussenhandel
 
 3.
 
 Richtlinie 2002/98/EG des Europäischen Parlaments und des
-Rates vom 27. Januar 2003 zur Festlegung von Qualitätsund Sicherheitsstandards für die Gewinnung, Testung,
-Verarbeitung, Lagerung und Verteilung von menschlichem
-Blut und Blutbestandteilen und zur Änderung der Richtlinie
+Rates vom 27. Januar 2003 zur Festlegung von Qualitätsund Sicherheitsstandards für die Gewinnung, Testung, Verarbeitung, Lagerung und Verteilung von menschlichem Blut
+und Blutbestandteilen und zur Änderung der Richtlinie
 2001/83/EG (ABl. L 33 vom 8.2.2003, S. 30)
 
 4.
@@ -3245,34 +4064,28 @@ Blut und Blutbestandteilen und zur Änderung der Richtlinie
 Richtlinie 2001/82/EG des Europäischen Parlaments und des
 Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. L 311 vom
 28.11.2001, S. 1), zuletzt geändert mit der Richtlinie
-2004/28/EG des Europäischen Parlaments und des Rates
-vom 31. März 2004 zur Änderung der Richtlinie
-2001/82/EG zur Schaffung eines Gemeinschaftskodexes für
-Tierarzneimittel (ABl. L 136 vom 30.4.2004, S. 58)
+2009/53/EG des Europäischen Parlaments und des Rates
+vom 18. Juni 2009 zur Änderung der Richtlinie 2001/82/EG
+und der Richtlinie 2001/83/EG in Bezug auf Änderungen
+der Bedingungen für Genehmigungen für das Inverkehrbringen von Arzneimitteln (ABl. L 168 vom 30.6.2009,
+S. 33–34)
 
 5.
 
 Richtlinie 2003/94/EG der Kommission vom 8. Oktober
-2003 zur Festlegung der Grundsätze und Leitlinien der
-Guten Herstellungspraxis für Humanarzneimittel und für zur
-
-65
-
-0.946.526.81
-
-Aussenhandel
-
-Anwendung beim Menschen bestimmte Prüfpräparate (ABl.
-L 262 vom 14.10.2003, S. 22)
-
-Schweiz
+2003 zur Festlegung der Grundsätze und Leitlinien der Guten
+Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate
+(ABl. L 262 vom 14.10.2003, S. 22)
 
 6.
 
 Richtlinie 91/412/EWG der Kommission vom 23. Juli 1991
-zur Festlegung der Grundsätze und Leitlinien der Guten
-Herstellungspraxis für Tierarzneimittel (ABl. L 228 vom
-17.8.1991, S. 70)
+zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Tierarzneimittel (ABl. L 228 vom
+17.8.1991, S. 70) sowie Richtlinie 90/167/EWG des Rates
+vom 26. März 1990 zur Festlegung der Bedingungen für die
+Herstellung, das Inverkehrbringen und die Verwendung von
+Fütterungsarzneimitteln in der Gemeinschaft (ABl. L 92 vom
+7.4.1990, S. 42–48)
 
 7.
 
@@ -3280,88 +4093,397 @@ Leitlinien für die gute Vertriebspraxis von Humanarzneimitteln (ABl. C 343 vom 
 
 8.
 
-EudraLex Band 4 – Humanarzneimittel und Tierarzneimittel: EU-Leitlinien für die Gute Herstellungspraxis (veröffentlicht auf der Website der Europäischen Kommission, in
-Englisch)
+Eudralex Band 4 — Humanarzneimittel und Tierarzneimittel:
+EU-Leitlinien für die Gute Herstellungspraxis (veröffentlicht
+auf der Website der Europäischen Kommission, in Englisch)
 
 9.
 
 Richtlinie 2001/20/EG des Europäischen Parlaments und des
 Rates vom 4. April 2001 zur Angleichung der Rechts- und
 Verwaltungsvorschriften der Mitgliedstaaten über die Anwendung der guten klinischen Praxis bei der Durchführung
-von klinischen Prüfungen mit Humanarzneimitteln (ABl.
-L 121 vom 1.5.2001, S. 34)
+von klinischen Prüfungen mit Humanarzneimitteln
+(ABl. L 121 vom 1.5.2001, S. 34) und Verordnung (EU)
+Nr. 536/2014 des Europäischen Parlaments und des Rates
+vom 16. April 2014 über klinische Prüfungen mit Humanarzneimitteln und zur Aufhebung der Richtlinie 2001/20/EG
+(ABl. L 158 vom 27.5.2014, S. 1–76)
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+Schweiz
+
+0.946.526.81
 
 10.
 
 Richtlinie 2005/28/EG der Kommission vom 8. April 2005
-zur Festlegung von Grundsätzen und ausführlichen Leitlinien der guten klinischen Praxis für zur Anwendung beim
-Menschen bestimmte Prüfpräparate sowie von Anforderungen für die Erteilung einer Genehmigung zur Herstellung
-oder Einfuhr solcher Produkte (ABl. L 91 vom 9.4.2005,
-S. 13)
+zur Festlegung von Grundsätzen und ausführlichen Leitlinien
+der guten klinischen Praxis für zur Anwendung beim Menschen bestimmte Prüfpräparate sowie von Anforderungen für
+die Erteilung einer Genehmigung zur Herstellung oder Einfuhr solcher Produkte (ABl. L 91 vom 9.4.2005, S. 13)
 
 11.
 
-Delegierte Verordnung (EU) Nr. 1252/2014 der Kommission vom 28. Mai 2014 zur Ergänzung der Richtlinie
-2001/83/EG des Europäischen Parlaments und des Rates
-hinsichtlich der Grundsätze und Leitlinien der guten Herstellungspraxis für Wirkstoffe für Humanarzneimittel (ABl.
-L 337 vom 25.11.2014, S. 1)
+Delegierte Verordnung (EU) Nr. 1252/2014 der Kommission
+vom 28. Mai 2014 zur Ergänzung der Richtlinie 2001/83/EG
+des Europäischen Parlaments und des Rates hinsichtlich der
+Grundsätze und Leitlinien der guten Herstellungspraxis für
+Wirkstoffe für Humanarzneimittel (ABl. L 337 vom
+25.11.2014, S. 1)
 
 100. Bundesgesetz vom 15. Dezember 2000 über Arzneimittel
-und Medizinprodukte (Heilmittelgesetz, HMG) (AS 2001
-2790), zuletzt geändert am 1. Juli 2013 (AS 2013 1493)
+und Medizinprodukte (AS 2001 2790), zuletzt geändert am
+1. Januar 2014 (AS 2013 4137)
 101. Verordnung vom 17. Oktober 2001 über die Bewilligungen
-im Arzneimittelbereich (ArzneimittelBewilligungsverordnung, AMBV) (AS 2001 3399), zuletzt
-geändert am 1. Januar 2013 (AS 2012 3631)30
+im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) (AS 2001 3399), zuletzt geändert am 1. Mai
+2016 (AS 2016 1171)
 102. Verordnung des Schweizerischen Heilmittelinstituts vom
 9. November 2001 über die Anforderungen an die Zulassung
+von Arzneimitteln (Arzneimittel-Zulassungsverordnung,
+AMZV) (AS 2001 3437), zuletzt geändert am 1. Mai 2016
+(AS 2016 1171)
+103. Verordnung vom 20. September 2013 über klinische Versuche in der Humanforschung (AS 2013 3407), zuletzt geändert
+am 1. Mai 2017 (AS 2017 2439)
 
-30
+Abschnitt II
 
-66
+Konformitätsbewertungsstellen
 
-Die Schweiz wird der Europäischen Union unverzüglich die Änderung notifizieren, die den EU-Leitlinien für
-die gute Vertriebspraxis von Humanarzneimitteln (ABl. C 343 vom 23.11.2013, S. 1) entspricht.
+Für die Zwecke dieses Kapitels bedeutet der Begriff «Konformitätsbewertungsstellen» die amtlichen GMP-Inspektorate der Vertragsparteien.
+Nachstehend sind die GMP-Inspektorate der Mitgliedstaaten der Europäischen
+Union und der Schweiz aufgelistet.
+Konformitätsbewertungsstellen der Europäischen Union:
+Die zuständigen Behörden der Europäischen Union sind die folgenden mitgliedstaatlichen Behörden der Europäischen Union bzw. ihre Rechtsnachfolger:
+Land
+
+Für Humanarzneimittel
+
+Für Tierarzneimittel
+
+Österreich
+
+Österreichische Agentur für
+Gesundheit und Ernährungssicherheit GmbH
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+83
+
+0.946.526.81
+
+Aussenhandel
+
+Land
+
+Für Humanarzneimittel
+
+Für Tierarzneimittel
+
+Belgien
+
+Föderalagentur für Arzneimittel Siehe zuständige Behörde für
+und Gesundheitsprodukte / Feder- Humanarzneimittel
+aal Agentschap voor Geneesmiddelen en Gezondheidsproducten /
+Agence Fédérale des Médicaments
+et des Produits de santé
+
+Bulgarien
+
+Bulgarische Arzneimittelagentur / Bulgarische Agentur für LebensИЗПЪЛНИТЕЛНА АГЕНЦИЯ mittelsicherheit / Българска
+ПО ЛЕКАРСТВАТА
+агенция по безопасност на
+храните
+
+Zypern
+
+Ministerium für Gesundheit –
+Pharmazeutischer Dienst /
+Φαρμακευτικές Υπηρεσίες,
+Υπουργείο Υγείας
+
+Ministerium für Landwirtschaft,
+ländliche Entwicklung und Umwelt – Veterinärdienst /
+Κτηνιατρικές ΥπηρεσίεςΥπουργείο Γεωργίας, Αγροτικής
+Ανάπτυξης και Περιβάλλοντος
+
+Institut für die staatliche ÜberTschechische Republik Staatliches Institut für Arzneimittelüberwachung / Státní ústav wachung von Tier-Biologika und
+pro kontrolu léčiv (SÚKL)
+-Arzneimittel
+Ústav pro státní kontrolu veterinárních biopreparátů a léčiv
+(ÚSKVBL)
+Kroatien
+
+Agentur für Arzneimittel und
+Medizinprodukte / Agencija za
+lijekove i medicinske proizvode
+(HALMED)
+
+Ministerium für Landwirtschaft,
+Direktion für Tiergesundheit und
+Lebensmittelsicherheit / Ministarstvo Poljoprivrede, Uprava za
+veterinarstvo i sigurnost hrane
+
+Dänemark
+
+Dänische Arzneimittelagentur /
+Lægemiddelstyrelsen
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+Deutschland
+
+Bundesinstitut für Arzneimittel
+Bundesamt für Verbraucherschutz
+und Medizinprodukte (BfArM), und Lebensmittelsicherheit
+Paul-Ehrlich-Institut (PEI), Bun- Bundesministerium für Ernährung
+desinstitut für Impfstoffe und
+und Landwirtschaft
+biomedizinische Arzneimittel
+Bundesministerium für Gesundheit
+(BMG) / Zentralstelle der Länder
+für Gesundheitsschutz bei Arzneimitteln und Medizinprodukten
+(ZLG)33
+
+Estland
+
+Staatliche Arzneimittelagentur /
+Ravimiamet
+
+33
+
+84
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+Unbeschadet der internen Verteilung der Zuständigkeiten in Deutschland für unter diesen
+Anhang fallende Fragen ist die ZLG für die Zwecke dieses Anhangs die Stelle, die alle
+zuständigen Länderbehörden umfasst, welche GMP-Dokumente ausstellen und pharmazeutische Inspektionen durchführen.
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-von Arzneimitteln (Arzneimittel-Zulassungsverordnung,
-AMZV) (AS 2001 3437), zuletzt geändert am 1. Januar 2013
-(AS 2012 5651)
-103. Verordnung vom 20. September 2013 über klinische Versuche in der Humanforschung (Verordnung über klinische
-Versuche, KlinV) (AS 2013 3407)
+Land
 
-Abschnitt II
-Konformitätsbewertungsstellen
-Für die Zwecke dieses Kapitels bedeutet der Begriff «Konformitätsbewertungsstellen» die amtlichen GMP-Inspektorate der Vertragsparteien.
-Die Daten für die Kontaktaufnahme mit den GMP-Inspektoraten der Mitgliedstaaten
-der Europäischen Union und der Schweiz finden sich auf den nachstehenden Websites:
-www.hma.eu/index.php?id=148
-Schweizerische Konformitätsbewertungsstellen:
-Für alle Human- und Tierarzneimittel (ausgenommen immunologische Tierarzneimittel) siehe:
-www.swissmedic.ch/?lang=1
-Immunologische Tierarzneimittel:
-www.bvet.admin.ch/ivi/index.html?lang=de
-Konformitätsbewertungsstellen der Europäischen Gemeinschaft:
-http://ec.europa.eu/enterprise/pharmaceuticals/mra/index_a.htm
+Für Humanarzneimittel
 
-Abschnitt III
-Zusätzliche Bestimmungen
-1. Übermittlung der Inspektionsberichte
-Die zuständigen Inspektorate übermitteln auf begründeten Antrag eine Kopie des
-letzten Inspektionsberichts über den Herstellungsbetrieb bzw. das Kontrolllabor im
-Falle der Vergabe der Analysearbeiten. Es kann ein «vollständiger Inspektionsbericht» oder ein «ausführlicher Bericht» angefordert werden (siehe Nummer 2).
-Jede Vertragspartei behandelt diese Inspektionsberichte mit der von der übermittelnden Vertragspartei geforderten Vertraulichkeit.
-Die Vertragsparteien stellen sicher, dass die Inspektionsberichte innerhalb von
-dreissig Kalendertagen übersandt werden, wobei diese Frist im Falle einer neuen
-Inspektion auf 60 Tage verlängert wird.
+Für Tierarzneimittel
 
-67
+Griechenland
+
+Nationale Arzneimittelorganisation / Ethnikos Organismos
+Farmakon (EOF) – (ΕΘΝIΚΟΣ
+ΟΡΓΑΝIΣΜΟΣ ΦΑΡΜΑΚΩΝ)
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+Spanien
+
+Siehe zuständige Behörde für
+Spanische Agentur für ArzneiHumanarzneimittel
+mittel und Medizinprodukte /
+Agencia Española de Medicamentos y Productos Sanitarios34
+
+Finnland
+
+Finnische Arzneimittelagentur /
+Lääkealan turvallisuus- ja kehittämiskeskus (FIMEA)
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+Frankreich
+
+Nationale Agentur für die Sicherheit von Arzneimitteln und Gesundheitsprodukten / Agence
+nationale de sécurité du médicament et des produits de santé
+(ANSM)
+
+Nationale Agentur für Lebensmittelsicherheit, Umwelt- und Arbeitsschutz – Nationale Agentur
+für Tierarzneimittel / Agence
+Nationale de Sécurité Sanitaire de
+l’alimentation, de l’environnement
+et du travail-Agence Nationale du
+Médicament Vétérinaire (AnsesANMV)
+
+Ungarn
+
+Országos Gyógyszerészeti és
+Élelmezés-egészségügyi Intézet /
+Nationales Institut für Pharmazie
+und Ernährung
+
+Nationales Amt für die Sicherheit
+der Lebensmittelkette, Direktion
+Tierarzneimittel / Nemzeti Élelmiszerlánc-biztonsági Hivatal,
+Állatgyógyászati Termékek
+Igazgatósága (ÁTI)
+
+Irland
+
+Regulierungsbehörde für Gesund- Siehe zuständige Behörde für
+heitsprodukte / Health Products
+Humanarzneimittel
+Regulatory Authority (HPRA)
+
+Italien
+
+Italienische Arzneimittelagentur / Ministerium für Gesundheit,
+Agenzia Italiana del Farmaco
+Generaldirektion für Tiergesundheit und Tierarzneimitteln / Ministero della Salute, Direzione
+Generale della Sanità Animale e
+dei Farmaci Veterinari
+
+Lettland
+
+Staatliche Arzneimittelagentur /
+Zāļu valsts aģentūra
+
+Litauen
+
+Staatliche Agentur für Arzneimit- Staatlicher Lebensmittel- und
+telüberwachung / Valstybinė vaistų Veterinärdienst / Valstybinės
+maisto ir veterinarijos tarnyba
+kontrolės tarnyba
+
+34
+
+Abteilung für Bewertung und
+Registrierung des Lebensmittelund Veterinärdienstes/Pārtikas un
+veterinārā dienesta Novērtēšanas
+un reģistrācijas departaments
+
+Unbeschadet der internen Verteilung der Zuständigkeiten in Spanien für unter diesen
+Anhang fallende Fragen ist die Agencia Española de Medicamentos y Productos Sanitarios für die Zwecke dieses Anhangs die Stelle, die alle zuständigen Regionalbehörden
+umfasst, welche GMP-Dokumente ausstellen und pharmazeutische Inspektionen durchführen.
+
+85
 
 0.946.526.81
 
 Aussenhandel
+
+Land
+
+Für Humanarzneimittel
+
+Für Tierarzneimittel
+
+Luxemburg
+
+Gesundheitsministerium / Ministère de la Santé, Abteilung
+Pharmazie und Arzneimittel /
+Division de la Pharmacie et des
+Médicaments
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+Malta
+
+Regulierungsbehörde für Arznei- Abteilung Tierarzneimittel und
+mittel / Medicines Regulatory
+Tierernährung (Direktion VeteriAuthority
+närrecht) / Veterinary Medicines
+and Animal Nutrition section –
+VMANS (Veterinary Regulation
+Directorate – VRD) innerhalb der
+Abteilung Regulierung von Tierund Pflanzengesundheit / Veterinary and Phytosanitary Regulation
+Department – VPRD
+
+Niederlande
+
+Inspektion GesundheitsversorDienststelle Tierarzneimittel,
+gung / Inspectie voor de Gezond- Gremium für die Bewertung von
+heidszorg (IGZ)
+Arzneimitteln / Bureau Diergeneesmiddelen, College ter
+Beoordeling van Geneesmiddelen
+(CBG)
+
+Polen
+
+Hauptinspektion Pharmazeutika / Siehe zuständige Behörde für
+Główny Inspektorat Farmaceuty- Humanarzneimittel
+czny (GIF)
+
+Portugal
+
+Nationale Behörde für Arzneimit- Generaldirektion für Lebensmittel
+und Veterinärangelegenheiten /
+tel und Gesundheitsprodukte /
+DGAV – Direção Geral de AliINFARMED, I.P Autoridade
+Nacional do Medicamento e
+mentação e Veterinária (PT)
+Produtos de Saúde, I.P
+
+Rumänien
+
+Nationale Agentur für Arzneimittel und Medizinprodukte /
+Agenţia Naţională a Medicamentului şi a Dispozitivelor
+Medicale
+
+Nationale Behörde für Tiergesundheit und Lebensmittelsicherheit / Autoritatea Națională
+Sanitară Veterinară și pentru
+Siguranța Alimentelor
+
+Schweden
+
+Arzneimittelagentur / Läkemedelsverket
+
+Siehe zuständige Behörde für
+Humanarzneimittel
+
+Slowenien
+
+Agentur für Arzneimittel und
+Siehe zuständige Behörde für
+Medizinprodukte der Republik
+Humanarzneimittel
+Slowenien / Javna agencija Republike Slovenije za zdravila in
+medicinske pripomočke (JAZMP)
+
+Slowakische Republik Staatliches Institut für Arzneimit- Institut für die staatliche Überwa(Slowakei)
+telüberwachung / Štátny ústav pre chung von Tier-Biologika und
+kontrolu liečiv (ŠÚKL)
+Arzneimitteln / Ústav štátnej
+kontroly veterinárnych biopreparátov a liečiv (USKVBL)
+
+86
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+Land
+
+Für Humanarzneimittel
+
+0.946.526.81
+
+Für Tierarzneimittel
+
+Vereinigtes Königreich Regulierungsbehörde für Arznei- Direktion für Tierarzneimittel /
+Veterinary Medicines Directorate
+mittel und Gesundheitsprodukte/Medicines and Healthcare
+products Regulatory Agency
+
+Schweizerische Konformitätsbewertungsstellen:
+Für Produkte zur Anwendung bei Menschen:
+www.swissmedic.ch/?lang=2
+Für die behördliche Freigabe der Chargen immunbiologischer Erzeugnisse für den
+veterinärmedizinischen Gebrauch:
+www.blv.admin.ch/blv/de/home.html
+
+Abschnitt III Zusätzliche Bestimmungen
+1. Übermittlung der Inspektionsberichte
+Die zuständigen Inspektorate übermitteln auf begründeten Antrag eine Kopie des
+letzten Inspektionsberichts über den Herstellungsbetrieb bzw. das Kontrolllabor im
+Falle der Vergabe der Analysearbeiten. Es kann ein «vollständiger Kontrollbericht»
+oder ein «ausführlicher Bericht» angefordert werden (siehe Nummer 2). Jede Vertragspartei behandelt diese Inspektionsberichte mit der von der übermittelnden
+Vertragspartei geforderten Vertraulichkeit.
+Die Vertragsparteien stellen sicher, dass die Inspektionsberichte innerhalb von
+dreissig Kalendertagen übersandt werden, wobei diese Frist im Falle einer neuen
+Inspektion auf sechzig Tage verlängert wird.
 
 2. Inspektionsberichte
 Ein «vollständiger Inspektionsbericht» umfasst die (vom Hersteller oder Inspektorat
@@ -3369,16 +4491,24 @@ zusammengestellten) Stammdaten der Anlage («Site Master File») und einen Beric
 des Inspektorats. Ein «ausführlicher Bericht» dient zur Beantwortung der von der
 anderen Vertragspartei zu einem Unternehmen gestellten spezifischen Fragen.
 
-3. Bezugs-GMP
+3. GMP-Anforderungen
 a)
 
-Die Hersteller werden anhand der geltenden GMP der ausführenden Vertragspartei kontrolliert (siehe Abschnitt I).
+Die Hersteller werden nach den geltenden, in Abschnitt 1 aufgeführten
+GMP-Vorschriften kontrolliert.
 
 b)
 
-Bei Arzneimitteln, die nur unter die Arzneimittelvorschriften der einführenden Vertragspartei, nicht jedoch der ausführenden Vertragspartei fallen, kontrolliert das örtlich zuständige Inspektorat, das sich zur Inspektion der betreffenden Herstellungsvorgänge bereit erklärt, anhand der eigenen GMP oder
+Bei Arzneimitteln, die nur unter die Arzneimittelvorschriften der einführenden Vertragspartei, nicht jedoch des Ausfuhrlandes fallen, kontrolliert das
+zuständige Inspektorat der Vertragspartei, das sich zur Inspektion der betreffenden Herstellungsvorgänge bereit erklärt, anhand der eigenen GMP oder
 in Ermangelung spezifischer GMP-Anforderungen anhand der geltenden
 GMP der einführenden Vertragspartei.
+87
+
+0.946.526.81
+
+Aussenhandel
+
 Für bestimmte Produkte oder Produktklassen (z. B. Arzneimittel für klinische Versuche, Ausgangsstoffe, und zwar nicht nur pharmazeutische Wirkstoffe) wird die Gleichwertigkeit der GMP-Anforderungen nach einem vom
 Ausschuss festgelegten Verfahren bestimmt.
 
@@ -3402,22 +4532,27 @@ Herstellers abhängig. Von den im Gebiet der anderen Vertragspartei niedergelass
 
 6. Schutzklausel für Inspektionen
 Jede Vertragspartei behält sich das Recht vor, aus Gründen, die der anderen Vertragspartei darzulegen sind, eigene Inspektionen durchführen zu lassen. Diese Inspektionen sind der anderen Vertragspartei im Voraus zu notifizieren und werden
-68
+gemäss Artikel 8 dieses Abkommens gemeinsam von den zuständigen Behörden der
+beiden Vertragsparteien durchgeführt. Diese Schutzklausel sollte nur in Ausnahmefällen in Anspruch genommen werden.
+
+7. Informationsaustausch über Herstellungs- und
+Einfuhrgenehmigungen und die Einhaltung der GMP
+Die Vertragsparteien tauschen Informationen über den Zulassungsstatus von Herstellern und Einführern und die Ergebnisse von Inspektionen vor allem dadurch aus,
+dass sie Genehmigungen, GMP-Bescheinigungen, und Informationen über die
+Nichteinhaltung der GMP-Grundsätze in eine GMP-Datenbank eingeben, die von
+der europäischen Arzneimittel-Agentur (EMA) verwaltet wird. Die GMP-Bescheinigungen und die Informationen über die Einhaltung der GMP-Grundsätze haben ein
+Format, das den von der EU veröffentlichten Verfahren entspricht.
+88
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-gemäss Artikel 8 dieses Abkommens gemeinsam von den zuständigen Behörden der
-beiden Vertragsparteien durchgeführt. Diese Schutzklausel sollte nur in Ausnahmefällen in Anspruch genommen werden.
-
-7. Informationsaustausch zwischen den Behörden und Angleichung
-der Qualitätsanforderungen
 Im Einklang mit den allgemeinen Bestimmungen dieses Abkommens tauschen die
-Vertragsparteien alle für die gegenseitige Anerkennung der Inspektionen erforderlichen Informationen aus.
-Ferner unterrichten die betreffenden Behörden in der Schweiz und in der Europäischen Gemeinschaft einander über alle neuen technischen Anweisungen oder neue
-Inspektionsverfahren. Die Vertragsparteien konsultieren einander vor der Annahme
-solcher Anweisungen oder Verfahren und bemühen sich um deren Angleichung.
+Vertragsparteien alle für die gegenseitige Anerkennung der Inspektionen und die
+Umsetzung dieses Kapitels erforderlichen Informationen aus.
+Ferner unterrichten die betreffenden Behörden in der Schweiz und in der Europäischen Union einander über alle neuen technischen Anweisungen oder neue Inspektionsverfahren. Die Vertragsparteien konsultieren einander vor der Annahme solcher
+Anweisungen oder Verfahren und bemühen sich um deren Angleichung.
 
 8. Ausbildung der Inspektoren
 Gemäss Artikel 9 des Abkommens sind die von den Behörden veranstalteten Ausbildungslehrgänge für Inspektoren auch für die Inspektoren der anderen Vertragspartei zugänglich. Vertragsparteien des Abkommens unterrichten einander über die
@@ -3443,46 +4578,46 @@ jeweils anderen Vertragspartei unverzüglich mitgeteilt wird.
 Für die Zwecke dieses Abkommens sind folgende Kontaktstellen für technische
 Fragen wie den Austausch von Inspektionsberichten, die Ausbildungslehrgänge für
 Inspektoren, technische Anforderungen usw. vorgesehen:
-69
+
+89
 
 0.946.526.81
 
 Aussenhandel
 
-Europäische Gemeinschaft:
-Der Direktor der Europäischen Arzneimittel-Agentur
+Europäische Union:
+Der Direktor der Europäischen Arzneimittel-Agentur;
 Schweiz:
-Amtliche GMP-Inspektorate nach Abschnitt II
+Amtliche GMP-Inspektorate nach Abschnitt II.
 
 12. Meinungsverschiedenheiten
 Die Vertragsparteien bemühen sich nach besten Kräften, Meinungsverschiedenheiten, unter anderem hinsichtlich der Erfüllung der Anforderungen durch die Hersteller und der Schlussfolgerungen der Inspektionsberichte, auszuräumen. Ungelöste
 Meinungsverschiedenheiten werden dem mit Artikel 10 dieses Abkommens eingesetzten Ausschuss unterbreitet.
 
 Kapitel 16 Bauprodukte
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
-70
+90
 
 1.
 
-Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments und des Rates vom 9. März 2011 zur Festlegung
-harmonisierter Bedingungen für die Vermarktung von Bauprodukten und zur Aufhebung der Richtlinie 89/106/EWG
-des Rates (ABl. L 88 vom 4.4.2011, S. 5), zuletzt geändert
-durch die delegierte Verordnung (EU) Nr. 574/2014 der
-Kommission vom 21. Februar 2014 (ABl. L 159 vom
-28.5.2014, S. 41), sowie die von der Kommission bis zum
-15.12.2014 nach dieser Verordnung erlassenen Durchführungsrechtsakte und delegierten Rechtsakte (im Folgenden
-zusammen «Verordnung (EU) Nr. 305/2011»)
+Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments
+und des Rates vom 9. März 2011 zur Festlegung harmonisierter Bedingungen für die Vermarktung von Bauprodukten und
+zur Aufhebung der Richtlinie 89/106/EWG des Rates
+(ABl. L 88 vom 4.4.2011, S. 5), zuletzt geändert durch die Delegierte Verordnung (EU) Nr. 574/2014 der Kommission vom
+21. Februar 2014 (ABl. L 159 vom 28.5.2014, S. 41), sowie
+die von der Kommission bis zum 1.12.2016 nach dieser Verordnung erlassenen Durchführungsrechtsakte und delegierten
+Rechtsakte (im Folgenden zusammen «Verordnung (EU)
+Nr. 305/2011»)
 
 2.
 
 Beschluss 94/23/EG der Kommission vom 17. Januar 1994
-über die gemeinsamen Verfahrensregeln für die europäischen technischen Zulassungen (ABl. L 17 vom 20.1.1994,
-S. 34)
+über die gemeinsamen Verfahrensregeln für die europäschen
+technischen Zulassungen (ABl. L 17 vom 20.1.1994, S. 34)
 
 2a.
 
@@ -3493,80 +4628,70 @@ S. 25)
 
 2b.
 
-Entscheidung 95/204/EG der Kommission vom 31. Mai
-1995 zur Durchführung von Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates über Bauprodukte (ABl. L 129
-vom 14.6.1995, S. 23)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
+Entscheidung 95/204/EG der Kommission vom 31. Mai 1995
+zur Durchführung von Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates über Bauprodukte (ABl. L 129 vom
+14.6.1995, S. 23)
 
 3.
 
 Entscheidung 95/467/EG der Kommission vom 24. Oktober
 1995 über die Durchführung von Artikel 20 Absatz 2 der
-Richtlinie 89/106/EWG des Rates über Bauprodukte (ABl.
-L 268 vom 10.11.1995, S. 29)
+Richtlinie 89/106/EWG des Rates über Bauprodukte
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+(ABl. L 268 vom 10.11.1995, S. 29)
 4.
 
-Entscheidung 96/577/EG der Kommission vom 24. Juni
-1996 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend ortsfeste Brandbekämpfungssysteme (ABl. L 254 vom 8.10.1996, S. 44)
+Entscheidung 96/577/EG der Kommission vom 24. Juni 1996
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend ortsfeste Brandbekämpfungssysteme (ABl. L 254 vom 8.10.1996, S. 44)
 
 5.
 
-Entscheidung 96/578/EG der Kommission vom 24. Juni
-1996 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Sanitäreinrichtungen (ABl. L 254 vom 8.10.1996, S. 49)
+Entscheidung 96/578/EG der Kommission vom 24. Juni 1996
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Sanitäreinrichtungen (ABl.
+L 254 vom 8.10.1996, S. 49)
 
 6.
 
-Entscheidung 96/579/EG der Kommission vom 24. Juni
-1996 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Strassenausstattungen
-(ABl. L 254 vom 8.10.1996, S. 52)
+Entscheidung 96/579/EG der Kommission vom 24. Juni 1996
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Strassenausstattungen (ABl.
+L 254 vom 8.10.1996, S. 52)
 
 7.
 
-Entscheidung 96/580/EG der Kommission vom 24. Juni
-1996 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+Entscheidung 96/580/EG der Kommission vom 24. Juni 1996
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend Vorhangfassaden (ABl.
 L 254 vom 8.10.1996, S. 56)
 
 8.
 
-Entscheidung 96/581/EG der Kommission vom 24. Juni
-1996 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Geotextilien (ABl. L 254
-vom 8.10.1996, S. 59)
+…
 
 9.
 
-Entscheidung 96/582/EG der Kommission vom 24. Juni
-1996 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend geklebte Glaskonstruktionen und Metallanker für Beton (ABl. L 254 vom
-8.10.1996, S. 62)
+Entscheidung 96/582/EG der Kommission vom 24. Juni 1996
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend geklebte Glaskonstruktionen und Metallanker für Beton (ABl. L 254 vom 8.10.1996,
+S. 62)
 
 10.
 
 Entscheidung 96/603/EG der Kommission vom 4. Oktober
 1996 zur Festlegung eines Verzeichnisses von Produkten, die
 in die Kategorien A «Kein Beitrag zum Brand» gemäss der
-Entscheidung 94/611/EG zur Durchführung von Artikel 20
-der Richtlinie 89/106/EWG des Rates über Bauprodukte
-einzustufen sind (ABl. L 267 vom 19.10.1996, S. 23)
-
-71
-
-0.946.526.81
-
-72
-
-Aussenhandel
+Entscheidung 94/611/EG zur Durchführung von Artikel 20 der
+Richtlinie 89/106/EWG des Rates über Bauprodukte einzustufen sind (ABl. L 267 vom 19.10.1996, S. 23)
 
 11.
 
@@ -3582,69 +4707,66 @@ Entscheidung 97/176/EG der Kommission vom 17. Februar
 1997 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend Produkte aus Bauholz für
-tragende Zwecke und Holzverbindungsmittel (ABl. L 73
-vom 14.3.1997, S. 19)
+91
+
+0.946.526.81
+
+Aussenhandel
+
+tragende Zwecke und Holzverbindungsmittel (ABl. L 73 vom
+14.3.1997, S. 19)
+
+92
 
 13.
 
 Entscheidung 97/177/EG der Kommission vom 17. Februar
 1997 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Injektionsdübel aus
-Metall zur Verwendung in Mauerwerk (ABl. L 73 vom
-14.3.1997, S. 24)
+89/106/EWG des Rates betreffend Injektionsdübel aus Metall
+zur Verwendung in Mauerwerk (ABl. L 73 vom 14.3.1997,
+S. 24)
 
 14.
 
-Entscheidung 97/462/EG der Kommission vom 27. Juni
-1997 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Holzwerkstoffe (ABl.
-L 198 vom 25.7.1997, S. 27)
+Entscheidung 97/462/EG der Kommission vom 27. Juni 1997
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Holzwerkstoffe (ABl. L 198
+vom 25.7.1997, S. 27)
 
 15.
 
-Entscheidung 97/463/EG der Kommission vom 27. Juni
-1997 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Kunststoffdübel zur
-Verwendung in Beton und Mauerwerk (ABl. L 198 vom
+Entscheidung 97/463/EG der Kommission vom 27. Juni 1997
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Kunststoffdübel zur Verwendung in Beton und Mauerwerk (ABl. L 198 vom
 25.7.1997, S. 31)
 
 16.
 
-Entscheidung 97/464/EG der Kommission vom 27. Juni
-1997 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Produkte für die Abwasserentsorgung und -behandlung (ABl. L 198 vom 25.7.1997,
-S. 33)
+…
 
 17.
 
 Entscheidung 97/555/EG der Kommission vom 14. Juli 1997
 über das Verfahren zur Bescheinigung der Konformität von
 Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Zement, Baukalk und
-andere hydraulische Binder/Bindemittel (ABl. L 229 vom
+89/106/EWG des Rates betreffend Zement, Baukalk und andere hydraulische Binder/Bindemittel (ABl. L 229 vom
 20.8.1997, S. 9)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
 
 18.
 
 Entscheidung 97/556/EG der Kommission vom 14. Juli 1997
 über das Verfahren zur Bescheinigung der Konformität von
 Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend aussenliegende Wärmedämmverbundsysteme oder -bausätze mit Putz (WDVS)
-(ABl. L 229 vom 20.8.1997, S. 14)
+89/106/EWG des Rates betreffend aussenliegende Wärmedämmverbundsysteme oder -bausätze mit Putz (WDVS) (ABl.
+L 229 vom 20.8.1997, S. 14)
 
 19.
 
-Beschluss 97/571/EG der Kommission vom 22. Juli 1997
-über das Muster einer europäischen technischen Zulassung
-für Bauelemente (ABl. L 236 vom 27.8.1997, S. 7)
+Beschluss 97/571/EG der Kommission vom 22. Juli 1997 über
+das Muster einer europäischen technischen Zulassung für Bauelemente (ABl. L 236 vom 27.8.1997, S. 7)
 
 20.
 
@@ -3656,16 +4778,23 @@ S. 4)
 
 21.
 
-Entscheidung 97/638/EG der Kommission vom 19. September 1997 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
-Richtlinie 89/106/EWG des Rates betreffend Verbindungsmittel für Bauholz für tragende Holzbauteile (ABl. L 268
-vom 1.10.1997, S. 36)
+Entscheidung 97/638/EG der Kommission vom 19. September
+1997 über das Verfahren zur Bescheinigung der Konformität
+von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+89/106/EWG des Rates betreffend Verbindungsmittel für Bauholz für tragende Holzbauteile (ABl. L 268 vom 1.10.1997,
+S. 36)
 22.
 
 Entscheidung 97/740/EG der Kommission vom 14. Oktober
 1997 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Mauerwerk und verwandte Erzeugnisse (ABl. L 299 vom 4.11.1997, S. 42)
+89/106/EWG des Rates betreffend Mauerwerk und verwandte
+Erzeugnisse (ABl. L 299 vom 4.11.1997, S. 42)
 
 23.
 
@@ -3678,34 +4807,26 @@ S. 58)
 
 24.
 
-Entscheidung 97/808/EG der Kommission vom
-20. November 1997 über das Verfahren zur Bescheinigung
-der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend
-Bodenbeläge (ABl. L 331 vom 3.12.1997, S. 18)
+Entscheidung 97/808/EG der Kommission vom 20. November
+1997 über das Verfahren zur Bescheinigung der Konformität
+von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Bodenbeläge (ABl. L 331
+vom 3.12.1997, S. 18)
 
 25.
 
-Entscheidung 98/213/EG der Kommission vom 9. März
-1998 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+Entscheidung 98/213/EG der Kommission vom 9. März 1998
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend Bausätze für Trennwände
 (ABl. L 80 vom 18.3.1998, S. 41)
 
-73
-
-0.946.526.81
-
-74
-
-Aussenhandel
-
 26.
 
-Entscheidung 98/214/EG der Kommission vom 9. März
-1998 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Metallbauprodukte und
-Zubehörteile (ABl. L 80 vom 18.3.1998, S. 46)
+Entscheidung 98/214/EG der Kommission vom 9. März 1998
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Metallbauprodukte und Zubehörteile (ABl. L 80 vom 18.3.1998, S. 46)
 
 27.
 
@@ -3718,45 +4839,51 @@ L 127 vom 29.4.1998, S. 26)
 
 28.
 
-Entscheidung 98/436/EG der Kommission vom 22. Juni
-1998 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Bedachungen, Oberlichter, Dachfenster und Zubehörteile (Bekanntgegeben unter
-Aktenzeichen K(1998) 1598) (ABl. L 194 vom 10.7.1998,
-S. 30)
+Entscheidung 98/436/EG der Kommission vom 22. Juni 1998
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Bedachungen, Oberlichter,
+Dachfenster und Zubehörteile (Bekanntgegeben unter Aktenzeichen K(1998) 1598) (ABl. L 194 vom 10.7.1998, S. 30)
 
 29.
 
-Entscheidung 98/437/EG der Kommission vom 30. Juni
-1998 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+Entscheidung 98/437/EG der Kommission vom 30. Juni 1998
+über das Verfahren zur Bescheinigung der Konformität von
+93
+
+0.946.526.81
+
+Aussenhandel
+
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend Innen- und Aussenwandund Deckenbekleidungen (ABl. L 194 vom 10.7.1998, S. 39)
+
+94
 
 30.
 
 Entscheidung 98/456/EG der Kommission vom 3. Juli 1998
 über das Verfahren zur Bescheinigung der Konformität von
 Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Bausätze zum Nachspannen von vorgespannten Bauteilen (ABl. L 201 vom
-17.7.1998, S. 112)
+89/106/EWG des Rates betreffend Bausätze zum Nachspannen
+von vorgespannten Bauteilen (ABl. L 201 vom 17.7.1998,
+S. 112)
 
 31.
 
 Entscheidung 98/457/EG der Kommission vom 3. Juli 1998
-betreffend den in Entscheidung 94/611/EG zur Durchführung von Artikel 20 der Richtlinie 89/106/EWG über Bauprodukte genannten Single-Burning-Item-(SBI)Test (ABl.
-L 201 vom 17.7.1998, S. 114)
+betreffend den in Entscheidung 94/611/EG zur Durchführung
+von Artikel 20 der Richtlinie 89/106/EWG über Bauprodukte
+genannten Single-Burning-Item-(SBI)Test (ABl. L 201 vom
+17.7.1998, S. 114)
 
 32.
 
 Entscheidung 98/598/EG der Kommission vom 9. Oktober
 1998 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Zuschläge (ABl. L 287
-vom 24.10.1998, S. 25)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
+89/106/EWG des Rates betreffend Zuschläge (ABl. L 287 vom
+24.10.1998, S. 25)
 
 33.
 
@@ -3771,7 +4898,9 @@ aufzubringende Dachabdichtungen (ABl. L 287 vom
 Entscheidung 98/600/EG der Kommission vom 12. Oktober
 1998 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Bausätze für selbsttragende lichtdurchlässige Bedachungen (Bausätze mit Glaselementen ausgenommen) (ABl. L 287 vom 24.10.1998, S. 35)
+89/106/EWG des Rates betreffend Bausätze für selbsttragende
+lichtdurchlässige Bedachungen (Bausätze mit Glaselementen
+ausgenommen) (ABl. L 287 vom 24.10.1998, S. 35)
 
 35.
 
@@ -3782,19 +4911,24 @@ von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 
 36.
 
-Entscheidung 99/89/EG der Kommission vom 25. Januar
-1999 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Bausätze für Fertigtreppen (ABl. L 29 vom 3.2.1999, S. 34)
+Entscheidung 99/89/EG der Kommission vom 25. Januar 1999
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Bausätze für Fertigtreppen
+(ABl. L 29 vom 3.2.1999, S. 34)
 
 37.
 
 Entscheidung 1999/90/EG der Kommission vom 25. Januar
 1999 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Dichtungsbahnen
-(Bekanntgegeben unter Aktenzeichen K(1999) 114) (ABl.
-L 29 vom 3.2.1999, S. 38)
+von Bauprodukten gemäss Artikel 20 Absatz 2 der Richt-
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+linie 89/106/EWG des Rates betreffend Dichtungsbahnen (Bekanntgegeben unter Aktenzeichen K(1999) 114) (ABl. L 29
+vom 3.2.1999, S. 38)
 38.
 
 Entscheidung 1999/91/EG der Kommission vom 25. Januar
@@ -3808,22 +4942,16 @@ von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 Entscheidung 1999/92/EG der Kommission vom 25. Januar
 1999 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend leichte Verbundbalken
-und -stützen auf Holzbasis (Bekanntgegeben unter Aktenzeichen K(1999) 116) (ABl. L 29 vom 3.2.1999, S. 49)
-
-75
-
-0.946.526.81
-
-Aussenhandel
+89/106/EWG des Rates betreffend leichte Verbundbalken und
+-stützen auf Holzbasis (Bekanntgegeben unter Aktenzeichen
+K(1999) 116) (ABl. L 29 vom 3.2.1999, S. 49)
 
 40.
 
 Entscheidung 1999/93/EG der Kommission vom 25. Januar
 1999 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Türen, Fenster,
-Fensterläden, Rollläden, Tore und Beschläge (ABl. L 29
-vom 3.2.1999, S. 51)
+von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Türen, Fenster, Fensterläden, Rollläden, Tore und Beschläge (ABl. L 29 vom
+3.2.1999, S. 51)
 
 41.
 
@@ -3838,9 +4966,6 @@ Leicht- oder Porenbeton (ABl. L 29 vom 3.2.1999, S. 55)
 97/808/EG über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
 Richtlinie 89/106/EWG des Rates betreffend Strassenausstattungen beziehungsweise Bodenbeläge (ABl. L 178 vom
 14.7.1999, S. 50)
-
-76
-
 42.
 
 Entscheidung 1999/454/EG der Kommission vom 22. Juni
@@ -3857,13 +4982,20 @@ von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 Holzrahmen- und Blockhäuser (ABl. L 178 vom 14.7.1999,
 S. 56)
 
+95
+
+0.946.526.81
+
+96
+
+Aussenhandel
+
 44.
 
 Entscheidung 1999/469/EG der Kommission vom 25. Juni
 1999 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Produkte für Beton,
-Mörtel und Einpressmörtel (ABl. L 184 vom 17.7.1999,
-S. 27)
+Mörtel und Einpressmörtel (ABl. L 184 vom 17.7.1999, S. 27)
 
 45.
 
@@ -3871,10 +5003,6 @@ Entscheidung 1999/470/EG der Kommission vom 29. Juni
 1999 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Bauklebstoffe
 (ABl. L 184 vom 17.7.1999, S. 32)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
 
 46.
 
@@ -3886,17 +5014,15 @@ von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 
 47.
 
-Entscheidung 1999/472/EG der Kommission vom 1. Juli
-1999 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Rohre, Behälter und
-Zubehörteile, die nicht mit Trinkwasser in Berührung kommen (ABl. L 184 vom 17.7.1999, S. 42)
+Entscheidung 1999/472/EG der Kommission vom 1. Juli 1999
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Rohre, Behälter und Zubehörteile, die nicht mit Trinkwasser in Berührung kommen
+(ABl. L 184 vom 17.7.1999, S. 42)
 
 48.
 
-Entscheidung 2000/147/EG der Kommission vom 8. Februar
-2000 zur Durchführung der Richtlinie 89/106/EWG des
-Rates im Hinblick auf die Klassifizierung des Brandverhaltens von Bauprodukten (ABl. L 50 vom 23.2.2000, S. 14)
+…
 
 49.
 
@@ -3911,63 +5037,58 @@ Glassteinerzeugnisse (ABl. L 77 vom 28.3.2000, S. 13)
 Entscheidung 2000/273/EG der Kommission vom 27. März
 2000 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend sieben Produkte für
-europäische technische Zulassungen ohne Leitlinie (ABl.
-L 86 vom 7.4.2000, S. 15)
+89/106/EWG des Rates betreffend sieben Produkte für europäische technische Zulassungen ohne Leitlinie (ABl. L 86 vom
+7.4.2000, S. 15)
 
 51.
 
-Entscheidung 2000/367/EG der Kommission vom 3. Mai
-2000 zur Durchführung der Richtlinie 89/106/EWG des
-Rates im Hinblick auf die Klassifizierung des Feuerwiderstands von Bauprodukten, Bauwerken und Teilen davon
-(ABl. L 133 vom 6.6.2000, S. 26)
+Entscheidung 2000/367/EG der Kommission vom 3. Mai 2000
+zur Durchführung der Richtlinie 89/106/EWG des Rates im
+Hinblick auf die Klassifizierung des Feuerwiderstands von
+Bauprodukten, Bauwerken und Teilen davon (ABl. L 133 vom
+6.6.2000, S. 26)
 
 52.
 
 Entscheidung 2000/447/EG der Kommission vom 13. Juni
 2000 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend vorgefertigte tragende
-Tafeln aus Holz und Holzwerkstoffen und leichte nichttragende (selbsttragende) Verbundelemente (ABl. L 180 vom
-19.7.2000, S. 40)
+89/106/EWG des Rates betreffend vorgefertigte tragende Tafeln aus Holz und Holzwerkstoffen und leichte nichttragende
+(selbsttragende) Verbundelemente (ABl. L 180 vom
 
-53.
-
-Entscheidung 2000/553/EG der Kommission vom 6. September 2000 zur Durchführung der Richtlinie 89/106/EWG
-des Rates hinsichtlich des Verhaltens von Bedachungen
-bei einem Brand von aussen (ABl. L 235 vom 19.9.2000,
-S. 19)
-
-77
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Aussenhandel
+19.7.2000, S. 40)
+53.
+
+Entscheidung 2000/553/EG der Kommission vom 6. September 2000 zur Durchführung der Richtlinie 89/106/EWG des
+Rates hinsichtlich des Verhaltens von Bedachungen bei einem
+Brand von aussen (ABl. L 235 vom 19.9.2000, S. 19)
 
 53 a. Entscheidung 2000/605/EG der Kommission vom 26. September 2000 zur Änderung der Entscheidung 96/603/EG zur
-Festlegung eines Verzeichnisses von Produkten, die in die
-Kategorien A "Kein Beitrag zum Brand" gemäss der Entscheidung 94/611/EG zur Durchführung von Artikel 20 der
-Richtlinie 89/106/EWG des Rates über Bauprodukte einzustufen sind (ABl. L 258 vom 12.10.2000, S. 36)
+Festlegung eines Verzeichnisses von Produkten, die in die Kategorien A "Kein Beitrag zum Brand" gemäss der Entscheidung 94/611/EG zur Durchführung von Artikel 20 der Richtlinie 89/106/EWG des Rates über Bauprodukte einzustufen sind
+(ABl. L 258 vom 12.10.2000, S. 36)
 54.
 
-Entscheidung 2000/606/EG der Kommission vom 26. September 2000 über das Verfahren zur Bescheinigung der
-Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG des Rates betreffend sechs
-Produkte für europäische technische Zulassungen ohne
-Leitlinie (ABl. L 258 vom 12.10.2000, S. 38)
+Entscheidung 2000/606/EG der Kommission vom 26. September 2000 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
+Richtlinie 89/106/EWG des Rates betreffend sechs Produkte
+für europäische technische Zulassungen ohne Leitlinie (ABl.
+L 258 vom 12.10.2000, S. 38)
 
 55.
 
-Entscheidung 2001/19/EG der Kommission vom 20. Dezember 2000 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
-Richtlinie 89/106/EWG des Rates betreffend Fahrbahnübergänge für Strassenbrücken (ABl. L 5 vom 10.1.2001, S. 6)
+Entscheidung 2001/19/EG der Kommission vom 20. Dezember 2000 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend Fahrbahnübergänge für
+Strassenbrücken (ABl. L 5 vom 10.1.2001, S. 6)
 
 56.
 
 Entscheidung 2001/308/EG der Kommission vom 31. Januar
 2001 über das Verfahren zur Bescheinigung der Konformität
 von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend vorgefertigte Aussenwandbekleidungselemente mit Wärmedämmschicht (ABl.
-L 107 vom 18.4.2001, S. 25)
+89/106/EWG des Rates betreffend vorgefertigte Aussenwandbekleidungselemente mit Wärmedämmschicht (ABl. L 107
+vom 18.4.2001, S. 25)
 
 56 a. Entscheidung 2001/596/EG der Kommission vom 8. Januar
 2001 zur Änderung der Entscheidungen 95/467/EG,
@@ -3976,23 +5097,22 @@ L 107 vom 18.4.2001, S. 25)
 98/436/EG, 98/437/EG, 98/599/EG, 98/600/EG, 98/601/EG,
 1999/89/EG, 1999/90/EG, 1999/91/EG, 1999/454/EG,
 1999/469/EG, 1999/470/EG, 1999/471/EG, 1999/472/EG,
-2000/245/EG, 2000/273/EG und 2000/447/EG über das
-Verfahren zur Bescheinigung der Konformität bestimmter
-Bauprodukte gemäss Artikel 20 der Richtlinie 89/106/EWG
-des Rates (ABl. L 209 vom 2.8.2001, S. 33)
+2000/245/EG, 2000/273/EG und 2000/447/EG über das Verfahren zur Bescheinigung der Konformität bestimmter Bauprodukte gemäss Artikel 20 der Richtlinie 89/106/EWG des
+Rates (ABl. L 209 vom 2.8.2001, S. 33)
 57.
 
-78
-
-Entscheidung 2001/671/EG der Kommission vom
-21. August 2001 zur Durchführung der Richtlinie
-89/106/EWG des Rates im Hinblick auf die Klassifizierung
-des Brandverhaltens von Dächern und Bedachungen bei
-einem Brand von aussen (ABl. L 235 vom 4.9.2001, S. 20)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+Entscheidung 2001/671/EG der Kommission vom 21. August
+2001 zur Durchführung der Richtlinie 89/106/EWG des Rates
+im Hinblick auf die Klassifizierung des Brandverhaltens von
+Dächern und Bedachungen bei einem Brand von aussen (ABl.
+L 235 vom 4.9.2001, S. 20)
+97
 
 0.946.526.81
+
+98
+
+Aussenhandel
 
 58.
 
@@ -4007,30 +5127,29 @@ L 127 vom 14.5.2002, S. 16)
 
 Entscheidung 2002/592/EG der Kommission vom 15. Juli
 2002 zur Änderung der Entscheidungen 95/467/EG,
-96/577/EG, 96/578/EG und 98/598/EG über das Verfahren
-zur Bescheinigung der Konformität von Bauprodukten
-gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des
-Rates, jeweils betreffend Gipsprodukte, ortsfeste Brandbekämpfungssysteme, Sanitäreinrichtungen und Zuschläge
-(ABl. L 192 vom 20.7.2002, S. 57)
+96/577/EG, 96/578/EG und 98/598/EG über das Verfahren zur
+Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates, jeweils betreffend Gipsprodukte, ortsfeste Brandbekämpfungssysteme, Sanitäreinrichtungen und Zuschläge (ABl. L 192 vom
+20.7.2002, S. 57)
 
 60.
 
 Entscheidung 2003/43/EG der Kommission vom 17. Januar
-2003 zur Festlegung der Brandverhaltensklassen für
-bestimmte Bauprodukte (ABl. L 13 vom 18.1.2003, S. 35)
+2003 zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (ABl. L 13 vom 18.1.2003, S. 35)
 
 61.
 
 Entscheidung 2003/312/EG der Kommission vom 9. April
-2003 über die Veröffentlichung der Fundstelle der Normen
-für Wärmedämmstoffe, Geotextilien, ortsfeste Löschanlagen
-und Gips-Wandbauplatten entsprechend der Richtlinie
+2003 über die Veröffentlichung der Fundstelle der Normen für
+Wärmedämmstoffe, Geotextilien, ortsfeste Löschanlagen und
+Gips-Wandbauplatten entsprechend der Richtlinie
 89/106/EWG des Rates (ABl. L 114 vom 8.5.2003, S. 50)
 
 62.
 
-Entscheidung 2003/424/EG der Kommission vom 6. Juni
-2003 zur Änderung der Entscheidung 96/603/EG zur Festlegung eines Verzeichnisses von Produkten, die in die Kategorie A «Kein Beitrag zum Brand» gemäss der Entscheidung
+Entscheidung 2003/424/EG der Kommission vom 6. Juni 2003
+zur Änderung der Entscheidung 96/603/EG zur Festlegung eines Verzeichnisses von Produkten, die in die Kategorie A
+«Kein Beitrag zum Brand» gemäss der Entscheidung
 94/611/EG zur Durchführung von Artikel 20 der Richtlinie
 89/106/EWG des Rates über Bauprodukte einzustufen sind
 (ABl. L 144 vom 12.6.2003, S. 9)
@@ -4038,65 +5157,58 @@ Entscheidung 2003/424/EG der Kommission vom 6. Juni
 63.
 
 Entscheidung 2003/593/EG der Kommission vom 7. August
-2003 zur Änderung der Entscheidung 2003/43/EG zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (ABl. L 201 vom 8.8.2003, S. 25)
+2003 zur Änderung der Entscheidung 2003/43/EG zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte
+(ABl. L 201 vom 8.8.2003, S. 25)
 
 64.
 
-Entscheidung 2003/629/EG der Kommission vom
-27. August 2003 zur Änderung der Entscheidung
-2000/367/EG betreffend die Klassifizierung des Feuerwiderstands von Bauprodukten in Bezug auf Produkte zur Rauchund Wärmefreihaltung (ABl. L 218 vom 30.8.2003, S. 51)
+Entscheidung 2003/629/EG der Kommission vom 27. August
+2003 zur Änderung der Entscheidung 2000/367/EG betreffend
+die Klassifizierung des Feuerwiderstands von Bauprodukten in
+Bezug auf Produkte zur Rauch- und Wärmefreihaltung (ABl.
+L 218 vom 30.8.2003, S. 51)
 
 65.
 
-Entscheidung 2003/632/EG der Kommission vom 26. August 2003 zur Änderung der Entscheidung 2000/147/EG zur
-Durchführung der Richtlinie 89/106/EWG des Rates im
-Hinblick auf die Klassifizierung des Brandverhaltens von
-Bauprodukten (ABl. L 220 vom 3.9.2003, S. 5)
-
-79
-
-0.946.526.81
-
-80
-
-Aussenhandel
+Entscheidung 2003/632/EG der Kommission vom 26. August
+2003 zur Änderung der Entscheidung 2000/147/EG zur Durchführung der Richtlinie 89/106/EWG des Rates im Hinblick auf
+die Klassifizierung des Brandverhaltens von Bauprodukten
+(ABl. L 220 vom 3.9.2003, S. 5)
 
 66.
 
-Entscheidung 2003/639/EG der Kommission vom 4. September 2003 über das Verfahren zur Bescheinigung der
-Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG betreffend Querkraftdorne für
-tragende Verbindungen (ABl. L 226 vom 10.9.2003, S. 18)
+Entscheidung 2003/639/EG der Kommission vom 4. Septem-
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+ber 2003 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG betreffend Querkraftdorne für tragende Verbindungen (ABl. L 226 vom 10.9.2003, S. 18)
 67.
 
-Entscheidung 2003/640/EG der Kommission vom 4. September 2003 über das Verfahren zur Bescheinigung der
-Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG des Rates betreffend Bausätze
-für vorgehängte Aussenwandbekleidungen (ABl. L 226 vom
+Entscheidung 2003/640/EG der Kommission vom 4. September 2003 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
+Richtlinie 89/106/EWG des Rates betreffend Bausätze für vorgehängte Aussenwandbekleidungen (ABl. L 226 vom
 10.9.2003, S. 21)
 
 68.
 
-Entscheidung 2003/655/EG der Kommission vom 12. September 2003 über das Verfahren zur Bescheinigung der
-Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG betreffend Bausätze für wasserdichte Boden- und Wandbeläge für Nassräume (ABl. L 231
+Entscheidung 2003/655/EG der Kommission vom 12. September 2003 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
+Richtlinie 89/106/EWG betreffend Bausätze für wasserdichte
+Boden- und Wandbeläge für Nassräume (ABl. L 231
 vom17.9.2003, S. 12)
 
 69.
 
-Entscheidung 2003/656/EG der Kommission vom 12. September 2003 über das Verfahren zur Bescheinigung der
-Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG betreffend sieben Produkte für
-europäische technische Zulassungen ohne Leitlinie (ABl.
-L 231 vom 17.9.2003, S. 15)
+Entscheidung 2003/656/EG der Kommission vom 12. September 2003 über das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der
+Richtlinie 89/106/EWG betreffend sieben Produkte für europäische technische Zulassungen ohne Leitlinie (ABl. L 231 vom
+17.9.2003, S. 15)
 
 70.
 
-Entscheidung 2003/722/EG der Kommission vom 6. Oktober
+Entscheidung 2003/722/EG der Kommission vom 6. Okto- ber
 2003 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG betreffend Bausätze für flüssig aufzubringende Abdichtungen von Brückenfahrbahnen (ABl. L 260
-vom 11.10.2003, S. 32)
+von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG betreffend Bausätze für flüssig aufzubringende Abdichtungen von Brückenfahrbahnen (ABl. L 260 vom
+11.10.2003, S. 32)
 
 71.
 
@@ -4108,15 +5220,9 @@ Bausätze für Betonskelettbauten, vorgefertigte Gebäudeeinheiten, Bausätze f�
 
 72.
 
-Entscheidung 2004/663/EG der Kommission vom 20. September 2004 zur Änderung der Entscheidung 97/464/EG
-über das Verfahren zur Bescheinigung der Konformität von
-Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Produkte für die Abwasserentsorgung und -behandlung (ABl. L 302 vom 29.9.2004,
-S. 6)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
+Entscheidung 2004/663/EG der Kommission vom 20. September 2004 zur Änderung der Entscheidung 97/464/EG über
+das Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Produkte für die Abwasserentsorgung und -behandlung (ABl. L 302 vom 29.9.2004, S. 6)
 
 73.
 
@@ -4124,113 +5230,116 @@ Entscheidung 2005/403/EG der Kommission vom 25. Mai
 2005 zur Festlegung der Brandverhaltensklassen bestimmter
 Bauprodukte für Dächer und Bedachungen bei einem Brand
 von aussen gemäss Richtlinie 89/106/EWG des Rates (ABl.
+99
+
+0.946.526.81
+
+Aussenhandel
+
 L 135 vom 28.5.2005, S. 37)
+
+100
 
 74.
 
-Entscheidung 2005/484/EG der Kommission vom 4. Juli
-2005 über das Verfahren zur Bescheinigung der Konformität
-von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Bausätze für Kühlgebäude und Bausätze für Kühlgebäudehüllen (ABl. L 173 vom
+Entscheidung 2005/484/EG der Kommission vom 4. Juli 2005
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Bausätze für Kühlgebäude
+und Bausätze für Kühlgebäudehüllen (ABl. L 173 vom
 6.7.2005, S. 15)
 
 75.
 
-Entscheidung 2005/610/EG der Kommission vom
-9. August 2005 zur Festlegung der Brandverhaltensklassen
-für bestimmte Bauprodukte (ABl. L 208 vom 11.8.2005,
-S. 21)
+Entscheidung 2005/610/EG der Kommission vom 9. August 2005 zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (ABl. L 208 vom 11.8.2005, S. 21)
 
 76.
 
 Entscheidung 2005/823/EG der Kommission vom
 22. November 2005 zur Änderung der Entscheidung
-2001/671/EG zur Umsetzung der Richtlinie 89/106/EWG
-des Rates im Hinblick auf die Klassifizierung des Brandverhaltens von Dächern und Bedachungen bei einem Brand von
-aussen (ABl. L 307 vom 25.11.2005, S. 53)
+2001/671/EG zur Umsetzung der Richtlinie 89/106/EWG des
+Rates im Hinblick auf die Klassifizierung des Brandverhaltens
+von Dächern und Bedachungen bei einem Brand von aussen
+(ABl. L 307 vom 25.11.2005, S. 53)
 
 77.
 
 Entscheidung 2006/190/EG der Kommission vom 1. März
-2006 zur Änderung der Entscheidung 97/808/EG über das
-Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Bodenbeläge (ABl. L 66
-vom 8.3.2006, S. 47)
+2006 zur Änderung der Entscheidung 97/808/EG über das Verfahren zur Bescheinigung der Konformität von Bauprodukten
+gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des
+Rates betreffend Bodenbeläge (ABl. L 66 vom 8.3.2006, S. 47)
 
 78.
 
 Entscheidung 2006/213/EG der Kommission vom 6. März
-2006 zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (Holzfussböden sowie Wand- und
-Deckenbekleidungen aus Massivholz) (ABl. L 79 vom
-16.3.2006, S. 27)
+2006 zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (Holzfussböden sowie Wand- und Deckenbekleidungen aus Massivholz) (ABl. L 79 vom 16.3.2006, S. 27)
 
 79.
 
 Entscheidung 2006/600/EG der Kommission vom 4. September 2006 zur Festlegung der Brandverhaltensklassen für
-bestimmte Bauprodukte (Sandwich-Elemente mit beidseitiger Metalldeckschicht für Dächer) bei einem Brand von
-aussen (ABl. L 244 vom 7.9.2006, S. 24)
+bestimmte Bauprodukte (Sandwich-Elemente mit beidseitiger
+Metalldeckschicht für Dächer) bei einem Brand von aussen
+(ABl. L 244 vom 7.9.2006, S. 24)
 
 80.
 
 Entscheidung 2006/673/EG der Kommission vom 5. Oktober
-2006 zur Änderung der Entscheidung 2003/43/EG zur
-Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (Gipskartonplatten) (ABl. L 276 vom 7.10.2006,
-S. 77)
-
-81
-
-0.946.526.81
-
-82
-
-Aussenhandel
+2006 zur Änderung der Entscheidung 2003/43/EG zur Festlegung der Brandverhaltensklassen für bestimmte Bauproduk
+te (Gipskartonplatten) (ABl. L 276 vom 7.10.2006, S. 77)
 
 81.
 
-Entscheidung 2006/751/EG der Kommission vom 27. Oktober 2006 zur Änderung der Entscheidung 2000/147/EG zur
-Durchführung der Richtlinie 89/106/EWG des Rates im
-Hinblick auf die Klassifizierung des Brandverhaltens von
-Bauprodukten (ABl. L 305 vom 4.11.2006, S. 8)
+Entscheidung 2006/751/EG der Kommission vom 27. Oktober
+2006 zur Änderung der Entscheidung 2000/147/EG zur Durchführung der Richtlinie 89/106/EWG des Rates im Hinblick auf
+die Klassifizierung des Brandverhaltens von Bauprodukten
+(ABl. L 305 vom 4.11.2006, S. 8)
 
 82.
 
 Entscheidung 2006/893/EG der Kommission vom 5. Dezember 2006 über die Streichung der Fundstelle der Norm
 EN 10080:2005 «Stahl für die Bewehrung von Beton –
 Schweissgeeigneter Betonstahl – Allgemeines» gemäss der
-Richtlinie 89/106/EWG des Rates (ABl. L 343 vom
-8.12.2006, S. 102)
+Richtlinie 89/106/EWG des Rates (ABl. L 343 vom 8.12.2006,
 
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+S. 102)
 83.
 
 Entscheidung 2007/348/EG der Kommission vom 15. Mai
-2007 zur Änderung der Entscheidung 2003/43/EG zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (Holzwerkstoffe) (ABl. L 131 vom 23.5.2007, S. 21)
+2007 zur Änderung der Entscheidung 2003/43/EG zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte
+(Holzwerkstoffe) (ABl. L 131 vom 23.5.2007, S. 21)
 
 84.
 
-Beschluss 2010/81/EU der Kommission vom 9. Februar
-2010 zur Festlegung der Brandverhaltensklassen für
-bestimmte Bauprodukte (Klebstoffe für Keramikfliesen)
-(ABl. L 38 vom 11.2.2010, S. 9)
+Beschluss 2010/81/EU der Kommission vom 9. Februar 2010
+zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (Klebstoffe für Keramikfliesen) (ABl. L 38 vom
+11.2.2010, S. 9)
 
 85.
 
-Beschluss 2010/82/EU der Kommission vom 9. Februar
-2010 zur Festlegung der Brandverhaltensklassen für
-bestimmte Bauprodukte (dekorative Wandbekleidungen in
-Rollen- und Plattenform) (ABl. L 38 vom 11.2.2010, S. 11)
+Beschluss 2010/82/EU der Kommission vom 9. Februar 2010
+zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (dekorative Wandbekleidungen in Rollen- und
+Plattenform) (ABl. L 38 vom 11.2.2010, S. 11)
 
 86.
 
-Beschluss 2010/83/EU der Kommission vom 9. Februar
-2010 zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (lufttrocknende Spachtelmaterialien)
-(ABl. L 38 vom 11.2.2010, S. 13)
+Beschluss 2010/83/EU der Kommission vom 9. Februar 2010
+zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (lufttrocknende Spachtelmaterialien) (ABl. L 38
+vom 11.2.2010, S. 13)
 
 87.
 
-Beschluss 2010/85/EU der Kommission vom 9. Februar
-2010 zur Festlegung der Brandverhaltensklassen für
-bestimmte Bauprodukte (Zement-, Calciumsulfat- und
-Kunstharzestriche) (ABl. L 38 vom 11.2.2010, S. 17)
+Beschluss 2010/85/EU der Kommission vom 9. Februar 2010
+zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (Zement-, Calciumsulfat- und Kunstharzestriche)
+(ABl. L 38 vom 11.2.2010, S. 17)
 
 88.
 
@@ -4243,62 +5352,63 @@ Durchführung von Artikel 20 Absatz 2 der Richtlinie
 89.
 
 Beschluss 2010/683/EU der Kommission vom 9. November
-2010 zur Änderung der Entscheidung 97/555/EG über das
-Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend Zement, Baukalk und
-andere hydraulische Binder/Bindemittel (ABl. L 293 vom
-11.11.2010, S. 60)
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
+2010 zur Änderung der Entscheidung 97/555/EG über das Verfahren zur Bescheinigung der Konformität von Bauprodukten
+gemäss Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des
+Rates betreffend Zement, Baukalk und andere hydraulische
+Binder/Bindemittel (ABl. L 293 vom 11.11.2010, S. 60)
 
 90.
 
 Beschluss 2010/737/EU der Kommission vom 2. Dezember
-2010 zur Festlegung der Brandverhaltensklassen für
-bestimmte Bauprodukte (Stahlbleche mit Polyester- bzw.
-Plastisol-Beschichtung) (ABl. L 317 vom 3.12.2010, S. 39)
+2010 zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (Stahlbleche mit Polyester- bzw. PlastisolBeschichtung) (ABl. L 317 vom 3.12.2010, S. 39)
 
 91.
 
 Beschluss 2010/738/EU der Kommission vom 2. Dezember
-2010 zur Festlegung der Brandverhaltensklassen für bestimmte Bauprodukte (Formteile aus faserverstärktem Gips)
-(ABl. L 317 vom 3.12.2010, S. 42)
+2010 zur Festlegung der Brandverhaltensklassen für bestimmte
+Bauprodukte (Formteile aus faserverstärktem Gips) (ABl.
+L 317 vom 3.12.2010, S. 42)
 
 92.
 
-Beschluss 2011/14/EU der Kommission vom 13. Januar
-2011 zur Änderung der Entscheidung 97/556/EG über das
-Verfahren zur Bescheinigung der Konformität von Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates betreffend aussenliegende Wärmedämmverbundsysteme oder -bausätze mit Putz (WDVS)
-(ABl. L 10 vom 14.1.2011, S. 5)
+Beschluss 2011/14/EU der Kommission vom 13. Januar 2011
+zur Änderung der Entscheidung 97/556/EG über das Verfahren
+zur Bescheinigung der Konformität von Bauprodukten gemäss
+101
+
+0.946.526.81
+
+Aussenhandel
+
+Artikel 20 Absatz 2 der Richtlinie 89/106/EWG des Rates betreffend aussenliegende Wärmedämmverbundsysteme oder
+-bausätze mit Putz (WDVS) (ABl. L 10 vom 14.1.2011, S. 5)
+
+Schweiz
 
 93.
 
-Beschluss 2011/19/EU der Kommission vom 14. Januar
-2011 über das Verfahren der Konformitätsbescheinigung für
-Bauprodukte nach Artikel 20 Absatz 2 der Richtlinie
-89/106/EWG des Rates im Hinblick auf Dichtstoffe für
-nichttragende Verbindungen in Gebäuden und Fussgängerwegen (ABl. L 11 vom 15.1.2011, S. 49)
+Beschluss 2011/19/EU der Kommission vom 14. Januar 2011
+über das Verfahren der Konformitätsbescheinigung für Bauprodukte nach Artikel 20 Absatz 2 der Richtlinie 89/106/EWG
+des Rates im Hinblick auf Dichtstoffe für nichttragende Verbindungen in Gebäuden und Fussgängerwegen (ABl. L 11
+vom 15.1.2011, S. 49)
 
 94.
 
-Beschluss 2011/232/EU der Kommission vom 11. April
-2011 zur Änderung der Entscheidung 2000/367/EG der
-Kommission zur Klassifizierung des Feuerwiderstands von
-Bauprodukten, Bauwerken und Teilen davon (ABl. L 97
-vom 12.4.2011, S. 49)
+Beschluss 2011/232/EU der Kommission vom 11. April 2011
+zur Änderung der Entscheidung 2000/367/EG der Kommission
+zur Klassifizierung des Feuerwiderstands von Bauprodukten,
+Bauwerken und Teilen davon (ABl. L 97 vom 12.4.2011,
+S. 49)
 
 95.
 
-Beschluss 2011/246/EU der Kommission vom 18. April
-2011 zur Änderung der Entscheidung 1999/93/EG der
-Kommission über das Verfahren zur Bescheinigung der
-Konformität von Bauprodukten gemäss Artikel 20 Absatz 2
-der Richtlinie 89/106/EWG des Rates betreffend Türen,
-Fenster, Fensterläden, Rollläden, Tore und Beschläge (ABl.
-L 103 vom 19.4.2011, S. 114)
+Beschluss 2011/246/EU der Kommission vom 18. April 2011
+zur Änderung der Entscheidung 1999/93/EG der Kommission
+über das Verfahren zur Bescheinigung der Konformität von
+Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
+89/106/EWG des Rates betreffend Türen, Fenster, Fensterläden, Rollläden, Tore und Beschläge (ABl. L 103 vom
+19.4.2011, S. 114)
 
 96.
 
@@ -4316,15 +5426,8 @@ Durchführungsbeschluss 2012/201/EU der Kommission vom
 Bauprodukten gemäss Artikel 20 Absatz 2 der Richtlinie
 89/106/EWG des Rates betreffend Bausätze für Trennwände
 (ABl. L 109 vom 21.4.2012, S. 20)
-83
-
-0.946.526.81
-
-Aussenhandel
 
 98.
-
-Schweiz
 
 Durchführungsbeschluss 2012/202/EU der Kommission vom
 29. März 2012 zur Änderung der Entscheidung 1999/94/EG
@@ -4337,19 +5440,23 @@ Leicht- oder Porenbeton (ABl. L 109 vom 21.4.2012, S. 22)
 (AS 2014 2867)
 101. Verordnung vom 27. August 2014 über Bauprodukte
 (AS 2014 2887)
-102. Verordnung des BBL vom 10. September 2014 über die
-Bezeichnung von europäischen Durchführungsrechtsakten
-und delegierten Rechtsakten betreffend Bauprodukte, zuletzt
-geändert am 2. Februar 2015 (AS 2015 515)
-103. Verordnung vom 17. Juni 1996 über das schweizerische
-Akkreditierungssystem und die Bezeichnung von Prüf-,
-Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
-(AS 1996 1904), zuletzt geändert am 1. Juli 2014
-(AS 2014 1411)
-104. Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse vom 23. Oktober 1998 (AS 2003 270)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+102
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+102. Verordnung des Bundesamtes für Bauten und Logistik (BBL)
+vom 10. September 2014 über die Bezeichnung von europäischen Durchführungsrechtakten und delegierten Rechtsakten
+betreffend Bauprodukte, zuletzt geändert am 24. Mai 2016
+(AS 2016 1413)
+103. Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (AS 1996
+1904), zuletzt geändert am 25. November 2015 (AS 2016 261)
+104. Interkantonale Vereinbarung vom 23. Oktober 1998 zum
+Abbau technischer Handelshemmnisse (AS 2003 270)
+
+Abschnitt II Konformitätsbewertungsstellen
 1. Im Sinne dieses Kapitels und gemäss den in Abschnitt I dieses Kapitels aufgeführten Rechtsvorschriften der Vertragsparteien bezeichnet der Ausdruck «Konformitätsbewertungsstellen» diejenigen Stellen, die für Aufgaben im Zuge der Bewertung und Überprüfung der Leistungsbeständigkeit benannt wurden, sowie die
 Technischen Bewertungsstellen, die Mitglieder der Europäischen Organisation für
 Technische Bewertungen (EOTA) sind.
@@ -4357,17 +5464,10 @@ Technische Bewertungen (EOTA) sind.
 dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11
 dieses Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Benennende Behörden
+Abschnitt III Benennende Behörden
 Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
 von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
 fortgeschrieben.
-
-84
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -4375,14 +5475,19 @@ Konformitätsbewertungsstellen
 Für der Benennung der Konformitätsbewertungsstellen beachten die benennenden
 Behörden die allgemeinen Grundsätze dieses Abkommens.
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Änderungen der Rechts- und Verwaltungsvorschriften in Abschnitt I
-Unbeschadet des Artikels 12 Absatz 2 dieses Abkommens notifiziert die Europäische Union der Schweiz die gemäss der Verordnung (EU) Nr. 305/2011 nach
-dem 15.12.2014 erlassenen Durchführungsrechtsakte und delegierten Rechtsakte der
-Kommission unverzüglich nach deren Veröffentlichung im Amtsblatt der Europäischen Union.
+Unbeschadet des Artikels 12 Absatz 2 dieses Abkommens notifiziert die Europäische Union der Schweiz die gemäss der Verordnung (EU) Nr. 305/2011 nach dem
+1. Dezember 2016 erlassenen Durchführungsrechtsakte und delegierten Rechtsakte
+103
+
+0.946.526.81
+
+Aussenhandel
+
+der Kommission unverzüglich nach deren Veröffentlichung im Amtsblatt der Europäischen Union.
 Die Schweiz notifiziert der Europäischen Union unverzüglich die einschlägigen
-Änderungen der Schweizer Rechtsvorschriften.
+Änderungen der Schweizer Rechtsakte.
 
 2. Durchführung
 Die zuständigen Behörden der Vertragsparteien und die Organisationen, die nach der
@@ -4414,22 +5519,12 @@ a)
 Nachdem die Fundstellen der europäischen harmonisierten Normen für Bauprodukte nach Artikel 17 Absatz 5 der Verordnung (EU) Nr. 305/2011 im
 Amtsblatt der Europäischen Union veröffentlicht worden sind, veröffentlicht
 die Schweiz für die Zwecke dieses Abkommens die Fundstellen dieser Normen, die Verfahren und Kriterien für die Bewertung der Leistung von Bauprodukten einschliesslich folgender Elemente enthalten:
-
-85
-
-0.946.526.81
-–
-–
+– Leistungsklassen und Schwellenwerte in Bezug auf die wesentlichen
+Merkmale von Bauprodukten,
+– Bedingungen, unter denen ohne Prüfung bei einem Bauprodukt davon
+ausgegangen werden kann, dass es einer bestimmten Leistungsstufe oder -klasse entspricht.
 
 b)
-
-Aussenhandel
-
-Leistungsklassen und Schwellenwerte in Bezug auf die wesentlichen
-Merkmale von Bauprodukten,
-Bedingungen, unter denen ohne Prüfung bei einem Bauprodukt davon
-ausgegangen werden kann, dass es einer bestimmten Leistungsstufe
-oder -klasse entspricht.
 
 Ist die Schweiz der Auffassung, dass eine harmonisierte Norm den Anforderungen der in Abschnitt I aufgeführten Rechtsvorschriften nicht vollständig
 entspricht, kann die zuständige Behörde der Schweiz die Europäische
@@ -4437,6 +5532,12 @@ Kommission ersuchen, die Angelegenheit nach dem Verfahren des Artikels 18 der Ve
 Die Schweiz kann den Ausschuss unter Angabe ihrer Gründe mit dieser Angelegenheit befassen. Der Ausschuss prüft die Angelegenheit und kann die
 Europäische Union auffordern, nach dem Verfahren des Artikels 18 der
 Verordnung (EU) Nr. 305/2011 tätig zu werden.
+
+104
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 
 4. Europäische Technische Bewertung
 a)
@@ -4448,12 +5549,10 @@ beitreten und an deren Arbeiten – insbesondere an der Erstellung und Annahme E
 Die Verfahren und Entscheidungen der EOTA gelten auch für die Zwecke
 dieses Abkommens.
 
-86
-
 b)
 
-Die Vertragsparteien erkennen von der EOTA ausgestellte Europäische
-Bewertungsdokumente und von den Technischen Bewertungsstellen ausgestellte europäische technische Bewertungen für die Zwecke dieses Abkommens an.
+Die Vertragsparteien erkennen von der EOTA ausgestellte Europäische Bewertungsdokumente und von den Technischen Bewertungsstellen ausgestellte europäische technische Bewertungen für die Zwecke dieses Abkommens
+an.
 
 c)
 
@@ -4469,11 +5568,7 @@ EOTA die Kommission mit dieser Angelegenheit. Betrifft diese Uneinigkeit
 auch eine Technische Bewertungsstelle der Schweiz, so kann die Kommission die benennende Behörde der Schweiz bei der Lösungserarbeitung im
 Sinne des Artikels 23 der Verordnung (EU) Nr. 305/2011 konsultieren.
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
 e)
-
-0.946.526.81
 
 Ist die Schweiz der Auffassung, dass ein Europäisches Bewertungsdokument
 den zu erfüllenden Anforderungen in Bezug auf die Grundanforderungen an
@@ -4481,22 +5576,25 @@ Bauwerke gemäss den Rechtsvorschriften des Abschnitts I dieses Kapitels
 nicht vollständig entspricht, so kann die zuständige Behörde der Schweiz die
 Europäische Kommission ersuchen, nach dem Verfahren des Artikels 25 der
 Verordnung (EU) Nr. 305/2011 tätig zu werden.
-Die Schweiz kann den Ausschuss unter Angabe ihrer Gründe mit dieser
-Angelegenheit befassen. Der Ausschuss prüft die Angelegenheit und kann
-die Europäische Union auffordern, nach dem Verfahren des Artikels 25 der
+Die Schweiz kann den Ausschuss unter Angabe ihrer Gründe mit dieser Angelegenheit befassen. Der Ausschuss prüft die Angelegenheit und kann die
+Europäische Union auffordern, nach dem Verfahren des Artikels 25 der
 Verordnung (EU) Nr. 305/2011 tätig zu werden.
 
 5. Informationsaustausch
 a)
 
-Nach Artikel 9 dieses Abkommens tauschen die Vertragsparteien die für
-eine ordnungsgemässe Umsetzung dieses Kapitels erforderlichen Informationen aus.
+Nach Artikel 9 dieses Abkommens tauschen die Vertragsparteien die für eine ordnungsgemässe Umsetzung dieses Kapitels erforderlichen Informationen aus.
+
+105
+
+0.946.526.81
+
+Aussenhandel
 
 b)
 
 Nach Artikel 12 Absatz 3 dieses Abkommens benennen die Mitgliedstaaten
-und die Schweiz Produktinformationsstellen für das Bauwesen, die auf
-Antrag relevante Informationen austauschen.
+und die Schweiz Produktinformationsstellen für das Bauwesen, die auf Antrag relevante Informationen austauschen.
 
 c)
 
@@ -4524,21 +5622,14 @@ ausser dem Hersteller oder Importeur, die ein Bauprodukt in der Europäischen Un
 
 b)
 
-Nach den Rechtsvorschriften in Abschnitt I dieses Kapitels geben die Hersteller und Importeure ihren Namen, ihren eingetragenen Handelsnamen
-87
-
-0.946.526.81
-
-Aussenhandel
-
-oder ihre eingetragene Marke und ihre Kontaktanschrift auf dem Bauprodukt
+Nach den Rechtsvorschriften in Abschnitt I dieses Kapitels geben die Hersteller und Importeure ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Marke und ihre Kontaktanschrift auf dem Bauprodukt
 selbst oder, falls dies nicht möglich ist, auf der Verpackung oder in den dem
 Bauprodukt beigefügten Unterlagen an.
+
 c)
 
-Es ist ausreichend, wenn die Hersteller, ihre Bevollmächtigten oder die
-Importeure die Leistungserklärung und die technische Dokumentation für
-die nationalen Behörden ab dem Zeitpunkt des Inverkehrbringens des Bauproduktes auf dem Markt einer der Vertragsparteien während des in den
+Es ist ausreichend, wenn die Hersteller, ihre Bevollmächtigten oder die Importeure die Leistungserklärung und die technische Dokumentation für die
+nationalen Behörden ab dem Zeitpunkt des Inverkehrbringens des Bauproduktes auf dem Markt einer der Vertragsparteien während des in den
 Rechtsvorschriften in Abschnitt I genannten Zeitraums bereithalten.
 
 d)
@@ -4547,6 +5638,12 @@ Die Hersteller, ihre Bevollmächtigten oder die Importeure händigen der zustän
 diesem Kapitel geltender Anforderungen erforderlich sind, in einer Sprache
 aus, die von dieser Behörde leicht verstanden werden kann. Sie kooperieren
 mit dieser Behörde auf deren Verlangen bei allen Massnahmen zur Abwendung von Gefahren, die mit Bauprodukten verbunden sind, die sie in Verkehr gebracht haben.
+
+106
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 
 7. Erfahrungsaustausch
 Die nationalen Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 54 der Verordnung (EU) Nr. 305/2011 teilnehmen.
@@ -4564,15 +5661,9 @@ Nichtkonformität mit den in Abschnitt I dieses Kapitels genannten Rechtsvorschr
 bedingt ist, welche sich ihrer Auffassung nach nicht auf ihr Hoheitsgebiet beschränkt, so unterrichten sie unverzüglich nach Artikel 12 Absatz 4 dieses Abkommens einander und die Europäische Kommission über:
 –
 
-88
-
 die Ergebnisse der von ihnen durchgeführten Evaluierung und die Massnahmen, zu denen sie den Wirtschaftsakteur aufgefordert haben,
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
 –
-
-0.946.526.81
 
 alle geeigneten vorläufigen Massnahmen, die getroffen wurden, um die Bereitstellung des Bauprodukts auf dem nationalen Markt zu untersagen oder
 einzuschränken, oder aber das Produkt vom Markt zu nehmen oder zurückzurufen, falls der betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen ergreift. Diese Unterrichtung umfasst auch die in Artikel 56
@@ -4584,6 +5675,12 @@ die übrigen nationalen Behörden unverzüglich über alle erlassenen Massnahmen
 betreffenden Bauprodukts.
 Die Mitgliedstaaten und die Schweiz stellen sicher, dass unverzüglich geeignete
 restriktive Massnahmen hinsichtlich des betreffenden Bauprodukts getroffen werden, wie etwa die Rücknahme des Produkts von ihrem jeweiligen Markt.
+
+107
+
+0.946.526.81
+
+Aussenhandel
 
 10. Schutzklauselverfahren im Fall von Einwänden gegen nationale
 Massnahmen
@@ -4615,12 +5712,6 @@ vorschriftskonforme Bauprodukte
 Stellt ein Mitgliedstaat oder die Schweiz fest, dass mit einem Bauprodukt eine
 Gefahr für die Einhaltung der Grundanforderungen an Bauwerke, für die Gesundheit
 oder Sicherheit von Menschen oder für andere im öffentlichen Interesse schützenswerte Aspekte verbunden ist, obwohl es im Einklang mit den Rechtsvorschriften von
-89
-
-0.946.526.81
-
-Aussenhandel
-
 Abschnitt I dieses Kapitels in der EU und in der Schweiz auf dem Markt bereitgestellt worden ist, ergreift er bzw. sie alle geeigneten Massnahmen und unterrichtet
 unverzüglich die Kommission, die übrigen Mitgliedstaaten und die Schweiz davon.
 Aus der Unterrichtung gehen alle verfügbaren Angaben hervor, insbesondere die
@@ -4632,6 +5723,12 @@ beziehungsweise die betroffenen Wirtschaftsakteure und nimmt eine Evaluierung
 der nationalen Massnahme vor, um festzustellen, ob sie gerechtfertigt ist oder nicht.
 Eine Vertragspartei kann nach Absatz 12 den Ausschuss mit der Angelegenheit
 befassen.
+
+108
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 
 12. Schutzklauselverfahren bei andauernder Uneinigkeit zwischen den
 Vertragsparteien
@@ -4656,127 +5753,271 @@ Sofern die Schweiz den einschlägigen Besitzstand der Union oder entsprechende
 Massnahmen im Rahmen des Kapitels über Bauprodukte angenommen hat, und um
 die wirksame Anwendung und Durchführung des Kapitels über Bauprodukte in
 Anhang 1 des Abkommens zu gewährleisten, konsultiert die Kommission – im
-Einklang mit der Erklärung des Rates zur Teilnahme der Schweiz an den Ausschüssen31 und mit Artikel 100 des Abkommens über den Europäischen Wirtschaftsraum
+Einklang mit der Erklärung des Rates zur Teilnahme der Schweiz an den Ausschüssen35 und mit Artikel 100 des Abkommens über den Europäischen Wirtschaftsraum
 – schweizerische Sachverständige bei der Ausarbeitung jener Massnahmenentwürfe,
 die anschliessend dem nach Artikel 64 der Verordnung (EU) Nr. 305/2011 zur
 Unterstützung der Kommission bei der Ausübung ihrer Durchführungsbefugnisse
 eingesetzten Ausschuss zu unterbreiten sind.
 Die Kommission merkt ferner an, dass der Vorsitz des nach Artikel 64 der Verordnung (EU) Nr. 305/2011 eingesetzten Ausschusses auf Antrag eines Mitglieds oder
-31
-
-90
-
-Erklärung zur Teilnahme der Schweiz an den Ausschüssen (ABl. L 114 vom 30.4.2002, S. 429).
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 nach eigenem Ermessen beschliessen kann, dass insbesondere in Fällen, die für die
 Schweiz unmittelbar relevant sind, zu spezifischen Fragen schweizerische Sachverständige gehört werden.
 
 Kapitel 17 Aufzüge
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
-Bestimmungen des Artikels 1 Absatz 2
+Abschnitt I Rechts- und Verwaltungsvorschriften
+Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
+35
+
 1.
 
-Richtlinie 95/16/EG (Neufassung) des Europäischen Parlaments und des Rates vom 29. Juni 1995 zur Angleichung der
-Rechtsvorschriften der Mitgliedstaaten über Aufzüge
-(ABl. L 213 vom 7.9.1995, S. 1), zuletzt geändert durch die
-Richtlinie 2006/42/EG des Europäischen Parlaments und des
-Rates vom 17. Mai 2006 über Maschinen und zur Änderung
-der Richtlinie 95/16/EG (Neufassung) (ABl. L 157 vom
-9.6.2006, S. 24)
+Richtlinie 2014/33/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über Aufzüge und Sicherheitsbauteile für Aufzüge (ABl. L 96 vom 29.3.2014, S. 251).
 
-Schweiz
+Erklärung zur Teilnahme der Schweiz an den Ausschüssen (ABl. L 114 vom 30.4.2002, S. 429).
 
-100. Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit
-(AS 2010 2573)
-101. Verordnung vom 19. Mai 2010 über die Produktesicherheit
-(AS 2010 2583)
-102. Verordnung vom 23. Juni 1999 über die Sicherheit von
-Aufzügen (AS 1999 1875), zuletzt geändert 19. Mai 2010
-(AS 2010 2583)
-
-Abschnitt II
-Konformitätsbewertungsstellen
-Die Liste der Konformitätsbewertungsstellen wird von dem gemäss Artikel 10
-dieses Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 des
-Abkommens aufgestellt und fortgeschrieben.
-
-Abschnitt III
-Benennende Behörden
-Die Liste der von den Vertragsparteien bekannt gegebenen benennenden Behörden
-wird von dem gemäss Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
-91
+109
 
 0.946.526.81
 
+Schweiz
+
 Aussenhandel
+
+100. Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit
+(AS 2010 2573)
+101. Verordnung über die Produktesicherheit (PrSV) vom 19. Mai
+2010 (AS 2010 2583), zuletzt geändert am 15. Juni 2012
+(AS 2012 3631)
+102. Verordnung vom 25. November 2015 über die Sicherheit von
+Aufzügen (AS 2016 219)
+103. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
+
+Abschnitt II
+
+Konformitätsbewertungsstellen
+
+Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
+Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
+Abkommens aufgestellt und fortgeschrieben.
+
+Abschnitt III
+
+Benennende Behörden
+
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung
 der Konformitätsbewertungsstellen
 Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
-sowie die in Anhang VII der Richtlinie 95/16/EG festgelegten Kriterien.
+Behörden die in diesem Abkommen enthaltenen allgemeinen Grundsätze sowie die
+in Kapitel 4 der Richtlinie 2014/33/EU festgelegten Kriterien.
 
 Abschnitt V
-Zusätzliche Bestimmungen
-1. Informationsaustausch
-Nach Artikel 8 Absatz 3 der Richtlinie 95/16/EG können die Europäische Kommission, die in Abschnitt III genannten Behörden und die nach diesem Abkommen
-anerkannten Konformitätsbewertungsstellen auf Antrag beim Montagebetrieb eine
-Abschrift der Konformitätserklärung und der Protokolle über die mit der Endabnahme zusammenhängenden Prüfungen erhalten.
-Nach Anhang V, Nummern A 5 und B 5 der Richtlinie 95/16/EG können sie von der
-Konformitätsbewertungsstelle, die die Baumusterprüfbescheinigung erteilt hat, eine
-Kopie der Bescheinigung und auf begründeten Antrag ein Exemplar der technischen
-Unterlagen sowie der Protokolle über die Prüfungen, Berechnungen und Versuche
-erhalten.
-Nach Anhang V Nummern A 7 und B 7 der Richtlinie 95/16/EG übermitteln die
-Konformitätsbewertungsstellen, die Baumusterprüfbescheinigungen ausgestellt
-haben, den Mitgliedstaaten, der Schweiz und den übrigen Konformitätsbewertungsstellen zweckdienliche Informationen über die von ihnen erteilten bzw. zurückgezogenen EG-Baumusterprüfbescheinigungen.
-Nach Nummer 6 der Anhänge VIII, IX, XII, XIII und XIV der Richtlinie 95/16/EG
-teilen die im Rahmen dieses Abkommens anerkannten Konformitätsbewertungsstellen den anderen Konformitätsbewertungsstellen die einschlägigen Angaben über die
-ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssysteme
-mit.
-In den in Artikel 8 Absatz 2 Ziffern i, ii und iii der Richtlinie 95/16/EG genannten
-Fällen muss die für den Entwurf zuständige Person der für den Bau, den Einbau und
-die Prüfungen des Aufzugs zuständigen Person alle Unterlagen zur Verfügung
-stellen und alle erforderlichen Angaben machen, damit der Bau, der Einbau und die
-Prüfungen vollständig sicher durchgeführt werden können.
-
-2. Technische Unterlagen
-Hinsichtlich der von den nationalen Behörden zu Kontrollzwecken benötigten technischen Unterlagen genügt es, wenn der Hersteller eines Sicherheitsbauteils, sein in
-der Union oder in der Schweiz niedergelassener Bevollmächtigter oder, falls diese
-nicht präsent sind, die für das Inverkehrbringen der Sicherheitsbauteile zuständige
-Person diese Unterlagen mit einer Abschrift der Konformitätserklärung und gegebe-
-
-92
+Zusätzlichen Bestimmungen
+1. Wirtschaftsakteure
+1.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
+110
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-nenfalls deren Ergänzungen mindestens zehn Jahre, gerechnet vom letzten Herstellungsdatum an, im Gebiet einer der Vertragsparteien zur Verfügung halten.
-Es genügt, wenn der Montagebetrieb des Aufzugs mit den technischen Unterlagen
-eine Abschrift der Konformitätserklärung und gegebenenfalls deren Ergänzungen
-sowie (bei Bedarf) eine Endabnahmebescheinigung zehn Jahre lang, gerechnet vom
-Inverkehrbringen des Aufzugs an, aufbewahrt.
-Ist der Montagebetrieb nicht in der Union oder der Schweiz ansässig, so obliegt
-diese Verpflichtung der einschlägigen benannten Stelle.
-Die Vertragsparteien verpflichten sich, alle einschlägigen technischen Unterlagen
-auf Antrag der Behörden der anderen Vertragspartei zu übermitteln.
+a)
 
-3. Marktüberwachung
-Jede Vertragspartei unterrichtet die andere Vertragspartei über die Behörden in
-ihrem Gebiet, die für die Überwachung der Anwendung ihrer in Abschnitt I aufgeführten Rechtsvorschriften zuständig sind.
-Jede Vertragspartei unterrichtet die andere Vertragspartei über ihre Aktivitäten im
-Bereich der Marktüberwachung im Rahmen der einschlägigen Einrichtungen.
+für die Zwecke der Pflichten gemäss Artikel 8 Absatz 6 und Artikel 10 Absatz 3 der Richtlinie 2014/33/EU und den entsprechenden schweizerischen
+Bestimmungen genügt die Angabe des Namens, des eingetragenen Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift
+eines im Gebiet der Europäischen Union oder der Schweiz ansässigen Herstellers. Falls der Hersteller nicht in der Europäischen Union oder in der
+Schweiz ansässig ist, genügt die Angabe des Namens, des eingetragenen
+Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Einführers;
+
+b)
+
+für die Zwecke der Pflichten gemäss Artikel 8 Absatz 3 und Artikel 10 Absatz 8 der Richtlinie 2014/33/EU und der entsprechenden schweizerischen
+Bestimmungen genügt es, wenn der im Gebiet der Europäischen Union oder
+der Schweiz ansässige Hersteller die technischen Unterlagen und die EUKonformitätserklärung bzw. gegebenenfalls die Konformitätsbescheinigung
+zehn Jahre, gerechnet vom Inverkehrbringen des Sicherheitsbauteils für
+Aufzüge in der Europäischen Union oder in der Schweiz, zur Verfügung
+hält. In den Fällen, in denen der Hersteller nicht in der Europäischen Union
+oder in der Schweiz ansässig ist, genügt es, wenn der in der Europäischen
+Union oder in der Schweiz ansässige Einführer eine Kopie der EU-Konformitätserklärung, bzw. gegebenenfalls der Konformitätsbescheinigung, zur
+Vorlage bei den Marktüberwachungsbehörden zur Verfügung hält und sicherstellt, dass die technischen Unterlagen diesen Behörden auf Verlangen
+in einem Zeitraum von zehn Jahren, gerechnet vom Inverkehrbringen des Sicherheitsbauteils für Aufzüge in der Europäischen Union oder in der
+Schweiz, zur Verfügung gestellt werden können;
+
+c)
+
+für die Zwecke der Pflichten gemäss Artikel 8 Absatz 4 Unterabsatz zwei
+und Artikel 10 Absatz 6 der Richtlinie 2014/33/EU und den entsprechenden
+schweizerischen Bestimmungen genügt es, wenn solche Verpflichtungen
+von den im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Herstellern, bzw. in dem Fall, dass der Hersteller nicht in der Europäischen
+Union oder der Schweiz ansässig ist, von dem im Gebiet der Europäischen
+Union oder der Schweiz ansässigen Einführer eingehalten werden.
+
+1.2. Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 9 Absatz 2 der Richtlinie 2014/33/EU
+und den entsprechenden schweizerischen Bestimmungen bezeichnet der Ausdruck
+«Bevollmächtigter» jede in der Europäischen Union oder in der Schweiz ansässige
+natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde,
+im Einklang mit Artikel 9 Absatz 1 der Richtlinie 2014/33/EU oder den entsprechenden schweizerischen Bestimmungen in seinem Namen Aufgaben wahrzunehmen.
+
+111
+
+0.946.526.81
+
+Aussenhandel
+
+1.3. Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität eines Produkts mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+Die Behörde kann den im Gebiet der anderen Vertragspartei ansässigen Wirtschaftsakteur direkt oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann Hersteller, oder
+gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die Unterlagen in
+einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur Abwendung
+von Gefahren ergriffen werden, welche von dem Produkt ausgehen.
+
+2. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 35 der Richtlinie
+2014/33/EU teilnehmen.
+
+3. Koordinierung der Konformitätsbewertungsstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 36 der Richtlinie 2014/30/EU direkt oder über benannte Bevollmächtigte beteiligen.
+
+4. Amtshilfe der Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaustausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz
+ansässigen Wirtschaftsakteuren bereitstellen.
+
+5. Verfahren für die Behandlung von Aufzügen oder
+Sicherheitsbauteilen für Aufzüge, die ein nicht auf das nationale
+Hoheitsgebiet beschränktes Risiko darstellen
+Sind die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz tätig
+geworden oder haben sie die begründete Annahme, dass ein Aufzug oder ein Sicherheitsbauteil für Aufzüge im Sinne dieses Kapitels eine Gefahr für die Gesundheit
+oder Sicherheit von Menschen oder gegebenenfalls für die Sicherheit von Gütern im
+112
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+Sinne der einschlägigen Rechtsvorschriften in Abschnitt I dieses Kapitels darstellt,
+und sind sie ferner der Auffassung, dass sich die Nichtkonformität nicht auf ihr
+Hoheitsgebiet beschränkt, so unterrichten sie die Europäische Kommission, die
+übrigen Mitgliedstaaten und die Schweiz nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+die betreffenden Wirtschaftsakteure verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen des betreffenden Aufzugs auf ihrem heimischen Markt oder
+die Verwendung des betreffenden Auszugs zu untersagen oder zu beschränken, oder ihn zurückzurufen, falls der Montagebetrieb keine angemessenen
+Korrekturmassnahmen ergreift;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen des Sicherheitsbauteils für Aufzüge auf ihrem heimischen
+Markt zu untersagen oder zu beschränken, das Sicherheitsbauteil für Aufzüge zurückzunehmen oder zurückzurufen, falls der betreffende Wirtschaftsakteur keine angemessenen Korrekturmassnahmen ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung des nichtkonformen Aufzugs bzw. des Sicherheitsbauteils für Aufzüge, zum Ursprung, zur Art der angeblichen Nichtkonformität und zu
+der vom Aufzug bzw. vom Sicherheitsbauteil für Aufzüge ausgehenden Gefahr;
+ferner sind die Art und Dauer der ergriffenen nationalen Massnahmen und die von
+dem betreffenden Wirtschaftsakteur vorgebrachten Argumente anzugeben. Insbesondere ist anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass der Aufzug oder das Sicherheitsbauteil für Aufzüge die grundlegenden
+Anforderungen an Gesundheit und Sicherheit im Sinne der Rechtsvorschriften des Abschnitts I nicht erfüllt; oder
+
+–
+
+dass Mängel in den harmonisierten Normen, auf die in den Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten teilen der Kommission und den anderen
+nationalen Behörden unverzüglich alle ihrerseits erlassenen Massnahmen mit, ferner
+alle ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität des betreffenden Aufzugs oder des Sicherheitsbauteils für Aufzüge.
+Die Mitgliedstaaten und die Schweiz tragen dafür Sorge, dass unverzüglich geeignete Beschränkungen hinsichtlich des betreffenden Aufzugs oder des Sicherheitsbauteils für Aufzüge eingeführt werden, beispielsweise die Rücknahme des Aufzugs
+oder des Sicherheitsbauteils für Aufzüge von ihrem Markt.
+
+6. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Stimmt die Schweiz oder ein Mitgliedstaat der notifizierten nationalen Massnahme
+nach Absatz 5 nicht zu, unterrichtet sie/er die Europäische Kommission binnen drei
+Monaten nach Empfang der Unterrichtung über ihre/seine Einwände.
+113
+
+0.946.526.81
+
+Aussenhandel
+
+Hat ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens gemäss
+Absatz 5 Einwände gegen eine Massnahme der Schweiz oder eines Mitgliedstaats
+erhoben oder ist die Kommission der Auffassung, dass eine nationale Massnahme
+nicht mit den einschlägigen Rechtsvorschriften nach Abschnitt I vereinbar ist, konsultiert die Europäische Kommission unverzüglich die Mitgliedstaaten, die Schweiz
+und, über die schweizerischen Behörden, den beziehungsweise die betroffenen
+Wirtschaftsakteur(e). Sie nimmt eine Evaluierung der nationalen Massnahme vor,
+um festzustellen, ob diese gerechtfertigt ist oder nicht.
+Lautet das Ergebnis, dass die nationale Massnahme bezüglich eines Aufzugs gerechtfertigt ist, so tun alle Mitgliedstaaten und die Schweiz das Nötige, um das
+Inverkehrbringen oder die Verwendung des nichtkonformen Aufzugs zu beschränken oder zu untersagen, oder den Aufzug zurückzurufen, und unterrichten die
+Kommission entsprechend.
+Lautet das Ergebnis, dass die nationale Massnahme bezüglich eines Sicherheitsbauteils für Aufzüge gerechtfertigt ist, so tun alle Mitgliedstaaten und die Schweiz das
+Nötige, um das nichtkonforme Sicherheitsbauteil für Aufzüge von ihrem Markt zu
+nehmen, und unterrichten die Kommission entsprechend.
+Wird die nationale Massnahme nicht für gerechtfertigt erachtet, so muss der betreffende Mitgliedstaat oder die Schweiz sie zurücknehmen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+7. Konforme Produkte, die ein Risiko darstellen
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass ein von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestellter Aufzug
+oder ein Sicherheitsbauteil für Aufzüge zwar mit den in Abschnitt I dieses Kapitels
+aufgeführten Rechtsvorschriften konform ist, jedoch eine Gefahr für die Gesundheit
+oder Sicherheit von Menschen und gegebenenfalls für die Sicherheit von Gütern
+darstellt, so ergreifen sie alle geeigneten Massnahmen und unterrichten die Kommission, die übrigen Mitgliedstaaten und die Schweiz unverzüglich. Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die zur Identifizierung des betreffenden Aufzugs oder Sicherheitsbauteils für Aufzüge erforderlichen
+Daten sowie Daten zu seinem Ursprung, seiner Lieferkette, zur Art des Risikos
+sowie zur Art und Dauer der ergriffenen nationalen Massnahmen.
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+114
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+8. Schutzklausel bei andauernder Uneinigkeit zwischen den
+Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Absätzen 6 und 7, so wird die Angelegenheit an
+den Ausschuss verwiesen; dieser entscheidet über ein angemessenes Vorgehen, was
+die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen.
+Kommt der Ausschuss zu dem Ergebnis, dass die Massnahme:
+a)
+
+gerechtfertigt ist, so ergreifen die Vertragsparteien die erforderlichen Massnahmen, um sicherzustellen, dass das Produkt vom Markt genommen wird;
+
+b)
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück.
 
 Kapitel 18 Biozid-Produkte
 Anwendungs- und Geltungsbereiche
@@ -4804,52 +6045,48 @@ Biozid-Produkte, die Octylphenol oder seine Ethoxylate enthalten, und
 
 Aerosolpackungen, die in der Luft stabile Stoffe enthalten.
 
-93
+115
 
 0.946.526.81
 
 Aussenhandel
 
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatze 2
 Europäische
 Union
 
 1.
 
-Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1), zuletzt geändert durch
-die Verordnung (EU) Nr. 334/2014 des Europäischen Parlaments und des Rates vom 11. März 2014 (ABl. L 103 vom
-5.4.2014, S. 22), sowie die von der Kommission bis zum
-10.10.2014 nach dieser Verordnung erlassenen Durchführungsrechtsakte und delegierten Rechtsakte
+Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments
+und des Rates vom 22. Mai 2012 über die Bereitstellung auf
+dem Markt und die Verwendung von Biozidprodukten,
+(ABl. L 167 vom 27.6.2012, S. 1), zuletzt geändert durch die
+Verordnung (EU) Nr. 334/2014 des Europäischen Parlaments
+und des Rates vom 11. März 2014 (ABl. 103 vom 5.4.2014,
+S. 22), sowie die von der Kommission bis zum 3.12.2015
+nach dieser Verordnung erlassenen Durchführungsrechtsakte
+und delegierten Rechtsakte
 
 Schweiz
 
 100. Bundesgesetz vom 15. Dezember 2000 über den Schutz vor
-gefährlichen Stoffen und Zubereitungen (AS 2004 4763),
-zuletzt geändert am 13. Juni 2006 (AS 2006 2197)
+gefährlichen Stoffen und Zubereitungen (AS 2004 4763), zuletzt geändert am 13. Juni 2006 (AS 2006 2197)
 101. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
 (AS 1984 1122), zuletzt geändert am 1. August 2010
 (AS 2010 3233)
 102. Verordnung vom 18. Mai 2005 über das Inverkehrbringen
-von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung) (AS 2005 2821), zuletzt geändert am 15.7.2014
-(AS 2014 2073) (im Folgenden «VBP»)
-103. Verordnung des Eidgenössischen Departements des Innern
-vom 15. August 2014 über Vollzugsregelungen zur Biozidprodukteverordnung (AS 2014 2755)
+von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, AS 2005 2821), zuletzt geändert am
+1. September 2015 (AS 2015 2803) (im Folgenden «VBP»)
+103. Verordnung des EDI vom 15. August 2014 über Vollzugsregelungen zur Biozidprodukteverordnung (AS 2014 2755),
+zuletzt geändert am 15. September 2015 (AS 2015 3073)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Im Sinne dieses Kapitels bezeichnet der Ausdruck «Konformitätsbewertungsstellen»
 die Behörden der Europäischen Union und die zuständigen Behörden der EUMitgliedstaaten und der Schweiz, welche für die Anwendung der in Abschnitt I
 aufgeführten Rechtsvorschriften verantwortlich sind.
 Die Kontaktdaten der zuständigen Behörden der Vertragsparteien finden sich auf
 den nachstehenden Websites.
-
-94
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
 
 Europäische Union
 Biozide:
@@ -4861,15 +6098,19 @@ http://ec.europa.eu/environment/chemicals/biocides/regulation/comp_authori
 ties_en.htm
 
 –
+116
 
 www.echa.europa.eu/regulations/biocidal-products-regulation
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 
 Schweiz
 Bundesamt für Gesundheit, Anmeldestelle Chemikalien
 www.bag.admin.ch/biocide
 
-Abschnitt III
-Zusätzliche Bestimmungen
+Abschnitt III Zusätzliche Bestimmungen
 1. Änderungen der Rechts- und Verwaltungsvorschriften in Abschnitt I
 Unbeschadet des Artikels 12 Absatz 2 dieses Abkommens notifiziert die Europäische Union der Schweiz die gemäss der Verordnung (EU) Nr. 528/2012 nach dem
 10.10.2014 erlassenen Durchführungsrechtsakte und delegierten Rechtsakte der
@@ -4899,17 +6140,8 @@ Die Antragsteller nutzen nach Artikel 71 Absatz 3 das Register für Biozidproduk
 Angaben im Rahmen aller Verfahren. Ein Antragsteller muss nicht in der
 Europäischen Union oder in der Schweiz niedergelassen sein.
 
-95
-
-0.946.526.81
-
-Aussenhandel
-
 Die nachstehenden Verfahren der BPV sowie der Durchführungsrechtsakte und der
 delegierten Rechtsakte sind zwischen den Vertragsparteien anwendbar:
-
-96
-
 –
 
 die Kapitel II und III sowie die delegierte Verordnung (EU) Nr. 1062/2014
@@ -4918,6 +6150,12 @@ der Kommission in Bezug auf die Genehmigung von Wirkstoffen. Antragstellern steh
 –
 
 Artikel 27 im Hinblick auf nach dem vereinfachten Zulassungsverfahren zugelassenen Biozidprodukte
+
+117
+
+0.946.526.81
+
+Aussenhandel
 
 –
 
@@ -4981,16 +6219,18 @@ sie die geeigneten Massnahmen treffen und wird die Kommission unter Angabe ihrer
 wird die Angelegenheit an den Gemeinsamen Ausschuss verwiesen, der
 dann über das angemessene Vorgehen entscheidet.
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 3. Informationsaustausch
 In Übereinstimmung mit Artikel 9 des Abkommens tauschen die Vertragsparteien
 insbesondere die erforderlichen Informationen zur Koordinierung der Verfahren
 unter diesem Kapitel aus, wie dies Artikel 71 der BPV vorsieht.
 Ausser in Fällen, in denen die Durchführungsverordnung (EU) Nr. 414/2013 der
-Kommission gilt, lehnt die Schweiz nach Artikel 29 Absatz 4 der BPV die Bewertung des Antrags ab, wenn eine andere zuständige Behörde einen Antrag für ein und
+Kommission gilt, lehnt die Schweiz nach Artikel 29 Absatz 4 der BPV die Bewer118
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+tung des Antrags ab, wenn eine andere zuständige Behörde einen Antrag für ein und
 dasselbe Biozidprodukt prüft oder dieses bereits zugelassen hat.
 Die Vertragsparteien vereinbaren, dass die zuständigen Behörden die Zulassungen
 sowie andere Beschlüsse bezüglich der Anwendung dieses Kapitels dem Antragsteller im Gebiet der anderen Vertragspartei direkt notifizieren dürfen.
@@ -5022,18 +6262,18 @@ sich an diesen Aktivitäten beteiligen, dividiert. Der so erhaltene prozentuale 
 wird auf den Zuschuss der Union nach Artikel 78 Absatz 1 Buchstabe a der BPV
 angewandt und so der Finanzbeitrag der Schweiz ermittelt.
 2. Der Finanzbeitrag wird in Euro gezahlt.
-
-97
-
-0.946.526.81
-
-Aussenhandel
-
 3. Die Schweiz zahlt ihren Finanzbeitrag spätestens 45 Tage nach Erhalt der Zahlungsaufforderung. Bei Zahlungsverzug werden der Schweiz ab dem Fälligkeitstag
 Verzugszinsen für den ausstehenden Betrag berechnet. Als Zinssatz wird der von der
 Europäischen Zentralbank für ihre Hauptrefinanzierungsgeschäfte zugrunde gelegte
 und am ersten Kalendertag des Fälligkeitsmonats geltende, im Amtsblatt der Europäischen Union, Reihe C, veröffentlichte Zinssatz zuzüglich 1,5 Prozentpunkten
 angewandt.
+
+119
+
+0.946.526.81
+
+Aussenhandel
+
 4. Der Finanzbeitrag der Schweiz wird angepasst, wenn der Zuschuss der Europäischen Union aus dem Gesamthaushaltsplan der Europäischen Union, auf den sich
 Artikel 78 Absatz 1 Buchstabe a der BPV bezieht, nach den Artikeln 26, 27 oder 41
 der Verordnung (EU, Euratom) Nr. 966/2012 des Europäischen Parlaments und des
@@ -5054,7 +6294,7 @@ Sofern die Schweiz den einschlägigen Besitzstand der Union oder entsprechende
 Massnahmen im Rahmen des Kapitels über Biozidprodukte angenommen hat, und
 um die wirksame Anwendung und Durchführung des Kapitels über Biozidprodukte
 in Anhang 1 des Abkommens zu gewährleisten, konsultiert die Kommission – im
-Einklang mit der Erklärung des Rates zur Teilnahme der Schweiz an den Ausschüssen32 und mit Artikel 100 des Abkommens über den Europäischen Wirtschaftsraum
+Einklang mit der Erklärung des Rates zur Teilnahme der Schweiz an den Ausschüssen36 und mit Artikel 100 des Abkommens über den Europäischen Wirtschaftsraum
 – schweizerische Sachverständige bei der Ausarbeitung jener Massnahmenentwürfe,
 die anschliessend dem nach Artikel 82 der Verordnung (EU) Nr. 528/2012 zur
 Unterstützung der Kommission bei der Ausübung ihrer Durchführungsbefugnisse
@@ -5062,10 +6302,14 @@ eingesetzten Ausschuss zu unterbreiten sind.
 Die Kommission merkt ferner an, dass der Vorsitz des nach Artikel 82 der Verordnung (EU) Nr. 528/2012 eingesetzten Ausschusses auf Antrag eines Mitglieds oder
 nach eigenem Ermessen beschliessen kann, dass insbesondere in Fällen, die für die
 Schweiz unmittelbar relevant sind, zu spezifischen Fragen schweizerische Sachverständige gehört werden.
+Die Kommission weist ferner darauf hin, dass die schweizerischen Sachverständigen
+zur Mitarbeit in der Gruppe zuständiger Behörden für die Durchführung der Biozidprodukte-Verordnung, welche die Kommission bei der einheitlichen Durchführung
+der Verordnung (EU) Nr. 528/2012 unterstützt, und, soweit erforderlich, im Ausschuss nach Artikel 75 der Verordnung (EU) Nr. 528/2012 sowie in der Koordinierungsgruppe nach Artikel 35 der Verordnung (EU) Nr. 528/2012 in Fragen, die das
+Kapitel über Biozidprodukte betreffen, eingeladen sind.
 
-32
+36
 
-98
+120
 
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen (ABl. L 114 vom 30.4.2002,
 S. 429).
@@ -5074,14 +6318,8 @@ Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-Die Kommission weist ferner darauf hin, dass die schweizerischen Sachverständigen
-zur Mitarbeit in der Gruppe zuständiger Behörden für die Durchführung der Biozidprodukte-Verordnung, welche die Kommission bei der einheitlichen Durchführung
-der Verordnung (EU) Nr. 528/2012 unterstützt, und, soweit erforderlich, im Ausschuss nach Artikel 75 der Verordnung (EU) Nr. 528/2012 sowie in der Koordinierungsgruppe nach Artikel 35 der Verordnung (EU) Nr. 528/2012 in Fragen, die das
-Kapitel über Biozidprodukte betreffen, eingeladen sind.
-
 Kapitel 19 Seilbahnen
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen des Artikels 1 Absatz 2
 Europäische
 Union
@@ -5098,22 +6336,14 @@ Bundesgesetz vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung (AS 200
 Verordnung vom 21. Dezember 2006 über Seilbahnen zur Personenbeförderung (AS 2007 39), zuletzt geändert am 11. Juni 2010
 (AS 2010 2749)
 
-Abschnitt II
-Konformitätsbewertungsstellen
+Abschnitt II Konformitätsbewertungsstellen
 Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
 Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
 Abkommens aufgestellt und fortgeschrieben.
 
-Abschnitt III
-Bennenende Behörden
+Abschnitt III Bennenende Behörden
 Die Liste der von den Vertragsparteien bekanntgegebenen benennenden Behörden
 wird von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und fortgeschrieben.
-
-99
-
-0.946.526.81
-
-Aussenhandel
 
 Abschnitt IV
 Besondere Grundsätze für die Benennung der
@@ -5122,11 +6352,17 @@ Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
 Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
 sowie die in Anhang VIII der Richtlinie 2000/9/EG festgelegten Kriterien.
 
-Abschnitt V
-Zusätzliche Bestimmungen
+Abschnitt V Zusätzliche Bestimmungen
 1. Informationsaustausch
 Im Einklang mit den Artikeln 9 und 12 dieses Abkommens tauschen die Vertragsparteien die für eine ordnungsgemässe Umsetzung dieses Kapitels erforderlichen
 Informationen aus.
+
+121
+
+0.946.526.81
+
+Aussenhandel
+
 Die zuständigen Behörden in der Schweiz und in den Mitgliedstaaten sowie die
 Europäische Kommission tauschen insbesondere die in den Artikeln 11 und 14 der
 Richtlinie 2000/9/EG genannten Informationen aus.
@@ -5147,91 +6383,275 @@ Rechtsvorschriften zuständig sind.
 Jede Vertragspartei informiert die andere Vertragspartei über ihre Aktivitäten im
 Bereich der Marktüberwachung im Rahmen der einschlägigen Einrichtungen.
 
-100
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
 Kapitel 20 Explosivstoffe für zivile Zwecke
-Abschnitt I
-Rechts- und Verwaltungsvorschriften
+Abschnitt I Rechts- und Verwaltungsvorschriften
 Bestimmungen im Sinne des Artikels 1 Absatz 2
 Europäische
 Union
 
-Schweiz
+37
+
+122
 
 1.
 
-Richtlinie 93/15/EWG des Rates vom 5. April 1993 zur
-Harmonisierung der Bestimmungen über das Inverkehrbringen und die Kontrolle von Explosivstoffen für zivile Zwecke
-(in der Fassung von ABl. L 121 vom 15.5.1993, S. 20,
-berichtigt in ABl. L 79 vom 7.4.1995, S. 34 (ES, DA, DE,
-EL, EN, FR, IT, NL, PT, FI, SV) und in ABl. L 59 vom
-1.3.2006, S. 43 (DE)33, im Folgenden «Richtlinie
-93/15/EWG»
+Richtlinie 2014/28/EU des Europäischen Parlaments und des
+Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung auf
+dem Markt und die Kontrolle von Explosivstoffen für zivile
+Zwecke (ABl. L 96 vom 29.3.2014, S. 1)37
 
 2.
 
 Richtlinie 2008/43/EG der Kommission vom 4. April 2008
 zur Einführung eines Verfahrens zur Kennzeichnung und
-Rückverfolgung von Explosivstoffen für zivile Zwecke
-gemäss der Richtlinie 93/15/EWG des Rates (ABl. L 94 vom
-5.4.2008, S. 8), geändert mit Richtlinie 2012/4/EU der
+Rückverfolgung von Explosivstoffen für zivile Zwecke gemäss der Richtlinie 93/15/EWG des Rates (ABl. L 94 vom
+5.4.2008, S. 8), geändert durch die Richtlinie 2012/4/EU der
 Kommission (ABl. L 50 vom 23.2.2012, S. 18), im Folgenden «Richtlinie 2008/43/EG»
+
+Dieses Kapitel gilt nicht für Explosivstoffe, die nach nationalem Recht für die Streitkräfte
+oder die Polizei bestimmt sind, und auch nicht für pyrotechnische Gegenstände und Munition.
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 3.
 
+Schweiz
+
+0.946.526.81
+
 Entscheidung 2004/388/EG der Kommission vom 15. April
-2004 über ein Begleitformular für die innergemeinschaftliche Verbringung von Explosivstoffen (ABl. L 120 vom
+2004 über ein Begleitformular für die innergemeinschaftliche
+Verbringung von Explosivstoffen (ABl. L 120 vom
 24.4.2004, S. 43), geändert mit Beschluss 2010/347/EU der
 Kommission (ABl. L 155 vom 22.6.2010, S. 54), im Folgenden «Entscheidung 2004/388/EG»
 
-100. Bundesgesetz vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz), zuletzt geändert am 12. Juni
-2009 (AS 2010 2617)
+100. Bundesgesetz vom 25. März 1977 über explosionsgefährliche
+Stoffe (Sprengstoffgesetz, SprstG), zuletzt geändert am
+12. Juni 2009 (AS 2010 2617)
 101. Verordnung vom 27. November 2000 über explosionsgefährliche Stoffe (Sprengstoffverordnung), zuletzt geändert am
-21.9.2012 (AS 2012 5315)
+25. November 2015 (AS 2016 247)
+102. Verordnung vom 17. Juni 1996 über das schweizerische
+Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen
+(AS 1996 1904), zuletzt geändert am 25. November 2015
+(AS 2016 261)
 
 Abschnitt II
+
 Konformitätsbewertungsstellen
+
 Die Liste der Konformitätsbewertungsstellen wird von dem nach Artikel 10 dieses
 Abkommens eingesetzten Ausschuss nach dem Verfahren des Artikels 11 dieses
 Abkommens aufgestellt und fortgeschrieben.
 
-33
+Abschnitt III
 
-Dieses Kapitel gilt nicht für Explosivstoffe die nach nationalem Recht für die Streitkräfte
-oder die Polizei bestimmt sind, und auch nicht für pyrotechnische Gegenstände und Munition.
+Benennende Behörden
 
-101
+Die Liste der von den Vertragsparteien notifizierten benennenden Behörden wird
+von dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
+fortgeschrieben.
+
+Abschnitt IV
+Besondere Grundsätze für die Benennung
+der Konformitätsbewertungsstellen
+Für die Benennung der Konformitätsbewertungsstellen beachten die benennenden
+Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
+sowie die in Kapitel 5 der Richtlinie 2014/28/EG festgelegten Kriterien.
+
+123
 
 0.946.526.81
 
 Aussenhandel
 
-Abschnitt III
-Benennende Behörden
-Die von den Vertragsparteien notifizierte Liste der benennenden Behörden wird von
-dem nach Artikel 10 dieses Abkommens eingesetzten Ausschuss aufgestellt und
-fortgeschrieben.
-
-Abschnitt IV
-Besondere Grundsätze für die Benennung der
-Konformitätsbewertungsstellen
-Bei der Benennung der Konformitätsbewertungsstellen beachten die benennenden
-Behörden die in Anhang 2 dieses Abkommens enthaltenen allgemeinen Grundsätze
-sowie die in der Richtlinie 93/15/EWG Artikel 6 Absatz 2 sowie Anhang III festgelegten Kriterien.
-
 Abschnitt V
-Zusätzliche Bestimmungen
-1. Kennzeichnung von Produkten
+Zusätzlichen Bestimmungen
+1. Wirtschaftsakteure
+1.1. Spezifische Pflichten der Wirtschaftsakteure im Einklang
+mit den Rechtsvorschriften im Abschnitt I
+Im Einklang mit den in Abschnitt I aufgeführten Rechtsvorschriften unterliegen
+Wirtschaftsakteure mit Sitz in der EU oder in der Schweiz den gleichen Pflichten.
+Zur Vermeidung einer unnötigen Doppelung der Pflichten gelten folgende Bestimmungen:
+a)
+
+für die Zwecke der Pflichten gemäss Artikel 5 Absatz 5 Buchstabe b und Artikel 7 Absatz 3 der Richtlinie 2014/28/EU und den entsprechenden schweizerischen Bestimmungen genügt die Angabe des Namens, des eingetragenen
+Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Herstellers. Falls der Hersteller nicht in der Europäischen Union oder in der
+Schweiz ansässig ist, genügt die Angabe des Namens, des eingetragenen
+Handelsnamens oder der eingetragenen Handelsmarke sowie der Kontaktanschrift eines im Gebiet der Europäischen Union oder der Schweiz ansässigen
+Einführers;
+
+b)
+
+für die Zwecke der Pflichten gemäss Artikel 5 Absatz 3 und Artikel 7 Absatz 7 der Richtlinie 2014/28/EU und den entsprechenden schweizerischen
+Bestimmungen genügt es, wenn der im Gebiet der Europäischen Union oder
+der Schweiz ansässige Hersteller die technischen Unterlagen und die EUKonformitätserklärung bzw. gegebenenfalls die Konformitätsbescheinigung
+zehn Jahre lang, gerechnet vom Inverkehrbringen des Explosivstoffs in der
+Europäischen Union oder in der Schweiz, aufbewahrt. In den Fällen, in denen der Hersteller nicht in der Europäischen Union oder in der Schweiz ansässig ist, genügt es, wenn der in der Europäischen Union oder in der
+Schweiz ansässige Einführer eine Kopie der EU-Konformitätserklärung,
+bzw. gegebenenfalls der Konformitätsbescheinigung, zur Vorlage bei den
+Marktüberwachungsbehörden zur Verfügung hält und sicherstellt, dass die
+technischen Unterlagen diesen Behörden auf Verlangen in einem Zeitraum
+von zehn Jahren, gerechnet vom Inverkehrbringen des Explosivstoffs in der
+Europäischen Union oder in der Schweiz, zur Verfügung gestellt werden
+können.
+
+1.2. Bevollmächtigter
+Für die Zwecke der Pflichten gemäss Artikel 6 Absatz 2 der Richtlinie 2014/28/EU
+und den entsprechenden schweizerischen Bestimmungen bezeichnet der Ausdruck
+«Bevollmächtigter» jede in der Europäischen Union oder in der Schweiz ansässige
+natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde,
+im Einklang mit Artikel 6 Absatz 1 der Richtlinie 2014/28/EU oder den entsprechenden schweizerischen Bestimmungen in seinem Namen Aufgaben wahrzunehmen.
+124
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+1.3. Zusammenarbeit mit den Marktüberwachungsbehörden
+Die zuständige nationale Marktüberwachungsbehörde eines Mitgliedstaates der
+Europäischen Union oder der Schweiz kann, auf begründeten Antrag, die einschlägigen Wirtschaftsakteure in der Europäischen Union und in der Schweiz darum
+ersuchen, alle zum Nachweis der Konformität eines Produkts mit den Rechtsvorschriften in Abschnitt I erforderlichen Informationen und Unterlagen bereitzustellen.
+Die Behörde kann den im Gebiet der anderen Vertragspartei ansässigen Wirtschaftsakteur direkt oder mit Unterstützung der zuständigen nationalen Marktüberwachungsbehörde der anderen Vertragspartei kontaktieren. Sie kann Hersteller, oder
+gegebenenfalls Bevollmächtigte und Einführer darum ersuchen, die Unterlagen in
+einer für die Behörde verständlichen Sprachfassung vorzulegen. Sie kann die Wirtschaftsakteure um Mitarbeit bei allen Massnahmen ersuchen, die zur Abwendung
+von Gefahren ergriffen werden, welche von dem Produkt ausgehen.
+
+2. Erfahrungsaustausch
+Die benennenden Behörden der Schweiz können an dem Erfahrungsaustausch zwischen den nationalen Behörden der Mitgliedstaaten nach Artikel 39 der Richtlinie 2014/28/EU teilnehmen.
+
+3. Koordinierung der Konformitätsbewertungsstellen
+Die benannten Konformitätsbewertungsstellen der Schweiz können sich am Koordinierungs- und Kooperationsmechanismus im Sinne des Artikels 40 der Richtlinie 2014/28/EG direkt oder über benannte Bevollmächtigte beteiligen.
+
+4. Amtshilfe der Marktüberwachungsbehörden
+Im Einklang mit Artikel 9 Absatz 1 des Abkommens gewährleisten die Vertragsparteien eine wirksame Zusammenarbeit und einen Informationsaustausch zwischen
+ihren Marktüberwachungsbehörden. Die Marktüberwachungsbehörden der Mitgliedstaaten und der Schweiz pflegen eine Zusammenarbeit und einen Informationsaustausch. Sie leisten einander in angemessenem Umfang Amtshilfe, indem sie Informationen oder Unterlagen zu den in einem Mitgliedstaat oder in der Schweiz
+ansässigen Wirtschaftsakteuren bereitstellen.
+
+5. Verfahren für die Behandlung von Explosivstoffen, die ein nicht
+auf das nationale Hoheitsgebiet beschränktes Risiko darstellen
+Sind die Marktüberwachungsbehörden eines Mitgliedstaats oder der Schweiz tätig
+geworden oder haben sie die begründete Annahme, dass ein Explosivstoff im Sinne
+dieses Kapitels eine Gefahr für die Gesundheit oder Sicherheit von Menschen, für
+Güter oder für die Umwelt im Sinne der Richtlinie 2014/28/EU beziehungsweise der
+einschlägigen schweizerischen Rechtsvorschriften darstellt, und sind sie ferner der
+125
+
+0.946.526.81
+
+Aussenhandel
+
+Auffassung, dass sich die Nichtkonformität nicht auf ihr Hoheitsgebiet beschränkt,
+so unterrichten sie die Kommission, die übrigen Mitgliedstaaten und die Schweiz
+nach Artikel 12 Absatz 4 dieses Abkommens unverzüglich:
+–
+
+über die Ergebnisse der Bewertung und über die Massnahmen, zu denen sie
+die betreffenden Wirtschaftsakteure verpflichtet haben;
+
+–
+
+über alle geeigneten vorläufigen Massnahmen, die darauf abstellen, das Inverkehrbringen der Explosivstoffe auf ihrem heimischen Markt zu untersagen oder zu beschränken, die Explosivstoffe zurückzunehmen oder zurückzurufen, falls der betreffende Wirtschaftsakteur keine angemessenen
+Korrekturmassnahmen ergreift.
+
+Diese Informationen müssen alle verfügbaren Angaben enthalten, insbesondere
+Angaben zur Identifizierung des nichtkonformen Explosivstoffs, zu seinem Ursprung, zur Art der angeblichen Nichtkonformität und zu der von dem Explosivstoff
+ausgehenden Gefahr; ferner sind die Art und Dauer der ergriffenen nationalen Massnahmen und die von dem betreffenden Wirtschaftsakteur vorgebrachten Argumente
+anzugeben. Insbesondere ist anzugeben, ob die Nichtkonformität darauf zurückzuführen ist:
+–
+
+dass der Explosivstoff die Anforderungen hinsichtlich der Gesundheit oder
+der Sicherheit von Menschen oder hinsichtlich des Schutzes von Gütern oder
+der Umwelt und der Sicherheit im Sinne der einschlägigen Rechtsvorschriften des Abschnitts I nicht erfüllt; oder
+
+–
+
+dass Mängel in den harmonisierten Normen, auf die in den betreffenden
+Rechtsvorschriften des Abschnitts I verwiesen wird, festzustellen sind.
+
+Die Schweiz oder die Mitgliedstaaten teilen der Kommission und den anderen
+nationalen Behörden unverzüglich alle ihrerseits erlassenen Massnahmen mit, ferner
+alle ihnen gegebenenfalls vorliegenden Zusatzinformationen bezüglich der Nichtkonformität des betreffenden Explosivstoffs.
+Die Mitgliedstaaten und die Schweiz gewährleisten, dass unverzüglich geeignete
+restriktive Massnahmen hinsichtlich des betreffenden Explosivstoffs getroffen
+werden, wie etwa die Rücknahme eines Explosivstoffs von ihrem Markt.
+
+6. Schutzklauselverfahren im Fall von Einwänden gegen nationale
+Massnahmen
+Sollte ein Mitgliedstaat oder die Schweiz mit einer notifizierten nationalen Massnahme gemäss Absatz 5 nicht einverstanden sein, so setzt er beziehungsweise sie
+innerhalb von drei Monaten nach Erhalt der Informationen die Europäische Kommission über seine beziehungsweise ihre Einwände in Kenntnis.
+Hat ein Mitgliedstaat oder die Schweiz nach Abschluss des Verfahrens gemäss
+Absatz 5 Einwände gegen eine Massnahme der Schweiz oder eines Mitgliedstaats
+erhoben oder ist die Kommission der Auffassung, dass eine nationale Massnahme
+nicht mit den einschlägigen Rechtsvorschriften nach Abschnitt I vereinbar ist, konsultiert die Europäische Kommission unverzüglich die Mitgliedstaaten, die Schweiz
+und, über die schweizerischen Behörden, den beziehungsweise die betroffenen
+126
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
+
+Wirtschaftsakteur(e). Sie nimmt eine Evaluierung der nationalen Massnahme vor,
+um festzustellen, ob diese gerechtfertigt ist oder nicht.
+Lautet das Ergebnis, dass die nationale Massnahme:
+–
+
+gerechtfertigt ist, so ergreifen alle Mitgliedstaaten und die Schweiz die erforderlichen Massnahmen, um zu gewährleisten, dass der nichtkonforme
+Explosivstoff zurückgenommen wird, und unterrichten die Kommission entsprechend;
+
+–
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die betreffende Massnahme zurück.
+
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+7. Konforme Produkte, die ein Risiko darstellen
+Gelangt ein Mitgliedstaat oder die Schweiz zu der Auffassung, dass ein von einem
+Wirtschaftsakteur auf dem Markt der EU und der Schweiz bereitgestellter Explosivstoff zwar mit den in Abschnitt I dieses Kapitels aufgeführten Rechtsvorschriften
+konform ist, jedoch eine Gefahr für die Gesundheit oder Sicherheit von Menschen,
+für Güter oder für die Umwelt darstellt, so ergreifen sie alle geeigneten Massnahmen
+und unterrichten die Kommission, die übrigen Mitgliedstaaten und die Schweiz
+unverzüglich. Aus diesen Informationen gehen alle verfügbaren Angaben hervor,
+insbesondere die zur Identifizierung des betreffenden Explosivstoffs erforderlichen
+Daten sowie Daten zu seinem Ursprung, seiner Lieferkette, zur Art des Risikos
+sowie zur Art und Dauer der ergriffenen nationalen Massnahmen.
+Die Kommission konsultiert unverzüglich die Mitgliedstaaten und die Schweiz,
+sowie über die schweizerischen Behörden die betroffenen Wirtschaftsakteure; ausserdem nimmt sie eine Beurteilung der nationalen Massnahme vor, um zu befinden,
+ob die nationale Massnahme gerechtfertigt ist oder nicht, und um gegebenenfalls
+geeignete Massnahmen vorzuschlagen.
+Eine Vertragspartei kann die Angelegenheit gemäss Absatz 8 an den nach Artikel 10
+dieses Abkommens eingesetzten Ausschuss weiterleiten.
+
+8. Schutzklausel bei andauernder Uneinigkeit zwischen
+den Vertragsparteien
+Besteht eine Meinungsverschiedenheit zwischen den Vertragsparteien über die
+betreffenden Massnahmen nach den Absätzen 6 und 7, so wird die Angelegenheit an
+den Ausschuss verwiesen; dieser entscheidet über ein angemessenes Vorgehen, was
+die Möglichkeit einschliesst, ein Sachverständigengutachten anfertigen zu lassen.
+Kommt der Ausschuss zu dem Ergebnis, dass die Massnahme:
+a)
+
+gerechtfertigt ist, so ergreifen die Vertragsparteien die erforderlichen Massnahmen, um sicherzustellen, dass das Produkt vom Markt genommen wird;
+
+127
+
+0.946.526.81
+b)
+
+Aussenhandel
+
+ungerechtfertigt ist, so nimmt der betreffende Mitgliedstaat beziehungsweise
+die Schweiz die Massnahme zurück.»
+
+9. Kennzeichnung von Produkten
 Beide Parteien stellen sicher, dass die Unternehmen des Explosivstoffsektors, die
 Explosivstoffe herstellen oder einführen oder Sprengzünder bauen, auf den Explosivstoffen und auf jeder kleinsten Verpackungseinheit eine eindeutige Kennzeichnung anbringen. Wenn ein Explosivstoff weiteren Verarbeitungsprozessen unterzogen wird, muss der Hersteller den Explosivstoff nicht mit einer neuen eindeutigen
 Kennzeichnung versehen, ausser wenn die ursprüngliche eindeutige Kennzeichnung
 nach der Richtlinie 2008/43/EG und/oder nach der Sprengstoffverordnung nicht
 mehr vorhanden ist.
-Die eindeutige Kennzeichnung umfasst die Komponenten gemäss des Anhangs der
+Die eindeutige Kennzeichnung umfasst die Komponenten gemäss dem Anhang der
 Richtlinie 2008/43/EG und des Anhangs 14 der Sprengstoffverordnung; sie wird von
 den beiden Vertragsparteien anerkannt.
 Die Unternehmen des Explosivstoffsektors und/oder die Hersteller bekommen von
@@ -5239,128 +6659,124 @@ der nationalen Behörde des jeweiligen Mitgliedstaats beziehungsweise der Schwei
 je nachdem, wo sie niedergelassen sind, einen dreistelligen Code zugewiesen. Dieser
 dreistellige Code wird von beiden Vertragsparteien anerkannt, sofern der Herstellungsort oder der Hersteller auf dem Gebiet einer Vertragspartei angesiedelt ist.
 
-2. Bestimmungen über die Kontrolle der Verbringung von
+10. Bestimmungen über die Kontrolle der Verbringung von
 Explosivstoffen zwischen der Europäischen Union und der Schweiz
-1. Die Verbringung von unter dieses Kapitel fallenden Explosivstoffen zwischen
-der Europäischen Union und der Schweiz darf nur nach dem Verfahren der nachstehenden Absätze erfolgen.
-2. Kontrollen aufgrund unionsrechtlicher oder einzelstaatlicher Rechtsvorschriften
-bei der unter Abschnitt V.2 fallenden Verbringung von Explosivstoffen finden nur
+1.
 
-102
+Die Verbringung von unter dieses Kapitel fallenden Explosivstoffen zwischen der Europäischen Union und der Schweiz darf nur nach dem Verfahren der nachstehenden Absätze erfolgen.
+
+2.
+
+Zur Verbringung von Explosivstoffen muss der Empfänger eine Genehmigung von der zuständigen Behörde des Bestimmungsorts erhalten. Die zuständige Behörde überprüft, ob der Empfänger zum Erwerb von Explosivstoffen rechtlich befugt ist und ob er über die erforderlichen Erlaubnisse
+oder Genehmigungen verfügt. Jede Durchfuhr von Explosivstoffen durch
+das Hoheitsgebiet eines oder mehrerer Mitgliedstaaten oder der Schweiz ist
+deren zuständigen Behörden durch den für die Durchfuhr verantwortlichen
+Wirtschaftsakteur zu melden, der die vorherige Genehmigung des betreffenden Durchfuhrmitgliedstaats bzw. der Schweiz einzuholen hat.
+
+3.
+
+Ist ein Mitgliedstaat oder die Schweiz der Ansicht, dass sich in Zusammenhang mit der Überprüfung der Befugnis zum Erwerb gemäss Absatz 3 ein
+Problem stellt, so übermittelt der Mitgliedstaat oder die Schweiz die diesbezüglichen verfügbaren Informationen der Europäischen Kommission, die die
+anderen Mitgliedstaaten und die Schweiz über den nach Artikel 13 dieses
+Abkommens eingesetzten Ausschuss entsprechend unterrichtet.
+
+128
 
 Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
 
-im Rahmen der üblichen Kontrollen statt, die im gesamten Gebiet der Europäischen
-Union oder der Schweiz ohne Diskriminierung durchgeführt werden.
-3. Zur Verbringung von Explosivstoffen muss der Empfänger eine Genehmigung
-von der zuständigen Behörde des Bestimmungsorts erhalten. Die zuständige Behörde überprüft, ob der Empfänger zum Erwerb von Explosivstoffen rechtlich befugt ist
-und ob er über die erforderlichen Erlaubnisse oder Genehmigungen verfügt. Die
-Durchfuhr von Explosivstoffen durch das Hoheitsgebiet eines oder mehrerer Mitgliedstaaten oder der Schweiz ist deren zuständigen Behörden durch den für die
-Verbringung Verantwortlichen zu melden; die Durchfuhr bedarf der Genehmigung
-dieser Behörden.
-4. Ist ein Mitgliedstaat oder die Schweiz der Ansicht, dass sich in Zusammenhang
-mit der Überprüfung der Befugnis zum Erwerb gemäss Absatz 3 ein Problem stellt,
-so übermittelt der Mitgliedstaat oder die Schweiz die diesbezüglichen verfügbaren
-Informationen der Europäischen Kommission, die den in Artikel 13 der Richtlinie 93/15/EWG vorgesehenen Ausschuss unverzüglich damit befasst. Die Europäische Kommission benachrichtigt die Schweiz entsprechend über den nach Artikel 10
-dieses Abkommens eingesetzten Ausschuss.
-5. Genehmigt die zuständige Behörde des Bestimmungsorts die Verbringung, so
-stellt sie dem Empfänger ein Dokument aus, das sämtliche in Absatz 7 genannten
-Angaben enthält. Dieses Dokument begleitet die Explosivstoffe bis zu ihrem vorgesehenen Bestimmungsort. Das Dokument ist den zuständigen Behörden auf Verlangen vorzulegen. Der Empfänger hat eine Kopie des Dokuments aufzubewahren und
-der zuständigen Behörde des Bestimmungsorts auf Verlangen zur Einsichtnahme
-vorzulegen.
-6. Ist die zuständige Behörde eines Mitgliedstaats oder der Schweiz der Auffassung,
-dass besondere Anforderungen an die Sicherheit der rechtmässigen Verwendung
-nach Absatz 5 nicht erforderlich sind, so kann die Verbringung von Explosivstoffen
-im jeweiligen Hoheitsgebiet oder in einem Teil davon ohne die vorherige Information gemäss Absatz 7 erfolgen. In einem solchen Fall erteilt die zuständige Behörde
-des Bestimmungsorts eine Genehmigung der Verbringung, die für einen bestimmten
-Zeitraum gültig ist, jedoch jederzeit im Wege einer begründeten Entscheidung
-ausgesetzt oder zurückgezogen werden kann. In dem in Absatz 5 genannten Dokument, das die Explosivstoffe bis zu deren Bestimmungsort begleitet, wird in diesem
-Fall nur die genannte Genehmigung erwähnt.
-7. Sind bei der Verbringung von Explosivstoffen spezielle Kontrollen erforderlich,
-mit denen festgestellt werden kann, ob die Verbringung besonderen Anforderungen
-an die Sicherheit der rechtmässigen Verwendung im Hoheitsgebiet eines Mitgliedstaats oder der Schweiz oder in einem Teil davon entspricht, so übermittelt der
-Empfänger der zuständigen Behörde des Bestimmungsortes vor der Verbringung
-folgende Informationen:
-–
+4.
 
-Name und Anschrift der betreffenden Unternehmer; diese Angaben müssen
-hinreichend detailliert sein, damit einerseits Verbindung mit diesen Unternehmern aufgenommen und andererseits festgestellt werden kann, ob die betreffenden Personen amtlich befugt sind, die Sendung entgegenzunehmen;
+Genehmigt die zuständige Behörde des Empfängers im Mitgliedstaat oder in
+der Schweiz die Verbringung, so stellt sie dem Empfänger ein Dokument
+aus, das sämtliche in Artikel 10 Absatz 5 genannten Angaben enthält. Dieses
+Dokument begleitet die Explosivstoffe bis zu ihrem vorgesehenen Bestimmungsort. Das Dokument ist den zuständigen Behörden jederzeit auf Verlangen vorzulegen. Der Empfänger hat eine Kopie dieses Dokuments aufzubewahren und der zuständigen Behörde des Empfängers im Mitgliedstaat auf
+Verlangen zur Einsichtnahme vorzulegen.
 
-–
+5.
+
+Sind bei der Verbringung von Explosivstoffen spezielle Kontrollen erforderlich, mit denen festgestellt werden kann, ob die Verbringung besonderen
+Anforderungen an die Sicherheit der rechtmässigen Verwendung im Hoheitsgebiet eines Mitgliedstaats oder der Schweiz oder in einem Teil davon
+entspricht, so übermittelt der Empfänger der zuständigen Behörde des Empfängers im Mitgliedstaat oder in der Schweiz vor der Verbringung folgende
+Informationen:
+a)
+
+Name und Anschrift der betreffenden Wirtschaftsakteure;
+
+b)
 
 Anzahl und Menge der verbrachten Explosivstoffe;
-103
 
-0.946.526.81
+c)
 
-Aussenhandel
+eine vollständige Beschreibung des Explosivstoffs sowie Angaben zu
+dessen Identifizierung einschliesslich der Identifikationsnummer der
+Vereinten Nationen;
 
-–
+d)
 
-eine vollständige Beschreibung des Explosivstoffs sowie Angaben zu dessen
-Identifizierung einschliesslich der Identifikationsnummer der Vereinten Nationen;
+Angaben zur Einhaltung der Bedingungen für das Inverkehrbringen,
+sofern die Erzeugnisse in den Verkehr gebracht werden;
 
-–
+e)
 
-Angaben zur Einhaltung der Bedingungen für das Inverkehrbringen, sofern
-die Erzeugnisse in den Verkehr gebracht werden;
+Transportart und -strecke;
 
-–
-
-Transportart und –strecke;
-
-–
+f)
 
 vorgesehener Abfahrts- und Ankunftstermin;
 
-–
+g)
 
 erforderlichenfalls die genauen Übergangsstellen zwischen den Mitgliedstaaten oder zwischen einem Mitgliedstaat und der Schweiz.
 
-Die zuständigen Behörden des Bestimmungsorts prüfen die Bedingungen, unter
-denen die Verbringung stattfinden soll; diese Prüfung erfolgt insbesondere im Hinblick auf die besonderen Anforderungen an die Sicherheit der rechtmässigen Verwendung. Entsprechen die Explosivstoffe den besonderen Anforderungen an die
-Sicherheit der rechtmässigen Verwendung, so wird die Verbringung genehmigt. Bei
-einer Durchfuhr durch das Hoheitsgebiet anderer Mitgliedstaaten oder der Schweiz
-prüfen und genehmigen diese Staaten die transportbezogenen Informationen entsprechend.
-8. Unbeschadet der normalen Kontrollen, die der Abgangsstaat in seinem Hoheitsgebiet gemäss dieser Richtlinie durchführt, übermitteln die Empfänger oder die
-Unternehmer den zuständigen Behörden des Abgangsstaats sowie des Durchfuhrstaats auf Antrag alle ihnen zur Verfügung stehenden sachdienlichen Informationen
-über die Verbringung von Explosivstoffen.
-9. Kein Lieferant darf Explosivstoffe verbringen, solange der Empfänger nicht die
-nach den Absätzen 3, 5, 6 und 7 hierfür erforderlichen Genehmigungen erhalten hat.
-10. Wird eine Massnahme nach Artikel 13 der Richtlinie 93/15/EWG bezüglich der
-Produkte von Schweizer Unternehmen des Explosivstoffsektors und/oder Schweizer
-Herstellern erlassen, wird dies zur Durchführung des Absatzes 4 unmittelbar dem
-nach Artikel 10 dieses Abkommens eingesetzten Ausschuss mitgeteilt.
-Ist die Schweiz mit dieser Massnahme nicht einverstanden, so wird die Anwendung
-der Massnahme ab dem Tag der Mitteilung für drei Monate ausgesetzt. Der nach
-Artikel 10 dieses Abkommens eingesetzte Ausschuss führt Konsultationen durch,
-um eine Lösung herbeizuführen. Kann innerhalb der in diesem Absatz genannten
-Frist keine Einigung erzielt werden, so kann jede Vertragspartei das Kapitel vollständig oder teilweise aussetzen.
-11. Für die Durchführung der Absätze 5 und 6 gelten die Bestimmungen der Richtlinie 2004/388/EG.
+Diese unter Buchstabe a aufgeführten Angaben müssen hinreichend detailliert sein, um den zuständigen Behörden zu ermöglichen, Verbindung mit
+diesen Wirtschaftsakteuren aufzunehmen, damit sie feststellen können, ob
+die betreffenden Wirtschaftsakteure befugt sind, die Sendung entgegenzunehmen.
+Die zuständigen Behörden des Empfängers im Mitgliedstaat oder in der
+Schweiz prüfen die Bedingungen, unter denen die Verbringung stattfinden
+soll; diese Prüfung erfolgt insbesondere im Hinblick auf die besonderen Sicherheitsanforderungen. Entsprechen die Explosivstoffe den besonderen Anforderungen an die Sicherheit der rechtmässigen Verwendung, so wird die
+Verbringung genehmigt. Bei einer Durchfuhr durch das Hoheitsgebiet anderer Mitgliedstaaten oder der Schweiz prüfen und genehmigen diese Staaten
+die transportbezogenen Informationen entsprechend.
+6.
 
-3. Informationsaustausch
-Im Einklang mit den allgemeinen Bestimmungen dieses Abkommens stellen die
-Mitgliedstaaten und die Schweiz einander alle relevanten Informationen zur Verfügung, die zur korrekten Durchführung der Richtlinie 2008/43/EG erforderlich sind.
-
-104
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
-
-0.946.526.81
-
-4. Standort des Herstellers
-Für die Zwecke dieses Kapitels genügt es, wenn das Unternehmen des Explosivstoffsektors, der Hersteller, ein Bevollmächtigter oder, in Ermangelung der Präsenz
-einer der Akteure, die für das Inverkehrbringen des Produkts zuständige Person, im
-Gebiet einer der Vertragsparteien ansässig ist.
-
-105
+Ist die zuständige Behörde eines Mitgliedstaats oder der Schweiz der Auffassung, dass besondere Sicherheitsanforderungen gemäss Artikel 10 Absätze 4 und 5 nicht erforderlich sind, so kann die Verbringung von Explosivstoffen im Hoheitsgebiet dieses Mitgliedstaats oder in einem Teil davon
+129
 
 0.946.526.81
 
 Aussenhandel
 
+ohne die vorherige Information gemäss Absatz 5 erfolgen. In einem solchen
+Fall erteilt die zuständige Behörde des Bestimmungsorts eine Genehmigung
+der Verbringung, die für einen bestimmten Zeitraum gültig ist, jedoch jederzeit im Wege einer begründeten Entscheidung ausgesetzt oder zurückgezogen werden kann. In dem in Artikel 10 Absatz 4 genannten Dokument, das
+die Explosivstoffe bis zu deren Bestimmungsort begleitet, wird in diesem
+Fall nur die genannte Genehmigung erwähnt.
+7.
+
+Unbeschadet der normalen Kontrollen, die der Abgangsstaat in seinem Hoheitsgebiet gemäss dieser Richtlinie durchführt, übermitteln die Empfänger
+und die betreffenden Wirtschaftsakteure den zuständigen Behörden des Abgangsstaats sowie des Durchfuhrstaats auf Antrag alle ihnen zur Verfügung
+stehenden sachdienlichen Informationen über die Verbringung von Explosivstoffen.
+
+8.
+
+Kein Wirtschaftsakteur darf Explosivstoffe verbringen, solange der Empfänger nicht die nach Artikel 10 Absätze 2, 4, 5 und 6 hierfür erforderlichen Erlaubnisse und Genehmigungen erhalten hat.
+
+9.
+
+Für die Durchführung der Absätze 4 und 5 gelten die Bestimmungen der
+Richtlinie 2004/388/EG.
+
+11. Informationsaustausch
+Im Einklang mit den allgemeinen Bestimmungen dieses Abkommens stellen die
+Mitgliedstaaten und die Schweiz einander alle relevanten Informationen zur Verfügung, die zur korrekten Durchführung der Richtlinie 2008/43/EG erforderlich sind.
+
+130
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+
+0.946.526.81
 Anhang 2
 
 Allgemeine Grundsätze für die Benennung
@@ -5410,11 +6826,11 @@ sowie Sitzungen von Ad-hoc-Arbeitsgruppen. Ferner ermutigen die Vertragsparteien
 die Akkreditierungsstellen zur Teilnahme an Vereinbarungen über gegenseitige
 Anerkennung.
 
-106
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+131
 
 0.946.526.81
+
+Aussenhandel
 
 B. System zur Überprüfung der fachlichen Kompetenz
 der Konformitätsbewertungsstellen
@@ -5456,11 +6872,11 @@ seiner Verwendung usw.) zulassen, die Übereinstimmung des Produkts mit diesen
 wesentlichen Anforderungen zu bewerten. Die Benennung erstreckt sich lediglich
 auf diese Aufgaben der Konformitätsbewertungsstelle.
 
-107
+132
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 b) Sonstige Mittel
 In Ermangelung eines Akkreditierungssystems oder aus anderen Gründen verlangen
@@ -5515,11 +6931,11 @@ f)
 
 verwendete Mittel zur Feststellung der fachlichen Kompetenz der Stelle.
 
-108
-
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+133
 
 0.946.526.81
+
+Aussenhandel
 
 Schlussakte
 
@@ -5540,26 +6956,22 @@ Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 
 Für die
-
-Für die
-
 Schweizerische Eidgenossenschaft:
 
+Für die
 Europäische Gemeinschaft:
 
 Pascal Couchepin
-
-Joschka Fischer
-
 Joseph Deiss
 
+Joschka Fischer
 Hans van den Broek
 
-109
+134
+
+Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
 
 0.946.526.81
-
-Aussenhandel
 
 Gemeinsame Erklärung zur Revision des Artikels 4
 Die Vertragsparteien verpflichten sich zu einer Revision des Artikels 4 des Abkommens über die gegenseitige Anerkennung von Konformitätsbewertungen, insbesondere um Ursprungserzeugnisse anderer Länder einzubeziehen, sobald sie Abkommen über die gegenseitige Anerkennung von Konformitätsbewertungen mit diesen
@@ -5585,26 +6997,23 @@ Die Vertragsparteien verpflichten sich, die Anhänge des Abkommens über die
 gegenseitige Anerkennung von Konformitätsbewertungen spätestens einen Monat
 nach Inkrafttreten dieses Abkommens zu aktualisieren.
 
-Gemeinsame Erklärung
-über künftige zusätzliche Verhandlungen
+Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 234 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 238 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
-
-34
-
-110
+Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
+Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
+38
 
 SR 0.632.401.2
 
-Gegenseitige Anerkennung von Konformitätsbewertungen. Abk. mit der EG
+135
 
 0.946.526.81
 
-Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
-Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
+Aussenhandel
 
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen
 Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden
@@ -5614,16 +7023,10 @@ Verwaltungskommission für die soziale Sicherheit der Wanderarbeitnehmer
 Koordinierungsgruppe für die Anerkennung der Hochschuldiplome
 Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln im Luftverkehr.
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen35 konsultieren.
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen39 konsultieren.
 
-35
+39
+
+136
 
 BBl 1992 IV 668
-
-111
-
-0.946.526.81
-
-112
-
-Aussenhandel
