@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30"
 title: "Loi sur l'université"
 lang: "fr"
-version: "2016-11-05"
-source: "https://www.lexfind.ch/tolv/169697/fr"
+version: "2017-07-29"
+source: "https://www.lexfind.ch/tolv/169698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30877"
 format: "pdf"
 ---
@@ -48,7 +48,11 @@ Art. 5 Liberté académique
 1 La liberté de l’enseignement et de la recherche est garantie aux membres de la communauté universitaire dans les limites des devoirs inhérents aux différentes fonctions.
 2 Le libre choix des études est garanti dans les limites des règlements et programmes d’études.
 Art. 6 Ethique et déontologie
-L’université se donne des règles d’éthique et de déontologie conformes à sa mission et les moyens de veiller à leur respect.
+1 L’université se donne des règles d’éthique et de déontologie conformes à sa mission et les moyens de veiller à leur respect.
+2 En cas de violation ou de soupçon fondé de violation des règles en matière d’intégrité scientifique ou de bonnes pratiques scientifiques, l’université peut demander et transmettre à
+des établissements de recherche et des institutions d’encouragement à la recherche, suisses ou étrangers, toutes données utiles au respect de ces règles et en particulier à la poursuite
+des manquements en matière de probité scientifique. Les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du
+5 octobre 2001, sont applicables à titre complémentaire.(6)
 Art. 7 Respect de la personne et transparence
 L’université organise ses procédures et son fonctionnement de manière à garantir les principes de respect de la personne, de transparence, d’équité et d’impartialité. Elle met en place
 des voies de médiation, de plainte et de recours.
@@ -69,12 +73,13 @@ politique universitaire de manière à favoriser leur engagement et leur sentime
 Art. 11 Représentation
 L’expression des vues et intérêts des membres de la communauté universitaire s’effectue notamment par des représentantes et représentants élus au scrutin direct ou indirect.
 Art. 12 Personnel
-1 Le corps professoral et le corps des collaboratrices et collaborateurs de l’enseignement et de la recherche sont soumis aux dispositions de la loi sur l’instruction publique, du 17
-septembre 2015, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du
-21 décembre 1973. Pour le surplus, les prescriptions nécessaires concernant leur statut sont fixées dans le règlement sur le personnel.(4)
+1 Le corps professoral et le corps des collaboratrices et collaborateurs de l’enseignement et de la recherche sont soumis aux articles 126, 139, 140, 141, 142, 143 et 144 de la loi sur
+l’instruction publique, du 17 septembre 2015, et aux dispositions de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir
+judiciaire et des établissements hospitaliers, du 21 décembre 1973. Pour le surplus, les prescriptions concernant les procédures d’engagement, les procédures de renouvellement, leurs
+droits et devoirs, ainsi que toutes les autres prescriptions nécessaires concernant leur statut sont fixées dans le règlement interne sur le personnel.(6)
 2 Le corps du personnel administratif et technique est soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
-établissements publics médicaux(1), du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir
-judiciaire et des établissements hospitaliers(1), du 21 décembre 1973.
+établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire
+et des établissements hospitaliers, du 21 décembre 1973, et de leurs règlements d’application. (6)
 3 Le rapport d’emploi des personnes engagées au sein de l’université pour exercer des activités temporaires est soumis au droit privé lorsque ces dernières sont liées à des fonds
 extérieurs, publics ou privés; l’université favorise leur engagement prioritaire au titre des alinéas 1 ou 2.
 4 Les membres du personnel disposent d’un cahier des charges établi préalablement et revu régulièrement avec leur collaboration; les postes et leurs titulaires font l’objet d’évaluations
@@ -85,15 +90,15 @@ Art. 13 Règlement sur le personnel
 2 Pour ce qui a trait au personnel de l’université, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel, à teneur de la loi sur l’instruction publique,
 du 17 septembre 2015, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de
 la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973,
-sont déléguées aux organes de l’université selon les modalités définies par le règlement sur le personnel de l’université approuvé par le Conseil d’Etat. (4)
+sont transférées aux organes de l’université selon les modalités définies par le règlement interne sur le personnel de l’université approuvé par le Conseil d’Etat. (6)
 3 Sauf dérogation prévue par le règlement sur le personnel de l’université, la procédure d’engagement de celui-ci s’ouvre par une inscription publique. Pour les postes renouvelables du
 corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche, à qualifications équivalentes, la préférence est donnée à la personne qui
 appartient au sexe sous-représenté.
+
 4 Le règlement sur le personnel prévoit que, avec l’autorisation du Conseil d’Etat, l’université peut, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un
 rachat de caisse de pension ou dépasser l’âge de la retraite ou le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la collaboration d’une professeure
 éminente ou d’un professeur éminent.
 Art. 14 Activités accessoires
-
 1 Les activités accessoires de membres du personnel doivent être compatibles avec leurs fonctions et les règles d’éthique et de déontologie de l’université.
 2 Les membres du personnel tiennent à disposition de l’université toutes informations pertinentes sur leurs activités accessoires; celles-ci sont annoncées et soumises à l’autorisation
 de l’université qui peut prévoir une rétrocession sur les revenus qu’elles procurent. Elles sont rendues publiques par l’université.
@@ -109,16 +114,17 @@ travail avec les Hôpitaux universitaires de Genève.
 participation des personnes concernées aux revenus nets générés par la valorisation de leurs recherches.
 Art. 16 Accès à l’université
 1 L’université est ouverte à toute personne remplissant les conditions d’immatriculation et d’inscription.
-2 Une loi spéciale fixe le montant maximum des taxes universitaires en s’assurant qu’il se situe dans le cadre des montants des taxes des hautes écoles suisses.
-3 Le statut fixe :
+2 Des restrictions à l’accès aux études de médecine peuvent être prévues pour les candidats étrangers. Elles sont fixées dans un règlement interne adopté par le rectorat. (6)
+3 Une loi spéciale fixe le montant maximum des taxes universitaires en s’assurant qu’il se situe dans le cadre des montants des taxes des hautes écoles suisses. (6)
+4 Le statut fixe :
 a) les titres, tels que maturité gymnasiale, diplôme de fin d’études délivré par une haute école spécialisée (HES) ou autre, donnant droit à l’immatriculation ainsi que les conditions
 permettant à des personnes qui ne possèdent pas un tel titre d’être admises à l’immatriculation;
-b) les autres conditions d’immatriculation et la possibilité d’octroyer des dérogations à celle-ci, ainsi que les conditions d’exmatriculation.
-4 Les étudiantes et étudiants suivant une formation avancée à caractère professionnalisant peuvent être appelés à participer au coût de celle-ci.
-5 Les étudiantes et étudiants suivant une formation continue participent aux coûts de celle-ci.
-6 Les conditions d’inscription sont fixées dans les règlements des unités principales d’enseignement et de recherche ou des autres unités d’enseignement et de recherche.
-7 L’université offre également des activités destinées à différents publics sans que les conditions de l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui
-tiennent compte des coûts induits par ces activités.
+b) les autres conditions d’immatriculation et la possibilité d’octroyer des dérogations à celle-ci, ainsi que les conditions d’exmatriculation. (6)
+5 Les étudiantes et étudiants suivant une formation avancée à caractère professionnalisant peuvent être appelés à participer au coût de celle-ci. (6)
+6 Les étudiantes et étudiants suivant une formation continue participent aux coûts de celle-ci. (6)
+7 Les conditions d’inscription sont fixées dans les règlements des unités principales d’enseignement et de recherche ou des autres unités d’enseignement et de recherche. (6)
+8 L’université offre également des activités destinées à différents publics sans que les conditions de l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui
+tiennent compte des coûts induits par ces activités.(6)
 Art. 17(5) Restriction d’accès
 1 En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès
 aux études dans une unité principale d’enseignement et de recherche, sous réserve de l’alinéa 2. Dans ce cas, le Conseil d’Etat et l’université veillent à atténuer dans toute la mesure du
@@ -128,15 +134,15 @@ plan suisse.
 coordination des médecins au niveau suisse. Le rectorat peut autoriser l’admission en deuxième année d’études sur concours lorsque la capacité d’accueil l’oblige.
 Art. 18 Enseignement et titres
 1 L’enseignement est dispensé selon les modalités prévues par les règlements d’études.
-2 L’université confère les titres de baccalauréat universitaire (bachelor), maîtrise universitaire (master) et doctorat. Elle peut créer d’autres titres, décerner des attestations ou délivrer
-des titres conjoints avec d’autres hautes écoles.
+2 L’université confère les titres de bachelor (baccalauréat universitaire), master (maîtrise universitaire) et doctorat. Elle peut créer d’autres titres, décerner des attestations ou délivrer
+des titres conjoints avec d’autres hautes écoles.(6)
 Art. 19 Services à la communauté universitaire
 L’université peut gérer ou soutenir des services et des institutions répondant aux besoins individuels des membres de la communauté universitaire, plus particulièrement des étudiantes
 et étudiants.
 
 Chapitre III Moyens de la politique universitaire
 Art. 20 Ressources financières
-1 L’université reçoit à titre de moyens nécessaires à l’accomplissement de sa mission :
+1 L’université reçoit à titre de moyens nécessaires à l’accomplissement de sa mission, notamment : (6)
 a) les indemnités versées par l’Etat;
 b) les aides financières octroyées par la Confédération;
 c) les contributions des autres cantons;
@@ -146,22 +152,21 @@ d) les taxes universitaires et émoluments.
 legs et d’engagements contractuels souscrits dans le cadre de sa mission.
 4 L’indépendance des activités d’enseignement, de recherche et de publication doit être garantie quelle que soit l’origine du financement.
 Art. 21 Convention d’objectifs
-1 Tous les quatre ans, l’Etat et l’université négocient les objectifs assignés à l’université, les modalités que celle-ci entend mettre en œuvre pour les atteindre, les méthodes et les
-critères permettant de déterminer si ces objectifs ont été atteints. Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25.
-2 Ces éléments sont consignés dans une convention d’objectifs quadriennale qui comprend les indemnités monétaires et non monétaires allouées par l’Etat en vue de son
-fonctionnement, les subventions d'investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat.
+1 L’Etat et l’université négocient les objectifs assignés à l’université, les modalités que celle-ci entend mettre en œuvre pour les atteindre, les méthodes et les critères permettant de
+déterminer si ces objectifs ont été atteints. Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25.(6)
+2 Ces éléments sont consignés dans une convention d’objectifs pluriannuelle, en principe quadriennale, qui comprend les indemnités monétaires et non monétaires allouées par l’Etat
+en vue de son fonctionnement, les subventions d’investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat.(6)
 3 La convention d'objectifs et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les indemnités et les aides financières, du 15 décembre 2005. (3)
-Art. 22 Immeubles et équipements
-L’université assume l’entretien des immeubles et équipements dont elle est propriétaire ou locataire, ou que l’Etat met à sa disposition, dans une perspective de développement durable.
+Art. 22(6) Immeubles et équipements
+1 Les ressources et moyens nécessaires à l’entretien courant des immeubles, y compris les installations techniques, que l’Etat met à la disposition de l’université lui sont alloués.
+2 L’université assume cet entretien dans une perspective de développement durable.
 Art. 23 Planification et gestion
 1 L’université se dote des outils nécessaires à sa gestion et informe les autorités, le public et la communauté universitaire sur ses orientations, sa gestion et ses résultats.
-2 L’université gère ses ressources et en règle dans son budget (art. 29, lettre f) la répartition entre les différentes unités d’enseignement et de recherche et les services centraux.
+2 L’université gère ses ressources et en règle dans son budget la répartition entre les différentes unités d’enseignement et de recherche et les services centraux. Le budget est inscrit
+dans un plan financier pluriannuel.(6)
 3 L’université dispose d’un système de contrôle interne comprenant au moins un service d’audit interne et un contrôle de gestion, conforme aux normes et principes édictés par le
 Conseil d’Etat. Le service d’audit interne est rattaché administrativement au rectorat et hiérarchiquement au comité d’audit.
-4 Elle établit et publie en particulier les documents suivants, qui sont transmis pour information au Grand Conseil par l’intermédiaire du Conseil d’Etat :
-a) un plan stratégique à long terme, périodiquement actualisé;
-b) une évaluation extérieure périodique du plan stratégique à long terme et de la réalisation de la convention d’objectifs quadriennale;
-c) un budget inscrit dans un plan financier pluriannuel.
+4 Elle établit et publie un plan stratégique à long terme, périodiquement actualisé, qui est transmis pour information au Grand Conseil par l’intermédiaire du Conseil d’Etat. (6)
 5 Elle établit et remet au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur approbation :
 a) les états financiers de l'année écoulée;
 b) le rapport de gestion de l'année écoulée, comprenant notamment des informations sur la mise en œuvre de la convention d'objectifs. (3)
@@ -172,16 +177,17 @@ fonds hors bilan ne sont pas autorisés.
 2 Conformément à l'article 17, alinéa 2, de la loi sur les indemnités et les aides financières, du 15 décembre 2005, à sa directive d'application, et à la suite de l'adhésion par l'université
 à une convention sur la caisse centralisée, l'université dispose d'une réserve qui est alimentée par une quote-part des excédents antérieurs qui lui reviennent, reportés sur l'exercice
 suivant et comptabilisés au bilan dans un compte spécifique intitulé « part de subvention non dépensée » figurant dans ses fonds propres.
+
 3 Afin de financer les projets prévus par le plan stratégique à long terme, l'université constitue une réserve pour un fonds d'innovation et de développement qui est alimentée par une
 autre quote-part comptabilisée au bilan dans un compte spécifique, prélevée sur la part des excédents antérieurs qui lui reviennent et intitulée « réserve pour fonds d'innovation et de
 développement ».
 4 La convention d’objectifs fixe les parts relatives d’attribution aux réserves prévues aux alinéas 2 et 3. Le règlement sur les finances règle les modalités d’utilisation de ces réserves par
 le rectorat.
-5 L’université est responsable de la gestion de sa trésorerie. Le règlement sur les finances fixe les conditions dans lesquelles elle peut recourir à l’emprunt.
-Art. 25 Evaluation et assurance qualité
-
-1 L’université recourt à l’évaluation externe de ses activités par rapport à sa mission et à ses objectifs.
-2 Elle se dote d’un plan d’assurance qualité de l’enseignement, de la recherche et de la conformité des pratiques en vue de l’accréditation prévue par la législation fédérale.
+5 L’université est responsable de la gestion de sa trésorerie. Elle peut emprunter sur le marché des capitaux, l’autorisation du Conseil d’Etat étant toutefois nécessaire pour les
+emprunts supérieurs à 5 millions de francs. Le Conseil d’Etat est autorisé à garantir les emprunts de l’université; l’autorisation du Grand Conseil est nécessaire pour la garantie des
+emprunts dépassant 50 millions de francs.(6)
+Art. 25(6) Assurance qualité
+L’université se dote d’un plan d’assurance qualité de l’enseignement, de la recherche et de la conformité des pratiques en vue de l’accréditation prévue par la législation fédérale.
 
 Chapitre IV Organisation de l’université
 Section 1 Dispositions générales
@@ -211,8 +217,8 @@ Art. 27 Composition et mode de désignation
 2 La rectrice ou le recteur est désigné par l’assemblée de l’université après consultation du conseil d’orientation stratégique et nommé par le Conseil d’Etat. Son mandat est de quatre
 ans, renouvelable. En cas de vacance anticipée, le mandat de la nouvelle rectrice ou du nouveau recteur court jusqu’à la fin de la période suivante.
 3 Le Conseil d’Etat peut révoquer la rectrice ou le recteur.
-4 Le Conseil d’Etat fixe dans un règlement les conditions d’engagement, de fin de mandat, et de retour, le cas échéant, à leur activité antérieure des membres du rectorat, et les
-conditions de la révocation de la rectrice ou du recteur.
+4 Le Conseil d’Etat fixe dans un règlement les droits et les devoirs, les conditions d’engagement, de fin de mandat, et de retour, le cas échéant, à leur activité antérieure des membres
+du rectorat, et les conditions de la révocation de la rectrice ou du recteur.(6)
 Art. 28 Attributions de la rectrice ou du recteur
 1 La rectrice ou le recteur dirige l’université.
 2 La rectrice ou le recteur représente l’université vis-à-vis de l’extérieur et définit les collaborations avec les autres universités.
@@ -230,9 +236,9 @@ c) élaborer et adopter le plan stratégique à long terme;
 d) négocier avec le Conseil d’Etat la convention d’objectifs soumise à ratification du Grand Conseil au sens de l’article 21, puis la mettre en œuvre pour ce qui concerne
 l’université après l’entrée en vigueur de la loi;
 e) élaborer et adopter le règlement sur les finances de l’université, en vue de l’approbation du Conseil d’Etat;
-f) élaborer et adopter chaque année le budget inscrit dans un plan financier pluriannuel, en vue de l’approbation du Conseil d’Etat;
+f) élaborer et adopter chaque année un plan financier pluriannuel actualisé, en vue de sa transmission au Conseil d’Etat; (6)
 g) élaborer le rapport annuel de gestion de l’université en vue de son adoption par l’assemblée de l’université;
-h) soumettre à l’approbation du Conseil d’Etat les comptes annuels de l’université;
+h) soumettre au Conseil d’Etat, en vue de leur approbation par le Grand Conseil, les états financiers annuels et le rapport de gestion de l’université; (6)
 i) élaborer et adopter le règlement sur le personnel de l’université, en vue de l’approbation du Conseil d’Etat;
 j) élaborer et adopter le plan d’assurance qualité;
 k) mettre en place un système de contrôle interne et les audits de la gestion administrative;
@@ -243,7 +249,8 @@ o) décider la création, la transformation, la suppression et l’organisation 
 p) adopter des règlements cadres concernant les compétences des unités principales d’enseignement et de recherche;
 q) approuver les règlements des unités principales d’enseignement et de recherche et des autres unités adoptés par leur conseil participatif;
 r) adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et de recherche;
-s) décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de leur ratification par le Conseil d’Etat.
+s) décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de leur ratification par le Conseil d’Etat;
+t) nommer et mettre fin aux rapports de service des fonctionnaires. Cette compétence ne peut pas être déléguée, sous quelque forme que ce soit. (6)
 
 Section 3 Conseil rectorat – décanats
 Art. 30 Composition et attributions
@@ -261,6 +268,7 @@ e) la création et la suppression des unités principales d’enseignement et de
 Section 4 Assemblée de l’université
 Art. 31 Composition et fonctionnement
 1 L’assemblée de l’université est composée comme suit :
+
 a) 20 membres du corps professoral;
 b) 10 membres du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche;
 c) 10 membres du corps estudiantin;
@@ -271,7 +279,6 @@ d) 5 membres du corps du personnel administratif et technique.
 Art. 32 Attributions
 1 L’assemblée de l’université est l’autorité représentative de la communauté universitaire, habilitée à se déterminer dans les cas prévus par le présent article sur les grandes orientations
 de la politique universitaire et le fonctionnement de l’université.
-
 2 L’assemblée de l’université :
 a) désigne la rectrice ou le recteur proposé à la nomination par le Conseil d’Etat;
 b) peut proposer au Conseil d’Etat, 12 mois au moins avant son échéance, le renouvellement du mandat de la rectrice ou du recteur.
@@ -299,15 +306,14 @@ Section 6 Instances indépendantes
 Art. 34 Conseil d’orientation stratégique
 1 Le conseil d’orientation stratégique fait bénéficier le rectorat d’une expérience externe et d’une expertise indépendante.
 2 Le conseil d’orientation stratégique est composé de 5 à 9 personnalités suisses et étrangères des deux sexes, indépendantes de l’université et présentant des compétences
-particulières au regard de la mission de celle-ci. Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, d’entente avec le rectorat.
+particulières au regard de la mission de celle-ci. Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat.(6)
 3 Le rectorat sollicite l’avis du conseil d’orientation stratégique en particulier sur :
 a) le plan stratégique à long terme;
-b) la négociation de la convention d’objectifs avec l’Etat;
+b) la négociation de la convention d’objectifs avec l’Etat, le contenu du mandat de l’évaluation externe de la convention d’objectifs et les conclusions à tirer de cette évaluation
+externe;(6)
 c) le budget inscrit dans un plan financier pluriannuel;
-d) le mandat des évaluations externes;
-e) les conclusions à tirer des évaluations externes;
-f) la création et la suppression des unités principales d’enseignement et de recherche;
-g) les collaborations institutionnelles.
+d) la création et la suppression des unités principales d’enseignement et de recherche; (6)
+e) les collaborations institutionnelles. (6)
 4 Lors de la procédure ordinaire de nomination d’une nouvelle rectrice ou d’un nouveau recteur, le conseil d’orientation stratégique peut proposer un ou plusieurs candidats à
 l’assemblée de l’université.
 5 Le conseil d’orientation stratégique peut également de sa propre initiative saisir le rectorat ou l’assemblée de l’université d’une proposition ou d’un rapport.
@@ -316,7 +322,7 @@ l’assemblée de l’université.
 Art. 35 Comité d’éthique et de déontologie
 1 Le comité d’éthique et de déontologie fait bénéficier le rectorat d’une expérience externe et d’une expertise indépendante.
 2 Le comité d’éthique et de déontologie est composé de 5 à 9 personnalités suisses et étrangères des deux sexes, sauf exception indépendantes de l’université et présentant des
-compétences particulières au regard de la mission de celle-ci. Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, d’entente avec le rectorat.
+compétences particulières au regard de la mission de celle-ci. Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat.(6)
 3 Le comité d’éthique et de déontologie :
 a) propose la charte éthique et déontologique de l’université, touchant notamment aux contenus et méthodes de recherche scientifique, au financement externe et au respect de
 la personne, en vue de son adoption par le rectorat;
@@ -326,9 +332,11 @@ la communauté universitaire.
 4 Le comité d’éthique et de déontologie peut également de sa propre initiative saisir le rectorat ou l’assemblée de l’université d’une proposition ou d’un rapport.
 5 Le comité d’éthique et de déontologie peut être saisi par le Conseil d’Etat de questions relevant de son expérience et de son expertise.
 6 Le comité d’éthique et de déontologie rend un rapport annuel au Conseil d’Etat et au Grand Conseil.
+7 Le Conseil d’Etat peut, d’entente avec le rectorat et la direction de la HES-SO Genève, mettre en place un comité d’éthique et de déontologie commun à l’université et à la HES-SO
+Genève.(6)
 Art. 36 Comité d’audit
 1 Le comité d’audit est composé de 5 à 9 personnalités des deux sexes, dont un représentant du rectorat. Deux au moins ont des compétences avérées en matière de système de
-contrôle interne financier et/ou non financier. Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération.
+contrôle interne financier et/ou non financier. Ses membres sont nommés par le Conseil d’Etat, qui fixe leur rémunération, sur proposition du rectorat.(6)
 2 Le comité d’audit :
 a) approuve la charte d’audit interne de l'université ainsi que les révisions ultérieures de celle-ci;
 b) approuve le plan pluriannuel et le programme annuel du service d’audit interne et fait régulièrement le point de leurs exécutions;
@@ -349,6 +357,7 @@ le rectorat.
 3 Ce règlement, ou un règlement commun à plusieurs unités principales d’enseignement et de recherche, détermine l’organisation de subdivisions ou d’autres unités d’enseignement
 et/ou de recherche.
 4 Les unités principales d’enseignement et de recherche et les autres unités élaborent les règlements et programmes d’études en vue de leur adoption par le rectorat.
+
 Art. 38 Médecine
 1 L’unité principale d’enseignement et de recherche dans le domaine de la médecine fait l’objet de dispositions particulières. Elles sont arrêtées par un règlement du Conseil d’Etat sur
 proposition du rectorat et des Hôpitaux universitaires de Genève.
@@ -361,7 +370,6 @@ traitement et les diverses prestations alloués aux membres du personnel de l’
 aux membres du corps du personnel administratif et technique qui exercent également des fonctions aux Hôpitaux universitaires de Genève, pour ce qui a trait à l’exercice de leurs
 fonctions à l’Université de Genève.
 Art. 39 Faculté autonome de théologie protestante
-
 La loi concernant la fondation de la faculté autonome de théologie protestante, du 2 novembre 1927, est réservée.
 
 Section 8 Compétences réservées au Conseil d’Etat
@@ -371,15 +379,14 @@ a) la rectrice ou le recteur;
 b) les membres du conseil d’orientation stratégique;
 c) les membres du comité d’éthique et de déontologie;
 d) les membres du comité d’audit.
-2 Le Conseil d’Etat négocie avec le rectorat la convention d’objectifs soumise à ratification du Grand Conseil, puis la met en œuvre pour ce qui concerne l’Etat après l’entrée en vigueur
-de la loi.
+2 Le Conseil d’Etat négocie avec le rectorat la convention d’objectifs soumise à ratification du Grand Conseil, puis la met en œuvre pour ce qui concerne l’Etat. Il mandate une
+évaluation externe de sa mise en œuvre à laquelle l’université est associée. Cette évaluation est transmise pour information au Grand Conseil.(6)
 3 Le Conseil d’Etat approuve, sur proposition de l’université :
 a) le statut;
-b) le règlement sur le personnel;
-c) le règlement sur les finances;
-d) le budget inscrit dans un plan financier pluriannuel;
-e) les comptes annuels.
-4 Le Conseil d’Etat ratifie la création et la suppression des unités principales d’enseignement et de recherche.
+b) le règlement interne sur le personnel; (6)
+c) le règlement interne sur les finances. (6)
+4 Le Conseil d’Etat soumet au Grand Conseil, pour approbation, les états financiers et le rapport de gestion de l’université de l’année écoulée. (6)
+5 Le Conseil d’Etat ratifie la création et la suppression des unités principales d’enseignement et de recherche. (6)
 Art. 41 Statut
 1 Le statut adopté par l’assemblée de l’université et approuvé par le Conseil d’Etat contient les dispositions essentielles nécessaires à l’organisation et au fonctionnement de l’université,
 soit :
@@ -396,6 +403,12 @@ Art. 43 Voies de droit
 1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique à l’université.
 2 L’université met en place une procédure d’opposition interne à l’égard de toute décision au sens de l’article 4 de la loi sur la procédure administrative, du 12 septembre 1985, avant le
 recours à la chambre administrative de la Cour de justice(2).
+3 En matière de fin des rapports de service des membres du corps professoral et du corps des collaborateurs de l’enseignement et de la recherche, si la chambre administrative de la
+Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé ou que le non-renouvellement ne repose pas sur un motif de non-renouvellement prévu
+par le règlement interne sur le personnel, elle ordonne la réintégration.(6)
+4 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité de
+nomination la réintégration. En cas de refus de l’autorité de nomination ou du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être
+inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération.(6)
 Art. 44 Conseil de discipline
 1 L’étudiante ou l’étudiant, l’auditrice ou l’auditeur qui enfreint les règles et usages de l’université est passible des sanctions suivantes prononcées par un conseil de discipline, compte
 tenu notamment de la gravité de l’infraction :
@@ -427,34 +440,38 @@ RSG
 
 Intitulé
 
+Date d'adoption
+
 C 1 30
 
 L sur l’université
 
 13.06.2008
 
-Date d'adoption
-
 17.03.2009
 
 Entrée en vigueur
-
-1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
-2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
-3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d
-4. n.t. : 12/1, 13/2, 38/2
-5. n.t. : 17
 
 31.08.2010
 01.01.2011
 04.10.2013
 17.09.2015
 01.09.2016
+07.04.2017
 
 31.08.2010
 01.01.2011
 01.01.2014
 01.01.2016
 05.11.2016
+29.07.2017
 
 Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (43/2)
+3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d
+4. n.t. : 12/1, 13/2, 38/2
+5. n.t. : 17
+6. n. : 6/2, ( d. : 16/2-7 >> 16/3-8) 16/2, 29/t, 35/7, ( d. : 40/4 >> 40/5) 40/4, 43/3, 43/4;
+n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1, 21/2, 22, 23/2, 23/4, 24/5, 25, 27/4, 29/f, 29/h, 34/2, 34/3b, 35/2, 36/1, 40/2, 40/3b, 40/3c;
+a. : 34/3d, 34/3e ( d. : 34/3f-g >> 34/3d-e), 40/3d, 40/3e
