@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2016-11-19"
-source: "https://www.lexfind.ch/tolv/172444/fr"
+version: "2017-07-29"
+source: "https://www.lexfind.ch/tolv/172445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ du 4 juin 1987
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu l’article 36 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 (ci-après : la loi fédérale);
-vu l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000 (ci-après : l’ordonnance fédérale), (36)
+vu l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000 (ci‑après : l’ordonnance fédérale), (36)
 décrète ce qui suit :
 
 Titre I Introduction
@@ -267,6 +267,15 @@ réalisation d'équipements publics.
 référendum municipal ou cantonal.
 5 En zone de développement affectée à l’équipement public, le délai à l’échéance duquel le propriétaire reprend la libre disposition de son terrain selon les normes de la zone de fond
 est fixé par l’article 30A, alinéa 3, aux conditions fixées par cette disposition.
+Art. 13C(72) Zones réservées
+1 Lorsque la sauvegarde des buts et principes régissant l’aménagement du territoire l’exige, notamment lorsqu’une modification des limites de zones est envisagée, le Conseil d’Etat
+peut adopter, à titre provisoire et pour une durée de 5 ans au plus une zone réservée au sens de l’article 27 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979.
+2 La durée de 5 ans visée à l’alinéa 1 commence à courir dès l’adoption de la zone réservée sur le périmètre concerné. Lorsqu’il a été préalablement fait application de l’article 13B, elle
+est, pour la parcelle concernée, réduite de celle correspondant aux effets de cette mesure. Cette durée ne peut, au surplus, être matériellement prolongée par toute autre mesure
+conservatoire.
+3 Seule la publication dans la Feuille d’avis officielle de la décision d’adoption de la zone réservée permet de la porter à la connaissance du public par le biais d’une carte ou de tout
+autre moyen de publicité.
+4 Pour le surplus, la procédure est précisée par le règlement d’application de la présente loi.
 Art. 14(3) Loi sur les constructions et les installations diverses
 Les dispositions résultant des plans et règlements visés aux articles 12 et 13 sont complétées par celles de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
@@ -282,6 +291,7 @@ les zones de développement, du 29 juin 1957, est applicable par analogie.(57)
 Art. 15A(12) Proposition du Conseil d’Etat
 1 A cet effet, un avant-projet de loi est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune. La demande du
 Grand Conseil est exprimée sous la forme d’une motion traitée conformément à l’alinéa 5 ci-après.(30)
+
 2 L’avant-projet est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme avant qu’il ne soit soumis, sur décision du Conseil d’Etat, à la
 procédure prévue à l’article 16.
 Proposition des communes
@@ -295,7 +305,6 @@ Proposition du Grand Conseil
 
 5 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un avant-projet conformément à l’alinéa 2 et en liaison avec la commission d’aménagement du
 canton. Sans retard, le département s’assure de la conformité du projet, sur le plan formel, par rapport aux exigences légales, notamment au plan directeur cantonal, apporte, le cas
-
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
 Art. 16 Préconsultation
@@ -398,7 +407,6 @@ présente loi.(70)
 Section 2(1) Zone agricole
 Art. 20(1) Zone agricole
 1 La zone agricole est destinée à l’exploitation agricole ou horticole. Ne sont autorisées en zone agricole que les constructions et installations qui :
-
 a) sont destinées durablement à cette activité et aux personnes l’exerçant à titre principal;
 b) respectent la nature et le paysage;
 c) respectent les conditions fixées par les articles 34 et suivants de l’ordonnance fédérale. (37)
@@ -478,6 +486,7 @@ a) parcs, jardins et squares situés dans les zones bâties;
 b) surfaces en bordure des cours d’eau et du lac;
 c) liaisons entre les zones d’habitat;
 d) surfaces séparant les zones d’habitat des zones industrielles;
+
 e) surfaces destinées au délassement, situées à l’extérieur de l’agglomération urbaine.
 3 Le Conseil d’Etat se fonde, dans l’exécution de sa tâche, sur les critères suivants :
 a) aspect naturel du site;
@@ -488,7 +497,6 @@ e) localisation compatible avec la sauvegarde des intérêts prépondérants de 
 
 Section 6(38) Dérogations
 Art. 26(36) Dérogations en zone à bâtir
-
 1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département peut déroger aux dispositions des articles 18 et 19 quant à la
 nature des constructions. En zone industrielle et artisanale, des activités culturelles ou festives peuvent être autorisées à ces conditions.(58)
 Constructions en limite de zones
@@ -563,6 +571,7 @@ d’exercice du droit de préemption.
 3 Lorsque le propriétaire d’un bien-fonds inclus dans une zone de développement affectée à de l’équipement public en fait la demande, le bénéficiaire du droit de préemption est tenu
 d’exercer ce droit dans un délai de 2 ans et selon les modalités de l’article 30B. A défaut, et sous réserve de l’application d’autres lois, le propriétaire reprend la libre disposition de son
 bien-fonds selon les normes de la zone de fond. Le délai de 2 ans est toutefois suspendu en cas de recours contre la décision d’exercice du droit de préemption.
+
 4 Le Grand Conseil peut en outre déclarer d’utilité publique, au sens de l’article 3 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition de tout ou partie
 des biens-fonds compris dans une zone de développement affectée à l’équipement public.
 Art. 30B(11) Procédure
@@ -576,7 +585,6 @@ Dépôt
 Droit d’être entendu
 
 3 Lorsque le Conseil d’Etat ou la commune envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant
-
 part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.
 Délai
 
@@ -655,6 +663,7 @@ une modification de nature à influencer sensiblement les possibilités de mise 
 d’office ou à la demande de ce propriétaire, jusqu'à la perception de la créance au plus tard, procéder à une reconsidération de la taxation.
 Art. 30M(51) Hypothèque légale
 1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle
+
 garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier.
 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation.
 3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
@@ -664,7 +673,6 @@ la poursuite pour dettes et la faillite, du 11 avril 1889. Le recouvrement est p
 2 Les dispositions de l'article 86A de la loi générale sur les contributions publiques, du 9 novembre 1887, sont, le cas échéant, applicables au recouvrement de la taxe.
 3 Le paiement de la taxe prévue au présent titre constitue, le cas échéant, une impense déductible au sens de l'article 82, alinéa 8, de la loi générale sur les contributions publiques, du
 9 novembre 1887, et son acquittement ne dispense pas l’aliénateur ou ses ayants cause de tous autres impôts prévus par cette loi.
-
 Art. 30O(51) Règlement
 Le Conseil d'Etat peut fixer par voie de règlement les modalités d'application des articles 30C à 30N.
 
@@ -716,6 +724,9 @@ Modification du 4 octobre 2013
 4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire
 adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire
 adoptées avant cette date. (64)
+Modification du 12 mai 2017
+
+5 Le département supprime sans délai toute carte identifiant des zones réservées si celles-ci n’ont pas été adoptées selon la procédure visée à l’article 13C, alinéa 4. (72)
 
 RSG
 
@@ -922,6 +933,7 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 70. n. : 19/8
 71. n. : (d. : 16/2-7 >> 16/3-8) 16/2;
 n.t. : 16/4, 16/5, 16/7
+72. n. : 13C, 36/5
 
 03.04.2009
 
@@ -978,5 +990,9 @@ n.t. : 16/4, 16/5, 16/7
 17.05.2016
 18.06.2016
 19.11.2016
+
+12.05.2017
+
+29.07.2017
 
 Modifications et commentaire :
