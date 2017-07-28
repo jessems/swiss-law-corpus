@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2017-02-21"
-source: "https://www.lexfind.ch/tolv/176556/fr"
+version: "2017-07-29"
+source: "https://www.lexfind.ch/tolv/176557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -186,8 +186,7 @@ construction de logements d'utilité publique.
 réalisé des logements d'utilité publique pour au moins un quart du programme et des logements soumis au régime HM, HLM ou en coopérative d'habitation pour au moins un quart du
 programme. Pour permettre la réalisation de ces objectifs, celui qui réalise des logements dans un tel périmètre peut être contraint de céder à l’Etat, à une commune ou à un autre
 organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dans les plans financiers, 25% du périmètre pour la construction de logements d'utilité publique.
-4 La présente disposition est applicable à toute demande déposée dans les 10 ans à compter de son entrée en vigueur. A l'issue de cette période, le Conseil d'Etat présente un rapport
-au Grand Conseil.
+4 La présente disposition est applicable à toute demande déposée jusqu’au 31 juillet 2019. A l’issue de cette période, le Conseil d’Etat présente un rapport au Grand Conseil. (47)
 5 Si les circonstances l'exigent, le département de l’aménagement, du logement et de l’énergie (38) peut accepter de déroger aux proportions énoncées dans le présent article. Dans de
 tels cas, celui qui réalise des logements doit offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du
 plan de zone, voire de la région considérée. Dans des cas de peu d'importance, le département peut exceptionnellement renoncer à cette exigence.
@@ -293,7 +292,7 @@ Décision sur opposition et adoption du plan
 
 10 Le Conseil d’Etat statue sur les oppositions en principe dans un délai de 60 jours après la fin de la procédure d’opposition, le cas échéant modifie le projet et adopte ensuite le plan
 localisé de quartier. S’il a apporté des modifications à celui-ci, le Conseil d’Etat examine préalablement s’il y a lieu de rouvrir tout ou partie de la procédure prévue au présent article.
-L’alinéa 6 est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu dans les cas suivants :
+L’alinéa 7 (46) est applicable en cas de modifications essentielles. Le délai prévu par la présente disposition est suspendu dans les cas suivants :
 a) application de l'alinéa 11 (46);
 b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 13 (46), dernière phrase.
@@ -484,8 +483,10 @@ Entrée en vigueur
 19.11.2016
 
 21.02.2017
+12.05.2017
 
 21.02.2017
+29.07.2017
 
 Modifications et commentaire :
 1. n.t. : 1, 7
@@ -548,4 +549,5 @@ a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c ( d. : 4/1b, 4/1d >> 4/1a-b),
 44. n. : 8A; n.t. : 5/1b, 9
 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2;
 n.t. : 6/4, 6/5, 6/6, 6/11
-46. n.t. : rectification selon 7C/1, B 2 05 (6/10a, 6/10c)
+46. n.t. : rectification selon 7C/1, B 2 05 (6/10 phr. 1, 6/10a, 6/10c)
+47. n.t. : 4A/4
