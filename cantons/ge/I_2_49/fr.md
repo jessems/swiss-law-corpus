@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 49"
 title: "Loi sur la prostitution"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/179727/fr"
+version: "2017-07-29"
+source: "https://www.lexfind.ch/tolv/179728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31854"
 format: "pdf"
 ---
@@ -40,15 +40,19 @@ victimes d'infractions et la santé publique.
 
 Chapitre II Recensement
 Art. 4 Obligation d'annonce
-1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à l’autorité compétente. Elle doit être majeure. (2)
-2 Le Conseil d’Etat fixe les modalités de cette procédure qui est gratuite et au cours de laquelle la personne qui s’annonce est dûment informée que ses coordonnées (civilité, nom,
+1 Toute personne qui se prostitue doit être majeure. (4)
+2 Préalablement au début de son activité, elle doit suivre un cours de sensibilisation obligatoire et gratuit portant sur les droits et les devoirs des personnes exerçant la prostitution, leur
+santé, la détection des risques de traite des êtres humains et les structures d’aides auxquelles elles peuvent avoir recours,cours dont l'organisation peut être confiée aux associations
+visées à l'article 23 ou à toute autre entité intéressée présentant les compétences nécessaires. Elle doit en outre se présenter personnellement à l'autorité compétente en vue de son
+recensement.(4)
+3 Le Conseil d’Etat fixe les modalités de cette procédure qui est gratuite et au cours de laquelle la personne qui s’annonce est dûment informée que ses coordonnées (civilité, nom,
 prénom, date de naissance, nationalité, adresse complète et coordonnées téléphoniques) :
 a) sont transmises d’office à l’administration fiscale cantonale, ainsi qu’à l’office cantonal de la population et des migrations (3);
 b) peuvent être transmises sur demande écrite et motivée à l’Hospice général, à la caisse cantonale genevoise de chômage, à l’office cantonal de l’inspection et des relations du
-travail, ainsi qu’aux assurances sociales.(2)
-3 La législation en matière de protection de la personnalité et de protection des données est applicable.
-4 La personne se prostituant obtient systématiquement des informations circonstanciées lorsqu’elle s’annonce aux autorités compétentes. (2)
-5 Elle peut être orientée si nécessaire vers des structures d'accueil et de soutien.
+travail, ainsi qu’aux assurances sociales.(4)
+4 La législation en matière de protection de la personnalité et de protection des données est applicable. (4)
+5 La personne se prostituant obtient systématiquement des informations circonstanciées lorsqu’elle s’annonce aux autorités compétentes. (4)
+6 Elle peut être orientée si nécessaire vers des structures d'accueil et de soutien. (4)
 Art. 4A (2) Fichier de police
 1 Conformément aux buts de protection et de répression poursuivis par la loi, et aux fins de permettre, faciliter ou garantir l’identification, la prise de contact ou la localisation des
 personnes et établissements actifs dans le domaine de la prostitution, le contrôle du respect de la liberté d’action des personnes qui se prostituent, la mise en œuvre des mesures de
@@ -100,22 +104,49 @@ tranquillité publics, à entraver la circulation, à engendrer des manifestatio
 Chapitre IV Prostitution de salon
 Art. 8 Définition
 1 La prostitution de salon est celle qui s'exerce dans des lieux de rencontre soustraits à la vue du public.
-
 2 Ces lieux, quels qu'ils soient, sont qualifiés de salons par la présente loi.
 3 Toutefois, le local utilisé par une personne qui s'y prostitue seule, sans recourir à des tiers, n'est pas qualifié de salon au sens de la présente loi.
 Art. 9 Obligation d'annonce
 1 Toute personne physique qui, en tant que locataire, sous-locataire, usufruitière, propriétaire ou copropriétaire, exploite un salon et met à disposition de tiers des locaux affectés à
 l'exercice de la prostitution doit s'annoncer, préalablement et par écrit, aux autorités compétentes en indiquant le nombre et l'identité des personnes qui y exercent la prostitution.
-2 Lorsque les locaux destinés à l'exploitation d'un salon sont mis à la disposition de tiers par une personne morale, celle-ci communiquera préalablement et par écrit aux autorités
+2 La personne qui s'annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète, adresse du salon et coordonnées
+téléphoniques) sont transmises d'office au service du médecin cantonal, afin que celui-ci puisse accomplir les tâches de promotion de la santé et de prévention. (4)
+3 Lorsque les locaux destinés à l'exploitation d'un salon sont mis à la disposition de tiers par une personne morale, celle-ci communiquera préalablement et par écrit aux autorités
 compétentes les coordonnées de la personne physique qu'elle aura désignée pour assumer les obligations découlant de la présente loi, notamment pour effectuer l'annonce prévue par
-l'alinéa 1.
-3 La personne qui effectue l'annonce est considérée comme personne responsable au sens de la présente loi.
+l'alinéa 1.(4)
+4 La personne qui effectue l'annonce est considérée comme personne responsable au sens de la présente loi. (4)
+Art. 9A (4) Fichier de police
+1 Conformément aux buts de protection et de répression poursuivis par la loi, et aux fins de permettre, faciliter ou garantir l'identification, la prise de contact ou la localisation des
+personnes responsables de salons et des établissements actifs dans le domaine de la prostitution, le contrôle du respect de la liberté d'action des personnes qui se prostituent, ainsi
+que la mise en œuvre des mesures de prévention sanitaire, sociale et de lutte contre la traite des êtres humains en faveur de celles-ci, la police est autorisée à tenir un fichier des
+personnes responsables de salons.
+2 Ce fichier comprend les rubriques suivantes :
+a) données de base de l'identité :
+1° civilité,
+2° nom,
+3° nom de naissance,
+4° prénom,
+5° date de naissance,
+6° lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers),
+7° adresse complète (rue, numéro, code postal, lieu, pays),
+8° adresse complète du salon (rue, numéro, code postal),
+9° nationalité (origine pour les Suisses);
+b) autres données :
+1° date de la prise d'activité,
+2° autorisation de séjour,
+3° permis d'établissement,
+4° coordonnées téléphoniques et électroniques,
+5° procédures,
+6° contraventions,
+7° communications,
+8° attestations.
 Art. 10 Conditions personnelles
 La personne responsable d'un salon doit remplir les conditions personnelles suivantes :
 a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour exercer une activité indépendante en Suisse;
 b) avoir l'exercice des droits civils;
 c) offrir, par ses antécédents et son comportement, toute garantie d'honorabilité et de solvabilité concernant la sphère d'activité envisagée;
-d) (1)
+d) être au bénéfice d'un préavis favorable du département de l'aménagement, du logement et de l'énergie, confirmant que les locaux utilisés peuvent être affectés à une activité
+commerciale ou qu'une dérogation a été accordée;(4)
 e) ne pas avoir été responsable, au cours des 10 dernières années, d'un salon ou d'une agence d'escorte ayant fait l'objet d'une fermeture et d'une interdiction d'exploiter au sens
 des articles 14 et 21.
 Art. 11 Communications à l'autorité
@@ -123,9 +154,10 @@ La personne responsable d'un salon est tenue de communiquer immédiatement aux a
 des conditions personnelles intervenues depuis l'annonce initiale.
 Art. 12 Obligations du responsable
 La personne responsable d'un salon a notamment pour obligations :
-a) de tenir constamment à jour un registre mentionnant l’identité, le domicile, le type d’autorisation de séjour et/ou de travail et sa validité, les dates d’arrivée et de départ des
-personnes exerçant la prostitution dans le salon, ainsi que les prestations qui leur sont fournies et les montants demandés en contrepartie. Pour ces derniers, une quittance
-détaillée, datée et contresignée par les 2 parties, leur sera remise;(2)
+a) de tenir constamment à jour et en tout temps à disposition de la police, à l'intérieur du salon, un registre mentionnant l'identité, le domicile, le type d'autorisation de séjour et/ou
+de travail et sa validité, les dates d'arrivée et de départ des personnes exerçant la prostitution dans le salon ainsi que les prestations qui leur sont fournies et les montants
+demandés en contrepartie. Pour ces derniers, une quittance détaillée, datée et contresignée par les deux parties leur sera remise, dont une copie devra également être en tout
+temps à disposition de la police à l'intérieur du salon;(4)
 b) de s'assurer qu'elles ne contreviennent pas à la législation, notamment celle relative au séjour et au travail des étrangers, et qu'aucune personne mineure n'exerce la
 prostitution dans le salon;
 c) d'y empêcher toute atteinte à l'ordre public, notamment à la tranquillité, à la santé, à la salubrité et à la sécurité publiques;
@@ -135,10 +167,11 @@ leur dépendance pour les déterminer à se livrer à un acte sexuel ou d'ordre 
 e) d'autoriser l'accès des collaborateurs des services en charge de la santé publique afin de leur permettre de procéder aux contrôles et activités de prévention relevant de leur
 compétence;
 f) d'intervenir et d'alerter les autorités compétentes si elle constate des infractions dans le cadre des obligations qui lui incombent en vertu des lettres a à e;
-g) d'exploiter de manière personnelle et effective son établissement et d'être facilement atteignable par les autorités compétentes.
+g) d'exploiter de manière personnelle et effective son salon, de désigner en cas d'absence un remplaçant compétent et instruit de ses devoirs dont elle répond, et d'être facilement
+atteignable par les autorités compétentes; le prête-nom est strictement interdit.(4)
 Art. 13 Contrôles
-1 Les autorités compétentes peuvent en tout temps, dans le cadre de leurs attributions respectives et au besoin par la contrainte, procéder au contrôle des salons et de l'identité des
-personnes qui s'y trouvent.
+1 Les autorités compétentes peuvent en tout temps, dans le cadre de leurs attributions respectives et au besoin par la contrainte, procéder au contrôle inopiné de toutes les pièces des
+salons et de l'identité des personnes qui s'y trouvent.(4)
 2 Ce droit d'inspection s'étend aux appartements ou aux locaux particuliers des personnes qui desservent ces salons ou qui y logent, lorsque ceux-ci sont à proximité du salon.
 Art. 14 Mesures et sanctions administratives
 1 Fait l'objet de mesures et sanctions administratives la personne responsable d'un salon :
@@ -158,16 +191,45 @@ Art. 15 Définition
 la prostitution.
 Art. 16 Obligation d'annonce
 1 Toute personne physique qui exploite une agence d'escorte est tenue de s'annoncer, préalablement et par écrit, aux autorités compétentes en indiquant le nombre et l'identité des
+
 personnes qui exercent la prostitution par son intermédiaire.
-2 Lorsque l'agence est exploitée par une personne morale, celle-ci communiquera préalablement et par écrit aux autorités compétentes les coordonnées de la personne physique
-qu'elle aura désignée pour assumer les obligations découlant de la présente loi, notamment pour effectuer l'annonce prévue à l'alinéa 1.
-3 La personne qui effectue l'annonce est considérée comme personne responsable au sens de la présente loi.
+2 La personne qui s'annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète, adresse de l'agence et coordonnées
+téléphoniques) sont transmises d'office au service du médecin cantonal afin que celui-ci puisse accomplir les tâches de promotion de la santé et de prévention.(4)
+3 Lorsque l'agence est exploitée par une personne morale, celle-ci communiquera préalablement et par écrit aux autorités compétentes les coordonnées de la personne physique
+qu'elle aura désignée pour assumer les obligations découlant de la présente loi, notamment pour effectuer l'annonce prévue à l'alinéa 1.(4)
+4 La personne qui effectue l'annonce est considérée comme personne responsable au sens de la présente loi. (4)
+Art. 16A(4) Fichier de police
+1 Conformément aux buts de protection et de répression poursuivis par la loi, et aux fins de permettre, faciliter ou garantir l'identification, la prise de contact ou la localisation des
+personnes responsables d'agences d'escorte et des établissements actifs dans le domaine de la prostitution, le contrôle du respect de la liberté d'action des personnes qui se
+prostituent, ainsi que la mise en œuvre des mesures de prévention sanitaire, sociale et de lutte contre la traite des êtres humainsen faveur de celles-ci, la police est autorisée à tenir un
+fichier des personnes responsables d’agences d'escorte.
+2 Ce fichier comprend les rubriques suivantes :
+a) données de base de l'identité :
+1° civilité,
+2° nom,
+3° nom de naissance,
+4° prénom,
+5° date de naissance,
+6° lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers),
+7° adresse complète (rue, numéro, code postal, lieu, pays),
+8° adresse complète de l'agence d'escorte (rue, numéro, code postal),
+9° nationalité (origine pour les Suisses);
+b) autres données :
+1° date de la prise d'activité,
+2° autorisation de séjour,
+3° permis d'établissement,
+4° coordonnées téléphoniques et électroniques,
+5° procédures,
+6° contraventions,
+7° communications,
+8° attestations.
 Art. 17 Conditions personnelles
 La personne responsable d'une agence d'escorte doit remplir les conditions personnelles suivantes :
 a) être de nationalité suisse ou titulaire de l'autorisation nécessaire pour exercer une activité indépendante en Suisse;
 b) avoir l'exercice des droits civils;
 c) offrir, par ses antécédents et son comportement, toute garantie d'honorabilité et de solvabilité concernant la sphère d'activité envisagée;
-d) (1)
+d) être au bénéfice d'un préavis favorable du département de l'aménagement, du logement et de l'énergie, confirmant que les locaux utilisés peuvent être affectés à une activité
+commerciale ou qu'une dérogation a été accordée;(4)
 e) ne pas avoir été responsable, au cours des 10 dernières années, d'une agence d'escorte ou d'un salon ayant fait l'objet d'une fermeture et d'une interdiction d'exploiter au sens
 des articles 14 et 21.
 Art. 18 Communication à l'autorité
@@ -175,9 +237,10 @@ La personne responsable d'une agence d'escorte est tenue de communiquer immédia
 intermédiaire et toute modification des conditions personnelles intervenues depuis l'annonce initiale.
 Art. 19 Obligations du responsable
 La personne responsable de l'agence d'escorte a notamment pour obligations :
-a) de tenir constamment à jour un registre mentionnant l’identité, le domicile, le type d’autorisation de séjour et/ou de travail et sa validité, et les dates d’arrivée et de départ des
-personnes exerçant la prostitution par l’intermédiaire de l’agence, ainsi que les prestations qui leur sont fournies et les montants demandés en contrepartie. Pour ces derniers,
-une quittance détaillée, datée et contresignée par les 2 parties, leur sera remise;(2)
+a) de tenir constamment à jour et en tout temps à disposition de la police, à l'intérieur de l'agence, un registre mentionnant l'identité, le domicile, le type d'autorisation de séjour
+et/ou de travail et sa validité, les dates d'arrivée et de départ des personnes exerçant la prostitution par l'intermédiaire de l'agence ainsi que les prestations qui leur sont fournies
+et les montants demandés en contrepartie. Pour ces derniers, une quittance détaillée, datée et contresignée par les deux parties leur sera remise, dont une copie devra
+également être en tout temps à disposition de la police à l'intérieur de l'agence;(4)
 b) de s'assurer qu'elles ne contreviennent pas à la législation, notamment celle relative au séjour et au travail des étrangers, et qu'aucune personne mineure n'exerce la
 prostitution par l'intermédiaire de l'agence;
 c) d'empêcher toute atteinte à l'ordre public, notamment à la tranquillité, à la santé, à la salubrité et à la sécurité publiques;
@@ -185,12 +248,12 @@ d) de contrôler que les conditions d'exercice de la prostitution sont conformes
 prostituent, que celles-ci ne sont pas victimes de la traite d'êtres humains, de menaces, de violences, de pressions ou d'usure, ou que l'on ne profite pas de leur détresse ou de
 leur dépendance pour les déterminer à se livrer à un acte sexuel ou d'ordre sexuel;
 e) d'intervenir et d'alerter les autorités compétentes si elles constatent des infractions dans le cadre des obligations qui lui incombent en vertu des lettres a à d;
-f) d'exploiter de manière personnelle et effective son agence et d'être facilement atteignable par les autorités compétentes.
-Art. 20 Contrôles
-Les autorités compétentes peuvent en tout temps, dans le cadre de leurs attributions respectives et au besoin par la contrainte, procéder au contrôle des agences d'escorte et de
-l'identité des personnes qui s'y trouvent.
+f) d'exploiter de manière personnelle et effective son agence, de désigner en cas d'absence un remplaçant compétent et instruit de ses devoirs dont elle répond, et d'être
+facilement atteignable par les autorités compétentes; le prête-nom est strictement interdit.(4)
+Art. 20(4) Contrôles
+Les autorités compétentes peuvent en tout temps, dans le cadre de leurs attributions respectives et au besoin par la contrainte, procéder au contrôle inopiné de toutes les pièces des
+agences d'escorte et de l'identité des personnes qui s'y trouvent.
 Art. 21 Mesures et sanctions administratives
-
 1 Fait l'objet de mesures et sanctions administratives la personne responsable d'une agence d'escorte :
 a) qui n'a pas rempli son obligation d'annonce en vertu de l'article 16;
 b) qui ne remplit pas ou plus les conditions personnelles de l'article 17;
@@ -220,6 +283,7 @@ Art. 25 Amendes administratives
 amende administrative de 100 F à 60 000 F à toute personne ayant enfreint les prescriptions de la loi ou de ses dispositions d'exécution.
 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
 sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l'entreprise individuelle répond solidairement
+
 des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables.
 3 Demeurent réservées les dispositions pénales prévues par la législation fédérale.
 Art. 26 Communication des décisions
@@ -243,23 +307,27 @@ I 2 49
 
 L sur la prostitution
 
-17.12.2009
-
 Date d'adoption
-01.05.2010
 
 Entrée en vigueur
 
-1. a. : 10/d, 17/d (ATF 137 I 167)
-2. n. : 4A; n.t. : 4/1, 4/2, 4/4, 12/a, 19/a
-3. n.t. : rectification selon 7C/1, B 2 05 (4/2a)
+17.12.2009
+
+01.05.2010
 
 12.04.2011
 25.01.2013
 15.05.2014
+12.05.2017
 
 12.04.2011
 23.03.2013
 15.05.2014
+29.07.2017
 
 Modifications :
+1. a. : 10/d, 17/d (ATF 137 I 167)
+2. n. : 4A; n.t. : 4/1, 4/2, 4/4, 12/a, 19/a
+3. n.t. : rectification selon 7C/1, B 2 05 (4/2a)
+4. n. : (d. : 4/2-5 >> 4/3-6) 4/2, ( d. : 9/2-3 >> 9/3-4) 9/2, 9A, 10/d, ( d. : 16/2-3 >> 16/3-4) 16/2, 16A, 17/d;
+n.t. : 4/1, 12/a, 12/g, 13/1, 19/a, 19/f, 20
