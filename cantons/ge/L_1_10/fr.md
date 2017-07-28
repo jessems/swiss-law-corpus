@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/172654/fr"
+version: "2017-07-29"
+source: "https://www.lexfind.ch/tolv/172655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -110,7 +110,9 @@ l’exécution du plan.
 5 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans
 les cas d’incendie. Sur la demande des intéressés, le département peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas
 d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
-Art. 8A (26)
+Art. 8A (45) Compétence du Conseil d’Etat
+1 Les communes peuvent déléguer au canton la maîtrise d’ouvrage concernant l’aménagement d’infrastructures sises sur des parcelles relevant du domaine privé ou public communal.
+2 Une convention, réglant notamment les aspects financiers, est conclue à cet effet entre la commune et le Conseil d’Etat.
 
 Section 4 Acquisition et aliénation de terrains
 Art. 9 Déclaration d’utilité publique
@@ -174,9 +176,9 @@ Les travaux de construction, d’élargissement et de correction des voies publi
 département.
 Art. 18(4) Dépenses
 1 Les dépenses résultant des travaux et de l’acquisition des terrains nécessaires sont à la charge de l’Etat.
+
 2 Les communes intéressées peuvent être tenues, par décision du Grand Conseil, de contribuer à la réalisation de nouvelles routes cantonales par la cession d’emprises de leur
 domaine public ou par la réalisation de jonctions avec des voies communales.(16)
-
 Art. 19 Entretien
 1 L’Etat pourvoit à l’entretien des voies publiques cantonales.
 2 L’entretien comprend la mise en état des chaussées et de leurs dépendances, l’entretien des ouvrages d’art et le nettoiement de la chaussée.
@@ -253,10 +255,10 @@ Section 1 Généralités
 Art. 35 Champ d’application
 1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le
 caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole.
+
 Immatriculation
 
 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires.
-
 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés.
 Améliorations foncières
 
@@ -340,9 +342,9 @@ l’intérêt général, l’autorité communale, avec l’approbation du dépar
 gratuitement les terrains et moyennant accord entre la commune et les propriétaires sur la répartition des frais d’aménagement.
 
 Section 6 Dispositions diverses
+
 Art. 50 Vente de chemin
 Sauf disposition légale contraire, aucun chemin privé ne peut être vendu ou aliéné séparément de la ou des propriétés qu’il dessert; réciproquement, aucune parcelle ne peut être
-
 vendue ou aliénée sans le chemin ou la partie de chemin qui en dépend ou sans être assuré d’un autre accès à la voie publique.
 Art. 51 Trottoirs et ouvrages d’écoulement
 En ce qui concerne les chemins existants, l’autorité communale est compétente pour ordonner l’établissement de trottoirs et d’ouvrages pour l’écoulement des eaux pluviales. Dans ce
@@ -424,9 +426,9 @@ l’occupation du domaine public, soit encore de l’exécution des travaux.
 3 Après l’achèvement des travaux, ils doivent remettre les lieux en état.
 Art. 62 Modification ou suppression d’ouvrages
 1 Lorsque l’exécution de travaux publics ou d’autres motifs d’utilité publique rendent indispensable la suppression ou la modification d’ouvrages existant sur ou dans la voie publique,
+
 les frais qui en résultent sont entièrement à la charge des bénéficiaires de permissions ou de concessions.(16)
 2 En ce qui concerne les installations des concessionnaires des services publics, l’autorité qui modifie une voie publique peut prendre à sa charge tout ou partie des frais qui en résultent
-
 si le déplacement a lieu moins de 10 ans après l’établissement des ouvrages existants.
 
 Section 2 Protection des voies publiques
@@ -504,9 +506,9 @@ Art. 79 Autorité compétente
 Art. 80 Procédure
 L’autorité compétente notifie aux intéressés, par lettre recommandée, les mesures qu’elle ordonne. Elle fixe un délai pour leur exécution, à moins qu’elle n’invoque l’urgence.
 Art. 81 Surveillance et accès
+
 1 Les propriétaires, les titulaires de servitudes ou leurs mandataires, les entrepreneurs et les bénéficiaires de permissions ou de concessions doivent se conformer aux décisions et
 ordonnances de l’autorité compétente. (16)
-
 2 Ils sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements; ils doivent répondre sans délai à toute demande de
 renseignement.
 Art. 82 Travaux d’office
@@ -582,8 +584,8 @@ Art. 97 Restrictions du droit de propriété
 aux frais desquels les propriétaires sont obligés de participer.
 Art. 98 Dispositions légales réservées
 Aucune autorisation donnée en vertu de la présente loi ne peut être invoquée contre l’application de lois et règlements fédéraux, cantonaux et communaux ou contre les droits des tiers.
-Art. 99 Clause abrogatoire
 
+Art. 99 Clause abrogatoire
 Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
@@ -690,6 +692,7 @@ Entrée en vigueur
 24.09.2015
 01.09.2016
 23.09.2016
+12.05.2017
 
 01.01.2009
 18.05.2010
@@ -705,6 +708,7 @@ Entrée en vigueur
 21.11.2015
 01.01.2017
 19.11.2016
+29.07.2017
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -760,3 +764,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 42. n.t. : 14/4
 43. n.t. : 30
 44. n.t. : section 2 du chap. I, 2, 3B/2
+45. n. : 8A
