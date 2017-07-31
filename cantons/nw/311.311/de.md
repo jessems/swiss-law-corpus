@@ -3,379 +3,253 @@ jurisdiction: "NW"
 number: "311.311"
 title: "Regionales Schulabkommen Zentralschweiz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/66654/de"
+version: "2017-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.311/versions/898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12952"
-format: "pdf"
+format: "lexwork"
 ---
 
 311.311
+
 Regionales Schulabkommen Zentralschweiz
+
 (RSZ)
-vom 19. Mai 20111
 
-Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden
-und Zug treffen folgendes Abkommen:
+vom 19.05.2011 (Stand 01.08.2017)
 
-I.
+Die Vereinbarungskantone Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug treffen folgendes Abkommen:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Art. 1
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Die Vereinbarung regelt für den Besuch von Ausbildungsangeboten in anderen Vereinbarungskantonen:
 
-Die Vereinbarung regelt für den Besuch von Ausbildungsangeboten in
-anderen Vereinbarungskantonen:
-den interkantonalen Zugang,
-die Stellung der Lernenden sowie
-die Abgeltung, welche die Wohnsitzkantone der Lernenden den
-Trägern der Ausbildungsangebote leisten.
-Art. 2
+- a) den interkantonalen Zugang,
+- b) die Stellung der Lernenden sowie
+- c) die Abgeltung, welche die Wohnsitzkantone der Lernenden den Trägern der Ausbildungsangebote leisten.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-Die Vereinbarung gilt für öffentliche und private, vom Standortkanton
-subventionierte Ausbildungsangebote.
-1
+<sup>1</sup> Die Vereinbarung gilt für öffentliche und private, vom Standortkanton subventionierte Ausbildungsangebote.
 
-Sofern ein Ausbildungsangebot Gegenstand dieser Vereinbarung ist
-und gleichzeitig auch in einer gesamtschweizerischen Vereinbarung
-geregelt wird, gehen die Bestimmungen dieser Vereinbarung denjenigen der gesamtschweizerischen Vereinbarung vor.
-2
+<sup>2</sup> Sofern ein Ausbildungsangebot Gegenstand dieser Vereinbarung ist und gleichzeitig auch in einer gesamtschweizerischen Vereinbarung geregelt wird, gehen die Bestimmungen dieser Vereinbarung denjenigen der gesamtschweizerischen Vereinbarung vor.
 
-Art. 3
+###### Art. 3 Grundsätze
 
-Grundsätze
+<sup>1</sup> Die Vereinbarungskantone entrichten für Lernende an ausserkantonalen Ausbildungsstätten je Schuljahr und Ausbildungstyp einheitliche Beiträge.
 
-Die Vereinbarungskantone entrichten für Lernende an ausserkantonalen Ausbildungsstätten je Schuljahr und Ausbildungstyp einheitliche
-Beiträge.
-1
+<sup>2</sup> Die Standortkantone sorgen dafür, dass die Bestimmungen dieser Vereinbarung für alle Schulen angewendet werden, die dieser Vereinbarung unterstellt sind.
 
-Die Standortkantone sorgen dafür, dass die Bestimmungen dieser
-Vereinbarung für alle Schulen angewendet werden, die dieser Vereinbarung unterstellt sind.
-2
+<sup>3</sup> Die Standortkantone sorgen für die entsprechende Information der Schulen.
 
-Stand: 1. August 2012
+<sup>4</sup> Die Schaffung neuer Ausbildungsangebote erfolgt in Absprache innerhalb der Vereinbarungskantone.
 
-1
+###### Art. 4 Zahlungspflichtiger Kanton
 
-311.311
+<sup>1</sup> Als zahlungspflichtiger Kanton gilt:
 
-RSZ
+- a) der Wohnsitzkanton der Pflegefamilie für unmündige Lernende,
+- b) der Kanton des zivilrechtlichen Wohnsitzes der Eltern bei unmündigen Lernenden, die ihren Aufenthaltsort im Schulortskanton oder in einem anderen Kanton haben,
+- c) der Heimatkanton für mündige Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen oder die elternlos im Ausland wohnen; bei mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht,
+- d) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe f,
+- e) der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe f,
+- f) der Kanton, in dem mündige Lernende bei Ausbildungsbeginn mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die Führung eines Familienhaushaltes und das Leisten von Militärdienst,
+- g) in allen übrigen Fällen der Kanton, in dem sich am Stichdatum der Rechnungsstellung der zivilrechtliche Wohnsitz der Eltern befindet bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
 
-Die Standortkantone sorgen für die entsprechende Information der
-Schulen.
-3
+<sup>2</sup> Verlegen die Eltern von Lernenden der Sekundarstufe I und II ihren zivilrechtlichen Wohnsitz in einen anderen Vereinbarungskanton, sind die Lernenden berechtigt, das bisherige Angebot weiter zu besuchen. Dabei hat der Kanton des neuen Wohnsitzes den Beitrag auch für den Besuch von Schulen zu übernehmen, die er im Anhang 2 nicht als beitragsberechtigt anerkannt hat, längstens aber für die Dauer von drei Jahren.
 
-Die Schaffung neuer Ausbildungsangebote erfolgt in Absprache innerhalb der Vereinbarungskantone.
-4
+<sup>3</sup> Bei Lernenden, die vom Bund nicht anerkannte tertiäre Bildungsgänge besuchen, gilt der zum Zeitpunkt des Ausbildungsbeginns massgebende Wohnsitz für die ganze Ausbildungsdauer.
 
-Art. 4
+<sup>4</sup> Für Ausbildungen in Bereichen, die über gesamtschweizerische Vereinbarungen geregelt werden, kommen deren Wohnsitzregelungen zur Anwendung.
 
-Zahlungspflichtiger Kanton
+###### Art. 5 Liste der beitragsberechtigten Ausbildungen
 
-Als zahlungspflichtiger Kanton gilt:
-a) der Wohnsitzkanton der Pflegefamilie für unmündige Lernende,
-b) der Kanton des zivilrechtlichen Wohnsitzes der Eltern bei unmündigen Lernenden, die ihren Aufenthaltsort im Schulortskanton oder in
-einem anderen Kanton haben,
-c) der Heimatkanton für mündige Schweizerinnen und Schweizer,
-deren Eltern im Ausland wohnen oder die elternlos im Ausland
-wohnen; bei mehreren Heimatkantonen gilt das zuletzt erworbene
-Bürgerrecht,
-d) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose,
-die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe f,
-e) der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen und Ausländer, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt Buchstabe f,
-f)
-der Kanton, in dem mündige Lernende bei Ausbildungsbeginn mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne
-gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen
-sind; als Erwerbstätigkeit gelten auch die Führung eines Familienhaushaltes und das Leisten von Militärdienst,
-g) in allen übrigen Fällen der Kanton, in dem sich am Stichdatum der
-Rechnungsstellung der zivilrechtliche Wohnsitz der Eltern befindet
-bzw. der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
-1
+<sup>1</sup> In der Liste der beitragsberechtigten Ausbildungen (Anhang 2) legen die Standortkantone fest, welche Ausbildungen der Vereinbarung unterstellt werden. In der Liste geben die übrigen Kantone an, für welche Ausbildungen sie Kantonsbeiträge leisten. Allfällige Einschränkungen werden mit einem Code vereinbart.
 
-Verlegen die Eltern von Lernenden der Sekundarstufe I und II ihren
-zivilrechtlichen Wohnsitz in einen anderen Vereinbarungskanton, sind
-die Lernenden berechtigt, das bisherige Angebot weiter zu besuchen.
-Dabei hat der Kanton des neuen Wohnsitzes den Beitrag auch für den
-Besuch von Schulen zu übernehmen, die er im Anhang II nicht als beitragsberechtigt anerkannt hat, längstens aber für die Dauer von drei
-Jahren.
-2
+###### Art. 6 Voraussetzungen für die Beitragsleistung
 
-Bei Lernenden, die vom Bund nicht anerkannte tertiäre Bildungsgänge besuchen, gilt der zum Zeitpunkt des Ausbildungsbeginns massgebende Wohnsitz für die ganze Ausbildungsdauer.
-3
+<sup>1</sup> Die Vereinbarungskantone erteilen die Bewilligung für den ausserkantonalen Schulbesuch. Die Konferenz der Vereinbarungskantone regelt das Verfahren.
 
-2
+<sup>2</sup> Die ausserkantonalen Lernenden auf der Sekundarstufe II werden vom Standortkanton nur aufgenommen, sofern sie die Aufnahmebedingungen des Standort- und des Wohnsitzkantons erfüllen. Standort- und Wohnsitzkanton können abweichende Vereinbarungen zum Aufnahmeverfahren treffen.
 
-311.311
+# 2 Beiträge
 
-RSZ
+###### Art. 7 Höhe der Beiträge
 
-Für Ausbildungen in Bereichen, die über gesamtschweizerische Vereinbarungen geregelt werden, kommen deren Wohnsitzregelungen zur
-Anwendung.
-4
+<sup>1</sup> Die Kantonsbeiträge werden pro Lernende oder Lernenden und Schuljahr als Pauschale je Ausbildungstyp festgelegt. Die Ausbildungstypen und die Höhe der Kantonsbeiträge werden im Anhang 1 aufgeführt.
 
-Art. 5
+<sup>2</sup> Massgebend für die Festlegung der Beiträge sind die durchschnittlichen Netto-Ausbildungskosten pro Ausbildungstyp. Die Konferenz der Vereinbarungskantone legt für die Anrechnung des Infrastrukturaufwands einen angemessenen Pauschalansatz fest. Aufwand mindernde Faktoren sowie Beiträge Dritter sind abzuziehen.
 
-Liste der beitragsberechtigten Ausbildungen
+<sup>3</sup> Die Kantonsbeiträge werden von der Konferenz der Vereinbarungskantone so festgelegt, dass sie 80 bis 90 Prozent der Netto-Ausbildungskosten decken. Die Konferenz der Vereinbarungskantone kann in begründeten Fällen, insbesondere für Ausbildungsangebote im Gesundheitswesen, von diesem Kostendeckungsgrad abweichen.
 
-In der Liste der beitragsberechtigten Ausbildungen (Anhang II) legen die
-Standortkantone fest, welche Ausbildungen der Vereinbarung unterstellt
-werden. In der Liste geben die übrigen Kantone an, für welche Ausbildungen sie Kantonsbeiträge leisten. Allfällige Einschränkungen werden
-mit einem Code vereinbart.
-Art. 6
+<sup>4</sup> Die Kantonsbeiträge werden jeweils für ein volles Semester geschuldet. Stichtage für die Ermittlung der Lernendenzahlen sind der 15. Mai und der 15. November eines Jahres.
 
-Voraussetzungen für die Beitragsleistung
+<sup>5</sup> Für Ausbildungen der Sekundarstufe II, die dem Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung unterstehen, wird der Kantonsbeitrag für ein volles Schuljahr geschuldet. Stichdatum ist der 15. November eines Jahres.
 
-Die Vereinbarungskantone erteilen die Bewilligung für den ausserkantonalen Schulbesuch. Die Konferenz der Vereinbarungskantone
-regelt das Verfahren.
-1
+# 3 Lernende
 
-Die ausserkantonalen Lernenden auf der Sekundarstufe II werden
-vom Standortkanton nur aufgenommen, sofern sie die Aufnahmebedingungen des Standort- und des Wohnsitzkantons erfüllen. Standort- und
-Wohnsitzkanton können abweichende Vereinbarungen zum Aufnahmeverfahren treffen.
-2
+###### Art. 8 Behandlung von Lernenden aus Vereinbarungskantonen
 
-II.
+<sup>1</sup> Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den Lernenden, deren Schulbesuch dieser Vereinbarung untersteht, die gleiche Rechtsstellung wie den eigenen Lernenden.
 
-BEITRÄGE
+###### Art. 9 Behandlung von Lernenden aus Nicht-Vereinbarungskantonen
 
-Art. 7
-Höhe der Beiträge
-1 Die Kantonsbeiträge werden pro Lernende oder Lernenden und
-Schuljahr als Pauschale je Ausbildungstyp festgelegt. Die Ausbildungstypen und die Höhe der Kantonsbeiträge werden im Anhang I aufgeführt.
-2 Massgebend für die Festlegung der Beiträge sind die durchschnittlichen Netto-Ausbildungskosten pro Ausbildungstyp. Die Konferenz der
-Vereinbarungskantone legt für die Anrechnung des Infrastrukturaufwands einen angemessenen Pauschalansatz fest. Aufwand mindernde
-Faktoren sowie Beiträge Dritter sind abzuziehen.
-3 Die Kantonsbeiträge werden von der Konferenz der Vereinbarungskantone so festgelegt, dass sie 80 bis 90 Prozent der Netto-Ausbildungskosten decken. Die Konferenz der Vereinbarungskantone kann
-in begründeten Fällen, insbesondere für Ausbildungsangebote im Gesundheitswesen, von diesem Kostendeckungsgrad abweichen.
-Stand: 1. August 2012
+<sup>1</sup> Lernende aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, haben keinen Anspruch auf Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen werden, wenn die Lernenden aus den Vereinbarungskantonen Aufnahme gefunden haben.
 
-3
+<sup>2</sup> Lernenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, wird nebst den Studiengebühren, welche die Lernenden aus den Vereinbarungskantonen zu entrichten haben, eine Gebühr auferlegt, welche mindestens der Abgeltung nach Artikel 7 entspricht.
 
-311.311
+<sup>3</sup> Die Absätze 1 und 2 werden ebenfalls auf Lernende aus Vereinbarungskantonen angewendet, die für den in Frage kommenden Ausbildungsgang keine Beiträge leisten.
 
-RSZ
+# 4 Vollzug
 
-Die Kantonsbeiträge werden jeweils für ein volles Semester geschuldet. Stichtage für die Ermittlung der Lernendenzahlen sind der 15. Mai
-und der 15. November eines Jahres.
-4
+###### Art. 10 Konferenz der Vereinbarungskantone
 
-Für Ausbildungen der Sekundarstufe II, die dem Bundesgesetz vom
-13. Dezember 2002 über die Berufsbildung unterstehen, wird der Kantonsbeitrag für ein volles Schuljahr geschuldet. Stichdatum ist der 15.
-November eines Jahres.
-5
+<sup>1</sup> Die Konferenz der Vereinbarungskantone setzt sich aus je einer Vertretung der Kantone zusammen, die der Vereinbarung beigetreten sind.
 
-III.
+<sup>2</sup> Ihr obliegt
 
-LERNENDE
+- a) die Festlegung der Beiträge gemäss Art. 7 (Anhang 1),
+- b) die Aufnahme von Ausbildungen in die Liste der beitragsberechtigten Ausbildungen (Anhang 2) und die Zuordnung zu den Beitragskategorien,
+- c) der Erlass von Vollzugsvorschriften,
+- d) die Bezeichnung der Geschäftsstelle.
 
-Art. 8
+<sup>3</sup> Sie regelt die Stichdaten und Zahlungsfristen unter Berücksichtigung der entsprechenden Regelungen in den gesamtschweizerischen Vereinbarungen.
 
-Behandlung von Lernenden aus
-Vereinbarungskantonen
+###### Art. 11 Geschäftsstelle
 
-Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren den Lernenden, deren Schulbesuch dieser Vereinbarung untersteht,
-die gleiche Rechtsstellung wie den eigenen Lernenden.
-Art. 9
+<sup>1</sup> Die Konferenz der Vereinbarungskantone bezeichnet die Geschäftsstelle.
 
-Behandlung von Lernenden aus NichtVereinbarungskantonen
+<sup>2</sup> Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:
 
-Lernende aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, haben keinen Anspruch auf Gleichbehandlung. Sie können zu
-einem Ausbildungsgang zugelassen werden, wenn die Lernenden aus
-den Vereinbarungskantonen Aufnahme gefunden haben.
-1
+- a) die regelmässige Überprüfung der Höhe der Kantonsbeiträge,
+- b) die Durchführung der nötigen Kostenerhebungen,
+- c) die Nachführung der Anhänge 1 und 2,
+- d) die Geschäftsführung für die Konferenz der Vereinbarungskantone,
+- e) die Regelung von Verfahrensfragen,
+- f) die Information der Vereinbarungskantone.
 
-Lernenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten sind, wird nebst den Studiengebühren, welche die Lernenden aus
-den Vereinbarungskantonen zu entrichten haben, eine Gebühr auferlegt, welche mindestens der Abgeltung nach Artikel 7 entspricht.
-2
+<sup>3</sup> Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung werden von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen. Sie werden ihnen jährlich in Rechnung gestellt.
 
-Die Absätze 1 und 2 werden ebenfalls auf Lernende aus Vereinbarungskantonen angewendet, die für den in Frage kommenden Ausbildungsgang keine Beiträge leisten.
-3
+###### Art. 12 Schiedsinstanz
 
-IV.
+<sup>1</sup> Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen wird ein Schiedsgericht eingesetzt.
 
-VOLLZUG
+<sup>2</sup> Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird das Schiedsgericht durch die Konferenz der Vereinbarungskantone bestimmt.
 
-Art. 10
+<sup>3</sup> Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom 27. März 1969[^1]
 
-Konferenz der Vereinbarungskantone
+<sup>4</sup> Das Schiedsgericht entscheidet endgültig.
 
-Die Konferenz der Vereinbarungskantone setzt sich aus je einer Vertretung der Kantone zusammen, die der Vereinbarung beigetreten sind.
-1
+# 5 Übergangs- und Schlussbestimmungen
 
-4
+###### Art. 13 Beitritt
 
-311.311
+<sup>1</sup> Der Beitritt zu dieser Vereinbarung ist der Geschäftsstelle mitzuteilen.
 
-RSZ
+<sup>2</sup> Mit dem Beitritt verpflichten sich die Kantone, die für den Vollzug der Vereinbarung notwendigen Daten in der vorgeschriebenen Weise zur Verfügung zu stellen.
 
-Ihr obliegt
-a) die Festlegung der Beiträge gemäss Art. 7 (Anhang I),
-b) die Aufnahme von Ausbildungen in die Liste der beitragsberechtigten Ausbildungen (Anhang II) und die Zuordnung zu den Beitragskategorien,
-c) der Erlass von Vollzugsvorschriften,
-d) die Bezeichnung der Geschäftsstelle.
-2
+<sup>3</sup> Mit Zustimmung der Vereinbarungskantone können weitere Kantone dieser Vereinbarung beitreten.
 
-Sie regelt die Stichdaten und Zahlungsfristen unter Berücksichtigung
-der entsprechenden Regelungen in den gesamtschweizerischen Vereinbarungen.
-3
+###### Art. 14 Inkrafttreten
 
-Art. 11
+<sup>1</sup> Diese Vereinbarung tritt in Kraft, wenn ihr mindestens vier Kantone beigetreten sind, frühestens jedoch auf den 1. August 2011[^2].
 
-Geschäftsstelle
+###### Art. 15 Aufhebung bisheriger Vereinbarungen und Übergangsregelung
 
-Die Konferenz der Vereinbarungskantone bezeichnet die Geschäftsstelle.
-1
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Vereinbarung werden die folgenden Vereinbarungen aufgehoben:
 
-Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:
-a) die regelmässige Überprüfung der Höhe der Kantonsbeiträge,
-b) die Durchführung der nötigen Kostenerhebungen,
-c) die Nachführung der Anhänge I und II,
-d) die Geschäftsführung für die Konferenz der Vereinbarungskantone,
-e) die Regelung von Verfahrensfragen,
-f)
-die Information der Vereinbarungskantone.
-2
+- a) das Regionale Schulabkommen Zentralschweiz vom 30. April 1993[^3] sowie
+- b) die Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens vom 21. September 1998[^4].
 
-Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung
-werden von den Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen. Sie werden ihnen jährlich in Rechnung gestellt.
-3
+###### Art. 16 Kündigung
 
-Art. 12
+<sup>1</sup> Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils auf den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitragsjahren.
 
-Schiedsinstanz
+<sup>2</sup> Die Unterstellung einzelner Ausbildungsangebote unter diese Vereinbarung sowie die Zahlungsbereitschaft für einzelne Ausbildungsangebote kann unter Einhaltung einer Frist von einem Jahr jeweils auf den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden.
 
-Für allfällige sich aus der Anwendung oder Auslegung dieser Vereinbarung ergebende Streitigkeiten zwischen den Vereinbarungskantonen
-wird ein Schiedsgericht eingesetzt.
-1
+###### Art. 17 Weiterdauer der Verpflichtungen
 
-Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die
-Parteien bestimmt werden. Können sich die Parteien nicht einigen, so
-wird das Schiedsgericht durch die Konferenz der Vereinbarungskantone
-bestimmt.
-2
+<sup>1</sup> Kündigt ein Kanton die Vereinbarung, die Unterstellung einzelner Ausbildungsangebote unter die Vereinbarung oder die Zahlungsbereitschaft für einzelne Ausbildungsangebote, bleiben die Verpflichtungen aus der Vereinbarung für die zum Zeitpunkt der Kündigung in Ausbildung befindlichen Lernenden bis zum Abschluss dieser Ausbildung bestehen.
 
-Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit
-vom 27. März 19692 finden Anwendung.
-3
+###### Art. 18 Revision der Vereinbarung
 
-4
+<sup>1</sup> Die Vereinbarung kann mit Zustimmung aller Vereinbarungskantone revidiert werden.
 
-Das Schiedsgericht entscheidet endgültig.
+<sup>2</sup> Der Anhang 1 kann durch einstimmigen Beschluss der Konferenz der Vereinbarungskantone revidiert werden. Die Höhe der Kantonsbeiträge wird auf Antrag eines Vereinbarungskantons im Abstand von mindestens zwei Jahren, erstmals frühestens auf den 1. August 2013, überprüft und an die Kostenentwicklung angepasst. Massgebend sind die Berechnungsgrundsätze nach Art. 7.
 
-Stand: 1. August 2012
+<sup>3</sup> Der Anhang 2 wird jährlich nachgeführt. Anträge werden behandelt, wenn sie vor dem 31. Dezember eines Jahres für das Folgejahr bei der Geschäftsstelle eintreffen.
 
-5
+# A1 Anhang 1: Höhe der Beiträge und Regelung des Wohnsitzes
 
-311.311
-V.
+###### Art. A1-1
 
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+<sup>1</sup> Sekundarstufe I (inkl. Untergymnasium)
 
-Art. 13
-1
+| Ausbildungstyp | Beitrag pro Schuljahr[^5] | Anwendbare Wohnsitzregelung |
+|---|---|---|
+| Sekundarstufe I (inkl. Untergymnasium) | 14'100.– | Art. 4 dieser Vereinbarung |
 
-RSZ
+<sup>2</sup> Sekundarstufe II:
 
-Beitritt
+| Ausbildungstyp | Beitrag pro Schuljahr[^6] | Anwendbare Wohnsitzregelung |
+|---|---|---|
+| Gymnasien (nach MAR) | 16'700.– | Art. 4 dieser Vereinbarung |
+| Fachmittelschulen, Vollzeitausbildung | 16'100.– | Art. 4 dieser Vereinbarung |
+| Maturitätskurse für Erwachsene | 7'100.– | Art. 4 dieser Vereinbarung |
+| Fachmaturitätsjahr und Vorbereitungskurse auf Hochschulstudiengänge, Teilzeitausbildungen je Jahreswochenlektion | 600.– | Art. 4 dieser Vereinbarung |
+| Berufsfachschulen: Validierungsverfahren, Teilpauschale I | 1'300.– | Berufsfachschulvereinbarung |
+| Berufsfachschulen: Validierungsverfahren, Teilpauschale II | 1'000.– | Berufsfachschulvereinbarung |
+| Berufsfachschulen: Validierungsverfahren, Teilpauschale III | 5'000.– | Berufsfachschulvereinbarung |
 
-Der Beitritt zu dieser Vereinbarung ist der Geschäftsstelle mitzuteilen.
+<sup>3</sup> Tertiärstufe:
 
-Mit dem Beitritt verpflichten sich die Kantone, die für den Vollzug der
-Vereinbarung notwendigen Daten in der vorgeschriebenen Weise zur
-Verfügung zu stellen.
-2
+| Ausbildungstyp | Beitrag pro Schuljahr[^7] | Anwendbare Wohnsitzregelung |
+|---|---|---|
+| Fachschulen und Höhere Fachschulen, Vollzeitausbildungen | 11'330.– \* | Art. 4 dieser Vereinbarung \* |
+| Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion | 380.– \* | Art. 4 dieser Vereinbarung \* |
+| Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt | 400.– \* | Interkantonale Fachhochschulvereinb \* |
 
-Mit Zustimmung der Vereinbarungskantone können weitere Kantone
-dieser Vereinbarung beitreten.
-3
+# A2 Anhang 2: Liste der Schulen
 
-Art. 14
+###### Art. A2-1
 
-Inkrafttreten
+<sup>1</sup> Die Liste der Schulen und die jeweilige Übernahme des Kantonsbeitrags kann auf der Bildungsdirektion oder im Internet unter bildung-z.ch/bkz/organisation/arbeiten/schulabkommen eingesehen werden.
 
-Diese Vereinbarung tritt in Kraft, wenn ihr mindestens vier Kantone beigetreten sind, frühestens jedoch auf den 1. August 2011.
-Art. 15
+A 2011, 1585, 1587, A 2012, 558
 
-Aufhebung bisheriger Vereinbarungen und
-Übergangsregelung
+# Änderungstabelle - Nach Beschluss
 
-Auf den Zeitpunkt des Inkrafttretens dieser Vereinbarung werden die
-folgenden Vereinbarungen aufgehoben:
-a) das Regionale Schulabkommen Zentralschweiz vom 30. April
-19933 sowie
-b) die Vereinbarung der Innerschweizer Kantone über Ausbildungen
-für Berufe des Gesundheitswesens vom 21. September 19984.
-Art. 16
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.05.2011 | 01.08.2012 | Erlass | Erstfassung | A 2011, 1585, 1587, A 2012, 558 |
+| 14.02.2014 | 01.08.2014 | Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Fachlich-individuelle Begleitung bei Attestausbildungen" | aufgehoben | - |
+| 10.02.2015 | 01.08.2015 | Art. A1-1 Abs. 3, Tabelle, "Höhere Fachschule Gesundheit Zentralschweiz" | aufgehoben | A 2015, 778 |
+| 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro Schuljahr" | geändert | A 2017, 500; A 2018, 441 |
+| 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung" | geändert | A 2017, 500; A 2018, 441 |
+| 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag pro Schuljahr" | geändert | A 2017, 500; A 2018, 441 |
+| 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Anwendbare Wohnsitzregelung" | geändert | A 2017, 500; A 2018, 441 |
+| 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | geändert | A 2017, 500; A 2018, 441 |
+| 06.03.2017 | 01.08.2017 | Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | geändert | A 2017, 500; A 2018, 441 |
 
-Kündigung
+# Änderungstabelle - Nach Artikel
 
-Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren
-jeweils auf den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf Beitragsjahren.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.05.2011 | 01.08.2012 | Erstfassung | A 2011, 1585, 1587, A 2012, 558 |
+| Art. A1-1 Abs. 2, Tabelle, "Berufsfachschulen: Fachlich-individuelle Begleitung bei Attestausbildungen" | 14.02.2014 | 01.08.2014 | aufgehoben | - |
+| Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Beitrag pro Schuljahr" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
+| Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Vollzeitausbildungen" / "Anwendbare Wohnsitzregelung" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
+| Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Beitrag pro Schuljahr" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
+| Art. A1-1 Abs. 3, Tabelle, "Fachschulen und Höhere Fachschulen, Teilzeitausbildungen je Jahreswochenlektion" / "Anwendbare Wohnsitzregelung" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
+| Art. A1-1 Abs. 3, Tabelle, "Höhere Fachschule Gesundheit Zentralschweiz" | 10.02.2015 | 01.08.2015 | aufgehoben | A 2015, 778 |
+| Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Beitrag pro Schuljahr" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
+| Art. A1-1 Abs. 3, Tabelle, "Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach) je ECTS-Punkt" / "Anwendbare Wohnsitzregelung" | 06.03.2017 | 01.08.2017 | geändert | A 2017, 500; A 2018, 441 |
 
-Die Unterstellung einzelner Ausbildungsangebote unter diese Vereinbarung sowie die Zahlungsbereitschaft für einzelne Ausbildungsangebote kann unter Einhaltung einer Frist von einem Jahr jeweils auf den
-31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt
-werden.
-2
-
-Art. 17
-
-Weiterdauer der Verpflichtungen
-
-Kündigt ein Kanton die Vereinbarung, die Unterstellung einzelner Ausbildungsangebote unter die Vereinbarung oder die Zahlungsbereitschaft
-für einzelne Ausbildungsangebote, bleiben die Verpflichtungen aus der
-
-6
-
-311.311
-
-RSZ
-
-Vereinbarung für die zum Zeitpunkt der Kündigung in Ausbildung befindlichen Lernenden bis zum Abschluss dieser Ausbildung bestehen.
-Art. 18
-
-Revision der Vereinbarung
-
-Die Vereinbarung kann mit Zustimmung aller Vereinbarungskantone
-revidiert werden.
-1
-
-Der Anhang I kann durch einstimmigen Beschluss der Konferenz der
-Vereinbarungskantone revidiert werden. Die Höhe der Kantonsbeiträge
-wird auf Antrag eines Vereinbarungskantons im Abstand von mindestens zwei Jahren, erstmals frühestens auf den 1. August 2013, überprüft
-und an die Kostenentwicklung angepasst. Massgebend sind die Berechnungsgrundsätze nach Art. 7.
-2
-
-Der Anhang II wird jährlich nachgeführt. Anträge werden behandelt,
-wenn sie vor dem 31. Dezember eines Jahres für das Folgejahr bei der
-Geschäftsstelle eintreffen.
-3
-
-Bürgenstock, 19. Mai 2011
-BILDUNGSDIREKTOREN-KONFERENZ ZENTRALSCHWEIZ
-Res Schmid
-Präsident
-
-Peter Gähwiler
-Regionalsekretär
-
-___________________
-1
-
-A 2011,1587; vom Landrat genehmigt am 23. November 2011, A 2011, 1585, A 2012,
-558; mit Beschluss der Bildungsdirektoren-Konferenz Zentralschweiz (BKZ) vom
-9. März 2012 in Kraft seit 1. August 2012
-2
-Das Konkordat über die Schiedsgerichtsbarkeit wurde mit der Einführung der eidgenössischen Zivilprozessordnung per 1. Januar 2011 ausser Kraft gesetzt. Das Verfahren
-richtet sich heute nach der Schweizerischen Zivilprozessordnung (SR 279)
-3
-A 1993, 1379
-4
-A 1999, 207
-
-Stand: 1. August 2012
-
-7
+[^1]: Das Konkordat über die Schiedsgerichtsbarkeit wurde mit der Einführung der eidgenössischen Zivilprozessordnung per 1. Januar 2011 ausser Kraft gesetzt. Das Verfahren richtet sich heute nach der Schweizerischen Zivilprozessordnung (SR 279) finden Anwendung.
+[^2]: Vom Landrat genehmigt am 23. November 2011, A 2011, 1585; mit Beschluss der Bildungsdirektoren-Konferenz Zentralschweiz (BKZ) vom 9. März 2012; A 2012, 558; in Kraft seit 1. August 2012
+[^3]: A 1993, 1379
+[^4]: A 1999, 207
+[^5]: Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in Rechnung gestellt
+[^6]: Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in Rechnung gestellt
+[^7]: Bei einer Abrechnung nach Semestern wird 50 Prozent des Beitrags pro Schuljahr in Rechnung gestellt
