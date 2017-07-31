@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516a"
 title: "Studienreglement über die Ausbildung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/62605/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/62609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11843"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Studienreglement
 über die Ausbildung der Pädagogischen Hochschule
 Luzern
 (PH-Ausbildungsreglement)
-vom 20. September 2013 (Stand 1. Februar 2016)
+vom 20. September 2013 (Stand 1. August 2017)
 
 Der Rektor der Pädagogischen Hochschule Luzern,
 gestützt auf § 14 Absatz 1j des Gesetzes über die Lehrerinnen- und Lehrerbildung und
-die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012 1 sowie auf
+die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 20121 sowie auf
 Artikel 9 Absatz 2h des Statuts der Pädagogischen Hochschule Luzern (PH-Statut) vom
 20. September 20132,
 beschliesst:
@@ -58,12 +58,16 @@ Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 G 2013 452
 
 2
-d. *
-e.
 
 Nr. 516a
+
+d. *
+
 Ausbildung zur Lehrperson mit Lehrdiplom der Sekundarstufe II für Maturitätsschulen,
+e.
 Ausbildung zur Lehrperson mit Diplom im Bereich Sonderpädagogik, Vertiefungsrichtung Schulische Heilpädagogik.
+3
+Es gilt für Studiengänge zur Ausbildung von Bildungsfachleuten. *
 
 Art. 2
 
@@ -84,36 +88,15 @@ Einvernehmen mit den betroffenen Dozentinnen und Dozenten einzelne Lehrveranstal
 Sie können keine Leistungsnachweise ablegen und keine ECTS-Punkte erwerben. Auf
 Verlangen erhalten sie eine Bestätigung der besuchten Lehrveranstaltungen.
 
-Nr. 516a
-
-3
-
 2 Aufnahme in die Ausbildung
 2.1 Allgemeine Bestimmungen
 Art. 4 *
 
 Grundsatz
-Die Aufnahme in einen Studiengang an der PH Luzern richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der
-Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) 3, sofern diese
-im Folgenden nicht ergänzt werden.
+Die Aufnahme in einen Studiengang der PH Luzern, der von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannt ist (Grundausbildungen),
+richtet sich nach den massgebenden Anerkennungsreglementen sowie nach den massgebenden Richtlinien der EDK3, sofern diese im Folgenden nicht ergänzt werden. *
 1
 
-Art. 5
-
-Ausländische Vorbildung
-Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der
-Schweizer Universitäten.
-1
-
-2.2 Voraussetzungen der prüfungsfreien Aufnahme
-Art. 6
-
-Aufnahmevoraussetzung Studiengang Lehrdiplom Sekundarstufe II für
-Maturitätsschulen *
-1
-Die Zulassung zum Studium im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt voraus: *
-a.
-einen universitären Master- oder Lizenziatsabschluss in der entsprechenden Studienrichtung oder
 3
 
 Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998
@@ -127,21 +110,37 @@ die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der
 10. Juni 1999 (Ziff. 4.2.2.3. Erlasssammlung der EDK); Richtlinien für die Anerkennung von Lehrbefähigungen für zusätzliche Fächer und zusätzliche Klassenstufen der Vorschul- und Primarstufe sowie
 für zusätzliche Fächer der Sekundarstufe I vom 28. Oktober 2010 (Ziff. 4.2.2.3.1. Erlasssammlung
 der EDK); Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe
-I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschulund Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der
-EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
-
-4
 
 Nr. 516a
 
-b.
+3
 
+2
+
+Für die Aufnahme in die weiteren Studiengänge der PH Luzern sind die Bestimmungen
+dieses Reglements anwendbar. *
+
+Art. 5
+
+Ausländische Vorbildung
+Die Anerkennung von ausländischen Vorbildungen für die Aufnahme in einen Studiengang der PH Luzern richtet sich nach den Empfehlungen der Rektorenkonferenz der
+schweizerischen Hochschulen. *
+1
+
+2.2 Voraussetzungen der prüfungsfreien Aufnahme
+Art. 6
+
+Aufnahmevoraussetzung Studiengang Lehrdiplom Sekundarstufe II für
+Maturitätsschulen *
+1
+Die Zulassung zum Studium im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen setzt voraus: *
+a.
+einen universitären Master- oder Lizenziatsabschluss in der entsprechenden Studienrichtung oder
+b.
 für an einer Universität immatrikulierte Studierende, die ein Studium in der entsprechenden Studienrichtung absolvieren, einen erfolgreichen Abschluss des
 Grundstudiums oder einen Bachelorabschluss im Hauptfach der entsprechenden
 Studienrichtung oder
-für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
-
-c. *
+c. * für Bewerberinnen und Bewerber, welche ein Lehrdiplom in einem Zusatzfach erlangen wollen, ein EDK-anerkanntes Lehrdiplom für Maturitätsschulen und fachwissenschaftliche Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung.
 
 Art. 7
 
@@ -157,20 +156,50 @@ nachzuweisen.
 Bewerberinnen und Bewerber ohne EDK-anerkanntes Lehrdiplom haben insgesamt
 mindestens zwei Jahre unterrichtspraktische Erfahrung an Regelklassen der Vorschul-,
 Primar- oder Sekundarstufe I oder praktische Erfahrung in einem verwandten Studienbereich im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad nachzuweisen. *
+I vom 26. August 1999 (Ziff. 4.2.2.4. Erlasssammlung der EDK); Richtlinien für die Anerkennung einer Ausbildung zur Lehrperson der Sekundarstufe I auf Masterstufe für Lehrpersonen der Vorschulund Primarstufe sowie der Primarstufe vom 28. Oktober 2010 (Ziff. 4.2.2.4.1. Erlasssammlung der
+EDK). Auf diese Erlasse wird im Folgenden nicht mehr hingewiesen.
+
+4
+
+Nr. 516a
+
 3
 
 Die Zulassung zum Teilzeitstudium im Studiengang Schulische Heilpädagogik setzt
 eine Bestätigung über ein bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen
 Bereich voraus.
 
+Art. 7a *
+
+Aufnahmevoraussetzung Studiengang Fachdidaktik
+Die Zulassung zum Studium im Studiengang Fachdidaktik setzt voraus:
+a.
+einen universitären Lizentiats-, Master-, oder Bachelorabschluss in der entsprechenden Studienrichtung sowie fachwissenschaftliche und fachdidaktische Studienleistungen im Umfang von mindestens 60 ECTS-Punkten im Fach der entsprechenden Studienrichtung oder
+b.
+bei Bewerberinnen und Bewerbern, welche ein EDK-anerkanntes Lehrdiplom,
+einen Bachelorabschluss Sekundarstufe I einer pädagogischen Hochschule oder
+einen universitären Bachelorabschluss in Erziehungswissenschaften vorweisen:
+1.
+für die Studienrichtung Geschichtsdidaktik und öffentliche Geschichtsvermittlung fachwissenschaftliche und fachdidaktische Studienleistungen im
+Umfang von mindestens 36 ECTS-Punkten im Fach der entsprechenden
+Studienrichtung oder
+2.
+für die Studienrichtung Natur, Mensch, Gesellschaft und Nachhaltige Entwicklung fachwissenschaftliche und fachdidaktische Studienleistungen im
+Umfang von mindestens 30 ECTS-Punkten im Fach der entsprechenden
+Studienrichtung.
+2
+Bewerberinnen und Bewerber ohne Abschluss gemäss Absatz 1 können aufgenommen
+werden, wenn sie einen gleichwertigen und anerkannten Abschluss vorweisen.
+1
+
 Art. 8 *
 
 Sprachennachweis
-Von Bewerberinnen und Bewerbern, deren Muttersprache nicht Deutsch ist und welche
+Von Bewerberinnen und Bewerbern, deren Erstsprache nicht Deutsch ist und welche
 die für die Aufnahme anerkannten Vorbildungsausweise nicht an einer Schule mit der
 Unterrichtssprache Deutsch erworben haben, wird ein Nachweis der Sprachkompetenz
 in Deutsch mündlich und schriftlich, in der Regel auf dem Niveau C2 des gemeinsamen
-Europäischen Referenzrahmens für Sprachen, verlangt.
+Europäischen Referenzrahmens für Sprachen, verlangt. *
 1
 
 Art. 9
@@ -256,7 +285,7 @@ den Studiengang Sekundarstufe I mit einem anerkannten Fachmittelschulausweis mü
 Art. 14
 
 Aufnahmeprüfung
-Die Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I orientiert sich an den massgebenden Richtlinien und am massgebenden Reglement der EKD4, sofern diese im Folgenden nicht ergänzt werden.
+Die Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I orientiert sich an den massgebenden Richtlinien und am massgebenden Reglement der EDK4, sofern diese im Folgenden nicht ergänzt werden.
 1
 
 2
@@ -345,8 +374,8 @@ Bachelorstudium Primarstufe,
 c.
 Bachelor- und Masterstudium Sekundarstufe I,
 d. * Studium für Lehrdiplome der Sekundarstufe II für Maturitätsschulen,
-e.
-Masterstudium Schulische Heilpädagogik.
+e. * Masterstudium Schulische Heilpädagogik,
+f. * Masterstudium Fachdidaktik.
 1
 
 8
@@ -373,8 +402,7 @@ bestehen können. Die Fächer bieten Haupt- und Teilmodule an.
 Jedem Studiengang liegt ein Studienplan zugrunde. Dieser ist in Haupt- und Teilmodule gegliedert.
 3
 
-In jedem Studiengang wird während des ersten Studienjahres eine Eignungsabklärung
-vorgenommen. Das Nähere wird in den Ausführungsbestimmungen geregelt.
+Während des ersten Studienjahres wird in den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe, Sekundarstufe I sowie bei Studierenden ohne EDKanerkanntes Lehrdiplom im Studiengang Schulische Heilpädagogik eine Eignungsabklärung vorgenommen. Das Nähere wird in den Ausführungsbestimmungen geregelt. *
 
 Art. 18
 
@@ -421,8 +449,7 @@ Vorleistungen können anerkannt werden, wenn sie gleichwertig zu erforderlichen 
 2
 
 Im Studiengang Lehrdiplom Sekundarstufe II für Maturitätsschulen müssen mindestens
-30 ECTS-Punkte und in den übrigen Studiengängen mindestens 60 ECTS-Punkte an der
-PH Luzern erbracht werden. *
+30 ECTS-Punkte und in den übrigen Studiengängen in der Regel mindestens 60 ECTSPunkte an der PH Luzern erbracht werden. *
 
 Art. 21
 
@@ -479,8 +506,8 @@ Nr. 516a
 2
 
 Die Kompensation einer ungenügenden Leistung in einem Teilmodul ist möglich, wenn
-die Bewertung der Teilmodule mittels Punkte vorgenommen wird. In diesem Fall muss
-eine festgelegte Mindestpunktzahl für das Hauptmodul erreicht werden.
+die Bewertung der Teilmodule mittels Punkten vorgenommen wird. In diesem Fall muss
+eine festgelegte Mindestpunktzahl für das Hauptmodul erreicht werden. *
 
 Art. 24
 
@@ -588,6 +615,12 @@ c.
 einer praktischen Prüfung im Studienbereich «Berufsstudien» und
 d.
 der Masterarbeit.
+9
+Die Masterprüfung im Studiengang Fachdidaktik besteht aus: *
+a.
+Prüfungen in jedem Studienbereich und
+b.
+der Masterarbeit.
 
 Art. 27
 
@@ -601,16 +634,16 @@ Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten sowie 
 Die Bachelor- oder Masterarbeit ist schriftlich und in Einzel- oder Gruppenarbeit zu
 verfassen.
 
+12
+
+Nr. 516a
+
 Art. 28
 
 Wiederholung
 Eine nicht bestandene Prüfung oder eine nicht bestandene Bachelor- oder Masterarbeit
 kann an einem ordentlichen Prüfungstermin einmal wiederholt werden.
 1
-
-12
-
-Nr. 516a
 
 2
 
@@ -621,16 +654,17 @@ Art. 29
 
 Bestehen der Abschlussprüfung
 Die Abschlussprüfung ist bestanden, wenn sämtliche Prüfungen und die Bachelor- oder
-Masterarbeit mindestens mit dem Leistungswert E gemäss der Bewertungsskala bewertet werden.
+Masterarbeit mindestens mit der Bewertung E gemäss der Bewertungsskala bewertet
+werden. *
 1
 
 Art. 30
 
 Diplom
-Das Diplom bestätigt das Bestehen des Studiums in einem Studiengang der PH Luzern
-und die damit verbundene Lehrbefähigung für Kindergarten und Unterstufe der Primarschule, für die Primarstufe, für die Sekundarstufe I, für die Sekundarstufe II oder in
-Schulischer Heilpädagogik. Die Diplomurkunde wird von der Präsidentin oder vom Präsidenten des Rates der PH Luzern (PH-Rat) und von der Rektorin oder vom Rektor der
-PH Luzern unterzeichnet.
+Das Diplom für EDK-anerkannte Studiengänge bestätigt das Bestehen des Studiums in
+einem Studiengang der PH Luzern und die damit verbundene Lehrbefähigung für Kindergarten und Unterstufe der Primarschule, für die Primarstufe, für die Sekundarstufe I,
+für die Sekundarstufe II für Maturitätsschulen oder in Schulischer Heilpädagogik. Für
+die übrigen Studiengänge bestätigt das Diplom das Bestehen des Studiums in einem Studiengang der PH Luzern. Das Nähere wird in den Ausführungsbestimmungen festgelegt. *
 1
 
 1bis
@@ -641,9 +675,20 @@ und von mindestens 90 ECTS-Punkten für das Zweit- oder Zusatzfach voraus. *
 
 Die Erteilung des Diploms im Studiengang Schulische Heilpädagogik setzt eine nachgewiesene studienbegleitende Berufstätigkeit in einem heilpädagogischen Tätigkeitsfeld
 im Umfang von mindestens 600 Stunden voraus. *
+1quater
+
+Die Erteilung des Diploms im Studiengang Fachdidaktik setzt bei Studierenden, die
+gemäss Artikel 7a Absatz 1b zum Studium zugelassen wurden, nachgewiesene fachwissenschaftliche und fachdidaktische Studienleistungen im Fach der entsprechenden Studienrichtung im Umfang von mindestens 60 ECTS-Punkten voraus. *
+
+Nr. 516a
+
+13
+
 2
 
-Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden Richtlinien sowie nach dem Titelreglement6 der EDK.
+Der Titel, der mit dem Diplom für EDK-anerkannte Studiengänge verliehen wird, richtet sich nach den massgebenden Anerkennungsreglementen und nach den massgebenden
+Richtlinien sowie nach dem Titelreglement 6 der EDK. Der Titel, der mit dem Diplom für
+die übrigen Studiengänge verliehen wird, wird in den Ausführungsbestimmungen festgelegt. *
 3
 
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
@@ -654,15 +699,6 @@ b.
 ein Diplomzusatz, welcher den absolvierten Studiengang und die Ausbildungsziele näher beschreibt sowie eine Lern- und Leistungsdokumentation enthält und
 c.
 eine Bescheinigung über das Spezialisierungsstudium in den Studiengängen Kindergarten und Unterstufe der Primarschule, Primarstufe sowie Sekundarstufe I.
-
-6
-
-Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
-(Erlasssammlung der EDK Ziff. 4.2.2.6.).
-
-Nr. 516a
-
-13
 
 4 Organe
 Art. 31
@@ -675,9 +711,9 @@ die Gesamtverantwortung über die angebotenen Ausbildungen.
 2
 
 Die Rektorin oder der Rektor hat insbesondere folgende Aufgaben. Sie oder er
-a.
-erlässt für jeden Studiengang einen Studienplan nach den Vorgaben der EDK und
-legt diesen dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor,
+a. * erlässt für jeden Studiengang einen Studienplan. Sie oder er legt den Studienplan
+dem Bildungs- und Kulturdepartement des Kantons Luzern zur Genehmigung vor,
+wenn dieser nach den Vorgaben der EDK zu erstellen ist.
 b.
 entscheidet über die Aufnahme in die Ausbildung an der PH Luzern.
 
@@ -691,7 +727,16 @@ oder er im Rahmen der Anforderungen der Studienpläne das Anspruchsniveau der Au
 
 2
 
+6
+
 Sie oder er erlässt Ausführungsbestimmungen zu diesem Reglement.
+
+Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
+(Erlasssammlung der EDK Ziff. 4.2.2.6.).
+
+14
+
+Nr. 516a
 
 Art. 33
 
@@ -720,22 +765,23 @@ Dozentin oder Dozent
 Die zuständige Dozentin oder der zuständige Dozent entscheidet über das Bestehen eines Teilmoduls.
 1
 
-14
-
-Nr. 516a
-
 Art. 36
 
 Prüfungskommission
 Die Prüfungskommission setzt sich aus der Rektorin oder dem Rektor, der Prorektorin
 oder dem Prorektor Ausbildung, den Studiengangsleiterinnen und Studiengangsleitern,
 der Leiterin oder dem Leiter Grundjahr und einer Vertreterin oder einem Vertreter einer
-anderen Hochschule zusammen. *
+anderen Hochschule zusammen. Die Mitglieder der Prüfungskommission können sich
+vertreten lassen. *
 1
 
+1bis
+
+Für Entscheide in Studiengängen, an denen andere Hochschulen als Trägerinnen beteiligt sind, kann die Rektorin oder der Rektor je eine Vertreterin oder einen Vertreter
+dieser Hochschulen als stimmberechtigtes Mitglied einladen. *
 2
 
-Sie entscheidet
+Die Prüfungskommission entscheidet *
 a.
 über das Bestehen der Eignungsabklärung,
 b.
@@ -743,8 +789,16 @@ b.
 c.
 am Ende des Studiums über das Bestehen der Abschlussprüfung sowie über die
 Erteilung des entsprechenden Lehrdiploms.
+2bis
+In Ausnahmefällen kann die Rektorin oder der Rektor eine Entscheidfassung auf dem
+Zirkularweg anordnen. *
 3
+
 Die Prüfungskommission eröffnet den Entscheid über das Nichtbestehen eines Teilmoduls, wenn nur noch eine Möglichkeit zum Bestehen des Teilmoduls gegeben ist.
+
+Nr. 516a
+
+15
 
 Art. 37
 
@@ -781,10 +835,6 @@ Art. 39
 Disziplinartatbestände
 Die Studierenden haben sich an die Hausordnung zu halten.
 
-Nr. 516a
-
-15
-
 2
 
 Studierende, die gegen Erlasse der PH Luzern oder gegen Anordnungen der zuständigen Organe oder der Dozentinnen und Dozenten verstossen oder die sich unredlich verhalten, insbesondere durch den Gebrauch unerlaubter Hilfsmittel bei Leistungsnachweisen und Abschlussprüfungen, können disziplinarisch bestraft werden.
@@ -809,6 +859,12 @@ Androhung des Ausschlusses von einzelnen Veranstaltungen oder von einzelnen
 Prüfungen,
 d.
 Ausschluss von einzelnen Veranstaltungen oder von einzelnen Prüfungen,
+1
+
+16
+
+Nr. 516a
+
 e.
 Androhung des Ausschlusses aus der PH Luzern,
 f.
@@ -816,8 +872,6 @@ Ausschluss aus der PH Luzern.
 2
 Der oder dem betroffenen Studierenden ist vor Anordnung einer Disziplinarmassnahme
 das rechtliche Gehör zu gewähren.
-1
-
 3
 
 Art und Dauer der Disziplinarmassnahme richtet sich nach der Bedeutung der beeinträchtigten oder gefährdeten Interessen der PH Luzern sowie nach dem Verschulden, den
@@ -843,10 +897,6 @@ oder eine andere Studienleistung aus wichtigen Gründen nicht antreten oder voll
 kann, hat das zuständige Organ umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 1
 
-16
-
-Nr. 516a
-
 2
 
 Ist die Verhinderung unentschuldigt oder liegen keine wichtigen Gründe für die Verhinderung vor, so gilt die entsprechende Studienleistung als nicht bestanden.
@@ -863,6 +913,10 @@ Prorektorin oder der Prorektor Ausbildung eine erneute Eignungsabklärung anordn
 
 Die Rektorin oder der Rektor kann Studierende, bei denen sich während der Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der
 Ausbildung ausschliessen.
+
+Nr. 516a
+
+17
 
 Art. 44
 
@@ -899,12 +953,6 @@ Studierende, die unter dem Konkordatsrecht an die Pädagogische Hochschule Zentr
 Aufnahmeverfahren, die vor Inkrafttreten dieses Reglements begonnen haben, werden
 nach bisherigem Recht abgeschlossen.
 
-7
-
-SRL Nr. 40
-
-Nr. 516a
-
 Art. 46
 
 Inkrafttreten
@@ -914,13 +962,13 @@ durch das Bildungs- und Kulturdepartement des Kantons Luzern zu genehmigen. 8
 
 2
 
+7
 8
 
 Das Ausbildungsreglement ist zu veröffentlichen.
 
+SRL Nr. 40
 Vom Bildungs- und Kulturdepartement des Kantons Luzern genehmigt am 20. September 2013.
-
-17
 
 18
 
@@ -930,13 +978,19 @@ Nr. 516a
 Element
 Erlass
 Art. 1 Abs. 2, d.
+Art. 1 Abs. 3
 Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1
 Art. 6
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1, c.
 Art. 7 Abs. 2
+Art. 7a
 Art. 8
+Art. 8 Abs. 1
 Art. 11 Abs. 3
 Art. 12
 Art. 13 Abs. 1
@@ -956,103 +1010,166 @@ Art. 15 Abs. 3
 Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 16 Abs. 1, d.
+Art. 16 Abs. 1, e.
+Art. 16 Abs. 1, f.
 Art. 16 Abs. 2
+Art. 17 Abs. 3
 Art. 20 Abs. 2
+Art. 20 Abs. 2
+Art. 23 Abs. 2
 Art. 26 Abs. 5
 Art. 26 Abs. 7
 Art. 26 Abs. 8
+Art. 26 Abs. 9
+Art. 29 Abs. 1
+Art. 30 Abs. 1
 Art. 30 Abs. 1bis
 Art. 30 Abs. 1bis
 Art. 30 Abs. 1ter
+Art. 30 Abs. 1quater
+Art. 30 Abs. 2
+Art. 31 Abs. 2, a.
 Art. 36 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 1bis
+Art. 36 Abs. 2
+Art. 36 Abs. 2bis
 
 Beschlussdatum
 20.09.2013
 07.01.2015
+29.05.2017
 04.07.2014
+29.05.2017
+29.05.2017
+29.05.2017
 07.01.2015
 07.01.2015
 07.01.2015
 20.11.2015
 20.11.2015
+29.05.2017
 07.01.2015
+29.05.2017
 20.11.2015
 04.07.2014
 07.01.2015
-04.07.2014
-20.11.2015
-04.07.2014
-20.11.2015
-20.11.2015
-20.11.2015
-20.11.2015
-20.11.2015
-20.11.2015
-04.07.2014
 04.07.2014
 20.11.2015
 04.07.2014
 20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+20.11.2015
+04.07.2014
+04.07.2014
+20.11.2015
+04.07.2014
+20.11.2015
 04.07.2014
 07.01.2015
+29.05.2017
+29.05.2017
+07.01.2015
+29.05.2017
+07.01.2015
+29.05.2017
+29.05.2017
 07.01.2015
 07.01.2015
 07.01.2015
-07.01.2015
-07.01.2015
+29.05.2017
+29.05.2017
+29.05.2017
 07.01.2015
 20.11.2015
 07.01.2015
+29.05.2017
+29.05.2017
+29.05.2017
 07.01.2015
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
 
 Inkrafttreten
 01.08.2013
 01.02.2015
+01.08.2017
 01.04.2014
+01.08.2017
+01.08.2017
+01.08.2017
 01.02.2015
 01.02.2015
 01.02.2015
 01.02.2016
 01.02.2016
+01.08.2017
 01.02.2015
+01.08.2017
 01.02.2016
 01.04.2014
 01.02.2015
-01.04.2014
-01.02.2016
-01.04.2014
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.02.2016
-01.04.2014
 01.04.2014
 01.02.2016
 01.04.2014
 01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.02.2016
+01.04.2014
+01.04.2014
+01.02.2016
+01.04.2014
+01.02.2016
 01.04.2014
 01.02.2015
+01.08.2017
+01.08.2017
+01.02.2015
+01.08.2017
+01.02.2015
+01.08.2017
+01.08.2017
 01.02.2015
 01.02.2015
 01.02.2015
-01.02.2015
-01.02.2015
+01.08.2017
+01.08.2017
+01.08.2017
 01.02.2015
 01.02.2016
 01.02.2015
+01.08.2017
+01.08.2017
+01.08.2017
 01.02.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
 geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -1070,6 +1187,11 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1080,47 +1202,78 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 452
 G 2015 40
+G 2017-074
 G 2014 296
+G 2017-074
+G 2017-074
+G 2017-074
 G 2015 40
 G 2015 40
 G 2015 40
 G 2015 353
 G 2015 353
+G 2017-074
 G 2015 40
+G 2017-074
 G 2015 353
 G 2014 296
 G 2015 40
-G 2014 296
-G 2015 353
-G 2014 296
-G 2015 353
-G 2015 353
-G 2015 353
-G 2015 353
-G 2015 353
-G 2015 353
-G 2014 296
 G 2014 296
 G 2015 353
 G 2014 296
 G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2015 353
+G 2014 296
+G 2014 296
+G 2015 353
+G 2014 296
+G 2015 353
 G 2014 296
 G 2015 40
+G 2017-074
+G 2017-074
+G 2015 40
+G 2017-074
+G 2015 40
+G 2017-074
+G 2017-074
 G 2015 40
 G 2015 40
 G 2015 40
-G 2015 40
-G 2015 40
+G 2017-074
+G 2017-074
+G 2017-074
 G 2015 40
 G 2015 353
 G 2015 40
+G 2017-074
+G 2017-074
+G 2017-074
 G 2015 40
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
 
 Nr. 516a
 
@@ -1165,6 +1318,27 @@ Beschlussdatum
 20.11.2015
 20.11.2015
 20.11.2015
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
+29.05.2017
 
 Inkrafttreten
 01.08.2013
@@ -1204,6 +1378,27 @@ Inkrafttreten
 01.02.2016
 01.02.2016
 01.02.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -1243,6 +1438,27 @@ Art. 15 Abs. 1, e.
 Art. 15 Abs. 2
 Art. 15 Abs. 3
 Art. 30 Abs. 1bis
+Art. 1 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 7a
+Art. 8 Abs. 1
+Art. 16 Abs. 1, e.
+Art. 16 Abs. 1, f.
+Art. 17 Abs. 3
+Art. 20 Abs. 2
+Art. 23 Abs. 2
+Art. 26 Abs. 9
+Art. 29 Abs. 1
+Art. 30 Abs. 1
+Art. 30 Abs. 1quater
+Art. 30 Abs. 2
+Art. 31 Abs. 2, a.
+Art. 36 Abs. 1
+Art. 36 Abs. 1bis
+Art. 36 Abs. 2
+Art. 36 Abs. 2bis
 
 Änderung
 Erstfassung
@@ -1282,6 +1498,27 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 452
@@ -1321,3 +1558,24 @@ G 2015 353
 G 2015 353
 G 2015 353
 G 2015 353
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
+G 2017-074
