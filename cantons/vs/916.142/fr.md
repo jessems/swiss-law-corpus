@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2209/show_as_json"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la vigne et le vin
 
 (OVV)
 
-du 17.03.2004 (état 01.01.2017)
+du 17.03.2004 (état 01.08.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -1201,6 +1201,10 @@ arrête:
 
 <sup>3</sup> Toutes les tâches attribuées antérieurement au SCAV et qui sont transférées au service par modifications légales du 1<sup>er</sup> janvier 2017 continuent à être exécutées par le SCAV pour les millésimes 2017 et ceux qui l'ont précédé. \*
 
+<sup>4</sup> Le Fendant AOC du Valais produit à partir de la vendange 2017 peut être coupé avec du vin AOC de Suisse issu du cépage chasselas à concurrence de 10 pour cent, pour autant que ce dernier n'ait pas été élaboré en utilisant des morceaux de bois de chêne ni n'ait été édulcoré à l'aide de moût de raisins, de moût de raisins concentré, de moût de raisins concentré rectifié ou de tout autre produit similaire. \*
+
+<sup>5</sup> Les vins AOC du Valais issus majoritairement du cépage pinot noir ou du cépage gamay produits à partir de la vendange 2017 peuvent être coupés avec des vins AOC de Suisse de même couleur à concurrence de 10 pour cent, pour autant que ces derniers n'aient pas été élaborés en utilisant des morceaux de bois de chêne ni n'aient été édulcorés à l'aide de moût de raisins, de moût de raisins concentré, de moût de raisins concentré rectifié ou de tout autre produit similaire. \*
+
 ###### Art. 115 Abrogations
 
 <sup>1</sup> Sont abrogés:
@@ -1481,6 +1485,8 @@ RCV BO/Abl. 15/2004
 | 27.04.2016 | 01.01.2017 | Art. 113a | introduit | BO/Abl. 19/2016 |
 | 27.04.2016 | 01.01.2017 | Art. 113b | introduit | BO/Abl. 19/2016 |
 | 27.04.2016 | 01.01.2017 | Art. 114 al. 3 | modifié | BO/Abl. 19/2016 |
+| 09.08.2017 | 01.08.2017 | Art. 114 al. 4 | introduit | BO/Abl. 34/2017 |
+| 09.08.2017 | 01.08.2017 | Art. 114 al. 5 | introduit | BO/Abl. 34/2017 |
 
 # Tableau des modifications par disposition
 
@@ -1743,3 +1749,5 @@ RCV BO/Abl. 15/2004
 | Art. 113a | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 113b | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 114 al. 3 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
+| Art. 114 al. 4 | 09.08.2017 | 01.08.2017 | introduit | BO/Abl. 34/2017 |
+| Art. 114 al. 5 | 09.08.2017 | 01.08.2017 | introduit | BO/Abl. 34/2017 |
