@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.516"
 title: "Arrêté concernant les formatrices et formateurs d'adultes des établissements scolaires et institutions formatrices actifs dans la formation professionnelle"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/58056/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/58057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10985"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ dans la formation professionnelle
 
 Etat au
 er
-1 janvier 2017
+1 août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
@@ -151,15 +151,11 @@ professionnelle
 Art. 10 Le FA est assuré contre les conséquences économiques de la
 retraite, du décès et de l'invalidité par l'institution de prévoyance qui couvre le
 personnel de la fonction publique.
-
-Frais de
-remplacement
-
-Art. 11 Le FA fait d'office partie de la Caisse cantonale de remplacement du
-personnel des établissements d'enseignement public, du 2 octobre 19688).
+Art. 118)
 5)
 6)
 7)
+8)
 
 2
 
@@ -170,6 +166,8 @@ er
 Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1 janvier 2017
 er
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
+er
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 
 415.516
 Renvoi à d’autres
@@ -213,15 +211,13 @@ l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
-
-RSN 410.423.1
-FO 1999 N° 95
+9)
 10)
+
+FO 1999 N° 95
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-9)
 
 3
