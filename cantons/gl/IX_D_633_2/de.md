@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2016-03-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/1860/show_as_json"
+version: "2017-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/2/versions/1943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz \*
 
 (Veterinärverordnung, VetV)
 
-Vom 17.09.2013 (Stand 01.03.2016)
+Vom 17.09.2013 (Stand 01.08.2017)
 
 Der Regierungsrat,
 
@@ -187,11 +187,16 @@ verordnet:
 
 ###### Art. 21 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Als Voraussetzung für die Haltung eines oder mehrerer Hunde mit erhöhtem Gefährdungspotenzial gilt grundsätzlich das Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit (Art. 24 f.). Dieses Erfordernis entfällt, wenn eine Halterbewilligung eines anderen Kantons vorliegt. Zudem kann der Kantonstierarzt oder die Kantonstierärztin in besonderen Fällen vom Erfordernis absehen, sofern Sicherheit der Tierhaltung und Beachtung des Tierschutzes anderweitig beurteilt werden können.
+<sup>1</sup> Personen, die einen oder mehrere Hunde mit erhöhtem Gefährdungspotenzial (Art. 19) halten, haben folgende Voraussetzungen zu erfüllen: \*
+
+- a. \* Erlangung eines Nachweises über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a) innert eines Jahres nach Erwerb des Hundes;
+- b. \* Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit (Art. 24 f.).
+
+<sup>1a</sup> Das Erfordernis gemäss Absatz 1 Buchstabe b entfällt, wenn eine Halterbewilligung eines anderen Kantons vorliegt. Der Kantonstierarzt oder die Kantonstierärztin kann in besonderen Fällen vom Erfordernis befreien, sofern die Sicherheit der Tierhaltung und Beachtung des Tierschutzes anderweitig beurteilt werden können. \*
 
 <sup>2</sup> Für die Haltung von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit Anteilen der betreffenden Rassen wird zudem vorausgesetzt, dass der Halter oder die Halterin mindestens 18 Jahre alt ist und die Lebensführung eine sichere und tierschutzkonforme Haltung des Hundes erwarten lässt.
 
-<sup>3</sup> Die Bewilligung zur Mehrhundehaltung wird erteilt, wenn kein spezielles Risiko und keine Missachtung des Tierschutzes erkennbar sind.
+<sup>3</sup> Die Bewilligung zur Mehrhundehaltung (Art. 20) wird erteilt, wenn innert eines Jahres nach Erwerb des Hundes ein Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a) erbracht wird sowie kein spezielles Risiko und keine Missachtung des Tierschutzes erkennbar sind. \*
 
 <sup>4</sup> Gehört zur Mehrhundehaltung mindestens ein Hund der in Artikel 19 aufgelisteten Rassen, setzt die Bewilligungserteilung grundsätzlich voraus, dass alle Hunde die Prüfung über Gehorsam und Führigkeit bestanden haben. Stösst ein solcher Hund zu einer bereits bewilligten Hundegruppe, so bedarf es einer neuen Bewilligung.
 
@@ -208,7 +213,7 @@ verordnet:
 <sup>1</sup> Mit dem Gesuch sind folgende Unterlagen einzureichen:
 
 - a. Personenausweis;
-- b. Sachkundenachweis 1, sofern benötigt;
+- b. \* …
 - c. gültige Privathaftpflichtversicherung, die den Hund oder die Hunde in die versicherte Summe mit einschliesst.
 
 <sup>2</sup> Für die Bewilligung zur Haltung eines oder mehrerer Hunde gemäss Artikel 21 Absatz 2 sind zusätzlich folgende Dokumente neuen Datums einzureichen:
@@ -219,12 +224,25 @@ verordnet:
 
 <sup>3</sup> Innert 14 Tagen nach Erhalt nachzureichen sind:
 
-- a. Sachkundenachweis 2;
+- a. \* Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen gemäss Artikel 23a;
 - b. Bestätigung der bestandenen Prüfung gemäss den Artikeln 24 und 25.
+
+###### Art. 23a \* Nachweis über Kenntnisse und Fähigkeiten der Hundehaltung
+
+<sup>1</sup> Als Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen werden anerkannt:
+
+- a. ein eidgenössischer Sachkundenachweis oder
+- b. das Bestehen des kantonalen Ausbildungslehrganges.
+
+<sup>2</sup> Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis gemäss Absatz 1 mit jedem Hund zu erbringen. Bei Mehrhundehaltungen (Art. 20) ist der Nachweis gemäss Absatz 1 einmalig zu erbringen.
+
+<sup>3</sup> Der Kantonstierarzt bzw. die Kantonstierärztin regelt die Einzelheiten des kantonalen Ausbildungslehrganges.
 
 ###### Art. 24 Anerkannte Prüfungen
 
-<sup>1</sup> Im Sinne von Artikel 21 Absatz 1 gelten Prüfungen für Sport- und Gebrauchshunde der Schweizerischen und der Internationalen Kynologischen Gesellschaft (SKG/FCI) mit einem Prüfungsteil Unterordnung sowie bestimmte Spezialausbildungen für Hunde als anerkannt. Die anerkannten Prüfungen und Spezialausbildungen sind im Anhang aufgeführt.
+<sup>1</sup> Im Sinne von Artikel 21 Absatz 1 Buchstabe b gelten Prüfungen für Sport- und Gebrauchshunde der Schweizerischen und der Internationalen Kynologischen Gesellschaft (SKG/FCI) mit einem Prüfungsteil Unterordnung und Führigkeit sowie bestimmte Spezialausbildungen für Hunde als anerkannt. Die anerkannten Prüfungen und Spezialausbildungen sind im Anhang aufgeführt. \*
+
+<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin kann andere Prüfungen mit einem Prüfungsteil Unterordnung und Führigkeit anerkennen, sofern sie inhaltlich gleichwertig sind und von einer neutralen Prüfstelle abgenommen werden. \*
 
 ###### Art. 25 Prüfungsbestehen; fehlender Prüfungserfolg
 
@@ -251,15 +269,15 @@ verordnet:
 
 <sup>2</sup> Das Departement kann in der Vereinbarung mit der Melde- und Registrierstelle vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende Angaben registriert werden: \*
 
-- a. die Erlangung der bundesrechtlich vorgeschriebenen Sachkundenachweise;
+- a. \* die Erlangung eines Nachweises über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a);
 - b. die Erteilung der Bewilligung zur Haltung eines Hundes mit erhöhtem Gefährdungspotenzial oder zur Mehrhundehaltung mit dem Bewilligungsdatum;
 - c. Auflagen zur Hundehaltung.
 
 <sup>3</sup> Es kann für die Registrierung der Zusatzdaten eine andere Stelle vorsehen.
 
-###### Art. 28 Sachkundenachweise
+###### Art. 28 Versicherungspflicht \*
 
-<sup>1</sup> Die Hundehalter sind verpflichtet, spätestens einen Monat nach Erwerb des Sachkundenachweises oder der Sachkundenachweise gemäss Artikel 68 der eidgenössischen Tierschutzverordnung dem Einwohneramt der Wohngemeinde unaufgefordert eine Kopie zuzustellen.
+<sup>1</sup> Die Hundehalter sind verpflichtet, spätestens einen Monat nach Erwerb des Hundes dem Einwohneramt der Wohngemeinde unaufgefordert eine Kopie der Versicherungspolice zuzustellen. \*
 
 ###### Art. 29 Zugriffsberechtigung weiterer Stellen
 
@@ -369,14 +387,16 @@ verordnet:
 - 7. Gehorsamkeitsprüfung (Obedience);
 - 8. Lawinenhund (LawH);
 - 9. Katastrophenhund (KH);
-- 10. Wasserarbeitshund (WAH).
+- 10. \* Wasserarbeitshund (WAH);
+- 11. \* andere vom Kantonstierarzt oder von der Kantonstierärztin als gleichwertig anerkannte Prüfungen.
 
 <sup>2</sup> Ebenso anerkannt sind:
 
 - 1. Jagdhunde mit erfüllter Anlageprüfung;
 - 2. Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
-- 3. Blindenführhunde;
-- 4. Therapie- und Assistenzhunde.
+- 3. \* einsatzfähige Blindenführhunde;
+- 4. \* einsatzfähige Therapie- und Assistenzhunde;
+- 5. \* einsatzfähige Herdenschutzhunde.
 
 SBE 2013 35
 
@@ -413,6 +433,24 @@ SBE 2013 35
 | 26.01.2016 | 01.03.2016 | Art. 35 Abs. 3 | aufgehoben | SBE 2016 04 |
 | 26.01.2016 | 01.03.2016 | Art. 35 Abs. 4 | aufgehoben | SBE 2016 04 |
 | 26.01.2016 | 01.03.2016 | Art. 35 Abs. 5 | aufgehoben | SBE 2016 04 |
+| 06.07.2017 | 01.08.2017 | Art. 21 Abs. 1 | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 21 Abs. 1, a. | eingefügt | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 21 Abs. 1, b. | eingefügt | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 21 Abs. 1a | eingefügt | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 21 Abs. 3 | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 23 Abs. 1, b. | aufgehoben | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 23 Abs. 3, a. | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 23a | eingefügt | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 24 Abs. 1 | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 24 Abs. 2 | eingefügt | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 27 Abs. 2, a. | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 28 | Sachüberschrift geänd. | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. 28 Abs. 1 | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 1, 10. | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 1, 11. | eingefügt | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 3. | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 4. | geändert | SBE 2017 13 |
+| 06.07.2017 | 01.08.2017 | Art. A1-1 Abs. 2, 5. | eingefügt | SBE 2017 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -435,11 +473,24 @@ SBE 2013 35
 | Art. 15 Abs. 2 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 20 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Art. 20 Abs. 2 | 26.01.2016 | 01.03.2016 | eingefügt | SBE 2016 04 |
+| Art. 21 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. 21 Abs. 1, a. | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
+| Art. 21 Abs. 1, b. | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
+| Art. 21 Abs. 1a | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
+| Art. 21 Abs. 3 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. 23 Abs. 1, b. | 06.07.2017 | 01.08.2017 | aufgehoben | SBE 2017 13 |
+| Art. 23 Abs. 3, a. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. 23a | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
+| Art. 24 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. 24 Abs. 2 | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 | Art. 25a | 11.02.2014 | 11.02.2014 | eingefügt | SBE 2014 04 |
 | Art. 26 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 26 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 27 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 27 Abs. 2 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
+| Art. 27 Abs. 2, a. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. 28 | 06.07.2017 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 13 |
+| Art. 28 Abs. 1 | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
 | Art. 29 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 30 Abs. 1 | 15.12.2015 | 01.01.2016 | geändert | SBE 2015 56 |
 | Art. 35 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
@@ -447,6 +498,11 @@ SBE 2013 35
 | Art. 35 Abs. 3 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
 | Art. 35 Abs. 4 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
 | Art. 35 Abs. 5 | 26.01.2016 | 01.03.2016 | aufgehoben | SBE 2016 04 |
+| Art. A1-1 Abs. 1, 10. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. A1-1 Abs. 1, 11. | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
+| Art. A1-1 Abs. 2, 3. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. A1-1 Abs. 2, 4. | 06.07.2017 | 01.08.2017 | geändert | SBE 2017 13 |
+| Art. A1-1 Abs. 2, 5. | 06.07.2017 | 01.08.2017 | eingefügt | SBE 2017 13 |
 
 [^1]: GS IV G/3/2
 [^2]: GS V G/1
