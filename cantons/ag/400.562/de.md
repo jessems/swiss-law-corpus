@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/5023/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/5025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung
 über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung,
 BFSV)
-Vom 22. Juni 2006 (Stand 1. August 2016)
+Vom 22. Juni 2006 (Stand 1. August 2017)
 
 1. Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -23,8 +23,7 @@ Art. 1 Zweck
 Die Vereinbarung regelt die Abgeltung der Vereinbarungskantone an die Kosten
 des beruflichen Unterrichts sowie an die Kosten der beruflichen Vollzeitausbildungen.
 2
-Sie benennt die Bereiche, für die gesonderte Verfahren gelten, und regelt die
-Zuständigkeit.
+Sie benennt die Bereiche, für die gesonderte Verfahren gelten, und regelt die Zuständigkeit.
 3
 Sie trägt damit zu einer koordinierten Berufsbildungspolitik bei.
 Art. 2 Geltungsbereich
@@ -53,7 +52,8 @@ AGS 2008 S. 21
 400.562
 2
 
-Die Zuordnung von Ausbildungsgängen zu den Bereichen Vollzeitschulen oder beruflichen Unterricht im dualen System wird im Anhang vermerkt.
+Die Zuordnung von Ausbildungsgängen zu den Bereichen Vollzeitschulen oder
+beruflichen Unterricht im dualen System wird im Anhang vermerkt.
 3
 Die Standortkantone gewähren den Lernenden, deren Schulbesuch dieser Vereinbarung untersteht, die gleiche Rechtsstellung wie den eigenen Lernenden.
 4
@@ -211,8 +211,9 @@ Kantone an Schul- und Ausbildungskosten in der Berufsbildung vom 30.
 August 2001
 1
 Die Konferenz der Vereinbarungskantone der Interkantonalen Vereinbarung über
-Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung (Berufsschulvereinbarung) vom 30. August 2001 1) entscheidet über den Zeitpunkt der
-Ausserkraftsetzung dieser genannten Vereinbarung.
+Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung
+(Berufsschulvereinbarung) vom 30. August 2001 1) entscheidet über den Zeitpunkt
+der Ausserkraftsetzung dieser genannten Vereinbarung.
 Art. 12 Kündigung
 1
 Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren jeweils auf
@@ -260,10 +261,13 @@ Anhang 1
 
 25.10.2013
 30.10.2014
+30.10.2015
 
 01.08.2015
 01.08.2016
+01.08.2017
 
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -271,11 +275,13 @@ Anhang 1
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-5
 AGS 2015/2-1
 AGS 2016/3-1
+AGS 2017/5-2
 
 7
 
@@ -293,12 +299,15 @@ Inkrafttreten
 
 Anhang 1
 Anhang 1
+Anhang 1
 
 25.10.2013
 30.10.2014
+30.10.2015
 
 01.08.2015
 01.08.2016
+01.08.2017
 
 8
 
@@ -306,15 +315,17 @@ Anhang 1
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-5
 AGS 2015/2-1
 AGS 2016/3-1
+AGS 2017/5-2
 
 400.562
-Anhang * (Stand 1. August 2016)
-1. Angebote und Tarife (Schuljahr 2016/17)
+Anhang * (Stand 1. August 2017)
+1. Angebote und Tarife (Schuljahr 2017/18)
 Umfang
 
 Brückenangebote
@@ -323,12 +334,12 @@ Schulischer Anteil
 1–2,5 Tage pro
 Woche
 
-7'500
+7'700
 
 Schulischer Anteil
 3–5 Tage pro Woche
 
-15'100
+14'700
 
 Berufsfachschule 2)
 
@@ -349,7 +360,7 @@ Einzeljahreslektion 3)
 
 1–7 Jahreslektionen
 
-930
+950
 pro
 Jahreslektion
 
@@ -358,23 +369,23 @@ Teilzeit 4)
 Duale Lehre (1–2 Tage) oder Nachholbildung gemäss
 Art. 32 BBV
 
-7'500
+7'700
 
 Vollzeit
 
 Lehrwerkstätten,
 HMS, Basislehrjahr
 
-15'100
+14'700
 
 Vollzeit 1 Jahr 5)
 
-15'100
+14'700
 
 berufsbegleitend,
 2 Jahre 5)
 
-7'500
+7'700
 
 überbetriebliche
 Kurse (üK)
@@ -429,14 +440,14 @@ Phase 8)
 Validierungsverfahren gemäss
 Art. 31 BBV
 
-Maximal 7'500
+Maximal 7'700
 pro
 Validierungsverfahren
 
 1)
 
 Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des SBFI und des BfS für die
-Jahre 2011 bis 2013. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
+Jahre 2012 bis 2014. In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe
 von 10 % der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
 2)
 Das schulische Grundangebot der beruflichen Grundbildung ist vollumfänglich in den
@@ -444,7 +455,7 @@ Tarifen enthalten. Dieses umfasst folgende Leistungen, die für die Lernenden un
 zu erbringen sind:
 - lehrbegleitende Berufsmaturität
 - individuelle Begleitung (bei EBA-Ausbildungen)
-- K (bei Vollzeitausbildungen)
+- üK (bei Vollzeitausbildungen)
 3)
 Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur
 Anwendung.
@@ -453,7 +464,7 @@ In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig.
 Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 5)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 15'100.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 14'700.–).
 6)
 Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007.
 7)
