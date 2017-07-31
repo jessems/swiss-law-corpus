@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134295/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/134297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die
 Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung)
-vom 01.07.2015 (Stand 01.08.2015)
+vom 01.07.2015 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern, der Staatsrat des Kantons Neuenburg,
 die Regierung des Kantons Jura,
@@ -278,6 +278,25 @@ Sulgeneckstrasse 70
 3005 Bern
 Er ist auch auf Internet verfügbar unter: http://www.erz.be.ch > Formation professionnelle > Projets > Fréquentation d’une école extracantonale > Conventions sur les écolages
 
+Art. A1-2 *
+1
+Die Änderung vom 5. April 2017 des Anhangs zur BEJUNE-Vereinbarung wird
+nur in Form eines Verweises veröffentlicht.
+Er kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Er ist auch auf Internet verfügbar unter
+
+7
+
+439.15-1
+
+http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/ausserkantonalersc
+hulbesuchundschulgeldabkommen/bejunevereinbarung.assetref/dam/documen
+ts/ERZ/MBA/de/AMS/ams_bejune_tarifliste.pdf
+
 Neuenburg, 6. Juli 2015
 Im Namen des Staatsrates
 Die Präsidentin: Monika Maire-Hefti
@@ -291,42 +310,52 @@ Im Namen des Regierungsrates
 Der Präsident: Hans-Jürg Käser
 Der Staatsschreiber: Christoph Auer
 
-7
-
-439.15-1
-
-Änderungstabelle - nach Beschluss
-Beschluss
-01.07.2015
-
-Inkrafttreten
-01.08.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-15-51
-
 439.15-1
 
 8
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 01.07.2015
+05.04.2017
 
 Inkrafttreten
 01.08.2015
+01.08.2017
+
+Element
+Erlass
+Art. A1-2
 
 Änderung
 Erstfassung
+eingefügt
 
 BAG-Fundstelle
 15-51
+17-037
+
+9
+
+439.15-1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. A1-2
+
+Beschluss
+01.07.2015
+05.04.2017
+
+Inkrafttreten
+01.08.2015
+01.08.2017
+
+Änderung
+Erstfassung
+eingefügt
+
+BAG-Fundstelle
+15-51
+17-037
