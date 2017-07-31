@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/117005/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/117008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le statut du corps enseignant * (LSE)
-du 20.01.1993 (état au 01.01.2015)
+du 20.01.1993 (état au 01.08.2017)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -632,11 +632,12 @@ Canton et communes
 1
 Les traitements, les allocations, les avantages et les cotisations de
 l'employeur aux assurances sociales occasionnés par l'exécution de la
-présente loi dans le domaine de la scolarité obligatoire, y compris les frais
-entraînés par le paiement centralisé des traitements par le canton, sont répartis
-entre le canton et les communes dans le cadre d'un système de compensation
-des charges conformément à la loi sur la péréquation financière et la
-compensation des charges. *
+présente loi dans le dans le domaine de la scolarité obligatoire et durant la
+première année de la formation gymnasiale, y compris les frais entraînés par le
+paiement centralisé des traitements par le canton, sont répartis entre le canton
+et les communes dans le cadre d'un système de compensation des charges
+conformément à la loi sur la péréquation financière et la compensation des
+charges. *
 2
 
 …*
@@ -1112,11 +1113,11 @@ Traitement de base en francs
 
 126'634
 
-Berne, le 20 janvier 1993
+Berne, le 10 juin 2014
 
 Au nom du Grand Conseil,
-le vice-président: Bieri
-le vice-chancelier: Krähenbühl
+la présidente: Struchen
+le secrétaire général: Trees
 
 430.250
 
@@ -2092,6 +2093,7 @@ Décision
 18.05.2014
 18.05.2014
 18.05.2014
+10.06.2014
 
 430.250
 Entrée en
@@ -2105,6 +2107,7 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2017
 
 Elément
 
@@ -2121,6 +2124,7 @@ Art. 2 al. 1, h
 Art. 15
 Art. 27 al. 2
 Art. 27 al. 2, 19.
+Art. 24 al. 1
 
 modifié
 modifié
@@ -2131,6 +2135,7 @@ modifié
 abrogé
 modifié
 abrogé
+modifié
 
 14-24
 14-24
@@ -2141,6 +2146,7 @@ abrogé
 14-74
 14-74
 14-74
+15-12
 
 430.250
 
@@ -2776,8 +2782,8 @@ modifié
 modifié
 abrogé
 abrogé
-modifié
 titre modifié
+modifié
 introduit
 titre modifié
 introduit
@@ -2859,6 +2865,7 @@ Art. 24 al. 1
 Art. 24 al. 1
 Art. 24 al. 1
 Art. 24 al. 1
+Art. 24 al. 1
 Art. 24 al. 2
 Art. 24 al. 2
 Art. 24 al. 3
@@ -2896,7 +2903,6 @@ Art. 30
 Titre T1
 Art. T1-1
 Art. T1-2
-Titre T2
 
 07.06.2000
 09.09.2013
@@ -2904,6 +2910,7 @@ Titre T2
 27.11.2000
 02.04.2008
 21.03.2012
+10.06.2014
 07.06.2000
 27.11.2000
 07.06.2000
@@ -2941,7 +2948,6 @@ Titre T2
 19.11.1998
 19.11.1998
 19.11.1998
-13.06.2000
 
 Entrée en
 vigueur
@@ -2951,6 +2957,7 @@ vigueur
 01.01.2002
 01.01.2009
 01.08.2013
+01.08.2017
 01.01.2001
 01.01.2002
 01.01.2001
@@ -2988,7 +2995,6 @@ vigueur
 01.07.1999
 01.07.1999
 01.07.1999
-01.12.2000
 
 Modification
 
@@ -3001,15 +3007,16 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
-abrogé
-introduit
 modifié
+abrogé
 introduit
 abrogé
 introduit
 modifié
+introduit
+abrogé
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -3034,7 +3041,6 @@ modifié
 abrogé
 modifié
 abrogé
-introduit
 introduit
 introduit
 introduit
@@ -3045,6 +3051,7 @@ introduit
 01-48
 08-108
 12-61
+15-12
 00-138
 01-48
 00-138
@@ -3082,7 +3089,6 @@ introduit
 99-35
 99-35
 99-35
-00-118
 
 430.250
 
@@ -3092,6 +3098,7 @@ Elément
 
 Décision
 
+Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
@@ -3102,6 +3109,7 @@ Art. T5-1
 Art. A1-1
 Art. A1-1
 
+13.06.2000
 13.06.2000
 07.06.2000
 07.06.2000
@@ -3114,6 +3122,7 @@ Art. A1-1
 
 Entrée en
 vigueur
+01.12.2000
 01.12.2000
 01.01.2001
 01.01.2001
@@ -3135,9 +3144,11 @@ introduit
 introduit
 introduit
 introduit
+introduit
 modifié
 modifié
 
+00-118
 00-118
 00-138
 00-138
