@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/131125/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/131127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ bengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
 Empfehlungen über Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen.
 4 Bei der Subventionierung von besonderen Privatschulen im Sinne
 von § 72 VSG3 sind die Empfehlungen gemäss Abs. 3 verbindlich.
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 1
 
@@ -67,9 +67,12 @@ mindestens drei Stunden.
 Primarstufe
 (§ 6 VSG)
 
-§ 5.10 1 Auf der Primarstufe werden die Schülerinnen und Schüler
-in der 1.–3. Klasse während je zehn Lektionen in Halbklassen oder im
-Teamteaching unterrichtet, den Unterricht in Handarbeit eingeschlossen.
+§ 5. 1 Auf der Primarstufe werden die Schülerinnen und Schüler
+wie folgt in Halbklassen oder im Teamteaching unterrichtet:22
+a. in der 1. und 3. Klasse während je acht Lektionen,
+b. in der 2. Klasse während zehn Lektionen,
+c. in der 4. Klasse während sechs Lektionen,
+d. in der 5. und 6. Klasse während je fünf Lektionen.
 2 Weist eine Klasse voraussichtlich während längerer Zeit eine unterdurchschnittliche Schülerzahl auf, kann die Schulpflege den Halbklassenunterricht oder das Teamteaching verringern. Bei weniger als 16 Schülerinnen und Schülern kann darauf verzichtet werden.
 3 Die Klassen können als Jahrgangsklassen oder als mehrklassige
 Klassen gebildet werden.
@@ -142,7 +145,7 @@ a. es für sie oder ihn oder für die Lehrpersonen unzumutbar ist, dass Schulort
 die Schülerin oder der Schüler weiterhin die angestammte Klasse Abs. 3 VSG)
 besucht,
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 3
 
@@ -237,7 +240,7 @@ Richtlinien.
 den Schulen sowie den Fachstellen in Fragen der Gesundheitsberatung, Gesundheitserziehung, Gesundheitsförderung und Prävention
 zusammen.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 5
 
@@ -318,7 +321,7 @@ Unterricht zu verwenden.
 3 Können die Lehrmittel nur mit technischer Ausstattung, insbesondere Informatikmitteln oder audiovisuellen Geräten, benützt werden,
 kann die Bildungsdirektion qualitative und quantitative Mindestanforderungen an die Ausstattung festlegen.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 7
 
@@ -410,7 +413,7 @@ Abweichungen für besondere Schulanlässe bleiben vorbehalten.
 über Befragungen oder über die allgemeine Elternmitwirkung.
 VSG)
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 9
 
@@ -510,7 +513,7 @@ entscheide.
 den kognitiven Fähigkeiten sowie dem Arbeits-, Lern- und Sozialverhalten auch die persönliche Entwicklung der Schülerinnen und
 Schüler berücksichtigt.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 11
 
@@ -602,7 +605,7 @@ der Eltern sowie der Schülerinnen und Schüler.
 2 Die Städte Zürich und Winterthur können für ihre Schulkreise
 separate Organisationsstatuten festlegen.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 13
 
@@ -654,8 +657,9 @@ Schulkonferenz
 (§ 45 VSG)
 
 § 46. 1 Der Schulkonferenz gehören die Schulleitung und alle
-Lehrpersonen mit einer minimalen Verpflichtung von zehn Wochenlektionen in der entsprechenden Schule an. Für Lehrpersonen auf der
-Kindergartenstufe beträgt das Mindestpensum acht Stunden.
+Lehrpersonen mit einem Beschäftigungsgrad von wenigstens 35% an
+der entsprechenden Schule an.22
+
 14
 
 Volksschulverordnung (VSV)
@@ -700,7 +704,7 @@ b. Beobachtungen des Schullebens,
 c. Einsicht in den Bericht gemäss Abs. 1 sowie weiterer Dokumente
 und Daten der Schule und Klassen,
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 15
 
@@ -730,7 +734,7 @@ der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 2 Die Schule und die Schulpflege können zum Beurteilungsbericht
 zuhanden der Fachstelle schriftlich Stellung nehmen. Die Stellungnahmen sind Bestandteil des Beurteilungsberichts.
 
-d. wesentliche
+d. Wesentliche
 Qualitätsmängel
 
 § 52.10 Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpflege die Fachstelle innert vier Monaten nach Erhalt
@@ -776,7 +780,7 @@ b. mit einer sinnvollen, möglichst im Zusammenhang mit der Verfehlung stehenden
 c. nach Mitteilung an die Eltern und bei Anwesenheit einer Lehrperson während der unterrichtsfreien Zeit zur Anwesenheit in der
 Schule verpflichten.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 17
 
@@ -810,7 +814,7 @@ die Schulpflege die für Kindesschutzmassnahmen zuständigen Behörden.
 
 B. Eltern
 Information
-a. im
+a. Im
 Allgemeinen
 
 § 59. 1 Die Gemeinde orientiert die Eltern rechtzeitig über die
@@ -832,7 +836,7 @@ Volksschulverordnung (VSV)
 
 412.101
 
-§ 61. Die Lehrpersonen und die Eltern einer Schülerin oder eines c. im Einzelfall
+§ 61. Die Lehrpersonen und die Eltern einer Schülerin oder eines c. Im Einzelfall
 Schülers informieren sich gegenseitig bei auftretenden Schwierigkeiten, aussergewöhnlichen Ereignissen oder aussergewöhnlicher Entwicklung von Leistung und Verhalten, insbesondere wenn eine wesentlich schlechtere Qualifikation im Zeugnis zu erwarten ist.
 § 62. 1 Mitwirkungspflichtige Beschlüsse gemäss § 56 Abs. 1 VSG Individuelle
 sind Schullaufbahnentscheide sowie die Anordnung, Änderung oder Mitwirkung
@@ -845,7 +849,7 @@ Zuteilung zu einer Schule oder einer Klasse, bei Weisungen im Schulalltag, bei d
 § 63. Stehen mitwirkungspflichtige Beschlüsse oder wichtige Infor- b. Teilnahme
 mationen an oder können Schwierigkeiten mit einer Schülerin oder an Elterneinem Schüler nicht in der Klasse gelöst werden, sind die Eltern berech- gesprächen
 tigt und verpflichtet, an Gesprächen teilzunehmen.
-§ 64. 1 Bedürfen grundlegende Schwierigkeiten von allgemeiner c. obligatorische
+§ 64. 1 Bedürfen grundlegende Schwierigkeiten von allgemeiner c. Obligatorische
 Tragweite in einer Schule oder Klasse der Erörterung und Problem- Elternveranstallösung mit den Eltern, kann die Schulleitung entsprechende Veranstal- tungen
 tungen für alle Eltern einer Klasse oder einer Schule obligatorisch
 erklären. Bei mehreren Erziehungsberechtigten erstreckt sich das
@@ -867,7 +871,7 @@ ler anvertraut sind, sind dafür verantwortlich, dass diese
 a. den obligatorischen und den fakultativen Unterricht regelmässig
 und ausgeruht besuchen,
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 19
 
@@ -946,7 +950,7 @@ Kapazität Privatschulen auf deren Begehren und gegen Übernahme
 der Kosten.
 § 73. 1 Die Eltern reichen dem Volksschulamt und der Schul- Privatunterricht
 pflege des Schulortes gemäss § 8 vor der Aufnahme des Unterrichts ein (§ 69 VSG)
-Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über a. im
+Unterrichtsprogramm ein. Dieses enthält insbesondere Angaben über a. Im
 die Schulungsräume, den Unterrichtsinhalt und dessen Verteilung auf Allgemeinen
 den Stundenplan. Das Volksschulamt kann Auflagen machen oder
 Weisungen erteilen.16
@@ -960,7 +964,7 @@ b. Aufsicht
 2 Bestehen Anzeichen dafür, dass im Privatunterricht die Lernziele
 nicht erreicht werden oder andere Missstände vorliegen, kann das
 Volksschulamt Auflagen machen oder die Erteilung des Privatunterrichtes untersagen.16
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 21
 
@@ -1040,8 +1044,10 @@ Kraft seit 1. August 2016.
 Kraft seit 1. August 2016.
 21 Aufgehoben durch RRB vom 2. Dezember 2015 (OS 71, 90; ABl 2015-12-11).
 In Kraft seit 1. August 2016.
+22 Fassung gemäss RRB vom 18. März 2015 (OS 71, 77; ABl 2015-03-27). In Kraft
+seit 1. August 2017.
 7
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 23
