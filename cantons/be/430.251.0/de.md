@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/116798/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/116804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung der Lehrkräfte (LAV)
-vom 28.03.2007 (Stand 01.01.2017)
+vom 28.03.2007 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 27 des Gesetzes vom 20. Januar 1993 über die Anstellung
@@ -207,12 +207,12 @@ b
 das Ende der Anstellung mit grosser Wahrscheinlichkeit feststeht oder
 die Lehrkraft als Fachreferentin, Fachreferent, Stellvertretung oder als
 Klassenhilfe angestellt wird.
-
+2
+Für Fachreferentinnen und Fachreferenten, die im Einzellektionenansatz entschädigt werden, gilt Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004 (PG)1) nicht. *
 Art. 11
 Probezeit
 1
-Für die Probezeit gilt Artikel 22 des Personalgesetzes vom 16. September
-2004 (PG1)).
+Für die Probezeit gilt Artikel 22 PG. *
 Art. 11a *
 
 Anstellungsverhältnisse von Fachreferentinnen, Fachreferenten,
@@ -515,15 +515,29 @@ Art. 31
 ... *
 1
 Eine abgeschlossene qualifizierte Zusatzausbildung kann durch die Anrechnung von Gehaltsstufen berücksichtigt werden, sofern sie für die Ausübung der
-Funktion direkt umgesetzt werden kann.
+Funktion direkt umgesetzt werden kann. In diesem Fall reicht die Lehrkraft ein
+begründetes Gesuch ein. *
 2
 
-Für Lehrkräfte und Schulleitungen der Sekundarstufe II und der höheren
-Fachschulen entscheidet die gemäss Artikel 28 Absatz 1 und 2 für die Einstufung zuständige Stelle mit Zustimmung der Abteilung Personaldienstleistungen
-des Amtes für zentrale Dienste der Erziehungsdirektion auf Gesuch der Lehrkraft hin über die Anrechnung zusätzlicher Gehaltsstufen. *
+Sofern das Gesuch gutgeheissen wird, werden zusätzliche Gehaltsstufen auf
+denjenigen Monat hin angerechnet, der dem Zeitpunkt der Gesuchseinreichung
+folgt. *
 3
 
-Für die übrigen Lehrkräfte entscheidet auf Gesuch der Lehrkraft hin die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion nach Anhören des zuständigen Amtes über die Anrechnung zusätzlicher Gehaltsstufen.
+Über die Anrechnung zusätzlicher Gehaltsstufen entscheidet *
+
+a*
+
+b*
+
+für die Lehrkräfte und Schulleitungen der Sekundarstufe II und der höheren Fachschulen die gemäss Artikel 28 Absatz 1 und 2 für die Einstufung
+zuständige Stelle mit Zustimmung der Abteilung Personaldienstleistungen
+des Amtes für zentrale Dienste der Erziehungsdirektion,
+für die übrigen Lehrkräfte die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion nach Anhören des zuständigen Amtes.
+
+11
+
+430.251.0
 
 3.3 Individueller Gehaltsaufstieg
 Art. 32
@@ -533,10 +547,6 @@ Ein individueller Gehaltsaufstieg nach Artikel 14 LAG wird jeweils auf den folge
 2
 
 Ein Anspruch auf Ausrichtung von zusätzlichen Gehaltsstufen besteht nicht.
-
-11
-
-430.251.0
 
 3.4 Gehaltsausrichtung bei Krankheit und Unfall
 Art. 33
@@ -568,12 +578,20 @@ Vorbehalten bleibt die Einstellung und Rückforderung des Gehalts, wenn eine
 Lehrkraft sich weigert, sich durch eine Vertrauensärztin oder einen Vertrauensarzt untersuchen zu lassen, oder wenn sie die Mitwirkungspflicht nach Artikel
 35a Absatz 4 verletzt. *
 Art. 34
-Nebenbeschäftigung während Krankheit, Unfall oder Geburt
+
+Nebenbeschäftigung während Krankheit, Unfall, Geburt oder Adoption *
 1
-Die wegen Krankheit, Unfall oder Geburt beurlaubte Lehrkraft darf während
-dieser Zeit keine bezahlte anderweitige Tätigkeit ausüben. Vorbehalten bleiben
-ärztlich verordnete Therapiemassnahmen; allfällige sich daraus ergebende
-Entschädigungen werden mit dem Gehalt verrechnet.
+Die wegen Krankheit, Unfall, Geburt oder Adoption beurlaubte Lehrkraft darf
+während dieser Zeit keine bezahlte anderweitige Tätigkeit ausüben. Vorbehalten bleiben ärztlich verordnete Therapiemassnahmen; allfällige sich daraus ergebende Entschädigungen werden mit dem Gehalt verrechnet. *
+
+1)
+
+BSG 153.011.1
+
+430.251.0
+
+12
+
 Art. 35
 Arztzeugnis *
 1
@@ -584,15 +602,6 @@ die voraussichtliche Dauer der Abwesenheit Auskunft gibt.
 
 Treten wiederholt kurze Krankheitsabsenzen von einem bis fünf Tagen auf,
 kann die Schulleitung das Arztzeugnis früher verlangen. *
-
-1)
-
-BSG 153.011.1
-
-430.251.0
-
-12
-
 3
 
 Dauert die Krankheit länger an, ist alle zwei Monate ein neues Arztzeugnis
@@ -625,17 +634,16 @@ Sie kann zur weiteren Abklärung eine vertrauensärztliche Untersuchung anordnen
 Die betroffenen Lehrkräfte unterstützen die Bemühungen zur Wiedereingliederung in den Arbeitsprozess kooperativ und aktiv, insbesondere auch indem
 sie die vereinbarten Massnahmen umsetzen.
 
+13
+
+430.251.0
+
 4 Besondere Leistungen
 4.1 Zulagen und Prämien
 Art. 36
 Allgemeines
 1
 Die Gewährung von Natural-, Gemeinde-, Funktions- und Arbeitsmarktzulagen sowie von Leistungs- und Innovationsprämien ist nicht zulässig. Vorbehalten bleibt Artikel 36a. *
-
-13
-
-430.251.0
-
 Art. 36a * Funktionsbezogene Zulagen
 1
 Lehrkräften an Schulen der Sekundarstufe II oder an höheren Fachschulen
@@ -668,14 +676,14 @@ Ergänzendes Recht
 1
 Für Familienzulagen und für Betreuungszulagen sowie für Treueprämien gelten die Bestimmungen der Personalgesetzgebung. *
 
+430.251.0
+
+14
+
 4.2 Entschädigung für Fahrkosten und andere Spesen
 Art. 39
 1
 Die Erziehungsdirektion regelt die Entschädigung von Fahrkosten und anderen Spesen durch Verordnung.
-
-430.251.0
-
-14
 
 5 Arbeitszeit und Beschäftigungsgrad
 5.1 Jahresarbeitszeit
@@ -715,15 +723,15 @@ Art. 43
 2. Abweichungen vom entlöhnten Beschäftigungsgrad
 1
 Die Schulleitung kann für die Lehrkräfte bewilligen, dass diese einen Beschäftigungsgrad haben, der vom entlöhnten Beschäftigungsgrad abweicht.
-2
-
-Bewilligte Abweichungen sind nach Möglichkeit im gleichen Semester im Rahmen der Erfüllung des Berufsauftrags oder durch Mehr- oder Minderlektionen
-zu kompensieren. *
 
 15
 
 430.251.0
 
+2
+
+Bewilligte Abweichungen sind nach Möglichkeit im gleichen Semester im Rahmen der Erfüllung des Berufsauftrags oder durch Mehr- oder Minderlektionen
+zu kompensieren. *
 3
 
 Bewilligte Abweichungen, welche nicht im gleichen Semester kompensiert
@@ -760,6 +768,11 @@ Woche abgegolten. *
 2
 
 Für Lehrkräfte der Schulen der Sekundarstufe II und der höheren Fachschulen gilt die besondere Gesetzgebung. *
+
+430.251.0
+
+16
+
 Art. 45a * Abgeltung für Lehrkräfte
 1
 Den Lehrkräften der Volksschule, die wegen besonderer Massnahmen nach
@@ -769,14 +782,7 @@ sind, wird dieser Aufwand mit je höchstens zwei Lektionen pro Woche abgegolten.
 2
 
 Die Schulinspektorinnen und Schulinspektoren entscheiden über die ausserordentliche Belastung und die Höhe der Abgeltung.
-1)
-
-BSG 432.271.1
-
-430.251.0
 3
-
-16
 
 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
@@ -805,6 +811,14 @@ Lehrkräfte erhalten nach zurückgelegtem 50., 54. und 58. Altersjahr auf Beginn
 
 Die Anstellungsbehörde kann Schulleitungen und die Schulleitung kann Lehrkräften auf Gesuch hin die Äufnung der Altersentlastung bewilligen, wenn die
 betrieblichen Verhältnisse dies erlauben. *
+1)
+
+BSG 432.271.1
+
+17
+
+430.251.0
+
 3
 
 Die bewilligten Abweichungen gemäss Artikel 43 Absatz 1 und das durch die
@@ -816,10 +830,6 @@ Altersentlastung geäufnete Guthaben dürfen zusammen 50 Beschäftigungsgradproz
 5
 
 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
-
-17
-
-430.251.0
 
 5.4 Urlaub
 5.4.1 Bezahlter Urlaub
@@ -846,27 +856,30 @@ sechs Arbeitstage nach Massgabe des Beschäftigungsgrads bewilligt werden.
 
 Ohne Anrechnung an die Höchstzahl gemäss Absatz 2 gewähren die Schulleitungen pro Schuljahr bezahlten Urlaub wie folgt: *
 a
+b
+
+c
+d
 
 einen Arbeitstag zur Teilnahme an einem gesamtkantonalen Lehrerinnenund Lehrertag,
-b
 bis zu zehn Arbeitstagen für Leiterausbildungs- und Fortbildungskurse sowie für die Tätigkeit als hauptverantwortliche Leiterin oder hauptverantwortlicher Leiter von Kursen und Lagern im Rahmen von «Jugend und
 Sport»,
-c
 bis zu drei Arbeitstagen für Mitglieder der Geschäftsleitung bzw. des Sektionsvorstands von Berufsorganisationen oder von Verbänden des Personals der Kantonsverwaltung,
-d
 bis zu zwei Arbeitstagen zur Teilnahme an Delegiertenversammlungen
 von Berufsorganisationen oder von Verbänden des Personals der
 Kantonsverwaltung und von Vorsorgeeinrichtungen.
+
+430.251.0
+
+18
+
 4
+
 Ohne Anrechnung an die Höchstzahl gemäss Absatz 2 gewähren die Schulleitungen stillenden Müttern während des ersten Lebensjahrs des Kindes bezahlten Urlaub bis zu drei Arbeitstagen pro Monat für das Stillen oder für das
 Abpumpen von Milch. *
 5
 
 Die Stellvertretung ist nach Möglichkeit schulintern zu regeln. *
-
-430.251.0
-
-18
 
 6
 
@@ -905,6 +918,11 @@ Allgemeines
 Die Lehrkräfte tragen während des Unterrichts und während besonderer
 Schulveranstaltungen die Verantwortung für die ihnen anvertrauten Schülerinnen und Schüler sowie Lernenden. Sie achten deren Persönlichkeit und leiten
 sie zu verantwortungsbewusstem und selbstständigem Handeln an.
+
+19
+
+430.251.0
+
 2
 
 Die Lehrkräfte geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen der rechtlichen Vorgaben, des Leitbilds sowie der Qualitätsvorgaben der
@@ -913,11 +931,6 @@ Art. 53
 Unterrichten
 1
 Das Unterrichten umfasst insbesondere das Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts.
-
-19
-
-430.251.0
-
 2
 
 Die Lehrkräfte gestalten den Unterricht so, dass die Lernziele erreicht und
@@ -958,18 +971,18 @@ Mitarbeit
 1
 Die Lehrkräfte wirken an der Zielerreichung, an der Organisation und an der
 Administration der Schule nach Anweisung der Schulleitung mit.
-2
-3
-
-Sie evaluieren und entwickeln den eigenen Unterricht weiter.
-
-Sie arbeiten sowohl fachlich, methodisch-didaktisch wie auch bezüglich der
-Schulkultur aktiv an der Qualitätsentwicklung mit.
 
 430.251.0
+2
 
 20
 
+Sie evaluieren und entwickeln den eigenen Unterricht weiter.
+
+3
+
+Sie arbeiten sowohl fachlich, methodisch-didaktisch wie auch bezüglich der
+Schulkultur aktiv an der Qualitätsentwicklung mit.
 Art. 58
 Zusammenarbeit
 1
@@ -1001,6 +1014,11 @@ verpflichten.
 3
 
 Die Schulleitungen der Schulen der Sekundarstufe II und der höheren Fachschulen können im Interesse der gesamten Schule oder der einzelnen Lehrkraft Differenzierungen in der Gewichtung der verschiedenen Teile des Berufsauftrags anordnen. *
+
+21
+
+430.251.0
+
 Art. 61
 Anwesenheitspflicht
 1
@@ -1009,11 +1027,6 @@ Lehrkräfte während der unterrichtsfreien Zeit bis zu maximal fünf Arbeitstage
 pro Schuljahr für die Unterrichtsplanung und zur Mitarbeit bei der Unterrichts-,
 Schul- und Qualitätsentwicklung, zur Zusammenarbeit sowie zur Weiterbildung
 einsetzen. *
-
-21
-
-430.251.0
-
 2
 
 Sie informieren mindestens neun Monate vor dem Ereignis über den Zeitpunkt der Anwesenheitspflicht.
@@ -1045,24 +1058,24 @@ a
 b
 c
 d
+e
 
 Kernpunkte des Mitarbeitergesprächs sind insbesondere
-
 die Reflexion und Würdigung des Berufsauftrags,
 die Arbeitszufriedenheit und der Umgang mit den eigenen Ressourcen,
 Zielvereinbarungen und Weiterbildungsmassnahmen,
 der zukünftige Beschäftigungsgrad, die allfällige Planung von Urlaub oder
 des Ruhestands,
-e
 die Arbeitsbedingungen und das Arbeitsklima an der Schule.
-3
-Kernpunkte des Mitarbeitergesprächs mit Schulleitungen sind die Erfüllung
-der Aufgaben gemäss Artikel 89 und die in Absatz 2 genannten Inhalte.
 
 430.251.0
 
 22
 
+3
+
+Kernpunkte des Mitarbeitergesprächs mit Schulleitungen sind die Erfüllung
+der Aufgaben gemäss Artikel 89 und die in Absatz 2 genannten Inhalte.
 Art. 65
 Dokumentation und Ablage der Ergebnisse
 1
@@ -1102,15 +1115,15 @@ Obligatorische Weiterbildungsveranstaltungen
 1
 Die Erziehungsdirektion kann Weiterbildungsveranstaltungen als obligatorisch
 erklären.
-Art. 69
-Nachweis der Weiterbildung
-1
-Die Lehrkräfte sind verpflichtet, ihre Weiterbildung gegenüber der Schulleitung nachzuweisen.
 
 23
 
 430.251.0
 
+Art. 69
+Nachweis der Weiterbildung
+1
+Die Lehrkräfte sind verpflichtet, ihre Weiterbildung gegenüber der Schulleitung nachzuweisen.
 2
 
 Die Schulleitung informiert die Anstellungsbehörde und das Schulinspektorat
@@ -1497,8 +1510,7 @@ Anhang 4 festgelegt. *
 
 Die zuständige Stelle der Erziehungsdirektion legt den Pool für Spezialaufgaben fest. *
 
-9.2b Pools für die Schulen der Sekundarstufe II und die höheren
-Fachschulen *
+9.2b Pools für die Schulen der Sekundarstufe II *
 Art. 92a *
 1
 Für die Erfüllung von Schulleitungs- und Spezialaufgaben bestehen Pools in
@@ -2724,7 +2736,15 @@ Beschluss
 29.10.2014
 29.10.2014
 29.10.2014
-09.11.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 430.251.0
 Inkrafttreten
@@ -2764,7 +2784,15 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Art. 91 Abs. 1
@@ -2803,7 +2831,15 @@ Art. 49 Abs. 4
 Art. 1a Abs. 3
 Art. 1a Abs. 3, a
 Art. 1a Abs. 3, b
-Art. 47a
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 3, a
+Art. 31 Abs. 3, b
+Art. 34
+Art. 34 Abs. 1
 
 Änderung
 geändert
@@ -2843,6 +2879,14 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
 
 BAG-Fundstelle
 14-31
@@ -2881,11 +2925,81 @@ BAG-Fundstelle
 14-104
 14-104
 14-104
-16-084
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
 
 430.251.0
+Beschluss
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+09.11.2016
+15.02.2017
+15.02.2017
+15.02.2017
+05.07.2017
 
 42
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+Element
+Anhang 1
+Anhang 1A
+Anhang 2
+Anhang 3A
+Anhang 4
+Art. 47a
+Anhang 1
+Anhang 1A
+Anhang 3A
+Titel 9.2b
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+
+BAG-Fundstelle
+16-071
+16-071
+16-071
+16-071
+16-071
+16-084
+17-010
+17-010
+17-010
+17-036
+
+43
+
+430.251.0
 
 Änderungstabelle - nach Artikel
 Element
@@ -2927,10 +3041,10 @@ Art. 9 Abs. 5
 Art. 9 Abs. 6
 Art. 10
 Art. 10
+Art. 10 Abs. 2
+Art. 11 Abs. 1
 Art. 11a
 Art. 12 Abs. 1, a
-Art. 12 Abs. 1, a
-Art. 12 Abs. 1, b
 
 Beschluss
 28.03.2007
@@ -2971,10 +3085,10 @@ Beschluss
 26.02.2014
 03.03.2010
 26.02.2014
+26.10.2016
+26.10.2016
 26.02.2014
 03.03.2010
-10.01.2013
-10.01.2013
 
 Inkrafttreten
 01.08.2007
@@ -3015,10 +3129,10 @@ Inkrafttreten
 01.08.2014
 01.08.2010
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
 01.08.2010
-01.08.2013
-01.08.2013
 
 Änderung
 Erstfassung
@@ -3061,7 +3175,7 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -3103,13 +3217,15 @@ BAG-Fundstelle
 14-31
 10-27
 14-31
+16-071
+16-071
 14-31
 10-27
-13-9
-13-9
 
-43
+430.251.0
 Element
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, b
 Art. 12 Abs. 3
 Art. 17
 Art. 17 Abs. 2
@@ -3145,19 +3261,19 @@ Art. 30 Abs. 2, c
 Art. 30 Abs. 3
 Titel 3.2a
 Art. 31
+Art. 31 Abs. 1
 Art. 31 Abs. 2
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 3, a
+Art. 31 Abs. 3, b
 Art. 32 Abs. 1
 Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 6
-Art. 35
-Art. 35 Abs. 2
-Art. 35 Abs. 3
-Art. 35 Abs. 4
 
-430.251.0
+44
 Beschluss
+10.01.2013
+10.01.2013
 26.02.2014
 26.02.2014
 26.02.2014
@@ -3193,18 +3309,18 @@ Beschluss
 26.02.2014
 26.02.2014
 26.02.2014
+26.10.2016
 10.01.2013
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 26.02.2014
 15.10.2008
-15.10.2008
-15.10.2008
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
 
 Inkrafttreten
+01.08.2013
+01.08.2013
 01.08.2014
 01.08.2014
 01.08.2014
@@ -3240,19 +3356,19 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2017
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2014
 01.01.2009
-01.01.2009
-01.01.2009
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
 
 Änderung
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -3290,15 +3406,15 @@ Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
 geändert
-Titel geändert
-geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
 BAG-Fundstelle
+13-9
+13-9
 14-31
 14-31
 14-31
@@ -3334,19 +3450,26 @@ BAG-Fundstelle
 14-31
 14-31
 14-31
+16-071
 13-9
+16-071
+16-071
+16-071
+16-071
 14-31
 08-114
-08-114
-08-114
-14-31
-14-31
-14-31
-14-31
-14-31
 
-430.251.0
+45
 Element
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 6
+Art. 34
+Art. 34 Abs. 1
+Art. 35
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
 Art. 35 Abs. 5
 Art. 35a
 Art. 36 Abs. 1
@@ -3383,18 +3506,18 @@ Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 66 Abs. 1
-Art. 66 Abs. 2, a
-Art. 66 Abs. 2, a
-Art. 66 Abs. 2, b
-Art. 69 Abs. 2
-Art. 69 Abs. 2
-Art. 70 Abs. 2
-Art. 70 Abs. 2
-Art. 72 Abs. 2
-Art. 72 Abs. 3
 
-44
+430.251.0
 Beschluss
+15.10.2008
+15.10.2008
+26.02.2014
+26.10.2016
+26.10.2016
+26.02.2014
+26.02.2014
+26.02.2014
+26.02.2014
 26.02.2014
 26.02.2014
 26.02.2014
@@ -3431,17 +3554,17 @@ Beschluss
 10.01.2013
 26.02.2014
 03.03.2010
-03.03.2010
-10.01.2013
-10.01.2013
-03.03.2010
-10.01.2013
-03.03.2010
-10.01.2013
-03.03.2010
-03.03.2010
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -3478,18 +3601,18 @@ Inkrafttreten
 01.08.2013
 01.08.2014
 01.08.2010
-01.08.2010
-01.08.2013
-01.08.2013
-01.08.2010
-01.08.2013
-01.08.2010
-01.08.2013
-01.08.2010
-01.08.2010
 
 Änderung
 aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -3517,15 +3640,6 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3536,6 +3650,15 @@ geändert
 geändert
 
 BAG-Fundstelle
+08-114
+08-114
+14-31
+16-071
+16-071
+14-31
+14-31
+14-31
+14-31
 14-31
 14-31
 14-31
@@ -3572,18 +3695,18 @@ BAG-Fundstelle
 13-9
 14-31
 10-27
-10-27
-13-9
-13-9
-10-27
-13-9
-10-27
-13-9
-10-27
-10-27
 
-45
+430.251.0
 Element
+Art. 66 Abs. 2, a
+Art. 66 Abs. 2, a
+Art. 66 Abs. 2, b
+Art. 69 Abs. 2
+Art. 69 Abs. 2
+Art. 70 Abs. 2
+Art. 70 Abs. 2
+Art. 72 Abs. 2
+Art. 72 Abs. 3
 Art. 72 Abs. 3, a
 Art. 72 Abs. 3, b
 Art. 72 Abs. 4
@@ -3620,33 +3743,33 @@ Art. 91 Abs. 1
 Art. 91 Abs. 2
 Art. 91 Abs. 2
 Art. 92
-Art. 92 Abs. 1
-Art. 92 Abs. 2
-Art. 92 Abs. 2
-Art. 92 Abs. 3
-Titel 9.2b
-Art. 92a
-Art. 93
-Art. 93
-Art. 93 Abs. 1, a
 
-430.251.0
+46
 Beschluss
 03.03.2010
-03.03.2010
-03.03.2010
-26.02.2014
-26.02.2014
-26.02.2014
-10.01.2013
-03.03.2010
 10.01.2013
 10.01.2013
 03.03.2010
+10.01.2013
 03.03.2010
 10.01.2013
 03.03.2010
 03.03.2010
+03.03.2010
+03.03.2010
+03.03.2010
+26.02.2014
+26.02.2014
+26.02.2014
+10.01.2013
+03.03.2010
+10.01.2013
+10.01.2013
+03.03.2010
+03.03.2010
+10.01.2013
+03.03.2010
+03.03.2010
 10.01.2013
 10.01.2013
 03.03.2010
@@ -3658,28 +3781,28 @@ Beschluss
 03.03.2010
 26.02.2014
 26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-26.02.2014
-03.03.2010
-10.01.2013
-26.02.2014
-10.01.2013
-26.02.2014
-26.02.2014
-26.02.2014
-10.01.2013
 26.02.2014
 26.02.2014
 26.02.2014
 26.02.2014
 03.03.2010
+10.01.2013
 26.02.2014
 10.01.2013
+26.02.2014
+26.02.2014
 
 Inkrafttreten
 01.08.2010
+01.08.2013
+01.08.2013
+01.08.2010
+01.08.2013
+01.08.2010
+01.08.2013
+01.08.2010
+01.08.2010
+01.08.2010
 01.08.2010
 01.08.2010
 01.08.2014
@@ -3715,21 +3838,21 @@ Inkrafttreten
 01.08.2013
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2010
-01.08.2015
-01.08.2013
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3762,32 +3885,32 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
 
 BAG-Fundstelle
 10-27
-10-27
-10-27
-14-31
-14-31
-14-31
-13-9
-10-27
 13-9
 13-9
 10-27
+13-9
 10-27
 13-9
 10-27
 10-27
+10-27
+10-27
+10-27
+14-31
+14-31
+14-31
+13-9
+10-27
+13-9
+13-9
+10-27
+10-27
+13-9
+10-27
+10-27
 13-9
 13-9
 10-27
@@ -3799,28 +3922,29 @@ BAG-Fundstelle
 10-27
 14-31
 14-31
-14-31
-14-31
-14-31
-14-31
-10-27
-13-9
-14-31
-13-9
-14-31
-14-31
-14-31
-13-9
 14-31
 14-31
 14-31
 14-31
 10-27
+13-9
 14-31
 13-9
+14-31
+14-31
 
-430.251.0
+47
 Element
+Art. 92 Abs. 1
+Art. 92 Abs. 2
+Art. 92 Abs. 2
+Art. 92 Abs. 3
+Titel 9.2b
+Titel 9.2b
+Art. 92a
+Art. 93
+Art. 93
+Art. 93 Abs. 1, a
 Art. 93 Abs. 2, a
 Titel 9.2c
 Art. 94
@@ -3848,19 +3972,27 @@ Art. T2-1 Abs. 7
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1A
+Anhang 1A
 Anhang 1A
 Anhang 2
 Anhang 2
-Anhang 3A
-Anhang 3A
-Anhang 3B
-Anhang 4
-Anhang 4
-Anhang 4
-Anhang 4
+Anhang 2
 
-46
+430.251.0
 Beschluss
+26.02.2014
+10.01.2013
+26.02.2014
+26.02.2014
+26.02.2014
+05.07.2017
+26.02.2014
+03.03.2010
+26.02.2014
+10.01.2013
 10.01.2013
 26.02.2014
 26.02.2014
@@ -3888,18 +4020,26 @@ Beschluss
 08.04.2009
 03.03.2010
 26.02.2014
+26.10.2016
+15.02.2017
 26.02.2014
+26.10.2016
+15.02.2017
 03.03.2010
 26.02.2014
-03.03.2010
-26.02.2014
-26.02.2014
-18.09.2007
-28.05.2008
-03.03.2010
-26.02.2014
+26.10.2016
 
 Inkrafttreten
+01.08.2015
+01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2015
+01.08.2010
+01.08.2015
+01.08.2013
 01.08.2013
 01.08.2015
 01.08.2015
@@ -3927,18 +4067,26 @@ Inkrafttreten
 01.08.2009
 01.08.2010
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2010
 01.08.2014
-01.08.2010
-01.08.2014
-01.08.2014
-01.01.2008
-01.08.2008
-01.08.2010
-01.08.2015
+01.08.2017
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
 geändert
 eingefügt
 Titel geändert
@@ -3966,11 +4114,9 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3978,6 +4124,16 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+14-31
+13-9
+14-31
+14-31
+14-31
+17-036
+14-31
+10-27
+14-31
+13-9
 13-9
 14-31
 14-31
@@ -4005,35 +4161,96 @@ BAG-Fundstelle
 09-46
 10-27
 14-31
+16-071
+17-010
 14-31
+16-071
+17-010
 10-27
 14-31
+16-071
+
+430.251.0
+Element
+Anhang 3A
+Anhang 3A
+Anhang 3A
+Anhang 3A
+Anhang 3B
+Anhang 4
+Anhang 4
+Anhang 4
+Anhang 4
+Anhang 4
+
+48
+Beschluss
+03.03.2010
+26.02.2014
+26.10.2016
+15.02.2017
+26.02.2014
+18.09.2007
+28.05.2008
+03.03.2010
+26.02.2014
+26.10.2016
+
+Inkrafttreten
+01.08.2010
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2014
+01.01.2008
+01.08.2008
+01.08.2010
+01.08.2015
+01.08.2017
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
 10-27
 14-31
+16-071
+17-010
 14-31
 07-99
 08-63
 10-27
 14-31
+16-071
 
 1
 
 430.251.0-A1
 
 Anhang 1 zu Artikel 27
-(Stand 01.08.2014)
+(Stand 01.08.2017)
 
 Gehaltsklassen
 Schultyp, Schulstufe oder Unterrichtsbereich
 Basisstufe und Cycle élémentaire
 Kindergarten
 Primarstufe
-1
-Sekundarstufe I (deutschsprachiger Kantonsteil inkl. GU9)
+Sekundarstufe I (ohne erstes Jahr des gymnasialen Bildungsgangs unterrichtet an einer
+Mittelschule)
 Spezialunterricht Volksschule, Sonderschule (inkl. deren ambulante Dienste)
 Besondere Klasse Primarstufe, Sekundarstufe I
-Mittelschule
-Gewerblich-industrielle Berufsfachschule: berufspraktischer Unterricht 2
+Mittelschule inkl. erstes Jahr des gymnasialen Bildungsgangs
+1
+Gewerblich-industrielle Berufsfachschule: berufspraktischer Unterricht
 Gewerblich-industrielle Berufsfachschule: berufliche Grundbildung
 Berufsmatur, Handelsmittelschule
 Kaufmännische Berufsfachschule: Wirtschaft, Recht, Gesellschaft, Sprachen, Naturwissenschaften, Geschichte
@@ -4043,7 +4260,8 @@ Höhere Berufsbildung, Weiterbildung
 Unterrichtsbegleitendes Personal
 
 1
-2
+
+Lehrkräfte mit Diplom für eidg. dipl. Berufsfachschullehrer/-in: Gehaltsklasse 13.
 
 Gehaltsklasse
 6
@@ -4056,10 +4274,6 @@ Gehaltsklasse
 10
 13
 15
-
-Lehrkräfte mit Diplom HLA: gymnasialer Unterricht im 9. Schuljahr Gehaltsklasse 15.
-Lehrkräfte mit Diplom für eidg. dipl. Berufsfachschullehrer/-in: Gehaltsklasse 13.
-
 15
 13
 10
@@ -4071,7 +4285,7 @@ Lehrkräfte mit Diplom für eidg. dipl. Berufsfachschullehrer/-in: Gehaltsklasse
 430.251.0-A1A
 
 Anhang 1A zu Artikel 29 Absatz 1
-(Stand 01.08.2014)
+(Stand 01.08.2017)
 
 Erfüllte Ausbildungsanforderungen
 Schultyp, Schulstufe oder
@@ -4128,11 +4342,13 @@ Kindergarten
 alle Fächer im Regelunterricht an
 der Basisstufe und am Cycle
 élémentaire
+
 alle Fächer im Regelunterricht am
 Kindergarten, an der Basisstufe
 und am Cycle élémentaire und
 alle Fächer an Regelklassen der
 Primarstufe
+
 alle Fächer im Regelunterricht an
 der Basisstufe und am Cycle
 élémentaire und an Regelklassen
@@ -4145,7 +4361,8 @@ Schuljahres der Primarstufe
 alle Fächer an Regelklassen des
 5./6. Schuljahres der Primarstufe
 dem Lehrdiplom entsprechende
-Fächer an Regelklassen der Primarstufe
+Fächer an Regelklassen der
+Primarstufe
 dem Lehrdiplom entsprechende
 Fächer an Regelklassen des 5./6.
 Schuljahres der Primarstufe
@@ -4161,8 +4378,10 @@ seminaristisches Kindergartenpatent
 seminaristisches Primarlehrerpatent
 Bachelor of Arts in Pre-Primary and
 Primary Education
-Lehrdiplom Stufenausbildung Kindergarten und untere Klassen der
-Primarstufe (1./2. Schuljahr) (KGU)
+Lehrdiplom Stufenausbildung
+Kindergarten und untere Klassen
+der Primarstufe (1./2. Schuljahr)
+(KGU)
 Diplôme d'enseignement au degré
 primaireBachelor of Arts in Primary
 Education
@@ -4170,8 +4389,8 @@ Lehrdiplom Stufenausbildung obere
 Klassen der Primarstufe (3.–6.
 Schuljahr) (OP)
 seminaristisches Primarlehrerpatent
-Fachgruppenlehrerpaten
-t Haushaltungslehrerpatent ab 1995
+Fachgruppenlehrerpatent
+Haushaltungslehrerpatent ab 1995
 Fachgruppenlehrerpatent
 Haushaltungslehrerpatent ab 1995
 Arbeitslehrerpatent
@@ -4218,11 +4437,13 @@ mit Nachdiplomstudium (NDS)
 Unterricht an Realklassen
 
 dem Lehrdiplom entsprechende
-Fächer an Regelklassen der Sekundarstufe I
-dem Lehrdiplom entsprechende
-Fächer an Regelklassen der Sekundarstufe I und alle Fächer an
-Regelklassen der Realklassen der
+Fächer an Regelklassen der
 Sekundarstufe I
+dem Lehrdiplom entsprechende
+Fächer an Regelklassen der
+Sekundarstufe I und alle Fächer
+an Regelklassen der Realklassen
+der Sekundarstufe I
 
 14.
 
@@ -4235,7 +4456,8 @@ Fach an Regelklassen der Sekundarstufe I
 
 Besondere Klasse Spezialunterricht, Sonderschule
 
-alle Fächer (inkl. integrative Förderung) der Volksschule
+alle Fächer (inkl. integrative
+Förderung) der Volksschule
 
 16.
 
@@ -4248,7 +4470,8 @@ Fächer
 
 Besondere Klasse, Spezialunterricht, Sonderschule
 
-dem Diplom entsprechende Fächer
+dem Diplom entsprechende
+Fächer
 
 18.
 
@@ -4313,15 +4536,6 @@ Schuljahr, Vorlehre
 
 Praktischer Unterricht
 
-22.
-
-Gymnasialer Unterricht im
-9. Schuljahr des deutschsprachigen Kantonsteils
-(GU9)
-
-dem Lehrdiplom entsprechende
-Fächer
-
 23.
 
 Gymnasium, Fachmittelschule
@@ -4345,7 +4559,7 @@ Fächer
 
 26.
 
-Berufsfachschule 1
+Berufsfachschule1
 
 dem Lehrdiplom entsprechende
 Fächer
@@ -4368,8 +4582,9 @@ Praktischer Unterricht
 Kaufmännische Berufsfachschule: für die übrigen Fächer.
 
 Lehrdiplom
-Studiengang «Lehrperson für allgemein bildenden Unterricht» (z. B.
-EHB)
+Studiengang «Lehrperson für
+allgemein bildenden Unterricht» (z.
+B. EHB)
 seminaristisches Primarlehrerpatent
 mit Nachdiplomstudium (NDS)
 Unterricht an Realklassen oder
@@ -4377,15 +4592,6 @@ Certificate of advanced Studies
 (CAS) Unterrichten in der Berufsvorbereitung und Vorlehre
 Bildungsgang für Berufsbildnerinnen
 und Berufsbildner im Hauptberuf
-Master of Arts in Secondary Education
-Sekundarlehrerpatent
-Fachdiplom für die Sekundarstufe I
-Fachpatent (SLA/BES)
-Lehrdiplom für Maturitätsschulen mit
-oder ohne integrierter berufspädagogischer Qualifikation
-Diplom für das Höhere Lehramt
-(HLA)
-Eidg. Turn- und Sportlehrerdiplom II
 Lehrdiplom für Maturitätsschulen mit
 oder ohne integrierter berufspädagogischer Qualifikation
 Diplôme d'enseignement pour le
@@ -4457,7 +4663,7 @@ Gesamtschweizerisch oder vom Kanton Bern anerkannte Diplome, die den im Anhang g
 430.251.0-A2
 
 Anhang 2 zu Artikel 95 Absatz 1
-(Stand 01.08.2010)
+(Stand 01.08.2017)
 
 Einstufung der Schulleitungsfunktion in Gehaltsklassen
 a) Schulleitung (Gesamtverantwortung)
@@ -4465,48 +4671,22 @@ Schultyp
 Grosse Schule der Sekundarstufe II und höhere Fachschulen
 Mittlere Schule der Sekundarstufe II und höhere Fachschulen
 Kleine Schule der Sekundarstufe II und höhere Fachschulen
-Schule der Sekundarstufe I 1, 2
-Schule der Primarstufe 3, 4
-Spezialunterricht 5
-6 7
-Kindergarten ,
+1
+Volksschule
+1
+Spezialunterricht
 
 1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
 
 Gehaltsklasse
 21
 20
 19
 15
-12
-12
-12
+15
 
-In Schulen mit einer Kombination Primarstufe/Sekundarstufe I und Kindergarten/Primarstufe/
-Sekundarstufe I erfolgt die Einreihung der Schulleitungsmitglieder in die Gehaltsklasse 15. Dies
-gilt, sofern diese Mitglieder auch Schulleitungsaufgaben für die Sekundarstufe I wahrnehmen.
-Für Stelleninhaberinnen und Stelleninhaber wird der Abschluss einer durch das Amt für Kindergarten, Volksschule und Beratung der Erziehungsdirektion anerkannten Ausbildung für Schulleitungen vorausgesetzt. Bei fehlender Ausbildung erfolgt ein Abzug von 10 Prozent.
-In Schulen mit einer Kombination Primarstufe/Sekundarstufe I und Kindergarten/Primarstufe/
-Sekundarstufe I erfolgt die Einreihung der Schulleitungsmitglieder in die Gehaltsklasse 15. Dies
-gilt, sofern diese Mitglieder auch Schulleitungsaufgaben für die Sekundarstufe I wahrnehmen.
-Für Stelleninhaberinnen und Stelleninhaber wird der Abschluss einer durch das Amt für Kindergarten, Volksschule und Beratung der Erziehungsdirektion anerkannten Ausbildung für Schulleitungen vorausgesetzt. Bei fehlender Ausbildung erfolgt ein Abzug von 10 Prozent.
-Für Stelleninhaberinnen und Stelleninhaber wird der Abschluss einer durch das Amt für Kindergarten, Volksschule und Beratung der Erziehungsdirektion anerkannten Ausbildung für Schulleitungen vorausgesetzt. Bei fehlender Ausbildung erfolgt ein Abzug von 10 Prozent.
-In Schulen mit einer Kombination Primarstufe/Sekundarstufe I und Kindergarten/Primarstufe/
-Sekundarstufe I erfolgt die Einreihung der Schulleitungsmitglieder in die Gehaltsklasse 15. Dies
-gilt, sofern diese Mitglieder auch Schulleitungsaufgaben für die Sekundarstufe I wahrnehmen.
-Für Stelleninhaberinnen und Stelleninhaber wird der Abschluss einer durch das Amt für Kindergarten, Volksschule und Beratung der Erziehungsdirektion anerkannten Ausbildung für Schulleitungen vorausgesetzt. Bei fehlender Ausbildung erfolgt ein Abzug von 10 Prozent.
+Für Stelleninhaberinnen und Stelleninhaber wird der Abschluss einer durch das Amt für Kindergarten, Volksschule und Beratung anerkannten Ausbildung für Schulleitungen vorausgesetzt.
+Bei fehlender Ausbildung erfolgt ein Abzug von 10 Prozent.
 
 2
 
@@ -4542,13 +4722,22 @@ Vollzeitstelle beansprucht werden.
 430.251.0-A3A
 
 Anhang 3A zu Artikel 42 Absatz 2
-(Stand 01.08.2014)
+(Stand 01.08.2017)
 
 Unterrichtsdauer im Rahmen der Jahresarbeitszeit und einer
 Lektionendauer von 45 Minuten (Volksschule und Sekundarstufe II)
-
 Schultyp, Schulstufe oder
 Unterrichtsbereich
+Volksschule (inkl. erstes
+Jahr des gymnasialen
+Bildungsgangs)
+Berufsvorbereitendes
+Schuljahr, Vorlehren
+(theoretischer und praktischer* Unterricht)
+
+Berufsvorbereitendes
+Schuljahr (praktischer*
+Unterricht)
 
 Anzahl
 Schulwochen pro
@@ -4560,9 +4749,6 @@ für einen Beschäftigungsgrad von 100%
 
 Beschäftigungsgrad in Prozent
 pro Wochenlektion
-
-Volksschule (deutschsprachiger Kantonsteil inkl.
-GU9)
 
 39
 
@@ -4648,14 +4834,6 @@ GU9)
 2.2727
 2.1978
 
-Berufsvorbereitendes
-Schuljahr, Vorlehren (theoretischer und praktischer*
-Unterricht)
-
-Berufsvorbereitendes
-Schuljahr (praktischer*
-Unterricht)
-
 Bemerkungen
 
 * Das Pflichtpensum
@@ -4677,9 +4855,9 @@ Instruktion in der
 Werkstatt beschränkt ist.
 
 2
-Handelsmittelschule, Lehrwerkstätte (theoretischer
-Unterricht), Berufsschule
-inkl. berufliche Weiterbildung
+Handelsmittelschule,
+Lehrwerkstätte (theoretischer Unterricht), Berufsschule inkl. berufliche
+Weiterbildung
 
 Berufsmaturitätsschule,
 Fachmittelschule, Berufsmaturitätsunterricht an
@@ -4818,33 +4996,36 @@ gegenüber privaten Angeboten konkurrenzfähig sind.
 430.251.0-A4
 
 Anhang 4 zu den Artikeln 91 und 92
-(Stand 01.08.2015)
+(Stand 01.08.2017)
 
 Berechnung und Grundsätze für die Pools für die Volksschule
-1. Ressourcen für Schulleitungen
+1. Ressourcen für Schulleitungen (Schulleitungspool)
 1.1 Die Gemeinde definiert, welche Klassen und Unterrichtseinheiten mithilfe
 eines Schulleitungspools geleitet werden.
 1.2 Mithilfe der Ressourcen des Schulleitungspools sind die individuellen Aufgaben und Verantwortungsbereiche der Schulleitung zu erfüllen. Die Schulkommission umschreibt die Einzelheiten in einer Stellenbeschreibung.
 1.3 Der Schulleitungspool wird in Beschäftigungsgradprozenten festgelegt. Die
-Berechnung der Grösse des Schulleitungspools erfolgt anhand folgender
-Formel (mathematisch auf 5% auf-/abgerundet): Schulleitungspool in Beschäftigungsgradprozenten = a × 0,062 + b × 0,106 + c × 0,194 (Ausnahme:
-Ist der Schulleitungspool nach der Berechnung kleiner als fünf Beschäftigungsgradprozente, werden ihm fünf Beschäftigungsgradprozente zugesprochen.)
+Berechnung erfolgt anhand folgender Formel: a × 0,062 + b × 0,106 + c ×
+0,194 = Schulleitungspool in Beschäftigungsgradprozenten
 a = Anzahl Auszubildende pro Schule
 b = Anzahl Lektionen gemäss Pensenmeldung pro Schule (exkl. Lektionen für Spezialunterricht und Klassenlehrerlektion)
 c = Anzahl Lehrkräfte gemäss Pensenmeldung pro Schule (exkl. Lehrkräfte für Spezialunterricht und exkl. eine Person mit Schulleitungsfunktion)
 Massgebend für die Berechnung der Grösse des Schulleitungspools sind
 die am 1. Juni per 1. August gemeldeten Werte der Pensenmeldung.
-Eine Anpassung der Beschäftigungsgradprozente des Schulleitungspools
-erfolgt auf Beginn des neuen Schuljahres, wenn der Schulleitungspool folgende Bandbreiten über- bzw. unterschreitet. Grundlage ist das Formelergebnis, exkl. mathematische Rundung:
-+/– 5 Beschäftigungsgradprozente für Schulleitungspools bis 60 Beschäftigungsgradprozente,
-+/– 10Beschäftigungsgradprozente für Schulleitungspools ab 60 Beschäftigungsgradprozente.
+Die nach dieser Formel berechneten Beschäftigungsgradprozente des
+Schulleitungspools werden mathematisch auf 5 Prozent auf- oder abgerundet. Ausgenommen sind Beschäftigungsgradprozente unter 2,5 Prozent.
+Die Beschäftigungsgradprozente dieser Schulleitungspools werden jeweils
+für vier Jahre berechnet und festgelegt.
+Eine Anpassung innerhalb der vierjährigen Laufzeit erfolgt auf Beginn des
+neuen Schuljahres, wenn die ungerundeten Beschäftigungsgradprozente
+des Schulleitungspools folgende Bandbreiten über- bzw. unterschreiten:
 
 2
 
 430.251.0-A4
++/– 5 Beschäftigungsgradprozente für Schulleitungspools bis 60 Beschäftigungsgradprozente,
++/– 10Beschäftigungsgradprozente für Schulleitungspools ab 60 Beschäftigungsgradprozente.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Schulleitungspools bei einer anderen Anzahl
 Schulwochen pro Jahr vor.
-Der Schulleitungspool wird alle vier Jahre neu berechnet und festgelegt.
 
 1.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulleitungspool bei zweisprachigen Schulen durch eine Erhöhung des Faktors a
 um 0,03 vergrössern.
@@ -4854,15 +5035,14 @@ werden mit dem Faktor 1,3 multipliziert. Eine solche Verschiebung kann jeweils a
 1.6 Der Schulleitungspool wird unabhängig von der gewährten Altersentlastung
 berechnet.
 
-2. Ressourcen für die Leitung Spezialunterricht
+2. Ressourcen für die Leitung Spezialunterricht (Leitungspool
+Spezialunterricht)
 2.1 Mithilfe der Ressourcen des Leitungspools Spezialunterricht sind die Aufgaben und Verantwortungsbereiche der Leitungen für den Spezialunterricht zu
 erfüllen.
 2.2 Diese werden von der zuständigen Schulkommission in einer Stellenbeschreibung oder einem Pflichtenheft beschrieben.
-2.3 ...
-2.4 Der Leitungspool Spezialunterricht wird in Beschäftigungsgradprozenten
-festgelegt. Die Berechnung der Grösse des Leitungspools erfolgt anhand
-folgender Formel (mathematisch auf 5% auf-/abgerundet): Leitungspool
-Spezialunterricht in Beschäftigungsgradprozenten = d × 0,106 + e × 0,194
+2.3 Der Leitungspool Spezialunterricht wird in Beschäftigungsgradprozenten
+festgelegt. Die Berechnung erfolgt anhand folgender Formel: d × 0,106 + e ×
+0,194 = Leitungspool Spezialunterricht in Beschäftigungsgradprozenten
 d = Anzahl Lektionen für Spezialunterricht gemäss Pensenmeldung
 e = Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
 (exkl. eine Person mit Schulleitungsfunktion)
@@ -4870,33 +5050,35 @@ e = Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
 3
 
 430.251.0-A4
+
 Massgebend für die Berechnung der Grösse des Leitungspools Spezialunterricht sind die am 1. Juni per 1. August gemeldeten Werte der Pensenmeldung.
-Eine Anpassung der Beschäftigungsgradprozente erfolgt auf Beginn des
-neuen Schuljahres, wenn der Leitungspool folgende Bandbreiten über- beziehungsweise unterschreitet:
+Die nach dieser Formel berechneten Beschäftigungsgradprozente des Leitungspools Spezialunterricht werden mathematisch auf 5 Prozent auf- oder
+abgerundet. Ausgenommen sind Beschäftigungsgradprozente unter 2,5
+Prozent.
+Die Beschäftigungsgradprozente des Leitungspools Spezialunterricht werden jeweils für vier Jahre berechnet und festgelegt.
+Eine Anpassung innerhalb der vierjährigen Laufzeit erfolgt auf Beginn des
+neuen Schuljahres, wenn die ungerundeten Beschäftigungsgradprozente
+des Leitungspools Spezialunterricht folgende Bandbreiten über- bzw. unterschreiten:
 +/– 5 Beschäftigungsgradprozente für Leitungspools Spezialunterricht bis 60
 Beschäftigungsgradprozente,
 +/– 10 Beschäftigungsgradprozente für Leitungspools Spezialunterricht ab
 60 Beschäftigungsgradprozente.
-Der Pool wird alle vier Jahre neu berechnet und festgelegt.
-
-2.5 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente des Leitungspools Spezialunterricht legt das Amt für
+Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Leitungspools Spezialunterricht bei einer anderen Anzahl Schulwochen pro Jahr vor.
+2.4 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente des Leitungspools Spezialunterricht legt das Amt für
 Kindergarten, Volksschule und Beratung fest.
 
-3. Ressourcen für Spezialaufgaben
-3.1 …
-3.2 …
-3.3 Der Pool für Spezialaufgaben wird in Beschäftigungsgradprozenten festgelegt. Er macht 60 Prozent des Schulleitungspools gemäss Ziffer 1.3 aus.
-3.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Pool für
+3. Ressourcen für Spezialaufgaben (Pool für Spezialaufgaben)
+3.1 Der Pool für Spezialaufgaben wird in Beschäftigungsgradprozenten festgelegt. Er macht 60 Prozent des Schulleitungspools gemäss Ziffer 1.3 aus.
+3.2 Das Amt für Kindergarten, Volksschule und Beratung kann den Pool für
 Spezialaufgaben bei Schulen vergrössern, wenn diese Unterricht in der anderen Landessprache als der Unterrichtssprache in einzelnen Fächern
 durchführen oder einen Klassenaustausch in einer anderen Landessprache
 organisieren:
-– bis neun beteiligte Klassen um zusätzliche 3,5 Prozent pro Schule,
-– ab zehn beteiligte Klassen um zusätzliche 7 Prozent pro Schule.
-3.5 Die Umwandlung der Beschäftigungsgradprozente des Pools für Spezialaufgaben in Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
 
 4
 
 430.251.0-A4
+– bis neun beteiligte Klassen um zusätzliche 3,5 Prozent pro Schule,
+– ab zehn beteiligte Klassen um zusätzliche 7 Prozent pro Schule.
 
-3.6 Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.
-4. …
+3.3 Die Umwandlung der Beschäftigungsgradprozente des Pools für Spezialaufgaben in Beschäftigungsgradprozente des Schulleitungspools ist ausgeschlossen.
+3.4 Die Schulleitung entscheidet über die Aufteilung der Beschäftigungsgradprozente auf die einzelnen Lehrkräfte und legt die Aufgaben in Stellenbeschreibungen fest.

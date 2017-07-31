@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/116798/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/116804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le statut du corps enseignant (OSE)
-du 28.03.2007 (état au 01.01.2017)
+du 28.03.2007 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 27 de la loi du 20 janvier 1993 sur le statut du corps enseignant
@@ -229,11 +229,15 @@ des remplacements ou en tant qu’auxiliaire de classe.
 
 430.251.0
 
+2
+
+L’article 16a, alinéa 2 de la loi du 16 septembre 2004 sur le personnel
+(LPers)1) ne s’applique pas aux intervenants et intervenantes externes qui sont
+rémunérés au tarif des leçons ponctuelles. *
 Art. 11
 Période probatoire
 1
-La période probatoire est régie par l’article 22 de la loi du 16 septembre 2004
-sur le personnel (LPers)1).
+La période probatoire est régie par l’article 22 LPers. *
 Art. 11a *
 
 Conditions d’engagement des intervenants et intervenantes externes, des remplaçants et remplaçantes et des auxiliaires de
@@ -266,11 +270,7 @@ c
 les circonstances de la réorganisation.
 3
 L’annonce a lieu au plus tard douze mois avant la résiliation prévue des rapports de service. *
-Art. 13
-Examen
-1
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation ou l’Office de l’enseignement secondaire du 2 e degré et de la formation
-professionnelle examine, sur la base d’une annonce ou d’office, si les conditons visées aux articles 14 et 15 sont remplies.
+
 1)
 
 RSB 153.01
@@ -279,6 +279,11 @@ RSB 153.01
 
 6
 
+Art. 13
+Examen
+1
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation ou l’Office de l’enseignement secondaire du 2 e degré et de la formation
+professionnelle examine, sur la base d’une annonce ou d’office, si les conditons visées aux articles 14 et 15 sont remplies.
 Art. 14
 Réorganisation
 1
@@ -314,6 +319,10 @@ Lorsque les conditions visées aux articles 14 et 15 ne sont pas remplies, l’O
 ou l’Office de l’enseignement secondaire du 2 e degré et de la formation professionnelle rend une décision à la demande du membre du corps enseignant
 concerné.
 
+7
+
+430.251.0
+
 2.2.2 Placement
 Art. 17
 Service de placement *
@@ -327,10 +336,6 @@ dans la mesure où celles-ci ne sont liées à aucune compétence décisionnelle
 3
 
 …*
-
-7
-
-430.251.0
 
 Art. 17a * Tâches
 1
@@ -370,6 +375,10 @@ Art. 20 *
 
 …
 
+430.251.0
+
+8
+
 Art. 21
 Poste acceptable
 1
@@ -382,15 +391,6 @@ comme acceptable.
 3
 
 La réduction de traitement maximale au sens de l’article 13 OPlac est calculée sur la base du salaire brut mensuel moyen des deux dernières années.
-
-1)
-
-RSB 153.011.2
-
-430.251.0
-
-8
-
 Art. 22
 Délégation des tâches
 1
@@ -422,6 +422,14 @@ Art. 25
 1
 L’article 16 OPlac est applicable à titre supplétif.
 
+1)
+
+RSB 153.011.2
+
+9
+
+430.251.0
+
 3 Système de rémunération
 3.1 Principes
 Art. 26
@@ -439,16 +447,12 @@ Attribution aux classes de traitement
 1
 L’annexe 1 de la présente ordonnance règle l’attribution des classes de traitement aux catégories d’enseignants et enseignantes des différents types
 d’école, degrés scolaires et domaines d’enseignement.
-
-9
-
-430.251.0
-
 Art. 28
 Classement
 1
-Le classement des membres des directions d’école qui assument la responsabilité généralemembres des directions d’école et membres du corps enseignant des écoles du degré secondaire II et des écoles supérieures ainsi que
-l’imputation d’échelons de traitement ou d’échelons préliminaires relève de l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle. *
+Le classement des membres des directions d’école qui assument la responsabilité générale des écoles du degré secondaire II et des écoles supérieures
+ainsi que l’imputation d’échelons de traitement ou d’échelons préliminaires relèvent de l’Office de l’enseignement secondaire du 2 e degré et de la formation
+professionnelle. *
 2
 
 Dans les écoles du degré secondaire II qui gèrent elles-mêmes les traitements, les membres de la direction d’école qui assument la responsabilité générale de l’école fixent, dans la décision d’engagement, le classement et l’imputation d’échelons de traitement ou d’échelons préliminaires des autres
@@ -464,6 +468,10 @@ l’imputation des échelons préliminaires ou des échelons de traitement. *
 Elle assure aussi l’égalité en matière de classement des directions d’école et
 du corps enseignant visés aux alinéas 1 et 2. Elle dispose à cette fin d’un droit
 de consulter les dossiers.
+
+430.251.0
+
+10
 
 3.2 Fixation du traitement de base
 Art. 29
@@ -482,11 +490,6 @@ Le traitement de base ne subit pas de réduction pour les disciplines pour lesqu
 dans la mesure où l’enseignement dispensé dans ces disciplines représente
 moins de 25 pour cent du programme d’enseignement de l’enseignant ou de
 l’enseignante concernée. *
-
-430.251.0
-
-10
-
 4
 
 Dès que les membres du corps enseignant satisfont aux exigences de formation requises, leur traitement est augmenté en conséquence au début du mois
@@ -508,14 +511,23 @@ Elle est prise en compte de la manière suivante:
 
 a*
 
+b*
+
 les années de pratique comme enseignant ou enseignante et les activités
 d’encadrement ou de direction dans des institutions de prise en charge,
 d’éducation ou de formation sont prises en compte sur toute la durée, indépendamment du degré d’occupation. Une expérience de moins d’une
 année est prise en compte, lorsque la durée de chaque engagement a été
 de trois semaines au moins;
-b * les autres activités professionnelles sont prises en compte à raison de la
+les autres activités professionnelles sont prises en compte à raison de la
 moitié de leur durée;
-c * les périodes consacrées à l’exécution d’obligations parentales (jusqu’aux
+
+11
+
+430.251.0
+
+c*
+
+les périodes consacrées à l’exécution d’obligations parentales (jusqu’aux
 16 ans révolus de l’enfant le plus jeune) sont prises en compte à raison
 de la moitié de leur durée.
 3
@@ -534,29 +546,35 @@ La Section du personnel de l’Office des services centralisés de la Direction 
 l’instruction publique détermine à quel pourcentage correspond l’expérience
 professionnelle pouvant être prise en compte et publie chaque année un tableau à l’appui.
 
-11
-
-430.251.0
-
 3.2a Formations continues attestées *
 Art. 31
 ... *
 1
 Une formation qualifiante complémentaire, menée à terme, peut être honorée
 par l’imputation d’échelons de traitement si elle peut être valorisée directement
-dans l’exercice de la fonction.
+dans l’exercice de la fonction. Dans ce cas, l'enseignant ou l'enseignante dépose une demande motivée. *
 2
 
-Pour le corps enseignant et les directeurs et directrices des écoles du degré
-secondaire II et des écoles supérieures, le service compétent en matière de
-classement selon l’article 28, alinéas 1 et 2, décide, à la demande du membre
-du corps enseignant concerné, de l’attribution d’échelons de traitement supplémentaires, d’entente avec la Section du personnel de l’Office des services centralisés de la Direction de l’instruction publique. *
+Le passage à un échelon de traitement supérieur intervient le mois suivant le
+dépôt de la demande, si celle-ci est admise. *
 3
 
-Pour les autres membres du corps enseignant, la Section du personnel de
-l’Office des services centralisés de la Direction de l’instruction publique rend, à
-la demande de l’enseignant ou de l’enseignante et après avoir consulté l’office
-compétent, une décision sur l’imputation d’échelons de traitement supplémentaires.
+Décide de l'imputation d'échelons de traitement supplémentaires *
+
+a*
+
+b*
+
+pour le corps enseignant et les directeurs et directrices des écoles du degré secondaire II et des écoles supérieures, le service compétent en matière de classement selon l’article 28, alinéas 1 et 2, d’entente avec la
+Section du personnel de l’Office des services centralisés de la Direction
+de l’instruction publique;
+pour les autres membres du corps enseignant, la Section du personnel de
+l’Office des services centralisés de la Direction de l’instruction publique,
+après avoir consulté l’office compétent.
+
+430.251.0
+
+12
 
 3.3 Progression individuelle du traitement
 Art. 32
@@ -582,14 +600,6 @@ de l’ordonnance du 18 mai 2005 sur le personnel (OPers)1). *
 
 …*
 
-1)
-
-RSB 153.011.1
-
-430.251.0
-
-12
-
 4
 
 Les remplaçants et les remplaçantes dont l’engagement a été contracté pour
@@ -607,11 +617,19 @@ si un enseignant ou une enseignante refuse de se faire examiner par un médecin-
 alinéa 4. *
 Art. 34
 
-Activité annexe pendant un congé de maladie, d’accident ou de
-maternité
+Activité annexe pendant un congé de maladie, d’accident, de maternité ou d'adoption *
 1
-Aucune autre activité rémunérée ne peut être exercée pendant un congé octroyé pour cause de maladie, d’accident ou de maternité. Les activités prescrites par le médecin à des fins thérapeutiques sont réservées; si elles donnent
-lieu à une rétribution, cette rétribution est déduite du traitement.
+Aucune autre activité rémunérée ne peut être exercée pendant un congé octroyé pour cause de maladie, d’accident, de maternité ou d'adoption. Les activités prescrites par le médecin à des fins thérapeutiques sont réservées; si elles
+donnent lieu à une rétribution, cette rétribution est déduite du traitement. *
+
+1)
+
+RSB 153.011.1
+
+13
+
+430.251.0
+
 Art. 35
 Certificat médical *
 1
@@ -632,10 +650,6 @@ l’Office des services centralisés de la Direction de l’instruction publique
 
 …*
 
-13
-
-430.251.0
-
 Art. 35a * Absences de longue durée
 1
 En cas d’absence de longue durée, le service désigné par la Direction de
@@ -654,6 +668,10 @@ Elle peut exiger que la personne concernée se soumette à l’examen d’un mé
 Les enseignants et les enseignantes concernés soutiennent activement les
 efforts visant la réintégration dans le processus de travail et y collaborent, en
 particulier en mettant en oeuvre les mesures convenues.
+
+430.251.0
+
+14
 
 4 Prestations spéciales
 4.1 Allocations et primes
@@ -676,11 +694,6 @@ caisse de pension.
 4
 
 Elle est réduite ou supprimée lorsque les conditions de son attribution ont disparu en totalité ou en partie.
-
-430.251.0
-
-14
-
 Art. 37
 Prime de fidélité
 1
@@ -699,6 +712,10 @@ Art. 38
 Droit supplétif
 1
 Les dispositions de la législation sur le personnel sont applicables aux allocations familiales, aux allocations d’entretien et aux primes de fidélité. *
+
+15
+
+430.251.0
 
 4.2 Indemnisation de frais de déplacement et autres indemnités
 Art. 39
@@ -726,11 +743,6 @@ Fixation du degré d’occupation
 1
 Le degré d’occupation d’un membre du corps enseignant est exprimé en
 nombre de leçons hebdomadaires ou annuelles.
-
-15
-
-430.251.0
-
 2
 
 Les annexes 3A et 3B de la présente ordonnance fixent, pour les différents
@@ -744,6 +756,11 @@ certains cas particuliers.
 
 Pour le corps enseignant dispensant une formation professionnelle supérieure ou une formation continue dans une école du degré secondaire II, l’autorité d’engagement peut exceptionnellement fixer un degré d'occupation dérogeant à l’alinéa 2 si la situation est particulière et qu’il n’en résulte pas des frais
 supplémentaires. *
+
+430.251.0
+
+16
+
 Art. 43
 2 Ecarts par rapport au degré d’occupation rétribué
 1
@@ -773,10 +790,6 @@ membre du corps enseignant concerné n’en est pas responsable. *
 
 La Direction de l’instruction publique règle les détails par voie d’ordonnance.
 
-430.251.0
-
-16
-
 Art. 44
 3 Modèles à l’essai
 1
@@ -793,6 +806,11 @@ La fonction de maître ou de maîtresse de classe à l’école obligatoire est 
 
 La législation spéciale est applicable au corps enseignant des établissements
 du degré secondaire II et des écoles supérieures. *
+
+17
+
+430.251.0
+
 Art. 45a * Indemnisation du corps enseignant
 1
 Tout membre du corps enseignant de l’école obligatoire qui, en raison de mesures pédagogiques particulières selon l’ordonnance du 19 septembre 2007 régissant les mesures pédagogiques particulières à l’école enfantine et à l’école
@@ -816,15 +834,6 @@ Art. 47
 Degré d’occupation maximal
 1
 Le degré d’occupation rétribué ne peut dépasser 105 pour cent au maximum.
-
-1)
-
-RSB 432.271.1
-
-17
-
-430.251.0
-
 2
 
 La Direction de l’instruction publique peut, pour des raisons majeures, relever
@@ -838,6 +847,14 @@ Art. 48
 1
 Une décharge horaire représentant quatre pour cent du degré d’occupation
 individuel est accordée aux membres du corps enseignant au début du semestre suivant la date à laquelle ils ont atteint 50 ans, 54 ans et 58 ans.
+1)
+
+RSB 432.271.1
+
+430.251.0
+
+18
+
 2
 
 Sur demande et à condition que le fonctionnement de l’école le permette,
@@ -863,22 +880,14 @@ Congés payés de courte durée et autres congés payés
 La direction d’école accorde d’autres congés payés de courte durée dans les
 cas suivants: *
 a*
-b*
-c
 
 maladie subite ou décès d’un proche parent: quatre jours ouvrés au maximum,
-propre mariage, partenariat enregistré entre personnes du même sexe ou
+b * propre mariage, partenariat enregistré entre personnes du même sexe ou
 déménagement: deux jours ouvrés au maximum,
+c
 obligations familiales ou personnelles urgentes dont l’enseignant ou l’enseignante ne peut s’acquitter en dehors des heures de classe: le temps
 jugé nécessaire,
-
-430.251.0
-
-18
-
-d*
-
-journée d’information obligatoire destinée aux personnes astreintes au
+d * journée d’information obligatoire destinée aux personnes astreintes au
 service militaire ou restitution du matériel personnel lors de la libération
 des obligations militaires: un jour ouvré au maximum.
 2
@@ -889,14 +898,20 @@ d’occupation.
 En plus du maximum de congés payés visé à l’alinéa 2, la direction d’école
 accorde d’autres congés payés dans les cas suivants: *
 a
+b
 
 participation à une journée cantonale d’enseignants et d’enseignantes: un
 jour ouvré;
-b
 participation à des cours de formation ou de perfectionnement de moniteur ou de monitrice ainsi que pour la prise en charge à titre principal de la
 direction de cours ou de camps dans le cadre de «Jeunesse et Sport»: dix
 jours ouvrés au maximum;
+
+19
+
+430.251.0
+
 c
+
 membres de la direction ou du comité de section d’organisations professionnelles ou d’associations du personnel de l’administration cantonale:
 trois jours ouvrés au maximum;
 d
@@ -921,11 +936,6 @@ Activités relevant des intérêts majeurs de l’école
 Selon les possibilités de l’école, les membres du corps enseignant de l’école
 obligatoire peuvent être mis en congé pour être affectés à d’autres activités
 présentant un intérêt majeur pour l’école. *
-
-19
-
-430.251.0
-
 2
 
 Ces congés sont du ressort du service compétent de la commune qui prend à
@@ -944,6 +954,10 @@ Elle tient compte ce faisant des besoins de l’école.
 3
 
 La Direction de l’instruction publique règle les détails par voie d’ordonnance.
+
+430.251.0
+
+20
 
 6 Mandat du corps enseignant
 6.1 Enseignement, éducation, conseil et encadrement
@@ -971,11 +985,6 @@ d’apprentissage.
 
 Ils évaluent le travail des élèves ainsi que des apprenants et apprenantes.
 Cette évaluation sert à l’analyse, aux bilans de situation, à la promotion de l’apprentissage et à la sélection.
-
-430.251.0
-
-20
-
 4
 
 Ils collaborent dans le cadre de leur mandat aux examens de diplôme dans
@@ -993,6 +1002,11 @@ Conseil
 Les membres du corps enseignant conseillent les élèves ainsi que les apprenants et apprenantes pour des questions scolaires et sont à la disposition des
 personnes responsables de leur éducation et développement pour leur fournir
 des renseignements et les conseiller.
+
+21
+
+430.251.0
+
 2
 
 Le conseil comprend en particulier le pilotage et le suivi des processus d’apprentissage, la prévention de problèmes d’apprentissage, l’activation de ressources supplémentaires et le soutien lors de décisions d’orientation.
@@ -1019,11 +1033,6 @@ Art. 58
 Collaboration
 1
 Les membres du corps enseignant collaborent avec les élèves, les apprenants et les apprenantes, les personnes qui ont charge d’éducation, les collègues, la direction d’école, les autorités, les spécialistes, les services spécialisés et les formateurs ainsi qu’avec d’autres personnes faisant partie de l’environnement scolaire.
-
-21
-
-430.251.0
-
 2
 
 Ils collaborent avec les institutions de formation dont les élèves sont issus et
@@ -1035,6 +1044,10 @@ Art. 59
 Les membres du corps enseignant se perfectionnent pour cultiver et développer leurs connaissances spécialisées, leurs compétences pédagogiques et
 psychologiques, leur savoir-faire en matière de méthodologie et de didactique
 ainsi que leurs compétences humaines, améliorer le travail en équipe et contribuer au développement de l’école en tant qu’organisation.
+
+430.251.0
+
+22
 
 6.4 Répartition du temps de travail
 Art. 60
@@ -1064,11 +1077,6 @@ l’enseignement, de l’école et de la qualité ainsi que pour la formation co
 2
 
 Elles sont tenues d’informer les membres du corps enseignant de cette obligation de présence au plus tard neuf mois à l’avance.
-
-430.251.0
-
-22
-
 3
 
 Dans des cas d’exception dûment motivés, les directions d’école peuvent libérer un membre du corps enseignant de son obligation de présence. Cette
@@ -1079,6 +1087,10 @@ Corps enseignant ayant un faible taux d’activité
 Si l’enseignant ou l’enseignante a un faible taux d’activité, l’autorité d'engage ment peut le ou la décharger de certaines des activités constitutives de son
 mandat et la direction d’école de son obligation de présence aux termes de
 l’article 61.
+
+23
+
+430.251.0
 
 7 Promotion du personnel
 7.1 Entretien d’évaluation périodique
@@ -1098,9 +1110,9 @@ Contenu de l’entretien
 L’entretien d’évaluation périodique est un instrument de pilotage et de promotion de la qualité.
 2
 
-a
-
 Il porte notamment sur les points essentiels suivants:
+
+a
 
 examen et appréciation de l’accomplissement du mandat du corps enseignant,
 b
@@ -1114,16 +1126,16 @@ conditions et climat de travail à l’école.
 3
 L’entretien d’évaluation périodique avec les directions d’école porte essentiellement sur l’accomplissement des tâches visées à l’article 89 et sur les points
 visés à l’alinéa 2.
-
-23
-
-430.251.0
-
 Art. 65
 Documentation et archivage des résultats
 1
 Les résultats de l’examen des objectifs ainsi que les nouveaux objectifs et
 mesures convenus sont consignés par écrit. Chacun des interlocuteurs ou interlocutrices en prend connaissance en apposant sa signature, et les documents sont versés au dossier personnel du collaborateur ou de la collaboratrice.
+
+430.251.0
+
+24
+
 Art. 66
 Procédure en cas de désaccord
 1
@@ -1160,11 +1172,6 @@ Formation continue obligatoire
 1
 La Direction de l’instruction publique peut déclarer obligatoires des cours de
 formation continue.
-
-430.251.0
-
-24
-
 Art. 69
 Preuve de la formation continue
 1
@@ -1173,6 +1180,11 @@ continue à la direction d’école.
 2
 
 Sur demande, la direction d’école renseigne l’autorité d’engagement et l’inspection scolaire sur la formation continue du corps enseignant de l’école obligatoire. *
+
+25
+
+430.251.0
+
 Art. 70
 Autorisation obligatoire
 1
@@ -1214,11 +1226,6 @@ d’éventuels remplacements.
 La Direction de l’instruction publique peut convenir de la prise en charge des
 coûts d’autres cours de formation continue directement avec l’institution qui les
 propose. *
-
-25
-
-430.251.0
-
 3
 
 En l’absence de convention au sens de l’alinéa 2, les membres du corps enseignant des écoles visées à l’article 2, alinéa 1, lettres a à c LSE peuvent déposer une demande de prise en charge partielle ou totale des coûts, le préavis
@@ -1228,7 +1235,14 @@ a*
 auprès de l’Office de l’enseignement préscolaire et obligatoire, du conseil
 et de l’orientation, après avoir suivi la formation, s’ils enseignent dans la
 partie germanophone du canton et
-b * auprès de la Haute école pédagogique des cantons de Berne, du Jura et
+
+430.251.0
+
+26
+
+b*
+
+auprès de la Haute école pédagogique des cantons de Berne, du Jura et
 de Neuchâtel, avant la formation, s’ils enseignent dans la partie francophone du canton.
 4
 La direction d’école peut déposer une demande de prise en charge des coûts
@@ -1260,10 +1274,6 @@ activité d’enseignement dans une école soumise à la législation sur le sta
 corps enseignant au cours de sa formation ou dans un délai déterminé après
 celle-ci.
 
-430.251.0
-
-26
-
 7.2.3 Congé de formation
 Art. 73
 Principe
@@ -1271,6 +1281,11 @@ Principe
 Les membres du corps enseignant peuvent demander à la Direction de l’instruction publique jusqu’à trois congés de formation payés pour de la formation
 continue à des fins professionnelles au cours de leur carrière d’enseignement.
 Ces congés de formation ne doivent pas dépasser six mois au total.
+
+27
+
+430.251.0
+
 2
 
 Les congés de formation sont accordés dans les limites des moyens financiers disponibles.
@@ -1306,16 +1321,16 @@ canton propose à l’Office de l’enseignement préscolaire et obligatoire, du
 conseil et de l’orientation l’admission ou le rejet des demandes de congé de
 formation des enseignants et des enseignantes de l’école obligatoire qui
 exercent dans la partie germanophone du canton. *
-
-27
-
-430.251.0
-
 2
 
 La section compétente de l’Office de l’enseignement secondaire du 2 e degré
 et de la formation professionnelle statue sur l’admission ou le rejet des demandes de congé de formation des enseignants et des enseignantes du degré
 secondaire II et des écoles supérieures qui exercent dans la partie germanophone du canton. *
+
+430.251.0
+
+28
+
 3
 
 La commission des congés de formation pour la partie francophone du canton
@@ -1353,17 +1368,17 @@ Les membres du corps enseignant qui quittent le service de l’école bernoise
 dans les trois ans qui suivent le congé de formation doivent rembourser un
 tiers des frais occasionnés par le congé pour toute année scolaire non ache vée. Est réservée la démission à la suite d’une maladie ou d’un accident ou la
 résiliation par l’autorité d’engagement.
-
-430.251.0
-
-28
-
 2
 
 La Section du personnel de l’Office des services centralisés de la Direction de
 l’instruction publique peut déduire du traitement le montant à rembourser pour
 autant que cette mesure n’empiète pas sur le minimum vital selon le droit des
 poursuites.
+
+29
+
+430.251.0
+
 Art. 80
 
 Commissions d’examen des congés de formation
@@ -1391,31 +1406,26 @@ de la Haute école pédagogique germanophone.
 Siègent à la commission des congés de formation pour la partie francophone
 du canton
 a
-b*
-c*
-d*
-e*
-f
 
 un représentant ou une représentante de la Conférence des inspecteurs
 et inspectrices scolaires,
-un représentant ou une représentante des directeurs et directrices des
+b * un représentant ou une représentante des directeurs et directrices des
 écoles enfantines et de l’école obligatoire,
-un représentant ou une représentante du corps enseignant des écoles enfantines ou du degré primaire,
-un représentant ou une représentante du corps enseignant du degré secondaire I,
-deux représentants ou représentantes du degré secondaire II et des
+c * un représentant ou une représentante du corps enseignant des écoles enfantines ou du degré primaire,
+d * un représentant ou une représentante du corps enseignant du degré secondaire I,
+e * deux représentants ou représentantes du degré secondaire II et des
 écoles supérieures,
+f
 un représentant ou une représentante du domaine de la formation continue de la Haute école pédagogique des cantons de Berne, du Jura et de
 Neuchâtel.
-
-29
+4
+La Direction de l’instruction publique désigne le président ou la présidente de
+chaque commission.
 
 430.251.0
 
-4
+30
 
-La Direction de l’instruction publique désigne le président ou la présidente de
-chaque commission.
 Art. 81
 2 Période de fonction et rééligibilité
 1
@@ -1456,11 +1466,12 @@ découlent (y compris les cotisations de l’employeur) sont facturés à l’en
 1)
 
 Les articles 200 et 201 OPers sont applicables par analogie.
+
 RSB 152.256
 
-430.251.0
+31
 
-30
+430.251.0
 
 8.2 Activités annexes
 Art. 85
@@ -1508,9 +1519,9 @@ Droit supplétif
 Au surplus, les activités annexes sont régies par les articles 53, alinéa 2,
 phrase 2 LPers ainsi que par l’article 206 OPers.
 
-31
-
 430.251.0
+
+32
 
 9 Direction d’école et tâches spéciales *
 9.1 Tâches et compétences
@@ -1556,9 +1567,9 @@ Les prescriptions de calcul ainsi que les principes applicables à l’utilisati
 
 Le service désigné de la Direction de l’instruction publique fixe le pool de direction ainsi que le pool destiné à la direction de l’enseignement spécialisé.
 
-430.251.0
+33
 
-32
+430.251.0
 
 Art. 92
 Pool destiné aux tâches spéciales *
@@ -1575,8 +1586,7 @@ sont fixés à l’annexe 4. *
 Le service désigné de la Direction de l’instruction publique fixe le pool destiné
 aux tâches spéciales. *
 
-9.2b Pools pour les écoles du degré secondaire II et les écoles
-supérieures *
+9.2b Pools pour les écoles du degré secondaire II *
 Art. 92a *
 1
 Des pools exprimés en francs ou en pourcentages de degré d’occupation
@@ -1608,9 +1618,9 @@ l’Office de l’enseignement préscolaire et obligatoire, du conseil et de
 l’orientation, pour l’école obligatoire,
 l’Office de l’enseignement secondaire du 2 e degré et de la formation professionnelle, pour le degré secondaire II et les écoles supérieures.
 
-33
-
 430.251.0
+
+34
 
 9.3 Traitement
 Art. 95
@@ -1651,9 +1661,9 @@ En ce qui concerne les écoles et types d’école qui ne sont mentionnés ni
 dans les annexes ni dans la législation spéciale, le service désigné de la Direction de l’instruction publique détermine au cas par cas les ressources dans le
 cadre des moyens disponibles et les classes de traitement selon les dispositions de la présente ordonnance ou de la législation spéciale.
 
-430.251.0
+35
 
-34
+430.251.0
 
 10 Exécution
 Art. 97
@@ -1703,9 +1713,9 @@ RSB 433.12
 Abrogé par la modification du 25. 9. 2005 de la L sur le statut du corps enseignant (LSE); RSB
 430.250; ROB 07–53
 
-35
-
 430.251.0
+
+36
 
 3
 
@@ -1764,10 +1774,11 @@ Abrogée, actuellement O du 10.1.2013 sur l'école obligatoire (OEO); RSB 432.21
 Abrogée par O du 7.11.2007 sur les écoles moyennes (OEM); RSB 433.121
 RSB 435.111
 
-430.251.0
-6.
+37
 
-36
+430.251.0
+
+6.
 
 Ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée (OEMSp)6):
 
@@ -1816,9 +1827,9 @@ réduction sera d'office revue à la baisse en une ou deux fois et au plus tard 
 
 Abrogée par O du 7.11.2007 sur les écoles moyennes (OEM); RSB 433.121
 
-37
-
 430.251.0
+
+38
 
 3
 
@@ -1853,9 +1864,9 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 
-430.251.0
+39
 
-38
+430.251.0
 
 Tableau des modifications par date de décision
 Décision
@@ -2076,7 +2087,7 @@ modifié
 10-27
 10-27
 
-39
+430.251.0
 Décision
 03.03.2010
 03.03.2010
@@ -2123,7 +2134,7 @@ Décision
 10.01.2013
 10.01.2013
 
-430.251.0
+40
 Entrée en vigueur
 01.08.2010
 01.08.2010
@@ -2311,7 +2322,7 @@ modifié
 13-9
 13-9
 
-430.251.0
+41
 Décision
 10.01.2013
 10.01.2013
@@ -2358,7 +2369,7 @@ Décision
 26.02.2014
 26.02.2014
 
-40
+430.251.0
 Entrée en vigueur
 01.08.2013
 01.08.2013
@@ -2546,7 +2557,7 @@ introduit
 14-31
 14-31
 
-41
+430.251.0
 Décision
 26.02.2014
 26.02.2014
@@ -2593,7 +2604,7 @@ Décision
 26.02.2014
 26.02.2014
 
-430.251.0
+42
 Entrée en vigueur
 01.08.2014
 01.08.2014
@@ -2781,7 +2792,7 @@ titre modifié
 14-31
 14-31
 
-430.251.0
+43
 Décision
 26.02.2014
 26.02.2014
@@ -2823,9 +2834,12 @@ Décision
 29.10.2014
 29.10.2014
 29.10.2014
-09.11.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
-42
+430.251.0
 Entrée en vigueur
 01.08.2015
 01.08.2015
@@ -2867,7 +2881,10 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -2915,7 +2932,10 @@ Art. 49 al. 4
 Art. 1a al. 3
 Art. 1a al. 3, a
 Art. 1a al. 3, b
-Art. 47a
+Art. 10 al. 2
+Art. 11 al. 1
+Art. 31 al. 1
+Art. 31 al. 2
 
 modifié
 modifié
@@ -2958,6 +2978,9 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 
 14-31
 14-31
@@ -2999,9 +3022,102 @@ introduit
 14-104
 14-104
 14-104
+16-071
+16-071
+16-071
+16-071
+
+430.251.0
+Décision
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
+09.11.2016
+15.02.2017
+15.02.2017
+15.02.2017
+05.07.2017
+
+44
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 31 al. 3
+Art. 31 al. 3, a
+Art. 31 al. 3, b
+Art. 34
+Art. 34 al. 1
+Annexe 1
+Annexe 1A
+Annexe 2
+Annexe 3A
+Annexe 4
+Art. 47a
+Annexe 1
+Annexe 1A
+Annexe 3A
+Titre 9.2b
+
+modifié
+introduit
+introduit
+titre modifié
+modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+introduit
+Contenu modifié
+Contenu modifié
+Contenu modifié
+modifié
+
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
+16-071
 16-084
+17-010
+17-010
+17-010
+17-036
 
-43
+45
 
 430.251.0
 
@@ -3048,9 +3164,9 @@ Art. 9 al. 5
 Art. 9 al. 6
 Art. 10
 Art. 10
+Art. 10 al. 2
+Art. 11 al. 1
 Art. 11a
-Art. 12 al. 1, a
-Art. 12 al. 1, a
 
 28.03.2007
 26.02.2014
@@ -3090,9 +3206,9 @@ Art. 12 al. 1, a
 26.02.2014
 03.03.2010
 26.02.2014
+26.10.2016
+26.10.2016
 26.02.2014
-03.03.2010
-10.01.2013
 
 Entrée en vigueur
 01.08.2007
@@ -3133,9 +3249,9 @@ Entrée en vigueur
 01.08.2014
 01.08.2010
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
-01.08.2010
-01.08.2013
 
 Modification
 
@@ -3181,7 +3297,7 @@ modifié
 modifié
 introduit
 modifié
-modifié
+introduit
 
 07-57
 14-31
@@ -3221,18 +3337,20 @@ modifié
 14-31
 10-27
 14-31
+16-071
+16-071
 14-31
-10-27
-13-9
 
 430.251.0
 
-44
+46
 
 Elément
 
 Décision
 
+Art. 12 al. 1, a
+Art. 12 al. 1, a
 Art. 12 al. 1, b
 Art. 12 al. 3
 Art. 17
@@ -3269,15 +3387,15 @@ Art. 30 al. 2, c
 Art. 30 al. 3
 Titre 3.2a
 Art. 31
+Art. 31 al. 1
 Art. 31 al. 2
-Art. 32 al. 1
-Art. 33 al. 1
-Art. 33 al. 2
-Art. 33 al. 3
-Art. 33 al. 6
-Art. 35
-Art. 35 al. 2
+Art. 31 al. 2
+Art. 31 al. 3
+Art. 31 al. 3, a
+Art. 31 al. 3, b
 
+03.03.2010
+10.01.2013
 10.01.2013
 26.02.2014
 26.02.2014
@@ -3314,16 +3432,16 @@ Art. 35 al. 2
 26.02.2014
 26.02.2014
 26.02.2014
+26.10.2016
 10.01.2013
-26.02.2014
-15.10.2008
-15.10.2008
-15.10.2008
-26.02.2014
-26.02.2014
-26.02.2014
+26.10.2016
+26.10.2016
+26.10.2016
+26.10.2016
 
 Entrée en vigueur
+01.08.2010
+01.08.2013
 01.08.2013
 01.08.2014
 01.08.2014
@@ -3360,14 +3478,12 @@ Entrée en vigueur
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2017
 01.08.2013
-01.08.2014
-01.01.2009
-01.01.2009
-01.01.2009
-01.08.2014
-01.08.2014
-01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Modification
 
@@ -3375,6 +3491,8 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
 titre modifié
 modifié
 abrogé
@@ -3412,12 +3530,12 @@ titre modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
 modifié
-titre modifié
-modifié
+introduit
+introduit
 
+10-27
+13-9
 13-9
 14-31
 14-31
@@ -3454,16 +3572,14 @@ modifié
 14-31
 14-31
 14-31
+16-071
 13-9
-14-31
-08-114
-08-114
-08-114
-14-31
-14-31
-14-31
+16-071
+16-071
+16-071
+16-071
 
-45
+47
 
 430.251.0
 
@@ -3471,6 +3587,15 @@ Elément
 
 Décision
 
+Art. 32 al. 1
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33 al. 6
+Art. 34
+Art. 34 al. 1
+Art. 35
+Art. 35 al. 2
 Art. 35 al. 3
 Art. 35 al. 4
 Art. 35 al. 5
@@ -3506,16 +3631,16 @@ Art. 50 al. 1
 Art. 50 al. 1
 Art. 60 al. 3
 Art. 61 al. 1
-Art. 61 al. 1
-Art. 61 al. 1
-Art. 66 al. 1
-Art. 66 al. 2, a
-Art. 66 al. 2, a
-Art. 66 al. 2, b
-Art. 69 al. 2
-Art. 69 al. 2
-Art. 70 al. 2
 
+26.02.2014
+15.10.2008
+15.10.2008
+15.10.2008
+26.02.2014
+26.10.2016
+26.10.2016
+26.02.2014
+26.02.2014
 26.02.2014
 26.02.2014
 26.02.2014
@@ -3551,17 +3676,17 @@ Art. 70 al. 2
 10.01.2013
 10.01.2013
 03.03.2010
-10.01.2013
-26.02.2014
-03.03.2010
-03.03.2010
-10.01.2013
-10.01.2013
-03.03.2010
-10.01.2013
-03.03.2010
 
 Entrée en vigueur
+01.08.2014
+01.01.2009
+01.01.2009
+01.01.2009
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2014
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2014
@@ -3597,15 +3722,6 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 01.08.2010
-01.08.2013
-01.08.2014
-01.08.2010
-01.08.2010
-01.08.2013
-01.08.2013
-01.08.2010
-01.08.2013
-01.08.2010
 
 Modification
 
@@ -3614,6 +3730,15 @@ Référence ROB
 modifié
 modifié
 abrogé
+abrogé
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
 introduit
 modifié
 introduit
@@ -3646,16 +3771,16 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
+14-31
+08-114
+08-114
+08-114
+14-31
+16-071
+16-071
+14-31
+14-31
 14-31
 14-31
 14-31
@@ -3691,24 +3816,24 @@ modifié
 13-9
 13-9
 10-27
-13-9
-14-31
-10-27
-10-27
-13-9
-13-9
-10-27
-13-9
-10-27
 
 430.251.0
 
-46
+48
 
 Elément
 
 Décision
 
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 66 al. 1
+Art. 66 al. 2, a
+Art. 66 al. 2, a
+Art. 66 al. 2, b
+Art. 69 al. 2
+Art. 69 al. 2
+Art. 70 al. 2
 Art. 70 al. 2
 Art. 72 al. 2
 Art. 72 al. 3
@@ -3744,17 +3869,17 @@ Titre 9.2a
 Art. 91
 Art. 91 al. 1
 Art. 91 al. 1
-Art. 91 al. 1
-Art. 91 al. 2
-Art. 91 al. 2
-Art. 92
-Art. 92 al. 1
-Art. 92 al. 2
-Art. 92 al. 2
-Art. 92 al. 3
-Titre 9.2b
 
 10.01.2013
+26.02.2014
+03.03.2010
+03.03.2010
+10.01.2013
+10.01.2013
+03.03.2010
+10.01.2013
+03.03.2010
+10.01.2013
 03.03.2010
 03.03.2010
 03.03.2010
@@ -3789,18 +3914,18 @@ Titre 9.2b
 26.02.2014
 03.03.2010
 10.01.2013
-26.02.2014
-10.01.2013
-26.02.2014
-26.02.2014
-26.02.2014
-10.01.2013
-26.02.2014
-26.02.2014
-26.02.2014
 
 Entrée en vigueur
 01.08.2013
+01.08.2014
+01.08.2010
+01.08.2010
+01.08.2013
+01.08.2013
+01.08.2010
+01.08.2013
+01.08.2010
+01.08.2013
 01.08.2010
 01.08.2010
 01.08.2010
@@ -3835,20 +3960,20 @@ Entrée en vigueur
 01.08.2015
 01.08.2010
 01.08.2013
-01.08.2015
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3884,17 +4009,17 @@ introduit
 titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
 
 13-9
+14-31
+10-27
+10-27
+13-9
+13-9
+10-27
+13-9
+10-27
+13-9
 10-27
 10-27
 10-27
@@ -3929,17 +4054,8 @@ introduit
 14-31
 10-27
 13-9
-14-31
-13-9
-14-31
-14-31
-14-31
-13-9
-14-31
-14-31
-14-31
 
-47
+49
 
 430.251.0
 
@@ -3947,6 +4063,16 @@ Elément
 
 Décision
 
+Art. 91 al. 1
+Art. 91 al. 2
+Art. 91 al. 2
+Art. 92
+Art. 92 al. 1
+Art. 92 al. 2
+Art. 92 al. 2
+Art. 92 al. 3
+Titre 9.2b
+Titre 9.2b
 Art. 92a
 Art. 93
 Art. 93
@@ -3978,17 +4104,20 @@ Art. T2-1 al. 7
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 1
 Annexe 1A
-Annexe 2
-Annexe 2
-Annexe 3A
-Annexe 3A
-Annexe 3B
-Annexe 4
-Annexe 4
-Annexe 4
-Annexe 4
 
+26.02.2014
+10.01.2013
+26.02.2014
+26.02.2014
+26.02.2014
+10.01.2013
+26.02.2014
+26.02.2014
+26.02.2014
+05.07.2017
 26.02.2014
 03.03.2010
 26.02.2014
@@ -4020,18 +4149,21 @@ Annexe 4
 08.04.2009
 03.03.2010
 26.02.2014
-26.02.2014
-03.03.2010
-26.02.2014
-03.03.2010
-26.02.2014
-26.02.2014
-18.09.2007
-28.05.2008
-03.03.2010
+26.10.2016
+15.02.2017
 26.02.2014
 
 Entrée en vigueur
+01.08.2015
+01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2017
 01.08.2015
 01.08.2010
 01.08.2015
@@ -4063,21 +4195,24 @@ Entrée en vigueur
 01.08.2009
 01.08.2010
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
-01.08.2010
-01.08.2014
-01.08.2010
-01.08.2014
-01.08.2014
-01.01.2008
-01.08.2008
-01.08.2010
-01.08.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 abrogé
@@ -4109,17 +4244,20 @@ introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 introduit
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
-Contenu modifié
 
+14-31
+13-9
+14-31
+14-31
+14-31
+13-9
+14-31
+14-31
+14-31
+17-036
 14-31
 10-27
 14-31
@@ -4151,39 +4289,126 @@ Contenu modifié
 09-46
 10-27
 14-31
+16-071
+17-010
 14-31
+
+430.251.0
+
+50
+
+Elément
+
+Décision
+
+Annexe 1A
+Annexe 1A
+Annexe 2
+Annexe 2
+Annexe 2
+Annexe 3A
+Annexe 3A
+Annexe 3A
+Annexe 3A
+Annexe 3B
+Annexe 4
+Annexe 4
+Annexe 4
+Annexe 4
+Annexe 4
+
+26.10.2016
+15.02.2017
+03.03.2010
+26.02.2014
+26.10.2016
+03.03.2010
+26.02.2014
+26.10.2016
+15.02.2017
+26.02.2014
+18.09.2007
+28.05.2008
+03.03.2010
+26.02.2014
+26.10.2016
+
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2010
+01.08.2014
+01.08.2017
+01.08.2010
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2014
+01.01.2008
+01.08.2008
+01.08.2010
+01.08.2015
+01.08.2017
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+16-071
+17-010
 10-27
 14-31
+16-071
 10-27
 14-31
+16-071
+17-010
 14-31
 07-99
 08-63
 10-27
 14-31
+16-071
 
 1
 
 430.251.0-A1
 
 Annexe 1 à l’article 27
-(état au 01.08.2014)
+(état au 01.08.2017)
 
 Classes de traitement
 Type d’école, degré scolaire et domaine d’enseignement
 Basisstufe et cycle élémentaire
 Ecole enfantine
 Degré primaire
-e
-Degré secondaire I (y c. enseignement gymnasial de 9 année dans la partie germanophone du canton) 1
+Degré secondaire I (sans la première année de la formation gymnasiale dispensée dans une
+école moyenne)
 Enseignement spécialisé dispensé à l’école obligatoire, école spécialisée (y c. services
 ambulatoires)
 Classe spéciale du degré primaire et du degré secondaire I
-Ecole moyenne
-Ecole professionnelle artisanale et industrielle: enseignement professionnel pratique 2
+Ecole moyenne, y compris la première année de la formation gymnasiale
+Ecole professionnelle artisanale et industrielle: enseignement professionnel pratique1
 Ecole professionnelle artisanale et industrielle: formation professionnelle initiale
 Maturité professionnelle, école supérieure de commerce
-Ecole professionnelle commerciale; économie, droit, civisme, langues, sciences naturelles, histoire
+Ecole professionnelle commerciale; économie, droit, civisme, langues, sciences naturelles,
+histoire
 Ecole professionnelle commerciale: autres disciplines
 Année scolaire de préparation professionnelle, préapprentissage
 Formation professionnelle supérieure, formation continue
@@ -4191,9 +4416,8 @@ Personnel assistant le corps enseignant
 
 1
 
-2
-
-Classe de traitement
+Classe de
+traitement
 6
 6
 6
@@ -4210,8 +4434,6 @@ Classe de traitement
 15
 8
 
-Membres du corps enseignant avec diplôme HLA: enseignement gymnasial de 9e année: classe
-de traitement 15
 Membres du corps enseignant avec diplôme fédéral d’enseignement en école professionnelle:
 classe de traitement 13
 
@@ -4220,10 +4442,11 @@ classe de traitement 13
 430.251.0-A1A
 
 Annexe 1A à l’article 29, alinéa 1
-(état au 01.08.2014)
+(état au 01.08.2017)
 
 Exigences de formation satisfaites
-Type d’école, degré scolaire ou domaine
+Type d’école, degré
+scolaire ou domaine
 d’enseignement
 1.
 
@@ -4231,21 +4454,14 @@ Ecole enfantine
 
 2.
 
-Basisstufe Cycle élémentaire
+Basisstufe Cycle
+élémentaire
 
 3.
 
-Ecole enfantine Basisstufe
-Cycle élémentaire Degré
-primaire
-
 4.
 
-Basisstufe Cycle élémentaire Degré primaire
-
 5.
-
-Degré primaire
 
 6.
 
@@ -4253,9 +4469,22 @@ Degré primaire
 
 8.
 
+Ecole enfantine Basisstufe
+Cycle élémentaire Degré
+primaire
+
+Basisstufe Cycle
+élémentaire Degré
+primaire
+
+Degré primaire
+
 Degré primaire
 
 Discipline
+
+Diplôme d’enseignement
+
 Toutes les disciplines de
 l’enseignement régulier dispensé
 à l’école enfantine
@@ -4263,37 +4492,47 @@ Toutes les disciplines de
 l’enseignement régulier dispensé
 dans la Basisstufe et le cycle
 élémentaire
+
+Brevet d’enseignement pour l’école
+enfantine obtenu à l’école normale
+
 Toutes les disciplines de
 l’enseignement régulier dispensé
-à l’école enfantine, dans la Basisstufe et le cycle élémentaire et
-toutes les disciplines enseignées
-dans les classes régulières du
-degré primaire
+à l’école enfantine, dans la
+Basisstufe et le cycle
+élémentaire et toutes les
+disciplines enseignées dans les
+classes régulières du degré
+primaire
 Toutes les disciplines de
 l’enseignement régulier dispensé
 dans la Basisstufe et le cycle
-élémentaire et toutes les disciplines enseignées dans les
-classes régulières du degré primaire
+élémentaire et toutes les
+disciplines enseignées dans les
+classes régulières du degré
+primaire
 Toutes les disciplines enseignées
 dans les classes régulières du
 degré primaire
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement, classes régulières de la 1re à la 4e année du
-degré primaire.
+d’enseignement, classes
+re
+e
+régulières de la 1 à la 4
+année du degré primaire
 
-Diplôme d’enseignement
-Brevet d’enseignement pour l’école
-enfantine obtenu à l’école normale
 Brevet d’enseignement pour l’école
 enfantine obtenu à l’école normale
 Brevet d’enseignement primaire obtenu
 à l’école normale
-Bachelor of Arts in Pre- Primary and
+Bachelor of Arts in PrePrimary and
 Primary Education
 Diplôme d’enseignement pour l’école
-enfantine et les classes de 1re et 2e
+re
+e
+enfantine et les classes de 1 et 2
 années du degré primaire
 Diplôme d’enseignement au degré
 primaire Bachelor of Arts in Primary
@@ -4305,8 +4544,9 @@ primaire
 
 Brevet d’enseignement primaire obtenu
 à l’école normale
-Brevet d’enseignement pour les disciplines manuelles et artistiques et de
-travaux à l’aiguille
+Brevet d’enseignement pour les
+disciplines manuelles et artistiques et
+de travaux à l’aiguille
 Brevet d’enseignement pour l’économie
 familiale à partir de 1995
 
@@ -4316,8 +4556,9 @@ Toutes les disciplines enseignées
 dans les classes régulières des 5e
 et 6e années du degré primaire
 
-Brevet d’enseignement pour les disciplines manuelles et artistiques et de
-travaux à l’aiguille
+Brevet d’enseignement pour les
+disciplines manuelles et artistiques et
+de travaux à l’aiguille
 Brevet d’enseignement pour l’économie
 familiale à partir de 1995
 
@@ -4326,7 +4567,8 @@ Degré primaire
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement, classes régulières du degré primaire.
+d’enseignement, classes
+régulières du degré primaire
 
 Brevet d’enseignement pour les travaux
 manuels
@@ -4336,16 +4578,13 @@ familiale jusqu’en 1994
 2
 
 430.251.0-A1A
-Type d’école, degré scolaire ou domaine
+Type d’école, degré
+scolaire ou domaine
 d’enseignement
 
 9.
 
-Degré primaire
-
 10.
-
-Degré primaire
 
 11.
 
@@ -4353,25 +4592,48 @@ Degré primaire
 
 13.
 
-Degré secondaire I
+Degré primaire
+
+Degré primaire
 
 Degré secondaire I
 
 Degré secondaire I
+
+Degré secondaire I
+
+14.
+
+Degré secondaire I
+
+15.
+
+Classe spéciale
+Enseignement spécialisé
+Ecole spécialisée
 
 Discipline
+
+Diplôme d’enseignement
+
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement, classes régulières des 5eet 6e années du
-degré primaire.
+d’enseignement, classes
+régulières des 5eet 6e années
+du degré primaire
 Toutes les disciplines enseignées
-dans les classes régulières des 5e
+e
+dans les classes régulières des 5
 et 6e années du degré primaire
 Enseignement de la 1re langue
-étrangère en 3e et 4e années du
+e
+e
+étrangère en 3 et 4 années du
 degré primaire (limité au 31 juillet
 2018)
+
+Brevet de branche (SLA/BES)
 
 Toutes les disciplines enseignées
 dans les classes régulières du
@@ -4380,35 +4642,28 @@ degré secondaire I
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement, classes régulières du degré secondaire I.
+d’enseignement, classes
+régulières du degré
+secondaire I
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
 d’enseignement pour les classes
 régulières du degré secondaire I
-et toutes les disciplines enseignées dans les classes générales
-régulières du degré secondaire I.
-
-14.
-
-Degré secondaire I
-
+et toutes les disciplines
+enseignées dans les classes
+générales régulières du degré
+secondaire I
 Discipline pour laquelle
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement, classes régulières du degré secondaire I.
-
-15.
-
-Classe spéciale Enseignement spécialisé Ecole
-spécialisée
+d’enseignement, classes
+régulières du degré
+secondaire I
 
 Toutes les disciplines (y c. soutien
-pédagogique ambulatoire) dispensées à l’école obligatoire
-
-Diplôme d’enseignement
-
-Brevet de branche (SLA/BES)
+pédagogique ambulatoire)
+dispensées à l’école obligatoire
 
 Brevet d’enseignement secondaire
 
@@ -4420,24 +4675,30 @@ Diplôme d’enseignement pour le degré
 secondaire I et les écoles de maturité
 Brevet d’enseignement secondaire
 Brevet d’enseignement primaire obtenu
-à l’école normale avec études postgrades d’enseignement en école générale
-Brevet d’enseignement pour les travaux
-manuels
-Brevet d’enseignement pour l’économie
-familiale jusqu’en 1994
+à l’école normale avec études
+postgrades d’enseignement en école
+générale
+Brevet d’enseignement pour les
+travaux manuels
+Brevet d’enseignement pour
+l’économie familiale jusqu’en 1994
 
-Brevet d’enseignement pour l’économie
-familiale à partir de 1995
-Brevet d’enseignement pour les disciplines manuelles et artistiques et de
-travaux à l’aiguille
-Diplôme de spécialisation pour le degré
-secondaire I
+Brevet d’enseignement pour
+l’économie familiale à partir de 1995
+Brevet d’enseignement pour les
+disciplines manuelles et artistiques et
+de travaux à l’aiguille
+
+Diplôme de spécialisation pour le
+degré secondaire I
 Brevet de branche (SLA/BES)
-Diplôme fédéral I de maître ou maîtresse d’éducation physique
-Diplôme d’enseignant ou d’enseignante
-de sport HES
+Diplôme fédéral I de maître ou
+maîtresse d’éducation physique
+Diplôme d’enseignant ou
+d’enseignante de sport HES
 Bachelor of Sciences in Sports
-Master of Arts in Special Needs Education
+Master of Arts in Special Needs
+Education
 Diplôme d’enseignement spécialisé
 (Master of Arts [MA] in Special Needs
 Education)
@@ -4445,17 +4706,9 @@ Education)
 3
 
 430.251.0-A1A
-Type d’école, degré scolaire ou domaine
+Type d’école, degré
+scolaire ou domaine
 d’enseignement
-
-16.
-
-17.
-
-18.
-
-Classe spéciale Ecole
-spécialisée
 
 Discipline
 
@@ -4464,53 +4717,83 @@ Diplôme d’enseignement
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
+d’enseignement
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
-dispose du diplôme.
+dispose du diplôme
 
-Brevet d’enseignement pour les travaux
-manuels
-Brevet d’enseignement pour l’économie
-familiale
+Brevet d’enseignement pour les
+travaux manuels
+Brevet d’enseignement pour
+l’économie familiale
 Bachelor / Diplôme en logopédie ou
 orthophonie
 Bachelor / Diplôme en psychomotricité
+Master of Arts in Secondary Education
+Brevet d’enseignement secondaire
 
-Classe spéciale Enseignement spécialisé Ecole
+16.
+
+Classe spéciale Ecole
 spécialisée
-Année scolaire de préparation professionnelle Préapp- Toutes les disciplines
-rentissage
+
+17.
+
+Classe spéciale
+Enseignement spécialisé
+Ecole spécialisée
+
+18.
+
+Année scolaire de
+préparation professionnelle
+Préapprentissage
+
+Toutes les disciplines
 
 19.
 
-Disciplines pour lesquelles
-Année scolaire de préparal’enseignant ou l’enseignante
-tion professionnelle Préappdispose du diplôme
-rentissage
-d’enseignement.
-
-20.
-
-Année scolaire de préparation professionnelle Préapp- Toutes les disciplines
-rentissage
-
-21.
-
-Année scolaire de préparation professionnelle Préapp- Enseignement pratique
-rentissage
-
-22.
-
-Enseignement gymnasial
-de 9e année dans la partie
-germanophone du canton
-(GU9)
+Année scolaire de
+préparation professionnelle
+Préapprentissage
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
+d’enseignement
+
+20.
+
+Année scolaire de
+préparation professionnelle
+Préapprentissage
+
+Toutes les disciplines
+
+21.
+
+Année scolaire de
+préparation professionnelle
+Préapprentissage
+
+Enseignement pratique
+
+Diplôme d’enseignement pour les
+écoles de maturité avec ou sans
+qualification pédagogique intégrée
+Diplôme de spécialisation pour le
+degré secondaire I
+Brevet de branche (SLA/BES)
+Filière «enseignant et enseignante de
+culture générale» (p. ex. IFFP)
+Brevet d’enseignement primaire
+obtenu à l’école normale avec études
+postgrades d’enseignement en école
+générale ou Certificate of Advanced
+Studies (CAS) «Unterrichten in der
+Berufsvorbereitung und Vorlehre»
+Titre sanctionnant la formation de
+formateur ou formatrice à titre principal
 
 23.
 
@@ -4520,74 +4803,63 @@ générale
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
-
-Master of Arts in Secondary Education
-Brevet d’enseignement secondaire
-Diplôme d’enseignement pour les
-écoles de maturité avec ou sans qualification pédagogique intégrée
-Diplôme de spécialisation pour le degré
-secondaire I
-Brevet de branche (SLA/BES)
-Filière «enseignant et enseignante de
-culture générale» (p. ex. IFFP)
-Brevet d’enseignement primaire obtenu
-à l’école normale avec études postgrades d’enseignement en école générale ou Certificate of Advanced Studies
-(CAS) «Unterrichten in der Berufsvorbereitung und Vorlehre»
-Titre sanctionnant la formation de formateur ou formatrice à titre principal
-Master of Arts in Secondary Education
-Brevet d’enseignement secondaire
-Diplôme de spécialisation pour le degré
-secondaire I
-Brevet de branche (SLA/BES)
-Diplôme d’enseignement pour les
-écoles de maturité avec ou sans qualification pédagogique intégrée
-Diplôme du Höheres Lehramt (HLA)
-Diplôme fédéral II de maître ou maîtresse d’éducation physique
-Diplôme d’enseignement pour les
-écoles de maturité avec ou sans qualification pédagogique intégrée
-Diplôme d’enseignement pour le degré
-secondaire I et les écoles de maturité
-Diplôme fédéral II de maître ou maîtresse d’éducation physique
-Diplôme du Höheres Lehramt (HLA)
-
-4
-
-430.251.0-A1A
-Type d’école, degré scolaire ou domaine
 d’enseignement
 
-Discipline
+Diplôme d’enseignement pour les
+écoles de maturité avec ou sans
+qualification pédagogique intégrée
+Diplôme d’enseignement pour le degré
+secondaire I et les écoles de maturité
+Diplôme fédéral II de maître ou
+maîtresse d’éducation physique
+Diplôme du Höheres Lehramt (HLA)
 
 24.
 
-Ecole supérieure de commerce Ecole de maturité
-professionnelle
+Ecole supérieure de
+commerce Ecole de
+maturité professionnelle
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
+d’enseignement
 
-25.
+Diplôme d’enseignement pour les
+écoles de maturité avec ou sans
+qualification pédagogique intégrée
+Diplôme du Höheres Lehramt (HLA)
+Diplôme fédéral II de maître ou
+maîtresse d’éducation physique
 
 Ecole professionnelle
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
+d’enseignement
 
+Diplôme fédéral II de maître ou
+maîtresse d’éducation physique
+Diplôme d’enseignant ou
+d’enseignante de sport HES
+Bachelor of Sciences in Sports
+
+25.
+
+4
+
+430.251.0-A1A
 1
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
-Disciplines pour lesquelles
-l’enseignant ou l’enseignante
-dispose du diplôme
-d’enseignement.
+d’enseignement
+
+Diplôme fédéral d’enseignant ou
+d’enseignante en école
+professionnelle
 
 26.
 
@@ -4597,49 +4869,50 @@ Ecole professionnelle
 
 Ecole professionnelle
 
+Disciplines pour lesquelles
+l’enseignant ou l’enseignante
+dispose du diplôme
+d’enseignement
+
+Diplôme d’enseignement pour les
+écoles de maturité avec qualification
+pédagogique intégrée
+Diplôme du Höheres Lehramt (HLA)
+
 28.
 
 Ecole professionnelle
 
 Enseignement pratique
 
+Titre sanctionnant la formation de
+formateur ou formatrice à titre principal
+
 29.
 
 Formation professionnelle
-supérieure Formation continue
+supérieure Formation
+continue
 
 Disciplines pour lesquelles
 l’enseignant ou l’enseignante
 dispose du diplôme
-d’enseignement.
+d’enseignement
 
-Diplôme d’enseignement
-Diplôme d’enseignement pour les
-écoles de maturité avec ou sans qualification pédagogique intégrée
-Diplôme du Höheres Lehramt (HLA)
-Diplôme fédéral II de maître ou maîtresse d’éducation physique
-Diplôme fédéral II de maître ou maîtresse d’éducation physique
-Diplôme d’enseignant ou d’enseignante
-de sport HES
-Bachelor of Sciences in Sports
 Diplôme fédéral d’enseignant ou
-d’enseignante en école professionnelle
-Diplôme d’enseignement pour les
-écoles de maturité avec qualification
-pédagogique intégrée
-Diplôme du Höheres Lehramt (HLA)
-Titre sanctionnant la formation de formateur ou formatrice à titre principal
-Diplôme fédéral d’enseignant ou
-d’enseignante en école professionnelle
-(enseignement professionnel dans les
-écoles supérieures)
+d’enseignante en école
+professionnelle (enseignement
+professionnel dans les écoles
+supérieures)
 Diplôme du Höheres Lehramt (HLA)
 Diplôme d’enseignement pour les
-écoles de maturité avec ou sans qualification pédagogique intégrée
+écoles de maturité avec ou sans
+qualification pédagogique intégrée
 Diplôme d’enseignement pour le degré
 secondaire I et les écoles de maturité
-Licence/Master/Examen d’Etat/ Diplôme
-universitaire avec qualification pédagogique
+Licence/Master/Examen
+d’Etat/Diplôme universitaire avec
+qualification pédagogique
 
 Remarques:
 –
@@ -4650,8 +4923,11 @@ Remarques:
 
 Les membres du corps enseignant dont le degré d’occupation pour l’enseignement
 professionnel dans les écoles professionnelles est inférieur à 50 pour cent (exercice
-de l’activité à titre accessoire) et qui ont suivi le DIK I, le module 2 IFFP ou une formation reconnue comme équivalente par la Direction de l’instruction publique ne subissent aucune déduction.
-Les diplômes reconnus à l’échelon national ou par le canton de Berne qui correspondent aux diplômes figurant dans l’annexe sont traités de la même manière.
+de l’activité à titre accessoire) et qui ont suivi le DIK I, le module 2 IFFP ou une
+formation reconnue comme équivalente par la Direction de l’instruction publique ne
+subissent aucune déduction.
+Les diplômes reconnus à l’échelon national ou par le canton de Berne qui
+correspondent aux diplômes figurant dans l’annexe sont traités de la même manière.
 
 école professionnelle commerciale: pour les autres disciplines
 
@@ -4660,7 +4936,7 @@ Les diplômes reconnus à l’échelon national ou par le canton de Berne qui co
 430.251.0-A2
 
 Annexe 2 à l’article 95, alinéa 1
-(état au 01.08.2010)
+(état au 01.08.2017)
 
 Classement de la fonction de direction d’école
 a) Direction d’école (responsabilité globale)
@@ -4668,52 +4944,23 @@ Type d’école
 Ecole du degré secondaire II de grande dimension et écoles supérieures
 Ecole du degré secondaire II de moyenne dimension et écoles supérieures
 Ecole du degré secondaire II de petite dimension et écoles supérieures
-Ecole du degré secondaire 1, 2
-Ecole primaire 3, 4
-Enseignement spécialisé 5
-6 7
-Ecole enfantine ,
+1
+Etablissement de la scolarité obligatoire
+1
+Enseignement spécialisé
 
 1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
 
 Classe de traitement
 21
 20
 19
 15
-12
-12
-12
+15
 
-Dans les écoles combinant l’école primaire et le degré secondaire I ou l’école enfantine, l’école
-primaire et le degré secondaire I, les membres de la direction sont affectés à la classe de traitement 15. Cette disposition s’applique pour autant que les personnes en question accomplissent
-aussi des tâches de direction au degré secondaire I.
 Les titulaires de ces postes doivent avoir terminé une formation à la direction d’école reconnue
-par l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation de la Direction de l’instruction publique. Si tel n’est pas le cas, ils subissent une déduction de 10 pour cent.
-Dans les écoles combinant l’école primaire et le degré secondaire I ou l’école enfantine, l’école
-primaire et le degré secondaire I, les membres de la direction sont affectés à la classe de traitement 15. Cette disposition s’applique pour autant que les personnes en question accomplissent
-aussi des tâches de direction au degré secondaire I.
-Les titulaires de ces postes doivent avoir terminé une formation à la direction d’école reconnue
-par l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation de la Direction de l’instruction publique. Si tel n’est pas le cas, ils subissent une déduction de 10 pour cent.
-Les titulaires de ces postes doivent avoir terminé une formation à la direction d’école reconnue
-par l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation de la Direction de l’instruction publique. Si tel n’est pas le cas, ils subissent une déduction de 10 pour cent.
-Dans les écoles combinant l’école primaire et le degré secondaire I ou l’école enfantine, l’école
-primaire et le degré secondaire I, les membres de la direction sont affectés à la classe de traitement 15. Cette disposition s’applique pour autant que les personnes en question accomplissent
-aussi des tâches de direction au degré secondaire I.
-Les titulaires de ces postes doivent avoir terminé une formation à la direction d’école reconnue
-par l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation de la Direction de l’instruction publique. Si tel n’est pas le cas, ils subissent une déduction de 10 pour cent.
+par l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation. Si tel n’est
+pas le cas, ils subissent une déduction de 10 pour cent.
 
 2
 
@@ -4753,14 +5000,27 @@ sollicitées pour un poste à plein temps.
 430.251.0-A3A
 
 Annexe 3A à l’article 42, alinéa 2
-(état au 01.08.2014)
+(état au 01.08.2017)
 
 Durée d’enseignement dans le cadre du temps de travail annualisé
 pour des leçons de 45 minutes (école obligatoire et degré
 secondaire II)
-
-Type d’école, degré scolaire ou domaine
+Type d’école, degré
+scolaire ou domaine
 d’enseignement
+Ecole obligatoire (y c.
+première année de la
+formation gymnasiale)
+
+Année scolaire de
+préparation
+professionnelle,
+préapprentissage (cours
+théoriques et pratiques*)
+
+Année scolaire de
+préparation professionnelle
+(cours pratiques*)
 
 Nombre de
 semaines
@@ -4776,13 +5036,8 @@ d’occupation de
 Degré
 d’occupation en
 pour cent par
-leçon hebdomadaire
-
-Ecole obligatoire (y c.
-enseignement gymnasial
-de 9e année dans la partie
-germanophone du canton
-[GU9])
+leçon
+hebdomadaire
 
 39
 
@@ -4871,56 +5126,73 @@ germanophone du canton
 
 2.1978
 
+Remarques
+
+* Le programme
+d’enseignement
+obligatoire de 27
+leçons
+hebdomadaires pour
+38 semaines d’école
+s’applique dans la
+mesure où le
+mandat défini dans
+le cahier des
+charges individuel
+est intégral (cf. art.
+17 LSE).
+Durée de la leçon =
+60 minutes
+* Le programme
+d’enseignement
+obligatoire de 36
+leçons
+hebdomadaires
+pour 38 semaines
+d’école s’applique
+dans la mesure où
+le mandat défini
+dans le cahier des
+charges individuel
+se limite à
+l’enseignement en
+atelier.
+
+2
+Ecole supérieure de
+commerce, école de
+métiers (cours
+théoriques), école
+professionnelle y compris
+formation continue
+professionnelle
+
+Ecole de maturité
+professionnelle, école de
+culture générale,
+préparation à la maturité
+professionnelle dans les
+écoles supérieures de
+commerce
+
+Gymnase (10e à 12e année
+[12e à 14e année selon
+HarmoS])
+
+430.251.0-A3A
+
 39
 
 25
 
 4.0000
 
-Année scolaire de préparation professionnelle, préapprentissage (cours
-théoriques et pratiques*)
-
-Année scolaire de préparation professionnelle (cours
-pratiques*)
-
-Ecole supérieure de commerce, école de métiers
-(cours théoriques), école
-professionnelle y compris
-formation continue professionnelle
-
-Remarques
-
-* Le programme
-d’enseignement
-obligatoire de 27
-leçons hebdomadaires pour 38 semaines d’école
-s’applique dans la
-mesure où le mandat défini dans le
-cahier des charges
-individuel est intégral (cf. art. 17 LSE).
-Durée de la leçon =
-60 minutes
-* Le programme
-d’enseignement
-obligatoire de 36
-leçons hebdomadaires pour 38 semaines d’école
-s’applique dans la
-mesure où le mandat défini dans le
-cahier des charges
-individuel se limite à
-l’enseignement en
-atelier.
-
-2
-Type d’école, degré scolaire ou domaine
-d’enseignement
-
-430.251.0-A3A
-Nombre de
-semaines
-d’école par
-année
 38
+
+26
+
+3.8462
+
 37
 36
 35
@@ -4930,12 +5202,6 @@ année
 31
 30
 
-Nombre de leçons
-hebdomadaires pour
-un degré
-d’occupation de
-100%
-26
 26,5
 27
 28
@@ -4945,11 +5211,6 @@ d’occupation de
 31,5
 33
 
-Degré
-d’occupation en
-pour cent par
-leçon hebdomadaire
-3.8462
 3.7736
 3.7037
 3.5714
@@ -4958,36 +5219,6 @@ leçon hebdomadaire
 3.2787
 3.1746
 3.0303
-
-Remarques
-
-3
-
-430.251.0-A3A
-
-Type d’école, degré scolaire ou domaine
-d’enseignement
-
-Nombre de
-semaines
-d’école par
-année
-
-Nombre de leçons
-hebdomadaires pour
-un degré
-d’occupation de
-100%
-
-Degré
-d’occupation en
-pour cent par
-leçon hebdomadaire
-
-Ecole de maturité professionnelle, école de culture
-générale, préparation à la
-maturité professionnelle
-dans les écoles supérieures de commerce
 
 39
 
@@ -5037,12 +5268,6 @@ dans les écoles supérieures de commerce
 
 4.2553
 
-Gymnase (10e à 12e année
-[12e à 14e année selon
-HarmoS])
-
-Remarques
-
 Remarques:
 1. enseignement professionnel pratique, cf. article 46
 2. pour les cours particuliers, le programme d’enseignement obligatoire est augmenté
@@ -5090,7 +5315,7 @@ est augmenté conformément à l’ordonnance de Direction.
 430.251.0-A4
 
 Annexe 4 aux articles 91 et 92
-(état au 01.08.2015)
+(état au 01.08.2017)
 
 Pools de l’école obligatoire: calcul et principe
 1. Pool de direction
@@ -5101,34 +5326,39 @@ pool de direction, ses tâches individuelles dans les domaines relevant de
 ses responsabilités ; ces tâches sont définies en détail par la commission
 scolaire dans un descriptif de poste.
 1.3 Le pool de direction est exprimé en pourcentage de degré d’occupation.
-Son volume est calculé à l’aide de la formule suivante puis arrondi à 5 pour
-cent: Pool de direction en pourcentage de degré d’occupation = a × 0,062
-+ b × 0,106 + c × 0,194 (exception: si le calcul donne un pool de direction
-inférieur à 5% de degré d’occupation, la valeur est fixée à 5%)
+Son volume est calculé à l’aide de la formule suivante: a × 0,062 + b ×
+0,106 + c × 0,194 = pool de direction en pourcentage de degré
+d’occupation
 a = nombre d’élèves par école
 b = nombre de leçons selon la communication des programmes par
 école (à l’excl. des leçons d’enseignement spécialisé et de la leçon
 du maître ou de la maîtresse de classe)
 c = nombre d’enseignants et d’enseignantes selon la communication
 des programmes par école (à l’excl. des enseignants et enseignantes spécialisés et d’une personne dotée de fonctions de direction d’école).
-Les chiffres rapportés au 1er juin pour le 1er août suivant sont déterminants pour le calcul du volume du pool de direction.
-Le pourcentage de degré d’occupation du pool de direction est ajusté pour
-le début de l’année scolaire suivante si l’écart entre le pool de référence et
-le nouveau pool est supérieur aux pourcentages ci-après (est pris en
-compte le nouveau pool calculé sur la base de la formule, sans arrondi):
+er
+
+er
+
+Les chiffres rapportés au 1 juin pour le 1 août suivant sont déterminants
+pour le calcul du volume du pool de direction.
+Le pourcentage de degré d’occupation du pool de direction obtenu au
+moyen de cette formule est arrondi aux cinq pour cent inférieurs ou supérieurs, sauf s’il est inférieur à 2,5 pour cent.
+Le pourcentage de degré d’occupation du pool de direction est calculé et
+établi pour quatre ans.
 
 2
 
 430.251.0-A4
+Durant cette période, le pourcentage de degré d’occupation du pool de direction est ajusté pour le début de l’année scolaire suivante si l’écart entre
+le pourcentage de degré d’occupation non arrondi de référence et le nouveau pourcentage de degré d’occupation est supérieur aux valeurs ciaprès:
 5 pour cent de degré d’occupation pour les pools de direction égaux ou inférieurs à 60 pour cent de degré d’occupation,
 10 pour cent de degré d’occupation pour les pools de direction supérieurs
 à 60 pour cent de degré d’occupation.
+
 La formule porte sur 39 semaines d’école par an. L’Office de
 l’enseignement préscolaire et obligatoire, du conseil et de l’orientation fixe
 le facteur de conversion à appliquer pour calculer le pool de direction si le
 nombre de semaines d’école par an est différent.
-
-Le pool de direction est recalculé et établi tous les quatre ans.
 1.4 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
 l’orientation peut augmenter le pool de direction des écoles bilingues en relevant le facteur a de 0,03.
 1.5 Sur proposition de la direction de l’école, la commission scolaire décide de
@@ -5144,15 +5374,14 @@ pour raison d’âge.
 de cet enseignement dans les domaines dont ils ont la responsabilité.
 2.2 Ces tâches sont définies par la commission scolaire compétente dans un
 descriptif de poste ou dans un cahier des charges.
-2.3 ...
 
 3
 
 430.251.0-A4
 
-2.4 Le pool de direction de l’enseignement spécialisé est exprimé en pourcentage de degré d’occupation. Son volume est calculé à l’aide de la formule
-suivante puis arrondi à 5 pour cent: Pool de direction de l’enseignement
-spécialisé en pourcentage de degré d’occupation = d × 0,106 + e × 0,194
+2.3 Le pool de direction de l’enseignement spécialisé est exprimé en pourcentage de degré d’occupation. Son volume est calculé à l’aide de la formule
+suivante: = d × 0,106 + e × 0,194 = pool de direction de l’enseignement
+spécialisé en pourcentage de degré d’occupation
 d = nombre de leçons attribuées à l’enseignement spécialisé selon la
 communication des programmes
 e = nombre de membres du corps enseignant chargés de
@@ -5164,33 +5393,38 @@ er
 
 Les chiffres rapportés au 1 juin pour le 1 août suivant sont déterminants
 pour le calcul du volume du pool de direction de l’enseignement spécialisé.
-Le pourcentage de degré d’occupation du pool de direction est ajusté pour
-le début de l’année scolaire suivante si l’écart entre le pool de référence et
-le nouveau pool est supérieur aux pourcentages ci-après (est pris en
-compte le nouveau pool calculé sur la base de la formule, sans arrondi):
+Le pourcentage de degré d’occupation du pool de direction obtenu au
+moyen de cette formule est arrondi aux cinq pour cent inférieurs ou supérieurs, sauf s’il est inférieur à 2,5 pour cent.
+Le pourcentage du degré d’occupation du pool de direction est calculé et
+établi pour quatre ans.
+Durant cette période, le pourcentage de degré d’occupation du pool de direction de l’enseignement spécialisé est ajusté pour le début de l’année
+scolaire suivante si l’écart entre le pourcentage de degré d’occupation non
+arrondi de référence et le nouveau pourcentage de degré d’occupation est
+supérieur aux valeurs ci-après:
 5 pour cent de degré d’occupation pour les pools de direction de
 l’enseignement spécialisé égaux ou inférieurs à 60 pour cent de degré
 d’occupation.
 10 pour cent de degré d’occupation pour les pools de direction de
 l’enseignement spécialisé supérieurs à 60 pour cent de degré
 d’occupation.
-Le pool de direction est recalculé et établi tous les quatre ans.
-2.5 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation fixe les détails concernant l’attribution et la demande de pourcentages de degré d’occupation pour le pool de direction de
-l’enseignement spécialisé.
-
-3. Pool destiné aux tâches spéciales
-3.1 ...
-3.2 ...
+La formule porte sur 39 semaines d’école par an. L’Office de
+l’enseignement préscolaire et obligatoire, du conseil et de l’orientation fixe
+le facteur de conversion à appliquer pour calculer le pool de direction de
+l’enseignement spécialisé si le nombre de semaines d’école par an est différent.
 
 4
 
 430.251.0-A4
 
-3.3 Le pool destiné aux tâches spéciales est exprimé en pourcentage de degré
+2.4 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
+l’orientation fixe les détails concernant l’attribution et la demande de pourcentages de degré d’occupation pour le pool de direction de
+l’enseignement spécialisé.
+
+3. Pool destiné aux tâches spéciales
+3.1 Le pool destiné aux tâches spéciales est exprimé en pourcentage de degré
 d’occupation. Il représente 60 pour cent du pool de direction défini au point
 1.3.
-3.4 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
+3.2 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
 l’orientation peut augmenter le pool destiné aux tâches spéciales dans les
 écoles dont l’enseignement est dispensé dans l’autre langue nationale que
 la langue d’enseignement dans certaines disciplines ou dans celles qui organisent des échanges avec des classes dont l’enseignement est dispensé dans une autre langue nationale:
@@ -5198,9 +5432,8 @@ la langue d’enseignement dans certaines disciplines ou dans celles qui organis
 sont concernées,
 – de 7 pour cent supplémentaires par école si dix classes ou plus sont
 concernées.
-3.5 Tout transfert, dans le pool de direction, de pourcentages de degré
+3.3 Tout transfert, dans le pool de direction, de pourcentages de degré
 d’occupation attribués au pool destiné aux tâches spéciales est exclu.
-3.6 La direction d’école décide de la répartition des pourcentages de degré
+3.4 La direction d’école décide de la répartition des pourcentages de degré
 d’occupation entre les différents membres du corps enseignant et définit
 leurs tâches dans des descriptifs de poste.
-4. …
