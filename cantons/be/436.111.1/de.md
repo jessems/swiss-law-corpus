@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/114310/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/114316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Universität (UniV)
-vom 12.09.2012 (Stand 01.09.2016)
+vom 12.09.2012 (Stand 01.08.2017)
 
 gestützt auf die Artikel 5, 18, 21, 22, 24, 27, 29, 29d, 29f, 62a, 63, 64a, 65, 65a,
 65b, 67, 68, 78a und 81 des Gesetzes vom 5. September 1996 über die Universität (UniG)1),
@@ -873,6 +873,12 @@ Lehrbeauftragte oder Lehrbeauftragter, Assistentin oder Assistent sowie Doktoran
 
 Einer unverschuldeten Auflösung des Arbeitsverhältnisses gemäss Absatz 2
 ist die Beendigung des befristeten Arbeitsverhältnisses durch Zeitablauf gleichgestellt.
+5
+
+Wird nach Beendigung eines befristeten Arbeitsverhältnisses gemäss Absatz 2 kein neuer Arbeitsvertrag begründet, hat die vorgesetzte Person die
+betreffende Mitarbeiterin oder den betreffenden Mitarbeiter mindestens
+drei Monate vor Vertragsende darüber zu informieren. Bei Verletzung dieser
+Pflicht wird das Arbeitsverhältnis um drei Monate verlängert. *
 6
 
 Die Universität vergütet der zuständigen Vorsorgeeinrichtung die aus den besonderen Rentenansprüchen nach Absatz 2 anfallenden Mehrleistungen und
@@ -892,7 +898,14 @@ Gastdozenten darf von der Personalgesetzgebung abweichende Regelungen
 treffen.
 4
 
+1)
+
 …*
+BSG 153.01
+
+436.111.1
+
+18
 
 Art. 53
 Ferien und Zeitguthaben
@@ -903,14 +916,6 @@ der vorlesungsfreien Zeit.
 
 Über Ausnahmegesuche von Dozentinnen und Dozenten entscheidet die
 Rektorin oder der Rektor auf Antrag der Fakultät.
-1)
-
-BSG 153.01
-
-436.111.1
-
-18
-
 3
 
 Die Dozentinnen und Dozenten sind von der Regelung betreffend finanzieller
@@ -944,16 +949,7 @@ Kündigung bei Auslaufen der Drittmittel
 Bei der Kündigung von befristeten Arbeitsverhältnissen in Forschung und
 Lehre, die durch Drittmittel finanziert werden, gilt das Auslaufen der Drittmittel
 als triftiger Grund im Sinne der Personalgesetzgebung. *
-Art. 57
-Kündigungsfristen und -termine
-1
-Die Kündigungsfrist beträgt für die Mitarbeiterinnen und Mitarbeiter der Universität, mit Ausnahme der Verwaltungsdirektorin oder des Verwaltungsdirektors, der ordentlichen und ausserordentlichen Professorinnen und Professoren
-sowie der Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track,
-drei Monate. *
-2
 
-Die Kündigung hat für alle Dozentinnen und Dozenten auf Ende eines Semesters und für die übrigen Mitarbeiterinnen und Mitarbeiter auf Ende eines
-Monats zu erfolgen.
 1)
 2)
 
@@ -964,6 +960,16 @@ SR 831.40
 
 436.111.1
 
+Art. 57
+Kündigungsfristen und -termine
+1
+Die Kündigungsfrist beträgt für die Mitarbeiterinnen und Mitarbeiter der Universität, mit Ausnahme der Verwaltungsdirektorin oder des Verwaltungsdirektors, der ordentlichen und ausserordentlichen Professorinnen und Professoren
+sowie der Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track,
+drei Monate. *
+2
+
+Die Kündigung hat für alle Dozentinnen und Dozenten auf Ende eines Semesters und für die übrigen Mitarbeiterinnen und Mitarbeiter auf Ende eines
+Monats zu erfolgen.
 3
 
 Aus wichtigen Gründen kann die vorgesetzte Person oder Stelle eine kürzere
@@ -988,6 +994,10 @@ Die Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der als Studierende immatriku
 gemäss Artikel 4 jährlich eine Abgabe in der Höhe von einem Promille ihres
 Jahresgehalts (13 Monatsgehälter, ohne Familien- und Betreuungszulagen). *
 
+436.111.1
+
+20
+
 3.3 Aufgaben und besondere Vorschriften nach Kategorie
 3.3.1 Ordentliche und ausserordentliche Professorinnen und
 Professoren
@@ -1006,11 +1016,6 @@ Grundsätze des Verfahrens
 1
 Der Universitätsleitung als Anstellungsbehörde obliegt die Verantwortung für
 das Verfahren.
-
-436.111.1
-
-20
-
 2
 
 Als Grundlage für den Beschluss der Universitätsleitung über die Schaffung,
@@ -1042,14 +1047,16 @@ gleichwertige wissenschaftliche Qualifikation sowie Lehr- und in der Regel Führ
 
 Zu besetzende Professuren werden in der Regel ausgeschrieben.
 
+21
 3
-
-Eine Ausschreibung kann unterbleiben,
 
 a
 b
 c
 
+436.111.1
+
+Eine Ausschreibung kann unterbleiben,
 wenn die Anstellung einer bisherigen Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit Tenure Track vorgesehen ist;
 wenn eine Person intern von einer Assistenz- oder assoziierten Professur
 zu einer ausserordentlichen Professur oder von einer ausserordentlichen
@@ -1069,11 +1076,6 @@ geeigneten Kandidatinnen und Kandidaten.
 
 Die Anstellungsverhandlungen werden von der Rektorin oder vom Rektor
 oder einer von ihr oder ihm bezeichneten Person geführt.
-
-21
-
-436.111.1
-
 4
 
 Die Dekanin oder der Dekan der betroffenen Fakultät nimmt in der Regel an
@@ -1102,6 +1104,11 @@ Rahmen eines besonderen Dienstleistungsauftrags.
 3
 
 Der Anstellungsvertrag legt namentlich den Lehr- und Forschungsauftrag sowie einen allfälligen ständigen Dienstleistungsauftrag fest.
+
+436.111.1
+
+22
+
 Art. 66
 
 Beitrag an die Umzugskosten und an den Einkauf in die Pensionskasse
@@ -1121,11 +1128,6 @@ Das Darlehen ist bei Auflösung des Anstellungsverhältnisses während der
 ersten drei Jahre nach Anstellung vollständig zurückzuzahlen. Bei einer Auflösung des Anstellungsverhältnisses ab dem vierten Jahr vermindert sich die
 rückzahlungspflichtige Summe je vollendetes Dienstjahr seit Stellenantritt um
 fünf Prozent des gewährten Beitrags.
-
-436.111.1
-
-22
-
 5
 
 Bei Emeritierung weniger als drei Jahre vor Erreichen der Altersgrenze, bei
@@ -1149,6 +1151,10 @@ Die Universitätsleitung kann den Rücktritt ausnahmsweise auf Ende des Monats b
 
 Die Kündigungsfrist beträgt sechs Monate.
 
+23
+
+436.111.1
+
 3.3.2 Hauptamtliche Dozentinnen und Dozenten
 Art. 69
 1
@@ -1167,11 +1173,6 @@ Art. 70
 Aufgaben
 1
 Die Assistenzprofessur mit Tenure Track bezweckt die wissenschaftliche Qualifikation im Hinblick auf die Übernahme einer bestehenden oder neu zu schaffenden ausserordentlichen oder im Ausnahmefall ordentlichen Professur.
-
-23
-
-436.111.1
-
 2
 
 Die Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track
@@ -1194,12 +1195,18 @@ Fachliche Voraussetzungen und Ausschreibung
 Die Anstellung als Assistenzprofessorin oder Assistenzprofessor mit Tenure
 Track setzt voraus
 a
+b
 
 eine in der Regel abgeschlossene Habilitation oder eine gleichwertige
 wissenschaftliche Qualifikation,
-b
 einen hervorragenden wissenschaftlichen Leistungsausweis und
+
+436.111.1
+
+24
+
 c
+
 einen mindestens einjährigen Aufenthalt an einer anderen, vorzugsweise
 ausländischen Universität oder eine mehrjährige hoch qualifizierte berufliche Tätigkeit.
 2
@@ -1218,11 +1225,6 @@ Fachausschuss evaluiert.
 
 Die Fakultäten erstatten der Universitätsleitung jährlich Bericht über den
 Stand der Leistungsentwicklung der Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track.
-
-436.111.1
-
-24
-
 4
 
 Erfüllen die Assistenzprofessorinnen oder die Assistenzprofessoren mit
@@ -1248,6 +1250,10 @@ Schlussbericht, der sich insbesondere zur Erfüllung der Qualifikationskriterien
 
 Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet.
 
+25
+
+436.111.1
+
 Art. 74a * Kündigungsfrist
 1
 Die Kündigungsfrist für die Anstellung als Assistenzprofessorin oder
@@ -1266,11 +1272,6 @@ Sie sind innerhalb ihres Forschungs- und Lehrauftrags selbstständig und verantw
 
 Sie sind berechtigt und verpflichtet, die Hälfte ihrer Arbeitszeit für die eigene
 Forschung zu verwenden.
-
-25
-
-436.111.1
-
 Art. 76
 Strukturelle Voraussetzungen
 1
@@ -1306,6 +1307,10 @@ höchstens zwei weitere Jahre verlängert werden.
 
 Unbezahlte Urlaube werden nicht an die Dienstjahre angerechnet.
 
+436.111.1
+
+26
+
 4
 
 Bei Professuren zur Förderung der wissenschaftlichen Forschung, die durch
@@ -1329,11 +1334,6 @@ Art. 80
 Lehrauftrag
 1
 Lehrbeauftragte haben einen Lehrauftrag an der Universität.
-
-436.111.1
-
-26
-
 2
 
 Ein Lehrauftrag wird befristet für ein Semester oder ein Studienjahr erteilt.
@@ -1363,6 +1363,11 @@ Art. 82
 Ziel
 1
 Die Assistenz dient dem Erwerb von Berufserfahrung in einem wissenschaftlichen Umfeld sowie der wissenschaftlichen Weiterqualifizierung.
+
+27
+
+436.111.1
+
 Art. 83
 Befristung und Ausnahmen
 1
@@ -1379,10 +1384,6 @@ Jahre nicht übersteigen. An die Assistenzzeit angerechnet werden alle Anstellun
 4
 
 Unbezahlte Urlaube werden nicht an die Anstellungsdauer angerechnet.
-
-27
-
-436.111.1
 
 3.3.7.2 Oberassistentinnen und Oberassistenten, Oberärztinnen II und
 Oberärzte II, wissenschaftliche Assistentinnen und Assistenten mit
@@ -1409,6 +1410,11 @@ mit Dissertation arbeiten in Lehre, Forschung und gegebenenfalls Dienstleistung 
 
 Oberassistentinnen und Oberassistenten sowie Assistentinnen und Assistenten mit Dissertation verfolgen in der Regel zugleich ihre eigenen wissenschaftlichen Arbeiten, namentlich die Habilitation. Wenn eine eigene wissenschaftliche
 Arbeit vorgesehen ist, kann mindestens ein Drittel der Arbeitszeit dafür verwendet werden.
+
+436.111.1
+
+28
+
 3
 
 Oberärztinnen II und Oberärzte II sowie Assistenzärztinnen und Assistenzärzte verfolgen ihre fachliche Weiterqualifizierung. Sie sind unter dem Vorbehalt
@@ -1422,11 +1428,6 @@ Die Dauer der Anstellung als Oberassistentin oder Oberassistent, Oberärztin
 II oder Oberarzt II, Assistenzärztin oder Assistenzarzt sowie Assistent oder
 Assistentin mit Dissertation ist, unabhängig vom Beschäftigungsgrad, auf
 höchstens sechs Jahre befristet.
-
-436.111.1
-
-28
-
 2
 
 Sie beträgt bei einer Anstellung als wissenschaftliche Assistentin mit Dissertation und als Oberassistentin oder wissenschaftlicher Assistent mit Dissertation
@@ -1455,6 +1456,10 @@ Organisationseinheit mit.
 Ausnahmsweise können sie eine Dissertation verfassen. Für diese Arbeit
 kann mindestens ein Drittel der Arbeitszeit verwendet werden. Die Universitätsleitung regelt die Einzelheiten durch Reglement.
 
+29
+
+436.111.1
+
 3.3.7.4 Doktorandinnen und Doktoranden
 Art. 89
 1
@@ -1471,10 +1476,6 @@ Die Universitätsleitung legt die Gehaltsansätze gemäss Vorgaben des Nationalf
 
 Neben der Anstellung als Doktorandin oder Doktorand ist eine zusätzliche Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent zu
 höchstens 25 Prozent möglich.
-
-29
-
-436.111.1
 
 3.3.7.5 Hilfsassistentinnen und Hilfsassistenten
 Art. 90
@@ -1502,6 +1503,11 @@ richten sich nach der Personalgesetzgebung. Vorbehalten bleibt Absatz 4. *
 
 Die privatärztliche Tätigkeit der in den Universitätsspitälern tätigen ordentlichen und ausserordentlichen Professorinnen und Professoren richtet sich nach
 den Bestimmungen der Spitalgesetzgebung.
+
+436.111.1
+
+30
+
 4
 
 Sämtliche Verwaltungs- und Stiftungsratsmandate von Dozentinnen und Dozenten sowie von Assistentinnen und Assistenten bedürfen einer Bewilligung
@@ -1519,14 +1525,9 @@ zu wesentlichen Teilen persönlich ausgeführt werden.
 2
 Als solche Nebenbeschäftigungen gelten namentlich
 a
-
-Lehraufträge in der Aus-, Weiter- und Fortbildung an anderen Hochschulen oder Institutionen,
-
-436.111.1
 b
 
-30
-
+Lehraufträge in der Aus-, Weiter- und Fortbildung an anderen Hochschulen oder Institutionen,
 Tätigkeiten im Dienstleistungsbereich wie Beratungen, Verwaltungsratsund Stiftungsratsmandate oder Schiedsgerichtstätigkeit.
 
 Art. 93
@@ -1554,6 +1555,11 @@ sind der Rektorin oder dem Rektor zu melden.
 
 Die ordentlichen und ausserordentlichen Professorinnen und Professoren haben das entsprechende Formular jährlich auszufüllen, die übrigen Dozentinnen
 und Dozenten sowie die Assistentinnen und Assistenten nur, sofern sie im Berichtsjahr eine Nebenbeschäftigung ausgeübt haben.
+
+31
+
+436.111.1
+
 3
 
 Die Rektorin oder der Rektor erstellt jährlich einen Bericht über sämtliche
@@ -1565,21 +1571,15 @@ Bewilligung
 1
 Folgende Nebenbeschäftigungen bedürfen keiner Bewilligung:
 a
-b
 
 Lehraufträge an anderen schweizerischen Hochschulen bis zu zwei Lektionen pro Woche bzw. bis zu vier Lektionen pro Woche höchstens für ein
 Studienjahr im Rahmen von Kooperationsabkommen der Universität,
+b
 Lehraufträge an weiteren schweizerischen Schulen bis zu zwei Lektionen
 pro Woche im Rahmen von Kooperationsabkommen der Universität,
-
-31
-
-436.111.1
-
 c
-d
-
 Expertentätigkeit bei kantonalen oder eidgenössischen Prüfungen und
+d
 Expertentätigkeit bei nationalen Forschungsförderungsagenturen.
 2
 Die anderen Nebenbeschäftigungen, namentlich Mandate in der Beratung
@@ -1599,17 +1599,22 @@ Entschädigung für Infrastruktur
 Wird für die Ausführung von Nebenbeschäftigungen die Infrastruktur der Universität benützt, ist dafür eine kostendeckende Entschädigung zu leisten.
 2
 
-Eine Benützung der Infrastruktur der Universität liegt namentlich vor, wenn
-
 a
+b
+c
 
+Eine Benützung der Infrastruktur der Universität liegt namentlich vor, wenn
 Mitarbeiterinnen und Mitarbeiter bei Nebenbeschäftigungen mitarbeiten
 oder infolge der Nebenbeschäftigungen zusätzliche Arbeiten übernehmen,
-b
 Geräte und Material verwendet werden oder
-c
 Diensträume beansprucht werden.
+
+436.111.1
+
+32
+
 3
+
 Wird für die Ausübung von Nebenbeschäftigungen eine länger dauernde Benützung der Infrastruktur erwartet, ist die Entschädigung durch Vertrag zwischen der Universität, handelnd durch die Universitätsleitung, und der betreffenden Person zu regeln.
 4
 
@@ -1618,10 +1623,6 @@ Art. 97
 Versicherung
 1
 Die Versicherung von Risiken aus Nebenbeschäftigungen ist Sache der Dozentin oder des Dozenten bzw. der Assistentin oder des Assistenten.
-
-436.111.1
-
-32
 
 3.5 Forschungs- und Bildungsurlaub
 Art. 98
@@ -1654,6 +1655,11 @@ und sorgt dafür, dass die Erfüllung der Aufgaben in Lehre, Forschung, Dienstle
 
 Die Dozentin oder der Dozent hat das Urlaubsgesuch der Universitätsleitung
 auf dem Dienstweg mindestens sechs Monate vor Beginn des Urlaubs einzureichen.
+
+33
+
+436.111.1
+
 3
 
 Das Gesuch ist zu begründen und gibt insbesondere Auskunft über die geplanten Vorhaben.
@@ -1664,11 +1670,6 @@ Nach Beendigung des Urlaubs ist zuhanden der Universitätsleitung ein Bericht zu
 
 Bei Urlaubsgesuchen von Dozentinnen und Dozenten, die an einem Universitätsspital tätig sind, hört die Universitätsleitung vor der Genehmigung die
 betroffene Spitalleitung an.
-
-33
-
-436.111.1
-
 Art. 102
 Voraussetzungen und spätester Bezug
 1
@@ -1705,17 +1706,17 @@ Stellvertretung sichergestellt ist.
 Stellvertretungen sind aus der Gehaltskürzung gemäss Artikel 103 und aus
 sonstigen Mitteln des Instituts bzw. einer anderen Organisationseinheit oder
 der Fakultät zu finanzieren.
+
+436.111.1
+
+34
+
 Art. 105
 Verschiebung
 1
 Muss der Urlaub von ordentlichen und ausserordentlichen Professorinnen
 oder Professoren aus einem wichtigen Grund verschoben werden, kann die
 Zeitdauer bis zum nächsten Urlaub entsprechend verkürzt oder verlängert werden.
-
-436.111.1
-
-34
-
 Art. 106
 
 Rückzahlungsverpflichtung
@@ -1752,29 +1753,27 @@ Bei der Anstellung von ordentlichen und ausserordentlichen Professorinnen
 und Professoren kann die bisherige Lehr- und Forschungstätigkeit angemessen an die erforderliche Dienstzeit für den ersten Urlaub angerechnet werden,
 jedoch bis zu höchstens drei Dienstjahren.
 
+35
+
+436.111.1
+
 4 Ständige Dienstleistungen
 Art. 110
 Organisationseinheiten mit ständigen Dienstleistungen
 1
 Folgende Organisationseinheiten erbringen ständige Dienstleistungen:
 a
-b
-c
-d
-e
-f
-
 Institut für Infektionskrankheiten,
+b
 Institut für Pathologie,
+c
 Institut für Rechtsmedizin,
+d
 Zahnmedizinische Kliniken,
+e
 Departement für klinische Veterinärmedizin,
+f
 Institut für Parasitologie,
-
-35
-
-436.111.1
-
 g
 Institut für Tierpathologie,
 h
@@ -1807,6 +1806,10 @@ Verzicht auf Leistungsentgelte
 Die Fakultät kann bestimmen, dass Organisationseinheiten mit ständigen
 Dienstleistungen keine Leistungsentgelte an ihre Mitarbeiterinnen und Mitarbeiter entrichten.
 
+436.111.1
+
+36
+
 5 Universitätsleitung
 5.1 Wahl, Anstellung
 Art. 113
@@ -1818,11 +1821,6 @@ Antrag auf Wahl oder Anstellung der Mitglieder der Universitätsleitung.
 
 Kommt kein gemeinsamer Antrag zustande, so setzt der Regierungsrat bis zu
 einem definitiven Entscheid eine interimistische Universitätsleitung ein.
-
-436.111.1
-
-36
-
 3
 
 Die Erziehungsdirektion regelt das Verfahren für die Wahl oder Anstellung von
@@ -1862,17 +1860,16 @@ Funktionszulage von 12 500 Franken pro Jahr.
 Aus wichtigen Gründen kann die Rektorin oder der Rektor einen anderen Umfang für die Tätigkeit in der Universitätsleitung festlegen. Die Funktionszulage
 gemäss Absatz 2 wird angepasst.
 
+37
+
+436.111.1
+
 5.2 Kündigung, Nichtwiederwahl, Abberufung
 Art. 117
 
 Kündigungsfrist für Verwaltungsdirektorin oder Verwaltungsdirektor
 1
 Die Kündigungsfrist für die Anstellung als Verwaltungsdirektorin oder Verwaltungsdirektor beträgt sechs Monate.
-
-37
-
-436.111.1
-
 Art. 118
 Verfahren
 1
@@ -1908,6 +1905,11 @@ Verträge mit Dritten über Forschung, Entwicklung und Dienstleistung bedürfen
 bei einer Auftragssumme von über 50 000 Franken pro Jahr der Genehmigung
 der Universitätsleitung. Die Genehmigung trägt der Wissenschaftsfreiheit
 Rechnung.
+
+436.111.1
+
+38
+
 2
 
 Die übrigen Verträge mit Dritten sind der Universitätsleitung zur Kenntnis zu
@@ -1915,10 +1917,6 @@ bringen.
 3
 
 Das Finanzreglement regelt die Einzelheiten, namentlich die Abgaben zur Deckung der Verwaltungskosten.
-
-436.111.1
-
-38
 
 6 Planung, Steuerung und Finanzierung
 6.1 Hochschulplanung
@@ -1957,6 +1955,10 @@ und Sollwerte festgelegt.
 Werden im Rahmen von Massnahmen zur Erhaltung eines ausgeglichenen
 Finanzhaushalts Kürzungen vorgenommen, passt der Regierungsrat den Leistungsauftrag entsprechend an.
 
+39
+
+436.111.1
+
 6.3 Berichterstattung
 6.3.1 Geschäftsbericht
 Art. 124
@@ -1964,11 +1966,6 @@ Abgabe
 1
 Die Universität legt der zuständigen Stelle der Erziehungsdirektion jährlich ihren Geschäftsbericht mit den Tätigkeitsschwerpunkten und der Jahresrechnung
 vor.
-
-39
-
-436.111.1
-
 2
 
 Die Erziehungsdirektion bestimmt den Zeitpunkt der Abgabe unter Berücksichtigung der gesamtstaatlichen Prozesse.
@@ -2008,6 +2005,10 @@ Die Universität legt der Erziehungsdirektion jährlich einen Zwischenbericht
 
 Im Jahr des Leistungsberichts ist in der Regel kein Zwischenbericht zu erstellen.
 
+436.111.1
+
+40
+
 6.4 Controllingverfahren
 Art. 128
 1
@@ -2015,11 +2016,7 @@ Zwischen der Erziehungsdirektion und der Universität findet jährlich mindesten
 2
 
 Das Controlling-Gespräch dient der Beurteilung des Standes der Zielerreichung des Leistungsauftrags.
-
-436.111.1
 3
-
-40
 
 Grundlage des Gesprächs bildet die Berichterstattung der Universität.
 
@@ -2063,6 +2060,8 @@ Weitere finanzielle Mittel
 1
 Die Universität finanziert sich über den jährlichen Kantonsbeitrag hinaus
 durch weitere Finanzierungsquellen, insbesondere durch Grund- und Investitionsbeiträge des Bundes, Beiträge für Studierende aus interkantonalen Vereinbarungen sowie durch Drittmittel.
+
+41
 2
 
 Sämtliche Mittel sind Vermögen der Universität.
@@ -2071,15 +2070,12 @@ Sämtliche Mittel sind Vermögen der Universität.
 
 Die Universität regelt die Bewirtschaftung ihrer Mittel.
 
+436.111.1
+
 Art. 131
 Grundsätze der Rechnungslegung
 1
 Die Universität führt eine eigene Rechnung. Diese beinhaltet eine Finanzbuchhaltung und eine Betriebsbuchhaltung.
-
-41
-
-436.111.1
-
 2
 
 Die Finanzbuchhaltung entspricht dem Rechnungslegungsstandard SWISS
@@ -2125,10 +2121,6 @@ Der Kanton stellt die Gehaltsauszahlung und den Anschluss an die Sozialversicher
 2
 
 Die Gehaltsadministration der Universität erfolgt mittels Personal- und Informationssystem des Kantons durch das Personalamt.
-3
-
-Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
-sowie über ihre Rechte und Pflichten ab.
 
 1)
 
@@ -2137,6 +2129,11 @@ Fachempfehlung zur Rechnungslegung 2010/2011 SWISS GAAP FER
 436.111.1
 
 42
+
+3
+
+Die Parteien schliessen einen Vertrag über die zu erbringenden Leistungen
+sowie über ihre Rechte und Pflichten ab.
 
 6.6 Liegenschaften
 Art. 135
@@ -2175,19 +2172,22 @@ Rechtswissenschaftlichen Fakultät der Universität Bern oder eine nicht der Uni
 4
 
 a
-b
 
 Als weitere Mitglieder werden gewählt:
 zwei ordentliche oder ausserordentliche Professorinnen und Professoren
 der Universität Bern,
-eine Dozentin oder ein Dozent gemäss Artikel 21 Absatz 1 Buchstaben c
-bis e UniG oder eine Assistentin oder ein Assistent gemäss Artikel 50 Absatz 1 Buchstaben a bis d und
 
 43
-c
 
 436.111.1
+
+b
+
+eine Dozentin oder ein Dozent gemäss Artikel 21 Absatz 1 Buchstaben c
+bis e UniG oder eine Assistentin oder ein Assistent gemäss Artikel 50 Absatz 1 Buchstaben a bis d und
 eine Studentin oder ein Student der Universität Bern.
+
+c
 
 Art. 137
 Wahl, Amtsdauer
@@ -2423,7 +2423,7 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
-01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2467,6 +2467,7 @@ Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 51 Abs. 3
 Art. 51a
+Art. 51a Abs. 5
 Art. 52 Abs. 4
 Art. 56 Abs. 1
 Art. 57 Abs. 1
@@ -2480,7 +2481,6 @@ Art. 110 Abs. 1, i
 Art. 131 Abs. 3
 Titel T1
 Art. T1-1
-Art. T1-2
 
 Änderung
 Erstfassung
@@ -2511,6 +2511,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -2522,7 +2523,6 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -2593,8 +2593,10 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 Inkrafttreten
+01.09.2016
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2641,6 +2643,7 @@ Inkrafttreten
 01.09.2016
 
 Element
+Art. T1-2
 Art. T1-3
 Art. T1-4
 Titel A1
@@ -2676,6 +2679,7 @@ Art. A2-1 Abs. 3
 Änderung
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2694,6 +2698,7 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+16-045
 16-045
 16-045
 16-045
@@ -2771,6 +2776,7 @@ Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 51 Abs. 3
 Art. 51a
+Art. 51a Abs. 5
 Art. 52 Abs. 4
 Art. 56 Abs. 1
 Art. 57 Abs. 1
@@ -2786,7 +2792,6 @@ Art. 136
 Art. 137 Abs. 1
 Titel T1
 Art. T1-1
-Art. T1-2
 
 Beschluss
 12.09.2012
@@ -2826,9 +2831,9 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
-22.04.2015
-22.04.2015
 22.06.2016
+22.04.2015
+22.04.2015
 22.06.2016
 22.06.2016
 
@@ -2859,6 +2864,7 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2872,7 +2878,6 @@ Inkrafttreten
 01.09.2016
 01.05.2015
 01.05.2015
-01.09.2016
 01.09.2016
 01.09.2016
 
@@ -2903,6 +2908,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -2916,7 +2922,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -2958,14 +2963,15 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
-15-33
-15-33
 16-045
+15-33
+15-33
 16-045
 16-045
 
 436.111.1
 Element
+Art. T1-2
 Art. T1-3
 Art. T1-4
 Titel A1
@@ -3018,8 +3024,10 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 Inkrafttreten
+01.09.2016
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3042,6 +3050,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3060,6 +3069,7 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+16-045
 16-045
 16-045
 16-045

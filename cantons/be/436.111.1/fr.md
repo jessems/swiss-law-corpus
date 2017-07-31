@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/114310/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/114316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’Université (OUni)
-du 12.09.2012 (état au 01.09.2016)
+du 12.09.2012 (état au 01.08.2017)
 
 vu les articles 5, 18, 21, 22, 24, 27, 29, 29d, 29f, 62a, 63, 64a, 65, 65a, 65b,
 67, 68, 78a et 81 de la loi du 5 septembre 1996 sur l’Université (LUni)1), *
@@ -1035,6 +1035,13 @@ l’alinéa 2.
 La fin de rapports de travail à durée déterminée causée par l’expiration du
 contrat est assimilée à une résiliation non fautive des rapports de travail au
 sens de l’alinéa 2.
+5
+
+Si aucun nouveau contrat de travail n’est conclu après la fin de rapports de
+travail à durée déterminée au sens de l’alinéa 2, le supérieur ou la supérieure
+hiérarchique doit en informer le collaborateur ou la collaboratrice concernée au
+moins trois mois avant la fin du contrat. En cas de manquement à cette
+obligation, les rapports de travail sont prolongés de trois mois. *
 6
 
 L’Université indemnise l’institution de prévoyance compétente pour les
@@ -1064,15 +1071,15 @@ Vacances et solde horaire
 1
 Le corps enseignant prend en principe ses vacances en dehors des périodes
 de cours.
-2
-
-Le recteur ou la rectrice statue sur les demandes exceptionnelles des
-membres du corps enseignant sur proposition de la faculté.
 
 19
 
 436.111.1
 
+2
+
+Le recteur ou la rectrice statue sur les demandes exceptionnelles des
+membres du corps enseignant sur proposition de la faculté.
 3
 
 La réglementation relative à l’indemnisation financière du solde de vacances
@@ -1113,14 +1120,7 @@ S’agissant des engagements relevant de la recherche et de l’enseignement
 conclus pour une durée déterminée et financés par des contributions de tiers,
 la suppression de ces fonds constitue un motif pertinent de résiliation des
 rapports de travail au sens de la législation sur le personnel. *
-Art. 57
-Délai et termes de résiliation des rapports de travail
-1
-Le délai de résiliation est de trois mois pour le personnel de l’Université à
-l’exception du directeur administratif ou de la directrice administrative, des
-professeurs et des professeures ordinaires et extraordinaires ainsi que des
-professeurs assistants et des professeures assistantes avec prétitularisation
-conditionnelle. *
+
 1)
 2)
 
@@ -1131,6 +1131,14 @@ RS 831.40
 
 20
 
+Art. 57
+Délai et termes de résiliation des rapports de travail
+1
+Le délai de résiliation est de trois mois pour le personnel de l’Université à
+l’exception du directeur administratif ou de la directrice administrative, des
+professeurs et des professeures ordinaires et extraordinaires ainsi que des
+professeurs assistants et des professeures assistantes avec prétitularisation
+conditionnelle. *
 2
 
 La résiliation intervient à la fin d’un semestre pour l’ensemble des membres
@@ -1167,6 +1175,10 @@ redevance annuelle correspondant à un pour mille de son traitement annuel
 exclues) afin de contribuer au financement des institutions sociales et
 culturelles et du sport universitaire visés à l’article 4. *
 
+21
+
+436.111.1
+
 3.3 Tâches des différentes catégories de personnel et prescriptions
 particulières
 3.3.1 Professeurs et professeures ordinaires et extraordinaires
@@ -1176,11 +1188,6 @@ Création de charges de professorat et orientation
 La création, la modification, la suppression et l’attribution de charges de
 professorat ordinaire et extraordinaire visent l’accomplissement du mandat de
 prestations confié par le Conseil-exécutif.
-
-21
-
-436.111.1
-
 2
 
 Ils sont fonction des directives stratégiques de la direction de l’Université, des
@@ -1224,6 +1231,11 @@ L’engagement comme professeur ou professeure ordinaire ou extraordinaire
 requiert une habilitation ou une qualification scientifique équivalente, ainsi
 qu’une expérience dans l’enseignement et, en règle générale, dans la conduite
 d’équipe.
+
+436.111.1
+
+22
+
 2
 
 Les charges de professorat vacantes sont en règle générale mises au
@@ -1231,18 +1243,13 @@ concours.
 3
 
 a
-
-Il est possible de renoncer à la mise au concours
-s’il est prévu d’engager un professeur assistant ou une professeure
-assistante avec prétitularisation conditionnelle déjà en fonction;
-
-436.111.1
 b
 
 c
 
-22
-
+Il est possible de renoncer à la mise au concours
+s’il est prévu d’engager un professeur assistant ou une professeure
+assistante avec prétitularisation conditionnelle déjà en fonction;
 si un professeur assistant ou associé ou une professeure assistante ou
 associée est promue en interne professeur ou professeure extraordinaire
 ou si un professeur ou une professeure extraordinaire est promue en
@@ -1283,6 +1290,11 @@ l’hôpital universitaire concerné.
 
 Ce dernier est représenté de manière appropriée dans la commission
 compétente.
+
+23
+
+436.111.1
+
 Art. 65
 Tâches et contrat d’engagement
 1
@@ -1296,11 +1308,6 @@ de l’Université.
 Ils peuvent fournir des services qui s’inscrivent dans le cadre de la recherche
 et de l’enseignement. Ils n’y sont contraints que si un mandat de prestations
 particulier le prévoit.
-
-23
-
-436.111.1
-
 3
 
 Le contrat d’engagement définit notamment le mandat d’enseigne-ment et de
@@ -1340,6 +1347,11 @@ Indemnité pour la fonction de doyen ou de doyenne
 Si un professeur ou une professeure ordinaire ou extraordinaire assume la
 fonction de doyen ou de doyenne, il ou elle perçoit durant cette période une
 indemnité annuelle de 8000 francs qui s’ajoute à son traitement.
+
+436.111.1
+
+24
+
 Art. 68
 Fin des rapports de travail et résiliation
 1
@@ -1354,10 +1366,6 @@ ans.
 3
 
 Le délai de résiliation est de six mois.
-
-436.111.1
-
-24
 
 3.3.2 Enseignants et enseignantes à titre principal
 Art. 69
@@ -1391,6 +1399,11 @@ recherche et de l’enseignement au sein de leur institut ou d’une autre unit�
 administrative. Ils exercent leur mandat de recherche et d’enseignement de
 manière autonome et sous leur propre responsabilité dans le respect des
 critères de qualification définis.
+
+25
+
+436.111.1
+
 Art. 71
 Exigences structurelles
 1
@@ -1404,11 +1417,6 @@ une proposition.
 La direction de l’Université définit la procédure d’engagement. La participation
 des étudiants et des étudiantes ainsi que des assistants et assistantes doit être
 garantie.
-
-25
-
-436.111.1
-
 Art. 72
 Qualifications requises et mise au concours
 1
@@ -1450,6 +1458,11 @@ d’évolution sur le plan scientifique ou ne remplit pas les critères de
 qualification, la direction de l’Université, sur demande du comité d’experts,
 transforme son engagement en un engagement sans prétitularisation
 conditionnelle ou le résilie.
+
+436.111.1
+
+26
+
 Art. 74
 Durée de l’engagement et transformation
 1
@@ -1460,11 +1473,6 @@ sur demande motivée, être prolongé d’une année au maximum notamment en
 cas de maladie, d’accident, de grossesse, de service militaire ou de charges
 familiales. La demande doit être adressée à la direction de l'Université au plus
 tard six mois avant l'expiration des rapports de travail. *
-
-436.111.1
-
-26
-
 2
 
 Afin de préparer la demande de transformation visée à l’alinéa 1, le comité
@@ -1505,6 +1513,10 @@ la direction de l’Université.
 
 La direction de l’Université détermine la procédure d’engagement.
 
+27
+
+436.111.1
+
 Art. 77
 Qualifications requises et mise au concours
 1
@@ -1519,11 +1531,6 @@ préférence étrangère, ou une activité professionnelle de plusieurs années
 à un haut niveau de compétences.
 2
 La faculté concernée se charge de la mise au concours.
-
-27
-
-436.111.1
-
 Art. 78
 Durée de l’engagement et traitement
 1
@@ -1568,6 +1575,11 @@ l’Université.
 
 Un mandat d’enseignement est attribué pour un semestre ou une année
 universitaire.
+
+436.111.1
+
+28
+
 3
 
 Un mandat d’enseignement à durée indéterminée peut être attribué dans des
@@ -1583,11 +1595,6 @@ Art. 81
 Les enseignants et les enseignantes invités sont des enseignants et des
 enseignantes d’autres universités, en particulier étrangères, qui exercent
 provisoirement une activité à l’Université de Berne.
-
-436.111.1
-
-28
-
 2
 
 Durant leur séjour, les enseignants et les enseignantes invités rémunérés
@@ -1628,6 +1635,10 @@ en tant qu’assistant ou assistante auxiliaire.
 Les congés non payés ne sont pas pris en compte dans la durée de
 l’engagement.
 
+29
+
+436.111.1
+
 3.3.7.2 Maîtres assistants et maîtres assistantes, chefs et cheffes de
 clinique II, assistants et assistantes scientifiques ayant effectué une
 thèse, médecins assistants et médecins assistantes
@@ -1645,11 +1656,6 @@ générale, un titre de spécialiste en médecine.
 
 L’engagement comme médecin assistant ou médecin assistante requiert un
 diplôme fédéral en médecine, un diplôme d’une faculté ou un titre équivalent.
-
-29
-
-436.111.1
-
 Art. 85
 Tâches
 1
@@ -1679,6 +1685,11 @@ Les maîtres assistants et les maîtres assistantes, les chefs et les cheffes de
 clinique II, les médecins assistants et les médecins assistantes ainsi que les
 assistants et les assistantes ayant effectué une thèse sont engagés pour une
 durée maximale de six ans, quel que soit leur degré d’occupation.
+
+436.111.1
+
+30
+
 2
 
 La durée de l’engagement en tant qu’assistant scientifique ayant effectué une
@@ -1701,11 +1712,6 @@ universitaire ou un titre universitaire équivalent.
 
 Les assistants et assistantes scientifiques sont engagés pour une durée
 maximale de quatre ans, quel que soit leur degré d’occupation.
-
-436.111.1
-
-30
-
 Art. 88
 Tâches
 1
@@ -1739,6 +1745,10 @@ Les doctorants et doctorantes peuvent aussi être engagés en tant
 qu’assistant ou assistante scientifique à un degré d’occupation maximal de 25
 pour cent.
 
+31
+
+436.111.1
+
 3.3.7.5 Assistants et assistantes auxiliaires
 Art. 90
 1
@@ -1750,10 +1760,6 @@ l’Université de Berne.
 
 Les assistants et assistantes auxiliaires sont engagés pour une durée
 maximale de quatre ans, quel que soit leur degré d’occupation.
-
-31
-
-436.111.1
 
 3.4 Activités annexes
 Art. 91
@@ -1793,10 +1799,15 @@ que la personne accomplit en grande partie personnellement.
 2
 Il peut notamment s’agir
 a
-b
 
 de mandats d’enseignement dans le domaine de la formation ou de la
 formation continue dans d’autres hautes écoles ou institutions,
+
+436.111.1
+b
+
+32
+
 de services tels que des activités de conseil, des mandats
 d’administrateur ou d’administratrice, des mandats dans les conseils de
 fondation ou des arbitrages.
@@ -1807,11 +1818,6 @@ Conditions et étendue de l’activité
 Les activités annexes ne doivent pas entraver ni concurrencer le mandat de
 base du collaborateur ou de la collaboratrice, ni le fonctionnement et les
 intérêts de l’Université.
-
-436.111.1
-
-32
-
 2
 
 La dispense de cours prime l’exercice d’activités annexes et ne peut être
@@ -1851,28 +1857,27 @@ Autorisation
 Les activités annexes suivantes ne nécessitent pas d’autorisation:
 a
 
-b
-c
-d
-
 les mandats d’enseignement dans d’autres hautes écoles suisses, s’ils
 comprennent deux leçons au maximum par semaine, ou quatre leçons au
 maximum par semaine pour la durée d’une année d’études au plus, dans
 le cadre d’accords de coopération de l’Université;
-les mandats d’enseignement dans d’autres écoles suisses, s’ils
-comprennent deux leçons au maximum par semaine, dans le cadre
-d’accords de coopération de l’Université;
-les activités d’expert ou d’experte lors d’examens cantonaux ou fédéraux
-et
-les activités d’expert ou d’experte au sein d’agences nationales de
-promotion de la recherche.
 
 33
 
 436.111.1
 
-2
+b
 
+les mandats d’enseignement dans d’autres écoles suisses, s’ils
+comprennent deux leçons au maximum par semaine, dans le cadre
+d’accords de coopération de l’Université;
+c
+les activités d’expert ou d’experte lors d’examens cantonaux ou fédéraux
+et
+d
+les activités d’expert ou d’experte au sein d’agences nationales de
+promotion de la recherche.
+2
 Les autres activités annexes, notamment des mandats dans le domaine du
 conseil et de la formation continue ou dans des conseils d’administration ou de
 fondation, sont soumises à l’autorisation de la direction de l’Université.
@@ -1916,15 +1921,16 @@ concernée ou l’assistant ou l’assistante concernée.
 
 Le montant de l’indemnité peut être fixé forfaitairement sur la base de valeurs
 indicatives déterminées par la direction de l’Université.
+
+436.111.1
+
+34
+
 Art. 97
 Assurance
 1
 Il incombe à l’enseignant ou l’enseignante et à l’assistant ou l’assistante de
 s’assurer contre les risques encourus lors d’une activité annexe.
-
-436.111.1
-
-34
 
 3.5 Congés de recherche et de formation
 Art. 98
@@ -1966,23 +1972,22 @@ Le membre du corps enseignant doit faire parvenir sa demande de congé à la
 direction de l’Université par la voie de service au moins six mois avant le début
 du congé.
 3
+4
 
 La demande est motivée et contient des indications sur le projet poursuivi.
 
-4
-
 Une fois le congé terminé, celui-ci doit faire l’objet d’un rapport présenté à la
 direction de l’Université.
-5
-
-Lorsque la demande concerne des membres du corps enseignant employés
-par un hôpital universitaire, la direction de l’Université entend la direction de
-l’hôpital concerné avant d’approuver cette demande.
 
 35
 
 436.111.1
 
+5
+
+Lorsque la demande concerne des membres du corps enseignant employés
+par un hôpital universitaire, la direction de l’Université entend la direction de
+l’hôpital concerné avant d’approuver cette demande.
 Art. 102
 Conditions et date du dernier congé
 1
@@ -2858,7 +2863,7 @@ vigueur
 01.09.2016
 01.09.2016
 01.09.2016
-01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2906,6 +2911,7 @@ Art. 27 al. 2
 Art. 27 al. 3
 Art. 51 al. 3
 Art. 51a
+Art. 51a al. 5
 Art. 52 al. 4
 Art. 56 al. 1
 Art. 57 al. 1
@@ -2918,7 +2924,6 @@ Art. 95 al. 3
 Art. 110 al. 1, i
 Art. 131 al. 3
 Titre T1
-Art. T1-1
 
 première version
 modifié
@@ -2948,6 +2953,7 @@ modifié
 introduit
 modifié
 introduit
+introduit
 abrogé
 modifié
 modifié
@@ -2959,7 +2965,6 @@ introduit
 modifié
 modifié
 modifié
-introduit
 introduit
 
 12-75
@@ -3033,10 +3038,12 @@ Décision
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 436.111.1
 Entrée en
 vigueur
+01.09.2016
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3071,6 +3078,7 @@ Modification
 
 Référence ROB
 
+Art. T1-1
 Art. T1-2
 Art. T1-3
 Art. T1-4
@@ -3102,6 +3110,7 @@ Art. A2-1 al. 3
 introduit
 introduit
 introduit
+introduit
 abrogé
 abrogé
 abrogé
@@ -3127,6 +3136,7 @@ introduit
 introduit
 abrogé
 
+16-045
 16-045
 16-045
 16-045
@@ -3190,6 +3200,7 @@ Art. 27 al. 2
 Art. 27 al. 3
 Art. 51 al. 3
 Art. 51a
+Art. 51a al. 5
 Art. 52 al. 4
 Art. 56 al. 1
 Art. 57 al. 1
@@ -3204,7 +3215,6 @@ Art. 131 al. 3
 Art. 136
 Art. 137 al. 1
 Titre T1
-Art. T1-1
 
 12.09.2012
 22.06.2016
@@ -3243,9 +3253,9 @@ Art. T1-1
 22.06.2016
 22.06.2016
 22.06.2016
-22.04.2015
-22.04.2015
 22.06.2016
+22.04.2015
+22.04.2015
 22.06.2016
 
 Entrée en
@@ -3276,6 +3286,7 @@ vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3289,7 +3300,6 @@ vigueur
 01.09.2016
 01.05.2015
 01.05.2015
-01.09.2016
 01.09.2016
 
 Modification
@@ -3322,6 +3332,7 @@ modifié
 introduit
 modifié
 introduit
+introduit
 abrogé
 modifié
 modifié
@@ -3335,7 +3346,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
 introduit
 
 12-75
@@ -3375,9 +3385,9 @@ introduit
 16-045
 16-045
 16-045
-15-33
-15-33
 16-045
+15-33
+15-33
 16-045
 
 53
@@ -3388,6 +3398,7 @@ Elément
 
 Décision
 
+Art. T1-1
 Art. T1-2
 Art. T1-3
 Art. T1-4
@@ -3443,9 +3454,11 @@ Art. A2-1 al. 3
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 Entrée en
 vigueur
+01.09.2016
 01.09.2016
 01.09.2016
 01.09.2016
@@ -3481,6 +3494,7 @@ Référence ROB
 introduit
 introduit
 introduit
+introduit
 abrogé
 abrogé
 abrogé
@@ -3506,6 +3520,7 @@ introduit
 introduit
 abrogé
 
+16-045
 16-045
 16-045
 16-045
