@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/61063/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/61064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11550"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Einführungsgesetz zum Bundesgesetz über den
 Schutz der Gewässer
 (Kantonale Gewässerschutzverordnung, KGSchV)
-vom 23. September 1997 (Stand 1. Januar 2016)
+vom 23. September 1997 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 2 Absatz 3 des Einführungsgesetzes zum Bundesgesetz über den Schutz
@@ -253,8 +253,7 @@ Nr. 703
 Verzicht auf Festlegung des Gewässerraums
 Auf die Festlegung des Gewässerraums wird, soweit keine überwiegenden Interessen
 entgegenstehen, verzichtet
-a.
-bei eingedolten Fliessgewässern,
+a. * bei eingedolten und bei sehr kleinen Fliessgewässern,
 b.
 bei stehenden Gewässern mit einer Wasserfläche von weniger als 0,5 ha,
 c.
@@ -262,9 +261,13 @@ bei künstlich angelegten Gewässern,
 d.
 bei Gewässern, die sich im Wald oder in Gebieten befinden, die im landwirtschaftlichen Produktionskataster gemäss der Landwirtschaftsgesetzgebung nicht dem
 Berg- oder Talgebiet zugeordnet sind.
-2
-Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerabstände.
+1bis
+Als sehr kleine Fliessgewässer gelten Rinnsale im Sinn der amtlichen Vermessung. *
 1
+
+2
+
+Vorbehalten bleiben die Vorschriften des Wasserbaugesetzes über die Gewässerabstände.
 
 § 11d *
 
@@ -429,8 +432,7 @@ der Auflagefrist hinzuweisen.
 2
 
 Den betroffenen Grundeigentümern und Bewirtschaftern sind der Plan des Schutzareals
-und die Nutzungsbeschränkungen mit dem Hinweis auf die Einsprachemöglichkeit
-während der Auflagefrist zuzustellen.
+und die Nutzungsbeschränkungen mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
 
 8
 
@@ -660,8 +662,7 @@ Die Dienststelle Umwelt und Energie organisiert die Gewässerschutzpolizei.
 § 38
 1
 
-Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgaben
-gemäss den Artikeln 22 und 23 GSchG.
+Die Dienststelle Umwelt und Energie ist die zuständige Behörde für die Aufgaben gemäss den Artikeln 22 und 23 GSchG.
 
 14
 
@@ -858,6 +859,8 @@ Erlass
 § 11a Abs. 2
 § 11b
 § 11c
+§ 11c Abs. 1, a.
+§ 11c Abs. 1bis
 § 11d
 § 12
 Titel 4
@@ -908,6 +911,8 @@ Beschlussdatum
 10.02.2012
 06.09.2011
 06.09.2011
+04.07.2017
+04.07.2017
 06.09.2011
 23.03.2004
 10.06.2003
@@ -958,6 +963,8 @@ Inkrafttreten
 01.03.2012
 01.10.2011
 01.10.2011
+01.08.2017
+01.08.2017
 01.10.2011
 01.04.2004
 01.07.2003
@@ -1007,6 +1014,8 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1058,6 +1067,8 @@ G 2011 267
 G 2012 64
 G 2011 267
 G 2011 267
+G 2017-082
+G 2017-082
 G 2011 267
 G 2004 166
 G 2003 231
@@ -1146,6 +1157,8 @@ Beschlussdatum
 07.04.2014
 01.09.2015
 01.09.2015
+04.07.2017
+04.07.2017
 
 Inkrafttreten
 01.01.1998
@@ -1196,6 +1209,8 @@ Inkrafttreten
 01.07.2014
 01.01.2016
 01.01.2016
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -1246,6 +1261,8 @@ Titel 4
 § 39 Abs. 3
 § 41 Abs. 2
 § 41 Abs. 4
+§ 11c Abs. 1, a.
+§ 11c Abs. 1bis
 
 Änderung
 Erstfassung
@@ -1296,6 +1313,8 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 1997 311
@@ -1346,3 +1365,5 @@ G 2012 64
 G 2014 181
 G 2015 226
 G 2015 226
+G 2017-082
+G 2017-082
