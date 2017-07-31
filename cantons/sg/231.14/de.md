@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.14"
 title: "Berufsmaturitätsverordnung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.14/versions/2131/show_as_json"
+version: "2017-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.14/versions/2234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17247"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Berufsmaturitätsverordnung
 
 (BMV)
 
-vom 30.06.2015 (Stand 01.08.2016)
+vom 30.06.2015 (Stand 01.08.2017)
 
 Die Regierung des Kantons St.Gallen
 
@@ -124,9 +124,9 @@ als Verordnung:[^2]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 13 Reglement über die Berufsmaturität
+###### Art. 13 Ausführungsbestimmungen zur Berufsmaturität\*
 
-<sup>1</sup> Das Bildungsdepartement erlässt ein Reglement über die Berufsmaturität, in dem für die Bildungsgänge der Berufsmaturität Aufnahme, Ausschluss, Nachteilsausgleich und Abschlussprüfung geregelt sind.
+<sup>1</sup> Das Bildungsdepartement erlässt für die Bildungsgänge der Berufsmaturität Vorschriften über Aufnahme, Ausschluss, Nachteilsausgleich, Promotion und Abschlussprüfung.\*
 
 nGS 2015-067
 
@@ -137,6 +137,8 @@ nGS 2015-067
 | Erlass | Grunderlass | 2015-067 | 30.06.2015 | 01.08.2015 |
 | Art. 3 | Artikeltitel geändert | 2016-072 | 16.08.2016 | 01.08.2016 |
 | Art. 3, Abs. 1 | geändert | 2016-072 | 16.08.2016 | 01.08.2016 |
+| Art. 13 | Artikeltitel geändert | 2017-038 | 16.05.2017 | 01.08.2017 |
+| Art. 13, Abs. 1 | geändert | 2017-038 | 16.05.2017 | 01.08.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -145,6 +147,8 @@ nGS 2015-067
 | 30.06.2015 | 01.08.2015 | Erlass | Grunderlass | 2015-067 |
 | 16.08.2016 | 01.08.2016 | Art. 3 | Artikeltitel geändert | 2016-072 |
 | 16.08.2016 | 01.08.2016 | Art. 3, Abs. 1 | geändert | 2016-072 |
+| 16.05.2017 | 01.08.2017 | Art. 13 | Artikeltitel geändert | 2017-038 |
+| 16.05.2017 | 01.08.2017 | Art. 13, Abs. 1 | geändert | 2017-038 |
 
 [^1]: SR 412.103.1; abgekürzt eidg BMV.
 [^2]: Abgekürzt BMV. Im Amtsblatt veröffentlicht am 27. Juli 2015, ABl 2015, 1909 ff.; in Vollzug ab 1. August 2015.
