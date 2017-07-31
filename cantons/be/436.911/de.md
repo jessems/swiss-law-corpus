@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/113564/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/113568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die deutschsprachige Pädagogische Hochschule (PHV)
-vom 13.04.2005 (Stand 01.09.2016)
+vom 13.04.2005 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 5 Absatz 4, 19 Absatz 2, 20 Absatz 6, 21 Absatz 2, 22 Ab satz 4, 23 Absatz 4, 24 Absatz 2, 25 Absatz 2, 26 Absatz 2, 27 Absatz 2, 30 Ab satz 4, 31 Absatz 4, 41 Absatz 3, 42 Absatz 4, 53 Absatz 4, 54 Absatz 3, 56 Ab satz 3, 57 Absatz 4, 61 Absatz 1 Buchstabe b und Absätze 2 und 4 des Geset zes vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG1)),
@@ -275,13 +275,13 @@ Art. 13
 Anforderungen
 1
 Dozentinnen und Dozenten für die Grundausbildung der Vorschulstufe und
-Primarstufe sowie für die Weiterbildung, welche dieVoraussetzungen gemäss
+Primarstufe sowie für die Weiterbildung, welche die Voraussetzungen gemäss
 Artikel 21 Absatz 1 PHG nicht erfüllen, können ausnahmsweise angestellt werden, wenn sie *
 a
 b
 
 an Stelle einer abgeschlossenen Ausbildung auf Hochschulstufe im zu unterrichtenden Fachgebiet den Nachweis der fachlichen Eignung auf andere Art erbringen können,
-an Stelle eines Lehrdiploms bei der Lehrtätigkeit in berufbezogenen Fächern den Nachweis einer mehrjährigen Unterrichtserfahrung im entsprechenden oder in einem vergleichbaren Tätigkeitsbereich erbringen können.
+an Stelle eines Lehrdiploms bei der Lehrtätigkeit in berufsbezogenen Fächern den Nachweis einer mehrjährigen Unterrichtserfahrung im entsprechenden oder in einem vergleichbaren Tätigkeitsbereich erbringen können.
 
 Art. 14
 Einreihung
@@ -333,6 +333,12 @@ Die Dauer der Anstellung als Assistentin oder Assistent sowie als Praxislehrkraf
 
 Einer unverschuldeten Auflösung des Arbeitsverhältnisses gemäss Absatz 2
 ist die Beendigung des befristeten Arbeitsverhältnisses durch Zeitablauf gleichgestellt. *
+5
+
+Wird nach Beendigung eines befristeten Arbeitsverhältnisses gemäss Absatz
+2 kein neuer Arbeitsvertrag begründet, hat die vorgesetzte Person die betreffende Dozentin oder den betreffenden Dozenten mindestens drei Monate vor
+Vertragsende darüber zu informieren. Bei Verletzung dieser Pflicht wird das
+Arbeitsverhältnis um drei Monate verlängert. *
 6
 
 Die Pädagogische Hochschule vergütet der zuständigen Vorsorgeeinrichtung
@@ -345,11 +351,6 @@ Dienstverhältnis schriftlich und unter Wahrung einer Frist von drei Monaten jew
 2
 
 Im gegenseitigen Einvernehmen kann von den in Absatz 1 genannten Terminen und Fristen abgewichen werden.
-Art. 17
-Zeitpunkt des Rücktritts
-1
-Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des
-Semesters zurück, in dem sie ihr 65. Altersjahr vollenden.
 
 1)
 
@@ -359,6 +360,11 @@ BSG 153.01
 
 8
 
+Art. 17
+Zeitpunkt des Rücktritts
+1
+Die Dozentinnen und Dozenten treten in der Regel spätestens auf Ende des
+Semesters zurück, in dem sie ihr 65. Altersjahr vollenden.
 2
 
 Die Anstellungsbehörde kann in begründeten Fällen den Rücktritt auf Ende
@@ -1880,8 +1886,8 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2191,6 +2197,7 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 436.911
 Inkrafttreten
@@ -2209,6 +2216,7 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2230,6 +2238,7 @@ Art. 15b Abs. 1
 Art. 15b Abs. 2
 Art. 15b Abs. 3
 Art. 15b Abs. 4
+Art. 15b Abs. 5
 Art. 15b Abs. 6
 Art. 30a Abs. 1
 Titel T5
@@ -2252,6 +2261,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2268,6 +2278,7 @@ BAG-Fundstelle
 15-42
 15-42
 16-020
+16-045
 16-045
 16-045
 16-045
@@ -2320,11 +2331,11 @@ Art. 15b Abs. 1
 Art. 15b Abs. 2
 Art. 15b Abs. 3
 Art. 15b Abs. 4
+Art. 15b Abs. 5
 Art. 15b Abs. 6
 Art. 16 Abs. 1
 Art. 17 Abs. 2
 Art. 22 Abs. 1
-Art. 24 Abs. 1
 
 Beschluss
 13.04.2005
@@ -2365,10 +2376,10 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 15.10.2008
 15.10.2008
 30.10.2013
-25.05.2011
 
 Inkrafttreten
 01.09.2005
@@ -2408,11 +2419,11 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.01.2009
 01.01.2009
 01.01.2014
-01.08.2011
 
 Änderung
 Erstfassung
@@ -2453,7 +2464,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2497,13 +2508,14 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
+16-045
 08-114
 08-114
 13-95
-11-50
 
 35
 Element
+Art. 24 Abs. 1
 Art. 27 Abs. 2
 Art. 29
 Art. 30 Abs. 2
@@ -2548,10 +2560,10 @@ Art. 37 Abs. 1
 Art. 37 Abs. 1, a
 Art. 37 Abs. 1, a
 Art. 38
-Art. 38 Abs. 1
 
 436.911
 Beschluss
+25.05.2011
 25.05.2011
 25.05.2011
 15.10.2008
@@ -2596,9 +2608,9 @@ Beschluss
 10.01.2013
 10.01.2013
 06.05.2015
-10.01.2013
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2011
 01.01.2009
@@ -2643,13 +2655,13 @@ Inkrafttreten
 01.08.2013
 01.01.2014
 01.08.2015
-01.08.2013
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2690,9 +2702,9 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 BAG-Fundstelle
+11-50
 11-50
 11-50
 08-114
@@ -2737,10 +2749,10 @@ BAG-Fundstelle
 13-9
 13-95
 15-42
-13-9
 
 436.911
 Element
+Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a
 Art. 38 Abs. 1, c
@@ -2785,10 +2797,10 @@ Art. 53
 Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 55 Abs. 1
-Art. 56a
 
 36
 Beschluss
+10.01.2013
 10.01.2013
 25.05.2011
 12.03.2008
@@ -2833,9 +2845,9 @@ Beschluss
 06.05.2015
 06.05.2015
 09.11.2011
-25.05.2011
 
 Inkrafttreten
+01.08.2013
 01.01.2014
 01.08.2011
 01.06.2008
@@ -2880,10 +2892,10 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.01.2012
-01.08.2011
 
 Änderung
 geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -2927,9 +2939,9 @@ Titel geändert
 geändert
 eingefügt
 geändert
-eingefügt
 
 BAG-Fundstelle
+13-9
 13-95
 11-50
 08-37
@@ -2974,10 +2986,10 @@ BAG-Fundstelle
 15-42
 15-42
 11-134
-11-50
 
 37
 Element
+Art. 56a
 Art. 58 Abs. 1
 Art. 58a
 Art. 58b
@@ -3001,6 +3013,7 @@ Art. T5-1
 436.911
 Beschluss
 25.05.2011
+25.05.2011
 12.03.2008
 06.05.2015
 12.03.2008
@@ -3022,6 +3035,7 @@ Beschluss
 
 Inkrafttreten
 01.08.2011
+01.08.2011
 01.06.2008
 01.08.2015
 01.06.2008
@@ -3042,6 +3056,7 @@ Inkrafttreten
 01.09.2016
 
 Änderung
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -3063,6 +3078,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-50
 11-50
 08-37
 15-42
