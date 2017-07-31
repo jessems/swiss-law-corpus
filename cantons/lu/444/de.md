@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/2978/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/3103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.03.2017)
+vom 02.07.2013 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung und die berufliche Grundbildung.
 
-<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung.
+<sup>3</sup> Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. \*
 
 <sup>4</sup> Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
 
@@ -59,11 +59,7 @@ beschliesst:
 
 ###### § 4 \* …
 
-###### § 5 Berufsmaturitätskonferenz
-
-<sup>1</sup> Die Berufsmaturitätskonferenz setzt sich aus der Schulleitung und den examinierenden Fachlehrpersonen einer Klasse eines Berufsmaturitätsangebotes zusammen. Die Schulleitung leitet die Konferenz.
-
-<sup>2</sup> Die Berufsmaturitätskonferenz legt die Fachnoten der Maturitätsfächer fest und entscheidet über das Bestehen der Berufsmaturitätsprüfung. Die Fachlehrpersonen sind dort stimmberechtigt, wo sie an der Leistungsbewertung beteiligt waren. Die Schulleitung hat den Stichentscheid.
+###### § 5 \* …
 
 ###### § 6 Notenkonferenz
 
@@ -73,9 +69,9 @@ beschliesst:
 
 ###### § 7 Schulleitung
 
-<sup>1</sup> Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegieren.
+<sup>1</sup> Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. \*
 
-<sup>2</sup> Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot. Die Kriterien für die Aufnahme und die Dispensation von der Aufnahmeprüfung richten sich nach den Vorgaben der Dienststelle Berufs- und Weiterbildung.
+<sup>2</sup> Die Schulleitung entscheidet insbesondere über die Aufnahme in ihr Angebot und über dessen Abschluss. Die Voraussetzungen für die Aufnahme und die Dispensation von der Aufnahmeprüfung sowie für die Durchführung der Abschlussprüfungen richten sich nach den Vorgaben der Dienststelle Berufs- und Weiterbildung. \*
 
 ###### § 8 Examinierende
 
@@ -114,6 +110,8 @@ beschliesst:
 | II | mangelhaft |
 | III | ungenügend |
 
+<sup>2</sup> Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen Grundbildung absolviert werden. \*
+
 # 2 Aufnahmevoraussetzungen und -verfahren
 
 ###### § 12 Aufnahme in schulisch organisierte und in lehrbegleitende Angebote
@@ -122,9 +120,9 @@ beschliesst:
 
 <sup>2</sup> Der Prüfungsstoff der Aufnahmeprüfung richtet sich nach dem Lehrplan der Sekundarschule (5. Semester).
 
-<sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Das erste Semester nach Aufnahme in ein schulisch organisiertes Angebot gilt als Probezeit. \*
+<sup>3</sup> Berufsmaturitätsangebote mit der Ausrichtung Gestaltung und Kunst setzen zudem eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester nach Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17 erfüllt sind. \*
 
-<sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich.
+<sup>4</sup> Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das dritte Ausbildungsjahr erforderlich. \*
 
 <sup>4<sup>bis</sup></sup> Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über eine gleichwertige Vorbildung voraus. Die ersten zwei Semester nach der Aufnahme gelten als Probezeit. Lernende werden definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von § 17a erfüllt sind. \*
 
@@ -134,7 +132,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahme in ein Angebot nach Abschluss der beruflichen Grundbildung setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik voraus.
 
-<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch, Mathematik sowie Wirtschaft und Recht voraus.
+<sup>2</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Wirtschaft und Dienstleistungen setzt ein bestandenes Aufnahmeverfahren voraus. Ist eine Aufnahmeprüfung zu absolvieren, setzt sich diese aus den Fächern Deutsch, Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen sowie Wirtschaft und Recht zusammen. \*
 
 <sup>3</sup> Die Aufnahme in ein Angebot mit der Ausrichtung Gestaltung und Kunst setzt das Bestehen einer Aufnahmeprüfung in den Fächern Deutsch, Französisch, Englisch und Mathematik sowie einer gestalterischen Eignungsprüfung voraus.
 
@@ -147,7 +145,7 @@ beschliesst:
 - a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
 - b. Rangierung in der Aufnahmeprüfung.
 
-<sup>2</sup> Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Berufsmaturitätsangebot zuteilen.
+<sup>2</sup> … \*
 
 # 3 Zeugnis und Promotion
 
@@ -167,9 +165,11 @@ beschliesst:
 - b. die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2 nicht übersteigt und
 - c. nicht mehr als zwei Noten in den Promotionsfächern ungenügend sind.
 
+<sup>1<sup>bis</sup></sup> Die Promotionsfächer richten sich nach Artikel 17 Absatz 3 der Verordnung über die eidgenössische Berufsmaturität (BMV) vom 24. Juni 2009[^2]. In schulisch organisierten Angeboten kann die Dienststelle Berufs- und Weiterbildung auf Antrag der Schulleitung weitere Fächer als Promotionsfächer bestimmen. \*
+
 <sup>2</sup> … \*
 
-<sup>3</sup> Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal das Schuljahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den Umfang der Wiederholung entscheidet die Schulleitung. \*
+<sup>3</sup> Wer ein schulisch organisiertes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal ein Unterrichtsjahr wiederholen oder wird vom Berufsmaturitätsangebot ausgeschlossen. Über den Umfang der Wiederholung entscheidet die Schulleitung. \*
 
 <sup>3<sup>bis</sup></sup> Wer ein lehrbegleitendes Angebot besucht und die Voraussetzungen für die definitive Promotion nicht erfüllt, kann einmal provisorisch promoviert werden. Wer danach die Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen. \*
 
@@ -177,17 +177,23 @@ beschliesst:
 
 ###### § 16 Promotion an Wirtschaftsmittelschulen
 
-<sup>1</sup> Die Promotion in das nächste Semester erfolgt definitiv, wenn im Semesterzeugnis
+<sup>1</sup> Die Promotion in das nächste Semester erfolgt definitiv, wenn im Semesterzeugnis die Promotionsbedingungen gemäss Artikel 17 Absätze 3 und 4 BMV[^3] erfüllt sind und bezüglich aller Promotionsfächer gemäss § 15 Absatz 1<sup>bis</sup> \*
 
-- a. der Durchschnitt der Noten in den Promotionsfächern mindestens 4 beträgt,
-- b. die Differenz der ungenügenden Noten in den Promotionsfächern zur Note 4 gesamthaft den Wert 2,5 nicht übersteigt und
-- c. nicht mehr als drei Noten in den Promotionsfächern ungenügend sind.
+- a. \* der Durchschnitt der Noten mindestens 4 beträgt,
+- b. \* die Differenz der ungenügenden Noten zur Note 4 gesamthaft den Wert 2,5 nicht übersteigt und
+- c. \* nicht mehr als drei Noten ungenügend sind.
 
 <sup>2</sup> Die Wiederholung des ersten Schuljahres ist nur in begründeten Ausnahmefällen möglich. Die Schulleitung entscheidet über die Ausnahmen. Im Übrigen gilt § 15.
 
 ###### § 17 Promotion in der Fachklasse Grafik
 
-<sup>1</sup> Lernende der Fachklasse Grafik werden nach der Probezeit definitiv aufgenommen und am Ende des jeweiligen Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt.
+<sup>1</sup> Lernende der Fachklasse Grafik werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der Fachnoten im Fachbereich Gestaltung mindestens 4 beträgt. \*
+
+<sup>2</sup> Im Übrigen gilt § 15.
+
+###### § 17a \* Promotion an der Informatikmittelschule
+
+<sup>1</sup> Lernende der Informatikmittelschule werden am Ende des Semesters definitiv promoviert, wenn die Voraussetzungen von § 15 Absatz 1 erfüllt sind und der Durchschnitt der Fachnoten in den Fächern des Qualifikationsbereiches Informatikkompetenzen mindestens 4 beträgt.
 
 <sup>2</sup> Im Übrigen gilt § 15.
 
@@ -197,31 +203,35 @@ beschliesst:
 
 <sup>1</sup> Zur Berufsmaturitätsprüfung wird zugelassen, wer ein Berufsmaturitätsangebot im Kanton Luzern besucht.
 
-<sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung zur Lehrabschlussprüfung zugelassen sein.
+<sup>2</sup> Im Weiteren muss die Kandidatin oder der Kandidat über einen anerkannten Berufsabschluss verfügen oder spätestens im Jahr der Berufsmaturitätsabschlussprüfung zum Qualifikationsverfahren zugelassen sein. \*
 
 <sup>3</sup> Die Prüfung wird am Ort jenes Berufsmaturitätsangebotes abgelegt, an dem der Unterricht zuletzt besucht wurde.
+
+###### § 18a \* Verhinderung
+
+<sup>1</sup> Wer eine Abschlussprüfung aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen. Die Schulleitung kann bei begründeter Absenz besondere Nachprüfungen anordnen.
+
+<sup>2</sup> Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit der Note 1 bewertet.
 
 ###### § 19 Wiederholung
 
 <sup>1</sup> Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss einmal wiederholen. Dabei werden nur jene Fächer geprüft, in denen beim ersten Versuch eine ungenügende Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach einem Jahr statt.
 
+<sup>2</sup> In schulisch organisierten Angeboten entscheidet die Schulleitung nach den Vorgaben der Dienststelle Berufs- und Weiterbildung über den Zeitpunkt der Wiederholung. Diese Vorgaben können vorsehen, dass das Praktikum nicht vor der Wiederholung der schulischen Abschlussprüfungen absolviert werden kann und dass in bestimmten Fällen sämtliche Fächer beziehungsweise Module wiederholt werden müssen. \*
+
 ###### § 20 Unredlichkeiten
 
 <sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Schulleitung als nicht bestanden erklärt werden.
 
-<sup>2</sup> Die Schulleitung entscheidet, ob die Prüfung im betreffenden Fach wiederholt werden kann.
+<sup>2</sup> … \*
 
 <sup>3</sup> In besonders schweren Fällen kann die Schulleitung den Ausschluss für die gesamte Prüfung verfügen.
 
-<sup>4</sup> Bleibt jemand unentschuldigt einer Prüfung fern, gilt diese als abgelegt und wird mit der Note 1 bewertet.
+<sup>4</sup> … \*
 
 <sup>5</sup> Liegt der begründete Verdacht eines Prüfungsbetruges vor, stellt die Schulleitung dem Kandidaten oder der Kandidatin im betreffenden Fach neue Prüfungsaufgaben.
 
-###### § 21 Ausserordentliche Berufsmaturitätsprüfung
-
-<sup>1</sup> Die Schulleitung entscheidet auf Gesuch hin, ob eine ausserordentliche Berufsmaturitätsprüfung durchgeführt werden kann. Die Kandidatinnen und Kandidaten tragen die Kosten der ausserordentlichen Prüfung. Die Dienststelle Berufs- und Weiterbildung kann Ausnahmen vorsehen.
-
-<sup>2</sup> Wer aus Gründen, die in seiner Person liegen, nicht am ordentlichen Prüfungstermin teilnehmen kann, hat keinen Anspruch darauf, dass eine ausserordentliche Prüfung durchgeführt wird.
+###### § 21 \* …
 
 # 5 Schlussbestimmungen
 
@@ -229,20 +239,20 @@ beschliesst:
 
 <sup>1</sup> Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Schulleitung Einsprache erhoben werden.
 
-<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^2] schriftlich und begründet Beschwerde geführt werden.
+<sup>2</sup> Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^4] schriftlich und begründet Beschwerde geführt werden.
 
 <sup>3</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 ###### § 23 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006[^3] wird aufgehoben.
+<sup>1</sup> Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006[^5] wird aufgehoben.
 
 ###### § 24 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^4] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^6] geändert:
 
-- a. Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004[^5],
-- b. Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 2006[^6].
+- a. Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern vom 14. Dezember 2004[^7],
+- b. Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 2006[^8].
 
 ###### § 25 Inkrafttreten
 
@@ -255,13 +265,36 @@ G 2013 296
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 02.07.2013 | 01.08.2013 | Erstfassung | G 2013 296 |
+| § 2 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 4 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
+| § 5 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 7 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 7 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 11 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
 | § 12 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
+| § 12 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 12 Abs. 4 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 12 Abs. 4<sup>bis</sup> | 14.02.2017 | 01.03.2017 | eingefügt | G 2017-041 |
+| § 13 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 13a | 06.01.2015 | 01.02.2015 | eingefügt | G 2015 22 |
+| § 13a Abs. 2 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
+| § 15 Abs. 1<sup>bis</sup> | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
 | § 15 Abs. 2 | 10.11.2015 | 01.01.2016 | aufgehoben | G 2015 315 |
 | § 15 Abs. 3 | 10.11.2015 | 01.01.2016 | geändert | G 2015 315 |
+| § 15 Abs. 3 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 15 Abs. 3<sup>bis</sup> | 10.11.2015 | 01.01.2016 | eingefügt | G 2015 315 |
+| § 16 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1, a. | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1, b. | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 16 Abs. 1, c. | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 17 Abs. 1 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 17a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 18 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
+| § 18a | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 19 Abs. 2 | 14.02.2017 | 01.08.2017 | eingefügt | G 2017-041 |
+| § 20 Abs. 2 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 20 Abs. 4 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
+| § 21 | 14.02.2017 | 01.08.2017 | aufgehoben | G 2017-041 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -274,11 +307,36 @@ G 2013 296
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 2 | aufgehoben | G 2015 315 |
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 3 | geändert | G 2015 315 |
 | 10.11.2015 | 01.01.2016 | § 15 Abs. 3<sup>bis</sup> | eingefügt | G 2015 315 |
+| 14.02.2017 | 01.08.2017 | § 2 Abs. 3 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 5 | aufgehoben | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 7 Abs. 1 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 7 Abs. 2 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 11 Abs. 2 | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 12 Abs. 3 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 12 Abs. 4 | geändert | G 2017-041 |
 | 14.02.2017 | 01.03.2017 | § 12 Abs. 4<sup>bis</sup> | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 13 Abs. 2 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 15 Abs. 3 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1, a. | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1, b. | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 16 Abs. 1, c. | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 17 Abs. 1 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 17a | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 18 Abs. 2 | geändert | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 18a | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 19 Abs. 2 | eingefügt | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 20 Abs. 2 | aufgehoben | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 20 Abs. 4 | aufgehoben | G 2017-041 |
+| 14.02.2017 | 01.08.2017 | § 21 | aufgehoben | G 2017-041 |
+| 27.06.2017 | 01.08.2017 | § 13a Abs. 2 | aufgehoben | G 2017-072 |
 
 [^1]: SRL Nr. 430
-[^2]: SRL Nr. 430
-[^3]: G 2006 143 (SRL Nr. 444)
-[^4]: Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^5]: SRL Nr. 438
-[^6]: SRL Nr. 432
+[^2]: SR 412.103.1
+[^3]: SR 412.103.1
+[^4]: SRL Nr. 430
+[^5]: G 2006 143 (SRL Nr. 444)
+[^6]: Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie wurden in einem Anhang wiedergegeben, der am 13. Juli 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 303). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^7]: SRL Nr. 438
+[^8]: SRL Nr. 432
