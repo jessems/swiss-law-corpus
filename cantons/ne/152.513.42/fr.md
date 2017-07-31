@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.42"
 title: "Arrêté concernant les assistants techniques des écoles professionnelles"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/61199/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/61201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11571"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ professionnelles
 
 Etat au
 er
-1 janvier 2017
+1 août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 23 juin 19811);
@@ -146,6 +146,15 @@ année supplémentaire de fonction.
 
 Abrogé.
 
+Durée de la
+fonction des
+assistants
+techniques senior
+
+Art. 5b11) 1A l'échéance du délai de deux ans fixé ci-dessus, les assistants
+techniques ES/HES peuvent être promus assistants techniques senior et être
+engagés pour une durée indéterminée.
+
 7)
 
 Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
@@ -163,14 +172,6 @@ modifié par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’ann
 2
 
 152.513.42
-Durée de la
-fonction des
-assistants
-techniques senior
-
-Art. 5b11) 1A l'échéance du délai de deux ans fixé ci-dessus, les assistants
-techniques ES/HES peuvent être promus assistants techniques senior et être
-engagés pour une durée indéterminée.
 2
 
 Ils sont alors nommés conformément aux dispositions de la loi sur le statut de
@@ -207,9 +208,8 @@ Art. 913) 1Les assistants techniques sont affiliés à la Caisse de pensions de
 l'Etat, dans les limites fixées par la loi cantonale.
 2
 
-Les assistants techniques ES/HES et senior font d'office partie de la Caisse
-cantonale de remplacement du personnel des établissements d'enseignement
-public.
+Abrogé.
+
 3
 
 Ils sont assurés contre les accidents professionnels et non-professionnels
@@ -231,8 +231,10 @@ du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20
 er
 décembre 2016 (FO 2016 N° 50) avec effet au 1 janvier 2017
 13)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009 et
-A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009, A
+du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 2016-2017 et A du
+er
+26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 14)
 Abrogé par A du 3 février 2016 (FO 206 N° 5) avec effet au début de l’année scolaire 20162017
 15)
