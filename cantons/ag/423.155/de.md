@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.155"
 title: "Verordnung über die Handelsmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/5648/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/5649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Handelsmittelschule (V HMS)
-Vom 19. Mai 2010 (Stand 1. August 2015)
+Vom 19. Mai 2010 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -120,8 +120,7 @@ Definitive Aufnahme, Beförderung
 1
 Schülerinnen und Schüler werden nach der allfälligen Probezeit, welche bis zum
 Ende des 1. Semesters dauert, definitiv aufgenommen beziehungsweise am Ende des
-Semesters definitiv befördert, wenn kumulativ die Promotionsvoraussetzungen
-gemäss Art. 17 BMV erfüllt sind sowie in den Promotionsfächern gemäss § 4 *
+Semesters definitiv befördert, wenn kumulativ die Promotionsvoraussetzungen gemäss Art. 17 BMV erfüllt sind sowie in den Promotionsfächern gemäss § 4 *
 a)
 der Durchschnitt der Fachnoten mindestens 4,0 beträgt,
 b)
@@ -229,9 +228,11 @@ Berufsmaturitätszeugnis wird der Vermerk "erfüllt" eingetragen.
 § 17
 Fremdsprachen
 1
-Bei Fremdsprachen können anstelle von Schulprüfungen vom SBFI anerkannte
-Fremdsprachendiplome einen Teil der Abschlussprüfung im entsprechenden Fach
-oder die ganze Abschlussprüfung ersetzen. *
+Bei Fremdsprachen kann das Ergebnis einer Diplomprüfung eines vom SBFI anerkannten Fremdsprachendiploms die ganze Abschlussprüfung ersetzen. *
+2
+Die Schulleitung setzt den Zeitpunkt fest, bis zu welchem die Schülerinnen und
+Schüler entscheiden müssen, ob das Ergebnis der Diplomprüfung oder dasjenige der
+Abschlussprüfung als Prüfungsnote angerechnet werden soll. *
 § 18 *
 
 …
@@ -252,7 +253,6 @@ die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
 § 20 *
 
 …
-
 5
 
 423.155
@@ -268,7 +268,8 @@ die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
 § 23
 Notengebung und Antrag
 1
-Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des Berufsmaturitätsabschlusses. *
+Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des
+Berufsmaturitätsabschlusses. *
 § 24 *
 
 …
@@ -327,6 +328,9 @@ im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die
 Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern
 bestimmte Fächer nicht belegt werden konnten, sind für den schulischen Teil des
 Qualifikationsverfahrens oder den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition erworben wurden. *
+6
+Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen
+haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. *
 § 31
 Publikation und Inkrafttreten
 1
@@ -676,6 +680,9 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+03.05.2017
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.08.2015
@@ -690,6 +697,9 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 26 Abs. 1
@@ -704,6 +714,9 @@ Element
 § 30 Abs. 3
 § 30 Abs. 4
 § 30 Abs. 5
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 30 Abs. 6
 
 Änderung
 aufgehoben
@@ -716,6 +729,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -732,6 +748,9 @@ AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
+AGS 2017/5-20
+AGS 2017/5-20
+AGS 2017/5-20
 
 9
 
@@ -782,6 +801,8 @@ Titel 4.1.
 § 16 Abs. 3
 § 16a
 § 17 Abs. 1
+§ 17 Abs. 1
+§ 17 Abs. 2
 § 18
 § 19 Abs. 1
 § 19 Abs. 2
@@ -798,8 +819,6 @@ Titel 4.2.
 § 26 Abs. 1
 § 26 Abs. 2
 § 26 Abs. 2, lit. a)
-§ 26 Abs. 2, lit. b)
-§ 26 Abs. 3
 
 10
 
@@ -847,8 +866,8 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
-20.05.2015
-20.05.2015
+03.05.2017
+03.05.2017
 20.05.2015
 20.05.2015
 20.05.2015
@@ -910,8 +929,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -973,6 +992,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -989,8 +1010,6 @@ Titel geändert
 aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
 
 AGS Fundstelle
 AGS 2015/3-15
@@ -1036,8 +1055,8 @@ AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
-AGS 2015/3-15
-AGS 2015/3-15
+AGS 2017/5-20
+AGS 2017/5-20
 AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
@@ -1057,6 +1076,8 @@ AGS 2015/3-15
 
 423.155
 Element
+§ 26 Abs. 2, lit. b)
+§ 26 Abs. 3
 § 27 Abs. 1
 § 29
 § 30 Abs. 1
@@ -1069,10 +1090,13 @@ Element
 § 30 Abs. 3
 § 30 Abs. 4
 § 30 Abs. 5
+§ 30 Abs. 6
 
 Beschluss
 20.05.2015
 20.05.2015
+20.05.2015
+20.05.2015
 11.05.2011
 02.11.2011
 20.05.2015
@@ -1083,10 +1107,13 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+03.05.2017
 
 Inkrafttreten
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
 01.08.2011
 01.01.2012
 01.08.2015
@@ -1097,8 +1124,11 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
 
 Änderung
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -1109,12 +1139,15 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 
 AGS Fundstelle
 AGS 2015/3-15
 AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
 AGS 2011/3-32
 AGS 2011/6-18
 AGS 2015/3-15
@@ -1125,5 +1158,6 @@ AGS 2011/3-32
 AGS 2015/3-15
 AGS 2015/3-15
 AGS 2015/3-15
+AGS 2017/5-20
 
 11
