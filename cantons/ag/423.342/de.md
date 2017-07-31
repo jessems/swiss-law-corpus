@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.342"
 title: "Verordnung über die Informatikmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.342/versions/2118/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.342/versions/2422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatikmittelschule
 
 (V IMS)
 
-Vom 19.05.2010 (Stand 01.08.2015)
+Vom 19.05.2010 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -160,7 +160,9 @@ beschliesst:
 
 ###### § 16 Fremdsprachen
 
-<sup>1</sup> Bei Fremdsprachen können anstelle von Schulprüfungen vom SBFI anerkannte Fremdsprachendiplome einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze Abschlussprüfung ersetzen. \*
+<sup>1</sup> Bei Fremdsprachen kann das Ergebnis einer Diplomprüfung eines vom SBFI anerkannten Fremdsprachendiploms die ganze Abschlussprüfung ersetzen. \*
+
+<sup>2</sup> Die Schulleitung setzt den Zeitpunkt fest, bis zu welchem die Schülerinnen und Schüler entscheiden müssen, ob das Ergebnis der Diplomprüfung oder dasjenige der Abschlussprüfung als Prüfungsnote angerechnet werden soll. \*
 
 ###### § 17 \* …
 
@@ -220,6 +222,8 @@ beschliesst:
 <sup>3</sup> Für Schülerinnen und Schüler, die ihre Ausbildung vor dem Schuljahr 2015/16 begonnen haben, gelten die Bestimmungen des bisherigen Rechts. \*
 
 <sup>4</sup> Im Falle der Repetition gelten für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern bestimmte Fächer nicht belegt werden konnten, sind für den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition erworben wurden. \*
+
+<sup>5</sup> Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. \*
 
 ###### § 29 Publikation und Inkrafttreten
 
@@ -312,6 +316,9 @@ Dr. Grünenfelder
 | 20.05.2015 | 01.08.2015 | § 28 Abs. 2 | aufgehoben | 2015/3-16 |
 | 20.05.2015 | 01.08.2015 | § 28 Abs. 3 | eingefügt | 2015/3-16 |
 | 20.05.2015 | 01.08.2015 | § 28 Abs. 4 | eingefügt | 2015/3-16 |
+| 03.05.2017 | 01.08.2017 | § 16 Abs. 1 | geändert | 2017/5-20 |
+| 03.05.2017 | 01.08.2017 | § 16 Abs. 2 | eingefügt | 2017/5-20 |
+| 03.05.2017 | 01.08.2017 | § 28 Abs. 5 | eingefügt | 2017/5-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -362,6 +369,8 @@ Dr. Grünenfelder
 | § 15 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 15a | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 16 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
+| § 16 Abs. 1 | 03.05.2017 | 01.08.2017 | geändert | 2017/5-20 |
+| § 16 Abs. 2 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-20 |
 | § 17 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 18 Abs. 1 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
 | § 18 Abs. 2 | 20.05.2015 | 01.08.2015 | geändert | 2015/3-16 |
@@ -386,6 +395,7 @@ Dr. Grünenfelder
 | § 28 Abs. 2 | 20.05.2015 | 01.08.2015 | aufgehoben | 2015/3-16 |
 | § 28 Abs. 3 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
 | § 28 Abs. 4 | 20.05.2015 | 01.08.2015 | eingefügt | 2015/3-16 |
+| § 28 Abs. 5 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-20 |
 
 [^1]: SAR 422.200
 [^2]: SAR 423.120
