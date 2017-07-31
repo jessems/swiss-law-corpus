@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.31"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/129746/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/129749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23081"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ a. die Aufsicht über die berufliche Grundbildung einschliesslich der
 Berufsvorbereitungsjahre und über die höheren Fachschulen, soweit
 diese eidgenössisch anerkannte Bildungsgänge anbieten,
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 1
 
@@ -129,7 +129,7 @@ diese selbst anbieten oder durch Dritte anbieten lassen.
 2 Der Kanton kann in besonderen Fällen Berufsvorbereitungsjahre
 selbst anbieten oder Dritte mittels Leistungsvereinbarung damit beauftragen.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 3
 
@@ -222,7 +222,7 @@ vertritt diese nach aussen.
 oder ein Prorektor als Stellvertretung bilden die Schulleitung. Sie
 erhalten eine angemessene Stundenentlastung für ihre Tätigkeit in der
 Schulleitung.
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 5
 
@@ -310,7 +310,7 @@ das Nähere.
 fassen in der Regel je 20 Unterrichtswochen.
 a. Schuljahr
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 7
 
@@ -400,7 +400,7 @@ Verordnung nichts Abweichendes regelt.
 3 Der Kanton kann Dritte mittels Leistungsvereinbarung beauftragen, Berufsmaturitätsunterricht anzubieten. Die Bestimmungen über
 nichtkantonale Berufsfachschulen gelten sinngemäss.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 9
 
@@ -482,7 +482,7 @@ eine Einschätzung nach pflichtgemässem Ermessen vor.
 unterbleibt oder dass eine rechtskräftige Beitragserhebung unvollständig ist, wird mit Busse bis zur doppelten Höhe des pflichtigen Beitrages
 bestraft.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 11
 
@@ -545,19 +545,14 @@ a. daran ein besonderes öffentliches Interesse besteht, namentlich die
 Bildungsangebote einem Bedürfnis der Arbeitswelt entsprechen
 und sie von längerfristigem Nutzen sind, und
 b. die Kurse andernfalls nicht ausreichend angeboten würden.
-§ 32.19 1 Der Kanton kann Angebote der allgemeinen Weiterbil- Allgemeine
+§ 32.26 1 Der Kanton kann Angebote der allgemeinen Weiterbil- Allgemeine
 Weiterbildung
 dung führen.
-2 Er kann Angebote Dritter mittels Leistungsvereinbarung finanziell unterstützen, wenn
-a. daran ein besonderes öffentliches Interesse besteht und
-b. die Angebote andernfalls nicht ausreichend bereitgestellt würden.
+2 Die Kosten für Weiterbildungsangebote, an denen kein besonderes öffentliches Interesse besteht, müssen durch die Kursgelder vollständig gedeckt werden.
 3 Ein besonderes öffentliches Interesse besteht insbesondere an
 Angeboten, die der Integration von Personen in die Berufs- und
 Arbeitswelt und die Gesellschaft dienen oder aus andern Gründen von
 erheblicher gesellschaftlicher Bedeutung sind.
-4 Die Kosten für Weiterbildungsangebote staatlicher Schulen, an
-denen kein besonderes öffentliches Interesse gemäss Abs. 3 besteht,
-müssen durch die Kursgelder vollständig gedeckt werden.
 § 33.19 Der Kanton kann Massnahmen zur Förderung der In- Massnahmen
 anspruchnahme von Weiterbildungsangeboten gemäss §§ 31 und 32
 ergreifen oder unterstützen.
@@ -568,8 +563,10 @@ beratung gemäss Art. 49–51 BBG durch. Die Stadt Zürich kann diese
 Leistungen für ihr Gebiet selbst anbieten.
 2 Der Kanton stellt ein bedarfsgerechtes regionales Angebot an
 Beratung und Information sicher.
-
-1. 1. 17 - 95
+§ 34 a.23 1 Die Gemeinden tragen 40% der Kosten des Kantons Gemeindefür die Durchführung der Berufs-, Studien- und Laufbahnberatung beiträge
+gemäss § 34. Ausgenommen ist die Stadt Zürich, sofern und soweit sie
+diese Leistungen auf der Grundlage einer Leistungsvereinbarung selbstständig erbringt.
+1. 10. 17 - 98
 
 13
 
@@ -577,12 +574,6 @@ Beratung und Information sicher.
 
 EG BBG
 
-Gemeindebeiträge
-
-§ 34 a.23 1 Die Gemeinden tragen 40% der Kosten des Kantons
-für die Durchführung der Berufs-, Studien- und Laufbahnberatung
-gemäss § 34. Ausgenommen ist die Stadt Zürich, sofern und soweit sie
-diese Leistungen auf der Grundlage einer Leistungsvereinbarung selbstständig erbringt.
 2 Die Umlage des Gemeindeanteils gemäss Abs. 1 auf die Gemeinden erfolgt im Verhältnis zu den Bevölkerungszahlen der Altersgruppe
 von 15 bis 30 Jahren.
 3 Die Verordnung regelt die Einzelheiten der Ermittlung der Gemeindebeiträge und das Verfahren.
@@ -614,16 +605,18 @@ e. Qualitätssicherung und Qualitätsentwicklung,
 f. die Aufsicht durch den Kanton.
 2 Die Verordnung regelt das Verfahren.
 
+B. Kostenübernahme, Kostenanteile und Subventionen
+Kostenübernahme
+und -anteile
+
+§ 36.19 1 Der Kanton trägt die ungedeckten anrechenbaren Aufwendungen des in seinem Auftrag durchgeführten Berufsfachschulund Berufsmaturitätsunterrichts.
+
 14
 
 EG BBG
 
 413.31
 
-B. Kostenübernahme, Kostenanteile und Subventionen
-§ 36.19 1 Der Kanton trägt die ungedeckten anrechenbaren Auf- Kostenwendungen des in seinem Auftrag durchgeführten Berufsfachschul- übernahme
-und -anteile
-und Berufsmaturitätsunterrichts.
 2 Unter Einrechnung der Beiträge des Bundes leistet der Kanton
 Kostenanteile bis zu 75% der anrechenbaren Aufwendungen für
 a. die fachkundige individuelle Begleitung von Lernenden in der
@@ -636,13 +629,14 @@ e. Bildungsveranstaltungen für Berufsbildnerinnen und Berufsbildner.
 3 Die Staatsbeiträge können in Form von Pauschalen ausgerichtet
 werden. Diese werden auf der Grundlage der Kostenrechnung nach
 Abs. 1 und 2 festgelegt.
+
 § 37. 1 Der Kanton kann Subventionen bis zu 75% der anrechen- Subventionen
 baren Aufwendungen leisten für:20
-a. vorbereitende Kurse für die eidgenössischen Berufsprüfungen und
-die eidgenössischen höheren Fachprüfungen gemäss § 27,
+a. vorbereitende Kurse für die eidgenössischen Berufsprüfungen
+und die eidgenössischen höheren Fachprüfungen gemäss § 27,
 b. Bildungsgänge an höheren Fachschulen und Nachdiplomstudien
 gemäss § 28,
-c. die Weiterbildung gemäss §§ 31 Abs. 2 und 32 Abs. 2 sowie Massnahmen gemäss § 33,
+c.26 die berufsorientierte Weiterbildung gemäss § 31 Abs. 2 sowie Massnahmen gemäss § 33,
 d. Angebote, Projekte und Dienstleistungen zur Entwicklung und
 Förderung der Berufsbildung und für weitere Bildungsmassnahmen,
 e. Organisationen und Einrichtungen für die interkantonale Koordination der Berufsbildung.
@@ -653,18 +647,17 @@ besonderes öffentliches Interesse besteht.19
 § 38.20 1 Der Regierungsrat kann in besonderen Fällen Investi- Beiträge an
 tionsbeiträge für bauliche Massnahmen an nichtkantonalen Schulen Investitionen
 beschliessen, insbesondere wenn auf Grund bereits geleisteter Investitionsbeiträge eine Zweckbindung gemäss Abs. 2 besteht.
+2 Beteiligt sich der Kanton massgeblich an den Investitionskosten,
+erfolgt dies unter der Auflage, dass das Gebäude oder die Anlage in
+der Regel während 25 Jahren zweckgemäss verwendet wird.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 15
 
 413.31
 
 EG BBG
-
-2 Beteiligt sich der Kanton massgeblich an den Investitionskosten,
-erfolgt dies unter der Auflage, dass das Gebäude oder die Anlage in
-der Regel während 25 Jahren zweckgemäss verwendet wird.
 
 Beiträge an
 ausserkantonale
@@ -698,14 +691,13 @@ Zeitaufwand und den entstandenen Kosten.
 4 Materialkosten und Raummieten, die bei Prüfungen zum Erwerb
 des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen,
 können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV13).
+5 Für unbegründetes Fernbleiben oder Zurücktreten von Prüfungen gemäss Abs. 4 kann eine Gebühr erhoben werden.
 
 16
 
 EG BBG
 
 413.31
-
-5 Für unbegründetes Fernbleiben oder Zurücktreten von Prüfungen gemäss Abs. 4 kann eine Gebühr erhoben werden.
 
 § 42.20 1 Für die Leistungen der Berufs-, Studien- und Laufbahn- Gebühren für
 beratung werden Gebühren von Fr. 50 bis 300 je Stunde für Beratung die Berufs-,
@@ -739,7 +731,8 @@ ganz oder teilweise erlassen.
 Besuch eines Berufsvorbereitungsjahres erfüllen, wird kein Schulgeld
 erhoben.
 3 Der Regierungsrat erlässt eine Gebührenordnung.
-1. 1. 17 - 95
+
+1. 10. 17 - 98
 
 17
 
@@ -839,7 +832,7 @@ ABl 2006, 1153.
 21 Inkrafttreten: 1. Januar 2011 (OS 66, 1).
 2
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 19
 
@@ -859,5 +852,7 @@ seit 1. August 2014.
 25 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
+26 Fassung gemäss G vom 23. Januar 2017 (OS 72, 383; ABl 2016-07-08). In Kraft
+seit 1. August 2017.
 
 20
