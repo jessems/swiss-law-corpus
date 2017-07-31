@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "453.153"
-title: "Verordnung über die Passerelle Berufsmatur – universitäre Hochschulen"
+title: "Verordnung über die Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/4632/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/4633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1289"
 format: "pdf"
 ---
@@ -12,12 +12,13 @@ format: "pdf"
 453.153
 
 Verordnung
-über die Passerelle Berufsmatur – universitäre
-Hochschulen (Passerellenverordnung)
-Vom 2. Mai 2007 (Stand 1. August 2016)
+über die Passerelle Berufsmaturität/Fachmaturität –
+universitäre Hochschulen * (Passerellenverordnung)
+Vom 2. Mai 2007 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 34 Abs. 1 und 40 Abs. 2 des Dekrets über die Mittelschulen (Mit telschuldekret) vom 20. Oktober 2009 1), *
+gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 34 Abs.
+1 und 40 Abs. 2 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2), *
 beschliesst:
 
 1. Allgemeines
@@ -29,21 +30,18 @@ Aargauischen Maturitätsschule für Erwachsene.
 § 2
 Ausbildungszweck
 1
-Die Passerellenausbildung bezweckt, Personen mit Berufsmaturitätsausweisen den
-Zugang an die universitären Hochschulen zu ermöglichen.
+Die Passerellenausbildung bezweckt, Inhaberinnen oder Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten
+Fachmaturitätszeugnisses den Zugang an die universitären Hochschulen zu ermöglichen. *
 
 2. Vorbereitungskurs
 § 3
 Form, Dauer und Fächer
 1
 Der Vorbereitungskurs wird als zweisemestriger Jahreskurs durchgeführt.
-2
-Er umfasst 540 Lektionen in den im Anhang aufgeführten Fächern.
-3
-Als Fremdsprache wird Englisch angeboten. Die Schulleitung entscheidet jeweils,
-ob zusätzlich auch Französisch angeboten wird.
 1)
+2)
 
+SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
@@ -52,15 +50,22 @@ AGS 2007 S. 75
 1
 
 453.153
+2
+
+Er umfasst 540 Lektionen in den im Anhang aufgeführten Fächern.
+Als Fremdsprache wird Englisch angeboten. Die Schulleitung entscheidet jeweils,
+ob zusätzlich auch Französisch angeboten wird.
+3
+
 § 4
 Unterrichtsinhalte
 1
-Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen in den jeweils aktuellen Richtlinien zur Passerelle Berufsmatur – universitäre
-Hochschulen der Schweizerischen Maturitätskommission 1).
+Die Unterrichtsinhalte in den einzelnen Fächern orientieren sich an den Bildungszielen in den jeweils aktuellen Richtlinien zur Passerelle Berufsmaturität/Fachmaturität – universitäre Hochschulen der Schweizerischen Maturitätskommission 1). *
 § 5
 Aufnahme
 1
-In den Vorbereitungskurs wird aufgenommen, wer im Besitze eines eidgenössischen Berufsmaturitätsausweises ist und das Aufnahmegespräch mit der Schulleitung geführt hat.
+In den Vorbereitungskurs wird aufgenommen, wer im Besitze eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten
+Fachmaturitätszeugnisses ist und das Aufnahmegespräch mit der Schulleitung geführt hat. *
 2
 Die Schulleitung entscheidet im Rahmen der verfügbaren Plätze in der Reihenfolge
 der Anmeldungen über die Aufnahme in den Vorbereitungskurs.
@@ -76,19 +81,10 @@ Prüfungsinhalt und Prüfungsverfahren
 Bezüglich Prüfungsfächer, Ziele und Inhalte der Prüfungen, Art und Dauer der Prüfungen, erlaubte Hilfsmittel, Beurteilungskriterien, Notengebung, Punktzahl und
 Notengewichtung, Bestehensnormen sowie Wiederholung der Prüfung gelten die
 Bestimmungen des Reglements über die Ergänzungsprüfung für die Zulassung von
-Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den
-universitären Hochschulen vom 17. März 2011 der Schweizerischen Konferenz der
-kantonalen Erziehungsdirektoren (EDK) 2) und die darauf gestützten Richtlinien der
-Schweizerischen Maturitätskommission. *
+Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder
+eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen vom 17. März 2011 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) 2) und die darauf gestützten Richtlinien der Schweizerischen Maturitätskommission. *
 1bis
 Bezüglich Sanktionen, Prüfungsentscheid, Zeugnis sowie Ausnahmeregelung, namentlich zugunsten von Menschen mit Behinderungen, gelten sinngemäss die Bestimmungen der Verordnung über die Promotion und die Maturität an den Mittelschulen (Maturitätsverordnung) vom 23. Juni 1999 3). *
-2
-Die Prüfung findet am Ende des Kurses als Gesamtprüfung statt.
-§ 8
-Zuständigkeiten betreffend Durchführung der Prüfungen *
-1
-Die Durchführung der Prüfung obliegt der Schulleitung.
-
 1)
 
 2)
@@ -103,6 +99,13 @@ SAR 423.152
 453.153
 2
 
+Die Prüfung findet am Ende des Kurses als Gesamtprüfung statt.
+
+§ 8
+Zuständigkeiten betreffend Durchführung der Prüfungen *
+1
+Die Durchführung der Prüfung obliegt der Schulleitung.
+2
 Sie bezeichnet die Examinatorinnen und Examinatoren, die Expertinnen und Experten sowie die Redaktorinnen und Redaktoren der schriftlichen Prüfungsaufgaben.
 § 9*
 
@@ -136,18 +139,14 @@ Die Anmeldegebühr wird zurückerstattet, wenn eine Anmeldung mehr als zwei
 Monate vor Kursbeginn zurückgezogen wird oder wenn nach der Kursanmeldung
 die Berufsmaturitätsprüfung nicht bestanden wird.
 § 14
-Kursgeld
+Kostentragung *
 1
-Die Schülerinnen und Schüler haben pro Semester ein Kursgeld von Fr. 1'000.– zu
-bezahlen.
+Die Schülerinnen und Schüler haben pro Semester ein Studiengeld von Fr. 1'000.–
+zu bezahlen. *
 2
-Bei den ausserkantonalen Schülerinnen und Schülern richtet sich das zu bezahlende Kursgeld nach der Verordnung über die Schulgelder für ausserkantonale Schülerinnen und Schüler an den kantonalen Mittelschulen und Studierende an der Aargauischen Maturitätsschule für Erwachsene vom 12. Februar 1997 1).
+…*
 3
 Die Kosten für die Unterrichtsmaterialien tragen die Schülerinnen und Schüler.
-
-1)
-
-SAR 423.191
 
 3
 
@@ -194,6 +193,15 @@ Beschluss
 25.09.2013
 25.09.2013
 28.10.2015
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.08.2010
@@ -206,6 +214,15 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Ingress
@@ -218,6 +235,15 @@ Ingress
 § 12
 § 15 Abs. 1
 § 10 Abs. 3
+Erlasstitel
+Ingress
+§ 2 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 7 Abs. 1
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
 
 Änderung
 geändert
@@ -228,6 +254,15 @@ aufgehoben
 Titel geändert
 aufgehoben
 aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 aufgehoben
 
@@ -242,6 +277,15 @@ AGS 2013/7-16
 AGS 2013/7-16
 AGS 2013/7-16
 AGS 2016/3-3
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
 
 5
 
@@ -249,7 +293,13 @@ AGS 2016/3-3
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlasstitel
 Ingress
+Ingress
+§ 2 Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 1
+§ 7 Abs. 1
 § 7 Abs. 1
 § 7 Abs. 1bis
 §8
@@ -258,13 +308,22 @@ Ingress
 § 10 Abs. 3
 § 11
 § 12
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
 § 15 Abs. 1
 
 6
 
 Beschluss
+03.05.2017
 19.05.2010
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
 25.09.2013
+03.05.2017
 25.09.2013
 25.09.2013
 25.09.2013
@@ -272,11 +331,20 @@ Beschluss
 28.10.2015
 25.09.2013
 25.09.2013
+03.05.2017
+03.05.2017
+03.05.2017
 25.09.2013
 
 Inkrafttreten
+01.08.2017
 01.08.2010
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2014
+01.08.2017
 01.01.2014
 01.01.2014
 01.01.2014
@@ -284,9 +352,18 @@ Inkrafttreten
 01.08.2016
 01.01.2014
 01.01.2014
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2014
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -296,11 +373,20 @@ Titel geändert
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
+geändert
+aufgehoben
 geändert
 
 AGS Fundstelle
+AGS 2017/5-24
 AGS 2010 S. 193
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
 AGS 2013/7-16
+AGS 2017/5-24
 AGS 2013/7-16
 AGS 2013/7-16
 AGS 2013/7-16
@@ -308,6 +394,9 @@ AGS 2013/7-16
 AGS 2016/3-3
 AGS 2013/7-16
 AGS 2013/7-16
+AGS 2017/5-24
+AGS 2017/5-24
+AGS 2017/5-24
 AGS 2013/7-16
 
 453.153
