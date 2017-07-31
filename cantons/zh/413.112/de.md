@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122000/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/122001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ lich.
 nehmen mit dem Personalamt die Abfindung gemäss § 26 des Personalgesetzes2 fest.
 § 8. Der Altersrücktritt erfolgt auf Ende eines Semesters.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 Altersrücktritt
 
@@ -143,7 +143,7 @@ Reduktion der Pflichtlektionenzahl um zwei Lektionen pro Woche
 ohne Besoldungskürzung. Bei einem Teilpensum erfolgt die Reduktion
 anteilmässig.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 3
 
@@ -164,9 +164,13 @@ Stundenkonto
 § 17. 1 Lektionen, die während eines Semesters gegenüber dem
 entlöhnten Pensum fehlten oder zu einem vollen Pensum zusätzlich
 zugewiesen wurden, sind mittelfristig auszugleichen.
-2 Zu Beginn jedes Schuljahres erstellt die Schulleitung eine Bilanz
+2 Die Schulleitung ordnet die dem Stundenkonto zu belastenden
+oder gutzuschreibenden Lektionen an. Die aufgrund des Besuchs des
+Hauswirtschaftskurses durch die Schülerinnen und Schüler einer Klasse
+ausgefallenen Lektionen sind dem Stundenkonto zu belasten.16
+3 Zu Beginn jedes Schuljahres erstellt die Schulleitung eine Bilanz
 der Stundenkonti des vergangenen Schuljahres.
-3 In besonderen Fällen, insbesondere bei Auflösung des Arbeitsverhältnisses, sind die zusätzlichen oder fehlenden Stunden zu vergüten oder der Lohn ist entsprechend zu kürzen. Das Mittelschul- und
+4 In besonderen Fällen, insbesondere bei Auflösung des Arbeitsverhältnisses, sind die zusätzlichen oder fehlenden Stunden zu vergüten oder der Lohn ist entsprechend zu kürzen. Das Mittelschul- und
 Berufsbildungsamt regelt die Einzelheiten.13
 
 Zusatzlektionen
@@ -230,7 +234,7 @@ dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
 § 26. Die Schulleitungen bewilligen die dienstlichen Reisen von Auslandreisen
 Lehrpersonen ins Ausland.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 5
 
@@ -313,8 +317,10 @@ seit 1. August 2012.
 Kraft seit 1. August 2012.
 15 Fassung gemäss RRB vom 26. Oktober 2016 (OS 71, 479; ABl 2016-11-04). In
 Kraft seit 1. Januar 2017.
+16 Eingefügt durch RRB vom 7. Juni 2016 (OS 72, 386; ABl 2016-06-24). In Kraft
+seit 1. August 2017.
 2
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 7
