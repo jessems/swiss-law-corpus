@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "402.160"
 title: "Regolamento per il servizio dentario scolastico"
 lang: "it"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/112446/it"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/112451/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20843"
 format: "pdf"
 ---
@@ -76,8 +76,6 @@ Cpv. modificato dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514; preceden
 459.
 2
 
-1
-
 4Le decisioni di cui al cpv. 2 e 3 spettano - sentito il medico dentista scolastico - all’Ufficio di sanità.7
 5Contro la decisione dell’Ufficio di sanità può essere interposto reclamo ai sensi dell’art. 4 cpv. 3 della
 
@@ -130,9 +128,6 @@ Art. 8
 Dipartimento su proposta della Commissione.
 2Le cure dentarie che superano l’importo massimo di cui all’art. 2 e quelle non contemplate dalla
 convenzione tariffaria sono offerte alle famiglie previo consenso esplicito e loro fatturate direttamente.
-Prevenzione
-
-12
 
 7
 
@@ -146,11 +141,10 @@ Cpv. modificato dal R 24.8.1994; in vigore dal 1.1.1995 - BU 1994, 459.
 Art. modificato dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
 11
 Art. modificato dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
+
 12
-Nota marginale modificata dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
 
-2
-
+Prevenzione
 1Nelle scuole, le direzioni ed i docenti vegliano a che non siano venduti e consumati
 Art. 9
 dolciumi che favoriscono lo sviluppo della carie.
@@ -159,7 +153,6 @@ profilassi anticarie.
 3Il SDS può promuovere azioni di profilassi collettiva anche ad allievi delle scuole d’infanzia e degli asili
 13
 nido.
-
 Collaborazione di altre autorità
 Art. 10
 Le autorità scolastiche, i medici delegati e scolastici, nell’ambito dei loro compiti, devono
@@ -208,15 +201,13 @@ Art. 15
 residenti, nella misura prescritta dagli art. 47 e 47a della legge sulla base dei conteggi allestiti dal
 14
 Dipartimento.
-2Questi conteggi servono pure per prelevare i contributi a carico delle famiglie, secondo l’art. 7.
+12
 13
-14
 
+Nota marginale modificata dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
 Cpv. introdotto dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
-Cpv. modificato dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
 
-3
-
+2Questi conteggi servono pure per prelevare i contributi a carico delle famiglie, secondo l’art. 7.
 3Il Comune non può pretendere dallo Stato la rifusione delle somme che, per qualsiasi motivo, non ha
 
 potuto incassare dalle famiglie.
@@ -224,6 +215,8 @@ potuto incassare dalle famiglie.
 il materiale necessario alla loro attività (spazzolini, gelatine al fluoro, tovaglioli, materiale didattico ecc.)
 sono a carico dei Comuni o dei Consorzi, rispettivamente degli Istituti privati.
 Trasporti
+15
+a) organizzazione
 1Il trasporto degli allievi dalla scuola allo studio del medico dentista è organizzato dai Municipi per
 Art. 16
 le scuole elementari e dalle direzioni scolastiche per le scuole medie.
@@ -232,21 +225,43 @@ durante il trasporto, sia durante l’attesa nello studio del medico dentista. U
 all’accompagnatore è a carico del Comune.
 3Nelle scuole medie un sorvegliante può essere richiesto dal medico dentista per gruppi di 5 allievi o
 più. Un eventuale compenso al sorvegliante è a carico dello Stato.
-4Le spese di trasporto sono a carico dello Stato. Le note di spesa per gli allievi ed un solo
-accompagnatore sono trasmesse dal Municipio, rispettivamente dalla Direzione della scuola media, al
-Dipartimento entro il 31 luglio.
+4…16
+b) spese
+17
+Art. 16a 1Le spese di trasporto sono a carico dello Stato a condizione che siano adeguate e che
+nella scelta del mezzo di trasporto sia rispettato il seguente ordine di priorità:
+a) trasferimento a piedi;
+b) trasferimento con un mezzo messo a disposizione dalla scuola o dal Comune;
+c) trasferimento con il servizio di trasporto pubblico;
+d) trasferimento con un mezzo di una ditta privata.
+2Nel caso di trasferimento con un mezzo di una ditta privata il Municipio, rispettivamente la Direzione
+della scuola media, dovrà inoltrare a inizio anno scolastico all’Ufficio di sanità una lettera di
+motivazione e, salvo eccezioni autorizzate preventivamente dall’Ufficio, l’offerta delle aziende invitate in
+ossequio della procedura prevista dall’art. 10 della legge sulle commesse pubbliche del 20 febbraio
+2001 (LCPubb) con l’indicazione dell’azienda prescelta.
+3Le spese di trasporto di cui al cpv. 2 sono a carico dello Stato se preventivamente approvate
+dall’Ufficio di sanità.
+4Le note di spesa per gli allievi ed un solo accompagnatore per scuola media sono trasmesse dal
+Municipio, rispettivamente dalla Direzione della scuola media, in un unico invio, al Dipartimento entro il
+31 luglio.
 Norma finale
 1È abrogato il Regolamento del SDS del 23 febbraio 1968.
 Art. 17
 Sono inoltre abrogate le risoluzioni governative n. 7894 del 16 dicembre 1986 e n. 302 del 28 gennaio
 1987 riguardanti l’introduzione dell’assistente profilattica comunale.
-2Questo regolamento entra in vigore15 con la pubblicazione nel Bollettino ufficiale delle leggi e degli atti
+2Questo regolamento entra in vigore18 con la pubblicazione nel Bollettino ufficiale delle leggi e degli atti
 esecutivi.
 
 Pubblicato nel BU 1989, 317.
 
-15
+14
 
+Cpv. modificato dal R 26.6.2007; in vigore dal 1.9.2007 - BU 2007, 514.
+Nota marginale modificata dal R 27.6.2017; in vigore dal 1.8.2017 - BU 2017, 188.
+16
+Cpv. abrogato dal R 27.6.2017; in vigore dal 1.8.2017 - BU 2017, 188.
+17
+Art. introdotto dal R 27.6.2017; in vigore dal 1.8.2017 - BU 2017, 188.
+18
 Entrata in vigore: 15 dicembre 1989 - BU 1989, 317.
-
-4
+15
