@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/2522/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/502/versions/3104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Gymnasialbildung
 
 (GymBV)
 
-vom 19.06.2001 (Stand 01.08.2013)
+vom 19.06.2001 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -40,9 +40,9 @@ beschliesst:
 - g. Kantonsschule Sursee: Langzeitgymnasium / Kurzzeitgymnasium
 - h. Kantonsschule Willisau: Langzeitgymnasium / Kurzzeitgymnasium
 
-<sup>2</sup> Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule nicht angeboten wird.
+<sup>2</sup> Die Dienststelle Gymnasialbildung nimmt die Zuweisung des Schulstandortes vor. Die Lernenden können beim Übertritt aus der Volksschule ins Gymnasium den gewünschten Schulstandort angeben. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule nicht angeboten wird. \*
 
-<sup>3</sup> Vorbehalten bleiben in begründeten Fällen Schulortszuweisungen durch die Dienststelle Gymnasialbildung.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung.
 
@@ -593,6 +593,8 @@ G 2001 170
 | Erlass | 19.06.2001 | 01.08.2001 | Erstfassung | G 2001 170 |
 | § 1 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
 | § 1 Abs. 1 | 03.07.2012 | 01.08.2012 | geändert | G 2012 180 |
+| § 1 Abs. 2 | 27.06.2017 | 01.08.2017 | geändert | G 2017-072 |
+| § 1 Abs. 3 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
 | § 2 Abs. 2 | 27.10.2009 | 01.08.2010 | geändert | G 2009 341 |
 | § 4 | 15.04.2008 | 01.08.2008 | geändert | G 2008 162 |
 | § 5 Abs. 2 | 15.01.2008 | 20.01.2008 | geändert | G 2008 13 |
@@ -681,6 +683,8 @@ G 2001 170
 | 03.07.2012 | 01.08.2012 | § 8 Abs. 3 | geändert | G 2012 180 |
 | 03.07.2012 | 01.08.2012 | § 45a | geändert | G 2012 180 |
 | 18.12.2012 | 01.08.2013 | § 39 Abs. 2 | eingefügt | G 2012 419 |
+| 27.06.2017 | 01.08.2017 | § 1 Abs. 2 | geändert | G 2017-072 |
+| 27.06.2017 | 01.08.2017 | § 1 Abs. 3 | aufgehoben | G 2017-072 |
 
 [^1]: SRL Nr. 501
 [^2]: SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
