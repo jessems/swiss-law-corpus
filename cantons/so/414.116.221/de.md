@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.116.221"
 title: "Reglement zur Aufnahme ins Regionale Gymnasium Laufental-Thierstein"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.116.221/versions/4396/show_as_json"
+version: "2017-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.116.221/versions/4658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16203"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement zur Aufnahme ins Regionale Gymnasium Laufental-Thierstein\*
 
-Vom 09.03.2011 (Stand 01.08.2015)
+Vom 09.03.2011 (Stand 01.08.2017)
 
 Das Departement für Bildung und Kultur
 
@@ -67,7 +67,9 @@ verfügt:
 
 ###### § 6 Aufnahme nach der dritten Klasse der Sekundarschule E in die erste Klasse der gymnasialen Abteilung\*
 
-<sup>1</sup> Schüler und Schülerinnen der dritten Klasse der Sekundarschule E können für die Aufnahme in die erste Klasse der gymnasialen Abteilung das Verfahren mit Aufnahmeprüfung und Globalurteil gemäss Reglement über die Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn durchlaufen (Promotionsreglement Maturtiätsschulen [^5]).\*
+<sup>1</sup> Schüler und Schülerinnen der dritten Klasse der Sekundarschule E werden prüfungsfrei aufgenommen, wenn sie im ersten Zeugnis des dritten Sekundarschuljahres die Promotionsbedingungen erfüllen und in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) einen Notendurchschnitt von mindestens 5.20 aufweisen.\*
+
+<sup>1<sup>bis</sup></sup> Das Verfahren mit Aufnahmeprüfung und Globalurteil haben Schüler und Schülerinnen zu bestehen, welche die Voraussetzungen für die prüfungsfreie Aufnahme nicht erfüllen. Das Verfahren richtet sich nach dem Promotionsreglement Maturitätsschulen[^5].\*
 
 <sup>2</sup> …\*
 
@@ -161,6 +163,8 @@ GS 2011, 5
 | 15.06.2015 | 01.08.2015 | § 11 Abs. 1, a) | geändert | GS 2015, 25 |
 | 15.06.2015 | 01.08.2015 | § 11 Abs. 1, b) | geändert | GS 2015, 25 |
 | 15.06.2015 | 01.08.2015 | § 11 Abs. 1, c) | geändert | GS 2015, 25 |
+| 23.05.2017 | 01.08.2017 | § 6 Abs. 1 | geändert | GS 2017, 29 |
+| 23.05.2017 | 01.08.2017 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 29 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -184,6 +188,8 @@ GS 2011, 5
 | § 5 | 15.06.2015 | 01.08.2015 | aufgehoben | GS 2015, 25 |
 | § 6 | 15.06.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 25 |
 | § 6 Abs. 1 | 15.06.2015 | 01.08.2015 | geändert | GS 2015, 25 |
+| § 6 Abs. 1 | 23.05.2017 | 01.08.2017 | geändert | GS 2017, 29 |
+| § 6 Abs. 1<sup>bis</sup> | 23.05.2017 | 01.08.2017 | eingefügt | GS 2017, 29 |
 | § 6 Abs. 2 | 15.06.2015 | 01.08.2015 | aufgehoben | GS 2015, 25 |
 | § 6 Abs. 3 | 15.06.2015 | 01.08.2015 | aufgehoben | GS 2015, 25 |
 | § 6 Abs. 4 | 15.06.2015 | 01.08.2015 | geändert | GS 2015, 25 |
