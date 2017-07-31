@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/110888/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/110893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la péréquation financière et la compensation des charges (LPFC)
-du 27.11.2000 (état au 01.08.2013)
+du 27.11.2000 (état au 01.08.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 113, 3e alinéa de la Constitution cantonale1),
@@ -472,26 +472,26 @@ Les communes concernées peuvent adopter une réglementation différente.
 
 631.1
 
-Art. 24c * 4 Enseignement gymnasial de 9e année
+Art. 24c * 4 Première année de la formation gymnasiale *
 1
-Les traitements du corps enseignant affecté à l’enseignement gymnasial de 9 e
-année sont financés conformément à l’article 24.
+Les traitements du corps enseignant affecté à la première année de la
+formation gymnasiale sont financés conformément à l’article 24. *
 2
 
-Si un ou une enfant suit l’enseignement gymnasial de 9 e année au gymnase,
-la commune de domicile verse au canton une participation aux frais de
-traitement correspondant à 50 pour cent des coûts par élève afférents aux
-traitements du corps enseignant calculés sur une moyenne de toutes les
-classes gymnasiales de 9e année.
+Si un ou une enfant suit la première année de la formation gymnasiale au
+gymnase, la commune de domicile verse au canton une participation aux frais
+de traitement correspondant à 50 pour cent des coûts par élève afférents aux
+traitements du corps enseignant calculés sur la moyenne de toutes les classes
+de première année de la formation gymnasiale gérées dans des gymnases. *
 3
 
-Si l’enseignement gymnasial de 9e année est dispensé dans un établissement
-communal de la scolarité obligatoire, la commune prend en charge les coûts
-d’exploitation et d’infrastructure de l’école.
+Si la première année de la formation gymnasiale est dispensée dans un
+établissement communal de la scolarité obligatoire, la commune prend en
+charge les coûts d’exploitation et d’infrastructure de l’école. *
 4
 
-Si un ou une enfant suit l’enseignement gymnasial de 9 e année au gymnase,
-la commune de domicile
+Si un ou une enfant suit la première année de la formation gymnasiale au
+gymnase, la commune de domicile *
 a
 
 b
@@ -1390,12 +1390,12 @@ conformément à l‘article 62 LR ne constituent pas un transfert de charges et
 sont par conséquent pas prises en compte dans le bilan global.
 
 25
-Berne, le 27 novembre 2000
+Berne, le 10 juin 2014
 
 631.1
 Au nom du Grand Conseil,
-la présidente: Keller-Beutler
-le chancelier: Nuspliger
+la présidente: Struchen
+le secrétaire général: Trees
 
 ACE no 2160 du 4 juillet 2001:
 Entrée en vigueurle 1er octobre 2001:
@@ -1667,6 +1667,11 @@ Décision
 23.09.2012
 23.09.2012
 23.09.2012
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 
 631.1
 Entrée en
@@ -1709,6 +1714,11 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -1754,6 +1764,11 @@ Art. 24b al. 1
 Art. 34 al. 2
 Art. 34 al. 3
 Art. 35a
+Art. 24c
+Art. 24c al. 1
+Art. 24c al. 2
+Art. 24c al. 3
+Art. 24c al. 4
 
 introduit
 modifié
@@ -1793,6 +1808,11 @@ modifié
 modifié
 modifié
 introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
 
 11-105
 11-105
@@ -1832,6 +1852,11 @@ introduit
 12-83
 12-83
 12-83
+15-12
+15-12
+15-12
+15-12
+15-12
 
 631.1
 
@@ -1877,12 +1902,12 @@ Art. 24a
 Art. 24b
 Art. 24b al. 1
 Art. 24c
+Art. 24c
+Art. 24c al. 1
+Art. 24c al. 2
+Art. 24c al. 3
+Art. 24c al. 4
 Art. 24d
-Art. 24e
-Art. 24f
-Art. 25
-Art. 25 al. 1
-Art. 26
 
 27.11.2000
 01.02.2011
@@ -1919,12 +1944,12 @@ Art. 26
 01.02.2011
 21.03.2012
 01.02.2011
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 01.02.2011
-01.02.2011
-01.02.2011
-25.06.2003
-25.06.2003
-28.11.2006
 
 Entrée en
 vigueur
@@ -1963,12 +1988,12 @@ vigueur
 01.08.2012
 01.08.2013
 01.08.2012
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2012
-01.08.2012
-01.08.2012
-01.07.2004
-01.07.2004
-01.01.2008
 
 Modification
 
@@ -2009,12 +2034,12 @@ introduit
 introduit
 modifié
 introduit
-introduit
-introduit
-introduit
 titre modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+introduit
 
 01-48
 11-105
@@ -2051,12 +2076,12 @@ abrogé
 11-105
 12-61
 11-105
+15-12
+15-12
+15-12
+15-12
+15-12
 11-105
-11-105
-11-105
-04-25
-04-25
-07-84
 
 29
 
@@ -2066,6 +2091,11 @@ Elément
 
 Décision
 
+Art. 24e
+Art. 24f
+Art. 25
+Art. 25 al. 1
+Art. 26
 Art. 27
 Art. 28 al. 1
 Art. 29a
@@ -2105,6 +2135,11 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+01.02.2011
+01.02.2011
+25.06.2003
+25.06.2003
+28.11.2006
 28.11.2006
 27.11.2008
 01.02.2011
@@ -2146,6 +2181,11 @@ Annexe 1
 
 Entrée en
 vigueur
+01.08.2012
+01.08.2012
+01.07.2004
+01.07.2004
+01.01.2008
 01.01.2008
 01.01.2010
 01.01.2012
@@ -2182,13 +2222,18 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2008
-01.01.2012
 01.08.2012
+01.01.2012
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+titre modifié
+modifié
+abrogé
 abrogé
 modifié
 introduit
@@ -2228,6 +2273,11 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+11-105
+11-105
+04-25
+04-25
+07-84
 07-85
 09-62
 11-105

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/110888/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/110893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den Finanz- und Lastenausgleich (FILAG)
-vom 27.11.2000 (Stand 01.08.2013)
+vom 27.11.2000 (Stand 01.08.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 113 Absatz 3 der Kantonsverfassung1),
@@ -410,18 +410,18 @@ Schulinfrastruktur. Der Kanton erhebt diese Kosten periodisch neu.
 
 Die beteiligten Gemeinden können abweichende Regelungen vereinbaren.
 
-Art. 24c * 4 Gymnasialer Unterricht im 9. Schuljahr
+Art. 24c * 4. Erstes Jahr des gymnasialen Bildungsgangs *
 1
-Die Lehrergehälter für den gymnasialen Unterricht im 9. Schuljahr werden gemäss Artikel 24 finanziert.
+Die Lehrergehälter für das erste Jahr des gymnasialen Bildungsgangs werden
+gemäss Artikel 24 finanziert. *
 2
 
-Besucht ein Kind den gymnasialen Unterricht im 9. Schuljahr in der Quartaklasse eines Gymnasiums, entrichtet die Wohnsitzgemeinde dem Kanton einen
-Gehaltskostenbeitrag von 50 Prozent der pro Schüler im Durchschnitt aller
-Quartaklassen anfallenden Aufwendungen für die Lehrergehälter.
+Besucht ein Kind das erste Jahr des gymnasialen Bildungsgangs in der Quartaklasse eines Gymnasiums, entrichtet die Wohnsitzgemeinde dem Kanton
+einen Gehaltskostenbeitrag von 50 Prozent der pro Schüler im Durchschnitt aller Quartaklassen anfallenden Aufwendungen für die Lehrergehälter. *
 3
 
-Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen
-angeboten, trägt die Gemeinde die Kosten für den Schulbetrieb und die Schulinfrastruktur.
+Wird das erste Jahr des gymnasialen Bildungsgangs an kommunalen Volksschulen angeboten, trägt die Gemeinde die Kosten für den Schulbetrieb und
+die Schulinfrastruktur. *
 
 9
 
@@ -429,7 +429,8 @@ angeboten, trägt die Gemeinde die Kosten für den Schulbetrieb und die Schulinf
 
 4
 
-Besucht ein Kind den gymnasialen Unterricht im 9. Schuljahr in der Quartaklasse eines Gymnasiums,
+Besucht ein Kind das erste Jahr des gymnasialen Bildungsgangs» in der
+Quartaklasse eines Gymnasiums, *
 a
 
 b
@@ -1202,11 +1203,11 @@ des Voranschlags zuständig.
 Die Kantonsbeiträge an Agglomerationsprojekte gemäss Artikel 62 SG stellen keine Lastenverschiebung dar und werden deshalb nicht in die Globalbilanz
 aufgenommen.
 
-Bern, 27. November 2000
+Bern, 10. Juni 2014
 
 Im Namen des Grossen Rates
-Die Präsidentin: Keller-Beutler
-Der Staatsschreiber: Nuspliger
+Die Präsidentin: Struchen
+Der Generalsekretär: Trees
 
 RRB Nr. 2160 vom 4. Juli 2001:
 Inkraftsetzung auf den 1. Oktober 2001:
@@ -1478,6 +1479,11 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 
 631.1
 Inkrafttreten
@@ -1518,6 +1524,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Art. 22
@@ -1557,6 +1568,11 @@ Art. 24b Abs. 1
 Art. 34 Abs. 2
 Art. 34 Abs. 3
 Art. 35a
+Art. 24c
+Art. 24c Abs. 1
+Art. 24c Abs. 2
+Art. 24c Abs. 3
+Art. 24c Abs. 4
 
 Änderung
 geändert
@@ -1596,6 +1612,11 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-105
@@ -1635,6 +1656,11 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+15-12
+15-12
+15-12
+15-12
+15-12
 
 631.1
 
@@ -1677,13 +1703,13 @@ Art. 24a
 Art. 24b
 Art. 24b Abs. 1
 Art. 24c
+Art. 24c
+Art. 24c Abs. 1
+Art. 24c Abs. 2
+Art. 24c Abs. 3
+Art. 24c Abs. 4
 Art. 24d
 Art. 24e
-Art. 24f
-Art. 25
-Art. 25 Abs. 1
-Art. 26
-Art. 27
 
 Beschluss
 27.11.2000
@@ -1721,13 +1747,13 @@ Beschluss
 01.02.2011
 21.03.2012
 01.02.2011
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 01.02.2011
 01.02.2011
-01.02.2011
-25.06.2003
-25.06.2003
-28.11.2006
-28.11.2006
 
 Inkrafttreten
 01.10.2001
@@ -1765,13 +1791,13 @@ Inkrafttreten
 01.08.2012
 01.08.2013
 01.08.2012
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2012
 01.08.2012
-01.08.2012
-01.07.2004
-01.07.2004
-01.01.2008
-01.01.2008
 
 Änderung
 Erstfassung
@@ -1809,13 +1835,13 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
 Titel geändert
 geändert
-aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 01-48
@@ -1853,16 +1879,21 @@ BAG-Fundstelle
 11-105
 12-61
 11-105
+15-12
+15-12
+15-12
+15-12
+15-12
 11-105
 11-105
-11-105
-04-25
-04-25
-07-84
-07-85
 
 27
 Element
+Art. 24f
+Art. 25
+Art. 25 Abs. 1
+Art. 26
+Art. 27
 Art. 28 Abs. 1
 Art. 29a
 Art. 29b
@@ -1903,6 +1934,11 @@ Anhang 1
 
 631.1
 Beschluss
+01.02.2011
+25.06.2003
+25.06.2003
+28.11.2006
+28.11.2006
 27.11.2008
 01.02.2011
 01.02.2011
@@ -1942,6 +1978,11 @@ Beschluss
 01.02.2011
 
 Inkrafttreten
+01.08.2012
+01.07.2004
+01.07.2004
+01.01.2008
+01.01.2008
 01.01.2010
 01.01.2012
 01.01.2012
@@ -1977,10 +2018,15 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2008
-01.01.2012
 01.08.2012
+01.01.2012
 
 Änderung
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -2020,6 +2066,11 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-105
+04-25
+04-25
+07-84
+07-85
 09-62
 11-105
 11-105
