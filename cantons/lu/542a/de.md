@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542a"
 title: "Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/2874/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542a/versions/3109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9873"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern
 
-vom 29.06.2016 (Stand 01.08.2016)
+vom 29.06.2016 (Stand 01.08.2017)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -190,7 +190,7 @@ beschliesst:
 
 ###### § 27 Sozialkompetenz
 
-<sup>1</sup> Jeder Masterstudiengang beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem mindestens 2 und maximal 6 Credits zu erwerben sind.
+<sup>1</sup> Jeder Masterstudiengang beinhaltet den Bereich «Erweiterung der Sozialkompetenz», in dem mindestens 2 und maximal 6 Credits zu erwerben sind. Interfakultäre Studiengänge können von dieser Regelung abweichen. Einzelheiten werden in den Wegleitungen geregelt. \*
 
 # 6 Studienleistungen, Credits und Prüfungen
 
@@ -218,10 +218,10 @@ beschliesst:
 
 <sup>1</sup> Den einzelnen Lehrveranstaltungen, Prüfungen und Abschlussarbeiten werden wie folgt Credits zugeteilt:
 
-- a. Vorlesung mit benoteter Prüfung: 2 Credits. Bei geringerem Umfang des Arbeitsaufwandes kann 1 Credit zugeteilt werden.
-- b. Kolloquialvorlesung mit benoteter Prüfung: 3 Credits.
-- c. Benotetes oder unbenotetes Proseminar / Hauptseminar / Methodenseminar / Masterseminar: 4 Credits.
-- d. Proseminararbeit: 4 Credits, Hauptseminararbeit: 6 Credits, Methodenseminararbeit: 4 Credits, Masterseminararbeit: 6 Credits.
+- a. \* Vorlesung mit benoteter Prüfung: 2 Credits. Bei geringerem Umfang des Arbeitsaufwands kann 1 Credit zugeteilt werden.
+- b. \* Kolloquialvorlesung mit benoteter Prüfung: 3 Credits
+- c. \* Benotetes oder unbenotetes Proseminar / Hauptseminar / Methodenseminar / Masterseminar: 4 Credits
+- d. \* Proseminararbeit: 4 Credits, Hauptseminararbeit: 6 Credits, Methodenseminararbeit: 4 Credits, Masterseminararbeit: 6 Credits
 - e. Die Credit-Zuteilung für andere Arten von Lehrveranstaltungen und Studienleistungen (z.B. Kolloquien, Übungen, Sprachkurse, Exkursionen) wird an geeigneter Stelle bekannt gegeben oder (z.B. im Fall von Praktika und des Besuchs von Fachtagungen) in Absprache mit der betreffenden Fachprofessorin oder dem betreffenden Fachprofessor geklärt.
 - f. Der Besuch von Fachtagungen und Vortragsreihen wird einer Vorlesung gleichgesetzt, sofern eine entsprechende Bestätigung der Äquivalenz des Aufwands durch eine Dozentin oder einen Dozenten erfolgt.
 - g. Bachelorarbeit: 25 Credits
@@ -231,7 +231,7 @@ beschliesst:
 - k. Mündliche Masterprüfung: 10 Credits
 - l. Schriftliche Masterprüfung: 5 Credits
 
-<sup>2</sup> Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind.
+<sup>2</sup> Diese Zuteilung gilt für alle Studiengänge der Fakultät, sofern sie nicht in eigenen Verordnungen geregelt sind. Die Creditzuteilung kann bei Studienleistungen (Lehrveranstaltungen, Prüfungen und Abschlussarbeiten), welche in interfakultären Studiengängen an anderen Fakultäten erworben werden, abweichen und ist den Wegleitungen geregelt. \*
 
 ###### § 31 Leistungsnachweise
 
@@ -274,7 +274,7 @@ beschliesst:
 
 <sup>1</sup> Bestandene Vorlesungsprüfungen oder Seminarveranstaltungen können nicht wiederholt werden.
 
-<sup>2</sup> Bei Nichtbestehen des ersten Versuches einer Vorlesungsprüfung muss die Kandidatin oder der Kandidat zum nächstmöglichen Termin zu einer Wiederholungsprüfung (zweiter Versuch) antreten. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Wird auch der zweite Versuch mit einer Note kleiner als 4 bewertet, gilt die Vorlesung als nicht bestanden. Eine Wiederholung der gleichen Vorlesung ist möglich, sofern diese zu einem späteren Zeitpunkt noch einmal angeboten wird und nicht der in § 35 beschriebene Sachverhalt eines Studienausschlusses vorliegt. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Vorlesung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden.
+<sup>2</sup> Bei Nichtbestehen des ersten Versuchs einer Vorlesungsprüfung muss die Kandidatin oder der Kandidat zum nächstmöglichen Termin zu einer Wiederholungsprüfung (zweiter Versuch) antreten. Es besteht kein Anspruch auf eine unmittelbare Wiederholung. Wird auch der zweite Versuch mit einer Note kleiner als 4 bewertet, gilt die Vorlesung als nicht bestanden. Eine Wiederholung der gleichen Vorlesung ist möglich, sofern diese zu einem späteren Zeitpunkt noch einmal angeboten wird und nicht der in § 35 beschriebene Sachverhalt eines Studienausschlusses vorliegt. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Vorlesung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden. \*
 
 <sup>3</sup> Eine Wiederholung einer nicht bestandenen Seminarveranstaltung ist möglich, sofern diese zu einem späteren Zeitpunkt noch einmal angeboten wird. Falls sie nicht angeboten wird, kann sie durch eine äquivalente Seminarveranstaltung, d. h. im Sinne der jeweiligen Wegleitungen, ersetzt werden.
 
@@ -323,13 +323,13 @@ beschliesst:
 
 <sup>1</sup> Funktion: Das Bachelorverfahren bildet den Abschluss des Bachelorstudiums. Es gibt Auskunft darüber, ob alle für den Bachelorabschluss notwendigen inhaltlichen Kenntnisse, methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
-<sup>2</sup> Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen Bachelorprüfung und der schriftlichen Bachelorprüfung. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden. Die Bachelorarbeit bildet den ersten Teil des Bachelorverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in Wegleitungen geregelt.
+<sup>2</sup> Prüfungsmodalitäten: Das Bachelorverfahren besteht aus einer schriftlichen Bachelorarbeit, der mündlichen Bachelorprüfung und der schriftlichen Bachelorprüfung. Die Prüfungsbestandteile für integrierte Studiengänge können in Wegleitungen abweichend geregelt werden. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraums absolviert werden. Die Bachelorarbeit bildet den ersten Teil des Bachelorverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen sind in Wegleitungen geregelt. \*
 
 ###### § 41 Masterverfahren
 
 <sup>1</sup> Funktion: Das Masterverfahren bildet den Abschluss des Masterstudiums. Es gibt Auskunft darüber, ob alle für den Masterabschluss notwendigen inhaltlichen Kenntnisse, methodischen Fähigkeiten sowie generischen Kompetenzen erworben worden sind.
 
-<sup>2</sup> Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische, Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraumes absolviert werden. Die Masterarbeit bildet den ersten Teil des Masterverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen geregelt.
+<sup>2</sup> Prüfungsmodalitäten: Das Masterverfahren in den Fächerstudiengängen besteht aus einer schriftlichen Masterarbeit, der mündlichen Masterprüfung und der schriftlichen Masterprüfung. Die Prüfungsbestandteile für integrierte, spezialisierte, fachspezifische, Joint-Degree- und Double-Degree-Studiengänge werden in den Wegleitungen geregelt. Die einzelnen Bestandteile des Verfahrens können nicht getrennt, sondern nur innerhalb eines Prüfungszeitraums absolviert werden. Die Masterarbeit bildet den ersten Teil des Masterverfahrens. Zulassungsbedingungen, Anmeldeverfahren, Abläufe und die detaillierten Prüfungsleistungen werden in den Wegleitungen geregelt. \*
 
 ###### § 42 Bestehen, Nichtbestehen und Wiederholung des Verfahrens
 
@@ -377,7 +377,7 @@ beschliesst:
   -  sechs benotete Seminararbeiten, jeweils einfach gewichtet: 6⁄20
   -  Bachelorarbeit, zehnfach gewichtet: 10⁄20
   -  mündliche Bachelorprüfung, zweifach gewichtet: 2⁄20
-  -  schriftliche Bachelorprüfung, zweifach gewichtet: 2⁄20
+  -  schriftliche oder zweite mündliche Bachelorprüfung, zweifach gewichtet: 2⁄20
 - b. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
 <sup>2</sup> Masterabschluss:
@@ -388,21 +388,43 @@ beschliesst:
   -  Masterarbeit, zehnfach gewichtet: 10⁄21
   -  mündliche Masterprüfung im Major, vierfach gewichtet: 4⁄21
   -  schriftliche Masterprüfung im Minor, zweifach gewichtet: 2⁄21
-- b. Bei den integrierten Studiengängen Gesellschafts- und Kommunikationswissenschaften sowie Weltgesellschaft und Weltpolitik errechnet sich die Gesamtnote wie folgt:
+- b. \* Beim integrierten Studiengang Gesellschafts- und Kommunikationswissenschaften errechnet sich die Gesamtnote wie folgt:
   -  zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4⁄20
   -  eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
   -  Masterarbeit, zehnfach gewichtet: 10⁄20
   -  mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+- b<sup>bis</sup>. \* Beim integrierten Studiengang Weltgesellschaft und Weltpolitik errechnet sich die Gesamtnote wie folgt, je nach Schwerpunktfächern und den Angaben auf dem Anmeldeformular zum Masterabschlussverfahren:
+  -  Beide Schwerpunktfächer sind Fächer der KSF:
+  -  zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
+  -  eine benotete Forschungsarbeit, zweifach gewichtet: 2⁄20
+  -  Masterarbeit, zehnfach gewichtet: 10⁄20
+  -  mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+  -  Masterarbeit im Schwerpunktfach Rechtswissenschaft:
+  -  zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
+  -  eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+  -  Masterarbeit, fünffach gewichtet: 5/20
+  -  an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, fünffach gewichtet: 5/20
+  -  mündliche Masterprüfung, vierfach gewichtet: 4/20
+  -  Masterprüfung im Schwerpunktfach Rechtswissenschaft:
+  -  zwei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 4/20
+  -  eine benotete Forschungsarbeit, zweifach gewichtet: 2/20
+  -  Masterarbeit, zehnfach gewichtet: 10/20
+  -  an der Rechtswissenschaftlichen Fakultät geleistete Veranstaltungen, vierfach gewichtet: 4/20
 - c. Beim integrierten Studiengang Kulturwissenschaften errechnet sich die Gesamtnote wie folgt:
-  -  drei benotete Masterseminararbeiten, zweifach gewichtet: 6⁄20
+  -  drei benotete Masterseminararbeiten, jeweils zweifach gewichtet: 6⁄20
   -  Masterarbeit, zehnfach gewichtet: 10⁄20
   -  mündliche Masterprüfung, vierfach gewichtet: 4⁄20
 - d. Beim fachspezifischen Studiengang Soziologie errechnet sich die Gesamtnote wie folgt:
   -  eine benotete Masterseminararbeit aus dem Modul Methoden oder Theorien, zweifach gewichtet: 2⁄20
-  -  zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, je einfach gewichtet: 2⁄20
+  -  zwei benotete Forschungsarbeiten aus dem Modul Forschungspraxis, jeweils einfach gewichtet: 2⁄20
   -  eine benotete Masterseminararbeit aus dem sozialwissenschaftlichen Schwerpunktmodul, zweifach gewichtet: 2⁄20
   -  Masterarbeit, zehnfach gewichtet: 10⁄20
   -  mündliche Masterprüfung, vierfach gewichtet: 4⁄20
+- d<sup>bis</sup>. \* Beim integrierten Studiengang Philosophy, Politics and Economics errechnet sich die Gesamtnote wie folgt:
+  -  eine benotete Masterseminararbeit im Modul Philosophie, zweifach gewichtet: 2/12
+  -  eine benotete Masterseminararbeit im Modul Politikwissenschaft, zweifach gewichtet: 2/12
+  -  zwei benotete Vorlesungsprüfungen im Modul Ökonomie, jeweils einfach gewichtet: 2/12
+  -  Masterarbeit sechsfach gewichtet: 6/12
 - e. Bei spezialisierten, fachspezifischen, Joint-Degree- und Double-Degree-Studiengängen wird die Zusammensetzung der Gesamtnote in den jeweiligen Verordnungen festgelegt.
 - f. Sind extern erbrachte Studienleistungen anzurechnen, legt der Prüfungsausschuss die Zusammensetzung der Gesamtnote fest.
 
@@ -414,7 +436,7 @@ beschliesst:
 
 <sup>3</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent einen Diplomzusatz ausgestellt. Dieser enthält detaillierte Angaben zum absolvierten Studium und zu den in den Prüfungen, den Seminarveranstaltungen und den Arbeiten erzielten Einzelbewertungen.
 
-###### § 48 Abschlusszeugnisse und Zeugniszusatz
+###### § 48 Abschlusszeugnis und Zeugniszusatz \*
 
 <sup>1</sup> Studierende anderer Fakultäten und Universitäten erhalten beim erfolgreichen Abschluss eines Minors an der Fakultät ein Abschlusszeugnis.
 
@@ -426,11 +448,11 @@ beschliesst:
 
 <sup>1</sup>
 
-- a. Bei einem Durchschnitt von 5,75–6,00: summa cum laude,
-- b. Bei einem Durchschnitt von 5,25–5,74: insigni cum laude,
-- c. Bei einem Durchschnitt von 4,75–5,24: magna cum laude,
-- d. Bei einem Durchschnitt von 4,25–4,74: cum laude,
-- e. Bei einem Durchschnitt von 4,00–4,24: rite.
+- a. \* Bei einem Durchschnitt von 5.75–6.00: summa cum laude,
+- b. \* Bei einem Durchschnitt von 5.25–5.74: insigni cum laude,
+- c. \* Bei einem Durchschnitt von 4.75–5.24: magna cum laude,
+- d. \* Bei einem Durchschnitt von 4.25–4.74: cum laude,
+- e. \* Bei einem Durchschnitt von 4.00–4.24: rite.
 
 # 9 Schlussbestimmungen
 
@@ -456,7 +478,9 @@ beschliesst:
 
 <sup>3</sup> Vor dem 1. August 2016 begonnene Studien werden unter den Bestimmungen der Studien- und Prüfungsordnung der Fakultät II für Kultur- und Sozialwissenschaften vom 26. Januar 2011, inklusive Änderungen vom 25. April 2012, weitergeführt und beendet.
 
-<sup>4</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden.
+<sup>4</sup> Die Änderung vom 28. Juni 2017 gilt für Studienbeginn ab 1. August 2017. Zulassungen zum Masterstudiengang Philosophy, Politics and Economics sind ab dem 1. August 2018 möglich. \*
+
+<sup>5</sup> Teilzeitstudierenden können Ausnahmen erlaubt werden. \*
 
 ###### § 54 Inkrafttreten
 
@@ -469,12 +493,58 @@ G 2016 127
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.08.2016 | Erstfassung | G 2016 127 |
+| § 27 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 30 Abs. 1, a. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 30 Abs. 1, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 30 Abs. 1, c. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 30 Abs. 1, d. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 30 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 34 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 40 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 41 Abs. 2 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 1, a., 4. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 2, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 2, b<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
+| § 46 Abs. 2, c., 1. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 2, d., 2. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 46 Abs. 2, d<sup>bis</sup>. | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
+| § 48 | 28.06.2017 | 01.08.2017 | Titel geändert | G 2017-077 |
+| § 49 Abs. 1, a. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 49 Abs. 1, b. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 49 Abs. 1, c. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 49 Abs. 1, d. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 49 Abs. 1, e. | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 53 Abs. 4 | 28.06.2017 | 01.08.2017 | geändert | G 2017-077 |
+| § 53 Abs. 5 | 28.06.2017 | 01.08.2017 | eingefügt | G 2017-077 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 29.06.2016 | 01.08.2016 | Erlass | Erstfassung | G 2016 127 |
+| 28.06.2017 | 01.08.2017 | § 27 Abs. 1 | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 30 Abs. 1, a. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 30 Abs. 1, b. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 30 Abs. 1, c. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 30 Abs. 1, d. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 30 Abs. 2 | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 34 Abs. 2 | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 40 Abs. 2 | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 41 Abs. 2 | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 46 Abs. 1, a., 4. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 46 Abs. 2, b. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 46 Abs. 2, b<sup>bis</sup>. | eingefügt | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 46 Abs. 2, c., 1. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 46 Abs. 2, d., 2. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 46 Abs. 2, d<sup>bis</sup>. | eingefügt | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 48 | Titel geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 49 Abs. 1, a. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 49 Abs. 1, b. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 49 Abs. 1, c. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 49 Abs. 1, d. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 49 Abs. 1, e. | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 53 Abs. 4 | geändert | G 2017-077 |
+| 28.06.2017 | 01.08.2017 | § 53 Abs. 5 | eingefügt | G 2017-077 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
