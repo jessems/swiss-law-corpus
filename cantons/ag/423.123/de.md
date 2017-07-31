@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.123"
 title: "Verordnung über die Mittelschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/6478/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/6490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1738"
 format: "pdf"
 ---
@@ -13,19 +13,19 @@ format: "pdf"
 
 Verordnung
 über die Mittelschule (Mittelschulverordnung)
-Vom 3. Juni 2015 (Stand 1. August 2016)
+Vom 3. Juni 2015 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
 vom 6. März 2007 1) die §§ 3, 4 Abs. 4, 7, 10 Abs. 2, 11, 20 Abs. 2, 24 Abs. 2, 26
-Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und 50
-des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) sowie Art. 14 Abs. 1 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 3),
+Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und
+50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober
+2009 2) sowie Art. 14 Abs. 1 der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009 3),
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich, Schultypen
-1
 Die vorliegende Verordnung gilt für folgende Mittelschulen:
 a)
 Alte Kantonsschule Aarau,
@@ -39,12 +39,7 @@ e)
 Kantonsschule Wohlen,
 f)
 Kantonsschule Zofingen.
-2
-Die Mittelschulen führen folgende Schultypen:
-a)
-das Gymnasium an sämtlichen Kantonsschulen,
-b)
-die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
+1
 
 1)
 2)
@@ -60,11 +55,16 @@ AGS 2015/6-3
 1
 
 423.123
+2
+
+Die Mittelschulen führen folgende Schultypen:
+a)
+das Gymnasium an sämtlichen Kantonsschulen,
+b)
+die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
 c)
-
-die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder
-und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des Fachmaturitätslehrgangs Kommunikation geführt.
-
+die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des
+Fachmaturitätslehrgangs Kommunikation geführt.
 § 2
 Anhänge und Ressourcenzuteilung
 1
@@ -79,8 +79,10 @@ Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anb
 2. Schülerinnen und Schüler der Mittelschulen
 § 3
 Schülerinnen und Schüler
+Schülerinnen und Schüler der Mittelschulen absolvieren entweder eine der ordentlichen Ausbildungen an den Mittelschulen oder besuchen den Unterricht als
+Hospitantinnen und Hospitanten.
 1
-Schülerinnen und Schüler der Mittelschulen absolvieren entweder eine der ordentlichen Ausbildungen an den Mittelschulen oder besuchen den Unterricht als Hospitantinnen und Hospitanten.
+
 § 4
 Unterrichtsbesuch
 1
@@ -90,20 +92,21 @@ Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
 dem Unterricht für obligatorisch erklären.
 § 5
 Dispensation vom Unterricht
-1
 Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
 einzelner Fächer.
 2
 Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
-§ 6
-Absenzen und Urlaub
 1
-Das Absenzen- und Urlaubswesen ist in der von der Schulleitung zu erlassenden
-Schulordnung geregelt.
 
 2
 
 423.123
+§ 6
+Absenzen und Urlaub
+Das Absenzen- und Urlaubswesen ist in der von der Schulleitung zu erlassenden
+Schulordnung geregelt.
+1
+
 § 7
 Schulfreie Tage
 1
@@ -112,15 +115,17 @@ In Bezug auf die schulfreien Tage ist § 9 Abs. 1 der Verordnung über die Volks
 Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
 § 8
 Einhaltung der Schulordnung
-1
 Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
 2
 Soweit nicht disziplinarische Massnahmen gemäss § 48 des Mittelschuldekrets zu
-treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen werden:
+treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen
+werden:
 a)
 während des Unterrichts durch die betreffenden Lehrpersonen,
 b)
 im Übrigen durch die Abteilungslehrperson und die Schulleitung.
+1
+
 § 9
 Freiwilliger Austritt
 1
@@ -141,7 +146,7 @@ Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit 
 die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der
 Schulleitung wenden.
 2
-Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskon ferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
+Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
 
 1)
 
@@ -169,12 +174,11 @@ Die Bezirks- und Sekundarschulen übermitteln den Mittelschulen jeweils bis zum
 § 14
 Aufnahme in die 1. Klasse des Gymnasiums
 1
-Wer am Ende der Abschlussklasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 23 einen arithmetisch auf eine Dezimalstelle gerundeten
-Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse des
-Gymnasiums aufgenommen.
+Wer am Ende der Abschlussklasse der Bezirksschule in den Fächern und nach
+Berechnung gemäss Anhang 23 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat, wird definitiv in die 1. Klasse
+des Gymnasiums aufgenommen.
 2
-Wer am Ende des 1. Semesters der Abschlussklasse der Bezirksschule in den
-Fächern und nach Berechnung gemäss Anhang 24 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen
+Wer am Ende des 1. Semesters der Abschlussklasse der Bezirksschule in den Fächern und nach Berechnung gemäss Anhang 24 einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 erzielt hat und diesen
 Notendurchschnitt am Ende der Abschlussklasse der Bezirksschule nicht erreicht,
 wird provisorisch in die 1. Klasse des Gymnasiums aufgenommen.
 § 15
@@ -184,7 +188,8 @@ Aufnahme in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule
 Wer am Ende der Abschlussklasse der Bezirks- beziehungsweise Sekundarschule
 in den Fächern und nach Berechnung gemäss Anhang 23 beziehungsweise 25 einen
 arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens
-4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-, Informatik- oder Fachmittelschule aufgenommen.
+4,4 beziehungsweise 5,3 erzielt hat, wird definitiv in die 1. Klasse der Handels-,
+Informatik- oder Fachmittelschule aufgenommen.
 
 4
 
@@ -207,7 +212,8 @@ Aufnahmeprüfung
 § 17
 Zulassung zur Aufnahmeprüfung
 1
-Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die Abschlussklasse der Bezirksschule absolviert hat oder über eine Vorbildung verfügt,
+Zur Aufnahmeprüfung an das Gymnasium wird zugelassen, wer im Vorjahr die
+Abschlussklasse der Bezirksschule absolviert hat oder über eine Vorbildung verfügt,
 wie sie von der entsprechenden Stufe anderer gleichwertiger Schulen vermittelt
 wird.
 2
@@ -235,18 +241,21 @@ fest und schreibt diese öffentlich aus.
 423.123
 § 20
 Anforderungsprofil der jeweiligen Aufnahmeprüfung und Wegleitung
-1
 Die jeweilige Aufnahmeprüfung orientiert sich am Anforderungsprofil des aufnehmenden Schultyps.
 2
-Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
+Die Gymnasien verfassen eine einheitliche Prüfungswegleitung hinsichtlich des
+Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese
 dem BKS zur Genehmigung.
 3
 Die Handels-, Informatik- und Fachmittelschulen verfassen eine einheitliche Prüfungswegleitung hinsichtlich des Erstellungs-, Validierungs- sowie Auswertungsverfahrens und unterbreiten diese dem BKS zur Genehmigung.
+1
+
 § 21
 Prüfungsfächer
-1
 An den Aufnahmeprüfungen werden die Fächer Deutsch, Französisch, Englisch
 und Mathematik schriftlich geprüft.
+1
+
 § 22
 Bestehensnorm
 1
@@ -275,8 +284,7 @@ Eine bestandene Aufnahmeprüfung berechtigt zum einmaligen Eintritt in den entsp
 § 25
 Unredliche Handlungen
 1
-Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig und nicht bestanden, wenn unredliche Handlungen begangen werden, insbesondere wenn unerlaubte
-Hilfsmittel verwendet werden.
+Die Schulleitung erklärt die ganze Aufnahmeprüfung für ungültig und nicht bestanden, wenn unredliche Handlungen begangen werden, insbesondere wenn unerlaubte Hilfsmittel verwendet werden.
 6
 
 423.123
@@ -296,22 +304,27 @@ wichtigem Grund den für die Aufnahme an eine Mittelschule erforderlichen Notend
 Das Gesuch muss bei der Schulleitung derjenigen Mittelschule eingereicht werden,
 an der die Aufnahme erfolgen soll. Dem Gesuch sind beizulegen:
 a)
-ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der Mittelschule zu enthalten hat und
+ein Empfehlungsschreiben der abgebenden Schule, das die Entwicklungsprognose der Schülerin oder des Schülers im gewünschten Schultyp an der
+Mittelschule zu enthalten hat und
 b)
 weitere Belege, die das Nichterreichen des erforderlichen Notendurchschnitts
 begründen.
 3
-Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
+Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
+entscheidet die Schulleitung und eröffnet den Entscheid.
 4
-Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
+Bei Schülerinnen und Schülern, die sich an einer ausserkantonalen Mittelschule
+anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in eine Mittelschule gemäss den Absätzen 1 und 2 erfüllen.
 § 27
 Vorzeitige Aufnahme in die 1. Klasse des Gymnasiums
-1
 Sehr leistungsfähige Schülerinnen und Schüler der Bezirksschule können auf Gesuch der Eltern vorzeitig in die 1. Klasse des Gymnasiums aufgenommen werden.
 2
-Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers entscheidet die Schulleitung und eröffnet den Entscheid.
+Über die provisorische Aufnahme der Gesuchstellerin oder des Gesuchstellers
+entscheidet die Schulleitung und eröffnet den Entscheid.
 3
-Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
+Bei Schülerinnen und Schüler, die sich an einer ausserkantonalen Mittelschule
+anmelden möchten, entscheidet das BKS, ob sie die Voraussetzungen für eine provisorische Aufnahme in ein Gymnasium gemäss Absatz 1 erfüllen.
+1
 
 3.5. Aufnahme in Speziallehrgänge am Gymnasium
 § 28
@@ -327,7 +340,9 @@ werden.
 2
 
 Übersteigen an einer Schule die Anmeldungen die Anzahl Plätze, entscheidet die
-Schulleitung über die Aufnahme nach Massgabe der Leistungen im Zeugnis der Abschlussklasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund schulorganisatorischer Gegebenheiten.
+Schulleitung über die Aufnahme nach Massgabe der Leistungen im Zeugnis der
+Abschlussklasse der Bezirksschule oder in der Aufnahmeprüfung und aufgrund
+schulorganisatorischer Gegebenheiten.
 3
 Über die Vergabe von im Lauf eines Lehrgangs frei werdenden Plätzen entscheidet
 die Schulleitung aufgrund der Leistungen in den Promotionsfächern.
@@ -346,18 +361,18 @@ Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
 des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt.
 § 30
 Aufnahme in den Lehrgang für Spitzensportlerinnen und -sportler
-1
 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
-im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und
--sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
+im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen und sportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
+1
 
 3.6. Aufnahme ins Hospitium und Übertritt ins Definitivum
 § 31
 Hospitantinnen und Hospitanten
 1
 Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
-Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren Klassen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen auf genommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen
-haben.
+Bedingungen für eine im Voraus festgelegte Zeitspanne. Anders als in höheren
+Klassen können als Hospitantinnen und Hospitanten in eine 1. Klasse nur Personen
+aufgenommen werden, welche die Sekundarstufe I nicht oder nicht regulär durchlaufen haben.
 2
 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler definitiv aufgenommen werden und eine der ordentlichen Ausbildungen an den Mittelschulen absolvieren.
 3
@@ -369,16 +384,16 @@ Die Schulleitung entscheidet über die jeweilige Aufnahme und eröffnet den Ents
 3.7. Aufnahme und Übertritt im Laufe des Lehrgangs
 § 32
 Aufnahme von Schülerinnen und Schülern im Laufe des Lehrgangs
-1
 Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets eintreten, behalten ihren bisherigen Promotionsstatus bei.
 2
 Über die provisorische oder definitive Aufnahme übriger Bewerberinnen und Bewerber entscheidet die Schulleitung und eröffnet den Entscheid.
+1
+
 § 33
 
 Übertritt vom Gymnasium in die Handels-, Informatik- oder Fachmittelschule
 1
-Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und im Laufe
-des ersten Schuljahrs austreten, sind berechtigt, in die Handels-, Informatik- oder
+Schülerinnen und Schüler, die ins Gymnasium aufgenommen wurden und im Laufe des ersten Schuljahrs austreten, sind berechtigt, in die Handels-, Informatik- oder
 Fachmittelschule überzutreten.
 2
 Die austretenden Schülerinnen und Schüler werden definitiv in die Handels-, Informatik- oder Fachmittelschule aufgenommen.
@@ -386,17 +401,17 @@ Die austretenden Schülerinnen und Schüler werden definitiv in die Handels-, In
 3.8. Aufnahme in Fachmaturitätslehrgänge
 § 34
 Aufnahme in den Fachmaturitätslehrgang Pädagogik
-1
 In den Fachmaturitätslehrgang Pädagogik wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Erziehung beziehungsweise Pädagogik und Gestaltung
 oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
 während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder
 Freifach und mindestens ein Jahr Instrumentalunterricht als Freifach besucht hat.
+1
+
 § 35
 Aufnahme in den Fachmaturitätslehrgang Gesundheit
 1
 In den Fachmaturitätslehrgang Gesundheit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Gesundheit oder wer den Fachmittelschulausweis in
-einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige
-Arbeit im Bereich Naturwissenschaften mit Praktikum absolviert hat.
+einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Naturwissenschaften mit Praktikum absolviert hat.
 2
 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der
 Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen
@@ -407,18 +422,20 @@ Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerw�
 423.123
 § 36
 Aufnahme in den Fachmaturitätslehrgang Soziale Arbeit
-1
 In den Fachmaturitätslehrgang Soziale Arbeit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Soziale Arbeit oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Sozialwissenschaften absolviert hat.
 2
 Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen des Bildungsgangs Sozialpädagogin/Sozialpädagoge HF an der Höheren Fachschule Gesundheit und Soziales
 Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zum vorerwähnten Bildungsgang erfolgreich durchlaufen haben, um
 in den Fachmaturitätslehrgang aufgenommen zu werden.
+1
+
 § 37
 Aufnahme in den Fachmaturitätslehrgang Kommunikation
 1
-In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren (2. und 3.
-Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht und die
-selbständige Arbeit im Bereich Medienkunde absolviert hat.
+In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den
+Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren
+(2. und 3. Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht
+und die selbständige Arbeit im Bereich Medienkunde absolviert hat.
 § 38
 Aufnahme in den Fachmaturitätslehrgang Gestaltung
 1
@@ -428,7 +445,7 @@ In den Fachmaturitätslehrgang Gestaltung wird aufgenommen, wer einen Fachmittel
 § 39
 Abteilungslehrperson
 1
-Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungs lehrperson ein.
+Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
 2
 Die Aufgaben als Abteilungslehrperson umfassen insbesondere die Betreuung der
 Abteilung und der Schülerinnen und Schüler, den Kontakt zu den Eltern und deren
@@ -449,8 +466,8 @@ und Pflichten dieser Mitarbeitenden.
 5.1. Gesamtkonferenz
 § 41
 Organisation
-1
-Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der Gesamtkonferenz.
+Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der
+Gesamtkonferenz.
 2
 Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
 die Geschäfte erfordern oder auf Begehren von mindestens einem Viertel der Konferenzmitglieder. Über die Sitzung ist ein Protokoll zu führen. Die Teilnahme ist für
@@ -458,25 +475,29 @@ die Mitglieder obligatorisch.
 3
 Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen. Davon ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide
 betreffen.
+1
+
 § 42
 Aufgaben und Befugnisse
 1
 Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
 2
-Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
+Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen
+Anträge zur Prüfung unterbreiten.
 
 5.2. Konferenzausschuss
 § 43
 Konferenzausschuss
 1
 Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich
-aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn her angetragen werden.
+aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn
+herangetragen werden.
 
 5.3. Abteilungskonferenz
 § 44
 Abteilungskonferenz
 1
-Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungs lehrperson einberufen, die den Vorsitz führt.
+Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungslehrperson einberufen, die den Vorsitz führt.
 2
 Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
 Fächern abzustimmen und erzieherische Fragen zu behandeln.
@@ -490,7 +511,7 @@ Sie behandelt im Übrigen die ihr von der Schulleitung vorgelegten Geschäfte.
 Promotionskonferenz
 1
 Alle am Unterricht einer Abteilung beteiligten Lehrpersonen sowie ein Mitglied
-der Schulleitung bilden die Promotionskonferenz. Bei Bedarf können weitere Lehr personen zugezogen werden.
+der Schulleitung bilden die Promotionskonferenz. Bei Bedarf können weitere Lehrpersonen zugezogen werden.
 2
 Das Mitglied der Schulleitung oder die Abteilungslehrperson leitet die Promotionskonferenz.
 3
@@ -504,7 +525,8 @@ Fachschaftskonferenz
 1
 Für jedes Fach oder eine Fächergruppe besteht eine Fachschaftskonferenz. Sie setzt
 sich aus allen Lehrpersonen zusammen, die das jeweilige Fach unterrichten. Die
-Rektorin beziehungsweise der Rektor bestimmt die Lehrperson, die den Vorsitz einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
+Rektorin beziehungsweise der Rektor bestimmt die Lehrperson, die den Vorsitz
+einnimmt. Im Übrigen konstituiert sich die Fachschaftskonferenz selbst.
 2
 Sie behandelt unterrichtsbezogene Fragen aus ihrem Fachbereich sowie die ihr von
 der Schulleitung zugewiesenen Geschäfte.
@@ -535,12 +557,12 @@ Unterrichtszeit statt.
 Aufgaben und Kompetenzen
 1
 Die Aufgaben und Kompetenzen der Rektorin beziehungsweise des Rektors und
-der weiteren Mitglieder der Schulleitung ergeben sich im Wesentlichen aus dem Be rufsauftrag der Schulleitung und den vereinbarten Pflichtenheften.
+der weiteren Mitglieder der Schulleitung ergeben sich im Wesentlichen aus dem
+Berufsauftrag der Schulleitung und den vereinbarten Pflichtenheften.
 
 6.2. Schulkommission
 § 50
 Organisation
-1
 Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
 2
 Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
@@ -552,6 +574,8 @@ Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwese
 den Stichentscheid.
 4
 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
+1
+
 § 51
 Aufgaben und Kompetenzen
 1
@@ -577,13 +601,15 @@ zur Prüfung unterbreiten.
 7.1. Rektorenkonferenz
 § 52
 Organisation
-1
 Die Rektorinnen und Rektoren der aargauischen Mittelschulen sowie die Rektorin
-beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene bilden die Rektorenkonferenz.
+beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene
+bilden die Rektorenkonferenz.
 2
 Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des BKS. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
 3
 Eine Vertreterin beziehungsweise ein Vertreter des BKS hat Einsitz in der Rektorenkonferenz.
+1
+
 § 53
 Aufgaben und Befugnisse
 1
@@ -604,10 +630,15 @@ der Sekundarstufe II.
 7.2. Kantonale Mittelschulkommission
 § 54
 Organisation
-1
 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin beziehungsweise
 ihrem Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder
 auf Begehren aus dem Kreis ihrer Mitglieder.
+1
+
+14
+
+423.123
+
 § 55
 Aufgaben und Befugnisse
 1
@@ -618,27 +649,17 @@ a)
 den Austausch von Informationen unter den einzelnen Schulkommissionen,
 b)
 die Erarbeitung von Richtlinien zur Aufgabenerfüllung der Schulkommissionen,
-14
-
-423.123
 c)
-
 die Behandlung der ihr vom BKS zugewiesenen Geschäfte.
 
 8. Übergangs- und Schlussbestimmungen
 § 56
 Übergangsbestimmungen
-1
-Hinsichtlich der Aufnahme an eine Mittelschule sind im Falle der Schülerinnen und
-Schüler, die im Schuljahr 2016/17 eine 4. Klasse der Bezirks- oder Sekundarschule
-besuchen, anstelle der Noten der 2. und 3. Klasse diejenigen der 3. und 4. Klasse
-massgebend.
+…*
 2
-Für Schülerinnen und Schüler, die ihre Maturitätsprüfung im Jahr 2016 ablegen,
-gilt die Stundentafel gemäss Anhang 1.
+…*
 3
-Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
--sportler besuchen und ihre Maturitätsprüfung bis und mit dem Jahr 2017 ablegen,
+Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und sportler besuchen und ihre Maturitätsprüfung bis und mit dem Jahr 2017 ablegen,
 gilt die Stundentafel gemäss Anhang 3.
 4
 Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule vor
@@ -653,15 +674,22 @@ Für Schülerinnen und Schüler, die den Maturitätslehrgang vor dem Schuljahr
 Für Schülerinnen und Schüler, die den Maturitätslehrgang mit International Baccalaureate (IB) Diploma Programme in der 3. und 4. Klasse vor dem Schuljahr
 2016/17 begonnen haben, gilt die Stundentafel gemäss Anhang 2. *
 8
-Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und Spitzensportler vor dem Schuljahr 2016/17 begonnen haben und ihre Maturitätsprüfung
-nach 2017 ablegen, gilt die Stundentafel gemäss Anhang 3a. *
+Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
+Spitzensportler vor dem Schuljahr 2016/17 begonnen haben und ihre Maturitätsprüfung nach 2017 ablegen, gilt die Stundentafel gemäss Anhang 3a. *
 9
 Für Repetentinnen und Repetenten, die nur den Grundkurs Informatik besuchen
 mussten, ist der Besuch des Fachs Informatik in der 2. Klasse freiwillig. *
+1
+
+15
+
+423.123
+
 § 57
 Inkrafttreten
-1
 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
+
+1
 
 Aarau, 3. Juni 2015
 
@@ -671,7 +699,7 @@ HOFMANN
 Staatsschreiber
 GRÜNENFELDER
 
-15
+16
 
 423.123
 
@@ -700,8 +728,17 @@ Beschluss
 09.12.2015
 09.12.2015
 09.12.2015
-
-16
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.08.2016
@@ -727,6 +764,17 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 56 Abs. 6
@@ -752,6 +800,17 @@ Anhang 11
 Anhang 11a
 Anhang 13
 Anhang 13a
+§ 56 Abs. 1
+§ 56 Abs. 2
+Anhang 01
+Anhang 01a
+Anhang 01b
+Anhang 15
+Anhang 17
+Anhang 23
+Anhang 24
+Anhang 25
+Anhang 26
 
 Änderung
 eingefügt
@@ -773,6 +832,17 @@ Inhalt geändert
 Inhalt geändert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -802,355 +872,208 @@ AGS 2016/3-12
 AGS 2016/3-12
 AGS 2016/3-12
 AGS 2016/3-12
-
-423.123
-
-Änderungstabelle - Nach Paragraph
-Element
-§ 56 Abs. 6
-§ 56 Abs. 7
-§ 56 Abs. 8
-§ 56 Abs. 9
-Anhang 01a
-Anhang 01b
-Anhang 02
-Anhang 02a
-Anhang 03a
-Anhang 03b
-Anhang 04
-Anhang 05
-Anhang 06
-Anhang 07
-Anhang 08
-Anhang 09
-Anhang 10
-Anhang 11
-Anhang 11a
-Anhang 12a
-Anhang 13
-Anhang 13a
-Anhang 14a
-
-Beschluss
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-28.10.2015
-09.12.2015
-09.12.2015
-28.10.2015
-09.12.2015
-09.12.2015
-28.10.2015
-
-Inkrafttreten
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-01.08.2016
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-eingefügt
-
-AGS Fundstelle
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-3
-AGS 2016/3-12
-AGS 2016/3-12
-AGS 2016/3-3
-AGS 2016/3-12
-AGS 2016/3-12
-AGS 2016/3-3
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
 
 17
 
 423.123
 
-Anhang 1 * (Stand 1. Juli 2016)
-1. Stundentafel Maturitätslehrgänge
-A. Obligatorische Fächer
-1. Grundlagenfächer
-Deutsch
-Französisch oder (ab 3. Klasse) Italienisch
-Englisch
-Mathematik
-Physik
-Chemie
-Biologie
-Geschichte
-Geografie
-Bildnerisches Gestalten oder Musik
-2. Schwerpunktfach 1)
-3. Ergänzungsfach 1)
-4. Maturaarbeit
-5. Weiteres obligatorisches Fach
-Einführung Wirtschaft/Recht
-6. Kantonale Fächer
-Akzentfach 1)
-Grundkurs Informatik
-Projektunterricht
-7. Sport
-Total Wochenlektionen 2)
+Änderungstabelle - Nach Paragraph
+Element
+§ 56 Abs. 1
+§ 56 Abs. 2
+§ 56 Abs. 6
+§ 56 Abs. 7
+§ 56 Abs. 8
+§ 56 Abs. 9
+Anhang 01
+Anhang 01a
+Anhang 01a
+Anhang 01b
+Anhang 01b
+Anhang 02
+Anhang 02a
+Anhang 03a
+Anhang 03b
+Anhang 04
+Anhang 05
+Anhang 06
+Anhang 07
+Anhang 08
+Anhang 09
+Anhang 10
+Anhang 11
+Anhang 11a
+Anhang 12a
+Anhang 13
+Anhang 13a
+Anhang 14a
+Anhang 15
+Anhang 17
+Anhang 23
+Anhang 24
+Anhang 25
+Anhang 26
 
-*
+18
 
-Klasse
-1.
+Beschluss
+03.05.2017
+03.05.2017
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+03.05.2017
+28.10.2015
+03.05.2017
+28.10.2015
+03.05.2017
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+28.10.2015
+09.12.2015
+09.12.2015
+28.10.2015
+09.12.2015
+09.12.2015
+28.10.2015
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
 
-2.
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2017
+01.08.2016
+01.08.2017
+01.08.2016
+01.08.2017
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
-3.
+Änderung
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
-4.
-
-4
-3
-3
-4
-2
-2
-2
-2
-2
--
-
-3
-3
-3
-3
-2
-2
-2
-2
-2
-3
--
-
-3
-3
-3
-3
-2
-1*
-2
-2
-1,5 **
-2
-6
--
-
-4
-3
-3
-4
-2
-2
-6
-4
-3/1
-
-1*
-
-2
-
--
-
--
-
-3
-1*
-3
-32
-
-3
-3
-33
-
-3
-3
-34,5
-
-3
-33
-
-Anhang 1 (zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. Juni
-2015 (SAR 423.123) gilt für diejenigen Schülerinnen und Schüler, die ihre Maturitätsprüfung im Jahr 2016 ablegen.
-
-1
-
-423.123
-B. Freifächer
-
-Klasse
-1.
-2.
-3.
-Griechisch 3)
-4
-4
-4
-Latein
-3
-3
-3
-Italienisch
-3
-3
-Spanisch
-3
-Mathematik-Zusatz
-3
-3
-Dieses Freifachangebot wird von den einzelnen Schulen individuell ergänzt.
-**
-1)
-
-2)
-3)
-
-4.
-4
-3/-
-
-Die Aufteilung der Jahreslektionen auf die Semester kann unterschiedlich
-erfolgen. Die Schulleitung setzt die Aufteilung fest.
-Wahlbereiche: siehe Ziffern 2. und 3. nachfolgend
-Durchschnitt beider Semester
-Griechisch kann ab der 3. Klasse als Grundlagenfach an Stelle von Englisch gewählt
-werden. Der Besuch des Englischen bleibt obligatorisch.
-
-2. Fächerangebot an den einzelnen Kantonsschulen
-2.1. Grundlagenfächer, obligatorische und kantonale Fächer
-Sämtliche Grundlagenfächer sowie die obligatorischen und kantonalen Fächer
-werden an allen Kantonsschulen (KS) geführt.
-Als Akzentfach haben die Schülerinnen und Schüler aus den Fächern Latein
-(Besuch an der Bezirksschule vorausgesetzt), moderne Sprachen, Mathematik oder
-Geistes- und Sozialwissenschaften ein Fach auszuwählen.
-2.2. Schwerpunktfächer
-Ausschreibung:
-Italienisch, Spanisch, Physik und Anwendungen der Mathematik, Biologie und
-Chemie, Wirtschaft und Recht, Bildnerisches Gestalten, sowie Musik (mit
-Instrumentalunterricht) werden an allen KS ausgeschrieben.
-Latein wird an der Alten KS Aarau und an den KS Baden, Wohlen und Zofingen
-ausgeschrieben. Die anderen KS können es ausschreiben.
-Französisch wird an der Alten und Neuen KS Aarau, der KS Baden und der
-KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
-Philosophie/Pädagogik/Psychologie wird an der Neuen KS Aarau und der
-KS Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
-Durchführung:
-Welche der ausgeschriebenen Schwerpunktfachkurse durchgeführt werden,
-entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
-Regierungsrats.
-
-2
-
-423.123
-
-2.3. Ergänzungsfächer
-Ausschreibung:
-Sämtliche Ergänzungsfächer können an allen KS ausgeschrieben werden. Diese
-sind: Physik, Chemie, Biologie, Anwendungen der Mathematik, Informatik,
-Geschichte, Geografie, Philosophie, Religionslehre, Wirtschaft und Recht,
-Pädagogik/Psychologie, Bildnerisches Gestalten, Musik (mit Instrumentalunterricht) und Sport.
-Durchführung:
-Welche der ausgeschriebenen Ergänzungsfachkurse durchgeführt werden,
-entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
-Regierungsrats.
-2.4. Freifächer
-Latein, Italienisch und Spanisch werden an allen KS geführt.
-Griechisch wird an der Alten KS Aarau und an der KS Baden geführt.
-Mathematik-Zusatz wird in gegenseitiger Absprache unter den KS an einzelnen KS
-geführt.
-Die KS können weitere Freifächer im Rahmen ihres Stundenkontingents anbieten.
-
-3. Wahlvoraussetzungen der Schülerinnen und Schüler
-3.1. Schwerpunktfach
-Latein als Schwerpunktfach setzt den Besuch des Akzentfachs (evtl. Freifachs)
-Latein in der 1. und 2. Klasse voraus.
-Französisch als Schwerpunktfach setzt voraus, dass Italienisch ab der 3. Klasse
-Grundlagenfach wird, was den Besuch des Freifachs Italienisch in der 1. und
-2. Klasse voraussetzt.
-Italienisch als Schwerpunktfach setzt den Besuch des Freifachs Italienisch in der
-1. und 2. Klasse voraus.
-Spanisch als Schwerpunktfach setzt den Besuch des Freifachs Spanisch in der
-2. Klasse voraus.
-3.2. Unvereinbarkeiten
-Die gleichzeitige Wahl eines Fachs als Schwerpunkt- und Ergänzungsfach ist ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus.
-
-3
+AGS Fundstelle
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2017/5-21
+AGS 2016/3-3
+AGS 2017/5-21
+AGS 2016/3-3
+AGS 2017/5-21
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-3
+AGS 2016/3-12
+AGS 2016/3-12
+AGS 2016/3-3
+AGS 2016/3-12
+AGS 2016/3-12
+AGS 2016/3-3
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
 
 423.123
 
-Anhang 1a * (Stand 1. August 2016)
+Anhang 1a * (Stand 1. August 2017)
 1.
 
 Stundentafel Maturitätslehrgänge
@@ -1177,6 +1100,10 @@ Grundkurs Informatik
 Projektunterricht
 Sport
 Total Wochenlektionen 1)
+B. Freifächer
+Griechisch
+Latein
+Italienisch
 
 Klasse
 1.
@@ -1261,12 +1188,8 @@ Klasse
 3
 3
 
-B. Freifächer
-Griechisch
-Latein
-Italienisch
-
 Klasse
+
 3.
 4
 3 2)
@@ -1300,9 +1223,10 @@ Fächerangebot
 Sämtliche Grundlagenfächer sowie die weiteren obligatorischen Fächer mit
 Ausnahme des Grundlagenfachs Griechisch werden an allen Kantonsschulen (KS)
 geführt. Das Grundlagenfach Griechisch wird an mindestens einer KS geführt.
-Besonderheit:
+Besonderheiten:
 Wer Griechisch ab der 3. Klasse als Grundlagenfach wählt, besucht weiterhin das
 Grundlagenfach Englisch.
+Zum Grundlagenfach Musik gehört Instrumentalunterricht.
 2.2 Akzentfächer
 Ausschreibung:
 Alte Sprachen, Moderne Sprachen, Mathematik/Naturwissenschaften/Technik/
@@ -1373,7 +1297,7 @@ als Ergänzungsfach aus.
 
 423.123
 
-Anhang 1b * (Stand 1. August 2016)
+Anhang 1b * (Stand 1. August 2017)
 1.
 
 Stundentafel Maturitätslehrgänge
@@ -1400,6 +1324,10 @@ Informatik
 Projektunterricht
 Sport
 Total Wochenlektionen 1)
+B. Freifächer
+Griechisch
+Latein
+Italienisch
 
 Klasse
 1.
@@ -1485,12 +1413,8 @@ Klasse
 3
 3
 
-B. Freifächer
-Griechisch
-Latein
-Italienisch
-
 Klasse
+
 3.
 4
 3 2)
@@ -1523,10 +1447,14 @@ Fächerangebot
 Sämtliche Grundlagenfächer sowie die weiteren obligatorischen Fächer mit
 Ausnahme des Grundlagenfachs Griechisch werden an allen Kantonsschulen (KS)
 geführt. Das Grundlagenfach Griechisch wird an mindestens einer KS geführt.
-Besonderheit:
+Besonderheiten:
 Wer Griechisch ab der 3. Klasse als Grundlagenfach wählt, besucht weiterhin das
 Grundlagenfach Englisch.
-2.2 Akzentfächer
+Zum Grundlagenfach Musik gehört Instrumentalunterricht.
+2.2
+
+Akzentfächer
+
 Ausschreibung:
 Alte Sprachen, Moderne Sprachen, Mathematik/Naturwissenschaften/Technik/
 Informatik und Geistes- und Sozialwissenschaften werden an allen KS
@@ -234014,7 +233942,7 @@ Seite 210
 
 423.123
 
-Anhang 15 * (Stand 1. Juli 2016)
+Anhang 15 * (Stand 1. August 2017)
 
 1. Stundentafel Fachmittelschule
 A. Obligatorische Fächer
@@ -234046,8 +233974,8 @@ Klasse
 -
 
 3
-1**
-1**
+1 **
+1 **
 3
 
 3
@@ -234128,27 +234056,15 @@ haben die Schülerinnen
 und Schüler ein Berufspraktikum von in der
 Regel drei Wochen zu
 absolvieren
-2,5***
+2,5 ***
 
 34
-
-3
-2
-32 bzw.
-32,5
-
-3
-2
-30 bzw.
-30,5
 
 4.2 Bereich Gesundheit
 Naturwissenschaften mit Praktikum
 Psychologie/Pädagogik
 Total Wochenlektionen 2)
 
-34
-
 3
 2
 32 bzw.
@@ -234158,14 +234074,14 @@ Total Wochenlektionen 2)
 2
 30 bzw.
 30,5
+
+34
 
 4.3 Bereich Soziale Arbeit
 Individuum und Gesellschaft
 Psychologie/Pädagogik
 Total Wochenlektionen 2)
 
-34
-
 3
 2
 32 bzw.
@@ -234175,6 +234091,8 @@ Total Wochenlektionen 2)
 2
 30 bzw.
 30,5
+
+34
 
 4.4 Bereich Erziehung und
 Gestaltung
@@ -234183,19 +234101,30 @@ Gestalten
 Instrument
 Total Wochenlektionen 2)
 
-34
+3
+2
+32 bzw.
+32,5
+
+3
+2
+30 bzw.
+30,5
+
+1
+35
 
 2
 4
-0.5
-33,5 bzw.
-34
+1
+34 bzw.
+34,5
 
 2
 4
-0.5
-31,5 bzw.
-32
+1
+32 bzw.
+32,5
 
 1)
 
@@ -240134,7 +240063,7 @@ Informatik
 
 423.123
 
-Anhang 17 * (Stand 1. Juli 2016)
+Anhang 17 * (Stand 1. August 2017)
 
 Stundentafel Fachmaturitätslehrgang Pädagogik 1)
 Obligatorische Fächer
@@ -240150,7 +240079,6 @@ Geistes- und Sozialwissenschaften
 Geschichte
 Geografie
 Sport
-Instrumentalunterricht
 2. Wahlpflichtfächer
 Bildnerisches Gestalten oder Musik 2)
 Total Präsenzlektionen
@@ -240174,11 +240102,10 @@ Lektionen
 2
 2
 2
-0,5
 2
-23,5
+23
 2
-25,5
+25
 
 Die Schulen können festlegen, ob sie den Fachmaturitätslehrgang im 1. oder
 2. Semester des jeweiligen Schuljahrs anbieten.
@@ -246278,7 +246205,7 @@ Anhang 22 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. 
 1
 
 423.123
-Anhang 23 * (Stand 1. Juli 2016)
+Anhang 23 * (Stand 1. August 2017)
 
 Definitive Aufnahme in eine 1. Klasse einer Mittelschule aus der
 Bezirksschule
@@ -246363,12 +246290,11 @@ Mathematik
 
 1)
 
-Anstelle der Noten der 2. und 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr
-2016/17 eine 4. Klasse besuchen, die Noten der 3. und 4. Klasse massgebend.
-2)
+…
 Es muss mindestens die Note 4 erzielt werden.
 3)
 Es muss mindestens die Note 4 erzielt werden.
+2)
 
 *
 
@@ -246378,7 +246304,7 @@ Anhang 23 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. 
 1
 
 423.123
-Anhang 24 * (Stand 1. Juli 2016)
+Anhang 24 * (Stand 1. August 2017)
 
 Provisorische Aufnahme in eine 1. Klasse einer Mittelschule aus
 der Bezirksschule
@@ -246456,12 +246382,11 @@ Musik
 Bewegung und Sport
 1)
 
-Anstelle der Noten der 2. und 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr
-2016/17 eine 4. Klasse besuchen, die Noten der 3. und 4. Klasse massgebend.
-2)
+…
 Es muss mindestens die Note 4 erzielt werden.
 3)
 Es muss mindestens die Note 4 erzielt werden.
+2)
 
 *
 
@@ -246471,7 +246396,7 @@ Anhang 24 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. 
 1
 
 423.123
-Anhang 25 * (Stand 1. Juli 2016)
+Anhang 25 * (Stand 1. August 2017)
 
 Definitive Aufnahme in eine 1. Klasse einer Mittelschule (HMS,
 IMS oder FMS) aus der Sekundarschule
@@ -246556,12 +246481,11 @@ Mathematik
 
 1)
 
-Anstelle der Noten der 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr 2016/17
-eine 4. Klasse besuchen, die Noten der 4. Klasse massgebend.
-2)
+…
 Es muss mindestens die Note 4 erzielt werden.
 3)
 Es muss mindestens die Note 4 erzielt werden.
+2)
 
 *
 
@@ -246571,7 +246495,7 @@ Anhang 25 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 3. 
 1
 
 423.123
-Anhang 26 * (Stand 1. Juli 2016)
+Anhang 26 * (Stand 1. August 2017)
 
 Provisorische Aufnahme in eine 1. Klasse einer Mittelschule
 (HMS, IMS oder FMS) aus der Sekundarschule
@@ -246649,12 +246573,11 @@ Musik
 Bewegung und Sport
 1)
 
-Anstelle der Noten der 3. Klasse sind im Falle der Schülerinnen und Schüler, die im Schuljahr 2016/17
-eine 4. Klasse besuchen, die Noten der 4. Klasse massgebend.
-2)
+…
 Es muss mindestens die Note 4 erzielt werden.
 3)
 Es muss mindestens die Note 4 erzielt werden.
+2)
 
 *
 
