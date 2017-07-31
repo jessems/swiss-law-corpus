@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.14-1"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/134065/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/134066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Regionales Schulabkommen über die gegenseitige Aufnahme von
 Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
-vom 23.11.2007 (Stand 01.08.2016)
+vom 23.11.2007 (Stand 01.08.2017)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -539,6 +539,22 @@ Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 www.nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-4
+Art. A2-3 *
+1
+Die Änderung vom 7. April 2017 des Anhangs II des RSA 2009 wird nur in
+Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+
+11
+
+439.14-1
+
+Sie ist auch auf Internet verfügbar unter:
+http://nwedk.d-edk.ch/regionales-schulabkommen-rsa-2009-7
 
 Aarau , 23. November 2007
 
@@ -549,9 +565,9 @@ Regionalsekretär: Walter Weibel
 Der Kanton Bern stimmt dem Beitritt des Kantons Jura zum RSA 2009 auf den
 1. August 2010 zu. Dieser Beschluss tritt am 1. Juni 2010 in Kraft.
 
-11
-
 439.14-1
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -563,6 +579,7 @@ Beschluss
 26.02.2014
 25.02.2015
 25.02.2016
+07.04.2017
 
 Inkrafttreten
 01.06.2010
@@ -573,6 +590,7 @@ Inkrafttreten
 01.08.2014
 01.08.2015
 01.08.2016
+01.08.2017
 
 Element
 Erlass
@@ -583,6 +601,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-1
 Art. A2-2
+Art. A2-3
 
 Änderung
 Erstfassung
@@ -592,6 +611,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -603,10 +623,11 @@ BAG-Fundstelle
 14-39
 15-29
 16-034
+17-022
+
+13
 
 439.14-1
-
-12
 
 Änderungstabelle - nach Artikel
 Element
@@ -618,6 +639,7 @@ Art. A2-1
 Art. A2-1
 Art. A2-1
 Art. A2-2
+Art. A2-3
 
 Beschluss
 23.11.2007
@@ -628,6 +650,7 @@ Beschluss
 26.02.2014
 25.02.2015
 25.02.2016
+07.04.2017
 
 Inkrafttreten
 01.06.2010
@@ -638,6 +661,7 @@ Inkrafttreten
 01.08.2014
 01.08.2015
 01.08.2016
+01.08.2017
 
 Änderung
 Erstfassung
@@ -647,6 +671,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -658,3 +683,4 @@ BAG-Fundstelle
 14-39
 15-29
 16-034
+17-022
