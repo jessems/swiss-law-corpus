@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160801-fr-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.11
 
 (Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er août 2016)
+du 2 décembre 1996 (Etat le 1er août 2017)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
@@ -586,23 +586,26 @@ Acquisition et aliénation de participations prépondérantes
 
 1 Toute personne physique ou morale qui envisage d’acquérir ou d’aliéner, directe-
 
-ment ou indirectement, une participation prépondérante dans le capital d’un négociant organisé selon le droit suisse est tenue d’en informer préalablement la FINMA.
-Ce devoir d’information vaut également lorsqu’elle envisage d’augmenter ou de
-diminuer une telle participation et que ladite participation atteint ou dépasse les
-26
+ment ou indirectement, une participation prépondérante dans le capital d’un négo26
 27
 28
 
 8
 
 Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Art. abrogé. Voir actuellement: la LF du 3 oct. 2008 sur les titres intermédiés (RS 957.1).
-RS 952.02
+Art. abrogé. Voir actuellement la LF du 3 oct. 2008 sur les titres intermédiés (RS 957.1).
+[1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 ch. 1, 1998 16,
+2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 annexe 7 ch. 1, 2008 1199 5363 annexe ch. 7, 2009 5279, 2011 3931, 2012 5435 5441 annexe 6 ch. 2 7251 art. 32.
+RO 2014 1269 art. 67]. Voir actuellement l’O du 30 avr. 2014 sur les banques
+(RS 952.02).
 
 954.11
 
 O sur les bourses
 
+ciant organisé selon le droit suisse est tenue d’en informer préalablement la FINMA.
+Ce devoir d’information vaut également lorsqu’elle envisage d’augmenter ou de
+diminuer une telle participation et que ladite participation atteint ou dépasse les
 seuils de 20, 33 ou 50 % du capital ou des droits de vote, ou descend en dessous de
 ces seuils.
 2 Les
@@ -659,7 +662,7 @@ en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
 [RO 2006 4307, 2008 5363 annexe ch. 8, 2009 6101, 2010 5429. RO 2012 5441 art. 149].
 Voir actuellement l’O du 6 juin 2012 sur les fonds propres (RS 952.03).
 RS 952.02
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avril 2014 sur les banques, en
+Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
 vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 
 9
@@ -734,7 +737,7 @@ RS 952.0
 RS 952.03
 Nouvelle teneur selon le ch. 3 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
 en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avril 2014 sur les banques, en
+Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
 vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 Introduit par le ch. III à l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
@@ -1174,7 +1177,7 @@ financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
 Introduit par le ch. I à l’O du 29 juin 2011 (RO 2011 3461). Abrogé par le ch. 12 de
 l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au
 1er janv. 2016 (RO 2015 5413).
-Introduit par le ch. I à l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
+Introduit par le ch. I à l’O du 10 avr. 2013, en vigueur depuis le 1er mai 2013
 (RO 2013 1111). Abrogé par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur
 l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
 
@@ -1234,7 +1237,7 @@ prépondérante s’est produit.
 
 Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
 financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Introduits par le ch. I à l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
+Introduits par le ch. I à l’O du 10 avr. 2013, en vigueur depuis le 1er mai 2013
 (RO 2013 1111). Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur
 l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
 Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
@@ -1271,12 +1274,19 @@ et 4, est applicable.
 
 Art. 58a57
 
-Disposition transitoire de la modification du 25 novembre 2015
+Disposition transitoire de la modification du 5 juillet 2017
 
 1 Les obligations énoncées aux art. 30, al. 2, et 31, al. 1, let. d, et 2, doivent être
 
-remplies au plus tard à compter du 1er janvier 2018.
-2 Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à
+remplies au plus tard à compter du 1er octobre 2018. Les faits survenus entre le
+1er janvier et le 30 septembre 2018 et entraînant ces obligations doivent faire l’objet
+d’un enregistrement et d’une déclaration rétroactifs au plus tard le 31 décembre
+2018.
+2 Les succursales étrangères de négociants suisses en valeurs mobilières doivent
+
+remplir les obligations énoncées aux art. 30, al. 2, et 31, al. 1, let. d, et 2, au plus tard
+à compter du 1er janvier 2019.
+3 Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à
 
 l’art. 31, al. 4, peut être obtenue sans convention selon l’art. 32, al. 3, LIMF ni
 échange d’informations entre la FINMA et l’autorité de surveillance étrangère
@@ -1299,9 +1309,9 @@ ment.58
 18
 
 Les mod. peuvent être consultées au RO 1997 85.
-Nouvelle teneur selon le ch. I à l’O du 10 avril 2013, en vigueur depuis le 1er mai 2013
+Nouvelle teneur selon le ch. I à l’O du 10 avr, 2013, en vigueur depuis le 1er mai 2013
 (RO 2013 1111).
-Introduit par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Nouvelle teneur selon le ch. II de l’O du 29 juin 2016,
-en vigueur depuis le 1er août 2016 (RO 2016 2703).
-L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 à l’O du 13 août 1997
+Introduit par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Nouvelle teneur selon le ch. III de l’O du 5 juil. 2017, en
+vigueur depuis le 1er août 2017 (RO 2017 3715).
+L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 de l’O du 13 août 1997
 (RO 1997 2044).
