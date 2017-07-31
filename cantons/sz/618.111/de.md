@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "618.111"
 title: "Weisungen zur Führung von privaten Volksschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/85807/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/85812/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17446"
 format: "pdf-layout"
 ---
@@ -27,9 +27,9 @@ Der Zweckparagraph des Volksschulgesetzes gilt auch für private Volksschulen (P
 
 Es werden insbesondere folgende Schularten unterschieden:
 
-- a) Privatschulen nach kantonalem Lehrplan mit Deutsch als Unterrichtssprache.
-- b) Bilinguale Privatschulen nach kantonalem Lehrplan. Der Unterricht findet hälftig in Deutsch und in einer Fremdsprache statt.
-- c) Internationale Schulen nach national oder international anerkanntem Lehrplan mit einer Weltsprache als Unterrichtssprache. Deutsch kann als Fremdsprache angeboten werden.
+- a) Privatschulen mit Deutsch als Unterrichtssprache, wegleitend ist der kantonale Lehrplan;
+- b) Bilinguale Privatschulen, an welchen der Unterricht hälftig in Deutsch und in einer Fremdsprache stattfindet, wegleitend ist der kantonale Lehrplan;
+- c) Internationale Schulen nach national oder international anerkanntem Lehrplan mit einer Weltsprache als Unterrichtssprache. Deutsch kann als Fremdsprache angeboten werden;
 - d) Privatunterricht (Home Schooling). Der Unterricht zur Erfüllung der Schulpflicht wird über längere Zeit privat organisiert und erteilt.
 
 ###### § 3[^5] Bewilligungsverfahren – a) Privatschulen mit Deutsch als Unterrichtssprache und bilinguale Schulen
@@ -43,11 +43,11 @@ Es werden insbesondere folgende Schularten unterschieden:
 - − Angaben zum Standort der Schule und den Schulräumlichkeiten, zu Spiel- und Pausenplätzen und weiteren Einrichtungen;
 - − Zustimmung der Gemeinde zum Standort sowie Bestätigung der Erfüllung von Sicherheitsvorschriften im Bereich Hygiene, Feuer-, Blitz- und Wasserschutz.
 
-<sup>2</sup> Bewilligungen werden jeweils auf maximal vier Jahre ausgestellt. Verlängerungen erteilt in der Regel das Amt für Volksschulen und Sport.
+<sup>2</sup> Bewilligungen werden jeweils maximal auf vier Jahre ausgestellt. Verlängerungsgesuche sind mindestens ein halbes Jahr vor Ablauf der Bewilligung dem Erziehungsrat einzureichen.
 
 ###### § 3a[^6] b) Internationale Schulen
 
-Das Bewilligungsverfahren gemäss § 3 Bst. a ist anwendbar. Die Schule hat sich über die entsprechende Anerkennung als internationale Schule auszuweisen. Bis diese vorliegt, wird eine provisorische Bewilligung erteilt.
+Das Bewilligungsverfahren gemäss § 3 ist anwendbar. Die Schule hat sich über die entsprechende Anerkennung als internationale Schule auszuweisen. Bis diese vorliegt, wird eine provisorische Bewilligung erteilt.
 
 ###### § 3b[^7] c) Privatunterricht
 
@@ -55,13 +55,13 @@ Für die Erteilung der Bewilligung zum Besuch von Privatunterricht ist dem Amt f
 
 ###### § 4[^8] Titel: Bedingungen – a) Schulische Bedingungen
 
-<sup>1</sup> Die für die öffentlichen Schulen vorgeschriebenen Lehrpläne sind verbindlich. Der Übertritt der Schülerinnen und Schüler in die öffentliche Schule ist durch entsprechende Massnahmen sicherzustellen.
+<sup>1</sup> Die Privatschulen unterrichten nach einem Lehrplan. Der für die öffentliche Schule vorgeschriebene Lehrplan ist wegleitend. Der Übertritt der Schülerinnen und Schüler in die öffentliche Schule ist durch entsprechende Massnahmen sicherzustellen. Die Erreichung der Bildungsziele kann vom Erziehungsrat geprüft werden.
 
-<sup>2</sup> Den Schülerinnen und Schülern ist jährlich mindestens ein Zeugnis (Wortbericht und/oder Ziffernoten) auszustellen, worin der Besuch der Pflichtfächer und minimale Angaben über Leistung und Verhalten aufzuführen sind. Die Erziehungsberechtigten können ein Abgangszeugnis mit Noten verlangen.
+<sup>2</sup> Den Schülerinnen und Schülern ist jährlich mindestens ein Zeugnis (Wortbericht und/oder Ziffernoten) auszustellen, worin Angaben über Leistung und Verhalten aufzuführen sind. Die Erziehungsberechtigten können ein Abgangszeugnis mit Noten verlangen.
 
-<sup>3</sup> Die Leistungsmessungen nach den kantonalen Weisungen sowie die Absolvierung des kantonalen Sporttests sind obligatorisch.
+<sup>3</sup> Die Schule legt gegenüber dem Erziehungsrat Rechenschaft über die Übertritte der Schülerinnen und Schüler in die Anschlussstufen und -lösungen ab.
 
-<sup>4</sup> Der kantonale Rahmenferienplan ist einzuhalten. Für die jährliche Unterrichtszeit sind 326 – 334 Schulhalbtage auszuweisen.
+<sup>4</sup> Der kantonalen Rahmenferienplan ist einzuhalten. Für die jährliche Unterrichtszeit sind mindestens 326 Schulhalbtage auszuweisen.
 
 ###### § 4a[^9] b) Personelle Bedingungen
 
@@ -85,9 +85,9 @@ Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde der
 
 ###### § 4d[^12] Ausnahmen
 
-<sup>1</sup> Internationale Schulen sind von der Erfüllung des kantonalen Lehrplans und den Leistungsmessungen dispensiert. Bei diesen Schulen ist der Übertritt in eine öffentliche Schule im Kanton in der Regel nicht gewährleistet. Die Unterrichtszeit orientiert sich an den nationalen oder internationalen Vorgaben.
+<sup>1</sup> Für Internationale Schulen ist der kantonale Lehrplan nicht wegleitend. Bei diesen Schulen ist der Übertritt in eine öffentliche Schule im Kanton in der Regel nicht gewährleistet. Die Unterrichtszeit orientiert sich an den nationalen oder internationalen Vorgaben.
 
-<sup>2</sup> Privatunterricht ist von der Erfüllung der Bedingungen teilweise ausgenommen. Verbindlich sind die Einhaltung der Lehrpläne und die Gewährleistung des Übertritts in die öffentliche Schule sowie das Ausstellen von Zeugnissen und die Vorgaben betreffend Ausbildung der unterrichtenden Lehrperson.
+<sup>2</sup> Privatunterricht ist von der Erfüllung der Bedingungen teilweise ausgenommen. Verbindlich sind die Gewährleistung des Übertritts in die öffentliche Schule, das Ausstellen von Zeugnissen und die Vorgaben betreffend Ausbildung der unterrichtenden Lehrperson. Der kantonale Lehrplan ist wegleitend.
 
 ###### § 5[^13] Aufsicht
 
@@ -103,11 +103,13 @@ Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde der
 
 ###### § 6[^14] Weitere Leistungen
 
-<sup>1</sup> Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch aufdie Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst, Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen ausschliesslich in deutscher Sprache.
+<sup>1</sup> Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch auf die Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst, Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen ausschliesslich in deutscher Sprache.
 
 <sup>2</sup> Lehrpersonen, die Privatunterricht erteilen oder die an einer Privatschule unterrichten, sind berechtigt, an der Weiterbildung für Lehrpersonen der öffentlichen Schulen teilzunehmen.
 
 <sup>3</sup> Die Privatschulen werden mit den Informationen des Amtes für Volksschulen und Sport bedient.
+
+<sup>4</sup> Privatschulen können an den kantonalen Leistungsmessungen teilnehmen.
 
 ###### § 7 Inkrafttreten
 
@@ -123,19 +125,19 @@ II. Übergangsbestimmung zur Änderung vom 16. September 2010[^16]
 
 <sup>2</sup> Bereits bewilligte Privatschulen haben bis 1. August 2012 die geänderten Weisungen zu erfüllen und innerhalb von vier Jahren seit der letzten Bewilligung ein Gesuch zur Weiterführung des Schulangebots beim Amt für Volksschulen und Sport einzureichen.
 
-[^1]: GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d,. vom 16. September 2010 (GS 22-119), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42f).
+[^1]: GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d),. vom 16. September 2010 (GS 22-119), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42f) und vom 23. Juni 2017 (GS 25-5).
 [^2]: SRSZ 611.210.
 [^3]: Fassung vom 12. Dezember 2013.
-[^4]: Fassung vom 16. September 2010.
-[^5]: Fassung vom 16. September 2010.
-[^6]: Neu eingefügt am 16. September 2010.
+[^4]: Bst. c und d in der Fassung vom 16. September 2010; Bst. a und b in der Fassung vom 23. Juni 2017.
+[^5]: Abs. 1 in der Fassung vom 16. September 2010; Abs. 2 in der Fassung vom 23. Juni 2017.
+[^6]: Fassung vom 23. Juni 2017.
 [^7]: Neu eingefügt am 16. September 2010.
-[^8]: Fassung vom 16. September 2010.
+[^8]: Fassung vom 23. Juni 2017.
 [^9]: Neu eingefügt am 16. September 2010.
 [^10]: Neu eingefügt am 16. September 2010.
 [^11]: Neu eingefügt am 16. September 2010.
-[^12]: Neu eingefügt am 16. September 2010.
+[^12]: Fassung vom 23. Juni 2017.
 [^13]: Abs. 3 und 4 neu eingefügt am 16. September 2010, bisheriger Abs. 3 wird zu Abs. 5; Abs. 1 und 2 in der Fassung vom 24. April 2015.
-[^14]: Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
-[^15]: 1. August 2006 (Abl 2006 1117); Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
+[^14]: Abs. 1 in der Fassung vom 16. September 2010; Abs. 3 in der Fassung vom 2. Juli 2008; Abs. 4 neu eingefügt am 23. Juni 2017.
+[^15]: 1. August 2006 (Abl 2006 1117); Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) , vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 23. Juni 2017 am 1. August 2017 (Abl 2017 1876) in Kraft getreten.
 [^16]: Neu eingefügt am 16. September 2010.
