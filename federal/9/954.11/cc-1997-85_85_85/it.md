@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordinanza del 2 dicembre 1996 sulle borse e il commercio di valori mobiliari (Ordinanza sulle borse, OBVM)"
 short: "OBVM"
 lang: "it"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160801-it-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.11
 
 (Ordinanza sulle borse, OBVM)
-del 2 dicembre 1996 (Stato 1° agosto 2016)
+del 2 dicembre 1996 (Stato 1° agosto 2017)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 24 marzo 19951 sulle borse e il commercio di valori
@@ -580,10 +580,7 @@ conto di terzi e se hanno concesso opzioni o diritti analoghi per questa parteci
 3 Il commerciante notifica alla FINMA le persone che adempiono le condizioni di
 
 cui al capoverso 1 non appena ne ha notizia.
-4 Entro il termine di 60 giorni dalla chiusura dell’esercizio commerciale, il commer-
 
-ciante trasmette alla FINMA un elenco delle partecipazioni determinanti. L’elenco
-contiene indicazioni sull’identità e la quota di partecipazione di tutte le persone che
 26
 27
 28
@@ -593,12 +590,19 @@ contiene indicazioni sull’identità e la quota di partecipazione di tutte le p
 Nuovo testo giusta il n. 9 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363).
 Questo art. è abrogato. Vedi oggi la LF del 3 ott. 2008 sui titoli contabili (RS 957.1).
-RS 952.02
+[RU 1972 752, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 n. 1, 1998 16 2828,
+2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 all. 7 n. 1, 2008 1199 5363 all. n. 7,
+2009 5279, 2011 931, 2012 5435 5441 all. 6 n. 2 7251 art. 32. RU 2014 1269 art. 67].
+Vedi ora l’O del 30 apr. 2014 (RS 952.02).
 
 954.11
 
 O sulle borse
 
+4 Entro il termine di 60 giorni dalla chiusura dell’esercizio commerciale, il commer-
+
+ciante trasmette alla FINMA un elenco delle partecipazioni determinanti. L’elenco
+contiene indicazioni sull’identità e la quota di partecipazione di tutte le persone che
 possiedono una partecipazione determinante il giorno della chiusura, nonché eventuali modificazioni rispetto all’anno precedente.
 5 Le notifiche ai sensi dei capoversi 3 e 4 contengono inoltre indicazioni e documen-
 
@@ -642,7 +646,7 @@ raggiungano 10 milioni di franchi.35
 4 Per costi complessivi si intendono gli oneri iscritti, nel conto economico dell’ul-
 
 timo esercizio, nelle seguenti poste ai sensi dell’allegato 1 dell’OBCR:
-
+a
 29
 
 30
@@ -652,14 +656,7 @@ timo esercizio, nelle seguenti poste ai sensi dell’allegato 1 dell’OBCR:
 34
 35
 
-a
-
 costi per il personale;
-
-b.
-
-altri costi d’esercizio;
-
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
 dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
 (RU 2006 4307).
@@ -678,6 +675,10 @@ Nuovo testo giusta il n. 3 all’all. 6 dell’O del 1° giu. 2012 sui fondi pro
 954.11
 
 Borse e commercio di valori mobiliari
+
+b.
+
+altri costi d’esercizio;
 
 c.
 
@@ -718,9 +719,7 @@ derivati relativi a valori mobiliari ammessi al commercio in una sede di negozia
 3 L’obbligo di tenere un giornale si applica sia alle operazioni effettuate per proprio
 
 conto sia a quelle effettuate per conto di clienti.
-4 La FINMA determina quali informazioni sono necessarie e in quale forma debbano
 
-essere registrate.
 36
 37
 38
@@ -750,6 +749,9 @@ in vigore dal 1° gen. 2016 (RU 2015 5413).
 
 O sulle borse
 
+4 La FINMA determina quali informazioni sono necessarie e in quale forma debbano
+
+essere registrate.
 Art. 3144
 
 Obbligo di comunicazione
@@ -1209,18 +1211,27 @@ Nuovo testo giusta il n. I dell’O del 10 apr. 2013, in vigore dal 1° mag. 201
 17
 
 954.11
+Art. 58a57
 
 Borse e commercio di valori mobiliari
 
-Art. 58a57
+Disposizione transitoria della modifica del 5 luglio 2017
+
 1 Gli obblighi di cui agli articoli 30 capoverso 2 e 31 capoversi 1 lettera d e 2 devono
 
-essere adempiuti al più tardi dal 1° gennaio 2018.
-2 Fino al 31 dicembre 2017 la deroga all’obbligo di comunicazione di cui all’arti-
+essere adempiuti al più tardi dal 1° ottobre 2018. I fatti che si verificano tra il
+1° gennaio 2018 e il 30 settembre 2018 e che sono soggetti a questi obblighi devono
+essere registrati e comunicati retroattivamente entro il 31 dicembre 2018.
+2 Le succursali estere di commercianti svizzeri di valori mobiliari devono adempiere
 
-colo 31 capoverso 4 può essere fatta valere senza un accordo secondo l’articolo 32
-capoverso 3 LInFi o uno scambio di informazioni tra la FINMA e la competente
-autorità estera di vigilanza.
+i loro obblighi di cui agli articoli 30 capoverso 2 e 31 capoversi 1 lettera d e 2 al più
+tardi dal 1° gennaio 2019.
+3 Fino
+
+al 31 dicembre 2017 la deroga all’obbligo di comunicazione di cui
+all’articolo 31 capoverso 4 può essere fatta valere senza un accordo secondo
+l’articolo 32 capoverso 3 LInFi o uno scambio di informazioni tra la FINMA e la
+competente autorità estera di vigilanza.
 Art. 59
 
 Entrata in vigore
@@ -1239,7 +1250,7 @@ sarà stabilita ulteriormente.58
 18
 
 Introdotto dal n. 12 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria
-(RU 2015 5413). Nuovo testo giusta il n. II dell’O del 29 giu. 2016, in vigore dal 1° ago.
-2016 (RU 2016 2703).
+(RU 2015 5413). Nuovo testo giusta il n. III dell’O del 5 lug. 2017, in vigore dal
+1° ago. 2017 (RU 2017 3715).
 L’entrata in vigore è stata fissata al 1° gen. 1998 dall’art. 2 dell’O del 13 ago. 1997
 (RU 1997 2044).
