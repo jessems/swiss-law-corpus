@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/113214/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/113222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Ausbildungsbeiträge (ABV)
-vom 05.04.2006 (Stand 01.01.2013)
+vom 05.04.2006 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 24 des Gesetzes vom 18. November 2004 über die Ausbildungsbeiträge (ABG1)),
@@ -27,39 +27,43 @@ Art. 1
 Vorbildung
 1
 Als Vorbildung gilt der Besuch
-a
+a*
 
-eines berufsvorbereitenden Schuljahrs oder einer Vorlehre an einer
-Berufsvorbereitungsschule,
+einer Vorbereitung auf die berufliche Grundbildung gemäss Artikel 12 des
+Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (BBG) 2),
 b * eines Gymnasiums, einer Berufsmaturitätsschule oder einer Fachmittelschule,
-c
-eines ausbildungsspezifischen Vorbereitungskurses, der für die nachfolgende, anerkannte Ausbildung verlangt wird.
+c * einer Passerelle Berufs- und Fachmaturität - universitäre Hochschule, einer Passerelle gymnasiale Maturität - Fachhochschule oder eines ausbildungsspezifischen Vorbereitungskurses, der für die nachfolgende, anerkannte Ausbildung verlangt wird.
 2
 Als Vorbildung gilt auch der Erwerb des eidgenössischen Berufsattests.
 3
 
 Für Personen, die höchstens eine Berufslehre absolviert haben, gilt als Vorbildung auch der Erwerb der gymnasialen Maturität oder der Berufsmaturität.
+4
+
+Eine zweite Vorbildung auf gleicher Ausbildungsstufe ist keine anerkannte
+Ausbildung. *
 Art. 2
 Erstausbildung
 1
 Als Erstausbildung gelten eine erste Berufsbildung, die zu einem anerkannten
 Berufsabschluss führt, oder ein erstes Studium, das zu einem anerkannten
 Studienabschluss führt.
-2
-
-Als Erstausbildung gilt auch ein Studium an einer anerkannten Hochschule für
-Personen, die höchstens eine Berufslehre absolviert haben.
-
 1)
 
 BSG 438.31
+SR 412.10
 * Änderungstabellen am Schluss des Erlasses
 06-44
+2)
 
 438.312
 
 2
 
+2
+
+Als Erstausbildung gilt auch ein Studium an einer anerkannten Hochschule für
+Personen, die eine Berufslehre, eine eidgenössische Berufsprüfung, eine eidgenössische Fachprüfung mit Diplom oder eine Höhere Fachschule abgeschlossen haben. *
 3
 
 Bei gestuften Studiengängen, die in ein Bachelor- und ein Masterstudium aufgeteilt sind, gilt das Masterdiplom als erster ordentlicher Abschluss. Die Studienrichtung des Masterdiploms muss nicht derjenigen des Bachelordiploms entsprechen.
@@ -92,6 +96,10 @@ Eine Ausbildungsstätte kann gemäss Artikel 8 Absatz 3 ABG anerkannt werden, we
 Eine Anerkennung kann erfolgen, soweit der Abschlussausweis durch eine offiziell zertifizierte Ausbildungsstätte auf Grund einer Schlussprüfung erteilt wird
 und die Gesamtdauer der theoretischen Ausbildung mindestens 1000 Lektionen umfasst.
 
+3
+
+438.312
+
 3 Form der Beitragsgewährung
 Art. 7
 Darlehen
@@ -102,13 +110,7 @@ a
 wenn keine Beitragsberechtigung für Stipendien besteht, jedoch auf
 Grund der tatsächlichen Lebenshaltungskosten die anrechenbaren Mittel
 der Eltern nicht einbezogen werden können;
-
-3
-
-438.312
-
 b
-
 um nach Überschreiten der Ausbildungsdauer von zwölf Jahren die begonnene Ausbildung zu Ende zu führen.
 2
 Als Ergänzung zu einem Stipendium können Darlehen insbesondere gewährt
@@ -127,7 +129,9 @@ Nicht angerechnet wird die Ausbildungszeit vor einem Ausbildungswechsel,
 wenn er aus gesundheitlichen Gründen erfolgt, die durch ein ärztliches Gutachten zu belegen sind.
 3
 
-Für den Besuch von berufsvorbereitenden Schuljahren oder Vorlehren gemäss Artikel 1 Absatz 1 Buchstabe a ist der Stipendienbeitrag auf 3000 Franken pro Jahr beschränkt. *
+Für den Besuch einer Vorbereitung auf die berufliche Grundbildung gemäss
+Artikel 1 Absatz 1 Buchstabe a ist der Stipendienbeitrag auf 3000 Franken pro
+Jahr beschränkt. *
 
 4 Darlehensbedingungen
 Art. 9
@@ -139,6 +143,11 @@ Verfall
 1
 Darlehen, die nicht im Ausbildungsjahr bezogen werden, für das sie gewährt
 worden sind, verfallen.
+
+438.312
+
+4
+
 Art. 11
 Grundlagen
 1
@@ -147,11 +156,6 @@ die Berner Kantonalbank gestützt auf eine rechtskräftige Verfügung der Abteil
 2
 
 Die AAB bestimmt den Zeitpunkt des Beginns der Rückzahlungs- und Zinspflicht für die Darlehensnehmerin oder den Darlehensnehmer.
-
-438.312
-
-4
-
 Art. 12
 Rückzahlung und Verzinsung
 1
@@ -183,6 +187,10 @@ Art. 13
 1
 Die Fehlbetragsrechnung ergibt sich aus dem Familienbudget und dem persönlichen Budget (Budget der oder des Auszubildenden).
 
+5
+
+438.312
+
 5.2 Familienbudget
 Art. 14
 Budget
@@ -192,11 +200,6 @@ Das Familienbudget dient dazu, die Verhältnisse der Eltern und ihrer im gleiche
 
 Wenn die Eltern verheiratet sind oder wenn sie unverheiratet im gleichen
 Haushalt leben, wird ein gemeinsames Budget erstellt.
-
-5
-
-438.312
-
 3
 
 Wenn die Eltern nicht im gleichen Haushalt leben und unverheiratet, gerichtlich getrennt, geschieden oder wieder verheiratet sind, wird je ein separates
@@ -231,29 +234,28 @@ Vom Total der Einkünfte werden abgezogen *
 
 a*
 b*
-c*
-d*
 
 1)
-2)
 
 ein allfällig darin enthaltener Eigenmietwert
 Unterhaltsbeiträge, die für die in Ausbildung stehende Person bestimmt
 sind
+
+BSG 611.11
+
+438.312
+c*
+d*
+
+6
+
 Beiträge von Selbständigerwerbenden an Einrichtungen der beruflichen
 Vorsorge (2. Säule), soweit diese Beiträge nicht in der Erfolgsrechnung
 enthalten sind
 Beiträge von Selbständigerwerbenden zum Erwerb von Ansprüchen aus
 anerkannten Formen der gebundenen Selbstvorsorge (Säule 3a), soweit
-sie 8 Prozent des oberen Grenzbetrags nach Artikel 8 Absatz 1 BVG 2)
+sie 8 Prozent des oberen Grenzbetrags nach Artikel 8 Absatz 1 BVG 1)
 überschreiten.
-
-BSG 611.11
-SR 831.40
-
-438.312
-
-6
 
 Art. 16
 Vermögen
@@ -282,6 +284,15 @@ Wohnkosten
 Als Wohnkosten werden die effektiven Wohnungsmietkosten einschliesslich
 Nebenkosten oder bei Wohneigentum der Hypothekarzins angerechnet, jedoch
 maximal bis zu den im Anhang aufgeführten Höchstbeträgen.
+
+1)
+
+SR 831.40
+
+7
+
+438.312
+
 Art. 20
 Medizinische Grundversorgung
 1
@@ -295,11 +306,6 @@ Als Integrationszulage wird der im Anhang aufgeführte Pauschalbetrag angerechne
 
 Als Einkommensfreibetrag wird der im Anhang aufgeführte Pauschalbetrag
 gewährt. *
-
-7
-
-438.312
-
 3
 
 Integrationszulage und Einkommensfreibetrag dürfen pro Haushalt 12'000
@@ -334,6 +340,10 @@ Bei Auszubildenden, die im Haushalt der Eltern leben, wird ein im Familienbudget
 Das Ergebnis wird als anrechenbare Lebenshaltungskosten im persönlichen
 Budget angerechnet.
 
+438.312
+
+8
+
 5.3 Persönliches Budget
 Art. 25
 Budget
@@ -345,11 +355,6 @@ Einkommen
 Im persönlichen Budget werden alle während des Ausbildungsjahrs erzielten
 Einkünfte der oder des Auszubildenden, der Ehegattin oder des Ehegatten und
 bei eingetragenen Partnerschaften des Partners oder der Partnerin eingesetzt.
-
-438.312
-
-8
-
 2
 
 Als Einkünfte gelten insbesondere Entschädigungen aus privatrechtlichem
@@ -375,6 +380,11 @@ die Kosten für öffentliche Ausbildungsstätten.
 
 Nicht berücksichtigt werden Auslagen für freiwillige Kurse, Miete oder Kauf
 von Werkzeugen, Instrumenten und Geräten aller Art sowie für weitere Anschaffungen.
+
+9
+
+438.312
+
 3
 
 Die stipendienberechtigten Ausbildungskosten sind auf die im Anhang aufgeführten Höchstbeträge limitiert. Sind die tatsächlichen Ausbildungskosten tiefer,
@@ -385,11 +395,6 @@ Lebenshaltungskosten für Auszubildende, die im elterlichen Haushalt leben
 1
 Auszubildenden, die im elterlichen Haushalt wohnen, wird der anteilmässige
 Fehlbetrag aus dem Familienbudget gemäss Artikel 24 als Lebenshaltungskosten angerechnet.
-
-9
-
-438.312
-
 Art. 30
 Eigener Haushalt der Auszubildenden
 1
@@ -413,13 +418,18 @@ Bei verheirateten oder in eingetragener Partnerschaft lebenden Auszubildenden wi
 2
 
 Paare, die eine faktische Lebensgemeinschaft bilden, werden verheirateten
-Auszubildenden gleichgestellt, wenn die Lebensgemeinschaft seit zwei Jahren
+Auszubildenden gleichgestellt, wenn die Lebensgemeinschaft seit fünf Jahren
 andauert oder mindestens ein gemeinsames Kind im gleichen Haushalt lebt. *
 Art. 33
 Situationsbedingte Kosten
 1
 Als situationsbedingte Kosten werden die notwendigen Fahrkosten zwischen
 Wohn- und Ausbildungsstätte angerechnet. Massgebend sind die Kosten für öffentliche Verkehrsmittel.
+
+438.312
+
+10
+
 2
 
 Zusätzlich werden bei Auszubildenden, die im elterlichen Haushalt wohnen,
@@ -428,10 +438,6 @@ notwendige Mehrkosten für Verpflegung ausserhalb der Wohnstätte im Rahmen des 
 
 Bei allein erziehenden Auszubildenden können zudem die nötigen Kosten für
 die Fremdbetreuung der Kinder angerechnet werden. Die AAB legt entsprechend der individuellen Situation die anerkannten Kosten fest.
-
-438.312
-
-10
 
 6 Härtefälle
 Art. 34
@@ -445,7 +451,7 @@ haben, aber im Kanton Bern niedergelassen sind,
 b
 hohe Ausbildungskosten, sofern die Gewährung eines Darlehens eine unzumutbare Härte darstellt.
 2
-Beiträge für Härtefälle werden in Ergänzung von ordentlichen Ausbildungsbeiträgen und auf besonderes Gesuch hin bewilligt.
+Beiträge für Härtefälle werden auf besonderes Gesuch hin bewilligt. *
 
 7 Gesuchsverfahren
 Art. 35
@@ -463,7 +469,17 @@ der 30. Juni für Ausbildungsjahre, die in der ersten Jahreshälfte beginnen,
 der 31. Dezember für Ausbildungsjahre, die in der zweiten Jahreshälfte
 beginnen.
 2
-Für verspätet eingegangene Gesuche wird der Ausbildungsbeitrag entsprechend gekürzt. Beiträge werden nur für ganze Monate ausgerichtet.
+Bei Gesuchen, die mit einer Verspätung von bis zu drei Monaten eingehen,
+werden die Ausbildungsbeiträge entsprechend gekürzt und nur für ganze Monate ausgerichtet. *
+3
+
+Auf Gesuche, die mit einer Verspätung von mehr als drei Monaten eingehen,
+wird nicht eingetreten. *
+
+11
+
+438.312
+
 Art. 37
 Meldepflicht
 1
@@ -478,11 +494,6 @@ Die Festsetzung der Beiträge gilt grundsätzlich unverändert für ein Ausbildu
 
 Beiträge von weniger als 500 Franken pro Ausbildungsjahr werden nicht
 gewährt.
-
-11
-
-438.312
-
 Art. 39
 Beitragsverfügungen
 1
@@ -517,6 +528,10 @@ Ausbildung auf Grund der Promotionsbestimmungen ausgeschlossen ist.
 
 Bewilligte Urlaubssemester gelten nicht als Unterbrechung.
 
+438.312
+
+12
+
 3
 
 Die Rückforderung bezieht sich auf die seit dem letzten Zwischenabschluss
@@ -534,11 +549,6 @@ Besteht in den nächsten Bemessungsperioden ein Anspruch auf Ausbildungsbeiträg
 4
 
 In Härtefällen kann die AAB teilweise oder ganz auf eine Rückerstattung verzichten.
-
-438.312
-
-12
-
 Art. 44
 Schuldner
 1
@@ -560,9 +570,6 @@ Folgende Regierungsratsbeschlüsse werden aufgehoben:
 1.
 2.
 3.
-4.
-5.
-6.
 
 Regierungsratsbeschluss 1123 vom 20. März 1991 über Darlehen zu Ausbildungszwecken,
 Regierungsratsbeschluss 2394 vom 17. Juni 1992 über die Anpassung
@@ -571,6 +578,13 @@ der Normkosten für die Stipendienberechnung im Ausbildungsjahr
 Regierungsratsbeschluss 2205 vom 16. Juni 1993 über die Anpassung
 der Normkosten für die Stipendienberechnung im Ausbildungsjahr
 1993/94,
+
+13
+
+438.312
+
+4.
+
 Regierungsratsbeschluss 1673 vom 18. Mai 1994 über die Anpassung der
 Normkosten für die Stipendienberechnung im Ausbildungsjahr 1994/95,
 Regierungsratsbeschluss 763 vom 28. Februar 2001 über die teilweise
@@ -578,6 +592,9 @@ Wiedereinführung von Ausbildungsbeiträgen an Auszubildende an Vorlehrinstituti
 Regierungsratsbeschluss 1544 vom 9. Mai 2001 über die Anpassung der
 Normkosten für die Stipendienberechnung im Ausbildungsjahr 2001/2002
 und folgenden.
+
+5.
+6.
 
 Art. 48
 Aufhebung eines Reglements
@@ -589,10 +606,6 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2006 in Kraft.
 
-13
-
-438.312
-
 A1 Anhang 1: Anerkannte stipendienberechtigte Höchstwerte
 Art. A1-1
 1
@@ -603,7 +616,8 @@ pro Jahr
 
 1 Person
 
-CHF 11'724
+CHF 11'724 (wohnen die Auszubildenden in einer Wohngemeinschaft, einer Institution oder einem Internat, reduziert sich der Grundbedarf
+um 2'754 Franken) *
 
 2 Personen
 
@@ -636,6 +650,10 @@ CHF 3'288
 2
 
 Wohnkosten (Familienbudget): *
+
+438.312
+
+14
 
 Haushaltgrösse
 
@@ -678,14 +696,6 @@ Sekundarstufe II
 
 CHF 2'000
 
-438.312
-
-14
-
-Ausbildungsstufe
-
-pro Jahr
-
 Tertiärstufe
 
 CHF 3'000
@@ -724,17 +734,22 @@ CHF 25'260
 
 7
 
-Medizinische Grundversorgung (Familienbudget und persönliches Budget): *
-
 a
 b
 c
+
+Medizinische Grundversorgung (Familienbudget und persönliches Budget): *
 
 Erwachsene (ab 26 Jahren): CHF 5'400
 Junge Erwachsene (19–25 Jahre): CHF 4'600
 Kinder (0–18 Jahre): CHF 1'400
 8
 Einkommensfreibetrag (Familienbudget):
+
+15
+
+438.312
+
 Pro Familie und pro Jahr: CHF 4'800 *
 9
 
@@ -754,9 +769,9 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-15
-
 438.312
+
+16
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -788,6 +803,16 @@ Beschluss
 13.06.2012
 13.06.2012
 24.10.2012
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
 
 Inkrafttreten
 01.08.2006
@@ -818,6 +843,16 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.01.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -848,6 +883,17 @@ Art. A1-1 Abs. 2
 Art. A1-1 Abs. 6
 Art. A1-1 Abs. 7
 Art. 9 Abs. 1
+Art. 1 Abs. 1, a
+Art. 1 Abs. 1, c
+Art. 1 Abs. 4
+Art. 2 Abs. 2
+Art. 8 Abs. 3
+Art. 32 Abs. 2
+Art. 34 Abs. 2
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. A1-1 Abs. 1,
+Tabelle, "1 Person" / "pro Jahr"
 
 Änderung
 Erstfassung
@@ -877,6 +923,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -908,15 +964,30 @@ BAG-Fundstelle
 12-51
 12-51
 12-97
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+
+17
 
 438.312
-
-16
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1, a
 Art. 1 Abs. 1, b
+Art. 1 Abs. 1, c
+Art. 1 Abs. 4
+Art. 2 Abs. 2
+Art. 8 Abs. 3
 Art. 8 Abs. 3
 Art. 9 Abs. 1
 Art. 15 Abs. 2
@@ -934,7 +1005,13 @@ Art. 26 Abs. 3
 Art. 29
 Art. 32 Abs. 1
 Art. 32 Abs. 2
+Art. 32 Abs. 2
+Art. 34 Abs. 2
+Art. 36 Abs. 2
+Art. 36 Abs. 3
 Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+Tabelle, "1 Person" / "pro Jahr"
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 3
 Art. A1-1 Abs. 6
@@ -946,8 +1023,13 @@ Art. A1-1 Abs. 10
 
 Beschluss
 05.04.2006
+24.05.2017
 07.11.2007
+24.05.2017
+24.05.2017
+24.05.2017
 14.05.2008
+24.05.2017
 24.10.2012
 14.05.2008
 14.05.2008
@@ -964,20 +1046,22 @@ Beschluss
 14.05.2008
 14.05.2008
 14.05.2008
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
 13.06.2012
-13.06.2012
-14.05.2008
-06.09.2006
-13.06.2012
-13.06.2012
-14.05.2008
-14.05.2008
-14.05.2008
+24.05.2017
 
 Inkrafttreten
 01.08.2006
+01.08.2017
 01.08.2008
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2008
+01.08.2017
 01.01.2013
 01.08.2008
 01.08.2008
@@ -994,20 +1078,22 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2012
-01.08.2012
-01.08.2008
-25.09.2006
-01.08.2012
-01.08.2012
-01.08.2008
-01.08.2008
-01.08.2008
+01.08.2017
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1027,17 +1113,19 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 06-44
+17-028
 08-9
+17-028
+17-028
+17-028
 08-61
+17-028
 12-97
 08-61
 08-61
@@ -1054,7 +1142,40 @@ BAG-Fundstelle
 08-61
 08-61
 08-61
+17-028
+17-028
+17-028
+17-028
 12-51
+17-028
+
+13.06.2012
+14.05.2008
+06.09.2006
+13.06.2012
+13.06.2012
+14.05.2008
+14.05.2008
+14.05.2008
+
+01.08.2012
+01.08.2008
+25.09.2006
+01.08.2012
+01.08.2012
+01.08.2008
+01.08.2008
+01.08.2008
+
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
 12-51
 08-61
 06-86
