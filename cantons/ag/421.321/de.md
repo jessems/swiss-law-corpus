@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.321"
 title: "Verordnung über die Ressourcierung der Volksschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/6234/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/6235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1644"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Ressourcierung der Volksschule
 (Ressourcenverordnung)
-Vom 27. Juni 2012 (Stand 1. August 2016)
+Vom 27. Juni 2012 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14 Abs. 1 und 2, 14a Abs. 3, 15 Abs. 6 sowie 91 Abs. 1 des
@@ -56,10 +56,10 @@ AGS 2013/1-14
 421.321
 § 3
 Primarschule
-1
 Als Höchstschülerzahlen gelten
 a)
-für einklassige bis vierklassige Abteilungen 25 Schülerinnen und Schüler,
+für einklassige bis vierklassige Abteilungen
+25 Schülerinnen und Schüler,
 b)
 für fünfklassige und sechsklassige Abteilungen 22 Schülerinnen und Schüler.
 2
@@ -76,6 +76,8 @@ es sich um eine 6. Klasse handelt,
 d)
 dadurch eine fünfklassige beziehungsweise sechsklassige Abteilung mehr als
 21 Schülerinnen und Schüler umfasst.
+1
+
 § 4
 Oberstufe
 1
@@ -119,29 +121,30 @@ Fachunterricht, Grundsatz
 Als Höchstschülerzahlen gelten für eine Lerngruppe
 a) * in den Fächern Textiles Werken ab 3. Klasse Primarschule, Werken ab 6. Klasse Primarschule, Hauswirtschaft, Geometrisch-technisches Zeichnen, Projekte und
 Recherchen, Musikgrundschule
-14 Schülerinnen und
-Schüler,
+14 Schülerinnen und Schüler,
+b)
+im Fach Deutsch für Fremdsprachige
+6 Schülerinnen und Schüler,
+c)
+im Instrumentalunterricht
+3 Schülerinnen und Schüler.
+
 2
 
 421.321
-b)
-
-im Fach Deutsch für Fremdsprachige6 Schülerinnen und
-Schüler,
-c)
-im Instrumentalunterricht 3 Schülerinnen und Schüler.
 2
+
 Als Mindestschülerzahlen gelten für eine Lerngruppe
 a) * in den Wahlpflichtfächern und Wahlfächern unter Vorbehalt von Litera b–d
 8 Schülerinnen und Schüler,
 b)
 in den Wahlpflichtfächern und Wahlfächern, die für die
 Schullaufbahn unabdingbar sind
-6 Schülerinnen und
-Schüler,
+6 Schülerinnen und Schüler,
 c) * im Ensembleunterricht
 6 Schülerinnen und Schüler,
-d) * in den Wahlfächern Italienisch, Geometrisch-technisches Zeichnen und Chor 10 Schülerinnen und Schüler.
+d) * in den Wahlfächern Italienisch, Geometrischtechnisches Zeichnen und Chor
+10 Schülerinnen und Schüler.
 3
 Pro Abteilung der 2. und 3. Klasse der Bezirks-, der Sekundar- und der Realschule
 stehen für das Fach Praktikum maximal 1,25 Lektionen zur Verfügung. *
@@ -157,36 +160,47 @@ b) * …
 Bei Lerngruppen im Fremdsprachenunterricht mit weniger als sechs Schülerinnen
 und Schülern wird die Lektionenzahl um eine Lektion reduziert.
 3
-Das BKS kann im übrigen Fachunterricht bei Vorliegen besonderer Umstände kleinere Lerngruppen bewilligen und die Anzahl der Lektionen angemessen reduzieren.
+Das BKS kann im übrigen Fachunterricht bei Vorliegen besonderer Umstände
+kleinere Lerngruppen bewilligen und die Anzahl der Lektionen angemessen reduzieren.
 4
 Bei weniger als drei Schülerinnen und Schülern im Instrumentalunterricht wird die
 Lektion gedrittelt.
+§ 6a * Halbklassenunterricht Fremdsprachen
+Bei Abteilungen der 1. Klassen der Sekundar- und Bezirksschule mit mehr als 14
+Schülerinnen und Schülern ist im Fach Französisch oder im Fach Englisch eine Lektion im Halbklassenunterricht zu führen.
+1
+
 § 7
 Einschulungsklasse und Kleinklassen
 1
 Als Höchstschülerzahlen gelten für Abteilungen
 a)
-an der Einschulungsklasse 15 Schülerinnen und Schüler,
+an der Einschulungsklasse
 b)
 an Kleinklassen, inklusive Werkjahr
-12 Schülerinnen
-und Schüler.
 2
 Als Mindestschülerzahlen gelten für Abteilungen
-a) * an der Einschulungsklasse 10 Schülerinnen und Schüler,
+a) * an der Einschulungsklasse
 b)
-an Kleinklassen, inklusive Werkjahr 8 Schülerinnen und
-Schüler.
+an Kleinklassen, inklusive Werkjahr
+
+15 Schülerinnen und Schüler,
+12 Schülerinnen und Schüler.
+10 Schülerinnen und Schüler,
+8 Schülerinnen und Schüler.
+
 § 7a * Spezialklasse
-1
 Als Höchstschülerzahl für eine Abteilung der Spezialklasse gelten acht Schülerinnen und Schüler.
+1
+
 3
 
 421.321
 2
 
 Je eine Person mit heilpädagogischer und eine Person mit sozialpädagogischer
-Ausbildung führen gemeinsam eine Abteilung. Zur Erfüllung des Berufsauftrags stehen maximal 200 Stellenprozente zur Verfügung.
+Ausbildung führen gemeinsam eine Abteilung. Zur Erfüllung des Berufsauftrags
+stehen maximal 200 Stellenprozente zur Verfügung.
 § 8
 Überschreiten der Höchstschülerzahlen
 1
@@ -197,7 +211,8 @@ Die Höchstschülerzahl einer Abteilung der Einschulungsklasse, der Kleinklasse
 (ohne Werkjahr) und einer Lerngruppe im Fachunterricht kann aus wichtigen Gründen, namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens zwei
 Schülerinnen und Schüler überschritten werden.
 3
-Die Höchstschülerzahl einer Abteilung Werkjahr kann aus wichtigen Gründen, namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens fünf Schülerinnen und Schüler überschritten werden.
+Die Höchstschülerzahl einer Abteilung Werkjahr kann aus wichtigen Gründen,
+namentlich bei im Verlauf eines Schuljahrs Eintretenden, um höchstens fünf Schülerinnen und Schüler überschritten werden.
 4
 Die Höchstschülerzahl einer Abteilung kann überschritten werden, wenn im Einverständnis der beteiligten Lehrpersonen Abteilungen in einzelnen Fächern oder in
 einzelnen Lektionen zusammengelegt werden.
@@ -213,28 +228,40 @@ Das BKS kann in diesen Fällen die Lektionenzahl angemessen reduzieren.
 § 10
 Schulleitungen
 1
-Die Zuteilung der Ressourcen für die Schulleitungen durch das BKS an die
-Gemeinden beziehungsweise an die Gemeindeverbände basiert auf der im Anhang 5
+Die Zuteilung der Ressourcen für die Schulleitungen durch das BKS an die Gemeinden beziehungsweise an die Gemeindeverbände basiert auf der im Anhang 5
 dieser Verordnung aufgeführten Pensentabelle für die Schulleitung.
 1bis
-Gemeinden, die Spezialklassen führen, erhalten zusätzliche zehn Stellenprozente
-für ihre Schulleitung. *
+…*
 2
-Stichtag für die Berechnung ist der 15. September. Die zugeteilten Ressourcen gel ten alsdann für die Dauer von drei Jahren, soweit die bestehende Schulorganisation
-in diesem Zeitraum keine substanziellen Veränderungen erfährt.
+Stichtag für die Berechnung ist der 15. September. Die zugeteilten Ressourcen
+gelten alsdann für die Dauer von drei Jahren, soweit die bestehende Schulorganisation in diesem Zeitraum keine substanziellen Veränderungen erfährt.
+
+4
+
+421.321
+2bis
+
+Zusätzliche Ressourcen für die Schulleitungen im Umfang von maximal 10 %
+erhalten Gemeinden beziehungsweise Gemeindeverbände, die *
+a)
+eine Spezialklasse führen,
+b)
+einen neuen Standort für einen Regionalen Integrationskurs oder eine Integrations- und Berufsbildungsklasse eröffnen, befristet für den Initialaufwand von
+6 Monaten,
+c)
+in ihrem Schulkreis über eine in einem Wohnheim für schulpflichtige unbegleitete Asylsuchende integrierte Schule verfügen,
+d)
+Standort sind von mindestens vier Abteilungen regional organisierter Sonderformen der Volksschule.
 3
 Das BKS koordiniert die Einreihung der Löhne der Schulleitungen, wenn sich im
 Vergleich zu anderen Schulen mit ähnlichen Strukturen und Schulleitungsmodellen
 wesentliche Differenzen ergeben.
 
-4
-
-421.321
 2. Zusatzlektionen
 § 11
 Zuteilung
 1
-Das BKS teilt die vom Grossen Rat beschlossenen finanziellen Mittel für Zusatz lektionen den Gemeinden und Gemeindeverbänden für deren Schulen (ohne Bezirksschule) nach Massgabe folgender Faktoren zu:
+Das BKS teilt die vom Grossen Rat beschlossenen finanziellen Mittel für Zusatzlektionen den Gemeinden und Gemeindeverbänden für deren Schulen (ohne Bezirksschule) nach Massgabe folgender Faktoren zu:
 a)
 Anteil der Schülerinnen und Schüler ohne schweizerisches, deutsches, liechtensteinisches oder österreichisches Bürgerrecht mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand der Schülerinnen und Schüler mit Wohnsitz
 am gleichen Ort (Ausländerquote),
@@ -246,17 +273,19 @@ c) * Anteil der Einkommensschwachen, das heisst, Anteil der Steuerpflichtigen de
 Gemeinde mit Kinder- oder Unterstützungsabzug, die in der unteren Hälfte
 der kantonalen Einkommensverteilung (satzbestimmendes Einkommen) liegen, gemessen am Gesamtbestand der Bevölkerung mit Kinder- oder Unterstützungsabzug mit Wohnsitz am gleichen Ort (Quote Einkommensschwache).
 2
-Bei Schulen in Gemeinden mit sozial unterschiedlichen Quartierstrukturen, die aufgrund der gemeindeweiten Faktoren gemäss Absatz 1 unterhalb der Anspruchsberechtigung liegen, wird auf Basis der drei Faktoren ein allfälliger Anspruch pro
+Bei Schulen in Gemeinden mit sozial unterschiedlichen Quartierstrukturen, die
+aufgrund der gemeindeweiten Faktoren gemäss Absatz 1 unterhalb der Anspruchsberechtigung liegen, wird auf Basis der drei Faktoren ein allfälliger Anspruch pro
 Quartierschule berechnet.
 3
-In ausserordentlich sozial belasteten Klassensituationen, die Gemeinden oder
-Gemeindeverbände ohne Anspruch auf Zusatzlektionen gemäss Absatz 1 betreffen,
+In ausserordentlich sozial belasteten Klassensituationen, die Gemeinden oder Gemeindeverbände ohne Anspruch auf Zusatzlektionen gemäss Absatz 1 betreffen,
 kann das BKS auch diesen Zusatzlektionen für das laufende Schulhalbjahr oder
 Schuljahr zuteilen. Ausnahmsweise ist eine einmalige Verlängerung bis maximal ein
 weiteres Schuljahr möglich. *
+5
+
+421.321
 § 12
 Verwendung
-1
 Mindestens die Hälfte der zugesprochenen Zusatzlektionen haben die Schulen für
 den Unterricht nach Stundentafel zu verwenden. Maximal die Hälfte des Gegenwerts
 der zugesprochenen Zusatzlektionen darf anderweitig eingesetzt werden, soweit die
@@ -265,19 +294,18 @@ Abs. 1 lit. a–c dient.
 2
 Das BKS kann die Zuteilung der Zusatzlektionen an weitere Bedingungen und
 Auflagen knüpfen.
+1
+
 § 13
 Wirkungsüberprüfung
 1
 Das BKS sorgt für eine periodische Wirkungsüberprüfung der Zusatzlektionen.
 
-5
-
-421.321
 3. Assistenzen in sehr schwierigen Klassensituationen
 § 14
 Zuteilung
 1
-Das BKS kann bei sehr schwierigen Klassensituationen an Real- und Sekundar schulen auf Gesuch der Schulpflege eine Assistenzperson oder eine zusätzliche
+Das BKS kann bei sehr schwierigen Klassensituationen an Real- und Sekundarschulen auf Gesuch der Schulpflege eine Assistenzperson oder eine zusätzliche
 Lehrperson zuteilen.
 2
 Von einer sehr schwierigen Klassensituation an Real- und Sekundarschulen wird
@@ -290,18 +318,23 @@ schwerwiegende Vorfälle zu verzeichnen sind, wie beispielsweise Mobbing,
 Gewalt und Auswüchse von Suchtverhalten.
 § 15
 Subsidiarität und Befristung
-1
 Die Assistenz wird nur gewährt, wenn alle zur Verfügung stehenden schulinternen
 Ressourcen für Schülerinnen und Schüler sowie Unterstützungsangebote für Lehrpersonen ausgeschöpft sind.
 2
 Die Zuteilung einer Assistenz ist auf ein halbes Jahr befristet.
+1
+
+6
+
+421.321
 
 4. Schlussbestimmung
 § 16
 Inkrafttreten
+Diese Verordnung tritt mit Ausnahme der §§ 1–9 sowie der Anhänge 2–4 am
+1. August 2013 in Kraft. Die §§ 1–9 sowie die Anhänge 2–4 treten am 1. August
+2014 in Kraft.
 1
-Diese Verordnung tritt mit Ausnahme der §§ 1–9 sowie der Anhänge 2–4 am 1. August 2013 in Kraft. Die §§ 1–9 sowie die Anhänge 2–4 treten am 1. August 2014 in
-Kraft.
 
 Aarau, 27. Juni 2012
 
@@ -311,7 +344,7 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-6
+7
 
 421.321
 
@@ -340,6 +373,11 @@ Beschluss
 25.11.2015
 25.11.2015
 25.11.2015
+02.11.2016
+02.11.2016
+02.11.2016
+
+8
 
 Inkrafttreten
 01.08.2014
@@ -365,6 +403,9 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 7a
@@ -390,6 +431,9 @@ Anhang 4
 § 6 Abs. 1, lit. b)
 Anhang 1
 Anhang 3
+§ 6a
+§ 10 Abs. 1bis
+§ 10 Abs. 2bis
 
 Änderung
 eingefügt
@@ -415,6 +459,9 @@ eingefügt
 aufgehoben
 Inhalt geändert
 Inhalt geändert
+eingefügt
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2014/3-7
@@ -440,8 +487,9 @@ AGS 2016/3-4
 AGS 2016/3-5
 AGS 2016/3-6
 AGS 2016/3-4
-
-7
+AGS 2017/5-12
+AGS 2017/5-12
+AGS 2017/5-12
 
 421.321
 
@@ -460,9 +508,12 @@ Element
 § 5 Abs. 2, lit. d)
 § 5 Abs. 3
 § 6 Abs. 1, lit. b)
+§ 6a
 § 7 Abs. 2, lit. a)
 § 7a
 § 10 Abs. 1bis
+§ 10 Abs. 1bis
+§ 10 Abs. 2bis
 § 11 Abs. 1, lit. c)
 § 11 Abs. 3
 Anhang 1
@@ -470,8 +521,6 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 4
-
-8
 
 Beschluss
 21.01.2015
@@ -487,9 +536,12 @@ Beschluss
 21.01.2015
 21.01.2015
 25.11.2015
+02.11.2016
 21.01.2015
 20.11.2013
 20.11.2013
+02.11.2016
+02.11.2016
 26.03.2014
 26.03.2014
 26.03.2014
@@ -512,9 +564,12 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2016
+01.08.2017
 01.08.2015
 01.08.2014
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -537,8 +592,11 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 geändert
 eingefügt
+eingefügt
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -562,9 +620,12 @@ AGS 2015/2-3
 AGS 2015/2-3
 AGS 2015/2-3
 AGS 2016/3-5
+AGS 2017/5-12
 AGS 2015/2-3
 AGS 2014/3-7
 AGS 2014/3-7
+AGS 2017/5-12
+AGS 2017/5-12
 AGS 2014/3-14
 AGS 2014/3-14
 AGS 2014/3-14
@@ -572,6 +633,8 @@ AGS 2016/3-6
 AGS 2014/3-14
 AGS 2016/3-4
 AGS 2015/2-3
+
+9
 
 421.321
 Anhang 1 1 (Stand 1. August 2016)
