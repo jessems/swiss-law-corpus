@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.11"
 title: "Direktionsverordnung über die Beurteilung und Schullaufbahnentscheide in der Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/115646/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/115650/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21164"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Beurteilung und Schullaufbahnentscheide in der Volksschule
 (DVBS)
-vom 14.05.2013 (Stand 01.08.2013)
+vom 14.05.2013 (Stand 01.08.2017)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 25, 26 und 74 des Volksschulgesetzes vom 19. März 1992
@@ -189,9 +189,10 @@ im deutschsprachigen Kantonsteil den Besuch der Mittelschulvorbereitung,
 
 4
 
-l
+l*
 
-im deutschsprachigen Kantonsteil die Aufnahme in den gymnasialen Unterricht im 9. Schuljahr,
+im deutschsprachigen Kantonsteil die Aufnahme in das erste Jahr des
+gymnasialen Bildungsgangs,
 m im deutschsprachigen Kantonsteil die Aufnahme in die Handelsmittelschulen, in die Fachmittelschulen und in die Berufsmaturitätsschulen.
 2
 Die Schulleitung trifft die Schullaufbahnentscheide.
@@ -914,9 +915,9 @@ Mittelschulvorbereitung
 Besteht die begründete Annahme, dass eine Sekundarschülerin oder ein Sekundarschüler die Lernziele der Mittelschulvorbereitung erreicht, so bewilligt
 die Schulleitung den Besuch der Mittelschulvorbereitung.
 Art. 52
-Gymnasialer Unterricht im 9. Schuljahr
+Erstes Jahr des gymnasialen Bildungsgangs *
 1
-Die Aufnahmen in den gymnasialen Unterricht im 9. Schuljahr, die Promotionen und die Wiederholungsmöglichkeiten richten sich nach der Mittelschulgesetzgebung.
+Die Aufnahmen in das erste Jahr des gymnasialen Bildungsgangs, die Promotionen und die Wiederholungsmöglichkeiten richten sich nach der Mittelschulgesetzgebung. *
 Art. 53
 
 Handelsmittelschule, Berufsmaturitätsschule
@@ -1039,18 +1040,33 @@ Der Erziehungsdirektor: Pulver
 Änderungstabelle - nach Beschluss
 Beschluss
 14.05.2013
+16.06.2017
+16.06.2017
+16.06.2017
 
 Inkrafttreten
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
+Art. 11 Abs. 1, l
+Art. 52
+Art. 52 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 13-47
+17-033
+17-033
+17-033
 
 21
 
@@ -1059,15 +1075,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 11 Abs. 1, l
+Art. 52
+Art. 52 Abs. 1
 
 Beschluss
 14.05.2013
+16.06.2017
+16.06.2017
+16.06.2017
 
 Inkrafttreten
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
 
 Änderung
 Erstfassung
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 13-47
+17-033
+17-033
+17-033
