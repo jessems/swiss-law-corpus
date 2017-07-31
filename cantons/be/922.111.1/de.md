@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "de"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/100414/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/100422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Jagd (JaDV)
-vom 27.03.2003 (Stand 01.05.2017)
+vom 27.03.2003 (Stand 01.08.2017)
 
 Die Volkswirtschaftsdirektion des Kantons Bern,
 gestützt auf Artikel 36 der Jagdverordnung vom 26. Februar 2003 (JaV) 1),
@@ -527,18 +527,21 @@ Jagdhunde, welche am 1. Dezember 2009 das dritte Altersjahr vollendet haben, mü
 erfüllen.
 
 A1 Anhang 1: zu Artikel 21
-Art. A1-1 Gebiete mit vollständigem Jagdverbot (Art. 15 Abs. 1 Bst. b JaV 1))
+Art. A1-1
+
+Gebiete mit vollständigem Jagdverbot im Berner Mittelland (Art.
+15 Abs. 1 Bst. b JaV1)) *
 1
 Wildquerung Islerenhölzli (Strasse T10 zwischen Ins und Gampelen)
-a
+a*
 b
 
-LK 1:25 000, Blatt: 1145 Bieler See, 1165 Murten
+LK 1:25 000, Blätter: 1145 Bieler See, 1165 Murten
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
 2
 Wildquerungen Birchiwald A17.1 (SBB-Neubaustrecke) und A17.2 (A1 und
-Kantonsstrasse Nr.1)
+Kantonsstrasse Nr.1) *
 a
 b
 
@@ -547,7 +550,7 @@ Grenzen: Im Umkreis von jeweils 350 Metern von den Scheitelpunkten in
 der Mitte der Überführungen.
 3
 Wildquerung Neu-Ischlag A35 (SBB-Neubaustrecke und A1, bei Utzenstorf)
-a
+a*
 b
 
 LK 1:25 000, Blatt: 1127 Solothurn
@@ -555,10 +558,11 @@ Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
 4
 Wildquerung Grauholz (A1 zwischen Bern und Schönbühl)
-a
+a*
 1)
 
 LK 1:25 000, Blatt: 1167 Worb
+
 BSG 922.111
 
 11
@@ -571,14 +575,59 @@ Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
 5
 Wildquerung Stöck (A5 zwischen Pieterlen und Biel)
-a
+a*
 b
 
 LK 1:25 000, Blatt: 1126 Büren a. A.
 Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
 Überführung.
 
+Art. A1-2 * Gebiete mit vollständigem Jagdverbot im Berner Jura (Art. 15 Abs.
+1 Bst. b JaV1))
+1
+Wildquerung Tunnel de Loveresse (N16 zwischen Tavannes und Court)
+a
+b
+
+LK 1:25 000, Blatt: 1106 Moutier
+Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
+Überführung.
+2
+Wildquerung Galerie de Bévilard (N16 zwischen Tavannes und Court)
+a
+b
+
+LK 1:25 000, Blatt: 1106 Moutier
+Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
+Überführung.
+3
+Wildquerung Ponts Champ Argent (N16 zwischen Tavannes und Court)
+a
+b
+
+LK 1:25 000, Blatt: 1106 Moutier
+Grenzen: Im Umkreis von 350 Metern vom Mittelpunkt der Unterführung.
+4
+Wildquerung Ponts Fin sous Montoz (N16 zwischen Tavannes und Court)
+a
+b
+
+LK 1:25 000, Blatt: 1106 Moutier
+Grenzen: Im Umkreis von 350 Metern vom Mittelpunkt der Unterführung.
+5
+Wildquerung Galerie de Sorvilier (N16 zwischen Tavannes und Court)
+a
+b
+
+LK 1:25 000, Blatt: 1106 Moutier
+Grenzen: Im Umkreis von 350 Metern vom Scheitelpunkt in der Mitte der
+Überführung.
+
 Bern, 27. März 2003
+
+1)
+
+BSG 922.111
 
 Die Volkswirtschaftsdirektorin:
 Zölch-Balmer
@@ -641,6 +690,13 @@ Inkrafttreten
 29.06.2016
 29.06.2016
 29.06.2016
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
 
 01.05.2017
 01.05.2017
@@ -649,6 +705,13 @@ Inkrafttreten
 01.05.2017
 01.05.2017
 01.05.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -680,6 +743,13 @@ Art. 16 Abs. 3
 Art. 16 Abs. 3a
 Art. 16 Abs. 4
 Art. 19 Abs. 2
+Art. A1-1
+Art. A1-1 Abs. 1, a
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3, a
+Art. A1-1 Abs. 4, a
+Art. A1-1 Abs. 5, a
+Art. A1-2
 
 Änderung
 Erstfassung
@@ -734,6 +804,13 @@ geändert
 eingefügt
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 16-050
 16-050
@@ -742,6 +819,13 @@ geändert
 16-050
 16-050
 16-050
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
 
 13
 
@@ -778,6 +862,13 @@ Art. 17 Abs. 3
 Art. 19 Abs. 2
 Titel T1
 Art. T1-1
+Art. A1-1
+Art. A1-1 Abs. 1, a
+Art. A1-1 Abs. 2
+Art. A1-1 Abs. 3, a
+Art. A1-1 Abs. 4, a
+Art. A1-1 Abs. 5, a
+Art. A1-2
 
 Beschluss
 27.03.2003
@@ -866,6 +957,13 @@ eingefügt
 29.06.2016
 17.09.2009
 17.09.2009
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
 
 01.05.2017
 01.05.2017
@@ -878,6 +976,13 @@ eingefügt
 01.05.2017
 01.12.2009
 01.12.2009
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 geändert
 geändert
@@ -889,6 +994,13 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 16-050
@@ -902,3 +1014,10 @@ eingefügt
 16-050
 09-109
 09-109
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
