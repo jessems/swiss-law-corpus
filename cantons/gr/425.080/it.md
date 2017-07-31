@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.080"
 title: "Verordnung über Beitragszahlungen und Gebühren im Mittelschulwesen des Kantons Graubünden"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/52681/it"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/52685/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9897"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza concernente il versamento di sussidi e gli
 emolumenti nel settore delle scuole medie del Cantone dei
 Grigioni (OSESM)
-del 30 giugno 2015 (stato 1 agosto 2015)
+del 30 giugno 2015 (stato 1 agosto 2017)
 
 emanata dal Governo il 30 giugno 2015
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) nonché l'art. 19 della legge sulle
@@ -30,8 +30,7 @@ sulla base della legge sulle scuole medie.
 Art. 2
 Allievi grigionesi
 1
-Sono considerati allievi grigionesi i giovani che frequentano una scuola media grigionese, che dimorano durevolmente nel Cantone dei Grigioni con il consenso del
-rappresentante legale e che hanno almeno un genitore con domicilio civile nel Cantone dei Grigioni. Al posto del domicilio dei genitori, in caso di loro decesso subentra il domicilio civile del giovane.
+Sono considerati allievi grigionesi i giovani che dimorano durevolmente nel Cantone dei Grigioni con il consenso del rappresentante legale e che hanno almeno un ge nitore con domicilio civile nel Cantone dei Grigioni. Al posto del domicilio dei genitori, in caso di loro decesso subentra il domicilio civile del giovane. *
 2
 Allievi grigionesi che frequentano una scuola media privata sono considerati allievi
 aventi diritto a sussidi ai sensi della legge sulle scuole medie.
@@ -41,6 +40,8 @@ Unità allievo computabili
 L'unità allievo computabile per allievo avente diritto a sussidi si basa sul numero di
 settimane di scuola frequentate diviso per il numero di settimane di scuola dell'anno
 scolastico, comprendente almeno 38 settimane di scuola.
+2
+Le scuole medie comunicano all'Ufficio entro il 15 luglio i dati necessari per calcolare le unità allievo computabili.
 1)
 2)
 
@@ -52,9 +53,26 @@ CSC 425.000
 1
 
 425.080
-2
+3
 
-Le scuole medie comunicano all'Ufficio entro il 15 luglio i dati necessari per calcolare le unità allievo computabili.
+Gli allievi grigionesi i cui genitori eleggono domicilio civile al di fuori del Cantone
+dei Grigioni nel corso di un anno scolastico, con effetto alla fine dell'anno scolastico
+perdono il diritto a sussidi ai sensi della legge sulle scuole medie nonché di norma il
+diritto di frequentare la scuola cantonale grigione. Il cambio di domicilio deve essere
+comunicato entro dieci giorni alla scuola e all'Ufficio. *
+4
+I comuni erogano il sussidio per allievi del liceo inferiore fino al termine dell'anno
+scolastico nel quale i genitori eleggono domicilio civile al di fuori del Cantone. *
+Art. 3a *
+Certificazione delle scuole medie
+1
+Le scuole medie sono tenute a conseguire un certificato di qualità esterno determinato dal Cantone.
+2
+Il Cantone può concedere un contributo per i costi di certificazione delle scuole
+medie.
+3
+Le scuole medie concedono all'Ufficio di prendere visione dei rapporti dell'organo
+di valutazione e certificazione.
 Art. 4
 Spese per frequentare la scuola
 1
@@ -66,15 +84,16 @@ Art. 5
 Tassa scolastica
 1
 Gli allievi grigionesi che frequentano le classi dalla prima alla sesta liceo nonché le
-classi dalla prima alla terza della scuola media di commercio o della scuola specia lizzata devono versare ogni anno una tassa scolastica di 640 franchi.
+classi dalla prima alla terza della scuola media di commercio o della scuola specia lizzata devono versare ogni anno una tassa scolastica di 640 franchi. Se i genitori di
+questi allievi trasferiscono il proprio domicilio in un altro Cantone o all'estero nel
+corso dell'anno scolastico, l'ammontare della tassa scolastica dell'anno scolastico già
+iniziato non cambia. *
 2
 Per allievi delle scuole medie private non aventi diritto a sussidi ai sensi della legge
 sulle scuole medie valgono le quote proprie della scuola.
 3
-Per gli allievi i cui genitori sono domiciliati fuori del Cantone dei Grigioni e che
-frequentano la Scuola cantonale grigione in base a un'autorizzazione dell'Ufficio, la
-tassa scolastica corrisponde alle aliquote previste dall'Accordo scolastico regionale
-della Svizzera orientale vigenti per le scuole con obbligo di ammissione.
+Per gli allievi i cui genitori hanno eletto domicilio al di fuori del Cantone dei Grigioni nel corso dell'anno scolastico precedente e che tuttavia frequentano la Scuola
+cantonale grigione in base a un'autorizzazione dell'Ufficio, la tassa scolastica corrisponde alle aliquote previste dall'Accordo scolastico regionale della Svizzera orientale vigenti per le scuole con obbligo di ammissione. *
 Art. 6
 Riduzione della tassa scolastica
 1
@@ -82,10 +101,14 @@ Agli allievi grigionesi che abbandonano una scuola media prima del primo febbrai
 viene condonato il 50 per cento della tassa scolastica.
 2
 Agli allievi grigionesi che accedono a una scuola media dopo il primo febbraio viene fatturato il 50 per cento della tassa scolastica.
+2
+
+425.080
 Art. 7
 Condono della tassa scolastica
 1
-Agli allievi grigionesi in congedo viene condonato il 50 per cento della tassa scolastica per ciascun semestre di congedo.
+Agli allievi grigionesi di scuola media in congedo viene condonato il 50 per cento
+della tassa scolastica per ciascun semestre di congedo. *
 2
 La direzione della scuola può condonare la tassa scolastica agli allievi che frequentano una scuola media nel Cantone nel quadro di un programma di scambio tra allievi.
 Art. 8
@@ -98,15 +121,10 @@ Per il conseguimento della maturità specializzata in seguito alla positiva conc
 3
 Nel quarto anno della scuola media di commercio, durante il quale viene svolto il
 periodo di pratica di lunga durata, va corrisposto un emolumento di 460 franchi.
-
-2
-
-425.080
 Art. 9
 Termini di pagamento e competenza
 1
-La tassa scolastica nonché l'emolumento per il conseguimento della maturità specializzata e per il periodo di pratica di lunga durata della scuola media di commercio
-devono essere versati entro il 31 gennaio. La fatturazione viene effettuata dalle scuole medie.
+La tassa scolastica deve essere versata entro il 31 gennaio. La fatturazione viene effettuata dalle scuole medie. L'emolumento per il conseguimento della maturità specializzata nonché per il periodo di pratica di lunga durata della scuola media di com mercio è pagabile dopo la fatturazione da parte delle scuole medie. *
 2
 L'emolumento per sostenere l'esame d'ammissione cantonale viene fatturato
 dall'Ufficio dopo l'iscrizione.
@@ -120,9 +138,13 @@ L'Ufficio comunica alle scuole medie entro il 15 settembre le unità allievo com
 Per gli allievi grigionesi, le scuole medie fatturano ai rispettivi comuni di domicilio
 secondo le direttive dell'Ufficio il sussidio comunale per unità allievo computabile.
 3
-Al termine del primo semestre, le scuole medie possono fatturare ai comuni di domicilio un acconto dell'ammontare di 7000 franchi per allievo grigionese del liceo
-inferiore.
+Entro il 15 ottobre, le scuole medie informano i comuni di domicilio degli allievi
+grigionesi che frequentano il liceo inferiore della scuola media. Al termine del primo
+semestre fatturano ai comuni di domicilio un acconto dell'ammontare di 7000 franchi per allievo grigionese del liceo inferiore. *
 
+3
+
+425.080
 3. Forfetarie per scuole medie private
 Art. 11
 Forfetaria d'esercizio
@@ -148,10 +170,6 @@ g)
 aumento pari a un quinto della spesa per l'acquisto di mobilio e materiale informatico risultante nel corso della nuova costruzione della mensa/mediateca,
 la prima volta per l'anno scolastico successivo all'approvazione del conteggio
 finale.
-
-3
-
-425.080
 Art. 12
 Forfetaria per costi amministrativi
 1
@@ -172,9 +190,12 @@ del liceo o della scuola specializzata nel campo professionale della pedagogia. 
 si basa sullo svolgimento di quattro lezioni singole per 38 settimane all'anno nella
 prima lingua italiano o romancio e di due lezioni singole di insegnamento immersivo
 nella lingua corrispondente per 38 settimane all'anno in una delle materie biologia,
-storia o geografia. Le lezioni vanno impartite da insegnanti la cui prima lingua è il
-romancio o l'italiano.
+storia o geografia. Le lezioni si tengono durante almeno quattro anni scolastici consecutivi a partire dalla terza classe di liceo, rispettivamente durante due anni consecutivi di scuola specializzata nel campo professionale della pedagogia e vanno impartite da insegnanti la cui prima lingua è il romancio o l'italiano. *
+4
+
+425.080
 3
+
 La forfetaria per le lingue secondo la legge sulle scuole medie rimane invariata a
 prescindere dal numero di materie insegnate in modo immersivo.
 Art. 15
@@ -194,14 +215,10 @@ arti visive, matematica e scienze naturali. Il pagamento si basa sulle unità al
 computabili.
 2
 L'erogazione della forfetaria per talenti richiede per quanto riguarda il settore sport
-il marchio di qualità Swiss Olympic Sport School o Swiss Olympic Partner School,
-per quanto riguarda il settore musica il partenariato con un conservatorio, per quanto
-riguarda il settore delle arti visive il partenariato con una scuola d'arti applicate e per
-quanto riguarda i settori matematica e scienze naturali il partenariato con un'università o con un politecnico federale.
-
-4
-
-425.080
+il marchio di qualità Swiss Olympic Sport School o Swiss Olympic Partner School
+oppure il partenariato con un istituto universitario nel settore disciplinare dello sport,
+per quanto riguarda i settori musica e arti visive il partenariato con un'alta scuola
+d'arte nonché per quanto riguarda i settori matematica e scienze naturali il partenariato con un'università o con un politecnico federale. *
 Art. 17
 2. Richiesta e annuncio
 1
@@ -218,12 +235,17 @@ Comunicazione della forfetaria d'esercizio approssimativa
 1
 La forfetaria d'esercizio approssimativa per l'anno scolastico corrente viene comunicata a settembre e si basa su una proiezione dei costi netti della Scuola cantonale
 grigione per l'anno contabile corrente.
+
+5
+
+425.080
 Art. 19
 Termini di pagamento
 1
 I pagamenti effettuati nel corso dell'anno si basano sulle forfetarie d'esercizio,
-d'investimento e supplementari versate nell'anno scolastico precedente nonché sulle
-unità allievo computabili annunciate dalle scuole medie. Vengono effettuati i se guenti pagamenti:
+d'investimento e supplementari calcolate approssimativamente a settembre dell'anno
+scolastico in corso nonché sulle unità allievo computabili annunciate dalle scuole
+medie. Vengono effettuati i seguenti pagamenti: *
 a)
 38 per cento del sussidio complessivo previsto con valuta 20 ottobre;
 b)
@@ -242,17 +264,13 @@ allievo computabili nonché sulla forfetaria d'esercizio, amministrativa e d'inv
 2
 La forfetaria d'investimento a destinazione vincolata viene indicata separatamente
 nel pagamento a saldo.
-
-5
-
-425.080
 Art. 21
 Rendiconto sull'anno contabile trascorso
 1
-Il rendiconto viene presentato annualmente all'Ufficio entro il 15 luglio, allegando
+Il rendiconto viene presentato annualmente all'Ufficio entro il 31 ottobre, allegando
 il conto annuale riveduto, il rapporto annuale con rapporto di revisione, nonché la
 documentazione relativa al conto "riserva per investimenti a destinazione vincolata"
-secondo le direttive del Dipartimento.
+secondo le direttive del Dipartimento. *
 2
 La presentazione del rendiconto all'Ufficio contiene una conferma relativa al rispetto delle prescrizioni sugli appalti pubblici. La conferma deve essere firmata dalla
 direzione della scuola media e dal presidente dell'ente responsabile competente.
@@ -271,7 +289,11 @@ viene finanziato dal Cantone.
 2
 L'onere per gli esperti di maturità specializzata sanitaria viene indennizzato confor memente alle disposizioni dell'ordinanza per i collaboratori a titolo accessorio del
 Cantone dei Grigioni.
+6
+
+425.080
 3
+
 I lavori di coordinamento del centro di formazione Surselva per il conseguimento
 della maturità specializzata sanitaria vengono indennizzati con una forfetaria di
 200 franchi per allievo avente diritto a sussidi.
@@ -282,46 +304,202 @@ Esecuzione
 1
 L'esecuzione compete all'Ufficio.
 2
-L'attuazione delle direttive risultanti dalla perequazione finanziaria nell'anno scolastico 2015/16 viene disciplinata dal Dipartimento.
+…*
+Art. 25 *
+Disposizione transitoria
+1
+L'Ufficio può erogare la forfetaria per talenti per l'anno scolastico 2016/17 a scuole
+medie private che entro il 30 settembre 2017 dispongono di un programma di promozione approvato dal Governo per il settore disciplinare sport conformemente
+all'articolo 16 capoverso 2.
 
-6
+7
 
 425.080
 
 Tabella modifiche - Secondo decisione
 Decisione
 30.06.2015
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+
+8
 
 Entrata in vigore
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elemento
 atto normativo
+Art. 2 cpv. 1
+Art. 3 cpv. 3
+Art. 3 cpv. 4
+Art. 3a
+Art. 5 cpv. 1
+Art. 5 cpv. 3
+Art. 7 cpv. 1
+Art. 9 cpv. 1
+Art. 10 cpv. 3
+Art. 14 cpv. 2
+Art. 16 cpv. 2
+Art. 19 cpv. 1
+Art. 21 cpv. 1
+Art. 24 cpv. 2
+Art. 25
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
 
 Rimando AGS
 2015-026
-
-7
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
 
 425.080
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-8
+Art. 2 cpv. 1
+Art. 3 cpv. 3
+Art. 3 cpv. 4
+Art. 3a
+Art. 5 cpv. 1
+Art. 5 cpv. 3
+Art. 7 cpv. 1
+Art. 9 cpv. 1
+Art. 10 cpv. 3
+Art. 14 cpv. 2
+Art. 16 cpv. 2
+Art. 19 cpv. 1
+Art. 21 cpv. 1
+Art. 24 cpv. 2
+Art. 25
 
 Decisione
 30.06.2015
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
 
 Entrata in vigore
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
 
 Rimando AGS
 2015-026
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+2017-029
+
+9
