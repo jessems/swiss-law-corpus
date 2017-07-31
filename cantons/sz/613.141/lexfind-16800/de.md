@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.141"
 title: "Weisungen über die Sonderschulung"
 lang: "de"
-version: "2016-07-08"
-source: "https://www.lexfind.ch/tolv/82965/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/82970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16800"
 format: "pdf"
 ---
@@ -55,24 +55,25 @@ Aufsicht
 
 Die Aufsicht über das gesamte Sonderschulwesen obliegt dem Amt für Volksschulen und Sport.
 
-SRSZ 1.2.2017
-
-1
-
-613.141
 II. Arten der Sonderschulung
-§6
+§66
 
 Arten
 
 Es werden Sonderschulungen unterschieden für:
+SRSZ 1.2.2018
+
+1
+
+613.141
 a) geistige Behinderung,
 b) Körperbehinderung,
-c) schwere Verhaltens- und Beziehungsschwierigkeiten,
+c) Mehrfachbehinderungen,
 d) Hörbehinderung,
 e) Sehbehinderung,
 f) Sprachbehinderung,
-g) Mehrfachbehinderung.
+g) schwere Verhaltens- und Beziehungsschwierigkeiten,
+h) Autismusspektrumsstörungen.
 §7
 
 Formen
@@ -80,65 +81,106 @@ a) Heilpädagogische Früherziehung
 
 Die heilpädagogische Früherziehung umfasst als pädagogisch-therapeutische
 Massnahmen alle schulvorbereitenden, prophylaktischen, familienunterstützenden und ergänzenden Förderungsmassnahmen im Vorschul- und Kindergartenalter.
-§86
+§87
 
 b) Integrierte Sonderschulung
 
 Die integrierte Sonderschulung gewährleistet die auf die Bedürfnisse des behinderten Kindes oder Jugendlichen ausgerichtete Schulung und Förderung im
 kommunalen Volksschulangebot.
 2
-Für eine integrierte Sonderschulung müssen folgende Voraussetzungen gegeben sein:
-a) Die integrierte Sonderschulung ist für die Klasse, das Kind und die Lehrperson zumutbar.
-b) Die integrierte Schulung ist gegenüber einer separierten Schulung als mindestens gleichwertige Schulung ausgewiesen. Diese Abklärung erfolgt durch
-die Abteilung Schulpsychologie.
-c) Die notwendige Unterstützung und Begleitung durch heilpädagogische Fachkräfte, Lehrpersonen oder Klassenassistenzen ist gewährleistet. Die Intensität der Unterstützung und Begleitung wird durch die Abteilung Schulpsychologie festgelegt.
-d) Die Grösse der Klasse, in der ein behindertes Kind integriert wird, liegt in
-der Regel unter der durchschnittlichen kantonalen Klassengrösse.
-e) Die integrierte Schulung ist kostengleich oder kostengünstiger als eine dem
-Kind angemessene, separierte Schulung.
+Es werden folgende Formen integrierter Sonderschulung unterschieden:
+a) Integrierte Sonderschulungen gemäss § 6 Bst. a), b) und c) werden durch
+die kantonalen Heilpädagogischen Zentren durchgeführt;
+b) für integrierte Sonderschulungen gemäss § 6 Bst. d) und e) stehen Beratungs- und Unterstützungsangebote von spezialisierten Institutionen zur Verfügung;
+c) Integrierte Sonderschulungen gemäss § 6 Bst. h) ohne Kombination mit Bst.
+a) werden durch die Schulträger organisiert und durchgeführt.
 3
-Das Amt für Volksschulen und Sport legt die maximale Anzahl Lektionen für
-Unterstützung und Begleitung im Rahmen der integrierten Sonderschulung fest.
+Auf der Sekundarstufe I erfolgen integrierte Sonderschulungen von Jugendlichen mit geistiger Behinderung in der Regel in die Werkklasse oder Stammklasse C. Im Einzelfall kann eine Integration in die Realklasse oder Stammklasse B
+sowie in die Sekundarklasse oder Stammklasse A geprüft werden. Diese Abklärungen erfolgen durch die Abteilung Schulpsychologie.
 4
-Die Schülerbeurteilung richtet sich nach den Richtlinien der kantonalen Sonderschulen.
+Für die Schülerbeurteilung bei integrierter Sonderschulung gelten folgende
+Bestimmungen:
+a) Die Schülerbeurteilung bei Integrationen für Kinder und Jugendliche mit
+geistiger Behinderung oder Mehrfachbehinderung gemäss Abs. 2 Bst. a)
+richtet sich nach den Richtlinien der kantonalen Sonderschulen.
+b) Die Schülerbeurteilung bei Integrationen für Kinder mit körperlicher Behinderung gemäss Abs. 2 Bst. a) sowie bei Integrationen gemäss Abs. 2 Bst. b)
+und c) richtet sich nach den Leistungsanforderungen der Regelklasse.
+c) Das Verhalten wird bei Integrationen gemäss Abs. 2 Bst. c) in einem Wortbericht beurteilt.
 1
 
 2
 
 613.141
-Die zusätzlichen Unterstützungs- und Begleitpersonen gemäss Abs. 2 Bst. c
-werden bei verhaltensauffälligen Kindern oder Jugendlichen vom Schulträger
-und in den übrigen Fällen von den Heilpädagogischen Zentren angestellt.
-6
-Die integrierte Schulung wird abgebrochen, wenn die Voraussetzungen nach
-Abs. 2 nicht mehr erfüllt sind.
-5
+§ 8a 8
 
-§ 8b 7
+1. Voraussetzungen für die integrierte Sonderschulung
+
+Bei einer integrierten Sonderschulung trägt die Schulleitung die Verantwortung
+für die Schaffung geeigneter Rahmenbedingungen und sorgt für angemessene
+Gelingensbedingungen gemäss kantonalem Sonderpädagogischem Konzept.
+Folgende Voraussetzungen müssen für die Integration gegeben sein:
+a) Die integrierte Sonderschulung ist dem Bedarf des Kindes angemessen.
+b) Die integrierte Schulung wird gegenüber einer separierten Schulung als
+mindestens gleichwertige Schulung ausgewiesen.
+c) Die notwendige Unterstützung und Begleitung durch heilpädagogische Fachkräfte, Lehrpersonen oder Klassenassistenzen ist gewährleistet.
+d) Die Grösse der Klasse, in der ein behindertes Kind integriert wird, liegt in
+der Regel unter der durchschnittlichen kantonalen Klassengrösse.
+e) Die integrierte Schulung ist kostengleich oder kostengünstiger als eine dem
+Kind angemessene, separierte Schulung.
+2
+Die integrierte Schulung wird abgebrochen, wenn die Voraussetzungen nach
+Abs. 1 nicht mehr erfüllt sind.
+1
+
+§ 8b 9
 
 2. Unterstützung, Begleitung und Beratung
 
+Das Amt für Volksschulen und Sport legt den Umfang der Unterstützung und
+Begleitung im Rahmen der integrierten Sonderschulung fest und bestimmt im
+Einzelfall die Anzahl der Unterstützungs- und Beratungslektionen.
+2
+Der Unterstützungsbedarf wird bei Integrationen gemäss § 8 Abs. 2 Bst. a) und
+c) durch die Abteilung Schulpsychologie abgeklärt.
+3
+Die notwendige Unterstützung und Begleitung ist wie folgt gewährleistet:
+a) bei Integrationen nach § 8 Abs. 2 Bst. a) durch die Heilpädagogischen Zentren;
+b) bei Integrationen nach § 8 Abs. 2 Bst. c) durch die Schulträger;
+c) bei Integrationen nach § 8 Abs. 2 Bst. b) ist die Beratung und Unterstützung
+durch dafür spezialisierte Institutionen gewährleistet. Der diesbezügliche
+Unterstützungsbedarf wird direkt vom Amt für Volksschulen und Sport abgeklärt und festgelegt.
+4
 Bei Fachlehrpersonen für zusätzliche Unterstützung und Begleitung, die sowohl
 von den Heilpädagogischen Zentren (Kanton) als auch von einem Schulträger
 eingesetzt werden, kann die Anstellung durch einen Arbeitgeber mit entsprechender Vereinbarung erfolgen.
+1
+
 §9
 
 c) Separierte Sonderschulung
 
 Die Sonderschulung in einer spezialisierten Tagesschule oder einem Schulinternat gewährleistet die individuelle Bildung, Förderung und Erziehung des behinderten Kindes oder Jugendlichen.
-§ 10 8
+§ 10 10
 
 d) Einzelunterricht
 
-Kinder oder Jugendliche, die vorübergehend keiner der obgenannten Sonderschulmassnahmen zugeführt werden können, haben Anspruch auf Einzelförderung im Umfang von höchstens einem Drittel des ihrer Stufe entsprechenden
+Kinder oder Jugendliche, die vorübergehend keiner der obgenannten Sonderschulmassnahmen zugeführt werden können, haben Anspruch auf Einzelförde-
+
+1
+
+SRSZ 1.2.2018
+
+3
+
+613.141
+rung im Umfang von höchstens einem Drittel des ihrer Stufe entsprechenden
 Pensums in der Regelklasse.
 2
 Der Einzelunterricht stellt eine Auffang- oder Übergangsmassnahme dar. Die
 Abteilung Schulpsychologie legt im Einzelfall die weiteren Einzelheiten fest.
-1
 
 III. Kantonale Sonderschulen
-§ 11 9
+§ 11 11
 
 Auftrag
 
@@ -158,12 +200,6 @@ Organisationsform
 
 Für die Sonderschulen gilt die im Schulkonzept beschriebene Gliederung in
 Stufen und Klassen.
-
-SRSZ 1.2.2017
-
-3
-
-613.141
 § 13
 
 Zusammenarbeit mit den Erziehungsberechtigten
@@ -193,6 +229,10 @@ Schülerbeurteilung
 
 Die Schülerbeurteilung umfasst eine individuelle Förderplanung sowie einen
 jährlichen Schulbericht.
+
+4
+
+613.141
 § 16
 
 Lehrmittel, Materialien
@@ -204,9 +244,9 @@ IV. Schlussbestimmung
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 10
+Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 12
 Mit ihrem Inkrafttreten werden die Weisungen über die Führung und Verwaltung der kantonalen Sonderschulen Schwyz und Freienbach vom 5. September
-1978 11 aufgehoben.
+1978 13 aufgehoben.
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
@@ -223,26 +263,26 @@ Fassung vom 2. Juli 2008.
 Fassung vom 2. Juli 2008.
 5
 Fassung vom 2. Juli 2008.
+6
+Fassung vom 15. Juni 2016.
+7
+Abs. 1 in der Fassung vom 2. Juli 2008; Abs. 2 bis 4 in der Fassung vom und Abs. 5 und 6
+aufgehoben am 15. Juni 2016.
+8
+Neu eingefügt am 15. Juni 2016.
+9
+Neu eingefügt am 15. Juni 2016.
+10
+Abs. 2 in der Fassung vom 2. Juli 2008.
+11
+Abs. 1 in der Fassung vom 2. Juli 2008.
+12
+Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1513) und vom 15. Juni 2016 am
+8. Juli 2016 (§ 8b Abs. 4) bzw. 1. August 2017 (Abl 2016 1644) in Kraft getreten.
+13
+GS 17-74.
 2
 
-4
-
-613.141
-6
-
-Abs. 1, 2 Bst. b und c, 3 bis 6 in der Fassung vom 2. Juli 2008.
-Neu eingefügt am 15. Juni 2016.
-8
-Abs. 2 in der Fassung vom 2. Juli 2008.
-9
-Abs. 1 in der Fassung vom 2. Juli 2008.
-10
-Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1513) und vom 15. Juni 2016 am
-8. Juli 2016 (Abl 2016 1644) in Kraft getreten.
-11
-GS 17-74.
-7
-
-SRSZ 1.2.2017
+SRSZ 1.2.2018
 
 5
