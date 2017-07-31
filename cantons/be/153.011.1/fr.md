@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125983/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/125992/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le personnel (OPers)
-du 18.05.2005 (état au 01.01.2017)
+du 18.05.2005 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 109, alinéa 1 de la loi du 16 septembre 2004 sur le personnel
@@ -304,6 +304,12 @@ Il indique en particulier la fonction, la classe de traitement et le degré d’
 
 Il est établi et géré selon les consignes du Conseil-exécutif et de la Direction
 de la magistrature. *
+4
+
+Le service compétent de la Direction de l’instruction publique administre, dans
+la limite des ressources autorisées en vertu de la législation spéciale, des
+postes dans les écoles du degré secondaire II et les écoles supérieures pour
+lesquelles aucun poste n’est prévu à l’état des postes. *
 Art. 11
 Création de postes
 1
@@ -311,17 +317,17 @@ Les postes à durée indéterminée créés en supplément par rapport à l’an
 précédente doivent être motivés et approuvés au budget par le Conseil-exécutif dans le cadre de l’approbation des charges de personnel. Sont également
 soumis à autorisation les rapports de travail à durée déterminée se succédant
 sans interruption pendant plus de cinq ans (art. 16a, al. 2 LPers). *
+
+7
+
+153.011.1
+
 2
 
 S’agissant des autorités judiciaires et du Ministère public, la Direction de la
 magistrature arrête la création de postes à durée indéterminée, pour autant
 qu’il ne s’agisse pas de nouveaux postes de juge, de procureur ou procureure
 ou de procureur ou procureure des mineurs. *
-
-7
-
-153.011.1
-
 3
 
 En plus de l’état des postes qui a été approuvé, des postes supplémentaires
@@ -372,15 +378,15 @@ de travail n’intervient durant la période probatoire, ces rapports deviennent
 Si la période probatoire est écourtée en raison d’une absence au poste de
 travail, l’autorité d'engagement peut la prolonger en conséquence de deux
 mois au plus. *
-5
-
-Toute prolongation de la période probatoire ou toute résiliation des rapports
-de travail intervenue durant cette période doit être signalée à l’Office du personnel.
 
 153.011.1
 
 8
 
+5
+
+Toute prolongation de la période probatoire ou toute résiliation des rapports
+de travail intervenue durant cette période doit être signalée à l’Office du personnel.
 Art. 14
 Compétence
 1
@@ -420,7 +426,6 @@ f
 g
 h
 i*
-k
 
 l'autorité d’engagement,
 la nature des rapports de travail,
@@ -431,12 +436,15 @@ la date d’entrée en fonction,
 le degré d’occupation,
 le lieu de travail,
 …
-les éventuelles restrictions à la liberté d’établissement (p. ex. logement de
-service).
 
 9
 
 153.011.1
+
+k
+
+les éventuelles restrictions à la liberté d’établissement (p. ex. logement de
+service).
 
 Art. 16
 Fin des rapports de travail par voie de résiliation
@@ -483,17 +491,15 @@ Art. 20 *
 
 …
 
-Art. 21 *
-
-…
-
 1)
 
 RSB 153.01
 
 153.011.1
+Art. 21 *
 
 10
+…
 
 3.3 Rapports de travail des membres d’autorité à titre principal *
 Art. 22
@@ -545,13 +551,13 @@ Compétence et procédure
 La mutation intervient par décision de l’autorité d'engagement, après avoir accordé à la personne concernée le droit d’être entendue. Si elle implique un
 changement d’autorité d'engagement, la décision de mutation est rendue
 conjointement par l’ancienne et la nouvelle autorités d'engagement. *
-2
-
-La décision doit être notifiée au moins un mois avant sa mise à exécution.
 
 11
+2
 
 153.011.1
+
+La décision doit être notifiée au moins un mois avant sa mise à exécution.
 
 Art. 27
 Mesures de soutien
@@ -6293,8 +6299,8 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -7124,6 +7130,7 @@ modifiés
 Titre et contenu
 modifiés
 Contenu modifié
+introduit
 
 16-084
 
@@ -7134,13 +7141,17 @@ Contenu modifié
 Annexe 2
 
 09.11.2016
+05.07.2017
 
 01.01.2017
+01.08.2017
 
 Annexe 4
+Art. 10 al. 4
 
 16-084
 16-084
+17-036
 
 153.011.1
 
@@ -7170,6 +7181,7 @@ Art. 9 al. 2, b
 Art. 9 al. 2, b
 Art. 9a
 Art. 10 al. 3
+Art. 10 al. 4
 Art. 11 al. 1
 Art. 11 al. 2
 Art. 11 al. 3
@@ -7191,7 +7203,6 @@ Art. 15 al. 2, i
 Art. 16 al. 1
 Art. 16 al. 2
 Art. 16 al. 3
-Titre 3.2
 
 18.05.2005
 18.08.2010
@@ -7212,6 +7223,7 @@ Titre 3.2
 15.10.2008
 13.09.2006
 18.08.2010
+05.07.2017
 17.10.2012
 18.08.2010
 17.10.2012
@@ -7225,7 +7237,6 @@ Titre 3.2
 15.10.2008
 18.08.2010
 18.08.2010
-15.10.2008
 15.10.2008
 15.10.2008
 15.10.2008
@@ -7255,6 +7266,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2007
 01.01.2011
+01.08.2017
 01.01.2013
 01.01.2011
 01.01.2013
@@ -7268,7 +7280,6 @@ Entrée en vigueur
 01.01.2009
 01.01.2011
 01.01.2011
-01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -7301,6 +7312,7 @@ modifié
 modifié
 introduit
 modifié
+introduit
 modifié
 introduit
 modifié
@@ -7322,7 +7334,6 @@ abrogé
 modifié
 modifié
 modifié
-abrogé
 
 05-42
 10-65
@@ -7343,6 +7354,7 @@ abrogé
 08-114
 06-100
 10-65
+17-036
 12-93
 10-65
 12-93
@@ -7364,7 +7376,6 @@ abrogé
 08-114
 08-114
 08-114
-08-114
 
 97
 
@@ -7374,6 +7385,7 @@ Elément
 
 Décision
 
+Titre 3.2
 Art. 18
 Art. 18 al. 1
 Art. 18 al. 1
@@ -7417,8 +7429,8 @@ Art. 34 al. 2
 Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 3
-Art. 34a
 
+15.10.2008
 15.10.2008
 13.09.2006
 15.10.2008
@@ -7462,9 +7474,9 @@ Art. 34a
 15.10.2008
 22.10.2014
 09.11.2016
-22.02.2006
 
 Entrée en vigueur
+01.01.2009
 01.01.2009
 01.01.2007
 01.01.2009
@@ -7508,12 +7520,12 @@ Entrée en vigueur
 01.01.2009
 01.01.2015
 01.01.2017
-01.01.2006
 
 Modification
 
 Référence ROB
 
+abrogé
 titre modifié
 modifié
 modifié
@@ -7557,8 +7569,8 @@ modifié
 abrogé
 introduit
 modifié
-introduit
 
+08-114
 08-114
 06-100
 08-114
@@ -7602,7 +7614,6 @@ introduit
 08-114
 14-96
 16-084
-06-34
 
 153.011.1
 
@@ -7612,6 +7623,7 @@ Elément
 
 Décision
 
+Art. 34a
 Art. 34a
 Art. 34a
 Art. 34a
@@ -7655,8 +7667,8 @@ Art. 44 al. 4
 Art. 44 al. 4
 Art. 44 al. 4
 Art. 44 al. 5
-Art. 45 al. 1
 
+22.02.2006
 15.10.2008
 18.08.2010
 22.10.2014
@@ -7700,9 +7712,9 @@ Art. 45 al. 1
 28.10.2015
 09.11.2016
 28.10.2015
-13.09.2006
 
 Entrée en vigueur
+01.01.2006
 01.01.2009
 01.01.2011
 01.01.2015
@@ -7746,12 +7758,12 @@ Entrée en vigueur
 01.01.2016
 01.01.2017
 01.01.2016
-01.01.2007
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 modifié
 abrogé
@@ -7795,8 +7807,8 @@ modifié
 modifié
 modifié
 introduit
-modifié
 
+06-34
 08-114
 10-65
 14-96
@@ -7840,7 +7852,6 @@ modifié
 15-85
 16-084
 15-85
-06-100
 
 99
 
@@ -7850,6 +7861,7 @@ Elément
 
 Décision
 
+Art. 45 al. 1
 Art. 45 al. 3
 Art. 46 al. 1
 Art. 47 al. 1, d
@@ -7893,8 +7905,8 @@ Art. 58 al. 3
 Art. 58 al. 4
 Art. 58 al. 5
 Titre 4.6
-Art. 60
 
+13.09.2006
 18.08.2010
 18.08.2010
 18.08.2010
@@ -7938,9 +7950,9 @@ Art. 60
 13.09.2006
 13.09.2006
 22.10.2014
-22.10.2014
 
 Entrée en vigueur
+01.01.2007
 01.01.2011
 01.01.2011
 01.01.2011
@@ -7984,7 +7996,6 @@ Entrée en vigueur
 01.01.2007
 01.01.2007
 01.01.2015
-01.01.2015
 
 Modification
 
@@ -7992,6 +8003,7 @@ Référence ROB
 
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -8033,8 +8045,8 @@ introduit
 introduit
 introduit
 modifié
-titre modifié
 
+06-100
 10-65
 10-65
 10-65
@@ -8078,7 +8090,6 @@ titre modifié
 06-100
 06-100
 14-96
-14-96
 
 153.011.1
 
@@ -8088,6 +8099,7 @@ Elément
 
 Décision
 
+Art. 60
 Art. 60 al. 2
 Art. 60 al. 3
 Art. 60 al. 4
@@ -8131,8 +8143,8 @@ Art. 79 al. 1, d
 Art. 79 al. 1, e
 Art. 79 al. 1, e
 Art. 79 al. 1, f
-Art. 79 al. 2
 
+22.10.2014
 13.09.2006
 17.10.2012
 15.10.2008
@@ -8176,9 +8188,9 @@ Art. 79 al. 2
 15.10.2008
 28.10.2015
 28.10.2015
-15.10.2008
 
 Entrée en vigueur
+01.01.2015
 01.01.2007
 01.01.2013
 01.01.2009
@@ -8222,12 +8234,12 @@ Entrée en vigueur
 01.01.2009
 01.01.2016
 01.01.2016
-01.01.2009
 
 Modification
 
 Référence ROB
 
+titre modifié
 introduit
 modifié
 modifié
@@ -8271,8 +8283,8 @@ introduit
 introduit
 modifié
 introduit
-modifié
 
+14-96
 06-100
 12-93
 08-114
@@ -8316,7 +8328,6 @@ modifié
 08-114
 15-85
 15-85
-08-114
 
 101
 
@@ -8326,6 +8337,7 @@ Elément
 
 Décision
 
+Art. 79 al. 2
 Titre 5.1.1a
 Art. 79a
 Art. 79a
@@ -8369,10 +8381,10 @@ Art. 114c
 Titre 5.4
 Art. 115
 Art. 116
-Art. 117
 
 15.10.2008
 15.10.2008
+15.10.2008
 17.10.2012
 17.10.2012
 13.09.2006
@@ -8411,7 +8423,6 @@ Art. 117
 28.11.2007
 17.10.2012
 17.10.2012
-22.10.2014
 22.10.2014
 22.10.2014
 22.10.2014
@@ -8419,6 +8430,7 @@ Art. 117
 Entrée en vigueur
 01.01.2009
 01.01.2009
+01.01.2009
 01.01.2013
 01.01.2013
 01.01.2007
@@ -8457,7 +8469,6 @@ Entrée en vigueur
 01.03.2008
 01.01.2013
 01.01.2013
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -8466,6 +8477,7 @@ Modification
 
 Référence ROB
 
+modifié
 introduit
 introduit
 titre modifié
@@ -8506,13 +8518,13 @@ introduit
 introduit
 titre modifié
 introduit
-abrogé
 abrogé
 abrogé
 abrogé
 
 08-114
 08-114
+08-114
 12-93
 12-93
 06-100
@@ -8551,7 +8563,6 @@ abrogé
 08-10
 12-93
 12-93
-14-96
 14-96
 14-96
 14-96
@@ -8564,6 +8575,7 @@ Elément
 
 Décision
 
+Art. 117
 Art. 118
 Titre 5.5
 Art. 119 al. 1
@@ -8607,8 +8619,8 @@ Art. 129a al. 2
 Art. 129a al. 2
 Art. 129a al. 3
 Art. 129b
-Art. 129b
 
+22.10.2014
 22.10.2014
 22.10.2014
 22.10.2014
@@ -8652,9 +8664,9 @@ Art. 129b
 17.10.2012
 28.11.2007
 13.09.2006
-17.10.2012
 
 Entrée en vigueur
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -8698,12 +8710,12 @@ Entrée en vigueur
 01.01.2013
 01.03.2008
 01.01.2007
-01.01.2013
 
 Modification
 
 Référence ROB
 
+abrogé
 abrogé
 modifié
 modifié
@@ -8747,8 +8759,8 @@ modifié
 modifié
 modifié
 introduit
-abrogé
 
+14-96
 14-96
 14-96
 14-96
@@ -8792,7 +8804,6 @@ abrogé
 12-93
 08-10
 06-100
-12-93
 
 103
 
@@ -8802,6 +8813,7 @@ Elément
 
 Décision
 
+Art. 129b
 Art. 130 al. 2
 Art. 131
 Art. 131
@@ -8845,8 +8857,8 @@ Art. 149 al. 3
 Art. 149a
 Art. 149a
 Art. 149a al. 1
-Art. 149a al. 2
 
+17.10.2012
 13.09.2006
 13.09.2006
 17.10.2012
@@ -8890,9 +8902,9 @@ Art. 149a al. 2
 15.10.2008
 17.10.2012
 17.10.2012
-17.10.2012
 
 Entrée en vigueur
+01.01.2013
 01.01.2007
 01.01.2007
 01.01.2013
@@ -8936,12 +8948,12 @@ Entrée en vigueur
 01.01.2009
 01.01.2013
 01.01.2013
-01.01.2013
 
 Modification
 
 Référence ROB
 
+abrogé
 modifié
 abrogé
 introduit
@@ -8984,9 +8996,9 @@ abrogé
 modifié
 introduit
 titre modifié
-modifié
 modifié
 
+12-93
 06-100
 06-100
 12-93
@@ -9030,7 +9042,6 @@ modifié
 08-114
 12-93
 12-93
-12-93
 
 153.011.1
 
@@ -9040,6 +9051,7 @@ Elément
 
 Décision
 
+Art. 149a al. 2
 Art. 149a al. 3
 Art. 150
 Art. 150 al. 1
@@ -9083,8 +9095,8 @@ Art. 160c al. 2
 Art. 160c al. 3
 Art. 160c al. 3
 Art. 160c al. 4
-Art. 160d
 
+17.10.2012
 17.10.2012
 28.11.2007
 13.09.2006
@@ -9128,9 +9140,9 @@ Art. 160d
 17.10.2012
 28.10.2015
 17.10.2012
-13.09.2006
 
 Entrée en vigueur
+01.01.2013
 01.01.2013
 01.03.2008
 01.01.2007
@@ -9174,12 +9186,12 @@ Entrée en vigueur
 01.01.2013
 01.01.2016
 01.01.2013
-01.01.2007
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 titre modifié
 modifié
@@ -9223,8 +9235,8 @@ abrogé
 modifié
 modifié
 introduit
-introduit
 
+12-93
 12-93
 08-10
 06-100
@@ -9268,7 +9280,6 @@ introduit
 12-93
 15-85
 12-93
-06-100
 
 105
 
@@ -9278,6 +9289,7 @@ Elément
 
 Décision
 
+Art. 160d
 Art. 160e
 Art. 160f
 Art. 162 al. 2
@@ -9321,8 +9333,8 @@ Art. 191a
 Art. 192 al. 1
 Art. 192 al. 2
 Art. 193 al. 1
-Art. 194 al. 1
 
+13.09.2006
 13.09.2006
 17.10.2012
 17.10.2012
@@ -9366,9 +9378,9 @@ Art. 194 al. 1
 15.10.2008
 15.10.2008
 15.10.2008
-15.10.2008
 
 Entrée en vigueur
+01.01.2007
 01.01.2007
 01.01.2013
 01.01.2013
@@ -9412,7 +9424,6 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
 
 Modification
 
@@ -9420,6 +9431,7 @@ Référence ROB
 
 introduit
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -9458,11 +9470,11 @@ introduit
 abrogé
 introduit
 introduit
-modifié
 modifié
 modifié
 modifié
 
+06-100
 06-100
 12-93
 12-93
@@ -9506,7 +9518,6 @@ modifié
 08-114
 08-114
 08-114
-08-114
 
 153.011.1
 
@@ -9516,6 +9527,7 @@ Elément
 
 Décision
 
+Art. 194 al. 1
 Art. 194 al. 2
 Art. 194 al. 4
 Art. 194 al. 5
@@ -9559,8 +9571,8 @@ Art. 197 al. 6
 Art. 197 al. 7
 Art. 200 al. 1
 Art. 200 al. 2
-Art. 201
 
+15.10.2008
 15.10.2008
 15.10.2008
 15.10.2008
@@ -9604,9 +9616,9 @@ Art. 201
 15.10.2008
 09.11.2016
 09.11.2016
-18.08.2010
 
 Entrée en vigueur
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -9650,7 +9662,6 @@ Entrée en vigueur
 01.01.2009
 01.01.2017
 01.01.2017
-01.01.2011
 
 Modification
 
@@ -9659,6 +9670,7 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -9699,8 +9711,8 @@ abrogé
 abrogé
 modifié
 introduit
-titre modifié
 
+08-114
 08-114
 08-114
 08-114
@@ -9744,7 +9756,6 @@ titre modifié
 08-114
 16-084
 16-084
-10-65
 
 107
 
@@ -9754,6 +9765,7 @@ Elément
 
 Décision
 
+Art. 201
 Art. 201 al. 1
 Art. 201 al. 2
 Art. 203 al. 1
@@ -9797,8 +9809,8 @@ Art. 212 al. 1
 Art. 214 al. 3
 Titre T1
 Art. T1-1
-Titre T2
 
+18.08.2010
 18.08.2010
 18.08.2010
 13.09.2006
@@ -9842,9 +9854,9 @@ Titre T2
 02.11.2005
 13.09.2006
 13.09.2006
-15.10.2008
 
 Entrée en vigueur
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2007
@@ -9888,12 +9900,12 @@ Entrée en vigueur
 01.07.2005
 01.01.2007
 01.01.2007
-01.01.2009
 
 Modification
 
 Référence ROB
 
+titre modifié
 modifié
 modifié
 modifié
@@ -9937,8 +9949,8 @@ modifié
 introduit
 introduit
 introduit
-introduit
 
+10-65
 10-65
 10-65
 06-100
@@ -9982,7 +9994,6 @@ introduit
 05-132
 06-100
 06-100
-08-114
 
 153.011.1
 
@@ -9997,6 +10008,7 @@ Modification
 Référence ROB
 
 15.10.2008
+15.10.2008
 17.10.2012
 17.10.2012
 28.10.2015
@@ -10007,6 +10019,7 @@ Référence ROB
 
 Entrée en vigueur
 01.01.2009
+01.01.2009
 01.01.2013
 01.01.2013
 01.01.2016
@@ -10015,6 +10028,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 
+Titre T2
 Art. T2-1
 Titre T3
 Art. T3-1
@@ -10054,7 +10068,9 @@ introduit
 introduit
 introduit
 introduit
+introduit
 
+08-114
 08-114
 12-93
 12-93
