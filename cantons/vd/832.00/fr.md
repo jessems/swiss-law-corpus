@@ -1,15 +1,15 @@
 ---
 jurisdiction: "VD"
 number: "832.00"
-title: "ARRÊTÉ fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées"
+title: "ARRÊTÉ fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées --> 832.11.2"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/136402/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/136403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24357"
 format: "pdf"
 ---
 
-Adopté le 23.05.2012, entrée en vigueur le 01.01.2012 - Etat au 01.01.2012 (en vigueur)
+Adopté le 23.05.2012, entrée en vigueur le 01.01.2012 - Etat au 01.08.2017 (en vigueur)
 
 ARRÊTÉ
 832.00
@@ -62,6 +62,22 @@ Les montants, par heure, couvrant le financement résiduel pour les soins déliv
 privées, sont définis à l'annexe II.
 3
 Aucune participation n'est demandée au patient pour le financement résiduel.
+Art. 3a
+Assurés vaudois pris en charge hors canton1
+1
+La part du coût des soins non pris en charge par l’assurance-maladie obligatoire fournis à des patients domiciliés dans le
+Canton de Vaud par des infirmiers et infirmières exerçant de façon professionnellement indépendante autorisés à pratiquer
+dans un autre canton ou par des organisations de soins à domicile autorisées à exercer dans un autre canton est prise en
+charge par le Canton de Vaud.
+2
+Le financement résiduel versé par le Canton de Vaud pour les patients vaudois pris en charge hors canton est limité au
+maximum aux montants fixés dans le présent arrêté.
+3
+Le Département définit les modalités de versement.
+4
+Les conventions intercantonales sont réservées.
+
+832.00
 Art. 4
 Entrée en vigueur
 1
@@ -218,18 +234,21 @@ Type OPAS
 l'entier d'un réseau de soins.
 ** Sont des Osàd de type 2, les organisations de soins à domicile qui n'entrent pas dans la catégorie des Osàd de type 1.
 
+en vigueur
+Etat au 01.08.2017
+
 Tableau des modifications
 
 832.00
-
-en vigueur
-Etat au 01.01.2012
 
 Arrêté fixant les montants destinés à couvrir la part du coût, non
 prise en charge par l'assurance-maladie (financement résiduel), des
 soins effectués par des infirmiers et infirmières exerçant de façon
 professionnellement indépendante et par des organisations de
 soins à domicile privées
+
+832.00-01
+
 du 23.05.2012
 
 (RA/FAO 01.06.2012)
@@ -237,6 +256,28 @@ du 23.05.2012
 ev le 01.01.2012
 
 (RA/FAO 01.06.2012)
+
+modif. en
+bloc le 16.08.2017
+
+(RA/FAO 25.08.2017)
+
+ev le 01.08.2017
+
+(RA/FAO 25.08.2017)
+Actes liés
+
+Art.
+3a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
 
 832.00
 
