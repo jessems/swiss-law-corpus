@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/82321/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/82322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf-layout"
 ---
@@ -63,7 +63,7 @@ Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrplän
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt im Regelkindergarten 24 Lektionen. Die Unterrichtszeit ist auf höchstens sieben Halbtage zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Gesetz.
 
-<sup>2</sup> Im ersten Jahr des Zweijahreskindergarten beträgt die wöchentliche Unterrichtszeit 14 bis 16 Lektionen. Sie ist auf vier bis sechs Halbtage zu verteilen.
+<sup>2</sup> Im ersten Jahr des Zweijahreskindergartens beträgt die wöchentliche Unterrichtszeit 16 bis 18 Lektionen. Sie ist auf vier bis sechs Halbtage zu verteilen.
 
 <sup>3</sup> Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren.
 
@@ -77,36 +77,40 @@ Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrplän
 
 # III. Primarstufe
 
-###### § 8 a) Unterrichtszeit
+###### § 8[^5] a) Unterrichtszeit
 
 <sup>1</sup> Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend in fünf Blöcken mit entsprechenden Fachbereichen erteilt:
 
-| Block A | Sprache und Umwelt | Block E Fremdsprachen |
-|---|---|---|
-| Block B | Gestalten, Sport, Musik | Block D\* Religionsunterricht |
-
-Block C Mathematik
+Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch, Französisch Block B Mathematik (inkl. Informatik) Block C Natur, Mensch, Gesellschaft Block D Gestalten, Bewegung und Sport, Musik Block E\* konfessioneller Religionsunterricht
 
 <sup>2</sup> Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
 
-<sup>3</sup> Die Lehrperson bestimmt für die Blöcke A, B, und C die Unterrichtszeit innerhalb der vorgegebenen Zeitspannen. Für jede Klasse ist eine verbindliche Lektionenzahl festgelegt.
+<sup>3</sup> Für jede Klasse gilt eine verbindliche Lektionenzahl. Eine bis zwei Lektionen stehen zur flexiblen Nutzung zur Verfügung. Diese können
+
+- a) durch die Klassenlehrperson innerhalb der vorgegebenen Zeitspannen den einzelnen Blöcken fix zugeordnet werden oder
+- b) auf der Grundlage eines vom Kanton bewilligten Konzepts als klassenübergreifendes Zeitgefäss eingesetzt werden.
 
 | Block | Fachbereiche | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | 5. Kl. | 6. Kl. |
 |---|---|---|---|---|---|---|---|
-| A | Deutsch Mensch & Umwelt Schrift | 9-11 | 10-12 | 11-13 | 11-13 | 9-11 | 9-11 |
-| E | Englisch |  |  | 2 | 2 | 2 | 2 |
+| A | Deutsch Schrift/Tastaturschreiben Medien | 5-6 | 6-7 | 6-7 | 6-7 | 5-6 | 5-6 |
+|  | Englisch |  |  | 2 | 2 | 2 | 2 |
 |  | Französisch |  |  |  |  | 2 | 2 |
-| B | Bildnerisches Gestalten | 2 | 2 | 2 | 2 | 2 | 2 |
-|  | Technisches Gestalten | 2 | 2 | 2 | 2 | 3 | 3 |
-|  | Turnen und Sport | 3 | 3 | 3 | 3 | 3 | 3 |
+| B | Mathematik Informatik | 5-7 | 5-7 | 5-7 | 5-7 | 5-7 | 5-7 |
+| C | Natur, Mensch, Gesellschaft | 4-5 | 5-6 | 5-6 | 5-6 | 4-5 | 4-5 |
+| D | Bildnerisches Gestalten | 2 | 2 | 2 | 2 | 2 | 2 |
+|  | Textiles und Technisches Gestalten | 2 | 2 | 2 | 2 | 3 | 3 |
+|  | Bewegung und Sport | 3 | 3 | 3 | 3 | 3 | 3 |
 |  | Musik | 1-2 | 1-2 | 1-2 | 1-2 | 1-2 | 1-2 |
-| C | Mathematik | 5-7 | 5-7 | 5-7 | 5-7 | 5-7 | 5-7 |
-| D\* | Religion | 1 | 2 | 2 | 2 | 2 | 2 |
-|  | Verbindliche Lektionenzahl | 24-25 | 28 | 30 | 30 | 31 | 31 |
+| Flexible Lektionen |  | 1-2 | 2 | 2 | 2 | 2 | 2 |
+| Verbindliche Schülerlektionen pro Woche |  | 23-24 | 26 | 28 | 28 | 29 | 29 |
+
+| E\* | Konfessioneller Religionsunterricht\* | 1 | 2 | 2 | 2 | 2 | 2 |
+|---|---|---|---|---|---|---|---|
+| Schülerlektionen inkl. Religion\* |  | 24-25 | 28 | 30 | 30 | 31 | 31 |
 
 \* Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel. Er wird von den Landeskirchen organisiert und finanziert.
 
-###### § 9[^5] b) Verteilung der Unterrichtszeit
+###### § 9[^6] b) Verteilung der Unterrichtszeit
 
 <sup>1</sup> Am Vormittag gilt die Blockzeitenregelung gemäss Gesetz. Die Unterrichtszeit umfasst vier Lektionen plus eine angemessene Pause.
 
@@ -122,7 +126,7 @@ Block C Mathematik
 
 <sup>2</sup> Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei Schuljahren.
 
-###### § 11[^6] b) Zuweisung
+###### § 11[^7] b) Zuweisung
 
 Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abteilung Schulpsychologie vorzunehmen.
 
@@ -154,60 +158,58 @@ Block C Mathematik
 |  |  |  |  | A |  |  |  |
 |  |  |  | Französisch |  | B |  |  |
 |  | alle Fächer | Englisch |  | A |  |  |  |
-|  |  |  | Englisch |  | B |  |  |
+|  |  |  |  | Englisch | B |  |  |
 
 Stütz- und Förderkurse
 
 <sup>3</sup> Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen geregelt.
 
-###### § 15[^7] Durchlässigkeit
+###### § 15[^8] Durchlässigkeit
 
 <sup>1</sup> Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maximal eine Lektion pro Klasse zusätzlich eingesetzt werden.
 
 <sup>2</sup> Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft, um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
 
-###### § 16[^8] Unterrichtszeit
+###### § 16[^9] Unterrichtszeit
 
 <sup>1</sup> Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
 
-| Klasse Fachbereiche |  |  | 1. |  |  |  | 2. |  | 3. |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  | Sek KOS |  | Real |  | Sek KOS | Real | Sek KOS |  | Real |  |
-|  |  |  |  |  |  |  |  |  | Obl | WF | Obl | WF |
-| Sprachen |  |  |  |  |  |  |  |  |  |  |  |  |
-| - Deutsch |  |  | 4-5 |  | 5 |  | 4 | 4-5 | 4-5 |  | 6-7 |  |
-| - Französisch |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  | mind. 3 | 3-4 |  | 2-3 |
-| - Englisch |  |  | 2-3 |  | 2-3 |  | 2-3 | 2-3 |  | 3-4 |  | 2-3 |
-| - Italienisch |  |  |  |  |  |  |  |  |  | 3 |  | 3 |
-| \*Ersatzprogramm |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  |  |  |  |  |
-|  | Mathematik |  |  |  |  |  |  |  |  |  |  |  |
-| - Mathematik |  |  | 5-6 |  | 5-6 |  | 5-6 | 5-6 | 6-7 |  | 6-7 |  |
-| - Geom. Zeichnen |  |  |  |  |  |  |  |  |  | 2 |  | 2 |
-|  | Mensch | & Umwelt |  |  |  |  |  |  |  |  |  |  |
-| - Lebenskunde |  |  | 1 |  | 1 |  | 1 | 1 | 1 |  | 1 |  |
-| - KL-Stunde |  |  | 1 |  | 1 |  | 1 | 1 |  |  |  |  |
-| - Naturlehre |  |  | 2 |  | 2 |  | 2 | 2 | 2 | 2 | 2 | 2 |
-| - Geografie/Gesch. |  |  | 3 |  | 3 |  | 3 | 3 | 4 |  | 4 |  |
-
-| - Tast./Informatik |  |  | 1 | 1 | 0 | 1 |  | 2 | 0 | 2 |
+| Klasse Fachbereiche | 1. |  |  |  | 2. |  | 3. |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Musik, | Gest., | Sport |  |  |  |  |  |  |  |  |
-| - Musik |  |  | 1 | 1 | 1 | 1 |  | 1-2 |  | 1-2 |
-| - Bildn. Gestalten |  |  | 2 | 2 | 2 | 3 |  | 2 |  | 2 |
-| - Techn. Gestalten |  |  | 3 | 3 |  |  |  | 2-3 |  | 2-3 |
-| - Hauswirtschaft |  |  | 0 | 0 | 4 | 4 |  | 2 |  | 2-4 |
-| - Turnen und Sport |  |  | 3 | 3 | 3 | 3 | 3 |  | 3 |  |
-| Flexible Lektionen |  |  | 3 | 3 | 3 | 3 |  | 3 |  | 3 |
-|  |  |  |  |  |  |  | 23-25 | 8-10 | 22-24 | 9-11 |
-| Verbindliche Lektionenzahl |  |  | 34 | 35 | 34 | 35 | 31–33 |  | 31–33 |  |
+|  | Sek KOS |  | Real |  | Sek KOS | Real | Sek KOS |  | Real |  |
+|  |  |  |  |  |  |  | Obl | WF | Obl | WF |
+| Sprachen |  |  |  |  |  |  |  |  |  |  |
+| - Deutsch | 4-5 |  | 5 |  | 4 | 4-5 | 4-5 |  | 6-7 |  |
+| - Französisch | 3-4\* | 3-4\* | 3-4\* | 2\* | mind. |  | 3 | 3-4 |  | 2-3 |
+| - Englisch | 2-3 |  | 2-3 |  | 2-3 | 2-3 |  | 3-4 |  | 2-3 |
+
+| - Italienisch |  |  |  |  |  |  |  |  |  |  | 3 |  | 3 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| \*Ersatzprogramm |  |  |  | 3-4\* | 3-4\* | 3-4\* | 2\* |  |  |  |  |  |  |
+|  | Mathematik |  |  |  |  |  |  |  |  |  |  |  |  |
+| - Mathematik |  |  |  | 5-6 |  | 5-6 |  | 5-6 | 5-6 | 6-7 |  | 6-7 |  |
+| - Geom. Zeichnen |  |  |  |  |  |  |  |  |  |  | 2 |  | 2 |
+|  | Mensch | & Umwelt |  |  |  |  |  |  |  |  |  |  |  |
+| - Lebenskunde |  |  |  | 1 |  | 1 |  | 1 | 1 | 1 |  | 1 |  |
+| - KL-Stunde |  |  |  | 1 |  | 1 |  | 1 | 1 |  |  |  |  |
+| - Naturlehre |  |  |  | 2 |  | 2 |  | 2 | 2 | 2 | 2 | 2 | 2 |
+| - Geografie/Gesch. |  |  |  | 3 |  | 3 |  | 3 | 3 | 4 |  | 4 |  |
+| - Tast./Informatik |  |  |  | 1 |  | 1 |  | 0 | 1 |  | 2 | 0 | 2 |
+| Musik, |  | Gest., | Sport |  |  |  |  |  |  |  |  |  |  |
+| - Musik |  |  |  | 1 |  | 1 |  | 1 | 1 |  | 1-2 |  | 1-2 |
+| - Bildn. Gestalten |  |  |  | 2 |  | 2 |  | 2 | 3 |  | 2 |  | 2 |
+| - Techn. Gestalten |  |  |  | 3 |  | 3 |  |  |  |  | 2-3 |  | 2-3 |
+| - Hauswirtschaft |  |  |  | 0 |  | 0 |  | 4 | 4 |  | 2 |  | 2-4 |
+| - Turnen und Sport |  |  |  | 3 |  | 3 |  | 3 | 3 | 3 |  | 3 |  |
+| Flexible Lektionen |  |  |  | 3 |  | 3 |  | 3 | 3 |  | 3 |  | 3 |
+|  |  |  |  |  |  |  |  |  |  | 23-25 | 8-10 | 22-24 | 9-11 |
+| Verbindliche Lektionenzahl |  |  |  | 34 |  | 35 |  | 34 | 35 | 31–33 |  | 31–33 |  |
 
 | KOS = Kooperative Sekundarstufe I | WF = Wahlfachangebot |
 |---|---|
 | Obl = Obligatorische Lektionen | KL-Stunde = Klassenlehrerstunde |
 
-Tast. = Tastaturschreiben
-
-\* Sekundarschule und Stammklasse A: obligatorisch; Realschule und Stammklasse B: Wahlfach oder Ersatzprogramm (vor allem in Sprachen und Mathematik) kursive Lektionenzahlen: verbindlich für Schulen, die die flexible Lektionentafel nicht nutzen
+Tast. = Tastaturschreiben \* Sekundarschule und Stammklasse A: obligatorisch; Realschule und Stammklasse B: Wahlfach oder Ersatzprogramm (vor allem in Sprachen und Mathematik) kursive Lektionenzahlen: verbindlich für Schulen, die die flexible Lektionentafel nicht nutzen
 
 <sup>2</sup> Die flexiblen Lektionen können zur bedarfsgerechten individuellen Förderung der Schülerinnen und Schüler eingesetzt werden. Die Schulleitung und die Abteilung Schulcontrolling genehmigen das Konzept.
 
@@ -215,7 +217,7 @@ Tast. = Tastaturschreiben
 
 <sup>4</sup> Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 
-###### § 17[^9] Verteilung der Unterrichtszeit
+###### § 17[^10] Verteilung der Unterrichtszeit
 
 Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw. mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
 
@@ -239,30 +241,31 @@ Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^10]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.[^11]
 
 <sup>2</sup> Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 
-- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^11]
-- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^12]
-- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^13]
-- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^14]
-- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^15]
+- − Weisungen über die Führung von Kindergärten vom 3. April 1974[^12]
+- − Weisungen über die Einführungsklassen vom 3. Februar 1988[^13]
+- − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule vom 18. März 1993[^14]
+- − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974[^15]
+- − Weisungen zur Orientierungsschule vom 5. Juni 2002[^16]
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a) und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c).
+[^1]: GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2. Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a), vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c) und vom 3. Dezember 2015 (GS 24-98).
 [^2]: SRSZ 611.210.
 [^3]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^4]: Abs. 1 in der Fassung vom 12. Dezember 2013.
-[^5]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 18. September 2014; Abs. 2 in der Fassung vom 24. April 2015.
-[^6]: Fassung vom 2. Juli 2008.
-[^7]: Abs. 2 in der Fassung vom 10. Juni 2014.
-[^8]: Berichtigte Fassung vom 23. November 2006; Abs. 1 in der Fassung vom 18. September 2014; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 in der Fassung vom 24. April 2015.
-[^9]: Fassung vom 24. April 2015.
-[^10]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
-[^11]: GS 16-407.
-[^12]: GS 17-763.
-[^13]: GS 18-333.
-[^14]: GS 16-613.
-[^15]: GS 20-229.
+[^4]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
+[^5]: Abs. 1 und 3 in der Fassung vom 3. Dezember 2015.
+[^6]: Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 18. September 2014; Abs. 2 in der Fassung vom 24. April 2015.
+[^7]: Fassung vom 2. Juli 2008.
+[^8]: Abs. 2 in der Fassung vom 10. Juni 2014.
+[^9]: Berichtigte Fassung vom 23. November 2006; Abs. 1 in der Fassung vom 18. September 2014; Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3 wird zu Abs. 4; Abs. 2 in der Fassung vom 24. April 2015.
+[^10]: Fassung vom 24. April 2015.
+[^11]: 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 3. Dezember 2015 am 1. August 2017 (Abl 2017 538) in Kraft getreten.
+[^12]: GS 16-407.
+[^13]: GS 17-763.
+[^14]: GS 18-333.
+[^15]: GS 16-613.
+[^16]: GS 20-229.
