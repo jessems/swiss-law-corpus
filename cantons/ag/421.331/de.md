@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2325/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
 
-Vom 28.06.2000 (Stand 01.01.2017)
+Vom 28.06.2000 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -111,7 +111,16 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. \*
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet, in einem Kurs der Einschulungsklasse maximal zehn Schülerinnen und Schüler. Bei der Bildung grösserer Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden nicht mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur ein Anspruch auf eine Lektion. \*
+<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1 pro Abteilung \*
+
+- a) \* der Primarschule und der Kleinklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3 bis 6 Kinder 2, für 7 bis 9 Kinder 3, für 10 bis 12 Kinder 4, für 13 bis 15 Kinder 5 und ab 16 Kinder 6 Lektionen,
+- b) \* der Einschulungsklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3 bis 10 Kinder 2 und ab 11 Kinder 3 Lektionen.
+
+<sup>2<sup>bis</sup></sup> Ausnahmsweise werden bei zwei Kindern zwei Lektionen bewilligt, wenn mindestens eines davon den Kindergarten nur ein Jahr lang besucht hat oder es sich im ersten Jahr nach dem Intensivunterricht befindet. \*
+
+<sup>2<sup>ter</sup></sup> Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1<sup>bis</sup> für 1 Kind 1 Lektion und für 2 bis 6 Kinder 2 Lektionen. Bei der Bildung grösserer Kurse können mehr als 2 Lektionen bewilligt werden. \*
+
+<sup>2<sup>quater</sup></sup> Das Departement Bildung, Kultur und Sport kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. \*
 
 <sup>3</sup> Die Lektionen sind gleichmässig über die Woche zu verteilen. \*
 
@@ -138,6 +147,8 @@ beschliesst:
 <sup>2</sup> In kommunalen Integrationskursen werden die Schülerinnen und Schüler individuell, schrittweise in eine Klasse integriert.
 
 <sup>3</sup> In den regionalen Integrationskursen bleiben Schülerinnen und Schüler während 3 Monaten bis zu einem Jahr und werden anschliessend in eine Klasse ihrer Wohngemeinde eingeschult. \*
+
+<sup>4</sup> Der Verbleib einzelner Schülerinnen und Schüler in den regionalen Integrationskursen kann ausnahmsweise um maximal ein Schulhalbjahr verlängert werden, wenn es deren Übertritt in ein Anschlussangebot dient. \*
 
 ###### § 17 Kurse in heimatlicher Sprache und Kultur
 
@@ -379,6 +390,13 @@ Pfirter
 | 26.10.2016 | 01.01.2017 | § 10 Abs. 1 | geändert | 2016/7-31 |
 | 26.10.2016 | 01.01.2017 | § 26 Abs. 3 | geändert | 2016/7-31 |
 | 26.10.2016 | 01.01.2017 | § 34b Abs. 2 | geändert | 2016/7-31 |
+| 02.11.2016 | 01.08.2017 | § 16 Abs. 4 | eingefügt | 2017/5-13 |
+| 11.01.2017 | 01.08.2017 | § 13 Abs. 2 | geändert | 2017/5-16 |
+| 11.01.2017 | 01.08.2017 | § 13 Abs. 2, lit. a) | eingefügt | 2017/5-16 |
+| 11.01.2017 | 01.08.2017 | § 13 Abs. 2, lit. b) | eingefügt | 2017/5-16 |
+| 11.01.2017 | 01.08.2017 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2017/5-16 |
+| 11.01.2017 | 01.08.2017 | § 13 Abs. 2<sup>ter</sup> | eingefügt | 2017/5-16 |
+| 11.01.2017 | 01.08.2017 | § 13 Abs. 2<sup>quater</sup> | eingefügt | 2017/5-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -419,6 +437,12 @@ Pfirter
 | § 13 Abs. 1<sup>bis</sup> | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-15 |
 | § 13 Abs. 2 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
 | § 13 Abs. 2 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
+| § 13 Abs. 2 | 11.01.2017 | 01.08.2017 | geändert | 2017/5-16 |
+| § 13 Abs. 2, lit. a) | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
+| § 13 Abs. 2, lit. b) | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
+| § 13 Abs. 2<sup>bis</sup> | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
+| § 13 Abs. 2<sup>ter</sup> | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
+| § 13 Abs. 2<sup>quater</sup> | 11.01.2017 | 01.08.2017 | eingefügt | 2017/5-16 |
 | § 13 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 14 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 14 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
@@ -426,6 +450,7 @@ Pfirter
 | § 15 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
 | § 16 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 16 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
+| § 16 Abs. 4 | 02.11.2016 | 01.08.2017 | eingefügt | 2017/5-13 |
 | § 17 Abs. 2 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 17 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 18 Abs. 1 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
