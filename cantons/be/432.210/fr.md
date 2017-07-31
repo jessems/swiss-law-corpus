@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/115823/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/115826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'école obligatoire (LEO)
-du 19.03.1992 (état au 01.01.2017)
+du 19.03.1992 (état au 01.08.2017)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 87 de la Constitution du canton de Berne 1),
@@ -26,6 +26,11 @@ arrête:
 Art. 1
 1
 La présente loi réglemente la scolarité obligatoire, qui comprend l’école enfantine, le degré primaire et le degré secondaire I. *
+2
+
+La présente loi ne s’applique à la première année de la formation gymnasiale
+dispensée dans les gymnases cantonaux que si elle-même et ses dispositions
+d’exécution ou la législation sur les écoles moyennes le prévoient expressément. *
 
 2 Ecole obligatoire
 Art. 2
@@ -47,11 +52,6 @@ de confiance. *
 
 Elle fait naître en eux la volonté de tolérance, le sens de la responsabilité ac tive à l'égard d'autrui et de l'environnement et le respect des autres langues et
 des autres cultures. *
-5
-
-L'école obligatoire transmet à l'élève les connaissances et aptitudes propres à
-lui permettre d'accéder à une formation professionnelle, de suivre l'enseignement délivré par les écoles qui font suite à l'école obligatoire et de s'engager
-dans une formation permanente.
 1)
 
 Abrogée par la Constitution du canton de Berne du 6.6.1993; RSB 101.1
@@ -62,6 +62,11 @@ Abrogée par la Constitution du canton de Berne du 6.6.1993; RSB 101.1
 
 2
 
+5
+
+L'école obligatoire transmet à l'élève les connaissances et aptitudes propres à
+lui permettre d'accéder à une formation professionnelle, de suivre l'enseignement délivré par les écoles qui font suite à l'école obligatoire et de s'engager
+dans une formation permanente.
 Art. 2a *
 2 Mission de l’école enfantine
 1
@@ -99,15 +104,7 @@ Collectivités responsables
 L'instruction obligatoire relève conjointement des communes municipales, des
 communes mixtes et du canton. Les communes veillent à ce que tout enfant
 puisse accomplir sa scolarité obligatoire.
-2
 
-Les communes municipales et les communes mixtes peuvent déléguer cette
-attribution à une section de commune, conclure avec d'autres communes un
-contrat d'association en régissant l'exercice ou encore constituer un syndicat
-de communes.
-3
-
-Les collectivités responsables de la scolarité obligatoire sont dénommées ciaprès communes.
 1)
 2)
 3)
@@ -120,23 +117,22 @@ RS 210
 
 432.210
 
+2
+
+Les communes municipales et les communes mixtes peuvent déléguer cette
+attribution à une section de commune, conclure avec d'autres communes un
+contrat d'association en régissant l'exercice ou encore constituer un syndicat
+de communes.
+3
+
+Les collectivités responsables de la scolarité obligatoire sont dénommées ciaprès communes.
 Art. 6 *
 
 …
 
 Art. 6a *
-Classes cantonales
-1
-Dans ses gymnases, le canton peut dispenser un enseignement gymnasial à
-des classes de neuvième année scolaire. *
-2
 
-Si l’enseignement gymnasial de 9e année est dispensé dans un gymnase
-cantonal, la surveillance, la direction et les pouvoirs décisionnels incombent
-aux autorités compétentes en vertu de la législation sur les écoles moyennes. *
-3
-
-Le Conseil-exécutif fixe les modalités d'application par voie d'ordonnance.
+…
 
 Art. 7 *
 Lieu de scolarisation
@@ -155,9 +151,10 @@ service compétent de la Direction de l'instruction publique décide, sur prése
 place de cet enseignement.
 4
 
-La commune définit l'organisation de l'enseignement gymnasial dispensé en
-neuvième année. Si elle n'offre pas cet enseignement, elle réglemente par
-contrat l'accès des élèves à une autre école secondaire ou à un gymnase cantonal. *
+Les communes responsables d’établissements francophones de la scolarité
+obligatoire réglementent l’organisation de la première année de la formation
+gymnasiale. Si une commune ne propose pas la première année de la formation gymnasiale, elle réglemente par contrat l’accès des élèves à un autre éta blissement communal de la scolarité obligatoire ou, dans des cas particuliers, à
+un gymnase cantonal. *
 5
 
 …*
@@ -166,21 +163,16 @@ contrat l'accès des élèves à une autre école secondaire ou à un gymnase ca
 
 …*
 
+432.210
+
+4
+
 Art. 7a *
 Formations spécifiques destinées aux élèves surdoués
 1
 Ne sont admis aux formations spécifiques destinées aux élèves surdoués selon les dispositions de l’accord intercantonal du 20 février 2003 sur les écoles
 offrant des formations spécifiques aux élèves surdoués 1) que les élèves qui disposent d’une garantie de prise en charge des frais délivrée par la commune
 bernoise où se trouve leur domicile civil.
-
-1)
-
-RSB 439.38
-
-432.210
-
-4
-
 2
 
 La commune de domicile de l’élève délivre une garantie de prise en charge
@@ -226,18 +218,17 @@ Dans la perspective de la préparation à l’enseignement dispensé au degré
 secondaire I et de la préparation aux écoles moyennes et aux formations professionnelles faisant suite à l’enseignement dispensé au degré secondaire I,
 les contenus d’enseignement sont définis par concertation entre les différents
 degrés scolaires. *
-4
-
-Il utilise des formes d'apprentissage de nature à permettre aux élèves d'acquérir la capacité d'effectuer un travail et un apprentissage autonomes et la capacité de collaborer.1)
-
 1)
 
-Ancien alinéa 3
+RSB 439.38
 
 5
 
 432.210
 
+4
+
+Il utilise des formes d'apprentissage de nature à permettre aux élèves d'acquérir la capacité d'effectuer un travail et un apprentissage autonomes et la capacité de collaborer.2)
 Art. 9a *
 Langue d’enseignement
 1
@@ -267,30 +258,41 @@ Enseignement obligatoire et enseignement facultatif
 L’enseignement obligatoire dispensé aux degrés primaire et secondaire I
 porte sur les domaines suivants: *
 a*
+b*
+
+c*
+d*
+
+2)
 
 langues: une solide culture linguistique dans la langue locale (maîtrise
 orale et écrite) et des compétences essentielles dans une deuxième
 langue nationale et dans une autre langue étrangère au moins;
-b * mathématiques et sciences naturelles: une culture mathématique et
+mathématiques et sciences naturelles: une culture mathématique et
 scientifique, permettant de maîtriser les notions et les procédures mathématiques essentielles ainsi que de saisir les fondements des sciences naturelles et techniques;
-c * sciences humaines et sociales: une culture scientifique permettant de
+sciences humaines et sociales: une culture scientifique permettant de
 connaître et de comprendre les fondements de l’environnement physique,
 humain, social et politique;
-d * musique, arts et activités créatrices: une culture artistique théorique et
+musique, arts et activités créatrices: une culture artistique théorique et
 pratique diversifiée, orientée sur le développement de la créativité, de
 l’habileté manuelle et du sens esthétique, ainsi que sur l’acquisition de
 connaissances relatives au patrimoine artistique et culturel;
-e * mouvement et santé: une éducation au mouvement ainsi qu’une éducation à la santé axées sur le développement des capacités motrices et des
+
+Ancien alinéa 3
+
+432.210
+
+6
+
+e*
+
+mouvement et santé: une éducation au mouvement ainsi qu’une éducation à la santé axées sur le développement des capacités motrices et des
 aptitudes physiques et favorisant l’épanouissement physique et psychique.
 2
 …*
 3
 
 …*
-
-432.210
-
-6
 
 4
 
@@ -341,6 +343,10 @@ week-ends comprenant un ou plusieurs jours feriés;
 si le transport des élèves l’exige;
 au degré secondaire I.
 
+7
+
+432.210
+
 Art. 12 *
 
 Plans d’études pour les établissements germanophones de la
@@ -351,11 +357,6 @@ scolarité obligatoire, le Conseil-exécutif définit les disciplines, les objec
 les contenus de l’enseignement dans le cadre des articles 9 à 11. Il tient
 compte des résultats de la collaboration intercantonale relative aux plans
 d’études. *
-
-7
-
-432.210
-
 2
 
 Il édicte les parties complémentaires des plans d’études nécessaires dans le
@@ -370,8 +371,7 @@ l’organisation des cours,
 l’enseignement et l’apprentissage,
 le temps consacré à l’enseignement des domaines.
 3
-Le plan d’études pour l’enseignement gymnasial de 9 e année est régi par la
-législation sur les écoles moyennes. *
+…*
 Art. 12a * Plan d’études pour la partie francophone du canton
 1
 Le contenu du plan d’études destiné aux établissements francophones de la
@@ -407,6 +407,11 @@ Moyens d'enseignement et supports pédagogiques
 1
 Le canton veille à ce que les écoles publiques du canton de Berne disposent
 d'un éventail suffisant et adéquat de moyens d'enseignement. *
+
+432.210
+
+8
+
 2
 
 Pour cela, il peut notamment prendre des participations dans des maisons
@@ -416,11 +421,6 @@ d'enseignement. *
 
 La Direction de l'instruction publique arrête les mesures nécessaires. Les
 compétences ordinaires en matière d'autorisations de dépense sont réservées.
-
-432.210
-
-8
-
 Art. 14a * 2 Utilisation
 1
 La Direction de l'instruction publique peut imposer l'usage de certains moyens
@@ -461,12 +461,12 @@ Les modules d’école à journée continue participent à l’accomplissement d
 mission de l’école obligatoire. *
 2
 
-Sont considérés comme modules d’école à journée continue *
-
 a
 b
 c
 d
+
+Sont considérés comme modules d’école à journée continue *
 
 la prise en charge des élèves le matin,
 la prise en charge des élèves à midi et les repas de midi,
@@ -475,16 +475,16 @@ la prise en charge des élèves l’après-midi.
 3
 Les communes sont tenues de gérer au moins les modules d’école à journée
 continue pour lesquels la demande est suffisante. *
-4
-
-Elles peuvent déléguer en partie ou en totalité la gestion des modules d’école
-à journée continue à des organismes privés, à condition toutefois que la surveillance soit assurée par la commission scolaire et que la collaboration avec la
-direction d’école soit garantie. *
 
 9
 
 432.210
 
+4
+
+Elles peuvent déléguer en partie ou en totalité la gestion des modules d’école
+à journée continue à des organismes privés, à condition toutefois que la surveillance soit assurée par la commission scolaire et que la collaboration avec la
+direction d’école soit garantie. *
 5
 
 Le Conseil-exécutif règle par voie d’ordonnance le seuil à partir duquel la demande est suffisante au sens de l’alinéa 3. Il édicte en outre des prescriptions
@@ -524,15 +524,15 @@ c
 suivent une formation initiale.
 3
 Au surplus, le Conseil-exécutif règle l’admission par voie d’ordonnance.
-Art. 14g * 4 Fréquentation facultative
-1
-La fréquentation des modules d’école à journée continue est facultative et
-laissée à l’appréciation des parents.
 
 432.210
 
 10
 
+Art. 14g * 4 Fréquentation facultative
+1
+La fréquentation des modules d’école à journée continue est facultative et
+laissée à l’appréciation des parents.
 Art. 14h * 5 Emoluments
 1
 Les communes prélèvent des émoluments auprès des parents pour la fréquentation des modules d’école à journée continue.
@@ -1029,8 +1029,7 @@ du degré secondaire I dans une même classe pour tout ou partie de l’enseigne
 
 Au degré secondaire I, la préparation aux écoles qui font suite à la scolarité
 obligatoire est assurée dans des classes spéciales ou par un enseignement
-complémentaire. L’organisation de l’enseignement gymnasial de 9 e année est
-régie par la législation sur les écoles moyennes.
+complémentaire. L’organisation de la première année de la formation gymnasiale est régie par la législation sur les écoles moyennes. *
 Art. 46a * Basisstufe et cycle élémentaire
 1
 Les communes peuvent décider de réunir les élèves de l’école enfantine et
@@ -1996,11 +1995,11 @@ Les 1er août 2013 et 2014, les enfants ayant atteint l'âge de quatre ans révo
 
 Les écoles privées doivent obtenir d'ici au 31 juillet 2014 l'autorisation de gérer une école enfantine au sens de la présente modification.
 
-Berne, le 19 mars 1992
+Berne, le 10 juin 2014
 
 Au nom du Grand Conseil,
-le président: Suter
-le chancelier: Nuspliger
+la présidente: Struchen
+le secrétaire général: Trees
 
 39
 
@@ -3987,24 +3986,44 @@ introduit
 introduit
 modifié
 
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 19.11.2015
 19.11.2015
 19.11.2015
 19.11.2015
 19.11.2015
 
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 
+Art. 1 al. 2
+Art. 6a
+Art. 7 al. 4
+Art. 12 al. 3
+Art. 46 al. 5
 Art. 73 al. 1
 Art. 73 al. 2
 Art. 73 al. 3
 Art. 73 al. 4
 Art. 73 al. 5
 
+introduit
+abrogé
+modifié
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -4030,6 +4049,11 @@ introduit
 12-61
 12-61
 Kindergartenoder Schuljahres
+15-12
+15-12
+15-12
+15-12
+15-12
 16-068
 16-068
 16-068
@@ -4048,6 +4072,7 @@ Décision
 Texte législatif
 Art. 1 al. 1
 Art. 1 al. 1
+Art. 1 al. 2
 Art. 2
 Art. 2 al. 2
 Art. 2 al. 3
@@ -4060,11 +4085,13 @@ Art. 3 al. 3
 Art. 3 al. 5
 Art. 6
 Art. 6a
+Art. 6a
 Art. 6a al. 1
 Art. 6a al. 2
 Art. 7
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 7 al. 4
 Art. 7 al. 4
 Art. 7 al. 5
 Art. 7 al. 5
@@ -4083,13 +4110,11 @@ Art. 8 al. 4
 Art. 8 al. 4
 Art. 8a
 Art. 8a
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 3
 
 19.03.1992
 07.06.2000
 21.03.2012
+10.06.2014
 21.03.2012
 05.09.2001
 05.09.2001
@@ -4102,12 +4127,14 @@ Art. 9 al. 3
 21.03.2012
 29.01.2008
 12.09.1995
+10.06.2014
 27.03.2007
 27.03.2007
 12.09.1995
 21.03.2012
 01.02.2011
 27.03.2007
+10.06.2014
 27.03.2007
 01.02.2011
 29.01.2008
@@ -4125,14 +4152,12 @@ Art. 9 al. 3
 21.03.2012
 05.09.2001
 29.01.2008
-21.03.2012
-21.03.2012
-21.03.2012
 
 Entrée en vigueur
 01.08.1993
 01.08.2001
 01.08.2013
+01.08.2017
 01.08.2013
 01.08.2002
 01.08.2002
@@ -4145,12 +4170,14 @@ Entrée en vigueur
 01.08.2013
 01.08.2008
 01.08.1997
+01.08.2017
 01.08.2008
 01.08.2008
 01.08.1997
 01.08.2013
 01.08.2012
 01.08.2008
+01.08.2017
 01.08.2008
 01.08.2012
 01.08.2008
@@ -4168,9 +4195,6 @@ Entrée en vigueur
 01.08.2013
 01.08.2002
 01.08.2008
-01.08.2013
-01.08.2013
-01.08.2013
 
 Modification
 
@@ -4179,6 +4203,7 @@ Référence ROB
 première version
 modifié
 modifié
+introduit
 titre modifié
 modifié
 modifié
@@ -4191,8 +4216,10 @@ introduit
 introduit
 abrogé
 introduit
+abrogé
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -4214,13 +4241,11 @@ modifié
 modifié
 introduit
 abrogé
-modifié
-modifié
-introduit
 
 1992 d 80 | f 82
 00-137
 12-61
+15-12
 12-61
 02-22
 02-22
@@ -4233,12 +4258,14 @@ introduit
 12-61
 08-75
 96-52
+15-12
 08-7
 08-7
 96-52
 12-61
 11-105 | 12-11
 08-7
+15-12
 08-7
 11-105 | 12-11
 08-75
@@ -4256,9 +4283,6 @@ introduit
 12-61
 02-22
 08-75
-12-61
-12-61
-12-61
 
 432.210
 
@@ -4268,6 +4292,9 @@ Elément
 
 Décision
 
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 3
 Art. 9a
 Art. 10 al. 1
 Art. 10 al. 1, a
@@ -4292,6 +4319,7 @@ Art. 12 al. 2
 Art. 12 al. 2
 Art. 12 al. 2
 Art. 12 al. 3
+Art. 12 al. 3
 Art. 12a
 Art. 14
 Art. 14 al. 1
@@ -4308,11 +4336,10 @@ Art. 14d al. 1
 Art. 14d al. 2
 Art. 14d al. 3
 Art. 14d al. 4
-Art. 14d al. 5
-Art. 14e
-Art. 14f
-Art. 14g
 
+21.03.2012
+21.03.2012
+21.03.2012
 29.01.2008
 29.01.2008
 21.03.2012
@@ -4337,6 +4364,7 @@ Art. 14g
 27.03.2007
 21.03.2012
 27.03.2007
+10.06.2014
 21.03.2012
 06.06.2002
 16.06.1997
@@ -4349,16 +4377,15 @@ Art. 14g
 16.06.1997
 06.06.2002
 16.06.1997
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
 
 Entrée en vigueur
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.2008
 01.08.2008
 01.08.2013
@@ -4383,6 +4410,7 @@ Entrée en vigueur
 01.08.2008
 01.08.2013
 01.08.2008
+01.08.2017
 01.08.2013
 01.01.2003
 01.05.1998
@@ -4399,15 +4427,14 @@ Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -4432,6 +4459,7 @@ modifié
 modifié
 modifié
 introduit
+abrogé
 introduit
 modifié
 modifié
@@ -4445,14 +4473,13 @@ introduit
 modifié
 introduit
 modifié
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
 
+12-61
+12-61
+12-61
 08-75
 08-75
 12-61
@@ -4477,6 +4504,7 @@ introduit
 08-7
 12-61
 08-7
+15-12
 12-61
 02-70
 97-137
@@ -4493,10 +4521,6 @@ introduit
 08-75
 08-75
 08-75
-08-75
-08-75
-08-75
-08-75
 
 51
 
@@ -4506,6 +4530,10 @@ Elément
 
 Décision
 
+Art. 14d al. 5
+Art. 14e
+Art. 14f
+Art. 14g
 Art. 14h
 Art. 16 al. 2
 Art. 16 al. 3
@@ -4546,11 +4574,11 @@ Art. 26 al. 3
 Art. 26 al. 4
 Art. 26 al. 4
 Art. 26 al. 4
-Art. 27 al. 2
-Art. 27 al. 2
-Art. 27 al. 3
-Art. 27 al. 4
 
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
@@ -4591,12 +4619,12 @@ Art. 27 al. 4
 16.06.1997
 27.03.2007
 21.03.2012
-29.01.2008
-21.03.2012
-21.03.2012
-21.03.2012
 
 Entrée en vigueur
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
@@ -4637,16 +4665,16 @@ Entrée en vigueur
 01.01.1998
 01.08.2008
 01.08.2013
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2013
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -4686,11 +4714,11 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 
+08-75
+08-75
+08-75
+08-75
 08-75
 08-75
 08-75
@@ -4731,10 +4759,6 @@ introduit
 97-137
 08-7
 12-61
-08-75
-12-61
-12-61
-12-61
 
 432.210
 
@@ -4744,6 +4768,10 @@ Elément
 
 Décision
 
+Art. 27 al. 2
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 4
 Art. 27 al. 5
 Art. 27 al. 6
 Art. 28 al. 1
@@ -4784,11 +4812,11 @@ Art. 34 al. 3
 Art. 35
 Art. 35
 Art. 35 al. 1
-Art. 36
-Art. 36
-Art. 36 al. 1
-Art. 36 al. 1
 
+29.01.2008
+21.03.2012
+21.03.2012
+21.03.2012
 29.01.2008
 29.01.2008
 05.09.2001
@@ -4829,12 +4857,12 @@ Art. 36 al. 1
 05.09.2001
 29.01.2008
 21.03.2012
-20.01.1993
-29.01.2008
-20.01.1993
-29.01.2008
 
 Entrée en vigueur
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.2008
 01.08.2008
 01.08.2002
@@ -4875,16 +4903,16 @@ Entrée en vigueur
 01.08.2002
 01.08.2008
 01.08.2013
-01.08.1994
-01.08.2008
-01.08.1994
-01.08.2008
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+introduit
+modifié
 introduit
 modifié
 modifié
@@ -4922,13 +4950,13 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-titre modifié
-titre modifié
 modifié
 modifié
 
+08-75
+12-61
+12-61
+12-61
 08-75
 08-75
 02-22
@@ -4969,10 +4997,6 @@ modifié
 02-22
 08-75
 12-61
-94-47
-08-75
-94-47
-08-75
 
 53
 
@@ -4982,6 +5006,10 @@ Elément
 
 Décision
 
+Art. 36
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 1
 Art. 36 al. 1
 Art. 37
 Art. 38
@@ -5007,6 +5035,7 @@ Art. 46
 Art. 46 al. 1
 Art. 46 al. 3
 Art. 46 al. 4
+Art. 46 al. 5
 Art. 46a
 Art. 47
 Art. 47 al. 1
@@ -5021,12 +5050,11 @@ Art. 48 al. 2
 Art. 48 al. 2
 Art. 48 al. 3
 Art. 48 al. 5
-Art. 48a
-Art. 49
-Art. 49 al. 1
-Art. 49 al. 1
-Art. 49 al. 2
 
+20.01.1993
+29.01.2008
+20.01.1993
+29.01.2008
 21.03.2012
 20.01.1993
 20.01.1993
@@ -5052,6 +5080,7 @@ Art. 49 al. 2
 21.03.2012
 21.03.2012
 27.03.2007
+10.06.2014
 21.03.2012
 01.02.2011
 20.01.1993
@@ -5066,13 +5095,12 @@ Art. 49 al. 2
 29.01.2008
 05.09.2001
 29.01.2008
-21.03.2012
-29.01.2008
-16.06.1997
-05.09.2001
-16.06.1997
 
 Entrée en vigueur
+01.08.1994
+01.08.2008
+01.08.1994
+01.08.2008
 01.08.2013
 01.08.1994
 01.08.1994
@@ -5098,6 +5126,7 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 01.08.2008
+01.08.2017
 01.08.2013
 01.01.2012
 01.08.1994
@@ -5112,16 +5141,15 @@ Entrée en vigueur
 01.08.2008
 01.01.2002
 01.08.2008
-01.08.2013
-01.08.2008
-01.08.1998
-01.01.2002
-01.01.1998
 
 Modification
 
 Référence ROB
 
+titre modifié
+titre modifié
+modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -5147,6 +5175,7 @@ titre modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -5161,12 +5190,11 @@ modifié
 modifié
 modifié
 introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
 
+94-47
+08-75
+94-47
+08-75
 12-61
 94-47
 94-47
@@ -5192,6 +5220,7 @@ modifié
 12-61
 12-61
 08-7
+15-12
 12-61
 11-105
 94-47
@@ -5206,11 +5235,6 @@ modifié
 08-75
 02-22
 08-75
-12-61
-08-75
-97-137
-02-22
-97-137
 
 432.210
 
@@ -5220,6 +5244,11 @@ Elément
 
 Décision
 
+Art. 48a
+Art. 49
+Art. 49 al. 1
+Art. 49 al. 1
+Art. 49 al. 2
 Art. 49 al. 2
 Art. 49 al. 3
 Art. 49 al. 4
@@ -5259,12 +5288,12 @@ Art. 52
 Art. 52
 Art. 52
 Art. 52
-Art. 52a
-Art. 53
-Art. 53 al. 1
-Art. 54
-Art. 54
 
+21.03.2012
+29.01.2008
+16.06.1997
+05.09.2001
+16.06.1997
 05.09.2001
 16.06.1997
 16.06.1997
@@ -5304,13 +5333,13 @@ Art. 54
 05.09.2001
 29.01.2008
 29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
 
 Entrée en vigueur
+01.08.2013
+01.08.2008
+01.08.1998
+01.01.2002
+01.01.1998
 01.01.2002
 01.01.1998
 01.01.1998
@@ -5350,16 +5379,16 @@ Entrée en vigueur
 01.08.2002
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
 
 Modification
 
 Référence ROB
 
+introduit
+titre modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 modifié
@@ -5397,14 +5426,14 @@ introduit
 modifié
 modifié
 modifié
-titre modifié
 modifié
-introduit
-titre modifié
-modifié
-titre modifié
 titre modifié
 
+12-61
+08-75
+97-137
+02-22
+97-137
 02-22
 97-137
 97-137
@@ -5444,11 +5473,6 @@ titre modifié
 02-22
 08-75
 08-75
-08-75
-08-75
-08-75
-08-75
-12-61
 
 55
 
@@ -5458,6 +5482,11 @@ Elément
 
 Décision
 
+Art. 52a
+Art. 53
+Art. 53 al. 1
+Art. 54
+Art. 54
 Art. 54 al. 1
 Art. 54 al. 2
 Art. 54 al. 2
@@ -5497,12 +5526,12 @@ Art. 61a
 Art. 61a
 Art. 61a al. 1
 Art. 61a al. 1
-Art. 62 al. 1
-Art. 62 al. 2
-Art. 62 al. 3
-Art. 62 al. 3
-Art. 64 al. 1
 
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
 29.01.2008
 29.01.2008
 21.03.2012
@@ -5542,13 +5571,13 @@ Art. 64 al. 1
 11.06.2009
 25.09.2005
 11.06.2009
-21.03.2012
-21.03.2012
-16.06.1997
-05.09.2001
-21.03.2012
 
 Entrée en vigueur
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
 01.08.2008
 01.08.2008
 01.08.2013
@@ -5588,16 +5617,16 @@ Entrée en vigueur
 01.01.2011
 01.08.2007
 01.01.2011
-01.08.2013
-01.08.2013
-01.01.1998
-01.08.2002
-01.08.2013
 
 Modification
 
 Référence ROB
 
+introduit
+titre modifié
+modifié
+titre modifié
+titre modifié
 modifié
 introduit
 modifié
@@ -5635,14 +5664,14 @@ introduit
 abrogé
 introduit
 titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 
+08-75
+08-75
+08-75
+08-75
+12-61
 08-75
 08-75
 12-61
@@ -5682,11 +5711,6 @@ modifié
 09-148
 07-53
 09-148
-12-61
-12-61
-97-137
-02-22
-12-61
 
 432.210
 
@@ -5700,6 +5724,11 @@ Modification
 
 Référence ROB
 
+21.03.2012
+21.03.2012
+16.06.1997
+05.09.2001
+21.03.2012
 29.01.2008
 21.03.2012
 29.01.2008
@@ -5731,6 +5760,11 @@ Référence ROB
 21.03.2012
 
 Entrée en vigueur
+01.08.2013
+01.08.2013
+01.01.1998
+01.08.2002
+01.08.2013
 01.08.2008
 01.08.2013
 01.08.2008
@@ -5761,6 +5795,11 @@ Entrée en vigueur
 01.08.2013
 01.08.2013
 
+Art. 62 al. 1
+Art. 62 al. 2
+Art. 62 al. 3
+Art. 62 al. 3
+Art. 64 al. 1
 Art. 65
 Art. 65 al. 1
 Art. 66
@@ -5791,6 +5830,11 @@ Art. 67a
 Art. 69 al. 1
 Art. 69 al. 2
 
+modifié
+modifié
+abrogé
+modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -5830,11 +5874,6 @@ modifié
 29.01.2008
 29.01.2008
 29.01.2008
-29.01.2008
-29.01.2008
-05.09.2001
-21.03.2012
-29.01.2008
 
 01.01.2007
 01.08.2008
@@ -5844,11 +5883,6 @@ modifié
 01.08.2013
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2002
-01.08.2013
 01.08.2008
 
 modifié
@@ -5860,12 +5894,12 @@ modifié
 introduit
 modifié
 titre modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 
+12-61
+12-61
+97-137
+02-22
+12-61
 08-75
 12-61
 08-75
@@ -5904,11 +5938,6 @@ Kindergartenoder Schuljahres
 08-75
 08-75
 08-75
-08-75
-08-75
-02-22
-12-61
-08-75
 
 Art. 70 al. 1
 Art. 70 al. 1
@@ -5919,11 +5948,6 @@ Art. 71a al. 1, d
 Art. 71b
 Titre 13
 Art. 72
-Art. 72 al. 1
-Art. 72 al. 2
-Art. 72 al. 3
-Art. 72 al. 3
-Art. 72 al. 4
 
 57
 
@@ -5933,6 +5957,11 @@ Elément
 
 Décision
 
+Art. 72 al. 1
+Art. 72 al. 2
+Art. 72 al. 3
+Art. 72 al. 3
+Art. 72 al. 4
 Art. 72 al. 5
 Art. 73
 Art. 73
@@ -5960,6 +5989,11 @@ Titre T3
 Art. T3-1
 
 29.01.2008
+29.01.2008
+05.09.2001
+21.03.2012
+29.01.2008
+29.01.2008
 20.01.1993
 29.01.2008
 21.03.2012
@@ -5986,6 +6020,11 @@ Art. T3-1
 21.03.2012
 
 Entrée en vigueur
+01.08.2008
+01.08.2008
+01.08.2002
+01.08.2013
+01.08.2008
 01.08.2008
 01.08.1994
 01.08.2008
@@ -6017,6 +6056,11 @@ Modification
 Référence ROB
 
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 abrogé
 introduit
 modifié
@@ -6042,6 +6086,11 @@ introduit
 introduit
 introduit
 
+08-75
+08-75
+02-22
+12-61
+08-75
 08-75
 94-47
 08-75
