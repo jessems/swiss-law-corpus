@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/102651/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/102658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.01.2017)
+vom 02.11.2011 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -334,8 +334,8 @@ Es ist ausreichend Platz für Gemeinschaftsaktivitäten, Rückzugsmöglichkeiten
 Art. 19a * Tagesfamilien
 1
 Bei der Beurteilung der Tagespflegeplätze nach Artikel 8 Absatz 1 Buchstabe
-b der Pflegekinderverordnung sind für Kinder unter 12 Monaten und für Kinder
-mit besonderen Bedürfnissen 1,5 Plätze sowie für Kinder ab Eintritt in den Kindergarten 0,75 Plätze zu berechnen.
+b der Pflegekinderverordnung sind für Kinder unter zwölf Monaten 1,5 und für
+Kinder mit besonderen Bedürfnissen je nach Betreuungsbedarf bis zu 1,5 Plätze zu berechnen. *
 Art. 20
 Tagesfamilienorganisationen
 1
@@ -1234,6 +1234,7 @@ Beschluss
 06.02.2017
 06.02.2017
 06.02.2017
+21.06.2017
 
 860.113
 Inkrafttreten
@@ -1248,6 +1249,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
 
 Element
 Art. 25 Abs. 1, a
@@ -1261,6 +1263,7 @@ Art. 37 Abs. 2, b
 Art. 59 Abs. 1, a
 Titel T2
 Art. T2-1
+Art. 19a Abs. 1
 
 Änderung
 geändert
@@ -1274,6 +1277,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 17-014
@@ -1287,6 +1291,7 @@ BAG-Fundstelle
 17-014
 17-014
 17-014
+17-030
 
 860.113
 
@@ -1297,6 +1302,7 @@ Element
 Erlass
 Art. 16 Abs. 2
 Art. 19a
+Art. 19a Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 1
@@ -1335,12 +1341,12 @@ Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2
 Art. 37 Abs. 2, a
-Art. 37 Abs. 2, a
 
 Beschluss
 02.11.2011
 16.11.2016
 16.11.2016
+21.06.2017
 27.03.2012
 16.09.2012
 03.03.2014
@@ -1379,12 +1385,12 @@ Beschluss
 03.03.2014
 27.04.2015
 25.01.2016
-06.02.2017
 
 Inkrafttreten
 01.01.2012
 01.01.2017
 01.01.2017
+01.08.2017
 01.08.2012
 01.08.2012
 01.08.2014
@@ -1423,12 +1429,12 @@ Inkrafttreten
 01.01.2014
 01.01.2015
 01.01.2016
-01.01.2017
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1467,12 +1473,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
 11-133
 16-083
 16-083
+17-030
 12-32
 12-76
 14-33
@@ -1511,10 +1517,10 @@ BAG-Fundstelle
 14-33
 15-38
 16-010
-17-014
 
 23
 Element
+Art. 37 Abs. 2, a
 Art. 37 Abs. 2, b
 Art. 37 Abs. 2, b
 Art. 47 Abs. 1, c
@@ -1529,6 +1535,7 @@ Art. T2-1
 
 860.113
 Beschluss
+06.02.2017
 25.01.2016
 06.02.2017
 16.11.2016
@@ -1542,6 +1549,7 @@ Beschluss
 06.02.2017
 
 Inkrafttreten
+01.01.2017
 01.01.2016
 01.01.2017
 01.01.2017
@@ -1562,12 +1570,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+17-014
 16-010
 17-014
 16-083
