@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53385/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/53386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 502
 Verordnung
 zum Gesetz über die Gymnasialbildung
 (GymBV)
-vom 19. Juni 2001 (Stand 1. August 2013)
+vom 19. Juni 2001 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 20011,
@@ -42,9 +42,6 @@ g.
 Kantonsschule Sursee: Langzeitgymnasium / Kurzzeitgymnasium
 h.
 Kantonsschule Willisau: Langzeitgymnasium / Kurzzeitgymnasium
-2
-Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach
-an der besuchten Schule nicht angeboten wird.
 1
 
 1
@@ -60,9 +57,17 @@ G 2001 170
 
 Nr. 502
 
+2
+
+Die Dienststelle Gymnasialbildung nimmt die Zuweisung des Schulstandortes vor. Die
+Lernenden können beim Übertritt aus der Volksschule ins Gymnasium den gewünschten
+Schulstandort angeben. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl
+des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an der besuchten Schule
+nicht angeboten wird. *
 3
 
-Vorbehalten bleiben in begründeten Fällen Schulortszuweisungen durch die Dienststelle Gymnasialbildung.
+…*
+
 4
 
 Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung.
@@ -114,10 +119,6 @@ die Schwerpunkt- und die Ergänzungsfächer fest.
 1
 
 2
-
-Mit der Wahl des Schwerpunkt- und des Ergänzungsfachs verleihen die Lernenden ihrer Ausbildung am Gymnasium den Bildungsschwerpunkt. Ein Wechsel des Schwerpunkt- und/oder des Ergänzungsfachs ist im Ausnahmefall auf begründetes Gesuch hin
-möglich. *
-2
 3
 
 SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
@@ -128,6 +129,11 @@ Gymnasialbildung» ersetzt.
 Nr. 502
 
 3
+
+2
+
+Mit der Wahl des Schwerpunkt- und des Ergänzungsfachs verleihen die Lernenden ihrer Ausbildung am Gymnasium den Bildungsschwerpunkt. Ein Wechsel des Schwerpunkt- und/oder des Ergänzungsfachs ist im Ausnahmefall auf begründetes Gesuch hin
+möglich. *
 
 § 6
 
@@ -184,15 +190,15 @@ Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. *
 
 § 9
 1
-2
 
 Klassenbestände
 Die Klassenbestände betragen mindestens 14 Lernende und höchstens 24 Lernende.
-Die Dienststelle Gymnasialbildung kann Ausnahmen bewilligen.
 
 4
+2
 
 Nr. 502
+Die Dienststelle Gymnasialbildung kann Ausnahmen bewilligen.
 
 2 Organe
 2.1 Dienststelle Gymnasialbildung *
@@ -231,25 +237,23 @@ arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das
 Angebot, die Organisation und den Schulbetrieb informiert,
 d.
 pflegt den Kontakt zu den Lehrpersonen,
-e.
-gibt sich ein Geschäftsreglement.
-2
-Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 20026.
 1
 
 4
 5
 
-6
-
 SRL Nr. 501
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
-SRL Nr. 73a
 
 Nr. 502
 
 5
+
+e.
+gibt sich ein Geschäftsreglement.
+2
+Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 20026.
 
 § 12
 
@@ -299,19 +303,24 @@ Betriebs, soweit die Entscheidungskompetenz nicht einer andern Stelle zugeordnet
 ist.
 1
 
-§ 15
-1
-2
+6
 
-Schulkonferenz
-Die Schulkonferenz besteht aus allen Lehrpersonen der Schule.
-
-Sie berät die Schulleitung in der pädagogischen und betrieblichen Leitung, Führung
-und Entwicklung der Schule.
+SRL Nr. 73a
 
 6
 
 Nr. 502
+
+§ 15
+1
+
+Schulkonferenz
+Die Schulkonferenz besteht aus allen Lehrpersonen der Schule.
+
+2
+
+Sie berät die Schulleitung in der pädagogischen und betrieblichen Leitung, Führung
+und Entwicklung der Schule.
 
 § 16
 1
@@ -357,13 +366,6 @@ Wer von einem Gymnasium des Kantons Luzern in den gleichen Ausbildungsgang eines
 
 Der Übertritt von einem Langzeitgymnasium des Kantons Luzern in ein Kurzzeitgymnasium des Kantons Luzern ist in begründeten Fällen möglich. Voraussetzung ist in jedem Fall die Promotion an der bisherigen Schule. Die Schulleitung entscheidet über die
 Aufnahme.
-3
-
-Die Aufnahme von Lernenden aus nichtgymnasialen Mittelschulen, ausserkantonalen
-Gymnasien und Privatschulen ist möglich. Die Schulleitung entscheidet aufgrund eines
-Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung
-und/oder eine schulpsychologische Eignungsabklärung anordnen. *
-
 7
 
 SRL Nr. 405b
@@ -371,6 +373,13 @@ SRL Nr. 405b
 Nr. 502
 
 7
+
+3
+
+Die Aufnahme von Lernenden aus nichtgymnasialen Mittelschulen, ausserkantonalen
+Gymnasien und Privatschulen ist möglich. Die Schulleitung entscheidet aufgrund eines
+Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung
+und/oder eine schulpsychologische Eignungsabklärung anordnen. *
 
 § 20
 1
@@ -482,22 +491,23 @@ Die Schulleitung entscheidet aufgrund einer individuellen Abklärung über die A
 4 Zeugnisse und Notengebung
 § 26
 1
-2
 
 Zeugnisse der Langzeit- und Kurzzeitgymnasien
 Die Lernenden erhalten am Ende jeden Semesters ein Zeugnis. *
 
+2
+
 Das Zeugnis enthält Leistungsnoten, allfällige Lernberichte, die Beurteilung des
 Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, Absenzen sowie Beschlüsse
 und allfällige Bemerkungen der Klassenkonferenz.
+3
+
+Massgebend für die Promotion ist das Zeugnis am Ende jedes Schuljahres. Das Zeugnis am Ende des ersten Semesters jedes Schuljahres hat nur informativen Charakter. *
 
 Nr. 502
 
 9
 
-3
-
-Massgebend für die Promotion ist das Zeugnis am Ende jedes Schuljahres. Das Zeugnis am Ende des ersten Semesters jedes Schuljahres hat nur informativen Charakter. *
 4
 
 In den Promotionsfächern gelten die Noten im Jahreszeugnis als Jahresnoten, unabhängig davon, ob sie ein Semester oder ein Jahr unterrichtet wurden. *
@@ -1102,6 +1112,8 @@ Element
 Erlass
 §1
 § 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 3
 § 2 Abs. 2
 §4
 § 5 Abs. 2
@@ -1147,6 +1159,8 @@ Beschlussdatum
 19.06.2001
 15.01.2008
 03.07.2012
+27.06.2017
+27.06.2017
 27.10.2009
 15.04.2008
 15.01.2008
@@ -1192,6 +1206,8 @@ Inkrafttreten
 01.08.2001
 20.01.2008
 01.08.2012
+01.08.2017
+01.08.2017
 01.08.2010
 01.08.2008
 20.01.2008
@@ -1238,6 +1254,8 @@ Erstfassung
 geändert
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1282,6 +1300,8 @@ Fundstelle G
 G 2001 170
 G 2008 13
 G 2012 180
+G 2017-072
+G 2017-072
 G 2009 341
 G 2008 162
 G 2008 13
@@ -1372,6 +1392,8 @@ Beschlussdatum
 03.07.2012
 03.07.2012
 18.12.2012
+27.06.2017
+27.06.2017
 
 Inkrafttreten
 01.08.2001
@@ -1417,6 +1439,8 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2013
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -1462,6 +1486,8 @@ Titel 2.1
 § 8 Abs. 3
 § 45a
 § 39 Abs. 2
+§ 1 Abs. 2
+§ 1 Abs. 3
 
 Änderung
 Erstfassung
@@ -1507,6 +1533,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
 
 Fundstelle G
 G 2001 170
@@ -1552,3 +1580,5 @@ G 2012 180
 G 2012 180
 G 2012 180
 G 2012 419
+G 2017-072
+G 2017-072
