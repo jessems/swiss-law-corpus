@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405a"
 title: "Verordnung über die Beurteilung der Lernenden in der Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/405a/versions/2311/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/405a/versions/3113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11628"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Beurteilung der Lernenden in der Volksschule
 
-vom 15.05.2007 (Stand 01.08.2012)
+vom 15.05.2007 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -27,29 +27,29 @@ beschliesst:
 
 ###### § 1 Zeugnisse
 
-<sup>1</sup> Zeugnisse geben Auskunft über die erbrachten schulischen Leistungen, die Lernzielerreichung in der Selbst- und der Sozialkompetenz sowie über die Schullaufbahn der Lernenden.
+<sup>1</sup> Zeugnisse geben Auskunft über die Schullaufbahn der Lernenden sowie ab der 3. Klasse der Primarschule zusätzlich über die erbrachten schulischen Leistungen in den Fachbereichen gemäss Lehrplan und über das Lern- und Arbeitsverhalten sowie über das Sozialverhalten. \*
 
 <sup>2</sup> Von der 3. bis 6. Klasse der Primarschule[^2] und in der Sekundarschule[^3] werden die entschuldigten und unentschuldigten Abwesenheiten in Halbtagen im Zeugnis vermerkt.
 
 <sup>3</sup> Für das Erstellen der Zeugnisse sind die vom Bildungs- und Kulturdepartement bestimmten Zeugnisdokumente und die entsprechende Software zu verwenden.
 
-###### § 2 «Ganzheitlich Beurteilen und Fördern» in der 1. und 2. Klasse der Primarschule
+###### § 2 Beurteilung vor der 3. Klasse der Primarschule \*
 
-<sup>1</sup> In der Basisstufe sowie in der 1. und 2. Klasse der Primarschule werden die Leistungen der Lernenden mittels «Ganzheitlich Beurteilen und Fördern» (GBF) beurteilt. \*
+<sup>1</sup> Im Kindergarten, in der 1. und 2. Klasse der Primarschule und in der Basisstufe werden die Leistungen der Lernenden mittels «Ganzheitlich Beurteilen und Fördern» (GBF) beurteilt. \*
 
-<sup>2</sup> «Ganzheitlich Beurteilen und Fördern» ist eine umfassende und förderorientierte Beurteilung. Sie berücksichtigt die individuellen Lernbedingungen und Lernprozesse der Lernenden. Die Sach-, die Selbst- und die Sozialkompetenz sind gleichwertig zu beurteilen und zu fördern.
+<sup>2</sup> «Ganzheitlich Beurteilen und Fördern» ist eine umfassende und förderorientierte Beurteilung. Sie berücksichtigt die individuellen Lernbedingungen und Lernprozesse der Lernenden. Die fachlichen und überfachlichen Kompetenzen sind gleichwertig zu beurteilen und zu fördern. \*
 
 <sup>3</sup> Beurteilungsformen sind die Beurteilung durch die Lehrpersonen, die Selbstbeurteilung durch die Lernenden sowie Beurteilungsgespräche zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden.
 
-<sup>4</sup> Das Zeugnis «Ganzheitlich Beurteilen und Fördern» wird jeweils beim Beurteilungsgespräch ausgestellt. In der Basisstufe findet jährlich mindestens ein Beurteilungsgespräch statt. In den beiden Schuljahren der 1. und 2. Klasse der Primarschule sind insgesamt mindestens drei Beurteilungsgespräche zu führen. \*
+<sup>4</sup> Das Zeugnis «Ganzheitlich Beurteilen und Fördern» wird jeweils beim Beurteilungsgespräch ausgestellt. \*
 
 <sup>5</sup> Das Verfahren bei «Ganzheitlich Beurteilen und Fördern» richtet sich im Weiteren nach den Vorgaben sowie den Dokumenten für die Fremdbeurteilung und die Selbstbeurteilung der Dienststelle Volksschulbildung[^4].
 
-###### § 3 Leistungsbeurteilung in der 3. bis 6. Klasse der Primarschule und in der Sekundarschule \*
+###### § 3 Leistungsbeurteilung ab der 3. Klasse der Primarschule \*
 
-<sup>1</sup> Grundsätzlich werden die Leistungen der Lernenden der 3. bis 6. Klasse der Primarschule und in der Sekundarschule in allen Pflicht- und Wahlfächern mit Noten beurteilt. \*
+<sup>1</sup> Grundsätzlich werden die Leistungen der Lernenden der 3. bis 6. Klasse der Primarschule und in der Sekundarschule in allen Pflicht- und Wahlpflichtfächern mit Noten beurteilt. \*
 
-<sup>2</sup> Massgebend für die Beurteilung der Leistungen sind die Lernziele der Klasse gemäss Lehrplan.
+<sup>2</sup> Massgebend für die Beurteilung der Leistungen sind die Lernziele des Unterrichts, die auf den Erwerb der im Lehrplan vorgegebenen Kompetenzen ausgerichtet sind. \*
 
 <sup>3</sup> Die Leistungen werden mit den folgenden ganzen und den dazwischenliegenden halben Noten beurteilt:
 
@@ -62,11 +62,11 @@ beschliesst:
 | 2 | schwach |
 | 1 | sehr schwach |
 
-<sup>4</sup> Die Zeugnisnoten ergeben sich aus der Bewertung mehrerer verschiedenartiger Leistungen der Lernenden, welche den Zielen der Lehrpläne entsprechen.
+<sup>4</sup> Jede Zeugnisnote ergibt sich aus der Bewertung mehrerer verschiedenartiger Leistungen der Lernenden im entsprechenden Fach. Die bewerteten Leistungen decken eine repräsentative Auswahl an Lernzielen aus dem ganzen Fach ab. \*
 
-<sup>5</sup> In der Sekundarschule richten sich die Lernziele der Niveaufächer nach den Lehrplänen der entsprechenden Niveaus. Im Zeugnis wird zusätzlich zu den Noten das Niveau ausgewiesen. \*
+<sup>5</sup> In der Sekundarschule richten sich die Lernziele der Niveaufächer nach den vorgegebenen Anforderungen des entsprechenden Niveaus. Im Zeugnis wird zusätzlich zu den Noten das Niveau ausgewiesen. \*
 
-<sup>6</sup> Die Lernziele der Stammklassenfächer richten sich nach den entsprechenden Lehrplänen für die Sekundarschule. In den Fächern Geschichte, Geografie und Naturlehre sind die Lernziele nach erweiterten (A/B) und grundlegenden Anforderungen (C) zu unterrichten, zu beurteilen und im Zeugnis auszuweisen. \*
+<sup>6</sup> Die Lernziele der Stammklassenfächer richten sich nach dem Lehrplan. In den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften sind die Lernenden nach erweiterten (A/B) und grundlegenden Anforderungen (C) zu unterrichten und die Leistungen sind entsprechend diesen beiden Anforderungsniveaus zu beurteilen und im Zeugnis auszuweisen. \*
 
 <sup>7</sup> Der Besuch von Fächern, die aufgrund anderweitiger Bestimmungen nicht benotet werden, ist mit dem Eintrag «besucht» zu bestätigen. \*
 
@@ -74,45 +74,43 @@ beschliesst:
 
 ###### § 4 Beurteilungsgespräch
 
-<sup>1</sup> In jedem Schuljahr findet im 1. oder im 2. Semester ein Beurteilungsgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden statt.
+<sup>1</sup> In jedem Schuljahr findet mindestens ein Beurteilungsgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und der oder dem Lernenden statt. Es wird auf der Grundlage des Fremdbeurteilungsdokumentes geführt. \*
 
-<sup>2</sup> Im Beurteilungsgespräch werden die Lernfortschritte in der Sach-, der Selbst- und der Sozialkompetenz aufgezeigt und daraus eine Fördervereinbarung mit neuen Zielen und allenfalls notwendigen Unterstützungsangeboten abgeleitet.
+<sup>2</sup> Im Beurteilungsgespräch werden die Lernfortschritte in den fachlichen sowie in den überfachlichen Kompetenzen aufgezeigt und zur weiteren Förderung neue Ziele und allenfalls notwendige Unterstützungsmassnahmen vereinbart. \*
 
-<sup>3</sup> Die Durchführung des Beurteilungsgesprächs wird mit der Unterschrift der Beteiligten im entsprechenden Dokument bestätigt.
+<sup>3</sup> Die Durchführung des Beurteilungsgesprächs wird mit der Unterschrift der Beteiligten im Fremdbeurteilungsdokument bestätigt. \*
 
 ###### § 5 \* …
 
 ###### § 6 Nicht benotete Fächer
 
-<sup>1</sup> In der Primarschule werden im Fach «Ethik und Religionen» keine Noten erteilt.
+<sup>1</sup> … \*
 
-<sup>2</sup> In der Sekundarschule kann die Lehrperson im Pflichtfach Lebenskunde und im Wahlfach Chor auf die Notengebung verzichten.
+<sup>2</sup> In der Sekundarschule kann die Lehrperson im Pflichtfach Lebenskunde und im Wahlpflichtfach Chor auf die Notengebung verzichten. \*
 
 <sup>3</sup> ... \*
 
-###### § 7 Notengebung im Fach Technisches Gestalten
+###### § 7 \* …
 
-<sup>1</sup> Das Fach Technisches Gestalten umfasst die Fachbereiche Handarbeit und Werken. Für die beiden Fachbereiche ist durch die Lehrpersonen gemeinsam eine Note zu geben. Die Lehrpersonen haben sich über die Notengebung abzusprechen.
+###### § 8 Beurteilung des Lern- und Arbeitsverhaltens sowie des Sozialverhaltens ab der 3. Klasse der Primarschule \*
 
-<sup>2</sup> Wenn die Lernenden in der Sekundarschule zwischen Handarbeit und Werken wählen können, ist die Rubrik Technisches Gestalten mit HA (Handarbeit) oder WE (Werken) genauer zu bezeichnen. \*
+<sup>1</sup> Im Zeugnis werden in der 3. bis 6. Klasse der Primarschule und in der Sekundarschule von den überfachlichen Kompetenzen das Lern- und Arbeitsverhalten sowie das Sozialverhalten beurteilt. \*
 
-###### § 8 Beurteilung der Selbst- und der Sozialkompetenz
+<sup>2</sup> Im Lern- und Arbeitsverhalten werden die Lernziele «selbstständig arbeiten», «sorgfältig arbeiten», «sich aktiv am Unterricht beteiligen» und «eigene Fähigkeiten einschätzen» beurteilt. \*
 
-<sup>1</sup> In der Selbstkompetenz werden die Lernziele «selbstständig arbeiten», «sorgfältig arbeiten», «sich aktiv am Unterricht beteiligen» und «eigene Fähigkeiten einschätzen» beurteilt.
+<sup>3</sup> Im Sozialverhalten werden die Lernziele «mit andern zusammenarbeiten», «konstruktiv mit Kritik umgehen», «respektvoll mit andern umgehen» und «Regeln einhalten» beurteilt. \*
 
-<sup>2</sup> In der Sozialkompetenz werden die Lernziele «mit andern zusammenarbeiten», «konstruktiv mit Kritik umgehen», «respektvoll mit andern umgehen» und «Regeln einhalten» beurteilt.
+<sup>4</sup> Die Erfüllung der Lernziele im Lern- und Arbeitsverhalten sowie im Sozialverhalten werden mit den Prädikaten «übertroffen», «erreicht», «teilweise erreicht» und «nicht erreicht» beurteilt. \*
 
-<sup>3</sup> Die Lernziele in der Selbst- und der Sozialkompetenz werden mit den Prädikaten «vollumfänglich erfüllt», «mehrheitlich erfüllt», «teilweise erfüllt» und «nicht erfüllt» beurteilt.
-
-<sup>4</sup> Die Beurteilung der Lernenden in der Selbst- und der Sozialkompetenz erfolgt durch die Klassenlehrperson. Diese bezieht die anderen Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein.
+<sup>5</sup> Das Lern- und Arbeitsverhalten sowie das Sozialverhalten der Lernenden werden durch die Klassenlehrperson beurteilt. Diese bezieht die anderen Lehrpersonen, welche die Klasse unterrichten, in die Beurteilung ein. \*
 
 ###### § 9 \* Lernende mit besonderen Voraussetzungen
 
-<sup>1</sup> Bei einer vom zuständigen Schuldienst als behandlungsberechtigt anerkannten Lese-, Rechtschreibe- oder Rechenschwäche kann in der Primar- und Sekundarschule im Einverständnis mit den Erziehungsberechtigten auf Noten in den Sprachfächern oder in Mathematik verzichtet werden. Im Zeugnis wird beim entsprechenden Fach «besucht» eingetragen. Bei den administrativen Bemerkungen wird «Integrative Förderung: Individuelle Lernziele» eingetragen.
+<sup>1</sup> Bei Lernenden mit individuellen Lernzielen wird im entsprechenden Fach oder in den entsprechenden Fächern keine Note erteilt. Anstelle der Note wird «besucht» eingetragen. Bei den administrativen Bemerkungen wird «Integrative Förderung: Individuelle Lernziele» eingetragen. \*
 
 <sup>2</sup> In anderen begründeten Fällen kann für eine befristete Zeit auf die Erteilung von Noten in einzelnen oder allen Fächern verzichtet werden. Über den Verzicht auf Noten entscheidet die Schulleitung auf Antrag der Lehrperson. \*
 
-###### § 10 Zeugnisabgabe in der 3. und 6. Klasse der Primarschule und in der Sekundarschule \*
+###### § 10 Zeugnisabgabe ab der 3. Klasse der Primarschule \*
 
 <sup>1</sup> Von der 3. bis 6. Klasse der Primarschule und in der Sekundarschule wird das Zeugnis zweimal jährlich ausgestellt. Die Zeugnisse werden Ende Januar und vor Ende des Schuljahres abgegeben. \*
 
@@ -122,35 +120,39 @@ beschliesst:
 
 ###### § 11 Wohnortswechsel
 
-<sup>1</sup> Bei Wohnortswechsel hat die Schulbehörde das Zeugnis mit den übrigen Schulakten an die Schulbehörde der neuen Wohngemeinde weiterzuleiten.
+<sup>1</sup> Bei Wohnortswechsel hat die Schulleitung das Zeugnis mit den übrigen Schulakten an die Schulleitung der neuen Wohngemeinde weiterzuleiten. \*
 
-# 2 Versetzung
+# 2 Wechsel in eine höhere Klasse \*
 
 ## 2.1 Primarschule und Sekundarschule
 
-###### § 12 \* Versetzung in eine höhere Klasse der Primarschule
+###### § 12 \* Wechsel in die Primarschule oder in eine höhere Klasse \*
 
-<sup>1</sup> Als Grundlage für die Versetzung in eine höhere Klasse der Primarschule dient eine differenzierte Gesamtbeurteilung der oder des Lernenden. Dabei sind zu berücksichtigen
+<sup>1</sup> Lernende des Kindergartens wechseln nach ein oder zwei Jahren in die 1. Klasse der Primarschule. Lernende der Basisstufe wechseln nach drei bis fünf Jahren in die 3. Klasse der Primarschule. \*
 
-- a. die Erfüllung der Steignorm,
-- b. die Entwicklungsmöglichkeiten der oder des Lernenden und
-- c. das Gespräch zwischen der Lehrperson und den Erziehungsberechtigten.
+- a. \* …
+- b. \* …
+- c. \* …
 
-<sup>2</sup> In der 1. und 2. Klasse der Primarschule entscheiden die Klassenlehrperson, die Erziehungsberechtigten und der oder die Lernende gemeinsam über die Versetzung oder eine längere Verweildauer. Bei Uneinigkeit entscheidet die Schulleitung.
+<sup>1<sup>bis</sup></sup> Lernende der Primarschule besuchen grundsätzlich nach Ende eines Schuljahres die nächsthöhere Klasse. Sie können altersgemischte Klassen ein Jahr länger oder eine Jahrgangsklasse nochmals besuchen, wenn es für ihre Entwicklung als förderlich erachtet wird. Grundlagen für den Entscheid sind: \*
 
-<sup>3</sup> Von der 3. bis 6. Klasse der Primarschule entscheidet die Klassenlehrperson über die Versetzung.
+- a. der Lernstand der oder des Lernenden beziehungsweise das Erreichen der Lernziele des Unterrichts,
+- b. die Entwicklungsmöglichkeiten der oder des Lernenden,
+- c. das Gespräch zwischen der Klassenlehrperson und den Erziehungsberechtigten.
 
-<sup>4</sup> Lernende der 3. bis 6. Klasse der Primarschule, die am Ende des 2. Semesters die Steignorm nicht erfüllen, repetieren die Klasse, sofern dies für die weitere Entwicklung als förderlich erachtet wird. Absatz 1b und c ist zu berücksichtigen.
+<sup>2</sup> Im Kindergarten, in der 1. und 2. Klasse der Primarschule und in der Basisstufe entscheiden die Klassenlehrperson, die Erziehungsberechtigten und die oder der Lernende gemeinsam über einen längeren oder nochmaligen Besuch der Klasse. Bei Uneinigkeit entscheidet die Schulleitung. \*
 
-<sup>5</sup> Lernende mit individuellen Lernzielen werden in der Regel in die folgende Klasse versetzt.
+<sup>3</sup> Von der 3. bis 6. Klasse der Primarschule entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten über einen längeren oder nochmaligen Besuch der Klasse. \*
 
-###### § 13 Steignorm in der Primarschule
+<sup>4</sup> … \*
 
-<sup>1</sup> Die Steignorm ist in der 3. bis 6. Klasse der Primarschule erfüllt, wenn die oder der Lernende im 2. Semester in den Fächern Deutsch, Mathematik sowie Mensch und Umwelt einen Gesamtnotendurchschnitt von mindestens 3,5 erzielt hat.
+<sup>5</sup> … \*
 
-###### § 14 \* Versetzung in eine höhere Klasse der Sekundarschule
+###### § 13 \* …
 
-<sup>1</sup> Lernende der Sekundarschule werden vorbehältlich der nachfolgenden Bestimmungen auf Schuljahresbeginn in die höhere Klasse versetzt.
+###### § 14 \* Wechsel in eine höhere Klasse der Sekundarschule \*
+
+<sup>1</sup> Lernende der Sekundarschule wechseln vorbehältlich der nachfolgenden Bestimmungen auf Schuljahresbeginn in die höhere Klasse. \*
 
 ###### § 15 \* …
 
@@ -160,11 +162,11 @@ beschliesst:
 
 <sup>1</sup> Bei getrennt geführten Klassen erfolgt ein Wechsel der Stammklasse in der Regel auf Beginn eines Schuljahres.
 
-<sup>2</sup> Lernende, die regelmässig überdurchschnittliche Leistungen erbringen und am Ende des 2. Semesters in den Niveaufächern und in Geschichte, Geografie und Naturlehre einen Gesamtnotendurchschnitt von mindestens 5,5 erreichen, können im folgenden Schuljahr ohne Jahresverlust die Stammklasse des nächsthöheren Niveaus besuchen. \*
+<sup>2</sup> Lernende, die regelmässig überdurchschnittliche Leistungen erbringen und am Ende des 2. Semesters in den Niveaufächern und in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften einen Gesamtnotendurchschnitt von mindestens 5,5 erreichen, können im folgenden Schuljahr ohne Jahresverlust die Stammklasse des nächsthöheren Niveaus besuchen. \*
 
-<sup>3</sup> Lernende, die regelmässig hohe Leistungen erbringen und am Ende des 2. Semesters in den Niveaufächern und in Geschichte, Geografie und Naturlehre einen Gesamtnotendurchschnitt von mindestens 5 erreichen, können im folgenden Schuljahr mit Jahresverlust die Stammklasse des nächsthöheren Niveaus besuchen. \*
+<sup>3</sup> Lernende, die regelmässig hohe Leistungen erbringen und am Ende des 2. Semesters in den Niveaufächern und in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften einen Gesamtnotendurchschnitt von mindestens 5 erreichen, können im folgenden Schuljahr mit Jahresverlust die Stammklasse des nächsthöheren Niveaus besuchen. \*
 
-<sup>4</sup> Lernende, die am Ende des 2. Semesters in den Niveaufächern und in Geschichte, Geografie und Naturlehre nicht einen Gesamtnotendurchschnitt von 4 erreichen, können in die nächsttiefere Stammklasse versetzt werden, ausser eine Repetition erscheint erfolgversprechend und wird für die Entwicklung als förderlich erachtet. \*
+<sup>4</sup> Lernende, die am Ende des 2. Semesters in den Niveaufächern und in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften nicht einen Gesamtnotendurchschnitt von 4 erreichen, wechseln in die nächsttiefere Stammklasse, ausser eine Repetition erscheint erfolgversprechend und wird für die Entwicklung als förderlich erachtet. \*
 
 <sup>5</sup> Über einen Stammklassenwechsel entscheidet die Schulleitung auf Antrag der Klassenlehrperson und nach Anhörung der Erziehungsberechtigten.
 
@@ -172,13 +174,16 @@ beschliesst:
 
 <sup>1</sup> Im kooperativen Modell erfolgt ein Niveauwechsel in den Niveaufächern in der Regel auf Beginn eines Semesters, ein Wechsel der Stammklasse in der Regel auf Beginn eines Schuljahres. \*
 
-<sup>2</sup> Lernende, die in einem Niveaufach am Ende des Semesters mindestens die Note 5 erreichen, können auf Beginn des neuen Semesters in diesem Fach in das nächsthöhere Niveau wechseln.
+<sup>2</sup> Lernende, die in einem Niveaufach am Ende des Semesters mindestens die Note 5 erreichen, wechseln auf Beginn des neuen Semesters in diesem Fach in das nächsthöhere Niveau, wenn es ihren Entwicklungsmöglichkeiten entspricht. \*
 
-<sup>3</sup> Lernende, die in einem Niveaufach am Ende des Semesters nicht mindestens die Note 4 erreichen, können auf Beginn des neuen Semesters in diesem Fach in das nächsttiefere Niveau versetzt werden. \*
+<sup>3</sup> Lernende, die in einem Niveaufach am Ende des Semesters nicht mindestens die Note 4 erreichen, wechseln auf Beginn des neuen Semesters in diesem Fach in das nächsttiefere Niveau, wenn sie dort besser gefördert werden können. \*
 
-<sup>4</sup> Lernende der Stammklasse C, die im folgenden Schuljahr mindestens drei Fächer im nächsthöheren Niveau besuchen und in den Stammklassenfächern Geografie, Geschichte und Naturlehre am Ende des 2. Semesters einen Gesamtnotendurchschnitt von mindestens 5 erreichen, können in die Stammklasse des höheren Niveaus (A/B) wechseln. \*
+<sup>4</sup> Lernende der Stammklasse C wechseln unter einer der folgenden Bedingungen in die Stammklasse des höheren Niveaus, wenn es ihren Entwicklungsmöglichkeiten entspricht: \*
 
-<sup>5</sup> Lernende der Stammklasse A/B, die im folgenden Schuljahr drei oder mehr Niveaufächer im Niveau C besuchen und in den Stammklassenfächern Geografie, Geschichte und Naturlehre am Ende des 2. Semesters nicht einen Gesamtnotendurchschnitt von mindestens 4 erreichen, können in die Stammklasse C versetzt werden. \*
+- a. \* wenn sie im Fach Deutsch Niveau C und in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften am Ende des 2. Semesters je eine Zeugnisnote von mindestens 5 erreichen,
+- b. \* wenn sie das Fach Deutsch bereits im Niveau B besuchen und in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften am Ende des 2. Semesters je eine Zeugnisnote von mindestens 5 erreichen.
+
+<sup>5</sup> Lernende der Stammklasse A/B, die in den beiden Fächern Deutsch Niveau B sowie Natur und Technik oder Deutsch Niveau B sowie Räume, Zeiten, Gesellschaften am Ende des 2. Semesters nicht je eine Zeugnisnote von mindestens 4 erreichen, wechseln in die Stammklasse C, wenn sie dort besser gefördert werden können. \*
 
 <sup>6</sup> Über einen Stammklassenwechsel entscheidet die Schulleitung auf Antrag der Klassenlehrperson und nach Anhörung der Erziehungsberechtigten.
 
@@ -188,13 +193,13 @@ beschliesst:
 
 <sup>1</sup> Bei integriert geführten Klassen erfolgt ein Wechsel des Niveaus in der Regel auf Beginn eines Semesters.
 
-<sup>2</sup> Lernende, die in einem Niveaufach am Ende des Semesters mindestens die Note 5 erreichen, können auf Beginn des neuen Semesters in diesem Fach in das nächsthöhere Niveau wechseln.
+<sup>2</sup> Lernende, die in einem Niveaufach am Ende des Semesters mindestens die Note 5 erreichen, wechseln auf Beginn des neuen Semesters in diesem Fach in das nächsthöhere Niveau, wenn es ihren Entwicklungsmöglichkeiten entspricht. \*
 
-<sup>3</sup> Lernende, die in einem Niveaufach am Ende des Semesters nicht mindestens die Note 4 erreichen, können auf Beginn des neuen Semesters in diesem Fach in das nächsttiefere Niveau versetzt werden. \*
+<sup>3</sup> Lernende, die in einem Niveaufach am Ende des Semesters nicht mindestens die Note 4 erreichen, wechseln auf Beginn des neuen Semesters in diesem Fach in das nächsttiefere Niveau, wenn sie dort besser gefördert werden können. \*
 
-<sup>4</sup> Lernende, die in den Fächern Geschichte, Geografie oder Naturlehre das Anforderungsniveau C besuchen und am Ende des Semesters mindestens die Note 5 erreichen, können auf Beginn des neuen Semesters im entsprechenden Fach in das Anforderungsniveau A/B wechseln. \*
+<sup>4</sup> Lernende, die in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften das Anforderungsniveau C besuchen und am Ende des Semesters mindestens die Note 5 erreichen, wechseln auf Beginn des neuen Semesters im entsprechenden Fach in das Anforderungsniveau A/B, wenn es ihren Entwicklungsmöglichkeiten entspricht. \*
 
-<sup>5</sup> Lernende, die in den Fächern Geschichte, Geografie oder Naturlehre das Anforderungsniveau A/B besuchen und am Ende des Semesters nicht mindestens die Note 4 erreichen, können auf Beginn des neuen Semesters im entsprechenden Fach in das Anforderungsniveau C versetzt werden. \*
+<sup>5</sup> Lernende, die in den Fächern Natur und Technik sowie Räume, Zeiten, Gesellschaften das Anforderungsniveau A/B besuchen und am Ende des Semesters nicht mindestens die Note 4 erreichen, wechseln auf Beginn des neuen Semesters im entsprechenden Fach in das Anforderungsniveau C, wenn sie dort besser gefördert werden können. \*
 
 <sup>6</sup> Über einen Niveauwechsel entscheidet die Klassenlehrperson nach Anhörung der Erziehungsberechtigten. \*
 
@@ -202,39 +207,37 @@ beschliesst:
 
 ## 2.3 Verschiedene Bestimmungen
 
-###### § 20 \* Lernende mit Lese-, Rechtschreibe- oder Rechenschwäche
-
-<sup>1</sup> Bei einer vom zuständigen Schuldienst als behandlungsberechtigt anerkannten Lese-, Rechtschreibe- oder Rechenschwäche entscheidet die Schulleitung über Versetzung oder Repetition nach einem Gespräch mit allen Beteiligten.
+###### § 20 \* …
 
 ###### § 21 Fremdsprachige Lernende
 
-<sup>1</sup> Über die Versetzung von fremdsprachigen Lernenden während ihres ersten Schuljahrs im deutschen Sprachgebiet entscheidet die Klassenlehrperson nach Anhörung der Erziehungsberechtigten und der Lehrperson für Deutsch als Zweitsprache.
+<sup>1</sup> Der Wechsel von fremdsprachigen Lernenden in eine höhere Klasse der Primarschule oder der Sekundarschule erfolgt gemäss § 12 dieser Verordnung. \*
 
 <sup>2</sup> Bei der Beurteilung von fremdsprachigen Lernenden während der ersten drei Aufenthaltsjahre im deutschen Sprachgebiet ist auf Noten zu verzichten, wenn die Sprachkenntnisse in Deutsch ungenügend sind. \*
 
-<sup>3</sup> Bei Unsicherheiten beim Versetzungsentscheid sind bei fremdsprachigen Lernenden die Lernfortschritte in heimatlicher Sprache und Kultur mitzuberücksichtigen.
+<sup>3</sup> … \*
 
-###### § 22 Freiwillige Repetition
+###### § 22 Freiwillige Repetition in der Sekundarschule \*
 
-<sup>1</sup> Über die freiwillige Repetition in der 1. und 2. Klasse der Primarschule entscheiden die Klassenlehrperson, die Erziehungsberechtigten und die oder der Lernende gemeinsam. Bei Uneinigkeit entscheidet die Schulleitung der Primarschule.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die freiwillige Repetition von der 3. bis 6. Primarklasse und von Klassen in der Sekundarschule kann auf schriftliches Gesuch der Erziehungsberechtigten hin von der Schulleitung nach Rücksprache mit der Klassenlehrperson bewilligt werden, wenn sie für die Entwicklung der oder des Lernenden als förderlich erachtet wird.
+<sup>2</sup> Die freiwillige Repetition einer Klasse der Sekundarschule kann auf schriftliches Gesuch der Erziehungsberechtigten hin von der Schulleitung nach Rücksprache mit der Klassenlehrperson bewilligt werden, wenn sie für die Entwicklung der oder des Lernenden als förderlich erachtet wird. \*
 
 ###### § 23 Lernende mit auffälliger Lernentwicklung
 
-<sup>1</sup> Lernende, die vorzeitig einen Grossteil der Lernziele einer Klasse erreicht haben, können während des Schuljahres in die nächste Klasse versetzt werden, wenn angenommen werden kann, dass sie den Anforderungen gewachsen sein werden. Über die Versetzung entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten.
+<sup>1</sup> Lernende, die vorzeitig einen Grossteil der Lernziele einer Klasse erreicht haben, können während des Schuljahres in die nächste Klasse wechseln, wenn angenommen werden kann, dass sie den Anforderungen gewachsen sein werden. Über den Wechsel entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten. \*
 
-<sup>2</sup> Lernende, die den Anforderungen einer Klasse nicht gewachsen sind, können während des Schuljahres in eine tiefere Klasse versetzt werden, wenn angenommen werden kann, dass sie dadurch den Anschluss an ihre individuelle Lernentwicklung finden. Über die Versetzung entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten oder der Lehrperson.
+<sup>2</sup> Lernende, die den Anforderungen einer Klasse nicht gewachsen sind, wechseln während des Schuljahres in eine tiefere Klasse, wenn angenommen werden kann, dass sie dadurch den Anschluss an ihre individuelle Lernentwicklung finden. Über den Wechsel entscheidet die Schulleitung auf Antrag der Erziehungsberechtigten oder der Lehrperson. \*
 
 ###### § 24 Informationspflicht der Lehrperson
 
-<sup>1</sup> Erfüllt eine Lernende oder ein Lernender die Ziele in den Bereichen der Selbstkompetenz oder der Sozialkompetenz nicht, hat die Lehrperson die Erziehungsberechtigten unverzüglich zu informieren. \*
+<sup>1</sup> Erfüllt eine Lernende oder ein Lernender die Ziele im Lern- und Arbeitsverhalten oder im Sozialverhalten nicht, hat die Lehrperson die Erziehungsberechtigten unverzüglich zu informieren. \*
 
-<sup>2</sup> Ist bei einer oder einem Lernenden die Versetzung in die höhere Klasse in Frage gestellt, hat die Lehrperson die Erziehungsberechtigten und die Schulleitung spätestens im April schriftlich zu informieren.
+<sup>2</sup> Zeichnet sich ab, dass eine Lernende oder ein Lernender die vorgegebenen Lernziele nicht erreichen wird, hat die Lehrperson die Erziehungsberechtigten und die Schulleitung bis spätestens Ende April schriftlich zu informieren. \*
 
 ###### § 25 Aufbewahrungspflicht
 
-<sup>1</sup> Die Beurteilungsunterlagen zu «Ganzheitlich Beurteilen und Fördern» sind während zweier Jahre aufzubewahren.
+<sup>1</sup> Das Fremdbeurteilungsdokument ist von der Schulleitung während zweier Jahre aufzubewahren und anschliessend ordnungsgemäss zu vernichten. \*
 
 <sup>2</sup> Die Zeugnisnoten sind von den Schulen während mindestens zwanzig Jahren aufzubewahren.
 
@@ -250,11 +253,11 @@ beschliesst:
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-###### § 28 \* Übergangsbestimmungen
+###### § 28 \* …
 
-<sup>1</sup> Für Lernende in Kleinklassen inklusive Niveau D der Sekundarschule gelten bis zur Einführung der Integrativen Förderung in ihrer Gemeinde die Bestimmungen der Verordnung über die Beurteilung der Lernenden in der Volksschule in der Fassung vom 15. Mai 2007[^7].
+###### § 28a \* Übergangsbestimmung der Änderung vom 23. August 2016
 
-<sup>2</sup> Die Änderungen dieser Verordnung vom 7. Juni 2011 gelten für Lernende der Sekundarschule ab Sekundarschuljahrgang 2012/2013.
+<sup>1</sup> Für die Lernenden der 6. Klasse der Primarschule und der Sekundarschule im Schuljahr 2017/2018 gelten bis zur Beendigung der Volksschule die Bestimmungen der Verordnung über die Beurteilung der Lernenden in der Volksschule vom 15. Mai 2007 in der Fassung vom 1. August 2012[^7].
 
 ###### § 29 Inkrafttreten
 
@@ -267,44 +270,110 @@ G 2007 59
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.05.2007 | 01.08.2007 | Erstfassung | G 2007 59 |
+| § 1 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 2 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
 | § 2 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 2 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 2 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 2 Abs. 4 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 2 Abs. 4 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 3 | 07.06.2011 | 01.08.2011 | Titel geändert | G 2011 169 |
+| § 3 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
 | § 3 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 3 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 3 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 3 Abs. 4 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 3 Abs. 5 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 3 Abs. 5 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 3 Abs. 6 | 07.06.2011 | 01.08.2011 | eingefügt | G 2011 169 |
+| § 3 Abs. 6 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 3 Abs. 7 | 07.06.2011 | 01.08.2011 | eingefügt | G 2011 169 |
 | § 3 Abs. 8 | 07.06.2011 | 01.08.2011 | eingefügt | G 2011 169 |
+| § 4 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 4 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 4 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 5 | 07.06.2011 | 01.08.2011 | aufgehoben | G 2011 169 |
+| § 6 Abs. 1 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 6 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 6 Abs. 3 | 07.06.2011 | 01.08.2011 | aufgehoben | G 2011 169 |
+| § 7 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
 | § 7 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 8 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
+| § 8 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 8 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 8 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 8 Abs. 4 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 8 Abs. 5 | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-34 |
 | § 9 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
+| § 9 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 9 Abs. 2 | 07.06.2011 | 01.08.2011 | eingefügt | G 2011 169 |
 | § 10 | 07.06.2011 | 01.08.2011 | Titel geändert | G 2011 169 |
+| § 10 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
 | § 10 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 11 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| Titel 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 12 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 12 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
+| § 12 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 12 Abs. 1, a. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 12 Abs. 1, b. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 12 Abs. 1, c. | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 12 Abs. 1<sup>bis</sup> | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-34 |
+| § 12 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 12 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 12 Abs. 4 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 12 Abs. 5 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 13 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
 | § 14 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 14 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
+| § 14 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 15 | 07.06.2011 | 01.08.2011 | aufgehoben | G 2011 169 |
 | § 16 | 07.06.2011 | 01.08.2011 | Titel geändert | G 2011 169 |
 | § 16 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 16 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 16 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 16 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 16 Abs. 4 | 06.03.2012 | 01.08.2012 | geändert | G 2012 76 |
+| § 16 Abs. 4 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 17 | 07.06.2011 | 01.08.2011 | Titel geändert | G 2011 169 |
 | § 17 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 17 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 17 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 17 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 17 Abs. 4 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 17 Abs. 4 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 17 Abs. 4, a. | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-34 |
+| § 17 Abs. 4, b. | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-34 |
 | § 17 Abs. 5 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 17 Abs. 5 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 17 Abs. 7 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
 | § 18 | 07.06.2011 | 01.08.2011 | Titel geändert | G 2011 169 |
+| § 18 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 18 Abs. 3 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 18 Abs. 3 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 18 Abs. 4 | 06.03.2012 | 01.08.2012 | geändert | G 2012 76 |
+| § 18 Abs. 4 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 18 Abs. 5 | 06.03.2012 | 01.08.2012 | eingefügt | G 2012 76 |
+| § 18 Abs. 5 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 18 Abs. 6 | 06.03.2012 | 01.08.2012 | eingefügt | G 2012 76 |
 | § 19 | 07.06.2011 | 01.08.2011 | aufgehoben | G 2011 169 |
 | § 20 | 12.04.2011 | 01.08.2011 | geändert | G 2011 135 |
+| § 20 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 21 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 21 Abs. 2 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 21 Abs. 3 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 22 | 23.08.2016 | 01.08.2017 | Titel geändert | G 2016-34 |
+| § 22 Abs. 1 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 22 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 23 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 23 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 24 Abs. 1 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 24 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 24 Abs. 2 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
+| § 25 Abs. 1 | 23.08.2016 | 01.08.2017 | geändert | G 2016-34 |
 | § 28 | 07.06.2011 | 01.08.2011 | geändert | G 2011 169 |
+| § 28 | 23.08.2016 | 01.08.2017 | aufgehoben | G 2016-34 |
+| § 28a | 23.08.2016 | 01.08.2017 | eingefügt | G 2016-34 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -349,6 +418,72 @@ G 2007 59
 | 06.03.2012 | 01.08.2012 | § 18 Abs. 4 | geändert | G 2012 76 |
 | 06.03.2012 | 01.08.2012 | § 18 Abs. 5 | eingefügt | G 2012 76 |
 | 06.03.2012 | 01.08.2012 | § 18 Abs. 6 | eingefügt | G 2012 76 |
+| 23.08.2016 | 01.08.2017 | § 1 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 2 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 2 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 2 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 2 Abs. 4 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 3 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 3 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 3 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 3 Abs. 4 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 3 Abs. 5 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 3 Abs. 6 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 4 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 4 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 4 Abs. 3 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 6 Abs. 1 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 6 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 7 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 8 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 8 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 8 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 8 Abs. 3 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 8 Abs. 4 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 8 Abs. 5 | eingefügt | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 9 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 10 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 11 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | Titel 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 1, a. | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 1, b. | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 1, c. | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 1<sup>bis</sup> | eingefügt | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 3 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 4 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 12 Abs. 5 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 13 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 14 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 14 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 16 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 16 Abs. 3 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 16 Abs. 4 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 17 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 17 Abs. 3 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 17 Abs. 4 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 17 Abs. 4, a. | eingefügt | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 17 Abs. 4, b. | eingefügt | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 17 Abs. 5 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 18 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 18 Abs. 3 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 18 Abs. 4 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 18 Abs. 5 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 20 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 21 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 21 Abs. 3 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 22 | Titel geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 22 Abs. 1 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 22 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 23 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 23 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 24 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 24 Abs. 2 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 25 Abs. 1 | geändert | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 28 | aufgehoben | G 2016-34 |
+| 23.08.2016 | 01.08.2017 | § 28a | eingefügt | G 2016-34 |
 
 [^1]: SRL Nr. 400a
 [^2]: Gemäss Änderung vom 7. Juni 2011, in Kraft seit dem 1. August 2011 (G 2011 169), wurde in den §§ 1, 2 und 6, im Titel vor § 12 sowie in den §§ 13 und 22 die Bezeichnung «Primarstufe» durch «Primarschule» ersetzt.
@@ -356,4 +491,4 @@ G 2007 59
 [^4]: Gemäss Änderung vom 27. November 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008 (G 2007 383), wurde in den §§ 2 und 26 die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
 [^5]: SRL Nr. 400a
 [^6]: SRL Nr. 40
-[^7]: SRL Nr. 405a (G 2007 59)
+[^7]: SRL Nr. 405a (G 2012 76)
