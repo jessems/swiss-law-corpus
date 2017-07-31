@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2238/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/2425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2016)
+Vom 23.06.1999 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -63,16 +63,18 @@ beschliesst:
 
 <sup>1</sup> Promotionsfächer bis Ende der 2. Klasse sind:
 
-- a) \* die Grundlagenfächer beziehungsweise die Fachbereiche Deutsch, Französisch (oder in der 2. Klasse das Freifach Italienisch), Englisch, Mathematik, Bildnerisches Gestalten oder Musik, Physik (nur in der 2. Klasse), Chemie, Biologie, Geschichte, Geografie, die obligatorischen Fächer Einführung in Wirtschaft und Recht (zählt nicht für den Promotionsentscheid am Ende der Probezeit) sowie Informatik, und
+- a) \* die Grundlagenfächer beziehungsweise die Fachbereiche Deutsch, Französisch (oder in der 2. Klasse das Freifach Italienisch), Englisch, Mathematik, Bildnerisches Gestalten oder Musik (mit Instrumentalunterricht), Physik (nur in der 2. Klasse), Chemie, Biologie, Geschichte, Geografie, die obligatorischen Fächer Einführung in Wirtschaft und Recht (zählt nicht für den Promotionsentscheid am Ende der Probezeit) sowie Informatik, und
 - b) das Akzentfach.
 
 <sup>2</sup> Promotionsfächer in der 3. Klasse sind: \*
 
-- a) die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch oder Italienisch, Englisch oder Griechisch, Mathematik, Bildnerisches Gestalten oder Musik, Physik, Chemie, Biologie, Geschichte, Geografie,
+- a) \* die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch oder Italienisch, Englisch oder Griechisch, Mathematik, Bildnerisches Gestalten oder Musik (mit Instrumentalunterricht), Physik, Chemie, Biologie, Geschichte, Geografie,
 - b) das Schwerpunktfach und
 - c) der Projektunterricht.
 
 <sup>3</sup> Schülerinnen und Schüler ohne entsprechende Vorbildung im Französischen können an Stelle von Französisch Italienisch als Grundlagenfach ab der 1. Klasse zählen lassen. \*
+
+<sup>4</sup> Die Zeugnisnote im Grundlagen-, im Schwerpunkt- und im Ergänzungsfach Musik wird aus dem Mittel der Note des Musikunterrichts und der Note des Instrumentalunterrichts gebildet. Ergibt das Mittel der Noten einen Viertelswert, wird bei der Zeugnisnote auf die nächsthöhere halbe oder ganze Zahl gerundet. \*
 
 ###### § 5a \* Promotionsfächer im Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler
 
@@ -442,6 +444,9 @@ Pfirter
 | 28.10.2015 | 01.08.2016 | § 31 Abs. 6 | aufgehoben | 2016/3-03 |
 | 28.10.2015 | 01.08.2016 | § 31 Abs. 7 | aufgehoben | 2016/3-03 |
 | 28.10.2015 | 01.08.2016 | § 31 Abs. 9 | eingefügt | 2016/3-03 |
+| 03.05.2017 | 01.08.2017 | § 5 Abs. 1, lit. a) | geändert | 2017/5-21 |
+| 03.05.2017 | 01.08.2017 | § 5 Abs. 2, lit. a) | geändert | 2017/5-21 |
+| 03.05.2017 | 01.08.2017 | § 5 Abs. 4 | eingefügt | 2017/5-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -456,8 +461,11 @@ Pfirter
 | § 4 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 5 Abs. 1, lit. a) | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 5 Abs. 1, lit. a) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
+| § 5 Abs. 1, lit. a) | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
 | § 5 Abs. 2 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
+| § 5 Abs. 2, lit. a) | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
 | § 5 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 5 Abs. 4 | 03.05.2017 | 01.08.2017 | eingefügt | 2017/5-21 |
 | § 5a | 19.05.2010 | 01.08.2010 | eingefügt | 2010 S. 152 |
 | § 5a Abs. 1, lit. a) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
 | § 6 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
