@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/131552/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/131558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les écoles moyennes (LEM)
-du 27.03.2007 (état au 01.01.2017)
+du 27.03.2007 (état au 01.08.2017)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 43 de la Constitution cantonale 1),
@@ -109,11 +109,11 @@ Art. 6
 Formations
 1
 Le canton
-a
-b
+a*
+b*
 
-propose des formations gymnasiales de la 10e à la 12e année scolaire;
-peut proposer un enseignement gymnasial en 9e année scolaire;
+propose des formations gymnasiales;
+…
 
 3
 
@@ -176,65 +176,72 @@ Les formations gymnasiales conduisant à la maturité durent quatre ans.
 
 4
 
-Elles commencent
+Elles commencent après l’avant-dernière année de la scolarité obligatoire. *
 
-par l’enseignement gymnasial donné en 9 e année scolaire, dans la partie
-germanophone du canton;
-b
-par l’enseignement donné en 9 e année d’école obligatoire dans la section
-préparant aux écoles de maturité (section p), dans la partie francophone
-du canton.
+a* …
+b* …
 3
 Le Conseil-exécutif peut fixer une durée différente pour des formations gym nasiales à vocation particulière (art. 8) par voie d’ordonnance. ll peut déléguer
 partiellement ou totalement cette compétence à la Direction de l’instruction publique.
-a
-
-Art. 10
-Organisation
+Art. 9a *
+Organisation dans la partie germanophone du canton
 1
-L’enseignement gymnasial de 9e année est dispensé dans des classes spéciales des établissements communaux de la scolarité obligatoire ou dans des
-gymnases cantonaux.
+Dans la partie germanophone du canton, les formations gymnasiales sont dispensées dans les gymnases cantonaux.
+Art. 10
+Organisation dans la partie francophone du canton *
+1
+Dans la partie francophone du canton, la première année de la formation
+gymnasiale est dispensée en section préparant aux écoles de maturité dans
+les établissements communaux de la scolarité obligatoire. *
 2
 
-La commune décide si l’enseignement gymnasial de 9 e année est dispensé
-dans des établissements communaux de la scolarité obligatoire ou dans des
-gymnases cantonaux. S’il est dispensé dans des gymnases cantonaux, la commune conclut un contrat avec le canton.
+Dans des cas particuliers, la commune et le canton peuvent convenir que la
+première année de la formation gymnasiale est dispensée dans un gymnase
+cantonal. *
 3
 
-De la 10e à la 12e année scolaire, les formations gymnasiales sont dispensées dans des gymnases cantonaux.
-Enseignement gymnasial de 9e année: surveillance, direction et
-pouvoirs décisionnels
-1
-Si l’enseignement gymnasial de 9e année est dispensé dans un établissement
-communal de la scolarité obligatoire, la surveillance, la direction et les pouvoirs
-décisionnels incombent aux autorités compétentes en vertu de la législation sur
-l’école obligatoire.
+A partir de la deuxième année, la formation gymnasiale est dispensée dans
+les gymnases cantonaux. *
 Art. 11
 
+Première année de la formation gymnasiale: surveillance, direction et pouvoirs décisionnels *
+1
+Si la première année de la formation gymnasiale est dispensée dans un gymnase cantonal, la surveillance, la direction et les pouvoirs décisionnels incombent aux autorités compétentes en vertu de la législation sur les écoles
+moyennes. *
 2
 
-S’il est dispensé dans un gymnase cantonal, la surveillance, la direction et les
-pouvoirs décisionnels reviennent aux autorités compétentes en vertu de la législation sur les écoles moyennes.
+Si la première année de la formation gymnasiale est dispensée dans un établissement communal de la scolarité obligatoire, la surveillance, la direction et
+les pouvoirs décisionnels incombent aux autorités compétentes en vertu de la
+législation sur l’école obligatoire. *
 Art. 12
 Plans d'études
 1
-Le Conseil-exécutif édicte les plans d’études pour les formations gymnasiales.
-2
-
-Il peut déléguer partiellement ou totalement cette compétence à la Direction
-de l’instruction publique.
+Le Conseil-exécutif édicte les plans d’études pour les formations gymnasiales
+sous réserve de l’alinéa 3. *
 
 5
 
 433.12
 
+2
+
+Le plan d’études cantonal francophone pour la première année de la formation gymnasiale est édicté conformément aux prescriptions de la législation sur
+l’école obligatoire. *
+3
+
+Le Conseil-exécutif peut déléguer la compétence d’édicter les plans d’études
+en tout ou partie à la Direction de l’instruction publique. *
 Art. 13
 
-Moyens d’enseignement obligatoires pour l’enseignement gymnasial de 9e année
+Moyens d’enseignement obligatoires pour la première année de la
+formation gymnasiale *
 1
 La Direction de l’instruction publique peut déclarer obligatoire l’utilisation de
-certains moyens d’enseignement pour l’enseignement gymnasial de 9 e année,
-si les objectifs du plan d’études et la coordination l’exigent.
+certains moyens d’enseignement pour la première année de la formation gym nasiale si les objectifs du plan d’études et la coordination l’exigent. *
+2
+
+En outre, les dispositions de la législation sur l’école obligatoire s’appliquent à
+la première année de la formation gymnasiale dispensée dans la partie francophone du canton. *
 Art. 14
 Admission
 1
@@ -265,6 +272,11 @@ Art. 16
 1
 En cas de restrictions d’admission, les candidats et les candidates à la formation gymnasiale à vocation particulière sont sélectionnés en fonction de leurs
 aptitudes.
+
+433.12
+
+6
+
 2
 
 La sélection est opérée sur la base d’une procédure d’admission portant sur
@@ -273,28 +285,20 @@ la formation concernée.
 
 Le Conseil-exécutif règle la sélection par voie d’ordonnance. Il peut déléguer
 partiellement ou totalement cette compétence à la Direction de l’instruction publique.
-
-433.12
-
-6
-
 Art. 17
 
 Lieu de la formation
 1 Etablissements communaux de la scolarité obligatoire
 1
-Si l’enseignement gymnasial de 9e année est dispensé dans un établissement
-communal de la scolarité obligatoire, le lieu de la formation est déterminé par la
-législation sur l’école obligatoire.
+Si la première année de la formation gymnasiale est dispensée dans un établissement communal de la scolarité obligatoire, le lieu de la formation est déterminé par la législation sur l’école obligatoire. *
 Art. 18
 2 Gymnases cantonaux
 1
-Si l’enseignement gymnasial de 9e année est dispensé dans un gymnase
-cantonal, le choix du lieu de formation est libre, sous réserve de l’alinéa 3.
+Si la première année de la formation gymnasiale est dispensée dans un gymnase cantonal, le choix du lieu de formation est libre, sous réserve de l’alinéa 3. *
 2
 
-De la 10e à la 12e année scolaire, le choix du lieu de formation est libre, sous
-réserve de l’alinéa 3.
+A partir de la deuxième année de la formation gymnasiale, le choix du lieu de
+formation est libre, sous réserve de l’alinéa 3. *
 3
 
 Le service compétent de la Direction de l’instruction publique peut répartir luimême les élèves entre les gymnases cantonaux afin d’équilibrer les effectifs
@@ -325,17 +329,16 @@ l’organisation par voie d’ordonnance.
 
 La Direction de l’instruction publique nomme les membres.
 
+7
+
+433.12
+
 2.3 Formations en école de culture générale
 Art. 21
 Vocation des formations
 1
 Les formations en école de culture générale préparent les élèves à des
 études en haute école spécialisée ou en école supérieure. *
-
-7
-
-433.12
-
 2
 
 Elles dispensent une formation générale approfondie qui est axée sur les exigences des formations subséquentes du degré tertiaire et mettent l’accent sur
@@ -385,15 +388,15 @@ Plans d’études
 1
 Le Conseil-exécutif édicte les plans d’études pour les formations en école de
 culture générale.
-2
-
-Il peut déléguer partiellement ou totalement cette compétence à la Direction
-de l’instruction publique.
 
 433.12
 
 8
 
+2
+
+Il peut déléguer partiellement ou totalement cette compétence à la Direction
+de l’instruction publique.
 Art. 26
 Admission
 1
@@ -434,17 +437,17 @@ Art. 29
 Lieu de formation
 1
 Le choix du lieu de formation est libre, sous réserve de l’alinéa 2.
+
+9
+
+433.12
+
 2
 
 Le service compétent de la Direction de l’instruction publique peut affecter les
 élèves à une école de culture générale cantonale ou une section d’école de
 culture générale cantonale afin d’équilibrer les effectifs des classes ou pour
 d’autres justes motifs.
-
-9
-
-433.12
-
 Art. 30
 Promotion et examens finaux
 1
@@ -487,6 +490,11 @@ reconnus aux niveaux fédéral ou intercantonal. *
 Les formations spéciales préparant à l’entrée dans des filières de hautes
 écoles déterminées sont régies le cas échéant par les prescriptions fédérales,
 intercantonales ou cantonales.
+
+433.12
+
+10
+
 3
 
 L’admission et la compétence d’édicter les plans d’études sont régies par
@@ -495,10 +503,6 @@ analogie par les dispositions relatives aux formations gymnasiales.
 
 Le Conseil-exécutif règle ces formations et les examens finaux par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la
 Direction de l’instruction publique.
-
-433.12
-
-10
 
 2.5 Ecoles moyennes cantonales
 Art. 33
@@ -543,6 +547,11 @@ Conférence des directions d’école
 La Conférence des directions de gymnase se compose d’un membre de
 chaque direction de gymnase cantonal. Elle peut être complétée par d’autres
 représentants et représentantes.
+
+11
+
+433.12
+
 2
 
 La Conférence des directions d’école de culture générale se compose d’un
@@ -553,11 +562,6 @@ d’école de culture générale cantonale. Elle peut être complétée par d’
 Les conférences sont en particulier responsables de la coordination opérationnelle des procédures d’admission. Elles conseillent le service compétent de
 la Direction de l’instruction publique pour les questions générales concernant
 les écoles moyennes et les formations.
-
-11
-
-433.12
-
 4
 
 Le Conseil-exécutif règle les tâches et l’organisation des conférences par voie
@@ -597,6 +601,11 @@ Art. 38
 Corps enseignant
 1
 Par l’enseignement qu’il dispense, le corps enseignant assume une responsabilité déterminante dans l’accomplissement de la vocation des formations.
+
+433.12
+
+12
+
 Art. 39
 Statut du corps enseignant
 1
@@ -606,11 +615,6 @@ dans la direction d’école, dans l’administration d’école ou dans des pro
 
 Les collaborateurs et les collaboratrices qui assument d’autres fonctions sont
 soumis à la législation sur le personnel.
-
-433.12
-
-12
-
 Art. 40
 Participation du corps enseignant
 1
@@ -622,18 +626,20 @@ Participation des élèves
 Le Conseil-exécutif règle la participation des élèves par voie d’ordonnance. Il
 peut déléguer partiellement ou totalement cette compétence à la Direction de
 l’instruction publique.
-Absences et discipline dans l’enseignement gymnasial de 9e année
-1
-Les absences, les dispenses, les mesures disciplinaires et la libération de
-l’obligation scolaire pour l’enseignement gymnasial de 9 e année sont régies par
-la législation sur l’école obligatoire.. Les compétences sont régies par l’article
-11, alinéa 2.
 Art. 42
+
+Absences et discipline durant la première année de la formation
+gymnasiale *
+1
+Les absences, les dispenses, les mesures disciplinaires et la libération anticipée de l’obligation scolaire durant la première année de la formation gymnasiale sont régies par la législation sur l’école obligatoire. *
+2
+
+Les compétences sont régies par l’article 11. *
 
 Art. 43
 
 Règles applicables à la cohabitation et à la fréquentation des
-cours à partir de la 10e année
+cours à partir de la deuxième année de la formation gymnasiale *
 1
 Les élèves sont tenus de respecter les règles arrêtées par l’école pour la cohabitation ainsi que les ordres du corps enseignant et de la direction d’école.
 2
@@ -644,20 +650,21 @@ direction d’école n’en dispose pas autrement.
 
 Le Conseil-exécutif règle les absences et les dispenses par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
 Art. 44
-Discipline et mesures à partir de la 10e année
+
+Discipline et mesures à partir de la deuxième année de la formation gymnasiale *
 1
 Pour assurer la bonne marche de l’école, la direction de l’école et le corps enseignant prennent en premier lieu des mesures d’encadrement pédagogiques.
+
+13
+
+433.12
+
 2
 
 Ils prennent à l’encontre des élèves ayant contrevenu aux règles disciplinaires les mesures nécessaires pour assurer la bonne marche de l’enseignement.
 3
 
 Si l’élève contrevient gravement ou de manière répétée aux règles disciplinaires, la direction de l’école peut lui adresser une réprimande écrite.
-
-13
-
-433.12
-
 4
 
 Dans des cas particulièrement graves, la commission scolaire peut menacer
@@ -677,11 +684,12 @@ juin 2009 portant introduction du code de procédure civile, du code de procédu
 Art. 46
 
 Parents
-1 Enseignement gymnasial de 9e année
+1 Première année de la formation gymnasiale *
 1
-Les droits et les obligations des parents d’élèves suivant l’enseignement gymnasial de 9e année sont régis par la législation sur l’école obligatoire.
+Les droits et les obligations des parents d’élèves suivant la première année
+de la formation gymnasiale sont régis par la législation sur l’école obligatoire. *
 Art. 47
-2 A partir de la 10e année scolaire
+2 A partir de la deuxième année de la formation gymnasiale *
 1
 Les organes compétents des écoles moyennes et les parents sont en droit et
 tenus, si besoin est, de s’informer mutuellement sur les résultats scolaires et
@@ -694,20 +702,19 @@ manière appropriée à la vie scolaire.
 
 Les parents d’élèves mineurs sont tenus de collaborer avec l’école
 moyenne. *
-4
-
-Les droits et les devoirs conférés aux parents sont respectivement exercés et
-assumés par les personnes désignées dans le Code civil suisse 2) et conformément à ses dispositions.
 
 1)
-2)
 
 RSB 271.1
-RS 210
 
 433.12
 
 14
+
+4
+
+Les droits et les devoirs conférés aux parents sont respectivement exercés et
+assumés par les personnes désignées dans le Code civil suisse 2) et conformément à ses dispositions.
 
 3 Reconnaissance de diplômes délivrés par des institutions
 privées
@@ -729,25 +736,36 @@ e
 se terminent par des examens de maturité se déroulant sous la responsabilité de la Commission cantonale de maturité et selon les dispositions
 cantonales.
 2
-En ce qui concerne l’enseignement gymnasial de 9 e année, la reconnaissance de diplômes de fin d’études gymnasiales a valeur d’autorisation de gestion d’une école privée au sens de la législation sur l’école obligatoire.
+En ce qui concerne la première année de la formation gymnasiale, la reconnaissance de diplômes de fin d’études gymnasiales a valeur d’autorisation de
+gestion d’une école privée au sens de la législation sur l’école obligatoire. *
 3
 
 Le service compétent de la Direction de l’instruction publique reconnaît des
 diplômes de fin d’études en école de culture générale délivrés par des institutions privées, si les formations
 a
+b
+c
+d
+e
+
+2)
 
 accomplissent leur vocation et d’éventuelles autres vocations particulières;
-b
 respectent le plan d’études cantonal;
-c
 respectent les droits fondamentaux des élèves;
-d
 respectent les dispositions intercantonales sur la reconnaissance des certificats délivrés par les écoles de culture générale et
-e
 se terminent par des examens de certificat d’école de culture générale ou
 des examens de maturité spécialisée se déroulant sous la responsabilité
 de la Commission cantonale d’examen pour les écoles de maturité et selon les dispositions cantonales.
+
+RS 210
+
+15
+
+433.12
+
 4
+
 Le service compétent de la Direction de l’instruction publique peut reconnaître
 des diplômes sanctionnant des formations générales du degré secondaire II
 dispensées par des institutions privées si les formations *
@@ -759,12 +777,7 @@ respectent les droits fondamentaux des élèves;
 respectent les dispositions suisses ou intercantonales et
 se terminent par des examens se déroulant sous la responsabilité d’une
 commission cantonale et conformément aux dispositions cantonales.
-
-15
 5
-
-433.12
-
 Le Conseil-exécutif règle la reconnaissance par voie d’ordonnance.
 
 4 Octroi de subventions
@@ -803,6 +816,11 @@ autant que les prescriptions cantonales soient respectées.
 2
 
 Le canton peut soutenir par le biais de subventions d’autres formations générales du degré secondaire II, pour autant qu’elles contribuent à accroître le potentiel économique du canton et qu’elles permettent d’accéder à un diplôme reconnu au niveau international. *
+
+433.12
+
+16
+
 3
 
 Le canton peut soutenir par le biais de subventions d’autres efforts en faveur
@@ -810,11 +828,6 @@ de la formation tels que des projets-pilotes, des mesures visant à développer 
 formation et la qualité, des manifestations spéciales s’inscrivant dans le cadre
 du plan d’études, des manifestations culturelles organisées par et pour les
 écoles ainsi que l’information et la documentation.
-
-433.12
-
-16
-
 Art. 51
 Compétence en matière d’autorisation de dépenses
 1
@@ -859,6 +872,11 @@ les champs professionnels proposés dans les formations en école de
 culture générale du canton.
 2
 Il statue sur la création et la suppression d’écoles moyennes cantonales.
+
+17
+
+433.12
+
 Art. 55
 
 Conventions de prestations
@@ -866,11 +884,6 @@ Conventions de prestations
 1
 Le service compétent de la Direction de l’instruction publique conclut des
 conventions de prestations avec les écoles moyennes cantonales.
-
-17
-
-433.12
-
 Art. 56
 2 Contenu
 1
@@ -888,9 +901,10 @@ Le service compétent de la Direction de l’instruction publique veille à un r
 
 6 Financement des formations cantonales
 Art. 57
-Financement de l’enseignement gymnasial de 9e année *
+Financement de la première année de la formation gymnasiale *
 1
-Le financement de l’enseignement gymnasial de 9 e année est régi par la législation sur la péréquation financière et la compensation des charges.
+Le financement de la première année de la formation gymnasiale est régi par
+la législation sur la péréquation financière et la compensation des charges. *
 Art. 58 *
 
 …
@@ -909,12 +923,6 @@ peuvent pas être proposées avec une couverture complète des coûts.
 2
 
 Le Conseil-exécutif règle le financement par voie d’ordonnance. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l’instruction publique.
-Art. 61
-
-Taxes
-1 Enseignement gymnasial de 9e année
-1
-L’enseignement gymnasial de 9e année est gratuit.
 
 1)
 
@@ -924,10 +932,17 @@ RSB 435.11
 
 18
 
-Art. 62
-2 A partir de la 10e année scolaire
+Art. 61
+
+Taxes
+1 Durant la première année de la formation gymnasiale *
 1
-L’enseignement à partir de la 10e année scolaire est gratuit. L’alinéa 2 est réservé.
+La première année de la formation gymnasiale est gratuite. *
+Art. 62
+2 A partir de la deuxième année de la formation gymnasiale *
+1
+L’enseignement à partir de la deuxième année de la formation gymnasiale est
+gratuit. Les alinéas suivants sont réservés. *
 2
 
 Un écolage couvrant au plus 50 pour cent des coûts peut être prélevé pour
@@ -981,13 +996,16 @@ canton de domicile, l’élève ou un tiers est garantie.
 2
 
 Les écolages applicables aux élèves dont le domicile légal en matière de subsides de formation est situé en dehors du canton sont conformes aux tarifs
-fixés dans la Convention scolaire régionale (CSR 2000) concernant l’accueil réciproque d’élèves1).
+fixés dans la Convention scolaire régionale du 23 novembre 2007 concernant
+l’accueil réciproque d’élèves et le versement de contributions (CSR 2009) 1). *
 3
 
 Les élèves ayant leur domicile légal en matière de subsides de formation
 dans le canton et étant empêchés par de justes motifs de fréquenter une des
 formations proposées dans les écoles moyennes cantonales peuvent voir leurs
-frais pris en charge totalement ou partiellement par le canton.
+frais pour la fréquentation d’une filière de formation extracantonale correspondante pris en charge totalement ou partiellement par le canton. La législation
+sur l’école obligatoire est applicable pour la première année de la formation
+gymnasiale. *
 4
 
 Les conventions scolaires intercantonales sont réservées, pour autant toutefois que le canton ait accepté les formations extracantonales concrètes.
@@ -1006,20 +1024,21 @@ Protection des données
 1
 Le traitement et la communication des données personnelles d’élèves sont
 régis par la législation sur la protection des données. *
+
+1)
+
+RSB 439.14
+
+433.12
+
+20
+
 2
 
 De plus, les personnes chargées de l’exécution de la présente loi peuvent se
 communiquer au cas par cas les données d’élèves, y compris les données particulièrement dignes de protection, qui sont impérativement nécessaires pour
 l’accomplissement des différentes tâches légales. Les obligations particulières
 de garder le secret sont réservées. *
-1)
-
-Abrogée par AGC du 27.1.2009 relatif à l'adhésion à la Convention scolaire régionale concernant l'accueil réciproque d'élèves et le versement de contributions (CSR 2009); RSB 439.14
-
-433.12
-
-20
-
 3
 
 De plus, les personnes chargées de l’exécution de la présente loi peuvent
@@ -1060,25 +1079,26 @@ Art. 70
 Direction de l’instruction publique
 1
 La Direction de l’instruction publique approuve les règlements d’école.
-2
-
-Elle peut autoriser ou organiser des évaluations, des enquêtes et des expériences pédagogiques.
-3
-
-a
 1)
 
-Le service compétent de la Direction de l’instruction publique
-statue sur la création et la suppression de classes;
 RSB 155.21
 
 21
 
 433.12
 
+2
+
+Elle peut autoriser ou organiser des évaluations, des enquêtes et des expériences pédagogiques.
+3
+
+Le service compétent de la Direction de l’instruction publique
+
+a
 b
 c
 
+statue sur la création et la suppression de classes;
 édicte des directives sur le nombre d’élèves par classe;
 nomme sur proposition de la commission scolaire les membres des directions d’école qui assument la responsabilité générale des établissements;
 d
@@ -1113,9 +1133,6 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 4.
-5.
-6.
-7.
 
 Loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
 minorité francophone du district bilingue de Bienne (Loi sur le statut particulier, LStP; RSB 102.1)
@@ -1124,15 +1141,19 @@ Loi du 23 janvier 1993 sur le statut du personnel enseignant (LSE; RSB
 Loi du 19 mars 1992 sur l’école obligatoire (LEO; RSB 432.210)
 Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
 et l’orientation professionnelle (LFOP; RSB 435.11)
+
+433.12
+5.
+6.
+7.
+
+22
+
 Loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB; RSB
 435.411)
 Loi du 5 septembre 1996 sur l’Université (LUni; RSB 436.11)
 Loi du 8 septembre 2004 sur la Haute école pédagogique germanophone
 (LEHP; RSB 436.91)
-
-433.12
-
-22
 
 Art. 75
 Abrogation d’actes législatifs
@@ -1150,11 +1171,22 @@ Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur1) de la présente loi.
 
-Berne, le 27 mars 2007
+T1 Disposition transitoire de la modification du 10.06.2014 *
+Art. T1-1 *
+1
+Le Conseil-exécutif édicte les dispositions transitoires en particulier concernant
+a
+b
+
+la résiliation des contrats relatifs à la délégation de l’enseignement gym nasial de 9e année conclus entre les communes et le canton et
+les travaux préparatoires à la réorganisation de l’enseignement gymnasial
+de 9e année.
+
+Berne, le 10 juin 2014
 
 Au nom du Grand Conseil,
-le président: Lüthi
-le chancelier: Nuspliger
+la présidente: Struchen
+le secrétaire général: Trees
 
 ACE n° 1888 du 7 novembre 2007:
 entrée en vigueur le 1er août 2008
@@ -1185,12 +1217,31 @@ Décision
 21.03.2012
 21.03.2012
 21.03.2012
-21.01.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 
 Entrée en vigueur
 01.08.2008
@@ -1209,12 +1260,31 @@ Entrée en vigueur
 01.08.2012
 01.08.2012
 01.08.2013
-01.08.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -1238,12 +1308,31 @@ Art. 32 al. 1
 Art. 48 al. 4
 Art. 50 al. 2
 Art. 68 al. 4
-Art. 21 al. 1
-Art. 67 al. 1
-Art. 67 al. 2
-Art. 67 al. 3
-Art. 67 al. 4
-Art. 67 al. 5
+Art. 6 al. 1, a
+Art. 6 al. 1, b
+Art. 9 al. 2
+Art. 9 al. 2, a
+Art. 9 al. 2, b
+Art. 9a
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 42
+Art. 42 al. 1
+Art. 42 al. 2
 
 première version
 modifié
@@ -1262,10 +1351,29 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
 modifié
 modifié
 introduit
+titre modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
 introduit
 
 08-7
@@ -1284,6 +1392,150 @@ introduit
 12-61
 12-61
 12-61
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+
+433.12
+Décision
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+21.01.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+
+24
+Entrée en vigueur
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 43
+Art. 44
+Art. 46
+Art. 46 al. 1
+Art. 47
+Art. 48 al. 2
+Art. 57
+Art. 57 al. 1
+Art. 61
+Art. 61 al. 1
+Art. 62
+Art. 62 al. 1
+Art. 65 al. 2
+Art. 65 al. 3
+Titre T1
+Art. T1-1
+Art. 21 al. 1
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
+
+titre modifié
+titre modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
 15-46
 16-068
 16-068
@@ -1291,9 +1543,9 @@ introduit
 16-068
 16-068
 
-433.12
+25
 
-24
+433.12
 
 Tableau des modifications par disposition
 Elément
@@ -1304,71 +1556,128 @@ Texte législatif
 Art. 4 al. 1
 Art. 4 al. 2
 Art. 4 al. 3
+Art. 6 al. 1, a
+Art. 6 al. 1, b
 Art. 6 al. 1, d
+Art. 9 al. 2
+Art. 9 al. 2, a
+Art. 9 al. 2, b
+Art. 9a
+Art. 10
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 11 al. 1
+Art. 11 al. 2
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 13
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
 Art. 21 al. 1
 Titre 2.4
 Art. 32 al. 1
+Art. 42
+Art. 42 al. 1
+Art. 42 al. 2
+Art. 43
+Art. 44
 Art. 45 al. 1
+Art. 46
+Art. 46 al. 1
+Art. 47
 Art. 47 al. 1
 Art. 47 al. 3
-Art. 48 al. 4
-Art. 50 al. 2
-Art. 57
-Art. 58
-Art. 67 al. 1
-Art. 67 al. 2
-Art. 67 al. 3
-Art. 67 al. 4
-Art. 67 al. 5
-Art. 68 al. 1
-Art. 68 al. 4
 
 27.03.2007
 21.03.2012
 21.03.2012
 21.03.2012
+10.06.2014
+10.06.2014
 21.03.2012
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 21.01.2015
 21.03.2012
 21.03.2012
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 11.06.2009
+10.06.2014
+10.06.2014
+10.06.2014
 01.02.2012
 01.02.2012
-21.03.2012
-21.03.2012
-01.02.2011
-01.02.2011
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-29.10.2008
-21.03.2012
 
 Entrée en vigueur
 01.08.2008
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2017
+01.08.2017
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2012
 01.08.2012
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2011
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2013
 01.01.2013
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2009
-01.08.2013
 
 Modification
 
@@ -1379,8 +1688,25 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
+abrogé
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -1388,12 +1714,14 @@ modifié
 modifié
 modifié
 titre modifié
-abrogé
-modifié
 modifié
 introduit
-introduit
-introduit
+titre modifié
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
 modifié
 modifié
 
@@ -1401,17 +1729,162 @@ modifié
 12-61
 12-61
 12-61
+15-012
+15-012
 12-61
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
 15-46
 12-61
 12-61
+15-012
+15-012
+15-012
+15-012
+15-012
 09-148 | 10-44
+15-012
+15-012
+15-012
 12-47
 12-47
+
+433.12
+
+26
+
+Elément
+
+Décision
+
+Art. 48 al. 2
+Art. 48 al. 4
+Art. 50 al. 2
+Art. 57
+Art. 57
+Art. 57 al. 1
+Art. 58
+Art. 61
+Art. 61 al. 1
+Art. 62
+Art. 62 al. 1
+Art. 65 al. 2
+Art. 65 al. 3
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 67 al. 4
+Art. 67 al. 5
+Art. 68 al. 1
+Art. 68 al. 4
+Titre T1
+Art. T1-1
+
+10.06.2014
+21.03.2012
+21.03.2012
+01.02.2011
+10.06.2014
+10.06.2014
+01.02.2011
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+29.10.2008
+21.03.2012
+10.06.2014
+10.06.2014
+
+Entrée en vigueur
+01.08.2017
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2017
+01.08.2017
+01.08.2012
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2009
+01.08.2013
+01.08.2017
+01.08.2017
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+
+15-012
 12-61
 12-61
 11-105 | 12-11
+15-012
+15-012
 11-105 | 12-11
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
 16-068
 16-068
 16-068
@@ -1419,3 +1892,5 @@ modifié
 16-068
 08-123
 12-61
+15-012
+15-012

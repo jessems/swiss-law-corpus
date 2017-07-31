@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/131552/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/131558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.12
 
 Mittelschulgesetz (MiSG)
-vom 27.03.2007 (Stand 01.01.2017)
+vom 27.03.2007 (Stand 01.08.2017)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 43 der Kantonsverfassung1),
@@ -107,14 +107,14 @@ Art. 6
 Bildungsangebote
 1
 Der Kanton
-a
-b
+a*
+b*
 c
 d*
 e
 
-bietet gymnasiale Bildungsgänge vom 10. bis zum 12. Schuljahr an,
-kann gymnasialen Unterricht im 9. Schuljahr anbieten,
+bietet gymnasiale Bildungsgänge an,
+…
 kann Fachmittelschulbildungsgänge anbieten,
 kann weitere allgemein bildende Bildungsgänge mit anerkannten
 Abschlüssen der Sekundarstufe II anbieten,
@@ -171,67 +171,76 @@ Dauer
 Die gymnasialen Bildungsgänge dauern vier Jahre bis zur Maturität.
 2
 
-a
-b
+Sie beginnen nach dem zweitletzten Schuljahr der Volksschule. *
 
-Sie beginnen
-im deutschsprachigen Kantonsteil mit dem gymnasialen Unterricht im 9.
-Schuljahr,
-im französischsprachigen Kantonsteil mit dem Unterricht an der section
-préparant aux écoles de maturité (section p) im 9. Schuljahr der Volksschule.
+a* …
+b* …
+3
+Der Regierungsrat kann für gymnasiale Bildungsgänge mit besonderen Aufgaben (Art. 8) eine abweichende Dauer durch Verordnung festlegen. Er kann
+diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
 
 433.12
 
 4
 
-3
-
-Der Regierungsrat kann für gymnasiale Bildungsgänge mit besonderen Aufgaben (Art. 8) eine abweichende Dauer durch Verordnung festlegen. Er kann
-diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
-Art. 10
-Organisation
+Art. 9a *
+Organisation im deutschsprachigen Kantonsteil
 1
-Der gymnasiale Unterricht im 9. Schuljahr wird in besonderen Klassen an
-kommunalen Volksschulen oder an kantonalen Gymnasien angeboten.
+Im deutschsprachigen Kantonsteil werden die gymnasialen Bildungsgänge an
+kantonalen Gymnasien angeboten.
+Art. 10
+Organisation im französischsprachigen Kantonsteil *
+1
+Im französischsprachigen Kantonsteil wird das erste Jahr des gymnasialen
+Bildungsgangs an der section préparant aux écoles de maturité an kommunalen Volksschulen angeboten. *
 2
 
-Die Gemeinde bestimmt, ob der gymnasiale Unterricht im 9. Schuljahr an
-kommunalen Volksschulen oder an kantonalen Gymnasien angeboten wird.
-Wird er an kantonalen Gymnasien angeboten, schliesst die Gemeinde einen
-Vertrag mit dem Kanton ab.
+In besonderen Fällen können die Gemeinde und der Kanton vereinbaren,
+dass das erste Jahr des gymnasialen Bildungsgangs an kantonalen Gymnasien angeboten wird. *
 3
 
-Vom 10. bis 12. Schuljahr werden die gymnasialen Bildungsgänge an kantonalen Gymnasien angeboten.
+Ab dem zweiten Jahr wird der gymnasiale Bildungsgang an kantonalen Gymnasien angeboten. *
 Art. 11
 
-Gymnasialer Unterricht im 9. Schuljahr: Aufsicht, Führung und
-Entscheidbefugnisse
+Erstes Jahr des gymnasialen Bildungsgangs: Aufsicht, Führung
+und Entscheidbefugnisse *
 1
-Wird der gymnasiale Unterricht im 9. Schuljahr an einer kommunalen Volksschule angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse den
-zuständigen Behörden gemäss der Volksschulgesetzgebung.
+Wird das erste Jahr des gymnasialen Bildungsgangs an einem kantonalen
+Gymnasium angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse
+den zuständigen Behörden gemäss der Mittelschulgesetzgebung. *
 2
 
-Wird er an kantonalen Gymnasien angeboten, obliegen Aufsicht, Führung und
-Entscheidbefugnisse den zuständigen Behörden gemäss der Mittelschulgesetzgebung.
+Wird das erste Jahr des gymnasialen Bildungsgangs an einer kommunalen
+Volksschule angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse
+den zuständigen Behörden gemäss der Volksschulgesetzgebung. *
 Art. 12
 Lehrpläne
 1
-Der Regierungsrat erlässt die Lehrpläne für die gymnasialen Bildungsgänge.
+Der Regierungsrat erlässt unter Vorbehalt von Absatz 3 die Lehrpläne für die
+gymnasialen Bildungsgänge. *
 2
 
-Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Der Lehrplan für das erste Jahr des französischsprachigen gymnasialen Bildungsgangs wird gemäss der Volksschulgesetzgebung erlassen. *
+3
+
+Der Regierungsrat kann die Befugnis zum Erlass der Lehrpläne ganz oder
+teilweise der Erziehungsdirektion übertragen. *
 Art. 13
 
-Obligatorische Lehrmittel im gymnasialen Unterricht im 9. Schuljahr
+Obligatorische Lehrmittel im ersten Jahr des gymnasialen Bildungsgangs *
 1
-Die Erziehungsdirektion kann Lehrmittel für den gymnasialen Unterricht im 9.
-Schuljahr zur Verwendung obligatorisch erklären, wenn die Ziele des Lehrplans
-und die Koordination es erfordern.
+Die Erziehungsdirektion kann die Verwendung von bestimmten Lehrmitteln für
+das erste Jahr des gymnasialen Bildungsgangs obligatorisch erklären, wenn
+die Ziele des Lehrplans und die Koordination es erfordern. *
 
 5
 
 433.12
 
+2
+
+Für das erste Jahr des französischsprachigen gymnasialen Bildungsgangs
+gelten zudem die Bestimmungen der Volksschulgesetzgebung. *
 Art. 14
 Aufnahme
 1
@@ -277,21 +286,20 @@ Art. 17
 Schulungsort
 1 Kommunale Volksschulen
 1
-Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen
-angeboten, richtet sich der Schulungsort nach der Volksschulgesetzgebung.
-Art. 18
-2 Kantonale Gymnasien
-1
-Wird der gymnasiale Unterricht im 9. Schuljahr an kantonalen Gymnasien angeboten, ist die Wahl des Schulungsortes unter Vorbehalt von Absatz 3 frei.
+Wird das erste Jahr des gymnasialen Bildungsgangs an kommunalen Volksschulen angeboten, richtet sich der Schulungsort nach der Volksschulgesetzgebung. *
 
 433.12
 
 6
 
+Art. 18
+2 Kantonale Gymnasien
+1
+Wird das erste Jahr des gymnasialen Bildungsgangs an kantonalen Gymnasien angeboten, ist die Wahl des Schulungsortes unter Vorbehalt von Absatz 3
+frei. *
 2
 
-Vom 10. bis 12. Schuljahr ist die Wahl des Schulungsortes unter Vorbehalt
-von Absatz 3 frei.
+Ab dem zweiten Jahr des gymnasialen Bildungsgangs ist die Wahl des Schulungsortes unter Vorbehalt von Absatz 3 frei. *
 3
 
 Die zuständige Stelle der Erziehungsdirektion kann zum Ausgleich der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und Schüler
@@ -333,24 +341,24 @@ weiterführenden Bildungsgänge der Tertiärstufe orientiert, und setzen anwendu
 3
 
 a
-b
-c
-d
-e
 
 Sie fördern
 die Sensibilität für berufsspezifische Fragestellungen,
-die Sozial- und Selbstkompetenz,
-die Kompetenzen in ethischen Belangen,
-die Fähigkeiten im musischen Bereich,
-die physischen Fähigkeiten.
 
 7
 
 433.12
 
-4
+b
+c
+d
+e
 
+die Sozial- und Selbstkompetenz,
+die Kompetenzen in ethischen Belangen,
+die Fähigkeiten im musischen Bereich,
+die physischen Fähigkeiten.
+4
 Sie werden mit schweizerisch anerkannten Fachmittelschulausweisen oder
 schweizerisch anerkannten Fachmaturitätsausweisen abgeschlossen.
 Art. 22
@@ -390,20 +398,21 @@ ein späteres Studium an einer Fachhochschule genügen werden.
 
 Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion
 übertragen.
+
+433.12
+
+8
+
 Art. 27
 
 Zulassungsbeschränkungen
 1 Anordnung
 1
 Der Regierungsrat kann für einzelne Fachmittelschulbildungsgänge Zulassungsbeschränkungen anordnen.
-
-433.12
 2
 
 a
 b
-
-8
 
 Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
 nicht genügend Ausbildungsplätze im weiterführenden Bildungsgang der
@@ -448,16 +457,17 @@ stellt deren Qualität sicher.
 3
 
 Sie ist beratendes Organ der Erziehungsdirektion in Fragen der Fachmittelschulbildungsgänge.
+
+9
+
+433.12
+
 4
 
 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer, die Aufgaben und die Organisation durch Verordnung.
 5
 
 Die Erziehungsdirektion ernennt die Mitglieder.
-
-9
-
-433.12
 
 2.4 Weitere allgemein bildende Bildungsgänge mit anerkannten
 Abschlüssen der Sekundarstufe II und spezielle Bildungsgänge, die auf
@@ -503,17 +513,16 @@ Die Mittelschulen werden durch Schulleitungen geführt.
 
 Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
 
+433.12
+
+10
+
 3
 
 Den Schulleitungen obliegen die pädagogische und betriebliche Leitung sowie die Qualitätsentwicklung der Schule.
 4
 
 Die zuständige Stelle der Erziehungsdirektion ernennt die gesamtverantwortlichen Mitglieder der Schulleitung. Diese bestimmen die weiteren Mitglieder.
-
-433.12
-
-10
-
 5
 
 Der Regierungsrat regelt Aufgaben und Befugnisse der Schulleitungen durch
@@ -560,15 +569,15 @@ Art. 37
 Lehrerkonferenzen
 1
 Die Lehrerkonferenzen sind beratende Organe der Schulleitung.
-2
-
-Sie befassen sich insbesondere mit pädagogischen Fragen und mit Fragen
-der Schulentwicklung und der Schulorganisation.
 
 11
 
 433.12
 
+2
+
+Sie befassen sich insbesondere mit pädagogischen Fragen und mit Fragen
+der Schulentwicklung und der Schulorganisation.
 Art. 38
 Lehrkräfte
 1
@@ -594,31 +603,37 @@ Mitwirkung der Schülerinnen und Schüler
 Der Regierungsrat regelt die Mitwirkung der Schülerinnen und Schüler durch
 Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
 Art. 42
-Absenzen und Disziplin im gymnasialen Unterricht im 9. Schuljahr
+
+Absenzen und Disziplin im ersten Jahr des gymnasialen Bildungsgangs *
 1
-Die Absenzen, Dispensationen, disziplinarischen Massnahmen und die vorzeitige Entlassung aus der Schulpflicht im gymnasialen Unterricht im 9. Schuljahr richten sich nach der Volksschulgesetzgebung. Die Zuständigkeiten richten
-sich nach Artikel 11 Absatz 2.
+Die Absenzen, Dispensationen, disziplinarischen Massnahmen und die vorzeitige Entlassung aus der Schulpflicht richten sich im ersten Jahr des gymnasialen Bildungsgangs nach der Volksschulgesetzgebung. *
+2
+
+Die Zuständigkeiten richten sich nach Artikel 11. *
+
 Art. 43
 
-Regeln des Zusammenlebens und Unterrichtsbesuch ab 10.
-Schuljahr
+Regeln des Zusammenlebens und Unterrichtsbesuch ab dem
+zweiten Jahr des gymnasialen Bildungsgangs *
 1
 Die Schülerinnen und Schüler haben die Regeln der Schule für das Zusammenleben einzuhalten und die Anordnungen der Lehrkräfte und der Schulleitung zu befolgen.
 2
 
 Der Besuch des Unterrichts ist für die Schülerinnen und Schüler obligatorisch,
 sofern die Schulleitung nichts anderes bestimmt.
-3
-
-Der Regierungsrat regelt Absenzen und Dispensationen durch Verordnung. Er
-kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
 
 433.12
 
 12
 
+3
+
+Der Regierungsrat regelt Absenzen und Dispensationen durch Verordnung. Er
+kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
 Art. 44
-Disziplin und Massnahmen ab 10. Schuljahr
+
+Disziplin und Massnahmen ab dem zweiten Jahr des gymnasialen
+Bildungsgangs *
 1
 Die Schulleitung und die Lehrkräfte ergreifen in erster Linie pädagogische
 Massnahmen zur Aufrechterhaltung des geordneten Schulbetriebs.
@@ -648,19 +663,11 @@ das Wohl der Schülerinnen und Schüler dies erfordert. *
 Art. 46
 
 Eltern
-1 Gymnasialer Unterricht im 9. Schuljahr
+1 Im ersten Jahr des gymnasialen Bildungsgangs *
 1
-Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im gymnasialen Unterricht im 9. Schuljahr richten sich nach der Volksschulgesetzgebung.
-Art. 47
-2 Ab 10. Schuljahr
-1
-Die zuständigen Organe der Mittelschulen und die Eltern sind soweit nötig zur
-gegenseitigen Information über die schulischen Leistungen und das Verhalten
-der Schülerinnen und Schüler berechtigt und verpflichtet, unabhängig davon,
-ob diese voll- oder minderjährig sind. *
-2
+Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im ersten
+Jahr des gymnasialen Bildungsgangs richten sich nach der Volksschulgesetzgebung. *
 
-Sorgen Eltern für den Unterhalt der Schülerinnen und Schüler, sind sie angemessen in das Schulgeschehen einzubeziehen.
 1)
 
 BSG 271.1
@@ -669,13 +676,23 @@ BSG 271.1
 
 433.12
 
+Art. 47
+2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
+1
+Die zuständigen Organe der Mittelschulen und die Eltern sind soweit nötig zur
+gegenseitigen Information über die schulischen Leistungen und das Verhalten
+der Schülerinnen und Schüler berechtigt und verpflichtet, unabhängig davon,
+ob diese voll- oder minderjährig sind. *
+2
+
+Sorgen Eltern für den Unterhalt der Schülerinnen und Schüler, sind sie angemessen in das Schulgeschehen einzubeziehen.
 3
 
 Eltern von minderjährigen Schülerinnen und Schülern sind zur Zusammenarbeit mit der Mittelschule verpflichtet. *
 4
 
 Die den Eltern übertragenen Rechte und Pflichten werden von den im
-Schweizerischen Zivilgesetzbuch1) bezeichneten Personen und nach dessen
+Schweizerischen Zivilgesetzbuch2) bezeichneten Personen und nach dessen
 Bestimmungen wahrgenommen.
 
 3 Anerkennen von Ausbildungsabschlüssen privater Anbieter
@@ -696,7 +713,8 @@ mit Maturitätsprüfungen unter der Verantwortung der kantonalen Maturitätskomm
 werden.
 2
 Die Anerkennung der gymnasialen Ausbildungsabschlüsse gilt hinsichtlich
-des gymnasialen Unterrichts im 9. Schuljahr zugleich als Bewilligung zur Führung einer Privatschule im Sinne der Volksschulgesetzgebung.
+des ersten Jahrs des gymnasialen Bildungsgangs zugleich als Bewilligung zur
+Führung einer Privatschule im Sinne der Volksschulgesetzgebung. *
 3
 
 Die zuständige Stelle der Erziehungsdirektion anerkennt Fachmittelschulausbildungsabschlüsse privater Anbieter, wenn die Bildungsgänge
@@ -704,31 +722,31 @@ a
 b
 c
 d
+2)
 
 die Aufgaben und allfällige besondere Aufgaben erfüllen,
 einen kantonalen Lehrplan einhalten,
 die Grundrechte der Schülerinnen und Schüler wahren,
 die interkantonalen Bestimmungen über die Anerkennung der Abschlüsse
 von Fachmittelschulen beachten und
-e
-mit Fachmittelschulausweisprüfungen oder Fachmaturitätsprüfungen unter der Verantwortung der kantonalen Prüfungskommission Fachmittelschulen und nach den kantonalen Bestimmungen abgeschlossen werden.
-4
-Die zuständige Stelle der Erziehungsdirektion kann Ausbildungsabschlüsse
-von allgemein bildenden Bildungsgängen der Sekundarstufe II privater Anbieter
-anerkennen, wenn die Bildungsgänge *
-a
-1)
-
-die Grundrechte der Schülerinnen und Schüler wahren,
 SR 210
 
 433.12
 
 14
 
+e
+
+mit Fachmittelschulausweisprüfungen oder Fachmaturitätsprüfungen unter der Verantwortung der kantonalen Prüfungskommission Fachmittelschulen und nach den kantonalen Bestimmungen abgeschlossen werden.
+4
+Die zuständige Stelle der Erziehungsdirektion kann Ausbildungsabschlüsse
+von allgemein bildenden Bildungsgängen der Sekundarstufe II privater Anbieter
+anerkennen, wenn die Bildungsgänge *
+a
 b
 c
 
+die Grundrechte der Schülerinnen und Schüler wahren,
 die schweizerischen oder interkantonalen Bestimmungen beachten und
 mit Abschlussprüfungen unter der Verantwortung einer kantonalen Kommission und nach den kantonalen Bestimmungen abgeschlossen werden.
 5
@@ -768,6 +786,11 @@ auf bestimmte Hochschulstudiengänge vorbereiten, leisten, sofern die kantonalen
 
 Der Kanton kann weitere allgemein bildende Bildungsgänge der Sekundarstufe II mit Beiträgen unterstützen, sofern sie im Interesse der Erhöhung der
 Wirtschaftskraft des Kantons geführt werden und einen international anerkannten Abschluss ermöglichen. *
+
+15
+
+433.12
+
 3
 
 Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Massnahmen zur Bildungs- und Qualitätsentwicklung, besondere Veranstaltungen im
@@ -778,11 +801,6 @@ Ausgabenbefugnisse
 1
 Über Beiträge und Auflagen beschliesst das gemäss der Gesetzgebung über
 die Steuerung von Finanzen und Leistungen zuständige Organ.
-
-15
-
-433.12
-
 Art. 52
 Leistungsverträge
 1
@@ -822,6 +840,11 @@ b
 mit welchen Berufsfeldern Fachmittelschulbildungsgänge im Kanton angeboten werden.
 2
 Er beschliesst über Errichtung und Aufhebung kantonaler Mittelschulen.
+
+433.12
+
+16
+
 Art. 55
 
 Leistungsvereinbarungen
@@ -834,11 +857,6 @@ Art. 56
 1
 Die Leistungsvereinbarungen regeln die zu erbringenden Bildungsangebote,
 die damit verbundenen Qualitätsvorgaben und finanziellen Mittel sowie die Verantwortlichkeiten.
-
-433.12
-
-16
-
 2
 
 Die Bildungsangebote können auch Weiterbildungsangebote im Sinne des
@@ -850,10 +868,10 @@ Die zuständige Stelle der Erziehungsdirektion sorgt für ein regelmässiges Rep
 
 6 Finanzierung der kantonalen Bildungsangebote
 Art. 57
-Finanzierung des gymnasialen Unterrichts im 9. Schuljahr *
+Finanzierung des ersten Jahrs des gymnasialen Bildungsgangs *
 1
-Die Finanzierung des gymnasialen Unterrichts im 9. Schuljahr richtet sich
-nach der Finanz- und Lastenausgleichsgesetzgebung.
+Die Finanzierung des ersten Jahrs des gymnasialen Bildungsgangs richtet
+sich nach der Finanz- und Lastenausgleichsgesetzgebung. *
 Art. 58 *
 
 …
@@ -875,29 +893,28 @@ Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
 Art. 61
 
 Gebühren
-1 Gymnasialer Unterricht im 9. Schuljahr
+1 Im ersten Jahr des gymnasialen Bildungsgangs *
 1
-Der gymnasiale Unterricht im 9. Schuljahr ist unentgeltlich.
-Art. 62
-2 Ab 10. Schuljahr
-1
-Der Unterricht ab dem 10. Schuljahr ist unentgeltlich. Vorbehalten bleibt Absatz 2.
-2
-
-Eine Schulgebühr, welche höchstens 50 Prozent der Kosten deckt, kann erhoben werden für
-a
-
+Das erste Jahr des gymnasialen Bildungsgangs ist unentgeltlich. *
 1)
 
-Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind,
 BSG 435.11
 
 17
 
 433.12
 
-b
+Art. 62
+2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
+1
+Der Unterricht ab dem zweiten Jahr des gymnasialen Bildungsgangs ist unentgeltlich. Vorbehalten bleiben die nachfolgenden Absätze. *
+2
 
+Eine Schulgebühr, welche höchstens 50 Prozent der Kosten deckt, kann erhoben werden für
+a
+
+Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind,
+b
 spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten und
 c
 die zusätzlichen Leistungen in den Bildungsgängen, welche besondere
@@ -934,26 +951,21 @@ Interkantonaler Schulbesuch
 Die zuständige Stelle der Erziehungsdirektion kann Schülerinnen und Schülern mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons im Rahmen
 der verfügbaren Plätze den Besuch eines Bildungsgangs an einer kantonalen
 Mittelschule bewilligen, wenn die Kostenübernahme durch den Wohnsitzkanton, die Schülerin oder den Schüler oder durch einen Dritten sichergestellt ist.
-2
-
-Die Schulgebühren für Schülerinnen und Schüler mit stipendienrechtlichem
-Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen des Regionalen Schulabkommens (RSA 2000) über die gegenseitige Aufnahme von Auszubildenden1).
-
-1)
-
-Aufgehoben durch GRB vom 27.1.2009 betreffend den Beitritt zum Regionalen Schulabkommen
-über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA
-2009); BSG 439.14
 
 433.12
 
 18
 
+2
+
+Die Schulgebühren für Schülerinnen und Schüler mit stipendienrechtlichem
+Wohnsitz ausserhalb des Kantons richten sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)1). *
 3
 
 Der Kanton kann bei Schülerinnen und Schülern mit stipendienrechtlichem
 Wohnsitz im Kanton, die aus wichtigen Gründen nicht einen Bildungsgang einer kantonalen Mittelschule besuchen können, die Kosten für den Besuch eines entsprechenden ausserkantonalen öffentlichen Bildungsgangs ganz oder
-teilweise übernehmen.
+teilweise übernehmen. Für das erste Jahr des gymnasialen Bildungsgangs gilt
+die Volksschulgesetzgebung. *
 4
 
 Vorbehalten bleiben interkantonale Abkommen, jedoch nur soweit der Kanton
@@ -987,6 +999,14 @@ die Bekanntgabe der Qualitätssicherung der Schullaufbahnentscheide dient. *
 4
 
 Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung. *
+1)
+
+BSG 439.14
+
+19
+
+433.12
+
 5
 
 Der Regierungsrat regelt die Bearbeitung nicht besonders schützenswerter
@@ -997,11 +1017,6 @@ Rechtspflege
 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
 Beschwerde bei der Erziehungsdirektion geführt werden. Vorbehalten bleibt
 Absatz 4. *
-
-19
-
-433.12
-
 2
 
 Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können
@@ -1046,13 +1061,6 @@ e
 übt die Aufsicht über die Schulkommissionen und die Tätigkeit der Leistungsanbieter aus.
 4
 Sie vollzieht die Gesetzgebung von Bund und Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten dafür zuständig erklärt.
-
-10 Übergangs- und Schlussbestimmungen
-Art. 71
-Bisherige Bildungsgänge
-1
-Schülerinnen und Schüler, die Bildungsgänge nach bisherigem Recht begonnen haben, schliessen diese auch nach bisherigem Recht ab.
-
 1)
 
 BSG 155.21
@@ -1061,6 +1069,11 @@ BSG 155.21
 
 20
 
+10 Übergangs- und Schlussbestimmungen
+Art. 71
+Bisherige Bildungsgänge
+1
+Schülerinnen und Schüler, die Bildungsgänge nach bisherigem Recht begonnen haben, schliessen diese auch nach bisherigem Recht ab.
 Art. 72
 Hängige Verfahren
 1
@@ -1108,18 +1121,33 @@ Gesetz vom 12. September 1995 über die Maturitätsschulen (MaSG; BSG
 433.11),
 Diplommittelschulgesetz vom 17. Februar 1986 (BSG 433.51).
 
+21
+
+433.12
+
 Art. 76
 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-21
-Bern, 27. März 2007
+T1 Übergangsbestimmung der Änderung vom 10.06.2014 *
+Art. T1-1 *
+1
+Der Regierungsrat erlässt die Übergangsbestimmungen, insbesondere zu
+a
+b
 
-433.12
+der Auflösung von bestehenden Verträgen zwischen den Gemeinden und
+dem Kanton zur Übertragung des gymnasialen Unterrichts im 9. Schuljahr
+und
+den Vorbereitungshandlungen für die Neuorganisation des gymnasialen
+Unterrichts im 9. Schuljahr.
+
+Bern, 10. Juni 2014
+
 Im Namen des Grossen Rates
-Der Präsident: Lüthi
-Der Staatsschreiber: Nuspliger
+Die Präsidentin: Struchen
+Der Generalsekretär: Trees
 
 RRB Nr. 1888 vom 7. November 2007:
 Inkraftsetzung auf den 1. August 2008
@@ -1146,12 +1174,32 @@ Beschluss
 21.03.2012
 21.03.2012
 21.03.2012
-21.01.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 
 Inkrafttreten
 01.08.2008
@@ -1170,12 +1218,32 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2013
-01.08.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -1194,12 +1262,32 @@ Art. 32 Abs. 1
 Art. 48 Abs. 4
 Art. 50 Abs. 2
 Art. 68 Abs. 4
-Art. 21 Abs. 1
-Art. 67 Abs. 1
-Art. 67 Abs. 2
-Art. 67 Abs. 3
-Art. 67 Abs. 4
-Art. 67 Abs. 5
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a
+Art. 9 Abs. 2, b
+Art. 9a
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 43
 
 Änderung
 Erstfassung
@@ -1219,11 +1307,31 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
+Titel geändert
 
 BAG-Fundstelle
 08-7
@@ -1242,6 +1350,143 @@ BAG-Fundstelle
 12-61
 12-61
 12-61
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+
+23
+Beschluss
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+21.01.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+
+433.12
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+
+Element
+Art. 44
+Art. 46
+Art. 46 Abs. 1
+Art. 47
+Art. 48 Abs. 2
+Art. 57
+Art. 57 Abs. 1
+Art. 61
+Art. 61 Abs. 1
+Art. 62
+Art. 62 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Titel T1
+Art. T1-1
+Art. 21 Abs. 1
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 67 Abs. 3
+Art. 67 Abs. 4
+Art. 67 Abs. 5
+
+Änderung
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
 15-46
 16-068
 16-068
@@ -1249,9 +1494,9 @@ BAG-Fundstelle
 16-068
 16-068
 
-23
-
 433.12
+
+24
 
 Änderungstabelle - nach Artikel
 Element
@@ -1259,72 +1504,132 @@ Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 4 Abs. 3
+Art. 6 Abs. 1, a
+Art. 6 Abs. 1, b
 Art. 6 Abs. 1, d
+Art. 9 Abs. 2
+Art. 9 Abs. 2, a
+Art. 9 Abs. 2, b
+Art. 9a
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
 Art. 21 Abs. 1
 Titel 2.4
 Art. 32 Abs. 1
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 43
+Art. 44
 Art. 45 Abs. 1
+Art. 46
+Art. 46 Abs. 1
+Art. 47
 Art. 47 Abs. 1
 Art. 47 Abs. 3
-Art. 48 Abs. 4
-Art. 50 Abs. 2
-Art. 57
-Art. 58
-Art. 67 Abs. 1
-Art. 67 Abs. 2
-Art. 67 Abs. 3
-Art. 67 Abs. 4
-Art. 67 Abs. 5
-Art. 68 Abs. 1
-Art. 68 Abs. 4
+Art. 48 Abs. 2
 
 Beschluss
 27.03.2007
 21.03.2012
 21.03.2012
 21.03.2012
+10.06.2014
+10.06.2014
 21.03.2012
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 21.01.2015
 21.03.2012
 21.03.2012
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 11.06.2009
+10.06.2014
+10.06.2014
+10.06.2014
 01.02.2012
 01.02.2012
-21.03.2012
-21.03.2012
-01.02.2011
-01.02.2011
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-19.11.2015
-29.10.2008
-21.03.2012
+10.06.2014
 
 Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2017
+01.08.2017
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2012
 01.08.2012
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2011
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2013
 01.01.2013
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2009
-01.08.2013
+01.08.2017
 
 Änderung
 Erstfassung
@@ -1332,8 +1637,25 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1341,12 +1663,15 @@ geändert
 geändert
 geändert
 Titel geändert
-aufgehoben
-geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 
@@ -1355,17 +1680,152 @@ BAG-Fundstelle
 12-61
 12-61
 12-61
+15-012
+15-012
 12-61
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
 15-46
 12-61
 12-61
+15-012
+15-012
+15-012
+15-012
+15-012
 09-148 | 10-44
+15-012
+15-012
+15-012
 12-47
 12-47
+15-012
+
+25
+Element
+Art. 48 Abs. 4
+Art. 50 Abs. 2
+Art. 57
+Art. 57
+Art. 57 Abs. 1
+Art. 58
+Art. 61
+Art. 61 Abs. 1
+Art. 62
+Art. 62 Abs. 1
+Art. 65 Abs. 2
+Art. 65 Abs. 3
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 67 Abs. 3
+Art. 67 Abs. 4
+Art. 67 Abs. 5
+Art. 68 Abs. 1
+Art. 68 Abs. 4
+Titel T1
+Art. T1-1
+
+433.12
+Beschluss
+21.03.2012
+21.03.2012
+01.02.2011
+10.06.2014
+10.06.2014
+01.02.2011
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+19.11.2015
+29.10.2008
+21.03.2012
+10.06.2014
+10.06.2014
+
+Inkrafttreten
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2017
+01.08.2017
+01.08.2012
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2009
+01.08.2013
+01.08.2017
+01.08.2017
+
+Änderung
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 12-61
 12-61
 11-105 | 12-11
+15-012
+15-012
 11-105 | 12-11
+15-012
+15-012
+15-012
+15-012
+15-012
+15-012
 16-068
 16-068
 16-068
@@ -1373,3 +1833,5 @@ BAG-Fundstelle
 16-068
 08-123
 12-61
+15-012
+15-012
