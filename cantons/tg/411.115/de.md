@@ -1,89 +1,107 @@
 ---
 jurisdiction: "TG"
 number: "411.115"
-title: "Reglement des Departementes für Erziehung und Kultur über die Beurteilung durch Berichte und Zeugnisse"
+title: "Reglement des Departementes für Erziehung und Kultur über die Beurteilung an der Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.115/versions/759/show_as_json"
+version: "2017-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.115/versions/1440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18471"
 format: "lexwork"
 ---
 
 411.115
 
-Reglement des Departementes für Erziehung und Kultur über die Beurteilung durch Berichte und Zeugnisse
+Reglement des Departementes für Erziehung und Kultur über die Beurteilung an der Volksschule
 
-(Zeugnisreglement)
+(Beurteilungsreglement)
 
-vom 15.01.2008 (Stand 01.08.2008)
+vom 13.12.2016 (Stand 01.08.2017)
 
 ###### § 1 Beurteilung
 
-<sup>1</sup> An der Primarschule erfolgt eine Beurteilung am Ende jedes Schuljahres, in der Sekundarschule am Ende jedes Semesters.
+<sup>1</sup> In der Primarschule erfolgt eine Beurteilung am Ende des Schuljahres, in der Sekundarschule am Ende jedes Semesters.
 
-<sup>2</sup> Die Beurteilung ist aufgrund einer Gesamtbetrachtung im Rahmen folgender Bezugsfelder vorzunehmen:
+<sup>2</sup> Die Beurteilung basiert auf einer Gesamtbetrachtung im Rahmen folgender Bezugsnormen:
 
-- 1. Individuelle Verhältnisse und prognostische Entwicklung;
-- 2. Lernzielbezug;
-- 3. Vergleich mit Bezugsgruppe.
+- 1. Lernzuwachs der Schüler und Schülerinnen (individuelle Bezugsnorm);
+- 2. Kompetenzbeschreibungen des jeweiligen Zyklus (lehrplanorientierte Bezugsnorm);
+- 3. Vergleich mit Bezugsgruppe (soziale Bezugsnorm).
 
-<sup>3</sup> Die Beurteilung wird ergänzt durch Standortgespräche und durch die Selbstbeurteilung der Schülerinnen und Schüler.
+<sup>3</sup> Die Beurteilung wird ergänzt durch Standortgespräche.
 
 ###### § 2 Form der Beurteilung
 
-<sup>1</sup> Die Beurteilung wird mit einem Zeugnis vorgenommen. In den ersten beiden Klassen der Unterstufe kann stattdessen ein Bericht abgegeben werden. Die Klassenlehrperson stellt das Zeugnis oder den Bericht aus. Die Beurteilungen anderer Lehrpersonen werden einbezogen.
+<sup>1</sup> Die Beurteilung wird mit einem Zeugnis ausgewiesen. In der 1. und 2. Klasse der Primarschule wird eine Einschätzung zu den Fachbereichen vorgenommen. Ab der 3. Klasse wird ein Notenzeugnis zu den Fachbereichen ausgestellt.
 
-<sup>2</sup> Das Departement stellt Zeugnisformulare zur Verfügung, mit dem die Eintragsbereiche festgelegt werden. Die Verwendung der Formulare ist obligatorisch. Sie dürfen in Inhalt und Gestaltung nicht abgeändert werden.
+<sup>2</sup> Ab der 1. Klasse wird das Zeugnis ergänzt durch die Einschätzung zum Lern-, Arbeits- und Sozialverhalten.
+
+<sup>3</sup> Die Klassenlehrperson stellt die Beurteilungsdokumente aus. Die Beurteilungen anderer Lehrpersonen werden einbezogen.
+
+<sup>4</sup> Das Departement stellt Formulare zur Verfügung, mit denen die Eintragsbereiche festgelegt werden. Die Verwendung der Formulare ist obligatorisch. Sie dürfen in Inhalt und Gestaltung nicht abgeändert werden.
 
 ###### § 3 Standortgespräch
 
-<sup>1</sup> Die Beurteilung wird ergänzt durch ein Standortgespräch, das mindestens einmal pro Schuljahr zwischen Klassenlehrperson, Erziehungsberechtigten und dem Kind durchzuführen ist. Es findet in der Regel am Ende des ersten Semesters statt. Arbeits-, Lern- und Sozialverhalten bilden Gegenstand des Standortgesprächs.
+<sup>1</sup> Mindestens einmal pro Schuljahr ist ein Standortgespräch zwischen Klassenlehrperson, Erziehungsberechtigten und dem Schüler oder der Schülerin durchzuführen.
 
-###### § 4 Bewertung im Zeugnis
+<sup>2</sup> Die Selbstbeurteilung der Schüler und Schülerinnen, der Lernstand und die Einschätzung zum Lern-, Arbeits- und Sozialverhalten sind Gegenstand des Standortgesprächs.
 
-<sup>1</sup> Die Leistungsbewertung im Zeugnis erfolgt anhand folgender Skala:
+###### § 4 Bewertung
 
-- 1. 6 = Lernziele sehr gut erreicht
-- 2. 5 = Lernziele gut erreicht
-- 3. 4 = Lernziele erreicht
-- 4. 3 = Lernziele nicht erreicht
-- 5. 2 = Lernziele nicht erreicht
-- 6. 1 = Lernziele nicht erreicht
+<sup>1</sup> Die Leistungsbewertung im Notenzeugnis erfolgt anhand folgender Skala:
+
+- 1. 6 = Lernziele sehr gut erreicht (sehr gut);
+- 2. 5 = Lernziele gut erreicht (gut);
+- 3. 4 = Lernziele erreicht (genügend);
+- 4. 3 = Lernziele nicht erreicht (ungenügend);
+- 5. 2 = Lernziele nicht erreicht (schwach);
+- 6. 1 = Lernziele nicht erreicht (sehr schwach).
 
 Es dürfen halbe Noten gesetzt werden. Weitere Unterteilungen sind nicht erlaubt.
 
-<sup>2</sup> Noten können mit besonderen Bemerkungen erläutert werden. Bemerkungen zum Verhalten sind in dieser Rubrik nicht erlaubt.
-
-<sup>3</sup> Die Beurteilung des Arbeits-, Lern- und Sozialverhaltens erfolgt mittels separater Skala gemäss Zeugnisformular.
+<sup>2</sup> Noten können mit besonderen Bemerkungen erläutert werden. Bemerkungen zum Verhalten sind nicht erlaubt.
 
 ###### § 5 Ausnahmen
 
-<sup>1</sup> Bei angeordneten Lernzielanpassungen oder wenn eine Benotung nicht möglich ist, wird im Zeugnis statt einer Note ein entsprechender Vermerk angebracht, die Beurteilung erfolgt mit einem separaten Bericht.
+<sup>1</sup> Bei Lernzielanpassungen oder wenn eine Benotung nicht möglich ist, wird im Zeugnis statt einer Note ein entsprechender Vermerk angebracht. Die Beurteilung erfolgt mit einem separaten Bericht.
 
-<sup>2</sup> Bei Wahl- und Freifächern kann statt einer Bewertung der Besuch bestätigt werden.
+<sup>2</sup> Bei Wahlpflicht- und Freifächern kann statt einer Bewertung der Besuch bestätigt werden.
 
-<sup>3</sup> Der Eintrag entschuldigter und unentschuldigter Absenzen wird mittels Angabe der Halbtage im Zeugnis vorgenommen. Entschuldigte Absenzen können mit einer Begründung ergänzt werden.
+###### § 6 Standardisierte Tests
 
-###### § 6 Kenntnisnahme und Korrekturen
+<sup>1</sup> Standardisierte Tests dienen als Standortbestimmung für Lehrpersonen, Klassen, Fachschaften, Schulen und für die einzelnen Schüler und Schülerinnen.
 
-<sup>1</sup> Die Erziehungsberechtigten bestätigen die Kenntnisnahme der Berichte oder Zeugnisse mit Unterschrift.
+<sup>2</sup> Das Departement kann standardisierte Tests für obligatorisch erklären.
 
-<sup>2</sup> Elternteilen ohne Sorgerecht wird auf Verlangen eine Kopie ausgestellt.
+<sup>3</sup> Über den Einsatz von weiteren standardisierten Tests entscheiden die Schulgemeinden.
 
-<sup>3</sup> Korrekturen in Berichten oder Zeugnissen sind als solche zu bezeichnen.
+###### § 7 Absenzen
 
-###### § 7 Aufhebung bisherigen Rechtes
+<sup>1</sup> Der Eintrag entschuldigter und unentschuldigter Absenzen erfolgt mittels Angabe der Anzahl Halbtage im Zeugnis. Entschuldigte Absenzen können mit einer Begründung ergänzt werden.
 
-<sup>1</sup> Das Reglement des Departementes für Erziehung und Kultur über die Beurteilung durch Berichte und Zeugnisse (Zeugnisreglement) vom 29. Mai 2006 wird auf den 1. August 2008 hin aufgehoben.
+<sup>2</sup> Bezogene Jokertage sind als entschuldigte Absenzen einzutragen.
 
-###### § 8 Inkrafttreten
+###### § 8 Kenntnisnahme und Korrekturen
 
-<sup>1</sup> Das Reglement tritt am 1. August 2008 in Kraft.
+<sup>1</sup> Die Erziehungsberechtigten bestätigen die Kenntnisnahme der Einschätzungen und Zeugnisse mit Unterschrift.
 
-ABl. 5/2008
+<sup>2</sup> Elternteilen ohne elterliche Sorge wird auf Verlangen eine Kopie ausgestellt.
+
+<sup>3</sup> Korrekturen in Einschätzungen oder Zeugnissen sind nicht zulässig.
+
+###### § 9 Übergangsbestimmungen
+
+<sup>1</sup> Die bisherigen Beurteilungsformulare können für die nach dem alten Lehrplan unterrichteten Klassen der Sekundarschule bis zwei Jahre nach Einführung des neuen Lehrplans weiterhin angewendet werden.
+
+<sup>2</sup> Die Leistungen in einem nach dem alten Lehrplan unterrichteten Fachbereich werden im Beurteilungsformular der entsprechenden neuen Fachbezeichnung zugeordnet. Dieses Vorgehen ist bis längstens Ende Schuljahr 2019/20 zulässig.
+
+<sup>3</sup> Falls die neu in den Beurteilungsformularen erscheinenden Fachbereiche Ethik, Religionen, Gemeinschaft oder Wirtschaft, Arbeit, Haushalt im 3. Zyklus oder das Modul Medien und Informatik im 2. und 3. Zyklus noch nicht nach dem neuen Lehrplan unterrichtet werden, ist dies mit "nicht erteilt" zu vermerken. Eine Fussnote erläutert den Zusammenhang mit der Umstellung auf den neuen Lehrplan. Dieses Vorgehen ist bis längstens Ende Schuljahr 2019/20 zulässig.
+
+*Dieses Reglement tritt auf den 1. August 2017 in Kraft.*
+
+33/2017
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 15.01.2008 | 01.08.2008 | Erstfassung | ABl. 5/2008 |
+| Erlass | 13.12.2016 | 01.08.2017 | Erstfassung | 33/2017 |
