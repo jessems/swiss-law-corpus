@@ -3,16 +3,16 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "rm"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47166/rm"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/47174/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
 
 425.140
 
-Ordinaziun davart la scola media professiunala (OSMP)
-dals 02-09-2008 (versiun dals 01-08-2015)
+Ordinaziun davart la scola media spezialisada (OSMS)
+dals 02-09-2008 (versiun dals 01-08-2017)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) e sin l'art. 19 da la lescha davart
 las scolas medias2)
@@ -23,9 +23,9 @@ Art. 1
 Object, champ d'applicaziun
 1
 Questa ordinaziun regla cunzunt la promoziun en la proxima classa pli auta sco er
-l'acquisiziun dal certificat da scola media professiunala e da la maturitad
-spezialisada per la scola media professiunala che vegn manada tenor las disposiziuns
-da la conferenza svizra da las directuras e dals directurs chantunals da l'educaziun
+l'acquisiziun dal certificat da scola media spezialisada e da la maturitad spezialisada
+per la scola media spezialisada che vegn manada tenor las disposiziuns da la
+conferenza svizra da las directuras e dals directurs chantunals da l'educaziun
 publica. *
 2
 Reglaments da scolas medias privatas che divergeschan da disposiziuns en il
@@ -39,9 +39,9 @@ gimnasi3).
 Art. 3
 Durada da la scolaziun
 1
-La scolaziun per cuntanscher il certificat da scola media professiunala dura per
-regla 3 onns. Suenter la finiziun cun success po vegnir fatga la maturitad
-spezialisada entaifer 1 onn.
+La scolaziun per cuntanscher il certificat da scola media spezialisada dura per regla
+3 onns. Suenter la finiziun cun success po vegnir fatga la maturitad spezialisada
+entaifer 1 onn.
 
 1)
 2)
@@ -63,7 +63,7 @@ L'instrucziun sto vegnir dada tenor ils plans d'instrucziun che vegnan relaschad
 approvads da la regenza e ch'èn structurads tenor las prescripziuns da la conferenza
 svizra da las directuras e dals directurs chantunals da l'educaziun publica.
 
-2. La scola media professiunala
+2. La scola media spezialisada
 Art. 5
 Champs da professiun, praticum *
 1
@@ -83,7 +83,7 @@ c) * fisica e chemia.
 2
 A la fin dal segund onn da scolaziun absolvan las scolaras ed ils scolars in praticum
 da 4 emnas ordaifer la scola. Il manaschi da praticum è activ en in dals champs da
-professiun da la scola media professiunala. *
+professiun da la scola media spezialisada. *
 Art. 6
 Roms da promoziun
 1
@@ -93,15 +93,17 @@ chemia, geografia, istorgia ed instrucziun civica, furmar creativ, musica,
 psicologia/pedagogia, sport sco er en il segund e terz onn ils trais roms dal champ da
 professiun elegì. *
 2
-Rumantsch u talian po vegnir designà ensemen cun tudestg sco emprima lingua. *
+Rumantsch u talian po vegnir designà ensemen cun tudestg sco emprima lingua.
+Per calcular la nota da promoziun per l'emprima lingua cumbinada vegnan
+resguardadas tuttas duas linguas cun mintgamai 50 pertschient. *
 Art. 7
 Cundiziuns da promoziun
 1
 Ina scolara u in scolar vegn promovì la fin da l'onn da scola, sche la summa da las
-divergenzas da las notas da promoziun envers la nota 4 n'importa vers engiu betg
-dapli che 2.5 en il segund attestat e sche la media da las notas da promoziun
-cuntanscha la valur 4. *
-
+divergenzas da las notas da promoziun envers la nota 4 n'importa vers engiu en ils
+roms da promoziun betg dapli che 2,5 puncts minus en l'attestat per il segund
+semester e sche la media betg arrundada da las notas da promoziun cuntanscha
+almain la valur 4. *
 2
 
 425.140
@@ -148,17 +150,17 @@ scrit sco er in rom relativ al champ da professiun. *
 L'examen a bucca dura 15 minutas. Avant vegn concedida ina preparaziun
 survegliada da 15 minutas. *
 Art. 11
-Certificat da scola media professiunala *
+Certificat da scola media spezialisada *
 1
-Per concepir il certificat da scola media professiunala valan las disposiziuns da la
+Per concepir il certificat da scola media spezialisada valan las disposiziuns da la
 conferenza svizra da las directuras e dals directurs chantunals da l'educaziun publica.
-Il certificat da scola media professiunala po cuntegnair supplementarmain la nota per
+Il certificat da scola media spezialisada po cuntegnair supplementarmain la nota per
 l'instrucziun d'in instrument, per sport sco er il renviament al lieu ed al manaschi dal
 praticum ordaifer la scola. *
 2
-En il certificat da scola media professiunala vegnan dadas notas entiras e mesas
+En il certificat da scola media spezialisada vegnan dadas notas entiras e mesas
 notas, senza dentant arrundar eventuals resultats intermediars per calcular las notas
-dal certificat da scola media professiunala. *
+dal certificat da scola media spezialisada. *
 
 3
 
@@ -167,7 +169,7 @@ Art. 12
 Premissas per reussir l'examen final *
 1
 La reussida da l'examen final sa drizza sin basa da las notas dal certificat da scola
-media professiunala tenor las disposiziuns da la conferenza svizra da las directuras e
+media spezialisada tenor las disposiziuns da la conferenza svizra da las directuras e
 dals directurs chantunals da l'educaziun publica. *
 Art. 13 *
 
@@ -177,13 +179,13 @@ Art. 13 *
 Art. 14
 Admissiun a la maturitad spezialisada *
 1
-Titularas e titulars d'in certificat d'ina scola media professiunala en ils champs da
+Titularas e titulars d'in certificat d'ina scola media spezialisada en ils champs da
 professiun sanadad u lavur sociala pon far la maturitad spezialisada correspundenta
 tenor las directivas da la conferenza svizra da las directuras e dals directurs
 chantunals da l'educaziun publica.
 2
 La scolaziun da maturitad spezialisada po vegnir cumenzada per regla fin il pli tard
-3 onns suenter ch'il certificat da scola media professiunala è vegnì acquistà. *
+3 onns suenter ch'il certificat da scola media spezialisada è vegnì acquistà. *
 Art. 15
 Lieus da scola e da l'examen final
 1
@@ -196,7 +198,7 @@ chantunala grischuna. Quella è particularmain responsabla per la direcziun
 administrativa dal studi e per l'organisaziun da la preschentaziun da la lavur da
 maturitad spezialisada. *
 3
-Il lieu, nua che l'examen final vegn fatg, è la scola media professiunala respectiva.
+Il lieu, nua che l'examen final vegn fatg, è la scola media spezialisada respectiva.
 Quella assista particularmain las scolaras ed ils scolars durant il praticum ed assista e
 giuditgescha la lavur da maturitad spezialisada. *
 Art. 16 *
@@ -227,24 +229,24 @@ vegn valitada almain cun la nota 4 e sch'il praticum vegn qualifitgà sco "ademp
 Las parts da la maturitad spezialisada che n'èn betg reussidas pon vegnir repetidas
 ina giada l'onn suandant.
 Art. 17b *
-Attestat da scola media professiunala
+Attestat da scola media spezialisada
 1
-L'attestat da scola media professiunala vegn emess al lieu d'examen tenor las
+L'attestat da scola media spezialisada vegn emess al lieu d'examen tenor las
 disposiziuns da la conferenza svizra da las directuras e dals directurs chantunals da
-l'educaziun publica e consutsegnà da la direcziun da la scola media professiunala dal
+l'educaziun publica e consutsegnà da la direcziun da la scola media spezialisada dal
 lieu da scola respectiv.
 
 4. La maturitad spezialisada en pedagogia
 Art. 18
 Admissiun a la maturitad spezialisada *
 1
-Las titularas ed ils titulars d'in certificat d'ina scola media professiunala en il
-champ da professiun pedagogia pon far la maturitad spezialisada correspundenta
-tenor las prescripziuns da la conferenza svizra da las directuras e dals directurs
-chantunals da l'educaziun publica. *
+Las titularas ed ils titulars d'in certificat d'ina scola media spezialisada en il champ
+da professiun pedagogia pon far la maturitad spezialisada correspundenta tenor las
+prescripziuns da la conferenza svizra da las directuras e dals directurs chantunals da
+l'educaziun publica. *
 2
 La scolaziun da maturitad spezialisada po vegnir cumenzada per regla fin il pli tard
-3 onns suenter ch'il certificat da scola media professiunala è vegnì acquistà. *
+3 onns suenter ch'il certificat da scola media spezialisada è vegnì acquistà. *
 Art. 19
 Lieu da scola
 1
@@ -253,7 +255,7 @@ evangelica da Schiers. Quella è particularmain responsabla per la direcziun
 administrativa ed operativa sco er per la realisaziun dal studi e per l'organisaziun da
 la preschentaziun da la lavur da maturitad spezialisada. *
 2
-Il lieu, nua che l'examen final vegn fatg, è la scola media professiunala respectiva.
+Il lieu, nua che l'examen final vegn fatg, è la scola media spezialisada respectiva.
 Quella assista e giuditgescha particularmain la lavur da maturitad spezialisada. *
 Art. 20
 Coordinaziun cun la scola auta da pedagogia dal Grischun *
@@ -305,7 +307,7 @@ Art. 23a *
 Premissas per reussir, pussaivladad da repeter la maturitad
 spezialisada
 1
-Per conceder l'attestat da scola media professiunala valan las suandantas premissas:
+Per conceder l'attestat da scola media spezialisada valan las suandantas premissas:
 1.
 la media da las notas dals roms d'examen e da la lavur da maturitad
 spezialisada importa almain 4;
@@ -323,11 +325,11 @@ la proxima sessiun d'examen. La repetiziun cumpiglia tut ils roms, dals quals la
 
 425.140
 Art. 23b *
-Attestat da scola media professiunala
+Attestat da scola media spezialisada
 1
-L'attestat da scola media professiunala vegn emess al lieu d'examen tenor las
+L'attestat da scola media spezialisada vegn emess al lieu d'examen tenor las
 disposiziuns da la conferenza svizra da las directuras e dals directurs chantunals da
-l'educaziun publica e consutsegnà da la direcziun da la scola media professiunala dal
+l'educaziun publica e consutsegnà da la direcziun da la scola media spezialisada dal
 lieu da scola respectiv.
 
 5. Disposiziuns finalas
@@ -673,22 +675,32 @@ Publicaziun en la CUL
 Conclus
 30-06-2015
 30-06-2015
+04-07-2017
+04-07-2017
 
 Entrada en vigur
 01-08-2015
 01-08-2015
+01-08-2017
+01-08-2017
 
 Element
 Art. 23a
 Art. 23b
+Art. 6 al. 2
+Art. 7 al. 1
 
 Modificaziun
 integraziun
 integraziun
+midada
+midada
 
 Publicaziun en la CUL
 2015-030
 2015-030
+2017-028
+2017-028
 
 9
 
@@ -715,6 +727,8 @@ Art. 5 al. 1, 3., c)
 Art. 5 al. 2
 Art. 6 al. 1
 Art. 6 al. 2
+Art. 6 al. 2
+Art. 7 al. 1
 Art. 7 al. 1
 Art. 8
 Art. 9 al. 1
@@ -755,8 +769,6 @@ Art. 21 al. 1
 Art. 21 al. 2
 Art. 21 al. 2
 Art. 21 al. 3
-Art. 22 al. 1
-Art. 22 al. 2
 
 10
 
@@ -780,7 +792,9 @@ Conclus
 30-06-2015
 30-06-2015
 30-06-2015
+04-07-2017
 30-06-2015
+04-07-2017
 30-06-2015
 30-06-2015
 30-06-2015
@@ -820,8 +834,6 @@ Conclus
 16-04-2012
 30-06-2015
 30-06-2015
-30-06-2015
-30-06-2015
 
 Entrada en vigur
 01-09-2008
@@ -843,7 +855,9 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 01-08-2015
+01-08-2017
 01-08-2015
+01-08-2017
 01-08-2015
 01-08-2015
 01-08-2015
@@ -883,8 +897,6 @@ Entrada en vigur
 01-10-2012
 01-08-2015
 01-08-2015
-01-08-2015
-01-08-2015
 
 Modificaziun
 emprima versiun
@@ -907,43 +919,43 @@ midada
 midada
 integraziun
 midada
-midada dal titel
-midada
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-integraziun
-midada dal titel
 midada
 midada
 midada dal titel
 midada
-aboliziun
-midada dal titel
-integraziun
-midada
-midada
-midada
-aboliziun
-midada dal titel
 midada
 integraziun
 integraziun
+integraziun
+integraziun
+integraziun
+midada
 integraziun
 midada dal titel
 midada
-integraziun
 midada
-integraziun
 midada dal titel
 midada
 aboliziun
+midada dal titel
+integraziun
 midada
 midada
+midada
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+midada dal titel
+midada
+integraziun
+midada
+integraziun
+midada dal titel
+midada
+aboliziun
 midada
 midada
 midada
@@ -968,9 +980,9 @@ Publicaziun en la CUL
 2015-030
 2015-030
 2015-030
+2017-028
 2015-030
-2015-030
-2015-030
+2017-028
 2015-030
 2015-030
 2015-030
@@ -1012,22 +1024,32 @@ Publicaziun en la CUL
 
 425.140
 Element
+Art. 22 al. 1
+Art. 22 al. 2
 Art. 23a
 Art. 23b
 
 Conclus
 30-06-2015
 30-06-2015
+30-06-2015
+30-06-2015
 
 Entrada en vigur
 01-08-2015
 01-08-2015
+01-08-2015
+01-08-2015
 
 Modificaziun
+midada
+midada
 integraziun
 integraziun
 
 Publicaziun en la CUL
+2015-030
+2015-030
 2015-030
 2015-030
 
