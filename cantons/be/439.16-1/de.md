@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/134235/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/134238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten
 in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV)
-vom 22.06.2006 (Stand 01.08.2016)
+vom 22.06.2006 (Stand 01.08.2017)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -294,6 +294,21 @@ Generalsekretariat
 Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter: http://www.edk.ch/dyn/14354.php
+Art. A1-3 *
+1
+Die Änderung vom 30. Oktober 2015 des Anhangs zur BFSV wird nur in Form
+eines Verweises publiziert.
+
+7
+
+439.16-1
+
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter: http://www.edk.ch/dyn/14354.php
 
 Bern, 22. Juni 2006
 
@@ -302,9 +317,9 @@ der kantonalen Erziehungsdirektoren
 Der Präsident: Hans Ulrich Stöckling
 Der Generalsekretär: Hans Ambühl
 
-7
-
 439.16-1
+
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -312,23 +327,27 @@ Beschluss
 25.10.2013
 25.10.2013
 30.10.2014
+30.10.2015
 
 Inkrafttreten
 01.08.2007
 01.08.2015
 01.08.2015
 01.08.2016
+01.08.2017
 
 Element
 Erlass
 Titel A1
 Art. A1-1
 Art. A1-2
+Art. A1-3
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -336,10 +355,11 @@ BAG-Fundstelle
 15-34
 15-34
 15-53
+16-008
+
+9
 
 439.16-1
-
-8
 
 Änderungstabelle - nach Artikel
 Element
@@ -347,23 +367,27 @@ Erlass
 Titel A1
 Art. A1-1
 Art. A1-2
+Art. A1-3
 
 Beschluss
 22.06.2006
 25.10.2013
 25.10.2013
 30.10.2014
+30.10.2015
 
 Inkrafttreten
 01.08.2007
 01.08.2015
 01.08.2015
 01.08.2016
+01.08.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -371,3 +395,4 @@ BAG-Fundstelle
 15-34
 15-34
 15-53
+16-008
