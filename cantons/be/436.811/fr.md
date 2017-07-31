@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/113808/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/113814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la Haute école spécialisée bernoise (OHESB)
-du 05.05.2004 (état au 01.09.2016)
+du 05.05.2004 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 57, alinéas 2 et 3 de la loi du 19 juin 2003 sur la Haute école
@@ -306,6 +306,13 @@ RSB 153.01
 
 6
 
+5
+
+Si aucun nouveau contrat de travail n’est conclu après la fin de rapports de
+travail à durée déterminée au sens de l’alinéa 2, le supérieur ou la supérieure
+hiérarchique doit en informer le collaborateur ou la collaboratrice scientifique
+concernée au moins trois mois avant la fin du contrat. En cas de manquement
+à cette obligation, les rapports de travail sont prolongés de trois mois. *
 6
 
 La Haute école spécialisée bernoise indemnise l’institution de prévoyance
@@ -349,10 +356,16 @@ Art. 15a * Titres
 Ont le droit de porter le titre de professeur ou professeure
 a
 b
-c
 
 le recteur ou la rectrice,
 les responsables de département et
+
+7
+
+436.811
+
+c
+
 les enseignants et les enseignantes engagés à durée indéterminée et
 dont le degré d’occupation est de 50 pour cent au moins.
 2
@@ -360,11 +373,6 @@ Si un enseignant ou une enseignante ne remplit pas les critères définis à
 l’alinéa 1, lettre c, le recteur ou la rectrice peut, à titre exceptionnel et pour de
 justes motifs, octroyer le droit de porter le titre de professeur ou de
 professeure. *
-
-7
-
-436.811
-
 3
 
 Ce droit s’éteint à la cessation de l’activité dans la Haute école spécialisée
@@ -2238,29 +2246,29 @@ Art. 32 al. 1
 Art. 32 al. 4
 Art. 45a
 
-modifié
 titre modifié
 modifié
-abrogé
-modifié
 modifié
 abrogé
-titre modifié
 modifié
-abrogé
-abrogé
-abrogé
-titre modifié
-abrogé
-abrogé
 modifié
 abrogé
 titre modifié
 modifié
+abrogé
+abrogé
+abrogé
 titre modifié
+abrogé
+abrogé
+modifié
+abrogé
 modifié
 titre modifié
 modifié
+titre modifié
+modifié
+titre modifié
 introduit
 modifié
 introduit
@@ -2477,8 +2485,8 @@ Art. 21 al. 1, a
 modifié
 introduit
 introduit
-modifié
 titre modifié
+modifié
 introduit
 abrogé
 modifié
@@ -2717,8 +2725,8 @@ modifié
 modifié
 modifié
 introduit
-modifié
 titre modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -2838,6 +2846,7 @@ Décision
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 38
 Entrée en
@@ -2873,6 +2882,7 @@ vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2916,6 +2926,7 @@ Art. 14a al. 1
 Art. 14a al. 2
 Art. 14a al. 3
 Art. 14a al. 4
+Art. 14a al. 5
 Art. 14a al. 6
 Art. 15 al. 2
 Art. 15 al. 3
@@ -2942,14 +2953,15 @@ modifié
 modifié
 modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -2985,6 +2997,7 @@ introduit
 15-41
 15-41
 15-41
+16-045
 16-045
 16-045
 16-045
@@ -3033,6 +3046,7 @@ Art. 14a al. 1
 Art. 14a al. 2
 Art. 14a al. 3
 Art. 14a al. 4
+Art. 14a al. 5
 Art. 14a al. 6
 Art. 14b
 Art. 15
@@ -3045,7 +3059,6 @@ Art. 15a al. 2
 Art. 15b
 Art. 16
 Art. 17 al. 1
-Art. 19 al. 2
 
 05.05.2004
 30.10.2013
@@ -3076,6 +3089,7 @@ Art. 19 al. 2
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 06.05.2015
 25.05.2011
 25.05.2011
@@ -3086,7 +3100,6 @@ Art. 19 al. 2
 30.10.2013
 30.10.2013
 30.10.2013
-15.10.2008
 15.10.2008
 
 Entrée en
@@ -3119,6 +3132,7 @@ vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.08.2015
 01.08.2011
@@ -3130,7 +3144,6 @@ vigueur
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2009
 01.01.2009
 
 Modification
@@ -3167,8 +3180,9 @@ introduit
 introduit
 introduit
 introduit
-modifié
+introduit
 titre modifié
+modifié
 modifié
 modifié
 introduit
@@ -3176,7 +3190,6 @@ introduit
 introduit
 introduit
 abrogé
-modifié
 modifié
 
 04-30
@@ -3208,6 +3221,7 @@ modifié
 16-045
 16-045
 16-045
+16-045
 15-41
 11-49
 11-49
@@ -3219,7 +3233,6 @@ modifié
 13-94
 13-94
 08-114
-08-114
 
 436.811
 
@@ -3229,6 +3242,7 @@ Elément
 
 Décision
 
+Art. 19 al. 2
 Art. 21 al. 1, a
 Art. 21 al. 1, b
 Art. 21 al. 3
@@ -3272,8 +3286,8 @@ Art. 43
 Art. 43
 Art. 43
 Art. 43
-Art. 44
 
+15.10.2008
 30.10.2013
 30.10.2013
 17.12.2008
@@ -3317,10 +3331,10 @@ Art. 44
 15.10.2008
 30.10.2013
 30.10.2013
-30.10.2013
 
 Entrée en
 vigueur
+01.01.2009
 01.01.2014
 01.01.2014
 01.01.2009
@@ -3364,7 +3378,6 @@ vigueur
 01.01.2009
 01.01.2014
 01.01.2014
-01.01.2014
 
 Modification
 
@@ -3374,6 +3387,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
 modifié
@@ -3413,8 +3427,8 @@ modifié
 modifié
 modifié
 titre modifié
-abrogé
 
+08-114
 13-94
 13-94
 09-12
@@ -3458,7 +3472,6 @@ abrogé
 08-114
 13-94
 13-94
-13-94
 
 41
 
@@ -3468,6 +3481,7 @@ Elément
 
 Décision
 
+Art. 44
 Art. 45a
 Art. 45a
 Art. 46
@@ -3511,8 +3525,8 @@ Art. 61 al. 1
 Art. 61 al. 1
 Art. 61 al. 1
 Titre 3.3.4
-Art. 62 al. 1
 
+30.10.2013
 17.12.2008
 30.10.2013
 30.10.2013
@@ -3556,10 +3570,10 @@ Art. 62 al. 1
 30.10.2013
 06.05.2015
 28.06.2006
-28.06.2006
 
 Entrée en
 vigueur
+01.01.2014
 01.01.2009
 01.01.2014
 01.01.2014
@@ -3603,12 +3617,12 @@ vigueur
 01.01.2014
 01.08.2015
 01.09.2006
-01.09.2006
 
 Modification
 
 Référence ROB
 
+abrogé
 introduit
 abrogé
 abrogé
@@ -3634,8 +3648,8 @@ modifié
 modifié
 modifié
 titre modifié
-titre modifié
 modifié
+titre modifié
 introduit
 titre modifié
 modifié
@@ -3648,12 +3662,12 @@ modifié
 modifié
 abrogé
 titre modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 
+13-94
 09-12
 13-94
 13-94
@@ -3697,7 +3711,6 @@ modifié
 13-94
 15-41
 06-78
-06-78
 
 436.811
 
@@ -3707,6 +3720,7 @@ Elément
 
 Décision
 
+Art. 62 al. 1
 Art. 65
 Art. 65
 Art. 65
@@ -3750,8 +3764,8 @@ Art. 72
 Art. 72 al. 1
 Art. 72 al. 1
 Art. 72 al. 3
-Art. 72a
 
+28.06.2006
 13.04.2005
 28.06.2006
 30.10.2013
@@ -3795,10 +3809,10 @@ Art. 72a
 28.06.2006
 09.11.2011
 28.06.2006
-06.05.2015
 
 Entrée en
 vigueur
+01.09.2006
 01.09.2005
 01.09.2006
 01.01.2014
@@ -3842,7 +3856,6 @@ vigueur
 01.09.2006
 01.01.2012
 01.09.2006
-01.08.2015
 
 Modification
 
@@ -3860,6 +3873,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -3891,8 +3905,8 @@ titre modifié
 modifié
 modifié
 introduit
-titre modifié
 
+06-78
 05-34
 06-78
 13-94
@@ -3936,7 +3950,6 @@ titre modifié
 06-78
 11-134
 06-78
-15-41
 
 43
 
@@ -3946,6 +3959,7 @@ Elément
 
 Décision
 
+Art. 72a
 Art. 72a
 Art. 72b
 Art. 72b
@@ -3983,6 +3997,7 @@ Titre A1
 Titre A1
 Titre A2
 
+06.05.2015
 06.05.2015
 12.03.2008
 06.05.2015
@@ -4022,6 +4037,7 @@ Titre A2
 
 Entrée en
 vigueur
+01.08.2015
 01.08.2015
 01.06.2008
 01.08.2015
@@ -4063,6 +4079,7 @@ Modification
 
 Référence ROB
 
+titre modifié
 modifié
 introduit
 introduit
@@ -4100,6 +4117,7 @@ modifié
 abrogé
 abrogé
 
+15-41
 15-41
 08-36
 15-41

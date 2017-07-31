@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.811"
 title: "Verordnung über die Berner Fachhochschule"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/113808/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/113814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berner Fachhochschule (Fachhochschulverordnung, FaV)
-vom 05.05.2004 (Stand 01.09.2016)
+vom 05.05.2004 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 57 Absatz 2 und 3 des Gesetzes vom 19. Juni 2003 über
@@ -278,6 +278,12 @@ BSG 153.01
 
 6
 
+5
+
+Wird nach Beendigung eines befristeten Arbeitsverhältnisses gemäss Absatz 2 kein neuer Arbeitsvertrag begründet, hat die vorgesetzte Person die
+betreffende wissenschaftliche Mitarbeiterin oder den betreffenden wissenschaftlichen Mitarbeiter mindestens drei Monate vor Vertragsende darüber zu
+informieren. Bei Verletzung dieser Pflicht wird das Arbeitsverhältnis um
+drei Monate verlängert. *
 6
 
 Die Berner Fachhochschule vergütet der zuständigen Vorsorgeeinrichtung die
@@ -315,16 +321,17 @@ c
 die Rektorin oder der Rektor,
 die Departementsleiterinnen und Departementsleiter sowie
 die Dozentinnen und Dozenten mit einer unbefristeten Anstellung und einem Beschäftigungsgrad von mindestens 50 Prozent.
-2
-Erfüllt eine Dozentin oder ein Dozent die Voraussetzungen gemäss Absatz 1
-Buchstabe c nicht, kann die Rektorin oder der Rektor ausnahmsweise und aus
-wichtigen Gründen das Führen der Funktionsbezeichnung Professorin oder
-Professor bewilligen. *
 
 7
 
 436.811
 
+2
+
+Erfüllt eine Dozentin oder ein Dozent die Voraussetzungen gemäss Absatz 1
+Buchstabe c nicht, kann die Rektorin oder der Rektor ausnahmsweise und aus
+wichtigen Gründen das Führen der Funktionsbezeichnung Professorin oder
+Professor bewilligen. *
 3
 
 Dieses Recht erlischt bei Aufgabe der Tätigkeit an der Berner Fachhochschule.
@@ -366,6 +373,11 @@ Anforderungen
 Ausnahmsweise kann auch als Dozentin oder Dozent im Sinne von Artikel 11
 Absatz 1 Buchstabe c angestellt werden, wer die Voraussetzungen gemäss Artikel 20 Absatz 1 des Gesetzes nicht erfüllt, jedoch in ihrem oder seinem Fachbereich ausgewiesene Fähigkeiten erworben oder hervorragende Leistungen
 erbracht hat.
+
+436.811
+
+8
+
 2
 
 Eine fehlende methodisch-didaktische Qualifikation gemäss Artikel 20 Absatz
@@ -373,11 +385,6 @@ Eine fehlende methodisch-didaktische Qualifikation gemäss Artikel 20 Absatz
 nachgeholt werden. Dafür können die Dozentinnen und Dozenten bis zu zehn
 Prozent ihrer Arbeitszeit einsetzen. Die Fachhochschulleitung kann einzelne
 Weiterbildungsveranstaltungen hiefür obligatorisch erklären.
-
-436.811
-
-8
-
 Art. 21
 Auftrag
 1
@@ -419,6 +426,11 @@ letzten fünf Jahre.
 Für die Berechnung des Ferienanspruchs, des Anspruchs auf arbeitsfreie
 Tage und auf Weiterbildung gilt der aktuelle tatsächliche Beschäftigungsgrad
 innerhalb der Bandbreite. *
+
+9
+
+436.811
+
 Art. 22b * Finanzielle Abgeltung von Zeitguthaben *
 1
 Die Rektorin oder der Rektor kann auf Antrag der zuständigen Departementsleitein oder des zuständigen Departementsleiters die finanzielle Abgeltung von
@@ -432,10 +444,6 @@ sie aufgrund von Aufträgen Dritter entstanden sind,
 sie aus betrieblichen Gründen nicht bezogen werden können und
 …
 die Abgeltung aus Drittmitteln finanziert werden kann.
-
-9
-
-436.811
 
 Art. 23 *
 
@@ -474,6 +482,11 @@ Art. 26
 1
 Die Dozentin oder der Dozent hat das Urlaubsgesuch mindestens sechs Monate vor Beginn des Urlaubs der Rektorin oder dem Rektor auf dem Dienstweg
 einzureichen.
+
+436.811
+
+10
+
 2
 
 Das Urlaubsgesuch ist zu begründen. Es hat insbesondere Auskunft über die
@@ -481,11 +494,6 @@ geplanten Vorhaben und über die mit der Departementsleiterin oder dem Departeme
 3
 
 Nach Ablauf eines Urlaubs ist der Rektorin oder dem Rektor auf dem Dienstweg darüber Bericht zu erstatten.
-
-436.811
-
-10
-
 Art. 27
 3. Voraussetzungen
 1
@@ -532,7 +540,13 @@ c
 bei Austritt während des Urlaubs: 100 Prozent,
 bei Austritt im ersten Jahr nach dem Urlaub: 50 Prozent,
 bei Austritt im zweiten Jahr nach dem Urlaub: 25 Prozent.
+
+11
+
+436.811
+
 2
+
 Die Rückzahlungsverpflichtung gilt nicht bei Tod oder Invalidität der Dozentin
 oder des Dozenten.
 3
@@ -540,11 +554,6 @@ oder des Dozenten.
 Bedeutet die Rückzahlungsverpflichtung für die Dozentin oder den Dozenten
 eine besondere Härte, kann die Rektorin oder der Rektor teilweise oder ganz
 auf die Rückforderung verzichten.
-
-11
-
-436.811
-
 Art. 30
 
 Nebenbeschäftigungen innerhalb des Fachgebiets
@@ -588,6 +597,11 @@ Art. 32
 1
 Die nicht in Artikel 31 aufgeführten Nebenbeschäftigungen bedürfen einer Bewilligung der Rektorin oder des Rektors, sofern der Beschäftigungsgrad mindestens 80 Prozent beträgt. Entsprechende Gesuche sind auf dem Dienstweg
 einzureichen. *
+
+436.811
+
+12
+
 2
 
 Bei dauernder, erheblicher Belastung durch die Nebenbeschäftigungstätigkeit
@@ -595,10 +609,6 @@ wird die Bewilligung an die Bedingung geknüpft, den Beschäftigungsgrad herabzu
 3
 
 …*
-
-436.811
-
-12
 
 4
 
@@ -640,19 +650,20 @@ leisten.
 Eine Benützung der Infrastruktur der Berner Fachhochschule liegt namentlich
 vor, wenn
 a
+b
+c
 
 weitere Mitarbeiterinnen und Mitarbeiter Arbeitsleistungen für die Nebenbeschäftigungen erbringen oder infolge der Nebenbeschäftigungen zusätzliche Arbeiten übernehmen oder
-b
 Geräte und Material verwendet werden oder
-c
 Diensträume beansprucht werden.
-3
-Wird für die Ausübung der Nebenbeschäftigung eine länger dauernde Beanspruchung erwartet, ist die Entschädigung durch Vertrag zwischen der Departementsleiterin oder dem Departementsleiter und der oder dem Nebenbeschäftigten zu regeln.
 
 13
 
 436.811
 
+3
+
+Wird für die Ausübung der Nebenbeschäftigung eine länger dauernde Beanspruchung erwartet, ist die Entschädigung durch Vertrag zwischen der Departementsleiterin oder dem Departementsleiter und der oder dem Nebenbeschäftigten zu regeln.
 4
 
 Eine Pauschalierung der Entschädigung auf Grund von Richtwerten ist zulässig. Die Departementsleiterin oder der Departementsleiter legt die Richtwerte
@@ -704,15 +715,15 @@ Assistentin oder des Assistenten dient.
 3
 
 Assistentinnen und Assistenten können auch unterrichtsbegleitende Funktionen wahrnehmen.
-Art. 40
-Anforderungen, Anstellungsverhältnis
-1
-Assistentinnen und Assistenten verfügen grundsätzlich über ein abgeschlossenes Hochschulstudium.
 
 436.811
 
 14
 
+Art. 40
+Anforderungen, Anstellungsverhältnis
+1
+Assistentinnen und Assistenten verfügen grundsätzlich über ein abgeschlossenes Hochschulstudium.
 2
 
 Ihre Anstellung ist auf höchstens fünf Jahre befristet. Aus wichtigen Gründen
@@ -1806,7 +1817,7 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
+Titel geändert
 
 BAG-Fundstelle
 04-30
@@ -1996,28 +2007,28 @@ Art. 1 Abs. 2, f
 Art. 1a
 
 Änderung
-Titel geändert
-geändert
-aufgehoben
 geändert
 geändert
 aufgehoben
-Titel geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-aufgehoben
-aufgehoben
 geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 Titel geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 geändert
 Titel geändert
 geändert
+Titel geändert
+geändert
+Titel geändert
 eingefügt
 geändert
 eingefügt
@@ -2234,8 +2245,8 @@ Art. 37 Abs. 1
 
 Änderung
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -2474,8 +2485,8 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2597,6 +2608,7 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 
 436.811
 Inkrafttreten
@@ -2627,6 +2639,7 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.09.2016
 01.09.2016
@@ -2661,6 +2674,7 @@ Art. 14a Abs. 1
 Art. 14a Abs. 2
 Art. 14a Abs. 3
 Art. 14a Abs. 4
+Art. 14a Abs. 5
 Art. 14a Abs. 6
 Art. 15 Abs. 2
 Art. 15 Abs. 3
@@ -2684,14 +2698,15 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2724,6 +2739,7 @@ BAG-Fundstelle
 15-41
 15-41
 15-41
+16-045
 16-045
 16-045
 16-045
@@ -2769,6 +2785,7 @@ Art. 14a Abs. 1
 Art. 14a Abs. 2
 Art. 14a Abs. 3
 Art. 14a Abs. 4
+Art. 14a Abs. 5
 Art. 14a Abs. 6
 Art. 14b
 Art. 15
@@ -2782,7 +2799,6 @@ Art. 15b
 Art. 16
 Art. 17 Abs. 1
 Art. 19 Abs. 2
-Art. 21 Abs. 1, a
 
 Beschluss
 05.05.2004
@@ -2814,6 +2830,7 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+22.06.2016
 06.05.2015
 25.05.2011
 25.05.2011
@@ -2826,7 +2843,6 @@ Beschluss
 30.10.2013
 15.10.2008
 15.10.2008
-30.10.2013
 
 Inkrafttreten
 01.07.2004
@@ -2857,6 +2873,7 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.08.2017
 01.09.2016
 01.08.2015
 01.08.2011
@@ -2870,7 +2887,6 @@ Inkrafttreten
 01.01.2014
 01.01.2009
 01.01.2009
-01.01.2014
 
 Änderung
 Erstfassung
@@ -2903,8 +2919,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-geändert
+eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -2912,7 +2929,6 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
 geändert
 geändert
 
@@ -2946,6 +2962,7 @@ BAG-Fundstelle
 16-045
 16-045
 16-045
+16-045
 15-41
 11-49
 11-49
@@ -2958,10 +2975,10 @@ BAG-Fundstelle
 13-94
 08-114
 08-114
-13-94
 
 39
 Element
+Art. 21 Abs. 1, a
 Art. 21 Abs. 1, b
 Art. 21 Abs. 3
 Art. 22
@@ -3006,10 +3023,10 @@ Art. 43
 Art. 43
 Art. 44
 Art. 45a
-Art. 45a
 
 436.811
 Beschluss
+30.10.2013
 30.10.2013
 17.12.2008
 28.06.2006
@@ -3054,9 +3071,9 @@ Beschluss
 30.10.2013
 30.10.2013
 17.12.2008
-30.10.2013
 
 Inkrafttreten
+01.01.2014
 01.01.2014
 01.01.2009
 01.09.2006
@@ -3101,12 +3118,12 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2009
-01.01.2014
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -3148,9 +3165,9 @@ geändert
 Titel geändert
 aufgehoben
 eingefügt
-aufgehoben
 
 BAG-Fundstelle
+13-94
 13-94
 09-12
 06-78
@@ -3195,10 +3212,10 @@ BAG-Fundstelle
 13-94
 13-94
 09-12
-13-94
 
 436.811
 Element
+Art. 45a
 Art. 46
 Titel 3.3.2
 Art. 48
@@ -3243,10 +3260,10 @@ Titel 3.3.4
 Art. 62 Abs. 1
 Art. 65
 Art. 65
-Art. 65
 
 40
 Beschluss
+30.10.2013
 30.10.2013
 28.06.2006
 25.05.2011
@@ -3291,9 +3308,9 @@ Beschluss
 28.06.2006
 13.04.2005
 28.06.2006
-30.10.2013
 
 Inkrafttreten
+01.01.2014
 01.01.2014
 01.09.2006
 01.08.2011
@@ -3338,21 +3355,21 @@ Inkrafttreten
 01.09.2006
 01.09.2005
 01.09.2006
-01.01.2014
 
 Änderung
 aufgehoben
-geändert
-aufgehoben
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
 aufgehoben
 geändert
 aufgehoben
 Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
 aufgehoben
 Titel geändert
 geändert
@@ -3364,8 +3381,8 @@ geändert
 geändert
 geändert
 Titel geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 Titel geändert
 geändert
@@ -3385,9 +3402,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+13-94
 13-94
 06-78
 11-49
@@ -3432,10 +3449,10 @@ BAG-Fundstelle
 06-78
 05-34
 06-78
-13-94
 
 41
 Element
+Art. 65
 Art. 65
 Art. 66 Abs. 1
 Art. 66 Abs. 1
@@ -3480,10 +3497,10 @@ Art. 72a
 Art. 72a
 Art. 72b
 Art. 72b
-Art. 73
 
 436.811
 Beschluss
+30.10.2013
 06.05.2015
 28.06.2006
 06.05.2015
@@ -3528,9 +3545,9 @@ Beschluss
 06.05.2015
 12.03.2008
 06.05.2015
-28.06.2006
 
 Inkrafttreten
+01.01.2014
 01.01.2016
 01.08.2007
 01.08.2015
@@ -3575,7 +3592,6 @@ Inkrafttreten
 01.08.2015
 01.06.2008
 01.08.2015
-01.09.2006
 
 Änderung
 geändert
@@ -3587,34 +3603,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
 geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
 geändert
 Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
 geändert
 geändert
 eingefügt
@@ -3622,9 +3639,9 @@ Titel geändert
 geändert
 eingefügt
 eingefügt
-geändert
 
 BAG-Fundstelle
+13-94
 15-41
 06-78
 15-41
@@ -3669,10 +3686,10 @@ BAG-Fundstelle
 15-41
 08-36
 15-41
-06-78
 
 436.811
 Element
+Art. 73
 Art. 74
 Art. 74 Abs. 1
 Art. 74 Abs. 2
@@ -3708,6 +3725,7 @@ Titel A2
 
 42
 Beschluss
+28.06.2006
 30.10.2013
 28.06.2006
 13.04.2005
@@ -3742,6 +3760,7 @@ Beschluss
 12.03.2008
 
 Inkrafttreten
+01.09.2006
 01.01.2014
 01.09.2006
 01.09.2005
@@ -3776,6 +3795,7 @@ Inkrafttreten
 01.06.2008
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -3810,6 +3830,7 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+06-78
 13-94
 06-78
 05-34
