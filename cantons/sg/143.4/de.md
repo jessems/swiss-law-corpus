@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.4"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/70546/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/206397/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Mittelschul-Lehrpersonen
-vom 15. Juni 2004 (Stand 1. August 2016)
+vom 15. Juni 2004 (Stand 1. August 2017)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -60,8 +60,8 @@ c) befristet
 In den übrigen Fällen wird ein befristetes Arbeitsverhältnis begründet.
 
 sGS 215.1.
-Abgekürzt EVA-MS. nGS 39–66. Im Amtsblatt veröffentlicht am 5. Juli 2004, ABl 2004, 1535;
-in Vollzug ab 1. August 2004.
+Abgekürzt EVA-MS. nGS 39–66. Im Amtsblatt veröffentlicht am 5. Juli 2004, ABl 2004,
+1535; in Vollzug ab 1. August 2004.
 sGS 215.1.
 
 nGS 39–66
@@ -100,8 +100,7 @@ Lehrpersonen nach dem Anhang zu diesem Erlass ein.
 1
 
 Wer vor Abschluss der Ausbildung an einer nicht-st.gallischen staatlichen oder
-staatlich anerkannten Schule der Sekundarstufe II unterrichtet hat, wird eingereiht,
-wie wenn sie oder er vor abgeschlossener Ausbildung an einer staatlichen
+staatlich anerkannten Schule der Sekundarstufe II unterrichtet hat, wird eingereiht, wie wenn sie oder er vor abgeschlossener Ausbildung an einer staatlichen
 st.gallischen Mittelschule unterrichtet hätte.
 2
 
@@ -300,7 +299,8 @@ Als Abteilungen gelten:
 2. Gymnasium;
 3. Fachmittelschule;
 4. Wirtschaftsmittelschule mit Schwerpunkt Sprachen;
-5. Wirtschaftsmittelschule mit Schwerpunkt Informatik.
+5.* Wirtschaftsmittelschule mit Schwerpunkt Informatik;
+6.* Informatikmittelschule.
 3
 
 Die Rektorin oder der Rektor reicht dem Amt für Mittelschulen eine Aufstellung
@@ -324,8 +324,8 @@ Abweichungen vom Beschäftigungsgrad werden auf den Lehrauftrag des Folgejahres 
 2
 
 Das Amt für Mittelschulen kann in besonderen Fällen:*
-a)* eine im Vergleich zu Abs. 1 dieser Bestimmung weitergehende Über- oder Unterschreitung des Beschäftigungsgrads bewilligen. Eine solche ist in der Regel
-innert zweier Jahre abzubauen;
+a)* eine im Vergleich zu Abs. 1 dieser Bestimmung weitergehende Über- oder
+Unterschreitung des Beschäftigungsgrads bewilligen. Eine solche ist in der Regel innert zweier Jahre abzubauen;
 3
 
 5
@@ -333,7 +333,7 @@ innert zweier Jahre abzubauen;
 143.4
 b)* die Auszahlung einer Überschreitung des Beschäftigungsgrads bewilligen. Die
 Entschädigung ergibt sich aus dem Betrag des Jahreslohns einschliesslich
-13. Monatslohn, jedoch ohne Sozialzulagen 7, geteilt durch die zur Auszahlung
+13. Monatslohn, jedoch ohne Sozialzulagen7, geteilt durch die zur Auszahlung
 bewilligten Stellenprozente.
 Art. 16
 
@@ -413,7 +413,7 @@ a) dem Gehalt einer Lehrperson;
 b) der Funktionszulage.
 1
 
-Als jährliche Funktionszulage erhalten:
+Als jährliche Funktionszulage erhalten:9
 1. die Rektorin oder der Rektor der Kantonsschule am Burggraben St.Gallen:
 Fr. 33 385.–
 2. die Rektorinnen oder Rektoren der übrigen Kantonsschulen: Fr. 29 380.–
@@ -436,18 +436,22 @@ Art. 14d Abs. 2 dieses Erlasses angerechnet.*
 
 IV. Schlussbestimmungen
 Art. 22*
-
-…
-
-Art. 23*
-
-…
+9
 
 (4.)
+
+…
+
+Ausgeglichener Indexstand vom November 2002 mit 102,3 Punkten (Basis Mai 2000 = 100
+Indexpunkte).
 
 7
 
 143.4
+Art. 23*
+
+…
+
 Art. 24*
 
 …*
@@ -456,19 +460,19 @@ Art. 25
 
 Aufhebung bisherigen Rechts
 
-Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 19829 wird aufgehoben.
+Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Lehrer der staatlichen Mittelschulen vom 2. März 198210 wird aufgehoben.
 1
 
 Art. 26
 1
 
-9
+Dieser Erlass wird ab 1. August 2004 angewendet.
+
+10
 
 8
 
 Vollzugsbeginn
-
-Dieser Erlass wird ab 1. August 2004 angewendet.
 
 nGS 36–48 (sGS 143.4).
 
@@ -505,6 +509,8 @@ Art. 14a
 Art. 14b
 Art. 14c
 Art. 14d
+Art. 14d, Abs. 3, 5.
+Art. 14d, Abs. 3, 6.
 Art. 15
 Art. 15
 Art. 15, Abs. 1
@@ -541,6 +547,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 Artikeltitel geändert
@@ -632,6 +640,8 @@ keine Angabe
 2015-046
 2015-046
 2015-046
+2017-024
+2017-024
 47–62
 2015-046
 
@@ -643,6 +653,8 @@ keine Angabe
 24.03.2015
 24.03.2015
 24.03.2015
+25.10.2016
+25.10.2016
 27.03.2012
 24.03.2015
 
@@ -654,6 +666,8 @@ keine Angabe
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
 keine Angabe
 01.08.2015
 
@@ -848,43 +862,44 @@ keine Angabe
 01.08.2015
 01.08.2015
 
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+15.06.2004
+01.08.2004
+Erlass
+13.12.2011
+keine Angabe
+Art. 11
+13.12.2011
+
+10
+
+keine Angabe
+
+Art. 12
+
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
 Artikeltitel geändert
 
 nGS-Fundstelle
 39–66
 47–32
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-15.06.2004
-01.08.2004
-13.12.2011
-keine Angabe
-
-10
-
-Bestimmung
-Erlass
-Art. 11
+47–32
 
 143.4
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 13.12.2011
+13.12.2011
+13.12.2011
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 12
-
-13.12.2011
-13.12.2011
-13.12.2011
-
-keine Angabe
-keine Angabe
-keine Angabe
-
 Art. 12bis
 Art. 18
 Art. 24
@@ -990,7 +1005,9 @@ Art. 15
 24.03.2015
 24.03.2015
 24.03.2015
+24.03.2015
 
+01.08.2015
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1002,9 +1019,15 @@ Art. 15, Abs. 2
 Art. 15, Abs. 3
 Art. 15, Abs. 3, a)
 Art. 15, Abs. 3, b)
+Art. 16
+
+24.03.2015
+
+01.08.2015
+
+Art. 16, Abs. 2
 
 Änderungstyp
-Artikeltitel geändert
 eingefügt
 geändert
 Artikeltitel geändert
@@ -1042,10 +1065,11 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+Artikeltitel geändert
 eingefügt
 
 nGS-Fundstelle
-47–32
 47–32
 47–32
 47–32
@@ -1084,29 +1108,19 @@ nGS-Fundstelle
 2015-046
 2015-046
 2015-046
+2015-046
+2015-046
 
 11
 
 143.4
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 24.03.2015
 01.08.2015
-
-Bestimmung
-Art. 16
-
-24.03.2015
-24.03.2015
-24.03.2015
-
-01.08.2015
-01.08.2015
-01.08.2015
-
-Art. 16, Abs. 2
 Art. 17
+24.03.2015
+01.08.2015
 Art. 18
-
 24.03.2015
 24.03.2015
 24.03.2015
@@ -1155,6 +1169,8 @@ Art. 19
 24.03.2015
 24.03.2015
 03.05.2016
+25.10.2016
+25.10.2016
 
 01.08.2015
 01.08.2015
@@ -1165,6 +1181,8 @@ Art. 19
 01.08.2015
 01.08.2015
 01.08.2016
+01.08.2017
+01.08.2017
 
 Art. 19, Abs. 1
 Art. 21, Abs. 1
@@ -1175,12 +1193,12 @@ Art. 23
 Art. 24
 Anhang 1
 Art. 18, Abs. 4
+Art. 14d, Abs. 3, 5.
+Art. 14d, Abs. 3, 6.
 
 12
 
 Änderungstyp
-Artikeltitel geändert
-eingefügt
 aufgehoben
 Artikeltitel geändert
 geändert
@@ -1202,6 +1220,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 Inhalt geändert
+eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -1226,9 +1246,9 @@ nGS-Fundstelle
 2015-046
 2015-046
 2015-046
-2015-046
-2015-046
 2016-060
+2017-024
+2017-024
 
 143.4
 Anhang 1
