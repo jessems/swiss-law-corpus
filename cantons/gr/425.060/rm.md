@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "rm"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/47309/rm"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/47314/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la procedura d'admissiun a las scolas
 medias (ordinaziun d'admissiun a las scolas medias)
-dals 02-09-2008 (versiun dals 15-08-2016)
+dals 02-09-2008 (versiun dals 01-08-2017)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) sco er sin l'art. 19 da la lescha
 davart las scolas medias2)
@@ -24,8 +24,12 @@ Art. 1
 Princip
 1
 Per entrar en la partiziun dal gimnasi, da la scola media commerziala u da la scola
-media spezialisada d'ina scola media sto vegnir percurrida ina procedura d'admissiun
-tenor las disposiziuns da questa ordinaziun. *
+media spezialisada d'ina scola media sto vegnir percurrida – tant da las scolaras
+grischunas sco er extrachantunalas e dals scolars grischuns sco er extrachantunals –
+ina procedura d'admissiun tenor las disposiziuns da questa ordinaziun. *
+1bis
+Sco extrachantunals valan scolaras e scolars che n'adempleschan betg las
+premissas tenor l'artitgel 16 alinea 1 da la lescha davart las scolas medias. *
 2
 Las scolas medias privatas pon fixar ulteriuras premissas d'admissiun che
 surpassan talas da questa ordinaziun.
@@ -35,16 +39,11 @@ Finamira da la procedura d'admissiun
 Cun la procedura d'admissiun vegni examinà, sche las candidatas u sch'ils
 candidats èn abels da suandar l'instrucziun en ina partiziun da la scola media.
 2
-En il rom da la procedura d'admissiun vegni perquai dà ina gronda paisa als
-resultats da l'examen d'admissiun. En tscherts cas vegnan resguardadas la nota
-d'admissiun sco er las prestaziuns en l'onn da scolaziun che suonda l'examen
-d'admissiun chantunal. *
-Art. 3
-Procedura d'admissiun cun examen d'admissiun
-1
-Candidatas e candidats ston reussir en in examen d'admissiun chantunal per entrar
-en la 1., en la 3. u en la 4. classa gimnasiala sco er en la 1. classa da la scola media
-commerziala u da la scola media spezialisada. *
+En il rom da la procedura d'admissiun per scolaras grischunas e scolars grischuns
+vegni perquai dà ina gronda paisa als resultats da l'examen d'admissiun. En tscherts
+cas vegnan resguardadas la nota d'admissiun sco er las prestaziuns en l'onn da
+scolaziun che suonda l'examen d'admissiun chantunal. *
+
 1)
 2)
 
@@ -56,6 +55,12 @@ DG 425.000
 1
 
 425.060
+Art. 3
+Procedura d'admissiun cun examen d'admissiun chantunal *
+1
+Scolaras grischunas e scolars grischuns ston reussir en in examen d'admissiun
+chantunal per entrar en la 1., en la 3. u en la 4. classa gimnasiala sco er en la 1.
+classa da la scola media commerziala u da la scola media spezialisada. *
 Art. 4
 Procedura d'amissiun senza examen d'admissiun *
 1
@@ -68,59 +73,72 @@ cuntinuar la scolaziun en questa partiziun da la scola cedenta èn ademplidas
 tenor las disposiziuns uffizialas che valan là e sche la scolara u il scolar ha
 enconuschientschas suffizientas d'almain ina lingua chantunala;
 2. * …
-3. * en cas d'ina entrada en la partiziun che sa basa sin ina procedura d'admissiun
+3. * en cas d'ina entrada per regla directa che sa basa sin ina procedura d'admissiun
 chantunala respectivamain sin ina procedura d'admissiun equivalenta
-renconuschida uffizialmain ch'è vegnida reussida ordaifer il chantun;
+renconuschida uffizialmain ch'è vegnida reussida definitivamain ordaifer il
+chantun per la partiziun, sche enconuschientschas suffizientas d'almain ina
+lingua chantunala èn avant maun;
 4. * en cas da l'entrada en la 5. classa dal gimnasi directamain suenter avair
 cuntanschì il diplom d'ina scola media commerziala cun maturitad
 professiunala, in diplom d'ina scola media spezialisada u ina maturitad
 spezialisada, dentant sto il rom d'accent vegnir elegì tenor il diplom
 correspundent.
 2
-Scolaras e scolars che vegnan admess or d'in sistem da furmaziun da l'exteriur sin
-basa da l'artitgel 4 alinea 1 ston ademplir las cundiziuns da promoziun a la fin da
-l'onn da scola, en il qual succeda la midada e l'entrada. Sche las cundiziuns da
-promoziun na vegnan betg ademplidas, è la consequenza quella che la scolara u il
-scolar pertutgà vegn exclus da la scola media. *
+In'admissiun tenor l'artitgel 4 alinea 1 è exclusa per scolaras e scolars che n'han
+betg reussì l'onn da scola precedent l'examen d'admissiun chantunal en la
+partiziun. *
 3
-En ulteriurs cas excepziunals, particularmain tar ina admissiun durant l'onn, po
-l'uffizi decider sin dumonda davart l'admissiun, davart la midada da partiziun u da
-scola cun in relasch total u parzial da l'examen ed el po disponer ulteriuras
+L'uffizi decida davart admissiuns durant l'onn sco er en ulteriurs cas excepziunals
+davart admissiuns, midadas da partiziun u da scola. El po disponer ulteriuras
 cundiziuns. *
 Art. 4a *
-Admissiun provisorica
+
+Proceduras d'admissiun tenor disposiziuns internas da la scola
+1. princips *
 1
-Scolas medias privatas pon admetter provisoricamain scolaras e scolars d'ordaifer il
-chantun, tar las qualas ed ils quals las premissas tenor l'artitgel 4 alinea 1 n'èn betg
-ademplidas, provisoricamain en la 1., en la 2. u en la 3. classa gimnasiala
-respectivamain en la 1. classa da la scola media commerziala u da la scola media
-spezialisada. La premissa per in'admissiun provisorica è quella che l'emprima lingua
-da questas scolaras e da quests scolars è ina lingua chantunala ubain ch'ellas ed els
-han en ina lingua chantunala almain enconuschientschas dal nivel B1 tenor la norma
-europeica communabla per las linguas.
-2
-Scolaras e scolars admess provisoricamain ston absolver l'examen d'admissiun
-chantunal a la 3. classa gimnasiala respectivamain a la 1. classa da la scola media
-commerziala u da la scola media spezialisada al proxim termin d'examen pussaivel.
+Scolas medias privatas pon admetter scolaras extrachantunalas e scolars
+extrachantunals, tar las qualas ed ils quals las premissas tenor l'artitgel 4 n'èn betg
+ademplidas, tenor disposiziuns internas da la scola ad ina partiziun da la scola
+media, sche: *
+1. * l'emprima lingua da questas scolaras e da quests scolars è ina lingua
+chantunala ubain sch'ellas ed els han en ina lingua chantunala almain
+enconuschientschas dal nivel B1 tenor la norma europeica communabla per
+las linguas; e
 
 2
 
 425.060
+2. *
+
+las scolaras ed ils scolars n'èn il mument da l'admissiun betg dapli che 2 onns
+pli giuvens u pli vegls che l'annada da referenza dal stgalim da classa tenor il
+sistem da scola grischun.
+2
+Cun la procedura d'admissiun tenor disposiziuns internas da la scola vegni examinà
+en scrit spezialmain en ils roms da l'examen d'admissiun chantunal, sche las scolaras
+ed ils scolars che duain vegnir admess èn abels da suandar l'instrucziun en ina
+partiziun da la scola media. *
 3
-
-En cas excepziunals motivads po l'uffizi decider che scolaras e scolars admess
-provisoricamain possian absolver l'examen d'admissiun chantunal al termin
-d'examen che suonda. Ina permissiun po vegnir dada mo, sch'il nov termin d'examen
-sa chatta avant la midada en la 5. classa gimnasiala respectivamain en la 2. classa da
-la scola media commerziala u da la scola media spezialisada e sche la scolara u il
-scolar daventa maioren il pli baud l'onn d'examen.
+Las disposiziuns internas da la scola ston vegnir suttamessas a l'uffizi per laschar
+prender enconuschientscha. Sin dumonda sto vegnir concedì a quel l'invista da las
+actas che stattan en connex cun la procedura d'admissiun. *
 4
-Sch'in genitur transferescha ses domicil en il chantun Grischun durant il temp da
-l'admissiun provisorica, e quai fin a 3 mais avant l'examen d'admissiun chantunal,
-sto la scolara admessa provisoricamain u il scolar admess provisoricamain bandunar
-la scola media per il termin ch'il genitur ha prendì ses nov domicil.
+…*
+Art. 4b *
+2. terminaziun
+1
+La procedura d'admissiun sto esser terminada il pli tard il segund semester che
+suonda l'entrada ed il pli tard avant l'entrada en il penultim onn da scolaziun.
+2
+Las scolaras ed ils scolars ch'èn vegnids admess tenor disposiziuns internas da la
+scola ad ina partiziun grischuna da la scola media, suttastattan a las disposiziuns
+chantunalas da promoziun vertentas, cur che la procedura d'admissiun è terminada.
+3
+Scolaras e scolars che na reusseschan betg la procedura d'admissiun, ston bandunar
+la scola media entaifer 10 dis. La procedura d'admissiun po vegnir repetida ina giada
+en il chantun Grischun.
 
-2. Organisaziun da l'examen d'admissiun
+2. Organisaziun da l'examen d'admissiun chantunal *
 Art. 5
 Preparaziun
 1
@@ -141,50 +159,36 @@ adempleschan la tgira genituriala. Sche l'annunzia vegn fatga memia tard, n'èsi
 pussaivel da sa participar a l'examen d'admissiun chantunal. *
 Art. 7 *
 
-Admissiun
-1. limita da vegliadetgna *
-1
-In'admissiun a l'examen d'admissiun chantunal è pussaivla fin e cun l'onn
-chalendar, en il qual la candidata u il candidat daventa maioren. *
-1. * …
-2. * …
-2
 …*
-Art. 7a *
-2. scolaras grischunas e scolars grischuns
-1
-Scolaras grischunas e scolars grischuns vegnan admess a l'examen d'admissiun
-chantunal, sch'ellas ed els èn s'annunziads a temp e cumprovan il suandant:
-1.
-da frequentar directamain la scola primara, per regla la 6. classa, en cas d'in
-examen en la 1. classa dal gimnasi da 6 onns;
 
 3
 
 425.060
-2.
-
-da frequentar la scola secundara, per regla la 2. classa, en cas d'in examen en
-la 3. classa dal gimnasi sco er en la 1. classa da la scola media commerziala u
-da la scola media spezialisada;
+Art. 7a *
+Admissiun *
+1
+A l'examen d'admissiun chantunal vegnan admess scolaras grischunas e scolars
+grischuns ch'èn vegnids annunziads a temp e che cumprovan: *
+1.
+da frequentar directamain la scola primara, per regla la 6. classa, en cas d'in
+examen en la 1. classa dal gimnasi da 6 onns;
+2. * da frequentar la scola secundara, per regla la 2. u la 3. classa, en cas d'in
+examen en la 3. classa dal gimnasi sco er en la 1. classa da la scola media
+commerziala u da la scola media spezialisada;
 3.
 da frequentar directamain la scola media commerziala u la scola media
 spezialisada, per regla la 1. classa, en cas d'in examen en la 4. classa
 gimnasiala.
 2
-Sin dumonda po l'uffizi permetter en cas excepziunals motivads l'admissiun a
-l'examen, er sch'i vegn divergià dal cas regular.
+L'uffizi po permetter en cas excepziunals l'admissiun a l'examen, er sch'i vegn
+divergià dal cas regular e fixescha la procedura d'annunzia. *
+3
+In'admissiun a l'examen d'admissiun chantunal è pussaivla fin e cun quel onn
+chalendar, en il qual la candidata u il candidat daventa maioren. *
 Art. 7b *
-3. scolaras extrachantunalas e scolars extrachantunals
-1
-Scolaras extrachantunalas e scolars extrachantunals vegnan admess a l'examen
-d'admissiun chantunal, sch'ellas ed els adempleschan las premissas d'admissiun che
-valan per las scolaras grischunas ed ils scolars grischuns.
-2
-Scolaras extrachantunalas e scolars extrachantunals ch'èn gia vegnids admess
-provisoricamain vegnan admess a l'examen d'admissiun chantunal, sch'ellas ed els
-èn s'annunziads a temp e n'han betg gia absolvì ina giada l'examen d'admissiun
-chantunal.
+
+…
+
 Art. 8 *
 Gruppas directivas e gruppas d'examen
 1
@@ -263,8 +267,7 @@ l'annunzia e communitgescha questas decisiuns a quellas persunas che
 adempleschan la tgira genituriala da las candidatas e dals candidats. Ella
 infurmescha la direcziun als lieus d'examen davart ils resultats da l'examen. *
 2
-Scolaras e scolars admess provisoricamain che na reusseschan betg l'examen ston
-bandunar la scola media a la fin da l'onn da scola current. *
+…*
 
 5
 
@@ -303,7 +306,7 @@ cifras suenter il punct da las notas dals roms geografia, istorgia/instrucziun c
 economica, instrucziun da la natira, furmar creativ, chant e musica sco er educaziun
 sportiva. *
 
-4. Object dals examens d'admissiun e valitaziun
+4. Object dals examens d'admissiun chantunals e valitaziun *
 Art. 18
 Roms d'examen
 1
@@ -385,13 +388,13 @@ La scolara u il scolar che vegn promovì la fin da la 1. classa gimnasiala, ha t
 cun success la procedura d'admissiun.
 2
 Ina nunpromoziun a la fin da la 1. classa gimnasiala ha per consequenza che la
-scolara u il scolar pertutgà vegn assegnà a la scola populara. *
+scolara u il scolar sto bandunar il gimnasi. *
 Art. 25
 Necessitad d'annunzia
 1
-Novas entradas, midadas, admissiuns provisoricas, sortidas da scolaras e scolars e
-congedis sur 5 dis d'instrucziun ch'èn vegnids permess da la direcziun da la scola sto
-la scola media annunziar a l'uffizi entaifer 10 dis dapi ch'els èn capitads. *
+La scola media annunzia a l'uffizi entaifer 10 dis – tenor las directivas da tal –
+entradas, midadas, sortidas e congedis da scolaras e scolars sur 5 dis d'instrucziun
+ch'èn vegnids permess da la direcziun da la scola. *
 2
 La data da l'entrada e da la sortida sco er la durada dal congedi èn decisivas per
 calcular la contribuziun chantunala pro rata temporis per las scolaras grischunas ed
@@ -420,6 +423,13 @@ Art. 28 *
 CUL 1999, 4531 e midadas tenor il register da la CUL
 
 425.060
+Art. 28a *
+Disposiziuns transitoricas
+1
+Scolaras e scolars ch'èn vegnids admess provisoricamain ad ina scola media privata
+ils onns da scola 2015/16 e 2016/17 ston – per vegnir admess definitivamain –
+reussir la procedura d'admissiun tenor las disposiziuns internas da la scola fin a la fin
+da l'onn da scola 2017/18.
 Art. 29
 Entrada en vigur
 1
@@ -748,6 +758,36 @@ Conclus
 30-06-2015
 30-06-2015
 09-08-2016
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
 
 Entrada en vigur
 01-08-2015
@@ -766,6 +806,36 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 15-08-2016
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
 
 Element
 Art. 19 al. 1
@@ -784,6 +854,36 @@ Art. 24 al. 2
 Art. 25 al. 1
 Art. 25 al. 2
 Art. 16 al. 1
+Art. 1 al. 1
+Art. 1 al. 1bis
+Art. 2 al. 2
+Art. 3
+Art. 3 al. 1
+Art. 4 al. 1, 3.
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4a
+Art. 4a al. 1
+Art. 4a al. 1, 1.
+Art. 4a al. 1, 2.
+Art. 4a al. 2
+Art. 4a al. 3
+Art. 4a al. 4
+Art. 4b
+Titel 2.
+Art. 6 al. 3
+Art. 7
+Art. 7a
+Art. 7a al. 1
+Art. 7a al. 1, 2.
+Art. 7a al. 2
+Art. 7a al. 3
+Art. 7b
+Art. 14 al. 2
+Titel 4.
+Art. 24 al. 2
+Art. 25 al. 1
+Art. 28a
 
 Modificaziun
 midada
@@ -802,6 +902,36 @@ midada
 midada
 midada
 midada
+midada
+integraziun
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+integraziun
+midada
+midada
+aboliziun
+integraziun
+midada
+midada
+aboliziun
+midada dal titel
+midada
+midada
+midada
+integraziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
 2015-029
@@ -820,6 +950,36 @@ Publicaziun en la CUL
 2015-029
 2015-029
 2016-017
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
 
 11
 
@@ -829,7 +989,12 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 1
+Art. 1 al. 1
+Art. 1 al. 1bis
 Art. 2 al. 2
+Art. 2 al. 2
+Art. 3
+Art. 3 al. 1
 Art. 3 al. 1
 Art. 4
 Art. 4 al. 1
@@ -837,16 +1002,30 @@ Art. 4 al. 1
 Art. 4 al. 1, 1.
 Art. 4 al. 1, 2.
 Art. 4 al. 1, 3.
+Art. 4 al. 1, 3.
 Art. 4 al. 1, 4.
 Art. 4 al. 2
 Art. 4 al. 2
+Art. 4 al. 2
+Art. 4 al. 3
 Art. 4 al. 3
 Art. 4a
+Art. 4a
+Art. 4a al. 1
+Art. 4a al. 1, 1.
+Art. 4a al. 1, 2.
+Art. 4a al. 2
+Art. 4a al. 3
+Art. 4a al. 4
+Art. 4b
+Titel 2.
 Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 3
 Art. 6 al. 3
+Art. 6 al. 3
+Art. 7
 Art. 7
 Art. 7
 Art. 7 al. 1
@@ -854,6 +1033,12 @@ Art. 7 al. 1, 1.
 Art. 7 al. 1, 2.
 Art. 7 al. 2
 Art. 7a
+Art. 7a
+Art. 7a al. 1
+Art. 7a al. 1, 2.
+Art. 7a al. 2
+Art. 7a al. 3
+Art. 7b
 Art. 7b
 Art. 8
 Art. 8 al. 1
@@ -863,11 +1048,260 @@ Art. 9 al. 3
 Art. 10 al. 3
 Art. 10 al. 3
 Art. 11
+
+12
+
+Conclus
+02-09-2008
+30-06-2015
+27-06-2017
+27-06-2017
+30-06-2015
+27-06-2017
+27-06-2017
+30-06-2015
+27-06-2017
+30-06-2015
+21-06-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+27-06-2017
+30-06-2015
+21-06-2011
+30-06-2015
+27-06-2017
+30-06-2015
+27-06-2017
+30-06-2015
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+21-06-2011
+30-06-2015
+30-06-2015
+21-06-2011
+30-06-2015
+27-06-2017
+21-06-2011
+30-06-2015
+27-06-2017
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+27-06-2017
+30-06-2015
+27-06-2017
+21-06-2011
+30-06-2015
+21-06-2011
+30-06-2015
+30-06-2015
+21-06-2011
+30-06-2015
+21-06-2011
+
+Entrada en vigur
+01-09-2008
+01-08-2015
+01-08-2017
+01-08-2017
+01-08-2015
+01-08-2017
+01-08-2017
+01-08-2015
+01-08-2017
+01-08-2015
+01-08-2011
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2017
+01-08-2015
+01-08-2011
+01-08-2015
+01-08-2017
+01-08-2015
+01-08-2017
+01-08-2015
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2011
+01-08-2015
+01-08-2015
+01-08-2011
+01-08-2015
+01-08-2017
+01-08-2011
+01-08-2015
+01-08-2017
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2017
+01-08-2015
+01-08-2017
+01-08-2011
+01-08-2015
+01-08-2011
+01-08-2015
+01-08-2015
+01-08-2011
+01-08-2015
+01-08-2011
+
+Modificaziun
+emprima versiun
+midada
+midada
+integraziun
+midada
+midada
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
+integraziun
+integraziun
+midada
+midada
+aboliziun
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+revisiun totala
+midada dal titel
+aboliziun
+midada
+aboliziun
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+midada
+midada
+midada
+integraziun
+integraziun
+aboliziun
+revisiun totala
+midada
+midada
+midada
+midada
+midada
+midada
+revisiun totala
+
+Publicaziun en la CUL
+2015-029
+2017-027
+2017-027
+2015-029
+2017-027
+2017-027
+2015-029
+2017-027
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2017-027
+2015-029
+2015-029
+2017-027
+2015-029
+2017-027
+2015-029
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2015-029
+2015-029
+2015-029
+2017-027
+2015-029
+2017-027
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2017-027
+2017-027
+2017-027
+2017-027
+2017-027
+2015-029
+2017-027
+2015-029
+2015-029
+2015-029
+2015-029
+-
+
+425.060
+Element
 Art. 11 al. 1
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 2
 Art. 14 al. 1
+Art. 14 al. 2
 Art. 14 al. 2
 Art. 15
 Art. 15
@@ -880,6 +1314,7 @@ Art. 16 al. 1
 Art. 16 al. 1
 Art. 17
 Art. 17 al. 1
+Titel 4.
 Art. 18 al. 1
 Art. 18 al. 1, 1.
 Art. 18 al. 1, 1.
@@ -888,248 +1323,6 @@ Art. 18 al. 2
 Art. 18 al. 3
 Art. 19
 Art. 19 al. 1
-
-12
-
-Conclus
-02-09-2008
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-23-09-2014
-30-06-2015
-09-08-2016
-30-06-2015
-30-06-2015
-30-06-2015
-12-05-2009
-30-06-2015
-30-06-2015
-30-06-2015
-30-06-2015
-21-06-2011
-30-06-2015
-
-Entrada en vigur
-01-09-2008
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-10-2014
-01-08-2015
-15-08-2016
-01-08-2015
-01-08-2015
-01-08-2015
-15-05-2009
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2015
-01-08-2011
-01-08-2015
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-aboliziun
-midada
-midada
-midada
-midada
-midada
-integraziun
-midada
-midada
-midada
-integraziun
-midada
-revisiun totala
-midada dal titel
-midada
-aboliziun
-aboliziun
-aboliziun
-integraziun
-integraziun
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-midada
-revisiun totala
-midada
-midada
-midada
-midada
-midada
-integraziun
-revisiun totala
-midada dal titel
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-aboliziun
-midada
-revisiun totala
-midada
-
-Publicaziun en la CUL
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2016-017
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-2015-029
-
-425.060
-Element
 Art. 19 al. 2
 Art. 20 al. 1
 Art. 21 al. 1
@@ -1143,13 +1336,43 @@ Art. 22 al. 3
 Art. 23 al. 1
 Art. 23 al. 2
 Art. 24 al. 2
+Art. 24 al. 2
+Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 2
 Art. 28
+Art. 28a
 
 Conclus
 30-06-2015
 30-06-2015
+21-06-2011
+30-06-2015
+30-06-2015
+30-06-2015
+27-06-2017
+21-06-2011
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+23-09-2014
+30-06-2015
+09-08-2016
+30-06-2015
+30-06-2015
+27-06-2017
+30-06-2015
+12-05-2009
+30-06-2015
+30-06-2015
+30-06-2015
+30-06-2015
+21-06-2011
+30-06-2015
+30-06-2015
+30-06-2015
 30-06-2015
 21-06-2011
 30-06-2015
@@ -1161,13 +1384,43 @@ Conclus
 30-06-2015
 30-06-2015
 30-06-2015
+27-06-2017
 30-06-2015
+27-06-2017
 30-06-2015
 21-06-2011
+27-06-2017
 
 Entrada en vigur
 01-08-2015
 01-08-2015
+01-08-2011
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2017
+01-08-2011
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-10-2014
+01-08-2015
+15-08-2016
+01-08-2015
+01-08-2015
+01-08-2017
+01-08-2015
+15-05-2009
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2015
+01-08-2011
+01-08-2015
+01-08-2015
+01-08-2015
 01-08-2015
 01-08-2011
 01-08-2015
@@ -1179,9 +1432,12 @@ Entrada en vigur
 01-08-2015
 01-08-2015
 01-08-2015
+01-08-2017
 01-08-2015
+01-08-2017
 01-08-2015
 01-08-2011
+01-08-2017
 
 Modificaziun
 midada
@@ -1190,6 +1446,33 @@ midada
 midada
 midada
 integraziun
+aboliziun
+revisiun totala
+midada dal titel
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+revisiun totala
+midada
+midada
+midada
+midada
+midada
+midada
+integraziun
 integraziun
 integraziun
 aboliziun
@@ -1199,7 +1482,10 @@ integraziun
 midada
 midada
 midada
+midada
+midada
 aboliziun
+integraziun
 
 Publicaziun en la CUL
 2015-029
@@ -1207,6 +1493,17 @@ Publicaziun en la CUL
 2015-029
 2015-029
 2015-029
+2017-027
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2016-017
+2015-029
+2015-029
+2017-027
 2015-029
 2015-029
 2015-029
@@ -1216,6 +1513,19 @@ Publicaziun en la CUL
 2015-029
 2015-029
 2015-029
--
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2015-029
+2017-027
+2015-029
+2017-027
+2015-029
+2017-027
 
 13
