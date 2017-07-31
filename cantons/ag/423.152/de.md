@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/3431/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/3434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Promotion und die Maturität an den Mittelschulen
 (Maturitätsverordnung)
-Vom 23. Juni 1999 (Stand 1. August 2016)
+Vom 23. Juni 1999 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -80,17 +80,15 @@ Promotionsfächer
 1
 Promotionsfächer bis Ende der 2. Klasse sind:
 a) * die Grundlagenfächer beziehungsweise die Fachbereiche Deutsch, Französisch (oder in der 2. Klasse das Freifach Italienisch), Englisch, Mathematik,
-Bildnerisches Gestalten oder Musik, Physik (nur in der 2. Klasse), Chemie,
-Biologie, Geschichte, Geografie, die obligatorischen Fächer Einführung in
-Wirtschaft und Recht (zählt nicht für den Promotionsentscheid am Ende der
-Probezeit) sowie Informatik, und
+Bildnerisches Gestalten oder Musik (mit Instrumentalunterricht), Physik (nur
+in der 2. Klasse), Chemie, Biologie, Geschichte, Geografie, die obligatorischen Fächer Einführung in Wirtschaft und Recht (zählt nicht für den Promotionsentscheid am Ende der Probezeit) sowie Informatik, und
 b)
 das Akzentfach.
 2
 Promotionsfächer in der 3. Klasse sind: *
-a)
-die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch oder Italienisch, Englisch oder Griechisch, Mathematik, Bildnerisches Gestalten oder
-Musik, Physik, Chemie, Biologie, Geschichte, Geografie,
+a) * die Grundlagenfächer bzw. die Fachbereiche Deutsch, Französisch oder Italienisch, Englisch oder Griechisch, Mathematik, Bildnerisches Gestalten oder
+Musik (mit Instrumentalunterricht), Physik, Chemie, Biologie, Geschichte,
+Geografie,
 b)
 das Schwerpunktfach und
 c)
@@ -103,6 +101,10 @@ der Projektunterricht.
 
 Schülerinnen und Schüler ohne entsprechende Vorbildung im Französischen können an Stelle von Französisch Italienisch als Grundlagenfach ab der 1. Klasse zählen
 lassen. *
+4
+Die Zeugnisnote im Grundlagen-, im Schwerpunkt- und im Ergänzungsfach Musik
+wird aus dem Mittel der Note des Musikunterrichts und der Note des Instrumentalunterrichts gebildet. Ergibt das Mittel der Noten einen Viertelswert, wird bei der
+Zeugnisnote auf die nächsthöhere halbe oder ganze Zahl gerundet. *
 § 5a *
 
 Promotionsfächer im Lehrgang für Spitzensportlerinnen beziehungsweise
@@ -148,7 +150,6 @@ Wer am Ende eines Schuljahres die Voraussetzungen von § 6 erstmals nicht erfül
 wird nicht befördert.
 2
 Eine freiwillige Repetition gilt als Nichtbeförderung.
-
 3
 
 423.152
@@ -839,6 +840,9 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+03.05.2017
+03.05.2017
+03.05.2017
 
 12
 
@@ -856,6 +860,9 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 15 Abs. 4
@@ -871,6 +878,9 @@ Element
 § 31 Abs. 6
 § 31 Abs. 7
 § 31 Abs. 9
+§ 5 Abs. 1, lit. a)
+§ 5 Abs. 2, lit. a)
+§ 5 Abs. 4
 
 Änderung
 geändert
@@ -885,6 +895,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -901,6 +914,9 @@ AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
 
 423.152
 
@@ -914,8 +930,11 @@ Ingress
 § 4 Abs. 3
 § 5 Abs. 1, lit. a)
 § 5 Abs. 1, lit. a)
+§ 5 Abs. 1, lit. a)
 § 5 Abs. 2
+§ 5 Abs. 2, lit. a)
 § 5 Abs. 3
+§ 5 Abs. 4
 § 5a
 § 5a Abs. 1, lit. a)
 § 6 Abs. 1
@@ -964,9 +983,6 @@ Ingress
 § 28 Abs. 2, lit. g)
 § 28 Abs. 2, lit. h)
 § 28 Abs. 2, lit. i)
-§ 28 Abs. 3
-§ 28 Abs. 3, lit. a)
-§ 28 Abs. 3, lit. b)
 
 Beschluss
 19.05.2010
@@ -977,8 +993,11 @@ Beschluss
 19.05.2010
 14.05.2008
 28.10.2015
+03.05.2017
 14.05.2008
+03.05.2017
 19.05.2010
+03.05.2017
 19.05.2010
 28.10.2015
 19.05.2010
@@ -1027,9 +1046,6 @@ Beschluss
 14.05.2008
 02.05.2007
 02.05.2007
-16.04.2003
-14.05.2008
-19.05.2010
 
 Inkrafttreten
 01.08.2010
@@ -1040,8 +1056,11 @@ Inkrafttreten
 01.08.2010
 01.08.2008
 01.08.2016
+01.08.2017
 01.08.2008
+01.08.2017
 01.08.2010
+01.08.2017
 01.08.2010
 01.08.2016
 01.08.2010
@@ -1090,9 +1109,6 @@ Inkrafttreten
 01.08.2008
 01.08.2007
 01.08.2007
-01.07.2003
-01.08.2008
-01.08.2010
 
 Änderung
 geändert
@@ -1105,6 +1121,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1153,9 +1172,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-geändert
 
 AGS Fundstelle
 AGS 2010 S. 152
@@ -1166,8 +1182,11 @@ AGS 2010 S. 152
 AGS 2010 S. 152
 AGS 2008 S. 158
 AGS 2016/3-3
+AGS 2017/5-21
 AGS 2008 S. 158
+AGS 2017/5-21
 AGS 2010 S. 152
+AGS 2017/5-21
 AGS 2010 S. 152
 AGS 2016/3-3
 AGS 2010 S. 152
@@ -1216,14 +1235,14 @@ AGS 2008 S. 158
 AGS 2008 S. 158
 AGS 2007 S. 67
 AGS 2007 S. 67
-AGS 2003 S. 129
-AGS 2008 S. 158
-AGS 2010 S. 152
 
 13
 
 423.152
 Element
+§ 28 Abs. 3
+§ 28 Abs. 3, lit. a)
+§ 28 Abs. 3, lit. b)
 § 29 Abs. 2
 § 31 Abs. 1
 § 31 Abs. 2
@@ -1243,6 +1262,9 @@ Element
 Beschluss
 16.04.2003
 14.05.2008
+19.05.2010
+16.04.2003
+14.05.2008
 14.05.2008
 14.05.2008
 14.05.2008
@@ -1256,6 +1278,9 @@ Beschluss
 28.10.2015
 
 Inkrafttreten
+01.07.2003
+01.08.2008
+01.08.2010
 01.07.2003
 01.08.2008
 01.08.2008
@@ -1273,6 +1298,9 @@ Inkrafttreten
 Änderung
 eingefügt
 aufgehoben
+geändert
+eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1286,6 +1314,9 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2003 S. 129
+AGS 2008 S. 158
+AGS 2010 S. 152
 AGS 2003 S. 129
 AGS 2008 S. 158
 AGS 2008 S. 158
