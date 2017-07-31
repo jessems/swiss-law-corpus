@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/52387/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/52388/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gebühren an kantonalen Schulen, privaten
 Berufsfachschulen und den Hochschulen des
 Kantons Luzern
 (Schulgeldverordnung)
-vom 3. März 2015 (Stand 1. März 2017)
+vom 3. März 2015 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1, auf die
@@ -102,8 +102,7 @@ Rektorat im Rahmen von 300 bis 45 000 Franken festgelegt, wobei weitgehende Kost
 
 Pädagogische Hochschule Luzern
 Es werden folgende Gebühren für Anmeldung und Aufnahme erhoben:
-a.
-für den Vorbereitungskurs, für die Studiengänge der Grundausbildung und für Diplomerweiterungsstudien
+a. * für den Vorbereitungskurs, für die Studiengänge der Ausbildung und für Diplomerweiterungsstudien
 Fr. 200.–
 b.
 Gebühr für das Aufnahmeverfahren «sur dossier»
@@ -123,10 +122,8 @@ Den übrigen Teilnehmenden wird nebst dem allgemeinen Schulgeld eine Gebühr
 auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 3
 Es werden pro Semester folgende Studiengebühren erhoben:
-a.
-Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
-(Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben müssen,
-ohne Module zu besuchen: Fr. 340.–).
+a. * Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
+(Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–).
 Fr. 695.–
 1
 
@@ -199,11 +196,11 @@ auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 3.
 Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei
 anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-3.1. obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen
+3.1. * obligatorisches Instrument oder Gesang (nach Erfüllen der obligatorischen
 Schulzeit)
-Fr. 890.–
-3.2. erstes freiwilliges Instrument oder Gesang
-Fr. 890.–
+Fr. 1030.–
+3.2. * erstes freiwilliges Instrument oder Gesang
+Fr. 1030.–
 3.3. zweites freiwilliges Instrument oder Gesang
 Fr. 2100.–
 1
@@ -215,11 +212,11 @@ Nr. 544
 
 Instrumental- oder Gesangsunterricht für Lernende mit Schwerpunktfach
 Musik, Lernende von Musikklassen (exkl. allfällige Instrumentenmiete):
-4.1. obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach
+4.1. * obligatorisches Instrument oder Gesang pro Lektion von 60 Minuten (nach
 Erfüllen der obligatorischen Schulzeit)
-Fr. 890.–
-4.2. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang
-Fr. 890.–
+Fr. 1030.–
+4.2. * freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für erstes freiwilliges Instrument oder Gesang
+Fr. 1030.–
 4.3. freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) für zweites freiwilliges Instrument oder Gesang
 Fr. 2100.–
 5.
@@ -241,7 +238,8 @@ Fr. 630.–
 2.
 Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 3
-Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität folgende Gebühren und Schulgelder erhoben:
+Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität oder einer gesamtschweizerisch anerkannten Fachmaturität folgende Gebühren und
+Schulgelder erhoben: *
 a.
 Gebühr für das Aufnahmeverfahren
 Fr. 130.–
@@ -266,41 +264,37 @@ b.
 Gebühr für das gestalterische Aufnahmeverfahren in die Fachklasse Grafik, sofern
 im gleichen Zeitraum keine Gebühr gemäss § 6 Absatz 4b geleistet wurde
 Fr. 125.–
-2
-Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder
-erhoben: *
-a.
-Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
-Fr. 465.–
 
 Nr. 544
 
 5
 
-b.
+2
 
+Es werden pro Schuljahr sowie für einsemestrige Bildungsgänge folgende Schulgelder
+erhoben: *
+a.
+Lernende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
+Fr. 465.–
+b.
 Den übrigen Lernenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 c.
 Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer
 Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
-1.
-obligatorisches Instrument oder Gesang
-Fr. 890.–
-2.
-erstes freiwilliges Instrument oder Gesang
-Fr. 890.–
+1. * obligatorisches Instrument oder Gesang
+Fr. 1030.–
+2. * erstes freiwilliges Instrument oder Gesang
+Fr. 1030.–
 3.
 zweites freiwilliges Instrument oder Gesang
 Fr. 2100.–
 d.
 Instrumental- oder Gesangsunterricht für Lernende von Fachmittelschulen mit
 Profil Musik (exkl. allfällige Instrumentenmiete):
-1.
-obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten
-Fr. 890.–
-2.
-freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang
-Fr. 890.–
+1. * obligatorisches Instrument oder Gesang, pro Lektion von 60 Minuten
+Fr. 1030.–
+2. * freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim ersten freiwilligen Instrument oder Gesang
+Fr. 1030.–
 3.
 freiwilliger Instrumental- oder Gesangsunterricht pro Lektion von 40 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete) beim zweiten freiwilligen Instrument oder Gesang
 Fr. 2100.–
@@ -330,15 +324,12 @@ Berufsbildungszentrum Natur und Ernährung
 2
 
 Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
-a.
-intern
-Fr. 165.–
-b.
-extern für Lernende (Mittagessen)
-Fr. 50.–
-c.
-extern für Berufsleute (Mittagessen)
-Fr. 75.–
+a. * intern
+Fr. 185.–
+b. * extern für Lernende (Mittagessen)
+Fr. 55.–
+c. * extern für Berufsleute (Mittagessen)
+Fr. 80.–
 
 § 6
 
@@ -352,20 +343,22 @@ unentgeltlich
 2.
 Lernende ohne Lehrvertrag
 Fr. 200.–
-b. * Schulbesuch
+1
+
+6
+
+Nr. 544
+
+b. *
+
+Schulbesuch
 1.
 Lernende mit einem Lehrvertrag
 unentgeltlich
 2.
 Lernende ohne Lehrvertrag mit einer Zulassung zum Qualifikationsverfahren des Kantons Luzern
 unentgeltlich
-1
-
-6
-
-Nr. 544
 3.
-
 Lernende des Lehrgangs Allgemeinbildung für Erwachsene mit Wohnsitz
 im Kanton Luzern und einer Bewilligung der Dienststelle Berufs- und Weiterbildung
 unentgeltlich
@@ -415,13 +408,12 @@ wie er von diesen beziehungsweise ihren Schulen in Rechnung gestellt wird, minde
 
 …*
 
+Nr. 544
 6
 
-…*
-
-Nr. 544
-
 7
+
+…*
 
 § 7
 
@@ -497,18 +489,17 @@ Fr. 250.– (im Wiederholungsfall: Fr. 125.–)
 2.
 Bachelor-Abschlussprüfung
 Fr. 400.– (im Wiederholungsfall: Fr. 200.–)
-3.
-Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom
-Sekundarstufe II
-Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 1
 
 8
 
 Nr. 544
+3.
 
+Master-Abschlussprüfung, Prüfung Erweiterungsdiplom oder Lehrdiplom
+Sekundarstufe II
+Fr. 200.– (im Wiederholungsfall: Fr. 100.–)
 c.
-
 Gymnasien und Maturitätsschule für Erwachsene:
 1.
 Maturitätsprüfung
@@ -566,6 +557,10 @@ auch ein unter der Schulgeldverordnung für das Schuljahr 2007/2008 begründeter
 Wohnsitz.
 1
 
+Nr. 544
+
+9
+
 § 13
 
 Weitere Kosten
@@ -575,20 +570,18 @@ Gesetz über die Gymnasialbildung vom 19. Juni 20018 sowie § 33 der Verordnung 
 Gesetz über die Berufsbildung und die Weiterbildung vom 6. Juni 20069.
 1
 
-8
-9
-
-SRL Nr. 502
-SRL Nr. 432
-
-Nr. 544
-
-9
-
 § 14
 
 Spezialangebote
-Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben.
+Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als
+Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von
+höchstens 270 Franken erheben. *
+1
+
+§ 14a *
+
+Geschwisterrabatt Instrumental- oder Gesangsunterricht
+Die Gymnasien, Fachmittelschulen, Wirtschaftsmittelschulen, die Gesundheitsmittelschule, die Informatikmittelschule und die Fachklasse Grafik gewähren einen Geschwisterrabatt für den obligatorischen oder den ersten freiwilligen Instrumental- oder Gesangsunterricht von je Fr. 100.– pro Lernenden oder Lernende.
 1
 
 § 15
@@ -618,6 +611,16 @@ der Gebühren für Aufnahmeverfahren und Prüfungen nicht erbringen, können von
 Schulleitungen abgewiesen werden.
 1
 
+8
+9
+
+SRL Nr. 502
+SRL Nr. 432
+
+10
+
+Nr. 544
+
 § 18
 
 Unzeitiger Ein- und Austritt ausserkantonaler Lernender
@@ -632,10 +635,6 @@ Austritt vor Beginn des zweiten Semesters wird die Hälfte des Schul- oder Studi
 Aufnahmebestätigung und Abmeldung
 Die Schul- und Studiengelder, einschliesslich jener für den Instrumentalunterricht, werden auch geschuldet, wenn eine Abmeldung nicht innert 30 Tagen seit Erhalt der schriftlichen Aufnahmebestätigung der Schule erfolgt.
 1
-
-10
-
-Nr. 544
 
 § 20
 
@@ -665,6 +664,10 @@ und anderen Leistungsnachfragenden für schuldhaft verursachten Mehraufwand eine
 Gebühr von höchstens 50 Franken erheben, sofern dies im Voraus schriftlich angekündigt wurde.
 1
 
+Nr. 544
+
+11
+
 4 Schlussbestimmungen
 § 23
 
@@ -682,18 +685,32 @@ Die Verordnung tritt am 1. Juli 2015 in Kraft. Sie ist zu veröffentlichen.
 
 G 2007 517 (SRL Nr. 544)
 
-Nr. 544
+12
 
-11
+Nr. 544
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 1, a.
+§ 2 Abs. 3, a.
 § 2 Abs. 3, a.bis
 § 2 Abs. 3, c.bis
+§ 3 Abs. 1, b., 3.1.
+§ 3 Abs. 1, b., 3.2.
+§ 3 Abs. 1, b., 4.1.
+§ 3 Abs. 1, b., 4.2.
+§ 3 Abs. 3
 §4
 § 4 Abs. 2
+§ 4 Abs. 2, c., 1.
+§ 4 Abs. 2, c., 2.
+§ 4 Abs. 2, d., 1.
+§ 4 Abs. 2, d., 2.
 § 5 Abs. 1
+§ 5 Abs. 2, a.
+§ 5 Abs. 2, b.
+§ 5 Abs. 2, c.
 § 6 Abs. 1
 § 6 Abs. 1, a.
 § 6 Abs. 1, b.
@@ -716,14 +733,31 @@ Erlass
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
+§ 14 Abs. 1
+§ 14a
 § 16 Abs. 1
 
 Beschlussdatum
 03.03.2015
+16.06.2017
+16.06.2017
 12.05.2015
 31.05.2016
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
 14.02.2017
 31.05.2016
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+31.05.2016
+16.06.2017
+16.06.2017
+16.06.2017
 31.05.2016
 31.05.2016
 31.05.2016
@@ -746,15 +780,31 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 31.05.2016
-31.05.2016
+16.06.2017
+16.06.2017
 31.05.2016
 
 Inkrafttreten
 01.07.2015
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.03.2017
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2016
 01.08.2016
 01.08.2016
@@ -777,16 +827,31 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
-01.08.2016
+01.08.2017
+01.08.2017
 01.08.2016
 
 Änderung
 Erstfassung
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -809,14 +874,31 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 geändert
 
 Fundstelle G
 G 2015 94
+G 2017-067
+G 2017-067
 G 2015 204
 G 2016 90
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
 G 2017-041
 G 2016 90
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2016 90
+G 2017-067
+G 2017-067
+G 2017-067
 G 2016 90
 G 2016 90
 G 2016 90
@@ -839,12 +921,13 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2016 90
+G 2017-067
+G 2017-067
 G 2016 90
-G 2016 90
-
-12
 
 Nr. 544
+
+13
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -877,6 +960,22 @@ Beschlussdatum
 31.05.2016
 31.05.2016
 14.02.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
+16.06.2017
 
 Inkrafttreten
 01.07.2015
@@ -908,6 +1007,22 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.03.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -939,6 +1054,22 @@ Erlass
 § 6 Abs. 6
 § 16 Abs. 1
 §4
+§ 2 Abs. 1, a.
+§ 2 Abs. 3, a.
+§ 3 Abs. 1, b., 3.1.
+§ 3 Abs. 1, b., 3.2.
+§ 3 Abs. 1, b., 4.1.
+§ 3 Abs. 1, b., 4.2.
+§ 3 Abs. 3
+§ 4 Abs. 2, c., 1.
+§ 4 Abs. 2, c., 2.
+§ 4 Abs. 2, d., 1.
+§ 4 Abs. 2, d., 2.
+§ 5 Abs. 2, a.
+§ 5 Abs. 2, b.
+§ 5 Abs. 2, c.
+§ 14 Abs. 1
+§ 14a
 
 Änderung
 Erstfassung
@@ -970,6 +1101,22 @@ aufgehoben
 aufgehoben
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2015 94
@@ -1001,3 +1148,19 @@ G 2016 90
 G 2016 90
 G 2016 90
 G 2017-041
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
+G 2017-067
