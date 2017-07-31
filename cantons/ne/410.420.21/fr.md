@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.21"
 title: "Arrêté fixant les indemnités de remplacement dans les écoles publiques"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61800/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/61801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11677"
 format: "pdf"
 ---
@@ -20,13 +20,11 @@ publiques
 
 Etat au
 er
-1 août 2013
+1 août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
-du 4 février 19811);
-vu la loi sur la caisse cantonale de remplacement du personnel des
-établissements d'enseignement public, du 2 octobre 19682);
+vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
+…2);
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
@@ -36,13 +34,11 @@ publiques empêchés de remplir leurs fonctions sont rémunérés sur la base du
 barème arrêté par le Département de l'éducation et de la famille (ci-après: le
 département).
 Art. 2 La rémunération fixée comprend le droit aux vacances et le 13e salaire.
-Art. 3 Selon les cas, les organes de paiement des maîtres remplaçants sont
+Art. 34) Selon les cas, les organes de paiement des maîtres remplaçants sont
 les suivants:
 Maladie, accident et accouchement
 
-La caisse cantonale de remplacement
-du personnel des établissements
-d'enseignement public
+L’employeur
 
 Service militaire, cours de la
 protection civile et cours de
@@ -67,24 +63,32 @@ Convenance personnelle
 L'employeur, le traitement étant déduit
 du salaire du maître remplacé.
 
-Art. 4 Lorsque la durée du remplacement excède un mois, le remplaçant est,
-en règle générale, rémunéré conformément aux dispositions de la loi
+Art. 45) Lorsque la durée du remplacement excède un mois, le remplaçant
+est, en règle générale, rémunéré conformément aux dispositions de la loi sur le
+statut de la fonction publique, du 28 juin 1995. Les indemnités sont versées à
+l'issue du remplacement ou, s’il est de longue durée, mensuellement.
 RLN XV 86
 1)
-RLN VII 984; actuellement L du 28 juin 1995 (RSN 152.510)
+er
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017 ; RSN 152.510
 2)
-RSN 410.423.1
+er
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 3)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+4)
+er
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
+5)
+er
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 
 1
 
 410.420.21
-concernant le statut général du personnel relevant du budget de l'Etat, du 4
-février 1981.
 Art. 5 Une réduction uniforme de 15% est opérée sur le traitement des
 remplaçants ne possédant pas les certificats, licences, diplômes ou brevets
 exigés par la loi.
@@ -97,20 +101,20 @@ plus de 12 kilomètres de son domicile légal.
 
 Les frais de déplacement ne sont pas remboursés lorsque le remplacement
 est d'une durée égale ou supérieure à un mois.
-Art. 74) La rétribution des remplaçants occupant des postes spéciaux non
+Art. 76) La rétribution des remplaçants occupant des postes spéciaux non
 prévus par les présentes dispositions est également fixée par le département.
 Il en est de même lorsque le maître assurant le remplacement est un maître
 régulièrement attaché à l'école.
-Art. 85) 1Le département est chargé de l'application du présent arrêté qui
-entre en vigueur le 1er juin 1990 et abroge l'arrêté du 23 décembre 19836).
+Art. 87) 1Le département est chargé de l'application du présent arrêté qui
+entre en vigueur le 1er juin 1990 et abroge l'arrêté du 23 décembre 19838).
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
 6)
+7)
+8)
 
 2
 
