@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2416"
 title: "REGLEMENT über die Maturaarbeit an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/90599/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/90600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18240"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.2416
 REGLEMENT
 über die Maturaarbeit an der Kantonalen Mittelschule Uri
-(vom 22. Juni 2009 1 ; Stand am 1. August 2012)
+(vom 22. Juni 2009 1 ; Stand am 1. August 2017)
 
 Der Mittelschulrat,
 gestützt auf Artikel 28a des Reglements vom 5. September 2002 über die
@@ -216,22 +216,6 @@ Vorgehen
 Präsentation. Arbeit und Präsentation werden zusätzlich durch eine Koreferentin oder einen Koreferenten beurteilt.
 2 Die betreuende Lehrperson schlägt der Koreferentin oder dem Koreferenten die Note vor. Bei Meinungsverschiedenheiten in der Benotung von Produkt und Präsentation gilt das arithmetische Mittel. Bei Abweichungen von
 mehr als einer Note holt die Schulleitung eine Drittmeinung ein.
-
-___________
-9
-
-Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
-2012 (AB vom 12. Oktober 2012).
-10
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-11
-Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
-2012 (AB vom 12. Oktober 2012).
-
-4
-
-10.2416
 Artikel 15 12
 
 Gewichtung
@@ -247,6 +231,24 @@ Arbeitsprozess
 
 10 – 20 %
 
+___________
+9
+
+Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
+2012 (AB vom 12. Oktober 2012).
+10
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+11
+Fassung gemäss MSRB vom 21. September 2012, in Kraft gesetzt auf den 1. August
+2012 (AB vom 12. Oktober 2012).
+12
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+
+4
+
+10.2416
 Arbeit
 
 50 – 70 %
@@ -276,21 +278,12 @@ c) für Partnerarbeiten:
 Partnerarbeiten werden grundsätzlich mit einer Note qualifiziert, es sei
 denn, im Beurteilungsvertrag werde eine individuelle Beurteilung vereinbart.
 Die Präsentation und der Prozess müssen individuell bewertet werden.
-Artikel 16
-
-Unregelmässigkeiten
-
-1 Liegt eine nachgewiesene Unregelmässigkeit (beispielsweise ein Plagiat)
-
-vor, prüft die Schulleitung deren Ausmass und verfügt die entsprechenden
-Massnahmen.
-2 In schwer wiegenden Fällen beantragt die Schulleitung der Maturitätsprüfungskommission, die Schülerinnen und Schüler für dermalen nicht zu den
-Maturitätsprüfungen zuzulassen.
+Artikel 16 13
 6. Abschnitt:
 
 Schlussbestimmungen
 
-Artikel 17 13
+Artikel 17 14
 
 Rechtsmittel
 
@@ -300,20 +293,8 @@ Artikel 18
 
 Änderung bisherigen Rechts
 
-14
+15
 
-___________
-12
-
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-13
-Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
-(AB vom 8. April 2011).
-
-5
-
-10.2416
 Artikel 19
 
 Inkrafttreten
@@ -326,9 +307,15 @@ besuchen.
 Im Namen des Mittelschulrats
 Der Präsident: Josef Arnold
 Der Sekretär: Dr. Ivo Frey
+___________
+13
 
+Aufgehoben durch MSRB vom 6. Juli 2017, in Kraft gesetzt auf den 1. August 2017 (AB
+vom 14. Juli 2017).
 14
-
-6
-
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+15
 Die Änderungen wurden in den entsprechenden Erlass eingefügt.
+
+5
