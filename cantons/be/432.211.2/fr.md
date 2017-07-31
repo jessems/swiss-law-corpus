@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.211.2"
 title: "Tagesschulverordnung"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/131458/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/131461/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23377"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les écoles à journée continue (OEC)
-du 28.05.2008 (état au 01.08.2016)
+du 28.05.2008 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 14d, alinéa 5,14e, alinéa 2,14f, alinéa 3,14h, alinéa 3, 17, alinéa
@@ -78,10 +78,9 @@ assumé par un effectif de personnes dont la moitié au moins disposent d’une
 formation pédagogique ou sociopédagogique.
 2
 
-Dans les modules d’école à journée continue dont le niveau d’exigences
-pédagogiques est peu élevé, l’encadrement des élèves peut être assumé par
-des personnes disposant des aptitudes et de l’expérience nécessaires dans la
-prise en charge d’enfants et d’adolescents.
+Dans les modules d’école à journée continue dont le niveau d’exigences pédagogiques est peu élevé, l’encadrement des élèves peut être assumé par des
+personnes disposant des aptitudes et de l’expérience nécessaires dans la prise
+en charge d’enfants et d’adolescents.
 3
 
 La formation ou l’expérience du personnel d’encadrement doit être adaptée à
@@ -90,8 +89,7 @@ l’âge des élèves.
 4 Coefficient d’encadrement
 Art. 5
 1
-La prise en charge de dix élèves requiert la présence d’au moins une
-personne.
+La prise en charge de dix élèves requiert la présence d’au moins une personne.
 2
 
 Du personnel d’encadrement supplémentaire peut être engagé pour les
@@ -99,9 +97,7 @@ Du personnel d’encadrement supplémentaire peut être engagé pour les
 3
 
 Pour l’encadrement des élèves dans des modules d’école à journée continue
-au sens de l’article 4, alinéa 1, une personne au moins du personnel
-d’encadrement présent dans l’établissement doit disposer d’une formation
-pédagogique ou sociopédagogique.
+au sens de l’article 4, alinéa 1, une personne au moins du personnel d’encadrement présent dans l’établissement doit disposer d’une formation pédagogique ou sociopédagogique.
 
 5 Site et locaux
 Art. 6
@@ -116,10 +112,7 @@ d’école à journée continue et conçus de manière à répondre aux besoins 
 
 2
 
-Il y a lieu de prévoir un espace suffisant pour les repas et les devoirs
-surveillés ainsi que pour permettre des occupations communautaires, des
-possibilités de s’isoler et des activités en plein air. En règle générale, les locaux
-offriront au moins deux pièces séparées.
+Il y a lieu de prévoir un espace suffisant pour les repas et les devoirs sur veillés ainsi que pour permettre des occupations communautaires, des possibilités de s’isoler et des activités en plein air. En règle générale, les locaux offriront au moins deux pièces séparées.
 3
 
 Il y a lieu d’observer les prescriptions en matière de construction, d’hygiène et
@@ -132,24 +125,19 @@ Les modules d’école à journée continue doivent être administrés selon un
 système de gestion de la qualité.
 2
 
-Le système de gestion de la qualité comprend au moins un programme
-d’exploitation écrit posant les principes organisationnels et pédagogiques dans
+Le système de gestion de la qualité comprend au moins un programme d’exploitation écrit posant les principes organisationnels et pédagogiques dans
 deux volets distincts.
 3
 
-Le volet organisationnel comprend en particulier les responsabilités, les
-modalités d’exploitation, la gestion du personnel, la collaboration avec l’école,
-les principes nutritionnels et le financement.
+Le volet organisationnel comprend en particulier les responsabilités, les modalités d’exploitation, la gestion du personnel, la collaboration avec l’école, les
+principes nutritionnels et le financement.
 4
 
 Le volet pédagogique comprend en particulier les principes, les objectifs et
-les modalités d’encadrement, de formation et d’instruction des élèves des
-modules d’école à journée continue.
+les modalités d’encadrement, de formation et d’instruction des élèves des modules d’école à journée continue.
 5
 
-Les modules d’école à journée continue observent les principes
-fondamentaux d’une alimentation équilibrée et adaptée aux besoins des
-élèves.
+Les modules d’école à journée continue observent les principes fondamentaux d’une alimentation équilibrée et adaptée aux besoins des élèves.
 
 7 Coûts de traitements normatifs, procédure d’annonce et de
 décompte
@@ -158,23 +146,18 @@ Coûts de traitements normatifs
 1
 Les coûts de traitements normatifs par heure et par enfant se montent à
 a*
-b*
 
-10,19 francs pour les modules d’école à journée continue au sens de
-l’article 4, alinéa 1,
-5,10 francs pour les modules d’école à journée continue dont le niveau
+10,29 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 5,15 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
+2
+Les coûts de traitements normatifs par heure de prise en charge d’enfants nécessitant des mesures pédagogiques particulières ou un encadrement particulier peuvent atteindre jusqu’à une fois et demi le tarif mentionné à l’alinéa 1,
+lettre a. *
 
 432.211.2
 
 4
 
-2
-
-Les coûts de traitements normatifs par heure de prise en charge d’enfants
-nécessitant des mesures pédagogiques particulières ou un encadrement
-particulier peuvent atteindre jusqu’à une fois et demi le tarif mentionné à
-l’alinéa 1, lettre a. *
 3
 
 Le montant admis à la compensation des charges est calculé en tenant
@@ -184,16 +167,12 @@ jour et 195 jours par an. *
 
 Au début de chaque année scolaire, la Direction de l’instruction publique peut
 adapter les coûts de traitements normatifs pour la prise en charge à hauteur de
-l’augmentation des traitements arrêtée par le Conseil-exécutif pour le
-personnel cantonal.
+l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
 Art. 9
 Procédure d’annonce et de décompte
 1
-Les communes annoncent à l’Office de l’enseignement préscolaire et
-obligatoire, du conseil et de l’orientation (OECO) les nouveaux modules d’école
-à journée continue et ceux ayant été développés ainsi que leur niveau
-d’exigences pédagogiques, au moins deux mois avant le début de l’année
-scolaire. *
+Les communes annoncent à l’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation (OECO) les nouveaux modules d’école à
+journée continue et ceux ayant été développés ainsi que leur niveau d’exigences pédagogiques, au moins deux mois avant le début de l’année scolaire. *
 2
 
 Elles annoncent à l’OECO le nombre d’heures de prise en charge effectuées
@@ -201,15 +180,13 @@ et les coûts de traitements normatifs selon l’article 8, alinéa 1, au plus t
 deux mois après la fin de l’année scolaire.
 3
 
-Dans le calcul du montant admis à la compensation des charges, les
-émoluments versés à la commune par les parents au titre de la prise en charge
-sont déduits des coûts de traitements normatifs. *
+Dans le calcul du montant admis à la compensation des charges, les émoluments versés à la commune par les parents au titre de la prise en charge sont
+déduits des coûts de traitements normatifs. *
 4
 
-Le service compétent de la Direction de l’instruction publique verse aux
-communes le montant admis à la compensation des charges en deux tranches
-par année scolaire. Le versement de la première tranche correspond au
-maximum à 80 pour cent du budget présenté.
+Le service compétent de la Direction de l’instruction publique verse aux communes le montant admis à la compensation des charges en deux tranches par
+année scolaire. Le versement de la première tranche correspond au maximum
+à 80 pour cent du budget présenté.
 
 8 Emoluments
 Art. 10
@@ -219,17 +196,16 @@ Les communes perçoivent un émolument auprès des parents pour les heures
 de prise en charge convenues au sein des modules d’école à journée continue.
 2
 
-Elles peuvent facturer aux parents un émolument supplémentaire pour les
-repas.
+Elles peuvent facturer aux parents un émolument supplémentaire pour les repas.
+3
+
+Elles prennent en charge les frais de transport entre l’école et le lieu où le
+module d’école à journée continue est offert.
 
 5
 
 432.211.2
 
-3
-
-Elles prennent en charge les frais de transport entre l’école et le lieu où le
-module d’école à journée continue est offert.
 Art. 11
 Calcul
 1
@@ -268,30 +244,21 @@ f
 les allocations familiales si elles ne sont pas déjà incluses dans le salaire
 net.
 2
-Le revenu déterminant est calculé en prenant en compte la situation
-financière de l’année précédente.
+Le revenu déterminant est calculé en prenant en compte la situation financière de l’année précédente.
 3
 
 S’il est probable que le revenu de l’année en cours soit inférieur de plus de 20
 pour cent à celui de l’année précédente, le calcul est effectué sur cette base
-pour autant que les parents en fassent la demande dès la survenance du
-changement.
+pour autant que les parents en fassent la demande dès la survenance du changement.
 4
 
 Les contributions d’entretien versées à des conjoints divorcés ou à des
-conjoints séparés judiciairement ou de fait ainsi que les contributions
-d’entretien versées à un des membres du couple vivant séparément pour les
-enfants placés sous sa garde doivent être déduites du revenu déterminant.
+conjoints séparés judiciairement ou de fait ainsi que les contributions d’entre tien versées à un des membres du couple vivant séparément pour les enfants
+placés sous sa garde doivent être déduites du revenu déterminant.
 5
 
-Pour les couples vivant en concubinage et ayant des enfants en commun
-ainsi que pour les concubins sans enfants en commun vivant sous le même toit
+Pour les couples vivant en concubinage et ayant des enfants en commun ainsi que pour les concubins sans enfants en commun vivant sous le même toit
 depuis cinq ans, le tarif est fixé en prenant en compte les deux revenus.
-
-432.211.2
-
-6
-
 Art. 13
 Attestation
 1
@@ -300,15 +267,19 @@ Les parents sont tenus d’attester de leur revenu déterminant.
 
 A défaut d’indications sur le revenu et la fortune, le tarif maximal est appliqué.
 
+432.211.2
+
+6
+
 Art. 14
 Déductions *
 1
 Une somme forfaitaire par membre de la famille peut être déduite du revenu
 déterminant à hauteur de *
-a * 3760 francs pour une famille de trois personnes,
-b * 5900 francs pour une famille de quatre personnes,
-c * 6970 francs pour une famille de cinq personnes,
-d * 7500 francs pour une famille de six personnes ou plus.
+a * 3800 francs pour une famille de trois personnes,
+b * 5960 francs pour une famille de quatre personnes,
+c * 7040 francs pour une famille de cinq personnes,
+d * 7580 francs pour une famille de six personnes ou plus.
 2
 Est déterminant le nombre de personnes vivant sous le même toit (parents et
 enfants envers lesquels ils ont une obligation d’entretien).
@@ -320,7 +291,7 @@ la déduction pour enfant prévue à l’article 40, alinéas 3 et 4 de la loi d
 Art. 15 *
 Tarif
 1
-Le tarif minimal pouvant être facturé se monte à 0,75 franc par heure de prise
+Le tarif minimal pouvant être facturé se monte à 0,76 franc par heure de prise
 en charge. *
 2
 
@@ -329,13 +300,12 @@ Le tarif maximal pouvant être facturé par heure de prise en charge se monte
 à
 a*
 
-11,91 francs pour les modules d’école à journée continue au sens de
-l’article 4, alinéa 1,
-b * 5,95 francs pour les modules d’école à journée continue dont le niveau
+12,03 francs pour les modules d’école à journée continue au sens de l’article 4, alinéa 1,
+b * 6,01 francs pour les modules d’école à journée continue dont le niveau
 d’exigences pédagogiques est peu élevé.
 3
-Le tarif minimal est facturé jusqu’à un revenu déterminant de 42'540 francs; le
-tarif maximal est facturé à partir d’un revenu déterminant de 158'690 francs. *
+Le tarif minimal est facturé jusqu’à un revenu déterminant de 42'970 francs; le
+tarif maximal est facturé à partir d’un revenu déterminant de 160'280 francs. *
 4
 
 Le tarif par heure de prise en charge est fixé de manière linéaire entre le tarif
@@ -346,6 +316,12 @@ d’éventuelles déductions.
 Au début de chaque année scolaire, la Direction de l’instruction publique peut
 adapter les tarifs à hauteur des coûts de traitements normatifs conformément à
 l’article 8, alinéa 4.
+Art. 16
+Formule de calcul
+1
+Le calcul du tarif horaire pour la prise en charge d’un enfant est effectué selon
+la formule indiquée à l’annexe 1.
+
 1)
 
 RSB 661.11
@@ -354,23 +330,15 @@ RSB 661.11
 
 432.211.2
 
-Art. 16
-Formule de calcul
-1
-Le calcul du tarif horaire pour la prise en charge d’un enfant est effectué selon
-la formule indiquée à l’annexe 1.
 Art. 17
 Emoluments moins élevés
 1
 Pour les modules d’école à journée continue, les communes peuvent facturer
-aux parents des émoluments moins élevés que ceux fixés par la présente
-ordonnance.
+aux parents des émoluments moins élevés que ceux fixés par la présente ordonnance.
 2
 
 Les communes qui facturent aux parents des émoluments moins élevés
-doivent prendre en charge la différence par rapport au montant qu’elles
-auraient encaissé si elles avaient facturé les émoluments conformément à la
-présente ordonnance.
+doivent prendre en charge la différence par rapport au montant qu’elles auraient encaissé si elles avaient facturé les émoluments conformément à la présente ordonnance.
 
 9 Dispositions transitoires et dispositions finales
 Art. 18
@@ -382,16 +350,13 @@ n’en ont pas doivent respectivement l’achever ou l’acquérir d’ici au 1e
 2012 au plus tard. *
 Art. 19
 
-Ecoles à journée continue, cantines et écoles gardiennes
-exploitées conformément à la législation sur l’aide sociale
+Ecoles à journée continue, cantines et écoles gardiennes exploitées conformément à la législation sur l’aide sociale
 1
 Les dispositions en vigueur de la législation sur l’aide sociale, en particulier
 les articles 15, 17 à 19, 22, 24, 30, 39, 41, 47, 51 et 53 de l’ordonnance du 4
-mai 2005 sur les prestations d’insertion sociale (OPIS) 1) continuent de
-s’appliquer aux écoles à journée continue, cantines et écoles gardiennes qui
-sont exploitées conformément aux dispositions de la législation sur l’aide
-sociale, mais seulement jusqu’à l’expiration de l’autorisation délivrée par la
-Direction de la santé publique et de la prévoyance sociale (SAP).
+mai 2005 sur les prestations d’insertion sociale (OPIS) 1) continuent de s’appliquer aux écoles à journée continue, cantines et écoles gardiennes qui sont exploitées conformément aux dispositions de la législation sur l’aide sociale, mais
+seulement jusqu’à l’expiration de l’autorisation délivrée par la Direction de la
+santé publique et de la prévoyance sociale (SAP).
 Art. 20
 Modification d’un acte législatif
 1
@@ -401,6 +366,7 @@ Art. 21
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er août 2008.
+
 1)
 2)
 
@@ -463,8 +429,7 @@ Décision
 29.01.2016
 29.01.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2008
 01.08.2009
@@ -643,12 +608,31 @@ modifié
 Décision
 29.01.2016
 29.01.2016
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
+06.02.2017
 
 10
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2016
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -658,12 +642,42 @@ Référence ROB
 
 Art. 15 al. 2, b
 Art. 15 al. 3
+Art. 8 al. 1, a
+Art. 8 al. 1, b
+Art. 14 al. 1, a
+Art. 14 al. 1, b
+Art. 14 al. 1, c
+Art. 14 al. 1, d
+Art. 15 al. 1
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 3
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
 16-015
 16-015
+17-016
+17-016
+17-016
+17-016
+17-016
+17-016
+17-016
+17-016
+17-016
+17-016
 
 11
 
@@ -679,6 +693,8 @@ Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
 Art. 8 al. 1, a
+Art. 8 al. 1, a
+Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
 Art. 8 al. 1, b
@@ -695,36 +711,36 @@ Art. 14 al. 1
 Art. 14 al. 1, a
 Art. 14 al. 1, a
 Art. 14 al. 1, a
+Art. 14 al. 1, a
+Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, b
 Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
+Art. 14 al. 1, c
+Art. 14 al. 1, d
 Art. 14 al. 1, d
 Art. 14 al. 1, d
 Art. 14 al. 1, d
 Art. 15
 Art. 15 al. 1
 Art. 15 al. 1
+Art. 15 al. 1
 Art. 15 al. 2, a
-Art. 15 al. 2, a
-Art. 15 al. 2, a
-Art. 15 al. 2, b
-Art. 15 al. 2, b
-Art. 15 al. 2, b
-Art. 15 al. 3
-Art. 15 al. 3
 
 28.05.2008
 22.04.2009
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 22.04.2009
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 18.01.2012
 18.01.2012
 18.01.2012
@@ -737,38 +753,37 @@ Art. 15 al. 3
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 18.01.2012
 20.02.2014
 29.01.2016
+06.02.2017
 22.04.2009
-20.02.2014
-29.01.2016
-22.04.2009
-20.02.2014
-29.01.2016
-20.02.2014
-29.01.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2008
 01.08.2009
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2009
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2012
 01.08.2012
 01.08.2012
@@ -781,32 +796,32 @@ vigueur
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2012
 01.08.2014
 01.08.2016
+01.08.2017
 01.08.2009
-01.08.2014
-01.08.2016
-01.08.2009
-01.08.2014
-01.08.2016
-01.08.2014
-01.08.2016
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -827,18 +842,16 @@ modifié
 introduit
 modifié
 modifié
-introduit
-modifié
-modifié
-introduit
-modifié
 modifié
 introduit
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -853,10 +866,12 @@ modifié
 12-20
 14-30
 16-015
+17-016
 09-48
 12-20
 14-30
 16-015
+17-016
 12-20
 12-20
 12-20
@@ -869,26 +884,24 @@ modifié
 12-20
 14-30
 16-015
+17-016
 12-20
 14-30
 16-015
+17-016
 12-20
 14-30
 16-015
+17-016
 12-20
 14-30
 16-015
+17-016
 12-20
 14-30
 16-015
+17-016
 09-48
-14-30
-16-015
-09-48
-14-30
-16-015
-14-30
-16-015
 
 432.211.2
 
@@ -898,14 +911,43 @@ Elément
 
 Décision
 
+Art. 15 al. 2, a
+Art. 15 al. 2, a
+Art. 15 al. 2, a
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 2, b
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 3
 Art. 18 al. 1
 Annexe 1
 
+20.02.2014
+29.01.2016
+06.02.2017
+22.04.2009
+20.02.2014
+29.01.2016
+06.02.2017
+20.02.2014
+29.01.2016
+06.02.2017
 18.01.2012
 18.01.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2009
+01.08.2014
+01.08.2016
+01.08.2017
+01.08.2014
+01.08.2016
+01.08.2017
 01.08.2012
 01.08.2012
 
@@ -914,8 +956,28 @@ Modification
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 Contenu modifié
 
+14-30
+16-015
+17-016
+09-48
+14-30
+16-015
+17-016
+14-30
+16-015
+17-016
 12-20
 12-20
 
