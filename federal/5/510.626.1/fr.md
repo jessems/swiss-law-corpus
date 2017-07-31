@@ -5,328 +5,151 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/395"
 title: "Ordonnance du DDPS du 5 juin 2008 sur la mensuration nationale (OMN-DDPS)"
 short: "OMN-DDPS"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/395/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-395-20080701-fr-pdf-a.pdf"
-format: "pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/395/20170801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-395-20170801-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance du DDPS
-sur la mensuration nationale
-
 510.626.1
+
+Ordonnance du DDPS <br>sur la mensuration nationale
 
 (OMN-DDPS)
-du 5 juin 2008 (Etat le 1er juillet 2008)
 
-Le Département fédéral de la défense, de la protection de la population et
-des sports,
-vu les art. 2, al. 2, 10, al. 2, et 20, al. 2, de l’ordonnance du 21 mai 2008
-sur la mensuration nationale (OMN)1,
+du 5 juin 2008 (Etat le 1<sup>er</sup> août 2017)
+
+Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
+
+vu les art. 2, al. 2, 10, al. 2, et 20, al. 2, de l’ordonnance du 21 mai 2008 sur la mensuration nationale (OMN)[^1],
+
 arrête:
-Art. 1
 
-Systèmes de référence géodésiques globaux
+###### Art. 1 Systèmes de référence géodésiques globaux
 
 Les systèmes de référence géodésiques globaux sont définis par:
-a.
 
-les dimensions de l’ellipsoïde de référence;
+- a. les dimensions de l’ellipsoïde de référence;
+- b. l’orientation des axes de coordonnées et l’échelle par rapport au système de référence terrestre international ITRS;
+- c. les coordonnées géocentriques et les vitesses des points fondamentaux;
+- d. le lien avec le modèle du géoïde par la détermination de l’altitude orthométrique ou de la cote géopotentielle des points fondamentaux;
+- e. l’époque de référence;
+- f. les paramètres du modèle cinématique.
 
-b.
+###### Art. 2 Cadre de référence géodésique de la mensuration nationale
 
-l’orientation des axes de coordonnées et l’échelle par rapport au système de
-référence terrestre international ITRS;
+<sup>1</sup> Les cadres de référence géodésiques sont définis par des points de référence matérialisés sans équivoque et de façon durable et des stations permanentes mesurant en continu.
 
-c.
+<sup>2</sup>
 
-les coordonnées géocentriques et les vitesses des points fondamentaux;
+Les points fixes planimétriques de catégorie 1 (PFP1) forment le cadre de référence planimétrique de la mensuration nationale. Ils comprennent:
 
-d.
+- a. les points de la triangulation nationale du 1<sup>er</sup> et du 2<sup>e</sup> ordre de même qu’une sélection de points de la triangulation de 3<sup>e</sup> ordre d’importance historique ou particulière pour la mensuration nationale;
+- b. les points de référence du réseau national MN95;
+- c. les stations permanentes du réseau GNSS (Global Navigation Satellite System) officiel de la Suisse.
 
-le lien avec le modèle du géoïde par la détermination de l’altitude orthométrique ou de la cote géopotentielle des points fondamentaux;
+<sup>3</sup> Des coordonnées tridimensionnelles, des altitudes orthométriques et des valeurs gravimétriques sont déterminées ou calculées par interpolation pour les points de référence du réseau national MN95 et les stations permanentes du réseau GNSS de la Suisse.
 
-e.
+<sup>4</sup> Les points fixes altimétriques de catégorie 1 (PFA1) du réseau altimétrique national RAN95 forment le cadre de référence altimétrique de la mensuration nationale.
 
-l’époque de référence;
+<sup>5</sup> Des altitudes usuelles sont calculées dans le nivellement fédéral de 1902 (NF02) pour les PFA1.
 
-f.
+<sup>6</sup> Des cotes géopotentielles et des altitudes orthométriques sont calculées dans le réseau altimétrique national RAN95 pour les PFA1. Ce dernier tient également compte des modifications cinématiques.
 
-les paramètres du modèle cinématique.
+###### Art. 3 Stations fondamentales et stations permanentes
 
-Art. 2
+<sup>1</sup> L’Office fédéral de topographie gère au moins une station fondamentale géodésique en tant que station de référence globale et détermine en continu, notamment au moyen de méthodes de géodésie satellitaire, le lien qu’elle entretient avec les systèmes et les cadres de référence géodésiques internationaux.
 
-Cadre de référence géodésique de la mensuration nationale
+<sup>2</sup> Il détermine et surveille les cadres de référence officiels de la mensuration nationale en gérant le réseau GNSS et un centre d’exploitation GNSS qui effectuent des mesures en continu vers les satellites des systèmes de navigation usuels et les exploitent.
 
-1 Les cadres de référence géodésiques sont définis par des points de référence maté-
+<sup>3</sup> Il rend les mesures accessibles sur l’intégralité du territoire suisse via des services de positionnement afin d’effectuer des positionnements en temps réel.
 
-rialisés sans équivoque et de façon durable et des stations permanentes mesurant en
-continu.
-2 Les points fixes planimétriques de catégorie 1 (PFP1) forment le cadre de réfé-
+###### Art. 4 Réseau gravimétrique national
 
-rence planimétrique de la mensuration nationale. Ils comprennent:
-a.
+<sup>1</sup> L’Office fédéral de topographie établit, entretient et gère un réseau de stations gravimétriques.
 
-les points de la triangulation nationale du 1er et du 2e ordre de même qu’une
-sélection de points de la triangulation de 3e ordre d’importance historique ou
-particulière pour la mensuration nationale;
+<sup>2</sup> Il détermine les stations principales du réseau gravimétrique national par des mesures gravimétriques absolues qui sont rattachées à des réseaux gravimétriques internationaux.
 
-b.
+<sup>3</sup> Il densifie le réseau des stations gravimétriques absolues à l’aide de mesures gravimétriques relatives. Il rend les points intercalaires accessibles et utilisables en tant que points de rattachement pour des levés de détail.
 
-les points de référence du réseau national MN95;
+###### Art. 5 Modèle du géoïde de la Suisse
 
-c.
+<sup>1</sup> L’Office fédéral de topographie définit et renouvelle le modèle du géoïde officiel de la Suisse.
 
-les stations permanentes du réseau GNSS (Global Navigation Satellite System) officiel de la Suisse.
+<sup>2</sup> Le modèle du géoïde assure la cohérence des déterminations altimétriques sur tout le territoire national pour la conversion entre altitudes orthométriques et ellipsoïdiques, en combinaison avec des méthodes de mesure terrestre et de géodésie satellitaire.
 
-RO 2008 2883
-1
-RS 510.626
+###### Art. 6 Mise à jour
 
-1
+<sup>1</sup> La mensuration nationale est mise à jour et renouvelée en tenant compte des exigences techniques, des besoins des utilisateurs, de l’état de la technique et des coûts.
 
-510.626.1
+<sup>2</sup> L’Office fédéral de topographie élabore un plan de mise à jour pour la mensuration nationale géodésique.
 
-Organisation et administration
+<sup>3</sup> La mensuration nationale cartographique est intégralement mise à jour au moins tous les 6 ans. La mise à jour s’appuie sur la mensuration nationale topographique.
 
-3 Des coordonnées tridimensionnelles, des altitudes orthométriques et des valeurs
+<sup>4</sup> La mensuration nationale topographique est intégralement mise à jour en suivant au moins la périodicité de la mise à jour de la mensuration nationale cartographique.
 
-gravimétriques sont déterminées ou calculées par interpolation pour les points de
-référence du réseau national MN95 et les stations permanentes du réseau GNSS de
-la Suisse.
-4 Les points fixes altimétriques de catégorie 1 (PFA1) du réseau altimétrique national RAN95 forment le cadre de référence altimétrique de la mensuration nationale.
-5 Des altitudes usuelles sont calculées dans le nivellement fédéral de 1902 (NF02)
-pour les PFA1.
-6 Des cotes géopotentielles et des altitudes orthométriques sont calculées dans le
+###### Art. 7 Prestations officielles de la mensuration nationale géodésique
 
-réseau altimétrique national RAN95 pour les PFA1. Ce dernier tient également
-compte des modifications cinématiques.
-Art. 3
+L’Office fédéral de topographie fournit les prestations officielles suivantes de la mensuration nationale géodésique:
 
-Stations fondamentales et stations permanentes
+- a. les paramètres du modèle et de transformation des systèmes et des cadres de référence de la mensuration nationale;
+- b. les coordonnées et les altitudes des PFP1;
+- c. les cotes géopotentielles et les altitudes orthométriques des PFA1 du réseau altimétrique national RAN95;
+- d. les altitudes usuelles des PFA1 dans le nivellement fédéral NF02;
+- e. les coordonnées de la frontière nationale dans un cadre de référence global;
+- f. les valeurs gravimétriques des stations du réseau gravimétrique national;
+- g. les cotes du géoïde et les composantes de la déviation de la verticale calculées à partir du modèle du géoïde de la Suisse;
+- h. les mesures du réseau GNSS via les services de positionnement selon l’art. 3, al. 3;
+- i. un logiciel géodésique tenant notamment compte des propriétés des systèmes et cadres de référence suisses.
 
-1 L’Office fédéral de topographie gère au moins une station fondamentale géodési-
+###### Art. 8 Prestations officielles de la mensuration nationale topographique
 
-que en tant que station de référence globale et détermine en continu, notamment au
-moyen de méthodes de géodésie satellitaire, le lien qu’elle entretient avec les systèmes et les cadres de référence géodésiques internationaux.
-2 Il détermine et surveille les cadres de référence officiels de la mensuration natio-
+L’Office fédéral de topographie fournit les prestations officielles suivantes sur la base des informations topographiques de la mensuration nationale visées à l’art. 7 OMN:
 
-nale en gérant le réseau GNSS et un centre d’exploitation GNSS qui effectuent des
-mesures en continu vers les satellites des systèmes de navigation usuels et les exploitent.
-3 Il rend les mesures accessibles sur l’intégralité du territoire suisse via des services
+- a. des photos aériennes et des images satellite;
+- b. des orthophotos;
+- c. un modèle topographique du paysage;
+- d. des données altimétriques;
+- e. des données de limites territoriales;
+- f. des noms géographiques.
 
-de positionnement afin d’effectuer des positionnements en temps réel.
-Art. 4
+<sup>2</sup> Les résultats finaux et intermédiaires de travaux entrepris dans le cadre de tâches prévues à l’art. 22, al. 2, let. c de la loi du 5 octobre 2007 sur la géoinformation[^2] en vue de la saisie, de la mise à jour et de la gestion d’informations topographiques destinées au modèle du paysage sont considérées comme des prestations officielles.
 
-Réseau gravimétrique national
+###### Art. 9 Prestations officielles de la mensuration nationale cartographique
 
-1 L’Office fédéral de topographie établit, entretient et gère un réseau de stations
+<sup>1</sup>
 
-gravimétriques.
-2 Il
+L’Office fédéral de topographie propose les cartes topographiques nationales suivantes:
 
-détermine les stations principales du réseau gravimétrique national par des
-mesures gravimétriques absolues qui sont rattachées à des réseaux gravimétriques
-internationaux.
+- a. la carte nationale au 1:25 000;
+- b. la carte nationale au 1:50 000;
+- c. la carte nationale au 1:100 000;
+- d. la carte nationale au 1:200 000;
+- e. la carte nationale au 1:300 000;
+- f. la carte nationale au 1:500 000;
+- g. la carte nationale au 1:1 000 000;
+- h.[^3] la carte nationale au 1:10 000;
 
-3 Il densifie le réseau des stations gravimétriques absolues à l’aide de mesures gra-
+<sup>2</sup> Des versions dérivées des cartes nationales sont produites au besoin. Elles peuvent s’écarter du découpage en feuilles, du contenu, de la représentation et de l’échelle de l’édition normale.[^4]
 
-vimétriques relatives. Il rend les points intercalaires accessibles et utilisables en tant
-que points de rattachement pour des levés de détail.
-Art. 5
+<sup>3</sup> Des versions spécifiques des cartes nationales peuvent être produites pour répondre à des besoins militaires, d’entente avec le Groupement Défense.
 
-Modèle du géoïde de la Suisse
-
-1 L’Office fédéral de topographie définit et renouvelle le modèle du géoïde officiel
-
-de la Suisse.
-2 Le modèle du géoïde assure la cohérence des déterminations altimétriques sur tout
-
-le territoire national pour la conversion entre altitudes orthométriques et ellipsoïdiques, en combinaison avec des méthodes de mesure terrestre et de géodésie satellitaire.
-
-2
-
-Mensuration nationale. O du DDPS
-
-Art. 6
-
-510.626.1
-
-Mise à jour
-
-1 La mensuration nationale est mise à jour et renouvelée en tenant compte des exi-
-
-gences techniques, des besoins des utilisateurs, de l’état de la technique et des coûts.
-2 L’Office fédéral de topographie élabore un plan de mise à jour pour la mensuration
-
-nationale géodésique.
-3 La mensuration nationale cartographique est intégralement mise à jour au moins
-
-tous les 6 ans. La mise à jour s’appuie sur la mensuration nationale topographique.
-4 La mensuration nationale topographique est intégralement mise à jour en suivant
-
-au moins la périodicité de la mise à jour de la mensuration nationale cartographique.
-Art. 7
-
-Prestations officielles de la mensuration nationale géodésique
-
-L’Office fédéral de topographie fournit les prestations officielles suivantes de la
-mensuration nationale géodésique:
-a.
-
-les paramètres du modèle et de transformation des systèmes et des cadres de
-référence de la mensuration nationale;
-
-b.
-
-les coordonnées et les altitudes des PFP1;
-
-c.
-
-les cotes géopotentielles et les altitudes orthométriques des PFA1 du réseau
-altimétrique national RAN95;
-
-d.
-
-les altitudes usuelles des PFA1 dans le nivellement fédéral NF02;
-
-e.
-
-les coordonnées de la frontière nationale dans un cadre de référence global;
-
-f.
-
-les valeurs gravimétriques des stations du réseau gravimétrique national;
-
-g.
-
-les cotes du géoïde et les composantes de la déviation de la verticale calculées à partir du modèle du géoïde de la Suisse;
-
-h.
-
-les mesures du réseau GNSS via les services de positionnement selon
-l’art. 3, al. 3;
-
-i.
-
-un logiciel géodésique tenant notamment compte des propriétés des systèmes et cadres de référence suisses.
-
-Art. 8
-
-Prestations officielles de la mensuration nationale topographique
-
-L’Office fédéral de topographie fournit les prestations officielles suivantes sur la
-base des informations topographiques de la mensuration nationale visées à l’art. 7
-OMN:
-a.
-
-des photos aériennes et des images satellite;
-
-b.
-
-des orthophotos;
-
-c.
-
-un modèle topographique du paysage;
-
-d.
-
-des données altimétriques;
-
-e.
-
-des données de limites territoriales;
-
-f.
-
-des noms géographiques.
-3
-
-510.626.1
-
-Organisation et administration
-
-2 Les résultats finaux et intermédiaires de travaux entrepris dans le cadre de tâches
-
-prévues à l’art. 22, al. 2, let. c de la loi du 5 octobre 2007 sur la géoinformation2 en
-vue de la saisie, de la mise à jour et de la gestion d’informations topographiques
-destinées au modèle du paysage sont considérées comme des prestations officielles.
-Art. 9
-
-Prestations officielles de la mensuration nationale cartographique
-
-1 L’Office
-
-fédéral de topographie propose les cartes topographiques nationales
-
-suivantes:
-a.
-
-la carte nationale au 1:25 000;
-
-b.
-
-la carte nationale au 1:50 000;
-
-c.
-
-la carte nationale au 1:100 000;
-
-d.
-
-la carte nationale au 1:200 000;
-
-e.
-
-la carte nationale au 1:300 000;
-
-f.
-
-la carte nationale au 1:500 000;
-
-g.
-
-la carte nationale au 1:1 000 000.
-
-2 Des assemblages de cartes nationales sont produits au besoin. Ils peuvent différer
-
-du découpage en feuilles usuel.
-3 Des versions spécifiques des cartes nationales peuvent être produites pour répondre
-
-à des besoins militaires, d’entente avec le Groupement Défense.
-Art. 10
-
-Prestations officielles spéciales
+###### Art. 10 Prestations officielles spéciales
 
 L’Office fédéral de topographie fournit les prestations officielles spéciales suivantes:
-a.
 
-la carte des communes de la Suisse;
+- a. la carte des communes de la Suisse;
+- b. des cartes conformes au droit de la navigation aérienne;
+- c. des cartes historiques;
+- d. des cartes géologiques;
+- e. des logiciels relatifs aux cartes nationales;
+- f.[^5] des cartes nationales avec activités sportives de neige.
 
-b.
+###### Art. 11 Entrée en vigueur
 
-des cartes conformes au droit de la navigation aérienne;
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 
-c.
-
-des cartes historiques;
-
-d.
-
-des cartes géologiques;
-
-e.
-
-des logiciels relatifs aux cartes nationales.
-
-Art. 11
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 2008.
-
-2
-
-4
-
-RS 510.62
+[^1]: RS 510.626
+[^2]: RS 510.62
+[^3]: Introduite par le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
+[^5]: Introduite par le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
