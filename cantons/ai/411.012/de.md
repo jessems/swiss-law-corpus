@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/3289/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/3297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 1
 
 411.012
@@ -45,7 +45,8 @@ deshalb innerhalb der obligatorischen Schulpflicht als ein Jahr gezählt.
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
 2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012, 12. März
 2013, 23. Oktober 2013, 2. Juli 2014, 17. Dezember 2014, 21. Januar 2015, 29. April 2015,
-2. September 2015, 16. Dezember 2015, 20. Januar 2016 und 14. Dezember 2016.
+2. September 2015, 16. Dezember 2015, 20. Januar 2016, 14. Dezember 2016 und 30. August
+2017.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -53,7 +54,7 @@ deshalb innerhalb der obligatorischen Schulpflicht als ein Jahr gezählt.
 
 Begriff
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -118,7 +119,7 @@ einen zusätzlichen Bericht des schulpsychologischen Dienstes anfordern.
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 3
 
 411.012
@@ -182,7 +183,7 @@ orientieren.
 
 Schülerbeurteilung und Zeugnisse
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -248,7 +249,7 @@ Die Vorschulklasse kann nicht wiederholt werden.
 2 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 3 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 5
 
 411.012
@@ -310,7 +311,7 @@ Die Aufnahme in die Kleinklasse erfolgt in der Regel zu Beginn des Schulsemester
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -370,7 +371,7 @@ Schulische Heilpädagogin eingesetzt.
 2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 7
 
 411.012
@@ -437,7 +438,7 @@ Privatschulen
 und die Erteilung
 von Privatunterricht
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -516,7 +517,7 @@ Vorschulpflichtige Kinder
 Die Schulbehörden erfassen die Kinder ohne ausreichende Vorkenntnisse in der
 deutschen Sprache spätestens ein Jahr vor Beginn der Schulpflicht.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 9
 
 411.012
@@ -586,7 +587,7 @@ a) auf Beginn des 2. Semesters in die nächste Primarklasse überzutreten;
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -637,7 +638,7 @@ wenn der Schüler
 4 Abgeändert durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Februar 2017).
 5 Abgeändert durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Februar 2017).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 11
 
 a)
@@ -705,7 +706,7 @@ auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 Verhältnis zur
 Urlaubsgewährung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -747,7 +748,7 @@ Das Schulamt kann Lehrpersonen im Sinne der Qualitätssicherung zu Fortbildungsv
 6 Aufgehoben durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Februar 2017).
 7 Angefügt (Abs. 4) durch LdsKB vom 27. September 2006.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 13
 
 411.012
@@ -808,7 +809,7 @@ vom 22. Juni 2011. Abs. 1 und Abs. 2 geändert durch LdsKB vom 23. Oktober 2013.
 
 Anrechenbarkeit
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -869,7 +870,7 @@ Durch eine befristete, besoldete Freistellung von Lehrpersonen mit längerer Unt
 2 Angefügt (Abs. 3) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 2) durch LdsKB vom
 30. März 2011. Abgeändert (Abs. 1 und 2) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 15
 
 411.012
@@ -927,7 +928,7 @@ Schulgemeinde an den Spesen richtet sich nach Art. 33 dieses Beschlusses.
 
 Finanzielle Rahmenbedingungen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -983,7 +984,7 @@ welche sporadisch und nach Bedarf durchgeführt werden.
 Die definitive Anmeldung mit den entsprechenden Abmachungen erfolgt nach Abschluss der Startveranstaltung.
 1 Abgeändert (Abs. 1 und 2) durch LdsKB vom 20. Januar 2016 (Inkrafttreten: 1. Februar 2016).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 17
 
 411.012
@@ -1030,14 +1031,13 @@ Auf Wunsch hat der Projektleiter einen ablehnenden Entscheid schriftlich zu begr
 
 Anerkennung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
 18
 
 D. Zeugnisse
-
 I. Zeugnisreglement für die Primarschule
 Art. 451
 Zeugnis
@@ -1088,7 +1088,7 @@ Schrift
 
 1 Abgeändert (Abs. 2) durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 19
 
 411.012
@@ -1136,7 +1136,7 @@ Die mit *bezeichneten Fächer werden nicht benotet. Es erfolgt der Vermerk: "Bes
 
 1 Eingefügt durch LdsKB vom 15. Dezember 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -1199,7 +1199,7 @@ Wer in der 2. bis 5. Primarklasse im 2. Semester den geforderten Notenschnitt vo
 2 Ergänzt (Abs. 2) durch LdsKB vom 7. Dezember 2005. Abgeändert (Abs. 3) durch LdsKB vom
 16. Januar 2008. Eingefügt (Abs. 5) durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 21
 
 411.012
@@ -1263,7 +1263,7 @@ Klassen des Gymnasiums.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -1327,7 +1327,7 @@ elterlichen Sorge mündlich oder in einem verschlossenen Brief bekanntzugeben.
 
 1 Abgeändert (Abs. 1) durch LdsKB vom 14. Dezember 2016 (Inkrafttreten: 1. Januar 2017).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 23
 
 411.012
@@ -1382,7 +1382,7 @@ Herbstferien, spätestens aber vor dem 30. November, über eine allfällige Rüc
 
 Promotionsordnung in der Sekundarschule
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -1440,13 +1440,12 @@ Zeugnis dem Schüler zuhanden der Inhaber der elterlichen Sorge zu übergeben.
 2 Abgeändert durch LdsKB vom 27. Juni 2007.
 3 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 25
 
 411.012
 
 E. Übertrittsregelungen
-
 I. Übertrittsregelung zur Aufnahme in die Abteilungen der Sekundarstufe I
 Art. 62
 1
@@ -1486,32 +1485,15 @@ und b dieses Artikels fest.
 Art. 641
 1
 
-Das Prüfungselement besteht in der Regel und zur Hauptsache aus Vergleichsarbeiten resp. Tests, die in der 4., 5., und 6. Klasse und der 1. Realklasse durchgeführt werden, sowie der Zeugnisnoten dieser und der Sekundarklassen.
-2
-
-Die Vergleichsarbeiten werden unter der Leitung des Schulamtes erstellt und ausgewertet, von den Klassenlehrkräften durchgeführt und in der Regel korrigiert.
-3
-
-Die Ergebnisse der Vergleichsarbeiten dienen den Lehrkräften für die Beurteilung,
-welche Oberstufenabteilung für das Kind die geeignete ist sowie als Kontrollinstrument für die Aufnahmekommission.
-4
-
-Für den Übertritt von der 1. Realklasse in die 1. Sekundarklasse sind die Durchschnittsnoten in den Fächern Deutsch, Englisch, Arithmetik und Geometrie massgeblich.
-
-1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
-durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
+Das Prüfungselement besteht aus den Zeugnisnoten der 4., 5. und 6. Klasse sowie
+den Real- bzw. Sekundarklassen.
 
 Prüfungselement
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+2
 
-411.012
-
-26
-
+Für den Übertritt von der 1. Realklasse in die 1. Sekundarklasse sind die Durchschnittsnoten in den Fächern Deutsch, Englisch, Arithmetik und Geometrie massgeblich.
 Art. 65
-Erfahrungselement
-
 1
 
 Das Erfahrungselement besteht aus zwei Teilen:
@@ -1521,6 +1503,18 @@ b) Beurteilung durch die aufnehmenden Lehrkräfte während der Probezeit.
 
 Im Erfahrungselement werden jene Faktoren beurteilt, welche die Langzeitleistung
 der Kinder stark beeinflussen, insbesondere Arbeitshaltung, Motivation, körperliche
+1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
+durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010). Abgeändert durch LdsKB vom
+30. August 2017 (Inkrafttreten: 1. August 2017).
+
+Erfahrungselement
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+
+411.012
+
+26
+
 und psychische Leistungsfähigkeit, Frustrationstoleranz, Durchhaltevermögen und
 Sozialverhalten.
 Art. 661
@@ -1550,23 +1544,11 @@ Zuständigkeiten
 1
 
 Die Lehrkräfte der abgebenden Schulen:
-– führen in ihren Klassen die Vergleichsarbeiten und Tests durch und korrigieren
-diese in Absprache mit dem Schulamt in der Regel selbst;
 – führen je in der 5. und 6. Primarklasse (resp. 1. Real- und Sekundarklasse) Elterngespräche durch, in denen sie die Inhaber der elterlichen Sorge über die
 Leistungen des Kindes orientieren und ihre Empfehlung für den Übertritt in die
 Sekundarstufe l und die Schule mit höheren Anforderungen innerhalb der Sekundarstufe I begründen;
 – geben die definitive Empfehlung aufgrund der Prüfungsergebnisse und der Erfahrungswerte per 14. März an die Aufnahmekommission ab. Vorgängig sind
 die Inhaber der elterlichen Sorge zu orientieren. Diese bestätigen die Kenntnisnahme durch ihre Unterschrift. Die Inhaber der elterlichen Sorge haben die
-
-1 Abgeändert (Abs. 2 lit. b und Abs. 3) sowie eingefügt (Abs. 4) durch LdsKB vom 2. September 2015.
-2 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 3) durch
-LdsKB vom 6. Dezember 2011.
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-27
-
-411.012
-
 Möglichkeit, auf diesem Bogen oder anschliessend schriftlich eine andere Meinung an die Aufnahmekommission zu melden.
 2
 
@@ -1575,9 +1557,25 @@ Die Lehrkräfte der abnehmenden Stufe:
 – führen in der Probezeit einen Elternabend durch;
 – leiten die Schüler zu stufengerechten Lerntechniken und zur Selbständigkeit
 an;
-– melden vor dem Ende des 1. Semesters der Aufnahmekommission jene Schüler, die den erforderlichen Notendurchschnitt nicht erreicht haben und geben ihre Empfehlung ab;
-– informieren bei einem Übertritt in eine andere Abteilung die entsprechenden
+
+1 Abgeändert (Abs. 2 lit. b und Abs. 3) sowie eingefügt (Abs. 4) durch LdsKB vom 2. September 2015.
+2 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Abs. 3) durch
+LdsKB vom 6. Dezember 2011. Aufgehoben (Abs. 1, 1.Lemma und Abs. 4, 2. Lemma) durch LdsKB
+vom 30. August 2017 (Inkrafttreten: 1. August 2017).
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+27
+
+–
+
+–
+
+411.012
+
+melden vor dem Ende des 1. Semesters der Aufnahmekommission jene Schüler, die den erforderlichen Notendurchschnitt nicht erreicht haben und geben ihre Empfehlung ab;
+informieren bei einem Übertritt in eine andere Abteilung die entsprechenden
 Lehrkräfte mit der Dokumentation über die bisherigen Leistungen.
+
 3
 
 Die Aufnahmekommission des inneren Landesteils entscheidet aufgrund der Empfehlungen durch die abgebenden Lehrkräfte durch Verfügung:
@@ -1587,7 +1585,6 @@ Die Aufnahmekommission des inneren Landesteils entscheidet aufgrund der Empfehlu
 
 Das Schulamt:
 – überwacht das Übertrittsverfahren, insbesondere die Einhaltung der Grenzwerte sowie den Erfolg der Schüler in den weiterführenden Schulen und in der Berufsausbildung;
-– organisiert die Vergleichsarbeiten und Tests und wertet sie zuhanden der Lehrkräfte aus;
 – berichtet der Landesschulkommission alljährlich bis Ende Februar über den
 Verlauf des Übertrittsverfahrens und der Probezeit;
 – führt jährlich Informationsveranstaltungen für die Eltern, soweit notwendig für
@@ -1607,25 +1604,24 @@ Die Aufnahmekommission des inneren Landesteils besteht aus:
 der Realschule, der Sekundarschule und des Gymnasiums;
 – je zwei Vertretern der Schulgemeinde Appenzell und der Schulrätekonferenz
 der Landschulgemeinden des inneren Landesteils;
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-411.012
-
-–
-
-28
-
-sowie einem Vertreter des Erziehungsdepartementes (nachfolgend Departement genannt).
+– sowie einem Vertreter des Erziehungsdepartementes (nachfolgend Departement genannt).
 Art. 681
-
-Probezeit
-
 1
 
 Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende
 Lehrkraft in eine Abteilung mit erhöhten Anforderungen aufgenommen wurde, hat
 eine Probezeit von einem Semester zu absolvieren.
+
+1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
+
+Probezeit
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+
+411.012
+
+28
+
 Die Probezeit gilt als bestanden, wenn der Schüler im Durchschnitt der Prüfungsfächer die Note 4 erreicht hat.
 Die Durchschnittsnote wird ermittelt:
 Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik + 2 x
@@ -1660,27 +1656,26 @@ wenn sie keine gleichartige Schule besuchten. Dabei ist eine Probezeit anzusetze
 
 Von diesem Übertrittsverfahren sind in der Regel Primar- und Realschüler aus dem
 Kanton Appenzell I.Rh. ausgeschlossen.
+II. Übertrittsregelung für die Schulgemeinde Oberegg zur Aufnahme in die Abteilungen der Sekundarstufe l1
+Art. 69a
+Geltungsbereich
 
-1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
+Die Bestimmungen dieses Abschnittes gelten für die Sekundarschule Oberegg, solange die Schulgemeinde Oberegg eine integrierte Sekundarschule führt.
+Art. 69b
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Grundsätzliches
+
+Die integrierte Sekundarschule von Oberegg hat den Schülern in ihren individuellen
+Fähigkeiten so gerecht zu werden, dass optimale Voraussetzungen für die nachfolgenden Ausbildungsstufen gegeben sind.
+1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007. Titel abgeändert durch LdsKB vom
+12. März 2013.
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
 29
 
 411.012
 
-II. Übertrittsregelung für die Schulgemeinde Oberegg zur Aufnahme in die Abteilungen der Sekundarstufe l1
-Art. 69a
-Die Bestimmungen dieses Abschnittes gelten für die Sekundarschule Oberegg, solange die Schulgemeinde Oberegg eine integrierte Sekundarschule führt.
-
-Geltungsbereich
-
-Art. 69b
-Die integrierte Sekundarschule von Oberegg hat den Schülern in ihren individuellen
-Fähigkeiten so gerecht zu werden, dass optimale Voraussetzungen für die nachfolgenden Ausbildungsstufen gegeben sind.
-
-Grundsätzliches
-
-Art. 69c2
+Art. 69c1
 1
 
 Die Primarlehrkräfte reichen zur Einteilung der Schüler in die Stammklassen den
@@ -1696,7 +1691,7 @@ die Stammklassen
 Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie der folgenden zusätzlichen Kriterien:
 a) Belegung von Wahlfächern;
 b) Machbarkeit des Stundenplanes.
-Art. 69d3
+Art. 69d2
 Die Primarlehrkräfte reichen dem Schulrat nach Rücksprache mit den Inhabern der
 elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus, bzw. in das Gymnasium Appenzell ein. Dabei berücksichtigen sie:
 a) das gesamte Leistungsvermögen während der vergangenen zwei Semester im
@@ -1706,43 +1701,45 @@ c) den Lernwillen und das Durchhaltevermögen;
 d) das Lerntempo und
 e) die geistige Beweglichkeit.
 
-1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007. Titel abgeändert durch LdsKB vom
-12. März 2013.
-2 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
-LdsKB vom 12. März 2013.
-
 Zuteilungen in
 die Leistungsniveaus und in
 das Gymnasium
 Appenzell
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-411.012
-
-30
-
-Art. 69e1
-Entscheid
-
+Art. 69e3
 1
 
 Der Schulrat nimmt die Einteilung in die Stammklassen und Niveaugruppen vor
 und teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich mit.
+
+Entscheid
+
 2
 
 Beim Entscheid über die Zuweisung an das Gymnasium Appenzell zieht er den
 Rektor und den Leiter des Schulamtes beratend bei.
 Art. 69f
-Umstufungen
-
 1
 
 Der Wechsel der Niveaugruppe ist grundsätzlich während der gesamten Schulzeit
 durch die Sekundarlehrkräfte möglich. Sie entscheiden:
 a) auf begründetes Gesuch der Inhaber der elterlichen Sorge oder
 b) aufgrund der Fachleistung und des Arbeits- und Lernverhaltens des Schülers.
+
+1 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
+LdsKB vom 12. März 2013.
+3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
+LdsKB vom 12. März 2013.
+
+Umstufungen
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+
+411.012
+
+30
+
 2
 
 Ein Wechsel in ein höheres Niveau setzt gute bis sehr gute Leistungen über längere Zeit im aktuellen Niveau voraus.
@@ -1754,8 +1751,8 @@ Als Umstufungstermine gelten:
 Mitte November
 Ende des ersten Schulsemesters
 Ende des Schuljahres.
-III. Gemeinsame Bestimmungen2
-Art. 69g3
+III. Gemeinsame Bestimmungen1
+Art. 69g2
 Übertritt innerhalb der Sekundarstufe I
 
 1
@@ -1766,28 +1763,26 @@ ist, im höheren Schultyp wiederholt wird.
 
 Von der 2. Sekundarklasse kann nach erfolgreich bestandener Aufnahmeprüfung
 in die 3. Klasse des Gymnasiums gewechselt werden.
+F. Schulversuche3
 
-1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
-LdsKB vom 12. März 2013.
-2 Titel eingefügt durch LdsKB vom 30. März 2011.
-3 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
+Art. 704
+Bewilligung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Die Beschlüsse der Landesschulkommission betreffend die Bewilligung von Schulversuchen werden als Anhänge zu diesem Beschluss veröffentlicht.
+
+1 Titel eingefügt durch LdsKB vom 30. März 2011.
+2 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
+3 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember 2005.
+4 Eingefügt durch LdsKB vom 7. Dezember 2005.
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
 31
 
 411.012
 
-F. Schulversuche1
-
-Art. 702
-Die Beschlüsse der Landesschulkommission betreffend die Bewilligung von Schulversuchen werden als Anhänge zu diesem Beschluss veröffentlicht.
-
-Bewilligung
-
-G. Organisatorisches3
-
+G. Organisatorisches1
 I. Allgemeines
-Art. 714
+Art. 712
 1
 
 Die Unterrichtspräsenz im Kindergarten beträgt:
@@ -1820,26 +1815,13 @@ Art. 73
 
 Die Lehrkräfte reichen die Stundenpläne für das neue Schuljahr spätestens bis
 zum 10. Juni an das Schulamt zur Prüfung ein.
-2
-
-Die Inhaber der elterlichen Sorge erhalten die Stundenpläne für das neue Schuljahr spätestens zusammen mit dem Zeugnis des abgelaufenen zweiten Schulsemesters durch die Lehrkraft.
-
-1 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember 2005.
-2 Eingefügt durch LdsKB vom 7. Dezember 2005.
-3 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
-4 Abgeändert durch LdsKB vom 16. Dezember 2015 (Inkrafttreten: 1. August 2016).
 
 Stundenplanabgabe
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+2
 
-411.012
-
-32
-
+Die Inhaber der elterlichen Sorge erhalten die Stundenpläne für das neue Schuljahr spätestens zusammen mit dem Zeugnis des abgelaufenen zweiten Schulsemesters durch die Lehrkraft.
 Art. 74
-Wohnsitzwechsel
-
 1
 
 Wechselt ein Kind den Wohn- resp. den Schulort, hat die Lehrkraft bzw. das
@@ -1850,6 +1832,18 @@ Schulpräsidium des neuen Wohnortes über den Wohnsitzwechsel zu informieren.
 
 Zieht ein Kind von auswärts in eine Schulgemeinde des Kantons Appenzell I.Rh.,
 erhalten der Schulrat und das Schulamt durch die Einwohnerkontrolle entsprechende Mitteilung.
+
+1 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
+2 Abgeändert durch LdsKB vom 16. Dezember 2015 (Inkrafttreten: 1. August 2016).
+
+Wohnsitzwechsel
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+
+411.012
+
+32
+
 II. Lehrpläne und Lehrmittel
 Art. 75
 Lehrpläne
@@ -1901,21 +1895,18 @@ Kantons abgegeben:
 – Schülerausweise bei Wohnortswechsel,
 – Formulare und Merkblätter der Schuldienste,
 – gesetzliche Erlasse,
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-33
-
-–
-
-411.012
-
-Lehrpläne.
-
+– Lehrpläne.
 4
 
 Folgende Drucksachen werden den Schulgemeinden verrechnet, wie:
 – Unterrichtshefte,
 – Schulzahnpflegehefte.
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+33
+
+411.012
+
 Art. 791
 Die Lehrmittel sind mit Ausnahme von Einweglehrmitteln drei bis vier Jahre lang zu
 verwenden.
@@ -1948,6 +1939,9 @@ Art. 813
 
 Berufserkundungstage dienen den Schülern zur Orientierung und für erste
 Kontakte mit der Berufswelt.
+
+Begriffe und Ziele
+
 2
 
 Das Berufswahlpraktikum (Schnupperlehre) ist ein wichtiges Mittel für den
@@ -1955,32 +1949,34 @@ Lehrstellenentscheid. Die Schüler erhalten Gelegenheit, durch praktische Arbeit
 eigenes Erleben ihre Vorstellungen von einem Beruf und einer Lehrstelle zu
 überprüfen. Der Lehrbetrieb soll dadurch die Persönlichkeit, die Arbeitsweise und
 das Verhalten der Schüler kennenlernen.
-
-1 Abgeändert (lit. b) durch LdsKB vom 5. November 2008.
-2 Eingefügt durch LdsKB vom 30. August 2006.
-3 Abgeändert durch LdsKB vom 21. Januar 2015.
-
-Begriffe und Ziele
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
-
-411.012
-
-34
-
-Art. 821
-Anstoss zum
-Berufswahlpraktikum
-
+Art. 824
 Das Berufswahlpraktikum ist in der Regel koordiniert mit dem Berufswahlkonzept
 der Oberstufe und kommt zustande auf Initiative
 a) des Schülers bzw. des Inhabers der elterlichen Sorge,
-b) der Klassenlehrperson bei obligatorischen Berufswahlpraktika während der
+1 Abgeändert (lit. b) durch LdsKB vom 5. November 2008.
+2 Eingefügt durch LdsKB vom 30. August 2006.
+3 Abgeändert durch LdsKB vom 21. Januar 2015.
+4 Abgeändert durch LdsKB vom 21. Januar 2015.
+
+Anstoss zum
+Berufswahlpraktikum
+
+Gesetzessammlung Appenzell I. Rh. – August 2017
+
+411.012
+
+b)
+c)
+d)
+
+34
+
+der Klassenlehrperson bei obligatorischen Berufswahlpraktika während der
 Schulzeit,
-c) der Berufsberatungsperson im Rahmen des Case Management Berufsbildung
+der Berufsberatungsperson im Rahmen des Case Management Berufsbildung
 oder
-d) des Lehrbetriebes.
-Art. 832
+des Lehrbetriebes.
+Art. 831
 
 Mindestalter und
 Höchstdauer
@@ -1988,7 +1984,7 @@ Höchstdauer
 Gemäss Art. 11 lit. b der Verordnung 5 zum Arbeitsgesetz dürfen schulpflichtige
 Jugendliche ab 13 Jahren ein Berufswahlpraktikum absolvieren. Die Dauer eines
 einzelnen Berufswahlpraktikums ist auf zwei Wochen begrenzt.
-Art. 843
+Art. 842
 
 Durchführung
 
@@ -2009,8 +2005,8 @@ Das Amt für Berufsbildung und Berufsberatung unterstützt den Berufswahlprozess
 
 Dem Amt für Berufsbildung und Berufsberatung sind neue Richtlinien oder
 Anpassungen vorzulegen.
-Art. 854
-Art. 865
+Art. 853
+Art. 864
 Gestaltung des
 Berufswahlpraktikums
 
@@ -2026,24 +2022,21 @@ Die Ausgestaltung ist grundsätzlich Sache des Lehrbetriebes.
 
 Schüler, welche während der Schulzeit ein Berufspraktikum besuchen, müssen
 dieses gemäss den Vorgaben der Schule dokumentieren.
+Art. 87
+Versicherungsschutz
+
+Gemäss Art. 1a Abs. 1 der Verordnung über die Unfallversicherung vom 20. Dezember 1982 (UVV) sind Personen, die zur Abklärung der Berufswahl bei einem Arbeitgeber tätig sind, für die Dauer dieser Tätigkeit obligatorisch versichert.
 1 Abgeändert durch LdsKB vom 21. Januar 2015.
 2 Abgeändert durch LdsKB vom 21. Januar 2015.
-3 Abgeändert durch LdsKB vom 21. Januar 2015.
-4 Aufgehoben durch LdsKB vom 21. Januar 2015.
-5 Abgeändert durch LdsKB vom 21. Januar 2015.
+3 Aufgehoben durch LdsKB vom 21. Januar 2015.
+4 Abgeändert durch LdsKB vom 21. Januar 2015.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 35
 
 411.012
 
-Art. 87
-Gemäss Art. 1a Abs. 1 der Verordnung über die Unfallversicherung vom 20. Dezember 1982 (UVV) sind Personen, die zur Abklärung der Berufswahl bei einem Arbeitgeber tätig sind, für die Dauer dieser Tätigkeit obligatorisch versichert.
-
-Versicherungsschutz
-
 H. Urlaubsregelungen1
-
 I. Ferienplan/Urlaubstage
 Art. 88
 Der Ferienplan wird auf der Grundlage von Art. 43 SchG jeweils zwei Jahre im Voraus durch das Departement erstellt, bei den Schulräten in Vernehmlassung gegeben und anschliessend durch die Landesschulkommission festgelegt.
@@ -2062,13 +2055,11 @@ versehen sein.
 3
 
 Als schulfrei gelten auf jeden Fall:
-
--
-
 kirchliche Feiertage im Kanton, in einem Landesteil oder in einer Schulgemeinde
 örtlicher Kilbimontag (für Brülisau, Schwende, Steinegg, Eggerstanden, Meistersrüte, Haslen und Schlatt gilt der Kilbimontag von Appenzell)
 Nachmittag des Schmutzigen Donnerstags
 Freitag nach Auffahrt
+-
 
 4
 
@@ -2084,7 +2075,7 @@ Längere Abwesenheiten kann nur der Schulrat unter Bekanntgabe an die Landesschu
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -2140,7 +2131,7 @@ Schulbesuch Verantwortlichen sofort schriftlich. Bei weiteren unentschuldigten A
 1 Eingefügt durch LdsKB vom 22. Juni 2011.
 2 Abgeändert durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 37
 
 411.012
@@ -2157,7 +2148,6 @@ Aufsicht
 
 Der Schulrat kann die Handhabung des Absenzenwesens seinem Präsidenten, einem andern Mitglied oder einer Kommission gemäss Art. 66 SchG übertragen.
 I. Finanzen2
-
 I. Härtefallbeiträge
 Art. 943
 An aktive Schulgemeinden kann ein Härtefallbeitrag ausgerichtet werden, sofern die
@@ -2188,7 +2178,7 @@ Gesuche um Härtefallbeiträge sind jeweils schriftlich unter Beilage der letzte
 
 Gesuchstellung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -2238,7 +2228,7 @@ der Musikschule, welcher sie angeschlossen ist, zugesprochen.
 
 1 Aufgehoben durch LdsKB vom 25. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 39
 
 411.012
@@ -2308,7 +2298,7 @@ Durchführung von Teamentwicklungsprojekten.
 Leitungsbereiche
 und Kompetenzen für Schulleitungen
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -2355,13 +2345,12 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 41
 
 411.012
 
 Anhang I1
-
 Schulische Betreuung mit nicht pädagogisch ausgebildeten Personen
 
 Art. 1
@@ -2407,11 +2396,12 @@ Art. 5
 Die Verantwortung für die Planung, den Lernstoff, die Beurteilung der Schülerinnen
 und Schüler, Elterninformation, erzieherische Grundhaltung und Massnahmen liegt
 bei der Lehrkraft.
+
 1 Abgeändert (Nummerierung) durch LdsKB vom 28. November 2007.
 
 Verantwortlichkeit
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 
 411.012
 
@@ -2436,7 +2426,7 @@ Entschädigung
 
 Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2016
+Gesetzessammlung Appenzell I. Rh. – August 2017
 43
 
 411.012
