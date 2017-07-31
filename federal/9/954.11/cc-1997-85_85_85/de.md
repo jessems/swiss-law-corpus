@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20160801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20160801-de-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. August 2016)
+vom 2. Dezember 1996 (Stand am 1. August 2017)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -30,7 +30,7 @@ Gegenstand
 
 Diese Verordnung enthält:
 a.2 Begriffsumschreibungen (Art. 2–3);
-b.–e. …3
+b.–e.3 …
 f.4
 
 Bewilligungsvoraussetzungen für inländische Effektenhändler, einschliesslich Bestimmungen über die Geschäftsführung, die Eigenmittel, die Risikoverteilung und die Rechnungslegung sowie die Journalführungs- und
@@ -557,14 +557,8 @@ Börsenmitgliedschaft
 Der Effektenhändler meldet der FINMA jedes Jahr innert 60 Tagen nach Abschluss
 des Geschäftsjahres, bei welchen schweizerischen und ausländischen Börsen er
 Mitglied ist.
-Art. 28
 
-Erwerb und Veräusserung massgebender Beteiligungen
-(Art. 10 Abs. 2 Bst. d, Abs. 6, und Art. 35 Abs. 2 BEHG)
-
-1 Jede natürliche oder juristische Person hat der FINMA Meldung zu erstatten, bevor
-
-sie direkt oder indirekt eine massgebende Beteiligung an einem nach schweizeri25
+25
 26
 27
 
@@ -574,13 +568,24 @@ Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 Dieser Artikel ist aufgehoben. Siehe heute: das Bucheffektengesetz vom 3. Okt. 2008
 (SR 957.1).
-SR 952.02
+[1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16,
+2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363
+Anhang Ziff. 7, 2009 5279, 2011 3931, 2012 5435 5441 Anhang 6 Ziff. 2 7251 Art. 32.
+AS 2014 1269 Art. 67]. Siehe heute: die Bankenverordnung vom 30. April 2014
+(SR 952.02).
 
 Börsenverordnung
 
+Art. 28
+
 954.11
 
-schem Recht organisierten Effektenhändler erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine massgebende Beteiligung in solcher Weise vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht oder über- beziehungsweise unterschritten werden.
+Erwerb und Veräusserung massgebender Beteiligungen
+(Art. 10 Abs. 2 Bst. d, Abs. 6, und Art. 35 Abs. 2 BEHG)
+
+1 Jede natürliche oder juristische Person hat der FINMA Meldung zu erstatten, bevor
+
+sie direkt oder indirekt eine massgebende Beteiligung an einem nach schweizerischem Recht organisierten Effektenhändler erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine massgebende Beteiligung in solcher Weise vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht oder über- beziehungsweise unterschritten werden.
 2 Personen, die eine massgebende Beteiligung besitzen, müssen der FINMA eine
 
 Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch
@@ -609,26 +614,18 @@ die Bestimmungen der Bankenverordnung vom 30. April 201430 (BankV) über die
 Jahresrechnung (Art. 25–42) gelten auch für Effektenhändler.31
 2 In begründeten Einzelfällen kann die FINMA ausnahmsweise:
 
+28
+29
+30
+31
+
 a.
 
 Erleichterungen gewähren;
 
 b.
 
-Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung
-vom 29. September 2006 in kürzeren zeitlichen Abständen erstellt.
-
-3 Bei
-
-nicht dem Bankengesetz vom 8. November 1934 (BankG)32 unterstellten
-Effektenhändlern müssen die Eigenmittel mindestens einen Viertel der jährlichen
-Vollkosten betragen, wenn:
-
-28
-29
-30
-31
-32
+Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effekten-
 
 Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
 in Kraft seit 1. Jan. 2007 (AS 2006 4307).
@@ -637,7 +634,6 @@ in Kraft seit 1. Jan. 2007 (AS 2006 4307).
 SR 952.02
 Fassung gemäss Anhang 2 Ziff. 6 der Bankenverordnung vom 30. April 2014, in Kraft
 seit 1. Jan. 2015 (AS 2014 1269).
-SR 952.0
 
 9
 
@@ -645,6 +641,13 @@ SR 952.0
 
 Börsen und Effektenhandel
 
+händler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung
+vom 29. September 2006 in kürzeren zeitlichen Abständen erstellt.
+3 Bei
+
+nicht dem Bankengesetz vom 8. November 1934 (BankG)32 unterstellten
+Effektenhändlern müssen die Eigenmittel mindestens einen Viertel der jährlichen
+Vollkosten betragen, wenn:
 a.
 
 die Anforderungen nach Artikel 42 und 43 ERV33 geringer sind; und
@@ -687,6 +690,7 @@ Artikel 18 Absätze 1, 2 und 4 der Liquiditätsverordnung sind entsprechend anwe
 
 satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.40
 
+32
 33
 34
 35
@@ -698,6 +702,7 @@ satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht
 
 10
 
+SR 952.0
 SR 952.03
 Fassung gemäss Anhang 6 Ziff. 3 der Eigenmittelverordnung vom 1. Juni 2012, in Kraft
 seit 1. Jan. 2013 (AS 2012 5441).
@@ -1220,16 +1225,17 @@ von Put-Optionen im Rahmen eines bei Inkrafttreten der Änderung vom 10. April
 wenn ab Inkrafttreten die Voraussetzungen gemäss Artikel 55b Absatz 2 Buchstaben c und d eingehalten werden. Artikel 55b Absätze 3 und 4 sind anwendbar.
 Art. 58a56
 
-Übergangsbestimmung zur Änderung vom 25. November 2015
+Übergangsbestimmung zur Änderung vom 5. Juli 2017
 
-1 Die Pflichten nach den Artikeln 30 Absatz 2 sowie 31 Absätze 1 Buchstabe d und
+1 Die Pflichten nach den Artikeln 30 Absatz 2 und 31 Absätze 1 Buchstabe d und 2
 
-2 sind spätestens ab dem 1. Januar 2018 zu erfüllen.
-2 Die
+sind spätestens ab dem 1. Oktober 2018 zu erfüllen. Zwischen dem 1. Januar 2018
+und dem 30. September 2018 eingetretene Sachverhalte, welche unter diese Pflichten fallen, sind bis spätestens 31. Dezember 2018 nachführend aufzuzeichnen und
+nachzumelden.
+2 Ausländische Zweigniederlassungen von schweizerischen Effektenhändlern haben
 
-Ausnahme von der Meldepflicht nach Artikel 31 Absatz 4 kann bis zum
-31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder
-ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
+ihre Pflichten nach den Artikeln 30 Absatz 2 und 31 Absätze 1 Buchstabe d und 2
+spätestens ab dem 1. Januar 2019 zu erfüllen.
 
 54
 55
@@ -1241,14 +1247,19 @@ Die Änderungen können unter AS 1997 85 konsultiert werden.
 Fassung gemäss Ziff. I der V vom 10. April 2013, in Kraft seit 1. Mai 2013
 (AS 2013 1111).
 Eingefügt durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015 (AS 2015 5413). Fassung gemäss Ziff. II der V vom 29. Juni, 2016 in
-Kraft seit 1. Aug. 2016 (AS 2016 2703).
+25. Nov. 2015 (AS 2015 5413). Fassung gemäss Ziff. III der V vom 5. Juli 2017, in Kraft
+seit 1. Aug. 2017 (AS 2017 3715).
 
 Börsenverordnung
 
-Art. 59
-
 954.11
+
+3 Die
+
+Ausnahme von der Meldepflicht nach Artikel 31 Absatz 4 kann bis zum
+31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder
+ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
+Art. 59
 
 Inkrafttreten
 
