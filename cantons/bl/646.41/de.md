@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.41"
 title: "Verordnung für die Konferenzen der Lehrerinnen und Lehrer"
 lang: "de"
-version: "2005-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/646.41/versions/1651/show_as_json"
+version: "2017-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/646.41/versions/1653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1969"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für die Konferenzen der Lehrerinnen und Lehrer
 
-Vom 05.07.2005 (Stand 01.08.2005)
+Vom 05.07.2005 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -35,7 +35,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 3 Zeitliche Vorgaben
 
-<sup>1</sup> Für die Teilnahme an Kantonal-, Schulart- und Spezialkonferenzen stehen den Lehrerinnen und Lehrern pro Schuljahr insgesamt 3 Schulhalbtage zur Verfügung.
+<sup>1</sup> Die Kantonal-, Schulart- und Spezialkonferenzen finden ausserhalb der Unterrichtszeit der Schülerinnen und Schüler statt. \*
 
 # 2 Kantonalkonferenz
 
@@ -349,12 +349,14 @@ GS 35.0593
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 05.07.2005 | 01.08.2005 | Erlass | Erstfassung | GS 35.0593 |
+| 15.11.2016 | 01.08.2017 | § 3 Abs. 1 | geändert | GS 2016.064 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 05.07.2005 | 01.08.2005 | Erstfassung | GS 35.0593 |
+| § 3 Abs. 1 | 15.11.2016 | 01.08.2017 | geändert | GS 2016.064 |
 
 [^1]: GS 35.65, SGS 158.12
 [^2]: GS 35.65, SGS 158.12
