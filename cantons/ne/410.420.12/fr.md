@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.12"
 title: "Arrêté concernant l'enseignement à temps partiel au cours des sept premières années de la scolarité obligatoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55225/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/55226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10397"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sept premières années de la scolarité obligatoire1)
 
 Etat au
 er
-1 août 2013
+1 août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -153,20 +153,22 @@ lui permettre de continuer à travailler à temps partiel ou de présenter sa
 démission dans un délai convenu.
 Statut financier
 
-Art. 10 Les conditions légales et réglementaires concernant le statut, la
-caisse de pensions et la caisse de remplacement sont applicables au
-personnel enseignant à temps partiel.
+Art. 1010) Les conditions légales et réglementaires concernant le statut et la
+caisse de pensions sont applicables au personnel enseignant à temps partiel.
 
 8)
+
+er
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+er
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+10)
+er
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 9)
 
 2
-
-er
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
-er
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
 
 410.420.12
 CHAPITRE 5
@@ -175,11 +177,11 @@ Entrée en vigueur
 
 Art. 11 Le présent arrêté entre en vigueur le 20 août 1990. Il abroge et
 remplace l'arrêté concernant l'enseignement à mi-temps, du 19 décembre
-198310).
+198311).
 
 Application
 
-Art. 1211) Le Département de l'éducation et de la famille est chargé de son
+Art. 1212) Le Département de l'éducation et de la famille est chargé de son
 application. Les enseignants nommés à mi-temps demeurent au bénéfice de la
 situation acquise.
 
@@ -188,8 +190,8 @@ Publication
 Art. 13 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-10)
 11)
+12)
 
 RLN X 71
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
