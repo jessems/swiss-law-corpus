@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.31"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/413.31-095.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/413.31-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23081"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -432,18 +432,13 @@ Der Kanton sorgt für ein bedarfsgerechtes Angebot an vorbereitenden Kursen für
 - a. daran ein besonderes öffentliches Interesse besteht, namentlich die Bildungsangebote einem Bedürfnis der Arbeitswelt entsprechen und sie von längerfristigem Nutzen sind, und
 - b. die Kurse andernfalls nicht ausreichend angeboten würden.
 
-###### § 32[^3] Allgemeine Weiterbildung
+###### § 32[^15] Allgemeine Weiterbildung
 
 <sup>1</sup> Der Kanton kann Angebote der allgemeinen Weiterbildung führen.
 
-<sup>2</sup> Er kann Angebote Dritter mittels Leistungsvereinbarung finanziell unterstützen, wenn
-
-- a. daran ein besonderes öffentliches Interesse besteht und
-- b. die Angebote andernfalls nicht ausreichend bereitgestellt würden.
+<sup>2</sup> Die Kosten für Weiterbildungsangebote, an denen kein besonderes öffentliches Interesse besteht, müssen durch die Kursgelder vollständig gedeckt werden.
 
 <sup>3</sup> Ein besonderes öffentliches Interesse besteht insbesondere an Angeboten, die der Integration von Personen in die Berufs- und Arbeitswelt und die Gesellschaft dienen oder aus andern Gründen von erheblicher gesellschaftlicher Bedeutung sind.
-
-<sup>4</sup> Die Kosten für Weiterbildungsangebote staatlicher Schulen, an denen kein besonderes öffentliches Interesse gemäss Abs. 3 besteht, müssen durch die Kursgelder vollständig gedeckt werden.
 
 ###### § 33[^3] Massnahmen
 
@@ -457,7 +452,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 <sup>2</sup> Der Kanton stellt ein bedarfsgerechtes regionales Angebot an Beratung und Information sicher.
 
-###### § 34a[^15] Gemeindebeiträge
+###### § 34a[^16] Gemeindebeiträge
 
 <sup>1</sup> Die Gemeinden tragen 40% der Kosten des Kantons für die Durchführung der Berufs-, Studien- und Laufbahnberatung gemäss § 34. Ausgenommen ist die Stadt Zürich, sofern und soweit sie diese Leistungen auf der Grundlage einer Leistungsvereinbarung selbstständig erbringt.
 
@@ -465,7 +460,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 <sup>3</sup> Die Verordnung regelt die Einzelheiten der Ermittlung der Gemeindebeiträge und das Verfahren.
 
-###### § 34b[^15] Kostenanteil an die Stadt Zürich
+###### § 34b[^16] Kostenanteil an die Stadt Zürich
 
 <sup>1</sup> Der Kanton richtet der Stadt Zürich bei selbstständiger Erfüllung der Aufgaben gemäss § 34 einen Kostenanteil aus.
 
@@ -477,7 +472,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 ## A. Leistungsvereinbarungen
 
-###### § 35[^16] Inhalt
+###### § 35[^17] Inhalt
 
 <sup>1</sup> Die Direktion schliesst Leistungsvereinbarungen nach diesem Gesetz ab. Diese regeln:
 
@@ -508,23 +503,23 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 ###### § 37 Subventionen
 
-<sup>1</sup> Der Kanton kann Subventionen bis zu 75% der anrechenbaren Aufwendungen leisten für:[^16]
+<sup>1</sup> Der Kanton kann Subventionen bis zu 75% der anrechenbaren Aufwendungen leisten für:[^17]
 
 - a. vorbereitende Kurse für die eidgenössischen Berufsprüfungen und die eidgenössischen höheren Fachprüfungen gemäss § 27,
 - b. Bildungsgänge an höheren Fachschulen und Nachdiplomstudien gemäss § 28,
-- c. die Weiterbildung gemäss §§ 31 Abs. 2 und 32 Abs. 2 sowie Massnahmen gemäss § 33,
+- c. [^15] die berufsorientierte Weiterbildung gemäss § 31 Abs. 2 sowie Massnahmen gemäss § 33,
 - d. Angebote, Projekte und Dienstleistungen zur Entwicklung und Förderung der Berufsbildung und für weitere Bildungsmassnahmen,
 - e. Organisationen und Einrichtungen für die interkantonale Koordination der Berufsbildung.
 
 <sup>2</sup> Übersteigt das nach Ausrichtung von Kostenanteilen verbleibende Defizit für Bildungsangebote gemäss § 36 Abs. 2 lit. b und c die zumutbare Eigenleistung des Bildungsanbieters, kann der Kanton das Defizit teilweise oder ganz übernehmen, wenn für das Angebot ein besonderes öffentliches Interesse besteht.[^3]
 
-###### § 38[^16] Beiträge an Investitionen
+###### § 38[^17] Beiträge an Investitionen
 
 <sup>1</sup> Der Regierungsrat kann in besonderen Fällen Investitionsbeiträge für bauliche Massnahmen an nichtkantonalen Schulen beschliessen, insbesondere wenn auf Grund bereits geleisteter Investitionsbeiträge eine Zweckbindung gemäss Abs. 2 besteht.
 
 <sup>2</sup> Beteiligt sich der Kanton massgeblich an den Investitionskosten, erfolgt dies unter der Auflage, dass das Gebäude oder die Anlage in der Regel während 25 Jahren zweckgemäss verwendet wird.
 
-###### § 39[^16] Beiträge an ausserkantonale Bildungsangebote
+###### § 39[^17] Beiträge an ausserkantonale Bildungsangebote
 
 Nehmen Personen Ausbildungsangebote wahr, die ausserhalb des Kantons angeboten werden, kann der Kanton unter folgenden Voraussetzungen Beiträge ausrichten:
 
@@ -539,7 +534,7 @@ Ausbildungseinrichtungen, die um Staatsbeiträge ersuchen, gewähren Einblick in
 
 ## C. Gebühren, Schul- und Kursgelder
 
-###### § 41[^16] Grundsatz
+###### § 41[^17] Grundsatz
 
 <sup>1</sup> Sofern die Gesetzgebung des Bundes über die Berufsbildung oder interkantonale Vereinbarungen keine Gebührenfreiheit vorsehen, erheben der Kanton und von ihm beauftragte Dritte Gebühren für Zulassungs-, Anerkennungs-, Bewilligungs- und Qualifikationsverfahren, für Verfahren zur Feststellung der Gleichwertigkeit nicht formalisierter Bildung und für das Ausstellen von Ausweisen und Diplomen.
 
@@ -547,17 +542,17 @@ Ausbildungseinrichtungen, die um Staatsbeiträge ersuchen, gewähren Einblick in
 
 <sup>3</sup> Die Kosten für die persönlichen Lehrmittel, für Unterrichtsmaterialien sowie für Studienwochen, Exkursionen und persönliche Zertifikate gehen zu Lasten der Lernenden.
 
-<sup>4</sup> Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen, können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV[^17]).
+<sup>4</sup> Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen, können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV[^18]).
 
 <sup>5</sup> Für unbegründetes Fernbleiben oder Zurücktreten von Prüfungen gemäss Abs. 4 kann eine Gebühr erhoben werden.
 
-###### § 42[^16] Gebühren für die Berufs-, Studien- und Laufbahnberatung
+###### § 42[^17] Gebühren für die Berufs-, Studien- und Laufbahnberatung
 
 <sup>1</sup> Für die Leistungen der Berufs-, Studien- und Laufbahnberatung werden Gebühren von Fr. 50 bis 300 je Stunde für Beratung und die Durchführung von Tests erhoben. Die Verordnung regelt die Ausnahmen.
 
 <sup>2</sup> Die Beratung von Personen bis zum vollendeten 20. Altersjahr sowie die Selbstinformation in den Berufsinformationszentren sind unentgeltlich.
 
-###### § 43[^16] Schul- und Kursgelder
+###### § 43[^17] Schul- und Kursgelder
 
 <sup>1</sup> Der Kanton und Dritte erheben für folgende, von ihm bzw. in seinem Auftrag angebotenen Ausbildungen Schul- oder Kursgelder:
 
@@ -617,20 +612,20 @@ Spricht eine Behörde gestützt auf Art. 62 oder 63 BBG eine Strafe aus, meldet 
 Folgende Gesetze werden aufgehoben:
 
 - a. [^3] Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987,
-- b. [^18][^16] Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
+- b. [^19][^17] Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
 
 ###### § 50[^3] Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Staatsbeitragsgesetz vom 1. April 1990[^19]: . . .[^20]
-- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^21]: . . .[^20]
-- c. Gesetz über das Arbeitsverhältnis des Staatspersonals vom 27. September 1998[^22]: . . .[^20]
-- d. [^10] Volksschulgesetz vom 7. Februar 2005[^23]: . . .[^20]
-- e. [^10] Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986[^24]: . . .[^20]
-- f. Jugendhilfegesetz vom 14. Juni 1981[^25]: . . .[^20]
+- a. Staatsbeitragsgesetz vom 1. April 1990[^20]: . . .[^21]
+- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^22]: . . .[^21]
+- c. Gesetz über das Arbeitsverhältnis des Staatspersonals vom 27. September 1998[^23]: . . .[^21]
+- d. [^10] Volksschulgesetz vom 7. Februar 2005[^24]: . . .[^21]
+- e. [^10] Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986[^25]: . . .[^21]
+- f. Jugendhilfegesetz vom 14. Juni 1981[^26]: . . .[^21]
 
-###### § 51[^16] Übergangsbestimmung
+###### § 51[^17] Übergangsbestimmung
 
 Anordnungen über Staatsbeiträge, die in Anwendung des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987 ergangen sind, bleiben in Kraft, sofern sie nicht unter Vorbehalt des neuen Rechts ausgesprochen wurden.
 
@@ -648,14 +643,15 @@ Anordnungen über Staatsbeiträge, die in Anwendung des Einführungsgesetzes zum
 [^12]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
 [^13]: Inkrafttreten: 1. Januar 2011 (OS 66, 1).
 [^14]: LS 836.1; heute: Einführungsgesetz zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 2009.
-[^15]: Eingefügt durch Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66, 991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
-[^16]: Inkrafttreten: 1. Januar 2011 (OS 65, 912).
-[^17]: SR 412.101.
-[^18]: Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie 8–15 des Gesetzes über die Trägerschaft der Berufsschulen.
-[^19]: LS 132.2.
-[^20]: Text siehe OS 64, 195.
-[^21]: LS 175.2.
-[^22]: LS 177.10.
-[^23]: LS 412.100.
-[^24]: LS 413.41.
-[^25]: LS 852.1.
+[^15]: Fassung gemäss G vom 23. Januar 2017 (OS 72, 383; ABl 2016-07-08). In Kraft seit 1. August 2017.
+[^16]: Eingefügt durch Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66, 991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
+[^17]: Inkrafttreten: 1. Januar 2011 (OS 65, 912).
+[^18]: SR 412.101.
+[^19]: Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie 8–15 des Gesetzes über die Trägerschaft der Berufsschulen.
+[^20]: LS 132.2.
+[^21]: Text siehe OS 64, 195.
+[^22]: LS 175.2.
+[^23]: LS 177.10.
+[^24]: LS 412.100.
+[^25]: LS 413.41.
+[^26]: LS 852.1.
