@@ -3,1384 +3,766 @@ jurisdiction: "NW"
 number: "132.2"
 title: "Gesetz über die politischen Rechte im Kanton"
 lang: "de"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/68242/de"
+version: "2017-08-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/132.2/versions/614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13308"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.2
-Gesetz
-über die politischen Rechte im Kanton
-(Wahl- und Abstimmungsgesetz, WAG)17
-vom 26. März 19971
 
-De r Landrat vo n Nid wa ld en,
+Gesetz<br>über die politischen Rechte im Kanton \*
+
+(Wahl- und Abstimmungsgesetz, WAG)
+
+vom 26.03.1997 (Stand 01.08.2017)
+
+Der Landrat von Nidwalden,
+
 gestützt auf Art. 60 der Kantonsverfassung,
-b e sch li e s st:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+beschliesst:
 
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Stimm- und Wahlrecht
+###### Art. 1 Stimm- und Wahlrecht
 
-Stimm- und wahlberechtigt ist, wer gemäss der Kantonsverfassung
-das Aktivbürgerrecht besitzt und im Stimmregister eingetragen ist.
-1
+<sup>1</sup> Stimm- und wahlberechtigt ist, wer gemäss der Kantonsverfassung das Aktivbürgerrecht besitzt und im Stimmregister eingetragen ist. \*
 
-Vom Stimm- und Wahlrecht ausgeschlossen ist, wer wegen dauernder Urteilsunfähigkeit:
-1. unter umfassender Beistandschaft steht; oder
-2. durch eine vorsorgebeauftragte Person vertreten ist.17
-2
+<sup>2</sup> Vom Stimm- und Wahlrecht ausgeschlossen ist, wer wegen dauernder Urteilsunfähigkeit:
 
-Art. 2
+- 1. unter umfassender Beistandschaft steht; oder
+- 2. durch eine vorsorgebeauftragte Person vertreten ist.
 
-Stimmregister
+###### Art. 2 Stimmregister
 
-Die Stimmberechtigten sind am Wohnsitz in das Stimmregister einzutragen.
-1
+<sup>1</sup> Die Stimmberechtigten sind am Wohnsitz in das Stimmregister einzutragen.
 
-Eintragungen ins Stimmregister sind jeweils spätestens bis fünf Tage
-vor dem Abstimmungstag zulässig.
-2
+<sup>2</sup> Eintragungen ins Stimmregister sind jeweils spätestens bis fünf Tage vor dem Abstimmungstag zulässig.
 
-Das Stimmregister liegt vom Zeitpunkt des Versandes des Stimmmaterials bis zum Freitag nach dem Abstimmungstag bei der Gemeindekanzlei auf; es kann von jeder stimmberechtigten Person eingesehen
-werden.
-3
+<sup>3</sup> Das Stimmregister liegt vom Zeitpunkt des Versandes des Stimmmaterials bis zum Freitag nach dem Abstimmungstag bei der Gemeindekanzlei auf; es kann von jeder stimmberechtigten Person eingesehen werden.
 
-Art. 3
+###### Art. 3 Stimmabgabe
 
-Stimmabgabe
-
-Die Stimmberechtigten üben ihr Stimm- und Wahlrecht in den Politischen Gemeinden aus.
-1
-
-Stand: 1. September 2015
-
-1
-
-132.2
-2
-
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Die Stimmberechtigten üben ihr Stimm- und Wahlrecht in den Politischen Gemeinden aus.
 
 Sie können ihre Stimme persönlich an der Urne oder brieflich abgeben.
 
-Art. 4
+###### Art. 4 \* Fristen
 
-Fristen
+<sup>1</sup> Die Frist ist eingehalten, wenn die Eingabe am letzten Tag der Frist bis 12.00 Uhr beim kantonalen Abstimmungsbüro eingetroffen ist.
 
-Für die Berechnung der Fristen wird der Tag der Veröffentlichung
-nicht mitgezählt.
-1
+<sup>2</sup> Für die Berechnung der Fristen wird der Tag der Veröffentlichung nicht mitgezählt.
 
-Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen
-Ruhetag gemäss dem Ruhetagsgesetz2 oder einen arbeitsfreien Tag
-gemäss Abs. 4, endigt sie am nächstfolgenden Werktag.
-2
+<sup>3</sup> Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen Ruhetag gemäss dem Ruhetagsgesetz[^1] oder einen arbeitsfreien Tag gemäss Abs. 4, endigt sie am nächstfolgenden Werktag.
 
-Die Frist ist eingehalten, wenn die Eingabe am letzten Tag der Frist
-bis 12.00 Uhr beim kantonalen Abstimmungsbüro eingetroffen ist.16
-3
+<sup>4</sup> Als arbeitsfreie Tage gelten: Berchtoldstag, Ostermontag, Pfingstmontag und Stefanstag.
 
-Als arbeitsfreie Tage gelten: Berchtoldstag, Ostermontag, Pfingstmontag, Nationalfeiertag4 und Stefanstag.
-4
+###### Art. 5 Unentgeltlichkeit
 
-Art. 5
+<sup>1</sup> Für Amtshandlungen im Zusammenhang mit Wahlen und Abstimmungen dürfen keine Gebühren erhoben werden.
 
-Unentgeltlichkeit
+<sup>2</sup> Bei mutwilliger oder trölerischer Beschwerdeführung kann jedoch das Verfassungsgericht Gebühren und Kosten erheben sowie der obsiegenden Partei eine Prozessentschädigung zusprechen.
 
-Für Amtshandlungen im Zusammenhang mit Wahlen und Abstimmungen dürfen keine Gebühren erhoben werden.
-1
+###### Art. 6 Kostentragung
 
-Bei mutwilliger oder trölerischer Beschwerdeführung kann jedoch das
-Verfassungsgericht Gebühren und Kosten erheben sowie der obsiegenden Partei eine Prozessentschädigung zusprechen.
-2
+<sup>1</sup> Die Gemeinden tragen die Kosten der Führung des Stimmregisters und der Zustellung des Stimmmaterials sowie jene des kommunalen Abstimmungsbüros; die übrigen Kosten von kantonalen Abstimmungen gehen zulasten des Kantons.
 
-Art. 6
+###### Art. 7 Korporationsangelegenheiten
 
-Kostentragung
+<sup>1</sup> Für die gesetzliche Regelung des Mitanteils und der Nutzung an Korporationsgütern gelten die Bestimmungen über die Abstimmungen sinngemäss.
 
-Die Gemeinden tragen die Kosten der Führung des Stimmregisters und
-der Zustellung des Stimmmaterials sowie jene des kommunalen Abstimmungsbüros; die übrigen Kosten von kantonalen Abstimmungen
-gehen zulasten des Kantons.
-Art. 7
+<sup>2</sup> Betreffend das Antrags- und Gegenvorschlagsrecht gelten folgende Ausnahmen:
 
-Korporationsangelegenheiten
+- 1. stimmberechtigt sind jene Personen, die das Aktivbürgerrecht sowie im Kanton ein Korporationsbürgerrecht besitzen;
+- 2. das Antrags- und Gegenvorschlagsrecht steht den gemäss Ziffer 1 stimmberechtigten Personen, dem Landrat und den Korporationsräten zu.
 
-Für die gesetzliche Regelung des Mitanteils und der Nutzung an Korporationsgütern gelten die Bestimmungen über die Abstimmungen sinngemäss.
-1
+# 2 Antrags- und Gegenvorschlagsrecht
 
-Betreffend das Antrags- und Gegenvorschlagsrecht gelten folgende
-Ausnahmen:
-1. stimmberechtigt sind jene Personen, die das Aktivbürgerrecht sowie im Kanton ein Korporationsbürgerrecht besitzen;
-2. das Antrags- und Gegenvorschlagsrecht steht den gemäss Ziffer 1
-stimmberechtigten Personen, dem Landrat und den Korporationsräten zu.
-2
+## 2.1 Allgemeine Bestimmungen
 
-2
+###### Art. 8 Gesetzmässigkeit
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Anträge und Gegenvorschläge dürfen nichts enthalten, was dem Bundesrecht oder, sofern sie nicht die Verfassungsrevision verlangen, der Kantonsverfassung widerspricht.
 
-II.
+<sup>2</sup> Sie müssen die Grundsätze der Einheit von Form und Materie wahren und dürfen nicht undurchführbar sein.
 
-ANTRAGS- UND GEGENVORSCHLAGSRECHT
+<sup>3</sup> Ein Gegenvorschlag darf die vom Antrag betroffenen Bereiche nicht erweitern.
 
-A.
+###### Art. 9 Form
 
-Allgemeine Bestimmungen
+<sup>1</sup> Anträge können als allgemeine Anregung oder, wenn sie nicht die Gesamtrevision der Kantonsverfassung verlangen, als ausgearbeitete Vorlage eingereicht werden.
 
-Art. 8
+<sup>2</sup> Der Gegenvorschlag muss in der gleichen Form wie der Antrag eingereicht werden.
 
-132.2
+###### Art. 10 Gültigkeitserfordernisse
 
-Gesetzmässigkeit
+<sup>1</sup> Anträge und Gegenvorschläge müssen:
 
-Anträge und Gegenvorschläge dürfen nichts enthalten, was dem
-Bundesrecht oder, sofern sie nicht die Verfassungsrevision verlangen,
-der Kantonsverfassung widerspricht.
-1
+- 1. eindeutig abgefasst sein;
+- 2. eine Begründung, den Titel und den Text der Sachvorlage enthalten;
+- 3. mit dem Datum und der Unterschrift der Erstunterzeichnenden versehen sein.
 
-Sie müssen die Grundsätze der Einheit von Form und Materie wahren und dürfen nicht undurchführbar sein.
-2
+<sup>2</sup> Anträge und Gegenvorschläge des Landrates müssen eindeutig abgefasst sein und den Titel sowie den Text der Sachvorlage enthalten; sie sind unverzüglich im Amtsblatt zu veröffentlichen.
 
-Ein Gegenvorschlag darf die vom Antrag betroffenen Bereiche nicht
-erweitern.
-3
+<sup>3</sup> Der Titel hat die Art des Antrages, die Art des Erlasses und in sachlicher Form den Gegenstand des Antrages zu enthalten.
 
-Art. 9
+<sup>4</sup> Ist der Titel irreführend oder enthält er werbeartige Zusätze, wird er von der Staatskanzlei geändert.
 
-Form
+<sup>5</sup> Werden mehrere Gegenvorschläge eingereicht, ist der Titel von der Staatskanzlei mit einem Vermerk zu ergänzen.
 
-Anträge können als allgemeine Anregung oder, wenn sie nicht die
-Gesamtrevision der Kantonsverfassung verlangen, als ausgearbeitete
-Vorlage eingereicht werden.
-1
+<sup>6</sup> Ist eine Unterschriftensammlung notwendig, gelten zusätzlich die Bestimmungen von Art. 25–32.
 
-Der Gegenvorschlag muss in der gleichen Form wie der Antrag eingereicht werden.
-2
+###### Art. 11 Rückzug
 
-Art. 10
+<sup>1</sup> Anträge und Gegenvorschläge können bis zum Zeitpunkt der Veröffentlichung der Abstimmungsanordnung von den Bevollmächtigten mit Zweidrittelsmehrheit zurückgezogen werden; der Regierungsrat hat den Bevollmächtigten vor der Veröffentlichung Gelegenheit zu geben, binnen zehn Tagen den Rückzug zu erklären.
 
-Gültigkeitserfordernisse
+<sup>2</sup> Der Regierungsrat stellt fest, ob der Antrag beziehungsweise der Gegenvorschlag gültig zurückgezogen worden ist.
 
-Anträge und Gegenvorschläge müssen:
-1. eindeutig abgefasst sein;
-2. eine Begründung, den Titel und den Text der Sachvorlage enthalten;
-3. mit dem Datum und der Unterschrift der Erstunterzeichnenden
-versehen sein.
-1
+###### Art. 12 Unabänderlichkeit
 
-Anträge und Gegenvorschläge des Landrates müssen eindeutig abgefasst sein und den Titel sowie den Text der Sachvorlage enthalten;
-sie sind unverzüglich im Amtsblatt zu veröffentlichen.
-2
+<sup>1</sup> Anträge und Gegenvorschläge dürfen nach deren Veröffentlichung weder durch Zusatz noch durch Weglassen geändert werden.
 
-Der Titel hat die Art des Antrages, die Art des Erlasses und in sachlicher Form den Gegenstand des Antrages zu enthalten.
-3
+<sup>2</sup> Die Staatskanzlei kann offenkundige Verschriebe korrigieren.
 
-Ist der Titel irreführend oder enthält er werbeartige Zusätze, wird er
-von der Staatskanzlei geändert.
-4
+## 2.2 Verfahren bei Anträgen und Gegenvorschlägen, die nicht vom Landrat beschlossen werden
 
-Werden mehrere Gegenvorschläge eingereicht, ist der Titel von der
-Staatskanzlei mit einem Vermerk zu ergänzen.
-5
+###### Art. 13 Einreichung 1. Anträge
 
-Stand: 1. September 2015
+<sup>1</sup> Anträge sind bei der Staatskanzlei einzureichen beziehungsweise zu hinterlegen.
 
-3
+<sup>2</sup> Die Staatskanzlei hat den Titel und den Text im Amtsblatt zu veröffentlichen.
 
-132.2
+<sup>3</sup> Bei Anträgen der Stimmberechtigten sind die bescheinigten Unterschriften binnen 60 Tagen seit der Hinterlegung bei der Staatskanzlei einzureichen.
 
-Wahl- und Abstimmungsgesetz, WAG
+###### Art. 14 2. Gegenvorschläge
 
-Ist eine Unterschriftensammlung notwendig, gelten zusätzlich die Bestimmungen von Art. 25-32.
-6
+<sup>1</sup> Gegenvorschläge der Stimmberechtigten müssen spätestens binnen 60 Tagen nach erfolgter Veröffentlichung der Anträge des Landrates bei der Staatskanzlei hinterlegt werden.
 
-Art. 11
+<sup>2</sup> Die Staatskanzlei hat den Titel und den Text unverzüglich im Amtsblatt zu veröffentlichen.
 
-Rückzug
+<sup>3</sup> Die bescheinigten Unterschriften sind binnen 60 Tagen nach der Hinterlegung der Unterlagen gemäss Art. 10 Abs. 1 Ziff. 2 und 3 einzureichen.
 
-Anträge und Gegenvorschläge können bis zum Zeitpunkt der Veröffentlichung der Abstimmungsanordnung von den Bevollmächtigten mit
-Zweidrittelsmehrheit zurückgezogen werden; der Regierungsrat hat den
-Bevollmächtigten vor der Veröffentlichung Gelegenheit zu geben, binnen zehn Tagen den Rückzug zu erklären.
-1
+###### Art. 15 3. Fristberechnung bei Hinterlegungen
 
-Der Regierungsrat stellt fest, ob der Antrag beziehungsweise der
-Gegenvorschlag gültig zurückgezogen worden ist.
-2
+<sup>1</sup> Als Datum der Hinterlegung gilt die Veröffentlichung im Amtsblatt.
 
-Art. 12
+###### Art. 16 4. Wirkung
 
-Unabänderlichkeit
+<sup>1</sup> Anträge, die der Abstimmung unterliegen, und Gegenvorschläge sind binnen eines Jahres seit der Einreichung den Stimmberechtigten zu unterbreiten.
 
-Anträge und Gegenvorschläge dürfen nach deren Veröffentlichung
-weder durch Zusatz noch durch Weglassen geändert werden.
-1
+<sup>2</sup> Bei Gegenvorschlägen beginnt die Frist gemäss Abs. 1 nach erfolgter Feststellung der Zulässigkeit gemäss Art. 17.
 
-2
+<sup>3</sup> Während der Dauer von Beschwerdeverfahren stehen diese Fristen still.
 
-B.
+###### Art. 17 Zulässigkeit
 
-Die Staatskanzlei kann offenkundige Verschriebe korrigieren.
-Verfahren bei Anträgen und Gegenvorschlägen,
-die nicht vom Landrat beschlossen werden
+<sup>1</sup> Der Landrat hat auf Antrag des Regierungsrates über die Zulässigkeit der Anträge beziehungsweise Gegenvorschläge zu entscheiden.
 
-Art. 13
+# 3 Referendum
 
-Einreichung
-1. Anträge
+###### Art. 18 Obligatorisches Referendum
 
-Anträge sind bei der Staatskanzlei einzureichen beziehungsweise zu
-hinterlegen.
-1
+<sup>1</sup> Dem obligatorischen Referendum unterstehen die in Art. 52 der Kantonsverfassung genannten Erlasse und Beschlüsse.
 
-Die Staatskanzlei hat den Titel und den Text im Amtsblatt zu veröffentlichen.
-2
+<sup>2</sup> Als Ausgaben im Sinne von Art. 52 Ziff. 4 der Kantonsverfassung gelten auch Beteiligungen, Darlehen, Verbürgungen, Garantieerklärungen und ähnliche Verpflichtungen des Kantons, die nicht Bestandteil des Finanzvermögens sind.
 
-Bei Anträgen der Stimmberechtigten sind die bescheinigten Unterschriften binnen 60 Tagen seit der Hinterlegung bei der Staatskanzlei
-einzureichen.
-3
+###### Art. 19 Fakulatives Referendum 1. allgemein
 
-Art. 14
+<sup>1</sup> Dem fakultativen Referendum unterstehen die in Art. 52a der Kantonsverfassung genannten Erlasse und Beschlüsse.
 
-2. Gegenvorschläge
+###### Art. 20 2. Veröffentlichung
 
-Gegenvorschläge der Stimmberechtigten müssen spätestens binnen
-60 Tagen nach erfolgter Veröffentlichung der Anträge des Landrates bei
-der Staatskanzlei hinterlegt werden.
-1
+<sup>1</sup> Der dem fakultativen Referendum unterstellte Erlass oder Beschluss ist als Referendumsvorlage im Amtsblatt zu veröffentlichen.
 
-Die Staatskanzlei hat den Titel und den Text unverzüglich im Amtsblatt zu veröffentlichen.
-2
+<sup>2</sup> In der Veröffentlichung ist unter dem Vorbehalt von Art. 21 der Tag, an dem die Referendumsfrist abläuft, zu nennen; bei Erlassen ist zudem der Tag zu bezeichnen, an dem die Frist zur Hinterlegung eines Gegenvorschlages abläuft.
 
-4
+###### Art. 21 3. Anordnung der Abstimmung durch den Landrat
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Der Landrat kann unmittelbar nach der Schlussabstimmung zu einem Sachgeschäft gemäss Art. 52a der Kantonsverfassung die Durchführung einer Abstimmung anordnen.
 
-132.2
+###### Art. 22 4. Referendumsbegehren
 
-Die bescheinigten Unterschriften sind binnen 60 Tagen nach der Hinterlegung der Unterlagen gemäss Art. 10 Abs. 1 Ziff. 2 und 3 einzureichen.
-3
+<sup>1</sup> Sachgeschäfte gemäss Art. 52a der Kantonsverfassung sind der Abstimmung zu unterbreiten, wenn dies von 250 Stimmberechtigten binnen 60 Tagen seit der Veröffentlichung des Sachgeschäftes verlangt wird.
 
-Art. 15
+<sup>2</sup> Die Sammlung von Unterschriften ist erst nach der Veröffentlichung zulässig.
 
-3. Fristberechnung bei Hinterlegungen
+###### Art. 23 5. Gegenvorschlag
 
-Als Datum der Hinterlegung gilt die Veröffentlichung im Amtsblatt.
-Art. 16
+<sup>1</sup> Wird von 250 Stimmberechtigten ein Gegenvorschlag gemäss Art. 54a Abs. 3 und 4 der Kantonsverfassung eingereicht, ist eine Abstimmung durchzuführen; Art. 11 bleibt vorbehalten.
 
-4. Wirkung
+###### Art. 24 Inkrafttreten
 
-Anträge, die der Abstimmung unterliegen, und Gegenvorschläge sind
-binnen eines Jahres seit der Einreichung den Stimmberechtigten zu
-unterbreiten.
-1
+<sup>1</sup> Erlasse oder Beschlüsse treten am Tage der Annahme durch die Aktivbürgerschaft oder nach dem unbenützten Ablauf der Referendumsfrist in Kraft; vorbehalten bleibt die Inkraftsetzung auf einen bestimmten Tag. Der Regierungsrat kann ermächtigt werden, den Zeitpunkt des Inkrafttretens festzulegen.
 
-Bei Gegenvorschlägen beginnt die Frist gemäss Abs. 1 nach erfolgter
-Feststellung der Zulässigkeit gemäss Art. 17.
-2
+<sup>2</sup> Der Regierungsrat stellt fest, ob ein Referendumserlass oder Referendumsbeschluss rechtsgültig geworden ist; er veröffentlicht diese Feststellung im Amtsblatt.
 
-Während der Dauer von Beschwerdeverfahren stehen diese Fristen
-still.
-3
+# 4 Unterschriftensammlung
 
-Art. 17
+###### Art. 25 Unterschriftenbogen
 
-Zulässigkeit
+<sup>1</sup> Anträge, Gegenvorschläge oder Referendumsbegehren sind auf Bogen einzureichen, die folgende Angaben enthalten müssen:
 
-Der Landrat hat auf Antrag des Regierungsrates über die Zulässigkeit
-der Anträge beziehungsweise Gegenvorschläge zu entscheiden.
-III.
+- 1. den Namen der Politischen Gemeinde;
+- 2. bei Anträgen und Gegenvorschlägen: den Titel des Begehrens und das Datum der Veröffentlichung im Amtsblatt;
+- 3. bei Referendumsbegehren: den Titel des Sachgeschäftes und das Datum der Veröffentlichung im Amtsblatt;
+- 4. \* den Hinweis: «Gemäss Art. 282 des Schweizerischen Strafgesetzbuches wird bestraft, wer unbefugt an einem Initiativ- oder Referendumsbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung der Initiative oder des Referendums fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften.»
 
-REFERENDUM
+<sup>2</sup> Bei Anträgen und Gegenvorschlägen ist zudem die Bezeichnung der zum Rückzug Bevollmächtigten erforderlich.
 
-Art. 18
+###### Art. 26 \* Unterschriften 1. Anforderungen
 
-Obligatorisches Referendum
+<sup>1</sup> Die stimmberechtigte Person muss ihren Namen und ihren Vornamen handschriftlich und leserlich auf die Unterschriftenliste schreiben sowie zusätzlich ihre eigenhändige Unterschrift beifügen.
 
-Dem obligatorischen Referendum unterstehen die in Art. 52 der Kantonsverfassung genannten Erlasse und Beschlüsse.
-1
+<sup>2</sup> Die stimmberechtigte Person muss alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse.
 
-Als Ausgaben im Sinne von Art. 52 Ziff. 4 der Kantonsverfassung gelten auch Beteiligungen, Darlehen, Verbürgungen, Garantieerklärungen
-und ähnliche Verpflichtungen des Kantons, die nicht Bestandteil des
-Finanzvermögens sind.
-2
+<sup>3</sup> Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges und alle weiteren Angaben durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen.
 
-Art. 19
+###### Art. 27 2. Einschränkungen
 
-Fakulatives Referendum
-1. allgemein
+<sup>1</sup> Eine stimmberechtigte Person darf das Begehren nur einmal unterzeichnen.
 
-Dem fakultativen Referendum unterstehen die in Art. 52a der Kantonsverfassung genannten Erlasse und Beschlüsse.
+<sup>2</sup> Sie darf nur auf einem Bogen unterzeichnen, welcher die Bezeichnung ihrer Wohnsitzgemeinde trägt.
 
-Stand: 1. September 2015
+<sup>3</sup> Vor der Hinterlegung eines Antrages oder eines Gegenvorschlages darf kein Begehren unterzeichnet werden.
 
-5
+###### Art. 28 Stimmrechtsbescheinigung 1. allgemein
 
-132.2
-Art. 20
+<sup>1</sup> Vor ihrer Einreichung sind die Unterschriftenbogen bei der Einwohnerkontrolle der zuständigen Gemeinde zur Bescheinigung abzugeben. \*
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>2</sup> Diese bescheinigt auf dem Bogen das Stimmrecht der Unterzeichnenden, die im Zeitpunkt der Bescheinigung stimmberechtigt sind, und gibt die Bogen binnen dreier Tage zurück.
 
-2. Veröffentlichung
+###### Art. 29 2. Verweigerung der Bescheinigung
 
-Der dem fakultativen Referendum unterstellte Erlass oder Beschluss
-ist als Referendumsvorlage im Amtsblatt zu veröffentlichen.
-1
+<sup>1</sup> Das Stimmrecht der Unterzeichnenden darf nur bescheinigt werden, wenn der Bogen und die Unterschriften die Voraussetzungen der Art. 25–27 erfüllen.
 
-In der Veröffentlichung ist unter dem Vorbehalt von Art. 21 der Tag,
-an dem die Referendumsfrist abläuft, zu nennen; bei Erlassen ist zudem
-der Tag zu bezeichnen, an dem die Frist zur Hinterlegung eines Gegenvorschlages abläuft.
-2
+###### Art. 30 Einreichung
 
-Art. 21
+<sup>1</sup> Die Staatskanzlei vermerkt den Zeitpunkt der Einreichung sowie die Namen der Personen, welche die Bogen übergeben.
 
-3. Anordnung der Abstimmung durch den Landrat
+###### Art. 31 \* Behebung von Mängeln der Bescheinigung
 
-Der Landrat kann unmittelbar nach der Schlussabstimmung zu einem
-Sachgeschäft gemäss Art. 52a der Kantonsverfassung die Durchführung einer Abstimmung anordnen.
-Art. 22
+<sup>1</sup> Die Staatskanzlei lässt Mängel der Bescheinigung, die nicht den Unterzeichnenden zur Last gelegt werden können, von der Einwohnerkontrolle der zuständigen Gemeinde beheben.
 
-4. Referendumsbegehren
+###### Art. 32 Feststellung des Zustandekommens
 
-Sachgeschäfte gemäss Art. 52a der Kantonsverfassung sind der Abstimmung zu unterbreiten, wenn dies von 250 Stimmberechtigten binnen 60 Tagen seit der Veröffentlichung des Sachgeschäftes verlangt
-wird.
-1
+<sup>1</sup> Der Regierungsrat hat als ungültig auszuscheiden:
 
-Die Sammlung von Unterschriften ist erst nach der Veröffentlichung
-zulässig.
-2
+- 1. die Unterschriften von Unterzeichnenden, deren Stimmrecht nicht bescheinigt ist;
+- 2. die Unterschriften von Unterzeichnenden, deren Stimmrecht zu Unrecht bescheinigt worden ist;
+- 3. die Unterschriften auf Bogen, die verspätet eingereicht worden sind;
+- 4. die überzähligen Unterschriften von Personen, die ein Begehren mehr als einmal unterzeichnet haben.
 
-Art. 23
+<sup>2</sup> Der Grund der Ungültigkeit ist auf dem Unterschriftenbogen zu vermerken.
 
-5. Gegenvorschlag
+<sup>3</sup> Nach Ausscheidung der ungültigen Unterschriften entscheidet der Regierungsrat, ob das Begehren zustande gekommen ist; dieser Entscheid ist im Amtsblatt zu veröffentlichen.
 
-Wird von 250 Stimmberechtigten ein Gegenvorschlag gemäss Art. 54a
-Abs. 3 und 4 der Kantonsverfassung eingereicht, ist eine Abstimmung
-durchzuführen; Art. 11 bleibt vorbehalten.
-Art. 24
+# 5 Organisation und Abstimmungsverfahren
 
-Inkrafttreten
+###### Art. 33 Kommunales Abstimmungsbüro
 
-Erlasse oder Beschlüsse treten am Tage der Annahme durch die Aktivbürgerschaft oder nach dem unbenützten Ablauf der Referendumsfrist
-in Kraft; vorbehalten bleibt die Inkraftsetzung auf einen bestimmten Tag.
-Der Regierungsrat kann ermächtigt werden, den Zeitpunkt des Inkrafttretens festzulegen.
-1
+<sup>1</sup> Der Gemeinderat wählt:
 
-Der Regierungsrat stellt fest, ob ein Referendumserlass oder Referendumsbeschluss rechtsgültig geworden ist; er veröffentlicht diese
-Feststellung im Amtsblatt.
-2
+- 1. für das Hauptlokal ein Abstimmungsbüro von mindestens drei Mitgliedern;
+- 2. für jedes Nebenlokal ein Abstimmungsbüro von mindestens zwei Mitgliedern.
 
-6
+<sup>2</sup> Das kommunale Abstimmungsbüro setzt sich zusammen aus dem Abstimmungsbüro des Hauptlokals und mindestens je einem Mitglied, das der Gemeinderat aus den Abstimmungsbüros allfälliger Nebenlokale bezeichnet.
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>3</sup> Der Gemeinderat bestimmt die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten des kommunalen Abstimmungsbüros.
 
-IV.
+###### Art. 34 Kantonales Abstimmungsbüro
 
-132.2
+<sup>1</sup> Das kantonale Abstimmungsbüro besteht aus drei Mitgliedern, die vom Regierungsrat gewählt werden; die Landschreiberin oder der Landschreiber des Regierungsrates hat von Amtes wegen den Vorsitz des Abstimmungsbüros inne.
 
-UNTERSCHRIFTENSAMMLUNG
+###### Art. 35 Aufsicht
 
-Art. 25
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Durchführung kantonaler Wahlen und Abstimmungen aus.
 
-Unterschriftenbogen
+###### Art. 36 Abstimmungsanordnung
 
-Anträge, Gegenvorschläge oder Referendumsbegehren sind auf Bogen einzureichen, die folgende Angaben enthalten müssen:
-1. den Namen der Politischen Gemeinde;
-2. bei Anträgen und Gegenvorschlägen: den Titel des Begehrens und
-das Datum der Veröffentlichung im Amtsblatt;
-3. bei Referendumsbegehren: den Titel des Sachgeschäftes und das
-Datum der Veröffentlichung im Amtsblatt;
-15
-4. den Hinweis: „Gemäss Art. 282 des Schweizerischen Strafgesetzbuches wird bestraft, wer unbefugt an einem Initiativ- oder Referendumsbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung der Initiative oder des Referendums fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen
-oder Streichen von Unterschriften.“
-1
+<sup>1</sup> Der Regierungsrat trifft die für eine Abstimmung notwendigen Anordnungen; er veröffentlicht diese im Amtsblatt.
 
-Bei Anträgen und Gegenvorschlägen ist zudem die Bezeichnung der
-zum Rückzug Bevollmächtigten erforderlich.
-2
+###### Art. 37 Wahlanordnung
 
-Art. 26
+<sup>1</sup> Für die Wahl der Behördenmitglieder sind die folgenden Bestimmungen anwendbar:
 
-Unterschriften
-1. Anforderungen
+- 1. die Mitglieder des Landrates: Art. 53–58;
+- 2. die Mitglieder des Regierungsrates: Art. 59–73;
+- 3. die Abordnung in den Ständerat: Art. 74–76;
+- 4. \* …
 
-Die Stimmberechtigten müssen Namen, Vornamen, Jahrgang und Adresse handschriftlich und leserlich auf die Unterschriftenbogen setzen.
-1
+<sup>2</sup> Der Regierungsrat setzt die Fristen für die Einreichung der Wahlvorschläge, die öffentliche Auflage sowie die Einsprachen gegen die Wahlvorschläge fest; dieser Beschluss ist im Amtsblatt zu veröffentlichen. \*
 
-2
+###### Art. 38 Durchführung
 
-Wiederholungszeichen dürfen nicht verwendet werden.
+<sup>1</sup> Der Regierungsrat setzt den Abstimmungs- beziehungsweise Wahltag fest.
 
-Art. 27
+<sup>2</sup> Der Regierungsrat formuliert die Abstimmungsfrage; die Frage muss klar und objektiv abgefasst sein und darf weder irreführend noch suggestiv sein.
 
-2. Einschränkungen
+<sup>3</sup> Die Abstimmung ist in allen Gemeinden gleichzeitig durchzuführen.
 
-Eine stimmberechtigte Person darf das Begehren nur einmal unterzeichnen.
-1
+<sup>4</sup> Geschäfte und Zeitpunkt der Abstimmung sind mindestens vier Wochen vorher im Amtsblatt bekanntzugeben; bei Wahlen beträgt diese Frist mindestens zehn Wochen.
 
-Sie darf nur auf einem Bogen unterzeichnen, welcher die Bezeichnung ihrer Wohnsitzgemeinde trägt.
-2
+###### Art. 38a \* Abstimmungszeit
 
-Vor der Hinterlegung eines Antrages oder eines Gegenvorschlages
-darf kein Begehren unterzeichnet werden.
-3
+<sup>1</sup> Der Regierungsrat legt in seinen Weisungen die Abstimmungszeit der Urnen in den Haupt- und Nebenlokalen fest.
 
-Art. 28
+###### Art. 39 Stimmrechtsausweis
 
-Stimmrechtsbescheinigung
-1. allgemein
+<sup>1</sup> Jede stimmberechtigte Person erhält einen Stimmrechtsausweis mit den zur Identifizierung erforderlichen Angaben.
 
-Vor ihrer Einreichung sind die Unterschriftenbogen bei der zuständigen Gemeindekanzlei zur Bescheinigung abzugeben.
-1
+###### Art. 40 Stimmmaterial
 
-Stand: 1. September 2015
+<sup>1</sup> Frühestens vier und spätestens drei Wochen vor dem Abstimmungstag ist den stimmberechtigten Personen durch die Gemeinde folgendes Stimmmaterial zuzustellen:
 
-7
+- 1. \* der Stimmrechtsausweis;
+- 2. das Stimmkuvert;
+- 3. der Stimmzettel beziehungsweise der Wahlzettel;
+- 4. bei Erlassen und Sachgeschäften: der Wortlaut der Vorlage, die Begründung der Antragstellerin oder des Antragstellers sowie die allfällige Stellungnahme des Regierungsrates;
+- 5. \* …
 
-132.2
+<sup>2</sup> Begründung und Stellungnahme müssen kurz und sachlich sein.
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>3</sup> Bei Wahlen sind die das Vorschlagsrecht ausübenden Personen berechtigt, einen Wahlprospekt beizulegen; das kantonale Abstimmungsbüro erlässt verbindliche Weisungen über die Form und den Umfang des Wahlprospektes.
 
-Diese bescheinigt auf dem Bogen das Stimmrecht der Unterzeichnenden, die im Zeitpunkt der Bescheinigung stimmberechtigt sind, und
-gibt die Bogen binnen dreier Tage zurück.
-2
+<sup>4</sup> Abstimmungsvorlage, Begründung und Stellungnahme beziehungsweise die Wahlunterlagen können je Haushalt nur einmal zugestellt werden, es sei denn, ein Haushaltmitglied verlange die persönliche Zustellung.
 
-Art. 29
+###### Art. 41 Verfahren 1. bei Antrag und einem Gegenvorschlag
 
-2. Verweigerung der Bescheinigung
+<sup>1</sup> Bei einer Abstimmung über einen Antrag und einen Gegenvorschlag werden der stimmberechtigten Person auf dem gleichen Stimmzettel die drei folgenden Fragen vorgelegt:
 
-Das Stimmrecht der Unterzeichnenden darf nur bescheinigt werden,
-wenn der Bogen und die Unterschriften die Voraussetzungen der
-Art. 25-27 erfüllen.
-Art. 30
+- 1. ob sie den Antrag dem geltenden Recht vorzieht;
+- 2. ob sie den Gegenvorschlag dem geltenden Recht vorzieht;
+- 3. welche der beiden Vorlagen in Kraft treten soll, wenn sowohl der Antrag als auch der Gegenvorschlag angenommen werden.
 
-Einreichung
+<sup>2</sup> Alle drei Fragen können unabhängig voneinander beantwortet werden; das Mehr wird getrennt ermittelt, wobei unbeantwortete Fragen und leere Stimmzettel ausser Betracht fallen.
 
-Die Staatskanzlei vermerkt den Zeitpunkt der Einreichung sowie die
-Namen der Personen, welche die Bogen übergeben.
-Art. 31
+<sup>3</sup> Werden sowohl der Antrag als auch der Gegenvorschlag angenommen, entscheidet das Ergebnis der dritten Frage; bei Stimmengleichheit entscheidet der höhere Ja-Überschuss aus den beiden ersten Fragen, welche Vorlage in Kraft tritt.
 
-Behebung von Mängeln der Bescheinigung
+###### Art. 42 2. bei Antrag und mehreren Gegenvorschlägen a) Stimmzettel
 
-Die Staatskanzlei lässt Mängel der Bescheinigung, die nicht den Unterzeichnenden zur Last gelegt werden können, von der zuständigen Gemeindekanzlei beheben.
-Art. 32
+<sup>1</sup> Bei einer Abstimmung über einen Antrag und mehrere Gegenvorschläge werden der stimmberechtigten Person auf dem gleichen Stimmzettel die folgenden Hauptfragen vorgelegt:
 
-Feststellung des Zustandekommens
+- 1. ob sie den Antrag dem geltenden Recht vorzieht;
+- 2. ob sie den Gegenvorschlag A, B usw. dem geltenden Recht vorzieht.
 
-Der Regierungsrat hat als ungültig auszuscheiden:
-1. die Unterschriften von Unterzeichnenden, deren Stimmrecht nicht
-bescheinigt ist;
-2. die Unterschriften von Unterzeichnenden, deren Stimmrecht zu
-Unrecht bescheinigt worden ist;
-3. die Unterschriften auf Bogen, die verspätet eingereicht worden
-sind;
-4. die überzähligen Unterschriften von Personen, die ein Begehren
-mehr als einmal unterzeichnet haben.
-1
+<sup>2</sup> Die stimmberechtigte Person hat mittels einer Rangordnung zudem anzugeben, welche Vorlage in Kraft treten soll, wenn mehrere Vorlagen angenommen werden (Zusatzfragen). Jeder Rang darf nur einmal vergeben werden, sonst ist die Beantwortung der Zusatzfragen ungültig.
 
-Der Grund der Ungültigkeit ist auf dem Unterschriftenbogen zu vermerken.
-2
+###### Art. 43 b) Auswertung der Hauptfragen
 
-Nach Ausscheidung der ungültigen Unterschriften entscheidet der
-Regierungsrat, ob das Begehren zustande gekommen ist; dieser Entscheid ist im Amtsblatt zu veröffentlichen.
-3
+<sup>1</sup> Alle Hauptfragen können unabhängig voneinander beantwortet werden; das Mehr wird getrennt ermittelt, wobei unbeantwortete Fragen und leere Stimmzettel ausser Betracht fallen.
 
-8
+###### Art. 44 c) Auswertung der Zusatzfragen
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Das kommunale Abstimmungsbüro hat die Rangordnung derart umzusetzen, dass zum Ausdruck kommt, welche Vorlage die stimmberechtigte Person der anderen vorzieht. Die jeweils vorgezogene Vorlage erhält eine Stimme.
 
-V.
+<sup>2</sup> Für die Ermittlung des Mehrs der Zusatzfragen werden nur die gültigen Rangordnungen berücksichtigt. Ist aufgrund der Rangordnung eine der Zusatzfragen nicht beantwortet, gilt dies als Stimmenthaltung.
 
-132.2
+<sup>3</sup> Werden aufgrund der Auswertung der Hauptfragen mehrere Vorlagen angenommen, entscheidet das Ergebnis der Zusatzfragen; bei gleicher Anzahl Siege entscheidet der höhere Ja-Überschuss aus den entsprechenden Hauptfragen, welche Vorlage in Kraft tritt.
 
-ORGANISATION UND ABSTIMMUNGSVERFAHREN
+###### Art. 45 3. bei einer konsultativen Abstimmung a) Grundsatz
 
-Art. 33
+<sup>1</sup> Für das Verfahren bei konsultativen Abstimmungen gelten sinngemäss die Bestimmungen über das Antragsrecht.
 
-Kommunales Abstimmungsbüro
+###### Art. 46 b) konsultative Abstimmung mit zwei Varianten
 
-Der Gemeinderat wählt:
-1. für das Hauptlokal ein Abstimmungsbüro von mindestens drei Mitgliedern;
-2. für jedes Nebenlokal ein Abstimmungsbüro von mindestens zwei
-Mitgliedern.
-1
+<sup>1</sup> Werden der stimmberechtigten Person in der gleichen Angelegenheit im Rahmen einer Konsultativabstimmung zwei Varianten unterbreitet, sind ihr auf dem gleichen Stimmzettel die drei folgenden Fragen vorzulegen:
 
-Das kommunale Abstimmungsbüro setzt sich zusammen aus dem
-Abstimmungsbüro des Hauptlokals und mindestens je einem Mitglied,
-das der Gemeinderat aus den Abstimmungsbüros allfälliger Nebenlokale bezeichnet.
-2
+- 1. ob sie die erste Variante dem geltenden Recht vorzieht;
+- 2. ob sie die zweite Variante dem geltenden Recht vorzieht;
+- 3. welche der Varianten sie bevorzugt, wenn sowohl die erste Variante als auch die zweite Variante mehr Ja-Stimmen als Nein-Stimmen erhalten.
 
-Der Gemeinderat bestimmt die Präsidentin oder den Präsidenten und
-die Vizepräsidentin oder den Vizepräsidenten des kommunalen Abstimmungsbüros.
-3
+<sup>2</sup> Alle drei Fragen können unabhängig voneinander beantwortet werden; das Mehr wird getrennt ermittelt, wobei unbeantwortete Fragen und leere Stimmzettel ausser Betracht fallen.
 
-Art. 34
+<sup>3</sup> Werden sowohl die erste Variante als auch die zweite Variante angenommen, entscheidet das Ergebnis der dritten Frage.
 
-Kantonales Abstimmungsbüro
+###### Art. 47 Ausfüllen der Stimm- beziehungsweise Wahlzettel
 
-Das kantonale Abstimmungsbüro besteht aus drei Mitgliedern, die vom
-Regierungsrat gewählt werden; die Landschreiberin oder der Landschreiber des Regierungsrates hat von Amtes wegen den Vorsitz des
-Abstimmungsbüros inne.
-Art. 35
+<sup>1</sup> Die Stimm- beziehungsweise Wahlzettel sind handschriftlich auszufüllen.
 
-Aufsicht
+###### Art. 48 \* Ungültige Stimmabgabe
 
-Der Regierungsrat übt die Aufsicht über die Durchführung kantonaler
-Wahlen und Abstimmungen aus.
-Art. 36
+<sup>1</sup> Stimm- beziehungsweise Wahlzettel sind ungültig, wenn:
 
-Abstimmungsanordnung
+- 1. sie nicht amtlich sind;
+- 2. sie anders als handschriftlich ausgefüllt sind;
+- 3. mehr Kandidaturen als freie Sitze angekreuzt worden sind;
+- 4. sie den Willen der Person, die das Aktivbürgerrecht ausübt, nicht eindeutig erkennen lassen;
+- 5. sie ehrverletzende Äusserungen, Bemerkungen oder offensichtliche Kennzeichnungen enthalten.
 
-Der Regierungsrat trifft die für eine Abstimmung notwendigen Anordnungen; er veröffentlicht diese im Amtsblatt.
-Art. 37
+<sup>2</sup> Enthält ein Rückantwort- oder Stimmkuvert für die gleiche Abstimmung mehrere Stimmzettel, sind sie alle ungültig. Sie zählen zusammen als eine ungültige Stimme. \*
 
-Wahlanordnung
+<sup>3</sup> Auf den ungültig erklärten Stimmzetteln ist der Grund der Ungültigkeit zu vermerken. \*
 
-Für die Wahl der Behördenmitglieder sind die folgenden Bestimmungen anwendbar:
-1. die Mitglieder des Landrates: Art. 53-58;
-2. die Mitglieder des Regierungsrates: Art. 59-73;
-3. die Abordnung in den Ständerat: Art. 74-76;
-4. ...13
-1
+# 6 Abstimmungsergebnis
 
-Stand: 1. September 2015
+###### Art. 49 Ermittlung des Abstimmungsergebnisses 1. Sachvorlagen
 
-9
+<sup>1</sup> Für die Ermittlung des Abstimmungsergebnisses fallen die leeren und ungültigen Stimmzettel ausser Betracht.
 
-132.2
+<sup>2</sup> Eine Sachvorlage ist angenommen, wenn mehr Stimmen dafür als dagegen abgegeben worden sind.
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>3</sup> Bei Stimmengleichheit ist die Sachvorlage abgelehnt.
 
-Der Regierungsrat setzt die Fristen für die Einreichung der Wahlvorschläge, die öffentliche Auflage sowie die Einwendungen gegen die
-Wahlvorschläge fest; dieser Beschluss ist im Amtsblatt zu veröffentlichen.18
-2
+<sup>4</sup> Für die Ermittlung des Ergebnisses der Abstimmung über einen Antrag und einen oder mehrere Gegenvorschläge sind im weiteren Art. 41 Abs. 2 und 3 sowie Art. 43 und 44 anwendbar.
 
-Art. 38
+###### Art. 50 2. Wahlen
 
-Durchführung
+<sup>1</sup> Das Abstimmungsergebnis der Wahlen in den Landrat ist gemäss den Bestimmungen über die Verhältniswahl des Landrates und jenes der Wahlen in den Regierungsrat gemäss Art. 71–73 zu ermitteln.
 
-Der Regierungsrat setzt den Abstimmungs- beziehungsweise Wahltag fest.
-1
+<sup>2</sup> Das Abstimmungsergebnis für die Wahl der Abordnung in den Ständerat ist sinngemäss nach Art. 71–73 zu ermitteln. \*
 
-Der Regierungsrat formuliert die Abstimmungsfrage; die Frage muss
-klar und objektiv abgefasst sein und darf weder irreführend noch suggestiv sein.
-2
+###### Art. 51 Abstimmungsprotokoll
 
-3
+<sup>1</sup> Über das Ergebnis der Abstimmung ist ein Protokoll zu erstellen, das von allen Mitgliedern des kommunalen beziehungsweise des kantonalen Abstimmungsbüros unterzeichnet werden muss.
 
-Die Abstimmung ist in allen Gemeinden gleichzeitig durchzuführen.
+<sup>2</sup> Das Abstimmungsprotokoll hat zu enthalten:
 
-Geschäfte und Zeitpunkt der Abstimmung sind mindestens vier Wochen vorher im Amtsblatt bekanntzugeben; bei Wahlen beträgt diese
-Frist mindestens zehn Wochen.
-4
+- 1. die Anzahl der im Stimmregister eingetragenen Stimmberechtigten;
+- 2. die Anzahl der eingegangenen Stimmrechtsausweise;
+- 3. die Anzahl der leeren, ungültigen und gültigen Stimmzettel beziehungsweise Wahlzettel;
+- 4. \* bei Sachvorlagen die Anzahl der Ja- und Nein-Stimmen sowie bei Abstimmungen mit Gegenvorschlägen das Ergebnis der Zusatzfragen;
+- 5. bei Wahlen: die Zahl der auf die einzelnen Kandidatinnen und Kandidaten entfallenden gültigen Stimmen, wobei für die Reihenfolge die Stimmenzahl massgebend ist;
+- 6. das Ergebnis eines allfälligen Losentscheides.
 
-Art. 38a
+###### Art. 52 Bekanntgabe und Erwahrung
 
-Abstimmungszeit16
+<sup>1</sup> Das kantonale Abstimmungsbüro gibt unmittelbar nach Beendigung der Auszählung unter Vorbehalt der Erwahrung das Abstimmungsergebnis bekannt.
 
-Der Regierungsrat legt in seinen Weisungen die Abstimmungszeit der
-Urnen in den Haupt- und Nebenlokalen fest.
-Art. 39
+<sup>2</sup> Der Regierungsrat stellt nach Ablauf der Beschwerdefrist das Abstimmungsergebnis verbindlich fest (Erwahrung).
 
-Stimmrechtsausweis
+<sup>3</sup> Der Erwahrungsbeschluss ist im Amtsblatt zu veröffentlichen.
 
-Jede stimmberechtigte Person erhält einen Stimmrechtsausweis mit den
-zur Identifizierung erforderlichen Angaben.
-Art. 40
+# 7 Wahlen
 
-Stimmmaterial
+## 7.1 Landrat
 
-Frühestens vier und spätestens drei Wochen vor dem Abstimmungstag ist den stimmberechtigten Personen durch die Gemeinde folgendes
-Stimmmaterial zuzustellen:
-1.16 der Stimmrechtsausweis;
-2. das Stimmkuvert;
-3. der Stimmzettel beziehungsweise der Wahlzettel;
-4. bei Erlassen und Sachgeschäften: der Wortlaut der Vorlage, die
-Begründung der Antragstellerin oder des Antragstellers sowie die
-allfällige Stellungnahme des Regierungsrates;
-16
-5. ...
-1
+###### Art. 53 Wahlkreis
 
-2
+<sup>1</sup> Die Einteilung der Wahlkreise richtet sich nach Art. 58 der Kantonsverfassung.
 
-10
+###### Art. 54 Sitzverteilung 1. Grundsatz
 
-Begründung und Stellungnahme müssen kurz und sachlich sein.
+<sup>1</sup> Für die Verteilung der Sitze auf die Wahlkreise ist die kantonale Einwohnerinnen- und Einwohnerstatistik (Personen mit Schweizerbürgerrecht sowie Ausländerinnen und Ausländer mit Niederlassungs- und Jahresaufenthaltsbewilligung) vom 31. Dezember des zweiten der Wahl vorausgehenden Kalenderjahres massgebend.
 
-Wahl- und Abstimmungsgesetz, WAG
+###### Art. 55 2. Wahlzahl
 
-132.2
+<sup>1</sup> Die Wahlzahl ergibt sich, indem die Zahl der Kantonseinwohnerinnen und Kantonseinwohner durch die Mandatszahl 60 geteilt und das Ergebnis auf die nächste ganze Zahl aufgerundet wird.
 
-Bei Wahlen sind die das Vorschlagsrecht ausübenden Personen berechtigt, einen Wahlprospekt beizulegen; das kantonale Abstimmungsbüro erlässt verbindliche Weisungen über die Form und den Umfang
-des Wahlprospektes.
-3
+###### Art. 56 3. Sitzzahl
 
-Abstimmungsvorlage, Begründung und Stellungnahme beziehungsweise die Wahlunterlagen können je Haushalt nur einmal zugestellt
-werden, es sei denn, ein Haushaltmitglied verlange die persönliche Zustellung.
-4
+<sup>1</sup> Jeder Wahlkreis erhält zunächst so viele Sitze, als die Wahlzahl in der Zahl der Einwohnerinnen und Einwohner des Wahlkreises enthalten ist.
 
-Art. 41
+<sup>2</sup> Die auf diese Weise nicht zugeteilten Sitze fallen den Wahlkreisen mit den grössten Restzahlen zu; bei gleichen Restzahlen entscheidet das vom Landammann zu ziehende Los über die Zuteilung des betreffenden Restmandates.
 
-Verfahren
-1. bei Antrag und einem Gegenvorschlag
+<sup>3</sup> Jeder Wahlkreis hat Anspruch auf mindestens zwei Sitze; Wahlkreise, die sonst nicht mindestens auf zwei Sitze kommen, erhalten die letzten Restmandate.
 
-Bei einer Abstimmung über einen Antrag und einen Gegenvorschlag
-werden der stimmberechtigten Person auf dem gleichen Stimmzettel die
-drei folgenden Fragen vorgelegt:
-1. ob sie den Antrag dem geltenden Recht vorzieht;
-2. ob sie den Gegenvorschlag dem geltenden Recht vorzieht;
-3. welche der beiden Vorlagen in Kraft treten soll, wenn sowohl der
-Antrag als auch der Gegenvorschlag angenommen werden.
-1
+<sup>4</sup> Der Regierungsrat stellt in dem der Wahl vorausgehenden Kalenderjahr durch Beschluss fest, wie viele Mitglieder des Landrates in jedem Wahlkreis zu wählen sind.
 
-Alle drei Fragen können unabhängig voneinander beantwortet werden; das Mehr wird getrennt ermittelt, wobei unbeantwortete Fragen und
-leere Stimmzettel ausser Betracht fallen.
-2
+###### Art. 57 Wahlfähigkeit
 
-Werden sowohl der Antrag als auch der Gegenvorschlag angenommen, entscheidet das Ergebnis der dritten Frage; bei Stimmengleichheit
-entscheidet der höhere Ja-Überschuss aus den beiden ersten Fragen,
-welche Vorlage in Kraft tritt.
-3
+<sup>1</sup> Für die Wahlfähigkeit gelten die Bestimmungen des Behördengesetzes[^2].
 
-Art. 42
+###### Art. 58 Verfahren
 
-2. bei Antrag und mehreren Gegenvorschlägen
-a) Stimmzettel
+<sup>1</sup> Die Wahlen sind gemäss den Bestimmungen des Gesetzes über die Verhältniswahl des Landrates[^3] durchzuführen.
 
-Bei einer Abstimmung über einen Antrag und mehrere Gegenvorschläge werden der stimmberechtigten Person auf dem gleichen
-Stimmzettel die folgenden Hauptfragen vorgelegt:
-1. ob sie den Antrag dem geltenden Recht vorzieht;
-2. ob sie den Gegenvorschlag A, B usw. dem geltenden Recht vorzieht.
-1
+## 7.2 Regierungsrat
 
-Die stimmberechtigte Person hat mittels einer Rangordnung zudem
-anzugeben, welche Vorlage in Kraft treten soll, wenn mehrere Vorlagen
-angenommen werden (Zusatzfragen). Jeder Rang darf nur einmal vergeben werden, sonst ist die Beantwortung der Zusatzfragen ungültig.
-2
+###### Art. 59 Wahltag
 
-Stand: 1. September 2015
+<sup>1</sup> Die Regierungsratswahlen sind gleichzeitig mit den Landratswahlen durchzuführen.
 
-11
+<sup>2</sup> Ersatzwahlen können jederzeit vorgenommen werden.
 
-132.2
-Art. 43
+###### Art. 60 \* Wahlvorschläge 1. Vorschlagsrecht
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Ein Wahlvorschlag ist von mindestens fünf Aktivbürgerinnen oder Aktivbürgern unter Angabe ihres eigenen Namens, Vornamens, Geburtsjahres und ihrer Wohnadresse zu unterzeichnen.
 
-b) Auswertung der Hauptfragen
+<sup>2</sup> Jede Aktivbürgerin und jeder Aktivbürger darf pro Wahl nur einen Wahlvorschlag mitunterzeichnen; die Unterschrift kann nicht zurückgezogen werden. Die Unterschrift auf weiteren Wahlvorschlägen ist ungültig.
 
-Alle Hauptfragen können unabhängig voneinander beantwortet werden;
-das Mehr wird getrennt ermittelt, wobei unbeantwortete Fragen und
-leere Stimmzettel ausser Betracht fallen.
-Art. 44
+<sup>3</sup> Die Unterzeichnenden haben zudem eine Vertretung des Wahlvorschlages zu bezeichnen; fehlt die ausdrückliche Bezeichnung, gilt die erstunterzeichnende Person als Vertretung.
 
-c) Auswertung der Zusatzfragen
+<sup>4</sup> Die Vertretung ist berechtigt, im Namen der Unterzeichnenden die zur Beseitigung von Mängeln erforderlichen Erklärungen rechtsverbindlich abzugeben und den Wahlvorschlag nach dem ersten Wahlgang zurückzuziehen
 
-Das kommunale Abstimmungsbüro hat die Rangordnung derart umzusetzen, dass zum Ausdruck kommt, welche Vorlage die stimmberechtigte Person der anderen vorzieht. Die jeweils vorgezogene Vorlage
-erhält eine Stimme.
-1
+###### Art. 61 2. Inhalt
 
-Für die Ermittlung des Mehrs der Zusatzfragen werden nur die gültigen Rangordnungen berücksichtigt. Ist aufgrund der Rangordnung eine
-der Zusatzfragen nicht beantwortet, gilt dies als Stimmenthaltung.
-2
+<sup>1</sup> Die Wahlvorschläge dürfen höchstens so viele Namen wahlfähiger Personen enthalten, als Sitze zu besetzen sind; die Kandidatinnen und Kandidaten sind mit Name, Vorname, Beruf, Geburtsjahr und Wohnadresse zu bezeichnen.
 
-Werden aufgrund der Auswertung der Hauptfragen mehrere Vorlagen
-angenommen, entscheidet das Ergebnis der Zusatzfragen; bei gleicher
-Anzahl Siege entscheidet der höhere Ja-Überschuss aus den entsprechenden Hauptfragen, welche Vorlage in Kraft tritt.
-3
+<sup>2</sup> … \*
 
-Art. 45
+###### Art. 62 3. Einreichung
 
-3. bei einer konsultativen Abstimmung
-a) Grundsatz
+<sup>1</sup> Wahlvorschläge müssen bis zum 48. Tag (7. Montag) vor dem Wahltag bis 12.00 Uhr beim kantonalen Abstimmungsbüro eingetroffen sein. \*
 
-Für das Verfahren bei konsultativen Abstimmungen gelten sinngemäss
-die Bestimmungen über das Antragsrecht.
-Art. 46
+<sup>2</sup> Nach diesem Zeitpunkt eingereichte Wahlvorschläge fallen ausser Betracht.
 
-b) konsultative Abstimmung mit zwei Varianten
+<sup>3</sup> Wahlvorschläge können nach ihrer Veröffentlichung nicht mehr zurückgezogen werden.
 
-Werden der stimmberechtigten Person in der gleichen Angelegenheit
-im Rahmen einer Konsultativabstimmung zwei Varianten unterbreitet,
-sind ihr auf dem gleichen Stimmzettel die drei folgenden Fragen vorzulegen:
-1. ob sie die erste Variante dem geltenden Recht vorzieht;
-2. ob sie die zweite Variante dem geltenden Recht vorzieht;
-3. welche der Varianten sie bevorzugt, wenn sowohl die erste Variante als auch die zweite Variante mehr Ja-Stimmen als Nein-Stimmen
-erhalten.
-1
+###### Art. 63 \* 4. Bestätigung
 
-Alle drei Fragen können unabhängig voneinander beantwortet werden; das Mehr wird getrennt ermittelt, wobei unbeantwortete Fragen und
-leere Stimmzettel ausser Betracht fallen.
-2
+<sup>1</sup> Jede vorgeschlagene Person muss auf dem Wahlvorschlag schriftlich bestätigen, dass sie eine allfällige Wahl annimmt.
 
-Werden sowohl die erste Variante als auch die zweite Variante angenommen, entscheidet das Ergebnis der dritten Frage.
-3
+<sup>2</sup> Personen, die nicht dem Amtszwang unterstehen, werden bei fehlender Bestätigung nicht auf den Wahlzettel aufgenommen.
 
-12
+###### Art. 64 5. Bereinigung
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Das kantonale Abstimmungsbüro prüft die Antragsberechtigung der Antragstellenden und die Wahlfähigkeit der vorgeschlagenen Personen.
 
-Art. 47
+<sup>2</sup> Wahlvorschläge, die von Unberechtigten eingereicht werden, sind auszuscheiden; die Namen von vorgeschlagenen Personen, welche die Wahlfähigkeit nicht besitzen, sind zu streichen.
 
-132.2
+<sup>3</sup> Enthält ein Wahlvorschlag mehr Namen, als Sitze zu besetzen sind, sind die Namen der überzählig vorgeschlagenen Personen zu streichen.
 
-Ausfüllen der Stimm- beziehungsweise Wahlzettel
+###### Art. 65 6. Auflage
 
-Die Stimm- beziehungsweise Wahlzettel sind handschriftlich auszufüllen.
-Art. 48
+<sup>1</sup> Die Wahlvorschläge sind nach erfolgter Bereinigung bis zum Abstimmungstag zur Einsichtnahme in der Staatskanzlei öffentlich aufzulegen.
 
-Ungültige Stimmabgabe16
+###### Art. 66 Kandidatinnen- und Kandidatenliste
 
-Stimm- beziehungsweise Wahlzettel sind ungültig, wenn:
-1. sie nicht amtlich sind;
-2. sie anders als handschriftlich ausgefüllt sind;
-3. mehr Kandidaturen als freie Sitze angekreuzt worden sind;
-4. sie den Willen der Person, die das Aktivbürgerrecht ausübt, nicht
-eindeutig erkennen lassen;
-5. sie ehrverletzende Äusserungen, Bemerkungen oder offensichtliche Kennzeichnungen enthalten.
-1
+<sup>1</sup> Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel mit den vorgedruckten Kandidaturen. \*
 
-Enthält ein Stimm- beziehungsweise Wahlkuvert für die gleiche Abstimmung mehrere Stimm- beziehungsweise Wahlzettel, sind sie alle
-ungültig. Sie zählen zusammen als eine ungültige Stimme.
-2
+<sup>2</sup> Werden bei Erneuerungswahlen bisherige Mitglieder in Vorschlag gebracht, sind diese in der Reihenfolge ihres Wahlalters an die Spitze des Wahlzettels zu setzen; im Übrigen sind die Namen der vorgeschlagenen Personen in alphabetischer Reihenfolge aufzuführen. \*
 
-VI.
+<sup>3</sup> Sofern der Wahlvorschlag im Auftrag einer politischen Interessengruppe eingereicht wurde, ist die Zugehörigkeit der vorgeschlagenen Person zu dieser Interessengruppe in Klammer anzugeben; ebenso ist der Zusatz «bisher» anzubringen.
 
-ABSTIMMUNGSERGEBNIS
+###### Art. 67 \* Wahlakt 1. Grundsatz
 
-Art. 49
+<sup>1</sup> Es können nur Personen gewählt werden, die auf dem Wahlzettel vorgedruckt sind.
 
-Ermittlung des Abstimmungsergebnisses
-1. Sachvorlagen
+<sup>2</sup> Für die Stimmabgabe kreuzt die Wählerin oder der Wähler eigenhändig das Feld neben dem Namenszug der Kandidaturen an.
 
-Für die Ermittlung des Abstimmungsergebnisses fallen die leeren und
-ungültigen Stimmzettel ausser Betracht.
-1
+###### Art. 68 2. stille Wahl
 
-Eine Sachvorlage ist angenommen, wenn mehr Stimmen dafür als
-dagegen abgegeben worden sind.
-2
+<sup>1</sup> Überschreitet die Gesamtzahl der vorgeschlagenen Personen die Zahl der zu besetzenden Sitze nicht, werden jene durch den Regierungsrat ohne Wahlgang als gewählt erklärt.
 
-3
+###### Art. 69 3. erster Wahlgang
 
-Bei Stimmengleichheit ist die Sachvorlage abgelehnt.
+<sup>1</sup> Findet keine stille Wahl statt, ist der erste Wahlgang durchzuführen.
 
-Für die Ermittlung des Ergebnisses der Abstimmung über einen Antrag und einen oder mehrere Gegenvorschläge sind im weiteren Art. 41
-Abs. 2 und 3 sowie Art. 43 und 44 anwendbar.
-4
+<sup>2</sup> Wenn durch eine stille Wahl nicht alle Sitze besetzt werden, ist ebenfalls der erste Wahlgang durchzuführen; in diesem Fall hat der Regierungsrat für die Einreichung von Wahlvorschlägen eine Nachfrist anzusetzen und allenfalls den Abstimmungstag neu festzulegen.
 
-Art. 50
+###### Art. 70 \* 4. zweiter Wahlgang
 
-2. Wahlen
+<sup>1</sup> Für die Sitze, die aufgrund des ersten Wahlganges nicht besetzt worden sind, ist spätestens 6 Wochen nach dem ersten Wahlgang ein zweiter Wahlgang durchzuführen; Art. 68 bleibt vorbehalten.
 
-Das Abstimmungsergebnis der Wahlen in den Landrat ist gemäss
-den Bestimmungen über die Verhältniswahl des Landrates und jenes
-der Wahlen in den Regierungsrat gemäss Art. 71-73 zu ermitteln.
-1
+<sup>2</sup> Neue Wahlvorschläge können bis 12.00 Uhr am Donnerstag nach erfolgter Durchführung des ersten Wahlganges eingereicht werden; Personen, die für den ersten Wahlgang keine Wahlvorschläge eingereicht haben, sind nicht berechtigt, Wahlvorschläge für den zweiten Wahlgang einzureichen.
 
-Das Abstimmungsergebnis für die Wahl der Abordnung in den Ständerat ist sinngemäss nach Art. 71-73 zu ermitteln.13
-2
+<sup>3</sup> Untersteht eine neu vorgeschlagene Person nicht dem Amtszwang, hat sie auf dem Wahlvorschlag schriftlich zu bestätigen, dass sie die allfällige Wahl annimmt.
 
-Stand: 1. September 2015
+<sup>4</sup> Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel für den zweiten Wahlgang; auf diesen hat es auch alle vorgeschlagenen Personen zu setzen, die im ersten Wahlgang nicht gewählt und deren Wahlvorschläge nicht bis 12.00 Uhr am Donnerstag nach erfolgter Durchführung des ersten Wahlganges durch die Vertretung des Wahlvorschlages schriftlich zurückgezogen worden sind.
 
-13
+<sup>5</sup> Der Wahlzettel für den zweiten Wahlgang ist zusammen mit dem übrigen Stimmmaterial den Stimmberechtigten spätestens 5 Tage vor dem Abstimmungstag zuzustellen.
 
-132.2
-Art. 51
+###### Art. 71 Ermittlung des Wahlergebnisses 1. Bereinigung der Wahlzettel
 
-Wahl- und Abstimmungsgesetz, WAG
+<sup>1</sup> Für die Ermittlung des Wahlergebnisses fallen die leeren und ungültigen Wahlzettel beziehungsweise Stimmen ausser Betracht. \*
 
-Abstimmungsprotokoll
+<sup>2</sup> Auf den gültigen Wahlzetteln sind Stimmen, die auf nicht vorgedruckte Kandidaturen lauten, vom Abstimmungsbüro zu streichen. \*
 
-Über das Ergebnis der Abstimmung ist ein Protokoll zu erstellen, das
-von allen Mitgliedern des kommunalen beziehungsweise des kantonalen Abstimmungsbüros unterzeichnet werden muss.
-1
+###### Art. 72 2. massgebendes Mehr
 
-Das Abstimmungsprotokoll hat zu enthalten:
-1. die Anzahl der im Stimmregister eingetragenen Stimmberechtigten;
-2. die Anzahl der eingegangenen Stimmrechtsausweise;
-3. die Anzahl der leeren, ungültigen und gültigen Stimmzettel beziehungsweise Wahlzettel;
-14
-4. bei Sachvorlagen die Anzahl der Ja- und Nein-Stimmen sowie bei
-Abstimmungen mit Gegenvorschlägen das Ergebnis der Zusatzfragen;
-5. bei Wahlen: die Zahl der auf die einzelnen Kandidatinnen und
-Kandidaten entfallenden gültigen Stimmen, wobei für die Reihenfolge die Stimmenzahl massgebend ist;
-6. das Ergebnis eines allfälligen Losentscheides.
-2
+<sup>1</sup> Im ersten Wahlgang entscheidet das absolute Mehr. Die Zahl der in Betracht fallenden Stimmen wird durch die doppelte Zahl der zu wählenden Behördenmitglieder geteilt. Die nächsthöhere ganze Zahl ist das absolute Mehr. \*
 
-Art. 52
+<sup>2</sup> Im zweiten Wahlgang ist das relative Mehr massgebend; gewählt sind die Vorgeschlagenen mit den höchsten Stimmenzahlen.
 
-Bekanntgabe und Erwahrung
+###### Art. 73 3. Ausscheidung
 
-Das kantonale Abstimmungsbüro gibt unmittelbar nach Beendigung
-der Auszählung unter Vorbehalt der Erwahrung das Abstimmungsergebnis bekannt.
-1
+<sup>1</sup> Erreichen mehr Personen als zu wählen sind das absolute Mehr, sind jene mit der höheren Stimmenzahl gewählt.
 
-Der Regierungsrat stellt nach Ablauf der Beschwerdefrist das Abstimmungsergebnis verbindlich fest (Erwahrung).
-2
+<sup>2</sup> Erreichen zwei oder mehrere Personen die gleiche Stimmenzahl, entscheidet das Los, das durch die Vorsitzende beziehungsweise den Vorsitzenden des kantonalen Abstimmungsbüros im Beisein der übrigen Mitglieder sofort gezogen werden muss.
 
-3
+## 7.3 Ständerat
 
-Der Erwahrungsbeschluss ist im Amtsblatt zu veröffentlichen.
+###### Art. 74 Amtsdauer
 
-VII.
+<sup>1</sup> Die Amtsdauer der Abordnung in den Ständerat beträgt vier Jahre.
 
-WAHLEN
+###### Art. 75 Amtsperiode
 
-A.
+<sup>1</sup> Die Amtsperiode der Abordnung in den Ständerat entspricht jener des Nationalrates.
 
-Landrat
+###### Art. 76 Wahl
 
-Art. 53
+<sup>1</sup> Die Wahl der Abordnung in den Ständerat erfolgt zusammen mit der Nationalratswahl.
 
-Wahlkreis
+<sup>2</sup> Ersatzwahlen können jederzeit vorgenommen werden.
 
-Die Einteilung der Wahlkreise richtet sich nach Art. 58 der Kantonsverfassung.
+<sup>3</sup> Im übrigen gelten die Bestimmungen von Art. 60–73 sinngemäss.
 
-14
+# 8 Rechtsschutz
 
-Wahl- und Abstimmungsgesetz, WAG
+###### Art. 77 Verwaltungsbeschwerde
 
-Art. 54
+<sup>1</sup> Gegen erstinstanzliche Entscheide kann Beschwerde beim Regierungsrat erhoben werden. \*
 
-132.2
+<sup>2</sup> Mit der Verwaltungsbeschwerde können auch Unregelmässigkeiten bei Wahlen und Abstimmungen geltend gemacht werden.
 
-Sitzverteilung
-1. Grundsatz
+###### Art. 78 \* Verfassungsgerichtsbeschwerde
 
-Für die Verteilung der Sitze auf die Wahlkreise ist die kantonale Einwohnerinnen- und Einwohnerstatistik (Personen mit Schweizerbürgerrecht sowie Ausländerinnen und Ausländer mit Niederlassungs- und
-Jahresaufenthaltsbewilligung) vom 31. Dezember des zweiten der Wahl
-vorausgehenden Kalenderjahres massgebend.
-Art. 55
+<sup>1</sup> Gegen Beschwerdeentscheide des Regierungsrates gemäss Art. 77 kann Beschwerde beim Verfassungsgericht erhoben werden.
 
-2. Wahlzahl
+<sup>2</sup> Gegen Entscheide des Regierungsrates und des Landrates über die Ausübung der politischen Rechte und über die Gültigkeit von Wahlen und Abstimmungen kann Beschwerde beim Verfassungsgericht erhoben werden; davon ausgenommen sind die Entscheide gemäss Art. 21, 34 sowie 38 Abs. 1.
 
-Die Wahlzahl ergibt sich, indem die Zahl der Kantonseinwohnerinnen
-und Kantonseinwohner durch die Mandatszahl 60 geteilt und das Ergebnis auf die nächste ganze Zahl aufgerundet wird.
-Art. 56
+###### Art. 78a \* Frist
 
-3. Sitzzahl
+<sup>1</sup> Die Beschwerde ist binnen 3 Tagen nach erfolgter Zustellung beziehungsweise nach Publikation des Entscheides einzureichen.
 
-Jeder Wahlkreis erhält zunächst so viele Sitze, als die Wahlzahl in
-der Zahl der Einwohnerinnen und Einwohner des Wahlkreises enthalten
-ist.
-1
+<sup>2</sup> Soll eine Unregelmässigkeit oder ein Entscheid, der nicht zugestellt oder publiziert worden ist, angefochten werden, beginnt die Frist mit dem Zeitpunkt, in welchem die Beschwerdeführerin oder der Beschwerdeführer von den Unregelmässigkeiten beziehungsweise vom Entscheid Kenntnis erhalten hat oder erhalten haben muss.
 
-Die auf diese Weise nicht zugeteilten Sitze fallen den Wahlkreisen
-mit den grössten Restzahlen zu; bei gleichen Restzahlen entscheidet
-das vom Landammann zu ziehende Los über die Zuteilung des betreffenden Restmandates.
-2
+###### Art. 79 Legitimation
 
-Jeder Wahlkreis hat Anspruch auf mindestens zwei Sitze; Wahlkreise, die sonst nicht mindestens auf zwei Sitze kommen, erhalten die
-letzten Restmandate.
-3
+<sup>1</sup> Zur Einreichung einer Verwaltungsbeschwerde oder einer Verfassungsgerichtsbeschwerde ist berechtigt:
 
-Der Regierungsrat stellt in dem der Wahl vorausgehenden Kalenderjahr durch Beschluss fest, wie viele Mitglieder des Landrates in jedem
-Wahlkreis zu wählen sind.
-4
+- 1. wer ein rechtliches oder tatsächliches, schutzwürdiges Interesse an der Aufhebung oder Änderung einer Verfügung oder eines Entscheides hat;
+- 2. politische Interessengruppen, wenn sie als juristische Person konstituiert und im Kanton politisch tätig sind.
 
-Art. 57
+###### Art. 80 \* Aufschiebende Wirkung
 
-Wahlfähigkeit
+<sup>1</sup> Beschwerden haben aufschiebende Wirkung.
 
-Für die Wahlfähigkeit gelten die Bestimmungen des Behördengesetzes5.
-Art. 58
+<sup>2</sup> Keine aufschiebende Wirkung haben Beschwerden:
 
-Verfahren
+- 1. bei Wahlen;
+- 2. wenn sich die Beschwerde auf eine Abstimmung bezieht und die Beschwerde vor dem Abstimmungstag eingereicht worden ist;
+- 3. gegen Verfügungen und Entscheide gemäss Art. 10 Abs. 4.
 
-Die Wahlen sind gemäss den Bestimmungen des Gesetzes über die
-Verhältniswahl des Landrates6 durchzuführen.
+<sup>3</sup> Wird einer Beschwerde bei Wahlen durch die Beschwerdeinstanz die aufschiebende Wirkung erteilt, haben die bisherigen Amtsinhaberinnen und Amtsinhaber bis zum rechtskräftigen Entscheid Sitz und Stimme.
 
-Stand: 1. September 2015
+# 9 Straf-, Übergangs- und Schlussbestimmungen
 
-15
+###### Art. 81 Strafbestimmung
 
-132.2
-B.
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes werden mit Busse bestraft. \*
 
-Wahl- und Abstimmungsgesetz, WAG
+###### Art. 82 Vollzug
 
-Regierungsrat
+<sup>1</sup> Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 
-Art. 59
+<sup>2</sup> Er ordnet insbesondere die Zuständigkeit und das Verfahren der Behörden.
 
-Wahltag
+###### Art. 83 Änderung bestehender Gesetze 1. Proporzgesetz
 
-Die Regierungsratswahlen sind gleichzeitig mit den Landratswahlen
-durchzuführen.
-1
+<sup>1</sup> Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates[^4] wird wie folgt geändert: …
 
-2
+###### Art. 84 2. Behördengesetz
 
-Ersatzwahlen können jederzeit vorgenommen werden.
+<sup>1</sup> Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz)[^5] wird wie folgt geändert: …
 
-Art. 60
+###### Art. 85 3. Gerichtsgesetz
 
-Wahlvorschläge
-1. Vorschlagsrecht
+<sup>1</sup> Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)[^6] wird wie folgt geändert: …
 
-Wahlvorschläge können von jeder Person eingereicht werden, die das
-Aktivbürgerrecht besitzt.
-Art. 61
+###### Art. 86 Amtsdauer des Regierungsrates und der Abordnung in den Ständerat
 
-2. Inhalt
+<sup>1</sup> Die amtierenden Mitglieder des Regierungsrates bleiben bis zum 30. Juni 1998 im Amt.
 
-Die Wahlvorschläge dürfen höchstens so viele Namen wahlfähiger
-Personen enthalten, als Sitze zu besetzen sind; die Kandidatinnen und
-Kandidaten sind mit Name, Vorname, Beruf, Geburtsjahr und Wohnadresse zu bezeichnen.
-1
+<sup>2</sup> Der amtierende Landammann und der amtierende Landesstatthalter bleiben bis zum 30. Juni 1997 im Amt.
 
-Die Wahlvorschläge sind durch den oder die Antragstellenden zu unterzeichnen.
-2
+<sup>3</sup> Das amtierende Mitglied des Ständerates bleibt bis zum 26. April 1998 im Amt.
 
-Art. 62
+###### Art. 87 Landratsverordnung und Regierungsratsverordnung
 
-3. Einreichung
+<sup>1</sup> Bis zum Erlass des Geschäftsverkehrsgesetzes für den Landrat (Landratsgesetz) und des Geschäftsverkehrsgesetzes für den Regierungsrat (Regierungsratsgesetz) bleiben die Landratsverordnung[^7] und die Regierungsratsverordnung[^8] in Kraft.
 
-Wahlvorschläge müssen bis zum 48. Tag (7. Montag) vor dem Wahltag bis 12.00 Uhr beim kantonalen Abstimmungsbüro eingetroffen
-sein.16
-1
+###### Art. 88 Referendum und Inkrafttreten
 
-Nach diesem Zeitpunkt eingereichte Wahlvorschläge fallen ausser
-Betracht.
-2
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Wahlvorschläge können nach ihrer Veröffentlichung nicht mehr zurückgezogen werden.
-3
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen; vorbehalten bleibt die Genehmigung durch den Bund.
 
-Art. 63
+<sup>3</sup> Der Regierungsrat hat den Zeitpunkt des Inkrafttretens[^9] festzulegen.
 
-4. Wahlablehnung
+<sup>4</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April 1967 über die Organisation und das Verfahren der gesetzgebenden und vollziehenden kantonalen Gewalten (Organisationsgesetz)[^10], das Gesetz vom 26. April 1970 über die politischen Rechte der Frauen in den Gemeinden[^11] sowie das Gesetz vom 30. April 1972 über die politischen Rechte der Frauen im Kanton[^12].
 
-Untersteht eine vorgeschlagene Person nicht dem Amtszwang, kann
-sie die Wahlablehnung binnen fünf Tagen seit Erhalt der amtlichen Mitteilung schriftlich bekanntgeben.16
-1
+A 1997, 509, 859
 
-Das kantonale Abstimmungsbüro hat in diesem Fall den Namen zu
-streichen.
-2
+# Änderungstabelle - Nach Beschluss
 
-16
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.03.1997 | 15.06.1997 | Erlass | Erstfassung | A 1997, 509, 859 |
+| 23.06.1999 | 29.11.1999 | Art. 37 Abs. 1, 4. | aufgehoben | A 1999, 937, 1906 |
+| 23.06.1999 | 29.11.1999 | Art. 50 Abs. 2 | geändert | A 1999, 937, 1906 |
+| 12.06.2002 | 01.09.2002 | Art. 51 Abs. 2, 4. | geändert | A 2002, 978, 1311 |
+| 25.10.2006 | 01.01.2007 | Art. 25 Abs. 1, 4. | geändert | A 2006, 1705, A 2007, 5 |
+| 25.10.2006 | 01.01.2007 | Art. 81 Abs. 1 | geändert | A 2006, 1705, A 2007, 5 |
+| 27.05.2009 | 01.09.2009 | Art. 38a | eingefügt | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 40 Abs. 1, 1. | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 40 Abs. 1, 5. | aufgehoben | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 48 | totalrevidiert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 62 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 66 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 66 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 67 | totalrevidiert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 71 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 14.12.2011 | 01.01.2013 | Erlasstitel | geändert | A 2011, 1743; A 2012, 558 |
+| 14.12.2011 | 01.01.2013 | Art. 1 Abs. 1 | geändert | A 2011, 1743; A 2012, 558 |
+| 27.05.2015 | 01.09.2015 | Art. 78 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.09.2015 | Art. 78a | eingefügt | A 2015, 881, 1338 |
+| 27.05.2015 | 01.09.2015 | Art. 80 | totalrevidiert | A 2015, 881, 1338 |
+| 12.04.2017 | 01.08.2017 | Art. 4 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 26 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 28 Abs. 1 | geändert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 31 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 37 Abs. 2 | geändert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 48 Abs. 2 | geändert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 48 Abs. 3 | geändert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 60 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 61 Abs. 2 | aufgehoben | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 63 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 70 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 71 Abs. 1 | geändert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 72 Abs. 1 | geändert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 77 Abs. 1 | geändert | A 2017, 593, 1263 |
 
-Wahl- und Abstimmungsgesetz, WAG
+# Änderungstabelle - Nach Artikel
 
-Art. 64
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.03.1997 | 15.06.1997 | Erstfassung | A 1997, 509, 859 |
+| Erlasstitel | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
+| Art. 1 Abs. 1 | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
+| Art. 4 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 25 Abs. 1, 4. | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
+| Art. 26 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 28 Abs. 1 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 31 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 37 Abs. 1, 4. | 23.06.1999 | 29.11.1999 | aufgehoben | A 1999, 937, 1906 |
+| Art. 37 Abs. 2 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 38a | 27.05.2009 | 01.09.2009 | eingefügt | A 2009, 919, 1524 |
+| Art. 40 Abs. 1, 1. | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 40 Abs. 1, 5. | 27.05.2009 | 01.09.2009 | aufgehoben | A 2009, 919, 1524 |
+| Art. 48 | 27.05.2009 | 01.09.2009 | totalrevidiert | A 2009, 919, 1524 |
+| Art. 48 Abs. 2 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 48 Abs. 3 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 50 Abs. 2 | 23.06.1999 | 29.11.1999 | geändert | A 1999, 937, 1906 |
+| Art. 51 Abs. 2, 4. | 12.06.2002 | 01.09.2002 | geändert | A 2002, 978, 1311 |
+| Art. 60 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 61 Abs. 2 | 12.04.2017 | 01.08.2017 | aufgehoben | A 2017, 593, 1263 |
+| Art. 62 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 63 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 66 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 66 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 67 | 27.05.2009 | 01.09.2009 | totalrevidiert | A 2009, 919, 1524 |
+| Art. 70 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 71 Abs. 1 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 71 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 72 Abs. 1 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 77 Abs. 1 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 78 | 27.05.2015 | 01.09.2015 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 78a | 27.05.2015 | 01.09.2015 | eingefügt | A 2015, 881, 1338 |
+| Art. 80 | 27.05.2015 | 01.09.2015 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 81 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
 
-132.2
-
-5. Bereinigung
-
-Das kantonale Abstimmungsbüro prüft die Antragsberechtigung der
-Antragstellenden und die Wahlfähigkeit der vorgeschlagenen Personen.
-1
-
-Wahlvorschläge, die von Unberechtigten eingereicht werden, sind
-auszuscheiden; die Namen von vorgeschlagenen Personen, welche die
-Wahlfähigkeit nicht besitzen, sind zu streichen.
-2
-
-Enthält ein Wahlvorschlag mehr Namen, als Sitze zu besetzen sind,
-sind die Namen der überzählig vorgeschlagenen Personen zu streichen.
-3
-
-Art. 65
-
-6. Auflage
-
-Die Wahlvorschläge sind nach erfolgter Bereinigung bis zum Abstimmungstag zur Einsichtnahme in der Staatskanzlei öffentlich aufzulegen.
-Art. 66
-
-Kandidatinnen- und Kandidatenliste
-
-Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel mit den vorgedruckten Kandidaturen.16
-1
-
-Werden bei Erneuerungswahlen bisherige Mitglieder in Vorschlag
-gebracht, sind diese in der Reihenfolge ihres Wahlalters an die Spitze
-des Wahlzettels zu setzen; im Übrigen sind die Namen der vorgeschlagenen Personen in alphabetischer Reihenfolge aufzuführen.16
-2
-
-Sofern der Wahlvorschlag im Auftrag einer politischen Interessengruppe eingereicht wurde, ist die Zugehörigkeit der vorgeschlagenen
-Person zu dieser Interessengruppe in Klammer anzugeben; ebenso ist
-der Zusatz «bisher» anzubringen.
-3
-
-Art. 67
-
-Wahlakt16
-1. Grundsatz
-
-Es können nur Personen gewählt werden, die auf dem Wahlzettel
-vorgedruckt sind.
-1
-
-Für die Stimmabgabe kreuzt die Wählerin oder der Wähler eigenhändig das Feld neben dem Namenszug der Kandidaturen an.
-2
-
-Art. 68
-
-2. stille Wahl
-
-Überschreitet die Gesamtzahl der vorgeschlagenen Personen die Zahl
-der zu besetzenden Sitze nicht, werden jene durch den Regierungsrat
-ohne Wahlgang als gewählt erklärt.
-Stand: 1. September 2015
-
-17
-
-132.2
-Art. 69
-1
-
-Wahl- und Abstimmungsgesetz, WAG
-
-3. erster Wahlgang
-
-Findet keine stille Wahl statt, ist der erste Wahlgang durchzuführen.
-
-Wenn durch eine stille Wahl nicht alle Sitze besetzt werden, ist ebenfalls der erste Wahlgang durchzuführen; in diesem Fall hat der Regierungsrat für die Einreichung von Wahlvorschlägen eine Nachfrist anzusetzen und allenfalls den Abstimmungstag neu festzulegen.
-2
-
-Art. 70
-
-4. zweiter Wahlgang
-
-Für die Sitze, die aufgrund des ersten Wahlganges nicht besetzt
-worden sind, ist spätestens acht Wochen nach dem ersten Wahlgang
-ein zweiter Wahlgang durchzuführen; Art. 68 bleibt vorbehalten.
-1
-
-Wahlvorschläge können binnen fünf Tagen nach erfolgter Durchführung des ersten Wahlganges eingereicht werden; Personen, die für den
-ersten Wahlgang keine Wahlvorschläge eingereicht haben, sind nicht
-berechtigt, Wahlvorschläge für den zweiten Wahlgang einzureichen.
-2
-
-Untersteht eine neu vorgeschlagene Person nicht dem Amtszwang,
-hat sie vor dem Ablauf der Einreichungsfrist schriftlich zu erklären, dass
-sie die allfällige Wahl annehmen wird.
-3
-
-Das kantonale Abstimmungsbüro erstellt unmittelbar nach der Bereinigung der Wahlvorschläge den Wahlzettel für den zweiten Wahlgang;
-auf diesen hat es auch alle vorgeschlagenen Personen zu setzen, die
-im ersten Wahlgang nicht gewählt worden sind und deren Wahlvorschlag nicht binnen dreier Tage nach dem ersten Wahlgang durch die
-Antragstellerin oder den Antragsteller schriftlich zurückgezogen wird.16
-4
-
-Der Wahlzettel für den zweiten Wahlgang ist zusammen mit dem übrigen Stimmmaterial den Stimmberechtigten spätestens sieben Tage vor
-dem Abstimmungstag zuzustellen.16
-5
-
-Art. 71
-
-Ermittlung des Wahlergebnisses
-1. Bereinigung der Wahlzettel
-
-Für die Ermittlung des Wahlergebnisses fallen die ungültigen Wahlzettel ausser Betracht.
-1
-
-Auf den gültigen Wahlzetteln sind Stimmen, die auf nicht vorgedruckte Kandidaturen lauten, vom Abstimmungsbüro zu streichen.16
-2
-
-18
-
-Wahl- und Abstimmungsgesetz, WAG
-
-Art. 72
-
-132.2
-
-2. massgebendes Mehr
-
-Im ersten Wahlgang entscheidet das absolute Mehr; es ist erreicht,
-wenn eine vorgeschlagene Person mehr als die Hälfte der Zahl der in
-Betracht fallenden Stimmen (gültige und leere Wahlzettel) erreicht.
-1
-
-Im zweiten Wahlgang ist das relative Mehr massgebend; gewählt
-sind die Vorgeschlagenen mit den höchsten Stimmenzahlen.
-2
-
-Art. 73
-
-3. Ausscheidung
-
-Erreichen mehr Personen als zu wählen sind das absolute Mehr, sind
-jene mit der höheren Stimmenzahl gewählt.
-1
-
-Erreichen zwei oder mehrere Personen die gleiche Stimmenzahl,
-entscheidet das Los, das durch die Vorsitzende beziehungsweise den
-Vorsitzenden des kantonalen Abstimmungsbüros im Beisein der übrigen
-Mitglieder sofort gezogen werden muss.
-2
-
-C.
-
-Ständerat
-
-Art. 74
-
-Amtsdauer
-
-Die Amtsdauer der Abordnung in den Ständerat beträgt vier Jahre.
-Art. 75
-
-Amtsperiode
-
-Die Amtsperiode der Abordnung in den Ständerat entspricht jener des
-Nationalrates.
-Art. 76
-
-Wahl
-
-Die Wahl der Abordnung in den Ständerat erfolgt zusammen mit der
-Nationalratswahl.
-1
-
-2
-
-Ersatzwahlen können jederzeit vorgenommen werden.
-
-3
-
-Im übrigen gelten die Bestimmungen von Art. 60-73 sinngemäss.
-
-Stand: 1. September 2015
-
-19
-
-132.2
-VIII.
-
-Wahl- und Abstimmungsgesetz, WAG
-
-RECHTSSCHUTZ
-
-Art. 77
-
-Verwaltungsbeschwerde
-
-Gegen Entscheide der Stimmregisterführerin oder des Stimmregisterführers, des kommunalen Abstimmungsbüros, der Staatskanzlei und
-des kantonalen Abstimmungsbüros kann Beschwerde beim Regierungsrat erhoben werden.19
-1
-
-Mit der Verwaltungsbeschwerde können auch Unregelmässigkeiten
-bei Wahlen und Abstimmungen geltend gemacht werden.
-2
-
-Art. 78
-
-Verfassungsgerichtsbeschwerde19
-
-Gegen Beschwerdeentscheide des Regierungsrates gemäss Art. 77
-kann Beschwerde beim Verfassungsgericht erhoben werden.
-1
-
-Gegen Entscheide des Regierungsrates und des Landrates über die
-Ausübung der politischen Rechte und über die Gültigkeit von Wahlen
-und Abstimmungen kann Beschwerde beim Verfassungsgericht erhoben werden; davon ausgenommen sind die Entscheide gemäss Art. 21,
-34 sowie 38 Abs. 1.
-2
-
-Art. 78a
-
-Frist19
-
-Die Beschwerde ist binnen 3 Tagen nach erfolgter Zustellung beziehungsweise nach Publikation des Entscheides einzureichen.
-1
-
-Soll eine Unregelmässigkeit oder ein Entscheid, der nicht zugestellt
-oder publiziert worden ist, angefochten werden, beginnt die Frist mit
-dem Zeitpunkt, in welchem die Beschwerdeführerin oder der Beschwerdeführer von den Unregelmässigkeiten beziehungsweise vom Entscheid
-Kenntnis erhalten hat oder erhalten haben muss.
-2
-
-Art. 79
-
-Legitimation
-
-Zur Einreichung einer Verwaltungsbeschwerde oder einer Verfassungsgerichtsbeschwerde ist berechtigt:
-1. wer ein rechtliches oder tatsächliches, schutzwürdiges Interesse an
-der Aufhebung oder Änderung einer Verfügung oder eines Entscheides hat;
-2. politische Interessengruppen, wenn sie als juristische Person konstituiert und im Kanton politisch tätig sind.
-
-20
-
-Wahl- und Abstimmungsgesetz, WAG
-
-Art. 80
-1
-
-132.2
-
-Aufschiebende Wirkung19
-
-Beschwerden haben aufschiebende Wirkung.
-
-Keine aufschiebende Wirkung haben Beschwerden:
-1. bei Wahlen;
-2. wenn sich die Beschwerde auf eine Abstimmung bezieht und die
-Beschwerde vor dem Abstimmungstag eingereicht worden ist;
-3. gegen Verfügungen und Entscheide gemäss Art. 10 Abs. 4.
-2
-
-Wird einer Beschwerde bei Wahlen durch die Beschwerdeinstanz die
-aufschiebende Wirkung erteilt, haben die bisherigen Amtsinhaberinnen
-und Amtsinhaber bis zum rechtskräftigen Entscheid Sitz und Stimme.
-3
-
-IX.
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 81
-
-Strafbestimmung
-
-Widerhandlungen gegen Bestimmungen dieses Gesetzes werden mit
-Busse15 bestraft.
-Art. 82
-
-Vollzug
-
-Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Vorschriften.
-1
-
-Er ordnet insbesondere die Zuständigkeit und das Verfahren der Behörden.
-2
-
-Art. 83
-
-Änderung bestehender Gesetze
-1. Proporzgesetz
-
-Das Gesetz vom 26. April 1981 über die Verhältniswahl des Landrates6
-wird wie folgt geändert: ...
-Art. 84
-
-2. Behördengesetz
-
-Das Gesetz vom 25. April 1971 über die kantonalen und kommunalen
-Behörden (Behördengesetz)5 wird wie folgt geändert: ...
-Art. 85
-
-3. Gerichtsgesetz
-
-Das Gesetz vom 28. April 1968 über die Organisation und das Verfahren der Gerichte (Gerichtsgesetz)7 wird wie folgt geändert: ...
-
-Stand: 1. September 2015
-
-21
-
-132.2
-Art. 86
-
-Wahl- und Abstimmungsgesetz, WAG
-
-Amtsdauer des Regierungsrates und der Abordnung in
-den Ständerat
-
-Die amtierenden Mitglieder des Regierungsrates bleiben bis zum 30.
-Juni 1998 im Amt.
-1
-
-Der amtierende Landammann und der amtierende Landesstatthalter
-bleiben bis zum 30. Juni 1997 im Amt.
-2
-
-Das amtierende Mitglied des Ständerates bleibt bis zum 26. April
-1998 im Amt.
-3
-
-Art. 87
-
-Landratsverordnung und Regierungsratsverordnung
-
-Bis zum Erlass des Geschäftsverkehrsgesetzes für den Landrat (Landratsgesetz) und des Geschäftsverkehrsgesetzes für den Regierungsrat
-(Regierungsratsgesetz) bleiben die Landratsverordnung8 und die Regierungsratsverordnung9 in Kraft.
-Art. 88
-1
-
-Referendum und Inkrafttreten
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
-aufzunehmen; vorbehalten bleibt die Genehmigung durch den Bund.
-2
-
-3
-
-Der Regierungsrat hat den Zeitpunkt des Inkrafttretens1 festzulegen.
-
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April 1967 über die Organisation
-und das Verfahren der gesetzgebenden und vollziehenden kantonalen
-Gewalten (Organisationsgesetz)10, das Gesetz vom 26. April 1970 über
-die politischen Rechte der Frauen in den Gemeinden11 sowie das Gesetz vom 30. April 1972 über die politischen Rechte der Frauen im Kanton12.
-4
-
-1
-
-A 1997, 509, 859; vom Bund genehmigt am 30. April 1997; in Kraft seit 15. Juni 1997
-NG 933.1
-3
-Der Begriff «Standeskanzlei» ist durch den Begriff «Staatskanzlei» ersetzt; Fassung
-gemäss Landratsbeschluss vom 4. Februar 1998, A 1998, 216, 699
-4
-SR 116
-5
-NG 161.1
-6
-NG 132.1
-7
-NG 261.1
-8
-NG 151.11
-9
-NG 151.12
-2
-
-22
-
-Wahl- und Abstimmungsgesetz, WAG
-
-132.2
-
-10
-
-A 1967, 537; 1972, 722, 1047; 1974, 776; 1981, 532; 1988, 871; 1989, 1542
-A 1970, 710
-12
-A 1972, 719
-13
-Fassung gemäss Landratsbeschluss vom 23. Juni 1999, A 1999, 937, 1906; in Kraft seit
-29. November 1999
-14
-Fassung gemäss Landratsbeschluss vom 12. Juni 2002, A 2002, 978, 1311; in Kraft seit
-1. September 2002
-15
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in
-Kraft seit 1. Januar 2007
-16
-Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 919, 1524; in Kraft seit
-1. September 2009
-17
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012,
-558; in Kraft seit 1. Januar 2013
-18
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in
-Kraft seit 1. Januar 2015
-19
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. September 2015
-11
-
-Stand: 1. September 2015
-
-23
+[^1]: NG 921.1
+[^2]: NG 161.1
+[^3]: NG 132.1
+[^4]: NG 132.1
+[^5]: NG 161.1
+[^6]: NG 261.1
+[^7]: NG 151.11
+[^8]: NG 151.12
+[^9]: Vom Bund genehmigt am 30. April 1997; in Kraft seit 15. Juni 1997
+[^10]: A 1967, 537; 1972, 722, 1047; 1974, 776; 1981, 532; 1988, 871; 1989, 1542
+[^11]: A 1970, 710
+[^12]: A 1972, 719
