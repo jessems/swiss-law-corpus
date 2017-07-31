@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.211"
 title: "Reglement über Schülerinnen- und Schülerbeurteilung, Promotion und Übertritte an der Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/82938/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/82939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16798"
 format: "pdf"
 ---
@@ -17,7 +17,6 @@ Der Erziehungsrat des Kantons Schwyz,
 gestützt auf § 27 des Volksschulgesetzes vom 19. Oktober 2005, 2
 
 beschliesst:
-
 I. Allgemeines
 §1
 
@@ -31,24 +30,24 @@ Es regelt die Schülerinnen- und Schülerbeurteilung, die Promotion sowie die
 2
 
 II. Beurteilung
-§2
+§23
 
 Grundsätze
 
-Die Schülerinnen und Schüler werden beurteilt. Die Beurteilung erfolgt während des Lernprozesses vor allem förderorientiert und beim Abschluss einzelner
-Lernsequenzen leistungsorientiert.
+Die Schülerinnen und Schüler werden beurteilt. Die Beurteilung erfolgt während des Lernprozesses vor allem formativ und beim Abschluss einzelner Lernsequenzen summativ.
 2
-Grundlagen für die Beurteilung bilden die im Lehrplan festgelegten Ziele.
+Grundlagen für die Beurteilung bilden die im Lehrplan festgelegten Kompetenzen.
 3
 Die Lehrperson hat über jede Schülerin und jeden Schüler periodisch auf den
 vom Erziehungsrat bestimmten Formularen Bericht zu erstatten über die Leistungen in den einzelnen Unterrichtsfächern, über das Verhalten und über den
 Schulbesuch.
 1
 
-§3
+§34
 
-Leistungsbeurteilung
+Leistungsanforderungen
 
+1
 Die Leistungen der Schülerinnen und Schüler werden mit ganzen und halben
 Noten bewertet. Eine weitere Unterteilung ist unzulässig. Es gilt die folgende
 Notenskala:
@@ -59,39 +58,41 @@ Notenskala:
 4 = genügend
 1 = sehr schwach
 2
-Die Bewertungsmassstäbe richten sich nach den Lernzielanforderungen der
-betreffenden Schulart.
+Die Bewertungsmassstäbe richten sich nach den Anforderungen der betreffenden Schulart.
 3
 Die Fächer, in denen Noten zu erteilen sind, werden in den Vollzugsvorschriften (Anhang der Zeugnisse) genannt.
+
+§45
+
+Verhaltensbeurteilung
+
+Das Lern- und Arbeitsverhalten sowie das Sozialverhalten werden formativ und
+summativ beurteilt.
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 1
 
 613.211
-§4
-
-Verhaltensbeurteilung
-
-1
-Das Lern- und Arbeitsverhalten sowie das Sozialverhalten werden lernziel- und
-förderorientiert beurteilt.
-2
 Die Beurteilung des Verhaltens erfolgt im Zeugnis mit den Begriffen:
-- Lernziel übertroffen;
-- Lernziel erreicht;
-- Lernziel teilweise erreicht;
-- Lernziel nicht erreicht.
+Das Verhalten übertrifft die altersgemässen Erwartungen.
+Das Verhalten entspricht den altersgemässen Erwartungen.
+Das Verhalten entspricht den altersgemässen Erwartungen in einzelnen
+Aspekten nicht.
+- Das Verhalten entspricht den altersgemässen Erwartungen grundsätzlich
+nicht.
 3
-Die Lernziele, die zu beurteilen sind, sind in den Vollzugsvorschriften (Anhang
-der Zeugnisse) aufgeführt.
+Die Kompetenzen, welche zu beurteilen sind, sind in den Vollzugsvorschriften
+(Anhang der Zeugnisse) aufgeführt.
 4
-Werden eines oder mehrere der Lernziele voraussichtlich mit “nicht erreicht“
-beurteilt, so hat die Lehrperson frühzeitig mit den Erziehungsberechtigten in
-Verbindung zu treten.
+Werden eine oder mehrere der Kompetenzen voraussichtlich mit der tiefsten
+Bewertung beurteilt, so hat die Lehrperson frühzeitig mit den Erziehungsberechtigten in Verbindung zu treten.
+2
 
-§53
+-
+
+§56
 
 Sonderfälle
 
@@ -130,15 +131,15 @@ Die Erziehungsberechtigten erhalten das Zeugnis zur Einsichtnahme und bestätige
 Lehrperson festgesetzten Frist wieder zurückzugeben.
 1
 
-2
-
-613.211
 §7
 
 Wohnortswechsel
 
 Bei Wohnortswechsel ist das Zeugnis mit den übrigen Schulakten durch die
 Schulbehörde weiterzuleiten.
+2
+
+613.211
 §8
 
 Dokumentation, Schulkontrolle
@@ -167,52 +168,57 @@ In begründeten Fällen kann der Schulrat für den Promotionsentscheid weitere
 Kriterien wie die Gesamtbeurteilung der Schülerin oder des Schülers, das Lehrerurteil, die Meinung der Erziehungsberechtigten, die schulischen und ausserschulischen Förderungsmöglichkeiten mitberücksichtigen.
 1
 
-§ 10
+§ 10 7
 
 Steignorm
 
 In der Primarschule ist die Note 3.5 die Steignorm. Sie wird als Promotionsnote wie folgt errechnet:
 2. und 3. Klasse:
 - Deutsch:
-50% Durchschnitt mündliche und schriftliche Note
+50% Durchschnitt mündliche und schriftliche
+Note
 - Mathematik:
 50% Notenwert
-Promotionsnote: gewichteter Mittelwert dieser zwei Fachbereiche
+Promotionsnote: gewichteter Mittelwert dieser zwei Fachbereiche.
 4. bis 6. Klasse:
-- Deutsch:
-40% Durchschnitt mündliche und schriftliche Note
-- Mathematik:
+- Deutsch
+40% Durchschnitt mündliche und schriftliche
+Note
+- Mathematik
 40% Notenwert
-- Mensch & Umwelt: 20% Notenwert
-Promotionsnote: gewichteter Mittelwert dieser drei Fachbereiche
+- Natur, Mensch, Gesellschaft 20% Notenwert
+Promotionsnote: gewichteter Mittelwert dieser drei Fachbereiche.
 2
 In der dreiteiligen Sekundarstufe I ist die Note 4.0 die Steignorm. Sie wird als
 Promotionsnote aus den Fächergruppen Sprachen, Mathematik und Mensch &
 Umwelt wie folgt errechnet:
 Realschule:
 - Deutsch:
-30% Durchschnitt mündliche und schriftliche Note
+30% Durchschnitt mündliche und schriftliche
+Note
 - Fremdsprachen:
 10% Durchschnitt der belegten Fremdsprachen
+- Mathematik:
+40% Notenwert
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 3
 
 613.211
-Mathematik:
-40% Notenwert
-Mensch & Umwelt: 20% Durchschnitt Naturlehre, Geografie und Geschichte
+20%Durchschnitt Naturlehre, Geografie und Geschichte
 Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche
 Sekundarschule:
 - Deutsch:
-20% Durchschnitt mündliche und schriftliche Note
+20% Durchschnitt mündliche und schriftliche
+Note
 - Fremdsprachen:
 20% Durchschnitt der belegten Fremdsprachen
 - Mathematik:
 40% Notenwert
-- Mensch & Umwelt: 20% Durchschnitt Naturlehre, Geografie und Geschichte
+- Mensch & Umwelt:
+20% Durchschnitt Naturlehre, Geografie und Geschichte
 Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche
 3
 Die Steignorm resp. Promotionsnote wird nach mathematischer Regel auf eine
@@ -225,11 +231,12 @@ Die Kleinklassen, die Werkschulen, die Stammklassen C, die Heilpädagogischen Ta
 Die Promotion in der kooperativen Sekundarstufe I wird im Rahmen des Umstufungsverfahrens geregelt.
 -
 
+Mensch & Umwelt:
+
 § 11
 
 Verfahren
 
-1
 Erscheint die Promotion einer Schülerin oder eines Schülers gefährdet, so hat
 die Lehrperson die Pflicht, die Erziehungsberechtigten mindestens drei Monate
 vor Schulschluss schriftlich zu informieren.
@@ -240,6 +247,7 @@ Erziehungsberechtigten bis Ende Juni dem Schulrat einzureichen.
 Verfügungen über Nichtpromotion und bedingte Promotion (gemäss § 13 Abs.
 1) stellt der Schulrat den Erziehungsberechtigten mit Rechtsmittelbelehrung
 schriftlich zu.
+1
 
 § 12
 
@@ -251,26 +259,26 @@ Auf Antrag der Lehrperson und im Einvernehmen mit den Erziehungsberechtigten kan
 Liegt das Einverständnis der Erziehungsberechtigten nicht vor, kann ein schulpsychologisches Gutachten verlangt werden.
 1
 
-§ 13 4
+§ 13 8
 
 Sonderfälle
 
-1
 Bei besonderen Verhältnissen wie Fremdsprachigkeit, Zuzug aus anderen
 Schulverhältnissen, krankheitsbedingtem Leistungsabfall, diagnostizierter Teilleistungsschwäche usw. kann der Schulrat mit dem Einverständnis der Abteilung
 Schulcontrolling ein bedingtes Aufsteigen in die höhere Klasse gestatten.
-2
-Nach einer Bewährungszeit von frühestens zehn Wochen entscheidet der
-Schulrat auf Antrag der Klassenlehrperson und nach Rücksprache mit der Abtei-
+1
 
 4
 
 613.211
-lung Schulcontrolling über das Verbleiben in der Klasse oder auf Rückversetzung.
+Nach einer Bewährungszeit von frühestens zehn Wochen entscheidet der
+Schulrat auf Antrag der Klassenlehrperson und nach Rücksprache mit der Abteilung Schulcontrolling über das Verbleiben in der Klasse oder auf Rückversetzung.
 3
 Eine Nichtpromotion am Ende der 1. Primarklasse setzt das Einverständnis der
 Erziehungsberechtigten voraus.
-§ 14 5
+2
+
+§ 14 9
 
 Einmalige Repetition
 
@@ -291,13 +299,13 @@ IV. Übertritte und Umstufungen
 
 Durchlässigkeit
 
-1
 Die Durchlässigkeit ist auf allen Stufen der Volksschule grundsätzlich gewährleistet.
 2
 Übertritte und Umstufungen auf der Sekundarstufe I sind während des Schuljahrs möglich.
+1
 
 a) Übertritte auf der Primarstufe
-§ 17 6
+§ 17 10
 
 Übertritte
 - aus der Primarschule in die Kleinklasse oder in die Sonderschule
@@ -305,28 +313,29 @@ a) Übertritte auf der Primarstufe
 Über die Zuweisung in die Kleinklasse entscheidet die Schulleitung und über
 die Zuweisung in die Sonderschule das Amt für Volksschulen und Sport gemäss
 Volksschulverordnung.
-§ 18 7
+§ 18 11
 
 - aus der Kleinklasse in die Primarschule oder aus der Sonderschule in die Kleinklasse oder in die Primarschule
 
-1
 Übertritte von der Kleinklasse in die Primarschule oder von der Sonderschule
 in die Kleinklasse oder in die Primarschule sind möglich, sofern dafür die nötigen Voraussetzungen gegeben sind.
-2
-Über den Übertritt von der Kleinklasse in die Primarschule entscheidet die
-Schulleitung im gleichen Verfahren wie bei der Zuweisung. Sie kann bei der
 
-SRSZ 1.2.2016
+1
+
+SRSZ 1.2.2018
 
 5
 
 613.211
+Über den Übertritt von der Kleinklasse in die Primarschule entscheidet die
+Schulleitung im gleichen Verfahren wie bei der Zuweisung. Sie kann bei der
 Entscheidung die Abteilung Schulpsychologie und die Abteilung Schulcontrolling beiziehen.
 3
 Über den Übertritt von der Sonderschule in die Kleinklasse oder in die Primarschule entscheidet das Amt für Volksschulen und Sport gemäss Volksschulverordnung.
+2
 
 b) Übertritte von der Primarstufe in die Sekundarstufe I
-§ 19 8
+§ 19 12
 
 Übertritt
 
@@ -364,11 +373,10 @@ Orientierung
 Spätestens zu Beginn der 6. Klasse stellt die Lehrperson den Erziehungsberechtigten sowie den Schülerinnen und Schülern das Übertrittsverfahren vor. Lehrpersonen der Sekundarstufe I können beigezogen werden, um über die Anforderungen und den Charakter der verschiedenen Bildungsarten der Sekundarstufe I
 zu informieren. Den Erziehungsberechtigten wird ausserdem eine Orientierungsschrift mit den wichtigsten Merkmalen des Zuweisungsverfahrens zur Verfügung
 gestellt.
-
 6
 
 613.211
-§ 23 9
+§ 23 13
 
 Zuweisung im Regelfall
 
@@ -393,7 +401,8 @@ Eine Repetition der 6. Klasse ist grundsätzlich nicht vorgesehen. Ein begründe
 Zuweisungsentscheid
 
 Der Zuweisungsentscheid ist von der Klassenlehrperson, von den Erziehungsberechtigten und von der Schulleitung zu unterzeichnen. Er ist den Erziehungsberechtigten und den Abnehmerschulen bis spätestens 5. April zuzustellen.
-§ 25 10
+
+§ 25 14
 
 Uneinigkeit
 
@@ -403,7 +412,8 @@ sucht in einem weiteren Gespräch zwischen Klassenlehrperson, Erziehungsberechti
 der Sekundarstufe I, die geeignete Lösung. Es ist ihr freigestellt, weitere Abklärungen anzuordnen und bei Bedarf die Abteilung Schulcontrolling beizuziehen.
 Anschliessend erlässt der Schulrat auf Antrag der Schulleitung bis spätestens
 30. April eine beschwerdefähige Verfügung.
-§ 26 11
+
+§ 26 15
 
 Besondere Fälle
 
@@ -411,17 +421,17 @@ In besonderen Fällen, das heisst wenn kein offizieller Zuweisungsentscheid
 vorliegt, hat die Schulleitung die Abteilung Schulcontrolling als antragstellende
 Instanz für den Entscheid beizuziehen. Der Entscheid ist durch den Schulrat zu
 fällen.
-§ 27 12
+SRSZ 1.2.2018
+
+7
+
+613.211
+§ 27 16
 
 Definitive Aufnahme
 
 Grundsätzlich ist die Schülerin oder der Schüler berechtigt, während des ersten
 Semesters die ihm zugewiesene Stammklasse der Sekundarstufe I zu besuchen.
-SRSZ 1.2.2016
-
-7
-
-613.211
 Bei auftretenden Schwierigkeiten ist eine vorzeitige Versetzung im gegenseitigen
 Einvernehmen zwischen Lehrperson, Schülerin oder Schüler und Erziehungsberechtigten möglich. Bei fehlendem Einverständnis erlässt der Schulrat nach
 Rücksprache mit der Abteilung Schulcontrolling eine beschwerdefähige Verfügung.
@@ -433,7 +443,7 @@ Gegen Ende des ersten Halbjahres führen die Lehrpersonen der Abgeber- und
 der Abnehmerschule ein Gespräch über den bisherigen Entwicklungsverlauf der
 Schülerinnen oder Schüler in der Sekundarstufe I und über die Richtigkeit des
 Zuweisungsentscheides. Die Einladung erfolgt durch die Abnehmerschule.
-§ 29 13
+§ 29 17
 
 Zuweisungsquoten/Richtwerte
 
@@ -462,15 +472,15 @@ c) Übertritte innerhalb der dreiteiligen Sekundarstufe I
 - aus der Werkschule in die Realschule
 
 Für den Übertritt von der Werkschule in die Realschule findet § 18 dieses Reglements sinngemässe Anwendung.
+8
+
+613.211
 § 32
 
 - aus der Realschule in die Sekundarschule
 
 Für die Übertritte von der Realschule in die Sekundarschule gelten sinngemäss
 die Bestimmungen des prüfungsfreien Übertrittsverfahrens.
-8
-
-613.211
 § 33
 
 - aus der Sekundarschule in die Realschule oder aus der Real
@@ -489,7 +499,7 @@ Kann eine Schülerin oder ein Schüler der Sekundarstufe I trotz Repetition
 einer Klasse nicht befördert werden, so kann der Schulrat eine Versetzung gemäss Abs. 2 verfügen. Vorher hat er die Erziehungsberechtigten anzuhören.
 1
 
-§ 34 14
+§ 34 18
 
 Weitere Übertritte
 
@@ -524,7 +534,7 @@ Schülerinnen und Schüler der Stammklasse C (Grundansprüche) erfüllen die
 Anforderungen des Lehrplans der Werkschule.
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 9
 
@@ -533,6 +543,7 @@ SRSZ 1.2.2016
 
 Stammklassenumstufung
 
+1
 Die Stammklassenumstufung erfolgt unter Berücksichtigung der Fachnoten in
 den Promotionsfächern Deutsch, Mathematik, Fremdsprachen und Mensch &
 Umwelt (gemäss § 10 Abs. 2) und einer Gesamtbeurteilung des Lern- und Arbeitsverhaltens.
@@ -542,9 +553,8 @@ worden sind und die Leistungen gut bis sehr gut sind.
 3
 Eine Abstufung erfolgt, wenn die Lernziele in den Promotionsfächern nicht
 erreicht worden sind und wenn die Leistungen nicht genügend sind.
-1
 
-§ 38 15
+§ 38 19
 
 Umstufung in die Stammklasse C (Grundansprüche)
 
@@ -584,25 +594,22 @@ Bei ungenügenden Fachnoten und nicht erreichten Lernzielen im Lern- und
 Arbeitsverhalten erfolgt eine Abstufung.
 1
 
-§ 42 16
+§ 42 20
 
 Weitere Umstufungen
 
 Über Sonderfälle entscheidet die Schulleitung nach Rücksprache mit der Abteilung Schulcontrolling. Sie kann allenfalls die Abteilung Schulpsychologie beiziehen.
+10
+
+613.211
 § 43
 
 Freiwillige Umstufung
 
 Auf begründetes Gesuch der Erziehungsberechtigten kann die freiwillige Umstufung in den Stammklassen durch die Schulleitung bewilligt werden.
-
-1
-
-10
-
-613.211
-Die freiwillige Umstufung in den Niveaufächern kann durch die Klassenlehrperson nach Anhören der beteiligten Fachlehrpersonen bewilligt werden.
-
 2
+Die freiwillige Umstufung in den Niveaufächern kann durch die Klassenlehrperson nach Anhören der beteiligten Fachlehrpersonen bewilligt werden.
+1
 
 § 44
 
@@ -620,59 +627,71 @@ IV. Schlussbestimmungen
 
 Inkrafttreten
 
-Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft. 17
-2
-Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988 18
+Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft. 21
+Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988 22
 aufgehoben.
 3
 Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
+2
 
 1
 
 GS 21-74 mit Änderungen vom 2. Juli 2008 (GS 22-23b), vom 12. Dezember 2013 (ERB
 Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (ERB Anpassung von
-Erlassen betreffend Reform Sekundarstufe I, GS 23-45b) und vom 24. April 2015 (Weisungen für
-das kantonale Schulcontrolling, GS 24-42e).
+Erlassen betreffend Reform Sekundarstufe I, GS 23-45b), vom 24. April 2015 (Weisungen für
+das kantonale Schulcontrolling, GS 24-42e) und vom 23. September 2016 (GS 24-96).
 2
 SRSZ 611.210.
 3
-Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 4 in der Fassung vom 24. April 2015.
+Abs. 1 und 2 in der Fassung vom 23. September 2016.
 4
-Abs. 1 und 2 in der Fassung vom 24. April 2015.
+Überschrift und Abs. 2 in der Fassung vom 23. September 2016.
 5
-Fassung vom 2. Juli 2008.
+Fassung vom 23. September 2016.
 6
-Fassung vom 12. Dezember 2013.
+Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 4 in der Fassung vom 24. April 2015.
 7
-Abs. 3 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 24. April 2015.
+Abs. 1 in der Fassung vom 23. September 2016.
 8
-Abs. 1 in der Fassung vom 2. Juli 2008.
+Abs. 1 und 2 in der Fassung vom 24. April 2015.
 9
-Abs. 3 in der Fassung vom 12. Dezember 2013.
+Fassung vom 2. Juli 2008.
 10
-Fassung vom 24. April 2015.
-11
-Fassung vom 24. April 2015.
-12
-Fassung vom 24. April 2015.
-13
-Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 1 in der Fassung vom 24. April 2015.
-14
-Abs. 1 in der Fassung vom 10. Juni 2014; Abs. 2 in der Fassung vom 24. April 2015.
-15
 Fassung vom 12. Dezember 2013.
-16
+11
+Abs. 3 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 24. April 2015.
+12
+Abs. 1 in der Fassung vom 2. Juli 2008.
+13
+Abs. 3 in der Fassung vom 12. Dezember 2013.
+14
 Fassung vom 24. April 2015.
-17
+15
+Fassung vom 24. April 2015.
+SRSZ 1.2.2018
+
+11
+
+613.211
+16
+
+Fassung vom 24. April 2015.
+Abs. 2 in der Fassung vom 2. Juli 2008; Abs. 1 in der Fassung vom 24. April 2015.
+18
+Abs. 1 in der Fassung vom 10. Juni 2014; Abs. 2 in der Fassung vom 24. April 2015.
+19
+Fassung vom 12. Dezember 2013.
+20
+Fassung vom 24. April 2015.
+21
 1. August 2006 (Abl 2006 1135); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) vom 10. Juni 2014 am 1.
-August 2015 (Abl 2015 1369) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in
-Kraft getreten.
-18
+August 2015 (Abl 2015 1369), vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und
+vom 23. September 2016 am 1. August 2017 (Abl 2017 531) in Kraft getreten.
+22
 GS 17-745.
+17
 
-SRSZ 1.2.2016
-
-11
+12
