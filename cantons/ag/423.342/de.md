@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.342"
 title: "Verordnung über die Informatikmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/5664/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/5665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1494"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Informatikmittelschule (V IMS)
-Vom 19. Mai 2010 (Stand 1. August 2015)
+Vom 19. Mai 2010 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -40,7 +40,6 @@ Das Ergebnis der Beurteilung wird in jedem Fach mit einer ganzen oder halben
 Note ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 3
 Die Fachlehrpersonen nehmen die Beurteilungen vor.
-
 1)
 2)
 3)
@@ -230,9 +229,11 @@ Berufsmaturitätszeugnis wird der Vermerk "erfüllt" eingetragen.
 § 16
 Fremdsprachen
 1
-Bei Fremdsprachen können anstelle von Schulprüfungen vom SBFI anerkannte
-Fremdsprachendiplome einen Teil der Abschlussprüfung im entsprechenden Fach
-oder die ganze Abschlussprüfung ersetzen. *
+Bei Fremdsprachen kann das Ergebnis einer Diplomprüfung eines vom SBFI anerkannten Fremdsprachendiploms die ganze Abschlussprüfung ersetzen. *
+2
+Die Schulleitung setzt den Zeitpunkt fest, bis zu welchem die Schülerinnen und
+Schüler entscheiden müssen, ob das Ergebnis der Diplomprüfung oder dasjenige der
+Abschlussprüfung als Prüfungsnote angerechnet werden soll. *
 § 17 *
 
 …
@@ -254,32 +255,33 @@ die Zeugnisnoten des Wiederholungsjahrs für die Abschlussprüfung. *
 
 …
 
+5
+
+423.342
 4.2. Berufsmaturitätsabschluss *
 § 20 *
 
 …
 
-5
-
-423.342
 § 21 *
 
 …
 
 § 22
 Notengebung und Antrag
+1
 Die Notenkonferenz der jeweiligen Schule setzt die Fachnoten fest und die Schulleitung stellt dem BKS Antrag auf Bestehen beziehungsweise Nichtbestehen des
 Berufsmaturitätsabschlusses. *
-1
-
 § 23 *
 
 …
 
 § 24
 Entscheid Berufsmaturitätsabschluss
-1
 Das BKS entscheidet über das Bestehen des Berufsmaturitätsabschlusses. *
+
+1
+
 § 25
 Wiederholung bei Nichtbestehen *
 1
@@ -300,13 +302,14 @@ zweiten Versuch wiederholen. Erst danach darf ein Eintritt in den betrieblichen 
 Erlangung der Berufsmaturität
 1
 Das eidgenössische Berufsmaturitätszeugnis erhält, wer den Berufsmaturitätsabschluss bestanden hat und das eidgenössische Fähigkeitszeugnis Informatikerin beziehungsweise Informatiker (Fachrichtung Applikationsentwicklung) besitzt. *
-§ 27 *
 
 6
 
+423.342
+§ 27 *
+
 …
 
-423.342
 5. Übergangs- und Schlussbestimmungen
 § 28
 Übergangsbestimmung
@@ -323,6 +326,8 @@ im Schuljahr 2014/15 begonnen haben, die Bestimmungen des neuen Rechts. Die
 Erfahrungsnoten werden auf Basis jener Noten berechnet, die während der Repetition und den nachfolgenden Semestern bis Ende der 3. Klasse erreicht werden. Sofern
 bestimmte Fächer nicht belegt werden konnten, sind für den Berufsmaturitätsabschluss jene Noten massgebend, die in vergleichbaren Fächern vor der Repetition
 erworben wurden. *
+5
+Für Schülerinnen und Schüler, die ihre Ausbildung im Schuljahr 2015/16 begonnen haben, gilt hinsichtlich der Fremdsprachen das bisherige Recht. *
 § 29
 Publikation und Inkrafttreten
 1
@@ -672,6 +677,9 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+03.05.2017
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.08.2015
@@ -680,6 +688,9 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 26 Abs. 1
@@ -688,12 +699,18 @@ Element
 § 28 Abs. 2
 § 28 Abs. 3
 § 28 Abs. 4
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 28 Abs. 5
 
 Änderung
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -704,6 +721,9 @@ AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
+AGS 2017/5-20
+AGS 2017/5-20
+AGS 2017/5-20
 
 9
 
@@ -755,6 +775,8 @@ Titel 4.1.
 § 15 Abs. 3
 § 15a
 § 16 Abs. 1
+§ 16 Abs. 1
+§ 16 Abs. 2
 § 17
 § 18 Abs. 1
 § 18 Abs. 2
@@ -771,8 +793,6 @@ Titel 4.2.
 § 25 Abs. 2
 § 25 Abs. 2, lit. a)
 § 25 Abs. 2, lit. b)
-§ 25 Abs. 3
-§ 25 Abs. 4
 
 10
 
@@ -821,8 +841,8 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
-20.05.2015
-20.05.2015
+03.05.2017
+03.05.2017
 20.05.2015
 20.05.2015
 20.05.2015
@@ -885,8 +905,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -949,6 +969,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -964,8 +986,6 @@ Titel geändert
 aufgehoben
 geändert
 eingefügt
-eingefügt
-geändert
 eingefügt
 
 AGS Fundstelle
@@ -1013,8 +1033,8 @@ AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
-AGS 2015/3-16
-AGS 2015/3-16
+AGS 2017/5-20
+AGS 2017/5-20
 AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
@@ -1034,12 +1054,15 @@ AGS 2015/3-16
 
 423.342
 Element
+§ 25 Abs. 3
+§ 25 Abs. 4
 § 26 Abs. 1
 § 27
 § 28 Abs. 1
 § 28 Abs. 2
 § 28 Abs. 3
 § 28 Abs. 4
+§ 28 Abs. 5
 
 Beschluss
 20.05.2015
@@ -1048,6 +1071,9 @@ Beschluss
 20.05.2015
 20.05.2015
 20.05.2015
+20.05.2015
+20.05.2015
+03.05.2017
 
 Inkrafttreten
 01.08.2015
@@ -1056,12 +1082,18 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
+01.08.2017
 
 Änderung
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 
@@ -1072,5 +1104,8 @@ AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
 AGS 2015/3-16
+AGS 2015/3-16
+AGS 2015/3-16
+AGS 2017/5-20
 
 11
