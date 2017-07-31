@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.111"
 title: "Ausführungsbestimmungen über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/412.111/versions/154/show_as_json"
+version: "2017-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.111/versions/1108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13237"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über das Beurteilen, die Promotion und das Übertrittsverfahren in der Volksschule
 
-vom 11.01.2005 (Stand 01.08.2011)
+vom 11.01.2005 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -25,31 +25,31 @@ beschliesst:
 
 ###### Art. 1 Beurteilen und Fördern
 
-<sup>1</sup> In der Volksschule wird lernziel- und förderorientiert beurteilt.
+<sup>1</sup> In der Volksschule wird kompetenz- und förderorientiert beurteilt. Die Lernziele sind in Form von Kompetenzen definiert; sie beinhalten neben dem zu erwerbenden Wissen auch dessen Anwendung. \*
 
 <sup>2</sup> Die Beurteilung der Lernenden vom Kindergarten bis zum Ende der obligatorischen Schulzeit stützt sich auf:
 
 - a. die Fremd- und Selbstbeurteilung;
-- b. den obligatorischen Einbezug der Orientierungsarbeiten;
+- b. \* …
 - c. Beurteilungsgespräche mit den Lernenden und Erziehungsberechtigten.
 
-<sup>3</sup> Die Beurteilung erfolgt ganzheitlich und umfasst auf jeder Stufe die drei Kompetenzbereiche:
+<sup>3</sup> Die Beurteilung erfolgt ganzheitlich und umfasst vom Kindergarten bis zum Abschluss der obligatorischen Schulzeit folgende Kompetenzbereiche gemäss gültigem Lehrplan: \*
 
-- a. Sachkompetenz: Leistungen in den einzelnen Fächern;
-- b. Selbstkompetenz: Arbeits- und Lernverhalten;
-- c. Sozialkompetenz: Sozialverhalten.
+- a. \* Fachliche Kompetenzen: Leistungen in den einzelnen Fächern gemäss Stundentafel;
+- b. \* Überfachliche Kompetenzen: Personale, soziale und methodische Kompetenzen;
+- c. \* …
 
 ###### Art. 2 Schulzeugnis und Lernzielerreichung
 
-<sup>1</sup> Das Schulzeugnis gibt Auskunft über die Erreichung der Lernziele. Ab der 4. Klasse wird die Sachkompetenz im Schulzeugnis mit Noten beurteilt. \*
+<sup>1</sup> Das Schulzeugnis gibt Auskunft über die Erreichung der Lernziele. Ab der 4. Klasse werden die fachlichen Kompetenzen im Schulzeugnis mit Noten beurteilt. \*
 
 <sup>2</sup> Werden die Lernziele wiederholt und in erheblichem Ausmass nicht erreicht, können bei ungenügenden Leistungen individuelle Lernziele festgelegt werden.
 
-<sup>3</sup> Schülerinnen und Schüler mit individuellen Lernzielen erhalten integrative Förderung oder werden einer Kleinklasse zugeteilt.
+<sup>3</sup> Schülerinnen und Schüler mit individuellen Lernzielen erhalten integrative Förderung. \*
 
 ###### Art. 3 \* Promotion und Klassenwiederholung a. Allgemeine Bestimmungen
 
-<sup>1</sup> Die Promotion in die nächsthöhere Klasse erfolgt, wenn auf Grund der ganzheitlichen Beurteilung die Lernziele in der Sach-, Selbst- und Sozialkompetenz mehrheitlich oder vollständig erreicht sind.
+<sup>1</sup> Die Promotion in die nächsthöhere Klasse erfolgt, wenn auf Grund der ganzheitlichen Beurteilung die Lernziele in den fachlichen und den überfachlichen Kompetenzen mehrheitlich oder vollständig erreicht sind. \*
 
 <sup>2</sup> Ab der 4. Klasse sind zusätzlich die Schulzeugnisnoten für den Promotionsentscheid zu berücksichtigen. Als ungenügend gelten Noten unter 4.0.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>4</sup> Eine Klassenwiederholung erfolgt nur dann, wenn diese unter dem Aspekt der bestmöglichen Förderung sinnvoll ist.
 
-<sup>5</sup> Anstelle einer Klassenwiederholung ist bis und mit 2. Primarklasse eine Verteilung des Schulstoffes von zwei auf drei Jahre möglich.
+<sup>5</sup> Anstelle einer Wiederholung der 1. beziehungsweise 2. Primarklasse ist eine Verteilung des Schulstoffes von zwei auf drei Jahre möglich. \*
 
 <sup>6</sup> Die Wiederholung der 6. Primarklasse ist nur in begründeten Ausnahmefällen erlaubt und darf nicht zur Umgehung des Übertrittsentscheids missbraucht werden. Über Ausnahmen entscheidet auf Antrag der Erziehungsberechtigten der Schulrat.
 
@@ -77,9 +77,9 @@ beschliesst:
 
 ###### Art. 6 Inhalt
 
-<sup>1</sup> Im Beurteilungsgespräch wird der aktuelle Stand des Lernprozesses anhand der Lernziele der Selbst- und Sozialkompetenz sowie der Sachkompetenz in allen Fächern festgestellt.
+<sup>1</sup> Im Beurteilungsgespräch wird der aktuelle Stand des Lernprozesses anhand der Lernziele in den fachlichen und den überfachlichen Kompetenzbereichen festgestellt. \*
 
-<sup>2</sup> Die Lernziele werden nach den Inhalten in den Lehrplänen bzw. nach alters- und entwicklungsspezifischen Anforderungen formuliert.
+<sup>2</sup> Die Lernziele werden entsprechend den Kompetenzen des Lehrplans bzw. nach alters- und entwicklungsspezifischen Anforderungen formuliert. \*
 
 <sup>3</sup> Die Leistungen werden in Bezug auf die Lernzielerreichung beurteilt mit: \*
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### Art. 8 Dokumentation
 
-<sup>1</sup> Die Lehrperson trägt die wichtigsten Informationen aus dem Beurteilungsgespräch in den kantonalen Beurteilungsbogen ein. Dieser enthält Angaben zum Erreichungsgrad der Lernziele in der Selbst- und Sozialkompetenz sowie der Sachkompetenz in allen Fächern und über die getroffenen Lernvereinbarungen. \*
+<sup>1</sup> Die Lehrperson trägt die wichtigsten Informationen aus dem Beurteilungsgespräch in den kantonalen Beurteilungsbogen ein. Dieser enthält Angaben zum Erreichungsgrad der Lernziele in den fachlichen und den überfachlichen Kompetenzbereichen und über die getroffenen Lernvereinbarungen. \*
 
 <sup>2</sup> Das Original wird von den Gesprächsteilnehmenden im Sinne einer Kenntnisnahme unterschrieben und den Erziehungsberechtigten abgegeben.
 
@@ -109,18 +109,18 @@ beschliesst:
 
 <sup>1</sup> Das Schulzeugnis der Volksschule ist als Schulzeugnismappe gestaltet und enthält obligatorisch:
 
-- a. die Personalien des Schülers oder der Schülerin sowie der Eltern,
+- a. \* die Personalien des Schülers oder der Schülerin sowie der Erziehungsberechtigten,
 - b. die Bestätigung des jährlichen Schulbesuchs mit Angaben zu Absenzen,
 - c. die Bestätigung der Durchführung der Beurteilungsgespräche,
 - d. den jährlich zu fällenden Laufbahnentscheid.
 
 <sup>2</sup> Ab der 4. Klasse enthält das Schulzeugnis zusätzlich pro Semester folgende Informationen:
 
-- a. die Benotung der Sachkompetenz in allen Fächern, ausser den unter Buchstabe b aufgeführten,
-- b. den Vermerk „besucht“ anstelle von Noten in den Fächern „Ethik und Religion“, „Konfessioneller Religionsunterricht“ und „Lebenskunde“,
-- c. die Bewertung der Selbst- und Sozialkompetenz mit einer dreistufigen Skala.
+- a. \* die Benotung der fachlichen Kompetenzen, ausser den unter Buchstabe b aufgeführten,
+- b. \* den Vermerk „besucht“ anstelle von Noten in den Fächern „Konfessioneller Religionsunterricht“ und Lebenskunde,
+- c. \* die Bewertung der überfachlichen Kompetenzen gemäss Art. 10 Abs. 1 Bst. c dieser Ausführungsbestimmungen.
 
-<sup>3</sup> In der 5. und 6. Klasse enthält das Schulzeugnis zusätzlich den Notendurchschnitt, welcher sich auf eine Stelle nach dem Komma gerundet aus folgenden Schulzeugnisnoten zusammensetzt: Deutsch, Mathematik, Mensch und Umwelt, Durchschnitt der beiden Fremdsprachen Französisch und Englisch, ausgenommen bei der Beurteilung mit individuellen Lernzielen.
+<sup>3</sup> In der 5. und 6. Klasse enthält das Schulzeugnis zusätzlich den Notendurchschnitt, welcher sich auf eine Stelle nach dem Komma gerundet aus folgenden Schulzeugnisnoten zusammensetzt: Deutsch, Mathematik, Natur/Mensch/Gesellschaft, Durchschnitt der beiden Fremdsprachen Französisch und Englisch, ausgenommen bei der Beurteilung mit individuellen Lernzielen. \*
 
 <sup>4</sup> Die Klassenlehrperson erstellt das Schulzeugnis jeweils auf Ende Schuljahr, ab der 4. Klasse zusätzlich am Ende des ersten Semesters.
 
@@ -140,7 +140,7 @@ beschliesst:
   -  3 = ungenügend,
   -  2 = schwach,
   -  1 = sehr schwach;
-- c. \* die Bewertung der Lernziele der Selbst- und Sozialkompetenz erfolgt mit den Begriffen:
+- c. \* die Bewertung der Lernziele in den überfachlichen Kompetenzbereichen erfolgt mit den Begriffen:
   -  erreicht,
   -  teilweise erreicht,
   -  nicht erreicht.
@@ -181,6 +181,8 @@ beschliesst:
 
 <sup>1</sup> Die Abschlussarbeiten im 3. Schuljahr der Orientierungsschule werden mit Titel und Note im Schulzeugnis eingetragen.
 
+<sup>2</sup> Liegt keine beurteilbare Abschlussarbeit vor, wird im Zeugnis keine Note und in der Rubrik «Bemerkungen» «Keine beurteilbare Abschlussarbeit abgegeben» eingetragen. \*
+
 # 4. Übertritt in die Sekundarstufe l
 
 ###### Art. 14 Grundsatz
@@ -191,7 +193,7 @@ beschliesst:
 
 <sup>3</sup> Das Übertrittsverfahren in die Sekundarstufe l beginnt mit dem Eintritt in die 5. Klasse und endet im zweiten Semester der 6. Klasse mit dem Aufnahmeentscheid, der auf einem Zuweisungsantrag basiert.
 
-<sup>4</sup> Gestützt auf die Leistungen in allen drei Kompetenzen und die Beurteilungsgespräche im Verlauf der 5. und 6. Klasse füllt die Lehrperson in enger Zusammenarbeit mit den Erziehungsberechtigten und der Schülerin oder dem Schüler den Zuweisungsantrag aus. \*
+<sup>4</sup> Gestützt auf die Leistungen in den fachlichen und den überfachlichen Kompetenzbereichen und die Beurteilungsgespräche im Verlauf der 5. und 6. Klasse füllt die Lehrperson in enger Zusammenarbeit mit den Erziehungsberechtigten und der Schülerin oder dem Schüler den Zuweisungsantrag aus. \*
 
 <sup>5</sup> Für den Aufnahmeentscheid ist an der Orientierungsschule der Schulrat, an der Kantonsschule die vom Bildungs- und Kulturdepartement ernannte Aufnahmekommission zuständig.
 
@@ -210,7 +212,7 @@ beschliesst:
 
 ###### Art. 16 Aufnahmebedingungen
 
-<sup>1</sup> Aus der Gesamtbeurteilung soll hervorgehen, dass die Anforderungen in der Sach-, Selbst- und Sozialkompetenz für den angestrebten Schultyp der Sekundarstufe I erfüllt sind.
+<sup>1</sup> Aus der Gesamtbeurteilung soll hervorgehen, dass die Anforderungen in den fachlichen und den überfachlichen Kompetenzbereichen für den angestrebten Schultyp der Sekundarstufe I erfüllt sind. \*
 
 <sup>2</sup> Im Rahmen der Gesamtbeurteilung des Schülers oder der Schülerin sind folgende Richtwerte für den Notendurchschnitt gemäss Art. 9 Abs. 3 dieser Ausführungsbestimmungen zu berücksichtigen: \*
 
@@ -261,9 +263,11 @@ beschliesst:
 
 ###### Art. 22 Zeitpunkt und Verfahren
 
-<sup>1</sup> Der Übertritt aus der Orientierungsschule in die Kantonsschule ist nach der 2. oder 3. Orientierungsschule möglich, sofern die Stammklasse A besucht und in allen Niveaufächern das Niveau A belegt worden ist.
+<sup>1</sup> Der Übertritt aus der Orientierungsschule in die Kantonsschule ist nach der 2. oder 3. Orientierungsschule möglich. Voraussetzung dazu ist, dass alle Niveaufächer im Niveau A belegt worden sind und dass in der kooperativen Orientierungsschule die Stammklasse A besucht worden ist. \*
 
-<sup>2</sup> Für den Übertritt gilt sinngemäss das Übertrittsverfahren gemäss Artikel 14 bis 21 dieser Ausführungsbestimmungen.
+<sup>2</sup> Für den Übertritt gilt sinngemäss das Übertrittsverfahren gemäss Art. 14 bis 21 dieser Ausführungsbestimmungen, ausgenommen die Bestimmungen nach Absatz 3. \*
+
+<sup>3</sup> Der in Art. 16 Abs. 2 Bst. b dieser Ausführungsbestimmungen genannte Durchschnitt für die Aufnahme in die Kantonsschule setzt sich aus folgenden Schulzeugnisnoten zusammen: Deutsch A, Mathematik A, Durchschnitt der beiden Fremdsprachen Französisch A und Englisch A, Durchschnitt der beiden Fächer Natur und Technik sowie Räume/Zeiten/Gesellschaften. \*
 
 # 6. Stammklassen- und Niveauwechsel in der Orientierungsschule
 
@@ -275,13 +279,13 @@ beschliesst:
 
 ###### Art. 24 Wechsel der Stammklasse in kooperativen Orientierungsschulen
 
-<sup>1</sup> Umstufungen müssen auf einer ganzheitlichen Beurteilung basieren, die neben der Beurteilung der Sachkompetenz auch jene der Selbst- und Sozialkompetenz mit einbezieht.
+<sup>1</sup> Umstufungen müssen auf einer ganzheitlichen Beurteilung basieren, die neben der Beurteilung der fachlichen Kompetenzen auch jene der überfachlichen Kompetenzen mit einbezieht. \*
 
-<sup>2</sup> Eine Umstufung von der Stammklasse B zur Stammklasse A kann vorgenommen werden, wenn alle Lernziele gut erreicht sind und ein anhaltend guter bis sehr guter Notendurchschnitt in den Stammklassenfächern Deutsch, Geografie, Geschichte, Naturlehre und der allfälligen in der Stammklasse unterrichteten Fremdsprache vorliegt. \*
+<sup>2</sup> Eine Umstufung von der Stammklasse B zur Stammklasse A kann vorgenommen werden, wenn alle Lernziele gut erreicht sind und ein anhaltend guter bis sehr guter Notendurchschnitt in den Stammklassenfächern Deutsch, Räume/Zeiten/Gesellschaften, Natur & Technik und der allfälligen in der Stammklasse unterrichteten Fremdsprache vorliegt. \*
 
 <sup>3</sup> Die Bereitschaft der Schülerin oder des Schülers, allfällige fachliche Lücken in der Stammklasse A mit entsprechenden Förderangeboten aufzuarbeiten, wird vorausgesetzt.
 
-<sup>4</sup> Eine Umstufung von der Stammklasse A zur Stammklasse B erfolgt, wenn die Lernziele in der Stammklasse A nicht erreicht werden und der Notendurchschnitt in den Stammklassenfächern Deutsch, Geografie, Geschichte, Naturlehre und der allfälligen in der Stammklasse unterrichteten Fremdsprache über mindestens ein Semester ungenügend ist. \*
+<sup>4</sup> Eine Umstufung von der Stammklasse A zur Stammklasse B erfolgt, wenn die Lernziele in der Stammklasse A nicht erreicht werden und der Notendurchschnitt in den Stammklassenfächern Deutsch, Räume/Zeiten/Gesellschaften, Natur & Technik und der allfälligen in der Stammklasse unterrichteten Fremdsprache über mindestens ein Semester ungenügend ist. \*
 
 <sup>5</sup> Bei Uneinigkeit entscheidet der Schulrat über den Wechsel der Stammklasse im Sinne von Artikel 19 Absatz 2 dieser Ausführungsbestimmungen.
 
@@ -336,7 +340,9 @@ Ursprüngliche Fundstelle: OGS 2005, 4
 
 geändert durch
 
-- Nachtrag vom 28. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 42 und 45)
+- Nachtrag vom 28. Juni 2011, in Kraft seit 1. August 2011 (OGS 2011, 42 und 45),
+- Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31),
+- Nachtrag vom 2. Mai 2016, in Kraft seit 1. August 2017 (OGS 2016, 31)
 
 OGS 2005, 4
 
@@ -372,6 +378,34 @@ OGS 2005, 4
 | 28.06.2011 | 01.08.2011 | Art. 25 | aufgehoben | OGS 2011, 42 |
 | 28.06.2011 | 01.08.2011 | Art. 28 | totalrevidiert | OGS 2011, 42 |
 | 28.06.2011 | 01.08.2011 | Art. 27a | eingefügt | OGS 2011, 42 und 45 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 2, b. | aufgehoben | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3, a. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3, b. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 1 Abs. 3, c. | aufgehoben | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 2 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 2 Abs. 3 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 3 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 3 Abs. 5 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 6 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 6 Abs. 2 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 8 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 1, a. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 2, a. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 2, b. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 2, c. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 9 Abs. 3 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 10 Abs. 1, c. | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 13 Abs. 2 | eingefügt | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 14 Abs. 4 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 16 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 22 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 22 Abs. 2 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 22 Abs. 3 | eingefügt | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 24 Abs. 1 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 24 Abs. 2 | geändert | OGS 2016, 31 |
+| 02.05.2016 | 01.08.2017 | Art. 24 Abs. 4 | geändert | OGS 2016, 31 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -379,20 +413,42 @@ OGS 2005, 4
 |---|---|---|---|---|
 | Erlass | 11.01.2005 | 01.08.2005 | Erstfassung | OGS 2005, 4 |
 | Ingress | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 1 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 2, b. | 02.05.2016 | 01.08.2017 | aufgehoben | OGS 2016, 31 |
+| Art. 1 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 3, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 3, b. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 1 Abs. 3, c. | 02.05.2016 | 01.08.2017 | aufgehoben | OGS 2016, 31 |
 | Art. 2 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 2 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 2 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 3 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 3 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 3 Abs. 5 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 6 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 6 Abs. 2 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 6 Abs. 3 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 8 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 8 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 8 Abs. 3 | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 |
 | Art. 8 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 9 Abs. 1, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 2, a. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 2, b. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 2, c. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 9 Abs. 3 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 10 Abs. 1, c. | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 10 Abs. 1, c. | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 11 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
 | Art. 12 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
 | Art. 13 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
+| Art. 13 Abs. 2 | 02.05.2016 | 01.08.2017 | eingefügt | OGS 2016, 31 |
 | Art. 14 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 14 Abs. 4 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 15 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 15 Abs. 2, c. | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
 | Art. 15 Abs. 2, d. | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 16 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 16 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 16 Abs. 3 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 18 Abs. 1 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
@@ -400,8 +456,14 @@ OGS 2005, 4
 | Art. 18 Abs. 5 | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 |
 | Art. 18 Abs. 6 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
 | Art. 20 | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
+| Art. 22 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 22 Abs. 2 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
+| Art. 22 Abs. 3 | 02.05.2016 | 01.08.2017 | eingefügt | OGS 2016, 31 |
+| Art. 24 Abs. 1 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 24 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 24 Abs. 2 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 24 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | OGS 2011, 42 |
+| Art. 24 Abs. 4 | 02.05.2016 | 01.08.2017 | geändert | OGS 2016, 31 |
 | Art. 25 | 28.06.2011 | 01.08.2011 | aufgehoben | OGS 2011, 42 |
 | Art. 27a | 28.06.2011 | 01.08.2011 | eingefügt | OGS 2011, 42 und 45 |
 | Art. 28 | 28.06.2011 | 01.08.2011 | totalrevidiert | OGS 2011, 42 |
