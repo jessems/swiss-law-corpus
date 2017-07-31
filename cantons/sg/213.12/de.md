@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.12"
 title: "Verordnung über den Volksschulunterricht"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/75738/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/75739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15096"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über den Volksschulunterricht
-vom 11. Juni 1996 (Stand 1. Januar 2015)
+vom 11. Juni 1996 (Stand 1. August 2017)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -89,13 +89,14 @@ Art. 4
 Zeugnis
 
 Im Zeugnis wird je Unterrichtsbereich:
-a) die Leistung mit den Noten 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2 (schwach) und 1 (sehr schwach) bewertet. Halbe Noten sind zulässig;
+a)* die Leistung mit ganzen und halben Noten beurteilt, wobei folgende Notenwerte gelten: 6 (sehr gut), 5 (gut), 4 (genügend), 3 (ungenügend), 2 (schwach)
+und 1 (sehr schwach);
 b) die Arbeitshaltung ohne Note (normal) oder mit den Noten 6 (ausserordentlich gut), 4 (nicht immer befriedigend) oder 3 (mangelhaft) bewertet. Halbe
 Noten sind nicht zulässig.
 1
 
 Das Betragen kann durch Anmerkung einer schriftlichen Beanstandung 6 im
-Zeugnis bewertet werden.
+Zeugnis bewertet werden.*
 2
 
 Art. 5
@@ -124,7 +125,7 @@ Art. 8*
 
 2
 
-Art. 12 lit. d zweiter Satz und Art. 13 lit. a Satz 2 dieser V.
+Art. 12 Bst. d Satz 2 und Art. 13 Bst. a Satz 2 dieses Erlasses.
 Art. 30 Abs. 1 Satz 2 VSG, sGS 213.1.
 
 (3.)
@@ -432,14 +433,6 @@ eine Lehrkraft im Unterricht.
 
 Die Verpflichtung ist nicht übertragbar.
 
-15
-
-Art. 92 ff. VSG, sGS 213.1.
-
-7
-
-213.12
-
 VIII. Schlussbestimmungen
 Art. 24
 
@@ -457,13 +450,27 @@ Art. 27
 
 19
 
-Art. 28
-
-Vollzugsbeginn
-
-1
+15
+16
+17
+18
+19
 
 (8.)
+
+Art. 92 ff. VSG, sGS 213.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+7
+
+213.12
+Art. 28
+1
+
+Vollzugsbeginn
 
 Diese Verordnung wird ab 1. August 1996 angewendet.
 
@@ -480,19 +487,11 @@ Schülern, denen der Besuch einer Sportschule nach der Verordnung über den
 Volksschulunterricht vom 11. Juni 1996 vor Erlass des VI. Nachtrags gestattet
 wurde und welche die Voraussetzungen nach Art. 11bis in der Fassung nach diesem Nachtrag nicht erfüllen, können den Schulbesuch nach bisherigem Recht abschliessen.
 
-16
-17
-18
-19
 20
 21
 
 8
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 43–87.
 nGS 47–68.
 
@@ -502,6 +501,8 @@ nGS 47–68.
 Bestimmung
 Erlass
 Art. 3bis
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 2
 Art. 6
 Art. 6
 Art. 7
@@ -537,6 +538,8 @@ Art. 23bis
 Grunderlass
 eingefügt
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -570,6 +573,8 @@ eingefügt
 nGS-Fundstelle
 43–88
 43-87
+2017-057
+2017-057
 41-46
 2015-020
 41-46
@@ -604,6 +609,8 @@ nGS-Fundstelle
 Erlassdatum
 11.06.1996
 30.10.2007
+12.09.2017
+12.09.2017
 23.05.2006
 03.02.2015
 23.05.2006
@@ -638,6 +645,8 @@ Erlassdatum
 Vollzugsbeginn
 01.08.1996
 keine Angabe
+01.08.2017
+01.08.2017
 keine Angabe
 01.01.2015
 keine Angabe
@@ -668,30 +677,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-43–88
-37–4
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-11.06.1996
-01.08.1996
-20.11.2001
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 12
 
 9
 
 213.12
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+11.06.1996
+20.11.2001
 20.11.2001
 20.11.2001
 20.11.2001
@@ -722,10 +715,14 @@ Erlassdatum
 03.02.2015
 03.02.2015
 03.02.2015
+12.09.2017
+12.09.2017
 
 10
 
 Vollzugsbeginn
+01.08.1996
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -756,8 +753,12 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.08.2017
+01.08.2017
 
 Bestimmung
+Erlass
+Art. 12
 Art. 12bis
 Art. 13bis
 Art. 13ter
@@ -788,8 +789,12 @@ Art. 8
 Art. 9
 Art. 10
 Art. 11
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 2
 
 Änderungstyp
+Grunderlass
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -820,8 +825,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 nGS-Fundstelle
+43–88
+37–4
 37–4
 37–4
 37–4
@@ -852,3 +861,5 @@ nGS-Fundstelle
 2015-020
 2015-020
 2015-020
+2017-057
+2017-057
