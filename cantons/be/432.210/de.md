@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/115823/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/115826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 432.210
 
 Volksschulgesetz (VSG)
-vom 19.03.1992 (Stand 01.01.2017)
+vom 19.03.1992 (Stand 01.08.2017)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 87 der Staatsverfassung1),
@@ -25,6 +25,9 @@ beschliesst:
 Art. 1
 1
 Dieses Gesetz gilt für die Volksschule, umfassend den Kindergarten, die Primarstufe und die Sekundarstufe I. *
+2
+
+Für das erste Jahr des gymnasialen Bildungsgangs, das an kantonalen Gymnasien angeboten wird, gilt dieses Gesetz nur, sofern es selber und seine Ausführungserlasse oder die Mittelschulgesetzgebung dies ausdrücklich vorsehen. *
 
 2 Die Volksschule
 Art. 2
@@ -45,10 +48,6 @@ Sie sorgt für ein Klima von Achtung und Vertrauen. *
 
 Sie weckt in ihnen den Willen zur Toleranz und zu verantwortungsbewusstem
 Handeln gegenüber Mitmenschen und Umwelt sowie das Verständnis für andere Sprachen und Kulturen. *
-5
-
-Die Volksschule vermittelt jene Kenntnisse und Fertigkeiten, welche die
-Grundlage für die berufliche Ausbildung, für den Besuch weiterführender Schulen und für das lebenslange Lernen darstellen.
 
 1)
 
@@ -60,6 +59,10 @@ Aufgehoben durch Verfassung des Kantons Bern vom 6.6.1993; BSG 101.1
 
 2
 
+5
+
+Die Volksschule vermittelt jene Kenntnisse und Fertigkeiten, welche die
+Grundlage für die berufliche Ausbildung, für den Besuch weiterführender Schulen und für das lebenslange Lernen darstellen.
 Art. 2a *
 2 des Kindergartens
 1
@@ -103,11 +106,6 @@ dass jedes Kind die Volksschule besuchen kann.
 Die Einwohnergemeinden und gemischten Gemeinden können diese Aufgabe
 an Unterabteilungen übertragen, sich zu ihrer Erfüllung mit andern Gemeinden
 vertraglich verbinden oder sich zu Gemeindeverbänden zusammenschliessen.
-3
-
-Die Träger der Volksschule werden im weiteren als Gemeinden bezeichnet.
-
-Art. 6 *
 1)
 2)
 3)
@@ -116,23 +114,19 @@ BSG 439.60
 BSG 439.61
 SR 210
 
-…
-
+3
 3
 
 432.210
+Die Träger der Volksschule werden im weiteren als Gemeinden bezeichnet.
+
+Art. 6 *
+
+…
 
 Art. 6a *
-Kantonale Klassen
-1
-Der Kanton kann an seinen Gymnasien neunte Schuljahre mit gymnasialem
-Unterricht führen. *
-2
 
-Wird der gymnasiale Unterricht im neunten Schuljahr an kantonalen Gymnasien angeboten, obliegen Aufsicht, Führung und Entscheidbefugnisse den zuständigen Behörden gemäss der Mittelschulgesetzgebung. *
-3
-
-Der Regierungsrat regelt das Weitere durch Verordnung.
+…
 
 Art. 7 *
 Schulungsort
@@ -151,10 +145,9 @@ aufzunehmen, verfügt die zuständige Stelle der Erziehungsdirektion auf Gesuch 
 Unterrichtsangebotes.
 4
 
-Die Trägergemeinden regeln die Organisation des gymnasialen Unterrichts im
-neunten Schuljahr. Bietet eine Gemeinde diesen Unterricht nicht an, regelt sie
-den Besuch einer andern Sekundarschule oder eines kantonalen Gymnasiums
-durch Vertrag. *
+Die Trägergemeinden von französischsprachigen Volksschulen regeln die Organisation des ersten Jahrs des gymnasialen Bildungsgangs. Bietet eine
+Gemeinde dieses erste Jahr des gymnasialen Bildungsgangs nicht an, regelt
+sie dessen Besuch in einer anderen kommunalen Volksschule oder, in besonderen Fällen, in einem kantonalen Gymnasium durch Vertrag. *
 5
 
 …*
@@ -170,21 +163,19 @@ In einen spezifischstrukturierten Ausbildungsgang für Hochbegabte nach den
 Bestimmungen der Interkantonalen Vereinbarung vom 20. Februar 2003 für
 Schulen mit spezifischstrukturierten Angeboten für Hochbegabte 1) kann nur aufgenommen werden, wer über eine Kostengutsprache derjenigen bernischen
 Gemeinde verfügt, in der sie oder er den zivilrechtlichen Wohnsitz hat.
-
-1)
-
-BSG 439.38
-
-432.210
-
-4
-
 2
 
 Die Wohnsitzgemeinde leistet eine Kostengutsprache, wenn der spezifischstrukturierte Ausbildungsgang die Vereinbarkeit von schulischer Ausbildung
 und Hochbegabungsförderung besser erlaubt als die ordentliche öffentliche
 Schule am Aufenthaltsort und wenn die Schülerin oder der Schüler eine qualifizierte Bestätigung ihrer oder seiner Hochbegabung vorweist.
+1)
+
+BSG 439.38
+
+432.210
 3
+
+4
 
 …*
 
@@ -235,18 +226,17 @@ a
 
 Französisch in den Gemeinden des französischsprachigen Kantonsteils
 und in der kantonalen Schule französischer Sprache,
-
-5
-
-432.210
-
 b
-
 Französisch oder Deutsch in den Gemeinden Biel-Bienne und Leubringen,
 c
 Deutsch in den übrigen Gemeinden.
 2
 Die Erziehungsdirektion kann Ausnahmen aus historischen Gründen bewilligen.
+
+5
+
+432.210
+
 3
 
 Die Schulkommissionen können die andere Landessprache als Unterrichtssprache in einzelnen Fächern zulassen, wenn die Lehrkräfte über die notwendigen Qualifikationen verfügen.
@@ -276,19 +266,20 @@ psychischen Wohlbefindens.
 2
 …*
 3
-4
 
 …*
+
+4
 
 Der fakultative Unterricht dient der Festigung, Vertiefung und Erweiterung der
 Kompetenzen, die im obligatorischen Unterricht erworben werden. *
-
-432.210
 5
 
-6
-
 …*
+
+432.210
+
+6
 
 Art. 11
 Niveau- und Förderunterricht
@@ -352,8 +343,7 @@ zur Unterrichtsorganisation,
 zum Lehren und Lernen,
 zur Unterrichtszeit für die Fachbereiche.
 3
-Der Lehrplan für den gymnasialen Unterricht im neunten Schuljahr richtet sich
-nach der Mittelschulgesetzgebung. *
+…*
 
 7
 
@@ -986,7 +976,7 @@ werden. Dabei sind besondere unterrichtliche Massnahmen zu treffen. Das Nähere 
 5
 
 Die Vorbereitung innerhalb der Sekundarstufe I auf weiterführende Schulen
-erfolgt in speziellen Klassen oder durch zusätzlichen Unterricht. Die Organisation des gymnasialen Unterrichts im neunten Schuljahr richtet sich nach der Mittelschulgesetzgebung.
+erfolgt in speziellen Klassen oder durch zusätzlichen Unterricht. Die Organisation des ersten Jahrs des gymnasialen Bildungsgangs richtet sich nach der Mittelschulgesetzgebung. *
 Art. 46a * Basisstufe und cycle élémentaire
 1
 Die Gemeinden können beschliessen, dass Schülerinnen und Schüler des
@@ -1906,12 +1896,12 @@ diese Möglichkeit vorsieht.
 Privatschulen haben für den Kindergarten bis am 31. Juli 2014 eine Bewilligung gemäss diesem Gesetz einzuholen.
 
 37
-Bern, 19. März 1992
+Bern, 10. Juni 2014
 
 432.210
 Im Namen des Grossen Rates
-Der Präsident: Suter
-Der Staatsschreiber: Nuspliger
+Die Präsidentin: Struchen
+Der Generalsekretär: Trees
 
 RRB Nr. 1940 vom 19. Mai 1993:
 1. Das Volksschulgesetz vom 19. März 1992 (VSG) wird wie folgt in Kraft gesetzt:
@@ -3882,24 +3872,44 @@ eingefügt
 eingefügt
 geändert
 
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
 19.11.2015
 19.11.2015
 19.11.2015
 19.11.2015
 19.11.2015
 
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
 
+Art. 1 Abs. 2
+Art. 6a
+Art. 7 Abs. 4
+Art. 12 Abs. 3
+Art. 46 Abs. 5
 Art. 73 Abs. 1
 Art. 73 Abs. 2
 Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 73 Abs. 5
 
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -3919,6 +3929,11 @@ BAG-Fundstelle
 12-61
 12-61
 Kindergartenoder Schuljahres
+15-12
+15-12
+15-12
+15-12
+15-12
 16-068
 16-068
 16-068
@@ -3934,6 +3949,7 @@ Element
 Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 2
 Art. 2
 Art. 2 Abs. 2
 Art. 2 Abs. 3
@@ -3946,11 +3962,13 @@ Art. 3 Abs. 3
 Art. 3 Abs. 5
 Art. 6
 Art. 6a
+Art. 6a
 Art. 6a Abs. 1
 Art. 6a Abs. 2
 Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 4
 Art. 7 Abs. 4
 Art. 7 Abs. 5
 Art. 7 Abs. 5
@@ -3970,14 +3988,12 @@ Art. 8 Abs. 4
 Art. 8a
 Art. 8a
 Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9a
 
 Beschluss
 19.03.1992
 07.06.2000
 21.03.2012
+10.06.2014
 21.03.2012
 05.09.2001
 05.09.2001
@@ -3990,12 +4006,14 @@ Beschluss
 21.03.2012
 29.01.2008
 12.09.1995
+10.06.2014
 27.03.2007
 27.03.2007
 12.09.1995
 21.03.2012
 01.02.2011
 27.03.2007
+10.06.2014
 27.03.2007
 01.02.2011
 29.01.2008
@@ -4014,14 +4032,12 @@ Beschluss
 05.09.2001
 29.01.2008
 21.03.2012
-21.03.2012
-21.03.2012
-29.01.2008
 
 Inkrafttreten
 01.08.1993
 01.08.2001
 01.08.2013
+01.08.2017
 01.08.2013
 01.08.2002
 01.08.2002
@@ -4034,12 +4050,14 @@ Inkrafttreten
 01.08.2013
 01.08.2008
 01.08.1997
+01.08.2017
 01.08.2008
 01.08.2008
 01.08.1997
 01.08.2013
 01.08.2012
 01.08.2008
+01.08.2017
 01.08.2008
 01.08.2012
 01.08.2008
@@ -4058,14 +4076,12 @@ Inkrafttreten
 01.08.2002
 01.08.2008
 01.08.2013
-01.08.2013
-01.08.2013
-01.08.2008
 
 Änderung
 Erstfassung
 geändert
 geändert
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -4078,8 +4094,10 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4102,14 +4120,12 @@ geändert
 eingefügt
 aufgehoben
 geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 1992 d 80 | f 82
 00-137
 12-61
+15-12
 12-61
 02-22
 02-22
@@ -4122,12 +4138,14 @@ BAG-Fundstelle
 12-61
 08-75
 96-52
+15-12
 08-7
 08-7
 96-52
 12-61
 11-105 | 12-11
 08-7
+15-12
 08-7
 11-105 | 12-11
 08-75
@@ -4146,12 +4164,12 @@ BAG-Fundstelle
 02-22
 08-75
 12-61
-12-61
-12-61
-08-75
 
 432.210
 Element
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9a
 Art. 10 Abs. 1
 Art. 10 Abs. 1, a
 Art. 10 Abs. 1, b
@@ -4175,6 +4193,7 @@ Art. 12 Abs. 2
 Art. 12 Abs. 2
 Art. 12 Abs. 2
 Art. 12 Abs. 3
+Art. 12 Abs. 3
 Art. 12a
 Art. 14
 Art. 14 Abs. 1
@@ -4193,13 +4212,12 @@ Art. 14d Abs. 3
 Art. 14d Abs. 4
 Art. 14d Abs. 5
 Art. 14e
-Art. 14f
-Art. 14g
-Art. 14h
-Art. 16 Abs. 2
 
 48
 Beschluss
+21.03.2012
+21.03.2012
+29.01.2008
 29.01.2008
 21.03.2012
 21.03.2012
@@ -4223,6 +4241,7 @@ Beschluss
 27.03.2007
 21.03.2012
 27.03.2007
+10.06.2014
 21.03.2012
 06.06.2002
 16.06.1997
@@ -4235,10 +4254,6 @@ Beschluss
 16.06.1997
 06.06.2002
 16.06.1997
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
 29.01.2008
 29.01.2008
 29.01.2008
@@ -4247,6 +4262,9 @@ Beschluss
 29.01.2008
 
 Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2008
 01.08.2008
 01.08.2013
 01.08.2013
@@ -4270,6 +4288,7 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2008
+01.08.2017
 01.08.2013
 01.01.2003
 01.05.1998
@@ -4288,13 +4307,12 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
 
 Änderung
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4317,6 +4335,7 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -4335,12 +4354,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
+12-61
+12-61
+08-75
 08-75
 12-61
 12-61
@@ -4364,6 +4382,7 @@ BAG-Fundstelle
 08-7
 12-61
 08-7
+15-12
 12-61
 02-70
 97-137
@@ -4382,13 +4401,13 @@ BAG-Fundstelle
 08-75
 08-75
 08-75
-08-75
-08-75
-08-75
-08-75
 
 49
 Element
+Art. 14f
+Art. 14g
+Art. 14h
+Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 16 Abs. 4
@@ -4430,13 +4449,13 @@ Art. 26 Abs. 4
 Art. 27 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 3
-Art. 27 Abs. 4
-Art. 27 Abs. 5
-Art. 27 Abs. 6
-Art. 28 Abs. 1
 
 432.210
 Beschluss
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
 29.01.2008
 29.01.2008
 21.03.2012
@@ -4478,12 +4497,12 @@ Beschluss
 29.01.2008
 21.03.2012
 21.03.2012
-21.03.2012
-29.01.2008
-29.01.2008
-05.09.2001
 
 Inkrafttreten
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
 01.08.2008
 01.08.2008
 01.08.2013
@@ -4525,12 +4544,12 @@ Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2013
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2002
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4571,13 +4590,13 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
+08-75
+08-75
+08-75
+08-75
 08-75
 08-75
 12-61
@@ -4619,13 +4638,13 @@ BAG-Fundstelle
 08-75
 12-61
 12-61
-12-61
-08-75
-08-75
-02-22
 
 432.210
 Element
+Art. 27 Abs. 4
+Art. 27 Abs. 5
+Art. 27 Abs. 6
+Art. 28 Abs. 1
 Art. 28 Abs. 1
 Art. 28 Abs. 1
 Art. 28 Abs. 1
@@ -4667,13 +4686,13 @@ Art. 36
 Art. 36
 Art. 36 Abs. 1
 Art. 36 Abs. 1
-Art. 36 Abs. 1
-Art. 37
-Art. 38
-Art. 39
 
 50
 Beschluss
+21.03.2012
+29.01.2008
+29.01.2008
+05.09.2001
 25.09.2005
 29.01.2008
 21.03.2012
@@ -4715,12 +4734,12 @@ Beschluss
 29.01.2008
 20.01.1993
 29.01.2008
-21.03.2012
-20.01.1993
-20.01.1993
-20.01.1993
 
 Inkrafttreten
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.2002
 01.08.2007
 01.08.2008
 01.08.2013
@@ -4762,12 +4781,12 @@ Inkrafttreten
 01.08.2008
 01.08.1994
 01.08.2008
-01.08.2013
-01.08.1994
-01.08.1994
-01.08.1994
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4809,12 +4828,12 @@ Titel geändert
 Titel geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+12-61
+08-75
+08-75
+02-22
 07-53
 08-75
 12-61
@@ -4856,13 +4875,13 @@ BAG-Fundstelle
 08-75
 94-47
 08-75
-12-61
-94-47
-94-47
-94-47
 
 51
 Element
+Art. 36 Abs. 1
+Art. 37
+Art. 38
+Art. 39
 Art. 40
 Art. 41
 Art. 42
@@ -4884,6 +4903,7 @@ Art. 46
 Art. 46 Abs. 1
 Art. 46 Abs. 3
 Art. 46 Abs. 4
+Art. 46 Abs. 5
 Art. 46a
 Art. 47
 Art. 47 Abs. 1
@@ -4903,14 +4923,13 @@ Art. 49
 Art. 49 Abs. 1
 Art. 49 Abs. 1
 Art. 49 Abs. 2
-Art. 49 Abs. 2
-Art. 49 Abs. 3
-Art. 49 Abs. 4
-Art. 49 Abs. 4
-Art. 49a
 
 432.210
 Beschluss
+21.03.2012
+20.01.1993
+20.01.1993
+20.01.1993
 20.01.1993
 20.01.1993
 20.01.1993
@@ -4932,6 +4951,7 @@ Beschluss
 21.03.2012
 21.03.2012
 27.03.2007
+10.06.2014
 21.03.2012
 01.02.2011
 20.01.1993
@@ -4951,13 +4971,12 @@ Beschluss
 16.06.1997
 05.09.2001
 16.06.1997
-05.09.2001
-16.06.1997
-16.06.1997
-05.09.2001
-29.01.2008
 
 Inkrafttreten
+01.08.2013
+01.08.1994
+01.08.1994
+01.08.1994
 01.08.1994
 01.08.1994
 01.08.1994
@@ -4979,6 +4998,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2008
+01.08.2017
 01.08.2013
 01.01.2012
 01.08.1994
@@ -4998,13 +5018,12 @@ Inkrafttreten
 01.08.1998
 01.01.2002
 01.01.1998
-01.01.2002
-01.01.1998
-01.01.1998
-01.01.2002
-01.08.2008
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -5026,6 +5045,7 @@ Titel geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -5045,13 +5065,12 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
+12-61
+94-47
+94-47
+94-47
 94-47
 94-47
 94-47
@@ -5073,6 +5092,7 @@ BAG-Fundstelle
 12-61
 12-61
 08-7
+15-12
 12-61
 11-105
 94-47
@@ -5092,14 +5112,14 @@ BAG-Fundstelle
 97-137
 02-22
 97-137
-02-22
-97-137
-97-137
-02-22
-08-75
 
 432.210
 Element
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 49 Abs. 4
+Art. 49a
 Titel 9a
 Art. 49b
 Art. 49c
@@ -5140,203 +5160,203 @@ Art. 53 Abs. 1
 Art. 54
 Art. 54
 Art. 54 Abs. 1
+
+52
+Beschluss
+05.09.2001
+16.06.1997
+16.06.1997
+05.09.2001
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+23.06.2004
+29.01.2008
+21.03.2012
+21.03.2012
+29.01.2008
+23.06.2004
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+16.06.1997
+05.09.2001
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
+29.01.2008
+
+Inkrafttreten
+01.01.2002
+01.01.1998
+01.01.1998
+01.01.2002
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.05.2005
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2008
+01.05.2005
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.01.1998
+01.08.2002
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
+01.08.2008
+
+Änderung
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+
+BAG-Fundstelle
+02-22
+97-137
+97-137
+02-22
+08-75
+08-75
+08-75
+08-75
+08-75
+12-61
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+05-14
+08-75
+12-61
+12-61
+08-75
+05-14
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+97-137
+02-22
+08-75
+08-75
+08-75
+08-75
+08-75
+08-75
+12-61
+08-75
+
+53
+Element
 Art. 54 Abs. 2
 Art. 54 Abs. 2
 Art. 55
 Art. 57 Abs. 2
 Art. 57 Abs. 2
-
-52
-Beschluss
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-23.06.2004
-29.01.2008
-21.03.2012
-21.03.2012
-29.01.2008
-23.06.2004
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-16.06.1997
-05.09.2001
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-21.03.2012
-08.09.2004
-16.06.1997
-05.09.2001
-
-Inkrafttreten
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.05.2005
-01.08.2008
-01.08.2013
-01.08.2013
-01.08.2008
-01.05.2005
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.01.1998
-01.08.2002
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2013
-01.09.2005
-01.01.1998
-01.08.2002
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-BAG-Fundstelle
-08-75
-08-75
-08-75
-08-75
-12-61
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-05-14
-08-75
-12-61
-12-61
-08-75
-05-14
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-97-137
-02-22
-08-75
-08-75
-08-75
-08-75
-08-75
-08-75
-12-61
-08-75
-08-75
-12-61
-05-65
-97-137
-02-22
-
-53
-Element
 Titel 11.2
 Art. 58
 Art. 58 Abs. 1
@@ -5377,14 +5397,14 @@ Art. 62 Abs. 3
 Art. 62 Abs. 3
 Art. 64 Abs. 1
 Art. 65
-Art. 65 Abs. 1
-Art. 66
-Art. 66 Abs. 1
-Art. 66 Abs. 1, a
-Art. 66 Abs. 1, a
 
 432.210
 Beschluss
+29.01.2008
+21.03.2012
+08.09.2004
+16.06.1997
+05.09.2001
 21.03.2012
 21.03.2012
 21.03.2012
@@ -5404,6 +5424,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.08.2008
+01.08.2013
+01.09.2005
+01.01.1998
+01.08.2002
 01.08.2013
 01.08.2013
 01.08.2013
@@ -5423,6 +5448,11 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 Titel geändert
 geändert
@@ -5442,6 +5472,11 @@ eingefügt
 geändert
 
 BAG-Fundstelle
+08-75
+12-61
+05-65
+97-137
+02-22
 12-61
 12-61
 12-61
@@ -5482,11 +5517,6 @@ BAG-Fundstelle
 05.09.2001
 21.03.2012
 29.01.2008
-21.03.2012
-29.01.2008
-29.01.2008
-29.01.2008
-21.03.2012
 
 01.01.2002
 01.01.2002
@@ -5510,11 +5540,6 @@ BAG-Fundstelle
 01.08.2002
 01.08.2013
 01.08.2008
-01.08.2013
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
 
 eingefügt
 eingefügt
@@ -5537,11 +5562,6 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
 geändert
 
 02-22
@@ -5566,17 +5586,17 @@ geändert
 02-22
 12-61
 08-75
-12-61
-08-75
-08-75
-08-75
-12-61
 
 432.210
 
 54
 
 Element
+Art. 65 Abs. 1
+Art. 66
+Art. 66 Abs. 1
+Art. 66 Abs. 1, a
+Art. 66 Abs. 1, a
 Art. 66 Abs. 1, b
 Art. 66 Abs. 1, c
 Art. 66 Abs. 1, d
@@ -5602,6 +5622,11 @@ Art. 69 Abs. 1
 Art. 69 Abs. 2
 
 Beschluss
+21.03.2012
+29.01.2008
+29.01.2008
+29.01.2008
+21.03.2012
 29.01.2008
 29.01.2008
 29.01.2008
@@ -5627,6 +5652,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.08.2013
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2013
 01.08.2008
 01.08.2008
 01.08.2008
@@ -5652,6 +5682,11 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5692,11 +5727,6 @@ Art. 72 Abs. 3
 Art. 72 Abs. 4
 Art. 72 Abs. 5
 Art. 73
-Art. 73
-Art. 73 Abs. 1
-Art. 73 Abs. 1
-Art. 73 Abs. 2
-Art. 73 Abs. 3
 
 14.12.2004
 29.01.2008
@@ -5714,11 +5744,6 @@ Art. 73 Abs. 3
 29.01.2008
 29.01.2008
 20.01.1993
-29.01.2008
-21.03.2012
-19.11.2015
-19.11.2015
-19.11.2015
 
 01.01.2007
 01.08.2008
@@ -5736,11 +5761,6 @@ Art. 73 Abs. 3
 01.08.2008
 01.08.2008
 01.08.1994
-01.08.2008
-01.08.2013
-01.01.2017
-01.01.2017
-01.01.2017
 
 geändert
 geändert
@@ -5758,13 +5778,13 @@ geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+12-61
+08-75
+08-75
+08-75
+12-61
 08-75
 08-75
 08-75
@@ -5804,14 +5824,14 @@ Kindergartenoder Schuljahres
 08-75
 08-75
 94-47
-08-75
-12-61
-16-068
-16-068
-16-068
 
 55
 Element
+Art. 73
+Art. 73 Abs. 1
+Art. 73 Abs. 1
+Art. 73 Abs. 2
+Art. 73 Abs. 3
 Art. 73 Abs. 4
 Art. 73 Abs. 5
 Art. 74 Abs. 2
@@ -5833,6 +5853,11 @@ Art. T3-1
 
 432.210
 Beschluss
+29.01.2008
+21.03.2012
+19.11.2015
+19.11.2015
+19.11.2015
 19.11.2015
 19.11.2015
 16.06.1997
@@ -5853,6 +5878,11 @@ Beschluss
 21.03.2012
 
 Inkrafttreten
+01.08.2008
+01.08.2013
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.1998
@@ -5873,6 +5903,11 @@ Inkrafttreten
 01.08.2013
 
 Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -5893,6 +5928,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+08-75
+12-61
+16-068
+16-068
+16-068
 16-068
 16-068
 97-137
