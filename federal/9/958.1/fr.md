@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Loi fédérale du 19 juin 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Loi sur l'infrastructure des marchés financiers, LIMF)"
 short: "LIMF"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20160101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20160101-fr-pdf-a-1.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-fr-pdf-a-1.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
 sur les infrastructures des marchés financiers
-et le comportement sur le marché en matière
-de négociation de valeurs mobilières et de dérivés*
+et le comportement sur le marché en matière de
+négociation de valeurs mobilières et de dérivés*
 
 958.1
 
 (Loi sur l’infrastructure des marchés financiers, LIMF)
-du 19 juin 2015 (État le 1er janvier 2016)
+du 19 juin 2015 (État le 1er août 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95 et 98, al. 1 et 2, de la Constitution1,
@@ -183,8 +183,8 @@ A droit à l’autorisation quiconque remplit les conditions définies dans la p
 marchés financiers.
 Art. 6
 
-Exigences complémentaires applicables aux infrastructures
-des marchés financiers d’importance systémique
+Exigences complémentaires applicables aux infrastructures des
+marchés financiers d’importance systémique
 
 En plus des conditions fixées à l’art. 5, les infrastructures des marchés financiers d’importance systémique (art. 22) doivent remplir les exigences fixées dans la section 2.
 Art. 7
@@ -2664,8 +2664,97 @@ des garanties.
 Section 5
 Négociation sur des plates-formes de négociation et des systèmes
 organisés de négociation
-Art. 112 à 115
-...23
+Art. 112
+
+Obligation de négocier
+
+1 Les contreparties négocient toutes les opérations sur des dérivés au sens de l’art. 113
+
+sur:
+a.
+
+une plate-forme de négociation autorisée ou reconnue par la FINMA;
+
+b.
+
+un système organisé de négociation dont l’exploitant est autorisé ou reconnu
+par la FINMA.
+
+2 Cette obligation ne s’applique pas aux opérations réalisées avec des petites contre-
+
+parties ni aux opérations entre celles-ci.
+Art. 113
+
+Dérivés concernés
+
+1 La FINMA détermine les dérivés qui doivent être négociés sur une plate-forme ou
+
+un système de négociation visés à l’art. 112, al. 1. Ce faisant, elle prend en considération:
+a.
+
+leur degré de standardisation juridique et opérationnelle;
+
+b.
+
+leur liquidité;
+
+c.
+
+leur volume de négociation;
+
+d.
+
+l’existence d’informations sur la formation du prix dans chaque catégorie;
+
+e.
+
+les risques de contrepartie qui leur sont associés.
+
+2 Elle tient compte des normes internationales reconnues et du développement du droit
+
+étranger. Elle peut échelonner dans le temps l’introduction de l’obligation de négocier
+sur une plate-forme ou un système de négociation par catégorie de dérivés.
+
+37 / 54
+
+958.1
+
+Infrastructures des marchés financiers
+
+3 Ne sont pas soumis à l’obligation prévue à l’art. 112:
+
+a.
+
+les dérivés qui ne sont admis à la négociation sur aucune plate-forme ou système de négociation correspondants;
+
+b.
+
+les swaps de devises et les opérations à terme sur devises qui sont dénoués
+simultanément selon le principe «paiement contre paiement».
+
+Art. 114
+
+Opérations transfrontalières
+
+L’obligation de négocier les opérations sur dérivés conformément à l’art. 112 s’applique également lorsque la contrepartie étrangère d’une contrepartie suisse assujettie
+à cette obligation y serait soumise si elle avait son siège en Suisse.
+Art. 115
+
+Opérations intragroupe
+
+L’obligation prévue à l’art. 112 ne s’applique pas dans les cas suivants:
+a.
+
+les deux contreparties sont intégralement incluses dans le même périmètre de
+consolidation;
+
+b.
+
+les deux contreparties sont soumises à des procédures appropriées et centralisées d’évaluation, de mesure et de contrôle des risques;
+
+c.
+
+la négociation n’a pas pour objectif de contourner ladite obligation.
 
 Section 6
 
@@ -2675,7 +2764,7 @@ Art. 116
 
 Compétences
 
-1 Les organes de révision au sens des art. 727 et 727a CO24 vérifient, dans le cadre de
+1 Les organes de révision au sens des art. 727 et 727a CO23 vérifient, dans le cadre de
 
 leur révision, que les contreparties respectent les dispositions du présent chapitre.
 2 L’audit des assujettis est régi par les lois sur les marchés financiers.
@@ -2689,24 +2778,22 @@ Rapports et avis obligatoires
 1 Les sociétés d’audit rendent compte à la FINMA.
 2 Si un organe de révision constate une quelconque infraction aux obligations du pré-
 
-sent chapitre, il s’acquitte des obligations d’avis visées à l’art. 728c, al. 1 et 2, CO25.
+sent chapitre, il s’acquitte des obligations d’avis visées à l’art. 728c, al. 1 et 2, CO24.
 3 Si l’entreprise ainsi dénoncée omet de prendre les mesures qui s’imposent, l’organe
 
 de révision déclare l’infraction au Département fédéral des finances.
 
 23
 24
-25
 
-Pas encore en vigueur. Voir art. 164 al. 2.
 RS 220
 RS 220
 
-37 / 54
+38 / 54
 
 958.1
 
-Infrastructures des marchés financiers
+L sur l’infrastructure des marchés financiers
 
 Chapitre 2
 Limites de positions pour les dérivés sur matières premières
@@ -2776,11 +2863,11 @@ moins une partie des titres de participation sont cotés en Suisse à titre prin
 dont la participation, à la suite de cette opération, atteint ou franchit, vers le haut ou
 vers le bas, les seuils de 3, 5, 10, 15, 20, 25, 33⅓, 50 ou 66⅔ % des droits de vote,
 
-38 / 54
-
-L sur l’infrastructure des marchés financiers
+39 / 54
 
 958.1
+
+Infrastructures des marchés financiers
 
 pouvant être exercés ou non, doit le déclarer à la société et aux bourses auprès desquelles les titres de participation sont cotés.
 2 Ne sont pas soumis à cette obligation les intermédiaires financiers qui acquièrent ou
@@ -2870,11 +2957,12 @@ e.
 
 le délai imparti aux sociétés pour publier les modifications de l’actionnariat
 au sens de l’art. 120.
-39 / 54
+
+40 / 54
 
 958.1
 
-Infrastructures des marchés financiers
+L sur l’infrastructure des marchés financiers
 
 2 La FINMA peut, pour de justes motifs, prévoir des exemptions ou des allégements
 
@@ -2940,7 +3028,7 @@ tenu de présenter une offre publique d’acquisition conformément aux art. 135
 4 Une société peut prévoir en tout temps dans ses statuts une disposition correspondant
 
 à l’al. 3, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au sens
-de l’art. 706 CO26.
+de l’art. 706 CO25.
 Art. 126
 
 Commission des offres publiques d’acquisition
@@ -2948,15 +3036,15 @@ Commission des offres publiques d’acquisition
 1 Après consultation des bourses, la FINMA institue une Commission des offres pu-
 
 bliques d’acquisition (commission). Celle-ci se compose d’experts représentant les
-26
+25
 
 RS 220
 
-40 / 54
-
-L sur l’infrastructure des marchés financiers
+41 / 54
 
 958.1
+
+Infrastructures des marchés financiers
 
 négociants, les sociétés cotées en bourse et les investisseurs. L’organisation et la procédure de la commission sont soumises à l’approbation de la FINMA.
 2 Les dispositions édictées par la commission en vertu de la présente loi requièrent
@@ -2993,7 +3081,7 @@ Contrôle de l’offre
 1 L’offrant soumet l’offre, avant sa publication, au contrôle d’une société d’audit
 
 agréée par l’Autorité fédérale de surveillance en matière de révision conformément à
-l’art. 9a, al. 1, LSR27 ou d’un négociant.
+l’art. 9a, al. 1, LSR26 ou d’un négociant.
 2 L’organe de contrôle vérifie si l’offre est conforme à la loi et aux dispositions d’exé-
 
 cution.
@@ -3012,17 +3100,17 @@ Publication du résultat de l’offre et prolongation du délai
 
 les propriétaires de titres de participation qui ne l’ont pas encore acceptée.
 
-27
+26
 
 RS 221.302
 
-41 / 54
+42 / 54
 
-958.1
-
-Infrastructures des marchés financiers
+L sur l’infrastructure des marchés financiers
 
 Art. 131
+
+958.1
 
 Dispositions additionnelles
 
@@ -3043,7 +3131,7 @@ les règles de loyauté en matière d’OPA;
 d.
 
 le contrôle de l’offre par une société d’audit agréée par l’Autorité fédérale de
-surveillance en matière de révision conformément à l’art. 9a, al. 1, LSR28 ou
+surveillance en matière de révision conformément à l’art. 9a, al. 1, LSR27 ou
 par un négociant;
 
 e.
@@ -3095,17 +3183,17 @@ visée doivent pouvoir en choisir une librement.
 
 la première offre.
 
-28
+27
 
 RS 221.302
 
-42 / 54
-
-L sur l’infrastructure des marchés financiers
-
-Art. 134
+43 / 54
 
 958.1
+
+Infrastructures des marchés financiers
+
+Art. 134
 
 Obligation de déclarer
 
@@ -3164,15 +3252,15 @@ jusqu’à ce que la situation ait été clarifiée et, le cas échéant, jusqu�
 ait rempli son obligation:
 a.
 
+44 / 54
+
 suspendre son droit de vote et les droits qui en découlent;
 
-43 / 54
-
-958.1
-
-Infrastructures des marchés financiers
+L sur l’infrastructure des marchés financiers
 
 b.
+
+958.1
 
 lui interdire d’acquérir directement, indirectement ou de concert avec des
 tiers, des actions ou des droits concernant l’acquisition ou l’aliénation d’actions de la société visée.
@@ -3241,11 +3329,11 @@ vertu de l’art. 139, al. 2 et 3, ont l’obligation de fournir à la commissio
 irrégularités ont été commises, elle veille au rétablissement de l’ordre légal et à la
 suppression des irrégularités.
 
-44 / 54
-
-L sur l’infrastructure des marchés financiers
+45 / 54
 
 958.1
+
+Infrastructures des marchés financiers
 
 4 Lorsque la commission apprend que des crimes et des délits de droit commun ou des
 
@@ -3254,7 +3342,7 @@ Art. 139
 
 Procédure devant la commission
 
-1 La loi du 20 décembre 1968 sur la procédure administrative29 s’applique à la procé-
+1 La loi du 20 décembre 1968 sur la procédure administrative28 s’applique à la procé-
 
 dure devant la commission, sous réserve des exceptions ci-après.
 2 Ont qualité de partie à la procédure en matière d’OPA:
@@ -3301,7 +3389,7 @@ Procédure de recours devant le Tribunal administratif fédéral
 1 Les décisions de la FINMA en matière d’OPA peuvent faire l’objet d’un recours
 
 devant le Tribunal administratif fédéral conformément à la loi du 17 juin 2005 sur le
-Tribunal administratif fédéral30.
+Tribunal administratif fédéral29.
 2 Le recours doit être déposé dans les dix jours qui suivent la notification de la déci-
 
 sion. Il n’a pas d’effet suspensif.
@@ -3309,17 +3397,15 @@ sion. Il n’a pas d’effet suspensif.
 
 matière d’OPA devant le Tribunal administratif fédéral.
 
+28
 29
-30
 
 RS 172.021
 RS 173.32
 
-45 / 54
+46 / 54
 
-958.1
-
-Infrastructures des marchés financiers
+L sur l’infrastructure des marchés financiers
 
 Chapitre 5
 
@@ -3328,6 +3414,8 @@ Opérations d’initiés et manipulation du marché
 Art. 142
 
 Exploitation d’informations d’initiés
+
+958.1
 
 1 Agit de manière illicite toute personne qui, détenant une information d’initié dont
 
@@ -3399,11 +3487,11 @@ Suspension du droit de vote et interdiction d’achat
 
 Lorsque des indices suffisants laissent supposer qu’une personne ne respecte pas son
 obligation de déclarer au sens des art. 120 et 121, la FINMA peut prendre les mesures
-46 / 54
+47 / 54
 
 958.1
 
-L sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 suivantes jusqu’à ce que la situation ait été clarifiée et, le cas échéant, jusqu’à ce que
 la personne ait rempli son obligation:
@@ -3421,7 +3509,7 @@ Art. 145
 Instruments de surveillance prévus par la loi sur la surveillance
 des marchés financiers
 
-Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34 et 35, LFINMA31
+Les instruments de surveillance prévus aux art. 29, al. 1, 30, 32, 34 et 35, LFINMA30
 sont applicables à toute personne qui viole les art. 120, 121, 124, 142 ou 143 de la
 présente loi.
 Art. 146
@@ -3469,23 +3557,23 @@ amende au plus.
 4 La violation du secret professionnel demeure punissable alors même que la charge,
 
 l’emploi ou l’exercice de la profession a pris fin.
-31
+30
 
 RS 956.1
 
-47 / 54
+48 / 54
 
 958.1
 
-Infrastructures des marchés financiers
+L sur l’infrastructure des marchés financiers
 
 5 Les dispositions de la législation fédérale et cantonale sur les obligations de rensei-
 
 gner l’autorité et de témoigner en justice sont réservées.
 Art. 148
 
-Violation des dispositions relatives à la protection contre
-la confusion et la tromperie et de l’obligation de déclarer
+Violation des dispositions relatives à la protection contre la
+confusion et la tromperie et de l’obligation de déclarer
 
 Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 a.
@@ -3557,13 +3645,13 @@ Violation de l’obligation de présenter une offre
 Est puni d’une amende de 10 millions de francs au plus quiconque, intentionnellement, ne se soumet pas à une décision exécutoire en constatation de l’obligation de
 présenter une offre (art. 135).
 
-48 / 54
-
-L sur l’infrastructure des marchés financiers
-
-Art. 153
+49 / 54
 
 958.1
+
+Infrastructures des marchés financiers
+
+Art. 153
 
 Violation des obligations de la société visée
 
@@ -3628,11 +3716,11 @@ Manipulation de cours
 
 niaire quiconque, dans le but d’influencer notablement le cours de valeurs mobilières
 
-49 / 54
+50 / 54
+
+L sur l’infrastructure des marchés financiers
 
 958.1
-
-Infrastructures des marchés financiers
 
 admises à la négociation sur une plate-forme de négociation en Suisse afin d’obtenir
 pour lui-même ou pour un tiers un avantage pécuniaire:
@@ -3693,11 +3781,11 @@ une nouvelle demande d’autorisation ou de reconnaissance dans un délai d’un
 compter de l’entrée en vigueur de la présente loi. La procédure d’autorisation ou de
 reconnaissance se limite à l’examen des nouvelles exigences. Les infrastructures
 
-50 / 54
-
-L sur l’infrastructure des marchés financiers
+51 / 54
 
 958.1
+
+Infrastructures des marchés financiers
 
 peuvent poursuivre leur activité jusqu’à ce que la décision relative à leur demande soit
 rendue.
@@ -3752,27 +3840,31 @@ Art. 164
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur, sous réserve de l’al. 3.
 
-51 / 54
-
-958.1
-
-Infrastructures des marchés financiers
-
-3 Il ne met en vigueur les art. 112 à 115 (obligation de négocier sur une plate-forme
-
-de négociation ou un système organisé de négociation) que si le contexte international
-l’exige.
-Date de l’entrée en vigueur: 1er janvier 201632
-
-32
-
-ACF du 25 nov. 2015
-
 52 / 54
 
 L sur l’infrastructure des marchés financiers
 
 958.1
+
+3 Il ne met en vigueur les art. 112 à 115 (obligation de négocier sur une plate-forme
+
+de négociation ou un système organisé de négociation) que si le contexte international
+l’exige.
+Date de l’entrée en vigueur: 1er janvier 201631
+Art. 112 à 11532: 1er août 2017
+
+31
+32
+
+ACF du 25 nov. 2015
+O du 5 juil. 2017 (RO 2017 3713).
+
+53 / 54
+
+958.1
+
+Infrastructures des marchés financiers
+
 Annexe
 (art. 158)
 
@@ -3784,10 +3876,4 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 Les mod. peuvent être consultées au RO 2015 5339.
 
-53 / 54
-
-958.1
-
 54 / 54
-
-Infrastructures des marchés financiers
