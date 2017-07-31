@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2008-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/506/versions/2523/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/506/versions/3115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2008)
+vom 15.04.2008 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -47,6 +47,8 @@ beschliesst:
 <sup>2</sup> Die Maturitätskommission koordiniert und beaufsichtigt die Maturitätsprüfung, setzt sich mit Fragen im Zusammenhang mit den Maturitätsschulen auseinander und übt gegenüber dem Bildungs- und Kulturdepartement eine Beratungsfunktion aus. Sie kann bei Bedarf Arbeitsgruppen und Expertengruppen einsetzen.
 
 <sup>3</sup> Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermine, die Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen und Examinatoren.
+
+<sup>4</sup> Sie trifft alle Entscheide im Bereich der Maturitätsprüfung, für welche nicht eine andere Behörde zuständig ist. \*
 
 ###### § 4 Maturitätskonferenz
 
@@ -229,27 +231,31 @@ beschliesst:
 
 ###### § 25 Unredlichkeiten
 
-<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen.
+<sup>1</sup> Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter Hilfsmittel, wird die Prüfung von der Maturitätskommission als nicht bestanden oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Maturitätskommission von den weiteren Prüfungen ausgeschlossen. \*
 
-<sup>2</sup> Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann.
+<sup>1<sup>bis</sup></sup> Bei Unredlichkeiten im Zusammenhang mit den Erfahrungsnoten können an den kantonalen Schulen nach § 48 der Verordnung zum Gesetz über die Gymnasialbildung vom 19. Juni 2001[^3] und an den privaten Gymnasien nach deren Disziplinarordnung Disziplinarmassnahmen angeordnet werden. Wenn es die Schwere der Unredlichkeit rechtfertigt, kann die Maturitätskommission die Maturandin oder den Maturanden von der Maturitätsprüfung ausschliessen. In diesem Fall gilt die Prüfung als nicht bestanden. \*
+
+<sup>2</sup> Die Maturitätskommission entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. \*
 
 <sup>3</sup> Liegt der begründete Verdacht einer Unredlichkeit vor, kann die Maturitätskommission der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
 <sup>4</sup> Über jeden Vorfall ist ein Protokoll aufzunehmen.
 
+<sup>5</sup> Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerksam zu machen. \*
+
 ###### § 26 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^3] und des Gesetzes über die Verwaltungsrechtspflege[^4] schriftlich und begründet Beschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung[^4] und des Gesetzes über die Verwaltungsrechtspflege[^5] schriftlich und begründet Beschwerde geführt werden.
 
 <sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
 ###### § 27 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^5] wird aufgehoben.
+<sup>1</sup> Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^6] wird aufgehoben.
 
 ###### § 28 Übergangsbestimmung
 
-<sup>1</sup> Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^6] ab.
+<sup>1</sup> Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999[^7] ab.
 
 ###### § 29 Inkrafttreten
 
@@ -262,16 +268,27 @@ G 2008 164
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 15.04.2008 | 01.08.2008 | Erstfassung | G 2008 164 |
+| § 3 Abs. 4 | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
+| § 25 Abs. 1 | 21.03.2017 | 01.08.2017 | geändert | G 2017-052 |
+| § 25 Abs. 1<sup>bis</sup> | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
+| § 25 Abs. 2 | 21.03.2017 | 01.08.2017 | geändert | G 2017-052 |
+| § 25 Abs. 5 | 21.03.2017 | 01.08.2017 | eingefügt | G 2017-052 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 15.04.2008 | 01.08.2008 | Erlass | Erstfassung | G 2008 164 |
+| 21.03.2017 | 01.08.2017 | § 3 Abs. 4 | eingefügt | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 1 | geändert | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 1<sup>bis</sup> | eingefügt | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 2 | geändert | G 2017-052 |
+| 21.03.2017 | 01.08.2017 | § 25 Abs. 5 | eingefügt | G 2017-052 |
 
 [^1]: SRL Nr. 501
 [^2]: Nr. 4.3.1.1. in der Sammlung der Rechtsgrundlagen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (vgl. www.edk.ch). Dieser Erlass entspricht der eidgenössischen Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV) vom 15. Februar 1995 (SR 413.11).
-[^3]: SRL Nr. 501
-[^4]: SRL Nr. 40
-[^5]: G 1999 158 (SRL Nr. 506)
+[^3]: SRL Nr. 502
+[^4]: SRL Nr. 501
+[^5]: SRL Nr. 40
 [^6]: G 1999 158 (SRL Nr. 506)
+[^7]: G 1999 158 (SRL Nr. 506)
