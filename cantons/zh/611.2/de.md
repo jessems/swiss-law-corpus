@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://zh.odat.ch/cc/611.2-095.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/611.2-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -86,7 +86,7 @@ Das Finanzcontrolling erfolgt insbesondere unter den Aspekten
 
 <sup>2</sup> Die Finanzdirektion koordiniert die Erstellung des KEF.
 
-<sup>3</sup> Der Regierungsrat leitet dem Kantonsrat den KEF bis Mitte Oktober zu.
+<sup>3</sup> ...[^5]
 
 ## D. Budget
 
@@ -249,7 +249,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 ## G. Kosten-Leistungs-Rechnung
 
-###### § 25[^5] Kosten-Leistungs-Rechnung (§ 28 CRG)
+###### § 25[^6] Kosten-Leistungs-Rechnung (§ 28 CRG)
 
 <sup>1</sup> Die Kosten-Leistungs-Rechnung wird im Sinne einer Leistungserfassung mit Aufwandausweis (LEA) als Ist-Rechnung geführt. Die Ergebnisse werden für das vergangene Jahr nach dem Rechnungsabschluss bereitgestellt.
 
@@ -284,7 +284,7 @@ Unerlässliche Ausgaben gemäss § 19 Abs. 2 CRG sind insbesondere:
 
 <sup>4</sup> Die Finanzdirektion kann Fonds, die sich in Auflösung befinden, von der Verzinsung ausnehmen.
 
-<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^6]
+<sup>5</sup> Die selbstständigen Anstalten des Gesundheitswesens sind von der internen Verzinsung ausgenommen. Der Kontokorrent und die Verpflichtungen gegenüber dem Kanton werden gemäss § 28 verzinst.[^7]
 
 ###### § 28[^3] Andere Zinsen
 
@@ -381,17 +381,17 @@ Die zuständige Verwaltungseinheit führt für jede Ausgabenbewilligung eine Obj
 
 <sup>4</sup> Für Ausgaben der Direktionen, die durch Unterzeichnung des Rechnungsbelegs durch die berechtigte Person bewilligt werden, ist keine Kreditabrechnung erforderlich.
 
-###### § 37[^7]
+###### § 37[^8]
 
-## B.[^8] Ausgabenbewilligungen des Regierungsrates und der Direktionen
+## B.[^9] Ausgabenbewilligungen des Regierungsrates und der Direktionen
 
 ###### § 38[^3] Allgemeines
 
 <sup>1</sup> Für Ausgabenbewilligungen im Zuständigkeitsbereich des Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
 
-<sup>2</sup> Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung in einzelne Objektkredite entscheidet.
+<sup>2</sup> Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung entscheidet.[^10]
 
-<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^9], entscheidet der Kantonsrat abschliessend.
+<sup>3</sup> Über einen Zusatzkredit entscheidet das Organ, das für den Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV[^11], entscheidet der Kantonsrat abschliessend.
 
 <sup>4</sup> Das Organ, das die Ausgabe bewilligt hat,
 
@@ -536,66 +536,49 @@ Konten des kantonalen Kontenplans gemäss § 39 lit. c[^3]
 | 39 | Interne Verrechnungen |
 | 57 | Durchlaufende Investitionsbeiträge |
 
-# Anhang 2
+# Anhang 2[^10]
 
 Bestimmungen gemäss § 39 lit. d
 
-| Nr. | Erlass | §§ |
+| Nr. | Erlass | Bestimmungen |
 |---|---|---|
-| LS 132.1 | Finanzausgleichsgesetz |  |
-| – Steuerkraftausgleich | 11 Abs. 2 |  |
-| – Investitionsbeiträge bis 2 Mio. Franken | 20 |  |
-| – Steuerfussausgleich | 26 |  |
-| LS 211.1<sup>[^10]</sup> | Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess – Kosten einer Strafuntersuchung | 89 ff. |
-| LS 341 | Einführungsgesetz zum Opferhilfegesetz – Kostenanteile an Opferhilfeberatungs-stellen | 3 Abs. 2 |
-| LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an Kosten des Konkordats | 5 Abs. 3 |
-| LS 412.100 | Volksschulgesetz – Betriebsbeiträge an die Besoldungen der Volksschullehrkräfte | 61 Abs. 1 und 2 |
-| – Investitionsbeiträge an Schulhausbauten – Beiträge an den Unterricht in Jahreskursen – Beiträge an Schulen mit einem hohen Anteil Fremdsprachiger | 62 Abs. 1 lit. a 62 Abs. 1 lit. b 2 62 Abs. 2 |  |
-| – Kostenanteile an die Schulung von Kindern von Asylsuchenden | 62 Abs. 3 |  |
-| – Beiträge an die Musikschulen – Betriebsbeiträge an kommunale Sonderschulen | 63 65 Abs. 2 lit. b 1 |  |
-| – Investitionsbeiträge an kommunale Tages-sonderschulen | 65 Abs. 2 lit. b 2 |  |
-| – Beiträge an die auswärtige Sonderschulung und -erziehung | 65 Abs. 2 lit. b 3 |  |
-| – Beiträge an den Schulpsychologischen Dienst | 1 ÜB VSG |  |
-| LS 413.21 | Mittelschulgesetz – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen gemäss § 34 | 34 |
-| LS 413.30 | Gesetz über die Trägerschaft der Berufsschulen – Staatsbeiträge an nichtstaatliche Berufsfachschulen | 2 |
-| – Kostenanteile an übrige Einrichtungen und Veranstaltungen der Berufsschulen | 4 Abs. 1 |  |
-| LS 413.31<sup>[^11]</sup> | Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG) – Staatsbeiträge an nichtkantonale Berufsfachschulen und Berufsmaturitätsunterricht – Staatsbeiträge an überbetriebliche Kurse und vergleichbare dritte Lernorte – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen | 36 Abs. 1 36 Abs. 2 lit. d 36 Abs. 1 lit. a 37 Abs. 1 lit. b |
-| LS 413.312<sup>[^12]</sup> | Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November 2010 (VFin BBG) |  |
-| – Kostenanteile für überbetriebliche Kurse und dritte Lernorte | 5a |  |
-| – Subventionen an vorbereitende Kurse – Subventionen an Bildungsgänge an höheren Fachschulen | 5b 5c |  |
-| LS 413.41 | Gesetz über die hauswirtschaftliche Fortbildung – Staatsbeiträge an die hauswirtschaftliche Fortbildung | 8 |
-| LS 414.12 | Interkantonale Fachhochschulvereinbarung ab 2005 – Beiträge an die Ausbildungskosten der Studierenden | 3 |
-| LS 414.418 | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich – Jährlicher Beitrag an die Hochschule | 33 Ziff. 1 |
-| LS 415.17 | Interkantonale Universitätsvereinbarung – Beiträge an die Ausbildungskosten der Studierenden | 3 |
-| LS 415.171 | Interkantonales Konkordat über universitäre Koordination – Beitrag an Kosten der Schweiz. Universitätskonferenz | 4 Abs. 3 |
-| LS 415.22 | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich – Ruhegehälter der Professorinnen und Professoren | Verordnung |
-| LS 440.2<sup>[^13]</sup> | Opernhausgesetz | 4 Abs. 3 |
-| SR 613.21<sup>[^14]</sup> | Verordnung über den Finanz- und Lastenausgleich (FiLaV) – Beiträge an den Ressourcenausgleich | Art. 25 und 50 |
-| LS 700.1<sup>[^14]</sup> | Planungs- und Baugesetz (PBG) – Kostenanteile für Massnahmen zur Erhaltung oder Pflege von Ortsbildern von kantonaler und regionaler Bedeutung | 217 Abs. 1 |
-| LS 722.1 | Strassengesetz – Kostenanteile für den Bau von Gemeindestrassen – Kostenanteile für den Unterhalt von Gemeindestrassen – Kostenanteile an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | 29 Abs. 1 30 Abs. 1 46 und 47 |
-| LS 832.01<sup>[^15]</sup> | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für die Prämienübernahme für Personen unter dem Existenzminimum – Entschädigungen für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | 14 Abs. 2 18 Abs. 4 18 a Abs. 6 |
-| LS 832.1<sup>[^16]</sup> | Verordnung zum EG KVG – Beiträge für die Prämienübernahmen für die Zeit vor dem Sozialhilfebezug | 20 |
+| SR 312.0 | Schweizerische Strafprozessordnung – Verfahrenskosten | Art. 422 ff. |
+| LS 410.3 | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination – Beitrag an die Kosten des Konkordats | Art. 5 Abs. 3 |
+| LS 412.100 | Volksschulgesetz – Staatsbeitrag an die Besoldung der Volksschullehrkräfte – Staatsbeiträge an Schulen mit einem hohen Anteil Fremdsprachiger (i.V. m. § 15 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Schulung von Kindern von Asylsuchenden (i.V. m. § 16 Finanzverordnung zum Volksschulgesetz) – Staatsbeiträge an die Musikschulen (i.V. m. § 3 Musikschulverordnung) | § 61 Abs. 1 § 62 Abs. 2 § 62 Abs. 3 Satz 1 § 63 |
+| LS 413.21 | Mittelschulgesetz – Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit anderen Kantonen | § 34 |
+| LS 413.31 | Einführungsgesetz zum Bundesgesetz über die Berufsbildung – Staatsbeiträge an Berufsvorbereitungsjahre (i.V. m. § 5 e Verordnung über die Finanzierung von Leistungen der Berufsbildung [VFin BBG]) – Staatsbeiträge für überbetriebliche Kurse und vergleichbare dritte Lernorte (i.V. m. § 5 a VFin BBG) – Staatsbeiträge an vorbereitende Kurse für die eidgenössischen Berufsprüfungen und eidgenössischen höheren Fachprüfungen (i.V. m. Übergangsbestimmung zur Änderung vom 2. November 2016 VFin BBG) | § 36 Abs. 2 lit. b § 36 Abs. 2 lit. d § 37 Abs. 1 lit. a |
+|  | – Staatsbeiträge an die Bildungsgänge an höheren Fachschulen (i.V. m. § 5 b VFin BBG) – Beitragsleistungen an ausserkantonale Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder i.V. m. Art. 12 Abs. 2 lit. a Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen) | § 37 Abs. 1 lit. b § 39 lit. d |
+| LS 414.12 | Interkantonale Fachhochschulvereinbarung ab 2005 – Beiträge an die Ausbildungskosten der Studierenden | Art. 3 |
+| LS 414.418 | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich – Jährlicher Beitrag an die Hochschule | § 33 Ziff. 1 |
+| LS 415.17 | Interkantonale Universitätsvereinbarung – Beitrag an die Ausbildungskosten der Studierenden | Art. 3 |
+| LS 415.171 | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich – Beitrag an die Kosten der Schweizerischen Hochschulkonferenz | Art. 8 Abs. 1 |
+| LS 415.22 | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich – Ruhegehälter und Freizügigkeitsleistungen für Professorinnen und Professoren | §§ 2–8 |
+| LS 440.2 | Opernhausgesetz – Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur | § 4 Abs. 4 |
+| SR 613.2 | Bundesgesetz über den Finanz- und Lastenausgleich – Ressourcenausgleich (i.V. m. Anhang 8 der Verordnung über den Finanz- und Lastenausgleich [FiLaV]) – Härteausgleich (i.V. m. Anhang 18 FiLaV) | Art. 4 Art. 19 |
+| LS 722.1 | Strassengesetz – Beitrag an den geografisch-topografischen Sonderlastenausgleich (i.V. m. § 43 Finanzausgleichsverordnung) – Staatsbeiträge an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | § 29 §§ 46 und 47 |
+| SR 742.101 | Eisenbahngesetz – Einlage in den Bahninfrastruktur-Fonds Art. (i.V. m. Art. 23 Verordnung über die Konzessionierung, Planung und Finanzierung der Bahninfrastruktur) | 57 |
+| LS 832.01 | Einführungsgesetz zum Krankenversicherungsgesetz – Beiträge für die Prämienübernahme der Bezügerinnen und Bezüger von Ergänzungsleistungen – Beiträge für Prämienübernahme für Personen unter dem Existenzminimum – Entschädigung für Verlustscheine aufgrund unbezahlter Prämien und Kostenbeteiligungen | § 14 Abs. 2 § 18 Abs. 4 § 18 a Abs. 6 |
 | SR 836.1 | Bundesgesetz über die Familienzulagen in der Landwirtschaft – Beitrag an den Bund für Familienzulagen in der Landwirtschaft | Art. 21 |
-| SR 837.0 | Arbeitslosenversicherungsgesetz des Bundes – Kantonsbeitrag an den Bund für den AVIG-Vollzug | Art. 92 Abs. 7<sup>bis</sup> |
-| LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe | 44 |
-| LS 852.2 | Gesetz über Jugendheime und Pflegekinderfürsorge – Kostenanteile an von Gemeinden oder privaten Trägern geführte Jugendheime – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen | 7 9b |
-| LS 855.1<sup>[^14]</sup> | Pflegegesetz – Kostenanteile für Leistungen der Akut- und Übergangspflege – Kostenanteile für Pflegeleistungen von Pflegeheimen und ambulanten Leistungserbringern – Kostenanteile für nichtpflegerische Spitex-Leistungen | 10 Abs. 3 15 Abs. 4, i.V. m. 9 Abs. 4 13 Abs. 3, 18 Abs. 1 |
-| LS 855.2 | Gesetz über Invalideneinrichtungen für Erwachsene – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen | 16 Abs. 1 lit. b |
-| LS 915.3 | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft – Beitrag an Betriebskosten der Hochschule | 7 |
+| SR 837.0 | Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung – Kantonsbeitrag an den Bund für Leistungen an Personen, die weder die Beitragszeit erfüllen noch von der Erfüllung der Beitragszeit befreit sind – Kantonsbeitrag an den Bund für den Vollzug | Art. 59d Art. 92 Abs. 7<sup>bis</sup> |
+| LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe (i.V. m. § 17 Sozial-hilfeverordnung) | § 44 |
+| LS 852.2 | Gesetz über die Jugendheime und die Pflegekinderfürsorge – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) | §9b |
+| LS 855.2 | Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen (i.V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen) | § 16 Abs. 1 lit. b |
 
 [^1]: OS 63, 115; Begründung siehe ABl 2008, 432.
 [^2]: LS 611.
 [^3]: Fassung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
 [^4]: LS 172.11.
-[^5]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
-[^6]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
-[^7]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
-[^8]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
-[^9]: LS 101.
-[^10]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^11]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^12]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^13]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
-[^14]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
-[^15]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
-[^16]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^5]: Aufgehoben durch RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^6]: Fassung gemäss RRB vom 19. September 2012 (OS 67, 561; ABl 2012-10-05). In Kraft seit 1. Januar 2013.
+[^7]: Eingefügt durch RRB vom 5. Oktober 2011 (OS 66, 908; ABl 2011, 3036). In Kraft seit 1. Januar 2012.
+[^8]: Aufgehoben durch RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^9]: Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08). In Kraft seit 1. Januar 2017.
+[^10]: Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In Kraft seit 1. August 2017.
+[^11]: LS 101.
+[^12]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^13]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
+[^14]: Eingefügt durch RRB vom 11. Januar 2012 (OS 67, 106; ABl 2012, 39). In Kraft seit 1. Januar 2012.
+[^15]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^16]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 59; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^17]: Eingefügt durch RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
+[^18]: Fassung gemäss RRB vom 6. November 2013 (OS 68, 485; ABl 2013-11-22). In Kraft seit 1. Januar 2014.
