@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordonnance du 25 novembre 2015 sur les infrastructures des marchés financiers et le comportement sur le marché en matière de négociation de valeurs mobilières et de dérivés (Ordonnance sur l'infrastructure des marchés financiers, OIMF)"
 short: "OIMF"
 lang: "fr"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160801-fr-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20170801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les infrastructures des marchés financiers et
 le comportement sur le marché en matière de négociation
 de valeurs mobilières et de dérivés
 (Ordonnance sur l’infrastructure des marchés financiers, OIMF)
-du 25 novembre 2015 (Etat le 1er août 2016)
+du 25 novembre 2015 (Etat le 1er août 2017)
 
 Le Conseil fédéral suisse,
 vu la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)1,
@@ -2413,12 +2413,14 @@ dérivés nouvellement conclues.
 Art. 86
 
 Opérations non concernées
-(art. 97, al. 2, LIMF)
+(art. 94, al. 4, et 97, al. 2, LIMF)11
 
 1 Les opérations réalisées avec des contreparties désormais soumises à l’obligation
 
-de compenser en vertu des art. 98, al. 2, ou 99, al. 2, LIMF ne doivent pas nécessairement être compensées par l’intermédiaire d’une contrepartie centrale, pour autant
-qu’elles aient été conclues avant le début de l’obligation de compenser.
+de compenser en vertu des art. 98, al. 2, ou 99, al. 2, LIMF ne doivent pas nécessai11
+
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
 
 33
 
@@ -2426,10 +2428,44 @@ qu’elles aient été conclues avant le début de l’obligation de compenser.
 
 Infrastructures des marchés financiers
 
+rement être compensées par l’intermédiaire d’une contrepartie centrale, pour autant
+qu’elles aient été conclues avant le début de l’obligation de compenser.
 2 Les opérations sur dérivés réalisées avec des contreparties qui ont leur siège ou
 
 leur domicile en Suisse et qui ne sont pas soumises aux dispositions sur la négociation de dérivés ne doivent pas nécessairement être compensés par l’intermédiaire
 d’une contrepartie centrale.
+3 Les opérations sur dérivés auxquelles participe un émetteur d’obligations garanties
+ou l’entité qui détient la propriété juridique d’un panier de couverture pour des
+obligations garanties ne doivent pas nécessairement être compensées par une contrepartie centrale si les conditions suivantes sont réunies:
+
+a.
+
+l’opération sur dérivés sert exclusivement à se prémunir des risques de taux
+ou de change du panier de couverture découlant des obligations garanties;
+
+b.
+
+l’opération sur dérivés ne cesse pas si une procédure d’assainissement ou de
+faillite est ouverte à l’encontre de l’émetteur des obligations garanties ou de
+l’entité qui détient la propriété juridique du panier de couverture;
+
+c.
+
+la contrepartie de l’émetteur des obligations garanties ou l’entité qui détient
+la propriété juridique du panier de couverture a au moins le même rang que
+les créanciers des obligations garanties, à l’exception des cas suivants:
+1. la contrepartie est la partie défaillante ou concernée, ou
+2. la contrepartie renonce à l’égalité de rang;
+
+d.
+
+les autres opérations sur dérivés qui ont été conclues dans le cadre de
+l’ensemble de compensation (netting set) ont un lien avec le panier de couverture;
+
+e.
+
+le taux de garantie du panier de couverture s’établit au moins à 102 %.12
+
 Art. 87
 
 Opérations sur dérivés destinées à réduire les risques
@@ -2437,6 +2473,12 @@ Opérations sur dérivés destinées à réduire les risques
 
 Les opérations sur dérivés destinées à réduire les risques sont directement liées à
 l’activité commerciale ou à la gestion de la trésorerie ou de la fortune de la contrepartie non financière, dès lors qu’elles:
+
+12
+13
+
+34
+
 a.
 
 servent à couvrir des risques de dépréciation de la valeur des actifs ou des
@@ -2452,16 +2494,22 @@ c.
 
 sont considérées comme des opérations de couverture selon un référentiel
 comptable reconnu au sens de l’ordonnance du 21 novembre 2012 sur les
-normes comptables reconnues11, ou
+normes comptables reconnues13, ou
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+RS 221.432
+
+O sur l’infrastructure des marchés financiers
 
 d.
+
+Art. 88
+
+958.11
 
 sont réalisées selon des normes internationales reconnues à titre d’opérations
 de couverture forfaitaires dans le cadre d’une gestion de risques commerciaux (couverture de portefeuille ou macro-hedging) ou d’une couverture de
 substitution (proxy hedging).
-
-Art. 88
-
 Seuils
 (art. 100 LIMF)
 
@@ -2492,18 +2540,7 @@ dérivés sur matières premières et autres dérivés: 3,3 milliards de francs.
 
 d’assurance est applicable à la position brute moyenne de toutes les opérations sur
 dérivés de gré à gré en cours d’une contrepartie financière.
-
-11
-
-34
-
-RS 221.432
-
-O sur l’infrastructure des marchés financiers
-
 Art. 89
-
-958.11
 
 Position brute moyenne
 (art. 100 LIMF)
@@ -2543,7 +2580,12 @@ la compensation est admise pour les positions contraires en dérivés qui se
 réfèrent au même sous-jacent, sont libellées dans la même monnaie et ont la
 même échéance; dans ce cas, les taux de référence des positions à taux variable, les taux fixes et les dates de fixation de taux doivent être identiques;
 
+35
+
+958.11
 g.
+
+Infrastructures des marchés financiers
 
 les dérivés qui échappent à l’obligation de compenser en vertu de l’art. 101,
 al. 3, let. b, LIMF ne sont pas pris en compte dans le calcul.
@@ -2573,12 +2615,6 @@ Les contreparties non financières sont soumises à des procédures appropriées
 centralisées d’évaluation, de mesure et de contrôle des risques dès lors qu’elles
 disposent d’une trésorerie centrale professionnelle.
 
-35
-
-958.11
-
-Infrastructures des marchés financiers
-
 Section 3
 
 Déclaration à un référentiel central
@@ -2607,6 +2643,10 @@ Teneur de la déclaration
 
 La déclaration contient les indications énumérées à l’annexe 2.
 
+36
+
+O sur l’infrastructure des marchés financiers
+
 Section 4
 
 Réduction des risques
@@ -2614,8 +2654,10 @@ Réduction des risques
 Art. 94
 
 Obligations
-(art. 107 à 111 LIMF)
 
+958.11
+
+(art. 107 à 111 LIMF)
 1 Les obligations en matière de réduction des risques s’appliquent uniquement aux
 
 opérations sur dérivés réalisées entre entreprises.
@@ -2637,13 +2679,6 @@ confirmées au plus tard le troisième jour ouvrable suivant la conclusion.
 3 Le délai est prolongé d’un jour ouvrable pour les transactions complexes et les
 
 petites contreparties.
-
-36
-
-O sur l’infrastructure des marchés financiers
-
-958.11
-
 4 Les contreparties peuvent convenir qu’une opération sur dérivés de gré à gré sera
 
 également considérée comme confirmée si l’une d’entre elles ne s’y oppose pas.
@@ -2680,12 +2715,19 @@ en cours entre les parties à quelque date que ce soit du trimestre.
 
 let. b, LIMF ne sont pas pris en compte pour déterminer le nombre des opérations en
 cours selon l’al. 4.
+
+37
+
+958.11
 Art. 97
+
+Infrastructures des marchés financiers
 
 Règlement des différends
 (art. 108, let. c, LIMF)
 
 1 Le for et le droit applicable en cas de litige doivent être convenus au plus tard lors
+
 de la conclusion d’une opération sur dérivés de gré à gré.
 2 La convention doit faire état des procédures destinées à:
 
@@ -2713,12 +2755,6 @@ les six mois.
 2 Une compression de portefeuille n’entraîne aucune réduction majeure du risque de
 
 contrepartie notamment:
-37
-
-958.11
-
-Infrastructures des marchés financiers
-
 a.
 
 si le portefeuille en question ne contient aucune ou seulement un petit
@@ -2762,6 +2798,12 @@ usuelles du marché.
 
 3 Si une évaluation est admise par référence à un modèle, ce modèle doit:
 
+38
+
+O sur l’infrastructure des marchés financiers
+
+958.11
+
 a.
 
 inclure tous les facteurs que les contreparties prendraient en compte pour
@@ -2790,7 +2832,7 @@ e.
 l’organe de direction, par la direction ou par un comité des risques délégué à
 cette fin par celle-ci.
 
-Art. 100
+Art. 10014
 
 Obligation d’échanger des garanties
 (art. 110 LIMF)
@@ -2798,23 +2840,16 @@ Obligation d’échanger des garanties
 1 Lorsque les contreparties doivent échanger des garanties, l’échange s’effectue sous
 
 la forme:
-
-38
-
-O sur l’infrastructure des marchés financiers
-
-958.11
-
 a.
 
-d’une marge initiale pour protéger les parties à la transaction contre le risque
-de variations du prix du marché pendant la clôture et le remplacement de la
-position en cas de défaillance d’une contrepartie, et
+d’une marge initiale adéquate pour protéger les parties à la transaction contre
+le risque de variations du prix du marché pendant la clôture et le remplacement de la position en cas de défaillance d’une contrepartie, et
 
 b.
 
-d’une marge variable pour protéger les parties à la transaction contre le
-risque permanent de variations du prix du marché après exécution de la transaction.
+d’une marge variable adéquate pour protéger les parties à la transaction
+contre le risque permanent de variations du prix du marché après exécution
+de la transaction.
 
 2 Seules sont tenues à la fourniture de marges initiales les contreparties dont la
 
@@ -2822,39 +2857,180 @@ position brute moyenne, agrégée en fin de mois, détenue à l’échelon du gr
 financier, du groupe d’assurance ou du groupe en dérivés de gré à gré ne faisant pas
 l’objet d’une compensation centrale, y compris les dérivés visés à l’art. 107, al. 2,
 let. b, LIMF, est supérieure à 8 milliards de francs pour les mois de mars, avril et
-mai d’une année; l’obligation persiste du 1er septembre de l’année considérée au
-31 août de l’année suivante.
-3 Il est possible de renoncer à l’échange de marges initiales et variables lorsque la
-garantie à échanger est inférieure à 500 000 francs.
-4 Il est possible de renoncer à un échange des marges initiales lorsque celles-ci
+mai d’une année; les opérations intragroupe ne doivent pas être comptabilisées
+plusieurs fois du point de vue de chaque société du groupe.
+3 L’obligation énoncée à l’al. 2 s’applique pendant toute l’année civile suivante.
 
-représentent un montant inférieur à 50 millions de francs. Pour un groupe financier
-ou un groupe d’assurance, ce montant est déterminé compte tenu de toutes les sociétés du groupe.
-5 Aucune garantie ne doit être échangée dans les opérations réalisées avec des petites
+Art. 100a15
 
-contreparties non financières.
-Art. 101
-
-Moment de l’échange de garanties
+Exceptions à l’obligation d’échanger des garanties
 (art. 110 LIMF)
 
-1 La marge initiale doit être échangée pour la première fois pendant le jour ouvrable
+1 Il est possible de renoncer à un échange de marges initiales et de marges variables
 
-qui suit l’exécution de l’opération sur dérivés. Elle doit être recalculée et échangée
-régulièrement, mais au moins tous les dix jours ouvrables.
-2 L’échange des marges variables a lieu quotidiennement, le calcul reposant sur
+lorsque:
+a.
+14
+15
 
-l’évaluation de l’opération en cours conformément à l’art. 109 LIMF.
-Art. 102
+la garantie à échanger est inférieure à 500 000 francs;
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+39
+
+958.11
+b.
+
+Infrastructures des marchés financiers
+
+des petites contreparties non financières participent à l’opération.
+
+2 Il est possible de renoncer à un échange de marges initiales lorsque celles-ci
+
+devraient être fournies pour les composantes monétaires de dérivés sur devises dont
+le montant nominal et les intérêts libellés dans une monnaie sont échangés à un
+moment prédéfini et selon une méthode fixée à l’avance contre un montant nominal
+et des intérêts exprimés dans une autre monnaie.
+3 Si l’une des contreparties d’une opération sur dérivés est un émetteur d’obligations
+
+garanties ou l’entité qui détient la propriété juridique d’un panier de couverture
+d’obligations garanties, elle peut convenir avec sa contrepartie, sous réserve des
+conditions énumérées à l’art. 86, al. 3:
+a.
+
+que l’on renonce à un échange de marges initiales, ou
+
+b.
+
+que l’émetteur d’obligations garanties ou l’entité qui détient la propriété juridique d’un panier de couverture ne fournissent pas de marges variables et
+que la contrepartie verse ces dernières en espèces.
+
+Art. 100b16
+
+Réduction des marges initiales
+(art. 110 LIMF)
+
+1 Les contreparties peuvent réduire les marges initiales de 50 millions de francs au
+
+maximum.
+2 Le montant des marges initiales d’une contrepartie qui appartient à un groupe
+
+financier, à un groupe d’assurance ou à un groupe est déterminé en tenant compte de
+toutes les sociétés du groupe.
+3 Lorsqu’il s’agit d’une opération intragroupe, la marge initiale peut être réduite de
+
+10 millions de francs au maximum.
+Art. 10117
+
+Moment du calcul et de la fourniture de la marge initiale
+(art. 110 LIMF)
+
+1 La marge initiale doit être calculée pour la première fois pendant le jour ouvrable
+
+qui suit l’exécution de l’opération sur dérivés. Elle doit être recalculée régulièrement, mais au moins tous les dix jours ouvrables.
+2 Si
+
+les deux contreparties se trouvent dans le même fuseau horaire, le calcul
+s’appuiera sur l’ensemble de compensation de la veille. Si les deux contreparties ne
+se trouvent pas dans le même fuseau horaire, le calcul reposera sur les transactions
+de l’ensemble de compensation qui ont été exécutées la veille, avant 16 heures, selon
+l’heure du fuseau où il est 16 heures en premier.
+
+3 La marge initiale doit être fournie le jour du calcul selon l’al. 1. Les délais usuels
+
+en matière de négociation s’appliquent au règlement.
+
+16
+17
+
+40
+
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+O sur l’infrastructure des marchés financiers
+
+Art. 101a18
+
+958.11
+
+Moment du calcul et de la fourniture de la marge variable
+(art. 110 LIMF)
+
+1 Les marges variables doivent être recalculées au moins chaque jour ouvrable.
+2 Le calcul repose sur l’évaluation de l’opération en cours conformément à l’art. 109
+LIMF. Pour le reste, l’art. 101, al. 2, s’applique par analogie.
+3 Les marges variables doivent être fournies le jour du calcul selon l’al. 1. Les délais
+
+usuels en matière de négociation s’appliquent au règlement.
+4 En dérogation à l’al. 3, la fourniture des marges variables est admise au plus tard
+
+jusqu’à deux jours ouvrables suivant le jour du calcul:
+a.
+
+si une contrepartie qui n’est pas tenue de fournir une marge initiale a présenté des garanties supplémentaires avant le jour du calcul et les conditions
+ci-après sont réunies:
+1. les garanties supplémentaires ont été calculées en tenant compte d’un
+intervalle de confiance unilatéral de 99 % lors de l’évaluation des opérations sur dérivés de gré à gré qui doivent être garanties sur la période
+de marge en risque concernée,
+2. la période de marge en risque comporte au moins autant de jours que
+ceux qui se sont écoulés entre le jour du calcul et le jour de la fourniture
+des marges variables, le jour du calcul et celui de la fourniture devant
+également être comptabilisés, ou
+
+b.
+
+si les contreparties ont fourni des marges initiales en tenant compte d’une
+période de marge en risque qui couvre au moins les laps de temps suivants:
+1. le laps de temps entre la dernière fourniture de marges variables et la
+défaillance éventuelle de la contrepartie, plus les jours s’étendant du
+jour du calcul à celui de la fourniture de la marge variable, et
+2. le laps de temps qui est estimé nécessaire pour remplacer les opérations
+sur dérivés de gré à gré qui sont concernées ou pour couvrir les risques
+en découlant.
+
+Art. 10219
 
 Gestion de la marge initiale
 (art. 110 LIMF)
 
 1 La marge initiale ne doit donner lieu à aucune compensation réciproque.
-2 Une réutilisation de la marge initiale est illicite.
-3 Les contreparties sont tenues de séparer les marges initiales reçues de leurs propres
+2 Les marges initiales fournies en espèces doivent être détenues auprès d’une banque
+centrale ou d’une banque suisse indépendante de la contrepartie qui les fournit ou
+d’une banque étrangère indépendante assujettie à une réglementation et à une surveillance appropriées.
 
-actifs et de conclure une convention de séparation. Celle-ci prévoit notamment que:
+18
+19
+
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+41
+
+958.11
+
+Infrastructures des marchés financiers
+
+3 Les marges initiales fournies autrement qu’en espèces peuvent être détenues par la
+
+contrepartie qui les reçoit ou par un tiers mandaté par elle. Ce tiers peut être la
+contrepartie qui fournit la marge initiale.
+4 Une réutilisation des marges initiales n’est pas permise. Fait exception la réutilisa-
+
+tion, par un tiers détenteur, des marges initiales fournies en espèces, dans la mesure
+où un contrat garantit que cette réutilisation n’affecte ni la garantie ni sa réalisation
+éventuelle.
+5 La contrepartie qui les reçoit et le tiers détenteur sont tenus de séparer les marges
+
+initiales reçues autrement qu’en espèces de leurs propres actifs et de conclure une
+convention de séparation. Celle-ci prévoit notamment que:
 a.
 
 la marge initiale destinée à la contrepartie qui la reçoit en cas de faillite ou
@@ -2862,13 +3038,7 @@ d’insolvabilité de la contrepartie qui la fournit doit être disponible immé
 
 b.
 
-la contrepartie qui fournit la marge initiale en cas de faillite ou d’insolvabilité de la contrepartie qui la reçoit doit être suffisamment couverte.
-
-39
-
-958.11
-
-Infrastructures des marchés financiers
+la contrepartie qui fournit la marge initiale en cas de faillite ou d’insolvabilité de la contrepartie qui la reçoit ou du tiers détenteur doit être suffisamment couverte.
 
 Art. 103
 
@@ -2919,10 +3089,16 @@ g.
 elle est affectée:
 a.
 
+42
+
 à la catégorie de dérivés assortie du principal facteur de risque, pour autant
 que celui-ci soit clairement identifiable dans l’opération concernée;
 
+O sur l’infrastructure des marchés financiers
+
 b.
+
+958.11
 
 à la catégorie de dérivés assortie du pourcentage de décote le plus élevé,
 lorsqu’un principal facteur de risque n’est pas clairement identifiable dans
@@ -2933,28 +3109,15 @@ l’opération concernée.
 l’annexe 3.
 5 Les contreparties financières qui recourent à une approche des modèles relative
 
-aux risques de marché approuvée par la FINMA au sens de l’art. 88 OFR12 pour
+aux risques de marché approuvée par la FINMA au sens de l’art. 88 OFR20 pour
 calculer les positions pondérées en fonction du risque ou à un modèle de marché
 approuvé par la FINMA selon les art. 50a à 50d de l’ordonnance du 9 novembre
-2005 sur la surveillance13 pour déterminer la solvabilité dans le cadre du test suisse
+2005 sur la surveillance21 pour déterminer la solvabilité dans le cadre du test suisse
 de solvabilité (Swiss Solvency Test, SST) peuvent procéder au calcul de la marge
 initiale sur cette base jusqu’à ce qu’un modèle standard harmonisé au niveau international et reconnu dans l’ensemble de la branche se soit établi. La FINMA règle les
 critères techniques auxquels doivent répondre cette approche ou le modèle du marché.
-12
-13
+6 …22
 
-40
-
-RS 952.03
-RS 961.011
-
-O sur l’infrastructure des marchés financiers
-
-958.11
-
-6 Une fois que les contreparties se sont entendues sur la méthode de calcul à adopter
-
-(al. 1 ou al. 5) pour une catégorie de dérivés, elles n’ont plus le droit d’en changer.
 Art. 104
 
 Garanties autorisées pour les marges initiale et variable
@@ -2982,7 +3145,7 @@ les lettres de gage de haute qualité et les obligations garanties;
 
 e.
 
-les actions d’un indice principal au sens de l’art. 4, let. b, OFR14, y compris
+les actions d’un indice principal au sens de l’art. 4, let. b, OFR23, y compris
 les emprunts convertibles;
 
 f.
@@ -2991,7 +3154,36 @@ l’or;
 
 g.
 
-les fonds en instruments du marché monétaire.
+les fonds en instruments du marché monétaire;
+
+h.24 les parts de fonds en valeurs mobilières au sens de l’art. 53 de la loi du
+23 juin 2006 sur les placements collectifs25 si:
+1. les parts sont évaluées quotidiennement, et
+20
+21
+22
+23
+24
+25
+
+RS 952.03
+RS 961.011
+Abrogé par le ch. I de l’O du 5 juil. 2017, avec effet au 1er août 2017 (RO 2017 3715).
+RS 952.03
+Introduite par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+RS 951.31
+
+43
+
+958.11
+
+Infrastructures des marchés financiers
+
+2.
+
+les fonds en valeurs mobilières investissent exclusivement dans des
+actifs au sens des let. a à g, ou des dérivés qui couvrent de tels actifs.
 
 2 Sont réputées de haute qualité les garanties très liquides, dont la valeur reste stable
 
@@ -3007,16 +3199,24 @@ Décotes sur les garanties
 1 La valeur des garanties doit être réduite par des décotes sur la valeur de marché
 
 selon l’annexe 4.
-2 Sur les garanties sous forme de devises qui diffèrent de la monnaie de l’opération
+2 Il y a lieu de procéder à une décote supplémentaire de 8 % lorsque:
 
-sur dérivés sous-jacente, il y a lieu de procéder à une décote supplémentaire de 8 %.
+a.
+
+la monnaie de la marge initiale fournie diffère de celle qui a été convenue
+pour le paiement de l’indemnité de résiliation;
+
+b.
+
+la monnaie de la marge variable fournie autrement qu’en espèces diffère de
+celles qui ont été convenues pour la marge variable dans le contrat dérivé,
+l’accord-cadre de compensation ou l’annexe de garantie.26
+
 3 Les contreparties sont autorisées à déterminer les décotes à partir de leurs propres
 
 estimations de la volatilité des prix du marché et des cours de change, à condition de
 répondre aux normes quantitatives et qualitatives minimales décrites à l’annexe 5.
 4 Elles prennent des mesures pour:
-
-14
 
 a.
 
@@ -3030,14 +3230,6 @@ c.
 
 prévenir tout risque important de corrélation avec les garanties obtenues.
 
-RS 952.03
-
-41
-
-958.11
-
-Infrastructures des marchés financiers
-
 Art. 106
 
 Opérations transfrontalières
@@ -3045,25 +3237,63 @@ Opérations transfrontalières
 
 1 L’obligation d’échanger des garanties dans les opérations transfrontalières existe
 
-aussi, sous réserve de l’al. 2, lorsque la contrepartie étrangère de la contrepartie
-suisse soumise à l’obligation d’échanger serait soumise à l’obligation d’échanger si
-elle avait son siège en Suisse.
+aussi, sous réserve des al. 2, 2bis et 2ter, lorsque la contrepartie étrangère de la contrepartie suisse soumise à l’obligation d’échanger serait soumise à l’obligation
+d’échanger si elle avait son siège en Suisse.27
 2 Aucun échange de garanties n’est nécessaire pour autant que la contrepartie étran-
 
 gère:
 a.
 
+26
+27
+
+44
+
 ait son siège dans un Etat dont le droit a été reconnu comme équivalent par
 la FINMA, et
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+O sur l’infrastructure des marchés financiers
 
 b.
 
+958.11
+
 ne soit pas tenue d’échanger des garanties en vertu du droit de cet Etat.
 
-3 Les autres obligations en matière de réduction des risques qui exigeraient la parti-
+2bis La contrepartie suisse peut renoncer à fournir des marges initiales et variables à
 
-cipation de la contrepartie peuvent être respectées unilatéralement pour autant que
+la contrepartie étrangère lorsqu’un examen juridique indépendant a conclu que:
+a.
+
+les accords de compensation ou de garantie ne peuvent pas être exécutés
+avec certitude à tout moment vis-à-vis de la contrepartie étrangère, ou que
+
+b.
+
+les conventions de séparation des garanties ne correspondent pas aux normes
+reconnues au niveau international.28
+
+2ter Elle peut renoncer à exiger des marges initiales et variables de la contrepartie
+
+étrangère lorsque les conditions énoncées à l’al. 2bis, let. a ou b, et les conditions
+suivantes sont réunies:
+a.
+
+un examen juridique indépendant a conclu que la réception de marges initiales ou variables de la contrepartie étrangère conformément aux dispositions de la LIMF ou à celles de la présente ordonnance serait impossible;
+
+b.
+
+les transactions non garanties qui sont conclues et en cours après l’entrée en
+vigueur de l’obligation d’exiger des marges initiales et variables représentent
+moins de 2,5 % de toutes les opérations sur dérivés de gré à gré, les opérations intragroupe ne devant pas être prises en compte dans le calcul.29
+
+3 Les autres obligations en matière de réduction des risques qui exigeraient la participation de la contrepartie peuvent être respectées unilatéralement pour autant que
 cela soit conforme aux normes internationales reconnues de réduction des risques.
+
 Art. 107
 
 Opérations intragroupe
@@ -3084,8 +3314,19 @@ Début de l’obligation
 
 L’obligation de négocier les opérations sur dérivés sur une plate-forme de négociation ou un système organisé de négociation (obligation de négocier), énoncée à
 l’art. 112 LIMF, s’applique à compter de la date à laquelle la FINMA la fait connaître pour l’opération sur dérivés concernée, à savoir:
+28
+29
 
-42
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+45
+
+958.11
+
+Infrastructures des marchés financiers
 
 a.
 
@@ -3105,11 +3346,7 @@ c.
 
 au terme d’un délai de douze mois pour toutes les autres opérations sur dérivés nouvellement conclues.
 
-O sur l’infrastructure des marchés financiers
-
 Art. 109
-
-958.11
 
 Opérations non concernées
 (art. 112 LIMF)
@@ -3154,6 +3391,10 @@ Opérations intragroupe
 
 L’art. 91 est applicable aux opérations intragroupe.
 
+46
+
+O sur l’infrastructure des marchés financiers
+
 Section 6
 
 Documentation et audit
@@ -3161,8 +3402,10 @@ Documentation et audit
 Art. 113
 
 Documentation
-(art. 116 LIMF)
 
+958.11
+
+(art. 116 LIMF)
 1 Les contreparties financières et non financières règlent par écrit les processus par
 
 lesquels elles assurent la mise en œuvre des obligations:
@@ -3182,12 +3425,7 @@ d.
 
 de réduire les risques (art. 107 LIMF);
 
-43
-
-958.11
 e.
-
-Infrastructures des marchés financiers
 
 de négocier sur des plates-formes ou des systèmes organisés de négociation
 (art. 112 LIMF).
@@ -3211,7 +3449,7 @@ e, concernant la négociation de dérivés.
 2 Il prend en compte, ce faisant, l’examen des principes de l’audit axé sur les risques
 
 et le caractère significatif.
-3 L’organe de révision visé à l’art. 727 du code des obligations (CO)15 consigne le
+3 L’organe de révision visé à l’art. 727 du code des obligations (CO)30 consigne le
 
 résultat de l’audit dans son rapport détaillé au conseil d’administration selon
 l’art. 728b, al. 1, CO.
@@ -3230,6 +3468,15 @@ couverte par l’audit et n’en a pas non plus en cours au terme de ce dernier,
 de révision peut s’abstenir de rédiger le rapport visé aux al. 3 et 4.
 7 L’organe de révision déclare les infractions constatées au DFF si la société ne
 remédie pas dans le délai imparti aux infractions visées à l’al. 5 ou si elle récidive.
+30
+
+RS 220
+
+47
+
+958.11
+
+Infrastructures des marchés financiers
 
 Chapitre 2
 
@@ -3242,17 +3489,6 @@ Art. 115
 comme cotés à titre principal en Suisse si ladite société remplit au moins les mêmes
 obligations que les sociétés ayant leur siège en Suisse en ce qui concerne la cotation
 et le maintien de la cotation auprès d’une bourse en Suisse.
-
-15
-
-44
-
-RS 220
-
-O sur l’infrastructure des marchés financiers
-
-958.11
-
 2 La bourse publie les titres de participation de sociétés ayant leur siège à l’étranger
 
 qui sont cotés en Suisse à titre principal.
@@ -3304,18 +3540,18 @@ proportions pouvant aller jusqu’à 50 %, selon l’ampleur et la difficulté d
 de l’offre est calculé sur la base du cours moyen, pondéré par le volume, des transactions en bourse des 60 jours de bourse précédant la soumission de l’offre ou
 l’annonce préalable à la commission. Lorsque l’échange porte sur des valeurs mobilières illiquides ou qui ne sont pas cotées, l’émolument est fixé sur la base de
 l’évaluation effectuée par l’organe de contrôle.
+
+48
+
+O sur l’infrastructure des marchés financiers
+
+958.11
+
 5 Dans des cas particuliers, notamment lorsque la société visée ou un actionnaire
 
 qualifié cause une charge supplémentaire à la commission, celle-ci peut mettre un
 émolument supplémentaire à la charge de la société visée ou de l’actionnaire qualifié. Cet émolument s’élève au moins à 20 000 francs, mais ne doit pas dépasser le
 montant payé par l’offrant.
-
-45
-
-958.11
-
-Infrastructures des marchés financiers
-
 Art. 118
 
 Emoluments pour d’autres décisions
@@ -3370,6 +3606,13 @@ publication.
 
 Dans certains cas, le tribunal peut prescrire d’autres formes de publication qui lui
 paraissent adéquates.
+
+49
+
+958.11
+
+Infrastructures des marchés financiers
+
 3 Lorsque
 
 d’autres actionnaires participent à la procédure, ils sont libres d’agir
@@ -3378,12 +3621,6 @@ indépendamment de la société défenderesse.
 4 L’annulation est immédiatement publiée dans la Feuille officielle suisse du com-
 
 merce et par d’autres voies qui paraissent adéquates au tribunal.
-
-46
-
-O sur l’infrastructure des marchés financiers
-
-958.11
 
 Chapitre 4
 Exceptions à l’interdiction des opérations d’initiés et
@@ -3403,6 +3640,9 @@ Rachat de titres de participation propres
 
 marché dans le cadre d’une offre publique de rachat (programme de rachat) qui est
 soumis aux art. 142, al. 1, let. a, et 143, al. 1, LIMF est autorisé:
+
+50
+
 a.
 
 si le programme de rachat dure au plus trois ans;
@@ -3440,7 +3680,14 @@ des collaborateurs ou remplissent les conditions suivantes:
 1. elles sont annoncées à la bourse le jour de bourse suivant leur exécution,
 2. elles sont publiées par l’émetteur au plus tard le cinquième jour de
 bourse suivant leur exécution, et
-3. elles ne dépassent pas 5 % du volume journalier moyen négocié sur la
+
+O sur l’infrastructure des marchés financiers
+
+3.
+
+958.11
+
+elles ne dépassent pas 5 % du volume journalier moyen négocié sur la
 ligne de négociation ordinaire pendant les 30 jours précédant la publication de ce programme;
 
 g.
@@ -3449,12 +3696,7 @@ si les éléments essentiels du programme de rachat sont publiés au moyen
 d’une annonce avant le début du programme et restent accessibles au public
 pendant toute la durée du programme, et
 
-47
-
-958.11
 h.
-
-Infrastructures des marchés financiers
 
 si les rachats individuels sont déclarés à la bourse en tant que partie du programme de rachat et publiés par l’émetteur au plus tard le cinquième jour de
 bourse suivant le rachat.
@@ -3524,7 +3766,11 @@ remonte à plus de neuf mois.
 
 2 Est réservé le rachat au prix du marché par:
 
-48
+51
+
+958.11
+
+Infrastructures des marchés financiers
 
 a.
 
@@ -3536,10 +3782,6 @@ b.
 
 une unité de négociation protégée par des barrières à l’information, dans la
 mesure où l’émetteur est un négociant en valeurs mobilières.
-
-O sur l’infrastructure des marchés financiers
-
-958.11
 
 3 Les paramètres selon l’al. 2, let. a, doivent être fixés avant la publication de l’offre
 
@@ -3577,6 +3819,9 @@ mobilières
 
 Les opérations sur valeurs mobilières visant à stabiliser le cours d’une valeur mobilière dont la négociation est autorisée auprès d’une bourse suisse et soumises aux
 art. 142, al. 1, let. a, et 143, al. 1, LIMF sont autorisées:
+
+52
+
 a.
 
 si elles sont effectuées dans un délai de 30 jours après le placement public de
@@ -3599,17 +3844,15 @@ si elles sont annoncées à la bourse au plus tard le cinquième jour de bourse
 suivant leur exécution et publiées par l’émetteur au plus tard le cinquième
 jour de bourse suivant l’échéance du délai indiqué à la let. a, et
 
+O sur l’infrastructure des marchés financiers
+
 e.
+
+958.11
 
 si l’émetteur informe le public au plus tard le cinquième jour de bourse après
 l’exercice d’une option de surallocation du moment de l’exercice ainsi que
 du nombre et du type de valeurs mobilières concernées.
-
-49
-
-958.11
-
-Infrastructures des marchés financiers
 
 Art. 127
 
@@ -3634,7 +3877,7 @@ publiques et non à des fins de placement par:
 2. la BNS,
 3. la BRI, et
 4. des banques multilatérales de développement selon l’art. 63, al. 2, let. c,
-OFR16.
+OFR31.
 
 2 L’al. 1 peut également être déclaré applicable aux opérations sur valeurs mobi-
 
@@ -3671,41 +3914,47 @@ Communication autorisée d’informations d’initiés
 
 La communication à une personne d’une information d’initiés n’est pas soumise à
 l’art. 142, al. 1, let. b, LIMF:
-
-16
-
-50
-
 a.
+
+31
 
 si cette personne a besoin de connaître l’information d’initiés pour remplir
 ses obligations légales ou contractuelles, ou
 
+RS 952.03
+
+53
+
+958.11
 b.
+
+Infrastructures des marchés financiers
 
 si la communication en vue de la conclusion d’un contrat est indispensable
 et que le détenteur de l’information:
 1. précise à son destinataire que l’information d’initiés ne doit pas être utilisée, et
 2. documente sa transmission et l’indication selon le ch. 1.
 
-RS 952.03
-
-O sur l’infrastructure des marchés financiers
-
 Titre 4
 
 Dispositions transitoires et finales
 
-Art. 12917
+Art. 12932
 
 Infrastructures des marchés financiers
 
-958.11
+1 Les obligations énoncées aux art. 27, 28, al. 2 à 4, 30, al. 2 et 3, 31, 40, 2e phrase,
 
-1 Les obligations énoncées aux art. 27, 28, al. 2 à 4, 30, al. 2 et 3, 31, 36, al. 2, 37,
+et 41 à 43 doivent être remplies au plus tard à compter du 1er janvier 2018.33
+1bis Les obligations d’enregistrer et de déclarer énoncées aux art. 36, al. 2, et 37,
+al. 1, let. d, et 2, doivent être remplies au plus tard à compter du 1er octobre 2018.
+Les faits survenus entre le 1er janvier et le 30 septembre 2018 et entraînant ces
+obligations doivent faire l’objet d’un enregistrement et d’une déclaration rétroactifs
+au plus tard le 31 décembre 2018.34
+1ter Les succursales étrangères de négociants suisses en valeurs mobilières et les
 
-al. 1, let. d, et 2, 40, 2e phrase, et 41 à 43 doivent être remplies au plus tard à compter du 1er janvier 2018.
-
+participants étrangers à une plate-forme de négociation doivent remplir les obligations énoncées aux art. 36, al. 2, et 37, al. 1, let. d, et 2, au plus tard à compter du
+1er janvier 2019.35
 2 Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à
 
 l’art. 37, al. 4, peut être obtenue sans convention selon l’art. 32, al. 3, LIMF ni
@@ -3719,6 +3968,14 @@ Déclaration à un référentiel central
 
 par la FINMA, l’obligation de déclarer à un référentiel central au sens de
 l’art. 104 LIMF doit être au plus tard remplie:
+
+32
+33
+34
+35
+
+54
+
 a.
 
 après six mois: pour les opérations sur dérivés en cours à ce moment-là,
@@ -3729,7 +3986,20 @@ b.
 après neuf mois: pour les opérations sur dérivés en cours à ce moment-là,
 lorsque la personne tenue à l’obligation de déclarer est une petite contrepartie financière ou une contrepartie non financière qui n’est pas petite;
 
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
+(RO 2016 2703).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+O sur l’infrastructure des marchés financiers
+
 c.
+
+958.11
 
 après douze mois: pour les opérations sur dérivés en cours à ce moment-là,
 dans tous les autres cas.
@@ -3750,9 +4020,6 @@ Obligations de réduire les risques
 
 confirmation à temps, de rapprochement de portefeuilles, de règlement des différends et de compression de portefeuille visées à l’art. 108, let. a à d, LIMF, sont
 applicables:
-
-17
-
 a.
 
 après douze mois pour les opérations sur dérivés en cours à ce moment-là
@@ -3764,22 +4031,14 @@ b.
 après dix-huit mois pour toutes les autres opérations sur dérivés en cours à
 ce moment-là.
 
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2016, en vigueur depuis le 1er août 2016
-(RO 2016 2703).
-
-51
-
-958.11
-
-Infrastructures des marchés financiers
-
 2 A compter de l’entrée en vigueur de la présente ordonnance, l’obligation d’évaluer
 
 les opérations sur dérivés en cours énoncée à l’art. 109 LIMF est applicable après
 douze mois pour les opérations sur dérivés en cours à ce moment-là.
 3 L’obligation d’échanger des garanties énoncée à l’art. 110 LIMF s’applique uni-
 
-quement aux opérations sur dérivés qui sont conclues après l’introduction des obligations au sens des al. 4 et 5.
+quement aux opérations sur dérivés conclues après la naissance des obligations au
+sens des al. 4 à 5bis.36
 4 L’obligation d’échanger des marges variables s’applique:
 
 a.
@@ -3800,26 +4059,46 @@ d’échanger la marge initiale s’applique aux contreparties dont la
 position brute moyenne, agrégée en fin de mois, détenue à l’échelon du groupe
 financier, du groupe d’assurance ou du groupe en dérivés de gré à gré ne faisant pas
 l’objet d’une compensation centrale:
+
+36
+
 a.
 
-est supérieure à 3000 milliards de francs pour les mois de mars, avril et mai
-2016, du 1er septembre 2016 au 31 août 2017;
+est supérieure à 3000 milliards de francs pour les mois de mars, avril et
+mai 2016, à partir du 1er septembre 2016;
 
 b.
 
-est supérieure à 2250 milliards de francs pour les mois de mars, avril et mai
-2017, du 1er septembre 2017 au 31 août 2018;
+est supérieure à 2250 milliards de francs pour les mois de mars, avril et
+mai 2017, à partir du 1er septembre 2017;
+
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+
+55
+
+958.11
+
+Infrastructures des marchés financiers
 
 c.
 
-est supérieure à 1500 milliards de francs pour les mois de mars, avril et mai
-2018, du 1er septembre 2018 au 31 août 2019;
+est supérieure à 1500 milliards de francs pour les mois de mars, avril et
+mai 2018, à partir du 1er septembre 2018;
 
 d.
 
-est supérieure à 750 milliards de francs pour les mois de mars, avril et mai
-2019, du 1er septembre 2019 au 31 août 2020.
+est supérieure à 750 milliards de francs pour les mois de mars, avril et
+mai 2019, à partir du 1er septembre 2019;
 
+e.
+
+est supérieure à 8 milliards de francs pour les mois de mars, avril et mai
+2020, à partir du 1er septembre 2020.37
+
+5bis L’obligation d’échanger des garanties s’applique à partir du 4 janvier 2020 pour
+les opérations sur dérivés de gré à gré qui ne sont pas compensées par une contrepartie centrale et qui correspondent à des options sur actions, à des options sur indices
+ou à d’autres dérivés sur actions similaires, tels les dérivés sur paniers d’actions.38
 6 La FINMA peut prolonger les délais fixés dans le présent article pour tenir compte
 
 des normes internationales reconnues et du développement du droit étranger.
@@ -3829,27 +4108,18 @@ Audit
 
 L’obligation de faire effectuer un audit par l’organe de révision au sens de l’art. 114
 s’applique douze mois après l’entrée en vigueur de la présente ordonnance.
-Art. 133
+Art. 13339
 
 Institutions de prévoyance et fondations de placement
 
-En ce qui concerne les institutions de prévoyance et les fondations de placement au
-sens des art. 48 et suivants de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité18, l’obligation de compenser
-énoncée à l’art. 97 LIMF n’est pas applicable, jusqu’au 16 août 2017, aux opérations
-sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.
+1 En ce qui concerne les institutions de prévoyance et les fondations de placement au
 
-18
+sens des art. 48 à 60a de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité40, l’obligation de compenser énoncée à
+l’art. 97 LIMF n’est pas applicable, jusqu’au 16 août 2018, aux opérations sur dérivés qu’elles concluent, au sens de l’art. 87, en vue de réduire les risques.
+2 Le Département fédéral de l’intérieur peut prolonger le délai fixé à l’al. 1 pour
 
-52
-
-RS 831.40
-
-O sur l’infrastructure des marchés financiers
-
+tenir compte des normes internationales reconnues et de l’évolution du droit étranger.
 Art. 134
-
-958.11
 
 Modification d’autres actes
 
@@ -3860,36 +4130,48 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2016.
 
-53
+37
+38
+39
+40
+
+56
+
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Introduit par le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+Nouvelle teneur selon le ch. I de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
+RS 831.40
+
+O sur l’infrastructure des marchés financiers
 
 958.11
-
-Infrastructures des marchés financiers
-
 Annexe 1
 (art. 134)
 
 Modification d’autres actes
 Les actes mentionnés ci-après sont modifiés comme suit:
-…19
+…41
 
-19
-
-54
+41
 
 Les mod. peuvent être consultées au RO 2015 5413.
 
+57
+
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Annexe 2
 (art. 93)
 
 Indications à déclarer aux référentiels centraux
 Légende de la colonne «validation pour T / P / E»:
-T: déclaration d’une transaction unique20
-P: déclaration d’une position21
+T: déclaration d’une transaction unique42
+P: déclaration d’une position43
 E: déclaration d’une évaluation
 Champ
 
@@ -3959,19 +4241,19 @@ Si le LEI et le BIC ne sont pas disponibles:
 identifiant interne composé au maximum
 de 50 caractères
 
-20
-21
+42
+43
 
 Le champ «niveau de la déclaration» présente la valeur «T»
 Le champ «niveau de la déclaration» présente la valeur «P»
 
-55
+58
 
 Commentaires supplémentaires
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4034,14 +4316,14 @@ N
 Pour les contreparties financières:
 – A = banques au sens de l’art. 1, al. 1,
 de la loi du 8 novembre 1934 sur les
-banques22
+banques44
 – B = négociants en valeurs mobilières
 au sens de l’art. 2, let. d, de la loi du
-24 mars 1995 sur les bourses23
+24 mars 1995 sur les bourses45
 – C = entreprises d’assurance et de
 réassurance au sens de l’art. 2, al. 1,
 let. a, de la loi du 17 décembre 2004
-sur la surveillance des assurances24
+sur la surveillance des assurances46
 – D = sociétés-mères à la tête d’un
 groupe financier ou d’assurance ou
 d’un conglomérat financier ou
@@ -4050,15 +4332,15 @@ d’assurances
 de placements collectifs de capitaux au
 sens de l’art. 13, al. 2, let. a et f, de la
 
-22
-23
-24
+44
+45
+46
 
 RS 952.0
 RS 954.1
 RS 961.01
 
-56
+59
 
 Valeurs autorisées
 
@@ -4066,7 +4348,7 @@ Commentaires supplémentaires
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4078,14 +4360,14 @@ pour T / P / E
 Valeurs autorisées
 
 loi du 23 juin 2006 sur les placements
-collectifs25
+collectifs47
 – F = placements collectifs de capitaux
 au sens de la loi sur les placements collectifs
 – G = institutions de prévoyance et
 fondations de placement au sens des
 art. 48 ss de la loi fédérale du 25 juin
 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité26
+vieillesse, survivants et invalidité48
 Pour les contreparties non financières:
 – H = pétrole & gaz naturel
 – I = substances de base (chimie, matières premières)
@@ -4102,10 +4384,10 @@ etc.)
 Pour les contreparties centrales:
 – Q = contrepartie centrale
 
-25
-26
+47
+48
 
-57
+60
 
 RS 951.31
 RS 831.40
@@ -4114,7 +4396,7 @@ Commentaires supplémentaires
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4214,7 +4496,7 @@ N = la contrepartie tenue de déclarer n’a
 pas dépassé le seuil fixé à l’art. 100 LIMF
 au moment de la déclaration.
 
-58
+61
 
 Valeurs autorisées
 
@@ -4228,7 +4510,7 @@ de manière centralisée
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4301,11 +4583,11 @@ OT = autres dérivés
 
 Section 2a – Type de contrat
 
-59
+62
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4345,7 +4627,7 @@ O
 
 N
 
-60
+63
 
 Valeurs autorisées
 
@@ -4379,7 +4661,7 @@ utilisée
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4496,11 +4778,11 @@ valeurs absolues, la monnaie du prix doit
 être indiquée selon la norme
 ISO 4217:2008 ou d’autres normes internationales reconnues
 
-61
+64
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4535,7 +4817,7 @@ Monnaie de la valeur nominale
 
 26 Monnaie à livrer
 
-62
+65
 
 Valeurs autorisées
 
@@ -4598,7 +4880,7 @@ d’autres normes internationales reconnues contrat est réglé en espèces
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4698,7 +4980,7 @@ N
 Format de date selon la norme
 ISO 8601:2004
 
-63
+66
 
 Valeurs autorisées
 
@@ -4716,7 +4998,7 @@ temps UTC, cela doit être communiqué aux référentiels centraux.
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4753,7 +5035,7 @@ de marché actuelle du
 contrat
 37 Date de l’évaluation
 
-64
+67
 
 Valeurs autorisées
 
@@ -4822,7 +5104,7 @@ d’une déclaration d’évaluation
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -4857,7 +5139,7 @@ garantie a eu lieu
 
 O
 
-65
+68
 
 Valeurs autorisées
 
@@ -4914,7 +5196,7 @@ marge initiale et/ou variable.
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -4990,11 +5272,11 @@ Texte de 20 caractères au maximum
 
 Exemples: «1992», «2002»
 
-66
+69
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5113,14 +5395,14 @@ manière centralisée
 
 Section 2d – Taux d’intérêt
 
-67
+70
 
 Doit obligatoirement être indiqué
 pour les swaps de taux d’intérêt
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5165,7 +5447,7 @@ Usance du paiement des taux
 d’intérêt dans la période de
 calcul concernée, si applicable
 
-68
+71
 
 Valeurs autorisées
 
@@ -5229,7 +5511,7 @@ an» (par ex. «Actual/365», «30/360»,
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5266,7 +5548,7 @@ tion du taux d’intérêt variable
 d’intérêt, volet 2
 du volet 2, si applicable
 
-69
+72
 
 Valeurs autorisées
 
@@ -5348,7 +5630,7 @@ possible (par ex. «1M» et non pas
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5405,7 +5687,7 @@ Généralités
 60 Actif sous-jacent des
 matières premières
 
-70
+73
 
 Indications générales obligatoires
 pour tous les dérivés sur matières
@@ -5430,7 +5712,7 @@ autre catégorie
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5458,7 +5740,7 @@ Energie
 
 62 Lieu ou zone de livraison
 
-71
+74
 
 Commentaires supplémentaires
 
@@ -5502,7 +5784,7 @@ premières» correspond à «NG» ou
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5603,7 +5885,7 @@ N
 
 Texte de 50 caractères au maximum
 
-72
+75
 
 Valeurs autorisées
 
@@ -5611,7 +5893,7 @@ Commentaires supplémentaires
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5665,7 +5947,7 @@ Valeur décimale
 Section 2g – Options
 70 Type d’option
 
-73
+76
 
 Commentaires supplémentaires
 
@@ -5685,7 +5967,7 @@ O = autres
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5803,11 +6085,11 @@ Indication obligatoire pour les dérivés
 de crédit qui se rapportent à un indice
 en tant qu’actif sous-jacent
 
-74
+77
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
@@ -5875,13 +6157,13 @@ position contractée globalement avant
 Section 2i – Modifications de la déclaration
 78 Type de déclaration
 
-75
+78
 
 Indication du type de déclaration
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -5926,17 +6208,17 @@ centralisée ne sont pas encore soumises à l’obligation de déclarer.
 M = correction d’indications erronées,
 ajout d’indications manquantes ou actualisation de positions
 
-76
+79
 
 Commentaires supplémentaires
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Champ
 
-77
+80
 
 Indications à déclarer
 
@@ -5989,7 +6271,7 @@ l’objet d’une évaluation.
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
 Champ
 
@@ -6009,7 +6291,7 @@ déclaration.
 
 79 Niveau de la déclaration
 
-78
+81
 
 O
 
@@ -6044,7 +6326,7 @@ de la transaction.
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Annexe 3
 (art. 103, al. 4)
@@ -6084,18 +6366,22 @@ La valeur de rachat brute d’un ensemble de compensation est la somme de
 toutes les opérations aux valeurs de marché conformément à l’art. 109 LIMF
 et à l’art. 99 OIMF avec des valeurs positives dans l’ensemble de compensation.
 
-79
+82
 
 958.11
 
-Infrastructures des marchés financiers
+O sur l’infrastructure des marchés financiers
 
-Annexe 4
+Annexe 449
 (art. 105, al. 1)
 
 Décotes sur les garanties
-Classe de notation selon Echéance
-les annexes 2 à 4 OFR
+Classe de
+notation selon
+les annexes
+2 à 4 OFR50
+
+Échéance
 résiduelle
 
 Décote en %
@@ -6105,24 +6391,26 @@ dépôts en
 numéraire
 
 Décotes en %
-sur les garanties
-conformément
-à l’art. 104,
-al. 1, let. b,
-OIMF
-
-Décotes en % sur
-les garanties
-conformément à
-l’art. 104, al. 1,
-let. c et d, OIMF
+sur les garanties conformément à
+l’art. 104,
+al. 1, let. b
 
 Décotes en %
-sur les garanties
-conformément
-à l’art. 104,
-al. 1, let. e et f,
-OIMF
+sur les garanties conformément à
+l’art. 104,
+al. 1, let. c et
+d
+
+Décotes en %
+sur les garanties conformément à
+l’art. 104,
+al. 1, let. e et
+f
+
+Décotes pour
+les fonds en
+valeurs
+mobilières
 
 n.i.
 
@@ -6136,28 +6424,36 @@ n.i.
 
 15
 
-1 ou 2, et 1 pour
-les obligations à
-court terme
-
-≤ 1 an
+n.i.
 
 0.5
 
 1
 
-> 1 an et
-≤ 5 ans
+n.i.
 
 2
 
 4
 
-≥ 5 ans
+Décote
+applicable
+sur les actifs
+investis
+(moyenne
+pondérée)
+
+> 5 ans
 
 4
 
 8
+
+3 ou 4, et 2
+≤ 1 an
+ou 3 pour les
+obligations à > 1 an et
+court terme ≤ 5 ans
 
 1
 
@@ -6167,7 +6463,7 @@ court terme
 
 6
 
-≥ 5 ans
+> 5 ans
 
 6
 
@@ -6177,32 +6473,32 @@ tous
 
 15
 
-Non reconnus
+Non
+reconnus
 
-3 ou 4, et 2 ou 3
+1 ou 2, et 1
 ≤ 1 an
-pour les obligations
-> 1 an et
-à court terme
-≤ 5 ans
+pour les
+obligations à > 1 an et
+court terme ≤ 5 ans
 
 5
 
-n.i.
+Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon
+l’annexe 2 OFR ne sont pas reconnus comme des garanties.
 
-n.i.
+49
+50
 
-Par principe, les titres qui relèveraient des classes de notation 6 ou 7 selon l’annexe 2 OFR27 ne sont pas reconnus comme des garanties.
-
-27
-
-80
-
+Nouvelle teneur selon le ch. II de l’O du 5 juil. 2017, en vigueur depuis le 1er août 2017
+(RO 2017 3715).
 RS 952.03
+
+83
 
 958.11
 
-O sur l’infrastructure des marchés financiers
+Infrastructures des marchés financiers
 
 Annexe 5
 (art. 105, al. 3)
@@ -6265,6 +6561,8 @@ TM = la durée minimale de détention pour l’opération concernée.
 
 1.5.4
 
+84
+
 Il convient de tenir compte du manque de liquidité d’actifs de faible qualité.
 Dans les cas où une période de détention prescrite est trop courte au vu de la
 liquidité des garanties, cette période de détention doit être prolongée. Les
@@ -6272,11 +6570,10 @@ banques doivent également reconnaître lorsque des données historiques
 sous-estiment la volatilité potentielle, en particulier dans le cas de taux de
 change soutenus. Dans ces cas, les données doivent être soumises à un test
 de résistance.
-81
+
+O sur l’infrastructure des marchés financiers
 
 958.11
-
-Infrastructures des marchés financiers
 
 1.5.5
 
@@ -6337,4 +6634,10 @@ sources de données utilisées pour les modèles internes, y compris l’indépe
 
 la précision et l’adéquation des hypothèses en matière de volatilité.
 
-82
+85
+
+958.11
+
+86
+
+Infrastructures des marchés financiers
