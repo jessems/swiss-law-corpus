@@ -3,14 +3,13 @@ jurisdiction: "SH"
 number: "411.121"
 title: "Verordnung des Erziehungsrates über die Sonderklassen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/70617/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/70620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13989"
 format: "pdf"
 ---
 
 411.121
-
 Verordnung des Erziehungsrates
 über die Sonderklassen
 vom 8. September 1983
@@ -24,16 +23,19 @@ I.
 Allgemeine Bestimmungen
 
 § 1
-1 Sonderklassen sind Kleinklassen für Schüler der Primar- und OriBegriff der
+1
+Sonderklassen sind Kleinklassen für Schüler der Primar- und Ori- Begriff der
 entierungsschule, die zufolge von Beeinträchtigungen ihrer Lernfä- Sonderklassen,
 higkeit dem Unterricht in einer Regelklasse auf die Dauer nicht zu Klassengrösse,
 Integration
 folgen vermögen (Art. 21 Schulgesetz), jedoch keiner Sonderschule im Sinne von Art. 18 Abs. 3 des Schulgesetzes zugewiesen
 werden müssen.
-2 Eine Sonderklasse soll nicht mehr als zwölf Schüler und in der
+2
+Eine Sonderklasse soll nicht mehr als zwölf Schüler und in der
 Regel nicht mehr als 4 Jahrgänge umfassen (§ 10 Abs. 3 lit. a
 Schuldekret 2)).
-3 Die Schüler der Sonderklassen sind nach Möglichkeit in der gleichen Schulanlage zu unterrichten wie die gleichaltrigen Schüler
+3
+Die Schüler der Sonderklassen sind nach Möglichkeit in der gleichen Schulanlage zu unterrichten wie die gleichaltrigen Schüler
 der Regelklassen, das heisst im Quartierschulhaus oder regional.
 § 2
 1
@@ -46,6 +48,9 @@ b) Förderklassen für leistungsgestörte Schüler der 2.-6. Klasse
 c) Hilfsklassen für lernbehinderte Schüler (§§ 17-20);
 d) Werkklassen für lernbehinderte Schüler im letzten Schuljahr
 (§§ 21 und 22).
+2
+Eine Sonderklasse setzt sich in der Regel aus zwei Klassenzügen unterschiedlicher Sonderklassenarten zusammen.
+
 Amtsblatt 1983, S. 805; Rechtsbuch 1964, Nr. 77.
 Schaffhauser Rechtsbuch 1997
 
@@ -56,11 +61,10 @@ Schaffhauser Rechtsbuch 1997
 411.121
 
 V über die Sonderklassen
-2
-Eine Sonderklasse setzt sich in der Regel aus zwei Klassenzügen unterschiedlicher Sonderklassenarten zusammen.
-3
 Keiner Sonderklasse zugeteilt werden dürfen Schüler, die nur
 wegen Unkenntnis der deutschen Sprache dem Unterricht in Regelklassen nicht zu folgen vermögen.
+
+3
 
 Zuständigkeit
 der Schulbehörde bzw.
@@ -69,6 +73,8 @@ Schulleitung 6)
 Sonderklassenkommission
 
 Aufnahmeverfahren
+
+Anmeldetermine
 
 2
 
@@ -83,8 +89,7 @@ des künftigen Schulortes des Kindes. 6)
 § 4
 Die Schulbehörde des Schulortes wählt eine Sonderklassenkommission und bestimmt deren Aufgabenbereich. Sie besteht aus
 mindestens 3 Mitgliedern.
-2
-Die Kommission wird von einem Mitglied der Schulbehörde bzw.
+2 Die Kommission wird von einem Mitglied der Schulbehörde bzw.
 Schulleitung geleitet; es gehört ihr mindestens ein Vertreter der
 Lehrerschaft an. 6)
 3
@@ -100,12 +105,18 @@ das Kind beim kantonalen jugendpsychologischen Dienst zur Untersuchung anmelden.
 Anmeldung zu orientieren.
 2 Weigern sich die Erziehungsberechtigten, ihr Kind vom jugendpsychologischen Dienst untersuchen zu lassen, beschliesst die
 Schulbehörde bzw. Schulleitung über das weitere Vorgehen. 6)
-3 Die Zuteilung der Schüler durch die Schulbehörde bzw. Schulleitung gemäss § 3 erfolgt in Würdigung der Aussagen, Gutachten
+3
+Die Zuteilung der Schüler durch die Schulbehörde bzw. Schulleitung gemäss § 3 erfolgt in Würdigung der Aussagen, Gutachten
 und Anträge aller am Verfahren Beteiligten. 6) Ohne Vorliegen des
 Berichtes eines kantonalen jugendpsychologischen Dienstes darf
 keine Zuteilung vorgenommen werden.
-4 Aufnahmen in Sonderklassen und Übertritte in Regelklassen erfolgen in der Regel auf Beginn des Schuljahres.
+4
+Aufnahmen in Sonderklassen und Übertritte in Regelklassen erfolgen in der Regel auf Beginn des Schuljahres.
 1
+
+§ 6
+Die Anmeldetermine für schulpsychologische Untersuchungen
+werden von der Erziehungsdirektion festgesetzt.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -113,9 +124,6 @@ V über die Sonderklassen
 
 411.121
 
-§ 6
-Die Anmeldetermine für schulpsychologische Untersuchungen Anmeldetermine
-werden von der Erziehungsdirektion festgesetzt.
 § 7
 1 Die Zuteilungsentscheide der Schulbehörde bzw. Schulleitung
 Zuteilungsbeoder der Sonderklassenkommission sind den Erziehungsberechtig- schluss,
@@ -132,8 +140,8 @@ Der Erziehungsrat erlässt die Stundentafeln der Sonderklassen.
 Stundentafeln
 
 § 9
-1
-Für Sonderklassenschüler sind bis zum sechsten Schuljahr die Zeugnisse,
+1 Für Sonderklassenschüler sind bis zum sechsten Schuljahr die
+Zeugnisse,
 Zeugnisbüchlein für Primarschüler zu verwenden, ab dem siebten Notengebung
 Schuljahr diejenigen für Orientierungsschüler.
 2
@@ -179,14 +187,11 @@ Dienst zuhanden der zuständigen Schulbehörde bzw. Schulleitung. 6)
 1
 
 III. Förderklassen
-
 Zweck
 
 Zuteilung
 
 Versetzung
-
-4
 
 § 13
 1 Die Förderklassen dienen der Schulung und Erziehung normalbegabter Schüler mit Lern- oder Verhaltensschwierigkeiten, die
@@ -200,7 +205,13 @@ oder im Arbeitsverhalten auffällige Schüler (z. B. entwicklungsverzögerte, ä
 1
 Ist ein Schüler soweit gefördert, dass er dem Unterricht in der
 Regelklasse zu folgen vermag, erfolgt die entsprechende Versetzung.
-2 Erweist sich eine Zuteilung in eine Hilfsklasse oder eine Sonderschulung als notwendig, stellt der Klassenlehrer einen begründeten Antrag an den kantonalen jugendpsychologischen Dienst.
+2
+Erweist sich eine Zuteilung in eine Hilfsklasse oder eine Sonderschulung als notwendig, stellt der Klassenlehrer einen begründeten Antrag an den kantonalen jugendpsychologischen Dienst.
+§ 16
+
+Lehrziel
+
+4
 
 Schaffhauser Rechtsbuch 1997
 
@@ -208,8 +219,7 @@ V über die Sonderklassen
 
 411.121
 
-§ 16
-Der Unterricht richtet sich nach den für die Regelklassen geltenden Lehrziel
+Der Unterricht richtet sich nach den für die Regelklassen geltenden
 Lehrplänen, soweit nicht Behinderungen der Schüler Abweichungen bedingen.
 
 IV. Hilfsklassen
@@ -220,8 +230,8 @@ die zufolge verminderter intellektueller Leistungsfähigkeit dem Unterricht in R
 1 Eine allfällige Zuteilung in eine Hilfsklasse muss geprüft werden Zuteilung
 für:
 a) Schüler, bei denen nach Auffassung des Klassenlehrers, des
-Schularztes oder des kantonalen jugendpsychologischen
-Dienstes verminderte intellektuelle Leistungsfähigkeit vorliegt;
+Schularztes oder des kantonalen jugendpsychologischen Dienstes
+verminderte intellektuelle Leistungsfähigkeit vorliegt;
 b) Repetenten, die infolge verminderter intellektueller Leistungsfähigkeit das Ziel der repetierten oder einer weiteren Klasse voraussichtlich nicht erreichen.
 2
 Eine frühzeitige Erfassung dieser Kinder ist anzustreben. Die Zuteilung soll in der Regel bis Ende des 4. Schuljahres erfolgt sein.
@@ -229,27 +239,29 @@ Eine frühzeitige Erfassung dieser Kinder ist anzustreben. Die Zuteilung soll in
 1
 Die Schüler bleiben in der Regel bis zum Ende der Schulpflicht in Versetzung
 der Hilfsklasse bzw. absolvieren das letzte Schuljahr in der Werkklasse.
-2 Entwickelt sich ein Schüler so günstig, dass er den Anforderungen einer Regel- oder Förderklasse voraussichtlich gewachsen
+2
+Entwickelt sich ein Schüler so günstig, dass er den Anforderungen einer Regel- oder Förderklasse voraussichtlich gewachsen
 sein wird, stellt der Klassenlehrer einen entsprechenden Versetzungsantrag an die Sonderklassenkommission.
 3 Schüler, die dem Unterricht der Hilfsklasse nicht zu folgen vermögen, sind einer geeigneten Sonderschule zuzuführen.
 § 20
-1 Die Schüler werden entsprechend ihren Möglichkeiten und Fä- Unterricht,
+1
+Die Schüler werden entsprechend ihren Möglichkeiten und Fä- Unterricht,
 Lehrziel
 higkeiten individuell gefördert bzw. unterrichtet.
+2
+Der Unterricht ist im Rahmen der vom Erziehungsrat am 25. Juni
+1981 genehmigten Richtlinien und Minimalziele für Hilfsklassen zu
+erteilen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2018
 
 5
 
 411.121
 
 V über die Sonderklassen
-2
-Der Unterricht ist im Rahmen der vom Erziehungsrat am 25. Juni
-1981 genehmigten Richtlinien und Minimalziele für Hilfsklassen zu
-erteilen.
 
 V. Werkklassen
 
@@ -259,7 +271,8 @@ Unterricht,
 Lehrziel
 
 § 21
-1 Die Werkklassen dienen als letztes Schuljahr der Schulung und
+1
+Die Werkklassen dienen als letztes Schuljahr der Schulung und
 Erziehung von Schülern aus Hilfsklassen und allenfalls als Sonderschulen.
 2 In besonderen Fällen können auch Schüler aus der Primar- und
 Realschule in eine Werkklasse aufgenommen werden, sofern sie
@@ -272,25 +285,18 @@ VI. Schlussbestimmung
 
 Inkrafttreten
 
-6
-
 § 23
-1 Diese Verordnung tritt auf Beginn des Schuljahres 1984/85 in
-Kraft. Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale
-Gesetzessammlung aufzunehmen.
-2 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+1
+Diese Verordnung tritt auf Beginn des Schuljahres 1984/85 in
+Kraft. Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) die Verordnung des Erziehungsrates für die Hilfsschulen des
 Kantons Schaffhausen vom 24. November 1965;
 b) das provisorische Reglement des Erziehungsrates über die
 Führung von Förderklassen vom 26. November 1970;
 c) das provisorische Reglement des Erziehungsrates über die
 Führung von Einschulungsklassen vom 26. November 1970.
-
-Schaffhauser Rechtsbuch 1997
-
-V über die Sonderklassen
-
-411.121
 
 Fussnoten:
 1)
@@ -303,9 +309,9 @@ SHR 410.110.
 Amtsblatt 1983, S. 805.
 Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am
 1. August 2014 (Amtsblatt 2013, S. 965).
+6) Fassung gemäss ERB vom 24. Mai 2017, in Kraft getreten am
+1. August 2017 (Amtsblatt 2017, S. 1001).
+
+6
 
 Schaffhauser Rechtsbuch 1997
-
-1/2018
-
-7
