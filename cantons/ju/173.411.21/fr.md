@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.411.21"
 title: "Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/51218/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/51220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9707"
 format: "pdf"
 ---
@@ -800,35 +800,31 @@ Infirmier-ère II
 
 13
 
-4.12.01
+4.12.016)
 
-Thérapeute Ia
+Thérapeute I
 
-11
+13
 
-4.12.02
+4.12.026)
 
-Thérapeute Ib
+Thérapeute II
 
-12
+16
 
-4.12.03
-
-Thérapeute IIa
-
-14
-
-4.12.04
-
-Thérapeute IIb
-
-15
-
-4.12.05
+4.12.036)
 
 Thérapeute III
 
-17
+18
+
+4.12.04
+
+...7)
+
+4.12.05
+
+…7)
 
 4.13.01
 
@@ -1154,6 +1150,8 @@ humaines à l'adresse suivante : www.jura.ch/srh.
 5) Les descriptions de tâches particulières ne sont pas publiées dans le Recueil systématique
 du droit jurassien, mais peuvent être consultées sur le site internet du Service des
 ressources humaines à l'adresse suivante : www.jura.ch/srh.
+6) Nouvelle teneur selon le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
+7) Abrogé par le ch. I de l'arrêté du 13 juin 2017, en vigueur depuis le 1 er août 2017
 2)
 
 12
