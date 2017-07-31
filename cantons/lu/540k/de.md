@@ -3,17 +3,17 @@ jurisdiction: "LU"
 number: "540k"
 title: "Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/540k/versions/2333/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540k/versions/3108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11851"
 format: "lexwork"
 ---
 
 540k
 
-Reglement<br>über den Zertifikatslehrgang «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics der Universität Luzern); CAS Forensics
+Reglement<br>über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I \*
 
-vom 26.06.2013 (Stand 01.01.2014)
+vom 26.06.2013 (Stand 01.08.2017)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -25,13 +25,13 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaft.
+<sup>1</sup> Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaft. \*
 
 <sup>2</sup> Der Lehrgang vermittelt Kenntnisse und Fähigkeiten im Bereich der Strafverfolgung und der Strafuntersuchung.
 
 ###### § 2 Gegenstand
 
-<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern».
+<sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern». \*
 
 <sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie ist von der Geschäftsleitung der Staatsanwaltsakademie zu erlassen.
 
@@ -156,7 +156,7 @@ beschliesst:
 
 ###### § 16 Ausstellung und Verleihung der Abschlussausweise
 
-<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt.
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt. \*
 
 <sup>2</sup> Der Abschlussausweis enthält die Unterschriften des Dekans oder der Dekanin und des Rektors oder der Rektorin.
 
@@ -225,12 +225,20 @@ G 2013 365
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.06.2013 | 01.01.2014 | Erstfassung | G 2013 365 |
+| Erlasstitel | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
+| § 1 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
+| § 2 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
+| § 16 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.06.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 365 |
+| 28.06.2017 | 01.08.2017 | Erlasstitel | geändert | G 2017-076 |
+| 28.06.2017 | 01.08.2017 | § 1 Abs. 1 | geändert | G 2017-076 |
+| 28.06.2017 | 01.08.2017 | § 2 Abs. 1 | geändert | G 2017-076 |
+| 28.06.2017 | 01.08.2017 | § 16 Abs. 1 | geändert | G 2017-076 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 40
