@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.43"
 title: "Gebührenordnung der Universität St.Gallen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/72543/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/72546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14352"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.43
 
 Gebührenordnung der Universität St.Gallen
-vom 27. Februar 2006 (Stand 1. August 2014)
+vom 27. Februar 2006 (Stand 1. August 2017)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -236,13 +236,11 @@ Art. 14
 
 Studiengebühren: Befreiung, Erlass oder Stundung
 
-Keine Studiengebühren nach Abschnitt II dieses Erlasses haben im Rahmen eines
-Austauschprogramms an der HSG immatrikulierte Studierende zu entrichten.
+Keine Studiengebühren nach Abschnitt III dieses Erlasses haben im Rahmen eines Austauschprogramms an der HSG immatrikulierte Studierende zu entrichten.*
 1
 
-Studierenden, die nicht über ein reguläres HSG-Austauschprogramm an einer
-Gastuniversität ein Austauschsemester absolvieren, wird gegen Vorlage des Zahlungsbeleges für die bei der Gastuniversität bezahlten Studiengebühren die HSGSemestergebühr für das Austauschsemester erlassen bzw. zurückerstattet, sofern
-die bei der Gastuniversität bezahlten Gebühren wenigstens der HSG-Semestergebühr entsprechen.
+Studierende, die nicht über ein reguläres HSG-Austauschprogramm an einer Gastuniversität ein Austauschsemester absolvieren (Freemover), bezahlen anstelle der
+Studiengebühren nach Abschnitt III dieses Erlasses eine reduzierte Gebühr.*
 2
 
 Der Erlass für Studierende in Double-Degree-Programmen wird im jeweiligen
@@ -291,6 +289,9 @@ Art. 4, Abs. 3
 Art. 4, Abs. 3bis
 Art. 4, Abs. 4
 Art. 7
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Anhang 1
 Anhang 1
 
 Änderungstyp
@@ -301,6 +302,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
@@ -311,7 +315,10 @@ nGS-Fundstelle
 2014-050
 2014-050
 47–3
+2017-047
+2017-047
 2014-050
+2017-047
 
 Erlassdatum
 27.02.2006
@@ -321,7 +328,10 @@ Erlassdatum
 29.04.2013
 29.04.2013
 10.06.2011
+08.05.2017
+08.05.2017
 29.04.2013
+08.05.2017
 
 Vollzugsbeginn
 03.05.2006
@@ -331,7 +341,10 @@ Vollzugsbeginn
 01.08.2014
 01.08.2014
 keine Angabe
+01.08.2017
+01.08.2017
 01.08.2014
+01.08.2017
 
 Änderungstyp
 Grunderlass
@@ -342,6 +355,9 @@ geändert
 eingefügt
 geändert
 Inhalt geändert
+geändert
+geändert
+Inhalt geändert
 
 nGS-Fundstelle
 41-41
@@ -352,6 +368,9 @@ nGS-Fundstelle
 2014-050
 2014-050
 2014-050
+2017-047
+2017-047
+2017-047
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -363,6 +382,9 @@ Erlassdatum
 29.04.2013
 29.04.2013
 29.04.2013
+08.05.2017
+08.05.2017
+08.05.2017
 
 6
 
@@ -375,6 +397,9 @@ keine Angabe
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
 
 Bestimmung
 Erlass
@@ -385,6 +410,9 @@ Art. 4, Abs. 3
 Art. 4, Abs. 3bis
 Art. 4, Abs. 4
 Anhang 1
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Anhang 1
 
 217.43
 Anhang
@@ -392,53 +420,54 @@ Anhang
 Gebührenreglement der Universität St.Gallen1
 1.
 Studiengebühren
+Fr.
 1.1. Anmelde- und Immatrikulationsgebühren
 1.1.1. Anmelde- und Bearbeitungsgebühr / Immatrikulationsgebühr 
-1.2.2 Kolleggelder
+250.–
+1.1.2.2 Austauschstudierende im Freemover-Programm auf
+Bachelor- und Master-Stufe 
+700.–
+1.1.3.2 Austauschstudierende im Freemover-Programm auf
+Doktorats-Stufe350.–
+1.2.3 Kolleggelder
 1.2.1. Grundgebühr je Semester für Studierende der Bachelor-Stufe:
 a)	immatrikulierte Schweizer Studierende:
 	1. regulär immatrikulierte Studierende
+1000.—
 	2. regulär immatrikulierte Langzeitstudierende
+1500.—
 b)	immatrikulierte ausländische Studierende mit gesetzlichem
 Wohnsitz im Zeitpunkt des Universitätszulassungsausweises
 (Reifezeugnis, Maturitätsausweis):
 	1.	in der Schweiz bzw. im Fürstentum Liechtenstein
 		 1.1. regulär immatrikulierte Studierende
+1000.—
 		 1.2. regulär immatrikulierte Langzeitstudierende
+1500.—
 	2. im Ausland
 		 2.1. regulär immatrikulierte Studierende
+2900.—
 		 2.2. regulär immatrikulierte Langzeitstudierende
+2900.—
 1.2.2. Grundgebühr je Semester für Studierende der Master-Stufe:
 Studierende der Master-Stufe bezahlen die Grundgebühr der
 Bachelor-Stufe nach Ziff. 1.2.1. zuzüglich einen Zuschlag von
+200.—
 1.2.3. Grundgebühr je Semester für Studierende der Doktorats-Stufe:
 a)	immatrikulierte Schweizer Studierende
+500.—
 b)	immatrikulierte ausländische Studierende mit gesetzlichem
 Wohnsitz im Zeitpunkt des Universitätszulassungsausweises
 (Reifezeugnis, Maturitätsausweis):
 	1. in der Schweiz bzw. im Fürstentum Liechtenstein
+500.—
 	2. im Ausland
-
-Fr.
-
-250.–
-
-1000.—
-1500.—
-
-1000.—
-1500.—
-2900.—
-2900.—
-
-200.—
-500.—
-
-500.—
 950.—
 
 1	Vgl. Art. 3 der Gebührenordnung der Universität St.Gallen vom 27. Februar 2006, sGS 217.43.
 2
+Eingefügt durch III. Nachtrag vom 8. Mai 2017, nGS 2017-047.
+3
 Geändert durch II. Nachtrag vom 29. April 2013, nGS 2014-050.
 
 217.43
@@ -602,3 +631,9 @@ Inkrafttreten
 1
 
 Fassung gemäss II. Nachtrag vom 29. April 2013, nGS 2014-050.
+
+217.43
+
+217.43
+
+217.43
