@@ -4,8 +4,8 @@ sr: "958.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Verordnung vom 25. November 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturverordnung, FinfraV)"
 lang: "en"
-version: "2016-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20160801/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20160801-en-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20170801/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-854-20170801-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ordinance
 on Financial Market Infrastructures and Market Conduct
 in Securities and Derivatives Trading
 (Financial Market Infrastructure Ordinance, FMIO)
-of 25 November 2015 (Status as of 1 August 2016)
+of 25 November 2015 (Status as of 1 August 2017)
 
 The Swiss Federal Council,
 based on the Financial Market Infrastructure Act of 19 June 20151 (FMIA),
@@ -2371,8 +2371,8 @@ after the expiry of 18 months: for all other derivatives transactions concluded 
 
 Art. 86
 
-Transactions not subject to the clearing duty
-(Art. 97 para. 2 FMIA)
+Transactions not covered
+(Art. 94 para. 4 and Art. 97 para. 2 FMIA) 11
 
 1 Transactions with counterparties that are subject to the clearing duty for the first
 
@@ -2383,6 +2383,49 @@ subjection to the clearing duty.
 
 domicile in Switzerland to which the derivatives trading provisions do not apply do
 not have to be cleared through a central counterparty.
+3 Derivatives transactions in which a covered bond issuer or a legal entity of a cover
+
+pool for covered bonds is involved do not have to be cleared via a central
+counterparty if the following prerequisites are met:
+
+11
+
+32
+
+a.
+
+The derivatives transaction serves the sole purpose of hedging interest rate
+or currency risks arising from the covered bond for the cover pool.
+
+b.
+
+The derivatives transaction is not terminated in the event of restructuring or
+bankruptcy proceedings brought against the covered bond issuer or the legal
+entity of the cover pool.
+
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+Financial Market Infrastructure Ordinance
+
+958.11
+
+c.
+
+The counterparty of the covered bond issuer or of the legal entity of the
+cover pool is at least pari passu with the covered bond creditors, except in
+cases where:
+1. the counterparty is the defaulting or affected party; or
+2. the counterparty renounces pari passu status.
+
+d.
+
+The other derivatives transactions entered into as part of the netting set are
+linked to the cover pool.
+
+e.
+
+The cover pool's collateral ratio is at least 102%.12
+
 Art. 87
 
 Derivatives transactions intended to reduce risks
@@ -2393,15 +2436,9 @@ business activity, liquidity management or asset management of the non-financial
 counterparty if they:
 a.
 
-32
-
 serve to hedge the risks of a change in value of assets or liabilities which the
 non-financial counterparty or its group can reasonably be considered to hold,
 in keeping with its business activity;
-
-Financial Market Infrastructure Ordinance
-
-958.11
 
 b.
 
@@ -2411,7 +2448,7 @@ indirect repercussions of fluctuations in interest rates, inflation rates, curre
 c.
 
 are recognised as hedging transactions according to an accounting standard
-that is recognised under Article 1 of the Ordinance of 21 November 201211
+that is recognised under Article 1 of the Ordinance of 21 November 201213
 on Recognised Accounting Standards; or
 
 d.
@@ -2427,6 +2464,10 @@ Thresholds
 1 The following thresholds apply to the average gross positions in outstanding OTC
 
 derivatives transactions of non-financial counterparties:
+
+12
+13
+
 a.
 
 credit derivatives: CHF 1.1 billion;
@@ -2447,6 +2488,15 @@ e.
 
 commodity derivatives and other derivatives: CHF 3.3 billion.
 
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+SR 221.432
+
+33
+
+958.11
+
+Financial Market Infrastructures
+
 2 Where the average gross position of all outstanding OTC derivatives transactions
 
 of financial counterparties are concerned, a threshold of CHF 8 billion applies at
@@ -2457,9 +2507,6 @@ Average gross position
 (Art. 100 FMIA)
 
 The following rules apply to the calculation of the average gross position of outstanding OTC derivatives transactions:
-
-11
-
 a.
 
 The latest exchange rates shall be used in the calculation.
@@ -2485,13 +2532,6 @@ e.
 
 Transactions in the subsequent transaction chain of hedging transactions of a
 non-financial counterparty likewise count as hedging transactions.
-SR 221.432
-
-33
-
-958.11
-
-Financial Market Infrastructures
 
 f.
 
@@ -2532,6 +2572,10 @@ Non-financial counterparties are subject to appropriate centralised risk evaluat
 measurement and control procedures if they maintain professional central treasury
 operations.
 
+34
+
+Financial Market Infrastructure Ordinance
+
 Section 3
 
 Reporting to a Trade Repository
@@ -2539,8 +2583,10 @@ Reporting to a Trade Repository
 Art. 92
 
 Duty
-(Art. 104 FMIA)
 
+958.11
+
+(Art. 104 FMIA)
 1 Derivatives transactions with parties that are exempted from the provisions on
 
 derivatives trading are to be reported by the counterparty subject to the legislation.
@@ -2557,14 +2603,7 @@ remains reserved.
 without the approval of, or without informing, its counterparty or an end client, as
 long as this is done in fulfilment of the duties set out in Title 3 FMIA, whereby
 Article 105 paragraph 4 FMIA remains reserved.
-
-34
-
-Financial Market Infrastructure Ordinance
-
 Art. 93
-
-958.11
 
 Content of reports
 (Art. 105 para. 2 FMIA)
@@ -2601,6 +2640,13 @@ latest within three business days of the transaction being concluded.
 3 The deadlines that apply for complex transactions and small counterparties shall be
 
 extended by one business day.
+
+35
+
+958.11
+
+Financial Market Infrastructures
+
 4 The counterparties may agree that an OTC derivatives transaction should also be
 considered confirmed if one of the counterparties does not raise any objection to a
 unilateral confirmation.
@@ -2632,11 +2678,6 @@ outstanding between the counterparties at any point during the week;
 c.
 
 once a quarter if there are 50 or less OTC derivatives transactions outstanding between the counterparties at any point during the quarter.
-35
-
-958.11
-
-Financial Market Infrastructures
 
 5 Derivatives not covered by the clearing duty under Article 101 paragraph 3 letter b
 
@@ -2674,6 +2715,13 @@ Portfolio compression
 
 ful reduction in counterparty risk and the counterparty subject to the obligation
 documents this at least every six months.
+
+36
+
+Financial Market Infrastructure Ordinance
+
+958.11
+
 2 Portfolio compression would not lead to any meaningful reduction in counterparty
 risk in particular if:
 
@@ -2710,15 +2758,9 @@ of the various estimates cannot be reasonably assessed.
 
 a.
 
-36
-
 the quoted prices are not automatically and regularly available; and
 
-Financial Market Infrastructure Ordinance
-
 b.
-
-958.11
 
 the prices available do not represent market transactions that take place regularly and under standard market conditions.
 
@@ -2747,42 +2789,16 @@ e.
 
 be properly documented and approved by the management body, the executive management or a risk committee delegated by the latter, and be reviewed at least once a year.
 
-Art. 100
+Art. 10014
 
 Duty to exchange collateral
 (Art. 110 FMIA)
 
 1 If counterparties have to exchange collateral, this shall take the form of:
 
-a.
+14
 
-an initial margin that is suitable for protecting the transaction partners from
-the potential risk that there could be market price changes during the closing
-and replacement of the position in the event of default on the part of one
-counterparty; and
-
-b.
-
-a variation margin that is suitable for protecting the transaction partners from
-the ongoing risk of market price changes following execution of the transaction.
-
-2 The duty to supply an initial margin applies only to counterparties whose aggregat-
-
-ed month-end average gross position of OTC derivatives not cleared through a
-central counterparty, including derivatives in accordance with Article 107 paragraph
-2 letter b FMIA, is greater than CHF 8 billion at group or financial or insurance
-group level for the months of March, April and May of the year; this duty applies in
-each case from 1 September of the year in question to 31 August of the following
-year.
-3 The exchange of initial margins and variation margins may be waived if the collat-
-
-eral to be exchanged would amount to less than CHF 500,000.
-4 The exchange of initial margins may be waived if these would amount to less than
-
-CHF 50 million. In the case of financial or insurance groups, this amount is determined on the basis of all group companies.
-5 In the case of transactions with small non-financial counterparties, no collateral
-
-needs to be exchanged.
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 
 37
 
@@ -2790,39 +2806,194 @@ needs to be exchanged.
 
 Financial Market Infrastructures
 
-Art. 101
-
-Timing of the exchange of collateral
-(Art. 110 FMIA)
-
-1 The initial margins must be exchanged for the first time within one business day of
-
-the execution of the derivatives transaction in question. It must be regularly revalued
-and exchanged, but at least every ten business days.
-2 The exchange of variation margins shall take place daily. The basis of the calcula-
-
-tion is the valuation of the outstanding transaction in accordance with Article 109
-FMIA.
-Art. 102
-
-Treatment of initial margins
-(Art. 110 FMIA)
-
-1 No reciprocal offsetting may apply to initial margins.
-2 The use of initial margins for other purposes is not permissible.
-3 The counterparties must keep the initial margins received separate from their own
-
-assets and conclude a segregation agreement. This shall prescribe in particular that:
 a.
 
-the initial margin payment should be immediately available to the receiving
+An initial margin that is suitable for protecting the transaction partners from
+the potential risk that there could be market price changes during the closing
+and replacement of the position in the event of default on the part of a
+counterparty; and
+
+b.
+
+A variation margin that is suitable for protecting the transaction partners
+from the ongoing risk of market price changes following execution of the
+transaction.
+
+2 The
+
+duty to supply an initial margin applies only to counterparties whose
+aggregated month-end average gross position of OTC derivatives not cleared
+through a central counterparty, including derivatives in accordance with Article 107
+paragraph 2 letter b of the FinMIA, is greater than CHF 8 billion at group or
+financial or insurance group level for the months of March, April and May of the
+year; in this regard, intra-group transactions are not counted several times from the
+viewpoint of each group company.
+
+3 The duty under paragraph 2 always applies for the entirety of the subsequent
+
+calendar year.
+Art. 100a15
+
+Exceptions to the duty to exchange collateral
+(Art. 110 FinMIA)
+
+1 The exchange of initial margins and variation margins may be waived if:
+
+a.
+
+The collateral to be exchanged would amount to less than CHF 500,000;
+
+b.
+
+Small non-financial counterparties are involved in the transaction.
+
+2 The exchange of initial margins may be waived if such margins would have to be
+
+provided for the currency components of currency derivatives where the nominal
+amount and interest in one currency are exchanged against the nominal amount and
+interest in another currency at a predefined time and according to a predefined
+method.
+3 If one of the counterparties to a derivatives transaction is a covered bond issuer or
+
+a legal entity of a cover pool for covered bonds, that counterparty may, subject to the
+conditions set out in Article 86 paragraph 3, agree with its counterparty that:
+a.
+
+An exchange of initial margins will be dispensed with; or
+
+b.
+
+The covered bond issuer or the legal entity of a cover pool for covered bonds
+will pay no variation margins, and the counterparty will pay variation
+margins in cash.
+
+Art. 100b16
+
+Initial margin reduction
+(Art. 110 FinMIA)
+
+1 The counterparties may reduce initial margins by no more than CHF 50 million.
+
+15
+16
+
+38
+
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+Financial Market Infrastructure Ordinance
+
+958.11
+
+2 The amount of the initial margins of a counterparty that belongs to a financial or
+insurance group or a group is determined taking all of the group companies into
+account.
+3 In the case of intra-group transactions, the initial margin may be reduced by no
+
+more than CHF 10 million.
+Art. 10117
+
+Timing of initial margin calculation and payment
+(Art. 110 FinMIA)
+
+1 The initial margin must be calculated for the first time within one business day of
+
+the execution of the derivatives transaction. It must be recalculated regularly, but at
+least every ten business days.
+2 If both of the counterparties are in the same time zone, the calculation is to be
+based on the previous day's netting set. If the two counterparties are not in the same
+time zone, the calculation is to be based on the netting set transactions that were
+executed on the previous day before 4pm in the earlier of the two time zones.
+3 The initial margin is to be paid on the respective calculation day according to
+
+paragraph 1. The customary timeframes apply for settlement.
+Art. 101a18
+
+Timing of variation margin calculation and payment
+(Art. 110 FinMIA)
+
+1 Variation margins are to be recalculated at least every business day.
+2 The basis of the calculation is the valuation of the outstanding transaction in
+
+accordance with Article 109 of the FinMIA. For all other matters, Article 101
+paragraph 2 is applicable by analogy.
+3 Variation margins are to be paid on the respective calculation day according to
+paragraph 1. The customary timeframes apply for settlement.
+4 Notwithstanding paragraph 3, variation margins may be paid up to two business
+
+days after the calculation day if:
+
+17
+18
+
+a.
+
+A counterparty not obliged to pay an initial margin provided additional
+collateral before the calculation day and the following conditions are met:
+1. the additional collateral was calculated taking account of a 99% onetailed confidence interval for the valuation of the OTC derivatives
+transactions to be secured for the relevant margin period of risk,
+2. the margin period of risk is at least as many days as the number of days
+between the calculation day and the variation margin payment day,
+whereby the calculation day and payment day also have to be counted;
+or
+
+b.
+
+The counterparties paid initial margins taking account of a margin period of
+risk spanning at least the following periods:
+
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+39
+
+958.11
+
+Financial Market Infrastructures
+
+1.
+2.
+
+Art. 10219
+
+the period from the last variation margin payment day to the possible
+counterparty default, plus the days from the calculation day to the
+variation margin payment day, and
+the period deemed necessary to replace the OTC derivatives transaction
+concerned or to hedge the resulting risks.
+Treatment of initial margins
+(Art. 110 FinMIA)
+
+1 No reciprocal offsetting may apply to initial margins.
+2 Initial margins paid in cash must be held with a central bank or a Swiss bank
+
+independent of the paying counterparty or an independent foreign bank subject to
+appropriate regulation and supervision.
+3 Initial margins not paid in cash may be held by the receiving counterparty or by a
+
+third party mandated by the counterparty. The third party may be the paying
+counterparty.
+4 The use of initial margins for other purposes is not permissible. This does not
+
+apply to the reutilisation of initial margins paid in cash by a custodial third party,
+provided it is contractually ensured that the reutilisation does not adversely affect
+the security and its usability.
+5 The receiving counterparty and the custodial third party must keep the non-cash
+
+initial margins received separate from their own assets and conclude a segregation
+agreement. This shall prescribe in particular that:
+a.
+
+The initial margin payment should be immediately available to the receiving
 counterparty in the event of bankruptcy or default on the part of the other
 counterparty; and
 
 b.
 
-the counterparty making the initial margin payment should be sufficiently
-hedged against the possibility of bankruptcy or default on the part of the receiving party.
+The counterparty making the initial margin payment should be sufficiently
+hedged against the possibility of bankruptcy or default on the part of the
+receiving party or the custodial third party.
 
 Art. 103
 
@@ -2836,6 +3007,10 @@ of a netting agreement concluded between the counterparties («netting set») ma
 pooled.
 2 It shall amount to the following for each derivative category:
 
+19
+
+40
+
 a.
 
 1% for interest rate derivatives with a residual term of up to two years;
@@ -2848,6 +3023,11 @@ rate derivatives with a residual term of two to five years;
 c.
 
 4% for interest rate derivatives with a residual term of more than five years;
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+Financial Market Infrastructure Ordinance
+
+958.11
 
 d.
 
@@ -2868,13 +3048,6 @@ g.
 3 If a transaction can be classified in more than one derivative category in accord-
 
 ance with paragraph 2, it shall be assigned:
-
-38
-
-Financial Market Infrastructure Ordinance
-
-958.11
-
 a.
 
 to the derivative category with the greatest risk factor insofar as this can be
@@ -2889,23 +3062,26 @@ risk factor cannot be clearly identified in the transaction in question.
 5 Financial
 
 counterparties that use a market risk model approach approved by
-FINMA in accordance with Article 88 CAO12 for calculating positions according to
+FINMA in accordance with Article 88 CAO20 for calculating positions according to
 risk weighting, or that use a market model approved by FINMA in accordance with
-Articles 50a to 50d of the Insurance Oversight Ordinance of 9 November 200513 for
+Articles 50a to 50d of the Insurance Oversight Ordinance of 9 November 200521 for
 calculating solvency as part of the Swiss Solvency Test (SST), may calculate the
 initial margin payment on that basis so long as no internationally harmonised standard model that is recognised throughout the industry has been established. FINMA
 shall regulate the technical criteria that the model approach or the market model
 must meet.
-6 Once the counterparties have agreed on a calculation method for a particular deriv-
+6 …22.
 
-ative category in accordance with paragraph 1 or paragraph 5, they may not change
-this thereafter.
 Art. 104
 
 Admissible collateral for initial and variation margins
 (Art. 110 FMIA)
 
 1 The following count as admissible collateral:
+
+20
+21
+22
+23
 
 a.
 
@@ -2927,7 +3103,19 @@ high-quality mortgage bonds (Pfandbriefe) and other covered debt securities;
 
 e.
 
-shares of a major index in accordance with Article 4 letter b CAO14, including convertible bonds;
+shares of a major index in accordance with Article 4 letter b CAO23, including convertible bonds;
+
+SR 952.03
+SR 961.011
+Repealed by No I of the O of 5 July 2017, with effect from 1 Aug. 2017
+(AS 2017 3715).
+SR 952.03
+
+41
+
+958.11
+
+Financial Market Infrastructures
 
 f.
 
@@ -2935,27 +3123,17 @@ gold;
 
 g.
 
-money market funds.
+money market funds;
 
+h.24 Units in securities funds in accordance with Article 53 of the Federal Act of
+23 June 200625 on Collective Investment Schemes, if:
+1. the units are valued daily, and
+2. the securities funds invest solely in assets in accordance with letters a
+to g or in derivatives that hedge such assets.
 2 Collateral is deemed to be high value if it is highly liquid, has a strong track record
 of preserving its value even in a period of stress and can be monetised within an
 appropriate period.
 3 Resecuritisation positions are not admissible as collateral.
-
-12
-13
-14
-
-SR 952.03
-SR 961.011
-SR 952.03
-
-39
-
-958.11
-
-Financial Market Infrastructures
-
 4 The collateral must be valued anew each day.
 
 Art. 105
@@ -2966,9 +3144,19 @@ Discounts on collateral
 1 The value of the collateral should be marked down by means of discounts on the
 
 market value in accordance with Annex 4.
-2 For collateral in currencies that differ from the currency of the underlying deriva-
+2 An additional discount of 8% must be applied in cases where:
 
-tives transaction, an additional discount of 8% must be applied.
+a.
+
+The currency of the initial margin paid is different from the currency agreed
+for the termination payment;
+
+b.
+
+The currency of non-cash variation margins provided is different from the
+currencies agreed in the derivatives contract, the netting framework
+agreement or the credit support annex for variation margins.26
+
 3 Counterparties may ascertain the discounts that apply using their own estimates of
 
 market price and exchange rate volatility if they meet the qualitative and quantitative
@@ -2994,9 +3182,24 @@ Cross-border transactions
 
 1 The duty to exchange collateral in the case of cross-border transactions shall also
 
-apply, subject to the exemption envisaged in paragraph 2, if the foreign counterparty
-of the Swiss counterparty which has the duty to exchange collateral would also be
-subject to this duty if it had its registered office in Switzerland.
+apply, subject to the exemption envisaged in paragraphs 2, 2bis and 2ter, if the foreign
+
+24
+25
+26
+
+42
+
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+SR 951.31
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+Financial Market Infrastructure Ordinance
+
+958.11
+
+counterparty of the Swiss counterparty which has the duty to exchange collateral
+would also be subject to this duty if it had its registered office in Switzerland.27
 2 No collateral has to be exchanged if the foreign counterparty:
 
 a.
@@ -3008,9 +3211,38 @@ b.
 
 does not have to exchange collateral under the legislation of that country.
 
-3 The other risk mitigation duties that would require the involvement of the counter-
+2bis The Swiss counterparty may dispense with the payment of initial margins and
 
-party may be fulfilled unilaterally insofar as this corresponds to recognised international standards.
+variation margins to the foreign counterparty if an independent legal review showed
+that:
+a.
+
+The netting or guarantee agreements vis-à-vis the foreign counterparty are
+not definitely legally enforceable at all times; or
+
+b.
+
+Agreements on the separation of collateral are not in line with internationally
+recognised standards.28
+
+2ter It can dispense with requiring the foreign counterparty to pay initial margins and
+
+variation margins if the conditions under paragraph 2bis letter a or b are met and:
+a.
+
+An independent legal review showed that the acceptance of initial or
+variation margin payments from the foreign counterparty in accordance with
+the provisions of the FinMIA or this Ordinance would not be possible; and
+
+b.
+
+The unsecured transactions concluded and outstanding after the entry into
+force of the duty to call for the payment of initial margins and variation
+margins account for less than 2.5% of all OTC derivatives transactions,
+whereby intra-group transactions are not to be included in the calculation.29
+
+3 The other risk mitigation duties that would require the involvement of the counterparty may be fulfilled unilaterally insofar as this corresponds to recognised international standards.
+
 Art. 107
 
 Intra-group transactions
@@ -3021,11 +3253,19 @@ Intra-group transactions
 cle 111 letter c FMIA.
 2 Furthermore, Article 91 applies.
 
-40
+27
+28
+29
 
-Financial Market Infrastructure Ordinance
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+43
 
 958.11
+
+Financial Market Infrastructures
 
 Section 5
 Trading via Trading Venues and Organised Trading Facilities
@@ -3086,15 +3326,16 @@ Cross-border transactions do not have to be traded through a trading venue or an
 organised trading facility if the foreign counterparty:
 a.
 
+44
+
 has its registered office in a country whose legislation is recognised by
 FINMA as being equivalent;
 
-41
+Financial Market Infrastructure Ordinance
 
-958.11
 b.
 
-Financial Market Infrastructures
+958.11
 
 is not subject to the platform trading duty under the legislation of that country.
 
@@ -3156,7 +3397,7 @@ trading duties set out in Article 113 paragraph 1 letters a to e.
 2 When carrying out its audit, it shall take account of the principles of risk-oriented
 
 review and materiality.
-3 The auditor in accordance with Article 727 of the Swiss Code of Obligations15
+3 The auditor in accordance with Article 727 of the Swiss Code of Obligations30
 
 (CO) shall set out the results of its audit in a comprehensive report for the board of
 directors in accordance with Article 728b paragraph 1 CO.
@@ -3164,15 +3405,15 @@ directors in accordance with Article 728b paragraph 1 CO.
 
 of the audited company of the results of the audit.
 
-15
-
-42
+30
 
 SR 220
 
-Financial Market Infrastructure Ordinance
+45
 
 958.11
+
+Financial Market Infrastructures
 
 5 If the auditor identifies violations of the provisions on derivatives trading, it shall
 
@@ -3190,9 +3431,9 @@ these violations.
 Chapter 2
 
 Disclosure of Shareholdings
+(Art. 120 FMIA)
 
 Art. 115
-(Art. 120 FMIA)
 1 The equity securities of a company having its registered office abroad are deemed
 
 to be mainly listed in Switzerland if the company has to fulfil at least the same
@@ -3227,6 +3468,8 @@ whenever such an offer is made by any party.
 
 2 The fee is calculated as a proportion of the value of the transaction:
 
+46
+
 a.
 
 0.05% for amounts up to CHF 250 million;
@@ -3239,11 +3482,9 @@ c.
 
 0.01% for the part in excess of CHF 625 million.
 
-43
+Financial Market Infrastructure Ordinance
 
 958.11
-
-Financial Market Infrastructures
 
 3 The fee shall amount to at least CHF 50,000 and a maximum of CHF 250,000. In
 
@@ -3293,9 +3534,6 @@ outstanding equity securities
 In order to determine whether the threshold of 98% in accordance with Article 137
 paragraph 1 FMIA has been exceeded or not, the following shares shall be taken into
 account in addition to the shares held directly:
-
-44
-
 a.
 
 those with dormant voting rights;
@@ -3305,11 +3543,13 @@ b.
 those held by the offeror indirectly or in concert with third parties at the time
 of the application for cancellation.
 
-Financial Market Infrastructure Ordinance
-
-Art. 121
+47
 
 958.11
+
+Financial Market Infrastructures
+
+Art. 121
 
 Proceedings for cancelling outstanding equity securities
 (Art. 137 FMIA)
@@ -3349,6 +3589,9 @@ Buyback of own equity securities
 
 offer (buyback programme) in accordance with Article 142 paragraph 1 letter a and
 Article 143 paragraph 1 FMIA is permissible, subject to Article 124, if:
+
+48
+
 a.
 
 the buyback programme lasts a maximum of three years;
@@ -3372,11 +3615,9 @@ or
 2. the best current independent bid price on the regular trading line,
 provided this is below the price referred to in item 1;
 
-45
+Financial Market Infrastructure Ordinance
 
 958.11
-
-Financial Market Infrastructures
 
 e.
 
@@ -3436,9 +3677,6 @@ this is compatible with the interests of investors.
 
 FMIA are not violated if the purchase price paid on a separate trading line is a
 maximum of 2% higher than:
-
-46
-
 a.
 
 the last closing price achieved on the regular trading line; or
@@ -3448,11 +3686,13 @@ b.
 the best current bid price on the regular trading line, provided this is below
 the price referred to under letter a;
 
-Financial Market Infrastructure Ordinance
-
-Art. 124
+49
 
 958.11
+
+Financial Market Infrastructures
+
+Art. 124
 
 Blackout periods
 (Art. 142 para. 2 and Art. 143 para. 2 FMIA)
@@ -3525,11 +3765,11 @@ Price stabilisation after a public placement of securities
 
 Securities transactions which are intended to stabilise the price of a security that has
 been admitted to trading on a stock exchange in Switzerland and fall under Article 142 paragraph 1 letter a and Article 143 paragraph 1 FMIA are permissible if:
-47
+50
+
+Financial Market Infrastructure Ordinance
 
 958.11
-
-Financial Market Infrastructures
 
 a.
 
@@ -3583,7 +3823,7 @@ tasks rather than for investment purposes by:
 2. the SNB,
 3. the BIS, and
 4. multilateral development banks in accordance with Article 63
-paragraph 2 letter c CAO16.
+paragraph 2 letter c CAO31.
 
 2 Paragraph 1 may also be declared applicable to securities transactions carried out
 
@@ -3591,9 +3831,7 @@ by the following parties as long as the transactions are carried out in connecti
 public tasks and not for investment purposes, and as long as reciprocal rights are
 granted and an exception does not stand in contradiction to the legislative purpose:
 
-16
-
-48
+31
 
 a.
 
@@ -3614,11 +3852,12 @@ the EFSF;
 
 SR 952.03
 
-Financial Market Infrastructure Ordinance
-
-e.
+51
 
 958.11
+e.
+
+Financial Market Infrastructures
 
 the ESM.
 
@@ -3648,21 +3887,44 @@ Title 4
 
 Transitional and Final Provisions
 
-Art. 12917
+Art. 12932
 
 Financial market infrastructures
 
 1 The duties set out in Article 27, Article 28 paragraphs 2 to 4, Article 30 paragraphs
 
-2 and 3, Article 31, Article 36 paragraph 2, Article 37 paragraph 1 letter d and
-paragraph 2, Article 40 second sentence, and Articles 41 to 43 must be fulfilled no
-later than 1 January 2018.
+2 and 3, Article 31, Article 40 second sentence, and Articles 41 to 43 must be fulfilled no later than 1 January 2018.33
+1bis The record-keeping and disclosure duties set out in Article 36 paragraph 2 and
+Article 37 paragraph 1 letter d and paragraph 2 must be fulfilled no later than
+1 October 2018. Facts occurring between 1 January 2018 and 30 September 2018
+that come under these duties are to be recorded and retroactively reported no later
+than 31 December 2018.34
+1ter Foreign branches of Swiss securities dealers and foreign participants on a trading
+
+venue must fulfil their duties under Article 36 paragraph 2 and Article 37 paragraph 1 letter d and paragraph 2 no later than 1 January 2019.35
 2 The exemption from the reporting duty set out in Article 37 paragraph 4 may be
 
 claimed up to 31 December 2017 without an agreement in accordance with Article
 32 paragraph 3 FMIA or an exchange of information between FINMA and the
 competent foreign supervisory authority.
+
+32
+33
+34
+35
+
+52
+
+Amended by No I of the O of 29 June 2016, in force since 1 Aug. 2016 (AS 2016 2703)
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+Financial Market Infrastructure Ordinance
+
 Art. 130
+
+958.11
 
 Reporting to a trade repository
 
@@ -3670,9 +3932,6 @@ Reporting to a trade repository
 
 the latest by the following deadlines following the first authorisation or recognition
 of the trade repository by FINMA:
-
-17
-
 a.
 
 after six months: for derivatives transactions outstanding at this point if the
@@ -3685,15 +3944,7 @@ after nine months: for derivatives transactions outstanding at this point if the
 person obliged to report is a small financial counterparty or a non-financial
 counterparty which is not small;
 
-Amended by No I of the Ordinance of 29 June 2016, in force since 1 Aug. 2016
-(AS 2016 2703)
-
-49
-
-958.11
 c.
-
-Financial Market Infrastructures
 
 after 12 months: for derivatives transactions outstanding at this point in all
 other cases.
@@ -3728,11 +3979,12 @@ point.
 
 cle 109 FMIA shall apply to outstanding derivatives transactions 12 months after the
 entry into force of this Ordinance.
-3 The duty to exchange collateral in accordance with Article 110 FMIA applies only
-
-to derivatives transactions concluded after the duties under paragraphs 4 and 5 have
-entered into force.
+3 The duty to exchange collateral in accordance with Article 110 of the FinMIA
+applies only to derivatives transactions concluded after the duties under paragraphs 4
+and 5bis have entered into force.36
 4 The duty to exchange variation margins shall apply:
+
+36
 
 a.
 
@@ -3743,37 +3995,46 @@ b.
 
 from 1 September 2017: for all other counterparties.
 
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+
+53
+
+958.11
+
+Financial Market Infrastructures
+
 5 The duty to exchange initial margins shall apply for counterparties whose aggre-
 
 gated month-end average gross position of non-centrally-cleared OTC derivatives at
 group or financial or insurance group level:
-
-50
-
 a.
 
 is greater than CHF 3,000 billion for each of the months of March, April and
-May 2016: from 1 September 2016 to 31 August 2017;
+May 2016: from 1 September 2016 ;
 
 b.
 
 is greater than CHF 2,250 billion for each of the months of March, April and
-May 2017: from 1 September 2017 to 31 August 2018;
+May 2017: from 1 September 2017 ;
 
 c.
 
 is greater than CHF 1,500 billion for each of the months of March, April and
-May 2018: from 1 September 2018 to 31 August 2019;
+May 2018: from 1 September 2018 ;
 
 d.
 
 is greater than CHF 750 billion for each of the months of March, April and
-May 2019: from 1 September 2019 to 31 August 2020;
+May 2019: from 1 September 2019;
 
-Financial Market Infrastructure Ordinance
+e.
 
-958.11
+Is greater than CHF 8 billion for each of the months of March, April and
+May 2020: from 1 September 2020.37
 
+5bis The duty to exchange collateral applies from 4 January 2020 for non-centrally
+cleared OTC derivatives transactions that are options on individual equities, index
+options or similar equity derivatives such as derivatives on baskets of equities.38
 6 FINMA may extend the timeframes set out in this Article in order to take account
 
 of recognised international standards and foreign legal developments.
@@ -3783,32 +4044,49 @@ Auditing
 
 The duty to have an audit performed by the auditors in accordance with Article 114
 shall apply 12 months following the entry into force of this Ordinance.
-Art. 133
+Art. 13339
 
 Occupational pension schemes and investment foundations
 
-For occupational pension schemes and investment foundations in accordance with
-Article 48 et seq. of the Federal Act of 25 June 198218 on Occupational Old Age,
-Survivors' and Invalidity Pension Provision, the clearing duty set out in Article 97
-FMIA shall not apply up to 16 August 2017 for derivatives transactions that these
-institutions enter into with a view to reducing risk in accordance with Article 7 of
-this Ordinance.
+1 For occupational pension schemes and investment foundations in accordance with
+
+Articles 48 to 60a of the Federal Act of 25 June 198240 on Occupational Old Age,
+Survivors' and Invalidity Pension Provision, the clearing duty set out in Article 97 of
+the FinMIA shall not apply up to 16 August 2018 for derivatives transactions that
+these institutions enter into with a view to reducing risk in accordance with
+Article 87.
+2 The Federal Department of Home Affairs may extend the timeframe set out in this
+
+paragraph 1 in order to take account of recognised international standards and foreign legal developments.
 Art. 134
 
 Amendment of other legislative instruments
 
 The amendment of other legislative instruments is set out in Annex 1.
+
+37
+38
+39
+40
+
+54
+
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Inserted by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+Amended by No I of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
+SR 831.40
+
+Financial Market Infrastructure Ordinance
+
 Art. 135
+
+958.11
 
 Commencement
 
 This Ordinance comes into force on 1 January 2016.
 
-18
-
-SR 831.40
-
-51
+55
 
 958.11
 
@@ -3819,11 +4097,11 @@ Annex 1
 
 Amendment of other legislative instruments
 The legislative instruments below are amended as follows:
-…19
+…41
 
-19
+41
 
-52
+56
 
 The amendments may be consulted under AS 2015 5413.
 
@@ -3836,8 +4114,8 @@ Annex 2
 
 Data to be reported to trade repositories
 Legend for column «Validation for T / P / V»:
-T: Reporting of an individual transaction20
-P: Reporting of a position21
+T: Reporting of an individual transaction42
+P: Reporting of a position43
 V: Reporting of a valuation
 Field
 
@@ -3881,10 +4159,10 @@ Code for identifying nonreporting counterparty
 
 M M O
 
-20
-21
+42
+43
 
-53
+57
 
 Field «level of reporting» exhibits the value T
 Field «level of reporting» exhibits the value P
@@ -3950,14 +4228,14 @@ reporting counterparty
 For financial counterparties:
 – A = Banks in accordance with Article
 1 paragraph 1 of the Banking Act of 8
-November 193422
+November 193444
 – B = Securities dealers in accordance
 with Article 2 letter d of the Stock
-Exchange Act of 24 March 199523
+Exchange Act of 24 March 199545
 – C = Insurance and reinsurance
 companies in accordance with Article
 2 paragraph 1 letter a of the Insurance
-Oversight Act of 17 December 200424
+Oversight Act of 17 December 200446
 – D = Group parent companies of a
 financial or insurance group or of a
 financial or insurance conglomerate
@@ -3966,14 +4244,14 @@ managers of collective investment
 schemes in accordance with Article
 13 paragraph 2 letters a and f of the
 Collective Investment Schemes Act of
-23 June 200625
+23 June 200647
 
-22
-23
-24
-25
+44
+45
+46
+47
 
-54
+58
 
 SR 952.0
 SR 954.1
@@ -4009,7 +4287,7 @@ and investment foundations in
 accordance with Article 48 et seq. of
 the Federal Act of 25 June 1982 on
 Occupational Old Age, Survivors' and
-Invalidity Pension Provision26
+Invalidity Pension Provision48
 Non-financial counterparties:
 – H = Oil and natural gas
 – I = Basic materials (chemicals, raw
@@ -4029,9 +4307,9 @@ hardware)
 For central counterparties:
 – Q = Central counterparty
 
-26
+48
 
-55
+59
 
 SR 831.40
 
@@ -4080,7 +4358,7 @@ reporting counterparty
 
 9 Clearing threshold
 
-56
+60
 
 U
 
@@ -4184,7 +4462,7 @@ Valid code as per taxonomy used
 
 Indication of type of underlying M M N
 
-57
+61
 
 M M N
 
@@ -4261,7 +4539,7 @@ M M N
 
 Valid code as per taxonomy used
 
-58
+62
 
 958.11
 
@@ -4352,7 +4630,7 @@ accordance with ISO 4217:2008, or other
 recognised international standards, should
 be indicated
 
-59
+63
 
 O
 
@@ -4385,7 +4663,7 @@ the case of interest rate
 derivative contracts, this is the
 nominal currency of Leg 2.
 
-60
+64
 
 N
 
@@ -4573,7 +4851,7 @@ N
 Data format in accordance with ISO
 8601:2004
 
-61
+65
 
 M M N
 
@@ -4685,7 +4963,7 @@ O = Mark to model price
 Must be provided in the case of a
 valuation report
 
-62
+66
 
 958.11
 
@@ -4756,7 +5034,7 @@ basis of a collateralisation
 annex to a framework
 agreement or pledge agreement
 
-63
+67
 
 P
 
@@ -4866,7 +5144,7 @@ characters
 
 47 Intra-group transactions
 
-64
+68
 
 Indication as to whether the
 M M N
@@ -5009,7 +5287,7 @@ Format: «days per month/days per year»
 (e.g. «Actual/365», «30/360»,
 «Actual/Actual», etc.)
 
-65
+69
 
 Must be provided for interest rate swaps
 
@@ -5132,7 +5410,7 @@ frequency for leg 1
 Section 2e — Foreign exchange
 58 Forward exchange rate
 
-66
+70
 
 Forward exchange rate on
 value date
@@ -5220,7 +5498,7 @@ WT = Wet freight
 OI = Oil
 NG = Natural gas
 
-67
+71
 
 958.11
 
@@ -5302,7 +5580,7 @@ SH = Shaped
 GD = Gas day
 OT = Other
 
-68
+72
 
 Must be provided if the delivery point or
 zone is in Europe and the «Commodity
@@ -5403,7 +5681,7 @@ Therm/d
 KTherm/d
 MTherm/d
 
-69
+73
 
 958.11
 
@@ -5501,7 +5779,7 @@ OT = Other
 Section 2h — Credit derivatives
 73 Seniority
 
-70
+74
 
 Order of underlying claims in
 the schedule of claims
@@ -5602,7 +5880,7 @@ underlying
 Section 2i — Report modifications
 78 Report type
 
-71
+75
 
 Indication of report type
 
@@ -5666,7 +5944,7 @@ M = Modification of erroneous data,
 supplementation of missing data or
 updating of positions
 
-72
+76
 
 The resulting sum of transactions is to be
 reported at the end of the day as a
@@ -5743,7 +6021,7 @@ D = Modification of the «Trade ID»,
 provided this had not yet been determined
 at the time of reporting.
 
-73
+77
 
 958.11
 
@@ -5758,7 +6036,7 @@ T
 
 79 Report level
 
-74
+78
 
 P
 
@@ -5816,44 +6094,50 @@ ratio);
 2.4 The gross replacement value of a netting set is the sum of the market
 values of all transactions in accordance with Article 109 FMIA and Article 99 FMIO with positive values in the netting set.
 
-75
+79
 
 958.11
 
 Financial Market Infrastructures
 
-Annex 4
+Annex 449
 (Art. 105 para. 1)
 
 Discounts (haircuts) on collateral
-Rating class as per
-Annexes 2 to 4 CAO
+Rating class as per Term to
+Annexes 2 to 4 CAO maturity
 
-Residual term Percentage
-haircut on
+Haircut on
 collateral in
 cash deposits
+in %
 
-Percentage
-haircuts on
-collateral as per
-Art. 104 para. 1
-lit. b
+Haircuts on
+Haircuts on
+collateral as per collateral as per
+Art. 104 para. 1 Art. 104 para. 1
+lit. b in %
+lit. c and d in %
 
-Percentage haircuts Percentage
-on collateral as per haircuts on
-Art. 104 para. 1 lit. c collateral as per
-and d
-Art. 104 para. 1
-lit. e and f
+Haircuts on
+collateral as
+per Art. 104
+para. 1 lit. e
+and f in %
+
+Haircuts for
+securities
+funds
+
+n.a.
+
+0
 
 n.a.
 
 n.a.
 
-n.a.
-
-n.a.
+15
 
 0.5
 
@@ -5862,6 +6146,13 @@ n.a.
 2
 
 4
+
+Haircut
+applicable
+to invested
+assets
+(weighted
+average)
 
 4
 
@@ -5885,20 +6176,21 @@ all
 
 15
 
-Not recognised
+Not
+recognised
 
-0
+n.a.
 
-1 or 2, or 1 for short- ≤ 1 year
-dated debt securities
-> 1 year
-and ≤ 5
-years
-≥ 5 years
-3 or 4, or 2 or 3 for ≤ 1 Jahr
+1 or 2, or 1 for ≤ 1 year
 short-dated debt
 > 1 year
 securities
+and ≤ 5
+years
+≥ 5 years
+3 or 4, or 2 or 3 ≤ 1 Jahr
+for short-dated
+debt securities > 1 year
 and ≤ 5
 years
 
@@ -5906,16 +6198,16 @@ years
 
 n.a.
 
-15
-
 n.a.
 
-Securities that would be classified in rating classes 6 or 7 in accordance with Annex 2 CAO27 are generally not recognised as collateral.
+Securities that would be classified in rating classes 6 or 7 in accordance with Annex 2 CAO50 are generally not recognised as collateral.
 
-27
+49
+50
 
-76
+80
 
+Amended by No II of the O of 5 July 2017, in force since 1 Aug. 2017 (AS 2017 3715).
 SR 952.03
 
 958.11
@@ -5985,7 +6277,7 @@ The survey period for determining the haircut must amount to at least one
 year. Where individual daily observations with different weightings are taken into account, the weighted average observation period must be at least a
 year (i.e. the weighted average time lag for the individual figures may not be
 less than a year).
-77
+81
 
 958.11
 
@@ -6043,4 +6335,4 @@ sources; and
 
 the accuracy and appropriateness of the volatility assumptions
 
-78
+82
