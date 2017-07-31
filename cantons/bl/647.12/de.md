@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/7097/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/7098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Schulleitung und die Schulsekretariate *
-Vom 13. Mai 2003 (Stand 1. August 2016)
+Vom 13. Mai 2003 (Stand 1. August 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -144,15 +144,15 @@ Die Anstellungsbedingungen dürfen zu keiner Erhöhung der Gesamtkosten
 für die Schulleitung führen.
 
 3 Arbeitszeit, Lohn *
-3.1 Volksschulen
+3.1 Primarstufe *
 § 9*
 Leitungszeit
 1
-Die Leitungszeit für die Schulleitungen der Volksschulen besteht aus einem
-Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl der Schule berechnet werden.
+Die Leitungszeit für die Schulleitungen der Primarstufe besteht aus einem
+Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl der Schule berechnet werden. *
 2
-Die Leitungszeit wird auf der Basis der Pflichtstundenzahl der Lehrerinnen
-und Lehrer der entsprechenden Schulart berechnet. *
+Die Leitungszeit wird auf der Basis der Pflichtstundenzahl der Lehrer und
+Lehrerinnen berechnet. *
 2 bis
 Die Leitungszeit wird in reguläre Arbeitszeit im Sinne einer 42-StundenWoche umgerechnet und führt zu einer Anstellung in Prozenten, analog den
 Anstellungen für das Verwaltungspersonal. *
@@ -174,7 +174,7 @@ Die Leitungszeit wird alle 2 Schuljahre durch das Amt für Volksschulen überpr�
 § 10 *
 Lektionensockel
 1
-Für Kindergärten und Primarschulen beträgt der Lektionensockel pro Schule:
+Der Lektionensockel beträgt pro Schule: *
 a.
 1 Lektion bei 1 bis 4 Klassen;
 b.
@@ -184,33 +184,35 @@ c.
 d.
 2 Lektionen pro Nebenschulstandort in einer anderen Gemeinde.
 2
-Für Sekundarschulen (inkl. Werkjahr) beträgt der Lektionensockel:
-a.
-8 Lektionen bei 8 und mehr Klassen;
-b.
-2 Lektionen pro Nebenschulstandort in einer anderen Gemeinde.
+*
+…
 § 11 *
 Leitungszeitzuteilung
 1
-Für Kindergärten und Primarschulen beträgt die Leitungszeitzuteilung bis
-Juli 2015 1 Lektion pro Klasse, ab August 2015 1,1 Lektionen pro Klasse und
-ab August 2019 1,25 Lektionen pro Klasse. *
+Die Leitungszeitzuteilung beträgt 1,1 Lektionen pro Klasse und ab August 2019 1,25 Lektionen pro Klasse. *
 1 bis
 Dem Schulrat ist es freigestellt, die Leitungszeitzuteilung bereits früher bis
 zum Maximum von 1,25 Lektionen pro Klasse anzuheben. Für besondere Aufgaben im Rahmen der Schulentwicklung oder für die Gemeinde kann der
 Schulrat befristete Mehrpensen oder Überstunden für die Schulleitung anordnen. *
 2
-Für Sekundarschulen (inkl. Werkjahr) beträgt die Leitungszeitzuteilung
-1,25 Lektionen pro Klasse. *
+…*
 3
 Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung
 der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Absätzen 1 und 2. *
 4
-Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der Leitungszeit.
+Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine
+weitere Erhöhung der Leitungszeit. *
 § 12 *
 
 …
 
+§ 13 *
+
+Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
+1
+Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre
+Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
+a. * …
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
@@ -219,35 +221,25 @@ GS 34.1027
 
 647.12
 
-§ 13 *
-
-Lohneinreihung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
-1
-Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre
-Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
-a.
-Kindergarten ohne Vorschul Heilpädagogik (VSH)
-Lohnklasse 12;
-b.
-Kindergarten mit Vorschul Heilpädagogik (VSH)
-Lohnklasse 11;
+b. *
 c.
+
+Kindergarten mit Schulischer Heilpädagogik (SHP)
+Lohnklasse 11;
 Primarschule ohne Integrative Schulungsform (ISF) und Kleinklassen
 (KK)
 Lohnklasse 11;
 d.
 Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
 Lohnklasse 10;
-e.
-Sekundarschule (inkl. Werkjahr)
-Lohnklasse 9.
+e. * …
 2
 Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt
 voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens
-14 Lektionen VSH, ISF oder KK-Unterricht in Anspruch nehmen.
+14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. *
 3
-Wird die VSH, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend
-höhere Lohnklasse eingereiht.
+Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend
+höhere Lohnklasse eingereiht. *
 4
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50% als
 Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
@@ -257,6 +249,58 @@ Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. *
 Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
 Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum. *
 5
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50% als
+Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
+Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+3.1bis Sekundarschule *
+§ 13a * Stellenplan
+1
+Den Schulen der Sekundarstufe I stehen für Schulleitungsaufgaben folgende
+Stellenprozente zur Verfügung:
+a.
+Aesch, Frenkendorf, Oberwil und Waldenburgertal
+je 160%;
+b.
+Allschwil, Binningen, Gelternkinden, Laufen-Zwingen, Muttenz, Pratteln,
+Reinach und Therwil
+je 190%;
+c.
+Arlesheim-Münchenstein
+210 %;
+d.
+Birsfelden und Reigoldswil
+je 130%;
+e.
+Liestal
+270%;
+f.
+Sissach
+240%.
+2
+Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100% liegen. Ein Schulleitungsmitglied kann sich
+in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb
+des Schuljahres kompensiert werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+6
+
+647.12
+
+§ 13b * Lohneinreihung
+1
+Schulleitungsmitglieder der Sekundarstufe I mit pädagogischer Ausbildung
+sind in die Lohnklasse 9 eingereiht.
+2
+Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50% als
+Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die
+Lohnklassen gemäss Absatz 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer
+Schule wahrnehmen, an der sie auch als Schulleitung tätig sind.
+3
+Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen
+Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum.
+4
 Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50% als
 Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die
 Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
@@ -272,18 +316,9 @@ Unterrichtsverpflichtung
 1
 Die Rektorinnen und Rektoren der Berufsfachschulen und Gymnasien haben
 bei einem Vollpensum eine Unterrichtsverpflichtung von durchschnittlich 4 Lektionen pro Woche. Sie können diese an ein anderes Schulleitungsmitglied delegieren.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-6
-
-647.12
-
+2
 Die übrigen Schulleitungsmitglieder mit pädagogischer Ausbildung der Berufsfachschulen und Gymnasien haben bei einem Vollpensum durchschnittlich eine
 Unterrichtsverpflichtung von 6 Lektionen pro Woche.
-2
-
 § 16 *
 Stellenplan
 1
@@ -304,7 +339,16 @@ Gymnasium Liestal
 e.
 Gymnasium Laufental-Thierstein
 225%;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+7
+
+647.12
+
 f.
+
 Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben
 100%.
 2
@@ -332,14 +376,6 @@ Lohneinreihung
 Die Schulleitungsmitglieder der Musikschulen mit pädagogischer Ausbildung
 werden je nach Ausbildung in die Lohnklasse 10 oder 11 eingereiht.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-7
-
-647.12
-
 4 Aufgaben
 § 20
 Pflichtenheft
@@ -363,7 +399,16 @@ Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
 g.
 sie führt im Auftrag des Schulrates die interne Evaluation der Schule
 durch;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+8
+
+647.12
+
 h.
+
 sie setzt im Auftrag des Schulrates die Ergebnisse der internen und externen Evaluation um;
 i.
 sie zieht bei Bedarf Fachpersonen und ausgebildete Mentorinnen und
@@ -394,13 +439,6 @@ sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schularten und Schulen ergänzt werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-8
-
-647.12
 
 5 Unterrichtsbesuche
 § 21
@@ -418,8 +456,17 @@ d.
 auf Wunsch der Lehrerinnen und Lehrer.
 2
 Die Unterrichtsbesuche finden in der Regel angekündigt statt. Die Schulleitungsmitglieder und die Lehrerinnen und Lehrer können vorgängig Beobachtungskriterien vereinbaren.
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+9
+
+647.12
+
 Die Schulleitungsmitglieder halten die Eindrücke der Unterrichtsbesuche zuhanden der betreffenden Lehrerinnen und Lehrer schriftlich fest und besprechen diese mit ihnen. Das Schriftstück wird in die Personalakten abgelegt.
+3
+
 § 22
 Unterrichtsbesuche durch Fachpersonen
 1
@@ -441,14 +488,6 @@ Schule nach vorheriger Absprache Unterrichtsbesuche durchzuführen.
 Sie verschaffen sich dabei einen Einblick in die Arbeit der Schule und ihrer
 Lehrerinnen und Lehrer.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-9
-
-647.12
-
 6 Mitarbeiterinnen- und Mitarbeitergespräch
 6.1 Durchführung *
 § 24
@@ -463,6 +502,15 @@ oder der Mitarbeiterin oder des Mitarbeiters.
 2
 Ort und Termin des Mitarbeiterinnen- und Mitarbeitergesprächs werden einvernehmlich angesetzt. Spezielle Gesprächsgegenstände werden im Voraus
 schriftlich ausgetauscht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+10
+
 § 25 *
 Mitarbeiterinnen und Mitarbeiter der Schulsekretariate
 1
@@ -495,18 +543,9 @@ f.
 die individuelle Zielvereinbarung;
 g.
 die Arbeitsbedingungen an der Schule.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-10
-
+2
 Die Lehrerinnen und Lehrer haben das Recht, aus ihrer Sicht die Leistungen
 der Schulleitung zu beurteilen.
-2
-
 § 28
 Zweitgespräch *
 1
@@ -526,6 +565,14 @@ Das Ergebnis des Zweitgesprächs wird schriftlich festgehalten. *
 § 30 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+11
+
+647.12
 
 § 31
 
@@ -550,24 +597,15 @@ des Schulrats, der Bildungs-, Kultur- und Sportdirektion und des allenfalls invo
 2
 Im Übrigen gelten die Bestimmungen der Personalgesetzgebung.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-11
-
-647.12
-
 7 Schulsekretariate *
-§ 32a * Kindergarten und Primarschule
+§ 32a * Primarstufe *
 1
-Der Schulrat setzt auf Antrag der Schulleitung an den Kindergärten und an
-den Primarschulen Sekretärinnen und Sekretäre ein.
+Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Primarstufe Sekretäre und Sekretärinnen ein. *
 2
 Die Lohnzahlung erfolgt durch die Gemeinde.
 3
 Das Sekretariat kann auf der Gemeindeverwaltung geführt werden.
-§ 32b * Mindestressourcen Kindergarten und Primarschule
+§ 32b * Mindestressourcen Primarstufe *
 1
 Für die Berechnung der Arbeitszeit für das Schulsekretariat gelten folgende
 Empfehlungen: Die anrechenbare Arbeitszeit für das Sekretariat beträgt 1
@@ -579,10 +617,19 @@ a.
 1 Klasse für 14-27 Lektionen;
 b.
 2 Klassen für 28-55 Lektionen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+12
+
+647.12
+
 c.
 3 Klassen für 56-83 Lektionen.
 3
-Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der anrechenbaren Arbeitszeit.
+Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine
+weitere Erhöhung der anrechenbaren Arbeitszeit. *
 4
 Der Umfang der anrechenbaren Arbeitszeit wird alle 2 Schuljahre durch das
 Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Ver hältnissen anzupassen.
@@ -593,37 +640,46 @@ Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Sekundarstufe 
 Die Lohnzahlung erfolgt durch den Kanton.
 3
 Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in die Lohnklasse und die Zuweisung der Erfahrungsstufe vor.
-§ 32d * Ressourcen der Sekundarstufe I
+§ 32d * Stellenplan der Sekundarstufe I *
 1
-Der Umfang der Arbeitszeit umfasst 1,0, ab Schuljahr 2015/2016 1,1 Stunden
-pro Klasse/Woche und Kalenderjahr. *
-2
-Für Integrative Schulungsform (ISF) werden folgende Klassenzahlen zusätzlich berücksichtigt:
-a.
-1 Klasse für 14-27 Lektionen;
+Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: *
+a. * Aesch, Frenkendorf, Oberwil und Waldenburgertal
+je 70%;
+*
 b.
-2 Klassen für 28-55 Lektionen;
-c.
-3 Klassen für 56-83 Lektionen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-12
-
-647.12
-
-Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der Arbeitszeit.
-4
-Der Umfang der Arbeitszeit wird alle 2 Schuljahre vom Amt für Volksschulen
-auf den 1. August überprüft und ist bei veränderten Verhältnissen anzupassen.
+Allschwil, Binningen, Gelterkinden, Laufen-Zwingen, Muttenz, Pratteln,
+Reinach und Therwil
+je 90%;
+c. * Arlesheim-Münchenstein
+100%;
+*
+d.
+Birsfelden und Reigoldswil
+je 50%;
+e. * Liestal
+120%;
+f. * Sissach
+110%.
+2
+*
+…
 3
-
+…*
+4
+…*
 § 32e * Befristete Umwandlung
 1
 Bei speziellem Bedarf kann an den Volksschulen auf Antrag der Schulleitung
 beim Schulrat die Schulleitungszeit in Sekretariatszeit und umgekehrt umgewandelt werden. Der Umrechnungsfaktor erschliesst sich aus der Lohnklassendifferenz zwischen Schulleitung und Sekretariat. Die Umwandlung ist immer
 befristet und Bedarf einer schriftlichen Anzeige mit Begründung an den Perso naldienst der BKSD.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+13
+
+647.12
 
 8 Schlussbestimmungen *
 § 33
@@ -649,7 +705,7 @@ GS 34.1027
 
 647.12
 
-13
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1048,7 +1104,7 @@ GS 34.1027
 
 647.12
 
-14
+15
 Beschluss
 
 Inkraft seit
@@ -1229,13 +1285,340 @@ eingefügt
 
 GS 2016.036
 
+04.04.2017
+
+01.08.2017
+
+Titel 3.1
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 10 Abs. 2
+
+aufgehoben
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 11 Abs. 2
+
+aufgehoben
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 11 Abs. 4
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13 Abs. 3
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+Titel 3.1bis
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13a
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 13b
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32a
+
+Titel geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32a Abs. 1
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32b
+
+Titel geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32b Abs. 3
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d
+
+Titel geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1
+
+geändert
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1, lit. a.
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1, lit. b.
+
+eingefügt
+
+GS 2017.025
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.1027
 
 647.12
 
-15
+16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1, lit. c.
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1, lit. d.
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1, lit. e.
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 1, lit. f.
+
+eingefügt
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 2
+
+aufgehoben
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 3
+
+aufgehoben
+
+GS 2017.025
+
+04.04.2017
+
+01.08.2017
+
+§ 32d Abs. 4
+
+aufgehoben
+
+GS 2017.025
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1378,6 +1761,16 @@ geändert
 
 GS 37.21
 
+Titel 3.1
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
 §9
 
 09.02.2010
@@ -1388,6 +1781,16 @@ totalrevidiert
 
 GS 37.21
 
+§ 9 Abs. 1
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
 § 9 Abs. 2
 
 13.11.2012
@@ -1397,6 +1800,16 @@ GS 37.21
 geändert
 
 GS 37.1118
+
+§ 9 Abs. 2
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
 
 § 9 Abs. 2 bis
 
@@ -1428,6 +1841,26 @@ totalrevidiert
 
 GS 37.1118
 
+§ 10 Abs. 1
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
+§ 10 Abs. 2
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
+
 § 11
 
 09.02.2010
@@ -1447,6 +1880,16 @@ GS 37.21
 geändert
 
 GS 37.1118
+
+§ 11 Abs. 1
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
 
 § 11 Abs. 1 bis
 
@@ -1468,6 +1911,16 @@ geändert
 
 GS 37.1118
 
+§ 11 Abs. 2
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
+
 § 11 Abs. 3
 
 27.04.2010
@@ -1477,6 +1930,16 @@ GS 37.1118
 geändert
 
 GS 37.71
+
+§ 11 Abs. 4
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
 
 § 12
 
@@ -1498,6 +1961,73 @@ totalrevidiert
 
 GS 37.21
 
+§ 13 Abs. 1, lit. a.
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
+
+§ 13 Abs. 1, lit. b.
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
+§ 13 Abs. 1, lit. e.
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
+
+§ 13 Abs. 2
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
+§ 13 Abs. 3
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 13 Abs. 4
 
 13.11.2012
@@ -1517,6 +2047,36 @@ GS 37.1118
 eingefügt
 
 GS 37.1118
+
+Titel 3.1bis
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 13a
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 13b
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
 
 § 14
 
@@ -1628,23 +2188,6 @@ totalrevidiert
 
 GS 37.21
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.1027
-
-647.12
-
-16
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 28
 
 25.06.2013
@@ -1745,6 +2288,26 @@ eingefügt
 
 GS 37.21
 
+§ 32a
+
+04.04.2017
+
+01.08.2017
+
+Titel geändert
+
+GS 2017.025
+
+§ 32a Abs. 1
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
 § 32b
 
 09.02.2010
@@ -1755,6 +2318,16 @@ eingefügt
 
 GS 37.21
 
+§ 32b
+
+04.04.2017
+
+01.08.2017
+
+Titel geändert
+
+GS 2017.025
+
 § 32b Abs. 1
 
 13.11.2012
@@ -1764,6 +2337,16 @@ GS 37.21
 geändert
 
 GS 37.1118
+
+§ 32b Abs. 3
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
 
 § 32c
 
@@ -1785,6 +2368,16 @@ eingefügt
 
 GS 37.21
 
+§ 32d
+
+04.04.2017
+
+01.08.2017
+
+Titel geändert
+
+GS 2017.025
+
 § 32d Abs. 1
 
 13.11.2012
@@ -1794,6 +2387,123 @@ GS 37.21
 geändert
 
 GS 37.1118
+
+§ 32d Abs. 1
+
+04.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.025
+
+§ 32d Abs. 1, lit. a.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 32d Abs. 1, lit. b.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 32d Abs. 1, lit. c.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 32d Abs. 1, lit. d.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.1027
+
+647.12
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 32d Abs. 1, lit. e.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 32d Abs. 1, lit. f.
+
+04.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.025
+
+§ 32d Abs. 2
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
+
+§ 32d Abs. 3
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
+
+§ 32d Abs. 4
+
+04.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.025
 
 § 32e
 
