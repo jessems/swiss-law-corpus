@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.100"
 title: "Organisationsreglement der Walliser Gerichte"
 lang: "de"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/1651/show_as_json"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/3455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Organisationsreglement der Walliser Gerichte
 
 (ORG)
 
-vom 21.12.2010 (Stand 01.01.2011)
+vom 21.12.2010 (Stand 01.08.2017)
 
 Das Kantonsgericht
 
@@ -367,11 +367,25 @@ beschliesst:
 
 <sup>4</sup> Die Konferenz bemüht sich im Rahmen der bestehenden Strukturen um die Weiterbildung ihrer Mitglieder.
 
-# 6 Nebenamtliche Tätigkeiten der Magistraten
+# 6 Interessenbindungen und nebenamtliche Tätigkeiten der Magistraten \*
 
 ###### Art. 37 Grundsatz
 
 <sup>1</sup> Die Magistraten der in Artikel 1 dieses Reglements erwähnten kantonalen Justizbehörden widmen ihre gesamte Arbeitskraft der mit dem Amt verbundenen Tätigkeit.
+
+###### Art. 37a \* Register der Interessenbindungen
+
+<sup>1</sup> Das Register der Interessenbindungen der Richter der Walliser Gerichte umfasst:
+
+- a) ihren Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und des öffentlichen Rechts;
+- b) die Funktionen, die sie in Kommissionen oder anderen Organen der Eidgenossenschaft, eines Kantons, einer Gemeinde oder im Rahmen einer interkantonalen oder interkommunalen Zusammenarbeit ausüben;
+- c) jegliche Nebenbeschäftigungen.
+
+<sup>2</sup> Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
+
+<sup>3</sup> Mit der Unterschrift auf dem Formular der Interessenbindungen bestätigen die Richter alle ihre Interessenbindungen bekannt gegeben zu haben. Die Verwaltungskommission entscheidet in Zweifelsfällen über die gemeldeten Interessenbindungen.
+
+<sup>4</sup> Das Register wird auf der offiziellen Seite des Walliser Kantonsgerichts publiziert.
 
 ###### Art. 38 Bewilligungspflicht
 
@@ -439,7 +453,7 @@ beschliesst:
 
 - a) aufgrund der laufend eingehenden Akten;
 - b) mittels jährlicher Inspektionen;
-- c) les inspections et contrôles particuliers commandés par les circonstances.
+- c) durch Untersuchungen und Kontrollen, welche die Umstände im Einzelfall nötig machen.
 
 <sup>2</sup> Der Doyen meldet Gegebenheiten, die den ordentlichen Gang der Geschäfte an einem erstinstanzlichen Gericht beeinträchtigen können, umgehend dem Kantonsgericht.
 
@@ -518,9 +532,13 @@ CSW BO/Abl. 1/2011
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 1/2011 |
+| 05.07.2017 | 01.08.2017 | Titel 6 | geändert | BO/Abl. 28/2017 |
+| 05.07.2017 | 01.08.2017 | Art. 37a | eingefügt | BO/Abl. 28/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | BO/Abl. 1/2011 |
+| Titel 6 | 05.07.2017 | 01.08.2017 | geändert | BO/Abl. 28/2017 |
+| Art. 37a | 05.07.2017 | 01.08.2017 | eingefügt | BO/Abl. 28/2017 |
