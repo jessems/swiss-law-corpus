@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.311"
 title: "Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Zentralschweiz anerkannten Vertragsschulen"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/65908/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/65909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12773"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die gemäss Regionalem Schulabkommen
 Zentralschweiz anerkannten Vertragsschulen
-vom 1. Mai 2012 (Stand 1. August 2015)
+vom 1. Mai 2012 (Stand 1. August 2017)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Ziffer 2 des Kantonsratsbeschlusses über den Beitritt zum
 Regionalen Schulabkommen Innerschweiz vom 15. Oktober 1993 1),
@@ -36,9 +36,8 @@ Reussbühl Luzern, Kantonsschule Sursee, Kantonsschule Willisau
 (alle Langzeitgymnasien nur für Schülerinnen und Schüler, welche
 die Aufnahmebedingungen für die Kantonsschule Obwalden sowie
 die Promotionsbestimmungen der Kantonsschule Obwalden erfüllen
-sowie für Schülerinnen und Schüler, die ein Schwerpunktfach
-wählen, welches an der Kantonsschule Obwalden nicht angeboten
-wird und mit Grundlagenfach Italienisch);
+sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule Obwalden nicht angeboten wird
+und mit Grundlagenfach Italienisch);
 
 1)
 
@@ -49,24 +48,6 @@ OGS 2012, 35
 410.311
 e.
 
-f.
-
-g. *
-
-h.
-i.
-
-k. *
-l.
-m.
-n. *
-o. *
-
-p.
-q.
-
-2
-
 Kurzzeitgymnasien: Kantonsschule Alpenquai Luzern, Sport- und
 Musikklasse, Kantonsschule Musegg Luzern, Kantonsschule Reussbühl Luzern, Kantonsschule Sursee, Kantonsschule Seetal Baldegg,
 Kantonsschule Schüpfheim, Kantonsschule Schüpfheim Gymnasium
@@ -76,32 +57,37 @@ Aufnahmebedingungen für die Kantonsschule Obwalden sowie die
 Promotionsbestimmungen der Kantonsschule Obwalden erfüllen sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen,
 welches an der Kantonsschule Obwalden nicht angeboten wird und
 mit Grundlagenfach Italienisch);
-Maturitätsschule für Erwachsene, Reussbühl, Luzern: Maturitätslehrgang, Vorbereitungslehrgang Passerelle Berufsmatura – universitäre
-Hochschule;
-Fach- und Wirtschaftsmittelschulzentrum Luzern: Fachmittelschulen:
+f. * Maturitätsschule für Erwachsene, Reussbühl, Luzern: Maturitätslehrgang, Vorbereitungslehrgang Passerelle Berufsmatura – universitäre
+Hochschule, Vorbereitungslehrgang Passerelle Fachmatura - universitäre Hochschule;
+g. * Fach- und Wirtschaftsmittelschulzentrum Luzern: Fachmittelschulen:
 Profil (Berufsfeld) Soziales, Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs, Orientierungsjahr an FMS als obligatorische Vorbereitung auf die Gesundheitsmittelschule;
+h.
 Fachmittelschule Sursee: Profil (Berufsfeld) Pädagogik inkl. Fachmaturitätskurs;
+i.
 Fachmittelschule KM Seetal: Profil (Berufsfeld) Pädagogik inkl.
 Fachmaturitätskurs, Profil (Berufsfeld) Musik inkl. Fachmaturitätskurs;
-…
-Berufsbildungszentrum Weiterbildung, Standort Luzern: Kurse Lesen und Schreiben für Erwachsene Ilettrismus;
-Validierungsverfahren inkl. ergänzende Bildung nach BBV Art. 31
-(Teilpauschalen I, II und III);
-…
-MAZ – die Journalistenschule Luzern: Diplomausbildung Journalismus, Master of Arts in Journalism, Fotografie, Visueller Journalismus;
-Hochschule Luzern – Design & Kunst: Vorkurs für gestalterische Berufe Vollzeit und Teilzeit;
-Hochschule Luzern – Musik: Vorstudium Vollzeit, Vorkurs Teilzeit,
-Blasmusikdirektion B, Kirchenmusik C;
-
-410.311
-r. *
-
-Pädagogische Hochschule Luzern: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Luzern Niveau I (Vollzeit und Teilzeit) und
+k. * …
+l. * Weiterbildungszentrum Kanton Luzern: Kurse Lesen und Schreiben
+für Erwachsene Ilettrismus;
+m. * …
+n. * …
+o. * MAZ – die Journalistenschule Luzern: Diplomausbildung Journalismus, Fotografie;
+p.
+Hochschule Luzern – Design & Kunst: Vorkurs für gestalterische
+Berufe Vollzeit und Teilzeit;
+q. * Hochschule Luzern – Musik: Vorstudium Vollzeit, Vorkurs Teilzeit,
+Kirchenmusik C;
+r. * Pädagogische Hochschule Luzern: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Luzern Niveau I (Vollzeit und Teilzeit) und
 Niveau II (Vollzeit); Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches Fach): Primarstufe (10 bis max. 35
 ECTS), Sekundarstufe I (30 bis max. 35 ECTS) Integrierte Fächer
 Naturwissenschaften und Geographie/Geschichtswissenschaften
-(40 bis max. 45 ECTS).
+(40 bis max. 45 ECTS);
+2
 
+410.311
+s. * Höhere Fachschule Gesundheit Zentralschweiz HFGZ, Luzern: Dipl.
+Expert/-in Anästhesiepflege NDS HF, Dipl. Expert/-in Intensivpflege
+NDS HF, Dipl. Expert/-in Notfallpflege NDS HF.
 Art. 2
 
 Uri
@@ -126,8 +112,7 @@ c. * Theresianum Ingenbohl: Maturitätsschule bilingual (nur für Schülerinnen,
 Obwalden sowie die Promotionsbestimmungen der Kantonsschule
 Obwalden erfüllen), Fachmittelschule: Berufsfeld Pädagogik(Fachmaturität Pädagogik), Berufsfeld Gesundheit, Fachmaturität Gesundheit, Berufsfeld Soziales, Fachmaturität Soziale Arbeit;
 d. * …
-e. * Pädagogische Hochschule Schwyz: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Schwyz Niveau I (Vollzeit und Teilzeit); Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein
-zusätzliches Fach): Primarstufe (10 bis max. 15 ECTS).
+e. * Pädagogische Hochschule Schwyz: Vorbereitungskurs auf die Aufnahmeprüfung an die PH Schwyz Niveau I (Vollzeit und Teilzeit).
 Art. 4
 
 Nidwalden
@@ -137,16 +122,15 @@ Nidwalden
 Als Vertragsschulen im Kanton Nidwalden werden anerkannt:
 a.
 Orientierungsschule Hergiswil: Begabtenförderung Ski Alpin (Volksschule 7. bis 9. Klasse);
-
-3
-
-410.311
 b. * Kantonale Mittelschule Nidwalden, Stans: Maturitätsschule (nur für
 Schülerinnen und Schüler, welche die Aufnahmebedingungen für die
 Kantonsschule Obwalden sowie die Promotionsbestimmungen der
 Kantonsschule Obwalden erfüllen sowie für Schülerinnen und Schüler, die ein Schwerpunktfach wählen, welches an der Kantonsschule
 Obwalden nicht angeboten wird und mit Grundlagenfach Italienisch);
 c. * …
+3
+
+410.311
 Art. 5
 
 Zug
@@ -197,7 +181,9 @@ geändert durch:
 - Nachtrag vom 25. März 2014, in Kraft seit 1. August 2014 (OGS 2014,
 11),
 - Nachtrag vom 17. März 2015, in Kraft seit 1. August 2015 (OGS 2015,
-17)
+17),
+- Nachtrag vom 21. März 2017, in Kraft seit 1. August 2017 (OGS 2017,
+14)
 
 5
 
@@ -237,6 +223,9 @@ Fundstelle
 17.03.2015
 17.03.2015
 17.03.2015
+21.03.2017
+21.03.2017
+21.03.2017
 
 01.08.2012
 01.08.2013
@@ -261,30 +250,9 @@ Fundstelle
 01.08.2015
 01.08.2015
 01.08.2015
-
-Erlass
-Art. 1 Abs. 1, g.
-Art. 1 Abs. 1, r.
-Art. 3 Abs. 1, c.
-Art. 3 Abs. 1, e.
-Art. 5 Abs. 1, a.
-Art. 5 Abs. 1, e.
-Art. 1 Abs. 1, g.
-Art. 1 Abs. 1, k.
-Art. 1 Abs. 1, o.
-Art. 1 Abs. 1, r.
-Art. 2 Abs. 1, a.
-Art. 3 Abs. 1, d.
-Art. 4 Abs. 1, c.
-Art. 5 Abs. 1, b.
-Art. 5 Abs. 1, f.
-Art. 1 Abs. 1, b.
-Art. 1 Abs. 1, n.
-Art. 1 Abs. 1, o.
-Art. 3 Abs. 1, c.
-Art. 3 Abs. 1, e.
-Art. 4 Abs. 1, b.
-Art. 5 Abs. 1, e.
+01.08.2017
+01.08.2017
+01.08.2017
 
 Erstfassung
 geändert
@@ -309,6 +277,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 OGS 2012, 35
 OGS 2013, 15
@@ -333,6 +304,66 @@ OGS 2015, 17
 OGS 2015, 17
 OGS 2015, 17
 OGS 2015, 17
+OGS 2017, 14
+OGS 2017, 14
+OGS 2017, 14
+
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+Erlass
+Art. 1 Abs. 1, g.
+Art. 1 Abs. 1, r.
+Art. 3 Abs. 1, c.
+Art. 3 Abs. 1, e.
+Art. 5 Abs. 1, a.
+Art. 5 Abs. 1, e.
+Art. 1 Abs. 1, g.
+Art. 1 Abs. 1, k.
+Art. 1 Abs. 1, o.
+Art. 1 Abs. 1, r.
+Art. 2 Abs. 1, a.
+Art. 3 Abs. 1, d.
+Art. 4 Abs. 1, c.
+Art. 5 Abs. 1, b.
+Art. 5 Abs. 1, f.
+Art. 1 Abs. 1, b.
+Art. 1 Abs. 1, n.
+Art. 1 Abs. 1, o.
+Art. 3 Abs. 1, c.
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 1, b.
+Art. 5 Abs. 1, e.
+Art. 1 Abs. 1, f.
+Art. 1 Abs. 1, l.
+Art. 1 Abs. 1,
+m.
+Art. 1 Abs. 1, o.
+Art. 1 Abs. 1, q.
+Art. 1 Abs. 1, r.
+Art. 1 Abs. 1, s.
+Art. 3 Abs. 1, e.
+
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+OGS 2017, 14
+OGS 2017, 14
+OGS 2017, 14
+OGS 2017, 14
+OGS 2017, 14
 
 6
 
@@ -351,18 +382,27 @@ Fundstelle
 
 Erlass
 Art. 1 Abs. 1, b.
+Art. 1 Abs. 1, f.
 Art. 1 Abs. 1, g.
 Art. 1 Abs. 1, g.
 Art. 1 Abs. 1, k.
+Art. 1 Abs. 1, l.
+Art. 1 Abs. 1,
+m.
 Art. 1 Abs. 1, n.
 Art. 1 Abs. 1, o.
 Art. 1 Abs. 1, o.
+Art. 1 Abs. 1, o.
+Art. 1 Abs. 1, q.
 Art. 1 Abs. 1, r.
 Art. 1 Abs. 1, r.
+Art. 1 Abs. 1, r.
+Art. 1 Abs. 1, s.
 Art. 2 Abs. 1, a.
 Art. 3 Abs. 1, c.
 Art. 3 Abs. 1, c.
 Art. 3 Abs. 1, d.
+Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
 Art. 4 Abs. 1, b.
@@ -375,66 +415,102 @@ Art. 5 Abs. 1, f.
 
 01.05.2012
 17.03.2015
+21.03.2017
 26.03.2013
 25.03.2014
 25.03.2014
-17.03.2015
-25.03.2014
-17.03.2015
-26.03.2013
-25.03.2014
-25.03.2014
-26.03.2013
-17.03.2015
-25.03.2014
-26.03.2013
-17.03.2015
-17.03.2015
-25.03.2014
-26.03.2013
-25.03.2014
-26.03.2013
-17.03.2015
-25.03.2014
+21.03.2017
+21.03.2017
 
 01.08.2012
 01.08.2015
+01.08.2017
 01.08.2013
 01.08.2014
 01.08.2014
-01.08.2015
-01.08.2014
-01.08.2015
-01.08.2013
-01.08.2014
-01.08.2014
-01.08.2013
-01.08.2015
-01.08.2014
-01.08.2013
-01.08.2015
-01.08.2015
-01.08.2014
-01.08.2013
-01.08.2014
-01.08.2013
-01.08.2015
-01.08.2014
+01.08.2017
+01.08.2017
 
 Erstfassung
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
+
+OGS 2012, 35
+OGS 2015, 17
+OGS 2017, 14
+OGS 2013, 15
+OGS 2014, 11
+OGS 2014, 11
+OGS 2017, 14
+OGS 2017, 14
+
+17.03.2015
+25.03.2014
+17.03.2015
+21.03.2017
+21.03.2017
+26.03.2013
+25.03.2014
+21.03.2017
+21.03.2017
+25.03.2014
+26.03.2013
+17.03.2015
+25.03.2014
+26.03.2013
+17.03.2015
+21.03.2017
+17.03.2015
+25.03.2014
+26.03.2013
+25.03.2014
+26.03.2013
+17.03.2015
+25.03.2014
+
+01.08.2015
+01.08.2014
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2013
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2014
+01.08.2013
+01.08.2015
+01.08.2014
+01.08.2013
+01.08.2015
+01.08.2017
+01.08.2015
+01.08.2014
+01.08.2013
+01.08.2014
+01.08.2013
+01.08.2015
+01.08.2014
+
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -445,22 +521,22 @@ geändert
 geändert
 eingefügt
 
-OGS 2012, 35
 OGS 2015, 17
+OGS 2014, 11
+OGS 2015, 17
+OGS 2017, 14
+OGS 2017, 14
 OGS 2013, 15
 OGS 2014, 11
-OGS 2014, 11
-OGS 2015, 17
-OGS 2014, 11
-OGS 2015, 17
-OGS 2013, 15
-OGS 2014, 11
-OGS 2014, 11
-OGS 2013, 15
-OGS 2015, 17
+OGS 2017, 14
+OGS 2017, 14
 OGS 2014, 11
 OGS 2013, 15
 OGS 2015, 17
+OGS 2014, 11
+OGS 2013, 15
+OGS 2015, 17
+OGS 2017, 14
 OGS 2015, 17
 OGS 2014, 11
 OGS 2013, 15
