@@ -1,208 +1,155 @@
 ---
 jurisdiction: "ZH"
 number: "414.417"
-title: "Reglement Erwerb eines zusätzlichen Stufendiploms (gemäss den Richtlinien der EDK für die Anrechnung bereits erbrachter Studienleistungen vom 31. März und 25. August 2004)"
+title: "Reglement betreffend Erweiterungsstudien an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/131578/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/131580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23416"
 format: "pdf"
 ---
 
-Erwerb eines zusätzlichen Stufendiploms – Reglement
+Reglement betreffend Erweiterungsstudien an der PHZH
 
 414.417
 
 Reglement
-Erwerb eines zusätzlichen Stufendiploms
-(gemäss den Richtlinien der EDK für die Anrechnung bereits
-erbrachter Studienleistungen vom 31. März und 25. August 2004)
-(vom 22. Mai 2006)1
-Die Schulleitung der Pädagogischen Hochschule beschliesst:
+betreffend Erweiterungsstudien
+an der Pädagogischen Hochschule Zürich
+(vom 5. April 2017)1, 2
+Die Hochschulleitung,
+gestützt auf § 24 Abs. 2 lit. a des Fachhochschulgesetzes vom 2. April
+20073,
+beschliesst:
 
-I. Zulassungsvoraussetzung
-§ 1. Bewerberinnen und Bewerber müssen über ein anerkanntes Lehrdiplom
-Diplom als Stufen- oder Fachlehrkraft der Vorschulstufe, der Primarschulstufe, der Sekundarstufe I oder der Sekundarstufe II verfügen.
+A. Allgemeine Bestimmungen
+§ 1. 1 Mit einem Erweiterungsstudium für ein zusätzliches Fach Definition
+erweitern Lehrpersonen der Kindergarten-Unterstufe, der Primarstufe
+und der Sekundarstufe I das Fächerprofil ihres Stufendiploms. Das Studium führt zu einer Lehrbefähigung im gewählten Fach.
+2 Mit einem Erweiterungsstudium für eine zusätzliche Klassenstufe
+erwerben Lehrpersonen der Kindergartenstufe, der Kindergarten-Unterstufe und der Primarstufe die Lehrbefähigung für eine zusätzliche
+Klassenstufe.
+3 In den Erweiterungsstudien sind die gleichen Studienziele zu erreichen und die gleichen Studienleistungen zu erbringen wie in den Regelstudiengängen.
+4 Die Erweiterungsstudien werden mit einem Erweiterungsdiplom
+abgeschlossen.
+§ 2. 1 Für Erweiterungsstudien gelten, soweit dieses Reglement Verhältnis zu
+keine abweichenden Regelungen trifft, die für die Regelstudiengänge den Vorschriften
+für die Regelanwendbaren Vorschriften.
+studiengänge
+2 Die Zulassung setzt neben den Vorgaben der §§ 4 und 5 voraus,
+dass die für die Regelstudiengänge statuierten Anforderungen zur
+Gleichwertigkeit von Vorbildungsausweisen erfüllt werden.
+§ 3. Die Gebühren richten sich nach der Weisung zu den Gebüh- Gebühren
+ren der Pädagogischen Hochschule Zürich4.
 
-II. Aufnahmeverfahren
-A. Allgemeinbildung
-1. Stufendiplom Primarschule oder Sekundarstufe I
-§ 2.2 Kandidatinnen und Kandidaten, die über keinen eidgenös- Anforderungen
-sisch anerkannten gymnasialen Maturitätsausweis oder kein von der
-EDK anerkanntes Lehrdiplom verfügen, müssen eine Aufnahmeprüfung bestehen, die eine Allgemeinbildung auf Maturitätsniveau
-gewährleistet. Dabei werden vorhandene Qualifikationen wie eine
-eidgenössisch anerkannte Berufsmaturität, ein anerkanntes Diplom
-einer dreijährigen Diplom- oder Handelsmittelschule oder ein Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung
-mit einer mehrjährigen Berufserfahrung angemessen berücksichtigt.
-§ 3. Zu überprüfende Fächer für Kandidatinnen und Kandidaten
-ohne gymnasiale Matur
-1. Lehrkräfte ohne gymnasiale Maturität weisen vor Ausbildungsbeginn eine Allgemeinbildung in folgenden Fächern aus:
-a. Deutsch,
-b. Mathematik,
-c. Naturwissenschaften (Biologie oder Chemie oder Physik),
-d. eine Fremdsprache (Französisch oder Englisch oder Italienisch).
-
-1. 4. 07 - 56
+1. 7. 17 - 97
 
 1
 
 414.417
 
-Erwerb eines zusätzlichen Stufendiploms – Reglement
+Reglement betreffend Erweiterungsstudien an der PHZH
 
-2. Je nach Vorbildung müssen zusätzlich in folgenden Fächern entsprechende fachliche Kompetenzen ausgewiesen werden:
-a. Geschichte oder Geografie,
-b. Musik oder Gestalten/Kunst oder Sport.
-3. Kandidatinnen und Kandidaten, welche bei der Anmeldung über
-eines der folgenden Sprachdiplome verfügen, wird die obligatorische Prüfung in einer Fremdsprache erlassen: Sprachdiplom
-Niveau B 2 gemäss europäischem Sprachenportfolio (DELF B2,
-First Certificate of Cambridge, PLIDA B).
-4. Die Kurse zur Erlangung der Maturäquivalenz sind kostenpflichtig.
-5. Die Überprüfung der fachlichen Kompetenzen kann ohne Besuch
-der Kurse zur Erlangung der Allgemeinbildung auch im Rahmen
-der regulären Aufnahmeprüfung der Pädagogischen Hochschule
-Zürich erfolgen. In diesem Falle gelten die Bestimmungen des
-Reglements über die Zulassung zur Pädagogischen Hochschule
-Zürich vom 13. Dezember 20044.
+B. Zulassung
+Erweiterungsstudium für ein
+zusätzliches
+Fach
 
-2. Bestehensnormen
-Standards
+§ 4. 1 Zum Erweiterungsstudium für ein zusätzliches Fach zugelassen werden Bewerberinnen und Bewerber, die
+a. über ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom der betreffenden Stufe mit Hochschul- oder gleichwertigem Abschluss verfügen
+oder
+b. an der Pädagogischen Hochschule Zürich (PHZH) das Studium für
+Quereinsteigende mit einem kantonalen Lehrdiplom der betreffenden Stufe abgeschlossen oder ein kantonales Stufendiplom Sekundarstufe I erworben haben.
+2 Ausnahmsweise können Studierende der PHZH, welche die Zulassungsvoraussetzungen noch nicht erfüllen, unter Vorbehalt des Erwerbs
+des Stufendiploms zum Erweiterungsstudium zugelassen werden. Die
+Prorektoratsleitung Ausbildung regelt die Einzelheiten.
 
-§ 4. Die Anforderungen zum Bestehen der Prüfung in Allgemeinbildung sind identisch mit den definierten Standards der Aufnahmeprüfung im Rahmen des Allgemeinen Aufnahmeverfahrens an die
-Pädagogische Hochschule Zürich.
+Erweiterungsstudium für eine
+zusätzliche Stufe
 
-Bewertung
+§ 5. 1 Zum Erweiterungsstudium Kindergartenstufe werden Bewerberinnen und Bewerber zugelassen, die über ein von der EDK anerkanntes Lehrdiplom für die Primarstufe mit Hochschul- oder gleichwertigem Abschluss verfügen.
+2 Zum Erweiterungsstudium Primarstufe werden Bewerberinnen
+und Bewerber zugelassen, die über ein von der EDK anerkanntes
+Lehrdiplom für die Kindergartenstufe oder die Kindergarten-Unterstufe mit Hochschul- oder gleichwertigem Abschluss verfügen.
 
-§ 5. Die Leistungen in den einzelnen Fächern werden mit ganzen
-und halben Noten von 6 bis 1 bewertet. 6 bis 4 sind genügende, 3,5 bis
-1 ungenügende Noten.
+C. Studienangebote und Studienstruktur
+Erweiterungsstudium für ein
+zusätzliches
+Fach
 
-Bestehensnorm
-
-§ 6. 1 Die Allgemeinbildung gilt als «bestanden», wenn in den
-geprüften Fächern das ungerundete Mittel aller Noten mindestens 4
-beträgt.
-2 Angerechnete Leistungen gelten als «bestanden».
-3 Die bestandene Allgemeinbildung ist Voraussetzung für die Aufnahme in den Diplomstudiengang.
-
-Wiederholung
-
-§ 7. Die Aufnahmeprüfung kann einmal wiederholt werden.
+§ 6. 1 Facherweiterungen für die Kindergarten-Unterstufe sind
+für folgende Fächer möglich:
+a. Englisch,
+b. Religionen, Kulturen, Ethik.
+2 Facherweiterungen im Studiengang Primarstufe sind für alle Fächer
+des Wahlpflichtbereichs möglich.
+3 Facherweiterungen für die Sekundarstufe I sind für alle Fächer
+gemäss kantonalem Lehrplan der Volksschule möglich.
 
 2
 
-Erwerb eines zusätzlichen Stufendiploms – Reglement
+Reglement betreffend Erweiterungsstudien an der PHZH
 
 414.417
 
-§ 8. Das Bestehen der Prüfung des Kurses in Allgemeinbildung Gültigkeitsberechtigt während zweier Jahre zur Aufnahme des Studiums an der dauer
-Pädagogischen Hochschule Zürich. Diese Frist kann durch das zuständige Prorektorat auf begründetes Gesuch hin erstreckt werden.
+§ 7. Stufenerweiterungen führen zu folgenden Stufendiplomen: Erweiterungsfür eine
+a. Kindergartenstufe (für Lehrpersonen mit einem Lehrdiplom für studium
+zusätzliche Stufe
+die Primarstufe),
+b. Primarstufe (für Lehrpersonen mit einem Lehrdiplom für die Kindergartenstufe oder die Kindergarten-Unterstufe).
+§ 8. 1 Die Erweiterungsstudien können in unregelmässigen Zeit- Durchführung
+abständen angeboten werden. Der Entscheid liegt bei der Prorektoratsleitung Ausbildung.
+2 Sie kann eine Mindestteilnehmendenzahl festlegen.
+§ 9. Erweiterungsstudien werden berufsbegleitend absolviert.
 
-B. Anmeldung und Immatrikulation
-§ 9. 1 Für die Anmeldung haben die Bewerberinnen und Bewerber Anmeldung
-zusätzlich zum Anmeldeformular folgende Unterlagen einzureichen:
-1. den vollständigen Nachweis des bisherigen Bildungsweges mit den
-entsprechenden Ausweisen im Original oder in einer amtlich
-beglaubigten Abschrift,
-2. ein Passfoto,
-3. den Nachweis über die Bezahlung der Anmeldegebühr,
-4. weitere im Einzelfall verlangte Unterlagen.
-2 Für die Anmeldung in das Aufnahmeverfahren ist eine Anmeldegebühr zu entrichten. Diese richtet sich nach der Verordnung über die
-Studiengebühren an der Zürcher Fachhochschule3.
-§ 10. Bewerberinnen und Bewerber werden gemäss Reglement Immatrikulation
-über die Zulassung für das Studium an der Pädagogischen Hochschule
-Zürich vom 13. Dezember 20044 immatrikuliert.
+Studienform
 
-III. Umfang der Weiterbildungsleistungen und Leistungsnachweise
-§ 11. 1 Das zuständige Departement des Prorektorats Ausbildung
-legt auf der Grundlage des eingereichten Portfolios den Umfang der
-Weiterbildungsleistungen fest. Dabei werden die in der Grundausbildung zu einem Lehrberuf und die in Weiterbildungen erbrachten
-Leistungen teilweise angerechnet.
-2 Auf Antrag einer Dozentin/eines Dozenten und/oder einer Teilnehmerin/eines Teilnehmers kann die Departementsleitung zusätzliche Vorleistungen während der Ausbildung anrechnen.
-§ 12. Die Leistungsnachweise im Rahmen der Weiterbildung rich- Leistungsten sich nach § 5 des Reglements über die Prüfungen an der Pädago- nachweise
-gischen Hochschule Zürich vom 15. April 20055.
+§ 10. Die für die Regelstudiengänge vorgesehene Zwischenprü- Prüfungen
+fung entfällt.
+§ 11. 1 Die berufliche Eignung wird nicht geprüft.
+Eignungs2 Bei erheblichen Zweifeln an der beruflichen Eignung kann die beurteilung
+zuständige Abteilungsleitung eine erweiterte Eignungsbeurteilung
+einleiten. Eine negative Beurteilung führt zum Ausschluss auf dem Erweiterungsstudium.
+§ 12. 1 Nach erfolgreichem Abschluss des Erweiterungsstudiums Studienwird eine Diplomurkunde ausgestellt, die das ursprüngliche Lehrdip- abschluss
+lom ergänzt und die Lehrbefähigung für das Fach oder die zusätzliche
+Stufe bescheinigt.
+2 Die Diplomurkunde enthält:
+a. die Personalien der/des Diplomierten,
+b. den Vermerk «Erweiterungsdiplom, Lehrbefähigung für … (Fach
+bzw. Klassenstufe)»,
+c. den Vermerk: «Dieses Diplom ergänzt das von der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren anerkannte Lehrdiplom für … (Stufe, evtl. Fächer) … vom (Datum des Lehrdiploms)»,
+d. die Unterschrift der Prorektorin oder des Prorektors Ausbildung
+und der zuständigen Abteilungsleitung.
+3 Bei Studierenden, die gemäss § 4 Abs. 1 lit. b zugelassen wurden,
+lautet der Vermerk gemäss Abs. 2 lit. c: «Dieses Diplom ergänzt das
+kantonale Lehrdiplom für die Sekundarstufe I» vom … (Datum des
+Lehrdiploms).
+4 Die absolvierten Ausbildungsmodule, die Diplomnote und die
+Kreditpunkte werden auf einem Beiblatt zur Diplomurkunde ausgewiesen.
 
-1. 4. 07 - 56
+1. 7. 17 - 97
 
 3
 
 414.417
-Berufspraxis
 
-Erwerb eines zusätzlichen Stufendiploms – Reglement
+Reglement betreffend Erweiterungsstudien an der PHZH
 
-§ 13. Der Umfang der berufspraktischen Ausbildung ist abhängig
-von der Berufserfahrung der Bewerberinnen und Bewerber.
+D. Schlussbestimmung
+Aufhebung bisherigen Rechts
 
-IV. Diplomprüfung
-Diplomarbeit
-
-§ 14. 1 Mit der Diplomarbeit weisen die Bewerberinnen und
-Bewerber für ein Stufendiplom nach, dass sie eine berufsrelevante
-Fragestellung aus wissenschaftlicher und didaktischer Sicht bearbeiten
-können. Die Diplomarbeit ist schriftlich und in der Regel in deutscher
-Sprache abzufassen.
-2 Die Diplomarbeit wird mit ganzen und halben Noten von 6 bis 1
-bewertet. 6 bis 4 sind genügende, 3,5 bis 1 ungenügende Noten.
-3 Ungenügende Diplomarbeiten werden zur einmaligen Verbesserung zurückgewiesen. Ist auch die verbesserte Arbeit nicht genügend,
-so wird die oder der Studierende definitiv abgewiesen.
-
-Diplomprüfung
-
-§ 15. 1 Die Diplomprüfung umfasst in der Regel folgende Teile:
-1. Bildung und Erziehung,
-2. berufspraktische Ausbildung,
-3. Fachwissenschaften, in denen die Lehrbefähigung erteilt wird,
-4. Fachdidaktiken, in denen die Lehrbefähigung erteilt wird.
-2 Prüfungsformen sind:
-1. mit «bestanden» bzw. «nicht bestanden» bewertete oder benotete
-Leistungsnachweise in einem Fach,
-2. Kolloquium auf Grund der im betreffenden Fach dokumentierten
-Leistungen,
-3. schriftliche Prüfung,
-4. mündliche Prüfung,
-5. selbstständige schriftliche Arbeit,
-6. Prüfung mit theoretischem und praktischem Anteil.
-3 Die Prüfungsformen werden auf Antrag der zuständigen Departementsleitung vom Prorektorat Ausbildung festgelegt.
-
-Bewertung
-und Bestehen
-
-§ 16. Die Bewertung und die Bestehensnorm sind geregelt gemäss
-dem Reglement über die Prüfungen an der Pädagogischen Hochschule
-Zürich vom 15. April 20055.
-
-4
-
-Erwerb eines zusätzlichen Stufendiploms – Reglement
-
-414.417
-
-§ 17. 1 Die Noten werden in der Diplomurkunde aufgeführt.
-Diplomurkunde
-2 Im Diplomzusatz («diploma supplement») werden die erreichten
-Leistungen näher umschrieben.
-§ 18. Die Bestimmungen zur Prüfungsdurchführung und zur Wiederholung von Prüfungen richten sich nach dem Reglement über die
-Prüfungen an der Pädagogischen Hochschule Zürich vom 15. April
-20055 und die Richtlinie über die Prüfungsmodalitäten an der Pädagogischen Hochschule Zürich vom 4. Oktober 2005.
-
-V. Schlussbestimmung
-§ 19. Dieses Reglement tritt auf das Wintersemester 2006/07
-(23. Oktober 2006) in Kraft und ersetzt das Reglement vom 13. Juni
-2005.
+§ 13. 1 Dieses Reglement ersetzt das Reglement zum Erwerb eines
+zusätzlichen Stufendiploms vom 22. Mai 2006 und das Reglement betreffend Ergänzungsstudien an der Pädagogischen Hochschule Zürich
+vom 11. Juni 2007.
+2 Das Reglement zum Zusatzdiplom Grundstufe an der Pädagogischen Hochschule Zürich vom 11. Juni 2007 wird aufgehoben.
 
 1
 
-OS 62, 49. Vom Schulrat genehmigt am 30. Mai 2006.
-Durch das EDK-Reglement über die Anerkennung von Hochschuldiplomen
-für Lehrkräfte der Vorschulstufe und der Primarstufe bedingte Änderung
-vom 6. November 2006, vom Schulrat genehmigt am 16. November 2006; in
-Kraft ab Wintersemester 2006/07 (23. Oktober 2006).
-3 LS 414.20.
-4 LS 414.412.
-5 LS 414.414.
+OS 72, 376; Begründung siehe ABl 2017-04-21.
+Inkrafttreten: 1. August 2017.
+3 LS 414.10.
+4 LS 414.410.5.
 2
 
-1. 4. 07 - 56
-
-5
+4
