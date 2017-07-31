@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.111"
 title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/82321/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/82322/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Der Schulträger sorgt für die unentgeltliche Abgabe der notwendigen Lehrmittel
 und Verbrauchsmaterialien.
 1
 
-SRSZ 1.2.2016
+SRSZ 1.2.2018
 
 1
 
@@ -96,7 +96,7 @@ Unterrichtszeit, Alternieren
 Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt im Regelkindergarten 24 Lektionen. Die Unterrichtszeit ist auf höchstens sieben Halbtage
 zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Gesetz.
 2
-Im ersten Jahr des Zweijahreskindergarten beträgt die wöchentliche Unterrichtszeit 14 bis 16 Lektionen. Sie ist auf vier bis sechs Halbtage zu verteilen.
+Im ersten Jahr des Zweijahreskindergartens beträgt die wöchentliche Unterrichtszeit 16 bis 18 Lektionen. Sie ist auf vier bis sechs Halbtage zu verteilen.
 3
 Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren.
 4
@@ -114,77 +114,114 @@ Für die Kindergartenkinder sind Empfangs- und Entlassungszeiten von höchstens 
 Der Schulrat entscheidet über die Aufteilung der Empfangs- und Entlassungszeit.
 
 III. Primarstufe
-§8
+§85
 
 a) Unterrichtszeit
 
-Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend in
-fünf Blöcken mit entsprechenden Fachbereichen erteilt:
-Block A
-Sprache und Umwelt
-Block E
-Fremdsprachen
-Block B
-Gestalten, Sport, Musik
-Block D* Religionsunterricht
-Block C
-Mathematik
+Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend
+in fünf Blöcken mit entsprechenden Fachbereichen erteilt:
+Block A Sprachen mit Deutsch (inkl. Schrift/Tastaturschreiben, Medien), Englisch, Französisch
+Block B Mathematik (inkl. Informatik)
+Block C Natur, Mensch, Gesellschaft
+Block D Gestalten, Bewegung und Sport, Musik
+Block E* konfessioneller Religionsunterricht
 2
 Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss
 nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
-3
-Die Lehrperson bestimmt für die Blöcke A, B, und C die Unterrichtszeit innerhalb der vorgegebenen Zeitspannen. Für jede Klasse ist eine verbindliche Lektionenzahl festgelegt.
 1
 
 2
 
 613.111
-Block
-A
+Für jede Klasse gilt eine verbindliche Lektionenzahl. Eine bis zwei Lektionen
+stehen zur flexiblen Nutzung zur Verfügung. Diese können
+a) durch die Klassenlehrperson innerhalb der vorgegebenen Zeitspannen den
+einzelnen Blöcken fix zugeordnet werden oder
+b) auf der Grundlage eines vom Kanton bewilligten Konzepts als klassenübergreifendes Zeitgefäss eingesetzt werden.
+3
 
-E
+Block
 
 Fachbereiche
-
-1. Kl. 2. Kl. 3. Kl. 4. Kl. 5. Kl. 6. Kl.
-
 Deutsch
-Mensch & Umwelt
-Schrift
-
-9-11 10-12 11-13 11-13 9-11
-
-9-11
-
-2
-
-2
-
-2
-
-2
-
+Schrift/Tastaturschreiben
+Medien
 Englisch
+Französisch
+Mathematik
+Informatik
+
+1. Kl. 2. Kl. 3. Kl.
+
+4. Kl. 5. Kl.
+
+6. Kl.
+
+5-6
+
+6-7
+
+6-7
+
+5-6
+
+5-6
 
 2
 
 2
+
+2
+2
+
+2
+2
+
+5-7
+
+5-7
+
+5-7
+
+5-7
+
+5-7
+
+5-7
+
+C
+
+Natur, Mensch, Gesellschaft
+
+4-5
+
+5-6
+
+5-6
+
+5-6
+
+4-5
+
+4-5
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+D
 
 Bildnerisches Gestalten
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
-
-Technisches Gestalten
+Textiles und Technisches
+Gestalten
 
 2
 
@@ -198,7 +235,13 @@ Technisches Gestalten
 
 3
 
-Turnen und Sport
+A
+
+B
+
+6-7
+
+Bewegung und Sport
 
 3
 
@@ -226,33 +269,7 @@ Musik
 
 1-2
 
-C
-
-Mathematik
-
-5-7
-
-5-7
-
-5-7
-
-5-7
-
-5-7
-
-5-7
-
-D*
-
-Religion
-
-1
-
-B
-
-Französisch
-
-Verbindliche Lektionenzahl 24-25
+1-2
 
 2
 
@@ -263,25 +280,46 @@ Verbindliche Lektionenzahl 24-25
 2
 
 2
+
+23-24
+
+26
 
 28
 
+28
+
+29
+
+29
+
+Flexible Lektionen
+Verbindliche Schülerlektionen pro
+Woche
+
+Konfessioneller
+1
+2
+2
+2
+2
+2
+Religionsunterricht*
+Schülerlektionen inkl. Religion*
+24-25
+28
 30
-
 30
-
 31
-
 31
+* Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel.
+Er wird von den Landeskirchen organisiert und finanziert.
+E*
 
-* Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel. Er wird von den
-Landeskirchen organisiert und finanziert.
-
-§95
+§96
 
 b) Verteilung der Unterrichtszeit
 
-1
 Am Vormittag gilt die Blockzeitenregelung gemäss Gesetz. Die Unterrichtszeit
 umfasst vier Lektionen plus eine angemessene Pause.
 2
@@ -292,7 +330,13 @@ in der ersten und zweiten Primarklasse. Es können maximal zwei Unterrichtslekti
 4
 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
 Betreuung zu organisieren.
+1
 
+SRSZ 1.2.2018
+
+3
+
+613.111
 § 10
 
 Einführungsklasse
@@ -306,17 +350,12 @@ Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei
 Schuljahren.
 1
 
-§ 11 6
+§ 11 7
 
 b) Zuweisung
 
 Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach
 Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt
-SRSZ 1.2.2016
-
-3
-
-613.111
 keine Einigung über die Zuweisung zustande, ist eine Abklärung durch die Abteilung Schulpsychologie vorzunehmen.
 § 12
 
@@ -353,13 +392,17 @@ Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A,
 B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
 1
 
+4
+
+613.111
 Stammkl. B
 
 Stammkl. A
-mit höheren
-Ansprüchen
 
 Mathematik A
+
+mit höheren
+Ansprüchen
 
 mit mittleren
 Ansprüchen
@@ -367,48 +410,50 @@ Ansprüchen
 Stammkl. C
 
 Mathematik B
-Mathematik,
-
 Französisch A
 
+Mathematik,
+
+Mathematik,
+
+mit Grundansprüchen
+
 Französisch,
 
 Französisch,
-Englisch,
 
 Französisch B
+
+Englisch,
+
+Englisch,
+Deutsch,
+
+Deutsch,
+
 Englisch A
+
+Realien und alle
+weiteren Fächer
+
+Realien und alle
+weiteren Fächer
+
 Englisch B
 
 Stütz- und Förderkurse
 
-4
-
-Englisch,
-Deutsch,
-
-Deutsch,
-Realien und alle
-weiteren Fächer
-
-Mathematik,
-
-Realien und alle
-weiteren Fächer
-
-mit Grundansprüchen
-
-613.111
 Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum
 sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen
 geregelt.
 
 3
 
-§ 15 7
+§ 15 8
 
 Durchlässigkeit
 
+1
 Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler
 können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere
 Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau
@@ -417,9 +462,8 @@ abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maxima
 Die dreiteilige Sekundarstufe I gestaltet das erste Jahr durchlässig. Mit einem
 geregelten Aufstufungsverfahren werden alle Schülerinnen und Schüler überprüft, um den geeigneten eine Aufstufung in den nächst höheren Schultyp ohne
 Zeitverlust zu ermöglichen. Unterstützend kann dazu im ersten Jahr ein Förderpool eingesetzt werden, der max. 1 Jahreslektion pro 1. Realschulklasse umfasst. In kleineren Schulorten umfasst dieser Pool max. 2 Jahreslektionen.
-1
 
-§ 16 8
+§ 16 9
 
 Unterrichtszeit
 
@@ -460,6 +504,10 @@ Sprachen
 
 4-5
 
+4
+
+4-5
+
 - Französisch
 
 3-4* 3-4*
@@ -476,29 +524,10 @@ Sprachen
 
 2-3
 
-2-3
-
-3-4* 3-4*
-
-3-4*
-
-2*
-
-5-6
-
-5-6
-
-5-6
+SRSZ 1.2.2018
 
 5
-
-4
-
-4-5
-
-- Italienisch
-
-*Ersatzprogramm
+2-3
 
 4-5
 mind.
@@ -512,8 +541,26 @@ mind.
 3-4
 
 2-3
+5
 
+613.111
 3
+
+- Italienisch
+
+*Ersatzprogramm
+
+3-4* 3-4*
+
+3-4*
+
+2*
+
+5-6
+
+5-6
+
+5-6
 
 3
 
@@ -552,6 +599,10 @@ Mensch & Umwelt
 
 1
 
+1
+
+1
+
 - Naturlehre
 
 2
@@ -576,21 +627,6 @@ Mensch & Umwelt
 
 4
 
-SRSZ 1.2.2016
-
-1
-
-1
-2
-
-2
-
-2
-
-4
-5
-
-613.111
 - Tast./Informatik
 
 1
@@ -603,6 +639,13 @@ SRSZ 1.2.2016
 
 2
 
+2
+
+2
+
+2
+
+4
 0
 
 2
@@ -723,7 +766,11 @@ Die Abteilung Schulcontrolling regelt Einzelheiten zur Umsetzung der Lektionenta
 Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der
 Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit
 Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
-§ 17 9
+
+6
+
+613.111
+§ 17 10
 
 Verteilung der Unterrichtszeit
 
@@ -736,12 +783,8 @@ Fällen kann die Abteilung Schulcontrolling Ausnahmen bewilligen.
 
 Einführung der kooperativen Sekundarstufe I
 
-Der Schulträger kann einen Wechsel von der dreiteiligen zur kooperativen Sekundarstufe I beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
 1
-
-6
-
-613.111
+Der Schulträger kann einen Wechsel von der dreiteiligen zur kooperativen Sekundarstufe I beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
 2
 Die Einführung der kooperativen Sekundarstufe I beginnt mit einem Vorbereitungsjahr und wird von einer Basisgruppe vorbereitet. Diese ist verantwortlich für
 den gestaffelten, jahrgangsweisen Wechsel. Die Leitungsperson und die Mitglieder sind entsprechend ihrem Aufwand mit Wochenlektionen aus dem Schulentwicklungspool zu entlasten.
@@ -770,66 +813,68 @@ V. Schlussbestimmungen
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft. 10
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft. 11
 Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
-− Weisungen über die Führung von Kindergärten vom 3. April 1974 11
-− Weisungen über die Einführungsklassen vom 3. Februar 1988 12
+− Weisungen über die Führung von Kindergärten vom 3. April 1974 12
+− Weisungen über die Einführungsklassen vom 3. Februar 1988 13
 − Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
-vom 18. März 1993 13
+vom 18. März 1993 14
 − Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember
-1974 14
-− Weisungen zur Orientierungsschule vom 5. Juni 2002 15
+1974 15
+− Weisungen zur Orientierungsschule vom 5. Juni 2002 16
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 1
 2
 
+SRSZ 1.2.2018
+
+7
+
+613.111
 1
 GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123), mit Änderungen vom 2.
 Juli 2008 (GS 22-23c), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung,
-GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a)
-und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c).
+GS 23-98), vom 10. Juni 2014 (ERB Anpassung von Erlassen betreffend Reform der Sekundarstufe I, GS 24-45a), vom 18. September 2014 (ERB Entlastungspaket 2014-2017, GS 24-26a),
+vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42c) und vom 3.
+Dezember 2015 (GS 24-98).
 2
 SRSZ 611.210.
 3
 Abs. 2 in der Fassung vom 2. Juli 2008.
 4
-Abs. 1 in der Fassung vom 12. Dezember 2013.
+Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 2 in der Fassung vom 3. Dezember 2015.
 5
+Abs. 1 und 3 in der Fassung vom 3. Dezember 2015.
+6
 Abs. 1 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 18. September
 2014; Abs. 2 in der Fassung vom 24. April 2015.
-
-SRSZ 1.2.2016
-
 7
-
-613.111
-6
-
 Fassung vom 2. Juli 2008.
-Abs. 2 in der Fassung vom 10. Juni 2014.
 8
+Abs. 2 in der Fassung vom 10. Juni 2014.
+9
 Berichtigte Fassung vom 23. November 2006; Abs. 1 in der Fassung vom 18. September 2014;
 Abs. 2 neu eingefügt am 10. Juni 2014, bisheriger Abs. 2 wird zu Abs. 3 und bisheriger Abs. 3
 wird zu Abs. 4; Abs. 2 in der Fassung vom 24. April 2015.
-9
-Fassung vom 24. April 2015.
 10
+Fassung vom 24. April 2015.
+11
 1. August 2006 (Abl 2006 1111); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
 1512), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1.
-August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228)
-und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
-11
-GS 16-407.
+August 2015 (Abl 2015 1369), vom 18. September 2014 am 1. August 2015 (Abl 2015 228),
+vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) und vom 3. Dezember 2015 am 1.
+August 2017 (Abl 2017 538) in Kraft getreten.
 12
-GS 17-763.
+GS 16-407.
 13
-GS 18-333.
+GS 17-763.
 14
-GS 16-613.
+GS 18-333.
 15
+GS 16-613.
+16
 GS 20-229.
-7
 
 8
