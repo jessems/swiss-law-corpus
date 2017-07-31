@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/126871/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/126874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Erziehungsdirektion
 (Organisationsverordnung ERZ, OrV ERZ)
-vom 27.11.2002 (Stand 01.08.2015)
+vom 27.11.2002 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, 25 Absätze 2 bis 4, 32 und 50 Buchstabe b des Geset zes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)1), auf Antrag der Erziehungsdirektion,
@@ -252,8 +252,7 @@ ist verantwortlich für die Erarbeitung der Lehrpläne und sichert ein ausreiche
 Volksschulen,
 d * ist verantwortlich für die Erledigung der der Erziehungsdirektion übertragenen Aufgaben im Bereich der Förderung der Musikschulen,
 e * führt die Erziehungsberatung,
-f
-beaufsichtigt den gymnasialen Unterricht im 9. Schuljahr,
+f* …
 g * führt die Patientenschule im Inselspital.
 2
 Es betreut die Leistungsvereinbarung mit der kantonalen Schule französischer Sprache. *
@@ -464,7 +463,7 @@ Diplommittelschulverordnung vom 19. September 19904)
 Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV)5)
 Verordnung vom 25. Oktober 2000 über die Berufsbildung und die Berufsberatung (BerV)6)
 Versuchsverordnung vom 29. August 2001 über Bonus und Malus bei der
-wirkungsorientierten Verwaltungsführung in den Berufsschulen (Bonus-Malus-Verordnung Berufsschulen)7)
+wirkungsorientierten Verwaltungsführung in den Berufsschulen (BonusMalus-Verordnung Berufsschulen)7)
 Verordnung vom 15. Januar 1997 über die Verwaltungskommission des
 CIP (VK CIP)8)
 Verordnung vom 6. Juli 1988 über die Ausbildungsbeiträge (Stipendienverordnung)9)
@@ -771,6 +770,7 @@ Beschluss
 25.05.2011
 25.05.2011
 10.01.2013
+15.02.2017
 
 152.221.181
 Inkrafttreten
@@ -791,6 +791,7 @@ Inkrafttreten
 01.06.2011
 01.06.2011
 01.08.2013
+01.08.2017
 
 Element
 Art. 9 Abs. 1, l
@@ -810,6 +811,7 @@ Art. 16 Abs. 1, c
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 10 Abs. 1, g
+Art. 10 Abs. 1, f
 
 Änderung
 geändert
@@ -829,6 +831,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 
 BAG-Fundstelle
 11-53
@@ -848,6 +851,7 @@ BAG-Fundstelle
 11-53
 11-53
 13-9
+17-010
 
 152.221.181
 
@@ -889,6 +893,7 @@ Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1, d
 Art. 10 Abs. 1, e
+Art. 10 Abs. 1, f
 Art. 10 Abs. 1, g
 Art. 10 Abs. 2
 Art. 10 Abs. 3
@@ -896,7 +901,6 @@ Art. 11 Abs. 1, a
 Art. 11 Abs. 1, b
 Art. 11 Abs. 1, c
 Art. 11 Abs. 1, d
-Art. 11 Abs. 1, e
 
 Beschluss
 27.11.2002
@@ -933,6 +937,7 @@ Beschluss
 30.06.2004
 25.05.2011
 05.03.2008
+15.02.2017
 10.01.2013
 28.05.2008
 28.05.2008
@@ -940,7 +945,6 @@ Beschluss
 25.05.2011
 25.05.2011
 07.11.2007
-25.05.2011
 
 Inkrafttreten
 01.01.2003
@@ -977,6 +981,7 @@ Inkrafttreten
 01.09.2004
 01.06.2011
 01.05.2008
+01.08.2017
 01.08.2013
 01.08.2008
 01.08.2008
@@ -984,7 +989,6 @@ Inkrafttreten
 01.06.2011
 01.06.2011
 01.08.2008
-01.06.2011
 
 Änderung
 Erstfassung
@@ -1021,10 +1025,10 @@ Titel geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1065,6 +1069,7 @@ BAG-Fundstelle
 04-55
 11-53
 08-32
+17-010
 13-9
 08-63
 08-63
@@ -1072,10 +1077,10 @@ BAG-Fundstelle
 11-53
 11-53
 08-9
-11-53
 
 15
 Element
+Art. 11 Abs. 1, e
 Art. 11 Abs. 1, f
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -1096,6 +1101,7 @@ Anhang 1
 
 152.221.181
 Beschluss
+25.05.2011
 09.11.2005
 25.05.2011
 30.06.2004
@@ -1115,6 +1121,7 @@ Beschluss
 30.06.2004
 
 Inkrafttreten
+01.06.2011
 01.01.2006
 01.06.2011
 01.09.2004
@@ -1134,6 +1141,7 @@ Inkrafttreten
 01.09.2009
 
 Änderung
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1153,6 +1161,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-53
 05-136
 11-53
 04-55

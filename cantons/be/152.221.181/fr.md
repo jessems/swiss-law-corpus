@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/126871/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/126874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'instruction publique
 (Ordonnance d'organisation INS, OO INS)
-du 27.11.2002 (état au 01.08.2015)
+du 27.11.2002 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, alinéas 2 à 4, 32 et 50, lettre b de la loi du 20 juin 1995
@@ -28,8 +28,7 @@ arrête:
 1 Tâches de la Direction de l'instruction publique
 Art. 1
 1
-La Direction de l'instruction publique accomplit les tâches qui lui sont
-attribuées dans les domaines de la formation et de la culture. *
+La Direction de l'instruction publique accomplit les tâches qui lui sont attribuées dans les domaines de la formation et de la culture. *
 2
 
 Les spécificités linguistiques et culturelles des populations francophone et
@@ -52,8 +51,7 @@ f
 
 Office de l’enseignement préscolaire et obligatoire, du conseil et de
 l’orientation (OECO),
-Office de l'enseignement secondaire du 2 e degré et de la formation
-professionnelle (OSP),
+Office de l'enseignement secondaire du 2e degré et de la formation professionnelle (OSP),
 Office de l'enseignement supérieur (OENS),
 Office de la culture (OC),
 …
@@ -78,8 +76,7 @@ interne.
 Art. 3
 Ecoles et institutions de formation
 1
-Les écoles et les institutions de formation cantonales sont des unités
-administratives partiellement autonomes.
+Les écoles et les institutions de formation cantonales sont des unités administratives partiellement autonomes.
 2
 
 Leur organisation, leurs tâches et leurs compétences sont déterminées par la
@@ -87,9 +84,8 @@ législation.
 Art. 4
 Conférences et commissions
 1
-Les conférences et les commissions instituées en vertu de la législation
-relative à la formation et à la culture sont attribuées à la Direction de
-l'instruction publique. *
+Les conférences et les commissions instituées en vertu de la législation relative à la formation et à la culture sont attribuées à la Direction de l'instruction
+publique. *
 2
 
 Le Conseil-exécutif ou la Direction de l'instruction publique peuvent instituer
@@ -98,24 +94,20 @@ Art. 5
 Conférence de coordination francophone
 1
 La Conférence de coordination francophone est l’organe consultatif pour
-toutes les affaires qui concernent principalement la partie francophone du
-canton. Elle est l’unité administrative francophone au sens de l’article 48,
-alinéa 2 de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois
-et sur la minorité francophone du district bilingue de Bienne (loi sur le statut
-particulier, LStP)1). *
+toutes les affaires qui concernent principalement la partie francophone du can ton. Elle est l’unité administrative francophone au sens de l’article 48, alinéa 2
+de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
+minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
+LStP)1). *
 2
 
-Elle se compose de représentants et de représentantes du Secrétariat
-général et des offices.
+Elle se compose de représentants et de représentantes du Secrétariat général et des offices.
 
 3 Conduite
 Art. 6
 Directeur ou directrice
 1
-Le directeur ou la directrice est à la tête de la Direction et prend toutes les
-décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
-pas été déléguée au Secrétariat général, à un office ou à une autre unité
-administrative par la législation. *
+Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
+pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation. *
 
 1)
 
@@ -135,8 +127,7 @@ c
 
 le comité directeur,
 la Conférence de coordination francophone,
-la subdivision du Secrétariat général et des offices en états-majors, en
-domaines, en sections et en sous-sections,
+la subdivision du Secrétariat général et des offices en états-majors, en domaines, en sections et en sous-sections,
 d
 les tâches et les compétences des organes consultatifs,
 e
@@ -160,23 +151,18 @@ Art. 7
 Secrétaire général ou secrétaire générale, chefs et cheffes d'office
 1
 Le secrétaire général ou la secrétaire générale ainsi que les chefs et les
-cheffes d'office dirigent leur unité administrative et pourvoient à
-l'accomplissement des tâches relevant de leur domaine d'activité. Ils
-collaborent avec les autres unités administratives de la Direction et de
-l'administration ainsi qu'avec les services externes à celle-ci.
+cheffes d'office dirigent leur unité administrative et pourvoient à l'accomplissement des tâches relevant de leur domaine d'activité. Ils collaborent avec les
+autres unités administratives de la Direction et de l'administration ainsi qu'avec
+les services externes à celle-ci.
 2
 
-Le secrétaire général ou la secrétaire générale est habilitée à donner des
-instructions aux chefs et aux cheffes d’office. *
+Le secrétaire général ou la secrétaire générale est habilitée à donner des instructions aux chefs et aux cheffes d’office. *
 3
 
 Le secrétaire général ou la secrétaire générale et les chefs et cheffes d’office
-fixent par écrit les tâches, les compétences et la responsabilité des
-collaborateurs et des collaboratrices qui leur sont directement subordonnés et
-définissent l’organisation et la marche des affaires de leur unité administrative
+fixent par écrit les tâches, les compétences et la responsabilité des collaborateurs et des collaboratrices qui leur sont directement subordonnés et définissent l’organisation et la marche des affaires de leur unité administrative
 dans un règlement, pour autant que les dispositions édictées par le directeur
-ou la directrice en matière d’organisation et de gestion nécessitent d’être
-complétées. Les présentes dispositions s’appliquent par analogie aux chefs et
+ou la directrice en matière d’organisation et de gestion nécessitent d’être complétées. Les présentes dispositions s’appliquent par analogie aux chefs et
 cheffes d’état-major, de domaine, de section et de sous-section. *
 
 152.221.181
@@ -189,10 +175,7 @@ Secrétaire général adjoint ou secrétaire générale adjointe de
 langue française
 1
 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue
-française est responsable de la coordination francophone et pourvoit à
-l'accomplissement des tâches dans ce domaine. Il ou elle collabore avec les
-unités administratives de la Direction et de l'administration ainsi qu'avec les
-services externes à celle-ci.
+française est responsable de la coordination francophone et pourvoit à l'accomplissement des tâches dans ce domaine. Il ou elle collabore avec les unités administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci.
 2
 
 Le secrétaire général adjoint ou la secrétaire générale adjointe de langue
@@ -223,17 +206,12 @@ coordonne l'activité des offices, leur assigne les dossiers, désigne l'office
 responsable des travaux intéressant plusieurs offices et traite les dossiers
 qui ne relèvent de la compétence d'aucun d'entre eux ou d'aucune autre
 unité administrative;
-surveille la préparation des affaires parlementaires et pourvoit à leur
-exécution;
-assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat et les
-Directions et s'occupe de l'établissement des corapports en collaboration
+surveille la préparation des affaires parlementaires et pourvoit à leur exécution;
+assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat et les Directions et s'occupe de l'établissement des corapports en collaboration
 avec les offices;
-fournit, en collaboration avec les autres unités administratives
-compétentes pour l'ensemble du canton, un soutien dans les domaines de
-la communication, de l'égalité, des processus relatifs aux finances et au
-controlling, de la gestion des ressources humaines, de la gestion des
-locaux, des relations extérieures du canton ainsi que dans les questions
-générales de planification et d'organisation de la Direction;
+fournit, en collaboration avec les autres unités administratives compétentes pour l'ensemble du canton, un soutien dans les domaines de la
+communication, de l'égalité, des processus relatifs aux finances et au
+controlling, de la gestion des ressources humaines, de la gestion des locaux, des relations extérieures du canton ainsi que dans les questions générales de planification et d'organisation de la Direction;
 ...
 assure le conseil juridique de la Direction et des offices qui ne disposent
 pas de leur propre service juridique;
@@ -249,9 +227,8 @@ Direction, représente ceux-ci dans les affaires relevant de la Direction de
 l’instruction publique devant les tribunaux et devant les autorités de justice
 administrative cantonales et fédérales, et prépare en collaboration avec
 les services concernés les décisions de la Direction sur les prétentions
-contestées qui sont dirigées contre le canton et concernent des
-dommages-intérêts ou une indemnité à titre de réparation morale (art. 104
-de la loi du 16 septembre 2004 sur le personnel, LPers1));
+contestées qui sont dirigées contre le canton et concernent des dommages-intérêts ou une indemnité à titre de réparation morale (art. 104 de
+la loi du 16 septembre 2004 sur le personnel, LPers1));
 k
 assure le service de traduction;
 l * prépare la représentation du canton au sein des organismes chargés de
@@ -276,10 +253,9 @@ u* …
 v* …
 w* …
 2
-Il administre les conventions de prestations conclues avec le Centre
-interrégional de perfectionnement de Tramelan et assure le controlling. Il
-administre la Caisse d'assurance du corps enseignant bernois ainsi que la
-participation du canton dans la société Schulverlag plus AG. *
+Il administre les conventions de prestations conclues avec le Centre interré gional de perfectionnement de Tramelan et assure le controlling. Il administre
+la Caisse d'assurance du corps enseignant bernois ainsi que la participation du
+canton dans la société Schulverlag plus AG. *
 
 1)
 
@@ -294,8 +270,7 @@ Art. 10
 Office de l’enseignement préscolaire et obligatoire, du conseil et
 de l’orientation (OECO) *
 1
-L’Office de l’enseignement préscolaire et obligatoire, du conseil et de
-l’orientation *
+L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation *
 a
 
 est responsable de l'exécution des tâches attribuées à la Direction de
@@ -306,27 +281,22 @@ assure la surveillance des jardins d'enfants et des établissements de la
 scolarité obligatoire;
 c
 est responsable de l'élaboration des plans d'études et veille à ce que
-l'éventail de moyens d'enseignement appropriés soit suffisant pour les
-jardins d'enfants et les établissements de la scolarité obligatoire;
+l'éventail de moyens d'enseignement appropriés soit suffisant pour les jardins d'enfants et les établissements de la scolarité obligatoire;
 d * est responsable de l'exécution des tâches attribuées à la Direction de
 l'instruction publique dans le domaine de l'encouragement des écoles de
 musique;
 e * dirige les services psychologiques pour enfants,
-f
-surveille l'enseignement gymnasial de 9e année,
+f* …
 g * assure la gestion de l’école pour enfants hospitalisés de l’Hôpital de l’Ile.
 2
 Il administre la convention de prestations conclue avec l’Ecole cantonale de
 langue française. *
 3
 
-Les inspections scolaires et les services psychologiques pour enfants sont
-organisés régionalement. *
-Office de l'enseignement secondaire du 2e degré et de la
-formation professionnelle (OSP)
+Les inspections scolaires et les services psychologiques pour enfants sont organisés régionalement. *
+Office de l'enseignement secondaire du 2e degré et de la formation professionnelle (OSP)
 1
-L'Office de l'enseignement secondaire du 2e degré et de la formation
-professionnelle
+L'Office de l'enseignement secondaire du 2 e degré et de la formation professionnelle
 Art. 11
 
 a*
@@ -335,13 +305,11 @@ b*
 
 est responsable de l’exécution des tâches attribuées à la Direction de
 l’instruction publique dans le domaine de la formation en école moyenne,
-de la formation professionnelle initiale, de la formation professionnelle
-supérieure, de la formation continue et de l’orientation professionnelle;
-développe, organise et surveille les écoles moyennes, la formation
-professionnelle initiale, la formation professionnelle supérieure, la
-formation continue et l’orientation professionnelle conformément aux
-prescriptions intercantonales et dans les conditions définies par la
-Confédération et le canton;
+de la formation professionnelle initiale, de la formation professionnelle supérieure, de la formation continue et de l’orientation professionnelle;
+développe, organise et surveille les écoles moyennes, la formation professionnelle initiale, la formation professionnelle supérieure, la formation
+continue et l’orientation professionnelle conformément aux prescriptions
+intercantonales et dans les conditions définies par la Confédération et le
+canton;
 
 7
 
@@ -351,8 +319,7 @@ c*
 
 entretient, dans le cadre de son domaine d’activité, une collaboration avec
 les organisations du monde du travail et les services compétents d’autres
-cantons, de la Conférence suisse des directeurs cantonaux de
-l’instruction publique et de la Confédération;
+cantons, de la Conférence suisse des directeurs cantonaux de l’instruction publique et de la Confédération;
 d * s’occupe des secrétariats du Conseil pour la formation professionnelle, de
 la Commission gymnase – haute école, de la Commission cantonale de
 maturité, de la Commission cantonale de maturité professionnelle et de la
@@ -362,11 +329,10 @@ dans son domaine d’activité;
 f* …
 2
 Il administre les conventions de prestations et les contrats de prestations
-conclus avec les écoles et les institutions qui proposent principalement un
-enseignement général au degré secondaire II ou des offres dans le domaine
-de la formation professionnelle initiale, de la formation professionnelle
-supérieure ou de la formation continue, ainsi qu’avec la branche générale de la
-Swiss Jazz School et assure le controlling. *
+conclus avec les écoles et les institutions qui proposent principalement un enseignement général au degré secondaire II ou des offres dans le domaine de la
+formation professionnelle initiale, de la formation professionnelle supérieure ou
+de la formation continue, ainsi qu’avec la branche générale de la Swiss Jazz
+School et assure le controlling. *
 3
 
 …*
@@ -384,15 +350,12 @@ pédagogique;
 b * exerce la surveillance de l’Université, des hautes écoles spécialisées et
 des hautes écoles pédagogiques;
 c
-conseille et informe les étudiants et les étudiantes ainsi que le corps
-enseignant des hautes écoles;
+conseille et informe les étudiants et les étudiantes ainsi que le corps enseignant des hautes écoles;
 d* …
 e* …
 f
-développe, en collaboration avec les institutions et les unités
-administratives concernées, des concepts de politique des hautes écoles
-en vue d'obtenir un système d'enseignement supérieur intégré et
-internationalement reconnu.
+développe, en collaboration avec les institutions et les unités administratives concernées, des concepts de politique des hautes écoles en vue
+d'obtenir un système d'enseignement supérieur intégré et internationalement reconnu.
 2
 Il administre les hautes écoles cantonales et intercantonales et assure le
 controlling. *
@@ -411,17 +374,14 @@ est responsable de l’exécution des tâches attribuées à la Direction de
 l’instruction publique dans le domaine de la culture;
 b
 soutient les institutions culturelles et développe les activités culturelles
-dans les conditions définies par la législation sur l’encouragement des
-activités culturelles;
+dans les conditions définies par la législation sur l’encouragement des activités culturelles;
 c
-assume les tâches qui lui sont assignées dans le domaine de la
-sauvegarde du patrimoine culturel;
+assume les tâches qui lui sont assignées dans le domaine de la sauvegarde du patrimoine culturel;
 d
 constitue la documentation relative aux biens culturels à protéger en vertu
 des législations fédérale et cantonale.
 2
-Il administre les contrats de prestations conclus avec les institutions
-culturelles et assure le controlling.
+Il administre les contrats de prestations conclus avec les institutions culturelles et assure le controlling.
 Art. 14 *
 
 …
@@ -446,19 +406,16 @@ des communes ainsi qu'au corps enseignant et au personnel des écoles
 moyennes et des écoles et institutions de la formation professionnelle,
 pour autant que cette tâche ne soit pas déléguée à un autre office ou à
 une autre unité administrative;
-est responsable des autres prestations intéressant le personnel, pour
-autant que cette tâche ne soit pas déléguée à un autre office ou à une
-autre unité administrative;
+est responsable des autres prestations intéressant le personnel, pour autant que cette tâche ne soit pas déléguée à un autre office ou à une autre
+unité administrative;
 est responsable de la répartition des charges pour les traitements du
 corps enseignant;
 gère les finances et la comptabilité des offices et du Secrétariat général,
 pour autant que cette tâche ne soit pas déléguée à un autre office ou à
 une autre unité administrative;
-coordonne la clôture des comptes annuelle de la Direction et veille à
-l'établissement correct de la comptabilité;
+coordonne la clôture des comptes annuelle de la Direction et veille à l'établissement correct de la comptabilité;
 est responsable de l'infrastructure et de la logistique, pour autant que
-cette tâche ne soit pas déléguée à un autre office ou à une autre unité
-administrative.
+cette tâche ne soit pas déléguée à un autre office ou à une autre unité administrative.
 
 9
 
@@ -474,8 +431,7 @@ c*
 
 le secrétaire général ou la secrétaire générale,
 deux secrétaires généraux adjoints ou secrétaires générales adjointes,
-un secrétaire général adjoint francophone ou une secrétaire générale
-adjointe francophone,
+un secrétaire général adjoint francophone ou une secrétaire générale adjointe francophone,
 d * cinq chefs ou cheffes d'office.
 2
 Le directeur ou la directrice précise les autres postes de cadre, dont au moins
@@ -489,8 +445,7 @@ langue maternelle française. *
 Art. 17
 Transmission des affaires en suspens
 1
-Les affaires en suspens sont prises en charge par la nouvelle unité
-administrative compétente.
+Les affaires en suspens sont prises en charge par la nouvelle unité administrative compétente.
 Art. 18
 Modification d'actes législatifs
 1
@@ -514,10 +469,8 @@ Chancellerie d'Etat (Ordonnance d'organisation CHA, OO CHA) 1)
 Ordonnance du 26 juin 1996 sur les traitements (OTr)2)
 Ordonnance du 22 février 1995 fixant les émoluments de l'administration
 cantonale (ordonnance sur les émoluments; OEmo)3)
-Ordonnance du 6 juillet 1988 concernant l'encouragement des
-bibliothèques scolaires et des bibliothèques communales4)
-Ordonnance du 29 juin 1994 concernant l'organisation de l'Ecole
-cantonale de langue française de Berne5)
+Ordonnance du 6 juillet 1988 concernant l'encouragement des bibliothèques scolaires et des bibliothèques communales4)
+Ordonnance du 29 juin 1994 concernant l'organisation de l'Ecole cantonale de langue française de Berne5)
 Ordonnance du 23 mai 2001 sur les écolages 6)
 RSB 152.211
 RSB 153.311.1
@@ -547,24 +500,20 @@ Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.
 10
 
 Ordonnance du 16 septembre 1992 concernant la formation, les examens
-et le diplôme des maîtres et maîtresses de branches économiques
-(magister rerum politicarum)1)
+et le diplôme des maîtres et maîtresses de branches économiques (magister rerum politicarum)1)
 Ordonnance du 30 avril 1997 sur la constitution du corps enseignant des
-institutions de formation du personnel enseignant et des écoles de
-maturité implantées dans des écoles normales cantonales 2)
+institutions de formation du personnel enseignant et des écoles de maturité implantées dans des écoles normales cantonales2)
 Ne concerne que le texte allemand
 Ordonnance du 20 décembre 1973 concernant le perfectionnement du
 corps enseignant3)
 Ordonnance du 7 janvier 1976 concernant les commissions chargées du
-perfectionnement du corps enseignant et les centres de
-perfectionnement4)
+perfectionnement du corps enseignant et les centres de perfectionnement4)
 Ordonnance du 30 janvier 1985 sur les jardins d'enfants5)
 Ordonnance du 4 août 1993 sur l'école obligatoire (OEO)6)
 Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) 7)
 Ordonnance du 19 septembre 1990 sur l'Ecole du degré diplôme 8)
 Ordonnance du 19 août 1992 sur l'aide à la formation des adultes 9)
-Ordonnance du 25 octobre 2000 sur la formation et l'orientation
-professionnelles (OFOP)10)
+Ordonnance du 25 octobre 2000 sur la formation et l'orientation professionnelles (OFOP)10)
 Ordonnance exploratoire du 29 août 2001 sur le bonus et malus dans la
 Nouvelle gestion publique des écoles professionnelles11)
 Ordonnance du 15 janvier 1997 sur la commission de gestion du CIP
@@ -573,8 +522,7 @@ Ordonnance du 15 janvier 1997 sur la commission de gestion du CIP
 Abrogée par O du 13. 4. 2005 sur la Haute école pédagogique germanophone (OHEP); RSB
 436.911
 2)
-Abrogée par O du 30. 6. 2004 sur l'organisation et les tâches de la Direction de l'instruction
-publique; RSB 152.221.181; ROB 04–55
+Abrogée par O du 30. 6. 2004 sur l'organisation et les tâches de la Direction de l'instruction publique; RSB 152.221.181; ROB 04–55
 3)
 Abrogée par modification du 15. 6. 2005 de l'O sur le statut du personnel enseignant (OSE),
 RSB 430.251.0; ROB 05–61
@@ -590,11 +538,9 @@ Abrogée par O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
 8)
 Abrogée, actuellement O du 7. 11. 2007 sur les écoles moyennes (OEM); RSB 433.121
 9)
-Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et
-l'orientation professionnelle (OFOP), RSB 435.111
+Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orienta tion professionnelle (OFOP), RSB 435.111
 10)
-Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et
-l'orientation professionnelle (OFOP), RSB 435.111
+Abrogée par O du 9. 11. 2005 sur la formation professionnelle, la formation continue et l'orienta tion professionnelle (OFOP), RSB 435.111
 11)
 n'est plus valable (jusqu' au 31. 12. 2005)
 12)
@@ -608,15 +554,13 @@ Abrogée par L du 9. 4. 2003 sur le Centre interrégional de perfectionnement (L
 20. Ordonnance du 6 juillet 1988 concernant l'octroi de subsides de formation
 (Ordonnance sur les bourses)4)
 21. Règlement du 3 novembre 1931 de la «Fondation de Harries» 5)
-22. Ordonnance du 22 août 2001 sur la péréquation financière et la
-compensation des charges (OPFC)6)
+22. Ordonnance du 22 août 2001 sur la péréquation financière et la compensation des charges (OPFC)6)
 23. Ordonnance cantonale du 29 octobre 1997 sur les forêts (OCFo) 7)
 Art. 19
 Abrogation d'un acte législatif
 1
-L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Direction de l'instruction publique (ordonnance d'organisation INS, OO INS;
-RSB 152.221.181) est abrogée.
+L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de l'instruction publique (ordonnance d'organisation INS, OO INS; RSB
+152.221.181) est abrogée.
 Art. 20
 Entrée en vigueur
 1
@@ -692,8 +636,7 @@ Décision
 25.05.2011
 25.05.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2003
 01.01.2004
 01.01.2004
@@ -888,10 +831,10 @@ Décision
 25.05.2011
 25.05.2011
 10.01.2013
+15.02.2017
 
 152.221.181
-Entrée en
-vigueur
+Entrée en vigueur
 31.07.2015
 01.06.2011
 01.06.2011
@@ -910,6 +853,7 @@ vigueur
 01.06.2011
 01.06.2011
 01.08.2013
+01.08.2017
 
 Elément
 
@@ -935,6 +879,7 @@ Art. 16 al. 1, c
 Art. 16 al. 2
 Art. 16 al. 3
 Art. 10 al. 1, g
+Art. 10 al. 1, f
 
 abrogé
 modifié
@@ -954,6 +899,7 @@ modifié
 modifié
 abrogé
 introduit
+abrogé
 
 11-53
 11-53
@@ -973,6 +919,7 @@ introduit
 11-53
 11-53
 13-9
+17-010
 
 152.221.181
 
@@ -1017,13 +964,13 @@ Art. 10
 Art. 10 al. 1
 Art. 10 al. 1, d
 Art. 10 al. 1, e
+Art. 10 al. 1, f
 Art. 10 al. 1, g
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 11 al. 1, a
 Art. 11 al. 1, b
 Art. 11 al. 1, c
-Art. 11 al. 1, d
 
 27.11.2002
 17.09.2003
@@ -1059,16 +1006,15 @@ Art. 11 al. 1, d
 30.06.2004
 25.05.2011
 05.03.2008
+15.02.2017
 10.01.2013
 28.05.2008
 28.05.2008
 25.05.2011
 25.05.2011
 25.05.2011
-07.11.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2003
 01.01.2004
 01.09.2004
@@ -1103,13 +1049,13 @@ vigueur
 01.09.2004
 01.06.2011
 01.05.2008
+01.08.2017
 01.08.2013
 01.08.2008
 01.08.2008
 01.06.2011
 01.06.2011
 01.06.2011
-01.08.2008
 
 Modification
 
@@ -1149,10 +1095,10 @@ titre modifié
 modifié
 modifié
 modifié
+abrogé
 introduit
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -1191,13 +1137,13 @@ modifié
 04-55
 11-53
 08-32
+17-010
 13-9
 08-63
 08-63
 11-53
 11-53
 11-53
-08-9
 
 15
 
@@ -1207,6 +1153,7 @@ Elément
 
 Décision
 
+Art. 11 al. 1, d
 Art. 11 al. 1, e
 Art. 11 al. 1, f
 Art. 11 al. 2
@@ -1226,6 +1173,7 @@ Art. 16 al. 3
 Annexe 1
 Annexe 1
 
+07.11.2007
 25.05.2011
 09.11.2005
 25.05.2011
@@ -1245,8 +1193,8 @@ Annexe 1
 17.09.2003
 30.06.2004
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.08.2008
 01.06.2011
 01.01.2006
 01.06.2011
@@ -1271,6 +1219,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -1289,6 +1238,7 @@ abrogé
 Contenu modifié
 Contenu modifié
 
+08-9
 11-53
 05-136
 11-53
