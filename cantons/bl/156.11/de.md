@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.11"
 title: "Verordnung über Schulvergütungen an den Schulen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/11840/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/11841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3029"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Schulvergütungen an den Schulen des Kantons
 Basel-Landschaft
-Vom 15. März 2005 (Stand 1. August 2015)
+Vom 15. März 2005 (Stand 1. August 2017)
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 1 Allgemeines
@@ -147,26 +147,30 @@ Schulpool, Grösse
 1
 Die Schulträger leisten den Schulen für Tätigkeiten, die zusätzlich zur Unterrichtserteilung erbracht werden, die folgenden Beiträge.
 2
-Die Vergütung für die Kindergärten und Primarschulen beträgt CHF 500 für
-jede Klasse.
+Die Vergütung für die Kindergärten und Primarschulen beträgt CHF 690 für
+jede Klasse. *
 3
 Die Vergütung für die Sekundarstufe I und II beträgt:
 a.
-Sockel CHF 5'000;
-b.
-CHF 700 pro Klasse für Sekundarstufe I;
-c.
-CHF 900 pro Klasse für Sekundarstufe II.
+Sockel
+CHF 5'000;
+b. * pro Klasse für Sekundarstufe I
+CHF 1‘400;
+c. * pro Klasse für Vollzeitschulen an der Sekundarstufe II
+CHF 1‘650;
+*
+d.
+pro Klasse für duale Berufsfachschulen der Sekundarstufe II CHF 1‘150.
 4
 Die Vergütungen können in Entlastungslektionen umgerechnet werden.
 5
 Die jährlichen Entlastungslektionen werden wie folgt angerechnet:
 a.
-für die Primarschule CHF 3'600;
+für die Primarschule
+CHF 3'600;
 b.
-für die Sekundarstufe I CHF 4'500;
-c.
-für die Sekundarstufe II CHF 5'900.
+für die Sekundarstufe I
+CHF 4'500;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -175,6 +179,10 @@ GS 35.0478
 
 156.11
 
+c.
+für die Sekundarstufe II
+CHF 5'900.
+6
 Für präventive und gesundheitsfördernde Massnahmen erhält jede Schule
 der Primarschulstufe, der Sekundarstufe I und II folgende Beträge:
 a.
@@ -182,8 +190,6 @@ bis zu 9 Klassen einen Sockelbetrag von CHF 1'000, ab 10 Klassen einen
 Sockelbetrag von CHF 2'000;
 b.
 pro Klasse den Betrag von CHF 300.
-6
-
 § 10
 Schulpool, Verteilung und Rechenschaft
 1
@@ -207,27 +213,30 @@ auf der Sekundarstufe II wird eine Lektionenentlastungen gewährt.
 2
 Die Entlastung beträgt:
 a.
-für 1 - 9 Klassen 1 Lektion;
+für 1-9 Klassen
+1 Lektion;
 b.
-für 10-29 Klassen 2 Lektionen;
+für 10-29 Klassen
+2 Lektionen;
 c.
-für 30-49 Klassen 3 Lektionen;
+für 30-49 Klassen
+3 Lektionen;
 d.
-für 50-69 Klassen 4 Lektionen;
+für 50-69 Klassen
+4 Lektionen;
 e.
-für 70-89 Klassen 5 Lektionen;
+für 70-89 Klassen
+5 Lektionen;
 f.
-für 90 und mehr Klassen 6 Lektionen.
+für 90 und mehr Klassen
+6 Lektionen.
 3
 Für die Berechnung der Entlastung an den Gymnasien werden die Klassen
 der beiden Semester zusammengezählt.
 4
 Die der Schule zustehenden Mittel für die Aufstellung des Gesamtstundenplans können nach den Ansätzen in § 9 Absatz 4 und den Entlastungslektionen
 gemäss § 12 Absatz 2 dem Schulpool zugeführt werden.
-5
-Für die Aufstellung des Gesamtstundenplanes an den Primarschulen und den
-Kindergärten wird keine besondere Entlastung gewährt. Die Tätigkeit wird mit
-dem Schulpool gemäss § 9 Absatz 2 abgegolten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -235,6 +244,11 @@ GS 35.0478
 5
 
 156.11
+
+Für die Aufstellung des Gesamtstundenplanes an den Primarschulen und den
+Kindergärten wird keine besondere Entlastung gewährt. Die Tätigkeit wird mit
+dem Schulpool gemäss § 9 Absatz 2 abgegolten.
+5
 
 3 Abgeltung anderer Leistungen
 § 13
@@ -266,20 +280,15 @@ Lehrpersonen der Sekundarstufen I und II pro Schuljahr einen Pauschalbeitrag.
 2
 Der Pauschalbeitrag beträgt pro Schuljahr:
 a.
-CHF 200 bei einem Pensum von 51 bis 100%;
+bei einem Pensum von 51 bis 100%
+CHF 200;
 b.
-CHF 100 bei einem Pensum von 15 bis 50%;
+bei einem Pensum von 15 bis 50%
+CHF 100;
 c.
-CHF 50 bei einem Pensum von weniger als 15%.
-3
-Voraussetzungen für die Ausrichtung des Beitrags sind die Einhaltung der
-Mindestanforderungen für den Einsatz privater Geräte, welche durch das Steuergremium Schulinformatik (SGSI) erlassen werden, sowie die Unterzeichnung
-der entsprechenden Weisung.
-§ 15
-Mehrjahrgangsklassenunterricht
-1
-Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen Kleinklassen, werden bei 2-3 Schuljahrgängen 1 Mehrlektion und bei
-4-5 Schuljahrgängen 2 Mehrlektionen vergütet.
+bei einem Pensum von weniger als 15%
+CHF 50.
+
 1) GS 33.0691, SGS 153.15
 
 * Änderungstabellen am Schluss des Erlasses
@@ -290,14 +299,27 @@ GS 35.0478
 
 6
 
-Der Anspruch besteht nur dann, wenn die Klasse aus 14 oder mehr Schülerinnen und Schülern besteht.
-2
+Mitglieder der Schulleitungen der Sekundarstufen I und II erhalten für die
+Nutzung privater Mobilfunkgeräte einen Pauschalbeitrag von CHF 200 pro
+Schuljahr, erstmals für das Schuljahr 2016/17. Davon ausgenommen sind Mitarbeiter und Mitarbeiterinnen, denen der Kanton ein entsprechendes Gerät zur
+Verfügung stellt. *
+3
+Voraussetzungen für die Ausrichtung des Beitrags sind die Einhaltung der
+Mindestanforderungen für den Einsatz privater Geräte, welche durch das Steuergremium Schulinformatik (SGSI) erlassen werden, sowie die Unterzeichnung
+der entsprechenden Weisung.
+2bis
 
+§ 15
+Mehrjahrgangsklassenunterricht
+1
+Für den Unterricht an einer Mehrjahrgangsklasse der Primarschule, ausgenommen Kleinklassen, werden bei 2-3 Schuljahrgängen 1 Mehrlektion und bei
+4-5 Schuljahrgängen 2 Mehrlektionen vergütet.
+2
+Der Anspruch besteht nur dann, wenn die Klasse aus 14 oder mehr Schülerinnen und Schülern besteht.
 § 16
 Betreuung
 1
-*
-...
+... *
 2
 Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
 Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
@@ -321,29 +343,14 @@ im Schuldienst tätig sind, wird entsprechend der Besoldungseinreihung vergütet
 1
 
 § 18
-Referate
 1
 ... *
 2
 ... *
 3
 ... *
-4
-Mitarbeitende des Kantons erhalten keine Vergütung. Teilzeitbeschäftigten im
-kantonalen Dienst, sofern sie nicht im Rahmen ihres Amtsauftrages handeln,
-kann eine solche ausgerichtet werden.
-5
-Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
-Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
 
-4 Weitere Bestimmungen
-§ 19
-Ausgleich
-1
-Für die in dieser Verordnung aufgeführten und gestützt auf diese Verordnung
-zur Anwendung kommenden Beträge gilt die im Personaldekret vom 8. Juni
-20001), Anhang II, aufgeführte Lohntabelle 2005 als 100% Basis.
-1) GS 33.1248, SGS 150.1
+Referate
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -353,27 +360,42 @@ GS 35.0478
 
 156.11
 
+Mitarbeitende des Kantons erhalten keine Vergütung. Teilzeitbeschäftigten im
+kantonalen Dienst, sofern sie nicht im Rahmen ihres Amtsauftrages handeln,
+kann eine solche ausgerichtet werden.
+5
+Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
+Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
+4
+
+4 Weitere Bestimmungen
+§ 19
+Ausgleich
+1
+Für die in dieser Verordnung aufgeführten und gestützt auf diese Verordnung
+zur Anwendung kommenden Beträge gilt die im Personaldekret vom 8. Juni
+20001), Anhang II, aufgeführte Lohntabelle 2005 als 100% Basis.
+2
 Wird die im Personaldekret, Anhang II, aufgeführte Lohntabelle auf den 1. Januar eines Jahres erhöht, erhöhen sich auf den gleichen Zeitpunkt hin auch die
 in dieser Verordnung aufgeführten Beträge um den gleichen Prozentsatz.
-2
-
 § 20
 Schlussbestimmungen
 1
 Aufgehoben werden:
 a.
-die Verordnung vom 14. Januar 19921) über Schulvergütungen an den
+die Verordnung vom 14. Januar 19922) über Schulvergütungen an den
 Volksschulen;
 b.
-die Verordnung vom 7. November 19952) über Schulvergütungen an den
+die Verordnung vom 7. November 19953) über Schulvergütungen an den
 weiterführenden Schulen und den Berufsschulen.
 § 21
 Inkraftreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-1) GS 31.15, SGS 156.14
-2) GS 32.322, SGS 156.11
+1) GS 33.1248, SGS 150.1
+2) GS 31.15, SGS 156.14
+3) GS 32.322, SGS 156.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -524,6 +546,56 @@ eingefügt
 
 GS 2015.044
 
+17.01.2017
+
+01.08.2017
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2017.009
+
+17.01.2017
+
+01.08.2017
+
+§ 9 Abs. 3, lit. b.
+
+geändert
+
+GS 2017.009
+
+17.01.2017
+
+01.08.2017
+
+§ 9 Abs. 3, lit. c.
+
+geändert
+
+GS 2017.009
+
+17.01.2017
+
+01.08.2017
+
+§ 9 Abs. 3, lit. d.
+
+eingefügt
+
+GS 2017.009
+
+04.07.2017
+
+01.08.2017
+
+§ 14a Abs. 2bis
+
+eingefügt
+
+GS 2017.038
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -563,6 +635,46 @@ geändert
 
 GS 37.721
 
+§ 9 Abs. 2
+
+17.01.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.009
+
+§ 9 Abs. 3, lit. b.
+
+17.01.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.009
+
+§ 9 Abs. 3, lit. c.
+
+17.01.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.009
+
+§ 9 Abs. 3, lit. d.
+
+17.01.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.009
+
 § 14a
 
 30.06.2015
@@ -572,6 +684,16 @@ GS 37.721
 eingefügt
 
 GS 2015.044
+
+§ 14a Abs. 2bis
+
+04.07.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.038
 
 § 16 Abs. 1
 
