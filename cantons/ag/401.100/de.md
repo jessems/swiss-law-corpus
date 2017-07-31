@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2299/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.01.2017)
+Vom 17.03.1981 (Stand 01.08.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>3</sup> Für Kinder und Jugendliche mit Aufenthalt im Kanton ist der Unterricht an den öffentlichen Volksschulen unentgeltlich. \*
 
-<sup>4</sup> Für Schülerinnen und Schüler mit Wohnsitz im Kanton ist der Unterricht an öffentlichen Mittelschulen unentgeltlich. Von Schülerinnen und Schülern mit Wohnsitz ausserhalb des Kantons sowie von Studierenden an der aargauischen Maturitätsschule für Erwachsene wird in der Regel ein Schulgeld erhoben. Der Regierungsrat definiert den Wohnsitz. \*
+<sup>4</sup> … \*
 
 ###### § 4 \* Schulpflicht
 
@@ -372,6 +372,18 @@ beschliesst:
 
 <sup>2</sup> Er regelt durch Dekret Inhalt und Dauer der Ausbildung sowie die Leitung und den Betrieb der Schulen.
 
+###### § 33a \* Kostentragung
+
+<sup>1</sup> Für Schülerinnen und Schüler mit Wohnsitz im Kanton ist der Unterricht an öffentlichen Mittelschulen unentgeltlich. Vorbehalten bleiben spezielle Auslagen, namentlich für die Anschaffung von Unterrichtsmaterialien und für die Teilnahme an Exkursionen.
+
+<sup>2</sup> Schülerinnen und Schüler mit ausserkantonalem Wohnsitz zahlen in der Regel ein Schulgeld, dessen Höhe der Regierungsrat nach Massgabe von Lastenausgleichszahlungen durch Verordnung festlegt. Vorbehalten bleiben interkantonale und internationale Schulgeldabkommen. Es gilt die Wohnsitzdefinition des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007[^2].
+
+<sup>3</sup> Studierende in den Lehrgängen der Aargauischen Maturitätsschule für Erwachsene bezahlen ein vom Regierungsrat durch Verordnung auf maximal Fr. 1'000.– pro Semester festgelegtes Studiengeld.
+
+<sup>4</sup> Der Regierungsrat kann für die Belegung des Freifachs Instrumentalunterricht durch Verordnung eine Kostenbeteiligung der Schülerinnen und Schüler festlegen.
+
+<sup>5</sup> Er kann das zuständige Departement ermächtigen, in Härtefällen sämtliche in dieser Bestimmung genannten Schulgelder ganz oder teilweise zu erlassen.
+
 ## 2.5. … \*
 
 ###### § 34 \* …
@@ -406,7 +418,7 @@ beschliesst:
 
 <sup>2</sup> Bei vorsätzlichem unentschuldigtem Fernhalten des Kinds von der Schule bis höchstens drei Schultage werden die Eltern beziehungsweise Pflegeeltern von der Schulpflege gemahnt und im Wiederholungsfall mit einer Busse bestraft.
 
-<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907[^2]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
+<sup>3</sup> Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom 10. Dezember 1907[^3]. Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. \*
 
 ###### § 37a \* Strafkompetenz der Schulpflege; Rechtsmittel
 
@@ -418,7 +430,7 @@ beschliesst:
 
 <sup>4</sup> Gegen den Strafentscheid kann innert 20 Tagen nach Eröffnung bei der Bezirksgerichtspräsidentin beziehungsweise beim Bezirksgerichtspräsidenten als Einzelrichterin beziehungsweise als Einzelrichter schriftlich Beschwerde zum endgültigen Entscheid erhoben werden.
 
-<sup>5</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^3]. \*
+<sup>5</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^4]. \*
 
 ###### § 38 Unterrichtsbesuch; Dispensation; Urlaub \*
 
@@ -519,9 +531,9 @@ beschliesst:
 
 ###### § 48 Kantonalkonferenz
 
-<sup>1</sup> Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement[^4].
+<sup>1</sup> Die Lehrer aller öffentlichen Schulen des Kantons oder ihre Delegierten bilden die Kantonalkonferenz. Sie organisiert und konstituiert sich selbst; ihre Statuten bedürfen der Genehmigung durch das Erziehungsdepartement[^5].
 
-<sup>2</sup> Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes[^5]. Sie hat das Recht der Antragstellung an Erziehungsrat und Erziehungsdepartement[^6].
+<sup>2</sup> Die Kantonalkonferenz befasst sich mit Schulfragen von allgemeiner Bedeutung und begutachtet Schulangelegenheiten zuhanden des Erziehungsrates und des Erziehungsdepartementes[^6]. Sie hat das Recht der Antragstellung an Erziehungsrat und Erziehungsdepartement[^7].
 
 <sup>3</sup> Sie hat das Vorschlagsrecht für die Wahl von vier Mitgliedern des Erziehungsrates.
 
@@ -540,7 +552,7 @@ beschliesst:
 - c) wiederholt durch ihr Verhalten die Sicherstellung des ordentlichen Schulbetriebs ernsthaft gefährdet haben;
 - d) sonst offensichtlich unfähig sind, genügenden Unterricht zu erteilen.
 
-<sup>2</sup> Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine Weitermeldung gemäss Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^7] notwendig erscheint.
+<sup>2</sup> Das zuständige Departement erlässt eine beschwerdefähige Verfügung, wenn eine Weitermeldung gemäss Art. 12<sup>bis</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993[^8] notwendig erscheint.
 
 ###### § 50b \* …
 
@@ -574,7 +586,7 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat legt den Rahmen fest, innerhalb dessen die Gemeinden untereinander das Schulgeld vereinbaren können. Für die Fälle, in denen sich die Gemeinden nicht einigen können, regelt der Regierungsrat die Höhe der Schulgelder. Diese decken in der Regel die Vollkosten, mindestens jedoch die zusätzlichen Kosten im Einzelfall, die durch den Schulbesuch entstehen. \*
 
-<sup>5</sup> Schulen der Primarschulstufe können durch Beschluss des Grossen Rates aufgehoben werden, wenn die Schülerzahl dauernd weniger als zwölf beträgt. \*
+<sup>5</sup> Schulen der Primarschulstufe können durch Beschluss des Grossen Rats aufgehoben werden, wenn die Schülerzahl dauernd weniger als fünfzehn beträgt. \*
 
 ### 4.1.2. Gemeinde
 
@@ -608,7 +620,7 @@ beschliesst:
 
 <sup>2</sup> Der Kreisschulverband übernimmt für seine Schulen die Rechte und Pflichten der beteiligten Gemeinden.
 
-<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^8]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
+<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^9]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
 
 ###### § 56a \* …
 
@@ -634,7 +646,7 @@ beschliesst:
 
 ###### § 58 \* Bewilligung; Nachweis des genügenden Unterrichts
 
-<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^9]. \*
+<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^10]. \*
 
 <sup>2</sup> Der Regierungsrat legt zur Sicherung einer den öffentlichen Schulen gleichwertigen Ausbildung die Bewilligungsvoraussetzungen fest. Die jeweilige Trägerschaft einer Privatschule muss vertrauenswürdig sein und Gewähr dafür bieten, dass die Schülerinnen und Schüler nicht Einflüssen ausgesetzt werden, die denjenigen Zielen der öffentlichen Schulen zuwiderlaufen, die sich aus der Präambel dieses Gesetzes ergeben.
 
@@ -714,7 +726,7 @@ beschliesst:
 
 <sup>2</sup> Der Grosse Rat legt die Zusammensetzung des Personalaufwands, die Berechnung sowie den Prozentsatz der Beteiligung gemäss Absatz 1 fest.
 
-<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^10] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
+<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^11] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
 
 <sup>4</sup> Der Kanton kann sich am Personalaufwand der Gemeinden oder Gemeindeverbände für weitere durch die Gesetzgebung vorgesehene Funktionen beteiligen. Der Grosse Rat regelt durch Dekret die Einzelheiten.
 
@@ -826,7 +838,7 @@ beschliesst:
 
 ###### § 79 Zusammensetzung und Wahl
 
-<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^11]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
+<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^12]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
 
 ###### § 80 Aufgaben
 
@@ -862,7 +874,7 @@ beschliesst:
 
 ###### § 86a \* Berichterstattung
 
-<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^12] unterstellten Personals per Stichtag 1. November.
+<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^13] unterstellten Personals per Stichtag 1. November.
 
 ###### § 87 \* …
 
@@ -892,7 +904,7 @@ beschliesst:
 
 ###### § 90 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^13] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^14].
+<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^14] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^15].
 
 ###### § 90a \* …
 
@@ -928,7 +940,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 27. September 1981.*
 
-*Inkrafttreten: 1. April 1982*[^15]*; §§ 42 und 43: 1. August 1984*[^16]
+*Inkrafttreten: 1. April 1982*[^16]*; §§ 42 und 43: 1. August 1984*[^17]
 
 Bd. 10 S. 529
 
@@ -1174,11 +1186,14 @@ Bd. 10 S. 529
 | 12.01.2016 | 01.08.2016 | § 7 Abs. 4 | aufgehoben | 2016/4-01 |
 | 12.01.2016 | 01.08.2016 | § 12a | eingefügt | 2016/3-17 |
 | 12.01.2016 | 01.08.2016 | § 68a | aufgehoben | 2016/4-01 |
+| 13.09.2016 | 01.08.2017 | § 3 Abs. 4 | aufgehoben | 2017/5-06 |
 | 13.09.2016 | 01.01.2017 | § 7 Abs. 2 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.08.2017 | § 33a | eingefügt | 2017/5-06 |
 | 13.09.2016 | 01.01.2017 | Titel 3. | geändert | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 51 | Titel geändert | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 51 Abs. 1 | geändert | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 51 Abs. 2 | geändert | 2016/7-07 |
+| 13.09.2016 | 01.08.2017 | § 52 Abs. 5 | geändert | 2017/5-05 |
 | 13.09.2016 | 01.01.2017 | § 57 Abs. 2 | geändert | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 77 Abs. 1 | aufgehoben | 2016/7-07 |
 | 13.09.2016 | 01.01.2017 | § 77 Abs. 2 | aufgehoben | 2016/7-07 |
@@ -1202,6 +1217,7 @@ Bd. 10 S. 529
 | § 2 Abs. 1, lit. d) | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | § 3 Abs. 3 | 22.06.2004 | 01.08.2005 | geändert | 2005 S. 193 |
 | § 3 Abs. 4 | 22.06.2004 | 01.08.2005 | eingefügt | 2005 S. 193 |
+| § 3 Abs. 4 | 13.09.2016 | 01.08.2017 | aufgehoben | 2017/5-06 |
 | § 4 | 17.03.1998 | 01.08.1998 | totalrevidiert | 1998 S. 175 |
 | § 4 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 4 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
@@ -1294,6 +1310,7 @@ Bd. 10 S. 529
 | § 29 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 132 |
 | § 29 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 29a | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 132 |
+| § 33a | 13.09.2016 | 01.08.2017 | eingefügt | 2017/5-06 |
 | Titel 2.5. | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | § 34 | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | Titel 3. | 13.09.2016 | 01.01.2017 | geändert | 2016/7-07 |
@@ -1344,6 +1361,7 @@ Bd. 10 S. 529
 | § 52 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 52 Abs. 4 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 52 Abs. 5 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 52 Abs. 5 | 13.09.2016 | 01.08.2017 | geändert | 2017/5-05 |
 | § 53 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 54 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 54 Abs. 2<sup>bis</sup> | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
@@ -1445,18 +1463,19 @@ Bd. 10 S. 529
 | § 91 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 
 [^1]: Vorzeitige Inkraftsetzung auf den 1. Dezember 2003 mit RRB vom 15. Oktober 2003 (AGS 2003 S. 250).
-[^2]: SR 210
-[^3]: SR 311.0
-[^4]: Heute: Departement Bildung, Kultur und Sport
+[^2]: SAR 400.300
+[^3]: SR 210
+[^4]: SR 311.0
 [^5]: Heute: Departement Bildung, Kultur und Sport
 [^6]: Heute: Departement Bildung, Kultur und Sport
-[^7]: SAR 400.700
-[^8]: SAR 171.100
-[^9]: SAR 428.500
-[^10]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
-[^11]: Heute: Departement Bildung, Kultur und Sport
-[^12]: SAR 411.200
-[^13]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-[^14]: AGS Bd. 1 S. 87
-[^15]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
-[^16]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
+[^7]: Heute: Departement Bildung, Kultur und Sport
+[^8]: SAR 400.700
+[^9]: SAR 171.100
+[^10]: SAR 428.500
+[^11]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+[^12]: Heute: Departement Bildung, Kultur und Sport
+[^13]: SAR 411.200
+[^14]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
+[^15]: AGS Bd. 1 S. 87
+[^16]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
+[^17]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
