@@ -3,219 +3,151 @@ jurisdiction: "SH"
 number: "411.001"
 title: "Verordnung des Erziehungsrates betreffend die Kindergärten"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/73002/de"
+version: "2017-08-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.001/versions/1325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14439"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.001
 
-Verordnung des Erziehungsrates
-betreffend die Kindergärten
+Verordnung des Erziehungsrates betreffend die Kindergärten
+
 (Kindergartenverordnung)
-vom 24. Oktober 1985
+
+Vom 24.10.1985 (Stand 01.08.2017)
 
 Der Erziehungsrat des Kantons Schaffhausen,
-gestützt auf Art. 20 Abs. 2 und Art. 70 Abs. 1 des Schulgesetzes
-1)
-vom 27. April 1981 ,
-verordnet:
 
-I.
+gestützt auf Art. 20 Abs. 2 und Art. 70 Abs. 1 des Schulgesetzes vom 27. April 1981[^1],
 
-Allgemeines
+beschliesst:
 
-§ 1
-Diese Verordnung gilt für alle nach Schulgesetz und -dekret ge- Geltungsbereich
-führten öffentlichen Kindergärten.
-§ 2
-1 Im Sinne von Art. 28 des Schulgesetzes 1) unterstützt der Kinder- Aufgabe und
-garten die Eltern in der Erfüllung der Erziehungsaufgaben: er för- Auftrag
-dert die seelische, körperliche und geistige Entwicklung der Kinder
-und bereitet sie auf das Zusammenleben in der Schulgemeinschaft
-vor, ohne das Arbeitsprogramm des Primarschulunterrichts vorwegzunehmen.
-2 Die Erziehungs- und Bildungsarbeit im Kindergarten richtet sich
-nach dem entsprechenden Rahmenplan des Erziehungsrates.
+# 1 Allgemeines
 
-Amtsblatt 1985, S. 993; Rechtsbuch 1964, Nr. 69.
-Schaffhauser Rechtsbuch 1997
+###### § 1 Geltungsbereich
 
-1/2015
+<sup>1</sup> Diese Verordnung gilt für alle nach Schulgesetz und ‑dekret geführten öffentlichen Kindergärten.
 
-1
+###### § 2 Aufgabe und Auftrag
 
-411.001
+<sup>1</sup> Im Sinne von Art. 28 des Schulgesetzes[^2] unterstützt der Kindergarten die Eltern in der Erfüllung der Erziehungsaufgaben: er fördert die seelische, körperliche und geistige Entwicklung der Kinder und bereitet sie auf das Zusammenleben in der Schulgemeinschaft vor, ohne das Arbeitsprogramm des Primarschulunterrichts vorwegzunehmen.
 
-Eintritt
+<sup>2</sup> Die Erziehungs- und Bildungsarbeit im Kindergarten richtet sich nach dem entsprechenden Rahmenplan des Erziehungsrates.
 
-15)
+# 2 Kindergartenbesuch
 
-Besuchspflicht,
-Absenzen,
-Urlaube
+###### § 3 \* …
 
-Besondere
-Förderung
+###### § 4 Eintritt \*
 
-2
+<sup>1</sup> … \*
 
-Kindergartenverordnung
+<sup>2</sup> Die Schulbehörde bzw. Schulleitung kann, auf begründetes Gesuch der Erziehungsberechtigten, den Eintritt in den Kindergarten und damit den Beginn der Schulpflicht um ein Jahr aufschieben. Nach Eintritt in den Kindergarten ist, auf begründeten Antrag der Lehrperson oder der Erziehungsberechtigten, bis zum Ende des ersten Schulquartals ein Aufschub möglich. \*
 
-II.
+<sup>3</sup> Ein Kind, das infolge mangelnder Schulreife von der Primarschule zurückgestellt worden ist, hat Anspruch auf eine Wiederaufnahme im Kindergarten, sofern nicht andere Massnahmen angezeigt sind.
 
-Kindergartenbesuch
+###### § 5 Besuchspflicht, Absenzen, Urlaube
 
-§ 3
+<sup>1</sup> Die Erziehungsberechtigten sind für den regelmässigen Kindergartenbesuch des Kindes verantwortlich.
 
-14)
+<sup>2</sup> Erkrankungen oder andere Gründe, welche das Kind am Kindergartenbesuch hindern, sind der Kindergärtnerin sofort mitzuteilen. Auf das Absenzen- und Urlaubswesen im obligatorischen Kindergartenjahr[^3] findet gemäss Art. 25 Abs. 3 des Schulgesetzes die Schulordnung der Primar- und Orientierungsschulen sinngemäss Anwendung. \*
 
-§ 4
-1 … 14)
-2 Die Schulbehörde kann, auf begründetes Gesuch der Erziehungsberechtigten, den Eintritt in den Kindergarten und damit den
-Beginn der Schulpflicht um ein Jahr aufschieben. Nach Eintritt in
-den Kindergarten ist, auf begründeten Antrag der Lehrperson oder
-der Erziehungsberechtigten, bis zum Ende des ersten Schulquar15)
-tals ein Aufschub möglich.
-3 Ein Kind, das infolge mangelnder Schulreife von der Primarschule
-zurückgestellt worden ist, hat Anspruch auf eine Wiederaufnahme
-im Kindergarten, sofern nicht andere Massnahmen angezeigt sind.
-§ 5
-1 Die Erziehungsberechtigten sind für den regelmässigen Kindergartenbesuch des Kindes verantwortlich.
-2 Erkrankungen oder andere Gründe, welche das Kind am Kindergartenbesuch hindern, sind der Kindergärtnerin sofort mitzuteilen.
-Auf das Absenzen- und Urlaubswesen im obligatorischen Kinder16)
-gartenjahr
-findet gemäss Art. 25 Abs. 3 des Schulgesetzes die
-Schulordnung der Primar- und Orientierungsschulen sinngemäss
-10)
-Anwendung.
-§ 6
-Die Kinder sind grundsätzlich innerhalb der Kindergartenklasse
-zu fördern.
-2
-Erscheinen für körperlich, geistig oder seelisch behinderte sowie
-verhaltensgestörte, sprachbehinderte oder fremdsprachige Kinder
-fördernde Massnahmen angezeigt, so setzt die Kindergärtnerin die
-Eltern oder die Erziehungsberechtigten und die Kindergartenkommission bzw. die Schulbehörde davon in Kenntnis. Gleichzeitig
-müssen die betreffenden Kinder einer anerkannten Fachstelle
-(Kinderarzt, Schularzt, Erziehungsberatung, Pro Infirmis und andere) gemeldet werden. Die beigezogene Fachstelle beantragt der
-Schulbehörde im Einvernehmen mit den Eltern und der Kindergärtnerin eine bessere Förderungsmöglichkeit.
-3 Die Schulbehörde ordnet im Einvernehmen mit den Erziehungsberechtigten die entsprechende Massnahmen im Rahmen der
-1)
-Sonderschulung gemäss Art. 52 Schulgesetz an.
-1
+###### § 6 Besondere Förderung
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Kinder sind grundsätzlich innerhalb der Kindergartenklasse zu fördern.
 
-Kindergartenverordnung
+<sup>2</sup> Erscheinen für körperlich, geistig oder seelisch behinderte sowie verhaltensgestörte, sprachbehinderte oder fremdsprachige Kinder fördernde Massnahmen angezeigt, so setzt die Kindergärtnerin die Eltern oder die Erziehungsberechtigten und die Kindergartenkommission oder die Schulbehörde bzw. Schulleitung davon in Kenntnis. Gleichzeitig müssen die betreffenden Kinder einer anerkannten Fachstelle (Kinderarzt, Schularzt, Erziehungsberatung, Pro Infirmis und andere) gemeldet werden. Die beigezogene Fachstelle beantragt bei der Schulbehörde bzw. Schulleitung im Einvernehmen mit den Eltern und der Kindergärtnerin eine bessere Förderungsmöglichkeit. \*
 
-411.001
+<sup>3</sup> Die Schulbehörde bzw. Schulleitung ordnet im Einvernehmen mit den Erziehungsberechtigten die entsprechenden Massnahmen im Rahmen der Sonderschulung gemäss Art. 52 Schulgesetz an. \*
 
-III. Organisation
-§ 7
+# 3 Organisation
 
-14)
+###### § 7 \* …
 
-17)
+###### § 8 \* Unterrichtszeit
 
-§ 8
-Die Unterrichtszeit für die Kindergärtnerin ergibt sich aus dem je- Unterrichtszeit
-weils gültigen Regierungsratsbeschluss über die Bewilligungspraxis für die Lektionenzuteilung am Kindergarten und an der Volksschule.
-§ 9
+<sup>1</sup> Die Unterrichtszeit für die Kindergärtnerin ergibt sich aus dem jeweils gültigen Regierungsratsbeschluss über die Bewilligungspraxis für die Lektionenzuteilung am Kindergarten und an der Volksschule.
 
-9)
+###### § 9–10 \* …
 
-§ 10
+# 4 Kindergärtnerinnen
 
-13)
+###### § 11 Arbeitsverhältnis, Rechte und Pflichten
 
-IV. Kindergärtnerinnen
-§ 11
-Das Arbeitsverhältnis, die Rechte und die Pflichten der Kindergärt- ArbeitsverhältRechte und
-nerinnen sind durch die Schulgesetzgebung geregelt. Soweit diese nis,
-Pflichten
-keine besonderen Vorschriften aufstellt, gelten die Bestimmungen
-5)
-des Personalgesetzes sinngemäss auch für die Kindergärtnerinnen.
-§ 12
-3)
-Neben der in § 7 des Schuldekretes näher geregelten Verpflich- Zusammentung zur Zusammenarbeit mit den Eltern obliegt der Kindergärtne- arbeit
-rin namentlich die Orientierung der Erziehungsberechtigten und
-des Schularztes über die Anzeichen mangelnder Schulreife des
-Kindes sowie die Einleitung von Schulreifeabklärungen bei der
-kantonalen Erziehungsberatungsstelle.
-§ 13
+<sup>1</sup> Das Arbeitsverhältnis, die Rechte und die Pflichten der Kindergärtnerinnen sind durch die Schulgesetzgebung geregelt. Soweit diese keine besonderen Vorschriften aufstellt, gelten die Bestimmungen des Personalgesetzes[^4] sinngemäss auch für die Kindergärtnerinnen.
 
-9)
+###### § 12 Zusammenarbeit
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Neben der in § 7 des Schuldekretes[^5] näher geregelten Verpflichtung zur Zusammenarbeit mit den Eltern obliegt der Kindergärtnerin namentlich die Orientierung der Erziehungsberechtigten und des Schularztes über die Anzeichen mangelnder Schulreife des Kindes sowie die Einleitung von Schulreifeabklärungen bei der kantonalen Erziehungsberatungsstelle.
 
-1/2016
+###### § 13 \* …
 
-3
+# 5 Rekurswesen
 
-411.001
+###### § 14 Instanzen, Fristen, Verfahren
 
-Kindergartenverordnung
+<sup>1</sup> Gegen Entscheide der Schulbehörde bzw. Schulleitung im Rahmen dieser Verordnung kann beim Erziehungsrat Rekurs erhoben werden. \*
 
-V. Rekurswesen
+<sup>2</sup> Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in besonders dringlichen Fällen die Schulbehörde bzw. Schulleitung die Frist abkürzt. \*
 
-Instanzen,
-Fristen,
-Verfahren
+<sup>3</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen[^6].
 
-§ 14
-1
-Gegen Entscheide der Schulbehörde im Rahmen dieser Verordnung kann beim Erziehungsrat Rekurs erhoben werden.
-2 Die Frist für sämtliche Rekurse beträgt 20 Tage, sofern nicht in
-besonders dringlichen Fällen die Schulbehörde die Frist abkürzt.
-3 Das Verfahren richtet sich nach den Vorschriften des Gesetzes
-6)
-über den Rechtsschutz in Verwaltungssachen .
+# 6 Schlussbestimmung
 
-VI. Schlussbestimmung
+###### § 15 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Regierungsrat[^7] am 14. April 1986 in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^8] und in die kantonale Gesetzessammlung aufzunehmen.
 
-§ 15
-Diese Verordnung tritt nach Genehmigung durch den Regierungsrat am 14. April 1986 in Kraft. Sie ist im Amtsblatt zu veröffentli7)
-chen und in die kantonale Gesetzessammlung aufzunehmen.
-Vom Regierungsrat genehmigt am 19. November 1985.
+Abl. 1985, S. 993
 
-Fussnoten:
-1)
-3)
-5)
-6)
-7)
-9)
-10)
-13)
-14)
-15)
-16)
-17)
+# Änderungstabelle - Nach Beschluss
 
-4
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.10.1985 | 14.04.1986 | Erlass | Erstfassung | Abl. 1985, S. 993 |
+| 25.06.2003 | 01.08.2003 | § 9 | aufgehoben | Abl. 2003, S. 1077 |
+| 25.06.2003 | 01.08.2003 | § 13 | aufgehoben | Abl. 2003, S. 1077 |
+| 23.06.2004 | 01.08.2004 | § 5 Abs. 2 | geändert | Abl. 2004, S. 935 |
+| 31.05.2006 | 01.08.2006 | § 10 | aufgehoben | Abl. 2006, S. 750 |
+| 25.06.2014 | 01.08.2014 | § 3 | aufgehoben | Abl. 2014, S. 964 |
+| 25.06.2014 | 01.08.2014 | § 4 | Titel geändert | Abl. 2014, S. 964 |
+| 25.06.2014 | 01.08.2014 | § 4 Abs. 1 | aufgehoben | Abl. 2014, S. 964 |
+| 25.06.2014 | 01.08.2014 | § 4 Abs. 2 | geändert | Abl. 2014, S. 964 |
+| 25.06.2014 | 01.08.2014 | § 7 | aufgehoben | Abl. 2014, S. 964 |
+| 24.06.2015 | 01.08.2015 | § 8 | totalrevidiert | Abl. 2015, S. 906 |
+| 24.05.2017 | 01.08.2017 | § 4 Abs. 2 | geändert | Abl. 2017, S. 1007 |
+| 24.05.2017 | 01.08.2017 | § 6 Abs. 2 | geändert | Abl. 2017, S. 1007 |
+| 24.05.2017 | 01.08.2017 | § 6 Abs. 3 | geändert | Abl. 2017, S. 1007 |
+| 24.05.2017 | 01.08.2017 | § 14 Abs. 1 | geändert | Abl. 2017, S. 1007 |
+| 24.05.2017 | 01.08.2017 | § 14 Abs. 2 | geändert | Abl. 2017, S. 1007 |
 
-SHR 410.100.
-SHR 410.110.
-SHR 180.100.
-SHR 172.200.
-Amtsblatt 1985, S. 993.
-Aufgehoben durch ERB vom 25. Juni 2003, in Kraft getreten am
-1. August 2003 (Amtsblatt 2003, S. 1077).
-Fassung gemäss ERB vom 23. Juni 2004, in Kraft getreten am
-1. August 2004 (Amtsblatt 2004, S. 935).
-Aufgehoben durch ERB vom 31. Mai 2006, in Kraft getreten am
-1. August 2006 (Amtsblatt 2006, S. 750).
-Aufgehoben durch ERB vom 25. Juni 2014, in Kraft getreten am
-1. August 2014 (Amtsblatt 2014, S. 964).
-Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am
-1. August 2014 (Amtsblatt 2014, S. 964).
-heute: während der gesamten Kindergartenzeit (vgl. Art. 17 und 17a
-des Schulgesetzes [SHR 410.100]).
-Fassung gemäss ERB vom 24. Juni 2015, in Kraft getreten am
-1. August 2015 (Amtsblatt 2015, S. 906).
+# Änderungstabelle - Nach Artikel
 
-Schaffhauser Rechtsbuch 1997
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.10.1985 | 14.04.1986 | Erstfassung | Abl. 1985, S. 993 |
+| § 3 | 25.06.2014 | 01.08.2014 | aufgehoben | Abl. 2014, S. 964 |
+| § 4 | 25.06.2014 | 01.08.2014 | Titel geändert | Abl. 2014, S. 964 |
+| § 4 Abs. 1 | 25.06.2014 | 01.08.2014 | aufgehoben | Abl. 2014, S. 964 |
+| § 4 Abs. 2 | 25.06.2014 | 01.08.2014 | geändert | Abl. 2014, S. 964 |
+| § 4 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1007 |
+| § 5 Abs. 2 | 23.06.2004 | 01.08.2004 | geändert | Abl. 2004, S. 935 |
+| § 6 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1007 |
+| § 6 Abs. 3 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1007 |
+| § 7 | 25.06.2014 | 01.08.2014 | aufgehoben | Abl. 2014, S. 964 |
+| § 8 | 24.06.2015 | 01.08.2015 | totalrevidiert | Abl. 2015, S. 906 |
+| § 9 | 25.06.2003 | 01.08.2003 | aufgehoben | Abl. 2003, S. 1077 |
+| § 10 | 31.05.2006 | 01.08.2006 | aufgehoben | Abl. 2006, S. 750 |
+| § 13 | 25.06.2003 | 01.08.2003 | aufgehoben | Abl. 2003, S. 1077 |
+| § 14 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1007 |
+| § 14 Abs. 2 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1007 |
+
+[^1]: SHR 410.100.
+[^2]: SHR 410.100.
+[^3]: heute: während der gesamten Kindergartenzeit (vgl. Art. 17 und 17a des Schulgesetzes [SHR 410.100]).
+[^4]: SHR 180.100.
+[^5]: SHR 410.110.
+[^6]: SHR 172.200.
+[^7]: Vom Regierungsrat genehmigt am 19. November 1985.
+[^8]: Amtsblatt 1985, S. 993.
