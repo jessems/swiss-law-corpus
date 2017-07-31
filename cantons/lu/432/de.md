@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "432"
 title: "Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung"
 lang: "de"
-version: "2017-03-01"
-source: "https://www.lexfind.ch/tolv/53702/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/53703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 432
 Verordnung
 zum Gesetz über die Berufsbildung
 und die Weiterbildung
-vom 6. Juni 2006 (Stand 1. März 2017)
+vom 6. Juni 2006 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -593,16 +593,19 @@ Weiterbildung die Schulorte für die einzelnen Berufe fest. Vorbehalten bleiben 
 
 Lernende mit Lehrvertrag haben den Unterricht an jener Berufsfachschule zu besuchen, welcher der Beruf zugewiesen ist. Über Ausnahmen entscheidet im Einzelfall die
 Dienststelle Berufs- und Weiterbildung nach Rücksprache mit den betroffenen Schulleitungen und den Anbietern der Bildung in beruflicher Praxis.
+3
+
+Lernende der Wirtschaftsmittelschulen und der Fachmittelschulen können von der zuständigen Dienststelle einem Schulstandort mit einem entsprechenden Schulangebot zugeteilt werden. *
+
+12
+
+Nr. 432
 
 § 31
 
 Ausserkantonale Lernende
 Die Aufnahme von Lernenden mit ausserkantonalem Lehrbetriebsort an Berufsfachschulen des Kantons Luzern richtet sich nach den interkantonalen Abkommen.
 1
-
-12
-
-Nr. 432
 
 2
 
@@ -993,36 +996,40 @@ Durchführung von Zwischenqualifizierungen in der beruflichen Grundbildung,
 c.
 Durchführung von besonderen Qualifikationsverfahren nach Anordnung der
 Dienststelle Berufs- und Weiterbildung,
-d.
-Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Kommission für Qualifikationsverfahren,
+d. * Antragstellung für die Ernennung von Chefexpertinnen und -experten sowie Expertinnen und Experten zuhanden der kantonalen Prüfungskommission,
 e.
 Sicherstellung der Qualifikation der Expertinnen und Experten,
-f. * Vorbereitung der Geschäfte der kantonalen Kommission für Qualifikationsverfahren.
+f. * Vorbereitung der Geschäfte der kantonalen Prüfungskommission.
+2
+Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen
+übertragen.
 1
 
 Nr. 432
 
 19
 
-2
-
-Der Regierungsrat kann die Führung des Kompetenzzentrums privaten Organisationen
-übertragen.
 3
 
-Das Kompetenzzentrum wird durch die Prüfungsleitung geführt. Diese ist zusammen
-mit dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig. *
+Das Kompetenzzentrum wird von der Prüfungsleitung geführt. Diese ist zusammen mit
+dem Prüfungssekretariat für alle operativen Fragen der Qualifikationsverfahren zuständig. Sie arbeitet mit der Dienststelle Berufs- und Weiterbildung zusammen. *
+4
+
+Die Prüfungsleitung nimmt an den Sitzungen der kantonalen Prüfungskommission und
+des Ausschusses mit beratender Stimme teil. *
 
 § 58
 
-Kantonale Kommission für Qualifikationsverfahren
-Für die Aufsicht über die Qualifikationsverfahren wählt der Regierungsrat eine kantonale Kommission für Qualifikationsverfahren mit maximal 17 Mitgliedern. In der Kommission sind die Organisationen der Arbeitswelt, das Kompetenzzentrum, die Berufsfachschulen und die Dienststelle Berufs- und Weiterbildung vertreten. Der Regierungsrat
-bestimmt den Präsidenten oder die Präsidentin.
+Kantonale Prüfungskommission *
+Für die Überwachung der Qualifikationsverfahren wählt der Regierungsrat eine kantonale Prüfungskommission mit maximal neun Mitgliedern. In der Kommission nehmen
+die Organisationen der Arbeitswelt sowie die Dienststelle Berufs- und Weiterbildung
+Einsitz, Letztere mit je einem Vertreter oder einer Vertreterin der für die Qualifikationsverfahren zuständigen Abteilung und der Berufsfachschulen. Der Vertreter oder die Vertreterin der für die Qualifikationsverfahren zuständigen Abteilung der Dienststelle
+Berufs- und Weiterbildung präsidiert die Kommission. *
 1
 
 2
 
-Die kantonale Kommission für Qualifikationsverfahren
+Die kantonale Prüfungskommission *
 a. * ernennt die Chefexpertinnen und -experten sowie die Expertinnen und Experten,
 b.
 überwacht den ordnungsgemässen Prüfungsablauf,
@@ -1033,14 +1040,15 @@ erstattet dem Bildungs- und Kulturdepartement jährlich Bericht über Ablauf und
 Ergebnis der Qualifikationsverfahren,
 e. * genehmigt jährlich das Prüfungsprogramm.
 3
-Die Kommission für Qualifikationsverfahren wählt aus ihrer Mitte einen Vizepräsidenten oder eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung der Dienststelle Berufs- und Weiterbildung bedarf.
+Die kantonale Prüfungskommission wählt aus ihrer Mitte einen Vizepräsidenten oder
+eine Vizepräsidentin. Sie gibt sich eine Geschäftsordnung, die der Genehmigung des
+Bildungs- und Kulturdepartementes bedarf. *
 
 § 59 *
 
 Ausschuss
-Die Kommission für Qualifikationsverfahren bildet aus ihrer Mitte einen Ausschuss
-mit fünf Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder
-die Kommissionspräsidentin. Die Dienststelle Berufs- und Weiterbildung und das Kompetenzzentrum sind im Ausschuss vertreten.
+Die kantonale Prüfungskommission bildet aus ihrer Mitte einen Ausschuss mit vier
+Mitgliedern. Den Vorsitz des Ausschusses hat der Kommissionspräsident oder die Kommissionspräsidentin. *
 1
 
 2
@@ -1056,22 +1064,22 @@ erfüllt weitere ihm von der Kommission übertragene Aufgaben.
 § 60 *
 
 Dienststelle Berufs- und Weiterbildung
-Die Dienststelle Berufs- und Weiterbildung überwacht den Vollzug der gesetzlichen
-Bestimmungen sowie die Einhaltung der Anordnungen und Weisungen der Kommission
-für Qualifikationsverfahren. Selber erlässt sie Anordnungen und Weisungen für das Qualifikationsverfahren in Allgemeinbildung in der beruflichen Grundbildung. Sie vertritt
-den Kanton im Zusammenhang mit Qualifikationsverfahren gegenüber dem Bund und
-den anderen Kantonen.
+Die Dienststelle Berufs- und Weiterbildung *
+a. * erlässt Anordnungen und Weisungen für das Qualifikationsverfahren in Allgemeinbildung in der beruflichen Grundbildung,
+b. * entscheidet über die Zulassung zum Qualifikationsverfahren,
+c. * vertritt den Kanton im Zusammenhang mit Qualifikationsverfahren unter Einbezug der Prüfungsleitung gegenüber dem Bund und den anderen Kantonen,
 1
 
 20
 
 Nr. 432
 
-2
+d. *
 
+ist zuständig für weitere Entscheide im Zusammenhang mit Qualifikationsverfahren, soweit sie nicht anderen Organen übertragen sind.
+2
 Der Leiter oder die Leiterin der Dienststelle Berufs- und Weiterbildung unterzeichnet
-mit dem Präsidenten oder der Präsidentin der Kommission für Qualifikationsverfahren
-die Fähigkeitszeugnisse und Berufsatteste.
+mit dem Präsidenten oder der Präsidentin der kantonalen Prüfungskommission die Fähigkeitszeugnisse und Berufsatteste. *
 
 § 61
 
@@ -1109,16 +1117,16 @@ Erarbeitung von schriftlichen Arbeiten und bei der Erstellung von Plagiaten, kö
 Qualifikationsverfahren ganz oder teilweise für nicht bestanden erklärt werden.
 1
 
-§ 65
-
-Verwendung der Prüfungsstücke
-Über die Verwendung der Prüfungsstücke bei Qualifikationsverfahren in der beruflichen Grundbildung entscheidet die Kommission für Qualifikationsverfahren. Der oder
-die Kandidatin kann die Prüfungsstücke in der Regel gegen Vergütung des Materialwertes beanspruchen.
-1
-
 Nr. 432
 
 21
+
+§ 65
+
+Verwendung der Prüfungsstücke
+Über die Verwendung der Prüfungsstücke bei Qualifikationsverfahren in der beruflichen Grundbildung entscheidet die kantonale Prüfungskommission. Der Kandidat oder
+die Kandidatin kann die Prüfungsstücke in der Regel gegen Vergütung des Materialwertes beanspruchen. *
+1
 
 6.3 Zusammenarbeit
 § 66
@@ -1129,9 +1137,8 @@ Der Kanton nimmt seine Aufgaben bei den Qualifikationsverfahren in enger Zusamme
 § 67
 
 Übertragung der Qualifikationsverfahren
-Der Regierungsrat kann auf Antrag hin und nach Anhören der kantonalen Kommission
-für Qualifikationsverfahren Organisationen der Arbeitswelt mittels Leistungsauftrag die
-Durchführung der Qualifikationsverfahren in einem oder mehreren Berufen übertragen.
+Der Regierungsrat kann auf Antrag hin und nach Anhören der kantonalen Prüfungskommission Organisationen der Arbeitswelt mittels Leistungsauftrag die Durchführung
+der Qualifikationsverfahren in einem oder mehreren Berufen übertragen. *
 1
 
 2
@@ -1158,6 +1165,12 @@ die Kompetenzen, die ausserhalb üblicher Bildungsgänge durch berufliche oder
 ausserberufliche Praxiserfahrung erworben worden sind, zusammengestellt und
 dokumentiert sind (Selbstevaluation) und
 b. * diese Kompetenzen durch die zuständige Validierungsbehörde institutionell überprüft und anerkannt worden sind (Fremdevaluation).
+3
+Die Gesuchstellerinnen und Gesuchsteller haben sich an den Kosten des Validierungsverfahrens mit 750 Franken zu beteiligen. *
+
+22
+
+Nr. 432
 
 § 69
 
@@ -1172,10 +1185,6 @@ erbringenden Lernleistungen fest.
 3
 
 Für Lernende auf der Sekundarstufe II ist die Nachholbildung kostenlos. *
-
-22
-
-Nr. 432
 
 7 Beratungsangebote *
 7.1 Berufs-, Studien- und Laufbahnberatung *
@@ -1213,6 +1222,10 @@ Die Fachpersonen für Information und Beratung arbeiten mit den Bildungspartnern
 den kantonalen Stellen zusammen.
 1
 
+Nr. 432
+
+23
+
 2
 
 Sie dürfen ohne ausdrückliche Zustimmung der Ratsuchenden keine Beratungs- und
@@ -1229,15 +1242,6 @@ Die Information und Beratung für Lernende in der beruflichen Grundbildung, die 
 
 Erwachsene mit abgeschlossener beruflicher Grundbildung haben für Angebote die
 vom Regierungsrat festgelegten Gebühren10 zu entrichten.
-9
-10
-
-SRL Nr. 38
-Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung
-
-Nr. 432
-
-23
 
 7.2 Schulberatung (schulpsychologische Dienste) *
 § 73a *
@@ -1272,6 +1276,16 @@ um eine Bildungsbewilligung nachzusuchen.
 
 Die Erteilung, die Verweigerung und der Entzug der Bildungsbewilligung richten sich
 sinngemäss nach den §§ 7 und 8 Absatz 1.
+9
+10
+
+SRL Nr. 38
+Beschluss des Regierungsrates über die Gebühren für die Angebote der Berufs- und Studienberatung
+vom 22. März 2005, SRL Nr. 426.
+
+24
+
+Nr. 432
 
 § 75
 
@@ -1291,12 +1305,6 @@ Ausländische Studierende
 Die Dienststelle Berufs- und Weiterbildung kontrolliert, ob die Qualität der Angebote
 von privaten Anbieterinnen, welche ausländische Studierende aufnehmen, die einer Aufenthaltsbewilligung bedürfen, den ausländerrechtlichen Anforderungen genügt. *
 1
-
-vom 22. März 2005, SRL Nr. 426.
-
-24
-
-Nr. 432
 
 2
 
@@ -1330,6 +1338,10 @@ zu führen.
 Private Anbieterinnen, bei welchen Mängeln festgestellt wurden, haben die Kosten des
 Aufsichtsverfahrens und notwendiger Massnahmen zu tragen.
 
+Nr. 432
+
+25
+
 9 Finanzierung
 9.1 Bildungsangebote
 § 78
@@ -1347,10 +1359,6 @@ Teilnehmer,
 b.
 bei Informations- und Beratungsangeboten als Kostenbeitrag an die erbrachten
 Leistungen.
-
-Nr. 432
-
-25
 
 § 79
 
@@ -1390,6 +1398,10 @@ Das Bildungs- und Kulturdepartement kann aus wichtigen Gründen befristet höher
 Pauschalen bewilligen, namentlich wenn wegen Investitionen höhere Betriebskosten
 entstehen.
 
+26
+
+Nr. 432
+
 § 82
 
 Betriebsbeiträge an Kurse für Berufsbildnerinnen und Berufsbildner
@@ -1407,10 +1419,6 @@ höchstens 50 Prozent der Kosten eines Bildungsganges. Die Beiträge sind zuguns
 Absolventinnen und Absolventen mit stipendienrechtlichem Wohnsitz im Kanton Luzern
 einzusetzen. *
 1
-
-26
-
-Nr. 432
 
 2
 
@@ -1442,10 +1450,15 @@ begründeten Einzelfällen kann die Dienststelle Berufs- und Weiterbildung ihnen
 Kosten ganz oder teilweise erlassen.
 3
 
-Die Entschädigung der Kommission für Qualifikationsverfahren und der Prüfungsexpertinnen und -experten wird vom Regierungsrat festgelegt.
+Die Entschädigung der kantonalen Prüfungskommission und der Prüfungsexpertinnen
+und -experten wird vom Regierungsrat festgelegt. *
 4
 
 Kandidatinnen und Kandidaten ohne Lehrvertrag werden das erforderliche Material sowie allfällige zusätzliche Kosten ganz oder teilweise in Rechnung gestellt. Die Bezahlung der Kosten ist Voraussetzung für die Zulassung zum Qualifikationsverfahren.
+
+Nr. 432
+
+27
 
 § 85
 
@@ -1469,8 +1482,6 @@ Die Projektbeiträge an Dritte decken höchstens 60 Prozent der Kosten.
 Für Bildungsangebote, die vom Bund gestützt auf Artikel 73 des Bundesgesetzes über
 die Berufsbildung und die dazugehörigen Vollzugsbestimmungen finanziert werden, gelten bis Ende 2007 die bisherigen kantonalen Finanzierungsregelungen.
 1
-
-Nr. 432
 
 9.2 Gebühren und Schulgelder
 § 87
@@ -1496,17 +1507,11 @@ d.
 Verordnung über die Schule für Gestaltung Luzern vom 13. Mai 199415.
 1
 
-§ 89
-1
-
 11
 12
 13
 14
 15
-
-Inkrafttreten
-Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
 
 SRL Nr. 544
 G 1982 125 (SRL Nr. 425)
@@ -1514,11 +1519,19 @@ G 1983 175 (SRL Nr. 443)
 G 1998 62 (SRL Nr. 411)
 G 1994 69 (SRL Nr. 450)
 
-27
-
 28
 
+§ 89
+1
+
+Inkrafttreten
+Die Verordnung tritt am 1. August 2006 in Kraft. Sie ist zu veröffentlichen.
+
 Nr. 432
+
+Nr. 432
+
+29
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1557,6 +1570,7 @@ Titel 2.5.2
 § 27
 § 28
 § 29
+§ 30 Abs. 3
 § 32 Abs. 3
 § 37 Abs. 2
 § 37 Abs. 3
@@ -1569,19 +1583,18 @@ Titel 2.8
 § 44
 § 52
 § 52 Abs. 2
+§ 57 Abs. 1, d.
+§ 57 Abs. 1, f.
 § 57 Abs. 1, f.
 § 57 Abs. 3
+§ 57 Abs. 3
+§ 57 Abs. 4
+§ 58
+§ 58 Abs. 1
+§ 58 Abs. 2
 § 58 Abs. 2, a.
 § 58 Abs. 2, e.
-§ 59
-§ 60
-§ 62
-§ 68 Abs. 2, b.
-§ 69 Abs. 3
-Titel 7
-Titel 7.1
-§ 71
-Titel 7.2
+§ 58 Abs. 3
 
 Beschlussdatum
 06.06.2006
@@ -1619,6 +1632,7 @@ Beschlussdatum
 13.11.2012
 13.11.2012
 13.11.2012
+27.06.2017
 13.11.2012
 27.09.2011
 27.09.2011
@@ -1631,19 +1645,18 @@ Beschlussdatum
 15.06.2010
 19.06.2009
 02.09.2014
+23.05.2017
+19.06.2009
+23.05.2017
+19.06.2009
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
 19.06.2009
 19.06.2009
-19.06.2009
-19.06.2009
-19.06.2009
-19.06.2009
-13.11.2012
-19.06.2009
-19.06.2009
-19.06.2009
-19.06.2009
-05.07.2013
-19.06.2009
+23.05.2017
 
 Inkrafttreten
 01.08.2006
@@ -1681,6 +1694,7 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.08.2017
 01.08.2010
 01.01.2012
 01.01.2012
@@ -1693,19 +1707,18 @@ Inkrafttreten
 01.08.2010
 01.08.2009
 01.09.2014
+01.08.2017
+01.08.2009
+01.08.2017
+01.08.2009
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2009
 01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2010
-01.08.2009
-01.08.2009
-01.08.2009
-01.08.2009
-01.01.2014
-01.08.2009
+01.08.2017
 
 Änderung
 Erstfassung
@@ -1743,6 +1756,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1758,16 +1772,15 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
 geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2006 116
@@ -1805,6 +1818,7 @@ G 2017-041
 G 2012 272
 G 2012 272
 G 2012 272
+G 2017-072
 G 2012 272
 G 2011 276
 G 2011 276
@@ -1817,22 +1831,40 @@ G 2009 189
 G 2010 103
 G 2009 189
 G 2014 347
+G 2017-058
+G 2009 189
+G 2017-058
+G 2009 189
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
 G 2009 189
 G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2012 272
-G 2009 189
-G 2009 189
-G 2009 189
-G 2009 189
-G 2013 305
-G 2009 189
+G 2017-058
 
-Nr. 432
+30
 Element
+§ 59
+§ 59 Abs. 1
+§ 60
+§ 60 Abs. 1
+§ 60 Abs. 1, a.
+§ 60 Abs. 1, b.
+§ 60 Abs. 1, c.
+§ 60 Abs. 1, d.
+§ 60 Abs. 2
+§ 62
+§ 65 Abs. 1
+§ 67 Abs. 1
+§ 68 Abs. 2, b.
+§ 68 Abs. 3
+§ 69 Abs. 3
+Titel 7
+Titel 7.1
+§ 71
+Titel 7.2
 § 73a
 § 74a
 § 76 Abs. 1
@@ -1840,9 +1872,29 @@ Element
 § 76 Abs. 3
 § 83 Abs. 1
 § 84
+§ 84 Abs. 3
 
-29
+Nr. 432
 Beschlussdatum
+19.06.2009
+23.05.2017
+19.06.2009
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+13.11.2012
+23.05.2017
+23.05.2017
+19.06.2009
+20.12.2016
+19.06.2009
+19.06.2009
+19.06.2009
+05.07.2013
+19.06.2009
 19.06.2009
 15.01.2008
 27.11.2009
@@ -1850,8 +1902,28 @@ Beschlussdatum
 27.11.2009
 19.06.2009
 17.01.2012
+23.05.2017
 
 Inkrafttreten
+01.08.2009
+01.08.2017
+01.08.2009
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2010
+01.08.2017
+01.08.2017
+01.08.2009
+01.08.2017
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2014
+01.08.2009
 01.08.2009
 20.01.2008
 01.01.2010
@@ -1859,10 +1931,31 @@ Inkrafttreten
 01.01.2010
 01.08.2009
 01.02.2012
+01.08.2017
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1871,16 +1964,36 @@ geändert
 
 Fundstelle G
 G 2009 189
+G 2017-058
+G 2009 189
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2012 272
+G 2017-058
+G 2017-058
+G 2009 189
+G 2016-70
+G 2009 189
+G 2009 189
+G 2009 189
+G 2013 305
+G 2009 189
+G 2009 189
 G 2008 10
 G 2009 423
 G 2008 10
 G 2009 423
 G 2009 189
 G 2012 6
-
-30
+G 2017-058
 
 Nr. 432
+
+31
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2193,25 +2306,65 @@ G 2013 156
 G 2013 156
 G 2013 295
 
-Nr. 432
+32
 Beschlussdatum
 02.07.2013
 05.07.2013
 05.07.2013
 05.07.2013
 02.09.2014
+20.12.2016
 14.02.2017
 14.02.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+23.05.2017
+27.06.2017
 
-31
+Nr. 432
 Inkrafttreten
 01.08.2013
 01.08.2014
 01.08.2013
 01.01.2014
 01.09.2014
+01.08.2017
 01.03.2017
 01.03.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 26
@@ -2219,8 +2372,28 @@ Element
 § 38 Abs. 1
 § 71
 § 52 Abs. 2
+§ 68 Abs. 3
 § 26cbis
 § 26d Abs. 1
+§ 57 Abs. 1, d.
+§ 57 Abs. 1, f.
+§ 57 Abs. 3
+§ 57 Abs. 4
+§ 58
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 58 Abs. 3
+§ 59 Abs. 1
+§ 60 Abs. 1
+§ 60 Abs. 1, a.
+§ 60 Abs. 1, b.
+§ 60 Abs. 1, c.
+§ 60 Abs. 1, d.
+§ 60 Abs. 2
+§ 65 Abs. 1
+§ 67 Abs. 1
+§ 84 Abs. 3
+§ 30 Abs. 3
 
 Änderung
 geändert
@@ -2229,7 +2402,27 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2013 296
@@ -2237,5 +2430,25 @@ G 2013 305
 G 2013 305
 G 2013 305
 G 2014 347
+G 2016-70
 G 2017-041
 G 2017-041
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-058
+G 2017-072
