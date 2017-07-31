@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/53322/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/53323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10028"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 506
 Reglement
 für die Maturitätsprüfungen im Kanton Luzern
-vom 15. April 2008 (Stand 1. August 2008)
+vom 15. April 2008 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5 Absatz 1, 25 Unterabsatz a und 31 Absatz 2 des Gesetzes über die
@@ -82,6 +82,9 @@ Sie erlässt Weisungen über die Organisation der Prüfungen, die Prüfungstermi
 Dauer der Prüfungen, die Prüfungsaufgaben, die Maturaarbeit, die Abschlussprüfung im
 Freifach und die Tätigkeit der Expertinnen und Experten sowie der Examinatorinnen
 und Examinatoren.
+4
+
+Sie trifft alle Entscheide im Bereich der Maturitätsprüfung, für welche nicht eine andere Behörde zuständig ist. *
 
 § 4
 
@@ -411,13 +414,29 @@ Eine zweite Wiederholung ist nicht möglich.
 Unredlichkeiten
 Bei Unredlichkeiten im Zusammenhang mit der Maturaarbeit, den Maturitätsprüfungen
 oder dem Maturitätszeugnis, insbesondere bei Mitbringen oder Gebrauch unerlaubter
-Hilfsmittel, wird die Prüfung von der Dienststelle Gymnasialbildung als nicht bestanden
-oder das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert worden sind, wird die Maturandin oder der Maturand von der Dienststelle Gymnasialbildung von den weiteren Prüfungen ausgeschlossen.
+Hilfsmittel, wird die Prüfung von der Maturitätskommission als nicht bestanden oder
+das Maturitätszeugnis als ungültig erklärt. Wenn noch nicht alle Prüfungen absolviert
+worden sind, wird die Maturandin oder der Maturand von der Maturitätskommission
+von den weiteren Prüfungen ausgeschlossen. *
 1
+
+1bis
+
+Bei Unredlichkeiten im Zusammenhang mit den Erfahrungsnoten können an den
+kantonalen Schulen nach § 48 der Verordnung zum Gesetz über die Gymnasialbildung
+vom 19. Juni 20013 und an den privaten Gymnasien nach deren Disziplinarordnung Disziplinarmassnahmen angeordnet werden. Wenn es die Schwere der Unredlichkeit rechtfertigt, kann die Maturitätskommission die Maturandin oder den Maturanden von der
+Maturitätsprüfung ausschliessen. In diesem Fall gilt die Prüfung als nicht bestanden. *
+3
+
+SRL Nr. 502
+
+8
+
+Nr. 506
 
 2
 
-Die Dienststelle Gymnasialbildung entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann.
+Die Maturitätskommission entscheidet auf Antrag der Schulleitung, ob die Maturitätsprüfung gemäss § 24 wiederholt werden kann. *
 3
 
 Liegt der begründete Verdacht einer Unredlichkeit vor, kann die Maturitätskommission
@@ -426,16 +445,16 @@ der Maturandin oder dem Maturanden im betreffenden Fach neue Aufgaben stellen.
 
 Über jeden Vorfall ist ein Protokoll aufzunehmen.
 
-8
+5
 
-Nr. 506
+Die Maturandinnen und Maturanden sind rechtzeitig auf diese Bestimmungen aufmerksam zu machen. *
 
 § 26
 
 Rechtsmittel
 Gegen Verfügungen und Entscheide im Zusammenhang mit diesem Reglement kann
-nach den Bestimmungen des Gesetzes über die Gymnasialbildung 3 und des Gesetzes
-über die Verwaltungsrechtspflege4 schriftlich und begründet Beschwerde geführt werden.
+nach den Bestimmungen des Gesetzes über die Gymnasialbildung 4 und des Gesetzes
+über die Verwaltungsrechtspflege5 schriftlich und begründet Beschwerde geführt werden.
 1
 
 2
@@ -446,7 +465,7 @@ Die Beschwerdefrist beträgt 20 Tage.
 
 Aufhebung eines Erlasses
 
-Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 5
+Das Reglement für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 6
 wird aufgehoben.
 1
 
@@ -454,16 +473,16 @@ wird aufgehoben.
 
 Übergangsbestimmung
 Lernende, die sich im Schuljahr 2008/09 in der letzten oder vorletzten Klasse eines
-Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 6 ab.
+Gymnasiums befinden, legen die Maturitätsprüfungen nach den Bestimmungen des Reglementes für die Maturitätsprüfungen im Kanton Luzern vom 27. Mai 1999 7 ab.
 1
 
 § 29
 1
 
-3
 4
 5
 6
+7
 
 Inkrafttreten
 Das Reglement tritt am 1. August 2008 in Kraft. Es ist zu veröffentlichen.
@@ -480,18 +499,43 @@ Nr. 506
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 4
+§ 25 Abs. 1
+§ 25 Abs. 1bis
+§ 25 Abs. 2
+§ 25 Abs. 5
 
 Beschlussdatum
 15.04.2008
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 
 Inkrafttreten
 01.08.2008
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2008 164
+G 2017-052
+G 2017-052
+G 2017-052
+G 2017-052
+G 2017-052
 
 10
 
@@ -500,15 +544,40 @@ Nr. 506
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 15.04.2008
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
+21.03.2017
 
 Inkrafttreten
 01.08.2008
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
+§ 3 Abs. 4
+§ 25 Abs. 1
+§ 25 Abs. 1bis
+§ 25 Abs. 2
+§ 25 Abs. 5
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2008 164
+G 2017-052
+G 2017-052
+G 2017-052
+G 2017-052
+G 2017-052
