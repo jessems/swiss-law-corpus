@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "647.12"
 title: "Verordnung für die Schulleitung und die Schulsekretariate"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/1751/show_as_json"
+version: "2017-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/647.12/versions/2580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1966"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>für die Schulleitung und die Schulsekretariate \*
 
-Vom 13.05.2003 (Stand 01.08.2016)
+Vom 13.05.2003 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
 beschliesst:
 
@@ -72,7 +72,7 @@ beschliesst:
 - a. ein Lehrdiplom für die zu leitende Schule oder eine gleichwertige Ausbildung in einem ausserschulischen Bereich;
 - b. eine anerkannte Schulleitungsausbildung oder eine gleichwertige Führungsausbildung in einem ausserschulischen Bereich.
 
-<sup>2</sup> Die Ausbildung gemäss Absatz 1 Buchstabe b kann auch unmittelbar nach der Anstellung erworben werden.
+<sup>2</sup> Die Ausbildung gemäss Abs. 1 Bst. b kann auch unmittelbar nach der Anstellung erworben werden.
 
 ###### § 6 Anstellung von Schulleitungsmitgliedern mit pädagogischer Ausbildung
 
@@ -96,45 +96,42 @@ beschliesst:
 
 # 3 Arbeitszeit, Lohn \*
 
-## 3.1 Volksschulen
+## 3.1 Primarstufe \*
 
 ###### § 9 \* Leitungszeit
 
-<sup>1</sup> Die Leitungszeit für die Schulleitungen der Volksschulen besteht aus einem Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl der Schule berechnet werden.
+<sup>1</sup> Die Leitungszeit für die Schulleitungen der Primarstufe besteht aus einem Lektionensockel und einer Leitungszeitzuteilung, welche aufgrund der Klassenzahl der Schule berechnet werden. \*
 
-<sup>2</sup> Die Leitungszeit wird auf der Basis der Pflichtstundenzahl der Lehrerinnen und Lehrer der entsprechenden Schulart berechnet. \*
+<sup>2</sup> Die Leitungszeit wird auf der Basis der Pflichtstundenzahl der Lehrer und Lehrerinnen berechnet. \*
 
 <sup>2 <sup>bis</sup></sup> Die Leitungszeit wird in reguläre Arbeitszeit im Sinne einer 42-Stunden-Woche umgerechnet und führt zu einer Anstellung in Prozenten, analog den Anstellungen für das Verwaltungspersonal. \*
 
-<sup>2 <sup>ter</sup></sup> Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100% liegen. Ein Schulleitungsmitglied kann sich in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb des Schuljahres kompensiert werden. \*
+<sup>2 <sup>ter</sup></sup> Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb des Schuljahres kompensiert werden. \*
 
 <sup>3</sup> Die Leitungszeit wird alle 2 Schuljahre durch das Amt für Volksschulen überprüft und ist bei veränderten Verhältnissen aufgrund der Klassenzahl des Vorjahres auf den 1. August anzupassen.
 
 ###### § 10 \* Lektionensockel
 
-<sup>1</sup> Für Kindergärten und Primarschulen beträgt der Lektionensockel pro Schule:
+<sup>1</sup> Der Lektionensockel beträgt pro Schule: \*
 
 - a. 1 Lektion bei 1 bis 4 Klassen;
 - b. 3 Lektionen bei 5 bis 7 Klassen;
 - c. 4 Lektionen bei 8 und mehr Klassen;
 - d. 2 Lektionen pro Nebenschulstandort in einer anderen Gemeinde.
 
-<sup>2</sup> Für Sekundarschulen (inkl. Werkjahr) beträgt der Lektionensockel:
-
-- a. 8 Lektionen bei 8 und mehr Klassen;
-- b. 2 Lektionen pro Nebenschulstandort in einer anderen Gemeinde.
+<sup>2</sup> … \*
 
 ###### § 11 \* Leitungszeitzuteilung
 
-<sup>1</sup> Für Kindergärten und Primarschulen beträgt die Leitungszeitzuteilung bis Juli 2015 1 Lektion pro Klasse, ab August 2015 1,1 Lektionen pro Klasse und ab August 2019 1,25 Lektionen pro Klasse. \*
+<sup>1</sup> Die Leitungszeitzuteilung beträgt 1,1 Lektionen pro Klasse und ab August 2019 1,25 Lektionen pro Klasse. \*
 
 <sup>1 <sup>bis</sup></sup> Dem Schulrat ist es freigestellt, die Leitungszeitzuteilung bereits früher bis zum Maximum von 1,25 Lektionen pro Klasse anzuheben. Für besondere Aufgaben im Rahmen der Schulentwicklung oder für die Gemeinde kann der Schulrat befristete Mehrpensen oder Überstunden für die Schulleitung anordnen. \*
 
-<sup>2</sup> Für Sekundarschulen (inkl. Werkjahr) beträgt die Leitungszeitzuteilung 1,25 Lektionen pro Klasse. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Absätzen 1 und 2. \*
+<sup>3</sup> Bei der Integrativen Schulungsform (ISF) entspricht die Leitungszeitzuteilung der Anzahl indizierter Förderlektionen geteilt durch die Pflichtlektionen der jeweiligen Schulstufe multipliziert mit dem entsprechenden Leitungsansatz gemäss den Abs. 1 und 2. \*
 
-<sup>4</sup> Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der Leitungszeit.
+<sup>4</sup> Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine weitere Erhöhung der Leitungszeit. \*
 
 ###### § 12 \* …
 
@@ -142,21 +139,46 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitungsmitglieder mit pädagogischer Ausbildung werden für ihre Schulleitungstätigkeit in folgende Lohnklassen eingereiht:
 
-- a. Kindergarten ohne Vorschul Heilpädagogik (VSH)
-- b. Kindergarten mit Vorschul Heilpädagogik (VSH)
+- a. \* …
+- b. \* Kindergarten mit Schulischer Heilpädagogik (SHP)
 - c. Primarschule ohne Integrative Schulungsform (ISF) und Kleinklassen (KK)
 - d. Primarschule mit Integrativer Schulungsform (ISF) und Kleinklassen (KK)
-- e. Sekundarschule (inkl. Werkjahr)
+- e. \* …
 
-<sup>2</sup> Die Einreihung in die höhere Lohnklasse gemäss Buchstaben b und d setzt voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen VSH, ISF oder KK-Unterricht in Anspruch nehmen.
+<sup>2</sup> Die Einreihung in die höhere Lohnklasse gemäss Bst. b und d setzt voraus, dass an der Schule mindestens 10 Kinder im Umfang von mindestens 14 Lektionen SHP, ISF oder KK-Unterricht in Anspruch nehmen. \*
 
-<sup>3</sup> Wird die VSH, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend höhere Lohnklasse eingereiht.
+<sup>3</sup> Wird die SHP, ISF oder der KK-Unterricht in einem Kreisschulverband geführt, wird die Kreisschulleitung für Spezielle Förderung in die entsprechend höhere Lohnklasse eingereiht. \*
 
-<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50% als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die Lohnklassen gemäss Absatz 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. \*
+<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind. \*
 
 <sup>4 <sup>bis</sup></sup> Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum. \*
 
-<sup>5</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50% als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die Lohnklassen gemäss Absatz 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+<sup>5</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
+
+## 3.1<sup>bis</sup> Sekundarschule \*
+
+###### § 13a \* Stellenplan
+
+<sup>1</sup> Den Schulen der Sekundarstufe I stehen für Schulleitungsaufgaben folgende Stellenprozente zur Verfügung:
+
+- a. Aesch, Frenkendorf, Oberwil und Waldenburgertal
+- b. Allschwil, Binningen, Gelternkinden, Laufen-Zwingen, Muttenz, Pratteln, Reinach und Therwil
+- c. Arlesheim-Münchenstein
+- d. Birsfelden und Reigoldswil
+- e. Liestal
+- f. Sissach
+
+<sup>2</sup> Der Beschäftigungsgrad eines Schulleitungsmitglieds (inklusive der Unterrichtstätigkeit) darf nicht über 100 % liegen. Ein Schulleitungsmitglied kann sich in der Funktion als Lehrperson Mehrlektionen weder anrechnen noch auszahlen lassen. Allfällig geleistete Mehrlektionen verfallen oder müssen innerhalb des Schuljahres kompensiert werden.
+
+###### § 13b \* Lohneinreihung
+
+<sup>1</sup> Schulleitungsmitglieder der Sekundarstufe I mit pädagogischer Ausbildung sind in die Lohnklasse 9 eingereiht.
+
+<sup>2</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu mindestens 50 % als Schulleitungsmitglied tätig sind, werden für das gesamte Arbeitspensum in die Lohnklassen gemäss Abs. 1 eingereiht, sofern sie ihre Lehrtätigkeit an einer Schule wahrnehmen, an der sie auch als Schulleitung tätig sind.
+
+<sup>3</sup> Liegen mehrere Verträge als Schulleitungsmitglied an unterschiedlichen Schulen des Kantons Basel-Landschaft vor, werden die Leitungspensen zusammengezählt. Die Summe gilt für die Lohneinreihung als ein Pensum.
+
+<sup>4</sup> Schulleitungsmitglieder, die neben der Lehrtätigkeit zu weniger als 50 % als Schulleitungsmitglied tätig sind, werden für das Schulleitungspensum in die Lohnklassen gemäss Abs. 1 und für das Unterrichtspensum in die ihrer Lehrerinnen- und Lehrerfunktion entsprechende Lohnklasse eingereiht.
 
 ## 3.2 Berufsfachschulen, Gymnasien
 
@@ -181,7 +203,7 @@ beschliesst:
 - e. Gymnasium Laufental-Thierstein
 - f. Amt für Berufsbildung und Berufsberatung für die besonderen Schulleitungsaufgaben
 
-<sup>2</sup> Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70% zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereich eingesetzt werden.
+<sup>2</sup> Dem Gymnasium, dessen Rektorin oder Rektor die Dienstelle Gymnasien leitet, stehen zusätzliche Personalressourcen im Umfang von maximal 70 % zur Verfügung. Diese können in der Schulleitung oder im administrativen Bereich eingesetzt werden.
 
 ###### § 17 \* Lohneinreihung
 
@@ -326,15 +348,15 @@ beschliesst:
 
 # 7 Schulsekretariate \*
 
-###### § 32a \* Kindergarten und Primarschule
+###### § 32a \* Primarstufe \*
 
-<sup>1</sup> Der Schulrat setzt auf Antrag der Schulleitung an den Kindergärten und an den Primarschulen Sekretärinnen und Sekretäre ein.
+<sup>1</sup> Der Schulrat setzt auf Antrag der Schulleitung an den Schulen der Primarstufe Sekretäre und Sekretärinnen ein. \*
 
 <sup>2</sup> Die Lohnzahlung erfolgt durch die Gemeinde.
 
 <sup>3</sup> Das Sekretariat kann auf der Gemeindeverwaltung geführt werden.
 
-###### § 32b \* Mindestressourcen Kindergarten und Primarschule
+###### § 32b \* Mindestressourcen Primarstufe \*
 
 <sup>1</sup> Für die Berechnung der Arbeitszeit für das Schulsekretariat gelten folgende Empfehlungen: Die anrechenbare Arbeitszeit für das Sekretariat beträgt 1 Stunde pro Klasse/Woche und Kalenderjahr. Zudem können für besondere Aufgaben ein befristetes Mehrpensum oder Überstunden angeordnet werden. \*
 
@@ -344,7 +366,7 @@ beschliesst:
 - b. 2 Klassen für 28-55 Lektionen;
 - c. 3 Klassen für 56-83 Lektionen.
 
-<sup>3</sup> Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der anrechenbaren Arbeitszeit.
+<sup>3</sup> Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf eine weitere Erhöhung der anrechenbaren Arbeitszeit. \*
 
 <sup>4</sup> Der Umfang der anrechenbaren Arbeitszeit wird alle 2 Schuljahre durch das Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Verhältnissen anzupassen.
 
@@ -356,19 +378,22 @@ beschliesst:
 
 <sup>3</sup> Die Bildungs-, Kultur- und Sportdirektion nimmt die Einreihung in die Lohnklasse und die Zuweisung der Erfahrungsstufe vor.
 
-###### § 32d \* Ressourcen der Sekundarstufe I
+###### § 32d \* Stellenplan der Sekundarstufe I \*
 
-<sup>1</sup> Der Umfang der Arbeitszeit umfasst 1,0, ab Schuljahr 2015/2016 1,1 Stunden pro Klasse/Woche und Kalenderjahr. \*
+<sup>1</sup> Den Schulen der Sekundarstufe I stehen für Schulsekretariatsaufgaben folgende Stellenprozente zur Verfügung: \*
 
-<sup>2</sup> Für Integrative Schulungsform (ISF) werden folgende Klassenzahlen zusätzlich berücksichtigt:
+- a. \* Aesch, Frenkendorf, Oberwil und Waldenburgertal
+- b. \* Allschwil, Binningen, Gelterkinden, Laufen-Zwingen, Muttenz, Pratteln, Reinach und Therwil
+- c. \* Arlesheim-Münchenstein
+- d. \* Birsfelden und Reigoldswil
+- e. \* Liestal
+- f. \* Sissach
 
-- a. 1 Klasse für 14-27 Lektionen;
-- b. 2 Klassen für 28-55 Lektionen;
-- c. 3 Klassen für 56-83 Lektionen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei Erteilung von mehr als 83 ISF-Lektionen besteht kein Anspruch auf Erhöhung der Arbeitszeit.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Umfang der Arbeitszeit wird alle 2 Schuljahre vom Amt für Volksschulen auf den 1. August überprüft und ist bei veränderten Verhältnissen anzupassen.
+<sup>4</sup> … \*
 
 ###### § 32e \* Befristete Umwandlung
 
@@ -448,6 +473,37 @@ GS 34.1027
 | 23.08.2016 | 01.08.2016 | § 4 Abs. 2 | geändert | GS 2016.036 |
 | 23.08.2016 | 01.08.2016 | § 4 Abs. 3 | geändert | GS 2016.036 |
 | 23.08.2016 | 01.08.2016 | § 4 Abs. 4 | eingefügt | GS 2016.036 |
+| 04.04.2017 | 01.08.2017 | Titel 3.1 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 9 Abs. 1 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 9 Abs. 2 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 10 Abs. 1 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 10 Abs. 2 | aufgehoben | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 11 Abs. 1 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 11 Abs. 2 | aufgehoben | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 11 Abs. 4 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13 Abs. 1, Bst. a. | aufgehoben | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13 Abs. 1, Bst. b. | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13 Abs. 1, Bst. e. | aufgehoben | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13 Abs. 2 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13 Abs. 3 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | Titel 3.1<sup>bis</sup> | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13a | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 13b | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32a | Titel geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32a Abs. 1 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32b | Titel geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32b Abs. 3 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d | Titel geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1 | geändert | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1, Bst. a. | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1, Bst. b. | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1, Bst. c. | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1, Bst. d. | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1, Bst. e. | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 1, Bst. f. | eingefügt | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 2 | aufgehoben | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 3 | aufgehoben | GS 2017.025 |
+| 04.04.2017 | 01.08.2017 | § 32d Abs. 4 | aufgehoben | GS 2017.025 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -466,20 +522,36 @@ GS 34.1027
 | § 7 Abs. 1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | § 8 Abs. 1 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 | Titel 3 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
+| Titel 3.1 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 9 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 9 Abs. 1 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 9 Abs. 2 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
+| § 9 Abs. 2 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 9 Abs. 2 <sup>bis</sup> | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
 | § 9 Abs. 2 <sup>ter</sup> | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
 | § 10 | 13.11.2012 | 01.08.2013 | totalrevidiert | GS 37.1118 |
+| § 10 Abs. 1 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 10 Abs. 2 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 11 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 11 Abs. 1 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
+| § 11 Abs. 1 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 11 Abs. 1 <sup>bis</sup> | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
 | § 11 Abs. 2 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
+| § 11 Abs. 2 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 11 Abs. 3 | 27.04.2010 | 01.08.2010 | geändert | GS 37.71 |
+| § 11 Abs. 4 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 12 | 13.11.2012 | 01.08.2013 | aufgehoben | GS 37.1118 |
 | § 13 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
+| § 13 Abs. 1, Bst. a. | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
+| § 13 Abs. 1, Bst. b. | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 13 Abs. 1, Bst. e. | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
+| § 13 Abs. 2 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 13 Abs. 3 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 13 Abs. 4 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
 | § 13 Abs. 4 <sup>bis</sup> | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
+| Titel 3.1<sup>bis</sup> | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 13a | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 13b | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
 | § 14 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 15 | 09.02.2010 | 01.02.2010 | totalrevidiert | GS 37.21 |
 | § 16 | 27.04.2010 | 01.08.2010 | totalrevidiert | GS 37.71 |
@@ -501,14 +573,29 @@ GS 34.1027
 | § 31 Abs. 3 | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
 | Titel 7 | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
 | § 32a | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
+| § 32a | 04.04.2017 | 01.08.2017 | Titel geändert | GS 2017.025 |
+| § 32a Abs. 1 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 32b | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
+| § 32b | 04.04.2017 | 01.08.2017 | Titel geändert | GS 2017.025 |
 | § 32b Abs. 1 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
+| § 32b Abs. 3 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
 | § 32c | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
 | § 32d | 09.02.2010 | 01.02.2010 | eingefügt | GS 37.21 |
+| § 32d | 04.04.2017 | 01.08.2017 | Titel geändert | GS 2017.025 |
 | § 32d Abs. 1 | 13.11.2012 | 01.08.2013 | geändert | GS 37.1118 |
+| § 32d Abs. 1 | 04.04.2017 | 01.08.2017 | geändert | GS 2017.025 |
+| § 32d Abs. 1, Bst. a. | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 32d Abs. 1, Bst. b. | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 32d Abs. 1, Bst. c. | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 32d Abs. 1, Bst. d. | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 32d Abs. 1, Bst. e. | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 32d Abs. 1, Bst. f. | 04.04.2017 | 01.08.2017 | eingefügt | GS 2017.025 |
+| § 32d Abs. 2 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
+| § 32d Abs. 3 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
+| § 32d Abs. 4 | 04.04.2017 | 01.08.2017 | aufgehoben | GS 2017.025 |
 | § 32e | 13.11.2012 | 01.08.2013 | eingefügt | GS 37.1118 |
 | Titel 8 | 09.02.2010 | 01.02.2010 | geändert | GS 37.21 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 34.232, SGS 647.13
-[^3]: GS 27.615, SGS 647.12
+[^1]: SGS 100
+[^2]: GS 34.232
+[^3]: GS 27.615
