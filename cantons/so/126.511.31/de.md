@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/79637/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/79639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,14 +12,13 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. Dezember 2016)
+Vom 23. September 2002 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
 beschliesst:
 § 1
 Geltungsbereich
-1
 Diese Verordnung regelt die Entschädigung
 a)
 der Mitglieder von Kommissionen;
@@ -31,9 +30,10 @@ der nebenamtlichen Sekretäre oder Sekretärinnen, der nebenamtlichen Aktuare od
 durch Sitzungsgelder und/oder Sitzungspauschalen.
 2
 …*
+1
+
 § 2
 Sitzungsgelder
-1
 Die Sitzungsgelder betragen:
 a)
 1. Kategorie: 80 Franken;
@@ -45,22 +45,27 @@ d)
 4. Kategorie: 140 Franken;
 e)
 5. Kategorie: 160 Franken.
+
+1
+
 § 3
 Kriterien zur Einteilung in die Entschädigungskategorien
-1
-Die Kommissionen und Gerichte werden aufgrund folgender Kriterien einer Entschädigungskategorie nach § 2 zugeteilt:
+Die Kommissionen und Gerichte werden aufgrund folgender Kriterien
+einer Entschädigungskategorie nach § 2 zugeteilt:
 a)
 üblicher Arbeitsaufwand für die Sitzungsvorbereitung;
 b)
 Verantwortung, welche sich aus den Anforderungen und den Belastungen für die jeweilige Sitzungstätigkeit ergeben.
 2
-Die Einteilung der Kommissionen und der Gerichte in die Entschädigungskategorien 2-5 ergibt sich aus Anhang 1. Soweit eine Kommission oder ein
-Gericht im Anhang 1 nicht aufgeführt ist, werden ihre Mitglieder nach der
-Kategorie 1 entschädigt.
+Die Einteilung der Kommissionen und der Gerichte in die Entschädigungskategorien 2-5 ergibt sich aus Anhang 1. Soweit eine Kommission
+oder ein Gericht im Anhang 1 nicht aufgeführt ist, werden ihre Mitglieder
+nach der Kategorie 1 entschädigt.
 3
 Neuzuweisungen in die Entschädigungskategorien 2-5 (Ergänzung von
 Anhang 1) beschliesst der Regierungsrat auf Vorschlag des Personalamtes
 und auf Antrag des Finanzdepartementes.
+1
+
 1)
 
 BGS 126.1.
@@ -72,10 +77,12 @@ GS 97, 227
 126.511.31
 § 4
 Doppeltes Sitzungsgeld
-1
 Für eine Sitzung wird in der Regel ein Sitzungsgeld ausbezahlt.
 2
 Dauert die Sitzung mehr als vier Stunden und wird sie durch eine Hauptmahlzeit unterbrochen, werden zwei Sitzungsgelder ausgerichtet.
+
+1
+
 § 5
 Zuschläge
 1
@@ -94,29 +101,35 @@ angehören.
 § 7
 Beizug von Sachverständigen
 1
-Die Kommissionen können im Rahmen der bewilligten Voranschlagskredite mit Bewilligung des zuständigen Departementes Sachverständige beiziehen. Das Personalamt setzt die Entschädigung fest, soweit sie sich nicht aus
-Vereinbarungen ergibt.
+Die Kommissionen können im Rahmen der bewilligten Voranschlagskredite mit Bewilligung des zuständigen Departementes Sachverständige beiziehen. Das Personalamt setzt die Entschädigung fest, soweit sie sich nicht
+aus Vereinbarungen ergibt.
 § 8*
 Reise- und andere Spesen
 1
-Die Reiseentschädigung und die Entschädigung für auswärtige Verpflegung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 2004 1).
+Die Reiseentschädigung und die Entschädigung für auswärtige Verpflegung richten sich nach dem Gesamtarbeitsvertrag vom 25. Oktober 20041).
 § 9
 Sitzungspauschalen
-1
 Für die Ausarbeitung von Berichten und für andere besondere Bemühungen, welche durch das Sitzungsgeld nicht abgegolten sind, werden Sitzungspauschalen ausgerichtet. Die jeweiligen Pauschalen sind in Anhang 2
 aufgeführt.
 2
 Das Personalamt setzt die Sitzungspauschalen auf Antrag des Präsidenten
 oder der Präsidentin einer Kommission oder eines Gerichtes fest, soweit die
 Höhe der Sitzungspauschale im Anhang 2 nicht genau bestimmt wird und
-soweit dazu nicht der Präsident oder die Präsidentin eines Gerichtes im Einzelfall zuständig ist.
+soweit dazu nicht der Präsident oder die Präsidentin eines Gerichtes im
+Einzelfall zuständig ist.
 3
 Neue Sitzungspauschalen (Ergänzung von Anhang 2) beschliesst der Regierungsrat auf Vorschlag des Personalamtes und auf Antrag des Finanzdepartementes.
+
+1
+
 § 10
 Anstände aus der Anwendung der Verordnung
-1
 Über Anstände, die sich aus der Anwendung dieser Verordnung ergeben,
-entscheidet der Regierungsrat beziehungsweise im Gerichtsbereich die Gerichtsverwaltungskommission.*
+entscheidet der Regierungsrat beziehungsweise im Gerichtsbereich die
+Gerichtsverwaltungskommission.*
+
+1
+
 1)
 
 2
@@ -137,19 +150,17 @@ Verordnung über die Tag- und Sitzungsgelder und die Spesenentschädigung der vo
 b)
 Verordnung über die Entschädigung der Amtsrichter und der Ersatzrichter vom 12. April 19882);
 c)
-Verordnung über die Entschädigung der Mitglieder, der Ersatzrichter
-und des Stellvertreters des Sekretärs des Kantonalen Steuergerichts
-vom 12. April 19883);
+Verordnung über die Entschädigung der Mitglieder, der Ersatzrichter und des Stellvertreters des Sekretärs des Kantonalen Steuergerichts vom 12. April 19883);
 d)
-Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 1988 4);
+Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 19884);
 e)
 Verordnung über die Entschädigung der Ersatzrichter des Obergerichts, der Richter und Ersatzrichter des Kassationsgerichts, der Laienrichter des Kriminalgerichts und der Ersatzrichter des Kantonalen
-Versicherungsgerichts vom 12. April 1988 5);
+Versicherungsgerichts vom 12. April 19885);
 f)
 Verordnung über die Entschädigung der Mitglieder, der Ersatzmitglieder und des Stellvertreters des Aktuars der Kantonalen Schätzungskommission vom 12. April 19886);
 g)
 Verordnung über die Entschädigung der Verwaltungskommission
-der Solothurnischen Gebäudeversicherung vom 12. April 1988 7);
+der Solothurnischen Gebäudeversicherung vom 12. April 19887);
 h)
 Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Rekurs-Schätzungskommission der Solothurnischen Gebäudeversicherung vom 12. April 19888);
 i)
@@ -202,33 +213,36 @@ q)
 r)
 
 Verordnung über die Entschädigung der Mitglieder und der Ersatzmitglieder der Juristischen Prüfungskommission vom 23. Februar
-19824);
-Verordnung über die Entschädigung für die Funktionäre der Steuerkommission vom 15. Januar 19915);
+19821);
+Verordnung über die Entschädigung für die Funktionäre der Steuerkommission vom 15. Januar 19912);
 Verordnung über die Entschädigung der Mitglieder der Organe der
-Kantonalen Pensionskasse Solothurn, RRB vom 9. November 1993 6);
-Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 1997 7);
-Verordnung über die Entschädigungen für Experten bzw. Expertinnen der kaufmännischen und der gewerblichen-industriellen Lehrabschlussprüfungen vom 21. Juni 19938);
+Kantonalen Pensionskasse Solothurn, RRB vom 9. November 19933);
+Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 19974);
+Verordnung über die Entschädigungen für Experten bzw. Expertinnen der kaufmännischen und der gewerblichen-industriellen Lehrabschlussprüfungen vom 21. Juni 19935);
 Verordnung über die Entschädigung der Mitglieder der Prüfungskommission für Verwaltungsbeamte der Amtschreibereien und der
-Amtsgerichte vom 10. März 19929).
+Amtsgerichte vom 10. März 19926).
 
 § 12
 Änderung von Verordnungen
-1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+1
+
 § 13
 Inkrafttreten
-1
 Diese Verordnung tritt am 1. Januar 2003 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
+1
+
 Die Einspruchsfrist ist am 5. Dezember 2002 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 13. Dezember 2002.
 
+1)
+2)
+3)
 4)
 5)
 6)
-7)
-8)
-9)
 
 4
 
@@ -319,10 +333,17 @@ Anhang 1
 
 Anhang 2
 
+16.05.2017
+
+01.08.2017
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -347,6 +368,7 @@ GS 2015, 59
 GS 2015, 59
 GS 2016, 29
 GS 2016, 29
+GS 2017, 17
 
 5
 
@@ -393,6 +415,12 @@ Anhang 1
 13.09.2016
 
 01.12.2016
+
+Anhang 1
+
+16.05.2017
+
+01.08.2017
 
 Anhang 2
 
@@ -447,6 +475,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 55
@@ -454,6 +483,7 @@ GS 2013, 5
 GS 2015, 7
 GS 2015, 59
 GS 2016, 29
+GS 2017, 17
 GS 2012, 32
 GS 2012, 55
 GS 2013, 5
@@ -491,7 +521,7 @@ Kategorie 4: 140 Franken pro Sitzung:
 )
 )
 
-Anhang 1 Fassung vom 13. September 2016.
+Anhang 1 Fassung vom 16. Mai 2017.
 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben
 am 22. April 2008 JPV.
 3
@@ -529,21 +559,22 @@ Kategorie 5: 160 Franken pro Sitzung:
 ...7)
 
 Departement für Bildung und Kultur
+Kategorie 1: 80 Franken pro Sitzung: 8)
+Kuratorium für Kulturförderung
+Kantonale Lehrmittelkommission
 Kategorie 2: 100 Franken pro Sitzung:
-...8)
+...9)
 Maturitätskommission (inkl. Maturitätsprüfungsexperten oder –expertinnen, wenn
 sie an einer Sitzung der Maturitätsprüfungskommission teilnehmen müssen)
-Fachmittelschulkommission9)
+Fachmittelschulkommission10)
 Prüfungskommissionen
-Schulkommission des Berufsbildungszentrums Olten10)
-Schulkommission des Berufsbildungszentrums Solothurn-Grenchen11)
-Kommission des Zeitzentrums Grenchen12)
-Expertenkommission der Höheren Fachschule für Gesundheits- und Sozialberufe13)
-…14)
+Schulkommission des Berufsbildungszentrums Olten11)
+Schulkommission des Berufsbildungszentrums Solothurn-Grenchen12)
+Kommission des Zeitzentrums Grenchen13)
+Expertenkommission der Höheren Fachschule für Gesundheits- und Sozialberufe14)
+…15)
 Kategorie 4: 140 Franken pro Sitzung:
 Beschwerdekommission der Berufsbildung
-Kategorie 5: 160 Franken pro Sitzung:
-…15)
 
 1
 
@@ -564,10 +595,9 @@ Kategorie 5: 160 Franken pro Sitzung:
 8
 
 )
+)
 
 9
-
-)
 
 10
 
@@ -578,12 +608,10 @@ Kategorie 5: 160 Franken pro Sitzung:
 )
 14
 )
+15
+)
 11
 12
-
-15
-
-)
 
 2
 
@@ -595,6 +623,7 @@ Obergericht, Suppleanten aufgehoben am 27. Januar 2009.
 Kantonales Verwaltungsgericht; Suppleanten aufgehoben am 27. Januar 2009.
 Schiedsgericht in der Kranken und Unfallversicherung aufgehoben am
 27. Januar 2009.
+Kategorie 1 eingefügt am 16. Mai 2017.
 'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
 12. Juli 2005.
 Eingefügt am 25. Februar 2013.
@@ -604,73 +633,79 @@ Eingefügt am 25. Februar 2013.
 Eingefügt am 25. Februar 2013.
 'Schulkommission des Bildungszentrums für Gesundheitsberufe' aufgehoben am
 25. Februar 2013.
-'Schulrat der Pädagogischen Fachhochschule' aufgehoben am 25. Februar 2013.
 
 126.511.31
+Kategorie 5: 160 Franken pro Sitzung:
+…1)
+Museumsrat des Museums Altes Zeughaus (MAZ)2)
+Stiftungsrat der St. Ursen-Vorsorgestiftung3)
+Paritätische Verwaltungskommission der Pensionskasse für die christkatholischen
+und evangelisch-reformierten Pfarrer des Kantons Solothurn4)
+
 Finanzdepartement
 Kategorie 2: 100 Franken pro Sitzung:
 Prüfungskommission für Verwaltungsbeamte der Amtschreibereien
-...1)
-Kategorie 5: 160 Franken pro Sitzung:
-Verwaltungskommission der PKS
-Anlageausschuss PKS
-Liegenschaftenausschuss PKS
+...5)
+...6)
 
 Departement des Innern
 Kategorie 2: 100 Franken pro Sitzung:
-…2)
-…3)
-...4)
-...5)
-…6)
-Kantonale Verkehrskommission
 …7)
-Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 …8)
-Fachkommission Alter
-…9)
+...9)
 ...10)
-Fachkommission Straf- und Massnahmenvollzug11)
-Fachkommission Prävention12)
+…11)
+Kantonale Verkehrskommission
+…12)
+Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
+…13)
+Fachkommission Alter
 
 1
 
 )
 )
-
-2
-
-3
-
 )
-
 4
-
 )
-)
-)
-
 5
-6
-
-7
-
 )
+6
+)
+7
+)
+2
+3
 
 8
 
 )
-)
-)
-11
-)
-12
-)
+
 9
+
+)
 
 10
 
+)
+)
+
+11
+
+12
+
+)
+
+13
+
+)
+
+'Schulrat der Pädagogischen Fachhochschule' aufgehoben am 25. Februar 2013.
+Eingefügt am 16. Mai 2017.
+Eingefügt am 16. Mai 2017.
+Eingefügt am 16. Mai 2017.
 Kategorie 3 aufgehoben am 12. Juli 2005.
+Kategorie 5 aufgehoben am 16. Mai 2017.
 Aufsichtskommission für den Straf- und Massnahmenvollzug des Kantons aufgehoben am 11. Januar 2011.
 Aufsichtskommission des Therapiezentrums "Im Schache" aufgehoben am
 11. Januar 2011.
@@ -681,23 +716,23 @@ Kontrollkommission für das staatliche Motorfahrzeugwesen aufgehoben am
 Schulkommission des Bildungszentrums für Gesundheitsberufe aufgehoben am
 11. Januar 2011.
 Jugendkommission aufgehoben am 11. Januar 2011.
-Fachkommission für Suchthilfe aufgehoben am 11. Januar 2011.
-'Kantonale Einbürgerungskommission' aufgehoben am 12. Juli 2005.
-Eingefügt am 11. Januar 2011.
-Eingefügt am 11. Januar 2011.
 
 3
 
 126.511.31
-Fachkommission Familie und Jugend1)
-Fachkommission Integration2)
-Fachkommission Sozialleistungen3)
-Fachkommission Menschen mit Behinderungen4)
+…1)
+...2)
+Fachkommission Straf- und Massnahmenvollzug3)
+Fachkommission Prävention4)
+Fachkommission Familie und Jugend5)
+Fachkommission Integration6)
+Fachkommission Sozialleistungen7)
+Fachkommission Menschen mit Behinderungen8)
 Kategorie 3: 120 Franken pro Sitzung:
 Mietschlichtungsbehörden der Oberämter
 Schlichtungsstellen nach Gleichstellungsgesetz der Oberämter für Verhältnisse nach
 Obligationenrecht
-Kategorie 4: 140 Franken pro Sitzung:5)
+Kategorie 4: 140 Franken pro Sitzung:9)
 Kindes- und Erwachsenenschutzbehörden
 
 Volkswirtschaftsdepartement
@@ -706,16 +741,11 @@ Kantonale Fischereikommission
 Kantonale Jagdkommission
 Schätzungskommissionen SGV
 Begleitkommission Mehrjahresprogramm Landwirtschaft
-Fachkommission Bürgerrecht6)
+Fachkommission Bürgerrecht10)
 Kategorie 3: 120 Franken pro Sitzung:
-...7)
+...11)
 Begleitkommission Mehrjahresprogramm Landwirtschaft
-Finanzausgleichskommission8)
-Kategorie 4: 140 Franken pro Sitzung:
-Kommission für Investitionshilfen in der Landwirtschaft
-Kommission der Kantonalen Arbeitsmarktpolitik
-Kantonales Einigungsamt
-Wirtschaftsrat
+Finanzausgleichskommission12)
 
 1
 
@@ -732,21 +762,35 @@ Wirtschaftsrat
 )
 8
 )
-2
-3
+9
+)
 
-4
-
+Fachkommission für Suchthilfe aufgehoben am 11. Januar 2011.
+'Kantonale Einbürgerungskommission' aufgehoben am 12. Juli 2005.
+Eingefügt am 11. Januar 2011.
+Eingefügt am 11. Januar 2011.
 Eingefügt am 11. Januar 2011.
 Eingefügt am 11. Januar 2011.
 Eingefügt am 11. Januar 2011.
 Eingefügt am 11. Januar 2011.
 Kategorie 4 angefügt am 3. September 2012.
-Zeile 5 angefügt am 12. Juli 2005.
-Zeile 1 aufgehoben am 20. April 2010.
-Zeile 3 angefügt am 12. Juli 2005.
+10
+) Zeile 5 angefügt am 12. Juli 2005.
+11
+) Zeile 1 aufgehoben am 20. April 2010.
+12
+) Zeile 3 angefügt am 12. Juli 2005.
+2
+3
+
+4
 
 126.511.31
+Kategorie 4: 140 Franken pro Sitzung:
+Kommission für Investitionshilfen in der Landwirtschaft
+Kommission der Kantonalen Arbeitsmarktpolitik
+Kantonales Einigungsamt
+Wirtschaftsrat
 Kategorie 5: 160 Franken pro Sitzung:
 Verwaltungskommission SGV
 Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
@@ -809,8 +853,6 @@ Flurnamenkommission
 Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Pauschale pro Halbtag
 ...13)
 
-1
-
 )
 )
 )
@@ -826,25 +868,25 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 )
 9
 )
+1
 2
 3
 
+)
+)
+)
+
 10
-
-)
-)
-)
-
 11
 12
 
-13
-
 )
+
+13
 
 100
 
-Anhang 2 Fassung vom 15. Dezember 2015.
+Anhang 2 Fassung vom 13. September 2016.
 Abschnitt Obergericht aufgehoben am 27. Januar 2009.
 Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
 Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
@@ -898,9 +940,9 @@ Für die Vorbereitung der Prüfungen: höchstens
 Für die Expertensitzung: Pauschale pro Prüfungsrunde
 Für die Teilnahme am obligatorischen Expertenkurs
 
-1
-
 )
+
+1
 
 2
 
@@ -958,7 +1000,7 @@ und Besprechungen; pro Stunde2)
 
 40
 
-…3)
+…3 )
 
 Finanzdepartement
 ...4)
@@ -987,19 +1029,17 @@ Mitglieder: für das Aktenstudium, pro Sitzung
 200
 
 Kantonale Ethikkommission
+)
+)
+)
 
 1
-
-)
-)
-)
-
 2
 3
 
-4
-
 )
+
+4
 
 Eingefügt am 25. Februar 2013.
 Fassung vom 25. Februar 2013.
@@ -1013,9 +1053,9 @@ Mitglieder: für das Aktenstudium; pro Sitzung
 
 130
 
+... )
 1
 
-... )
 Kindes- und Erwachsenenschutzbehörde2)
 Mitglieder: für das Aktenstudium und Abklärungen; pro Sitzung,
 unabhängig von der Anzahl Fälle
@@ -1046,19 +1086,18 @@ Präsident oder Präsidentin: für das Aktenstudium,
 pro Jahr (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
 
-1
+)
+)
 
-)
-)
+1
 
 2
 
+)
+)
+)
+
 3
-
-)
-)
-)
-
 4
 5
 
@@ -1099,9 +1138,9 @@ Aufgabe, pro Aufgabenlösung
 Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
 Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerden gegen Entscheide der Kommission; pro Stunde
 
-1
-
 )
+
+1
 
 1'500
 
@@ -1160,13 +1199,12 @@ Mitglieder: für Arbeiten ausserhalb der Sitzungen pauschal jährlich
 Ersatzmitglieder: für Arbeiten ausserhalb der Sitzungen pauschal
 jährlich
 
-1
-
 )
 )
 )
 4
 )
+1
 2
 3
 
