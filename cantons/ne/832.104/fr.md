@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.104"
 title: "Arrêté concernant la reconnaissance des institutions pour enfants atteints de déficience physique ou mentale ou de troubles du comportement"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58264/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/58267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11019"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ mai
 1982
 
 Arrêté
-concernant la reconnaissance
-des institutions pour enfants
-atteints de déficience physique ou mentale
-ou de troubles du comportement
+concernant la reconnaissance des institutions pour
+enfants atteints de déficience physique ou mentale ou de
+troubles du comportement
 
 Etat au
 er
-1 août 2013
+1 août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081), révisée
@@ -53,6 +52,7 @@ d) la Fondation J. et M. Sandoz, au Locle;
 e) le Centre IMC, à La Chaux-de-Fonds;
 f) l'Institution "Les Pipolets", à Lignières;
 g) les Centres éducatifs "Les Perce-Neige", à Neuchâtel et à La Chaux-deFonds.
+
 RLN VIII 287
 1)
 RSN 410.10; actuellement L du 23 mars 1984
@@ -76,18 +76,14 @@ prend en considération.
 
 Il fixe les exigences relatives aux titres légaux requis pour l'enseignement
 dans les institutions.
-Art. 4 La subvention de l'Etat, au taux de 50%, est accordée sur les
+Art. 47) La subvention de l'Etat, au taux de 50%, est accordée sur les
 prestations suivantes servies par les institutions précitées en faveur de leur
 personnel enseignant:
 a) les traitements, les allocations et les diverses charges sociales (AVS, ALFA
 et assurance chômage) tels qu'ils sont définis pour le personnel enseignant
 des écoles publiques;
-b) les prestations de l'employeur en matière de caisse de pensions et de
-caisse de remplacement.
-Art. 5 Les dispositions de la loi sur la Caisse cantonale de remplacement du
-personnel des établissements d'enseignement public, du 2 octobre 19687),
-sont applicables au personnel enseignant des institutions citées à l'article 2 du
-présent arrêté.
+b) les prestations de l'employeur en matière de caisse de pensions.
+Art. 58)
 Art. 6 Ces institutions sont également mises au bénéfice des dispositions de
 la loi sur l'enseignement primaire concernant le matériel d'enseignement.
 Art. 7 Le département est chargé de l'application du présent arrêté qui entre
@@ -111,6 +107,7 @@ législation neuchâteloise.
 6)
 
 7)
+8)
 
 2
 
@@ -118,4 +115,7 @@ Dans tout le texte, la désignation du département a été adaptée en applicat
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-RSN 410.423.1
+er
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
+er
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
