@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.351"
 title: "Ordonnance concernant les examens ordinaires de la maturité gymnasiale dans les lycées de la République et Canton du Jura"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/46907/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/46910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8815"
 format: "pdf"
 ---
@@ -144,11 +144,13 @@ les mathématiques;
 l'option spécifique;
 l'option complémentaire.
 
-1bis Les candidats de la classe bilingue ne sont pas soumis à un examen
+1bis
 
-écrit et oral dans l'option complémentaire, mais dans une discipline à
-choix entre la physique et l'histoire; ces examens se déroulent en
-allemand.18)
+Les candidats de la filière gymnasiale bilingue commune au
+"Regionales Gymnasium Laufental-Thierstein" à Laufon et au Lycée
+cantonal à Porrentruy, ainsi que ceux de la classe bilingue ne sont pas
+soumis à un examen écrit et oral dans l'option complémentaire, mais
+dans une discipline à choix entre la physique et l'histoire.18)22)
 2 Dans le courant des deux années qui précèdent les examens, chaque
 
 élève doit effectuer, seul ou en groupe, un travail de maturité
@@ -329,7 +331,11 @@ Autres options complémentaires
 15 minutes
 
 Examen en allemand de physique ou d'histoire
-pour les élèves de la classe bilingue
+pour les élèves de la filière gymnasiale bilingue
+commune au "Regionales Gymnasium
+Laufental-Thierstein" à Laufon et au Lycée
+cantonal à Porrentruy, ainsi que pour ceux de la
+classe bilingue22)
 
 3 heures
 
@@ -337,16 +343,29 @@ pour les élèves de la classe bilingue
 
 Option spécifique :
 
-1bis …19)
+1bis
+
+Pour les élèves de la filière gymnasiale bilingue commune au
+"Regionales Gymnasium Laufental-Thierstein" à Laufon et au Lycée
+cantonal à Porrentruy, en dérogation à l'alinéa premier, les examens se
+déroulent de la manière suivante :
+5
+
+412.351
+a) l'allemand est la langue 1 pour les élèves provenant du canton de
+Bâle-Campagne, du district du Thierstein soleurois ou d'un autre
+canton germanophone signataire de la convention scolaire régionale
+concernant l'accueil réciproque d'élèves et le versement de
+contributions (RSA 2009)24);
+b) le français est la langue 2 pour les élèves désignés à la lettre a;
+c) les examens de mathématiques et de l'option spécifique ont lieu en
+français pour tous les élèves.19)23)
 2 L'expert et le maître qui procèdent aux examens choisissent ensemble,
 
 sur la proposition de ce dernier, les sujets des épreuves écrites. En cas
 de désaccord, l'expert principal décide quant au choix des sujets. Si ce
 dernier fonctionne comme expert dans l'école en cause, le président de la
 commission de maturité gymnasiale requiert un avis neutre.17)
-5
-
-412.351
 3
 
 Le maître corrige les travaux et les soumet à l'expert avec ses
@@ -381,6 +400,11 @@ ou supérieures à 4 sont suffisantes.
 2 Les notes d'école et les notes d'examen peuvent être exprimées sous
 
 forme de décimale.
+
+6
+
+412.351
+
 3
 
 La note d'école correspond à la moyenne des notes de la dernière
@@ -394,11 +418,6 @@ pour chaque branche; elle est fixée en commun par le maître et l'expert.
 donnée par la moyenne de la note d'école et de la note d'examen
 arrondie au demi-point le plus proche. Si la partie décimale de la
 moyenne est de 0,25 ou 0,75, la note est arrondie vers le haut.
-
-6
-
-412.351
-
 6 Pour les disciplines qui ne font pas l'objet d'un examen (art. 8a), la note
 
 de maturité s'obtient en arrondissant la note d'école au demi-point. Si la
@@ -415,7 +434,7 @@ Conditions de
 réussite
 
 Art. 16a11)17) Le certificat de maturité gymnasiale est délivré quand :
-a)
+d)
 
 pour l'ensemble des disciplines de la maturité gymnasiale fixées par
 l’Ordonnance du Conseil fédéral/Règlement de la CDIP sur la
@@ -424,9 +443,9 @@ janvier/15 février 199512), le double de la somme de tous les écarts
 vers le bas par rapport à la note 4 n'est pas supérieur à la somme
 simple de tous les écarts vers le haut par rapport à cette même
 note; et
-b)
+e)
 quatre notes au plus sont insuffisantes,
-c)
+f)
 aucune note n'est inférieure à 2;
 d)21) la somme des notes des disciplines langue 1, langue 2,
 mathématiques et option spécifique est de 16 au moins.
@@ -435,6 +454,11 @@ Séance finale
 Art. 17 1 A la fin des examens a lieu une séance qui réunit des
 représentants de la commission de maturité gymnasiale, les experts et
 les maîtres.17)
+
+7
+
+412.351
+
 2 Les résultats des examens acquièrent force de chose jugée dès qu'il est
 
 constaté au cours de cette séance qu'ils ont été obtenus conformément
@@ -451,9 +475,6 @@ Canton du Jura" puis la mention "Certificat de maturité établi
 conformément à l'Ordonnance du Conseil fédéral/Règlement de la
 CDIP sur la reconnaissance des certificats de maturité gymnasiale du
 16 janvier/15 février 1995";
-7
-
-412.351
 b) le nom de l'école qui a délivré le certificat;
 c) le nom, les prénoms, le lieu d'origine (pour les étrangers la nationalité
 et le lieu de naissance) ainsi que la date de naissance du détenteur;
@@ -480,22 +501,22 @@ Département contre les décisions de la commission de maturité
 gymnasiale, dans les trente jours dès leur notification, pour violation des
 dispositions de procédure ou arbitraire.17)
 
+8
+
+412.351
+
 2
 
 Les décisions du Département relatives au résultat des examens
 peuvent être attaquées auprès du Gouvernement; dans les autres cas, le
 recours auprès de la Cour administrative est ouvert, conformément aux
-dispositions du Code de procédure administrative.
+dispositions du Code de procédure administrative13).
 SECTION 4 : Dispositions finales
 Exécution
 
 Art. 19a14)17) Le Département arrête, sur proposition de la commission de
 maturité gymnasiale, les directives réglant les modalités d'application de
 la présente ordonnance.
-
-8
-
-412.351
 
 Entrée en
 vigueur
@@ -524,6 +545,11 @@ maturité pour la session 2003.
 2 Le droit ancien demeure en vigueur pour les élèves qui se soumettront
 
 aux examens de maturité aux sessions de 2001 et 2002.
+
+9
+
+412.351
+
 3
 
 La situation des élèves qui ont débuté leurs études lycéennes sous
@@ -537,10 +563,6 @@ Dispositions transitoires et finales de la modification du 24 juin 2008
 ses premiers effets pour les élèves qui se soumettront aux examens de la
 maturité gymnasiale pour la session 2011 pour le Lycée cantonal et 2012
 pour le Lycée St-Charles.
-
-9
-
-412.351
 2 Le droit ancien demeure en vigueur pour les élèves qui se soumettront
 
 aux examens de la maturité gymnasiale aux sessions de 2009 et 2010,
@@ -563,20 +585,30 @@ effets pour les élèves qui débutent leurs études lycéennes à la rentrée
 2020.
 
 1)
+2)
+3)
 
 RSJU 101
 RSJU 412.11
-3) Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
 (RSJU 172.111)
-4) Abrogé par l'art. 8 de l'ordonnance du 3 mai 1983 fixant l'indemnisation des experts et
+
+10
+
+412.351
+
+4)
+
+Abrogé par l'art. 8 de l'ordonnance du 3 mai 1983 fixant l'indemnisation des experts et
 des membres des commissions d'examens des écoles cantonales relevant du
 Département de l'Education, en vigueur depuis le 1er août 1983 (RSJU 410.257)
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le
 1er août 1992
 6) Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2000, en vigueur
 depuis le 1er janvier 2001
-7) Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1 er août
+)
+7 Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1 er août
 1992. Nouvelle teneur selon le ch. I de l'ordonnance du 12 décembre 2000, en
 vigueur depuis le 1er janvier 2001
 8)
@@ -586,14 +618,7 @@ Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1 e
 9)
 Introduit par le ch. I de l'ordonnance du 12 décembre 2000, en vigueur depuis le 1 er
 janvier 2001
-2)
-
-10
-
-412.351
-
 10)
-
 Nouvelle teneur selon le ch. I de l'ordonnance du 28 juin 1988, en vigueur depuis le
 1er août 1988. Abrogé par le ch. I de l'ordonnance du 12 décembre 2000, en vigueur
 depuis le 1er janvier 2001
@@ -615,14 +640,19 @@ Introduit par le ch. I de l'ordonnance du 30 juin 1992, en vigueur depuis le 1 e
 depuis le 1er août 2008
 17) Nouvelle teneur selon le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le
 1er août 2008
-18) Introduit par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1er août
+18) Introduit par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1 er août
 2008
-19) Abrogé par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1 er août
+19) Abrogé par le ch. l de l'ordonnance du 24 juin 2008, en vigueur depuis le 1er août
 2008
 20) Nouvelle teneur selon le ch. I de l'ordonnance du 5 juillet 2016, en vigueur depuis le
 1er août 2016
 21) Introduite par le ch. I de l'ordonnance du 5 juillet 2016, en vigueur depuis le 1 er août
 2016
+22) Nouvelle teneur selon le ch. I de l'ordonnance du 4 juillet 2017, en vigueur depuis le
+1er août 2017
+23) Introduit par le ch. I de l'ordonnance du 4 juillet 2017, en vigueur depuis le 1 er août
+2017
+24) RSJU 410.104
 
 11
 
