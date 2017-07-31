@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/2253/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/2255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -13,10 +13,12 @@ format: "pdf"
 
 Verordnung
 über den Vorkurs Pädagogik (V Vorkurs Pädagogik)
-Vom 21. Mai 2003 (Stand 1. August 2015)
+Vom 21. Mai 2003 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 34 Abs. 1, 40 Abs. 2 und 41 Abs. 2 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 1), *
+gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) sowie die §§ 34
+Abs. 1 und 40 Abs. 2 des Dekrets über die Mittelschulen (Mittelschuldekret) vom
+20. Oktober 2009 2), *
 beschliesst:
 § 1*
 Zweck
@@ -39,10 +41,10 @@ Ausbildungsform; Kursangebot
 1
 Die Ausbildung setzt sich aus Direktunterricht und Selbststudium zusammen. Der
 Direktunterricht findet in der Regel an zwei Wochentagen statt.
-2
-Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
 1)
+2)
 
+SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
@@ -51,26 +53,28 @@ AGS 2003 S. 144
 1
 
 453.163
-§ 5
-Kostenbeteiligung der Studierenden
-1
-Die Studierenden haben für den gesamten Lehrgang ein persönliches Schulgeld
-von Fr. 1'000.– zu bezahlen. *
 2
-Bei den ausserkantonalen Studierenden richtet sich das zu bezahlende Kursgeld
-nach der Verordnung über die Schulgelder für ausserkantonale Schülerinnen und
-Schüler an den kantonalen Mittelschulen und Studierende an der Aargauischen Maturitätsschule für Erwachsene vom 12. Februar 1997 1). *
+
+Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
+
+§ 5
+Kostentragung *
+1
+Die Studierenden haben für den gesamten Lehrgang ein Studiengeld von
+Fr. 1'000.– zu bezahlen. *
+2
+…*
 3
 Die Kosten für die Lehrmittel tragen die Studierenden.
 § 6*
 Ergänzendes Recht
 1
 Hinsichtlich der Ferien und des Disziplinarverfahrens sind die entsprechenden Bestimmungen der Verordnung über die Aargauische Maturitätsschule für Erwachsene
-vom 9. September 1991 2) anwendbar.
+vom 9. September 1991 1) anwendbar.
 § 7
 Aufhebung bisherigen Rechts
 1
-Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargaui schen Maturitätsschule für Erwachsene vom 18. Februar 2003 3) wird aufgehoben.
+Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der Aargaui schen Maturitätsschule für Erwachsene vom 18. Februar 2003 2) wird aufgehoben.
 § 8
 Publikation und Inkrafttreten
 1
@@ -86,11 +90,9 @@ PFIRTER
 
 1)
 2)
-3)
 
 2
 
-SAR 423.191
 SAR 453.111
 AGS 2003 S. 97
 
@@ -105,6 +107,10 @@ Beschluss
 19.05.2010
 21.01.2015
 21.01.2015
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
 
 Inkrafttreten
 01.09.2006
@@ -114,6 +120,10 @@ Inkrafttreten
 01.08.2010
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 §1
@@ -121,6 +131,10 @@ Element
 §3
 §6
 Ingress
+§ 5 Abs. 1
+§ 5 Abs. 2
+Ingress
+§5
 § 5 Abs. 1
 § 5 Abs. 2
 
@@ -132,6 +146,10 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2006 S. 53
@@ -141,6 +159,10 @@ AGS 2006 S. 53
 AGS 2010 S. 193
 AGS 2015/2-3
 AGS 2015/2-3
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
 
 3
 
@@ -149,10 +171,14 @@ AGS 2015/2-3
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+Ingress
 §1
 §2
 §3
+§5
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 5 Abs. 2
 §6
 
@@ -160,38 +186,54 @@ Ingress
 
 Beschluss
 19.05.2010
+03.05.2017
 05.07.2006
 05.07.2006
 05.07.2006
+03.05.2017
 21.01.2015
+03.05.2017
 21.01.2015
+03.05.2017
 05.07.2006
 
 Inkrafttreten
 01.08.2010
+01.08.2017
 01.09.2006
 01.09.2006
 01.09.2006
+01.08.2017
 01.08.2015
+01.08.2017
 01.08.2015
+01.08.2017
 01.09.2006
 
 Änderung
 geändert
+geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+Titel geändert
 geändert
 geändert
+geändert
+aufgehoben
 totalrevidiert
 
 AGS Fundstelle
 AGS 2010 S. 193
+AGS 2017/5-21
 AGS 2006 S. 53
 AGS 2006 S. 53
 AGS 2006 S. 53
+AGS 2017/5-21
 AGS 2015/2-3
+AGS 2017/5-21
 AGS 2015/2-3
+AGS 2017/5-21
 AGS 2006 S. 53
 
 453.163
