@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/5686/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/5688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. August 2016)
+Vom 19. Mai 2010 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -86,9 +86,9 @@ Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie u
 Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters
 und der Note Biologie des 2. Semesters.
 4
-Im Bereich Erziehung und Gestaltung zählt in der 2. und 3. Klasse von den Grundlagenfächern Bildnerisches Gestalten und Musik letzteres für die Promotion und
-zwar zusammen mit dem berufsfeldbezogenen Fach Instrument (Mittel der beiden
-Noten).
+Im Bereich Erziehung und Gestaltung zählt in der 1., 2. und 3. Klasse von den
+Grundlagenfächern Bildnerisches Gestalten und Musik letzteres für die Promotion,
+zusammen mit dem berufsfeldbezogenen Fach Instrument (Mittel der beiden Noten). *
 5
 Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf die
 nächsthöhere halbe oder ganze Note gerundet.
@@ -289,6 +289,7 @@ Abschlussfächer sind die Grundlagenfächer, die berufsfeldbezogenen Fächer der
 3. Klasse und die selbstständige Arbeit.
 § 20
 Abschlussnoten
+1
 In den geprüften Fächern wird die Abschlussnote aus dem Mittel von Vorschlagsund Prüfungsnote gebildet. Die Vorschlagsnote ist die Zeugnisnote des letzten Ausbildungsjahrs.
 2
 In den prüfungsfreien Fächern wird die Abschlussnote aus der Zeugnisnote des
@@ -298,8 +299,6 @@ Die Bewertung der selbstständigen Arbeit erfolgt aufgrund des Arbeitsprozesses,
 der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation.
 4
 Die Abschlussnoten werden auf halbe oder ganze Noten gerundet. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
-1
-
 § 21 *
 
 6
@@ -324,8 +323,9 @@ Das Departement Bildung, Kultur und Sport entscheidet über das Bestehen des
 Abschlusses und stellt den Fachmittelschulausweis aus.
 § 24
 Übertritt ans Gymnasium
-1
 Schülerinnen und Schüler, welche in den Abschlussfächern einen Notendurchschnitt von mindestens 5 erreichen, können in die 3. Klasse des Gymnasiums übertreten. *
+1
+
 § 25
 Wiederholung bei Nichtbestehen, Dispensation
 1
@@ -507,6 +507,7 @@ die Summe der Notenabweichung von 4 nach unten nicht mehr als einen
 Punkt beträgt.
 § 37
 Wiederholung bei Nichtbestehen, Dispensation
+1
 Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, können die Prüfungen einmal am nächsten Prüfungstermin wiederholen. *
 2
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern
@@ -515,7 +516,6 @@ dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 er
 Die Note der Fachmaturitätsarbeit des ersten Versuchs wird übernommen.
 4
 Eine dritte Fachmaturitätsprüfung ist nicht gestattet.
-1
 
 10
 
@@ -593,6 +593,7 @@ vorliegt und
 c)
 die berufsspezifischen Zusatzleistungen (Sprachaufenthalt, Einführungs- und
 Vertiefungsmodul), sofern sie absolviert werden müssen, erbracht wurden.
+
 1
 
 5.3. Gemeinsame Bestimmungen
@@ -708,6 +709,7 @@ Beschluss
 28.10.2015
 28.10.2015
 28.10.2015
+03.05.2017
 
 Inkrafttreten
 01.05.2011
@@ -744,6 +746,7 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2017
 
 Element
 Titel 5.2.
@@ -780,6 +783,7 @@ Titel 6.
 § 21
 § 35
 § 42
+§ 4 Abs. 4
 
 Änderung
 geändert
@@ -816,6 +820,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2011/2-3
@@ -852,6 +857,7 @@ AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
 AGS 2016/3-3
+AGS 2017/5-21
 
 15
 
@@ -860,6 +866,7 @@ AGS 2016/3-3
 Änderungstabelle - Nach Paragraph
 Element
 § 2a
+§ 4 Abs. 4
 § 17 Abs. 1, lit. c)
 § 17 Abs. 2, lit. f)
 § 17 Abs. 2, lit. g)
@@ -898,6 +905,7 @@ Titel 6.
 
 Beschluss
 25.09.2013
+03.05.2017
 27.03.2013
 28.10.2015
 28.10.2015
@@ -934,6 +942,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2014
+01.08.2017
 01.08.2013
 01.08.2016
 01.08.2016
@@ -972,6 +981,7 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1006,6 +1016,7 @@ eingefügt
 
 AGS Fundstelle
 AGS 2013/7-16
+AGS 2017/5-21
 AGS 2013/3-15
 AGS 2016/3-3
 AGS 2016/3-3
