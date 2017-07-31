@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.116.221"
 title: "Reglement zur Aufnahme ins Regionale Gymnasium Laufental-Thierstein"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/80184/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/245977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16203"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.116.221
 Reglement zur Aufnahme ins Regionale
 Gymnasium Laufental-Thierstein*
-Vom 9. März 2011 (Stand 1. August 2015)
+Vom 9. März 2011 (Stand 1. August 2017)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 5 der Verordnung über die Aufnahme ins Regionale Gymnasium Laufental-Thierstein vom 3. Juni 20021)
@@ -78,8 +78,7 @@ Schüler und Schülerinnen werden nach der ersten Klasse der Sekundarschule E in
 Die Empfehlung wird abgegeben, wenn in Ergänzung zu den Bestimmungen des solothurnischen Laufbahnreglements1) die folgende Bedingung erfüllt ist:*
 a)*
 …
-b)*
-…
+b)* …
 c)
 die Eignung der Schülerin oder des Schülers wird von der Klassenkonferenz bejaht.
 3
@@ -90,13 +89,17 @@ Die Aufnahme erfolgt definitiv.
 
 § 6
 
-Aufnahme nach der dritten Klasse der Sekundarschule E in die
-erste Klasse der gymnasialen Abteilung*
+Aufnahme nach der dritten Klasse der Sekundarschule E in die erste Klasse der gymnasialen Abteilung*
 1
-Schüler und Schülerinnen der dritten Klasse der Sekundarschule E können
-für die Aufnahme in die erste Klasse der gymnasialen Abteilung das Verfahren mit Aufnahmeprüfung und Globalurteil gemäss Reglement über die
-Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen
-des Kantons Solothurn durchlaufen (Promotionsreglement Maturtiätsschulen 2)).*
+Schüler und Schülerinnen der dritten Klasse der Sekundarschule E werden
+prüfungsfrei aufgenommen, wenn sie im ersten Zeugnis des dritten Sekundarschuljahres die Promotionsbedingungen erfüllen und in den Fächern
+Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und
+Englisch) und Mathematik (doppelt gezählt) einen Notendurchschnitt von
+mindestens 5.20 aufweisen.*
+1bis
+Das Verfahren mit Aufnahmeprüfung und Globalurteil haben Schüler
+und Schülerinnen zu bestehen, welche die Voraussetzungen für die prüfungsfreie Aufnahme nicht erfüllen. Das Verfahren richtet sich nach dem
+Promotionsreglement Maturitätsschulen2).*
 2
 …*
 3
@@ -105,11 +108,6 @@ des Kantons Solothurn durchlaufen (Promotionsreglement Maturtiätsschulen 2)).*
 Die Aufnahme erfolgt definitiv.*
 5
 …*
-§ 7
-Zuständigkeit und Verfahren
-1
-Für die Aufnahme von der sechsten Klasse der Primarschule in den Leistungszug P der Sekundarstufe I sind die Schulleitungskonferenz der Schulen Thierstein (Schulleitungen der Primarstufe und Sekundarstufe I) und
-die Schulleitung des Regionalen Gymnasiums Laufental-Thierstein zuständig.*
 
 1)
 2)
@@ -120,14 +118,18 @@ BGS 413.412.
 BGS 414.441.5.
 
 414.116.221
+§ 7
+Zuständigkeit und Verfahren
+1
+Für die Aufnahme von der sechsten Klasse der Primarschule in den Leistungszug P der Sekundarstufe I sind die Schulleitungskonferenz der Schulen Thierstein (Schulleitungen der Primarstufe und Sekundarstufe I) und
+die Schulleitung des Regionalen Gymnasiums Laufental-Thierstein zuständig.*
 2
-
 Für die Aufnahme von der Sekundarschule E in den Leistungszug P der
 Sekundarstufe I ist die Schulleitung der abgebenden Schule zuständig. Sie
-stützt sich dabei auf die Empfehlung der Klassenlehrperson bzw. die Klas senkonferenz und bei fehlender Empfehlung auf den Antrag der Erziehungsberechtigten.*
+stützt sich dabei auf die Empfehlung der Klassenlehrperson bzw. die Klassenkonferenz und bei fehlender Empfehlung auf den Antrag der Erziehungsberechtigten.*
 3
 Zuständigkeit und Verfahren zur Aufnahme von der dritten Klasse der Sekundarschule E in die erste Klasse der gymnasialen Abteilung richten sich
-nach den Bestimmungen des Promotionsreglements Maturitätsschulen 1).*
+nach den Bestimmungen des Promotionsreglements Maturitätsschulen1).*
 4
 …*
 
@@ -166,12 +168,7 @@ Schuljahr 2017/2018: 3. Klasse der Sekundarschule E.
 § 12
 Aufhebung bisherigen Rechts
 1
-Das Reglement über die Aufnahme ins Regionale Gymnasium Laufental-Thierstein vom 5. Juni 20022) wird unter Vorbehalt von § 11 aufgehoben.
-§ 13
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. August 2011 in Kraft.
-
+Das Reglement über die Aufnahme ins Regionale Gymnasium LaufentalThierstein vom 5. Juni 20022) wird unter Vorbehalt von § 11 aufgehoben.
 1)
 2)
 
@@ -179,6 +176,14 @@ BGS 414.441.5.
 BGS 414.116.221.
 
 3
+
+414.116.221
+§ 13
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. August 2011 in Kraft.
+
+4
 
 414.116.221
 * Änderungstabelle - Nach Beschluss
@@ -262,6 +267,8 @@ Erlasstitel
 15.06.2015
 15.06.2015
 15.06.2015
+23.05.2017
+23.05.2017
 
 01.08.2015
 01.08.2015
@@ -280,6 +287,8 @@ Erlasstitel
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
 
 § 6 Abs. 1
 § 6 Abs. 2
@@ -298,8 +307,8 @@ Erlasstitel
 § 11 Abs. 1, a)
 § 11 Abs. 1, b)
 § 11 Abs. 1, c)
-
-4
+§ 6 Abs. 1
+§ 6 Abs. 1bis
 
 Änderung
 geändert
@@ -339,6 +348,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2015, 25
@@ -374,6 +385,10 @@ GS 2015, 25
 GS 2015, 25
 GS 2015, 25
 GS 2015, 25
+GS 2017, 29
+GS 2017, 29
+
+5
 
 414.116.221
 * Änderungstabelle - Nach Artikel
@@ -441,6 +456,8 @@ Inkrafttreten
 01.08.2015
 
 § 6 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1bis
 § 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 4
@@ -459,6 +476,8 @@ Inkrafttreten
 § 11 Abs. 1, c)
 
 15.06.2015
+23.05.2017
+23.05.2017
 15.06.2015
 15.06.2015
 15.06.2015
@@ -477,6 +496,8 @@ Inkrafttreten
 15.06.2015
 
 01.08.2015
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -493,6 +514,8 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+
+6
 
 Änderung
 geändert
@@ -516,6 +539,8 @@ aufgehoben
 Sachüberschrift
 geändert
 geändert
+geändert
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -551,6 +576,8 @@ GS 2015, 25
 GS 2015, 25
 GS 2015, 25
 GS 2015, 25
+GS 2017, 29
+GS 2017, 29
 GS 2015, 25
 GS 2015, 25
 GS 2015, 25
@@ -567,5 +594,3 @@ GS 2015, 25
 GS 2015, 25
 GS 2015, 25
 GS 2015, 25
-
-5
