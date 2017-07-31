@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "544"
 title: "Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen, privaten Berufsfachschulen und den Hochschulen des Kantons Luzern"
 lang: "de"
-version: "2017-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/2977/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/544/versions/3082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schul- und Studiengelder sowie die Gebühren an kantonal
 
 (Schulgeldverordnung)
 
-vom 03.03.2015 (Stand 01.03.2017)
+vom 03.03.2015 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 <sup>1</sup> Es werden folgende Gebühren für Anmeldung und Aufnahme erhoben:
 
-- a. für den Vorbereitungskurs, für die Studiengänge der Grundausbildung und für Diplomerweiterungsstudien
+- a. \* für den Vorbereitungskurs, für die Studiengänge der Ausbildung und für Diplomerweiterungsstudien
 - b. Gebühr für das Aufnahmeverfahren «sur dossier»
 
 <sup>2</sup> Es wird folgendes Schulgeld für den Vorbereitungskurs erhoben:
@@ -66,7 +66,7 @@ beschliesst:
 
 <sup>3</sup> Es werden pro Semester folgende Studiengebühren erhoben:
 
-- a. Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben müssen, ohne Module zu besuchen: Fr. 340.–).
+- a. \* Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton (Studierende, welche nur noch eine Bachelor- oder Masterarbeit abgeben oder Abschlussprüfungen wiederholen müssen, ohne Module zu besuchen: Fr. 340.–).
 - a.<sup>bis</sup> \* Gaststudierenden, die den Unterricht ausserhalb eines Austauschprogramms besuchen, wird nebst der allgemeinen Anmeldegebühr eine Gebühr von 150 Franken pro ECTS-Punkt auferlegt.
 - b. Den übrigen Studierenden oder solchen, welche ein Drittstudium absolvieren, wird nebst der allgemeinen Studiengebühr eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 - c. Instrumental- oder Gesangsunterricht pro Lektion von 45 Minuten (bei anderer Lektionsdauer im Verhältnis; exkl. allfällige Instrumentenmiete):
@@ -110,7 +110,7 @@ beschliesst:
   -  Studierende mit Wohnsitz im Kanton Luzern oder in einem Vereinbarungskanton
   -  Den übrigen Studierenden wird nebst dem allgemeinen Schulgeld eine Gebühr auferlegt, welche dem Beitrag der Vereinbarungskantone entspricht.
 
-<sup>3</sup> Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität folgende Gebühren und Schulgelder erhoben:
+<sup>3</sup> Es werden am Passerellen-Lehrgang für Inhaberinnen und Inhaber einer Berufsmaturität oder einer gesamtschweizerisch anerkannten Fachmaturität folgende Gebühren und Schulgelder erhoben: \*
 
 - a. Gebühr für das Aufnahmeverfahren
 - b. Schulgelder pro Semester:
@@ -150,9 +150,9 @@ beschliesst:
 
 <sup>2</sup> Es werden pro Woche folgende Gebühren für Unterkunft und Verpflegung erhoben:
 
-- a. intern
-- b. extern für Lernende (Mittagessen)
-- c. extern für Berufsleute (Mittagessen)
+- a. \* intern
+- b. \* extern für Lernende (Mittagessen)
+- c. \* extern für Berufsleute (Mittagessen)
 
 ###### § 6 Berufsfachschulen
 
@@ -269,7 +269,11 @@ beschliesst:
 
 ###### § 14 Spezialangebote
 
-<sup>1</sup> Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben.
+<sup>1</sup> Für Spezialangebote (Freikurse, Freifächer, Stützkurse, Förderkurse, Deutsch als Zweitsprache) können die Schulleitungen ein Kursgeld oder eine Einschreibegebühr von höchstens 270 Franken erheben. \*
+
+###### § 14a \* Geschwisterrabatt Instrumental- oder Gesangsunterricht
+
+<sup>1</sup> Die Gymnasien, Fachmittelschulen, Wirtschaftsmittelschulen, die Gesundheitsmittelschule, die Informatikmittelschule und die Fachklasse Grafik gewähren einen Geschwisterrabatt für den obligatorischen oder den ersten freiwilligen Instrumental- oder Gesangsunterricht von je Fr. 100.– pro Lernenden oder Lernende.
 
 ###### § 15 Benützungsgebühren und Beiträge zur Schadendeckung
 
@@ -320,11 +324,25 @@ G 2015 94
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.03.2015 | 01.07.2015 | Erstfassung | G 2015 94 |
+| § 2 Abs. 1, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 2 Abs. 3, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 2 Abs. 3, a.<sup>bis</sup> | 12.05.2015 | 01.08.2015 | eingefügt | G 2015 204 |
 | § 2 Abs. 3, c.<sup>bis</sup> | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
+| § 3 Abs. 1, b., 3.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 3.2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 4.1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 1, b., 4.2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 3 Abs. 3 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 4 | 14.02.2017 | 01.03.2017 | Titel geändert | G 2017-041 |
 | § 4 Abs. 2 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
+| § 4 Abs. 2, c., 1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 4 Abs. 2, c., 2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 4 Abs. 2, d., 1. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 4 Abs. 2, d., 2. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 5 Abs. 1 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 5 Abs. 2, a. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 5 Abs. 2, b. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 5 Abs. 2, c. | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
 | § 6 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 | § 6 Abs. 1, a. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
 | § 6 Abs. 1, b. | 31.05.2016 | 01.08.2016 | eingefügt | G 2016 90 |
@@ -347,6 +365,8 @@ G 2015 94
 | § 6 Abs. 4 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 5 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
 | § 6 Abs. 6 | 31.05.2016 | 01.08.2016 | aufgehoben | G 2016 90 |
+| § 14 Abs. 1 | 16.06.2017 | 01.08.2017 | geändert | G 2017-067 |
+| § 14a | 16.06.2017 | 01.08.2017 | eingefügt | G 2017-067 |
 | § 16 Abs. 1 | 31.05.2016 | 01.08.2016 | geändert | G 2016 90 |
 
 # Änderungstabelle - nach Beschlussdatum
@@ -382,6 +402,22 @@ G 2015 94
 | 31.05.2016 | 01.08.2016 | § 6 Abs. 6 | aufgehoben | G 2016 90 |
 | 31.05.2016 | 01.08.2016 | § 16 Abs. 1 | geändert | G 2016 90 |
 | 14.02.2017 | 01.03.2017 | § 4 | Titel geändert | G 2017-041 |
+| 16.06.2017 | 01.08.2017 | § 2 Abs. 1, a. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 2 Abs. 3, a. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 3 Abs. 1, b., 3.1. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 3 Abs. 1, b., 3.2. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 3 Abs. 1, b., 4.1. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 3 Abs. 1, b., 4.2. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 3 Abs. 3 | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 4 Abs. 2, c., 1. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 4 Abs. 2, c., 2. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 4 Abs. 2, d., 1. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 4 Abs. 2, d., 2. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 5 Abs. 2, a. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 5 Abs. 2, b. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 5 Abs. 2, c. | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 14 Abs. 1 | geändert | G 2017-067 |
+| 16.06.2017 | 01.08.2017 | § 14a | eingefügt | G 2017-067 |
 
 [^1]: SRL Nr. 680
 [^2]: SRL Nr. 400a
