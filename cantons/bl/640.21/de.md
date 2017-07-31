@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/7586/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/7587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. Januar 2017)
+Vom 11. Juni 2013 (Stand 1. August 2017)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20021),
 beschliesst:
@@ -413,7 +413,9 @@ Schülerin richten ein schriftliches Gesuch an den Klassenlehrer bzw. die Klas s
 Die Schulleitung entscheidet über das Gesuch auf Antrag der Klassenlehrerin
 bzw. des Klassenlehrers oder des Klassenkonventes.
 4
-Das Überspringen der 6. Klasse der Primarschule oder der 3. Klasse der Sekundarstufe I bedingt eine Empfehlung der Klassenlehrerin bzw. des Klassenlehrers oder des Klassenkonvents sowie die erfolgreiche Absolvierung der jeweiligen Übertrittsprüfung.
+Das Überspringen der 6. Klasse der Primarschule oder der 3. Klasse der Sekundarstufe I bedingt eine Empfehlung der Klassenlehrerin bzw. des Klassenlehrers oder des Klassenkonvents. *
+4bis
+Das Überspringen der 6. Klasse der Primarschule bedingt zusätzlich die erfolgreiche Absolvierung der Übertrittsprüfung. *
 5
 Die Verkürzung der dualen beruflichen Grundbildung richtet sich nach dem
 Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung.
@@ -741,9 +743,11 @@ a.
 Empfehlung des Klassenkonvents aufgrund der Gesamtbeurteilung;
 b.
 Durchschnitt aller promotionsrelevanten Fächer von mindestens 5.0;
-c. * Punktesumme (Summe aller Zeugnisnoten) von mindestens 40 für die die
-einfach zählenden Zeugnisnoten in den Fächern Französisch und Englisch sowie Biologie mit Chemie und Physik in der 3. Klasse und die doppelt zählenden Zeugnisnoten in den Fächern Deutsch, Mathematik sowie
-Biologie in der 1. Klasse und Biologie mit Chemie in der 2. Klasse.
+c. * in der 1. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern Französisch und Englisch sowie die doppelt zählenden Zeugnisnoten in den
+Fächern Deutsch, Mathematik und Biologie;
+d. * in der 2. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern Französisch, Englisch, Biologie und Chemie sowie die doppelt zählenden
+Zeugnisnoten in den Fächern Deutsch und Mathematik;
+e. * in der 3. Klasse eine Punktesumme (Summe aller Zeugnisnoten) von mindestens 40 für die einfach zählenden Zeugnisnoten in den Fächern Französisch und Englisch, die doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik sowie dem doppelt zählenden Notendurchschnitt der Fächer Biologie, Chemie und Physik.
 2
 Der Schüler oder die Schülerin kann mit Wiederholung in den Leistungszug
 mit den nächsthöheren Anforderungen übertreten, wenn mindestens eine der
@@ -755,6 +759,15 @@ Die Schulleitung entscheidet auf Gesuch der Erziehungsberechtigten über
 den Wechsel des Leistungszugs.
 5
 Beim Wechsel eines Leistungszuges oder der Wahlpflicht werden die erforderlichen Kenntnisse vorausgesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+16
+
+640.21
+
 2.3.3 Volksschulabschluss und Abschlusszertifikat
 § 46
 Volksschulabschluss
@@ -764,14 +777,7 @@ die Erfüllung der Mindestanforderungen am Ende der Volksschule.
 2
 In den Leistungszügen E und P gelten die grundlegenden Anforderungen
 nach Absolvierung der 3. Klasse als erfüllt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0147
-
-16
-
-640.21
-
+3
 Im Leistungszug A gelten die grundlegenden Anforderungen als erfüllt, wenn
 im Zeugnis am Ende der 3. Klasse in den Pflicht- und Wahlpflichtfächern ein
 Notendurchschnitt von 4.0 erreicht wird.
@@ -783,8 +789,6 @@ den Volksschulabschluss nicht erfüllt, wird die 3. Klasse einmal wiederholt, so
 Brückenangebot vorliegt.
 6
 Über Ausnahmen zu Absatz 4 entscheidet das Amt für Volksschulen auf Antrag der Erziehungsberechtigten oder der volljährigen Schülerin oder des volljährigen Schülers.
-3
-
 § 47
 Abschlusszertifikat
 1
@@ -820,9 +824,9 @@ GS 38.0147
 1
 Die Voraussetzungen für die Aufnahme in die Berufsvorbereitende Schule 2
 sind:
-a. * im 1. Zeugnis der 3. Klasse ein Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer von mindestens 5.25 sowie eine Punktesumme
-von mindestens 40 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie mit Chemie sowie Physik und den
-doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik;
+a. * im 1. Zeugnis der 3. Klasse einen Durchschnitt der Zeugnisnoten aller
+promotionsrelevanten Fächer von mindestens 5.25 sowie eine Punktesumme von mindestens 40 aus den einfach zählenden Zeugnisnoten in
+den Fächern Englisch und Französisch, den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik sowie dem Notendurchschnitt der Fächer Biologie, Chemie und Physik;
 b.
 eine Empfehlung des Klassenkonvents.
 2
@@ -841,20 +845,19 @@ Die Aufnahme in die Maturitätsabteilung des Gymnasiums setzt voraus:
 a.
 einen Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer
 von mindestens 5.0;
-b. * eine Punktesumme von mindestens 40 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie mit Chemie sowie Physik und den doppelt zählenden Zeugnisnoten in den Fächern
-Deutsch und Mathematik.
+b. * eine Punktesumme von mindestens 40 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch und Französisch, den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik sowie dem
+Notendurchschnitt der Fächer Biologie, Chemie und Physik.
 2
 Die Aufnahme in die Berufsmaturitätsschule, die Fachmittelschule und die
 Wirtschaftsmittelschule setzt voraus:
 a.
 einen Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer
 von mindestens 4.5;
-b. * eine Punktesumme von mindestens 36 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie mit Chemie sowie Physik und den doppelt zählenden Zeugnisnoten in den Fächern
-Deutsch und Mathematik.
-3
-Die Aufnahme in die Berufsvorbereitende Schule 2 setzt einen Durchschnitt
-der Zeugnisnoten aller promotionsrelevanten Fächer von mindestens 4.0 voraus.
-
+b. * eine Punktesumme von mindestens 36 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch und Französisch, den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik sowie dem
+Notendurchschnitt der Fächer Biologie, Chemie und Physik.
+2bis
+Die Aufnahme in die Fachmittelschule und die Wirtschaftsmittelschule setzt
+zudem das vorgängige Absolvieren einer von der Bildungs-, Kultur- und Sportdirektion angebotenen, berufs- und schulwahlbezogenen Neigungs- und Eignungsabklärung voraus. *
 1) GS 33.1377, SGS 640.61
 
 * Änderungstabellen am Schluss des Erlasses
@@ -865,6 +868,9 @@ GS 38.0147
 
 640.21
 
+Die Aufnahme in die Berufsvorbereitende Schule 2 setzt einen Durchschnitt
+der Zeugnisnoten aller promotionsrelevanten Fächer von mindestens 4.0 voraus.
+4
 Werden die Bedingungen gemäss den Absätzen 1 bis 3 in beiden Zeugnissen
 der 3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums, die Fachmittelschule und die Berufsvorbereitende Schule 2 definitiv; werden sie nur in einem der Zeugnisse erreicht, erfolgt
 die Aufnahme provisorisch. *
@@ -872,7 +878,7 @@ die Aufnahme provisorisch. *
 Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
 erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 im 1. oder 2. Zeugnis
 definitiv. *
-4
+3
 
 § 52
 Übertritte aus dem Leistungszug E in die Brückenangebote
@@ -885,23 +891,21 @@ Die Aufnahme in die Maturitätsabteilung des Gymnasiums setzt voraus:
 a.
 einen Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer
 von mindestens 4.0;
-b. * eine Punktesumme von mindestens 34 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie mit Chemie sowie Physik und den doppelt zählenden Zeugnisnoten in den Fächern
-Deutsch und Mathematik.
+*
+b.
+eine Punktesumme von mindestens 34 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch und Französisch, den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik sowie dem
+Notendurchschnitt der Fächer Biologie, Chemie und Physik.
 2
 Die Aufnahme in die Berufsmaturitätsschule, die Fachmittelschule und die
 Wirtschaftsmittelschule setzt voraus:
 a.
 einen Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer
 von mindestens 4.0;
-b. * eine Punktesumme von mindestens 32 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch, Französisch, Biologie mit Chemie sowie Physik und den doppelt zählenden Zeugnisnoten in den Fächern
-Deutsch und Mathematik.
-3
-Werden die Bedingungen gemäss den Absätzen 1 und 2 in beiden Zeugnissen der 3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die
-Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur in einem der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch. *
-4
-Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
-erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 im 1. oder 2. Zeugnis
-definitiv. *
+b. * eine Punktesumme von mindestens 32 aus den einfach zählenden Zeugnisnoten in den Fächern Englisch und Französisch, den doppelt zählenden Zeugnisnoten in den Fächern Deutsch und Mathematik sowie dem
+Notendurchschnitt der Fächer Biologie, Chemie und Physik.
+2bis
+Die Aufnahme in die Fachmittelschule und die Wirtschaftsmittelschule setzt
+zudem das vorgängige Absolvieren einer von der Bildungs-, Kultur- und Sportdirektion angebotenen, berufs- und schulwahlbezogenen Neigungs- und Eignungsabklärung voraus. *
 
 1) GS 33.1377, SGS 640.61
 
@@ -909,23 +913,21 @@ definitiv. *
 
 GS 38.0147
 
-19
-
 640.21
 
-§ 54
-Übertrittsprüfung
-1
-Schüler und Schülerinnen, die in keinem Zeugnis der 3. Klasse der Sekundarstufe I die Anforderungen zum Übertritt in die Maturitätsabteilung des Gymnasiums, die Berufsmaturitätsschule, die Fachmittelschule oder die Wirtschaftsmittelschule erreicht haben, können sich für die Übertrittsprüfung anmelden.
-2
-Die Übertrittsprüfung wird vom Amt für Volksschulen in Koordination mit dem
-Kanton Basel-Stadt durchgeführt.
-3
-Die Bildungs-, Kultur- und Sportdirektion erlässt ein Reglement über die Inhalte der Übertrittsprüfung, insbesondere über die Art, Durchführung und Gewichtung und die geforderten Bedingungen für den Zugang zu den jeweiligen weiterführenden Schulen.
+19
+
+Werden die Bedingungen gemäss den Absätzen 1 und 2 in beiden Zeugnissen der 3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die
+Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur in einem der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch. *
 4
-Nach erfolgreicher Absolvierung erfolgt die Aufnahme in die Maturitätsabteilung des Gymnasiums oder die Fachmittelschule provisorisch, in die Berufsmaturitätsschule oder die Wirtschaftsmittelschule definitiv. *
-5
-Beschwerden gegen Entscheide betreffend die Übertrittsprüfungen haben keine aufschiebende Wirkung.
+Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
+erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 im 1. oder 2. Zeugnis
+definitiv. *
+3
+
+§ 54 *
+
+…
 
 2.5 Übertritt aus den Brückenangeboten
 § 55
@@ -1231,21 +1233,20 @@ den Übertritt in die Sekundarstufe II.
 1bis
 Für Schülerinnen und Schüler, die im Schuljahr 2014/15 in die Sekundarstufe I eingetreten sind, gelten die §§ 8 und 47 dieser Verordnung ab Schuljahr
 2016/17 sinngemäss. *
+1ter
+In Abweichung von § 70 Absatz 1 Buchstabe d gelten für die Fachmittelschule und die Wirtschaftsmittelschule die §§ 51 Absatz 2bis und 53 Absatz 2bis
+dieser Verordnung bereits für Eintritte auf das Schuljahr 2018/2019. *
 2
-Die Verordnung vom 9. November 20041) über die Beurteilung, Beförderung,
+Die Verordnung vom 9. November 20041) über Beurteilung, Beförderung,
 Zeugnis und Übertritt (VO BBZ) gilt für Schüler und Schülerinnen beziehungsweise Lernende, die: *
 a. * auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder früher
 eingetreten sind (für die Sekundarstufe I) unter Vorbehalt von § 70 Absatz 1bis;
 b.
 auf das Schuljahr 2013/2014 in die Sekundarstufe II eintreten oder früher
 eingetreten sind (für die Sekundarstufe II);
-*
-c.
-auf die Schuljahre 2015/2016, 2016/2017, 2017/2018 und 2018/2019 in
-die Sekundarstufe II übertreten (für die Übertrittsbedingungen), wobei die
-Aufnahme an die Wirtschaftsmittelschule bei Erfüllung der Bedingungen
-in den §§ 41, 42, 42a und 42b VO BBZ in einem der beiden Zeugnisse
-definitiv erfolgt.
+c. * auf die Schuljahre 2015/2016, 2016/2017, 2017/2018 und 2018/2019 in
+die Sekundarstufe II übertreten (für die Übertrittsbedingungen, unter Vorbehalt von § 70 Absatz 1ter), wobei die Aufnahme an die Wirtschaftsmittelschule bei Erfüllung der Bedingungen in den §§ 41, 42, 42a und 42b VO
+BBZ in einem der beiden Zeugnisse definitiv erfolgt.
 3
 Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
 § 71
@@ -1961,6 +1962,126 @@ geändert
 
 GS 2017.026
 
+25.04.2017
+
+01.08.2017
+
+§ 22 Abs. 4
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 22 Abs. 4bis
+
+eingefügt
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 45 Abs. 1, lit. c.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 45 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 45 Abs. 1, lit. e.
+
+eingefügt
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 49 Abs. 1, lit. a.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 51 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 51 Abs. 2, lit. b.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 51 Abs. 2bis
+
+eingefügt
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 53 Abs. 1, lit. b.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 53 Abs. 2, lit. b.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 53 Abs. 2bis
+
+eingefügt
+
+GS 2017.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -1968,6 +2089,73 @@ GS 38.0147
 640.21
 
 28
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+25.04.2017
+
+01.08.2017
+
+§ 54
+
+aufgehoben
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 70 Abs. 1ter
+
+eingefügt
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 70 Abs. 2
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+§ 70 Abs. 2, lit. c.
+
+geändert
+
+GS 2017.026
+
+25.04.2017
+
+01.08.2017
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2017.026
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+29
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2160,6 +2348,26 @@ geändert
 
 GS 2015.033
 
+§ 22 Abs. 4
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
+§ 22 Abs. 4bis
+
+25.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.026
+
 § 23 Abs. 1
 
 19.05.2015
@@ -2260,6 +2468,36 @@ geändert
 
 GS 2016.016
 
+§ 45 Abs. 1, lit. c.
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
+§ 45 Abs. 1, lit. d.
+
+25.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.026
+
+§ 45 Abs. 1, lit. e.
+
+25.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.026
+
 § 47 Abs. 2, lit. a.
 
 31.05.2016
@@ -2300,7 +2538,54 @@ geändert
 
 GS 2016.016
 
+§ 49 Abs. 1, lit. a.
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 51 Abs. 1, lit. b.
+
+31.05.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.016
+
+§ 51 Abs. 1, lit. b.
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
+§ 51 Abs. 2, lit. b.
 
 31.05.2016
 
@@ -2312,13 +2597,23 @@ GS 2016.016
 
 § 51 Abs. 2, lit. b.
 
-31.05.2016
+25.04.2017
 
-01.08.2016
+01.08.2017
 
 geändert
 
-GS 2016.016
+GS 2017.026
+
+§ 51 Abs. 2bis
+
+25.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.026
 
 § 51 Abs. 4
 
@@ -2350,6 +2645,16 @@ geändert
 
 GS 2016.016
 
+§ 53 Abs. 1, lit. b.
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
 § 53 Abs. 2, lit. b.
 
 31.05.2016
@@ -2360,22 +2665,25 @@ geändert
 
 GS 2016.016
 
-* Änderungstabellen am Schluss des Erlasses
+§ 53 Abs. 2, lit. b.
 
-GS 38.0147
+25.04.2017
 
-640.21
+01.08.2017
 
-29
-Element
+geändert
 
-Beschluss
+GS 2017.026
 
-Inkraft seit
+§ 53 Abs. 2bis
 
-Wirkung
+25.04.2017
 
-Publiziert mit
+01.08.2017
+
+eingefügt
+
+GS 2017.026
 
 § 53 Abs. 3
 
@@ -2396,6 +2704,16 @@ GS 2015.015
 geändert
 
 GS 2015.015
+
+§ 54
+
+25.04.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.026
 
 § 54 Abs. 4
 
@@ -2627,6 +2945,16 @@ eingefügt
 
 GS 2016.016
 
+§ 70 Abs. 1ter
+
+25.04.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.026
+
 § 70 Abs. 2
 
 10.03.2015
@@ -2636,6 +2964,33 @@ GS 2016.016
 geändert
 
 GS 2015.015
+
+§ 70 Abs. 2
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0147
+
+640.21
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 70 Abs. 2, lit. a.
 
@@ -2657,6 +3012,16 @@ geändert
 
 GS 2015.015
 
+§ 70 Abs. 2, lit. c.
+
+25.04.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.026
+
 Anhang 1
 
 31.05.2016
@@ -2666,6 +3031,16 @@ Anhang 1
 Inhalt geändert
 
 GS 2016.016
+
+Anhang 1
+
+25.04.2017
+
+01.08.2017
+
+Inhalt geändert
+
+GS 2017.026
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2807,51 +3182,133 @@ Primarstufe
 
 Anhang Verordnung über die schulische Laufbahn
 
-1/6
+1/7
 
-10.
+Leistungszug
+
+A
+E
+P
+A
+E
+P
+A
+E
+P
+11.
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
 
 x
 x
 x
-
 x
 x
 x
-
-x
-x
-x
-Natur und Technik
-
-x
-x
-
-x
-x
-x
-x
-
 x
 x
 x
 x
 
 Anhang Verordnung über die schulische Laufbahn
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+2/7
+
+Sport
+
+x
+x
+x
+x
+x
+
 Musik
-Bewegung und Sport
 
-x
-x
-x
-x
-
-x
-x
-x
-x
-x
-x
+Werken
 
 x
 x
@@ -2859,134 +3316,100 @@ x
 x
 x
 x
+x
+x
+x
 
-Wahlpflichtfächer
+Textiles Gestalen
 
-Berufliche Orientierung
+Bildnerisches Gestalten
 
-Ethik, Religion, Gemeinschaft
+Hauswirtschaft
 
-Räume, Zeiten und Gesellschaften
+Physik
 
-Wirtschaft
+Chemie
 
-Bildnerisches, Textiles und Technisches Gestalten
+Biologie
 
-Arbeit und Haushalt
+x
+
+Geografie
+
+x
+x
+
+Geschichte
 
 MINT
 
+Geometrisches Zeichnen
+
 Mathematik
 
-Lingua mit Latein oder mit Italienisch
+LINGUA mit Italienisch
+
+LINGUA mit Latein
 
 Englisch
 
-Schule
-
-Schulstufe
-
-Jahrgangsstufe
-
+10.
 Französisch
 
 9.
-
 Deutsch
+
+Schuljahre
+
+Schulstufe
 
 Sekundarstufe I
 
-11.
+A2 Sekundarstufe I
 
-A2 Sekundarstufe
-X= promotions- oder übertrittsrelevant
-
-.
-
-2/6
-
-A3 Gymnasium und FMS
+x = promotions- oder übertrittsrelevant
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
-x
+A3a Maturitätsabteilung des Gymnasiums
 
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
 x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
+Keine Promotion im letzten Schuljahr
 x
 
 x
@@ -3001,22 +3424,29 @@ x
 
 x
 x
+x
+x
 
 x
 
-14.
-
-1
-
-Wahlpflichtfach am Gymnasium: Musik oder Bildnerisches Gestalten
+*Musik oder Bildnerisches Gestalten
+**A (Abschluss): Für die Maturität zählende Fächer
 
 Anhang Verordnung über die schulische Laufbahn
 
-Berufsfeldspezifischer Unterricht
+Schulspezifisches
+
+Wahlkurs
+
+Sport
 
 x
 
-Schulspezifischer Pool
+Maturaarbeit
+
+x
+
+Ergänzungsfach
 
 x
 
@@ -3024,7 +3454,90 @@ Schwerpunktfach
 
 x
 
-Wahlpflichtfächer 1
+Wahlpflichtfach*
+
+x
+
+Physik
+
+x
+x
+
+x
+x
+x
+
+Chemie
+
+Geschichte
+
+x
+x
+x
+
+Biologie
+
+Geografie
+
+x
+x
+x
+
+Mathematik
+
+Englisch
+
+x
+x
+x
+
+Wirtschaft und Recht
+
+Französisch
+
+Schuljahre
+12.
+13.
+14.
+15.
+A**
+
+Deutsch
+
+Schulstufe
+Sek. II
+
+x = promotions- oder übertrittsrelevant
+
+3/7
+
+A3b Fachmittelschule
+
+x
+x
+
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+*A (Abschluss): Für die Fachmaturität zählende Fächer
+
+Anhang Verordnung über die schulische Laufbahn
+
+4/7
+
+Selbständige Arbeit
+
+x
+
+Berufsfeld-Fächer
 
 x
 
@@ -3032,59 +3545,78 @@ Sport
 
 x
 
-Physik
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+Keine Promotion im letzten Schuljahr
+x
+x
+x
+x
+
+Musik
 
 x
+
+Bildnerisches Gestalten
+
+x
+
+Geografie
+
+x
+x
+
+Geschichte
 
 Chemie
 
 x
-
-Biologie
-
-Geographie
-
 x
 
 Wirtschaft und Recht
 
-Geschichte
+Biologie
 
-Schule
+x
+x
 
-Englisch
-
-13.
-
-FMS
-
-12.
+Physik
 
 Französisch
 
-15.
-
-Sek II
-
-14.
+x
+x
 
 Mathematik
 
+Englisch
+
+Schuljahre
+12.
 13.
+14.
+A*
 
 Deutsch
 
-12.
-
-Gymnasium
-
 Schulstufe
+Sek. II
 
-Jahrgangsstufe
+FMS
 
-X= promotions- oder übertrittsrelevant
+Schule
 
-3/6
+x = promotions- oder übertrittsrelevant
+
+x
 
 A4 BVS2
 X = promotions- oder übertrittsrelevant
@@ -3182,7 +3714,7 @@ X
 
 (x)
 
-4/6
+5/7
 
 13.
 Englisch
@@ -3262,7 +3794,7 @@ X= promotions- oder übertrittsrelevant
 
 x
 
-5/6
+6/7
 
 A5 Berufsmaturitätsschule 2
 
@@ -3335,4 +3867,4 @@ erlässt den Rahmenlehrplan für die Berufsmaturität, Bern, 18.Dezember 2012).
 
 Anhang Verordnung über die schulische Laufbahn
 
-6/6
+7/7
