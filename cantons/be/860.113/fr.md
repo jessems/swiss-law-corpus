@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/102651/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/102658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les prestations d’insertion sociale (OPIS)
-du 02.11.2011 (état au 01.01.2017)
+du 02.11.2011 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 71a, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LA-Soc) 1),
@@ -349,7 +349,8 @@ Art. 19a * Parents de jour
 1
 Lors de l'évaluation des places d'accueil de jour selon l'article 8, alinéa 1,
 lettre b de l'ordonnance réglant le placement d'enfants, il faut compter 1,5
-place pour les enfants de moins de 12 mois et les enfants aux besoins particuliers ainsi que 0,75 place à partir de l'entrée à l'école enfantine.
+place pour les enfants de moins de douze mois et 1,5 place au maximum pour
+les enfants requérant un encadrement particulier. *
 Art. 20
 Organisations d’accueil familial de jour
 1
@@ -1292,6 +1293,7 @@ Décision
 06.02.2017
 06.02.2017
 06.02.2017
+21.06.2017
 
 22
 Entrée en vigueur
@@ -1307,6 +1309,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
 
 Elément
 
@@ -1326,6 +1329,7 @@ Art. 37 al. 2, b
 Art. 59 al. 1, a
 Titre T2
 Art. T2-1
+Art. 19a al. 1
 
 introduit
 modifié
@@ -1339,6 +1343,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 16-083
 17-014
@@ -1352,6 +1357,7 @@ introduit
 17-014
 17-014
 17-014
+17-030
 
 23
 
@@ -1365,6 +1371,7 @@ Décision
 Texte législatif
 Art. 16 al. 2
 Art. 19a
+Art. 19a al. 1
 Art. 25 al. 1
 Art. 25 al. 1
 Art. 25 al. 1
@@ -1402,11 +1409,11 @@ Art. 36 al. 1, c
 Art. 37 al. 2
 Art. 37 al. 2
 Art. 37 al. 2
-Art. 37 al. 2, a
 
 02.11.2011
 16.11.2016
 16.11.2016
+21.06.2017
 27.03.2012
 16.09.2012
 03.03.2014
@@ -1444,12 +1451,12 @@ Art. 37 al. 2, a
 17.03.2012
 03.03.2014
 27.04.2015
-25.01.2016
 
 Entrée en vigueur
 01.01.2012
 01.01.2017
 01.01.2017
+01.08.2017
 01.08.2012
 01.08.2012
 01.08.2014
@@ -1487,7 +1494,6 @@ Entrée en vigueur
 01.01.2012
 01.01.2014
 01.01.2015
-01.01.2016
 
 Modification
 
@@ -1496,6 +1502,7 @@ Référence ROB
 première version
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1533,11 +1540,11 @@ abrogé
 modifié
 modifié
 modifié
-modifié
 
 11-133
 16-083
 16-083
+17-030
 12-32
 12-76
 14-33
@@ -1575,7 +1582,6 @@ modifié
 12-32
 14-33
 15-38
-16-010
 
 860.113
 
@@ -1585,6 +1591,7 @@ Elément
 
 Décision
 
+Art. 37 al. 2, a
 Art. 37 al. 2, a
 Art. 37 al. 2, b
 Art. 37 al. 2, b
@@ -1598,6 +1605,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+25.01.2016
 06.02.2017
 25.01.2016
 06.02.2017
@@ -1612,6 +1620,7 @@ Art. T2-1
 06.02.2017
 
 Entrée en vigueur
+01.01.2016
 01.01.2017
 01.01.2016
 01.01.2017
@@ -1637,11 +1646,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 
+16-010
 17-014
 16-010
 17-014
