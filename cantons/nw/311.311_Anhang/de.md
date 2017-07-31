@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.311_Anhang"
 title: "Regionales Schulabkommen Zentralschweiz (Anhang: Höhe der Beiträge und Regelung des Wohnsitzes)"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/69358/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/69360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13568"
 format: "pdf"
 ---
@@ -23,8 +23,7 @@ Sekundarstufe I
 (inkl. Untergymnasium)
 
 Beitrag pro Anwendbare
-1
-Schuljahr Wohnsitzregelung
+Schuljahr1 Wohnsitzregelung
 
 14‘100.- Art. 4 dieser Vereinbarung
 
@@ -53,77 +52,69 @@ Erwachsene,
 2.3
 2.4
 
+2.5
+
+2
+
+2.6
+
 Fachmaturitätsjahr und
 Vorbereitungskurse auf
 Hochschulstudiengänge,
 Teilzeitausbildungen je
 Jahreswochenlektion
 
-2.52
+600.- Art. 4 dieser Vereinbarung
 
 Aufgehoben
-
-2.6
-
 Berufsfachschulen:
 Validierungsverfahren
 - Teilpauschale I
 - Teilpauschale II
 - Teilpauschale III
 
+1‘300.1‘000.- Berufsfachschul5‘000.- vereinbarung
+
 3
 
 Tertiärstufe
 
-3.1
+3.14
 
 Fachschulen und Höhere
 Fachschulen, Vollzeitausbildungen
 
-3.2
+11'330.- Art. 4 dieser Vereinbarung
+
+3.24
 
 Fachschulen und Höhere
-Fachschulen, Teilzeitausbildungen je Jahreswo-
+Fachschulen, Teilzeitausbildungen je Jahreswochenlektion
 
-Stand: 1. August 2015
+380.- Art. 4 dieser Vereinbarung
 
-600.- Art. 4 dieser Vereinbarung
-
-1‘300.1‘000.- Berufsfachschul5‘000.- vereinbarung
-Interkantonale Fachschul11'330.- vereinbarung; für nicht
-anerkannte tertiäre Bildungsgänge Art. 4 dieser
-Vereinbarung
-
-Interkantonale
+Stand: 1. August 2018
 
 9
 
 311.311 Anhang
 Ausbildungstyp
 
-chenlektion
 3.33
 
 Aufgehoben
 
-3.4
+3.44
 
-Pädagogische Hochschulen Luzern, Schwyz und
-Zug:
-Diplomerweiterungsstudien (Erwerb einer
-Lehrbefähigung für ein
-zusaätzliches Fach) je
-ECTS-Punkt
+Pädagogische Hochschulen Luzern und Zug: Diplomerweiterungsstudien (Erwerb einer Lehrbefähigung für ein zusätzliches
+Fach) je ECTS-Punkt
 
 RSZ
 
 Beitrag pro Anwendbare
-1
-Schuljahr Wohnsitzregelung
+Schuljahr1 Wohnsitzregelung
 
-380.- Fachschulvereinbarung
-425.- Interkantonale
-Fachschulvereinbarung
+400.- Interkantonale Fachhochschulvereinbarung
 
 ________________________
 1
@@ -136,9 +127,13 @@ Beschluss der Konferenz der Vereinbarungskantone vom 14. Februar 2014; in Kraft 
 3
 Beschluss der Konferenz der Vereinbarungskantone vom 10. Februar 2015, A 2015,
 778; in Kraft seit 1. August 2015
+4
+Beschluss der Konferenz der Vereinbarungskantone vom 6. März 2017, A 2017, 500;
+Korrigenda in A 2018, 441; in Kraft seit 1. August 2017
 
 ANHANG II
-Die Liste der Schulen kann auf der Bildungsdirektion oder im Internet
-unter http://www.bildung-z.ch/bkz eingesehen werden.
+Die Liste der Schulen und die jeweilige Übernahme des Kantonsbeitrags kann auf der Bildungsdirektion oder im Internet unter
+http://bildung-z.ch/bkz/organisation/arbeiten/schulabkommen
+eingesehen werden.
 
 10
