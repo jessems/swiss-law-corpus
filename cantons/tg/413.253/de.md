@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.253"
 title: "Verordnung des Regierungsrates über die Ausbildung an den Fachmittelschulen der Thurgauischen Kantonsschulen"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/91132/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/91139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18344"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Ausbildung an
 den Fachmittelschulen der Thurgauischen Kantonsschulen
-vom 25. Januar 2005 (Stand 1. Juni 2017)
+vom 25. Januar 2005 (Stand 1. August 2017)
 
 1. Unterricht
 § 1
@@ -26,7 +26,8 @@ gewählt werden: *
 4. * …
 2 Die Ausbildung dauert drei Jahre. Sie schliesst mit einem Fachmittelschulausweis
 ab.
-3 Ein viertes Ausbildungsjahr führt in den Berufsfeldern Gesundheit, Pädagogik, Soziale Arbeit sowie Kommunikation und Information zur Fachmatura. *
+3 Ein viertes Ausbildungsjahr führt in den Berufsfeldern Gesundheit, Pädagogik,
+Soziale Arbeit sowie Kommunikation und Information zur Fachmatura. *
 § 2
 Fachmittelschulausweisfächer
 1 Grundlagenfächer und berufsfeldspezifische Fächer bilden die Fachmittelschulausweisfächer. *
@@ -568,55 +569,25 @@ RRV Ausbildung an den Fachmittelschulen
 
 6. Erwerb der Fachmatura Kommunikation und Information *
 § 38 *
-
-Studienrichtung Journalismus, Organisationskommunikation und Informationswissenschaft
+Vorausgesetzte Leistungen *
 1 Nach Erwerb des Fachmittelschulausweises Kommunikation und Information sind
-für die Studienrichtungen Journalismus, Organisationskommunikation und Informationswissenschaft folgende Leistungen zu erbringen:
-1.
-Nachweis von mindestens 24 Wochen Praktikum (Teil eines Vorstudienpraktikums). Die Festlegung der genauen Dauer und der Art des Praktikums erfolgt
-im Rahmen der Bestimmungen für die Zulassung zum Aufnahmeverfahren einer Fachhochschule;
-2.
-Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), mindestens auf Niveau B1 gemäss gemeinsamem europäischen Referenzrahmen;
-3.
-Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
-den zwei für die Sprachzertifikate gewählten Sprachgebieten;
-4.
-abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem
-angestrebten Studienbereich zu wählen. Die Arbeit ist in deutsch zu verfassen.
+folgende Leistungen zu erbringen: *
+1. * Nachweis von mindestens 24 Wochen Praktikum. Die Festlegung der genauen
+Dauer und der Art des Praktikums erfolgt im Rahmen der Bestimmungen für
+die Zulassung zum Aufnahmeverfahren einer Fachhochschule;
+2. * Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), wovon das eine Zertifikat mindestens das Niveau B2, das andere mindestens das Niveau B1 nachweisen muss (gemäss
+Gemeinsamen Europäischen Referenzrahmen);
+3. * Nachweis von je einem mindestens dreiwöchigen Sprachaufenthalt in den
+zwei für die Sprachzertifikate gewählten Sprachgebieten;
+4. * Abfassen und Präsentieren einer Fachmaturaarbeit. Die Arbeit kann in
+Deutsch, Französisch, Englisch, Spanisch oder Italienisch verfasst werden.
 § 39 *
-Studienrichtung Übersetzen
-1 Nach Erwerb des Fachmittelschulausweises Kommunikation und Information sind
-für die Studienrichtung Übersetzen folgende Leistungen zu erbringen:
-1.
-Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), mindestens auf Niveau B2 gemäss gemeinsamem europäischen Referenzrahmen;
-2.
-Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
-den zwei für die Sprachzertifikate gewählten Sprachgebieten;
-3.
-abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem
-angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch, englisch, spanisch oder italienisch verfasst werden.
+
+…
+
 § 40 *
-Studienrichtung Tourismus
-1 Nach Erwerb des Fachmittelschulausweises Kommunikation und Information sind
-für die Studienrichtung Tourismus folgende Leistungen zu erbringen:
-1.
-Nachweis von mindestens 24 Wochen Praktikum. Für den Studienstart fehlende Praktikumswochen sind nach Erlangung der Fachmatura zu absolvieren;
-2.
-Nachweis von Sprachzertifikaten in zwei Fremdsprachen (Französisch, Englisch, Spanisch oder Italienisch), mindestens auf Niveau B1 gemäss gemeinsamem europäischen Referenzrahmen;
-3.
-Nachweis von je einem mindestens dreiwöchigen Fremdsprachenaufenthalt in
-den zwei für die Sprachzertifikate gewählten Sprachgebieten;
 
-12
-
-RRV Ausbildung an den Fachmittelschulen
-
-4.
-
-413.253
-
-abfassen und präsentieren einer Fachmaturaarbeit. Das Thema ist aus dem
-angestrebten Studienbereich zu wählen. Die Arbeit kann in deutsch, französisch, englisch, spanisch oder italienisch verfasst werden.
+…
 
 § 41 *
 Bewertung der Fachmaturaarbeit
@@ -631,11 +602,18 @@ Praktikums. Das Nichtbestehen muss schriftlich begründet werden.
 § 43 *
 Bestehen der Fachmatura
 1 Das Fachmaturazeugnis Kommunikation und Information wird abgegeben, wenn
-das Praktikum – sofern verlangt – bestanden wurde, die Bewertung der Fachmaturaarbeit genügend ist und die weiteren Nachweise gemäss den §§ 38 bis 40 für die
-angestrebte Studienrichtung erbracht worden sind.
+das Praktikum bestanden wurde, die Bewertung der Fachmaturaarbeit genügend ist
+und die weiteren Nachweise gemäss § 38 erbracht worden sind. *
+
+12
+
+RRV Ausbildung an den Fachmittelschulen
+
+413.253
+
 § 44 *
 Wiederholung der Fachmatura
-1 Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum – sofern verlangt – nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen.
+1 Wenn die Fachmaturaarbeit ungenügend bewertet oder das Praktikum nicht bestanden wurde, sind sowohl die Fachmaturaarbeit als auch das Praktikum zu wiederholen. *
 2 Eine Wiederholung ist einmal möglich.
 3 Wenn der Nachweis für die Sprachaufenthalte oder Sprachzertifikate nicht erbracht
 wurde, kann dieser im darauffolgenden Fachmaturajahr erbracht werden. Eine genügende Fachmaturaarbeit und ein bestandenes Praktikum müssen nicht wiederholt
@@ -643,16 +621,9 @@ werden.
 § 45 *
 Fachmaturazeugnis
 1 Das Fachmaturazeugnis enthält die Angabe des Berufsfeldes, die Bestätigung über
-das erfolgreiche Absolvieren des Praktikums (sofern verlangt), das Thema und die
-Beurteilung der Fachmaturaarbeit, die Studienrichtung und die gemäss den §§ 38 bis
-40 verlangten Nachweise.
+das erfolgreiche Absolvieren des Praktikums, das Thema und die Beurteilung der
+Fachmaturaarbeit und die gemäss § 38 verlangten Nachweise. *
 2 Das Fachmaturazeugnis wird von der Vorsteherin oder dem Vorsteher des Departements sowie von der Rektorin oder vom Rektor unterzeichnet.
-
-13
-
-413.253
-
-RRV Ausbildung an den Fachmittelschulen
 
 7. Übergangs- und Schlussbestimmungen *
 § 46 *
@@ -666,7 +637,7 @@ Kantonsschulen vom 25. Januar 2005 in der Fassung vom 27. Mai 2008 durchgeführt
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-14
+13
 
 413.253
 
@@ -717,6 +688,8 @@ Titel 4.
 § 25 Abs. 1
 § 25 Abs. 1
 § 25 Abs. 1, 1.
+
+14
 
 Beschluss
 25.01.2005
@@ -898,9 +871,10 @@ ABl. 4/2005
 19/2016
 19/2016
 
-15
-
 413.253
+
+RRV Ausbildung an den Fachmittelschulen
+
 Element
 § 25 Abs. 1, 2.
 § 25 Abs. 1, 3.
@@ -947,10 +921,6 @@ Titel 4a.
 Titel 5.
 § 32
 § 32
-
-16
-
-RRV Ausbildung an den Fachmittelschulen
 
 Beschluss
 03.05.2016
@@ -1140,10 +1110,9 @@ Amtsblatt
 50/2010
 19/2016
 
+15
+
 413.253
-
-RRV Ausbildung an den Fachmittelschulen
-
 Element
 § 32 Abs. 1, 2.
 § 33
@@ -1153,17 +1122,32 @@ Element
 § 37
 Titel 6.
 § 38
+§ 38
+§ 38 Abs. 1
+§ 38 Abs. 1, 1.
+§ 38 Abs. 1, 2.
+§ 38 Abs. 1, 3.
+§ 38 Abs. 1, 4.
 § 39
+§ 39
+§ 40
 § 40
 § 41
 § 42
 § 43
+§ 43 Abs. 1
 § 44
+§ 44 Abs. 1
 § 45
+§ 45 Abs. 1
 Titel 7.
 § 46
 § 47
 Anhang 1
+
+16
+
+RRV Ausbildung an den Fachmittelschulen
 
 Beschluss
 03.05.2016
@@ -1174,13 +1158,24 @@ Beschluss
 14.12.2010
 14.12.2010
 14.12.2010
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+03.05.2016
+14.12.2010
+03.05.2016
+14.12.2010
+03.05.2016
 14.12.2010
 14.12.2010
 14.12.2010
+03.05.2016
 14.12.2010
+03.05.2016
 14.12.2010
-14.12.2010
-14.12.2010
+03.05.2016
 14.12.2010
 14.12.2010
 14.12.2010
@@ -1195,13 +1190,24 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2011
+01.08.2017
+01.01.2011
+01.08.2017
 01.01.2011
 01.01.2011
 01.01.2011
+01.08.2017
 01.01.2011
+01.08.2017
 01.01.2011
-01.01.2011
-01.01.2011
+01.08.2017
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1216,13 +1222,24 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1237,19 +1254,28 @@ Amtsblatt
 50/2010
 50/2010
 50/2010
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
+19/2016
 50/2010
+19/2016
 50/2010
-50/2010
-50/2010
-50/2010
-50/2010
-50/2010
+19/2016
 50/2010
 50/2010
 50/2010
 19/2016
-
-17
+50/2010
+19/2016
+50/2010
+19/2016
+50/2010
+50/2010
+50/2010
+19/2016
 
 413.253
 
