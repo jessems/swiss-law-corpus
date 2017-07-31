@@ -3,1039 +3,530 @@ jurisdiction: "VS"
 number: "413.110"
 title: "Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/93974/de"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.110/versions/2295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18668"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.110
 
-Reglement
-über die Schulzeit am Gymnasium und die
-Maturitätsprüfungen
-vom 10.06.2009 (Stand 01.09.2010)
+Reglement<br>über die Schulzeit am Gymnasium und die Maturitätsprüfungen
+
+vom 10.06.2009 (Stand 01.08.2017)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli
-1962;
-eingesehen die Verordnung des Bundesrates über die Anerkennung von
-gymnasialen Maturitätsausweisen vom 15. Februar 1995 (MAV);
-eingesehen das Reglement der Schweizerischen Konferenz der Kantonalen
-Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar 1995 (MAR);
+
+eingesehen das Gesetz über das öffentliche Unterrichtswesen vom 4. Juli 1962;
+
+eingesehen die Verordnung des Bundesrates über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar 1995 (MAV);
+
+eingesehen das Reglement der Schweizerischen Konferenz der Kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar 1995 (MAR);
+
 auf Antrag des Departements für Erziehung, Kultur und Sport,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Das vorliegende Reglement regelt die Bestimmungen über die Schulzeit
-an den kantonalen Kollegien (nachfolgend: Kollegium(-ien)), welche auf die
-gymnasialen Maturitäten vorbereiten.
-1
+<sup>1</sup> Das vorliegende Reglement regelt die Bestimmungen über die Schulzeit an den kantonalen Kollegien (nachfolgend: Kollegium(-ien)), welche auf die gymnasialen Maturitäten vorbereiten.
 
-Es legt die Prüfungsbedingungen und die Voraussetzungen zum Erhalt
-des Maturitätsausweises fest.
-2
+<sup>2</sup> Es legt die Prüfungsbedingungen und die Voraussetzungen zum Erhalt des Maturitätsausweises fest.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 2 Ziele der gymnasialen Ausbildung
 
-1
+<sup>1</sup> Ziel der Maturitätsschule ist es, den Schülern im Hinblick auf ein lebenslanges Lernen grundlegende Kenntnisse, die dem Mittelschulniveau entsprechen, zu vermitteln sowie ihre geistige Offenheit und die Fähigkeit zu selbständigem Urteilen zu fördern. Die Gymnasien streben eine breit gefächerte, ausgewogene und kohärente Bildung an, nicht aber eine fachspezifische oder berufliche Ausbildung. Die Schüler gelangen zu jener persönlichen Reife, die Voraussetzung für ein Hochschulstudium ist und die sie auf anspruchsvolle Aufgaben in der Gesellschaft vorbereitet. Die Gymnasien fördern gleichzeitig die Intelligenz, die Willenskraft, die Sensibilität in ethischen und musischen Belangen sowie die physischen Fähigkeiten ihrer Schüler.
 
-413.110
-Art. 2
+<sup>2</sup> Die Schüler sind fähig, sich den Zugang zu neuem Wissen zu erschliessen, ihre Neugier, ihre Vorstellungskraft und ihre Kommunikationsfähigkeit zu entfalten sowie allein und in Gruppen zu arbeiten. Sie sind nicht nur gewohnt, logisch zu denken und zu abstrahieren, sondern haben auch Übung im intuitiven, analogen und vernetzten Denken. Sie haben somit Einsicht in die Methodik wissenschaftlicher Arbeit.
 
-Ziele der gymnasialen Ausbildung
+<sup>3</sup> Die Schüler beherrschen eine Landessprache und erwerben sich grundlegende Kenntnisse in anderen nationalen und fremden Sprachen. Sie sind fähig, sich klar, treffend und einfühlsam zu äussern und lernen, Reichtum und Besonderheit der mit einer Sprache verbundenen Kultur zu erkennen.
 
-Ziel der Maturitätsschule ist es, den Schülern im Hinblick auf ein lebenslanges Lernen grundlegende Kenntnisse, die dem Mittelschulniveau entsprechen, zu vermitteln sowie ihre geistige Offenheit und die Fähigkeit zu
-selbständigem Urteilen zu fördern. Die Gymnasien streben eine breit gefächerte, ausgewogene und kohärente Bildung an, nicht aber eine fachspezifische oder berufliche Ausbildung. Die Schüler gelangen zu jener persönlichen Reife, die Voraussetzung für ein Hochschulstudium ist und die sie auf
-anspruchsvolle Aufgaben in der Gesellschaft vorbereitet. Die Gymnasien
-fördern gleichzeitig die Intelligenz, die Willenskraft, die Sensibilität in ethischen und musischen Belangen sowie die physischen Fähigkeiten ihrer
-Schüler.
-1
+<sup>4</sup> Die Schüler finden sich in ihrer natürlichen, technischen, gesellschaftlichen und kulturellen Umwelt zurecht und dies in Bezug auf die Gegenwart und die Vergangenheit, auf schweizerischer und internationaler Ebene. Sie bereiten sich darauf vor, Verantwortung gegenüber sich selber, den Mitmenschen, der Gesellschaft und der Natur wahrzunehmen.
 
-Die Schüler sind fähig, sich den Zugang zu neuem Wissen zu erschliessen, ihre Neugier, ihre Vorstellungskraft und ihre Kommunikationsfähigkeit
-zu entfalten sowie allein und in Gruppen zu arbeiten. Sie sind nicht nur
-gewohnt, logisch zu denken und zu abstrahieren, sondern haben auch
-Übung im intuitiven, analogen und vernetzten Denken. Sie haben somit
-Einsicht in die Methodik wissenschaftlicher Arbeit.
-2
+###### Art. 3 Soziale Kompetenzen der Schüler
 
-Die Schüler beherrschen eine Landessprache und erwerben sich grundlegende Kenntnisse in anderen nationalen und fremden Sprachen. Sie sind
-fähig, sich klar, treffend und einfühlsam zu äussern und lernen, Reichtum
-und Besonderheit der mit einer Sprache verbundenen Kultur zu erkennen.
-3
+<sup>1</sup> Die Schulzeit am Gymnasium soll die Selbständigkeit der Schüler und ihren Sinn für Verantwortung und Solidarität fördern. Besondere Beachtung wird auf Teamfähigkeit gelegt.
 
-Die Schüler finden sich in ihrer natürlichen, technischen, gesellschaftlichen und kulturellen Umwelt zurecht und dies in Bezug auf die Gegenwart
-und die Vergangenheit, auf schweizerischer und internationaler Ebene. Sie
-bereiten sich darauf vor, Verantwortung gegenüber sich selber, den Mitmenschen, der Gesellschaft und der Natur wahrzunehmen.
-4
+<sup>2</sup> In diesem Sinn beteiligt sich jeder Schüler aktiv am Schulleben und verpflichtet sich, Verantwortung zu übernehmen, indem er regelmässig und fleissig arbeitet.
 
-Art. 3
+<sup>3</sup> Zudem bemüht sich jeder Schüler, die Mitmenschen zu achten und ein Klima aufrecht zu erhalten, welches günstige Voraussetzungen zum Lernen in der Schule und in der Klasse fördert.
 
-Soziale Kompetenzen der Schüler
+###### Art. 4 Besondere Regelungen
 
-Die Schulzeit am Gymnasium soll die Selbständigkeit der Schüler und ihren Sinn für Verantwortung und Solidarität fördern. Besondere Beachtung
-wird auf Teamfähigkeit gelegt.
-1
+<sup>1</sup> Weisungen über den Besuch des Unterrichts, das Benehmen, die Disziplin, die Beurlaubungen, die Absenzen und die Strafmassnahmen sind Gegenstand besonderer Regelungen durch den Staatsrat.
 
-In diesem Sinn beteiligt sich jeder Schüler aktiv am Schulleben und verpflichtet sich, Verantwortung zu übernehmen, indem er regelmässig und
-fleissig arbeitet.
-2
+<sup>2</sup> Jedes Kollegium erlässt ein schulinternes Reglement. Es wird dem Departement für Erziehung, Kultur und Sport (nachfolgend: Departement) zur Genehmigung unterbreitet.
 
-Zudem bemüht sich jeder Schüler, die Mitmenschen zu achten und ein Klima aufrecht zu erhalten, welches günstige Voraussetzungen zum Lernen in
-der Schule und in der Klasse fördert.
-3
+# 2 Aufnahme, Übertritte und Zuteilung der Schüler in die Kollegien
 
-2
+###### Art. 5 Aufnahmegesuche
 
-413.110
-Art. 4
+<sup>1</sup> Die Aufnahmegesuche für das erste Jahr für Schüler, die ihre Schulzeit im Kanton absolviert haben, werden von den Direktionen der Orientierungsschule oder von anerkannten Privatschulen an die Direktion der betroffenen Kollegien gerichtet.
 
-Besondere Regelungen
+<sup>2</sup> Das Departement erlässt Weisungen bezüglich der Aufnahmegesuche und der Einschreibetermine.
 
-Weisungen über den Besuch des Unterrichts, das Benehmen, die Disziplin, die Beurlaubungen, die Absenzen und die Strafmassnahmen sind Gegenstand besonderer Regelungen durch den Staatsrat.
-1
+###### Art. 6 Aufnahmebedingungen ins erste Jahr
 
-Jedes Kollegium erlässt ein schulinternes Reglement. Es wird dem Departement für Erziehung, Kultur und Sport (nachfolgend: Departement) zur
-Genehmigung unterbreitet.
-2
+<sup>1</sup> Schüler der Orientierungsschulen des Kantons, welche die in Artikel 66 festgelegten Bedingungen des Gesetzes über die Orientierungsschulen vom 10 September 2009 erfüllen, können ins Kollegium aufgenommen werden. \*
 
-2 Aufnahme, Übertritte und Zuteilung der Schüler in die
-Kollegien
-Art. 5
+<sup>2</sup> Schüler von privaten und vom Kanton anerkannten Orientierungsschulen werden zu den gleichen Bedingungen zugelassen wie Schüler der öffentlichen Schule.
 
-Aufnahmegesuche
+<sup>3</sup> Schüler öffentlicher Schulen, welche auf eine gymnasiale Maturität vorbereiten, anderer Kantone, mit welchen das Wallis eine Vereinbarung betreffend die Aufnahmebedingungen abgeschlossen hat, werden aufgenommen.
 
-Die Aufnahmegesuche für das erste Jahr für Schüler, die ihre Schulzeit im
-Kanton absolviert haben, werden von den Direktionen der Orientierungsschule oder von anerkannten Privatschulen an die Direktion der betroffenen
-Kollegien gerichtet.
-1
+<sup>4</sup> Schüler ausserkantonaler öffentlicher Schulen, welche auf die gymnasiale Maturität vorbereiten, werden aufgenommen. Entsprechend ihrem Wissensstand können sie einer Aufnahmeprüfung unterstellt werden.
 
-Das Departement erlässt Weisungen bezüglich der Aufnahmegesuche
-und der Einschreibetermine.
-2
+###### Art. 7 Spezielle Aufnahmefälle
 
-Art. 6
+<sup>1</sup> Kandidaten, welche die in Artikel 6 aufgeführten Bedingungen nicht erfüllen, die aber über eine genügende Ausbildung verfügen, können aufgrund der Resultate einer Prüfung oder einer globalen Beurteilung aufgenommen zu werden.
 
-Aufnahmebedingungen ins erste Jahr
+<sup>2</sup> Das Schuljahr, in welches sie aufgenommen werden, wird von Fall zu Fall entsprechend ihrem Wissensstand bestimmt und, gegebenenfalls, den Resultaten einer Prüfung.
 
-Schüler der Orientierungsschulen des Kantons, welche die in Artikel 19,
-20 und 21 festgelegten Bedingungen des Gesetzes über die Orientierungsschulen vom 13. Mai 1987 erfüllen, können ins Kollegium aufgenommen
-werden.
-1
+###### Art. 8 Übertritte
 
-Schüler von privaten und vom Kanton anerkannten Orientierungsschulen
-werden zu den gleichen Bedingungen zugelassen wie Schüler der öffentlichen Schule.
-2
+<sup>1</sup> Übertritte zwischen den anderen Schulen der Sekundarstufe II und dem Kollegium sind möglich.
 
-Schüler öffentlicher Schulen, welche auf eine gymnasiale Maturität vorbereiten, anderer Kantone, mit welchen das Wallis eine Vereinbarung betreffend die Aufnahmebedingungen abgeschlossen hat, werden aufgenommen.
-3
+<sup>2</sup> Die Bedingungen werden durch Richtlinien des Departements bestimmt.
 
-Schüler ausserkantonaler öffentlicher Schulen, welche auf die gymnasiale
-Maturität vorbereiten, werden aufgenommen. Entsprechend ihrem Wissensstand können sie einer Aufnahmeprüfung unterstellt werden.
-4
+###### Art. 9 Zuteilung der Schüler
 
-3
+<sup>1</sup> Die Schüler dürfen den Schulort ihrer gymnasialen Ausbildung frei wählen.
 
-413.110
-Art. 7
+<sup>2</sup> In der Stadt Sitten werden die Schüler unter der Verantwortung der Rektoren auf die Kollegien La Planta und Les Creusets aufgeteilt.
 
-Spezielle Aufnahmefälle
+###### Art. 10 Aufnahmebestätigung
 
-Kandidaten, welche die in Artikel 6 aufgeführten Bedingungen nicht erfüllen, die aber über eine genügende Ausbildung verfügen, können aufgrund
-der Resultate einer Prüfung oder einer globalen Beurteilung aufgenommen
-zu werden.
-1
+<sup>1</sup> Der betreffende Rektor bestätigt den Eltern oder dem mündigen Schüler die Aufnahme ins Kollegium.
 
-Das Schuljahr, in welches sie aufgenommen werden, wird von Fall zu Fall
-entsprechend ihrem Wissensstand bestimmt und, gegebenenfalls, den Resultaten einer Prüfung.
-2
-
-Art. 8
-
-Übertritte
-
-Übertritte zwischen den anderen Schulen der Sekundarstufe II und dem
-Kollegium sind möglich.
-1
-
-2
-
-Die Bedingungen werden durch Richtlinien des Departements bestimmt.
-
-Art. 9
-1
-
-Zuteilung der Schüler
-
-Die Schüler dürfen den Schulort ihrer gymnasialen Ausbildung frei wählen.
-
-In der Stadt Sitten werden die Schüler unter der Verantwortung der Rektoren auf die Kollegien La Planta und Les Creusets aufgeteilt.
-2
-
-Art. 10
-
-Aufnahmebestätigung
-
-Der betreffende Rektor bestätigt den Eltern oder dem mündigen Schüler
-die Aufnahme ins Kollegium.
-1
-
-3 Organisation der Ausbildung
-Art. 11
-
-Organisation
-
-Die gymnasiale Ausbildung am Kollegium erstreckt sich über fünf Jahre
-gemäss einem Ablauf und einem Unterricht, gestützt auf die Verordnung
-über die Anerkennung der gymnasialen Maturitätsausweisen (MAV) und
-das Reglement der EDK über die Anerkennung der gymnasialen Matiritätsausweisen (MAR), respektive dem Rahmenlehrplan der EDK.
-1
-
-4
-
-413.110
-Art. 12
-
-Fächer
-
-Während der fünf Jahre, die der Maturitätsprüfungen vorausgehen, umfasst der Unterricht folgende Fächer:
-1
-
-a)
-
-b)
-
-c)
-
-Grundlagenfächer:
-1.
-die Erstsprache: Deutsch für das Oberwallis und Französisch für
-das Unterwallis,
-2.
-die zweite Sprache: Französisch oder Deutsch, je nach Sprachregion,
-3.
-eine dritte Sprache: Englisch, Italienisch oder Griechisch,
-4.
-Mathematik,
-5.
-Visuelle Kunst,
-6.
-Biologie,
-7.
-Chemie,
-8.
-Geographie,
-9.
-Geschichte,
-10. Einführung in Wirtschaft und Recht,
-11. Musik,
-12. Philosophie,
-13. Physik;
-Das Schwerpunktfach ist aus den folgenden Fächern oder Fächergruppen auszuwählen:
-1.
-Englisch,
-2.
-Visuelle Kunst,
-3.
-Biologie und Chemie,
-4.
-Wirtschaft und Recht,
-5.
-Spanisch,
-6.
-Griechisch,
-7.
-Italienisch,
-8.
-Latein,
-9.
-Musik,
-10. Physik und Anwendungen der Mathematik;
-das Ergänzungsfach ist aus den folgenden Fächern oder Fächergruppen auszuwählen:
-1.
-Visuelle Kunst,
-2.
-Anwendungen der Mathematik,
-5
-
-413.110
-
-d)
-
-e)
-f)
-
-3.
-Biologie,
-4.
-Chemie,
-5.
-Wirtschaft und Recht,
-6.
-Religionslehre,
-7.
-Geographie,
-8.
-Geschichte,
-9.
-Informatik,
-10. Musik,
-11. Pädagogik/Psychologie,
-12. Philosophie,
-13. Physik,
-14. Sport;
-Die kantonalen Fächer:
-1.
-Religionslehre,
-2.
-Informatik,
-3.
-Wahl im ersten Jahr: Latein oder Italienisch-Wirtschaft (kombinierte Fächer, vgl. Art. 13) für die Kollegien im Unterwallis; Latein oder Italienisch für das Kollegium im Oberwallis;
-Sporterziehung;
-Die Maturitätsarbeit.
+# 3 Organisation der Ausbildung
 
-Das Department legt im Einvernehmen mit jedem Kollegium die den
-Schülern angebotenen Schwerpunkt- und Ergänzungsfächer sowie die dritte Sprache fest.
-2
+###### Art. 11 Organisation
 
-Art. 13
-
-Kombinierte Fächer
+<sup>1</sup> Die gymnasiale Ausbildung am Kollegium erstreckt sich über fünf Jahre gemäss einem Ablauf und einem Unterricht, gestützt auf die Verordnung über die Anerkennung der gymnasialen Maturitätsausweisen (MAV) und das Reglement der EDK über die Anerkennung der gymnasialen Matiritätsausweisen (MAR), respektive dem Rahmenlehrplan der EDK.
 
-Als kombinierte Fächer werden jene bezeichnet, die eine gewichtete
-Durchschnittsnote haben, entsprechend der in Artikel 25 erklärten Berechnungsmethode.
-1
+###### Art. 12 Fächer
 
-Art. 14
+<sup>1</sup> Während der fünf Jahre, die der Maturitätsprüfungen vorausgehen, umfasst der Unterricht folgende Fächer:
 
-Minimale Schülerzahl für die Führung eines Faches
+- a) Grundlagenfächer:
+  -  Sprache I: Deutsch für das Oberwallis und Französisch für das Unterwallis,
+  -  Sprache II: Französisch oder Deutsch, je nach Sprachregion,
+  -  Sprache III: Englisch, Italienisch oder Griechisch,
+  -  Mathematik,
+  -  Visuelle Kunst,
+  -  Biologie,
+  -  Chemie,
+  -  Geographie,
+  -  Geschichte,
+  -  Einführung in Wirtschaft und Recht,
+  -  Musik,
+  -  Philosophie,
+  -  Physik;
+- b) Das Schwerpunktfach ist aus den folgenden Fächern oder Fächergruppen auszuwählen:
+  -  Englisch,
+  -  Visuelle Kunst,
+  -  Biologie und Chemie,
+  -  Wirtschaft und Recht,
+  -  Spanisch,
+  -  Griechisch,
+  -  Italienisch,
+  -  Latein,
+  -  Musik,
+  -  Physik und Anwendungen der Mathematik;
+- c) das Ergänzungsfach ist aus den folgenden Fächern oder Fächergruppen auszuwählen:
+  -  Visuelle Kunst,
+  -  Anwendungen der Mathematik,
+  -  Biologie,
+  -  Chemie,
+  -  Wirtschaft und Recht,
+  -  Religionslehre,
+  -  Geographie,
+  -  Geschichte,
+  -  Informatik,
+  -  Musik,
+  -  Pädagogik/Psychologie,
+  -  Philosophie,
+  -  Physik,
+  -  Sport;
+- d) Die kantonalen Fächer:
+  -  Religionslehre,
+  -  Informatik,
+  -  Wahl im ersten Jahr: Latein oder Italienisch-Wirtschaft (kombinierte Fächer, vgl. Art. 13) für die Kollegien im Unterwallis; Latein oder Italienisch für das Kollegium im Oberwallis;
+- e) Sporterziehung;
+- f) Die Maturitätsarbeit.
 
-Das Departement bestimmt in einer entsprechenden Weisung die zum
-Unterricht in einem Fach erforderliche minimale Schülerzahl.
-1
+<sup>2</sup> Das Department legt im Einvernehmen mit jedem Kollegium die den Schülern angebotenen Schwerpunkt- und Ergänzungsfächer sowie die Sprache III fest. \*
 
-6
+###### Art. 13 Kombinierte Fächer
 
-413.110
-Art. 15
+<sup>1</sup> Als kombinierte Fächer werden jene bezeichnet, die eine gewichtete Durchschnittsnote haben, entsprechend der in Artikel 25 erklärten Berechnungsmethode.
 
-Wahl der Schwerpunktfächer
+###### Art. 14 Minimale Schülerzahl für die Führung eines Faches
 
-Im Verlaufe des zweiten Semesters des ersten Jahres trifft der Schüler
-die Wahl des Schwerpunktfachs. Alle angebotenen Fächer stehen ihm zur
-Wahl offen. Muss er dabei eventuell einen Programmteil des ersten Jahres
-nachholen, gehen die daraus entstehenden Kosten zu Lasten des Schülers.
-1
+<sup>1</sup> Das Departement bestimmt in einer entsprechenden Weisung die zum Unterricht in einem Fach erforderliche minimale Schülerzahl.
 
-In den Unterwalliser Kollegien werden ab Ende des ersten Schuljahres
-zwei Niveaus in Mathematik vorgeschlagen. Der erweiterte Mathematikunterricht ist Schülern vorbehalten, die folgende Schwerpunktfächer (Fächergruppen) wählen: Physik und Anwendungen der Mathematik sowie Biologie
-und Chemie.
-2
+###### Art. 15 Wahl der Schwerpunktfächer
 
-Art. 16
+<sup>1</sup> Im Verlaufe des zweiten Semesters des ersten Jahres trifft der Schüler die Wahl des Schwerpunktfachs. Alle angebotenen Fächer stehen ihm zur Wahl offen. Muss er dabei eventuell einen Programmteil des ersten Jahres nachholen, gehen die daraus entstehenden Kosten zu Lasten des Schülers.
 
-Einschränkungen bei den Wahlfächern
+<sup>2</sup> In den Unterwalliser Kollegien werden ab Ende des ersten Schuljahres zwei Niveaus in Mathematik vorgeschlagen. Der erweiterte Mathematikunterricht ist Schülern vorbehalten, die folgende Schwerpunktfächer (Fächergruppen) wählen: Physik und Anwendungen der Mathematik sowie Biologie und Chemie.
 
-Eine als Grundlagenfach gewählte Sprache darf nicht als Schwerpunktfach gewählt werden.
-1
+###### Art. 16 Einschränkungen bei den Wahlfächern
 
-Dasselbe Fach darf nicht zugleich als Schwerpunktfach und Ergänzungsfach gewählt werden.
-2
+<sup>1</sup> Eine als Grundlagenfach gewählte Sprache darf nicht als Schwerpunktfach gewählt werden.
 
-Musik oder Visuelle Kunst als Schwerpunktfach schliesst Musik, Visuelle
-Kunst oder Sport als Ergänzungsfach aus.
-3
+<sup>2</sup> Dasselbe Fach darf nicht zugleich als Schwerpunktfach und Ergänzungsfach gewählt werden.
 
-Art. 17
+<sup>3</sup> Musik oder Visuelle Kunst als Schwerpunktfach schliesst Musik, Visuelle Kunst oder Sport als Ergänzungsfach aus.
 
-Maturaarbeit
+###### Art. 17 Maturaarbeit
 
-Auf Grund allgemeiner Themen, die sich auf die unterrichteten Fächer beziehen, wählt jeder Schüler seinem Interesse entsprechend ein von den
-Lehrpersonen vorgeschlagenes oder von der Schuldirektion akzeptiertes
-Thema und verfasst dazu seine Maturaarbeit.
-1
+<sup>1</sup> Auf Grund allgemeiner Themen, die sich auf die unterrichteten Fächer beziehen, wählt jeder Schüler seinem Interesse entsprechend ein von den Lehrpersonen vorgeschlagenes oder von der Schuldirektion akzeptiertes Thema und verfasst dazu seine Maturaarbeit.
 
-Die Maturaarbeit besteht aus einem Schrifttum oder einem redigierten
-Kommentar und wird mündlich vorgestellt.
-2
+<sup>2</sup> Die Maturaarbeit besteht aus einem Schrifttum oder einem redigierten Kommentar und wird mündlich vorgestellt.
 
-Das Departement erlässt Ausführungsbestimmungen zur Maturaarbeit, zu
-deren Betreuung und Bewertungskriterien.
-3
+<sup>3</sup> Das Departement erlässt Ausführungsbestimmungen zur Maturaarbeit, zu deren Betreuung und Bewertungskriterien.
 
-Die Maturaarbeit ist Teil der unter Artikel 34 erwähnten Maturitätsfächer.
-Sie wird benotet.
-4
+<sup>4</sup> Die Maturaarbeit ist Teil der unter Artikel 34 erwähnten Maturitätsfächer. Sie wird benotet. \*
 
-7
+###### Art. 18 Hinweis "zweisprachige Matura"
 
-413.110
-Art. 18
+<sup>1</sup> Den Schülern, die eine zweisprachige Matura wünschen, wird nach Möglichkeit eine von der Schweizerischen Maturitätskommission umschriebene entsprechende Ausbildung angeboten. Im Maturitätszeugnis wird der Hinweis zweisprachige Maturaeingetragen.
 
-Hinweis "zweisprachige Matura"
+###### Art. 19 Erleichterung für Schüler in Elitesport und Kunst
 
-Den Schülern, die eine zweisprachige Matura wünschen, wird nach Möglichkeit eine von der Schweizerischen Maturitätskommission umschriebene
-entsprechende Ausbildung angeboten. Im Maturitätszeugnis wird der Hinweis zweisprachige Maturaeingetragen.
-1
+<sup>1</sup> Die Rektoren treffen gemäss den Weisungen des Departements Massnahmen, die talentierten Schülern in Kunst und Elitesport ermöglichen, ihre sportlichen oder künstlerischen Tätigkeiten mit dem Unterricht in Einklang zu bringen.
 
-Art. 19
-
-Erleichterung für Schüler in Elitesport und Kunst
-
-Die Rektoren treffen gemäss den Weisungen des Departements Massnahmen, die talentierten Schülern in Kunst und Elitesport ermöglichen, ihre
-sportlichen oder künstlerischen Tätigkeiten mit dem Unterricht in Einklang
-zu bringen.
-1
-
-Art. 20
-
-Gymnasiale Ausbildung für Elitesportler und Künstler
-
-Die HSK+M des Kollegiums Spiritus Sanctus von Brig bietet talentierten
-Schülern in Kunst und Elitesport die Möglichkeit, eine gymnasiale Matura
-zu absolvieren.
-1
-
-Schüler, die den Bedingungen für die Aufnahme in ein Gymnasium entsprechen, können, nach Erhalt des Handelsdiploms, und einem fünften
-Schuljahr in einer gewöhnlichen Klasse des Kollegiums Spiritus Sanctus
-Brig, zu den Maturitätsprüfungen zugelassen werden.
-2
+###### Art. 20 Gymnasiale Ausbildung für Elitesportler und Künstler
 
-Die Schüler des fünften Jahres belegen das Schwerpunktfach Wirtschaft
-und Recht.
-3
+<sup>1</sup> Die HSK+M des Kollegiums Spiritus Sanctus von Brig bietet talentierten Schülern in Kunst und Elitesport die Möglichkeit, eine gymnasiale Matura zu absolvieren.
 
-4
+<sup>2</sup> Schüler, die den Bedingungen für die Aufnahme in ein Gymnasium entsprechen, können, nach Erhalt des Handelsdiploms, und einem fünften Schuljahr in einer gewöhnlichen Klasse des Kollegiums Spiritus Sanctus Brig, zu den Maturitätsprüfungen zugelassen werden.
 
-Die Schüler sind vom Philosophieunterricht befreit.
+<sup>3</sup> Die Schüler des fünften Jahres belegen das Schwerpunktfach Wirtschaft und Recht.
 
-Stützmassnahmen, insbesondere für Französisch sprechende Schüler,
-müssen vom Departement bewilligt werden.
-5
+<sup>4</sup> Die Schüler sind vom Philosophieunterricht befreit.
 
-Die Französisch sprechenden Schüler werden in den zweisprachigen Unterricht des fünften zweisprachigen Schuljahres des Kollegiums Spiritus
-Sanctus Brig eingeteilt, mit dem Schwerpunktfach Wirtschaft und Recht.
-6
+<sup>5</sup> Stützmassnahmen, insbesondere für Französisch sprechende Schüler, müssen vom Departement bewilligt werden.
 
-8
+<sup>6</sup> Die Französisch sprechenden Schüler werden in den zweisprachigen Unterricht des fünften zweisprachigen Schuljahres des Kollegiums Spiritus Sanctus Brig eingeteilt, mit dem Schwerpunktfach Wirtschaft und Recht.
 
-413.110
-4 Jahresnoten und Promotionsbedingungen für das 1. bis 4.
-Jahr
-Art. 21
+# 4 Jahresnoten und Promotionsbedingungen für das 1. bis 4. Jahr
 
-Promotionsfächer
+###### Art. 21 Promotionsfächer
 
-Für die Promotion in Betracht gezogen werden alle im betroffenen Schuljahr unterrichteten Fächer, die auch für die Berechnung des Durchschnitts
-einbezogen werden.
-1
+<sup>1</sup> Für die Promotion in Betracht gezogen werden alle im betroffenen Schuljahr unterrichteten Fächer, die auch für die Berechnung des Durchschnitts einbezogen werden.
 
-2
+<sup>2</sup> Darunter fallen folgende Fächer in die erste Gruppe:
 
-Darunter fallen folgende Fächer in die erste Gruppe:
+- a) \* Sprache I;
+- b) \* Sprache II;
+- c) \* Sprache III;
+- d) Mathematik;
+- e) Schwerpunktfach, ab dem 2. Schuljahr.
 
-a)
-b)
-c)
-d)
-e)
+<sup>3</sup> In den Kollegien des Unterwallis sind die Fächer des ersten Jahres (Latein oder Italienisch/Wirtschaft) ebenfalls der ersten Gruppe zugeteilt.
 
-Erstsprache;
-Zweite Sprache;
-Dritte Sprache;
-Mathematik;
-Schwerpunktfach, ab dem 2. Schuljahr.
+<sup>4</sup> … \*
 
-In den Kollegien des Unterwallis sind die Fächer des ersten Jahres (Latein
-oder Italienisch/Wirtschaft) ebenfalls der ersten Gruppe zugeteilt.
-3
+###### Art. 22 Notenskala
 
-Im Kollegium des Oberwallis sind die Fächer Latein und Italienisch der
-ersten Gruppe zugeteilt.
-4
+<sup>1</sup> Die Leistungen und die Arbeit des Schülers werden regelmässig evaluiert und wie folgt ausgedrückt:
 
-Art. 22
+- a) 6: ausgezeichnet;
+- b) 5.5: sehr gut;
+- c) 5: gut;
+- d) 4.5: ziemlich gut;
+- e) 4: genügend;
+- f) 3.5;
+- g) 3: ungenügend;
+- h) 2.5;
+- i) 2: schwach;
+- j) 1.5;
+- k) 1: schlecht.
 
-Notenskala
+<sup>2</sup> Die Note 1 wird bei Betrug gegeben oder wenn jede Antwort verweigert wird.
 
-Die Leistungen und die Arbeit des Schülers werden regelmässig evaluiert
-und wie folgt ausgedrückt:
-1
+<sup>3</sup> Die in Artikel 21 des vorliegenden Reglements aufgeführten Fächer werden einzeln benotet.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
+###### Art. 23 Aushändigung der Schülerarbeiten
 
-6: ausgezeichnet;
-5.5: sehr gut;
-5: gut;
-4.5: ziemlich gut;
-4: genügend;
-3.5;
-3: ungenügend;
-2.5;
-2: schwach;
-1.5;
-1: schlecht.
+<sup>1</sup> Die Lehrpersonen müssen den Schülern innert einer vernünftigen Frist die korrigierten Arbeiten und Prüfungsaufgaben zurückgeben. Sie müssen ihnen alle erteilten Noten bekannt geben.
 
-Die Note 1 wird bei Betrug gegeben oder wenn jede Antwort verweigert
-wird.
-2
+###### Art. 24 Jahresdurchschnitt
 
-9
+<sup>1</sup> Während der fünf Jahre im Kollegium entspricht die Jahresnote jedes unterrichteten Fachs dem auf Zehntel gerundeten Durchschnitt der beiden jeweiligen Semester.
 
-413.110
-Die in Artikel 21 des vorliegenden Reglements aufgeführten Fächer werden einzeln benotet.
-3
+<sup>2</sup> Die Durchschnittsnote in jedem Fach wird auf Hundertstel berechnet und dann gemäss der üblichen Praxis auf Zehntel auf- oder abgerundet (z.B. 5.25 = 5.3; 5.24 = 5.2).
 
-Art. 23
+<sup>3</sup> Der Durchschnitt in der ersten Gruppe sowie der Durchschnitt aller Fächer werden auf Zehntel gerundet.
 
-Aushändigung der Schülerarbeiten
+###### Art. 25 Berechnung des Semester- und Jahresdurchschnitts der kombinierten Fächer
 
-Die Lehrpersonen müssen den Schülern innert einer vernünftigen Frist die
-korrigierten Arbeiten und Prüfungsaufgaben zurückgeben. Sie müssen ihnen alle erteilten Noten bekannt geben.
-1
+<sup>1</sup> Der Semesterdurchschnitt der kombinierten Fächer ergibt sich aus dem gewichteten Durchschnitt der betroffenen Fächer entsprechend der Stundenzuteilung. \*
 
-Art. 24
+<sup>2</sup> Der Jahresdurchschnitt ergibt sich, indem zuerst die Jahresdurchschnittsnote jedes Faches und anschliessend der gewichtete Durchschnitt entsprechend der Stundenzuteilung berechnet werden. \*
 
-Jahresdurchschnitt
+###### Art. 26 Jährliche Promotionsbedingungen
 
-Während der fünf Jahre im Kollegium entspricht die Jahresnote jedes unterrichteten Fachs dem auf Zehntel gerundeten Durchschnitt der beiden jeweiligen Semester.
-1
+<sup>1</sup> Am Ende jedes Jahres hat der Schüler bestanden, wenn:
 
-Die Durchschnittsnote in jedem Fach wird auf Hundertstel berechnet und
-dann gemäss der üblichen Praxis auf Zehntel auf- oder abgerundet (z.B.
-5.25 = 5.3; 5.24 = 5.2).
-2
+- a) der Durchschnitt der ersten Gruppe (Art. 21) mindestens 4.0 beträgt;
+- b) die Gesamtdurchschnittsnote, welche alle Fächer umfasst, mindestens 4.0 beträgt.
 
-Der Durchschnitt in der ersten Gruppe sowie der Durchschnitt aller Fächer
-werden auf Zehntel gerundet.
-3
+###### Art. 27 Nichtbestehen
 
-Art. 25
+<sup>1</sup> Der Schüler hat das entsprechende Schuljahr nicht bestanden, wenn er eine Note 1 (1 bis 1.4) oder zwei Noten 2 (1.5 bis 2.4) oder eine Note 2 und zwei Noten 3 (2.5 bis 3.4) oder mehr als drei Noten 3 hat.
 
-Berechnung des Semester- und Jahresdurchschnitts der kombinierten Fächer
+<sup>2</sup> Für die kombinierten Fächer wird nur der bewichtete Fächerdurchschnitt für die Berechnung der Noten 1 (1 bis 1.4), 2 (1.5 bis 2.4) oder 3 (2.5 bis 3.4) berücksichtigt.
 
-Der Semesterdurchschnitt der kombinierten Fächer ergibt sich aus dem
-gewichteten Durchschnitt der betroffenen Fächer entsprechend der Stundenzuteilung.
-1
+###### Art. 28 Promotion
 
-Der Jahresdurchschnitt ergibt sich, indem zuerst die Jahresdurchschnittsnote jedes Faches und anschliessend der gewichtete Durchschnitt entsprechend der Stundenzuteilung berechnet werden.
-2
+<sup>1</sup> Auf Grund der Resultate und nach Beratung der Lehrpersonen bestätigt der Rektor mit seiner Unterschrift, ob das Schuljahr bestanden oder nicht bestanden wurde.
 
-Art. 26
-1
+<sup>2</sup> Ausnahmsweise kann der Rektor auf Promotion erkennen - im Krankheitsfall oder auf Grund besonderer Ereignisse, für die der Schüler nicht verantwortlich gemacht werden kann - selbst wenn die Resultate den Bestimmungen der Artikel 21, 26 und 27 nicht entsprechen.
 
-Am Ende jedes Jahres hat der Schüler bestanden, wenn:
+###### Art. 29 Wiederholen einer Klasse
 
-a)
-b)
+<sup>1</sup> Die Schüler können die gleiche Klasse nur einmal wiederholen. \*
 
-10
+<sup>2</sup> Das Departement kann Ausnahmen bewilligen. \*
 
-Jährliche Promotionsbedingungen
+###### Art. 30 Fächerwechsel und Überspringen einer Klasse
 
-der Durchschnitt der ersten Gruppe (Art. 21) mindestens 4.0 beträgt;
-die Gesamtdurchschnittsnote, welche alle Fächer umfasst, mindestens 4.0 beträgt.
+<sup>1</sup> Der Wechsel der Schwerpunktfächer, der Grundlagenfächer (Sprache III, Visuelle Kunst und Musik) oder des Niveaus in der Mathematik sowie der Übertritt vom zweisprachigen zum nicht zweisprachigen Unterricht oder umgekehrt liegt in der Kompetenz des Rektors. Der Schüler und sein gesetzlicher Vertreter werden angehört. \*
 
-413.110
-Art. 27
+<sup>2</sup> Der Schüler, der sich durch vortreffliche Leistungen auszeichnet und gleichzeitig über entsprechende Einstellung und Fähigkeiten verfügt, kann auf Ende des Schuljahres ein Gesuch einreichen, um eine Klasse zu überspringen. In diesem Fall entscheidet der Rektor nach Stellungnahme der betroffenen Lehrpersonen. Das Departement muss über diesen Entscheid informiert werden.
 
-Nichtbestehen
+###### Art. 31 Bestätigtung am Ende der obligatorischen Schulzeit
 
-Der Schüler hat das entsprechende Schuljahr nicht bestanden, wenn er
-eine Note 1 (1 bis 1.4) oder zwei Noten 2 (1.5 bis 2.4) oder eine Note 2 und
-zwei Noten 3 (2.5 bis 3.4) oder mehr als drei Noten 3 hat.
-1
+<sup>1</sup> Am Ende des ersten Schuljahres erhält jeder Schüler der ersten Klasse, der gemäss Artikel 14 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 von der obligatorischen Schulzeit befreit wird, eine Bestätigung, dass er diese absolviert hat.
 
-Für die kombinierten Fächer wird nur der bewichtete Fächerdurchschnitt
-für die Berechnung der Noten 1 (1 bis 1.4), 2 (1.5 bis 2.4) oder 3 (2.5 bis
-3.4) berücksichtigt.
-2
+<sup>2</sup> Das Departement definiert die Form und den Inhalt dieser Bestätigung.
 
-Art. 28
+# 5 Maturität
 
-Promotion
+###### Art. 32 Zulassung zu den Maturitätsprüfungen
 
-Auf Grund der Resultate und nach Beratung der Lehrpersonen bestätigt
-der Rektor mit seiner Unterschrift, ob das Schuljahr bestanden oder nicht
-bestanden wurde.
-1
+<sup>1</sup> Es werden nur jene Kandidaten zu den Prüfungen zugelassen, die mindestens während des letzten Schuljahres regelmässig das entsprechende Kollegium besucht haben. Das Departement kann Ausnahmen zulassen.
 
-Ausnahmsweise kann der Rektor auf Promotion erkennen - im Krankheitsfall oder auf Grund besonderer Ereignisse, für die der Schüler nicht
-verantwortlich gemacht werden kann - selbst wenn die Resultate den Bestimmungen der Artikel 21, 26 und 27 nicht entsprechen.
-2
+###### Art. 33 Prüfungsfächer \*
 
-Art. 29
+<sup>1</sup> Jedes Jahr organisiert der Staat offizielle Maturitätsprüfungen. In folgenden Fächern werden mündliche und schriftliche Prüfungen abgelegt:
 
-Wiederholen einer Klasse
+- a) \* Sprache I;
+- b) \* Sprache II;
+- c) Mathematik;
+- d) Schwerpunktfach;
+- e) \* Sprache III.
 
-Eine einzige Jahrgangsstufe kann zwischen dem 1. und dem 4. Schuljahr
-wiederholt werden. Das Departement kann Ausnahmen bewilligen
-1
+###### Art. 34 Maturitätsfächer \*
 
-Art. 30
+<sup>1</sup> Für den Erhalt der Maturität werden folgende Fächer berücksichtigt: \*
 
-Fächerwechsel und Überspringen einer Klasse
+- a) \* Sprache I;
+- b) \* Sprache II;
+- c) Mathematik;
+- d) Schwerpunktfach;
+- e) \* Sprache III;
+- f) Kunst;
+- g) Biologie;
+- h) Chemie;
+- i) Geschichte;
+- j) Geographie;
+- k) Zusatzfach
+- l) Philosophie;
+- m) Physik;
+- n) Maturitätsarbeit, wie in Artikel 17 beschrieben.
 
-Der Wechsel der Schwerpunktfächer, der Grundlagenfächer (dritte Sprache, Visuelle Kunst und Musik) oder des Niveaus in der Mathematik sowie
-der Übertritt vom zweisprachigen zum nicht zweisprachigen Unterricht oder
-umgekehrt liegt in der Kompetenz des Rektors. Der Schüler und sein gesetzlicher Vertreter werden angehört.
-1
+###### Art. 35 Berechnung der Maturitätsnoten
 
-Der Schüler, der sich durch vortreffliche Leistungen auszeichnet und
-gleichzeitig über entsprechende Einstellung und Fähigkeiten verfügt, kann
-auf Ende des Schuljahres ein Gesuch einreichen, um eine Klasse zu überspringen. In diesem Fall entscheidet der Rektor nach Stellungnahme der
-betroffenen Lehrpersonen. Das Departement muss über diesen Entscheid
-informiert werden.
-2
+<sup>1</sup> Die Noten in den Prüfungsfächern der Maturität errechnen sich aus dem Durchschnitt der Jahresnote des 5. Schuljahres (berechnet auf Zehntel) und der Prüfungsergebnisse der Maturitätsprüfung (berechnet auf halbe oder ganze Noten). Diese beiden Elemente haben die gleiche Gewichtung, das heisst 50 Prozent für die Jahresnote, 25 Prozent für die schriftliche Maturitätsprüfung, 25 Prozent für die mündliche Maturitätsprüfung. Die Schlussnote für das Maturitätszeugnis wird auf ganze und halbe Noten auf- oder abgerundet.
 
-11
+<sup>2</sup> Gibt es nur eine Prüfungsnote (mündlich oder schriftlich), hat diese die gleiche Gewichtung wie die Jahresnote.
 
-413.110
-Art. 31
+<sup>3</sup> In den anderen Fächern (Art. 34), in denen der Unterricht früher abgeschlossen wird, zählt die letzte Jahresnote als Maturitätsnote. Die Note wird auf ganze oder halbe Noten auf- oder abgerundet.
 
-Bestätigtung am Ende der obligatorischen Schulzeit
+<sup>4</sup> Für die Fächer Visuelle Kunst und Musik wird nur eine Maturitätsnote errechnet, die unter Kunst aufgeführt wird. Diese ergibt sich aus dem nach Wochenstunden pro Jahr gewichteten Anteil der einzelnen Fächer. Die Note wird auf ganze oder halbe Punkte auf- oder abgerundet.
 
-Am Ende des ersten Schuljahres erhält jeder Schüler der ersten Klasse,
-der gemäss Artikel 14 des Gesetzes über das öffentliche Unterrichtswesen
-vom 4. Juli 1962 von der obligatorischen Schulzeit befreit wird, eine Bestätigung, dass er diese absolviert hat.
-1
+###### Art. 36 Berechnung der Maturitätsnote des Schwerpunktfachs "Physik und Anwendungen der Mathematik"
 
-2
+<sup>1</sup> Für die Berechnung der Maturitätsnote im Fach "Anwendungen der Mathematik" werden die Jahresnote und die Note der schriftlichen Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf den Zehntel auf- oder abgerundet.
 
-Das Departement definiert die Form und den Inhalt dieser Bestätigung.
+<sup>2</sup> In den Französisch sprechenden Kollegien wird für die Berechnung der Maturitätsnote im Fach "Physik" die Jahresnote zu 50 Prozent sowie die Noten der schriftlichen und mündlichen Maturitätsprüfungen zu je 25 Prozent gewichtet. Die Durchschnittsnote wird auf den Zehntel auf- oder abgerundet.
 
-5 Maturität
-Art. 32
+<sup>3</sup> In den Deutsch sprechenden Kollegien wird für die Berechnung der Maturitätsnote im Fach "Physik" die Jahresnote und die Note der mündlichen Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf den Zehntel auf- oder abgerundet.
 
-Zulassung zu den Maturitätsprüfungen
+<sup>4</sup> Die Schlussnote für das Maturitätszeugnis im Schwerpunktfach "Physik und Anwendungen der Mathematik" ergibt sich, indem zuerst im Verhältnis zu den Unterrichtsstunden der beiden Fächer am Kollegium der gewichtete Durchschnitt der beiden Maturitätsnoten berechnet und anschliessend auf ganze und halbe Noten auf- oder abgerundet wird.
 
-Es werden nur jene Kandidaten zu den Prüfungen zugelassen, die mindestens während des letzten Schuljahres regelmässig das entsprechende
-Kollegium besucht haben. Das Departement kann Ausnahmen zulassen.
-1
+###### Art. 37 Berechnung der Maturitätsnote im Schwerpunktfach "Biologie und Chemie"
 
-Art. 33
+<sup>1</sup> Bei der Berechnung der Maturitätsnote im Fach "Biologie" werden die Jahresnote und die Note der mündlichen Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf Zehntel auf- oder abgerundet.
 
-Prüfungsfächer
+<sup>2</sup> Bei der Berechnung der Maturitätsnote im Fach "Chemie" werden die Jahresnote und die Note der schriftlichen Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf den Zehntel auf- oder abgerundet.
 
-Jedes Jahr organisiert der Staat offizielle Maturitätsprüfungen. In folgenden Fächern werden mündliche und schriftliche Prüfungen abgelegt:
-1
+<sup>3</sup> Die Schlussnote für das Maturitätszeugnis für das Schwerpunktfach "Biologie und Chemie" ergibt sich, indem zuerst im Verhältnis zu den Unterrichtsstunden der beiden Fächer am Kollegium der gewichtete Durchschnitt der beiden Maturitätsnoten berechnet und anschliessend auf halbe und ganze Noten auf- oder abgerundet wird.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 38 Hilfsmittel
 
-Erstsprache;
-Zweite Sprache;
-Mathematik;
-Schwerpunktfach;
-Dritte Sprache.
+<sup>1</sup> Das Departement legt auf Vorschlag der Rektoren Hilfsmittel fest, welche an den Maturitätsprüfungen benutzt werden können.
 
-Art. 34
-1
+###### Art. 39 Voraussetzungen für das Bestehen der Prüfung
 
-Für den Erhalt der Maturität werden folgende Fächer berücksichtigt:
+<sup>1</sup> Die Maturitätsprüfung ist bestanden, wenn in allen Maturitätsfächern (Art. 34) die doppelte Summe aller Notenabweichungen von 4.0 nach unten nicht grösser ist als die einfach berechnete Summe aller Notenabweichungen von 4.0 nach oben. \*
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-12
+<sup>2</sup> In den 14 Fächern (Art. 34) darf der Kandidat nicht mehr als vier Noten unter 4.0 haben. \*
 
-Maturitätsfächer
+<sup>3</sup> Die Summe der Punkte der Fächer der ersten Gruppe (Art. 21 Abs. 2) muss mindestens 20 Punkte betragen.
 
-Erstsprache;
-Zweite Sprache;
-Mathematik;
-Schwerpunktfach;
-Dritte Sprache;
-Kunst;
-Biologie;
-Chemie;
+###### Art. 40 Abbruch während der Maturitätsprüfungen
 
-413.110
-i)
-j)
-k)
-l)
-m)
-n)
+<sup>1</sup> Bricht ein Kandidat während der Prüfungssession die Maturitätsprüfungen ab, gilt dies als Nicht-Bestehen. Spezialfälle bleiben vorbehalten.
 
-Geschichte;
-Geographie;
-Zusatzfach
-Philosophie;
-Physik;
-Maturitätsarbeit, wie in Artikel 17 beschrieben.
+###### Art. 41 Bedingungen zur Wiederholung von Maturitätsprüfungen
 
-Art. 35
+<sup>1</sup> Ein Kandidat, der die Prüfung nach Artikel 39 und 40 dieses Reglements nicht bestanden hat, kann nur ein zweites Mal in der gleichen oder in einer anderen Schule zur Prüfung zugelassen werden, wenn er den Unterricht des vollen letzten Schuljahres wiederholt hat. Die Noten 5 oder mehr, welche der Kandidat in Fächern erhalten hat, die an der offiziellen Maturitätsprüfung nicht geprüft werden, werden ihm angerechnet. Er wird vom Besuch der betreffenden Fächer dispensiert.
 
-Berechnung der Maturitätsnoten
+<sup>2</sup> Die Note der Maturitätsarbeit, die der Kandidat im Jahr, in welchem er nicht bestanden hat, erhalten hat, wird ihm angerechnet.
 
-Die Noten in den Prüfungsfächern der Maturität errechnen sich aus dem
-Durchschnitt der Jahresnote des 5. Schuljahres (berechnet auf Zehntel)
-und der Prüfungsergebnisse der Maturitätsprüfung (berechnet auf halbe
-oder ganze Noten). Diese beiden Elemente haben die gleiche Gewichtung,
-das heisst 50 Prozent für die Jahresnote, 25 Prozent für die schriftliche Maturitätsprüfung, 25 Prozent für die mündliche Maturitätsprüfung. Die
-Schlussnote für das Maturitätszeugnis wird auf ganze und halbe Noten aufoder abgerundet.
-1
+<sup>3</sup> Der Kandidat, der die Klasse wiederholt, kann verlangen, in zwei Fächern, dessen Unterricht vor dem fünften Jahr abgeschlossen worden ist, eine Prüfung abzulegen, sofern die erhaltene Note unter 4.0 ist. Das Resultat dieser Prüfung zählt als Maturitätsnote in diesem Fach.
 
-Gibt es nur eine Prüfungsnote (mündlich oder schriftlich), hat diese die
-gleiche Gewichtung wie die Jahresnote.
-2
+<sup>4</sup> Die Maturitätsarbeit kann eines dieser unter Absatz 3 vorgesehenen zwei Fächer sein. Der Kandidat kann, falls er es wünscht, eine neue Maturitätsarbeit vorlegen, dies gemäss den vom Departement vorgesehenen Richtlinien.
 
-In den anderen Fächern (Art. 34), in denen der Unterricht früher abgeschlossen wird, zählt die letzte Jahresnote als Maturitätsnote. Die Note wird
-auf ganze oder halbe Noten auf- oder abgerundet.
-3
+<sup>5</sup> Der Kandidat muss ein neues Gesuch für die Zulassung zur Maturitätsprüfung einreichen.
 
-Für die Fächer Visuelle Kunst und Musik wird nur eine Maturitätsnote errechnet, die unter Kunst aufgeführt wird. Diese ergibt sich aus dem nach
-Wochenstunden pro Jahr gewichteten Anteil der einzelnen Fächer. Die Note
-wird auf ganze oder halbe Punkte auf- oder abgerundet.
-4
+<sup>6</sup> Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig.
 
-Art. 36
+###### Art. 42 Experten
 
-Berechnung der Maturitätsnote des Schwerpunktfachs "Physik
-und Anwendungen der Mathematik"
+<sup>1</sup> Die Prüfungen finden in Zusammenarbeit mit den Mitgliedern der Mittelschulkommission (nachfolgend: Kommission) und mit den vom Departement bestimmten Experten statt.
 
-Für die Berechnung der Maturitätsnote im Fach "Anwendungen der Mathematik" werden die Jahresnote und die Note der schriftlichen Maturitäts prüfung gleich gewichtet. Die Durchschnittsnote wird auf den Zehntel aufoder abgerundet.
-1
+<sup>2</sup> Aufgaben der Experten sind, den Wissensumfang der Kandidaten zu benoten, auftretende Probleme zu erfassen und deren Lösungen aufzuzeigen. Sie wachen ebenfalls über die Einhaltung der formellen, vom Departement herausgegebenen Weisungen und kontrollieren, dass bei der Art der Befragung und der Korrektur sowie bei der Bewertung der mündlichen und schriftlichen Arbeiten grösstmögliche Gleichbehandlung vorherrscht. Der Experte legt die Note auf Vorschlag der Lehrperson fest. Er ist an das Amtsgeheimnis gebunden.
 
-In den Französisch sprechenden Kollegien wird für die Berechnung der
-Maturitätsnote im Fach "Physik" die Jahresnote zu 50 Prozent sowie die
-Noten der schriftlichen und mündlichen Maturitätsprüfungen zu je 25 Prozent gewichtet. Die Durchschnittsnote wird auf den Zehntel auf- oder abgerundet.
-2
+###### Art. 43 Zuständigkeit der Kommission
 
-13
+<sup>1</sup> Am Ende der Maturitätsprüfungen ist einzig die Kommission zuständig, Grenzfälle zu behandeln und eine vom Experten festgelegte Note abzuändern. Sie entscheidet aufgrund einer vom Rektor vorgelegten Gesamtbeurteilung.
 
-413.110
-In den Deutsch sprechenden Kollegien wird für die Berechnung der Maturitätsnote im Fach "Physik" die Jahresnote und die Note der mündlichen
-Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf den
-Zehntel auf- oder abgerundet.
-3
+<sup>2</sup> Im Falle eines Wiedererwägungsgesuchs wegen eines Prüfungsergebnisses gibt die Kommission nach Rücksprache mit dem betroffenen Rektor, den Experten und den Lehrpersonen dem Vorsteher des DEKS ihre Stellungnahme ab.
 
-Die Schlussnote für das Maturitätszeugnis im Schwerpunktfach "Physik
-und Anwendungen der Mathematik" ergibt sich, indem zuerst im Verhältnis
-zu den Unterrichtsstunden der beiden Fächer am Kollegium der gewichtete
-Durchschnitt der beiden Maturitätsnoten berechnet und anschliessend auf
-ganze und halbe Noten auf- oder abgerundet wird.
-4
+###### Art. 44 Betrug
 
-Art. 37
+<sup>1</sup> Jeder Betrug wird bestraft und hat das Einreifen des Aufsehers oder des Experten zur Folge. Solange die Strafe nicht ausgesprochen ist, darf der Kandidat seine Maturitätsprüfung fortsetzen.
 
-Berechnung der Maturitätsnote im Schwerpunktfach "Biologie
-und Chemie"
+<sup>2</sup> In allen Fällen des Examenbetrugs hat der Aufseher oder Experte einen schriftlichen Bericht an die Schulleitung zu richten. Diese leitet den Bericht, begleitet mit einer Vormeinung, sofort dem Präsidenten der Kommission zu. Diese setzt die Strafe fest, die vom Ausschluss aus der Prüfungssession bis zum Verlust auf jeglichen Anspruch, an einem Walliser Kollegium zu den Maturitätsprüfungen zugelassen zu werden führen kann. \*
 
-Bei der Berechnung der Maturitätsnote im Fach "Biologie" werden die
-Jahresnote und die Note der mündlichen Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf Zehntel auf- oder abgerundet.
-1
+<sup>3</sup> Während der schriftlichen Prüfungen ist es den Kandidaten untersagt, miteinander zu sprechen oder den Saal ohne Erlaubnis zu verlassen.
 
-Bei der Berechnung der Maturitätsnote im Fach "Chemie" werden die
-Jahresnote und die Note der schriftlichen Maturitätsprüfung gleich gewichtet. Die Durchschnittsnote wird auf den Zehntel auf- oder abgerundet.
-2
+<sup>4</sup> Die Bestimmungen dieses Artikels werden den Kandidaten vor der Prüfungssession ausdrücklich mitgeteilt.
 
-Die Schlussnote für das Maturitätszeugnis für das Schwerpunktfach "Biologie und Chemie" ergibt sich, indem zuerst im Verhältnis zu den Unterrichtsstunden der beiden Fächer am Kollegium der gewichtete Durchschnitt
-der beiden Maturitätsnoten berechnet und anschliessend auf halbe und
-ganze Noten auf- oder abgerundet wird.
-3
+# 6 Übergangs- und Schlussbestimmungen
 
-Art. 38
+###### Art. 45 Verweigerung des Maturitätsausweises nach Abschluss der Maturitätsprüfung von Juni 2011, respektive von Juni 2012 im Oberwallis \*
 
-Hilfsmittel
+<sup>1</sup> Dem Schüler, dem der Maturitätsausweis erstmals nach Abschluss der Maturitätsprüfungen im Juni 2011 verweigert wird, respektive im Juni 2012, kann wählen, ob er an den ausserordentlichen Maturitätsprüfungen im September 2011, respektive 2012 teilnehmen will oder ob er im Schuljahr 2011-2012, respektive 2012-2013 die 5. Klasse wiederholen möchte. Es ist nur eine Wahl möglich. \*
 
-Das Departement legt auf Vorschlag der Rektoren Hilfsmittel fest, welche
-an den Maturitätsprüfungen benutzt werden können.
-1
+<sup>2</sup> Die ausserordentlichen Maturitätsprüfungen, wie sie unter Absatz 1 beschrieben sind, und die Bedingungen zur Erlangung des Maturitätsausweises sind im Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen vom 10. April 2002 geregelt. Der Schüler, welcher auch in dieser Prüfungssession nicht erfolgreich ist, erhält den Maturitätsausweis definitiv nicht.
 
-Art. 39
+<sup>3</sup> Der Schüler, der als Repetent die fünfte Klasse absolviert, muss sich den Maturitätsprüfungen 2012, respektive 2013 stellen. Die Bedingungen im Zusammenhang mit der Wiederholung der fünften Klasse sind im Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen vom 10. Juni 2009 geregelt. Für die Maturitätsprüfungen: \*
 
-Voraussetzungen für das Bestehen der Prüfung
+- a) der Schüler wird an der Schlussprüfung über den Unterrichtsstoff des vierten Schuljahres, das er besucht hat, sowie des wiederholten fünften Schuljahres geprüft;
+- b) \* der Schüler kann verlangen, in einem vor dem fünften Jahr abgeschlossenen Fach eine Prüfung abzulegen, wenn die Note unter 4.0 liegt. Die Note dieser Prüfung gilt als Maturitätsnote in diesem Fach.
 
-Die Maturitätsprüfung ist bestanden, wenn in allen Maturitätsfächern (Art.
-33) die doppelte Summe aller Notenabweichungen von 4.0 nach unten
-nicht grösser ist als die einfach berechnete Summe aller Notenabweichungen von 4.0 nach oben.
-1
+###### Art. 46 Rechtsweg und Beschwerdeverfahren
 
-In den 14 Fächern (Art. 33) darf der Kandidat nicht mehr als vier Noten
-unter 4.0 haben.
-2
+<sup>1</sup> Gegen Verfügungen des Departements im Zusammenhang mit dem vorliegenden Reglement kann innert 30 Tagen seit deren Eröffnung beim Staatsrat Beschwerde eingereicht werden.
 
-Die Summe der Punkte der Fächer der ersten Gruppe (Art. 21 Abs. 2)
-muss mindestens 20 Punkte betragen.
-3
+<sup>2</sup> Das Beschwerdeverfahren richtet sich nach dem Gesetz vom 6. Oktober 1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
 
-14
+<sup>3</sup> Folgende Verfügungen können Gegenstand einer Beschwerde sein:
 
-413.110
-Art. 40
+- a) Zulassung zu den Maturitätsprüfungen;
+- b) Verfügungen bei Examensbetrug;
+- c) Verweigerung des Maturitätsausweises.
 
-Abbruch während der Maturitätsprüfungen
+###### Art. 47 Inkrafttreten - Ausserkraftsetzung
 
-Bricht ein Kandidat während der Prüfungssession die Maturitätsprüfungen
-ab, gilt dies als Nicht-Bestehen. Spezialfälle bleiben vorbehalten.
-1
+<sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und tritt rückwirkend auf Beginn des Schuljahres 2008-2009 in Kraft. Es ist anwendbar:
 
-Art. 41
+- a) für Schüler, die zu Beginn des Schuljahres 2008-2009 in das erste und zweite Schuljahr an einem Kollegium im Unterwallis eingetreten sind;
+- b) für Schüler, die zu Beginn des Schuljahres 2008-2009 in das erste Schuljahr am Kollegium im Oberwallis eingetreten sind;
+- c) für Schüler, die im Anschluss an die Wiederholung eines Schuljahres nicht mehr dem Reglement vom 10. April 2002 unterliegen.
 
-Bedingungen zur Wiederholung von Maturitätsprüfungen
+<sup>2</sup> Artikel 29 dieses Reglements ist nicht für Schüler anwendbar, die im Schuljahr 2008-2009 das erste oder zweite Schuljahr besuchen und dieses im Juni 2009 nicht bestehen.
 
-Ein Kandidat, der die Prüfung nach Artikel 39 und 40 dieses Reglements
-nicht bestanden hat, kann nur ein zweites Mal in der gleichen oder in einer
-anderen Schule zur Prüfung zugelassen werden, wenn er den Unterricht
-des vollen letzten Schuljahres wiederholt hat. Die Noten 5 oder mehr, welche der Kandidat in Fächern erhalten hat, die an der offiziellen Maturitätsprüfung nicht geprüft werden, werden ihm angerechnet. Er wird vom Besuch der betreffenden Fächer dispensiert.
-1
+CSW BO/Abl. 36/2009
 
-Die Note der Maturitätsarbeit, die der Kandidat im Jahr, in welchem er
-nicht bestanden hat, erhalten hat, wird ihm angerechnet.
-2
+# Änderungstabelle - Nach Beschluss
 
-Der Kandidat, der die Klasse wiederholt, kann verlangen, in zwei Fächern,
-dessen Unterricht vor dem fünften Jahr abgeschlossen worden ist, eine
-Prüfung abzulegen, sofern die erhaltene Note unter 4.0 ist. Das Resultat
-dieser Prüfung zählt als Maturitätsnote in diesem Fach.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.06.2009 | 01.09.2008 | Erlass | Erstfassung | BO/Abl. 36/2009 |
+| 16.02.2011 | 01.09.2010 | Art. 45 | Titel geändert | BO/Abl. 8/2011 |
+| 16.02.2011 | 01.09.2010 | Art. 45 Abs. 1 | geändert | BO/Abl. 8/2011 |
+| 16.02.2011 | 01.09.2010 | Art. 45 Abs. 3 | geändert | BO/Abl. 8/2011 |
+| 08.02.2017 | 01.08.2017 | Art. 6 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 1, a), 1. | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 1, a), 2. | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 1, a), 3. | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 17 Abs. 4 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 2, a) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 2, b) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 2, c) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 4 | aufgehoben | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 25 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 25 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 29 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 29 Abs. 2 | eingefügt | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 30 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 | Titel geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 Abs. 1, a) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 Abs. 1, b) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 Abs. 1, e) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 | Titel geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1, a) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1, b) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1, e) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 39 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 39 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 44 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 45 Abs. 3, b) | geändert | BO/Abl. 7/2017 |
 
-Die Maturitätsarbeit kann eines dieser unter Absatz 3 vorgesehenen zwei
-Fächer sein. Der Kandidat kann, falls er es wünscht, eine neue Maturitätsarbeit vorlegen, dies gemäss den vom Departement vorgesehenen Richtlinien.
-4
+# Änderungstabelle - Nach Artikel
 
-Der Kandidat muss ein neues Gesuch für die Zulassung zur Maturitäts prüfung einreichen.
-5
-
-6
-
-Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig.
-
-Art. 42
-
-Experten
-
-Die Prüfungen finden in Zusammenarbeit mit den Mitgliedern der Mittelschulkommission (nachfolgend: Kommission) und mit den vom Departement bestimmten Experten statt.
-1
-
-15
-
-413.110
-Aufgaben der Experten sind, den Wissensumfang der Kandidaten zu benoten, auftretende Probleme zu erfassen und deren Lösungen aufzuzeigen. Sie wachen ebenfalls über die Einhaltung der formellen, vom Departement herausgegebenen Weisungen und kontrollieren, dass bei der Art der
-Befragung und der Korrektur sowie bei der Bewertung der mündlichen und
-schriftlichen Arbeiten grösstmögliche Gleichbehandlung vorherrscht. Der
-Experte legt die Note auf Vorschlag der Lehrperson fest. Er ist an das
-Amtsgeheimnis gebunden.
-2
-
-Art. 43
-
-Zuständigkeit der Kommission
-
-Am Ende der Maturitätsprüfungen ist einzig die Kommission zuständig,
-Grenzfälle zu behandeln und eine vom Experten festgelegte Note abzuändern. Sie entscheidet aufgrund einer vom Rektor vorgelegten Gesamtbeurteilung.
-1
-
-Im Falle eines Wiedererwägungsgesuchs wegen eines Prüfungsergebnisses gibt die Kommission nach Rücksprache mit dem betroffenen Rektor,
-den Experten und den Lehrpersonen dem Vorsteher des DEKS ihre Stellungnahme ab.
-2
-
-Art. 44
-
-Betrug
-
-Jeder Betrug wird bestraft und hat das Einreifen des Aufsehers oder des
-Experten zur Folge. Solange die Strafe nicht ausgesprochen ist, darf der
-Kandidat seine Maturitätsprüfung fortsetzen.
-1
-
-In allen Fällen des Examensbetrugs hat der Aufseher oder Experte einen
-schriftlichen Bericht an die Schulleitung zu richten. Diese leitet den Bericht,
-begleitet mit einem Strafantrag, sofort dem Präsidenten der Kommission
-zu. Diese setzt die Strafe fest, die vom Ausschluss an der Prüfungssession
-bis zum Verlust auf jeglichen Anspruch, an einem Walliser Kollegium zu den
-Maturitätsprüfungen zugelassen zu werden führen kann.
-2
-
-Während der schriftlichen Prüfungen ist es den Kandidaten untersagt, miteinander zu sprechen oder den Saal ohne Erlaubnis zu verlassen.
-3
-
-Die Bestimmungen dieses Artikels werden den Kandidaten vor der Prüfungssession ausdrücklich mitgeteilt.
-4
-
-16
-
-413.110
-6 Übergangs- und Schlussbestimmungen
-Art. 45
-
-Verweigerung des Maturitätsausweises nach Abschluss der
-Maturitätsprüfung von Juni 2011, respektive von Juni 2012 im
-Oberwallis *
-
-Dem Schüler, dem der Maturitätsausweis erstmals nach Abschluss der
-Maturitätsprüfungen im Juni 2011 verweigert wird, respektive im Juni 2012,
-kann wählen, ob er an den ausserordentlichen Maturitätsprüfungen im September 2011, respektive 2012 teilnehmen will oder ob er im Schuljahr 20112012, respektive 2012-2013 die 5. Klasse wiederholen möchte. Es ist nur
-eine Wahl möglich. *
-1
-
-Die ausserordentlichen Maturitätsprüfungen, wie sie unter Absatz 1 beschrieben sind, und die Bedingungen zur Erlangung des Maturitätsausweises sind im Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen vom 10. April 2002 geregelt. Der Schüler, welcher auch in
-dieser Prüfungssession nicht erfolgreich ist, erhält den Maturitätsausweis
-definitiv nicht.
-2
-
-Der Schüler, der als Repetent die fünfte Klasse absolviert, muss sich den
-Maturitätsprüfungen 2012, respektive 2013 stellen. Die Bedingungen im Zusammenhang mit der Wiederholung der fünften Klasse sind im Reglement
-über die Schulzeit am Gymnasium und die Maturitätsprüfungen vom 10.
-Juni 2009 geregelt. Für die Maturitätsprüfungen: *
-3
-
-a)
-
-b)
-
-der Schüler wird an der Schlussprüfung über den Unterrichtsstoff des
-vierten Schuljahres, das er besucht hat, sowie des wiederholten fünften Schuljahres geprüft;
-der Schüler kann verlangen, in einem vor dem fünften Jahr abgeschlossenen Fach eine Prüfung abzulegen, wenn die Note unter 4.0
-liegt. Die Note dieser Prüfung gilt als Maturitätsnote in diesem Fach.
-
-Art. 46
-
-Rechtsweg und Beschwerdeverfahren
-
-Gegen Verfügungen des Departements im Zusammenhang mit dem vorliegenden Reglement kann innert 30 Tagen seit deren Eröffnung beim
-Staatsrat Beschwerde eingereicht werden.
-1
-
-Das Beschwerdeverfahren richtet sich nach dem Gesetz vom 6. Oktober
-1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege
-(VVRG).
-2
-
-3
-
-Folgende Verfügungen können Gegenstand einer Beschwerde sein:
-
-a)
-
-Zulassung zu den Maturitätsprüfungen;
-17
-
-413.110
-b)
-c)
-
-Verfügungen bei Examensbetrug;
-Verweigerung des Maturitätsausweises.
-
-Art. 47
-
-Inkrafttreten - Ausserkraftsetzung
-
-Dieses Reglement wird im Amtsblatt veröffentlicht und tritt rückwirkend auf
-Beginn des Schuljahres 2008-2009 in Kraft. Es ist anwendbar:
-1
-
-a)
-
-b)
-c)
-
-für Schüler, die zu Beginn des Schuljahres 2008-2009 in das erste
-und zweite Schuljahr an einem Kollegium im Unterwallis eingetreten
-sind;
-für Schüler, die zu Beginn des Schuljahres 2008-2009 in das erste
-Schuljahr am Kollegium im Oberwallis eingetreten sind;
-für Schüler, die im Anschluss an die Wiederholung eines Schuljahres
-nicht mehr dem Reglement vom 10. April 2002 unterliegen.
-
-Artikel 29 dieses Reglements ist nicht für Schüler anwendbar, die im
-Schuljahr 2008-2009 das erste oder zweite Schuljahr besuchen und dieses
-im Juni 2009 nicht bestehen.
-2
-
-18
-
-413.110
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.06.2009
-16.02.2011
-16.02.2011
-16.02.2011
-
-Inkrafttreten
-01.09.2008
-01.09.2010
-01.09.2010
-01.09.2010
-
-Element
-Erlass
-Art. 45
-Art. 45 Abs. 1
-Art. 45 Abs. 3
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 36/2009
-BO/Abl. 8/2011
-BO/Abl. 8/2011
-BO/Abl. 8/2011
-
-19
-
-413.110
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 45
-Art. 45 Abs. 1
-Art. 45 Abs. 3
-
-20
-
-Beschluss
-10.06.2009
-16.02.2011
-16.02.2011
-16.02.2011
-
-Inkrafttreten
-01.09.2008
-01.09.2010
-01.09.2010
-01.09.2010
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 36/2009
-BO/Abl. 8/2011
-BO/Abl. 8/2011
-BO/Abl. 8/2011
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.06.2009 | 01.09.2008 | Erstfassung | BO/Abl. 36/2009 |
+| Art. 6 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 1, a), 1. | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 1, a), 2. | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 1, a), 3. | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 17 Abs. 4 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 2, a) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 2, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 2, c) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 4 | 08.02.2017 | 01.08.2017 | aufgehoben | BO/Abl. 7/2017 |
+| Art. 25 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 25 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 29 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 29 Abs. 2 | 08.02.2017 | 01.08.2017 | eingefügt | BO/Abl. 7/2017 |
+| Art. 30 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 33 | 08.02.2017 | 01.08.2017 | Titel geändert | BO/Abl. 7/2017 |
+| Art. 33 Abs. 1, a) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 33 Abs. 1, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 33 Abs. 1, e) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 | 08.02.2017 | 01.08.2017 | Titel geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1, a) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1, e) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 39 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 39 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 44 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 45 | 16.02.2011 | 01.09.2010 | Titel geändert | BO/Abl. 8/2011 |
+| Art. 45 Abs. 1 | 16.02.2011 | 01.09.2010 | geändert | BO/Abl. 8/2011 |
+| Art. 45 Abs. 3 | 16.02.2011 | 01.09.2010 | geändert | BO/Abl. 8/2011 |
+| Art. 45 Abs. 3, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
