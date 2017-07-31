@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "it"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47166/it"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/47174/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 425.140
 
 Ordinanza sulla scuola specializzata (OSS)
-del 2 settembre 2008 (stato 1 agosto 2015)
+del 2 settembre 2008 (stato 1 agosto 2017)
 
 emanata dal Governo il 2 settembre 2008
-visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie 2)
+visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie2)
 
 1. Disposizioni generali
 Art. 1
@@ -25,9 +25,8 @@ La presente ordinanza disciplina in particolare la promozione alla classe succes
 e l'ottenimento del certificato di scuola specializzata e della maturità specializzata
 per la scuola specializzata gestita secondo le disposizioni della Conferenza dei diret tori cantonali della pubblica educazione *
 2
-I regolamenti di scuole medie private che divergono da disposizioni che rientrano
-nel campo d'applicazione della presente ordinanza necessitano dell'approvazione del
-Governo.
+I regolamenti di scuole medie superiori private che divergono da disposizioni che
+rientrano nel campo d'applicazione della presente ordinanza necessitano dell'approvazione del Governo.
 Art. 2
 Diritto sussidiario *
 1
@@ -55,7 +54,7 @@ Art. 4
 Programma d'insegnamento
 1
 L'insegnamento è impartito secondo i programmi emanati o approvati dal Governo
-e allestiti conformemente alle raccomandazioni della Conferenza dei direttori canto nali della pubblica educazione.
+e allestiti conformemente alle raccomandazioni della Conferenza dei direttori cantonali della pubblica educazione.
 
 2. La scuola specializzata
 Art. 5
@@ -86,13 +85,13 @@ nazionale quale seconda lingua, l'inglese quale terza lingua, la matematica, la 
 la psicologia/pedagogia, lo sport nonché nel secondo e nel terzo anno le tre materie
 del campo professionale scelto. *
 2
-Il romancio o l'italiano possono essere definiti lingua prima insieme al tedesco. *
+Il romancio o l'italiano possono essere definiti lingua prima insieme al tedesco. Per
+il calcolo del voto di promozione nella prima lingua combinata, le due lingue vengono considerate in misura del 50 per cento ciascuna. *
 Art. 7
 Condizioni di promozione
 1
-Un allievo è promosso alla fine dell'anno scolastico se, nella seconda pagella, con
-riguardo ai voti di promozione la somma dei punti che mancano per raggiungere il
-voto 4 non è superiore a 2,5 e la media dei voti di promozione raggiunge il valore 4. *
+Un allievo è promosso alla fine dell'anno scolastico se, per quanto riguarda le ma terie di promozione, nella pagella del secondo semestre la somma dei punti che mancano per raggiungere il voto 4 non è superiore a 2,5 e la media non arrotondata dei
+voti di promozione raggiunge almeno il valore 4. *
 
 2
 
@@ -109,8 +108,9 @@ Ammissione all'esame finale
 1
 Se per quanto concerne la frequenza della scuola non esiste un'autorizzazione
 d'eccezione dell'Ufficio, l'ammissione all'esame finale presuppone la frequenza di
-una scuola media nel Cantone dei Grigioni durante almeno gli ultimi due anni prima
-dell'esame finale nonché prestazioni sufficienti per la promozione nella classe finale. *
+una scuola media superiore nel Cantone dei Grigioni durante almeno gli ultimi due
+anni prima dell'esame finale nonché prestazioni sufficienti per la promozione nella
+classe finale. *
 Art. 10
 Materie dell'esame finale
 1
@@ -132,7 +132,7 @@ b)
 forma e colore
 240 minuti
 2
-Sono oggetto dell'esame orale la lingua prima, la seconda lingua e l'inglese. L'Uffi cio stabilisce su proposta della direzione scolastica una materia non esaminata già
+Sono oggetto dell'esame orale la lingua prima, la seconda lingua e l'inglese. L'Ufficio stabilisce su proposta della direzione scolastica una materia non esaminata già
 per iscritto dai settori di studio delle scienze naturali o delle scienze sociali, nonché
 una materia riferita al campo professionale. *
 3
@@ -140,7 +140,7 @@ L'esame orale dura 15 minuti; in precedenza viene concesso un tempo di preparazi
 Art. 11
 Certificato di scuola specializzata *
 1
-Con riguardo all'aspetto del certificato di scuola specializzata fanno stato le disposizioni della Conferenza dei direttori cantonali della pubblica educazione. Il certificato di scuola specializzata può inoltre contenere il voto in insegnamento strumenta le, in sport nonché indicazioni riguardo al luogo e all'azienda della pratica extrascolastica. *
+Con riguardo all'aspetto del certificato di scuola specializzata fanno stato le disposizioni della Conferenza dei direttori cantonali della pubblica educazione. Il certificato di scuola specializzata può inoltre contenere il voto in insegnamento strumentale, in sport nonché indicazioni riguardo al luogo e all'azienda della pratica extrascolastica. *
 2
 Nel certificato di scuola specializzata vengono indicati voti interi e mezzi voti,
 eventuali risultati intermedi non vengono arrotondati ai fini del calcolo del voto da
@@ -171,7 +171,7 @@ Art. 15
 Sede di formazione e luogo di rilascio del certificato
 1
 La sede di formazione per conseguire la maturità specializzata sanitaria è il Centro
-di formazione Surselva. A quest'ultimo competono in particolare la direzione ammi nistrativa del ciclo di formazione e l'organizzazione della presentazione del lavoro di
+di formazione Surselva. A quest'ultimo competono in particolare la direzione amministrativa del ciclo di formazione e l'organizzazione della presentazione del lavoro di
 maturità specializzata. *
 2
 La sede di formazione per conseguire la maturità specializzata sociale è la Scuola
@@ -199,7 +199,7 @@ Il Dipartimento disciplina mediante istruzioni in particolare i dettagli relativ
 Art. 17a *
 Condizioni per il superamento, possibilità di ripetizione
 1
-La maturità specializzata è considerata superata se il lavoro di maturità specializzata ha ottenuto almeno il voto 4 e il periodo di pratica è stato qualificato come "svol to".
+La maturità specializzata è considerata superata se il lavoro di maturità specializzata ha ottenuto almeno il voto 4 e il periodo di pratica è stato qualificato come "svolto".
 2
 Le parti non superate della maturità specializzata possono essere ripetute una volta
 l'anno seguente.
@@ -220,8 +220,9 @@ essere iniziata entro tre anni dal conseguimento del certificato di scuola speci
 Art. 19
 Sede di formazione e luogo di rilascio del certificato
 1
-La sede di formazione per il conseguimento della maturità specializzata pedagogica è la Scuola media evangelica di Schiers. A quest'ultima competono in particolare
-la direzione amministrativa e operativa nonché lo svolgimento del ciclo di formazio ne e l'organizzazione della presentazione del lavoro di maturità specializzata. *
+La sede di formazione per il conseguimento della maturità specializzata pedagogica
+è la Scuola media superiore evangelica di Schiers. A quest'ultima competono in particolare la direzione amministrativa e operativa nonché lo svolgimento del ciclo di
+formazione e l'organizzazione della presentazione del lavoro di maturità specializza ta. *
 2
 Il luogo di rilascio del certificato è la rispettiva scuola specializzata. A quest'ultima
 competono in particolare l'assistenza durante il lavoro di maturità specializzata e la
@@ -229,9 +230,9 @@ sua valutazione. *
 Art. 20
 Coordinamento con l'Alta scuola pedagogica dei Grigioni *
 1
-La direzione della Scuola media evangelica di Schiers collabora con la direzione
-dell'Alta scuola pedagogica dei Grigioni e coordina con essa il termine di iscrizione
-al ciclo di formazione per l'ottenimento della maturità specializzata. *
+La direzione della Scuola media superiore evangelica di Schiers collabora con la
+direzione dell'Alta scuola pedagogica dei Grigioni e coordina con essa il termine di
+iscrizione al ciclo di formazione per l'ottenimento della maturità specializzata. *
 2
 …*
 
@@ -245,7 +246,7 @@ La formazione e gli esami per la maturità specializzata nel campo professionale
 della pedagogia si conformano alle disposizioni della Conferenza dei direttori cantonali della pubblica educazione. La formazione è strutturata in moduli. Il programma
 d'insegnamento viene emanato dal Governo. *
 2
-Le materie d'esame nella lingua prima e nella seconda lingua sono due lingue cantonali oppure una lingua cantonale e l'inglese. *
+Le materie d'esame nella lingua prima e nella seconda lingua sono due lingue can tonali oppure una lingua cantonale e l'inglese. *
 3
 Ogni materia del ciclo di formazione per l'ottenimento della maturità specializzata
 viene conclusa con un esame, dal quale risulta un voto arrotondato al voto intero o al
@@ -257,20 +258,21 @@ Durante il ciclo di formazione, i candidati devono redigere un lavoro di maturit
 specializzata. Dalla valutazione del lavoro di maturità specializzata deriva un voto
 arrotondato al voto intero o al mezzo voto. *
 2
-Per l'ammissione agli esami finali è necessario che il lavoro di maturità specializzata sia stato valutato almeno con il voto 4. *
+Per l'ammissione agli esami finali è necessario che il lavoro di maturità specializza ta sia stato valutato almeno con il voto 4. *
 3
 Il Dipartimento disciplina in istruzioni in particolare i dettagli relativi al lavoro di
 maturità specializzata.
 Art. 23
 Organizzazione dell'esame
 1
-Gli esami vengono organizzati e svolti dalla Scuola media evangelica di Schiers.
+Gli esami vengono organizzati e svolti dalla Scuola media superiore evangelica di
+Schiers.
 2
 L'Ufficio designa gli esperti esaminatori.
 Art. 23a *
 Condizioni per il superamento, possibilità di ripetizione
 1
-Per il conferimento del certificato di maturità specializzata fanno stato le condizio ni seguenti:
+Per il conferimento del certificato di maturità specializzata fanno stato le condizioni seguenti:
 1.
 la media dei voti delle materie d'esame e del lavoro di maturità specializzata è
 almeno del 4;
@@ -282,14 +284,16 @@ voto 4 non è superiore a 1.
 2
 Chi non ha superato la maturità specializzata può ripetere una volta gli esami in occasione della prossima sessione d'esami. La ripetizione comprende tutte le materie
 nelle quali non sono stati ottenuti voti sufficienti.
+
+6
+
+425.140
 Art. 23b *
 Certificato di maturità specializzata
 1
 Il certificato di maturità specializzata viene consegnato conformemente alle disposizioni della Conferenza dei direttori cantonali della pubblica educazione nel luogo
 di rilascio del certificato e viene firmato anche dalla direzione della scuola specializzata della rispettiva sede di formazione.
-6
 
-425.140
 5. Disposizioni finali
 Art. 24
 Esecuzione
@@ -298,7 +302,7 @@ L'esecuzione compete all'Ufficio.
 Art. 25
 Abrogazione del diritto previgente
 1
-L'ordinanza sulla scuola media di diploma del 26 ottobre 19991) è abrogata.
+L'ordinanza sulla scuola media di diploma del 26 ottobre 1999 1) è abrogata.
 Art. 26
 Entrata in vigore
 1
@@ -632,22 +636,32 @@ Rimando AGS
 Decisione
 30.06.2015
 30.06.2015
+04.07.2017
+04.07.2017
 
 Entrata in vigore
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
 
 Elemento
 Art. 23a
 Art. 23b
+Art. 6 cpv. 2
+Art. 7 cpv. 1
 
 Cambiamento
 introduzione
 introduzione
+modifica
+modifica
 
 Rimando AGS
 2015-030
 2015-030
+2017-028
+2017-028
 
 9
 
@@ -674,6 +688,8 @@ Art. 5 cpv. 1, 3., c)
 Art. 5 cpv. 2
 Art. 6 cpv. 1
 Art. 6 cpv. 2
+Art. 6 cpv. 2
+Art. 7 cpv. 1
 Art. 7 cpv. 1
 Art. 8
 Art. 9 cpv. 1
@@ -714,8 +730,6 @@ Art. 21 cpv. 1
 Art. 21 cpv. 2
 Art. 21 cpv. 2
 Art. 21 cpv. 3
-Art. 22 cpv. 1
-Art. 22 cpv. 2
 
 10
 
@@ -739,7 +753,9 @@ Decisione
 30.06.2015
 30.06.2015
 30.06.2015
+04.07.2017
 30.06.2015
+04.07.2017
 30.06.2015
 30.06.2015
 30.06.2015
@@ -779,8 +795,6 @@ Decisione
 16.04.2012
 30.06.2015
 30.06.2015
-30.06.2015
-30.06.2015
 
 Entrata in vigore
 01.09.2008
@@ -802,7 +816,9 @@ Entrata in vigore
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
 01.08.2015
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -842,8 +858,6 @@ Entrata in vigore
 01.10.2012
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
 
 Cambiamento
 prima versione
@@ -866,43 +880,43 @@ modifica
 modifica
 introduzione
 modifica
-modifica titolo
-modifica
-modifica
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-modifica titolo
 modifica
 modifica
 modifica titolo
 modifica
-abrogazione
-modifica titolo
-introduzione
-modifica
-modifica
-modifica
-abrogazione
-modifica titolo
 modifica
 introduzione
 introduzione
+introduzione
+introduzione
+introduzione
+modifica
 introduzione
 modifica titolo
 modifica
-introduzione
 modifica
-introduzione
 modifica titolo
 modifica
 abrogazione
+modifica titolo
+introduzione
 modifica
 modifica
+modifica
+abrogazione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+abrogazione
 modifica
 modifica
 modifica
@@ -927,9 +941,9 @@ Rimando AGS
 2015-030
 2015-030
 2015-030
+2017-028
 2015-030
-2015-030
-2015-030
+2017-028
 2015-030
 2015-030
 2015-030
@@ -971,22 +985,32 @@ Rimando AGS
 
 425.140
 Elemento
+Art. 22 cpv. 1
+Art. 22 cpv. 2
 Art. 23a
 Art. 23b
 
 Decisione
 30.06.2015
 30.06.2015
+30.06.2015
+30.06.2015
 
 Entrata in vigore
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
 
 Cambiamento
+modifica
+modifica
 introduzione
 introduzione
 
 Rimando AGS
+2015-030
+2015-030
 2015-030
 2015-030
 
