@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/949/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Förderung von Kindern und Jugendlichen mit
 besonderen schulischen Bedürfnissen
-Vom 28. Juni 2000 (Stand 1. Januar 2017)
+Vom 28. Juni 2000 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 15 Abs. 6, 15a Abs. 3 und 91 Abs. 1 des Schulgesetzes vom
@@ -153,12 +153,19 @@ Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben wä
 Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen
 Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. *
 2
-Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang
-von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von
-maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet, in einem Kurs der Einschulungsklasse maximal zehn Schülerinnen und Schüler. Bei der Bildung grösserer
-Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden nicht
-mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur ein Anspruch
-auf eine Lektion. *
+Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1 pro Abteilung *
+a) * der Primarschule und der Kleinklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3
+bis 6 Kinder 2, für 7 bis 9 Kinder 3, für 10 bis 12 Kinder 4, für 13 bis 15 Kinder 5 und ab 16 Kinder 6 Lektionen,
+b) * der Einschulungsklasse für 1 Kind bis 2 Kinder 1 Lektion, für 3 bis 10 Kinder
+2 und ab 11 Kinder 3 Lektionen.
+2bis
+Ausnahmsweise werden bei zwei Kindern zwei Lektionen bewilligt, wenn mindestens eines davon den Kindergarten nur ein Jahr lang besucht hat oder es sich im
+ersten Jahr nach dem Intensivunterricht befindet. *
+2ter
+Das Departement Bildung, Kultur und Sport bewilligt zur Erfüllung der Ansprüche gemäss Absatz 1bis für 1 Kind 1 Lektion und für 2 bis 6 Kinder 2 Lektionen. Bei
+der Bildung grösserer Kurse können mehr als 2 Lektionen bewilligt werden. *
+2quater
+Das Departement Bildung, Kultur und Sport kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. *
 3
 Die Lektionen sind gleichmässig über die Woche zu verteilen. *
 § 14
@@ -167,17 +174,18 @@ Intensivkurse
 Schülerinnen und Schüler, die im Verlauf des 2. Kindergartenjahrs oder später aus
 einem fremdsprachigen Land oder Gebiet einreisen, haben ab der 1. Klasse der Primarschule Anspruch auf den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro Woche für die Dauer eines Jahres; in Ausnahmefällen kann das Departement Bildung, Kultur und Sport eine Verlängerung dieser Massnahme bewilligen.
 Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf 4 Lektionen. *
+
+4
+
+421.331
 2
+
 Das Departement Bildung, Kultur und Sport bewilligt die Deutsch-Intensivkurse.
 In der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam
 unterrichtet. Bei der Bildung grösserer Kurse können mehr als 6 Lektionen pro Woche bewilligt werden. In Ausnahmefällen können auch Intensivkurse mit anderem
 Fächerinhalt bewilligt werden.
 3
 Die Lektionen sind gleichmässig über die Woche zu verteilen. *
-
-4
-
-421.331
 § 15
 Einschulungsbegleitung
 1
@@ -199,12 +207,20 @@ In kommunalen Integrationskursen werden die Schülerinnen und Schüler individue
 3
 In den regionalen Integrationskursen bleiben Schülerinnen und Schüler während
 3 Monaten bis zu einem Jahr und werden anschliessend in eine Klasse ihrer Wohngemeinde eingeschult. *
+4
+Der Verbleib einzelner Schülerinnen und Schüler in den regionalen Integrationskursen kann ausnahmsweise um maximal ein Schulhalbjahr verlängert werden,
+wenn es deren Übertritt in ein Anschlussangebot dient. *
 § 17
 Kurse in heimatlicher Sprache und Kultur
 1
 Das Departement Bildung, Kultur und Sport vermittelt zwischen Schulpflegen,
 Konsulaten und Elternvereinigungen Kurse in heimatlicher Sprache und Kultur.
+
+5
+
+421.331
 2
+
 Die Kurse werden durch Konsulate und Elternvereinigungen organisiert und können nach Bedarf bis zu 4 Unterrichtsstunden pro Woche umfassen. Die zuständigen
 Stellen und Behörden fördern durch eine angemessene Stundenplangestaltung, durch
 allfällige Dispensationen und durch unentgeltliche Überlassung von Schulraum und
@@ -218,11 +234,7 @@ Das Departement Bildung, Kultur und Sport klärt im Hinblick auf die gemäss den
 §§ 13–17 bereitzustellenden Angebote die jeweiligen Bedürfnisse von Schülerinnen
 und Schülern, die dem regulären Unterricht aus sprachlichen oder anderen Gründen
 nicht zu folgen vermögen, sowie der Schule vor Ort ab und koordiniert die entsprechenden Pensenmeldungen der Schulpflegen. *
-5
-
-421.331
 2
-
 Die Schulpflege entscheidet über die Zuweisung der betroffenen Schülerinnen und
 Schüler in das jeweilige Angebot, nachdem die entsprechenden Pensenbewilligun gen des Departement Bildung, Kultur und Sportes vorliegen.
 
@@ -245,6 +257,10 @@ Die Schulpflege kann Schülerinnen und Schülern mit besonderen Begabungen den
 Besuch von Lektionen in einer höheren Klasse oder in einem anderen Schultyp gestatten.
 3
 Die Schulpflege kann in Ergänzung zur bestehenden Schulorganisation Gruppenund Einzelangebote für Schülerinnen und Schüler mit besonderen Begabungen einrichten.
+
+6
+
+421.331
 § 21
 Gruppenangebote
 1
@@ -259,12 +275,7 @@ Einzelangebote
 1
 Personen, welche bei Schülerinnen und Schülern mit besonderen Begabungen die
 elterliche Sorge ausüben, können bei der Schulpflege ein Gesuch stellen, in Ergänzung zu den bereits ergriffenen Fördermassnahmen ein Einzelangebot einzurichten.
-
-6
-
-421.331
 2
-
 Mit dem schriftlichen Gesuch sind folgende Unterlagen einzureichen:
 a)
 Bericht über die Vorgeschichte aus der Sicht der Eltern;
@@ -294,6 +305,10 @@ die Bereitschaft der Gemeinde oder des Gemeindeverbandes, Schülerinnen
 und Schüler mit besonderen Begabungen aus anderen Gemeinden ohne Überbindung von Schulgeldern in ihr Förderprogramm aufzunehmen;
 c)
 die Schülerzahlen der bestehenden Abteilungen.
+
+7
+
+421.331
 § 24
 Regionale Förderangebote
 1
@@ -305,9 +320,6 @@ Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
 Schulangebotes zusätzliche kostenwirksame Fördermassnahmen bewilligt wurden,
 haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines Schuljahres oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
-7
-
-421.331
 5. Unterstützende Massnahmen im Einzelfall
 § 26
 Bewilligung kostenwirksamer Massnahmen
@@ -327,14 +339,21 @@ Bericht einer psychologischen oder medizinischen Fachstelle.
 c) * Individuelle Lernvereinbarung.
 3
 Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981 1) kann das Departement Bildung, Kultur und Sport auf
-Antrag der Schulpflege unterstützende Massnahmen im Einzelfall bis maximal 6
-Lektionen pro Woche bewilligen. *
+Antrag der Schulpflege unterstützende Massnahmen im Einzelfall bis maximal
+6 Lektionen pro Woche bewilligen. *
 § 26a * Berichterstattung
 1
 Schulpflegen von Gemeinden oder Gemeindeverbänden, denen in Ergänzung ihres
 Schulangebots zusätzliche unterstützende Massnahmen im Einzelfall bewilligt wurden, haben dem Departement Bildung, Kultur und Sport jeweils am Ende eines
 Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
+1)
+
+8
+
+SAR 401.100
+
+421.331
 6. … *
 6.1. … *
 § 27 *
@@ -351,15 +370,9 @@ Schuljahrs oder nach Abschluss dieser Massnahmen Bericht zu erstatten.
 
 6.2. …
 § 30 *
-1)
-
-8
 
 …
 
-SAR 401.100
-
-421.331
 § 31 *
 
 …
@@ -383,6 +396,10 @@ SAR 401.100
 1
 Schülerinnen und Schüler mit disziplinarischen oder sozialen Auffälligkeiten erhalten in Spezialklassen die Möglichkeit, ihre schulische Situation zu verbessern, damit
 sie nach rund 20 Wochen wieder in ihre Herkunftsschule oder eine andere Regel klasse zurückkehren und ihre Grundausbildung abschliessen können.
+
+9
+
+421.331
 § 34b * Zuweisung
 1
 Die Schulpflege am Herkunftsort der betreffenden Schülerin beziehungsweise des
@@ -400,10 +417,6 @@ eines Elternbeitrags für die Verpflegung ihres Kindes im Rahmen der Tagesschule
 2
 Sie hat vorgängig beim Departement Bildung, Kultur und Sport die Zustimmung
 zur beabsichtigten Zuweisung einzuholen. *
-
-9
-
-421.331
 § 34c * Organisation
 1
 Spezialklassen werden regional als Tagesschulen geführt, die bei der Gestaltung
@@ -424,6 +437,9 @@ dem lokalen Gewerbe vereinbart werden.
 Die Wiedereingliederung in die Herkunftsschule erfolgt nach rund 20 Wochen auf
 der Grundlage eines Austrittsgesprächs.
 
+10
+
+421.331
 7. Übergangs- und Schlussbestimmungen
 § 35
 Aufhebung bisherigen Rechts
@@ -445,9 +461,9 @@ PFIRTER
 
 1)
 
-10
-
 AGS 1995 S. 36
+
+11
 
 421.331
 
@@ -515,6 +531,8 @@ Beschluss
 26.03.2014
 26.03.2014
 
+12
+
 Inkrafttreten
 01.08.2002
 01.08.2002
@@ -767,8 +785,6 @@ AGS 2014/3-15
 AGS 2014/3-15
 AGS 2014/3-15
 
-11
-
 421.331
 Beschluss
 26.03.2014
@@ -778,8 +794,13 @@ Beschluss
 26.10.2016
 26.10.2016
 26.10.2016
-
-12
+02.11.2016
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
 
 Inkrafttreten
 01.08.2014
@@ -789,6 +810,13 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 13 Abs. 2
@@ -798,6 +826,13 @@ Element
 § 10 Abs. 1
 § 26 Abs. 3
 § 34b Abs. 2
+§ 16 Abs. 4
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. b)
+§ 13 Abs. 2bis
+§ 13 Abs. 2ter
+§ 13 Abs. 2quater
 
 Änderung
 geändert
@@ -807,6 +842,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2014/3-15
@@ -816,6 +858,15 @@ AGS 2015/2-3
 AGS 2016/7-31
 AGS 2016/7-31
 AGS 2016/7-31
+AGS 2017/5-13
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+
+13
 
 421.331
 
@@ -855,6 +906,12 @@ Titel 2.
 § 13 Abs. 1bis
 § 13 Abs. 2
 § 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 2, lit. a)
+§ 13 Abs. 2, lit. b)
+§ 13 Abs. 2bis
+§ 13 Abs. 2ter
+§ 13 Abs. 2quater
 § 13 Abs. 3
 § 14 Abs. 1
 § 14 Abs. 3
@@ -862,6 +919,7 @@ Titel 2.
 § 15 Abs. 3
 § 16 Abs. 1
 § 16 Abs. 3
+§ 16 Abs. 4
 § 17 Abs. 2
 § 17 Abs. 3
 § 18 Abs. 1
@@ -875,13 +933,8 @@ Titel 6.1.
 § 27
 § 28
 § 29
-§ 30
-§ 31
-Titel 6.3.
-§ 32
-§ 33
-Titel 6.4.
-§ 34
+
+14
 
 Beschluss
 27.06.2012
@@ -918,6 +971,12 @@ Beschluss
 26.03.2014
 26.03.2014
 21.01.2015
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
+11.01.2017
 20.06.2006
 27.06.2012
 20.06.2006
@@ -925,6 +984,7 @@ Beschluss
 19.06.2002
 20.06.2006
 19.06.2002
+02.11.2016
 20.06.2006
 20.06.2006
 19.06.2002
@@ -933,13 +993,6 @@ Beschluss
 20.06.2006
 26.10.2016
 20.06.2006
-19.08.2009
-19.08.2009
-19.08.2009
-19.08.2009
-19.08.2009
-19.08.2009
-19.08.2009
 19.08.2009
 19.08.2009
 19.08.2009
@@ -981,6 +1034,12 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2007
 01.08.2013
 01.01.2007
@@ -988,6 +1047,7 @@ Inkrafttreten
 01.08.2002
 01.01.2007
 01.08.2002
+01.08.2017
 01.01.2007
 01.01.2007
 01.08.2002
@@ -996,13 +1056,6 @@ Inkrafttreten
 01.01.2007
 01.01.2017
 01.01.2007
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
 01.08.2010
 01.08.2010
 01.08.2010
@@ -1044,28 +1097,28 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1107,6 +1160,12 @@ AGS 2015/2-3
 AGS 2014/3-15
 AGS 2014/3-15
 AGS 2015/2-3
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
+AGS 2017/5-16
 AGS 2006 S. 137
 AGS 2012/7-14
 AGS 2006 S. 137
@@ -1114,6 +1173,7 @@ AGS 2012/7-14
 AGS 2002 S. 193
 AGS 2006 S. 137
 AGS 2002 S. 193
+AGS 2017/5-13
 AGS 2006 S. 137
 AGS 2006 S. 137
 AGS 2002 S. 193
@@ -1127,18 +1187,16 @@ AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
 AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-AGS 2010 S. 54
-
-13
 
 421.331
 Element
+§ 30
+§ 31
+Titel 6.3.
+§ 32
+§ 33
+Titel 6.4.
+§ 34
 Titel 6bis
 § 34a
 § 34b
@@ -1147,9 +1205,14 @@ Titel 6bis
 § 34d
 § 34e
 
-14
-
 Beschluss
+19.08.2009
+19.08.2009
+19.08.2009
+19.08.2009
+19.08.2009
+19.08.2009
+19.08.2009
 20.11.2013
 20.11.2013
 20.11.2013
@@ -1159,6 +1222,13 @@ Beschluss
 20.11.2013
 
 Inkrafttreten
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
 01.08.2014
 01.08.2014
 01.08.2014
@@ -1168,6 +1238,13 @@ Inkrafttreten
 01.08.2014
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1177,6 +1254,13 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2010 S. 54
+AGS 2010 S. 54
+AGS 2010 S. 54
+AGS 2010 S. 54
+AGS 2010 S. 54
+AGS 2010 S. 54
+AGS 2010 S. 54
 AGS 2014/3-7
 AGS 2014/3-7
 AGS 2014/3-7
@@ -1184,3 +1268,5 @@ AGS 2016/7-31
 AGS 2014/3-7
 AGS 2014/3-7
 AGS 2014/3-7
+
+15
