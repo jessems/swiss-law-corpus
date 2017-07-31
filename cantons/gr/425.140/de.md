@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.140"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47166/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/47174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8863"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 425.140
 
 Verordnung über die Fachmittelschule (FMSV)
-Vom 2. September 2008 (Stand 1. August 2015)
+Vom 2. September 2008 (Stand 1. August 2017)
 
 Gestützt auf Art. 45 der Kantonsverfassung1) und Art. 19 des Mittelschulgesetzes2)
 von der Regierung erlassen am 2. September 2008
@@ -29,7 +29,7 @@ Art. 2
 Subsidiäres Recht *
 1
 Soweit diese Verordnung keine ausdrücklichen Regelungen enthält, gelangen die
-Bestimmungen der Verordnung über das Gymnasium 3) sinngemäss zur Anwendung.
+Bestimmungen der Verordnung über das Gymnasium3) sinngemäss zur Anwendung.
 Art. 3
 Ausbildungsdauer
 1
@@ -87,14 +87,14 @@ Chemie, Geografie, Geschichte und Staatskunde, Bildnerisches Gestalten, Musik,
 Psychologie/Pädagogik, Sport sowie im zweiten und dritten Jahr die drei Fächer des
 gewählten Berufsfeldes. *
 2
-Romanisch oder Italienisch kann zusammen mit Deutsch als Erstsprache bezeichnet werden. *
+Romanisch oder Italienisch kann zusammen mit Deutsch als Erstsprache bezeichnet werden. Für die Berechnung der Promotionsnote für die kombinierte Erstsprache
+werden beide Sprachen zu je 50 Prozent berücksichtigt. *
 Art. 7
 Promotionsbedingungen
 1
-Eine Schülerin oder ein Schüler ist am Ende des Schuljahres promoviert, wenn die
-Summe der Notenabweichungen der Promotionsnoten von der Note 4 nach unten im
-zweiten Zeugnis nicht mehr als 2.5 beträgt und der Durchschnitt der Promotionsnoten den Wert 4 erreicht. *
-
+Eine Schülerin oder ein Schüler ist am Ende des Schuljahres promoviert, wenn in
+den Promotionsfächern die Summe der Notenabweichungen von der Note 4 nach unten im Zeugnis für das zweite Semester nicht mehr als 2.5 Minuspunkte beträgt und
+der nicht gerundete Durchschnitt der Promotionsnoten mindestens den Wert 4 erreicht. *
 2
 
 425.140
@@ -626,22 +626,32 @@ AGS Fundstelle
 Beschluss
 30.06.2015
 30.06.2015
+04.07.2017
+04.07.2017
 
 Inkrafttreten
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
 
 Element
 Art. 23a
 Art. 23b
+Art. 6 Abs. 2
+Art. 7 Abs. 1
 
 Änderung
 eingefügt
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2015-030
 2015-030
+2017-028
+2017-028
 
 9
 
@@ -668,6 +678,8 @@ Art. 5 Abs. 1, 3., c)
 Art. 5 Abs. 2
 Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 6 Abs. 2
+Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 8
 Art. 9 Abs. 1
@@ -708,8 +720,6 @@ Art. 21 Abs. 1
 Art. 21 Abs. 2
 Art. 21 Abs. 2
 Art. 21 Abs. 3
-Art. 22 Abs. 1
-Art. 22 Abs. 2
 
 10
 
@@ -733,7 +743,9 @@ Beschluss
 30.06.2015
 30.06.2015
 30.06.2015
+04.07.2017
 30.06.2015
+04.07.2017
 30.06.2015
 30.06.2015
 30.06.2015
@@ -773,8 +785,6 @@ Beschluss
 16.04.2012
 30.06.2015
 30.06.2015
-30.06.2015
-30.06.2015
 
 Inkrafttreten
 01.09.2008
@@ -796,7 +806,9 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
 01.08.2015
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -836,8 +848,6 @@ Inkrafttreten
 01.10.2012
 01.08.2015
 01.08.2015
-01.08.2015
-01.08.2015
 
 Änderung
 Erstfassung
@@ -860,43 +870,43 @@ geändert
 geändert
 eingefügt
 geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
 geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 Titel geändert
 geändert
-eingefügt
 geändert
-eingefügt
 Titel geändert
 geändert
 aufgehoben
+Titel geändert
+eingefügt
 geändert
 geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -921,9 +931,9 @@ AGS Fundstelle
 2015-030
 2015-030
 2015-030
+2017-028
 2015-030
-2015-030
-2015-030
+2017-028
 2015-030
 2015-030
 2015-030
@@ -965,22 +975,32 @@ AGS Fundstelle
 
 425.140
 Element
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 23a
 Art. 23b
 
 Beschluss
 30.06.2015
 30.06.2015
+30.06.2015
+30.06.2015
 
 Inkrafttreten
 01.08.2015
 01.08.2015
+01.08.2015
+01.08.2015
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 
 AGS Fundstelle
+2015-030
+2015-030
 2015-030
 2015-030
 
