@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.7"
 title: "Rahmenverordnung für die zweisprachigen Double Degree Masterstudiengänge der Rechtswissenschaftlichen Fakultät der Universität Zürich und der ausländische n Partnerfakultäten"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/132862/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/132865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23667"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Schwerpunkte abgelegt werden:
 a. Rechtspraxis,
 b. Wirtschaftsrecht,
 c. Öffentliches Recht.
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 1
 
@@ -130,7 +130,7 @@ Studienabschluss angerechnet werden.
 3 Der Fakultätsvorstand erlässt Ausführungsbestimmungen über
 die Anerkennung und Anrechnung von ECTS Credits.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 3
 
@@ -220,7 +220,7 @@ nach Eignung. Folgende Kriterien sind für den Auswahlprozess massgebend:
 – spezifische Studienmotivation und
 – studienrelevante Zusatzqualifikationen.
 Die besonderen Zulassungsvoraussetzungen der Partnerfakultäten werden im Auswahlverfahren berücksichtigt.
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 5
 
@@ -302,7 +302,7 @@ d. Leistungen im Rahmen eines Moot Court oder einer E-LearningVeranstaltung.
 anwesend, die oder der über mindestens einen akademischen rechtswissenschaftlichen Abschluss auf Stufe Lizenziat oder Master verfügt.
 4 Die Dauer der Prüfungen wird in den Studienordnungen geregelt.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 7
 
@@ -393,7 +393,7 @@ wird endgültig abgewiesen.
 abgewiesen.
 4 Die endgültige Abweisung erfolgt durch Beschluss der Fakultätsversammlung.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 9
 
@@ -486,7 +486,7 @@ des Universitätsgesetzes4 und §§ 19 ff. des Verwaltungsrechtspflegegesetzes3.
 5 Die übrigen Rechtsmittelverfahren gegen Verfügungen richten
 sich nach dem Recht der verfügenden Fakultät bzw. Universität.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 11
 
@@ -524,6 +524,8 @@ Inkrafttreten: 1. Mai 2014.
 4 LS 415.11.
 5 Eingefügt durch URB vom 25. August 2014 (OS 69, 390; ABl 2014-09-05). In
 Kraft seit 1. Dezember 2014.
+6 Eingefügt durch URB vom 17. Mai 2017 (OS 72, 394; ABl 2017-06-02). In Kraft
+seit 1. August 2017.
 2
 
 12
@@ -554,7 +556,7 @@ King’s College London.
 4. Besondere Regelungen
 Für den Double Degree Masterstudiengang bestehen keine besonderen Regelungen gestützt auf § 2 Abs. 4 dieser Rahmenverordnung.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 13
 
@@ -615,7 +617,7 @@ Degree Masterstudiengang den akademischen Grad «Master of Laws
 4. Besondere Regelungen
 Für den Double Degree Masterstudiengang bestehen keine besonderen Regelungen gestützt auf § 2 Abs. 4 dieser Rahmenverordnung.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 15
 
@@ -681,7 +683,7 @@ ausgelegt. An der Partnerfakultät werden in Abweichung von § 4 Abs. 3,
 § 21 Abs. 2 und § 22 Abs. 3 dieser Rahmenverordnung zwei 10-wöchige
 Sommerkurse absolviert.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 17
 
@@ -701,7 +703,7 @@ Die Rechtswissenschaftliche Fakultät der Universität Zürich hat
 mit der Partnerfakultät Graduate School of Law at Doshisha University folgende Vereinbarung gemäss § 2 Abs. 4 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
 Agreement on a collaborative program leading to the Double
 Degrees awarded by the University of Zurich and Doshisha
-University vom 22. April 2014
+University vom 22. April 2014.
 3. Akademischer Grad
 Die Graduate School of Law at Doshisha University verleiht gestützt auf § 24 Abs. 1 dieser Rahmenverordnung für einen erfolgreich
 absolvierten Double Degree Masterstudiengang den akademischen
@@ -729,7 +731,7 @@ In Abweichung von § 21 Abs. 2 dieser Rahmenverordnung beginnen die Studierenden
 Masterstudiengang im Frühjahrssemester. Sie absolvieren das erste Semester des Double Degree Masterstudiengangs an der Doshisha University, das zweite und das dritte Semester an der Universität Zürich
 und das vierte Semester an der Doshisha University.
 
-1. 1. 15 - 87
+1. 10. 17 - 98
 
 19
 
@@ -750,7 +752,7 @@ der Partnerfakultät Faculteit Rechtsgeleerdheid van de KU Leuven
 folgende Vereinbarung gemäss § 2 Abs. 4 dieser Rahmenverordnung
 über die Zusammenarbeit geschlossen:
 Vereinbarung über die Zusammenarbeit zwischen der Faculteit
-Rechtsgeleerdheid van de KU Leuven sowie der Rechtswissenschaftlichen Fakultät der Universität vom 18. Juni 2014
+Rechtsgeleerdheid van de KU Leuven sowie der Rechtswissenschaftlichen Fakultät der Universität vom 18. Juni 2014.
 3. Akademischer Grad
 Die Faculteit Rechtsgeleerdheid van de KU Leuven verleiht gestützt
 auf § 24 Abs. 1 dieser Rahmenverordnung für einen erfolgreich absolvierten Double Degree Masterstudiengang den akademischen Grad
@@ -761,3 +763,33 @@ Bestimmungen in Abweichung der Rahmenverordnung:
 Von Studierenden der KU Leuven kann der Double Degree Masterstudiengang in Abweichung von § 3 Abs. 2 und 3 dieser Rahmenverordnung nur mit dem Schwerpunkt General Studies und gemäss Vorgaben in den Anhängen der Studienordnungen abgelegt werden.
 
 20
+
+Double Degree Masterstudiengänge – Rahmenverordnung
+
+415.415.7
+
+Anhang 8:6
+University of Amsterdam, Amsterdam Law School
+(§ 1; § 2 Abs. 4, § 25 Abs. 1)
+1. Partnerfakultät der Rechtswissenschaftlichen Fakultät
+der Universität Zürich
+Die University of Amsterdam, Amsterdam Law School, führt als
+Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double
+Degree Masterstudiengang mit der Rechtswissenschaftlichen Fakultät
+der Universität Zürich durch.
+2. Vereinbarung
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat
+mit der Partnerfakultät University of Amsterdam, Amsterdam Law
+School, folgende Vereinbarung gemäss § 2 Abs. 4 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
+Agreement on the Cooperation between the University of Amsterdam, Amsterdam Law School, and the University of Zurich, Faculty
+of Law, vom 1. Juni 2017.
+3. Akademischer Grad
+Die University of Amsterdam, Amsterdam Law School, verleiht gestützt auf § 24 Abs. 1 dieser Rahmenverordnung für einen erfolgreich
+absolvierten Double Degree Masterstudiengang den akademischen
+Grad «Master of Laws (LLM)» der University of Amsterdam.
+4. Besondere Regelungen
+Für den Double Degree Masterstudiengang bestehen keine besonderen Regelungen gestützt auf § 2 Abs. 4 dieser Rahmenverordnung.
+
+1. 10. 17 - 98
+
+21
