@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d'organisation du Département de l'éducation et de la famille"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/58642/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/58643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ famille (RO-DEF)
 
 Etat au
 er
-1 juin 2017
+1 août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -92,7 +92,7 @@ RSN 152.100.0
 Section 2: Secrétariat général
 Tâches
 
-Art. 5 1Le secrétariat général du département est chargé des tâches de
+Art. 53) 1Le secrétariat général du département est chargé des tâches de
 coordination, de planification, de conseil et d'information.
 2
 
@@ -118,16 +118,15 @@ Sont rattachés administrativement au secrétariat général:
 a) l'office de la politique familiale et de l'égalité;
 b) le centre d'accompagnement et de prévention pour les professionnels des
 établissements scolaires;
-c) la caisse cantonale de remplacement du personnel des établissements
-d'enseignement public.
+c) abrogée.
 Office de la
 politique familiale
 et de l'égalité
 
 Art. 6 1Les tâches et le fonctionnement de l'office de la politique familiale et
 de l'égalité sont régis par la loi sur la politique familiale et l'égalité entre
-hommes et femmes, du 5 septembre 19953), et son règlement d'application, du
-8 février 20064).
+hommes et femmes, du 5 septembre 19954), et son règlement d'application, du
+8 février 20065).
 2
 
 L'office fait partie des services généraux de l'administration cantonale. Il
@@ -146,34 +145,30 @@ des établissements scolaires assume les tâches qui lui sont dévolues au sens
 et de prévention pour
 de l’article 12, alinéa 2, du règlement général d’application de la loi sur le statut
 les professionnels
-5)
+6)
 des établissements de la fonction publique dans l’enseignement (RSten), du 21 décembre 2005 .
 scolaires
+
+Art. 87)
 
 3)
 4)
 5)
+6)
+7)
 
 2
 
+er
+
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 RSN 152.111
 RSN 152.111.1
 RSN 152.513
+er
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
 
 152.100.05
-Caisse cantonale
-de remplacement
-du personnel des
-établissements
-d'enseignement
-public
-
-Art. 8 La caisse cantonale de remplacement du personnel est un
-établissement de droit public placé sous la surveillance de l'Etat et qui jouit de
-la capacité civile; ses tâches et son fonctionnement sont régis par la loi sur la
-caisse de remplacement du personnel des établissements d’enseignement
-public, du 2 octobre 1968, et son règlement d’exécution, du 8 mai 19876).
-
 Section 3: Services
 Service de
 l'enseignement
@@ -228,17 +223,14 @@ Conservatoire de musique neuchâtelois.
 Le service comprend:
 
 a) l'office de la pédagogie et de la scolarité;
-6)
-
-RSN 410.423.10
-
-3
-
-152.100.05
 b) l'office de l'informatique scolaire et de l'organisation;
 c) l'office de l'enseignement spécialisé;
 d) le centre de psychomotricité;
 e) le Conservatoire de musique neuchâtelois.
+
+3
+
+152.100.05
 2. Missions
 spécifiques des
 entités
@@ -288,18 +280,18 @@ l'informatique
 scolaire et de
 l'organisation
 
-4
-
 Art. 11 L'office de l'informatique scolaire et de l'organisation assume les
 missions spécifiques suivantes:
 a) assurer l'implantation, la gestion, le développement et l'intégration des
 technologies de l'information et de la communication sur les plans
 pédagogique, administratif et technique dans les écoles de la scolarité
 obligatoire;
-
-152.100.05
 b) coordonner le travail des animateurs MITIC et collaborer avec les instituts
 de formation dans le domaine de la formation du corps enseignant;
+
+4
+
+152.100.05
 c) collaborer avec le service de statistique pour satisfaire notamment aux
 demandes de l’office fédéral de la statistique et aux besoins du monitorage
 du système;
@@ -348,19 +340,20 @@ neuchâtelois
 
 Art. 14 Le Conservatoire de musique neuchâtelois assume les tâches qui lui
 sont attribuées par la loi sur le Conservatoire de musique neuchâtelois, du 27
-juin 20067).
+juin 20068).
 
 Service des
 formations
 postobligatoires et
 de l'orientation
 
-Art. 158) 1Le service des formations postobligatoires et de l'orientation a pour
+Art. 159) 1Le service des formations postobligatoires et de l'orientation a pour
 champ d'activité:
 a) l'organisation et la surveillance des formations professionnelles initiales;
-
-7)
+b) l'organisation des procédures de qualification;
+c) l'organisation des formations des formateurs en entreprise;
 8)
+9)
 
 RSN 451.20
 Teneur selon A du 20 août 2014 (FO 2014 N° 34) avec effet immédiat
@@ -368,8 +361,6 @@ Teneur selon A du 20 août 2014 (FO 2014 N° 34) avec effet immédiat
 5
 
 152.100.05
-b) l'organisation des procédures de qualification;
-c) l'organisation des formations des formateurs en entreprise;
 d) les écoles ou établissements de formation relevant de la législation fédérale
 de la formation professionnelle, de la formation agricole, de la formation
 sylvicole, ainsi que des formations aux professions de la santé et du social,
@@ -387,10 +378,10 @@ h) la recherche du niveau tertiaire;
 i) les hautes écoles spécialisées;
 j) la formation initiale et continue du corps enseignant en HEP;
 k) l'information et le conseil des jeunes et des adultes, dans le respect de la loi
-sur l'orientation scolaire et professionnelle, du 4 novembre 20089);
+sur l'orientation scolaire et professionnelle, du 4 novembre 200810);
 l) l'aide à l'insertion en formation professionnelle des jeunes de moins de 30
 ans, dans le respect de la loi sur le fonds pour l'insertion professionnelle
-des personnes de moins de 30 ans, du 5 décembre 200610).
+des personnes de moins de 30 ans, du 5 décembre 200611).
 2Il comprend:
 
 a) l'office des formations professionnelles et académiques;
@@ -404,7 +395,7 @@ protection de
 l'adulte et de la
 jeunesse
 
-Art. 1611) 1Le service de protection de l'adulte et de la jeunesse assure la
+Art. 1612) 1Le service de protection de l'adulte et de la jeunesse assure la
 prévention, la promotion et la protection de la jeunesse et prend en charge les
 adultes en difficulté sociale.
 2
@@ -421,25 +412,25 @@ spécialisées dépendant du département en charge de l’éducation.
 
 Il comprend:
 
-9)
+a) l'office de protection de l'enfant (OPE);
+b) l'office de protection de l'adulte (OPA);
+10)
 
 RSN 410.810
 RSN 414.112
-11)
+12)
 er
 Teneur selon A du 26 mai 2014 (FO 2014 N° 22) avec effet au 1 juin 2014 et A du 30 mai
 er
 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
-10)
+11)
 
 6
 
 152.100.05
-a) l'office de protection de l'enfant (OPE);
-b) l'office de protection de l'adulte (OPA);
 c) l'office des structures d’accueil extrafamilial et des institutions d’éducation
 spécialisée (OSAE).
-5Ses attributions et son organisation font l'objet d'un règlement spécial12).
+5Ses attributions et son organisation font l'objet d'un règlement spécial13).
 
 Statistiques
 
@@ -478,7 +469,7 @@ dans la Feuille officielle et inséré au Recueil de la législation
 
 neuchâteloise.
 
-12)
+13)
 
 RSN 213.31
 
