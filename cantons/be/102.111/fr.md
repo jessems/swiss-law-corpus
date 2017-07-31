@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/130166/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/130170/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le statut particulier du Jura bernois et sur la minorité francophone du
 district bilingue de Bienne (Ordonnance sur le statut particulier, OStP)
-du 02.11.2005 (état au 01.01.2017)
+du 02.11.2005 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, lettres f et g, 33, alinéa 3 et 68 de la loi du 13 septembre
@@ -66,16 +66,18 @@ Art. 5
 
 Attribution de tâches communales au CAF et contribution communale
 1
-La commune municipale de Bienne ou celle d’Evilard informe la Chancellerie
-d’Etat lorsqu’elle entend attribuer des tâches communales au Conseil des affaires francophones du district bilingue de Bienne.
+Les communes municipales de l'arrondissement administratif de Biel/Bienne
+informent la Chancellerie d’Etat lorsqu’elles entendent attribuer des tâches
+communales au CAF. *
 2
 
-L’exercice de la participation politique au niveau communal (art. 47 LStP 1))
-constitue une tâche communale au sens de l’alinéa 1 dont les frais sont mis à
-la charge des communes concernées.
+L’exercice de la participation politique au niveau communal (art. 7 de l'ordonnance exploratoire du 21 juin 2017 sur l’extension du périmètre d'action du
+Conseil des affaires francophones du district bilingue de Bienne à l’arrondissement administratif de Biel/Bienne [OECAF] 1)) constitue une tâche communale
+au sens de l’alinéa 1 dont les frais sont mis à la charge des communes concernées. *
 3
 
-La contribution communale au sens de l’article 44 LStP couvre les frais découlant des avis émis par le Conseil des affaires francophones du district bilingue de Bienne dans le cadre des consultations communales.
+La contribution communale couvre les frais découlant des avis émis par le
+CAF dans le cadre des consultations communales. *
 4
 
 La Chancellerie d’Etat calcule la contribution de chaque commune une fois
@@ -93,19 +95,20 @@ l’Office de la population et des migrations.
 
 L’Office de la population et des migrations enregistre et gère les demandes et
 les transmet au Conseil du Jura bernois.
-Art. 7
-Compétences du Conseil du Jura bernois
-1
-Le Conseil du Jura bernois mène la procédure administrative en collaboration
-avec l’Office de la population et des migrations qui peut émettre des propositions.
+
 1)
 
-RSB 102.1
+RSB 102.111.20
 
 3
 
 102.111
 
+Art. 7
+Compétences du Conseil du Jura bernois
+1
+Le Conseil du Jura bernois mène la procédure administrative en collaboration
+avec l’Office de la population et des migrations qui peut émettre des propositions.
 2
 
 Si le montant envisagé de la subvention dépasse ses compétences en matière d’autorisation de dépenses, le Conseil du Jura bernois transmet l’affaire à
@@ -142,12 +145,6 @@ Le Conseil du Jura bernois confirme la réception des demandes et les transmet �
 
 L’Office de la culture enregistre et gère les demandes et les transmet au
 Conseil du Jura bernois, le cas échéant avec une proposition de la Commission francophone chargée des affaires culturelles générales.
-Art. 10
-Compétences du Conseil du Jura bernois
-1
-Le Conseil du Jura bernois mène la procédure administrative en collaboration
-avec l’Office de la culture qui peut émettre des propositions.
-
 1)
 
 RSB 102.1
@@ -156,6 +153,11 @@ RSB 102.1
 
 4
 
+Art. 10
+Compétences du Conseil du Jura bernois
+1
+Le Conseil du Jura bernois mène la procédure administrative en collaboration
+avec l’Office de la culture qui peut émettre des propositions.
 2
 
 Si le montant envisagé de la subvention dépasse ses compétences en matière d’autorisation de dépenses, le Conseil du Jura bernois transmet l’affaire à
@@ -192,6 +194,15 @@ chargée des affaires culturelles générales.
 
 Il tient compte de la politique culturelle définie pour l’ensemble du canton et
 consulte le Conseil des affaires francophones du district bilingue de Bienne.
+
+1)
+
+RSB 102.1
+
+5
+
+102.111
+
 Art. 14
 
 Commission francophone chargée des affaires culturelles générales et Conférence de coordination francophone
@@ -200,18 +211,7 @@ La commission francophone chargée des affaires culturelles générales est
 l’organe consultatif du CJB. En cette qualité, elle assume les tâches désignées
 aux articles 11 et 12 de l’ordonnance du 7 novembre 2012 sur l’organisation de
 l’encouragement des activités culturelles cantonales et sur les commissions
-culturelles (OOCC)2). *
-1)
-2)
-
-RSB 102.1
-Abrogée par O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC); RSB
-423.411.1
-
-5
-
-102.111
-
+culturelles (OOCC)1). *
 2
 
 La Conférence de coordination francophone coordonne les relations entre les
@@ -223,7 +223,7 @@ Tâches de la Conférence de coordination francophone
 1
 La Conférence de coordination francophone est l’interlocutrice du Conseil du
 Jura bernois et du Conseil des affaires francophones du district bilingue de
-Bienne pour le traitement des affaires conformément à l’article 24 LStP 1).
+Bienne pour le traitement des affaires conformément à l’article 24 LStP 2).
 2
 
 Elle coordonne les relations entre les deux conseils et les services compétents de la Direction de l’instruction publique et participe à la gestion administrative des affaires.
@@ -234,11 +234,27 @@ Relations intercantonales
 1
 Le Conseil du Jura bernois et le Conseil des affaires francophones du district
 bilingue de Bienne exercent leurs compétences au sens des articles 23, alinéa
-1 et 45, alinéa 1 LStP2) en collaboration avec la Conférence de coordination
+1 et 45, alinéa 1 LStP3) en collaboration avec la Conférence de coordination
 francophone.
 2
 
-Ils désignent chacun en son sein une ou plusieurs délégations pour les représenter dans les affaires traitant des relations intercantonales.
+Ils désignent chacun en son sein une ou plusieurs délégations pour les représenter dans les affaires traitant des relations intercantonales. La ou les délégations du CAF sont réservées aux membres issus des communes municipales
+de Biel/Bienne et d'Evilard. *
+
+1)
+
+2)
+3)
+
+Abrogée par O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC); RSB
+423.411.1
+RSB 102.1
+RSB 102.1
+
+102.111
+
+6
+
 Art. 17
 
 2. au sein des conférences et commissions permanentes de la
@@ -252,17 +268,6 @@ Pour la préparation et le suivi des séances des conférences et commissions
 permanentes, ils se réfèrent régulièrement aux délégations désignées par le
 Conseil du Jura bernois et par le Conseil des affaires francophones du district
 bilingue de Bienne.
-
-1)
-2)
-
-RSB 102.1
-RSB 102.1
-
-102.111
-
-6
-
 Art. 18
 
 3. au sein des commissions non permanentes et des groupes de
@@ -292,39 +297,35 @@ des articles 27 et 28 LStP1).
 La participation politique prévue par l’article 31, lettre h LStP porte sur les décisions de nomination aux fonctions suivantes: *
 a
 b
-c*
-d*
-e*
-f*
-g
-h
-i*
 
 1)
 
 vice-chancelier ou vice-chancelière de langue française,
 secrétaire général ou secrétaire général adjoint ou secrétaire générale ou
 secrétaire générale adjointe de langue française de la Direction de l’instruction publique,
-conservateur ou conservatrice de la région administrative du Jura bernois,
-…
-chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’Office
-des poursuites et des faillites de la région du Jura bernois,
-…
-ingénieur ou ingénieure en chef du service d’arrondissement III de l’Office
-des ponts et chaussées dans le Jura bernois,
-chef ou cheffe de la Police territoriale et de la Police mobile du Jura bernois,
-chef ou cheffe de l’unité francophone de l’Office des affaires communales
-et de l’organisation du territoire (OACOT),
-
 RSB 102.1
 
 7
 
 102.111
 
-k*
+c*
+d*
+e*
 
-président ou présidente de l’Autorité de protection de l’enfant et de
+conservateur ou conservatrice de la région administrative du Jura bernois,
+…
+chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’Office
+des poursuites et des faillites de la région du Jura bernois,
+f* …
+g
+ingénieur ou ingénieure en chef du service d’arrondissement III de l’Office
+des ponts et chaussées dans le Jura bernois,
+h
+chef ou cheffe de la Police territoriale et de la Police mobile du Jura bernois,
+i * chef ou cheffe de l’unité francophone de l’Office des affaires communales
+et de l’organisation du territoire (OACOT),
+k * président ou présidente de l’Autorité de protection de l’enfant et de
 l’adulte du Jura bernois (APEA Jura bernois),
 l * chef ou cheffe de l’agence francophone de l’Office de la sécurité civile, du
 sport et des affaires militaires (OSSM),
@@ -341,33 +342,15 @@ s * suppléant ou suppléante du préfet ou de la préfète de l’arrondissemen
 administratif du Jura bernois,
 t * pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne.
 Art. 20
-Objets au sens de l’article 46, alinéa 1 LStP
+Objets au sens de l’article 6, alinéa 1 OECAF *
 1
-La participation politique prévue par l’article 46, alinéa 1 LStP 1) porte sur les
-affaires suivantes émanant des Directions et de la Chancellerie d’Etat:
+La participation politique prévue par l’article 6, alinéa 1 OECAF porte sur les
+affaires suivantes émanant des Directions et de la Chancellerie d’Etat: *
 a
 
 décisions qui concernent spécifiquement la population francophone du
 district bilingue de Bienne et sont pour elle de portée générale ou revêtent
 une grande importance politique;
-b
-décisions qui concernent spécifiquement et globalement le personnel
-francophone de l’administration cantonale.
-2
-La participation politique prévue par l’article 46, alinéa 1, lettre b LStP porte
-sur les demandes de subvention cantonale aux activités culturelles du district
-bilingue de Bienne. *
-3
-
-La participation politique prévue par l’article 46, alinéa 1, lettre d LStP porte
-sur les décisions de nomination aux fonctions suivantes: *
-a
-
-1)
-
-vice-chancelier ou vice-chancelière de langue française,
-
-RSB 102.1
 
 102.111
 
@@ -375,6 +358,19 @@ RSB 102.1
 
 b
 
+décisions qui concernent spécifiquement et globalement le personnel
+francophone de l’administration cantonale.
+2
+La participation politique prévue par l’article 6, alinéa 1, lettre b OECAF porte
+sur les demandes de subvention cantonale aux activités culturelles de l'arrondissement administratif de Biel/Bienne. *
+3
+
+La participation politique prévue par l’article 6, alinéa 1, lettre d OECAF porte
+sur les décisions de nomination aux fonctions suivantes: *
+a
+b
+
+vice-chancelier ou vice-chancelière de langue française,
 secrétaire général ou secrétaire général adjoint ou secrétaire générale ou
 secrétaire générale adjointe de langue française de la Direction de l’instruction publique,
 c
@@ -403,7 +399,15 @@ p * chef ou cheffe de l’Orientation professionnelle et personnelle de la régi
 Berne francophone ainsi que son adjoint ou son adjointe,
 q * suppléant ou suppléante du préfet ou de la préfète de l’arrondissement
 administratif Biel/Bienne, lorsque le préfet ou la préfète est de langue allemande,
-r * pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne.
+
+9
+
+102.111
+
+r*
+
+pasteur ou pasteure de région pour le cercle pastoral régional de JuraBienne.
+
 Art. 21
 Exercice
 1
@@ -413,13 +417,7 @@ a
 
 en même temps que les autorités, organisations et milieux intéressés,
 lorsqu’une procédure de consultation est lancée;
-
-9
-
-102.111
-
 b
-
 avant que l’affaire ne soit soumise à l’autorité compétente pour décision,
 dans les autres cas.
 2
@@ -449,39 +447,32 @@ Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-2.
-3.
-4.
 1)
 2)
 3)
-4)
-5)
-6)
 
 Ordonnance du 10 décembre 1980 sur les droits politiques (ODP) 3):
-Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)4):
-Ordonnance du 27 novembre 1995 sur l’organisation et les tâches de la
-Direction de l’instruction publique (Ordonnance d’organisation INS, OO
-INS)5):
-Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) 6):
 Abrogé par R du Grand Conseil (RGC) du 4. 6. 2013; RSB 151.211.1
 RSB 102.1
 Abrogée par O du 4. 9. 2013 sur les droits politiques (ODP); RSB 141.112
-RSB 152.211
-RSB 152.221.181
-Abrogée, actuellement O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC);
-RSB 423.411.1
 
 102.111
+2.
+3.
+4.
 5.
 6.
 
 10
 
-Ordonnance du 29 octobre 2003 sur le Fonds du sport 1):
-Ordonnance du 20 octobre 2004 sur les loteries (OL) 2):
+Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
+Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)1):
+Ordonnance du 27 novembre 1995 sur l’organisation et les tâches de la
+Direction de l’instruction publique (Ordonnance d’organisation INS, OO
+INS)2):
+Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) 3):
+Ordonnance du 29 octobre 2003 sur le Fonds du sport 4):
+Ordonnance du 20 octobre 2004 sur les loteries (OL) 5):
 
 Art. 24
 Abrogation d’un acte législatif
@@ -497,11 +488,19 @@ Berne, le 2 novembre 2005
 
 1)
 2)
+3)
+
+4)
+5)
 
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
+RSB 152.211
+RSB 152.221.181
+Abrogée, actuellement O du 13. 11. 2013 sur l'encouragement des activités culturelles (OEAC);
+RSB 423.411.1
 Abrogée par O du 24. 3. 2010 sur le Fonds du sport; RSB 437.63
 RSB 935.520
 
@@ -554,7 +553,7 @@ Décision
 21.12.2016
 
 Entrée en vigueur
-01.01.2005
+01.01.2006
 01.01.2010
 01.01.2010
 01.01.2010
@@ -732,11 +731,27 @@ modifié
 Décision
 21.12.2016
 21.12.2016
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
+21.06.2017
 
 12
 Entrée en vigueur
 01.01.2017
 01.01.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -746,12 +761,36 @@ Référence ROB
 
 Art. 20 al. 3
 Art. 20 al. 3, k
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 16 al. 2
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 modifié
 modifié
 
 17-002
 17-002
+17-031
+17-031
+17-031
+17-031
+17-031
+17-031
+17-031
+17-031
 
 13
 
@@ -763,6 +802,9 @@ Elément
 Décision
 
 Texte législatif
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
 Titre 4
 Art. 9
 Art. 9 al. 1
@@ -770,6 +812,7 @@ Art. 9 al. 1a
 Titre 5
 Art. 12
 Art. 14 al. 1
+Art. 16 al. 2
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 2
@@ -790,21 +833,20 @@ Art. 19 al. 2, q
 Art. 19 al. 2, r
 Art. 19 al. 2, s
 Art. 19 al. 2, t
+Art. 20
+Art. 20 al. 1
 Art. 20 al. 2
+Art. 20 al. 2
+Art. 20 al. 3
 Art. 20 al. 3
 Art. 20 al. 3, f
 Art. 20 al. 3, g
 Art. 20 al. 3, h
-Art. 20 al. 3, i
-Art. 20 al. 3, k
-Art. 20 al. 3, k
-Art. 20 al. 3, l
-Art. 20 al. 3, m
-Art. 20 al. 3, n
-Art. 20 al. 3, o
-Art. 20 al. 3, p
 
 02.11.2005
+21.06.2017
+21.06.2017
+21.06.2017
 07.11.2012
 07.11.2012
 21.12.2016
@@ -812,6 +854,7 @@ Art. 20 al. 3, p
 07.11.2012
 07.11.2012
 07.11.2012
+21.06.2017
 21.12.2016
 21.12.2016
 03.07.2013
@@ -832,22 +875,21 @@ Art. 20 al. 3, p
 03.07.2013
 03.07.2013
 03.07.2013
+21.06.2017
+21.06.2017
 07.11.2012
+21.06.2017
 21.12.2016
+21.06.2017
 26.10.2016
-03.07.2013
-03.07.2013
-03.07.2013
-03.07.2013
-21.12.2016
-03.07.2013
-03.07.2013
-03.07.2013
 03.07.2013
 03.07.2013
 
 Entrée en vigueur
-01.01.2005
+01.01.2006
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2013
 01.01.2013
 01.01.2017
@@ -855,6 +897,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2017
 01.01.2017
 01.01.2017
 01.09.2013
@@ -875,17 +918,13 @@ Entrée en vigueur
 01.09.2013
 01.09.2013
 01.09.2013
+01.08.2017
+01.08.2017
 01.01.2013
+01.08.2017
 01.01.2017
+01.08.2017
 01.01.2017
-01.09.2013
-01.09.2013
-01.09.2013
-01.09.2013
-01.01.2017
-01.09.2013
-01.09.2013
-01.09.2013
 01.09.2013
 01.09.2013
 
@@ -897,9 +936,13 @@ première version
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 abrogé
 abrogé
+modifié
 modifié
 titre modifié
 modifié
@@ -921,21 +964,20 @@ introduit
 introduit
 introduit
 introduit
+titre modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
 introduit
 introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 
 05-130
+17-031
+17-031
+17-031
 12-105
 12-105
 17-002
@@ -943,6 +985,7 @@ introduit
 12-105
 12-105
 12-105
+17-031
 17-002
 17-002
 13-62
@@ -963,17 +1006,13 @@ introduit
 13-62
 13-62
 13-62
+17-031
+17-031
 12-105
+17-031
 17-002
+17-031
 16-070
-13-62
-13-62
-13-62
-13-62
-17-002
-13-62
-13-62
-13-62
 13-62
 13-62
 
@@ -985,13 +1024,37 @@ Elément
 
 Décision
 
+Art. 20 al. 3, i
+Art. 20 al. 3, k
+Art. 20 al. 3, k
+Art. 20 al. 3, l
+Art. 20 al. 3, m
+Art. 20 al. 3, n
+Art. 20 al. 3, o
+Art. 20 al. 3, p
 Art. 20 al. 3, q
 Art. 20 al. 3, r
 
 03.07.2013
 03.07.2013
+21.12.2016
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
+03.07.2013
 
 Entrée en vigueur
+01.09.2013
+01.09.2013
+01.01.2017
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
 01.09.2013
 01.09.2013
 
@@ -1001,6 +1064,22 @@ Référence ROB
 
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
+13-62
+13-62
+17-002
+13-62
+13-62
+13-62
+13-62
+13-62
 13-62
 13-62
