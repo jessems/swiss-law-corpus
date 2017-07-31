@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2015-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4393/show_as_json"
+version: "2017-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GpR)
 
-Vom 22.09.1996 (Stand 01.08.2015)
+Vom 22.09.1996 (Stand 01.08.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -392,11 +392,20 @@ beschliesst:
 
 ###### § 46\* 3. Zweiter Wahlgang
 
-<sup>1</sup> Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und Kandidatinnen des ersten Wahlganges teil, deren Stimmenzahl mehr als 10% der gültigen Wahlzettel beträgt. Vorbehalten bleiben Absätze 2 und 3.\*
+<sup>1</sup> Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und Kandidatinnen des ersten Wahlganges teil, deren Stimmenzahl mehr als 10% der gültigen Wahlzettel beträgt. Vorbehalten bleiben Absätze 2, 3 und 3<sup>bis</sup>.\*
 
-<sup>2</sup> Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, schriftlich mitzuteilen.\*
+<sup>2</sup> Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, bei kantonalen Wahlen 21.00 Uhr, schriftlich mitzuteilen. Vorbehalten bleiben Absätze 3 und 3<sup>bis</sup>.\*
 
-<sup>3</sup> Bei einem Rückzug der Kandidatur kann die Partei oder Gruppierung, zu welcher sich die verzichtende Person bekannt hat, einen Ersatz vorschlagen. Der Wahlvorschlag erfolgt nach § 43 und ist spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, bei der Eingabestelle einzureichen.\*
+<sup>3</sup> Bei einem Rückzug der Kandidatur kann die Partei oder Gruppierung, zu welcher sich die verzichtende Person bekannt hat, einen Ersatz vorschlagen. Der Wahlvorschlag ist bei der Eingabestelle einzureichen bis spätestens am Dienstag nach dem Wahltag\*
+
+- a)\* bei kommunalen und regionalen Wahlen:
+- b)\* bei kantonalen Wahlen:
+
+<sup>3<sup>bis</sup></sup> Bei einem Rückzug und Ersatzkandidatur gemäss Absatz 3 ist das Wahlvorschlagsformular "Rückzug/Anmeldung 2. Wahlgang" der Staatskanzlei zu verwenden. Das Formular enthält:\*
+
+- a) Familiennamen, Vornamen und Unterschrift der Person, welche ihre Kandidatur zurückzieht;
+- b) Familiennamen und Vornamen, Geburtsdatum, Beruf, Wohnadresse, Heimatort und Unterschrift des Ersatzkandidaten oder der Ersatzkandidatin;
+- c) die Unterschrift der präsidierenden und der geschäftsführenden Person der Partei oder Gruppierung; das Unterschriftsquorum gemäss § 43 entfällt.
 
 <sup>4</sup> Steht keine Person mehr zur Wahl, hat die Einberufungsbehörde den Wahltag zu verschieben, einen Anmeldetermin für neue Kandidaten und Kandidatinnen festzusetzen und die Stimmberechtigten erneut zum zweiten Wahlgang einzuberufen. Die Anmeldung zur Wahl erfolgt nach § 43 und ist bis zum Anmeldetermin bei der Eingabestelle einzureichen.
 
@@ -1544,6 +1553,12 @@ GS 93, 1060
 | 28.01.2015 | 01.08.2015 | § 132 Abs. 1 | geändert | GS 2015, 2 |
 | 28.01.2015 | 01.08.2015 | § 152<sup>bis</sup> | eingefügt | GS 2015, 2 |
 | 28.01.2015 | 01.08.2015 | § 160 Abs. 1 | geändert | GS 2015, 2 |
+| 24.01.2017 | 01.08.2017 | § 46 Abs. 1 | geändert | GS 2017, 1 |
+| 24.01.2017 | 01.08.2017 | § 46 Abs. 2 | geändert | GS 2017, 1 |
+| 24.01.2017 | 01.08.2017 | § 46 Abs. 3 | geändert | GS 2017, 1 |
+| 24.01.2017 | 01.08.2017 | § 46 Abs. 3, a) | eingefügt | GS 2017, 1 |
+| 24.01.2017 | 01.08.2017 | § 46 Abs. 3, b) | eingefügt | GS 2017, 1 |
+| 24.01.2017 | 01.08.2017 | § 46 Abs. 3<sup>bis</sup> | eingefügt | GS 2017, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1576,8 +1591,14 @@ GS 93, 1060
 | § 43 Abs. 4 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 46 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
 | § 46 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 46 Abs. 1 | 24.01.2017 | 01.08.2017 | geändert | GS 2017, 1 |
 | § 46 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 46 Abs. 2 | 24.01.2017 | 01.08.2017 | geändert | GS 2017, 1 |
 | § 46 Abs. 3 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 46 Abs. 3 | 24.01.2017 | 01.08.2017 | geändert | GS 2017, 1 |
+| § 46 Abs. 3, a) | 24.01.2017 | 01.08.2017 | eingefügt | GS 2017, 1 |
+| § 46 Abs. 3, b) | 24.01.2017 | 01.08.2017 | eingefügt | GS 2017, 1 |
+| § 46 Abs. 3<sup>bis</sup> | 24.01.2017 | 01.08.2017 | eingefügt | GS 2017, 1 |
 | § 53 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 54 Abs. 4 | 28.01.2004 | 01.08.2004 | eingefügt | - |
 | § 56 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
