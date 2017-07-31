@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.41"
 title: "Verordnung für die Konferenzen der Lehrerinnen und Lehrer"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/7109/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/7111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1969"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für die Konferenzen der Lehrerinnen und Lehrer
-Vom 5. Juli 2005 (Stand 1. August 2005)
+Vom 5. Juli 2005 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -40,9 +40,7 @@ die Spezialkonferenzen.
 § 3
 Zeitliche Vorgaben
 1
-Für die Teilnahme an Kantonal-, Schulart- und Spezialkonferenzen stehen
-den Lehrerinnen und Lehrern pro Schuljahr insgesamt 3 Schulhalbtage zur
-Verfügung.
+Die Kantonal-, Schulart- und Spezialkonferenzen finden ausserhalb der Unterrichtszeit der Schülerinnen und Schüler statt. *
 
 2 Kantonalkonferenz
 2.1 Allgemeines
@@ -53,7 +51,8 @@ Mitglieder der Kantonalkonferenz sind:
 a.
 die Lehrerinnen und Lehrer an öffentlichen Schulen des Kantons und der
 Einwohnergemeinden;
-
+b.
+die Lehrerinnen und Lehrer an privatrechtlichen Schulen mit einem Bildungsauftrag des Kantons.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0593
@@ -61,10 +60,6 @@ GS 35.0593
 2
 
 646.41
-
-b.
-
-die Lehrerinnen und Lehrer an privatrechtlichen Schulen mit einem Bildungsauftrag des Kantons.
 
 § 5
 Organe
@@ -112,6 +107,12 @@ den Vorstand einberufen.
 Weitere Plenarversammlungen werden einberufen, wenn:
 a.
 aus Sicht des Vorstandes ausserordentliche Geschäfte vorliegen;
+b.
+2 Schulartenkonferenzen dies beantragen.
+3
+Vor der Einberufung einer Plenarversammlung gemäss Absatz 2 Buchstabe b
+hat der Vorstand mit den Antrag stellenden Schulartkonferenzen Rücksprache
+zu nehmen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0593
@@ -120,13 +121,8 @@ GS 35.0593
 
 646.41
 
-b.
-2 Schulartenkonferenzen dies beantragen.
-3
-Vor der Einberufung einer Plenarversammlung gemäss Absatz 2 Buchstabe b
-hat der Vorstand mit den Antrag stellenden Schulartkonferenzen Rücksprache
-zu nehmen.
 4
+
 Die Publikation der Versammlungsunterlagen erfolgt mit Unterstützung der
 Bildungs-, Kultur- und Sportdirektion.
 § 9
@@ -171,17 +167,7 @@ oder nimmt eine allgemeine bildungspolitische Standortbestimmung vor.
 Wahl der Delegierten
 1
 Die Delegiertenversammlung umfasst neben dem Vorstand 120 Mitglieder.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0593
-
-4
-
-646.41
-
 2
-
 Die Schularten sind in ihr wie folgt vertreten:
 a.
 Kindergarten:
@@ -195,6 +181,14 @@ Sekundarschule:
 d.
 Berufsfachschule:
 15 Delegierte;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0593
+
+4
+
+646.41
+
 e.
 Gymnasium und Fachmaturitätsschule:
 20 Delegierte;
@@ -241,6 +235,12 @@ sie kann vorgesetzte Behörden und Amtsstellen der Bildungs-, Kulturund Sportdir
 Zusammensetzung, Konstituierung
 1
 Dem Vorstand der Kantonalkonferenz gehören die Mitglieder der Geschäftsleitung sowie die Präsidentinnen oder Präsidenten der Schulartkonferenzen an.
+2
+Der Geschäftsleitung gehören neben der Präsidentin oder dem Präsidenten
+die Vizepräsidentin oder der Vizepräsident, die Aktuarin oder der Aktuar sowie
+die Kassierin oder der Kassier an. Sie konstituiert sich selbst.
+3
+Das Weitere regelt die Geschäftsordnung.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -250,13 +250,6 @@ GS 35.0593
 
 646.41
 
-2
-
-Der Geschäftsleitung gehören neben der Präsidentin oder dem Präsidenten
-die Vizepräsidentin oder der Vizepräsident, die Aktuarin oder der Aktuar sowie
-die Kassierin oder der Kassier an. Sie konstituiert sich selbst.
-3
-Das Weitere regelt die Geschäftsordnung.
 § 16
 Zuständigkeiten
 1
@@ -302,6 +295,14 @@ c.
 die Lehrerinnen und Lehrer der Sekundarschulen;
 d.
 die Lehrerinnen und Lehrer der Berufsfachschulen;
+e.
+die Lehrerinnen und Lehrer der Gymnasien und der Fachmaturitätsschulen;
+f.
+die Lehrerinnen und Lehrer der Speziellen Förderung;
+g.
+die Lehrerinnen und Lehrer der Sonderschulung;
+h.
+die Lehrerinnen und Lehrer der Musikschulen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0593
@@ -309,17 +310,6 @@ GS 35.0593
 6
 
 646.41
-
-e.
-
-die Lehrerinnen und Lehrer der Gymnasien und der Fachmaturitätsschulen;
-die Lehrerinnen und Lehrer der Speziellen Förderung;
-die Lehrerinnen und Lehrer der Sonderschulung;
-die Lehrerinnen und Lehrer der Musikschulen.
-
-f.
-g.
-h.
 
 § 19
 Mitgliedschaft, Teilnahme
@@ -363,29 +353,27 @@ Geschäftsordnung
 Die Schulartkonferenzen geben sich eine Geschäftsordnung, die insbesondere regelt:
 a.
 die Wahl des Vorstandes sowie dessen Amtsperiode und Kompetenzen;
+b.
+die Wahl der Delegierten für die Delegiertenversammlung der Kantonalkonferenz;
+c.
+die Behandlung der Geschäfte der Konferenz;
+d.
+den Informationsfluss zu den Spezialkonferenzen;
+e.
+die Behandlung von Anträgen auf Durchführung von ausserordentlichen
+Kantonalkonferenzen;
+f.
+die Leitung und das Protokoll der Konferenz;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0593
 
-7
-
 646.41
 
-b.
-
-die Wahl der Delegierten für die Delegiertenversammlung der Kantonalkonferenz;
-die Behandlung der Geschäfte der Konferenz;
-den Informationsfluss zu den Spezialkonferenzen;
-die Behandlung von Anträgen auf Durchführung von ausserordentlichen
-Kantonalkonferenzen;
-die Leitung und das Protokoll der Konferenz;
-den Versand des Protokolls an die Bildungs-, Kultur- und Sportdirektion.
-
-c.
-d.
-e.
-f.
+7
 g.
+
+den Versand des Protokolls an die Bildungs-, Kultur- und Sportdirektion.
 
 3.2 Vorstand
 § 23
@@ -423,16 +411,6 @@ Die Vorstandsmitglieder erhalten ein Sitzungsgeld gemäss der Verordnung
 vom 30. März 20041) über die Vergütungen für die Inhaberinnen und Inhaber
 von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen.
 
-1) GS 35.65, SGS 158.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0593
-
-8
-
-646.41
-
 4 Spezialkonferenzen
 4.1 Allgemeines
 § 26
@@ -443,8 +421,19 @@ a.
 die Lehrerinnen und Lehrer für Interkulturelle Pädagogik;
 b.
 die Sportlehrerinnen und Sportlehrer;
+1) GS 35.65, SGS 158.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0593
+
+646.41
+
+8
 c.
+
 die Lehrerinnen und Lehrer von Mehrjahrgangsklassen.
+
 § 27
 Mitgliedschaft, Teilnahme
 1
@@ -475,15 +464,6 @@ der Bildungs-, Kultur- und Sportdirektion einberufen.
 Die Publikation der Einladung erfolgt mit der Unterstützung der Bildungs-, Kultur- und Sportdirektion.
 3
 Das Weitere regelt die Geschäftsordnung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0593
-
-9
-
-646.41
-
 § 30
 Geschäftsordnung
 1
@@ -501,10 +481,19 @@ Zusammensetzung, Konstituierung
 1
 Der Vorstand einer Spezialkonferenz setzt sich aus der Präsidentin oder dem
 Präsidenten sowie weiteren 2 bis 4 Mitgliedern zusammen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0593
+
+646.41
+
+9
 2
-Er konstituiert sich selbst.
 3
+
+Er konstituiert sich selbst.
 Das Weitere regelt die Geschäftsordnung.
+
 § 32
 Zuständigkeiten
 1
@@ -524,13 +513,6 @@ d.
 er bereitet die Geschäfte zuhanden der Spezialkonferenz vor;
 e.
 er erstellt das Budget zuhanden des Vorstandes der Kantonalkonferenz.
-§ 33
-Vergütung der Vorstandstätigkeit
-1
-Die Vorstandsmitglieder der Spezialkonferenzen erhalten ein Sitzungsgeld
-gemäss der Verordnung vom 30. März 20041) über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen.
-
-1) GS 35.65, SGS 158.12
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -539,6 +521,12 @@ GS 35.0593
 10
 
 646.41
+
+§ 33
+Vergütung der Vorstandstätigkeit
+1
+Die Vorstandsmitglieder der Spezialkonferenzen erhalten ein Sitzungsgeld
+gemäss der Verordnung vom 30. März 20041) über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen.
 
 5 Schlussbestimmungen
 § 34
@@ -550,6 +538,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
+1) GS 35.65, SGS 158.12
 2) GS 27.714, SGS 646.41
 
 * Änderungstabellen am Schluss des Erlasses
@@ -581,6 +570,16 @@ Erstfassung
 
 GS 35.0593
 
+15.11.2016
+
+01.08.2017
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2016.064
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0593
@@ -609,6 +608,16 @@ Erlass
 Erstfassung
 
 GS 35.0593
+
+§ 3 Abs. 1
+
+15.11.2016
+
+01.08.2017
+
+geändert
+
+GS 2016.064
 
 * Änderungstabellen am Schluss des Erlasses
 
