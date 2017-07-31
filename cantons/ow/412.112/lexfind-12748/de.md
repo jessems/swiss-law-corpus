@@ -1,50 +1,67 @@
 ---
 jurisdiction: "OW"
 number: "412.112"
-title: "Ausführungsbestimmungen über die Stundentafel für die Orientierungsschule"
+title: "Ausführungsbestimmungen über die Stundentafel für die Volksschule"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/65775/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/227788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12748"
 format: "pdf"
 ---
 
 412.112
 Ausführungsbestimmungen
-über die Stundentafel für die Orientierungsschule
-vom 13. März 2007 (Stand 1. August 2007)
+über die Stundentafel für die Volksschule
+vom 1. September 2015 (Stand 1. August 2017)
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 91 und Artikel 121 Absatz 3 Buchstabe c des Bildungsgesetzes vom 16. März 20061),
+gestützt auf Artikel 91 und Art. 121 Absatz 3 Buchstabe c des Bildungsgesetzes vom 16. März 20061),
 beschliesst:
 Art. 1
 
-Stundentafel
+Stundentafel für die Volksschule
 
+Für die Volksschule gilt die Stundentafel gemäss Anhang. Sie bestehen
+aus der Teilstundentafel für den Kindergarten und die Primarschule (Anhang 1) sowie der Teilstundentafel für die Orientierungsschule (Anhang
+2).
 1
 
-Es wird die Stundentafel für die Orientierungsschule gemäss Anhang erlassen.
 Art. 2
 
-Aufhebung bisherigen Rechts
+Vollzugsrichtlinien
 
+Das Bildungs- und Kulturdepartement kann die notwendigen Vollzugsrichtlinien erlassen, insbesondere zu den einzelnen Fächern, zu den
+Wahlfächern, zur Unterrichtszeit und -organisation, zur Stundenplangestaltung, zu den Dispensationen und zur musikalischen Grundschulung.
 1
 
-Die vom Erziehungsrat erlassene Stundentafel für die Orientierungsstufe
-(ORST) vom 26. Oktober 20002) wird aufgehoben.
 Art. 3
+
+Übergangsbestimmungen
+
+Das Bildungs- und Kulturdepartement hat für Schülerinnen und Schüler,
+die im Schuljahr 2017/18 die 6. Primarschule oder die 1. Orientierungsschule besuchen, Vollzugsrichtlinien für das Tastaturschreiben zu erlassen.
 1
 
 1)
-2)
 
-Inkrafttreten
+GBD 410.1
 
-Diese Ausführungsbestimmungen treten am 1. August 2007 in Kraft.
+OGS 2015, 45 und 47
 
-GDB 410.1
-Nicht veröffentlicht
+412.112
+Art. 4
 
-OGS 2007, 14
+Wirkungsüberprüfung
+
+Das Bildungs- und Kulturdepartement hat die Stundentafel für die Volksschule fünf Jahre nach Inkraftsetzung, d.h. im Schuljahr 2022/23, auf ihre
+Wirksamkeit zu überprüfen und dem Regierungsrat anschliessend Bericht
+zu erstatten und allenfalls Anträge zu unterbreiten.
+1
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2015, 45, OGS 2015, 47
+Ursprüngliches Inkrafttreten: 1. August 2015
+
+2
 
 412.112
 
@@ -59,17 +76,18 @@ Element
 
 Fundstelle
 
-13.03.2007
+01.09.2015
 
-01.08.2007
+01.08.2017
 
 Erlass
 
 Erstfassung
 
-OGS 2007, 14
+OGS 2015, 45
+und 47
 
-2
+3
 
 412.112
 
@@ -86,68 +104,89 @@ Fundstelle
 
 Erlass
 
-13.03.2007
+01.09.2015
 
-01.08.2007
+01.08.2017
 
 Erstfassung
 
-OGS 2007, 14
+OGS 2015, 45
+und 47
 
-3
+4
 
 412.112
 
-Anhang zu den Ausführungsbestimmungen
-über die Stundentafel für die Orientierungsschule
-I. Stundentafel für die Orientierungsschule (OS)
+Anhang 1:
+Stundentafel für den Kindergarten KG und die Primarschule PS
+Zyklus 1
 
-Fächergruppe /Fach
-Angaben in 45-MinutenLektionen pro Woche
+Zyklus 2
+Klasse
 
-7. Klasse
+Fachbereiche
 
-8. Klasse
+Fächer
 
-9. Klasse
+KG
 
-P
-
-P
-
-P
-
+Deutsch
 Sprachen
 
-10
+1
 
-10
+2
+
+3
+
+4
+
+5
 
 6
 
-Deutsch
+Total
+PS
 
-4
+5
 
-4
+5
+
+5
+
+5
+
+6
+
+6
+
+32
 
 3
 
-Französisch
+3
+
+2
+
+2
+
+10
 
 3
 
 3
 
-31; WP
+6
 
 Englisch
+Französisch
 
-3
+Mathematik
 
-3
+Natur, Mensch,
+Gesellschaft
 
-31; WP
+Gestalten
 
 Mathematik
 
@@ -157,82 +196,271 @@ Mathematik
 
 5
 
-Mensch und Umwelt
+5
 
-9
+5
+
+5
+
+30
+
+Natur, Mensch,
+Gesellschaft
+
+5
+
+5
+
+5
+
+5
+
+6
+
+6
+
+32
+
+Bildnerisches
+Gestalten.
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
 
 12
 
-11
-
-Lebenskunde (inkl. Klassenstunde)
-
-2
-
-3
-
-1
-
-Geografie / Geschichte
-
-3
-
-3
-
-4
-
-Naturlehre
-
-3
+Textiles und
+Technisches Gestalten
 
 2
 
+2
+
+2
+
+2
+
+2
+
+2
+
+12
+
+Musik
+
+2
+
+2
+
+2
+
+2
+
+1
+
+1
+
+10
+
 3
 
-4
+3
 
 3
 
-Hauswirtschaft
-Tastaturschreiben
+3
 
-W
+3
 
-W
+3
+
+18
+
+24
+
+24
+
+27
+
+27
+
+30
+
+30
+
+162
 
 1
 
 1
 
-Informatik
-Gestalten/Bewegen/Musik
-
-W
+1
 
 1
+
+1
+
+5
+
+1)
+
+Musik
+
+Bewegung und
+Sport
+
+Bewegung und Sport
+
+2)
+
+19 24
+
+Total
+
+Konfessioneller Religionsunterricht
+
+1)
+
+Im Fach Textiles und Technisches Gestalten wird der Unterricht i.d.R. in Halbklassen geführt.
+
+2)
+
+Im Kindergarten ist mindestens eine Lektion Bewegung und Sport in der Sporthalle durchzuführen.
+
+3)
+
+Summe ohne Kindergarten-Lektionen.
+
+3)
+
+412.112
+
+Anhang 2:
+Stundentafel für die Orientierungsschule OS
+Zyklus 3
+Klasse
+Fachbereiche
+
+Fächer
+
+Total
+OS
+
+8
+
 9
 
+Deutsch
+
+5
+
+5
+
+5
+
+Englisch
+
+2
+
+2
+
+3
+
+6)
+
+4-7
+
+Französisch
+
+3
+
+3
+
+3
+
+6)
+
+6-9
+
+Mathematik
+
 6
+
+6
+
+6
+
+Natur und Technik
+
+3
+
+2
+
+3
+
+Räume, Zeiten, Gesellschaften
+
+3
+
+3
+
+3
+
+9
+
+- Ethik, Religionen, Gemeinschaft
+- Berufliche Orientierung
+
+2
+
+3
 
 1
+
 6
 
-WP
+3)
 
-2 WP
-2 WP
+2
+
+4
 
 Bildnerisches Gestalten
 
 2
 
+Sprachen
+
+Mathematik
+
+Natur, Mensch,
+Gesellschaft
+
+Wahl1)
+pflicht
+
+7
+
+Lebenskunde
+
+Wirtschaft, Arbeit, Haushalt
+
+Gestalten
+
+Bewegung und
+Sport
+
 2
-
-Technisches Gestalten
-
 3
-
-2 WP
 
 Musik
 
@@ -240,150 +468,130 @@ Musik
 
 1
 
+Bewegung und Sport
+
+3
+
+3
+
 1
 
-Sport
+1
+
+Medien und Informatik
+
+18
+2
+
+Projektunterricht und Abschlussarbeit
+
+8 - 10
+
+2
+
+7)
+
+6–8
+
+2
+
+7)
+
+2-6
+
+2
+
+7)
+
+3-7
+
+2
+
+7)
+
+2-4
+
+5)
 
 3
 
-3
+9
+2
 
-3
+7)
 
-412.112
+2
 
-Projektunterricht und
-Abschlussarbeit
+2-4
+2
+
+3 - 6 6)
+
 Total
+36
 
-2
-33
+35
 
-33
+Total
+Konfessioneller Religionsunterricht
 
-30
+7)
 
-Differenzierungsstunden
-Sprache / Mathematik
+2)
 
-1-2
+Textiles und Technisches
+4)
+Gestalten
 
-1-2
+Musik
 
-1-2
+15
 
-Konfessioneller Unterricht
+8 - 6 7)
 
+23
+
+105 106
+
+34 - 35
 1
 
 1
 
 1
-
-Legende:
-P = Pflichtfach; W = Wahlfach; WP = Wahlpflicht
-1
-
-= 9. Schuljahr: Jede Schülerin und jeder Schüler hat mindestens eine Fremdsprache zu belegen.
-Die Schülerinnen und Schüler sind durch die Lehrpersonen vorgängig über allfällige künftige
-schulische und berufliche Konsequenzen ihres diesbezüglichen Entscheides in Kenntnis zu
-setzen.
-
-II. Ergänzende Bestimmungen
-1. Hauswirtschaft:
-Der Hauswirtschaftsunterricht wird in der Regel koedukativ erteilt. Im
-neunten Schuljahr sind diesem Fach drei Lektionen pro Woche
-zugeteilt. Diese Lektionen sollen in einem flexiblen 4er/2erLektionsblock in regelmässigem Wechsel angeboten werden.
-Kombinationen mit andern Fächern sind möglich. In den
-Lektionenzahlen ist die Essenszeit für Schülerinnen und Schüler
-miteingerechnet. Auch für die Lehrperson gilt die Essenszeit als
-Arbeitszeit.
-2. Informatik:
-Der Einbezug der Informations- und Kommunikationstechnologien
-(ICT) in den Unterricht aller Fächer ist durch die «Ergänzung zu den
-Lehrplänen ICT an der Volksschule» geregelt (ERB vom 27.01.2004).
-Das Freifach Informatik vermittelt vertiefte Kenntnisse aus diesem
-Bereich gemäss obengenannten Ergänzungen zu den Lehrplänen.
-Das Fach wird in der Regel blockweise unterrichtet.
-3. Wahlfächer:
-Alle in der Stundentafel unter den Rubriken "Wahl" aufgeführten
-Fächer sind anzubieten. Den Gemeinden bleibt es überlassen, weitere
-Fächer (Freifächer) anzubieten. In der Regel ist ein Wahlfach
-durchzuführen, wenn es von mindestens sechs Schülerinnen oder
-Schülern belegt wird.
-
-2
-
-412.112
-
-4. Projektunterricht in der 9. Klasse:
-Im Projektunterricht lernen Schülerinnen und Schüler, wie man
-selbstständig ein Projekt plant und durchführt. Neben einfachem
-Grundwissen im Projektmanagement werden Handlungskompetenzen
-geübt und Schlüsselqualifikationen für das Berufsleben erworben.
-Sofern möglich, soll klassenübergreifend gearbeitet werden. Das
-Gefäss soll möglichst halbtagsweise im Stundenplan eingesetzt
-werden.
-In der Abschlussarbeit, einem Einzelprojekt, das auf die besonderen
-Interessen und Arbeitsweisen der Jugendlichen abgestützt ist, zeigen
-die Schüler und Schülerinnen, was sie in den neun Schuljahren
-gelernt haben. Gemäss Ausführungsbestimmungen über das
-Beurteilen in der Volksschule vom 11. Januar 2005 sind
-Abschlussarbeiten zu beurteilen und mit Noten im Schulzeugnis
-einzutragen.
-5. Differenzierungsstunden:
-In den Fachbereichen Sprache und Mathematik werden Stütz- und
-Förderkurse angeboten. Dieses Unterrichtsgefäss dient dazu, sowohl
-schwächere Schülerinnen und Schüler zu stützen als auch begabtere
-Schülerinnen und Schüler individuell zu fördern. Diese Kurse werden
-bei der Berechnung der Pflichtstundenzahl des Schülers oder der
-Schülerin nicht angerechnet. Bei Bedarf können Lektionen
-semesterweise
-angeboten
-werden.
-Die
-Erteilung
-von
-Differenzierungsstunden wird dem Pflichtstundenpensum der
-Lehrperson angerechnet.
-6. Religionslehre:
-Den öffentlich-rechtlich anerkannten Kirchen wird innerhalb der
-Stundentafel mit einer Lektion die notwendige Zeit für die
-Durchführung des konfessionellen Unterrichts eingeräumt. Zusätzlich
-werden diesem Unterrichtsbereich Zeitgefässe von ca. 20 Lektionen
-für Schulgottesdienste, Blockhalbtage usw. zur Verfügung gestellt. Die
-Ansetzung dieser zusätzlichen Lektionen erfolgt auf Beginn des
-Schuljahres durch die Leitung der Kirchen in Absprache mit der
-Schulleitung. Schülerinnen und Schüler, welche aufgrund einer
-Dispens an diesen zusätzlichen Veranstaltungen nicht teilnehmen,
-besuchen ein Schulangebot.
 
 3
 
-412.112
+1)
 
-7. Dispensationsmöglichkeiten:
-a. Schüler und Schülerinnen mit individuellen Lernzielen:
-In begründeten Fällen können Schülerinnen und Schüler mit
-individuellen Lernzielen von einzelnen Fächern auf Antrag der
-Lehrperson und im Einverständnis der Eltern durch die
-Schulleitung dispensiert werden.
-b. Schüler und Schülerinnen nichtdeutscher Muttersprache:
-Insbesondere fremdsprachige Schülerinnen und Schüler, die erst
-in späteren Jahren in die Schweiz kamen und noch keine
-Französisch- oder Englischvorkenntnisse aus der Mittelstufe
-mitbringen, können vom Fremdsprachenunterricht (ein oder zwei
-Fächer) dispensiert werden. Ausfälle im Fremdsprachenunterricht
-müssen mit zusätzlichem Deutschunterricht kompensiert werden.
-Dispensen werden auf Antrag der Lehrperson und im
-Einverständnis mit den Eltern durch die Schulleitung erteilt.
-c. Schülerinnen und Schüler mit Teilleistungsschwächen im sprachlichen Bereich:
-In Ausnahmefällen können Schülerinnen und Schüler mit
-Teilleistungsschwächen im sprachlichen Bereich auf Antrag der
-Lehrperson und mit Einverständnis der Eltern durch die
-Schulleitung vom Besuch des Unterrichts in einer zweiten
-Fremdsprache dispensiert werden. Die betroffenen Schülerinnen
-und Schüler nutzen die frei gewordene Zeit für individuelles und
-selbstständiges Aufarbeiten des restlichen Schulstoffes.
+Die Schule ist verpflichtet, die Fächer aus dem Wahlpflichtbereich zu führen, wenn sich 6 Lernende dafür interessieren.
 
-4
+2)
+
+Im Fach «Lebenskunde» werden Kompetenzen gemäss dem Lehrplan Ethik, Religionen, Gemeinschaft und dem Modullehrplan
+Berufliche Orientierung gefördert. Für die «Berufliche Orientierung» sind während der drei Schuljahre in der Orientierungsschule insgesamt 76 Lektionen vorzusehen.
+
+3)
+
+«Wirtschaft, Arbeit, Haushalt»: In der 8. und 9. Klasse wird für den Bereich der Nahrungszubereitung der Unterricht i.d.R. im
+Halbklassenunterricht geführt. Im 7. Schuljahr ist der Unterricht ohne Nahrungszubereitung zu planen und im Klassenunterricht
+zu führen.
+
+4)
+
+Im Fach «Textiles und Technisches Gestalten» wird der Unterricht i.d.R. in Halbklassen geführt.
+
+5)
+
+Schülerinnen und Schüler wählen im 8. Schuljahr 2 Lektionen aus «Textiles und Technisches Gestalten» oder «Bildnerisches
+Gestalten».
+
+6)
+
+Im 9. Schuljahr muss mindestens eine Fremdsprache belegt werden.
+
+7)
+
+Schülerinnen und Schüler wählen im 9. Schuljahr 8 Lektionen aus «Wirtschaft, Arbeit, Haushalt»; «Textiles und Technisches
+Gestalten»; «Bildnerisches Gestalten»; «Musik»; «Natur und Technik»; «Medien und Informatik». Falls beide Fremdsprachen
+gewählt werden, müssen nur 6 weitere Lektionen aus dem Wahlbereich gewählt werden.
