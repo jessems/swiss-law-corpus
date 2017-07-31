@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15-1"
 title: "Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/134295/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/134297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24042"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais
 d'enseignement (Convention BEJUNE)
-du 01.07.2015 (état au 01.08.2015)
+du 01.07.2015 (état au 01.08.2017)
 
 Le Conseil-exécutif du Canton de Berne, Le Gouvernement de la République
 et Canton du Jura, Le Conseil d'Etat de la République et canton de Neuchâtel,
@@ -23,10 +23,8 @@ conviennent de ce qui suit:
 Art. 1
 Champ d’application et objectifs
 1
-La Convention règle la contribution des cantons signataires aux frais
-d’enseignement dans le domaine de la formation post-obligatoire, y compris les
-transitions, à l’exclusion de la formation professionnelle supérieure, des
-universités, des hautes écoles spécialisées et des hautes écoles pédagogiques
+La Convention règle la contribution des cantons signataires aux frais d’enseignement dans le domaine de la formation post-obligatoire, y compris les transitions, à l’exclusion de la formation professionnelle supérieure, des universités,
+des hautes écoles spécialisées et des hautes écoles pédagogiques
 2
 
 La Convention contribue ainsi à
@@ -38,8 +36,7 @@ proposer un grand choix de formation dans l’espace BEJUNE;
 permettre aux personnes en formation de fréquenter les établissements
 des cantons signataires sans en subir de désavantages;
 c
-permettre aux cantons signataires d’utiliser de manière optimale leurs
-établissements;
+permettre aux cantons signataires d’utiliser de manière optimale leurs établissements;
 d
 équilibrer la répartition des personnes en formation;
 e
@@ -61,8 +58,7 @@ b
 c
 
 remplir les conditions d’admission du canton de formation précédente;
-remplir les conditions d’admission du canton de formation pour la
-formation visée et
+remplir les conditions d’admission du canton de formation pour la formation visée et
 bénéficier, avant le début de la formation, d'une autorisation délivrée par
 le canton de domicile.
 
@@ -87,14 +83,11 @@ de formation, notamment en ce qui concerne la promotion, l’exclusion et les
 émoluments de formation.
 4
 
-En matière de bourse ou de mesures d’encouragement aux études, les
-personnes en formation sont soumises à la législation de leur canton de
-domicile.
+En matière de bourse ou de mesures d’encouragement aux études, les personnes en formation sont soumises à la législation de leur canton de domicile.
 Art. 3
 Motifs
 1
-Les cantons signataires peuvent verser des contributions aux frais
-d’enseignement si
+Les cantons signataires peuvent verser des contributions aux frais d’enseignement si
 a
 
 la personne en formation bénéficie dans un canton signataire d’une offre
@@ -117,21 +110,16 @@ fin du semestre au cours duquel le motif a disparu.
 Art. 4
 Canton débiteur
 1
-S’agissant de l’enseignement professionnel en formation duale, le canton
-débiteur est le canton qui a validé le contrat d’apprentissage. Celui-ci décide de
+S’agissant de l’enseignement professionnel en formation duale, le canton débiteur est le canton qui a validé le contrat d’apprentissage. Celui-ci décide de
 l’affectation d’un apprenti ou d’une apprentie dans une école professionnelle
-sise en dehors des frontières cantonales en accord avec le canton siège de
-ladite école, et les inscriptions se font conformément à la procédure en vigueur
+sise en dehors des frontières cantonales en accord avec le canton siège de ladite école, et les inscriptions se font conformément à la procédure en vigueur
 dans ce dernier.
-
-3
-
-439.15-1
-
 2
 
 S’agissant des autres formations régies par la présente convention, le canton
 débiteur est le canton de domicile au début de la formation.
+
+3
 3
 
 a
@@ -143,6 +131,7 @@ d
 
 e
 
+439.15-1
 Est réputé canton de domicile
 le canton d’origine pour les personnes en formation de nationalité suisse
 dont les parents résident à l’étranger ou qui, orphelins de père et de mère,
@@ -170,9 +159,8 @@ Contributions aux frais d’enseignement
 1
 L’annexe fixe les contributions aux frais d’enseignement sur la base des tarifs
 définis dans la convention intercantonale réglant la fréquentation d’une école
-située dans un canton autre que celui de domicile (CIIP) et l’accord
-intercantonal sur les contributions dans le domaine de la formation
-professionnelle initiale (AEPr)1), moyennant une réduction de 35 pour cent.
+située dans un canton autre que celui de domicile (CIIP) et l’accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale
+(AEPr)1), moyennant une réduction de 35 pour cent.
 2
 
 Les contributions aux frais d’enseignement sont fixées
@@ -184,8 +172,8 @@ par type d’établissement et
 par semestre, par module ou par leçon.
 3
 Les contributions fixées dans l’annexe sont révisées et adaptées par les
-cheffes ou chefs des départements concernés, au plus tard le 31 mai pour
-l’année scolaire suivante.
+cheffes ou chefs des départements concernés, au plus tard le 31 mai pour l’année scolaire suivante.
+
 1)
 
 RSB 439.16
@@ -196,14 +184,11 @@ RSB 439.16
 
 Art. 6
 
-Traitement des personnes en formation n’ayant pas reçu
-l’autorisation de fréquenter un établissement
+Traitement des personnes en formation n’ayant pas reçu l’autorisation de fréquenter un établissement
 1
 Les cantons signataires demandent aux personnes en formation qui n’ont pas
-reçu l’autorisation de fréquenter un établissement hors de leur canton de
-domicile, en plus des émoluments de formation, un montant au moins
-équivalent aux contributions aux frais d’enseignement conformément aux
-conventions nationales ou de la Suisse romande.
+reçu l’autorisation de fréquenter un établissement hors de leur canton de domicile, en plus des émoluments de formation, un montant au moins équivalent
+aux contributions aux frais d’enseignement conformément aux conventions nationales ou de la Suisse romande.
 2
 
 La législation des cantons signataires est réservée.
@@ -211,8 +196,7 @@ La législation des cantons signataires est réservée.
 Art. 7
 Commission d’application
 1
-Une commission de trois à six membres est instituée pour veiller à
-l’application de la convention.
+Une commission de trois à six membres est instituée pour veiller à l’application de la convention.
 2
 
 Les membres de la commission sont désignés par les services ou offices
@@ -233,8 +217,7 @@ convention et à son annexe;
 Art. 8
 Dates déterminantes
 1
-Les dates déterminantes pour le calcul du nombre des personnes en
-formation sont le 15 novembre et le 15 mai.
+Les dates déterminantes pour le calcul du nombre des personnes en formation sont le 15 novembre et le 15 mai.
 Art. 9
 Contributions dues
 1
@@ -265,8 +248,7 @@ Art. 11
 Facture
 1
 Les factures sont établies deux fois par année, au plus tard le 30 novembre et
-le 31 mai, par les établissements ou les services compétents des cantons
-signataires. Cette facture est payable dans les 30 jours.
+le 31 mai, par les établissements ou les services compétents des cantons signataires. Cette facture est payable dans les 30 jours.
 Art. 12
 Dénonciation
 1
@@ -287,8 +269,7 @@ contributions aux frais d’enseignement (Convention BEJUNE) est abrogée.
 Les obligations que les cantons signataires avaient contractées selon la
 Convention mentionnée à l’alinéa 1 demeurent inchangées pour les personnes
 qui ont débuté leur formation avant le 1er août 2015, à l’exception des tarifs. A
-partir de la rentrée 2015, les tarifs appliqués sont ceux figurant dans la
-nouvelle annexe de l’année scolaire 2015/2016.
+partir de la rentrée 2015, les tarifs appliqués sont ceux figurant dans la nouvelle annexe de l’année scolaire 2015/2016.
 Art. 15
 Entrée en vigueur
 1
@@ -313,7 +294,22 @@ Sulgeneckstrasse 70
 Elle est également disponible sur Internet à l’adresse suivante:
 http://www.erz.be.ch > Formation professionnelle > Projets > Fréquentation
 d’une école extracantonale > Conventions sur les écolages
+Art. A1-2 *
+1
+La modification du 5 avril 2017 de l’annexe à la Convention BEJUNE est uniquement publiée sous la forme d’un renvoi.
+Elle peut être obtenue à l’adresse suivante:
+Direction de l’instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet à l’adresse suivante:
+http://www.erz.be.ch/erz/de/index/mittelschule/mittelschule/ausserkantonalersc
+hulbesuchundschulgeldabkommen/bejunevereinbarung.assetref/dam/documen
+ts/ERZ/MBA/de/AMS/ams_bejune_tarifliste.pdf
 
+7
+
+439.15-1
 Neuchâtel, le 6 juillet 2015
 Au nom du Conseil d’Etat,
 la présidente: Monika Maire-Hefti
@@ -327,17 +323,18 @@ Au nom du Conseil-exécutif,
 le président: Hans-Jürg Käser
 le chancelier: Christoph Auer
 
-7
-
 439.15-1
+
+8
 
 Tableau des modifications par date de décision
 Décision
 01.07.2015
+05.04.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2015
+01.08.2017
 
 Elément
 
@@ -346,14 +343,17 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. A1-2
 
 première version
+introduit
 
 15-51
+17-037
+
+9
 
 439.15-1
-
-8
 
 Tableau des modifications par disposition
 Elément
@@ -361,17 +361,21 @@ Elément
 Décision
 
 Texte législatif
+Art. A1-2
 
 01.07.2015
+05.04.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2015
+01.08.2017
 
 Modification
 
 Référence ROB
 
 première version
+introduit
 
 15-51
+17-037
