@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512.05"
 title: "Arrêté concernant le groupe de confiance de l'Etat de Neuchâtel"
 lang: "fr"
-version: "2014-04-02"
-source: "https://www.lexfind.ch/tolv/58746/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/58747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11106"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ avril
 
 Arrêté
 concernant le groupe de confiance de l'Etat de Neuchâtel
+
+Etat au
+er
+1 août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'égalité entre femmes et hommes (loi sur l'égalité, LEG),
@@ -58,7 +62,7 @@ compétente;
 Il agit en toute confidentialité, en accord avec la ou les personne-s concernées, sous réserve des dispositions légales impératives.
 Fonctionnement
 
-Art. 3
+Art. 34)
 
 1
 
@@ -73,7 +77,6 @@ Il décide de son organisation interne.
 Fonctionnellement, il est rattaché au chef ou à la cheffe du Département de la
 justice, de la sécurité et de la culture. Administrativement, il est rattaché au
 Service des ressources humaines.
-
 o
 
 FO 2014 N 14
@@ -83,14 +86,21 @@ RS 151.1
 RS 822.11
 3)
 RSN 152.510
+4)
+er
+Teneur selon A du 3 juillet 2017 (FO 2017 N° 27) avec effet au 1 août 2017
 
 1
 
 152.512.05
+4
+
+Les titulaires de fonctions publiques qui composent le groupe de confiance
+perçoivent une indemnité brute de 80 francs par mois.
 Abrogation
 
 Art. 4 1L'arrêté portant création d'un groupe de confiance "harcèlement" au
-sein de l'administration cantonale, du 24 février 19994), est abrogé.
+sein de l'administration cantonale, du 24 février 19995), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -106,7 +116,7 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
+5)
 
 2
 
