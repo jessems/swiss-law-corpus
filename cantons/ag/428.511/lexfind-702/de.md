@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2060/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2015)
+Vom 08.11.2006 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^1], § 55e Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^2], § 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5], \*
+gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 19 Abs. 5, 21 Abs. 2, 23 Abs. 2, 25 Abs. 1, 2 und 4, 27 Abs. 1 und 2, 29 Abs. 4 und 33 Abs. 2 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^1], § 55e Abs. 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^2], § 91 des Schulgesetzes vom 17. März 1981[^3], § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^4] sowie § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5], \*
 
 beschliesst:
 
@@ -241,36 +241,19 @@ beschliesst:
 
 <sup>2</sup> Für die Überprüfungen vor Ort wird bei den Einrichtungen mit einer Betriebsbewilligung eine Gebühr erhoben. Diese ist höchstens kostendeckend und beträgt pro Überprüfung maximal Fr. 1'000.–.
 
-# 3. Kantonale Einrichtungen
+# 3. … \*
 
-###### § 27 Stift Olsberg
-
-<sup>1</sup> Der Kanton Aargau führt in Olsberg unter dem Namen «Stift Olsberg» eine stationäre Sonderschule für Kinder und Jugendliche mit erheblichen sozialen Beeinträchtigungen im Sinne der Verordnung Sonderschulung.
-
-<sup>2</sup> Die Einrichtung sorgt für eine angemessene Schulung, Betreuung und Förderung der Kinder und Jugendlichen mit dem Ziel der schulischen, beruflichen und sozialen Integration.
+###### § 27 \* …
 
 ###### § 28 \* …
 
 ###### § 29 \* …
 
-###### § 30 Rechtsnatur
+###### § 30 \* …
 
-<sup>1</sup> Bei den kantonalen Einrichtungen handelt es sich um unselbständige Anstalten des öffentlichen Rechts. Sie sind dem Departement Bildung, Kultur und Sport unterstellt.
+###### § 31 \* …
 
-###### § 31 Leitung, Aufgaben
-
-<sup>1</sup> Die Einrichtungen werden je von einer Leiterin oder einem Leiter im Sinne der Zweckbestimmung und im Rahmen der gesetzlichen Vorschriften geführt.
-
-<sup>2</sup> Die Leiterin oder der Leiter ist insbesondere verantwortlich für
-
-- a) die Umsetzung des Leistungsauftrags,
-- b) die personelle, fachliche, finanzielle und administrative Betriebsführung,
-- c) die Erstellung und Überprüfung der betrieblichen und konzeptionellen Grundlagen,
-- d) die Berichterstattung an das Departement Bildung, Kultur und Sport.
-
-###### § 32 Aufnahme
-
-<sup>1</sup> Die kantonalen Einrichtungen stehen in erster Linie der Kantonsbevölkerung zur Verfügung. Ausserhalb des Kantons wohnhafte Personen können aufgenommen werden, soweit die Belegung dies zulässt und eine Kostenübernahmegarantie des Wohnsitzkantons vorliegt.
+###### § 32 \* …
 
 # 4. Planung und Steuerung
 
@@ -703,6 +686,12 @@ Dr. Grünenfelder
 | 22.10.2014 | 01.01.2015 | § 61 Abs. 1, lit. a) | geändert | 2014/6-08 |
 | 17.12.2014 | 01.01.2015 | § 39 Abs. 2 | geändert | 2014/6-22 |
 | 17.12.2014 | 01.01.2015 | § 63a | eingefügt | 2014/6-22 |
+| 14.09.2016 | 01.08.2017 | Ingress | geändert | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | Titel 3. | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 27 | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 30 | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 31 | aufgehoben | 2017/5-10 |
+| 14.09.2016 | 01.08.2017 | § 32 | aufgehoben | 2017/5-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -710,6 +699,7 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 193 |
 | Ingress | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| Ingress | 14.09.2016 | 01.08.2017 | geändert | 2017/5-10 |
 | § 3 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 3 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 3 Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
@@ -725,8 +715,13 @@ Dr. Grünenfelder
 | § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 21 Abs. 1, lit. a), 2. | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 21 Abs. 1, lit. c) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
+| Titel 3. | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 27 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 28 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
 | § 29 | 30.10.2013 | 01.01.2014 | aufgehoben | 2013/7-19 |
+| § 30 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 31 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
+| § 32 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | § 33 Abs. 2, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 33 Abs. 2, lit. b) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 33 Abs. 2, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
