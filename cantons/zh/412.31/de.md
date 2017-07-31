@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.31"
 title: "Lehrpersonalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/130382/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/130387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23168"
 format: "pdf"
 ---
@@ -35,12 +35,13 @@ gung eines Arbeitsverhältnisses gemäss §§ 1 und 25 notwendig ist.
 sich das Arbeitsverhältnis der Lehrpersonen, einschliesslich der beruf- Personalgesetz
 lichen Vorsorge, nach den für das übrige Staatspersonal anwendbaren
 Bestimmungen.
-§ 3. 1 Die für das Bildungswesen zuständige Direktion teilt den Stellenplan
-Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festgelegten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen
+§ 3. 1 Die für das Bildungswesen zuständige Direktion teilt den Zuteilung der
+Schulpflegen aufgrund der Schülerzahlen, eines pro Schulstufe festge- Vollzeit- 29
+legten Basiswerts und des Sozialindexes die Anzahl der Lehrerstellen einheiten
 in Vollzeiteinheiten zu. Die Verteilung ist so vorzunehmen, dass der
 kantonale Schülerdurchschnitt pro Vollzeiteinheit auf der Kindergartenstufe höchstens 17,5 Schülerinnen und Schüler beträgt, auf der Primarstufe höchstens 15,9 Schülerinnen und Schüler und auf der Sekundarstufe höchstens 14,9 Schülerinnen und Schüler. Änderungen der
 Strukturen der Volksschule und der Lektionentafel werden bei der
-1. 1. 17 - 95
+1. 7. 17 - 97
 
 1
 
@@ -57,20 +58,24 @@ angepasst werden.
 4 Die Direktion teilt den Schulpflegen aufgrund der Anzahl der
 Lehrerstellen die zusätzlichen Vollzeiteinheiten für die Schulleitungen
 zu.20
-§ 4.16
+Verwendung
+der Vollzeiteinheiten
+
+§ 4.28 Die Aufgaben der Lehrpersonen gemäss §§ 18–18 c sowie
+die Aufgaben der Schulleitungen gemäss § 44 des Volksschulgesetzes
+vom 7. Februar 20054 werden im Rahmen der zugewiesenen Vollzeiteinheiten erfüllt. Die Verordnung bezeichnet die Ausnahmen.
+
 Anstellungsverhältnis
 
 § 5. 1 Die Lehrpersonen werden grundsätzlich unbefristet angestellt.15
 2 Für die Stellvertretung von Lehrpersonen können Vikariate eingerichtet werden.
 
-Pensum
+Beschäftigungsgrad und
+Unterrichtsverpflichtung
 
-§ 6. 1 Die Lehrpersonen werden für ein festes Pensum angestellt.
-Das Pensum beträgt in der Regel mindestens zehn Wochenlektionen.25
-2 Für Lehrpersonen der Handarbeit und Hauswirtschaft können
-jährlich ändernde Pensen geschaffen werden. Die Anstellungsverfügung enthält die minimale und maximale Lektionenzahl des Pensums.
-3 Änderungen des Pensums können nur auf Beginn eines Schuljahres vorgenommen werden. Sie sind der Lehrperson spätestens zwei
-Monate vor Beginn des Schuljahres mitzuteilen.
+§ 6.29 1 Der Beschäftigungsgrad einer Lehrperson beträgt in der
+Regel mindestens 35%.
+2 Ihr Arbeitspensum besteht mindestens zu 60% aus Unterricht.
 
 Anstellung
 
@@ -87,6 +92,7 @@ Unterrichtsbefähigung erwirbt.
 4 Stellt die für das Bildungswesen zuständige Direktion fest, dass
 der Bedarf an Lehrpersonen nicht gedeckt werden kann, kann sie die
 Schulpflegen ermächtigen, für längstens ein Jahr Lehrpersonen anzustellen, die nicht über die Zulassung zum Schuldienst verfügen.
+
 2
 
 Lehrpersonalgesetz (LPG)
@@ -123,7 +129,7 @@ Einschreiten
 person aufheben. Vorbehalten bleibt § 10 Abs. 1.
 2 Sie ist befugt, an Stelle der Schulpflegen11 zu handeln, wenn diese
 ihre Pflichten beim Vollzug dieses Gesetzes nicht erfüllen.
-1. 1. 17 - 95
+1. 7. 17 - 97
 
 3
 
@@ -192,35 +198,29 @@ Gemeinde, in der sie unterrichten, Wohnsitz zu nehmen.
 § 17. Die Mitspracherechte gemäss § 47 des Personalgesetzes3 Mitsprache
 stehen den Vereinigungen zu, die wesentliche Teile der Volksschullehrerschaft vertreten.
 B. Pflichten
-§ 18.11 1 Die Lehrperson unterrichtet und erzieht die Schülerin- Berufsauftrag
-nen und Schüler im Sinne der Volksschulgesetzgebung4 und nach den
-im Lehrplan und dem Schulprogramm festgelegten Grundsätzen. Sie
-achtet die Persönlichkeit der Kinder.
-2 Die Lehrperson bereitet den Unterricht gewissenhaft vor, gestaltet ihn und wertet ihn aus. Sie verwendet die obligatorischen Lehrmittel und Lernmaterialien und beachtet die Beschlüsse der Schulkonferenz. Im Übrigen gilt Methodenfreiheit.
-3 Die Lehrperson arbeitet mit den andern Lehrpersonen, den
-Eltern, der Schulleitung, den Behörden und weiteren Personen im
+§ 18.29 1 Die Lehrperson unterrichtet und erzieht die Schülerinnen Berufsauftrag
+und Schüler im Sinne der Volksschulgesetzgebung. Sie beachtet dabei a. Unterricht
+die im Lehrplan und dem Schulprogramm festgelegten Grundsätze.
+Sie achtet die Persönlichkeit der Kinder.
+2 Sie bereitet den Unterricht gewissenhaft vor, gestaltet ihn und
+wertet ihn aus. Sie verwendet die obligatorischen Lehrmittel und Lernmaterialien und beachtet die Beschlüsse der Schulkonferenz. Im Übrigen gilt Methodenfreiheit.
+3 Sie erledigt die administrativen Arbeiten, die im Zusammenhang
+mit ihrer Unterrichtstätigkeit anfallen.
+§ 18 a.28 1 Die Lehrperson arbeitet als Mitglied der Schulkonfe- b. Schule
+renz bei der Gestaltung der Schule mit.
+2 Sie stellt sich in angemessenem Umfang für Aufgaben im Schulwesen zur Verfügung.
+§ 18 b.28 Die Lehrperson arbeitet mit anderen Lehrpersonen, den c. ZusammenEltern, der Schulleitung, den Behörden und weiteren Personen im arbeit
 Umfeld der Schule zusammen.
-4 Die Lehrperson bildet sich gemäss den gesetzlichen Bestimmungen über die Lehrerbildung für ihren Beruf regelmässig weiter. Der
-Besuch von obligatorischen Weiterbildungsveranstaltungen ausserhalb
-der Unterrichtszeit im Umfang von bis zu vier Wochen pro Jahr berechtigt zu keinen zusätzlichen Lohnansprüchen.
-5 Die Lehrperson ist zur Erfüllung der administrativen Arbeiten im
-Zusammenhang mit dem eigenen Tätigkeitsbereich verpflichtet und hat
-sich für Aufgaben im Schulwesen angemessen zur Verfügung zu stellen.
-§ 19. Die Verordnung5 regelt die Zahl der wöchentlichen Pflicht- Lektionenzahl
-lektionen und der zulässigen Mehrstunden der Lehrpersonen.
-§ 20. 1 Die für das Bildungswesen zuständige Direktion schafft Periodische
-für die Gemeinden verbindliche und einheitliche Instrumente für die Beurteilung
-periodische Beurteilung der Lehrpersonen.
-2 Die Beurteilung bezweckt insbesondere, die fachliche und soziale
-Kompetenz der Lehrpersonen zu fördern.13
-§ 21. 1 Die Schulpflegen und die Schulleitungen üben die Auf- Aufsicht der
-sicht über die Erfüllung der Berufspflichten der Lehrpersonen aus.21 Schulpflege und
-der Schulleitung
-2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
-1. Allgemeines
-Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
-die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
-1. 1. 17 - 95
+§ 18 c.28 1 Die Lehrperson bildet sich gemäss den gesetzlichen Be- d. Weiterstimmungen über die Lehrerbildung für ihren Beruf regelmässig weiter. bildung
+2 Der Besuch von obligatorischen Weiterbildungsveranstaltungen
+ausserhalb der Unterrichtszeit im Umfang von bis zu vier Wochen pro
+Jahr führt zu keinen zusätzlichen Lohnansprüchen.
+§ 19.29 Die Verordnung regelt die Arbeitszeit, deren Aufteilung Arbeitszeit und
+auf die Tätigkeitsbereiche gemäss §§ 18–18 c und die Präsenzzeit der TätigkeitsLehrpersonen unter Berücksichtigung der Vorgaben gemäss §§ 19 a– bereiche
+a. Grundsatz
+19 c.
+
+1. 7. 17 - 97
 
 5
 
@@ -228,22 +228,76 @@ die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstalt
 
 Lehrpersonalgesetz (LPG)
 
+b. Für den
+Unterricht
+
+§ 19 a.28 1 Die Verordnung legt für den Unterricht gemäss § 18
+fest, wie viele Stunden pro erteilter Lektion als Arbeitszeit angerechnet werden.
+2 Die Schulleitung kann die angerechnete Arbeitszeit pro erteilter
+Lektion für einzelne Lehrpersonen erhöhen oder vermindern, wenn:
+a. die Lehrperson Lektionen in Klassen erteilt, deren Grösse vom
+Durchschnitt abweicht,
+b. die Lehrperson nur wenige Fächer erteilt und dieselbe Lektion in
+verschiedenen Klassen erteilen kann,
+c. der Vor- und Nachbereitungsaufwand der Lehrperson für das Erteilen der Unterrichtslektion gering ist,
+d. bei der Lehrperson besondere Umstände vorliegen.
+
+c. Für die Tätigkeitsbereiche
+gemäss
+§§ 18 a–18 c
+
+§ 19 b.28 1 Die Verordnung legt für die Tätigkeitsbereiche gemäss
+§§ 18 a–18 c fest, wie viele Stunden als Arbeitszeit angerechnet werden.
+2 Die Schulleitung kann für einzelne Lehrpersonen eine abweichende Stundenzahl festlegen.
+3 Die Lehrperson erfasst ihren Zeitaufwand.
+
+d. Für die
+Klassenlehrpersonen,
+die Berufseinführung
+und besondere
+Aufgaben
+
+§ 19 c.28 1 Die Verordnung legt fest, wie viele Stunden für die Klassenlehrpersonen und für die Lehrpersonen in der Berufseinführungsphase als Arbeitszeit angerechnet werden.
+2 Für besondere Aufgaben kann die Verordnung festlegen, wie viele
+Stunden an die Arbeitszeit angerechnet werden.
+
+Periodische
+Beurteilung
+
+§ 20. 1 Die für das Bildungswesen zuständige Direktion schafft
+für die Gemeinden verbindliche und einheitliche Instrumente für die
+periodische Beurteilung der Lehrpersonen.
+2 Die Beurteilung bezweckt insbesondere, die fachliche und soziale
+Kompetenz der Lehrpersonen zu fördern.13
+
+Aufsicht der
+Schulpflege und
+der Schulleitung
+a. Allgemeines29
+
+§ 21. 1 Die Schulpflege und die Schulleitung üben die Aufsicht
+über die Erfüllung der Berufspflichten der Lehrpersonen aus.29
+2 Die Schulpflege kann die Teilnahme an Anlässen, Konventen und
+Weiterbildungsveranstaltungen der ganzen Gemeinde, die Schulleitung
+die Teilnahme an schulinternen Anlässen, Konventen und Weiterbildungsveranstaltungen für obligatorisch erklären.
 3 Entschädigungen durch die Gemeinde sind nur gestattet, soweit
 sie ein angemessenes Entgelt für ausserordentliche Aufwendungen
 darstellen. Dasselbe gilt für den Ersatz dienstlicher Auslagen.
 
-2. Nebenbeschäftigungen
-und öffentliche
-Ämter
+6
 
-§ 22. Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die
-Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehrperson übermässig in Anspruch nimmt.
+Lehrpersonalgesetz (LPG)
 
-3. Einhaltung
-des Stundenplans
+412.31
 
-§ 23.11 1 Die Schulpflege und die Schulleitung sorgen dafür, dass
-die Lehrpersonen den Unterricht gemäss Stundenplan erteilen.
+§ 22. Die Ausübung einer Nebenbeschäftigung oder eines öffent- b. Nebenlichen Amtes kann von der Schulpflege11 untersagt werden, wenn die beschäftigungen
+öffentliche
+Ausübung sich nicht mit dem Lehramt vereinbaren lässt oder die Lehr- und
+Ämter29
+person übermässig in Anspruch nimmt.
+§ 23.11 1 Die Schulpflege und die Schulleitung sorgen dafür, dass c. Einhaltung
+des Stundendie Lehrpersonen den Unterricht gemäss Stundenplan erteilen.
+plans29
 2 Die Einstellung des Unterrichts und die Änderung der Unterrichtszeiten sind nur im Ausnahmefall gestattet. Die Unterrichtseinstellung
 einer einzelnen Lehrperson bedarf der Erlaubnis durch die Schulleitung, die Unterrichtseinstellung ganzer Schulen der Erlaubnis durch
 die Schulpflege. Vorbehalten bleiben die gesetzlich vorgesehenen Unterrichtseinstellungen.
@@ -252,11 +306,8 @@ Freizeit ist nicht gestattet.
 4 Die Lehrperson oder die Schulleitung informieren die Eltern
 oder andere Erziehungsberechtigte frühzeitig über die Einstellung des
 Unterrichts oder Änderungen der Unterrichtszeiten.
-
-Fachaufsicht
-und Freistellung
-
-§ 24.11 1 Die Schulleitungen melden der Schulpflege schwer wiegende Mängel in der Erfüllung der Berufspflicht. Diese erstattet der
+§ 24.11 1 Die Schulleitungen melden der Schulpflege schwer wie- Fachaufsicht
+gende Mängel in der Erfüllung der Berufspflicht. Diese erstattet der und Freistellung
 für das Bildungswesen zuständigen Direktion Bericht, welche die notwendigen Massnahmen, insbesondere eine Fachaufsicht, veranlasst.
 2 Der Schlussbericht bei einer Fachaufsicht kann an die Stelle der
 Mitarbeiterbeurteilung gemäss § 19 Abs. 2 des Personalgesetzes3 treten.
@@ -269,20 +320,25 @@ sie nachträglich zurückgefordert werden, wenn die freigestellte Lehrperson ihr
 wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint. Letzteres gilt insbesondere bei Verurteilungen zu einer
 Freiheitsstrafe infolge eines Verbrechens oder Vergehens gegen die
 sexuelle Integrität von Kindern oder Abhängigen.19
+§ 24 a.18 1 Die für das Bildungswesen zuständige Direktion kann Beschäftigungsein Beschäftigungsverbot für längstens drei Jahre aussprechen, wenn verbot
+a. eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder
 
-6
+1. 7. 17 - 97
 
-Lehrpersonalgesetz (LPG)
+7
 
 412.31
 
-§ 24 a.18 1 Die für das Bildungswesen zuständige Direktion kann Beschäftigungsein Beschäftigungsverbot für längstens drei Jahre aussprechen, wenn verbot
-a. eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder
+Lehrpersonalgesetz (LPG)
+
 b. es das Wohl der Schule verlangt, insbesondere wenn eine Gefährdung der Schülerinnen und Schüler zu befürchten ist.
 2 Eine Wiederbeschäftigung kann befristet oder unbefristet erfolgen. Sie kann mit Auflagen wie Supervision, Therapie, Begutachtung
 oder Verhaltensanweisungen verbunden werden.
-§ 24 b.18 1 Die für das Bildungswesen zuständige Direktion kann Entzug des
-ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrdiploms
+Entzug des
+Lehrdiploms
+
+§ 24 b.18 1 Die für das Bildungswesen zuständige Direktion kann
+ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine
 Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat
 oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheitsoder Geldstrafe infolge eines Verbrechens oder Vergehens.
 2 Bei einer Verurteilung infolge eines Verbrechens oder Vergehens
@@ -297,60 +353,48 @@ ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz 
 6 Die Direktion regelt das Administrativverfahren.
 
 III. Besondere Bestimmungen für Vikariate
-§ 25. 1 In der Regel ordnet die für das Bildungswesen zuständige Anstellung
+Anstellung
+
+§ 25. 1 In der Regel ordnet die für das Bildungswesen zuständige
 Direktion die Vikarinnen und Vikare ab.
 2 Die Stellen werden nicht ausgeschrieben.
 3 Es werden nach Möglichkeit Vikarinnen und Vikare eingesetzt,
 die gemäss den gesetzlichen Bestimmungen über die Lehrerbildung
 zum Schuldienst zugelassen sind.
-1. 1. 17 - 95
 
-7
-
-412.31
+8
 
 Lehrpersonalgesetz (LPG)
 
-Beendigung
+412.31
 
-§ 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel
+§ 26. 1 Bei Vikariaten endet das Arbeitsverhältnis in der Regel Beendigung
 durch Ablauf der Anstellungsdauer oder Wegfall des Abordnungsgrundes.
 2 Die Vikarin oder der Vikar und die für das Bildungswesen zuständige Direktion können zudem das Arbeitsverhältnis unter Einhaltung
 einer Frist von drei Tagen kündigen. Eine Anhörung wird in der Regel
 nachträglich durchgeführt.
 3 §§ 19 und 20 des Personalgesetzes3 sind nicht anwendbar.
-
-Lohn
-
-§ 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen und
+§ 27. 1 Die Verordnung5 regelt die Entlöhnung der Vikarinnen und Lohn
 Vikare.
 2 Die für das Bildungswesen zuständige Direktion kann die Kosten
 für ein Vikariat ausnahmsweise Dritten auferlegen.21
 
 IV. Schlussbestimmungen
-Vollzug
-
-§ 28. 1 Der Regierungsrat erlässt eine Verordnung5 zum Vollzug
+§ 28. 1 Der Regierungsrat erlässt eine Verordnung5 zum Vollzug Vollzug
 des Gesetzes.
-2 Bestimmungen in Ausführung von § 13 Abs. 1 bedürfen der Genehmigung durch den Kantonsrat.
-
-Überführung ins
-Angestelltenverhältnis
-
-§ 29.2 1 Die bei Inkrafttreten des Gesetzes gewählten Lehrpersonen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
+2 Bestimmungen in Ausführung von § 13 Abs. 1 und §§ 19 a–19 c
+bedürfen der Genehmigung durch den Kantonsrat.29
+§ 29.2 1 Die bei Inkrafttreten des Gesetzes gewählten Lehrperso- Überführung ins
+Angestelltennen behalten den Wahlstatus bis zum Ablauf der Amtsperiode.
+verhältnis
 2 Ihr Dienstverhältnis wandelt sich in diesem Zeitpunkt in ein Anstellungsverhältnis im Sinne dieses Gesetzes um, sofern das Dienstverhältnis nicht bis zum 15. Februar 2000 gekündigt wird.
 3 Die Bestimmungen des Personalgesetzes3 über die Abfindung
 sind auf diese Kündigungen anwendbar.
-
-Änderung bisherigen Rechts
-
 a.
 b.
 c.
 d.
 e.
-
-8
 
 § 30. Die nachstehenden Gesetze werden wie folgt geändert:
 das Wahlgesetz vom 4. September 1983: . . .2, 7
@@ -359,12 +403,18 @@ das Volksschulgesetz vom 11. Juni 1899: . . .7
 das Schulleistungsgesetz vom 2. Februar 1919: . . .7
 das Lehrerbildungsgesetz vom 24. September 1978: . . .7
 
-Lehrpersonalgesetz (LPG)
+1. 7. 17 - 97
+
+Änderung bisherigen Rechts
+
+9
 
 412.31
+Aufhebung bisherigen Rechts
 
-§ 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrer- Aufhebung bisherigen Rechts
-besoldungsgesetz vom 3. Juli 1949 aufgehoben.
+Lehrpersonalgesetz (LPG)
+
+§ 31. Mit dem Inkrafttreten dieses Gesetzes wird das Lehrerbesoldungsgesetz vom 3. Juli 1949 aufgehoben.
 
 1
 
@@ -406,15 +456,13 @@ an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
 seit 1. Januar 2014.
 2
 
-1. 1. 17 - 95
+10
 
-9
+Lehrpersonalgesetz (LPG)
 
 412.31
 
 21
-
-Lehrpersonalgesetz (LPG)
 
 Fassung gemäss G über die Anpassung des Personalrechts bei Lehrpersonen
 an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
@@ -435,5 +483,10 @@ seit 1. Januar 2016.
 27 Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom
 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS
 71, 463; ABl 2016-10-14).
+28 Eingefügt durch G vom 2. September 2013 (OS 71, 73; ABl 2011, 3764). In
+Kraft seit 1. August 2017 (ABl 2015-03-27).
+29 Fassung gemäss G vom 2. September 2013 (OS 71, 73; ABl 2011, 3764). In
+Kraft seit 1. August 2017 (ABl 2015-03-27).
+1. 7. 17 - 97
 
-10
+11
