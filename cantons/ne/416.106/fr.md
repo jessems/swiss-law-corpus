@@ -1,219 +1,299 @@
 ---
 jurisdiction: "NE"
 number: "416.106"
-title: "Règlement concernant les activités annexes des membres du corps professoral et du corps intermédiaire"
+title: "Règlement concernant les activités annexes et la rétrocession des gains accessoires"
 lang: "fr"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/63879/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/226103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12206"
 format: "pdf"
 ---
 
 416.106
-23
-février
-2009
+22
+mai
+2017
 
 Règlement
-concernant les activités annexes des membres du corps
-professoral et du corps intermédiaire
+concernant les activités annexes et la rétrocession des
+gains accessoires
+
+État au
+1er août 2017
 
 Le rectorat,
-vu les articles 21 alinéa 3, 52, 82 alinéa 1 de la loi sur l’Université (LU), du
-5 novembre 20021);
-vu l’article 30 de la loi sur le statut de la fonction publique (LSt), du 28 juin
-19952);
-Vu les articles 2 alinéa 2, 4 et 10 lettre f du règlement général d’organisation
-de l’Université (RGOU), du 11 octobre 20053);
-arrête:
+vu l’article 51 de la loi sur l’Université de Neuchâtel (LUNE), du
+2 novembre 20161),
+arrête :
+
+CHAPITRE PREMIER
+Dispositions générales
+Objet
+
+Article premier Le présent règlement a pour but de déterminer :
+a) les conditions auxquelles des activités annexes peuvent être exercées par
+les membres du corps académique ;
+b) les activités annexes soumises à une obligation d’annonce ;
+c) les modalités de rétrocession des gains accessoires ;
+d) les modalités de publicité.
+
+Champ
+d’application
+
+Art. 2 1Le présent règlement s’applique aux activités annexes du corps
+académique ainsi qu’aux gains accessoires tirés de celles-ci.
 
 Définitions
 
-Article premier Sont réputées activités annexes toutes les activités payées
-ou non qu'un membre du corps professoral ou du corps intermédiaire exerce
-en son propre nom et pour son propre compte, en dehors de ses rapports de
-travail avec l’UniNE et en sus de son taux d’occupation académique, mais en
-lien avec ses qualifications scientifiques ou académiques, ou de nature à
-affecter ses activités universitaires, telles que l'enseignement dans une autre
-institution, des expertises faites à titre personnel, la participation à un conseil
-d’administration ou des activités politiques importantes.
-
-Obligation
-d’annoncer
-
-Art. 2 1Les membres du corps professoral ou intermédiaire à plein temps qui
-exercent une ou des activités annexes doivent l'annoncer ou les annoncer au
-recteur ou à la rectrice lorsque le temps total qui leur est consacré dépasse le
-20% d'un plein temps annualisé, ou lorsque ces activités créent un conflit
-d'intérêt potentiel, ou lorsqu’elles affectent la capacité de travailler en faveur de
-l’Université, ou lorsque des biens ou infrastructures de l'Université sont utilisés.
+Art. 3 1Sont réputées activités annexes toutes les activités rémunérées ou
+non qu'un membre du corps académique exerce en son propre nom et pour
+son propre compte, en dehors de son cahier des charges mais en lien avec
+ses qualifications scientifiques ou académiques.
+Sont réputés gains accessoires les revenus tirés d’une ou plusieurs
+activités annexes rémunérées.
 2
 
-L’activité annexe doit être annoncée d’office et avant qu’elle ne débute.
-Exceptionnellement, si l’annonce préalable n’était pas possible, elle
-interviendra dans les 10 jours dès le début de l’activité.
 3
 
-L’annonce contiendra au minimum le nom du mandant ou de la mandante, le
-type et le domaine d’activité, une description sommaire du mandat, une
-estimation du temps nécessité par l’activité et des infrastructures de
-l’Université qui, le cas échéant, seront utilisées et de leur coût d'utilisation (art.
-6). L’utilisation de biens immatériels appartenant à l’Université (art. 7) sera
-également expressément annoncée.
-Autorisation
+Sont considérés membres du corps académique, les membres du corps
+professoral et du corps intermédiaire.
+Renvoi
 
-Art. 3 1Les activités annexes dont l'annonce est obligatoire sont soumises à
-l’autorisation du recteur ou de la rectrice.
+Art. 4 Il est renvoyé aux articles 30 et 31 de la loi sur le statut de la fonction
+publique2) en ce qui concerne les activités accessoires non liées aux
+qualifications scientifiques ou académiques ainsi que l’exercice de charges
+publiques.
 
-FO 2009 No 10
-1)
-RSN 416.10
-2)
-RSN 152.510
-3)
-RSN 416.101.01
+FO 2017 No 26
+1) RSN 416.100
+2) RSN 152.510
 
 1
 
 416.106
+CHAPITRE 2
+Activités annexes
+Principes
+
+Art. 5 1L’exercice d’une activité annexe doit être compatible avec la fonction
+académique et ne doit pas affecter la capacité de travailler en faveur de
+l’Université.
+L’ensemble des activités annexes exercées par un membre du corps
+académique à plein temps ne doit en principe pas dépasser 20% de son taux
+d’activité, sur une moyenne annuelle.
 2
 
-Si l'activité annexe est importante et durable, le recteur ou la rectrice peut
-exiger une réduction du taux d'occupation académique de la personne
-concernée (art. 52 al. 2 in initio LU).
+L’activité annexe doit respecter la Charte de l’UniNE et le règlement du
+rectorat en matière de respect de l’intégrité scientifique, du 27 octobre 20143).
 3
 
-Si l'activité compromet l'accomplissement des prestations et obligations de la
-personne concernée envers l’Université, notamment en raison d’un conflit
-d’intérêt potentiel, le recteur ou la rectrice peut refuser d'accorder son
-autorisation (art. 52 al. 2 in fine LU) ou la soumettre à des conditions
-particulières.
+L’activité annexe ne doit ni entrer en conflit avec les intérêts de l’UniNE ni
+porter atteinte à la réputation de celle-ci.
 4
 
-Il y a conflit d’intérêt potentiel lorsque les intérêts personnels de la personne
-concernée ou d’un tiers pour lequel il exerce une activité annexe pourraient
-être contraires à ceux de l’Université.
-Contrat entre la
-personne
-concernée et le
-tiers
+Activités annexes
+soumises à
+annonce
+obligatoire
 
-Art. 4 1La personne concernée est responsable de soumettre son
-engagement à la condition de l’autorisation du recteur ou de la rectrice. La
-responsabilité de l’Université n’est en aucun cas engagée par un refus de
-l’autorisation.
+Art. 6 1Les membres du corps académique à plein temps ont l’obligation
+d’annoncer toute activité annexe importante.
 2
 
-Aucune clause de confidentialité ne pourra être opposée au recteur ou à la
-rectrice qui est tenu ou tenue au secret.
+Doit être obligatoirement annoncée toute activité annexe :
+
+a) régulière s’étendant sur une année académique au moins ;
+b) étant à l’origine de gains présumés supérieurs à 20'000 francs ;
+c) nécessitant l’utilisation de l’infrastructure de l’Université ou ;
+d) consistant en un mandat dans un conseil d’administration ou un mandat de
+direction d’une société.
+En cas de doute sur le respect des principes énoncés à l’article 5, l’activité
+annexe doit être annoncée.
+3
+
+Les membres du corps académique à temps partiel n’ont l’obligation
+d’annoncer que les activités annexes citées à l’alinéa 2, lettres c et d, ainsi
+qu’à l’alinéa 3 ci-dessus.
+4
+
+Activités faisant
+partie du cahier
+des charges
+
+Art. 7 Les activités telles que la participation à un jury de thèse, l’activité de
+conférencier, la participation à des commissions de nomination dans d’autres
+hautes écoles, la formation continue organisée au sein de l’UniNE, la rédaction
+d’expertises pour des institutions soutenant la recherche ou pour des revues
+scientifiques, la participation à des activités de type associatif ainsi que toute
+autre activité de ce type ne sont pas considérées comme des activités
+annexes au sens du présent règlement mais comme des activités faisant partie
+du cahier des charges, dans la mesure où elles n’affectent pas, en terme
+quantitatif, les autres activités institutionnelles.
+
+Forme et moment
+de l’annonce
+obligatoire
+
+Art. 8 1L’activité annexe, soumise à autorisation, doit être spontanément
+annoncée avant qu’elle ne débute.
+L’annonce contient au minimum le nom du tiers mandant, le type et le
+domaine d’activité, une description sommaire du mandat ainsi que les dates
+prévues de début et de fin, de même que, le cas échéant, l’ampleur de
+l’utilisation de l’infrastructure de l’UniNE.
+2
+
+3)
+
+2
+
+RSN 416.101.03
+
+416.106
+Autorisation
+
+Art. 9 1Le rectorat est compétent pour autoriser l’exercice d’une activité
+annexe, avec ou sans conditions.
+2
+
+Il répond aux demandes dans les meilleurs délais.
+
+Si l’exercice de l'activité annexe ne respecte pas les principes énoncés à l’art.
+5, le rectorat peut l’interdire ou exiger une réduction du taux d'occupation
+académique de la personne concernée.
+3
+
+Le rectorat s’assure périodiquement de l’actualisation des déclarations.
+
+4
+
+Utilisation de
+l’infrastructure de
+l’UniNE
+
+Art. 10 1Par utilisation de l’infrastructure de l’Université au sens de l’article 6,
+alinéa 2, lettre c, on entend l’utilisation de biens matériels ou immatériels ainsi
+que des ressources humaines.
+L’utilisation de son propre bureau ainsi que l’usage de son ordinateur et du
+téléphone ne sont pas soumis à l’obligation d’annonce.
+2
+
+Quand l’infrastructure de l’UniNE est utilisée, une redevance équivalente aux
+overheads prélevés sur les fonds de tiers est perçue sur le montant de la
+rémunération hors TVA.
+3
+
 Assurance
 
-Art. 5 1Le membre du corps professoral ou intermédiaire est responsable de
-s’assurer personnellement contre les risques encourus du fait de l’exercice de
-l’activité annexe.
-2
-
+Art. 11 1Les membres du corps académique sont responsables de s’assurer
+à titre privé contre les risques encourus du fait de l’exercice de l’activité
+annexe.
 L’autorisation peut être soumise à la condition de la conclusion d’une
 assurance responsabilité civile.
-Redevance
-
-Art. 6 1Si le personnel ou l’infrastructure de l’Université sont utilisés pour
-l’accomplissement de l’activité annexe, une redevance correspondante peut
-être perçue pour chaque année d’utilisation.
 2
 
-Par utilisation des infrastructures de l’Université, on entend notamment
-l’utilisation du secrétariat, des locaux, d’appareils, du matériel de laboratoire,
-du réseau informatique, etc.
-3
-
-La redevance est fixée par le recteur ou la rectrice sur proposition motivée de
-la personne concernée. Elle doit couvrir les frais effectifs supportés par
-l’Université.
-4
-
-Le recteur ou la rectrice peut exiger de la personne concernée des provisions.
-
-5
-
-Si la personne concernée ne verse pas le montant de la redevance dans le
-délai fixé par le recteur ou la rectrice, un intérêt moratoire de 5% est perçu.
-Utilisation de biens Art. 7 L’utilisation de biens immatériels appartenant à l’Université (brevets,
-immatériels
-logiciels, circuits intégrés et savoir-faire, à l’exclusion des droits d’auteurs sur
-
-les œuvres au sens traditionnel du terme) dans le cadre d’une activité annexe
-doit préalablement faire l’objet d’un accord, en principe onéreux, entre la
-personne concernée, ou éventuellement un tiers, et l’Université.
 Utilisation du nom
 de l’Université
 
+Art. 12 1Les membres du corps académique exerçant une activité annexe
+veillent à ce que celle-ci n’apparaisse pas comme exécutée au nom et pour le
+compte de l’Université.
 2
 
-Art. 8 1La personne concernée exerçant une activité annexe est attentive à
-ce que celle-ci n’apparaisse pas comme exécutée au nom et pour le compte
-de l’Université.
+Les membres du corps académique à plein temps doivent mentionner leur
+qualité au sein de l’Université.
 
-416.106
+CHAPITRE 3
+Rétrocession des gains accessoires
+Principe
+
+Art. 13 Une part des gains accessoires résultant d’activités annexes
+rémunérées, soumises ou non à annonce obligatoire, exercées par des
+membres du corps académique à plein temps, est sujette à rétrocession en
+faveur de l’Université selon les modalités de calcul ci-dessous.
+
+Assujettissement
+
+Art. 14 1L’assujettissement à l’obligation de rétrocession prend naissance
+au moment de l’entrée en fonction et s’éteint au jour de la cessation des
+rapports de travail.
 2
 
-Les membres du corps professoral peuvent mentionner leur qualité au sein de
-l’Université.
-Temps partiels
+L’obligation de rétrocéder subsiste pour les activités annexes exercées durant
+le mandat, mais dont les revenus ne sont perçus que postérieurement.
+Calcul de la
+rétrocession due
 
-Art. 9 Les articles précédents s’appliquent par analogie aux membres du
-corps professoral ou intermédiaire engagés à temps partiel lorsque l'activité
-annexe mobilise la personne concernée dans une mesure susceptible de
-compromettre ses prestations en faveur de l’Université, ou lorsque l'activité
-annexe crée, de par sa nature, un conflit d’intérêt potentiel, ou enfin lorsque
-des biens ou infrastructures de l’Université (art. 6 al. 1 et 2; art. 7) sont utilisés.
+Art. 15 Le taux de rétrocession est fixé à 20%. Il s’applique à l’ensemble des
+gains accessoires perçus, sous réserve d’une franchise annuelle de 60'000
+francs et sous déduction d’un forfait de 10% sur le montant total des gains
+perçus à titre de frais d'acquisition du revenu.
 
-Surveillance
-
-Art. 10
-
-1
-
-Le recteur ou la rectrice veille au respect du présent règlement.
-
-2
-
-Le recteur ou la rectrice, ou une autre personne désignée par lui ou elle,
-contrôle de façon confidentielle le contenu des annonces et le paiement de la
-redevance. Le recteur ou la rectrice prend les décisions nécessaires et, le cas
-échéant, fait procéder au recouvrement.
 3
 
-Le recteur ou la rectrice, ou une autre personne désignée par lui ou elle, peut
-exiger de tout membre du corps professoral concerné tous renseignements
-nécessaires à déterminer notamment le montant de la redevance.
-Dispositions
-transitoires
+416.106
+Modalités de
+déclaration et de
+perception
 
-Art. 11 1Les membres du corps professoral ou intermédiaire qui bénéficient
-déjà d’une autorisation d’exercer une activité annexe continuent à en
-bénéficier. Cependant, la redevance prévue par l’article 6 est due pour toute
-activité exercée dès l’entrée en vigueur du présent règlement.
+Art. 16 1Les membres du corps académique à plein temps annoncent, par le
+biais d’un formulaire qui leur est remis en début d’année civile, les montants
+perçus à titre de gains accessoires durant l’année civile précédente, dont le
+total annuel dépasse la franchise.
 2
 
-En cas de survenance d’un conflit d’intérêt au sens de l’article 3 alinéa 4, les
-dispositions du présent règlement sont également applicables.
-Entrée en vigueur
+Le formulaire doit être signé et retourné dans le délai prescrit même si aucun
+gain annexe n’a été réalisé.
+3
 
-Art. 12
+Le rectorat désigne une personne responsable du contrôle des déclarations et
+habilitée à demander des renseignements complémentaires aux intéressés ou
+autres services de l’Université pour procéder au calcul de la rétrocession.
+4
 
-1
+Le rectorat décide du montant de la rétrocession et le communique à la
+personne concernée, qui doit procéder au paiement dans un délai de 30 jours
+après la facturation.
+Affectation des
+gains rétrocédés
 
-Le présent règlement entre en vigueur le 1er mars 2009.
+Art. 17 Le rectorat décide annuellement de l’utilisation des gains rétrocédés.
 
+CHAPITRE 4
+Protection des données et transparence
+Principe
+
+Art. 18 1Le rectorat traite les données récoltées dans le cadre du présent
+règlement dans le respect des règles sur la protection des données.
+Le rectorat établit, à des fins d’information générale, une statistique annuelle
+sur le volume des activités annexes annoncées du corps académique ainsi
+que sur le montant total des gains accessoires rétrocédés.
 2
 
-Conformément à l'article 24 alinéa 1 lettre b RGOU, le Conseil de l'Université
-s'est prononcé sur le présent règlement, lors de sa séance du 3 février 2009.
+3
 
+Le rectorat encourage les membres du corps académique à publier sur leur
+page personnelle du site Internet de l’Université la liste de leurs activités
+annexes et à la tenir régulièrement à jour.
+
+CHAPITRE 5
+Dispositions finales
+Entrée en vigueur,
+abrogation
+
+Art. 19 1Le présent règlement entre en vigueur le 1er août 2017 et remplace le
+règlement du rectorat concernant les activités annexes des membres du corps
+professoral et du corps intermédiaire, du 23 février 2009)4.
+2
+
+Conformément à l'article 51, alinéa 4 LUNE, le Conseil de l'Université a
+approuvé le présent règlement, lors de sa séance du 16 juin 2017.
 3
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au recueil
 de la législation neuchâteloise.
 
-3
+4)
+
+4
+
+FO 2009 No 10
