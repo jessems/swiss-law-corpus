@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/132378/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/132382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 1
 
@@ -64,15 +64,9 @@ Zusammenarbeit mit
 den übrigen
 Beteiligten
 
-§ 7. 1 Die Förderlehrperson koordiniert die Zusammenarbeit mit
-den übrigen Beteiligten, insbesondere den Eltern und der Schulleitung.
-2 Der Förderlehrperson werden für die Koordination sowie die
-Beratung und Unterstützung der Regellehrpersonen folgende Lektionen angerechnet:
-a. bei einem Unterrichtspensum von 10 bis 20 Lektionen eine Lektion
-pro Woche,
-b. ab einem Unterrichtspensum von 21 Lektionen zwei Lektionen pro
-Woche.
-3 Die Regellehrperson trägt die Verantwortung im Sinne von § 26
+§ 7.13 1 Die Förderlehrperson koordiniert die Zusammenarbeit
+mit den übrigen Beteiligten, insbesondere den Eltern und der Schulleitung.
+2 Die Regellehrperson trägt die Verantwortung im Sinne von § 26
 Abs. 1 VSG.
 
 Mindestangebot
@@ -88,16 +82,18 @@ Integrativen Förderung fest.
 Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung
 bedarf der Bewilligung durch das Volksschulamt.9
 
+B. Therapien
+Arten
+
+§ 9. 1 Therapien im Sinne von § 34 Abs. 3 VSG2 sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
+2 Als Therapien gelten auch die audiopädagogischen Angebote.
+
 2
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
-B. Therapien
-§ 9. 1 Therapien im Sinne von § 34 Abs. 3 VSG2 sind die logopä- Arten
-dische Therapie, die psychomotorische Therapie und die Psychotherapie.
-2 Als Therapien gelten auch die audiopädagogischen Angebote.
 § 10. 1 Die Therapeutinnen und Therapeuten arbeiten mit den ZusammenSchülerinnen und Schülern einzeln oder in Gruppen. Sie richten sich arbeit mit den
 Lehrpersonen
 auf den Unterricht in den Regelklassen aus.
@@ -122,8 +118,13 @@ ermittelt werden.
 mäss § 15 oder in Aufnahmeklassen gemäss § 16.
 2 Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe
 Deutschkompetenzen verfügen.
+§ 14.12 1 Für eine Schülerin oder einen Schüler mit Anspruch auf c. Umfang
+DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
+a. zwei Lektionen pro Woche auf der Kindergartenstufe,
+b. eine Lektion pro Tag im Anfangsunterricht,
+c. zwei Lektionen pro Woche im Aufbauunterricht.
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 3
 
@@ -131,13 +132,6 @@ Deutschkompetenzen verfügen.
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-c. Umfang
-
-§ 14.12 1 Für eine Schülerin oder einen Schüler mit Anspruch auf
-DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
-a. zwei Lektionen pro Woche auf der Kindergartenstufe,
-b. eine Lektion pro Tag im Anfangsunterricht,
-c. zwei Lektionen pro Woche im Aufbauunterricht.
 2 Die Schulpflege berechnet gestützt auf Abs. 1 und die Anzahl der
 berechtigten Schülerinnen und Schüler die Gesamtzahl der Wochenlektionen, die eine Schule einzusetzen hat. Sie setzt in der Regel pro
 Schülerin oder Schüler Wochenlektionen in insgesamt folgendem Umfang ein:
@@ -170,17 +164,16 @@ diejenige Regelklasse, in die sie voraussichtlich übertreten werden.
 längstens ein Jahr zugeteilt. Besucht die Schülerin oder der Schüler
 gleichzeitig eine Regelklasse, erfolgt die Zuteilung für längstens zwei
 Jahre.
+5 Aufnahmeklassen weisen eine Klassengrösse von 8–14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten
+werden, wenn
+a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
+b. eine angemessene Schulung gleichwohl gewährleistet ist.
 
 4
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
-
-5 Aufnahmeklassen weisen eine Klassengrösse von 8–14 Schülerinnen und Schülern auf. Diese Zahl darf vorübergehend überschritten
-werden, wenn
-a. die Schaffung einer zusätzlichen Klasse unverhältnismässig wäre und
-b. eine angemessene Schulung gleichwohl gewährleistet ist.
 
 D. Einschulungs- und Kleinklassen
 § 17. 1 In Einschulungsklassen werden noch nicht schulbereite EinschulungsKinder nach dem Kindergarten auf den Besuch der ersten Klasse der klassen
@@ -209,8 +202,12 @@ E. Sonderschulung
 derschulung oder als Einzelunterricht statt.
 § 21. 1 Öffentliche und private Sonderschulen benötigen eine Be- Bewilligung
 willigung des Volksschulamts.9
+2 Diese wird erteilt, wenn
+a.9 die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
+b. das an der Sonderschule tätige Personal über die zur Erfüllung
+ihrer Aufgaben notwendige Ausbildung verfügt,
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 5
 
@@ -218,19 +215,11 @@ willigung des Volksschulamts.9
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-2
+c.
 
-Diese wird erteilt, wenn
-die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
-b. das an der Sonderschule tätige Personal über die zur Erfüllung
-ihrer Aufgaben notwendige Ausbildung verfügt,
-c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
+geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
-9
-
-a.
-
 Versorgungsplanung
 
 § 21 a.11 1 Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen
@@ -261,16 +250,20 @@ nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
 bis zur Festlegung einer geeigneten Schulung während längstens sechs
 Monaten einzeln unterrichtet werden.
 
+3. Abschnitt: Verfahren und Überprüfung
+Standortbestimmung
+
+§ 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt
+eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
+
 6
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
-3. Abschnitt: Verfahren und Überprüfung
-§ 24. 1 Die Prüfung einer sonderpädagogischen Massnahme setzt Standorteine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehr- bestimmung
-personen oder der Eltern.
 2 In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.9
+
 § 25. 1 Eine schulpsychologische Abklärung wird durchgeführt, Abklärung
 wenn:
 a. die Schülerin oder der Schüler einer Sonderschulung zugewiesen
@@ -298,8 +291,12 @@ Schulpflege. Sie kann ergänzende Abklärungen anordnen.
 3 Die Entscheidung hält fest, welche Massnahme angeordnet und
 wann sie überprüft wird.
 4 Eine Sonderschulung bedarf stets der Zustimmung der Schulpflege.
-
-1. 7. 16 - 93
+§ 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird Besondere Fälle
+erst vorgenommen, nachdem die Schülerin oder der Schüler während
+mindestens vier Monaten in einer parallel geführten Regelklasse oder,
+wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
+unterrichtet wurde.
+1. 7. 17 - 97
 
 7
 
@@ -307,13 +304,6 @@ wann sie überprüft wird.
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-Besondere Fälle
-
-§ 27. 1 Die Zuweisung von einer Regel- in eine Kleinklasse wird
-erst vorgenommen, nachdem die Schülerin oder der Schüler während
-mindestens vier Monaten in einer parallel geführten Regelklasse oder,
-wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
-unterrichtet wurde.
 2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
 offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht
 zumutbar ist.
@@ -339,6 +329,8 @@ a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
 b.12 einen Abschluss eines zertifizierten Lehrganges in DaZ für die
 Volksschule.
 3 Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
+4 Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die
+Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
 
 8
 
@@ -346,8 +338,6 @@ Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
-4 Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die
-Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
 5 Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination
 mit Berufserfahrung als genügende Ausbildung anerkennen.
 6 Das Volksschulamt kann im Einzelfall einer Person die Zulassung
@@ -376,22 +366,23 @@ dem Schuljahr 2009/10.
 1
 
 OS 62, 305; Begründung siehe ABl 2007, 1407.
+LS 412.100.
+3 LS 412.100.2.
+4 LS 412.101.
+5 LS 412.31. Heute: Lehrpersonalgesetz.
+2
 
-1. 7. 16 - 93
+1. 7. 17 - 97
 
 9
 
 412.103
 
-2
+6
 
 Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-LS 412.100.
-LS 412.100.2.
-4 LS 412.101.
-5 LS 412.31. Heute: Lehrpersonalgesetz.
-6 Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
+Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
 Kraft seit 1. Februar 2010.
 7 Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft
 seit 23. August 2010.
@@ -405,6 +396,7 @@ Kraft seit 1. Januar 2014.
 Kraft seit 1. August 2016.
 12 Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In
 Kraft seit 1. August 2016.
-3
+13 Fassung gemäss RRB vom 18. März 2015 (OS 71, 78; ABl 2015-03-27). In Kraft
+seit 1. August 2017.
 
 10
