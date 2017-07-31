@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "II A/6/1"
 title: "Gesetz über das Personalwesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1801/show_as_json"
+version: "2017-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/1/versions/1938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7320"
 format: "lexwork"
 ---
 
 II A/6/1
 
-Gesetz über das Personalwesen
+Gesetz über das Personalwesen \*
 
-(Personalgesetz)
+(Personalgesetz, PG)
 
-Vom 05.05.2002 (Stand 01.01.2016)
+Vom 05.05.2002 (Stand 01.08.2017)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2002)
 
@@ -33,9 +33,9 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 ###### Art. 3 Personalkommission
 
-<sup>1</sup> Die Personalkommission besteht aus drei Mitgliedern des Regierungsrates sowie dem Ratsschreiber oder der Ratsschreiberin. Das für das Personalwesen zuständige Mitglied des Regierungsrates führt den Vorsitz. Der Leiter oder die Leiterin des Personaldienstes nimmt an den Sitzungen mit beratender Stimme teil.
+<sup>1</sup> Der Regierungsrat regelt die Zusammensetzung der Personalkommission und wählt deren Mitglieder. \*
 
-<sup>2</sup> Die Personalkommission berät den Regierungsrat in Personalfragen und nimmt Stellung zu grundlegenden Personalentscheiden.
+<sup>2</sup> Sie berät den Regierungsrat in Personalangelegenheiten und nimmt Stellung zu wichtigen Personalgeschäften. \*
 
 ###### Art. 4 Mitwirkung der Personalvertretung
 
@@ -47,15 +47,31 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>4</sup> Der Regierungsrat regelt die Einzelheiten wie Wahl, Konstituierung und Zusammenarbeit.
 
-###### Art. 5 Geschützte Arbeitsplätze
+###### Art. 5 Eingliederungsmassnahmen \*
 
-<sup>1</sup> Der Regierungsrat kann geschützte Arbeitsplätze für die berufliche Eingliederung und Wiedereingliederung anbieten. Massnahmen der beruflichen Eingliederung und Wiedereingliederung sind zeitlich befristet.
+<sup>1</sup> Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer angestellten Person fördert der Kanton deren Wiedereingliederung in den Arbeitsprozess. \*
 
-###### Art. 6 Rechtsnatur der Arbeitsverhältnisse
+<sup>2</sup> Die angestellte Person kann im Rahmen ihrer Wiedereingliederung zur Mitwirkung verpflichtet werden. \*
 
-<sup>1</sup> Die Arbeitsverhältnisse beruhen grundsätzlich auf einem im Rahmen der gesetzlichen Bestimmungen abgeschlossenen öffentlich-rechtlichen Arbeitsvertrag.
+<sup>3</sup> Zur Wiedereingliederung von an der Arbeit verhinderten Angestellten oder zur Beschäftigung und Eingliederung von Menschen mit Behinderungen kann der Regierungsrat geschützte Arbeitsplätze schaffen. \*
 
-<sup>2</sup> Privatrechtliche Arbeitsverhältnisse sind zulässig, soweit die Spezialgesetzgebung solche vorsieht. Im Übrigen kann in besonderen Fällen ein privatrechtlicher Arbeitsvertrag abgeschlossen werden, namentlich bei Aushilfspersonal, Lehr- und Praktikumsverhältnissen und befristeten Arbeitsverhältnissen.
+###### Art. 5a \* Anlauf- und Meldestelle
+
+<sup>1</sup> Zur Meldung von Konflikten und Missbräuchen am Arbeitsplatz bezeichnet der Regierungsrat eine unabhängige verwaltungsexterne Anlauf- und Meldestelle.
+
+<sup>2</sup> Er regelt deren Organisation, Aufgaben und Befugnisse sowie die Berichterstattung und legt das Meldeverfahren fest.
+
+<sup>3</sup> Die zur Entgegennahme von Meldungen bezeichneten Personen unterstehen der Geheimhaltungspflicht nach Artikel 26.
+
+<sup>4</sup> Die Meldungen der Angestellten sind vertraulich. Wer in guten Treuen eine Meldung macht, darf deswegen in seiner arbeitsrechtlichen Stellung nicht benachteiligt werden.
+
+###### Art. 6 Rechtsnatur, anwendbares Recht \*
+
+<sup>1</sup> Das Arbeitsverhältnis ist öffentlich-rechtlicher Natur. \*
+
+<sup>2</sup> Soweit das kantonale Recht keine Regelungen enthält, gelten für die Arbeitsverhältnisse die einschlägigen Bestimmungen des Obligationenrechts sinngemäss. \*
+
+<sup>3</sup> Der Regierungsrat kann in begründeten Fällen bestimmte Personalkategorien dem Obligationenrecht ganz oder teilweise unterstellen. \*
 
 ###### Art. 7 \* Zuständigkeit für personalrechtliche Entscheide
 
@@ -67,11 +83,11 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 # 2. Begründung und Dauer der Arbeitsverhältnisse
 
-###### Art. 8 Ausschreibung
+###### Art. 8 Stellenausschreibung \*
 
-<sup>1</sup> Offene Stellen sind öffentlich auszuschreiben.
+<sup>1</sup> Zu besetzende Stellen sind öffentlich auszuschreiben. \*
 
-<sup>2</sup> Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Stelle neu ausgeschrieben oder auf dem Berufungsweg besetzt werden.
+<sup>2</sup> Der Regierungsrat regelt die Ausnahmen von der Ausschreibungspflicht. \*
 
 ###### Art. 9 \* Anstellungsinstanzen
 
@@ -131,23 +147,44 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>1</sup> Der Landrat regelt die Besoldungen der Angestellten.
 
-###### Art. 18 Lohnzahlung bei Arbeitsunfähigkeit
+###### Art. 18 Lohnfortzahlung bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls \*
 
-<sup>1</sup> Können Angestellte infolge Krankheit oder Unfalls ihre Tätigkeit nicht ausüben, so darf während der Dauer eines Jahres kein Gehaltsabzug gemacht werden, sofern nicht grobes Selbstverschulden vorliegt. Bei fortdauernder Arbeitsunfähigkeit nach Ablauf dieses Jahres kann die zuständige Behörde die krankheitsbedingte Pensionierung anordnen.
+<sup>1</sup> Während nachgewiesener Arbeitsunfähigkeit infolge Krankheit oder Unfalls wird der Lohn bis zur Beendigung des Arbeitsverhältnisses, längstens jedoch während 24 Monaten ausgerichtet. \*
 
-<sup>2</sup> Bei befristeten Arbeitsverhältnissen erfolgt die Lohnfortzahlung für einen Viertel der Anstellungsdauer, jedoch längstens bis zum Ablauf der Anstellung.
+<sup>2</sup> Die Lohnfortzahlung beträgt im ersten Jahr der Arbeitsunfähigkeit 100 Prozent, im zweiten Jahr 80 Prozent des zuletzt bezogenen Lohns. \*
 
-###### Art. 19 \* Mutterschaft
+<sup>3</sup> Der Regierungsrat regelt: \*
 
-<sup>1</sup> Bei Mutterschaft erhält die Angestellte grundsätzlich während der Dauer der Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz vom Kanton das volle Gehalt. Der Regierungsrat regelt die Abstufung der vollen Gehaltszahlung nach Massgabe der Anstellungsdauer. Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht an den Kanton, soweit er die volle Gehaltszahlung erbringt.
+- a. die Lohnfortzahlung bei selbstverschuldeter Arbeitsunfähigkeit;
+- b. die Lohnfortzahlung bei Nichtantritt der Stelle infolge Krankheit oder Unfalls;
+- c. die Lohnfortzahlung bei Einstellung oder Kürzung von Versicherungsleistungen;
+- d. die Anrechnung von Leistungen Dritter, insbesondere von Versicherungen.
 
-###### Art. 20 Militärdienst
+<sup>4</sup> Er entscheidet über die Einrichtung einer Krankentaggeldversicherung und legt die Aufteilung der Prämien fest. \*
 
-<sup>1</sup> Während der Rekrutenschule sowie obligatorischen Diensten bis zu fünf Wochen im Jahr erhalten die Angestellten das volle Gehalt. Über Gehaltsansprüche bei anderweitigen Dienstleistungen erlässt der Regierungsrat nähere Bestimmungen. Die Lohnausfallentschädigung geht an den Kanton.
+###### Art. 19 \* Lohnfortzahlung bei Mutterschaft \*
 
-###### Art. 21 Entschädigung bei Stellenaufhebung
+<sup>1</sup> Bei Mutterschaft hat die Angestellte Anspruch auf 16 Wochen bezahlten Urlaub. \*
 
-<sup>1</sup> Werden Stellen aufgehoben und kann den betroffenen Angestellten keine andere Stelle angeboten werden, so erhalten diese nach fünf Dienstjahren eine Entschädigung im Umfang eines Monatslohnes. Ihr Anspruch erhöht sich um einen Monatslohn für je drei weitere Dienstjahre bis zum Maximum von sechs Monatslöhnen bei 20 Dienstjahren.
+<sup>2</sup> Der Lohnfortzahlungsanspruch richtet sich nach dem Beschäftigungsumfang bei Antritt des Mutterschaftsurlaubs. \*
+
+<sup>3</sup> Die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz[^2] geht an den Kanton, soweit er die volle Gehaltszahlung erbringt. \*
+
+###### Art. 19a \* Vaterschaftsurlaub
+
+<sup>1</sup> Bei Geburt eigener Kinder hat der Angestellte Anspruch auf fünf Tage bezahlten Urlaub.
+
+<sup>2</sup> Der Regierungsrat regelt dessen Bezug. Er kann weitere Formen des Vaterschaftsurlaubs vorsehen wie insbesondere einen Anspruch auf Bezug eines unbezahlten Urlaubs oder den Bezug des 13. Monatslohns in Form von bezahltem Urlaub.
+
+###### Art. 20 Lohnfortzahlung bei Militär-, Zivilschutz- und zivilem Ersatzdienst \*
+
+<sup>1</sup> Während des obligatorischen Militär-, Zivilschutz- und zivilen Ersatzdiensts wird der volle Lohn ausgerichtet. \*
+
+<sup>2</sup> Der Regierungsrat regelt die Lohnfortzahlung während der Rekrutenschule und freiwillig geleisteten Diensten. \*
+
+<sup>3</sup> Erwerbsausfallentschädigungen oder sonstige Vergütungen für Dienstleistungen, während denen der Lohn durch den Kanton ausgerichtet wird, fallen an den Kanton. \*
+
+###### Art. 21 \* …
 
 ###### Art. 22 Unfallversicherung
 
@@ -157,11 +194,11 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>1</sup> Der Landrat bestimmt Rechtsform, Aufgabe und Organisation der Einrichtung zur Gewährleistung der beruflichen Vorsorge für die Angestellten.
 
-<sup>2</sup> Die Angestellten sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung[^2] zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum Bezug der Vorsorgeleistungen berechtigt.
+<sup>2</sup> Die Angestellten sind nach Massgabe der Bestimmungen der Vorsorgeeinrichtung[^3] zur Entrichtung der Arbeitnehmerbeiträge verpflichtet und zum Bezug der Vorsorgeleistungen berechtigt.
 
 ###### Art. 24 Ferien und Urlaub; Ausgleich von Mehrarbeit
 
-<sup>1</sup> Der Regierungsrat regelt die Ferien und die Urlaube[^3] sowie den Ausgleich für angeordnete Mehrarbeit von erheblichem Umfang.
+<sup>1</sup> Der Regierungsrat regelt die Ferien und die Urlaube[^4] sowie den Ausgleich für angeordnete Mehrarbeit von erheblichem Umfang.
 
 # 4. Pflichten des Personals
 
@@ -172,19 +209,25 @@ Vom 05.05.2002 (Stand 01.01.2016)
 - a. erfüllt seine Aufgaben rechtmässig, zielgerichtet, wirtschaftlich und zweckmässig und
 - b. bildet sich den Erfordernissen der Stelle entsprechend weiter.
 
-###### Art. 26 \* Amtsgeheimnis
+###### Art. 26 \* Geheimhaltungspflicht \*
 
-<sup>1</sup> Wer im Staatsdienst steht, unterliegt dem Amtsgeheimnis. Artikel 27 des Regierungs- und Verwaltungsorganisationsgesetzes[^4] bzw. Artikel 3b des Gerichtsorganisationsgesetzes gilt sinngemäss
+<sup>1</sup> Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. \*
 
-<sup>2</sup> Der Regierungsrat kann die Entbindung der zur Verwaltung gehörenden Angestellten vom Amtsgeheimnis im Sinne von Artikel 320 Absatz 2 StGB an eine andere als die für personalrechtliche Entscheide zuständige Behörde übertragen. \*
+<sup>2</sup> Die Geheimhaltungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses. \*
 
-###### Art. 27 Nebenberuf, Nebenbeschäftigung und öffentliches Amt
+<sup>3</sup> Der Regierungsrat regelt die Entbindung von der Geheimhaltungspflicht im Rahmen der Mitwirkung von Angestellten in zivil-, straf- und verwaltungsrechtlichen Verfahren und für die Information der Öffentlichkeit. \*
 
-<sup>1</sup> Angestellte mit vollzeitlicher Beschäftigung dürfen weder einen anderen Beruf ausüben noch ein Gewerbe betreiben.
+<sup>4</sup> Von der Geheimhaltungspflicht ausgenommen sind Meldungen an die Anlauf- und Meldestelle nach Artikel 5a sowie spezialgesetzliche Anzeige- und Meldepflichten. \*
 
-<sup>2</sup> Die Ausübung einer bezahlten Nebenbeschäftigung und die Annahme eines öffentlichen Amtes durch Angestellte mit vollzeitlicher Beschäftigung bedürfen der Bewilligung durch die zuständige Behörde. Die Bewilligung wird verweigert, wenn durch die Nebenbeschäftigung oder die Annahme des öffentlichen Amtes die Berufsausübung voraussichtlich nachteilig beeinflusst wird.
+###### Art. 27 Nebenbeschäftigung, öffentliche Ämter \*
 
-<sup>3</sup> Erteilte Bewilligungen können in begründeten Fällen wieder entzogen werden.
+<sup>1</sup> Die Angestellten haben Nebenbeschäftigungen oder die Ausübung von öffentlichen Ämtern dem Kanton vorgängig zu melden. \*
+
+<sup>2</sup> Der Regierungsrat legt die Ausnahmen von der Meldepflicht fest und bezeichnet die bewilligungspflichtigen Nebenbeschäftigungen und öffentlichen Ämter. \*
+
+<sup>3</sup> Erweist sich die Nebenbeschäftigung oder die Ausübung eines öffentlichen Amtes als mit der Anstellung beim Kanton unvereinbar, ist die Bewilligung zu verweigern oder zu widerrufen. \*
+
+<sup>4</sup> Der Regierungsrat regelt die Tätigkeiten von Angestellten in Behörden, Kommissionen oder anderen Institutionen, an denen der Kanton beteiligt oder interessiert ist, insbesondere die Beanspruchung von Arbeitszeit und die Verwendung von Vergütungen. \*
 
 ###### Art. 28 Unvereinbarkeit mit dem Landratsamt
 
@@ -197,7 +240,8 @@ Vom 05.05.2002 (Stand 01.01.2016)
 - e. \* die Mitglieder der Leitungen von ausgegliederten Verwaltungseinheiten und von selbstständigen Aufgabenträgern des kantonalen öffentlichen Rechts;
 - f. \* die Mitglieder der Schulleitungen kantonaler Schulen;
 - g. \* die ordentlichen Staats- und Jugendanwältinnen und -anwälte;
-- h. \* die ordentlichen Gerichtsschreiberinnen und -schreiber.
+- h. \* die ordentlichen Gerichtsschreiberinnen und -schreiber;
+- i. \* die ständigen Mitglieder der Kindes- und Erwachsenenschutzbehörde.
 
 ###### Art. 29 Arbeitszeit
 
@@ -230,17 +274,11 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>1</sup> Bestehen Anhaltspunkte, dass Pflichten verletzt worden sind, kann die zuständige Behörde zur Klärung des Sachverhalts eine Administrativuntersuchung einleiten.
 
-###### Art. 36 Vorsorgliche Massnahmen
-
-<sup>1</sup> Die zuständige Behörde trifft die notwendigen vorsorglichen Massnahmen, wenn der geordnete Vollzug der Aufgaben gefährdet ist.
-
-<sup>2</sup> Ist der Vollzug von Aufgaben durch Gründe gefährdet, die in der angestellten Person liegen, so kann die zuständige Behörde insbesondere das Arbeitsverhältnis mit der Person vorläufig einstellen oder sie versetzen sowie den Lohn und weitere Leistungen kürzen oder streichen.
-
-<sup>3</sup> Erweisen sich vorsorgliche Massnahmen als ungerechtfertigt, so werden die betroffenen Angestellten wieder in ihre Rechte eingesetzt. Zurückbehaltene Beträge auf Lohn oder auf weitere Leistungen werden ausbezahlt.
+###### Art. 36 \* …
 
 # 5. Beendigung der Arbeitsverhältnisse
 
-###### Art. 37 Beendigungsarten
+###### Art. 37 Beendigungsarten, Freistellung \*
 
 <sup>1</sup> Das Arbeitsverhältnis endet durch:
 
@@ -250,23 +288,21 @@ Vom 05.05.2002 (Stand 01.01.2016)
 - d. Beendigung in gegenseitigem Einvernehmen;
 - e. Beendigung aus wichtigen Gründen;
 - f. disziplinarische Entlassung von auf die Amtsdauer gewählten Angestellten;
-- g. Beendigung infolge krankheitsbedingter Pensionierung (Art. 18 Abs. 1);
-- h. Altersrücktritt;
-- i. Versetzung in den Ruhestand;
-- k. Beendigung infolge Erreichen des AHV-Alters;
+- g. \* …
+- h. \* Erreichen der Altersgrenze;
+- i. \* vorzeitige Pensionierung;
+- k. \* …
 - l. Tod.
 
-###### Art. 38 Form
+<sup>2</sup> Über eine allfällige volle oder teilweise Freistellung bei Beendigung des Arbeitsverhältnisses entscheidet die zuständige Behörde. \*
 
-<sup>1</sup> Das Arbeitsverhältnis endet formlos durch Ablauf der befristeten Anstellung und durch Tod. Für die übrigen Beendigungen bedarf es einer schriftlichen Mitteilung oder Vereinbarung.
-
-<sup>2</sup> Beendigungen seitens des Kantons sind zu begründen. Beendigungen seitens der Angestellten müssen begründet werden, wenn es um die Auflösung des Arbeitsverhältnisses aus wichtigen Gründen (Art. 42) geht sowie wenn der Kanton für eine anderweitige Beendigung eine Begründung verlangt.
+###### Art. 38 \* …
 
 ###### Art. 39 Ordentliche Kündigung
 
 <sup>1</sup> Die Arbeitsverhältnisse können beidseitig unter Einhaltung der gesetzlichen oder vereinbarten Fristen und Termine aufgelöst werden.
 
-<sup>2</sup> Kündigungen seitens des Kantons müssen durch einen sachlichen Grund gerechtfertigt sein.
+<sup>2</sup> Die Kündigung durch den Kanton setzt einen sachlich hinreichenden Grund voraus. \*
 
 <sup>3</sup> Die Bestimmungen des Schweizerischen Obligationenrechts über den Schutz bei Kündigung zur Unzeit gelten sinngemäss.
 
@@ -290,7 +326,7 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>1</sup> Im gegenseitigen Einvernehmen kann das Arbeitsverhältnis jederzeit aufgelöst werden.
 
-<sup>2</sup> Allfällige Entschädigungen an die Angestellten dürfen höchstens der Entschädigung bei ungerechtfertigter Beendigung des Arbeitsverhältnisses entsprechen.
+<sup>2</sup> … \*
 
 ###### Art. 42 Beendigung aus wichtigen Gründen
 
@@ -298,40 +334,37 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>2</sup> Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein die Fortsetzung des Arbeitsverhältnisses bis zum nächstmöglichen ordentlichen Beendigungstermin nicht zumutbar ist.
 
-###### Art. 43 Altersrücktritt
+###### Art. 43–44 \* …
 
-<sup>1</sup> Angestellte können sich ab Erreichen des 60. Altersjahres vorzeitig, unter Einhaltung einer sechsmonatigen Kündigungsfrist, pensionieren lassen. \*
+###### Art. 45 Erreichen Altersgrenze, aufgeschobene Pensionierung \*
 
-<sup>2</sup> … \*
+<sup>1</sup> Das Arbeitsverhältnis endet ohne Kündigung auf das Ende des Monats, in welchem die angestellte Person das 65. Altersjahr vollendet. \*
 
-<sup>3</sup> Bei vorzeitiger Pensionierung kann in finanziellen Härtefällen: \*
+<sup>2</sup> Nach Erreichen der Altersgrenze ist eine zu befristende Weiterbeschäftigung möglich, sofern eine solche im Interesse des Kantons liegt, höchstens jedoch bis zum Ende des Monats, in welchem die angestellte Person das 70. Altersjahr vollendet. \*
 
-- a. \* die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung durch entgangene Prämienzahlungen mittels Einlage des Kantons in die Pensionskasse ganz oder teilweise ausgeglichen werden;
-- b. \* bis zur Erreichung des ordentlichen gesetzlichen AHV-Alters eine Übergangsrente im Umfang von 80 Prozent der maximalen einfachen AHV-Altersrente bezahlt werden. Bei Teilzeitbeschäftigung vermindert sich die Rente anteilsmässig.
+<sup>3</sup> Der Regierungsrat kann für besondere Arbeitsverhältnisse abweichende Termine festlegen. \*
 
-<sup>4</sup> Die in Absatz 3 aufgeführten Leistungen werden gekürzt, soweit das Gesamteinkommen aufgrund von Ansprüchen gegenüber Dritten oder aus einem Ersatzerwerb zusammen mit Leistungen aus Renten und Vorsorge mehr als 90 Prozent des früheren Einkommens beträgt. \*
+###### Art. 45a \* Vorzeitige Alterspensionierung
 
-###### Art. 44 Versetzung in den Ruhestand
+<sup>1</sup> Angestellte können sich, unter Einhaltung einer sechsmonatigen Kündigungsfrist, ab dem vollendeten 60. Altersjahr vorzeitig pensionieren lassen.
 
-<sup>1</sup> Wenn sachliche Gründe es erfordern, können Angestellte ausnahmsweise ab dem 60. Altersjahr unter Einhaltung einer sechsmonatigen Kündigungsfrist in den Ruhestand versetzt werden.
+<sup>2</sup> Die vorzeitige Pensionierung kann durch den Kanton angeordnet werden, wenn sachlich hinreichende Gründe vorliegen.
 
-<sup>2</sup> Die während der Zeitdauer des vorzeitigen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung durch entgangene Prämienzahlungen wird mittels Einlage des Kantons in die Pensionskasse ausgeglichen. \*
+<sup>3</sup> Der Kanton kann vorzeitige Pensionierungen finanziell unterstützen. Der Regierungsrat legt die entsprechenden Leistungen fest.
 
-<sup>3</sup> In finanziellen Härtefällen kann eine Rente gemäss Artikel 43 Absatz 3 Buchstabe b gewährt werden. \*
+###### Art. 45b \* Pensionierung aus gesundheitlichen Gründen
 
-###### Art. 45 Beendigung infolge Erreichen des AHV-Alters
+<sup>1</sup> Das Arbeitsverhältnis endet ohne Kündigung im Umfang des Invaliditätsgrads.
 
-<sup>1</sup> Das Arbeitsverhältnis endet mit dem Erreichen des ordentlichen gesetzlichen AHV-Alters.
+###### Art. 46 \* …
 
-###### Art. 46 Folgen einer ungerechtfertigten Beendigung des Arbeitsverhältnisses
+###### Art. 46a \* Besondere Beendigungsfolgen
 
-<sup>1</sup> Wird die Beendigung eines Arbeitsverhältnisses im Beschwerdeverfahren aufgehoben, so bietet der Kanton der betroffenen Person die bisherige, oder wenn dies nicht möglich ist, eine andere zumutbare Arbeit an.
+<sup>1</sup> Wird ein Arbeitsverhältnis aufgrund einer Aufhebung oder Anpassung der Stelle an geänderte organisatorische, betriebliche oder wirtschaftliche Gegebenheiten aufgelöst, ohne dass der angestellten Person eine andere zumutbare Stelle angeboten werden kann, wird eine Abfindung von höchstens zwölf Monatslöhnen ausgerichtet. Der Regierungsrat legt die Höhe in Abhängigkeit zum Lebens- und Dienstalter, allfälliger Unterstützungspflichten und der aktuellen Lage auf dem Arbeitsmarkt fest.
 
-<sup>2</sup> Erfolgt weder die Fortsetzung des bisherigen noch die Begründung eines andern Arbeitsverhältnisses beim Kanton, ohne dass dies von der betroffenen Person zu vertreten ist, so hat diese Anspruch auf Entschädigung. Die Entschädigung bemisst sich nach den besonderen Umständen und beträgt höchstens ein Jahresgehalt.
+<sup>2</sup> Wird im Rahmen der Beendigung eines Arbeitsverhältnisses im gegenseitigen Einvernehmen eine sofortige Auflösung vereinbart, ohne dass ein wichtiger Grund für eine Auflösung vorliegt, so kann eine Austrittsentschädigung ausgerichtet werden. Sie darf maximal die Höhe des Lohns betragen, der bis zur Beendigung des Arbeitsverhältnisses unter Einhaltung der Kündigungsfrist geschuldet wäre.
 
-<sup>3</sup> Bei ungerechtfertigter fristloser Entlassung besteht überdies Anspruch auf Ersatz dessen, was Angestellte verdient hätten, wenn das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist oder durch Ablauf der bestimmten Vertragszeit beendigt worden wäre. Die Angestellten müssen sich dabei anrechnen lassen, was sie infolge Beendigung des Arbeitsverhältnisses erspart haben und was sie durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen haben.
-
-<sup>4</sup> Bei ungerechtfertigter Versetzung in den Ruhestand wird anstelle einer Entschädigung gemäss Absatz 2 zusätzlich zur allfälligen Rente gemäss Artikel 43 Absatz 2 die während der Zeitdauer des vorzeitigen und ordentlichen Altersrücktritts entstehende Schmälerung der Vorsorgeleistung im Rahmen der entgangenen Prämienzahlungen durch eine Einlage des Kantons in die Pensionskasse ausgeglichen.
+<sup>3</sup> Die Entschädigung bei einer angeordneten vorzeitigen Pensionierung ohne sachlich hinreichenden Grund richtet sich nach Artikel 55a Absatz 1 Buchstabe a und Absatz 2.
 
 # 6. Auf die Amtsdauer gewähltes Personal
 
@@ -357,27 +390,48 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>2</sup> Disziplinarbehörden sind die jeweiligen zuständigen Behörden gemäss Artikel 7. Sie erstatten dem Landrat Bericht über Versetzungen ins provisorische Arbeitsverhältnis und Entlassungen von durch die Landsgemeinde oder dem Landrat gewähltem Personal. \*
 
+<sup>3</sup> Die Entschädigung bei einer ungerechtfertigten disziplinarischen Entlassung und der Lohnfortzahlungsanspruch richten sich nach Artikel 55a Absatz 1 Buchstaben a und b sowie Absatz 2. \*
+
 ###### Art. 51 Übrige Bestimmungen
 
 <sup>1</sup> Im Übrigen gelten für das auf die Amtsdauer gewählte Personal die Bestimmungen gemäss diesem Gesetz und den zugehörigen Ausführungsbestimmungen.
 
-# 7. Datenschutz
+# 7. Bearbeitung von Personendaten \*
 
-###### Art. 52 Bearbeitung von Personendaten
+###### Art. 52 Personendaten von Angestellten und Bewerbenden \*
 
-<sup>1</sup> Der Arbeitgeber bearbeitet die für die Personal- und Lohnbewirtschaftung notwendigen Personendaten.
+<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Stellen dürfen Personendaten und besonders schützenswerte Personendaten bearbeiten, soweit diese für die Durchführung des Arbeitsverhältnisses geeignet und notwendig sind. \*
 
-###### Art. 53 Einsichtsrecht der Angestellten
+<sup>2</sup> Im Hinblick auf die Besetzung einer Stelle dürfen die zuständigen Stellen Personendaten beschaffen und verwenden, soweit diese für die Beurteilung der Eignung, der Leistung und des Verhaltens für das Arbeitsverhältnis geeignet und notwendig sind. \*
 
-<sup>1</sup> Angestellte haben das Recht auf Einsicht in alle sie betreffenden Personendaten.
+###### Art. 53 Elektronische Datenbewirtschaftung \*
 
-<sup>2</sup> Sie können verlangen, dass unrichtige Daten berichtigt oder durch eine kurze Gegendarstellung beziehungsweise einen Vermerk über die bestrittene Richtigkeit ergänzt werden.
+<sup>1</sup> Der Kanton betreibt Personalinformationssysteme. Sie dienen der Erfüllung der Aufgaben nach diesem Gesetz und seiner Ausführungsbestimmungen. \*
 
-###### Art. 54 Übrige Bestimmungen
+<sup>2</sup> Als Betreiber der Personalinformationssysteme ist der zentrale Personaldienst verantwortlich für die Einhaltung der datenschutzrechtlichen Vorgaben. Er entscheidet über die datenschutzrechtlichen Ansprüche der Betroffenen. \*
 
-<sup>1</sup> Im Übrigen gelten die Bestimmungen der Datenschutzgesetzgebung[^8].
+<sup>3</sup> Der Regierungsrat regelt die Zugriffs- und Bearbeitungsrechte. \*
+
+###### Art. 54 Bekanntgabe von Personendaten \*
+
+<sup>1</sup> Personendaten von Angestellten dürfen bekannt gegeben werden: \*
+
+- a. \* wenn eine gesetzliche Grundlage es erlaubt oder wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfänger notwendig ist;
+- b. \* wenn die betroffene Person im Einzelfall eingewilligt hat;
+- c. \* für den Staatskalender, Behördenverzeichnisse und ähnliche Publikationen;
+- d. \* an die vorgesetzte Organisationseinheit, wenn diese die Daten im Rahmen ihrer Aufsichtstätigkeit benötigt.
+
+<sup>2</sup> Der zentrale Personaldienst kann vorgesetzten Personen Personendaten von Angestellten, die sie zur Durchführung des Arbeitsverhältnisses benötigen, im Rahmen eines Abrufverfahrens zugänglich machen. \*
 
 # 8. Rechtsschutz- und Ausführungsbestimmungen
+
+###### Art. 54a \* Vorsorgliche Massnahmen
+
+<sup>1</sup> Angestellte können versetzt oder unter Einstellung der Lohnzahlungen im Arbeitsverhältnis eingestellt werden, wenn:
+
+- a. genügend Hinweise auf das Vorliegen eines wichtigen Grunds für die Auflösung eines Arbeitsverhältnisses oder für die disziplinarische Entlassung bestehen;
+- b. wegen eines Verbrechens oder Vergehens ein Strafverfahren eingeleitet worden ist;
+- c. zwingende öffentliche Interessen es erfordern.
 
 ###### Art. 55 Verfahren bei Streitigkeiten; Rechtsschutz
 
@@ -385,9 +439,23 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>2</sup> Kommt keine Einigung zu Stande, so erlässt die zuständige Behörde eine Verfügung. In dringenden Fällen kann ohne vorgängigen Einigungsversuch verfügt werden.
 
-<sup>3</sup> Beschwerden gegen vorsorgliche Massnahmen gemäss Artikel 36 und gegen Beendigungen von Arbeitsverhältnissen aus wichtigen Gründen gemäss Artikel 42 kommt nur aufschiebende Wirkung zu, sofern dies die Beschwerdeinstanz anordnet.
+<sup>3</sup> Beschwerden gegen vorsorgliche Massnahmen gemäss Artikel 54a und gegen durch den Kanton ausgesprochene ordentliche Kündigungen, Kündigungen aus wichtigem Grund, angeordnete vorzeitige Pensionierungen oder disziplinarische Entlassungen von auf Amtsdauer gewählten Angestellten haben nur aufschiebende Wirkung, sofern dies die Beschwerdeinstanz von Amtes wegen oder auf Antrag anordnet. \*
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^9]
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen und Entscheide gestützt auf dieses Gesetz und seine Ausführungsbestimmungen nach dem Verwaltungsrechtspflegegesetz.[^8]
+
+###### Art. 55a \* Beschwerdeentscheid bei Kündigungen
+
+<sup>1</sup> Heisst die Beschwerdeinstanz die Beschwerde gegen eine durch den Kanton ausgesprochene Kündigung gut, so kann sie:
+
+- a. der angestellten Person eine Entschädigung zusprechen, wenn die Kündigung ohne sachlich hinreichende Gründe oder ohne wichtige Gründe ausgesprochen wurde, sich als missbräuchlich nach Artikel 336 Obligationenrecht erweist oder Verfahrensvorschriften verletzt worden sind;
+- b. die Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder des befristeten Arbeitsvertrags anordnen, wenn wichtige Gründe fehlen;
+- c. das Arbeitsverhältnis bis zum Ablauf der ordentlichen Kündigungsfrist erstrecken, wenn Vorschriften über den zeitlichen Kündigungsschutz verletzt worden sind.
+
+<sup>2</sup> Die Entschädigung nach Absatz 1 Buchstabe a beträgt höchstens zwölf Monatslöhne. Die Beschwerdeinstanz setzt sie unter Berücksichtigung sämtlicher Umstände fest.
+
+<sup>3</sup> Anstelle der Entschädigung nach Absatz 1 Buchstabe a kann der Kanton der angestellten Person die bisherige oder eine andere zumutbare Stelle anbieten.
+
+<sup>4</sup> An die Lohnzahlungen nach Absatz 1 Buchstabe b hat sich die angestellte Person anrechnen zu lassen, was sie infolge Beendigung des Arbeitsverhältnisses erspart und durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen hat.
 
 ###### Art. 56 Ausführungsbestimmungen und -vereinbarungen
 
@@ -399,9 +467,7 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 # 9. Schluss- und Übergangsbestimmungen
 
-###### Art. 57 Ergänzende Bestimmungen
-
-<sup>1</sup> Soweit in der Personalgesetzgebung keine eigene Regelung enthalten ist, sind die Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
+###### Art. 57 \* …
 
 ###### Art. 58 Übergangsbestimmungen
 
@@ -413,6 +479,12 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 <sup>4</sup> Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
 
+###### Art. 58a \* Übergangsbestimmung zu den Änderungen vom 1. Mai 2016
+
+<sup>1</sup> Für streitige personalrechtliche Verfahren, welche bei Inkrafttreten dieser Änderungen rechtshängig sind, findet das bisherige Recht bis zum rechtskräftigen Abschluss des Verfahrens Anwendung.
+
+<sup>2</sup> Im Übrigen gelten die Änderungen für alle bestehenden Anstellungsverhältnisse ab Inkrafttreten.
+
 ###### Art. 59 Vollzug
 
 <sup>1</sup> Der Regierungsrat bzw. die Verwaltungskommission der Gerichte ist mit dem Vollzug beauftragt.
@@ -423,7 +495,7 @@ Vom 05.05.2002 (Stand 01.01.2016)
 
 ###### Art. 61 Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^10]
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:[^9]
 
 ###### Art. 62 Inkrafttreten
 
@@ -468,24 +540,147 @@ SBE VIII/4 238
 | 03.05.2015 | 01.01.2016 | Art. 43 Abs. 4 | geändert | SBE 2015 34 |
 | 03.05.2015 | 01.01.2016 | Art. 44 Abs. 2 | geändert | SBE 2015 34 |
 | 03.05.2015 | 01.01.2016 | Art. 44 Abs. 3 | eingefügt | SBE 2015 34 |
+| 01.05.2016 | 01.08.2017 | Erlasstitel | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 3 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 3 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 5 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 5 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 5 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 5 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 5a | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 6 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 6 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 6 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 6 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 8 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 8 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 8 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 18 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 18 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 18 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 18 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 18 Abs. 4 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 19 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 19 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 19 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 19 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 19a | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 20 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 20 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 20 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 20 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 21 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 26 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 26 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 26 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 26 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 26 Abs. 4 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 27 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 27 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 27 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 27 Abs. 3 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 27 Abs. 4 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 28 Abs. 1, h. | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 28 Abs. 1, i. | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 36 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 37 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 37 Abs. 1, g. | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 37 Abs. 1, h. | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 37 Abs. 1, i. | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 37 Abs. 1, k. | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 37 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 38 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 39 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 41 Abs. 2 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 43 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 44 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 45 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 45 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 45 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 45 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 45a | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 45b | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 46 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 46a | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 50 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Titel 7. | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 52 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 52 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 52 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 53 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 53 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 53 Abs. 2 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 53 Abs. 3 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 | Sachüberschrift geänd. | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 Abs. 1 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 Abs. 1, a. | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 Abs. 1, b. | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 Abs. 1, c. | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 Abs. 1, d. | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54 Abs. 2 | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 54a | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 55 Abs. 3 | geändert | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 55a | eingefügt | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 57 | aufgehoben | SBE 2017 11 |
+| 01.05.2016 | 01.08.2017 | Art. 58a | eingefügt | SBE 2017 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2002 | 01.07.2002 | Erstfassung | SBE VIII/4 238 |
+| Erlasstitel | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 3 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 3 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 5 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 5 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 5 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 5 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 5a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 6 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 6 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 6 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 6 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 7 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 7 Abs. 1, a. | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 7 Abs. 1, c. | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
+| Art. 8 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 8 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 8 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 9 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
 | Art. 9 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 399 |
 | Art. 11\* Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 12 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
 | Art. 14 Abs. 2 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 399 |
+| Art. 18 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 18 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 18 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 18 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 18 Abs. 4 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 19 | 01.05.2005 | 01.07.2005 | totalrevidiert | SBE IX/4 215 |
+| Art. 19 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 19 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 19 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 19 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 19a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 20 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 20 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 20 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 20 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 21 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 23 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 215 |
 | Art. 26 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
+| Art. 26 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 26 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
 | Art. 26 Abs. 2 | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 26 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 26 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 26 Abs. 4 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 27 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 27 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 27 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 27 Abs. 3 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 27 Abs. 4 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 28 Abs. 1 | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
 | Art. 28 Abs. 1, a. | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
 | Art. 28 Abs. 1, b. | 05.05.2013 | 25.06.2014 | geändert | SBE 2013 19 |
@@ -495,25 +690,67 @@ SBE VIII/4 238
 | Art. 28 Abs. 1, f. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
 | Art. 28 Abs. 1, g. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
 | Art. 28 Abs. 1, h. | 05.05.2013 | 25.06.2014 | eingefügt | SBE 2013 19 |
+| Art. 28 Abs. 1, h. | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 28 Abs. 1, i. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 33 | 02.05.2004 | 07.05.2006 | totalrevidiert | SBE IX/2 122 |
+| Art. 36 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 37 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 37 Abs. 1, g. | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 37 Abs. 1, h. | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 37 Abs. 1, i. | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 37 Abs. 1, k. | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 37 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 38 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 39 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 41 Abs. 2 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 43 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 43 Abs. 1 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
 | Art. 43 Abs. 2 | 03.05.2015 | 01.01.2016 | aufgehoben | SBE 2015 34 |
 | Art. 43 Abs. 3 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
 | Art. 43 Abs. 3, a. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
 | Art. 43 Abs. 3, b. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
 | Art. 43 Abs. 4 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
+| Art. 44 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
 | Art. 44 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 34 |
 | Art. 44 Abs. 3 | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 34 |
+| Art. 45 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 45 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 45 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 45 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 45a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 45b | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 46 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 46a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 50 Abs. 2 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
+| Art. 50 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Titel 7. | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 52 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 52 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 52 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 53 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 53 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 53 Abs. 2 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 53 Abs. 3 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 54 | 01.05.2016 | 01.08.2017 | Sachüberschrift geänd. | SBE 2017 11 |
+| Art. 54 Abs. 1 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 54 Abs. 1, a. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 54 Abs. 1, b. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 54 Abs. 1, c. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 54 Abs. 1, d. | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 54 Abs. 2 | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 54a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
+| Art. 55 Abs. 3 | 01.05.2016 | 01.08.2017 | geändert | SBE 2017 11 |
+| Art. 55a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 | Art. 56 Abs. 1 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 122 |
+| Art. 57 | 01.05.2016 | 01.08.2017 | aufgehoben | SBE 2017 11 |
+| Art. 58a | 01.05.2016 | 01.08.2017 | eingefügt | SBE 2017 11 |
 
 [^1]: GS III A/2
-[^2]: GS II D/2/1
-[^3]: GS II A/6/6
-[^4]: GS II A/3/2
+[^2]: SR 834.1
+[^3]: GS II D/2/1
+[^4]: GS II A/6/6
 [^5]: GS II F/2
 [^6]: GS I A/1/1
 [^7]: GS II A/2/3
-[^8]: GS I F
-[^9]: GS III G/1
-[^10]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^8]: GS III G/1
+[^9]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
