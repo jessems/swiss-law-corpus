@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.120"
 title: "Dekret über die Mittelschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/1084/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.120/versions/2404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Mittelschulen
 
 (Mittelschuldekret)
 
-Vom 20.10.2009 (Stand 01.08.2011)
+Vom 20.10.2009 (Stand 01.08.2017)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 4 Aufnahme
 
-<sup>1</sup> Für die Aufnahme in die erste Klasse müssen die Schülerinnen und Schüler über eine Vorbildung verfügen, wie sie von der vierten Klasse der aargauischen Bezirksschule oder der entsprechenden Stufe einer anderen gleichwertigen Schule vermittelt wird. In die erste Klasse der Handels-, Informatik- und Fachmittelschule können auch gut qualifizierte Sekundarschülerinnen und Sekundarschüler aufgenommen werden.
+<sup>1</sup> Für die Aufnahme in die erste Klasse müssen die Schülerinnen und Schüler über eine Vorbildung verfügen, wie sie von der letzten Klasse der aargauischen Bezirksschule oder der entsprechenden Stufe einer anderen gleichwertigen Schule vermittelt wird. In die erste Klasse der Handels-, Informatik- und Fachmittelschule können auch gut qualifizierte Sekundarschülerinnen und Sekundarschüler aufgenommen werden. \*
 
 <sup>2</sup> Für die Aufnahme in höhere Klassen ist die entsprechende Vorbildung nötig.
 
@@ -63,11 +63,7 @@ beschliesst:
 
 <sup>1</sup> Das Departement Bildung, Kultur und Sport kann Schülerinnen und Schüler aus schulorganisatorischen Gründen einer anderen als der gewünschten Mittelschule zuteilen.
 
-###### § 6 Unentgeltlichkeit des Unterrichts; Schulgeld für Ausserkantonale
-
-<sup>1</sup> Für Schülerinnen und Schüler mit Aufenthalt im Kanton ist der Unterricht unentgeltlich. Vorbehalten bleiben spezielle Auslagen, namentlich für die Anschaffung von Unterrichtsmaterialien und für die Teilnahme an Exkursionen.
-
-<sup>2</sup> Schülerinnen und Schüler mit ausserkantonalem Wohnsitz zahlen in der Regel ein Schulgeld, dessen Höhe vom Regierungsrat festgelegt wird. Vorbehalten bleiben interkantonale Schulgeldabkommen.
+###### § 6 \* …
 
 ###### § 7 Hochbegabtenförderung
 
@@ -246,15 +242,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat legt das Ausbildungsangebot fest.
 
-###### § 41 Kostenbeteiligung
-
-<sup>1</sup> Schülerinnen und Schüler bezahlen ein vom Regierungsrat auf maximal Fr. 1'000.– pro Semester festgelegtes persönliches Studiengeld.
-
-<sup>2</sup> Ausserkantonale Schülerinnen und Schüler bezahlen ein zusätzliches Studiengeld, wenn nicht ihr Wohnsitzkanton beziehungsweise Wohnsitzstaat für sie Lastenausgleichszahlungen leistet oder aargauische Schülerinnen und Schüler bei der Erhebung von Studiengeldern gleich wie die eigenen Schülerinnen und Schüler behandelt. Vorbehalten bleiben internationale Verträge. Der Regierungsrat legt das zusätzliche Studiengeld nach Massgabe der Lastenausgleichszahlungen fest.
-
-<sup>3</sup> Schülerinnen und Schüler haben die Auslagen für Unterrichtsmaterialien, Exkursionen und dergleichen zu bezahlen.
-
-<sup>4</sup> In sozialen Härtefällen kann das Departement Bildung, Kultur und Sport das Studiengeld sowie die Auslagen ganz oder teilweise erlassen.
+###### § 41 \* …
 
 ###### § 42 Lehrmittel
 
@@ -359,13 +347,19 @@ i.V. Ommerli
 | 01.03.2011 | 01.08.2011 | § 17 Abs. 1 | geändert | 2011/3-18 |
 | 01.03.2011 | 01.07.2011 | § 49 | aufgehoben | 2011/3-18 |
 | 01.03.2011 | 01.08.2011 | § 51 Abs. 3 | eingefügt | 2011/3-18 |
+| 13.09.2016 | 01.08.2017 | § 4 Abs. 1 | geändert | 2017/5-08 |
+| 13.09.2016 | 01.08.2017 | § 6 | aufgehoben | 2017/5-08 |
+| 13.09.2016 | 01.08.2017 | § 41 | aufgehoben | 2017/5-08 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.10.2009 | 01.08.2010 | Erstfassung | 2010 S. 61 |
+| § 4 Abs. 1 | 13.09.2016 | 01.08.2017 | geändert | 2017/5-08 |
+| § 6 | 13.09.2016 | 01.08.2017 | aufgehoben | 2017/5-08 |
 | § 17 Abs. 1 | 01.03.2011 | 01.08.2011 | geändert | 2011/3-18 |
+| § 41 | 13.09.2016 | 01.08.2017 | aufgehoben | 2017/5-08 |
 | § 49 | 01.03.2011 | 01.07.2011 | aufgehoben | 2011/3-18 |
 | § 51 Abs. 3 | 01.03.2011 | 01.08.2011 | eingefügt | 2011/3-18 |
 
