@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "405"
 title: "Verordnung zum Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/53937/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/53938/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10137"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 405
 Verordnung
 zum Gesetz über die Volksschulbildung
 (Volksschulbildungsverordnung, VBV)
-vom 16. Dezember 2008 (Stand 1. August 2016)
+vom 16. Dezember 2008 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 37 und 62 Absatz 6 des Gesetzes über die Volksschulbildung vom
@@ -583,13 +583,58 @@ noch nicht über eine stufen- und fachgemässe Ausbildung verfügen, falls keine
 Die Dienststelle Volksschulbildung kann die Unterrichtstätigkeit von Lehrpersonen
 ohne stufen- oder fachgemässe Ausbildung im Einzelfall befristen oder verbieten.
 
-§ 23 *
-
-…
-
 10
 
 Nr. 405
+
+§ 22a *
+
+Berufliche Weiterbildung
+Der Kanton sorgt für ein ausreichendes und geeignetes Weiterbildungsangebot. Die
+Dienststelle Volksschulbildung kann bestimmte Angebote für obligatorisch erklären.
+1
+
+2
+
+Die Schulleitung legt nach Absprache mit der Lehrperson Art und Umfang ihrer Weiterbildung fest.
+
+§ 22b *
+1
+
+Finanzierung
+Die Gemeinden finanzieren die schulinterne Weiterbildung ihrer Schulen.
+
+2
+
+Der Kanton beteiligt sich an den Kosten der schulinternen Weiterbildung. Für die Berechnung und die Auszahlung der Kantonsbeiträge ist die Dienststelle Volksschulbildung
+zuständig.
+3
+
+Der Kanton übernimmt vorbehältlich von Absatz 4 die Kosten von Weiterbildungsangeboten an der Pädagogischen Hochschule Luzern.
+4
+
+Die Pädagogische Hochschule Luzern erhebt bei den Kursteilnehmerinnen und Kursteilnehmern einen Kursgeldbeitrag. Sie legt dessen Höhe je nach Art, Dauer und Umfang des Kurses im Rahmen von 7 bis 20 Franken pro Kursstunde und Teilnehmer oder
+Teilnehmerin fest.
+
+§ 22c *
+
+Stellvertretungskosten, Besoldung und Rückerstattung
+Die Dienststelle Volksschulbildung bezeichnet die Weiterbildungsangebote, bei deren
+Besuch die Stellvertretungskosten durch den Kanton übernommen werden.
+1
+
+2
+
+Lehrpersonen, die während ihrer Unterrichtszeit an einer Weiterbildung gemäss Absatz 1 teilnehmen, sind im Umfang ihres Unterrichtspensums besoldet.
+3
+
+Lehrpersonen, die drei und mehr Unterrichtswochen für ihre Weiterbildung beanspruchen, können vom Kanton verpflichtet werden, die Kurs- und die Stellvertretungskosten
+anteilsmässig zurückzuzahlen, wenn sie innerhalb von drei Jahren nach Kursbesuch aus
+dem luzernischen Schuldienst ausscheiden.
+
+§ 23 *
+
+…
 
 6 Qualitätsmanagement
 § 23a *
@@ -597,6 +642,10 @@ Nr. 405
 Elemente des Qualitätsmanagements
 Das Qualitätskonzept umfasst die Elemente Qualitätsgruppen, Selbstbeurteilung, Beurteilungs- und Fördergespräch, interne Evaluation sowie Weiterbildung.
 1
+
+Nr. 405
+
+11
 
 2
 
@@ -643,10 +692,6 @@ Die Kantonsbeiträge werden gestützt auf die gesamten Betriebskosten der drei l
 verfügbaren Jahre von der Dienststelle Volksschulbildung jährlich neu berechnet.
 1
 
-Nr. 405
-
-11
-
 2
 
 Für die Berechnung der Kantonsbeiträge ist die Anzahl Lernender am 1. September des
@@ -658,6 +703,10 @@ Kantonsbeiträge
 Die Kantonsbeiträge werden an die Wohnortsgemeinden der Lernenden, welche eine
 öffentliche Schule besuchen, ausgerichtet.
 1
+
+12
+
+Nr. 405
 
 2
 
@@ -721,21 +770,21 @@ und sollen durchschnittlich einen Viertel der Kosten decken.
 
 …
 
-12
-
-Nr. 405
-
 § 30
 1
+2
 
 Beiträge an private Anbieterinnen
 Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
 
-2
-
 Die jährlichen Kantonsbeiträge an Privatschulen betragen pro Lernende und Lernenden *
 a.
 der Kindergartenstufe höchstens 600 Franken,
+
+Nr. 405
+
+13
+
 b.
 der Primarstufe höchstens 800 Franken,
 c.
@@ -777,12 +826,6 @@ Die Vorgaben gemäss den §§ 3c, 3d und 3e gelten ab Sekundarschuljahrgang
 Der halbjährliche Eintritt nach § 3a Absatz 3 ist möglich, sobald die Gemeinde den
 zweijährigen Kindergarten eingeführt hat. *
 
-4
-
-SRL Nr. 40
-
-Nr. 405
-
 § 34
 
 Aufhebung eines Erlasses
@@ -792,14 +835,13 @@ Die Verordnung zum Gesetz über die Volksschulbildung (Volksschulbildungsverordn
 § 35
 1
 
+4
 5
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
-
+SRL Nr. 40
 G 1999 369 (SRL Nr. 405)
-
-13
 
 14
 
@@ -839,6 +881,9 @@ Erlass
 § 18 Abs. 3
 § 21 Abs. 1
 § 21 Abs. 1
+§ 22a
+§ 22b
+§ 22c
 § 23
 § 23a
 § 24 Abs. 1
@@ -891,6 +936,9 @@ Beschlussdatum
 04.12.2012
 24.05.2011
 24.05.2016
+14.02.2017
+14.02.2017
+14.02.2017
 24.05.2016
 29.09.2009
 24.05.2016
@@ -943,6 +991,9 @@ Inkrafttreten
 01.01.2013
 01.08.2011
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2016
 01.01.2010
 01.08.2016
@@ -995,6 +1046,9 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -1047,6 +1101,9 @@ G 2016 83
 G 2012 353
 G 2011 162
 G 2016 83
+G 2017-037
+G 2017-037
+G 2017-037
 G 2016 83
 G 2009 283
 G 2016 83
@@ -1122,6 +1179,9 @@ Beschlussdatum
 24.05.2016
 24.05.2016
 24.05.2016
+14.02.2017
+14.02.2017
+14.02.2017
 
 Inkrafttreten
 01.01.2009
@@ -1174,6 +1234,9 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
@@ -1226,6 +1289,9 @@ Erlass
 § 25 Abs. 4
 § 28a
 § 29
+§ 22a
+§ 22b
+§ 22c
 
 Änderung
 Erstfassung
@@ -1278,6 +1344,9 @@ geändert
 geändert
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 Fundstelle G
 G 2008 478
@@ -1330,3 +1399,6 @@ G 2016 83
 G 2016 83
 G 2016 83
 G 2016 83
+G 2017-037
+G 2017-037
+G 2017-037
