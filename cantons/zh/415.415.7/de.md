@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.7"
 title: "Rahmenverordnung für die zweisprachigen Double Degree Masterstudiengänge der Rechtswissenschaftlichen Fakultät der Universität Zürich und der ausländische n Partnerfakultäten"
 lang: "de"
-version: "2014-12-01"
-source: "https://zh.odat.ch/cc/415.415.7-087.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/415.415.7-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23667"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -527,7 +527,7 @@ Die Graduate School of Law at Doshisha University führt als Partnerfakultät ge
 
 Die Rechtswissenschaftliche Fakultät der Universität Zürich hat mit der Partnerfakultät Graduate School of Law at Doshisha University folgende Vereinbarung gemäss § 2 Abs. 4 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
 
-Agreement on a collaborative program leading to the Double Degrees awarded by the University of Zurich and Doshisha University vom 22. April 2014
+Agreement on a collaborative program leading to the Double Degrees awarded by the University of Zurich and Doshisha University vom 22. April 2014.
 
 ## 3. Akademischer Grad
 
@@ -555,7 +555,7 @@ Die Faculteit Rechtsgeleerdheid van de KU Leuven führt als Partnerfakultät gem
 
 Die Rechtswissenschaftliche Fakultät der Universität Zürich hat mit der Partnerfakultät Faculteit Rechtsgeleerdheid van de KU Leuven folgende Vereinbarung gemäss § 2 Abs. 4 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
 
-Vereinbarung über die Zusammenarbeit zwischen der Faculteit Rechtsgeleerdheid van de KU Leuven sowie der Rechtswissenschaftlichen Fakultät der Universität vom 18. Juni 2014
+Vereinbarung über die Zusammenarbeit zwischen der Faculteit Rechtsgeleerdheid van de KU Leuven sowie der Rechtswissenschaftlichen Fakultät der Universität vom 18. Juni 2014.
 
 ## 3. Akademischer Grad
 
@@ -567,8 +567,31 @@ Gestützt auf § 2 Abs. 4 dieser Rahmenverordnung gelten folgende Bestimmungen i
 
 Von Studierenden der KU Leuven kann der Double Degree Masterstudiengang in Abweichung von § 3 Abs. 2 und 3 dieser Rahmenverordnung nur mit dem Schwerpunkt General Studies und gemäss Vorgaben in den Anhängen der Studienordnungen abgelegt werden.
 
+## Anhang 8:[^6] University of Amsterdam, Amsterdam Law School
+
+(§ 1; § 2 Abs. 4, § 25 Abs. 1)
+
+## 1. Partnerfakultät der Rechtswissenschaftlichen Fakultät der Universität Zürich
+
+Die University of Amsterdam, Amsterdam Law School, führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree Masterstudiengang mit der Rechtswissenschaftlichen Fakultät der Universität Zürich durch.
+
+## 2. Vereinbarung
+
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat mit der Partnerfakultät University of Amsterdam, Amsterdam Law School, folgende Vereinbarung gemäss § 2 Abs. 4 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
+
+Agreement on the Cooperation between the University of Amsterdam, Amsterdam Law School, and the University of Zurich, Faculty of Law, vom 1. Juni 2017.
+
+## 3. Akademischer Grad
+
+Die University of Amsterdam, Amsterdam Law School, verleiht gestützt auf § 24 Abs. 1 dieser Rahmenverordnung für einen erfolgreich absolvierten Double Degree Masterstudiengang den akademischen Grad «Master of Laws (LLM)» der University of Amsterdam.
+
+## 4. Besondere Regelungen
+
+Für den Double Degree Masterstudiengang bestehen keine besonderen Regelungen gestützt auf § 2 Abs. 4 dieser Rahmenverordnung.
+
 [^1]: OS 69, 155; Begründung siehe ABl 2014-02-07.
 [^2]: Inkrafttreten: 1. Mai 2014.
 [^3]: LS 415.11.
 [^4]: LS 175.2.
 [^5]: Eingefügt durch URB vom 25. August 2014 (OS 69, 390; ABl 2014-09-05). In Kraft seit 1. Dezember 2014.
+[^6]: Eingefügt durch URB vom 17. Mai 2017 (OS 72, 394; ABl 2017-06-02). In Kraft seit 1. August 2017.
