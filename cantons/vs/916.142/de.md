@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2209/show_as_json"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/2321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Rebbau und den Wein
 
 (VRW)
 
-vom 17.03.2004 (Stand 01.01.2017)
+vom 17.03.2004 (Stand 01.08.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -1201,6 +1201,10 @@ beschliesst:
 
 <sup>3</sup> Alle vorgängig der DVSV übertragenen Aufgaben, die per Gesetzesänderung vom 1. Januar 2017 an die Dienststelle übertragen werden, werden für den Jahrgang 2017 sowie die vorangegangenen Jahrgänge noch von der DVSV ausgeführt. \*
 
+<sup>4</sup> Der Fendant AOC Wallis hergestellt aus Traubengut des Jahrgangs 2017 darf insgesamt bis höchstens 10 Prozent mit Schweizer AOC Weinen, welche aus der Rebsorte Chasselas stammen, verschnitten werden, sofern dieser ohne Verwendung von Eichenspännen hergestellt und nicht mit Traubenmost, konzentriertem Traubenmost, rektifiziertem Traubenmostkontentrat oder ähnlichen Erzeugnissen gesüsst worden ist. \*
+
+<sup>5</sup> Die Walliser AOC Weine, welche mehrheitlich aus den Rebsorten Pinot noir oder Gamay stammen und aus Traubengut des Jahrgangs 2017 hergestellt sind, dürfen insgesamt bis höchstens 10 Prozent mit Schweizer AOC Weinen gleicher Farbe verschnitten werden, sofern diese ohne Verwendung von Eichenspännen hergestellt und nicht mit Traubenmost, konzentriertem Traubenmost, rektifiziertem Traubenmostkontentrat oder ähnlichen Erzeugnissen gesüsst worden sind. \*
+
 ###### Art. 115 Aufhebungen
 
 <sup>1</sup> Sind aufgehoben:
@@ -1481,6 +1485,8 @@ CSW BO/Abl. 15/2004
 | 27.04.2016 | 01.01.2017 | Art. 113a | eingefügt | BO/Abl. 19/2016 |
 | 27.04.2016 | 01.01.2017 | Art. 113b | eingefügt | BO/Abl. 19/2016 |
 | 27.04.2016 | 01.01.2017 | Art. 114 Abs. 3 | geändert | BO/Abl. 19/2016 |
+| 09.08.2017 | 01.08.2017 | Art. 114 Abs. 4 | eingefügt | BO/Abl. 34/2017 |
+| 09.08.2017 | 01.08.2017 | Art. 114 Abs. 5 | eingefügt | BO/Abl. 34/2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1743,3 +1749,5 @@ CSW BO/Abl. 15/2004
 | Art. 113a | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 113b | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 114 Abs. 3 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
+| Art. 114 Abs. 4 | 09.08.2017 | 01.08.2017 | eingefügt | BO/Abl. 34/2017 |
+| Art. 114 Abs. 5 | 09.08.2017 | 01.08.2017 | eingefügt | BO/Abl. 34/2017 |
