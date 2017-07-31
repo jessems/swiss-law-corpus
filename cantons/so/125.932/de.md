@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.932"
 title: "Geschäftsreglement des kantonalen Steuergerichts"
 lang: "de"
-version: "2005-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.932/versions/3675/show_as_json"
+version: "2017-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.932/versions/4636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16112"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement des kantonalen Steuergerichts
 
-Vom 09.05.2005 (Stand 01.08.2005)
+Vom 09.05.2005 (Stand 01.08.2017)
 
 Das Kantonale Steuergericht
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Er stellt die Anträge für den Einsatz von Aushilfen.
 
-<sup>3</sup> Er entscheidet alle Angelegenheiten, so weit die Zuständigkeit nicht anderweitig geregelt ist.
+<sup>3</sup> Er entscheidet alle Angelegenheiten, soweit die Zuständigkeit nicht anderweitig geregelt ist. Bei wichtigen Angelegenheiten holt er die Meinung des Gesamtgerichts ein.\*
 
 ###### § 4 Sekretär
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 8 Replik und weiterer Schriftenwechsel
 
-<sup>1</sup> Nach Eingang der Vernehmlassung wird dem Rekurrenten oder Beschwerdeührer Gelegenheit zur Replik gegeben. Davon kann abgesehen werden, wenn seine Begehren als offensichtlich begründet erscheinen.
+<sup>1</sup> Nach Eingang der Vernehmlassung wird dem Rekurrenten und Beschwerdeführer Gelegenheit zur Replik gegeben. Davon kann abgesehen werden, wenn seine Begehren als offensichtlich begründet erscheinen.\*
 
 <sup>2</sup> Im Übrigen entscheidet nach Eingang der Vernehmlassung der Präsident oder auf seinen Antrag das Gericht darüber,
 
@@ -102,7 +102,7 @@ beschliesst:
 
 <sup>1</sup> Nach Schluss des Schriftenwechsels legt der Präsident Verfahren, bei welchen die tatbeständliche und rechtliche Lage genügend abgeklärt ist, dem Gericht zum Entscheid vor. Er kann vorgängig eine Aktenzirkulation anordnen.
 
-<sup>2</sup> In allen übrigen Fällen bestimmt der Präsident ein Mitglied oder einen Ersatzrichter des Gerichts als Referenten. Er bestimmt gleichzeitig, ob der Antrag des Referenten schriftlich vorzulegen sei. Der Präsident kann auch selber Referate übernehmen.
+<sup>2</sup> In allen übrigen Fällen bestimmt der Präsident ein Mitglied oder einen Ersatzrichter des Gerichts als Referenten. Der Präsident kann auch selber Referate übernehmen.\*
 
 <sup>3</sup> Wenn der Referent weitere Beweiserhebungen beantragt, entscheidet über deren Anordnung der Präsident, bei Meinungsverschiedenheiten das Gericht.
 
@@ -114,9 +114,17 @@ beschliesst:
 
 ###### § 11 Sitzungen und Traktanden
 
-<sup>1</sup> Der Präsident setzt die Sitzungstage und die Traktandenliste für die Sitzungen fest. Er entscheidet über die Beiziehung von Ersatzrichtern.
+<sup>1</sup> Der Präsident setzt die Sitzungstage und die Traktandenliste für die Sitzungen fest. Er bestimmt über die Zusammensetzung des Spruchkörpers und entscheidet über die Beiziehung von Ersatzrichtern.\*
 
 <sup>2</sup> Die Sitzungen sind nicht öffentlich.
+
+###### § 11<sup>bis</sup>\* Besetzung des Steuergerichts
+
+<sup>1</sup> Das Steuergericht tagt in der Regel in Dreierbesetzung, zur Beurteilung grundsätzlicher Rechtsfragen in Fünferbesetzung.
+
+<sup>2</sup> Für eine Fünferbesetzung werden die ordentlichen Richter aufgeboten, bei Verhinderung die Ersatzrichter.
+
+<sup>3</sup> Der Referent kann eine Fünferbesetzung beantragen. Der Entscheid darüber liegt beim Präsidenten.
 
 ###### § 12 Beratung und Abstimmung
 
@@ -130,17 +138,17 @@ beschliesst:
 
 <sup>3</sup> Bei mehreren streitigen Positionen ist über jede einzelne Position in dieser Art abzustimmen.
 
-<sup>4</sup> Die Mitglieder haben sich an jeder Abstimmung zu beteiligen. Bei Stimmengleichheit gibt der Präsident den Stichentscheid.
+<sup>4</sup> Die Mitglieder haben sich an jeder Abstimmung zu beteiligen.\*
 
 <sup>5</sup> Der Sekretär hat beratende Stimme.
 
-###### § 13 Zirkulationsbeschlüsse
+###### § 13 Zirkulationsentscheide und -beschlüsse\*
 
-<sup>1</sup> Auf Antrag des Präsidenten kann das Gericht auf dem Zirkulationsweg Beschlüsse fassen.
+<sup>1</sup> Auf Antrag des Präsidenten kann das Gericht auf dem Zirkulationsweg Entscheide und Beschlüsse fassen.\*
 
-<sup>2</sup> Grundlage eines Zirkulationsbeschlusses ist ein schriftlicher und begründeter Antrag, dem sämtliche Mitglieder schriftlich beigestimmt haben.
+<sup>2</sup> Grundlage eines Zirkulationsbeschlusses ist ein schriftlicher und begründeter Antrag, dem sämtliche Mitglieder schriftlich zugestimmt haben.\*
 
-<sup>3</sup> Wird dem Antrag nicht einstimmig beigepflichtet, ist das Geschäft an einer Sitzung zu behandeln und zu entscheiden.
+<sup>3</sup> Wird dem Antrag nicht einstimmig zugestimmt, ist das Geschäft an einer Sitzung zu behandeln und zu entscheiden.\*
 
 ###### § 14 Urteil
 
@@ -191,9 +199,11 @@ beschliesst:
 
 <sup>2</sup> Das Sekretariat legt für jedes Verfahren ein Protokoll an. Darin werden die Verfahrensvorgänge, die Beweisverfügungen, der Aktenumlauf und das Dispositiv des Entscheides eingetragen.
 
-###### § 21 Mitteilungen
+###### § 21 Mitteilungen, verfahrensleitende Verfügungen\*
 
 <sup>1</sup> Das Sekretariat gibt vom Eingang jedes Rekurses und jeder Beschwerde und von der Einreichung eines Rechtsmittels gegen den Entscheid des Steuergerichts der zuständigen Bezugsbehörde und den beteiligten Einwohnergemeinden Kenntnis.
+
+<sup>2</sup> Der Leiter oder die Leiterin der Kanzlei verfasst und unterzeichnet erste Instruktionsverfügungen sowie weitere Instruktions- und Beweisverfügungen nach Anordnung des Präsidenten oder des Sekretärs.\*
 
 ###### § 22 Weitere Sekretariatsarbeiten
 
@@ -207,11 +217,13 @@ beschliesst:
 
 <sup>1</sup> Das Steuergericht erstattet der Gerichtsverwaltungskommission zuhanden des Kantonsrates jährlich Bericht über seine Tätigkeit (§ 112 GO). Im Bericht werden die erledigten und die hängigen Geschäfte statistisch dargestellt.
 
-<sup>2</sup> Der Sekretär entwirft den Bericht und legt ihn dem Gericht im Laufe des ersten Vierteljahres zur Beratung und Beschlussfassung vor.
+<sup>2</sup> Der Sekretär entwirft den Bericht und legt ihn dem Gericht im Laufe des ersten Vierteljahres zur Beschlussfassung vor.\*
 
-###### § 24 Publikation grundsätzlicher Entscheide
+###### § 24 Publikation grundsätzlicher Entscheide, weiterer Urteile\*
 
 <sup>1</sup> Das Steuergericht lässt jährlich grundsätzliche Entscheide publizieren.
+
+<sup>2</sup> Das Steuergericht publiziert weitere ausgewählte, rechtskräftige Urteile.\*
 
 ###### § 25 Bibliothek
 
@@ -219,7 +231,7 @@ beschliesst:
 
 <sup>2</sup> Die Bibliothek dient in erster Linie dem Steuergericht. Sie steht daneben auch andern solothurnischen Gerichten und den Rechtsdiensten der kantonalen Verwaltung zur Verfügung.
 
-<sup>3</sup> Den solothurnischen Anwälten und weitern Personen, die ein berufliches oder wissenschaftliches Interesse bekunden, steht die Bibliothek insoweit zur Verfügung, als es die Bedürfnisse der Benützer gemäss Absatz 2 zulassen.
+<sup>3</sup> Den solothurnischen Anwälten und weiteren Personen, die ein berufliches oder wissenschaftliches Interesse bekunden, steht die Bibliothek insoweit zur Verfügung, als es die Bedürfnisse der Benützer gemäss Absatz 2 zulassen.\*
 
 # 5. Finanzkompetenzen
 
@@ -229,7 +241,7 @@ beschliesst:
 
 <sup>2</sup> Der Sekretär ist zuständig für Ausgaben im Zusammenhang mit dem Ankauf von Material und Büchern für das Steuergericht.
 
-<sup>3</sup> Für alle übrigen Ausgaben des Steuergerichts ist der Präsident zuständig, so weit das übergeordnete Recht die Zuständigkeit nicht anderweitig regelt.
+<sup>3</sup> Für alle übrigen Ausgaben des Steuergerichts ist der Präsident zuständig, soweit das übergeordnete Recht die Zuständigkeit nicht anderweitig regelt.\*
 
 # 6. Information
 
@@ -260,12 +272,46 @@ GS 100, 145
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.05.2005 | 01.08.2005 | Erlass | Erstfassung | GS 100, 145 |
+| 12.06.2017 | 01.08.2017 | § 3 Abs. 3 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 8 Abs. 1 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 9 Abs. 2 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 11 Abs. 1 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 11<sup>bis</sup> | eingefügt | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 12 Abs. 4 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 13 | Sachüberschrift geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 13 Abs. 1 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 13 Abs. 2 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 13 Abs. 3 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 21 | Sachüberschrift geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 21 Abs. 2 | eingefügt | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 23 Abs. 2 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 24 | Sachüberschrift geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 24 Abs. 2 | eingefügt | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 25 Abs. 3 | geändert | GS 2017, 31 |
+| 12.06.2017 | 01.08.2017 | § 26 Abs. 3 | geändert | GS 2017, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2005 | 01.08.2005 | Erstfassung | GS 100, 145 |
+| § 3 Abs. 3 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 8 Abs. 1 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 9 Abs. 2 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 11 Abs. 1 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 11<sup>bis</sup> | 12.06.2017 | 01.08.2017 | eingefügt | GS 2017, 31 |
+| § 12 Abs. 4 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 13 | 12.06.2017 | 01.08.2017 | Sachüberschrift geändert | GS 2017, 31 |
+| § 13 Abs. 1 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 13 Abs. 2 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 13 Abs. 3 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 21 | 12.06.2017 | 01.08.2017 | Sachüberschrift geändert | GS 2017, 31 |
+| § 21 Abs. 2 | 12.06.2017 | 01.08.2017 | eingefügt | GS 2017, 31 |
+| § 23 Abs. 2 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 24 | 12.06.2017 | 01.08.2017 | Sachüberschrift geändert | GS 2017, 31 |
+| § 24 Abs. 2 | 12.06.2017 | 01.08.2017 | eingefügt | GS 2017, 31 |
+| § 25 Abs. 3 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
+| § 26 Abs. 3 | 12.06.2017 | 01.08.2017 | geändert | GS 2017, 31 |
 
 [^1]: BGS 125.12.
 [^2]: BGS 124.111.
