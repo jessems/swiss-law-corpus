@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111.1"
 title: "Direktionsverordnung über die Jagd"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/100414/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/100422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19590"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur la chasse (ODCh)
-du 27.03.2003 (état au 01.05.2017)
+du 27.03.2003 (état au 01.08.2017)
 
 La Direction de l'économie publique du canton de Berne,
 vu l'article 36 de l'ordonnance sur la chasse du 26 février 2003 (OCh) 1)
@@ -24,8 +24,7 @@ arrête:
 1 Catégories d'animaux pouvant être chassés
 Art. 1
 1
-Le tir de chamois avec la patente A peut être autorisé pour les catégories
-suivantes:
+Le tir de chamois avec la patente A peut être autorisé pour les catégories suivantes:
 a
 b
 c
@@ -79,8 +78,7 @@ RSB 922.111
 
 5
 
-La Direction de l'économie publique peut décider d'autres charges par la
-fixation des contingents annuels de chasse.
+La Direction de l'économie publique peut décider d'autres charges par la fixation des contingents annuels de chasse.
 
 2 Délivrance d'autorisations de chasse
 Art. 2
@@ -91,9 +89,7 @@ et au plus tard jusqu'au 15 août auprès de l'Inspection de la chasse au moyen
 du formulaire officiel.
 2
 
-La personne qui demande pour la première fois une patente joint au
-formulaire l'attestation qui prouve qu'elle a passé avec succès l'examen de
-chasse.
+La personne qui demande pour la première fois une patente joint au formulaire l'attestation qui prouve qu'elle a passé avec succès l'examen de chasse.
 3
 
 Le domicile au sens des prescriptions sur la chasse se détermine d'après le
@@ -104,10 +100,8 @@ Il y a lieu d'indiquer dans la demande de patentes supplémentaires les zones
 de gestion du gibier préférées.
 5
 
-Après traitement de toutes les demandes de patentes, les patentes
-supplémentaires encore disponibles et non délivrées peuvent être
-commandées auprès de l'Inspection de la chasse au plus tard dix jours avant la
-fin de la chasse.
+Après traitement de toutes les demandes de patentes, les patentes supplémentaires encore disponibles et non délivrées peuvent être commandées auprès de l'Inspection de la chasse au plus tard dix jours avant la fin de la
+chasse.
 Art. 3
 Délivrance de patentes supplémentaires
 1
@@ -116,8 +110,7 @@ gibier et des catégories d'animaux déterminées.
 2
 
 Lorsque la demande probable de patentes supplémentaires dépasse l'offre,
-l'Inspection de la chasse peut procéder à la délivrance selon les critères
-suivants:
+l'Inspection de la chasse peut procéder à la délivrance selon les critères suivants:
 a
 b
 c
@@ -126,8 +119,7 @@ d'abord une seule patente supplémentaire par patente A ou B,
 ordre d'arrivée des commandes,
 critères particuliers, fixés dans la planification annuelle de la chasse.
 3
-Pour pouvoir satisfaire la demande de patentes supplémentaires dans
-certaines zones de gestion du gibier sans restrictions au sens de l'alinéa 2, le
+Pour pouvoir satisfaire la demande de patentes supplémentaires dans certaines zones de gestion du gibier sans restrictions au sens de l'alinéa 2, le
 nombre fixé de patentes supplémentaires peut être dépassé de 30 pour cent
 au plus.
 
@@ -151,9 +143,8 @@ L'organisation chargée de la délivrance des cartes d'invitation désigne les
 points de délivrance
 4
 
-Elle est habilitée à exiger, pour la délivrance des cartes d'invitation, un
-supplément de dix francs au maximum à titre d'indemnisation de ses propres
-frais administratifs.
+Elle est habilitée à exiger, pour la délivrance des cartes d'invitation, un supplément de dix francs au maximum à titre d'indemnisation de ses propres frais
+administratifs.
 
 3 Exercice de la chasse
 3.1 Affût de nuit
@@ -167,9 +158,7 @@ autant que le droit de chasse ait été accordé pour ces espèces.
 2
 
 L'affût de nuit ne peut s'exercer par période de pleine lune qu'en deux postes
-d'affût, pour autant que ceux-ci aient été annoncés au ou à la garde-faune
-localement compétent(e) jusqu'à 18 heures avant le premier affût de nuit
-possible.
+d'affût, pour autant que ceux-ci aient été annoncés au ou à la garde-faune lo calement compétent(e) jusqu'à 18 heures avant le premier affût de nuit possible.
 3
 
 Pendant la période de pleine lune, il est permis de changer au maximum l'un
@@ -190,8 +179,7 @@ Art. 6
 Chiens de chasse
 1
 Sont autorisées en tant que races de chiens de chasse les races réparties
-entre les groupes suivants selon la définition de la Fédération Cynologique
-Internationale (FCI):
+entre les groupes suivants selon la définition de la Fédération Cynologique Internationale (FCI):
 a
 b
 c
@@ -225,10 +213,8 @@ L'Inspection de la chasse édicte des directives complémentaires.
 Art. 7
 Utilisation et présence de chiens de chasse
 1
-L’utilisation de chiens de chasse est permise seulement si les conditions
-générales suivantes sont respectées, sous réserve des restrictions
-supplémentaires qui s’appliquent à la chasse au terrier selon l’article 16a,
-alinéa 1, lettres b et c OCh: *
+L’utilisation de chiens de chasse est permise seulement si les conditions générales suivantes sont respectées, sous réserve des restrictions supplémentaires qui s’appliquent à la chasse au terrier selon l’article 16a, alinéa 1, lettres
+b et c OCh: *
 a
 
 Chaque chasseur ou chasseuse a le droit d’utiliser au maximum deux
@@ -253,8 +239,7 @@ a
 b*
 
 la chasse avec les patentes A (chamois) et C (cerfs),
-la chasse avec la patente de base et la patente D (sanglier) durant la
-période du 2 août au 30 septembre, s'il ne s'agit pas d'un chien rapporteur
+la chasse avec la patente de base et la patente D (sanglier) durant la période du 2 août au 30 septembre, s'il ne s'agit pas d'un chien rapporteur
 ayant réussi un examen pour rapporter le gibier tombé après le tir, quelle
 que soit sa race,
 c * la chasse à la sauvagine avec la patente E, s'il ne s'agit pas d'un chien
@@ -264,23 +249,19 @@ pour la chasse avec la patente E,
 e * la chasse en février, excepté pour l’utilisation de chiens rapporteurs ayant
 réussi un examen pour rapporter le gibier tombé après le tir.
 4
-Il est permis d'emmener des chiens de chasse et d'utiliser un chien de
-recherche au sang pendant toute la période de chasse ainsi que pour toutes
-les sortes de chasses.
+Il est permis d'emmener des chiens de chasse et d'utiliser un chien de recherche au sang pendant toute la période de chasse ainsi que pour toutes les
+sortes de chasses.
 Art. 8
 
 Reprise de chiens de chasse dans des zones caractérisées par
 une interdiction de chasser
 1
 Les chiens de chasse qui poursuivent un gibier au-delà des limites d'une zone
-caractérisée par une interdiction de chasser ne peuvent être repris qu'à
-condition que l'arme soit préalablement déposée.
+caractérisée par une interdiction de chasser ne peuvent être repris qu'à condition que l'arme soit préalablement déposée.
 Art. 9
 Dressage de jeunes chiens de chasse
 1
-Le dressage de jeunes chiens de chasse est permis uniquement les jours
-ouvrables du mois de septembre avec l'autorisation du ou de la garde-faune
-localement compétent(e).
+Le dressage de jeunes chiens de chasse est permis uniquement les jours ouvrables du mois de septembre avec l'autorisation du ou de la garde-faune localement compétent(e).
 2
 
 L'autorisation fixe la région, la date, la durée et les conditions de l'utilisation
@@ -361,8 +342,7 @@ utilisées que pour le coup de grâce à courte distance.
 Art. 12
 Cartouches à grenaille
 1
-Le choix du diamètre de la grenaille en fonction des différentes espèces de
-gibier se fait selon les principes de l'éthique de la chasse.
+Le choix du diamètre de la grenaille en fonction des différentes espèces de gibier se fait selon les principes de l'éthique de la chasse.
 2
 
 L'emploi de grenailles d'un diamètre supérieur à 4 1/2 mm est interdit.
@@ -391,8 +371,7 @@ Groupes de chasse, invités et tiers
 1
 La chasse peut être exercée en groupe comme suit:
 du 1er septembre à fin novembre: au maximum cinq personnes autorisées
-à chasser; au maximum deux personnes supplémentaires peuvent
-participer activement à la chasse
+à chasser; au maximum deux personnes supplémentaires peuvent participer activement à la chasse
 1. * si elles sont titulaires d'une carte d'invitation,
 2. * si elles remplissent les conditions personnelles pour l'obtention d'une
 autorisation de chasse sans disposer d'une patente de base valable,
@@ -400,10 +379,9 @@ ou
 3. * s'il s'agit de candidats chasseurs;
 b * du 1er décembre à fin février: nombre illimité de personnes autorisées à
 chasser; pour chaque groupe de cinq personnes autorisées à chasser, au
-maximum deux personnes supplémentaires titulaires d'une carte
-d'invitation ou candidats chasseurs peuvent participer activement à la
-chasse, tandis qu'une troisième personne peut être engagée en tant que
-traqueur ou traqueuse.
+maximum deux personnes supplémentaires titulaires d'une carte d'invitation ou candidats chasseurs peuvent participer activement à la chasse,
+tandis qu'une troisième personne peut être engagée en tant que traqueur
+ou traqueuse.
 2
 Dans le cadre d'un groupe, il est permis de tirer des chevreuils sur le droit de
 chasse d'un autre membre du groupe.
@@ -417,8 +395,7 @@ causés par la faune sauvage. *
 4
 
 Si une personne qui conduit un chien prend part à des activités de recherche
-dans le cadre de l'organisation de recherche officielle, le contingent de
-chevreuils qu'elle aurait dû tirer revient à son groupe. *
+dans le cadre de l'organisation de recherche officielle, le contingent de chevreuils qu'elle aurait dû tirer revient à son groupe. *
 Art. 15
 Chasses en société
 1
@@ -448,44 +425,37 @@ Le gibier sur lequel il a été tiré sera recherché en temps voulu et d'après
 us et coutumes de la chasse.
 2
 
-Si les mammifères tirés n'ont pas été atteints mortellement, la personne
-autorisée à chasser a l'obligation de marquer, immédiatement après le tir et de
-façon claire, le lieu où elle se trouvait lors du tir ainsi que l'emplacement du
-gibier et la direction de fuite de ce dernier. En cas d'affût de nuit sur
-carnassiers, ces mesures peuvent également n'être prises que lors de
-l'interruption de la chasse.
+Si les mammifères tirés n'ont pas été atteints mortellement, la personne autorisée à chasser a l'obligation de marquer, immédiatement après le tir et de façon claire, le lieu où elle se trouvait lors du tir ainsi que l'emplacement du gibier
+et la direction de fuite de ce dernier. En cas d'affût de nuit sur carnassiers, ces
+mesures peuvent également n'être prises que lors de l'interruption de la
+chasse.
 3
 
 Le gibier ongulé sur lequel il a été tiré doit être recherché avec un chien ayant
 réussi un examen au sang. En cas d'erreur de tir manifeste, le ou la gardefaune peut dispenser le chasseur ou la chasseuse de cette obligation. *
 3a
 
-La sauvagine sur laquelle il a été tiré doit être recherchée avec un chien
-rapporteur ayant réussi un examen. *
+La sauvagine sur laquelle il a été tiré doit être recherchée avec un chien rapporteur ayant réussi un examen. *
 4
 
 Les recherches infructueuses de mammifères et de sauvagine doivent être
 annoncées au ou à la garde-faune le jour même du tir. *
 5
 
-Si l'ongulé recherché et annoncé réglementairement est retrouvé mort
-ultérieurement, il est renoncé à la remise de la marque à gibier.
+Si l'ongulé recherché et annoncé réglementairement est retrouvé mort ultérieurement, il est renoncé à la remise de la marque à gibier.
 Art. 17
 Contrôle des animaux tirés, marquage
 1
 Les informations exigées pour tous les animaux tirés doivent être inscrites au
-stylo à bille dans le carnet de contrôle avant la prise de possession, et
-l'exactitude de l'inscription doit être confirmée par la signature.
+stylo à bille dans le carnet de contrôle avant la prise de possession, et l'exactitude de l'inscription doit être confirmée par la signature.
 2
 
 Conformément aux prescriptions, les chevreuils et les chamois tirés doivent
 être munis sur le lieu du tir d'une marque à gibier valable. Au moment de fixer
-la marque à gibier, il faut indiquer le jour et le mois du tir en détachant les
-languettes dûment annotées.
+la marque à gibier, il faut indiquer le jour et le mois du tir en détachant les lan guettes dûment annotées.
 3
 
-Le carnet de contrôle personnel, signé et muni de toutes les inscriptions
-requises, doit être envoyé à l’Inspection de la chasse au plus tard jusqu’au 10
+Le carnet de contrôle personnel, signé et muni de toutes les inscriptions requises, doit être envoyé à l’Inspection de la chasse au plus tard jusqu’au 10
 mars. *
 
 9
@@ -496,20 +466,17 @@ Art. 18
 Obligation de présenter les animaux tirés
 1
 Les cerfs nobles, ainsi que les chamois, chevreuils ou sangliers qui n'ont pas
-été tirés dans la catégorie prescrite, de même que les femelles tirées en
-lactation au sens de l'article 11 OCh1) , doivent être annoncés au ou à la gardefaune dans les 24 heures et présentés au point de contrôle (garde-faune ou
+été tirés dans la catégorie prescrite, de même que les femelles tirées en lactation au sens de l'article 11 OCh1) , doivent être annoncés au ou à la gardefaune dans les 24 heures et présentés au point de contrôle (garde-faune ou
 surveillant volontaire de la chasse ou surveillante volontaire de la chasse).
 2
 
 Les animaux doivent être présentés entièrement vidés, sans les poumons, le
-cœur ni le foie. Il est interdit de procéder à toute autre intervention sur la
-dépouille de l'animal.
+cœur ni le foie. Il est interdit de procéder à toute autre intervention sur la dé pouille de l'animal.
 Art. 19
 Animaux inutilisables, remplacement de marques à gibier
 1
-Les animaux morts à la suite d'une chute, inutilisables, malades, blessés,
-déchiquetés par des chiens de chasse ou illicitement tirés doivent être inscrits
-sur le carnet de contrôle de la personne autorisée à chasser et pourvus d'une
+Les animaux morts à la suite d'une chute, inutilisables, malades, blessés, déchiquetés par des chiens de chasse ou illicitement tirés doivent être inscrits sur
+le carnet de contrôle de la personne autorisée à chasser et pourvus d'une
 marque à gibier.
 2
 
@@ -519,8 +486,7 @@ de contrôle. *
 4 Emoluments pour tirs d'assainissement
 Art. 20
 1
-Les émoluments suivants sont perçus pour les tirs d'assainissement de
-bouquetins:
+Les émoluments suivants sont perçus pour les tirs d'assainissement de bouquetins:
 a
 b
 c
@@ -541,8 +507,7 @@ CHF 450
 Emolument de tir pour boucs III, 11 ans ou plus:
 CHF 500
 2
-Les émoluments suivants sont perçus pour les tirs d'assainissement de
-chamois dans des zones de protection de la faune sauvage:
+Les émoluments suivants sont perçus pour les tirs d'assainissement de chamois dans des zones de protection de la faune sauvage:
 a
 b
 c
@@ -578,41 +543,38 @@ La présente ordonnance de Direction entre en vigueur le 1 er juin 2003.
 T1 Disposition transitoire de la modification du 17.09.2009 *
 Art. T1-1 *
 1
-Les chiens de chasse qui ont déjà atteint l’âge de trois ans révolus au 1 er
-décembre 2009 ne sont pas tenus de remplir la condition visée à l’article 7,
-alinéa 1, lettre b.
+Les chiens de chasse qui ont déjà atteint l’âge de trois ans révolus au 1 er décembre 2009 ne sont pas tenus de remplir la condition visée à l’article 7, alinéa
+1, lettre b.
 
 A1 Annexe 1 à l'article 21
 Art. A1-1
 
-Zones caractérisées par une interdiction complète de chasser (art.
-15, al. 1, lit. b OCh1))
+Zones du Mittelland bernois caractérisées par une interdiction
+complète de chasser (art. 15, al. 1, lit. b OCh 1)) *
 1
 Passage à faune d'Islerenhölzli (route T10 entre Ins et Gampelen)
-a
+a*
 b
 
-CN 1:25 000, feuillets 1145 Bieler See, 1165 Murten
+CN 1:25 000, feuillets: 1145 Bieler See, 1165 Murten
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 2
-Passage à faune de Birchiwald A17.1 (nouvelle voie CFF) et A17.2 (A1 et
-route cantonale no 1)
+Passages à faune de Birchiwald A17.1 (nouvelle voie CFF) et A17.2 (A1 et
+route cantonale n° 1) *
 a
 b
 
 CN 1:25 000, feuillet: 1147 Burgdorf
-Limites: dans un rayon de 350 mètres à partir des points culminants
-situés au milieu des passages.
+Limites: dans un rayon de 350 mètres à partir des points culminants situés au milieu des passages.
 3
-Passage à faune de Neu-Ischlag A35 (nouvelle voie CFF et A1, près de
-Utzenstorf)
-a
+Passage à faune de Neu-Ischlag A35 (nouvelle voie CFF et A1, près de Utzenstorf)
+a*
 b
 
 1)
 
-CN 1:25 000, feuillet 1127 Solothurn
+CN 1:25 000, feuillet: 1127 Solothurn
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 
@@ -625,22 +587,68 @@ RSB 922.111
 
 Passage à faune de Grauholz (A1 entre Berne et Schönbühl)
 
-a
+a*
 b
 
-CN 1:25 000, feuillet 1167 Worb
+CN 1:25 000, feuillet: 1167 Worb
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 5
 Passage à faune de Stöck (A5 entre Pieterlen et Bienne)
+a*
+b
+
+CN 1:25 000, feuillet: 1126 Büren a. A.
+Limites: dans un rayon de 350 mètres à partir du point culminant situé au
+milieu du passage.
+
+Art. A1-2 * Zones du Jura bernois caractérisées par une interdiction complète
+de chasser (art. 15, al. 1, lit. b OCh1))
+1
+Passage à faune du tunnel de Loveresse (N16 entre Tavannes et Court)
 a
 b
 
-CN 1:25 000, feuillet 1126 Büren a. A.
+CN 1:25 000, feuillet: 1106 Moutier
+Limites: dans un rayon de 350 mètres à partir du point culminant situé au
+milieu du passage.
+2
+Passage à faune de la galerie de Bévilard (N16 entre Tavannes et Court)
+a
+b
+
+CN 1:25 000, feuillet: 1106 Moutier
+Limites: dans un rayon de 350 mètres à partir du point culminant situé au
+milieu du passage.
+3
+Passage à faune des ponts Champ Argent (N16 entre Tavannes et Court)
+a
+b
+
+CN 1:25 000, feuillet: 1106 Moutier
+Limites: dans un rayon de 350 mètres à partir du milieu du passage sous
+le pont.
+4
+Passage à faune des ponts Fin sous Montoz (N16 entre Tavannes et Court)
+a
+b
+
+CN 1:25 000, feuillet: 1106 Moutier
+Limites: dans un rayon de 350 mètres à partir du milieu du passage sous
+le pont.
+5
+Passage à faune de la galerie de Sorvilier (N16 entre Tavannes et Court)
+a
+b
+
+CN 1:25 000, feuillet: 1106 Moutier
 Limites: dans un rayon de 350 mètres à partir du point culminant situé au
 milieu du passage.
 
 Berne, le 27 mars 2003
+1)
+
+RSB 922.111
 
 La directrice de l'économie publique: Zölch
 
@@ -676,9 +684,15 @@ Décision
 29.06.2016
 29.06.2016
 29.06.2016
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2003
 01.06.2008
 01.06.2008
@@ -705,6 +719,13 @@ vigueur
 01.05.2017
 01.05.2017
 01.05.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -738,6 +759,13 @@ Art. 16 al. 3
 Art. 16 al. 3a
 Art. 16 al. 4
 Art. 19 al. 2
+Art. A1-1
+Art. A1-1 al. 1, a
+Art. A1-1 al. 2
+Art. A1-1 al. 3, a
+Art. A1-1 al. 4, a
+Art. A1-1 al. 5, a
+Art. A1-2
 
 première version
 modifié
@@ -765,6 +793,13 @@ modifié
 introduit
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 03-36
 08-44
@@ -792,6 +827,13 @@ modifié
 16-050
 16-050
 16-050
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
 
 13
 
@@ -828,6 +870,13 @@ Art. 17 al. 3
 Art. 19 al. 2
 Titre T1
 Art. T1-1
+Art. A1-1
+Art. A1-1 al. 1, a
+Art. A1-1 al. 2
+Art. A1-1 al. 3, a
+Art. A1-1 al. 4, a
+Art. A1-1 al. 5, a
+Art. A1-2
 
 27.03.2003
 17.09.2009
@@ -855,9 +904,15 @@ Art. T1-1
 29.06.2016
 17.09.2009
 17.09.2009
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
+15.06.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2003
 01.12.2009
 01.12.2009
@@ -884,6 +939,13 @@ vigueur
 01.05.2017
 01.12.2009
 01.12.2009
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Modification
 
@@ -915,6 +977,13 @@ modifié
 modifié
 introduit
 introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 03-36
 09-109
@@ -942,3 +1011,10 @@ introduit
 16-050
 09-109
 09-109
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
+17-032
