@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.111"
 title: "Verordnung über die Aargauische Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/3618/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/3623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1077"
 format: "pdf"
 ---
@@ -13,10 +13,12 @@ format: "pdf"
 
 Verordnung
 über die Aargauische Maturitätsschule für Erwachsene
-Vom 9. September 1991 (Stand 1. August 2013)
+Vom 9. September 1991 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 3, 34 und 37 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 1), *
+gestützt auf § 33a Abs. 3 des Schulgesetzes vom 17. März 1981 1) und die §§ 3, 34
+und 37 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober
+2009 2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -38,11 +40,11 @@ Unterricht
 Der Unterricht findet in der Regel am Mittwoch und am Samstag statt. *
 2
 Im Verlauf der Ausbildung wird mindestens eine Studienwoche durchgeführt. *
-3
-Das Unterrichtspensum der Studienwochen kann auf zusätzliche Schulhalbtage
-aufgeteilt werden. Die Schulhalbtage werden vor Beginn des Semesters bestimmt.
-1)
 
+1)
+2)
+
+SAR 401.100
 SAR 423.120
 
 * Änderungstabellen am Schluss des Erlasses
@@ -51,6 +53,10 @@ AGS Bd. 13 S. 600
 1
 
 453.111
+3
+
+Das Unterrichtspensum der Studienwochen kann auf zusätzliche Schulhalbtage
+aufgeteilt werden. Die Schulhalbtage werden vor Beginn des Semesters bestimmt.
 § 3
 Exkursionen und andere Veranstaltungen
 1
@@ -65,8 +71,7 @@ Die Feriendaten richten sich nach denjenigen der Aarauer Mittelschulen.
 § 5*
 Kostentragung
 1
-Die Studierenden haben ein persönliches Studiengeld von Fr. 1'000.– pro Semester
-zu bezahlen.
+Die Studierenden haben ein Studiengeld von Fr. 1'000.– pro Semester zu bezahlen. *
 § 6
 Schularzt
 1
@@ -92,23 +97,22 @@ b) Eintritt in den Grundkurs *
 Der Eintritt in den Grundkurs erfolgt ohne Aufnahmeprüfung. *
 2
 Die Rektorin oder der Rektor entscheidet über die Aufnahme. Bei zu vielen Anmeldungen können Kandidierende zurückgestellt werden. *
-§ 9
-c) Eintritt in den Aufbaukurs *
-1
-Der Eintritt in den Aufbaukurs kann höchstens bis zum Beginn des 3. Aufbausemesters erfolgen. *
 
 2
 
 453.111
+§ 9
+c) Eintritt in den Aufbaukurs *
+1
+Der Eintritt in den Aufbaukurs kann höchstens bis zum Beginn des 3. Aufbausemesters erfolgen. *
 2
-
 Der Kandidat lässt sich vom Rektor darüber beraten, welches Semester seinem
 Ausbildungsstand entspricht.
 3
 …*
 4
-Der Übertritt erfolgt prüfungsfrei ins entsprechende Semester aus Maturitätsschulen des Zweiten Bildungsweges mit eidgenössischer Anerkennung oder mit
-gleichem Lehrmaterial.
+Der Übertritt erfolgt prüfungsfrei ins entsprechende Semester aus Maturitätsschulen des Zweiten Bildungsweges mit eidgenössischer Anerkennung oder mit gleichem
+Lehrmaterial.
 5
 Die Rektorin oder der Rektor entscheidet über die Aufnahme. *
 § 10 *
@@ -146,15 +150,16 @@ In jeder Klasse wird von einer beziehungsweise einem Studierenden eine Absenzenl
 Austritt
 1
 Die Studierenden können jederzeit aus der Schule austreten.
-2
-Beim Austritt während des Semesters werden Semesterbeitrag und Schulgeld nicht
-zurückerstattet. *
-3
-…*
 
 3
 
 453.111
+2
+
+Beim Austritt während des Semesters werden Semesterbeitrag und Schulgeld nicht
+zurückerstattet. *
+3
+…*
 § 16 * Disziplinarverfahren
 1
 Disziplinarwesen und Rechtsmittel richten sich nach dem Mittelschuldekret.
@@ -190,20 +195,19 @@ Die Klassensprecherinnen und Klassensprecher treffen sich zu regelmässigen Sitz
 In Bezug auf die Organe der Aargauischen Maturitätsschule für Erwachsene gelten
 die einschlägigen Bestimmungen der Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai 2010 1).
 § 24 *
-
-…
-
-§ 25 *
-
-…
-
 1)
 
 4
 
+…
+
 SAR 423.121
 
 453.111
+§ 25 *
+
+…
+
 4.2. … *
 § 26 *
 
@@ -405,6 +409,21 @@ Ingress
 Anhang 1a
 Anhang 2
 
+03.05.2017
+03.05.2017
+03.05.2017
+03.05.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+Ingress
+§ 5 Abs. 1
+Anhang 1
+Anhang 1a
+
 Änderung
 eingefügt
 eingefügt
@@ -451,6 +470,10 @@ totalrevidiert
 totalrevidiert
 eingefügt
 Name und Inhalt geändert
+geändert
+geändert
+aufgehoben
+Inhalt geändert
 
 AGS Fundstelle
 AGS Bd. 14 S. 696
@@ -498,6 +521,10 @@ AGS 2010 S. 190
 AGS 2010 S. 190
 AGS 2013/3-22
 AGS 2013/3-22
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
+AGS 2017/5-21
 
 7
 
@@ -506,12 +533,14 @@ AGS 2013/3-22
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+Ingress
 § 1a
 § 1a Abs. 2
 § 2 Abs. 1
 § 2 Abs. 2
 §4
 §5
+§ 5 Abs. 1
 §8
 § 8 Abs. 1
 § 8 Abs. 2
@@ -548,6 +577,8 @@ Titel 4.3.
 § 32
 § 33
 § 35
+Anhang 1
+Anhang 1a
 Anhang 1a
 Anhang 2
 
@@ -555,12 +586,14 @@ Anhang 2
 
 Beschluss
 19.05.2010
+03.05.2017
 07.01.1998
 19.05.2010
 07.01.1998
 07.01.1998
 14.05.2008
 11.05.2005
+03.05.2017
 07.01.1998
 07.01.1998
 14.05.2008
@@ -597,17 +630,21 @@ Beschluss
 13.10.2004
 13.10.2004
 19.10.1994
+03.05.2017
 10.04.2013
+03.05.2017
 10.04.2013
 
 Inkrafttreten
 01.08.2010
+01.08.2017
 16.02.1998
 01.08.2010
 16.02.1998
 16.02.1998
 01.08.2008
 01.08.2005
+01.08.2017
 16.02.1998
 16.02.1998
 01.08.2008
@@ -644,17 +681,21 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 15.02.1995
+01.08.2017
 01.08.2013
+01.08.2017
 01.08.2013
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 totalrevidiert
 totalrevidiert
+geändert
 Titel geändert
 geändert
 geändert
@@ -691,17 +732,21 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+Inhalt geändert
 Name und Inhalt geändert
 
 AGS Fundstelle
 AGS 2010 S. 190
+AGS 2017/5-21
 AGS 1998 S. 47
 AGS 2010 S. 190
 AGS 1998 S. 47
 AGS 1998 S. 47
 AGS 2008 S. 167
 AGS 2005 S. 285
+AGS 2017/5-21
 AGS 1998 S. 47
 AGS 1998 S. 47
 AGS 2008 S. 167
@@ -738,310 +783,13 @@ AGS 2004 S. 274
 AGS 2004 S. 274
 AGS 2004 S. 274
 AGS Bd. 14 S. 696
+AGS 2017/5-21
 AGS 2013/3-22
+AGS 2017/5-21
 AGS 2013/3-22
 
 453.111
-
-Anhang 1
-
-Anhang 1 1)
-1. Stundentafel 2)
-Aargauische Maturitätsschule für Erwachsene
-GK
-
-I.
-
-II.
-
-V.
-
-VI.
-
-1
-1
-
-1
-1
-
-2
-1
-
-2
-1
-
-1
-1
-
-2
-2
-
-2
-2
-
-1
-2
-
-1
-½
-
-1
-2
-
-1
-1
-
-1
-2
-
-2
-2
-
-2
-2
-
-Naturwissenschaften
-Biologie1)
-Chemie1)
-Physik1)
-
-1
-1
--
-
-1
-1
-1
-
-1
-1
-2
-
-1
-1
-1
-
-1
-1
-1
-
--
-
--
-
-6 Geistes- und Sozi- alwissenschaften
-- Geschichte1)
-- Geographie1)
-- Wirtschaft und Recht1)
-
-1
-1
--
-
-1
-1
-2
-
-1
-1
--
-
-1
-1
--
-
-1
-1
--
-
--
-
--
-
-7
-
-Bildnerisches Gestalten
-
-1
-
-1
-
-1
-
-1
-
--
-
--
-
--
-
-8 Schwerpunktfach
-Latein
-Span. oder Ital. oder Franz
-Physik und AM
-Wirtschaft und Recht
-
-1
-1
--
-
-1
-1
--
-
-1
-1
--
-
-1
-1
-2
-2
-
-1
-1
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-9 Ergänzungsfach
-Geschichte
-Geographie
-Biologie
-Chemie
-
--
-
--
-
--
-
--
-
-1
-1
-1
-1
-
-1
-1
-1
-1
-
-2
-2
-2
-2
-
-Grundlagenfächer
-1 Deutsch
-2 Französisch oder I talienisch
-3 Englisch
-4 Mathematik
-5
--
-
-1)
-
-2)
-
-III.
-IV.
-Semester
-
-Dieser Anhang gilt für diejenigen Studierenden, die vor 2012 die Maturitätsprüfung
-ablegen.
-Fassung gemäss Verordnung vom 14. Mai 2008, in Kraft seit 1. August 2008 (AGS 2008
-S. 167).
-
-1
-
-453.111
-
-10 Maturaarbeit
-
-Anhang 1
-
-GK
--
-
-I.
--
-
-II.
--
-
-III.
--
-
-IV.
--
-
-V.
-1
-
-VI.
-1
-
-1
-
--
-
--
-
-1
--
-
-1
--
-
-*
--
-
-*
--
-
-Obligatorische
-Fächer
-11 Obligatorische PPP2)
-12 Arbeitstechnik
-
-1 Studienwoche (48 Stunden verteilt auf 4 Semester)
-1)
-Fachbereiche
-2)
-Philosophie/Pädagogik/Psychologie
-* Veranstaltungen der PPP mit externen Referentinnen/ Referenten
-
-2. Lehrplan 1)
-Aargauische Maturitätsschule für Erwachsene
-Der Lehrplan der Aargauischen Maturitätsschule für Erwachsene wird durch
-Verweisung publiziert. Er kann beim Rektorat der Schule, beim Departement
-Bildung, Kultur und Sport oder bei der Staatskanzlei eingesehen und beim Rektorat
-sowie bei der Staatskanzlei bezogen werden.
-
-1)
-
-2
-
-Eingefügt durch Verordnung vom 28. März 2001, in Kraft seit 29. Mai 2001 (AGS 2001
-S. 109).
-
-453.111
-
-Anhang 1a
-
-Anhang 1a 1)
+Anhang 1a 1 (Stand 1. August 2017)
 1. Stundentafel
 Aargauische Maturitätsschule für Erwachsene
 
@@ -1049,7 +797,8 @@ Grundlagenfächer
 1
 Deutsch
 2
-Französisch oder Italienisch
+Französisch oder
+Italienisch
 3
 Englisch
 4
@@ -1070,7 +819,7 @@ Gestalten
 Latein
 Span. oder Ital. oder
 Franz.
-Physik und Angewandte Mathematik
+Physik und Anwendungen der Mathematik
 Wirtschaft und Recht
 
 1)
@@ -1211,14 +960,28 @@ VI.
 
 2
 
-Fassung gemäss Verordnung vom 19. Mai 2010, in Kraft seit 1. August 2010 (AGS 2010
-S. 190).
+Anhang 1a zur Verordnung über die Aargauische Maturitätsschule für Erwachsene vom
+9. September 1991 (SAR 453.111)
 
 1
 
 453.111
-
-Anhang 1a
+12 Ergänzungsfach
+Geschichte
+Geografie
+Biologie
+Chemie
+13 Maturaarbeit
+Obligatorische Fächer
+14
+Einführung Wirtschaft/ Recht
+15
+Fächerübergreifender
+Kurs
+16
+Obligatorische PPP 1)
+17
+Arbeitstechnik
 
 GK
 
@@ -1234,12 +997,6 @@ V.
 
 VI.
 
-12 Ergänzungsfach
-Geschichte
-Geografie
-Biologie
-Chemie
-
 -
 
 -
@@ -1262,8 +1019,6 @@ Chemie
 2
 2
 2
-
-13 Maturaarbeit
 
 -
 
@@ -1324,18 +1079,6 @@ Chemie
 
 *
 -
-
-Obligatorische Fächer
-14
-Einführung Wirtschaft/ Recht
-15
-Fächerübergreifender
-Kurs
-1)
-16
-Obligatorische PPP
-17
-Arbeitstechnik
 
 1 Studienwoche (48 Stunden verteilt auf 4 Semester)
 1)
@@ -10322,33 +10065,6 @@ geschlechtergeschichtlicher)
 Perspektiven befragen
 
 1
-
-Liebe Barbara
-Lukas und ich haben uns für heute auf 17 Uhr verabredet, werden ca. zwei
-Stunden an den Lehrplänen arbeiten und sie dir nachher direkt zuschicken.
-Rudi Hadorn bezeichnet sie als "gut brauchbar", aber eher wenig innovativ.
-Diese Einschätzung ist teilweise richtig und hängt bis zu einem gewissen Grad
-mit den doch eher traditionellen AKAD-Heften zusammen, die unseren Lehrplan
-mitprägen. Allerdings sind unsere Studierenden wegen ihrer schulischen
-Herkunft oft auch darauf angewiesen, dass sie auch "altmodische",
-ereignisorientierte Grundlagen vermittelt bekommen, auf denen dann die
-modernen, neueren Fragestellungen aufbauen können. Und das tun wir natürlich
-auch und sehr gerne im Unterricht, nur wird das in den LP vielleicht zu wenig
-sichtbar, da eben an den AKAD-heften orientiert. Wir arbeiten also heute
-daran, unsere innovativen Zugänge sichtbar zu machen.
-Ich finde, wir sind als Fachschaft durchaus up to date. Das von uns
-gegenwärtig mit grossem Aufwand neu konzipierte Archivseminar ist wirklich
-toll und: innovativ! Das bestätigen die Studierenden und auch das
-Staatsarchiv. Zudem lese ich fast regelmässig Seminar- und Liz.- bzw.
-Masterarbeiten von ehemaligen Studierenden, darunter Kaliber wie Sonia Calvi,
-wodurch ich eine Art permanente Aktualisierung geniesse und Lukas hat
-ebenfalls eine gewisse Nähe zur Uni behalten und ist, weiss Gott, nicht
-veraltet!
-Mach dir also keine Sorgen, wir haben "gut brauchbare" Lehrpläne (und
-Unterricht) mit bewährt-"altmodischen", aber durchaus auch neuen und
-innovativen Anteilen!
-Liebe Grüsse
-Annemarie
 
 Bildnerisches Gestalten
 
