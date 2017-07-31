@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2016-08-01"
-source: "https://zh.odat.ch/cc/412.103-093.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/412.103-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -52,27 +52,22 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Die Regel- und die Förderlehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und über die Beurteilung ab.
 
-###### § 7 Zusammenarbeit mit den übrigen Beteiligten
+###### § 7[^6] Zusammenarbeit mit den übrigen Beteiligten
 
 <sup>1</sup> Die Förderlehrperson koordiniert die Zusammenarbeit mit den übrigen Beteiligten, insbesondere den Eltern und der Schulleitung.
 
-<sup>2</sup> Der Förderlehrperson werden für die Koordination sowie die Beratung und Unterstützung der Regellehrpersonen folgende Lektionen angerechnet:
-
-- a. bei einem Unterrichtspensum von 10 bis 20 Lektionen eine Lektion pro Woche,
-- b. ab einem Unterrichtspensum von 21 Lektionen zwei Lektionen pro Woche.
-
-<sup>3</sup> Die Regellehrperson trägt die Verantwortung im Sinne von § 26 Abs. 1 VSG.
+<sup>2</sup> Die Regellehrperson trägt die Verantwortung im Sinne von § 26 Abs. 1 VSG.
 
 ###### § 8[^5] Mindestangebot
 
-<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen und Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^6] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
+<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen und Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^7] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
 
 - a. 0,4 auf der Kindergartenstufe,
 - b. 0,5 auf der Primarstufe.
 
 <sup>2</sup> Auf der Sekundarstufe legen die Gemeinden Art und Umfang der Integrativen Förderung fest.
 
-<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch das Volksschulamt.[^7]
+<sup>3</sup> Soweit eine Gemeinde das Höchstangebot für Therapien gemäss § 11 nicht ausschöpft, kann sie die ihr zugeteilten Vollzeiteinheiten im Umfang dieser Differenz auf eigene Kosten erhöhen. Die Erhöhung bedarf der Bewilligung durch das Volksschulamt.[^8]
 
 ## B. Therapien
 
@@ -101,21 +96,21 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>2</sup> Eine Therapieeinheit dauert 45 Minuten.
 
-## C. Unterricht in Deutsch als Zweitsprache[^8]
+## C. Unterricht in Deutsch als Zweitsprache[^9]
 
-###### § 12[^8] Allgemeines – a. Gegenstand
+###### § 12[^9] Allgemeines – a. Gegenstand
 
 <sup>1</sup> Deutsch als Zweitsprache (DaZ) wird fremdsprachigen Schülerinnen und Schülern vermittelt, die nicht über die notwendigen Deutschkompetenzen für den Unterricht in der Regelklasse verfügen.
 
 <sup>2</sup> Die Bildungsdirektion legt fest, bis zu welchem Stand der Deutschkompetenzen Schülerinnen und Schüler Anspruch auf DaZ-Unterricht haben. Sie bestimmt das Verfahren, mit dem die Deutschkompetenzen ermittelt werden.
 
-###### § 13[^8] b. Form
+###### § 13[^9] b. Form
 
 <sup>1</sup> Der DaZ-Unterricht erfolgt als Aufnahmeunterricht gemäss § 15 oder in Aufnahmeklassen gemäss § 16.
 
 <sup>2</sup> Auf der Primar- und der Sekundarstufe wird nach Anfangsunterricht und Aufbauunterricht unterschieden. Der Anfangsunterricht richtet sich an Schülerinnen und Schüler, die über keine oder sehr geringe Deutschkompetenzen verfügen.
 
-###### § 14[^8] c. Umfang
+###### § 14[^9] c. Umfang
 
 <sup>1</sup> Für eine Schülerin oder einen Schüler mit Anspruch auf DaZ-Unterricht beträgt die Unterrichtszeit in DaZ mindestens
 
@@ -131,7 +126,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Die Schulleitung teilt, ausgehend von der durch die Schulpflege festgelegten Gesamtzahl, die Lektionen den Klassen und Gruppen zu. Sie bestimmt die Grösse der Gruppen und die Anzahl Wochenlektionen, die eine Schülerin oder ein Schüler erhält, wobei die in Abs. 1 festgelegte Unterrichtszeit nicht unterschritten werden darf.
 
-###### § 15[^8] Aufnahmeunterricht
+###### § 15[^9] Aufnahmeunterricht
 
 <sup>1</sup> Der DaZ-Unterricht wird auf der Kindergartenstufe in der Regel in den Kindergartenbetrieb integriert.
 
@@ -139,7 +134,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 <sup>3</sup> Der Anfangsunterricht dauert längstens ein Jahr.
 
-###### § 16[^8] Aufnahmeklassen
+###### § 16[^9] Aufnahmeklassen
 
 <sup>1</sup> Die Gemeinden können in der 2.–6. Klasse der Primarstufe und auf der Sekundarstufe Aufnahmeklassen gemäss § 34 Abs. 1 und 5 VSG führen.
 
@@ -187,24 +182,24 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 21 Bewilligung
 
-<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.[^7]
+<sup>1</sup> Öffentliche und private Sonderschulen benötigen eine Bewilligung des Volksschulamts.[^8]
 
 <sup>2</sup> Diese wird erteilt, wenn
 
-- a. [^7] die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
+- a. [^8] die Sonderschule über ein vom Volksschulamt genehmigtes Rahmenkonzept verfügt,
 - b. das an der Sonderschule tätige Personal über die zur Erfüllung ihrer Aufgaben notwendige Ausbildung verfügt,
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^9] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^10] Anwendung.
 
-###### § 21a[^10] Versorgungsplanung
+###### § 21a[^11] Versorgungsplanung
 
 <sup>1</sup> Das Volksschulamt schätzt periodisch für jede Behinderungsart in einem Versorgungsplan den künftigen Bedarf an Sonderschulplätzen. Es berücksichtigt hierfür insbesondere den bisherigen Bedarf und die Entwicklung der Gesamtschülerzahl.
 
 <sup>2</sup> Es teilt die gemäss Versorgungsplan notwendigen Plätze den bewilligten Sonderschulen zu.
 
-###### § 22[^11] Integrierte Sonderschulung
+###### § 22[^12] Integrierte Sonderschulung
 
 <sup>1</sup> Die integrierte Sonderschulung findet mindestens teilweise in einer Regelklasse statt.
 
@@ -214,7 +209,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>4</sup> Ist eine Regelschule für die Sonderschulung verantwortlich, entscheidet sie über die sonder- und sozialpädagogischen Massnahmen. Ist die Sonderschule verantwortlich, entscheidet die Sonderschule in Zusammenarbeit mit der Regelschule.
 
-<sup>5</sup> Das Volksschulamt regelt die Einzelheiten.[^7]
+<sup>5</sup> Das Volksschulamt regelt die Einzelheiten.[^8]
 
 ###### § 23 Einzelunterricht
 
@@ -228,7 +223,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Die Prüfung einer sonderpädagogischen Massnahme setzt eine Standortbestimmung voraus. Diese erfolgt auf Antrag der Lehrpersonen oder der Eltern.
 
-<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.[^7]
+<sup>2</sup> In der Standortbestimmung legen die Beteiligten den Förderbedarf, die Förderziele und den weiteren Ablauf fest. Das Volksschulamt regelt das Verfahren.[^8]
 
 ###### § 25 Abklärung
 
@@ -246,7 +241,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>5</sup> Steht eine stationäre Massnahme zur Diskussion, sind in der Regel die Organe der Jugendfürsorge einzubeziehen.
 
-<sup>6</sup> Das Volksschulamt bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.[^7]
+<sup>6</sup> Das Volksschulamt bezeichnet Fachleute für die Abklärungen gemäss Abs. 3.[^8]
 
 ###### § 26 Entscheidung
 
@@ -266,7 +261,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 ###### § 28 Überprüfung
 
-<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^11]
+<sup>1</sup> Soweit in der Entscheidung gemäss § 26 keine kürzere Frist vorgesehen ist, werden sonderpädagogische Massnahmen nach Ablauf eines Jahres überprüft.[^12]
 
 <sup>2</sup> Die Überprüfung erfolgt soweit möglich durch die an der Anordnung der Massnahme Beteiligten. Der schulpsychologische Dienst oder andere Fachleute können beigezogen werden.
 
@@ -281,7 +276,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 <sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
 
 - a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
-- b. [^8] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
+- b. [^9] einen Abschluss eines zertifizierten Lehrganges in DaZ für die Volksschule.
 
 <sup>3</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
 
@@ -304,7 +299,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^12] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^13] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
@@ -316,10 +311,11 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 [^3]: Fassung gemäss RRB vom 28. August 2013 (OS 68, 515; ABl 2013-09-06). In Kraft seit 1. Januar 2014.
 [^4]: LS 412.100.
 [^5]: Fassung gemäss RRB vom 7. Juli 2010 (OS 65, 598; ABl 2010, 1515). In Kraft seit 23. August 2010.
-[^6]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^7]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^8]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^9]: LS 412.101.
-[^10]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
-[^11]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
-[^12]: LS 412.100.2.
+[^6]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 78; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^7]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^8]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 211; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^9]: Fassung gemäss RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^10]: LS 412.101.
+[^11]: Eingefügt durch RRB vom 2. Dezember 2015 (OS 71, 92; ABl 2015-12-11). In Kraft seit 1. August 2016.
+[^12]: Fassung gemäss RRB vom 13. April 2011 (OS 66, 399; ABl 2011, 1262). In Kraft seit 1. Juli 2011.
+[^13]: LS 412.100.2.
