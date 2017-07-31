@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/2259/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/2405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Weiterbildung der Lehrpersonen
 
 (Weiterbildungsverordnung Lehrpersonen)
 
-Vom 15.11.2006 (Stand 01.08.2016)
+Vom 15.11.2006 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -123,9 +123,11 @@ beschliesst:
 
 ###### § 14 Rahmenbedingungen
 
-<sup>1</sup> Individuelle Weiterbildungen sind in der Regel während der frei gestaltbaren Arbeitszeit zu absolvieren.
+<sup>1</sup> Individuelle Weiterbildungen sind in der Regel während der unterrichtsfreien Arbeitszeit zu absolvieren. \*
 
-<sup>2</sup> Individuelle Weiterbildungen, die in die Unterrichtszeit fallen, müssen von der Schulleitung bewilligt werden, sofern die Weiterbildung nicht mehr als fünf Schultage dauert. Mehr als fünf Tage dauernde Weiterbildungen sind auf Antrag der Schulleitung vom Departement Bildung, Kultur und Sport zu bewilligen.
+<sup>2</sup> Individuelle Weiterbildungen, die in die Unterrichtszeit fallen, müssen von der Schulleitung bewilligt werden. \*
+
+<sup>3</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. \*
 
 ###### § 15 Intensivweiterbildung a) Voraussetzungen \*
 
@@ -175,11 +177,15 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Anstellungsbehörde darf für gemeinsame Weiterbildungen höchstens gleich viel Unterrichtszeit ausfallen lassen, wie sie in der unterrichtsfreien Zeit im Berufsfeld «Schule» ansetzt. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen. \*
+<sup>2</sup> Gemeinsame Weiterbildungen finden in der Regel während der unterrichtsfreien Arbeitszeit statt. Die Schulleitung kann Ausnahmen vorsehen. \*
+
+<sup>3</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. Das Departement Bildung, Kultur und Sport kann bei kantonalem Interesse Ausnahmen bewilligen. \*
 
 ###### § 20 Hospitationstage
 
-<sup>1</sup> Den Lehrpersonen stehen zusätzlich zur angeordneten gemeinsamen Weiterbildung während der Unterrichtszeit zwei Halbtage pro Schuljahr zur gegenseitigen Unterrichtsbeobachtung zur Verfügung. Die Genehmigung erteilt die Schulleitung.
+<sup>1</sup> Den Lehrpersonen stehen zusätzlich zur angeordneten gemeinsamen Weiterbildung zwei Halbtage pro Schuljahr zur gegenseitigen Unterrichtsbeobachtung während der Unterrichtszeit zur Verfügung. Die Genehmigung erteilt die Schulleitung. \*
+
+<sup>2</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. \*
 
 # 3. Weiterbildung von Schulleiterinnen und Schulleitern der Volksschule
 
@@ -224,7 +230,9 @@ beschliesst:
 
 ###### § 26 Rahmenbedingungen
 
-<sup>1</sup> Die individuelle Weiterbildung ist in der Regel während der frei gestaltbaren Arbeitszeit zu absolvieren. Ausnahmen sind von der Schulleitung zu bewilligen.
+<sup>1</sup> Die individuelle Weiterbildung ist in der Regel während der unterrichtsfreien Arbeitszeit zu absolvieren. Ausnahmen sind von der Schulleitung zu bewilligen. \*
+
+<sup>2</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. \*
 
 ###### § 27 Intensivweiterbildung
 
@@ -248,9 +256,9 @@ beschliesst:
 
 ###### § 31 Rahmenbedingungen
 
-<sup>1</sup> Für die gemeinsame Weiterbildung der Lehrpersonen während der Unterrichtszeit dürfen die Schulleitungen höchstens fünf Halbtage pro Schuljahr einsetzen.
+<sup>1</sup> Gemeinsame Weiterbildungen finden in der Regel während der unterrichtsfreien Arbeitszeit statt. Die Schulleitung kann Ausnahmen vorsehen. \*
 
-<sup>2</sup> Die Schulleitungen dürfen jedoch für gemeinsame Weiterbildungen höchstens gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit ansetzen. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
+<sup>2</sup> Die Schulleitung stellt den Unterricht gemäss Stundenplan sicher. Das Departement Bildung, Kultur und Sport kann bei kantonalem Interesse Ausnahmen bewilligen. \*
 
 # 5. Rechtsschutz \*
 
@@ -301,6 +309,17 @@ Dr. Grünenfelder
 | 16.12.2015 | 01.08.2016 | Titel 5. | eingefügt | 2016/3-16 |
 | 16.12.2015 | 01.08.2016 | § 31a | eingefügt | 2016/3-16 |
 | 16.12.2015 | 01.08.2016 | Titel 6. | eingefügt | 2016/3-16 |
+| 14.09.2016 | 01.08.2017 | § 14 Abs. 1 | geändert | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 14 Abs. 2 | geändert | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 14 Abs. 3 | eingefügt | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 19 Abs. 2 | geändert | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 19 Abs. 3 | eingefügt | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 20 Abs. 1 | geändert | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 20 Abs. 2 | eingefügt | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 26 Abs. 1 | geändert | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 26 Abs. 2 | eingefügt | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 31 Abs. 1 | geändert | 2017/5-09 |
+| 14.09.2016 | 01.08.2017 | § 31 Abs. 2 | geändert | 2017/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -311,6 +330,9 @@ Dr. Grünenfelder
 | § 6 Abs. 2, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | Titel 2. | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | § 12 Abs. 3 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-30 |
+| § 14 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
+| § 14 Abs. 2 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
+| § 14 Abs. 3 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
 | § 15 | 16.12.2015 | 01.08.2016 | Titel geändert | 2016/3-16 |
 | § 15 Abs. 1 | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
 | § 15 Abs. 1, lit. a) | 16.12.2015 | 01.08.2016 | geändert | 2016/3-16 |
@@ -321,7 +343,15 @@ Dr. Grünenfelder
 | § 16 Abs. 3 | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
 | § 19 Abs. 1 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
 | § 19 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
+| § 19 Abs. 2 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
+| § 19 Abs. 3 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
+| § 20 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
+| § 20 Abs. 2 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
 | § 24 Abs. 2 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
+| § 26 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
+| § 26 Abs. 2 | 14.09.2016 | 01.08.2017 | eingefügt | 2017/5-09 |
+| § 31 Abs. 1 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
+| § 31 Abs. 2 | 14.09.2016 | 01.08.2017 | geändert | 2017/5-09 |
 | Titel 5. | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
 | § 31a | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
 | Titel 6. | 16.12.2015 | 01.08.2016 | eingefügt | 2016/3-16 |
