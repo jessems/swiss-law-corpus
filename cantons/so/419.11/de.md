@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "419.11"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2008-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/419.11/versions/3288/show_as_json"
+version: "2017-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/419.11/versions/4609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15201"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Ausbildungsbeiträge
 
 (Stipendiengesetz)
 
-Vom 30.06.1985 (Stand 01.08.2008)
+Vom 30.06.1985 (Stand 01.08.2017)
 
 Der Kantonsrat von Solothurn
 
@@ -41,13 +41,15 @@ beschliesst:
 
 <sup>4</sup> An eine Zweitausbildung auf gleicher Stufe können Stipendien nur bei Krankheit, wirtschaftlich schwierigen Verhältnissen oder aus andern wichtigen Gründen gewährt werden.
 
-###### § 3 Freiwilliger Besuch von privaten oder ausserkantonalen Ausbildungsstätten
+###### § 3 Beiträge beim Besuch von privaten oder ausserkantonalen Ausbildungsstätten\*
 
-<sup>1</sup> Der freiwillige Besuch einer anerkannten privaten oder ausserkantonalen Ausbildungsstätte berechtigt höchstens zu den Beiträgen, die für den Besuch der nächstgelegenen öffentlichen oder solothurnischen Ausbildungsmöglichkeit gewährt würden.
+<sup>1</sup> Der Besuch einer anerkannten privaten Ausbildungsstätte berechtigt höchstens zu den Beiträgen, die für den Besuch einer öffentlichen Ausbildungsstätte gewährt würden.\*
 
-<sup>2</sup> Auf die Ausbildung an Lehranstalten, die aufgrund von Vereinbarungen Schüler aus dem Kanton Solothurn aufnehmen, und auf die Ausbildung an Hochschulen findet diese Einschränkung keine Anwendung.
+<sup>2</sup> Der Besuch einer anerkannten ausserkantonalen Ausbildungsstätte berechtigt höchstens zu den Beiträgen, die für den Besuch einer solothurnischen öffentlichen Ausbildungsstätte gewährt würden.\*
 
-###### § 4 Ausländische Schulen und Kurse
+<sup>3</sup> Auf eine ausserkantonale Ausbildungsmöglichkeit, deren Zugang aufgrund von interkantonalen Abkommen offen steht oder vom Kanton Solothurn anerkannt wurde, findet die Einschränkung nach Absatz 2 keine Anwendung.\*
+
+###### § 4 Beiträge bei ausländischen Schulen und Kursen\*
 
 <sup>1</sup> Für den Besuch ausländischer Schulen und Kurse werden nur dann höhere Beiträge als für eine entsprechende Ausbildung im Inland gewährt, wenn die betreffende Ausbildungsmöglichkeit in der Schweiz nicht besteht oder wenn der Auslandaufenthalt zwingend vorgeschriebener Teil einer in der Schweiz absolvierten Ausbildung ist.
 
@@ -55,15 +57,17 @@ beschliesst:
 
 <sup>1</sup> Anspruch auf Ausbildungsbeiträge haben:
 
-- a) Schweizer Staatsangehörige, die im Kanton Solothurn stipendienrechtlichen Wohnsitz haben;
-- b) im Ausland wohnhafte Personen mit Bürgerrecht im Kanton Solothurn, sofern sie sich in der Schweiz ausbilden lassen;
-- c) Staatsangehörige der Mitgliedstaaten der Europäischen Gemeinschaft oder der Europäischen Freihandelsassoziation in der Schweiz, soweit sie gemäss dem Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit[^1] oder dem Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)[^2] bezüglich der Ausbildungsbeiträge den Schweizer Staatsangehörigen gleichgestellt sind;
-- d) Staatenlose sowie ausländische Staatsangehörige mit Niederlassungsbewilligung, sofern sie stipendienrechtlichen Wohnsitz im Kanton Solothurn haben;
-- e) nach schweizerischem Asylrecht anerkannte Flüchtlinge mit stipendienrechtlichem Wohnsitz im Kanton Solothurn.
+- a)\* Personen mit schweizerischem Bürgerrecht und stipendienrechtlichem Wohnsitz im Kanton Solothurn;
+- b)\* Personen mit solothurnischem Bürgerrecht, deren Eltern im Ausland leben oder die elternlos im Ausland leben, für Ausbildungen in der Schweiz;
+- c)\* Bürger von EU-/EFTA-Mitgliedstaaten, soweit sie gemäss dem Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)[^1] beziehungsweise dem Übereinkommen zur Errichtung der Europäischen Freihandelsassoziation (EFTA)[^2] in der Frage der Stipendien und Studiendarlehen den Schweizer Bürgern gleichgestellt sind, sowie Bürger aus Staaten, mit denen entsprechende internationale Abkommen geschlossen wurden, sofern sie stipendienrechtlichen Wohnsitz im Kanton Solothurn haben;
+- d)\* in der Schweiz wohnhafte und von ihr anerkannte Flüchtlinge und Staatenlose, sofern sie stipendienrechtlichen Wohnsitz im Kanton Solothurn haben;
+- e)\* Personen mit ausländischem Bürgerrecht, die über eine Niederlassungsbewilligung verfügen oder seit fünf Jahren in der Schweiz aufenthaltsberechtigt sind und über eine Aufenthaltsbewilligung verfügen, sofern sie stipendienrechtlichen Wohnsitz im Kanton Solothurn haben.
 
 ###### § 6 Dauer der Beitragsleistung
 
-<sup>1</sup> Ausbildungsbeiträge werden, solange der Bewerber den Anforderungen der besuchten Ausbildungsstätte genügt, in der Regel für die ordentliche Dauer der Ausbildung ausgerichtet. Liegen wichtige Gründe vor, können ausnahmsweise für eine längere Dauer Beiträge gewährt werden.
+<sup>1</sup> Für die ordentliche Dauer der Ausbildung werden Ausbildungsbeiträge ausgerichtet, solange der Bewerber den Anforderungen der besuchten Ausbildungsstätte genügt. Bei mehrjährigen Ausbildungsgängen besteht der Anspruch bis zwei Semester über die Regelstudiendauer hinaus. Liegen wichtige Gründe vor, können ausnahmsweise Ausbildungsbeiträge für eine längere Dauer gewährt werden.\*
+
+<sup>1<sup>bis</sup></sup> Wenn die Ausbildung aus wichtigen Gründen als Teilzeitausbildung absolviert werden muss, ist die beitragsberechtigte Studienzeit entsprechend zu verlängern.\*
 
 <sup>2</sup> Wird die Ausbildungsrichtung ohne zwingende Gründe vor einem Abschluss gewechselt, ist die ordentliche Dauer der zweiten Ausbildung massgebend; die im Rahmen der ersten Ausbildung absolvierte Zeit wird voll angerechnet. Wer mehr als einmal die Ausbildungsrichtung wechselt, verliert den Anspruch auf Ausbildungsbeiträge.
 
@@ -140,15 +144,11 @@ Leben Kinder von beitragsberechtigten Personen in deren Haushalt, wird der Höch
 
 <sup>4</sup> Die strafrechtlichen Bestimmungen bleiben vorbehalten.
 
-###### § 12 Weitere kantonale Beiträge
-
-<sup>1</sup> Schülern, die kantonale Schulen oder Kurse besuchen, kann vergünstigt Unterkunft und Verpflegung in Schülerheimen und Schulkantinen gewährt werden.
-
-<sup>2</sup> Der Kantonsrat kann Beiträge an den Bau und den Betrieb von Studenten- und Lehrlingsheimen innerhalb und ausserhalb des Kantons beschliessen.
+###### § 12\* …
 
 ###### § 13 Finanzierung
 
-<sup>1</sup> Der Kantonsrat bewilligt mit dem Voranschlag die für die Ausrichtung von Stipendien, Darlehen und weiteren kantonalen Beiträgen erforderlichen Mittel.
+<sup>1</sup> Der Kantonsrat bewilligt mit dem Voranschlag die für die Ausrichtung von Stipendien und Darlehen erforderlichen Mittel.\*
 
 <sup>2</sup> Bundesbeiträge fallen dem Kanton zu.
 
@@ -183,6 +183,10 @@ Leben Kinder von beitragsberechtigten Personen in deren Haushalt, wird der Höch
 
 <sup>2</sup> Bisher beitragsberechtigte Bewerber, die nach neuem Recht ihren Anspruch verlieren, erhalten bis zum ordentlichen Abschluss ihrer Ausbildung weiterhin Beiträge. Berechnung und Auszahlung richten sich nach der neuen Regelung.
 
+###### § 18<sup>bis</sup>\* Übergangsbestimmung zur Änderung vom 7. März 2017
+
+<sup>1</sup> Gesuche werden nach den Bestimmungen des bisherigen Rechts beurteilt, wenn das Ausbildungsjahr vor dem 1. August 2017 begonnen hat.
+
 ###### § 19 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über Ausbildungsbeiträge (Stipendiengesetz) vom 6. Juni 1971[^5] aufgehoben.
@@ -207,19 +211,49 @@ GS 90, 81
 | 11.03.2008 | 01.08.2008 | § 9 Abs. 2 | geändert | - |
 | 11.03.2008 | 01.08.2008 | § 9 Abs. 3 | geändert | - |
 | 11.03.2008 | 01.08.2008 | § 9 Abs. 5 | geändert | - |
+| 07.03.2017 | 01.08.2017 | § 3 | Sachüberschrift geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 3 Abs. 1 | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 3 Abs. 2 | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 3 Abs. 3 | eingefügt | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 4 | Sachüberschrift geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 5 Abs. 1, a) | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 5 Abs. 1, b) | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 5 Abs. 1, c) | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 5 Abs. 1, d) | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 5 Abs. 1, e) | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 6 Abs. 1 | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 12 | aufgehoben | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 13 Abs. 1 | geändert | GS 2017, 8 |
+| 07.03.2017 | 01.08.2017 | § 18<sup>bis</sup> | eingefügt | GS 2017, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.06.1985 | 01.08.1985 | Erstfassung | GS 90, 81 |
+| § 3 | 07.03.2017 | 01.08.2017 | Sachüberschrift geändert | GS 2017, 8 |
+| § 3 Abs. 1 | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 3 Abs. 2 | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 3 Abs. 3 | 07.03.2017 | 01.08.2017 | eingefügt | GS 2017, 8 |
+| § 4 | 07.03.2017 | 01.08.2017 | Sachüberschrift geändert | GS 2017, 8 |
 | § 5 | 11.03.2008 | 01.08.2008 | totalrevidiert | - |
+| § 5 Abs. 1, a) | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 5 Abs. 1, b) | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 5 Abs. 1, c) | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 5 Abs. 1, d) | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 5 Abs. 1, e) | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 6 Abs. 1 | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 6 Abs. 1<sup>bis</sup> | 07.03.2017 | 01.08.2017 | eingefügt | GS 2017, 8 |
 | § 8 Abs. 2 | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 8 Abs. 3 | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 9 Abs. 1 | 11.03.2008 | 01.08.2008 | geändert | - |
 | § 9 Abs. 2 | 11.03.2008 | 01.08.2008 | geändert | - |
 | § 9 Abs. 3 | 11.03.2008 | 01.08.2008 | geändert | - |
 | § 9 Abs. 5 | 11.03.2008 | 01.08.2008 | geändert | - |
+| § 12 | 07.03.2017 | 01.08.2017 | aufgehoben | GS 2017, 8 |
+| § 13 Abs. 1 | 07.03.2017 | 01.08.2017 | geändert | GS 2017, 8 |
+| § 18<sup>bis</sup> | 07.03.2017 | 01.08.2017 | eingefügt | GS 2017, 8 |
 
 [^1]: SR 0.142.112.681.
 [^2]: SR 0.632.31.
