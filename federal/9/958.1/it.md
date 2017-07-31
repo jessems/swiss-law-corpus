@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Legge federale del 19 giugno 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Legge sull'infrastruttura finanziaria, LInFi)"
 short: "LInFi"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20160101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20160101-it-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari e derivati
 958.1
 
 (Legge sull’infrastruttura finanziaria, LInFi)
-del 19 giugno 2015 (Stato 1° gennaio 2016)
+del 19 giugno 2015 (Stato 1° agosto 2017)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 e 98 capoversi 1 e 2 della Costituzione federale1;
@@ -146,8 +146,8 @@ L sull’infrastruttura finanziaria
 Titolo secondo: Infrastrutture del mercato finanziario
 Capitolo 1: Disposizioni comuni
 Sezione 1:
-Condizioni di autorizzazione e obblighi delle infrastrutture
-del mercato finanziario
+Condizioni di autorizzazione e obblighi delle infrastrutture del mercato
+finanziario
 Art. 4
 
 Obbligo di autorizzazione
@@ -463,12 +463,12 @@ i diritti e gli obblighi dei partecipanti e degli emittenti.
 2 Essa tiene conto degli standard internazionali riconosciuti.
 
 Sezione 2:
-Requisiti particolari per le infrastrutture del mercato finanziario
-di rilevanza sistemica
+Requisiti particolari per le infrastrutture del mercato finanziario di
+rilevanza sistemica
 Art. 22
 
-Infrastrutture del mercato finanziario e processi operativi
-di rilevanza sistemica
+Infrastrutture del mercato finanziario e processi operativi di
+rilevanza sistemica
 
 1 Le controparti centrali, i depositari centrali e i sistemi di pagamento hanno rile-
 
@@ -526,7 +526,7 @@ tali infrastrutture sono soggette all’estero a vigilanza e sorveglianza equiva
 b.
 
 le autorità competenti per la vigilanza e la sorveglianza collaborano con la
-BNS conformemente all’articolo 21 capoverso 2 LBN.
+BNS conformemente all’articolo 21 capoverso 2 LBN7.
 
 Art. 24
 
@@ -545,10 +545,12 @@ sistemica da essa ordinati. Essa consulta la BNS in merito al piano di liquidazi
 zione e le informazioni necessarie per l’elaborazione del piano di liquidazione.
 
 6
+7
 
 8
 
 RS 951.11
+Ora: all’art. 21 lett. b LBN.
 
 L sull’infrastruttura finanziaria
 
@@ -779,12 +781,12 @@ di negoziazione:
 a.
 
 i commercianti di valori mobiliari secondo l’articolo 2 lettera d della legge
-del 24 marzo 19957 sulle borse;
+del 24 marzo 19958 sulle borse;
 
 b.
 
 altri assoggettati alla vigilanza della FINMA secondo l’articolo 3 della legge
-del 22 giugno 20078 sulla vigilanza dei mercati finanziari (LFINMA), sempre che la sede di negoziazione garantisca che essi adempiono condizioni
+del 22 giugno 20079 sulla vigilanza dei mercati finanziari (LFINMA), sempre che la sede di negoziazione garantisca che essi adempiono condizioni
 tecniche e operative equivalenti a quelle dei commercianti di valori mobiliari;
 
 c.
@@ -806,8 +808,8 @@ cio, in particolare sulla loro quotazione.
 
 particolare disposizioni:
 
-7
 8
+9
 
 12
 
@@ -834,8 +836,8 @@ d.
 
 958.1
 
-secondo le quali ai fini dell’ammissione di titoli di partecipazione e di obbligazioni di prestito devono essere osservati gli articoli 7 e 89 della legge del
-16 dicembre 200510 sui revisori (LSR).
+secondo le quali ai fini dell’ammissione di titoli di partecipazione e di obbligazioni di prestito devono essere osservati gli articoli 7 e 810 della legge del
+16 dicembre 200511 sui revisori (LSR).
 
 3 La
 
@@ -896,10 +898,10 @@ Obbligo di comunicazione dei partecipanti
 
 cazioni necessarie alla trasparenza del commercio di valori mobiliari.
 
-9
 10
+11
 
-L’art. 8 non è ancora entrato in vigore.
+L’art. 8, cpv. 1, lett. b a d nonché cpv. 3 non sono ancora in vigore.
 RS 221.302
 
 13
@@ -1724,7 +1726,7 @@ b.
 
 l’autorità estera di vigilanza sui mercati finanziari può trasmettere i dati ad
 altre autorità estere soltanto a condizione che in caso di trasmissione a
-un’autorità penale sia possibile l’assistenza giudiziaria secondo la legge federale del 20 marzo 198111 sull’assistenza internazionale in materia penale;
+un’autorità penale sia possibile l’assistenza giudiziaria secondo la legge federale del 20 marzo 198112 sull’assistenza internazionale in materia penale;
 
 c.
 
@@ -1746,7 +1748,7 @@ gregata e anonimizzata.
 
 senza restrizioni.
 
-11
+12
 
 RS 351.1
 
@@ -1837,11 +1839,11 @@ Verifica
 
 1 Le infrastrutture del mercato finanziario e i gruppi finanziari devono incaricare una
 
-società di audit, abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR12, di effettuare una verifica secondo l’articolo 24 LFINMA13.
+società di audit, abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR13, di effettuare una verifica secondo l’articolo 24 LFINMA14.
 2 Essi devono parimenti far verificare il loro conto annuale e, se del caso, il loro
 
 conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i
-principi della revisione ordinaria del Codice delle obbligazioni (CO)14.
+principi della revisione ordinaria del Codice delle obbligazioni (CO)15.
 3 La FINMA può effettuare verifiche dirette presso le infrastrutture del mercato
 
 finanziario.
@@ -1860,9 +1862,9 @@ Restituzione volontaria dell’autorizzazione
 deve presentare per approvazione alla FINMA un piano di liquidazione.
 2 Il piano di liquidazione deve contenere indicazioni riguardanti:
 
-12
 13
 14
+15
 
 a.
 
@@ -1892,7 +1894,7 @@ Art. 87
 
 Revoca dell’autorizzazione
 
-1 A complemento dell’articolo 37 LFINMA15, la FINMA può revocare l’autoriz-
+1 A complemento dell’articolo 37 LFINMA16, la FINMA può revocare l’autoriz-
 
 zazione o il riconoscimento a un’infrastruttura del mercato finanziario se quest’ultima:
 a.
@@ -1920,7 +1922,7 @@ Misure in caso di insolvenza
 1 Salvo disposizione contraria della presente legge, alle infrastrutture del mercato
 
 finanziario si applicano per analogia gli articoli 24–37 e 37d–37g della legge dell’8
-novembre 193416 sulle banche.
+novembre 193417 sulle banche.
 2 Nel caso di infrastrutture del mercato finanziario di rilevanza sistemica, la FINMA
 
 consulta la BNS prima di adottare misure in caso di insolvenza.
@@ -1938,8 +1940,8 @@ sistema di pagamento da un partecipante nei confronti del quale è stata ordinat
 misura applicabile in caso di insolvenza è giuridicamente vincolante ed efficace nei
 confronti di terzi se:
 
-15
 16
+17
 
 28
 
@@ -2063,26 +2065,26 @@ Campo di applicazione
 finanziarie e non finanziarie che hanno la loro sede in Svizzera.
 2 Per controparti finanziarie s’intendono:
 
-17
 18
 19
 20
+21
 
 30
 
 a.
 
 le banche ai sensi dell’articolo 1 capoverso 1 della legge dell’8 novembre
-193417 sulle banche;
+193418 sulle banche;
 
 b.
 
 i commercianti di valori mobiliari ai sensi dell’articolo 2 lettera d della legge
-del 24 marzo 199518 sulle borse;
+del 24 marzo 199519 sulle borse;
 
 c.
 
-le imprese di assicurazione e riassicurazione ai sensi dell’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 200419 sulla sorveglianza degli
+le imprese di assicurazione e riassicurazione ai sensi dell’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 200420 sulla sorveglianza degli
 assicuratori;
 
 d.
@@ -2094,17 +2096,12 @@ e.
 
 le direzioni dei fondi e i gestori patrimoniali di investimenti collettivi di
 capitale di cui all’articolo 13 capoverso 2 lettere a ed f della legge del
-23 giugno 200620 sugli investimenti collettivi;
+23 giugno 200621 sugli investimenti collettivi;
 
 f.
 
 gli investimenti collettivi di capitale ai sensi della legge del 23 giugno 2006
 sugli investimenti collettivi;
-
-g.
-
-gli istituti di previdenza e le fondazioni d’investimento di cui agli articoli
-48–53k della legge federale del 25 giugno 198221 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 RS 952.0
 RS 954.1
@@ -2113,7 +2110,12 @@ RS 951.31
 
 L sull’infrastruttura finanziaria
 
+g.
+
 958.1
+
+gli istituti di previdenza e le fondazioni d’investimento di cui agli articoli
+48–53k della legge federale del 25 giugno 198222 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 3 Per controparti non finanziarie s’intendono le imprese che non sono controparti
 finanziarie.
@@ -2175,23 +2177,25 @@ le operazioni in derivati su merci che:
 4 Il Consiglio federale può eccettuare i derivati dalle disposizioni del presente capi-
 
 tolo se ciò è conforme a standard internazionali riconosciuti.
-Art. 95
 
-Adempimento di obblighi secondo il diritto estero
+22
 
-Gli obblighi del presente capitolo sono altresì considerati adempiuti se:
-a.
-21
-
-sono adempiuti secondo un diritto estero riconosciuto equivalente dalla
-FINMA; e
 RS 831.40
 
 31
 
 958.1
+Art. 95
 
 Infrastrutture finanziarie
+
+Adempimento di obblighi secondo il diritto estero
+
+Gli obblighi del presente capitolo sono altresì considerati adempiuti se:
+a.
+
+sono adempiuti secondo un diritto estero riconosciuto equivalente dalla
+FINMA; e
 
 b.
 
@@ -2241,19 +2245,19 @@ derivati OTC in corso si situano al di sotto del valore soglia.
 2 Se la media di una posizione lorda calcolata secondo il capoverso 1 di una piccola
 
 controparte non finanziaria esistente supera il valore soglia determinante, tale controparte non è più considerata piccola dopo quattro mesi dal momento del superamento.
-3 Le operazioni in derivati volte a ridurre i rischi non sono prese in considerazione
-
-per il calcolo della media di una posizione lorda se sono direttamente correlate
-all’attività aziendale oppure alla gestione del patrimonio o della liquidità della
-controparte o del gruppo.
 
 32
 
 L sull’infrastruttura finanziaria
 
-Art. 99
-
 958.1
+
+3 Le operazioni in derivati volte a ridurre i rischi non sono prese in considerazione
+
+per il calcolo della media di una posizione lorda se sono direttamente correlate
+all’attività aziendale oppure alla gestione del patrimonio o della liquidità della
+controparte o del gruppo.
+Art. 99
 
 Piccole controparti finanziarie
 
@@ -2325,17 +2329,17 @@ il rischio di controparte a essi connesso.
 2 La FINMA tiene conto degli standard internazionali riconosciuti e dell’evoluzione
 
 del diritto estero. Può scaglionare nel tempo l’introduzione dell’obbligo di compensazione per specifiche categorie di derivati.
-3 Non sottostanno all’obbligo di compensazione:
-
-a.
-
-i derivati che non possono essere compensati da una controparte centrale autorizzata o riconosciuta;
-
 33
 
 958.1
 
 Infrastrutture finanziarie
+
+3 Non sottostanno all’obbligo di compensazione:
+
+a.
+
+i derivati che non possono essere compensati da una controparte centrale autorizzata o riconosciuta;
 
 b.
 
@@ -2398,10 +2402,6 @@ comunicazione.
 
 c si applica per analogia. Le operazioni tra piccole controparti non finanziarie non
 devono essere comunicate.
-4 In caso di compensazione centrale la comunicazione è effettuata dalla controparte
-
-centrale. Se una controparte centrale estera riconosciuta non procede alle comunicazioni, l’obbligo di comunicazione incombe alle controparti.
-5 Per effettuare la comunicazione si può ricorrere a terzi.
 
 34
 
@@ -2409,6 +2409,10 @@ L sull’infrastruttura finanziaria
 
 958.1
 
+4 In caso di compensazione centrale la comunicazione è effettuata dalla controparte
+
+centrale. Se una controparte centrale estera riconosciuta non procede alle comunicazioni, l’obbligo di comunicazione incombe alle controparti.
+5 Per effettuare la comunicazione si può ricorrere a terzi.
 6 In assenza di un repertorio di dati sulle negoziazioni, il Consiglio federale designa
 
 il servizio al quale deve essere effettuata la comunicazione.
@@ -2461,7 +2465,7 @@ Art. 106
 Conservazione dei documenti giustificativi
 
 Le controparti devono conservare i documenti giustificativi delle loro operazioni in
-derivati conformemente alle disposizioni dell’articolo 958f CO22.
+derivati conformemente alle disposizioni dell’articolo 958f CO23.
 
 Sezione 4: Riduzione dei rischi
 Art. 107
@@ -2474,7 +2478,15 @@ di una controparte centrale autorizzata o riconosciuta dalla FINMA vanno osserva
 gli obblighi della presente sezione.
 2 Tali obblighi non si applicano:
 
-22
+23
+
+RS 220
+
+35
+
+958.1
+
+Infrastrutture finanziarie
 
 a.
 
@@ -2489,13 +2501,6 @@ c.
 
 alle operazioni in derivati compensate volontariamente per il tramite di una
 controparte centrale autorizzata o riconosciuta dalla FINMA.
-RS 220
-
-35
-
-958.1
-
-Infrastrutture finanziarie
 
 3 Per motivi di proporzionalità e tenendo conto degli standard internazionali ricono-
 
@@ -2553,6 +2558,13 @@ scambiarsi garanzie adeguate.
 2 Le controparti devono essere in grado di separare adeguatamente le garanzie dai
 
 loro valori patrimoniali.
+
+36
+
+L sull’infrastruttura finanziaria
+
+958.1
+
 3 Gli
 
 accordi di realizzazione mediante trattative private di garanzie scambiate
@@ -2562,14 +2574,7 @@ in caso di esecuzione forzata e di misure applicabili in caso di insolvenza nei 
 4 Il Consiglio federale stabilisce i requisiti che deve soddisfare lo scambio di garan-
 
 zie.
-
-36
-
-L sull’infrastruttura finanziaria
-
 Art. 111
-
-958.1
 
 Operazioni infragruppo
 
@@ -2593,8 +2598,8 @@ d.
 le operazioni effettuate non sono volte a eludere l’obbligo di scambio di garanzie.
 
 Sezione 5:
-Commercio presso sedi di negoziazione e sistemi organizzati
-di negoziazione
+Commercio presso sedi di negoziazione e sistemi organizzati di
+negoziazione
 Art. 112
 
 Obbligo
@@ -2637,8 +2642,12 @@ d.
 
 la disponibilità di informazioni sulla formazione dei prezzi nella rispettiva
 categoria;
+37
 
+958.1
 e.
+
+Infrastrutture finanziarie
 
 il rischio di controparte a essi connesso.
 
@@ -2647,12 +2656,6 @@ il rischio di controparte a essi connesso.
 del diritto estero. Può scaglionare nel tempo l’introduzione dell’obbligo di negoziare
 presso una sede di negoziazione o un sistema di negoziazione per specifiche categorie di derivati.
 3 Non sottostanno all’obbligo di negoziazione secondo l’articolo 112:
-
-37
-
-958.1
-
-Infrastrutture finanziarie
 
 a.
 
@@ -2693,7 +2696,7 @@ Art. 116
 
 Competenze
 
-1 Gli uffici di revisione di cui agli articoli 727 e 727a CO23 verificano, nel quadro
+1 Gli uffici di revisione di cui agli articoli 727 e 727a CO24 verificano, nel quadro
 
 della loro revisione, l’osservanza delle disposizioni del presente capitolo da parte
 delle controparti.
@@ -2701,29 +2704,29 @@ delle controparti.
 3 Sono fatte salve disposizioni derogatorie concernenti la vigilanza e l’alta vigilanza
 
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+
+24
+
+38
+
+RS 220
+
+L sull’infrastruttura finanziaria
+
 Art. 117
+
+958.1
 
 Rendiconto e avviso
 
 1 Le società di audit rendono conto alla FINMA.
 2 In presenza di infrazioni agli obblighi del presente capitolo si applicano gli obbli-
 
-ghi di avviso di cui all’articolo 728c capoversi 1 e 2 CO24.
+ghi di avviso di cui all’articolo 728c capoversi 1 e 2 CO25.
 3 Se, nonostante l’avviso da parte dell’ufficio di revisione, l’impresa non adotta
 
 misure adeguate, l’ufficio di revisione segnala le infrazioni al Dipartimento federale
 delle finanze.
-23
-24
-
-38
-
-RS 220
-RS 220
-
-L sull’infrastruttura finanziaria
-
-958.1
 
 Capitolo 2: Limiti di posizione per i derivati su merci
 Art. 118
@@ -2774,6 +2777,16 @@ chiuda o ridimensioni le posizioni i cui limiti sono stati superati.
 
 zione e ai loro clienti.
 
+25
+
+RS 220
+
+39
+
+958.1
+
+Infrastrutture finanziarie
+
 Capitolo 3: Pubblicità delle partecipazioni
 Art. 120
 
@@ -2789,13 +2802,6 @@ modo una partecipazione che supera, raggiunge o scende al di sotto dei valori so
 del 3, 5, 10, 15, 20, 25, 33⅓, 50 o 66⅔ per cento dei diritti di voto, esercitabili o no,
 deve informarne la società e le borse presso le quali i titoli di partecipazione sono
 quotati.
-
-39
-
-958.1
-
-Infrastrutture finanziarie
-
 2 Non sottostanno a tale obbligo di comunicazione gli intermediari finanziari che
 
 acquistano o alienano azioni oppure diritti di acquisto o alienazione per conto di
@@ -2857,7 +2863,14 @@ Segnalazione alla FINMA
 
 Se hanno motivo di ritenere che un azionista non ha ottemperato al suo obbligo di
 comunicazione, la società o le borse lo segnalano alla FINMA.
+
+40
+
+L sull’infrastruttura finanziaria
+
 Art. 123
+
+958.1
 
 Competenze della FINMA
 
@@ -2886,13 +2899,6 @@ sul termine entro il quale una società deve pubblicare i cambiamenti intervenut
 2 La FINMA può, per motivi importanti, prevedere deroghe o agevolazioni all’ob-
 
 bligo di comunicazione o di pubblicazione, in particolare per operazioni:
-
-40
-
-L sull’infrastruttura finanziaria
-
-958.1
-
 a.
 
 a breve scadenza;
@@ -2945,12 +2951,18 @@ b.
 
 il diritto estero garantisce una protezione degli investitori equivalente a quella garantita dal diritto svizzero.
 
+41
+
+958.1
+
+Infrastrutture finanziarie
+
 3 Prima della quotazione dei loro titoli di partecipazione secondo il capoverso 1, le
 
 società possono stabilire nel loro statuto che l’assuntore non è obbligato a presentare
 un’offerta pubblica d’acquisto secondo gli articoli 135 e 163.
 4 Una società può introdurre in qualsiasi momento nel proprio statuto una disposizione ai sensi del capoverso 3, purché questo non costituisca nei confronti degli
-azionisti un pregiudizio ai sensi dell’articolo 706 CO25.
+azionisti un pregiudizio ai sensi dell’articolo 706 CO26.
 
 Art. 126
 
@@ -2960,19 +2972,9 @@ Commissione delle offerte pubbliche di acquisto
 
 consultazione delle borse, la FINMA istituisce una Commissione delle
 offerte pubbliche di acquisto (Commissione). Tale Commissione è composta di rappresentanti specializzati dei commercianti di valori mobiliari, delle società quotate e
-
-25
-
-RS 220
-
-41
-
-958.1
-
-Infrastrutture finanziarie
-
 degli investitori. L’organizzazione e la procedura della Commissione devono essere
 sottoposte all’approvazione della FINMA.
+
 2 Le disposizioni emanate dalla Commissione secondo la presente legge necessitano
 
 dell’approvazione della FINMA.
@@ -3008,8 +3010,21 @@ Verifica dell’offerta
 
 1 Prima della pubblicazione, l’offerente deve sottoporre l’offerta alla verifica di una
 
-società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR26 oppure alla verifica di un commerciante
+società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR27 oppure alla verifica di un commerciante
 di valori mobiliari.
+
+26
+27
+
+42
+
+RS 220
+RS 221.302
+
+L sull’infrastruttura finanziaria
+
+958.1
+
 2 L’organo di verifica controlla se l’offerta è conforme alla legge e alle disposizioni
 
 di esecuzione.
@@ -3026,17 +3041,6 @@ Pubblicazione dell’esito dell’offerta e proroga del termine
 1 L’offerente deve pubblicare l’esito dell’offerta pubblica di acquisto allo scadere
 
 del termine dell’offerta.
-
-26
-
-42
-
-RS 221.302
-
-L sull’infrastruttura finanziaria
-
-958.1
-
 2 Se le condizioni dell’offerta sono adempiute, l’offerente deve prorogarne il termine
 
 per i detentori di azioni e altri titoli di partecipazione che non l’hanno ancora accettata.
@@ -3060,7 +3064,7 @@ le norme di lealtà in materia di OPA;
 d.
 
 la verifica dell’offerta da parte di una società di audit abilitata dall’Autorità
-federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR27 oppure da parte di un commerciante di valori mobiliari;
+federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 LSR28 oppure da parte di un commerciante di valori mobiliari;
 
 e.
 
@@ -3088,6 +3092,16 @@ esito il consiglio di amministrazione non può compiere negozi giuridici che mod
 decisioni dell’assemblea generale non sottostanno a questa limitazione e possono
 essere eseguite indipendentemente dal fatto che siano state emanate prima o dopo la
 pubblicazione dell’offerta.
+28
+
+RS 221.302
+
+43
+
+958.1
+
+Infrastrutture finanziarie
+
 3 La Commissione emana disposizioni:
 
 a.
@@ -3106,17 +3120,6 @@ Offerte concorrenti
 1 In caso di offerte concorrenti i portatori di titoli di partecipazione della società
 
 bersaglio devono poter scegliere liberamente l’offerta.
-
-27
-
-RS 221.302
-
-43
-
-958.1
-
-Infrastrutture finanziarie
-
 2 La Commissione emana disposizioni sulle offerte concorrenti e sui loro effetti sulla
 
 prima offerta.
@@ -3157,6 +3160,12 @@ borsa. Nel loro statuto le società bersaglio possono aumentare questo limite si
 49 per cento dei diritti di voto.
 2 Il prezzo dell’offerta deve essere almeno pari al più elevato degli importi seguenti:
 
+44
+
+L sull’infrastruttura finanziaria
+
+958.1
+
 a.
 
 il corso in borsa;
@@ -3172,13 +3181,6 @@ prezzi offerti per queste diverse categorie deve essere adeguato.
 4 La FINMA emana disposizioni sull’obbligo di presentare un’offerta. La Commis-
 
 sione ha diritto di proposta.
-
-44
-
-L sull’infrastruttura finanziaria
-
-958.1
-
 5 Se sussistono sufficienti indizi per ritenere che una persona non abbia ottemperato
 
 all’obbligo di presentare un’offerta, la Commissione può, finché la situazione non
@@ -3241,6 +3243,13 @@ procedura.
 
 dietro versamento del prezzo dell’offerta o l’esecuzione dell’offerta di permuta a
 favore dei proprietari dei titoli di partecipazione annullati.
+
+45
+
+958.1
+
+Infrastrutture finanziarie
+
 Art. 138
 
 Compiti della Commissione
@@ -3252,15 +3261,9 @@ delle prescrizioni legali e regolamentari. Essa può pubblicare le sue decisioni
 2 Le
 
 persone e le società soggette all’obbligo di comunicazione di cui all’articolo 134, nonché le persone e le società che possono assumere la qualità di parti
-
-45
-
-958.1
-
-Infrastrutture finanziarie
-
 secondo l’articolo 139 capoversi 2 e 3 devono fornire alla Commissione tutte le
 informazioni e i documenti necessari all’adempimento dei suoi compiti.
+
 3 Se ha notizia di infrazioni alle disposizioni del presente capitolo o di altre irregola-
 
 rità, la Commissione provvede al ripristino della situazione conforme legale e alla
@@ -3275,7 +3278,7 @@ Procedura dinanzi alla Commissione
 
 1 Fatte salve le seguenti eccezioni, alla procedura della Commissione si applicano le
 
-disposizioni della legge federale del 20 dicembre 196828 sulla procedura amministrativa.
+disposizioni della legge federale del 20 dicembre 196829 sulla procedura amministrativa.
 2 Nelle procedure concernenti le OPA hanno qualità di parte:
 
 a.
@@ -3314,26 +3317,24 @@ vata. In tale caso la Commissione trasmette i suoi atti alla FINMA.
 3 L’articolo 139 capoversi 1, 4 e 5 si applica alla procedura di ricorso dinanzi alla
 
 FINMA.
+29
+
+46
+
+RS 172.021
+
+L sull’infrastruttura finanziaria
+
 Art. 141
+
+958.1
 
 Procedura di ricorso al Tribunale amministrativo federale
 
 1 Le decisioni della FINMA in materia di OPA possono essere impugnate con ricor-
 
 so al Tribunale amministrativo federale conformemente alla legge del 17 giugno
-200529 sul Tribunale amministrativo federale.
-28
-29
-
-46
-
-RS 172.021
-RS 173.32
-
-L sull’infrastruttura finanziaria
-
-958.1
-
+200530 sul Tribunale amministrativo federale.
 2 Il ricorso deve essere presentato entro un termine di dieci giorni dalla notifica della
 
 decisione. Il ricorso non ha effetto sospensivo.
@@ -3382,6 +3383,8 @@ Manipolazione del mercato
 
 1 Agisce in maniera illecita chiunque:
 
+30
+
 a.
 
 diffonde pubblicamente informazioni di cui sa o deve sapere che forniscono
@@ -3392,8 +3395,16 @@ b.
 
 esegue operazioni oppure ordini di acquisto o vendita di cui sa o deve sapere
 che forniscono segnali falsi o fuorvianti in merito all’offerta, alla domanda o
-al corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera.
 
+RS 173.32
+
+47
+
+958.1
+
+Infrastrutture finanziarie
+
+al corso di valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera.
 2 Il Consiglio federale emana disposizioni sui comportamenti leciti, in particolare in
 
 relazione a:
@@ -3404,12 +3415,6 @@ operazioni in valori mobiliari volte a stabilizzare i prezzi;
 b.
 
 programmi di riacquisto di valori mobiliari propri.
-
-47
-
-958.1
-
-Infrastrutture finanziarie
 
 Capitolo 6: Strumenti di vigilanza sul mercato
 Art. 144
@@ -3434,7 +3439,7 @@ Art. 145
 Strumenti di vigilanza secondo la LFINMA
 
 Gli strumenti di vigilanza secondo gli articoli 29 capoverso 1, 30, 32, 34 e 35
-LFINMA30 si applicano a tutte le persone che violano gli articoli 120, 121, 124, 142
+LFINMA31 si applicano a tutte le persone che violano gli articoli 120, 121, 124, 142
 o 143.
 Art. 146
 
@@ -3454,6 +3459,17 @@ Violazione del segreto professionale
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
+
+31
+
+48
+
+RS 956.1
+
+L sull’infrastruttura finanziaria
+
+958.1
+
 a.
 
 rivela un segreto che gli è stato confidato o di cui ha avuto notizia nella sua
@@ -3473,17 +3489,6 @@ lettera a oppure lo sfrutta per sé stesso o per altri.
 
 chiunque procura a sé stesso o ad altri un vantaggio patrimoniale con un atto di cui
 al capoverso 1 lettere a o c.
-
-30
-
-48
-
-RS 956.1
-
-L sull’infrastruttura finanziaria
-
-958.1
-
 3 Chi agisce per negligenza è punito con una pena pecuniaria sino a 180 aliquote
 
 giornaliere.
@@ -3495,8 +3500,8 @@ carica, della funzione o dell’esercizio della professione.
 di fornire informazioni a un’autorità e sull’obbligo di testimoniare in giudizio.
 Art. 148
 
-Violazione di disposizioni sulle denominazioni confuse
-o ingannevoli e degli obblighi di comunicazione
+Violazione di disposizioni sulle denominazioni confuse o
+ingannevoli e degli obblighi di comunicazione
 
 È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente:
 a.
@@ -3550,6 +3555,11 @@ Violazione degli obblighi di comunicazione
 a.
 
 viola l’obbligo di comunicazione di cui all’articolo 120 o 121;
+49
+
+958.1
+
+Infrastrutture finanziarie
 
 b.
 
@@ -3566,12 +3576,6 @@ Violazione dell’obbligo di presentare un’offerta
 È punito con la multa sino a 10 milioni di franchi chiunque, intenzionalmente, non
 dà seguito all’obbligo di presentare un’offerta (art. 135) stabilito in una decisione
 passata in giudicato.
-49
-
-958.1
-
-Infrastrutture finanziarie
-
 Art. 153
 
 Violazione degli obblighi da parte della società bersaglio
@@ -3621,21 +3625,22 @@ chiunque, commettendo un atto di cui al capoverso 1, ottiene un vantaggio patrim
 
 que ottiene per sé o per altri un vantaggio patrimoniale sfruttando un’informazione
 privilegiata oppure una raccomandazione fondata su di essa che gli è stata comunicata da una persona di cui al capoverso 1 o che si è procurato commettendo un
-crimine o un delitto, per acquistare o alienare valori mobiliari ammessi al commercio presso una sede di negoziazione in Svizzera oppure per impiegare derivati relativi a tali valori.
+crimine o un delitto, per acquistare o alienare valori mobiliari ammessi al commer-
+
+50
+
+L sull’infrastruttura finanziaria
+
+958.1
+
+cio presso una sede di negoziazione in Svizzera oppure per impiegare derivati relativi a tali valori.
 4 È punito con la multa chiunque, senza appartenere alla cerchia delle persone di cui
 
 ai capoversi 1–3, ottiene per sé o per altri un vantaggio patrimoniale sfruttando
 un’informazione privilegiata oppure una raccomandazione fondata su di essa per
 acquistare o alienare valori mobiliari ammessi al commercio presso una sede di
 negoziazione in Svizzera oppure per impiegare derivati relativi a tali valori.
-
-50
-
-L sull’infrastruttura finanziaria
-
 Art. 155
-
-958.1
 
 Manipolazione dei corsi
 
@@ -3676,6 +3681,11 @@ Art. 157
 Sezione 2: Modifica di altri atti normativi
 Art. 158
 La modifica di altri atti normativi è disciplinata nell’allegato.
+51
+
+958.1
+
+Infrastrutture finanziarie
 
 Sezione 3: Disposizioni transitorie
 Art. 159
@@ -3685,12 +3695,6 @@ Infrastrutture del mercato finanziario
 1 Le infrastrutture del mercato finanziario che, al momento dell’entrata in vigore
 
 della presente legge, dispongono di un’autorizzazione o di un riconoscimento devono presentare una nuova richiesta di autorizzazione o di riconoscimento entro un
-51
-
-958.1
-
-Infrastrutture finanziarie
-
 anno dall’entrata in vigore della presente legge. La procedura di autorizzazione o di
 riconoscimento si limita alla verifica dei nuovi requisiti. Esse possono proseguire la
 loro attività fino alla decisione concernente l’autorizzazione o il riconoscimento.
@@ -3736,26 +3740,28 @@ società se acquista titoli di partecipazione e supera in tal modo il valore sog
 
 sulle OPA per la prima volta il 1° maggio 2013.
 
-Sezione 4: Referendum ed entrata in vigore
-Art. 164
-1 La presente legge sottostà a referendum facoltativo.
-2 Fatto salvo il capoverso 3, il Consiglio federale ne determina l’entrata in vigore.
-
 52
 
 L sull’infrastruttura finanziaria
 
 958.1
 
+Sezione 4: Referendum ed entrata in vigore
+Art. 164
+1 La presente legge sottostà a referendum facoltativo.
+2 Fatto salvo il capoverso 3, il Consiglio federale ne determina l’entrata in vigore.
 3 Pone in vigore gli articoli 112–115 (obbligo di commercio presso una sede di
 
 negoziazione o un sistema organizzato di negoziazione) soltanto se opportuno alla
 luce degli sviluppi internazionali.
-Data dell’entrata in vigore: 1° gennaio 201631
+Data dell’entrata in vigore: 1° gennaio 201632
+Art. 112–115: 1° agosto 201733
 
-31
+32
+33
 
 DCF del 25 nov. 2015.
+O del 5 lug. 2017 (RU 2017 3713).
 
 53
 
@@ -3768,9 +3774,9 @@ Allegato
 
 Modifica di altri atti normativi
 Le leggi qui appresso sono modificate come segue:
-...32
+...34
 
-32
+34
 
 54
 
