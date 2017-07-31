@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.251"
 title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/4868/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/4870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Berufsmaturität an Berufsmittelschulen
 (V Berufsmaturität BMS)
-Vom 7. November 2007 (Stand 1. Juli 2016)
+Vom 7. November 2007 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 18 Abs. 2 und 35 Abs. 1 des Gesetzes über die Berufs- und Weiterbildung (GBW) vom 6. März 2007 1) sowie Art. 8 Abs. 2, 14 Abs. 1, 20 Abs. 1
@@ -192,7 +192,6 @@ Dispensationen
 1
 Wer in einem Fach über die erforderlichen Kenntnisse und Fähigkeiten verfügt,
 kann auf Gesuch hin von der Schulleitung vom Unterricht in diesem Fach dispensiert werden. Im Semesterzeugnis wird der Vermerk «dispensiert» eingetragen. *
-
 4
 
 422.251
@@ -225,9 +224,10 @@ Life Sciences gilt dasselbe für das Fach Mathematik.
 2
 Die mündlichen Prüfungen werden von den jeweiligen Berufsmittelschulen individuell erarbeitet und organisiert.
 § 14b * Validierung
-1
 Die Validierung der Prüfungsaufgaben obliegt der Abteilung Berufsbildung und
 Mittelschule. Sie kann die Validierung Dritten übertragen.
+1
+
 § 15
 Fachexpertinnen und -experten *
 1
@@ -291,15 +291,20 @@ SAR 422.211
 Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann
 auf Gesuch hin durch die Abteilung Berufsbildung und Mittelschule von der Abschlussprüfung dispensiert werden. Im Berufsmaturitätszeugnis wird der Vermerk
 «erfüllt» eingetragen.
+
 1
 
 § 23
 Fremdsprachen
-1
-Auf Wunsch der Lernenden ersetzen vom SBFI anerkannte Fremdsprachendiplome
-einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze Abschlussprüfung. *
+Bei Fremdsprachen kann das Ergebnis einer Diplomprüfung eines vom SBFI anerkannten Fremdsprachendiploms die ganze Abschlussprüfung ersetzen. *
+1bis
+Die Schulleitung setzt den Zeitpunkt fest, bis zu welchem die Schülerinnen und
+Schüler entscheiden müssen, ob das Ergebnis der Diplomprüfung oder dasjenige der
+Abschlussprüfung als Prüfungsnote angerechnet werden soll. *
 2
-Bei einer Wiederholung der Abschlussprüfung werden nur während des Repetitionsjahrs erworbene Fremdsprachendiplome angerechnet. *
+…*
+1
+
 § 24
 Form und Dauer
 1
@@ -327,26 +332,26 @@ letzten Semester statt, in welchem das entsprechende Fach unterrichtet worden is
 Nachprüfung
 1
 Die Schulleitung ordnet für Berufsmaturandinnen beziehungsweise Berufsmaturanden, die aus entschuldbaren Gründen an Fachprüfungen nicht teilnehmen konnten, eine Nachprüfung an, sobald der Hinderungsgrund weggefallen ist.
-2
-Dauert die Hinderung länger als drei Monate, ist die Nachprüfung im Rahmen der
-nächsten ordentlichen Prüfungsperiode abzulegen.
+
 7
 
 422.251
+2
+
+Dauert die Hinderung länger als drei Monate, ist die Nachprüfung im Rahmen der
+nächsten ordentlichen Prüfungsperiode abzulegen.
 § 28
 Ersatzprüfung für Kaufleute
+1
 Wer den Berufsmaturitätsabschluss (M-Profil) nicht bestanden hat, erhält das eidgenössische Fähigkeitszeugnis Kauffrau/Kaufmann erweiterte Grundbildung
 (E-Profil), sofern die Bedingungen für dessen Erwerb erfüllt sind.
 2
 Wer auch die Bedingungen für das E-Profil nicht erfüllt, kann dafür eine Ersatzprüfung absolvieren, wobei wahlweise entweder alle Fächer mit ungenügender Berufsmaturitätsfachnote oder alle für das E-Profil relevanten Fächer geprüft werden.
 3
-Wer die Bedingungen des M-Profils erfüllt, nicht aber die Bedingungen des
-E-Profils, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren.
+Wer die Bedingungen des M-Profils erfüllt, nicht aber die Bedingungen des EProfils, kann eine Ersatzprüfung für alle ungenügenden Fächer des E-Profils absolvieren.
 4
 Die Ersatzprüfung kann unmittelbar im Anschluss an die Prüfungsperiode oder im
 Rahmen der nächsten ordentlichen Prüfungsperiode abgelegt werden.
-1
-
 § 29
 Bewertung der Ersatzprüfung für Kaufleute
 1
@@ -362,9 +367,9 @@ Aufnahmeprüfungsfach Englisch
 An der Aufnahmeprüfung im Jahr 2008 wird das Fach Englisch nicht geprüft.
 § 31
 Publikation und Inkrafttreten
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2008 in Kraft.
-1
 
 Aarau, 7. November 2007
 
@@ -708,6 +713,9 @@ Beschluss
 03.06.2015
 03.06.2015
 03.06.2015
+03.05.2017
+03.05.2017
+03.05.2017
 
 10
 
@@ -717,6 +725,9 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 8 Abs. 3, lit. d)
@@ -724,6 +735,9 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 4
+§ 23 Abs. 1
+§ 23 Abs. 1bis
+§ 23 Abs. 2
 
 Änderung
 aufgehoben
@@ -731,6 +745,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2015/6-3
@@ -738,6 +755,9 @@ AGS 2015/6-3
 AGS 2015/6-3
 AGS 2015/6-3
 AGS 2015/6-3
+AGS 2017/5-20
+AGS 2017/5-20
+AGS 2017/5-20
 
 422.251
 
@@ -794,6 +814,9 @@ Ingress
 § 22
 § 22a
 § 23 Abs. 1
+§ 23 Abs. 1
+§ 23 Abs. 1bis
+§ 23 Abs. 2
 § 23 Abs. 2
 § 24 Abs. 1
 § 24 Abs. 1, lit. a)
@@ -802,9 +825,6 @@ Ingress
 § 24 Abs. 2
 § 24 Abs. 3
 § 24 Abs. 3
-§ 24 Abs. 4
-§ 24 Abs. 4
-§ 25
 
 Beschluss
 19.05.2010
@@ -858,16 +878,16 @@ Beschluss
 14.05.2014
 14.05.2014
 14.05.2014
+03.05.2017
+03.05.2017
 14.05.2014
+03.05.2017
 14.05.2014
 14.05.2014
 14.05.2014
 19.11.2008
 14.05.2014
 19.11.2008
-14.05.2014
-19.11.2008
-14.05.2014
 14.05.2014
 
 Inkrafttreten
@@ -922,16 +942,16 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2017
+01.08.2017
 01.08.2014
+01.08.2017
 01.08.2014
 01.08.2014
 01.08.2014
 01.01.2009
 01.08.2014
 01.01.2009
-01.08.2014
-01.01.2009
-01.08.2014
 01.08.2014
 
 Änderung
@@ -986,16 +1006,16 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
 aufgehoben
 
 AGS Fundstelle
@@ -1050,22 +1070,25 @@ AGS 2010 S. 92
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
+AGS 2017/5-20
+AGS 2017/5-20
 AGS 2014/3-19
+AGS 2017/5-20
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2014/3-19
 AGS 2008 S. 549
 AGS 2014/3-19
 AGS 2008 S. 549
-AGS 2014/3-19
-AGS 2008 S. 549
-AGS 2014/3-19
 AGS 2014/3-19
 
 11
 
 422.251
 Element
+§ 24 Abs. 4
+§ 24 Abs. 4
+§ 25
 § 29 Abs. 2
 Anhang 1
 Anhang 2
@@ -1075,6 +1098,9 @@ Anhang 4
 12
 
 Beschluss
+19.11.2008
+14.05.2014
+14.05.2014
 14.05.2014
 03.06.2015
 03.06.2015
@@ -1082,6 +1108,9 @@ Beschluss
 03.06.2015
 
 Inkrafttreten
+01.01.2009
+01.08.2014
+01.08.2014
 01.08.2014
 01.07.2016
 01.07.2016
@@ -1089,6 +1118,9 @@ Inkrafttreten
 01.07.2016
 
 Änderung
+eingefügt
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1096,6 +1128,9 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2008 S. 549
+AGS 2014/3-19
+AGS 2014/3-19
 AGS 2014/3-19
 AGS 2015/6-3
 AGS 2015/6-3
