@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.211"
 title: "Verordnung über die Anstellung und Löhne der Lehrpersonen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/4609/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/4610/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Anstellung und Löhne der Lehrpersonen (VALL)
-Vom 13. Oktober 2004 (Stand 1. Januar 2017)
+Vom 13. Oktober 2004 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 4 Abs. 1, 6, 17 Abs. 2, 24 Abs. 2, 26 Abs. 3, 28 Abs. 2,
@@ -608,22 +608,21 @@ Feiertage sind den Sonntagen gleichgestellt. Als Feiertage gelten der Bundesfeie
 2
 Die Anstellungsbehörde kann Lehrpersonen an den übrigen lokalen Feiertagen, an
 denen der reguläre Schulunterricht ausfällt, zur Teilnahme an speziellen Schulveranstaltungen verpflichten.
-§ 41
-Bezahlter und unbezahlter Kurzurlaub
-1
-Lehrpersonen erhalten bezahlten Kurzurlaub für
-a) * eigene Heirat oder Eintragung der eigenen Partnerschaft
-b) * Heirat oder Eintragung der Partnerschaft in der eigenen
-Familie
-c) * Geburt eigener Kinder, für den Vater
 
 12
 
-3 Tage
-1 Tag
-3 Tage
-
 411.211
+
+§ 41
+Bezahlter und unbezahlter Kurzurlaub
+Lehrpersonen erhalten bezahlten Kurzurlaub für
+a) * eigene Heirat oder Eintragung der eigenen Partnerschaft
+3 Tage
+b) * Heirat oder Eintragung der Partnerschaft in der eigenen
+Familie
+1 Tag
+c) * Geburt eigener Kinder, für den Vater
+3 Tage
 d) * beim Tod der Ehe- oder Lebenspartnerin oder des Eheoder Lebenspartners sowie der eingetragenen Partnerin
 oder des eingetragenen Partners, von Kindern, von Eltern, von Schwiegereltern und Geschwistern
 3 Tage
@@ -658,6 +657,8 @@ Der gewünschte Zeitpunkt des Jugendurlaubes ist der Anstellungsbehörde mindest
 5
 Abwesenheiten gemäss Absatz 1, die in die unterrichtsfreie Zeit fallen, können
 nicht kompensiert werden.
+1
+
 § 42
 Unbezahlter und bezahlter Urlaub
 1
@@ -667,26 +668,25 @@ maximale Dauer beträgt ein Jahr.
 Das Departement Bildung, Kultur und Sport kann bezahlten Urlaub gewähren für
 die berufliche Weiterbildung und Arbeitseinsätze, die im öffentlichen Interesse geboten sind. Die Lehrperson hat sich allfällige durch entsprechende Arbeitseinsätze
 entstandene weitergehende Lohnansprüche auf ihren Lohn anrechnen zu lassen.
+
+13
+
+411.211
 § 43
 Urlaub bei Schwangerschaft und Mutterschaft
-1
 Lehrerinnen haben Anspruch auf Schwangerschafts- und Mutterschaftsurlaub während 13 Schulwochen.
 2
 Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutterschaftsurlaubs
 sind ab der Niederkunft zu beziehen. Er wird durch die in den Urlaub fallenden
 Schulferien entsprechend verlängert. *
-
-13
-
-411.211
 2bis
-
 Schiebt die Lehrerin den Anspruch auf Mutterschaftsentschädigung gemäss
 Art. 16c Abs. 2 des Bundesgesetzes über den Erwerbsersatz für Dienstleistende und
 bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 1) zufolge
 längeren Spitalaufenthalts des Neugeborenen auf, wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit ist unbezahlter Urlaub zu beziehen. *
 3
 Während des Schwangerschafts- und Mutterschaftsurlaubs und den davon berührten Schulferien ruhen die dem Berufsauftrag zugrunde liegenden Pflichten.
+1
 
 7. Lohn
 § 44
@@ -718,13 +718,6 @@ Abs. 2 LDLP;
 c)
 das pflichtgemässe Ermessen der Anstellungsbehörde in den Fällen von § 46
 dieser Verordnung.
-§ 46
-Eingriff in die Lohnentwicklung
-1
-Bei andauernd ungenügenden Leistungen oder mangelnder Bereitschaft, die im
-Anstellungsvertrag vereinbarte Arbeit zu verrichten, stoppt die Anstellungsbehörde
-nach Rücksprache mit dem Departement Bildung, Kultur und Sport die Lohnentwicklung.
-
 1)
 2)
 
@@ -734,6 +727,12 @@ SR 834.1
 SAR 411.210
 
 411.211
+§ 46
+Eingriff in die Lohnentwicklung
+1
+Bei andauernd ungenügenden Leistungen oder mangelnder Bereitschaft, die im
+Anstellungsvertrag vereinbarte Arbeit zu verrichten, stoppt die Anstellungsbehörde
+nach Rücksprache mit dem Departement Bildung, Kultur und Sport die Lohnentwicklung.
 § 47
 Dienstaltersgeschenke
 1
@@ -772,6 +771,10 @@ sind.
 2
 Der Regierungsrat entscheidet über die ausnahmsweise Ausrichtung einer Arbeitsmarktzulage für bestimmte Funktionen oder für einzelne Lehrpersonen sowie
 über die Höhe und Zeitdauer dieser Arbeitsmarktzulage.
+
+15
+
+411.211
 § 50
 Lohnfortzahlung bei Krankheit und Unfall
 1
@@ -780,16 +783,10 @@ werden bei der Ermittlung des Anspruchs auf Lohnfortzahlung zusammengerechnet.
 2
 Wird die Arbeit nach der Beendigung der Lohnfortzahlung und Lohnersatzleistung
 für mindestens 3 Monate wieder aufgenommen, wird ein neuer Anspruch begründet. *
-
-15
-
-411.211
 3
-
 Dauert die Arbeitsunfähigkeit länger als drei Tage, so können die Vorgesetzten ein
 Arztzeugnis verlangen. Bestehen berechtigte Zweifel an der Arbeitsunfähigkeit,
 kann bereits ab dem ersten Tag der Abwesenheit ein Arztzeugnis verlangt werden. *
-
 § 51
 
 Lohnfortzahlung bei Militär-, Zivilschutz-, Feuerwehr- und zivilem Ersatzdienst
@@ -817,23 +814,12 @@ Text im betreffenden Erlass eingefügt.
 Die Verordnung über die Staatsbeiträge an das Volksschulwesen vom 6. November
 1978 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-3
-Die Verordnung über die psychologischen und ärztlichen Schuldienste vom
-25. April 1988 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-4
-Die Verordnung über den Urlaub von Lehrkräften an öffentlichen Schulen (Urlaubsverordnung) vom 12. Mai 1975 6) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
 1
 
 1)
 2)
 3)
-
 4)
-5)
-
-6)
 
 16
 
@@ -842,39 +828,71 @@ AGS Bd. 12 S. 257; Bd. 13 S. 571; Bd. 14 S. 43; 1997 S. 142, 241
 AGS 2000 S. 282; 2001 S. 39, 242; 2002 S. 185; 2003 S. 33, 127, 311; 2004 S. 42
 (SAR 165.131)
 AGS Bd. 9 S. 627; aufgehoben (AGS 2006 S. 215)
-AGS Bd. 12 S. 587; Bd. 13 S. 53, 281; Bd. 14 S. 125, 657 1995 S. 51; 1997 S. 387; 2003
-S. 247, 325 (SAR 405.111)
-AGS Bd. 9 S. 105; aufgehoben (AGS 2006 S. 268)
 
 411.211
-5
+3
 
-Die Verordnung über die Volksschule vom 29. April 1985 1) wird wie folgt geändert:
+Die Verordnung über die psychologischen und ärztlichen Schuldienste vom
+25. April 1988 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+4
+Die Verordnung über den Urlaub von Lehrkräften an öffentlichen Schulen (Urlaubsverordnung) vom 12. Mai 1975 2) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+5
+Die Verordnung über die Volksschule vom 29. April 1985 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 6
-Die Verordnung über den Vollzug der Berufsbildungsgesetzgebung (Berufsbildungsverordnung) vom 23. Dezember 1985 2) wird wie folgt geändert:
+Die Verordnung über den Vollzug der Berufsbildungsgesetzgebung (Berufsbildungsverordnung) vom 23. Dezember 1985 4) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 7
 Die Verordnung über die Organisation der Kantonalen Schule für Berufsbildung in
-Aarau vom 28. September 1981 3) wird wie folgt geändert:
+Aarau vom 28. September 1981 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 8
 Die Verordnung über die Schweizerischen Bauschule Aarau (SBA) vom
-12. September 2000 4) wird wie folgt geändert:
+12. September 2000 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 9
 Die Verordnung über die Mittelschulen (Mittelschulverordnung) vom 28. Juni
-1995 5) wird wie folgt geändert:
+1995 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 10
-Die Verordnung über die Sonderschulung vom 2. Mai 1988 6) wird wie folgt geändert:
+Die Verordnung über die Sonderschulung vom 2. Mai 1988 8) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 11
-Die Verordnung über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt vom 2. Dezember 1985 7) wird wie folgt geändert:
+Die Verordnung über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt vom 2. Dezember 1985 9) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+AGS Bd. 12 S. 587; Bd. 13 S. 53, 281; Bd. 14 S. 125, 657 1995 S. 51; 1997 S. 387; 2003
+S. 247, 325 (SAR 405.111)
+AGS Bd. 9 S. 105; aufgehoben (AGS 2006 S. 268)
+AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119;
+1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68 (SAR 421.311)
+AGS Bd. 11 S. 625; aufgehoben (AGS 2007 S. 420)
+AGS Bd. 10 S. 436; aufgehoben (AGS 2004 S. 317)
+AGS 2000 S. 123; aufgehoben (AGS 2007 S. 420)
+AGS 1995 S. 77; 1996 S. 46; 1999 S. 132; 2000 S. 98; 2001 S. 26; 2002 S. 99, 151, 171;
+2003 S. 25, 77; 253; 2004 S. 73, 91 (SAR 423.111)
+AGS Bd. 12 S. 605; aufgehoben (AGS 2006 S. 231)
+AGS Bd. 11 S. 609; aufgehoben (AGS 2006 S. 216)
+
+17
+
+411.211
 12
+
 Die Verordnung über die Aargauische Maturitätsschule für Erwachsene vom
-9. September 1991 8) wird wie folgt geändert:
+9. September 1991 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 54 *
 
@@ -888,32 +906,6 @@ Text im betreffenden Erlass eingefügt.
 
 …
 
-1)
-
-2)
-3)
-4)
-5)
-
-6)
-7)
-8)
-
-AGS Bd. 11 S. 489, 577; Bd. 12 S. 101; Bd. 13 S. 9, 135, 529; Bd. 14 S. 101; 1996 S. 119;
-1998 S. 181; 2000 S. 81; 2002 S. 188, 422; 2003 S. 251; 2004 S. 68 (SAR 421.311)
-AGS Bd. 11 S. 625; aufgehoben (AGS 2007 S. 420)
-AGS Bd. 10 S. 436; aufgehoben (AGS 2004 S. 317)
-AGS 2000 S. 123; aufgehoben (AGS 2007 S. 420)
-AGS 1995 S. 77; 1996 S. 46; 1999 S. 132; 2000 S. 98; 2001 S. 26; 2002 S. 99, 151, 171;
-2003 S. 25, 77; 253; 2004 S. 73, 91 (SAR 423.111)
-AGS Bd. 12 S. 605; aufgehoben (AGS 2006 S. 231)
-AGS Bd. 11 S. 609; aufgehoben (AGS 2006 S. 216)
-AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
-(SAR 453.111)
-
-17
-
-411.211
 § 57 *
 
 …
@@ -936,10 +928,9 @@ AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 
 
 § 62
 Publikation von Änderungen
+1
 Änderungen dieser Verordnung, welche eine Verschlechterung der Stellung der
 Lehrpersonen mit sich bringen, sind vier Monate vor ihrem Inkrafttreten zu publizieren.
-1
-
 § 63
 Publikation und Inkrafttreten
 1
@@ -954,7 +945,12 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
+1)
+
 18
+
+AGS Bd. 13 S. 600; Bd. 14 S. 696; 1996 S. 385; 1998 S. 47; 2001 S. 109; 2003 S. 78
+(SAR 453.111)
 
 411.211
 
@@ -1345,7 +1341,9 @@ Anhang I
 02.12.2015
 16.12.2015
 16.12.2015
+10.08.2016
 26.10.2016
+03.05.2017
 
 01.08.2013
 01.08.2013
@@ -1371,7 +1369,9 @@ Anhang I
 01.02.2016
 01.08.2016
 01.08.2016
+01.08.2017
 01.01.2017
+01.08.2017
 
 § 1 Abs. 2
 § 23 Abs. 1
@@ -1397,7 +1397,9 @@ Anhang I
 § 1a
 § 3 Abs. 1, lit. g)
 Anhang I
+Anhang I
 § 3 Abs. 1, lit. f)
+Anhang I
 
 20
 
@@ -1438,7 +1440,9 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
+Inhalt geändert
 geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1476,7 +1480,9 @@ AGS 2015/3-13
 AGS 2015/6-30
 AGS 2016/3-16
 AGS 2016/3-15
+AGS 2017/5-4
 AGS 2016/7-29
+AGS 2017/5-21
 
 411.211
 
@@ -1912,14 +1918,20 @@ Inkrafttreten
 Anhang I
 Anhang I
 Anhang I
+Anhang I
+Anhang I
 
 27.06.2012
 17.12.2014
 16.12.2015
+10.08.2016
+03.05.2017
 
 01.08.2013
 01.08.2015
 01.08.2016
+01.08.2017
+01.08.2017
 
 22
 
@@ -1961,6 +1973,8 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2011/3-30
@@ -1999,10 +2013,12 @@ AGS 2011/3-30
 AGS 2012/7-11
 AGS 2014/6-22
 AGS 2016/3-15
+AGS 2017/5-4
+AGS 2017/5-21
 
 411.211
 
-Anhang 1 *) (Stand 1. August 2016)
+Anhang 1 *) (Stand 1. August 2017)
 Pensenplan
 Die Anzahl der zu erteilenden Unterrichtslektionen pro Schulwoche (erteiltes
 Pensum) bei einem Beschäftigungsgrad von 100 % (Normalpensum) richtet sich
@@ -2096,25 +2112,25 @@ Bezirksschule
 
 Kantonale Schule für Berufsbildung
 
+27
+
 26
 
 25
 
-24
+29
+
+28
+
+27
+
+Instrumentalunterricht übrige Sekundarstufe II
 
 28
 
 27
 
 26
-
-Instrumentalunterricht übrige Sekundarstufe II
-
-27
-
-26
-
-25
 
 Sportunterricht Mittelschulen 3)
 
@@ -2126,11 +2142,11 @@ Sportunterricht Mittelschulen 3)
 
 Sportunterricht übrige Sekundarstufe II
 
+27
+
 26
 
 25
-
-24
 
 Bildnerisches Gestalten Mittelschulen 3)
 
@@ -2143,11 +2159,11 @@ Bildnerisches Gestalten Mittelschulen 3)
 Bildnerisches Gestalten
 übrige Sekundarstufe II
 
+25
+
 24
 
 23
-
-22
 
 Musikunterricht Mittelschulen 3)
 
@@ -2159,25 +2175,25 @@ Musikunterricht Mittelschulen 3)
 
 Musikunterricht übrige Sekundarstufe II
 
-23
-
-22
-
-21
-
-Berufsfachschule
-
 24
 
 23
 
 22
 
+Berufsfachschule
+
+25
+
+24
+
+23
+
 Instrumentalunterricht Mittelschulen
 
 *)
 
-3)
+4)
 
 Anhang 1 zur Verordnung über die Anstellung der Lehrpersonen (VALL) vom 13. Oktober
 2004 (SAR 411.211)
@@ -2187,11 +2203,11 @@ Anhang 1 zur Verordnung über die Anstellung der Lehrpersonen (VALL) vom 13. Okt
 411.211
 Höhere Fachschule
 
+23
+
 22
 
 21
-
-20
 
 Mittelschule
 
@@ -2203,16 +2219,16 @@ Mittelschule
 
 Berufsmittelschule
 
+25
+
 24
 
 23
 
-22
-
 1)
 2)
-
 3)
+4)
 
 2
 
@@ -2220,3 +2236,4 @@ Die nachstehenden Zahlen beziehen sich grundsätzlich auf die Anzahl Lektionen.
 Massgebend ist der dem vollendeten 50. beziehungsweise 60. Altersjahr folgende
 1. August beziehungsweise 1. Februar.
 Ausnahmen: In Verbindung mit Projektunterricht und Maturaarbeit oder als Schwerpunktoder Ergänzungsfach wird vom Normalpensum der Mittelschule ausgegangen.
+Ausnahme: In Verbindung mit Projektunterricht und Maturaarbeit wird vom Normalpensum der Mittelschule ausgegangen.
