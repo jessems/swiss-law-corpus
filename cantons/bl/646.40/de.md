@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/1578/show_as_json"
+version: "2017-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/1729/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Berufsauftrag und die Arbeitszeit von Lehrpersonen
 
-Vom 15.03.2005 (Stand 01.08.2016)
+Vom 15.03.2005 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -39,7 +39,7 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>5</sup> Der Bereich C umfasst unter anderem die Teilnahme an Konferenzen, Konventen, Fachschaftssitzungen, Behördensitzungen, Absprachen mit anderen Lehrpersonen, Gemeinschaftsanlässen, Schulentwicklung und Evaluation.
 
-<sup>6</sup> Lehrpersonen, welche die Altersentlastung beziehen, leisten den Anteil der Jahresarbeitszeit, den sie nicht in den Bereichen A und B erbringen, insbesondere in den Bereichen C und D.
+<sup>6</sup> … \*
 
 <sup>7</sup> Bei einem Unterrichtsausfall infolge Urlaub, Krankheit etc. von mehr als 1 Woche wird neben den Bereichen A und B, die Jahresarbeitszeit auch in den Bereichen C, D und E gekürzt. \*
 
@@ -136,6 +136,8 @@ festgesetzten, bezahlten arbeitsfreien Tagen oder Halbtagen sind nicht zulässig
 
 <sup>3</sup> Die Regelungen gemäss den Absätzen 1 und 2 gelten bis zur Inkraftsetzung der rechtlichen Grundlagen für den erneuerten Berufsauftrag der Lehrpersonen. \*
 
+<sup>4</sup> Legt die Bildungs-, Kultur- und Sportdirektion zusätzliche schulfreie Tage für 2 Wochen Weihnachtsferien fest, verwenden die Lehrpersonen die freiwerdende Arbeitszeit für weitere ihnen im Rahmen des Berufsauftrags übertragene Aufgaben, davon 2 Tage in der unterrichtsfreien Zeit für gemeinschaftliche Aufgaben der Schule. \*
+
 ###### § 13 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. August 2005 in Kraft.
@@ -159,6 +161,8 @@ GS 35.0491
 | 16.08.2016 | 01.08.2016 | § 12a Abs. 1 | geändert | GS 2016.033 |
 | 16.08.2016 | 01.08.2016 | § 12a Abs. 2 | eingefügt | GS 2016.033 |
 | 16.08.2016 | 01.08.2016 | § 12a Abs. 3 | eingefügt | GS 2016.033 |
+| 15.11.2016 | 01.08.2017 | § 12a Abs. 4 | eingefügt | GS 2016.064 |
+| 17.01.2017 | 01.08.2017 | § 2 Abs. 6 | aufgehoben | GS 2017.008 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -166,6 +170,7 @@ GS 35.0491
 |---|---|---|---|---|
 | Erlass | 15.03.2005 | 01.08.2005 | Erstfassung | GS 35.0491 |
 | § 2 Abs. 3 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
+| § 2 Abs. 6 | 17.01.2017 | 01.08.2017 | aufgehoben | GS 2017.008 |
 | § 2 Abs. 7 | 16.06.2009 | 01.08.2009 | eingefügt | GS 36.1137 |
 | § 3 Abs. 5 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 4 Abs. 3 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
@@ -177,6 +182,7 @@ GS 35.0491
 | § 12a Abs. 1 | 16.08.2016 | 01.08.2016 | geändert | GS 2016.033 |
 | § 12a Abs. 2 | 16.08.2016 | 01.08.2016 | eingefügt | GS 2016.033 |
 | § 12a Abs. 3 | 16.08.2016 | 01.08.2016 | eingefügt | GS 2016.033 |
+| § 12a Abs. 4 | 15.11.2016 | 01.08.2017 | eingefügt | GS 2016.064 |
 
 [^1]: GS 33.1248, SGS 150.1
 [^2]: GS 33.1033, SGS 153.11
