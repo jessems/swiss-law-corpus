@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "132.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/129356/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/129359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23030"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Steuerzahlenden mit der absoluten Steuerkraft der jeweiligen Gruppe
 multipliziert; die Summe dieser Produkte wird durch die Summe der
 absoluten Steuerkraft der Gruppen geteilt. Massgebend ist die Formel 7 im Anhang zu dieser Verordnung.
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 1
 
@@ -134,7 +134,7 @@ wirken.
 § 13. 1 Das ARE ermittelt die Fläche der Gemeinden (Gemeinde- ARE an Statisgebiet) und das Neigungsgebiet der Gemeinden gemäss §§ 24 und 25. tisches Amt
 2 Das ARE meldet die entsprechenden Werte bis 31. März dem Statistischen Amt.
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 3
 
@@ -201,7 +201,15 @@ b.
 c.
 d.
 
-F. Verfahren
+F. Ausgabenkompetenzen und Verfahren9
+§ 15 a.8 Das Gemeindeamt entscheidet im Rahmen der Ausgaben- Ausgabenkompetenzen
+kompetenz des Regierungsrates endgültig über Beiträge aus dem
+a. Ressourcenausgleich,
+b. demografischen Sonderlastenausgleich,
+c. geografisch-topografischen Sonderlastenausgleich,
+d. individuellen Sonderlastenausgleich,
+e. Zentrumslastenausgleich,
+f. Übergangsausgleich.
 § 16. 1 Das Gemeindeamt eröffnet den politischen Gemeinden Festsetzung
 und den Schulgemeinden bis Ende Juni des Vorjahres mit rechtsmittel- der Ausgleichsfähiger Verfügung die Ausgleichsfaktoren gemäss § 14 Abs. 1 lit. a–n. faktoren
 2 Das Gemeindeamt informiert die politischen Gemeinden und die
@@ -210,22 +218,24 @@ Schüler gemäss § 14 Abs. 1 lit. o.
 § 17. Das Statistische Amt veröffentlicht nach Ablauf der Rechts- Veröffentlichung
 mittelfrist die Ausgleichsfaktoren gemäss § 16 Abs. 1 umgehend elektronisch auf seiner Website. Es gibt an, welche der Ausgleichsfaktoren
 strittig sind.
-§ 18. 1 Auf der Grundlage der Ausgleichsfaktoren legt das Ge- Festlegung der
-meindeamt bis Ende August des Vorjahres gegenüber den politischen Beiträge
+
+1. 10. 17 - 98
+
+5
+
+132.11
+Festlegung der
+Beiträge
+
+Finanzausgleichsverordnung (FAV)
+
+§ 18. 1 Auf der Grundlage der Ausgleichsfaktoren legt das Gemeindeamt bis Ende August des Vorjahres gegenüber den politischen
 Gemeinden und den Schulgemeinden die Ausgleichsbeiträge bei folgenden Instrumenten fest:
 a. Ressourcenzuschuss,
 b. Ressourcenabschöpfung,
 c. demografischer Sonderlastenausgleich,
 d. geografisch-topografischer Sonderlastenausgleich,
 e. Zentrumslastenausgleich.
-1. 1. 12 - 75
-
-5
-
-132.11
-
-Finanzausgleichsverordnung (FAV)
-
 2 Soweit ein Ausgleichsfaktor angefochten ist, werden die Beiträge
 vorläufig festgelegt.
 3 Der demografische Sonderlastenausgleich wird nur gegenüber
@@ -256,18 +266,19 @@ und Schüler
 § 21. 1 Massgebend für die Zahl der Schülerinnen und Schüler
 einer Schulgemeinde gemäss § 19 Abs. 4 FAG ist das Schuljahr, das im
 Bemessungsjahr beginnt.
-2 Umfasst eine Schulgemeinde mehrere politische Gemeinden,
-bestimmt sich die Zahl der Schülerinnen und Schüler nach dem Wohnsitz in den einzelnen politischen Gemeinden.
-3 Für den Anteil der Schulgemeinden in Formel 5c im Anhang 1
-zum Finanzausgleichsgesetz sind nur die Schülerinnen und Schüler mit
-Wohnsitz in der politischen Gemeinde zu berücksichtigen. Anspruchsberechtigt sind die Schulgemeinden auf dem Gebiet der politischen
-Gemeinde.
 
 6
 
 Finanzausgleichsverordnung (FAV)
 
 132.11
+
+2 Umfasst eine Schulgemeinde mehrere politische Gemeinden,
+bestimmt sich die Zahl der Schülerinnen und Schüler nach dem Wohnsitz in den einzelnen politischen Gemeinden.
+3 Für den Anteil der Schulgemeinden in Formel 5c im Anhang 1
+zum Finanzausgleichsgesetz sind nur die Schülerinnen und Schüler mit
+Wohnsitz in der politischen Gemeinde zu berücksichtigen. Anspruchsberechtigt sind die Schulgemeinden auf dem Gebiet der politischen
+Gemeinde.
 
 § 22. Folgende Aufgaben der funktionalen Gliederung sind in die Aufgaben
 Abgeltung des demografischen Sonderlastenausgleichs einbezogen:
@@ -291,20 +302,22 @@ Quotient zwischen dem Anteil des Gemeindegebiets mit einer Hangneigung über 35%
 des Bundesamtes für Landestopografie swisstopo unter Anwendung des
 geglätteten 25-Meter-Rasters.
 3 Massgebend ist die Formel 13 im Anhang zu dieser Verordnung.
-§ 26. Folgende Aufgaben der funktionalen Gliederung sind in die Aufgaben
+
+1. 10. 17 - 98
+
+7
+
+132.11
+Aufgaben
+
+Finanzausgleichsverordnung (FAV)
+
+§ 26. Folgende Aufgaben der funktionalen Gliederung sind in die
 Abgeltung des geografisch-topografischen Sonderlastenausgleichs einbezogen:
 a. Feuerwehr und Feuerpolizei,
 b. Gemeindestrassen,
 c. Gewässerunterhalt und -verbauung,
 d. Forstwesen.
-
-1. 1. 12 - 75
-
-7
-
-132.11
-
-Finanzausgleichsverordnung (FAV)
 
 D. Individueller Sonderlastenausgleich
 Berechtigung
@@ -336,16 +349,16 @@ Schulgemeinden
 
 § 29. 1 Die Nettoaufwendungen der Schulgemeinden werden anteilsmässig in den entsprechenden Nettoaufwendungen der politischen
 Gemeinden berücksichtigt (Umlage).
-2 Sind Schulgemeinden und politische Gemeinde nicht gebietsgleich, erfolgt die Umlage entsprechend dem Anteil der berichtigten
-absoluten Steuerkraft der politischen Gemeinde auf dem Gebiet einer
-Schulgemeinde gemessen an der gesamten berichtigten absoluten
-Steuerkraft der Schulgemeinde. Massgebend ist das zweite dem Ausgleichsjahr vorangehende Jahr.
-
 8
 
 Finanzausgleichsverordnung (FAV)
 
 132.11
+
+2 Sind Schulgemeinden und politische Gemeinde nicht gebietsgleich, erfolgt die Umlage entsprechend dem Anteil der berichtigten
+absoluten Steuerkraft der politischen Gemeinde auf dem Gebiet einer
+Schulgemeinde gemessen an der gesamten berichtigten absoluten
+Steuerkraft der Schulgemeinde. Massgebend ist das zweite dem Ausgleichsjahr vorangehende Jahr.
 
 § 30. Bei der Globalbudgetierung sind die Angaben der internen GlobalRechnung massgebend, auf der die Globalbudgetierung und -rechnung budgetierung
 beruhen.
@@ -374,18 +387,21 @@ Beitrags
 2 Die politische Gemeinde stellt dem Gemeindeamt die umfassenden Prüfungsberichte und Anträge der Kontrollorgane über die finanztechnische und finanzpolitische Prüfung der Jahresrechnungen bis spätestens 15. Mai des Nachjahres zu.
 3 Die endgültige Festlegung des Beitrags erfolgt bis spätestens Ende
 Oktober des Nachjahres.
-§ 33. Die Zahlung des vorläufigen Beitrags nach § 26 Abs. 2 FAG Zahlung des
-vorläufigen
-erfolgt Mitte des Ausgleichsjahres.
-Beitrags
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 9
 
 132.11
 
 Finanzausgleichsverordnung (FAV)
+
+Zahlung des
+vorläufigen
+Beitrags
+
+§ 33. Die Zahlung des vorläufigen Beitrags nach § 26 Abs. 2 FAG
+erfolgt Mitte des Ausgleichsjahres.
 
 Fachbeirat
 a. Aufgaben und
@@ -431,13 +447,17 @@ d. Sekretariat
 Vorsitzenden das Sekretariat des Fachbeirates. Das Gemeindeamt ist
 durch die Person, die das Sekretariat führt, an Verhandlungen des
 Fachbeirates mit beratender Stimme vertreten.
-2 Über Sitzungen des Fachbeirates führt das Gemeindeamt Protokoll.
 
 10
 
 Finanzausgleichsverordnung (FAV)
+2
 
 132.11
+
+Über Sitzungen des Fachbeirates führt das Gemeindeamt Proto-
+
+koll.
 
 3. Abschnitt: Wirksamkeitsbericht
 § 38. 1 Die Direktion erstellt zuhanden des Regierungsrates unter WirksamkeitsMitwirkung der weiteren Direktionen den Wirksamkeitsbericht gemäss bericht
@@ -464,12 +484,8 @@ ausgleich beantragen, reichen das Gesuch bis Ende September des a. Vorläufige
 Vorjahres dem Gemeindeamt ein. Sie legen die Budgetentwürfe und Festlegung des
 Vorjahresrechnungen von politischer Gemeinde und Schulgemeinden Beitrags
 mit allen weiteren zur Prüfung erforderlichen Unterlagen bei.
-2 Die vorläufige Festlegung des Beitrags erfolgt bis Ende November
-des Vorjahres. Sind die Angaben der Gemeinden unvollständig oder
-strittig, kann das Gemeindeamt den Beitrag auf der Grundlage der
-vorhandenen Angaben vorläufig festlegen.
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 11
 
@@ -477,6 +493,10 @@ vorhandenen Angaben vorläufig festlegen.
 
 Finanzausgleichsverordnung (FAV)
 
+2 Die vorläufige Festlegung des Beitrags erfolgt bis Ende November
+des Vorjahres. Sind die Angaben der Gemeinden unvollständig oder
+strittig, kann das Gemeindeamt den Beitrag auf der Grundlage der
+vorhandenen Angaben vorläufig festlegen.
 3 Die Direktion wird bei der Prüfung von Ausgaben, für welche
 Staatsbeiträge ausgerichtet werden, von der für diese Ausgaben zuständigen Direktion unterstützt.
 
@@ -531,8 +551,6 @@ die Ausgleichsfaktoren bekannt oder in Rechtskraft erwachsen sind.
 Zwischenbericht
 
 § 46. 1 Die Direktion erstellt über die ersten beiden Jahre des Vollzugs des Finanzausgleichsgesetzes einen Zwischenbericht.
-2 Der Bericht enthält Angaben über die Höhe der Ausgleichsbeiträge, die Entwicklung der Gemeindesteuerfüsse und der Steuerkraft
-der letzten vier Jahre.
 
 12
 
@@ -540,6 +558,8 @@ Finanzausgleichsverordnung (FAV)
 
 132.11
 
+2 Der Bericht enthält Angaben über die Höhe der Ausgleichsbeiträge, die Entwicklung der Gemeindesteuerfüsse und der Steuerkraft
+der letzten vier Jahre.
 3 Der Bericht enthält insbesondere Angaben über die Gruppen von
 Gemeinden mit folgenden Einwohnerzahlen:
 a. unter 2000 Einwohnerinnen und Einwohner,
@@ -556,9 +576,13 @@ Inkrafttreten: 1. Januar 2012.
 5 LS 614.
 6 LS 631.1.
 7 LS 722.1.
+8 Eingefügt durch RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In
+Kraft seit 1. August 2017.
+9 Fassung gemäss RRB vom 12. April 2017 (OS 72, 388; ABl 2017-05-05). In
+Kraft seit 1. August 2017.
 2
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 13
 
@@ -656,7 +680,7 @@ Ei;t–2
 SKAi;t–2
 SKRi;t–2
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 = SKAi;t–2 / Ei;t–2
 
@@ -729,7 +753,7 @@ Ni,35+;t–2
 
 Si;t–2
 
-1. 1. 12 - 75
+1. 10. 17 - 98
 
 = (Ni,35+,i,t–2 / ARi;t–2)
 
