@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/2548/show_as_json"
+version: "2017-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/438/versions/3101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern
 
-vom 14.12.2004 (Stand 01.08.2013)
+vom 14.12.2004 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -181,7 +181,7 @@ beschliesst:
 - a. Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
 - b. Rangierung in der Aufnahmeprüfung.
 
-<sup>2</sup> Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
+<sup>2</sup> … \*
 
 ###### § 16b \* Ausserordentliche Aufnahme
 
@@ -395,6 +395,7 @@ G 2004 612
 | § 16 Abs. 1, b. | 02.07.2013 | 01.08.2013 | geändert | G 2013 296 |
 | § 16 Abs. 2 | 13.11.2012 | 01.08.2010 | aufgehoben | G 2012 272 |
 | § 16a | 07.06.2005 | 01.08.2005 | eingefügt | G 2005 129 |
+| § 16a Abs. 2 | 27.06.2017 | 01.08.2017 | aufgehoben | G 2017-072 |
 | § 16b | 13.06.2006 | 01.08.2006 | eingefügt | G 2006 141 |
 | § 19 Abs. 2 | 03.07.2007 | 01.08.2007 | geändert | G 2007 221 |
 | § 22 Abs. 1 | 13.11.2012 | 01.08.2010 | geändert | G 2012 272 |
@@ -439,6 +440,7 @@ G 2004 612
 | 02.07.2013 | 01.08.2013 | § 16 Abs. 1, b. | geändert | G 2013 296 |
 | 02.07.2013 | 01.08.2013 | § 22 Abs. 2 | geändert | G 2013 296 |
 | 02.07.2013 | 01.08.2013 | § 25 | geändert | G 2013 296 |
+| 27.06.2017 | 01.08.2017 | § 16a Abs. 2 | aufgehoben | G 2017-072 |
 
 [^1]: SRL Nr. 430
 [^2]: vgl. www.edk.ch, Rechtssammlung der EDK, Nr. 4.2.1.2
