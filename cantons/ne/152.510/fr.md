@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/60941/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/60943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le statut de la fonction publique (LSt)
 
 Etat au
 er
-1 octobre 2015
+1 août 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -1145,11 +1145,7 @@ modalités de la participation de l'employeur au paiement des primes.
 Frais de
 remplacement
 
-Art. 65 Les frais de remplacement des directeurs et du personnel enseignant
-des établissements d'enseignement public en cas de maladie, d'accident ou de
-maternité sont couverts en principe par la caisse régie par la loi sur la Caisse
-cantonale de remplacement du personnel des établissements d'enseignement
-public, du 2 octobre 196827).
+Art. 6527)
 
 CHAPITRE 528)
 Pension de retraite
@@ -1165,8 +1161,13 @@ Art. 6730)
 En cas de départ
 anticipé à la
 retraite
+En cas de retraite
+anticipée décidée
+par l'autorité de
+nomination
 
 Art. 6831)
+Art. 6932)
 
 24)
 
@@ -1177,7 +1178,8 @@ RSN 152.550
 26)
 RS 832.20
 27)
-RSN 410.423.1
+er
+Abrogé par L du 15 décembre 2016 (FO 2016 N° 51) avec effet au 1 août 2017
 28)
 er
 Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
@@ -1190,28 +1192,22 @@ Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
 31)
 er
 Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
+32)
+er
+Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
 25)
 
 14
 
 152.510
-En cas de retraite
-anticipée décidée
-par l'autorité de
-nomination
-
-Art. 6932)
-
+CHAPITRE 6
+Autres droits
 Vacances
 a) en général
 
 Art. 70 1Les titulaires de fonctions publiques ont droit à des vacances
 annuelles, dont la durée est fixée par le Conseil d'Etat en fonction de l'âge et
 du nombre d'années de service.
-
-CHAPITRE 6
-Autres droits
-
 2
 
 Cette durée est au moins équivalente à la durée fixée par le droit privé.
@@ -1269,25 +1265,19 @@ trois mois.
 D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
 publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
 son congé parental.
+e) d'adoption
 
-32)
 33)
 
-er
-
-Abrogé par L du 26 mai 2015 (FO 2015 N° 23) avec effet au 1 octobre 2015
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
 
 15
 
 152.510
-e) d'adoption
-
 Art. 7534) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
-
 f) sabbatique pour Art. 75a35) 1Après cinq années d'activité ininterrompue, les membres de la
 les membres de direction et du personnel enseignant d'un établissement d'enseignement public
 la direction et
@@ -1755,7 +1745,7 @@ Assurances
 Prévoyance professionnelle ...............................................................
 Accidents ...........................................................................................
 Autres assurances .............................................................................
-Frais de remplacement .......................................................................
+Abrogé ...............................................................................................
 
 CHAPITRE 5
 
