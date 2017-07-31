@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/105421/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/105429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Promotionsordnung für das Langzeitgymnasium der
 Kantonsschule Zug
 (PO LZG KSZ)
-Vom 26. März 2015 (Stand 1. August 2015)
+Vom 26. März 2015 (Stand 1. August 2017)
 
 Die Schulkommission der kantonalen Mittelschulen des Kantons Zug,
 gestützt auf § 4 Abs. 4 Bst. c des Gesetzes über die kantonalen Schulen vom
@@ -32,9 +32,11 @@ Langzeitgymnasium der Kantonsschule Zug.
 § 2
 Information
 1
-Die Schule informiert die Schülerinnen und Schüler über den Leistungsstand gemäss Zeugnis und Zwischenbericht.
+Die Schule informiert die Schülerinnen und Schüler über den Leistungs­
+stand gemäss Zeugnis und Zwischenbericht.
 2
-Die Schule regelt die Information der Erziehungsberechtigten minderjähriger Schülerinnen und Schüler.
+Die Schule regelt die Information der Erziehungsberechtigten minderjähri­
+ger Schülerinnen und Schüler.
 
 1)
 
@@ -50,7 +52,8 @@ GS 2015/025
 § 3
 Beurteilungszeitpunkt
 1
-Die promotionswirksame Beurteilung der Schülerinnen und Schüler mittels Zeugnis erfolgt:
+Die promotionswirksame Beurteilung der Schülerinnen und Schüler mit­
+tels Zeugnis erfolgt:
 a) in der 1. bis 4. Klasse am Ende beider Semester;
 b) in der 5. und 6. Klasse am Ende jeden Schuljahrs.
 § 4
@@ -60,12 +63,14 @@ Das Zeugnis enthält:
 a) den Promotionsentscheid;
 b) Angaben über die Leistungen in den einzelnen Fächern;
 c) die Bestätigung über den Besuch des Unterrichts in weiteren Fächern;
-d) den Vermerk über unentschuldigte Absenzen im abgelaufenen Semester respektive Schuljahr;
-e) den Vermerk über einen Ein- oder Austritt während des Schuljahrs;
+d) den Vermerk über unentschuldigte Absenzen im abgelaufenen Semes­
+ter respektive Schuljahr;
+e) den Vermerk über einen Ein­ oder Austritt während des Schuljahrs;
 f)
 Beschlüsse und allfällige Bemerkungen der Promotionskonferenz.
 2
-Auf Bemerkungen zur Persönlichkeit oder zur Arbeitshaltung ist im Zeugnis zu verzichten.
+Auf Bemerkungen zur Persönlichkeit oder zur Arbeitshaltung ist im Zeug­
+nis zu verzichten.
 3
 Für die Leistungen werden folgende ganze und dazwischen liegende halbe
 Noten erteilt:
@@ -93,14 +98,16 @@ Zwischenbericht in Klassenstufen mit Semesterpromotion
 In Klassenstufen mit Semesterpromotion wird Mitte des Semesters der
 Leistungsstand der Schülerinnen und Schüler erhoben.
 2
-Die Schulleitung legt zu Beginn des Schuljahrs die Termine der Zwischenberichte fest.
+Die Schulleitung legt zu Beginn des Schuljahrs die Termine der Zwischen­
+berichte fest.
 § 7
 Zwischenbericht in Klassenstufen mit Jahrespromotion
 1
 In den Klassenstufen mit Jahrespromotion nimmt die Klassenkonferenz
 die Beurteilung der Schülerinnen und Schüler sowie der Klasse vor.
 2
-Über die Zusammensetzung und Organisation der Klassenkonferenz entscheidet die Schulleitung.
+Über die Zusammensetzung und Organisation der Klassenkonferenz ent­
+scheidet die Schulleitung.
 3
 Die Beurteilung aller Schülerinnen und Schüler mittels Zwischenbericht
 erfolgt am Ende des 1. Semesters.
@@ -110,7 +117,8 @@ erfolgt am Ende des 1. Semesters.
 § 8
 Aufgaben und Zusammensetzung
 1
-Die Promotionskonferenz nimmt die summative Beurteilung der Schülerinnen und Schüler vor. Sie entscheidet über:
+Die Promotionskonferenz nimmt die summative Beurteilung der Schüle­
+rinnen und Schüler vor. Sie entscheidet über:
 a) die Promotion;
 b) die Rückversetzung;
 c) die Wegweisung von der Schule.
@@ -126,7 +134,8 @@ Entscheide der Promotionskonferenz werden mit dem einfachen Mehr der
 anwesenden Stimmberechtigten gefällt. Bei Stimmengleichheit liegt der
 Stichentscheid bei der Klassenlehrperson.
 2
-Die Promotionskonferenz kann in begründeten Fällen von den Bestimmungen der Paragraphen 11 bis 14 abweichen.
+Die Promotionskonferenz kann in begründeten Fällen von den Bestim­
+mungen der Paragraphen 11 bis 14 abweichen.
 
 3
 
@@ -141,20 +150,32 @@ Organisation.
 Promotionsfächer
 1
 Die Promotionsfächer sind:
-a) 1. Klasse: Deutsch, Französisch, Englisch, Mathematik, Biologie, Geschichte, Geografie, Bildnerisches Gestalten, Musik, Geometrisches
+a) 1. Klasse: Deutsch, Französisch, Englisch, Mathematik, Biologie, Ge­
+schichte, Geografie, Bildnerisches Gestalten, Musik, Geometrisches
 Praktikum oder Latein, Religionskunde;
-b) 2. Klasse: Deutsch, Französisch, Englisch, Mathematik, Biologie, Geschichte, Geografie, Bildnerisches Gestalten, Musik, Linguistisches
-Portal oder Latein, Naturwissenschaftliches Propädeutikum, Religionskunde;
-c) 3. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch), dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch),
-Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
-d) 4. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch), dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch),
-Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie, Wirtschaft und Recht, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Medien;
-e) 5. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch), dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch),
-Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie, Wirtschaft und Recht, Bildnerisches Gestalten oder Musik, Schwerpunktfach;
+b) * 2. Klasse: Deutsch, Französisch, Englisch, Mathematik, Biologie, Ge­
+schichte, Geografie, Bildnerisches Gestalten, Musik, Programmieren
+und Technik oder Latein, Naturwissenschaftliches Propädeutikum,
+Religionskunde;
+c) 3. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder Italie­
+nisch), Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie,
+Bildnerisches Gestalten oder Musik, Schwerpunktfach;
+d) 4. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder Italie­
+nisch), Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie,
+Wirtschaft und Recht, Bildnerisches Gestalten oder Musik, Schwer­
+punktfach, Medien;
+e) 5. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder Italie­
+nisch), Mathematik, Biologie, Chemie, Physik, Geschichte, Geografie,
+Wirtschaft und Recht, Bildnerisches Gestalten oder Musik, Schwer­
+punktfach;
 f)
-6. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch), dritte Sprache (Englisch oder Französisch oder Latein oder Italienisch),
-Mathematik, Physik, Geschichte, Schwerpunktfach, Ergänzungsfach,
-Kunst und Kultur.
+6. Klasse: Deutsch, zweite Sprache (Französisch oder Italienisch),
+dritte Sprache (Englisch oder Französisch oder Latein oder Italie­
+nisch), Mathematik, Physik, Geschichte, Schwerpunktfach, Ergän­
+zungsfach, Kunst und Kultur.
 
 4
 
@@ -164,17 +185,21 @@ Kunst und Kultur.
 Promotion
 1
 Die Schülerinnen und Schüler erfüllen die Promotionsbedingungen, wenn:
-a) in den Promotionsfächern die doppelte Summe aller Notenabweichungen von 4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von 4 nach oben;
+a) in den Promotionsfächern die doppelte Summe aller Notenabweichun­
+gen von 4 nach unten nicht grösser ist als die Summe aller Notenab­
+weichungen von 4 nach oben;
 b) nicht mehr als drei Noten unter 4 erteilt wurden.
 § 12
 Rückversetzung
 1
 Die Schülerinnen und Schüler der 1. bis 4. Klasse werden zurückversetzt,
-wenn innerhalb von drei aufeinanderfolgenden Semestern die Promotionsbedingungen zwei Mal nicht erfüllt sind.
+wenn innerhalb von drei aufeinanderfolgenden Semestern die Promotions­
+bedingungen zwei Mal nicht erfüllt sind.
 2
 Schülerinnen und Schüler der 4. Klasse werden aufgrund ihrer Leistungen
 während beider Semester der 4. Klasse beurteilt, wenn sie am Ende des
-2. Semesters die Promotionsbedingungen nicht erfüllen. Eine Rückversetzung erfolgt, wenn in den beiden Zeugnissen der 4. Klasse:
+2. Semesters die Promotionsbedingungen nicht erfüllen. Eine Rückverset­
+zung erfolgt, wenn in den beiden Zeugnissen der 4. Klasse:
 a) insgesamt die doppelte Summe aller Notenabweichungen von 4 nach
 unten grösser ist als die Summe aller Notenabweichungen von 4 nach
 oben;
@@ -183,19 +208,22 @@ b) insgesamt mehr als sechs Noten unter 4 erteilt wurden.
 Die Schülerinnen und Schüler der 5. Klasse werden zurückversetzt, wenn
 am Ende des Schuljahrs die Promotionsbedingungen nicht erfüllt sind.
 4
-Schülerinnen und Schüler, die am Ende der 6. Klasse die Promotionsbedingungen nicht erfüllen, sind zu den Maturitätsprüfungen zugelassen.
+Schülerinnen und Schüler, die am Ende der 6. Klasse die Promotionsbe­
+dingungen nicht erfüllen, sind zu den Maturitätsprüfungen zugelassen.
 5
-Bei Nichtbestehen der Maturitätsprüfung kann die 6. Klasse einmal wiederholt werden, auch wenn bereits einmal eine Rückversetzung erfolgt ist.
+Bei Nichtbestehen der Maturitätsprüfung kann die 6. Klasse einmal wie­
+derholt werden, auch wenn bereits einmal eine Rückversetzung erfolgt ist.
 6
 Bei einer Rückversetzung besteht kein Anspruch auf die Neuführung eines
 bisher besuchten Fachs.
 § 13
 Freiwillige Repetition
 1
-Die Schülerinnen und Schüler können beim zuständigen Schulleitungsmitglied einen Antrag auf freiwillige Repetition stellen.
+Die Schülerinnen und Schüler können beim zuständigen Schulleitungsmit­
+glied einen Antrag auf freiwillige Repetition stellen.
 2
-Bei einer freiwilligen Repetition besteht kein Anspruch auf die
-Neuführung eines bisher besuchten Fachs.
+Bei einer freiwilligen Repetition besteht kein Anspruch auf die Neufüh­
+rung eines bisher besuchten Fachs.
 
 5
 
@@ -203,22 +231,30 @@ Neuführung eines bisher besuchten Fachs.
 § 14
 Wegweisung von der Schule
 1
-Die Schülerinnen und Schüler der 1. Klasse werden von der Schule weggewiesen, wenn sie am Ende des 2. Semesters zurückversetzt werden müssten.
+Die Schülerinnen und Schüler der 1. Klasse werden von der Schule weg­
+gewiesen, wenn sie am Ende des 2. Semesters zurückversetzt werden müss­
+ten.
 2
 Schülerinnen und Schüler, die aufgrund von § 13 Abs. 1 des Reglements
-betreffend das Übertrittverfahren1) bis am 1. Dezember in die 1. Klasse eingetreten sind, werden von der Schule weggewiesen, wenn sie am Ende der
+betreffend das Übertrittverfahren1) bis am 1. Dezember in die 1. Klasse ein­
+getreten sind, werden von der Schule weggewiesen, wenn sie am Ende der
 1. Klasse die Promotionsbedingungen nicht erfüllen.
 3
 Die Schülerinnen und Schüler der 1. bis 4. Klasse werden von der Schule
-weggewiesen, wenn sie bei einer Rückversetzung oder freiwilligen Repetition im ersten oder zweiten Semester nach Eintritt in die neue Klasse die Promotionsbedingungen nicht erfüllen.
+weggewiesen, wenn sie bei einer Rückversetzung oder freiwilligen Repetiti­
+on im ersten oder zweiten Semester nach Eintritt in die neue Klasse die Pro­
+motionsbedingungen nicht erfüllen.
 4
 Die Schülerinnen und Schüler werden von der Schule weggewiesen, wenn
-sie zum zweiten Mal zurückversetzt werden müssten. Dies gilt auch bei freiwilliger Repetition.
+sie zum zweiten Mal zurückversetzt werden müssten. Dies gilt auch bei frei­
+williger Repetition.
 5
-Muss eine Schülerin oder ein Schüler die Schule verlassen oder entscheidet sie oder er sich, die Schule zu verlassen, kann das zuständige Schulleitungsmitglied ein Hospitium gewähren. Das Hospitium dauert maximal ein
+Muss eine Schülerin oder ein Schüler die Schule verlassen oder entschei­
+det sie oder er sich, die Schule zu verlassen, kann das zuständige Schullei­
+tungsmitglied ein Hospitium gewähren. Das Hospitium dauert maximal ein
 Semester.
 
-4. Übergangs- und Schlussbestimmungen
+4. Übergangs­ und Schlussbestimmungen
 § 15
 Übergangsbestimmungen
 1
@@ -226,11 +262,14 @@ Die Promotionsordnung gilt erstmals für Schülerinnen und Schüler, die im
 Schuljahr 2015/16 die 1. bis 5. Klasse besuchen.
 2
 Wechselt eine Schülerin oder ein Schüler aufgrund einer Repetition oder
-eines Austauschjahres in eine Klasse, für die bereits diese Promotionsordnung gilt, so werden die neuen Bestimmungen angewendet. Ergeben sich
-daraus im Einzelfall Unklarheiten, so sind diese von der zuständigen Rektorin oder dem zuständigen Rektor zusammen mit der Leiterin oder dem
+eines Austauschjahres in eine Klasse, für die bereits diese Promotionsord­
+nung gilt, so werden die neuen Bestimmungen angewendet. Ergeben sich
+daraus im Einzelfall Unklarheiten, so sind diese von der zuständigen Rekto­
+rin oder dem zuständigen Rektor zusammen mit der Leiterin oder dem
 Leiter des Amts für Mittelschulen und Pädagogische Hochschule zu lösen.
 3
-Negative Promotionsentscheide, Rückversetzungen und freiwillige Repetitionen bleiben nach dem Inkrafttreten der vorliegenden Promotionsordnung
+Negative Promotionsentscheide, Rückversetzungen und freiwillige Repeti­
+tionen bleiben nach dem Inkrafttreten der vorliegenden Promotionsordnung
 oder nach einem Wechsel zur vorliegenden Promotionsordnung bestehen.
 
 1)
@@ -254,40 +293,50 @@ BGS 414.13
 
 414.131
 
-Änderungstabelle - Nach Beschluss
+Änderungstabelle ­ Nach Beschluss
 Beschluss
 26.03.2015
+16.12.2016
 
 8
 
 Inkrafttreten
 01.08.2015
+01.08.2017
 
 Element
 Erlass
+§ 10 Abs. 1, b)
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2015/025
+GS 2017/003
 
 414.131
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle ­ Nach Artikel
 Element
 Erlass
+§ 10 Abs. 1, b)
 
 Beschluss
 26.03.2015
+16.12.2016
 
 Inkrafttreten
 01.08.2015
+01.08.2017
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 2015/025
+GS 2017/003
 
 9
