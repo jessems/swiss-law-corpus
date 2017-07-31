@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Bundesgesetz vom 19. Juni 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG)"
 short: "FinfraG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20160101-de-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ das Marktverhalten im Effekten- und Derivatehandel
 958.1
 
 (Finanzmarktinfrastrukturgesetz, FinfraG)
-vom 19. Juni 2015 (Stand am 1. Januar 2016)
+vom 19. Juni 2015 (Stand am 1. August 2017)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 und 98 Absätze 1 und 2 der Bundesverfassung1,
@@ -317,7 +317,7 @@ Informationstechnische Systeme
 
 a.
 
-die Erfüllung der Pflichten aus diesem Gesetz sicherstellen und ihrer Tätigkeiten angemessen sind;
+die Erfüllung der Pflichten aus diesem Gesetz sicherstellen und ihren Tätigkeiten angemessen sind;
 
 b.
 
@@ -375,7 +375,10 @@ Täuschung Anlass geben.
 2 Die Bezeichnungen «Börse», «Multilaterales Handelssystem», «Multilateral Tra-
 
 ding Facility», «MTF», «Zentrale Gegenpartei», «Central Counterparty», «CCP»,
-«Effektenabwicklungssystem», «Securities Settlement System», «SSS», «Zentralverwahrer», «Central Securities Depository», «CSD», «Transaktionsregister» «Trade Repository» und «TR» dürfen im Zusammenhang mit dem Anbieten von Finanzdienstleistungen nur für die entsprechenden, diesem Gesetz unterstellten Finanzmarktinfrastrukturen verwendet werden.
+«Effektenabwicklungssystem», «Securities Settlement System», «SSS», «Zentralverwahrer», «Central Securities Depository», «CSD», «Transaktionsregister»,
+«Trade Repository» und «TR» dürfen im Zusammenhang mit dem Anbieten von
+Finanzdienstleistungen nur für die entsprechenden, diesem Gesetz unterstellten
+Finanzmarktinfrastrukturen verwendet werden.
 Art. 17
 
 Auslandgeschäft
@@ -518,7 +521,7 @@ und
 b.
 
 die für die Aufsicht und Überwachung zuständigen Behörden mit der SNB
-nach Artikel 21 Absatz 2 NBG zusammenarbeiten.
+nach Artikel 21 Absatz 2 NBG6 zusammenarbeiten.
 
 Art. 24
 
@@ -539,12 +542,13 @@ für die Erstellung des Abwicklungsplans erforderlichen Informationen ein.
 
 soweit dies für die ununterbrochene Weiterführung der systemisch bedeutsamen
 Geschäftsprozesse notwendig ist.
-
 5
+6
 
 8
 
 SR 951.11
+Heute: nach Art. 21 Bst. b NBG.
 
 Finanzmarktinfrastrukturgesetz
 
@@ -766,12 +770,12 @@ zugelassen werden:
 a.
 
 Effektenhändler nach Artikel 2 Buchstabe d des Börsengesetzes vom
-24. März 19956;
+24. März 19957;
 
 b.
 
 weitere von der FINMA nach Artikel 3 des Finanzmarktaufsichtsgesetzes
-vom 22. Juni 20077 (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen
+vom 22. Juni 20078 (FINMAG) Beaufsichtigte, sofern der Handelsplatz sicherstellt, dass sie gleichwertige technische und operative Voraussetzungen
 erfüllen wie Effektenhändler;
 
 c.
@@ -810,7 +814,7 @@ Handel;
 
 d.
 
-nach denen zur Zulassung von Beteiligungspapieren und Anleihensobligationen die Artikel 7 und 88 des Revisionsaufsichtsgesetzes vom 16. Dezember 20059 (RAG) einzuhalten sind.
+nach denen zur Zulassung von Beteiligungspapieren und Anleihensobligationen die Artikel 7 und 89 des Revisionsaufsichtsgesetzes vom 16. Dezember 200510 (RAG) einzuhalten sind.
 
 3 Die Börse überwacht die Einhaltung des Reglements und ergreift bei Verstössen
 
@@ -822,16 +826,16 @@ Zulassung von Effekten durch ein multilaterales Handelssystem
 1 Das multilaterale Handelssystem erlässt ein Reglement über die Zulassung von
 
 Effekten zum Handel. Es legt darin insbesondere fest, welche Informationen zu
-6
 7
 8
 9
+10
 
 12
 
 SR 954.1
 SR 956.1
-Artikel 8 ist noch nicht in Kraft.
+Artikel 8 Abs. 1 Bst. b–d und Abs. 3 sind noch nicht in Kraft.
 SR 221.302
 
 Finanzmarktinfrastrukturgesetz
@@ -1709,7 +1713,7 @@ Geheimhaltungspflicht.
 b.
 
 Die Weiterleitung der Daten durch die ausländische Finanzmarktaufsichtsbehörde an andere ausländische Behörden ist nur dann zulässig, wenn bei
-einer Übermittlung an eine Strafbehörde die Rechtshilfe nach dem Bundesgesetz vom 20. März 198110 über internationale Rechtshilfe in Strafsachen
+einer Übermittlung an eine Strafbehörde die Rechtshilfe nach dem Bundesgesetz vom 20. März 198111 über internationale Rechtshilfe in Strafsachen
 möglich ist.
 
 c.
@@ -1723,14 +1727,14 @@ Art. 79
 
 Datenübermittlung an Private
 
-1 Das Transaktionsregister darf Privaten Daten in aggregierter und anonymisierte
+1 Das Transaktionsregister darf Privaten Daten in aggregierter und anonymisierter
 
 Form übermitteln.
 2 Die Übermittlung von Daten an Private, die deren eigene Transaktionen betreffen,
 
 ist uneingeschränkt zulässig.
 
-10
+11
 
 SR 351.1
 
@@ -1823,12 +1827,12 @@ Prüfung
 
 1 Die Finanzmarktinfrastrukturen und Finanzgruppen haben eine von der Eidgenös-
 
-sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG11 zugelassene
-Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG12 zu beauftragen.
+sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG12 zugelassene
+Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG13 zu beauftragen.
 2 Sie müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von
 
 einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der
-ordentlichen Revision des Obligationenrechts (OR)13 prüfen lassen.
+ordentlichen Revision des Obligationenrechts (OR)14 prüfen lassen.
 3 Die FINMA kann direkte Prüfungen bei den Finanzmarktinfrastrukturen durchfüh-
 
 ren.
@@ -1849,9 +1853,9 @@ FINMA einen Auflösungsplan zur Genehmigung vorzulegen.
 
 2 Der Auflösungsplan muss Angaben enthalten über:
 
-11
 12
 13
+14
 
 a.
 
@@ -1881,7 +1885,7 @@ Art. 87
 
 Entzug der Bewilligung
 
-1 In Ergänzung zu Artikel 37 FINMAG14 kann die FINMA einer Finanzmarkt-
+1 In Ergänzung zu Artikel 37 FINMAG15 kann die FINMA einer Finanzmarkt-
 
 infrastruktur die Bewilligung oder die Anerkennung entziehen, wenn diese:
 a.
@@ -1908,7 +1912,7 @@ Insolvenzmassnahmen
 
 1 Für Finanzmarktinfrastrukturen gelten die Artikel 24–37 und 37d–37g des Ban-
 
-kengesetzes vom 8. November 193415 sinngemäss, sofern das vorliegende Gesetz
+kengesetzes vom 8. November 193416 sinngemäss, sofern das vorliegende Gesetz
 keine abweichenden Bestimmungen enthält.
 2 Im Falle von systemisch bedeutsamen Finanzmarktinfrastrukturen hört die FINMA
 
@@ -1929,8 +1933,8 @@ angeordnet wurde, an eine zentrale Gegenpartei, einen Zentralverwahrer oder ein
 Zahlungssystem ist rechtlich verbindlich und Dritten gegenüber wirksam, wenn sie:
 a.
 
-14
 15
+16
 
 28
 
@@ -2049,27 +2053,27 @@ Geltungsbereich
 elle und Nichtfinanzielle Gegenparteien, die ihren Sitz in der Schweiz haben.
 2 Als Finanzielle Gegenparteien gelten:
 
-16
 17
 18
 19
+20
 
 30
 
 a.
 
 Banken nach Artikel 1 Absatz 1 des Bankengesetzes vom 8. November
-193416;
+193417;
 
 b.
 
 Effektenhändler nach Artikel 2 Buchstabe d des Börsengesetzes vom
-24. März 199517;
+24. März 199518;
 
 c.
 
 Versicherungs- und Rückversicherungsunternehmen nach Artikel 2 Absatz 1
-Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 200418;
+Buchstabe a des Versicherungsaufsichtsgesetzes vom 17. Dezember 200419;
 
 d.
 
@@ -2080,7 +2084,7 @@ e.
 
 Fondsleitungen und Vermögensverwalter kollektiver Kapitalanlagen nach
 Artikel 13 Absatz 2 Buchstaben a und f des Kollektivanlagengesetzes vom
-23. Juni 200619;
+23. Juni 200620;
 
 f.
 
@@ -2098,7 +2102,7 @@ g.
 
 958.1
 
-Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53k des Bundesgesetzes vom 25. Juni 198220 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge.
+Vorsorgeeinrichtungen und Anlagestiftungen nach Artikel 48‒53k des Bundesgesetzes vom 25. Juni 198221 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge.
 
 3 Als
 
@@ -2167,7 +2171,7 @@ Derivatgeschäfte in Bezug auf Waren, die:
 Bundesrat kann Derivate von Bestimmungen dieses Kapitels ausnehmen,
 wenn dies international anerkannten Standards entspricht.
 
-20
+21
 
 SR 831.40
 
@@ -2447,7 +2451,7 @@ Art. 106
 Aufbewahrung der Belege
 
 Gegenparteien müssen die Belege über ihre Derivatgeschäfte nach den Vorschriften
-von Artikel 958f OR21 aufbewahren.
+von Artikel 958f OR22 aufbewahren.
 
 4. Abschnitt: Risikominderung
 Art. 107
@@ -2460,7 +2464,7 @@ anerkannte zentrale Gegenpartei abgerechnet werden müssen, sind die Pflichten
 dieses Abschnitts einzuhalten.
 2 Diese Pflichten gelten nicht bei:
 
-21
+22
 
 a.
 
@@ -2629,16 +2633,15 @@ staffeln.
 
 3 Keine Pflicht, nach Artikel 112 zu handeln, kann auferlegt werden für:
 
+a.
+
+Derivate, die von keinem entsprechenden Handelsplatz oder Handelssystem
+zum Handel zugelassen sind;
 37
 
 958.1
 
 Finanzmarktinfrastrukturen
-
-a.
-
-Derivate, die von keinem entsprechenden Handelsplatz oder Handelssystem
-zum Handel zugelassen sind;
 
 b.
 
@@ -2674,7 +2677,7 @@ Art. 116
 
 Zuständigkeiten
 
-1 Die Revisionsstellen nach den Artikeln 727 und 727a OR22 prüfen im Rahmen
+1 Die Revisionsstellen nach den Artikeln 727 und 727a OR23 prüfen im Rahmen
 
 ihrer Revision, ob die Gegenparteien die Bestimmungen dieses Kapitels einhalten.
 2 Bei den Beaufsichtigten richtet sich die Prüfung nach den Finanzmarktgesetzen.
@@ -2688,13 +2691,13 @@ Berichterstattung und Anzeige
 1 Die Prüfgesellschaften erstatten der FINMA Bericht.
 2 Für die Revisionsstellen gelten bei Verstössen gegen Pflichten dieses Kapitels die
 
-Anzeigepflichten nach Artikel 728c Absätze 1 und 2 OR23.
+Anzeigepflichten nach Artikel 728c Absätze 1 und 2 OR24.
 3 Trifft das Unternehmen trotz erfolgter Anzeige durch die Revisionsstelle keine
 
 angemessenen Massnahmen, so meldet die Revisionsstelle die Verstösse dem Eidgenössischen Finanzdepartement.
 
-22
 23
+24
 
 38
 
@@ -2928,9 +2931,9 @@ Absatz 1 in ihren Statuten festlegen, dass ein Übernehmer nicht zu einem öffen
 4 Eine Gesellschaft kann jederzeit eine Bestimmung gemäss Absatz 3 in ihre Sta-
 
 tuten aufnehmen, sofern dies nicht eine Benachteiligung der Aktionärinnen und
-Aktionäre im Sinne von Artikel 706 OR24 bewirkt.
+Aktionäre im Sinne von Artikel 706 OR25 bewirkt.
 
-24
+25
 
 SR 220
 
@@ -2981,7 +2984,7 @@ Prüfung des Angebots
 
 1 Der Anbieter muss das Angebot vor der Veröffentlichung einer von der Eidgenös-
 
-sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG25 zugelassenen
+sischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG26 zugelassenen
 Prüfgesellschaft oder einem Effektenhändler zur Prüfung unterbreiten.
 2 Die Prüfstelle prüft, ob das Angebot dem Gesetz und den Ausführungsbestimmun-
 
@@ -2994,7 +2997,7 @@ Die Verkäuferin oder der Verkäufer kann von Verträgen zurücktreten oder bere
 abgewickelte Verkäufe rückgängig machen, wenn diese auf der Grundlage eines
 untersagten Angebots abgeschlossen oder getätigt worden sind.
 
-25
+26
 
 42
 
@@ -3035,7 +3038,7 @@ die Regeln der Lauterkeit für öffentliche Kaufangebote;
 
 d.
 
-die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG26 zugelassene Prüfgesellschaft
+die Prüfung des Angebots durch eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 RAG27 zugelassene Prüfgesellschaft
 oder einen Effektenhändler;
 
 e.
@@ -3067,7 +3070,7 @@ werden, unabhängig davon, ob sie vor oder nach der Veröffentlichung des Angebo
 gefasst wurden.
 3 Die Übernahmekommission erlässt Bestimmungen über:
 
-26
+27
 
 a.
 
@@ -3253,7 +3256,7 @@ Verfahren vor der Übernahmekommission
 1 Für das Verfahren der Übernahmekommission gelten unter Vorbehalt der nach-
 
 folgenden Ausnahmen die Bestimmungen des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196827.
+20. Dezember 196828.
 2 Im Verfahren in Übernahmesachen haben Parteistellung:
 
 a.
@@ -3295,7 +3298,7 @@ Die Übernahmekommission leitet in diesem Fall ihre Akten der FINMA weiter.
 
 anwendbar.
 
-27
+28
 
 46
 
@@ -3312,7 +3315,7 @@ Beschwerdeverfahren vor dem Bundesverwaltungsgericht
 1 Gegen
 
 Entscheide der FINMA in Übernahmesachen kann nach Massgabe des
-Verwaltungsgerichtsgesetzes vom 17. Juni 200528 beim Bundesverwaltungsgericht
+Verwaltungsgerichtsgesetzes vom 17. Juni 200529 beim Bundesverwaltungsgericht
 Beschwerde geführt werden.
 2 Die Beschwerde ist innerhalb von zehn Tagen nach Eröffnung des Entscheids
 
@@ -3363,7 +3366,7 @@ Marktmanipulation
 
 1 Unzulässig handelt, wer:
 
-28
+29
 
 a.
 
@@ -3421,8 +3424,8 @@ Art. 145
 
 Aufsichtsinstrumente gemäss FINMAG
 
-Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35 des
-FINMAG29 sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121,
+Die Aufsichtsinstrumente nach den Artikeln 29 Absatz 1, 30, 32, 34 und 35
+FINMAG30 sind auf sämtliche Personen anwendbar, welche die Artikel 120, 121,
 124, 142 oder 143 dieses Gesetzes verletzen.
 Art. 146
 
@@ -3440,7 +3443,7 @@ Verletzung des Berufsgeheimnisses
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-29
+30
 
 48
 
@@ -3736,11 +3739,14 @@ Art. 164
 
 delssystem zu handeln), setzt er erst in Kraft, wenn dies nach der internationalen
 Entwicklung angezeigt ist.
-Inkrafttreten: 1. Januar 201630
+Inkrafttreten: 1. Januar 201631
+Art. 112–115: 1. August 201732
 
-30
+31
+32
 
 BRB vom 25. Nov. 2015
+V vom 5. Juli 2017 (AS 2017 3713).
 
 53
 
@@ -3753,9 +3759,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…31
+…33
 
-31
+33
 
 54
 

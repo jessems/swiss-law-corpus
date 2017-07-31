@@ -4,8 +4,8 @@ sr: "958.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/853"
 title: "Bundesgesetz vom 19. Juni 2015 über die Finanzmarktinfrastrukturen und das Marktverhalten im Effekten- und Derivatehandel (Finanzmarktinfrastrukturgesetz, FinfraG)"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20160101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20160101-en-pdf-a.pdf"
+version: "2017-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20170801/en/pdf-a/fedlex-data-admin-ch-eli-cc-2015-853-20170801-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Federal Act
 on Financial Market Infrastructures and Market Conduct
 in Securities and Derivatives Trading
 (Financial Market Infrastructure Act, FMIA)
-of 19 June 2015 (Status as of 1 January 2016)
+of 19 June 2015 (Status as of 1 August 2017)
 
 The Federal Assembly of the Swiss Confederation,
 based on Articles 95 and 98 paragraphs 1 and 2 of the Federal Constitution1,
@@ -2647,18 +2647,96 @@ if the transactions do not aim to circumvent the duty to exchange collateral.
 
 Section 5
 Trading via Trading Venues and Organised Trading Facilities
-Art. 112‒115
-...23
+Art. 112
 
-23
+Duty
 
-Not yet in force. See Art. 164 para. 2.
+1 Counterparties must trade all derivatives in accordance with Article 113 via:
 
+a.
+
+a trading venue that is authorised or recognised by FINMA; or
+
+b.
+
+the operator of an organised trading facility that is authorised or recognised
+by FINMA.
+
+2 This duty does not apply to transactions with small counterparties or for transac-
+
+tions between such counterparties.
 35
 
 958.1
 
 Financial Market Infrastructures
+
+Art. 113
+
+Derivatives concerned
+
+1 FINMA determines the derivatives which must be traded via a trading venue or a
+
+trading facility in accordance with Article 112 paragraph 1. In so doing, it considers:
+a.
+
+their degree of legal and operational standardisation;
+
+b.
+
+their liquidity;
+
+c.
+
+their trading volumes;
+
+d.
+
+the availability of pricing information in the given category;
+
+e.
+
+the counterparty risks associated with them.
+
+2 It shall take account of recognised international standards and foreign legal devel-
+
+opments. It may phase in the introduction of the duty to trade via a trading venue or
+a trading facility, according to derivative category.
+3 No duty to trade in accordance with Article 112 may be imposed for:
+
+a.
+
+derivatives not admitted to trading by a relevant trading venue or trading facility;
+
+b.
+
+currency swaps and forward transactions, provided they are settled on a
+payment versus payment basis.
+
+Art. 114
+
+Cross-border transactions
+
+The duty to trade derivatives in accordance with Article 112 also applies if the
+foreign counterparty of the Swiss counterparty subject to the duty would be subject
+to the same duty if it had its registered office in Switzerland..
+Art. 115
+
+Intra-group transactions
+
+The duty to trade in accordance with Article 112 does not apply if:
+a.
+
+the two counterparties are included in the same full consolidation basis;
+
+b.
+
+the two counterparties are subject to appropriate centralised risk evaluation,
+measurement and control procedures; and
+
+c.
+
+the transactions do not aim to circumvent the duty.
 
 Section 6
 
@@ -2668,11 +2746,22 @@ Art. 116
 
 Responsibilities
 
-1 The auditors in accordance with Articles 727 and 727a CO24 shall verify the coun-
+1 The auditors in accordance with Articles 727 and 727a CO23 shall verify the coun-
 
 terparties' compliance with the provisions of this chapter within the framework of
 their audits.
 2 The auditing of supervised parties is governed by the financial market acts.
+
+23
+
+36
+
+SR 220
+
+Financial Market Infrastructure Act
+
+958.1
+
 3 Provisions on the supervision and overall supervision of occupational old age,
 
 survivors' and invalidity pension provision are reserved.
@@ -2681,7 +2770,7 @@ Art. 117
 Reports and notifications
 
 1 The audit companies of supervised parties shall report to FINMA.
-2 The duty to notify in accordance with Article 728c paragraphs 1 and 2 CO25 ap-
+2 The duty to notify in accordance with Article 728c paragraphs 1 and 2 CO24 ap-
 
 plies to auditors of non-supervised parties in the event of infringements with regard
 to duties under this chapter.
@@ -2720,19 +2809,7 @@ trading.
 
 3 FINMA shall set position limits for the individual commodity derivatives.
 
-24
-25
-
-36
-
-SR 220
-SR 220
-
-Financial Market Infrastructure Act
-
 Art. 119
-
-958.1
 
 Supervision
 
@@ -2750,6 +2827,16 @@ liquidate or reduce positions if the position limits have been exceeded.
 2 Paragraph 1 applies by analogy to operators of organised trading facilities and their
 
 clients.
+
+24
+
+SR 220
+
+37
+
+958.1
+
+Financial Market Infrastructures
 
 Chapter 3
 
@@ -2809,11 +2896,6 @@ notification duty laid down in Article 120 as a group and shall disclose:
 a.
 
 its total holdings;
-37
-
-958.1
-
-Financial Market Infrastructures
 
 b.
 
@@ -2832,7 +2914,14 @@ Art. 122
 Communication to FINMA
 
 If a company or stock exchange has reason to believe that a shareholder is in violation of the notification duty, it shall inform FINMA of such fact.
+
+38
+
+Financial Market Infrastructure Act
+
 Art. 123
+
+958.1
 
 Powers of FINMA
 
@@ -2894,9 +2983,6 @@ Scope
 1 The provisions of this chapter and Article 163 apply to public takeover offers
 
 relating to equity securities of companies (target companies):
-
-38
-
 a.
 
 with their registered office in Switzerland whose equity securities are at least
@@ -2906,10 +2992,6 @@ b.
 
 with their registered office abroad whose equity securities are at least in part
 mainly listed in Switzerland.
-
-Financial Market Infrastructure Act
-
-958.1
 
 2 If both Swiss and foreign law are simultaneously applicable to a public takeover
 
@@ -2926,12 +3008,20 @@ provided by Swiss law.
 
 3 Companies may, prior to their equity securities being admitted to official listing on
 
-a stock exchange in accordance with paragraph 1, state in their articles of incorporation that an offeror shall not be bound by the obligation to make a public takeover
+a stock exchange in accordance with paragraph 1, state in their articles of incorpora-
+
+39
+
+958.1
+
+Financial Market Infrastructures
+
+tion that an offeror shall not be bound by the obligation to make a public takeover
 offer in accordance with Articles 135 and 163.
 4 A company may at any time adopt a provision in accordance with paragraph 3 in
 
 its articles of incorporation, provided that this does not prejudice the interests of
-shareholders within the meaning of Article 706 CO26.
+shareholders within the meaning of Article 706 CO25.
 Art. 126
 
 Takeover Board
@@ -2971,17 +3061,7 @@ Review of the offer
 1 The offeror shall, prior to publication, submit the offer to an audit firm licensed by
 
 the Federal Audit Oversight Authority in accordance with Article 9a paragraph 1
-AOA27 or to a securities dealer for review.
-26
-
-SR 220
-
-39
-
-958.1
-
-Financial Market Infrastructures
-
+AOA26 or to a securities dealer for review.
 2 The reviewing entity shall check whether the offer is in compliance with the law
 
 and the implementing provisions.
@@ -2990,7 +3070,20 @@ Art. 129
 Right of withdrawal of the seller
 
 The seller may withdraw a contract or rescind an executed sale if these were concluded or executed on the basis of a prohibited offer.
+
+25
+26
+
+40
+
+SR 220
+SR 221.302
+
+Financial Market Infrastructure Act
+
 Art. 130
+
+958.1
 
 Announcement of the result of the offer and extension of
 the offer period
@@ -3021,7 +3114,7 @@ the rules of fairness applicable to public takeover offers;
 d.
 
 the review of the offer by an audit firm licensed by the Federal Audit
-Oversight Authority in accordance with Article 9a paragraph 1 AOA28 or a
+Oversight Authority in accordance with Article 9a paragraph 1 AOA27 or a
 securities dealer;
 
 e.
@@ -3050,21 +3143,11 @@ offer. The information in the report must be true and complete. The board of dir
 
 directors of the target company shall not enter into any legal transactions which
 would have the effect of significantly altering the assets or liabilities of the company. Decisions taken by the general meeting of shareholders are not subject to this
-27
-28
-
-40
-
-SR 221.302
-SR 221.302
-
-Financial Market Infrastructure Act
-
-958.1
-
 restriction and may be implemented irrespective of whether they were adopted
 before or after publication of the offer.
 3 The Takeover Board shall issue provisions on:
+
+27
 
 a.
 
@@ -3074,6 +3157,14 @@ b.
 
 any measures which are aimed in an improper manner at frustrating an offer
 or preventing it from being successful.
+
+SR 221.302
+
+41
+
+958.1
+
+Financial Market Infrastructures
 
 Art. 133
 
@@ -3120,13 +3211,6 @@ equity securities which, added to the equity securities already owned, exceed th
 threshold of 33⅓% of the voting rights of a target company, whether exercisable or
 not, must make an offer to acquire all listed equity securities of the company. Target
 companies may raise this threshold to 49% of voting rights in its articles of incorporation.
-
-41
-
-958.1
-
-Financial Market Infrastructures
-
 2 The price offered must be at least as high as the higher of the following two
 
 amounts:
@@ -3143,6 +3227,13 @@ company in the preceding twelve months.
 
 an appropriate relationship among the prices offered for the various classes of equity
 securities.
+
+42
+
+Financial Market Infrastructure Act
+
+958.1
+
 4 FINMA shall issue provisions on the duty to make an offer. The Takeover Board
 
 shall have the right to put forward proposals.
@@ -3205,12 +3296,6 @@ Cancellation of outstanding equity securities
 expiry of the offer period may, within three months, petition the court to cancel the
 outstanding equity securities. For this purpose, the offeror must initiate an action
 against the company. The remaining shareholders may participate in these proceedings.
-42
-
-Financial Market Infrastructure Act
-
-958.1
-
 2 The company shall reissue such equity securities and allot them to the offeror
 
 either against payment of the offer price or fulfilment of the exchange offer in favour of the holders of the equity securities which have been cancelled.
@@ -3221,6 +3306,12 @@ Tasks of the Takeover Board
 1 The Takeover Board shall issue the decisions necessary for the enforcement of the
 
 provisions of this chapter and its implementing provisions and shall monitor compliance with the statutory and regulatory provisions. It may publish the decisions.
+43
+
+958.1
+
+Financial Market Infrastructures
+
 2 Persons and companies subject to a notification duty in accordance with Article
 
 134, and persons and companies who are entitled to party status in accordance with
@@ -3239,7 +3330,7 @@ Proceedings before the Takeover Board
 
 1 Subject to the following exemptions, the proceedings of the Takeover Board are
 
-governed by the provisions of the Federal Act of 20 December 196829 on Administrative Procedure.
+governed by the provisions of the Federal Act of 20 December 196828 on Administrative Procedure.
 2 In proceedings with regard to public takeover offers, the following have party
 
 status:
@@ -3267,17 +3358,6 @@ Takeover Board regarding public takeover offers.
 5 The submission of legal documents by fax or by electronic means is permitted in
 
 correspondence with the Takeover Board and is recognised with regard to compliance with time limits.
-
-29
-
-SR 172.021
-
-43
-
-958.1
-
-Financial Market Infrastructures
-
 Art. 140
 
 Appeal proceeding before FINMA
@@ -3291,14 +3371,25 @@ of an appeal, the Takeover Board will forward its files to FINMA.
 3 Article 139 paragraphs 1, 4 and 5 apply to the proceeding for appeals lodged with
 
 FINMA.
+
+28
+
+44
+
+SR 172.021
+
+Financial Market Infrastructure Act
+
 Art. 141
+
+958.1
 
 Appeal proceeding before the Federal Administrative Court
 
 1 An appeal against FINMA rulings regarding public takeover offers may be lodged
 
 with the Federal Administrative Court in accordance with the Federal Act of 17 June
-200530 on the Federal Administrative Court.
+200529 on the Federal Administrative Court.
 2 The appeal must be lodged within ten days of notification of the decision. It has no
 
 suspensive effect.
@@ -3350,16 +3441,6 @@ Market manipulation
 
 1 A person behaves inadmissibly when he or she:
 
-30
-
-44
-
-SR 173.32
-
-Financial Market Infrastructure Act
-
-958.1
-
 a.
 
 publicly disseminates information which he or she knows or should know
@@ -3376,6 +3457,16 @@ Switzerland.
 2 The Federal Council shall issue provisions regarding admissible conduct, in partic-
 
 ular in connection with:
+29
+
+SR 173.32
+
+45
+
+958.1
+
+Financial Market Infrastructures
+
 a.
 
 securities transactions for price stabilisation purposes;
@@ -3410,7 +3501,7 @@ Art. 145
 Supervisory instruments in accordance with the FINMASA
 
 The supervisory instruments detailed in Article 29 paragraphs 1, 30, 32, 34 and 35
-FINMASA31 apply to all persons who contravene Articles 120, 121, 124, 142 or 143
+FINMASA30 apply to all persons who contravene Articles 120, 121, 124, 142 or 143
 of this Act.
 Art. 146
 
@@ -3420,16 +3511,6 @@ Persons subject to a notification duty in accordance with Article 134, as well a
 persons who in accordance with Article 139 paragraphs 2 and 3 can have the status
 of party, must provide all information and surrender any documents to FINMA
 which the latter requires to perform its tasks.
-
-31
-
-SR 956.1
-
-45
-
-958.1
-
-Financial Market Infrastructures
 
 Title 4
 Chapter 1
@@ -3444,6 +3525,11 @@ Violation of professional secrecy
 1 A custodial sentence not exceeding three years or a monetary penalty shall be
 
 imposed on any person who wilfully:
+
+30
+
+46
+
 a.
 
 discloses a secret entrusted to them in their capacity as a director or officer,
@@ -3458,6 +3544,11 @@ c.
 
 discloses to other persons a secret disclosed to them in violation of letter a or
 exploits such a secret for their own benefit or for the benefit of others.
+SR 956.1
+
+Financial Market Infrastructure Act
+
+958.1
 
 2 A custodial sentence not exceeding five years or a monetary penalty shall be im-
 
@@ -3506,9 +3597,6 @@ Art. 150
 Violation of duties regarding derivatives trading
 
 A fine not exceeding CHF 100,000 shall be imposed on any person who wilfully:
-
-46
-
 a.
 
 violates the clearing duty set out in Article 97;
@@ -3516,8 +3604,6 @@ violates the clearing duty set out in Article 97;
 b.
 
 violates the reporting duty cited in Article 104;
-
-Financial Market Infrastructure Act
 
 c.
 
@@ -3528,8 +3614,6 @@ d.
 violates the duty cited in Article 112.
 
 Art. 151
-
-958.1
 
 Breach of notification duties
 
@@ -3548,6 +3632,13 @@ the acquisition or sale of equity securities of that company (Art. 134).
 2 A fine not exceeding CHF 100,000 shall be imposed on persons who commit the
 
 foregoing acts through negligence.
+
+47
+
+958.1
+
+Financial Market Infrastructures
+
 Art. 152
 
 Breach of the duty to make an offer
@@ -3598,12 +3689,6 @@ exploiting it to recommend to another to acquire or dispose of securities
 admitted to trading on a trading venue in Switzerland or to use derivatives
 relating to such securities.
 
-47
-
-958.1
-
-Financial Market Infrastructures
-
 2 Any person who through an act set out in paragraph 1 gains a pecuniary advantage
 
 exceeding one million francs shall be liable to a custodial sentence not exceeding
@@ -3620,7 +3705,14 @@ securities shall be liable to a custodial sentence not exceeding one year or a m
 a pecuniary advantage for themselves or for another by exploiting insider information or a recommendation based on insider information in order to acquire or
 dispose of securities admitted to trading on a trading venue in Switzerland or to use
 derivatives relating to securities shall be liable to a fine.
+
+48
+
+Financial Market Infrastructure Act
+
 Art. 155
+
+958.1
 
 Price manipulation
 
@@ -3663,13 +3755,7 @@ Art. 157
 1 The Federal Council is responsible for implementation of this Act.
 2 It shall issue the implementing provisions.
 
-48
-
-Financial Market Infrastructure Act
-
 Section 2
-
-958.1
 
 Amendment of Other Legislative Instruments
 
@@ -3689,6 +3775,12 @@ Financial market infrastructures
 Act enters into force must submit a new request for authorisation or recognition
 within one year of this Act coming into force. The authorisation or recognition
 procedure shall be limited to examination of the new requirements. The financial
+49
+
+958.1
+
+Financial Market Infrastructures
+
 market infrastructures may continue their activity until the decision on their request
 is issued.
 2 Financial market infrastructures which are now subject to this Act shall report to
@@ -3727,12 +3819,6 @@ Duty to make an offer
 
 third parties held securities which granted him or her more than 33⅓% but less than
 50% of the voting rights of a target company must make an offer for all listed equity
-49
-
-958.1
-
-Financial Market Infrastructures
-
 securities of the company if he or she acquires equity securities and thereby exceeds
 the threshold of 50% of the voting rights.
 2 Paragraph 1 also applies to holdings which were covered by the provisions on
@@ -3748,20 +3834,31 @@ Art. 164
 2 The Federal Council shall determine the commencement date, subject to para-
 
 graph 3.
-3 It shall bring Articles 112 to 115 (duty to trade via a trading venue or organised
-
-trading facility) into force only if and when international developments so require.
-Commencement date: 1 January 201632
-
-32
 
 50
-
-Federal Council Decree of 25 Nov. 2015
 
 Financial Market Infrastructure Act
 
 958.1
+
+3 It shall bring Articles 112 to 115 (duty to trade via a trading venue or organised
+
+trading facility) into force only if and when international developments so require.
+Commencement date: 1 January 201631
+Art. 112–115: 1 August 201732
+
+31
+32
+
+Federal Council Decree of 25 Nov. 2015
+Ordinance of 5 July 2017 (AS 2017 3713).
+
+51
+
+958.1
+
+Financial Market Infrastructures
+
 Annex
 (Art. 158)
 
@@ -3771,12 +3868,6 @@ The legislative instruments below are amended as follows:
 
 33
 
-The amendments may be consulted under AS 2015 5339.
-
-51
-
-958.1
-
 52
 
-Financial Market Infrastructures
+The amendments may be consulted under AS 2015 5339.
