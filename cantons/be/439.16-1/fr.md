@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.16-1"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "fr"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/134235/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/134238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24017"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Accord intercantonal sur les contributions dans le domaine de la
 formation professionnelle initiale (accord sur les écoles professionnelles,
 AEPr)
-du 22.06.2006 (état au 01.08.2016)
+du 22.06.2006 (état au 01.08.2017)
 
 1 Dispositions générales
 Art. 1
@@ -345,10 +345,10 @@ Sulgeneckstrasse 70
 
 7
 
-439.16-1
-
 Elle est également disponible
 http://www.edk.ch/dyn/14409.php
+
+439.16-1
 
 sur
 
@@ -372,7 +372,27 @@ Sulgeneckstrasse 70
 Elle est également disponible
 http://www.edk.ch/dyn/14401.php
 
-Berne, le 22 juin 2006
+sur
+
+Internet
+
+à
+
+l’adresse
+
+suivante:
+
+Art. A1-3 *
+1
+La modification du 30 octobre 2015 de l’annexe à l’AEPr est publiée
+uniquement sous la forme d’un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible
+http://www.edk.ch/dyn/14401.php
 
 sur
 
@@ -384,15 +404,19 @@ l’adresse
 
 suivante:
 
+439.16-1
+Berne, le 22 juin 2006
+
+8
 Au nom de la Conférence suisse des
 directeurs cantonaux de l'instruction
 publique
 Le président: Hans Ulrich Stöckling
 Le secrétaire: Hans Ambühl
 
-439.16-1
+9
 
-8
+439.16-1
 
 Tableau des modifications par date de décision
 Décision
@@ -400,6 +424,7 @@ Décision
 25.10.2013
 25.10.2013
 30.10.2014
+30.10.2015
 
 Entrée en
 vigueur
@@ -407,6 +432,7 @@ vigueur
 01.08.2015
 01.08.2015
 01.08.2016
+01.08.2017
 
 Elément
 
@@ -418,20 +444,23 @@ Texte législatif
 Titre A1
 Art. A1-1
 Art. A1-2
+Art. A1-3
 
 première version
 modifié
 modifié
+introduit
 introduit
 
 07-78
 15-34
 15-34
 15-53
-
-9
+16-008
 
 439.16-1
+
+10
 
 Tableau des modifications par disposition
 Elément
@@ -442,11 +471,13 @@ Texte législatif
 Titre A1
 Art. A1-1
 Art. A1-2
+Art. A1-3
 
 22.06.2006
 25.10.2013
 25.10.2013
 30.10.2014
+30.10.2015
 
 Entrée en
 vigueur
@@ -454,6 +485,7 @@ vigueur
 01.08.2015
 01.08.2015
 01.08.2016
+01.08.2017
 
 Modification
 
@@ -463,8 +495,10 @@ première version
 modifié
 modifié
 introduit
+introduit
 
 07-78
 15-34
 15-34
 15-53
+16-008
