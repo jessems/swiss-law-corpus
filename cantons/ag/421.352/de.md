@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/5712/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/5715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. Juli 2016)
+Vom 19. August 2009 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -80,13 +80,13 @@ Form der Beurteilungsdokumente, insbesondere des Zeugnisses, der Lern- und Zwisc
 individueller Lernziele. *
 § 5
 Beurteilungsdossier; Beurteilungsbelege
+1
 Prüfungen, aussagekräftige Arbeiten sowie mündliche Leistungen von Schülerinnen und Schülern sind zu dokumentieren, mit dem Entstehungsdatum zu versehen
 und in einem Beurteilungsdossier zu sammeln.
 2
 Diese Beurteilungsbelege dienen der Ermittlung der einzelnen Zeugnisnoten beziehungsweise der Begründung eines Laufbahnentscheids, wo dieser nicht unmittelbar
 auf Zeugnisnoten basiert. Die Gewichtung liegt im pflichtgemässen Ermessen der
 Lehrpersonen, wobei auf die Entwicklung während der Beurteilungsperiode besonders Rücksicht genommen werden muss.
-1
 
 2
 
@@ -103,7 +103,6 @@ Schülerinnen und Schüler können Dokumente, die ihren Lernprozess aus ihrer
 Sicht nachzeichnen, in ihr Beurteilungsdossier geben.
 § 6
 Freiwillige Repetition und freiwilliger Übertritt
-1
 Die freiwillige Repetition eines Kindergartenjahrs oder einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und Schüler stellt, sind auf begründetes Gesuch hin mit
 Bewilligung der Schulpflege ausnahmsweise zulässig bei *
 a)
@@ -115,11 +114,13 @@ Vorliegen weiterer wichtiger Gründe, die während der Beurteilungsperiode
 wegen einschneidender persönlicher Umstände bei der betroffenen Schülerin
 beziehungsweise beim betroffenen Schüler die Entwicklung beeinträchtigt
 und zu einem Leistungseinbruch geführt haben.
+1
+
 § 7
 Überspringen
+1
 Die Schulpflege kann sehr leistungsfähigen Schülerinnen und Schülern auf Gesuch
 der Eltern das Überspringen eines Kindergartenjahrs oder einer Klasse gestatten. *
-1
 
 2. Kindergarten und Zuweisung bei Eintritt während der
 obligatorischen Schuljahre *
@@ -437,14 +438,13 @@ wurde, werden aufgrund einer Gesamtbeurteilung und mit Blick auf das Erreichen
 der individuellen Lernziele befördert oder versetzt.
 § 26
 d) Fremdsprachige
+1
 Für Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, sind in den
 Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan
 voraussichtlich nicht erreichen können, mindestens für die Dauer der Fördermassnahme Deutsch als Zweitsprache entsprechend angepasste individuelle Lernziele
 festzusetzen. *
 2
 Im Übrigen gilt § 25 Abs. 2–4 sinngemäss. *
-1
-
 § 27
 e) Therapie von Lernschwierigkeiten
 Bei Schülerinnen und Schülern sind in den Fächern, in denen sie wegen ihrer Lernschwierigkeiten die Lernziele nach Lehrplan nicht erreichen können, mindestens für
@@ -583,12 +583,12 @@ Inkrafttreten
 01.03.2011
 01.03.2011
 01.03.2011
-01.03.2011
 01.08.2011
 01.03.2011
 01.08.2011
 01.03.2011
 01.08.2011
+01.03.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -870,6 +870,8 @@ Beschluss
 03.06.2015
 03.06.2015
 03.06.2015
+11.01.2017
+11.01.2017
 
 14
 
@@ -905,6 +907,8 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.07.2016
+01.08.2017
+01.08.2017
 
 Element
 Anhang 4
@@ -938,6 +942,8 @@ Titel 3.3.
 § 21 Abs. 2
 § 21 Abs. 2bis
 § 21 Abs. 3
+Anhang 2
+Anhang 3
 
 Änderung
 Inhalt geändert
@@ -971,6 +977,8 @@ aufgehoben
 geändert
 eingefügt
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2015/2-3
@@ -1004,6 +1012,8 @@ AGS 2016/1-1
 AGS 2016/1-1
 AGS 2016/1-1
 AGS 2016/1-1
+AGS 2017/5-17
+AGS 2017/5-17
 
 421.352
 
@@ -1348,6 +1358,8 @@ Element
 § 29a
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1383,11 +1395,13 @@ Beschluss
 27.06.2012
 25.04.2012
 27.06.2012
+11.01.2017
 22.12.2010
 22.12.2010
 25.04.2012
 27.06.2012
 21.01.2015
+11.01.2017
 22.12.2010
 22.12.2010
 25.04.2012
@@ -1416,18 +1430,20 @@ Inkrafttreten
 01.08.2014
 01.08.2012
 01.08.2014
-01.03.2011
+01.08.2017
 01.08.2011
+01.03.2011
 01.08.2012
 01.08.2014
 01.08.2015
-01.03.2011
+01.08.2017
 01.08.2011
+01.03.2011
 01.08.2012
 01.08.2014
 01.08.2015
-01.03.2011
 01.08.2011
+01.03.2011
 01.08.2012
 01.08.2014
 01.08.2015
@@ -1464,6 +1480,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-8
@@ -1482,11 +1500,13 @@ AGS 2013/7-8
 AGS 2012/7-15
 AGS 2012/3-10
 AGS 2012/7-15
+AGS 2017/5-17
 AGS 2011/1-4
 AGS 2011/1-4
 AGS 2012/3-10
 AGS 2012/7-15
 AGS 2015/2-3
+AGS 2017/5-17
 AGS 2011/1-4
 AGS 2011/1-4
 AGS 2012/3-10
@@ -1519,7 +1539,7 @@ Anhang 1
 
 421.352
 
-Anhang 2 1 (Stand 1. August 2014) 2
+Anhang 2 1 (Stand 1. August 2017)
 Primarschule
 Kernfächer
 
@@ -1569,23 +1589,22 @@ Französisch
 
 6.
 
-Das Fach Ethik und Religionen ist nicht
+Die Fächer Instrumentalunterricht/Ensemble
+sowie Ethik und Religionen sind nicht
 promotionswirksam.
 Gestützt auf § 4 legt das Departement
 Bildung, Kultur und Sport fest, ob und wie
-dieses Fach im Zeugnis zu verzeichnen ist.
+diese Fächer im Zeugnis zu verzeichnen sind.
 
 1
-2
 
 Anhang 2 zur Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 (SAR 421.352)
-AGS 2012/7-15
 
 1
 
 421.352
 
-Anhang 3 1 (Stand 1. August 2015)
+Anhang 3 1 (Stand 1. August 2017)
 Realschule
 Kernfächer
 
@@ -1612,8 +1631,6 @@ Bildnerisches Gestalten
 
 1.–3.
 
-Realien
-
 1.–3.
 
 Musik
@@ -1632,19 +1649,17 @@ Hauswirtschaft
 
 2.
 
+Realien
 Französisch oder Englisch
-1)
+
+3)
 
 eine Fremdsprache nach Wahl
 
+1)
+
 Alle belegten Wahl- und
 Wahlpflichtfächer: 2)
-
-1)
-2)
-
-1
-
 - weitere Fremdsprachen
 (Französisch, Englisch)
 
@@ -1667,10 +1682,17 @@ Wahlpflichtfächer: 2)
 
 1.–3.
 
+1)
+
 Das Belegen des Kernfachs "Fremdsprache" ist freiwillig.
 Chor, Instrumentalunterricht/Ensemble, Praktikum, Projekte und Recherchen sowie das Fach
 Ethik und Religionen sind nicht promotionswirksam. Gestützt auf § 4 legt das Departement
 Bildung, Kultur und Sport fest, ob und wie diese Fächer im Zeugnis zu verzeichnen sind.
+3)
+Das Belegen des Kernfachs Französisch oder des Kernfachs Englisch ist freiwillig.
+2)
+
+1
 
 Anhang 3 zur Verordnung über die Laufbahnentscheide an der Volksschule (Promotionsverordnung) vom 19. August 2009 (SAR 421.352)
 
