@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/97958/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/97959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Rebbau und den Wein
 (VRW)
-vom 17.03.2004 (Stand 01.01.2017)
+vom 17.03.2004 (Stand 01.08.2017)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz über die Landwirtschaft vom 29. April 1998
@@ -2384,6 +2384,17 @@ für den Jahrgang 2017 sowie die vorangegangenen Jahrgänge noch von
 der DVSV ausgeführt. *
 3
 
+Der Fendant AOC Wallis hergestellt aus Traubengut des Jahrgangs 2017
+darf insgesamt bis höchstens 10 Prozent mit Schweizer AOC Weinen, welche aus der Rebsorte Chasselas stammen, verschnitten werden, sofern
+dieser ohne Verwendung von Eichenspännen hergestellt und nicht mit
+Traubenmost, konzentriertem Traubenmost, rektifiziertem Traubenmostkontentrat oder ähnlichen Erzeugnissen gesüsst worden ist. *
+4
+
+Die Walliser AOC Weine, welche mehrheitlich aus den Rebsorten Pinot
+noir oder Gamay stammen und aus Traubengut des Jahrgangs 2017 hergestellt sind, dürfen insgesamt bis höchstens 10 Prozent mit Schweizer
+AOC Weinen gleicher Farbe verschnitten werden, sofern diese ohne Verwendung von Eichenspännen hergestellt und nicht mit Traubenmost, konzentriertem Traubenmost, rektifiziertem Traubenmostkontentrat oder ähnlichen Erzeugnissen gesüsst worden sind. *
+5
+
 Art. 115
 1
 
@@ -2393,12 +2404,6 @@ a)
 
 b)
 c)
-d)
-
-e)
-f)
-g)
-h)
 
 42
 
@@ -2409,6 +2414,15 @@ der Verordnung über die landwirtschaftliche Produktion vom 2. Oktober 1996;
 der Beschluss über das kantonal Rebsortenverzeichnis und der Unterlagen vom 23. April 1997;
 der Beschluss betreffend die Reifekontrolle der Trauben und der
 Kontrolle der Weinernte vom 8. Juli 1987;
+
+916.142
+d)
+
+e)
+f)
+g)
+h)
+
 der Beschluss betreffend die Anwendung der abgestuften Zahlung
 von Ernteablieferungen, anhand des natürlichen Zuckergehaltes (%
 Brix) vom 27. September 1995;
@@ -2420,7 +2434,6 @@ der Beschluss betreffend die Vollziehung der Verordnung des Bundesrates über de
 das Reglement über den Rebbergkataster und das Rebbergregister
 von 17. November 1999.
 
-916.142
 Art. 116
 1
 
@@ -3775,6 +3788,8 @@ Beschluss
 27.04.2016
 27.04.2016
 27.04.2016
+09.08.2017
+09.08.2017
 
 Inkrafttreten
 01.01.2017
@@ -3794,6 +3809,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
+01.08.2017
 
 Element
 Art. 96 Abs. 6
@@ -3813,6 +3830,8 @@ Art. 110
 Art. 113a
 Art. 113b
 Art. 114 Abs. 3
+Art. 114 Abs. 4
+Art. 114 Abs. 5
 
 Änderung
 geändert
@@ -3832,6 +3851,8 @@ totalrevidiert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 19/2016
@@ -3851,6 +3872,8 @@ BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
+BO/Abl. 34/2017
+BO/Abl. 34/2017
 
 49
 
@@ -5191,6 +5214,8 @@ Art. 112
 Art. 113a
 Art. 113b
 Art. 114 Abs. 3
+Art. 114 Abs. 4
+Art. 114 Abs. 5
 
 Beschluss
 27.04.2016
@@ -5212,6 +5237,8 @@ Beschluss
 27.04.2016
 27.04.2016
 27.04.2016
+09.08.2017
+09.08.2017
 
 Inkrafttreten
 01.01.2017
@@ -5233,6 +5260,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
+01.08.2017
 
 Änderung
 aufgehoben
@@ -5254,6 +5283,8 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 
 Quelle Publikation
 BO/Abl. 19/2016
@@ -5275,5 +5306,7 @@ BO/Abl. 26/2007
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
+BO/Abl. 34/2017
+BO/Abl. 34/2017
 
 55

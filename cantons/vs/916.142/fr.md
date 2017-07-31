@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/97958/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/97959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la vigne et le vin
 (OVV)
-du 17.03.2004 (état 01.01.2017)
+du 17.03.2004 (état 01.08.2017)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur l'agriculture du 29 avril 1998 (Loi sur l'agriculture,
@@ -2384,8 +2384,24 @@ Toutes les tâches attribuées antérieurement au SCAV et qui sont transfé rée
 être exécutées par le SCAV pour les millésimes 2017 et ceux qui l'ont précédé. *
 3
 
+Le Fendant AOC du Valais produit à partir de la vendange 2017 peut être
+coupé avec du vin AOC de Suisse issu du cépage chasselas à concurrence
+de 10 pour cent, pour autant que ce dernier n'ait pas été élaboré en utilisant des morceaux de bois de chêne ni n'ait été édulcoré à l'aide de moût
+de raisins, de moût de raisins concentré, de moût de raisins concentré rectifié ou de tout autre produit similaire. *
+4
+
+Les vins AOC du Valais issus majoritairement du cépage pinot noir ou du
+cépage gamay produits à partir de la vendange 2017 peuvent être coupés
+avec des vins AOC de Suisse de même couleur à concurrence de 10 pour
+cent, pour autant que ces derniers n'aient pas été élaborés en utilisant des
+morceaux de bois de chêne ni n'aient été édulcorés à l'aide de moût de raisins, de moût de raisins concentré, de moût de raisins concentré rectifié ou
+de tout autre produit similaire. *
+5
+
 Art. 115
 1
+
+Abrogations
 
 Sont abrogés:
 
@@ -2417,16 +2433,17 @@ commerce des vins du 12 mai 1959;
 le règlement sur le cadastre viticole et le registre des vignes du 17
 novembre 1999.
 
+41
+
+916.142
 Art. 116
 1
 
-Abrogations
+42
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
-
-41
 
 916.142
 
@@ -2647,8 +2664,6 @@ modifié
 titre modifié
 titre modifié
 
-42
-
 BO/Abl. 26/2007
 BO/Abl. 26/2007
 BO/Abl. 26/2007
@@ -2691,6 +2706,8 @@ BO/Abl. 26/2013
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+
+43
 
 916.142
 Décision
@@ -2930,6 +2947,8 @@ modifié
 modifié
 titre modifié
 
+44
+
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
@@ -2953,8 +2972,6 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
-
-43
 
 916.142
 Décision
@@ -3188,8 +3205,6 @@ modifié
 introduit
 modifié
 
-44
-
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
@@ -3204,6 +3219,8 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 19/2016
+
+45
 
 916.142
 Décision
@@ -3465,35 +3482,35 @@ titre modifié
 modifié
 abrogé
 
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
+46
 
-45
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
 
 916.142
 Décision
@@ -3512,6 +3529,12 @@ vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+
+Elément
+
+Modification
+
+Source publication
 
 27.04.2016
 
@@ -3550,6 +3573,65 @@ Art. 41 al. 4
 Art. 43 al. 1
 Art. 43 al. 3
 Art. 44
+
+modifié
+introduit
+introduit
+modifié
+abrogé
+renommé
+
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+
+renommé
+
+BO/Abl. 19/2016
+
+introduit
+modifié
+modifié
+révisé
+totalement
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+révisé
+totalement
+révisé
+totalement
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
 
 27.04.2016
 27.04.2016
@@ -3644,100 +3726,36 @@ Art. 76 al. 4
 Art. 77 al. 2
 Art. 77 al. 2bis
 
-46
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
+BO/Abl. 19/2016
 
-Elément
-
-Modification
-
-Source publication
-
-modifié
-introduit
-introduit
-modifié
-abrogé
-renommé
-
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-
-renommé
-
-BO/Abl. 19/2016
-
-introduit
-modifié
-modifié
-révisé
-totalement
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-révisé
-totalement
-révisé
-totalement
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
-BO/Abl. 19/2016
+47
 
 916.142
 Décision
@@ -3909,14 +3927,20 @@ BO/Abl. 19/2016
 27.04.2016
 27.04.2016
 27.04.2016
+09.08.2017
+09.08.2017
 
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
+01.08.2017
 
 Art. 113a
 Art. 113b
 Art. 114 al. 3
+Art. 114 al. 4
+Art. 114 al. 5
 
 modifié
 modifié
@@ -3960,12 +3984,16 @@ totalement
 introduit
 introduit
 modifié
+introduit
+introduit
+
+48
 
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
-
-47
+BO/Abl. 34/2017
+BO/Abl. 34/2017
 
 916.142
 
@@ -4129,8 +4157,6 @@ Art. 18 al. 1
 01.01.2017
 01.07.2014
 
-48
-
 Modification
 
 Source publication
@@ -4234,6 +4260,8 @@ BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 26/2014
+
+49
 
 916.142
 Elément
@@ -4410,6 +4438,8 @@ Art. 40 al. 2
 01.09.2009
 01.01.2017
 
+50
+
 Modification
 
 Source publication
@@ -4520,12 +4550,22 @@ BO/Abl. 19/2016
 BO/Abl. 40/2009
 BO/Abl. 19/2016
 
-49
-
 916.142
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+23.09.2009
+18.06.2014
+
+Entrée en
+vigueur
+01.09.2009
+01.07.2014
 
 Art. 41 al. 1
 Art. 41 al. 1,
@@ -4563,36 +4603,6 @@ Art. 43 al. 2
 Art. 43 al. 3
 Art. 43 al. 3
 Art. 44
-Art. 44 al. 1
-Art. 44 al. 2
-Art. 44 al. 2
-Art. 45 al. 3
-Art. 45 al. 3
-Art. 46 al. 1
-Art. 46 al. 1
-Art. 46 al. 2
-Art. 46 al. 3
-Art. 46 al. 4
-Art. 47 al. 2
-Art. 47 al. 2
-Art. 48a
-Art. 48b
-Art. 48c
-Art. 48d
-
-50
-
-Modification
-
-Source publication
-
-23.09.2009
-18.06.2014
-
-Entrée en
-vigueur
-01.09.2009
-01.07.2014
 
 modifié
 renommé
@@ -4723,6 +4733,23 @@ introduit
 introduit
 introduit
 
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 2
+Art. 45 al. 3
+Art. 45 al. 3
+Art. 46 al. 1
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 4
+Art. 47 al. 2
+Art. 47 al. 2
+Art. 48a
+Art. 48b
+Art. 48c
+Art. 48d
+
 BO/Abl. 26/2007
 BO/Abl. 40/2009
 BO/Abl. 26/2014
@@ -4739,6 +4766,8 @@ BO/Abl. 26/2007
 BO/Abl. 26/2014
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+
+51
 
 916.142
 Elément
@@ -4915,6 +4944,8 @@ Art. 77 al. 2
 01.07.2014
 01.01.2017
 
+52
+
 Modification
 
 Source publication
@@ -5025,8 +5056,6 @@ BO/Abl. 26/2014
 BO/Abl. 19/2016
 BO/Abl. 26/2014
 BO/Abl. 19/2016
-
-51
 
 916.142
 Elément
@@ -5236,8 +5265,6 @@ BO/Abl. 19/2016
 
 bis
 
-52
-
 Modification
 
 Source publication
@@ -5275,6 +5302,8 @@ BO/Abl. 26/2007
 BO/Abl. 26/2007
 BO/Abl. 26/2014
 BO/Abl. 26/2014
+
+53
 
 916.142
 Elément
@@ -5399,18 +5428,26 @@ Art. 112
 Art. 113a
 Art. 113b
 Art. 114 al. 3
+Art. 114 al. 4
+Art. 114 al. 5
 
 20.06.2007
 20.06.2007
 27.04.2016
 27.04.2016
 27.04.2016
+09.08.2017
+09.08.2017
 
 01.07.2007
 01.07.2007
 01.01.2017
 01.01.2017
 01.01.2017
+01.08.2017
+01.08.2017
+
+54
 
 Modification
 
@@ -5458,6 +5495,8 @@ abrogé
 introduit
 introduit
 modifié
+introduit
+introduit
 
 BO/Abl. 19/2016
 BO/Abl. 19/2016
@@ -5498,5 +5537,5 @@ BO/Abl. 26/2007
 BO/Abl. 19/2016
 BO/Abl. 19/2016
 BO/Abl. 19/2016
-
-53
+BO/Abl. 34/2017
+BO/Abl. 34/2017
