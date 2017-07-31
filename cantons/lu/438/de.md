@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53648/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/53649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über die Aufnahme, die Promotion und die
 Abschlussprüfungen an den Fachmittelschulen
 des Kantons Luzern
-vom 14. Dezember 2004 (Stand 1. August 2013)
+vom 14. Dezember 2004 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die
@@ -330,7 +330,7 @@ Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
 b.
 Rangierung in der Aufnahmeprüfung.
 2
-Bei beschränkter Platzzahl an einer Schule kann die Dienststelle Berufs- und Weiterbildung Lernende einer anderen Schule im Kanton Luzern mit entsprechendem Fachmittelschulangebot zuteilen.
+…*
 1
 
 § 16b *
@@ -379,13 +379,12 @@ Wer die Voraussetzungen für die definitive Promotion nicht erfüllt, wird provi
 promoviert.
 1
 
-Nr. 438
 2
-
-7
 
 Wer provisorisch promoviert wird, muss im folgenden Semester die Bedingungen für
 die definitive Promotion erfüllen. Andernfalls müssen die beiden vorausgegangenen Semester wiederholt werden, wobei das erste Semester nach der Rückversetzung als Probezeit gilt. § 20 bleibt vorbehalten. *
+
+Nr. 438
 3
 
 Aus wichtigen Gründen kann die Klassenkonferenz das Provisorium um längstens ein
@@ -438,11 +437,6 @@ Dezimalstelle gerundet.
 Die Prüfungsnote ergibt sich bei den Prüfungsfächern, die schriftlich sowie mündlich
 oder praktisch geprüft werden, aus dem Durchschnitt der beiden Noten. Sie wird auf
 eine Dezimalstelle gerundet.
-
-8
-
-Nr. 438
-
 3
 
 Die Erfahrungsnote ergibt sich aus dem Durchschnitt der beiden Semesternoten des
@@ -450,6 +444,12 @@ letzten Jahres. Sie wird auf eine Dezimalstelle gerundet.
 4
 
 In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
+
+7
+
+8
+
+Nr. 438
 
 § 24
 
@@ -465,8 +465,8 @@ Eine zweite Wiederholung ist ausgeschlossen.
 § 25 *
 
 Unredlichkeiten
-Bei Unredlichkeiten im Zusammenhang mit der selbständigen Arbeit, der Fachmaturitätsarbeit oder der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch
-unerlaubter Hilfsmittel, kann die Prüfung von der Schulleitung als nicht bestanden erklärt werden.
+Bei Unredlichkeiten im Zusammenhang mit der selbständigen Arbeit, der Fachmaturitätsarbeit oder der Abschlussprüfung, insbesondere durch Mitbringen und Gebrauch unerlaubter Hilfsmittel, kann die Prüfung von der Schulleitung als nicht bestanden erklärt
+werden.
 1
 
 2
@@ -501,23 +501,23 @@ einer selbständigen Arbeit.
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 a.
 der Durchschnitt aus allen Fachnoten mindestens 4,0 erreicht,
+b.
+höchstens drei Fachnoten ungenügend sind und
+c.
+die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte
+beträgt.
 1
 
 Nr. 438
-b.
-c.
 
 9
-
-höchstens drei Fachnoten ungenügend sind und
-die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0 Punkte
-beträgt.
 
 § 27
 
 Selbständige Arbeit
 Mit der selbständigen Arbeit sollen die Lernenden nachweisen, dass sie fähig sind, eine
-anspruchsvolle Aufgabenstellung aus dem Bereich der Allgemeinbildung oder des Berufsfeldes selbständig zu lösen und zu präsentieren.
+anspruchsvolle Aufgabenstellung aus dem Bereich der Allgemeinbildung oder des
+Berufsfeldes selbständig zu lösen und zu präsentieren.
 1
 
 2
@@ -567,14 +567,9 @@ die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschw
 b.
 die persönlichen Angaben der Absolventin oder des Absolventen,
 c.
-die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen
-Fächern,
+die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
 d.
 das Thema und die Bewertung der selbständigen Arbeit.
-
-10
-
-Nr. 438
 
 5.3 Fachmaturität
 § 30
@@ -583,7 +578,14 @@ Abschluss mit Fachmaturität
 Das Fachmaturitätszeugnis umfasst
 a.
 den Fachmittelschulausweis in Allgemeinbildung mit gewähltem Berufsfeld,
+1
+
+10
+
+Nr. 438
+
 b.
+
 den Ausweis von Praktika im gewählten Berufsfeld von mindestens 12 und höchstens 40 Wochen Dauer oder von praktischen individuellen Leistungen von mindestens 120 Lektionen Dauer oder einer ergänzenden Allgemeinbildung für den
 Zugang zu den pädagogischen Hochschulen und
 c.
@@ -593,8 +595,6 @@ der praktischen Leistungen, die schriftlich oder praktisch abzulegen und schrift
 2
 An Stelle von ausgewiesenen Praktika beziehungsweise praktischen Leistungen zählt
 für das Berufsfeld Pädagogik eine ergänzte Allgemeinbildung.
-1
-
 3
 
 Die praktischen Leistungen und die Fachmaturitätsarbeit werden von der Fachmittelschule in Zusammenarbeit mit den Betreuerinnen und Betreuern des Praktikums oder
@@ -633,21 +633,18 @@ a.
 die Bezeichnung Kanton Luzern, den Namen der Schule und den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»,
 b.
 die persönlichen Angaben der Absolventin oder des Absolventen,
-
-Nr. 438
 c.
-
-11
-
-die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen
-Fächern,
+die Noten in den allgemeinbildenden und den belegten berufsfeldbezogenen Fächern,
+d.
 das Thema und die Bewertung der selbständigen Arbeit,
+e.
 die Beurteilung der praktischen Leistungen beziehungsweise der zusätzlichen Allgemeinbildung für den Zugang zu den pädagogischen Hochschulen,
+f.
 das Thema und die Bewertung der Fachmaturitätsarbeit.
 
-d.
-e.
-f.
+Nr. 438
+
+11
 
 5.4 … *
 § 33 *
@@ -708,6 +705,7 @@ Ingress
 § 16 Abs. 1, b.
 § 16 Abs. 2
 § 16a
+§ 16a Abs. 2
 § 16b
 § 19 Abs. 2
 § 22 Abs. 1
@@ -739,6 +737,7 @@ Beschlussdatum
 02.07.2013
 13.11.2012
 07.06.2005
+27.06.2017
 13.06.2006
 03.07.2007
 13.11.2012
@@ -770,6 +769,7 @@ Inkrafttreten
 01.08.2013
 01.08.2010
 01.08.2005
+01.08.2017
 01.08.2006
 01.08.2007
 01.08.2010
@@ -801,6 +801,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -832,6 +833,7 @@ G 2005 129
 G 2013 296
 G 2012 272
 G 2005 129
+G 2017-072
 G 2006 141
 G 2007 221
 G 2012 272
@@ -878,6 +880,7 @@ Beschlussdatum
 02.07.2013
 02.07.2013
 02.07.2013
+27.06.2017
 
 Inkrafttreten
 01.08.2004
@@ -909,6 +912,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2017
 
 Element
 Erlass
@@ -940,6 +944,7 @@ Titel 5.4
 § 16 Abs. 1, b.
 § 22 Abs. 2
 § 25
+§ 16a Abs. 2
 
 Änderung
 Erstfassung
@@ -971,6 +976,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 Fundstelle G
 G 2004 612
@@ -1002,3 +1008,4 @@ G 2013 296
 G 2013 296
 G 2013 296
 G 2013 296
+G 2017-072
