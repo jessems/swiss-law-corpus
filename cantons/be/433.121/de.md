@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/131668/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/131678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121
 
 Mittelschulverordnung (MiSV)
-vom 07.11.2007 (Stand 01.08.2015)
+vom 07.11.2007 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG 1)),
@@ -40,19 +40,17 @@ des Grossen Rates folgenden Jahres,
 b
 für die Mitglieder der Kantonalen Maturitätskommission und der Kantonalen Prüfungskommission Fachmittelschulen am 1. Januar des auf die
 Wahl des Grossen Rates folgenden Jahres.
+1a
+Ersatzernennungen werden für den Rest der Amtsdauer vorgenommen. *
 2
-Die Amtsdauer der Mitglieder der Schulkommissionen kann zweimal erneuert
-werden.
+
+Die Mitglieder der Schulkommissionen können nach der ersten Ernennung für
+zwei weitere Amtsdauern ernannt werden. *
 3
 
 Für die Mitglieder der Kantonalen Maturitätskommission und der Kantonalen
 Prüfungskommission Fachmittelschulen besteht keine Amtszeitbeschränkung.
-Art. 3
 
-Zusammenarbeit zwischen der Sekundarstufe II und der Tertiärstufe *
-1
-Die kantonalen Mittelschulen einerseits, die Universität Bern, die Berner
-Fachhochschule und die deutschsprachige Pädagogische Hochschule andererseits sind zur Zusammenarbeit verpflichtet.
 1)
 
 BSG 433.12
@@ -63,6 +61,12 @@ BSG 433.12
 
 2
 
+Art. 3
+
+Zusammenarbeit zwischen der Sekundarstufe II und der Tertiärstufe *
+1
+Die kantonalen Mittelschulen einerseits, die Universität Bern, die Berner
+Fachhochschule und die deutschsprachige Pädagogische Hochschule andererseits sind zur Zusammenarbeit verpflichtet.
 2
 
 Die Erziehungsdirektion setzt eine Kommission Gymnasium– Hochschule ein,
@@ -106,46 +110,43 @@ Musik.
 Das Bildungsangebot umfasst weiter gymnasiale Bildungsgänge, die
 a
 b
+c
+d
 
 zu einer zweisprachigen Maturität Deutsch–Französisch führen,
 zu einer zweisprachigen Maturität Deutsch–Englisch führen, falls dafür
 keine Klassenteilungen notwendig sind,
-c
 besondere Begabungen unterstützen oder
-d
 spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind.
-3
-Gymnasiale Bildungsgänge, die besondere Begabungen unterstützen, dauern
-nachobligatorisch vier Jahre. Für besonders Begabte, die einen ordentlichen
-gymnasialen Bildungsgang besuchen, kann die Schulleitung die Dauer nachobligatorisch individuell bis höchstens sechs Jahre verlängern.
-4
-
-Gymnasiale Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener
-ausgerichtet sind, dauern sieben Semester.
 
 3
 
 433.121
 
+3
+
+Gymnasiale Bildungsgänge, die besondere Begabungen unterstützen, dauern
+fünf Jahre. Für besonders Begabte, die einen ordentlichen gymnasialen Bildungsgang besuchen, kann die Schulleitung die Dauer individuell bis auf
+höchstens acht Jahre verlängern. *
+4
+
+Gymnasiale Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener
+ausgerichtet sind, dauern sieben Semester.
 Art. 5
 Stützmassnahmen
 1
 In gymnasialen Bildungsgängen können Stützkurse zur Integration von
-Fremdsprachigen und Stützmassnahmen für behinderte Schülerinnen und
-Schüler angeboten werden.
+Fremdsprachigen und Nachteilsausgleichsmassnahmen für Schülerinnen und
+Schüler mit einer Behinderung angeboten werden. *
 2
 
 Zur Integration können für die Schülerinnen und Schüler in Abweichung zum
 Lehrplan individuelle Lernziele vereinbart werden.
 3
 
-Eine besondere Förderung erfolgt in Sprachfächern, die
-
-a
-
-im deutschsprachigen Kantonsteil im 8. Schuljahr aus schulorganisatorischen Gründen nicht angeboten wurden oder
-b
-im französischsprachigen Kantonsteil im 8. oder 9. Schuljahr aus schulorganisatorischen Gründen nicht angeboten wurden.
+Eine besondere Förderung erfolgt in Sprachfächern, die im französischsprachigen Kantonsteil im zweitletzten oder letzten Jahr der Volksschule aus schulorganisatorischen Gründen nicht angeboten wurden. *
+a* …
+b* …
 4
 Die Erziehungsdirektion regelt die Stützmassnahmen durch Verordnung.
 Art. 6
@@ -159,30 +160,31 @@ Art. 7
 Zusammenarbeit zwischen den Sekundarstufen I und II
 1
 Die kantonalen Gymnasien sorgen für den Erfahrungsaustausch mit den
-Schulen der Sekundarstufe I in ihrem Einzugsgebiet, insbesondere über *
-a
-b
-c
+Schulen der Sekundarstufe I, insbesondere über *
+a*
+b*
+c*
 
-das Aufnahmeverfahren,
-die Übertrittspensen und
-die einheitliche Zielerreichung am Ende des 9. Schuljahrs.
-
-Art. 8
-
-Sekundarklassen im 9. Schuljahr an Gymnasien im deutschsprachigen Kantonsteil
-1
-Gemeinden, deren Schülerinnen und Schüler den gymnasialen Unterricht im
-9. Schuljahr an einem kantonalen Gymnasium besuchen sollen, und das Mittelschul- und Berufsbildungsamt schliessen einen Vertrag ab.
-Art. 9
-Aufnahme
-1
-Die Aufnahme in einen gymnasialen Bildungsgang erfolgt im deutschsprachigen Kantonsteil aufgrund einer Empfehlung der Volksschule, im französischsprachigen Kantonsteil aufgrund einer Beurteilung der Volksschule oder aufgrund einer Prüfung oder einer anerkannten Vorbildung.
+das Aufnahmeverfahren und
+die Übertrittspensen.
+…
 
 433.121
 
 4
 
+Art. 8
+
+Erstes Jahr des gymnasialen Bildungsgangs im französischsprachigen Kantonsteil *
+1
+Gemeinden im französischsprachigen Kantonsteil, deren Schülerinnen und
+Schüler das erste Jahr eines zweisprachigen gymnasialen Bildungsgangs an
+einem kantonalen Gymnasium besuchen sollen, und das Mittelschul- und
+Berufsbildungsamt schliessen einen Vertrag ab. *
+Art. 9
+Aufnahme
+1
+Die Aufnahme in einen gymnasialen Bildungsgang erfolgt im deutschsprachigen Kantonsteil aufgrund einer Empfehlung der Volksschule, im französischsprachigen Kantonsteil aufgrund einer Beurteilung der Volksschule oder aufgrund einer Prüfung oder einer anerkannten Vorbildung.
 2
 
 Für die Aufnahme in besondere Bildungsgänge kann zusätzlich die entsprechende Eignung abgeklärt werden.
@@ -213,12 +215,11 @@ Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann
 aus wichtigen Gründen Zuteilungen verfügen, die von diesem Grundsatz abweichen.
 3
 
-Als wichtige Gründe gelten insbesondere
-
 a
 b
 c
 
+Als wichtige Gründe gelten insbesondere
 die Optimierung der Schulorganisation,
 der verfügbare Schulraum oder
 das Interesse an ausgeglichenen Klassenbeständen.
@@ -227,6 +228,10 @@ Art. 12
 Promotionen
 1
 Die Erziehungsdirektion regelt die Promotionen durch Verordnung.
+
+5
+
+433.121
 
 2.2 Kantonale Maturitätskommission (KMK)
 Art. 13
@@ -241,11 +246,6 @@ weiteren Mitgliedern, insbesondere zur Vernetzung mit anderen Bildungsgängen de
 2
 Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Präsidentin
 oder den Präsidenten. Im Übrigen konstituiert sich die Kommission selbst.
-
-5
-
-433.121
-
 3
 
 Eine Vertreterin oder ein Vertreter des Mittelschul- und Berufsbildungsamts
@@ -286,7 +286,12 @@ Sie erlässt nach Anhören der Konferenz der Schulleitungen der Gymnasien
 Weisungen zum Prüfungsablauf und Prüfungsumfang.
 8
 
-Sie bewilligt individuelle Lernziele, soweit sie für die Maturitätsprüfung relevant sind.
+Sie bewilligt Nachteilsausgleichsmassnahmen oder individuelle Lernziele, soweit sie für die Maturitätsprüfung relevant sind. *
+
+433.121
+
+6
+
 Art. 15
 Schweizerschulen im Ausland
 1
@@ -298,16 +303,10 @@ Hauptexpertinnen und Hauptexperten
 Die Hauptexpertinnen und Hauptexperten
 a
 b
+c
 
 bestimmen die Expertinnen und Experten für die Maturitätsprüfungen,
 organisieren den Einsatz der Expertinnen und Experten,
-
-433.121
-
-6
-
-c
-
 erarbeiten zuhanden der KMK zusammen mit den kantonalen Fachschaften und den Expertinnen und Experten die fachspezifischen Regelungen
 der Weisungen zum Prüfungsablauf und Prüfungsumfang,
 d
@@ -324,9 +323,8 @@ Die Maturitätsprüfungen finden in fünf Fächern statt. In allen Fächern wird
 schriftlich und mündlich geprüft. Eine der beiden Prüfungen kann auch praktisch durchgeführt werden.
 2
 
-Die Prüfungen werden in allen Fächern am Ende des letzten Schuljahrs des
-gymnasialen Bildungsgangs durchgeführt. Die Erziehungsdirektion kann durch
-Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste Regelungen treffen.
+Die Prüfungen werden in allen Fächern am Ende des letzten Jahrs des gym nasialen Bildungsgangs durchgeführt. Die Erziehungsdirektion kann durch Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste Regelungen
+treffen. *
 3
 
 Es gelten die Bestehensnormen nach Artikel 16 der Verordnung des Bundesrats/des Reglements der EDK vom 16. Januar 1995 über die Anerkennung von
@@ -339,6 +337,14 @@ Die Erziehungsdirektion regelt die Maturitätsprüfungen durch Verordnung.
 
 Alle Bestimmungen über die Maturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit anerkannten Maturitätsabschlüssen.
 
+1)
+
+BSG 439.181.1
+
+7
+
+433.121
+
 3 Fachmittelschulbildungsgänge
 3.1 Allgemeine Bestimmungen
 Art. 18
@@ -346,26 +352,16 @@ Bildungsangebot
 1
 Die Fachmittelschulbildungsgänge werden mit Ausrichtung auf die Berufsfelder in den Bereichen Gesundheit, Soziale Arbeit und Pädagogik oder deren
 Kombination gemäss dem Reglement vom 12. Juni 2003 über die Anerkennung der Abschlüsse von Fachmittelschulen2) angeboten. *
-1)
-2)
-
-BSG 439.181.1
-BSG 439.181.1
-
-7
-
-433.121
-
 2
 
 Sie schliessen an den Unterricht in der Volksschule an und dauern bis zum
 Abschluss mit Fachmittelschulausweis drei Jahre. *
 3
 
-Im Anschluss daran führt ein Fachmaturitätsmodul in Form eines begleiteten
-und reflektierten Praktikums oder einer vertieften Allgemeinbildung zum Abschluss mit Fachmaturität. Das Fachmaturitätsmodul dauert höchstens ein
-Jahr. Ist das Fachmaturitätsmodul in eine tertiäre Ausbildung integriert, richtet
-sich die Dauer nach dem Studienplan der betreffenden tertiären Institution. *
+Im Anschluss daran führt ein Fachmaturitätsbildungsgang in Form eines begleiteten und reflektierten Praktikums oder einer vertieften Allgemeinbildung
+zum Abschluss mit Fachmaturität. Der Fachmaturitätsbildungsgang dauert
+höchstens ein Jahr. Ist der Fachmaturitätsbildungsgang in eine tertiäre Ausbildung integriert, richtet sich die Dauer nach dem Studienplan der betreffenden
+tertiären Institution. *
 4
 
 Für besonders Begabte, die einen Fachmittelschulbildungsgang besuchen,
@@ -374,8 +370,8 @@ Art. 19
 Stützmassnahmen
 1
 In Fachmittelschulbildungsgängen können Stützkurse zur Integration von
-Fremdsprachigen und Stützmassnahmen für behinderte Schülerinnen und
-Schüler angeboten werden.
+Fremdsprachigen und Nachteilsausgleichsmassnahmen für Schülerinnen und
+Schüler mit einer Behinderung angeboten werden. *
 2
 
 Zur Integration können für die Schülerinnen und Schüler in Abweichung zum
@@ -391,6 +387,15 @@ Die Erziehungsdirektion erlässt die Lehrpläne für die Fachmittelschulbildungs
 2
 
 Die Lehrpläne gelten auch für die Fachmittelschulbildungsgänge privater Anbieter mit anerkannten Abschlüssen.
+
+2)
+
+BSG 439.181.1
+
+433.121
+
+8
+
 Art. 21
 Aufnahme
 1
@@ -402,16 +407,11 @@ einer Beurteilung der Volksschule oder aufgrund einer Prüfung oder einer anerka
 Wenn der Regierungsrat Zulassungsbeschränkungen beschlossen hat und
 nicht alle Empfohlenen aufgenommen werden können, findet eine Prüfung für
 alle statt.
-
-433.121
-
-8
-
 3
 
-Die Aufnahme in das Fachmaturitätsmodul erfolgt aufgrund der Noten im
-Fachmittelschulausweis. Beinhaltet das Fachmaturitätsmodul ein beurteiltes
-Praktikum, muss die Bewerberin oder der Bewerber zudem einen Praktikumsplatz vorweisen können. *
+Die Aufnahme in den Fachmaturitätsbildungsgang erfolgt aufgrund der Noten
+im Fachmittelschulausweis. Beinhaltet der Fachmaturitätsbildungsgang ein beurteiltes Praktikum, muss die Bewerberin oder der Bewerber zudem einen
+Praktikumsplatz vorweisen können. *
 4
 
 Die Erziehungsdirektion regelt die weiteren Voraussetzungen, das Verfahren
@@ -436,12 +436,11 @@ Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann
 aus wichtigen Gründen Zuteilungen verfügen, die von diesem Grundsatz abweichen.
 3
 
-Als wichtige Gründe gelten insbesondere
-
 a
 b
 c
 
+Als wichtige Gründe gelten insbesondere
 die Optimierung der Schulorganisation,
 der verfügbare Schulraum oder
 das Interesse an ausgeglichenen Klassenbeständen.
@@ -450,6 +449,10 @@ Art. 24
 Promotionen
 1
 Die Erziehungsdirektion regelt die Promotionen durch Verordnung.
+
+9
+
+433.121
 
 3.2 Kantonale Prüfungskommission Fachmittelschulen (KPFMS)
 Art. 25
@@ -467,11 +470,6 @@ Institutionen ermöglichen.
 2
 Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Präsidentin
 oder den Präsidenten. Im Übrigen konstituiert sich die Kommission selbst.
-
-9
-
-433.121
-
 3
 
 Eine Vertreterin oder ein Vertreter des Mittelschul- und Berufsbildungsamts
@@ -491,9 +489,8 @@ Sie leitet und koordiniert die Abschlussprüfungen und stellt die Qualität der
 Abschlüsse sicher.
 3
 
-Die Mitglieder der KPFMS sowie die Hauptexpertinnen und Hauptexperten
-beurteilen die Ausbildung an den Fachmittelschulen im Hinblick auf die Umsetzung der in den Lehrplänen für die Fachmittelschulbildungsgänge festgelegten
-Ausbildungsziele. Dazu haben sie das Recht, den Unterricht zu besuchen.
+Die Mitglieder der KPFMS beurteilen die Ausbildung an den Fachmittelschulen im Hinblick auf die Umsetzung der in den Lehrplänen für die Fachmittelschulbildungsgänge festgelegten Ausbildungsziele. Dazu haben sie das Recht,
+den Unterricht zu besuchen. *
 4
 
 Die Erziehungsdirektion unterbreitet der KPFMS grundsätzliche Fragen zur
@@ -511,13 +508,17 @@ oder Zeugnisse aus.
 
 …*
 
+433.121
+
+10
+
 8
 
 Sie erlässt nach Anhören der Konferenz der Leitungen der Fachmittelschulen
 Weisungen zum Prüfungsablauf und Prüfungsumfang.
 9
 
-Sie bewilligt individuelle Lernziele, soweit sie für die Abschlussprüfung relevant sind.
+Sie bewilligt Nachteilsausgleichsmassnahmen oder individuelle Lernziele, soweit sie für die Abschlussprüfungen relevant sind. *
 Art. 27
 Hauptexpertinnen und Hauptexperten
 1
@@ -527,13 +528,7 @@ b
 
 bestimmen die Expertinnen und Experten für die Abschlussprüfungen,
 organisieren den Einsatz der Expertinnen und Experten für die Abschlussprüfungen,
-
-433.121
-
-10
-
 c
-
 erarbeiten zuhanden der KPFMS zusammen mit den Fachlehrkräften und
 den Expertinnen und Experten die fachspezifischen Regelungen der Weisungen zum Prüfungsablauf und Prüfungsumfang,
 d
@@ -563,10 +558,6 @@ Bestehensnormen nach Artikel 13 und 17 des Reglements vom 12. Juni 2003
 4
 
 Die Erziehungsdirektion regelt die Fachmittelschulausweis- und Fachmaturitätsprüfungen durch Verordnung. *
-5
-
-Alle Bestimmungen über die Fachmittelschulausweis- und Fachmaturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit anerkannten
-Fachmittelschulabschlüssen. *
 
 1)
 
@@ -576,36 +567,40 @@ BSG 439.181.1
 
 433.121
 
+5
+
+Alle Bestimmungen über die Fachmittelschulausweis- und Fachmaturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit anerkannten
+Fachmittelschulabschlüssen. *
+
 4 Weitere allgemein bildende Bildungsgänge mit anerkannten
 Abschlüssen der Sekundarstufe II und spezielle Bildungsgänge,
 die auf den Eintritt in bestimmte Hochschulstudiengänge
 vorbereiten *
 Art. 29
-Passerelle Berufsmaturität – universitäre Hochschule
+Passerelle Berufs- und Fachmaturität – universitäre Hochschule *
 1
-Zur Vorbereitung auf die Ergänzungsprüfungen im Hinblick auf die Zulassung
-zu den universitären Hochschulen für Inhaberinnen und Inhaber von Berufsmaturitätsausweisen wird die Passerelle Berufsmaturität–universitäre Hochschule
-angeboten.
+Zur Vorbereitung auf die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen wird die Passerelle Berufs- und Fachmaturität - universitäre Hochschule angeboten. *
 2
 
-Die Erziehungsdirektion erlässt den Lehrplan für die Passerelle Berufsmaturität–universitäre Hochschule.
+Die Erziehungsdirektion erlässt den Lehrplan für die Passerelle Berufs- und
+Fachmaturität – universitäre Hochschule. *
 3
 
 Sie regelt Aufnahme, Zulassung zum Abschlussverfahren und Organisation
-der Ergänzungsprüfungen durch Verordnung.
+der Ergänzungsprüfung durch Verordnung. *
 4
 
 Die Bildungsgänge privater Anbieter haben den Lehrplan für die Passerelle
-Berufsmaturität–universitäre Hochschule sowie die Bestimmungen über die Zulassung zum Abschlussverfahren und die Ergänzungsprüfungen zu beachten.
-Die Ergänzungsprüfungen werden von der zuständigen öffentlichen Behörde
-abgenommen.
+Berufs- und Fachmaturität – universitäre Hochschule sowie die Bestimmungen
+über die Zulassung zum Abschlussverfahren und die Ergänzungsprüfung zu
+beachten. Die Ergänzungsprüfung wird von der zuständigen öffentlichen Behörde abgenommen. *
 Art. 30
 
 Vorbereitung auf bestimmte Hochschulstudiengänge
 1. Angebot
 1
 Zur Vorbereitung auf den Eintritt in Hochschulstudiengänge in den Bereichen
-Gestalten und Musik werden Vorbereitungskurse angeboten.
+Gestaltung und Kunst sowie Musik werden Vorbereitungskurse angeboten. *
 2
 
 Zur Vorbereitung auf den Eintritt in Fachhochschulstudiengänge in den Bereichen Technik und Informationstechnologie, Architektur-, Bau- und Planungswesen sowie Gesundheit können Vorbereitungskurse angeboten werden, falls die
@@ -615,6 +610,11 @@ stellen kann.
 
 Das Mittelschul- und Berufsbildungsamt entscheidet über die notwendigen
 Angebote.
+
+433.121
+
+12
+
 Art. 31
 2. Zuständigkeiten
 1
@@ -626,10 +626,6 @@ Sie regelt Aufnahme- und allenfalls Abschlussverfahren durch Verordnung.
 3
 
 Im Aufnahmeverfahren kann die besondere Eignung abgeklärt werden.
-
-433.121
-
-12
 
 5 Kantonale Mittelschulen
 5.1 Allgemeine Bestimmungen
@@ -658,15 +654,20 @@ Unterrichtszeit
 Die jährliche Unterrichtszeit an den Mittelschulen beträgt 39 Schulwochen.
 2
 
-Der Unterricht findet im 12. Schuljahr bis zu den Abschlussprüfungen, mindestens jedoch während 32 Schulwochen statt. *
+Der Unterricht findet im letzten Jahr des gymnasialen Bildungsgangs bis zu
+den Abschlussprüfungen, mindestens jedoch während 32 Schulwochen statt. *
 3
 
 Im Verlauf der Ausbildung kann die Schulleitung höchstens vier Wochen der
-Schulferien für besondere Ausbildungsmodule vorsehen und für obligatorisch
-erklären. *
+Schulferien für besondere Ausbildungsteile vorsehen und für obligatorisch erklären. *
 4
 
 Diese Unterrichtszeit gilt auch für Bildungsgänge privater Anbieter mit anerkanntem Abschluss, sofern sie Beiträge erhalten.
+
+13
+
+433.121
+
 Art. 35
 Schulreglement
 1
@@ -682,10 +683,6 @@ die Aufgaben, Befugnisse und die Zusammensetzung der Organe,
 die Pflichten und Rechte der Schülerinnen und Schüler,
 die Umsetzung von Qualitätsmanagement und Qualitätsentwicklung und
 den Erlass weiterer schulinterner Reglemente.
-
-13
-
-433.121
 
 Art. 36
 Beratung und Aufsicht
@@ -721,12 +718,20 @@ Die Schulleitung ist verantwortlich für die Leitung der Schule gemäss Artikel
 
 Sie hat zudem folgende Aufgaben:
 
-a
-
-Abschluss der Leistungsvereinbarung bzw. des Leistungsvertrags mit dem
-Mittelschul- und Berufsbildungsamt,
+a*
 b
+1)
+
+Abschluss der Leistungsvereinbarung mit dem Mittelschul- und Berufsbildungsamt,
 Verfügen von Aufnahme- und Promotionsentscheiden,
+
+BSG 430 251.0
+
+433.121
+
+14
+
+b1 * Verfügen von individuellen Lernzielen für Fremdsprachige und Nachteilsausgleichsmassnahmen für Schülerinnen und Schüler mit einer Behinderung,
 c
 Verfügen von Disziplinarentscheiden,
 d
@@ -740,14 +745,6 @@ Art. 39
 Schuladministration
 1
 Die Schulleitung definiert die Spezialaufgaben gemäss Artikel 90 LAV aufgrund der Bedürfnisse der Schule. *
-1)
-
-BSG 430 251.0
-
-433.121
-
-14
-
 2
 
 Sie umschreibt die zu verrichtenden Spezialaufgaben in Stellenbeschreibungen. *
@@ -775,14 +772,21 @@ in Lehrplan- und Lehrmittelfragen.
 Die Konferenz der Schulleitungen der Gymnasien
 a
 b
+c*
 
 sorgt für die Organisation der Aufnahmeverfahren,
 sorgt für eine einheitliche Umsetzung und beantragt Änderungen der
 kantonalen Lehrpläne,
-c
-beantragt bei der Erziehungsdirektion die obligatorische Verwendung von
-Lehrmitteln für den gymnasialen Unterricht im 9. Schuljahr im deutschsprachigen Kantonsteil,
+kann bei der Erziehungsdirektion die obligatorische Verwendung von
+Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs im
+deutschsprachigen Kantonsteil beantragen,
+
+15
+
+433.121
+
 d
+
 unterstützt die allgemeine Koordination im Bereich der gymnasialen Bildungsgänge,
 e * pflegt die Kontakte zur kantonalen Maturitätskommission und die Kontakte
 an der Nahtstelle zur Sekundarstufe I und
@@ -790,11 +794,6 @@ f
 vertritt die Anliegen der Schulen gegenüber der Erziehungsdirektion.
 3
 Sie kann Anträge an das Mittelschul- und Berufsbildungsamt stellen.
-
-15
-
-433.121
-
 Art. 42
 
 Konferenz der Leitungen der Fachmittelschulen (KLFMS)
@@ -830,6 +829,10 @@ pflegt die Kontakte zur kantonalen Prüfungskommission Fachmittelschulen.
 3
 Sie kann Anträge zu den Fachmittelschulbildungsgängen an das Mittelschulund Berufsbildungsamt stellen.
 
+433.121
+
+16
+
 5.3 Schulkommissionen
 Art. 44
 
@@ -841,11 +844,6 @@ des Grossen Rates.
 2
 
 Die Anzahl der Schulkommissionen, deren Zuständigkeit und Anzahl Mitglieder sind in Anhang Ziffer 2 geregelt.
-
-433.121
-
-16
-
 3
 
 Die Mitglieder werden von der Erziehungsdirektion auf Antrag der Kantonalparteien ernannt. Die Schulkommission konstituiert sich selbst. Sie bestimmt
@@ -869,23 +867,28 @@ Art. 45
 Die Schulkommission unterstützt Schulleitung und Lehrerschaft bei der Weiterentwicklung der Schule.
 2
 
-Die Schulkommission
-
 a
+b
+c
+d
+e
 
+Die Schulkommission
 berät die Schulleitung in der strategischen Ausrichtung sowie der regionalen Verankerung der Schule und kann ihr in diesen Bereichen Anträge
 stellen,
-b
 erlässt das Schulreglement und unterbreitet es der Erziehungsdirektion
 zur Genehmigung,
-c
 beantragt dem Mittelschul- und Berufsbildungsamt die Anstellung der gesamtverantwortlichen Schulleitungsmitglieder nach der kantonalen Lehreranstellungsgesetzgebung,
-d
 verfügt Disziplinarmassnahmen gemäss Artikel 44 Absatz 4 MiSG und
-e
 vermittelt im Falle von Konflikten zwischen Schulleitung und Lehrkräften
 oder zwischen Schulleitung und Schülerinnen und Schülern.
+
+17
+
+433.121
+
 3
+
 Sie nimmt die Aufgaben der Volksschulgesetzgebung für Klassen innerhalb
 der Schulpflicht wahr.
 4
@@ -895,11 +898,6 @@ betreffen, holt die Schulkommission deren Stellungnahme ein.
 5
 
 Das Schulreglement kann der Schulkommission weitere Aufgaben übertragen.
-
-17
-
-433.121
-
 Art. 46
 Schweigepflicht
 1
@@ -936,20 +934,21 @@ Die Schulleitung bestimmt für jede Klasse eine Klassenlehrkraft. Im Rahmen
 des Bildungs- und Erziehungsauftrags obliegen dieser insbesondere folgende
 Aufgaben:
 a
+b
 
 Sie fördert und organisiert die Zusammenarbeit unter den Lehrkräften einer Klasse.
-b
 Sie ist Ansprechperson für Schülerinnen und Schüler und für die weiteren
 Lehrkräfte der Klasse bei Schwierigkeiten und Unregelmässigkeiten.
-2
-Sie kann für Klassen in Bildungsgängen, die spezifisch auf die Bedürfnisse
-Erwachsener ausgerichtet sind, zur Erfüllung der genannten Aufgaben andere
-Lösungen treffen.
 
 433.121
 
 18
 
+2
+
+Sie kann für Klassen in Bildungsgängen, die spezifisch auf die Bedürfnisse
+Erwachsener ausgerichtet sind, zur Erfüllung der genannten Aufgaben andere
+Lösungen treffen.
 Art. 50
 
 Lehrerkonferenz
@@ -997,14 +996,15 @@ MiSG.
 4
 Sie nimmt die Aufgaben der Volksschulgesetzgebung für Klassen innerhalb
 der Schulpflicht wahr.
-5
-
-Das Schulreglement legt das Weitere zu den Aufgaben der Lehrerkonferenz
-fest.
 
 19
 
 433.121
+
+5
+
+Das Schulreglement legt das Weitere zu den Aufgaben der Lehrerkonferenz
+fest.
 
 5.5 Schülerinnen und Schüler
 Art. 52
@@ -1022,7 +1022,8 @@ Teilnahme an Schulanlässen
 Die Schulleitung kann die Teilnahme an Schulanlässen ausserhalb der im
 Stundenplan festgelegten Zeiten als obligatorisch erklären.
 Art. 54
-Absenzen und Dispensationen ab dem 10. Schuljahr
+
+Absenzen und Dispensationen in Klassen ausserhalb der Schulpflicht *
 1
 Die Erziehungsdirektion regelt Absenzen und Dispensationen durch Verordnung.
 Art. 55
@@ -1259,29 +1260,28 @@ Leistungsverträge mit privaten Anbietern
 1
 Die Leistungsverträge mit privaten Anbietern enthalten folgende Angaben:
 a
-b
-c
-d
-e
-f
-g
-h
-i
-k
-l
-
 Vertragspartnerinnen und -partner,
+b
 Geltungsdauer und Auflösungsmodalitäten,
+c
 Art und Umfang des Leistungsangebots,
+d
 Leistungs- und Wirkungsziele,
+e
 Lektionentafel und Organisation der Bildungsgänge,
+f
 Vorgaben zur Rechnungsführung,
+g
 Finanzierungsmodalitäten,
+g1 * die Vorgaben gemäss der Staatsbeitragsgesetzgebung,
+h
 minimale Standards zur Qualität und Evaluation,
+i
 Inhalt und Umfang des Reportings und des Controllings,
+k
 Art und Umfang der Datenerhebung und
+l
 die Regelung der Verantwortlichkeiten.
-
 Art. 68
 Auflösung des Leistungsvertrags
 1
@@ -1314,6 +1314,11 @@ und Ordnungsmässigkeit der Angebote. Sie orientiert sich dabei an den kantonale
 433.121
 
 24
+
+2
+
+Sie stellt im weiteren sicher, dass sich der Personalbestand, der ausserhalb
+des gesamtkantonalen Stellenplans liegt, im Rahmen der bewilligten Ressourcen bewegt. *
 
 9 Finanzierung der kantonalen Bildungsangebote
 9.1 Allgemeine Bestimmungen
@@ -1360,8 +1365,7 @@ Schülerinnen und Schüler,
 gehaltswirksamer Lektionen und
 Mitarbeiterinnen und Mitarbeiter.
 3
-Mit Bewilligung der Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann die Schulleitung Ressourcen aus dem Schulleitungspool für
-andere Anstellungsformen oder für die Wahrnehmung weiterer Aufgaben einsetzen.
+…*
 4
 
 Der Schulleitungspool darf nicht durch Umwandlung anderer Ressourcen erhöht werden.
@@ -1373,7 +1377,7 @@ Der Schulleitungspool darf nicht durch Umwandlung anderer Ressourcen erhöht wer
 Art. 73 *
 Pool für Spezialaufgaben *
 1
-Jeder Schule wird ein Pool in Beschäftigungsgradprozentenfür die Erfüllung
+Jeder Schule wird ein Pool in Beschäftigungsgradprozenten für die Erfüllung
 von Spezialaufgaben zur Verfügung gestellt.
 2
 
@@ -1381,66 +1385,84 @@ Die Grösse des Pools für Spezialaufgaben berechnet sich in Abhängigkeit
 des Schulleitungspools.
 3
 
-Zur Abgeltung der Klassenleitung wird der Pools für Spezialaufgaben um die
-je einer Lektion pro Klasse entsprechenden Beschäftigungsgradprozente erhöht.
-4
+Der Pool für Spezialaufgaben wird erhöht *
 
-Mit Bewilligung der Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann die Schulleitung Ressourcen aus dem Pools für Spezialaufgaben für andere Anstellungsformen oder für die Wahrnehmung weiterer Aufgaben einsetzen.
+a*
+
+zur Abgeltung der Klassenleitung um die je einer Lektion pro Klasse entsprechenden Beschäftigungsgradprozente,
+b * zur Abgeltung von Aufgaben in den Bereichen
+1. Betreuung von Schülerinnen und Schülern in Praktika im Rahmen
+von Fachmaturitätsbildungsgängen,
+2. Begabtenförderung sowie
+3. Integration von Fremdsprachigen und von Menschen mit einer Behinderung.
+4
+…*
 Art. 74
-Komplexe Strukturen
+Verwendung der Poolressourcen *
 1
-Bei zweisprachigen oder komplexen Schulstrukturen können der Schulleitungspool und der Pool für Spezialaufgaben um höchstens 50 Prozent erhöht
-werden. *
+Die Poolressourcen werden in der Regel für Anstellungen verwendet, die sich
+nach der Gesetzgebung über die Anstellung der Lehrkräfte richten. *
+2
+
+Sie können mit Zustimmung der Abteilung Mittelschulen des Mittelschul- und
+Berufsbildungsamts *
+a
+b
+
+für Anstellungen verwendet werden, die sich nach der Personalgesetzgebung richten oder
+in Sachmittel umgewandelt und entsprechend verwendet werden.
+
 Art. 75 *
 
 …
 
 Art. 76
-Befristete Erhöhung der Pools *
+Erhöhung der Pools *
 1
-Statt einen Sonderpool gemäss Artikel 94 LAV zu bewilligen,kann das Mittelschul- und Berufsbildungsamt für Aufgaben, dienicht dem ordentlichen Schulleitungspool oder dem ordentlichen Poolfür Spezialaufgaben zugeordnet werden können, diese Pools befristeterhöhen. *
+Bei zweisprachigen oder komplexen Schulstrukturen können der Schulleitungspool und der Pool für Spezialaufgaben um höchstens 50 Prozent erhöht
+werden. *
+2
+
+Statt einen Sonderpool gemäss Artikel 94 LAV zu bewilligen, kann das Mittelschul- und Berufsbildungsamt für Aufgaben, die nicht dem ordentlichen Schulleitungspool oder dem ordentlichen Pool für Spezialaufgaben zugeordnet werden können, diese Pools befristet erhöhen. *
+
+433.121
+
+26
 
 9.2 Gebühren
 Art. 77 *
 Schul- und Kursgebühren
 1
 Die Gebühren für die gymnasialen Bildungsgänge, die besondere Begabungen unterstützen, betragen pro Semester
-a
-b
-c
-d
+a*
+b*
+c*
 
-für den Orientierungskurs Gestalten und Kunst 200 Franken,
-für Gestalten und Kunst an der Berner Fachhochschule 750 Franken,
-für Musik an der Berner Fachhochschule oder der Swiss Jazz School 750
-Franken pro Semester,
-für Theater 200 Franken.
-
-433.121
-
-26
-
+für Musik 750 Franken,
+für Theater 250 Franken,
+für Gestaltung und Kunst im ersten Jahr des gymnasialen Bildungsgangs
+250 Franken,
+d * für Gestaltung und Kunst ab dem zweiten Jahr des gymnasialen Bildungsgangs 750 Franken.
 2
-
 Die Schul- oder Kursgebühren für gymnasiale Bildungsgänge, die spezifisch
 auf die Bedürfnisse Erwachsener ausgerichtet sind, betragen 750 Franken pro
 Semester.
 3
 
-Die Gebühren für die Vorbereitung auf die Ergänzungsprüfungen im Hinblick
-auf die Zulassung zu den universitären Hochschulen für Inhaberinnen und Inhaber von Berufsmaturitätsausweisen (Passerelle Berufsmaturität–universitäre
-Hochschule) betragen 1600 Franken pro Semester. *
+Die Gebühren für die Vorbereitung auf die Ergänzungsprüfung im Hinblick auf
+die Zulassung zu den universitären Hochschulen für Inhaberinnen und Inhaber
+von Berufsmaturitätszeugnissen und von Fachmaturitätszeugnissen (Passerelle Berufs- und Fachmaturität - universitäre Hochschule) betragen 1600 Franken pro Semester. *
 4
 
 Die Gebühren für weitere spezielle Bildungsgänge betragen
 
 a
-b
+b*
+c*
 
 für Vorbereitungskurse Gestalten 1600 Franken pro Semester,
-für Vorbereitungskurse Musik 1375 Franken pro Semester, wobei Schülerinnen und Schüler, die das 25. Altersjahr vollendet haben, die vollen
-Kosten tragen,
-c * für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen
+…
+für Vorbereitungskurse auf Fachhochschulstudiengänge in den Bereichen
 Technik und Informationstechnologie, Architektur, Bau- und Planungswesen 1600 Franken im ersten Semester,
 d * für Vorbereitungskurse auf französischsprachige Fachhochschulstudiengänge im Bereich Gesundheit 500 Franken für den ganzen Kurs.
 5
@@ -1452,6 +1474,11 @@ In Härtefällen kann die Schulleitung auf Gesuch hin die Gebühren für den Bes
 2
 
 Schülerinnen und Schülern, die kantonale Ausbildungsbeiträge erhalten, werden die Gebühren nicht erlassen.
+
+27
+
+433.121
+
 Art. 79
 Prüfungsgebühren
 1
@@ -1465,14 +1492,6 @@ Die Prüfungsgebühr wird zurückerstattet, wenn sich die Kandidatin oder der
 Kandidat bis spätestens 14 Tage vor Beginn der schriftlichen Prüfung, aufgrund
 eines ärztlichen Zeugnisses oder aus andern wichtigen Gründen, abgemeldet
 hat.
-1)
-
-BSG 154.21
-
-27
-
-433.121
-
 Art. 80
 Weitere Gebühren
 1
@@ -1502,6 +1521,14 @@ Muss eine Expertin oder ein Experte wegen Mitwirkung an den Prüfungen
 eine Stellvertreterin oder einen Stellvertreter einsetzen, so übernimmt der
 Kanton die Kosten der Stellvertretung.
 
+1)
+
+BSG 154.21
+
+433.121
+
+28
+
 10 Interkantonale Zusammenarbeit
 Art. 82
 
@@ -1516,20 +1543,10 @@ die Schülerinnen und Schüler, die Eltern oder Dritte Kostengutsprache leisten.
 
 Das Schulgeld richtet sich nach den Tarifen des Regionalen Schulabkommens vom 23. November 2007 über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 20091)) ,falls
 a*
-1)
 
 mit dem betreffenden Kanton keine Vereinbarung über gegenseitige
 Schulgeldbeiträge besteht oder
-
-BSG 439.14
-
-433.121
-
-28
-
-b*
-
-die Schülerinnen und Schüler, deren Eltern oder Dritte das Schulgeld
+b * die Schülerinnen und Schüler, deren Eltern oder Dritte das Schulgeld
 übernehmen.
 3
 Stichtag für die Rechnungsstellung ist der 15. November für die erste Hälfte
@@ -1550,9 +1567,18 @@ Schülerinnen und Schüler ausserhalb der Schulpflicht mit stipendienrechtlichem
 ausserkantonalen Bildungsgangs mit schweizerisch anerkanntem Abschluss
 ganz oder teilweise übernehmen, sofern der Bildungsgang öffentlich ist oder
 besondere Aufgaben erfüllt.
+
+1)
+
+BSG 439.14
+
+29
+
+433.121
+
 2
 
-Das Gesuch ist spätestens 120 Tage vor Ausbildungsbeginn bei der Abteilung
+Das Gesuch ist spätestens 90 Tage vor Ausbildungsbeginn bei der Abteilung
 Mittelschulen des Mittelschul- und Berufsbildungsamts einzureichen. Dem Gesuch sind beizulegen *
 a
 
@@ -1570,10 +1596,6 @@ Ausbildung verbinden lässt oder wenn wichtige subjektive Gründe vorliegen.
 4
 
 Für Schülerinnen und Schüler innerhalb der Schulpflicht gelten die Bestimmungen der Schulgeldverordnung.
-
-29
-
-433.121
 
 11 Datenschutz
 Art. 85
@@ -1598,13 +1620,21 @@ a
 b
 c
 d
-e
-f
+1)
 
 Name und Vorname,
 Geburtsdatum,
 Titel, Funktion,
 Telefonnummer,
+BSG 152.04
+
+433.121
+
+30
+
+e
+f
+
 Post- und elektronische Adresse,
 Unterrichtsfächer bzw. Angaben zum Bildungsgang wie Klasse und belegte Fächer.
 3
@@ -1621,35 +1651,26 @@ Direktionsverordnung
 1
 Die Erziehungsdirektion regelt durch Direktionsverordnung
 a
-
-1)
-
-die Aufnahme in gymnasiale Bildungsgänge sowie Eignungsabklärung,
-Promotionen und Wiederholungsmöglichkeiten,
-BSG 152.04
-
-433.121
 b
 c
 d
 e
-f
+f*
 g
 h
 i
 k
 l
 
-30
-
+die Aufnahme in gymnasiale Bildungsgänge sowie Eignungsabklärung,
+Promotionen und Wiederholungsmöglichkeiten,
 die Aufnahme in Fachmittelschulbildungsgänge sowie Eignungsabklärung,
 Promotionen und Wiederholungsmöglichkeiten,
 die Aufnahme in weitere allgemein bildende Bildungsgänge mit anerkannten Abschlüssen und in spezielle Bildungsgänge, die auf den Eintritt in bestimmte Hochschulstudiengänge vorbereiten und die Abschlussverfahren,
 die Maturitätsprüfungen,
 die Abschlussprüfungen der Fachmittelschulbildungsgänge,
-die Organisation der Ergänzungsprüfungen im Hinblick auf die Zulassung
-zu den universitären Hochschulen für Inhaberinnen und Inhaber von
-Berufsmaturitätsschulausweisen,
+die Organisation der Ergänzungsprüfung im Hinblick auf die Zulassung zu
+den universitären Hochschulen für Inhaberinnen und Inhaber von Berufsmaturitätszeugnissen und von Fachmaturitätszeugnissen,
 die Stützmassnahmen,
 Näheres zum Unterricht,
 Absenzen und Dispensationen,
@@ -1663,6 +1684,11 @@ Schulreglemente
 1
 Die nach bisherigem Recht erlassenen Schulreglemente sind bis spätestens
 31. Juli 2010 dem neuen Recht anzupassen.
+
+31
+
+433.121
+
 Art. 90
 Beiträge, Leistungsvereinbarungen und Leistungsverträge
 1
@@ -1683,11 +1709,6 @@ bisherigem Recht ab.
 Wer einen Fachmittelschulbildungsgang nach bisherigem Recht begonnen
 hat, schliesst diesen samt Abschlussprüfung und Prüfungswiederholungen
 nach bisherigem Recht ab.
-
-31
-
-433.121
-
 3
 
 Diese Bestimmung gilt auch für Schülerinnen und Schüler, die Bildungsgänge
@@ -1703,6 +1724,13 @@ Folgende Erlasse werden geändert:
 5.
 6.
 7.
+1)
+2)
+3)
+4)
+5)
+6)
+7)
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
 ERZ)1)
@@ -1712,6 +1740,17 @@ Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV) 4)
 Volksschulverordnung vom 4. August 1993 (VSV)5)
 Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)6)
 Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV) 7)
+BSG 152.221.181
+BSG 154.21
+Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
+BSG 430.251.0
+Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
+BSG 435.111
+BSG 438.312
+
+433.121
+
+32
 
 Art. 94
 Aufhebung von Erlassen
@@ -1733,26 +1772,6 @@ Art. 95
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2008 in Kraft.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-BSG 152.221.181
-BSG 154.21
-Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
-BSG 430.251.0
-Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
-BSG 435.111
-BSG 438.312
-
-433.121
-
-32
 
 T1 Übergangsbestimmungen der Änderung vom 21.09.2011 *
 Art. T1-1 *
@@ -1776,6 +1795,11 @@ erstmals gemäss dieser Änderung ernannt. Die erste Amtsdauer beträgt ein
 Jahr. Die darauf folgende Erneuerung auf den 1. August 2015 wird nicht an die
 Amtszeitbeschränkung gemäss Artikel 2 Absatz 2 angerechnet. Hingegen werden die Amtsdauererneuerungen, welche diese Mitglieder in den Schulkommissionen der jeweiligen Vorgängerschulen angenommen haben (auch die Erneuerung für die letzte, verkürzte Amtsdauer), an die Amtszeitbeschränkung
 gemäss Artikel 2 Absatz 2 für die neuen Schulkommissionen angerechnet.
+
+33
+
+433.121
+
 3
 
 Die laufenden gymnasialen Bildungsgänge können mit den bisherigen
@@ -1788,11 +1812,15 @@ Artikel 58 gilt für Anerkennungsgesuche, die ab dem Zeitpunkt des Inkrafttreten
 Schülerinnen und Schüler, die am 31. Juli 2014 für einen gymnasialen Bildungsgang eingeschrieben sind, der spezifisch auf die Bedürfnisse Erwachsener ausgerichtet ist, zahlen für das Schuljahr 2014/2015 Schul- oder
 Kursgebühren gemäss dem bisherigen Recht.
 
-33
+T3 Übergangsbestimmungen der Änderung vom 15.02.2017 *
+Art. T3-1 *
+1
+Auf den 31. Juli 2017 werden die Verträge zwischen den Gemeinden im
+deutschsprachigen Kantonsteil und dem Mittelschul- und Berufsbildungsamt für
+den Besuch des gymnasialen Unterrichts im 9. Schuljahr an einem kantonalen
+Gymnasium aufgelöst.
 
-433.121
-
-A1 Anhang 1 zu den Artikeln 32 Absatz 3 und 44 Absatz 2
+A1 Anhang 1 zu den Artikeln 32 Absatz 3 und 44 Absatz 2 *
 Art. A1-1 * Kantonale Mittelschulen, geführte Bildungsgänge, Standortgemeinden (Art. 32 Abs. 3)
 1
 Im Kanton besteht folgende regionale Aufteilung der kantonalen Mittelschulen
@@ -1817,19 +1845,29 @@ Bern
 Gymnasium Neufeld
 
 Gymnasialer Bil- Bern
-dungsgang, Fachmittelschulbildungsgang
+dungsgang, Fachmittelschulbildungsgang *
 
 Gymnasium Hofwil
 
-Gymnasialer Bildungsgang
+Gymnasialer Bildungsgang *
 
 Münchenbuchsee
 
-Gymnasium Köniz-Lerbermatt
+433.121
+Region
 
-Gymnasialer Bildungsgang
+34
+Schule
 
-Köniz
+Bildungsgänge
+
+Standortgemein- Filialklassen
+de
+
+Gymnasium Lerbermatt *
+
+Gymnasialer Bil- Köniz
+dungsgang, Fachmittelschulbildungsgang *
 
 Biel-Seeland
 
@@ -1837,56 +1875,48 @@ Gymnasium BielSeeland
 
 Gymnasialer Bil- Biel
 dungsgang, Fachmittelschulbildungsgang, Handelsmittelschulbildungsgang gemäss Artikel 63
-BerV
+BerV *
 
 Bienne-Jura Bernois
 
 Gymnase français Gymnasialer Bil- Biel
 de Bienne
 dungsgang, Fachmittelschulbildungsgang, Handelsmittelschulbildungsgang gemäss Artikel 63
-BerV
+BerV *
 
-Emmental-Oberaargau
+EmmentalOberaargau
 
 Gymnasium Burg- Gymnasialer Bildorf
 dungsgang
 
-Burgdorf
-
-Moutier
-
-433.121
-
-34
-
-Region
-
-Schule
-
-Bildungsgänge
-
-Emmental-Oberaargau
+EmmentalOberaargau
 
 Gymnasium
 Oberaargau
-
-Gymnasialer Bil- Langenthal
-dungsgang, Fachmittelschulbildungsgang
 
 Oberland
 
 Gymnasium Thun Gymnasialer Bil- Thun
 dungsgang, Fachmittelschulbildungsgang, Handelsmittelschulbildungsgang gemäss Artikel 63
-BerV
+BerV *
+
+Moutier
+
+Burgdorf
+
+Gymnasialer Bil- Langenthal
+dungsgang, Fachmittelschulbildungsgang *
+
 Gymnasium Inter- Gymnasialer Billaken
 dungsgang
-
-Standortgemein- Filialklassen
-de
 
 Interlaken
 
 Saanen
+
+35
+
+433.121
 
 Art. A1-2 Schulkommissionen (Art. 44 Abs. 2)
 1
@@ -1895,18 +1925,21 @@ eingesetzt:
 a
 b
 c
-d
+d*
 e*
 f*
 g*
 h
 i
+k*
+l*
+m
 
 eine neun Mitglieder zählende Schulkommission für das Gymnasium Kirchenfeld,
 eine neun Mitglieder zählende Schulkommission für das Gymnasium Neufeld,
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium
 Hofwil,
-eine neun Mitglieder zählende Schulkommission für das Gymnasium Köniz-Lerbermatt,
+eine neun Mitglieder zählende Schulkommission für das Gymnasium Lerbermatt,
 eine neun Mitglieder zählende Schulkommission für das Gymnasium BielSeeland,
 …
 eine neun Mitglieder zählende Schulkommission für das Gymnasium
@@ -1916,20 +1949,10 @@ Burgdorf,
 eine fünf Mitglieder zählende Schulkommission für das Gymnasium
 Oberaargau, die für die Belange des Bildungszentrums Sekundarstufe II,
 Langenthal, durch weitere Personen ergänzt wird,
-
-35
-
-433.121
-
-k*
-
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium
 Thun,
 …
 eine sieben Mitglieder zählende Schulkommission für das Gymnasium Interlaken.
-
-l*
-m
 
 Bern, 7. November 2007
 
@@ -2100,8 +2123,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2190,6 +2213,25 @@ Beschluss
 06.05.2015
 06.05.2015
 06.05.2015
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
 
 433.121
 Inkrafttreten
@@ -2219,6 +2261,25 @@ Inkrafttreten
 01.08.2015
 01.08.2015
 01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Art. 58 Abs. 2, d
@@ -2247,6 +2308,25 @@ Art. 18 Abs. 1
 Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 21 Abs. 3
+Art. 2 Abs. 1a
+Art. 2 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 5 Abs. 3, a
+Art. 5 Abs. 3, b
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 8
+Art. 8 Abs. 1
+Art. 14 Abs. 8
+Art. 17 Abs. 2
+Art. 18 Abs. 3
+Art. 19 Abs. 1
+Art. 21 Abs. 3
+Art. 26 Abs. 3
 
 Änderung
 geändert
@@ -2271,6 +2351,25 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2303,22 +2402,358 @@ BAG-Fundstelle
 15-42
 15-42
 15-42
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
 
 433.121
 
 38
 
+Beschluss
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
+Element
+Art. 26 Abs. 9
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 30 Abs. 1
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 38 Abs. 2, a
+Art. 38 Abs. 2, b1
+Art. 41 Abs. 2, c
+Art. 54
+Art. 67 Abs. 1, g1
+Art. 73 Abs. 3
+Art. 73 Abs. 3, a
+Art. 73 Abs. 3, b
+Art. 73 Abs. 4
+Art. 77 Abs. 1, a
+Art. 77 Abs. 1, b
+Art. 77 Abs. 1, c
+Art. 77 Abs. 1, d
+Art. 77 Abs. 3
+Art. 77 Abs. 4, b
+Art. 84 Abs. 2
+Art. 88 Abs. 1, f
+Titel T3
+Art. T3-1
+Titel A1
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "" /
+"Schule"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BielSeeland" / "Bildungsgänge"
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+
+BAG-Fundstelle
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+
+geändert
+
+17-010
+
+geändert
+
+17-010
+
+geändert
+
+17-010
+
+geändert
+
+17-010
+
+39
+
+433.121
+
+Beschluss
+15.02.2017
+
+Inkrafttreten
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
+15.02.2017
+
+01.08.2017
+
+15.02.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+05.07.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Emmental-Oberaargau" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Oberland" / "Bildungsgänge"
+Art. A1-2 Abs. 1, d
+Art. 69 Abs. 2
+Art. 72 Abs. 3
+Art. 73 Abs. 4
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 76
+Art. 76 Abs. 1
+Art. 76 Abs. 2
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-010
+
+geändert
+
+17-010
+
+geändert
+
+17-010
+
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+
+17-010
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+17-036
+
+433.121
+
+40
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 2
+Art. 2 Abs. 1a
+Art. 2 Abs. 2
 Art. 3
 Art. 4
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 5 Abs. 3, a
+Art. 5 Abs. 3, b
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 8
+Art. 8 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 13 Abs. 1, b
+Art. 14 Abs. 8
+Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 18 Abs. 1
 Art. 18 Abs. 2
@@ -2326,24 +2761,220 @@ Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 18 Abs. 3
 Art. 18 Abs. 3
+Art. 18 Abs. 3
+Art. 19 Abs. 1
 Art. 21 Abs. 1
+Art. 21 Abs. 3
 Art. 21 Abs. 3
 Art. 21 Abs. 3
 Art. 22
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, c
+Art. 26 Abs. 3
+
+Beschluss
+07.11.2007
+21.09.2011
+15.02.2017
+15.02.2017
+10.01.2013
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+10.01.2013
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+21.09.2011
+21.09.2011
+21.09.2011
+10.01.2013
+15.02.2017
+15.02.2017
+21.05.2014
+06.05.2015
+07.05.2008
+06.05.2015
+07.05.2008
+21.09.2011
+06.05.2015
+15.02.2017
+15.02.2017
+07.05.2008
+07.05.2008
+06.05.2015
+15.02.2017
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+15.02.2017
+
+Inkrafttreten
+01.08.2008
+01.01.2012
+01.08.2017
+01.08.2017
+01.08.2013
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2012
+01.01.2012
+01.01.2012
+01.08.2013
+01.08.2017
+01.08.2017
+01.08.2014
+01.08.2015
+01.08.2008
+01.08.2015
+01.08.2008
+01.01.2012
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2008
+01.08.2008
+01.08.2015
+01.08.2017
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.08.2017
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-9
+11-108
+17-010
+17-010
+13-9
+14-52
+17-010
+17-010
+17-010
+17-010
+17-010
+13-9
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
+11-108
+11-108
+11-108
+13-9
+17-010
+17-010
+14-52
+15-42
+08-57
+15-42
+08-57
+11-108
+15-42
+17-010
+17-010
+08-57
+08-57
+15-42
+17-010
+11-108
+11-108
+11-108
+11-108
+17-010
+
+41
+Element
 Art. 26 Abs. 7
+Art. 26 Abs. 9
 Titel 3.3
 Art. 28 Abs. 3
 Art. 28 Abs. 4
 Art. 28 Abs. 5
 Titel 4
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 29 Abs. 3
+Art. 29 Abs. 4
+Art. 30 Abs. 1
+Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 3
+Art. 34 Abs. 3
+Art. 38 Abs. 2, a
+Art. 38 Abs. 2, b1
 Art. 39 Abs. 1
 Art. 39 Abs. 2
+Art. 41 Abs. 2, c
 Art. 41 Abs. 2, e
+Art. 54
 Art. 58 Abs. 2, d
 Art. 58 Abs. 2, e
 Art. 58 Abs. 2, f
@@ -2352,42 +2983,46 @@ Art. 62 Abs. 5
 Art. 63
 Art. 63
 Art. 64 Abs. 3
+Art. 67 Abs. 1, g1
+Art. 69 Abs. 2
+Art. 72 Abs. 3
+Art. 73
+Art. 73
+Art. 73 Abs. 3
+Art. 73 Abs. 3, a
+Art. 73 Abs. 3, b
+Art. 73 Abs. 4
+Art. 73 Abs. 4
+Art. 74
+Art. 74 Abs. 1
+Art. 74 Abs. 1
 
+433.121
 Beschluss
-07.11.2007
 21.09.2011
-10.01.2013
-21.05.2014
-10.01.2013
-21.09.2011
-21.09.2011
-21.09.2011
-10.01.2013
-21.05.2014
-06.05.2015
-07.05.2008
-06.05.2015
-07.05.2008
-21.09.2011
-06.05.2015
-07.05.2008
-07.05.2008
-06.05.2015
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
+15.02.2017
 07.05.2008
 07.05.2008
 07.05.2008
 07.05.2008
 10.01.2013
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
 21.09.2011
+15.02.2017
 21.09.2011
+15.02.2017
+15.02.2017
+15.02.2017
 26.02.2014
 26.02.2014
+15.02.2017
 10.01.2013
+15.02.2017
 21.05.2014
 21.05.2014
 21.05.2014
@@ -2396,42 +3031,45 @@ Beschluss
 21.09.2011
 21.09.2011
 21.05.2014
+15.02.2017
+05.07.2017
+05.07.2017
+21.05.2014
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+05.07.2017
+05.07.2017
+21.05.2014
+05.07.2017
 
 Inkrafttreten
-01.08.2008
 01.01.2012
-01.08.2013
-01.08.2014
-01.08.2013
-01.01.2012
-01.01.2012
-01.01.2012
-01.08.2013
-01.08.2014
-01.08.2015
-01.08.2008
-01.08.2015
-01.08.2008
-01.01.2012
-01.08.2015
-01.08.2008
-01.08.2008
-01.08.2015
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.08.2017
 01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.01.2012
+01.08.2017
 01.01.2012
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2015
 01.08.2015
+01.08.2017
 01.08.2013
+01.08.2017
 01.08.2014
 01.08.2014
 01.08.2014
@@ -2440,38 +3078,33 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2017
 
 Änderung
-Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2479,47 +3112,58 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
 aufgehoben
 Titel geändert
 geändert
 geändert
 
 BAG-Fundstelle
-08-9
 11-108
-13-9
-14-52
-13-9
-11-108
-11-108
-11-108
-13-9
-14-52
-15-42
-08-57
-15-42
-08-57
-11-108
-15-42
-08-57
-08-57
-15-42
-11-108
-11-108
-11-108
-11-108
-11-108
+17-010
 08-57
 08-57
 08-57
 08-57
 13-9
+17-010
+17-010
+17-010
+17-010
+17-010
+17-010
 11-108
+17-010
 11-108
+17-010
+17-010
+17-010
 14-31
 14-31
+17-010
 13-9
+17-010
 14-52
 14-52
 14-52
@@ -2528,17 +3172,37 @@ BAG-Fundstelle
 11-108
 11-108
 14-52
+17-010
+17-036
+17-036
+14-52
+14-52
+17-010
+17-010
+17-010
+17-010
+17-036
+17-036
+14-52
+17-036
 
-39
+433.121
 Element
-Art. 73
-Art. 73
-Art. 74 Abs. 1
+Art. 74 Abs. 2
 Art. 75
 Art. 76
+Art. 76
 Art. 76 Abs. 1
+Art. 76 Abs. 1
+Art. 76 Abs. 2
 Art. 77
+Art. 77 Abs. 1, a
+Art. 77 Abs. 1, b
+Art. 77 Abs. 1, c
+Art. 77 Abs. 1, d
 Art. 77 Abs. 3
+Art. 77 Abs. 3
+Art. 77 Abs. 4, b
 Art. 77 Abs. 4, c
 Art. 77 Abs. 4, c
 Art. 77 Abs. 4, d
@@ -2547,27 +3211,43 @@ Art. 82 Abs. 2, a
 Art. 82 Abs. 2, b
 Art. 83 Abs. 1
 Art. 84 Abs. 2
+Art. 84 Abs. 2
+Art. 88 Abs. 1, f
 Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1
+Titel A1
 Art. A1-1
-Art. A1-2 Abs. 1, e
-Art. A1-2 Abs. 1, f
-Art. A1-2 Abs. 1, g
-Art. A1-2 Abs. 1, k
-Art. A1-2 Abs. 1, l
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "" /
+"Schule"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
 
-433.121
+42
 Beschluss
+05.07.2017
 21.05.2014
 21.05.2014
+05.07.2017
 21.05.2014
+05.07.2017
+05.07.2017
 21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
 07.05.2008
+15.02.2017
+15.02.2017
 17.06.2009
 21.09.2011
 21.09.2011
@@ -2576,26 +3256,34 @@ Beschluss
 21.05.2014
 21.09.2011
 21.09.2011
+15.02.2017
+15.02.2017
 21.09.2011
 21.09.2011
 21.05.2014
 21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
 21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
-21.05.2014
+15.02.2017
 
 Inkrafttreten
+01.08.2017
 01.08.2015
 01.08.2015
+01.08.2017
 01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
+01.08.2017
+01.08.2017
 01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2008
+01.08.2017
+01.08.2017
 01.08.2009
 01.01.2012
 01.01.2012
@@ -2604,54 +3292,70 @@ Inkrafttreten
 01.08.2014
 01.01.2012
 01.01.2012
+01.08.2017
+01.08.2017
 01.01.2012
 01.01.2012
 01.08.2014
 01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
-01.08.2014
+01.08.2017
 
 Änderung
-geändert
-Titel geändert
-geändert
+eingefügt
 aufgehoben
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+17-036
 14-52
 14-52
+17-036
 14-52
+17-036
+17-036
 14-52
-14-52
-14-52
-14-52
+17-010
+17-010
+17-010
+17-010
 08-57
+17-010
+17-010
 09-69
 11-108
 11-108
@@ -2660,11 +3364,120 @@ BAG-Fundstelle
 14-52
 11-108
 11-108
+17-010
+17-010
 11-108
 11-108
 14-52
 14-52
+17-010
+17-010
+17-010
 14-52
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+43
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "BielSeeland" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Emmental-Oberaargau" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Oberland" / "Bildungsgänge"
+Art. A1-2 Abs. 1, d
+Art. A1-2 Abs. 1, e
+Art. A1-2 Abs. 1, f
+Art. A1-2 Abs. 1, g
+Art. A1-2 Abs. 1, k
+Art. A1-2 Abs. 1, l
+
+433.121
+Beschluss
+15.02.2017
+
+Inkrafttreten
+01.08.2017
+
+Änderung
+geändert
+
+BAG-Fundstelle
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+21.05.2014
+21.05.2014
+21.05.2014
+21.05.2014
+21.05.2014
+
+01.08.2017
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+
+17-010
 14-52
 14-52
 14-52
