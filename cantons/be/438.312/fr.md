@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.312"
 title: "Verordnung über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/113214/fr"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/113222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20931"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Ordonnance
 sur l'octroi de subsides de formation (OSF)
-du 05.04.2006 (état au 01.01.2013)
+du 05.04.2006 (état au 01.08.2017)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 24 de la loi du 18 novembre 2004 sur l’octroi de subsides de
-formation (LSF)1),
+vu l’article 24 de la loi du 18 novembre 2004 sur l’octroi de subsides de forma tion (LSF)1),
 sur proposition de la Direction de l’instruction publique,
 arrête:
 
@@ -28,55 +27,58 @@ Art. 1
 Formation préparatoire
 1
 On entend par formation préparatoire la fréquentation
-a
+a*
 
-d’une année scolaire de préparation professionnelle ou d’un
-préapprentissage dans une école de préparation professionnelle,
+d’une formation préparant à une formation professionnelle initiale selon
+l'article 12 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)2),
 b * d’un gymnase, d’une école de maturité professionnelle ou d’une école de
 culture générale,
-c
-d’un cours préparatoire spécifique exigé pour la formation subséquente
-reconnue.
+c * d’une passerelle maturité professionnelle et maturité spécialisée – haute
+école universitaire, d’une passerelle maturité gymnasiale – haute école
+spécialisée ou d’un cours préparatoire spécifique exigé pour la formation
+subséquente reconnue.
 2
-Est également considérée comme formation préparatoire l’obtention de
-l’attestation professionnelle fédérale.
+Est également considérée comme formation préparatoire l’obtention de l’attestation professionnelle fédérale.
 3
 
 Pour les personnes qui ont achevé au plus un apprentissage, l’obtention de la
-maturité gymnasiale ou de la maturité professionnelle est également
-considérée comme formation préparatoire.
-Art. 2
-Formation initiale
-1
-Sont considérées comme formations initiales les premières formations
-professionnelles menant à un titre professionnel reconnu ou les premières
-études menant à un titre de fin d’études reconnu.
-2
+maturité gymnasiale ou de la maturité professionnelle est également considérée comme formation préparatoire.
+4
 
-Sont également considérées comme formations initiales les études suivies
-dans une haute école reconnue par les personnes qui ont achevé au plus un
-apprentissage.
+Une deuxième formation préparatoire suivie au même niveau de formation
+n’est pas considérée comme une formation reconnue. *
+
 1)
 
 RSB 438.31
+RS 412.10
 * Tableaux des modifications à la fin du document
 06-44
+2)
 
 438.312
 
 2
 
+Art. 2
+Formation initiale
+1
+Sont considérées comme formations initiales les premières formations professionnelles menant à un titre professionnel reconnu ou les premières études
+menant à un titre de fin d’études reconnu.
+2
+
+Sont également considérées comme formations initiales les études suivies
+dans une haute école reconnue par les personnes qui ont achevé un apprentissage, réussi un examen professionnel fédéral, réussi un examen professionnel
+supérieur sanctionné par un diplôme ou achevé une école supérieure. *
 3
 
-Le master est considéré comme le premier titre ordinaire sanctionnant les
-filières d’études échelonnées menant au bachelor et au master. Le master ne
+Le master est considéré comme le premier titre ordinaire sanctionnant les filières d’études échelonnées menant au bachelor et au master. Le master ne
 doit pas nécessairement avoir été obtenu dans une spécialité correspondant à
 celle du bachelor.
 Art. 3
 Deuxième formation
 1
-On entend par deuxième formation toute formation qui n’est pas une
-formation initiale.
+On entend par deuxième formation toute formation qui n’est pas une formation initiale.
 Art. 4
 
 Formation professionnelle
@@ -88,8 +90,7 @@ reconnu par la Confédération.
 Art. 5
 Reconversion
 1
-On entend par reconversion toute formation rendue nécessaire par des
-raisons de santé ou par des changements structurels intervenant sur le marché
+On entend par reconversion toute formation rendue nécessaire par des raisons de santé ou par des changements structurels intervenant sur le marché
 du travail et qui n’est pas financée par des prestations de l’assurance sociale
 ou d’autres tiers.
 
@@ -101,6 +102,11 @@ Critères de reconnaissance
 Un établissement de formation peut être reconnu au sens de l’article 8, alinéa
 3 LSF si le service des bourses du canton siège de l’établissement en question
 le reconnaît.
+
+3
+
+438.312
+
 2
 
 Une reconnaissance suppose que le titre de fin d’études soit délivré sur la
@@ -117,20 +123,13 @@ a
 lorsque des personnes n’ont pas droit à l’obtention d’une bourse mais qu’il
 n’est pas possible d’inclure dans le calcul les moyens des parents qui
 peuvent être pris en compte en raison des frais d’entretien réels,
-
-3
-
-438.312
-
 b
-
 afin de permettre aux personnes qui ont déjà effectué douze années de
 formation de terminer la formation qu’elles ont entamée.
 2
 Des prêts peuvent en particulier être octroyés en complément d’une bourse
-aux personnes qui doivent s’acquitter de taxes de scolarité et d’études qui
-dépassent nettement les frais reconnus ainsi qu’aux personnes qui doivent
-faire des acquisitions indispensables en relation directe avec la formation.
+aux personnes qui doivent s’acquitter de taxes de scolarité et d’études qui dépassent nettement les frais reconnus ainsi qu’aux personnes qui doivent faire
+des acquisitions indispensables en relation directe avec la formation.
 Art. 8
 Limitation du droit à l’obtention de subsides
 1
@@ -144,8 +143,7 @@ de formation si celui-ci est intervenu pour des raisons de santé qu’il convie
 de justifier par une expertise médicale.
 3
 
-Pour la fréquentation d’années scolaires de préparation professionnelle ou de
-préapprentissage conformément à l’article 1, alinéa 1, lettre a, le montant des
+Pour la fréquentation d’une formation préparant à une formation professionnelle initiale conformément à l’article 1, alinéa 1, lettre a, le montant des
 bourses est limité à 3000 francs par an. *
 
 4 Conditions d’octroi des prêts
@@ -158,6 +156,11 @@ Caducité
 1
 Les prêts qui ne sont pas perçus pendant l’année de formation pour laquelle
 ils ont été accordés deviennent caducs.
+
+438.312
+
+4
+
 Art. 11
 Fondements
 1
@@ -174,11 +177,6 @@ Remboursement et paiement des intérêts
 1
 En règle générale, les prêts sont exempts d'intérêts et non remboursables
 pendant la durée ordinaire de la formation.
-
-438.312
-
-4
-
 2
 
 A partir du moment où le prêt doit être remboursé et les intérêts versés, le ou
@@ -214,6 +212,10 @@ Art. 13
 Le calcul du découvert est établi à partir du budget de la famille et du budget
 personnel (budget de la personne en formation).
 
+5
+
+438.312
+
 5.2 Budget de la famille
 Art. 14
 Budget
@@ -229,11 +231,6 @@ budget commun est établi.
 Si les parents ne vivent pas en ménage commun et ne sont pas mariés,
 vivent séparés suite à une décision judiciaire, sont divorcés ou sont remariés,
 un budget séparé est établi pour chacun d’eux.
-
-5
-
-438.312
-
 4
 
 Si l’un des parents verse à la personne en formation une pension alimentaire
@@ -246,12 +243,10 @@ sens de la loi du 21 mai 2000 sur les impôts (LI)1).
 2
 
 Est pris en compte dans le calcul du budget de la famille le total des revenus
-déterminants pour la taxation fiscale entrée en force. Les prestations
-complémentaires sont ajoutées au total des revenus dans la mesure où elles
-ne servent pas à couvrir des frais de maladie ou d’invalidité. Les revenus pris
-en compte sont établis en fonction de la taxation fiscale entrée en force de
-l’année précédant l’année de formation, qui sert de base au calcul des impôts
-cantonaux et communaux. *
+déterminants pour la taxation fiscale entrée en force. Les prestations complémentaires sont ajoutées au total des revenus dans la mesure où elles ne
+servent pas à couvrir des frais de maladie ou d’invalidité. Les revenus pris en
+compte sont établis en fonction de la taxation fiscale entrée en force de l’année
+précédant l’année de formation, qui sert de base au calcul des impôts canto naux et communaux. *
 3
 
 Si la taxation fiscale déterminante n’est pas entrée en force, les revenus pris
@@ -264,39 +259,36 @@ En l’absence de taxation fiscale, un calcul correspondant est effectué.
 5
 
 Sur présentation de la taxation fiscale entrée en force et déterminante pour
-l’année de formation, le droit aux subsides et le montant du subside sont
-réexaminés et la décision est adaptée.
+l’année de formation, le droit aux subsides et le montant du subside sont réexaminés et la décision est adaptée.
 6
 
 Sont déduites du montant total des revenus *
 
 a*
 b*
+
+1)
+
+toute valeur locative d’immeuble affecté à l’usage personnel,
+les contributions d’entretien destinées à la personne en formation,
+
+RSB 661.11
+
+438.312
 c*
 
 d*
 
-1)
-2)
+6
 
-toute valeur locative d’immeuble affecté à l’usage personnel,
-les contributions d’entretien destinées à la personne en formation,
 les cotisations versées par des personnes exerçant une activité lucrative
 indépendante à des institutions de prévoyance professionnelle (2 e pilier),
 dans la mesure où ces cotisations ne sont pas contenues dans le compte
 de résultat,
-les contributions versées par des personnes exerçant une activité
-lucrative indépendante en vue de l’acquisition de droits à des prestations
-dans les formes reconnues de la prévoyance individuelle liée (pilier 3a),
-dans la mesure où ces contributions dépassent huit pour cent du plafond
-fixé à l’article 8, alinéa 1 LPP2).
-
-RSB 661.11
-RS 831.40
-
-438.312
-
-6
+les contributions versées par des personnes exerçant une activité lucrative indépendante en vue de l’acquisition de droits à des prestations dans
+les formes reconnues de la prévoyance individuelle liée (pilier 3a), dans la
+mesure où ces contributions dépassent huit pour cent du plafond fixé à
+l’article 8, alinéa 1 LPP1).
 
 Art. 16
 Fortune
@@ -304,9 +296,8 @@ Fortune
 Les revenus pris en compte dans le budget de la famille sont majorés de
 quinze pour cent de la fortune imposable conformément à la taxation fiscale
 entrée en force de l’année précédant l’année de formation, qui sert de base au
-calcul des impôts cantonaux et communaux. La franchise sur la fortune
-imposable mentionnée en annexe est octroyée aux personnes exerçant une
-activité lucrative indépendante. *
+calcul des impôts cantonaux et communaux. La franchise sur la fortune imposable mentionnée en annexe est octroyée aux personnes exerçant une activité
+lucrative indépendante. *
 2
 
 En l’absence de taxation fiscale entrée en force, il est procédé conformément
@@ -328,31 +319,29 @@ montants forfaitaires définis en annexe.
 Art. 19
 Frais de logement
 1
-Les frais de logement sont calculés à partir du loyer effectif, charges
-comprises, ou des charges hypothécaires pour les personnes propriétaires de
-leur logement, dans la limite des montants définis en annexe.
-Art. 20
-Frais médicaux de base
-1
-Les frais médicaux de base sont calculés à partir des primes de l’assurancemaladie obligatoire (assurance de base), des frais de contrôles dentaires
-annuels et d’hygiène dentaire ainsi que des frais de traitement dentaire dans la
-limite des montants forfaitaires définis en annexe. La réduction des primes
-d’assurance-maladie est prise en compte de manière appropriée.
-Art. 21
-Supplément d’intégration et franchise sur les revenus *
-1
-Le supplément d’intégration est calculé à partir du montant forfaitaire
-mentionné en annexe. Il est octroyé dans le budget de la famille pour chaque
-personne qui suit une formation reconnue. *
-2
+Les frais de logement sont calculés à partir du loyer effectif, charges comprises, ou des charges hypothécaires pour les personnes propriétaires de leur
+logement, dans la limite des montants définis en annexe.
 
-La franchise sur le revenu est octroyée en fonction du montant forfaitaire
-mentionné en annexe. *
+1)
+
+RS 831.40
 
 7
 
 438.312
 
+Art. 20
+Frais médicaux de base
+1
+Les frais médicaux de base sont calculés à partir des primes de l’assurancemaladie obligatoire (assurance de base), des frais de contrôles dentaires annuels et d’hygiène dentaire ainsi que des frais de traitement dentaire dans la limite des montants forfaitaires définis en annexe. La réduction des primes d’assurance-maladie est prise en compte de manière appropriée.
+Art. 21
+Supplément d’intégration et franchise sur les revenus *
+1
+Le supplément d’intégration est calculé à partir du montant forfaitaire mentionné en annexe. Il est octroyé dans le budget de la famille pour chaque personne qui suit une formation reconnue. *
+2
+
+La franchise sur le revenu est octroyée en fonction du montant forfaitaire
+mentionné en annexe. *
 3
 
 Le supplément d’intégration et la franchise sur les revenus ne peuvent pas
@@ -364,10 +353,8 @@ Sont pris en compte à titre de frais circonstanciels les impôts dus et les fra
 professionnels.
 2
 
-Sont considérés comme des frais professionnels reconnus les frais de
-déplacement fiscalement reconnus entre le domicile et le lieu de travail ainsi
-que les frais supplémentaires nécessaires pour les repas pris en dehors du
-domicile.
+Sont considérés comme des frais professionnels reconnus les frais de déplacement fiscalement reconnus entre le domicile et le lieu de travail ainsi que les
+frais supplémentaires nécessaires pour les repas pris en dehors du domicile.
 Art. 23
 Division du solde en cas d’excédent de recettes
 1
@@ -380,19 +367,21 @@ Le résultat est imputé aux recettes figurant au budget personnel.
 3
 
 Ne sont imputés aux recettes figurant au budget personnel des personnes en
-formation visées à l’article 15, alinéa 2 LSF que 50 pour cent du résultat
-réalisé.
+formation visées à l’article 15, alinéa 2 LSF que 50 pour cent du résultat réalisé.
 Art. 24
 Part individuelle en cas de découvert
 1
 Pour les personnes en formation qui vivent dans le ménage de leurs parents,
 tout découvert mis en évidence dans le budget de la famille est divisé par le
-nombre de personnes prises en compte dans le budget de la famille (part
-individuelle).
+nombre de personnes prises en compte dans le budget de la famille (part individuelle).
+
+438.312
+
+8
+
 2
 
-Le résultat est imputé aux frais d’entretien à prendre en compte dans le
-budget personnel.
+Le résultat est imputé aux frais d’entretien à prendre en compte dans le budget personnel.
 
 5.3 Budget personnel
 Art. 25
@@ -402,11 +391,6 @@ Le budget personnel rend compte de la situation financière de la personne en
 formation, de celle de son conjoint ou de sa conjointe, de celle de leurs enfants
 communs et pour les personnes liées par un partenariat enregistré, de celle de
 son ou de sa partenaire.
-
-438.312
-
-8
-
 Art. 26
 Revenu
 1
@@ -417,12 +401,9 @@ sa partenaire.
 2
 
 Sont considérées comme revenus en particulier les rétributions obtenues
-dans le cadre de rapports de travail de droit privé ou public, y compris les
-revenus accessoires, les prestations de compensation, les contributions
-d’entretien fixées par décision judiciaire ou les contributions fondées sur un
-contrat d’entretien approuvé, les rentes de tous types, les prestations
-complémentaires ainsi que les contributions de communes ou d’autres
-institutions.
+dans le cadre de rapports de travail de droit privé ou public, y compris les reve nus accessoires, les prestations de compensation, les contributions d’entretien
+fixées par décision judiciaire ou les contributions fondées sur un contrat d’entretien approuvé, les rentes de tous types, les prestations complémentaires
+ainsi que les contributions de communes ou d’autres institutions.
 3
 
 La franchise mentionnée en annexe est octroyée aux personnes en formation
@@ -431,36 +412,33 @@ l’année de formation. *
 Art. 27
 Fortune
 1
-Dans le budget personnel, quinze pour cent de la fortune imposable
-conformément à la taxation fiscale entrée en force précédant l’année de
-formation pour le calcul des impôts cantonaux et communaux sont pris en
-compte en plus du revenu.
+Dans le budget personnel, quinze pour cent de la fortune imposable conformément à la taxation fiscale entrée en force précédant l’année de formation
+pour le calcul des impôts cantonaux et communaux sont pris en compte en
+plus du revenu.
 2
 
 En l’absence de taxation fiscale entrée en force, il est procédé conformément
 à l’article 15, alinéas 3 à 5.
+
+9
+
+438.312
+
 Art. 28
 Frais de formation
 1
 Sont considérés comme frais de formation reconnus les taxes de scolarité et
 les taxes d’études, les taxes d’examen et les dépenses destinées au matériel
-didactique obligatoire. Sont déterminants les frais facturés par les
-établissements de formation publics.
+didactique obligatoire. Sont déterminants les frais facturés par les établissements de formation publics.
 2
 
-Ne sont pas prises en compte les dépenses liées aux cours facultatifs, à la
-location ou à l’achat d’outils, d’instruments ou d’appareils de toute nature ainsi
+Ne sont pas prises en compte les dépenses liées aux cours facultatifs, à la location ou à l’achat d’outils, d’instruments ou d’appareils de toute nature ainsi
 qu’à toute autre acquisition.
 3
 
 Les frais de formation donnant droit à une bourse ne peuvent dépasser les
 montants définis en annexe. Si les frais de formation réels sont inférieurs, ce
 sont eux qui sont pris en compte.
-
-9
-
-438.312
-
 Art. 29 *
 
 Frais d’entretien des personnes en formation qui vivent chez leurs
@@ -484,20 +462,22 @@ ou son conjoint ou sa conjointe.
 Art. 31
 Frais d’entretien des personnes gérant un ménage individuel
 1
-Les frais d’entretien à prendre en compte pour les personnes gérant un
-ménage individuel sont régis par les articles 18 à 20 et conformément aux
-montants maximaux définis en annexe.
+Les frais d’entretien à prendre en compte pour les personnes gérant un ménage individuel sont régis par les articles 18 à 20 et conformément aux montants maximaux définis en annexe.
 Art. 32
 Part individuelle
 1
 Si le budget personnel de la personne en formation mariée ou en partenariat
-enregistré se solde par un découvert, celui-ci est divisé par le nombre de
-personnes prises en compte dans le budget personnel (part individuelle). *
+enregistré se solde par un découvert, celui-ci est divisé par le nombre de personnes prises en compte dans le budget personnel (part individuelle). *
+
+438.312
+
+10
+
 2
 
 Les personnes menant de fait une vie de couple sont considérées comme
 des personnes en formation mariées si la vie de couple dure depuis au moins
-deux ans ou si au moins un enfant commun aux deux personnes du couple vit
+cinq ans ou si au moins un enfant commun aux deux personnes du couple vit
 dans le ménage. *
 Art. 33
 Frais circonstanciels
@@ -510,17 +490,11 @@ par les transports publics sont déterminants.
 Les personnes en formation qui vivent chez leurs parents voient également
 prises en compte les dépenses supplémentaires nécessaires pour les repas
 pris en dehors du domicile, dans les limites du tarif mentionné en annexe.
-
-438.312
-
-10
-
 3
 
-Pour les personnes en formation qui élèvent seules leurs enfants, les
-dépenses nécessaires à la prise en charge des enfants sont prises en compte
-en sus. La SSF détermine les frais reconnus en fonction de la situation
-individuelle de la personne en formation.
+Pour les personnes en formation qui élèvent seules leurs enfants, les dépenses nécessaires à la prise en charge des enfants sont prises en compte en
+sus. La SSF détermine les frais reconnus en fonction de la situation individuelle
+de la personne en formation.
 
 6 Cas de rigueur
 Art. 34
@@ -533,11 +507,9 @@ les personnes en formation qui n’ont pas de domicile légal en matière de
 subsides de formation en Suisse mais qui vivent dans le canton de Berne,
 b
 les personnes en formation qui doivent s’acquitter de frais de formation
-élevés et pour lesquelles l’octroi d’un prêt constituerait une rigueur
-excessive.
+élevés et pour lesquelles l’octroi d’un prêt constituerait une rigueur excessive.
 2
-Les subsides destinés aux cas de rigueur sont octroyés en complément de
-subsides de formation ordinaires et sur demande spéciale.
+Les subsides destinés aux cas de rigueur sont octroyés sur demande spéciale. *
 
 7 Procédure de demande
 Art. 35
@@ -545,6 +517,11 @@ Demande
 1
 Quiconque souhaite demander l’octroi d’un subside de formation doit remettre
 pour chaque année de formation un formulaire de demande officiel à la SSF.
+
+11
+
+438.312
+
 Art. 36
 Délai de remise des demandes
 1
@@ -557,37 +534,30 @@ b
 au plus tard le 31 décembre lorsque l’année de formation commence au
 second semestre.
 2
-Si la demande est déposée avec retard, le montant du subside de formation
-est réduit en conséquence. Les subsides ne sont versés que pour des mois
-entiers.
+Toute demande déposée avec un retard inférieur ou égal à trois mois entraîne
+la réduction proportionnelle des subsides de formation, qui ne sont versés que
+pour des mois entiers. *
+3
+
+Toute demande déposée avec un retard supérieur à trois mois est irrecevable. *
 Art. 37
 Obligation d’informer
 1
-Toute personne qui effectue une demande a l’obligation, tout comme ses
-parents ou d’autres obligés, de communiquer conformément à la vérité tout
-élément pertinent pour l’examen du droit aux subsides et pour le versement
-d’un subside de formation et de fournir les justificatifs nécessaires.
-
-11
-
-438.312
-
+Toute personne qui effectue une demande a l’obligation, tout comme ses parents ou d’autres obligés, de communiquer conformément à la vérité tout élément pertinent pour l’examen du droit aux subsides et pour le versement d’un
+subside de formation et de fournir les justificatifs nécessaires.
 Art. 38
 Fixation des subsides
 1
-Le montant des subsides octroyés pour une année de formation reste en
-principe inchangé. L’article 19, alinéa 1 LSF est réservé.
+Le montant des subsides octroyés pour une année de formation reste en principe inchangé. L’article 19, alinéa 1 LSF est réservé.
 2
 
-Il n’est pas octroyé de subsides inférieurs à 500 francs par année de
-formation.
+Il n’est pas octroyé de subsides inférieurs à 500 francs par année de forma tion.
 Art. 39
 
 Décisions concernant les
 subsides
 1
-Les collaborateurs et collaboratrices de la SSF rendent les décisions
-concernant les subsides, quel qu’en soit leur montant.
+Les collaborateurs et collaboratrices de la SSF rendent les décisions concernant les subsides, quel qu’en soit leur montant.
 Art. 40
 Versement
 1
@@ -597,17 +567,19 @@ tranches.
 
 Le paiement est effectué après réception de l’attestation de commencement
 ou de reprise de la formation ainsi qu’après réception d’éventuelles autres
-pièces justificatives encore requises ou après l’acquittement d’obligations
-particulières.
+pièces justificatives encore requises ou après l’acquittement d’obligations particulières.
+
+438.312
+
+12
+
 3
 
-Les bourses qui ne sont pas perçues pendant l’année de formation pour
-laquelle elles ont été octroyées deviennent caduques.
+Les bourses qui ne sont pas perçues pendant l’année de formation pour laquelle elles ont été octroyées deviennent caduques.
 Art. 41
 Renseignements
 1
-La SSF renseigne de manière appropriée sur les possibilités d’octroi des
-subsides et sur les délais de remise des demandes.
+La SSF renseigne de manière appropriée sur les possibilités d’octroi des subsides et sur les délais de remise des demandes.
 
 8 Remboursement de bourses
 Art. 42
@@ -615,22 +587,13 @@ Abandon et interruption de la formation
 1
 En cas d’abandon ou d’interruption de la formation, les bourses versées
 doivent en règle générale être remboursées, pour autant que cela ne soit pas
-dû à des raisons de santé impérieuses ou si la formation ne peut être
-poursuivie en raison de dispositions régissant la promotion.
+dû à des raisons de santé impérieuses ou si la formation ne peut être poursuivie en raison de dispositions régissant la promotion.
 2
 
-Les semestres de congé autorisés ne sont pas considérés comme une
-interruption de formation.
+Les semestres de congé autorisés ne sont pas considérés comme une interruption de formation.
 3
 
-La demande de remboursement porte sur les bourses perçues depuis
-l’obtention du dernier diplôme intermédiaire (certificat intermédiaire, points
-ECTS acquis).
-
-438.312
-
-12
-
+La demande de remboursement porte sur les bourses perçues depuis l’obtention du dernier diplôme intermédiaire (certificat intermédiaire, points ECTS acquis).
 Art. 43
 Remboursement
 1
@@ -652,8 +615,11 @@ un remboursement.
 Art. 44
 Débiteurs et débitrices
 1
-Est considérée comme débiteur ou débitrice la personne ou l’institution à
-laquelle le subside de formation a été versé.
+Est considérée comme débiteur ou débitrice la personne ou l’institution à laquelle le subside de formation a été versé.
+
+13
+
+438.312
 
 9 Dispositions transitoires et dispositions finales
 Art. 45
@@ -674,58 +640,47 @@ Les arrêtés du Conseil-exécutif suivants sont abrogés:
 1.
 2.
 3.
+4.
+5.
+6.
 
 arrêté du Conseil-exécutif n° 1123 du 20 mars 1991 concernant l’octroi de
 prêts pour le financement de formations,
-arrêté du Conseil-exécutif n° 2394 du 17 juin 1992 concernant le
-réajustement des normes pour le calcul des bourses durant l’année de
-formation 1992/1993,
-arrêté du Conseil-exécutif n° 2205 du 16 juin 1993 concernant le
-réajustement des normes pour le calcul des bourses durant l’année de
-formation 1993/1994,
-
-13
-
-438.312
-
-4.
-
-arrêté du Conseil-exécutif n° 1673 du 18 mai 1994 concernant le
-réajustement des normes pour le calcul des bourses durant l’année de
-formation 1994/1995,
-arrêté du Conseil-exécutif n° 0763 du 28 février 2001 concernant la
-réintroduction partielle des subsides de formation pour les élèves des
-institutions de préapprentissage (10 es années scolaires),
-arrêté du Conseil-exécutif n° 1544 du 9 mai 2001 concernant le
-réajustement des normes pour le calcul des bourses à partir de l’année de
-formation 2001/2002.
-
-5.
-6.
+arrêté du Conseil-exécutif n° 2394 du 17 juin 1992 concernant le réajustement des normes pour le calcul des bourses durant l’année de formation
+1992/1993,
+arrêté du Conseil-exécutif n° 2205 du 16 juin 1993 concernant le réajustement des normes pour le calcul des bourses durant l’année de formation
+1993/1994,
+arrêté du Conseil-exécutif n° 1673 du 18 mai 1994 concernant le réajustement des normes pour le calcul des bourses durant l’année de formation
+1994/1995,
+arrêté du Conseil-exécutif n° 0763 du 28 février 2001 concernant la réintroduction partielle des subsides de formation pour les élèves des institutions de préapprentissage (10 es années scolaires),
+arrêté du Conseil-exécutif n° 1544 du 9 mai 2001 concernant le réajustement des normes pour le calcul des bourses à partir de l’année de formation 2001/2002.
 
 Art. 48
 Abrogation d’un règlement
 1
-Le règlement du Fonds pour les cas de rigueur (financement spécial) du 7
-novembre 1990 est abrogé.
+Le règlement du Fonds pour les cas de rigueur (financement spécial) du 7 novembre 1990 est abrogé.
 Art. 49
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er août 2006.
 
+438.312
+
+14
+
 A1 Annexe 1: Frais maximaux reconnus donnant droit à une
 bourse
 Art. A1-1
 1
-Forfait pour l'entretien (budget de la famille et budget personnel des
-personnes en formation gérant un ménage individuel): *
+Forfait pour l'entretien (budget de la famille et budget personnel des personnes en formation gérant un ménage individuel): *
 Taille du ménage
 
 par année
 
 1 personne
 
-CHF 11'724
+CHF 11'724 (le forfait est réduit de CHF 2'754
+lorsque la personne en formation habite en colocation, dans une institution ou en internat) *
 
 2 personnes
 
@@ -759,10 +714,6 @@ CHF 3'288
 
 Frais de logement (budget de la famille): *
 
-438.312
-
-14
-
 Taille du ménage
 
 par année
@@ -795,6 +746,10 @@ Par personne en formation et par année: CHF 2'400 *
 4
 
 Frais de formation (budget personnel):
+
+15
+
+438.312
 
 Degré de formation
 
@@ -843,29 +798,23 @@ CHF 25'260
 
 7
 
+Frais médicaux de base (budget de la famille et budget personnel): *
+
 a
 b
 c
-
-Frais médicaux de base (budget de la famille et budget personnel): *
 
 Adultes (à partir de 26 ans): CHF 5'400
 Jeunes adultes (19–25 ans): CHF 4'600
 Enfants (0–18 ans): CHF 1'400
 8
 Franchise sur les revenus (budget de la famille):
-
-15
-
-438.312
-
 Par famille et par année: CHF 4'800 *
 9
 
 Franchise sur la fortune (budget de la famille):
 
-Franchise sur la fortune imposable pour les personnes exerçant une activité
-lucrative indépendante: CHF 4'800 *
+Franchise sur la fortune imposable pour les personnes exerçant une activité lucrative indépendante: CHF 30'000 *
 10
 
 Franchise sur le revenu provenant d'une activité lucrative (budget personnel):
@@ -912,9 +861,18 @@ Décision
 13.06.2012
 13.06.2012
 24.10.2012
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2006
 25.09.2006
 01.08.2008
@@ -943,6 +901,16 @@ vigueur
 01.08.2012
 01.08.2012
 01.01.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Elément
 
@@ -978,6 +946,16 @@ Art. A1-1 al. 2
 Art. A1-1 al. 6
 Art. A1-1 al. 7
 Art. 9 al. 1
+Art. 1 al. 1, a
+Art. 1 al. 1, c
+Art. 1 al. 4
+Art. 2 al. 2
+Art. 8 al. 3
+Art. 32 al. 2
+Art. 34 al. 2
+Art. 36 al. 2
+Art. 36 al. 3
+Art. A1-1 al. 1, Tableau, "1 personne" / "par année"
 
 première version
 modifié
@@ -1006,6 +984,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 
 06-44
@@ -1036,6 +1024,16 @@ modifié
 12-51
 12-51
 12-97
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
+17-028
 
 17
 
@@ -1046,38 +1044,18 @@ Elément
 
 Décision
 
-Texte législatif
-Art. 1 al. 1, b
-Art. 8 al. 3
-Art. 9 al. 1
-Art. 15 al. 2
-Art. 15 al. 6
-Art. 15 al. 6, a
-Art. 15 al. 6, b
-Art. 15 al. 6, c
-Art. 15 al. 6, d
-Art. 16 al. 1
-Art. 21
-Art. 21 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 26 al. 3
-Art. 29
-Art. 32 al. 1
-Art. 32 al. 2
-Art. A1-1 al. 1
-Art. A1-1 al. 2
-Art. A1-1 al. 3
-Art. A1-1 al. 6
-Art. A1-1 al. 6
-Art. A1-1 al. 7
-Art. A1-1 al. 8
-Art. A1-1 al. 9
-Art. A1-1 al. 10
+Modification
+
+Référence ROB
 
 05.04.2006
+24.05.2017
 07.11.2007
+24.05.2017
+24.05.2017
+24.05.2017
 14.05.2008
+24.05.2017
 24.10.2012
 14.05.2008
 14.05.2008
@@ -1094,21 +1072,22 @@ Art. A1-1 al. 10
 14.05.2008
 14.05.2008
 14.05.2008
+24.05.2017
+24.05.2017
+24.05.2017
+24.05.2017
 13.06.2012
-13.06.2012
-14.05.2008
-06.09.2006
-13.06.2012
-13.06.2012
-14.05.2008
-14.05.2008
-14.05.2008
+24.05.2017
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.08.2006
+01.08.2017
 01.08.2008
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2008
+01.08.2017
 01.01.2013
 01.08.2008
 01.08.2008
@@ -1125,23 +1104,60 @@ vigueur
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2012
-01.08.2012
-01.08.2008
-25.09.2006
-01.08.2012
-01.08.2012
-01.08.2008
-01.08.2008
-01.08.2008
+01.08.2017
 
-Modification
-
-Référence ROB
+Texte législatif
+Art. 1 al. 1, a
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 1 al. 4
+Art. 2 al. 2
+Art. 8 al. 3
+Art. 8 al. 3
+Art. 9 al. 1
+Art. 15 al. 2
+Art. 15 al. 6
+Art. 15 al. 6, a
+Art. 15 al. 6, b
+Art. 15 al. 6, c
+Art. 15 al. 6, d
+Art. 16 al. 1
+Art. 21
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 26 al. 3
+Art. 29
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 32 al. 2
+Art. 34 al. 2
+Art. 36 al. 2
+Art. 36 al. 3
+Art. A1-1 al. 1
+Art. A1-1 al. 1, Tableau, "1 personne" / "par année"
+Art. A1-1 al. 2
+Art. A1-1 al. 3
+Art. A1-1 al. 6
+Art. A1-1 al. 6
+Art. A1-1 al. 7
+Art. A1-1 al. 8
+Art. A1-1 al. 9
+Art. A1-1 al. 10
 
 première version
 modifié
+modifié
+modifié
 introduit
+modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -1161,16 +1177,18 @@ introduit
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
-modifié
-introduit
-introduit
-introduit
 
 06-44
+17-028
 08-9
+17-028
+17-028
+17-028
 08-61
+17-028
 12-97
 08-61
 08-61
@@ -1187,7 +1205,40 @@ introduit
 08-61
 08-61
 08-61
+17-028
+17-028
+17-028
+17-028
 12-51
+17-028
+
+13.06.2012
+14.05.2008
+06.09.2006
+13.06.2012
+13.06.2012
+14.05.2008
+14.05.2008
+14.05.2008
+
+01.08.2012
+01.08.2008
+25.09.2006
+01.08.2012
+01.08.2012
+01.08.2008
+01.08.2008
+01.08.2008
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
 12-51
 08-61
 06-86
@@ -1196,3 +1247,7 @@ introduit
 08-61
 08-61
 08-61
+
+438.312
+
+18
