@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmittelschule an den Gymnasien"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/7269/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/7270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Abschlussprüfungen der Fachmittelschule an
 den Gymnasien *
-Vom 18. Dezember 2007 (Stand 1. Januar 2017)
+Vom 18. Dezember 2007 (Stand 1. August 2017)
 Der Regierungsrat,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 88 Absatz 1 Buchstabe f des Bildungsgesetzes vom
@@ -32,6 +32,9 @@ Durch die Prüfungen weisen sich die Schüler und Schülerinnen über die Erfül
 Zeitpunkt der Prüfungen
 1
 Die Abschlussprüfungen finden am Ende der Schulzeit statt.
+2
+Die Erstellung und die Präsentation der Selbständigen Arbeiten finden in den
+letzten beiden Ausbildungsjahren statt. *
 § 3
 Zulassung zu den Prüfungen
 1
@@ -44,7 +47,6 @@ zu belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
 3
 Sind im letzten Schuljahr vor den Abschlussprüfungen nicht alle verlangten
 Prüfungen und Leistungen erbracht worden, kann die Schulleitung die Zulassung zu den Abschlussprüfungen verweigern. *
-
 1) GS 29.276, SGS 100
 2) GS 34.637, SGS 640
 
@@ -77,19 +79,48 @@ an den einzelnen Gymnasien für die Prüfungen gemäss Absatz 2 gleichwertige Be
 b.
 der Prüfungsinhalt den Lehrplänen der vorangegangenen Ausbildung an
 der Fachmittelschule entspricht;
+*
 c.
-die Prüfungen inhaltlich und umfangmässig gleichwertig sind.
+…
+§ 5a *
+Ressortgruppen und Ressortleitung
+1
+Die Schulleitungskonferenz setzt für jedes Fach, das an der Abschlussprüfung schriftlich geprüft wird, eine Ressortgruppe ein.
+2
+Die Ressortgruppe setzt sich aus einer Ressortleitung und aus je 1 Fachschaftsdelegierten pro basellandschaftlichem Fachmittelschul-Standort zusammen.
+3
+Die Fachschaftsdelegierten werden auf Vorschlag der Fachschaften von der
+Schulleitung in der Regel auf 2 Jahre ernannt.
+4
+Die Ressortleitung obliegt einer Fachperson des entsprechenden Schulfaches, welche über einen Hochschulabschluss sowie über Unterrichtserfahrung
+im entsprechenden Fach verfügt und nicht an einem basellandschaftlichen
+Gymnasium tätig ist. Sie wird von der Schulleitungskonferenz für eine Amtsperiode von 4 Jahren ernannt.
+5
+Die Ressortleitung beruft die Sitzungen der Ressortgruppe ein, leitet sie und
+organisiert die Arbeit der Ressortgruppe und erstattet nach Abschluss der Prüfungen der Schulleitungskonferenz Bericht.
 § 6
 
 Prüfungsleitung, Examinatorinnen und Examinatoren, Expertinnen und Experten
 1
 Die Prüfungsleitung obliegt der Schulleitung.
-2
+1bis
+Die Prüfungsleitung erteilt den Auftrag für die Erstellung der schriftlichen Abschlussprüfungen im Sinne der Harmonisierten Abschlussprüfungen an die beteiligten Fachschaften und entscheidet in Konfliktfällen. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+3
+
+643.31
+
 Die Examinatoren und Examinatorinnen der Prüfungen sind die Lehrer und
 Lehrerinnen, die den abschliessenden Unterricht erteilt haben.
 3
-Die Prüfungsleitung bestimmt für jede Fachprüfung eine Expertin oder einen
-Experten.
+Die Prüfungsleitung bestimmt für jede mündliche oder praktische Fachprüfung
+eine aussenstehende Fachperson mit Hochschulabschluss im betreffenden
+Fach als Experten oder Expertin. *
+2
+
 § 7
 Obligatorische Fächer und Noten
 1
@@ -107,24 +138,12 @@ e.
 Biologie;
 f.
 Sport;
-*
-g.
-Geschichte;
+g. * Geschichte;
 h. * Geographie;
 i. * Bildnerisches Gestalten (Noten aus dem 2. Schuljahr);
 j. * Musik (Noten aus dem 2. Schuljahr);
 k. * Berufsfeld;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-3
-l. *
-
-Selbständige Arbeit.
-
+l. * Selbständige Arbeit.
 § 8
 Prüfungsfächer, Art und Dauer der Prüfungen
 1
@@ -155,14 +174,19 @@ i. * ...
 j.
 Sport
 30 Min. praktisch;
-*
-k.
-...
+k. * ...
 2
 Jede Kandidatin und jeder Kandidat wird in 4 Stammfächern geprüft. *
 3
 Die Prüfungen in den Fächern Deutsch, Französisch und Mathematik sind obligatorisch.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
 4
+
+643.31
+
 Für die 4. Prüfung wird das Stammfach von dem Kandidaten oder der Kandidatin gewählt. Dabei sind folgende Kombinationen ausgeschlossen: *
 a.
 Biologie im Berufsfeld Gesundheit;
@@ -204,25 +228,18 @@ Berufsfeld Soziales:
 1.
 Wirtschaft und Recht
 3 Std. schriftlich;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-4
 2.
-
 Pädagogik /Psychologie oder Soziale Fragestellungen15 Min. mündlich.
 6
 Die Kandidaten und Kandidatinnen werden in 2 Fächern ihres Berufsfeldes
 geprüft. Dabei haben sie folgende Wahlmöglichkeiten: *
 a.
 in den Berufsfeldern Gesundheit und Soziales das mündliche Prüfungsfach;
-b.
-im Berufsfeld Kunst zwischen Bildnerischem Gestalten und Kunstbetrachtung oder Musik und Instrument.
+b. * …
 7
-Über die Integration des Instruments in die Prüfung gemäss Absatz 1 Buchstabe h entscheidet der Kandidat oder die Kandidatin.
+Über die Integration des Instruments in die Prüfung gemäss Absatz 5 Buchstabe a Ziffer 2 entscheidet der Kandidat oder die Kandidatin. *
+4
+
 § 9
 Prüfungsinhalte
 1
@@ -230,6 +247,21 @@ Bei den Prüfungen wird der Lerninhalt der Ausbildungszeit an der Fachmittelschu
 2
 In der Prüfung ist auf die Selbständigkeit im Denken ebenso Gewicht zu legen
 wie auf den Umfang der erworbenen Kenntnisse und Fähigkeiten.
+§ 9a *
+Harmonisierung der Prüfungen
+1
+Die schriftlichen Prüfungen in den Stammfächern und in den Berufsfeldfächern sind für die einzelnen Fachmittelschulen identisch.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+5
+2
+
+Die SLK kann Ausnahmen bewilligen.
+
 § 10 *
 
 …
@@ -239,7 +271,27 @@ wie auf den Umfang der erworbenen Kenntnisse und Fähigkeiten.
 Prüfungsaufgaben der schriftlichen und gestalterischen Prüfungen
 1
 Die Themen und Aufgaben für die schriftlichen und gestalterischen Prüfungen
-werden vom Examinator oder von der Examinatorin gestellt und von der Prüfungsleitung dem Experten oder der Expertin zur Begutachtung vorgelegt.
+werden von den jeweiligen Fachschaften erarbeitet. *
+2
+Die Fachschaftsdelegierten reichen den Entwurf ihrer Fachschaft mit Lösungen bzw. Bewertungskriterien bei der Ressortleitung zur Validierung ein. *
+§ 11a * Validierung der schriftlichen Prüfungen
+1
+Die Ressortgruppen stellen für die schriftlichen Prüfungen ein einheitliches
+Prüfungsniveau und -verfahren gemäss den kantonalen Vorgaben sicher.
+2
+Sie prüfen insbesondere, ob:
+a.
+die Prüfungsentwürfe mit den Vorgaben des kantonalen Lehrplans und
+den Rahmenvorgaben für die schriftlichen Abschlussprüfungen übereinstimmen;
+b.
+sich der Schwierigkeitsgrad der verschiedenen Prüfungen in einem vergleichbaren Rahmen bewegt;
+c.
+angemessene Lösungen bzw. Bewertungskriterien formuliert wurden.
+3
+Die Ressortleitenden genehmigen die Prüfungen oder weisen sie zur Überarbeitung an die Fachschaft der betreffenden Schule zurück.
+4
+Sie informieren die Prüfungsleitung direkt über die Validierung und stellen ihr
+die definitiven Prüfungsaufgaben zu.
 § 12
 
 Hilfsmittel, Information an den schriftlichen und gestalterischen Prüfungen
@@ -252,8 +304,7 @@ zum sofortigen Ausschluss von der ganzen Prüfung und zur Verweigerung des
 Abschlusszeugnisses.
 3
 Allfällig für nötig erachtete ergänzende Erklärungen zu den schriftlich formulierten Aufgabenstellungen sind den Kandidaten und Kandidatinnen vor Beginn
-der Prüfungen mitzuteilen. Der Experte oder die Expertin muss darüber in
-Kenntnis gesetzt werden.
+der Prüfungen mitzuteilen. *
 4
 Die Kandidaten und Kandidatinnen sind unmittelbar vor der 1. Prüfung auf die
 vorstehenden Bestimmungen aufmerksam zu machen.
@@ -262,7 +313,7 @@ vorstehenden Bestimmungen aufmerksam zu machen.
 
 GS 36.0457
 
-5
+6
 
 643.31
 
@@ -272,9 +323,13 @@ Aufsicht und Korrektur der schriftlichen Prüfungen
 Die Prüfungen werden unter ständiger Aufsicht von Lehrerinnen und Lehrern
 durchgeführt.
 2
-Die vom Examinator oder von der Examinatorin korrigierten und beurteilten
-Arbeiten werden mit einem Notenvorschlag dem Experten oder der Expertin
-zur Überprüfung zugestellt.
+Die Arbeiten werden von den Examinatoren und Examinatorinnen eines Faches einheitlich korrigiert und benotet. *
+3
+Die Fachschaften organisieren die Zweitkorrektur intern, wobei sie festlegen,
+welcher Korrekturmodus für das jeweilige Prüfungsjahr angewendet wird. *
+4
+In Ausnahmefällen kann die Schulleitung zusätzlich eine externe Korrektur
+anordnen. *
 § 14
 Mündliche Prüfungen
 1
@@ -313,40 +368,41 @@ In nicht geprüften Fächern zählt die Note des letzten Zeugnisses. *
 2
 Jeder Mittelwert ist anschliessend auf die nächstgelegene ganze oder halbe
 Note auf- oder abzurunden.
-3
-Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halb en Note, ist er aufzurunden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-6
-
 643.31
+
+7
+
+Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halb en Note, ist er aufzurunden.
+3
 
 § 17
 Kontrolle der Noten
 1
-Nach Abschluss der mündlichen Prüfungen veranlasst die Prüfungsleitung die
-Kontrolle der Abschlussnotenberechnungen zuhanden der Abschlusskonferenz.
+Nach Abschluss der mündlichen Prüfungen kontrolliert die Prüfungsleitung die
+Berechnung aller Prüfungsnoten zur Feststellung und Erwahrung der Prüfungsergebnisse. *
+2
+Die Summe aller Abweichungen der Fachmittelschul-Ausweisnoten von der
+Note 4 nach oben und nach unten sowie die Anzahl ungenügender Noten wer den festgestellt. *
+3
+Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 20 der Fachmittel schul-Ausweis erteilt werden darf oder ob er verweigert werden muss. *
 § 18
 Schweigepflicht
 1
 Die Noten der Prüfungen dürfen den Kandidaten und Kandidatinnen erst nach
-der Abschlusskonferenz mitgeteilt werden.
+der Erwahrung der Prüfungsergebnisse durch die Prüfungsleitung mitgeteilt
+werden. *
 2
-Weder über die Aufgabenstellung noch die Bewertung der mündlichen und
-schriftlichen Prüfungen darf vor der Abschlusskonferenz Auskunft erteilt werden.
-§ 19
-Abschlusskonferenzen
-1
-Die Abschlusskonferenzen der einzelnen Klassen setzen sich zusammen aus
-der Prüfungsleitung und allen Lehrerinnen und Lehrern, die gemäss § 8 für den
-Prüfungserfolg massgebende Noten setzen.
-2
-Sie treten nach Abschluss der Prüfungen zur Feststellung der Prüfungsergebnisse zusammen. Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 21
-die Prüfung erfolgreich abgeschlossen wurde.
-3
-Sie stellen Antrag an den Schulrat zur Feststellung und Erwahrung der Prüfungsnoten und Prüfungsergebnisse.
+Über die Aufgabenstellung darf vor den Prüfungen und über die Bewertung
+der einzelnen Prüfungen darf vor der Erwahrung der Prüfungsergebnisse durch
+die Prüfungsleitung keine Auskunft erteilt werden. *
+§ 19 *
+
+…
+
 § 20 *
 Erteilung des Fachmittelschul-Ausweises
 1
@@ -359,8 +415,7 @@ in den 12 Abschlussnoten nicht mehr als 3 Noten unter 4 erteilt wurden.
 § 21
 Nichtbestehen der Abschlussprüfungen
 1
-Die Prüfungsleitung teilt den Kandidaten und Kandidatinnen, welche die Abschlussprüfung nicht bestanden haben, das Ergebnis namens des Schulrates
-schriftlich mit.
+Die Prüfungsleitung teilt den Kandidaten und Kandidatinnen, welche die Abschlussprüfung nicht bestanden haben, das Ergebnis mittels Verfügung mit. *
 § 22
 Wiederholung der Abschlussprüfung
 1
@@ -369,12 +424,11 @@ ist, kann sie einmal wiederholen.
 2
 In diesem Fall ist das letzte Schuljahr zu wiederholen, unabhängig davon, ob
 an der Fachmittelschule schon einmal ein Schuljahr wiederholt worden ist. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-7
+8
 
 643.31
 
@@ -424,7 +478,7 @@ und Schüler des Berufsfelds Pädagogik erbringen mit dem erfolgreichen Abschlus
 
 GS 36.0457
 
-8
+9
 
 643.31
 
@@ -482,7 +536,7 @@ für das Berufsfeld Kunst: gestalterischer Vorkurs, gestalterische Arbeitspraxis
 
 GS 36.0457
 
-9
+10
 
 643.31
 
@@ -507,11 +561,16 @@ Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler dar
 3
 Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben Noten bewertet.
 4
-Die Zulassung zur Präsentation setzt eine genügende schriftliche oder praktische Arbeit mit Begleittext voraus.
+Der Entscheid über die Zulassung zur Präsentation obliegt der betreuenden
+Lehrperson. Die Zulassung setzt eine genügende schriftliche oder praktische
+Arbeit mit Begleittext voraus. *
 5
-Falls der schriftliche Teil ungenügend ist, können die Schülerinnen oder die
-Schüler in einer von der SLK festgelegten Frist die Arbeit verbessern. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson
-die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden.
+Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext
+ungenügend sind, gilt: *
+a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
+die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
+b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen die
+Fachmaturitätsarbeit und besuchen die Fachmaturitätsprüfungen im folgenden Schuljahr.
 6
 Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
 7
@@ -522,22 +581,24 @@ Fachmaturitätskonferenz
 Die Fachmaturitätskonferenz setzt sich aus den Mitgliedern des Schulrates
 zusammen.
 2
-Sie tritt nach Abschluss der Prüfungen zur Feststellung und Erwahrung der
-Prüfungsergebnisse zusammen.
-3
-An der Fachmaturitätskonferenz nehmen die Betreuerinnen und Betreuer der
-Fachmaturitätsarbeiten mit beratender Stimme teil.
-4
-Es wird in jedem einzelnen Fall festgestellt, ob das Fachmaturitätszeugnis erteilt werden darf oder ob es verweigert werden muss.
-
+…*
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-10
+11
 
 643.31
 
+An der Fachmaturitätskonferenz nehmen die Betreuerinnen und Betreuer der
+Fachmaturitätsarbeiten mit beratender Stimme teil.
+4
+Es wird in jedem einzelnen Fall festgestellt, ob das Fachmaturitätszeugnis erteilt werden darf oder ob es verweigert werden muss.
+3
+
+§ 30a * Kontrolle der Noten
+1
+Nach Abschluss der Prüfungen kontrolliert die Prüfungsleitung die Berechnung aller Prüfungsnoten zur Feststellung und Erwahrung der Prüfungsergebnisse.
 § 31
 Erteilung des Fachmaturitätszeugnisses
 1
@@ -553,7 +614,7 @@ Für Schülerinnen und Schüler mit einer Behinderung kann die SLK in Absprache 
 § 32
 Nichterteilung des Fachmaturitätszeugnisses
 1
-Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis namens der Fachmaturitätskonferenz mit.
+Die Prüfungsleitung teilt den Schülerinnen und Schülern, welche die Fachmaturität nicht bestanden haben, das Ergebnis mittels Verfügung mit. *
 
 2.3 Fachmaturität für das Berufsfeld Pädagogik
 § 33
@@ -566,28 +627,35 @@ Fachmaturitätsarbeit
 Jede Schülerin und jeder Schüler erstellt allein unter Betreuung einer Lehrerin
 oder eines Lehrers eine eigenständige, schriftliche Fachmaturitätsarbeit und
 präsentiert diese mündlich.
-2
-Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbil dungsbezogenen Thema zu verfassen und zu präsentieren.
-3
-Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben Noten bewertet.
-4
-Die Zulassung zur Präsentation setzt eine genügende schriftliche oder praktische Arbeit mit Begleittext voraus.
-5
-Falls der schriftliche Teil ungenügend ist, können die Schülerinnen oder die
-Schüler in einer von der SLK festgelegten Frist die Arbeit verbessern. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson
-die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden.
-6
-Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0457
 
-11
+12
 
 643.31
 
-Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
+Ziel der Fachmaturitätsarbeit ist, dass sich die Schülerinnen und Schüler darüber ausweisen, die für ein Studium an einer Fachhochschule geforderte Methodenkompetenz zu besitzen, um eine Arbeit zu einem studien- oder ausbil dungsbezogenen Thema zu verfassen und zu präsentieren.
+3
+Die Fachmaturitätsarbeit und ihre Präsentation werden mit ganzen oder halben Noten bewertet.
+4
+Der Entscheid über die Zulassung zur Präsentation obliegt der betreuenden
+Lehrperson. Die Zulassung setzt eine genügende schriftliche oder praktische
+Arbeit mit Begleittext voraus. *
+5
+Falls der schriftliche Teil der Arbeit oder die praktische Arbeit mit Begleittext
+ungenügend sind, gilt: *
+a. * Schüler und Schülerinnen mit einer Note von 3.5 oder höher verbessern
+die Fachmaturitätsarbeit in einer von der SLK festgelegten Frist. In diesem Fall kann nach einer neuen Beurteilung durch die betreuende Lehrperson die verbesserte Arbeit höchstens mit der Note 4.0 bewertet werden;
+b. * Schüler und Schülerinnen mit einer Note unter 3.5 werden nicht zur Nachbesserung der Fachmaturitätsarbeit zugelassen. Sie wiederholen die
+Fachmaturitätsarbeit, besuchen den Fachmaturitätskurs und absolvieren
+die Fachmaturitätsprüfungen im folgenden Schuljahr.
+6
+Die mündliche Präsentation zählt zu 1/3 für die Gesamtnote.
 7
+Die SLK erlässt die Ausführungsbestimmungen zu den Fachmaturitätsarbeiten.
+2
 
 § 35
 Prüfungsleitung und -aufsicht
@@ -610,11 +678,21 @@ b.
 alle verlangten Arbeiten erfüllt hat und
 c.
 die Fachmaturitätsarbeit mit einer genügenden Note abgeschlossen hat.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+13
+
+643.31
+
 Schülerinnen und Schüler, die aus gesundheitlichen Gründen nicht zu allen
 Prüfungen des Fachmaturitätskurses Pädagogik erscheinen können, haben
 dies umgehend mit einem Arztzeugnis zu belegen. Die Schulleitung legt die
 Termine der Nachholprüfungen fest.
+2
+
 § 37
 Fächer des Fachmaturitätskurses
 1
@@ -647,16 +725,7 @@ b.
 Französisch;
 c.
 Mathematik;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-12
-
-643.31
-
 d.
-
 Naturwissenschaften, bestehend aus den Fächern Biologie, Chemie und
 Physik;
 e.
@@ -675,28 +744,37 @@ b. * Französisch
 120 Minuten schriftlich, 15 Minuten mündlich;
 c. * Mathematik
 120 Minuten schriftlich, 15 Minuten mündlich;
-*
-d.
-Naturwissenschaften
+d. * Naturwissenschaften
 45 Minuten mündlich;
 1.
 Biologie
 15 Minuten mündlich;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+14
+
+e.
+
 2.
 Chemie
-15 Minuten mündlich;
 3.
 Physik
-15 Minuten mündlich
-e.
 Geistes- und Sozialwissenschaften
-30 Minuten mündlich;
 1.
 Geschichte
-15 Minuten mündlich;
 2.
 Geographie
+
+15 Minuten mündlich;
+15 Minuten mündlich
+30 Minuten mündlich;
+15 Minuten mündlich;
 15 Minuten mündlich.
+
 § 40 *
 Prüfungsinhalt
 1
@@ -718,20 +796,11 @@ von den Schülerinnen und Schülern an den schriftlichen Fachmaturitätsprüfung
 Die Benutzung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit führen
 zum sofortigen Ausschluss von der ganzen Prüfung und zur Verweigerung des
 Fachmaturitätszeugnisses.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-13
-
+3
 Von der Prüfungsleitung für nötig erachtete, ergänzende Erklärungen zu den
 schriftlich formulierten Aufgabenstellungen werden den Schülerinnen und
 Schülern vor Beginn der Prüfung mitgeteilt. Die Expertin oder der Experte
 muss darüber in Kenntnis gesetzt werden.
-3
-
 § 43
 Aufsicht und Korrektur der schriftlichen Prüfungen
 1
@@ -748,6 +817,14 @@ Die mündlichen Prüfungen finden in Gruppen von höchstens 4 Schülerinnen
 und Schülern oder einzeln statt.
 2
 Die Expertin oder der Experte protokolliert den Prüfungsverlauf.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+15
+
 § 45
 Prüfungsnoten
 1
@@ -775,14 +852,6 @@ Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 48 das Fachmaturitä
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-14
-
-643.31
-
 § 48
 Erteilung des Fachmaturitätszeugnisses
 1
@@ -802,12 +871,6 @@ Wiederholung der Prüfung
 1
 Schüler und Schülerinnen, welche die Prüfung nicht bestanden haben oder
 ausgeschlossen worden sind, können diese einmal wiederholen. Der Fachmaturitätskurs ist dabei vorgängig zu wiederholen.
-2
-Auf Antrag der Schülerin oder des Schülers werden Fächer mit Note 5 oder
-höher bei der Wiederholung angerechnet. Der Unterricht in diesen abgeschlossenen Fächern entfällt. Die SLK erlässt die entsprechenden Weisungen.
-3
-Auf die Wiederholung der Fachmaturitätsarbeit kann auf Antrag der Schülerin
-oder des Schülers verzichtet werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -815,7 +878,14 @@ GS 36.0457
 
 643.31
 
-15
+16
+
+Auf Antrag der Schülerin oder des Schülers werden Fächer mit Note 5 oder
+höher bei der Wiederholung angerechnet. Der Unterricht in diesen abgeschlossenen Fächern entfällt. Die SLK erlässt die entsprechenden Weisungen.
+3
+Auf die Wiederholung der Fachmaturitätsarbeit kann auf Antrag der Schülerin
+oder des Schülers verzichtet werden.
+2
 
 § 50 *
 Nichterteilung des Fachmaturitätszeugnisses
@@ -849,7 +919,7 @@ GS 36.0457
 
 643.31
 
-16
+17
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1234,11 +1304,11 @@ GS 38.304
 
 14.03.2017
 
-01.01.2017
+01.08.2017
 
-§ 3 Abs. 3
+§ 2 Abs. 2
 
-geändert
+eingefügt
 
 GS 2017.018
 
@@ -1248,7 +1318,7 @@ GS 36.0457
 
 643.31
 
-17
+18
 Beschluss
 
 Inkraft seit
@@ -1258,6 +1328,156 @@ Element
 Wirkung
 
 Publiziert mit
+
+14.03.2017
+
+01.01.2017
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 5 Abs. 3, lit. c.
+
+aufgehoben
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 5a
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 6 Abs. 1bis
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 6 Abs. 3
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 8 Abs. 6, lit. b.
+
+aufgehoben
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 8 Abs. 7
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 9a
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 11 Abs. 2
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 11a
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 12 Abs. 3
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 13 Abs. 3
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 13 Abs. 4
+
+eingefügt
+
+GS 2017.018
 
 14.03.2017
 
@@ -1301,11 +1521,191 @@ GS 2017.018
 
 14.03.2017
 
+01.08.2017
+
+§ 17 Abs. 1
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 17 Abs. 2
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 17 Abs. 3
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 18 Abs. 2
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 19
+
+aufgehoben
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 21 Abs. 1
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
 01.01.2017
 
 § 23 Abs. 2
 
 aufgehoben
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 29 Abs. 4
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 29 Abs. 5
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 29 Abs. 5, lit. a.
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 29 Abs. 5, lit. b.
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 30 Abs. 2
+
+aufgehoben
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 30a
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 34 Abs. 4
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 34 Abs. 5
+
+geändert
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 34 Abs. 5, lit. a.
+
+eingefügt
+
+GS 2017.018
+
+14.03.2017
+
+01.08.2017
+
+§ 34 Abs. 5, lit. b.
+
+eingefügt
 
 GS 2017.018
 
@@ -1315,7 +1715,7 @@ GS 36.0457
 
 643.31
 
-18
+19
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1348,6 +1748,16 @@ geändert
 
 GS 37.533
 
+§ 2 Abs. 2
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
 § 3 Abs. 3
 
 14.03.2017
@@ -1377,6 +1787,46 @@ GS 37.533
 geändert
 
 GS 37.533
+
+§ 5 Abs. 3, lit. c.
+
+14.03.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.018
+
+§ 5a
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 6 Abs. 1bis
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 6 Abs. 3
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
 
 § 7 Abs. 1, lit. g.
 
@@ -1518,6 +1968,26 @@ geändert
 
 GS 37.533
 
+§ 8 Abs. 6, lit. b.
+
+14.03.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.018
+
+§ 8 Abs. 7
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
 § 9 Abs. 1
 
 17.05.2011
@@ -1528,6 +1998,16 @@ geändert
 
 GS 37.533
 
+§ 9a
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
 § 10
 
 17.05.2011
@@ -1537,6 +2017,76 @@ GS 37.533
 aufgehoben
 
 GS 37.533
+
+§ 11 Abs. 1
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 11 Abs. 2
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 11a
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 12 Abs. 3
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 13 Abs. 2
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 13 Abs. 3
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 13 Abs. 4
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
 
 § 16 Abs. 1, lit. a.
 
@@ -1557,6 +2107,23 @@ GS 2017.018
 geändert
 
 GS 2017.018
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0457
+
+643.31
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 16 Abs. 1, lit. c.
 
@@ -1588,6 +2155,66 @@ eingefügt
 
 GS 2017.018
 
+§ 17 Abs. 1
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 17 Abs. 2
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 17 Abs. 3
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 18 Abs. 1
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 18 Abs. 2
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 19
+
+14.03.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.018
+
 § 20
 
 17.05.2011
@@ -1597,6 +2224,16 @@ GS 2017.018
 totalrevidiert
 
 GS 37.533
+
+§ 21 Abs. 1
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
 
 § 22 Abs. 2
 
@@ -1668,6 +2305,116 @@ geändert
 
 GS 37.533
 
+§ 29 Abs. 4
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 29 Abs. 5
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 29 Abs. 5, lit. a.
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 29 Abs. 5, lit. b.
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 30 Abs. 2
+
+14.03.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.018
+
+§ 30a
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 32 Abs. 1
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 34 Abs. 4
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 34 Abs. 5
+
+14.03.2017
+
+01.08.2017
+
+geändert
+
+GS 2017.018
+
+§ 34 Abs. 5, lit. a.
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
+§ 34 Abs. 5, lit. b.
+
+14.03.2017
+
+01.08.2017
+
+eingefügt
+
+GS 2017.018
+
 § 38 Abs. 3
 
 19.11.2013
@@ -1707,23 +2454,6 @@ GS 38.304
 geändert
 
 GS 38.304
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0457
-
-643.31
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 40
 
