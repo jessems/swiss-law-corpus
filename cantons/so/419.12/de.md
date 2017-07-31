@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "419.12"
 title: "Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78374/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/78378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15719"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung zum Gesetz über
 Ausbildungsbeiträge
 (Stipendienverordnung)
-Vom 2. Juli 1985 (Stand 1. Januar 2013)
+Vom 2. Juli 1985 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 14 des Gesetzes über Ausbildungsbeiträge (Stipendiengesetz) vom 30. Juni 19851)
@@ -40,6 +40,9 @@ b)
 Diplomstudien an Hochschulen (Universitäten, Eidgenössischen Technischen Hochschulen und Fachhochschulen).
 2
 Bachelor und Master gelten als Stufen eines Studiums.
+3
+Ausbildungen im Ausland sind nur dann beitragsberechtigt, wenn der Bewerber die Aufnahmebedingungen für eine gleichwertige Ausbildung
+auch in der Schweiz erfüllt.*
 § 1ter* Entscheid im Einzelfall
 1
 Die Stipendienabteilung des Departements für Bildung und Kultur (Stipendienabteilung) entscheidet im Einzelfall über die Beitragsberechtigung
@@ -48,9 +51,6 @@ der Ausbildung.
 Berufliche Fortbildung
 1
 An den Besuch von Schulen und Kursen zur beruflichen Fortbildung werden keine Beiträge geleistet.
-2
-Als berufliche Fortbildung gilt der Besuch von Schulen und Kursen zur Erhaltung und Neuerwerbung von Kenntnissen in einer bereits erreichten
-Berufsstufe.
 1)
 
 BGS 419.11.
@@ -60,6 +60,10 @@ GS 90, 88
 1
 
 419.12
+2
+
+Als berufliche Fortbildung gilt der Besuch von Schulen und Kursen zur Erhaltung und Neuerwerbung von Kenntnissen in einer bereits erreichten
+Berufsstufe.
 § 3
 Zweiter Bildungsweg G § 2 Abs. 3
 1
@@ -80,9 +84,10 @@ Schweizer Bürger haben den stipendienrechtlichen Wohnsitz im Heimatkanton, wenn
 mehrerer Kantone, so gilt als Heimatkanton jener Kanton, dessen Bürgerrecht sie oder ihre Vorfahren zuletzt erworben haben.
 4
 Für volljährige Ausländer mit Niederlassungsbewilligung in der Schweiz
-und für volljährige von der Schweiz anerkannte Flüchtlinge und Staatenlose befindet sich der stipendienrechtliche Wohnsitz an ihrem zivilrechtlichen Wohnsitz, wenn kein Elternteil in der Schweiz Wohnsitz hat.*
+und für volljährige von der Schweiz anerkannte Flüchtlinge und Staatenlose befindet sich der stipendienrechtliche Wohnsitz an ihrem zivilrechtlichen
+Wohnsitz, wenn kein Elternteil in der Schweiz Wohnsitz hat.*
 5
-Volljährige Bewerber, die vor Beginn der Ausbildung, für die sie Ausbil dungsbeiträge verlangen, während zweier Jahre im Kanton Solothurn ununterbrochen wohnhaft gewesen sind und von keinem andern Kanton ein
+Volljährige Bewerber, die vor Beginn der Ausbildung, für die sie Ausbildungsbeiträge verlangen, während zweier Jahre im Kanton Solothurn ununterbrochen wohnhaft gewesen sind, dort aufgrund eigener Erwerbstätigkeit finanziell unabhängig waren und von keinem andern Kanton ein
 Stipendium erhalten, begründen im Kanton Solothurn einen stipendienrechtlichen Wohnsitz.*
 § 5
 Ordentliche Ausbildungsdauer G § 6
@@ -90,8 +95,7 @@ Ordentliche Ausbildungsdauer G § 6
 Als ordentliche Ausbildungsdauer gilt die Zeitspanne, die bis zum Abschluss der gewählten Ausbildung an der betreffenden Ausbildungsanstalt
 normalerweise benötigt wird.
 2
-Bei der Beitragsgewährung ist die in der betreffenden Ausbildung bereits
-absolvierte Zeit mitzuberücksichtigen, unabhängig davon, ob dafür Beiträge ausgerichtet wurden oder nicht.
+…*
 
 2. Bemessung der Stipendien
 § 6
@@ -106,15 +110,14 @@ Schulgelder und -gebühren, einschliesslich Prüfungsgebühren bis
 5'000 Franken;
 b)*
 Kosten für Schulmaterial und Lehrmittel bis 1'500 Franken;
-c)
-Reisekosten vom Wohn- zum Ausbildungsort (Auslagen für den
-günstigsten Fahrausweis mit öffentlichem Verkehrsmittel);
-
 2
 
 419.12
+c)
 d)*
 
+Reisekosten vom Wohn- zum Ausbildungsort (Auslagen für den
+günstigsten Fahrausweis mit öffentlichem Verkehrsmittel);
 Lebenshaltungskosten:
 1.
 Unterkunft und Verpflegung für Sekundarstufe II: 3'600 Franken bei Unterkunft und Verpflegung zu Hause; 5'100 Franken
@@ -140,17 +143,17 @@ Haushalt lebt.
 andere Kosten (z. B. Kleidung, Versicherungen): 2'300 Franken
 für die Sekundarstufe II; 3'800 Franken für die Tertiärstufe.
 
+2
+
 …*
 Liegen die Ausbildungs- und Lebenshaltungskosten eines Bewerbers wesentlich über den anerkannten Ansätzen, kann dies die Stipendienabteilung bei der Festsetzung der Stipendien angemessen berücksichtigen.
-2
 3
 
 § 7*
-
-Leistungen der Eltern G § 8
-a) Grundsatz
+Leistungen der Eltern im Allgemeinen G § 8*
 1
-Die zumutbaren jährlichen Leistungen der Eltern des Bewerbers sind in einer Tabelle1) festgesetzt.
+Die zumutbaren jährlichen Leistungen der Eltern des Bewerbers sind im
+Anhang enthalten.*
 2
 Massgebend für die zu berücksichtigenden Verhältnisse ist im Einzelfall
 die rechtskräftige Steuerveranlagung des vorletzten Jahres.
@@ -168,86 +171,106 @@ Franken in Abzug gebracht.
 6
 In Härtefällen kann der Abzug erhöht werden.
 § 8*
-
-b) Berechnung
-1. im Normalfall G § 8 Abs. 1
+Berechnung der Leistungen der Eltern G § 8 Abs. 1*
 1
-Das für die Berechnung der zumutbaren jährlichen Leistung der Eltern
-des Bewerbers anrechenbare Einkommen entspricht dem steuerbaren Einkommen zuzüglich deren Liegenschaftskosten und Vorsorgeleistungen der
-Säule 3a sowie 10% des 100'000 Franken übersteigenden Reinvermögens.
-1)
-
-BGS 419.131.
-
+Das für die Berechnung der zumutbaren jährlichen Leistungen der Eltern
+des Bewerbers anrechenbare Einkommen entspricht dem steuerbaren Einkommen zuzüglich
+a) der steuerlichen Abzüge für Liegenschaftskosten;
+b) der Beiträge an Einrichtungen der Säule 3a;
 3
 
 419.12
+c) der freiwilligen Einkäufe in die zweite Säule;
+d) 10% des 100'000 Franken übersteigenden Reinvermögens.*
+2
 Wo keine 2. Säule besteht, sind die Vorsorgeleistungen der Säule 3a nicht
 zum steuerbaren Einkommen hinzuzurechnen.
 3
-Stehen weitere Kinder in einer durch die Verordnung anerkannten Ausbildung, werden die zumutbaren Elternbeiträge im Verhältnis der Kosten
-auf diese Kinder verteilt.
-2
-
+Stehen weitere Kinder in einer durch die §§ 1 und 1 bis der Verordnung anerkannten Ausbildung oder in Brückenangeboten, werden die zumutbaren
+Elternbeiträge im Verhältnis der anrechenbaren Kosten auf diese Kinder
+verteilt.*
 § 9
-2. in guten wirtschaftlichen Verhältnissen G § 8 Abs. 2
+Eltern in guten wirtschaftlichen Verhältnissen G § 8 Abs. 2*
 1
 Bei Bewerbern, welche die Voraussetzungen von § 8 Absatz 2 des Gesetzes erfüllen, werden vom steuerbaren Einkommen der Eltern 80'000 Franken abgezogen. Der verbleibende Betrag zuzüglich 10% des 100'000 Franken übersteigenden Reinvermögens gilt als anrechenbares Einkommen für
 die Bemessung der zumutbaren Leistung der Eltern in guten wirtschaftlichen Verhältnissen.*
 2
 Als Stichtag zur Festlegung des Alters eines Bewerbers gilt der jeweilige
 Eingabetermin für das Stipendiengesuch.*
-§ 10*
-
-Eigenleistung des Bewerbers G § 8 Abs. 1
-a) mit vertraglichem Ausbildungslohn
+§ 10* Eigenleistung von Lernenden G § 8 Abs. 1*
 1
-Das Bruttoeinkommen eines Bewerbers mit vertraglichem Ausbildungslohn wird voll als Eigenleistung angerechnet. Lehrlingen wird ein Freibetrag von 1'000 Franken zugestanden.
+Lernenden wird der Ausbildungslohn gemäss Lehrvertrag als Eigenleistung angerechnet. Lernenden wird ein Freibetrag von 1'500 Franken zugestanden.*
 2
 In Härtefällen kann der Freibetrag erhöht werden.
-§ 11* b) ohne vertraglichen Ausbildungslohn
+§ 11* Eigenleistung von anderen Bewerbern G § 8 Abs. 1*
 1
-Bewerbern ohne vertraglichen Ausbildungslohn, die pro Jahr mehr als
-fünf Wochen Ferien beziehen, werden grundsätzlich folgende Beträge als
-Eigenleistung angerechnet:
+Anderen Bewerbern wird der Nettolohn als Eigenleistung angerechnet.
+Die Höhe der Anrechnung richtet sich nach dem Zeitmodell der Ausbildung
+(Vollzeit, Teilzeit, berufsbegleitend). Den Bewerbern kann ein Freibetrag
+zugestanden werden. Unabhängig vom erzielten Nettolohn wird den Bewerbern in jedem Fall eine minimale Eigenleistung angerechnet.*
+a)*
+…
+b)*
+…
+2
+Bewerbern, die eine Vollzeitausbildung absolvieren, werden die folgenden Freibeträge zugestanden:*
+a)*
+6'000 Franken;
+b)*
+1'000 pro unterhaltspflichtiges Kind.
+3
+Bewerbern, die eine Vollzeitausbildung absolvieren, werden folgende
+Beiträge als minimale Eigenleistung angerechnet:*
 a)
 1'200 Franken für Schüler der Sekundarstufe II;
 b)
 3'500 Franken für Studierende der Tertiärstufe.
-2
-Das Bruttoeinkommen, das nach Abzug des Betrages nach Absatz 1 und
-eines Freibetrages von 4'000 Franken für Ledige beziehungsweise 6'000
-Franken für Verheiratete und eingetragene Partner verbleibt, wird zusätzlich als Eigenleistung angerechnet.
+4
+Bewerbern, die eine Teilzeitausbildung absolvieren, werden die folgenden Freibeträge zugestanden:*
+a)
+1'500 bis 6'000 Franken. Der Freibetrag wird im Verhältnis zum
+Arbeitspensum berechnet;
+b)
+1'000 Franken pro unterhaltspflichtiges Kind.
+5
+Bewerbern, die eine Teilzeitausbildung absolvieren, wird als minimale
+Eigenleistung ein im Verhältnis zum zumutbaren Arbeitspensum erzielbares Einkommen angerechnet.*
+4
+
+419.12
+6
+
+Bewerbern, die eine Ausbildung berufsbegleitend absolvieren, wird kein
+Freibetrag zugestanden. Als minimale Eigenleistung wird den Bewerbern
+ein im Verhältnis zum zumutbaren Arbeitspensum erzielbares Einkommen
+im entsprechenden Fachbereich angerechnet.*
 § 12
-c) Berücksichtigung des Vermögens
+Vermögen des Bewerbers*
 1
 In jedem Fall wird das Reinvermögen des Bewerbers, soweit es 30'000
 Franken übersteigt, angerechnet und auf die voraussichtlich noch verbleibende Dauer der Ausbildung verteilt.*
 § 13*
 
-d) Berücksichtigung des Einkommens und Vermögens der Ehegatten oder des eingetragenen Partners
+Berücksichtigung von Einkommen und Vermögen des Ehegatten
+oder des eingetragenen Partners des Bewerbers*
 1
-Dem Nettoeinkommen des Bewerbers werden mit Ausnahme eines Freibetrages von 20'000 Franken auch das tatsächliche und, sofern der Bewerber verheiratet ist oder in eingetragener Partnerschaft lebt und kinderlos
-ist, das nach den Umständen mögliche Nettoeinkommen seines Ehegatten
-oder seines eingetragenen Partners angerechnet.
+Ist der Bewerber verheiratet oder lebt er in eingetragener Partnerschaft,
+wird das Nettoeinkommen des Ehegatten oder des eingetragenen Partners
+mit Ausnahme eines Freibetrages von 20'000 Franken angerechnet.*
+1bis
+Ist der verheiratete oder in eingetragener Partnerschaft lebende Bewerber kinderlos, wird das nach den Umständen mögliche Nettoeinkommen
+des Ehegatten oder des eingetragenen Partners angerechnet.*
 2
-Das 50'000 Franken übersteigende Reinvermögen des Ehegatten oder seines eingetragenen Partners wird im Umfang von 10% berücksichtigt.
-
-4
-
-419.12
+Das 50'000 Franken übersteigende Reinvermögen des Ehegatten oder des
+eingetragenen Partners wird im Umfang von 10% berücksichtigt.*
 § 14* Beiträge Dritter G § 8 Abs. 1
 1
 Beiträge Dritter an die Ausbildungs- und Lebenshaltungskosten werden
-zum massgebenden Einkommen des Bewerbers hinzugerechnet.
+zum massgebenden Einkommen des Bewerbers hinzugerechnet. In Härtefällen kann der zu berücksichtigende Betrag reduziert werden.*
 2
-Zu zwei Dritteln zu berücksichtigen sind bei volljährigen Bewerbern
-ebenfalls Alimente und staatliche Beiträge aufgrund anderer gesetzlicher
-Bestimmungen. In Härtefällen kann der zu berücksichtigende Betrag reduziert werden.
+…*
 3
-Stipendien Dritter, insbesondere auch Stipendien von Einwohner- oder
-Bürgergemeinden, sind in vollem Umfang anzurechnen, sofern sie nicht
-dazu dienen, einen Härtefall zu mildern.
+…*
 § 15
 Veränderte Verhältnisse
 1
@@ -267,6 +290,9 @@ Um festzustellen, ob das Mindeststipendium nach § 9 Absatz 3 des Gesetzes errei
 weniger als einem Jahr Dauer festgesetzt wird, auf ein Jahresstipendium
 umgerechnet.
 
+5
+
+419.12
 3. Darlehen
 § 18
 Voraussetzung der Darlehensgewährung G § 7 Abs. 2
@@ -285,10 +311,6 @@ Bemessung
 1
 Die Höhe der Darlehen bemisst sich nach den vom Bewerber tatsächlich
 ausgewiesenen Ausbildungskosten und dessen wirtschaftlichen Verhältnissen.
-
-5
-
-419.12
 § 20
 Auszahlung und Sicherstellung
 1
@@ -301,11 +323,9 @@ Die Stipendienabteilung kann von den Darlehensnehmern für die empfangenen Darle
 Verzinsung und Rückzahlung
 1
 Soweit Darlehen zu verzinsen sind, ist dafür der durchschnittliche auf
-1/4% gerundete Zinsfuss für Althypotheken im 1. Rang der Kantonalbanken gemäss dem Bulletin der Schweizerischen Nationalbank jeweiliger
-Stand November des Vorjahres massgebend.*
+1/4% aufgerundete Zinsfuss für Hypotheken mit variabler Verzinsung gemäss der publizierten Zinssätze für Neugeschäfte der Schweizerischen Nationalbank massgebend, jeweiliger Stand Oktober des Vorjahres.*
 2
-Sie sind innert acht Jahren nach Abschluss der Ausbildung nach einem
-zusammen mit der Stipendienabteilung erstellten Plan zurückzuzahlen.
+Sie sind innert acht Jahren nach Abschluss der Ausbildung nach einem zusammen mit der Stipendienabteilung erstellten Plan zurückzuzahlen.
 
 4. Rückerstattung
 § 22
@@ -320,7 +340,11 @@ Ausbildungsbeiträge, die wegen eines selbstverschuldeten vorzeitigen
 Abbruchs der Ausbildung zurückzuerstatten sind, müssen grundsätzlich bis
 spätestens drei Jahre nach dem Abbruch der Ausbildung zurückbezahlt
 werden.
+6
+
+419.12
 2
+
 Trifft die dreijährige Rückzahlungspflicht den Beitragsempfänger hart, so
 setzt die Stipendienabteilung einen davon abweichenden Rückzahlungsmodus fest, der sich nach den wirtschaftlichen Verhältnissen des Betroffenen richtet.
 § 24
@@ -337,19 +361,13 @@ Ausbildungsbeiträge werden nur Bewerbern gewährt, die innerhalb der
 Fristen nach § 29 ein vollständig und wahrheitsgetreu ausgefülltes Gesuchsformular zusammen mit den erforderlichen Unterlagen einreichen.
 2
 Die Beschaffung der Unterlagen ist grundsätzlich Sache des Bewerbers.
-
-6
-
-419.12
 § 26* Gesuchsformulare
 1
 Bewerber haben ihr Gesuch mittels der vorgesehenen Formulare einzureichen.
 2
 Die Formulare können bei der Stipendienabteilung und bei den Schulleitungen der kantonalen Schulen bezogen werden.
 § 27
-
-Gesuche
-a) Inhalt
+Gesuche*
 1
 Gesuche um Ausbildungsbeiträge sind jeweils für ein Jahr einzureichen.
 Sie haben Aufschluss zu geben über
@@ -377,6 +395,9 @@ Die Stipendienabteilung ist befugt, zusätzliche Unterlagen zu verlangen
 und Auskünfte einzuholen.
 3
 Auf Gesuche, die nicht alle verlangten Angaben und Unterlagen enthalten, wird nicht eingetreten.
+7
+
+419.12
 § 29* Eingabefristen
 1
 Gesuche um Ausbildungsbeiträge sind bei der Stipendienabteilung einzureichen:
@@ -393,16 +414,11 @@ zeitlichen Verspätung gekürzt, soweit der Bewerber keine ernsthaften Entschuld
 1
 Die Schulleitungen der kantonalen Schulen sind verpflichtet, der Stipendienabteilung nach deren Anweisungen die Änderungen nach § 10 Absatz 1
 des Gesetzes zu melden.
-
-7
-
-419.12
 § 31* Auszahlung von Stipendien
 1
 Das Amt für Finanzen bezahlt Stipendien auf Anweisung der Stipendienabteilung aus.
 2
-Stipendien werden in zwei gleichen Raten, für Berufsschüler auf einmal
-ausbezahlt.
+Stipendien werden in zwei gleichen Raten, in besonderen Fällen auf einmal ausbezahlt.*
 3
 Vor Bezug der zweiten Rate ist der Stipendienabteilung eine Bescheinigung über den Besuch der Ausbildungsstätte (Immatrikulationsbestätigung
 oder gleichwertiger Ausweis) zu unterbreiten.
@@ -428,6 +444,10 @@ Stipendien Dritter werden erst ab 1. Januar 1987 zum massgebenden Einkommen des 
 1
 Die Ausbildungsbeiträge im Schuljahr 1988/1989 werden für die Bezüger,
 die ein Langschuljahr absolvieren, auf 130% des Jahresbetrages festgesetzt.
+
+8
+
+419.12
 § 34ter* Übergangsregelung und Überbrückung der Bemessungslücke
 1
 Für das Kalenderjahr 2000 ist für die zu berücksichtigenden Verhältnisse
@@ -440,22 +460,18 @@ Aufhebung bisheriger Vorschriften
 Mit dem Inkrafttreten dieser Verordnung werden alle damit in Widerspruch stehenden Erlasse aufgehoben, insbesondere die Vollzugsverordnung zum Gesetz über Ausbildungsbeiträge (Stipendienverordnung) vom
 11. September 19731), die dazugehörenden Tabellen vom 1. Oktober 1979 2)
 und der Regierungsratsbeschluss vom 26. Januar 1972 3).
+§ 36
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. August 1985 in Kraft.
 
 1)
 2)
 3)
 
-8
-
 GS 86, 215.
 In der amtlichen Sammlung nicht publiziert.
 In der amtlichen Sammlung nicht publiziert.
-
-419.12
-§ 36
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. August 1985 in Kraft.
 
 9
 
@@ -494,8 +510,10 @@ Beschluss
 03.09.2012
 03.09.2012
 03.09.2012
-
-10
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
 
 Inkrafttreten
 03.07.1986
@@ -530,6 +548,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 § 9 Abs. 1
@@ -564,6 +586,48 @@ Element
 § 4 Abs. 4
 § 4 Abs. 5
 § 20 Abs. 1
+§ 1bis Abs. 3
+§ 4 Abs. 5
+§ 5 Abs. 2
+§7
+
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+
+§ 7 Abs. 1
+§8
+
+02.05.2017
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+
+§ 8 Abs. 1
+§ 8 Abs. 3
+§9
+
+02.05.2017
+
+01.08.2017
+
+§ 10
+
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+
+§ 10 Abs. 1
+§ 11
+
+10
 
 Änderung
 geändert
@@ -598,6 +662,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
 
 GS Fundstelle
 GS 2012, 55
@@ -605,151 +686,620 @@ GS 2012, 55
 GS 2012, 55
 GS 2012, 55
 GS 2012, 55
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+
+419.12
+Beschluss
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+
+Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+02.05.2017
+
+01.08.2017
+
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+
+Element
+§ 11 Abs. 1
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 2
+§ 11 Abs. 2, a)
+§ 11 Abs. 2, b)
+§ 11 Abs. 3
+§ 11 Abs. 4
+§ 11 Abs. 5
+§ 11 Abs. 6
+§ 12
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+§ 13
+Sachüberschrift
+geändert
+§ 13 Abs. 1
+geändert
+§ 13 Abs. 1bis
+eingefügt
+§ 13 Abs. 2
+geändert
+§ 14 Abs. 1
+geändert
+§ 14 Abs. 2
+aufgehoben
+§ 14 Abs. 3
+aufgehoben
+§ 21 Abs. 1
+geändert
+§ 27
+Sachüberschrift
+geändert
+§ 31 Abs. 2
+geändert
+Anhang 419.12 eingefügt
+
+GS Fundstelle
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+
+11
 
 419.12
 * Änderungstabelle - Nach Artikel
 Element
 §1
 § 1bis
+§ 1bis Abs. 3
 § 1ter
 § 4 Abs. 1
 § 4 Abs. 2
 § 4 Abs. 4
 § 4 Abs. 5
+§ 4 Abs. 5
+§ 5 Abs. 2
 § 6 Abs. 1, a)
 § 6 Abs. 1, b)
 § 6 Abs. 1, d)
 § 6 Abs. 2
 §7
-§8
-§ 9 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 10
-§ 11
-§ 12 Abs. 1
-§ 13
-§ 14
-§ 18 Abs. 2
-§ 20 Abs. 1
-§ 21 Abs. 1
-§ 26
-§ 27 Abs. 1, e)
-§ 28
-§ 29
-§ 30
-§ 31
-§ 34bis
-§ 34ter
+§7
 
 Beschluss
 01.07.2008
 01.07.2008
+02.05.2017
 01.07.2008
 03.09.2012
 03.09.2012
 03.09.2012
 03.09.2012
+02.05.2017
+02.05.2017
 09.07.1991
 09.07.1991
 01.07.2008
 01.07.2008
 19.06.2000
-19.06.2000
-01.07.1986
-01.07.2008
-01.07.1986
-13.12.1988
-01.07.2008
-01.07.1986
-21.11.2006
-13.12.1988
-21.11.2006
-03.09.2012
-12.09.1995
-01.07.2008
-21.11.2006
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
-29.03.1988
-19.06.2000
+02.05.2017
 
 Inkrafttreten
 01.08.2008
 01.08.2008
+01.08.2017
 01.08.2008
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2017
+01.08.2017
 01.08.1991
 01.08.1991
 01.08.2008
 01.08.2008
 01.08.2000
+01.08.2017
+
+§ 7 Abs. 1
+§8
+§8
+
+02.05.2017
+19.06.2000
+02.05.2017
+
+01.08.2017
 01.08.2000
+01.08.2017
+
+§ 8 Abs. 1
+§ 8 Abs. 3
+§9
+
+02.05.2017
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+
+§ 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 10
+§ 10
+
+01.07.1986
+01.07.2008
+01.07.1986
+13.12.1988
+02.05.2017
+
 03.07.1986
 01.08.2008
 03.07.1986
 01.08.1988
+01.08.2017
+
+§ 10 Abs. 1
+§ 11
+§ 11
+
+02.05.2017
+01.07.2008
+02.05.2017
+
+01.08.2017
 01.08.2008
+01.08.2017
+
+§ 11 Abs. 1
+§ 11 Abs. 1, a)
+§ 11 Abs. 1, b)
+§ 11 Abs. 2
+§ 11 Abs. 2, a)
+§ 11 Abs. 2, b)
+§ 11 Abs. 3
+§ 11 Abs. 4
+§ 11 Abs. 5
+§ 11 Abs. 6
+§ 12
+
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+02.05.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+
+§ 12 Abs. 1
+§ 13
+
+01.07.1986
+21.11.2006
+
 03.07.1986
 01.01.2007
-01.08.1988
-01.01.2007
-01.01.2013
-01.01.1996
-01.08.2008
-01.01.2007
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.06.1988
-01.08.2000
+
+12
 
 Änderung
 totalrevidiert
 eingefügt
 eingefügt
-geändert
-geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
-totalrevidiert
-totalrevidiert
 geändert
 geändert
 geändert
+aufgehoben
 totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
+Sachüberschrift
 geändert
 geändert
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
+
+GS Fundstelle
+GS 2017, 15
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+-
+
+419.12
+Element
+§ 13
+
+Beschluss
+02.05.2017
+
+Inkrafttreten
+01.08.2017
+
+§ 13 Abs. 1
+§ 13 Abs. 1bis
+§ 13 Abs. 2
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 18 Abs. 2
+§ 20 Abs. 1
+§ 21 Abs. 1
+§ 21 Abs. 1
+§ 26
+§ 27
+
+02.05.2017
+02.05.2017
+02.05.2017
+13.12.1988
+02.05.2017
+02.05.2017
+02.05.2017
+21.11.2006
+03.09.2012
+12.09.1995
+02.05.2017
+01.07.2008
+02.05.2017
+
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.1988
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2007
+01.01.2013
+01.01.1996
+01.08.2017
+01.08.2008
+01.08.2017
+
+§ 27 Abs. 1, e)
+§ 28
+§ 29
+§ 30
+§ 31
+§ 31 Abs. 2
+§ 34bis
+§ 34ter
+Anhang 419.12
+
+21.11.2006
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2008
+02.05.2017
+29.03.1988
+19.06.2000
+02.05.2017
+
+01.01.2007
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2017
+01.06.1988
+01.08.2000
+01.08.2017
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
 geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
 GS 2012, 55
-GS 2012, 55
-GS 2012, 55
-GS 2012, 55
-GS 2012, 55
--
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
+GS 2017, 15
 
-11
+13
+
+419.12
+Anhang I1)
+Zumutbare jährliche Leistungen der Eltern
+(§ 7 Abs. 1 Stipendienverordnung)
+Anrechenbares
+Einkommen (*)
+40‘000
+41‘000
+42‘000
+43‘000
+44‘000
+
+Zumutbare
+jährliche
+Leistungen
+800
+1‘100
+1‘400
+1‘700
+2‘000
+
+Anrechenbares
+Einkommen (*)
+60‘000
+61‘000
+62‘000
+63‘000
+64‘000
+
+Zumutbare
+jährliche
+Leistungen
+8‘300
+8‘800
+9‘300
+9‘800
+10‘300
+
+45‘000
+46‘000
+47‘000
+48‘000
+49‘000
+
+2‘300
+2‘650
+3‘000
+3‘350
+3‘700
+
+65‘000
+66‘000
+67‘000
+68‘000
+69‘000
+
+10‘800
+11‘350
+11‘900
+12‘450
+13‘000
+
+50‘000
+51‘000
+52‘000
+53‘000
+54‘000
+
+4‘050
+4‘450
+4‘850
+5‘250
+5‘650
+
+70‘000
+71‘000
+72‘000
+73‘000
+74‘000
+
+13‘550
+14‘150
+14‘750
+15‘350
+15‘950
+
+55‘000
+56‘000
+57‘000
+58‘000
+59‘000
+
+6‘050
+6‘500
+6‘950
+7‘400
+7‘850
+
+(**)
+
+(*) Das anrechenbare Einkommen wird auf die nächsten 1‘000 Franken
+auf- oder abgerundet.
+(**) Je weitere 1‘000 Franken anrechenbares Einkommen erhöht sich die
+zumutbare jährliche Leistung der Eltern um 650 Franken.
+In Härtefällen kann von dieser Tabelle abgewichen werden.
+1
+
+) Fassung vom 2. Mai 2017.
+
+1
