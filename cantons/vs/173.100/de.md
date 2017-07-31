@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.100"
 title: "Organisationsreglement der Walliser Gerichte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/98665/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/250368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19319"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Organisationsreglement der Walliser Gerichte
 (ORG)
-vom 21.12.2010 (Stand 01.01.2011)
+vom 21.12.2010 (Stand 01.08.2017)
 
 Das Kantonsgericht
 eingesehen den Artikel 2 des Gesetzes über die Organisation der Räte und
@@ -68,12 +68,12 @@ Der Ernennung geht grundsätzlich eine öffentliche Ausschreibung der zu
 besetzenden Stelle mindestens im offiziellen kantonalen Publikationsorgan
 voraus. Bei Veränderung des Beschäftigungsgrades oder für Anstellungen
 von kurzer Dauer kann von einer öffentlichen Ausschreibung abgesehen
-werden. Befriedigt das Ausschreibungsergebnis nicht, kann von einer Ernennung Umgang genommen oder der Posten auf dem Berufungsweg besetzt werden.
+werden. Befriedigt das Ausschreibungsergebnis nicht, kann von einer Ernennung Umgang genommen oder der Posten auf dem Berufungsweg besetzt
+werden.
 2
 
-Bei der Ernennung der Gerichtsschreiber sowie des administrativen Personals der erstinstanzlichen Gerichte hat der Doyen ein Vorschlagsrecht.
-Der Vorschlag ist schriftlich zu begründen. Er bindet das Kantonsgericht
-nicht.
+Bei der Ernennung der Gerichtsschreiber sowie des administrativen Personals der erstinstanzlichen Gerichte hat der Doyen ein Vorschlagsrecht. Der
+Vorschlag ist schriftlich zu begründen. Er bindet das Kantonsgericht nicht.
 3
 
 Die Ernennung von Richtern und Gerichtsschreibern wird im kantonalen
@@ -95,8 +95,9 @@ Alle ernannten Personen werden jeweils auf den 1. Januar, welcher der
 Wiederwahl des Kantonsgerichts folgt, für die Dauer von vier Jahren wiederernannt, sofern keine Gründe für eine Nichtwiederernennung vorliegen.
 1
 
-Nichtwiederernennungen werden der betroffenen Person sechs Monate
-im Voraus schriftlich und begründet eröffnet. Vorgängig erhält sie Gelegenheit zur Stellungnahme.
+Nichtwiederernennungen werden der betroffenen Person sechs Monate im
+Voraus schriftlich und begründet eröffnet. Vorgängig erhält sie Gelegenheit
+zur Stellungnahme.
 2
 
 Art. 4
@@ -107,7 +108,8 @@ Die Vereidigung der Richter sowie aller Gerichtsschreiber wird nach der
 Wahl und nach jeder Wiederernennung durch das Kantonsgericht vorgenommen. Die Gerichtsschreiber ad hoc werden vom Doyen oder vom Präsidenten des Kantonsgerichts vereidigt.
 1
 
-Der Doyen oder der Generalsekretär informiert das administrative Personal über die Geheimhaltungspflicht bei Amtsantritt.
+Der Doyen oder der Generalsekretär informiert das administrative Personal
+über die Geheimhaltungspflicht bei Amtsantritt.
 2
 
 2
@@ -131,8 +133,7 @@ Der Gerichtsschreiber nimmt die in der Gesetzgebung und in seinem
 Pflichtenheft vorgesehenen Aufgaben wahr.
 1
 
-Für die Gerichtsschreiber und das administrative Personal sind die kantonalen Bestimmungen über das Personal des Staates Wallis sinngemäss
-anwendbar.
+Für die Gerichtsschreiber und das administrative Personal sind die kantonalen Bestimmungen über das Personal des Staates Wallis sinngemäss anwendbar.
 2
 
 Art. 7
@@ -155,7 +156,8 @@ Die Protokollierung aller Instruktionshandlungen wird unter der Verantwortung de
 1
 
 Ton- und Textwiedergabegeräte können verwendet werden, wenn sichergestellt wird, dass die Aussage einer Person nachträglich schriftlich als die
-ihre anerkannt wird. Der Originalträger ist bis zum Abschluss des Verfahrens im Dossier aufzubewahren.
+ihre anerkannt wird. Der Originalträger ist bis zum Abschluss des Verfahrens
+im Dossier aufzubewahren.
 2
 
 Art. 9
@@ -180,10 +182,9 @@ Kollegialgerichte müssen für den Entscheid vollzählig sein. Bei der Urteilsf�
 Das Präsidium bezeichnet den Referenten und entscheidet über den Beizug des Gerichtsschreibers.
 4
 
-Der Referent stellt mindestens drei Tage vor der Verhandlung den anderen Gerichtsmitgliedern einen schriftlichen Bericht zur Verfügung. Er enthält
-die tatsächlichen Verhältnisse, soweit sie erheblich sind, eine gedrängte
-Darstellung des bisherigen Verfahrens, die rechtliche Würdigung und den
-Antrag.
+Der Referent stellt mindestens drei Tage vor der Verhandlung den anderen
+Gerichtsmitgliedern einen schriftlichen Bericht zur Verfügung. Er enthält die
+tatsächlichen Verhältnisse, soweit sie erheblich sind, eine gedrängte Darstellung des bisherigen Verfahrens, die rechtliche Würdigung und den Antrag.
 5
 
 Art. 10
@@ -219,8 +220,7 @@ Mit Ausnahme der Kreisgerichte wird jede richterliche Behörde erster Instanz ad
 4
 
 173.100
-Der Doyen wird nach erfolgter interner Ausschreibung für die Dauer der
-Legislaturperiode oder bis zu deren Ende durch das Kantonsgericht ernannt.
+Der Doyen wird nach erfolgter interner Ausschreibung für die Dauer der Legislaturperiode oder bis zu deren Ende durch das Kantonsgericht ernannt.
 2
 
 3
@@ -273,11 +273,11 @@ Pflichten eines ordentlichen Richters durch.
 2
 
 Der Richter-Stellvertreter nimmt die Einvernahmen oder Anhörungen in
-den gleichen Räumlichkeiten vor, wie der ordentliche Richter. Er kann für
-Instruktionshandlungen Dritte nur mit der vorgängigen Erlaubnis des Präsidiums des Kantonsgerichts beiziehen.
+den gleichen Räumlichkeiten vor, wie der ordentliche Richter. Er kann für Instruktionshandlungen Dritte nur mit der vorgängigen Erlaubnis des Präsidiums des Kantonsgerichts beiziehen.
 3
 
-Der Doyen gibt im jährlichen Bericht dem Kantonsgericht über die Tätigkeit der Richter-Stellvertreter Auskunft.
+Der Doyen gibt im jährlichen Bericht dem Kantonsgericht über die Tätigkeit
+der Richter-Stellvertreter Auskunft.
 4
 
 5
@@ -294,9 +294,9 @@ Art. 16
 
 Stellvertretungen
 
-Auf Ersuchen eines erstinstanzlichen Gerichts, aber auch von Amtes wegen, kann das Kantonsgericht einen erstinstanzlichen Magistraten durch
-den Gerichtsschreiber ersetzen. Diese Massnahme kann für ein konkretes
-Dossier, für bestimmte typisierte Rechtsfälle oder generell nach dem konkreten Bedarf vorgenommen werden.
+Auf Ersuchen eines erstinstanzlichen Gerichts, aber auch von Amtes wegen, kann das Kantonsgericht einen erstinstanzlichen Magistraten durch den
+Gerichtsschreiber ersetzen. Diese Massnahme kann für ein konkretes Dossier, für bestimmte typisierte Rechtsfälle oder generell nach dem konkreten
+Bedarf vorgenommen werden.
 1
 
 Das Kantonsgericht kann erstinstanzliche Richter und Gerichtsschreiber
@@ -307,8 +307,7 @@ kann aus Gründen der Sprache oder der besseren Arbeitsteilung, vorübergehend o
 2
 
 Das Kantonsgericht kann weitere Fälle von Stellvertretungen ad hoc regeln. Dabei kann es ausnahmsweise Personen ausserhalb der Gerichte mit
-der richterlichen Behandlung eines Falles betreuen. In diesem Fall muss
-diese Person den Anforderungen an die Wählbarkeit für diese Funktion genügen.
+der richterlichen Behandlung eines Falles betreuen. In diesem Fall muss diese Person den Anforderungen an die Wählbarkeit für diese Funktion genügen.
 3
 
 4
@@ -352,8 +351,8 @@ traktandierende Gegenstände vorschlagen.
 2
 
 Das Gesamtgericht ist beschlussfähig, wenn mindestens sechs Mitglieder
-anwesend sind. Die Beschlüsse werden in der Regel mit offener Stimmabgabe und mit der absoluten Mehrheit gefasst. Wenn mindestens drei Mitglieder es verlangen, erfolgt die Abstimmung geheim. Der Vorsitzende
-stimmt ebenfalls und hat bei Stimmengleichheit den Stichentscheid.
+anwesend sind. Die Beschlüsse werden in der Regel mit offener Stimmabgabe und mit der absoluten Mehrheit gefasst. Wenn mindestens drei Mitglieder es verlangen, erfolgt die Abstimmung geheim. Der Vorsitzende stimmt
+ebenfalls und hat bei Stimmengleichheit den Stichentscheid.
 3
 
 Bei Wahlen findet, sofern niemand im ersten Umgang das absolute Mehr
@@ -393,7 +392,9 @@ dieses Reglements geregelt.
 4
 
 Kompetenzkonflikte unter den Abteilungen und Differenzen in der Rechtsprechung zwischen einzelnen Abteilungen werden durch die betroffenen
-Abteilungen in einer gemeinsamen Beratung unter Leitung des amtsältesten Richters entschieden. Dieser bestimmt das rapportierende Mitglied. Findet sich keine Mehrheit, entscheidet das Gesamtgericht.
+Abteilungen in einer gemeinsamen Beratung unter Leitung des amtsältesten
+Richters entschieden. Dieser bestimmt das rapportierende Mitglied. Findet
+sich keine Mehrheit, entscheidet das Gesamtgericht.
 5
 
 3.3 Führung und Verwaltung
@@ -401,10 +402,9 @@ Art. 21
 
 Allgemeines
 
-Führung und Verwaltung der Walliser Gerichte werden, soweit diese in
-den Kompetenzbereich des Kantonsgerichts fallen, durch das Gesamtgericht, die Verwaltungskommission, das Präsidium oder den Generalsekretär
-wahrgenommen. Die interne Kompetenzzuteilung richtet sich nach den
-nachfolgenden Bestimmungen.
+Führung und Verwaltung der Walliser Gerichte werden, soweit diese in den
+Kompetenzbereich des Kantonsgerichts fallen, durch das Gesamtgericht, die
+Verwaltungskommission, das Präsidium oder den Generalsekretär wahrgenommen. Die interne Kompetenzzuteilung richtet sich nach den nachfolgenden Bestimmungen.
 1
 
 Art. 22
@@ -432,8 +432,7 @@ h)
 i)
 
 ernennt die erstinstanzlichen Richter sowie die Gerichtsschreiber beider Instanzen;
-bestimmt die Gerichtshöfe sowie Delegationen und teilt die Richter
-zu;
+bestimmt die Gerichtshöfe sowie Delegationen und teilt die Richter zu;
 bestellt die Verwaltungskommission und ernennt den Generalsekretär
 sowie dessen Stellvertreter;
 beschliesst den jährlichen Bericht über die Rechtspflege zu Handen
@@ -457,6 +456,8 @@ Vertreter der erstinstanzlichen Richter beigezogen werden, wenn der Entscheid di
 Art. 24
 1
 
+Verwaltungskommission, Befugnisse
+
 Die Verwaltungskommission:
 
 a)
@@ -466,15 +467,15 @@ d)
 e)
 f)
 
-Verwaltungskommission, Befugnisse
-
 ist Konsultativorgan des Präsidenten und überwacht die Gerichtsverwaltung;
 schlägt dem Gesamtgericht die diesem zustehenden Ernennungen
 vor;
-trifft die Personalentscheide, die nicht dem Gesamtgericht vorbehalten sind;
+trifft die Personalentscheide, die nicht dem Gesamtgericht vorbehalten
+sind;
 übt die dem Kantonsgericht obliegenden aufsichtsrechtlichen Befugnisse aus;
 erlässt Weisungen zur Führung der Prozessakten und andere allgemeine Anordnungen zur Geschäftsführung;
 stellt dem Gesamtgericht Antrag zum Voranschlag;
+
 9
 
 173.100
@@ -564,7 +565,8 @@ m)
 
 ist Vorgesetzter des administrativen Personals und leitet die
 administrativen Dienste;
-stellt den internen Informationsdienst sicher und koordiniert die externe Kommunikation;
+stellt den internen Informationsdienst sicher und koordiniert die externe
+Kommunikation;
 organisiert den Geschäftsverkehr mit Dritten;
 sorgt für das Personalwesen an den Gerichten;
 ist verantwortlich für die Informatik des Kantonsgerichts und der erstinstanzlichen Gerichte;
@@ -576,12 +578,12 @@ unterstützt den Präsidenten bei der Erfüllung der präsidialen Aufgaben;
 organisiert die Weiterbildungsveranstaltungen und andere Anlässe für
 die Gerichte;
 er übernimmt die Aufgaben, die ihm die Verwaltungskommission überträgt;
-er berät die erstinstanzlichen Gerichte in der Erfüllung der
-administrativen Aufgaben, die diesen anfallen und koordiniert diese;
+er berät die erstinstanzlichen Gerichte in der Erfüllung der administrativen Aufgaben, die diesen anfallen und koordiniert diese;
 er stellt die Verbindung zur kantonalen Verwaltung sicher.
 
-Der Generalsekretär nimmt an den Sitzungen des Gesamtgerichts und
-der Verwaltungskommission mit beratender Stimme teil und ist verantwortlich für das Protokoll.
+Der Generalsekretär nimmt an den Sitzungen des Gesamtgerichts und der
+Verwaltungskommission mit beratender Stimme teil und ist verantwortlich für
+das Protokoll.
 2
 
 11
@@ -596,8 +598,7 @@ Das Kantonsgericht und die erstinstanzlichen Gerichte werden nach aussen und geg
 Kantonsgerichts vertreten. Es hält sich dabei an die Meinung des Gesamtgerichts.
 1
 
-Bei Fragen von allgemeiner Bedeutung holt das Kantonsgericht die Meinung der Konferenz der erstinstanzlichen richterlichen Behörden ein und
-berücksichtigt sie bei seinen Entscheiden angemessen.
+Bei Fragen von allgemeiner Bedeutung holt das Kantonsgericht die Meinung der Konferenz der erstinstanzlichen richterlichen Behörden ein und berücksichtigt sie bei seinen Entscheiden angemessen.
 2
 
 Interveniert die Justizkommission bei einem Richter oder einem erstinstanzlichen Gericht, orientiert der betroffene Richter oder der Doyen unverzüglich das Kantonsgericht.
@@ -611,7 +612,7 @@ Richter legen durch ihr Verhalten ein hohes Mass an Unabhängigkeit und
 Glaubwürdigkeit an den Tag.
 1
 
-Sie vermeiden jeden Missbrauch ihrer Stellung für eigene oder für Interes sen von ihnen nahestehenden Personen.
+Sie vermeiden jeden Missbrauch ihrer Stellung für eigene oder für Interessen von ihnen nahestehenden Personen.
 2
 
 Sie dürfen insbesondere in ihrer Funktion als Richter keine nicht gebührenden Vorteile für sich oder ihnen nahestehende Personen annehmen.
@@ -621,7 +622,8 @@ Art. 30
 
 Medien und Kommunikation
 
-Die Orientierung der Öffentlichkeit erfolgt in der Regel durch die öffentliche Gerichtsverhandlung und die öffentliche Urteilsverkündung.
+Die Orientierung der Öffentlichkeit erfolgt in der Regel durch die öffentliche
+Gerichtsverhandlung und die öffentliche Urteilsverkündung.
 1
 
 Wenn es die besonderen Umstände eines Verfahrens erfordern, kann der
@@ -684,10 +686,7 @@ Art. 33
 
 Rechtsauskünfte
 
-Richter sowie Gerichtsschreiber und administrative Mitarbeiter erteilen
-weder mündlich noch schriftlich Rechtsauskünfte oder Rechtsberatungen,
-soweit die Frage Gegenstand eines Verfahrens vor dem Gericht bilden
-kann.
+Richter sowie Gerichtsschreiber und administrative Mitarbeiter erteilen weder mündlich noch schriftlich Rechtsauskünfte oder Rechtsberatungen, soweit die Frage Gegenstand eines Verfahrens vor dem Gericht bilden kann.
 1
 
 Art. 34
@@ -719,16 +718,15 @@ Richter, Richter-Stellvertreter und Ersatzmitglieder.
 1
 
 Sie wird durch das Kantonsgericht einberufen, findet im Monat Dezember
-statt und dient der Weiterbildung. Im Übrigen bietet sie allen Gerichtsbehör den des Kantons die Möglichkeit, gemeinsam die Probleme der Justiz zu
-besprechen.
+statt und dient der Weiterbildung. Im Übrigen bietet sie allen Gerichtsbehörden des Kantons die Möglichkeit, gemeinsam die Probleme der Justiz zu besprechen.
 2
 
 Art. 36
 
 Konferenz der erstinstanzlichen richterlichen Behörden
 
-Die Konferenz der erstinstanzlichen richterlichen Behörden umfasst die
-Bezirks-, Zwangsmassnahmen- sowie Straf- und Massnahmenvollzugsrichter und Jugendrichter.
+Die Konferenz der erstinstanzlichen richterlichen Behörden umfasst die Bezirks-, Zwangsmassnahmen- sowie Straf- und Massnahmenvollzugsrichter
+und Jugendrichter.
 1
 
 2
@@ -736,15 +734,17 @@ Bezirks-, Zwangsmassnahmen- sowie Straf- und Massnahmenvollzugsrichter und Jugen
 Die Konferenz konstituiert sich gemäss ihren Statuten.
 
 Sie hat insbesondere zum Ziel, die Qualität und Effizienz der erstinstanzlichen Gerichte zu erhalten und zu verbessern, eine Harmonisierung der
-Rechtsprechung auf dieser Stufe zu erreichen und bei Gesetzesänderungen oder Änderungen der gerichtlichen Organisation die Meinungsbildung
-der erstinstanzlichen Richter zuhanden des Kantonsgerichts sicherzustellen.
+Rechtsprechung auf dieser Stufe zu erreichen und bei Gesetzesänderungen
+oder Änderungen der gerichtlichen Organisation die Meinungsbildung der
+erstinstanzlichen Richter zuhanden des Kantonsgerichts sicherzustellen.
 3
 
-Die Konferenz bemüht sich im Rahmen der bestehenden Strukturen um
-die Weiterbildung ihrer Mitglieder.
+Die Konferenz bemüht sich im Rahmen der bestehenden Strukturen um die
+Weiterbildung ihrer Mitglieder.
 4
 
-6 Nebenamtliche Tätigkeiten der Magistraten
+6 Interessenbindungen und nebenamtliche Tätigkeiten der
+Magistraten *
 Art. 37
 
 Grundsatz
@@ -756,13 +756,43 @@ Justizbehörden widmen ihre gesamte Arbeitskraft der mit dem Amt verbundenen Tä
 14
 
 173.100
+Art. 37a * Register der Interessenbindungen
+Das Register der Interessenbindungen der Richter der Walliser Gerichte
+umfasst:
+1
+
+a)
+
+b)
+
+c)
+2
+
+ihren Zugehörigkeit zu Führungs- und Aufsichtsgremien von Körperschaften, Unternehmen, Anstalten oder Stiftungen des privaten und
+des öffentlichen Rechts;
+die Funktionen, die sie in Kommissionen oder anderen Organen der
+Eidgenossenschaft, eines Kantons, einer Gemeinde oder im Rahmen
+einer interkantonalen oder interkommunalen Zusammenarbeit ausüben;
+jegliche Nebenbeschäftigungen.
+
+Allfällige Änderungen sind bei deren Eintreten bekannt zu geben.
+
+Mit der Unterschrift auf dem Formular der Interessenbindungen bestätigen
+die Richter alle ihre Interessenbindungen bekannt gegeben zu haben. Die
+Verwaltungskommission entscheidet in Zweifelsfällen über die gemeldeten
+Interessenbindungen.
+3
+
+Das Register wird auf der offiziellen Seite des Walliser Kantonsgerichts publiziert.
+4
+
 Art. 38
 
 Bewilligungspflicht
 
 Die Übernahme eines Mandates als Schiedsrichter, Gutachter oder
-Rechtsberater sowie die Übernahme einer anderen aufwändigen oder Erwerbszwecken dienenden Nebenbeschäftigung durch einen Magistraten
-der Justiz bedarf einer Bewilligung.
+Rechtsberater sowie die Übernahme einer anderen aufwändigen oder Erwerbszwecken dienenden Nebenbeschäftigung durch einen Magistraten der
+Justiz bedarf einer Bewilligung.
 1
 
 2
@@ -777,19 +807,23 @@ Art und Bedeutung den Beizug eines Magistraten rechtfertigen;
 die Ausübung des Mandats oder der Nebenbeschäftigung das Ansehen und die Unabhängigkeit der Walliser Justiz nicht beeinträchtigt;
 der Magistrat in zeitlicher Hinsicht nicht an der uneingeschränkten Erfüllung der Amtspflichten gehindert wird.
 
-Es darf kein Mandat zur ständigen Beratung einer öffentlichen Körperschaft oder einer privaten Unternehmung bewilligt werden.
+Es darf kein Mandat zur ständigen Beratung einer öffentlichen Körperschaft
+oder einer privaten Unternehmung bewilligt werden.
 3
 
 Keiner Bewilligung bedürfen die Publikation von Büchern oder Beiträgen
 und die Teilnahme an Kongressen in der Schweiz oder im Ausland.
 4
 
+15
+
+173.100
 Art. 39
 
 Schiedsgerichte, Rechtsberatung, Gutachtertätigkeit
 
-Ein Schiedsgerichtsmandat wird in der Regel nur bewilligt, wenn das Präsidium übernommen wird, ein Einzelschiedsgericht in Frage steht oder
-wenn das Schiedsgericht ausschliesslich aus Magistraten zusammengesetzt ist.
+Ein Schiedsgerichtsmandat wird in der Regel nur bewilligt, wenn das Präsidium übernommen wird, ein Einzelschiedsgericht in Frage steht oder wenn
+das Schiedsgericht ausschliesslich aus Magistraten zusammengesetzt ist.
 1
 
 Wenn der Schiedsspruch beim Kantonsgericht mit einem Rechtsmittel
@@ -809,15 +843,12 @@ An anderen Nebenbeschäftigungen können namentlich die Übernahme eines Lehrauf
 kantonalen Experten- oder Examenskommission bewilligt werden.
 1
 
-15
-
-173.100
 Art. 41
 
 Bewilligungsverfahren
 
-Das Gesuch wird beim Präsidium des Kantonsgerichts eingereicht. Es
-enthält alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
+Das Gesuch wird beim Präsidium des Kantonsgerichts eingereicht. Es enthält alle notwendigen Angaben über Art und Gegenstand der Nebenbeschäftigung sowie über den Zeitaufwand, der voraussichtlich damit verbunden
+sein wird.
 1
 
 Art. 42
@@ -841,13 +872,17 @@ Abgabepflicht
 Einkünfte aus Nebenbeschäftigungen stehen unter Vorbehalt der nachfolgenden Bestimmungen dem jeweiligen Magistraten zu.
 1
 
+16
+
+173.100
 Die Einkünfte werden einmal jährlich ermittelt; Spesenentschädigungen
-werden nicht berücksichtigt. Bei mehrjährigen Mandatsverhältnissen werden die Einkünfte auf die Jahre der Mandatsausübung verteilt.
+werden nicht berücksichtigt. Bei mehrjährigen Mandatsverhältnissen werden
+die Einkünfte auf die Jahre der Mandatsausübung verteilt.
 2
 
 Erreicht ein Magistrat mit den Einkünften aus Nebenbeschäftigungen und
-seinem ordentlichen Lohn in einem bestimmten Jahr ein höheres Einkommen als 125 Prozent des Besoldungsbetrages, so muss der Mehrbetrag
-der Gerichtskasse abgeliefert werden.
+seinem ordentlichen Lohn in einem bestimmten Jahr ein höheres Einkommen als 125 Prozent des Besoldungsbetrages, so muss der Mehrbetrag der
+Gerichtskasse abgeliefert werden.
 3
 
 Wird ein Magistrat aufgrund einer gesetzlichen Vorschrift oder wegen seiner Funktion in eine Konsultativ-, Aufsichtskommission oder dergleichen
@@ -864,11 +899,8 @@ werden. Ausnahmen bedürfen der Bewilligung der Verwaltungskommission.
 
 2
 
-16
-
 In einem solchen Fall ist ein angemessenes Entgelt zu entrichten.
 
-173.100
 Die Verwaltungskommission legt die Benutzungsgebühren im Einzelnen
 fest.
 3
@@ -889,17 +921,19 @@ c)
 
 aufgrund der laufend eingehenden Akten;
 mittels jährlicher Inspektionen;
-les inspections et contrôles particuliers commandés par les circonstances.
+durch Untersuchungen und Kontrollen, welche die Umstände im Einzelfall nötig machen.
 
 Der Doyen meldet Gegebenheiten, die den ordentlichen Gang der Geschäfte an einem erstinstanzlichen Gericht beeinträchtigen können, umgehend dem Kantonsgericht.
 2
 
+17
+
+173.100
 Art. 46
 
 Weisungen und Richtlinien
 
-Das Kantonsgericht kann den ihm unterstellten richterlichen Behörden
-Weisungen für die Geschäftsführung und unter Respektierung ihrer Unabhängigkeit generelle Richtlinien für die Rechtsprechung erteilen.
+Das Kantonsgericht kann den ihm unterstellten richterlichen Behörden Weisungen für die Geschäftsführung und unter Respektierung ihrer Unabhängigkeit generelle Richtlinien für die Rechtsprechung erteilen.
 1
 
 Art. 47
@@ -908,7 +942,9 @@ Administrative Massnahmen
 
 Unabhängig von einer Pflichtverletzung kann das Kantonsgericht ein von
 ihm ernanntes Mitglied der richterlichen Behörden aus wichtigen Gründen
-entlassen oder versetzen. Dies kann vorübergehend oder endgültig geschehen. Eine Versetzung in eine tiefere Funktion kann nur mit Zustimmung der betroffenen Person erfolgen. In jedem Fall ist sie vorgängig anzuhören, sind die Vermögensrechte zu wahren und ist der Entscheid schrift lich und begründet sowie drei Monate im Voraus mitzuteilen.
+entlassen oder versetzen. Dies kann vorübergehend oder endgültig geschehen. Eine Versetzung in eine tiefere Funktion kann nur mit Zustimmung der
+betroffenen Person erfolgen. In jedem Fall ist sie vorgängig anzuhören, sind
+die Vermögensrechte zu wahren und ist der Entscheid schriftlich und begründet sowie drei Monate im Voraus mitzuteilen.
 1
 
 Als wichtiger Grund gilt jeder Umstand, der der Wahlbehörde nach Treu
@@ -916,9 +952,6 @@ und Glauben die Auflösung gebietet, wie Untauglichkeit das Amt zu erfüllen,
 Aufhebung der Funktion, Verlust einer unabdingbaren Wählbarkeitsvoraussetzung.
 2
 
-17
-
-173.100
 Für die Gerichtsschreiber und das administrative Personal gilt die kantonale Gesetzgebung über das Personal des Staates Wallis sinngemäss.
 3
 
@@ -939,15 +972,19 @@ Art. 49
 
 Gerichtsschreiber und administratives Personal
 
-Unter Vorbehalt der Artikel 32 und 33 RPflG und dieses Reglements richtet sich das Disziplinarverfahren gegen das administrative Personal oder
-die Gerichtsschreiber sinngemäss nach der kantonalen Gesetzgebung über
-das Personal des Staates Wallis.
+Unter Vorbehalt der Artikel 32 und 33 RPflG und dieses Reglements richtet
+sich das Disziplinarverfahren gegen das administrative Personal oder die
+Gerichtsschreiber sinngemäss nach der kantonalen Gesetzgebung über das
+Personal des Staates Wallis.
 1
 
 Ein Disziplinarverfahren wird durch das Kantonsgericht von Amtes wegen
 eröffnet, sobald es von einer Pflichtverletzung Kenntnis erhält und die Umstände es verlangen.
 2
 
+18
+
+173.100
 Bei den erstinstanzlichen Gerichten ist der Doyen verantwortlich, Pflichtverletzungen, die ein Disziplinarverfahren nach sich ziehen könnten, dem
 Kantonsgericht anzuzeigen.
 3
@@ -968,11 +1005,8 @@ durch Beschluss des Kantonsgerichts eingeleitet.
 
 2
 
-18
-
 Die Eröffnung ist den betroffenen Personen schriftlich mitzuteilen.
 
-173.100
 Die beschuldigte Person ist zu den vorgebrachten Anschuldigungen anzuhören und es ist ihr das rechtliche Gehör zu gewähren.
 3
 
@@ -988,7 +1022,8 @@ dabei die dort angeführten Grundsätze.
 1
 
 Dasselbe gilt für die Verjährung. Falls der Tatbestand jedoch Gegenstand
-eines Strafverfahrens bildet, beginnt die Verjährungsfrist erst mit dem Eintritt der Rechtskraft des Strafurteils.
+eines Strafverfahrens bildet, beginnt die Verjährungsfrist erst mit dem Eintritt
+der Rechtskraft des Strafurteils.
 2
 
 7.3 Sozialbestimmungen
@@ -1001,6 +1036,9 @@ die Anwendung des Grundsatzes der Gleichstellung von Mann und Frau ernannte Komm
 Gerichten Beschäftigten.
 1
 
+19
+
+173.100
 Art. 53
 
 Sozialberatung
@@ -1014,13 +1052,10 @@ Art. 54
 
 Aufhebung geltenden Rechts
 
-Sämtliche dem vorliegenden Reglement widersprechenden Bestimmungen sind aufgehoben, namentlich das Organisationsreglement der Walliser
-Gerichte vom 4. Mai 1999.
+Sämtliche dem vorliegenden Reglement widersprechenden Bestimmungen
+sind aufgehoben, namentlich das Organisationsreglement der Walliser Gerichte vom 4. Mai 1999.
 1
 
-19
-
-173.100
 Art. 55
 1
 
@@ -1035,18 +1070,28 @@ Das vorliegende Reglement tritt am 1. Januar 2011 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 21.12.2010
+05.07.2017
+05.07.2017
 
 Inkrafttreten
 01.01.2011
+01.08.2017
+01.08.2017
 
 Element
 Erlass
+Titel 6
+Art. 37a
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 1/2011
+BO/Abl. 28/2017
+BO/Abl. 28/2017
 
 21
 
@@ -1055,17 +1100,27 @@ BO/Abl. 1/2011
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Titel 6
+Art. 37a
 
 22
 
 Beschluss
 21.12.2010
+05.07.2017
+05.07.2017
 
 Inkrafttreten
 01.01.2011
+01.08.2017
+01.08.2017
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 1/2011
+BO/Abl. 28/2017
+BO/Abl. 28/2017
