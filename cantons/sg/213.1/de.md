@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/1963/show_as_json"
+version: "2017-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/2313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 01.01.2016)
+vom 13.01.1983 (Stand 01.08.2017)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -269,11 +269,16 @@ als Gesetz:[^3]
 
 <sup>2</sup> Ausnahmen bedürfen der Bewilligung der zuständigen Stelle des Staates.
 
-###### Art. 30\* Zeugnis
+###### Art. 30\* Beurteilung\*
 
-<sup>1</sup> Am Ende des Semesters wird ein Zeugnis ausgestellt. Ausnahmen bedürfen der Bewilligung des Erziehungsrates.
+<sup>1</sup> Die Leistung je Unterrichtsbereich wird im Zeugnis mit ganzen und halben Noten beurteilt. Ausnahmen bedürfen der Bewilligung des Erziehungsrates.\*
 
-<sup>2</sup> Die Regierung regelt durch Verordnung, wie Leistung und Arbeitshaltung zu bewerten sind.
+<sup>2</sup> Die Regierung regelt durch Verordnung:\*
+
+- a)\* die Notenwerte für die Beurteilung der Leistung je Unterrichtsbereich;
+- b)\* die Bewertung des Arbeits-, Lern- und Sozialverhaltens.
+
+<sup>3</sup> Der Erziehungsrat bestimmt durch Reglement den Zeitraum, auf den sich die Beurteilung der Leistung je Unterrichtsbereich und die Bewertung des Arbeits-, Lern- und Sozialverhaltens beziehen.\*
 
 ###### Art. 31 Beförderung und Übertritt
 
@@ -1275,6 +1280,12 @@ nGS 18–9
 | Art. 29, Abs. 1 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 29, Abs. 1 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
 | Art. 30 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 30 | Artikeltitel geändert | 2017-056 | 15.08.2017 | 01.08.2017 |
+| Art. 30, Abs. 1 | geändert | 2017-056 | 15.08.2017 | 01.08.2017 |
+| Art. 30, Abs. 2 | geändert | 2017-056 | 15.08.2017 | 01.08.2017 |
+| Art. 30, Abs. 2, a) | eingefügt | 2017-056 | 15.08.2017 | 01.08.2017 |
+| Art. 30, Abs. 2, b) | eingefügt | 2017-056 | 15.08.2017 | 01.08.2017 |
+| Art. 30, Abs. 3 | eingefügt | 2017-056 | 15.08.2017 | 01.08.2017 |
 | Art. 31, Abs. 1, c) | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | eingefügt | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | geändert | 39–53 | 29.06.2004 | *keine Angabe* |
@@ -1791,6 +1802,12 @@ nGS 18–9
 | 18.11.2014 | 01.08.2015 | Gliederungstitel 5.5 | eingefügt | 2015-057 |
 | 18.11.2014 | 01.08.2015 | Art. 91<sup>quinquies</sup> | eingefügt | 2015-057 |
 | 18.11.2014 | 01.08.2015 | Art. 114 | aufgehoben | 2015-057 |
+| 15.08.2017 | 01.08.2017 | Art. 30 | Artikeltitel geändert | 2017-056 |
+| 15.08.2017 | 01.08.2017 | Art. 30, Abs. 1 | geändert | 2017-056 |
+| 15.08.2017 | 01.08.2017 | Art. 30, Abs. 2 | geändert | 2017-056 |
+| 15.08.2017 | 01.08.2017 | Art. 30, Abs. 2, a) | eingefügt | 2017-056 |
+| 15.08.2017 | 01.08.2017 | Art. 30, Abs. 2, b) | eingefügt | 2017-056 |
+| 15.08.2017 | 01.08.2017 | Art. 30, Abs. 3 | eingefügt | 2017-056 |
 
 [^1]: ABl 1981, 1073.
 [^2]: Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV, sGS 111.1.
