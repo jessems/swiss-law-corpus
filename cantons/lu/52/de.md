@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "52"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/53029/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/53032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9965"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 52
 Verordnung
 zum Personalgesetz
 (Personalverordnung, PVO)
-vom 24. September 2002 (Stand 1. Juli 2017)
+vom 24. September 2002 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 3 Absatz 3, 8 Absatz 3, 21 Absatz 3, 22 Absatz 4, 38 Absatz 1a, 43 Absatz 3, 47, 53 Absatz 2, 57, 59 Absatz 5, 60 Absatz 4, 61 Absatz 1, 66, 69
@@ -1724,7 +1724,7 @@ Nr. 52
 1
 
 Ferien
-Lehrpersonen haben Anspruch auf 20 Arbeitstage Ferien pro Schuljahr.
+Lehrpersonen haben Anspruch auf 25 Arbeitstage Ferien pro Schuljahr. *
 
 2
 
@@ -1735,15 +1735,15 @@ besteht der Ferienanspruch nur im Verhältnis zur tatsächlichen Beschäftigungs
 Die Ferien müssen nach Vorgabe der Schulleitung während der ordentlichen Schulferien bezogen werden.
 
 § 83
-
-Berufliche Weiterbildung und Berufseinführung der Lehrpersonen
-Für die Lehrpersonen der Volksschulen sowie der Berufs- und der Mittelschulen findet
-die Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen vom 22. Juni 200114 Anwendung.
 1
+
+Berufliche Weiterbildung *
+Die berufliche Weiterbildung gehört zu den Rechten und Pflichten jeder Lehrperson. *
 
 2
 
-Absatz 1 findet für die Lehrpersonen der übrigen Schulen sinngemäss Anwendung.
+Sie soll im mehrjährigen Mittel fünf Prozent der Arbeitszeit einer Lehrperson an den
+Volksschulen sowie an den Berufs- und Mittelschulen umfassen und in der Regel während der unterrichtsfreien Zeit stattfinden. Die schulinterne Weiterbildung findet ausserhalb der Unterrichtszeit statt. *
 
 16.2 Sonderbestimmungen für die Angestellten in
 landwirtschaftlichen Betrieben und Haushalten
@@ -1752,7 +1752,7 @@ landwirtschaftlichen Betrieben und Haushalten
 
 Die Arbeitszeit der Angestellten in landwirtschaftlichen Betrieben oder Haushalten
 richtet sich nach dem kantonalen Normalarbeitsvertrag für das landwirtschaftliche
-Arbeitsverhältnis vom 5. Mai 200015.
+Arbeitsverhältnis vom 5. Mai 200014.
 
 17 Schlussbestimmungen
 § 85
@@ -1760,17 +1760,15 @@ Arbeitsverhältnis vom 5. Mai 200015.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198916,
+Verordnung zum Personalgesetz (Personalverordnung) vom 11. Juli 198915,
 b.
-Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199517.
+Verordnung über die Vereidigung von Behörden sowie Mitarbeitern und Mitarbeiterinnen in einem öffentlich-rechtlichen Dienstverhältnis vom 22. August 199516.
 1
 
 14
 15
 16
-17
 
-SRL Nr. 497
 SRL Nr. 854a
 K 1989 1378 und G 1990 77 (SRL Nr. 52)
 G 1995 344 (SRL Nr. 56)
@@ -1783,8 +1781,8 @@ Nr. 52
 
 Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen
 1
-Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199918
-wird gemäss Anhang19 geändert.
+Die Personal- und Besoldungsverordnung für die Lehrpersonen vom 27. April 199917
+wird gemäss Anhang18 geändert.
 
 § 87
 
@@ -1807,8 +1805,8 @@ der höheren Fachschulen, der Fachhochschulen und der Universität Luzern am 1. 
 Dienste am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
 1
 
+17
 18
-19
 
 SRL Nr. 75
 Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat
@@ -2135,6 +2133,11 @@ Element
 § 79 Abs. 4
 § 79 Abs. 4
 § 81
+§ 82 Abs. 1
+§ 83
+§ 83 Abs. 1
+§ 83 Abs. 2
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
@@ -2146,8 +2149,13 @@ Beschlussdatum
 22.11.2005
 29.05.2007
 04.12.2012
+17.01.2017
+14.02.2017
+14.02.2017
+14.02.2017
 24.03.2015
 14.04.2016
+10.01.2017
 04.12.2012
 24.05.2016
 24.05.2016
@@ -2156,8 +2164,13 @@ Inkrafttreten
 01.01.2006
 01.08.2007
 01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2015
 12.06.2016
+01.08.2017
 01.08.2015
 01.08.2016
 01.01.2017
@@ -2166,6 +2179,11 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2176,8 +2194,13 @@ Fundstelle G
 G 2005 412
 G 2007 173
 G 2012 377
+G 2017-010
+G 2017-037
+G 2017-037
+G 2017-037
 G 2015 109
 G 2016 113
+G 2017-007
 G 2012 377
 G 2016 83
 G 2016 83
@@ -2240,6 +2263,7 @@ Beschlussdatum
 05.07.2016
 05.07.2016
 05.07.2016
+10.01.2017
 17.01.2017
 17.01.2017
 17.01.2017
@@ -2295,12 +2319,13 @@ Inkrafttreten
 01.07.2015
 01.08.2016
 12.06.2016
-01.08.2016
 01.01.2017
 01.08.2016
 01.08.2016
 01.08.2016
 01.08.2016
+01.08.2016
+01.08.2017
 01.07.2017
 01.07.2017
 01.07.2017
@@ -2362,6 +2387,7 @@ Anhang 2
 § 4 Abs. 1, f.
 § 4 Abs. 1, g.
 § 8b
+Anhang 1
 § 7 Abs. 1
 § 8 Abs. 1
 § 11 Abs. 1
@@ -2423,6 +2449,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 geändert
 geändert
 geändert
@@ -2484,6 +2511,7 @@ G 2016 118
 G 2016 118
 G 2016 118
 G 2016 118
+G 2017-007
 G 2017-010
 G 2017-010
 G 2017-010
@@ -2514,8 +2542,16 @@ Inkrafttreten
 
 01.07.2017
 
+17.01.2017
+14.02.2017
+14.02.2017
+14.02.2017
 04.04.2017
 
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 01.05.2017
 
 Element
@@ -2527,6 +2563,10 @@ Element
 50" / "Ferienanspruch:"
 § 34 Abs. 1, Tabelle, "ab
 60" / "Ferienanspruch:"
+§ 82 Abs. 1
+§ 83
+§ 83 Abs. 1
+§ 83 Abs. 2
 § 44 Abs. 6
 
 Änderung
@@ -2548,14 +2588,22 @@ geändert
 G 2017-010
 
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 
+G 2017-010
+G 2017-037
+G 2017-037
+G 2017-037
 G 2017-053
 
 Nr. 52-A1
 
 1
 Anhang 1
-(Stand 12.06.2016)
+(Stand 01.08.2017)
 
 Unterrichtsverpflichtungen (§ 77 Absatz 3)
 A. Volksschulen
@@ -2587,6 +2635,8 @@ Lehrpersonen für die Musikschule
 –
 Lehrpersonen für Musik und Bewegung
 –
+Betreuerin/Betreuer in Tagesstrukturen
+–
 Für Fachpersonen der schulischen Dienste beträgt
 der Zeitanteil für den Aufgabenbereich Kind und
 Bezugspersonen 75 Prozent der
@@ -2594,19 +2644,22 @@ Normalarbeitszeit.
 Entlastung für Klassenlehrpersonen der Regelklassen
 Entlastung für Klassenlehrpersonen der Sonderschulen
 
+30 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
 29 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
 29 Lektionen zu 45 Minuten
-28 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-29 Lektionen zu 45 Minuten
-28 Lektionen zu 45 Minuten
-28 Lektionen zu 60 Minuten
-29 Lektionen zu 45 Minuten
+38 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
+30 Lektionen zu 45 Minuten
 
 2 Lektionen pro Woche
 1 Lektion pro Woche
 
+Die Entlastung für Klassenlehrpersonen darf nicht auf mehrere Lehrpersonen aufgeteilt
+werden.
 Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer
 Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung
 fest.
@@ -2629,17 +2682,19 @@ Gestalten und Hauswirtschaft
 Lehrpersonen für das Fach Sport
 Lehrpersonen an Untergymnasien
 
+34 Lektionen zu 45 Minuten
+29 Lektionen zu 45 Minuten
+27 Lektionen zu 45 Minuten
+26 Lektionen zu 45 Minuten
+
 Entlastung für
 –
-Klassenlehrpersonen an Untergymnasien
 –
+
+Klassenlehrpersonen an Untergymnasien
 Klassenlehrpersonen an Kurzzeitgymnasien
 (1. Klasse)
 
-33 Lektionen zu 45 Minuten
-28 Lektionen zu 45 Minuten
-26 Lektionen zu 45 Minuten
-25 Lektionen zu 45 Minuten
 1 Lektion pro Woche und Klasse
 1 Lektion pro Woche und Klasse
 
@@ -2653,6 +2708,9 @@ Die wöchentliche Unterrichtsverpflichtung beträgt für
 
 Lehrpersonen für den Unterricht in
 Brückenangeboten
+
+28 Lektionen zu 45 Minuten
+
 Entlastung für
 –
 –
@@ -2663,8 +2721,6 @@ kombinierte Angebote
 –
 
 schulische Angebote
-
-28 Lektionen zu 45 Minuten
 
 1/4 Lektion pro Woche und
 
@@ -2682,30 +2738,32 @@ Nr. 52-A1
 D. Kantonale Schulen der Sekundarstufe II
 Die wöchentliche Unterrichtsverpflichtung beträgt für
 –
+–
+
+–
+–
+–
+–
+–
+–
 
 Lehrpersonen in den Fächern
 Instrumentalunterricht und Sologesang an
 Gymnasien
-–
 Lehrpersonen in den Fächern
 Instrumentalunterricht und Sologesang an
 Gymnasien mit Schwerpunkt-, Ergänzungsoder Grundlagenfach Musik im Hinblick auf
 die Musikmatura
-–
 Lehrpersonen für das Fach Sport an
 Gymnasien, Fachmittelschulen und
 Berufsfachschulen
-–
 Lehrpersonen an Berufsfachschulen
-–
 Lehrpersonen an Berufsmittelschulen
-–
 Lehrpersonen an Fachmittelschulen
-–
 Lehrpersonen an Gymnasien
-–
 Lehrpersonen an der Maturitätsschule für
 Erwachsene
+
 Entlastung für
 –
 Klassenlehrpersonen an Berufsmittelschulen
@@ -2721,15 +2779,16 @@ Klassenlehrpersonen an Obergymnasien
 Klassenlehrpersonen an Kurzzeitgymnasien
 (2. bis 4. Klasse)
 
-33 Lektionen zu 45 Minuten
-31 Lektionen zu 45 Minuten
+34 Lektionen zu 45 Minuten
+32 Lektionen zu 45 Minuten
 
+26 Lektionen zu 45 Minuten
 25 Lektionen zu 45 Minuten
 24 Lektionen zu 45 Minuten
-23 Lektionen zu 45 Minuten
-23 Lektionen zu 45 Minuten
-23 Lektionen zu 45 Minuten
-20 Lektionen zu 45 Minuten
+24 Lektionen zu 45 Minuten
+24 Lektionen zu 45 Minuten
+21 Lektionen zu 45 Minuten
+
 1⁄4 Lektion pro Woche und Klasse
 1⁄2 Lektion pro Woche und Klasse
 
@@ -2746,7 +2805,7 @@ fest.
 
 Nr. 52-A1
 
-E. Kantonale Schulen der Tertiärstufe
+E. Schulen der Tertiärstufe
 Tertiärschulen im Nichthochschulbereich
 Der Leistungsauftrag der Lehrpersonen umfasst die Elemente Unterricht, Betreuung der
 Studierenden, Wissenstransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der einzelnen Lehrpersonen wird gemäss Weisung der zuständigen Behörde
@@ -2754,10 +2813,13 @@ von der Schulleitung im Rahmen von 21–24 Lektionen, abzüglich der weiteren El
 Fachhochschulen
 Der Leistungsauftrag der Dozierenden umfasst die Elemente Lehre, Betreuung der Studierenden, angewandte Forschung und Entwicklung, Dienstleistungen, Wissens- und
 Technologietransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der
-einzelnen Dozierenden wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 18–23 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
-Pädagogische Hochschule Zentralschweiz
-Dozierende in den Fächern Instrumentalunterricht und 31 Lektionen zu 45 Minuten
-Sologesang
+einzelnen Dozierenden wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 19–24 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
+Pädagogische Hochschule Luzern
+Dozierende in den Fächern Instrumentalunterricht
+und Sologesang
+
+30–33 Lektionen zu 45 Minuten
+
 Universität Luzern
 Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Lehre
 und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben.
