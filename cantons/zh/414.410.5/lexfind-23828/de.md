@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.5"
 title: "Weisung zu den Gebühren der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2016-09-15"
-source: "https://zh.odat.ch/cc/414.410.5-094.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/414.410.5-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23828"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -197,37 +197,29 @@ Für die im Zeitpunkt des Inkrafttretens dieser Weisung bereits laufenden oder �
 
 ## 1.1 Studien, die nicht zu einem Bachelor- oder Masterdiplom führen
 
-| 1.1.1 Ergänzungsstudium einzelne Fächer<sup>[^8]</sup> a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule<sup>[^6]</sup> gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
+| 1.1.1 Studium Facherweiterung<sup>[^10]</sup> a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule<sup>[^6]</sup> gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 400 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
 |---|---|
-| 1.1.2 Studiengang zum Erwerb eines kan-tonalen Zertifikats für die Sekundarstufe I für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
+| 1.1.2 Studium Stufenerweiterung<sup>[^10]</sup> a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 400 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
+| 1.1.3 Studiengang zum Erwerb eines kan-tonalen Zertifikats für die Sekundarstufe I<sup>[^10]</sup> für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 400 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
 
-## 1.1.3 Studiengänge für die Ausbildung von Berufsbildungsverantwortlichen[^10]
+| 1.1.4 Studiengänge für die Ausbildung von Berufsbildungsverantwortlichen<sup>[^11]</sup> a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich | Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Fr. 400 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule |
+|---|---|
 
-- a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog. Die Gebühren gemäss §§ 2–4 a Verordnung über die Studiengebühren an der Zürcher Fachhochschule gelten analog.
-- b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich oder Tätigkeit als Berufsbildnerin oder Berufsbildner an einer Ausbildungsstätte im Kanton Zürich für Studierende ohne stipendienrechtlichen Wohnsitz und ohne Tätigkeit als Berufsbildnerin oder Berufsbildner an einer AusFr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule bildungsstätte im Kanton Zürich
+## 1.2[^10] Weitere Angebote
 
-## 1.2 Studiengänge, die zu einem Bachelor- oder Masterdiplom führen
-
-## Erweiterungsstudium Stufenwechsel
-
-- a) mit FHV-Beiträgen für Studierende mit oder ohne stipendienrechtlichen Wohnsitz im Kanton Zürich Es gelten die Gebühren gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule.
-- b) ohne FHV-Beiträge für Studierende mit stipendienrechtlichem Wohnsitz im Kanton Zürich Es gelten die Gebühren gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule. für Studierende ohne stipendienrechtlichen Wohnsitz im Kanton Zürich Fr. 425 pro ECTS-Punkt zuzüglich Einschreibe- und Semestergebühr sowie ASVZ-Beitrag gemäss Verordnung über die Studiengebühren an der Zürcher Fachhochschule
-
-## 1.3 Weitere Angebote
-
-| 1.3.1 Sprachabklärung Deutsch (für Kandidatinnen und Kandidaten, die den Abschluss der Ausbildung auf der Sekundarstufe II nicht in deutscher Sprache absolviert haben) | pro Person | Fr. 200 |
+| 1.2.1 Sprachabklärung Deutsch (für Kandidatinnen und Kandidaten, die den Abschluss der Ausbildung auf der Sekundarstufe II nicht in deutscher Sprache absolviert haben) | pro Person | Fr. 200 |
 |---|---|---|
-| 1.3.2 Sprachkurs beim Sprachenzentrum der Universität Zürich und der ETH Zürich (für immatrikulierte Studierende und Mobilitätsstudierende an der PHZH) | pro Person | Fr. 250 |
-| 1.3.3 Ausgleichsmassnahmen für ausländische Lehrpersonen | Fachgespräch zur Festlegung pro ECTS-Punkt | Fr. 400 (werden an die Kosten für die Ausgleichsmassnahmen angerechnet, sofern diese an der PHZH absolviert werden) Fr. 450 |
-| 1.3.4 Fakultativer Instrumental- und Sologesangsunterricht (für Studierende mit Profil Musik) | pro Person und Modul pro Semester | Fr. 500 |
-| 1.3.5 Beitrag an den VSPHZH | pro Semester | Fr. 10 |
+| 1.2.2 Sprachkurs beim Sprachenzentrum der Universität Zürich und der ETH Zürich (für immatrikulierte Studierende und Mobilitätsstudierende an der PHZH) | pro Person | Fr. 250 |
+| 1.2.3 Ausgleichsmassnahmen für ausländische Lehrpersonen | Fachgespräch zur Festlegung pro ECTS-Punkt | Fr. 400 (werden an die Kosten für die Ausgleichsmassnahmen angerechnet, sofern diese an der PHZH absolviert werden) Fr. 450 |
+| 1.2.4 Fakultativer Instrumental- und Sologesangsunterricht (für Studierende mit Profil Musik) | pro Person und Modul pro Semester | Fr. 500 |
+| 1.2.5 Beitrag an den VSPHZH | pro Semester | Fr. 10 |
 
-## 1.4 Bescheinigungen, Administration
+## 1.3[^10] Bescheinigungen, Administration
 
-| 1.4.1 Ausstellung von Diplomdoppeln, Äquivalenzbescheinigungen, Übersetzungen | Äquivalenzbescheinigung Äquivalenzbescheinigung Übersetzung Diplom Übersetzung Diplomdoppel (Neuanfertigung) bestätigte Diplomkopie | Fr. 100 Fr. 100 Fr. 300 Fr. 300 Fr. 100 |
+| 1.3.1 Ausstellung von Diplomdoppeln, Äquivalenzbescheinigungen, Übersetzungen | Äquivalenzbescheinigung Äquivalenzbescheinigung Übersetzung Diplom Übersetzung Diplomdoppel (Neuanfertigung) bestätigte Diplomkopie | Fr. 100 Fr. 100 Fr. 300 Fr. 300 Fr. 100 |
 |---|---|---|
-| 1.4.2 Absenzen im fakultativen Instrumental- und Sologesangsunterricht (für Studierende mit Profil Musik) | nach zweiter Absenz pro Absenz | Fr. 120 |
-| 1.4.3 Verschiebung und Stornierung von Ausbildungsveranstaltungen gemäss § 12 Abs. 2 | pro Fall | Fr. 100 |
+| 1.3.2 Absenzen im fakultativen Instrumental- und Sologesangsunterricht (für Studierende mit Profil Musik) | nach zweiter Absenz pro Absenz | Fr. 120 |
+| 1.3.3 Verschiebung und Stornierung von Ausbildungsveranstaltungen gemäss § 12 Abs. 2 | pro Fall | Fr. 100 |
 
 ## 2. Gebühren im Zusammenhang mit Weiterbildungsleistungen
 
@@ -252,9 +244,7 @@ Mitarbeitende der PHZH erhalten 25 Prozent Ermässigung auf die Teilnahmegebühr
 | 2.3.2 Anrechnung von Kurskombinationen als Modul (Die Gebühr entfällt bei gleichzeitiger Anmeldung für einen CAS.) | pro Person und Modul | Fr. 250 |
 | 2.3.3 Anrechnung der Weiterbildung «Fachbegleitung am Arbeitsort» als Modul | pro Person | Fr. 100 |
 | 2.3.4 Wiederholung von Leistungsnachweisen und Prüfungen | Leistungsnachweis Zertifikatsarbeit Masterarbeit und Kolloquium | Fr. 100 Fr. 250 Fr. 750 |
-
 | 2.3.5 Ausstellung von Doppeln von Diplomen, Zertifikaten und Bestätigungen | pro Dokument | Fr. 100 |
-|---|---|---|
 | 2.3.6 Abmeldung von Weiterbildungsveranstaltungen gemäss § 13 Abs. 1 | pro Person und Abmeldung Kurs pro Person und Abmeldung übrige Veranstaltungen | Fr. 30 Fr. 50 |
 | 2.3.7 Abmeldung von Weiterbildungsveranstaltungen gemäss § 13 Abs. 3 | pro Person und Abmeldung | Fr. 150 |
 
@@ -290,4 +280,6 @@ Mitarbeitende der PHZH erhalten 25 Prozent Ermässigung auf die Teilnahmegebühr
 [^7]: LS 682.
 [^8]: Fassung gemäss B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09). In Kraft seit 1. Januar 2016.
 [^9]: Aufgehoben durch B vom 30. September 2015 (OS 70, 423; ABl 2015-10-09). In Kraft seit 1. Januar 2016.
-[^10]: Fassung gemäss B vom 6. Juni 2016 (OS 71, 310; ABl 2016-06-17). In Kraft seit 15. September 2016.
+[^10]: Fassung gemäss B vom 5. April 2017 (OS 72, 373; ABl 2017-04-21). In Kraft seit 1. August 2017.
+[^11]: Eingefügt durch B vom 5. April 2017 (OS 72, 373; ABl 2017-04-21). In Kraft seit 1. August 2017.
+[^12]: Fassung gemäss B vom 6. Juni 2016 (OS 71, 310; ABl 2016-06-17). In Kraft seit 15. September 2016.
