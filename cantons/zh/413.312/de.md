@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/129790/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/129796/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Sie werden in der Regel durch Jahresvereinbarungen konkretisiert.
 4 Gesuche um Verlängerung sind spätestens ein Jahr vor Ablauf der
 Frist dem Amt einzureichen.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 1
 
@@ -121,32 +121,23 @@ Informations- und Kommunikationstechnologien (Förderung der
 c. Fremdsprachenkurse der Landessprachen sowie Englisch.
 4 Bei Bildungseinrichtungen, die keinen Auftrag im Sinne von Abs. 1
 erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
-§ 5 d.5, 15 1 Der Kanton kann Angebote der allgemeinen Weiter- c.15 Allgemeine
-bildung gemäss § 37 Abs. 1 lit. c EG BBG unterstützen, sofern diese Weiterbildung
-Grundkompetenzen in den Bereichen Lesen und Schreiben, Alltagsmathematik und Anwendung von Informations- und Kommunikationstechnologien fördern.
-2 Über Beitragsgesuche entscheidet das Amt.
-3 Die Subvention beträgt Fr. 7 pro Teilnehmerin oder Teilnehmer
-und Lektion.12
+§ 5 d.17
+§ 5 e.8, 15 1 Das Amt richtet den Anbietenden von Berufsvorbe- Kostenanteil für
+reitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als Berufsvorbereitungsjahre
+Pauschalen aus.
+2 Massgebend ist die Anzahl Lernender mit stipendienrechtlichem
+Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen
+richtet sich die Höhe der Pauschalen nach Anhang 3.
+
 * Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/
 personal_finanzen/finanzen/beitragswesen.html.
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 3
 
 413.312
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
-
-4 Für Angebote der allgemeinen Weiterbildung, die keine Grundkompetenzen im Sinne von Abs. 1 vermitteln, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
-
-Kostenanteil für
-Berufsvorbereitungsjahre
-
-§ 5 e.8, 15 1 Das Amt richtet den Anbietenden von Berufsvorbereitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als
-Pauschalen aus.
-2 Massgebend ist die Anzahl Lernender mit stipendienrechtlichem
-Wohnsitz im Kanton Zürich während des Schuljahres. Im Übrigen
-richtet sich die Höhe der Pauschalen nach Anhang 3.
 
 Investitionsbeiträge
 
@@ -185,6 +176,19 @@ Beitragsgesuche
 
 § 10. 1 Beitragsgesuche sind dem Amt bis zu dem von diesem
 gesetzten Termin einzureichen. Verspätet eingereichte Gesuche werden nicht behandelt.
+2 Das Amt kann Richtlinien über die Gesuchstellung, Budgetierung
+und Kostenrechnung gemäss § 40 EG BBG erlassen.
+
+Vorschüsse
+
+§ 11. Auf begründetes Gesuch kann das Amt Vorschüsse bis zu
+80% der voraussichtlichen Beiträge gewähren. Vorbehalten bleiben
+höhere Vorschüsse nach Massgabe der Leistungsvereinbarung.
+
+Mindestbeitrag
+
+§ 12. Beiträge unter Fr. 1000 pro Ausbildungsjahr werden nicht
+ausgerichtet. Ausgenommen sind Beiträge an überbetriebliche Kurse.
 
 4
 
@@ -192,14 +196,6 @@ Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
 413.312
 
-2 Das Amt kann Richtlinien über die Gesuchstellung, Budgetierung
-und Kostenrechnung gemäss § 40 EG BBG erlassen.
-
-§ 11. Auf begründetes Gesuch kann das Amt Vorschüsse bis zu Vorschüsse
-80% der voraussichtlichen Beiträge gewähren. Vorbehalten bleiben
-höhere Vorschüsse nach Massgabe der Leistungsvereinbarung.
-§ 12. Beiträge unter Fr. 1000 pro Ausbildungsjahr werden nicht Mindestbeitrag
-ausgerichtet. Ausgenommen sind Beiträge an überbetriebliche Kurse.
 § 13. Beiträge können durch das Amt gekürzt, verweigert oder Kürzungen, Verweigerung oder
 zurückgefordert werden, wenn
 Rückforderung
@@ -210,8 +206,8 @@ c. Beiträge durch falsche Angaben oder Verschweigen wesentlicher
 Tatsachen erwirkt worden sind.
 
 D. Gemeindebeiträge8
-§ 13 a.8 Die Gemeinden übernehmen für die Lernenden, die in Berufsvorbereiihrer Gemeinde stipendienrechtlichen Wohnsitz haben, die Kosten, tungsjahr
-die nach Abzug der Kostenanteile nach § 5 f und der Beiträge der Lernenden oder der Eltern nach § 18 a verbleiben.
+§ 13 a.16 Die Gemeinden übernehmen für die Lernenden, die in Berufsvorbereiihrer Gemeinde stipendienrechtlichen Wohnsitz haben, die Kosten, tungsjahr
+die nach Abzug der Kostenanteile nach § 5 e und der Beiträge der Lernenden oder der Eltern nach § 18 a verbleiben.
 
 E.9 Gebühren
 § 14.6 Das Amt und die Leistungsanbietenden erheben die in § 41 Gebühren
@@ -226,7 +222,14 @@ Ausschreibung der Bildungsangebote bekannt.
 § 16. 1 Besteht für ein Bildungsangebot ein besonderes öffent- b. Ermässigung
 liches Interesse, kann das Amt ein ermässigtes Schul- oder Kursgeld oder Erlass
 vorschreiben.
-1. 1. 17 - 95
+2 Lernende der Sekundarstufe I mit Wohnsitz im Kanton bezahlen
+die Hälfte des ordentlichen Kursgeldes für an ihrer Schule nicht vermittelte Bildungsangebote, mit denen sie die für eine Berufslehre vorausgesetzten Fähigkeiten erlangen.
+3 Lernende mit Wohnsitz im Kanton, die eine Lehre absolvieren
+oder eine Mittelschule oder eine Berufsmaturitätsschule besuchen,
+bezahlen für Weiterbildungsangebote, die ihnen nicht als Freikurs
+ermöglicht werden, die Hälfte des ordentlichen Kursgeldes.
+
+1. 10. 17 - 98
 
 5
 
@@ -234,12 +237,6 @@ vorschreiben.
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
-2 Lernende der Sekundarstufe I mit Wohnsitz im Kanton bezahlen
-die Hälfte des ordentlichen Kursgeldes für an ihrer Schule nicht vermittelte Bildungsangebote, mit denen sie die für eine Berufslehre vorausgesetzten Fähigkeiten erlangen.
-3 Lernende mit Wohnsitz im Kanton, die eine Lehre absolvieren
-oder eine Mittelschule oder eine Berufsmaturitätsschule besuchen,
-bezahlen für Weiterbildungsangebote, die ihnen nicht als Freikurs
-ermöglicht werden, die Hälfte des ordentlichen Kursgeldes.
 4 Bei Lehrpersonen und Mitarbeitenden einer Berufsfachschule
 kann die Schulleitung das Kursgeld ermässigen, wenn der Besuch eines
 schuleigenen Angebots im Interesse der Schule ist.
@@ -274,17 +271,17 @@ e. Berufsvorbereitungsjahr
 seiner Eltern für ein Berufsvorbereitungsjahr beträgt pro Schuljahr:
 a. für die schulischen, praktischen und integrationsorientierten Angebote: höchstens Fr. 2500,
 b. für die betrieblichen Angebote: höchstens Fr. 500.
+2 Die Anbietenden können eine Anmeldegebühr von höchstens
+Fr. 200 erheben. Die Gebühr wird an den Beitrag gemäss Abs. 1 angerechnet.
+3 Für Lernende, die sich nach Zustellung des Aufnahmeentscheids
+abmelden oder vor Beginn des 2. Semesters das Berufsvorbereitungsjahr abbrechen, wird die Hälfte des Beitrags gemäss Abs. 1 geschuldet.
+Erfolgt der Abbruch im zweiten Semester, ist der volle Beitrag geschuldet.
 6
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
 413.312
 
-2 Die Anbietenden können eine Anmeldegebühr von höchstens
-Fr. 200 erheben. Die Gebühr wird an den Beitrag gemäss Abs. 1 angerechnet.
-3 Für Lernende, die sich nach Zustellung des Aufnahmeentscheids
-abmelden oder vor Beginn des 2. Semesters das Berufsvorbereitungsjahr abbrechen, wird die Hälfte des Beitrags gemäss Abs. 1 geschuldet.
-Erfolgt der Abbruch im zweiten Semester, ist der volle Beitrag geschuldet.
 4 Die Gemeinden können in Härtefällen oder bei begründetem
 Abbruch des Berufsvorbereitungsjahres auf Gesuch hin den Beitrag
 gemäss Abs. 1 herabsetzen oder darauf verzichten.
@@ -310,18 +307,17 @@ verrechnet.
 G.9 Schlussbestimmungen
 § 22. 1 Bis zum Abschluss einer Leistungsvereinbarung gemäss Übergangs§ 35 EG BBG bemisst sich der Staatsbeitrag nach den Beitragsleistun- bestimmung
 gen, die der Kanton und der Bund der Bildungseinrichtung bisher ausgerichtet haben. Er setzt sich aus einem Grundbetrag und einer ergänzenden Pauschale zusammen.
+2 Der Grundbeitrag entspricht dem Staatsbeitrag gemäss der Verordnung über Staatsbeiträge an die Berufsbildung vom 2. Dezember
+1987. Die ergänzende Pauschale bemisst sich nach dem durchschnittlichen Bundesbeitragsanteil der Beitragsjahre 2008 und 2009.
+3 Die Übergangsbestimmungen gemäss Abs. 1 und 2 gelten bis 31. Dezember 2012.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 7
 
 413.312
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
-
-2 Der Grundbeitrag entspricht dem Staatsbeitrag gemäss der Verordnung über Staatsbeiträge an die Berufsbildung vom 2. Dezember
-1987. Die ergänzende Pauschale bemisst sich nach dem durchschnittlichen Bundesbeitragsanteil der Beitragsjahre 2008 und 2009.
-3 Die Übergangsbestimmungen gemäss Abs. 1 und 2 gelten bis 31. Dezember 2012.
 
 Übergangsbestimmungen zur Änderung vom 19. Dezember 2012
 (OS 68, 54)
@@ -389,9 +385,13 @@ Kraft seit 1. Januar 2017.
 In Kraft seit 1. Januar 2017.
 14 Aufgehoben durch RRB vom 2. November 2016 (OS 71, 480; ABl 2016-1111). In Kraft seit 1. Januar 2017.
 15 Nummerierung gemäss RRB vom 2. November 2016 (OS 71, 480; ABl 201611-11). In Kraft seit 1. Januar 2017.
+16 Fassung gemäss RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In Kraft
+seit 1. August 2017.
+17 Aufgehoben durch RRB vom 17. Mai 2017 (OS 72, 385; ABl 2017-05-26). In
+Kraft seit 1. August 2017.
 2
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 9
 
@@ -481,6 +481,6 @@ d. Andere
 
 3 800
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 11
