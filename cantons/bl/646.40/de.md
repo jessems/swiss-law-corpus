@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2016-08-01"
-source: "https://www.lexfind.ch/tolv/7124/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/213018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Berufsauftrag und die Arbeitszeit von
 Lehrpersonen
-Vom 15. März 2005 (Stand 1. August 2016)
+Vom 15. März 2005 (Stand 1. August 2017)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 § 1
@@ -53,12 +53,12 @@ mindestens 2% für die Weiterbildung zu reservieren.
 Der Bereich C umfasst unter anderem die Teilnahme an Konferenzen, Konventen, Fachschaftssitzungen, Behördensitzungen, Absprachen mit anderen
 Lehrpersonen, Gemeinschaftsanlässen, Schulentwicklung und Evaluation.
 6
-Lehrpersonen, welche die Altersentlastung beziehen, leisten den Anteil der
-Jahresarbeitszeit, den sie nicht in den Bereichen A und B erbringen, insbesondere in den Bereichen C und D.
+…*
 7
 Bei einem Unterrichtsausfall infolge Urlaub, Krankheit etc. von mehr als
 1 Woche wird neben den Bereichen A und B, die Jahresarbeitszeit auch in den
 Bereichen C, D und E gekürzt. *
+
 1) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -142,7 +142,9 @@ zum Personalgesetz (Personaldekret).
 Die Ferien müssen während der unterrichtsfreien Zeit (Schulferien) bezogen
 werden.
 3
-Die während der Schulwochen über die vertraglich vereinbarte Arbeitszeit hinaus gehende, geleistete Arbeit wird während der unterrichtsfreien Zeit (Schulferien) kompensiert.
+Die während der Schulwochen über die vertraglich vereinbarte Arbeitszeit
+hinaus gehende, geleistete Arbeit wird während der unterrichtsfreien Zeit
+(Schulferien) kompensiert.
 4
 Der Ferienanspruch gemäss Personaldekret wird von der Jahresarbeitszeit
 für die Berechnung des Berufsauftrags abgezogen.
@@ -209,12 +211,25 @@ Bei geplanter Abwesenheit einer Lehrperson (wie z.B. Militär-, Zivildienst, Ziv
 Auf der Basis der in § 2 Absatz 3 und 4 vorgesehenen prozentualen Aufteilung der Arbeitszeit auf die Bereiche des Berufsauftrages wird ab Schuljahr 2016/17 auf den Sekundarstufen I und II der C/D-Bereich um den A/BAnteil einer Pflichtlektion verkleinert und der A/B-Bereich um denselben Anteil
 vergrössert. *
 2
-Für die Ausübung der Kernfunktion als Klassenlehrperson gilt auf den Sekundarstufen I und II an Vollzeitschulen eine Arbeitszeitpauschale von 65 Stunden,
+Für die Ausübung der Kernfunktion als Klassenlehrperson gilt auf den Sekun darstufen I und II an Vollzeitschulen eine Arbeitszeitpauschale von 65 Stunden,
 an dualen Berufsfachschulen eine Arbeitszeitpauschale von 32,5 Stunden. Die
 Differenz zwischen dieser und dem für die Übernahme der Aufgabe als Klassenlehrperson angerechneten Lektionenanteil wird für Aufgaben in den Bereichen C, D und E verwendet. *
 3
 Die Regelungen gemäss den Absätzen 1 und 2 gelten bis zur Inkraftsetzung
 der rechtlichen Grundlagen für den erneuerten Berufsauftrag der Lehrpersonen. *
+4
+Legt die Bildungs-, Kultur- und Sportdirektion zusätzliche schulfreie Tage für
+2 Wochen Weihnachtsferien fest, verwenden die Lehrpersonen die freiwerdende Arbeitszeit für weitere ihnen im Rahmen des Berufsauftrags übertragene
+Aufgaben, davon 2 Tage in der unterrichtsfreien Zeit für gemeinschaftliche Aufgaben der Schule. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0491
+
+5
+
+646.40
+
 § 13
 Inkrafttreten
 1
@@ -226,7 +241,7 @@ GS 35.0491
 
 646.40
 
-5
+6
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -369,13 +384,33 @@ eingefügt
 
 GS 2016.033
 
+15.11.2016
+
+01.08.2017
+
+§ 12a Abs. 4
+
+eingefügt
+
+GS 2016.064
+
+17.01.2017
+
+01.08.2017
+
+§ 2 Abs. 6
+
+aufgehoben
+
+GS 2017.008
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0491
 
 646.40
 
-6
+7
 
 Änderungstabelle - Nach Artikel
 Element
@@ -407,6 +442,16 @@ GS 35.0491
 geändert
 
 GS 36.1137
+
+§ 2 Abs. 6
+
+17.01.2017
+
+01.08.2017
+
+aufgehoben
+
+GS 2017.008
 
 § 2 Abs. 7
 
@@ -517,6 +562,16 @@ GS 2016.033
 eingefügt
 
 GS 2016.033
+
+§ 12a Abs. 4
+
+15.11.2016
+
+01.08.2017
+
+eingefügt
+
+GS 2016.064
 
 * Änderungstabellen am Schluss des Erlasses
 
