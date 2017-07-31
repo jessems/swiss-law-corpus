@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "410.11"
 title: "Synodalverordnung"
 lang: "de"
-version: "2013-05-01"
-source: "https://zh.odat.ch/cc/410.11-081.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/410.11-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22291"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -223,24 +223,28 @@ Die Delegiertenversammlung
 
 <sup>2</sup> Die Bildungsdirektion legt die Pauschalen für die anrechenbaren Aufwendungen fest.
 
-###### § 28[^2] Entlastung der Vorstände
+###### § 28[^5] Entlastung der Vorstände
 
-<sup>1</sup> Die Entlastung jedes Mitgliedes des Synodalvorstandes beträgt 5 Wochenlektionen.
+<sup>1</sup> Die Entlastung der Vorstände der Synode beträgt insgesamt:
+
+- a. fünf Wochenlektionen für die Lehrpersonenkonferenz der Mittelschulen,
+- b. fünf Wochenlektionen für die Lehrpersonenkonferenz der Berufsfachschulen,
+- c. 18 Stellenprozente für die Lehrpersonenkonferenz der Volksschule.
 
 <sup>2</sup> Die Entlastung der Vorstände der Lehrpersonenkonferenz beträgt insgesamt
 
 - a. 8 Wochenlektionen für die Mittelschulen,
 - b. 14 Wochenlektionen für die Berufsfachschulen.
 
-<sup>3</sup> Der Vorstand der Delegiertenversammlung der Lehrpersonenkonferenz der Volksschule wird mit 14 Wochenlektionen entlastet.
+<sup>3</sup> Dem Vorstand der Delegiertenversammlung der Lehrpersonenkonferenz der Volksschule stehen Entlastungen im Umfang von insgesamt 50 Stellenprozenten zur Verfügung.
 
-<sup>4</sup> Der Vorstand teilt die Entlastungen auf die Mitglieder auf.
+<sup>4</sup> Die Vorstände teilen die Entlastungen auf die Mitglieder auf.
 
 ###### § 29[^2] Entschädigung
 
 <sup>1</sup> Die Mitglieder der Vorstände der Schulsynode, der Lehrpersonenkonferenzen der Mittelschulen und der Berufsfachschulen sowie der Delegiertenversammlung der Lehrpersonenkonferenz der Volksschule erhalten als Entschädigung eine Pauschale. Die Bildungsdirektion legt die Höhe fest.
 
-<sup>2</sup> Die Entschädigung der Delegierten und der Ersatzdelegierten richtet sich nach § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^5].
+<sup>2</sup> Die Entschädigung der Delegierten und der Ersatzdelegierten richtet sich nach § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^6].
 
 # VI. Schlussbestimmung
 
@@ -264,5 +268,6 @@ Die Verordnung tritt am 15. Juni 2004 in Kraft.
 [^2]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 232; ABl 2013-06-07). In Kraft seit 1. Mai 2013.
 [^3]: LS 161.
 [^4]: Aufgehoben durch RRB vom 29. Mai 2013 (OS 68, 232; ABl 2013-06-07). In Kraft seit 1. Mai 2013.
-[^5]: LS 177.111.
-[^6]: Anpassung der Kennzeichnung der Untermarginalien gemäss RRB vom 29. Mai 2013 (OS 68, 232; ABl 2013-06-07). In Kraft seit 1. Mai 2013.
+[^5]: Fassung gemäss RRB vom 18. März 2015 (OS 71, 76; ABl 2015-03-27). In Kraft seit 1. August 2017.
+[^6]: LS 177.111.
+[^7]: Anpassung der Kennzeichnung der Untermarginalien gemäss RRB vom 29. Mai 2013 (OS 68, 232; ABl 2013-06-07). In Kraft seit 1. Mai 2013.
