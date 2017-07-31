@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/2"
 title: "Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz"
 lang: "de"
-version: "2016-03-01"
-source: "https://www.lexfind.ch/tolv/34568/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/34570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6981"
 format: "pdf"
 ---
@@ -13,11 +13,10 @@ IX D/633/2
 Verordnung zum kantonalen Tierschutz- und
 Tierseuchengesetz *
 (Veterinärverordnung, VetV)
-Vom 17. September 2013 (Stand 1. März 2016)
+Vom 17. September 2013 (Stand 1. August 2017)
 
 Der Regierungsrat,
-gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und
-Artikel 9 des Bevölkerungsschutzgesetzes 2),
+gestützt auf die Artikel 5, 8, 13, 17, 19–23, 26–28, 33, 38 und 39 des Einführungsgesetzes zum Tierschutzgesetz und zum Tierseuchengesetz 1) und Artikel 9 des Bevölkerungsschutzgesetzes 2),
 verordnet:
 
 1. Allgemeine Bestimmungen
@@ -167,7 +166,8 @@ Inhaber von tierischen Nebenprodukten müssen diese in die regionalen
 Sammelstellen liefern, sofern sie zu deren Entsorgung nicht selber in der
 Lage sind.
 3
-Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen, dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
+Wer Tiere schlachtet oder Fleisch verarbeitet und die anfallenden tierischen Nebenprodukte durch Dritte entsorgen lässt, muss dem kantonstierärztlichen Dienst durch Vorlegen schriftlicher Vereinbarungen nachweisen,
+dass die vorschriftsgemässe Entsorgung für mindestens zwei Jahre gesichert ist.
 4
 Die Gemeinden melden dem Kantonstierarzt oder der Kantonstierärztin die
 Standorte der von ihnen ausgeschiedenen Wasenplätze. Diese müssen die
@@ -344,22 +344,25 @@ gehalten wird. Das gilt auch für Hunde, die auf verschiedene Personen registrie
 2
 Für Arbeitshunde auf Alpen wird die Meldepflicht in den Sömmerungsvorschriften geregelt. *
 Art. 21
+1
 
 Bewilligungsvoraussetzungen
 
-1
-
-Als Voraussetzung für die Haltung eines oder mehrerer Hunde mit erhöhtem Gefährdungspotenzial gilt grundsätzlich das Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit (Art. 24 f.). Dieses Erfordernis
-entfällt, wenn eine Halterbewilligung eines anderen Kantons vorliegt. Zudem
-kann der Kantonstierarzt oder die Kantonstierärztin in besonderen Fällen
-vom Erfordernis absehen, sofern Sicherheit der Tierhaltung und Beachtung
-des Tierschutzes anderweitig beurteilt werden können.
+Personen, die einen oder mehrere Hunde mit erhöhtem Gefährdungspotenzial (Art. 19) halten, haben folgende Voraussetzungen zu erfüllen: *
+a. * Erlangung eines Nachweises über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen (Art. 23a) innert eines Jahres nach Erwerb des Hundes;
+b. * Bestehen einer anerkannten Prüfung über Gehorsam und Führigkeit
+(Art. 24 f.).
+1a
+Das Erfordernis gemäss Absatz 1 Buchstabe b entfällt, wenn eine Halterbewilligung eines anderen Kantons vorliegt. Der Kantonstierarzt oder die
+Kantonstierärztin kann in besonderen Fällen vom Erfordernis befreien, sofern die Sicherheit der Tierhaltung und Beachtung des Tierschutzes anderweitig beurteilt werden können. *
 2
 Für die Haltung von Hunden gemäss Artikel 19 Buchstaben a–f sowie
 Mischlingen mit Anteilen der betreffenden Rassen wird zudem vorausgesetzt, dass der Halter oder die Halterin mindestens 18 Jahre alt ist und die
 Lebensführung eine sichere und tierschutzkonforme Haltung des Hundes erwarten lässt.
 3
-Die Bewilligung zur Mehrhundehaltung wird erteilt, wenn kein spezielles Risiko und keine Missachtung des Tierschutzes erkennbar sind.
+Die Bewilligung zur Mehrhundehaltung (Art. 20) wird erteilt, wenn innert eines Jahres nach Erwerb des Hundes ein Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von Hunden und den Umgang mit ihnen
+(Art. 23a) erbracht wird sowie kein spezielles Risiko und keine Missachtung
+des Tierschutzes erkennbar sind. *
 4
 Gehört zur Mehrhundehaltung mindestens ein Hund der in Artikel 19 aufgelisteten Rassen, setzt die Bewilligungserteilung grundsätzlich voraus, dass
 alle Hunde die Prüfung über Gehorsam und Führigkeit bestanden haben.
@@ -367,6 +370,10 @@ Stösst ein solcher Hund zu einer bereits bewilligten Hundegruppe, so bedarf
 es einer neuen Bewilligung.
 5
 Vorbehalten bleibt die Übergangsbestimmung (Art. 37).
+
+6
+
+IX D/633/2
 Art. 22
 
 Zeitpunkt der Gesuchseinreichung
@@ -379,18 +386,16 @@ Monat seit Wohnsitznahme.
 2
 Vorbehalten bleibt die Übergangsbestimmung (Art. 37).
 Art. 23
-1
 
 Gesuchsunterlagen
+
+1
 
 Mit dem Gesuch sind folgende Unterlagen einzureichen:
 a.
 Personenausweis;
-b.
-Sachkundenachweis 1, sofern benötigt;
-6
-
-IX D/633/2
+b. * ……
+c.
 gültige Privathaftpflichtversicherung, die den Hund oder die Hunde in
 die versicherte Summe mit einschliesst.
 2
@@ -403,20 +408,43 @@ c.
 Handlungsfähigkeitszeugnis.
 3
 Innert 14 Tagen nach Erhalt nachzureichen sind:
-a.
-Sachkundenachweis 2;
+a. * Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von
+Hunden und den Umgang mit ihnen gemäss Artikel 23a;
 b.
 Bestätigung der bestandenen Prüfung gemäss den Artikeln 24 und 25.
-c.
+Art. 23a * Nachweis über Kenntnisse und Fähigkeiten der Hundehaltung
+1
 
+Als Nachweis über Kenntnisse und Fähigkeiten betreffend die Haltung von
+Hunden und den Umgang mit ihnen werden anerkannt:
+a.
+ein eidgenössischer Sachkundenachweis oder
+b.
+das Bestehen des kantonalen Ausbildungslehrganges.
+2
+Bei Hunden mit erhöhtem Gefährdungspotenzial (Art. 19) ist der Nachweis
+gemäss Absatz 1 mit jedem Hund zu erbringen. Bei Mehrhundehaltungen
+(Art. 20) ist der Nachweis gemäss Absatz 1 einmalig zu erbringen.
+3
+Der Kantonstierarzt bzw. die Kantonstierärztin regelt die Einzelheiten des
+kantonalen Ausbildungslehrganges.
 Art. 24
 
 Anerkannte Prüfungen
 
 1
 
-Im Sinne von Artikel 21 Absatz 1 gelten Prüfungen für Sport- und Gebrauchshunde der Schweizerischen und der Internationalen Kynologischen
-Gesellschaft (SKG/FCI) mit einem Prüfungsteil Unterordnung sowie bestimmte Spezialausbildungen für Hunde als anerkannt. Die anerkannten Prüfungen und Spezialausbildungen sind im Anhang aufgeführt.
+Im Sinne von Artikel 21 Absatz 1 Buchstabe b gelten Prüfungen für Sportund Gebrauchshunde der Schweizerischen und der Internationalen Kynologischen Gesellschaft (SKG/FCI) mit einem Prüfungsteil Unterordnung und
+Führigkeit sowie bestimmte Spezialausbildungen für Hunde als anerkannt.
+Die anerkannten Prüfungen und Spezialausbildungen sind im Anhang aufgeführt. *
+7
+
+IX D/633/2
+2
+
+Der Kantonstierarzt oder die Kantonstierärztin kann andere Prüfungen mit
+einem Prüfungsteil Unterordnung und Führigkeit anerkennen, sofern sie inhaltlich gleichwertig sind und von einer neutralen Prüfstelle abgenommen
+werden. *
 Art. 25
 
 Prüfungsbestehen; fehlender Prüfungserfolg
@@ -436,8 +464,7 @@ Die Leinen- und Maulkorbpflicht gemäss Artikel 31 Absatz 2 des Gesetzes
 entfällt, wenn die auswärtigen Halter oder Halterinnen:
 a.
 von Hunden gemäss Artikel 19 Buchstaben a–f sowie Mischlingen mit
-Anteilen der betreffenden Rassen über eine Erlaubnis des kantonstierärztlichen Dienstes zum freien Ausführen verfügen; eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche die persönlichen
-Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung
+Anteilen der betreffenden Rassen über eine Erlaubnis des kantonstierärztlichen Dienstes zum freien Ausführen verfügen; eine solche Erlaubnis wird Haltern und Halterinnen erteilt, welche die persönlichen Voraussetzungen gemäss Artikel 21 Absatz 2 erfüllen und eine Prüfung
 gemäss Artikel 24 bestanden haben oder über eine Halterbewilligung
 eines andern Kantons verfügen; zur Gesuchstellung sind die Unterlagen gemäss Artikel 23 einzureichen;
 b.
@@ -446,46 +473,47 @@ eine Prüfung gemäss Artikel 24 bestanden haben oder über eine Halterbewilligu
 2
 Die entsprechenden Nachweise sind stets mitzuführen und auf Verlangen
 den zur Kontrolle befugten Personen vorzuweisen.
-7
-
-IX D/633/2
 Art. 26
-1
-2
 
 Melde- und Registrierstelle; Vereinbarung
 
-Das Departement bezeichnet eine Melde- und Registrierstelle für Hunde. *
-Es schliesst mit ihr eine entsprechende Vereinbarung ab. *
+1
 
+Das Departement bezeichnet eine Melde- und Registrierstelle für Hunde. *
+2
+Es schliesst mit ihr eine entsprechende Vereinbarung ab. *
 Art. 27
+1
 
 Stammdaten; Datenerfassung und Datenzugriff der Gemeinden
-
-1
 
 Als Stammdaten registriert werden die in Artikel 16 Absatz 4 der eidgenössischen Tierseuchenverordnung aufgeführten Daten. *
 2
 Das Departement kann in der Vereinbarung mit der Melde- und Registrier stelle vorsehen, dass zusätzlich zu den Daten gemäss Absatz 1 folgende
 Angaben registriert werden: *
-a.
-die Erlangung der bundesrechtlich vorgeschriebenen Sachkundenachweise;
-b.
+a. * die Erlangung eines Nachweises über Kenntnisse und Fähigkeiten
+betreffend die Haltung von Hunden und den Umgang mit ihnen
+(Art. 23a);
+8
+
+IX D/633/2
 die Erteilung der Bewilligung zur Haltung eines Hundes mit erhöhtem
 Gefährdungspotenzial oder zur Mehrhundehaltung mit dem Bewilligungsdatum;
 c.
 Auflagen zur Hundehaltung.
 3
 Es kann für die Registrierung der Zusatzdaten eine andere Stelle vorsehen.
+b.
+
 Art. 28
 
-Sachkundenachweise
+Versicherungspflicht *
 
 1
 
 Die Hundehalter sind verpflichtet, spätestens einen Monat nach Erwerb
-des Sachkundenachweises oder der Sachkundenachweise gemäss Artikel 68 der eidgenössischen Tierschutzverordnung dem Einwohneramt der
-Wohngemeinde unaufgefordert eine Kopie zuzustellen.
+des Hundes dem Einwohneramt der Wohngemeinde unaufgefordert eine
+Kopie der Versicherungspolice zuzustellen. *
 Art. 29
 
 Zugriffsberechtigung weiterer Stellen
@@ -504,9 +532,10 @@ Meldepflichten des Kantonstierarztes oder der Kantonstierärztin
 Der Kantonstierarzt meldet der Melde- und Registrierstelle rechtskräftig
 verfügte Massnahmen zu verhaltensauffälligen Hunden. *
 Art. 31
-1
 
 Hundetaxe; Zuschlag
+
+1
 
 Die von den Hundehaltern oder Hundehalterinnen jährlich zu entrichtende
 Taxe beträgt 55 Franken pro Hund ab dem sechsten Lebensmonat.
@@ -514,12 +543,7 @@ Taxe beträgt 55 Franken pro Hund ab dem sechsten Lebensmonat.
 Personen, die Rennschlittenhunde zur eigenen Bestreitung von Rennen
 halten, und Züchter oder Züchterinnen von Rassehunden können anstelle
 der Einzeltaxe eine Gruppentaxe (Zwingerpauschale) entrichten.
-
-8
-
-IX D/633/2
 3
-
 Die Zwingerpauschale beträgt jährlich:
 a.
 für sechs bis elf Hunde
@@ -539,14 +563,20 @@ Art. 32
 1
 
 Stirbt ein Hund oder wird er dauerhaft nach ausserhalb des Kantons verbracht, können für ihn geleistete Tax- und Zuschlagszahlungen des laufenden Jahres auf einen neu angeschafften Hund übertragen werden.
+
+9
+
+IX D/633/2
 2
+
 Die hälftige Rückerstattung von Taxe und Zuschlag kann verlangt werden,
-wenn das betreffende Tier im ersten Halbjahr abgeht und nicht durch ein anderes ersetzt wird. Das Einwohneramt entscheidet über entsprechende Gesuche.
+wenn das betreffende Tier im ersten Halbjahr abgeht und nicht durch ein
+anderes ersetzt wird. Das Einwohneramt entscheidet über entsprechende
+Gesuche.
 Art. 33
+1
 
 Befreiungsgründe
-
-1
 
 Von Hundetaxe und Zuschlag befreit sind:
 a.
@@ -578,7 +608,8 @@ j.
 ausgebildete Herdenschutzhunde.
 2
 Der Kantonstierarzt oder die Kantonstierärztin entscheidet über entsprechende Gesuche.
-9
+
+10
 
 IX D/633/2
 5. Gebühren und Entschädigungen
@@ -613,8 +644,7 @@ Leistungen von beauftragten Tierärzten oder Tierärztinnen respektive deren Hil
 Art. 36
 1
 
-Zur Erhebung der Entsorgungsgebühren und der Entsorgungsbeiträge
-gemäss Artikel 12 Absatz 1 Buchstaben a und b werden die Rechnungen als
+Zur Erhebung der Entsorgungsgebühren und der Entsorgungsbeiträge gemäss Artikel 12 Absatz 1 Buchstaben a und b werden die Rechnungen als
 Verfügungen ausgestaltet.
 2
 Gegen diese Rechnungen kann binnen 30 Tagen beim Kantonstierarzt oder
@@ -635,10 +665,10 @@ nach Artikel 23.
 1)
 2)
 
-10
-
 GS III G/2
 Gebührentarif, BR 914.350.
+
+11
 
 IX D/633/2
 2
@@ -648,7 +678,8 @@ erkennbar sind.
 3
 Kann eine ordentliche Bewilligung nicht erteilt werden, entscheidet der
 Kantonstierarzt oder die Kantonstierärztin im Einzelfall, ob die Verweigerung
-der weiteren Haltung unter den konkreten Umständen gerechtfertigt ist; andernfalls erteilt er eine Übergangsbewilligung mit den erforderlichen Auflagen zum Schutz der Allgemeinheit.
+der weiteren Haltung unter den konkreten Umständen gerechtfertigt ist;
+andernfalls erteilt er eine Übergangsbewilligung mit den erforderlichen Auflagen zum Schutz der Allgemeinheit.
 Art. 38
 
 Aufhebung bisherigen Rechts
@@ -659,7 +690,7 @@ Mit dem Inkrafttreten der vorliegenden Verordnung werden folgende Erlasse aufgeh
 a.
 kantonale Verordnung zum eidgenössischen Tierseuchengesetz; 1)
 b.
-Verordnung über die Beseitigung von Tierkörpern; 2)
+Verordnung über die Beseitigung von Tierkörpern;2)
 c.
 Beschluss vom 18. November 1996 über die Hundetaxen; 3)
 d.
@@ -695,33 +726,33 @@ Gehorsamkeitsprüfung (Obedience);
 Lawinenhund (LawH);
 9.
 Katastrophenhund (KH);
-10. Wasserarbeitshund (WAH).
-2
-Ebenso anerkannt sind:
-1.
-Jagdhunde mit erfüllter Anlageprüfung;
+10. * Wasserarbeitshund (WAH);
+11. * andere vom Kantonstierarzt oder von der Kantonstierärztin als gleichwertig anerkannte Prüfungen.
 1)
 2)
 3)
 4)
+
+12
 
 GS IX D/633/2
 GS IX D/633/3
 GS VI C/4/6
 GS IX D/633/4
 
-11
-
 IX D/633/2
+2
+
+Ebenso anerkannt sind:
+1.
+Jagdhunde mit erfüllter Anlageprüfung;
 2.
-3.
-4.
-
-12
-
 Dienst- und Einsatzhunde von Polizei, Militär, REDOG, SAC und Zoll;
-Blindenführhunde;
-Therapie- und Assistenzhunde.
+3. * einsatzfähige Blindenführhunde;
+4. * einsatzfähige Therapie- und Assistenzhunde;
+5. * einsatzfähige Herdenschutzhunde.
+
+13
 
 IX D/633/2
 
@@ -1016,7 +1047,200 @@ aufgehoben
 
 SBE 2016 04
 
-13
+06.07.2017
+
+01.08.2017
+
+Art. 21 Abs. 1
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 21 Abs. 1, a.
+
+eingefügt
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 21 Abs. 1, b.
+
+eingefügt
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 21 Abs. 1a
+
+eingefügt
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 21 Abs. 3
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 23 Abs. 1, b.
+
+aufgehoben
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 23 Abs. 3, a.
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 23a
+
+eingefügt
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 24 Abs. 1
+
+geändert
+
+SBE 2017 13
+
+14
+
+IX D/633/2
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+06.07.2017
+
+01.08.2017
+
+Art. 24 Abs. 2
+
+eingefügt
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 27 Abs. 2, a.
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 28
+
+Sachüberschrift geänd.
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. 28 Abs. 1
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. A1-1 Abs. 1, 10.
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. A1-1 Abs. 1, 11.
+
+eingefügt
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. A1-1 Abs. 2, 3.
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. A1-1 Abs. 2, 4.
+
+geändert
+
+SBE 2017 13
+
+06.07.2017
+
+01.08.2017
+
+Art. A1-1 Abs. 2, 5.
+
+eingefügt
+
+SBE 2017 13
+
+15
 
 IX D/633/2
 
@@ -1191,6 +1415,106 @@ eingefügt
 
 SBE 2016 04
 
+Art. 21 Abs. 1
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. 21 Abs. 1, a.
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
+Art. 21 Abs. 1, b.
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
+Art. 21 Abs. 1a
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
+Art. 21 Abs. 3
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. 23 Abs. 1, b.
+
+06.07.2017
+
+01.08.2017
+
+aufgehoben
+
+SBE 2017 13
+
+Art. 23 Abs. 3, a.
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. 23a
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
+Art. 24 Abs. 1
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. 24 Abs. 2
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
 Art. 25a
 
 11.02.2014
@@ -1241,6 +1565,36 @@ geändert
 
 SBE 2015 56
 
+Art. 27 Abs. 2, a.
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. 28
+
+06.07.2017
+
+01.08.2017
+
+Sachüberschrift geänd.
+
+SBE 2017 13
+
+Art. 28 Abs. 1
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
 Art. 29 Abs. 1
 
 15.12.2015
@@ -1270,6 +1624,19 @@ Art. 35 Abs. 1
 geändert
 
 SBE 2016 04
+
+16
+
+IX D/633/2
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 35 Abs. 2
 
@@ -1311,4 +1678,54 @@ aufgehoben
 
 SBE 2016 04
 
-14
+Art. A1-1 Abs. 1, 10.
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. A1-1 Abs. 1, 11.
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
+Art. A1-1 Abs. 2, 3.
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. A1-1 Abs. 2, 4.
+
+06.07.2017
+
+01.08.2017
+
+geändert
+
+SBE 2017 13
+
+Art. A1-1 Abs. 2, 5.
+
+06.07.2017
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 13
+
+17
