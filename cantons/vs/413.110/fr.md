@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.110"
 title: "Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen"
 lang: "fr"
-version: "2010-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.110/versions/1745/show_as_json"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.110/versions/2295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18668"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement<br>concernant les études gymnasiales et les examens de maturité
 
-du 10.06.2009 (état 01.09.2010)
+du 10.06.2009 (état 01.08.2017)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -69,7 +69,7 @@ arrête:
 
 ###### Art. 6 Conditions d'admission en première année
 
-<sup>1</sup> Sont admis au collège les élèves des cycles d'orientation du canton qui remplissent les conditions fixées aux articles 19, 20 et 21 de la loi concernant le cycle d'orientation du 13 mai 1987.
+<sup>1</sup> Sont admis au collège les élèves des cycles d'orientation du canton qui remplissent les conditions fixées à l'article 66 de la loi concernant le cycle d'orientation du 10 septembre 2009. \*
 
 <sup>2</sup> Les élèves provenant de cycles d'orientation privés et autorisés par le canton sont admis aux mêmes conditions que ceux provenant de l'école publique.
 
@@ -110,9 +110,9 @@ arrête:
 <sup>1</sup> Au cours des cinq ans qui précèdent les examens de maturité, l'enseignement comporte:
 
 - a) les disciplines fondamentales, soit:
-  -  la langue première: le français pour le Valais romand et l'allemand pour le Haut-Valais,
-  -  la deuxième langue: l'allemand ou le français selon la région linguistique,
-  -  une troisième langue: l'anglais, l'italien ou le grec,
+  -  la langue I: le français pour le Valais romand et l'allemand pour le Haut-Valais,
+  -  la langue II: l'allemand ou le français selon la région linguistique,
+  -  la langue III: l'anglais, l'italien ou le grec,
   -  les mathématiques,
   -  les arts visuels,
   -  la biologie,
@@ -156,7 +156,7 @@ arrête:
 - e) l'éducation physique;
 - f) le travail de maturité.
 
-<sup>2</sup> Le Département, en accord avec chaque collège, fixe les options spécifiques et complémentaires ainsi que la troisième langue qui sont offertes aux élèves.
+<sup>2</sup> Le Département, en accord avec chaque collège, fixe les options spécifiques et complémentaires ainsi que la langue III qui sont offertes aux élèves. \*
 
 ###### Art. 13 Disciplines combinées
 
@@ -188,7 +188,7 @@ arrête:
 
 <sup>3</sup> Les modalités d'exécution du travail de maturité, la conduite de ce travail ainsi que les critères d'évaluation sont fixés dans les directives du Département.
 
-<sup>4</sup> Le travail de maturité fait partie des branches de maturité mentionnée à l'article 34. Il est noté.
+<sup>4</sup> Le travail de maturité fait partie des disciplines de maturité mentionnées à l'article 34. Il est noté. \*
 
 ###### Art. 18 Mention "bilingue"
 
@@ -220,15 +220,15 @@ arrête:
 
 <sup>2</sup> Parmi celles-ci, un premier groupe de disciplines comporte:
 
-- a) la langue première;
-- b) la deuxième langue;
-- c) la troisième langue;
+- a) \* la langue I;
+- b) \* la langue II;
+- c) \* la langue III;
 - d) les mathématiques;
 - e) l'option spécifique, dès la 2<sup>e</sup> année.
 
 <sup>3</sup> Dans les collèges francophones, les disciplines figurant dans le choix de première année (latin ou italien/économie) sont également intégrées dans le premier groupe.
 
-<sup>4</sup> Dans le collège germanophone, le latin ou l'italien est intégré dans le premier groupe.
+<sup>4</sup> … \*
 
 ###### Art. 22 Echelle des notes
 
@@ -264,9 +264,9 @@ arrête:
 
 ###### Art. 25 Calcul de la moyenne semestrielle et annuelle des disciplines combinées.
 
-<sup>1</sup> La moyenne semestrielle des disciplines combinées s'obtient en faisant la moyenne pondérée des notes des branches concernées en fonction de la dotation horaire.
+<sup>1</sup> La moyenne semestrielle des disciplines combinées s'obtient en faisant la moyenne pondérée des notes des disciplines concernées en fonction de la dotation horaire. \*
 
-<sup>2</sup> La moyenne annuelle s'obtient en calculant d'abord la moyenne annuelle de chacune des branches, puis en faisant leur moyenne pondérée en fonction de la dotation horaire.
+<sup>2</sup> La moyenne annuelle s'obtient en calculant d'abord la moyenne annuelle de chacune des disciplines, puis en faisant leur moyenne pondérée en fonction de la dotation horaire. \*
 
 ###### Art. 26 Conditions de promotion annuelle
 
@@ -289,11 +289,13 @@ arrête:
 
 ###### Art. 29 Redoublement d'une classe
 
-<sup>1</sup> Un seul redoublement de classe est autorisé entre la 1<sup>re</sup> et la 4<sup>e</sup> année d'études. Le Département peut accorder des dérogations.
+<sup>1</sup> L'élève ne peut répéter qu'une fois la même année de programme. \*
+
+<sup>2</sup> Le Département peut accorder des dérogations. \*
 
 ###### Art. 30 Changement d'option et saut d'une classe
 
-<sup>1</sup> Les changements d'options spécifiques, de branches dans les disciplines fondamentales (troisième langue, domaine des arts) ou de niveau de mathématiques ainsi que le passage du bilingue au non-bilingue ou inversement sont de la compétence du recteur, l'élève et son représentant légal entendus.
+<sup>1</sup> Les changements d'options spécifiques, de branches dans les disciplines fondamentales (langue III, domaine des arts) ou de niveau de mathématiques ainsi que le passage du bilingue au non-bilingue ou inversement sont de la compétence du recteur, l'élève et son représentant légal entendus. \*
 
 <sup>2</sup> L'élève qui se distingue par d'excellents résultats scolaires et qui possède en même temps les ressources morales et les aptitudes adéquates peut demander à la fin d'une année scolaire, de sauter une année d'études. Dans ce cas le recteur décide sur préavis des maîtres intéressés. Le Département doit être informé de la décision.
 
@@ -309,25 +311,25 @@ arrête:
 
 <sup>1</sup> Sont admis à cette session les candidats ayant suivi le collège comme élèves réguliers au moins pendant toute la dernière année. Le Département peut accorder des dérogations.
 
-###### Art. 33 Branches d'examen
+###### Art. 33 Disciplines d'examen \*
 
 <sup>1</sup> Chaque année, l'Etat organise une session officielle des examens de maturité. Font l'objet d'un examen oral et écrit les disciplines suivantes:
 
-- a) la langue première;
-- b) la deuxième langue;
+- a) \* la langue I;
+- b) \* la langue II;
 - c) les mathématiques;
 - d) l'option spécifique;
-- e) la troisième langue.
+- e) \* la langue III.
 
-###### Art. 34 Branches de maturité
+###### Art. 34 Disciplines de maturité \*
 
-<sup>1</sup> Sont prises en considération pour l'obtention de la maturité les branches suivantes:
+<sup>1</sup> Sont prises en considération pour l'obtention de la maturité les disciplines suivantes: \*
 
-- a) la langue première;
-- b) la deuxième langue;
+- a) \* la langue I;
+- b) \* la langue II;
 - c) les mathématiques;
 - d) l'option spécifique;
-- e) la troisième langue;
+- e) \* la langue III;
 - f) les arts;
 - g) la biologie;
 - h) la chimie;
@@ -372,9 +374,9 @@ arrête:
 
 ###### Art. 39 Critères de réussite
 
-<sup>1</sup> Le certificat de maturité est obtenu si pour l'ensemble des disciplines de maturité (art. 33) le double de la somme de tous les écarts inférieurs à la note 4.0 n'est pas supérieur à la somme simple de tous les écarts vers le haut par rapport à cette même note.
+<sup>1</sup> Le certificat de maturité est obtenu si pour l'ensemble des disciplines de maturité (art. 34) le double de la somme de tous les écarts inférieurs à la note 4.0 n'est pas supérieur à la somme simple de tous les écarts vers le haut par rapport à cette même note. \*
 
-<sup>2</sup> Dans les 14 disciplines (art. 33), le candidat ne peut avoir plus de quatre notes inférieures à 4.0.
+<sup>2</sup> Dans les 14 disciplines (art. 34), le candidat ne peut avoir plus de quatre notes inférieures à 4.0. \*
 
 <sup>3</sup> La somme des points des disciplines du premier groupe (art. 21 al. 2) doit être de 20 points au moins.
 
@@ -412,7 +414,7 @@ arrête:
 
 <sup>1</sup> Toute fraude est passible de sanction et entraîne l'intervention du surveillant ou de l'expert. Tant que la sanction n'est pas prononcée, le candidat poursuit l'examen.
 
-<sup>2</sup> Dans tous les cas de fraude, le surveillant ou l'expert adresse un rapport écrit à la direction de l'établissement. Celle-ci transmet immédiatement le rapport accompagné de son préavis de sanction au président de la Commission cantonale de l'enseignement secondaire. Cette dernière fixe la sanction qui peut aller de l'exclusion de la session d'examens à la perte de tout droit de se présenter aux examens de maturité dans un collège valaisan.
+<sup>2</sup> Dans tous les cas de fraude, le surveillant ou l'expert adresse un rapport écrit à la direction de l'établissement. Celle-ci transmet immédiatement le rapport accompagné de son préavis au président de la Commission cantonale de l'enseignement secondaire. Cette dernière fixe la sanction qui peut aller de l'exclusion de la session d'examens à la perte de tout droit de se présenter aux examens de maturité dans un collège valaisan. \*
 
 <sup>3</sup> Pendant les examens écrits, il est interdit aux candidats aux candidats de communiquer entre eux et de quitter la salle sauf autorisation.
 
@@ -429,7 +431,7 @@ arrête:
 <sup>3</sup> L'élève qui choisit de répéter la cinquième année d'études se présente à la session d'examens de maturité 2012 respectivement 2013. Les conditions auxquelles est soumise la répétition et la réussite de cette cinquième année sont celles prévues par le règlement concernant les études gymnasiales et les examens de maturité dans le canton du Valais du 10 juin 2009. En outre: \*
 
 - a) l'élève sera examiné lors des examens finaux sur la matière de la quatrième année qu'il a fréquentée et sur la cinquième année redoublée;
-- b) l'élève peut demander de refaire un examen dans l'une des branches dont l'enseignement a pris fin avant la 5<sup>e</sup> année, pour autant que la note obtenue soit inférieure à 4.0. Le résultat de cet examen est retenu comme note de maturité pour cette branche.
+- b) \* l'élève peut demander de refaire un examen dans l'une des disciplines dont l'enseignement a pris fin avant la 5<sup>e</sup> année, pour autant que la note obtenue soit inférieure à 4.0. Le résultat de cet examen est retenu comme note de maturité pour cette discipline.
 
 ###### Art. 46 Voies et procédure de recours
 
@@ -463,12 +465,68 @@ RCV BO/Abl. 36/2009
 | 16.02.2011 | 01.09.2010 | Art. 45 | titre modifié | BO/Abl. 8/2011 |
 | 16.02.2011 | 01.09.2010 | Art. 45 al. 1 | modifié | BO/Abl. 8/2011 |
 | 16.02.2011 | 01.09.2010 | Art. 45 al. 3 | modifié | BO/Abl. 8/2011 |
+| 08.02.2017 | 01.08.2017 | Art. 6 al. 1 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 al. 1, a), 1. | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 al. 1, a), 2. | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 al. 1, a), 3. | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 al. 2 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 17 al. 4 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 al. 2, a) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 al. 2, b) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 al. 2, c) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 al. 4 | abrogé | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 25 al. 1 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 25 al. 2 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 29 al. 1 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 29 al. 2 | introduit | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 30 al. 1 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 | titre modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 al. 1, a) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 al. 1, b) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 al. 1, e) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 | titre modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 al. 1 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 al. 1, a) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 al. 1, b) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 al. 1, e) | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 39 al. 1 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 39 al. 2 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 44 al. 2 | modifié | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 45 al. 3, b) | modifié | BO/Abl. 7/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.06.2009 | 01.09.2008 | première version | BO/Abl. 36/2009 |
+| Art. 6 al. 1 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 12 al. 1, a), 1. | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 12 al. 1, a), 2. | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 12 al. 1, a), 3. | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 12 al. 2 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 17 al. 4 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 21 al. 2, a) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 21 al. 2, b) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 21 al. 2, c) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 21 al. 4 | 08.02.2017 | 01.08.2017 | abrogé | BO/Abl. 7/2017 |
+| Art. 25 al. 1 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 25 al. 2 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 29 al. 1 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 29 al. 2 | 08.02.2017 | 01.08.2017 | introduit | BO/Abl. 7/2017 |
+| Art. 30 al. 1 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 33 | 08.02.2017 | 01.08.2017 | titre modifié | BO/Abl. 7/2017 |
+| Art. 33 al. 1, a) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 33 al. 1, b) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 33 al. 1, e) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 34 | 08.02.2017 | 01.08.2017 | titre modifié | BO/Abl. 7/2017 |
+| Art. 34 al. 1 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 34 al. 1, a) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 34 al. 1, b) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 34 al. 1, e) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 39 al. 1 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 39 al. 2 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
+| Art. 44 al. 2 | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |
 | Art. 45 | 16.02.2011 | 01.09.2010 | titre modifié | BO/Abl. 8/2011 |
 | Art. 45 al. 1 | 16.02.2011 | 01.09.2010 | modifié | BO/Abl. 8/2011 |
 | Art. 45 al. 3 | 16.02.2011 | 01.09.2010 | modifié | BO/Abl. 8/2011 |
+| Art. 45 al. 3, b) | 08.02.2017 | 01.08.2017 | modifié | BO/Abl. 7/2017 |

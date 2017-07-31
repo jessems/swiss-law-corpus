@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "413.110"
 title: "Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen"
 lang: "de"
-version: "2010-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/413.110/versions/1745/show_as_json"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/413.110/versions/2295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18668"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Schulzeit am Gymnasium und die Maturitätsprüfungen
 
-vom 10.06.2009 (Stand 01.09.2010)
+vom 10.06.2009 (Stand 01.08.2017)
 
 Der Staatsrat des Kantons Wallis
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 6 Aufnahmebedingungen ins erste Jahr
 
-<sup>1</sup> Schüler der Orientierungsschulen des Kantons, welche die in Artikel 19, 20 und 21 festgelegten Bedingungen des Gesetzes über die Orientierungsschulen vom 13. Mai 1987 erfüllen, können ins Kollegium aufgenommen werden.
+<sup>1</sup> Schüler der Orientierungsschulen des Kantons, welche die in Artikel 66 festgelegten Bedingungen des Gesetzes über die Orientierungsschulen vom 10 September 2009 erfüllen, können ins Kollegium aufgenommen werden. \*
 
 <sup>2</sup> Schüler von privaten und vom Kanton anerkannten Orientierungsschulen werden zu den gleichen Bedingungen zugelassen wie Schüler der öffentlichen Schule.
 
@@ -110,9 +110,9 @@ beschliesst:
 <sup>1</sup> Während der fünf Jahre, die der Maturitätsprüfungen vorausgehen, umfasst der Unterricht folgende Fächer:
 
 - a) Grundlagenfächer:
-  -  die Erstsprache: Deutsch für das Oberwallis und Französisch für das Unterwallis,
-  -  die zweite Sprache: Französisch oder Deutsch, je nach Sprachregion,
-  -  eine dritte Sprache: Englisch, Italienisch oder Griechisch,
+  -  Sprache I: Deutsch für das Oberwallis und Französisch für das Unterwallis,
+  -  Sprache II: Französisch oder Deutsch, je nach Sprachregion,
+  -  Sprache III: Englisch, Italienisch oder Griechisch,
   -  Mathematik,
   -  Visuelle Kunst,
   -  Biologie,
@@ -156,7 +156,7 @@ beschliesst:
 - e) Sporterziehung;
 - f) Die Maturitätsarbeit.
 
-<sup>2</sup> Das Department legt im Einvernehmen mit jedem Kollegium die den Schülern angebotenen Schwerpunkt- und Ergänzungsfächer sowie die dritte Sprache fest.
+<sup>2</sup> Das Department legt im Einvernehmen mit jedem Kollegium die den Schülern angebotenen Schwerpunkt- und Ergänzungsfächer sowie die Sprache III fest. \*
 
 ###### Art. 13 Kombinierte Fächer
 
@@ -188,7 +188,7 @@ beschliesst:
 
 <sup>3</sup> Das Departement erlässt Ausführungsbestimmungen zur Maturaarbeit, zu deren Betreuung und Bewertungskriterien.
 
-<sup>4</sup> Die Maturaarbeit ist Teil der unter Artikel 34 erwähnten Maturitätsfächer. Sie wird benotet.
+<sup>4</sup> Die Maturaarbeit ist Teil der unter Artikel 34 erwähnten Maturitätsfächer. Sie wird benotet. \*
 
 ###### Art. 18 Hinweis "zweisprachige Matura"
 
@@ -220,15 +220,15 @@ beschliesst:
 
 <sup>2</sup> Darunter fallen folgende Fächer in die erste Gruppe:
 
-- a) Erstsprache;
-- b) Zweite Sprache;
-- c) Dritte Sprache;
+- a) \* Sprache I;
+- b) \* Sprache II;
+- c) \* Sprache III;
 - d) Mathematik;
 - e) Schwerpunktfach, ab dem 2. Schuljahr.
 
 <sup>3</sup> In den Kollegien des Unterwallis sind die Fächer des ersten Jahres (Latein oder Italienisch/Wirtschaft) ebenfalls der ersten Gruppe zugeteilt.
 
-<sup>4</sup> Im Kollegium des Oberwallis sind die Fächer Latein und Italienisch der ersten Gruppe zugeteilt.
+<sup>4</sup> … \*
 
 ###### Art. 22 Notenskala
 
@@ -264,9 +264,9 @@ beschliesst:
 
 ###### Art. 25 Berechnung des Semester- und Jahresdurchschnitts der kombinierten Fächer
 
-<sup>1</sup> Der Semesterdurchschnitt der kombinierten Fächer ergibt sich aus dem gewichteten Durchschnitt der betroffenen Fächer entsprechend der Stundenzuteilung.
+<sup>1</sup> Der Semesterdurchschnitt der kombinierten Fächer ergibt sich aus dem gewichteten Durchschnitt der betroffenen Fächer entsprechend der Stundenzuteilung. \*
 
-<sup>2</sup> Der Jahresdurchschnitt ergibt sich, indem zuerst die Jahresdurchschnittsnote jedes Faches und anschliessend der gewichtete Durchschnitt entsprechend der Stundenzuteilung berechnet werden.
+<sup>2</sup> Der Jahresdurchschnitt ergibt sich, indem zuerst die Jahresdurchschnittsnote jedes Faches und anschliessend der gewichtete Durchschnitt entsprechend der Stundenzuteilung berechnet werden. \*
 
 ###### Art. 26 Jährliche Promotionsbedingungen
 
@@ -289,11 +289,13 @@ beschliesst:
 
 ###### Art. 29 Wiederholen einer Klasse
 
-<sup>1</sup> Eine einzige Jahrgangsstufe kann zwischen dem 1. und dem 4. Schuljahr wiederholt werden. Das Departement kann Ausnahmen bewilligen
+<sup>1</sup> Die Schüler können die gleiche Klasse nur einmal wiederholen. \*
+
+<sup>2</sup> Das Departement kann Ausnahmen bewilligen. \*
 
 ###### Art. 30 Fächerwechsel und Überspringen einer Klasse
 
-<sup>1</sup> Der Wechsel der Schwerpunktfächer, der Grundlagenfächer (dritte Sprache, Visuelle Kunst und Musik) oder des Niveaus in der Mathematik sowie der Übertritt vom zweisprachigen zum nicht zweisprachigen Unterricht oder umgekehrt liegt in der Kompetenz des Rektors. Der Schüler und sein gesetzlicher Vertreter werden angehört.
+<sup>1</sup> Der Wechsel der Schwerpunktfächer, der Grundlagenfächer (Sprache III, Visuelle Kunst und Musik) oder des Niveaus in der Mathematik sowie der Übertritt vom zweisprachigen zum nicht zweisprachigen Unterricht oder umgekehrt liegt in der Kompetenz des Rektors. Der Schüler und sein gesetzlicher Vertreter werden angehört. \*
 
 <sup>2</sup> Der Schüler, der sich durch vortreffliche Leistungen auszeichnet und gleichzeitig über entsprechende Einstellung und Fähigkeiten verfügt, kann auf Ende des Schuljahres ein Gesuch einreichen, um eine Klasse zu überspringen. In diesem Fall entscheidet der Rektor nach Stellungnahme der betroffenen Lehrpersonen. Das Departement muss über diesen Entscheid informiert werden.
 
@@ -309,25 +311,25 @@ beschliesst:
 
 <sup>1</sup> Es werden nur jene Kandidaten zu den Prüfungen zugelassen, die mindestens während des letzten Schuljahres regelmässig das entsprechende Kollegium besucht haben. Das Departement kann Ausnahmen zulassen.
 
-###### Art. 33 Prüfungsfächer
+###### Art. 33 Prüfungsfächer \*
 
 <sup>1</sup> Jedes Jahr organisiert der Staat offizielle Maturitätsprüfungen. In folgenden Fächern werden mündliche und schriftliche Prüfungen abgelegt:
 
-- a) Erstsprache;
-- b) Zweite Sprache;
+- a) \* Sprache I;
+- b) \* Sprache II;
 - c) Mathematik;
 - d) Schwerpunktfach;
-- e) Dritte Sprache.
+- e) \* Sprache III.
 
-###### Art. 34 Maturitätsfächer
+###### Art. 34 Maturitätsfächer \*
 
-<sup>1</sup> Für den Erhalt der Maturität werden folgende Fächer berücksichtigt:
+<sup>1</sup> Für den Erhalt der Maturität werden folgende Fächer berücksichtigt: \*
 
-- a) Erstsprache;
-- b) Zweite Sprache;
+- a) \* Sprache I;
+- b) \* Sprache II;
 - c) Mathematik;
 - d) Schwerpunktfach;
-- e) Dritte Sprache;
+- e) \* Sprache III;
 - f) Kunst;
 - g) Biologie;
 - h) Chemie;
@@ -372,9 +374,9 @@ beschliesst:
 
 ###### Art. 39 Voraussetzungen für das Bestehen der Prüfung
 
-<sup>1</sup> Die Maturitätsprüfung ist bestanden, wenn in allen Maturitätsfächern (Art. 33) die doppelte Summe aller Notenabweichungen von 4.0 nach unten nicht grösser ist als die einfach berechnete Summe aller Notenabweichungen von 4.0 nach oben.
+<sup>1</sup> Die Maturitätsprüfung ist bestanden, wenn in allen Maturitätsfächern (Art. 34) die doppelte Summe aller Notenabweichungen von 4.0 nach unten nicht grösser ist als die einfach berechnete Summe aller Notenabweichungen von 4.0 nach oben. \*
 
-<sup>2</sup> In den 14 Fächern (Art. 33) darf der Kandidat nicht mehr als vier Noten unter 4.0 haben.
+<sup>2</sup> In den 14 Fächern (Art. 34) darf der Kandidat nicht mehr als vier Noten unter 4.0 haben. \*
 
 <sup>3</sup> Die Summe der Punkte der Fächer der ersten Gruppe (Art. 21 Abs. 2) muss mindestens 20 Punkte betragen.
 
@@ -412,7 +414,7 @@ beschliesst:
 
 <sup>1</sup> Jeder Betrug wird bestraft und hat das Einreifen des Aufsehers oder des Experten zur Folge. Solange die Strafe nicht ausgesprochen ist, darf der Kandidat seine Maturitätsprüfung fortsetzen.
 
-<sup>2</sup> In allen Fällen des Examensbetrugs hat der Aufseher oder Experte einen schriftlichen Bericht an die Schulleitung zu richten. Diese leitet den Bericht, begleitet mit einem Strafantrag, sofort dem Präsidenten der Kommission zu. Diese setzt die Strafe fest, die vom Ausschluss an der Prüfungssession bis zum Verlust auf jeglichen Anspruch, an einem Walliser Kollegium zu den Maturitätsprüfungen zugelassen zu werden führen kann.
+<sup>2</sup> In allen Fällen des Examenbetrugs hat der Aufseher oder Experte einen schriftlichen Bericht an die Schulleitung zu richten. Diese leitet den Bericht, begleitet mit einer Vormeinung, sofort dem Präsidenten der Kommission zu. Diese setzt die Strafe fest, die vom Ausschluss aus der Prüfungssession bis zum Verlust auf jeglichen Anspruch, an einem Walliser Kollegium zu den Maturitätsprüfungen zugelassen zu werden führen kann. \*
 
 <sup>3</sup> Während der schriftlichen Prüfungen ist es den Kandidaten untersagt, miteinander zu sprechen oder den Saal ohne Erlaubnis zu verlassen.
 
@@ -429,7 +431,7 @@ beschliesst:
 <sup>3</sup> Der Schüler, der als Repetent die fünfte Klasse absolviert, muss sich den Maturitätsprüfungen 2012, respektive 2013 stellen. Die Bedingungen im Zusammenhang mit der Wiederholung der fünften Klasse sind im Reglement über die Schulzeit am Gymnasium und die Maturitätsprüfungen vom 10. Juni 2009 geregelt. Für die Maturitätsprüfungen: \*
 
 - a) der Schüler wird an der Schlussprüfung über den Unterrichtsstoff des vierten Schuljahres, das er besucht hat, sowie des wiederholten fünften Schuljahres geprüft;
-- b) der Schüler kann verlangen, in einem vor dem fünften Jahr abgeschlossenen Fach eine Prüfung abzulegen, wenn die Note unter 4.0 liegt. Die Note dieser Prüfung gilt als Maturitätsnote in diesem Fach.
+- b) \* der Schüler kann verlangen, in einem vor dem fünften Jahr abgeschlossenen Fach eine Prüfung abzulegen, wenn die Note unter 4.0 liegt. Die Note dieser Prüfung gilt als Maturitätsnote in diesem Fach.
 
 ###### Art. 46 Rechtsweg und Beschwerdeverfahren
 
@@ -463,12 +465,68 @@ CSW BO/Abl. 36/2009
 | 16.02.2011 | 01.09.2010 | Art. 45 | Titel geändert | BO/Abl. 8/2011 |
 | 16.02.2011 | 01.09.2010 | Art. 45 Abs. 1 | geändert | BO/Abl. 8/2011 |
 | 16.02.2011 | 01.09.2010 | Art. 45 Abs. 3 | geändert | BO/Abl. 8/2011 |
+| 08.02.2017 | 01.08.2017 | Art. 6 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 1, a), 1. | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 1, a), 2. | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 1, a), 3. | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 12 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 17 Abs. 4 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 2, a) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 2, b) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 2, c) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 21 Abs. 4 | aufgehoben | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 25 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 25 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 29 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 29 Abs. 2 | eingefügt | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 30 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 | Titel geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 Abs. 1, a) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 Abs. 1, b) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 33 Abs. 1, e) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 | Titel geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1, a) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1, b) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 34 Abs. 1, e) | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 39 Abs. 1 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 39 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 44 Abs. 2 | geändert | BO/Abl. 7/2017 |
+| 08.02.2017 | 01.08.2017 | Art. 45 Abs. 3, b) | geändert | BO/Abl. 7/2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.06.2009 | 01.09.2008 | Erstfassung | BO/Abl. 36/2009 |
+| Art. 6 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 1, a), 1. | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 1, a), 2. | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 1, a), 3. | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 12 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 17 Abs. 4 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 2, a) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 2, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 2, c) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 21 Abs. 4 | 08.02.2017 | 01.08.2017 | aufgehoben | BO/Abl. 7/2017 |
+| Art. 25 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 25 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 29 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 29 Abs. 2 | 08.02.2017 | 01.08.2017 | eingefügt | BO/Abl. 7/2017 |
+| Art. 30 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 33 | 08.02.2017 | 01.08.2017 | Titel geändert | BO/Abl. 7/2017 |
+| Art. 33 Abs. 1, a) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 33 Abs. 1, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 33 Abs. 1, e) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 | 08.02.2017 | 01.08.2017 | Titel geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1, a) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 34 Abs. 1, e) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 39 Abs. 1 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 39 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
+| Art. 44 Abs. 2 | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
 | Art. 45 | 16.02.2011 | 01.09.2010 | Titel geändert | BO/Abl. 8/2011 |
 | Art. 45 Abs. 1 | 16.02.2011 | 01.09.2010 | geändert | BO/Abl. 8/2011 |
 | Art. 45 Abs. 3 | 16.02.2011 | 01.09.2010 | geändert | BO/Abl. 8/2011 |
+| Art. 45 Abs. 3, b) | 08.02.2017 | 01.08.2017 | geändert | BO/Abl. 7/2017 |
