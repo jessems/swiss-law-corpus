@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2016-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2240/show_as_json"
+version: "2017-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/2427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.08.2016)
+Vom 19.05.2010 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>3</sup> Für die Promotion zählt in der 2. Klasse bei den Grundlagenfächern Biologie und Chemie das Mittel der beiden Noten, gebildet aus der Note Chemie des 1. Semesters und der Note Biologie des 2. Semesters.
 
-<sup>4</sup> Im Bereich Erziehung und Gestaltung zählt in der 2. und 3. Klasse von den Grundlagenfächern Bildnerisches Gestalten und Musik letzteres für die Promotion und zwar zusammen mit dem berufsfeldbezogenen Fach Instrument (Mittel der beiden Noten).
+<sup>4</sup> Im Bereich Erziehung und Gestaltung zählt in der 1., 2. und 3. Klasse von den Grundlagenfächern Bildnerisches Gestalten und Musik letzteres für die Promotion, zusammen mit dem berufsfeldbezogenen Fach Instrument (Mittel der beiden Noten). \*
 
 <sup>5</sup> Ergibt das Mittel der Noten gemäss Absatz 3 und 4 einen Viertelswert, wird auf die nächsthöhere halbe oder ganze Note gerundet.
 
@@ -486,6 +486,7 @@ Dr. Grünenfelder
 | 28.10.2015 | 01.08.2016 | § 21 | aufgehoben | 2016/3-03 |
 | 28.10.2015 | 01.08.2016 | § 35 | aufgehoben | 2016/3-03 |
 | 28.10.2015 | 01.08.2016 | § 42 | aufgehoben | 2016/3-03 |
+| 03.05.2017 | 01.08.2017 | § 4 Abs. 4 | geändert | 2017/5-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -493,6 +494,7 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
 | § 2a | 25.09.2013 | 01.01.2014 | eingefügt | 2013/7-16 |
+| § 4 Abs. 4 | 03.05.2017 | 01.08.2017 | geändert | 2017/5-21 |
 | § 17 Abs. 1, lit. c) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 17 Abs. 2, lit. f) | 28.10.2015 | 01.08.2016 | geändert | 2016/3-03 |
 | § 17 Abs. 2, lit. g) | 28.10.2015 | 01.08.2016 | eingefügt | 2016/3-03 |
