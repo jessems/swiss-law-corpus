@@ -1,44 +1,45 @@
 ---
 jurisdiction: "LU"
 number: "540m"
-title: "Reglement über das Programm Master of Advanced Studies «Forensics» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Master of Advanced Studies [MAS] in Forensics der Universität Luzern); MAS Forensics"
+title: "Reglement über den Zertifikatslehrgang «CAS Forensics II» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics II der Universität Luzern); CAS Forensics II"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/62621/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/62623/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11848"
 format: "pdf"
 ---
 
 Nr. 540m
 Reglement
-über das Programm Master of Advanced Studies
-«Forensics» an der Rechtswissenschaftlichen Fakultät
-der Universität Luzern (Master of Advanced Studies
-[MAS] in Forensics der Universität Luzern);
-MAS Forensics
-vom 26. Juni 2013 (Stand 1. Januar 2014)
+über den Zertifikatslehrgang «CAS Forensics II» an
+der Rechtswissenschaftlichen Fakultät der
+Universität Luzern (Certificate of Advanced Studies
+[CAS] in Forensics II der Universität Luzern); CAS
+Forensics II
+vom 28. Juni 2017 (Stand 1. August 2017)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
 beschliesst:
 
-1 Allgemeine Bestimmungen
+1 Allgemeines
 § 1
 
 Zweck
-Das Programm «Master of Advanced Studies (MAS) in Forensics der Universität Luzern» (im Folgenden: Programm) ist ein universitäres Weiterbildungsangebot der
-Rechtswissenschaft.
+Der Zertifikatslehrgang «Certificate of Advanced Studies [CAS] in Forensics II der
+Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Rechtswissenschaft.
 1
 
 2
 
-Das Programm vermittelt vertiefte juristische Kenntnisse im materiellen und formellen
-Strafrecht sowie vertiefte praktische Kenntnisse und Fähigkeiten in allen Bereichen der
-Strafrechtspflege.
-3
+Der Lehrgang vermittelt vertiefte Kenntnisse und Fähigkeiten im Bereich der allgemeinen Strafverfolgung.
 
-Einzelheiten werden in der Wegleitung geregelt. Sie ist von der Geschäftsleitung der
-Staatsanwaltsakademie zu erlassen.
+§ 2
+
+Gegenstand
+Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS)
+in Forensics II der Universität Luzern».
+1
 
 1
 
@@ -47,19 +48,11 @@ Staatsanwaltsakademie zu erlassen.
 SRL Nr. 539
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
-G 2013 379
+G 2017-076
 
 2
 
 Nr. 540m
-
-§ 2
-
-Gegenstand
-Das Reglement regelt die Zulassung zum Programm, dessen Durchführung und die
-Voraussetzungen für die Verleihung des Titels «Master of Advanced Studies (MAS) in
-Forensics der Universität Luzern».
-1
 
 2
 
@@ -69,20 +62,20 @@ Staatsanwaltsakademie zu erlassen.
 § 3
 
 Leitung
-Die Leitung des Programms (Studienleitung) liegt bei je einer Person aus der Wissenschaft und aus der Praxis.
+Die Leitung des Lehrgangs (Studienleitung) liegt bei je einer Person aus der Wissenschaft und aus der Praxis.
 1
 
 2
 
 Die Fakultätsversammlung betraut auf Vorschlag des Direktoriums der Staatsanwaltsakademie eine Professorin oder einen Professor für Strafrecht mit zeitlich unbefristeter
-Anstellung mit der wissenschaftlichen Leitung des Programms.
+Anstellung mit der wissenschaftlichen Leitung des Lehrgangs.
 3
 
 Das Direktorium der Staatsanwaltsakademie bestimmt auf Vorschlag der wissenschaftlichen Leitung den Leiter oder die Leiterin aus der Praxis. Dabei handelt es sich um eine
 Person mit Erfahrung in der Strafverfolgung oder am Gericht.
 4
 
-Die Studienleitung kümmert sich um Fragen des Studienbetriebs wie:
+Die Studienleitung ist verantwortlich für Fragen des Studienbetriebs wie:
 1.
 Vorschlag von Kursleiterinnen und Kursleitern sowie Dozierenden,
 2.
@@ -99,41 +92,35 @@ Ansprechpartner für Studierende,
 Organisation des Studienbetriebs (zusammen mit dem Geschäftsführer oder der
 Geschäftsführerin und dem Sekretariat).
 5
-Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung oder
-Genehmigung durch die Geschäftsleitung der Staatsanwaltsakademie.
+Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung durch
+die Geschäftsleitung der Staatsanwaltsakademie.
 
 2 Zulassung
 § 4
 
-Voraussetzungen
-Das Programm richtet sich an Personen mit aktueller oder künftiger Tätigkeit im Bereich der Strafverfolgung und der Strafuntersuchung, die eine vertiefte Qualifikation anstreben. Bei der Auswahl achtet die Studienleitung darauf, nur Bewerberinnen und Bewerber zuzulassen, deren bisherige Ausbildung im Hinblick auf den Qualitätsstandard
-des Programms einen erfolgreichen Abschluss erwarten lässt.
+Adressaten
+Der Lehrgang richtet sich an Personen mit aktueller oder künftiger Tätigkeit im Bereich der Strafverfolgung und der Strafuntersuchung.
 1
+
+2
+
+Vorausgesetzt wird ein abgeschlossenes juristisches Lizentiats-, Bachelor- oder Masterstudium an einer Universität oder Fachhochschule oder ein Anwaltspatent. Der vorgängige Abschluss des Studienganges «CAS Forensics I»2 wird grundsätzlich vorausgesetzt.
+3
+
+Über Ausnahmen bei gleichwertiger Qualifikation (Aufnahme «sur dossier») entscheidet das Direktorium der Staatsanwaltsakademie auf Vorschlag der Studienleitung.
+
+2
+
+SRL Nr. 540k
 
 Nr. 540m
 
 3
 
-2
-
-Zugelassen werden Interessentinnen und Interessenten, die den Zertifikatslehrgang
-«Forensics» (CAS Forensics) der Universität Luzern, den Zertifikatslehrgang «Wirtschaftsstrafrecht» (CAS WISTRA) der Universität Luzern oder vergleichbare Ausbildungen erfolgreich absolviert und einen der folgenden Studienabschlüsse erworben haben:
-a.
-Juristischer Masterabschluss einer schweizerischen Universität oder vergleichbare
-Qualifikation.
-b.
-Gleichwertiger Studienabschluss im Sinn von Unterabsatz a an einer ausländischen Universität oder einer Fachhochschule.
-3
-Über Ausnahmen bei gleichwertiger Qualifikation (Aufnahme «sur dossier») entscheidet das Direktorium der Staatsanwaltsakademie auf Vorschlag der Studienleitung.
-4
-
-Wer sich für das Programm anmeldet, ohne über einen der in Absatz 2 genannten Zertifikatsabschlüsse zu verfügen, hat zuerst einen solchen zu erwerben.
-
 § 5
 
 Anmeldung
-Die Anmeldung zum Programm erfolgt beim Sekretariat der Staatsanwaltsakademie.
-Die Anmeldegebühr beträgt 100 Franken und wird nicht auf das Kursgeld angerechnet.
+Die Anmeldung erfolgt beim Sekretariat der Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken.
 1
 
 2
@@ -152,11 +139,11 @@ allenfalls Nachweis der gleichwertigen Qualifikation gemäss § 4 Absatz 3.
 1
 
 Entscheid über die Zulassung
-Je Programm werden in der Regel 25 Teilnehmerinnen und Teilnehmer zugelassen.
+Je Lehrgang werden in der Regel 25 Teilnehmende zugelassen.
 
 2
 
-Über die Zulassung zum Programm entscheidet vorbehältlich § 4 Absatz 3 die Studienleitung.
+Über die Aufnahme in den Lehrgang entscheidet vorbehältlich § 4 Absatz 3 die Studienleitung.
 3
 
 Ein Anspruch auf Zulassung besteht nicht; ein abweisender Entscheid bedarf keiner
@@ -164,82 +151,56 @@ Begründung.
 
 § 7
 
-Annahme der Zulassung, Rückzug der Anmeldung und vorzeitige Beendigung
+Rückzug der Anmeldung und vorzeitige Beendigung
+Der Rückzug der Anmeldung zum Lehrgang und dessen vorzeitige Beendigung sind
+der Studienleitung schriftlich mitzuteilen.
 1
-Ein zugelassener Bewerber oder eine zugelassene Bewerberin hat binnen 30 Tagen
-nach Erhalt des Entscheides einen Vorschuss auf die Kursgelder zu leisten. Die Höhe des
-Vorschusses beträgt in der Regel 10 bis 20 Prozent der Studiengebühr. Bei nicht fristgerechter Zahlung verfällt die Zulassung. Der Restbetrag ist spätestens 30 Tage vor Beginn
-des ersten Moduls zu bezahlen. Nichtbezahlung innert Frist gilt als Verzicht auf die Teilnahme an der Ausbildung.
-
-4
-
-Nr. 540m
 
 2
 
-Der Rückzug der Anmeldung zum Programm und dessen vorzeitige Beendigung sind
-dem Sekretariat der Staatsanwaltsakademie schriftlich mitzuteilen. Wird die Anmeldung
-nach Leistung des Vorschusses zurückgezogen, verfällt der Vorschuss. Vorbehalten
-bleibt eine teilweise Rückerstattung bei Vorliegen triftiger Gründe, wie zum Beispiel
-Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. Die Studienleitung entscheidet darüber abschliessend.
-3
+Wer den Lehrgang vorzeitig abbricht oder die Anmeldung innerhalb von zwei Monaten
+vor Kursbeginn zurückzieht, hat die gesamten Kosten des Lehrgangs zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe, wie zum Beispiel Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. Die Studienleitung entscheidet darüber abschliessend.
 
-Wer das Programm vorzeitig abbricht, hat die gesamten Kosten des Studiengangs zu
-bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe, wie
-zum Beispiel Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person; die Studienleitung entscheidet darüber abschliessend.
-
-3 Module, Dauer und Sprache des Studiengangs
+3 Lehrgang
 § 8
 
-Allgemeines
-Das Programm ist als Teilzeitstudium organisiert und auf eine Studiendauer von zwei
-Unterrichtssemestern und einem Prüfungs- und Masterarbeitssemester ausgerichtet.
+Durchführungsort und Durchführungssprache
+Die Kurse des Lehrgangs werden in Luzern oder studienbedingt an anderen Orten
+durchgeführt. Die Unterrichtssprache ist in der Regel Deutsch.
 1
-
-2
-
-Der Abschluss des Studiengangs setzt den Erwerb von 60 ECTS-Credits (entsprechend
-einem Arbeitsaufwand von 1800 Stunden) voraus.
-3
-
-Es wird Präsenz während des Programms und ein angemessenes Selbststudium erwartet. Absenzen sind zu begründen und zu belegen.
-4
-
-Die Kurse des Programms werden an der Universität Luzern oder studienbedingt an
-anderen Orten durchgeführt. Die Unterrichtssprache ist Deutsch.
 
 § 9
 
 Kurse
-Das Programm «Master of Advanced Studies (MAS) in Forensics der Universität Luzern» besteht aus Kursen zu Themen des materiellen Rechts und des Strafverfahrens sowie zur Strafverfahrensführung.
+Der Lehrgang besteht aus Kursen zu Themen des Straf- und des Strafverfahrensrechts
+sowie zur Strafverfahrensführung.
 1
 
 2
 
-Dabei werden in der Regel folgende Themen behandelt: Gewaltdelikte; Vermögensdelikte und Einziehung; Konkursdelikte; Sexualdelikte; Ausländerstrafrecht; SVG-Delikte;
-BetmG-Delikte; Strafen und Massnahmen; Einvernahme/Forensische Psychologie; Parteirechte, Beweisrecht, Zwangsmassnahmen und weitere ausgewählte strafprozessrechtliche Fragen, Strafbefehl/Anklage und Anklagevertretung; Rechtshilfe; Medien und
-Strafrecht; Planung und Führung von Strafverfahren; kriminalistisches Denken.
+Dabei werden praktisch relevante Tatbestände des allgemeinen Strafrechts einschliesslich der mit ihnen verbundenen prozessualen Fragestellungen behandelt.
+
+4
 
 Nr. 540m
 
-5
-
 3
 
-Präsenzunterricht findet an 60 Tagen statt. Die Dauer der einzelnen Kurse richtet sich
-nach der Bedeutung und dem Umfang der Themen. Die Kurse werden in Form von Seminaren, Referaten, Kolloquien, Gruppenarbeiten und Übungen durchgeführt. Sie beginnen in der Regel am Freitagmorgen und enden am späten Samstagnachmittag. Für jeden
-Kurs wird eine Vor- und Nachbereitung im Umfang der Kursdauer erwartet, für jede der
-beiden Prüfungen zwei Wochen.
+Ein Kurs dauert in der Regel zwei bis sechs Tage. Die Kurse werden in Form von Referaten, Diskussionen, Gruppenarbeiten und Übungen durchgeführt. Sie beginnen in der
+Regel jeweils am Donnerstagmorgen und enden am Samstagmittag oder -nachmittag.
+Für jeden Kurs wird eine Vor- und Nachbereitung im Umfang von vier Fünftel der Kursdauer erwartet.
 4
 
-Ein erfolgreiches Absolvieren des Studiengangs setzt den Besuch aller Kurse und das
-selbständige Verfassen einer Masterarbeit (12 ECTS) voraus. Dispensationen für ganze
-Kurse werden grundsätzlich nicht erteilt.
+Der Lehrgang erstreckt sich in der Regel über maximal sieben Monate.
+
 5
 
-Dispensationen für einzelne Lektionen können bis höchstens 20 Prozent der Lektionen
-durch die Studienleitung erteilt werden. Sie führen nicht zu einer Ermässigung der Kursgelder.
+Ein erfolgreiches Absolvieren des Lehrgangs setzt den Besuch aller Kurse voraus. Dispensationen für einzelne Kurse können nicht erteilt werden.
 6
+
+Dispensationen für einzelne Lektionen können im maximalen Umfang von 20 Prozent
+der Lektionen durch die Studienleitung erteilt werden. Sie führen nicht zu einer Ermässigung der Kursgelder.
+7
 
 Näheres wird in der Wegleitung geregelt.
 
@@ -247,206 +208,183 @@ Näheres wird in der Wegleitung geregelt.
 1
 
 Kreditpunktesystem
-Das Programm ist mit 60 Kreditpunkten (ECTS) versehen.
+Der Lehrgang ist mit 12 Kreditpunkten (ECTS) versehen.
 
+4 Leistungsnachweise
 § 11
 
-Abschluss
-Der Erwerb des Titels «Master of Advanced Studies (MAS) in Forensics der Universität Luzern» setzt voraus, dass die Kurse gemäss § 9 erfolgreich (im Sinn von § 17) absolviert und die vorgegebene Anzahl ECTS-Credits gemäss § 10 erworben wurden.
+Zweck und Prüfungsstoff
+Am Ende des Lehrgangs findet eine Schlussprüfung statt. Sie zielt darauf ab, den
+Nachweis zu erbringen, dass die Teilnehmenden das im Rahmen des Unterrichts vermittelte Wissen erworben und verarbeitet haben und zu dessen Anwendung auf konkrete
+Fragestellungen in der Lage sind.
 1
 
-4 Leistungsnachweise, Zertifikat und
-Teilnahmebescheinigung
+2
+
+Der Prüfungsstoff setzt sich aus der bis zum Prüfungstag unterrichteten Materie zusammen. Einzelheiten regelt die Wegleitung.
+
 § 12
-
-Art der Leistungsnachweise
-Die Leistungsnachweise werden in Form von zwei schriftlichen Prüfungen je am Ende
-der ersten beiden Semester sowie einer Masterarbeit erbracht. Einzelheiten regelt die
-Wegleitung.
 1
+
+Art der Prüfung
+Die Prüfung wird schriftlich abgelegt. Einzelheiten regelt die Wegleitung.
+
+2
+
+Als Hilfsmittel sind amtliche Ausgaben von Gesetzen, Verordnungen oder Reglementen zugelassen. Die Studienleitung kann weitere Unterlagen für zulässig erklären.
 
 § 13
+
+Zulassung und Anmeldung zur Prüfung
+Zur Prüfung werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben.
 1
 
-Notenskala
-Genügende Leistungen werden nach der folgenden Notenskala bewertet:
+Nr. 540m
 
-Note
-
-Bedeutung
-
-6
-5,5
 5
-4,5
 
-hervorragend
-sehr gut
-gut
-befriedigend
+§ 14
+
+Bestehen, Nichtbestehen und Wiederholen der Schlussprüfung
+Der Lehrgang ist mit Bestehen der Schlussprüfung erfolgreich absolviert (passed / failed). Die Prüfungsergebnisse werden den Absolventinnen und Absolventen schriftlich
+mitgeteilt.
+1
+
+2
+
+Bei Nichtbestehen der Schlussprüfung kann sie einmal wiederholt werden. Die Wiederholung findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten
+Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2.
+3
+
+Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die
+besuchten Kurse.
+4
+
+Teilnehmende, deren Schlussprüfung als ungenügend bewertet wird, können Einsicht
+in die Bewertungsunterlagen und eine Besprechung verlangen.
+5
+
+Teilnehmende, die mit der Bewertung nicht einverstanden sind, können innert einer
+Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
+
+§ 15
+1
+
+Verhinderung
+Wer ohne wichtigen Grund der Schlussprüfung fernbleibt, hat sie nicht bestanden.
+
+2
+
+Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall,
+Schwangerschaft oder Todesfall einer nahestehenden Person. In diesem Fall ist der Studienleitung innerhalb von fünf Tagen nach Wegfall des Verhinderungsgrundes ein
+schriftliches Gesuch um Nachholung der Prüfung einzureichen. Dem Gesuch sind Unterlagen anzufügen, die geeignet sind, die Verhinderung nachzuweisen.
+3
+
+Im Fall der Gutheissung des Gesuchs setzt die Studienleitung einen neuen Termin für
+die Prüfung fest. Sie findet in der Regel im Rahmen der ordentlichen Schlussprüfung
+des nächsten Lehrgangs statt. Der Stoffumfang richtet sich nach § 11 Absatz 2.
+
+§ 16
+
+Unkorrektheiten bei Prüfungen
+Es ist unzulässig, während einer Prüfung:
+a.
+andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
+b.
+mit anderen Personen Informationen auszutauschen,
+c.
+die Ruhe im Raum absichtlich zu stören.
+2
+Im Falle von Unkorrektheiten kann auf «failed» in der Prüfung erkannt werden. Die
+Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
+1
 
 6
 
 Nr. 540m
 
-Note
+§ 17
 
-Bedeutung
+Ausstellung und Verleihung der Abschlussausweise
+Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 12 ECTS- Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics II der
+Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und
+Wirtschaftskriminalistik ausgestellt.
+1
 
-4
-genügend
 2
-Ungenügende Leistungen werden mit den Noten 3,5, 3, 2,5, 2, 1,5 oder 1 bewertet.
 
-§ 14
+Die Diplomurkunde enthält die Unterschriften des Dekans / der Dekanin sowie der
+Leitenden Direktorin / des Leitenden Direktors der Staatsanwaltsakademie.
 
-Gesamtprädikat
-Das Diplom wird in Würdigung der Gesamtleistung mit folgenden Prädikaten verliehen:
+§ 18
+
+Qualitätssichernde Massnahmen
+Neben der Kontrolle des gesamten Lehrgangs durch die Studienleitung wird die Qualität der Kurse folgendermassen gesichert:
 a.
-5,6–6,00: summa cum laude
+Die Auswahl der Kursleiterinnen und Kursleiter erfolgt durch die Studienleitung.
 b.
-5,2–5,59: magna cum laude
+Jeder Kurs wird als Ganzes evaluiert. Die Dozierenden werden evaluiert.
 c.
-4,8–5,19: cum laude
-d.
-4,4–4,79: bene
-e.
-4,0–4,39: rite
+Die Schlussprüfung wird evaluiert.
+2
+Die Studienleitung erstattet der Geschäftsleitung der Staatsanwaltsakademie nach Abschluss des Studienganges Bericht über die Ergebnisse der qualitätssichernden Massnahmen.
 1
 
-§ 15
+5 Kosten des Lehrgangs
+§ 19
 
-Bestehen und Nichtbestehen des Programms
-Das Programm ist bestanden, wenn je beide Semesterprüfungen und die Masterarbeit
-mit mindestens der Note 4,0 abgelegt worden sind.
+Höhe
+Die Kursgelder für den Lehrgang werden vom Rektor auf Antrag des Direktoriums auf
+Vorschlag der Geschäftsleitung festgelegt. Sie werden mit der jeweiligen Ausschreibung
+veröffentlicht.
 1
 
 2
 
-Teilnehmerinnen und Teilnehmer, deren Leistungsnachweis als ungenügend bewertet
-wird, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
+Die Kursgelder decken die Kosten für den Besuch der einzelnen Kurse, die Kursunterlagen und die von der Kursleitung abgegebene Literatur.
 3
 
-Wer mit seiner Bewertung nicht einverstanden ist, kann innert einer Frist von 30 Tagen
-nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
+Die Diplom- und Prüfungsgebühren betragen 600 Franken.
+
 4
 
-Die Wiederholung eines Leistungsnachweises wird in der Wegleitung geregelt.
+Die Gebühr für die Wiederholungsprüfung beträgt 400 Franken.
 
 5
 
-Wer den Studiengang definitiv nicht bestanden hat, erhält auf Gesuch hin eine Bescheinigung über die bestandenen Leistungsnachweise.
+Bei Abbruch der Ausbildung besteht kein Anspruch auf Rückerstattung von Kursgeldern. Beim Vorliegen triftiger Gründe kann die Studienleitung eine verhältnismässige
+Reduktion bewilligen.
 
-§ 16
-
-Unkorrektheiten bei schriftlichen Prüfungen und Arbeiten
-Unkorrektheiten bei schriftlichen Prüfungen und Arbeiten werden gemäss den §§ 11
-und 12 des Rahmenreglements für die Weiterbildung an der Universität Luzern sanktioniert.
+§ 20
 1
-
-§ 17
-
-Diplom und Teilnahmebescheinigung
-Für das erfolgreiche Absolvieren des Studiengangs erhalten die Teilnehmenden das mit
-60 ECTS-Kreditpunkten bewertete Zertifikat «Master of Advanced Studies (MAS) in
-Forensics der Universität Luzern». Das Diplom wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und
-Wirtschaftskriminalistik (CCFW) ausgestellt.
-1
-
 2
 
-Der Abschlussausweis enthält die Unterschriften des Dekans oder der Dekanin und des
-Rektors oder der Rektorin.
+Fälligkeit
+Die Kursgelder und Gebühren sind im Voraus zahlbar.
+
+Die Studienleitung setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen.
 
 Nr. 540m
 
 7
 
-5 Qualitätssicherung
-§ 18
-
-Qualitätssichernde Massnahmen
-Neben der Kontrolle des gesamten Programms durch die Studienleitung wird die Qualität der Kurse folgendermassen gesichert:
-a.
-Die Auswahl der Kursleiterinnen und Kursleiter und die vorgängige Genehmigung
-der Kurspläne erfolgt durch die Studienleitung.
-b.
-Jeder Kurs wird als Ganzes evaluiert.
-c.
-Alle Dozierenden in den Kursen werden evaluiert.
-d.
-Die Prüfungen werden evaluiert.
-1
-
-6 Kursleiterinnen/Kursleiter und Dozierende
-§ 19
-
-Kursleiterinnen/Kursleiter
-Die Kursleiterinnen und Kursleiter werden von der Studienleitung vorgeschlagen und
-von der Geschäftsleitung der Staatsanwaltsakademie gewählt. Die Wahl der Leitung
-muss Gewähr dafür bieten, dass sowohl die wissenschaftlichen als auch die praktischen
-Aspekte in Relation zu Thematik und Inhalt hinreichend berücksichtigt werden.
-1
-
-2
-
-Die Aufgaben der Kursleiterinnen und Kursleiter werden in der Wegleitung festgelegt.
-
-§ 20
-
-Dozierende
-Das Direktorium der Staatsanwaltsakademie ernennt auf Antrag der Studienleitung die
-Dozierenden.
-1
-
-2
-
-Die Dozierenden werden nach fachlichen und didaktischen Qualifikationen evaluiert.
-Verantwortlich dafür sind die Kursleiterinnen und Kursleiter.
-3
-
-Für Personalanstellungen inklusive Lehrbeauftragte gilt grundsätzlich das Personalund Besoldungsrecht des Kantons Luzern.
-
-7 Finanzen
+6 Sonstiges
 § 21
-
-Höhe der Kursgelder und Gebühren
-Der Rektor oder die Rektorin setzt auf Antrag des Direktoriums der Staatsanwaltsakademie (nach Absprache mit dem Verein CCFW) die von den Teilnehmenden zu leistenden Kursgelder für den Studiengang fest und veröffentlicht sie mit der Ausschreibung.
 1
 
-8
-
-Nr. 540m
-
-2
-
-Die Kursgelder und Gebühren umfassen insbesondere die Kosten für den Besuch der
-einzelnen Kurse, die Prüfungen, die Korrektur von schriftlichen Leistungsnachweisen
-(einschl. Masterarbeit) sowie die administrativen Dienstleistungen des Direktoriums der
-Staatsanwaltsakademie (Geschäftsführer, Sekretariat) und der Zentralen Dienste der
-Universität.
-3
-
-Nicht in den Kursgeldern inbegriffen sind insbesondere die Kosten von Unterkunft,
-Verpflegung, An- beziehungsweise Abreisen sowie die Diplomgebühr. Für Wiederholungen von Prüfungen oder anderen Leistungsnachweisen werden zusätzliche Gebühren erhoben.
+Entschädigung der Dozierenden
+Die Entschädigung der Dozierenden wird in der Wegleitung geregelt.
 
 § 22
 
-Entschädigung der Studienleitung, der Kursleiterinnen/Kursleiter und
-der Dozierenden
-1
-Die Entschädigung der Studienleitung, der Kursleiterinnen und Kursleiter und der Dozierenden wird in der Wegleitung geregelt.
-
-§ 23
-
 Verteilung eines Überschusses
-Ein Überschuss ist vorhanden, wenn die Kosten (inkl. Strukturkosten) mehr als gedeckt
-sind.
+Ein Überschuss ist vorhanden, wenn die Einnahmen die Kosten (inkl. Strukturkosten
+der Zentralen Dienste) übersteigen.
 1
 
 2
 
-Vom Überschuss werden 25 Prozent für die Plattform der Staatsanwaltsakademie eingesetzt, das heisst für die in Ziffer 9 des Vertrags zwischen dem Verein CCFW und der
+Vom Überschuss werden 25 Prozent für die Plattform der Staatsanwaltsakademie eingesetzt, das heisst für die in Ziff. 2 des Vertrags zwischen dem Verein CCFW und der
 Universität Luzern genannten Zwecke. Der Rest wird folgendermassen aufgeteilt:
 a.
 20 Prozent für die Fakultät,
@@ -454,36 +392,29 @@ b.
 80 Prozent zur Verfügung der Staatsanwaltsakademie; dieser Betrag ist für die in
 Ziffer 2 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke zu verwenden.
 3
-Die gleiche Aufteilung wird angewendet, falls der Studiengang nicht mehr fortgesetzt
+Die gleiche Aufteilung wird angewendet, falls der Lehrgang nicht mehr fortgesetzt
 wird.
+4
 
-Nr. 540m
+Ein allfälliges Defizit wird durch die Staatsanwaltsakademie getragen.
 
-8 Schlussbestimmungen
-§ 24
+7 Schlussbestimmungen
+§ 23
 
 Verwaltungsbeschwerde
-Gegen Verfügungen kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 19722 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt
+Gegen Verfügungen kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 19723 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt
 werden.
 1
 
 2
 
+3
+
 Die Beschwerdefrist beträgt 30 Tage.
-
-§ 25
-1
-
-2
-
-Inkrafttreten
-Dieses Reglement tritt am 1. Januar 2014 in Kraft. Es ist zu veröffentlichen.
 
 SRL Nr. 40
 
-9
-
-10
+8
 
 Nr. 540m
 
@@ -492,27 +423,27 @@ Element
 Erlass
 
 Beschlussdatum
-26.06.2013
+28.06.2017
 
 Inkrafttreten
-01.01.2014
+01.08.2017
 
 Änderung
 Erstfassung
 
 Fundstelle G
-G 2013 379
+G 2017-076
 
 Nr. 540m
 
-11
+9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
-26.06.2013
+28.06.2017
 
 Inkrafttreten
-01.01.2014
+01.08.2017
 
 Element
 Erlass
@@ -521,4 +452,4 @@ Erlass
 Erstfassung
 
 Fundstelle G
-G 2013 379
+G 2017-076
