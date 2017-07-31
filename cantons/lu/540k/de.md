@@ -3,19 +3,19 @@ jurisdiction: "LU"
 number: "540k"
 title: "Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/62631/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/62633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11851"
 format: "pdf"
 ---
 
 Nr. 540k
 Reglement
-über den Zertifikatslehrgang «Forensics» an der
+über den Zertifikatslehrgang «Forensics I» an der
 Rechtswissenschaftlichen Fakultät der Universität
 Luzern (Certificate of Advanced Studies [CAS] in
-Forensics der Universität Luzern); CAS Forensics
-vom 26. Juni 2013 (Stand 1. Januar 2014)
+Forensics I der Universität Luzern); CAS Forensics I *
+vom 26. Juni 2013 (Stand 1. August 2017)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -25,8 +25,8 @@ beschliesst:
 § 1
 
 Zweck
-Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot
-der Rechtswissenschaft.
+Der Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot
+der Rechtswissenschaft. *
 1
 
 2
@@ -38,7 +38,7 @@ und der Strafuntersuchung.
 
 Gegenstand
 Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS)
-in Forensics der Universität Luzern».
+in Forensics I der Universität Luzern». *
 1
 
 2
@@ -161,7 +161,8 @@ vor Kursbeginn zurückzieht, hat die gesamten Kosten des Lehrgangs zu bezahlen. 
 § 8
 
 Durchführungsort und Durchführungssprache
-Die Kurse des Lehrgangs werden an der Universität Luzern oder studienbedingt an anderen Orten durchgeführt. Die Unterrichtssprache ist Deutsch.
+Die Kurse des Lehrgangs werden an der Universität Luzern oder studienbedingt an
+anderen Orten durchgeführt. Die Unterrichtssprache ist Deutsch.
 1
 
 § 9
@@ -286,8 +287,9 @@ des nächsten Lehrgangs statt. Der Stoffumfang richtet sich nach § 11 Absatz 2.
 § 16
 
 Ausstellung und Verleihung der Abschlussausweise
-Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics der
-Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt.
+Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics I der
+Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und
+Wirtschaftskriminalistik (CCFW) ausgestellt. *
 1
 
 2
@@ -407,18 +409,38 @@ Nr. 540k
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 16 Abs. 1
 
 Beschlussdatum
 26.06.2013
+28.06.2017
+28.06.2017
+28.06.2017
+28.06.2017
 
 Inkrafttreten
 01.01.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 365
+G 2017-076
+G 2017-076
+G 2017-076
+G 2017-076
 
 Nr. 540k
 
@@ -427,15 +449,35 @@ Nr. 540k
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 26.06.2013
+28.06.2017
+28.06.2017
+28.06.2017
+28.06.2017
 
 Inkrafttreten
 01.01.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
 
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 16 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2013 365
+G 2017-076
+G 2017-076
+G 2017-076
+G 2017-076
