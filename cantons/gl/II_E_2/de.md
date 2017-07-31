@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "II E/2"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/36334/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/36336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7249"
 format: "pdf"
 ---
 
 II E/2
 Gemeindegesetz
-Vom 3. Mai 1992 (Stand 1. September 2014)
+Vom 3. Mai 1992 (Stand 1. August 2017)
 
 Die Landsgemeinde,
 gestützt auf die Artikel 115–134 und 145 der Kantonsverfassung1), *
@@ -481,8 +481,7 @@ Betriebe und Anstalten können nicht ihrer Vorsteherschaft angehören. *
 3
 Eltern und Kinder, Geschwister, Ehegatten, Personen in eingetragener
 Partnerschaft, Grosseltern und Enkelkinder, Schwäger und Schwägerinnen
-sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen
-Behörde der Gemeinde oder des Zweckverbandes angehören.
+sowie Schwiegereltern und Schwiegerkinder können nicht der gleichen Behörde der Gemeinde oder des Zweckverbandes angehören.
 4
 In ein Kontrollorgan darf nicht gewählt werden, wer in der betreffenden
 Gemeinde oder im Zweckverband ein kontrolliertes Amt bekleidet oder mit
@@ -530,8 +529,7 @@ Behandlung der Anträge
 
 1
 
-Die Vorsteherschaft prüft längstens innert drei Monaten die rechtliche
-Zulässigkeit der Anträge (Art. 35).
+Die Vorsteherschaft prüft längstens innert drei Monaten die rechtliche Zulässigkeit der Anträge (Art. 35).
 2
 Erachtet sie einen Antrag als rechtlich unzulässig, so trifft sie darüber
 einen Entscheid, den die Antragsteller binnen 30 Tagen beim Regierungsrat
@@ -612,8 +610,7 @@ Die Stimmberechtigten sind zuständig für:
 a.
 die Festsetzung des Voranschlags (Budget);
 b.
-Beschlüsse über Nachtragskredite zum Voranschlag, soweit der Beschluss nicht nach Haushaltsrecht oder Gemeindeordnung in die
-Zuständigkeit der Vorsteherschaft fällt;
+Beschlüsse über Nachtragskredite zum Voranschlag, soweit der Beschluss nicht nach Haushaltsrecht oder Gemeindeordnung in die Zuständigkeit der Vorsteherschaft fällt;
 c.
 Beschlüsse über Verpflichtungskredite;
 d.
@@ -937,7 +934,9 @@ der letzten Versammlung.
 Nach der Wahl der Stimmenzähler (Art. 56) wird die Traktandenliste zur
 Diskussion gestellt. Wird ein Antrag auf Änderung der Reihenfolge der Geschäfte gestellt, entscheidet die Gemeindeversammlung.
 3
-Die Versammlung kann wegen stark vorgerückter Zeit oder aus einem andern wichtigen Grund durch Beschluss der Stimmberechtigten vorzeitig geschlossen werden.
+Die Versammlung kann wegen stark vorgerückter Zeit oder aus einem
+andern wichtigen Grund durch Beschluss der Stimmberechtigten vorzeitig
+geschlossen werden.
 4
 Nicht angekündigte Geschäfte dürfen weder in die Traktandenliste aufgenommen noch behandelt werden.
 Art. 58
@@ -1020,9 +1019,9 @@ Abstimmung über Anträge auf Änderung oder Ablehnung
 Wird kein Antrag auf Änderung oder Ablehnung gestellt, so ist der Antrag
 der Vorsteherschaft genehmigt.
 2
-Sind zu einem Gegenstand mehrere sich ausschliessende Gegen- oder
-Abänderungsanträge gestellt worden, werden sie einander gegenüber gestellt, wobei jeweils jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt; der obsiegende Gegen- oder Abänderungsantrag wird gegen den
-Hauptantrag in die Abstimmung gebracht.
+Sind zu einem Gegenstand mehrere sich ausschliessende Gegen- oder Abänderungsanträge gestellt worden, werden sie einander gegenüber gestellt,
+wobei jeweils jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt;
+der obsiegende Gegen- oder Abänderungsantrag wird gegen den Hauptantrag in die Abstimmung gebracht.
 3
 Werden an einer Vorlage zwei oder mehr Abänderungen vorgenommen, so
 ist über die bereinigte Vorlage eine Schlussabstimmung durchzuführen. Diese muss verschoben werden, wenn die beschlossenen Änderungen neue
@@ -1113,7 +1112,8 @@ Rechtsgültigkeit der Erlasse und Beschlüsse
 
 1
 
-Die Erlasse und Beschlüsse der Gemeindeversammlung werden ohne besondere Publikation mit der Annahme rechtsgültig, ausser wenn etwas anderes ausdrücklich bestimmt ist.
+Die Erlasse und Beschlüsse der Gemeindeversammlung werden ohne besondere Publikation mit der Annahme rechtsgültig, ausser wenn etwas
+anderes ausdrücklich bestimmt ist.
 Art. 70
 
 Protokoll
@@ -1221,8 +1221,8 @@ Aufbewahrung, Archivierung
 
 1
 
-Protokolle und wichtige Akten sind geordnet aufzubewahren und durch angemessene technische und organisatorische Massnahmen vor Zerstörung,
-Verlust oder unerlaubter Kenntnisnahme zu schützen.
+Protokolle und wichtige Akten sind geordnet aufzubewahren und durch
+angemessene technische und organisatorische Massnahmen vor Zerstörung, Verlust oder unerlaubter Kenntnisnahme zu schützen.
 2
 Sie sind längstens nach zehn Jahren, nachdem sie nicht mehr regelmässig
 benötigt wurden, geordnet und gesichert zu archivieren.
@@ -1281,7 +1281,8 @@ Geschenke und andere Vorteile
 
 1
 
-Behördenmitgliedern, öffentlichen Bediensteten und mit öffentlichen Aufgaben beauftragten Personen ist es untersagt, im Zusammenhang mit amtlichen Tätigkeiten oder im Hinblick auf solche für sich oder Dritte irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich Vorteile zu verschaffen oder versprechen zu lassen. Davon ausgenommen sind Höflichkeitsgeschenke von geringem Wert. Widerrechtlich angenommene Geschenke und andere Vorteile verfallen der Körperschaft.
+Behördenmitgliedern, öffentlichen Bediensteten und mit öffentlichen Aufgaben beauftragten Personen ist es untersagt, im Zusammenhang mit amtlichen Tätigkeiten oder im Hinblick auf solche für sich oder Dritte irgendwelche Zuwendungen wie Geschenke, Barbeträge und dergleichen anzunehmen, sich Vorteile zu verschaffen oder versprechen zu lassen. Davon ausgenommen sind Höflichkeitsgeschenke von geringem Wert. Widerrechtlich
+angenommene Geschenke und andere Vorteile verfallen der Körperschaft.
 Art. 81
 1
 
@@ -1371,8 +1372,7 @@ Alle wichtigen und grundsätzlichen Entscheide trifft das Kollegium in jedem Fal
 a.
 die Vorprüfung einzelner Geschäfte oder die Ausführung von Beschlüssen den Mitgliedern übertragen;
 b.
-den Mitgliedern, Ausschüssen oder Kommissionen oder einzelnen Verwaltungsstellen Geschäfte von untergeordneter Bedeutung zur
-selbstständigen Erledigung übertragen.
+den Mitgliedern, Ausschüssen oder Kommissionen oder einzelnen Verwaltungsstellen Geschäfte von untergeordneter Bedeutung zur selbstständigen Erledigung übertragen.
 Art. 86
 
 Rechtssetzungs-, Vertrags- und Planungsbefugnisse
@@ -1479,7 +1479,7 @@ die Körperschaft nach aussen zu vertreten und die Beziehungen zu
 den Behörden des Kantons, des Bundes oder anderer Gemeinden zu
 wahren;
 f.
-die Prozess- und Verfahrensführung für die Körperschaft in öffentlich-rechtlichen und privatrechtlichen Angelegenheiten;
+die Prozess- und Verfahrensführung für die Körperschaft in öffentlichrechtlichen und privatrechtlichen Angelegenheiten;
 g.
 weitere Leitungs-, Planungs- oder Verwaltungsaufgaben wahrzunehmen, die ihr durch die Gesetzgebung, durch die Gemeindeordnung
 oder durch Beschluss der Stimmberechtigten übertragen wurden oder
@@ -1640,8 +1640,8 @@ Aufsichtskriterien
 
 1
 
-Das Rechnungsprüfungsorgan übt seine Tätigkeit sowohl nach den
-Grundsätzen der Haushaltsführung gemäss dem kantonalen Finanzhaushaltsrecht als auch nach den anerkannten Revisionsgrundsätzen aus.
+Das Rechnungsprüfungsorgan übt seine Tätigkeit sowohl nach den Grundsätzen der Haushaltsführung gemäss dem kantonalen Finanzhaushaltsrecht
+als auch nach den anerkannten Revisionsgrundsätzen aus.
 2
 Die Prüfung des Haushalts erfolgt unter rechnerischen, buchhalterischen,
 haushaltsrechtlichen und wirtschaftlichen Gesichtspunkten.
@@ -1679,9 +1679,7 @@ II E/2
 2
 
 Der Geschäftsprüfungskommission obliegt zusätzlich die Prüfung der
-Rechtmässigkeit der Amtsführung der Gemeindebehörden und der Verwaltung, der Anträge des Gemeinderates über Voranschlag und Steuerfuss sowie von Geschäften mit direkter oder indirekter Kostenfolge, die in den
-Zuständigkeitsbereich der Stimmberechtigten fallen. Sie erstattet den
-Stimmberechtigten Bericht.
+Rechtmässigkeit der Amtsführung der Gemeindebehörden und der Verwaltung, der Anträge des Gemeinderates über Voranschlag und Steuerfuss sowie von Geschäften mit direkter oder indirekter Kostenfolge, die in den Zuständigkeitsbereich der Stimmberechtigten fallen. Sie erstattet den Stimmberechtigten Bericht.
 3
 Die Gemeindeordnung kann die Rechnungsprüfungsaufgabe an externe
 Fachleute übertragen oder bestimmt die fachlichen Anforderungen an die
@@ -1867,10 +1865,7 @@ Art. 112 * Öffentlich-rechtliche Angestellte
 
 Die Angestellten der Gemeinden und Zweckverbände werden auf bestimmte oder unbestimmte Zeit angestellt.
 2
-Das Dienstverhältnis besteht grundsätzlich in der Form der öffentlich-rechtlichen Anstellung. Die Gemeinden können in einem Erlass der
-Stimmberechtigten vorsehen, dass Angestellte von ausgegliederten Verwaltungseinheiten privatrechtlich angestellt werden. Im Übrigen können privatrechtliche Arbeitsverträge bei besonderen Anstellungen, wie Aushilfen oder
-Praktika, sowie bei befristeten Dienstverhältnissen bis maximal drei Jahre
-abgeschlossen werden.
+Das Dienstverhältnis besteht grundsätzlich in der Form der öffentlichrechtlichen Anstellung. Die Gemeinden können in einem Erlass der Stimmberechtigten vorsehen, dass Angestellte von ausgegliederten Verwaltungseinheiten privatrechtlich angestellt werden. Im Übrigen können privatrechtliche Arbeitsverträge bei besonderen Anstellungen, wie Aushilfen oder Praktika, sowie bei befristeten Dienstverhältnissen bis maximal drei Jahre abgeschlossen werden.
 3
 Mehrjährige oder auf unbestimmte Zeit abgeschlossene Dienstverhältnisse
 können beidseitig, wenn nichts anderes bestimmt wird, schriftlich im ersten
@@ -1884,13 +1879,11 @@ Art. 113 * ……
 Art. 114 * Publikation der Stellen
 1
 
-Die neu zu besetzenden Stellen müssen öffentlich ausgeschrieben werden.
-Vorbehalten bleibt Artikel 65 des Bildungsgesetzes 1). *
-1)
-
+Die Gemeinden und ihre Anstalten sowie die Zweckverbände schreiben zu
+besetzende Stellen öffentlich aus. *
+2
+Sie können Ausnahmen von der Ausschreibungspflicht vorsehen. *
 32
-
-GS IV B/1/3
 
 II E/2
 Art. 114a * Massnahmen bei Verletzung von Dienstpflichten
@@ -1960,8 +1953,7 @@ Verwaltung von Finanzvermögen sowie über nicht hoheitlich handelnde, am
 wirtschaftlichen Wettbewerb teilnehmende Betriebe abgeschlossen werden.
 3
 Vereinbarungen mit ausserkantonalen Gemeinden können nur aufgrund einer besonderen Gesetzesvorschrift, einer interkantonalen Vereinbarung des
-Kantons oder, soweit die Interessen des Kantons betroffen sind, mit Genehmigung des Regierungsrates abgeschlossen werden. Sie müssen die
-Grundsätze des kantonalen Rechts beachten.
+Kantons oder, soweit die Interessen des Kantons betroffen sind, mit Genehmigung des Regierungsrates abgeschlossen werden. Sie müssen die Grundsätze des kantonalen Rechts beachten.
 4
 Die Befugnisse der Stimmberechtigten einer jeden Gemeinde nach den Artikeln 39 - 42 bleiben vorbehalten.
 Art. 119
@@ -2103,9 +2095,8 @@ Bestand und Zusammensetzung der Delegiertenversammlung
 
 Die Delegiertenversammlung setzt sich aus Vertretern jedes Verbandsmitglieds zusammen.
 2
-Die Gründungsvereinbarung bestimmt die Zahl der Delegierten unter
-Berücksichtigung der Bevölkerungszahl der Mitglieder und der Bedeutung
-des Verbands für die einzelnen Mitglieder.
+Die Gründungsvereinbarung bestimmt die Zahl der Delegierten unter Berücksichtigung der Bevölkerungszahl der Mitglieder und der Bedeutung des
+Verbands für die einzelnen Mitglieder.
 3
 Jedes Verbandsmitglied hat Anspruch auf mindestens einen Vertreter in
 der Delegiertenversammlung. Keine Gemeinde darf mehr als die Hälfte der
@@ -2145,8 +2136,7 @@ f.
 g.
 h.
 
-Finanzbefugnisse, wie sie die Stimmberechtigten einer Gemeinde hätten (Art. 41), unter Vorbehalt der Rechte der Verbandsmitglieder
-gemäss Artikel 133;
+Finanzbefugnisse, wie sie die Stimmberechtigten einer Gemeinde hätten (Art. 41), unter Vorbehalt der Rechte der Verbandsmitglieder gemäss Artikel 133;
 den Beschluss über die Aufnahme neuer Mitglieder;
 die Aufsicht über die Verwaltung, die Betriebe und Anstalten des Verbands;
 jedes weitere Geschäft, das durch die Gesetzgebung, den Gründungsvertrag oder das Organisationsstatut der Delegiertenversammlung vorzulegen ist.
@@ -2241,8 +2231,7 @@ Art. 134
 
 Information der Verbandsmitglieder
 
-Die Verbandsorgane müssen die Verbandsmitglieder regelmässig und
-vollständig über die Tätigkeit des Zweckverbands informieren.
+Die Verbandsorgane müssen die Verbandsmitglieder regelmässig und vollständig über die Tätigkeit des Zweckverbands informieren.
 2
 Die Verbandsmitglieder können jederzeit Auskünfte verlangen.
 3
@@ -2468,8 +2457,7 @@ Art. 149 * Regeln und Leitung der ausserordentlichen Gemeindeversammlung
 1
 
 Für die Vorbereitung und Durchführung der ausserordentlichen Gemeindeversammlung und einer allfälligen Urnenabstimmung gelten die Vorschriften
-des Gemeindegesetzes beziehungsweise des Abstimmungsgesetzes
-sinngemäss.
+des Gemeindegesetzes beziehungsweise des Abstimmungsgesetzes sinngemäss.
 2
 Die Leitung der Versammlung steht der Gemeindepräsidentin oder dem
 Gemeindepräsidenten der einwohnerstärksten bisherigen Gemeinde zu. Allfällige Stellvertretung ist durch die Präsidentin oder den Präsidenten der
@@ -2480,9 +2468,7 @@ II E/2
 Art. 150 * Behördenmitglieder
 1
 
-Die Stimmberechtigten der zusammengelegten Gemeinden wählen die
-Behördenmitglieder für die Amtsperiode 2010/2014 bis spätestens am
-30. September 2009.
+Die Stimmberechtigten der zusammengelegten Gemeinden wählen die Behördenmitglieder für die Amtsperiode 2010/2014 bis spätestens am 30. September 2009.
 2
 Diese können die neuen Gemeinden rechtsverbindlich verpflichten und namentlich sämtliche Vorkehrungen treffen, damit die neuen Gemeinden per
 1. Januar 2011 ihren Betrieb aufnehmen können.
@@ -2535,7 +2521,8 @@ Art. 156 * Aufhebung und Änderung bisherigen Rechts
 1
 
 Das Gesetz vom 6. Mai 1956 über das Gemeinwesen wird aufgehoben.
-Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage angepasst.
+Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage
+angepasst.
 2
 
 Art. 157 * Inkrafttreten
@@ -4067,6 +4054,26 @@ eingefügt
 
 SBE 2014 41
 
+01.05.2016
+
+01.08.2017
+
+Art. 114 Abs. 1
+
+geändert
+
+SBE 2017 11
+
+01.05.2016
+
+01.08.2017
+
+Art. 114 Abs. 2
+
+eingefügt
+
+SBE 2017 11
+
 48
 
 II E/2
@@ -5370,6 +5377,26 @@ Art. 114 Abs. 1
 geändert
 
 SBE VII/9 479
+
+Art. 114 Abs. 1
+
+01.05.2016
+
+01.08.2017
+
+geändert
+
+SBE 2017 11
+
+Art. 114 Abs. 2
+
+01.05.2016
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 11
 
 Art. 114a
 
