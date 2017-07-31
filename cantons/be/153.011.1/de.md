@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.1"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/125983/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/125992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 153.011.1
 
 Personalverordnung (PV)
-vom 18.05.2005 (Stand 01.01.2017)
+vom 18.05.2005 (Stand 01.08.2017)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 109 Absatz 1 des Personalgesetzes vom 16. September
@@ -291,22 +291,26 @@ Er umfasst insbesondere die Funktion, die Gehaltsklasse und den Beschäftigungsg
 3
 
 Er wird nach den Vorgaben des Regierungsrates und der Justizleitung ausgestaltet und geführt. *
+4
+
+Die zuständige Stelle der Erziehungsdirektion bewirtschaftet Stellen an Schulen der Sekundarstufe II und höheren Fachschulen, für die keine Planstellen
+vorhanden sind, im Rahmen der bewilligten Mittel gemäss der besonderen Gesetzgebung. *
 Art. 11
 Stellenschaffung
 1
 Gegenüber dem jeweiligen Vorjahr zusätzlich geschaffene unbefristete Stellen
 sind zu begründen und müssen vom Regierungsrat im Rahmen der Genehmigung des Personalaufwands im Voranschlag bewilligt werden. Bewilligungspflichtig sind zudem ohne Unterbruch aneinandergereihte befristete Arbeitsverhältnisse, die zusammen über fünf Jahre dauern (Art. 16a Abs. 2 PG). *
+
+7
+
+153.011.1
+
 2
 
 Mit Bezug auf die Gerichtsbehörden und die Staatsanwaltschaft beschliesst
 die Justizleitung über die Schaffung neuer unbefristeter Stellen, soweit dies
 nicht neue Richterstellen oder neue Staatsanwalts- oder Jugendanwaltsstellen
 betrifft. *
-
-7
-
-153.011.1
-
 3
 
 Über den bewilligten Stellenplan hinaus dürfen im Rahmen der Produktgruppensaldi weitere Stellen nur befristet geschaffen werden. Ihre Befristung darf
@@ -353,14 +357,14 @@ keine Kündigung, wird das Arbeitsverhältnis definitiv.
 Verkürzt sich die Probezeit infolge Abwesenheit vom Arbeitsplatz, kann die
 Anstellungsbehörde die Probezeit entsprechend verlängern, höchstens jedoch
 um zwei Monate. *
-5
-
-Wird die Probezeit verlängert oder das Arbeitsverhältnis während der Probezeit aufgelöst, ist dies dem Personalamt mitzuteilen.
 
 153.011.1
 
 8
 
+5
+
+Wird die Probezeit verlängert oder das Arbeitsverhältnis während der Probezeit aufgelöst, ist dies dem Personalamt mitzuteilen.
 Art. 14
 Zuständigkeit
 1
@@ -6079,8 +6083,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2012
 01.01.2013
+01.01.2012
 01.06.2014
 01.06.2014
 01.06.2014
@@ -6815,10 +6819,13 @@ Anhang 1
 Anhang 2
 
 09.11.2016
+05.07.2017
 
 01.01.2017
+01.08.2017
 
 Anhang 4
+Art. 10 Abs. 4
 
 Änderung
 geändert
@@ -6873,10 +6880,12 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+eingefügt
 
 16-084
 16-084
 16-084
+17-036
 
 153.011.1
 
@@ -6903,6 +6912,7 @@ Art. 9 Abs. 2, b
 Art. 9 Abs. 2, b
 Art. 9a
 Art. 10 Abs. 3
+Art. 10 Abs. 4
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -6925,7 +6935,6 @@ Art. 16 Abs. 1
 Art. 16 Abs. 2
 Art. 16 Abs. 3
 Titel 3.2
-Art. 18
 
 Beschluss
 18.05.2005
@@ -6947,6 +6956,7 @@ Beschluss
 15.10.2008
 13.09.2006
 18.08.2010
+05.07.2017
 17.10.2012
 18.08.2010
 17.10.2012
@@ -6960,7 +6970,6 @@ Beschluss
 15.10.2008
 18.08.2010
 18.08.2010
-15.10.2008
 15.10.2008
 15.10.2008
 15.10.2008
@@ -6991,6 +7000,7 @@ Inkrafttreten
 01.01.2009
 01.01.2007
 01.01.2011
+01.08.2017
 01.01.2013
 01.01.2011
 01.01.2013
@@ -7004,7 +7014,6 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2011
-01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -7035,6 +7044,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -7057,7 +7067,6 @@ geändert
 geändert
 geändert
 aufgehoben
-Titel geändert
 
 BAG-Fundstelle
 05-42
@@ -7079,6 +7088,7 @@ BAG-Fundstelle
 08-114
 06-100
 10-65
+17-036
 12-93
 10-65
 12-93
@@ -7101,10 +7111,10 @@ BAG-Fundstelle
 08-114
 08-114
 08-114
-08-114
 
 93
 Element
+Art. 18
 Art. 18 Abs. 1
 Art. 18 Abs. 1
 Art. 18 Abs. 2
@@ -7149,10 +7159,10 @@ Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34a
 Art. 34a
-Art. 34a
 
 153.011.1
 Beschluss
+15.10.2008
 13.09.2006
 15.10.2008
 13.09.2006
@@ -7197,9 +7207,9 @@ Beschluss
 09.11.2016
 22.02.2006
 15.10.2008
-18.08.2010
 
 Inkrafttreten
+01.01.2009
 01.01.2007
 01.01.2009
 01.01.2007
@@ -7244,9 +7254,9 @@ Inkrafttreten
 01.01.2017
 01.01.2006
 01.01.2009
-01.01.2011
 
 Änderung
+Titel geändert
 geändert
 geändert
 eingefügt
@@ -7291,9 +7301,9 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
 
 BAG-Fundstelle
+08-114
 06-100
 08-114
 06-100
@@ -7338,10 +7348,10 @@ BAG-Fundstelle
 16-084
 06-34
 08-114
-10-65
 
 153.011.1
 Element
+Art. 34a
 Art. 34a
 Art. 35 Abs. 1
 Art. 35 Abs. 2
@@ -7386,10 +7396,10 @@ Art. 44 Abs. 5
 Art. 45 Abs. 1
 Art. 45 Abs. 3
 Art. 46 Abs. 1
-Art. 47 Abs. 1, d
 
 94
 Beschluss
+18.08.2010
 22.10.2014
 09.11.2016
 18.08.2010
@@ -7434,9 +7444,9 @@ Beschluss
 13.09.2006
 18.08.2010
 18.08.2010
-18.08.2010
 
 Inkrafttreten
+01.01.2011
 01.01.2015
 01.01.2017
 01.01.2011
@@ -7481,42 +7491,24 @@ Inkrafttreten
 01.01.2007
 01.01.2011
 01.01.2011
-01.01.2011
 
 Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -7529,8 +7521,26 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+10-65
 14-96
 16-084
 10-65
@@ -7575,10 +7585,10 @@ BAG-Fundstelle
 06-100
 10-65
 10-65
-10-65
 
 95
 Element
+Art. 47 Abs. 1, d
 Art. 47 Abs. 1, e
 Art. 47 Abs. 1, g
 Art. 47 Abs. 1, h
@@ -7623,10 +7633,10 @@ Art. 60
 Art. 60 Abs. 2
 Art. 60 Abs. 3
 Art. 60 Abs. 4
-Art. 60 Abs. 4
 
 153.011.1
 Beschluss
+18.08.2010
 08.04.2009
 18.08.2010
 18.08.2010
@@ -7671,9 +7681,9 @@ Beschluss
 13.09.2006
 17.10.2012
 15.10.2008
-17.10.2012
 
 Inkrafttreten
+01.01.2011
 01.07.2009
 01.01.2011
 01.01.2011
@@ -7718,9 +7728,9 @@ Inkrafttreten
 01.01.2007
 01.01.2013
 01.01.2009
-01.01.2013
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -7763,11 +7773,11 @@ eingefügt
 geändert
 Titel geändert
 eingefügt
-geändert
 geändert
 geändert
 
 BAG-Fundstelle
+10-65
 09-46
 10-65
 10-65
@@ -7812,10 +7822,10 @@ BAG-Fundstelle
 06-100
 12-93
 08-114
-12-93
 
 153.011.1
 Element
+Art. 60 Abs. 4
 Art. 60 Abs. 5
 Art. 60 Abs. 6
 Art. 60a
@@ -7860,10 +7870,10 @@ Titel 5.1.1a
 Art. 79a
 Art. 79a
 Art. 79b
-Art. 80 Abs. 1
 
 96
 Beschluss
+17.10.2012
 17.10.2012
 22.10.2014
 22.10.2014
@@ -7908,9 +7918,9 @@ Beschluss
 15.10.2008
 17.10.2012
 17.10.2012
-13.09.2006
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2015
 01.01.2015
@@ -7955,9 +7965,9 @@ Inkrafttreten
 01.01.2009
 01.01.2013
 01.01.2013
-01.01.2007
 
 Änderung
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -8002,9 +8012,9 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+12-93
 12-93
 14-96
 14-96
@@ -8049,10 +8059,10 @@ BAG-Fundstelle
 08-114
 12-93
 12-93
-06-100
 
 97
 Element
+Art. 80 Abs. 1
 Art. 80 Abs. 1
 Art. 80 Abs. 3
 Art. 80 Abs. 4
@@ -8097,10 +8107,10 @@ Titel 5.5
 Art. 119 Abs. 1
 Art. 119 Abs. 1
 Art. 119 Abs. 1, a
-Art. 119 Abs. 1, a
 
 153.011.1
 Beschluss
+13.09.2006
 28.11.2007
 28.10.2015
 28.10.2015
@@ -8145,9 +8155,9 @@ Beschluss
 22.10.2014
 28.10.2015
 22.10.2014
-08.06.2016
 
 Inkrafttreten
+01.01.2007
 01.03.2008
 01.01.2016
 01.01.2016
@@ -8192,11 +8202,11 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2015
-01.08.2016
 
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -8239,9 +8249,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+06-100
 08-10
 15-85
 15-85
@@ -8286,10 +8296,10 @@ BAG-Fundstelle
 14-96
 15-85
 14-96
-16-042
 
 153.011.1
 Element
+Art. 119 Abs. 1, a
 Art. 119 Abs. 1, a
 Art. 119 Abs. 1, b
 Art. 119 Abs. 1, b
@@ -8334,10 +8344,10 @@ Art. 131
 Art. 131 Abs. 1
 Art. 131 Abs. 2
 Art. 131 Abs. 4
-Art. 131 Abs. 5
 
 98
 Beschluss
+08.06.2016
 26.10.2016
 22.10.2014
 08.06.2016
@@ -8382,9 +8392,9 @@ Beschluss
 22.10.2014
 22.10.2014
 22.10.2014
-22.10.2014
 
 Inkrafttreten
+01.08.2016
 01.01.2017
 01.01.2015
 01.08.2016
@@ -8429,9 +8439,9 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
 
 Änderung
+geändert
 geändert
 eingefügt
 geändert
@@ -8476,9 +8486,9 @@ eingefügt
 geändert
 geändert
 eingefügt
-eingefügt
 
 BAG-Fundstelle
+16-042
 16-070
 14-96
 16-042
@@ -8523,10 +8533,10 @@ BAG-Fundstelle
 14-96
 14-96
 14-96
-14-96
 
 99
 Element
+Art. 131 Abs. 5
 Art. 131 Abs. 6
 Art. 132
 Art. 133
@@ -8571,10 +8581,10 @@ Art. 150 Abs. 1
 Art. 150 Abs. 2
 Art. 150 Abs. 2
 Art. 150 Abs. 2
-Art. 150 Abs. 3
 
 153.011.1
 Beschluss
+22.10.2014
 22.10.2014
 13.09.2006
 13.09.2006
@@ -8619,9 +8629,9 @@ Beschluss
 13.09.2006
 28.11.2007
 17.10.2012
-28.11.2007
 
 Inkrafttreten
+01.01.2015
 01.01.2015
 01.01.2007
 01.01.2007
@@ -8666,10 +8676,10 @@ Inkrafttreten
 01.01.2007
 01.03.2008
 01.01.2013
-01.03.2008
 
 Änderung
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -8708,7 +8718,6 @@ geändert
 geändert
 eingefügt
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -8716,6 +8725,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+14-96
 14-96
 06-100
 06-100
@@ -8760,10 +8770,10 @@ BAG-Fundstelle
 06-100
 08-10
 12-93
-08-10
 
 153.011.1
 Element
+Art. 150 Abs. 3
 Art. 150 Abs. 3
 Art. 151 Abs. 5
 Art. 151 Abs. 5
@@ -8808,10 +8818,10 @@ Art. 164 Abs. 1
 Art. 165 Abs. 1
 Art. 167 Abs. 1
 Art. 168 Abs. 2
-Art. 169 Abs. 1
 
 100
 Beschluss
+28.11.2007
 17.10.2012
 13.09.2006
 22.10.2014
@@ -8856,9 +8866,9 @@ Beschluss
 09.11.2016
 18.08.2010
 15.10.2008
-17.10.2012
 
 Inkrafttreten
+01.03.2008
 01.01.2013
 01.01.2007
 01.01.2015
@@ -8903,48 +8913,47 @@ Inkrafttreten
 01.01.2017
 01.01.2011
 01.01.2009
-01.01.2013
 
 Änderung
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -8953,6 +8962,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+08-10
 12-93
 06-100
 14-96
@@ -8997,10 +9007,10 @@ BAG-Fundstelle
 16-084
 10-65
 08-114
-12-93
 
 101
 Element
+Art. 169 Abs. 1
 Art. 169 Abs. 2
 Art. 169 Abs. 3
 Art. 169 Abs. 4
@@ -9045,10 +9055,10 @@ Titel 9.1
 Art. 195
 Art. 195
 Art. 195 Abs. 1
-Art. 195 Abs. 1
 
 153.011.1
 Beschluss
+17.10.2012
 17.10.2012
 17.10.2012
 17.10.2012
@@ -9093,9 +9103,9 @@ Beschluss
 15.10.2008
 22.10.2014
 15.10.2008
-17.10.2012
 
 Inkrafttreten
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -9140,9 +9150,9 @@ Inkrafttreten
 01.01.2009
 01.01.2015
 01.01.2009
-01.01.2013
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -9186,10 +9196,10 @@ geändert
 geändert
 Titel geändert
 Titel geändert
-geändert
 geändert
 
 BAG-Fundstelle
+12-93
 12-93
 12-93
 12-93
@@ -9234,10 +9244,10 @@ BAG-Fundstelle
 08-114
 14-96
 08-114
-12-93
 
 153.011.1
 Element
+Art. 195 Abs. 1
 Art. 195 Abs. 1
 Art. 195 Abs. 2
 Art. 195 Abs. 3
@@ -9282,10 +9292,10 @@ Art. 204 Abs. 2
 Art. 204 Abs. 3, c
 Art. 204 Abs. 3, d
 Art. 204 Abs. 3, e
-Art. 204 Abs. 4
 
 102
 Beschluss
+17.10.2012
 22.10.2014
 22.10.2014
 22.10.2014
@@ -9330,9 +9340,9 @@ Beschluss
 09.11.2016
 09.11.2016
 09.11.2016
-13.09.2006
 
 Inkrafttreten
+01.01.2013
 01.01.2015
 01.01.2015
 01.01.2015
@@ -9377,11 +9387,11 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2007
 
 Änderung
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -9422,11 +9432,11 @@ Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+12-93
 14-96
 14-96
 14-96
@@ -9471,10 +9481,10 @@ BAG-Fundstelle
 16-084
 16-084
 16-084
-06-100
 
 103
 Element
+Art. 204 Abs. 4
 Art. 209 Abs. 1
 Art. 209 Abs. 2
 Art. 209 Abs. 2, a
@@ -9517,10 +9527,10 @@ Titel T5
 Art. T5-1
 Art. T5-2 (nouveau)
 Art. T5-3 (nouveau)
-Anhang 1
 
 153.011.1
 Beschluss
+13.09.2006
 15.10.2008
 15.10.2008
 15.10.2008
@@ -9564,6 +9574,7 @@ Beschluss
 09.11.2016
 
 Inkrafttreten
+01.01.2007
 01.01.2009
 01.01.2009
 01.01.2009
@@ -9607,6 +9618,7 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -9650,6 +9662,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+06-100
 08-114
 08-114
 08-114
@@ -9700,14 +9713,6 @@ eingefügt
 
 16-084
 
-26.10.2005
-
-01.01.2006
-
-Inhalt geändert
-
-05-129
-
 153.011.1
 
 104
@@ -9733,8 +9738,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
+26.10.2005
 22.02.2006
 24.05.2006
 16.05.2007
@@ -9757,6 +9764,7 @@ Beschluss
 09.11.2016
 
 Inkrafttreten
+01.01.2006
 01.01.2006
 01.08.2006
 01.08.2007
@@ -9822,6 +9830,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -9833,6 +9842,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+05-129
 06-34
 06-69
 07-61
