@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.100"
 title: "Organisationsreglement der Walliser Gerichte"
 lang: "fr"
-version: "2011-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/1651/show_as_json"
+version: "2017-08-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.100/versions/3455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>d'organisation des tribunaux valaisans
 
 (ROT)
 
-du 21.12.2010 (état 01.01.2011)
+du 21.12.2010 (état 01.08.2017)
 
 Le Tribunal cantonal
 
@@ -367,11 +367,25 @@ décide:
 
 <sup>4</sup> Dans le cadre de ses structures, la conférence s'efforce d'assurer la formation continue de ses membres.
 
-# 6 Activités accessoires des magistrats
+# 6 Liens d'intérêts et activités accessoires des magistrats \*
 
 ###### Art. 37 Principe
 
 <sup>1</sup> Les magistrats des autorités mentionnées à l'article premier du présent règlement doivent toute leur force de travail à leur fonction.
+
+###### Art. 37a \*
+
+<sup>1</sup> Le registre des liens d'intérêts des magistrats des tribunaux valaisans comprend:
+
+- a) leur appartenance aux organes de direction ou de surveillance de corporations, entreprises, établissements ou fondations de droit privé ou de droit public;
+- b) les fonctions qu'ils occupent au sein de commissions ou d'autres organes de la Confédération, d'un canton, d'une commune ou d'une collaboration intercantonale ou intercommunale;
+- c) toutes les activités accessoires.
+
+<sup>2</sup> Les modifications éventuelles sont annoncées dès qu'elles se produisent.
+
+<sup>3</sup> Les magistrats, par la signature du formulaire des liens d'intérêts, reconnaissent avoir déclaré tous leurs liens d'intérêts. La commission administrative du Tribunal cantonal statue sur les cas douteux d'annonce des liens d'intérêts.
+
+<sup>4</sup> Le registre est publié sur le site officiel du Tribunal cantonal du canton du Valais.
 
 ###### Art. 38 Autorisation obligatoire
 
@@ -518,9 +532,13 @@ RCV BO/Abl. 1/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 21.12.2010 | 01.01.2011 | Acte législatif | première version | BO/Abl. 1/2011 |
+| 05.07.2017 | 01.08.2017 | Titre 6 | modifié | BO/Abl. 28/2017 |
+| 05.07.2017 | 01.08.2017 | Art. 37a | introduit | BO/Abl. 28/2017 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 21.12.2010 | 01.01.2011 | première version | BO/Abl. 1/2011 |
+| Titre 6 | 05.07.2017 | 01.08.2017 | modifié | BO/Abl. 28/2017 |
+| Art. 37a | 05.07.2017 | 01.08.2017 | introduit | BO/Abl. 28/2017 |
