@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.21"
 title: "Personalverordnung der Universität Zürich"
 lang: "de"
-version: "2015-04-01"
-source: "https://zh.odat.ch/cc/415.21-088.html"
+version: "2017-08-01"
+source: "https://zh.odat.ch/cc/415.21-097.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22762"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Personalverordnung der Universität Zürich (PVO-UZH)
 
-(vom 29. September 2014)<sup>1,</sup>[^1]
+(vom 29. September 2014)[^1][^2]
 
 Der Universitätsrat,
 
-gestützt auf § 11 Abs. 2 des Universitätsgesetzes (UniG) vom 15. März 1998[^2],
+gestützt auf § 11 Abs. 2 des Universitätsgesetzes (UniG) vom 15. März 1998[^3],
 
 beschliesst:
 
@@ -24,11 +24,13 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Dieser Verordnung untersteht das Personal der Universität im öffentlich-rechtlichen Arbeitsverhältnis.
+<sup>1</sup> Dieser Verordnung untersteht das Personal der Universität im öffentlich-rechtlichen Arbeitsverhältnis.
 
-###### § 2 Verhältnis zum allgemeinen Personalrecht
+<sup>2</sup> Für die privatrechtlich angestellten externen Lehrpersonen gemäss § 17 der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^4] gelten §§ 8 Abs. 2, 17 und 24 dieser Verordnung.[^5]
 
-Soweit die Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^3] und diese Verordnung keine abweichenden Regelungen treffen, ist das allgemeine kantonale Personalrecht anwendbar.
+###### § 2[^6] Verhältnis zum allgemeinen Personalrecht
+
+Soweit die UniO und diese Verordnung keine abweichenden Regelungen treffen, ist das allgemeine kantonale Personalrecht anwendbar.
 
 ###### § 3 Zuständigkeiten – a. Im Allgemeinen
 
@@ -44,15 +46,13 @@ Der Universitätsrat beschliesst über:
 - b. die Verlängerung oder Aufhebung der Befristung von Professuren ad personam,
 - c. die Verlängerung von Assistenzprofessuren.
 
-###### § 5 c. Universitätsleitung
+###### § 5[^6] c. Universitätsleitung
 
 <sup>1</sup> Die Universitätsleitung stellt das Universitätspersonal an.
 
 <sup>2</sup> Sie ernennt die Vorsteherinnen und Vorsteher sowie die Direktorinnen und Direktoren von Instituten, Kliniken und weiteren Organisationseinheiten. Für die Medizinische Fakultät ist § 6 UniG massgebend.
 
 <sup>3</sup> Sie beschliesst über die individuelle Lohnerhöhung von Professorinnen und Professoren innerhalb der Lohnklasse.
-
-<sup>4</sup> Sie regelt Anstellungsverhältnisse von Dozentinnen und Dozenten gemäss §§ 11–18 UniO.[^4]
 
 ###### § 6 Stellenbudget
 
@@ -73,7 +73,7 @@ Der Universitätsrat beschliesst über:
 
 <sup>1</sup> Bei Kündigungen infolge Stellenabbaus legt der Universitätsrat unter Beizug der Personalverbände den Sozialplan fest.
 
-<sup>2</sup> Die Abfindung gemäss § 26 des Personalgesetzes[^5] legt fest:
+<sup>2</sup> Die Abfindung gemäss § 26 des Personalgesetzes[^7] legt fest:
 
 - a. der Universitätsrat für Mitglieder der Universitätsleitung sowie für Professorinnen und Professoren,
 - b. die Universitätsleitung für das übrige Universitätspersonal.
@@ -84,7 +84,7 @@ Der Universitätsrat beschliesst über:
 
 <sup>1</sup> Das Arbeitsverhältnis ist in der Regel öffentlich-rechtlich und wird durch Verfügung begründet.
 
-<sup>2</sup> Es kann in besonderen Fällen durch einen privatrechtlichen Vertrag begründet werden.
+<sup>2</sup> Es kann gemäss § 11 Abs. 2 UniG[^3] auch durch einen privatrechtlichen Vertrag begründet werden.[^6]
 
 ###### § 9 Grundsatz
 
@@ -134,13 +134,13 @@ Arbeitsverhältnisse von Gastprofessorinnen und -professoren dauern mindestens e
 
 Studierende, die Hilfsarbeiten für Professorinnen und Professoren, Institute oder Fakultäten ausführen, werden befristet angestellt.
 
-###### § 17[^4] h. Weiteres Lehrpersonal
+###### § 17[^6] Externe Lehrpersonen
 
-<sup>1</sup> Für Lehrtätigkeiten, die nicht bereits im Rahmen einer anderen Anstellung an der Universität entschädigt werden, wird die Anstellung in der Regel auf ein akademisches Semester (sechs Monate) befristet. In begründeten Fällen ist eine längere Anstellung möglich.
+<sup>1</sup> Die Lehrtätigkeit von externen Lehrpersonen gemäss § 17 UniO erfolgt in der Regel im Rahmen einer befristeten oder unbefristeten privatrechtlichen Anstellung.
 
-<sup>2</sup> Haben diese Anstellungen insgesamt zwölf akademische Semester gedauert und fand die Lehrtätigkeit jeweils mindestens während eines Semesters pro Jahr statt, gilt die nächste Anstellung als unbefristet.
+<sup>2</sup> Der Universitätsrat erlässt ein Reglement[^8], in dem Einzelheiten der privatrechtlichen Anstellung geregelt werden. Für Ausnahmefälle können privatrechtliche Aufträge vorgesehen werden.
 
-<sup>3</sup> Die Universitätsleitung regelt Einzelheiten und Ausnahmen, insbesondere im Sinne von § 13 Abs. 2 des Personalgesetzes[^5], und bestimmt die vertraglichen Bedingungen der Ausnahmefälle.
+<sup>3</sup> Die Universitätsleitung beschliesst über die Formulierung von Musterverträgen.
 
 ###### § 18 Sonderregelungen für Professorinnen und Professoren – a. Probezeit
 
@@ -165,7 +165,7 @@ Für Professorinnen und Professoren besteht keine Probezeit.
 
 <sup>3</sup> Eine tiefere Lohneinstufung als Folge der Versetzung wird erst nach Ablauf der regulären Kündigungsfrist wirksam.
 
-# 3. Abschnitt: Rechte und Pflichten des Universitätspersonals
+# 3. Abschnitt: Rechte und Pflichten des Universitätspersonals und der externen Lehrpersonen[^6]
 
 ## A. Lohn
 
@@ -177,7 +177,7 @@ Die lohnmässige Einreihung des Personals der Universität richtet sich nach den
 
 Die Rektorin oder der Rektor wird in die Lohnklasse 29 eingereiht. Der Universitätsrat legt die Funktionszulage fest.
 
-###### § 23 Dozentinnen und Dozenten – a. Professorinnen und Professoren
+###### § 23 Professorinnen und Professoren
 
 <sup>1</sup> Die Professorinnen und Professoren werden wie folgt eingereiht:
 
@@ -194,15 +194,15 @@ Die Rektorin oder der Rektor wird in die Lohnklasse 29 eingereiht. Der Universit
 
 <sup>3</sup> Für die Medizinische Fakultät ist § 6 UniG massgebend.
 
-###### § 24 b. Dozentinnen und Dozenten gemäss §§ 11–18 der Universitätsordnung
+###### § 24[^6] Externe Lehrpersonen gemäss § 17 UniO
 
-<sup>1</sup> Der Universitätsrat regelt die Entschädigung für die Dozentinnen und Dozenten gemäss §§ 11–18 der Universitätsordnung[^3], falls sie nicht im Rahmen einer Anstellung oder anderweitig geregelt ist.
+Der Universitätsrat legt die Ansätze für die Entlöhnung der externen Lehrpersonen gemäss § 17 UniO fest.
 
-<sup>2</sup> Die Entschädigung wird bis zur Vollendung des 65. Altersjahres ausgerichtet. Liegt eine Bewilligung der Fakultät vor, kann sie bis zur Vollendung des 67. Altersjahres ausgerichtet werden.
+###### § 25[^6] Gastprofessorinnen und Gastprofessoren
 
-###### § 25 c. Gastprofessorinnen und Gastprofessoren
+<sup>1</sup> Gastprofessorinnen und Gastprofessoren werden in der Regel öffentlich-rechtlich angestellt. Sie werden in der Regel gemäss Lohnklasse 24 entlöhnt.
 
-Gastprofessorinnen und Gastprofessoren erhalten im Rahmen einer Anstellung in der Regel eine Entschädigung gemäss Lohnklasse 24. Sind sie nicht angestellt, kann ihnen eine Entschädigung gemäss § 24 ausgerichtet werden.
+<sup>2</sup> In begründeten Fällen können sie privatrechtliche Aufträge erhalten.
 
 ###### § 26 Mittelbau – a. Oberassistierende
 
@@ -239,11 +239,17 @@ Hilfsassistierende werden in Lohnklasse 10 eingereiht. Verfügen sie über einen
 
 <sup>2</sup> Die Einreihung der Rektorin und des Rektors sowie der Verwaltungsdirektorin oder des Verwaltungsdirektors erfolgt durch den Universitätsrat.
 
+###### § 32a[^5] Pikettdienst
+
+<sup>1</sup> Der Universitätsrat regelt die Entschädigung für die Leistung von Pikettdienst. Die Ansätze können von den Vorgaben nach § 133 Abs. 3 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^9] abweichen.
+
+<sup>2</sup> Die Universitätsleitung legt fest, wer innerhalb der Universität befugt ist, Pikettdienst im Sinne von § 133 Abs. 2 VVO anzuordnen.
+
 ## B. Übrige Rechte und Pflichten des Universitätspersonals
 
 ###### § 33 Zeitbuchhaltung
 
-Angehörige des Lehrkörpers und des Mittelbaus sind nicht zur Führung einer persönlichen Zeitbuchhaltung gemäss § 129 Abs. 1 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^6] verpflichtet. Sie haben nur dann Anspruch auf nicht bezogene Ferienguthaben oder Kompensation eines positiven Arbeitszeitsaldos, wenn sie eine solche führen.
+Angehörige des Lehrkörpers und des Mittelbaus sind nicht zur Führung einer persönlichen Zeitbuchhaltung gemäss § 129 Abs. 1 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^9] verpflichtet. Sie haben nur dann Anspruch auf nicht bezogene Ferienguthaben oder Kompensation eines positiven Arbeitszeitsaldos, wenn sie eine solche führen.
 
 ###### § 34 Rahmenpflichtenheft für Inhaberinnen und Inhaber von Qualifikationsstellen
 
@@ -330,7 +336,7 @@ Lehrveranstaltungen im Rahmen von Weiterbildungsangeboten der Universität werde
 
 ###### § 47 Forschungssemester
 
-<sup>1</sup> Nach neun Semestern Tätigkeit an der Universität hat eine Professorin oder ein Professor durchschnittlich alle sechs Jahre Anspruch auf ein Forschungssemester. Im Forschungssemester sind sie insbesondere von der Lehrverpflichtung entbunden.
+<sup>1</sup> Ab dem neunten Semester Tätigkeit an der Universität hat eine Professorin oder ein Professor durchschnittlich alle sechs Jahre Anspruch auf ein Forschungssemester. Im Forschungssemester sind sie insbesondere von der Lehrverpflichtung entbunden.[^6]
 
 <sup>2</sup> In den letzten beiden Jahren vor dem Altersrücktritt besteht kein Anspruch auf Bezug eines Forschungssemesters.
 
@@ -467,7 +473,7 @@ Die Universitätsleitung kann die Bewilligung entziehen, wenn die Voraussetzunge
 
 <sup>2</sup> Leitenden Ärztinnen und Leitenden Ärzten, Oberärztinnen und Oberärzten, Oberassistentinnen und Oberassistenten kann die Bewilligung erteilt werden, wenn sie im Besitz eines schweizerisch anerkannten Zahnarztdiploms sind.
 
-<sup>3</sup> Im Übrigen gilt die Verordnung über das Zentrum für Zahnmedizin der Universität Zürich vom 28. Juni 2010[^7].
+<sup>3</sup> Im Übrigen gilt die Verordnung über das Zentrum für Zahnmedizin der Universität Zürich vom 28. Juni 2010[^10].
 
 ## D. Erfindungen
 
@@ -519,11 +525,11 @@ Die Abteilung Finanzen der Universität erhebt die von der Universitätsleitung 
 
 Das Personal der Universität wird bei der Personalvorsorge des Kantons Zürich (BVK) versichert.
 
-###### § 70 Ausnahmen
+###### § 70[^6] Ausnahmen
 
-<sup>1</sup> In besonderen Fällen kann der Universitätsrat eine Professorin oder einen Professor von der Pflicht zum Beitritt zur BVK befreien.
+<sup>1</sup> Die Bewilligung von Ausnahmen von der Beitrittspflicht zur BVK für einzelne Personengruppen richtet sich nach dem Vorsorgereglement der BVK.
 
-<sup>2</sup> Inhaberinnen und Inhaber von Qualifikationsstellen, Hilfsassistierende, Assistenz- und Oberärztinnen sowie Assistenz- und Oberärzte werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
+<sup>2</sup> Inhaberinnen und Inhaber von Qualifikationsstellen, Hilfsassistierende, Assistenz- und Oberärztinnen sowie Assistenz- und Oberärzte werden bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert. Sofern im Falle einer kombinierten Anstellung der bei der BVK versicherte Lohn höher ist als der bei der VSAO zu versichernde, können Angehörige der genannten Personenkreise integral bei der BVK versichert werden. Im umgekehrten Fall kann die integrale Versicherung bei der VSAO erfolgen.
 
 ###### § 71 Professorinnen und Professoren mit Ruhegehaltsanspruch
 
@@ -589,11 +595,13 @@ Die Mitglieder der Personalkommission und alle am Schlichtungsverfahren Beteilig
 
 Hilfsassistierende, die im Zeitpunkt des Inkrafttretens dieser Verordnung in die Lohnklasse 15 eingereiht sind, verbleiben in dieser Lohnklasse bis zum Ablauf ihrer befristeten Anstellung.
 
-[^1]: Inkrafttreten: 1. April 2015.
-[^2]: LS 415.11.
-[^3]: LS 415.111.
-[^4]: Noch nicht in Kraft.
-[^5]: LS 177.10.
-[^6]: LS 177.111.
-[^7]: LS 415.437.
-[^8]: OS 70, 67; Begründung siehe ABl 2015-01-30. Vom Regierungsrat genehmigt am 11. März 2015.
+[^1]: OS 70, 67; Begründung siehe ABl 2015-01-30. Vom Regierungsrat genehmigt am 11. März 2015.
+[^2]: Inkrafttreten: 1. April 2015.
+[^3]: LS 415.11.
+[^4]: LS 415.111.
+[^5]: Eingefügt durch URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
+[^6]: Fassung gemäss URB vom 29. August 2016 (OS 72, 2; ABl 2016-09-16). In Kraft seit 1. August 2017.
+[^7]: LS 177.10.
+[^8]: LS 415.211.
+[^9]: LS 177.111.
+[^10]: LS 415.437.
