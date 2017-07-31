@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132223/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/132224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 1
 
@@ -104,8 +104,7 @@ für den KEF
 § 8. 1 Der Regierungsrat erlässt auf Antrag der Finanzdirektion
 Richtlinien für die Erarbeitung des KEF.
 2 Die Finanzdirektion koordiniert die Erstellung des KEF.
-3 Der Regierungsrat leitet dem Kantonsrat den KEF bis Mitte
-Oktober zu.
+3 . . .18
 
 2
 
@@ -155,7 +154,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 3
 
@@ -246,7 +245,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 5
 
@@ -329,7 +328,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 7
 
@@ -414,7 +413,7 @@ für Leasing
 rend, jene für Finanzierungsleasing als einmalig behandelt.14
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing auszuweisen.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 9
 
@@ -481,36 +480,29 @@ Finanzcontrollingverordnung (FCV)
 B.16 Ausgabenbewilligungen des Regierungsrates und der Direktionen
 § 38.14 1 Für Ausgabenbewilligungen im Zuständigkeitsbereich des Allgemeines
 Regierungsrates gemäss § 36 lit. b CRG gelten §§ 38–43 CRG sinngemäss, sofern nachfolgend nichts anders geregelt wird.
-2 Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung in einzelne Objektkredite entscheidet.
+2 Beschliesst der Regierungsrat einen Rahmenkredit, legt er gleichzeitig fest, wer über dessen Aufteilung entscheidet.17
 3 Über einen Zusatzkredit entscheidet das Organ, das für den
 Gesamtkredit zuständig wäre. Überschreitet der Gesamtkredit die Grenzen von Art. 33 Abs. 1 lit. d KV2, entscheidet der Kantonsrat abschliessend.
 4 Das Organ, das die Ausgabe bewilligt hat,
 a. entscheidet über ihre Kürzung oder Aufhebung, wenn die Ausgabenbewilligung nicht oder nur teilweise beansprucht wird,
 b. genehmigt die Abrechnung.
-a.
-b.
-c.
-
-d.
-
 § 39. Die Direktionen und die Staatskanzlei beschliessen über:
 Ausgabenkompetenzen
-neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
-neue oder gebundene wiederkehrende Ausgaben bis jährlich
+a. neue oder gebundene einmalige Ausgaben bis 1 Mio. Franken,
+b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
 Fr. 200 000,
-gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
+c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
 sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
 kantonalen Kontenplans zu verbuchen sind,
-gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern
+d. gebundene einmalige Ausgaben über 1 Mio. Franken und gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000, sofern
 sie aufgrund einer der im Anhang 2 aufgeführten Bestimmungen
 bewilligt werden.
-
 § 40. 1 Ausgaben der Direktionen und der Staatskanzlei werden Formen der
 durch Verfügung der zuständigen Stelle oder durch Unterzeichnung Ausgabenbewilligung
 des Rechnungsbelegs durch die berechtigte Person bewilligt.
 2 Die Direktionen und die Staatskanzlei legen fest, wie die Ausgaben zu bewilligen sind, und melden dies der Finanzdirektion.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 11
 
@@ -608,7 +600,7 @@ ist oder
 c. dem Kanton Liegenschaften zukommen.
 3 In den übrigen Fällen entscheidet die Direktion oder die Staatskanzlei, je nach Zuständigkeit.
 
-1. 1. 17 - 95
+1. 10. 17 - 98
 
 13
 
@@ -682,7 +674,11 @@ seit 1. Januar 2017.
 Kraft seit 1. Januar 2017.
 16 Nummerierung gemäss RRB vom 29. Juni 2016 (OS 71, 410; ABl 2016-07-08).
 In Kraft seit 1. Januar 2017.
-1. 1. 17 - 95
+17 Fassung gemäss RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In
+Kraft seit 1. August 2017.
+18 Aufgehoben durch RRB vom 12. April 2017 (OS 72, 389; ABl 2017-05-05). In
+Kraft seit 1. August 2017.
+1. 10. 17 - 98
 
 15
 
@@ -743,156 +739,154 @@ Durchlaufende Investitionsbeiträge
 
 Finanzcontrollingverordnung (FCV)
 
-Anhang 2
+Anhang 217
 Bestimmungen gemäss § 39 lit. d
 Nr.
 
 Erlass
 
-§§
+Bestimmungen
 
-LS 132.1
+SR 312.0
 
-Finanzausgleichsgesetz
-– Steuerkraftausgleich
-– Investitionsbeiträge bis 2 Mio. Franken
-– Steuerfussausgleich
+Schweizerische Strafprozessordnung
+– Verfahrenskosten
 
-11 Abs. 2
-20
-26
+Art. 422 ff.
 
-Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess
-– Kosten einer Strafuntersuchung
+Gesetz über den Beitritt des Kantons Zürich
+zum Konkordat über die Schulkoordination
+– Beitrag an die Kosten des Konkordats
 
-89 ff.
-
-LS 211.15
-
-LS 341
+Art. 5 Abs. 3
 
 LS 410.3
 
 LS 412.100
 
-1. 1. 17 - 95
-
-Einführungsgesetz zum Opferhilfegesetz
-– Kostenanteile an Opferhilfeberatungsstellen
-Gesetz über den Beitritt des Kantons Zürich
-zum Konkordat über die Schulkoordination
-– Beitrag an Kosten des Konkordats
 Volksschulgesetz
-– Betriebsbeiträge an die Besoldungen
+– Staatsbeitrag an die Besoldung
+§ 61 Abs. 1
 der Volksschullehrkräfte
-– Investitionsbeiträge an Schulhausbauten
-– Beiträge an den Unterricht in Jahreskursen
-– Beiträge an Schulen mit einem hohen
-Anteil Fremdsprachiger
-– Kostenanteile an die Schulung von Kindern
-von Asylsuchenden
-– Beiträge an die Musikschulen
-– Betriebsbeiträge an kommunale Sonderschulen
-– Investitionsbeiträge an kommunale Tagessonderschulen
-– Beiträge an die auswärtige Sonderschulung
-und -erziehung
-– Beiträge an den Schulpsychologischen
-Dienst
-
-3 Abs. 2
-
-5 Abs. 3
-61 Abs. 1 und 2
-62 Abs. 1 lit. a
-62 Abs. 1 lit. b 2
-62 Abs. 2
-62 Abs. 3
-63
-65 Abs. 2 lit. b 1
-65 Abs. 2 lit. b 2
-65 Abs. 2 lit. b 3
-1 ÜB VSG
-
-17
-
-611.2
-
-Finanzcontrollingverordnung (FCV)
-
-Nr.
-
-Erlass
-
-§§
+– Staatsbeiträge an Schulen mit einem hohen § 62 Abs. 2
+Anteil Fremdsprachiger (i. V. m. § 15 Finanzverordnung zum Volksschulgesetz)
+– Staatsbeiträge an die Schulung von Kindern § 62 Abs. 3
+von Asylsuchenden (i. V. m. § 16 FinanzSatz 1
+verordnung zum Volksschulgesetz)
+– Staatsbeiträge an die Musikschulen
+§ 63
+(i. V. m. § 3 Musikschulverordnung)
 
 LS 413.21
 
 Mittelschulgesetz
-– Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen
-gemäss § 34
+– Staatsbeiträge an ausserkantonale Mittelschulen aufgrund von Vereinbarungen mit
+anderen Kantonen
 
-34
+LS 413.31
 
-LS 413.30
+1. 10. 17 - 98
 
-Gesetz über die Trägerschaft der Berufsschulen
-– Staatsbeiträge an nichtstaatliche Berufs2
-fachschulen
-– Kostenanteile an übrige Einrichtungen
-4 Abs. 1
-und Veranstaltungen der Berufsschulen
-
-LS 413.3111
-
-Einführungsgesetz zum Bundesgesetz über die
-Berufsbildung vom 14. Januar 2008 (EG BBG)
-– Staatsbeiträge an nichtkantonale Berufsfachschulen und Berufsmaturitätsunterricht
-– Staatsbeiträge an überbetriebliche Kurse
+Einführungsgesetz zum Bundesgesetz über
+die Berufsbildung
+– Staatsbeiträge an Berufsvorbereitungsjahre
+(i. V. m. § 5 e Verordnung über die
+Finanzierung von Leistungen der Berufsbildung [VFin BBG])
+– Staatsbeiträge für überbetriebliche Kurse
 und vergleichbare dritte Lernorte
-– Staatsbeiträge an vorbereitende Kurse für
-die eidgenössischen Berufsprüfungen und
-eidgenössischen höheren Fachprüfungen
-– Staatsbeiträge an die Bildungsgänge an
-höheren Fachschulen
+(i. V. m. § 5 a VFin BBG)
+– Staatsbeiträge an vorbereitende Kurse
+für die eidgenössischen Berufsprüfungen
+und eidgenössischen höheren Fachprüfungen (i. V. m. Übergangsbestimmung
+zur Änderung vom 2. November 2016
+VFin BBG)
 
-36 Abs. 1
-36 Abs. 2 lit. d
-36 Abs. 1 lit. a
+§ 34
 
-37 Abs. 1 lit. b
+§ 36 Abs. 2 lit. b
 
-LS 413.31210 Verordnung über die Finanzierung von Leistungen der Berufsbildung vom 24. November
-2010 (VFin BBG)
-– Kostenanteile für überbetriebliche Kurse
-5a
-und dritte Lernorte
-– Subventionen an vorbereitende Kurse
-5b
-– Subventionen an Bildungsgänge an höheren 5 c
-Fachschulen
-LS 413.41
+§ 36 Abs. 2 lit. d
+
+§ 37 Abs. 1 lit. a
+
+17
+
+611.2
+Nr.
 
 LS 414.12
 
 LS 414.418
 
+LS 415.17
+
+LS 415.171
+
+LS 415.22
+
+LS 440.2
+
+SR 613.2
+
 18
 
-Gesetz über die hauswirtschaftliche Fortbildung
-– Staatsbeiträge an die hauswirtschaftliche
-Fortbildung
+Finanzcontrollingverordnung (FCV)
+Erlass
+
+Bestimmungen
+
+– Staatsbeiträge an die Bildungsgänge an
+höheren Fachschulen (i. V. m. § 5 b
+VFin BBG)
+– Beitragsleistungen an ausserkantonale
+Bildungsangebote der höheren Berufsbildung (i.V. m. Art. 4 Abs. 2 Interkantonale Fachschulvereinbarung oder
+i. V. m. Art. 12 Abs. 2 lit. a Interkantonale
+Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen)
+
+§ 37 Abs. 1 lit. b
+
 Interkantonale Fachhochschulvereinbarung
 ab 2005
-– Beiträge an die Ausbildungskosten
-der Studierenden
-Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich
+– Beiträge an die Ausbildungskosten der
+Studierenden
+Interkantonale Vereinbarung über die
+Hochschule für Heilpädagogik Zürich
 – Jährlicher Beitrag an die Hochschule
+Interkantonale Universitätsvereinbarung
+– Beitrag an die Ausbildungskosten der
+Studierenden
+Interkantonale Vereinbarung über den
+schweizerischen Hochschulbereich
+– Beitrag an die Kosten der Schweizerischen
+Hochschulkonferenz
+Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität
+Zürich
+– Ruhegehälter und Freizügigkeitsleistungen
+für Professorinnen und Professoren
+Opernhausgesetz
+– Staatsbeitrag an den Unterhalt der Liegenschaften und der technischen Infrastruktur
+Bundesgesetz über den Finanz- und Lastenausgleich
+– Ressourcenausgleich (i.V. m. Anhang 8
+der Verordnung über den Finanz- und
+Lastenausgleich [FiLaV])
+– Härteausgleich (i. V. m. Anhang 18 FiLaV)
 
-8
+§ 39 lit. d
 
-3
+Art. 3
 
-33 Ziff. 1
+§ 33 Ziff. 1
+Art. 3
+
+Art. 8 Abs. 1
+
+§§ 2–8
+
+§ 4 Abs. 4
+
+Art. 4
+
+Art. 19
 
 611.2
 
@@ -901,87 +895,67 @@ Nr.
 
 Erlass
 
-§§
-
-LS 415.17
-
-Interkantonale Universitätsvereinbarung
-– Beiträge an die Ausbildungskosten
-der Studierenden
-
-3
-
-LS 415.171
-
-LS 415.22
-
-Interkantonales Konkordat
-über universitäre Koordination
-– Beitrag an Kosten der Schweiz. Universitätskonferenz
-Verordnung über das Ruhegehalt
-der Professorinnen und Professoren
-der Universität Zürich
-– Ruhegehälter der Professorinnen und
-Professoren
-
-LS 440.28
-
-4 Abs. 3
-
-Verordnung
-
-Opernhausgesetz
-
-4 Abs. 3
-
-SR 613.21
-
-Verordnung über den
-Finanz- und Lastenausgleich (FiLaV)
-– Beiträge an den Ressourcenausgleich
-
-Art. 25 und 50
-
-LS 700.16
-
-Planungs- und Baugesetz (PBG)
-217 Abs. 1
-– Kostenanteile für Massnahmen zur Erhaltung
-oder Pflege von Ortsbildern von kantonaler
-und regionaler Bedeutung
-
 LS 722.1
 
 Strassengesetz
-– Kostenanteile für den Bau von Gemeindestrassen
-– Kostenanteile für den Unterhalt
-von Gemeindestrassen
-– Kostenanteile an die Städte Zürich und
+– Beitrag an den geografisch-topografischen
+Sonderlastenausgleich (i. V. m. § 43 Finanzausgleichsverordnung)
+– Staatsbeiträge an die Städte Zürich und
 Winterthur für den Bau und Unterhalt von
 Strassen mit überkommunaler Bedeutung
 
-6
+SR 742.101
 
-LS 832.0113
+LS 832.01
 
-1. 1. 17 - 95
+SR 836.1
 
-29 Abs. 1
-30 Abs. 1
-46 und 47
-
+Eisenbahngesetz
+– Einlage in den Bahninfrastruktur-Fonds
+(i. V. m. Art. 23 Verordnung über die
+Konzessionierung, Planung und Finanzierung der Bahninfrastruktur)
 Einführungsgesetz zum Krankenversicherungsgesetz
-– Beiträge für die Prämienübernahme
-der Bezügerinnen und Bezüger von
-Ergänzungsleistungen
-14 Abs. 2
-– Beiträge für die Prämienübernahme
-für Personen unter dem Existenzminimum
-18 Abs. 4
-– Entschädigungen für Verlustscheine
-aufgrund unbezahlter Prämien
-und Kostenbeteiligungen
-18 a Abs. 6
+– Beiträge für die Prämienübernahme der
+Bezügerinnen und Bezüger von Ergänzungsleistungen
+– Beiträge für Prämienübernahme für
+Personen unter dem Existenzminimum
+– Entschädigung für Verlustscheine
+aufgrund unbezahlter Prämien und Kostenbeteiligungen
+Bundesgesetz über die Familienzulagen
+in der Landwirtschaft
+– Beitrag an den Bund für Familienzulagen
+in der Landwirtschaft
+
+Bestimmungen
+§ 29
+
+§§ 46 und 47
+
+Art. 57
+
+§ 14 Abs. 2
+
+§ 18 Abs. 4
+§ 18 a Abs. 6
+
+Art. 21
+
+SR 837.0
+
+Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
+– Kantonsbeitrag an den Bund für Leistungen Art. 59d
+an Personen, die weder die Beitragszeit
+erfüllen noch von der Erfüllung der Beitragszeit befreit sind
+– Kantonsbeitrag an den Bund für den Vollzug Art. 92 Abs. 7bis
+
+LS 851.1
+
+Sozialhilfegesetz
+– Wirtschaftliche Hilfe (i. V. m. § 17 Sozialhilfeverordnung)
+
+1. 10. 17 - 98
+
+§ 44
 
 19
 
@@ -990,82 +964,29 @@ und Kostenbeteiligungen
 Finanzcontrollingverordnung (FCV)
 
 Nr.
-LS 832.1
-
-12
-
-SR 836.1
 
 Erlass
 
-§§
-
-Verordnung zum EG KVG
-– Beiträge für die Prämienübernahmen
-für die Zeit vor dem Sozialhilfebezug
-
-20
-
-Bundesgesetz über die Familienzulagen
-in der Landwirtschaft
-– Beitrag an den Bund für Familienzulagen
-in der Landwirtschaft
-
-Art. 21
-
-SR 837.0
-
-Arbeitslosenversicherungsgesetz des Bundes
-– Kantonsbeitrag an den Bund für den AVIG- Art. 92 Abs. 7bis
-Vollzug
-
-LS 851.1
-
-Sozialhilfegesetz
-– Wirtschaftliche Hilfe
+Bestimmungen
 
 LS 852.2
 
-LS 855.16
-
-Gesetz über Jugendheime und Pflegekinderfürsorge
-– Kostenanteile an von Gemeinden oder
-privaten Trägern geführte Jugendheime
+Gesetz über die Jugendheime und die Pflegekinderfürsorge
 – Beiträge für zürcherische Kinder und
 Jugendliche in ausserkantonalen Heimen
-Pflegegesetz
-– Kostenanteile für Leistungen
-der Akut- und Übergangspflege
-– Kostenanteile für Pflegeleistungen
-von Pflegeheimen und ambulanten
-Leistungserbringern
-– Kostenanteile für nichtpflegerische
-Spitex-Leistungen
+(i. V. m. Art. 19 Interkantonale Vereinbarung für soziale Einrichtungen)
 
-44
+§9b
 
-7
-9b
+Gesetz über Invalideneinrichtungen für
+erwachsene Personen und den Transport
+von mobilitätsbehinderten Personen
+– Beiträge an die Kosten der bewilligten
+Leistungen von ausserkantonalen Einrichtungen (i. V. m. Art. 19 Interkantonale
+Vereinbarung für soziale Einrichtungen)
 
-10 Abs. 3
-15 Abs. 4,
-i.V. m. 9 Abs. 4
-13 Abs. 3,
-18 Abs. 1
+§ 16 Abs. 1 lit. b
 
 LS 855.2
 
-Gesetz über Invalideneinrichtungen
-für Erwachsene
-– Beiträge an die Kosten der bewilligten Leis- 16 Abs. 1 lit. b
-tungen von ausserkantonalen Einrichtungen
-
-LS 915.3
-
-Konkordat betreffend die Schweizerische
-Hochschule für Landwirtschaft
-– Beitrag an Betriebskosten der Hochschule
-
 20
-
-7
