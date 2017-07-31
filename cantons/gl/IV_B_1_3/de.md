@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/34672/de"
+version: "2017-08-01"
+source: "https://www.lexfind.ch/tolv/194028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/3
 Gesetz über Schule und Bildung
 (Bildungsgesetz)
-Vom 6. Mai 2001 (Stand 1. August 2015)
+Vom 6. Mai 2001 (Stand 1. August 2017)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -21,18 +21,16 @@ Art. 1
 
 Geltungsbereich
 
-1
-
-Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen Schulen und an Privatschulen. Es enthält zudem Bestimmungen über die Förderung anderer Bildungsbereiche und über die Tagesstrukturen. *
+Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen Schu len und an Privatschulen. Es enthält zudem Bestimmungen über die Förderung anderer Bildungsbereiche und über die Tagesstrukturen. *
 2
-Auf die Berufsbildung ist dieses Gesetz anwendbar, soweit nicht das Bundesgesetz über die Berufsbildung oder das betreffende kantonale Einführungsrecht besondere Regelungen enthalten.
+Auf die Berufsbildung ist dieses Gesetz anwendbar, soweit nicht das Bun desgesetz über die Berufsbildung oder das betreffende kantonale Einführungsrecht besondere Regelungen enthalten.
 3
 …… *
+1
+
 Art. 2
 
 Bildungsziele
-
-1
 
 Die Schule gewährleistet den Lernenden eine den Eignungen und Fähigkeiten entsprechende Bildung.
 2
@@ -44,19 +42,19 @@ und verantwortungsbewussten Mitgliedern der Gemeinschaft heran.
 4
 Sie fördert die schöpferischen Kräfte, die Bereitschaft zum Lernen und erweitert das Wissen und die Urteilsfähigkeit der Lernenden im Hinblick auf
 eine sinnvolle Gestaltung und Bewältigung des Lebens.
+1
+
 Art. 3 *
 
 Zusammenarbeit
 
-1
-
 Um die Bildungsziele zu erreichen, arbeiten Erziehungsberechtigte, Lehrpersonen, Lernende, Schulleitungen, Behörden, Schuldienste, anerkannte
 Landeskirchen, soziale Institutionen und weitere Fachgremien zusammen.
+1
+
 Art. 4
 
 Öffentliches Schulangebot
-
-1
 
 Das Angebot der öffentlichen Schulen obliegt nach Massgabe dieses Gesetzes dem Kanton, den Gemeinden oder Institutionen, die Privatschulen
 mit öffentlicher Aufgabenerfüllung (Art. 8) führen. *
@@ -65,6 +63,8 @@ Es gewährleistet nach Massgabe dieses Gesetzes, dass jedes Kind eine
 öffentliche Schule besuchen kann.
 3
 Die Gemeinde legt die Standorte ihrer Schulen fest und bestimmt die Anzahl der dort geführten Klassen. *
+1
+
 SBE VII/9 448
 
 1
@@ -83,8 +83,6 @@ Art. 6
 
 Privatschulen
 
-1
-
 Die Führung von Privatschulen, die ohne öffentlichen Auftrag Unterricht zur
 Absolvierung der Schulpflicht (Art. 43 f.) anbieten, bedarf einer Bewilligung
 des Regierungsrates. Die Bewilligung wird nach Anhörung der Standortgemeinde erteilt, wenn die Privatschule Gewähr für eine Bildung bietet, die
@@ -96,11 +94,11 @@ Das Departement kann bei Privatschulen in der Organisation und im Lehrplan Abwei
 4
 Die Lehrpersonen müssen im Besitze eines anerkannten, stufengemässen
 Fähigkeitsausweises sein. *
+1
+
 Art. 7
 
 Unterricht an Privatschulen
-
-1
 
 Wollen die Erziehungsberechtigten ihre schulpflichtigen Kinder an einer
 Privatschule gemäss Artikel 6 unterrichten lassen, bedürfen sie einer Bewilligung der Schulleitung. *
@@ -110,17 +108,20 @@ a.
 die Unterrichtung an einer Privatschule im Kanton erfolgt, die über
 eine Bewilligung gemäss Artikel 6 Absatz 1 verfügt oder
 b.
-die Unterrichtung an einer ausserkantonalen Privatschule erfolgt, welche eine gleichwertige Ausbildung gemäss Artikel 6 Absatz 1 gewährleistet.
+die Unterrichtung an einer ausserkantonalen Privatschule erfolgt,
+welche eine gleichwertige Ausbildung gemäss Artikel 6 Absatz 1
+gewährleistet.
+1
+
 Art. 8
 
 Privatschulen mit öffentlicher Aufgabenerfüllung
 
-1
-
 Der Landrat kann Schulen mit privater Trägerschaft die Gewährleistung eines bestimmten Bildungsangebotes übertragen oder ihnen den Charakter
 einer öffentlichen Schule zuerkennen.
-Art. 9
 1
+
+Art. 9
 
 Privater Einzelunterricht
 
@@ -129,9 +130,13 @@ des Departements.
 2
 Die Bewilligung wird erteilt, wenn
 a.
-der Einzelunterricht durch Personen erfolgt, die im Besitz eines anerkannten, stufengemässen Fähigkeitsausweises sind, und
+der Einzelunterricht durch Personen erfolgt, die im Besitz eines
+anerkannten, stufengemässen Fähigkeitsausweises sind, und
 b.
-eine Schulbildung gewährleistet wird, die derjenigen öffentlicher Schulen gleichwertig ist.
+eine Schulbildung gewährleistet wird, die derjenigen öffentlicher
+Schulen gleichwertig ist.
+1
+
 1)
 
 2
@@ -147,14 +152,12 @@ Art. 10
 
 Konfessionelle Neutralität
 
+Die öffentliche Schule ist konfessionell neutral. Sie soll von den Angehörigen aller Bekenntnisse ohne Beeinträchtigung der Glaubens- und Gewissensfreiheit besucht werden können.
 1
 
-Die öffentliche Schule ist konfessionell neutral. Sie soll von den Angehörigen aller Bekenntnisse ohne Beeinträchtigung der Glaubens- und Gewissensfreiheit besucht werden können.
 Art. 11
 
 Unentgeltlichkeit
-
-1
 
 Der Besuch der öffentlichen Schulen, die Abgabe von Lehr- und Unterrichtsmitteln sowie des allgemeinen Schulmaterials ist für Kantonseinwohner unentgeltlich, soweit das Gesetz nichts anderes bestimmt.
 2
@@ -166,14 +169,13 @@ selber aufzukommen. An Fachexkursionen, Schulverlegungen und Projekten
 haben sich die Lernenden bzw. die Erziehungsberechtigten angemessen zu
 beteiligen; die zuständige Behörde legt die Einzelheiten fest. *
 4
-In Härtefällen kann die zuständige Behörde die Kosten gemäss den Absätzen 2 und 3 reduzieren oder erlassen. *
+In Härtefällen kann die zuständige Behörde die Kosten gemäss den Absät zen 2 und 3 reduzieren oder erlassen. *
+1
 
 2. Öffentliche Schulen und öffentliche Bildungsförderung
 Art. 12 *
 
 Schultypen
-
-1
 
 Es bestehen folgende öffentliche Schulen:
 a.
@@ -189,68 +191,56 @@ Sonderschulen
 b.
 Freiwilliges Schulisches Zusatzangebot (Brückenangebot)
 c.
-Sekundarstufe II: Fachmittelschule, Zweiter Teil Mittel- und Oberstufe
-Gymnasium, Berufsfachschulen
+Sekundarstufe II: Fachmittelschule, Zweiter Teil Mittel- und Oberstufe Gymnasium, Berufsfachschulen
 2
 Jeder Schultyp kann in ein- oder mehrklassigen Abteilungen geführt werden. Ober-, Real- und Sekundarschule können mit Bewilligung des Departements organisatorisch eng verknüpft oder zu einem Schultyp im Sinne der
 kooperativen oder integrativen Schulstruktur verbunden werden.
+1
 
 3
 
 IV B/1/3
-3
-
 Die Gemeinden führen die Angebote der Volksschule, ausgenommen das
-Gymnasium und die Sonderschulen. Erweist sich die selbstständige
-Führung eines Schultyps für eine einzelne Gemeinde als unzweckmässig, so
-hat sie das Angebot durch kommunale Zusammenarbeit sicherzustellen.
+Gymnasium und die Sonderschulen. Erweist sich die selbstständige Führung eines Schultyps für eine einzelne Gemeinde als unzweckmässig, so hat
+sie das Angebot durch kommunale Zusammenarbeit sicherzustellen.
 4
 Der Landrat ist befugt, im Bereich der Volksschule die Schultypen anders
 zu organisieren.
+3
+
 Art. 13
 
 Kindergarten
 
-1
-
 Der Kindergarten umfasst die ersten zwei Schuljahre. *
 …… *
 3
-Der Kindergarten ergänzt die Erziehung der Kinder in der Familie und in an deren Lebensgemeinschaften. Er fördert die geistig-seelische, die soziale
+Der Kindergarten ergänzt die Erziehung der Kinder in der Familie und in
+anderen Lebensgemeinschaften. Er fördert die geistig-seelische, die soziale
 und körperliche Entwicklung der Kinder. Er führt sie zur Schulfähigkeit.
 4
 …… *
+1
 2
 
 Art. 14
 
 Primarstufe
 
-1
-
 In der Primarstufe wird den Kindern die Elementarbildung vermittelt. Die
-Beobachtungsfähigkeit, das Denken und Lernen werden entwickelt, die
-Gemüts- und Charakterbildung sowie die körperlichen Fähigkeiten gefördert. Der Erziehung zu selbstständiger Arbeit und zur Pflege der
-Gemeinschaft wird besondere Aufmerksamkeit geschenkt.
+Beobachtungsfähigkeit, das Denken und Lernen werden entwickelt, die Gemüts- und Charakterbildung sowie die körperlichen Fähigkeiten gefördert.
+Der Erziehung zu selbstständiger Arbeit und zur Pflege der Gemeinschaft
+wird besondere Aufmerksamkeit geschenkt.
 2
 Die Primarstufe umfasst das dritte bis achte Schuljahr. *
-Art. 15 *
+1
 
-……
-
-Art. 16 *
-
-……
-
-Art. 17 *
-
-……
-
+Art. 15–17 *
 Art. 18
 
-Sekundarstufe I
+……
 
-1
+Sekundarstufe I
 
 Die Sekundarstufe I bildet den Abschluss der Volksschule. Sie schliesst an
 das achte Schuljahr an und dauert drei Schuljahre. *
@@ -258,49 +248,46 @@ das achte Schuljahr an und dauert drei Schuljahre. *
 Sie umfasst die Oberschule, die Realschule, die Sekundarschule, die Unterstufe und den ersten Teil der Mittelstufe des Gymnasiums. Die Gemeinden können das elfte Schuljahr der Oberschule auch als Angebot mit hohem
 Praxisanteil alleine oder gemäss Artikel 12 Absatz 3 gemeinsam führen. Sie
 können die Führung von Teilbereichen dieses Angebots Dritten übertragen. *
-
-4
-
-IV B/1/3
 3
-
 Die Sekundarstufe I vertieft und erweitert die an der Primarstufe erworbenen Kenntnisse und Fähigkeiten. Sie schafft die Voraussetzungen für den
 Eintritt ins Erwerbsleben, für weiterführendes Lernen in der Berufsausbildung sowie in Vollzeitschulen und vermittelt der allgemeinen Lebensgestaltung dienende Kenntnisse.
 4
 Der Regierungsrat regelt den Zugang und die Aufnahmeverfahren zu den
 verschiedenen Schultypen der Sekundarstufe I. Die Regelungen gewährleisten die Durchlässigkeit zwischen den einzelnen Schultypen.
+1
+
 Art. 19 *
+4
 
 ……
 
+IV B/1/3
 Art. 20 *
 
 Oberschule
 
-1
-
-Die Oberschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und erweitert die Allgemeinbildung und fördert handwerkliche und gestalterische
+Die Oberschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und er weitert die Allgemeinbildung und fördert handwerkliche und gestalterische
 Fähigkeiten. Sie bereitet auf die Berufsausbildung und das Erwerbsleben
 vor.
+1
+
 Art. 21 *
 
 Realschule
 
+Die Realschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und erweitert die Allgemeinbildung. Sie fördert die handwerklichen und gestalterischen Fähigkeiten. Sie führt zur Berufsausbildung.
 1
 
-Die Realschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und erweitert die Allgemeinbildung. Sie fördert die handwerklichen und gestalterischen Fähigkeiten. Sie führt zur Berufsausbildung.
 Art. 22 *
 
 Sekundarschule
 
-1
-
 Die Sekundarschule umfasst das neunte bis elfte Schuljahr. Sie vertieft und
 erweitert die Allgemeinbildung. Sie bezweckt das Erreichen erhöhter Anforderungen für die Berufsausbildung und bereitet auf den Übertritt in höhere
 Schulen vor.
-Art. 22a * Sportschule
 1
 
+Art. 22a * Sportschule
 Der Kanton führt bei Bedarf eine Sportschule auf der Sekundarstufe I.
 Der Landrat entscheidet über den Schulbetrieb bei geringem Bedarf. Er
 kann die Führung der Schule einer Gemeinde oder Dritten übertragen.
@@ -311,20 +298,18 @@ einzusetzen.
 4
 Der Regierungsrat regelt das Weitere, namentlich den Betrieb, die Aufsicht
 sowie die Höhe der Gemeindebeiträge und der Schulgelder.
+1
 2
 
-5
-
-IV B/1/3
 Art. 23 *
 
 Unterstufe und erster Teil Mittelstufe Gymnasium
 
+Die Lehrgänge im neunten und zehnten Schuljahr an der Kantonsschule
+(Art. 32) bereiten schulisch besonders begabte Lernende auf die nachfolgenden Klassen des Gymnasiums vor. Mit dem elften Schuljahr beginnt gemäss
+eidgenössischem Recht die Vorbereitung auf die Maturität.
 1
 
-Die Lehrgänge im neunten und zehnten Schuljahr an der Kantonsschule
-(Art. 32) bereiten schulisch besonders begabte Lernende auf die nachfolgenden Klassen des Gymnasiums vor. Mit dem elften Schuljahr beginnt
-gemäss eidgenössischem Recht die Vorbereitung auf die Maturität.
 Art. 24 *
 
 ……
@@ -333,12 +318,14 @@ Art. 25 *
 
 Sonderschulung
 
-1
-
 Kinder und Jugendliche ab Geburt bis zum vollendeten 20. Lebensjahr haben ein Recht auf angemessene sonderpädagogische Massnahmen.
 2
 Der Kanton sorgt für das Angebot und die interkantonale Zusammenarbeit.
-3
+1
+
+5
+
+IV B/1/3
 Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen (Art. 48-51) als ungenügend, entscheidet die Fachstelle
 Sonderpädagogik aufgrund der Ermittlung des individuellen Bedarfs über
 die Anordnung verstärkter Massnahmen.
@@ -353,31 +340,49 @@ c.
 die speziellen Anforderungen an die Lehrpersonen,
 d.
 den Anteil der Erziehungsberechtigten an den Betreuungskosten.
+3
+
 Art. 26 *
 
 Freiwilliges Schulisches Zusatzangebot
 
-1
-
 Der Kanton führt zur Ergänzung der in der obligatorischen Schulzeit erworbenen Kenntnisse und Fähigkeiten ein Brückenangebot. Es richtet sich an
-Jugendliche mit individuellen Bildungsdefiziten, dient der Festigung der Berufsreife sowie der Integration und erleichtert damit den Einstieg in Erwerbsleben oder in eine Berufsausbildung. Der Kanton kann die Führung von Teilbereichen Dritten übertragen.
+Jugendliche mit individuellen Bildungsdefiziten, dient der Festigung der
+Berufsreife sowie der Integration und erleichtert damit den Einstieg in Erwerbsleben oder in eine Berufsausbildung. Der Kanton kann die Führung
+von Teilbereichen Dritten übertragen.
 2
 Der Landrat regelt das Weitere auf Stufe Verordnung 2).
-Art. 27 *
+1
+
+Art. 27–31 *
+Art. 32
 
 ……
 
-Art. 28 *
+Kantonsschule
+
+Zur Vermittlung einer umfassenden Allgemeinbildung und als Vorbereitung
+auf das Studium an einer Hochschule, Universität oder einer Fachhochschule führt der Kanton eine Kantonsschule. Die Kantonsschule ist unterteilt in
+eine Fachmittelschule und in ein Gymnasium.
+2
+Die Kantonsschule wird von der Schulleitung geführt und steht unter der
+Aufsicht des Kantonsschulrats. Der Landrat regelt die Grundzüge der Organisation sowie der Aufsicht. *
+3
+…… *
+1
+
+Art. 33–35 *
+Art. 36
 
 ……
 
-Art. 29 *
+Auswärtige Bildungsgänge
 
-……
-
-Art. 30 *
-
-……
+Der Kanton ist bestrebt, den Zugang seiner Einwohnerinnen und
+Einwohner zu Bildungsgängen, die im Kanton nicht angeboten werden,
+durch den Abschluss interkantonaler Vereinbarungen sicherzustellen und zu
+erleichtern.
+1
 
 1)
 2)
@@ -388,112 +393,66 @@ GS IV B/31/1
 GS IV B/50/1
 
 IV B/1/3
-Art. 31 *
-
-……
-
-Art. 32
-
-Kantonsschule
-
-1
-
-Zur Vermittlung einer umfassenden Allgemeinbildung und als Vorbereitung
-auf das Studium an einer Hochschule, Universität oder einer Fachhochschule führt der Kanton eine Kantonsschule. Die Kantonsschule ist unterteilt in
-eine Fachmittelschule und in ein Gymnasium.
-2
-Die Kantonsschule wird von der Schulleitung geführt und steht unter der
-Aufsicht des Kantonsschulrats. Der Landrat regelt die Grundzüge der Organisation sowie der Aufsicht. *
-3
-…… *
-Art. 33 *
-
-……
-
-Art. 34 *
-
-……
-
-Art. 35 *
-
-……
-
-Art. 36
-
-Auswärtige Bildungsgänge
-
-1
-
-Der Kanton ist bestrebt, den Zugang seiner Einwohnerinnen und
-Einwohner zu Bildungsgängen, die im Kanton nicht angeboten werden,
-durch den Abschluss interkantonaler Vereinbarungen sicherzustellen und zu
-erleichtern.
-2
 Interkantonale Vereinbarungen gemäss Absatz 1 fallen in die Zuständigkeit
 des Landrates.
-Art. 37 *
+2
 
-……
-
-Art. 38 *
-
-……
-
+Art. 37–38 *
 Art. 39
 
-Erwachsenenbildung
+……
 
-1
+Erwachsenenbildung
 
 Die Erwachsenenbildung vermittelt im Sinne des lebenslangen Lernens
 Kenntnisse und Fertigkeiten, die zur Bewältigung der sich wandelnden Anforderungen in Gesellschaft und Wirtschaft sowie zur Übernahme neuer Aufgaben notwendig sind.
 2
 Der Kanton kann die allgemeine Erwachsenenbildung durch Beiträge unterstützen.
+1
+
 Art. 40 *
 
 ……
 
-7
-
-IV B/1/3
 3. Lernende
 Art. 41
 
 Rechte der Lernenden
 
+Lernende haben Anspruch auf einen alters- und stufengerechten Unterricht, der sich am aktuellen Wissensstand, an zeitgemässen Unterrichts- und
+Lernformen und am Lehrplan orientiert.
+2
+Sie haben in ihrer Schule Anspruch auf eine dem Alter, dem Stand der Bildung und der Urteilsfähigkeit angemessene Information und Mitwirkung sowie auf eine gerechte Behandlung.
 1
 
-Lernende haben Anspruch auf einen alters- und stufengerechten Unterricht, der sich am aktuellen Wissensstand, an zeitgemässen Unterrichtsund Lernformen und am Lehrplan orientiert.
-2
-Sie haben in ihrer Schule Anspruch auf eine dem Alter, dem Stand der Bil dung und der Urteilsfähigkeit angemessene Information und Mitwirkung sowie auf eine gerechte Behandlung.
 Art. 42
 
 Pflichten der Lernenden
 
-1
-
 Die Lernenden sind verpflichtet, den Unterricht und die Schulveranstaltungen vorschriftsgemäss zu besuchen und den Weisungen der Lehrpersonen
 nachzukommen.
 2
-Sie sind ihrem Alter und dem Stand der Bildung entsprechend für den
-eigenen Lernprozess mitverantwortlich.
+Sie sind ihrem Alter und dem Stand der Bildung entsprechend für den eigenen Lernprozess mitverantwortlich.
 3
 Sie haben den anderen Lernenden, den Lehrpersonen und den Schulbediensteten mit Anstand zu begegnen.
+1
+
 Art. 43 *
 
 Beginn der Schulpflicht
-
-1
 
 Kinder, die bis zum 31. Juli das vierte Altersjahr erfüllt haben, werden auf
 Beginn des folgenden Schuljahres schulpflichtig.
 2
 Die Schulkommission kann auf Gesuch der Erziehungsberechtigten im Einzelfall über den Beginn der Schulpflicht abweichend entscheiden. Das Weitere bestimmt die landrätliche Schulverordnung.
+1
+
+7
+
+IV B/1/3
 Art. 44 *
 
 Dauer der Schulpflicht und des Schulbesuchsrechts
-
-1
 
 Die obligatorische Schulpflicht dauert elf Jahre. Das Schulbesuchsrecht
 dauert bis zum ordentlichen Abschluss der Sekundarstufe I, auch wenn die
@@ -501,8 +460,9 @@ Lernenden damit mehr als elf Schuljahre absolvieren.
 2
 In begründeten Ausnahmefällen kann die Schulkommission auf schriftliches Gesuch der Erziehungsberechtigten Lernende nach dem Absolvieren
 von zehn Schuljahren aus der Schulpflicht entlassen.
-Art. 45
 1
+
+Art. 45
 
 Disziplinarmassnahmen gegenüber Lernenden
 
@@ -512,137 +472,126 @@ Disziplinarmassnahmen angeordnet werden.
 Disziplinarische Anordnungen im Rahmen des Unterrichtsbetriebes treffen
 die Lehrpersonen nach pflichtgemässem Ermessen. Weitergehende Massnahmen dürfen nur aufgrund eines kantonalen oder kommunalen Erlasses
 angeordnet werden und fallen unter Vorbehalt von Absatz 3 in die Zuständigkeit der Schulleitung. *
-8
-
-IV B/1/3
 3
-
 Nach erfolgloser schriftlicher Verwarnung kann die Schulkommission Lernende vom Schulbesuch ausschliessen. Bei schweren Verfehlungen ist ein
 sofortiger Ausschluss möglich. *
 4
-Sind die ausgeschlossenen Lernenden noch schulpflichtig, sorgt die
-Schulkommission dafür, dass die Schulpflicht an einem geeigneten Ort erfüllt werden kann. Im letzten Jahr der Schulpflicht kann die Schulkommission statt dessen für die Vermittlung einer Arbeitsstelle besorgt sein, wenn
-dies den Interessen des oder der Lernenden besser entspricht. Die Schulkommission teilt ihre Entscheide dem Departement in jedem Fall mit; den
-zuständigen Stellen im Sozial-, Kindes- und Erwachsenenschutzwesen jeweils dann, wenn dies angezeigt erscheint. *
+Sind die ausgeschlossenen Lernenden noch schulpflichtig, sorgt die Schulkommission dafür, dass die Schulpflicht an einem geeigneten Ort erfüllt werden kann. Im letzten Jahr der Schulpflicht kann die Schulkommission statt
+dessen für die Vermittlung einer Arbeitsstelle besorgt sein, wenn dies den
+Interessen des oder der Lernenden besser entspricht. Die Schulkommission
+teilt ihre Entscheide dem Departement in jedem Fall mit; den zuständigen
+Stellen im Sozial-, Kindes- und Erwachsenenschutzwesen jeweils dann,
+wenn dies angezeigt erscheint. *
+1
+
 Art. 46 *
 
 Schulort, Schultransport
 
-1
-
 Jedes Kind hat grundsätzlich die Schule der Gemeinde zu besuchen, in der
 es sich dauernd aufhält. Die Schulleitung bestimmt die Zuteilung zu den einzelnen Standorten.
 2
-Falls der Schulbetrieb dies zulässt, kann auf Gesuch der Erziehungsberechtigten die Schule an einem anderen Standort besucht werden. Umteilungen, welche für den Schulbesuch oder die Kinderbetreuung wesentliche
-Erleichterungen ergeben, gehen dabei vor. Für die Bewilligung des Schulbesuchs ausserhalb der Gemeinde ist die Schulkommission der Wohngemeinde zuständig, über die Aufnahme entscheidet die Schulkommission am
+Falls der Schulbetrieb dies zulässt, kann auf Gesuch der Erziehungsberechtigten die Schule an einem anderen Standort besucht werden. Umteilungen, welche für den Schulbesuch oder die Kinderbetreuung wesentliche Erleichterungen ergeben, gehen dabei vor. Für die Bewilligung des Schulbesuchs ausserhalb der Gemeinde ist die Schulkommission der Wohngemeinde zuständig, über die Aufnahme entscheidet die Schulkommission am
 Standort der Schule. Die Schulkommissionen einigen sich über die Entschädigung der aufnehmenden durch die abgebende Gemeinde.
 3
 Für Kinder, die infolge geografischer Wohnlage die Volksschule einer ausserkantonalen Gemeinde besuchen, trifft das Departement die notwendigen
 Vereinbarungen; die betroffenen Gemeinden sind anzuhören.
-4
+1
+
+8
+
+IV B/1/3
 Wo die Verhältnisse es erfordern, haben die Gemeinden für Lernende mit
-besonders weitem Schulweg Transportmöglichkeiten zu schaffen. Die
-zusätzlichen Transportkosten für selbst gewählte Schulstandorte gehen zu
+besonders weitem Schulweg Transportmöglichkeiten zu schaffen. Die zusätzlichen Transportkosten für selbst gewählte Schulstandorte gehen zu
 Lasten der Erziehungsberechtigten.
+4
+
 Art. 47
 
 Beurteilung und Promotion der Lernenden
 
-1
-
 Die Lernenden werden ganzheitlich und nachvollziehbar beurteilt.
-Der Regierungsrat erlässt Promotionsvorschriften 1), welche namentlich Inhalt und Art der Beurteilung, deren schulische Folgen und deren Eröffnung
-regeln.
 2
+Der Regierungsrat erlässt Promotionsvorschriften1), welche namentlich Inhalt und Art der Beurteilung, deren schulische Folgen und deren Eröffnung
+regeln.
+1
 
 Art. 48 *
 
 Förderangebot Sprachheilkindergarten
 
+Sprachbehinderte Lernende können in einem von den Gemeinden geführten Sprachheilkindergarten gefördert werden.
 1
 
-Sprachbehinderte Lernende können in einem von den Gemeinden geführten Sprachheilkindergarten gefördert werden.
-1)
-
-GS IV B/31/4, IV B/4/8, IV B/4/10
-
-9
-
-IV B/1/3
 Art. 49 *
 
 Förderangebot für Lernende mit Lern- und Leistungsschwierigkeiten
-
-1
 
 Zur Stützung und Förderung von Lernenden, die wegen teilweisen oder generellen Lern- und Leistungsschwierigkeiten vorübergehend oder dauernd
 die Lernziele der Volksschule nicht oder nur teilweise erfüllen, treffen die
 Gemeinden ambulante Fördermassnahmen (Schulische Heilpädagogik, Logopädie, Psychomotorik). Sie können Einführungs- und Kleinklassen führen.
 2
-Der Regierungsrat regelt das Weitere 1).
+Der Regierungsrat regelt das Weitere2).
+1
+
 Art. 50
 
 Förderangebot für besonders begabte Lernende
-
-1
 
 Besonders begabte Kinder können durch vorzeitige Einschulung, durch
 Schaffung von fachbezogenen Leistungsgruppen innerhalb der Volksschule,
 durch das Überspringen einer Klasse oder durch den vorzeitigen Übertritt in
 höhere Stufen gefördert werden. Die übersprungenen Jahre werden der obligatorischen Schulpflicht (Art. 44) angerechnet.
 2
-Der Regierungsrat regelt das Weitere 2). *
+Der Regierungsrat regelt das Weitere3). *
+1
+
 Art. 51 *
 
 Förderangebot für fremdsprachige Lernende
 
-1
-
 Die Gemeinden ermöglichen fremdsprachigen Kindern den erleichterten
 Eintritt in eine Klasse der Volksschule durch besondere Fördermassnahmen.
 2
-Der Regierungsrat regelt das Weitere 3).
-Art. 52 *
-
-Gesundheitsförderung
-
+Der Regierungsrat regelt das Weitere4).
 1
-
-Die Förderung der Gesundheit der Lernenden und die Überwachung durch
-den Schulmedizinischen und Schulzahnärztlichen Dienst richten sich nach
-dem Gesundheitsgesetz4).
-Art. 53 *
-
-Soziale Massnahmen
-
-1
-
-Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die zu
-seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Die Schulorgane arbeiten dabei mit den gemäss Sozialhilfegesetz 5) zuständigen Stellen
-zusammen.
-2
-Falls dies im Interesse des Kindes angezeigt erscheint, muss die Schulkommission der KESB Meldung erstatten. *
 
 1)
 2)
 3)
 4)
-5)
 
-10
+GS IV B/31/4, IV B/4/8, IV B/4/10
+GS IV B/31/2
+GS IV B/31/2
+GS IV B/31/2
 
-GS IV B/31/2
-GS IV B/31/2
-GS IV B/31/2
-GS VIII A/1/1
-GS VIII E/21/3
+9
 
 IV B/1/3
+Art. 52 *
+
+Gesundheitsförderung
+
+Die Förderung der Gesundheit der Lernenden und die Überwachung durch
+den Schulmedizinischen und Schulzahnärztlichen Dienst richten sich nach
+dem Gesundheitsgesetz3).
+1
+
+Art. 53 *
+
+Soziale Massnahmen
+
+Erscheint ein Kind in seinem leiblichen oder geistig-seelischen Wohl gefährdet oder ist es verwahrlost, so sind die Schulorgane verpflichtet, die zu
+seinem Schutz notwendigen sozialen Vorkehrungen einzuleiten. Die Schulorgane arbeiten dabei mit den gemäss Sozialhilfegesetz 4) zuständigen Stellen
+zusammen.
+2
+Falls dies im Interesse des Kindes angezeigt erscheint, muss die Schul kommission der KESB Meldung erstatten. *
+1
+
 Art. 54 *
 
 Blockzeiten und Tagesstrukturen
-
-1
 
 Die Gemeinden organisieren den Unterricht im Kindergarten und auf der
 Primarstufe die Blockzeiten.
@@ -653,6 +602,7 @@ Nutzung dieses Angebots ist fakultativ. *
 Sie erheben von den Erziehungsberechtigten für die Nutzung der Tagesstrukturen einen angemessenen Kostenbeitrag.
 4
 Die Aufsicht richtet sich nach den Bestimmungen des Bundes (Pflegekinderverordnung). Der Regierungsrat regelt die Übertragung der Aufsicht. *
+1
 
 4. Erziehungsberechtigte
 Art. 55 *
@@ -662,8 +612,6 @@ Art. 55 *
 Art. 56
 
 Rechte der Erziehungsberechtigten
-
-1
 
 Die Erziehungsberechtigten haben Anspruch darauf, regelmässig und in
 angemessener Weise über die schulische Entwicklung und das Verhalten ihres Kindes orientiert zu werden und in die Beurteilung Einsicht zu erhalten.
@@ -676,13 +624,23 @@ Sie werden über besondere Massnahmen, die ihr Kind betreffen, von der
 zuständigen Instanz benachrichtigt und über wichtige Geschehnisse und
 Vorhaben im Zusammenhang mit dem Unterricht und dem Schulbetrieb
 frühzeitig informiert.
-5
+1
+
+3)
+4)
+
+10
+
+GS VIII A/1/1
+GS VIII E/21/3
+
+IV B/1/3
 Die Gemeinde trifft geeignete Massnahmen, um die Mitwirkung der Erziehungsberechtigten zu fördern. *
+5
+
 Art. 57
 
 Pflichten der Erziehungsberechtigten
-
-1
 
 Die Erziehungsberechtigten sind verpflichtet, ihr Kind regelmässig in die
 Schule zu schicken und zur Einhaltung von schulischen Anordnungen anzuhalten. Sie können von der Schulleitung dazu angehalten werden, ihr Kind
@@ -694,23 +652,17 @@ die schulische Situation des Kindes von Bedeutung sind.
 3
 Sie haben Einsicht in die Beurteilung ihres Kindes zu nehmen und das
 Zeugnis oder den Schulbericht zu unterzeichnen.
-
-11
-
-IV B/1/3
 4
-
 Sie haben nach Massgabe der anwendbaren Bestimmungen über das Absenzenwesen1) (Art. 93 Abs. 2) für voraussehbare Absenzen eine Bewilligung
 einzuholen und für anderweitiges Fernbleiben ihres Kindes vom Schulunterricht den Grund mitzuteilen.
 5
 …… *
+1
 
 5. Lehrpersonen
 Art. 58 *
 
 Lehrpersonen
-
-1
 
 Sofern das Gesetz nicht ausdrücklich etwas anderes bestimmt, sind unter
 dem Begriff Lehrpersonen alle Lehrkräfte der Volks- und Sonderschule zu
@@ -718,59 +670,58 @@ verstehen. Für die Lehrpersonen des Freiwilligen Schulischen Zusatzangebotes, d
 2
 Personen, die an kantonalen Schulen Funktionen der Schulleitung ausüben, unterstehen bezüglich der Unvereinbarkeiten den Bestimmungen für
 die Kantonsangestellten. *
-Art. 58a * Anwendbares Recht
 1
 
+Art. 58a * Anwendbares Recht
 Soweit die Bildungsgesetzgebung keine eigene Regelung enthält, gelten
 für die Rechtsstellung der Lehrpersonen die Bestimmungen der kantonalen
 Personalgesetzgebung sinngemäss.
+1
+
 Art. 59
 
 Rechte der Lehrpersonen
 
-1
-
 Die Lehrpersonen haben das Recht:
 a.
-im Rahmen der rechtlichen Vorgaben, des Lehrplanes sowie der Lehrmittel die Lehrmethode frei zu wählen;
+im Rahmen der rechtlichen Vorgaben, des Lehrplanes sowie der
+Lehrmittel die Lehrmethode frei zu wählen;
 b.
 sich durch die Fachstellen des Departements beraten zu lassen;
+1
+
+1)
+
+GS IV B/31/2; IV B/4/7
+
+11
+
+IV B/1/3
 c.
-bei der Gestaltung des Schulbetriebes und bei der Weiterentwicklung
-der Schule mitzuwirken.
 Art. 60
 
+bei der Gestaltung des Schulbetriebes und bei der Weiterentwicklung der Schule mitzuwirken.
 Pflichten der Lehrpersonen
-
-1
 
 Die Lehrpersonen sind zu gewissenhafter Berufsausübung verpflichtet.
 Sie haben die seelische, geistige und körperliche Integrität der ihnen anvertrauten Lernenden zu respektieren.
 3
 …… *
+1
 2
 
-1)
-
-12
-
-GS IV B/31/2; IV B/4/7
-
-IV B/1/3
 Art. 61 *
 
 Berufsauftrag
 
-1
-
 Lehrpersonen leisten ihre Arbeit im Rahmen eines durch das Departement
 nach Anhörung der Gemeinden festgelegten und vom Regierungsrat genehmigten Berufsauftrages. Darin sind ihre Aufgaben, Rechte und Pflichten umschrieben, insbesondere Planung, Vorbereitung und Durchführung des Unterrichts, Beratung, Weiterbildung, Gesamtarbeitszeit sowie Mitwirkung an
 gemeinschaftlichen Aufgaben und an der Beurteilung gemäss Artikel 73.
+1
+
 Art. 62
 
 Zulassung zum Schuldienst
-
-1
 
 An öffentlichen Schulen werden Lehrpersonen angestellt, die im Besitze eines anerkannten Fähigkeitsausweises sind. *
 2
@@ -779,11 +730,11 @@ sind in der Regel zu befristen. *
 3
 Vorbehalten bleiben allfällige Spezialbestimmungen in den Erlassen über
 das Freiwillige Schulische Zusatzangebot und über die Berufsschulen.
+1
+
 Art. 63
 
 Anstellung; Teilzeitpensen
-
-1
 
 Die Anstellung der Lehrpersonen ist öffentlich-rechtlich und grundsätzlich
 unbefristet. Befristete Anstellungen erfolgen, wo es Gesetz oder Verordnungen vorschreiben. Im Übrigen können befristete Anstellungen vorgenommen
@@ -792,75 +743,60 @@ werden, wenn dafür ein besonderer Bedarf besteht.
 …… *
 3
 Das Anstellungsverhältnis wird durch einen schriftlichen Vertrag begründet. *
+1
+
 Art. 64
 
 Anstellungsinstanzen
-
-1
 
 Die Lehrpersonen der Volksschule werden durch die Schulkommission auf
 Antrag der Schulleitung angestellt. *
 2
 Die Zuständigkeiten bei der Anstellung der Lehrpersonen kantonaler Schulen richten sich nach den betreffenden Spezialvorschriften.
+1
+
+12
+
+IV B/1/3
 Art. 65
 
 Ausschreibung
 
+Zu besetzende Stellen sind öffentlich auszuschreiben. *
+Die Schulträgerschaften regeln die Ausnahmen von der Ausschreibungspflicht. *
 1
+2
 
-Eine Lehrstelle, die neu zu besetzen ist, muss ab einem Pensum von
-30 Prozent ausgeschrieben werden.
 Art. 66
 
 Kündigung
 
-1
-
 Das unbefristete Anstellungsverhältnis kann beidseitig gekündigt werden.
+2
 Kündigungen können nur auf Ende eines Semesters erfolgen. Sie sind
 schriftlich bis 31. März bzw. 31. Oktober mitzuteilen. Kündigungen seitens
 der Ausstellungsinstanz sind zu begründen. *
-2
-
-13
-
-IV B/1/3
 3
-
 Teilen Lehrpersonen ein Vollpensum, hat die Kündigung auf Ende eines Semesters bis 28. Februar bzw. bis 30. September zu erfolgen. Kündigt eine
 der beiden Lehrkräfte, so kann die Anstellungsinstanz das Dienstverhältnis
 der anderen Lehrkraft ebenfalls auflösen. Für diese Kündigungen gelten die
 Fristen gemäss Absatz 2.
-Art. 67 *
+1
 
-……
-
-Art. 68 *
-
-……
-
-Art. 69 *
-
-……
-
-Art. 70 *
-
-……
-
+Art. 67–70 *
 Art. 71 *
+
+……
 
 Mutterschaftsurlaub
 
+Fallen bei einer Lehrerin die ganzen Sommerferien in die Zeit des Mutterschaftsurlaubs, sind damit nicht sechs, sondern vier Wochen des Urlaubs
+abgegolten. *
 1
 
-Bei Mutterschaft erhält die Lehrerin grundsätzlich während der Dauer der
-Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz vom Arbeitgeber das volle Gehalt. Das Departement regelt die Abstufung der vollen Gehaltszahlung nach Massgabe der Anstellungsdauer. Die
-Mutterschaftsentschädigung geht an den Arbeitgeber, soweit dieser die volle Gehaltszahlung erbringt.
 Art. 72 *
 
 Weiterbildung
-
-1
 
 Der Kanton sorgt für ein Grundangebot im Bereich der Weiterbildung der
 Volksschullehrpersonen.
@@ -870,8 +806,9 @@ Das Departement regelt Art, Umfang und Finanzierung des Grundangebots.
 Die Gemeinde sorgt für die individuelle Weiterbildung der Lehrpersonen
 und entrichtet Beiträge daran. Die Schulleitung kann für einzelne oder alle
 Lehrpersonen Weiterbildung anordnen.
-Art. 73
 1
+
+Art. 73
 
 Beurteilung und Förderung der Lehrpersonen
 
@@ -882,40 +819,29 @@ Sie beurteilen zudem regelmässig ihre Tätigkeit selber.
 3
 Der Regierungsrat erlässt zur Beurteilung und Förderung der Lehrpersonen
 eine Verordnung. Er regelt insbesondere die Beurteilungsinstanzen und deren Kompetenzen, die Beurteilungskriterien sowie den zeitlichen Ablauf.
+1
 
-14
+13
 
 IV B/1/3
 Art. 74 *
 
 Besoldungen
 
-1
-
 Der Landrat regelt die Besoldung der Lehrpersonen durch Verordnung 1).
 Über die individuelle Einreihung sowie über Besoldungsanpassungen entscheidet in der Volksschule die zuständige Gemeindebehörde, bei den weiteren Lehrpersonen die Anstellungsinstanz.
+1
 2
 
 Art. 75
 
 Lohnfortzahlung
 
-1
-
-Können Lehrpersonen, die auf unbestimmte Zeit angestellt sind, infolge
-Krankheit oder Unfalls ihren Beruf nicht ausüben, so darf für die Dauer eines
-Jahres kein Gehaltsabzug gemacht werden, sofern nicht grobes Selbstverschulden vorliegt. Bei fortdauernder Dienstunfähigkeit nach Ablauf eines
-Jahres kann die Anstellungsinstanz die krankheitsbedingte Pensionierung
-anordnen. *
-2
-Bei den befristeten Anstellungsverhältnissen erfolgt die Lohnfortzahlung
-für einen Viertel der Anstellungsdauer, jedoch längstens bis zum Ablauf der
-Anstellung.
-3
-Während der Rekrutenschule sowie für obligatorische Dienste bis zu vier
-Wochen im Jahr erhalten Lehrpersonen das volle Gehalt. Die Lohnausfallentschädigung fällt an den Arbeitgeber. *
-4
+…… *
 Die Gemeinden können bezüglich der Lohnfortzahlung für ihre Lehrpersonen abweichende Bestimmungen erlassen. *
+1–3
+4
+
 Art. 76 *
 
 ……
@@ -923,8 +849,6 @@ Art. 76 *
 Art. 77 *
 
 Mitspracherecht in der Schulkommission
-
-1
 
 Eine von den Lehrpersonen gewählte Vertretung sowie eine Vertretung der
 Schulleitung wohnen den Sitzungen der Schulkommission mit beratender
@@ -936,40 +860,38 @@ betreffen, in den Ausstand zu treten, nachdem ihr vorher Gelegenheit geboten wur
 3
 Die Vertretung der Lehrpersonen und der Schulleitung sind im Sinne des
 Gemeindegesetzes bzw. des Personalgesetzes 2) zur Verschwiegenheit verpflichtet. *
+1
 
-1)
-2)
-
-GS II C/1/1
-GS II E/2 bzw. II A/6/1
-
-15
-
-IV B/1/3
 Art. 78 *
 
 Kantonale Berufsorganisation der Lehrpersonen
 
-1
-
 Die Kantonale Berufsorganisation der Lehrpersonen erhält vom Kanton für
 ihre Bemühungen zur Förderung der Weiterbildung, zur Behandlung von allgemeinen Schulfragen und zur begutachtenden Stellungnahme zu Vorlagen
 der kantonalen Behörden eine jährliche Entschädigung.
+1
 
 6. Behörden
 Art. 79
 
 Regierungsrat
 
+Der Regierungsrat hat die Oberaufsicht über das gesamte Schul- und Bil dungswesen inne. Er erlässt die ihm gemäss diesem Gesetz zustehenden
+Verordnungen und nimmt die zugewiesenen Wahlen vor.
 1
 
-Der Regierungsrat hat die Oberaufsicht über das gesamte Schul- und Bildungswesen inne. Er erlässt die ihm gemäss diesem Gesetz zustehenden
-Verordnungen und nimmt die zugewiesenen Wahlen vor.
+1)
+2)
+
+14
+
+GS II C/1/1
+GS II E/2 bzw. II A/6/1
+
+IV B/1/3
 Art. 80 *
 
 Departement
-
-1
 
 Das für den Bildungsbereich zuständige Departement steuert und beaufsichtigt das gesamte Schul- und Bildungswesen des Kantons.
 2
@@ -980,11 +902,11 @@ Es führt eine Fachstelle Sonderpädagogik. Diese entscheidet über verstärkte 
 4
 Es führt eine Abklärungsstelle zur Ermittlung des individuellen Bedarfs bei
 verstärkten sonderpädagogischen Massnahmen.
+1
+
 Art. 81 *
 
 Schulkommission
-
-1
 
 Die Schulkommission ist zuständig für die strategische Führung und die
 Aufsicht über die Schule in der Gemeinde. Sie erfüllt die ihr durch dieses
@@ -997,80 +919,60 @@ dann delegiert werden, wenn dies vom kantonalen Recht ausdrücklich vorgesehen i
 3
 Bei kantonalen Schulen sowie Privatschulen mit öffentlicher Aufgabenerfüllung (Art. 8) tritt die in den entsprechenden Spezialvorschriften bestimmte
 Behörde an die Stelle der Schulkommission.
-Art. 82 *
 1
+
+Art. 82 *
 
 Schulleitung
 
 Jede Gemeinde setzt eine Schulleitung ein und bestimmt die hauptverantwortliche Schulleitungsperson.
-16
-
-IV B/1/3
 2
-
 Die Schulleitung ist zuständig für die pädagogische und unmittelbare personelle Führung sowie die Organisation des Schulbetriebs.
 3
 Die Funktion einer Schulleiterin oder eines Schulleiters wird im Hauptamt
 ausgeübt. Der Regierungsrat regelt das Weitere, namentlich die Mindestanforderungen an die Ausbildung auf Stufe Verordnung.
 4
 Die individuelle Lohneinreihung sowie die weiteren Anstellungsbedingungen richten sich nach dem Personalrecht für die Gemeindeangestellten.
-Art. 83 *
+1
 
-……
-
-Art. 84 *
-
-……
-
-Art. 85 *
+Art. 83–85 *
 
 ……
 
 7. Schuldienste
-Art. 86 *
+Art. 86–88 *
 
 ……
 
-Art. 87 *
+15
 
-……
-
-Art. 88 *
-
-……
-
+IV B/1/3
 Art. 89
 
 Lehrmittelverwaltung und Lehrmittelverlag
-
-1
 
 Die Lehrmittelverwaltung wird durch den Regierungsrat bestimmt.
 Sie ist für die Beschaffung, die Aufbewahrung und die Abgabe von Lehrmitteln und Unterrichtshilfen und die damit im Zusammenhang stehenden
 Aufgaben zuständig.
 3
 Der Kanton kann einen Lehrmittelverlag führen.
+1
 2
 
 Art. 90
 
 Didaktisches Zentrum
 
-1
-
 Die Gemeinden gewährleisten den Betrieb eines gemeinsamen didaktischen Zentrums. *
 2
-Es steht insbesondere den Lehrpersonen zur Information in pädagogischen und didaktischen Belangen zur Verfügung.
+Es steht insbesondere den Lehrpersonen zur Information in pädagogischen
+und didaktischen Belangen zur Verfügung.
+1
 
-17
-
-IV B/1/3
 8. Organisation
 Art. 91
 
 Schuljahr
-
-1
 
 Das Schuljahr dauert administrativ vom 1. August bis 31. Juli. Es wird in
 zwei Semester, 1. August bis 31. Januar und 1. Februar bis 31. Juli, auf geteilt.
@@ -1080,19 +982,19 @@ Departement festgesetzt.
 3
 Die jährliche Unterrichtszeit dauert 39 Wochen. Das Departement setzt die
 Ferientermine und die Brückentage fest.
+1
+
 Art. 92 *
 
 Unterrichtszeit der Lernenden im Allgemeinen
 
+Der Unterricht an öffentlichen Schulen erstreckt sich von Montag bis Freitag, im Kindergarten und an der Primarstufe in Blockzeiten. Der Mittwochnachmittag ist im Kindergarten und an der Primarstufe schulfrei. An der
+Sekundarstufe I ist der Mittwochnachmittag in der Regel schulfrei; andernfalls ist er durch einen andern freien Nachmittag zu ersetzen.
 1
 
-Der Unterricht an öffentlichen Schulen erstreckt sich von Montag bis Freitag, im Kindergarten und an der Primarstufe in Blockzeiten. Der Mittwochnachmittag ist im Kindergarten und an der Primarstufe schulfrei. An
-der Sekundarstufe I ist der Mittwochnachmittag in der Regel schulfrei; andernfalls ist er durch einen andern freien Nachmittag zu ersetzen.
 Art. 93 *
 
 Schulversäumnisse
-
-1
 
 Wenn Lernende unentschuldigt und ohne triftigen Grund der Schule fernbleiben, sind die Erziehungsberechtigten zu benachrichtigen. Bei wiederholtem unentschuldigtem Fernbleiben trifft die Schulleitung geeignete Mass
 nahmen und kann gegenüber den Erziehungsberechtigten Sanktionen in die
@@ -1100,8 +1002,12 @@ Wege leiten.
 2
 Die Gemeinden erlassen ein Absenzenreglement und können darin die Bestrafung der Erziehungsberechtigten mit Busse vorsehen. Der Regierungsrat
 regelt die möglichen Urlaubs- und Dispensationsgründe in den Grundzügen.
-Art. 94
 1
+
+16
+
+IV B/1/3
+Art. 94
 
 Gesamtarbeitszeit der Lehrpersonen
 
@@ -1117,47 +1023,45 @@ Die Entlastung für Lehrpersonen mit einem Teilpensum wird durch den Regierungsr
 4
 Lehrpersonen, die im Genusse der Altersentlastung stehen, sollen keine
 Überstunden erteilen.
+1
 
-18
-
-IV B/1/3
 Art. 95
 
 Stundenplan
-
-1
 
 Der Stundenplan regelt die tägliche Verteilung der wöchentlichen Unterrichtslektionen der Lernenden sowie die Unterrichtslektionen und die Präsenzzeit der Lehrpersonen.
 2
 Der von den anerkannten Landeskirchen erteilte Religionsunterricht ist
 nach Möglichkeit im Stundenplan zu integrieren.
+1
+
 Art. 96
 
 Lehrplan
 
-1
-
 Die Ziele und Inhalte des Unterrichts und der Unterrichtsfächer sowie die
 Lektionstafeln werden für die öffentlichen Schulen in den vom Regierungsrat
 erlassenen Lehrplänen festgehalten.
+1
+
 Art. 97
 
 Zuteilung der Klassen oder Fächer
-
-1
 
 Die Schulleitung weist nach Rücksprache mit den Lehrpersonen die Klassen oder die Fächer zu. Auf die Ausbildung der Lehrpersonen ist Rücksicht
 zu nehmen. *
 2
 Jeder Klasse wird eine Klassenlehrerin oder ein Klassenlehrer zugewiesen.
+1
+
 Art. 98 *
 
 Lehrmittel
 
-1
-
 Die unterrichtsleitenden Lehrmittel der öffentlichen Volksschule werden
 vom Departement nach Anhörung der Lehrpersonen bewilligt.
+1
+
 Art. 99 *
 1
 
@@ -1165,11 +1069,12 @@ Schulbibliotheken
 
 Die Gemeinden führen Schulbibliotheken.
 
+17
+
+IV B/1/3
 Art. 100
 
 Schulentwicklungsprojekte
-
-1
 
 Zur Erprobung neuer Lehr- und Lernformen, neuer Unterrichtsfächer sowie
 zur Beschaffung von Entscheidungsgrundlagen für die Schulentwicklung
@@ -1185,37 +1090,37 @@ der Bewilligung des Departements. *
 3
 Zielen Projekte auf Anpassungen des kantonalen Gesetzesrechts, so ist
 der Regierungsrat für die Bewilligung zuständig. *
+1
 
-19
+Art. 101 * Haftpflichtversicherung
+Die Gemeinden versichern ihre Schulen gegen die Folgen von Haftpflichtansprüchen.
+1
+
+Art. 102 * Überweisung von Schule zu Schule
+Lernende, welche den Ort ihrer Niederlassung oder ihres Aufenthaltes für
+mehr als vierzehn Tage wechseln, müssen unverzüglich von der Schulleitung
+der zuständigen Stelle des neuen Wohn- oder Aufenthaltsortes schriftlich
+zum Schulbesuch angemeldet werden.
+1
+
+18
 
 IV B/1/3
-Art. 101 * Haftpflichtversicherung
-1
-
-Die Gemeinden versichern ihre Schulen gegen die Folgen von Haftpflicht ansprüchen.
-Art. 102 * Überweisung von Schule zu Schule
-1
-
-Lernende, welche den Ort ihrer Niederlassung oder ihres Aufenthaltes für
-mehr als vierzehn Tage wechseln, müssen unverzüglich von der Schulleitung der zuständigen Stelle des neuen Wohn- oder Aufenthaltsortes schriftlich zum Schulbesuch angemeldet werden.
 Art. 103 * Unentgeltliche Bereitstellung von Schulräumen
-1
-
-Die Gemeinden sind verpflichtet, ihre Schulräume und Einrichtungen für
-die Weiterbildungsveranstaltungen des Departements, für die Durchführung
-des Religionsunterrichts der Landeskirchen sowie für die Durchführung von
+Die Gemeinden sind verpflichtet, ihre Schulräume und Einrichtungen für die
+Weiterbildungsveranstaltungen des Departements, für die Durchführung des
+Religionsunterrichts der Landeskirchen sowie für die Durchführung von
 Kursen in heimatlicher Sprache und Kultur für Schulpflichtige unentgeltlich
 zur Verfügung zu stellen, soweit die Räumlichkeiten nicht für den ordentlichen Schulbetrieb benötigt werden.
-Art. 104 * Schulverordnung
 1
 
+Art. 104 * Schulverordnung
 Der Landrat regelt durch Verordnung 1) die organisatorischen Grundzüge
 des Volksschulbetriebs.
+1
 
 9. Finanzielle Bestimmungen
 Art. 105 * Finanzierung der Volksschule
-1
-
 Die Gemeinden tragen unter Vorbehalt der nachfolgenden Absätze die
 Kosten der Volksschule.
 2
@@ -1223,45 +1128,46 @@ Der Kanton trägt die Kosten der Sonderschulung gemäss Artikel 25 sowie
 die Kosten der kantonalen Schulen, soweit das Gesetz nichts Abweichendes
 vorsieht.
 3
-Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2 pauschale Beiträge. Der Landrat regelt die Bemessung der Beiträge durch Verordnung und befindet über deren Höhe mit dem Budget. *
-Art. 105a * Beiträge an die Betreuung vorschulpflichtiger Kinder
+Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2
+pauschale Beiträge. Der Landrat regelt die Bemessung der Beiträge durch
+Verordnung und befindet über deren Höhe mit dem Budget. *
 1
 
+Art. 105a * Beiträge an die Betreuung vorschulpflichtiger Kinder
 Der Kanton richtet Institutionen für die Betreuung von vorschulpflichtigen
 Kindern Beiträge gemäss Artikel 105 Absatz 3 aus.
-Art. 106 * ……
-1)
+1
 
-20
+Art. 106–112 *
 
-GS IV B/31/1
-
-IV B/1/3
-Art. 107 * ……
-Art. 108 * ……
-Art. 109 * ……
-Art. 110 * ……
-Art. 111 * ……
-Art. 112 * ……
+……
 
 10. Rechtsschutz-, Übergangs- und Schlussbestimmungen
 Art. 113
 
 Amtspflichtverletzung und Haftung
 
-1
-
 Jeder Person steht das Recht zu, Tatsachen aus der Führung und Verwaltung des Trägers einer öffentlichen Schule anzuzeigen, die eine Überprüfung
 oder ein Einschreiten der Aufsichtsbehörde erfordern. Die Behandlung der
-Anzeige richtet sich nach dem Gemeindegesetz bzw. dem Verwaltungsrechtspflegegesetz1).
-2
+Anzeige richtet sich nach dem Gemeindegesetz bzw. dem Verwaltungsrechtspflegegesetz2).
+1
+
+1)
+2)
+
+GS IV B/31/1
+GS III G/1
+
+19
+
+IV B/1/3
 Die vermögensrechtliche Verantwortlichkeit der Organe und Amtsträger
-des Bildungswesens richtet sich nach dem Staatshaftungsgesetz 2).
+des Bildungswesens richtet sich nach dem Staatshaftungsgesetz 1).
+2
+
 Art. 114
 
 Beschwerdeinstanzen und Beschwerdefristen
-
-1
 
 Gegen Verfügungen von untergeordneten Schulorganen kann bei der
 Schulkommission Beschwerde erhoben werden. *
@@ -1274,25 +1180,14 @@ Gegen Verfügungen des Departements sowie gegen Verfügungen und Entscheide des 
 Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide beim Verwaltungsgericht Beschwerde erhoben werden. *
 4
 …… *
-
-1)
-2)
-
-GS III G/1
-GS II F/2
-
-21
-
-IV B/1/3
 5
-
 Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen
 übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage.
+1
+
 Art. 115
 
 Privatschulen
-
-1
 
 Die bestehenden Privatschulen gelten unter den heutigen Voraussetzungen
 als bewilligt.
@@ -1302,43 +1197,51 @@ Artikel 104, welchen Privatschulen die Gewährleistung eines bestimmten Bildungs
 zuerkannt wird (Art. 8). *
 3
 Der Regierungsrat beschliesst für diese Schulen Leistungsaufträge. *
+1
+
 Art. 116
 
 Aufhebung bisherigen Rechts
 
-1
-
 Mit Inkrafttreten dieses Gesetzes werden das Gesetz vom 1. Mai 1983 über
 das Schulwesen (Schulgesetz) und das Gesetz vom 6. Mai 1984 über die
 Kindergärten aufgehoben.
+1
+
 Art. 117
 
 Änderung bisherigen Rechts
 
+Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze geändert:2)
 1
 
-Mit dem Inkrafttreten dieses Gesetzes werden die folgenden Gesetze
-geändert:1)
+1)
+2)
+
+20
+
+GS II F/2
+Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+
+IV B/1/3
 Art. 118 * Übergangsbestimmung zur Änderung vom 3. Mai 2009
-1
-
 Die Verschiebung des Stichtags auf das Datum gemäss Artikel 43 Absatz 1
 erfolgt während drei Jahren gestaffelt um einen Monat pro Schuljahr. Der
-Regierungsrat legt den Beginn der Verschiebung fest, sobald das Harmos-Konkordat zustande gekommen ist. 2)
+Regierungsrat legt den Beginn der Verschiebung fest, sobald das HarmosKonkordat zustande gekommen ist. 3)
+1
+
 Art. 119
 1
+
+3)
 
 Inkrafttreten
 
 Dieses Gesetz tritt auf den 1. August 2002 in Kraft.
 
-1)
-2)
-
-22
-
-Die Änderungen wurden in den betreffenden Erlassen eingefügt.
 Beginn der Verschiebung: Schuljahr 2009/2010 (B RR 12. Mai 2009)
+
+21
 
 IV B/1/3
 
@@ -1723,7 +1626,7 @@ aufgehoben
 
 SBE XI/2 144
 
-23
+22
 
 IV B/1/3
 Beschluss
@@ -2146,7 +2049,7 @@ geändert
 
 SBE XI/2 144
 
-24
+23
 
 IV B/1/3
 Beschluss
@@ -2569,7 +2472,7 @@ aufgehoben
 
 SBE XI/2 144
 
-25
+24
 
 IV B/1/3
 Beschluss
@@ -2872,7 +2775,67 @@ eingefügt
 
 SBE 2015 23
 
-26
+01.05.2016
+
+01.08.2017
+
+Art. 65 Abs. 1
+
+geändert
+
+SBE 2017 11
+
+01.05.2016
+
+01.08.2017
+
+Art. 65 Abs. 2
+
+eingefügt
+
+SBE 2017 11
+
+01.05.2016
+
+01.08.2017
+
+Art. 71 Abs. 1
+
+geändert
+
+SBE 2017 11
+
+01.05.2016
+
+01.08.2017
+
+Art. 75 Abs. 1
+
+aufgehoben
+
+SBE 2017 11
+
+01.05.2016
+
+01.08.2017
+
+Art. 75 Abs. 2
+
+aufgehoben
+
+SBE 2017 11
+
+01.05.2016
+
+01.08.2017
+
+Art. 75 Abs. 3
+
+aufgehoben
+
+SBE 2017 11
+
+25
 
 IV B/1/3
 
@@ -3257,7 +3220,7 @@ aufgehoben
 
 SBE X/5 263
 
-27
+26
 
 IV B/1/3
 Element
@@ -3680,7 +3643,7 @@ geändert
 
 SBE XI/2 144
 
-28
+27
 
 IV B/1/3
 Element
@@ -3732,6 +3695,26 @@ Art. 64 Abs. 1
 geändert
 
 SBE XI/2 144
+
+Art. 65 Abs. 1
+
+01.05.2016
+
+01.08.2017
+
+geändert
+
+SBE 2017 11
+
+Art. 65 Abs. 2
+
+01.05.2016
+
+01.08.2017
+
+eingefügt
+
+SBE 2017 11
 
 Art. 66 Abs. 2
 
@@ -3863,6 +3846,16 @@ totalrevidiert
 
 SBE XI/2 144
 
+Art. 71 Abs. 1
+
+01.05.2016
+
+01.08.2017
+
+geändert
+
+SBE 2017 11
+
 Art. 72
 
 03.05.2009
@@ -3893,6 +3886,26 @@ geändert
 
 SBE XI/2 144
 
+Art. 75 Abs. 1
+
+01.05.2016
+
+01.08.2017
+
+aufgehoben
+
+SBE 2017 11
+
+Art. 75 Abs. 2
+
+01.05.2016
+
+01.08.2017
+
+aufgehoben
+
+SBE 2017 11
+
 Art. 75 Abs. 3
 
 03.05.2009
@@ -3902,6 +3915,16 @@ Art. 75 Abs. 3
 geändert
 
 SBE XI/2 144
+
+Art. 75 Abs. 3
+
+01.05.2016
+
+01.08.2017
+
+aufgehoben
+
+SBE 2017 11
 
 Art. 75 Abs. 4
 
@@ -4043,6 +4066,19 @@ aufgehoben
 
 SBE XI/2 144
 
+28
+
+IV B/1/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 88
 
 03.05.2009
@@ -4102,19 +4138,6 @@ Art. 97 Abs. 1
 geändert
 
 SBE XI/2 144
-
-29
-
-IV B/1/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 98
 
@@ -4406,4 +4429,4 @@ totalrevidiert
 
 SBE XI/2 144
 
-30
+29
