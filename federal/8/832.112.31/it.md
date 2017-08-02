@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170801-it-pdf-a.pdf"
+version: "2017-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170803/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170803-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° agosto 2017)
+del 29 settembre 1995 (Stato 3 agosto 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -4077,8 +4077,8 @@ mag. 2011 (RU 2011 2669), del 5 dic. 2011 (RU 2011 6487), del 12 giu. 2012 (RU 2
 2013 (RU 2013 5329), del 16 mag. 2014 (RU 2014 1251), del 20 nov. 2014 (RU 2014
 4393), del 17 giu. 2015 (RU 2015 2197), del 27 nov. 2015 (RU 2015 5125), del 20 giu.
 2016 (RU 2016 2537), del 25 nov. 2016 (RU 2016 4639), dalla correzione del 10 gen.
-2017 (RU 2017 71), dal n. II cpv. 1 dell’O del DFI del 2 giu. 2017 (RU 2017 3487) e dal
-n. II dell’O del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689).
+2017 (RU 2017 71), dal n. II cpv. 1 dell’O del DFI del 2 giu. 2017 (RU 2017 3487), dal n.
+II dell’O del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017 (RU 2017 3689) e dalla correzione del 3 ago. 2017 (RU 2017 3881).
 
 O sulle prestazioni
 
@@ -7880,13 +7880,13 @@ sua Tumorboard.
 Medicina complementare
 Agopuntura
 Sì
+
 Medicina
 antroposofica
 
 Sì
 
 Terapia medicamentosa della
-medicina tradizionale cinese (MTC)
 
 Sì
 
@@ -7897,15 +7897,15 @@ a partire dal
 
 1.7.1999/
 1.1.2012/
-1.5.2017
+1.8.2016/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.5.2017
+1.1.2012/
+1.8.2017
 1.7.1999/
 1.1.2005/
-1.7.2005/
-1.5.2017
 
 832.112.31
 
@@ -7916,6 +7916,7 @@ Provvedimento
 Rimunerazione
 obbligatoria
 
+medicina tradizionale cinese (MTC)
 Omeopatia unicista
 (classica)
 
@@ -7933,23 +7934,26 @@ Riabilitazione di
 pazienti affetti da
 malattie cardiovascolari o da diabete
 
-304
-305
-
 Condizioni
 
 Decisione valida
 a partire dal
 
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.5.2017
+1.1.2012/
+1.8.2016/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.7.1999/
-1.5.2017
+1.1.2012/
+1.8.2017
 
 1.1.2003
 Le spese vengono coperte soltanto previa
@@ -7985,14 +7989,6 @@ Riabilitazione cardiaca: profilo di esigenze
 del Gruppo di lavoro per la riabilitazione
 cardiaca. Società svizzera di cardiologia
 (SSC) per le cliniche e gli istituti di riabilitazione ufficialmente riconosciuti dalla SSC
-del 15 marzo 2011304.
-Riabilitazione in caso di malattia occlusiva
-arteriosa periferica: profilo delle esigenze
-della Società svizzera d’angiologia del 5
-marzo 2009305.
-
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
 105
 
@@ -8012,6 +8008,8 @@ No
 Riabilitazione
 polmonare
 
+304
+305
 306
 307
 
@@ -8024,6 +8022,11 @@ Condizioni
 Decisione valida
 a partire dal
 
+del 15 marzo 2011304.
+Riabilitazione in caso di malattia occlusiva
+arteriosa periferica: profilo delle esigenze
+della Società svizzera d’angiologia del 5
+marzo 2009305.
 Riabilitazione in caso di diabete: profilo delle
 esigenze della Società svizzera di endocrinologia e di diabetologia del 17 novembre
 2010306.
@@ -8047,8 +8050,8 @@ periferica sintomatica, dallo stadio IIa se- 1.1.2013
 condo Fontaine.
 – pazienti con malattia occlusiva arteriosa 1.7.2013
 periferica asintomatica, nello stadio I secondo Fontaine.
-Programmi per pazienti affetti da gravi
 1.1.2005
+Programmi per pazienti affetti da gravi
 malattie polmonari croniche.
 La terapia può essere ambulatoriale o ospedaliera in un’istituzione diretta da medici. Lo
 svolgimento del programma, il personale e
@@ -8057,25 +8060,28 @@ del 2003307 posti dalla Società svizzera di
 pneumologia, Commissione per la riabilitazione polmonare. Il responsabile del programma deve essere riconosciuto dalla
 Società svizzera di pneumologia, Commissione per la riabilitazione polmonare.
 La copertura delle spese è garantita al massimo una volta all’anno.
-Le spese sono coperte soltanto previa garanzia speciale dell’assicuratore e previo esplicito accordo del medico di fiducia.
+Le spese sono coperte soltanto previa garanzia speciale dell’assicuratore e previo esplici-
 
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+
+832.112.31
 
 O sulle prestazioni
 
-832.112.31
-Allegato 2308
-(art. 20a)
+Provvedimento
 
-Elenco dei mezzi e degli apparecchi (EMAp)
+Rimunerazione
+obbligatoria
 
-308
+Condizioni
 
-Non pubblicato nella RU (art. 20a) (RU 2009 2821 6083, 2010 2755 5837, 2011 2669 n.
-II cpv. 2 6491 n. II cpv. 2, 2012 3553 6587, 2013 1925 5329, 2014 1251, 2015 2197 5125,
-2016 2537 4639 e 2017 3487). Le mod. possono essere consultate al seguente indirizzo Internet: www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie > Prestazioni
-e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+Decisione valida
+a partire dal
+
+to accordo del medico di fiducia.
 
 107
 
@@ -8083,6 +8089,23 @@ e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
 
 Assicurazione contro le malattie e gli infortuni
 
+Allegato 2308
+(art. 20a)
+
+Elenco dei mezzi e degli apparecchi (EMAp)
+
+308
+
+108
+
+Non pubblicato nella RU (art. 20a) (RU 2009 2821 6083, 2010 2755 5837, 2011 2669 n.
+II cpv. 2 6491 n. II cpv. 2, 2012 3553 6587, 2013 1925 5329, 2014 1251, 2015 2197 5125,
+2016 2537 4639 e 2017 3487). Le mod. possono essere consultate al seguente indirizzo Internet: www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie > Prestazioni
+e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
+
+O sulle prestazioni
+
+832.112.31
 Allegato 3309
 (art. 28)
 
@@ -8090,16 +8113,17 @@ Elenco delle analisi
 
 309
 
-108
-
 Non pubblicato nella RU (art. 28) (RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
 e n. II cpv. 3 6491, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487, 2015 2197
 5125, 2016 2537 4639 e 2017 3487). Le mod. possono essere consultate al seguente indirizzo Internet: www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie >
 Prestazioni e tariffe > Elenco delle analisi (EA).
 
-O sulle prestazioni
+109
 
 832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 Allegato 4310
 (art. 29)
 
@@ -8107,14 +8131,8 @@ Elenco dei medicamenti con tariffa
 
 310
 
+110
+
 Non pubblicato nella RU (RU 2005 2875). L’elenco può essere consultato al seguente
 indirizzo Internet: www.bag.admin.ch > Temi > Assicurazioni > Assicurazione malattie >
 Prestazioni e tariffe > Elenco dei medicamenti con tariffa.
-
-109
-
-832.112.31
-
-110
-
-Assicurazione contro le malattie e gli infortuni
