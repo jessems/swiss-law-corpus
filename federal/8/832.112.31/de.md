@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170801-de-pdf-a.pdf"
+version: "2017-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170803/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170803-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. August 2017)
+vom 29. September 1995 (Stand am 3. August 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -3830,8 +3830,8 @@ vom 12. Juni 2012 (AS 2012 3553), vom 15. Nov. 2012 (AS 2012 6587), vom
 (AS 2015 2197), vom 27. Nov. 2015 (AS 2015 5125), vom 20. Juni 2016
 (AS 2016 2537), vom 25. Nov. 2016 (AS 2016 4639), der Berichtigung vom
 10. Jan. 2017 (AS 2017 71), Ziff. II Abs. 1 der V des EDI vom 2. Juni 2017
-(AS 2017 3487) und Ziff. II der V des EDI vom 16. Juni 2017, in Kraft seit 1. Aug. 2017
-(AS 2017 3689).
+(AS 2017 3487), Ziff. II der V des EDI vom 16. Juni 2017, in Kraft seit 1. Aug. 2017 (AS
+2017 3689) und der Berichtigung vom 3. Aug. 2017 (AS 2017 3881).
 
 61
 
@@ -7385,6 +7385,7 @@ dessen Tumorboard.
 Komplementärmedizin
 Akupunktur
 Ja
+
 Anthroposophische
 Medizin
 
@@ -7394,47 +7395,49 @@ Arzneimitteltherapie
 der Traditionellen
 Chinesischen
 Medizin (TCM)
+
+Ja
+
 Ärztliche Klassische
 Homöopathie
 
 Ja
 
-Phytotherapie
-
-Ja
-
-Ja
-
 1.7.1999/
 1.1.2012/
-1.5.2017
+1.8.2016/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.5.2017
+1.1.2012/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.5.2017
+1.1.2012/
+1.8.2016/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.5.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.7.1999/
-1.5.2017
+1.1.2012/
+1.8.2016/
+1.8.2017
 
 103
 
 832.112.31
 
-Massnahmen
-
 Kranken- und Unfallversicherung
 
+Massnahmen
+
 Leistungspflicht
+
+Phytotherapie
+
+Ja
 
 11
 Rehabilitation
@@ -7445,11 +7448,8 @@ Rehabilitation für
 Patienten und Patientinnen mit HerzKreislauferkrankungen
 oder Diabetes
 
-Ja
-
 308
 309
-310
 
 104
 
@@ -7457,14 +7457,20 @@ Voraussetzungen
 
 gültig ab
 
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
+
 Kostenübernahme nur auf vorgängige besondere 1.1.2003
 Gutsprache des Versicherers und mit ausdrücklicher Bewilligung des Vertrauensarztes oder
 der Vertrauensärztin.
 Kostenübernahme nur auf vorgängige besondere 12.5.1977/
 Gutsprache des Versicherers und mit ausdrück- 1.1.1997/
 licher Bewilligung des Vertrauensarztes oder 1.1.2000/
-1.1.2003/
 der Vertrauensärztin.
+1.1.2003/
 Die Rehabilitation bei Hauptdiagnose periphere 1.1.2009/
 1.7.2009/
 arterielle Verschlusskrankheit (PAVK) und
@@ -7494,14 +7500,7 @@ offiziell anerkannte RehabilitationsKliniken/Institutionen vom 15. März 2011308
 Rehabilitation bei PAVK: Anforderungsprofil
 der Schweizerische Gesellschaft für Angiologie
 vom 5. März 2009309.
-Rehabilitation bei Diabetes: Anforderungsprofil
-der Schweizerischen Gesellschaft für Endokrinologie und Diabetologie vom 17. November
-2010310.
-Indikationen:
-– Patienten und Patientinnen mit Status nach
-Myokardinfarkt, mit oder ohne PTCA
 
-Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 
@@ -7517,17 +7516,26 @@ Leistungspflicht
 
 Ja
 
+Ja
+
 Nein
 
 Pulmonale
 Rehabilitation
 
+310
 311
 
 Ja
 
 Voraussetzungen
 
+Rehabilitation bei Diabetes: Anforderungsprofil
+der Schweizerischen Gesellschaft für Endokrinologie und Diabetologie vom 17. November
+2010310.
+Indikationen:
+– Patienten und Patientinnen mit Status nach
+Myokardinfarkt, mit oder ohne PTCA
 – Patienten und Patientinnen mit Status nach
 Bypass-Operation
 – Status nach anderen Interventionen am
@@ -7560,18 +7568,33 @@ Der Leiter oder die Leiterin des Programms
 muss durch die Schweizerische Gesellschaft für
 Pneumologie, Kommission für Pulmonale Rehabilitation und Patientenschulung, anerkannt sein.
 Kostenübernahme maximal 1 mal pro Jahr.
-Kostenübernahme nur auf vorgängige besondere
-Gutsprache des Versicherers und mit ausdrücklicher Bewilligung des Vertrauensarztes oder
-der Vertrauensärztin.
 
+Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 
 105
 
 832.112.31
 
+Massnahmen
+
 Kranken- und Unfallversicherung
 
+Leistungspflicht
+
+Voraussetzungen
+
+Kostenübernahme nur auf vorgängige besondere
+Gutsprache des Versicherers und mit ausdrücklicher Bewilligung des Vertrauensarztes oder
+der Vertrauensärztin.
+
+106
+
+gültig ab
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
 Anhang 2312
 (Art. 20a)
 
@@ -7579,29 +7602,11 @@ Mittel- und Gegenstände-Liste
 
 312
 
-106
-
 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
 www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
 und Tarife > Mittel- und Gegenständeliste (MiGeL) (AS 2009 2821 6083, 2010 2755
 5837, 2011 2669 6487, 2012 3553 6587, 2013 1925 5329, 2014 1251 4393, 2015 2197
 5125, 2016 2537 4639, 2017 3487).
-
-Krankenpflege-Leistungsverordnung
-
-832.112.31
-Anhang 3313
-(Art. 28)
-
-Analysenliste
-
-313
-
-In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
-www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
-und Tarife > Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
-6487, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125,
-2016 2537 4639, 2017 3487).
 
 107
 
@@ -7609,6 +7614,24 @@ und Tarife > Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 26
 
 Kranken- und Unfallversicherung
 
+Anhang 3313
+(Art. 28)
+
+Analysenliste
+
+313
+
+108
+
+In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
+www.bag.admin.ch > Themen > Versicherungen > Krankenversicherung > Leistungen
+und Tarife > Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669
+6487, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125,
+2016 2537 4639, 2017 3487).
+
+Krankenpflege-Leistungsverordnung
+
+832.112.31
 Anhang 4314
 (Art. 29)
 
@@ -7616,7 +7639,13 @@ Arzneimittelliste mit Tarif
 
 314
 
-108
-
 In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
 www.bag.admin.ch > Themen > Krankenversicherung > Tarife und Preise > Arzneimittelliste mit Tarif. Diese Liste gilt in der Fassung vom 1. Juli 2005 (AS 2005 2875).
+
+109
+
+832.112.31
+
+110
+
+Kranken- und Unfallversicherung
