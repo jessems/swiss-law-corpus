@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170801-fr-pdf-a.pdf"
+version: "2017-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20170803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20170803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er août 2017)
+du 29 septembre 1995 (Etat le 3 août 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -4106,11 +4106,6 @@ Remarques préliminaires
 La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestations de
 l’assurance des soins. Elle ne contient pas une énumération exhaustive des prestations fournies par les médecins, à la charge ou non de l’assurance-maladie. Elle
 indique:
-
-273
-
-62
-
 –
 
 les prestations dont l’efficacité, l’adéquation ou le caractère économique ont
@@ -4128,26 +4123,7 @@ dans une certaine mesure et à certaines conditions;
 
 les prestations particulièrement coûteuses ou difficiles qui ne sont prises en
 charge par l’assurance obligatoire des soins que lorsqu’elles sont pratiquées
-par des fournisseurs de prestations qualifiés.
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 9 nov. 2005 (RO 2006 23). Mise à
-jour selon le ch. II de l’O du DFI du 3 juil. 2006 (RO 2006 2957), le ch. II al. 1 des O du
-DFI du 20 déc. 2006 (RO 2006 5769), du 28 juin 2007 (RO 2007 3581), du 21 nov. 2007
-(RO 2007 6839), du 26 juin 2008 (RO 2008 3553), du 10 déc. 2008 (RO 2008 6493), du
-5 juin 2009 (RO 2009 2821), du 27 oct. 2009 (RO 2009 6083), du 14 juin 2010
-(RO 2010 2755), le ch. I de l’O du DFI du 16 août 2010 (RO 2010 3559), le ch. II al. 1
-des O du DFI du 2 déc. 2010 (RO 2010 5837), du 31 mai 2011 (RO 2011 2669), du
-5 déc. 2011 (RO 2011 6487), du 12 juin 2012 (RO 2012 3553), du 15 nov. 2012
-(RO 2012 6587), du 10 juin 2013 (RO 2013 1925), du 6 déc. 2013 (RO 2013 5329),
-du 16 mai 2014 (RO 2014 1251), du 20 nov. 2014 (RO 2014 4393), du 17 juin 2015
-(RO 2015 2197), du 27 nov. 2015 (RO 2015 5125), du 20 juin 2016 (RO 2016 2537), du
-25 nov. 2016 (RO 2016 4639), l’erratum du 10 janv. 2017 (RO 2017 71), le ch. II 1 de
-l’O du DFI du 2 juin 20172017 (RO 2017 3487) et le ch. II de l’O du DFI du 16 juin
-2017, en vigueur depuis le 1er août 2017 (RO 2017 3689).
-
-O sur les prestations de l’assurance des soins
-
-832.112.31
+par des fournisseurs de prestations qualifipés.
 
 Table des matières de l’annexe 1
 1
@@ -4169,6 +4145,28 @@ Orthopédie, traumatologie
 1.4
 
 Urologie et proctologie
+
+273
+
+62
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 9 nov. 2005 (RO 2006 23). Mise à
+jour selon le ch. II de l’O du DFI du 3 juil. 2006 (RO 2006 2957), le ch. II al. 1 des O du
+DFI du 20 déc. 2006 (RO 2006 5769), du 28 juin 2007 (RO 2007 3581), du 21 nov. 2007
+(RO 2007 6839), du 26 juin 2008 (RO 2008 3553), du 10 déc. 2008 (RO 2008 6493), du
+5 juin 2009 (RO 2009 2821), du 27 oct. 2009 (RO 2009 6083), du 14 juin 2010
+(RO 2010 2755), le ch. I de l’O du DFI du 16 août 2010 (RO 2010 3559), le ch. II al. 1
+des O du DFI du 2 déc. 2010 (RO 2010 5837), du 31 mai 2011 (RO 2011 2669), du
+5 déc. 2011 (RO 2011 6487), du 12 juin 2012 (RO 2012 3553), du 15 nov. 2012
+(RO 2012 6587), du 10 juin 2013 (RO 2013 1925), du 6 déc. 2013 (RO 2013 5329),
+du 16 mai 2014 (RO 2014 1251), du 20 nov. 2014 (RO 2014 4393), du 17 juin 2015
+(RO 2015 2197), du 27 nov. 2015 (RO 2015 5125), du 20 juin 2016 (RO 2016 2537), du
+25 nov. 2016 (RO 2016 4639), l’erratum du 10 janv. 2017 (RO 2017 71), le ch. II 1 de
+l’O du DFI du 2 juin 20172017 (RO 2017 3487), le ch. II de l’O du DFI du 16 juin 2017,
+en vigueur depuis le 1er août 2017 (RO 2017 3689) et l’erratum publié le 3 août 2017
+(RO 2017 3881).
+
+O sur les prestations de l’assurance des soins
 
 2
 
@@ -4241,6 +4239,8 @@ Médecine complémentaire
 11.
 
 Réadaptation
+
+832.112.31
 
 63
 
@@ -8353,6 +8353,8 @@ combinée avec une
 radiothérapie externe
 ou une brachythérapie
 
+Oui
+
 Décision
 valable à
 partir du
@@ -8400,18 +8402,21 @@ son tumorboard.
 Médecine complémentaire
 Acupuncture
 Oui
-Médecine anthropo- Oui
-sophique
+
+Médecine
+anthroposophique
 
 832.112.31
 
 1.7.1999/
 1.1.2012/
-1.5.2017
+1.8.2016/
+1.8.2017
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.5.2017
+1.1.2012/
+1.8.2017
 
 105
 
@@ -8428,38 +8433,17 @@ l’assurance
 
 Pharmacothérapie
 de la médecine
-traditionnelle chinoise
-Homéopathie classique uniciste
+traditionnelle
+chinoise
+
+Oui
+
+Homéopathie
+classique uniciste
 
 Oui
 
 Phytothérapie
-
-Réadaptation des
-patients souffrant de
-maladies cardiovasculaires ou de
-diabète
-
-306
-307
-
-106
-
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.5.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.5.2017
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.7.1999/
-1.5.2017
-
-Oui
 
 Oui
 
@@ -8468,10 +8452,34 @@ Réadaptation
 Réadaptation
 Oui
 hospitalière
+Réadaptation des
+patients souffrant de
+maladies cardiovasculaires ou de
+diabète
+
+106
 
 Décision
 valable à
 partir du
+
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2016/
+1.8.2017
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.1.2012/
+1.8.2017
 
 1.1.2003
 Prise en charge seulement si l’assureur a donné
@@ -8481,8 +8489,8 @@ l’autorisation expresse du médecin-conseil.
 Prise en charge seulement si l’assureur a donné
 préalablement une garantie spéciale et avec
 1.1.1997/
-l’autorisation expresse du médecin-conseil.
 1.1.2000/
+l’autorisation expresse du médecin-conseil.
 1.1.2003/
 La réadaptation en cas de diagnostic principal
 d’une maladie artérielle périphérique (MAP) et de 1.1.2009/
@@ -8507,12 +8515,6 @@ Réadaptation cardiaque: profil indiqué par le
 Groupe de travail pour la réhabilitation cardiaque
 de la Société suisse de cardiologie (GSRC, pour
 des cliniques de réhabilitation /institutions reconnues officiellement par le GSRC) le 15 mars
-2011306.
-Réadaptation en cas de MAP: profil indiqué par la
-Société suisse d’angiologie le 5 mars 2009307.
-
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
 
 O sur les prestations de l’assurance des soins
 
@@ -8527,16 +8529,16 @@ Oui
 
 Oui
 Non
-Réadaptation
-pulmonaire
 
+306
+307
 308
-309
 
 832.112.31
 
-Oui
-
+2011306.
+Réadaptation en cas de MAP: profil indiqué par la
+Société suisse d’angiologie le 5 mars 2009307.
 Réadaptation en cas de diabète: profil indiqué par
 la Société suisse d’endocrinologie et de diabétologie le 17 novembre 2010308.
 Indications:
@@ -8562,6 +8564,41 @@ périphérique (MAP) à partir du stade IIa selon
 Fontaine
 – Patients souffrant d’une maladie artérielle
 périphérique (MAP) au stade I selon Fontaine.
+
+Décision
+valable à
+partir du
+
+1.7.2009/
+1.1.2013
+1.7.2013
+
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
+107
+
+832.112.31
+
+Assurance en cas de maladie et d’accidents
+
+Mesure
+
+Obligatoire- Conditions
+ment à la
+charge de
+l’assurance
+
+Réadaptation
+pulmonaire
+
+Oui
+
+309
+
+108
+
 Programmes pour patients souffrant de maladies
 pulmonaires chroniques graves.
 La thérapie peut être pratiquée en ambulatoire ou
@@ -8580,24 +8617,17 @@ Prise en charge seulement si l’assureur a donné
 préalablement une garantie spéciale et avec
 l’autorisation expresse du médecin-conseil.
 
+Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
+
 Décision
 valable à
 partir du
 
-1.7.2009/
-1.1.2013
-1.7.2013
 1.1.2005
 
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-Le document peut être consulté à l’adresse suivante: www.bag.admin.ch/ref.
-
-107
+O sur les prestations de l’assurance des soins
 
 832.112.31
-
-Assurance en cas de maladie et d’accidents
-
 Annexe 2310
 (art. 20a)
 
@@ -8605,27 +8635,10 @@ Liste des moyens et appareils (LiMA)
 
 310
 
-108
-
 Non publiée au RO (RO 2009 2821 6083, 2010 2755 5837, 2011 2669 6487, 2012 3553
 6587, 2013 5329, 2014 1251 4393, 2015 2197 5125, 2016 2537 4639, 2017 3487). La
 liste peut être consultée sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch >
 Thèmes > Assurance-maladie > Tarifs et prix > Liste de moyens et appareils.
-
-O sur les prestations de l’assurance des soins
-
-832.112.31
-Annexe 3311
-(art. 28)
-
-Liste des analyses
-
-311
-
-Cette annexe n’est pas publiée au RO (RO 2009 1669 3173 6083, 2010 2755 5837,
-2011 2669 6487, 2012 3553 4347 6587, 2013 5329, 2014 1251 3487 4393, 2015 2197
-5125, 2016 2537 4639, 2017 3487). Téléchargement: www.ofsp.admin.ch > Thèmes >
-Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
 
 109
 
@@ -8633,6 +8646,23 @@ Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA)
 
 Assurance en cas de maladie et d’accidents
 
+Annexe 3311
+(art. 28)
+
+Liste des analyses
+
+311
+
+110
+
+Cette annexe n’est pas publiée au RO (RO 2009 1669 3173 6083, 2010 2755 5837,
+2011 2669 6487, 2012 3553 4347 6587, 2013 5329, 2014 1251 3487 4393, 2015 2197
+5125, 2016 2537 4639, 2017 3487). Téléchargement: www.ofsp.admin.ch > Thèmes >
+Assurances > Assurance-maladie > Prestations et tarifs > Liste des analyses (LA).
+
+O sur les prestations de l’assurance des soins
+
+832.112.31
 Annexe 4312
 (art. 29)
 
@@ -8640,8 +8670,14 @@ Liste des médicaments avec tarif
 
 312
 
-110
-
 Cette annexe n’est pas publiée au RO (RO 2005 2875). Téléchargement:
 www.ofsp.admin.ch > Thèmes > Assurances > Assurance-maladie > Prestations et
 tarifs > Liste des analyses (LA).
+
+111
+
+832.112.31
+
+112
+
+Assurance en cas de maladie et d’accidents
