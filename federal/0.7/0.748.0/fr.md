@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2017-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170427-fr-pdf-a.pdf"
+version: "2017-08-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20170803/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20170803-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19462
 Instruments de ratification déposés par la Suisse le 6 février 1947
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(Etat le 27
+(Etat le 3
 
-avril 2017)
+août 2017)
 
 Préambule
 Considérant que le développement futur de l’aviation civile internationale peut
@@ -52,7 +52,7 @@ Aux fins de la présente Convention, il faut entendre par territoire d’un Etat
 
 RO 1971 1300; FF 1946 III 583
 1
-Le présent texte de la Convention remplace celui qui figure au RS 13 619.
+Cette Conv. remplace celle figurant au RS 13 619.
 2
 RO 63 1377
 
@@ -479,10 +479,9 @@ Documents de bord des aéronefs
 
 Tout aéronef d’un Etat contractant employé à la navigation internationale doit, conformément aux conditions prescrites par la présente Convention, avoir à bord les
 documents suivants:
+a)
 
 5
-
-a)
 
 son certificat d’immatriculation;
 
@@ -1696,172 +1695,172 @@ Annexe 1
 
 Licences du personnel
 
-Onzième édition, juillet 2011; applicable depuis le 17 novembre 2011
-Dernier amendement: no 172, 13 novembre 2014
+Onzième édition, juillet 2011
+Dernier amendement: no 174, applicable depuis le 9 novembre 2017
 Annexe 2
 
 Règles de l’air
 
-Dixième édition, juillet 2005; applicable depuis le 24 novembre 2005
-Dernier amendement: no 45, 10 novembre 2016
+Dixième édition, juillet 2005
+Dernier amendement: no 45, applicable depuis le 10 novembre 2016
 Annexe 3
 
 Assistance météorologique à la navigation aérienne internationale
 
-Dix-neuvième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Dix-neuvième édition, juillet 2016, applicable depuis le 10 novembre 2016
 Dernier amendement: –
 Annexe 4
 
 Cartes aéronautiques
 
-Onzième édition, juillet 2009; applicable depuis le 19 novembre 2009
-Dernier amendement: no 59, 10 novembre 2016
+Onzième édition, juillet 2009
+Dernier amendement: no 59, applicable depuis le 10 novembre 2016
 Annexe 5
 
 Unités de mesure à utiliser dans l’exploitation en vol et au sol
 
-Cinquième édition, juillet 2010; applicable depuis le 18 novembre 2010
-Dernier amendement: no 17, 18 novembre 2010
+Cinquième édition, juillet 2010, applicable depuis le 10 novembre 2010
+Dernier amendement: –
 Annexe 6
 
 Exploitation technique des aéronefs
 
-Partie 1: Aviation de transport commercial international - Avions
-Dixième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Partie 1: Aviation de transport commercial international – Avions
+Dixième édition, juillet 2016
 Dernier amendement: 41, applicable depuis le 27 avril 2017
 Partie 2: Aviation générale internationale – Avions
-Neuvième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Neuvième édition, juillet 2016
 Dernier amendement: 35, applicable depuis le 27 avril 2017
 Partie 3: Vols internationaux d’hélicoptères
+Huitième édition, juillet 2016
 18
 
 30
 
-Ces annexes ne sont pas publiées au RO (RO 1999 2691 2692, 2002 2604 2726, 2006 87,
-2008 2941, 2011 3617, 2016 1325 3807 4791, 2017 3625). Elles peuvent être consultées
-sur le site de l’OFAC, www.bazl.admin.ch, ou obtenues auprès de l’OACI, Groupe de la
-vente des documents, 999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C
-5H7, www.icao.int.
+Ces annexes ne sont pas publiées au RO (RO 2017 6503). Consultation: site de l’OFAC,
+www.bazl.admin.ch; commande: OACI, Groupe de la vente des documents,
+999 Robert-Bourassa Boulevard, Montréal, Québec, Canada H3C 5H7, www.icao.int.
 
 Aviation civile internationale. Conv.
 
 0.748.0
 
-Huitième édition, juillet 2016; applicable depuis le 10 novembre 2016
 Dernier amendement: 21, applicable depuis le 27 avril 2017
 Annexe 7
 
 Marques de nationalité et d’immatriculation des aéronefs
 
-Sixième édition, juillet 2012; applicable depuis le 15 novembre 2012
-Dernier amendement: no 6, 15 novembre 2012
+Sixième édition, juillet 2012, applicable depuis le 15 novembre 2012
+Dernier amendement: –
 Annexe 8
 
 Navigabilité des aéronefs
 
-Onzième édition, juillet 2010; applicable depuis le 18 novembre 2010
-Dernier amendement: no 105-A, 10 novembre 2016
+Onzième édition, juillet 2010
+Dernier amendement: no 105-A, applicable depuis le 10 novembre 2016
 Annexe 9
 
 Facilitation
 
-Quatorzième édition, octobre 2015; applicable depuis le 25 février 2016
-Dernier amendement: no 25, 25 février 2016
+Quatorzième édition, octobre 2015, applicable depuis le 25 février 2016
+Dernier amendement: –
 Annexe 10
 
 Télécommunications aéronautiques
 
 Volume I: Aides radio à la navigation
-Sixième édition, juillet 2006; applicable depuis le 23 novembre 2006
-Dernier amendement: no 90, 10 novembre 2016
+Sixième édition, juillet 2006
+Dernier amendement: no 90, applicable depuis le 10 novembre 2016
 Volume II: Procédures de télécommunication, y compris celles qui ont le caractère
 de procédures pour les services de navigation aérienne
-Septième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Septième édition, juillet 2016, applicable depuis le 10 novembre 2016
 Dernier amendement: –
-Volume III: Systèmes de télécommunication (Partie 1 - Systèmes de communication
-de données numériques; Partie 2 - Systèmes de communications vocales)
-Deuxième édition, juillet 2007; applicable depuis le 22 novembre 2007
-Dernier amendement: no 90, 10 novembre 2016
+Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication
+de données numériques; Partie 2 – Systèmes de communications vocales)
+Deuxième édition, juillet 2007
+Dernier amendement: no 90, applicable depuis le 10 novembre 2016
 Volume IV: Systèmes de surveillance et anticollision
-Cinquième édition, juillet 2014; applicable depuis le 13 novembre 2014
-Dernier amendement: no 89, 13 novembre 2014
+Cinquième édition, juillet 2014, applicable depuis le 13 novembre 2014
+Dernier amendement: –
 Volume V: Emploi du spectre des radiofréquences aéronautiques
-Troisième édition, juillet 2013; applicable depuis le 14 novembre 2013
-Dernier amendement: no 88-A, 13 novembre 2014
-
-31
-
-0.748.0
+Troisième édition, juillet 2013, applicable depuis le 14 novembre 2013
+Dernier amendement: –
 Annexe 11
-
-Aviation
 
 Services de la circulation aérienne
 
-Quatorzième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Quatorzième édition, juillet 2016, applicable depuis le 10 novembre 2016
+31
+
+0.748.0
+
+Aviation
+
 Dernier amendement: –
 Annexe 12
 
 Recherches et sauvetage
 
-Huitième édition, juillet 2004; applicable depuis le 25 novembre 2004
-Dernier amendement: no 18, 22 novembre 2007
+Huitième édition, juillet 2004
+Dernier amendement: no 18, applicable depuis le 22 novembre 2007
 Annexe 13
 
 Enquêtes sur les accidents et incidents d’aviation
 
-Onzième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Onzième édition, juillet 2016, applicable depuis le 10 novembre 2016
 Dernier amendement: –
 Annexe 14
 
 Aérodromes
 
 Volume I: Conception et exploitation technique des aérodromes
-Septième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Septième édition, juillet 2016, applicable depuis le 10 novembre 2016
 Dernier amendement: –
 Volume II: Hélistations
-Quatrième édition, juillet 2013; applicable depuis le 14 novembre 2013
-Dernier amendement: no 7, 10 novembre 2016
+Quatrième édition, juillet 2013
+Dernier amendement: no 7, applicable depuis le 10 novembre 2016
 Annexe 15
 
 Services d’information aéronautique
 
-Quinzième édition, juillet 2016; applicable depuis le 10 novembre 2016
+Quinzième édition, juillet 2016, applicable depuis le 10 novembre 2016
 Dernier amendement: –
 Annexe 16
 
 Protection de l’environnement
 
 Volume I: Bruit des aéronefs
-Septième édition, juillet 2014; applicable depuis le 1er janvier 2015
-Dernier amendement: no 11, 1er janvier 2015
+Septième édition, juillet 2014
+Dernier amendement: no 12, applicable depuis le 1er janvier 2018
 Volume II: Emissions des moteurs d’aviation
-Troisième édition, juillet 2008; applicable depuis le 20 novembre 2008
-Dernier amendement: no 8, 1er janvier 2015
+Troisième édition, juillet 2008
+Dernier amendement: no 9, applicable depuis le 1er janvier 2018
+Volume III: Emissions de CO2 des avions
+Première édition, juillet 2017, applicable depuis le 1er janvier 2018
+Dernier amendement: –
 Annexe 17
 
 Sûreté
 
-Neuvième édition, mars 2011; applicable depuis le 1er juillet 2011
-Dernier amendement: no 14, 14 novembre 2014
-
+Dixième édition, avril 2017, applicable depuis le 3 août 2017
 32
 
 Aviation civile internationale. Conv.
 
-Annexe 18
-
 0.748.0
+
+Dernier amendement: –
+Annexe 18
 
 Sécurité du transport aérien des marchandises dangereuses
 
-Quatrième édition, juillet 2011; applicable depuis le 17 novembre 2011
-Dernier amendement: no 12, 12 novembre 2015
+Quatrième édition, juillet 2011
+Dernier amendement: no 12, applicable depuis le 12 novembre 2015
 Annexe 19
 
 Gestion de la sécurité
 
-Première édition, juillet 2013; applicable depuis le 14 novembre 2013
+Première édition, juillet 2013, applicable depuis le 14 novembre 2013
 Dernier amendement: –
 2. Les annexes et leurs amendements ne sont pas publiés dans le Recueil officiel du
 droit fédéral ni traduits dans les langues nationales suisses, à l’exception du français
@@ -2568,12 +2567,12 @@ Entrée en vigueur
 
 Aviation civile internationale. Conv.
 
+Entrée en vigueur
+
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Niger
 Nigéria
