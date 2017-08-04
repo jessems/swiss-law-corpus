@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 20.01"
 title: "Règlement concernant la retraite des conseillers d’Etat et du chancelier d’Etat"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/177210/fr"
+version: "2017-08-05"
+source: "https://www.lexfind.ch/tolv/177211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31580"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 10 février 1988
 (Entrée en vigueur : 1 er janvier 1985)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Principe
 Sous la dénomination « caisse de prévoyance des conseillers d’Etat et du chancelier d’Etat » (ci-après : la caisse de prévoyance), il est constitué une corporation de droit public
@@ -47,9 +47,7 @@ Art. 5 Administration
 L’office du personnel de l’Etat assure l’administration de la caisse de prévoyance.
 Art. 6 Comptes
 La caisse de prévoyance tient à jour les comptes de vieillesse conformément aux dispositions de la loi fédérale. Aucun bilan actuariel ou comptable n’est établi.
-Art. 7 Contrôle
-Le contrôle financier cantonal vérifie chaque année la gestion et les comptes de l’institution de prévoyance.
-Art. 8 Entrée en vigueur
+Art. 7 (2) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1985.
 
 RSG
@@ -69,8 +67,11 @@ Entrée en vigueur
 01.01.1985
 
 22.07.2009
+26.07.2017
 
 30.07.2009
+05.08.2017
 
-Modification :
+Modifications :
 1. n. : 4A
+2. a. : 7 ( d. : 8 >> 7)
