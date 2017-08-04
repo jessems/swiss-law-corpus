@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2017-05-08"
-source: "https://www.lexfind.ch/tolv/169808/fr"
+version: "2017-08-05"
+source: "https://www.lexfind.ch/tolv/169809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -59,9 +59,8 @@ e) le bureau de l’Amiable compositeur;
 f) l’instance cantonale de médiation.
 3 Les organismes suivants sont placés sous la surveillance du département présidentiel :
 a) la Fondation des immeubles pour les organisations internationales (FIPOI);
-b) la Fondation du Centre international de Genève;
-c) le centre d’accueil pour la Genève internationale;
-d) le Club suisse de la presse.
+b) le centre d’accueil pour la Genève internationale; (20)
+c) le Club suisse de la presse. (20)
 Art. 3 Finances (DF)
 1 Le département des finances comprend :
 a) le secrétariat général, qui comprend :
@@ -454,6 +453,10 @@ Entrée en vigueur
 08.05.2017
 22.04.2017
 
+26.07.2017
+
+05.08.2017
+
 Modifications :
 1. n.t. : 7/1e 1°;
 a. : 7/1e 5° (d. : 7/1e 6° >> 7/1e 5°)
@@ -486,3 +489,4 @@ a. : 5/1a 8°, 5/1f 4° ( d. : 5/1f 5° >> 5/1f 4°)
 18. a. : 5/1c 10° (d. : 5/1c 11°-12° >> 5/1c 10°‑11°)
 19. n. : 3/1c 7°, 6/1a 6°;
 n.t. : 3/1e, 3/1f, 6/1b 4°, 6/1c 2°, 6/1c 4°, 6/1g, 8/1a
+20. a. : 2/3b (d. : 2/3c-d >> 2/3b-c)
