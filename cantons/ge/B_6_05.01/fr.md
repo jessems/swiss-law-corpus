@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2016-07-06"
-source: "https://www.lexfind.ch/tolv/173981/fr"
+version: "2017-08-05"
+source: "https://www.lexfind.ch/tolv/173982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -36,7 +36,8 @@ d) l'exercice d'un droit de préemption; (22)
 e) la clause d’urgence; (22)
 f) le règlement du conseil municipal fixant la procédure des délibérations; (22)
 g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune; (22)
-h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune. (22)
+h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune; (22)
+i) le titre des délibérations. (23)
 
 Chapitre II Conseil municipal
 Art. 2 Séance d’installation
@@ -53,6 +54,12 @@ délai prévu par la loi.
 Art. 6 Règlement du conseil municipal
 1 Le conseil administratif ou le maire transmet au département le règlement fixant la procédure des délibérations du conseil municipal.
 2 Ce règlement est soumis à l’approbation du Conseil d’Etat.
+Art. 6A (23) Titre des délibérations
+1 Le titre d’une délibération, selon l’article 30, alinéa 4, de la loi contient au minimum l’objet de la délibération (achat, vente, n° de plan localisé de quartier, but du crédit voté, etc.).
+2 En fonction des délibérations, le titre contient également :
+a) le montant global du crédit brut voté;
+b) une indication relative à la localisation géographique.
+3 Dans la mesure du possible, le titre d’une délibération est concis et aisément compréhensible; il ne doit pas dépasser 400 caractères, espaces compris.
 Art. 7 Vote
 1 En règle générale, les membres du conseil municipal votent à main levée.
 2 Le règlement précise les conditions dans lesquelles le vote par appel nominal peut être requis.
@@ -82,6 +89,7 @@ Art. 14 Désignation du maire
 2 Le président du conseil prend le titre de maire.
 Art. 15 Délégation de compétences
 Dans les communes jusqu’à 3 000 habitants, le maire transmet au département le procès-verbal fixant la répartition des fonctions entre lui-même et ses adjoints.
+
 Art. 16 Absence
 1 Le maire d’une commune de moins de 3 000 habitants, informe le département s’il s’absente de sa commune pour une durée dépassant 1 mois ou s’il est momentanément empêché
 d’exercer ses fonctions.
@@ -160,13 +168,13 @@ Art. 29B(20) Exécution budgétaire sous le régime des douzièmes provisionnels
 1 Le conseil administratif ou le maire peut engager les montants relevant de l’accomplissement de son activité ordinaire en respectant les budgets mensuels provisoires prévus.
 2 Tout dépassement des budgets attribués sous forme de douzièmes provisionnels doit faire l’objet d’une autorisation de crédit supplémentaire, en application du présent règlement.
 Art. 29C(20) Vote du budget
+
 1 Le vote du budget par le conseil municipal rend caduc le budget temporaire construit sur le principe des douzièmes provisionnels.
 2 Les crédits supplémentaires octroyés sont annulés à la fin de la période des douzièmes provisionnels.
 
 Section 3(2) Crédit d’engagement
 Art. 30(2) Définition
 1 Un crédit d’engagement est une autorisation d’investir dans un but précis un montant fixé qui ne figure pas au budget de fonctionnement.
-
 2 Un crédit d’engagement doit être demandé pour toute dépense d’investissement excédant 100 000 F pour un seul objet, notamment pour :
 a) les dépenses pour l’achat, la réalisation et l’amélioration de biens du patrimoine administratif;
 b) les prestations fournies par l’administration communale pour la création et l’amélioration de tels biens;
@@ -244,13 +252,13 @@ Le plan d’investissement est transmis au département, après approbation de s
 Section 5(2) Comptes
 Art. 39(2) Définition
 1 Le compte administratif comprend le compte de fonctionnement et le compte d’investissement.
+
 2 Le compte administratif a la même structure que le budget; il est soumis par analogie aux mêmes principes.
 3 Le compte administratif comprend les chiffres du budget et ceux des comptes de l’exercice précédent.
 4 Les différences importantes par rapport au budget de fonctionnement doivent être justifiées.
 5 Les comptes sont commentés dans le rapport financier annuel.
 Art. 40(2) Bouclement des comptes
 Le département élabore à l’intention des communes les directives relatives au bouclement des comptes.
-
 Art. 41(2) Informations des départements concernés
 Le département des finances, (5) de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au
 bouclement des comptes.
@@ -335,7 +343,6 @@ a) le budget;
 b) les crédits supplémentaires;
 c) les crédits d’engagement et les crédits complémentaires;
 d) les comptes.
-
 2 La commission a accès à toutes les pièces nécessaires à l’exercice du contrôle, à l’exception des documents relatifs aux salaires.
 3 La commission propose au conseil municipal l’approbation ou le refus des délibérations portant sur les objets mentionnés à l’alinéa 1.
 
@@ -436,6 +443,7 @@ vigueur
 02.12.2015
 15.02.2016
 29.06.2016
+26.07.2017
 
 03.12.2001
 06.03.2003
@@ -451,6 +459,7 @@ vigueur
 09.12.2015
 15.02.2016
 06.07.2016
+05.08.2017
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -480,3 +489,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 20. n. : 29A, 29B, 29C
 21. n.t. : rectification selon 7C/1, B 2 05 (52/2, 53/2, 61)
 22. n. : 1/3c, 1/3d, 1/3e, 1/3f, 1/3g, 1/3h
+23. n. : 1/3i, 6A
