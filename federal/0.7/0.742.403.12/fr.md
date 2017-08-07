@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20160501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20160501-fr-pdf-a.pdf"
+version: "2017-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20170808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20170808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 14 décembre 20011
 Instrument de ratification suisse déposé le 7 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 1er mars 2019)
+(Etat le 8 août 2017)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires2, signée à Berne, le 9 mai 1980, ci-après appelée «COTIF
 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale
@@ -31,13 +31,13 @@ pour les transports internationaux ferroviaires (OTIF) s’est tenue à Vilnius 
 –
 
 Convaincue de la nécessité et de l’utilité d’une organisation intergouvernementale qui traite dans la mesure du possible de tous les aspects du transport
-international ferroviaire à l’échelon des États,
+international ferroviaire à l’échelon des Etats,
 
 –
 
 considérant qu’à cet effet et compte tenu de l’application de la COTIF 1980
-par 39 États en Europe, en Asie et en Afrique ainsi que par les entreprises
-ferroviaires dans ces États, l’OTIF est l’Organisation la plus appropriée,
+par 39 Etats en Europe, en Asie et en Afrique ainsi que par les entreprises
+ferroviaires dans ces Etats, l’OTIF est l’Organisation la plus appropriée,
 
 –
 
@@ -54,12 +54,12 @@ de droit public, dont l’application ne dépend plus de la conclusion d’un co
 
 considérant que, depuis la signature de la Convention, le 9 mai 1980, les
 changements politiques, économiques et juridiques intervenus dans un grand
-nombre des États membres impliquent d’établir et de développer des prescriptions uniformes couvrant d’autres domaines de droit qui sont importants
+nombre des Etats membres impliquent d’établir et de développer des prescriptions uniformes couvrant d’autres domaines de droit qui sont importants
 pour le trafic international ferroviaire,
 
 –
 
-considérant que les États devraient prendre, en tenant compte d’intérêts publics particuliers, des mesures plus efficaces pour éliminer les obstacles qui
+considérant que les Etats devraient prendre, en tenant compte d’intérêts publics particuliers, des mesures plus efficaces pour éliminer les obstacles qui
 persistent lors du franchissement des frontières en trafic international ferroviaire,
 
 RO 2006 3101; FF 2001 3753
@@ -94,7 +94,7 @@ Dépositaire provisoire
 COTIF 1980, sont assumées par l’OTIF, comme Dépositaire provisoire, dès
 l’ouverture à la signature du présent Protocole et jusqu’à la date de son entrée en
 vigueur.
-§ 2 Le Dépositaire provisoire avise les États membres:
+§ 2 Le Dépositaire provisoire avise les Etats membres:
 a)
 
 des signatures du présent Protocole, et du dépôt des instruments de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -110,16 +110,16 @@ Art. 3
 
 Signature. Ratification. Acceptation. Approbation. Adhésion
 
-§ 1 Le présent Protocole demeure ouvert à la signature des États membres jusqu’au
+§ 1 Le présent Protocole demeure ouvert à la signature des Etats membres jusqu’au
 31 décembre 1999. Cette signature s’effectue à Berne, auprès du Dépositaire provisoire.
 § 2 Conformément à l’art. 20, par. 1 de la COTIF 1980, le présent Protocole est
 soumis à ratification, acceptation ou approbation. Les instruments de ratification,
 d’acceptation ou d’approbation sont déposés le plus tôt possible auprès du Dépositaire provisoire.
-§ 3 Les États membres qui n’ont pas signé le présent Protocole dans le délai prévu
-au par. 1, ainsi que les États dont la demande d’adhésion à la COTIF 1980 a été
+§ 3 Les Etats membres qui n’ont pas signé le présent Protocole dans le délai prévu
+au par. 1, ainsi que les Etats dont la demande d’adhésion à la COTIF 1980 a été
 admise de plein droit conformément à son art. 23, par. 2, peuvent, avant l’entrée en
 vigueur du présent Protocole, y adhérer en déposant un instrument d’adhésion auprès du Dépositaire provisoire.
-§ 4 L’adhésion d’un État à la COTIF 1980 conformément à son art. 23, dont la
+§ 4 L’adhésion d’un Etat à la COTIF 1980 conformément à son art. 23, dont la
 demande a été faite après l’ouverture à la signature du présent Protocole mais avant
 3
 
@@ -138,11 +138,11 @@ Art. 4
 Entrée en vigueur
 
 § 1 Le présent Protocole entre en vigueur le premier jour du troisième mois suivant
-celui au cours duquel le Dépositaire provisoire aura notifié aux États membres le
+celui au cours duquel le Dépositaire provisoire aura notifié aux Etats membres le
 dépôt de l’instrument par lequel sont remplies les conditions de l’art. 20, par. 2 de la
-COTIF 1980. Sont considérés comme États membres au sens de cet art. 20, par. 2 les
-États, qui, au moment de la décision de la cinquième Assemblée générale, étaient
-des États membres et qui l’étaient encore au moment où les conditions pour l’entrée
+COTIF 1980. Sont considérés comme Etats membres au sens de cet art. 20, par. 2 les
+Etats, qui, au moment de la décision de la cinquième Assemblée générale, étaient
+des Etats membres et qui l’étaient encore au moment où les conditions pour l’entrée
 en vigueur du présent Protocole sont satisfaites.
 § 2 Toutefois, l’art. 3 s’applique dès l’ouverture à la signature du présent Protocole.
 Art. 5
@@ -166,7 +166,7 @@ b)
 
 de fixer, par période de six ans, le montant maximal que peuvent atteindre
 les dépenses de l’Organisation durant chaque période budgétaire (art. 14,
-par. 2, let. e) de la COTIF dans la teneur de l’Annexe au présent Protocole),
+par. 2, let. e) de la COTIF dans la teneur de l’Annexe au présent Protocole);
 et
 
 c)
@@ -174,7 +174,8 @@ c)
 de procéder, le cas échéant, à l’élection du Secrétaire général (art. 14, par. 2,
 let. c) de la COTIF dans la teneur de l’Annexe au présent Protocole).
 
-§ 2 Au plus tard trois mois après l’entrée en vigueur du présent Protocole, le Secrétaire général de l’OTIF convoque la Commission d’experts techniques.
+§ 2 Au plus tard trois mois après l’entrée en vigueur du présent Protocole, le
+Secrétaire général de l’OTIF convoque la Commission d’experts techniques.
 § 3 Après l’entrée en vigueur du présent Protocole, le mandat du Comité administratif, déterminé conformément à l’art. 6, par. 2, let. b) de la COTIF 1980, prend
 fin à la date fixée par l’Assemblée générale, laquelle doit coïncider avec le début du
 mandat des membres et membres suppléants du Comité administratif désignés par
@@ -187,7 +188,7 @@ l’entrée en vigueur du présent Protocole, prend fin à l’expiration de la 
 
 Chemin de fer
 
-laquelle il a été nommé conformément à l’art. 7, par. 2, let. d) de la COTIF 1980. À
+laquelle il a été nommé conformément à l’art. 7, par. 2, let. d) de la COTIF 1980. A
 partir du moment de l’entrée en vigueur du présent Protocole, il exerce les fonctions
 de Secrétaire général.
 § 5 Même après l’entrée en vigueur du présent Protocole, les dispositions pertinentes des art. 6, 7 et 11 de la COTIF 1980 restent applicables en ce qui concerne:
@@ -197,7 +198,7 @@ la vérification des comptes et l’approbation des comptes annuels de l’Organ
 
 b)
 
-la fixation des contributions définitives des États membres aux dépenses de
+la fixation des contributions définitives des Etats membres aux dépenses de
 l’Organisation;
 
 c)
@@ -212,13 +213,13 @@ Protocole.
 
 Les let. a) à c) se réfèrent à l’année au cours de laquelle le présent Protocole entre en
 vigueur ainsi qu’à celle qui précède cette année.
-§ 6 Les contributions définitives des États membres, dues pour l’année au cours de
+§ 6 Les contributions définitives des Etats membres, dues pour l’année au cours de
 laquelle le présent Protocole entre en vigueur, sont calculées sur la base de l’art. 11,
 par. 1 de la COTIF 1980.
-§ 7 Sur demande de l’État membre dont la contribution calculée en vertu de l’art. 26
+§ 7 Sur demande de l’Etat membre dont la contribution calculée en vertu de l’art. 26
 de la Convention dans la teneur de l’Annexe au présent Protocole est supérieure à
 celle due pour l’année 1999, l’Assemblée générale peut fixer la contribution de cet
-État pour les trois années qui suivent l’année de l’entrée en vigueur du présent
+Etat pour les trois années qui suivent l’année de l’entrée en vigueur du présent
 Protocole, en tenant compte des principes suivants:
 a)
 
@@ -232,9 +233,9 @@ la contribution est adaptée progressivement en trois étapes au maximum
 pour arriver au montant de la contribution définitive calculée en vertu de
 l’art. 26 susvisé.
 
-Cette disposition ne s’applique pas aux États membres qui sont redevables de la
+Cette disposition ne s’applique pas aux Etats membres qui sont redevables de la
 contribution minimale qui, en tout état de cause, reste due.
-§ 8 Les contrats de transport des voyageurs ou des marchandises en trafic international entre les États membres, conclus en vertu des Règles uniformes CIV 1980
+§ 8 Les contrats de transport des voyageurs ou des marchandises en trafic international entre les Etats membres, conclus en vertu des Règles uniformes CIV 1980
 ou des Règles uniformes CIM 1980, restent soumis aux Règles uniformes en vigueur
 au moment de la conclusion du contrat même après l’entrée en vigueur du présent
 Protocole.
@@ -253,13 +254,13 @@ Textes du Protocole
 
 § 1 Le présent Protocole est conclu et signé en langues française, allemande et
 anglaise. En cas de divergence, seul le texte français fait foi.
-§ 2 Sur proposition de l’un des États membres concernés, l’Organisation publie des
+§ 2 Sur proposition de l’un des Etats membres concernés, l’Organisation publie des
 traductions officielles du présent Protocole dans d’autres langues, dans la mesure où
-l’une de ces langues est une langue officielle sur le territoire d’au moins deux États
-membres. Ces traductions sont élaborées en coopération avec les services compétents des États membres concernés.
+l’une de ces langues est une langue officielle sur le territoire d’au moins deux Etats
+membres. Ces traductions sont élaborées en coopération avec les services compétents des Etats membres concernés.
 En foi de quoi, les plénipotentiaires soussignés dûment autorisés par leurs Gouvernements respectifs ont signé le présent Protocole.
 Fait à Vilnius, le 3 juin 1999, en un seul exemplaire original dans chacune des langues française, allemande et anglaise; ces exemplaires restent déposés dans les archives de l’OTIF. Des copies certifiées conformes en seront remises à chacun des
-États membres.
+Etats membres.
 (Suivent les signatures)
 
 5
@@ -283,19 +284,19 @@ Art. 1
 
 Organisation intergouvernementale
 
-§ 1 Les Parties à la présente Convention constituent, en tant qu’États membres,
+§ 1 Les Parties à la présente Convention constituent, en tant qu’Etats membres,
 l’Organisation intergouvernementale pour les transports internationaux ferroviaires
 (OTIF), ci-après appelée «l’Organisation».
 § 2 Le siège de l’Organisation est à Berne. L’Assemblée générale peut décider de le
-fixer à un autre endroit situé dans l’un des États membres.
+fixer à un autre endroit situé dans l’un des Etats membres.
 § 3 L’Organisation a la personnalité juridique. Elle a notamment la capacité de
 contracter, d’acquérir et d’aliéner des biens immobiliers et mobiliers ainsi que
 d’ester en justice.
 § 4 L’Organisation, les membres de son personnel, les experts auxquels elle fait
-appel et les représentants des États membres jouissent des privilèges et immunités
+appel et les représentants des Etats membres jouissent des privilèges et immunités
 nécessaires pour remplir leur mission, dans les conditions définies au Protocole sur
 les privilèges et immunités de l’Organisation, annexé à la Convention.
-§ 5 Les relations entre l’Organisation et l’État du siège sont réglées dans un accord
+§ 5 Les relations entre l’Organisation et l’Etat du siège sont réglées dans un accord
 de siège.
 § 6 Les langues de travail de l’Organisation sont le français, l’allemand et l’anglais.
 L’Assemblée générale peut introduire d’autres langues de travail.
@@ -328,7 +329,7 @@ transport de marchandises dangereuses en trafic international ferroviaire;
 
 b)
 
-en contribuant, en tenant compte des intérêts publics particuliers, à la suppression, dans les meilleurs délais, des entraves au franchissement des frontières en trafic international ferroviaire, pour autant que les causes de ces entraves relèvent de la compétence des États;
+en contribuant, en tenant compte des intérêts publics particuliers, à la suppression, dans les meilleurs délais, des entraves au franchissement des frontières en trafic international ferroviaire, pour autant que les causes de ces entraves relèvent de la compétence des Etats;
 
 c)
 
@@ -355,24 +356,25 @@ dans le cadre des buts visés au par. 1 élaborer d’autres régimes de droit u
 
 b)
 
-constituer un cadre dans lequel les États membres peuvent élaborer d’autres
-conventions internationales ayant pour but de favoriser, d’améliorer et de faciliter le trafic international ferroviaire.
+constituer un cadre dans lequel les Etats membres peuvent élaborer d’autres
+conventions internationales ayant pour but de favoriser, d’améliorer et de
+faciliter le trafic international ferroviaire.
 
 Art. 3
 
 Coopération internationale
 
-§ 1 Les États membres s’engagent à concentrer, en principe, leur coopération internationale dans le domaine ferroviaire au sein de l’Organisation pour autant qu’il
+§ 1 Les Etats membres s’engagent à concentrer, en principe, leur coopération internationale dans le domaine ferroviaire au sein de l’Organisation pour autant qu’il
 existe une cohérence avec les tâches qui lui sont attribuées conformément aux art. 2
-et 4. Pour atteindre cet objectif les États membres prendront toutes les mesures
+et 4. Pour atteindre cet objectif les Etats membres prendront toutes les mesures
 nécessaires et utiles pour que soient adaptés les conventions et les accords internationaux multilatéraux dont ils sont parties contractantes, pour autant que ces
 conventions et accords concernent la coopération internationale dans le domaine
 ferroviaire et transfèrent, à d’autres organisations intergouvernementales ou nongouverne-mentales, des compétences qui se recoupent avec les tâches attribuées à
 l’Organisation.
-§ 2 Les obligations résultant du par. 1 pour les États membres, qui sont également
-Membres des Communautés européennes ou États parties à l’Accord sur l’Espace
+§ 2 Les obligations résultant du par. 1 pour les Etats membres, qui sont également
+Membres des Communautés européennes ou Etats parties à l’Accord sur l’Espace
 économique européen, ne prévalent pas sur leurs obligations en tant que Membres
-des Communautés européennes ou États parties à l’Accord sur l’Espace économique
+des Communautés européennes ou Etats parties à l’Accord sur l’Espace économique
 européen.
 
 7
@@ -391,14 +393,14 @@ en vertu d’accords conclus avec ces organisations.
 organisations intergouvernementales des attributions, ressources et obligations en
 vertu d’accords conclus avec ces organisations.
 § 3 L’Organisation peut, avec l’approbation du Comité administratif, prendre en
-charge des fonctions administratives ayant un lien avec ses buts et qui lui sont confiées par un État membre. Les dépenses de l’Organisation affectées à ces fonctions
-sont à la charge de l’État membre concerné.
+charge des fonctions administratives ayant un lien avec ses buts et qui lui sont confiées par un Etat membre. Les dépenses de l’Organisation affectées à ces fonctions
+sont à la charge de l’Etat membre concerné.
 Art. 5
 
-Obligations particulières des États membres
+Obligations particulières des Etats membres
 
-§ 1 Les États membres conviennent d’adopter toutes mesures appropriées afin de
-faciliter et d’accélérer le trafic international ferroviaire. À cet effet, chaque État
+§ 1 Les Etats membres conviennent d’adopter toutes mesures appropriées afin de
+faciliter et d’accélérer le trafic international ferroviaire. A cet effet, chaque Etat
 membre s’engage, dans la mesure du possible, à:
 a)
 
@@ -412,9 +414,9 @@ c)
 
 simplifier les contrôles frontaliers.
 
-§ 2 Afin de faciliter et d’améliorer le trafic international ferroviaire, les États
+§ 2 Afin de faciliter et d’améliorer le trafic international ferroviaire, les Etats
 membres conviennent de prêter leur concours pour rechercher la plus grande uniformité possible dans les règlements, standards, procédures et méthodes d’organisation relatifs aux véhicules ferroviaires, au personnel ferroviaire, à l’infrastructure ferroviaire et aux services auxiliaires.
-§ 3 Les États membres conviennent de faciliter la conclusion d’accords entre gestionnaires d’infrastructure visant à optimiser le trafic international ferroviaire.
+§ 3 Les Etats membres conviennent de faciliter la conclusion d’accords entre gestionnaires d’infrastructure visant à optimiser le trafic international ferroviaire.
 Art. 6
 
 Règles uniformes
@@ -487,8 +489,8 @@ Droit national
 
 § 1 Dans l’interprétation et l’application de la Convention, il sera tenu compte de
 son caractère de droit international et de la nécessité de promouvoir l’uniformité.
-§ 2 À défaut de stipulations dans la Convention, le droit national est applicable.
-§ 3 On entend par droit national le droit de l’État où l’ayant droit fait valoir ses
+§ 2 A défaut de stipulations dans la Convention, le droit national est applicable.
+§ 3 On entend par droit national le droit de l’Etat où l’ayant droit fait valoir ses
 droits, y compris les règles relatives aux conflits de lois.
 Art. 94
 
@@ -496,12 +498,12 @@ Unité de compte
 
 § 1 L’unité de compte prévue par les Appendices est le Droit de tirage spécial tel
 que défini par le Fonds Monétaire International5.
-§ 2 La valeur, en Droit de tirage spécial, de la monnaie nationale d’un État membre
-qui est aussi Membre du Fonds Monétaire International est calculée selon la mé4
+
+4
 5
 
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
-pour la Suisse depuis le 1er déc. 2010 (RO 2011 5075).
+pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
 Voir RS 0.979.1
 
 9
@@ -510,30 +512,31 @@ Voir RS 0.979.1
 
 Chemin de fer
 
-thode appliquée par le Fonds Monétaire International pour ses propres opérations et
+§ 2 La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat membre
+qui est aussi Membre du Fonds Monétaire International est calculée selon la méthode appliquée par le Fonds Monétaire International pour ses propres opérations et
 transactions.
-§ 3 La valeur, en Droit de tirage spécial, de la monnaie nationale d’un État membre
+§ 3 La valeur, en Droit de tirage spécial, de la monnaie nationale d’un Etat membre
 qui n’est pas Membre du Fonds Monétaire International est calculée de la façon
-déterminée par cet État. Ce calcul doit exprimer en monnaie nationale une valeur
+déterminée par cet Etat. Ce calcul doit exprimer en monnaie nationale une valeur
 réelle aussi proche que possible de celle qui résulterait de l’application du par. 2.
 § 4 Chaque fois qu’un changement se produit dans leur méthode de calcul ou dans
-la valeur de leur monnaie nationale par rapport à l’unité de compte, les États communiquent au Secrétaire général leur méthode de calcul conformément au par. 3. Ce
-dernier notifie ces informations aux États membres.
+la valeur de leur monnaie nationale par rapport à l’unité de compte, les Etats communiquent au Secrétaire général leur méthode de calcul conformément au par. 3. Ce
+dernier notifie ces informations aux Etats membres.
 § 5 Un montant exprimé en unités de compte est converti dans la monnaie nationale
-de l’État du tribunal saisi. La conversion est effectuée conformément à la valeur de
+de l’Etat du tribunal saisi. La conversion est effectuée conformément à la valeur de
 la monnaie correspondante le jour de la décision judiciaire ou le jour convenu par les
 parties.
 Art. 10
 
 Dispositions complémentaires
 
-§ 1 Deux ou plusieurs États membres ou deux ou plusieurs transporteurs peuvent
+§ 1 Deux ou plusieurs Etats membres ou deux ou plusieurs transporteurs peuvent
 convenir de dispositions complémentaires pour l’exécution des Règles uniformes
 CIV et des Règles uniformes CIM sans toutefois pouvoir déroger à ces Règles uniformes.
 § 2 Les dispositions complémentaires visées au par. 1 sont mises en vigueur et
-publiées dans les formes prévues par les lois et prescriptions de chaque État. Les
-dispositions complémentaires des États et leur mise en vigueur sont communiquées
-au Secrétaire général de l’Organisation. Il notifie ces informations aux autres États
+publiées dans les formes prévues par les lois et prescriptions de chaque Etat. Les
+dispositions complémentaires des Etats et leur mise en vigueur sont communiquées
+au Secrétaire général de l’Organisation. Il notifie ces informations aux autres Etats
 membres.
 Art. 11
 
@@ -549,25 +552,25 @@ Exécution de jugements. Saisies
 § 1 Lorsque les jugements prononcés en vertu des dispositions de la Convention,
 contradictoirement ou par défaut, par le juge compétent, sont devenus exécutoires
 d’après les lois appliquées par ce juge, ils acquièrent force exécutoire dans chacun
-des autres États membres après l’accomplissement des formalités prescrites dans
-l’État où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise. Ces dispositions s’appliquent également aux transactions judiciaires.
+des autres Etats membres après l’accomplissement des formalités prescrites dans
+l’Etat où l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise. Ces dispositions s’appliquent également aux transactions judiciaires.
 § 2 Le par. 1 ne s’applique ni aux jugements qui ne sont exécutoires que provisoirement, ni aux condamnations à des dommages-intérêts qui seraient prononcées,
 en sus des dépens, contre un demandeur en raison du rejet de sa demande.
-§ 3 Les créances nées d’un transport soumis aux Règles uniformes CIV ou aux
-Règles uniformes CIM, au profit d’une entreprise de transport sur une autre entre10
+10
 
 0.742.403.12
 
 COTIF
 
-prise de transport qui ne relève pas du même État membre, ne peuvent être saisies
-qu’en vertu d’un jugement rendu par l’autorité judiciaire de l’État membre dont relève l’entreprise titulaire des créances à saisir.
+§ 3 Les créances nées d’un transport soumis aux Règles uniformes CIV ou aux
+Règles uniformes CIM, au profit d’une entreprise de transport sur une autre entreprise de transport qui ne relève pas du même Etat membre, ne peuvent être saisies
+qu’en vertu d’un jugement rendu par l’autorité judiciaire de l’Etat membre dont relève l’entreprise titulaire des créances à saisir.
 § 4 Les créances nées d’un contrat soumis aux Règles uniformes CUV ou aux
 Règles uniformes CUI ne peuvent être saisies qu’en vertu d’un jugement rendu par
-l’autorité judiciaire de l’État membre dont relève l’entreprise titulaire des créances à
+l’autorité judiciaire de l’Etat membre dont relève l’entreprise titulaire des créances à
 saisir.
 § 5 Les véhicules ferroviaires ne peuvent être saisis, sur un territoire autre que celui
-de l’État membre dans lequel le détenteur a son siège social, qu’en vertu d’un jugement rendu par l’autorité judiciaire de cet État. Le terme «détenteur» désigne celui
+de l’Etat membre dans lequel le détenteur a son siège social, qu’en vertu d’un jugement rendu par l’autorité judiciaire de cet Etat. Le terme «détenteur» désigne celui
 qui exploite économiquement, de manière durable, un véhicule ferroviaire en tant
 que moyen de transport, qu’il en soit propriétaire ou qu’il en ait le droit de disposition.
 
@@ -610,30 +613,31 @@ g)
 le Secrétaire général.
 
 § 2 L’Assemblée générale peut décider la création à titre temporaire d’autres commissions pour des tâches spécifiques.
-§ 3 Lors de la détermination du quorum à l’Assemblée générale et aux Commissions visées au par. 1, let. c) à f), les États membres qui n’ont pas le droit de vote
+§ 3 Lors de la détermination du quorum à l’Assemblée générale et aux Commissions visées au par. 1, let. c) à f), les Etats membres qui n’ont pas le droit de vote
 (art. 14, par. 5, art. 26, par. 7 ou art. 40, par. 4) ne sont pas pris en compte.
 § 4 La présidence à l’Assemblée générale, la présidence au Comité administratif
 ainsi que la fonction de Secrétaire général doivent, en principe, être attribuées à des
-ressortissants d’États membres différents.
+ressortissants d’Etats membres différents.
+
+11
+
+0.742.403.12
 Art. 14
+
+Chemin de fer
 
 Assemblée générale
 
-§ 1 L’Assemblée générale se compose de tous les États membres.
+§ 1 L’Assemblée générale se compose de tous les Etats membres.
 § 2 L’Assemblée générale:
 a)
 
 établit son règlement intérieur;
-11
-
-0.742.403.12
-
-Chemin de fer
 
 b)
 
 désigne les membres du Comité administratif ainsi qu’un membre suppléant
-pour chacun d’eux et élit l’État membre qui en assurera la Présidence
+pour chacun d’eux et élit l’Etat membre qui en assurera la Présidence
 (art. 15, par. 1 à 3);
 
 c)
@@ -642,13 +646,14 @@ c)
 
 d)
 
-émet des directives concernant l’activité du Comité administratif et du Secrétaire général;
+émet des directives concernant l’activité du Comité administratif et du
+Secrétaire général;
 
 e)
 
 fixe, par période de six ans, le montant maximal que peuvent atteindre les
-dépenses de l’Organisation durant chaque période budgétaire (art. 25); à défaut, elle émet, pour une période ne pouvant excéder six ans, des directives
-relatives à la limitation de ces dépenses;
+dépenses de l’Organisation durant chaque période budgétaire (art. 25); à
+défaut, elle émet, pour une période ne pouvant excéder six ans, des directives relatives à la limitation de ces dépenses;
 
 f)
 
@@ -670,13 +675,13 @@ pour des tâches spécifiques (art. 13, par. 2);
 
 j)
 
-examine si l’attitude d’un État doit être considérée comme une dénonciation
+examine si l’attitude d’un Etat doit être considérée comme une dénonciation
 tacite (art. 26, par. 7);
 
 k)
 
-décide de confier l’exécution de la vérification des comptes à un autre État
-membre que l’État de siège (art. 27, par. 1);
+décide de confier l’exécution de la vérification des comptes à un autre Etat
+membre que l’Etat de siège (art. 27, par. 1);
 
 l)
 
@@ -684,6 +689,9 @@ décide des propositions tendant à modifier la Convention (art. 33, par. 2
 et 3);
 
 m) décide des demandes d’adhésion qui lui sont soumises (art. 37, par. 4);
+
+12
+
 n)
 
 décide des conditions d’adhésion d’une organisation régionale d’intégration
@@ -695,39 +703,39 @@ décide des demandes d’association qui lui sont soumises (art. 39, par. 1);
 
 p)
 
-décide de la dissolution de l’Organisation et du transfert éventuel de ses attributions à une autre organisation intergouvernementale (art. 43);
+décide de la dissolution de l’Organisation et du transfert éventuel de ses
+attributions à une autre organisation intergouvernementale (art. 43);
 
 q)
 
 décide des autres questions inscrites à l’ordre du jour.
 
-§ 3 Le Secrétaire général convoque l’Assemblée générale une fois tous les trois ans
-ou à la demande soit d’un tiers des États membres soit du Comité administratif, ainsi
-que dans les cas visés à l’art. 33, par. 2 et 3 et à l’art. 37, par. 4. Il adresse aux États
-membres le projet de l’ordre du jour, au plus tard trois mois avant l’ouverture de la
-session, dans les conditions définies par le règlement intérieur visé au par. 2, let. a).
-§ 4 À l’Assemblée générale, le quorum (art. 13, par. 3) est atteint lorsque la majorité des États membres y sont représentés. Un État membre peut se faire représenter
-par un autre État membre; toutefois, un État ne peut représenter plus d’un autre État.
-§ 5 En cas de vote de l’Assemblée générale concernant des modifications des Appendices à la Convention, les États membres qui ont fait, conformément à l’art. 42,
-12
-
 0.742.403.12
 
 COTIF
 
+§ 3 Le Secrétaire général convoque l’Assemblée générale une fois tous les trois ans
+ou à la demande soit d’un tiers des Etats membres soit du Comité administratif, ainsi
+que dans les cas visés à l’art. 33, par. 2 et 3 et à l’art. 37, par. 4. Il adresse aux Etats
+membres le projet de l’ordre du jour, au plus tard trois mois avant l’ouverture de la
+session, dans les conditions définies par le règlement intérieur visé au par. 2, let. a).
+§ 4 A l’Assemblée générale, le quorum (art. 13, par. 3) est atteint lorsque la
+majorité des Etats membres y sont représentés. Un Etat membre peut se faire représenter par un autre Etat membre; toutefois, un Etat ne peut représenter plus d’un
+autre Etat.
+§ 5 En cas de vote de l’Assemblée générale concernant des modifications des Appendices à la Convention, les Etats membres qui ont fait, conformément à l’art. 42,
 par. 1, première phrase, une déclaration à l’Appendice concerné n’ont pas le droit de
 vote.
-§ 6 L’Assemblée générale prend ses décisions à la majorité des États membres
+§ 6 L’Assemblée générale prend ses décisions à la majorité des Etats membres
 représentés lors du vote sauf dans les cas du par. 2, let. e), f), g), h), l) et p) ainsi que
 dans le cas de l’art. 34, par. 6, pour lesquels la majorité des deux tiers est requise.
 Toutefois, dans le cas du par. 2, let. l) une majorité des deux tiers n’est requise que
 lorsqu’il s’agit des propositions tendant à modifier la Convention proprement dite, à
 l’exception des art. 9 et 27, par. 2 à 10, ainsi que le Protocole visé à l’art. 1, par. 4.
-§ 7 Sur invitation du Secrétaire général, lancée en accord avec la majorité des États
+§ 7 Sur invitation du Secrétaire général, lancée en accord avec la majorité des Etats
 membres,
 a)
 
-des États non membres de l’Organisation;
+des Etats non membres de l’Organisation;
 
 b)
 
@@ -739,9 +747,9 @@ Art. 15
 
 Comité administratif
 
-§ 1 Le Comité administratif se compose d’un tiers des États membres.
+§ 1 Le Comité administratif se compose d’un tiers des Etats membres.
 § 2 Les membres du Comité et un membre suppléant pour chacun d’eux ainsi que
-l’État membre qui préside sont désignés pour trois ans. La composition du Comité
+l’Etat membre qui préside sont désignés pour trois ans. La composition du Comité
 est déterminée pour chaque période, en tenant compte notamment d’une équitable
 répartition géographique. Un membre suppléant qui est devenu membre du Comité
 au cours d’une période, doit être désigné comme membre du Comité pour la période
@@ -751,8 +759,15 @@ d’absence d’un membre lors de deux sessions consécutives du Comité, sans q
 fasse représenter par un autre membre conformément au par. 6, le membre suppléant
 désigné par l’Assemblée générale exerce les fonctions de celui-ci pour le reste de la
 période.
-§ 4 Abstraction faite du cas visé au par. 3, aucun État membre ne peut faire partie
+§ 4 Abstraction faite du cas visé au par. 3, aucun Etat membre ne peut faire partie
 du Comité pendant plus de deux périodes consécutives et entières.
+
+13
+
+0.742.403.12
+
+Chemin de fer
+
 § 5 Le Comité
 a)
 
@@ -779,24 +794,19 @@ f)
 
 approuve le programme de travail, le budget, le rapport de gestion et les
 comptes de l’Organisation;
-13
-
-0.742.403.12
-
-Chemin de fer
 
 g)
 
 fixe, sur la base des comptes approuvés, les contributions définitives dues
-par les États membres conformément à l’art. 26 pour les deux années civiles
-écoulées, ainsi que le montant de l’avance de trésorerie dû par les États
+par les Etats membres conformément à l’art. 26 pour les deux années civiles
+écoulées, ainsi que le montant de l’avance de trésorerie dû par les Etats
 membres conformément à l’art. 26, par. 5, pour l’année en cours et pour
 l’année civile suivante;
 
 h)
 
-détermine les attributions de l’Organisation qui concernent tous les États
-membres ou seulement quelques-uns des États membres ainsi que les dépenses à supporter, en conséquence, par ces États membres (art. 26, par. 4);
+détermine les attributions de l’Organisation qui concernent tous les Etats
+membres ou seulement quelques-uns des Etats membres ainsi que les dépenses à supporter, en conséquence, par ces Etats membres (art. 26, par. 4);
 
 i)
 
@@ -810,17 +820,20 @@ donne des directives spéciales concernant la vérification des comptes
 k)
 
 approuve la prise en charge de fonctions administratives par l’Organisation
-(art. 4, par. 3) et fixe les contributions spécifiques dues par l’État membre
+(art. 4, par. 3) et fixe les contributions spécifiques dues par l’Etat membre
 concerné;
 
 l)
 
-communique aux États membres le rapport de gestion, le relevé des comptes
+communique aux Etats membres le rapport de gestion, le relevé des comptes
 ainsi que ses décisions et recommandations;
 
-m) établit et communique aux États membres, en vue de l’Assemblée générale
+m) établit et communique aux Etats membres, en vue de l’Assemblée générale
 chargée de déterminer sa composition, au plus tard deux mois avant
 l’ouverture de la session, un rapport sur son activité ainsi que des propositions relatives à son renouvellement (art. 14, par. 2, let. b));
+
+14
+
 n)
 
 contrôle la gestion du Secrétaire général;
@@ -834,11 +847,16 @@ autres organes; à cet effet, le Comité peut prendre toutes les mesures propres
 p)
 
 donne des avis motivés sur les questions qui peuvent intéresser l’activité de
-l’Organisation et qui lui sont soumises par un État membre ou par le Secrétaire général;
+l’Organisation et qui lui sont soumises par un Etat membre ou par le Secrétaire général;
+
+COTIF
+
+0.742.403.12
 
 q)
 
-tranche les différends entre un État membre et le Secrétaire général au regard de sa fonction comme dépositaire (art. 36, par. 2);
+tranche les différends entre un Etat membre et le Secrétaire général au
+regard de sa fonction comme dépositaire (art. 36, par. 2);
 
 r)
 
@@ -850,18 +868,12 @@ membre ne peut représenter plus d’un autre membre.
 § 7 Le Comité prend ses décisions à la majorité des membres représentés lors du
 vote.
 § 8 Sauf décision contraire, le Comité se réunit au siège de l’Organisation. Les
-procès-verbaux des sessions sont envoyés à tous les États membres.
+procès-verbaux des sessions sont envoyés à tous les Etats membres.
 § 9 Le président du Comité:
 a)
 
-14
-
 convoque le Comité au moins une fois par an ainsi qu’à la demande soit de
 quatre de ses membres, soit du Secrétaire général;
-
-0.742.403.12
-
-COTIF
 
 b)
 
@@ -869,7 +881,8 @@ adresse aux membres du Comité le projet de l’ordre du jour;
 
 c)
 
-traite, dans les limites et conditions définies au règlement intérieur du Comité, des questions urgentes soulevées dans l’intervalle des sessions;
+traite, dans les limites et conditions définies au règlement intérieur du
+Comité, des questions urgentes soulevées dans l’intervalle des sessions;
 
 d)
 
@@ -881,35 +894,41 @@ Art. 16
 Commissions
 
 § 1 Les Commissions visées à l’art. 13, par. 1, let. c) à f) et par. 2 se composent en
-principe de tous les États membres. Lorsque la Commission de révision, la Commission d’experts du RID ou la Commission d’experts techniques délibèrent et décident, dans le cadre de leurs compétences, des modifications des Appendices à la
-Convention, les États membres qui ont fait, conformément à l’art. 42, par. 1, première phrase, une déclaration portant sur les Appendices concernés ne sont pas
+principe de tous les Etats membres. Lorsque la Commission de révision, la Commission d’experts du RID ou la Commission d’experts techniques délibèrent et décident, dans le cadre de leurs compétences, des modifications des Appendices à la
+Convention, les Etats membres qui ont fait, conformément à l’art. 42, par. 1, première phrase, une déclaration portant sur les Appendices concernés ne sont pas
 membres de la Commission y relative.
 § 2 Le Secrétaire général convoque les Commissions soit de sa propre initiative, soit
-à la demande de cinq États membres, soit à la demande du Comité administratif. Le
-Secrétaire général adresse le projet d’ordre du jour aux États membres au plus tard
+à la demande de cinq Etats membres, soit à la demande du Comité administratif. Le
+Secrétaire général adresse le projet d’ordre du jour aux Etats membres au plus tard
 deux mois avant l’ouverture de la session.
-§ 3 Un État membre peut se faire représenter par un autre État membre; toutefois,
-un État ne peut représenter plus de deux autres États.
-§ 4 Chaque État membre représenté a droit à une voix. Une proposition est adoptée
+§ 3 Un Etat membre peut se faire représenter par un autre Etat membre; toutefois,
+un Etat ne peut représenter plus de deux autres Etats.
+§ 4 Chaque Etat membre représenté a droit à une voix. Une proposition est adoptée
 si le nombre de voix positives est:
 a)
 
-au moins égal au tiers du nombre des États membres représentés lors du
-vote, et
+au moins égal au tiers du nombre des Etats membres représentés lors du
+vote; et
 
 b)
 
 supérieur au nombre des voix négatives.
 
-§ 5 Sur invitation du Secrétaire général, lancée en accord avec la majorité des États
+15
+
+0.742.403.12
+
+Chemin de fer
+
+§ 5 Sur invitation du Secrétaire général, lancée en accord avec la majorité des Etats
 membres,
 a)
 
-des États non membres de l’Organisation;
+des Etats non membres de l’Organisation;
 
 b)
 
-des États membres qui ne sont cependant pas membres des Commissions
+des Etats membres qui ne sont cependant pas membres des Commissions
 concernées;
 
 c)
@@ -923,15 +942,8 @@ un président et un ou plusieurs vice-présidents.
 § 7 Les délibérations ont lieu dans les langues de travail. Les exposés faits en
 séance dans l’une des langues de travail sont traduits en substance dans les autres
 langues de travail, les propositions et les décisions sont traduites intégralement.
-
-15
-
-0.742.403.12
-
-Chemin de fer
-
 § 8 Les procès-verbaux résument les délibérations. Les propositions et les décisions
-sont reproduites intégralement. En ce qui concerne les décisions, seul le texte français fait foi. Les procès-verbaux sont transmis à tous les États membres.
+sont reproduites intégralement. En ce qui concerne les décisions, seul le texte français fait foi. Les procès-verbaux sont transmis à tous les Etats membres.
 § 9 Les Commissions peuvent créer des groupes de travail chargés de traiter des
 questions déterminées.
 § 10 Les Commissions se dotent d’un règlement intérieur.
@@ -950,15 +962,22 @@ b)
 examine les propositions à soumettre pour décision, conformément à
 l’art. 33, par. 2, à l’Assemblée générale.
 
-§ 2 À la Commission de révision, le quorum (art. 13, par. 3) est atteint lorsque la
-majorité des États membres y sont représentés.
+§ 2 A la Commission de révision, le quorum (art. 13, par. 3) est atteint lorsque la
+majorité des Etats membres y sont représentés.
 Art. 18
 
 Commission d’experts du RID
 
 § 1 La Commission d’experts du RID décide, conformément à l’art. 33, par. 5, des
 propositions tendant à modifier la Convention.
-§ 2 À la Commission d’experts du RID, le quorum (art. 13, par. 3) est atteint lorsqu’un tiers des États membres y sont représentés.
+§ 2 A la Commission d’experts du RID, le quorum (art. 13, par. 3) est atteint lorsqu’un tiers des Etats membres y sont représentés.
+
+16
+
+0.742.403.12
+
+COTIF
+
 Art. 19
 
 Commission de la facilitation ferroviaire
@@ -974,16 +993,13 @@ b)
 recommande des standards, des méthodes, des procédures et des pratiques
 relatifs à la facilitation ferroviaire.
 
-§ 2 À la Commission de la facilitation ferroviaire, le quorum (art. 13, par. 3) est
-atteint lorsqu’un tiers des États membres y sont représentés.
+§ 2 A la Commission de la facilitation ferroviaire, le quorum (art. 13, par. 3) est
+atteint lorsqu’un tiers des Etats membres y sont représentés.
 Art. 20
 
 Commission d’experts techniques
 
 § 1 La Commission d’experts techniques
-
-16
-
 a)
 
 décide, conformément à l’art. 5 des Règles uniformes APTU, de la validation d’une norme technique relative au matériel ferroviaire destiné à être utilisé en trafic international;
@@ -993,14 +1009,11 @@ b)
 décide, conformément à l’art. 6 des Règles uniformes APTU, de l’adoption
 d’une prescription technique uniforme relative à la construction, à l’exploitation, à la maintenance ou à une procédure concernant le matériel ferroviaire destiné à être utilisé en trafic international;
 
-0.742.403.12
-
-COTIF
-
 c)
 
 veille à l’application des normes techniques et des prescriptions techniques
-uniformes relatives au matériel ferroviaire destiné à être utilisé en trafic international ferroviaire et examine leur développement en vue de leur validation ou adoption conformément aux procédures prévues aux art. 5 et 6 des
+uniformes relatives au matériel ferroviaire destiné à être utilisé en trafic
+international ferroviaire et examine leur développement en vue de leur validation ou adoption conformément aux procédures prévues aux art. 5 et 6 des
 Règles uniformes APTU;
 
 d)
@@ -1013,17 +1026,23 @@ e)
 traite de toutes les autres affaires qui lui sont attribuées conformément aux
 Règles uniformes APTU et aux Règles uniformes ATMF.
 
-§ 2 À la Commission d’experts techniques, le quorum (art. 13, par. 3) est atteint
-lorsque la moitié des États membres au sens de l’art. 16, par. 1, y sont représentés.
+§ 2 A la Commission d’experts techniques, le quorum (art. 13, par. 3) est atteint
+lorsque la moitié des Etats membres au sens de l’art. 16, par. 1, y sont représentés.
 Lors de la prise de décisions concernant des dispositions des Annexes des Règles
-uniformes APTU, les États membres qui ont formulé une objection, conformément à
+uniformes APTU, les Etats membres qui ont formulé une objection, conformément à
 l’art. 35, par. 4, à l’égard des dispositions concernées ou ont fait une déclaration,
 conformément à l’art. 9, par. 1, des Règles uniformes APTU, n’ont pas le droit de
 vote.
 § 3 La Commission d’experts techniques peut, soit valider des normes techniques
 ou adopter des prescriptions techniques uniformes, soit refuser de les valider ou de
 les adopter; elle ne peut en aucun cas les modifier.
+
+17
+
+0.742.403.12
 Art. 21
+
+Chemin de fer
 
 Secrétaire général
 
@@ -1041,7 +1060,7 @@ représenter l’Organisation vers l’extérieur;
 
 c)
 
-communiquer les décisions prises par l’Assemblée générale et par les Commissions aux États membres (art. 34, par. 1, art. 35, par. 1);
+communiquer les décisions prises par l’Assemblée générale et par les Commissions aux Etats membres (art. 34, par. 1, art. 35, par. 1);
 
 d)
 
@@ -1049,7 +1068,7 @@ exécuter les tâches qui lui sont confiées par les autres organes de l’Organ
 
 e)
 
-instruire les propositions des États membres tendant à modifier la Convention en ayant recours, le cas échéant, à l’assistance d’experts;
+instruire les propositions des Etats membres tendant à modifier la Convention en ayant recours, le cas échéant, à l’assistance d’experts;
 
 f)
 
@@ -1058,7 +1077,7 @@ par. 2);
 
 g)
 
-adresser, en temps opportun, aux États membres les documents nécessaires
+adresser, en temps opportun, aux Etats membres les documents nécessaires
 aux sessions des divers organes;
 
 h)
@@ -1070,11 +1089,6 @@ de l’Organisation et les soumettre pour approbation au Comité administratif
 i)
 
 gérer les finances de l’Organisation dans le cadre du budget approuvé;
-17
-
-0.742.403.12
-
-Chemin de fer
 
 j)
 
@@ -1088,16 +1102,16 @@ l)
 
 assumer les fonctions qui lui sont attribuées par le Titre V;
 
-m) recevoir les communications faites par les États membres, les organisations
+m) recevoir les communications faites par les Etats membres, les organisations
 et associations internationales visées à l’art. 16, par. 5 et par les entreprises
-(transporteurs, gestionnaires d’infrastructure, etc.) participant au trafic international ferroviaire et les notifier, s’il y a lieu, aux autres États membres, organisations et associations internationales ainsi qu’aux entreprises;
+(transporteurs, gestionnaires d’infrastructure, etc.) participant au trafic international ferroviaire et les notifier, s’il y a lieu, aux autres Etats membres, organisations et associations internationales ainsi qu’aux entreprises;
 n)
 
 exercer la direction du personnel de l’Organisation;
 
 o)
 
-informer, en temps utile, les États membres de toute vacance relative aux
+informer, en temps utile, les Etats membres de toute vacance relative aux
 postes de l’Organisation;
 
 p)
@@ -1106,6 +1120,13 @@ tenir à jour et publier les listes des lignes visées à l’art. 24.
 
 § 4 Le Secrétaire général peut présenter de sa propre initiative des propositions
 tendant à modifier la Convention.
+
+18
+
+0.742.403.12
+
+COTIF
+
 Art. 22
 
 Personnel de l’Organisation
@@ -1135,32 +1156,33 @@ b)
 
 la liste des lignes maritimes et de navigation intérieure CIM.
 
-§ 2 Les lignes ferroviaires d’un État membre ayant émis une réserve conformément
+§ 2 Les lignes ferroviaires d’un Etat membre ayant émis une réserve conformément
 à l’art. 1, par. 6 des Règles uniformes CIV ou conformément à l’art. 1, par. 6 des
 Règles uniformes CIM sont inscrites sur deux listes conformément à cette réserve:
 a)
-18
 
 la liste des lignes ferroviaires CIV;
-
-0.742.403.12
-
-COTIF
 
 b)
 
 la liste des lignes ferroviaires CIM.
 
-§ 3 Les États membres adressent au Secrétaire général leurs communications concernant l’inscription ou la radiation de lignes visées aux par. 1 et 2. Les lignes maritimes et de navigation intérieure visées au par. 1, dans la mesure où elles relient des
-États membres, ne sont inscrites qu’après accord de ces États; pour la radiation
-d’une telle ligne, la communication d’un seul de ces États suffit.
+§ 3 Les Etats membres adressent au Secrétaire général leurs communications concernant l’inscription ou la radiation de lignes visées aux par. 1 et 2. Les lignes maritimes et de navigation intérieure visées au par. 1, dans la mesure où elles relient des
+Etats membres, ne sont inscrites qu’après accord de ces Etats; pour la radiation
+d’une telle ligne, la communication d’un seul de ces Etats suffit.
 § 4 Le Secrétaire général notifie l’inscription ou la radiation d’une ligne à tous les
-États membres.
+Etats membres.
 § 5 Les transports sur les lignes maritimes et de navigation intérieure visées au par.
 1 et les transports sur les lignes ferroviaires visées au par. 2 sont soumis aux dispositions de la Convention à l’expiration d’un mois à compter de la date de la notification de l’inscription par le Secrétaire général. Une telle ligne cesse d’être soumise
 aux dispositions de la Convention à l’expiration de trois mois à compter de la date
 de la notification de la radiation par le Secrétaire général, sauf en ce qui concerne les
 transports en cours, qui doivent être achevés.
+
+19
+
+0.742.403.12
+
+Chemin de fer
 
 Titre IV
 
@@ -1180,87 +1202,96 @@ Art. 26
 Financement des dépenses
 
 § 1 Sous réserve des par. 2 à 4, les dépenses de l’Organisation, non couvertes par
-d’autres recettes, sont supportées par les États membres pour deux cinquièmes sur la
+d’autres recettes, sont supportées par les Etats membres pour deux cinquièmes sur la
 base de la clef de répartition des contributions du système des Nations Unies, et pour
 trois cinquièmes proportionnellement à la longueur totale des infrastructures ferroviaires ainsi que des lignes maritimes et de navigation intérieure inscrites conformément à l’art. 24, par. 1. Toutefois, les lignes maritimes et de navigation intérieure
 ne sont comptées que pour la moitié de leurs longueurs.
-§ 2 Lorsqu’un État membre a émis une réserve conformément à l’art. 1, par. 6 des
+§ 2 Lorsqu’un Etat membre a émis une réserve conformément à l’art. 1, par. 6 des
 Règles uniformes CIV ou conformément à l’art. 1, par. 6 des Règles uniformes CIM,
 la formule de contribution visée au par. 1 s’applique comme suit:
 a)
 
 au lieu de la longueur totale des infrastructures ferroviaires sur le territoire
-de cet État membre n’est prise en compte que la longueur des lignes ferroviaires inscrites conformément à l’art. 24, par. 2;
+de cet Etat membre n’est prise en compte que la longueur des lignes ferroviaires inscrites conformément à l’art. 24, par. 2;
 
-19
-
-0.742.403.12
 b)
-
-Chemin de fer
 
 la part de la contribution selon le système des Nations Unies est calculée au
 prorata de la longueur des lignes inscrites conformément à l’art. 24, par. 1 et
-2 par rapport à la longueur totale des infrastructures ferroviaires sur le territoire de cet État membre et celle des lignes inscrites conformément à
+2 par rapport à la longueur totale des infrastructures ferroviaires sur le territoire de cet Etat membre et celle des lignes inscrites conformément à
 l’art. 24, par. 1; elle ne peut en aucun cas être inférieure à 0,01 %.
 
-§ 3 Chaque État membre supporte au moins 0,25 % et au plus 15 % des contributions.
+§ 3 Chaque Etat membre supporte au moins 0,25 % et au plus 15 % des contributions.
 § 4 Le Comité administratif détermine les attributions de l’Organisation qui concernent:
 a)
 
-tous les États membres d’une manière égale et les dépenses qui sont supportées par tous les États membres selon la formule visée au par. 1;
+tous les Etats membres d’une manière égale et les dépenses qui sont supportées par tous les Etats membres selon la formule visée au par. 1;
 
 b)
 
-seulement quelques-uns des États membres et les dépenses qui sont supportées par ces États membres selon la même formule.
+seulement quelques-uns des Etats membres et les dépenses qui sont supportées par ces Etats membres selon la même formule.
 
 Le par. 3 s’applique par analogie. Ces dispositions ne portent pas atteinte à l’art. 4,
 par. 3.
-§ 5 Les contributions des États membres aux dépenses de l’Organisation sont dues,
-sous forme d’avance de trésorerie payable en deux acomptes au plus tard jusqu’au
-31 octobre de chacune des deux années que couvre le budget. L’avance de trésorerie
-est fixée sur la base des contributions des deux années précédentes définitivement
-dues.
-§ 6 Lors de l’envoi aux États membres du rapport de gestion et du relevé des
-comptes, le Secrétaire général communique le montant définitif de la contribution
-des deux années civiles écoulées ainsi que le montant pour l’avance de trésorerie
-pour les deux années civiles à venir.
-§ 7 Après le 31 décembre de l’année de la communication du Secrétaire général
-conformément au par. 6, les sommes dues pour les deux années civiles écoulées
-portent intérêt à raison de cinq pour cent l’an. Si, un an après cette date, un État
-membre n’a pas payé sa part contributive, son droit de vote est suspendu jusqu’à ce
-qu’il ait satisfait à l’obligation de paiement. À l’expiration d’un délai supplémentaire
-de deux ans, l’Assemblée générale examine si l’attitude de cet État doit être considérée comme une dénonciation tacite de la Convention, en fixant, le cas échéant, la
-date d’effet.
-§ 8 Les contributions échues restent dues dans les cas de dénonciation en vertu du
-par. 7 ou de l’art. 41 ainsi que dans les cas de suspension du droit de vote visé à
-l’art. 40, par. 4, let. b).
-§ 9 Les montants non recouvrés sont couverts par des ressources de l’Organisation.
-§ 10 L’État membre qui a dénoncé la Convention peut devenir à nouveau État
-membre par adhésion, sous réserve qu’il ait payé les sommes dont il est débiteur.
-§ 11 L’Organisation perçoit une rémunération pour couvrir les frais particuliers
-résultant des activités prévues à l’art. 21, par. 3, let. j) à l). Dans les cas prévus à
-l’art. 21, par. 3, let. j) et k), cette rémunération est fixée par le Comité administratif,
-sur proposition du Secrétaire général; dans le cas prévu à l’art. 21, par. 3, let. l),
-l’art. 31, par. 3, est applicable.
+
 20
 
 0.742.403.12
 
 COTIF
 
+§ 5 Les contributions des Etats membres aux dépenses de l’Organisation sont dues,
+sous forme d’avance de trésorerie payable en deux acomptes au plus tard jusqu’au
+31 octobre de chacune des deux années que couvre le budget. L’avance de trésorerie
+est fixée sur la base des contributions des deux années précédentes définitivement
+dues.
+§ 6 Lors de l’envoi aux Etats membres du rapport de gestion et du relevé des
+comptes, le Secrétaire général communique le montant définitif de la contribution
+des deux années civiles écoulées ainsi que le montant pour l’avance de trésorerie
+pour les deux années civiles à venir.
+§ 7 Après le 31 décembre de l’année de la communication du Secrétaire général
+conformément au par. 6, les sommes dues pour les deux années civiles écoulées
+portent intérêt à raison de cinq pour cent l’an. Si, un an après cette date, un Etat
+membre n’a pas payé sa part contributive, son droit de vote est suspendu jusqu’à ce
+qu’il ait satisfait à l’obligation de paiement. A l’expiration d’un délai supplémentaire
+de deux ans, l’Assemblée générale examine si l’attitude de cet Etat doit être considérée comme une dénonciation tacite de la Convention, en fixant, le cas échéant, la
+date d’effet.
+§ 8 Les contributions échues restent dues dans les cas de dénonciation en vertu du
+par. 7 ou de l’art. 41 ainsi que dans les cas de suspension du droit de vote visé à
+l’art. 40, par. 4, let. b).
+§ 9 Les montants non recouvrés sont couverts par des ressources de l’Organisation.
+§ 10 L’Etat membre qui a dénoncé la Convention peut devenir à nouveau Etat
+membre par adhésion, sous réserve qu’il ait payé les sommes dont il est débiteur.
+§ 11 L’Organisation perçoit une rémunération pour couvrir les frais particuliers
+résultant des activités prévues à l’art. 21, par. 3, let. j) à l). Dans les cas prévus à
+l’art. 21, par. 3, let. j) et k), cette rémunération est fixée par le Comité administratif,
+sur proposition du Secrétaire général; dans le cas prévu à l’art. 21, par. 3, let. l),
+l’art. 31, par. 3, est applicable.
 Art. 276
 
 Vérification des comptes
 
-§ 1 Sauf décision contraire de l’Assemblée générale prise en vertu de l’art. 14,
-par. 2, let. k), la vérification des comptes est effectuée par l’État de siège selon les
-règles du présent article et, sous réserve de toutes directives spéciales du Comité
-administratif, en conformité avec le règlement concernant les finances et la comptabilité de l’Organisation (art. 15, par. 5, let. e).
+§ 1 Sauf décision contraire de l’Assemblée générale prise en vertu de l’art. 14, §2,
+let. k), la vérification des comptes est effectuée par l’Etat de siège selon les règles du
+présent article et, sous réserve de toutes directives spéciales du Comité administratif,
+en conformité avec le règlement concernant les finances et la comptabilité de
+l’Organisation (art. 15, §5, let. e).
 § 2 Le Vérificateur a librement accès, à tout moment, à tous les livres, écritures,
 documents comptables et autres informations dont il estime avoir besoin.
 § 3 Le Vérificateur communique au Comité administratif et au Secrétaire général
-les constatations faites lors de la vérification. Il peut, en outre, présenter tout commentaire qu’il juge approprié au sujet du rapport financier du Secrétaire général.
+les constatations faites lors de la vérification. Il peut, en outre, présenter tout
+commentaire qu’il juge approprié au sujet du rapport financier du Secrétaire général.
+6
+
+Nouvelle teneur selon la D de la Commission de révision du 26 juin 2014, en vigueur
+pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+
+21
+
+0.742.403.12
+
+Chemin de fer
+
 § 4 Le mandat de vérification des comptes est défini dans le règlement concernant
 les finances et la comptabilité et par le mandat additionnel annexé à ce dernier.
 
@@ -1272,8 +1303,8 @@ Art. 28
 
 Compétence
 
-§ 1 Les litiges entre États membres, nés de l’interprétation ou de l’application de la
-Convention ainsi que les litiges entre États membres et l’Organisation, nés de
+§ 1 Les litiges entre Etats membres, nés de l’interprétation ou de l’application de la
+Convention ainsi que les litiges entre Etats membres et l’Organisation, nés de
 l’interprétation ou de l’application du Protocole sur les privilèges et immunités peuvent, à la demande d’une des parties, être soumis à un tribunal arbitral. Les parties
 déterminent librement la composition du tribunal arbitral et la procédure arbitrale.
 § 2 Les autres litiges nés de l’interprétation ou de l’application de la Convention et
@@ -1281,11 +1312,11 @@ des autres conventions élaborées par l’Organisation conformément à l’art
 s’ils n’ont pas été réglés à l’amiable ou soumis à la décision des tribunaux ordinaires, peuvent, par accord entre les parties intéressées, être soumis à un tribunal
 arbitral. Les art. 29 à 32 s’appliquent pour la composition du tribunal arbitral et la
 procédure arbitrale.
-§ 3 Chaque État peut, lorsqu’il adresse une demande d’adhésion à la Convention, se
+§ 3 Chaque Etat peut, lorsqu’il adresse une demande d’adhésion à la Convention, se
 réserver le droit de ne pas appliquer tout ou partie des par. 1 et 2.
-§ 4 L’État qui a émis une réserve en vertu du par. 3 peut y renoncer, à tout moment,
+§ 4 L’Etat qui a émis une réserve en vertu du par. 3 peut y renoncer, à tout moment,
 en informant le dépositaire. Cette renonciation prend effet un mois après la date à
-laquelle le dépositaire en donne connaissance aux États membres.
+laquelle le dépositaire en donne connaissance aux Etats membres.
 Art. 29
 
 Compromis. Greffe
@@ -1293,18 +1324,7 @@ Compromis. Greffe
 Les parties concluent un compromis spécifiant en particulier:
 a)
 
-6
-
 l’objet du différend;
-
-Nouvelle teneur selon la D de la Commission de révision des 25/26 juin 2014, en vigueur
-pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
-
-21
-
-0.742.403.12
-
-Chemin de fer
 
 b)
 
@@ -1322,13 +1342,19 @@ Art. 30
 Arbitres
 
 § 1 Une liste d’arbitres est établie et tenue à jour par le Secrétaire général. Chaque
-État membre peut faire inscrire sur la liste d’arbitres deux de ses ressortissants.
+Etat membre peut faire inscrire sur la liste d’arbitres deux de ses ressortissants.
 § 2 Le tribunal arbitral se compose d’un, de trois ou de cinq arbitres, conformément
 au compromis. Les arbitres sont choisis parmi les personnes figurant sur la liste
 visée au par. 1. Toutefois, si le compromis prévoit cinq arbitres, chacune des parties
 peut choisir un arbitre en dehors de la liste. Si le compromis prévoit un arbitre
 unique, celui-ci est choisi d’un commun accord par les parties. Si le compromis
 prévoit trois ou cinq arbitres, chacune des parties choisit un ou deux arbitres, selon
+22
+
+0.742.403.12
+
+COTIF
+
 le cas; ceux-ci désignent d’un commun accord le troisième ou le cinquième arbitre,
 qui préside le tribunal arbitral. En cas de désaccord entre les parties sur la désignation de l’arbitre unique ou entre les arbitres choisis sur celle du troisième ou du cinquième arbitre, cette désignation est faite par le Secrétaire général.
 § 3 L’arbitre unique, le troisième ou le cinquième arbitre doit être d’une nationalité
@@ -1364,20 +1390,13 @@ définitive.
 § 2 Les honoraires des arbitres sont fixés par le Secrétaire général.
 § 3 La sentence arbitrale fixe les frais et dépens et décide de leur répartition entre
 les parties, ainsi que celle des honoraires des arbitres.
-
-22
-
-0.742.403.12
-
-COTIF
-
 Art. 32
 
 Prescription. Force exécutoire
 
 § 1 La mise en oeuvre de la procédure arbitrale a, quant à l’interruption de la prescription, le même effet que celui prévu par le droit matériel applicable pour l’introduction de l’action devant le juge ordinaire.
-§ 2 La sentence du tribunal arbitral acquiert force exécutoire dans chacun des États
-membres après l’accomplissement des formalités prescrites dans l’État où
+§ 2 La sentence du tribunal arbitral acquiert force exécutoire dans chacun des Etats
+membres après l’accomplissement des formalités prescrites dans l’Etat où
 l’exécution doit avoir lieu. La révision du fond de l’affaire n’est pas admise.
 
 Titre VI
@@ -1388,9 +1407,15 @@ Art. 33
 
 Compétence
 
-§ 1 Le Secrétaire général porte immédiatement à la connaissance des États membres
+§ 1 Le Secrétaire général porte immédiatement à la connaissance des Etats membres
 les propositions tendant à modifier la Convention qui lui ont été adressées par les
-États membres ou qu’il a lui-même élaborées.
+Etats membres ou qu’il a lui-même élaborées.
+23
+
+0.742.403.12
+
+Chemin de fer
+
 § 2 L’Assemblée générale décide des propositions tendant à modifier la Convention
 pour autant que les par. 4 à 6 ne prévoient pas une autre compétence.
 § 3 Saisie d’une proposition de modification, l’Assemblée générale peut décider, à
@@ -1433,95 +1458,96 @@ g)
 
 règles uniformes ATMF, à l’exception des art. 1, 3 et 9.
 
-Lorsque des propositions de modification sont soumises à la Commission de révision conformément aux let. a) à g), un tiers des États représentés dans la Commis-
-
-23
-
-0.742.403.12
-
-Chemin de fer
-
-sion peut exiger que ces propositions soient soumises à l’Assemblée générale pour
+Lorsque des propositions de modification sont soumises à la Commission de révision conformément aux let. a) à g), un tiers des Etats représentés dans la Commission peut exiger que ces propositions soient soumises à l’Assemblée générale pour
 décision.
 § 5 La Commission d’experts du RID décide des propositions tendant à modifier le
 Règlement concernant le transport international ferroviaire des marchandises dangereuses (RID). Lorsque de telles propositions sont soumises à la Commission
-d’experts du RID, un tiers des États représentés dans la Commission peut exiger que
+d’experts du RID, un tiers des Etats représentés dans la Commission peut exiger que
 ces propositions soient soumises à l’Assemblée générale pour décision.
 § 6 La Commission d’experts techniques décide des propositions tendant à modifier
-les Annexes des Règles uniformes APTU. Lorsque de telles propositions sont soumises à la Commission d’experts techniques, un tiers des États représentés dans la
-Commission peut exiger que ces propositions soient soumises à l’Assemblée générale pour décision.
+les Annexes des Règles uniformes APTU. Lorsque de telles propositions sont soumises à la Commission d’experts techniques, un tiers des Etats représentés dans la
+Commission peut exiger que ces propositions soient soumises à l’Assemblée
+générale pour décision.
 Art. 34
 
 Décisions de l’Assemblée générale
 
 § 1 Les modifications de la Convention décidées par l’Assemblée générale sont
-notifiées par le Secrétaire général aux États membres.
-§ 2 Les modifications de la Convention proprement dite, décidées par l’Assem-blée
-générale, entrent en vigueur, douze mois après leur approbation par les deux tiers
-des États membres, pour tous les États membres à l’exception de ceux qui, avant
-leur entrée en vigueur, ont fait une déclaration aux termes de laquelle ils
-n’approuvent pas lesdites modifications.
-§ 3 Les modifications des Appendices à la Convention, décidées par l’Assemblée
-générale, entrent en vigueur, douze mois après leur approbation par la moitié des
-États n’ayant pas fait une déclaration conformément à l’art. 42, par. 1, première
-phrase, pour tous les États membres à l’exception de ceux qui, avant leur entrée en
-vigueur, ont fait une déclaration aux termes de laquelle ils n’approuvent pas lesdites
-modifications et de ceux qui ont fait une déclaration conformément à l’art. 42, par.
-1, première phrase.
-§ 4 Les États membres adressent, au Secrétaire général, leurs notifications concernant l’approbation des modifications de la Convention décidées par l’Assemblée
-générale ainsi que leurs déclarations aux termes desquelles ils n’approuvent pas ces
-modifications. Le Secrétaire général en informe les autres États membres.
-§ 5 Le délai visé aux par. 2 et 3 court à compter du jour de la notification du Secrétaire général que les conditions pour l’entrée en vigueur des modifications sont
-remplies.
-§ 6 L’Assemblée générale peut spécifier, au moment de l’adoption d’une modification que celle-ci est d’une portée telle que tout État membre qui aura fait une
-déclaration visée au par. 2 ou au par. 3 et qui n’aura pas approuvé la modification
-dans le délai de dix-huit mois à dater de son entrée en vigueur cessera, à l’expiration
-de ce délai, d’être État membre de l’Organisation.
-§ 7 Lorsque les décisions de l’Assemblée générale concernent les Appendices à la
-Convention, l’application de l’Appendice concerné est suspendue, dans son intégralité, dès l’entrée en vigueur des décisions, pour le trafic avec et entre les États
+notifiées par le Secrétaire général aux Etats membres.
+
 24
 
 0.742.403.12
 
 COTIF
 
+§ 2 Les modifications de la Convention proprement dite, décidées par l’Assem-blée
+générale, entrent en vigueur, douze mois après leur approbation par les deux tiers
+des Etats membres, pour tous les Etats membres à l’exception de ceux qui, avant
+leur entrée en vigueur, ont fait une déclaration aux termes de laquelle ils
+n’approuvent pas lesdites modifications.
+§ 3 Les modifications des Appendices à la Convention, décidées par l’Assemblée
+générale, entrent en vigueur, douze mois après leur approbation par la moitié des
+Etats n’ayant pas fait une déclaration conformément à l’art. 42, par. 1, première
+phrase, pour tous les Etats membres à l’exception de ceux qui, avant leur entrée en
+vigueur, ont fait une déclaration aux termes de laquelle ils n’approuvent pas lesdites
+modifications et de ceux qui ont fait une déclaration conformément à l’art. 42, par.
+1, première phrase.
+§ 4 Les Etats membres adressent, au Secrétaire général, leurs notifications concernant l’approbation des modifications de la Convention décidées par l’Assemblée
+générale ainsi que leurs déclarations aux termes desquelles ils n’approuvent pas ces
+modifications. Le Secrétaire général en informe les autres Etats membres.
+§ 5 Le délai visé aux par. 2 et 3 court à compter du jour de la notification du
+Secrétaire général que les conditions pour l’entrée en vigueur des modifications sont
+remplies.
+§ 6 L’Assemblée générale peut spécifier, au moment de l’adoption d’une modification que celle-ci est d’une portée telle que tout Etat membre qui aura fait une
+déclaration visée au par. 2 ou au par. 3 et qui n’aura pas approuvé la modification
+dans le délai de dix-huit mois à dater de son entrée en vigueur cessera, à l’expiration
+de ce délai, d’être Etat membre de l’Organisation.
+§ 7 Lorsque les décisions de l’Assemblée générale concernent les Appendices à la
+Convention, l’application de l’Appendice concerné est suspendue, dans son intégralité, dès l’entrée en vigueur des décisions, pour le trafic avec et entre les Etats
 membres qui se sont opposés, conformément au par. 3, aux décisions dans les délais
-impartis. Le Secrétaire général notifie aux États membres cette suspension; elle
-prend fin à l’expiration d’un mois à compter de la date à laquelle le Secrétaire général a notifié aux autres États membres la levée de l’opposition.
+impartis. Le Secrétaire général notifie aux Etats membres cette suspension; elle
+prend fin à l’expiration d’un mois à compter de la date à laquelle le Secrétaire général a notifié aux autres Etats membres la levée de l’opposition.
 Art. 35
 
 Décisions des Commissions
 
-§ 1 Les modifications de la Convention, décidées par les Commissions, sont notifiées par le Secrétaire général aux États membres.
+§ 1 Les modifications de la Convention, décidées par les Commissions, sont notifiées par le Secrétaire général aux Etats membres.
 § 2 Les modifications de la Convention elle-même, décidées par la Commission de
-révision, entrent en vigueur pour tous les États membres le premier jour du douzième mois suivant celui au cours duquel le Secrétaire général les a notifiées aux
-États membres. Les États membres peuvent formuler une objection dans les quatre
-mois à compter de la date de la notification. En cas d’objection d’un quart des États
-membres, la modification n’entre pas en vigueur. Si un État membre formule une
+révision, entrent en vigueur pour tous les Etats membres le premier jour du douzième mois suivant celui au cours duquel le Secrétaire général les a notifiées aux
+Etats membres. Les Etats membres peuvent formuler une objection dans les quatre
+mois à compter de la date de la notification. En cas d’objection d’un quart des Etats
+membres, la modification n’entre pas en vigueur. Si un Etat membre formule une
 objection contre une décision de la Commission de révision dans le délai de quatre
 mois et qu’il dénonce la Convention, la dénonciation prend effet à la date prévue
 pour l’entrée en vigueur de cette décision.
+25
+
+0.742.403.12
+
+Chemin de fer
+
 § 3 Les modifications des Appendices à la Convention, décidées par la Commission
-de révision, entrent en vigueur pour tous les États membres, le premier jour du
+de révision, entrent en vigueur pour tous les Etats membres, le premier jour du
 douzième mois suivant celui au cours duquel le Secrétaire général les a notifiées aux
-États membres. Les modifications décidées par la Commission d’experts du RID ou
-par la Commission d’experts techniques entrent en vigueur pour tous les États membres le premier jour du sixième mois suivant celui au cours duquel le Secrétaire
-général les a notifiées aux États membres.
-§ 4 Les États membres peuvent formuler une objection dans un délai de quatre mois
+Etats membres. Les modifications décidées par la Commission d’experts du RID ou
+par la Commission d’experts techniques entrent en vigueur pour tous les Etats membres le premier jour du sixième mois suivant celui au cours duquel le Secrétaire
+général les a notifiées aux Etats membres.
+§ 4 Les Etats membres peuvent formuler une objection dans un délai de quatre mois
 à compter du jour de la notification visée au par. 3. En cas d’objection formulée par
-un quart des États membres, la modification n’entre pas en vigueur. Dans les États
+un quart des Etats membres, la modification n’entre pas en vigueur. Dans les Etats
 membres qui ont formulé une objection contre une décision dans les délais impartis,
 l’application de l’Appendice concerné est suspendue, dans son intégralité, pour le
-trafic avec et entre les États membres à compter du moment où les décisions prennent effet. Toutefois, en cas d’objection contre la validation d’une norme technique
+trafic avec et entre les Etats membres à compter du moment où les décisions prennent effet. Toutefois, en cas d’objection contre la validation d’une norme technique
 ou contre l’adoption d’une prescription technique uniforme, seules celles-ci sont
-suspendues en ce qui concerne le trafic avec et entre les États membres à compter du
+suspendues en ce qui concerne le trafic avec et entre les Etats membres à compter du
 moment où les décisions prennent effet; il en est de même en cas d’objection partielle.
-§ 5 Le Secrétaire général informe les États membres des suspensions visées au par.
+§ 5 Le Secrétaire général informe les Etats membres des suspensions visées au par.
 4; les suspensions sont levées à l’expiration d’un délai d’un mois à compter du jour
-où le Secrétaire général a notifié aux autres États membres le retrait d’une telle
+où le Secrétaire général a notifié aux autres Etats membres le retrait d’une telle
 objection.
 § 6 Pour la détermination du nombre d’objections prévues aux par. 2 et 4, ne sont
-pas pris en compte les États membres qui:
+pas pris en compte les Etats membres qui:
 a)
 
 n’ont pas le droit de vote (art. 14, par. 5, art. 26, par. 7 ou art. 40, par. 4);
@@ -1530,12 +1556,8 @@ b)
 
 ne sont pas membres de la Commission concernée (art. 16, par. 1, deuxième
 phrase);
-25
 
-0.742.403.12
 c)
-
-Chemin de fer
 
 ont fait une déclaration conformément à l’art. 9, par. 1 des Règles uniformes
 APTU.
@@ -1550,38 +1572,10 @@ Dépositaire
 
 § 1 Le Secrétaire général est le dépositaire de la présente Convention. Ses fonctions
 en tant que dépositaire sont celles qui sont énoncées dans la Partie VII de la Convention de Vienne du 23 mai 1969 sur le droit des traités7.
-§ 2 Lorsqu’une divergence apparaît entre un État membre et le dépositaire au sujet
-de l’accomplissement des fonctions de ce dernier, le dépositaire ou l’État membre
-concerné doit porter la question à l’attention des autres États membres ou, le cas
+§ 2 Lorsqu’une divergence apparaît entre un Etat membre et le dépositaire au sujet
+de l’accomplissement des fonctions de ce dernier, le dépositaire ou l’Etat membre
+concerné doit porter la question à l’attention des autres Etats membres ou, le cas
 échéant, la soumettre à la décision du Comité administratif.
-Art. 37
-
-Adhésion à la Convention
-
-§ 1 L’adhésion à la Convention est ouverte à chaque État sur le territoire duquel est
-exploitée une infrastructure ferroviaire.
-§ 2 Un État qui désire adhérer à la Convention adresse une demande au dépositaire.
-Le dépositaire la communique aux États membres.
-§ 3 La demande est admise de plein droit trois mois après la communication visée
-au par. 2, sauf opposition formulée auprès du dépositaire par cinq États membres. Le
-dépositaire en avise sans délai l’État demandeur ainsi que les États membres.
-L’adhésion prend effet le premier jour du troisième mois suivant cet avis.
-§ 4 En cas d’opposition d’au moins cinq États membres dans le délai prévu au par.
-3, la demande d’adhésion est soumise à l’Assemblée générale qui en décide.
-§ 5 Sous réserve de l’art. 42, toute adhésion à la Convention ne peut concerner que
-la Convention dans sa version en vigueur au moment de la prise d’effet de
-l’adhésion.
-Art. 38
-
-Adhésion d’organisations régionales d’intégration économique
-
-§ 1 L’adhésion à la Convention est ouverte aux organisations régionales d’intégration économique ayant compétence pour adopter leur législation qui est obligatoire pour leurs membres, dans les matières couvertes par cette Convention et dont
-un ou plusieurs États membres sont membres. Les conditions de cette adhésion sont
-définies dans un accord conclu entre l’Organisation et l’organisation régionale.
-§ 2 L’organisation régionale peut exercer les droits dont disposent ses membres en
-vertu de la Convention dans la mesure où ils couvrent des matières relevant de sa
-compétence. Ceci vaut de même pour les obligations incombant aux États membres
-
 7
 
 26
@@ -1592,11 +1586,38 @@ RS 0.111
 
 COTIF
 
+Art. 37
+
+Adhésion à la Convention
+
+§ 1 L’adhésion à la Convention est ouverte à chaque Etat sur le territoire duquel est
+exploitée une infrastructure ferroviaire.
+§ 2 Un Etat qui désire adhérer à la Convention adresse une demande au dépositaire.
+Le dépositaire la communique aux Etats membres.
+§ 3 La demande est admise de plein droit trois mois après la communication visée
+au par. 2, sauf opposition formulée auprès du dépositaire par cinq Etats membres. Le
+dépositaire en avise sans délai l’Etat demandeur ainsi que les Etats membres.
+L’adhésion prend effet le premier jour du troisième mois suivant cet avis.
+§ 4 En cas d’opposition d’au moins cinq Etats membres dans le délai prévu au par.
+3, la demande d’adhésion est soumise à l’Assemblée générale qui en décide.
+§ 5 Sous réserve de l’art. 42, toute adhésion à la Convention ne peut concerner que
+la Convention dans sa version en vigueur au moment de la prise d’effet de
+l’adhésion.
+Art. 38
+
+Adhésion d’organisations régionales d’intégration économique
+
+§ 1 L’adhésion à la Convention est ouverte aux organisations régionales d’intégration économique ayant compétence pour adopter leur législation qui est obligatoire pour leurs membres, dans les matières couvertes par cette Convention et dont
+un ou plusieurs Etats membres sont membres. Les conditions de cette adhésion sont
+définies dans un accord conclu entre l’Organisation et l’organisation régionale.
+§ 2 L’organisation régionale peut exercer les droits dont disposent ses membres en
+vertu de la Convention dans la mesure où ils couvrent des matières relevant de sa
+compétence. Ceci vaut de même pour les obligations incombant aux Etats membres
 en vertu de la Convention, abstraction faite des obligations financières visées à
 l’art. 26.
 § 3 En vue de l’exercice du droit de vote et du droit d’objection prévu à l’art. 35,
 par. 2 et 4, l’organisation régionale dispose d’un nombre de voix égal à celui de ses
-membres qui sont également États membres de l’Organisation. Ces derniers ne peuvent exercer leurs droits, notamment de vote, que dans la mesure admise au par. 2.
+membres qui sont également Etats membres de l’Organisation. Ces derniers ne peuvent exercer leurs droits, notamment de vote, que dans la mesure admise au par. 2.
 L’organisation régionale ne dispose pas de droit de vote en ce qui concerne le
 Titre IV.
 § 4 Pour mettre fin à la qualité de membre, l’art. 41 s’applique par analogie.
@@ -1604,34 +1625,40 @@ Art. 39
 
 Membres associés
 
-§ 1 Tout État sur le territoire duquel est exploitée une infrastructure ferroviaire peut
+§ 1 Tout Etat sur le territoire duquel est exploitée une infrastructure ferroviaire peut
 devenir membre associé de l’Organisation. L’art. 37, par. 2 à 5, s’applique par
 analogie.
 § 2 Un membre associé peut participer aux travaux des organes mentionnés à l’art.
 13, par. 1, let. a) et c) à f) uniquement avec voix consultative. Un membre associé ne
 peut pas être désigné comme membre du Comité administratif. Il contribue aux
 dépenses de l’Organisation avec 0,25 % des contributions (art. 26, par. 3).
+27
+
+0.742.403.12
+
+Chemin de fer
+
 § 3 Pour mettre fin à la qualité de membre associé, l’art. 41 s’applique par analogie.
 Art. 40
 
 Suspension de la qualité de membre
 
-§ 1 Un État membre peut demander, sans dénoncer la Convention, une suspension
+§ 1 Un Etat membre peut demander, sans dénoncer la Convention, une suspension
 de sa qualité de membre de l’Organisation, lorsque plus aucun trafic international
-ferroviaire n’est effectué sur son territoire pour des raisons non imputables à cet État
+ferroviaire n’est effectué sur son territoire pour des raisons non imputables à cet Etat
 membre.
 § 2 Le Comité administratif décide d’une demande de suspension de la qualité de
 membre. La demande doit être formulée auprès du Secrétaire général au plus tard
 trois mois avant une session du Comité.
 § 3 La suspension de la qualité de membre entre en vigueur le premier jour du mois
-suivant le jour de la notification du Secrétaire général aux États membres de la
+suivant le jour de la notification du Secrétaire général aux Etats membres de la
 décision du Comité administratif. La suspension de la qualité de membre prend fin
-avec la notification par l’État membre de la reprise du trafic international ferroviaire
-sur son territoire. Le Secrétaire général le notifie, sans délai, aux autres États membres.
+avec la notification par l’Etat membre de la reprise du trafic international ferroviaire
+sur son territoire. Le Secrétaire général le notifie, sans délai, aux autres Etats membres.
 § 4 La suspension de la qualité de membre a pour conséquence:
 a)
 
-d’exonérer l’État membre de son obligation de contribuer au financement
+d’exonérer l’Etat membre de son obligation de contribuer au financement
 des dépenses de l’Organisation;
 
 b)
@@ -1643,28 +1670,30 @@ c)
 de suspendre le droit d’objection en vertu de l’art. 34, par. 2 et 3, et de
 l’art. 35, par. 2 et 4.
 
-27
-
-0.742.403.12
 Art. 41
-
-Chemin de fer
 
 Dénonciation de la Convention
 
 § 1 La Convention peut, à tout moment, être dénoncée.
-§ 2 Tout État membre qui désire procéder à une dénonciation en avise le dépositaire. La dénonciation prend effet le 31 décembre de l’année suivante.
+§ 2 Tout Etat membre qui désire procéder à une dénonciation en avise le dépositaire. La dénonciation prend effet le 31 décembre de l’année suivante.
 Art. 42
 
 Déclarations et réserves à la Convention
 
-§ 1 Chaque État membre peut déclarer, à tout moment, qu’il n’appliquera pas dans
+§ 1 Chaque Etat membre peut déclarer, à tout moment, qu’il n’appliquera pas dans
 leur intégralité certains Appendices à la Convention. En outre, des réserves ainsi que
 des déclarations de ne pas appliquer certaines dispositions de la Convention proprement dite ou de ses Appendices ne sont admises que si de telles réserves et déclarations sont expressément prévues par les dispositions elles-mêmes.
 § 2 Les réserves ou les déclarations sont adressées au dépositaire. Elles prennent
-effet au moment où la Convention entre en vigueur pour l’État concerné. Toute
+effet au moment où la Convention entre en vigueur pour l’Etat concerné. Toute
 déclaration faite après cette entrée en vigueur prend effet le 31 décembre de l’année
-qui suit cette déclaration. Le dépositaire en informe les États membres.
+qui suit cette déclaration. Le dépositaire en informe les Etats membres.
+
+28
+
+0.742.403.12
+
+COTIF
+
 Art. 43
 
 Dissolution de l’Organisation
@@ -1673,7 +1702,7 @@ Dissolution de l’Organisation
 transfert éventuel de ses attributions à une autre organisation intergouvernementale
 en fixant, le cas échéant, les conditions de ce transfert avec cette organisation.
 § 2 En cas de dissolution de l’Organisation, ses biens et avoirs sont attribués aux
-États membres ayant été membres de l’Organisation, sans interruption, durant les
+Etats membres ayant été membres de l’Organisation, sans interruption, durant les
 cinq dernières années civiles précédant celle de la décision en vertu du par. 1, ceci
 proportionnellement au taux moyen du pourcentage auquel ils ont contribué aux
 dépenses de l’Organisation durant ces cinq années précédentes.
@@ -1691,15 +1720,15 @@ Textes de la Convention
 
 § 1 La Convention est rédigée en langues française, allemande et anglaise. En cas
 de divergence, seul le texte français fait foi.
-§ 2 Sur proposition de l’un des États concernés, l’Organisation publie des traductions officielles de la Convention dans d’autres langues, dans la mesure où l’une
-de ces langues est une langue officielle sur le territoire d’au moins deux États membres. Ces traductions sont élaborées en coopération avec les services compétents des
-États membres concernés.
+§ 2 Sur proposition de l’un des Etats concernés, l’Organisation publie des traductions officielles de la Convention dans d’autres langues, dans la mesure où l’une
+de ces langues est une langue officielle sur le territoire d’au moins deux Etats membres. Ces traductions sont élaborées en coopération avec les services compétents des
+Etats membres concernés.
 
-28
+29
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 Protocole
 sur les privilèges et immunités de l’Organisation
@@ -1746,24 +1775,24 @@ Art. 3
 
 Exonération d’impôts
 
-§ 1 Chaque État membre exonère des impôts directs l’Organisation, ses biens et
+§ 1 Chaque Etat membre exonère des impôts directs l’Organisation, ses biens et
 revenus, pour l’exercice de ses activités officielles. Lorsque des achats ou services
 d’un montant important qui sont strictement nécessaires pour l’exercice des activités
 officielles de l’Organisation sont effectués ou utilisés par l’Organisation et lorsque le
-prix de ces achats ou services comprend des taxes ou droits, des dispositions appropriées sont prises par les États membres, chaque fois qu’il est possible, en vue de
+prix de ces achats ou services comprend des taxes ou droits, des dispositions appropriées sont prises par les Etats membres, chaque fois qu’il est possible, en vue de
 l’exonération des taxes ou droits de cette nature ou en vue du remboursement de leur
 montant.
 
-29
+30
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 § 2 Aucune exonération n’est accordée en ce qui concerne les impôts et taxes qui ne
 constituent que la simple rémunération de services rendus.
 § 3 Les biens acquis conformément au par. 1 ne peuvent être vendus ni cédés, ni
-utilisés autrement qu’aux conditions fixées par l’État membre qui a accordé les exonérations.
+utilisés autrement qu’aux conditions fixées par l’Etat membre qui a accordé les exonérations.
 Art. 4
 
 Exonération de droits et taxes
@@ -1794,32 +1823,31 @@ Art. 7
 Communications
 
 Pour ses communications officielles et le transfert de tous ses documents, l’Organisation bénéficie d’un traitement non moins favorable que celui accordé par chaque
-État membre aux autres organisations internationales comparables.
+Etat membre aux autres organisations internationales comparables.
 Art. 8
 
-Privilèges et immunités des représentants des États
+Privilèges et immunités des représentants des Etats
 
-Les représentants des États membres jouissent, dans l’exercice de leurs fonctions et
+Les représentants des Etats membres jouissent, dans l’exercice de leurs fonctions et
 pour la durée de leurs voyages de services, des privilèges et immunités suivants sur
-le territoire de chaque État membre:
+le territoire de chaque Etat membre:
 a)
-
-30
 
 immunité de juridiction, même après la fin de leur mission, pour les actes, y
 compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs
 fonctions; cette immunité ne joue cependant pas en cas de dommages résultant d’un accident causé par un véhicule automoteur ou tout autre moyen de
-transport appartenant à un représentant d’un État ou conduit par lui ou en cas
+transport appartenant à un représentant d’un Etat ou conduit par lui ou en cas
 d’infraction à la réglementation de la circulation relative à ce moyen de
 transport;
-
-COTIF
+31
 
 0.742.403.12
-
 b)
 
-immunité d’arrestation et de détention préventive, sauf en cas de flagrant délit;
+Chemin de fer
+
+immunité d’arrestation et de détention préventive, sauf en cas de flagrant
+délit;
 
 c)
 
@@ -1845,12 +1873,18 @@ Art. 9
 Privilèges et immunités des membres du personnel de l’Organisation
 
 Les membres du personnel de l’Organisation jouissent, dans l’exercice de leurs
-fonctions, des privilèges et immunités suivants sur le territoire de chaque État membre:
+fonctions, des privilèges et immunités suivants sur le territoire de chaque Etat membre:
+
+32
+
 a)
 
-immunité de juridiction pour les actes, y compris leurs paroles et écrits, accomplis dans l’exercice de leurs fonctions et dans les limites de leurs attributions; cette immunité ne joue cependant pas en cas de dommages résultant
+immunité de juridiction pour les actes, y compris leurs paroles et écrits,
+accomplis dans l’exercice de leurs fonctions et dans les limites de leurs attributions; cette immunité ne joue cependant pas en cas de dommages résultant
 d’un accident causé par un véhicule automoteur ou tout autre moyen de
-transport appartenant à un membre du personnel de l’Organisation ou conduit par lui ou en cas d’infraction à la réglementation de la circulation relative à ce moyen de transport; les membres du personnel continuent de bénéficier de cette immunité même après avoir cessé d’être au service de
+transport appartenant à un membre du personnel de l’Organisation ou conduit par lui ou en cas d’infraction à la réglementation de la circulation
+relative à ce moyen de transport; les membres du personnel continuent de
+bénéficier de cette immunité même après avoir cessé d’être au service de
 l’Organisation;
 
 b)
@@ -1866,24 +1900,24 @@ d)
 
 exonération de l’impôt national sur le revenu, sous réserve de l’introduction,
 au profit de l’Organisation, d’une imposition interne des traitements, salaires
-et autres émoluments versés par l’Organisation; cependant, les États membres ont la possibilité de tenir compte de ces traitements, salaires et émoluments pour le calcul du montant de l’impôt à percevoir sur les revenus
-d’autres sources; les États membres ne sont pas tenus d’appliquer cette exonération fiscale aux indemnités et pensions de retraite et rentes de survie
+et autres émoluments versés par l’Organisation; cependant, les Etats membres ont la possibilité de tenir compte de ces traitements, salaires et émoluments pour le calcul du montant de l’impôt à percevoir sur les revenus
+d’autres sources; les Etats membres ne sont pas tenus d’appliquer cette exonération fiscale aux indemnités et pensions de retraite et rentes de survie
 versées par l’Organisation aux anciens membres de son personnel ou à leurs
 ayants droit;
 
 e)
 
 en ce qui concerne les réglementations de change, mêmes privilèges que
-ceux généralement accordés aux membres du personnel des organisations internationales;
-
-31
+ceux généralement accordés aux membres du personnel des organisations
+internationales;
 
 0.742.403.12
+
+COTIF
+
 f)
 
 Art. 10
-
-Chemin de fer
 
 en période de crise internationale, mêmes facilités de rapatriement pour eux
 et les membres de leur famille faisant partie de leur ménage que celles généralement accordées aux membres du personnel des organisations internationales.
@@ -1894,7 +1928,8 @@ durant les voyages effectués dans l’exercice de ces fonctions ou au cours de 
 sont nécessaires pour l’exercice de leurs fonctions:
 a)
 
-immunité de juridiction pour les actes, y compris leurs paroles et écrits, accomplis par eux dans l’exercice de leurs fonctions; cette immunité ne joue
+immunité de juridiction pour les actes, y compris leurs paroles et écrits,
+accomplis par eux dans l’exercice de leurs fonctions; cette immunité ne joue
 cependant pas en cas de dommages résultant d’un accident causé par un véhicule automoteur ou tout autre moyen de transport appartenant à un expert
 ou conduit par lui ou en cas d’infraction à la réglementation de la circulation
 relative à ce moyen de transport; les experts continuent de bénéficier de cette
@@ -1910,7 +1945,9 @@ facilités de change nécessaires au transfert de leur rémunération;
 
 d)
 
-mêmes facilités, en ce qui concerne leurs bagages personnels, que celles accordées aux agents des Gouvernements étrangers en mission officielle temporaire.
+mêmes facilités, en ce qui concerne leurs bagages personnels, que celles
+accordées aux agents des Gouvernements étrangers en mission officielle
+temporaire.
 
 Art. 11
 
@@ -1922,7 +1959,7 @@ porter atteinte à la réalisation de l’objectif pour lequel elle a été acco
 § 2 Les autorités compétentes aux fins du par. 1 sont:
 a)
 
-les États membres, pour leurs représentants;
+les Etats membres, pour leurs représentants;
 
 b)
 
@@ -1938,24 +1975,24 @@ Art. 12
 Prévention d’abus
 
 § 1 Aucune des dispositions du présent Protocole ne peut mettre en cause le droit
-que possède chaque État membre de prendre toutes les précautions utiles dans
+que possède chaque Etat membre de prendre toutes les précautions utiles dans
 l’intérêt de sa sécurité publique.
-32
+33
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
-§ 2 L’Organisation coopère en tout temps avec les autorités compétentes des États
+§ 2 L’Organisation coopère en tout temps avec les autorités compétentes des Etats
 membres en vue de faciliter une bonne administration de la justice, d’assurer le
-respect des lois et prescriptions des États membres concernés et d’empêcher tout
+respect des lois et prescriptions des Etats membres concernés et d’empêcher tout
 abus auquel pourraient donner lieu les privilèges et immunités prévus dans le présent
 Protocole.
 Art. 13
 
 Traitement des propres ressortissants
 
-Aucun État membre n’est tenu d’accorder les privilèges et immunités mentionnés:
+Aucun Etat membre n’est tenu d’accorder les privilèges et immunités mentionnés:
 a)
 
 à l’art. 8, à l’exception de la let. d);
@@ -1969,20 +2006,20 @@ c)
 à l’art. 10, à l’exception des let. a) et b);
 
 à ses propres ressortissants ou aux personnes qui ont leur résidence permanente dans
-cet État.
+cet Etat.
 Art. 14
 
 Accords complémentaires
 
-L’Organisation peut conclure avec un ou plusieurs États membres des accords complémentaires en vue de l’application du présent Protocole en ce qui concerne cet État
-membre ou ces États membres, ainsi que d’autres accords en vue d’assurer le bon
+L’Organisation peut conclure avec un ou plusieurs Etats membres des accords complémentaires en vue de l’application du présent Protocole en ce qui concerne cet Etat
+membre ou ces Etats membres, ainsi que d’autres accords en vue d’assurer le bon
 fonctionnement de l’Organisation.
 
-33
+34
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Appendice A à la Convention
 
@@ -1999,11 +2036,11 @@ Art. 1
 
 Champ d’application
 
-§ 1 Les présentes Règles uniformes s’appliquent à tout contrat de transport ferroviaire de voyageurs à titre onéreux ou gratuit, lorsque le lieu de départ et de destination sont situés dans deux États membres différents. Il en est ainsi quels que soient le
+§ 1 Les présentes Règles uniformes s’appliquent à tout contrat de transport ferroviaire de voyageurs à titre onéreux ou gratuit, lorsque le lieu de départ et de destination sont situés dans deux Etats membres différents. Il en est ainsi quels que soient le
 domicile ou le siège et la nationalité des parties au contrat de transport.
 § 2 Lorsqu’un transport international faisant l’objet d’un contrat unique inclut, en
 complément au transport transfrontalier ferroviaire, un transport par route ou par
-voie de navigation intérieure en trafic intérieur d’un État membre, les présentes
+voie de navigation intérieure en trafic intérieur d’un Etat membre, les présentes
 Règles uniformes s’appliquent.
 § 3 Lorsqu’un transport international faisant l’objet d’un contrat unique inclut, en
 complément au transport ferroviaire, un transport maritime ou un transport transfrontalier par voie de navigation intérieure, les présentes Règles uniformes s’appliquent si le transport maritime ou le transport par voie de navigation intérieure est
@@ -2013,50 +2050,50 @@ Convention.
 responsabilité du transporteur en cas de mort et de blessures de voyageurs, aux personnes qui accompagnent un envoi dont le transport est effectué conformément aux
 Règles uniformes CIM.
 § 5 Les présentes Règles uniformes ne s’appliquent pas aux transports effectués
-entre gares situées sur le territoire d’États limitrophes, lorsque l’infrastructure de ces
+entre gares situées sur le territoire d’Etats limitrophes, lorsque l’infrastructure de ces
 gares est gérée par un ou plusieurs gestionnaires d’infrastructure relevant d’un seul
-et même de ces États.
-§ 6 Chaque État, Partie à une convention concernant le transport international
+et même de ces Etats.
+§ 6 Chaque Etat, Partie à une convention concernant le transport international
 ferroviaire direct de voyageurs et de nature comparable aux présentes Règles uniformes, peut, lorsqu’il adresse une demande d’adhésion à la Convention, déclarer
 qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur une partie de
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
 ferroviaire doit être définie précisément et être reliée à l’infrastructure ferroviaire
 
-34
+35
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
-d’un État membre. Lorsqu’un État a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
+d’un Etat membre. Lorsqu’un Etat a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
 a)
 
 que le lieu de départ ou de destination ainsi que l’itinéraire prévus dans le
-contrat de transport soient situés sur l’infrastructure désignée, ou
+contrat de transport soient situés sur l’infrastructure désignée; ou
 
 b)
 
-que l’infrastructure désignée relie l’infrastructure de deux États membres et
+que l’infrastructure désignée relie l’infrastructure de deux Etats membres et
 qu’elle a été prévue dans le contrat de transport comme itinéraire pour un
 transport de transit.
 
-§ 7 L’État qui a fait une déclaration conformément au par. 6 peut y renoncer à tout
+§ 7 L’Etat qui a fait une déclaration conformément au par. 6 peut y renoncer à tout
 moment en informant le dépositaire. Cette renonciation prend effet un mois après la
-date à laquelle le dépositaire en avise les États membres. La déclaration devient sans
+date à laquelle le dépositaire en avise les Etats membres. La déclaration devient sans
 effet, lorsque la convention visée au par. 6, première phrase, cesse d’être en vigueur
-pour cet État.
+pour cet Etat.
 Art. 2
 
 Déclaration relative à la responsabilité en cas de mort et de blessures
 de voyageurs
 
-§ 1 Chaque État peut, à tout moment, déclarer qu’il n’appliquera pas aux voyageurs,
+§ 1 Chaque Etat peut, à tout moment, déclarer qu’il n’appliquera pas aux voyageurs,
 victimes d’accidents survenus sur son territoire, l’ensemble des dispositions relatives
 à la responsabilité du transporteur en cas de mort et de blessures de voyageurs,
-lorsque ceux-ci sont ses ressortissants ou des personnes ayant leur résidence habituelle dans cet État.
-§ 2 L’État qui a fait une déclaration conformément au par. 1 peut y renoncer à tout
+lorsque ceux-ci sont ses ressortissants ou des personnes ayant leur résidence habituelle dans cet Etat.
+§ 2 L’Etat qui a fait une déclaration conformément au par. 1 peut y renoncer à tout
 moment en informant le dépositaire. Cette renonciation prend effet un mois après la
-date à laquelle le dépositaire en donne connaissance aux États membres.
+date à laquelle le dépositaire en donne connaissance aux Etats membres.
 Art. 3
 
 Définitions
@@ -2076,7 +2113,7 @@ c)
 
 «Conditions générales de transport» désigne les conditions du transporteur
 sous forme de conditions générales ou de tarifs légalement en vigueur dans
-chaque État membre et qui sont devenues, par la conclusion du contrat de
+chaque Etat membre et qui sont devenues, par la conclusion du contrat de
 transport, partie intégrante de celui-ci;
 
 d)
@@ -2084,26 +2121,27 @@ d)
 «véhicule» désigne un véhicule automobile ou une remorque transportés à
 l’occasion d’un transport de voyageurs.
 
-35
-
-0.742.403.12
 Art. 4
-
-Chemin de fer
 
 Dérogations
 
-§ 1 Les États membres peuvent conclure des accords qui prévoient des dérogations
+§ 1 Les Etats membres peuvent conclure des accords qui prévoient des dérogations
 aux présentes Règles uniformes pour les transports effectués exclusivement entre
+36
+
+0.742.403.12
+
+COTIF
+
 deux gares situées de part et d’autre de la frontière, lorsqu’il n’y a pas d’autre gare
 entre elles.
-§ 2 Pour les transports effectués entre deux États membres, transitant par un État
-non membre, les États concernés peuvent conclure des accords qui dérogent aux présentes Règles uniformes.
-§ 3 Sous réserve d’autres dispositions de droit international public, deux ou plusieurs États membres peuvent fixer entre eux les conditions sous lesquelles les
+§ 2 Pour les transports effectués entre deux Etats membres, transitant par un Etat
+non membre, les Etats concernés peuvent conclure des accords qui dérogent aux présentes Règles uniformes.
+§ 3 Sous réserve d’autres dispositions de droit international public, deux ou plusieurs Etats membres peuvent fixer entre eux les conditions sous lesquelles les
 transporteurs sont soumis à l’obligation de transporter des voyageurs, des bagages,
-des animaux et des véhicules en trafic entre ces États.
+des animaux et des véhicules en trafic entre ces Etats.
 § 4 Les accords visés aux par. 1 à 3 de même que leur mise en vigueur sont communiqués à l’Organisation intergouvernementale pour les transports internationaux
-ferroviaires. Le Secrétaire général de l’Organisation en informe les États membres et
+ferroviaires. Le Secrétaire général de l’Organisation en informe les Etats membres et
 les entreprises intéressées.
 Art. 5
 
@@ -2131,13 +2169,6 @@ la perte du titre de transport n’affecte ni l’existence ni la validité du c
 soumis aux présentes Règles uniformes.
 § 3 Le titre de transport fait foi, jusqu’à preuve du contraire, de la conclusion et du
 contenu du contrat de transport.
-
-36
-
-0.742.403.12
-
-COTIF
-
 Art. 7
 
 Titre de transport
@@ -2149,6 +2180,11 @@ imprimés et remplis.
 a)
 
 le transporteur ou les transporteurs;
+37
+
+0.742.403.12
+
+Chemin de fer
 
 b)
 
@@ -2200,17 +2236,20 @@ a)
 
 présentent un danger pour la sécurité et le bon fonctionnement de
 l’exploitation ou pour la sécurité des autres voyageurs;
-37
 
-0.742.403.12
 b)
 
-Chemin de fer
-
-incommodent de manière intolérable les autres voyageurs,
+incommodent de manière intolérable les autres voyageurs;
 
 et que ces personnes n’ont droit au remboursement ni du prix de transport ni du prix
 qu’elles ont payé pour le transport de leurs bagages.
+
+38
+
+0.742.403.12
+
+COTIF
+
 Art. 10
 
 Accomplissement des formalités administratives
@@ -2249,25 +2288,26 @@ Art. 13
 Vérification
 
 § 1 Le transporteur a le droit, en cas de présomption grave de non respect des conditions de transport, de vérifier si les objets (colis à main, bagages, véhicules y compris leur chargement) et animaux transportés répondent aux conditions de transport
-lorsque les lois et prescriptions de l’État où la vérification doit avoir lieu ne
+lorsque les lois et prescriptions de l’Etat où la vérification doit avoir lieu ne
 l’interdisent pas. Le voyageur doit être invité à assister à la vérification. S’il ne se
-présente pas ou s’il ne peut être atteint, le transporteur doit faire appel à deux témoins indépendants.
-38
-
-0.742.403.12
-
-COTIF
-
+présente pas ou s’il ne peut être atteint, le transporteur doit faire appel à deux
+témoins indépendants.
 § 2 Lorsqu’il est constaté que les conditions de transport n’ont pas été respectées, le
 transporteur peut exiger du voyageur le paiement des frais occasionnés par la vérification.
+
+39
+
+0.742.403.12
 Art. 14
+
+Chemin de fer
 
 Accomplissement des formalités administratives
 
 Le voyageur doit se conformer aux formalités exigées par les douanes ou par
 d’autres autorités administratives lors du transport, à l’occasion de son transport,
 d’objets (colis à main, bagages, véhicules y compris leur chargement) et d’animaux.
-Il doit assister à la visite de ces objets, sauf exception prévue par les lois et prescriptions de chaque État.
+Il doit assister à la visite de ces objets, sauf exception prévue par les lois et prescriptions de chaque Etat.
 
 Chapitre II Colis à main et animaux
 Art. 15
@@ -2298,6 +2338,9 @@ Bulletin de bagages
 § 1 Les Conditions générales de transport déterminent la forme et le contenu du
 bulletin de bagages ainsi que la langue et les caractères dans lesquels il doit être imprimé et rempli. L’art. 7, par. 5, s’applique par analogie.
 § 2 Doivent au moins être inscrits sur le bulletin de bagages:
+
+40
+
 a)
 
 le transporteur ou les transporteurs;
@@ -2306,16 +2349,16 @@ b)
 
 l’indication que le transport est soumis, nonobstant toute clause contraire,
 aux présentes Règles uniformes; cela peut se faire par le sigle CIV;
-39
 
-0.742.403.12
 c)
-
-Chemin de fer
 
 toute autre indication nécessaire pour prouver les obligations contractuelles
 relatives à l’acheminement des bagages et permettant au voyageur de faire
 valoir les droits résultant du contrat de transport.
+
+0.742.403.12
+
+COTIF
 
 § 3 Le voyageur doit s’assurer, à la réception du bulletin de bagages, que celui-ci a
 été émis selon ses indications.
@@ -2340,7 +2383,8 @@ Art. 20
 
 Marquage des bagages
 
-Le voyageur doit indiquer sur chaque colis en un endroit bien visible et d’une manière suffisamment fixe et claire:
+Le voyageur doit indiquer sur chaque colis en un endroit bien visible et d’une
+manière suffisamment fixe et claire:
 a)
 
 son nom et son adresse;
@@ -2365,13 +2409,14 @@ Livraison
 
 § 1 La livraison des bagages a lieu contre remise du bulletin de bagages et, le cas
 échéant, contre paiement des frais qui grèvent l’envoi. Le transporteur a le droit,
-40
+sans y être tenu, de vérifier si le détenteur du bulletin a qualité pour prendre livraison.
+
+41
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
-sans y être tenu, de vérifier si le détenteur du bulletin a qualité pour prendre livraison.
 § 2 Sont assimilés à la livraison au détenteur du bulletin de bagages, lorsqu’ils sont
 effectués conformément aux prescriptions en vigueur au lieu de destination:
 a)
@@ -2388,7 +2433,7 @@ le fait de confier des animaux vivants à un tiers.
 lieu de destination aussitôt que s’est écoulé le temps convenu ainsi que, le cas
 échéant, le temps nécessaire pour les opérations effectuées par les douanes ou par
 d’autres autorités administratives.
-§ 4 À défaut de remise du bulletin de bagages, le transporteur n’est tenu de livrer les
+§ 4 A défaut de remise du bulletin de bagages, le transporteur n’est tenu de livrer les
 bagages qu’à celui qui justifie de son droit; si cette justification semble insuffisante,
 le transporteur peut exiger une caution.
 § 5 Les bagages sont livrés au lieu de destination pour lequel ils ont été enregistrés.
@@ -2419,11 +2464,12 @@ peut être intégré dans le titre de transport du voyageur.
 Conditions générales de transport déterminent la forme et le contenu du bulletin de
 transport ainsi que la langue et les caractères dans lesquels il doit être imprimé et
 rempli. L’art. 7, par. 5, s’applique par analogie.
-41
+
+42
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 § 3 Doivent au moins être inscrits sur le bulletin de transport:
 a)
@@ -2438,7 +2484,8 @@ aux présentes Règles uniformes; cela peut se faire par le sigle CIV;
 c)
 
 toute autre indication nécessaire pour prouver les obligations contractuelles
-relatives aux transports des véhicules et permettant au voyageur de faire valoir les droits résultant du contrat de transport.
+relatives aux transports des véhicules et permettant au voyageur de faire
+valoir les droits résultant du contrat de transport.
 
 § 4 Le voyageur doit s’assurer, à la réception du bulletin de transport, que celui-ci a
 été émis selon ses indications.
@@ -2483,12 +2530,13 @@ un tiers; le droit de recours n’est pas affecté.
 § 3 Si l’accident est dû au comportement d’un tiers et si, en dépit de cela, le transporteur n’est pas entièrement déchargé de sa responsabilité conformément au par. 2,
 let. c), il répond pour le tout dans les limites des présentes Règles uniformes et sans
 préjudice de son recours éventuel contre le tiers.
-§ 4 Les présentes Règles uniformes n’affectent pas la responsabilité qui peut incomber au transporteur pour les cas non prévus au par. 1.
-42
+§ 4 Les présentes Règles uniformes n’affectent pas la responsabilité qui peut
+incomber au transporteur pour les cas non prévus au par. 1.
+43
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 5 Lorsqu’un transport faisant l’objet d’un contrat de transport unique est effectué
 par des transporteurs subséquents, est responsable, en cas de mort et de blessures de
@@ -2547,16 +2595,16 @@ blessures
 alloués sous forme de capital. Toutefois, si le droit national permet l’allocation
 d’une rente, ils sont alloués sous cette forme lorsque le voyageur lésé ou les ayants
 droit visés à l’art. 27, par. 2, le demandent.
-§ 2 Le montant des dommages-intérêts à allouer en vertu du par. 1 est déterminé
-selon le droit national. Toutefois, pour l’application des présentes Règles uniformes,
-il est fixé une limite maximale de 175 000 unités de compte en capital ou en rente
 
-43
+44
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
+§ 2 Le montant des dommages-intérêts à allouer en vertu du par. 1 est déterminé
+selon le droit national. Toutefois, pour l’application des présentes Règles uniformes,
+il est fixé une limite maximale de 175 000 unités de compte en capital ou en rente
 annuelle correspondant à ce capital, pour chaque voyageur, dans le cas où le droit
 national prévoit une limite maximale d’un montant inférieur.
 Art. 31
@@ -2587,9 +2635,6 @@ le voyage ne peut se poursuivre le même jour, ou que sa poursuite n’est pas r
 § 2 Le transporteur est déchargé de cette responsabilité, lorsque la suppression, le
 retard ou le manquement d’une correspondance sont imputables à l’une des causes
 suivantes:
-
-44
-
 a)
 
 des circonstances extérieures à l’exploitation ferroviaire que le transporteur,
@@ -2597,17 +2642,20 @@ en dépit de la diligence requise d’après les particularités de l’espèce,
 
 b)
 
-une faute du voyageur, ou
+une faute du voyageur; ou
 
-c)
-
-le comportement d’un tiers que le transporteur, en dépit de la diligence requise d’après les particularités de l’espèce, ne pouvait pas éviter et aux conséquences duquel il ne pouvait pas obvier; une autre entreprise utilisant la
-même infrastructure ferroviaire n’est pas considérée comme un tiers; le droit
-de recours n’est pas affecté.
+45
 
 0.742.403.12
+c)
 
-COTIF
+Chemin de fer
+
+le comportement d’un tiers que le transporteur, en dépit de la diligence
+requise d’après les particularités de l’espèce, ne pouvait pas éviter et aux
+conséquences duquel il ne pouvait pas obvier; une autre entreprise utilisant
+la même infrastructure ferroviaire n’est pas considérée comme un tiers; le
+droit de recours n’est pas affecté.
 
 § 3 Le droit national détermine, si et dans quelle mesure, le transporteur doit verser
 des dommages-intérêts pour des préjudices autres que ceux prévus au par. 1. Cette
@@ -2646,6 +2694,12 @@ Le transporteur n’est pas responsable, à l’égard du voyageur, du dommage r
 du fait que le voyageur ne se conforme pas aux prescriptions des douanes ou
 d’autres autorités administratives.
 
+46
+
+0.742.403.12
+
+COTIF
+
 Section 2
 
 Bagages
@@ -2660,13 +2714,6 @@ transporteur jusqu’à la livraison ainsi que du retard à la livraison.
 § 2 Le transporteur est déchargé de cette responsabilité dans la mesure où la perte,
 l’avarie ou le retard à la livraison a eu pour cause une faute du voyageur, un ordre de
 celui-ci ne résultant pas d’une faute du transporteur, un vice propre des bagages ou
-
-45
-
-0.742.403.12
-
-Chemin de fer
-
 des circonstances que le transporteur ne pouvait pas éviter et aux conséquences
 desquelles il ne pouvait pas obvier.
 § 3 Le transporteur est déchargé de cette responsabilité dans la mesure où la perte
@@ -2709,19 +2756,20 @@ Transporteur substitué
 § 1 Lorsque le transporteur a confié, en tout ou en partie, l’exécution du transport à
 un transporteur substitué, que ce soit ou non dans l’exercice d’une faculté qui lui est
 reconnue dans le contrat de transport, le transporteur n’en demeure pas moins responsable de la totalité du transport.
+
+47
+
+0.742.403.12
+
+Chemin de fer
+
 § 2 Toutes les dispositions des présentes Règles uniformes régissant la responsabilité du transporteur s’appliquent également à la responsabilité du transporteur
 substitué pour le transport effectué par ses soins. Les art. 48 et 52 s’appliquent
 lorsqu’une action est intentée contre les agents et toutes autres personnes au service
 desquelles le transporteur substitué recourt pour l’exécution du transport.
 § 3 Toute convention particulière par laquelle le transporteur assume des obligations qui ne lui incombent pas en vertu des présentes Règles uniformes, ou renonce à
 des droits qui lui sont conférés par ces Règles uniformes, est sans effet à l’égard du
-transporteur substitué qui ne l’a pas acceptée expressément et par écrit. Que le transporteur substitué ait ou non accepté cette convention, le transporteur reste néan46
-
-0.742.403.12
-
-COTIF
-
-moins lié par les obligations ou les renonciations qui résultent de ladite convention
+transporteur substitué qui ne l’a pas acceptée expressément et par écrit. Que le transporteur substitué ait ou non accepté cette convention, le transporteur reste néanmoins lié par les obligations ou les renonciations qui résultent de ladite convention
 particulière.
 § 4 Lorsque et pour autant que le transporteur et le transporteur substitué sont
 responsables, leur responsabilité est solidaire.
@@ -2742,10 +2790,19 @@ jours qui suivent la demande de livraison présentée conformément à l’art. 
 livraison, le transporteur doit aviser l’ayant droit, lorsque son adresse est connue ou
 peut être découverte.
 § 3 Dans les trente jours qui suivent la réception de l’avis visé au par. 2, l’ayant
-droit peut exiger que le colis lui soit livré. Dans ce cas, il doit payer les frais afférents au transport du colis depuis le lieu d’expédition jusqu’à celui où a lieu la livraison et restituer l’indemnité reçue, déduction faite, le cas échéant, des frais qui auraient été compris dans cette indemnité. Néanmoins, il conserve ses droits à indemnité pour retard à la livraison prévus à l’art. 43.
+droit peut exiger que le colis lui soit livré. Dans ce cas, il doit payer les frais afférents au transport du colis depuis le lieu d’expédition jusqu’à celui où a lieu la livraison et restituer l’indemnité reçue, déduction faite, le cas échéant, des frais qui
+auraient été compris dans cette indemnité. Néanmoins, il conserve ses droits à
+indemnité pour retard à la livraison prévus à l’art. 43.
 § 4 Si le colis retrouvé n’a pas été réclamé dans le délai prévu au par. 3 ou si le colis
 est retrouvé plus d’un an après la demande de livraison, le transporteur en dispose
 conformément aux lois et prescriptions en vigueur au lieu où se trouve le colis.
+
+48
+
+0.742.403.12
+
+COTIF
+
 Art. 41
 
 Indemnité en cas de perte
@@ -2769,12 +2826,7 @@ dans les Conditions générales de transport.
 § 2 Le transporteur doit restituer, en outre, le prix pour le transport des bagages et
 les autres sommes déboursées en relation avec le transport du colis perdu ainsi que
 les droits de douane et les droits d’accise déjà acquittés.
-47
-
-0.742.403.12
 Art. 42
-
-Chemin de fer
 
 Indemnité en cas d’avarie
 
@@ -2815,6 +2867,12 @@ Conditions générales de transport.
 pas avec celle prévue à l’art. 41.
 § 3 En cas de perte partielle des bagages, l’indemnité prévue au par. 1 est payée
 pour la partie non perdue.
+49
+
+0.742.403.12
+
+Chemin de fer
+
 § 4 En cas d’avarie des bagages ne résultant pas du retard à la livraison, l’indemnité
 prévue au par. 1 se cumule, s’il y a lieu, avec celle prévue à l’art. 42.
 § 5 En aucun cas, le cumul de l’indemnité prévue au par. 1 avec celles prévues aux
@@ -2833,13 +2891,6 @@ Indemnité en cas de retard
 ou de retard à la livraison d’un véhicule, le transporteur doit payer, lorsque l’ayant
 droit prouve qu’un dommage en est résulté, une indemnité dont le montant n’excède
 pas le prix du transport.
-
-48
-
-0.742.403.12
-
-COTIF
-
 § 2 Si l’ayant droit renonce au contrat de transport, en cas de retard dans le chargement pour une cause imputable au transporteur, le prix du transport est remboursé
 à l’ayant droit. En outre, celui-ci peut réclamer, lorsqu’il prouve qu’un dommage est
 résulté de ce retard, une indemnité dont le montant n’excède pas le prix du transport.
@@ -2869,6 +2920,12 @@ Droit applicable
 Sous réserve des dispositions de la présente Section, les dispositions de la Section 2
 relatives à la responsabilité pour les bagages s’appliquent aux véhicules.
 
+50
+
+0.742.403.12
+
+COTIF
+
 Chapitre IV Dispositions communes
 Art. 48
 
@@ -2884,13 +2941,6 @@ Conversion et intérêts
 § 1 Lorsque le calcul de l’indemnité implique la conversion des sommes exprimées
 en unités monétaires étrangères, celle-ci est faite d’après le cours aux jour et lieu du
 paiement de l’indemnité.
-
-49
-
-0.742.403.12
-
-Chemin de fer
-
 § 2 L’ayant droit peut demander des intérêts de l’indemnité, calculés à raison de
 cinq pour cent l’an, à partir du jour de la réclamation prévue à l’art. 55 ou, s’il n’y a
 pas eu de réclamation, du jour de la demande en justice.
@@ -2909,7 +2959,7 @@ Art. 50
 Responsabilité en cas d’accident nucléaire
 
 Le transporteur est déchargé de la responsabilité qui lui incombe en vertu des présentes Règles uniformes lorsque le dommage a été causé par un accident nucléaire et
-qu’en application des lois et prescriptions d’un État réglant la responsabilité dans le
+qu’en application des lois et prescriptions d’un Etat réglant la responsabilité dans le
 domaine de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre
 personne qui lui est substituée est responsable de ce dommage.
 Art. 51
@@ -2917,7 +2967,13 @@ Art. 51
 Personnes dont répond le transporteur
 
 Le transporteur est responsable de ses agents et des autres personnes au service desquelles il recourt pour l’exécution du transport lorsque ces agents ou ces autres personnes agissent dans l’exercice de leurs fonctions. Les gestionnaires de l’infrastructure ferroviaire sur laquelle est effectué le transport sont considérés comme des personnes au service desquelles le transporteur recourt pour l’exécution du transport.
+
+51
+
+0.742.403.12
 Art. 52
+
+Chemin de fer
 
 Autres actions
 
@@ -2936,27 +2992,17 @@ Principes particuliers de responsabilité
 Le voyageur est responsable envers le transporteur pour tout dommage:
 a)
 
-50
-
 résultant du non respect de ses obligations en vertu :
 1. des art. 10, 14 et 20,
-
-0.742.403.12
-
-COTIF
-
-2.
-3.
-
-des dispositions particulières pour le transport des véhicules, contenues
+2. des dispositions particulières pour le transport des véhicules, contenues
 dans les Conditions générales de transport, ou
-du Règlement concernant le transport international ferroviaire des marchandises dangereuses (RID),
+3. du Règlement concernant le transport international ferroviaire des marchandises dangereuses (RID);
 
-ou
 b)
 
-causé par les objets ou les animaux qu’il prend avec lui,
+causé par les objets ou les animaux qu’il prend avec lui;
 
+ou
 à moins qu’il ne prouve que le dommage a été causé par des circonstances qu’il ne
 pouvait pas éviter et aux conséquences desquelles il ne pouvait pas obvier, en dépit
 du fait qu’il a fait preuve de la diligence exigée d’un voyageur consciencieux. Cette
@@ -2979,10 +3025,17 @@ du dommage, l’état de l’objet, et, autant que possible, l’importance du d
 cause et le moment où il s’est produit.
 § 2 Une copie du procès-verbal de constatation doit être remise gratuitement à
 l’ayant droit.
+
+52
+
+0.742.403.12
+
+COTIF
+
 § 3 Lorsque l’ayant droit n’accepte pas les constatations du procès-verbal, il peut
 demander que l’état des bagages ou du véhicule ainsi que la cause et le montant du
 dommage soient constatés par un expert nommé par les parties au contrat de transport ou par voie judiciaire. La procédure est soumise aux lois et prescriptions de
-l’État où la constatation a lieu.
+l’Etat où la constatation a lieu.
 Art. 55
 
 Réclamations
@@ -2991,18 +3044,11 @@ Réclamations
 de blessures de voyageurs doivent être adressées par écrit au transporteur contre qui
 l’action judiciaire peut être exercée. Dans le cas d’un transport faisant l’objet d’un
 contrat unique et effectué par des transporteurs subséquents, les réclamations peuvent également être adressées au premier ou au dernier transporteur ainsi qu’au
-transporteur ayant dans l’État de domicile ou de résidence habituelle du voyageur
+transporteur ayant dans l’Etat de domicile ou de résidence habituelle du voyageur
 son siège principal ou la succursale ou l’établissement qui a conclu le contrat de
 transport.
 § 2 Les autres réclamations relatives au contrat de transport doivent être adressées
 par écrit au transporteur désigné à l’art. 56, par. 2 et 3.
-
-51
-
-0.742.403.12
-
-Chemin de fer
-
 § 3 Les pièces que l’ayant droit juge utile de joindre à la réclamation doivent être
 présentées soit en originaux, soit en copies, le cas échéant, dûment certifiées conformes si le transporteur le demande. Lors du règlement de la réclamation, le transporteur peut exiger la restitution du titre de transport, du bulletin de bagages et du
 bulletin de transport.
@@ -3027,6 +3073,13 @@ celui au profit duquel elle a été perçue.
 aux par. 2 et 4, lorsqu’elle est présentée comme demande reconventionnelle ou
 comme exception dans l’instance relative à une demande principale fondée sur le
 même contrat de transport.
+
+53
+
+0.742.403.12
+
+Chemin de fer
+
 § 6 Dans la mesure où les présentes Règles uniformes s’appliquent au transporteur
 substitué, celui-ci peut également être actionné.
 § 7 Si le demandeur a le choix entre plusieurs transporteurs, son droit d’option
@@ -3038,21 +3091,15 @@ Art. 57
 For
 
 § 1 Les actions judiciaires fondées sur les présentes Règles uniformes peuvent être
-intentées devant les juridictions des États membres désignées d’un commun accord
-par les parties ou devant la juridiction de l’État membre sur le territoire duquel le
+intentées devant les juridictions des Etats membres désignées d’un commun accord
+par les parties ou devant la juridiction de l’Etat membre sur le territoire duquel le
 défendeur a son domicile ou sa résidence habituelle, son siège principal ou la succursale ou l’établissement qui a conclu le contrat de transport. D’autres juridictions
 ne peuvent être saisies.
 § 2 Lorsqu’une action fondée sur les présentes Règles uniformes est en instance
 devant une juridiction compétente aux termes du par. 1, ou lorsque dans un tel litige
 un jugement a été prononcé par une telle juridiction, il ne peut être intenté aucune
 nouvelle action pour la même cause entre les mêmes parties à moins que la décision
-52
-
-0.742.403.12
-
-COTIF
-
-de la juridiction devant laquelle la première action a été intentée ne soit pas susceptible d’être exécutée dans l’État où la nouvelle action est intentée.
+de la juridiction devant laquelle la première action a été intentée ne soit pas susceptible d’être exécutée dans l’Etat où la nouvelle action est intentée.
 Art. 58
 
 Extinction de l’action en cas de mort et de blessures
@@ -3087,11 +3134,19 @@ Extinction de l’action née du transport des bagages
 
 § 1 L’acceptation des bagages par l’ayant droit éteint toute action contre le transporteur, née du contrat de transport, en cas de perte partielle, d’avarie ou de retard à
 la livraison.
+
+54
+
+0.742.403.12
+
+COTIF
+
 § 2 Toutefois, l’action n’est pas éteinte:
 a)
 
 en cas de perte partielle ou d’avarie, si:
-1. la perte ou l’avarie a été constatée conformément à l’art. 54 avant la réception des bagages par l’ayant droit,
+1. la perte ou l’avarie a été constatée conformément à l’art. 54 avant la
+réception des bagages par l’ayant droit,
 2. la constatation qui aurait dû être faite conformément à l’art. 54 n’a été
 omise que par la faute du transporteur;
 
@@ -3113,12 +3168,8 @@ par. 3;
 d)
 
 si l’ayant droit prouve que le dommage a pour cause une faute du transporteur.
-53
 
-0.742.403.12
 Art. 60
-
-Chemin de fer
 
 Prescription
 
@@ -3156,6 +3207,13 @@ l’expiration de la validité du titre de transport.
 
 Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
 le délai.
+
+55
+
+0.742.403.12
+
+Chemin de fer
+
 § 4 En cas de réclamation écrite conformément à l’art. 55 avec les pièces justificatives nécessaires, la prescription est suspendue jusqu’au jour où le transporteur
 rejette la réclamation par écrit et restitue les pièces qui y sont jointes. En cas
 d’acceptation partielle de la réclamation, la prescription reprend son cours pour la
@@ -3178,13 +3236,6 @@ Partage du prix de transport
 § 1 Tout transporteur doit payer aux transporteurs intéressés la part qui leur revient
 sur un prix de transport qu’il a encaissé ou qu’il aurait dû encaisser. Les modalités
 de paiement sont fixées par convention entre les transporteurs.
-
-54
-
-0.742.403.12
-
-COTIF
-
 § 2 L’art. 6, par. 3, l’art. 16, par. 3 et l’art. 25 s’appliquent également aux relations
 entre les transporteurs subséquents.
 Art. 62
@@ -3214,6 +3265,13 @@ transport qui revient à chacun des transporteurs.
 non payée par lui est répartie entre tous les autres transporteurs ayant participé au
 transport, proportionnellement à la part du prix de transport qui revient à chacun
 d’eux.
+
+56
+
+0.742.403.12
+
+COTIF
+
 Art. 63
 
 Procédure de recours
@@ -3229,7 +3287,7 @@ même instance contre tous les transporteurs avec lesquels il n’a pas transig�
 peine de perdre son recours contre ceux qu’il n’aurait pas assignés.
 § 3 Le juge doit statuer par un seul et même jugement sur tous les recours dont il est
 saisi.
-§ 4 Le transporteur qui désire faire valoir son droit de recours peut saisir les juridictions de l’État sur le territoire duquel un des transporteurs participant au transport
+§ 4 Le transporteur qui désire faire valoir son droit de recours peut saisir les juridictions de l’Etat sur le territoire duquel un des transporteurs participant au transport
 a son siège principal ou la succursale ou l’établissement qui a conclu le contrat de
 transport.
 § 5 Lorsque l’action doit être intentée contre plusieurs transporteurs, le transporteur
@@ -3237,23 +3295,18 @@ qui exerce le droit de recours peut choisir entre les juridictions compétentes 
 par. 4, celle devant laquelle il introduira son recours.
 § 6 Des recours ne peuvent pas être introduits dans l’instance relative à la demande
 en indemnité exercée par l’ayant droit au contrat de transport.
-55
-
-0.742.403.12
 Art. 64
-
-Chemin de fer
 
 Accords au sujet des recours
 
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 61 et 62.
 
-56
+57
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 Appendice B à la Convention8
 
@@ -3271,14 +3324,14 @@ Art. 1
 Champ d’application
 
 § 1 Les présentes Règles uniformes s’appliquent à tout contrat de transport ferroviaire de marchandises à titre onéreux, lorsque le lieu de la prise en charge de la
-marchandise et le lieu prévu pour la livraison sont situés dans deux États membres
+marchandise et le lieu prévu pour la livraison sont situés dans deux Etats membres
 différents. Il en est ainsi quels que soient le siège et la nationalité des parties au
 contrat de transport.
 § 2 Les présentes Règles uniformes s’appliquent également aux contrats de transport ferroviaire de marchandises à titre onéreux, lorsque le lieu de la prise en charge
-de la marchandise et le lieu prévu pour la livraison sont situés dans deux États différents dont l’un au moins est un État membre et lorsque les parties au contrat conviennent que le contrat est soumis à ces Règles uniformes.
+de la marchandise et le lieu prévu pour la livraison sont situés dans deux Etats différents dont l’un au moins est un Etat membre et lorsque les parties au contrat conviennent que le contrat est soumis à ces Règles uniformes.
 § 3 Lorsqu’un transport international faisant l’objet d’un contrat unique inclut, en
 complément au transport transfrontalier ferroviaire, un transport par route ou par
-voie de navigation intérieure en trafic intérieur d’un État membre, les présentes
+voie de navigation intérieure en trafic intérieur d’un Etat membre, les présentes
 Règles uniformes s’appliquent.
 § 4 Lorsqu’un transport international faisant l’objet d’un contrat unique inclut, en
 complément au transport ferroviaire, un transport maritime ou un transport transfrontalier par voie de navigation intérieure, les présentes Règles uniformes
@@ -3286,44 +3339,43 @@ s’appliquent si le transport maritime ou le transport par voie de navigation i
 est effectué sur des lignes inscrites sur la liste des lignes prévue à l’art. 24, par. 1 de
 la Convention.
 § 5 Les présentes Règles uniformes ne s’appliquent pas aux transports effectués
-entre gares situées sur le territoire d’États limitrophes, lorsque l’infrastructure de ces
+entre gares situées sur le territoire d’Etats limitrophes, lorsque l’infrastructure de ces
 gares est gérée par un ou plusieurs gestionnaires d’infrastructure relevant d’un seul
-et même de ces États.
-§ 6 Chaque État, Partie à une convention concernant le transport international
+et même de ces Etats.
+§ 6 Chaque Etat, Partie à une convention concernant le transport international
 ferroviaire direct de marchandises et de nature comparable aux présentes Règles
 8
 
-Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009
-(RO 2011 5075). Mis à jour par la D de la Commission de révision du 20 avr. 2015, en
-vigueur pour la Suisse depuis le 1er mai 2016 (RO 2019 2973).
+58
 
-57
+Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
+pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 uniformes, peut, lorsqu’il adresse une demande d’adhésion à la Convention, déclarer
 qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur une partie de
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
 ferroviaire doit être définie précisément et être reliée à l’infrastructure ferroviaire
-d’un État membre. Lorsqu’un État a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
+d’un Etat membre. Lorsqu’un Etat a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
 a)
 
 que le lieu de la prise en charge de la marchandise ou le lieu pour la livraison ainsi que l’itinéraire prévus dans le contrat de transport soient situés sur
-l’infrastructure désignée, ou
+l’infrastructure désignée; ou
 
 b)
 
-que l’infrastructure désignée relie l’infrastructure de deux États membres et
+que l’infrastructure désignée relie l’infrastructure de deux Etats membres et
 qu’elle a été prévue dans le contrat de transport comme itinéraire pour un
 transport de transit.
 
-§ 7 L’État qui a fait une déclaration conformément au par. 6, peut y renoncer à tout
+§ 7 L’Etat qui a fait une déclaration conformément au par. 6, peut y renoncer à tout
 moment en informant le dépositaire. Cette renonciation prend effet un mois après la
-date à laquelle le dépositaire en avise les États membres. La déclaration devient sans
+date à laquelle le dépositaire en avise les Etats membres. La déclaration devient sans
 effet, lorsque la convention visée au par. 6, première phrase, cesse d’être en vigueur
-pour cet État.
+pour cet Etat.
 Art. 2
 
 Prescriptions de droit public
@@ -3337,9 +3389,6 @@ Art. 3
 Définitions
 
 Aux fins des présentes Règles uniformes, le terme:
-
-58
-
 a)
 
 «transporteur» désigne le transporteur contractuel, avec lequel l’expéditeur a
@@ -3354,30 +3403,31 @@ c)
 
 «Conditions générales de transport» désigne les conditions du transporteur
 sous forme de conditions générales ou de tarifs légalement en vigueur dans
-chaque État membre et qui sont devenues, par la conclusion du contrat de
+chaque Etat membre et qui sont devenues, par la conclusion du contrat de
 transport, partie intégrante de celui-ci;
 
 d)
 
 «unité de transport intermodal» désigne les conteneurs, caisses mobiles, semi-remorques ou autres unités de chargement similaires utilisées en transport intermodal.
 
+59
+
 0.742.403.12
-
-COTIF
-
 Art. 4
+
+Chemin de fer
 
 Dérogations
 
-§ 1 Les États membres peuvent conclure des accords qui prévoient des dérogations
+§ 1 Les Etats membres peuvent conclure des accords qui prévoient des dérogations
 aux présentes Règles uniformes pour les transports effectués exclusivement entre
 deux gares situées de part et d’autre de la frontière, lorsqu’il n’y a pas d’autre gare
 entre elles.
-§ 2 Pour les transports effectués entre deux États membres, transitant par un État
-non membre, les États concernés peuvent conclure des accords qui dérogent aux
+§ 2 Pour les transports effectués entre deux Etats membres, transitant par un Etat
+non membre, les Etats concernés peuvent conclure des accords qui dérogent aux
 présentes Règles uniformes.
 § 3 Les accords visés aux par. 1 et 2 de même que leur mise en vigueur sont communiqués à l’Organisation intergouvernementale pour les transports internationaux
-ferroviaires. Le Secrétaire général de l’Organisation en informe les États membres et
+ferroviaires. Le Secrétaire général de l’Organisation en informe les Etats membres et
 les entreprises intéressées.
 Art. 5
 
@@ -3410,18 +3460,18 @@ l’expéditeur.
 § 5 La lettre de voiture n’a pas la valeur d’un connaissement.
 § 6 Une lettre de voiture doit être établie pour chaque envoi. Sauf convention contraire entre l’expéditeur et le transporteur, une même lettre de voiture ne peut concerner que le chargement d’un seul wagon.
 
-59
+60
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-§ 7 En cas d’un transport empruntant le territoire douanier de l’Union européenne
-ou le territoire, sur lequel est appliquée la procédure de transit commun, chaque
-envoi doit être accompagné d’une lettre de voiture répondant aux exigences de
-l’article 7.
+§ 7 En cas d’un transport empruntant le territoire douanier de la Communauté
+européenne ou le territoire, sur lequel est appliquée la procédure de transit commun,
+chaque envoi doit être accompagné d’une lettre de voiture répondant aux exigences
+de l’art. 7.
 § 8 Les associations internationales des transporteurs établissent les modèles uniformes de lettre de voiture en accord avec les associations internationales de la
-clientèle et les organismes compétents en matière douanière dans les États membres
+clientèle et les organismes compétents en matière douanière dans les Etats membres
 ainsi qu’avec toute organisation intergouvernementale d’intégration économique
 régionale ayant compétence pour sa propre législation douanière.
 § 9 La lettre de voiture, y compris son duplicata, peut être établie sous forme
@@ -3491,16 +3541,16 @@ m) la masse brute de la marchandise ou la quantité de la marchandise exprimée
 sous d’autres formes;
 n)
 
-60
-
 une énumération détaillée des documents requis par les douanes ou d’autres
 autorités administratives, joints à la lettre de voiture ou tenus à la disposition
+61
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
-du transporteur auprès d’une autorité dûment désignée ou auprès d’un organe désigné dans le contrat;
+du transporteur auprès d’une autorité dûment désignée ou auprès d’un
+organe désigné dans le contrat;
 o)
 
 les frais afférents au transport (prix de transport, frais accessoires, droits de
@@ -3559,7 +3609,7 @@ du fait:
 a)
 
 d’inscriptions par l’expéditeur, sur la lettre de voiture, de mentions irrégulières, inexactes, incomplètes ou portées ailleurs qu’à la place réservée à
-chacune d’elles, ou
+chacune d’elles; ou
 
 b)
 
@@ -3572,12 +3622,13 @@ compte de l’expéditeur.
 le transporteur est responsable de tous les frais et dommages subis par l’ayant droit
 en raison de cette omission.
 
-61
+62
 
 0.742.403.12
-Art. 9
 
-Chemin de fer
+COTIF
+
+Art. 9
 
 Marchandises dangereuses
 
@@ -3604,7 +3655,7 @@ Vérification
 voiture par l’expéditeur. Lorsque la vérification porte sur le contenu de l’envoi,
 celle-ci se fait dans la mesure du possible en présence de l’ayant droit; dans les cas
 où cela n’est pas possible, le transporteur fait appel à deux témoins indépendants, à
-défaut d’autres dispositions dans les lois et prescriptions de l’État où la vérification a
+défaut d’autres dispositions dans les lois et prescriptions de l’Etat où la vérification a
 lieu.
 § 2 Si l’envoi ne répond pas aux inscriptions portées sur la lettre de voiture ou si les
 dispositions relatives au transport des marchandises admises sous condition n’ont
@@ -3628,11 +3679,11 @@ Force probante de la lettre de voiture
 conditions du contrat de transport et de la prise en charge de la marchandise par le
 transporteur.
 
-62
+63
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 2 Lorsque le transporteur a effectué le chargement, la lettre de voiture fait foi,
 jusqu’à preuve du contraire, de l’état de la marchandise et de son emballage indiqué
@@ -3653,7 +3704,7 @@ Art. 13
 Chargement et déchargement de la marchandise
 
 § 1 L’expéditeur et le transporteur conviennent à qui incombe le chargement et le
-déchargement de la marchandise. À défaut d’une telle convention, le chargement et
+déchargement de la marchandise. A défaut d’une telle convention, le chargement et
 le déchargement incombent au transporteur pour les colis alors que pour les wagons
 complets, le chargement incombe à l’expéditeur et le déchargement, après la livraison, au destinataire.
 § 2 L’expéditeur est responsable de toutes les conséquences d’un chargement défectueux effectué par lui et doit notamment réparer le dommage subi de ce fait par le
@@ -3677,11 +3728,11 @@ doit joindre à la lettre de voiture ou mettre à la disposition du transporteur
 sont exacts ou suffisants. L’expéditeur est responsable envers le transporteur de tous
 les dommages qui pourraient résulter de l’absence, de l’insuffisance ou de l’irrégularité de ces documents et renseignements, sauf en cas de faute du transporteur.
 
-63
+64
+
+COTIF
 
 0.742.403.12
-
-Chemin de fer
 
 § 3 Le transporteur est responsable des conséquences de la perte ou de l’utilisation
 irrégulière des documents mentionnés sur la lettre de voiture et qui accompagnent
@@ -3703,12 +3754,12 @@ b)
 
 d’accomplir lui-même les formalités exigées par les douanes ou par d’autres
 autorités administratives ou de les faire accomplir par un mandataire, dans la
-mesure où les lois et prescriptions de l’État où elles s’effectuent le permettent;
+mesure où les lois et prescriptions de l’Etat où elles s’effectuent le permettent;
 
 c)
 
 de procéder au paiement des droits de douane et autres frais, lorsque
-lui-même ou son mandataire assiste à l’accomplissement des formalités exigées par les douanes ou par d’autres autorités administratives ou les accomplit, dans la mesure où les lois et prescriptions de l’État où elles s’effectuent
+lui-même ou son mandataire assiste à l’accomplissement des formalités exigées par les douanes ou par d’autres autorités administratives ou les accomplit, dans la mesure où les lois et prescriptions de l’Etat où elles s’effectuent
 le permettent.
 
 Dans ces cas, ni l’expéditeur, ni le destinataire qui a le droit de disposition, ni leur
@@ -3726,17 +3777,16 @@ vigueur au lieu de destination.
 § 8 L’expéditeur doit se conformer aux prescriptions des douanes ou d’autres autorités administratives au sujet de l’emballage et du bâchage des marchandises. Si
 l’expéditeur n’a pas emballé ou bâché les marchandises conformément à ces prescriptions, le transporteur peut y pourvoir; les frais en résultant grèvent la marchandise.
 
-64
+65
 
 0.742.403.12
-
-COTIF
-
 Art. 16
+
+Chemin de fer
 
 Délais de livraison
 
-§ 1 L’expéditeur et le transporteur conviennent du délai de livraison. À défaut d’une
+§ 1 L’expéditeur et le transporteur conviennent du délai de livraison. A défaut d’une
 convention, ce délai ne peut être supérieur à celui résultant des par. 2 à 4.
 § 2 Sous réserve des par. 3 et 4, les délais maxima de livraison sont les suivants:
 a)
@@ -3795,14 +3845,16 @@ b)
 l’entreposage auprès du transporteur de la marchandise ou son dépôt chez un
 commissionnaire-expéditeur ou dans un entrepôt public.
 
-§ 3 Après l’arrivée de la marchandise au lieu de livraison, le destinataire peut demander au transporteur de lui remettre la lettre de voiture et de lui livrer la marchandise. Si la perte de la marchandise est constatée ou si la marchandise n’est pas arri65
+§ 3 Après l’arrivée de la marchandise au lieu de livraison, le destinataire peut
+demander au transporteur de lui remettre la lettre de voiture et de lui livrer la marchandise. Si la perte de la marchandise est constatée ou si la marchandise n’est pas
+66
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-vée à l’expiration du délai prévu à l’art. 29, par. 1, le destinataire peut faire valoir en
-son propre nom, à l’encontre du transporteur, les droits qui résultent pour lui du
+arrivée à l’expiration du délai prévu à l’art. 29, par. 1, le destinataire peut faire valoir
+en son propre nom, à l’encontre du transporteur, les droits qui résultent pour lui du
 contrat de transport.
 § 4 L’ayant droit peut refuser l’acceptation de la marchandise, même après réception de la lettre de voiture et paiement des créances résultant du contrat de transport,
 tant qu’il n’a pas été procédé aux vérifications qu’il a requises en vue de constater
@@ -3859,9 +3911,6 @@ destinataire.
 l’établissement de la lettre de voiture, sauf mention contraire inscrite sur cette lettre
 par l’expéditeur.
 § 4 Le droit pour le destinataire de modifier le contrat de transport s’éteint lorsqu’il:
-
-66
-
 a)
 
 a retiré la lettre de voiture;
@@ -3874,11 +3923,12 @@ c)
 
 a fait valoir ses droits conformément à l’art. 17, par. 3;
 
-COTIF
+67
 
 0.742.403.12
-
 d)
+
+Chemin de fer
 
 a prescrit conformément au par. 5 de livrer la marchandise à un tiers et lorsque celui-ci a fait valoir ses droits conformément à l’art. 17, par. 3.
 
@@ -3918,15 +3968,17 @@ l’intérêt de l’ayant droit, de lui demander des instructions en lui fourni
 les informations utiles dont il dispose.
 § 2 Si la continuation du transport n’est pas possible, le transporteur demande des
 instructions à celui qui a le droit de disposer de la marchandise. Si le transporteur ne
-peut obtenir des instructions en temps utile, il doit prendre les mesures qui lui paraissent les plus favorables aux intérêts de celui qui a le droit de disposer de la
+peut obtenir des instructions en temps utile, il doit prendre les mesures qui lui
+paraissent les plus favorables aux intérêts de celui qui a le droit de disposer de la
 marchandise.
 
-67
+68
 
 0.742.403.12
-Art. 21
 
-Chemin de fer
+COTIF
+
+Art. 21
 
 Empêchements à la livraison
 
@@ -3961,14 +4013,16 @@ le fait que les instructions demandées ne lui parviennent pas ou pas à temps;
 d)
 
 le fait qu’il a pris une décision conformément à l’art. 20, par. 1, sans avoir
-demandé des instructions,
+demandé des instructions;
 
 à moins que ces frais ne soient la conséquence de sa faute. Il peut notamment percevoir le prix de transport applicable par l’itinéraire emprunté et dispose des délais
 correspondants à ce dernier.
 § 2 Dans les cas visés à l’art. 20, par. 2 et à l’art. 21, par. 1, le transporteur peut
-décharger immédiatement la marchandise aux frais de l’ayant droit. Après ce déchargement, le transport est réputé terminé. Le transporteur assume alors la garde de
-la marchandise pour le compte de l’ayant droit. Il peut toutefois confier la marchandise à un tiers et n’est alors responsable que du choix judicieux de ce tiers. La marchandise reste grevée des créances résultant du contrat de transport et de tous autres
-frais.
+décharger immédiatement la marchandise aux frais de l’ayant droit. Après ce
+déchargement, le transport est réputé terminé. Le transporteur assume alors la garde
+de la marchandise pour le compte de l’ayant droit. Il peut toutefois confier la marchandise à un tiers et n’est alors responsable que du choix judicieux de ce tiers. La
+marchandise reste grevée des créances résultant du contrat de transport et de tous
+autres frais.
 § 3 Le transporteur peut faire procéder à la vente de la marchandise sans attendre
 d’instructions de l’ayant droit lorsque la nature périssable ou l’état de la marchandise le justifie ou lorsque les frais de garde sont disproportionnés par rapport à la
 valeur de la marchandise. Dans les autres cas, il peut également faire procéder à la
@@ -3977,11 +4031,11 @@ vente lorsque, dans un délai raisonnable, il n’a pas reçu de l’ayant droit
 grevant la marchandise, doit être mis à la disposition de l’ayant droit. Si le produit
 est inférieur à ces frais, l’expéditeur doit payer la différence.
 
-68
+69
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 5 La façon de procéder en cas de vente est déterminée par les lois et les prescriptions en vigueur au lieu où se trouve la marchandise, ou par les usages de ce lieu.
 § 6 Si, en cas d’empêchement au transport ou à la livraison, l’expéditeur ne donne
@@ -4009,17 +4063,19 @@ circonstances que le transporteur ne pouvait pas éviter et aux conséquences de
 § 3 Le transporteur est déchargé de cette responsabilité dans la mesure où la perte
 ou l’avarie résulte des risques particuliers inhérents à un ou plusieurs des faits
 ci-après:
+
+70
+
 a)
 
 transport effectué en wagon découvert en vertu des Conditions générales de
 transport ou lorsque cela a été expressément convenu et inscrit sur la lettre
 de voiture; sous réserve des dommages subis par les marchandises à la suite
-d’influences atmosphériques, les marchandises chargées en unités de transport intermodal et dans des véhicules routiers fermés acheminés par des wagons ne sont pas considérées comme étant transportées en wagon découvert;
-si, pour le transport des marchandises en wagons découverts, l’expéditeur
-utilise des bâches, le transporteur assume la même responsabilité que celle
-qui lui incombe pour le transport en wagons découverts non bâchés, même
-s’il s’agit des marchandises qui, selon les Conditions générales de transport,
-ne sont pas transportées en wagons découverts;
+d’influences atmosphériques, les marchandises chargées en unités de transport intermodal et dans des véhicules routiers fermés acheminés par des
+wagons ne sont pas considérées comme étant transportées en wagon découvert; si, pour le transport des marchandises en wagons découverts, l’expéditeur utilise des bâches, le transporteur assume la même responsabilité que
+celle qui lui incombe pour le transport en wagons découverts non bâchés,
+même s’il s’agit des marchandises qui, selon les Conditions générales de
+transport, ne sont pas transportées en wagons découverts;
 
 b)
 
@@ -4037,11 +4093,9 @@ nature de certaines marchandises exposées, par des causes inhérentes à
 celle-ci même, à la perte totale ou partielle ou à l’avarie notamment par bris,
 rouille, détérioration intérieure et spontanée, dessiccation, déperdition;
 
-69
-
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 e)
 
@@ -4098,11 +4152,11 @@ Transporteur substitué
 § 1 Lorsque le transporteur a confié, en tout ou en partie, l’exécution du transport à
 un transporteur substitué, que ce soit ou non dans l’exercice d’une faculté qui lui est
 
-70
+71
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 reconnue dans le contrat de transport, le transporteur n’en demeure pas moins responsable de la totalité du transport.
 § 2 Toutes les dispositions des présentes Règles uniformes régissant la responsabilité du transporteur s’appliquent également à la responsabilité du transporteur substitué pour le transport effectué par ses soins. Les art. 36 et 41 s’appliquent lorsqu’une
@@ -4142,11 +4196,11 @@ Art. 29
 Présomption de perte de la marchandise
 
 § 1 L’ayant droit peut, sans avoir à fournir d’autres preuves, considérer la marchandise comme perdue quand elle n’a pas été livrée au destinataire ou tenue à sa disposition dans les 30 jours qui suivent l’expiration des délais de livraison.
-71
+72
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 § 2 L’ayant droit, en recevant le paiement de l’indemnité pour la marchandise
 perdue, peut demander par écrit à être avisé sans délai dans le cas où la marchandise
@@ -4158,7 +4212,7 @@ du contrat de transport et contre restitution de l’indemnité reçue, déducti
 cas échéant, des frais qui auraient été compris dans cette indemnité. Néanmoins, il
 conserve ses droits à indemnité pour dépassement du délai de livraison prévu aux
 art. 33 et 35.
-§ 4 À défaut soit de la demande visée au par. 2, soit d’instructions données dans le
+§ 4 A défaut soit de la demande visée au par. 2, soit d’instructions données dans le
 délai prévu au par. 3, ou encore si la marchandise est retrouvée plus d’un an après le
 paiement de l’indemnité, le transporteur en dispose conformément aux lois et prescriptions en vigueur au lieu où se trouve la marchandise.
 Art. 30
@@ -4190,9 +4244,6 @@ Responsabilité en cas de déchet de route
 généralement un déchet de route par le seul fait du transport, le transporteur ne
 répond que de la partie du déchet qui dépasse, quel que soit le parcours effectué, les
 tolérances ci-dessous:
-
-72
-
 a)
 
 2 % de la masse pour les marchandises liquides ou remises au transport à
@@ -4201,10 +4252,11 @@ l’état humide;
 b)
 
 1 % de la masse pour les marchandises sèches.
+73
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 2 La restriction de responsabilité prévue au par. 1 ne peut être invoquée s’il est
 prouvé, étant donné les circonstances de fait, que la perte ne résulte pas des causes
@@ -4256,11 +4308,11 @@ n’excède pas le quadruple du prix de transport de la partie non perdue de l�
 livraison, l’indemnité prévue au par. 1 se cumule, s’il y a lieu, avec celle prévue à
 l’art. 32.
 
-73
+74
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 § 5 En aucun cas, le cumul de l’indemnité prévue au par. 1 avec celles prévues aux
 art. 30 et 32 ne donne lieu au paiement d’une indemnité excédant celle qui serait due
@@ -4311,18 +4363,17 @@ est fixé, les pièces justificatives nécessaires pour la liquidation définiti
 réclamation, les intérêts ne courent pas entre l’expiration du délai fixé et la remise
 effective de ces pièces.
 
-74
+75
 
 0.742.403.12
-
-COTIF
-
 Art. 38
+
+Chemin de fer
 
 Responsabilité en trafic fer-mer
 
 § 1 Dans les transports fer-mer empruntant les lignes maritimes visées à l’art. 24,
-par. 1 de la Convention, chaque État membre peut, en demandant que la mention
+par. 1 de la Convention, chaque Etat membre peut, en demandant que la mention
 utile soit portée sur la liste des lignes soumises aux présentes Règles uniformes,
 ajouter l’ensemble des causes d’exonération ci-après mentionnées à celles prévues à
 l’art. 23:
@@ -4356,26 +4407,27 @@ dépassement du délai de livraison est dû à une faute du transporteur, du cap
 des marins, du pilote ou des préposés du transporteur.
 § 4 Lorsqu’un même parcours maritime est desservi par plusieurs entreprises inscrites sur la liste des lignes conformément à l’art. 24, par. 1 de la Convention, le
 régime de responsabilité applicable à ce parcours doit être le même pour toutes ces
-entreprises. En outre, lorsque ces entreprises ont été inscrites sur la liste à la demande de plusieurs États membres l’adoption de ce régime doit au préalable faire
-l’objet d’un accord entre ces États.
+entreprises. En outre, lorsque ces entreprises ont été inscrites sur la liste à la demande de plusieurs Etats membres l’adoption de ce régime doit au préalable faire
+l’objet d’un accord entre ces Etats.
 § 5 Les mesures prises en conformité des par. 1 et 4 sont communiquées au Secrétaire général. Elles entrent en vigueur, au plus tôt, à l’expiration d’un délai de 30
-jours à partir du jour auquel le Secrétaire général les notifie aux autres États
+jours à partir du jour auquel le Secrétaire général les notifie aux autres Etats
 membres. Les envois en cours de route ne sont pas affectés par lesdites mesures.
 Art. 39
 
 Responsabilité en cas d’accident nucléaire
 
 Le transporteur est déchargé de la responsabilité qui lui incombe en vertu des présentes Règles uniformes lorsque le dommage a été causé par un accident nucléaire et
-qu’en application des lois et prescriptions d’un État réglant la responsabilité dans le
+qu’en application des lois et prescriptions d’un Etat réglant la responsabilité dans le
 domaine de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre
 personne qui lui est substituée est responsable de ce dommage.
 
-75
+76
 
 0.742.403.12
-Art. 40
 
-Chemin de fer
+COTIF
+
+Art. 40
 
 Personnes dont répond le transporteur
 
@@ -4410,7 +4462,7 @@ l’ayant droit.
 demander que l’état et la masse de la marchandise ainsi que la cause et le montant
 du dommage soient constatés par un expert nommé par les parties au contrat de
 transport ou par voie judiciaire. La procédure est soumise aux lois et prescriptions de
-l’État où la constatation a lieu.
+l’Etat où la constatation a lieu.
 Art. 43
 
 Réclamations
@@ -4420,16 +4472,16 @@ au transporteur contre qui l’action judiciaire peut être exercée.
 § 2 Le droit de présenter une réclamation appartient aux personnes qui ont le droit
 d’actionner le transporteur.
 § 3 L’expéditeur, pour présenter la réclamation, doit produire le duplicata de la
-lettre de voiture. À défaut, il doit produire l’autorisation du destinataire ou apporter
+lettre de voiture. A défaut, il doit produire l’autorisation du destinataire ou apporter
 la preuve que celui-ci a refusé la marchandise.
 § 4 Le destinataire, pour présenter la réclamation, doit produire la lettre de voiture si
 elle lui a été remise.
 
-76
+77
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 5 La lettre de voiture, le duplicata et les autres pièces que l’ayant droit juge utile
 de joindre à la réclamation doivent être présentés soit en originaux, soit en copies, le
@@ -4467,7 +4519,7 @@ vertu de l’art. 17, par. 3.
 transport n’appartient qu’à celui qui a effectué le paiement.
 § 4 L’action judiciaire relative aux remboursements n’appartient qu’à l’expéditeur.
 § 5 L’expéditeur, pour exercer les actions judiciaires, doit produire le duplicata de
-la lettre de voiture. À défaut, il doit produire l’autorisation du destinataire ou apporter la preuve que celui-ci a refusé la marchandise. Au besoin, l’expéditeur doit
+la lettre de voiture. A défaut, il doit produire l’autorisation du destinataire ou apporter la preuve que celui-ci a refusé la marchandise. Au besoin, l’expéditeur doit
 prouver l’absence ou la perte de la lettre de voiture.
 § 6 Le destinataire, pour exercer les actions judiciaires, doit produire la lettre de
 voiture si elle lui a été remise.
@@ -4479,15 +4531,14 @@ Transporteurs qui peuvent être actionnés
 sous réserve des par. 3 et 4, uniquement contre le premier ou le dernier transporteur
 ou contre celui qui exécutait la partie du transport au cours de laquelle s’est produit
 le fait générateur de l’action.
-
-77
+§ 2 Lorsque, dans le cas de transports exécutés par des transporteurs subséquents, le
+transporteur devant livrer la marchandise est inscrit avec son consentement sur la
+78
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-§ 2 Lorsque, dans le cas de transports exécutés par des transporteurs subséquents, le
-transporteur devant livrer la marchandise est inscrit avec son consentement sur la
 lettre de voiture, celui-ci peut être actionné conformément au par. 1, même s’il n’a
 reçu ni la marchandise, ni la lettre de voiture.
 § 3 L’action judiciaire en restitution d’une somme payée en vertu du contrat de
@@ -4510,12 +4561,12 @@ Art. 46
 For
 
 § 1 Les actions judiciaires fondées sur les présentes Règles uniformes peuvent être
-intentées devant les juridictions des États membres désignées d’un commun accord
-par les parties ou devant la juridiction de l’État sur le territoire duquel:
+intentées devant les juridictions des Etats membres désignées d’un commun accord
+par les parties ou devant la juridiction de l’Etat sur le territoire duquel:
 a)
 
 le défendeur a son domicile ou sa résidence habituelle, son siège principal ou
-la succursale ou l’agence qui a conclu le contrat de transport, ou
+la succursale ou l’agence qui a conclu le contrat de transport; ou
 
 b)
 
@@ -4527,7 +4578,7 @@ devant une juridiction compétente aux termes du par. 1, ou lorsque dans un tel 
 un jugement a été prononcé par une telle juridiction, il ne peut être intenté aucune
 nouvelle action judiciaire pour la même cause entre les mêmes parties à moins que
 la décision de la juridiction devant laquelle la première action a été intentée ne soit
-pas susceptible d’être exécutée dans l’État où la nouvelle action est intentée.
+pas susceptible d’être exécutée dans l’Etat où la nouvelle action est intentée.
 Art. 47
 
 Extinction de l’action
@@ -4535,20 +4586,22 @@ Extinction de l’action
 § 1 L’acceptation de la marchandise par l’ayant droit éteint toute action contre le
 transporteur, née du contrat de transport, en cas de perte partielle, d’avarie ou de
 dépassement du délai de livraison.
-
-78
-
-0.742.403.12
-
-COTIF
-
 § 2 Toutefois, l’action n’est pas éteinte:
 a)
 
 en cas de perte partielle ou d’avarie, si:
-1. la perte ou l’avarie a été constatée conformément à l’art. 42 avant
+
+79
+
+0.742.403.12
+1.
+2.
+
+Chemin de fer
+
+la perte ou l’avarie a été constatée conformément à l’art. 42 avant
 l’acceptation de la marchandise par l’ayant droit,
-2. la constatation qui aurait dû être faite conformément à l’art. 42 n’a été
+la constatation qui aurait dû être faite conformément à l’art. 42 n’a été
 omise que par la faute du transporteur;
 
 b)
@@ -4601,7 +4654,8 @@ cas prévu à l’art. 28.
 § 2 La prescription court pour l’action:
 a)
 
-en indemnité pour perte totale: du trentième jour qui suit l’expiration du délai de livraison;
+en indemnité pour perte totale: du trentième jour qui suit l’expiration du
+délai de livraison;
 
 b)
 
@@ -4611,14 +4665,15 @@ c)
 
 dans tous les autres cas: du jour où le droit peut être exercé.
 
-79
+Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
+le délai.
+
+80
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
-le délai.
 § 3 La prescription est suspendue par une réclamation écrite conformément à
 l’art. 43, jusqu’au jour où le transporteur rejette la réclamation par écrit et restitue
 les pièces qui y sont jointes. En cas d’acceptation partielle de la réclamation, la
@@ -4671,13 +4726,12 @@ non payée par lui est répartie entre tous les autres transporteurs ayant parti
 transport, proportionnellement à la part du prix de transport qui revient à chacun
 d’eux.
 
-80
+81
 
 0.742.403.12
-
-COTIF
-
 Art. 51
+
+Chemin de fer
 
 Procédure de recours
 
@@ -4692,7 +4746,7 @@ même instance contre tous les transporteurs avec lesquels il n’a pas transig�
 peine de perdre son recours contre ceux qu’il n’aurait pas assignés.
 § 3 Le juge doit statuer par un seul et même jugement sur tous les recours dont il est
 saisi.
-§ 4 Le transporteur qui désire faire valoir son droit de recours peut saisir les juridictions de l’État sur le territoire duquel un des transporteurs participant au transport a
+§ 4 Le transporteur qui désire faire valoir son droit de recours peut saisir les juridictions de l’Etat sur le territoire duquel un des transporteurs participant au transport a
 son siège principal ou la succursale ou l’agence qui a conclu le contrat de transport.
 § 5 Lorsque l’action doit être intentée contre plusieurs transporteurs, le transporteur
 qui exerce le droit de recours peut choisir entre les juridictions compétentes selon le
@@ -4706,11 +4760,11 @@ Conventions au sujet des recours
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 49 et 50.
 
-81
+82
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Appendice C à la Convention9
 
@@ -4727,7 +4781,7 @@ Champ d’application
 a)
 
 aux transports internationaux ferroviaires des marchandises dangereuses sur
-le territoire des États parties au RID;
+le territoire des Etats parties au RID;
 
 b)
 
@@ -4741,10 +4795,9 @@ Art. 1bis
 
 Définitions
 
-Aux fins du présent Règlement et de son Annexe, le terme «État partie au RID»
-désigne tout État membre de l’Organisation n’ayant pas fait, conformément à
-l’art. 42, par. 1, première phrase, de la Convention, de déclaration relative à ce
-Règlement.
+Aux fins du présent Règlement et de son Annexe, le terme «Etat partie au RID»
+désigne tout Etat membre de l’Organisation n’ayant pas fait, conformément à
+l’art. 42, § 1, première phrase, de la Convention, de déclaration relative à ce Règlement.
 Art. 2
 
 Exemptions
@@ -4755,20 +4808,19 @@ Art. 3
 
 Restrictions
 
-Chaque État partie au RID conserve le droit de réglementer ou d’interdire le transport international des marchandises dangereuses sur son territoire pour des raisons
+Chaque Etat partie au RID conserve le droit de réglementer ou d’interdire le transport international des marchandises dangereuses sur son territoire pour des raisons
 autres que la sécurité durant le transport.
 9
-
-82
 
 Nouvelle teneur selon les D de la Commission d’experts du RID des 20 nov. 2009 et
 20 mai 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 2345).
 
+83
+
 0.742.403.12
-
-COTIF
-
 Art. 4
+
+Chemin de fer
 
 Autres prescriptions
 
@@ -4805,16 +4857,16 @@ du 3 juin 1999 portant modification à la Convention relative aux transports int
 
 10
 
+84
+
 L’Annexe et ses modifications ne sont publiés ni dans le RO ni dans le RS.
 Des tirés à part du RID incluant l’Annexe sont disponibles sur le site de l’Organisation
 intergouvernementale pour les transports internationaux ferroviaires (OTIF):
 www.otif.org/
 
-83
-
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Appendice D à la Convention11
 
@@ -4866,8 +4918,6 @@ confie un véhicule doit s’assurer que sont inscrits sur le véhicule:
 
 11
 
-84
-
 a)
 
 l’indication du détenteur;
@@ -4877,12 +4927,14 @@ b)
 le cas échéant, l’indication de l’entreprise de transport ferroviaire au parc de
 véhicules de laquelle le véhicule est incorporé;
 
-Mis à jour selon la D de la Commission de révision des 25/26 juin 2014, en vigueur pour
-la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+Mis à jour selon la D de la Commission de révision du 26 juin 2014, en vigueur pour la
+Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+
+85
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 c)
 
@@ -4898,7 +4950,7 @@ Art. 4
 
 Responsabilité en cas de perte ou d’avarie d’un véhicule
 
-§ 1 À moins qu’elle ne prouve que le dommage ne résulte pas de sa faute,
+§ 1 A moins qu’elle ne prouve que le dommage ne résulte pas de sa faute,
 l’entreprise de transport ferroviaire à qui le véhicule a été confié pour utilisation en
 tant que moyen de transport répond du dommage résultant de la perte ou de l’avarie
 du véhicule ou de ses accessoires.
@@ -4934,11 +4986,11 @@ qui suivent le jour de l’arrivée de sa demande ou bien lorsqu’il n’a reç
 indication sur le lieu où se trouve le véhicule. Ce délai est augmenté de la durée
 d’immobilisation du véhicule pour toute cause non imputable à l’entreprise de transport ferroviaire ou pour avarie.
 
-85
+86
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 § 2 Si le véhicule considéré comme perdu est retrouvé après le paiement de
 l’indemnité, l’ayant droit peut, dans un délai de six mois à compter de la réception
@@ -4988,11 +5040,11 @@ ou ces autres personnes agissent dans l’exercice de leurs fonctions.
 § 2 Sauf convention contraire entre les parties au contrat, les gestionnaires de
 l’infrastructure, sur laquelle l’entreprise de transport ferroviaire utilise le véhicule en
 tant que moyen de transport, sont considérés comme des personnes au service desquelles l’entreprise de transport ferroviaire recourt.
-86
+87
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 3 Les par. 1 et 2 s’appliquent également en cas de subrogation conformément à
 l’art. 8.
@@ -5017,8 +5069,8 @@ For
 uniformes peuvent être exercées devant la juridiction désignée d’un commun accord
 entre les parties au contrat.
 § 2 Sauf convention contraire entre les parties, la juridiction compétente est celle de
-l’État membre où le défendeur a son siège. Si le défendeur n’a pas de siège dans un
-État membre, la juridiction compétente est celle de l’État membre où le dommage
+l’Etat membre où le défendeur a son siège. Si le défendeur n’a pas de siège dans un
+Etat membre, la juridiction compétente est celle de l’Etat membre où le dommage
 s’est produit.
 Art. 12
 
@@ -5026,6 +5078,9 @@ Prescription
 
 § 1 Les actions fondées sur les art. 4 et 7 sont prescrites par trois ans.
 § 2 La prescription court:
+
+88
+
 a)
 
 pour les actions fondées sur l’art. 4, du jour où la perte ou l’avarie du véhicule a été constatée ou du jour où l’ayant droit pouvait considérer le véhicule
@@ -5035,11 +5090,9 @@ b)
 
 pour les actions fondées sur l’art. 7, du jour où le dommage s’est produit.
 
-87
-
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Appendice E à la Convention12
 
@@ -5060,7 +5113,7 @@ Champ d’application
 infrastructure ferroviaire aux fins de transports internationaux au sens des Règles
 uniformes CIV et des Règles uniformes CIM. Il en est ainsi quels que soient le siège
 et la nationalité des parties au contrat. Les présentes Règles uniformes s’appliquent
-même lorsque l’infrastructure ferroviaire est gérée ou utilisée par des États ou par
+même lorsque l’infrastructure ferroviaire est gérée ou utilisée par des Etats ou par
 des institutions ou organisations gouvernementales.
 § 2 Sous réserve de l’art. 21, les présentes Règles uniformes ne s’appliquent pas à
 d’autres relations de droit, comme notamment:
@@ -5080,26 +5133,25 @@ Art. 2
 Déclaration relative à la responsabilité en cas de dommages
 corporels
 
-§ 1 Chaque État peut, à tout moment, déclarer qu’il n’appliquera pas aux victimes
+§ 1 Chaque Etat peut, à tout moment, déclarer qu’il n’appliquera pas aux victimes
 d’accidents survenus sur son territoire l’ensemble des dispositions relatives à la
-responsabilité en cas de dommages corporels, lorsque les victimes sont ses ressortissants ou des personnes ayant leur résidence habituelle dans cet État.
-§ 2 L’État qui a fait une déclaration conformément au par. 1 peut y renoncer à tout
+responsabilité en cas de dommages corporels, lorsque les victimes sont ses ressortissants ou des personnes ayant leur résidence habituelle dans cet Etat.
+§ 2 L’Etat qui a fait une déclaration conformément au par. 1 peut y renoncer à tout
 moment en informant le dépositaire. Cette renonciation prend effet un mois après la
-date à laquelle le dépositaire en donne connaissance aux États membres.
+date à laquelle le dépositaire en donne connaissance aux Etats membres.
 
 12
 
-88
-
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009
-(RO 2011 5075). Mis à jour selon la D de la Commission de révision des 25/26 juin 2014,
-en vigueur pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+(RO 2011 5073). Mis à jour selon la D de la Commission de révision du 26 juin 2014, en
+vigueur pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+
+89
 
 0.742.403.12
-
-COTIF
-
 Art. 3
+
+Chemin de fer
 
 Définitions
 
@@ -5113,14 +5165,14 @@ ferroviaires et à la sécurité du trafic;
 b)
 
 «gestionnaire» désigne celui qui met à disposition une infrastructure ferroviaire et qui a des responsabilités conformément aux lois et prescriptions en
-vigueur dans l’État dans lequel se situe l’infrastructure;
+vigueur dans l’Etat dans lequel se situe l’infrastructure;
 
 c)
 
 «transporteur» désigne celui qui transporte par rail des personnes ou des
 marchandises en trafic international sous le régime des Règles uniformes
 CIV ou des Règles uniformes CIM et qui détient une licence conformément
-aux lois et prescriptions relatives à l’octroi et à la reconnaissance des licences en vigueur dans l’État dans lequel la personne exerce cette activité;
+aux lois et prescriptions relatives à l’octroi et à la reconnaissance des licences en vigueur dans l’Etat dans lequel la personne exerce cette activité;
 
 d)
 
@@ -5135,13 +5187,13 @@ leurs auxiliaires;
 
 f)
 
-«licence» désigne l’autorisation délivrée par un État à une entreprise ferroviaire, conformément aux lois et prescriptions en vigueur dans cet État, par
+«licence» désigne l’autorisation délivrée par un Etat à une entreprise ferroviaire, conformément aux lois et prescriptions en vigueur dans cet Etat, par
 laquelle sa capacité de transporteur est reconnue;
 
 g)
 
 «certificat de sécurité» désigne le document attestant, conformément aux
-lois et prescriptions en vigueur dans l’État dans lequel se situe l’infrastructure, qu’en ce qui concerne le transporteur:
+lois et prescriptions en vigueur dans l’Etat dans lequel se situe l’infrastructure, qu’en ce qui concerne le transporteur:
 – l’organisation interne de l’entreprise, ainsi que
 – le personnel à employer et les véhicules à utiliser sur l’infrastructure;
 répondent aux exigences imposées en matière de sécurité en vue d’assurer
@@ -5156,11 +5208,11 @@ toute stipulation qui, directement ou indirectement, dérogerait à ces Règles 
 Règles uniformes ou fixer un montant maximal d’indemnité pour les dommages
 matériels.
 
-89
+90
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Titre II
 
@@ -5171,7 +5223,7 @@ Art. 5
 Contenu et forme
 
 § 1 Les relations entre le gestionnaire et le transporteur ou toute autre personne
-autorisée à conclure un contrat de cette nature conformément aux lois et prescriptions en vigueur dans l’État dans lequel se situe l’infrastructure sont réglées par un
+autorisée à conclure un contrat de cette nature conformément aux lois et prescriptions en vigueur dans l’Etat dans lequel se situe l’infrastructure sont réglées par un
 contrat d’utilisation.
 § 2 Le contrat règle les détails nécessaires pour déterminer les conditions administratives, techniques et financières de l’utilisation.
 § 3 Le contrat doit être constaté par écrit ou sous une forme équivalente. L’absence
@@ -5184,13 +5236,13 @@ Droit non affecté
 
 § 1 Les dispositions de l’art. 5 tout comme celles des art. 6, 7 et 22 n’affectent pas
 les obligations que les parties au contrat d’utilisation de l’infrastructure sont tenues
-de remplir conformément aux lois et prescriptions en vigueur dans l’État dans lequel
+de remplir conformément aux lois et prescriptions en vigueur dans l’Etat dans lequel
 se situe l’infrastructure, y compris, le cas échéant, le droit de l’Union européenne.
 § 2 Les dispositions des art. 8 et 9 n’affectent pas les obligations que les parties au
-contrat d’utilisation de l’infrastructure sont tenues de remplir dans un État membre
-de l’UE ou dans un État où la législation de l’Union européenne s’applique par suite
+contrat d’utilisation de l’infrastructure sont tenues de remplir dans un Etat membre
+de l’UE ou dans un Etat où la législation de l’Union européenne s’applique par suite
 d’accords internationaux conclus avec l’Union européenne.
-§ 3 Les dispositions des par. 1 et 2 concernent en particulier:
+§ 3 Les dispositions des §§ 1 et 2 concernent en particulier:
 a)
 
 les accords à conclure entre les entreprises ferroviaires ou les candidats autorisés et les gestionnaires d’infrastructure;
@@ -5214,7 +5266,7 @@ de réduire au minimum les retards et perturbations d’exploitation et d’amé
 
 f)
 
-les mesures d’indemnisation en faveur des clients, et
+les mesures d’indemnisation en faveur des clients; et
 
 g)
 
@@ -5228,11 +5280,11 @@ Obligations particulières du transporteur et du gestionnaire
 Le personnel à employer et les véhicules à utiliser doivent répondre aux exigences
 de sécurité. Le gestionnaire peut exiger que le transporteur prouve, par la présentation d’une licence et d’un certificat de sécurité valables ou de copies certifiées
 conformes ou de toute autre manière, que ces conditions sont remplies.
-90
+91
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 § 2 Le transporteur doit faire connaître au gestionnaire tout événement susceptible
 d’affecter la validité de sa licence, de ses certificats de sécurité, ou des autres éléments de preuve.
@@ -5279,11 +5331,11 @@ résulte pas de sa faute.
 § 5 Les parties au contrat peuvent convenir de conditions dérogeant aux dispositions
 du par. 1, let. c) et d) et du par. 4.
 
-91
+92
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Titre III
 
@@ -5339,13 +5391,12 @@ uniformes et sans préjudice de son recours éventuel contre le tiers.
 § 4 Les parties au contrat peuvent convenir si, et dans quelle mesure, le gestionnaire
 est responsable des dommages causés au transporteur par un retard ou par une perturbation dans l’exploitation.
 
-92
+93
 
 0.742.403.12
-
-COTIF
-
 Art. 9
+
+Chemin de fer
 
 Responsabilité du transporteur
 
@@ -5396,11 +5447,11 @@ transporteur ont contribué au dommage, chaque partie au contrat ne répond que 
 la mesure où les causes qui lui sont imputables en vertu des art. 8 et 9 ont contribué
 au dommage. S’il est impossible de constater dans quelle mesure les causes respectives ont contribué au dommage, chaque partie supporte le dommage qu’elle a subi.
 § 2 Le par. 1 est applicable par analogie lorsque des causes imputables au gestionnaire et des causes imputables à plusieurs transporteurs empruntant la même infrastructure ferroviaire ont contribué au dommage.
-93
+94
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 § 3 En cas de dommages visés à l’art. 9, le par. 1, première phrase, est applicable
 par analogie lorsque des causes imputables à plusieurs transporteurs utilisant la
@@ -5460,13 +5511,12 @@ il est fixé une limite maximale de 175 000 unités de compte en capital ou en r
 annuelle correspondant à ce capital, pour chaque personne, dans le cas où le droit
 national prévoit une limite maximale d’un montant inférieur.
 
-94
+95
 
 0.742.403.12
-
-COTIF
-
 Art. 15
+
+Chemin de fer
 
 Déchéance du droit d’invoquer les limites de responsabilité
 
@@ -5489,9 +5539,12 @@ Art. 17
 
 Responsabilité en cas d’accident nucléaire
 
-Le gestionnaire et le transporteur sont déchargés de la responsabilité qui leur incombe en vertu des présentes Règles uniformes lorsque le dommage a été causé par
-un accident nucléaire et qu’en application des lois et prescriptions d’un État réglant
-la responsabilité dans le domaine de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre personne qui lui est substituée est responsable de ce dommage.
+Le gestionnaire et le transporteur sont déchargés de la responsabilité qui leur
+incombe en vertu des présentes Règles uniformes lorsque le dommage a été causé
+par un accident nucléaire et qu’en application des lois et prescriptions d’un Etat
+réglant la responsabilité dans le domaine de l’énergie nucléaire, l’exploitant d’une
+installation nucléaire ou une autre personne qui lui est substituée est responsable de
+ce dommage.
 Art. 18
 
 Responsabilité pour les auxiliaires
@@ -5513,11 +5566,11 @@ Les parties au contrat peuvent convenir des conditions dans lesquelles elles fon
 valoir ou renoncent à faire valoir leurs droits aux dommages-intérêts à l’égard de
 l’autre partie au contrat.
 
-95
+96
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Titre IV
 
@@ -5554,10 +5607,10 @@ Art. 24
 For
 
 § 1 Les actions judiciaires fondées sur les présentes Règles uniformes peuvent être
-intentées devant les juridictions des États membres désignées d’un commun accord
+intentées devant les juridictions des Etats membres désignées d’un commun accord
 par les parties au contrat.
 § 2 Sauf convention contraire entre les parties, la juridiction compétente est celle de
-l’État membre où le gestionnaire a son siège.
+l’Etat membre où le gestionnaire a son siège.
 Art. 25
 
 Prescription
@@ -5569,13 +5622,13 @@ ans.
 du lendemain du décès, sans que ce délai puisse toutefois dépasser cinq ans à compter du lendemain de l’événement dommageable.
 § 4 Une action récursoire d’une personne tenue responsable pourra être exercée
 même après l’expiration du délai de prescription prévu au par. 1, si elle l’est dans le
-délai déterminé par la loi de l’État où les poursuites sont engagées. Toutefois, ce
+délai déterminé par la loi de l’Etat où les poursuites sont engagées. Toutefois, ce
 délai ne pourra être inférieur à 90 jours à compter de la date à laquelle la personne
-96
-
-COTIF
+97
 
 0.742.403.12
+
+Chemin de fer
 
 qui exerce l’action récursoire a réglé la réclamation ou a elle-même reçu signification de l’assignation.
 § 5 La prescription est suspendue lorsque les parties au litige conviennent d’une
@@ -5584,11 +5637,11 @@ Titre V de la Convention.
 § 6 Par ailleurs, la suspension et l’interruption de la prescription sont réglées par le
 droit national.
 
-97
+98
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 Appendice F à la Convention13
 
@@ -5613,19 +5666,17 @@ termes définis à l’art. 2 des ATMF, le terme:
 
 13
 
-98
-
 a)
 
 «voiture» désigne un véhicule ferroviaire, non pourvu de moyen de traction,
-qui est destiné à transporter des voyageurs; ce terme englobe les fourgons à
-bagages destinés à être transportés dans un train de voyageurs;
+qui est destiné à transporter des voyageurs; ce terme englobe un fourgon à
+bagages destiné à être transporté dans un train de voyageurs;
 
 b)
 
 «projet à un stade avancé de développement» désigne tout projet dont la
 phase de planification/construction a atteint un stade tel que tout changement
-dans les spécifications techniques serait inacceptable pour l’État partie concerné. Un tel obstacle peut être de nature légale, contractuelle, économique,
+dans les spécifications techniques serait inacceptable pour l’Etat partie concerné. Un tel obstacle peut être de nature légale, contractuelle, économique,
 financière, sociale ou environnementale et doit être dûment démontré;
 
 c)
@@ -5645,14 +5696,16 @@ e)
 de normalisation international reconnu selon les procédures qui lui sont
 propres;
 
-Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009
-(RO 2011 5075). Mis à jour selon les D de la Commission de révision des
-25/26 juin 2014 (RO 2015 2131) et des 27/28 févr. 2018, en vigueur pour la Suisse depuis
-le 1er mars 2019 (RO 2019 951).
+Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
+pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073). Mis à jour selon la D de la
+Commission de révision du 26 juin 2014, en vigueur pour la Suisse depuis le
+1er juil. 2015 (RO 2015 2131).
+
+99
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 f)
 
@@ -5695,7 +5748,7 @@ les normes techniques et les PTU sont axées sur les performances; le cas
 
 Art. 4
 
-Élaboration de normes techniques et de PTU
+Elaboration de normes techniques et de PTU
 
 § 1 L’élaboration de normes techniques concernant le matériel ferroviaire et la
 normalisation des produits et des procédures industriels sont du ressort des organismes de normalisation nationaux et internationaux reconnus.
@@ -5712,7 +5765,7 @@ Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4 de 
 § 2 Peut déposer une demande de validation d’une norme technique:
 a)
 
-tout État partie;
+tout Etat partie;
 
 b)
 
@@ -5722,12 +5775,13 @@ c)
 
 tout organisme de normalisation national ou international chargé de la normalisation dans le domaine ferroviaire; l’art. 3, par. 2, est pris en compte;
 
-99
+100
+
+COTIF
 
 0.742.403.12
-d)
 
-Chemin de fer
+d)
 
 toute association internationale représentative, pour les membres de laquelle
 l’existence des normes techniques relatives au matériel ferroviaire est indispensable pour des raisons de sécurité et d’économie dans l’exercice de leur
@@ -5750,7 +5804,7 @@ Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4 de 
 modifie selon le par. 1:
 a)
 
-tout État partie;
+tout Etat partie;
 
 b)
 
@@ -5773,33 +5827,33 @@ incorrectement motivée ou injustifiée. La demande doit comporter une évaluati
 des conséquences sociales, économiques et environnementales.
 Art. 7a
 
-Évaluation des conséquences
+Evaluation des conséquences
 
 § 1 La Commission d’experts techniques prend sa décision après avoir considéré les
 motifs et éléments justificatifs fournis par le demandeur.
-§ 2 L’évaluation précise l’impact probable pour l’ensemble des États parties, des
+§ 2 L’évaluation précise l’impact probable pour l’ensemble des Etats parties, des
 opérateurs et des autres acteurs afférents concernés. Si la proposition a un impact sur
 des PTU autres que celle visée directement par la proposition, ces interfaces doivent
 être également prises en compte.
 § 3 L’ensemble des entités concernées participent à l’évaluation en fournissant, à
 titre gracieux, les données requises, à moins qu’elles ne soient protégées par des
 droits de propriété intellectuelle.
-100
+101
 
 0.742.403.12
-
-COTIF
-
 Art. 8
+
+Chemin de fer
 
 PTU
 
 § 1 Les PTU adoptées sont publiées sur le site Web de l’Organisation.
 Par. 2 En principe, chaque sous-système est soumis à une PTU. Au besoin, un soussystème pourra être couvert par plusieurs PTU et une PTU couvrir plusieurs soussystèmes.
 § 2a Les PTU s’appliquent aux sous-systèmes neufs. Elles s’appliquent également à
-un sous-système existant lorsque celui-ci a été rénové ou renouvelé. Cette application doit être conforme à la stratégie de migration visée au par. 4, let. f).
-§ 3 Au terme du processus de notification prévu à l’art. 35, par. 3 et 4 de la Convention et au minimum un mois avant l’entrée en vigueur, le Secrétaire général publie
-sur le site Web de l’Organisation:
+un sous-système existant lorsque celui-ci a été rénové ou renouvelé. Cette application doit être conforme à la stratégie de migration visée au §4, let. f).
+§ 3 Au terme du processus de notification prévu à l’art. 35, §3 et 4 de la Convention
+et au minimum un mois avant l’entrée en vigueur, le Secrétaire général publie sur le
+site Web de l’Organisation:
 a)
 
 la PTU adoptée et notifiée;
@@ -5810,7 +5864,7 @@ la date de son entrée en vigueur;
 
 c)
 
-la liste des États parties auxquels elle s’applique;
+la liste des Etats parties auxquels elle s’applique;
 
 d)
 
@@ -5832,7 +5886,7 @@ c)
 définir les spécifications technico-fonctionnelles qui doivent être respectées
 par chaque sous-système et ses interfaces vis-à-vis d’autres sous-systèmes.
 Au besoin, ces spécifications peuvent varier en fonction de l’utilisation du
-sous-système, par exemple en fonction des catégories de ligne, de nœud
+sous-système, par exemple en fonction des catégories de ligne, de moyeu
 et/ou de véhicules;
 
 d)
@@ -5845,50 +5899,39 @@ e)
 
 préciser, dans chaque cas considéré, les procédures à appliquer pour évaluer
 la conformité aux dispositions des PTU. Ces procédures reposent sur les
-modules d’évaluation définis dans une PTU générale visée au par. 8;
+modules d’évaluation définis dans une PTU générale visée au § 8;
 
 f)
 
 indiquer la stratégie de mise en œuvre des PTU. Il est nécessaire, en particulier, de spécifier les étapes à franchir pour opérer une transition progressive
 de la situation existante à la situation finale où la conformité à la PTU est la
-norme; pour chaque étape, des dispositions transitoires appropriées sont incluses;
+norme; pour chaque étape, des dispositions transitoires appropriées sont
+incluses; et
 
 g)
 
-préciser, pour le personnel concerné, les qualifications professionnelles ainsi
-que les conditions sanitaires et de sécurité au travail exigées pour l’exploita-
+précisent, pour le personnel concerné, les qualifications professionnelles
+ainsi que les conditions sanitaires et de sécurité au travail exigées pour
 
-101
+102
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-tion et la maintenance du sous-système concerné, ainsi que pour la mise en
-œuvre de la PTU;
-h)
-
-indiquer les dispositions applicables aux sous-systèmes et véhicules existants, en particulier en cas de réaménagement et de renouvellement et, dans
-ces cas, les travaux de modification qui nécessitent une demande de nouvelle
-admission;
-
-i)
-
-indiquer les paramètres des véhicules et des sous-systèmes fixes que
-l’entreprise ferroviaire doit vérifier et les procédures à appliquer à cet effet
-afin d’assurer la compatibilité entre les véhicules et les itinéraires sur lesquels ils doivent être exploités.
-
+l’exploitation et la maintenance du sous-système concerné, ainsi que pour la
+mise en œuvre de la PTU.
 § 5 Chaque PTU doit être élaborée sur la base d’un examen d’un sous-système
 existant et préciser un ou plusieurs sous-systèmes cibles pouvant être obtenus progressivement dans un laps de temps raisonnable. En conséquence, l’adoption progressive des PTU et la conformité avec celles-ci permettent progressivement de
 réaliser l’interopérabilité du système ferroviaire.
 § 6 Les PTU doivent préserver, de manière appropriée, la compatibilité du système
-ferroviaire existant de chaque État partie. Au regard de cet objectif, il peut être
+ferroviaire existant de chaque Etat partie. Au regard de cet objectif, il peut être
 prévu, dans chaque PTU, une disposition traitant de «cas spécifiques» applicables à
-un ou à plusieurs États parties dans les domaines des réseaux et des véhicules; une
+un ou à plusieurs Etats parties dans les domaines des réseaux et des véhicules; une
 attention toute particulière doit être portée au gabarit de chargement, à l’écartement
 de la voie ou à l’espace entre les voies et aux véhicules au départ ou à destination de
 pays tiers. Pour chaque cas spécifique, les PTU stipulent les règles de mise en œuvre
-des éléments indiqués au par. 4, let. c) à g).
+des éléments indiqués au §4, let. c) à g).
 § 7 Les aspects techniques correspondant aux exigences essentielles qui ne peuvent
 pas être explicitement couverts par la PTU, seront clairement identifiés dans cette
 prescription comme «points ouverts».
@@ -5909,45 +5952,44 @@ Lacunes constatées dans les PTU
 § 1 S’il vient à l’attention de la Commission d’experts techniques qu’une PTU
 adoptée comporte des erreurs ou des lacunes, y compris si une PTU ne remplit pas
 pleinement les exigences essentielles, la Commission prend les mesures qui
-s’imposent, et notamment:
-
-102
-
-0.742.403.12
-
-COTIF
-
+s’imposent, notamment:
 a)
 
-décide si les PTU concernées devraient être modifiées conformément aux
-art. 6 et 8;
+décide si les PTU concernées ne devraient pas être modifiées conformément
+aux art. 6 et 8; et
 
 b)
 
 fait des recommandations concernant des solutions provisoires justifiées.
 
-§ 2 Les États parties, les organisations régionales et les organismes d’évaluation
+§ 2 Les Etats parties, les organisations régionales et les organismes d’évaluation
 sont tenus d’informer sans tarder le Secrétaire général de toute erreur ou lacune
 constatée dans une PTU.
+
+103
+
+0.742.403.12
 Art. 9
+
+Chemin de fer
 
 Déclarations
 
-§ 1 Tout État partie peut, dans un délai de quatre mois à dater du jour de la notification par le Secrétaire général de la décision de la Commission d’experts techniques,
+§ 1 Tout Etat partie peut, dans un délai de quatre mois à dater du jour de la notification par le Secrétaire général de la décision de la Commission d’experts techniques,
 faire une déclaration motivée auprès de celui-ci, selon laquelle il n’appliquera pas ou
 que partiellement la norme technique validée ou la PTU adoptée en ce qui concerne
 l’infrastructure ferroviaire située sur son territoire et le trafic sur cette infrastructure.
-§ 2 Les États parties ayant fait une déclaration conformément au par. 1 ne sont pas
-pris en compte dans la fixation du nombre des États qui doivent formuler une objection conformément à l’art. 35, par. 4 de la Convention, afin qu’une décision de la
+§ 2 Les Etats parties ayant fait une déclaration conformément au par. 1 ne sont pas
+pris en compte dans la fixation du nombre des Etats qui doivent formuler une objection conformément à l’art. 35, par. 4 de la Convention, afin qu’une décision de la
 Commission d’experts techniques n’entre pas en vigueur.
-§ 3 L’État, qui a fait une déclaration conformément au par. 1, peut y renoncer à tout
+§ 3 L’Etat, qui a fait une déclaration conformément au par. 1, peut y renoncer à tout
 moment en informant le Secrétaire général. Cette renonciation prend effet le premier
 jour du deuxième mois suivant l’information.
 Art. 10
 
 Abrogation de l’Unité Technique
 
-L’entrée en vigueur, dans tous les États parties à la Convention internationale sur
+L’entrée en vigueur, dans tous les Etats parties à la Convention internationale sur
 l’Unité Technique des chemins de fer, signée à Berne le 21 octobre 1882, dans sa
 teneur de 193814, des PTU adoptées par la Commission d’experts techniques conformément à l’art. 6, par. 1, entraîne l’abrogation de ladite Convention.
 Art. 11
@@ -5955,55 +5997,57 @@ Art. 11
 Primauté des PTU
 
 § 1 Après l’entrée en vigueur des PTU, adoptées par la Commission d’experts
-techniques conformément à l’art. 6, par. 1, les normes techniques et les PTU, priment, dans les relations entre les États parties, sur les dispositions de la Convention
+techniques conformément à l’art. 6, par. 1, les normes techniques et les PTU, priment, dans les relations entre les Etats parties, sur les dispositions de la Convention
 internationale sur l’Unité Technique des chemins de fer, signée à Berne le
 21 octobre 1882, dans sa teneur de 1938.
 § 2 Après l’entrée en vigueur des PTU, adoptées par la Commission d’experts
 techniques conformément à l’art. 6, par. 1, les présentes Règles uniformes ainsi que
-les normes techniques et les PTU priment, dans les États parties, sur les dispositions
+les normes techniques et les PTU priment, dans les Etats parties, sur les dispositions
 techniques:
 a)
-
-14
 
 du Règlement pour l’emploi réciproque des voitures et des fourgons en trafic
 international (RIC);
 
-Non publié au RO
-
-103
-
-0.742.403.12
 b)
-
-Art. 12
-
-Chemin de fer
 
 du Règlement pour l’emploi réciproque des wagons en trafic international
 (RIV).
+
+Art. 12
+
 Spécifications techniques nationales
 
-§ 1 Les États parties veillent à informer le Secrétaire général de leurs spécifications
+§ 1 Les Etats parties veillent à informer le Secrétaire général de leurs spécifications
 techniques nationales applicables aux véhicules ferroviaires. Le Secrétaire général
 publie ces spécifications dans la banque de données visée à l’art. 13 des Règles
 uniformes ATMF.
+14
+
+104
+
+Non publié au RO
+
+0.742.403.12
+
+COTIF
+
 L’information est communiquée au Secrétaire général dans les trois mois suivant la
 date d’entrée en vigueur des Règles uniformes révisées.
 La disposition temporaire ne peut rester en vigueur que jusqu’à sa mise en vigueur
-ou jusqu’à la mise en vigueur d’une spécification analogue par l’adoption de prescriptions conformément aux articles ci-dessus. L’État partie peut, à tout moment,
+ou jusqu’à la mise en vigueur d’une spécification analogue par l’adoption de prescriptions conformément aux articles ci-dessus. L’Etat partie peut, à tout moment,
 retirer la disposition temporaire et le notifier au Secrétaire général.
-§ 2 Lorsqu’une PTU a été adoptée ou amendée, l’État partie veille à ce que le
+§ 2 Lorsqu’une PTU a été adoptée ou amendée, l’Etat partie veille à ce que le
 Secrétaire général soit informé (avec les éléments justificatifs à l’appui) des spécifications techniques nationales mentionnées au par. 1 auxquelles il faudra continuer à
 se conformer pour pouvoir garantir la compatibilité technique entre les véhicules et
 son réseau; ces spécifications englobent les règles nationales applicables aux «points
 ouverts» des prescriptions techniques et aux cas spécifiques dûment identifiés dans
 la prescription technique.
-L’information communiquée comporte l’indication du ou des «points ouverts» et/ou
-du ou des «cas spécifiques» de la PTU auquel/auxquels se rapporte chaque spécification technique nationale.
+L’information communiquée comporte l’indication du/des «point(s) ouvert(s)» et/ou
+du/des «cas spécifique(s)» de la PTU auquel/auxquels se rapporte chaque spécification technique nationale.
 Les spécifications techniques nationales ne restent valides que si le Secrétaire général reçoit la notification dans les six mois suivant la date d’entrée en vigueur de la
 prescription technique en question ou de la modification qui lui a été apportée.
-§ 3 L’information communiquée comporte le texte intégral de la disposition technique nationale dans une langue officielle de l’État partie, ainsi que le titre et un
+§ 3 L’information communiquée comporte le texte intégral de la disposition technique nationale dans une langue officielle de l’Etat partie, ainsi que le titre et un
 résumé dans l’une des langues officielles de l’OTIF.
 Art. 13
 
@@ -6013,36 +6057,14 @@ Tableau d’équivalence
 demande d’admission technique, les spécifications techniques nationales conformes
 à l’art. 12 sont classées conformément à la liste des paramètres et aux principes
 définis dans l’annexe au présent Appendice. Le classement est effectué sous la
-responsabilité de la Commission d’experts techniques. Les États parties et les organisations régionales coopèrent avec la Commission d’experts techniques et le Secrétaire général dans l’exécution de cette tâche.
+responsabilité de la Commission d’experts techniques. Les Etats parties et les organisations régionales coopèrent avec la Commission d’experts techniques et le Secrétaire général dans l’exécution de cette tâche.
 § 2 La Commission d’experts techniques peut réviser l’annexe en tenant compte de
-l’expérience acquise en matière d’acceptation croisée des véhicules dans les États
+l’expérience acquise en matière d’acceptation croisée des véhicules dans les Etats
 parties.
-
-104
-
-COTIF
-
-0.742.403.12
-
 § 3 La Commission d’experts techniques veille à l’établissement d’un document de
 référence référençant de manière croisée l’ensemble des spécifications techniques
 nationales notifiées. Ledit document, qui mentionne aussi les dispositions pertinentes des PTU et des STI correspondantes (art. 8, par. 9), sera publié sur le site
 Web de l’Organisation et tenu à jour.
-§ 4 Prenant dûment en compte l’opinion des États parties concernés et des organisations régionales impliquées, la Commission d’experts techniques peut décider de
-déclarer l’équivalence, en termes de sécurité ferroviaire:
-a)
-
-entre les spécifications techniques nationales de différents États parties;
-
-b)
-
-entre les dispositions des PTU et celles des STI correspondantes;
-
-c)
-
-entre les spécifications techniques nationales d’un ou de plusieurs États parties et les dispositions des PTU et/ou celles des STI.
-
-L’équivalence déclarée sera indiquée dans un tableau d’équivalence dans le document de référence mentionné au par. 3 ci-dessus.
 
 105
 
@@ -6050,15 +6072,39 @@ L’équivalence déclarée sera indiquée dans un tableau d’équivalence dans
 
 Chemin de fer
 
+§ 4 Prenant dûment en compte l’opinion des Etats parties concernés et des organisations régionales impliquées, la Commission d’experts techniques peut décider de
+déclarer l’équivalence, en termes de sécurité ferroviaire:
+a)
+
+entre les spécifications techniques nationales de différents Etats parties;
+
+b)
+
+entre les dispositions des PTU et celles des STI correspondantes;
+
+c)
+
+entre les spécifications techniques nationales d’un ou de plusieurs Etats parties et les dispositions des PTU et/ou celles des STI.
+
+L’équivalence déclarée sera indiquée dans un tableau d’équivalence dans le document de référence mentionné au par. 3 ci-dessus.
+
+106
+
+0.742.403.12
+
+COTIF
+
 Annexe
 
 Paramètres à vérifier en rapport avec l’admission technique
 de véhicules non conformes aux PTU et classification des
 spécifications techniques nationales
 1.
-1.1
 
 Liste des paramètres
+
+1.1
+
 Documentation générale
 La documentation générale (comprenant la description du véhicule neuf,
 renouvelé ou réaménagé et son usage prévu, les informations sur la conception, la réparation, l’exploitation et l’entretien, le dossier technique, etc.)
@@ -6079,15 +6125,16 @@ de roulement, etc.)
 
 1.4
 
-Équipements de freinage
+Equipements de freinage
 Dispositifs de freinage (y compris la protection anti-enrayage, la commande
-de freinage, la puissance de freinage en modes service, stationnement et urgence)
+de freinage, la puissance de freinage en modes service, stationnement et
+urgence)
 
 1.5
 
-Dispositifs associés aux voyageurs
-Les installations à l’usage des voyageurs et l’environnement des voyageurs
-(y compris les vitres et les portes des voitures de voyageurs, les besoins particuliers des personnes à mobilité réduite, etc.)
+Dispositifs associés aux passagers
+Installations à l’usage des passagers et environnement des passagers (y
+compris les vitres et les portes des voitures à passagers, les besoins particuliers des personnes à mobilité réduite, etc.)
 
 1.6
 
@@ -6104,13 +6151,12 @@ logiciel
 Les avertisseurs extérieurs, la signalétique, les fonctions et l’intégrité du
 logiciel, par exemple les fonctions conditionnant la sécurité et ayant une incidence sur le comportement du train, y compris du bus de train
 
-106
+107
 
 0.742.403.12
-
-COTIF
-
 1.8
+
+Chemin de fer
 
 Systèmes d’alimentation en énergie et de commande à bord
 La propulsion à bord, les systèmes d’alimentation et de commande,
@@ -6130,14 +6176,14 @@ Protection contre l’incendie et évacuation
 1.11
 
 Maintenance
+Installations à bord et interfaces de la maintenance
 
 1.12
 
 Contrôle-commande et signalisation à bord
-
-Installations à bord et interfaces de la maintenance
 L’ensemble de l’équipement de bord servant à assurer la sécurité, à commander et à contrôler les mouvements des trains autorisés à circuler sur le
 réseau et ses effets sur la partie «sol» du système ferroviaire
+
 1.13
 
 Besoins opérationnels spécifiques
@@ -6168,17 +6214,17 @@ les normes internationales;
 
 –
 
-les règles nationales réputées équivalentes, sur le plan de la sécurité ferroviaire, à des règles nationales d’autres États membres;
+les règles nationales réputées équivalentes, sur le plan de la sécurité ferroviaire, à des règles nationales d’autres Etats membres;
 
 –
 
 les règles nationales réputées équivalentes, sur le plan de la sécurité ferroviaire, aux dispositions des PTU et/ou des STI.
 
-107
+108
+
+COTIF
 
 0.742.403.12
-
-Chemin de fer
 
 Groupe B
 Le Groupe B comprend toutes les règles qui ne tombent pas dans le champ
@@ -6190,11 +6236,11 @@ Le Groupe C comprend les règles associées aux caractéristiques techniques de
 l’infrastructure et qui sont strictement nécessaires pour garantir un usage sûr et
 interopérable sur le réseau concerné (par exemple le gabarit).
 
-108
+109
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 Appendice G à la Convention15
 
@@ -6214,13 +6260,14 @@ Art. 2
 
 Définitions
 
-Aux fins des présentes Règles uniformes et de leur(s) annexe(s), des Règles uniformes APTU et de leur(s) annexe(s) et des prescriptions techniques uniformes
-APTU (PTU), les définitions suivantes s’appliquent:
+Aux fins des présentes Règles uniformes et de leur(s) future(s) Annexe(s), des
+Règles uniformes APTU et de leur(s) Annexe(s) et des prescriptions techniques
+uniformes (PTU) APTU, les définitions suivantes s’appliquent:
 a)
 
-«accident» désigne un événement indésirable ou non intentionnel et imprévu, ou un enchaînement particulier d’événements de cette nature, ayant des
+«accident» désigne un événement indésirable ou non intentionnel et imprévu, ou un enchaînement particulier d’évènements de cette nature, ayant des
 conséquences préjudiciables; les accidents sont ventilés suivants les types
-ci-après: collisions, déraillements, accidents aux passages à niveau, accidents de personnes impliquant du matériel roulant en marche, incendies et
+ci-après: collisions, déraillements, accidents aux passages à niveau, accidents de personnes causés par le matériel roulant en marche, incendies et
 autres;
 
 ab) «accréditation» désigne une attestation délivrée par un organisme d’accréditation national garantissant qu’un organisme d’évaluation de la conformité
@@ -6228,32 +6275,33 @@ remplit les conditions fixées par les normes européennes harmonisées ou les
 normes internationales applicables et, s’il y a lieu, toute autre exigence, y
 compris celles énoncées dans les programmes sectoriels pertinents, pour
 mener une activité spécifique d’évaluation de la conformité;
-ac) «organisme d’accréditation» désigne le seul organisme d’un État partie qui
+ac) «organisme d’accréditation» désigne le seul organisme d’un Etat partie qui
 procède à des accréditations en vertu d’un pouvoir qui lui est conféré par
-l’État;
+l’Etat;
 b)
 
 15
 
+110
+
 «admission de type de construction» désigne le droit octroyé par lequel
-l’autorité compétente autorise un type de construction de véhicule comme
+l’autorité compétente autorise un type de construction de véhicule ferroviaire
+comme base d’admission à l’exploitation de véhicules répondant à ce type
+de construction, dont témoigne le certificat de type de conception;
 
-Nouvelle teneur selon la D de la Commission de révision des 25/26 juin 2014
-(RO 2015 2131). Mis à jour selon l’erratum du 15 sept. 2015 (RO 2015 3149) et la D de
-la Commission de révision des 27/28 févr. 2018, en vigueur pour la Suisse depuis le
-1er mars 2019 (RO 2019 951).
-
-109
+Nouvelle teneur selon la D de la Commission de révision du 26 juin 2014, en vigueur
+pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131). Mise à jour selon l’erratum du
+15 sept. 2015 (RO 2015 3149).
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-base d’admission à l’exploitation de véhicules répondant à ce type de construction, dont témoigne le certificat de type de conception;
 c)
 
 «admission à l’exploitation» désigne le droit octroyé par lequel l’autorité
-compétente autorise un véhicule à circuler en trafic international, dont témoigne le certificat d’exploitation;
+compétente autorise un véhicule ferroviaire à circuler en trafic international,
+dont témoigne le certificat d’exploitation;
 
 ca) «certificat d’exploitation» désigne l’attestation délivrée par l’autorité compétente portant sur l’admission à l’exploitation, avec les conditions
 d’admission;
@@ -6262,15 +6310,15 @@ d’évaluation garantissant que la vérification a eu lieu avec succès;
 d)
 
 «Commission d’experts techniques» désigne la Commission prévue à
-l’art. 13, par. 1, let. f) de la Convention;
+l’art. 13, § 1, let. f) de la Convention;
 
 da) «entité adjudicatrice» désigne toute entité, publique ou privée, qui commande la conception ou la construction, le renouvellement ou le réaménagement d’un sous-système. Cette entité peut être une entreprise de transport
 ferroviaire, un gestionnaire d’infrastructure ou un détenteur, ou bien le concessionnaire qui est chargé de la mise en œuvre d’un projet;
 e)
 
-«État partie» désigne tout État membre de l’Organisation n’ayant fait aucune
+«Etat partie» désigne tout Etat membre de l’Organisation n’ayant fait aucune
 déclaration concernant les présentes Règles uniformes conformément à
-l’art. 42, par. 1, première phrase de la Convention;
+l’art. 42, § 1, première phrase de la Convention;
 
 f)
 
@@ -6281,9 +6329,9 @@ g)
 
 «élément de construction» ou «constituant d’interopérabilité» désigne tout
 composant élémentaire, groupe de composants, ensemble complet ou sousensemble d’un équipement incorporé ou destiné à être incorporé dans un
-sous-système, dont dépend directement ou indirectement l’interopérabilité
-des systèmes ferroviaires. Ce terme englobe des objets matériels mais aussi
-immatériels;
+véhicule ferroviaire ou dans une infrastructure; le concept d’«élément de
+construction» couvre à la fois les objets matériels et immatériels tels qu’un
+logiciel;
 
 h)
 
@@ -6307,16 +6355,18 @@ gère une infrastructure ferroviaire;
 
 l)
 
-«trafic international» désigne la circulation des véhicules sur des lignes ferroviaires empruntant le territoire d’au moins deux États parties;
+«trafic international» désigne la circulation des véhicules ferroviaires sur des
+lignes ferroviaires empruntant le territoire d’au moins deux Etats parties;
 
 m) «enquête» désigne une procédure visant à prévenir les incidents et accidents
-et consistant à collecter et analyser des informations, à tirer des de conclusions, y compris la détermination des causes (actions, omissions, événe110
+et consistant à collecter et analyser des informations, à tirer des de conclusions, y compris la détermination des causes (actions, omissions, événements, conditions ou la combinaison de ces causes, ayant entraîné l’incident
+
+111
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
-ments, conditions ou la combinaison de ces causes, ayant entraîné l’incident
 ou l’accident) et, le cas échéant, à formuler des recommandations en matière
 de sécurité;
 n)
@@ -6327,11 +6377,9 @@ moyen de transport et est inscrite en tant que telle dans le registre des véhic
 o)
 
 «dossier de maintenance» désigne le ou les documents spécifiant les tâches
-d’inspection et de maintenance à effectuer sur un véhicule, qui sont établis
-conformément aux règles et dispositions des PTU incluant, conformément à
-l’art. 12 des Règles uniformes APTU, les éventuels cas spécifiques et les
-spécifications techniques nationales en vigueur. Le dossier de maintenance
-inclut le fichier de relevé de maintenance défini à la lettre p);
+d’inspection et de maintenance à effectuer sur un (type de) véhicule, qui sont
+établis conformément aux règles et dispositions des PTU incluant, conformément à l’art. 12 des Règles uniformes APTU, les éventuels cas spécifiques et les spécifications techniques nationales en vigueur. Le dossier de
+maintenance inclut le fichier de relevé de maintenance défini à la lettre p);
 
 p)
 
@@ -6362,31 +6410,35 @@ ferroviaire de marchandises et/ou de voyageurs, la traction devant obligatoireme
 u)
 
 «infrastructure ferroviaire» (ou juste «infrastructure») désigne l’ensemble
-des lignes ferroviaires et installations fixes dans la mesure où elles sont nécessaires à la compatibilité avec des véhicules admis conformément aux présentes Règles uniformes et à la circulation en toute sécurité de ces véhicules;
+des lignes ferroviaires et installations fixes dans la mesure où elles sont
+nécessaires à la compatibilité avec des véhicules ferroviaires admis conformément aux présentes Règles uniformes et à la circulation en toute sécurité
+de ces véhicules;
 
 v)
 
-«matériel ferroviaire» désigne les véhicules et les infrastructures ferroviaires;
+«matériel ferroviaire» désigne les véhicules ferroviaires et les infrastructures
+ferroviaires;
 
-w) «véhicule» désigne tout véhicule ferroviaire apte à circuler sur ses propres
-roues sur une ligne ferroviaire, avec ou sans traction; un véhicule se compose d’un ou de plusieurs sous-systèmes de nature structurelle et fonctionnelle;
+w) «véhicule ferroviaire» désigne tout véhicule apte à circuler sur ses propres
+roues sur des voies ferrées avec ou sans traction;
 wa) «reconnaissance» désigne:
 1. la reconnaissance par un organisme national compétent autre que
 l’organisme d’accréditation que l’entité remplit les conditions applicables, ou
-111
+
+112
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
 2. l’acceptation par une autorité compétente des certificats, des documents
 de procédure ou des résultats des essais, délivrés par une entité d’un
-autre États partie;
+autre Etats partie;
 x)
 
 «organisation régionale» désigne une organisation telle que définie à
 l’art. 38 de la Convention, qui possède la compétence exclusive que lui ont
-cédée les États parties;
+cédée les Etats parties;
 
 y)
 
@@ -6398,38 +6450,38 @@ z)
 «accident grave» désigne toute collision de trains ou tout déraillement de
 train faisant au moins un mort ou au moins cinq personnes grièvement blessées ou d’importants dommages au matériel roulant, à l’infrastructure ou à
 l’environnement, et tout autre accident similaire ayant des conséquences
-évidentes sur la règlementation ou la gestion de la sécurité ferroviaire; «importants dommages» désignent des dommages qui peuvent être immédiatement estimés par l’organisme d’enquête à un total d’au moins 1,8 million de
-DTS;
+évidentes sur la règlementation ou la gestion de la sécurité ferroviaire;
+«importants dommages» désignent des dommages qui peuvent être immédiatement estimés par l’organisme d’enquête à un total d’au moins 1,8 million de DTS;
 
-aa) «cas spécifique» désigne toute partie du système ferroviaire des États parties
+aa) «cas spécifique» désigne toute partie du système ferroviaire des Etats parties
 mentionnée comme disposition particulière dans les PTU, de manière temporaire ou définitive, en raison de contraintes géographiques, topographiques, d’environnement urbain ou de cohérence par rapport au système
 existant. Cela peut comprendre notamment les lignes et réseaux ferroviaires
 isolés du reste du réseau, le gabarit, l’écartement ou l’entraxe des voies, ainsi
 que les véhicules exclusivement destinés à un usage local, régional ou historique, et les véhicules en provenance ou à destination de pays tiers;
 bb) «sous-système» désigne le résultat de la division du système ferroviaire indiqué dans les PTU; ces sous-systèmes, pour lesquels des exigences essentielles doivent être définies, sont de nature structurelle ou fonctionnelle;
-cc) «admission technique» désigne la procédure conduite par l’autorité compétente pour admettre un véhicule à circuler en trafic international ou pour admettre un type de construction;
+cc) «admission technique» désigne la procédure conduite par l’autorité compétente pour admettre un véhicule ferroviaire à circuler en trafic international
+ou pour admettre un type de construction;
 dd) [réservé];
 ee) «dossier technique» désigne la documentation relative au véhicule, contenant toutes ses caractéristiques techniques, y compris un manuel d’utilisation
 et les caractéristiques nécessaires à l’identification du ou des objets concernés, comme le décrit la PTU applicable;
-ee1) «train» désigne une formation avec traction, constituée d’un ou plusieurs véhicules et préparée pour l’exploitation;
+ee1) «train» désigne une formation avec traction, constituée d’un ou plusieurs véhicules ferroviaires et préparée pour l’exploitation;
 eea) «STI» désignent les spécifications techniques d’interopérabilité adoptées en
 vertu des directives 96/48/CE, 2001/16/CE ou 2008/57/CE, qui couvrent
 chaque sous-système ou chaque partie de sous-système afin de répondre aux
 exigences essentielles et de garantir l’interopérabilité du système ferroviaire;
 
-112
+113
 
 0.742.403.12
 
-COTIF
+Chemin de fer
 
 ff) «type de construction» désigne les caractéristiques de conception de base du
-véhicule telles que couvertes par un certificat d’examen de type ou un certificat d’examen de la conception, décrits respectivement dans les modules
-d’évaluation SB et SH1 de la PTU GEN-D;
-gg) «réaménagement» désigne les travaux importants de modification d’un soussystème ou d’une de ses parties résultant en une modification du dossier
-technique relatif au sous-système, si ledit dossier technique existe, et améliorant les performances globales du sous-système;
-hh) «domaine d’utilisation d’un véhicule» désigne les réseaux situés dans un
-deux États parties ou plus sur lesquels un véhicule est destiné à être utilisé.
+véhicule ferroviaire telles que couvertes par un certificat d’examen de type
+ou un certificat d’examen de la conception, décrits respectivement dans les
+modules d’évaluation SB et SH1 de la PTU GEN-D;
+gg) «réaménagement» désigne tout travail de modification majeur effectué sur
+un sous-système ou une partie de ce sous-système, qui améliore ses performances générales.
 Art. 3
 
 Admission au trafic international
@@ -6450,26 +6502,23 @@ c)
 
 conditions particulières d’admission selon l’art. 7a.
 
-§ 3 Les par. 1 et 2 ainsi que les articles suivants s’appliquent par analogie à
+§ 3 Les §§. 1 et 2 ainsi que les articles suivants s’appliquent par analogie à
 l’admission technique d’autres matériels ferroviaires et aux éléments de construction
 soit de véhicules, soit d’autres matériels ferroviaires.
 Art. 3a
 
 Interaction avec d’autres accords internationaux
 
-§ 1 Les véhicules mis en service ou sur le marché conformément à la législation de
-l’Union européenne (UE) applicable et à la législation nationale correspondante sont
-considérés comme admis à l’exploitation par tous les États parties conformément
-aux présentes Règles uniformes:
+§ 1 Les véhicules ferroviaires mis en service conformément à la législation de
+l’Union européenne (UE) applicable et à la législation nationale correspondante,
+sont considérés comme admis à l’exploitation par tous les Etats parties conformément aux présentes Règles uniformes:
 a)
 
 en cas d’équivalence pleine et entière entre les dispositions des STI applicables et les PTU correspondantes;
 
 b)
 
-à condition que les STI applicables en vertu desquelles le véhicule a été
-autorisé couvrent l’ensemble des aspects des sous-systèmes concernés qui
-font partie du véhicule;
+à condition que les STI applicables en vertu desquelles le véhicule ferroviaire a été autorisé, couvrent l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule;
 
 c)
 
@@ -6482,27 +6531,26 @@ d)
 e)
 
 à condition que le véhicule ne fasse pas l’objet de cas spécifiques limitant les
-conditions d’admission ou l’autorisation de mise en service ou de mise sur le
-marché.
+conditions d’admission ou l’autorisation de mise en service.
 
-Si les conditions a) à e) ne sont pas remplies, le véhicule est régi par l’art. 6, par. 4.
-
-113
+Si les conditions a) à e) ne sont pas remplies, le véhicule ou l’autre matériel ferroviaire est régi par l’art. 6, § 4.
+§ 2 Les véhicules ferroviaires ayant été admis à l’exploitation conformément aux
+présentes Règles uniformes, sont considérés comme admis à la mise en service dans
+les Etats membres de l’Union européenne et dans les Etats appliquant la législation
+communautaire par suite d’accords internationaux conclus avec l’Union européenne:
+114
 
 0.742.403.12
 
-Chemin de fer
+COTIF
 
-§ 2 Aux seules fins de la fourniture de services ferroviaires, les véhicules ayant été
-admis à l’exploitation conformément aux présentes Règles uniformes sont considérés comme admis à la mise sur le marché dans les États membres de l’Union européenne et dans les États appliquant la législation communautaire par suite d’accords
-internationaux conclus avec l’Union européenne:
 a)
 
 en cas d’équivalence pleine et entière entre les dispositions des PTU applicables et les STI correspondantes;
 
 b)
 
-à condition que la panoplie des PTU applicables en vertu desquelles le véhicule a été autorisé couvre l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule;
+à condition que la panoplie des PTU applicables, en vertu desquelles le véhicule ferroviaire a été autorisé, couvre l’ensemble des aspects des soussystèmes concernés qui font partie du véhicule;
 
 c)
 
@@ -6515,52 +6563,33 @@ d)
 e)
 
 à condition que le véhicule ne fasse pas l’objet de cas spécifiques limitant les
-conditions d’admission ou l’autorisation de mise en service ou de mise sur le
-marché.
+conditions d’admission ou l’autorisation de mise en service.
 
-Avant d’être utilisés dans les États membres de l’Union européenne, les véhicules
-admis à l’exploitation en application du présent paragraphe font l’objet de l’art. 23
-de la directive (UE) 2016/79716.
 Si les conditions a) à e) ne sont pas remplies, le véhicule sera soumis à autorisation
-conformément au droit applicable dans les États membres de l’Union européenne et
-dans les États appliquant la législation communautaire par suite d’accords internationaux conclus avec l’Union européenne.
-§ 3 L’autorisation de mise sur le marché, la circulation et la maintenance des véhicules destinés à n’être utilisés que dans les États membres de l’Union européenne
-sont régies par les législations nationale et de l’Union européenne applicables. Cette
-disposition est également applicable aux États parties appliquant la législation de
-l’Union européenne pertinente par suite d’accords internationaux conclus avec celleci. Pour les activités au sein de l’UE des entreprises ferroviaires et des gestionnaires
+conformément au droit applicable dans les Etats membres de l’Union européenne et
+dans les Etats appliquant la législation communautaire par suite d’accords internationaux conclus avec l’Union européenne.
+§ 3 L’autorisation de mise en service, la circulation et la maintenance des véhicules
+ferroviaires destinés à être utilisés dans les Etats membres de l’Union européenne,
+sont régies par les législations communautaire et nationale applicables. Cette disposition est également applicable aux Etats parties appliquant la législation de l’Union
+européenne pertinente par suite d’accords internationaux conclus avec celle-ci. Pour
+les activités au sein de l’UE des entreprises ferroviaires et des gestionnaires
 d’infrastructure, la législation de l’Union européenne prime sur les dispositions des
 présentes Règles uniformes.
-§ 4 Les par. 1 à 2 s’appliquent par analogie aux admissions/autorisations des types
-de véhicules.
-§ 5 Une entité chargée de l’entretien17 (ECE) d’un wagon de marchandises, certifiée
-conformément à l’art. 15, par. 2, est réputée certifiée conformément à la législation
-de l’Union européenne applicable et à la législation nationale correspondante et
-inversement, en cas d’équivalence pleine et entière entre le système de certification
-adopté en vertu de l’art. 14 bis, par. 5, de la directive 2004/49/CE concernant la
-16
-
-17
-
-114
-
-Directive (UE) 2016/797 du Parlement européen et du Conseil du 11 mai 2016 relative à
-l’interopérabilité du système ferroviaire au sein de l’Union européenne (JO L 138 du
-26.5.2016, p. 44).
-
-Les exigences relatives à l’entité en charge de la maintenance sont énoncées à
-l’art. 15
-
-0.742.403.12
-
-COTIF
-
-sécurité des chemins de fer communautaires et les règles adoptées par la Commission d’experts techniques conformément à l’art. 15, par. 2. Ces règles adoptées sont
-énoncées à l’annexe A des présentes Règles uniformes.
+§ 4 Les §§1 à 2 s’appliquent par analogie aux admissions/autorisations des types de
+véhicules.
+§ 5 Une entité chargée de l’entretien16 (ECE) d’un wagon de marchandises, certifiée
+conformément à l’art. 15, § 2, est réputée certifiée conformément à la législation de
+l’Union européenne applicable et à la législation nationale correspondante et inversement, en cas d’équivalence pleine et entière entre le système de certification
+adopté en vertu de l’art. 14 bis, § 5, de la directive 2004/49/CE concernant la sécurité des chemins de fer communautaires et les règles adoptées par la Commission
+d’experts techniques conformément à l’art. 15, §2. Ces règles adoptées sont énoncées à l’annexe A des présentes Règles uniformes.
 Art. 4
 
 Procédure
 
 § 1 L’admission technique d’un véhicule s’effectue:
+
+16
+
 a)
 
 soit, en une seule étape, en octroyant l’admission à l’exploitation à un véhicule individuel donné;
@@ -6569,11 +6598,21 @@ b)
 
 soit, en deux étapes successives, en octroyant:
 – l’admission de type de construction à un type de construction donné,
-– puis l’admission à l’exploitation aux véhicules individuels répondant à
-ce type de construction par une procédure de confirmation de l’appartenance à ce type.
 
-Si le véhicule est admis en une seule étape, le type de construction du véhicule est
-admis en même temps.
+Les exigences relatives à l’entité en charge de la maintenance sont énoncées à
+l’art. 15
+115
+
+0.742.403.12
+
+Chemin de fer
+
+–
+
+puis l’admission à l’exploitation aux véhicules individuels répondant à
+ce type de construction par une procédure de confirmation de
+l’appartenance à ce type.
+Si le véhicule est admis en une seule étape, le type de construction du véhicule est admis en même temps.
 § 2 Tout véhicule ou élément de construction est évalué en vue de sa conformité
 aux dispositions des PTU et aux spécifications techniques nationales applicables.
 Les procédures d’évaluation et la teneur des certificats PTU sont énoncés dans les
@@ -6583,16 +6622,16 @@ procédures d’évaluation et la teneur des certificats PTU.
 Les évaluations de la conformité d’un véhicule aux dispositions des PTU, sur lesquelles l’admission est fondée, peuvent être scindées en différentes parties ou contrôlées à certaines étapes par l’organisme d’évaluation, chacune attestée par une
 attestation de contrôle intermédiaire.
 § 3 Les procédures d’admission technique de l’infrastructure ferroviaire sont régies
-par les dispositions en vigueur dans l’État partie en question.
+par les dispositions en vigueur dans l’Etat partie en question.
 Art. 5
 
 Autorité compétente
 
 § 1 L’admission technique relève de l’autorité nationale ou internationale compétente en la matière conformément aux lois et prescriptions en vigueur dans chaque
-État partie, ci-après dénommée «autorité compétente».
+Etat partie, ci-après dénommée «autorité compétente».
 § 2 Les autorités compétentes peuvent transférer ou transfèrent, conformément aux
-dispositions en vigueur dans leur État, en tout ou partie à des organismes
-d’évaluation aptes ayant leur siège dans leur État, la compétence d’effectuer des
+dispositions en vigueur dans leur Etat, en tout ou partie à des organismes
+d’évaluation aptes ayant leur siège dans leur Etat, la compétence d’effectuer des
 évaluations, y compris d’établir les certificats de vérification correspondants.
 Le transfert de compétence à:
 a)
@@ -6606,11 +6645,6 @@ un gestionnaire d’infrastructure;
 c)
 
 un détenteur;
-115
-
-0.742.403.12
-
-Chemin de fer
 
 d)
 
@@ -6623,11 +6657,17 @@ ou indirectement à la construction de matériels ferroviaires;
 
 y compris les filiales des précédentes entités, est prohibé.
 § 3 Pour être reconnus ou accrédités comme organismes d’évaluation mentionnés
-au par. 2, les organismes doivent remplir les conditions suivantes:
+au § 2, les organismes doivent remplir les conditions suivantes:
 a)
+
+116
 
 L’organisme d’évaluation doit être indépendant dans son organisation, sa
 structure juridique et sa prise de décision de toute entreprise ferroviaire, gestionnaire d’infrastructure, demandeur ou entité de passation de marchés.
+
+COTIF
+
+0.742.403.12
 
 b)
 
@@ -6638,85 +6678,40 @@ c)
 
 L’organisme d’évaluation remplit les conditions énoncées dans les PTU applicables.
 
-§ 4 Les dispositions du par. 3 s’appliquent par analogie à l’autorité compétente pour
-les tâches mentionnées au par. 2 qui n’ont pas été transférées à un organisme
+§ 4 Les dispositions du § 3 s’appliquent par analogie à l’autorité compétente pour
+les tâches mentionnées au § 2 qui n’ont pas été transférées à un organisme
 d’évaluation.
-§ 5 Tout État partie veille, par notification, à informer le Secrétaire général de
-l’autorité compétente, des organismes d’évaluation et, s’il y a lieu, de l’organisme
-d’accréditation ou de l’organisme national compétent visé à l’art. 2, lettre wa), ch. 1,
-en indiquant le domaine de responsabilité de chacun d’eux. Le Secrétaire général
-publie et tient à jour une liste des autorités compétentes, organismes d’évaluation,
-organismes d’accréditation et organismes nationaux compétents, de leur numéro
-d’identification, s’il y a lieu, et de leurs domaines de responsabilité.
-Les notifications peuvent être faites par les organisations régionales ayant adhéré à
-la COTIF au nom des États parties qui en sont membres.
-§ 6 Tout État partie garantit la surveillance adéquate des organismes d’évaluation
-mentionnés au par. 2 et retire sa compétence à tout organisme d’évaluation ne remplissant plus les critères prévus au par. 3, auquel cas il en informe sans délai le
-Secrétaire général.
-§ 7 Un État partie qui considère qu’un organisme d’évaluation ou l’autorité compétente d’un autre État partie ne remplit pas les critères énoncés au par. 3, peut porter
+§ 5 Un Etat partie veille, par notification ou, au besoin, par les moyens prévus dans
+le droit communautaire ou dans le droit des Etats appliquant le droit communautaire
+par suite d’accords internationaux conclus avec l’Union européenne, à informer le
+Secrétaire général de l’autorité compétente, des organismes d’évaluation et, s’il y a
+lieu, de l’organisme d’accréditation ou de l’organisme national compétent visé à
+l’art. 2, lettre wa (1), en indiquant le domaine de responsabilité de chacun d’eux. Le
+Secrétaire général publie et tient à jour une liste des autorités compétentes, organismes d’évaluation, organismes d’accréditation et organismes nationaux compétents, de leur numéro d’identification, s’il y a lieu, et de leurs domaines de responsabilité.
+§ 6 Tout Etat partie garantit la surveillance adéquate des organismes d’évaluation
+mentionnés au § 2 et retire sa compétence à tout organisme d’évaluation ne remplissant plus les critères prévus au § 3, auquel cas il en informe sans délai le Secrétaire
+général.
+§ 7 Un Etat partie qui considère qu’un organisme d’évaluation ou l’autorité compétente d’un autre Etat partie ne remplit pas les critères énoncés au § 3, peut porter
 l’affaire devant la Commission d’experts techniques qui, dans les quatre mois,
-informe l’État partie en question des changements de toutes natures auxquels il
+informe l’Etat partie en question des changements de toutes natures auxquels il
 conviendra de procéder pour que l’organisme d’évaluation ou l’autorité conserve le
 statut qui lui a été conféré. En relation avec ce qui précède, la Commission d’experts
-techniques peut décider d’ordonner à l’État partie de suspendre ou de retirer les
+techniques peut décider d’ordonner à l’Etat partie de suspendre ou de retirer les
 certificats techniques délivrés sur la base des travaux effectués par l’organisme
 d’évaluation ou l’autorité en question.
-
-116
-
-0.742.403.12
-
-COTIF
-
 Art. 6
 
 Validité des certificats techniques
 
 § 1 Les certificats techniques, au sens de l’art. 11, délivrés par l’autorité compétente
-d’un État partie conformément aux présentes Règles uniformes sont valides dans
-tous les autres États parties. Toutefois, la circulation et l’utilisation des véhicules
-couverts par ces certificats sur le territoire de ces autres États sont régies par les
+d’un Etat partie conformément aux présentes Règles uniformes sont valides dans
+tous les autres Etats parties. Toutefois, la circulation et l’utilisation des véhicules
+couverts par ces certificats sur le territoire de ces autres Etats sont régies par les
 conditions spécifiées dans le présent article.
 § 2 Une admission à l’exploitation permet aux entreprises de transport ferroviaire
-d’exploiter un véhicule dans son domaine d’utilisation, à savoir uniquement sur les
-infrastructures compatibles avec ce véhicule conformément à ses spécifications et
-aux autres conditions d’admission; il incombe à l’entreprise de transport ferroviaire
-de s’en assurer.
-§ 3 Sans préjudice de l’art. 3a, une admission à l’exploitation délivrée pour un
-véhicule conforme à l’ensemble des PTU applicables est valable sur le territoire
-d’autres États parties à condition que:
-a)
-
-toutes les exigences essentielles soient couvertes dans ces PTU;
-
-b)
-
-le véhicule ne soit pas sujet à:
-– un cas spécifique altérant la compatibilité technique avec le réseau de
-l’État partie concerné,
-– des points ouverts dans les PTU relatifs à la compatibilité technique
-avec l’infrastructure,
-– une dérogation.
-
-Les conditions de libre circulation peuvent être également spécifiées dans les PTU
-concernées.
-§ 4 a) Si, dans un État partie, une admission à l’exploitation a été délivrée pour un
-véhicule qui:
-– soit est sujet à un cas spécifique altérant la compatibilité technique avec
-le réseau de l’État partie concerné, à un point ouvert relatif à la compatibilité technique avec l’infrastructure ou à une dérogation,
-– soit n’est pas conforme à toutes les PTU concernant le véhicule et à
-toutes autres dispositions pertinentes;
-b) si toutes les exigences essentielles ne sont pas couvertes dans les PTU,
-le domaine d’utilisation pour la première admission est limité à l’État ou aux États la
-délivrant. La ou les autorités compétentes des autres États peuvent demander au
-demandeur de leur fournir des informations techniques additionnelles telles qu’une
-analyse de risque ou des tests du véhicule avant de lui octroyer une admission à
-l’exploitation complémentaire et d’étendre le domaine d’utilisation du véhicule.
-Pour la partie du véhicule conforme à une PTU ou à une partie d’une PTU, les
-autorités compétentes doivent accepter les vérifications effectuées par d’autres
-autorités compétentes ou organismes d’évaluation conformément aux PTU. Pour
-l’autre partie du véhicule, les autorités compétentes doivent prendre pleinement en
-compte le tableau d’équivalence prévu à l’art. 13 des Règles uniformes APTU.
+d’exploiter un véhicule uniquement sur les infrastructures compatibles avec ce
+véhicule conformément à ses spécifications et aux autres conditions d’admission; il
+incombe à l’entreprise de transport ferroviaire de s’en assurer.
 
 117
 
@@ -6724,6 +6719,41 @@ compte le tableau d’équivalence prévu à l’art. 13 des Règles uniformes A
 
 Chemin de fer
 
+§ 3 Sans préjudice de l’art. 3a, une admission à l’exploitation délivrée pour un
+véhicule conforme à l’ensemble des PTU applicables est valable sur le territoire
+d’autres Etats parties à condition que:
+a)
+
+toutes les exigences essentielles soient couvertes dans ces PTU; et
+
+b)
+
+le véhicule ne soit pas sujet à:
+– un cas spécifique altérant la compatibilité technique avec le réseau de
+l’Etat partie concerné, ou
+– des points ouverts relatifs à la compatibilité technique avec l’infrastructure, ou
+– une dérogation.
+
+Les conditions de libre circulation peuvent être également spécifiées dans les PTU
+concernées.
+§ 4 a) Si, dans un Etat partie, une admission à l’exploitation a été délivrée pour un
+véhicule qui:
+– est sujet à un cas spécifique altérant la compatibilité technique avec le
+réseau de l’Etat partie concerné, à un point ouvert relatif à la compatibilité technique avec l’infrastructure ou à une dérogation, ou
+– n’est pas conforme aux PTU relatives au matériel roulant et à toutes
+autres dispositions pertinentes; ou
+b)
+
+si toutes les exigences essentielles ne sont pas couvertes dans les PTU;
+
+les autorités compétentes des autres Etats peuvent demander au demandeur de leur
+fournir des informations techniques additionnelles telles qu’une analyse de risque ou
+des tests du véhicule avant de lui octroyer une admission à l’exploitation complémentaire.
+Pour la partie du véhicule conforme à une PTU ou à une partie d’une PTU, les
+autorités compétentes doivent accepter les vérifications effectuées par d’autres
+autorités compétentes ou organismes d’évaluation conformément aux PTU. Pour
+l’autre partie du véhicule, les autorités compétentes doivent prendre pleinement en
+compte le tableau d’équivalence prévu à l’art. 13 des Règles uniformes APTU.
 Le respect:
 –
 
@@ -6731,15 +6761,21 @@ de dispositions identiques et de dispositions déclarées équivalentes;
 
 –
 
-de dispositions qui ne sont pas liées à un cas spécifique altérant la compatibilité technique avec le réseau de l’État partie concerné;
+de dispositions qui ne sont pas liées à un cas spécifique altérant la compatibilité technique avec le réseau de l’Etat partie concerné; et
 
 –
 
-de dispositions qui ne sont pas liées à la compatibilité technique avec
-l’infrastructure,
+de dispositions qui ne sont pas liées à la compatibilité technique avec l’infrastructure;
 
 ne fait pas l’objet d’une nouvelle évaluation.
-§ 5 Les par. 2 à 4 s’appliquent par analogie à une admission de type de construction.
+§ 5 Les §§ 2 à 4 s’appliquent par analogie à une admission de type de construction.
+
+118
+
+0.742.403.12
+
+COTIF
+
 Art. 6a
 
 Reconnaissance de la documentation procédurale
@@ -6747,7 +6783,7 @@ Reconnaissance de la documentation procédurale
 § 1 Les évaluations, déclarations et autre documentation réalisées conformément
 aux présentes Règles uniformes sont reconnues comme preuves réfutables par les
 autorités et organismes compétents, les entreprises de transport ferroviaire, les
-détenteurs et les gestionnaires d’infrastructure dans tous les États parties.
+détenteurs et les gestionnaires d’infrastructure dans tous les Etats parties.
 § 2 Si une exigence ou une disposition a été reconnue équivalente conformément à
 l’art. 13 des Règles uniformes APTU, les évaluations et tests associés qui ont été
 déjà effectués et documentés, ne sont pas répétés.
@@ -6755,15 +6791,15 @@ Art. 6b
 
 Reconnaissance des tests techniques et fonctionnels
 
-La Commission d’experts techniques peut adopter des règles destinées à être incluses dans une annexe aux présentes Règles uniformes et des spécifications destinées à être incluses dans une ou plusieurs PTU concernant les dispositions relatives
-aux inspections techniques, aux fichiers de maintenance des véhicules admis et aux
-tests fonctionnels tels que les essais de freinage de train, et leur reconnaissance
-mutuelle.
+La Commission d’experts techniques peut adopter des règles destinées à être incluses dans une Annexe aux présentes Règles uniformes et des spécifications destinées à être incluses dans une ou plusieurs PTU concernant les dispositions relatives
+aux inspections techniques, aux fichiers de relevé de maintenance des véhicules
+admis et aux tests fonctionnels tels que les essais de freinage de train, et leur reconnaissance mutuelle.
 Art. 7
 
 Prescriptions applicables aux véhicules
 
-§ 1 Pour être admis à la circulation en trafic international, un véhicule doit répondre:
+§ 1 Pour être admis à la circulation en trafic international, un véhicule ferroviaire
+doit répondre:
 a)
 
 aux PTU applicables;
@@ -6776,25 +6812,12 @@ c)
 
 à toute autre spécification pour satisfaire aux exigences essentielles applicables.
 
-§ 1a Tout véhicule doit être conforme aux PTU applicables au moment de la demande d’admission, de renouvellement ou de réaménagement, conformément aux
-présentes Règles uniformes et compte tenu de la stratégie de migration pour
-l’application des PTU, telle que définie à l’art. 8, par. 2a, et à l’art. 8, par. 4, let. f),
-des Règles uniformes APTU, ainsi que des possibilités de dérogations prévues à
-l’art. 7a. Cette conformité doit être maintenue tant que le véhicule est utilisé.
-La Commission d’experts techniques examine la nécessité d’élaborer une annexe
-des présentes Règles uniformes comportant des dispositions qui permettent aux
-118
-
-0.742.403.12
-
-COTIF
-
-demandeurs d’obtenir une sécurité juridique accrue concernant les prescriptions à
-appliquer, avant même de présenter leur demande d’admission, de renouvellement
-ou de réaménagement des véhicules.
+§ 1a Chaque véhicule doit être conforme aux PTU applicables au moment de son
+admission, renouvellement ou réaménagement, conformément aux présentes Règles
+uniformes. Cette conformité doit être maintenue tant que le véhicule est utilisé.
 § 2 En l’absence de PTU applicables au sous-système, l’admission technique est
 fondée sur les spécifications techniques nationales applicables qui sont en vigueur,
-conformément à l’art. 12 des Règles uniformes APTU, dans l’État dans lequel une
+conformément à l’art. 12 des Règles uniformes APTU, dans l’Etat dans lequel une
 demande d’admission technique est faite.
 § 3 Si toutes les PTU portant sur les véhicules ne sont pas en vigueur ou dans le cas
 de cas spécifiques ou de points ouverts, l’admission technique est fondée sur:
@@ -6804,13 +6827,18 @@ les dispositions contenues dans les PTU;
 
 b)
 
-si elles sont applicables, les dispositions contenues dans le RID;
+si elles sont applicables, les dispositions contenues dans le RID; et
 
 c)
 
 les spécifications techniques nationales applicables qui sont en vigueur conformément à l’art. 12 des Règles uniformes APTU.
 
+119
+
+0.742.403.12
 Art. 7a
+
+Chemin de fer
 
 Dérogations
 
@@ -6837,7 +6865,7 @@ c)
 à toute autre spécification pour satisfaire aux exigences essentielles applicables.
 
 § 2 L’admission de l’infrastructure et la surveillance de sa maintenance demeurent
-régies par les dispositions en vigueur dans l’État partie dans lequel se situe l’infrastructure.
+régies par les dispositions en vigueur dans l’Etat partie dans lequel se situe l’infrastructure.
 § 3 Les art. 7 et 7a s’appliquent par analogie à l’infrastructure.
 Art. 9
 
@@ -6846,14 +6874,8 @@ Prescriptions d’exploitation
 § 1 Les entreprises de transport ferroviaire qui exploitent un véhicule ferroviaire
 admis à la circulation en trafic international, sont tenues de respecter les prescriptions relatives à l’exploitation d’un véhicule en trafic international, figurant dans les
 PTU.
-§ 2 Les entreprises et administrations qui gèrent dans les États parties l’infrastructure, y compris les systèmes de sécurité et de contrôle de l’exploitation, qui est
+§ 2 Les entreprises et administrations qui gèrent dans les Etats parties l’infrastructure, y compris les systèmes de sécurité et de contrôle de l’exploitation, qui est
 destinée et apte à être exploitée en trafic international, sont tenues de respecter les
-119
-
-0.742.403.12
-
-Chemin de fer
-
 prescriptions techniques figurant dans les PTU et d’y satisfaire de façon permanente
 lors de la construction et de la gestion de cette infrastructure.
 Art. 10
@@ -6861,25 +6883,28 @@ Art. 10
 Demande et octroi de certificats techniques, déclarations et
 conditions afférentes
 
-§ 1 L’octroi d’un certificat technique est attaché au type de construction d’un véhicule ou au véhicule proprement dit.
+§ 1 L’octroi d’un certificat technique est attaché au type de construction d’un véhicule ferroviaire ou au véhicule ferroviaire proprement dit.
 § 2 [réservé]
-§ 3 La demande de certificat technique peut être faite auprès de l’autorité compétente de n’importe quel État partie.
+§ 3 La demande de certificat technique peut être faite auprès de l’autorité compétente de n’importe quel Etat partie.
 § 3a La demande d’évaluation et de délivrance des certificats et déclarations PTU
 correspondants peut être déposée auprès de tout organisme d’évaluation auquel une
 autorité compétente a transféré tout ou partie de ses compétences pour la réalisation
 des évaluations en vertu de l’art. 5, par. 2.
-§ 4 Si l’art. 6, par. 4, s’applique au véhicule, le demandeur indique le domaine
-d’utilisation définissant les États parties (ou, le cas échéant, les lignes) pour lesquels
-les certificats techniques sont requis de manière à garantir la libre circulation; dans
-ce cas, les autorités compétentes et les organismes d’évaluation doivent coopérer de
-façon à faciliter le processus pour le demandeur.
-Si l’art. 6, par. 3, s’applique au véhicule, le domaine d’utilisation couvre tous les
-États parties.
-Lorsque le demandeur souhaite étendre le domaine d’utilisation d’un véhicule qui a
-déjà été admis à l’exploitation, il met à jour le dossier du véhicule au sujet du domaine d’utilisation supplémentaire et suit la procédure décrite à l’art. 6, par. 4.
+
+120
+
+COTIF
+
+0.742.403.12
+
+§ 4 Si l’art. 6, § 4 s’applique au véhicule, le demandeur indique les Etats parties (ou,
+le cas échéant, les lignes) pour lesquels les certificats techniques sont requis de
+manière à garantir la libre circulation; dans ce cas, les autorités compétentes et les
+organismes d’évaluation doivent coopérer de façon à faciliter le processus pour le
+demandeur.
 § 5 L’ensemble des frais occasionnés par le processus d’admission est supporté par
 le demandeur, sauf disposition contraire des lois et prescriptions en vigueur dans
-l’État dans lequel l’admission à l’exploitation est octroyée. L’octroi d’admissions à
+l’Etat dans lequel l’admission à l’exploitation est octroyée. L’octroi d’admissions à
 l’exploitation par l’autorité compétente dans un but lucratif est prohibé.
 § 5a L’ensemble des décisions, évaluations, tests, etc. sont exécutés de manière non
 discriminatoire.
@@ -6891,58 +6916,45 @@ rapport d’évaluation qui justifie les évaluations en l’occurrence effectu�
 les dispositions par rapport auxquelles l’objet a été évalué et si celui-ci a réussi ou
 raté l’évaluation.
 § 8 Le demandeur d’un certificat d’exploitation utilisant la procédure d’admission
-technique énoncée à l’art. 4, par. 1, lettre b) joint à sa demande le certificat de type
-de conception, établi conformément à l’art. 11, par. 2, et démontre, de manière
-appropriée, que les véhicules pour lesquels il demande un certificat d’exploitation
-correspondent à ce type de construction.
-120
-
-0.742.403.12
-
-COTIF
-
+technique énoncée à l’art. 4, § 1, lettre b) joint à sa demande le certificat de type de
+conception, établi conformément à l’art. 11, § 2, et démontre, de manière appropriée,
+que les véhicules pour lesquels il demande un certificat d’exploitation correspondent
+à ce type de construction.
 Pour les nouveaux véhicules, un certificat de vérification PTU délivré par un organisme d’évaluation conformément à la PTU applicable constitue un moyen de
 preuve adéquat.
 § 9 Un certificat technique est octroyé en principe pour une durée illimitée; son
 champ d’application peut être général ou restreint.
-§ 10 En cas de modification de dispositions pertinentes des prescriptions mentionnées à l’art. 7, sur la base desquelles un type de construction a été admis, et si les
-PTU ou spécifications techniques nationales valides selon l’art. 12 des APTU ne
-définissent pas de dispositions provisoires pertinentes, l’État partie dans lequel le
-certificat de type de conception a été délivré décide, après consultation des autres
-États dans lesquels le certificat est valide conformément à l’art. 6, si le certificat peut
+§ 10 En cas de modification de dispositions pertinentes des prescriptions mentionnées à l’art. 7, sur la base desquelles un type de construction a été admis, et
+d’absence de dispositions provisoires pertinentes, l’Etat partie dans lequel le certificat de type de conception a été délivré, décide, après consultation des autres Etats
+dans lesquels le certificat est valide conformément à l’art. 6, si le certificat peut
 conserver sa validité ou s’il doit être renouvelé pour l’admission de nouveaux véhicules selon ce type. Les critères à vérifier en cas de renouvellement d’une admission
 de type de construction ne peuvent concerner que les dispositions modifiées. Ledit
 renouvellement n’affecte pas les admissions à l’exploitation déjà octroyées à des
 véhicules sur la base de types précédemment admis.
-§ 11 En cas de renouvellement ou de réaménagement de véhicules existants, une
-nouvelle admission à l’exploitation est nécessaire si:
-a)
+§ 11 En cas de renouvellement ou de réaménagement, l’entité adjudicatrice ou le
+constructeur envoie à l’Etat partie concerné un dossier décrivant le projet. L’Etat
+partie examine ce dossier et, prenant en compte la stratégie de mise en œuvre figurant dans les PTU applicables, décide si l’étendue des travaux est telle qu’une nouvelle admission à l’exploitation au sens des présentes Règles uniformes est nécessaire. Une nouvelle admission à l’exploitation est nécessaire dans tous les cas où le
+121
 
-en raison des modifications apportées, les valeurs limites des paramètres définis dans les PTU, et le cas échéant dans les spécifications techniques nationales valides conformément à l’art. 12 des APTU, pour vérifier la compatibilité technique entre le véhicule et le domaine d’utilisation ne sont pas
-respectées;
+0.742.403.12
 
-b)
+Chemin de fer
 
-les modifications diminuent le niveau global de sécurité du sous-système
-concerné;
-
-c)
-
-elle est requise par les PTU concernées.
-
-Si une nouvelle admission est nécessaire, le demandeur envoie à l’État partie concerné un dossier décrivant le projet. L’État partie décide dans quelle mesure les
-dispositions des PTU concernées doivent être appliquées au projet.
-L’État partie prend sa décision au plus tard dans les quatre mois suivant la soumission du dossier complet par le demandeur.
+niveau de sécurité général du sous-système concerné peut être affecté de manière
+négative par les travaux envisagés. Si une nouvelle admission est nécessaire, l’Etat
+partie décide dans quelle mesure les dispositions des PTU afférentes doivent être
+appliquées au projet.
+L’Etat partie prend sa décision au plus tard dans les quatre mois suivant la soumission du dossier complet par le demandeur.
 Lorsqu’une nouvelle admission est nécessaire et si les PTU ne sont pas pleinement
 appliquées, le véhicule est soumis à une nouvelle admission aux conditions de
-l’art. 6, par. 4, et l’État partie notifie au Secrétaire général:
+l’art. 6, § 4, et l’Etat partie notifie au Secrétaire général:
 a)
 
 la raison pour laquelle une PTU n’est pas pleinement appliquée;
 
 b)
 
-les caractéristiques techniques applicables en lieu et place des PTU;
+les caractéristiques techniques applicables en lieu et place des PTU; et
 
 c)
 
@@ -6950,33 +6962,29 @@ les organismes responsables de l’évaluation des caractéristiques techniques
 visées à la lettre b).
 
 Le Secrétaire général publie l’information notifiée sur le site Web de l’Organisation.
-§ 12 Le par. 11 s’applique par analogie à un certificat de type de conception et à
-toute déclaration concernant la construction ou les éléments de construction en
-question.
-121
-
-0.742.403.12
+§ 12 Le § 11 s’applique par analogie à un certificat de type de conception et à toute
+déclaration concernant la construction ou les éléments de construction en question.
 Art. 10a
-
-Chemin de fer
 
 Règles relatives aux retraits ou suspensions des certificats techniques
 
-§ 1 Une autorité compétente d’un État partie autre que celle ayant octroyé la (première) admission à l’exploitation qui découvre une non-conformité doit en aviser,
+§ 1 Une autorité compétente d’un Etat partie autre que celle ayant octroyé la (première) admission à l’exploitation qui découvre une non-conformité, doit en aviser,
 avec tous les détails, la (première) autorité ayant octroyé l’admission; si la nonconformité concerne un certificat de type de conception, l’autorité qui l’a délivré est
 également informée.
 § 2 Un certificat d’exploitation peut être retiré:
 a)
 
-lorsque le véhicule n’est plus conforme aux:
+lorsque le véhicule ferroviaire n’est plus conforme aux:
 – prescriptions contenues dans les PTU et dans les spécifications nationales applicables qui sont en vigueur conformément à l’art. 12 des
-Règles uniformes APTU,
-– conditions particulières de son admission selon l’art. 7a,
+Règles uniformes APTU, ou
+– conditions particulières de son admission selon l’art. 7a, ou
 – prescriptions de construction et d’équipement contenues dans le RID;
+ou
 
 b)
 
-si le détenteur ne répond pas à l’injonction de l’autorité compétente de remédier aux défauts dans le délai prescrit;
+si le détenteur ne répond pas à l’injonction de l’autorité compétente de
+remédier aux défauts dans le délai prescrit; ou
 
 c)
 
@@ -6988,14 +6996,20 @@ d’exploitation peut le retirer.
 § 4 Le certificat d’exploitation est suspendu:
 a)
 
-lorsque les contrôles techniques, les inspections, la maintenance et l’entretien du véhicule prescrits dans son dossier de maintenance, dans les PTU,
-dans les conditions particulières d’admission prévues à l’art. 7a ou dans les
-prescriptions de construction et d’équipement contenues dans le RID ne sont
-pas exécutés (ou si les délais ne sont pas observés);
+122
 
+lorsque les contrôles techniques, les inspections, la maintenance et l’entretien du véhicule ferroviaire prescrits dans son dossier de maintenance, dans
+
+0.742.403.12
+
+COTIF
+
+les PTU, dans les conditions particulières d’admission prévues à l’art. 7a ou
+dans les prescriptions de construction et d’équipement contenues dans le
+RID ne sont pas exécutés (ou si les délais ne sont pas observés);
 b)
 
-si, en cas d’avarie grave causée à un véhicule, l’ordre de présentation du véhicule émanant de l’autorité compétente n’est pas suivi d’effet;
+si, en cas d’avarie grave causée à un véhicule ferroviaire, l’ordre de présentation du véhicule émanant de l’autorité compétente n’est pas suivi d’effet;
 
 c)
 
@@ -7005,28 +7019,26 @@ contenues dans les PTU;
 d)
 
 si les spécifications nationales applicables qui sont en vigueur conformément
-à l’art. 12 des Règles uniformes APTU ou les dispositions déclarées équivalentes conformément à l’art. 13 des Règles uniformes APTU ne sont pas respectées. La validité du certificat est suspendue pour le ou les États parties
-concernés.
+à l’art. 12 des Règles uniformes APTU ou les dispositions déclarées équivalentes conformément à l’art. 13 des Règles uniformes APTU ne sont pas respectées. La validité du certificat est suspendue pour l’Etat partie/les Etats
+parties concerné(s).
 
-§ 5 Le certificat d’exploitation devient caduc lorsque le véhicule est retiré du service. Le retrait du service est notifié conformément à l’art. 13, par. 4.
-§ 6 Les par. 1 à 4 s’appliquent par analogie au certificat de type de conception.
-
-122
-
-0.742.403.12
-
-COTIF
-
+§ 5 Le certificat d’exploitation devient caduc lorsque le véhicule ferroviaire est
+retiré du service. Le retrait du service est notifié conformément à l’art. 13, § 4.
+§ 6 Les §§ 1 à 4 s’appliquent par analogie au certificat de type de conception.
 Art. 10b
 
 Règles relatives aux évaluations et procédures
 
-La Commission d’experts techniques est compétente pour l’adoption de dispositions
-obligatoires concernant les évaluations et règles procédurales d’admission technique.
-Les prescriptions pour les évaluations sont fixées dans la PTU y afférente.
+§ 1 La Commission d’experts techniques est compétente pour l’adoption de dispositions obligatoires concernant les évaluations et règles procédurales d’admission
+technique. Les prescriptions pour les évaluations sont fixées dans la PTU y afférente.
+§ 2 En outre, et sans contradiction aucune avec les dispositions fixées par la Commission d’experts techniques conformément au § 1, les Etats parties ou les organisations régionales peuvent adopter (ou conserver) des dispositions concernant des
+procédures obligatoires détaillées et non-discriminatoires relatives aux évaluations et
+exigences posées en matière de déclarations. Ces dispositions sont notifiées au
+Secrétaire général, qui en avise la Commission d’experts techniques, et publiées par
+l’Organisation.
 Art. 11
 
-Certificats techniques
+Certificats techniques et déclarations
 
 § 1 L’admission de type de construction et l’admission à l’exploitation sont constatées par des documents distincts dénommés: «Certificat de type de conception» et
 «Certificat d’exploitation».
@@ -7034,7 +7046,7 @@ Certificats techniques
 a)
 
 spécifie le concepteur et le constructeur prévu du type de construction du
-véhicule;
+véhicule ferroviaire;
 
 b)
 
@@ -7043,12 +7055,17 @@ contient le dossier technique en pièce jointe;
 c)
 
 le cas échéant, spécifie les limites et conditions particulières de circulation
-pour le type de construction d’un véhicule et pour les véhicules répondant à
-ce type de construction;
+pour le type de construction d’un véhicule ferroviaire et pour les véhicules
+ferroviaires répondant à ce type de construction;
 
 d)
 
-contient le ou les rapports d’évaluation en pièce(s) jointe(s);
+contient le(s) rapport(s) d’évaluation en pièce(s) jointe(s);
+123
+
+0.742.403.12
+
+Chemin de fer
 
 e)
 
@@ -7064,67 +7081,43 @@ contient, le cas échéant, sa période de validité;
 
 h)
 
-comporte en pièces jointes, pour les véhicules soumis à l’art. 6, par. 4, des
+comporte en pièces jointes, pour les véhicules soumis à l’art. 6, § 4, des
 copies des admissions nationales supplémentaires s’il y en a.
 
 § 3 Le certificat d’exploitation comprend:
 a)
 
-toutes les informations indiquées au par. 2;
+toutes les informations indiquées au § 2; et
 
 b)
 
-le domaine d’utilisation du véhicule;
+le(s) code(s) d’identification du/des véhicule(s) couvert(s) par le certificat;
 
 c)
 
-les valeurs des paramètres définis dans les PTU, et le cas échéant dans les
-spécifications techniques nationales aux termes de l’art. 12 des APTU, pour
-vérifier la compatibilité technique entre le véhicule et le domaine d’utilisation;
+des informations sur le détenteur du/des véhicule(s) ferroviaire(s) couvert(s)
+par le certificat à la date de sa délivrance;
 
 d)
 
-la conformité du véhicule avec les PTU et les ensembles de spécifications
-nationales aux termes de l’art. 12 des APTU correspondants, au regard des
-paramètres visés à la lettre c);
-
-e)
-
-les conditions qui régissent l’utilisation du véhicule et d’autres restrictions;
-
-f)
-
-le ou les codes d’identification du ou des véhicules couverts par le certificat;
-
-g)
-
-des informations sur le détenteur du ou des véhicules couverts par le certificat à la date de sa délivrance;
-
-h)
-
 le cas échéant, sa période de validité.
-123
-
-0.742.403.12
-
-Chemin de fer
 
 § 4 Le certificat d’exploitation peut couvrir un groupe de véhicules individuels de
-même type, auquel cas les informations requises conformément au par. 3 sont spécifiées de manière identifiable pour chacun des véhicules composant ce groupe, et le
+même type, auquel cas les informations requises conformément au § 3 sont spécifiées de manière identifiable pour chacun des véhicules composant ce groupe, et le
 dossier technique contient une liste de la documentation identifiable concernant les
 tests effectués sur chaque véhicule.
 § 5 Le dossier technique contient les informations requises conformément aux
 dispositions des PTU.
 § 6 Les certificats sont imprimés dans l’une des langues de travail conformément à
-l’art. 1er, par. 6 de la Convention.
-§ 7 Les certificats visés aux par. 2 et 3 sont délivrés au demandeur par l’autorité
+l’art. 1er, § 6 de la Convention.
+§ 7 Les certificats visés aux §§ 2 et 3 sont délivrés au demandeur par l’autorité
 compétente.
 § 8 Le certificat d’exploitation est attaché à l’objet. Une fois le véhicule en service,
 le détenteur du certificat d’exploitation (y compris le dossier technique), s’il ne
 s’agit pas du détenteur actuel, le remet sans délai au détenteur actuel conjointement
 au fichier de maintenance, et met à disposition toutes les instructions concernant
 l’exploitation et la maintenance qui sont toujours en sa possession.
-§ 9 Le par. 8 s’applique par analogie aux véhicules et matériels ferroviaires admis
+§ 9 Le § 8 s’applique par analogie aux véhicules et matériels ferroviaires admis
 conformément à l’art. 19, la documentation en question étant en l’occurrence la
 documentation relative à l’homologation et toute autre documentation contenant des
 informations en tout ou en partie similaires à celles demandées dans les spécifications relatives au dossier technique et au dossier de maintenance.
@@ -7133,9 +7126,16 @@ Art. 12
 Modèles uniformes
 
 § 1 L’Organisation prescrit des modèles uniformes des certificats mentionnés à
-l’art. 11 et du rapport d’évaluation conformément à l’art. 10, par. 7.
+l’art. 11 et du rapport d’évaluation conformément à l’art. 10, § 7.
 § 2 Les modèles sont élaborés et adoptés par la Commission d’experts techniques et
 publiés sur le site Web de l’Organisation.
+
+124
+
+0.742.403.12
+
+COTIF
+
 § 3 La Commission d’experts techniques peut décider d’autoriser des certificats et
 déclarations faits sur un autre modèle spécifié que celui prescrit dans les Règles
 uniformes, mais qui contient les informations requises conformément à l’art. 11,
@@ -7144,32 +7144,13 @@ Art. 13
 
 Registres
 
-§ 1 Les registres des véhicules sont établis sous forme d’une ou plusieurs banques
-de données électroniques nationales ou régionales contenant des informations concernant les véhicules pour lesquels un certificat d’exploitation a été délivré. Le
-registre comprend également les véhicules admis conformément à l’art. 19; il peut
-englober des véhicules admis à la circulation en trafic national uniquement. Le ou
-les registres:
-a)
-
-respectent les spécifications adoptées par la Commission d’experts techniques;
-
-b)
-
-sont tenus à jour;
-
-124
-
-0.742.403.12
-
-COTIF
-
-c)
-
-sont accessibles aux autorités compétentes de tous les États parties, aux entreprises ferroviaires et aux gestionnaires d’infrastructures, ainsi qu’aux personnes ou organismes chargés de l’immatriculation des véhicules ou identifiés dans le registre.
-
+§ 1 Un registre national des véhicules (RNV) est établi conformément aux spécifications adoptées par la Commission d’experts techniques sous forme de banque de
+données électroniques contenant des informations concernant les véhicules ferroviaires pour lesquels un certificat d’exploitation a été délivré. Le registre comprend
+également les véhicules ferroviaires admis conformément à l’art. 19; il peut englober
+des véhicules ferroviaires admis à la circulation en trafic national uniquement.
 § 1a L’Organisation crée et tient à jour, ou rend accessible, un registre des certificats des entités chargées de l’entretien (ECE) et des organismes de certification des
 ECE.
-§ 1b L’Organisation crée et tient à jour, ou rend accessible, un registre des codes de
+§ 1b L’Organisation crée et tient à jour, ou rend accessible, un registre des codes
 marquage du détenteur de véhicule.
 § 2 [réservé]
 § 3 La Commission d’experts techniques peut décider d’inclure dans une banque de
@@ -7185,49 +7166,47 @@ changement de détenteur, d’ECE, les retraits de service, les immobilisations 
 et les modifications apportées à un véhicule qui dérogeraient du type de construction
 admis, sont communiqués sans délai par le titulaire de l’enregistrement à l’entité
 tenant le registre.
-§ 5 Pour l’application du présent article, la Commission d’experts techniques considèrera les registres établis par les États parties et les organisations régionales de
+§ 5 Pour l’application du présent article, la Commission d’experts techniques considèrera les registres établis par les Etats parties et les organisations régionales de
 manière à réduire toute charge excessive pour les parties concernées telles que les
-organisations régionales, les États parties, les autorités compétentes et l’industrie.
+organisations régionales, les Etats parties, les autorités compétentes et l’industrie.
 Afin également de réduire au minimum les coûts pour l’Organisation et d’obtenir
 des systèmes de registres cohérents, toutes les parties concernées coordonneront
-avec l’Organisation leurs plans et le développement des registres qui rentrent dans le
-champ d’application des présentes Règles uniformes.
-§ 6 Les données enregistrées dans la banque de données conformément au par. 1
-sont considérées comme preuve réfutable de l’admission technique d’un véhicule.
-§ 7 La Commission d’experts techniques peut décider que les frais de création et de
-fonctionnement de la banque de données seront supportés en tout ou partie par les
-utilisateurs.
-
 125
 
 0.742.403.12
-Art. 14
 
 Chemin de fer
 
+avec l’Organisation leurs plans et le développement des registres qui rentrent dans le
+champ d’application des présentes Règles uniformes.
+§ 6 Les données enregistrées dans la banque de données conformément au § 1 sont
+considérées comme preuve réfutable de l’admission technique d’un véhicule ferroviaire.
+§ 7 La Commission d’experts techniques peut décider que les frais de création et de
+fonctionnement de la banque de données seront supportés en tout ou partie par les
+utilisateurs.
+Art. 14
+
 Inscriptions et signes
 
-§ 1 Les véhicules admis à la circulation doivent porter les inscriptions et signes
-prescrits dans les PTU, y compris un numéro unique du véhicule.
+§ 1 Les véhicules ferroviaires admis à la circulation doivent porter les inscriptions
+et signes prescrits dans les PTU, y compris un numéro unique du véhicule.
 L’autorité compétente octroyant la (première) admission à l’exploitation est tenue de
-s’assurer qu’un code d’identification alphanumérique a été assigné à chaque véhicule. Ce code, qui inclut le code du pays du premier État ayant admis le véhicule,
-doit être marqué sur chaque véhicule et être entré dans le RNV de cet État.
+s’assurer qu’un code d’identification alphanumérique a été assigné à chaque véhicule. Ce code, qui inclut le code du pays du premier Etat ayant admis le véhicule,
+doit être marqué sur chaque véhicule et être entré dans le RNV de cet Etat.
 § 2 La Commission d’experts techniques peut fixer un signe établissant que le
 véhicule qui le porte a été admis à l’exploitation en trafic international en vertu des
 présentes Règles uniformes.
 § 3 La Commission d’experts techniques peut fixer les délais de transition pendant
-lesquels les véhicules admis à la circulation en trafic international peuvent porter des
-inscriptions et signes dérogeant à ceux prescrits selon les par. 1 et 2.
+lesquels les véhicules ferroviaires admis à la circulation en trafic international peuvent porter des inscriptions et signes dérogeant à ceux prescrits selon les § 1 et 2.
 Art. 15
 
-Maintenance des véhicules
+Maintenance
 
-§ 1 Les véhicules doivent être en bon état d’entretien de façon à se conformer aux
-dispositions spécifiées à l’art. 7. L’état des véhicules ne doit compromettre en aucune manière la sécurité d’exploitation et ne doit pas nuire à l’infrastructure, à
-l’environnement et à la santé publique lors de leur circulation ou de leur utilisation
-en trafic international. À cet effet, les véhicules doivent être mis à disposition pour
-l’entretien, les inspections et la maintenance prescrits dans le dossier de maintenance
-et y être soumis. Il incombe au détenteur de désigner une ECE à cet effet.
+§ 1 Les véhicules ferroviaires doivent être en bon état d’entretien de façon à se
+conformer aux dispositions spécifiées à l’art. 7. L’état des véhicules ne doit compromettre en aucune manière la sécurité d’exploitation et ne doit pas nuire à
+l’infrastructure, à l’environnement et à la santé publique lors de leur circulation ou
+de leur utilisation en trafic international. À cet effet, les véhicules ferroviaires doivent être mis à disposition pour l’entretien, les inspections et la maintenance prescrits dans le dossier de maintenance et y être soumis. Il incombe au détenteur de
+designer une ECE à cet effet.
 § 2 Une ECE est assignée à chaque véhicule avant son admission à l’exploitation ou
 son utilisation sur le réseau, et enregistrée dans la banque de données prévue à
 l’art. 13. L’ECE garantit, au moyen d’un système de maintenance, que les véhicules
@@ -7236,25 +7215,23 @@ peut faire appel à des sous-traitants, y compris à des ateliers de maintenance
 La Commission d’experts techniques est compétente pour l’adoption et l’amendement des règles de certification et d’audit des ECE et des ateliers de maintenance.
 Ces règles sont énoncées à l’annexe A des présentes Règles uniformes.
 L’ECE pour un wagon de marchandises doit être certifiée par un organisme de
-certification des ECE accrédité ou reconnu dans l’un des États parties conformément
+certification des ECE accrédité ou reconnu dans l’un des Etats parties conformément
 à l’annexe A des présentes Règles uniformes.
-§ 3 Dans la mesure où cela est nécessaire à la maintenance, le détenteur met à
-disposition de l’ECE les éléments concernant les consignes de maintenance, de
-surveillance continue ou périodique, de réglage et d’entretien.
-L’ECE doit garantir, soit directement, soit par l’intermédiaire du détenteur, que des
-informations fiables concernant la maintenance et les restrictions relatives à
-l’exploitation, nécessaires et suffisantes pour assurer la sécurité de l’exploitation,
-sont mises à la disposition de l’exploitant ferroviaire.
-L’exploitant ferroviaire doit fournir à l’ECE en temps utile, soit directement, soit par
-l’intermédiaire du détenteur, les informations concernant l’exploitation de ses véhi-
-
 126
 
 0.742.403.12
 
 COTIF
 
-cules (dont le kilométrage, le type et l’étendue des activités, les incidents ou accidents) dont l’ECE est chargée.
+§ 3 Dans la mesure où cela est nécessaire à la maintenance, le détenteur met à
+disposition de l’ECE les éléments concernant les consignes de maintenance, de
+surveillance continue ou périodique, de réglage et d’entretien.
+L’ECE doit garantir, soit directement, soit par l’intermédiaire du détenteur, que des
+informations fiables concernant la maintenance et les restrictions relatives à
+l’exploitation, nécessaires et suffisantes pour assurer la sécurité de l’exploitation,
+sont mises à la disposition de l’exploitant ferroviaire
+L’exploitant ferroviaire doit fournir à l’ECE en temps utile, soit directement, soit par
+l’intermédiaire du détenteur, les informations concernant l’exploitation de ses véhicules (dont le kilométrage, le type et l’étendue des activités, les incidents ou accidents) dont l’ECE est chargée.
 § 4 L’ECE d’un véhicule admis établit et tient à jour le dossier de maintenance et le
 fichier de relevé de maintenance relatif au dit véhicule. L’ECE informe le détenteur
 des mises à jour au fichier de relevé de maintenance. Les fichiers sont tenus à la
@@ -7289,39 +7266,37 @@ e)
 s’assure que chaque véhicule s’est vu attribué une ECE et, au besoin, que
 l’ECE dispose d’un certificat valide.
 
-§ 2 Les règles énoncées au par. 1 s’appliquent par analogie aux entités autres que
-les entreprises de transport ferroviaire, qui exploitent les trains sous leur propre
-responsabilité.
+§ 2 Les règles énoncées au § 1 s’appliquent par analogie aux entités autres que les
+entreprises de transport ferroviaire, qui exploitent les trains sous leur propre responsabilité.
 § 3 Dans la mesure où cela est nécessaire à l’exploitation, le détenteur met à disposition de toute entreprise de transport ferroviaire exploitant le véhicule les éléments
 concernant les conditions et limites d’utilisation ainsi que l’entretien et la surveillance continue ou périodique.
 § 4 Dans la mesure où cela est nécessaire à l’exploitation, le gestionnaire d’infrastructure met à disposition de toute entreprise de transport ferroviaire exploitant le
 véhicule sur son réseau les éléments concernant les caractéristiques de l’infrastructure.
+
+127
+
+0.742.403.12
 Art. 16
+
+Chemin de fer
 
 Incidents, accidents et avaries graves
 
-§ 1 En cas d’incident, d’accident ou d’avarie grave de véhicules, l’ensemble des
-parties impliquées (les gestionnaires de l’infrastructure, les détenteurs, l’ECE, les
-entreprises ferroviaires concernées et, le cas échéant, d’autres acteurs) sont tenues:
+§ 1 En cas d’incident, d’accident ou d’avarie grave de véhicules ferroviaires,
+l’ensemble des parties impliquées (les gestionnaires de l’infrastructure, les détenteurs, l’ECM, les entreprises ferroviaires concernées et, le cas échéant, d’autres
+acteurs) sont tenus:
 a)
 
 de prendre, sans délai, toutes les mesures nécessaires pour assurer la sécurité
-du trafic ferroviaire, le respect de l’environnement et la santé publique;
+du trafic ferroviaire, le respect de l’environnement et la santé publique; et
 
 b)
 
 d’établir les causes de l’incident, de l’accident ou de l’avarie grave.
 
-§ 1a Les mesures prévues au par. 1 doivent être coordonnées. Une telle coordination est du ressort du gestionnaire d’infrastructure, sauf stipulation contraire des
-127
-
-0.742.403.12
-
-Chemin de fer
-
-dispositions en vigueur dans l’État en question. Outre le devoir d’enquête imposé
-aux parties impliquées, l’État partie peut exiger qu’une enquête indépendante soit
-menée.
+§ 1a Les mesures prévues au § 1 doivent être coordonnées. Une telle coordination
+est du ressort du gestionnaire d’infrastructure, sauf stipulation contraire des dispositions en vigueur dans l’Etat en question. Outre le devoir d’enquête imposé aux
+parties impliquées, l’Etat partie peut exiger qu’une enquête indépendante soit menée.
 § 2 Est considéré comme gravement avarié un véhicule qui ne peut plus être réparé
 par une opération de peu d’importance qui lui permettrait d’être intégré dans un train
 et de circuler sur ses propres roues sans danger pour l’exploitation. Si la réparation
@@ -7330,51 +7305,51 @@ peut être effectuée en moins de 72 heures ou si les coûts sont inférieurs à
 § 3 Les incidents, accidents et avaries graves sont communiqués, sans délai, à
 l’autorité ou à l’organisme qui a admis le véhicule à la circulation. Cette autorité ou
 cet organisme peut demander une présentation du véhicule avarié, éventuellement
-déjà réparé, pour pouvoir examiner la validité de l’admission à l’exploitation octroyée. Le cas échéant, la procédure d’octroi de l’admission à l’exploitation doit être
-renouvelée.
-§ 4 Les États parties tiennent des registres, publient des rapports d’enquête englobant leurs conclusions et recommandations, informent les autorités concernées et
+déjà réparé, pour pouvoir examiner la validité de l’admission à l’exploitation
+octroyée. Le cas échéant, la procédure d’octroi de l’admission à l’exploitation doit
+être renouvelée.
+§ 4 Les Etats parties tiennent des registres, publient des rapports d’enquête englobant leurs conclusions et recommandations, informent les autorités concernées et
 l’Organisation des causes des incidents, accidents et avaries graves en trafic international, qui sont survenus sur leur territoire. La Commission d’experts techniques
 peut examiner les causes d’incidents, d’accidents et d’avaries graves en trafic international dans le but de faire évoluer, si possible, les prescriptions de construction et
-d’exploitation des véhicules contenues dans les PTU et peut, si nécessaire, dans un
-délai très court, décider d’ordonner aux États parties de suspendre les certificats
-d’exploitation, les certificats de type de conception ou les déclarations délivrés
-concernés.
+d’exploitation des véhicule ferroviaires contenues dans les PTU, et peut, si nécessaire, dans un délai très court, décider d’ordonner aux Etats parties de suspendre les
+certificats d’exploitation, les certificats de type de conception ou les déclarations
+délivrées concernées.
 § 5 La Commission d’experts techniques peut élaborer et adopter des règles contraignantes complémentaires concernant l’enquête d’incidents, d’accidents et
-d’avaries graves et des spécifications concernant les organismes d’enquête indépendants d’un État ainsi que la forme et le fond des rapports. Elle peut aussi modifier les
-valeurs et nombres prévus au par. 2 et à l’art. 2, let. ff).
+d’avaries graves et des spécifications concernant les organismes d’enquête indépendants d’un Etat ainsi que la forme et le fond des rapports. Elle peut aussi modifier les
+valeurs/nombres prévus au § 2 et à l’art. 2, let. ff).
 Art. 17
 
 Immobilisation et refus des véhicules
 
-§ 1 Une autorité compétente, une entreprise de transport ferroviaire ou un gestionnaire d’infrastructure ne peuvent pas empêcher la circulation de véhicules sur des
-infrastructures ferroviaires compatibles si les présentes Règles uniformes, les prescriptions contenues dans les PTU, les éventuelles conditions particulières d’admission définies par l’autorité d’admission ainsi que les prescriptions de construction et
-d’exploitation contenues dans le RID sont respectées.
-Le présent article ne porte en rien atteinte à la responsabilité de l’entreprise de
-transport ferroviaire, telle que définie à l’art. 15a.
-§ 2 Le droit d’une autorité compétente d’inspecter et d’immobiliser un véhicule
-n’est pas affecté en cas de présomption de non-respect du par. 1; toutefois, l’examen
-visant à obtenir la certitude devra être effectué aussi rapidement que possible, et en
-tous cas, dans un délai de 24 heures.
-
-128
+§ 1 Une autorité compétente, une autre entreprise de transport ferroviaire ou un
+gestionnaire d’infrastructure ne peut pas refuser ou immobiliser des véhicules ferro128
 
 0.742.403.12
 
 COTIF
 
-§ 3 Néanmoins, si un État partie ne suspend, ni ne retire un certificat dans le délai
-imparti conformément à l’art. 5, par. 7, ou à l’art. 16, par. 4, d’autres États parties
-sont habilités à refuser ou à immobiliser le ou les véhicules en question.
+viaires en vue d’empêcher leur circulation sur des infrastructures ferroviaires compatibles si les présentes Règles uniformes, les prescriptions contenues dans les PTU,
+les éventuelles conditions particulières d’admission définies par l’autorité d’admission ainsi que les prescriptions de construction et d’exploitation contenues dans le
+RID, sont respectées.
+Le présent article ne porte en rien atteinte à la responsabilité de l’entreprise de
+transport ferroviaire, telle que définite à l’art. 15a.
+§ 2 Le droit d’une autorité compétente d’inspecter et d’immobiliser un véhicule
+n’est pas affecté en cas de présomption de non-respect du § 1; toutefois, l’examen
+visant à obtenir la certitude devra être effectué aussi rapidement que possible, et en
+tous cas, dans un délai de 24 heures.
+§ 3 Néanmoins, si un Etat partie ne suspend, ni ne retire un certificat dans le délai
+imparti conformément à l’art. 5, § 7 ou à l’art. 16, § 4, d’autres Etats parties sont
+habilités à refuser ou à immobiliser le(s) véhicule(s) en question.
 Art. 18
 
 Non-respect des prescriptions
 
-§ 1 Sous réserve du par. 2 et de l’art. 10a, par. 4, let. c), les conséquences juridiques
+§ 1 Sous réserve du § 2 et de l’art. 10a, par. 4, let. c), les conséquences juridiques
 résultant du non-respect des présentes Règles uniformes et des PTU sont réglées par
-les dispositions en vigueur dans l’État partie dont l’autorité compétente a accordé
+les dispositions en vigueur dans l’Etat partie dont l’autorité compétente a accordé
 l’admission à l’exploitation, y compris les règles relatives aux conflits de lois.
 § 2 Les conséquences, en droit civil et pénal, du non-respect des présentes Règles
-uniformes et des PTU sont réglées, en ce qui concerne l’infrastructure, par les dispositions en vigueur dans l’État partie dans lequel le gestionnaire de l’infrastructure a
+uniformes et des PTU sont réglées, en ce qui concerne l’infrastructure, par les dispositions en vigueur dans l’Etat partie dans lequel le gestionnaire de l’infrastructure a
 son siège, y compris les règles relatives aux conflits de lois.
 Art. 19
 
@@ -7385,29 +7360,28 @@ Dispositions transitoires
 et portant le marquage RIV ou RIC comme preuve de leur conformité actuelle aux
 dispositions techniques de l’accord RIV 2000 (édition révisée du 1er janvier 2004)
 ou de l’accord RIC respectivement et aux véhicules existants ne portant pas le marquage RIV ou RIC, mais qui ont été admis et dotés d’un marquage conformément
-aux accords bilatéraux ou multilatéraux entre États parties notifiés à l’Organisation.
-§ 3 Sans préjudice du par. 5, l’admission originale conformément au par. 2 est
-valide jusqu’à ce que le véhicule nécessite une nouvelle admission conformément à
-l’art. 10, par. 11.
+aux accords bilatéraux ou multilatéraux entre Etats parties notifiés à l’Organisation.
+§ 3 Sans préjudice du § 5, l’admission originale conformément au § 2 est valide
+jusqu’à ce que le véhicule nécessite une nouvelle admission conformément à
+l’art. 10, § 11.
 § 4 Les inscriptions et signes mentionnés à l’art. 14 ainsi que les données stockées
-dans la base de données prévue à l’art. 13, par. 1, sont considérés comme preuves
+dans la base de données prévue à l’art. 13, § 1, sont considérés comme preuves
 suffisantes de l’admission. Toute modification non autorisée de ce marquage est
 considérée comme une fraude et sera réprimée en vertu de la législation nationale.
 § 5 Indépendamment de cette disposition transitoire, le véhicule et sa documentation doivent être conformes aux dispositions des PTU en vigueur concernant le
-marquage et la maintenance; la conformité aux dispositions du RID en vigueur, si
-elles sont applicables, doit être également garantie. La Commission d’experts techniques peut également décider que, pour des raisons de sécurité ou d’interopérabilité
-dûment justifiées, des dispositions relatives à la sécurité, introduites dans les PTU,
-doivent être respectées dans un certain délai.
-§ 6 Les véhicules existants ne rentrant pas dans le champ d’application du par. 2
-peuvent être admis à l’exploitation sur requête d’un demandeur à l’autorité compétente. Cette dernière peut exiger du demandeur des informations techniques complémentaires, c’est-à-dire une analyse de risque et/ou des tests du véhicule, avant
-d’octroyer une admission d’exploitation complémentaire. Néanmoins, les autorités
-
 129
 
 0.742.403.12
 
 Chemin de fer
 
+marquage et la maintenance; la conformité aux dispositions du RID en vigueur, si
+elles sont applicables, doit être également garantie. La Commission d’experts techniques peut également décider que, pour des raisons de sécurité ou d’interopérabilité
+dûment justifiées, des dispositions relatives à la sécurité, introduites dans les PTU,
+doivent être respectées dans un certain délai.
+§ 6 Les véhicules existants ne rentrant pas dans le champ d’application du § 2
+peuvent être admis à l’exploitation sur requête d’un demandeur à l’autorité compétente. Cette dernière peut exiger du demandeur des informations techniques complémentaires, c’est-à-dire une analyse de risque et/ou des tests du véhicule, avant
+d’octroyer une admission d’exploitation complémentaire. Néanmoins, les autorités
 compétentes doivent prendre pleinement en compte le tableau d’équivalence prévu à
 l’art. 13 des Règles uniformes APTU.
 § 7 La Commission d’experts techniques peut adopter des dispositions transitoires
@@ -7416,38 +7390,11 @@ Art. 20
 
 Différends
 
-Les différends relatifs à l’admission technique de véhicules destinés à être utilisés en
-trafic international peuvent être portés devant la Commission d’experts techniques
-s’ils n’ont pas été réglés par voie de négociation directe entre les parties impliquées.
-De tels différends peuvent également être soumis au tribunal arbitral, conformément
-à la procédure prévue au Titre V de la Convention.
-Art. 21
-
-Annexes et recommandations
-
-§ 1 La Commission d’experts techniques décide de l’adoption et de la modification
-de toute annexe conformément à la procédure établie aux art. 16, 20 et 33, par. 6, de
-la Convention. Ses décisions entrent en vigueur conformément aux dispositions de
-l’art. 35, par. 3 et 4, de la Convention.
-§ 2 Peut déposer une demande d’adoption ou de modification d’une annexe:
-a)
-
-tout État partie;
-
-b)
-
-toute organisation régionale au sens de l’art. 2, let. x), des ATMF;
-
-c)
-
-toute association internationale représentative pour les membres de laquelle
-l’existence de l’annexe est indispensable pour des raisons de sécurité et
-d’économie dans l’exercice de leur activité.
-
-§ 3 L’élaboration d’annexes sur la base de demandes faites en conformité avec le
-par. 2 est du ressort de la Commission d’experts techniques assistée de groupes de
-travail ad hoc et du Secrétaire général.
-§ 4 La Commission d’experts techniques peut recommander des méthodes et pratiques relatives à l’admission technique de matériel ferroviaire utilisé en trafic international.
+Les différends relatifs à l’admission technique de véhicules ferroviaires destinés à
+être utilisés en trafic international, peuvent être portés devant la Commission
+d’experts techniques s’ils n’ont pas été réglés par voie de négociation directe entre
+les parties impliquées. De tels différends peuvent également être soumis au tribunal
+arbitral, conformément à la procédure prévue au Titre V de la Convention.
 
 130
 
@@ -7455,8 +7402,8 @@ travail ad hoc et du Secrétaire général.
 
 COTIF
 
-Champ d’application le 8 août 201718
-États parties
+Champ d’application le 8 août 201717
+Etats parties
 
 Ratification
 Adhésion (A)
@@ -7473,33 +7420,33 @@ Bulgarie
 Croatie
 Danemark
 Espagne b
-Estonie* a
+Estonie* b
 Finlande
-France*
+France* c
 Géorgie* a
 Grèce
 Hongrie
-Iran b
-Irlande b
+Iran
+Irlande d
 Italie
-Lettonie* c
+Lettonie* b
 Liechtenstein
 Lituanie
 Luxembourg
-Macédoine du Nord b
+Macédoine
 Maroc
-Monaco b
+Monaco
 Monténégro a
 Norvège b
-Pakistan* b
+Pakistan*
 Pays-Bas
 Pologne
 Portugal*
-République tchèque*
+République tchèque* e
 Roumanie*
-Royaume-Uni*
+Royaume-Uni* f
 Russie* a
-Serbie b
+Serbie g
 
 28 septembre
 4 février
@@ -7541,7 +7488,7 @@ Serbie b
 21 août
 24 janvier
 
-18
+17
 
 Entrée en vigueur
 
@@ -7675,7 +7622,7 @@ DFAE (www.dfae.admin.ch/traites).
 
 Chemin de fer
 
-États parties
+Etats parties
 
 Ratification
 Adhésion (A)
@@ -7687,7 +7634,7 @@ Suisse*
 Syrie
 Tunisie
 Turquie
-Ukraine* b
+Ukraine*
 Union européenne
 
 11 juin
@@ -7734,17 +7681,29 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de
-l’Organisation intergouvernementale pour les transports internationaux ferroviaires:
-www.otif.org > Français > L’OTIF > Convention, ou obtenus auprès de la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+RO. Les textes en français, allemand et en anglais peuvent être consultés à l’adresse du site
+Internet de l’Organisation intergouvernementale pour les transports internationaux
+ferroviaires: www.otif.org ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 a Adhésion à la convention après le 1er juillet 2006.
-b Adhésion au Protocole de 1999.
-c Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
+b Cet Etat partie ayant retiré ses réserves au sujet de l’art. 42 de la Convention, applique les
+appendices aux annexes E (CUI), F (APTU), et G (ATMF).
+c Cet Etat partie ayant retiré ses réserves au sujet de l’art. 42 de la Convention, applique les
+appendices aux annexes E (CUI) à partir du 3 février 2014, F (APTU) à partir du
+4 mars 2014, et G (ATMF) avec effet le 1er juillet.
+d Adhésion au Protocole de 1999.
+e Cet Etat partie ayant retiré ses réserves au sujet de l’art. 42 de la Convention applique
+les Appendices E (CUI), F (APTU) et G (ATMF) à partir du 29 juillet 2016.
+f Cet Etat partie ayant retiré ses réserves au sujet de l’art. 42 de la Convention, applique
+les appendices F (APTU) et G (ATMF) avec effet le 28 août 2015 et l’appendice E (CUI)
+de la Convention avec effet à partir du 28 juillet 2017.
+g Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
+h Cet Etat partie a retiré sa déclaration de non application des appendices E (CUI), F (APTU)
+et G (ATMF) avec effet le 27 août 2015.
 
 Réserves et déclarations
 Déclaration de la Confédération suisse en relation avec l’adhésion de
-l’Union européenne à la COTIF 19
+l’Union européenne à la COTIF 18
 Déposée le 23 juin 2011
 Entrée en vigueur pour la Suisse le 1er juillet 2011
 
@@ -7752,40 +7711,42 @@ Lors de la décision concernant l’adhésion de l’Union européenne à la COT
 par la 10e Assemblée générale de l’Organisation intergouvernementale pour les
 transports internationaux ferroviaires (OTIF) le 23 juin 2011, la Suisse a déposé la
 déclaration suivante:
-«Conformément à l’art. 42 de la Convention du 9 mai 1980 relative aux transports
-internationaux ferroviaires20 telle que modifiée par le Protocole de Vilnius du 3 juin
-1999 (COTIF) et à l’art. 11 de l’Accord relatif à l’adhésion de l’Union européenne à
-la COTIF du 23 juin 2011, la Confédération suisse déclare qu’elle n’appliquera pas,
-dans ses relations mutuelles avec l’Union européenne et ses États membres et les
-États membres de l’Association européenne de libre-échange (AELE), les dispositions de la COTIF qui s’avéreraient en contradiction avec:
 
-19
-20
+18
 
 132
 
 RO 2011 3615
-RS 0.742.403.1
 
 0.742.403.12
 
 COTIF
 
+«Conformément à l’art. 42 de la Convention du 9 mai 1980 relative aux transports
+internationaux ferroviaires19 telle que modifiée par le Protocole de Vilnius du 3 juin
+1999 (COTIF) et à l’art. 11 de l’Accord relatif à l’adhésion de l’Union européenne à
+la COTIF du 23 juin 2011, la Confédération suisse déclare qu’elle n’appliquera pas,
+dans ses relations mutuelles avec l’Union européenne et ses Etats membres et les
+Etats membres de l’Association européenne de libre-échange (AELE), les dispositions de la COTIF qui s’avéreraient en contradiction avec:
 –
 
-les droits et obligations découlant de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageur par rail et par route21;
+les droits et obligations découlant de l’Accord du 21 juin 1999 entre la
+Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageur par rail et par route20;
 
 –
 
-les droits et obligations de l’annexe P à la Convention du 4 janvier 1960 instituant l’AELE telle qu’amendée le 21 juin 200122, correspondant à l’accord
-susmentionné;
+les droits et obligations de l’annexe P à la Convention du 4 janvier 1960
+instituant l’AELE telle qu’amendée le 21 juin 200121, correspondant à
+l’accord susmentionné;
 
 sans préjudice de l’objet et de la finalité de la COTIF, mais aussi de sa pleine application à d’autres Parties contractantes à cette Convention non membres de l’Union
 européenne ou de l’AELE».
 
+19
+20
 21
-22
 
+RS 0.742.403.1
 RS 0.740.72
 RS 0.632.31
 
