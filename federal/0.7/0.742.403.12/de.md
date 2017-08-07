@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2016-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20160501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20160501-de-pdf-a.pdf"
+version: "2017-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20170808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20170808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 1. März 2019)
+(Stand am 8. August 2017)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden
 «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte
@@ -3256,20 +3256,18 @@ oder auf Binnengewässern auf Linien durchgeführt wird, die in die in Artikel 2
 des Übereinkommens vorgesehene Liste der Linien eingetragen sind.
 § 5 Diese Einheitlichen Rechtsvorschriften finden keine Anwendung auf Beförderungen zwischen Bahnhöfen auf dem Gebiet von Nachbarstaaten, wenn die Infrastruktur dieser Bahnhöfe von einem oder mehreren Infrastrukturbetreibern, die
 einem einzigen dieser Staaten zugehören, betrieben wird.
-
+§ 6 Jeder Staat, der Vertragspartei eines anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommens über die durchgehende internationale
 8
 
 60
 
-Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009 (AS 2011 5075).
-Bereinigt gemäss Beschluss des Revisionsausschusses vom 20. April 2015, in Kraft für
-die Schweiz seit 1. Mai 2016 (AS 2019 2973).
+Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft seit
+1. Dez. 2010 (AS 2011 5075).
 
 0.742.403.12
 
 COTIF
 
-§ 6 Jeder Staat, der Vertragspartei eines anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommens über die durchgehende internationale
 Beförderung von Gütern auf der Schiene ist und der einen Antrag auf Beitritt zum
 Übereinkommen stellt, kann sich dabei vorbehalten, diese Einheitlichen Rechtsvorschriften nur auf Beförderungen auf einem Teil der in seinem Gebiet gelegenen
 Eisenbahninfrastruktur anzuwenden. Dieser Teil der Eisenbahninfrastruktur muss
@@ -3318,18 +3316,18 @@ c)
 
 «Allgemeine Beförderungsbedingungen» die in Form von Allgemeinen Geschäftsbedingungen oder Tarifen in jedem Mitgliedstaat zu Recht bestehenden Bedingungen des Beförderers, die mit Abschluss des Beförderungsvertrages dessen Bestandteil geworden sind;
 
-61
-
-0.742.403.12
 d)
-
-Art. 4
-
-Eisenbahnen
 
 «intermodale Transporteinheit» Container, Wechselbehälter, Sattelauflieger
 oder sonstige vergleichbare Ladeeinheiten, die im intermodalen Verkehr
 verwendet werden.
+61
+
+0.742.403.12
+Art. 4
+
+Eisenbahnen
+
 Abweichungen
 
 § 1 Die Mitgliedstaaten können Abkommen schliessen, die Abweichungen von
@@ -3366,19 +3364,17 @@ weiterhin diesen Einheitlichen Rechtsvorschriften unterliegt.
 Unterschrift kann durch einen Stempelaufdruck, einen maschinellen Buchungsvermerk oder in sonst geeigneter Weise ersetzt werden.
 § 4 Der Beförderer hat die Übernahme des Gutes auf dem Frachtbriefdoppel in
 geeigneter Weise zu bescheinigen und das Doppel dem Absender zu übergeben.
-
+§ 5 Der Frachtbrief hat nicht die Bedeutung eines Konnossementes.
+§ 6 Für jede Sendung ist ein Frachtbrief zu verwenden. Soweit zwischen dem Absender und dem Beförderer nichts anderes vereinbart ist, darf ein Frachtbrief nur die
+Ladung eines einzigen Wagens zum Gegenstand haben.
 62
 
 0.742.403.12
 
 COTIF
 
-§ 5 Der Frachtbrief hat nicht die Bedeutung eines Konnossementes.
-§ 6 Für jede Sendung ist ein Frachtbrief zu verwenden. Soweit zwischen dem Absender und dem Beförderer nichts anderes vereinbart ist, darf ein Frachtbrief nur die
-Ladung eines einzigen Wagens zum Gegenstand haben.
-§ 7 Im Falle einer Beförderung, die das Zollgebiet der Europäischen Union oder das
-Gebiet, in dem das gemeinsame Versandverfahren angewendet wird, berührt, muss
-jede Sendung von einem Frachtbrief, der den Erfordernissen des Artikels 7 entspricht, begleitet sein.
+§ 7 Im Falle einer Beförderung, die das Zollgebiet der Europäischen Gemeinschaft
+oder das Gebiet, in dem das gemeinsame Versandverfahren angewendet wird, berührt, muss jede Sendung von einem Frachtbrief, der den Erfordernissen des Artikels 7 entspricht, begleitet sein.
 § 8 Die internationalen Verbände der Beförderer legen im Einvernehmen mit den
 internationalen Verbänden der Kundschaft und den in den Mitgliedstaaten für Zollfragen zuständigen Stellen sowie mit jeder zwischenstaatlichen Organisation, die in
 einer regionalen Wirtschaftsgemeinschaft besteht und die über eine eigene Gesetzgebungsbefugnis auf dem Gebiet des Zolls verfügt, einheitliche Muster der Frachtbriefe fest.
@@ -3438,12 +3434,7 @@ k)
 die Nummer des Eisenbahnfahrzeugs, wenn es auf eigenen Rädern rollt und
 als Beförderungsgut aufgegeben wird;
 
-63
-
-0.742.403.12
 l)
-
-Eisenbahnen
 
 ausserdem, bei intermodalen Transporteinheiten, die Art, die Nummer oder
 die zu ihrer Identifizierung erforderlichen sonstigen Merkmale;
@@ -3452,8 +3443,13 @@ m) die Bruttomasse des Gutes oder die Angabe der Menge in anderer Form;
 n)
 
 ein genaues Verzeichnis der von den Zoll- und sonstigen Verwaltungsbehörden verlangten Urkunden, die dem Frachtbrief beigegeben sind oder dem
-Beförderer bei einer näher bezeichneten amtlichen Stelle oder bei einer vertraglich vereinbarten Stelle zur Verfügung stehen;
+63
 
+0.742.403.12
+
+Eisenbahnen
+
+Beförderer bei einer näher bezeichneten amtlichen Stelle oder bei einer vertraglich vereinbarten Stelle zur Verfügung stehen;
 o)
 
 die mit der Beförderung verbundenen Kosten (Fracht, Nebengebühren, Zölle
@@ -3518,6 +3514,8 @@ der Absender die im RID vorgeschriebenen Angaben unterlassen hat.
 § 2 Trägt der Beförderer auf Verlangen des Absenders Angaben in den Frachtbrief
 ein, wird bis zum Beweis des Gegenteils vermutet, dass der Beförderer hierbei im
 Namen des Absenders gehandelt hat.
+§ 3 Enthält der Frachtbrief die in Artikel 7 § 1 Buchstabe p) bezeichnete Angabe
+nicht, so haftet der Beförderer für alle Kosten und Schäden, die dem Verfügungsberechtigten infolge dieser Unterlassung entstehen.
 
 64
 
@@ -3525,8 +3523,6 @@ Namen des Absenders gehandelt hat.
 
 COTIF
 
-§ 3 Enthält der Frachtbrief die in Artikel 7 § 1 Buchstabe p) bezeichnete Angabe
-nicht, so haftet der Beförderer für alle Kosten und Schäden, die dem Verfügungsberechtigten infolge dieser Unterlassung entstehen.
 Art. 9
 
 Gefährliche Güter
@@ -3565,19 +3561,19 @@ Nummern sowie die Bruttomasse oder die anders angegebene Menge nachprüft. Der
 Beförderer ist nur dann verpflichtet, die Nachprüfung vorzunehmen, wenn ihm
 angemessene Mittel hierfür zur Verfügung stehen. Der Beförderer hat Anspruch auf
 Ersatz der Kosten der Nachprüfung. Das Ergebnis der Nachprüfung ist im Frachtbrief einzutragen.
-
-65
-
-0.742.403.12
 Art. 12
-
-Eisenbahnen
 
 Beweiskraft des Frachtbriefes
 
 § 1 Der Frachtbrief dient bis zum Beweis des Gegenteils als Nachweis für den
 Abschluss und den Inhalt des Beförderungsvertrages sowie für die Übernahme des
 Gutes durch den Beförderer.
+65
+
+0.742.403.12
+
+Eisenbahnen
+
 § 2 Hat der Beförderer das Gut verladen, beweist der Frachtbrief bis zum Beweis
 des Gegenteils den Zustand des Gutes und seiner Verpackung gemäss den Angaben
 im Frachtbrief und bei Fehlen solcher Angaben den äusserlich guten Zustand bei der
@@ -3618,16 +3614,16 @@ Erfüllung verwaltungsbehördlicher Vorschriften
 Ablieferung des Gutes zu erfüllenden zoll- oder sonstigen verwaltungsbehördlichen
 Vorschriften notwendig sind, oder diese Urkunden dem Beförderer zur Verfügung
 zu stellen und diesem alle erforderlichen Auskünfte zu erteilen.
-
-66
-
-COTIF
-
-0.742.403.12
-
 § 2 Der Beförderer ist nicht verpflichtet zu prüfen, ob diese Urkunden und Auskünfte richtig und ausreichend sind. Der Absender haftet dem Beförderer für alle aus
 dem Fehlen, der Unvollständigkeit oder Unrichtigkeit der Urkunden und Auskünfte
 entstehenden Schäden, es sei denn, dass den Beförderer ein Verschulden trifft.
+
+66
+
+0.742.403.12
+
+COTIF
+
 § 3 Der Beförderer haftet für die Folgen des Verlustes oder der unrichtigen Verwendung der im Frachtbrief bezeichneten und diesem beigegebenen oder dem
 Beförderer ausgehändigten Urkunden, es sei denn, dass der Verlust oder der durch
 die unrichtige Verwendung dieser Urkunden verursachte Schaden auf Umständen
@@ -3666,13 +3662,7 @@ gemäss § 5 verfahren.
 Vorschriften entsprechende Verpackung und Bedeckung der Güter zu sorgen. Hat
 der Absender die Güter nicht gemäss diesen Vorschriften verpackt oder bedeckt, so
 kann der Beförderer dies besorgen; die entstandenen Kosten belasten das Gut.
-
-67
-
-0.742.403.12
 Art. 16
-
-Eisenbahnen
 
 Lieferfristen
 
@@ -3680,9 +3670,15 @@ Lieferfristen
 Fehlt eine Vereinbarung, darf die Lieferfrist jedoch nicht länger sein als diejenige,
 die sich aus den §§ 2–4 ergibt.
 § 2 Vorbehaltlich der §§ 3 und 4 betragen die Höchstlieferfristen:
+
+67
+
+0.742.403.12
 a)
 
 b)
+
+Eisenbahnen
 
 für Wagenladungen
 – Abfertigungsfrist
@@ -3708,13 +3704,12 @@ Sendungen, die
 – über Linien mit unterschiedlicher Spurweite,
 – zur See oder auf Binnengewässern,
 – auf einer Strasse, wenn keine Schienenverbindung besteht,
+befördert werden;
 
 b)
 
 aussergewöhnliche Verhältnisse, die eine ungewöhnliche Verkehrszunahme
 oder ungewöhnliche Betriebsschwierigkeiten zur Folge haben.
-
-befördert werden;
 
 Die Dauer der Zuschlagsfristen muss aus den Allgemeinen Beförderungsbedingungen ersichtlich sein.
 § 4 Die Lieferfrist beginnt mit der Übernahme des Gutes; sie verlängert sich um die
@@ -3728,9 +3723,6 @@ Ablieferung
 Ort gegen Empfangsbescheinigung und gegen Zahlung der sich aus dem Beförderungsvertrag ergebenden Forderungen den Frachtbrief zu übergeben und das Gut
 abzuliefern.
 § 2 Eine gemäss den am Ort der Ablieferung geltenden Vorschriften erfolgte
-
-68
-
 a)
 
 Übergabe des Gutes an die Zoll- oder Steuerverwaltung in deren Abfertigungs- oder Lagerräumen, wenn diese nicht unter der Obhut des Beförderers
@@ -3741,16 +3733,18 @@ b)
 Einlagerung des Gutes beim Beförderer oder seine Hinterlegung bei einem
 Spediteur oder in einem öffentlichen Lagerhaus
 
-0.742.403.12
-
-COTIF
-
 steht der Ablieferung an den Empfänger gleich.
 § 3 Nach Ankunft des Gutes am Ort der Ablieferung kann der Empfänger vom
 Beförderer die Übergabe des Frachtbriefes und die Ablieferung des Gutes verlangen.
 Ist der Verlust des Gutes festgestellt oder ist das Gut innerhalb der in Artikel 29 § 1
 vorgesehenen Frist nicht angekommen, so kann der Empfänger seine Rechte aus
 dem Beförderungsvertrag im eigenen Namen gegen den Beförderer geltend machen.
+68
+
+0.742.403.12
+
+COTIF
+
 § 4 Der Berechtigte kann die Annahme des Gutes auch nach Einlösung des Frachtbriefes und Zahlung der sich aus dem Beförderungsvertrag ergebenden Forderungen
 so lange verweigern, bis seinem Verlangen auf Feststellung eines behaupteten Schadens Folge geleistet ist.
 § 5 Im übrigen erfolgt die Ablieferung des Gutes gemäss den am Ort der Ablieferung geltenden Vorschriften.
@@ -3809,12 +3803,6 @@ b)
 
 das Gut angenommen hat;
 
-69
-
-0.742.403.12
-
-Eisenbahnen
-
 c)
 
 seine Rechte gemäss Artikel 17 § 3 geltend gemacht hat;
@@ -3826,7 +3814,13 @@ und dieser seine Rechte gemäss Artikel 17 § 3 geltend gemacht hat.
 
 § 5 Hat der Empfänger vorgeschrieben, dass das Gut an einen Dritten abzuliefern
 ist, so ist dieser nicht berechtigt, den Beförderungsvertrag zu ändern.
+
+69
+
+0.742.403.12
 Art. 19
+
+Eisenbahnen
 
 Ausübung des Verfügungsrechtes
 
@@ -3856,12 +3850,6 @@ Anweisung zu ersuchen, wobei er ihm alle nützlichen Angaben mitteilt, über die
 verfügt.
 § 2 Ist die Weiterbeförderung nicht möglich, so ersucht der Beförderer den Verfügungsberechtigten um eine Anweisung. Kann der Beförderer innerhalb angemessener Frist keine Anweisungen erhalten, so hat er die Massnahmen zu ergreifen, die
 ihm im Interesse des Verfügungsberechtigten die vorteilhaftesten zu sein scheinen.
-70
-
-0.742.403.12
-
-COTIF
-
 Art. 21
 
 Ablieferungshindernisse
@@ -3869,6 +3857,13 @@ Ablieferungshindernisse
 § 1 Bei einem Ablieferungshindernis hat der Beförderer den Absender davon unverzüglich in Kenntnis zu setzen und seine Anweisungen einzuholen, sofern der
 Absender nicht durch eine Angabe im Frachtbrief verlangt hat, dass ihm das Gut bei
 Eintritt eines Ablieferungshindernisses ohne weiteres zurückgesandt wird.
+
+70
+
+0.742.403.12
+
+COTIF
+
 § 2 Entfällt das Ablieferungshindernis, bevor Anweisungen des Absenders beim
 Beförderer eingetroffen sind, so ist das Gut dem Empfänger abzuliefern. Der Absender ist davon unverzüglich zu benachrichtigen.
 § 3 Verweigert der Empfänger die Annahme des Gutes, so steht dem Absender das
@@ -3911,6 +3906,11 @@ der Verwahrung nicht in einem angemessenen Verhältnis zum Wert des Gutes
 stehen. Er kann auch in anderen Fällen den Verkauf des Gutes veranlassen, wenn er
 innerhalb einer angemessenen Frist gegenteilige Anweisungen des Verfügungsberechtigten, deren Ausführung ihm billigerweise zugemutet werden kann, nicht
 erhält.
+§ 4 Ist das Gut verkauft worden, so ist der Erlös nach Abzug der auf dem Gut lastenden Kosten dem Verfügungsberechtigten zur Verfügung zu stellen. Ist der Erlös
+geringer als diese Kosten, so hat der Absender den Unterschied zu zahlen.
+§ 5 Art und Weise des Verkaufs bestimmen sich nach den am Ort, an dem sich das
+Gut befindet, geltenden Gesetzen und Vorschriften oder nach den Gebräuchen dieses
+Ortes.
 
 71
 
@@ -3918,11 +3918,6 @@ erhält.
 
 Eisenbahnen
 
-§ 4 Ist das Gut verkauft worden, so ist der Erlös nach Abzug der auf dem Gut lastenden Kosten dem Verfügungsberechtigten zur Verfügung zu stellen. Ist der Erlös
-geringer als diese Kosten, so hat der Absender den Unterschied zu zahlen.
-§ 5 Art und Weise des Verkaufs bestimmen sich nach den am Ort, an dem sich das
-Gut befindet, geltenden Gesetzen und Vorschriften oder nach den Gebräuchen dieses
-Ortes.
 § 6 Erteilt der Absender bei Beförderungs- oder Ablieferungshindernissen innerhalb
 angemessener Zeit keine Anweisung und kann das Beförderungs- oder Ablieferungshindernis nicht gemäss §§ 2 und 3 beseitigt werden, so kann der Beförderer das
 Gut an den Absender auf dessen Kosten zurücksenden oder, sofern dies gerechtfertigt ist, vernichten.
@@ -3961,10 +3956,6 @@ Fehlen oder Mängel der Verpackung bei Gütern, die ihrer Natur nach bei
 fehlender oder mangelhafter Verpackung Verlusten oder Beschädigungen
 ausgesetzt sind;
 
-0.742.403.12
-
-COTIF
-
 c)
 
 Verladen der Güter durch den Absender oder Ausladen durch den Empfänger;
@@ -3973,6 +3964,10 @@ d)
 
 natürliche Beschaffenheit gewisser Güter, derzufolge sie gänzlichem oder
 teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost, inneren Verderb, Austrocknen, Verstreuen, ausgesetzt sind;
+
+0.742.403.12
+
+COTIF
 
 e)
 
@@ -4019,14 +4014,14 @@ Aufeinanderfolgende Beförderer
 
 Wird eine Beförderung, die Gegenstand eines einzigen Beförderungsvertrages ist,
 von mehreren aufeinanderfolgenden Beförderern durchgeführt, so tritt jeder Beförderer dadurch, dass er das Gut mit dem Frachtbrief übernimmt, in den Beförderungsvertrag nach Massgabe dieses Frachtbriefes ein und übernimmt die sich daraus
+ergebenden Verpflichtungen. In diesem Fall haftet jeder Beförderer für die Ausführung der Beförderung auf der ganzen Strecke bis zur Ablieferung.
+
 73
 
 0.742.403.12
+Art. 27
 
 Eisenbahnen
-
-ergebenden Verpflichtungen. In diesem Fall haftet jeder Beförderer für die Ausführung der Beförderung auf der ganzen Strecke bis zur Ablieferung.
-Art. 27
 
 Ausführender Beförderer
 
@@ -4062,13 +4057,13 @@ dem sie am Ort der Neuaufgabe angekommen ist.
 Beförderungsvertrag diesen Einheitlichen Rechtsvorschriften nicht unterstellt war,
 sofern sie bei direkter Aufgabe vom ursprünglichen Versandort bis zum Ort der
 endgültigen Ablieferung anzuwenden gewesen wären.
+§ 3 Diese Vermutung gilt ferner, wenn der der Neuaufgabe vorangehende Beförderungsvertrag einem anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommen über die durchgehende internationale Beförderung von
 74
 
 0.742.403.12
 
 COTIF
 
-§ 3 Diese Vermutung gilt ferner, wenn der der Neuaufgabe vorangehende Beförderungsvertrag einem anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommen über die durchgehende internationale Beförderung von
 Gütern auf der Schiene unterstellt war und dieses Übereinkommen eine gleiche
 Rechtsvermutung zugunsten von Sendungen enthält, die gemäss diesen Einheitlichen Rechtsvorschriften aufgegeben wurden.
 Art. 29
@@ -4106,17 +4101,15 @@ Wert des Fahrzeugs, der intermodalen Transporteinheit oder ihrer Bestandteile am
 Tag und am Ort des Verlustes beschränkt. Sind der Tag oder der Ort des Verlustes
 nicht feststellbar, ist die Entschädigung auf den gemeinen Wert am Tag und am Ort
 der Übernahme beschränkt.
-
-75
-
-0.742.403.12
-
-Eisenbahnen
-
 § 4 Der Beförderer hat ausserdem Fracht, entrichtete Zölle und sonstige im Zusammenhang mit der Beförderung des verlorenen Gutes gezahlte Beträge mit Ausnahme
 der Verbrauchsabgaben auf Gütern, die im Steueraussetzungsverfahren befördert
 werden, zu erstatten.
+75
+
+0.742.403.12
 Art. 31
+
+Eisenbahnen
 
 Haftung bei Schwund
 
@@ -4165,6 +4158,8 @@ aufgegebenen Eisenbahnfahrzeuges, einer intermodalen Transporteinheit oder ihrer
 Bestandteile ist die Entschädigung auf die Instandsetzungskosten ohne weiteren
 Schadenersatz beschränkt. Die Entschädigung übertsteigt nicht den Betrag, der im
 Fall des Verlustes zu zahlen wäre.
+§ 4 Der Beförderer hat ausserdem in dem in § 1 bezeichneten Verhältnis die in
+Artikel 30 § 4 erwähnten Kosten zu erstatten.
 
 76
 
@@ -4172,8 +4167,6 @@ Fall des Verlustes zu zahlen wäre.
 
 COTIF
 
-§ 4 Der Beförderer hat ausserdem in dem in § 1 bezeichneten Verhältnis die in
-Artikel 30 § 4 erwähnten Kosten zu erstatten.
 Art. 33
 
 Entschädigung bei Überschreitung der Lieferfrist
@@ -4217,15 +4210,15 @@ Verlust des Rechtes auf Haftungsbeschränkung
 
 Die in Artikel 15 § 3, Artikel 19 §§ 6 und 7, Artikel 30, 32–35 vorgesehenen Haftungsbeschränkungen finden keine Anwendung, wenn nachgewiesen wird, dass der
 Schaden auf eine Handlung oder Unterlassung des Beförderers zurückzuführen ist,
+die entweder in der Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig
+und in dem Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
+
 77
 
 0.742.403.12
+Art. 37
 
 Eisenbahnen
-
-die entweder in der Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig
-und in dem Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
-Art. 37
 
 Umrechnung und Verzinsung
 
@@ -4272,14 +4265,15 @@ haftet er dennoch, wenn der Berechtigte nachweist, dass der Verlust, die Beschä
 § 4 Wird eine Seestrecke durch mehrere Unternehmen bedient, die in die Liste der
 Linien gemäss Artikel 24 § 1 des Übereinkommens eingetragen sind, so müssen für
 alle Unternehmen die gleichen Haftungsvorschriften gelten. Sind diese Unternehmen
+auf Antrag mehrerer Mitgliedstaaten in die Liste eingetragen worden, so muss
+ausserdem über die Anwendung dieser Haftungsvorschriften vorher ein Einverständnis unter diesen Staaten erzielt werden.
+
 78
 
 0.742.403.12
 
 COTIF
 
-auf Antrag mehrerer Mitgliedstaaten in die Liste eingetragen worden, so muss
-ausserdem über die Anwendung dieser Haftungsvorschriften vorher ein Einverständnis unter diesen Staaten erzielt werden.
 § 5 Die gemäss §§ 1 und 4 getroffenen Massnahmen sind dem Generalsekretär
 mitzuteilen. Sie treten frühestens nach Ablauf von 30 Tagen in Kraft, gerechnet vom
 Tag der vom Generalsekretär an die anderen Mitgliedstaaten gerichteten Mitteilung
@@ -4324,17 +4318,16 @@ oder vermutet oder vom Verfügungsberechtigten behauptet, so hat der Beförderer
 nach Art des Schadens den Zustand des Gutes, seine Masse und, soweit möglich, das
 Ausmass und die Ursache des Schadens sowie den Zeitpunkt seines Entstehens
 unverzüglich und, wenn möglich, in Gegenwart des Berechtigten in einer Tatbestandsaufnahme festzuhalten.
-
+§ 2 Dem Berechtigten ist eine Abschrift der Tatbestandsaufnahme unentgeltlich
+auszuhändigen.
+§ 3 Erkennt der Berechtigte die Feststellungen in der Tatbestandsaufnahme nicht an,
+so kann er verlangen, dass der Zustand und die Masse des Gutes sowie die Ursache
 79
 
 0.742.403.12
 
 Eisenbahnen
 
-§ 2 Dem Berechtigten ist eine Abschrift der Tatbestandsaufnahme unentgeltlich
-auszuhändigen.
-§ 3 Erkennt der Berechtigte die Feststellungen in der Tatbestandsaufnahme nicht an,
-so kann er verlangen, dass der Zustand und die Masse des Gutes sowie die Ursache
 und der Betrag des Schadens von einem durch die Parteien des Beförderungsvertrages oder ein Gericht bestellten Sachverständigen festgestellt werden. Das Verfahren
 richtet sich nach den Gesetzen und Vorschriften des Staates, in dem die Feststellung
 erfolgt.
@@ -4359,9 +4352,6 @@ Zur gerichtlichen Geltendmachung von Ansprüchen berechtigte
 Personen
 
 § 1 Vorbehaltlich der §§ 3 und 4 sind zur gerichtlichen Geltendmachung von Ansprüchen aus dem Beförderungsvertrag berechtigt:
-
-80
-
 a)
 
 der Absender bis zu dem Zeitpunkt, in dem der Empfänger
@@ -4378,14 +4368,17 @@ der Empfänger von dem Zeitpunkt an, in dem er
 3. die ihm gemäss Artikel 17 § 3 oder Artikel 18 § 3 zustehenden Rechte
 geltend gemacht hat.
 
-0.742.403.12
-
-COTIF
-
 § 2 Das dem Empfänger zustehende Klagerecht erlischt jedoch, sobald die vom
 Empfänger gemäss Artikel 18 § 5 bezeichnete Person den Frachtbrief eingelöst, das
 Gut angenommen oder die ihr gemäss Artikel 17 § 3 zustehenden Rechte geltend
 gemacht hat.
+
+80
+
+0.742.403.12
+
+COTIF
+
 § 3 Zur gerichtlichen Geltendmachung von Ansprüchen auf Erstattung von Beträgen, die auf Grund des Beförderungsvertrages gezahlt worden sind, ist nur berechtigt, wer die Zahlung geleistet hat.
 § 4 Zur gerichtlichen Geltendmachung von Ansprüchen aus Nachnahmen ist nur der
 Absender berechtigt.
@@ -4420,6 +4413,7 @@ sich die Klage auf denselben Beförderungsvertrag gründet.
 Anwendung finden, können die Ansprüche auch gegen ihn gerichtlich geltend gemacht werden.
 § 7 Hat der Kläger die Wahl unter mehreren Beförderern, so erlischt sein Wahlrecht, sobald die Klage gegen einen der Beförderer erhoben ist; dies gilt auch, wenn
 der Kläger die Wahl zwischen einem oder mehreren Beförderern und einem ausführenden Beförderer hat.
+
 81
 
 0.742.403.12
@@ -5536,9 +5530,8 @@ Norm ist;
 102
 
 Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009 (AS 2011 5075).
-Bereinigt gemäss Beschluss des Revisionsausschusses vom 25./26. Juni 2014
-(AS 2015 2131) und vom 27.–28. Febr. 2018, in Kraft für die Schweiz seit 1. März 2019
-(AS 2019 951).
+Bereinigt gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
+1. Juli 2015 (AS 2015 2131).
 
 0.742.403.12
 
@@ -5759,19 +5752,7 @@ werden, ergibt; für jede Phase sind geeignete Übergangsbestimmungen aufzunehme
 g)
 
 für das betreffende Personal die Bedingungen in Bezug auf die berufliche
-Qualifikation sowie die Gesundheits- und Sicherheitsbedingungen am Arbeitsplatz, die für den Betrieb und die Instandhaltung des betreffenden Teilsystems sowie für die Umsetzung der ETV erforderlich sind, anzugeben;
-
-h)
-
-die für bestehende Teilsysteme und Fahrzeuge geltenden Bestimmungen anzugeben, insbesondere in Bezug auf Aufrüstungen und Erneuerungen, und in
-diesen Fällen unter Angabe der Änderungsarbeiten, die einen Antrag für eine
-neue Zulassung erforderlich machen;
-
-i)
-
-die vom Eisenbahnunternehmen zu kontrollierenden Parameter der Fahrzeuge und ortsfesten Teilsysteme sowie die für diese Kontrolle anzuwendenden
-Verfahren anzugeben, um die Kompatibilität zwischen Fahrzeugen und den
-Strecken, auf denen sie betrieben werden sollen, sicherzustellen.
+Qualifikation sowie die Gesundheits- und Sicherheitsbedingungen am Arbeitsplatz, die für den Betrieb und die Instandhaltung des betreffenden Teilsystems sowie für die Umsetzung der ETV erforderlich sind, anzugeben.
 
 § 5 Jede ETV ist auf der Grundlage einer Prüfung des vorhandenen Teilsystems zu
 erarbeiten und hat ein oder mehrere Teilsysteme als Ziel anzugeben, das schrittweise
@@ -5793,13 +5774,6 @@ die Interoperabilität (TSI) der Europäischen Union identisch. Bei Text, der in
 Spalten unterteilt ist, weichen die ETV und entsprechenden TSI oder sonstige Regelung der Europäischen Union voneinander ab. Die linke Spalte enthält den Text der
 ETV (OTIF-Regelung), während die rechte Spalte den TSI-Text der Europäischen
 Union enthält. Ganz rechts wird die TSI-Referenz angegeben.
-
-106
-
-0.742.403.12
-
-COTIF
-
 Art. 8a
 
 Mängel in ETV
@@ -5809,7 +5783,13 @@ angenommene ETV Fehler oder Mängel enthält oder die grundlegenden Anforderunge
 zu treffen einschliesslich:
 a)
 
+106
+
 der Entscheidung, ob die entsprechende ETV gemäss Artikel 6 und 8 zu ändern ist; und
+
+0.742.403.12
+
+COTIF
 
 b)
 
@@ -5847,20 +5827,12 @@ Vorrang der ETV
 § 1 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 6 § 1 beschlossenen ETV haben die technischen Normen und ETV im Verhältnis
 zwischen den Vertragsstaaten Vorrang gegenüber den Bestimmungen der Fassung
 1938 des Internationalen Übereinkommens über die Technische Einheit im Eisenbahnwesen, unterzeichnet zu Bern am 21. Oktober 1882.
-
-14
-
-In der AS nicht veröffentlicht.
-
-107
-
-0.742.403.12
-
-Eisenbahnen
-
 § 2 Mit Inkrafttreten der vom Fachausschuss für technische Fragen gemäss Artikel 6 § 1 beschlossenen ETV haben diese Einheitlichen Rechtsvorschriften sowie die
 technischen Normen und ETV in den Vertragsstaaten Vorrang vor den technischen
 Regelungen des
+
+14
+
 a)
 
 Übereinkommens über die gegenseitige Benutzung der Personen- und Gepäckwagen im internationalen Verkehr (RIC),
@@ -5869,7 +5841,14 @@ b)
 
 Übereinkommens über die gegenseitige Benutzung der Güterwagen im internationalen Verkehr (RIV).
 
+In der AS nicht veröffentlicht.
+
+107
+
+0.742.403.12
 Art. 12
+
+Eisenbahnen
 
 Nationale technische Anforderungen
 
@@ -5904,18 +5883,18 @@ Art. 13
 § 1 Um die Bewertungen und dadurch die Kosten für Anträge auf technische Zulassung zu minimieren, sind die nationalen technischen Anforderungen gemäss Artikel 12 entsprechend der in der Anlage zu diesen Einheitlichen Rechtsvorschriften
 aufgeführten Liste der Parameter und Grundsätze einzustufen. Die Einstufung ist
 unter der Verantwortung des Fachausschusses für technische Fragen durchzuführen.
-108
-
-COTIF
-
-0.742.403.12
-
 Die Vertragsstaaten und regionalen Organisationen arbeiten bei dieser Aufgabe mit
 dem Fachausschuss für technische Fragen und dem Generalsekretär zusammen.
 § 2 Der Fachausschuss für technische Fragen kann die Anlage unter Berücksichtigung der Erfahrung mit der gegenseitigen Anerkennung von Fahrzeugen in den
 Vertragsstaaten überprüfen.
 § 3 Der Fachausschuss für technische Fragen hat sicher zu stellen, dass ein Referenzdokument erstellt wird, das Querverweise zu allen mitgeteilten nationalen
-technischen Anforderungen enthält. Das Referenzdokument hat ferner die entsprechenden Bestimmungen in den ETV und den entsprechenden TSI (Art. 8 § 9) anzugeben. Das Referenzdokument ist auf der Website der Organisation zu veröffentlichen und auf dem Stand zu halten.
+technischen Anforderungen enthält. Das Referenzdokument hat ferner die entsprechenden Bestimmungen in den ETV und den entsprechenden TSI (Art. 8 § 9) anzu108
+
+COTIF
+
+0.742.403.12
+
+geben. Das Referenzdokument ist auf der Website der Organisation zu veröffentlichen und auf dem Stand zu halten.
 § 4 Der Fachausschuss für technische Fragen kann nach gebührender Berücksichtigung der Ansicht der betroffenen Vertragsstaaten und der einbezogenen regionalen
 Organisationen beschliessen, in Bezug auf die Eisenbahnsicherheit die Äquivalenz
 zu erklären:
@@ -6104,12 +6083,13 @@ Art. 2
 
 Begriffsbestimmungen
 
-Für Zwecke dieser Einheitlichen Rechtsvorschriften und ihrer Anlage(n), der Einheitlichen Rechtsvorschriften APTU und ihrer Anlage(n) und der Einheitlichen
-Technischen Vorschriften (ETV) der APTU bezeichnet der Ausdruck:
+Für Zwecke dieser Einheitlichen Rechtsvorschriften und ihrer (künftigen) Anlage(n),
+der Einheitlichen Rechtsvorschriften APTU und ihrer Anlage(n) und der Einheitlichen Technischen Vorschriften (ETV) der APTU bezeichnet der Ausdruck:
 a)
 
 «Unfall» ein unerwünschtes oder unbeabsichtigtes plötzliches Ereignis oder
-eine besondere Verkettung derartiger Ereignisse, die schädliche Folgen haben; Unfälle werden in folgende Kategorien eingeteilt: Kollisionen, Entgleisungen, Unfälle auf Bahnübergängen, Unfälle von Personen, in die in Bewegung befindliche Fahrzeuge involviert sind, Brände und sonstige Unfälle;
+eine besondere Verkettung derartiger Ereignisse, die schädliche Folgen haben; Unfälle werden in folgende Kategorien eingeteilt: Kollisionen, Entgleisungen, Unfälle auf Bahnübergängen, durch in Bewegung befindliches
+Rollmaterial verursachte Unfälle von Personen, Brände und sonstige Unfälle;
 
 ab) «Akkreditierung» die Bestätigung durch eine nationale Akkreditierungsstelle, dass eine Konformitätsbewertungsstelle die in europäischen harmonisierten Normen oder anwendbaren internationalen Normen festgelegten Anforderungen und, gegebenenfalls, zusätzliche Anforderungen, einschliesslich
 solcher in relevanten sektoralen Akkreditierungssystemen, erfüllt, um eine
@@ -6121,13 +6101,10 @@ b)
 15
 
 «Bauartzulassung» die Erteilung einer Berechtigung, mit der die zuständige
-Behörde das Baumuster eines Fahrzeugs als Grundlage der Betriebszulassung für Fahrzeuge genehmigt, die diesem Baumuster entsprechen, was
-durch das Bauartzertifikat belegt wird;
+Behörde das Baumuster eines Eisenbahnfahrzeugs als Grundlage der Betriebszulassung für Fahrzeuge genehmigt, die diesem Baumuster entsprechen, was durch das Bauartzertifikat belegt wird;
 
-Fassung gemäss Beschluss des Revisionsausschusses vom 25./26. Juni 2014
-(AS 2015 2131). Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen und
-italienischen Text (AS 2015 3117). Bereinigt gemäss Beschluss des Revisionsausschusses
-vom 27.–28. Febr. 2018, in Kraft für die Schweiz seit 1. März 2019 (AS 2019 951).
+Fassung gemäss Beschluss des Revisionsausschusses vom 26. Juni 2014, in Kraft seit
+1. Juli 2015 (AS 2015 2131). Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen und italienischen Text (AS 2015 3117).
 
 113
 
@@ -6136,7 +6113,7 @@ c)
 
 Eisenbahnen
 
-«Betriebszulassung» die Erteilung einer Berechtigung, mit der die zuständige Behörde für jedes einzelne Fahrzeug den Einsatz im internationalen Eisenbahnverkehr genehmigt;
+«Betriebszulassung» die Erteilung einer Berechtigung, mit der die zuständige Behörde für jedes einzelne Eisenbahnfahrzeug den Einsatz im internationalen Eisenbahnverkehr genehmigt;
 
 ca) «Betriebszertifikat» die von der zuständigen Behörde ausgestellte Bescheinigung der Betriebszulassung, einschliesslich der Zulassungsbedingungen;
 cb) «Prüfzertifikat» oder «Prüfbescheinigung» die von dem Prüforgan ausgestellte Bescheinigung über das positive Ergebnis der Prüfung;
@@ -6146,7 +6123,7 @@ d)
 des Übereinkommens vorgesehenen Ausschuss;
 
 da) «Auftraggeber» eine öffentliche oder private Stelle, die den Entwurf
-und/oder den Bau oder die Erneuerung oder Aufrüstung eines Teilsystems in
+und/oder den Bau oder die Erneuerung oder Umrüstung eines Teilsystems in
 Auftrag gibt. Bei dieser Stelle kann es sich um ein Eisenbahnunternehmen,
 einen Infrastrukturbetreiber oder einen Halter oder um den für die Durchführung eines Vorhabens verantwortlichen Konzessionsinhaber handeln;
 e)
@@ -6162,8 +6139,8 @@ g)
 
 «Bauelement» oder «Interoperabilitätskomponente» eine Grundkomponente,
 eine Gruppe von Komponenten, eine komplette Ausrüstung oder eine Baugruppe davon, die in ein Eisenbahnfahrzeug oder in Infrastruktur eingebaut
-werden oder werden sollen und von denen die Interoperabilität des Eisenbahnsystems direkt oder indirekt abhängt, einschliesslich sowohl materieller
-als auch immaterieller Produkte;
+werden oder werden sollen,; das Konzept eines «Bauelements» deckt sowohl
+materielle als auch immaterielle Gegenstände, wie z.B. Software, ab;
 
 h)
 
@@ -6186,10 +6163,12 @@ Eisenbahninfrastruktur betreibt;
 
 l)
 
-«internationaler Verkehr» das Verkehren von Fahrzeugen auf Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
+«internationaler Verkehr» das Verkehren von Eisenbahnfahrzeugen auf Eisenbahnstrecken im Gebiet mindestens zweier Vertragsstaaten;
 
 m) «Untersuchung» ein zum Zweck der Verhütung von Unfällen und Störungen
-durchgeführtes Verfahren, das die Sammlung und Auswertung von Informationen, die Erarbeitung von Schlussfolgerungen einschliesslich der Feststellung der Ursachen (Handlungen, Unterlassungen, Ereignisse oder Bedingun114
+durchgeführtes Verfahren, das die Sammlung und Auswertung von Informationen, die Erarbeitung von Schlussfolgerungen einschliesslich der Feststellung der Ursachen (Handlungen, Unterlassungen, Ereignisse oder Bedingun-
+
+114
 
 0.742.403.12
 
@@ -6205,14 +6184,14 @@ und als solche in das Fahrzeugregister gemäss Artikel 13 eingetragen ist;
 o)
 
 «Instandhaltungsunterlagen» das Dokument (die Dokumente), welche(s) die
-an einem Fahrzeug durchzuführenden Prüfungen und Instandhaltungsarbeiten, angibt (angeben), das gemäss den Vorschriften und Bestimmungen in
-den ETV, gegebenenfalls unter Einschluss von Sonderfällen und gemäss Artikel 12 der Einheitlichen Rechtsvorschriften APTU mitgeteilten geltenden
-nationalen Anforderungen, erstellt wird. Die Instandhaltungsunterlagen beinhalten den Instandhaltungsnachweis gemäss Buchstabe p);
+an einem Eisenbahnfahrzeug durchzuführenden Prüfungen und Instandhaltungsarbeiten, angibt (angeben), das gemäss den Vorschriften und Bestimmungen in den ETV, gegebenenfalls unter Einschluss von Sonderfällen und
+gemäss Artikel 12 der Einheitlichen Rechtsvorschriften APTU mitgeteilten
+geltenden nationalen Anforderungen, erstellt wird. Die Instandhaltungsunterlagen beinhalten den Instandhaltungsnachweis gemäss Buchstabe p);
 
 p)
 
-«Instandhaltungsnachweis» die ein zugelassenes Fahrzeug betreffende Dokumentation, worin die Nachweise über die Geschichte seines Einsatzes sowie die daran durchgeführten Prüf- und Instandhaltungsarbeiten eingetragen
-sind;
+«Instandhaltungsnachweis» die ein zugelassenes Eisenbahnfahrzeug betreffende Dokumentation, worin die Nachweise über die Geschichte seines Einsatzes sowie die daran durchgeführten Prüf- und Instandhaltungsarbeiten
+eingetragen sind;
 
 q)
 
@@ -6240,26 +6219,23 @@ Traktion sicherstellen;
 u)
 
 «Eisenbahninfrastruktur» (oder lediglich «Infrastruktur») alle Eisenbahnstrecken und festen Einrichtungen, soweit diese für die Kompatibilität mit
-und den sicheren Verkehr von gemäss diesen Einheitlichen Rechtsvorschriften zugelassenen Fahrzeugen erforderlich sind;
+und den sicheren Verkehr von gemäss diesen Einheitlichen Rechtsvorschriften zugelassenen Eisenbahnfahrzeugen erforderlich sind;
 
 v)
 
-«Eisenbahnmaterial» Fahrzeuge und Eisenbahninfrastruktur;
+«Eisenbahnmaterial» Eisenbahnfahrzeuge und Eisenbahninfrastruktur;
 
-w) «Fahrzeug» ein Eisenbahnfahrzeug mit oder ohne Antrieb, das auf den eigenen Rädern auf Eisenbahn-Schienenwegen verkehren kann; ein Fahrzeug
-besteht aus einem oder mehreren strukturellen und funktionellen Teilsystemen;
+w) «Eisenbahnfahrzeug» ein Fahrzeug, das geeignet ist, auf den eigenen Rädern
+mit oder ohne eigenen Antrieb auf Eisenbahnstrecken zu verkehren;
 wa) «Anerkennung»:
 1. die Bestätigung einer zuständigen nationalen Stelle, die nicht die Akkreditierungsstelle ist, dass eine Stelle die geltenden Anforderungen erfüllt, oder
-
+2. die Akzeptanz einer zuständigen Behörde von Zertifikaten, Verfahrensdokumentationen oder Prüfergebnissen, die von einer Stelle in einem
+anderen Vertragsstaat ausgestellt wurden;
 115
 
 0.742.403.12
-2.
 
 Eisenbahnen
-
-die Akzeptanz einer zuständigen Behörde von Zertifikaten, Verfahrensdokumentationen oder Prüfergebnissen, die von einer Stelle in einem
-anderen Vertragsstaat ausgestellt wurden;
 
 x)
 
@@ -6287,31 +6263,31 @@ bb) «Teilsysteme» das Ergebnis der in den ETV angeführten Unterteilung des
 Eisenbahnsystems; diese Teilsysteme, für die grundlegende Anforderungen
 festzulegen sind, können struktureller oder funktionaler Art sein;
 cc) «technische Zulassung» das von der zuständigen Behörde durchgeführte
-Verfahren für die Genehmigung des Einsatzes eines Fahrzeugs im internationalen Verkehr oder für die Genehmigung der Bauart;
+Verfahren für die Genehmigung des Einsatzes eines Eisenbahnfahrzeugs im
+internationalen Verkehr oder für die Genehmigung der Bauart;
 dd) [bleibt offen]
 ee) «technisches Dossier» (Technical File) die im Zusammenhang mit dem
 Fahrzeug bestehende Dokumentation, in der alle seine technischen Merkmale, einschliesslich eines Nutzerhandbuchs und die für die Identifizierung des
 (der) betreffenden Gegenstands (Gegenstände) erforderlichen Merkmale
 aufgeführt sind, in Übereinstimmung mit der entsprechenden ETV;
 ee1) «Zug» eine mit einer Traktion versehene Einheit aus einem oder mehreren
-Fahrzeugen, die für den Betrieb ausgelegt ist;
+Eisenbahnfahrzeugen, die für den Betrieb ausgelegt ist;
 eea) «TSI» eine gemäss den Richtlinien 96/48/EG, 2001/16/EG und 2008/57/EG
 angenommene technische Spezifikation für die Interoperabilität, womit alle
-Teilsysteme oder Teile davon abgedeckt werden, um die grundlegenden An116
+Teilsysteme oder Teile davon abgedeckt werden, um die grundlegenden Anforderungen zu erfüllen und die Interoperabilität des Eisenbahnsystems sicherzustellen;
+
+116
 
 0.742.403.12
 
 COTIF
 
-forderungen zu erfüllen und die Interoperabilität des Eisenbahnsystems sicherzustellen;
-ff) «Bauart» die grundlegenden Entwurfsmerkmale des Fahrzeugs, die durch
-ein Baumuster- oder Konstruktionsprüfzertifikat abgedeckt werden, die in
-den Bewertungsmodulen SB und SH1 der ETV GEN-D beschrieben werden;
-gg) «Aufrüstung» umfangreiche Änderungsarbeiten an einem Teilsystem oder
-Teil davon, die eine Änderung des der EG-Prüferklärung beigefügten technischen Dossiers, soweit dieses vorhanden ist, , zur Folge haben und mit denen
-die Gesamtleistung des Teilsystems verbessert wird;
-hh) «Verwendungsgebiet eines Fahrzeugs» ein Netz oder Netze in einem oder
-einer Gruppe von Vertragsstaaten, in dem bzw. denen ein Fahrzeug verwendet werden soll.
+ff) «Bauart» die grundlegenden Entwurfsmerkmale des Eisenbahnfahrzeugs, die
+durch ein Baumuster- oder Konstruktionsprüfzertifikat abgedeckt werden,
+die in den Bewertungsmodulen SB und SH1 der ETV GEN-D beschrieben
+werden;
+gg) «Umrüstung» umfangreiche Änderungsarbeiten an einem Teilsystem oder
+Teil davon, womit die Gesamtleistung des Teilsystems verbessert wird.
 Art. 3
 
 Zulassung zum internationalen Verkehr
@@ -6339,8 +6315,9 @@ Art. 3a
 
 Wechselwirkung mit anderen internationalen Verträgen
 
-§ 1 Gemäss geltender Gesetzgebung der Europäischen Union (EU) und entsprechender nationaler Gesetzgebung in den Dienst gestellte oder in Verkehr gebrachte
-Fahrzeuge gelten als von allen Vertragsstaaten gemäss diesen Einheitlichen Rechtsvorschriften zum Betrieb zugelassen:
+§ 1 Gemäss geltender Gesetzgebung der Europäischen Union (EU) und entsprechender nationaler Gesetzgebung in den Dienst gestellte Eisenbahnfahrzeuge gelten
+als von allen Vertragsstaaten gemäss diesen Einheitlichen Rechtsvorschriften zum
+Betrieb zugelassen:
 a)
 
 bei voller Äquivalenz zwischen den Bestimmungen der geltenden TSI und
@@ -6348,33 +6325,35 @@ den entsprechenden ETV; und
 
 b)
 
-sofern die geltenden TSI, aufgrund derer das Fahrzeug zugelassen worden
-ist, alle Aspekte der entsprechenden Teilsysteme abdecken, die Bestandteil
-des Fahrzeugs sind; und
+sofern die geltenden TSI, aufgrund derer das Eisenbahnfahrzeug zugelassen
+worden ist, alle Aspekte der entsprechenden Teilsysteme abdecken, die Bestandteil des Fahrzeugs sind; und
 
 c)
 
-sofern diese TSI keine offenen Punkte hinsichtlich der technischen Kompatibilität mit der Infrastruktur enthalten; und
+sofern diese TSI keine offenen Punkte hinsichtlich der technischen Kompatibilität mit der Infrastruktur enthalten;
 
 d)
 
 sofern das Fahrzeug keiner Abweichung unterliegt; und
 
+e)
+
+sofern das Fahrzeug keinem Sonderfall unterliegt, der die Bedingungen für
+die Zulassung oder Inbetriebnahmegenehmigung beschränkt.
+
+Bei Nichterfüllung dieser Voraussetzungen der Buchstaben a) bis e) gilt für das
+Fahrzeug Artikel 6 § 4.
+§ 2 Eisenbahnfahrzeuge, die gemäss diesen Einheitlichen Rechtsvorschriften zum
+Betrieb zugelassen sind, gelten in den Mitgliedstaaten der Europäischen Union und
+
 117
 
 0.742.403.12
-e)
 
 Eisenbahnen
 
-sofern das Fahrzeug keinem Sonderfall unterliegt, der die Bedingungen für
-die Zulassung oder Inbetriebnahmegenehmigung bzw. Genehmigung für das
-Inverkehrbringen beschränkt.
-
-Bei Nichterfüllung der Voraussetzungen der Buchstaben a) bis e) gilt für das Fahrzeug Artikel 6 § 4.
-§ 2 Für den alleinigen Zweck der Erbringung von Eisenbahndienstleistungen gelten
-Fahrzeuge, die gemäss diesen Einheitlichen Rechtsvorschriften zum Betrieb zugelassen sind, in den Mitgliedstaaten der Europäischen Union und in den Staaten, die
-aufgrund internationaler Verträge mit der Europäischen Union Unionsrecht anwenden, als für das Inverkehrbringen genehmigt:
+in den Staaten, die aufgrund internationaler Verträge mit der Europäischen Union
+Unionsrecht anwenden, als für die Inbetriebnahme genehmigt:
 a)
 
 bei voller Äquivalenz zwischen den Bestimmungen der geltenden ETV und
@@ -6382,9 +6361,8 @@ den entsprechenden TSI; und
 
 b)
 
-sofern die geltenden ETV, aufgrund derer das Fahrzeug zugelassen worden
-ist, alle Aspekte der entsprechenden Teilsysteme abdecken, die Bestandteil
-des Fahrzeugs sind; und
+sofern die geltenden ETV, aufgrund derer das Eisenbahnfahrzeug zugelassen
+worden ist, alle Aspekte der entsprechenden Teilsysteme abdecken, die Bestandteil des Fahrzeugs sind; und
 
 c)
 
@@ -6397,34 +6375,21 @@ sofern das Fahrzeug keiner Abweichung unterliegt; und
 e)
 
 sofern das Fahrzeug keinem Sonderfall unterliegt, der die Bedingungen für
-die Zulassung oder Inbetriebnahme- bzw. Genehmigung für das Inverkehrbringen beschränkt.
+die Zulassung oder Inbetriebnahmegenehmigung beschränkt.
 
-Fahrzeuge, die in Übereinstimmung mit diesem Paragraphen zum Betrieb zugelassen wurden, unterliegen Artikel 23 der Richtlinie (EU) 2016/79716, bevor sie in den
-Mitgliedstaaten der Europäischen Union verwendet werden.
 Bei Nichterfüllung der Voraussetzungen der Buchstaben a) bis e) unterliegt das
 Fahrzeug der Genehmigung gemäss in den Mitgliedstaaten der Europäischen Union
 und den Staaten, die aufgrund internationaler Verträge mit der Europäischen Union
 Unionsrecht anwenden, geltendem Recht.
-§ 3 Die Genehmigung für das Inverkehrbringen, der Betrieb und die Instandhaltung
-von nur in Mitgliedstaaten der Europäischen Union verwendeten Fahrzeugen werden
-durch die geltende Gesetzgebung der Europäischen Union und nationale Gesetzgebung geregelt. Diese Bestimmung gilt auch für Vertragsstaaten, die aufgrund internationaler Verträge mit der Europäischen Union entsprechendes Unionsrecht anwenden. Beim Betrieb von Eisenbahnunternehmen und Infrastrukturbetreibern
-innerhalb der EU hat das EU-Recht Vorrang vor den Bestimmungen dieser Einheitlichen Rechtsvorschriften.
+§ 3 Die Inbetriebnahmegenehmigung, der Betrieb und die Instandhaltung von nur in
+Mitgliedstaaten der Europäischen Union verwendeten Eisenbahnfahrzeugen werden
+durch die geltende Gesetzgebung der Union und nationale Gesetzgebung geregelt.
+Diese Bestimmung gilt auch für Vertragsstaaten, die aufgrund internationaler Verträge mit der Europäischen Union entsprechendes Unionsrecht anwenden. Beim
+Betrieb von Eisenbahnunternehmen und Infrastrukturbetreibern innerhalb der EU
+hat das EU-Recht Vorrang vor den Bestimmungen dieser Einheitlichen Rechtsvorschriften
 § 4 §§ 1 und 2 gelten sinngemäss für Zulassungen/Genehmigungen von Fahrzeugbauarten.
-
-16
-
-118
-
-Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates vom 11. Mai 2016
-über die Interoperabilität des Eisenbahnsystems in der Europäischen Union (ABl. L 138
-vom 25.5.2016, S. 44)
-
-0.742.403.12
-
-COTIF
-
 § 5 Eine gemäss Artikel 15 § 2 zertifizierte für die Instandhaltung zuständige Stelle
-(ECM)17 für Güterwagen gilt als gemäss geltender Gesetzgebung der Europäischen
+(ECM)16 für Güterwagen gilt als gemäss geltender Gesetzgebung der Europäischen
 Union und entsprechender nationaler Gesetzgebung zertifiziert und vice versa, wenn
 zwischen dem gemäss Artikel 14a (5) der Eisenbahnsicherheitsrichtlinie
 2004/49/EG der EU angenommenen Zertifizierungssystem und den vom Fachausschuss für technische Fragen gemäss Artikel 15 § 2 angenommenen Regelungen
@@ -6437,8 +6402,19 @@ Verfahren
 § 1 Die technische Zulassung eines Fahrzeugs erfolgt:
 a)
 
+16
+
+118
+
 entweder in einem einzigen Schritt durch Erteilung der Betriebszulassung
 für ein bestimmtes einzelnes Fahrzeug;
+
+Die Anforderungen an die für die Instandhaltung zuständige Stelle sind in Artikel 15
+enthalten.
+
+COTIF
+
+0.742.403.12
 
 b)
 
@@ -6467,18 +6443,6 @@ Zuständige Behörde
 hierfür zuständig sind, nachstehend als zuständige Behörde bezeichnet.
 § 2 Die zuständigen Behörden sind berechtigt oder gemäss den in ihrem Staat
 geltenden Bestimmungen verpflichtet, die Zuständigkeit für die Durchführung von
-
-17
-
-Die Anforderungen an die für die Instandhaltung zuständige Stelle sind in Artikel 15
-enthalten.
-
-119
-
-0.742.403.12
-
-Eisenbahnen
-
 Prüfungen, einschliesslich der Ausgabe des entsprechenden Prüfzertifikates ganz
 oder teilweise auf Prüforgane zu übertragen.
 Die Übertragung der Zuständigkeit an:
@@ -6509,6 +6473,11 @@ folgende Voraussetzungen erfüllt sein:
 a)
 
 Das Prüforgan muss in seiner Organisation, rechtlichen Struktur und Entscheidungsfindung von Eisenbahnunternehmen, Infrastrukturbetreibern, Antragstellern und Beschaffungsstellen unabhängig sein;
+119
+
+0.742.403.12
+
+Eisenbahnen
 
 b)
 
@@ -6522,22 +6491,20 @@ die Prüforgane haben die Anforderungen der entsprechenden ETV zu erfüllen.
 § 4 Die Anforderungen in § 3 gelten sinngemäss für die zuständigen Behörden, in
 Bezug auf die in § 2 genannten Aufgaben, die nicht an ein Prüforgan übertragen
 wurden.
-§ 5 Jeder Vertragsstaat hat durch Notifizierung sicherzustellen, dass der Generalsekretär über die zuständigen Behörden, Prüforgane und ggf. Akkreditierungsstellen
-oder zuständigen nationalen Stellen gemäss Artikel 2 Buchstabe wa) (1) unter Angabe des Zuständigkeitsbereichs jeder Einrichtung Kenntnis erlangt. Der Generalsekretär hat eine Liste der zuständigen Behörden, Prüforgane, Akkreditierungsstellen oder zuständigen nationalen Stellen, ggf. ihrer Identifikationsnummern und ihrer
-Zuständigkeitsbereiche zu veröffentlichen und diese Liste auf dem letzten Stand zu
-halten.
-Die Notifizierungen können durch regionale Organisationen, die dem COTIF beigetreten sind, im Namen von Vertragsstaaten, die Mitglied der betreffenden Organisation sind, vorgenommen werden.
+§ 5 Ein Vertragsstaat hat durch Notifikation oder, gegebenenfalls durch die im
+Recht der Europäischen Union oder im Recht der Staaten, die aufgrund internationaler Verträge mit der Europäischen Union Unionsrecht anwenden, vorgesehenen
+Mittel sicherzustellen, dass der Generalsekretär über die zuständigen Behörden,
+Prüforgane und ggf. Akkreditierungsstellen oder zuständigen nationalen Stellen
+gemäss Artikel 2 Bst. wa) (1) unter Angabe des Zuständigkeitsbereichs jeder
+Einrichtung Kenntnis erlangt. Der Generalsekretär hat eine Liste der zuständigen
+Behörden, Prüforgane, Akkreditierungsstellen oder zuständigen nationalen Stellen,
+ggf. ihrer Identifikationsnummern und Zuständigkeitsbereiche zu veröffentlichen
+und diese Liste auf dem letzten Stand zu halten.
 § 6 Ein Vertragsstaat hat die stetige Aufsicht über die in § 2 genannten Einrichtungen sicher zu stellen und einem Prüforgan, das die Kriterien gemäss § 3 nicht mehr
 erfüllt, die Zuständigkeit zu entziehen; in diesem Fall hat er den Generalsekretär
 unverzüglich davon zu unterrichten.
 § 7 Vertritt ein Vertragsstaat die Ansicht, dass ein Prüforgan oder zuständige Behörde eines anderen Vertragsstaates die Kriterien gemäss § 3 nicht erfüllt, so ist die
 Angelegenheit dem Fachausschuss für technische Fragen zu übermitteln, der den
-120
-
-0.742.403.12
-
-COTIF
-
 betreffenden Vertragsstaat binnen vier Monaten über die notwendigen Änderungen
 zu unterrichten hat, damit das Prüforgan oder zuständige Behörde den ihr übertragenen Status behält. Der Fachausschuss für technische Fragen kann dazu beschliessen,
 den Vertragsstaat anzuweisen, die auf der Grundlage der von dem betreffenden
@@ -6552,10 +6519,18 @@ Rechtsvorschriften ausgestellte technische Zertifikate gemäss Artikel 11 sind i
 allen anderen Vertragsstaaten gültig. Jedoch unterliegen der Verkehr und der Einsatz
 der von diesen Zertifikaten abgedeckten Fahrzeuge und auf dem Gebiet dieser
 anderen Staaten den Bedingungen dieses Artikels.
-§ 2 Eine Betriebszulassung gestattet den Eisenbahnverkehrsunternehmen den Betrieb eines Fahrzeugs innerhalb seines Verwendungsgebietes, d. h. nur auf einer
-Infrastruktur, die gemäss den Spezifikationen und den sonstigen Zulassungsbedingungen mit dem Fahrzeug kompatibel ist; dies ist vom Eisenbahnverkehrsunternehmen sicher zu stellen.
-§ 3 Unbeschadet von Artikel 3a gilt eine für ein Fahrzeug, das alle gültigen ETV
-erfüllt, ausgestellte Betriebszulassung auf dem Gebiet anderer Vertragsstaaten,
+§ 2 Eine Betriebszulassung gestattet den Eisenbahnverkehrsunternehmen den Betrieb eines Fahrzeugs nur auf einer Infrastruktur, die gemäss den Spezifikationen
+und den sonstigen Zulassungsbedingungen mit dem Fahrzeug kompatibel ist; dies ist
+vom Eisenbahnverkehrsunternehmen sicher zu stellen.
+
+120
+
+0.742.403.12
+
+COTIF
+
+§ 3 Unbeschadet von Artikel 3a berechtigt eine für ein Fahrzeug, das alle gültigen
+ETV erfüllt, ausgestellte Betriebszulassung auf dem Gebiet anderer Vertragsstaaten,
 vorausgesetzt:
 a)
 
@@ -6563,11 +6538,10 @@ alle wesentlichen Anforderungen in diesen ETV sind abgedeckt; und
 
 b)
 
-das Fahrzeug ist nicht Gegenstand
+das Fahrzeug ist nicht Gegenstand:
 – eines Sonderfalls, der Auswirkungen auf die technische Kompatibilität
 des Netzes des betroffenen Vertragsstaates hat, oder
-– offener Punkte in der ETV, die sich auf die technische Kompatibilität
-mit der Infrastruktur beziehen, oder
+– offener Punkte, die sich auf die technische Kompatibilität mit der Infrastruktur beziehen, oder
 – einer Abweichung.
 
 Die Voraussetzungen für den freien Verkehr können auch in den entsprechenden
@@ -6578,41 +6552,39 @@ worden, das Gegenstand eines:
 Netzes des betroffenen Vertragsstaates hat, eines offenen Punktes, der
 sich auf die technische Kompatibilität mit der Infrastruktur bezieht oder
 einer Abweichung ist, oder
-– das alle ETV zu Fahrzeugen und alle sonstigen einschlägigen Bestimmungen nicht erfüllt; oder
+– das die ETV über Rollmaterial und alle sonstigen einschlägigen Bestimmungen nicht erfüllt; oder
 b)
 
-werden nicht alle grundlegenden Anforderungen in den ETV abgedeckt,
+werden nicht alle grundlegenden Anforderungen in den ETV abgedeckt;
 
-ist das Verwendungsgebiet der ursprünglichen Zulassung auf den ausstellenden
-Staat/die ausstellenden Staaten zu beschränken. Die zuständige(n) Behörde(n) der
-anderen Staaten kann/können vom Antragsteller vor der Erteilung einer ergänzenden
-121
-
-0.742.403.12
-
-Eisenbahnen
-
-Betriebszulassung und der Ausweitung des Verwendungsgebietes des Fahrzeugs
-zusätzliche technische Informationen wie etwa Risikoanalysen und/oder Fahrzeugprüfungen verlangen.
+so können die zuständigen Behörden der anderen Staaten vom Antragsteller vor der
+Erteilung einer ergänzenden Betriebszulassung zusätzliche technische Informationen
+wie etwa Risikoanalysen und/oder Fahrzeugprüfungen verlangen.
 Die zuständigen Behörden haben für den Teil des Fahrzeugs, der einer ETV oder
 einem Teil davon entspricht, die von anderen zuständigen Behörden oder Prüforganen gemäss den ETV durchgeführten Überprüfungen anzuerkennen. Für den anderen Teil des Fahrzeugs haben die zuständigen Behörden zur Gänze der Äquivalenztabelle gemäss Artikel 13 der Einheitlichen Rechtsvorschriften APTU Rechnung zu
 tragen.
 Die Einhaltung von:
-–
+a)
 
 gleichen und als gleichwertig erklärten Bestimmungen;
 
-–
+b)
 
 sich nicht auf einen Sonderfall, der Auswirkungen auf die technische Kompatibilität des Netzes des betroffenen Vertragsstaates hat, beziehenden Bestimmungen; und
 
-–
+c)
 
-sich nicht auf die technische Kompatibilität mit der Infrastruktur beziehenden Bestimmungen,
+sich nicht auf die technische Kompatibilität mit der Infrastruktur beziehenden Bestimmungen;
 
 ist nicht erneut zu bewerten.
 § 5 Die §§ 2–4 gelten sinngemäss für eine Bauartzulassung.
+
+121
+
+0.742.403.12
 Art. 6a
+
+Eisenbahnen
 
 Anerkennung von Verfahrensunterlagen
 
@@ -6631,7 +6603,7 @@ Art. 7
 
 Vorschriften für Fahrzeuge
 
-§ 1 Um zum internationalen Verkehr zugelassen zu werden, müssen Fahrzeuge:
+§ 1 Um zum internationalen Verkehr zugelassen zu werden, müssen Eisenbahnfahrzeuge:
 a)
 
 den anwendbaren ETV; und
@@ -6644,21 +6616,7 @@ c)
 
 allen sonstigen Spezifikationen für die Einhaltung der anwendbaren grundlegenden Anforderungen entsprechen.
 
-122
-
-0.742.403.12
-
-COTIF
-
-§ 1a In Übereinstimmung mit diesen Einheitlichen Rechtsvorschriften haben Fahrzeuge den zum Zeitpunkt des Antrags auf Zulassung, Aufrüstung oder Erneuerung
-anwendbaren ETV zu entsprechen; hierbei sind die Migrationsstrategie für die
-Anwendung der ETV gemäss Artikel 8 § 2a und Artikel 8 § 4 Buchstabe f der Einheitlichen Rechtsvorschriften APTU sowie die in Artikel 7a genannten Möglichkeiten für Abweichungen zu berücksichtigen; diese Entsprechung ist über die gesamte
-Verwendungsdauer des Fahrzeugs aufrecht zu erhalten.
-Der Fachausschuss für technische Fragen prüft die Notwendigkeit der Ausarbeitung
-eines Anhangs zu diesen Einheitlichen Rechtsvorschriften, etwa mit Bestimmungen,
-die den Antragstellern bereits vor der Einreichung ihres Antrags auf Zulassung,
-Aufrüstung oder Erneuerung von Fahrzeugen grössere Rechtssicherheit bezüglich
-der anzuwendenden Vorschriften geben.
+§ 1a In Übereinstimmung mit diesen Einheitlichen Rechtsvorschriften haben Fahrzeuge den zum Zeitpunkt ihrer Zulassung, Umrüstung oder Erneuerung anwendbaren ETV zu entsprechen; diese Entsprechung ist über die gesamte Verwendungsdauer des Fahrzeugs aufrecht zu erhalten.
 § 2 Gibt es keine für das Teilsystem geltenden ETV, so sind der technischen Zulassung die entsprechenden im Vertragsstaat, in dem ein Antrag auf technische Zulassung gestellt wird, gemäss Artikel 12 der Einheitlichen Rechtsvorschriften APTU
 geltenden nationalen technischen Anforderungen zugrunde zu legen.
 § 3 Sind nicht alle fahrzeugbezogenen ETV in Kraft, oder liegen Sonderfälle oder
@@ -6676,6 +6634,13 @@ c)
 gemäss Artikel 12 der Einheitlichen Rechtsvorschriften APTU geltende entsprechende nationale technische Anforderungen;
 
 zugrunde zu legen.
+
+122
+
+0.742.403.12
+
+COTIF
+
 Art. 7a
 
 Abweichungen
@@ -6693,12 +6658,6 @@ b) gegebenenfalls den im RID enthaltenen Vorschriften; und
 c) allen sonstigen Spezifikationen für die Einhaltung der anwendbaren grundlegenden Anforderungen;
 entsprechen.
 § 2 Die Zulassung von Infrastruktur und Überwachung ihrer Instandhaltung unterliegt weiterhin den im Vertragsstaat, in dem sich die Infrastruktur befindet, geltenden Vorschriften.
-123
-
-0.742.403.12
-
-Eisenbahnen
-
 § 3 Artikel 7 und 7a gelten sinngemäss für Infrastruktur.
 Art. 9
 
@@ -6716,34 +6675,28 @@ Art. 10
 Beantragung und Ausstellung von technischen Zertifikaten
 und Erklärungen und diesbezügliche Bedingungen
 
-§ 1 Die Ausstellung eines technischen Zertifikats betrifft die Bauart eines Fahrzeugs
-oder das Fahrzeug selbst.
+§ 1 Die Ausstellung eines technischen Zertifikats betrifft die Bauart eines Eisenbahnfahrzeugs oder das Eisenbahnfahrzeug selbst.
 § 2 [bleibt offen]
 § 3 Der Antrag auf ein technisches Zertifikat kann bei der zuständigen Behörde
 jedes Vertragsstaates gestellt werden.
 § 3a Der Antrag auf eine Prüfung und auf die Ausstellung der entsprechenden ETVZertifikate und -Erklärungen kann bei jedem Prüforgan gestellt werden, der eine
+
+123
+
+0.742.403.12
+
+Eisenbahnen
+
 zuständige Behörde die Zuständigkeit für die Durchführung von Prüfungen gemäß
 Artikel 5 § 2 ganz oder teilweise übertragen hat.
-§ 4 Findet auf das Fahrzeug Artikel 6 § 4 Anwendung, so hat der Antragsteller das
-Verwendungsgebiet anzugeben, das die Vertragsstaaten (gegebenenfalls die Strecken) bestimmt, für welche die technischen Zertifikate den freien Verkehr zulassen
-sollen; in diesem Fall haben die beteiligten zuständigen Behörden und Prüforgane
-zusammenzuarbeiten, um den Vorgang für den Antragsteller zu vereinfachen.
-Findet Artikel 6 § 3 auf das Fahrzeug Anwendung, so umfasst das Verwendungsgebiet alle Vertragsstaaten.
-Möchte der Antragsteller das Verwendungsgebiet eines Fahrzeugs, das bereits über
-eine Betriebszulassung verfügt, erweitern, so ergänzt er die Fahrzeugunterlagen in
-Bezug auf das zusätzliche Verwendungsgebiet und stellt einen Antrag auf das in
-Artikel 6 § 4 beschriebene Verfahren.
+§ 4 Findet auf das Fahrzeug Artikel 6 § 4 Anwendung, so hat der Antragsteller die
+Vertragsstaaten (gegebenenfalls die Strecken) anzugeben, für welche die technischen Zertifikate den freien Verkehr zulassen sollen; in diesem Fall haben die beteiligten zuständigen Behörden und Prüforgane zusammenzuarbeiten, um den Vorgang
+für den Antragsteller zu vereinfachen.
 § 5 Sämtliche mit dem Zulassungsverfahren verbundenen Kosten sind vom Antragsteller zu tragen, es sei denn, dass die im Staat, in welchem die Betriebszulassung
 erteilt wird, geltenden Gesetze und Vorschriften anderes vorsehen. Die Erteilung
 von Betriebszulassungen durch die zuständige Behörde zu Gewinnzwecken ist nicht
 zulässig.
 § 5a Alle Entscheidungen, Bewertungen, Prüfungen usw. haben auf nicht diskriminierende Weise zu erfolgen.
-124
-
-0.742.403.12
-
-COTIF
-
 § 6 Der Antragsteller hat ein technisches Dossier, welches die in den entsprechenden ETV vorgeschriebenen Angaben enthält, zusammenzustellen und seinem Antrag
 beizufügen. Das Prüforgan erstellt das technische Dossier.
 § 7 Jede durchgeführte Prüfung ist vom Prüforgan in einem Prüfbericht zu dokumentieren, der die durchgeführten Prüfungen belegt, wobei anzugeben ist, im Hinblick auf welche Vorschriften der Gegenstand geprüft wurde und ob der Gegenstand
@@ -6756,39 +6709,27 @@ Prüforgan in Übereinstimmung mit der entsprechenden ETV ausgestellte ETVPrüfz
 § 9 Ein technisches Zertifikat wird grundsätzlich unbefristet erteilt; es kann für
 einen generellen oder eingeschränkten Anwendungsbereich erteilt werden.
 § 10 Wurden in den Vorschriften gemäss Artikel 7 einschlägige Bestimmungen, auf
-deren Grundlage eine Bauart zugelassen wurde, geändert und sind in den ETV und
-den in Übereinstimmung mit Artikel 12 APTU geltenden nationalen technischen
-Anforderungen keine entsprechenden Übergangsbestimmungen festgelegt, so hat der
-Vertragsstaat, in dem das entsprechende Bauartzertifikat ausgestellt wurde, nach
-Befassung der anderen Staaten, in denen das Zertifikat gemäss Artikel 6 gültig ist,
-zu entscheiden, ob das Zertifikat gültig bleibt oder für die Zulassung neuer Fahrzeuge dieser Bauart zu erneuern ist. Die bei einer erneuerten Bauartzulassung zu prüfenden Kriterien dürfen nur die geänderten Bestimmungen betreffen. Die Erneuerung der Bauartzulassung beeinträchtigt nicht die auf der Grundlage von zuvor
+deren Grundlage eine Bauart zugelassen wurde, geändert und sind keine entsprechenden Übergangsbestimmungen anwendbar, so hat der Vertragsstaat, in dem das
+entsprechende Bauartzertifikat ausgestellt wurde, nach Befassung der anderen Staaten, in denen das Zertifikat gemäss Artikel 6 gültig ist, zu entscheiden, ob das Zertifikat gültig bleibt oder zu erneuern ist. Die bei einer erneuerten Bauartzulassung zu
+prüfenden Kriterien dürfen nur die geänderten Bestimmungen betreffen. Die Erneuerung der Bauartzulassung beeinträchtigt nicht die auf der Grundlage von zuvor
 zugelassenen Bauarten erteilten Betriebszulassungen für Fahrzeuge.
-§ 11 Bei einer Erneuerung oder Aufrüstung bestehender Fahrzeuge ist eine neue
-Betriebszulassung erforderlich, wenn:
-a)
-
-die Änderungen zur Über- oder Unterschreitung der Grenzwerte der in den
-ETV oder gegebenenfalls in den gemäss Artikel 12 APTU anwendbaren nationalen technischen Anforderungen genannten Parameter zur Prüfung der
-technischen Kompatibilität zwischen Fahrzeug und Verwendungsgebiet führen;
-
-b)
-
-durch die Änderungen das Gesamtsicherheitsniveau des betreffenden Teilsystems beeinträchtigt werden könnte; oder
-
-c)
-
-es in den einschlägigen ETV vorgeschrieben ist.
-
-Wenn eine neue Betriebszulassung erforderlich ist, hat der Antragsteller dem betreffenden Vertragsstaat ein das Vorhaben beschreibende Dossier zu übersenden.
-Der Vertragsstaat hat zu entscheiden, inwieweit die Bestimmungen in den entsprechenden ETV auf das Vorhaben anzuwenden sind.
-Der Vertragsstaat hat seine Entscheidung spätestens vier Monate nach der Vorlage
-des vollständigen Dossiers durch den Antragsteller zu treffen.
-125
+§ 11 Bei einer Erneuerung oder Umrüstung hat der Auftraggeber oder der Hersteller
+dem betreffenden Vertragsstaat ein das Vorhaben beschreibendes Verzeichnis zu
+übersenden. Der Vertragsstaat hat dieses Verzeichnis zu prüfen und unter Berücksichtigung der in den anzuwendenden ETV angegebenen Umsetzungsstrategie zu
+124
 
 0.742.403.12
 
-Eisenbahnen
+COTIF
 
+entscheiden, ob der Umfang der Arbeiten eine neue Betriebszulassung im Sinne
+dieser Einheitlichen Rechtsvorschriften erforderlich macht.
+Eine neue Betriebszulassung ist notwendig, wenn der Grad der Gesamtsicherheit des
+betreffenden Teilsystems durch die geplanten Arbeiten beeinträchtigt werden kann.
+Ist eine Neuzulassung erforderlich, so hat der Vertragsstaat zu entscheiden, inwieweit die Bestimmungen in den entsprechenden ETV auf das Vorhaben anzuwenden
+sind.
+Der Vertragsstaat hat seine Entscheidung spätestens vier Monate nach der Vorlage
+des vollständigen Verzeichnisses durch den Antragsteller zu treffen.
 Ist eine Neuzulassung erforderlich und werden die ETV nicht vollständig angewandt, so ist das Fahrzeug einer Neuzulassung gemäss den Bedingungen in Artikel 6
 § 4 zu unterziehen und haben die Vertragsstaaten dem Generalsekretär:
 a)
@@ -6801,8 +6742,7 @@ die anstatt der ETV anwendbaren technischen Merkmale; und
 
 c)
 
-die für die Bewertung der unter Buchst. b) genannten technischen Merkmale
-verantwortlichen Einrichtungen
+die für die Bewertung der unter Buchstabe b) genannten technischen Merkmale verantwortlichen Einrichtungen
 
 mitzuteilen.
 Der Generalsekretär hat die mitgeteilten Informationen auf der Website der Organisation zu veröffentlichen.
@@ -6819,12 +6759,12 @@ die fehlende Übereinstimmung auf ein Bauartzertifikat, so ist dessen Ausstellun
 § 2 Ein Betriebszertifikat kann entzogen werden:
 a)
 
-wenn das Fahrzeug
+wenn das Eisenbahnfahrzeug:
 – den in den ETV und in den gemäss Artikel 12 der Einheitlichen
 Rechtsvorschriften APTU geltenden nationalen Vorschriften enthaltenen Bestimmungen, oder
 – den besonderen Bedingungen seiner Zulassung gemäss Artikel 7a, oder
-– den im RID enthaltenen Bau- und Ausrüstungsvorschriften nicht mehr
-entspricht; oder
+– den im RID enthaltenen Bau- und Ausrüstungsvorschriften,
+nicht mehr entspricht; oder
 
 b)
 
@@ -6836,27 +6776,26 @@ c)
 wenn die sich aus einer eingeschränkten Zulassung gemäss Artikel 10 § 10
 ergebenden Auflagen und Bedingungen nicht erfüllt oder nicht eingehalten
 werden.
+125
+
+0.742.403.12
+
+Eisenbahnen
 
 § 3 Ein Bauartzertifikat oder ein Betriebszertifikat können nur von der Behörde
 entzogen werden, die sie erteilt hat.
 § 4 Das Betriebszertifikat ruht:
 a)
 
-126
-
-wenn die in den Instandhaltungsunterlagen des Fahrzeugs, in den ETV, in
-den besonderen Bedingungen einer Zulassung gemäss Artikel 7a oder in den
-im RID enthaltenen Bau- und Ausrüstungsvorschriften vorgeschriebenen
-technischen Prüfungen, Kontrollen Instandsetzungs- und Instandhaltungsarbeiten für das Fahrzeug nicht durchgeführt (oder Fristen nicht beachtet)
+wenn die im Instandhaltungsunterlagen des Fahrzeugs, in den ETV, in den
+besonderen Bedingungen einer Zulassung gemäss Artikel 7a oder in den im
+RID enthaltenen Bau- und Ausrüstungsvorschriften vorgeschriebenen technischen Prüfungen, Kontrollen Instandsetzungs- und Instandhaltungsarbeiten
+für das Eisenbahnfahrzeug nicht durchgeführt (oder Fristen nicht beachtet)
 werden;
-
-COTIF
-
-0.742.403.12
 
 b)
 
-wenn bei schwerer Beschädigung eines Fahrzeugs der Aufforderung der zuständigen Behörde, das Fahrzeug vorzuführen, nicht Folge geleistet wird;
+wenn bei schwerer Beschädigung eines Eisenbahnfahrzeugs der Aufforderung der zuständigen Behörde, das Fahrzeug vorzuführen, nicht Folge geleistet wird;
 
 c)
 
@@ -6868,15 +6807,19 @@ d)
 wenn gemäss Artikel 12 der Einheitlichen Rechtsvorschriften APTU geltende entsprechende nationale Bestimmungen oder gemäss Artikel 13 der Einheitlichen Rechtsvorschriften APTU für gleichwertig erklärte Bestimmungen nicht eingehalten sind. Das Ruhen des Zertifikats gilt für den/die
 betroffenen Vertragsstaat(en).
 
-§ 5 Das Betriebszertifikat erlischt mit der Ausmusterung des Fahrzeugs. Die Ausmusterung ist gemäss Artikel 13 § 4 mitzuteilen.
+§ 5 Das Betriebszertifikat erlischt mit der Ausmusterung des Eisenbahnfahrzeugs.
+Die Ausmusterung ist gemäss Artikel 13 § 4 mitzuteilen.
 § 6 Die §§ 1–4 gelten sinngemäss für ein Bauartzertifikat.
 Art. 10b
 
 Regeln für Bewertungen und Verfahren
 
-Der Fachausschuss für technische Fragen ist zuständig für die Annahme verbindlicher Bestimmungen für die Bewertungen und Verfahrensregeln für die technische
-Zulassung. Die Bestimmungen für die Bewertungen sind in der entsprechenden ETV
-enthalten.
+§ 1 Der Fachausschuss für technische Fragen ist zuständig für die Annahme verbindlicher Bestimmungen für die Bewertungen und Verfahrensregeln für die technische Zulassung. Die Bestimmungen für die Bewertungen sind in der entsprechenden
+ETV enthalten.
+§ 2 Ergänzend, jedoch nicht im Widerspruch zu den vom Fachausschuss für technische Fragen gemäss § 1 festgelegten Bestimmungen, können Vertragsstaaten oder
+regionale Organisationen Bestimmungen für nicht diskriminierende detaillierte
+verbindliche Verfahren für die Bewertungen und Anforderungen betreffend Erklärungen annehmen (oder beibehalten). Diese Bestimmungen sind dem Generalsekretär mitzuteilen, der den Fachausschuss für technische Fragen in Kenntnis setzt, und
+von der Organisation zu veröffentlichen.
 Art. 11
 
 Technische Zertifikate und Erklärungen
@@ -6885,7 +6828,13 @@ Technische Zertifikate und Erklärungen
 § 2 Das Bauartzertifikat muss:
 a)
 
-den Konstrukteur und vorgesehenen Hersteller der Bauart des Fahrzeugs angeben;
+126
+
+den Konstrukteur und vorgesehenen Hersteller der Bauart des Eisenbahnfahrzeugs angeben;
+
+0.742.403.12
+
+COTIF
 
 b)
 
@@ -6894,8 +6843,7 @@ das technische Dossier als Beilage enthalten;
 c)
 
 gegebenenfalls die besonderen Betriebsbeschränkungen und -bedingungen
-angeben, denen die Bauart eines Fahrzeugs und dieser Bauart entsprechende
-Fahrzeuge unterliegen;
+angeben, denen die Bauart eines Eisenbahnfahrzeugs und dieser Bauart entsprechende Eisenbahnfahrzeuge unterliegen;
 
 d)
 
@@ -6923,38 +6871,15 @@ a)
 
 sämtliche in § 2 angegebenen Informationen; und
 
-127
-
-0.742.403.12
-
-Eisenbahnen
-
 b)
 
-das Verwendungsgebiet des Fahrzeugs;
+den/die Identifizierungscode(se) des/der vom Zertifikat abgedeckten Fahrzeugs/Fahrzeuge;
 
 c)
 
-die Werte der in den ETV und gegebenenfalls in den nationalen Vorschriften
-gemäss Artikel 12 APTU genannten Parameter, für die Prüfung der technischen Kompatibilität des Fahrzeugs mit dem Verwendungsgebiet;
+Angaben über den Halter des/der vom Zertifikat abgedeckten Eisenbahnfahrzeugs/Eisenbahnfahrzeuge am Tag der Ausstellung;
 
 d)
-
-die Einhaltung der einschlägigen ETV und nationalen Vorschriftswerke gemäss Artikel 12 APTU in Bezug auf die in Buchstabe c) genannten Parameter;
-
-e)
-
-die Nutzungsbedingungen des Fahrzeugs und sonstige Beschränkungen;
-
-f)
-
-den/die Identifizierungscode(s) des/der vom Zertifikat abgedeckten Fahrzeugs/Fahrzeuge;
-
-g)
-
-Angaben über den Halter des/der vom Zertifikat abgedeckten Fahrzeugs/Fahrzeuge am Tag der Ausstellung;
-
-h)
 
 gegebenenfalls die Dauer seiner Gültigkeit.
 
@@ -6977,20 +6902,19 @@ seinem Besitz befinden, zur Verfügung zu stellen.
 Artikel 19 zugelassen sind, wobei es sich bei der betreffenden Dokumentation um
 die der Zulassung und alle sonstigen Dokumente handelt, die ganz oder teilweise
 ähnliche Informationen enthalten wie sie für das technische Dossier und die Instandhaltungsunterlagen verlangt werden.
+
+127
+
+0.742.403.12
 Art. 12
+
+Eisenbahnen
 
 Einheitliche Ausführungen
 
 § 1 Die Organisation hat für die in Artikel 11 erwähnten Zertifikate und den Bewertungsbericht gemäss Artikel 10 § 7 einheitliche Ausführungen vorzuschreiben.
 § 2 Die Ausführungen sind vom Fachausschuss für technische Fragen auszuarbeiten
 und anzunehmen und auf der Website der Organisation zu veröffentlichen.
-
-128
-
-0.742.403.12
-
-COTIF
-
 § 3 Der Fachausschuss für technische Fragen kann beschliessen, dass Zertifikate,
 die gemäss einer anderen vorgegebenen Ausführung als der in diesen Einheitlichen
 Rechtsvorschriften vorgeschriebenen erstellt wurden, jedoch die gemäss Artikel 11
@@ -7000,26 +6924,10 @@ Art. 13
 
 Register
 
-§ 1 Fahrzeugregister sind in Form einer oder mehrerer nationaler oder regionaler
-elektronischer Datenbank(en), die Informationen über die Fahrzeuge, für die ein
-Betriebszertifikat ausgestellt wurde, enthält/enthalten, zu erstellen. Das Register hat
-auch gemäss Artikel 19 zugelassene Fahrzeuge einzubeziehen; es kann Fahrzeuge
-enthalten, die nur für den nationalen Verkehr zugelassen sind. Das oder die Register
-muss/müssen:
-a)
-
-mit den vom Fachausschuss für technische Fragen angenommenen Spezifikationen übereinstimmen;
-
-b)
-
-auf dem neuesten Stand gehalten werden;
-
-c)
-
-für die zuständigen Behörden aller Vertragsstaaten, Eisenbahnunternehmen
-und Infrastrukturbetreiber sowie für die Personen und Organisationen, die
-Fahrzeuge eintragen oder im Register genannt sind, zugänglich sein.
-
+§ 1 Ein nationales Fahrzeugregister (NVR) ist entsprechend den vom Fachausschuss
+für technische Fragen angenommenen Spezifikationen in Form einer elektronischen
+Datenbank, die Informationen über die Eisenbahnfahrzeuge, für die ein Betriebszertifikat ausgestellt wurde, enthält, zu erstellen. Das Register hat auch gemäss Artikel 19 zugelassene Eisenbahnfahrzeuge einzubeziehen; es kann Eisenbahnfahrzeuge
+enthalten, die nur für den nationalen Verkehr zugelassen sind.
 § 1a Die Organisation hat ein Register mit den Zertifikaten der für die Instandhaltung zuständigen Stellen (ECM) und ECM-Zertifizierungsstellen zu erstellen und
 auf dem neuesten Stand zu halten oder zugänglich zu machen.
 § 1b Die Organisation hat ein Register mit Fahrzeughalterkennzeichnungscodes zu
@@ -7039,11 +6947,12 @@ bereitzustellen sind, welche Zugangsberechtigungen bestehen werden sowie weitere
 Bestimmungen für Verwaltung und Betrieb einschliesslich der zu verwendenden
 Datenbankstruktur. In jedem Falle sind Halterwechsel, ECM-Wechsel, Ausmusterungen, behördliche Stilllegungen, das Ruhen oder der Entzug von Zertifikaten,
 Erklärungen oder sonstige Nachweise sowie Änderungen am Fahrzeug, die von der
-129
+
+128
 
 0.742.403.12
 
-Eisenbahnen
+COTIF
 
 zugelassenen Bauart abweichen, der das Register führenden Stelle vom Registrierungsinhaber unverzüglich mitzuteilen.
 § 5 Bei der Anwendung dieses Artikels hat der Fachausschuss für technische Fragen
@@ -7052,7 +6961,7 @@ werden. Um auch die Kosten für die Organisation zu minimieren und kohärente
 Registersysteme zu erlangen, haben alle Beteiligten ihre Pläne und Entwicklungen in
 Bezug auf Register, die in den Anwendungsbereich dieser Einheitlichen Rechtsvorschriften fallen, mit der Organisation abzustimmen.
 § 6 Die in der Datenbank gemäss § 1 registrierten Daten gelten bis zum Beweis des
-Gegenteils als Nachweis der technischen Zulassung eines Fahrzeugs.
+Gegenteils als Nachweis der technischen Zulassung eines Eisenbahnfahrzeugs.
 § 7 Der Fachausschuss für technische Fragen kann beschliessen, dass die Kosten für
 die Einrichtung und Verwaltung der Datenbank vollständig oder teilweise von den
 Nutzern getragen werden.
@@ -7060,37 +6969,39 @@ Art. 14
 
 Anschriften und Zeichen
 
-§ 1 Zum Betrieb zugelassene Fahrzeuge müssen mit den in der ETV vorgeschriebenen Anschriften und Zeichen versehen sein, darunter auch mit einer eindeutigen
-Fahrzeugnummer.
+§ 1 Zum Betrieb zugelassene Eisenbahnfahrzeuge müssen mit den in der ETV
+vorgeschriebenen Anschriften und Zeichen versehen sein, darunter auch mit einer
+eindeutigen Fahrzeugnummer.
 Die zuständige Behörde, welche die (erste) Betriebszulassung erteilt, ist dafür verantwortlich, dass jedem Fahrzeug ein alphanumerischer Identifikationscode zugewiesen wird. Dieser Code, der den Ländercode des (ersten) Zulassungsstaates enthalten muss, ist an jedem Fahrzeug anzuschreiben und in das Nationale
-Fahrzeugregister (NVR) dieses Staates einzutragen
+Fahrzeugregister (NVR) dieses Staates einzutragen.
 § 2 Der Fachausschuss für technische Fragen kann ein Zeichen festlegen, dass das
 Fahrzeug, auf dem es angebracht ist, gemäss diesen Einheitlichen Rechtsvorschriften
 zum Betrieb im internationalen Verkehr zugelassen wurde.
 § 3 Der Fachausschuss für technische Fragen kann die Übergangsfristen festlegen,
-innerhalb derer zum internationalen Verkehr zugelassene Fahrzeuge noch mit von
-§§ 1 und 2 abweichenden Anschriften und Zeichen verkehren dürfen.
+innerhalb derer zum internationalen Verkehr zugelassene Eisenbahnfahrzeuge noch
+mit von §§ 1 und 2 abweichenden Anschriften und Zeichen verkehren dürfen.
 Art. 15
 
-Instandhaltung der Fahrzeuge
+Instandhaltung
 
-§ 1 Fahrzeuge sind so instand zu halten, dass sie die in Artikel 7 festgelegten Bestimmungen einhalten. Der Zustand der Fahrzeuge darf in keiner Weise die Betriebssicherheit gefährden und ihr Einsatz im internationalen Verkehr der Infrastruktur, Umwelt und öffentlichen Gesundheit nicht schaden. Zu diesem Zweck sind
-Fahrzeuge für Instandhaltung, Untersuchungen und Instandsetzung abzustellen und
-diese Arbeiten an ihnen vorzunehmen, wie dies in den Instandhaltungsunterlagen
-vorgeschrieben ist. Der Halter ist verpflichtet, zu diesem Zweck eine ECM zu benennen.
-§ 2 Jedem Fahrzeug ist, bevor es zum Betrieb zugelassen oder auf dem Netz eingesetzt wird, eine ECM zuzuweisen, die in der Datenbank gemäss Artikel 13 registriert
-130
+§ 1 Eisenbahnfahrzeuge sind so instand zu halten, dass sie die in Artikel 7 festgelegten Bestimmungen einhalten. Der Zustand der Fahrzeuge darf in keiner Weise die
+Betriebssicherheit gefährden und ihr Einsatz im internationalen Verkehr der Infrastruktur, Umwelt und öffentlichen Gesundheit nicht schaden. Zu diesem Zweck sind
+Eisenbahnfahrzeuge für Instandhaltung, Untersuchungen und Instandsetzung abzustellen und diese Arbeiten an ihnen vorzunehmen, wie dies in den Instandhaltungsunterlagen vorgeschrieben ist. Der Halter ist verpflichtet, zu diesem Zweck eine
+ECM zu benennen.
+§ 2 Jedem Eisenbahnfahrzeug ist, bevor es zum Betrieb zugelassen oder auf dem
+Netz eingesetzt wird, eine ECM zuzuweisen, die in der Datenbank gemäss Arti129
 
 0.742.403.12
 
-COTIF
+Eisenbahnen
 
-sein muss. Die ECM gewährleistet mittels eines Instandhaltungssystems, dass die
-Fahrzeuge, für deren Instandhaltung sie zuständig ist, in einem sicheren Betriebszustand sind. Die ECM kann sich Vertragspartnern, einschliesslich Ausbesserungswerken bedienen.
+kel 13 registriert sein muss. Die ECM gewährleistet mittels eines Instandhaltungssystems, dass die Fahrzeuge, für deren Instandhaltung sie zuständig ist, in einem
+sicheren Betriebszustand sind. Die ECM kann sich Vertragspartnern, einschliesslich
+Ausbesserungswerken, bedienen.
 Der Fachausschuss für technische Fragen ist zuständig für die Annahme und Änderung der Zertifizierungs- und Prüfvorschriften für ECM und Ausbesserungswerke.
 Die Vorschriften sind in Anlage A dieser Einheitlichen Rechtsvorschriften enthalten.
 Die für die Instandhaltung eines Güterwagens zuständige Stelle ist von einer ECMZertifizierungsstelle zu zertifizieren, die in Übereinstimmung mit Anlage A dieser
-Einheitlichen Rechtsvorschriften in einem der Vertragsstaaten akkreditierte/anerkannt wurde.
+Einheitlichen Rechtsvorschriften in einem der Vertragsstaaten akkreditierten/anerkannten wurde.
 § 3 Der Halter stellt der ECM in dem für die Instandhaltung notwendigen Rahmen
 sämtliche Angaben zu Wartungs-, kontinuierlichen oder regelmäßigen Überwachungs-, Einstell- und Instandhaltungsvorschriften zur Verfügung.
 Die ECM hat daher entweder selbst oder über den Halter sicherzustellen, dass dem
@@ -7126,12 +7037,13 @@ d)
 
 die Vorschriften betreffend den internationalen Verkehr, wie die in den entsprechenden ETV enthaltenen Spezifikationen, einzuhalten;
 
-131
+130
 
 0.742.403.12
-e)
 
-Eisenbahnen
+COTIF
+
+e)
 
 sicherzustellen, dass jedem beförderten Fahrzeug eine ECM zugewiesen ist
 und diese ECM, wenn nötig, über ein gültiges Zertifikat verfügt.
@@ -7147,12 +7059,13 @@ Art. 16
 Unfälle, Zwischenfälle und schwere Beschädigungen
 
 § 1 Im Falle eines Unfalls, eines Zwischenfalls oder einer schweren Beschädigung
-von Fahrzeugen sind alle beteiligten Parteien (Infrastrukturbetreiber, Halter, ECM,
-betroffene Eisenbahnunternehmen und mögliche weitere Parteien) verpflichtet:
+von Eisenbahnfahrzeugen sind alle beteiligten Parteien (Infrastrukturbetreiber,
+Halter, ECM, betroffene Eisenbahnunternehmen und mögliche weitere Parteien)
+verpflichtet:
 a)
 
-unverzüglich alle zur Gewährleistung der Sicherheit des Eisenbahnverkehrs, der Bedachtnahme auf die Umwelt und der öffentlichen Gesundheit
-notwendigen Massnahmen zu ergreifen; und
+unverzüglich alle zur Gewährleistung der Sicherheit des Eisenbahnverkehrs,
+der Bedachtnahme auf die Umwelt und der öffentlichen Gesundheit notwendigen Massnahmen zu ergreifen; und
 
 b)
 
@@ -7175,15 +7088,17 @@ einer Betriebszulassung erneut durchzuführen.
 § 4 Die Vertragsstaaten haben Aufzeichnungen zu führen, Untersuchungsberichte
 mit ihren Feststellungen und Empfehlungen zu veröffentlichen, sowie die betroffenen Behörden und die Organisation über die Ursachen von Unfällen, Zwischenfällen
 und schweren Beschädigungen im internationalen Verkehr zu informieren, die sich
-auf ihrem Gebiet ereignet haben. Der Fachausschuss für technische Fragen kann die
-132
+131
 
 0.742.403.12
 
-COTIF
+Eisenbahnen
 
+auf ihrem Gebiet ereignet haben. Der Fachausschuss für technische Fragen kann die
 Ursachen schwerer Unfälle, Zwischenfälle oder schwerer Beschädigungen im internationalen Verkehr im Hinblick auf die mögliche Weiterentwicklung der in den
-ETV enthaltenen Bau- und Betriebsvorschriften für Fahrzeuge prüfen und gegebenenfalls beschliessen, die Vertragsstaaten kurzfristig anzuweisen, dass die betreffenden Betriebszertifikate, Bauartzertifikate oder Erklärungen ruhen.
+ETV enthaltenen Bau- und Betriebsvorschriften für Eisenbahnfahrzeuge und prüfen
+und gegebenenfalls beschliessen, die Vertragsstaaten kurzfristig anweisen, dass die
+betreffenden Betriebszertifikate, Bauartzertifikate oder Erklärungen ruhen.
 § 5 Der Fachausschuss für technische Fragen kann weitere zwingende Bestimmungen betreffend die Untersuchung von schweren Unfällen, von Zwischenfällen und
 von schweren Beschädigungen, Anforderungen betreffend unabhängige staatliche
 Untersuchungseinrichtungen sowie die Form und den Inhalt von Berichten vorbereiten und annehmen. Er kann auch die Werte/Zahlen in § 2 und Artikel 2 Buchstabe ff) ändern.
@@ -7194,7 +7109,9 @@ Stilllegung und Zurückweisung von Fahrzeugen
 § 1 Wurden diese Einheitlichen Rechtsvorschriften, die in den ETV enthaltenen
 Bestimmungen und gegebenenfalls die von der Zulassungsbehörde für die Zulassung
 festgelegten besonderen Bedingungen sowie die im RID enthaltenen Bau- und
-Ausrüstungsvorschriften eingehalten, so darf eine zuständige Behörde, ein Eisenbahnverkehrsunternehmen oder ein Infrastrukturbetreiber Fahrzeuge nicht zurückweisen oder stilllegen, um sie daran zu hindern, auf kompatiblen Eisenbahninfrastrukturen zu verkehren.
+Ausrüstungsvorschriften eingehalten, so darf eine zuständige Behörde, ein anderes
+Eisenbahnverkehrsunternehmen oder ein Infrastrukturbetreiber Eisenbahnfahrzeuge
+nicht zurückweisen oder stilllegen, um sie daran zu hindern, auf kompatiblen Eisenbahninfrastrukturen zu verkehren.
 Dieser Artikel hat keine Auswirkungen auf die Pflichten des Eisenbahnverkehrsunternehmens aus Artikel 15a.
 § 2 Das Recht einer zuständigen Behörde auf Untersuchung und Stilllegung eines
 Fahrzeugs ist im Falle einer vermuteten Nichtübereinstimmung mit § 1 nicht betroffen, jedoch sollte die Prüfung zur Erlangung von Gewissheit so schnell als möglich
@@ -7215,12 +7132,13 @@ Einheitlichen Rechtsvorschriften sowie der ETV ergeben, richten sich, was die
 Infrastruktur betrifft, nach den Bestimmungen, die in dem Vertragsstaat gelten, in
 dem der Betreiber der Infrastruktur seinen Sitz hat, einschliesslich der Kollisionsnormen.
 
-133
+132
 
 0.742.403.12
-Art. 19
 
-Eisenbahnen
+COTIF
+
+Art. 19
 
 Übergangsbestimmungen
 
@@ -7253,55 +7171,18 @@ Art. 20
 
 Meinungsverschiedenheiten
 
-Meinungsverschiedenheiten betreffend die technische Zulassung von zur Verwendung im internationalen Verkehr bestimmten Fahrzeugen, können dem Fachausschuss für technische Fragen vorgelegt werden, falls sie von den beteiligten Parteien
-nicht im Wege unmittelbarer Verhandlungen ausgeräumt werden konnten. Solche
-Meinungsverschiedenheiten können nach dem in Titel V des Übereinkommens
-vorgesehenen Verfahren auch dem Schiedsgericht unterbreitet werden.
+Meinungsverschiedenheiten betreffend die technische Zulassung von zur Verwendung im internationalen Verkehr bestimmten Eisenbahnfahrzeugen, können dem
+Fachausschuss für technische Fragen vorgelegt werden, falls sie von den beteiligten
+Parteien nicht im Wege unmittelbarer Verhandlungen ausgeräumt werden konnten.
+Solche Meinungsverschiedenheiten können nach dem in Titel V des Übereinkommens vorgesehenen Verfahren auch dem Schiedsgericht unterbreitet werden.
 
-134
-
-0.742.403.12
-
-COTIF
-
-Art. 21
-
-Anhänge und Empfehlungen
-
-§ 1 Der Fachausschuss für technische Fragen entscheidet über die Annahme eines
-Anhangs oder einer Bestimmung zu dessen Änderung nach dem Verfahren, das in
-den Artikeln 16 und 20 sowie in Artikel 33 § 6 des Übereinkommens festgelegt ist.
-Die Entscheidungen treten nach Artikel 35 §§ 3 und 4 des Übereinkommens in
-Kraft.
-§ 2 Ein Antrag auf Annahme eines Anhangs oder einer Bestimmung zu dessen
-Änderung kann gestellt werden von:
-a)
-
-einem Vertragsstaat;
-
-b)
-
-einer regionalen Organisation nach Artikel 2 x) ATMF;
-
-c)
-
-einem repräsentativen internationalen Verband, für dessen Mitglieder das
-Vorhandensein des Anhangs aus Gründen der Sicherheit und Wirtschaftlichkeit bei der Ausübung ihrer Tätigkeit unerlässlich ist.
-
-§ 3 Die Ausarbeitung der Anhänge unterliegt dem Fachausschuss für technische
-Fragen, der sich, abhängig von den nach § 2 eingereichten Anträgen, von geeigneten
-Arbeitsgruppen und dem Generalsekretär unterstützen lässt.
-§ 4 Der Fachausschuss für technische Fragen kann Verfahren und Vorgehensweisen
-im Zusammenhang mit der technischen Zulassung von im internationalen Verkehr
-eingesetztem Eisenbahnmaterial empfehlen.
-
-135
+133
 
 0.742.403.12
 
 Eisenbahnen
 
-Geltungsbereich am 8. August 201718
+Geltungsbereich am 8. August 201717
 Vertragsstaaten
 
 Ratifikation
@@ -7331,10 +7212,10 @@ Liechtenstein
 Litauen
 Luxemburg
 Marokko
+Mazedonien b
 Monaco* b
 Montenegro a
 Niederlande
-Nordmazedonien b
 Norwegen
 Österreich*
 Pakistan* a
@@ -7346,6 +7227,7 @@ Schweden
 Schweiz*
 Serbien b
 Slowakei*
+Slowenien
 
 28. September
 4. Februar
@@ -7371,10 +7253,10 @@ Slowakei*
 10. November
 29. Juni
 28. April
+26. Februar
 11. Juli
 21. Dezember
 11. September
-26. Februar
 27. Januar
 22. Januar
 21. Februar
@@ -7386,10 +7268,11 @@ Slowakei*
 7. Mai
 24. Januar
 11. Juni
+10. Februar
 
-18
+17
 
-136
+134
 
 Inkrafttreten
 
@@ -7417,10 +7300,10 @@ Inkrafttreten
 2003
 2006
 2011
+2001 B
 2000 B
 2009 B
 2002
-2001 B
 2005
 2004
 2013 B
@@ -7431,6 +7314,7 @@ Inkrafttreten
 2015
 2002
 2001 B
+2004
 2004
 
 1. Juli
@@ -7472,6 +7356,7 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
+1. Juli
 
 2006
 2006
@@ -7498,8 +7383,8 @@ Inkrafttreten
 2006
 2011
 2006
-2010
 2006
+2010
 2006
 2006
 2006
@@ -7509,6 +7394,7 @@ Inkrafttreten
 2006
 2010
 2015
+2006
 2006
 2006
 2006
@@ -7525,7 +7411,6 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Slowenien
 Spanien
 Syrien
 Tschechische Republik*
@@ -7535,7 +7420,6 @@ Ukraine* b
 Ungarn
 Vereinigtes Königreich*
 
-10. Februar
 18. Juni
 4. Juli
 22. Dezember
@@ -7547,7 +7431,6 @@ Vereinigtes Königreich*
 
 Inkrafttreten
 
-2004
 2002
 2005
 2003
@@ -7562,12 +7445,10 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
-1. Juli
 1. November
 1. Juli
 1. Juli
 
-2006
 2006
 2006
 2006
@@ -7595,42 +7476,40 @@ In Kraft getreten für die Schweiz am 1. Juli 2011
 Anlässlich des Beschlusses betreffend den Beitritt der Europäischen Union zum
 COTIF, der am 23. Juni 2011 im Rahmen der 10. Generalversammlung der zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF)
 getroffen wurde, hat die Schweiz die folgende Erklärung abgegeben:
-«Nach Artikel 42 des Übereinkommens vom 9. Mai 198019 über den Internationalen
+«Nach Artikel 42 des Übereinkommens vom 9. Mai 198018 über den Internationalen
 Eisenbahnverkehr in der Fassung des Änderungsprotokolls von Vilnius vom 3. Juni
 1999 (COTIF) und nach Artikel 11 der Vereinbarung über den Beitritt der Europäischen Union zum COTIF vom 23. Juni 2011 erklärt die Schweizerische Eidgenossenschaft, dass sie in ihren gegenseitigen Beziehungen mit der Europäischen Union
 und ihren Mitgliedsstaaten sowie mit den Mitgliedsstaaten der Europäischen Freihandelsassoziation (EFTA) die Bestimmungen des COTIF nicht anwenden wird, die
 in Widerspruch stehen würden:
 –
 
+18
 19
-20
 
 mit den Rechten und Pflichten, die sich aus dem Abkommen vom 21. Juni
-199920 zwischen der Schweizerischen Eidgenossenschaft und der Europäi-
+199919 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und
+Strasse ergeben;
 
 SR 0.742.403.1
 SR 0.740.72
 
-137
+135
 
 0.742.403.12
+–
 
 Eisenbahnen
-
-schen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und
-Strasse ergeben;
-–
 
 mit den dem obenerwähnten Abkommen entsprechenden Rechten und
 Pflichten des Anhangs P des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in der Fassung
 des Abkommens zur Änderung dieses Übereinkommens vom 21. Juni
-200121;
+200120;
 
 unbeschadet vom Ziel und Zweck des COTIF, aber auch unbeschadet seiner vollständigen Anwendung auf andere Vertragsparteien dieses Übereinkommens, die
 nicht Mitglied der Europäischen Union oder der EFTA sind.»
 
-21
+20
 
-138
+136
 
 SR 0.632.31
