@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convention du 23 novembre 2001 sur la cybercriminalité"
 lang: "fr"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20160721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20160721-fr-pdf-a.pdf"
+version: "2017-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20170808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20170808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 20111
 Instrument de ratification déposé par la Suisse le 21 septembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 21 juillet 2016)
+(Etat le 8 août 2017)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -1778,7 +1778,7 @@ invité à y adhérer.
 
 Répression de certains délits
 
-Champ d’application le le 21 juillet 201615
+Champ d’application le 8 août 201715
 Etats parties
 
 Ratification
@@ -1786,6 +1786,7 @@ Adhésion (A)
 
 Albanie
 Allemagne*
+Andorre*
 Arménie
 Australie*
 Autriche*
@@ -1794,6 +1795,7 @@ Belgique*
 Bosnie et Herzégovine
 Bulgarie*
 Canada*
+Chili*
 Chypre
 Croatie
 Danemark* a
@@ -1802,6 +1804,7 @@ Estonie
 Etats-Unis*
 Finlande*
 France*
+Grèce*
 Hongrie*
 Islande*
 Israël*
@@ -1809,23 +1812,21 @@ Italie
 Lettonie*
 Liechtenstein*
 Lituanie*
-Luxembourg**
+Luxembourg
 Macédoine
 Malte*
 Maurice*
 Moldova*
+Monaco*
 Monténégro*
 Norvège*
 Panama*
 Pays-Bas b
 Pologne*
-Portugal*
-République dominicaine*
-République tchèque*
-Roumanie
 
 20 juin
 9 mars
+16 novembre
 12 octobre
 30 novembre
 13 juin
@@ -1834,6 +1835,7 @@ Roumanie
 19 mai
 7 avril
 8 juillet
+20 avril
 19 janvier
 17 octobre
 21 juin
@@ -1842,6 +1844,7 @@ Roumanie
 29 septembre
 24 mai
 10 janvier
+25 janvier
 4 décembre
 29 janvier
 9 mai
@@ -1854,15 +1857,12 @@ Roumanie
 12 avril
 15 novembre
 12 mai
+17 mars
 3 mars
 30 juin
 5 mars
 16 novembre
 20 février
-24 mars
-7 février
-22 août
-12 mai
 
 15
 
@@ -1872,6 +1872,7 @@ Entrée en vigueur
 
 2002
 2009
+2016
 2006
 2012 A
 2012
@@ -1880,6 +1881,7 @@ Entrée en vigueur
 2006
 2005
 2015
+2017
 2005
 2002
 2005
@@ -1888,6 +1890,7 @@ Entrée en vigueur
 2006
 2007
 2006
+2017
 2003
 2007
 2016
@@ -1900,18 +1903,16 @@ Entrée en vigueur
 2012
 2013 A
 2009
+2017
 2010
 2006
 2014 A
 2006
 2015
-2010
-2013 A
-2013
-2004
 
 1er juillet
 1er juillet
+1er mars
 1er février
 1er mars
 1er octobre
@@ -1920,6 +1921,7 @@ Entrée en vigueur
 1er septembre
 1er août
 1er novembre
+1er août
 1er mai
 1er juillet
 1er octobre
@@ -1927,6 +1929,7 @@ Entrée en vigueur
 1er juillet
 1er janvier
 1er septembre
+1er mai
 1er mai
 1er juillet
 1er mai
@@ -1941,17 +1944,15 @@ Entrée en vigueur
 1er mars
 1er septembre
 1er juillet
+1er juillet
 1er octobre
 1er juillet
 1er mars
 1er juin
-1er juillet
-1er juin
-1er décembre
-1er septembre
 
 2004
 2009
+2017
 2007
 2013
 2012
@@ -1960,6 +1961,7 @@ Entrée en vigueur
 2006
 2005
 2015
+2017
 2005
 2004
 2005
@@ -1968,6 +1970,7 @@ Entrée en vigueur
 2007
 2007
 2006
+2017
 2004
 2007
 2016
@@ -1980,17 +1983,14 @@ Entrée en vigueur
 2012
 2014
 2009
+2017
 2010
 2006
 2014
 2007
 2015
-2010
-2013
-2013
-2004
 
-RO 2011 6297, 2013 2825, 2016 2847.
+RO 2011 6297, 2013 2825, 2016 2847, 2016 3981.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -2003,59 +2003,87 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Portugal*
+République dominicaine*
+République tchèque*
+Roumanie
 Royaume-Uni*
+Sénégal*
 Serbie
 Slovaquie*
 Slovénie
 Sri Lanka*
 Suisse*
+Tonga*
 Turquie*
 Ukraine*
 
+24 mars
+7 février
+22 août
+12 mai
 25 mai
+16 décembre
 14 avril
 8 janvier
 8 septembre
 29 mai
 21 septembre
+9 mai
 29 septembre
 10 mars
 
 Entrée en vigueur
 
+2010
+2013 A
+2013
+2004
 2011
+2016
 2009
 2008
 2004
 2015 A
 2011
+2017
 2014
 2006
 
+1er juillet
+1er juin
+1er décembre
 1er septembre
+1er septembre
+1er avril
 1er août
 1er mai
 1er janvier
 1er septembre
 1er janvier
+1er septembre
 1er janvier
 1er juillet
 
+2010
+2013
+2013
+2004
 2011
+2017
 2009
 2008
 2005
 2015
 2012
+2017
 2015
 2006
 
 * Réserves et déclarations.
-** Objections.
-Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
-Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a La Convention ne s’applique pas aux Iles Féroé et au Groenland.
 b La Convention ne s’applique qu’au Royaume en Europe.
 
@@ -2071,13 +2099,7 @@ c. réserve relative à l’art. 6, par. 3:
 La Suisse se réserve le droit de n’appliquer l’art. 6, par. 1, que lorsque l’infraction
 consiste en la vente, la distribution ou toute autre mise à disposition des éléments
 mentionnés à l’art. 6, par. 1. let. a. ch. ii.
-d. déclaration relative à l’art. 7:
-La Suisse déclare qu’elle n’appliquera l’art. 7 que dans la mesure où l’infraction est
-commise dans le dessein de procurer un avantage à soi-même ou à un tiers ou de
-causer un dommage.
-e. déclaration relative à l’art. 9, par. 3:
-La Suisse déclare qu’elle entendra par «mineur» au sens de l’art. 9, par. 2, toute
-personne âgée de moins de seize ans.
+
 16
 
 Art. 1 al. 3 et 4 de l’AF du 18 mars 2011 (RO 2011 6293).
@@ -2088,6 +2110,13 @@ Art. 1 al. 3 et 4 de l’AF du 18 mars 2011 (RO 2011 6293).
 
 Répression de certains délits
 
+d. déclaration relative à l’art. 7:
+La Suisse déclare qu’elle n’appliquera l’art. 7 que dans la mesure où l’infraction est
+commise dans le dessein de procurer un avantage à soi-même ou à un tiers ou de
+causer un dommage.
+e. déclaration relative à l’art. 9, par. 3:
+La Suisse déclare qu’elle entendra par «mineur» au sens de l’art. 9, par. 2, toute
+personne âgée de moins de seize ans.
 f. réserve relative à l’art. 9, par. 4:
 La Suisse se réserve le droit de ne pas appliquer l’art. 9, par. 2.b.
 g. réserve relative à l’art. 14, par. 3:

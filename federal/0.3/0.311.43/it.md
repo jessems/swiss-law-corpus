@@ -4,23 +4,23 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convenzione del 23 novembre 2001 sulla cibercriminalità"
 lang: "it"
-version: "2016-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20160721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20160721-it-pdf-a.pdf"
+version: "2017-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20170808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20170808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.311.43
 
 Convenzione
 sulla cibercriminalità
 Conclusa a Budapest il 23 novembre 2001
-Approvata dall’Assemblea federale il 18 marzo 20112
+Approvata dall’Assemblea federale il 18 marzo 20111
 Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 21 luglio 2016)
+(Stato 8 agosto 2017)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -45,11 +45,8 @@ contro la segretezza, l’integrità e la disponibilità di sistemi, reti e dati
 così come l’uso improprio di questi sistemi, reti e dati, rendendo punibili i comportamenti in essa descritti e istituendo poteri sufficienti per combattere efficacemente
 questi reati, facilitandone l’individuazione, l’investigazione e il perseguimento su
 scala sia nazionale che internazionale e adottando provvedimenti per una cooperazione internazionale rapida e affidabile;
-
 RU 2011 6297; FF 2010 4119
 1
-Dal testo originale francese.
-2
 Art. 1 cpv. 1 del DF del 18 mar. 2011 (RU 2011 6293).
 
 1
@@ -60,17 +57,17 @@ Repressione di taluni reati
 
 tenendo presente la necessità di garantire un equo bilanciamento tra gli interessi del
 perseguimento penale e il rispetto dei diritti fondamentali dell’uomo previsti dalla
-Convenzione del Consiglio d’Europa del 19503 per la salvaguardia dei diritti
+Convenzione del Consiglio d’Europa del 19502 per la salvaguardia dei diritti
 dell’uomo e delle libertà fondamentali, dal Patto internazionale delle Nazioni Unite
-del 19664 relativo ai diritti civili e politici e dalle altre convenzioni internazionali in
+del 19663 relativo ai diritti civili e politici e dalle altre convenzioni internazionali in
 materia di diritti dell’uomo, che affermano il diritto alla piena libertà d’opinione e
 alla libertà d’espressione, incluso il diritto di reperire, ricevere e trasmettere informazioni e idee di ogni tipo senza limiti di frontiere, nonché il diritto al rispetto della
 vita privata;
 consapevoli anche del diritto alla tutela dei dati personali come specificato, ad
-esempio, nella Convenzione del Consiglio d’Europa del 19815 per la protezione
+esempio, nella Convenzione del Consiglio d’Europa del 19814 per la protezione
 delle persone in relazione all’elaborazione automatica dei dati a carattere personale;
-tenuto conto della Convenzione delle Nazioni Unite del 19896 sui diritti del fanciullo
-e della Convenzione dell’Organizzazione internazionale del lavoro del 19997 sulle
+tenuto conto della Convenzione delle Nazioni Unite del 19895 sui diritti del fanciullo
+e della Convenzione dell’Organizzazione internazionale del lavoro del 19996 sulle
 peggiori forme di lavoro minorile;
 tenendo presente le esistenti convenzioni del Consiglio d’Europa sulla cooperazione
 in materia penale e altri trattati simili conclusi tra gli Stati membri del Consiglio
@@ -81,7 +78,7 @@ accogliendo con favore i recenti sviluppi volti a incentivare la comprensione e 
 cooperazione internazionali nella lotta contro la criminalità informatica, in particolare le misure adottate dalle Nazioni Unite, dall’Organizzazione per la cooperazione
 e lo sviluppo economico (OCSE), dall’Unione europea e dagli Stati del G8;
 rammentando le raccomandazioni del Comitato dei Ministri numero R (85) 10
-riguardante l’applicazione pratica della Convenzione europea di assistenza giudiziaria in materia penale8 in riferimento alle domande di assistenza per la sorveglianza
+riguardante l’applicazione pratica della Convenzione europea di assistenza giudiziaria in materia penale7 in riferimento alle domande di assistenza per la sorveglianza
 delle telecomunicazioni, numero R (88) 2 sulle misure volte a combattere la pirateria
 nel campo del diritto d’autore e dei diritti affini, numero R (87) 15 riguardante la
 regolamentazione dell’uso di dati personali da parte delle forze di polizia, numero R (95) 4 sulla protezione dei dati personali nell’ambito dei servizi delle telecomunicazioni con particolare riferimento ai servizi telefonici, numero R (89) 9 sui crimini legati all’uso di computer, che fornisce ai legislatori nazionali delle linee guida
@@ -89,12 +86,12 @@ per definire alcuni crimini informatici, e numero R (95) 13 riguardante problemi
 procedura penale connessi alla tecnologia dell’informazione;
 tenendo presente la Risoluzione numero 1 adottata dai Ministri della giustizia europei nel corso della 21a conferenza (Praga, 10 e 11 giugno 1997), che raccomanda al
 Comitato dei Ministri di supportare il lavoro sulla criminalità informatica svolto dal
+2
 3
 4
 5
 6
 7
-8
 
 2
 
@@ -348,11 +345,11 @@ Reati contro la proprietà intellettuale e diritti affini
 1 Le Parti adottano le misure legislative e di altra natura necessarie per definire come
 
 reato, nel loro diritto interno, la violazione della proprietà intellettuale come definita
-dalla propria legislazione, tenendo fede agli obblighi assunti in base alla Convenzione di Parigi del 24 luglio 19719 che ha modificato la Convenzione di Berna per la
+dalla propria legislazione, tenendo fede agli obblighi assunti in base alla Convenzione di Parigi del 24 luglio 19718 che ha modificato la Convenzione di Berna per la
 protezione delle opere letterarie e artistiche, all’Accordo sugli aspetti dei diritti di
-proprietà intellettuale attinenti al commercio10, nonché al Trattato OMPI sul diritto
+proprietà intellettuale attinenti al commercio9, nonché al Trattato OMPI sul diritto
+8
 9
-10
 
 6
 
@@ -363,16 +360,16 @@ Cibercriminalità. Conv.
 
 0.311.43
 
-d’autore11, fatta eccezione per tutti i diritti morali conferiti da queste convenzioni, se
+d’autore10, fatta eccezione per tutti i diritti morali conferiti da queste convenzioni, se
 tali atti sono commessi deliberatamente, su scala commerciale e utilizzando un
 sistema informatico.
 2 Le Parti adottano le misure legislative e di altra natura necessarie per definire come
 
 reato, nel loro diritto interno, la violazione di diritti affini come definiti dalla propria
 legislazione, tenendo fede agli obblighi assunti in base alla Convenzione internazionale sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi
-e degli organismi di radiodiffusione12 (Convenzione di Roma), all’Accordo sugli
+e degli organismi di radiodiffusione11 (Convenzione di Roma), all’Accordo sugli
 aspetti dei diritti di proprietà intellettuale attinenti al commercio, nonché al Trattato
-OMPI sulle interpretazioni ed esecuzioni e sui fonogrammi13, fatta eccezione per
+OMPI sulle interpretazioni ed esecuzioni e sui fonogrammi12, fatta eccezione per
 tutti i diritti morali conferiti da queste convenzioni, se tali atti sono commessi deliberatamente, su scala commerciale e utilizzando un sistema informatico.
 3 In determinate circostanze le Parti possono riservarsi il diritto di non prevedere una
 responsabilità penale in base ai paragrafi 1 e 2, a condizione che siano disponibili
@@ -405,9 +402,9 @@ Responsabilità delle persone giuridiche
 sone giuridiche possano essere ritenute responsabili di un reato previsto dalla presente Convenzione, commesso per loro conto da una persona fisica che agisce individualmente o in quanto membro di un organo della persona giuridica, e che detiene
 una posizione dirigenziale al suo interno in virtù di:
 
+10
 11
 12
-13
 
 a
 
@@ -847,7 +844,7 @@ un anno o con una pena più severa.
 b.
 
 Qualora sia prevista una pena minima diversa in base a un trattato di estradizione applicabile fra due o più Parti, ivi compresa la Convenzione europea di
-estradizione14 (STE n. 24), o in forza di un accordo fondato su normative
+estradizione13 (STE n. 24), o in forza di un accordo fondato su normative
 uniformi o reciproche, si applica la pena minima prevista da tale trattato o
 accordo.
 
@@ -869,7 +866,7 @@ reati secondo il paragrafo 1 come reati che possono dar luogo a estradizione tra
 richiesta o dai trattati di estradizione in vigore, inclusi i motivi in base ai quali la
 Parte richiesta può rifiutare di concedere l’estradizione.
 
-14
+13
 
 14
 
@@ -1408,7 +1405,7 @@ Cibercriminalità. Conv.
 
 –
 
-della Convenzione europea di estradizione15, aperta alla firma a Parigi il
+della Convenzione europea di estradizione14, aperta alla firma a Parigi il
 13 dicembre 1957 (STE n. 24);
 
 –
@@ -1463,7 +1460,7 @@ analoghe senza che il sistema costituzionale della federazione li obblighi ad ad
 misure legislative, il governo federale informa le autorità competenti degli Stati
 costituenti delle suddette disposizioni, esprimendo il proprio parere favorevole e
 incoraggiandoli ad adottare misure adeguate per attuarle.
-15
+14
 
 RS 0.353.1
 
@@ -1636,13 +1633,14 @@ invitati ad aderirvi.
 
 Cibercriminalità. Conv.
 
-Campo d’applicazione il 21 luglio 201616
+Campo d’applicazione l’8 agosto 201715
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Andorra*
 Armenia
 Australia*
 Austria*
@@ -1652,6 +1650,7 @@ Bosnia e Erzegovina
 Bulgaria*
 Canada*
 Ceca, Repubblica*
+Cile*
 Cipro
 Croazia
 Danimarca* a
@@ -1660,30 +1659,29 @@ Estonia
 Finlandia*
 Francia*
 Germania*
+Grecia*
 Islanda*
 Israele*
 Italia
 Lettonia*
 Liechtenstein*
 Lituania*
+Lussemburgo
 Lussemburgo**
 Macedonia
 Malta*
 Maurizio*
 Moldavia*
+Monaco*
 Montenegro*
 Norvegia*
 Paesi Bassi b
 Panama*
 Polonia*
 Portogallo*
-Regno Unito*
-Romania
-Serbia
-Slovacchia*
-Slovenia
 
 20 giugno
+16 novembre
 12 ottobre
 30 novembre
 13 giugno
@@ -1693,6 +1691,7 @@ Slovenia
 7 aprile
 8 luglio
 22 agosto
+20 aprile
 19 gennaio
 17 ottobre
 21 giugno
@@ -1701,6 +1700,7 @@ Slovenia
 24 maggio
 10 gennaio
 9 marzo
+25 gennaio
 29 gennaio
 9 maggio
 5 giugno
@@ -1708,27 +1708,25 @@ Slovenia
 27 gennaio
 18 marzo
 16 ottobre
+16 ottobre
 15 settembre
 12 aprile
 15 novembre
 12 maggio
+17 marzo
 3 marzo
 30 giugno
 16 novembre
 5 marzo
 20 febbraio
 24 marzo
-25 maggio
-12 maggio
-14 aprile
-8 gennaio
-8 settembre
 
-16
+15
 
 Entrata in vigore
 
 2002
+2016
 2006
 2012 A
 2012
@@ -1738,6 +1736,7 @@ Entrata in vigore
 2005
 2015
 2013
+2017
 2005
 2002
 2005
@@ -1746,6 +1745,7 @@ Entrata in vigore
 2007
 2006
 2009
+2017
 2007
 2016
 2008
@@ -1753,24 +1753,23 @@ Entrata in vigore
 2016
 2004
 2014
+2014
 2004
 2012
 2013 A
 2009
+2017
 2010
 2006
 2006
 2014 A
 2015
 2010
-2011
-2004
-2009
-2008
-2004
 
 1° luglio
 2004
+1° marzo
+2017
 1° febbraio 2007
 1° marzo
 2013
@@ -1784,6 +1783,8 @@ Entrata in vigore
 2005
 1° novembre 2015
 1° dicembre 2013
+1° agosto
+2017
 1° maggio
 2005
 1° luglio
@@ -1800,6 +1801,8 @@ Entrata in vigore
 1° luglio
 2009
 1° maggio
+2017
+1° maggio
 2007
 1° settembre 2016
 1° ottobre
@@ -1811,12 +1814,15 @@ Entrata in vigore
 1° luglio
 2004
 1° febbraio 2015
+1° febbraio 2015
 1° gennaio 2005
 1° agosto
 2012
 1° marzo
 2014
 1° settembre 2009
+1° luglio
+2017
 1° luglio
 2010
 1° ottobre
@@ -1829,17 +1835,10 @@ Entrata in vigore
 2015
 1° luglio
 2010
-1° settembre 2011
-1° settembre 2004
-1° agosto
-2009
-1° maggio
-2008
-1° gennaio 2005
 
-RU 2011 6297, 2013 2825 e 2016 2847.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 2011 6297, 2013 2825, 2016 2847 e 2017 3981.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1852,6 +1851,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Regno Unito*
+Romania
+Senegal*
+Serbia
+Slovacchia*
+Slovenia
 Spagna*
 Sri Lanka*
 Stati Uniti*
@@ -1860,6 +1865,12 @@ Turchia*
 Ucraina*
 Ungheria*
 
+25 maggio
+12 maggio
+16 dicembre
+14 aprile
+8 gennaio
+8 settembre
 3 giugno
 29 maggio
 29 settembre
@@ -1870,6 +1881,12 @@ Ungheria*
 
 Entrata in vigore
 
+2011
+2004
+2016
+2009
+2008
+2004
 2010
 2015 A
 2006
@@ -1878,6 +1895,12 @@ Entrata in vigore
 2006
 2003
 
+1° settembre
+1° settembre
+1° aprile
+1° agosto
+1° maggio
+1° gennaio
 1° ottobre
 1° settembre
 1° gennaio
@@ -1886,6 +1909,12 @@ Entrata in vigore
 1° luglio
 1° luglio
 
+2011
+2004
+2017
+2009
+2008
+2005
 2010
 2015
 2007
@@ -1895,15 +1924,15 @@ Entrata in vigore
 2004
 
 * Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non si applica alle Isole Feröe né alla Groenlandia.
 b La Conv. si applica unicamente al Regno in Europa.
 
 Riserve e dichiarazioni
-Svizzera17
+Svizzera16
 a. dichiarazione in merito all’articolo 2:
 La Svizzera dichiara che applicherà l’articolo 2 soltanto nel caso in cui il reato sia
 commesso violando misure di sicurezza.
@@ -1918,11 +1947,7 @@ d. dichiarazione in merito all’articolo 7:
 La Svizzera dichiara che applicherà l’articolo 7 soltanto nel caso in cui il reato sia
 commesso con l’intento di procurare un indebito vantaggio a se stessi o a terzi
 oppure di arrecare un danno.
-e. dichiarazione in merito all’articolo 9 paragrafo 3:
-La Svizzera dichiara che, ai fini dell’articolo 9 paragrafo 2, considera «minori» tutti
-i soggetti di età inferiore a 16 anni.
-
-17
+16
 
 28
 
@@ -1932,6 +1957,9 @@ Cibercriminalità. Conv.
 
 0.311.43
 
+e. dichiarazione in merito all’articolo 9 paragrafo 3:
+La Svizzera dichiara che, ai fini dell’articolo 9 paragrafo 2, considera «minori» tutti
+i soggetti di età inferiore a 16 anni.
 f. riserva relativa all’articolo 9 paragrafo 4:
 La Svizzera si riserva il diritto di non applicare l’articolo 9 paragrafo 2 lettera b.
 g. riserva relativa all’articolo 14 paragrafo 3:
