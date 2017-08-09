@@ -4,731 +4,340 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Convenzione europea del 13 novembre 1987 per la protezione degli animali da compagnia"
 lang: "it"
-version: "2011-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20110927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20110927-it-pdf-a.pdf"
-format: "pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20170810/it/xml/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20170810-it-xml-6.xml"
+format: "akn"
 ---
 
 0.456
-Traduzione1
 
-Convenzione europea
-per la protezione degli animali da compagnia
-Conclusa a Strasburgo il 13 novembre 1987
-Approvata dall’Assemblea federale il 17 giugno 19932
-Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993
-Entrata in vigore per la Svizzera il 1° giugno 1994
+RU **1994** 919; FF **1992** V 778
 
-(Stato 27 settembre 2011)
+*Traduzione*
+
+Convenzione europea<br>per la protezione degli animali da compagnia
+
+Conclusa a Strasburgo il 13 novembre 1987<br>Approvata dall’Assemblea federale il 17 giugno 1993[^1] <br>Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993<br>Entrata in vigore per la Svizzera il 1° giugno 1994
+
+(Stato 10 agosto 2017)
 
 Preambolo
+
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
-considerando che l’obiettivo del Consiglio d’Europa è di conseguire una maggiore
-coesione tra i suoi membri;
-riconoscendo che l’uomo ha l’obbligo morale di rispettare tutte le creature viventi, ed
-in considerazione dei particolari vincoli esistenti tra l’uomo e gli animali da compagnia;
-considerando l’importanza degli animali da compagnia a causa del contributo che essi
-forniscono alla qualità della vita e dunque il loro valore per la società;
+
+considerando che l’obiettivo del Consiglio d’Europa è di conseguire una maggiore coesione tra i suoi membri;
+
+riconoscendo che l’uomo ha l’obbligo morale di rispettare tutte le creature viventi, ed in considerazione dei particolari vincoli esistenti tra l’uomo e gli animali da compagnia;
+
+considerando l’importanza degli animali da compagnia a causa del contributo che essi forniscono alla qualità della vita e dunque il loro valore per la società;
+
 considerando le difficoltà causate dalla grande varietà di animali tenuti dall’uomo;
-considerando i rischi inerenti ad una sovrappopolazione animale per l’igiene, la salute
-e la sicurezza dell’uomo e degli altri animali;
-considerando che il mantenimento di esemplari di fauna selvatica come animali da
-compagnia non dovrebbe essere incoraggiato;
-consapevoli delle diverse condizioni che regolano l’acquisto, il mantenimento,
-l’allevamento di tipo commerciale o non commerciale, la cessione ed il commercio di
-animali da compagnia;
+
+considerando i rischi inerenti ad una sovrappopolazione animale per l’igiene, la salute e la sicurezza dell’uomo e degli altri animali;
+
+considerando che il mantenimento di esemplari di fauna selvatica come animali da compagnia non dovrebbe essere incoraggiato;
+
+consapevoli delle diverse condizioni che regolano l’acquisto, il mantenimento, l’allevamento di tipo commerciale o non commerciale, la cessione ed il commercio di animali da compagnia;
+
 consapevoli del fatto che gli animali da compagnia non sono sempre tenuti in condizioni atte a promuovere la loro salute ed il loro benessere;
-constatando che i comportamenti nei confronti degli animali da compagnia variano
-notevolmente, talvolta per mancanza di nozioni e di consapevolezza;
-considerando che una norma fondamentale comune di comportamento e di prassi che
-porti ad una condotta responsabile da parte dei proprietari degli animali da compagnia
-sia un obiettivo non solo auspicabile ma anche realistico,
+
+constatando che i comportamenti nei confronti degli animali da compagnia variano notevolmente, talvolta per mancanza di nozioni e di consapevolezza;
+
+considerando che una norma fondamentale comune di comportamento e di prassi che porti ad una condotta responsabile da parte dei proprietari degli animali da compagnia sia un obiettivo non solo auspicabile ma anche realistico,
+
 hanno convenuto quanto segue:
 
-RU 1994 919; FF 1992 V 778
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-Art. 1 cpv. 1 lett. c del DF del 17 giu. 1993 (RU 1994 918).
+# Capitolo I Disposizioni generali
 
-1
+###### Art. 1 Definizioni
 
-0.456
+<sup>1.</sup> Per animale da compagnia si intende ogni animale tenuto, o destinato ad essere tenuto dall’uomo, in particolare presso il suo alloggio domestico, per suo diletto e compagnia.
 
-Protezione della natura e del paesaggio
+<sup>2.</sup> Per commercio di animali da compagnia si intende l’insieme di transazioni effettuate in maniera regolare per quantitativi rilevanti ed a fini di lucro, che comportano il trasferimento di proprietà di tali animali.
 
-Capitolo I
-Disposizioni generali
-Art. 1
+<sup>3.</sup> Per allevamento e custodia di animali da compagnia a fini commerciali si intendono l’allevamento e la custodia praticati principalmente a fini di lucro per quantitativi rilevanti.
 
-Definizioni
+<sup>4.</sup> Per rifugio per animali si intende un istituto a fini non di lucro nel quale gli animali da compagnia possono essere tenuti in congruo numero. Qualora la legislazione nazionale e/o le norme amministrative lo consentano, tale istituto può accogliere animali randagi.
 
-1. Per animale da compagnia si intende ogni animale tenuto, o destinato ad essere
-tenuto dall’uomo, in particolare presso il suo alloggio domestico, per suo diletto e
-compagnia.
-2. Per commercio di animali da compagnia si intende l’insieme di transazioni
-effettuate in maniera regolare per quantitativi rilevanti ed a fini di lucro, che comportano il trasferimento di proprietà di tali animali.
-3. Per allevamento e custodia di animali da compagnia a fini commerciali si intendono l’allevamento e la custodia praticati principalmente a fini di lucro per quantitativi rilevanti.
-4. Per rifugio per animali si intende un istituto a fini non di lucro nel quale gli animali
-da compagnia possono essere tenuti in congruo numero. Qualora la legislazione
-nazionale e/o le norme amministrative lo consentano, tale istituto può accogliere
-animali randagi.
-5. Per animale randagio si intende ogni animale da compagnia senza alloggio domestico o che si trova all’esterno dei limiti dell’alloggio domestico del suo proprietario o
-custode e che non è sotto il controllo o la diretta sorveglianza di alcun proprietario o
-custode.
-6. Per autorità competente, si intende l’autorità designata dallo Stato membro.
-Art. 2
+<sup>5.</sup> Per animale randagio si intende ogni animale da compagnia senza alloggio domestico o che si trova all’esterno dei limiti dell’alloggio domestico del suo proprietario o custode e che non è sotto il controllo o la diretta sorveglianza di alcun proprietario o custode.
 
-Settore di applicazione e attuazione
+<sup>6.</sup> Per autorità competente, si intende l’autorità designata dallo Stato membro.
 
-1. Ciascuna Parte si impegna a prendere i necessari provvedimenti per conferire
-effetto alle disposizioni della presente Convenzione per quanto riguarda:
-a)
+###### Art. 2 Settore di applicazione e attuazione
 
-gli animali da compagnia tenuti da una persona fisica o morale in qualsiasi
-alloggio domestico, o istituto per il commercio, l’allevamento e la custodia a
-fini commerciali di tali animali, nonché in ogni rifugio per animali;
+<sup>1.</sup>
 
-b)
+Ciascuna Parte si impegna a prendere i necessari provvedimenti per conferire effetto alle disposizioni della presente Convenzione per quanto riguarda:
 
-se del caso, gli animali randagi.
+- a) gli animali da compagnia tenuti da una persona fisica o morale in qualsiasi alloggio domestico, o istituto per il commercio, l’allevamento e la custodia a fini commerciali di tali animali, nonché in ogni rifugio per animali;
+- b) se del caso, gli animali randagi.
 
-2. Nessuna disposizione della presente Convenzione è intesa a pregiudicare l’attuazione di altri strumenti per la protezione degli animali o per la preservazione delle
-specie selvatiche in pericolo.
-3. Nessuna disposizione della presente Convenzione è intesa a pregiudicare la facoltà
-delle Parti di adottare norme più rigorose al fine di assicurare la protezione degli
-animali da compagnia o l’applicazione delle seguenti disposizioni a categorie di
-animali che non sono espressamente citate nel presente strumento.
+<sup>2.</sup> Nessuna disposizione della presente Convenzione è intesa a pregiudicare l’attuazione di altri strumenti per la protezione degli animali o per la preservazione delle specie selvatiche in pericolo.
 
-2
+<sup>3.</sup> Nessuna disposizione della presente Convenzione è intesa a pregiudicare la facoltà delle Parti di adottare norme più rigorose al fine di assicurare la protezione degli animali da compagnia o l’applicazione delle seguenti disposizioni a categorie di animali che non sono espressamente citate nel presente strumento.
 
-Protezione degli animali da compagnia – Conv. europea
+# Capitolo II Principi per il mantenimento degli animali da compagnia
 
-0.456
+###### Art. 3 Principi fondamentali per il benessere degli animali
 
-Capitolo Il
-Principi per il mantenimento degli animali da compagnia
-Art. 3
+<sup>1.</sup> Nessuno causerà inutilmente dolori, sofferenze o angosce ad un animale da compagnia.
 
-Principi fondamentali per il benessere degli animali
+<sup>2.</sup> Nessuno deve abbandonare un animale da compagnia.
 
-1. Nessuno causerà inutilmente dolori, sofferenze o angosce ad un animale da compagnia.
-2. Nessuno deve abbandonare un animale da compagnia.
-Art. 4
+###### Art. 4 Mantenimento
 
-Mantenimento
+<sup>1.</sup> Ogni persona che tenga un animale da compagnia o che abbia accettato di occuparsene sarà responsabile della sua salute e del suo benessere.
 
-1. Ogni persona che tenga un animale da compagnia o che abbia accettato di occuparsene sarà responsabile della sua salute e del suo benessere.
-2. Ogni persona che tenga un animale da compagnia o se ne occupi, deve provvedere
-alla sua installazione e fornirgli cure ed attenzione, tenendo conto dei suoi bisogni
-etologici secondo la sua specie e la sua razza ed in particolare:
-a)
+<sup>2.</sup>
 
-rifornirlo in quantità sufficiente di cibo e di acqua di sua convenienza;
+Ogni persona che tenga un animale da compagnia o se ne occupi, deve provvedere alla sua installazione e fornirgli cure ed attenzione, tenendo conto dei suoi bisogni etologici secondo la sua specie e la sua razza ed in particolare:
 
-b)
+- a) rifornirlo in quantità sufficiente di cibo e di acqua di sua convenienza;
+- b) procurargli adeguate possibilità di esercizio;
+- c) prendere tutti i ragionevoli provvedimenti per impedire che fugga.
 
-procurargli adeguate possibilità di esercizio;
+<sup>3.</sup>
 
-c)
+Un animale non deve essere tenuto come animale da compagnia se:
 
-prendere tutti i ragionevoli provvedimenti per impedire che fugga.
+- a) le condizioni di cui al paragrafo 2 di cui sopra non sono soddisfatte, oppure
+- b) benché tali condizioni siano soddisfatte, l’animale non può adattarsi alla cattività.
 
-3. Un animale non deve essere tenuto come animale da compagnia se:
-a)
+###### Art. 5 Riproduzione
 
-le condizioni di cui al paragrafo 2 di cui sopra non sono soddisfatte, oppure
+Qualsiasi persona la quale selezioni un animale da compagnia per riproduzione, è tenuta a tener conto delle caratteristiche anatomiche, fisiologiche e comportamentali che sono di natura tale da mettere a repentaglio la salute ed il benessere della progenitura o dell’animale femmina.
 
-b)
+###### Art. 6 Limiti di età per l’acquisto
 
-benché tali condizioni siano soddisfatte, l’animale non può adattarsi alla
-cattività.
+Nessun animale da compagnia deve essere venduto ai minori di 16 anni senza il consenso esplicito dei genitori o di altre persone che esercitano la responsabilità parentale.
 
-Art. 5
+###### Art. 7 Addestramento
 
-Riproduzione
+Nessun animale da compagnia deve essere addestrato con metodi che possono danneggiare la sua salute ed il suo benessere, in particolare costringendo l’animale ad oltrepassare le sue capacità o forza naturale, o utilizzando mezzi artificiali che causano ferite o dolori, sofferenze ed angosce inutili.
 
-Qualsiasi persona la quale selezioni un animale da compagnia per riproduzione, è
-tenuta a tener conto delle caratteristiche anatomiche, fisiologiche e comportamentali
-che sono di natura tale da mettere a repentaglio la salute ed il benessere della progenitura o dell’animale femmina.
-Art. 6
+###### Art. 8 Commercio, allevamento e custodia a fini commerciali, rifugi per animali
 
-Limiti di età per l’acquisto
+<sup>1.</sup> Qualsiasi persona la quale, all’atto dell’entrata in vigore della Convenzione, pratichi il commercio o l’allevamento o la custodia di animali da compagnia a fini commerciali, o gestisca un rifugio per animali deve dichiararlo all’Autorità competente entro un termine adeguato che sarà stabilito da ciascuna Parte.
 
-Nessun animale da compagnia deve essere venduto ai minori di 16 anni senza il
-consenso esplicito dei genitori o di altre persone che esercitano la responsabilità
-parentale.
-Art. 7
+Qualsiasi persona la quale intenda praticare una delle predette attività deve farne dichiarazione all’Autorità competente.
 
-Addestramento
+<sup>2.</sup>
 
-Nessun animale da compagnia deve essere addestrato con metodi che possono danneggiare la sua salute ed il suo benessere, in particolare costringendo l’animale ad
-oltrepassare le sue capacità o forza naturale, o utilizzando mezzi artificiali che
-causano ferite o dolori, sofferenze ed angosce inutili.
+Questa dichiarazione deve indicare:
 
-3
+- a) le specie di animali da compagnia in oggetto o che saranno in oggetto;
+- b) la persona responsabile e le sue nozioni in materia;
+- c) una descrizione dei locali ed attrezzature che sono o saranno utilizzati.
 
-0.456
-Art. 8
+<sup>3.</sup>
 
-Protezione della natura e del paesaggio
+Le attività di cui sopra possono essere esercitate solamente se:
 
-Commercio, allevamento e custodia a fini commerciali,
-rifugi per animali
+- a) la persona responsabile è in possesso delle nozioni e della capacità necessarie all’esercizio di tale attività, avendo sia una formazione professionale, sia un’esperienza sufficiente per quanto riguarda gli animali da compagnia;
+- b) i locali e le attrezzature utilizzate per l’attività soddisfano ai requisiti di cui all’articolo 4.
 
-1. Qualsiasi persona la quale, all’atto dell’entrata in vigore della Convenzione,
-pratichi il commercio o l’allevamento o la custodia di animali da compagnia a fini
-commerciali, o gestisca un rifugio per animali deve dichiararlo all’Autorità competente entro un termine adeguato che sarà stabilito da ciascuna Parte.
-Qualsiasi persona la quale intenda praticare una delle predette attività deve farne
-dichiarazione all’Autorità competente.
-2. Questa dichiarazione deve indicare:
-a)
+<sup>4.</sup> L’Autorità competente stabilisce, in base alla dichiarazione effettuata in conformità con le disposizioni del paragrafo 1, se le condizioni di cui al paragrafo 3 sono soddisfatte o meno. Qualora non fossero sufficientemente soddisfatte, l’Autorità competente raccomanda provvedimenti e vieta l’inizio o il proseguimento dell’attività se ciò è necessario ai fini della protezione degli animali.
 
-le specie di animali da compagnia in oggetto o che saranno in oggetto;
+<sup>5.</sup> L’Autorità competente deve, conformemente con la legislazione nazionale, controllare se le summenzionate condizioni sono soddisfatte o meno.
 
-b)
+###### Art. 9 Pubblicità, spettacoli, esposizioni, competizioni e manifestazioni analoghe
 
-la persona responsabile e le sue nozioni in materia;
+<sup>1.</sup>
 
-c)
+Gli animali da compagnia non possono essere utilizzati per pubblicità, spettacoli, esposizioni, competizioni o manifestazione analoghe a meno che:
 
-una descrizione dei locali ed attrezzature che sono o saranno utilizzati.
+- a) l’organizzatore non abbia provveduto a creare le condizioni necessarie per un trattamento di tali animali che sia conforme con i requisiti dell’articolo 4 paragrafo 2 e che
+- b) la loro salute ed il loro benessere non siano messi a repentaglio.
 
-3. Le attività di cui sopra possono essere esercitate solamente se:
-a)
+<sup>2.</sup>
 
-la persona responsabile è in possesso delle nozioni e della capacità necessarie
-all’esercizio di tale attività, avendo sia una formazione professionale, sia
-un’esperienza sufficiente per quanto riguarda gli animali da compagnia;
+Nessuna sostanza deve essere somministrata ad un animale da compagnia, nessun trattamento deve essergli applicato, né alcun procedimento utilizzato per elevare o diminuire il livello naturale delle sue prestazioni:
 
-b)
+- a) nel corso di competizioni;
+- b) in qualsiasi altro momento, qualora ciò possa mettere a repentaglio la salute ed il benessere dell’animale.
 
-i locali e le attrezzature utilizzate per l’attività soddisfano ai requisiti di cui
-all’articolo 4.
+###### Art. 10 Interventi chirurgici
 
-4. L’Autorità competente stabilisce, in base alla dichiarazione effettuata in conformità con le disposizioni del paragrafo 1, se le condizioni di cui al paragrafo 3 sono
-soddisfatte o meno. Qualora non fossero sufficientemente soddisfatte, l’Autorità
-competente raccomanda provvedimenti e vieta l’inizio o il proseguimento dell’attività
-se ciò è necessario ai fini della protezione degli animali.
-5. L’Autorità competente deve, conformemente con la legislazione nazionale,
-controllare se le summenzionate condizioni sono soddisfatte o meno.
-Art. 9
+<sup>1.</sup>
 
-Pubblicità, spettacoli, esposizioni, competizioni e manifestazioni
-analoghe
+Gli interventi chirurgici destinati a modificare l’aspetto di un animale da compagnia, o finalizzati ad altri scopi non curativi debbono essere vietati, in particolare:
 
-1. Gli animali da compagnia non possono essere utilizzati per pubblicità, spettacoli,
-esposizioni, competizioni o manifestazione analoghe a meno che:
-a)
+- a) il taglio della coda;
+- b) il taglio delle orecchie;
+- c) la recisione delle corde vocali;
+- d) l’esportazione delle unghie e dei denti.
 
-l’organizzatore non abbia provveduto a creare le condizioni necessarie per un
-trattamento di tali animali che sia conforme con i requisiti dell’articolo 4
-paragrafo 2 e che
+<sup>2.</sup>
 
-b)
+Saranno autorizzate eccezioni a tale divieto solamente:
 
-la loro salute ed il loro benessere non siano messi a repentaglio.
+- a) se un veterinario considera un intervento non curativo necessario sia per ragioni di medicina veterinaria, sia nell’interesse di un determinato animale;
+- b) per impedire la riproduzione.
+- 3. a) gli interventi nel corso dei quali l’animale proverà o sarà suscettibile di provare forti dolori debbono essere effettuati solamente in anestesia e da un veterinario o sotto il suo controllo;
+- b) gli interventi che non richiedono anestesia possono essere praticati da una persona competente in conformità con la legislazione nazionale.
 
-2. Nessuna sostanza deve essere somministrata ad un animale da compagnia, nessun
-trattamento deve essergli applicato, né alcun procedimento utilizzato per elevare o
-diminuire il livello naturale delle sue prestazioni:
+###### Art. 11 Uccisione
 
-4
+<sup>1.</sup>
 
-a)
+Solo un veterinario o altra persona competente deve procedere all’uccisione di un animale da compagnia, tranne che in casi di urgenza per porre fine alle sofferenze di un animale e qualora non si possa ottenere rapidamente l’assistenza di un veterinario o di altra persona competente, o in ogni altro caso di emergenza configurato dalla legislazione nazionale. Ogni uccisione deve essere effettuata con il minimo di sofferenze fisiche e morali in considerazione delle circostanze. Il metodo prescelto, tranne che in casi di urgenza, deve:
 
-nel corso di competizioni;
+- a) sia indurre una perdita di coscienza immediata e successivamente la morte;
+- b) sia iniziare con la somministrazione di un’anestesia generale profonda seguita da un procedimento che arrechi la morte in maniera certa.
 
-b)
+La persona responsabile dell’uccisione deve accertarsi della morte dell’animale prima di eliminarne la spoglia.
 
-in qualsiasi altro momento, qualora ciò possa mettere a repentaglio la salute
-ed il benessere dell’animale.
+<sup>2.</sup>
 
-Protezione degli animali da compagnia – Conv. europea
+Debbono essere vietati i seguenti metodi sacrificali:
 
-Art. 10
+- a) l’annegamento ed altri sistemi di asfissia, se non producono gli effetti di cui al paragrafo 1, comma b;
+- b) l’utilizzazione di qualsiasi veleno o droga di cui non sia possibile controllare il dosaggio e l’applicazione in modo da ottenere gli effetti di cui al paragrafo 1;
+- c) l’elettrocuzione a meno che non sia preceduta da un’immediata perdita di coscienza.
 
-0.456
+# Capitolo III Misure complementari per gli animali randagi
 
-Interventi chirurgici
+###### Art. 12 Riduzione del numero di animali randagi
 
-1. Gli interventi chirurgici destinati a modificare l’aspetto di un animale da compagnia, o finalizzati ad altri scopi non curativi debbono essere vietati, in particolare:
-a)
+Quando una Parte ritiene che il numero di animali randagi rappresenta un problema per detta Parte, essa deve adottare le misure legislative e/o amministrative necessarie a ridurre tale numero con metodi che non causino dolori, sofferenze o angosce che potrebbero essere evitate.
 
-il taglio della coda;
+- a)
+  Tali misure debbono comportare che:
+  - i) se questi animali debbono essere catturati, ciò sia fatto con il minimo di sofferenze fisiche e morali tenendo conto della natura dell’animale;
+  - ii) nel caso che gli animali catturati siano tenuti o uccisi, ciò sia fatto in conformità con i principi stabiliti dalla presente Convenzione.
+- b)
+  Le Parti si impegnano a prendere in considerazione:
+  - i) l’identificazione permanente di cani e gatti con mezzi adeguati che causino solo dolori, sofferenze o angosce di poco conto o passeggere, come il tatuaggio abbinato alla registrazione del numero e dei nominativi ed indirizzi dei proprietari;
+  - ii) di ridurre la riproduzione non pianificata dei cani e dei gatti col promuovere la loro sterilizzazione;
+  - iii) di incoraggiare le persone che rinvengono un cane o un gatto randagio, a segnalarlo all’Autorità competente.
 
-b)
+###### Art. 13 Eccezioni per quanto concerne la cattura, il mantenimento e l’uccisione
 
-il taglio delle orecchie;
+Le eccezioni ai principi stabiliti nella presente Convenzione relative alla cattura, al mantenimento ed all’uccisione degli animali randagi saranno accolte solo se sono inevitabili nell’ambito dei programmi governativi di controllo delle malattie.
 
-c)
+# Capitolo IV Informazione ed istruzione
 
-la recisione delle corde vocali;
+###### Art. 14 Programmi di informazione e di istruzione
 
-d)
+Le Parti si impegnano a promuovere lo sviluppo di programmi d’informazione e di istruzione al fine di incoraggiare tra le organizzazioni e gli individui interessati al mantenimento, all’allevamento, all’addestramento, al commercio ed alla custodia di animali da compagnia, la consapevolezza e la conoscenza delle disposizioni e dei principi della presente Convenzione. In tali programmi, dovrà in particolar modo essere richiamata l’attenzione sui seguenti punti:
 
-l’esportazione delle unghie e dei denti.
+- a) l’addestramento di animali da compagnia a fini commerciali o di competizione, da effettuarsi da parte di persone con nozioni e competenze specifiche;
+- b)
+  la necessità di scoraggiare:
+  - i) il dono di animali da compagnia ai minori di 16 anni senza l’espresso consenso dei loro genitori o di altre persone che esercitano la responsabilità parentale;
+  - ii) il dono di animali da compagnia come premio, ricompensa, o omaggio;
+  - iii) la procreazione non pianificata di animali da compagnia;
+- c) le eventuali conseguenze negative per la salute ed il benessere degli animali selvatici, del loro acquisto o inserimento come animali da compagnia;
+- d) i rischi derivanti dall’acquisto irresponsabile di animali da compagnia che porta ad un aumento del numero degli animali non voluti ed abbandonati.
 
-2. Saranno autorizzate eccezioni a tale divieto solamente:
-a)
+# Capitolo V Consultazioni multilaterali
 
-se un veterinario considera un intervento non curativo necessario sia per
-ragioni di medicina veterinaria, sia nell’interesse di un determinato animale;
+###### Art. 15 Consultazioni multilaterali
 
-b)
+<sup>1.</sup> Le Parti procedono, entro un termine di cinque anni dall’entrata in vigore della Convenzione e successivamente ogni cinque anni, ed in ogni caso tutte le volte che una maggioranza dei rappresentanti delle Parti ne faccia richiesta, a consultazioni multilaterali in seno al Consiglio d’Europa al fine di esaminare l’attuazione della Convenzione nonché l’opportunità di una revisione o estensione di alcune sue disposizioni. Tali consultazioni si svolgeranno nel corso di riunioni convocate dal Segretario Generale del Consiglio d’Europa.
 
-per impedire la riproduzione.
+<sup>2.</sup> Ogni Parte ha diritto a nominare un rappresentante che partecipi a tali consultazioni. Ogni Stato membro del Consiglio d’Europa che non è Parte alla Convenzione ha diritto a farsi rappresentare a tali consultazioni da un osservatore.
 
-3. a)
+<sup>3.</sup> Dopo ogni consultazione, le Parti sottopongono al Comitato dei Ministri del Consiglio d’Europa un rapporto sulla consultazione ed il funzionamento della Convenzione, includendovi, se lo ritengono necessario, proposte intese a recare emendamento agli articoli da 15 a 23 della Convenzione.
 
-gli interventi nel corso dei quali l’animale proverà o sarà suscettibile di provare forti dolori debbono essere effettuati solamente in anestesia e da un
-veterinario o sotto il suo controllo;
+<sup>4.</sup> Fatte salve le disposizioni della presente Convenzione, le Parti stabiliscono il regolamento interno delle consultazioni.
 
-b)
+# Capitolo VI Emendamenti
 
-gli interventi che non richiedono anestesia possono essere praticati da una
-persona competente in conformità con la legislazione nazionale.
+###### Art. 16 Emendamenti
 
-Art. 11
+<sup>1.</sup> Ogni emendamento agli articoli da 1 a 14, proposto da una Parte o dal Comitato di Ministri, sarà comunicato al Segretario Generale del Consiglio d’Europa che provvederà a trasmetterlo agli Stati membri del Consiglio d’Europa, ad ogni Parte, e ad ogni Stato invitato ad aderire alla Convenzione in conformità con le disposizioni dell’articolo 19.
 
-Uccisione
+<sup>2.</sup> Ogni emendamento proposto in conformità con le disposizioni del paragrafo precedente, è esaminato, almeno due mesi dopo la data della sua comunicazione da parte del Segretario Generale, nel corso di una consultazione multilaterale nella quale l’emendamento può essere approvato da una maggioranza di due terzi delle Parti. Il testo approvato è comunicato alle Parti.
 
-1. Solo un veterinario o altra persona competente deve procedere all’uccisione di un
-animale da compagnia, tranne che in casi di urgenza per porre fine alle sofferenze di
-un animale e qualora non si possa ottenere rapidamente l’assistenza di un veterinario o
-di altra persona competente, o in ogni altro caso di emergenza configurato dalla
-legislazione nazionale. Ogni uccisione deve essere effettuata con il minimo di sofferenze fisiche e morali in considerazione delle circostanze. Il metodo prescelto, tranne
-che in casi di urgenza, deve:
-a)
+<sup>3.</sup> Ogni emendamento entra in vigore alla scadenza di un periodo di dodici mesi dopo la sua approvazione in occasione di una consultazione multilaterale, a meno che una delle Parti non abbia notificato obiezioni.
 
-sia indurre una perdita di coscienza immediata e successivamente la morte;
+# Capitolo VII Disposizioni finali
 
-b)
+###### Art. 17 Firma, ratifica, accettazione, approvazione
 
-sia iniziare con la somministrazione di un’anestesia generale profonda seguita
-da un procedimento che arrechi la morte in maniera certa.
+La presente Convenzione è aperta alla firma degli Stati membri del Consiglio d’Europa. Essa sarà sottoposta a ratifica, accettazione o approvazione. Gli strumenti di ratifica, di accettazione o di approvazione saranno depositati presso il Segretario Generale del Consiglio d’Europa.
 
-La persona responsabile dell’uccisione deve accertarsi della morte dell’animale prima
-di eliminarne la spoglia.
-2. Debbono essere vietati i seguenti metodi sacrificali:
-a)
+###### Art. 18 Entrata in vigore
 
-l’annegamento ed altri sistemi di asfissia, se non producono gli effetti di cui al
-paragrafo 1, comma b;
+<sup>1.</sup> La presente Convenzione entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data in cui quattro Stati membri del Consiglio d’Europa abbiano espresso il loro consenso ad essere vincolati dalla Convenzione, in conformità con il disposto dell’articolo 17.
 
-b)
+<sup>2.</sup> La Convenzione entrerà in vigore, per ogni Stato membro che esprima successivamente il suo consenso ad essere vincolato dalla Convenzione il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito dello strumento di ratifica, di accettazione o di approvazione.
 
-l’utilizzazione di qualsiasi veleno o droga di cui non sia possibile controllare il
-dosaggio e l’applicazione in modo da ottenere gli effetti di cui al paragrafo 1;
+###### Art. 19 Adesione di Stati non membri
 
-c)
+<sup>1.</sup> Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio d’Europa ad aderire alla presente Convenzione, mediante decisione presa a maggioranza secondo l’articolo 20 lettera d) dello Statuto del 5 maggio 1949[^2] del Consiglio d’Europa ed all’unanimità dai rappresentanti degli Stati contraenti abilitati a partecipare al Comitato dei Ministri.
 
-l’elettrocuzione a meno che non sia preceduta da un’immediata perdita di
-coscienza.
+<sup>2.</sup> La Convenzione entrerà in vigore, per ogni Stato membro, il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito dello strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
 
-5
+###### Art. 20 Clausola territoriale
 
-0.456
+<sup>1.</sup> Ogni Stato può, all’atto della firma o del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, indicare il territorio o i territori ai quali si applicherà la presente Convenzione.
 
-Protezione della natura e del paesaggio
+<sup>2.</sup> Ogni Parte può in qualsiasi momento successivo, tramite dichiarazione rivolta al Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente Convenzione ad ogni altro territorio indicato nella dichiarazione. La Convenzione entrerà in vigore nei confronti di detto territorio il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data di ricezione della dichiarazione da parte del Segretario Generale.
 
-Capitolo III
-Misure complementari per gli animali randagi
-Art. 12
+<sup>3.</sup> Ogni dichiarazione fatta ai sensi dei due paragrafi precedenti potrà essere ritirata, per quanto concerne ogni territorio indicato nella predetta dichiarazione, mediante notifica inviata al Segretario Generale. Il ritiro avrà effetto il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 
-Riduzione del numero di animali randagi
+###### Art. 21 Riserve
 
-Quando una Parte ritiene che il numero di animali randagi rappresenta un problema
-per detta Parte, essa deve adottare le misure legislative e/o amministrative necessarie a
-ridurre tale numero con metodi che non causino dolori, sofferenze o angosce che
-potrebbero essere evitate.
-a)
+<sup>1.</sup> Ogni Stato può, all’atto della firma o del deposito del proprio strumento di ratifica, di accettazione, di approvazione o di adesione, dichiarare di avvalersi di una o più riserve riguardo all’articolo 6 ed al comma a del paragrafo 1 dell’articolo 10. Nessun’altra riserva può essere fatta.
 
-Tali misure debbono comportare che:
-i) se questi animali debbono essere catturati, ciò sia fatto con il minimo di
-sofferenze fisiche e morali tenendo conto della natura dell’animale;
-ii) nel caso che gli animali catturati siano tenuti o uccisi, ciò sia fatto in
-conformità con i principi stabiliti dalla presente Convenzione.
+<sup>2.</sup> Ogni Parte che abbia formulato una riserva ai sensi del paragrafo precedente può ritirarla interamente o in parte inviando una notifica al Segretario Generale del Consiglio d’Europa. Il ritiro avrà effetto alla data di ricezione della notifica da parte del Segretario Generale.
 
-b)
+<sup>3.</sup> La Parte che ha formulato una riserva nei riguardi di una disposizione della presente Convenzione non può richiedere l’applicazione di tale disposizione ad un’altra Parte; tuttavia essa può, se la riserva è parziale o condizionale, domandare l’applicazione di tale disposizione nella misura in cui essa stessa l’ha accettata.
 
-Le Parti si impegnano a prendere in considerazione:
-i) l’identificazione permanente di cani e gatti con mezzi adeguati che causino solo dolori, sofferenze o angosce di poco conto o passeggere, come
-il tatuaggio abbinato alla registrazione del numero e dei nominativi ed
-indirizzi dei proprietari;
-ii) di ridurre la riproduzione non pianificata dei cani e dei gatti col promuovere la loro sterilizzazione;
-iii) di incoraggiare le persone che rinvengono un cane o un gatto randagio, a
-segnalarlo all’Autorità competente.
+###### Art. 22 Denuncia
 
-Art. 13
+<sup>1.</sup> Ogni Parte può, in ogni tempo, denunciare la presente Convenzione inviando una notifica al Segretario Generale del Consiglio d’Europa.
 
-Eccezioni per quanto concerne la cattura, il mantenimento
-e l’uccisione
+<sup>2.</sup> La denuncia avrà effetto il primo giorno del mese successivo alla scadenza di un periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 
-Le eccezioni ai principi stabiliti nella presente Convenzione relative alla cattura, al
-mantenimento ed all’uccisione degli animali randagi saranno accolte solo se sono
-inevitabili nell’ambito dei programmi governativi di controllo delle malattie.
+###### Art. 23 Notifiche
 
-Capitolo IV
-Informazione ed istruzione
-Art. 14
+Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio e ad ogni Stato che abbia aderito alla presente Convenzione o sia stato invitato a farlo:
 
-Programmi di informazione e di istruzione
+- a) ogni firma;
+- b) il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di adesione;
+- c) ogni data di entrata in vigore della presente Convenzione conformemente con gli articoli 18, 19, 20 della stessa Convenzione;
+- d) ogni altro atto, notifica o comunicazione relativa alla presente Convenzione.
 
-Le Parti si impegnano a promuovere lo sviluppo di programmi d’informazione e di
-istruzione al fine di incoraggiare tra le organizzazioni e gli individui interessati al
-mantenimento, all’allevamento, all’addestramento, al commercio ed alla custodia di
-animali da compagnia, la consapevolezza e la conoscenza delle disposizioni e dei
-principi della presente Convenzione. In tali programmi, dovrà in particolar modo
-essere richiamata l’attenzione sui seguenti punti:
-a)
+*In fede di che* i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la presente Convenzione.
 
-6
+Fatto a Strasburgo il 13 novembre 1987 in francese ed in inglese, i due testi facenti ugualmente fede, in un unico esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmetterà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa e ad ogni Stato invitato ad aderire alla presente Convenzione.
 
-l’addestramento di animali da compagnia a fini commerciali o di competizione, da effettuarsi da parte di persone con nozioni e competenze specifiche;
-
-Protezione degli animali da compagnia – Conv. europea
-
-0.456
-
-b)
-
-la necessità di scoraggiare:
-i) il dono di animali da compagnia ai minori di 16 anni senza l’espresso
-consenso dei loro genitori o di altre persone che esercitano la responsabilità parentale;
-ii) il dono di animali da compagnia come premio, ricompensa, o omaggio;
-iii) la procreazione non pianificata di animali da compagnia;
-
-c)
-
-le eventuali conseguenze negative per la salute ed il benessere degli animali
-selvatici, del loro acquisto o inserimento come animali da compagnia;
-
-d)
-
-i rischi derivanti dall’acquisto irresponsabile di animali da compagnia che
-porta ad un aumento del numero degli animali non voluti ed abbandonati.
-
-Capitolo V
-Consultazioni multilaterali
-Art. 15
-
-Consultazioni multilaterali
-
-1. Le Parti procedono, entro un termine di cinque anni dall’entrata in vigore della
-Convenzione e successivamente ogni cinque anni, ed in ogni caso tutte le volte che
-una maggioranza dei rappresentanti delle Parti ne faccia richiesta, a consultazioni
-multilaterali in seno al Consiglio d’Europa al fine di esaminare l’attuazione della
-Convenzione nonché l’opportunità di una revisione o estensione di alcune sue disposizioni. Tali consultazioni si svolgeranno nel corso di riunioni convocate dal
-Segretario Generale del Consiglio d’Europa.
-2. Ogni Parte ha diritto a nominare un rappresentante che partecipi a tali consultazioni. Ogni Stato membro del Consiglio d’Europa che non è Parte alla Convenzione
-ha diritto a farsi rappresentare a tali consultazioni da un osservatore.
-3. Dopo ogni consultazione, le Parti sottopongono al Comitato dei Ministri del
-Consiglio d’Europa un rapporto sulla consultazione ed il funzionamento della
-Convenzione, includendovi, se lo ritengono necessario, proposte intese a recare emendamento agli articoli da 15 a 23 della Convenzione.
-4. Fatte salve le disposizioni della presente Convenzione, le Parti stabiliscono il
-regolamento interno delle consultazioni.
-
-Capitolo VI
-Emendamenti
-Art. 16
-
-Emendamenti
-
-1. Ogni emendamento agli articoli da 1 a 14, proposto da una Parte o dal Comitato di
-Ministri, sarà comunicato al Segretario Generale del Consiglio d’Europa che provvederà a trasmetterlo agli Stati membri del Consiglio d’Europa, ad ogni Parte, e ad
-ogni Stato invitato ad aderire alla Convenzione in conformità con le disposizioni
-dell’articolo 19.
-7
-
-0.456
-
-Protezione della natura e del paesaggio
-
-2. Ogni emendamento proposto in conformità con le disposizioni del paragrafo
-precedente, è esaminato, almeno due mesi dopo la data della sua comunicazione da
-parte del Segretario Generale, nel corso di una consultazione multilaterale nella quale
-l’emendamento può essere approvato da una maggioranza di due terzi delle Parti. Il
-testo approvato è comunicato alle Parti.
-3. Ogni emendamento entra in vigore alla scadenza di un periodo di dodici mesi dopo
-la sua approvazione in occasione di una consultazione multilaterale, a meno che una
-delle Parti non abbia notificato obiezioni.
-
-Capitolo VII
-Disposizioni finali
-Art. 17
-
-Firma, ratifica, accettazione, approvazione
-
-La presente Convenzione è aperta alla firma degli Stati membri del Consiglio
-d’Europa. Essa sarà sottoposta a ratifica, accettazione o approvazione. Gli strumenti
-di ratifica, di accettazione o di approvazione saranno depositati presso il Segretario
-Generale del Consiglio d’Europa.
-Art. 18
-
-Entrata in vigore
-
-1. La presente Convenzione entrerà in vigore il primo giorno del mese successivo alla
-scadenza di un periodo di sei mesi dopo la data in cui quattro Stati membri del
-Consiglio d’Europa abbiano espresso il loro consenso ad essere vincolati dalla Convenzione, in conformità con il disposto dell’articolo 17.
-2. La Convenzione entrerà in vigore, per ogni Stato membro che esprima successivamente il suo consenso ad essere vincolato dalla Convenzione il primo giorno del
-mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito dello
-strumento di ratifica, di accettazione o di approvazione.
-Art. 19
-
-Adesione di Stati non membri
-
-1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del
-Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio d’Europa ad
-aderire alla presente Convenzione, mediante decisione presa a maggioranza secondo
-l’articolo 20 lettera d) dello Statuto del 5 maggio 19493 del Consiglio d’Europa ed
-all’unanimità dai rappresentanti degli Stati contraenti abilitati a partecipare al Comitato dei Ministri.
-2. La Convenzione entrerà in vigore, per ogni Stato membro, il primo giorno del
-mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito dello
-strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
-
-3
-
-8
-
-RS 0.192.030
-
-Protezione degli animali da compagnia – Conv. europea
-
-Art. 20
-
-0.456
-
-Clausola territoriale
-
-1. Ogni Stato può, all’atto della firma o del deposito del proprio strumento di ratifica,
-di accettazione, di approvazione o di adesione, indicare il territorio o i territori ai quali
-si applicherà la presente Convenzione.
-2. Ogni Parte può in qualsiasi momento successivo, tramite dichiarazione rivolta al
-Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente
-Convenzione ad ogni altro territorio indicato nella dichiarazione. La Convenzione
-entrerà in vigore nei confronti di detto territorio il primo giorno del mese successivo
-alla scadenza di un periodo di sei mesi dopo la data di ricezione della dichiarazione da
-parte del Segretario Generale.
-3. Ogni dichiarazione fatta ai sensi dei due paragrafi precedenti potrà essere ritirata,
-per quanto concerne ogni territorio indicato nella predetta dichiarazione, mediante
-notifica inviata al Segretario Generale. Il ritiro avrà effetto il primo giorno del mese
-successivo alla scadenza di un periodo di sei mesi dopo la data di ricezione della
-notifica da parte del Segretario Generale.
-Art. 21
-
-Riserve
-
-1. Ogni Stato può, all’atto della firma o del deposito del proprio strumento di ratifica,
-di accettazione, di approvazione o di adesione, dichiarare di avvalersi di una o più
-riserve riguardo all’articolo 6 ed al comma a del paragrafo 1 dell’articolo 10.
-Nessun’altra riserva può essere fatta.
-2. Ogni Parte che abbia formulato una riserva ai sensi del paragrafo precedente può
-ritirarla interamente o in parte inviando una notifica al Segretario Generale del Consiglio d’Europa. Il ritiro avrà effetto alla data di ricezione della notifica da parte del
-Segretario Generale.
-3. La Parte che ha formulato una riserva nei riguardi di una disposizione della presente Convenzione non può richiedere l’applicazione di tale disposizione ad un’altra
-Parte; tuttavia essa può, se la riserva è parziale o condizionale, domandare l’applicazione di tale disposizione nella misura in cui essa stessa l’ha accettata.
-Art. 22
-
-Denuncia
-
-1. Ogni Parte può, in ogni tempo, denunciare la presente Convenzione inviando una
-notifica al Segretario Generale del Consiglio d’Europa.
-2. La denuncia avrà effetto il primo giorno del mese successivo alla scadenza di un
-periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario
-Generale.
-Art. 23
-
-Notifiche
-
-Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio e ad ogni Stato che abbia aderito alla presente Convenzione o sia stato invitato a
-farlo:
-
-9
-
-0.456
-
-Protezione della natura e del paesaggio
-
-a)
-
-ogni firma;
-
-b)
-
-il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di
-adesione;
-
-c)
-
-ogni data di entrata in vigore della presente Convenzione conformemente con
-gli articoli 18, 19, 20 della stessa Convenzione;
-
-d)
-
-ogni altro atto, notifica o comunicazione relativa alla presente Convenzione.
-
-In fede di che i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la presente
-Convenzione.
-Fatto a Strasburgo il 13 novembre 1987 in francese ed in inglese, i due testi facenti
-ugualmente fede, in un unico esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmetterà copia
-certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa e ad ogni
-Stato invitato ad aderire alla presente Convenzione.
 (Seguono le firme)
 
-10
+Campo d’applicazione il 10 agosto 2017
 
-0.456
+| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+|---|---|---|---|---|
+| Austria | 10 agosto | 1999 | 1° marzo | 2000 |
+| Azerbaigian<sup>*</sup> | 19 ottobre | 2007 | 1° maggio | 2008 |
+| Belgio | 20 dicembre | 1991 | 1° luglio | 1992 |
+| Bulgaria | 20 luglio | 2004 | 1° febbraio | 2005 |
+| Cipro | 9 dicembre | 1993 | 1° luglio | 1994 |
+| Danimarca<sup>*</sup><sup>a</sup> | 20 ottobre | 1992 | 1° maggio | 1993 |
+| Finlandia | 2 dicembre | 1991 | 1° luglio | 1992 |
+| Francia<sup>*</sup> <sup>b</sup> | 3 ottobre | 2003 | 1° maggio | 2004 |
+| Germania<sup>*</sup> | 27 maggio | 1991 | 1° maggio | 1992 |
+| Grecia | 29 aprile | 1992 | 1° novembre | 1992 |
+| Italia | 19 aprile | 2011 | 1° novembre | 2011 |
+| Lettonia<sup>*</sup> | 22 ottobre | 2010 | 1° maggio | 2011 |
+| Lituania | 19 maggio | 2004 | 1° dicembre | 2004 |
+| Lussemburgo | 25 ottobre | 1991 | 1° maggio | 1992 |
+| Norvegia | 3 febbraio | 1988 | 1° maggio | 1992 |
+| Portogallo<sup>*</sup> | 28 giugno | 1993 | 1° gennaio | 1994 |
+| Repubblica Ceca<sup>*</sup> | 23 settembre | 1998 | 24 marzo | 1999 |
+| Romania | 6 agosto | 2004 | 1° marzo | 2005 |
+| Serbia | 2 dicembre | 2010 | 1° luglio | 2011 |
+| Spagna<sup>*</sup> | 19 luglio | 2017 | 1° febbraio | 2018 |
+| Svezia | 14 marzo | 1989 | 1° maggio | 1992 |
+| Svizzera | 3 novembre | 1993 | 1° giugno | 1994 |
+| Turchia | 28 novembre | 2003 | 1° giugno | 2004 |
+| Ucraina | 9 gennaio | 2014 | 1° agosto | 2014 |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Non si applica alle isole Faroe e alla Groenlandia. |  |  |  |  |
+| <sup>b</sup> La Conv. si applica al territorio della Repubblica francese, ad eccezione della Nuova Caledonia, della Polinesia francese e delle terre australi ed antartiche francesi |  |  |  |  |
 
-Protezione degli animali da compagnia – Conv. europea
-
-Campo d’applicazione il 27 settembre 20114
-Stati partecipanti
-
-Ratifica
-
-Austria
-Azerbaigian*
-Belgio
-Bulgaria
-Cipro
-Danimarca* a
-Finlandia
-Francia* b
-Germania*
-Grecia
-Italia
-Lettonia*
-Lituania
-Lussemburgo
-Norvegia
-Portogallo*
-Repubblica Ceca*
-Romania
-Serbia
-Svezia
-Svizzera
-Turchia
-
-10 agosto
-19 ottobre
-20 dicembre
-20 luglio
-9 dicembre
-20 ottobre
-2 dicembre
-3 ottobre
-27 maggio
-29 aprile
-19 aprile
-22 ottobre
-19 maggio
-25 ottobre
-3 febbraio
-28 giugno
-23 settembre
-6 agosto
-2 dicembre
-14 marzo
-3 novembre
-28 novembre
-
-*
-
-a
-b
-
-4
-
-Entrata in vigore
-
-1999
-2007
-1991
-2004
-1993
-1992
-1991
-2003
-1991
-1992
-2011
-2010
-2004
-1991
-1987
-1993
-1998
-2004
-2010
-1989
-1993
-2003
-
-1° marzo
-1° maggio
-1° luglio
-1° febbraio
-1° luglio
-1° maggio
-1° luglio
-1° maggio
-1° maggio
-1° novembre
-1° novembre
-1° maggio
-1° dicembre
-1° maggio
-1° maggio
-1° gennaio
-24 marzo
-1° marzo
-1° luglio
-1° maggio
-1° giugno
-1° giugno
-
-2000
-2008
-1992
-2005
-1994
-1993
-1992
-2004
-1992
-1992
-2011
-2011
-2004
-1992
-1992
-1994
-1999
-2005
-2011
-1992
-1994
-2004
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-Non si applica alle isole Faroe e alla Groenlandia.
-La Conv. si applica al territorio della Repubblica francese, ad eccezione della Nuova
-Caledonia, della Polinesia francese e delle terre australi ed antartiche francesi
-
-Completa quelli in RU 1994 928, 2002 3504, 2005 3569 e 2011 4559.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
-
-11
-
-0.456
-
-12
-
-Protezione della natura e del paesaggio
+[^1]: Art. 1 cpv. 1 lett. c del DF del 17 giu. 1993 (RU 1994 918).
+[^2]: RS 0.192.030
