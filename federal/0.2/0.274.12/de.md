@@ -4,25 +4,25 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Übereinkunft vom 1. März 1954 betreffend Zivilprozessrecht"
 lang: "de"
-version: "2013-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20130506/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20130506-de-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20170810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.274.12
 
 Übereinkunft betreffend Zivilprozessrecht
 Abgeschlossen in Den Haag den 1. März 1954
-Von der Bundesversammlung genehmigt am 5. März 19572
+Von der Bundesversammlung genehmigt am 5. März 19571
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Mai 1957
-In Kraft getreten für die Schweiz am 5. Juli 19573
+In Kraft getreten für die Schweiz am 5. Juli 19572
 
-(Stand am 6. Mai 2013)
+(Stand am 10. August 2017)
 
 Die Signatarstaaten dieser Übereinkunft,
-vom Wunsche geleitet, an der Übereinkunft vom 17. Juli 19054 betreffend Zivilprozessrecht die nach der Erfahrung gebotenen Verbesserungen vorzunehmen,
+vom Wunsche geleitet, an der Übereinkunft vom 17. Juli 19053 betreffend Zivilprozessrecht die nach der Erfahrung gebotenen Verbesserungen vorzunehmen,
 haben zu diesem Zweck den Abschluss einer neuen Übereinkunft beschlossen und
 die nachstehenden Bestimmungen vereinbart:
 
@@ -44,13 +44,10 @@ Behörden verständigen.
 
 AS 1957 467; BBl 1956 II 285
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 1957 465
-3
+2
 AS 1957 500
-4
+3
 [BS 12 277. AS 2009 7101]
 
 1
@@ -94,7 +91,7 @@ Die Bestimmungen der vorausgehenden Artikel schliessen nicht aus:
 dass Urkunden den im Auslande befindlichen Beteiligten unmittelbar durch
 die Post zugesandt werden;
 
-Zivilprozessrecht. Übereink. von 1954
+Zivilprozessrecht. Übereink.
 
 0.274.12
 
@@ -180,7 +177,7 @@ des Ersuchens abgelehnt, und im Falle des Artikels 12 unter Bezeichnung der Beh�
 
 4
 
-Zivilprozessrecht. Übereink. von 1954
+Zivilprozessrecht. Übereink.
 
 0.274.12
 
@@ -254,21 +251,21 @@ ist, die, vorbehältlich anderweitiger Übereinkunft, durch einen diplomatischen
 
 Den Erfordernissen des Absatzes 2 Ziffern 1 und 2 wird genügt entweder durch eine
 Erklärung der zuständigen Behörde des ersuchenden Staates, dass die Entscheidung
-die Rechtskraft erlangt hat, oder durch die Vorlegung gehörig beglaubigter Urkunden, die dartun, dass die Entscheidung in Rechtskraft erwachsen ist. Die Zuständigkeit dieser Behörde ist, vorbehältlich anderweitiger Vereinbarung5, durch den höchsten Justizverwaltungsbeamten des ersuchenden Staates zu bescheinigen. Die Erklärung und die Bescheinigung, die soeben erwähnt worden sind, müssen nach Vorschrift des Absatzes 2 Ziffer 3 abgefasst und übersetzt sein.
+die Rechtskraft erlangt hat, oder durch die Vorlegung gehörig beglaubigter Urkunden, die dartun, dass die Entscheidung in Rechtskraft erwachsen ist. Die Zuständigkeit dieser Behörde ist, vorbehältlich anderweitiger Vereinbarung4, durch den höchsten Justizverwaltungsbeamten des ersuchenden Staates zu bescheinigen. Die Erklärung und die Bescheinigung, die soeben erwähnt worden sind, müssen nach Vorschrift des Absatzes 2 Ziffer 3 abgefasst und übersetzt sein.
+Die zum Entscheid über den Antrag auf Vollstreckbarerklärung zuständige Behörde
+bestimmt, sofern die Partei dies gleichzeitig beantragt, die Höhe der in Absatz 2
 
-5
+4
 
 6
 
 Siehe Art. 3 Abs. 2 der Erkl. vom 30. April 1910 zwischen der Schweiz und Deutschland
 betreffend Vereinfachung des Rechtshilfeverkehrs (SR 0.274.181.362).
 
-Zivilprozessrecht. Übereink. von 1954
+Zivilprozessrecht. Übereink.
 
 0.274.12
 
-Die zum Entscheid über den Antrag auf Vollstreckbarerklärung zuständige Behörde
-bestimmt, sofern die Partei dies gleichzeitig beantragt, die Höhe der in Absatz 2
 Ziffer 3 erwähnten Bescheinigungs-, Übersetzungs- und Beglaubigungskosten.
 Diese Kosten gelten als Prozesskosten.
 
@@ -293,16 +290,15 @@ Die zur Erteilung des Armutszeugnisses oder zur Entgegennahme der Erklärung
 Der Behörde, die über den Antrag auf Bewilligung des Armenrechts zu entscheiden
 hat, bleibt in den Grenzen ihrer Amtsbefugnisse das Recht gewahrt, die ihr vorgelegten Zeugnisse, Erklärungen und Auskünfte auf ihre Richtigkeit hin zu prüfen und
 sich zur ausreichenden Unterrichtung ergänzende Aufschlüsse geben zu lassen.
-
+Art. 23
+Befindet sich der Bedürftige in einem andern Lande als in dem, wo das Armenrecht
+nachgesucht werden soll, so kann sein Antrag auf Bewilligung des Armenrechts,
 7
 
 0.274.12
 
 Zivilrechtspflege
 
-Art. 23
-Befindet sich der Bedürftige in einem andern Lande als in dem, wo das Armenrecht
-nachgesucht werden soll, so kann sein Antrag auf Bewilligung des Armenrechts,
 samt Zeugnissen oder Erklärungen über das Unvermögen und gegebenenfalls weiteren für die Behandlung des Antrages dienlichen Belegen, durch den Konsul seines
 Landes der zum Entscheid zuständigen oder der von dem Staat, in dem der Antrag
 behandelt werden soll, bezeichneten Behörde übermittelt werden.
@@ -330,16 +326,16 @@ wohnhafter Inländer die Aufhebung der Personalhaft verlangen kann, soll zugunst
 des Angehörigen eines Vertragsstaates die gleiche Wirkung auch dann haben, wenn
 sich diese Tatsache im Ausland ereignet hat.
 
-8
-
-Zivilprozessrecht. Übereink. von 1954
-
-0.274.12
-
 VII. Schlussbestimmungen
 Art. 27
 Diese Übereinkunft steht den Staaten, die auf der siebenten Tagung der Konferenz
 für internationales Privatrecht vertreten waren, zur Unterzeichnung offen.
+8
+
+Zivilprozessrecht. Übereink.
+
+0.274.12
+
 Sie wird ratifiziert und die Ratifikationsurkunden werden beim niederländischen
 Ministerium für Auswärtige Angelegenheiten hinterlegt.
 Über jede Hinterlegung von Ratifikationsurkunden wird ein Protokoll aufgenommen, wovon jedem Signatarstaat eine beglaubigte Abschrift auf diplomatischem
@@ -365,6 +361,8 @@ Jeder Staat, der auf der siebenten Tagung der Konferenz nicht vertreten war, kan
 vorstehender Übereinkunft beitreten, es sei denn, dass ein oder mehrere Staaten, die
 die Übereinkunft ratifiziert haben, innerhalb einer Frist von sechs Monaten, nachdem die niederländische Regierung den Beitritt mitgeteilt hat, dagegen Einspruch
 erheben. Der Beitritt erfolgt in der in Artikel 27 Absatz 2 vorgesehenen Weise.
+Es versteht sich, dass Beitritte erst erfolgen können, nachdem diese Übereinkunft
+gemäss Artikel 28 Absatz 1 in Kraft getreten ist.
 
 9
 
@@ -372,14 +370,11 @@ erheben. Der Beitritt erfolgt in der in Artikel 27 Absatz 2 vorgesehenen Weise.
 
 Zivilrechtspflege
 
-Es versteht sich, dass Beitritte erst erfolgen können, nachdem diese Übereinkunft
-gemäss Artikel 28 Absatz 1 in Kraft getreten ist.
 Art. 32
 Jeder Vertragsstaat kann sich anlässlich der Unterzeichnung oder der Ratifizierung
 der vorstehenden Übereinkunft oder anlässlich seines Beitritts vorbehalten, die
 Anwendung des Artikels 17 auf die Angehörigen der Vertragsstaaten zu beschränken, die ihren gewöhnlichen Aufenthalt auf seinem Gebiete haben.
-Ein Staat, der von der im vorhergehenden Absatz vorgesehenen Möglichkeit
-Gebrauch gemacht hat, kann die Anwendung des Artikels 17 durch die anderen Vertragsstaaten nur zugunsten derjenigen seiner Angehörigen beanspruchen, die ihren
+Ein Staat, der von der im vorhergehenden Absatz vorgesehenen Möglichkeit Gebrauch gemacht hat, kann die Anwendung des Artikels 17 durch die anderen Vertragsstaaten nur zugunsten derjenigen seiner Angehörigen beanspruchen, die ihren
 gewöhnlichen Aufenthalt auf dem Gebiete des Vertragsstaates haben, vor dessen
 Gerichten sie als Kläger oder Intervenienten auftreten.
 Art. 33
@@ -403,9 +398,9 @@ Privatrecht vertreten waren.
 
 0.274.12
 
-Zivilprozessrecht. Übereink. von 1954
+Zivilprozessrecht. Übereink.
 
-Geltungsbereich am 6. Mai 20136
+Geltungsbereich am 10. August 20175
 Vertragsstaaten
 
 Ratifikation
@@ -438,6 +433,7 @@ Island*
 Israel
 Italien
 Japan
+Kasachstan
 Kirgisistan
 Kroatien*
 Lettland
@@ -447,7 +443,10 @@ Luxemburg
 Marokko
 Mazedonien
 Moldau
+Mongolei
 Montenegro
+Niederlande
+Aruba
 
 18. September 1981 B
 8. April
@@ -498,6 +497,8 @@ Montenegro
 1957
 28. Mai
 1970
+29. Januar
+2015 B
 22. November 1996 B
 23. April
 1993 N
@@ -512,8 +513,16 @@ Montenegro
 1996 N
 4. Februar
 1993 B
+3. März
+2014 B
 1. März
 2007 N
+28. April
+1959
+21.
+8. Mai
+September 1967
+1958
 
 20. Dezember 1999
 18. November 1958
@@ -545,6 +554,8 @@ Montenegro
 1957
 26. Juli
 1970
+14. Oktober
+2015
 14. August
 1997
 8. Oktober
@@ -559,13 +570,21 @@ Montenegro
 14. September 1972
 17. September 1991
 3. November 1993
+14. November 2014
 3. Juni
 2006
+27. Juni
+1959
+20.
+2. April
+Juli
+1968
+1958
 
-6
+5
 
 AS 1968 1722, 1971 709, 1972 2769, 1973 2251, 1977 40, 1979 624, 1984 982,
-1988 2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637 und 2013 1477.
+1988 2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637, 2013 1477, 2017 4055.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -583,8 +602,6 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Niederlande
-Aruba
 Curaçao
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
@@ -611,13 +628,8 @@ Usbekistan
 Vatikanstadt*
 Zypern*
 
-28. April
-1959
-8. September 1967
 8. September 1967
 
-27. Juni
-2. April
 2. April
 
 8. September 1967
@@ -703,16 +715,11 @@ Zypern*
 1. März
 2001
 
-*
-
-12
-
-1959
-1968
 1968
 
-Vorbehalte und Erklärungen.
+* Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Haager Konferenz:
-www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+www.hcch.net/fr/instruments/conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+
+12
