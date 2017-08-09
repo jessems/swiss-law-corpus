@@ -4,8 +4,8 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convention n<sup>o</sup> 154 du 19 juin 1981 concernant la promotion de la négociation collective"
 lang: "fr"
-version: "2013-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20130320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20130320-fr-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20170810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 19 septembre 19831
 Instrument de ratification déposé par la Suisse le 16 novembre 1983
 Entrée en vigueur pour la Suisse le 16 novembre 1984
 
-(Etat le 22 mars 2013)
+(Etat le 10 août 2017)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -31,8 +31,7 @@ solennelle pour l’Organisation internationale du Travail de seconder la mise e
 la reconnaissance effective du droit de négociation collective», et notant que ce
 principe est «pleinement applicable à tous les peuples du monde»;
 tenant compte de l’importance capitale des normes internationales contenues dans la
-convention sur la liberté syndicale et la protection du droit syndical, 19482; la
-convention sur le droit d’organisation et de négociation collective, 19493; la recommandation sur les conventions collectives, 1951; la recommandation sur la conciliation et l’arbitrage volontaires, 1951; la convention et la recommandation sur les
+convention sur la liberté syndicale et la protection du droit syndical, 19482; la convention sur le droit d’organisation et de négociation collective, 19493; la recommandation sur les conventions collectives, 1951; la recommandation sur la conciliation et l’arbitrage volontaires, 1951; la convention et la recommandation sur les
 relations de travail dans la fonction publique, 19784; ainsi que la convention et la
 recommandation sur l’administration du travail, 19785;
 considérant qu’il est souhaitable de faire de plus grands efforts pour réaliser les buts
@@ -43,6 +42,8 @@ collective libre et volontaire;
 après avoir décidé d’adopter diverses propositions relatives à la promotion de la
 négociation collective, question qui constitue le quatrième point à l’ordre du jour de
 la session;
+après avoir décidé que ces propositions prendraient la forme d’une convention
+internationale,
 
 RO 1984 1279; FF 1983 I 25
 1
@@ -62,12 +63,12 @@ RS 0.822.725.0
 
 Protection des travailleurs
 
-après avoir décidé que ces propositions prendraient la forme d’une convention
-internationale,
 adopte, ce dix-neuvième jour de juin mil neuf cent quatre-vingt-un, la convention ciaprès, qui sera dénommée Convention sur la négociation collective, 1981:
 
 Partie I
+
 Champ d’application et définitions
+
 Art. 1
 1. La présente convention s’applique à toutes les branches d’activité économique.
 2. La mesure dans laquelle les garanties prévues par la présente convention s’appliquent aux forces armées et à la police peut être déterminée par la législation ou la
@@ -101,19 +102,23 @@ la situation des organisations de travailleurs intéressées.
 
 2
 
-Promotion de la négociation collective
+Promotion de la négociation collective. Conv. no 154
+
+Partie II
 
 0.822.725.4
 
-Partie II
 Méthodes d’application
+
 Art. 4
 Pour autant que l’application de la présente convention n’est pas assurée par voie de
 conventions collectives, par voie de sentences arbitrales ou de toute autre manière
 conforme à la pratique nationale, elle devra l’être par voie de législation nationale.
 
 Partie III
+
 Promotion de la négociation collective
+
 Art. 5
 1. Des mesures adaptées aux circonstances nationales devront être prises en vue de
 promouvoir la négociation collective.
@@ -149,6 +154,7 @@ dans le cadre de mécanismes ou d’institutions de conciliation et/ou d’arbit
 Art. 7
 Les mesures prises par les autorités publiques pour encourager et promouvoir le développement de la négociation collective feront l’objet de consultations préalables
 et, chaque fois qu’il est possible, d’accords entre les pouvoirs publics et les organisations d’employeurs et de travailleurs.
+
 3
 
 0.822.725.4
@@ -160,7 +166,9 @@ Les mesures prises en vue de promouvoir la négociation collective ne pourront �
 conçues ou appliquées de manière qu’elles entravent la liberté de négociation collective.
 
 Partie IV
+
 Dispositions finales
+
 Art. 9
 La présente convention ne porte révision d’aucune convention ou recommandation
 existantes.
@@ -183,18 +191,17 @@ après l’expiration de la période de dix années mentionnée au paragraphe pr
 ne fera pas usage de la faculté de dénonciation prévue par le présent article sera lié
 pour une nouvelle période de dix années et, par la suite, pourra dénoncer la présente
 convention à l’expiration de chaque période de dix années dans les conditions prévues au présent article.
-
-4
-
-Promotion de la négociation collective
-
-0.822.725.4
-
 Art. 13
 1. Le Directeur général du Bureau international du Travail notifiera à tous les
 Membres de l’Organisation internationale du Travail l’enregistrement de toutes les
 ratifications et dénonciations qui lui seront communiquées par les Membres de
 l’Organisation.
+4
+
+Promotion de la négociation collective. Conv. no 154
+
+0.822.725.4
+
 2. En notifiant aux Membres de l’Organisation l’enregistrement de la deuxième ratification qui lui aura été communiquée, le Directeur général appellera l’attention des
 Membres de l’Organisation sur la date à laquelle la présente convention entrera en
 vigueur.
@@ -224,6 +231,9 @@ Membres.
 
 2. La présente convention demeurerait en tout cas en vigueur dans sa forme et teneur pour les Membres qui l’auraient ratifiée et qui ne ratifieraient pas la convention
 portant révision.
+Art. 17
+Les versions française et anglaise du texte de la présente convention font également
+foi.
 
 6
 
@@ -235,17 +245,7 @@ RS 0.120
 
 Protection des travailleurs
 
-Art. 17
-Les versions française et anglaise du texte de la présente convention font également
-foi.
-
-6
-
-0.822.725.4
-
-Promotion de la négociation collective
-
-Champ d’application le 22 mars 20137
+Champ d’application le 10 août 20177
 Etats parties
 
 Ratification
@@ -259,6 +259,7 @@ Bélarus
 Belgique
 Belize
 Bénin
+Bosnie et Herzégovine
 Brésil
 Chypre
 Colombie
@@ -271,6 +272,7 @@ Hongrie
 Kirghizistan
 Lettonie
 Lituanie
+Macédoine
 Maroc
 Maurice
 Moldova
@@ -288,8 +290,6 @@ Slovaquie
 Slovénie
 Suède
 Suisse
-Suriname
-Tanzanie
 
 24 juillet
 16 septembre
@@ -300,6 +300,7 @@ Tanzanie
 29 mars
 22 juin
 10 janvier
+26 septembre
 10 juillet
 16 janvier
 8 décembre
@@ -312,6 +313,7 @@ Tanzanie
 22 décembre
 25 juillet
 26 septembre
+22 juillet
 3 avril
 23 novembre
 14 février
@@ -329,10 +331,10 @@ Tanzanie
 2 février
 11 août
 16 novembre
-5 juin
-14 août
 
 7
+
+6
 
 Entrée en vigueur
 
@@ -345,6 +347,7 @@ Entrée en vigueur
 1988
 1999
 2012
+2014
 1992
 1989
 2000
@@ -357,6 +360,7 @@ Entrée en vigueur
 2003
 1994
 1994
+2013
 2009
 2011
 1997
@@ -374,8 +378,6 @@ Entrée en vigueur
 2006
 1982
 1983
-1996
-1998
 
 24 juillet
 16 septembre
@@ -386,6 +388,7 @@ Entrée en vigueur
 29 mars
 22 juin
 10 janvier
+26 septembre
 10 juillet
 16 janvier
 8 décembre
@@ -398,6 +401,7 @@ Entrée en vigueur
 22 décembre
 25 juillet
 26 septembre
+22 juillet
 3 avril
 23 décembre
 14 février
@@ -415,8 +419,6 @@ Entrée en vigueur
 2 février
 11 août
 16 novembre
-5 juin
-14 août
 
 2003
 2003
@@ -427,6 +429,7 @@ Entrée en vigueur
 1989
 2000
 2013
+2015
 1993
 1990
 2001
@@ -439,6 +442,7 @@ Entrée en vigueur
 2004
 1995
 1995
+2014
 2010
 2011
 1998
@@ -456,43 +460,60 @@ Entrée en vigueur
 2007
 1983
 1984
-1997
-1999
 
-RO 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213, 2013 1089.
+RO 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213, 2013 1089. 2017 4087.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-7
-
 0.822.725.4
 
-Protection des travailleurs
+Promotion de la négociation collective. Conv. no 154
 
 Etats parties
 
 Ratification
 
+Suriname
+Tanzanie
+Tunisie
 Ukraine
 Uruguay
 Zambie
 
+5 juin
+14 août
+11 février
 16 mai
 19 juin
 4 février
 
-8
-
 Entrée en vigueur
 
+1996
+1998
+2014
 1994
 1989
 1986
 
+5 juin
+14 août
+11 février
 16 mai
 19 juin
 4 février
 
+1997
+1999
+2015
 1995
 1990
 1987
+
+7
+
+0.822.725.4
+
+8
+
+Protection des travailleurs
