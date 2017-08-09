@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordinanza dell'USAV del 21 novembre 2016 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2017-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170804-it-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri dell’Unione
 europea
-del 21 novembre 2016 (Stato 4 agosto 2017)
+del 21 novembre 2016 (Stato 10 agosto 2017)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -245,8 +245,6 @@ Stati membri e aree colpiti
 Stati membri dell’UE in cui sono istituite zone di protezione e
 zone di sorveglianza
 
-Belgio
-Francia
 Italia
 
 2
@@ -267,12 +265,12 @@ Decisione di esecuzione (UE) 2017/247 della Commissione, del
 9 febbraio 2017, relativa a misure di protezione contro i focolai di
 influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 36
 dell’11.2.2017, pag. 62; modificata da ultimo dalla decisione di
-esecuzione (UE) 2017/1397, GU L 197 del 28.7.2017, pag. 13.
+esecuzione (UE) 2017/1415, GU L 203 del 4.8.2017, pag. 9.
 
 15
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 2 ago. 2017, in vigore dal
-4 ago. 2017 (RU 2017 3883).
+Nuovo testo giusta il n. I dell’O dell’USAV dell’8 ago. 2017, in vigore dal
+10 ago. 2017 (RU 2017 3967).
 
 5
 

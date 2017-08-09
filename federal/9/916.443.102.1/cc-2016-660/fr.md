@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Ordonnance de l'OSAV du 21 novembre 2016 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire présente dans certains Etats membres de l'Union européenne"
 lang: "fr"
-version: "2017-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170804-fr-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 en Suisse de l’influenza aviaire présente dans certains Etats
 membres de l’Union européenne
-du 21 novembre 2016 (Etat le 4 août 2017)
+du 21 novembre 2016 (Etat le 10 août 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -249,8 +249,6 @@ Annexe15
 États membres de l’UE dans lesquels des zones de protection et
 de surveillance sont délimitées
 
-Belgique
-France
 Italie
 
 2
@@ -272,13 +270,13 @@ Décision d’exécution (UE) 2017/247 de la Commission du
 9 février 2017 concernant des mesures de protection motivées par
 l’apparition de foyers d’influenza aviaire hautement pathogène dans
 certains États membres, JO L 36 du 11.2.2017, p. 62; modifiée en
-dernier lieu par la décision d’exécution (UE) 2017/1397, JO L 197 du
-28.7.2017, p. 13.
+dernier lieu par la décision d’exécution (UE) 2017/1415, JO L 203 du
+4.8.2017, p. 9.
 
 15
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 2 août 2017, en vigueur depuis le
-4 août 2017 (RO 2017 3883).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 8 août 2017, en vigueur depuis le
+10 août 2017 (RO 2017 3967).
 
 5
 
