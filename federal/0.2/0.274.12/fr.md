@@ -4,8 +4,8 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Convention du 1<sup>er</sup> mars 1954 relative à la procédure civile"
 lang: "fr"
-version: "2013-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20130506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20130506-fr-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20170810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,16 +13,17 @@ Texte original
 
 0.274.12
 
-Convention relative à la procédure civile1
+Convention
+relative à la procédure civile
 Conclue à La Haye le 1er mars 1954
-Approuvée par l’Assemblée fédérale le 5 mars 19572
+Approuvée par l’Assemblée fédérale le 5 mars 19571
 Instrument de ratification déposé par la Suisse le 6 mai 1957
 Entrée en vigueur pour la Suisse le 5 juillet 1957
 
-(Etat le 6 mai 2013)
+(Etat le 10 août 2017)
 
 Les Etats signataires de la présente convention,
-désirant apporter à la convention du 17 juillet 19053, relative à la procédure civile,
+désirant apporter à la convention du 17 juillet 19052, relative à la procédure civile,
 les améliorations suggérées par l’expérience;
 ont résolu de conclure une nouvelle convention à cet effet et sont convenus des dispositions suivantes:
 
@@ -41,25 +42,22 @@ Etats contractants, qu’il entend que la demande de signification à faire sur 
 diplomatique.
 Les dispositions qui précèdent ne s’opposent pas à ce que deux Etats contractants
 s’entendent pour admettre la communication directe entre leurs autorités respectives.
-
+Art. 2
+La signification se fera par les soins de l’autorité compétente selon les lois de l’Etat
+requis. Cette autorité, sauf les cas prévus dans l’art. 3, pourra se borner à effectuer la
+signification par la remise de l’acte au destinataire qui l’accepte volontairement.
 RO 1957 467; FF 1956 II 289
 1
-Les amendements par rapport à la conv. de 1905 sont imprimés en italique.
-2
 RO 1957 465
-3
-RS 0.274.11
+2
+[RS 12 249. RO 2009 7101]
 
 1
 
 0.274.12
 
-Procédure civile
+Procédure et entraide judiciaire
 
-Art. 2
-La signification se fera par les soins de l’autorité compétente selon les lois de l’Etat
-requis. Cette autorité, sauf les cas prévus dans l’art. 3, pourra se borner à effectuer la
-signification par la remise de l’acte au destinataire qui l’accepte volontairement.
 Art. 3
 La demande sera accompagnée de l’acte à signifier en double exemplaire.
 Si l’acte à signifier est rédigé, soit dans la langue de l’autorité requise, soit dans la
@@ -80,9 +78,6 @@ Le récépissé ou l’attestation doit se trouver sur l’un des doubles de l�
 ou y être annexé.
 Art. 6
 Les dispositions des articles qui précèdent ne s’opposent pas:
-
-2
-
 1.
 
 à la faculté d’adresser directement par la voie de la poste des actes aux intéressés se trouvant à l’étranger;
@@ -98,13 +93,16 @@ pays de destination;
 à la faculté pour chaque Etat de faire faire directement, par les soins de ses
 agents diplomatiques ou consulaires, les significations destinées aux personnes se trouvant à l’étranger.
 
-Convention de 1954
-
-0.274.12
-
 Dans chacun de ces cas, la faculté prévue n’existe que si des conventions intervenues entre les Etats intéressés l’admettent ou si, à défaut de convention, l’Etat sur le
 territoire duquel la signification doit être faite ne s’y oppose pas. Cet Etat ne pourra
 s’y opposer lorsque, dans le cas de l’al. 1, no 3, l’acte doit être signifié sans contrainte à un ressortissant de l’Etat requérant.
+
+2
+
+Procédure civile. Conv.
+
+0.274.12
+
 Art. 7
 Les significations ne pourront donner lieu au remboursement de taxes ou de frais de
 quelque nature que ce soit.
@@ -133,17 +131,17 @@ de l’autorité requise, soit dans la langue convenue entre les deux Etats int�
 bien elle doit être accompagnée d’une traduction faite dans une de ces langues et
 certifiée conforme par un agent diplomatique ou consulaire de l’Etat requérant ou
 par un traducteur assermenté de l’Etat requis.
+Art. 11
+L’autorité judiciaire à laquelle la commission rogatoire est adressée sera obligée d’y
+satisfaire en usant des mêmes moyens de contrainte que pour l’exécution d’une
+commission des autorités de l’Etat requis ou d’une demande formée à cet effet par
 
 3
 
 0.274.12
 
-Procédure civile
+Procédure et entraide judiciaire
 
-Art. 11
-L’autorité judiciaire à laquelle la commission rogatoire est adressée sera obligée d’y
-satisfaire en usant des mêmes moyens de contrainte que pour l’exécution d’une
-commission des autorités de l’Etat requis ou d’une demande formée à cet effet par
 une partie intéressée. Ces moyens de contrainte ne sont pas nécessairement
 employés s’il s’agit de la comparution de parties en cause.
 L’autorité requérante sera, si elle le demande, informée de la date et du lieu où il
@@ -183,16 +181,15 @@ Art. 15
 Les dispositions des articles qui précèdent n’excluent pas la faculté pour chaque Etat
 de faire exécuter directement par ses agents diplomatiques ou consulaires les commissions rogatoires si des conventions intervenues entre les Etats intéressés l’admettent ou si l’Etat sur le territoire duquel la commission rogatoire doit être exécutée
 ne s’y oppose pas.
-
-4
-
-Convention de 1954
-
-0.274.12
-
 Art. 16
 L’exécution des commissions rogatoires ne pourra donner lieu au remboursement de
 taxes ou de frais de quelque nature que ce soit.
+4
+
+Procédure civile. Conv.
+
+0.274.12
+
 Toutefois, sauf entente contraire, l’Etat requis aura le droit d’exiger de l’Etat requérant le remboursement des indemnités payées aux témoins ou aux experts, ainsi que
 des frais occasionnés par l’intervention d’un officier ministériel, rendue nécessaire
 parce que les témoins n’ont pas comparu volontairement, ou des frais résultant de
@@ -219,18 +216,17 @@ Art. 19
 Les décisions relatives aux frais et dépens seront déclarées exécutoires sans entendre
 les parties, mais sauf recours ultérieur de la partie condamnée, conformément à la
 législation du pays où l’exécution est poursuivie.
-
-5
-
-0.274.12
-
-Procédure civile
-
 L’autorité, compétente pour statuer sur la demande d’exequatur, se bornera à examiner:
 1.
 
 si, d’après la loi du pays où la condamnation a été prononcée, l’expédition
 de la décision réunit les conditions nécessaires à son authenticité;
+
+5
+
+0.274.12
+
+Procédure et entraide judiciaire
 
 2.
 
@@ -246,39 +242,41 @@ de l’Etat requérant ou par un traducteur assermenté de l’Etat requis.
 
 Pour satisfaire aux conditions prescrites par l’al. 2, nos 1 et 2, il suffira, soit d’une
 déclaration de l’autorité compétente de l’Etat requérant constatant que la décision est
-passée en force de chose jugée, soit de la présentation de pièces dûment légalisées
-de nature à établir que la décision est passée en force de chose jugée. La compétence de l’autorité ci-dessus mentionnée sera, sauf entente contraire4, certifiée par le
-plus haut fonctionnaire préposé à l’administration de la justice dans l’Etat requérant.
-La déclaration et le certificat dont il vient d’être parlé doivent être rédigés ou traduits
-conformément à la règle contenue dans l’al. 2, no 3.
-L’autorité compétente pour statuer sur la demande d’exequatur évaluera, pourvu
-que la partie le demande en même temps, le montant des frais d’attestation, de traduction et de légalisation visés à l’al. 2, no 3. Ces frais seront considérés comme des
-frais et dépens du procès.
+passée en force de chose jugée, soit de la présentation de pièces dûment légalisées de
+nature à établir que la décision est passée en force de chose jugée. La compétence de
+l’autorité ci-dessus mentionnée sera, sauf entente contraire3, certifiée par le plus haut
+fonctionnaire préposé à l’administration de la justice dans l’Etat requérant. La déclaration et le certificat dont il vient d’être parlé doivent être rédigés ou traduits conformément à la règle contenue dans l’al. 2, no 3.
+L’autorité compétente pour statuer sur la demande d’exequatur évaluera, pourvu que
+la partie le demande en même temps, le montant des frais d’attestation, de traduction
+et de légalisation visés à l’al. 2, no 3. Ces frais seront considérés comme des frais et
+dépens du procès.
 
 IV. Assistance judiciaire gratuite
 Art. 20
 En matière civile et commerciale, les ressortissants de chacun des Etats contractants
 seront admis dans tous les autres Etats contractants au bénéfice de l’assistance judiciaire gratuite, comme les nationaux eux-mêmes, en se conformant à la législation de
 l’Etat où l’assistance judiciaire gratuite est réclamée.
-Dans les Etats où existe l’assistance judiciaire en matière administrative, les dispositions édictées dans l’alinéa ci-dessus s’appliqueront également aux affaires portées devant les tribunaux compétents en cette matière.
+Dans les Etats où existe l’assistance judiciaire en matière administrative, les dispositions édictées dans l’alinéa ci-dessus s’appliqueront également aux affaires portées
+devant les tribunaux compétents en cette matière.
 Art. 21
 Dans tous les cas, le certificat ou la déclaration d’indigence doit être délivré ou reçu
 par les autorités de la résidence habituelle de l’étranger, ou, à défaut de celles-ci, par
 les autorités de sa résidence actuelle. Dans le cas où ces dernières autorités n’appartiendraient pas à un Etat contractant et ne recevraient pas ou ne délivreraient pas des
-4
+certificats ou des déclarations de cette nature, il suffira d’un certificat ou d’une
+déclaration, délivré ou reçu par un agent diplomatique ou consulaire du pays auquel
+l’étranger appartient.
+
+3
 
 6
 
 Voir l’art. 3 al. 2 de la décl. du 30 avril 1910 entre la Suisse et l’Allemagne concernant la
 simplification des relations en matière d’assistance judiciaire (RS 0.274.181.362).
 
-Convention de 1954
+Procédure civile. Conv.
 
 0.274.12
 
-certificats ou des déclarations de cette nature, il suffira d’un certificat ou d’une
-déclaration, délivré ou reçu par un agent diplomatique ou consulaire du pays auquel
-l’étranger appartient.
 Si le requérant ne réside pas dans le pays où la demande est formée, le certificat ou
 la déclaration d’indigence sera légalisé gratuitement par un agent diplomatique ou
 consulaire du pays où le document doit être produit.
@@ -292,8 +290,8 @@ Lorsque l’indigent se trouve dans un pays autre que celui dans lequel l’assi
 judiciaire gratuite doit être demandée, sa demande tendant à obtenir l’assistance
 judiciaire, accompagnée des certificats, déclarations d’indigence et, le cas échéant,
 d’autres pièces justificatives utiles à l’instruction de la demande, pourra être transmise, par le consul de son pays, à l’autorité compétente pour statuer sur ladite demande ou à l’autorité désignée par l’Etat où la demande doit être instruite.
-Les dispositions contenues dans l’art. 9, al. 2, 3 et 4, et dans les art. 10 et 12 cidessus concernant les commissions rogatoires, sont applicables à la transmission
-des requêtes en obtention de l’assistance judiciaire gratuite et de leurs annexes.
+Les dispositions contenues dans l’art. 9, al. 2, 3 et 4, et dans les art. 10 et 12 cidessus concernant les commissions rogatoires, sont applicables à la transmission des
+requêtes en obtention de l’assistance judiciaire gratuite et de leurs annexes.
 Art. 24
 Si le bénéfice de l’assistance judiciaire a été accordé à un ressortissant d’un des Etats
 contractants, les significations, quelle qu’en soit la forme, relatives à son procès, et
@@ -301,18 +299,18 @@ qui seraient à faire dans un autre de ces Etats, ne donneront lieu à aucun rem
 Il en sera de même des commissions rogatoires, exception faite des indemnités
 payées à des experts.
 
-7
-
-0.274.12
-
-Procédure civile
-
 V. Délivrance gratuite d’extraits des actes de l’état civil
 Art. 25
 Les indigents ressortissants d’un des Etats contractants pourront, dans les mêmes
 conditions que les nationaux, se faire délivrer gratuitement des extraits des actes de
 l’état civil. Les pièces nécessaires à leur mariage seront légalisées sans frais par les
 agents diplomatiques ou consulaires des Etats contractants.
+
+7
+
+0.274.12
+
+Procédure et entraide judiciaire
 
 VI. Contrainte par corps
 Art. 26
@@ -326,69 +324,70 @@ VII. Dispositions finales
 Art. 27
 La présente convention est ouverte à la signature des Etats représentés à la septième
 session de la Conférence de droit international privé.
-Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère des affaires étrangères des Pays-Bas.
+Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère
+des affaires étrangères des Pays-Bas.
 Il sera dressé de tout dépôt d’instruments de ratification un procès-verbal, dont une
 copie certifiée conforme sera remise, par la voie diplomatique, à chacun des Etats
 signataires.
 Art. 28
 La présente convention entrera en vigueur le soixantième jour à partir du dépôt du
 quatrième instrument de ratification prévu par l’art. 27, al. 2.
-Pour chaque Etat signataire ratifiant postérieurement, la convention entrera en
-vigueur le soixantième jour à partir de la date du dépôt de son instrument de ratification.
-
-8
-
-Convention de 1954
-
-0.274.12
-
+Pour chaque Etat signataire ratifiant postérieurement, la convention entrera en vigueur le soixantième jour à partir de la date du dépôt de son instrument de ratification.
 Art. 29
 La présente convention remplacera, dans les rapports entre les Etats qui l’auront
 ratifiée, la convention relative à la procédure civile, signée à La Haye le 17 juillet
-19055.
+1905.
 Art. 30
 La présente convention s’applique de plein droit aux territoires métropolitains des
 Etats contractants.
 Si un Etat contractant en désire la mise en vigueur dans tous les autres territoires ou
-dans tels des autres territoires dont les relations internationales sont assurées par
-lui, il notifiera son intention à cet effet par un acte qui sera déposé auprès du Ministère des affaires étrangères des Pays-Bas. Celui-ci en enverra, par la voie diplomatique, une copie certifiée conforme à chacun des Etats contractants.
-La convention entrera en vigueur dans les rapports entre les Etats qui n’élèveront
-pas d’objection dans les six mois de cette communication, et le territoire ou les territoires dont les relations internationales sont assurées par l’Etat en question, et
-pour lequel ou lesquels la notification aura été faite.
+dans tels des autres territoires dont les relations internationales sont assurées par lui,
+il notifiera son intention à cet effet par un acte qui sera déposé auprès du Ministère
+
+8
+
+Procédure civile. Conv.
+
+0.274.12
+
+des affaires étrangères des Pays-Bas. Celui-ci en enverra, par la voie diplomatique,
+une copie certifiée conforme à chacun des Etats contractants.
+La convention entrera en vigueur dans les rapports entre les Etats qui n’élèveront pas
+d’objection dans les six mois de cette communication, et le territoire ou les territoires dont les relations internationales sont assurées par l’Etat en question, et pour
+lequel ou lesquels la notification aura été faite.
 Art. 31
-Tout Etat, non représenté à la septième session de la Conférence, est admis à adhérer à la présente convention, à moins qu’un Etat ou plusieurs Etats ayant ratifié la
-convention ne s’y opposent, dans un délai de six mois à dater de la communication
-faite par le gouvernement néerlandais, de cette adhésion. L’adhésion se fera de la
-manière prévue par l’art. 27, al. 2.
+Tout Etat, non représenté à la septième session de la Conférence, est admis à adhérer
+à la présente convention, à moins qu’un Etat ou plusieurs Etats ayant ratifié la convention ne s’y opposent, dans un délai de six mois à dater de la communication faite
+par le gouvernement néerlandais, de cette adhésion. L’adhésion se fera de la manière
+prévue par l’art. 27, al. 2.
 Il est entendu que les adhésions ne pourront avoir lieu qu’après l’entrée en vigueur
 de la présente convention, en vertu de l’art. 28, al. 1.
 Art. 32
 Chaque Etat contractant, en signant ou ratifiant la présente convention ou en y
-adhérant, peut se réserver de limiter l’application de l’art. 17 aux nationaux des
-Etats contractants ayant leur résidence habituelle sur son territoire.
-L’Etat qui aura fait usage de la faculté prévue à l’alinéa précédent ne pourra prétendre à l’application de l’art. 17 par les autres Etats contractants qu’au bénéfice
-de ses nationaux ayant leur résidence habituelle sur le territoire de l’Etat contractant devant les tribunaux duquel ils sont demandeurs ou intervenants.
+adhérant, peut se réserver de limiter l’application de l’art. 17 aux nationaux des Etats
+contractants ayant leur résidence habituelle sur son territoire.
+L’Etat qui aura fait usage de la faculté prévue à l’alinéa précédent ne pourra prétendre à l’application de l’art. 17 par les autres Etats contractants qu’au bénéfice de
+ses nationaux ayant leur résidence habituelle sur le territoire de l’Etat contractant
+devant les tribunaux duquel ils sont demandeurs ou intervenants.
 Art. 33
 La présente convention aura une durée de cinq ans à partir de la date indiquée dans
 l’art. 28, al. 1, de la présente convention.
-
-5
-
-RS 0.274.11
+Ce terme commencera à courir de cette date, même pour les Etats qui l’auront ratifiée ou y auront adhéré postérieurement.
+La convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
+La dénonciation devra, au moins six mois avant l’expiration du terme, être notifiée
+au Ministère des affaires étrangères des Pays-Bas, qui en donnera connaissance à
+tous les autres Etats contractants.
+La dénonciation peut se limiter aux territoires ou à certains des territoires indiqués
+dans une notification faite conformément à l’art. 30, al. 2.
+La dénonciation ne produira son effet qu’à l’égard de l’Etat qui l’aura notifiée. La
+convention restera en vigueur pour les autres Etats contractants.
 
 9
 
 0.274.12
 
-Procédure civile
+Procédure et entraide judiciaire
 
-Ce terme commencera à courir de cette date, même pour les Etats qui l’auront ratifiée ou y auront adhéré postérieurement.
-La convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation. La dénonciation devra, au moins six mois avant l’expiration du terme, être
-notifiée au Ministère des affaires étrangères des Pays-Bas, qui en donnera connaissance à tous les autres Etats contractants.
-La dénonciation peut se limiter aux territoires ou à certains des territoires indiqués
-dans une notification faite conformément à l’art. 30, al. 2.
-La dénonciation ne produira son effet qu’à l’égard de l’Etat qui l’aura notifiée. La
-convention restera en vigueur pour les autres Etats contractants.
 En foi de quoi, les soussignés, dûment autorisés par leurs Gouvernements respectifs,
 ont signé la présente convention.
 Fait à La Haye, le 1er mars 1954, en un seul exemplaire, qui sera déposé dans les
@@ -400,9 +399,9 @@ remise, par la voie diplomatique, à chacun des Etats représentés à la septi�
 
 0.274.12
 
-Convention de 1954
+Procédure civile. Conv.
 
-Champ d’application le 6 mai 20136
+Champ d’application le 10 août 20174
 Etats parties
 
 Ratification
@@ -440,13 +439,13 @@ Islande*
 Israël
 Italie
 Japon
+Kazakhstan
 Kirghizistan
 Lettonie
 Liban
 Lituanie
 Luxembourg
 Macédoine
-Maroc
 
 8 avril
 2 novembre
@@ -505,13 +504,13 @@ Maroc
 21 juin
 11 février
 28 mai
+29 janvier
 22 novembre
 15 décembre
 9 novembre
 5 novembre
 3 juillet
 20 mars
-17 juillet
 
 1999
 2000 A
@@ -534,13 +533,13 @@ Maroc
 1968 A
 1957
 1970
+2015 A
 1996 A
 1992 A
 1974 A
 2002 A
 1956
 1996 S
-1972 A
 
 20 décembre
 1er mars
@@ -563,13 +562,13 @@ Maroc
 19 août
 12 avril
 26 juillet
+14 octobre
 14 août
 12 septembre
 7 janvier
 17 juillet
 12 avril
 17 septembre
-14 septembre
 
 1999
 2001
@@ -592,20 +591,20 @@ Maroc
 1968
 1957
 1970
+2015
 1997
 1993
 1975
 2003
 1957
 1991
-1972
 
-6
+4
 
 Entrée en vigueur
 
 RO 1968 1767, 1971 710, 1972 2827, 1973 2251, 1977 40, 1979 624, 1984 982, 1988
-2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637, 2013 1477.
+2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637, 2013 1477, 2017 4055.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -613,7 +612,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.274.12
 
-Procédure civile
+Procédure et entraide judiciaire
 
 Etats parties
 
@@ -622,7 +621,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Maroc
 Moldova
+Mongolie
 Monténégro
 Norvège
 Ouzbékistan
@@ -649,7 +652,9 @@ Suriname
 Turquie*
 Ukraine*
 
+17 juillet
 4 février
+3 mars
 1er mars
 21 mai
 5 mars
@@ -658,7 +663,9 @@ Ukraine*
 8 septembre
 8 septembre
 
+1972 A
 1993 A
+2014 A
 2007 S
 1958
 1996 A
@@ -667,7 +674,9 @@ Ukraine*
 1967
 1967
 
+14 septembre
 3 novembre
+14 novembre
 3 juin
 20 juillet
 2 décembre
@@ -676,7 +685,9 @@ Ukraine*
 2 avril
 2 avril
 
+1972
 1993
+2014
 2006
 1958
 1996
@@ -757,14 +768,10 @@ Ukraine*
 1973
 1991
 
-*
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
+www.hcch.net ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
 
 12
-
-Entrée en vigueur
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
-www.hcch.net/index_fr.php ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
