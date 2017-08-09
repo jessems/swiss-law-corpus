@@ -4,23 +4,23 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Übereinkommen Nr. 122 vom 9. Juli 1964 über die Beschäftigungspolitik, 1964"
 lang: "de"
-version: "2014-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20140211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-528-20140211-de-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-528-20170810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.822.722.2
 
 Übereinkommen Nr. 122
 über die Beschäftigungspolitik, 1964
 Abgeschlossen in Genf am 9. Juli 1964
-Von der Bundesversammlung genehmigt am 28. September 20122
+Von der Bundesversammlung genehmigt am 28. September 20121
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2013
 In Kraft getreten für die Schweiz am 11. Februar 2014
 
-(Stand am 11. Februar 2014)
+(Stand am 10. August 2017)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -42,18 +42,16 @@ dass ferner die Allgemeine Erklärung der Menschenrechte vorsieht, dass «jeder
 Mensch … das Recht auf Arbeit, auf freie Berufswahl, auf angemessene und befriedigende Arbeitsbedingungen sowie auf Schutz gegen Arbeitslosigkeit» hat;
 nimmt Kenntnis von den Bestimmungen der bestehenden internationalen Arbeitsübereinkommen und Empfehlungen, die mit der Beschäftigungspolitik unmittelbar
 zusammenhängen, insbesondere des Übereinkommens und der Empfehlung über die
-Arbeitsmarktverwaltung, 19483, der Empfehlung betreffend die Berufsberatung,
+Arbeitsmarktverwaltung, 19482, der Empfehlung betreffend die Berufsberatung,
 1949, der Empfehlung betreffend die berufliche Ausbildung, 1962, und des Übereinkommens und der Empfehlung über Diskriminierung (Beschäftigung und Beruf),
-19584;
+19583;
 
 AS 2013 2499; BBl 2012 4209
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2013 2497
-3
+2
 SR 0.823.111
-4
+3
 SR 0.822.721.1
 
 1
@@ -69,6 +67,7 @@ dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkomme
 erhalten sollen.
 Die Konferenz nimmt heute, am 9. Juli 1964, das folgende Übereinkommen an, das
 als Übereinkommen über die Beschäftigungspolitik, 1964, bezeichnet wird.
+
 Art. 1
 1. Um das wirtschaftliche Wachstum und die wirtschaftliche Entwicklung anzuregen, den Lebensstandard zu heben, den Arbeitskräftebedarf zu decken sowie die
 Arbeitslosigkeit und die Unterbeschäftigung zu beseitigen, hat jedes Mitglied als
@@ -108,7 +107,7 @@ b)
 die Schritte zu unternehmen, welche für die Durchführung dieser Massnahmen notwendig sein können, allenfalls einschliesslich der Aufstellung von
 Programmen.
 
-Übereink. Nr. 122 über die Beschäftigungspolitik, 1964
+Beschäftigungspolitik. Übereink. Nr. 122, 1964
 
 0.822.722.2
 
@@ -155,7 +154,7 @@ Arbeitnehmerschutz
 
 Art. 8
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
-Vereinten Nationen5 vollständige Auskünfte über alle von ihm nach Massgabe der
+Vereinten Nationen4 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 9
 Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses
@@ -173,8 +172,7 @@ schliesst ohne weiteres die sofortige Kündigung des vorliegenden Übereinkommen
 b)
 
 Vom Zeitpunkt des Inkrafttretens des neugefassten Übereinkommens an
-kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr
-ratifiziert werden.
+kann das vorliegende Übereinkommen von den Mitgliedern nicht mehr ratifiziert werden.
 
 2. Indessen bleibt das vorliegende Übereinkommen nach Form und Inhalt jedenfalls
 in Kraft für die Mitglieder, die dieses, aber nicht das neugefasste Übereinkommen
@@ -183,7 +181,7 @@ Art. 11
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 (Es folgen die Unterschriften)
 
-5
+4
 
 4
 
@@ -191,9 +189,9 @@ SR 0.120
 
 0.822.722.2
 
-Übereink. Nr. 122 über die Beschäftigungspolitik, 1964
+Beschäftigungspolitik. Übereink. Nr. 122, 1964
 
-Geltungsbereich am 29. Juli 20136
+Geltungsbereich am 10. August 20175
 Vertragsstaaten
 
 Ratifikation
@@ -392,10 +390,10 @@ Jamaika
 10. Januar
 1976
 
-6
+5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA www.eda.admin.ch/vertraege.
+AS 2013 2499 und 2017 4085. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -426,6 +424,7 @@ Libanon
 Libyen
 Litauen
 Madagaskar
+Mali
 Marokko
 Mauretanien
 Mazedonien
@@ -453,7 +452,6 @@ Schweden
 Schweiz
 Senegal
 Serbien
-Slowakei
 
 10. Juni
 1986
@@ -484,6 +482,8 @@ Slowakei
 3. März
 2004
 21. November 1966
+12. April
+2016
 11. Mai
 1979
 30. Juli
@@ -532,8 +532,6 @@ Slowakei
 25. April
 1966
 24. November 2000
-1. Januar
-1993
 
 10. Juni
 1987
@@ -564,6 +562,8 @@ Slowakei
 3. März
 2005
 21. November 1967
+12. April
+2017
 11. Mai
 1980
 30. Juli
@@ -612,14 +612,12 @@ Slowakei
 25. April
 1967
 24. November 2001
-1. Januar
-1994
 
 6
 
 0.822.722.2
 
-Übereink. Nr. 122 über die Beschäftigungspolitik, 1964
+Beschäftigungspolitik. Übereink. Nr. 122, 1964
 
 Vertragsstaaten
 
@@ -627,14 +625,18 @@ Ratifikation
 
 Inkrafttreten
 
+Slowakei
 Slowenien
 Spanien
+Sri Lanka
 St. Vincent und die Grenadinen
 Sudan
 Suriname
 Tadschikistan
 Thailand
 Togo
+Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tunesien
 Türkei
@@ -649,9 +651,13 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+1. Januar
+1993
 29. Mai
 1992
 28. Dezember 1970
+3. Februar
+2016
 9. November 2010
 22. Oktober
 1970
@@ -662,6 +668,9 @@ Zypern
 1969
 30. März
 2012
+19. September 2013
+4. Juni
+2015
 1. Januar
 1993
 17. Februar
@@ -688,9 +697,13 @@ Zypern
 28. Juli
 1966
 
+1. Januar
+1994
 29. Mai
 1993
 28. Dezember 1971
+3. Februar
+2017
 9. November 2011
 22. Oktober
 1971
@@ -701,6 +714,9 @@ Zypern
 1970
 30. März
 2013
+19. September 2014
+4. Juni
+2016
 1. Januar
 1994
 17. Februar
