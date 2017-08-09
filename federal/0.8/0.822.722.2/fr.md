@@ -4,8 +4,8 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Convention n<sup>o</sup> 122 du 9 juillet 1964 sur la politique de l'emploi, 1964"
 lang: "fr"
-version: "2014-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20140211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-528-20140211-fr-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-528-20170810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 20121
 Instrument de ratification déposé par la Suisse le 11 février 2013
 Entrée en vigueur pour la Suisse le 11 février 2014
 
-(Etat le 11 février 2014)
+(Etat le 10 août 2017)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -68,6 +68,7 @@ après avoir décidé que ces propositions prendraient la forme d’une conventi
 internationale,
 adopte, ce neuvième jour de juillet mil neuf cent soixante-quatre, la convention
 ci-après, qui sera dénommée Convention sur la politique de l’emploi, 1964:
+
 Art. 1
 1. En vue de stimuler la croissance et le développement économiques, d’élever les
 niveaux de vie, de répondre aux besoins de main-d’oeuvre et de résoudre le
@@ -113,14 +114,15 @@ Dans l’application de la présente convention, les représentants des milieux 
 par les mesures à prendre, et en particulier les représentants des employeurs et des
 travailleurs, devront être consultés au sujet des politiques de l’emploi, afin qu’il soit
 pleinement tenu compte de leur expérience et de leur opinion, qu’ils collaborent
-entièrement à l’élaboration de ces politiques et qu’ils aident à recueillir des appuis
-en faveur de ces dernières.
+
 2
 
-Conv. no 122 sur la politique de l’emploi, 1964
+Politique de l’emploi. Conv. no 122, 1964
 
 0.822.722.2
 
+entièrement à l’élaboration de ces politiques et qu’ils aident à recueillir des appuis
+en faveur de ces dernières.
 Art. 4
 Les ratifications formelles de la présente convention seront communiquées au Directeur général du Bureau international du Travail et par lui enregistrées.
 Art. 5
@@ -152,11 +154,6 @@ des Membres de l’Organisation sur la date à laquelle la présente convention 
 en vigueur.
 Art. 8
 Le Directeur général du Bureau international du Travail communiquera au Secrétaire général des Nations Unies, aux fins d’enregistrement, conformément à
-l’art. 102 de la Charte des Nations Unies4, des renseignements complets au sujet de
-
-4
-
-RS 0.120
 
 3
 
@@ -164,6 +161,7 @@ RS 0.120
 
 Protection des travailleurs
 
+l’art. 102 de la Charte des Nations Unies4, des renseignements complets au sujet de
 toutes ratifications et de tous actes de dénonciation qu’il aura enregistrés conformément aux articles précédents.
 Art. 9
 Chaque fois qu’il le jugera nécessaire, le Conseil d’administration du Bureau international du Travail présentera à la Conférence générale un rapport sur l’application
@@ -175,9 +173,9 @@ totale ou partielle de la présente convention, et à moins que la nouvelle conv
 ne dispose autrement:
 a)
 
-la ratification par un Membre de la nouvelle convention portant révision
-entraînerait de plein droit, nonobstant l’art. 6 ci-dessus, dénonciation immédiate de la présente convention, sous réserve que la nouvelle convention
-portant révision soit entrée en vigueur;
+la ratification par un Membre de la nouvelle convention portant révision entraînerait de plein droit, nonobstant l’art. 6 ci-dessus, dénonciation immédiate
+de la présente convention, sous réserve que la nouvelle convention portant
+révision soit entrée en vigueur;
 
 b)
 
@@ -194,11 +192,15 @@ foi.
 
 4
 
+4
+
+RS 0.120
+
 0.822.722.2
 
-Conv. no 122 sur la politique de l’emploi, 1964
+Politique de l’emploi. Conv. no 122, 1964
 
-Champ d’application le 29 juillet 20135
+Champ d’application le 10 août 20175
 Etats parties
 
 Ratification
@@ -243,7 +245,6 @@ Gabon
 Grèce
 Guatemala
 Guinée
-Géorgie
 
 7 janvier
 12 juin
@@ -285,7 +286,6 @@ Géorgie
 7 mai
 14 septembre
 12 décembre
-22 juin
 
 5
 
@@ -331,7 +331,6 @@ Entrée en vigueur
 1984
 1988
 1966
-1993
 
 7 janvier
 12 juin
@@ -373,7 +372,6 @@ Entrée en vigueur
 7 mai
 14 septembre
 12 décembre
-22 juin
 
 2010
 1970
@@ -415,8 +413,8 @@ Entrée en vigueur
 1985
 1989
 1967
-1994
 
+RO 2013 2499, 2017 4085.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 www.dfae.admin.ch/traites.
 
@@ -430,6 +428,7 @@ Etats parties
 
 Ratification
 
+Géorgie
 Honduras
 Hongrie
 Inde
@@ -450,6 +449,7 @@ Libye
 Lituanie
 Macédoine
 Madagascar
+Mali
 Maroc
 Mauritanie
 Moldova
@@ -474,8 +474,8 @@ Royaume-Uni
 Russie
 Rwanda
 République centrafricaine
-République dominicaine
 
+22 juin
 9 juin
 18 juin
 17 novembre
@@ -496,6 +496,7 @@ République dominicaine
 3 mars
 17 novembre
 21 novembre
+12 avril
 11 mai
 30 juillet
 12 août
@@ -520,12 +521,12 @@ République dominicaine
 22 septembre
 5 août
 5 juin
-29 mars
 
 6
 
 Entrée en vigueur
 
+1993
 1980
 1969
 1998
@@ -546,6 +547,7 @@ Entrée en vigueur
 2004
 1991
 1966
+2016
 1979
 1971
 1996
@@ -570,8 +572,8 @@ Entrée en vigueur
 1967
 2010
 2006
-2001
 
+22 juin
 9 juin
 18 juin
 17 novembre
@@ -592,6 +594,7 @@ Entrée en vigueur
 3 mars
 17 novembre
 21 novembre
+12 avril
 11 mai
 30 juillet
 12 août
@@ -616,8 +619,8 @@ Entrée en vigueur
 22 septembre
 5 août
 5 juin
-29 mars
 
+1994
 1981
 1970
 1999
@@ -638,6 +641,7 @@ Entrée en vigueur
 2005
 1992
 1967
+2017
 1980
 1972
 1997
@@ -662,29 +666,32 @@ Entrée en vigueur
 1968
 2011
 2007
-2002
 
 0.822.722.2
 
-Conv. no 122 sur la politique de l’emploi, 1964
+Politique de l’emploi. Conv. no 122, 1964
 
 Etats parties
 
 Ratification
 
+République dominicaine
 République tchèque
 Saint-Vincent-et-les Grenadines
 Serbie
 Slovaquie
 Slovénie
 Soudan
+Sri Lanka
 Suisse
 Suriname
 Suède
 Sénégal
 Tadjikistan
+Tchad
 Thaïlande
 Togo
+Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine
@@ -694,19 +701,23 @@ Vietnam
 Yémen
 Zambie
 
+29 mars
 1er janvier
 9 novembre
 24 novembre
 1er janvier
 29 mai
 22 octobre
+3 février
 11 février
 15 juin
 11 juin
 25 avril
 26 novembre
+4 juin
 26 février
 30 mars
+19 septembre
 17 février
 13 décembre
 19 juin
@@ -718,19 +729,23 @@ Zambie
 
 Entrée en vigueur
 
+2001
 1993
 2010
 2000
 1993
 1992
 1970
+2016
 2013
 1976
 1965
 1966
 1993
+2015
 1969
 2012
+2013
 1966
 1977
 1968
@@ -740,19 +755,23 @@ Entrée en vigueur
 1989
 1979
 
+29 mars
 1er janvier
 9 novembre
 24 novembre
 1er janvier
 29 mai
 22 octobre
+3 février
 11 février
 15 juin
 11 juin
 25 avril
 26 novembre
+4 juin
 26 février
 30 mars
+19 septembre
 17 février
 13 décembre
 19 juin
@@ -762,19 +781,23 @@ Entrée en vigueur
 30 janvier
 23 octobre
 
+2002
 1994
 2011
 2001
 1994
 1993
 1971
+2017
 2014
 1977
 1966
 1967
 1994
+2016
 1970
 2013
+2014
 1967
 1978
 1969

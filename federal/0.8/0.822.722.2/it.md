@@ -4,23 +4,23 @@ sr: "0.822.722.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/528"
 title: "Convenzione n. 122 del 9 luglio 1964 sulla politica dell'impiego, 1964"
 lang: "it"
-version: "2014-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20140211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-528-20140211-it-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/528/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-528-20170810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.722.2
 
 Convenzione n. 122
 sulla politica dell’impiego, 1964
 Conclusa a Ginevra il 9 luglio 1964
-Approvata dall’Assemblea federale il 28 settembre 20122
+Approvata dall’Assemblea federale il 28 settembre 20121
 Strumento di ratifica depositato dalla Svizzera l’11 febbraio 2013
 Entrata in vigore per la Svizzera l’11 febbraio 2014
 
-(Stato 11 febbraio 2014)
+(Stato 10 agosto 2017)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio di amministrazione dell’Ufficio internazionale
@@ -39,20 +39,18 @@ persona ha diritto al lavoro, alla libera scelta del suo lavoro a condizioni equ
 soddisfacenti di lavoro ed alla protezione contro la disoccupazione»;
 preso atto delle convenzioni e raccomandazioni internazionali del lavoro esistenti
 che sono direttamente in rapporto con la politica dell’impiego ed in particolare la
-Convenzione e la Raccomandazione sulla politica dell’impiego, 19483, la Convenzione e la Raccomandazione sull’orientamento professionale, 1949, la Raccomandazione sulla formazione professionale, 1962, così come la Convenzione e la Raccomandazione concernenti la discriminazione (occupazione e professione), 19584;
+Convenzione e la Raccomandazione sulla politica dell’impiego, 19482, la Convenzione e la Raccomandazione sull’orientamento professionale, 1949, la Raccomandazione sulla formazione professionale, 1962, così come la Convenzione e la Raccomandazione concernenti la discriminazione (occupazione e professione), 19583;
 considerato che detti strumenti dovrebbero essere inseriti nel contesto più largo di un
 programma internazionale tendente ad assicurare l’espansione economica fondata
 sulla piena occupazione, produttiva e liberamente scelta;
-
+avendo deciso di adottare diverse proposte relative alla politica dell’impiego che
+sono comprese nell’ottava questione all’ordine del giorno della sessione;
 RU 2013 2499; FF 2012 3751
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 RU 2013 2497
-3
+2
 RS 0.823.111
-4
+3
 RS 0.822.721.1
 
 1
@@ -61,10 +59,9 @@ RS 0.822.721.1
 
 Tutela dei lavoratori
 
-avendo deciso di adottare diverse proposte relative alla politica dell’impiego che
-sono comprese nell’ottava questione all’ordine del giorno della sessione;
 avendo deciso che tali proposte assumano la forma di una convenzione internazionale,
 adotta, oggi nove luglio millenovecentosessantaquattro, la convenzione sotto indicata che sarà denominata Convenzione sulla politica dell’impiego, 1964.
+
 Art. 1
 1. Allo scopo di stimolare il progresso e lo sviluppo economico, di elevare i livelli
 di vita, di corrispondere ai bisogni di manodopera e di risolvere il problema della
@@ -110,15 +107,14 @@ Art. 3
 Nell’applicazione della presente Convenzione, i rappresentanti degli ambienti interessati alle misure da adottare, ed in particolare i rappresentanti dei datori di lavoro e
 dei lavoratori, dovranno essere consultati in merito alle politiche dell’impiego, in
 modo da tenere pienamente conto della loro esperienza e della loro opinione, e
-
+affinché collaborino pienamente alla elaborazione di dette politiche e portino il
+proprio ausilio per ottenere adesioni in favore di queste ultime.
 2
 
-Conv. n. 122 sulla politica dell’impiego, 1964
+Politica dell’impiego. Conv. n. 122, 1964
 
 0.822.722.2
 
-affinché collaborino pienamente alla elaborazione di dette politiche e portino il
-proprio ausilio per ottenere adesioni in favore di queste ultime.
 Art. 4
 Le ratifiche formali della presente Convenzione saranno comunicate al Direttore
 generale dell’Ufficio internazionale del lavoro che provvederà alla loro registrazione.
@@ -155,7 +151,7 @@ Tutela dei lavoratori
 
 Art. 8
 Il Direttore generale dell’Ufficio internazionale del lavoro comunicherà al Segretario
-generale delle Nazioni Unite5, ai fini della registrazione, in conformità dell’articolo 102 dello Statuto delle Nazioni Unite, le informazioni complete circa le ratifiche e le denunce che avrà registrato secondo gli articoli precedenti.
+generale delle Nazioni Unite4, ai fini della registrazione, in conformità dell’articolo 102 dello Statuto delle Nazioni Unite, le informazioni complete circa le ratifiche e le denunce che avrà registrato secondo gli articoli precedenti.
 Art. 9
 Il consiglio di amministrazione dell’Ufficio internazionale del lavoro quando lo
 riterrà necessario, presenterà alla Conferenza generale un rapporto sull’applicazione
@@ -181,7 +177,7 @@ Art. 11
 Il testo francese e il testo inglese della presente Convenzione fanno ugualmente fede.
 (Seguono le firme)
 
-5
+4
 
 4
 
@@ -189,9 +185,9 @@ RS 0.120
 
 0.822.722.2
 
-Conv. n. 122 sulla politica dell’impiego, 1964
+Politica dell’impiego. Conv. n. 122, 1964
 
-Campo d’applicazione il 29 luglio 20136
+Campo d’applicazione il 10 agosto 20175
 Stati partecipanti
 
 Ratifica
@@ -215,6 +211,7 @@ Cambogia
 Camerun
 Canada
 Ceca, Repubblica
+Ciad
 Cile
 Cina
 Cipro
@@ -235,8 +232,6 @@ Francia
 Gabon
 Georgia
 Germania
-Giamaica
-Giappone
 
 7 gennaio
 12 giugno
@@ -257,6 +252,7 @@ Giappone
 25 maggio
 16 settembre
 1° gennaio
+4 giugno
 24 ottobre
 17 dicembre
 28 luglio
@@ -277,10 +273,8 @@ Giappone
 1° ottobre
 22 giugno
 17 giugno
-10 gennaio
-10 giugno
 
-6
+5
 
 Entrata in vigore
 
@@ -303,6 +297,7 @@ Entrata in vigore
 1970
 1966
 1993
+2015
 1968
 1997
 1966
@@ -323,8 +318,6 @@ Entrata in vigore
 2009
 1993
 1971
-1975
-1986
 
 7 gennaio
 12 giugno
@@ -345,6 +338,7 @@ Entrata in vigore
 25 maggio
 16 settembre
 1° gennaio
+4 giugno
 24 ottobre
 17 dicembre
 28 luglio
@@ -365,8 +359,6 @@ Entrata in vigore
 1° ottobre
 22 giugno
 17 giugno
-10 gennaio
-10 giugno
 
 2010
 1970
@@ -387,6 +379,7 @@ Entrata in vigore
 1971
 1967
 1994
+2016
 1969
 1998
 1967
@@ -407,11 +400,10 @@ Entrata in vigore
 2010
 1994
 1972
-1976
-1987
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE www.eda.admin.ch/trattati
+RU 2013 2499 e 2017 4085.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -423,6 +415,8 @@ Stati partecipanti
 
 Ratifica
 
+Giamaica
+Giappone
 Gibuti
 Giordania
 Grecia
@@ -444,6 +438,7 @@ Libia
 Lituania
 Macedonia
 Madagascar
+Mali
 Marocco
 Mauritania
 Moldova
@@ -466,9 +461,9 @@ Romania
 Ruanda
 Russia
 Saint Vincent e Grenadine
-Senegal
-Serbia
 
+10 gennaio
+10 giugno
 3 agosto
 10 marzo
 7 maggio
@@ -490,6 +485,7 @@ Serbia
 3 marzo
 17 novembre
 21 novembre
+12 aprile
 11 maggio
 30 luglio
 12 agosto
@@ -512,13 +508,13 @@ Serbia
 5 agosto
 22 settembre
 9 novembre
-25 aprile
-24 novembre
 
 6
 
 Entrata in vigore
 
+1975
+1986
 1978
 1966
 1984
@@ -540,6 +536,7 @@ Entrata in vigore
 2004
 1991
 1966
+2016
 1979
 1971
 1996
@@ -562,9 +559,9 @@ Entrata in vigore
 2010
 1967
 2010
-1966
-2000
 
+10 gennaio
+10 giugno
 3 agosto
 10 marzo
 7 maggio
@@ -586,6 +583,7 @@ Entrata in vigore
 3 marzo
 17 novembre
 21 novembre
+12 aprile
 11 maggio
 30 luglio
 12 agosto
@@ -608,9 +606,9 @@ Entrata in vigore
 5 agosto
 22 settembre
 9 novembre
-25 aprile
-24 novembre
 
+1976
+1987
 1979
 1967
 1985
@@ -632,6 +630,7 @@ Entrata in vigore
 2005
 1992
 1967
+2017
 1980
 1972
 1997
@@ -654,20 +653,21 @@ Entrata in vigore
 2011
 1968
 2011
-1967
-2001
 
 0.822.722.2
 
-Conv. n. 122 sulla politica dell’impiego, 1964
+Politica dell’impiego. Conv. n. 122, 1964
 
 Stati partecipanti
 
 Ratifica
 
+Senegal
+Serbia
 Slovacchia
 Slovenia
 Spagna
+Sri Lanka
 Sudan
 Suriname
 Svezia
@@ -675,6 +675,7 @@ Svizzera
 Tagikistan
 Thailandia
 Togo
+Trinidad e Tobago
 Tunisia
 Turchia
 Ucraina
@@ -687,9 +688,12 @@ Vietnam
 Yemen
 Zambia
 
+25 aprile
+24 novembre
 1° gennaio
 29 maggio
 28 dicembre
+3 febbraio
 22 ottobre
 15 giugno
 11 giugno
@@ -697,6 +701,7 @@ Zambia
 26 novembre
 26 febbraio
 30 marzo
+19 settembre
 17 febbraio
 13 dicembre
 19 giugno
@@ -711,9 +716,12 @@ Zambia
 
 Entrata in vigore
 
+1966
+2000
 1993
 1992
 1970
+2016
 1970
 1976
 1965
@@ -721,6 +729,7 @@ Entrata in vigore
 1993
 1969
 2012
+2013
 1966
 1977
 1968
@@ -733,9 +742,12 @@ Entrata in vigore
 1989
 1979
 
+25 aprile
+24 novembre
 1° gennaio
 29 maggio
 28 dicembre
+3 febbraio
 22 ottobre
 15 giugno
 11 giugno
@@ -743,6 +755,7 @@ Entrata in vigore
 26 novembre
 26 febbraio
 30 marzo
+19 settembre
 17 febbraio
 13 dicembre
 19 giugno
@@ -755,9 +768,12 @@ Entrata in vigore
 30 gennaio
 23 ottobre
 
+1967
+2001
 1994
 1993
 1971
+2017
 1971
 1977
 1966
@@ -765,6 +781,7 @@ Entrata in vigore
 1994
 1970
 2013
+2014
 1967
 1978
 1969
