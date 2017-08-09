@@ -4,12 +4,12 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Abkommen von Locarno vom 8. Oktober 1968 zur Errichtung einer Internationalen Klassifikation für gewerbliche Muster und Modelle"
 lang: "de"
-version: "2014-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20140409/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20140409-de-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20170810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Amtlicher deutscher Text gemäss Artikel 14 Absatz 21
+Amtlicher deutscher Text gemäss Artikel 14 Absatz 2
 
 0.232.121.3
 
@@ -17,11 +17,11 @@ Abkommen von Locarno
 zur Errichtung einer Internationalen Klassifikation
 für gewerbliche Muster und Modelle
 Abgeschlossen in Locarno am 8. Oktober 1968
-Von der Bundesversammlung genehmigt am 15. Dezember 19702
+Von der Bundesversammlung genehmigt am 15. Dezember 19701
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Januar 1971
 In Kraft getreten für die Schweiz am 27. April 1971
 
-(Stand am 9. April 2014)
+(Stand am 10. August 2017)
 
 Art. 1
 
@@ -55,12 +55,18 @@ dem durch Artikel 3 festgelegten Verfahren geändert oder ergänzt werden.
 Die Internationale Klassifikation ist in englischer und französischer Sprache
 abgefasst.
 
+b)
+
+Amtliche Texte der Internationalen Klassifikation werden nach Konsultierung
+der beteiligten Regierungen von dem im Übereinkommen zur Errichtung der
+Weltorganisation für geistiges Eigentum2 (im folgenden als «die Organisa-
+
 AS 1971 378; BBl 1970 I 966
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
 AS 1971 377
+SR 0.230
+
+1
+2
 
 1
 
@@ -68,14 +74,9 @@ AS 1971 377
 
 Gewerblicher Rechtsschutz
 
-b)
-
-Amtliche Texte der Internationalen Klassifikation werden nach Konsultierung
-der beteiligten Regierungen von dem im Übereinkommen zur Errichtung der
-Weltorganisation für geistiges Eigentum3 (im folgenden als «die Organisation» bezeichnet) vorgesehenen Internationalen Büro für geistiges Eigentum
+tion» bezeichnet) vorgesehenen Internationalen Büro für geistiges Eigentum
 (im folgenden als «das Internationale Büro» bezeichnet) in anderen Sprachen
 hergestellt, die die in Artikel 5 bezeichnete Versammlung bestimmen kann.
-
 Art. 2
 
 Anwendung und rechtliche Bedeutung der Internationalen
@@ -110,19 +111,16 @@ besonderen Verbandes die alphabetische Warenliste und die erläuternden Anmerkun
 3) Änderungs- oder Ergänzungsvorschläge zur Internationalen Klassifikation können
 von der Behörde eines jeden Landes des besonderen Verbandes oder vom Internationalen Büro gemacht werden. Jeder von einer Behörde ausgehende Vorschlag
 wird von dieser dem Internationalen Büro mitgeteilt. Die Vorschläge der Behörden
-3
+und des Internationalen Büros werden von diesem den Mitgliedern des Sachverständigenausschusses spätestens zwei Monate vor der Sitzung, in der diese Vorschläge
+geprüft werden sollen, übermittelt.
 
 2
-
-SR 0.230
 
 Errichtung der internationalen Klassifikation
 für gewerbliche Muster und Modelle. Abk. von Locarno
 
 0.232.121.3
 
-und des Internationalen Büros werden von diesem den Mitgliedern des Sachverständigenausschusses spätestens zwei Monate vor der Sitzung, in der diese Vorschläge
-geprüft werden sollen, übermittelt.
 4) Die Beschlüsse des Sachverständigenausschusses über Änderungen und Ergänzungen der Internationalen Klassifikation bedürfen der einfachen Mehrheit der Länder des besonderen Verbandes. Haben sie jedoch die Bildung einer neuen Klasse oder
 die Überführung von Waren aus einer Klasse in eine andere zur Folge, ist Einstimmigkeit erforderlich.
 5) Die Sachverständigen können schriftlich abstimmen.
@@ -169,22 +167,18 @@ entsandt hat.
 Die Versammlung, vorbehaltlich des Artikels 3,
 i) behandelt alle Fragen betreffend die Erhaltung und die Entwicklung des
 besonderen Verbandes sowie die Anwendung dieses Abkommens;
-
-3
+ii) erteilt dem Internationalen Büro Weisungen für die Vorbereitung der
+Revisionskonferenzen;
+iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der
+Organisation (im folgenden als «der Generaldirektor» bezeichnet) be3
 
 0.232.121.3
 
 Gewerblicher Rechtsschutz
 
-ii)
-
-erteilt dem Internationalen Büro Weisungen für die Vorbereitung der
-Revisionskonferenzen;
-iii) prüft und billigt die Berichte und die Tätigkeit des Generaldirektors der
-Organisation (im folgenden als «der Generaldirektor» bezeichnet)
-betreffend den besonderen Verband und erteilt ihm alle zweckdienlichen
+treffend den besonderen Verband und erteilt ihm alle zweckdienlichen
 Weisungen in Fragen, die in die Zuständigkeit des besonderen Verbandes fallen,
-iv) legt das Programm fest, beschliesst den Zweijahres-Haushaltsplan4 des
+iv) legt das Programm fest, beschliesst den Zweijahres-Haushaltsplan3 des
 besonderen Verbandes und billigt seine Rechnungsabschlüsse;
 v) beschliesst die Finanzvorschriften des besonderen Verbandes;
 vi) beschliesst über die Herstellung amtlicher Texte der Internationalen
@@ -202,7 +196,7 @@ b)
 
 3) a)
 
-4
+3
 
 4
 
@@ -227,6 +221,9 @@ ein, innerhalb einer Frist von drei Monaten vom Zeitpunkt der Mitteilung an
 schriftlich ihre Stimme oder Stimmenthaltung bekannt zu geben. Entspricht
 nach Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme
 oder Stimmenthaltung bekanntgegeben haben, mindestens der Zahl der
+Länder, die für die Erreichung des Quorums während der Tagung gefehlt
+hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche
+Mehrheit noch vorhanden ist.
 
 Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
 23. Nov. 1981 (AS 1983 1092).
@@ -234,12 +231,9 @@ Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schwe
 Errichtung der internationalen Klassifikation
 für gewerbliche Muster und Modelle. Abk. von Locarno
 
-0.232.121.3
-
-Länder, die für die Erreichung des Quorums während der Tagung gefehlt
-hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche
-Mehrheit noch vorhanden ist.
 d)
+
+0.232.121.3
 
 Vorbehaltlich des Artikels 8 Absatz 2 fasst die Versammlung ihre Beschlüsse
 mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.
@@ -255,7 +249,7 @@ Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
 4) a)
 
 Die Versammlung tritt nach Einberufung durch den Generaldirektor alle zwei
-Jahre5 einmal zu einer ordentlichen Tagung zusammen, und zwar, abgesehen
+Jahre4 einmal zu einer ordentlichen Tagung zusammen, und zwar, abgesehen
 von aussergewöhnlichen Fällen, zu derselben Zeit und an demselben Ort wie
 die Generalversammlung der Organisation.
 
@@ -293,10 +287,15 @@ Generaldirektor oder ein von ihm bestimmtes Mitglied des Personals ist von Amts
 wegen Sekretär dieser Organe.
 3) a)
 
-5
-
 Das Internationale Büro bereitet nach den Weisungen der Versammlung die
 Konferenzen zur Revision der Bestimmungen des Abkommens mit Ausnahme der Artikel 5 bis 8 vor.
+
+b)
+
+Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen
+zwischenstaatliche sowie internationale nichtstaatliche Organisationen konsultieren.
+
+4
 
 Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
 23. Nov. 1981 (AS 1983 1092).
@@ -304,15 +303,9 @@ Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schwe
 5
 
 0.232.121.3
+c)
 
 Gewerblicher Rechtsschutz
-
-b)
-
-Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen
-zwischenstaatliche sowie internationale nichtstaatliche Organisationen konsultieren.
-
-c)
 
 Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne
 Stimmrecht an den Beratungen dieser Konferenzen teil.
@@ -372,11 +365,6 @@ aller Länder.
 
 6
 
-Errichtung der internationalen Klassifikation
-für gewerbliche Muster und Modelle. Abk. von Locarno
-
-0.232.121.3
-
 c)
 
 Die Beiträge werden am 1. Januar jedes Jahres fällig.
@@ -385,12 +373,17 @@ d)
 
 Ein Land, das mit der Zahlung seiner Beiträge im Rückstand ist, kann sein
 Stimmrecht in keinem der Organe des besonderen Verbandes ausüben, wenn
+
+Errichtung der internationalen Klassifikation
+für gewerbliche Muster und Modelle. Abk. von Locarno
+
+0.232.121.3
+
 der rückständige Betrag die Summe der von ihm für die zwei vorhergehenden
 vollen Jahre geschuldeten Beiträge erreicht oder übersteigt. Jedoch kann jedes
 dieser Organe einem solchen Land gestatten, das Stimmrecht in diesem Organ
 weiter auszuüben, wenn und solange es überzeugt ist, dass der Zahlungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände
 ist.
-
 e)
 
 Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
@@ -432,13 +425,7 @@ Jahres wirksam, in dem sie notifiziert worden ist.
 8) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem
 oder mehreren Ländern des besonderen Verbandes oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Versammlung
 bestimmt werden.
-
-7
-
-0.232.121.3
 Art. 8
-
-Gewerblicher Rechtsschutz
 
 Änderung der Artikel 5 bis 8
 
@@ -446,6 +433,13 @@ Gewerblicher Rechtsschutz
 Land des besonderen Verbandes oder vom Generaldirektor vorgelegt werden. Diese
 Vorschläge werden vom Generaldirektor mindestens sechs Monate, bevor sie in der
 Versammlung beraten werden, den Ländern des besonderen Verbandes mitgeteilt.
+
+7
+
+0.232.121.3
+
+Gewerblicher Rechtsschutz
+
 2) Jede Änderung der in Absatz 1 bezeichneten Artikel wird von der Versammlung
 beschlossen. Der Beschluss erfordert drei Viertel der abgegebenen Stimmen; jede
 Änderung des Artikels 5 und dieses Absatzes erfordert jedoch vier Fünftel der abgegebenen Stimmen.
@@ -462,7 +456,7 @@ Art. 9
 
 Ratifikation und Beitritt; Inkrafttreten
 
-1) Jedes Vertragsland der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums6 kann dieses Abkommen ratifizieren, wenn es dieses unterzeichnet
+1) Jedes Vertragsland der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums5 kann dieses Abkommen ratifizieren, wenn es dieses unterzeichnet
 hat, oder ihm beitreten, wenn es dieses Abkommen nicht unterzeichnet hat.
 2) Die Ratifikations- und Beitrittsurkunden werden beim Generaldirektor hinterlegt.
 3) a)
@@ -483,10 +477,17 @@ Art. 10
 
 Geltung und Dauer des Abkommens
 
-Dieses Abkommen hat dieselbe Geltung und Dauer wie die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums7.
+Dieses Abkommen hat dieselbe Geltung und Dauer wie die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums6.
+Art. 11
 
+Revision der Artikel 1 bis 4 und 9 bis 15
+
+1) Die Artikel 1 bis 4 und 9 bis 15 dieses Abkommens können Revisionen unterzogen
+werden, um wünschenswerte Verbesserungen einzuführen.
+2) Jede Revision soll Gegenstand einer Konferenz sein, die zwischen den Delegierten
+der Mitgliedländer des besonderen Verbandes stattfindet.
+5
 6
-7
 
 8
 
@@ -496,17 +497,9 @@ SR. 0.232.01/04
 Errichtung der internationalen Klassifikation
 für gewerbliche Muster und Modelle. Abk. von Locarno
 
-Art. 11
+Art. 12
 
 0.232.121.3
-
-Revision der Artikel 1 bis 4 und 9 bis 15
-
-1) Die Artikel 1 bis 4 und 9 bis 15 dieses Abkommens können Revisionen unterzogen
-werden, um wünschenswerte Verbesserungen einzuführen.
-2) Jede Revision soll Gegenstand einer Konferenz sein, die zwischen den Delegierten
-der Mitgliedländer des besonderen Verbandes stattfindet.
-Art. 12
 
 Kündigung
 
@@ -523,7 +516,7 @@ Art. 13
 
 Hoheitsgebiete
 
-Artikel 24 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums8 ist auf dieses Abkommen anzuwenden.
+Artikel 24 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums7 ist auf dieses Abkommen anzuwenden.
 Art. 14
 1) a)
 
@@ -541,8 +534,15 @@ die es verlangt.
 Nationen registrieren.
 5) Der Generaldirektor notifiziert den Regierungen aller Länder des besonderen
 Verbandes den Zeitpunkt des Inkrafttretens dieses Abkommens, die Unterzeichnungen, die Hinterlegungen von Ratifikations- oder Beitrittsurkunden, die Annahmen der
+Änderungen dieses Abkommens und den Zeitpunkt des Inkrafttretens dieser Änderungen und die Notifikationen von Kündigungen.
+Art. 15
 
-8
+Übergangsbestimmung
+
+Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen in
+diesem Abkommen auf das Internationale Büro der Organisation oder der Generaldirektor als Bezugnahmen auf die Vereinigten Internationalen Büros zum Schutz des
+geistigen Eigentums (BIRPI) oder ihren Direktor.
+7
 
 SR 0.232.04 und 0.232.01/.03 Art. 16bis
 
@@ -552,14 +552,6 @@ SR 0.232.04 und 0.232.01/.03 Art. 16bis
 
 Gewerblicher Rechtsschutz
 
-Änderungen dieses Abkommens und den Zeitpunkt des Inkrafttretens dieser Änderungen und die Notifikationen von Kündigungen.
-Art. 15
-
-Übergangsbestimmung
-
-Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen in
-diesem Abkommen auf das Internationale Büro der Organisation oder der Generaldirektor als Bezugnahmen auf die Vereinigten Internationalen Büros zum Schutz des
-geistigen Eigentums (BIRPI) oder ihren Direktor.
 Zu Urkund dessen haben die Bevollmächtigten dieses Abkommen unterzeichnet.
 Geschehen in Locarno am 8. Oktober 1968.
 (Es folgen die Unterschriften)
@@ -571,16 +563,15 @@ für gewerbliche Muster und Modelle. Abk. von Locarno
 
 0.232.121.3
 
-Anhang9
+Anhang8
 
 Einteilung der Klassen und Unterklassen der Internationalen
 Klassifikation
 
-9
+8
 
-Die Änd. zum Anhang werden in der AS nicht mehr veröffentlicht und finden sich daher
-nicht in der SR. Für alle Auskünfte über die Liste wende man sich an das Eidg. Institut für
-Geistiges Eigentum, 3003 Bern, wenden.
+Dieser Anhang wird in der AS nicht veröffentlicht. Für Auskünfte wende man sich an das
+Eidg. Institut für Geistiges Eigentum, 3003 Bern (www.ige.ch) wenden.
 
 11
 
@@ -611,11 +602,11 @@ gehen zu Lasten der von ihnen vertretenen Länder.
 Errichtung der internationalen Klassifikation
 für gewerbliche Muster und Modelle. Abk. von Locarno
 
-Geltungsbereich am 9. April 201410
+Geltungsbereich am 10. August 20179
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
+Beitritt (B
 Nachfolgeerklärung (N)
 
 Inkrafttreten
@@ -648,6 +639,7 @@ Guinea
 Irland
 Island
 Italien
+Japan
 Kasachstan
 Kirgisistan
 Korea (Nord-)
@@ -655,6 +647,7 @@ Korea (Süd-)
 Kroatien
 Kuba
 Lettland
+Malawi
 
 9. Februar
 2009 B
@@ -736,6 +729,8 @@ Lettland
 23. Dezember 1994 B
 2. Mai
 1975
+24. Juni
+2014 B
 7. August
 2002 B
 10. September 1998 B
@@ -749,6 +744,8 @@ Lettland
 1998 B
 14. Januar
 2005 B
+24. Juli
+1995 B
 
 13. September 1975
 13. September 1975
@@ -765,6 +762,7 @@ Lettland
 1995
 12. August
 1975
+24. September 2014
 7. November 2002
 10. Dezember 1998
 6. Juni
@@ -777,12 +775,14 @@ Lettland
 1998
 14. April
 2005
+24. Oktober
+1995
 
-10
+9
 
-AS 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191 und
-2014 963. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (www.eda.admin.ch/vertraege).
+AS 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191
+2014 963, 2017 4053. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -793,12 +793,11 @@ Gewerblicher Rechtsschutz
 Vertragsstaaten
 
 Ratifikation
-Beitritt (B)
+Beitritt (B
 Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Malawi
 Mazedonien
 Mexiko
 Moldau
@@ -828,8 +827,6 @@ Uruguay
 Usbekistan
 Vereinigtes Königreich
 
-24. Juli
-1995 B
 23. Juli
 1993 N
 26. Oktober
@@ -878,8 +875,6 @@ Vereinigtes Königreich
 21. Juli
 2003 B
 
-24. Oktober
-1995
 8. September 1991
 26. Januar
 2001
@@ -929,12 +924,9 @@ Vereinigtes Königreich
 21. Oktober
 2003
 
-*
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.ompi.org/treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 
 14
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
-Eigentum: www.ompi.org/treaties eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.

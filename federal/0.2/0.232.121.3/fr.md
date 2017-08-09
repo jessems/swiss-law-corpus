@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels"
 lang: "fr"
-version: "2014-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20140409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20140409-fr-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20170810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19701
 Instrument de ratification déposé par la Suisse le 27 janvier 1971
 Entré en vigueur pour la Suisse le 27 avril 1971
 
-(Etat le 9 avril 2014)
+(Etat le 10 août 2017)
 
 Art. 1
 
@@ -176,8 +176,9 @@ vi) décide de l’établissement des textes officiels de la classification inte
 vii) crée, indépendamment du Comité d’experts institué par l’art. 3, les
 autres comités d’experts et les groupes de travail qu’elle juge utiles à la
 réalisation des objectifs de l’Union particulière;
-viii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
-gouvernementales qui peuvent être admis à ses réunions en qualité
+viii) décide quels sont les pays non membres de l’Union particulière et
+quelles sont les organisations intergouvernementales et internationales
+non gouvernementales qui peuvent être admis à ses réunions en qualité
 d’observateurs;
 ix) adopte les modifications à apporter aux art. 5 à 8;
 x) entreprend toute autre action appropriée en vue d’atteindre les objectifs
@@ -236,7 +237,8 @@ Ar. de Locarno
 4) a)
 
 L’Assemblée se réunit une fois tous les deux ans4 en session ordinaire, sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la
+même période et au même lieu que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -290,8 +292,15 @@ Le Directeur général et les personnes désignées par lui prennent part, sans
 droit de vote, aux délibérations dans ces conférences.
 
 4) Le Bureau international exécute toutes autres tâches qui lui sont attribuées.
+Art. 7
+1) a)
+b)
 
 4
+
+Finances
+L’Union particulière a un budget.
+Le budget de l’Union particulière comprend les recettes et les dépenses propres à l’Union particulière, sa contribution au budget des dépenses commu-
 
 Nouvelle teneur selon les amendements du 2 oct. 1979, en vigueur pour la Suisse depuis
 le 23 nov. 1981 (RO 1983 1092).
@@ -299,19 +308,11 @@ le 23 nov. 1981 (RO 1983 1092).
 5
 
 0.232.121.3
-Art. 7
-1) a)
 
 Propriété industrielle
 
-Finances
-L’Union particulière a un budget.
-
-b)
-
-Le budget de l’Union particulière comprend les recettes et les dépenses propres à l’Union particulière, sa contribution au budget des dépenses communes aux Unions, ainsi que, le cas échéant, la somme mise à la disposition du
+nes aux Unions, ainsi que, le cas échéant, la somme mise à la disposition du
 budget de la Conférence de l’Organisation.
-
 c)
 
 Sont considérées comme dépenses communes aux Unions les dépenses qui
@@ -367,20 +368,21 @@ son arriéré est égal ou supérieur à celui des contributions dont il est red
 aussi longtemps que ce dernier estime que le retard résulte de circonstances
 exceptionnelles et inévitables.
 
-6
-
-Classification internationale pour les dessins et modèles industriels.
-Ar. de Locarno
-
 e)
-
-0.232.121.3
 
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
 5) Le montant des taxes et sommes dues pour des services rendus par le Bureau
 international au titre de l’Union particulière est fixé par le Directeur général, qui fait
 rapport à l’Assemblée.
+
+6
+
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
+
+0.232.121.3
+
 6) a)
 
 L’Union particulière possède un fonds de roulement constitué par un versement unique effectué par chaque pays de l’Union particulière. Si le fonds
@@ -428,16 +430,16 @@ de l’art. 5 et du présent alinéa requiert les quatre cinquièmes des votes e
 réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
 quarts des pays qui étaient membres de l’Union particulière au moment où la modification a été adoptée. Toute modification desdits articles ainsi acceptée lie tous les
-7
-
-0.232.121.3
-
-Propriété industrielle
-
 pays qui sont membres de l’Union particulière au moment où la modification entre
 en vigueur ou qui en deviennent membres à une date ultérieure; toutefois, toute
 modification qui augmente les obligations financières des pays de l’Union particulière ne lie que ceux qui ont notifié leur acceptation de ladite modification.
+
+7
+
+0.232.121.3
 Art. 9
+
+Propriété industrielle
 
 Ratification, adhésion; entrée en vigueur
 
@@ -485,6 +487,10 @@ l’a faite, l’Arrangement restant en vigueur et exécutoire à l’égard des
 l’Union particulière.
 2) La dénonciation prend effet un an après le jour où le Directeur général a reçu la
 notification.
+3) La faculté de dénonciation prévue par le présent article ne peut être exercée par
+un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il est
+devenu membre de l’Union particulière.
+
 5
 6
 
@@ -496,12 +502,9 @@ RS 0.232.01/.04
 Classification internationale pour les dessins et modèles industriels.
 Ar. de Locarno
 
-0.232.121.3
-
-3) La faculté de dénonciation prévue par le présent article ne peut être exercée par
-un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il est
-devenu membre de l’Union particulière.
 Art. 13
+
+0.232.121.3
 
 Territoires
 
@@ -538,6 +541,10 @@ Jusqu’à l’entrée en fonctions du premier Directeur général, les référe
 présent Arrangement, au Bureau international de l’Organisation ou au Directeur
 général sont considérées comme se rapportant respectivement aux Bureaux internationaux réunis pour la protection de la propriété intellectuelle (BIRPI), ou à leur
 Directeur.
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
+Arrangement.
+Fait à Locarno, le 8 octobre 1968.
+(Suivent les signatures)
 
 7
 
@@ -549,33 +556,22 @@ RS 0.232.04 et 0.232.01/.03 art. 16bis
 
 Propriété industrielle
 
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
-Arrangement.
-Fait à Locarno, le 8 octobre 1968.
-(Suivent les signatures)
+Annexe8
+
+Liste des classes et des sous-classes de la classification
+internationale
+
+8
 
 10
+
+Cette annexe n’est pas pubiée au RO. Pour tout renseignement sur la liste des classes et
+des sous-classes, s’adresser à l’Office fédéral de la propriété intellectuelle, 3003 Berne.
 
 Classification internationale pour les dessins et modèles industriels.
 Ar. de Locarno
 
 0.232.121.3
-
-Annexe8
-
-Liste des classes et des sous-classes de la classification internationale
-
-8
-
-Les modifications de cette annexe ne sont plus publiées au RO. L’annexe ne figure par
-conséquent plus dans le présent recueil. Pour tout renseignement sur la liste des classes et
-des sous-classes, s’adresser à l’Office fédéral de la propriété intellectuelle, 3003 Berne.
-
-11
-
-0.232.121.3
-
-Propriété industrielle
 
 Résolution
 Adoptée par la Conférence de Locarno le 7 octobre 1968
@@ -595,14 +591,13 @@ prendra une décision au sujet des projets visés à l’al. 2) ci-dessus.
 5) Les frais de voyage et de séjour des membres du Comité provisoire sont à la
 charge des pays qu’ils représentent.
 
-12
-
-Classification internationale pour les dessins et modèles industriels.
-Ar. de Locarno
+11
 
 0.232.121.3
 
-Champ d’application le 9 avril 20149
+Propriété industrielle
+
+Champ d’application le 10 août 20179
 Etats parties
 
 Ratification
@@ -645,6 +640,7 @@ Hongrie
 Irlande
 Islande
 Italie
+Japon
 Kazakhstan
 Kirghizistan
 
@@ -767,6 +763,7 @@ Kirghizistan
 9 juillet
 23 décembre
 2 mai
+24 juin
 7 août
 10 septembre
 
@@ -777,6 +774,7 @@ Kirghizistan
 1970 A
 1994 A
 1975
+2014 A
 2002 A
 1998 A
 
@@ -787,6 +785,7 @@ Kirghizistan
 27 avril
 9 avril
 12 août
+24 septembre
 7 novembre
 10 décembre
 
@@ -797,22 +796,22 @@ Kirghizistan
 1971
 1995
 1975
+2014
 2002
 1998
 
 9
 
+12
+
 Entrée en vigueur
 
 RO 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191,
-2014 963. Une version du champ d’application mise à jour est publiée sur le site web du
-DFAE (www.dfae.admin.ch/traites).
+2014 963, 2017 4053. Une version du champ d’application mise à jour est publiée sur le
+site web du DFAE (www.dfae.admin.ch/traites).
 
-13
-
-0.232.121.3
-
-Propriété industrielle
+Classification internationale pour les dessins et modèles industriels.
+Ar. de Locarno
 
 Etats parties
 
@@ -877,9 +876,7 @@ Uruguay
 7 avril
 19 octobre
 
-*
-
-14
+0.232.121.3
 
 Entrée en vigueur
 
@@ -967,8 +964,15 @@ Entrée en vigueur
 2009
 2000
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la
-propriété intellectuelle: www.ompi.org/treaties/fr ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété
+intellectuelle: www.ompi.org/treaties/fr ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+13
+
+0.232.121.3
+
+14
+
+Propriété industrielle
