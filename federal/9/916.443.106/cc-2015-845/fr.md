@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170701-fr-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170810-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 1er juillet 2017)
+du 18 novembre 2015 (Etat le 10 août 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -262,12 +262,12 @@ l’annexe A section I de la directive 90/425/CEE, JO L 268 du
 
 Mise à jour selon le ch. I des O de l’OSAV du 21 déc. 2015 (RO 2015 5939),
 du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
-(RO 2016 1661), du 11 juil. 2016 (RO 2016 2557), du 11 oct. 2016 (RO 2016 3437), du
-13 oct. 2016 (RO 2016 3441), du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016
-(RO 2016 3697), du 4 janv. 2017 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du
-9 mars 2017 (RO 2017 703), du 24 mars 2017 (RO 2017 1679), du 29 mai 2017
-(RO 2017 3265), du 30 mai 2017 (RO 2017 3269) et du 27 juin 2017, en vigueur depuis
-le 1er juil. 2017 (RO 2017 3635).
+(RO 2016 1661), du 11 oct. 2016 (RO 2016 3437), du 13 oct. 2016 (RO 2016 3441),
+du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
+(RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
+du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
+(RO 2017 3269), du 27 juin 2017 (RO 2017 3635) et du 8 août 2017, en vigueur depuis le
+10 août 2017 (RO 2017 3969).
 
 4
 
@@ -649,11 +649,10 @@ p. 25
 43. Décision
 2007/453/CE
 
-Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant
-le statut au regard de l’ESB des Etats membres ou des pays tiers, ou de
-leurs régions, en fonction de leur risque d’ESB, JO L 172 du
+Décision 2007/453/CE de la Commission du 29 juin 2007 déterminant le statut au regard de l’ESB des Etats membres ou des pays tiers,
+ou de leurs régions, en fonction de leur risque d’ESB, JO L 172 du
 30.6.2007, p. 84; modifiée en dernier lieu par la décision d’exécution
-(UE) 2016/1100, JO L 182 du 7.7.2016, p. 47.
+(UE) 2017/1396, JO L 197 du 28.7.2017, p. 9.
 
 44. Décision
 2007/642/CE
@@ -706,7 +705,7 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
 que les règles en matière de certification vétérinaire, JO L 226 du
 23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2017/481, JO L 75 du 21.3.2017, p. 15.
+(UE) 2017/1414, JO L 203 du 4.8.2017, p. 4.
 
 50. Décision
 2008/866/CE
@@ -1266,8 +1265,8 @@ oléo-margarine et huile de suif
 Autres graisses et huiles animales et
 Tous
 leurs fractions
-Tous
 Saucisses, saucissons et produits similaires,
+Tous
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
 Tous

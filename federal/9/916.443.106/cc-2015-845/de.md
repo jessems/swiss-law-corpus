@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170701-de-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 1. Juli 2017)
+vom 18. November 2015 (Stand am 10. August 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -253,13 +253,13 @@ ABl. L 232 vom 5.8.2014, S. 5.
 5
 
 Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
-14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016 (AS
-2016 1661), vom 11. Juli 2016 (AS 2016 2557), vom 11. Okt. 2016 (AS 2016 3437), vom
-13. Okt. 2016 (AS 2016 3441), vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016
-(AS 2016 3697), vom 4. Jan. 2017 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471),
-vom 9. März 2017 (AS 2017 703), vom 24. März 2017 (AS 2017 1679), vom
-29. Mai 2017 (AS 2017 3265), vom 30. Mai 2017 (AS 2017 3269) und vom
-27. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 3635).
+14. Jan. 2016 (AS 2016 55), vom 30. März 2016 (AS 2016 1045), vom 27. Mai 2016
+(AS 2016 1661), vom 11. Okt. 2016 (AS 2016 3437), vom 13. Okt. 2016 (AS 2016 3441),
+vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017
+(AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703),
+vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
+30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635) und vom
+8. Aug. 2017, in Kraft seit 10. Aug. 2017 (AS 2017 3969).
 
 4
 
@@ -649,7 +649,7 @@ Entscheidung 2007/453/EG der Kommission vom 29. Juni 2007 zur
 Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder
 Gebieten davon nach ihrem BSE-Risiko, ABl. L 172 vom 30.6.2007,
 S. 84; zuletzt geändert durch Durchführungsbeschluss (EU)
-2016/1100, ABl. L 182 vom 7.7.2016, S. 47.
+2017/1396, ABl. L 197 vom 28.7.2017, S. 9.
 
 44. Entscheidung
 2007/642/EG
@@ -706,8 +706,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2017/481, ABl. L 75
-vom 21.3.2017, S. 15.
+geändert durch Durchführungsverordnung (EU) 2017/1414,
+ABl. L 203 vom 4.8.2017, S. 4.
 
 50. Entscheidung
 2008/866/EG

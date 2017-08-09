@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170701-it-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 1° luglio 2017)
+del 18 novembre 2015 (Stato 10 agosto 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -254,12 +254,12 @@ esecuzione (UE) n. 846/2014, GU L 232 del 5.8.2014, pag. 5.
 
 Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 14 gen. 2016 (RU 2016 55), del 30 mar. 2016 (RU 2016 1045), del 27 mag. 2016 (RU
-2016 1661), dell’11 lug. 2016 (RU 2016 2557), dell’11 ott. 2016 (RU 2016 3437), del 13
-ott. 2016 (RU 2016 3441), del 3 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016
-3697), del 4 gen. 2017 (RU 2017 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017
-(RU 2017 703), del 24 mar. 2017 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del
-30 mag. 2017 (RU 2017 3269) e del 27 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017
-3635).
+2016 1661), dell’11 ott. 2016 (RU 2016 3437), del 13 ott. 2016 (RU 2016 3441), del 3
+nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017
+107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
+(RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
+del 27 giu. 2017 (RU 2017 3635) e dell’8 ago. 2017, in vigore dal 10 ago. 2017 (RU 2017
+3969).
 
 4
 
@@ -621,8 +621,8 @@ Decisione 2007/453/CE della Commissione, del 29 giugno 2007, che
 fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro,
 di un paese terzo o di una delle loro regioni sulla base del loro rischio
 di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla
-decisione di esecuzione (UE) 2016/1100, GU L 182 del 7.7.2016,
-pag. 47.
+decisione di esecuzione (UE) 2017/1396, GU L 197 del 28.7.2017,
+pag. 9.
 
 44. Decisione
 2007/642/CE
@@ -673,7 +673,7 @@ dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro territori,
 zone o compartimenti da cui sono consentiti le importazioni e il
 transito nella Comunità di pollame e prodotti a base di pollame e che
 definisce le condizioni di certificazione veterinaria, GU L 226 del
-23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2017/481, GU L 75 del 21.3.2017, pag. 15.
+23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2017/1414, GU L 203 del 4.8.2017, pag. 4.
 50. Decisione
 2008/866/CE
 
