@@ -4,23 +4,23 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Convenzione n. 154 del 19 giugno 1981 concernente la promozione della negoziazione collettiva"
 lang: "it"
-version: "2013-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20130320/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20130320-it-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20170810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.822.725.4
 
 Convenzione n. 154
 concernente la promozione della negoziazione collettiva
 Conchiusa a Ginevra il 19 giugno 1981
-Approvata dall’Assemblea federale il 19 settembre 19832
+Approvata dall’Assemblea federale il 19 settembre 19831
 Ratificata con strumento depositato dalla Svizzera il 16 novembre 1983
 Entrata in vigore per la Svizzera il 16 novembre 1984
 
-(Stato 20 marzo 2013)
+(Stato 10 agosto 2017)
 
 La Conferenza generale dell’Organizzazione Internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio Internazionale
@@ -31,11 +31,11 @@ nazioni del mondo programmi intesi a conseguire ... il riconoscimento effettivo 
 diritto di procedere a negoziazioni collettive», e prendendo atto che tale principio è
 «integralmente applicabile a tutti i popoli del mondo»;
 Tenendo conto dell’importanza fondamentale delle esistenti norme internazionali
-contenute nella Convenzione del 19483 concernente la libertà sindacale e la protezione del diritto sindacale; nella Convenzione del 19494 sul diritto di organizzazione
+contenute nella Convenzione del 19482 concernente la libertà sindacale e la protezione del diritto sindacale; nella Convenzione del 19493 sul diritto di organizzazione
 e di negoziazione collettiva; nella Raccomandazione del 1951 concernente i contratti
 collettivi; nella Raccomandazione del 1951 sulla conciliazione e l’arbitrato volontari; nella Convenzione e nella Raccomandazione del 1978 sui rapporti di lavoro
-nella funzione pubblica5 e nella Convenzione e nella Raccomandazione del 1978
-sull’amministrazione del lavoro6;
+nella funzione pubblica4 e nella Convenzione e nella Raccomandazione del 1978
+sull’amministrazione del lavoro5;
 Considerando che è auspicabile compiere maggiori sforzi per realizzare gli scopi di
 queste norme, e particolarmente i principi generali contenuti nell’articolo 4 della
 Convenzione del 1949 sul diritto di organizzazione e di negoziazione collettiva, e
@@ -48,17 +48,14 @@ che queste proposte devono assumere la forma di una convenzione internazionale,
 
 RU 1984 1279; FF 1983 I 25
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della.
-presente Raccolta.
-2
 RU 1984 1278
-3
+2
 RS 0.822.719.7
-4
+3
 RS 0.822.719.9
-5
+4
 RS 0.822.725.1
-6
+5
 RS 0.822.725.0
 
 1
@@ -109,7 +106,7 @@ venga utilizzata per indebolire la posizione delle organizzazioni dei lavoratori
 
 2
 
-Promozione della negoziazione collettiva
+Promozione della negoziazione collettiva. Conv. n. 154
 
 0.822.725.4
 
@@ -196,7 +193,7 @@ effetto soltanto un anno dopo la sua registrazione.
 
 4
 
-Promozione della negoziazione collettiva
+Promozione della negoziazione collettiva. Conv. n. 154
 
 0.822.725.4
 
@@ -216,7 +213,7 @@ Membri dell’Organizzazione sulla data di entrata in vigore della presente Conv
 Art. 14
 Il Direttore Generale dell’Ufficio Internazionale del Lavoro comunicherà al Segretario Generale delle Nazioni Unite informazioni complete su tutte le ratifiche e tutti gli
 atti di denuncia registrati conformemente ai precedenti articoli, ai fini della relativa
-registrazione conformemente all’articolo 102 dello Statuto delle Nazioni Unite7.
+registrazione conformemente all’articolo 102 dello Statuto delle Nazioni Unite6.
 Art. 15
 Ogniqualvolta lo riterrà necessario, il Consiglio d’amministrazione dell’Ufficio
 Internazionale del Lavoro sottoporrà alla Conferenza Generale un rapporto
@@ -228,7 +225,7 @@ Art. 16
 totale o parziale della presente Convenzione e purché la nuova Convenzione non
 disponga altrimenti:
 
-7
+6
 
 a)
 
@@ -259,9 +256,9 @@ Le versioni francese e inglese della presente Convenzione fanno egualmente fede.
 
 0.822.725.4
 
-Promozione della negoziazione collettiva
+Promozione della negoziazione collettiva. Conv. n. 154
 
-Campo d’applicazione il 20 marzo 20138
+Campo d’applicazione il 10 agosto 20177
 Stati partecipanti
 
 Ratifica
@@ -275,6 +272,7 @@ Belarus
 Belgio
 Belize
 Benin
+Bosnia ed Erzegovina
 Brasile
 Cipro
 Colombia
@@ -285,6 +283,7 @@ Guatemala
 Kirghizistan
 Lettonia
 Lituania
+Macedonia
 Marocco
 Maurizio
 Moldova
@@ -303,8 +302,7 @@ Suriname
 Svezia
 Svizzera
 Tanzania
-Ucraina
-Uganda
+Tunisia
 
 24 luglio
 16 settembre
@@ -315,6 +313,7 @@ Uganda
 29 marzo
 22 giugno
 10 gennaio
+26 settembre
 10 luglio
 16 gennaio
 8 dicembre
@@ -325,6 +324,7 @@ Uganda
 22 dicembre
 25 luglio
 26 settembre
+22 luglio
 3 aprile
 23 novembre
 14 febbraio
@@ -343,10 +343,9 @@ Uganda
 11 agosto
 16 novembre
 14 agosto
-16 maggio
-27 marzo
+11 febbraio
 
-8
+7
 
 Entrata in vigore
 
@@ -359,6 +358,7 @@ Entrata in vigore
 1988
 1999
 2012
+2014
 1992
 1989
 2000
@@ -369,6 +369,7 @@ Entrata in vigore
 2003
 1994
 1994
+2013
 2009
 2011
 1997
@@ -387,8 +388,7 @@ Entrata in vigore
 1982
 1983
 1998
-1994
-1990
+2014
 
 24 luglio
 16 settembre
@@ -399,6 +399,7 @@ Entrata in vigore
 29 marzo
 22 giugno
 10 gennaio
+26 settembre
 10 luglio
 16 gennaio
 8 dicembre
@@ -409,6 +410,7 @@ Entrata in vigore
 22 dicembre
 25 luglio
 26 settembre
+22 luglio
 3 aprile
 23 dicembre
 14 febbraio
@@ -427,8 +429,7 @@ Entrata in vigore
 11 agosto
 16 novembre
 14 agosto
-16 maggio
-27 marzo
+11 febbraio
 
 2003
 2003
@@ -439,6 +440,7 @@ Entrata in vigore
 1989
 2000
 2013
+2015
 1993
 1990
 2001
@@ -449,6 +451,7 @@ Entrata in vigore
 2004
 1995
 1995
+2014
 2010
 2011
 1998
@@ -467,13 +470,11 @@ Entrata in vigore
 1983
 1984
 1999
-1995
-1991
+2015
 
-Completa quelli in RU 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213 e
-2013 1089.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213, 2013 1089 e 2017 4087.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 7
 
@@ -485,11 +486,15 @@ Stati partecipanti
 
 Ratifica
 
+Ucraina
+Uganda
 Ungheria
 Uruguay
 Uzbekistan
 Zambia
 
+16 maggio
+27 marzo
 4 gennaio
 19 giugno
 15 dicembre
@@ -500,15 +505,21 @@ Zambia
 Entrata in vigore
 
 1994
+1990
+1994
 1989
 1997
 1986
 
+16 maggio
+27 marzo
 4 gennaio
 19 giugno
 15 dicembre
 4 febbraio
 
+1995
+1991
 1995
 1990
 1998

@@ -4,23 +4,23 @@ sr: "0.822.725.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279"
 title: "Übereinkommen Nr. 154 vom 19. Juni 1981 über die Förderung der Kollektivverhandlungen"
 lang: "de"
-version: "2013-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20130320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20130320-de-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1279_1279_1279/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1279_1279_1279-20170810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.822.725.4
 
 Übereinkommen Nr. 154
 über die Förderung von Kollektivverhandlungen
 Abgeschlossen in Genf am 19. Juni 1981
-Von der Bundesversammlung genehmigt am 19. September 19832
+Von der Bundesversammlung genehmigt am 19. September 19831
 Schweizerische Ratifikationsurkunde hinterlegt am 16. November 1983
 In Kraft getreten für die Schweiz am 16. November 1984
 
-(Stand am 20. März 2013)
+(Stand am 10. August 2017)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -30,10 +30,10 @@ Verpflichtung der internationalen Arbeitsorganisation» anerkannt wird, «bei de
 einzelnen Nationen der Welt Programme zur Erreichung» bestimmter Ziele zu
 fördern, darunter die «tatsächliche Anerkennung des Rechts zu Kollektivverhandlungen», und stellt fest, dass dieser Grundsatz «für alle Völker der Welt volle Geltung» hat;
 berücksichtigt die entscheidende Bedeutung der internationalen Normen, die im
-Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechts, 19483, im Übereinkommen über das Vereinigungsrecht und das Recht zu
-Kollektivverhandlungen, 19494, in der Empfehlung betreffend die Gesamtarbeitsverträge, 1951, in der Empfehlung betreffend das freiwillige Einigungs- und
-Schiedsverfahren, 1951, im Übereinkommen und in der Empfehlung über Arbeitsbeziehungen (öffentlicher Dienst), 19785 sowie im Übereinkommen und in der
-Empfehlung über die Arbeitsverwaltung, 19786 enthalten sind;
+Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechts, 19482, im Übereinkommen über das Vereinigungsrecht und das Recht zu
+Kollektivverhandlungen, 19493, in der Empfehlung betreffend die Gesamtarbeitsverträge, 1951, in der Empfehlung betreffend das freiwillige Einigungs- und
+Schiedsverfahren, 1951, im Übereinkommen und in der Empfehlung über Arbeitsbeziehungen (öffentlicher Dienst), 19784 sowie im Übereinkommen und in der
+Empfehlung über die Arbeitsverwaltung, 19785 enthalten sind;
 hält es für wünschenswert, grössere Anstrengungen zur Verwirklichung der Ziele
 dieser Normen und insbesondere der allgemeinen Grundsätze zu unternehmen, die in
 Artikel 4 des Übereinkommens über das Vereinigungsrecht und das Recht zu Kollektivverhandlungen, 1949, und in Absatz 1 der Empfehlung betreffend die
@@ -44,17 +44,14 @@ freier und freiwilliger Kollektivverhandlungen bestimmt sind;
 
 AS 1984 1279; BBl 1983 I 25
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der
-entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1984 1278
-3
+2
 SR 0.822.719.7
-4
+3
 SR 0.822.719.9
-5
+4
 SR 0.822.725.1
-6
+5
 SR 0.822.725.0
 
 1
@@ -104,7 +101,7 @@ Arbeitnehmervertreter, 1971, anerkennt, kann durch die innerstaatliche Gesetzgeb
 
 2
 
-Förderung von Kollektivverhandlungen
+Förderung von Kollektivverhandlungen. Übereink. Nr. 154
 
 0.822.725.4
 
@@ -186,7 +183,7 @@ der Eintragung seiner Ratifikation in Kraft.
 
 4
 
-Förderung von Kollektivverhandlungen
+Förderung von Kollektivverhandlungen. Übereink. Nr. 154
 
 0.822.725.4
 
@@ -210,7 +207,7 @@ Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf
 Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
 Art. 14
 Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
-Vereinten Nationen7 vollständige Auskünfte über alle von ihm nach Massgabe der
+Vereinten Nationen6 vollständige Auskünfte über alle von ihm nach Massgabe der
 vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 Art. 15
 Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
@@ -222,7 +219,7 @@ Art. 16
 Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
 nichts anderes vor, so gelten folgende Bestimmungen:
 
-7
+6
 
 SR 0.120
 
@@ -253,9 +250,9 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 0.822.725.4
 
-Förderung von Kollektivverhandlungen
+Förderung von Kollektivverhandlungen. Übereink. Nr. 154
 
-Geltungsbereich am 20. März 20138
+Geltungsbereich am 10. August 20177
 Vertragsstaaten
 
 Ratifikation
@@ -271,6 +268,7 @@ Belarus
 Belgien
 Belize
 Benin
+Bosnien und Herzegowina
 Brasilien
 Finnland
 Gabun
@@ -282,6 +280,7 @@ Lettland
 Litauen
 Marokko
 Mauritius
+Mazedonien
 Moldau
 Niederlande
 Niger
@@ -299,9 +298,7 @@ Spanien
 St. Lucia
 Suriname
 Tansania
-Uganda
-Ukraine
-Ungarn
+Tunesien
 
 24. Juli
 2002
@@ -319,6 +316,7 @@ Ungarn
 1999
 10. Januar
 2012
+26. September 2014
 10. Juli
 1992
 9. Februar
@@ -335,6 +333,8 @@ Ungarn
 3. April
 2009
 23. November 2011
+22. Juli
+2013
 14. Februar
 1997
 22. Dezember 1993
@@ -362,12 +362,8 @@ Ungarn
 1996
 14. August
 1998
-27. März
-1990
-16. Mai
-1994
-4. Januar
-1994
+11. Februar
+2014
 
 24. Juli
 2003
@@ -385,6 +381,7 @@ Ungarn
 2000
 10. Januar
 2013
+26. September 2015
 10. Juli
 1993
 9. Februar
@@ -401,6 +398,8 @@ Ungarn
 3. April
 2010
 23. Dezember 2011
+22. Juli
+2014
 14. Februar
 1998
 22. Dezember 1994
@@ -428,18 +427,14 @@ Ungarn
 1997
 14. August
 1999
-27. März
-1991
-16. Mai
-1995
-4. Januar
-1995
+11. Februar
+2015
 
-8
+7
 
-AS 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213 und 2013 1089.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 1984 1279, 1987 1459, 1991 626, 2005 1777, 2008 4213, 2013 1089 und 2017 4087.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -453,16 +448,31 @@ Ratifikation
 
 Inkrafttreten
 
+Uganda
+Ukraine
+Ungarn
 Uruguay
 Usbekistan
 Zypern
 
+27. März
+1990
+16. Mai
+1994
+4. Januar
+1994
 19. Juni
 1989
 15. Dezember 1997
 16. Januar
 1989
 
+27. März
+1991
+16. Mai
+1995
+4. Januar
+1995
 19. Juni
 1990
 15. Dezember 1998
