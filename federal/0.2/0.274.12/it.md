@@ -4,28 +4,27 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Convenzione del 1<sup>o</sup> marzo 1954 relativa alla procedura civile"
 lang: "it"
-version: "2013-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20130506/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20130506-it-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20170810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.274.12
 
-Convenzione relativa alla procedura civile2
+Convenzione relativa alla procedura civile
 Conchiusa all’Aia il 1° marzo 1954
-Approvata dall’Assemblea federale il 5 marzo 19573
+Approvata dall’Assemblea federale il 5 marzo 19571
 Istrumento di ratificazione depositato dalla Svizzera il 6 maggio 1957
 Entrata in vigore per la Svizzera il 5 luglio 1957
 
-(Stato 6 maggio 2013)
+(Stato 10 agosto 2017)
 
 Gli Stati firmatari della presente convenzione,
-animati dal desiderio di apportare alla convenzione del 17 luglio 19054 relativa alla
+animati dal desiderio di apportare alla convenzione del 17 luglio 19052 relativa alla
 procedura civile i miglioramenti suggeriti dall’esperienza;
-hanno risolto di conchiudere a tale scopo una nuova convenzione e hanno convenuto
-le seguenti disposizioni:
+hanno risolto di conchiudere a tale scopo una nuova convenzione e hanno convenuto le seguenti disposizioni:
 
 I. Comunicazione di atti giudiziali e stragiudiziali
 Art. 1
@@ -44,20 +43,15 @@ Le disposizioni che precedono non s’oppongono a che due Stati contraenti si in
 
 RU 1957 485; FF 1956 II 285 ediz. ted. 289 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-Le mod. rispetto alla Conv. del 1905 sono stampate in carattere corsivo.
-3
 RU 1957 483
-4
-RS 0.274.11
+2
+[CS 12 257. RU 2009 7101]
 
 1
 
 0.274.12
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 2
 La notificazione sarà effettuata per cura dell’autorità competente secondo le leggi
@@ -100,7 +94,7 @@ la facoltà per ogni Stato di fare eseguire direttamente dai suoi agenti diploma
 all’estero. In ognuno di questi casi, la facoltà prevista non sussiste che se le
 convenzioni stipulate fra gli Stati interessati l’ammettono o se, in mancanza
 
-Conv. del 1954
+Procedura civile. Conv.
 
 0.274.12
 
@@ -139,7 +133,7 @@ conforme da un agente diplomatico o consolare dello Stato richiedente o da un tr
 
 0.274.12
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Art. 11
 L’autorità giudiziaria a cui è diretta la commissione rogatoria sarà obbligata a eseguirla, servendosi degli stessi mezzi coercitivi che per l’esecuzione d’una commissione delle autorità dello Stato richiesto o d’una domanda formulata a questo scopo
@@ -183,7 +177,7 @@ oppone.
 
 4
 
-Conv. del 1954
+Procedura civile. Conv.
 
 0.274.12
 
@@ -224,7 +218,7 @@ alla legislazione del paese, ove l’esecuzione è effettuata.
 
 0.274.12
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 L’autorità competente per statuire sulla domanda d’exequatur si limiterà a esaminare:
 1.
@@ -245,7 +239,7 @@ Per adempiere le condizioni prescritte nel secondo capoverso, numeri 1 e 2, bast
 sia una dichiarazione dell’autorità competente dello Stato richiedente costatante che
 la decisione è cresciuta in giudicato, sia la presentazione di documenti debitamente
 legalizzati, atti per la loro stessa natura, a stabilire che la decisione è cresciuta in
-giudicato. La competenza dell’autorità qui sopra indicata, sarà, salvo intesa contraria5, certificata dal più alto funzionario preposto all’amministrazione della giustizia
+giudicato. La competenza dell’autorità qui sopra indicata, sarà, salvo intesa contraria3, certificata dal più alto funzionario preposto all’amministrazione della giustizia
 nello Stato richiedente. La dichiarazione e il certificato testè citati devono essere
 redatti o tradotti conformemente alla norma contenuta nel secondo capoverso, numero 3.
 L’autorità competente a statuire sulla domanda d’exequatur valuterà, in quanto la
@@ -258,18 +252,18 @@ In materia civile e commerciale, i cittadini di ciascuno degli Stati contraenti 
 ammessi, in tutti gli altri Stati contraenti, al beneficio dell’assistenza giudiziaria,
 come i propri cittadini, conformandosi alla legislazione dello Stato, nel quale l’assistenza giudiziaria è chiesta.
 Negli Stati, in cui l’assistenza giudiziaria esiste anche in materia amministrativa, le
-disposizioni del precedente capoverso sono applicabili pure agli affari portati
-davanti ai tribunali competenti in detta materia.
+disposizioni del precedente capoverso sono applicabili pure agli affari portati davanti
+ai tribunali competenti in detta materia.
 Art. 21
 In ogni caso, l’attestato o la dichiarazione d’indigenza deve essere rilasciato o ricevuto dalle autorità della residenza abituale dello straniero o, in mancanza di queste,
-dalle autorità della sua residenza attuale. Qualora queste ultime autorità non appar5
+dalle autorità della sua residenza attuale. Qualora queste ultime autorità non appar3
 
 6
 
 Vedi l’art. 3 cpv. 2 della dichiarazione del 30 apr. 1910 fra la Svizzera e la Germania per
 la semplificazione delle relazioni in materia d’assistenza giudiziaria (RS 0.274.181.362).
 
-Conv. del 1954
+Procedura civile. Conv.
 
 0.274.12
 
@@ -282,9 +276,8 @@ Art. 22
 L’autorità competente a rilasciare l’attestato o a ricevere la dichiarazione d’indigenza potrà prendere informazioni sulle condizioni finanziarie del richiedente presso
 le autorità degli altri Stati contraenti.
 L’autorità che deve decidere sulla domanda d’assistenza giudiziaria conserva, nei
-limiti delle sue attribuzioni, il diritto di controllare gli attestati, dichiarazioni e
-informazioni che le vengono presentate e di farsi dare informazioni complementari
-per accertarsi sufficientemente.
+limiti delle sue attribuzioni, il diritto di controllare gli attestati, dichiarazioni e informazioni che le vengono presentate e di farsi dare informazioni complementari per
+accertarsi sufficientemente.
 Art. 23
 Se l’indigente si trova in un altro paese che quello nel quale l’assistenza giudiziaria
 deve essere domandata, la sua domanda intesa a ottenere l’assistenza giudiziaria,
@@ -292,9 +285,8 @@ corredata degli attestati e dichiarazioni d’indigenza e, se necessario, di alt
 paese, all’autorità competente a statuire su detta domanda o all’autorità designata
 dallo Stato, nel quale la domanda deve essere istruita.
 Le disposizioni, contenute nell’articolo 9, capoversi secondo, terzo e quarto, e negli
-articoli 10 e 12 qui sopra concernenti le commissioni rogatorie, sono applicabili
-alla trasmissione delle domande intese a ottenere l’assistenza giudiziaria e dei loro
-allegati.
+articoli 10 e 12 qui sopra concernenti le commissioni rogatorie, sono applicabili alla
+trasmissione delle domande intese a ottenere l’assistenza giudiziaria e dei loro allegati.
 Art. 24
 Se il beneficio dell’assistenza giudiziaria è stato accordato al cittadino d’uno degli
 Stati contraenti, le notificazioni, di qualsiasi forma, relative al suo processo e che
@@ -306,7 +298,7 @@ Lo stesso vale per le commissioni rogatorie, eccettuate le indennità pagate ai 
 
 0.274.12
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 V. Rilascio gratuito di estratti di atti dello stato civile
 Art. 25
@@ -323,10 +315,8 @@ prodotto all’estero.
 
 VII. Disposizioni finali
 Art. 27
-La presente convenzione è aperta alla firma degli Stati rappresentati alla settima
-sessione della Conferenza di diritto internazionale privato.
-Essa sarà ratificata e gli strumenti di ratificazione saranno depositati presso il
-Ministero degli affari esteri dei Paesi Bassi.
+La presente convenzione è aperta alla firma degli Stati rappresentati alla settima sessione della Conferenza di diritto internazionale privato.
+Essa sarà ratificata e gli strumenti di ratificazione saranno depositati presso il Ministero degli affari esteri dei Paesi Bassi.
 Per ogni deposito degli strumenti di ratificazione sarà steso un processo verbale, di
 cui una copia certificata conforme sarà trasmessa, per via diplomatica, a ciascuno
 degli Stati firmatari.
@@ -338,13 +328,13 @@ di detto Stato.
 
 8
 
-Conv. del 1954
+Procedura civile. Conv.
 
 0.274.12
 
 Art. 29
-La presente convenzione sostituirà, nei rapporti fra gli Stati che l’avranno ratificata, la convenzione relativa alla procedura civile, firmata all’Aia il 17 luglio
-19056.
+La presente convenzione sostituirà, nei rapporti fra gli Stati che l’avranno ratificata,
+la convenzione relativa alla procedura civile, firmata all’Aia il 17 luglio 1905.
 Art. 30
 La presente convenzione è applicabile di pieno diritto ai territori metropolitani degli
 Stati contraenti.
@@ -354,55 +344,52 @@ sua intenzione a questo scopo mediante un atto che sarà depositato presso il Mi
 copia certificata conforme a ciascuno degli Stati contraenti.
 La convenzione entrerà in vigore nei rapporti fra gli Stati, che non solleveranno
 obiezioni entro sei mesi da questa comunicazione, e il territorio o i territori che lo
-Stato interessato rappresenta nelle relazioni internazionali e per il quale o per i
-quali la notificazione è stata effettuata.
+Stato interessato rappresenta nelle relazioni internazionali e per il quale o per i quali
+la notificazione è stata effettuata.
 Art. 31
-Qualsiasi Stato, non rappresentato alla settima sessione della conferenza, può aderire alla presente convenzione, salvo che uno o più Stati aventi ratificato la convenzione vi si oppongano entro un termine di sei mesi dalla data della comunicazione,
-da parte del Governo dei Paesi Bassi, di detta adesione. L’adesione sarà effettuata
-nella forma prevista nell’articolo 27, secondo capoverso.
-È inteso che le adesioni potranno essere effettuate solo dopo l’entrata in vigore
-della presente convenzione, in virtù dell’articolo 28, primo capoverso.
+Qualsiasi Stato, non rappresentato alla settima sessione della conferenza, può aderire
+alla presente convenzione, salvo che uno o più Stati aventi ratificato la convenzione
+vi si oppongano entro un termine di sei mesi dalla data della comunicazione, da
+parte del Governo dei Paesi Bassi, di detta adesione. L’adesione sarà effettuata nella
+forma prevista nell’articolo 27, secondo capoverso.
+È inteso che le adesioni potranno essere effettuate solo dopo l’entrata in vigore della
+presente convenzione, in virtù dell’articolo 28, primo capoverso.
 Art. 32
-Ciascuno Stato contraente, firmando o ratificando la presente convenzione o aderendovi, può riservarsi il diritto di limitare l’applicazione dell’articolo 17 ai cittadini degli Stati contraenti che hanno la loro residenza abituale sul suo territorio.
-Lo Stato, che avrà usato della facoltà prevista nel precedente capoverso, potrà pretendere l’applicazione dell’articolo 17, da parte degli altri Stati contraenti, solo a
-beneficio dei suoi cittadini che hanno la loro residenza abituale sul territorio dello
+Ciascuno Stato contraente, firmando o ratificando la presente convenzione o aderendovi, può riservarsi il diritto di limitare l’applicazione dell’articolo 17 ai cittadini
+degli Stati contraenti che hanno la loro residenza abituale sul suo territorio.
+Lo Stato, che avrà usato della facoltà prevista nel precedente capoverso, potrà pretendere l’applicazione dell’articolo 17, da parte degli altri Stati contraenti, solo a beneficio dei suoi cittadini che hanno la loro residenza abituale sul territorio dello
 Stato contraente davanti ai cui tribunali essi sono attori o intervenienti.
 Art. 33
 La presente convenzione avrà una durata di cinque anni dalla data indicata nell’articolo 28, primo capoverso, qui sopra.
-
-6
-
-RS 0.274.11
+Questo termine incomincerà a decorrere da tale data, anche per gli Stati che solo
+successivamente avranno ratificato la convenzione, o vi avranno aderito.
 
 9
 
 0.274.12
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
-Questo termine incomincerà a decorrere da tale data, anche per gli Stati che solo
-successivamente avranno ratificato la convenzione, o vi avranno aderito.
 La convenzione sarà rinnovata tacitamente di cinque in cinque anni, salvo che sia
 disdetta. La disdetta dovrà essere notificata, almeno sei mesi prima della scadenza
 del termine, al Ministero degli affari esteri dei Paesi Bassi, che la porterà a conoscenza di tutti gli altri Stati contraenti.
-La disdetta potrà essere limitata ai territori o a taluni dei territori indicati in una
-notificazione effettuata conformemente all’articolo 30, secondo capoverso.
+La disdetta potrà essere limitata ai territori o a taluni dei territori indicati in una notificazione effettuata conformemente all’articolo 30, secondo capoverso.
 La disdetta esplicherà i suoi effetti solo rispetto allo Stato che l’avrà notificata. La
 convenzione rimarrà in vigore per tutti gli altri Stati contraenti.
 In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi Governi,
 hanno firmato la presente convenzione.
 Fatto all’Aia, il 1° marzo 1954, in un solo esemplare, che sarà depositato negli
-archivi del Governo dei Paesi Bassi, e una copia del quale, certificata conforme,
-sarà trasmessa, per via diplomatica, a ciascuno degli Stati rappresentati alla settima sessione della Conferenza dell’Aia di diritto internazionale privato.
+archivi del Governo dei Paesi Bassi, e una copia del quale, certificata conforme, sarà
+trasmessa, per via diplomatica, a ciascuno degli Stati rappresentati alla settima sessione della Conferenza dell’Aia di diritto internazionale privato.
 (Seguono le firme)
 
 10
 
 0.274.12
 
-Conv. del 1954
+Procedura civile. Conv.
 
-Campo d’applicazione il 6 maggio 20137
+Campo d’applicazione il 10 agosto 20174
 Stati partecipanti
 
 Ratifica
@@ -439,6 +426,7 @@ Giappone
 Islanda*
 Israele
 Italia
+Kazakistan
 Kirghizistan
 Lettonia
 Libano
@@ -446,7 +434,6 @@ Lituania
 Lussemburgo
 Macedonia
 Marocco
-Moldova
 
 8 aprile
 23 settembre
@@ -504,6 +491,7 @@ Moldova
 10 novembre
 21 giugno
 11 febbraio
+29 gennaio
 22 novembre
 15 dicembre
 9 novembre
@@ -511,7 +499,6 @@ Moldova
 3 luglio
 20 marzo
 17 luglio
-4 febbraio
 
 1999
 2000 A
@@ -533,6 +520,7 @@ Moldova
 2008 A
 1968 A
 1957
+2015 A
 1996 A
 1992 A
 1974 A
@@ -540,7 +528,6 @@ Moldova
 1956
 1996 S
 1972 A
-1993 A
 
 20 dicembre
 1° marzo
@@ -562,6 +549,7 @@ Moldova
 31 luglio
 19 agosto
 12 aprile
+14 ottobre
 14 agosto
 12 settembre
 7 gennaio
@@ -569,7 +557,6 @@ Moldova
 12 aprile
 17 settembre
 14 settembre
-3 novembre
 
 1999
 2001
@@ -591,6 +578,7 @@ Moldova
 2009
 1968
 1957
+2015
 1997
 1993
 1975
@@ -598,22 +586,21 @@ Moldova
 1957
 1991
 1972
-1993
 
-7
+4
 
 Entrata in vigore
 
 RU 1968 1692, 1971 710, 1972 2607, 1973 2251, 1977 40, 1979 624, 1984 982, 1988
-2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637 e 2013 1477.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+2071, 1998 1851, 2003 3263, 2006 3331, 2009 3637, 2013 1477 e 2017 4055.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 11
 
 0.274.12
 
-Procedura civile
+Procedura civile e assistenza giudiziaria
 
 Stati partecipanti
 
@@ -622,6 +609,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Moldova
+Mongolia
 Montenegro
 Norvegia
 Paesi Bassi
@@ -647,24 +638,32 @@ Ucraina*
 Ungheria
 Uzbekistan
 
+4 febbraio
+3 marzo
 1° marzo
 21 maggio
 28 aprile
 8 settembre
 8 settembre
 
+1993 A
+2014 A
 2007 S
 1958
 1959
 1967
 1967
 
+3 novembre
+14 novembre
 3 giugno
 20 luglio
 27 giugno
 2 aprile
 2 aprile
 
+1993
+2014
 2006
 1958
 1959
@@ -747,14 +746,11 @@ Uzbekistan
 1966
 1996
 
-*
-
-12
-
-Entrata in vigore
-
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
-dell’Aja: www.hcch.net/index_fr.php oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+dell’Aja: https://www.hcch.net/fr/instruments/conventions oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+
+12
