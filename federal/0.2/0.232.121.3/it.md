@@ -4,29 +4,29 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali"
 lang: "it"
-version: "2014-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20140409/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20140409-it-pdf-a.pdf"
+version: "2017-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20170810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.232.121.3
 
-Traduzione1
+Traduzione
 
 Accordo di Locarno
 istitutivo di una classificazione internazionale
 per i disegni e modelli industriali
 Conchiuso a Locarno l’8 ottobre 1968
-Approvato dall’Assemblea federale il 15 dicembre 19702
+Approvato dall’Assemblea federale il 15 dicembre 19701
 Istrumento di ratificazione depositato il 27 gennaio 1971
 Entrato in vigore per la Svizzera il 27 aprile 1971
 
-(Stato 9 aprile 2014)
+(Stato 10 agosto 2017)
 
 Art. 1
 
-Costituzione di una Unione particolare;
-adozione di una classificazione internazionale
+Costituzione di una Unione particolare; adozione di una
+classificazione internazionale
 
 1) I paesi ai quali si applica il presente Accordo sono costituiti in Unione particolare.
 2) Essi adottano, per classificare disegni e modelli industriali, una identica classificazione (denominata in seguito «classificazione internazionale»).
@@ -51,24 +51,20 @@ b)
 La classificazione internazionale è redatta nelle lingue inglese e francese.
 Testi ufficiali della classificazione internazionale saranno stabiliti, previa
 consultazione dei Governi interessati, in altre lingue su decisione
-dell’Assemblea contemplata dall’articolo 5, a cura dell’Ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato nella Convenzione istitutiva dell’Organizzazione Mon-
+dell’Assemblea contemplata dall’articolo 5, a cura dell’Ufficio internazionale della proprietà intellettuale (denominato in seguito «Ufficio internazionale») contemplato nella Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà Intellettuale2 (denominata in seguito «Organizzazione»).
 
 RU 1971 378; FF 1970 I 722
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta. La traduzione italiana è stata allestita congiuntamente dalle
-Amministrazioni d’Italia e di Svizzera d’intesa con l’OMPI.
-2
 RU 1971 377
+2
+RS 0.230
 
 1
 
 0.232.121.3
+Art. 2
 
 Proprietà industriale
-
-diale della Proprietà Intellettuale3 (denominata in seguito «Organizzazione»).
-Art. 2
 
 Applicazione e portata giuridica della classificazione internazionale
 
@@ -106,23 +102,19 @@ apportare alla classificazione internazionale sono prese con la maggioranza semp
 dei paesi dell’Unione particolare. Tuttavia, se esse implicano la creazione d’una
 nuova classe o il trasferimento di prodotti da una classe a un’altra la decisione deve
 essere unanime.
-3
-
-2
-
-RS 0.230
-
-Classificazione internazionale per i disegni o modelli industriali.
-Acc. di Locarno
-
-0.232.121.3
-
 5) Gli esperti hanno la facoltà di votare per corrispondenza.
 6) Qualora un paese non abbia designato un esperto per rappresentarlo ad una
 sessione dei Comitato di esperti oppure l’esperto designato non abbia espresso il suo
 voto seduta stante o entro un termine stabilito dal regolamento interno del Comitato
 si riterrà che il paese in questione ha accettato la decisioni del Comitato.
+2
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
 Art. 4
+
+0.232.121.3
 
 Notificazione e pubblicazione della classificazione e delle sue
 modificazioni e aggiunte
@@ -164,9 +156,14 @@ ii) impartisce all’Ufficio internazionale le direttive concernenti la preparaz
 iii) esamina e approva le relazioni e le attività del Direttore generale
 dell’Organizzazione (denominato in seguito: «Direttore generale») relative all’Unione particolare e gli impartisce le necessarie direttive sulle
 questioni che sono di competenza dell’Unione particolare;
-iv) stabilisce il programma, adotta il bilancio biennale4 dell’Unione particolare e ne approva i conti di chiusura;
+iv) stabilisce il programma, adotta il bilancio biennale3 dell’Unione particolare e ne approva i conti di chiusura;
+v) adotta il regolamento finanziario dell’Unione particolare;
+vi) decide che vengano stabiliti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese;
+vii) istituisce, oltre il Comitato di esperti indicato nell’articolo 3, gli altri
+comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli
+scopi dell’Unione particolare;
 
-4
+3
 
 Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera dal
 23 nov. 1981 (RU 1983 1092).
@@ -177,11 +174,6 @@ Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera da
 
 Proprietà industriale
 
-v) adotta il regolamento finanziario dell’Unione particolare;
-vi) decide che vengano stabiliti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese;
-vii) istituisce, oltre il Comitato di esperti indicato nell’articolo 3, gli altri
-comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli
-scopi dell’Unione particolare;
 viii) decide quali paesi non membri dell’Unione particolare, quali organizzazioni intergovernative e quali organizzazioni internazionali non governative possono essere ammessi alle riunioni come osservatori;
 ix) adotta le modificazioni da apportare agli articoli 5 a 8;
 x) intraprende qualsiasi altra azione intesa al conseguimento degli scopi
@@ -228,21 +220,9 @@ esso.
 
 4) a)
 
-L’Assemblea si riunisce una volta ogni due anni5 in sessione ordinaria, su
+L’Assemblea si riunisce una volta ogni due anni4 in sessione ordinaria, su
 convocazione del Direttore generale e, salvo casi eccezionali, durante il
 medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
-
-5
-
-4
-
-Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per là Svizzera dal
-23 nov. 1981 (RU 1983 1092).
-
-Classificazione internazionale per i disegni o modelli industriali.
-Acc. di Locarno
-
-0.232.121.3
 
 b)
 
@@ -254,7 +234,20 @@ c)
 L’ordine del giorno di ogni sessione è predisposto dal Direttore generale.
 
 5) L’Assemblea adotta il suo regolamento interno.
+
+4
+
+4
+
+Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per là Svizzera dal
+23 nov. 1981 (RU 1983 1092).
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
 Art. 6
+
+0.232.121.3
 
 Ufficio internazionale
 
@@ -313,18 +306,19 @@ Sono comuni alle Unioni le spese che non vengono attribuite esclusivamente
 all’Unione particolare bensì anche a un’altra o ad altre Unioni amministrate
 dall’Organizzazione. Il contributo dell’Unione particolare a tali spese comuni è proporzionale all’interesse che le medesime presentano per essa.
 
-5
-
-0.232.121.3
-
-Proprietà industriale
-
 2) Il bilancio dell’Unione particolare è stabilito tenendo conto delle esigenze di
 coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazione.
 3) Il bilancio dell’Unione particolare è finanziato dalle seguenti risorse:
 i) i contributi dei paesi dell’Unione particolare;
 ii) le tasse e le somme riscosse per i servizi resi dall’Ufficio internazionale
 in relazione all’Unione particolare;
+
+5
+
+0.232.121.3
+
+Proprietà industriale
+
 iii) il ricavo della vendita di pubblicazioni dell’Ufficio internazionale, concernenti l’Unione particolare, e i diritti inerenti a queste pubblicazioni;
 iv) i doni, i lasciti e le sovvenzioni;
 v) le pigioni, gli interessi e altri diversi proventi.
@@ -375,13 +369,6 @@ L’ammontare del pagamento iniziale di ciascun paese a tale fondo o della
 sua partecipazione ad un aumento è proporzionale al contributo del paese per
 l’anno in cui il fondo di cassa è costituito o l’aumento è deciso.
 
-6
-
-Classificazione internazionale per i disegni o modelli industriali.
-Acc. di Locarno
-
-0.232.121.3
-
 c)
 
 La proporzione e le modalità di pagamento sono stabilite dall’Assemblea, su
@@ -394,7 +381,14 @@ stabilita deve prevedere che, ove il fondo di cassa si riveli insufficiente, que
 condizioni di concessione saranno oggetto, di volta in volta, di un particolare
 accordo tra questo paese e l’Organizzazione.
 
+6
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
 b)
+
+0.232.121.3
 
 Il paese contemplato nel comma a) e l’Organizzazione hanno ciascuno la
 facoltà di denunciare l’impegno di concedere anticipazioni mediante notificazione scritta. La denuncia prende effetto tre anni dopo la fine dell’anno in
@@ -427,19 +421,8 @@ Art. 9
 Ratifica, adesione; entrata in vigore
 
 1) Qualsiasi paese partecipe della Convenzione di Parigi per la protezione della
-proprietà industriale6 può ratificare il presente Accordo, se lo ha firmato, oppure
+proprietà industriale5 può ratificare il presente Accordo, se lo ha firmato, oppure
 aderirvi.
-
-6
-
-RS 0.232.01/.04
-
-7
-
-0.232.121.3
-
-Proprietà industriale
-
 2) Gli strumenti di ratifica e di adesione vanno depositati presso il Direttore generale.
 3) a)
 
@@ -452,9 +435,19 @@ b)
 Nei riguardi di qualsiasi altro paese, il presente Accordo entra in vigore tre
 mesi dopo la data della notificazione, da parte del Direttore generale, della
 ratifica o dell’adesione, salvo che una data posteriore sia stata indicata nello
+
+5
+
+RS 0.232.01/.04
+
+7
+
+0.232.121.3
+
+Proprietà industriale
+
 strumento di ratifica o d’adesione. In quest’ultimo caso, il presente Accordo
 entra in vigore, nei riguardi di detto paese, alla data così indicata.
-
 4) La ratifica o l’adesione implica, di pieno diritto, l’accessione a tutte le clausole e
 a tutti i benefici riconosciuti nel presente Accordo.
 Art. 10
@@ -462,7 +455,7 @@ Art. 10
 Valore e durata dell’Accordo
 
 Il presente Accordo ha lo stesso valore e la stessa durata della Convenzione di Parigi
-per la protezione della proprietà industriale7.
+per la protezione della proprietà industriale6.
 Art. 11
 
 Revisione degli articoli 1 a 4 e 9 a 15
@@ -488,22 +481,8 @@ Art. 13
 
 Territori
 
-Sono applicabili al presente Accordo le disposizioni dell’articolo 24 della Convenzione di Parigi per la protezione della proprietà industriale8.
-
-7
-8
-
-8
-
-RS 0.232.01/.04
-RS 0.232.04 e 0.232.01/.03 art. 16bis
-
-Classificazione internazionale per i disegni o modelli industriali.
-Acc. di Locarno
-
+Sono applicabili al presente Accordo le disposizioni dell’articolo 24 della Convenzione di Parigi per la protezione della proprietà industriale7.
 Art. 14
-
-0.232.121.3
 
 Firma, lingue, notificazioni
 
@@ -520,6 +499,19 @@ Il presente Accordo rimane aperto alla firma, a Berna, fino al 30 giugno
 
 2) Il Direttore generale cura la preparazione di testi ufficiali, previa consultazione
 dei Governi interessati, nelle altre lingue che l’Assemblea potrà indicare.
+6
+7
+
+8
+
+RS 0.232.01/.04
+RS 0.232.04 e 0.232.01/.03 art. 16bis.
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
+0.232.121.3
+
 3) Il Direttore generale trasmette due copie, certificate conformi dal Governo della
 Svizzera, del testo firmato del presente Accordo ai Governi che l’hanno firmato e al
 Governo di qualsiasi altro paese che ne faccia domanda.
@@ -547,13 +539,25 @@ Fatto in Locarno, l’8 ottobre 1968.
 
 Proprietà industriale
 
-Allegato9
+Allegato8
 
 Lista delle classi e delle sottoclassi della classificazione
 internazionale
+
+8
+
+10
+
+L’all. non è pubblicato nella RU. Per informazioni rivolgersi all’Ufficio federale della
+proprietà intellettuale, 3003 Berna.
+
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
+
+0.232.121.3
+
 Risoluzione
 Adottata dalla Conferenza di Locarno il 7 ottobre 1968
-
 1) È istituito presso l’Ufficio internazionale un Comitato provvisorio di esperti.
 Questo Comitato comprende un rappresentante di ciascun Paese firmatario
 dell’Accordo di Locarno istitutivo di una classificazione internazionale per i disegni
@@ -570,20 +574,13 @@ alinea 2).
 5) Le spese di viaggio e di soggiorno dei membri del Comitato provvisorio sono a
 carico dei paesi che essi rappresentano.
 
-9
-
-10
-
-Le mod. non sono più pubblicate nella RU, l’allegato, di conseguenza, non compare più
-nella presente Raccolta. Per informazioni rivolgersi all’Ufficio federale della proprietà
-intellettuale, 3003 Berna.
-
-Classificazione internazionale per i disegni o modelli industriali.
-Acc. di Locarno
+11
 
 0.232.121.3
 
-Campo d’applicazione il 9 aprile 201410
+Proprietà industriale
+
+Campo d’applicazione il 10 agosto 20179
 Stati partecipanti
 
 Ratifica
@@ -620,6 +617,7 @@ St. Pierre e Miquelon
 Territori Australi e Antartici
 Francesi
 Germania
+Giappone
 Grecia
 Guinea
 Irlanda
@@ -738,6 +736,7 @@ Kirghizistan
 
 11 giugno
 25 luglio
+24 giugno
 4 giugno
 5 agosto
 9 luglio
@@ -748,6 +747,7 @@ Kirghizistan
 
 1975
 1990
+2014 A
 1999 A
 1996 A
 1970 A
@@ -758,6 +758,7 @@ Kirghizistan
 
 13 settembre
 25 ottobre
+24 settembre
 4 settembre
 5 novembre
 27 aprile
@@ -768,6 +769,7 @@ Kirghizistan
 
 1975
 1990
+2014
 1999
 1996
 1971
@@ -776,20 +778,19 @@ Kirghizistan
 2002
 1998
 
-10
+9
+
+12
 
 Entrata in vigore
 
-RU 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191 e
-2014 963.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1973 1720, 1977 227, 1982 1939, 1990 1621, 2003 3425, 2006 4435, 2009 3191,
+2014 963 e 2017 4053.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
-11
-
-0.232.121.3
-
-Proprietà industriale
+Classificazione internazionale per i disegni o modelli industriali.
+Acc. di Locarno
 
 Stati partecipanti
 
@@ -856,9 +857,7 @@ Uzbekistan
 19 ottobre
 19 aprile
 
-*
-
-12
+0.232.121.3
 
 Entrata in vigore
 
@@ -949,8 +948,16 @@ Entrata in vigore
 2000
 2006
 
-Riserve e dichiarazioni.
+* Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi
 sipossono consultare sul sito internet della Organizzazione mondiale della proprietà
 intellettuale: www.ompi.org/treaties od ottenere alla Direzione del diritto internazionale
 pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+13
+
+0.232.121.3
+
+14
+
+Proprietà industriale
