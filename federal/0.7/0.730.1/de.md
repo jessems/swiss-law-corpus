@@ -4,8 +4,8 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Übereinkommen vom 18. November 1974 über ein Internationales Energieprogramm (mit Anlage)"
 lang: "de"
-version: "2011-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20110630/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20110630-de-pdf-a.pdf"
+version: "2017-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20170811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20170811-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 8. Dezember 1975
 In Kraft getreten für die Schweiz am 19. Januar 1976
 
-(Stand am 30. Juni 2011)
+(Stand am 11. August 2017)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark,
 der Bundesrepublik Deutschland, Irlands, der Italienischen Republik, Japans,
@@ -56,7 +56,7 @@ OECD
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 In der Erkenntnis, dass andere Mitgliedstaaten der Organisation für Wirtschaftliche
 Zusammenarbeit und Entwicklung sich möglicherweise an ihren Bemühungen zu
@@ -65,6 +65,7 @@ In Anbetracht der besonderen Verantwortung der Regierungen für die Energieverso
 Kommen zu dem Schluss, dass es notwendig ist, ein Internationales Energieprogramm aufzustellen, das durch eine Internationale Energie-Agentur auszuführen ist,
 und sind zu diesem Zweck
 wie folgt übereingekommen:
+
 Art. 1
 1. Die Teilnehmerstaaten führen das in diesem Übereinkommen vorgesehene Internationale Energieprogramm durch die in Kapitel IX beschriebene und im folgenden
 als «Agentur» bezeichnete Internationale Energie-Agentur aus.
@@ -92,7 +93,7 @@ nach Absatz 2 entsprechen.
 
 2
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 
@@ -147,7 +148,7 @@ beschliessen.
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 Kapitel III
 Zuteilung
@@ -193,7 +194,7 @@ Pflicht-Notstandsreserven der Gruppe und multipliziert mit dem Versorgungsdefizi
 der Gruppe.
 4
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 
@@ -258,7 +259,7 @@ oder aus Nichtteilnehmerstaaten eingeführten Mineralölerzeugnisse in Rohölein
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 ten ausgedrückt und so behandelt, als seien es Rohöleinfuhren des betreffenden
 Teilnehmerstaats.
@@ -293,15 +294,14 @@ verfügbaren Öls bestehen.
 
 6
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 
 Art. 13
 Sobald die Gruppe eine Kürzung der Tagesrate ihrer Ölversorgung um mindestens
-7 Prozent ihrer durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums erleidet oder begründeterweise zu erwarten hat, ergreift jeder Teilnehmerstaat ausreichende Massnahmen zur Drosselung der Nachfrage, um seinen Endverbrauch um eine Menge zu verringern, die 7 Prozent seines Endverbrauchs
-während des Grundzeitraums entspricht; die Zuteilung des verfügbaren Öls an die
-Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
+7 Prozent ihrer durchschnittlichen täglichen Endverbrauchsrate während des Grundzeitraums erleidet oder begründeterweise zu erwarten hat, ergreift jeder Teilnehmerstaat ausreichende Massnahmen zur Drosselung der Nachfrage, um seinen Endverbrauch um eine Menge zu verringern, die 7 Prozent seines Endverbrauchs während
+des Grundzeitraums entspricht; die Zuteilung des verfügbaren Öls an die Teilnehmerstaaten erfolgt nach den Artikeln 7, 9, 10 und 11.
 Art. 14
 Sobald die Gruppe eine Kürzung der Tagesrate ihrer Ölversorgung um mindestens
 12 Prozent ihrer durchschnittlichen täglichen Endverbrauchsrate während des
@@ -331,7 +331,7 @@ anderen Teilnehmerstaaten um die theoretische Zuteilungspflicht eines oder mehre
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 Art. 18
 1. Der Ausdruck «Grundzeitraum» bezeichnet die letzten vier Vierteljahre mit
@@ -373,7 +373,7 @@ Stimmenmehrheit aufgehoben werden.
 
 8
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 
@@ -412,7 +412,7 @@ der Lage zu begegnen ist.
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 4. Der Verwaltungsrat tritt innerhalb von 48 Stunden nach Erhalt des Berichts des
 Geschäftsführenden Ausschusses zusammen. Stellt er mit Stimmenmehrheit fest,
@@ -441,16 +441,16 @@ des Berichts des Geschäftsführenden Ausschusses zu überprüfen. Die Ausserkra
 4. Bei der Abgabe seiner Beurteilung nach diesem Artikel konsultiert das Sekretariat den in Artikel 19 Absatz 7 genannten internationalen Beirat, um dessen Ansichten über die Lage und die Angemessenheit der zu treffenden Massnahmen zu hören.
 5. Jeder Teilnehmerstaat kann das Sekretariat ersuchen, eine Beurteilung nach
 diesem Artikel abzugeben.
-
-10
-
-Internationales Energieprogramm
-
-0.730.1
-
 Art. 24
 Solange Notstandsmassnahmen in Kraft sind und das Sekretariat keine Beurteilung
 nach Artikel 23 abgegeben hat, kann der Verwaltungsrat jederzeit mit qualifizierter
+
+10
+
+Internationales Energieprogramm. Übereink.
+
+0.730.1
+
 Mehrheit beschliessen, die Massnahmen entweder vollständig oder teilweise ausser
 Kraft zu setzen.
 
@@ -494,12 +494,6 @@ c)
 
 durchgeführte Investitionen;
 
-11
-
-0.730.1
-
-Energie
-
 d)
 
 Bedingungen von Vereinbarungen über den Zugang zu grösseren Rohölquellen;
@@ -507,6 +501,11 @@ Bedingungen von Vereinbarungen über den Zugang zu grösseren Rohölquellen;
 e)
 
 derzeitige Produktionsraten und voraussichtliche Veränderungen dieser Raten;
+11
+
+0.730.1
+
+Energie im Allgemeinen
 
 f)
 
@@ -551,16 +550,16 @@ Art. 29
 Ölmarkt dem Geschäftsführenden Ausschuss einen Bericht vor, in dem die Einzelangaben im Rahmen der in Artikel 27 Absatz 1 enthaltenen Liste von Gegenständen
 festgelegt werden, die für die wirksame Handhabung des allgemeinen Teils erforderlich sind, und in dem die Verfahren für den regelmässigen Erhalt solcher Angaben
 dargelegt werden.
-12
-
-Internationales Energieprogramm
-
-0.730.1
-
 2. Der Geschäftsführende Ausschuss überprüft den Bericht und unterbreitet dem
 Verwaltungsrat Vorschläge; dieser fasst innerhalb von 30 Tagen nach Vorlage des
 Berichts an den Geschäftsführenden Ausschuss mit Stimmenmehrheit die erforderlichen Beschlüsse für die Einrichtung und wirksame Handhabung des allgemeinen
 Teils.
+12
+
+Internationales Energieprogramm. Übereink.
+
+0.730.1
+
 Art. 30
 Bei der Ausarbeitung ihrer Berichte nach Artikel 29 wird die Ständige Gruppe für
 den Ölmarkt
@@ -603,13 +602,6 @@ Durchführung der Notstandsmassnahmen notwendig sind.
 alle innerhalb seines Hoheitsbereichs tätigen Ölgesellschaften ihm die Informationen
 zur Verfügung stellen, die erforderlich sind, damit er seine Verpflichtungen nach
 Absatz 1 und Artikel 33 erfüllen kann.
-
-13
-
-0.730.1
-
-Energie
-
 3. Auf Grund dieser und anderer verfügbarer Informationen wird das Sekretariat die
 Ölversorgung und den Ölverbrauch der Gruppe und jedes Teilnehmerstaats laufend
 beobachten.
@@ -617,6 +609,12 @@ Art. 33
 Im Rahmen des besonderen Teils stellen die Teilnehmerstaaten dem Sekretariat
 regelmässig Informationen über die nach Artikel 34 festgelegten Einzelangaben über
 folgende Gegenstände zur Verfügung:
+13
+
+0.730.1
+
+Energie im Allgemeinen
+
 a)
 
 Ölverbrauch und -versorgung;
@@ -656,9 +654,6 @@ Teils.
 Art. 35
 Bei der Ausarbeitung ihres Berichts nach Artikel 34 wird die Ständige Gruppe für
 Notstandsfragen
-
-14
-
 –
 
 die Ölgesellschaften konsultieren, um sicherzustellen, dass das System mit
@@ -673,15 +668,17 @@ aufstellen, um die Vergleichbarkeit der Angaben sicherzustellen;
 
 Verfahren zur Gewährleistung der Vertraulichkeit der Informationen ausarbeiten.
 
-Internationales Energieprogramm
-
-0.730.1
-
 Art. 36
 Die Ständige Gruppe für Notstandsfragen überprüft laufend die Handhabung des
 besonderen Teils und erstattet gegebenenfalls dem Geschäftsführenden Ausschuss
 Bericht. Der Ausschuss unterbreitet dem Verwaltungsrat Vorschläge über geeignete
 Änderungen; dieser beschliesst mit Stimmenmehrheit über derartige Vorschläge.
+
+14
+
+Internationales Energieprogramm. Übereink.
+
+0.730.1
 
 Kapitel VI
 Rahmen für Konsultationen mit den Ölgesellschaften
@@ -710,16 +707,16 @@ Art. 39
 mit den Ölgesellschaften und die von ihnen erhaltenen Informationen laufend aus.
 2. Auf der Grundlage dieser Auswertungen kann die Ständige Gruppe die internationale Öllage und die Lage der Ölwirtschaft prüfen und beurteilen; sie erstattet
 dem Geschäftsführenden Ausschuss Bericht.
+3. Der Geschäftsführende Ausschuss überprüft diese Berichte und unterbreitet dem
+Verwaltungsrat Vorschläge über geeignete in Zusammenarbeit durchzuführende
+Massnahmen; der Verwaltungsrat beschliesst über diese Vorschläge.
 
 15
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
-3. Der Geschäftsführende Ausschuss überprüft diese Berichte und unterbreitet dem
-Verwaltungsrat Vorschläge über geeignete in Zusammenarbeit durchzuführende
-Massnahmen; der Verwaltungsrat beschliesst über diese Vorschläge.
 Art. 40
 Die Ständige Gruppe für den Ölmarkt legt dem Geschäftsführenden Ausschuss
 jährlich einen allgemeinen Bericht vor über die Wirkungsweise des Rahmens für die
@@ -759,13 +756,13 @@ c)
 
 Forschung und Entwicklung im Energiebereich, einschliesslich vorrangig zu
 behandelnder gemeinsamer Programme für
+– Kohletechnologie;
+– Sonnenenergie;
+– Behandlung und Beseitigung radioaktiver Abfälle;
+– kontrollierte Kernfusion;
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
-–
-–
-–
-–
 –
 –
 –
@@ -776,10 +773,6 @@ d)
 
 0.730.1
 
-Kohletechnologie;
-Sonnenenergie;
-Behandlung und Beseitigung radioaktiver Abfälle;
-kontrollierte Kernfusion;
 Erzeugung von Wasserstoff aus Wasser;
 nukleare Sicherheit;
 Nutzung von Abwärme;
@@ -809,17 +802,16 @@ Kapitel VIII
 Beziehungen zu Förderländern und zu anderen Verbraucherländern
 Art. 44
 Die Teilnehmerstaaten werden sich bemühen, Beziehungen auf der Grundlage der
-Zusammenarbeit zu Ölförderländern und zu anderen Ölverbraucherländern einschliesslich der Entwicklungsländer zu fördern. Sie werden laufend die Entwicklun-
+Zusammenarbeit zu Ölförderländern und zu anderen Ölverbraucherländern einschliesslich der Entwicklungsländer zu fördern. Sie werden laufend die Entwicklungen im Energiebereich überprüfen, um Möglichkeiten für einen konstruktiven Dialog sowie andere Formen der Zusammenarbeit mit Förderländern und mit anderen
+Verbraucherländern aufzuzeigen und um diesen Dialog und diese Zusammenarbeit
+zu fördern.
 
 17
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
-gen im Energiebereich überprüfen, um Möglichkeiten für einen konstruktiven Dialog sowie andere Formen der Zusammenarbeit mit Förderländern und mit anderen
-Verbraucherländern aufzuzeigen und um diesen Dialog und diese Zusammenarbeit
-zu fördern.
 Art. 45
 Zur Erreichung der in Artikel 44 aufgeführten Ziele werden die Teilnehmerstaaten
 die Bedürfnisse und Interessen anderer Ölverbraucherländer, insbesondere der
@@ -856,7 +848,7 @@ geeignete gemeinsame Massnahmen in bezug auf diese Angelegenheiten unterbreiten;
 
 18
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 
@@ -915,7 +907,7 @@ und währungspolitischen Folgen dieser Entwicklung und trifft geeignete Massnahm
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 wirtschaftliche und währungspolitische Fragen verantwortlichen internationalen
 Institutionen.
@@ -944,16 +936,15 @@ Art. 54
 jedes Teilnehmerstaats.
 2. Der Geschäftsführende Ausschuss wählt mit Stimmenmehrheit die Vorsitzenden
 und die Stellvertretenden Vorsitzenden der Ständigen Gruppen.
-
-20
-
-Internationales Energieprogramm
-
-0.730.1
-
 Art. 55
 1. Die Ständige Gruppe für Notstandsfragen erfüllt die ihr in den Kapiteln I bis V
 und in der Anlage zugewiesenen sowie alle anderen ihr vom Verwaltungsrat übertragenen Aufgaben.
+20
+
+Internationales Energieprogramm. Übereink.
+
+0.730.1
+
 2. Die Ständige Gruppe kann jede in den Rahmen der Kapitel I bis V und der Anlage fallende Angelegenheit prüfen und dem Geschäftsführenden Ausschuss darüber
 berichten.
 3. Die Ständige Gruppe kann die Ölgesellschaften über jede in ihren Zuständigkeitsbereich fallende Angelegenheit konsultieren.
@@ -978,16 +969,16 @@ Sekretariat
 Art. 59
 1. Das Sekretariat besteht aus einem Exekutivdirektor und dem erforderlichen
 Personal.
+2. Der Exekutivdirektor wird vom Verwaltungsrat ernannt.
+3. Bei der Erfüllung ihrer Aufgaben im Rahmen dieses Übereinkommens sind der
+Exekutivdirektor und das Personal den Organen der Agentur gegenüber verantwortlich und erstatten ihnen Bericht.
 
 21
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
-2. Der Exekutivdirektor wird vom Verwaltungsrat ernannt.
-3. Bei der Erfüllung ihrer Aufgaben im Rahmen dieses Übereinkommens sind der
-Exekutivdirektor und das Personal den Organen der Agentur gegenüber verantwortlich und erstatten ihnen Bericht.
 4. Der Verwaltungsrat fasst mit Stimmenmehrheit alle für die Einrichtung und den
 Betrieb des Sekretariats erforderlichen Beschlüsse.
 Art. 60
@@ -1016,9 +1007,6 @@ die den Teilnehmerstaaten neue, in diesem Übereinkommen noch nicht
 festgelegte Verpflichtungen auferlegen.
 
 2. Die in Absatz 1 Buchstabe b) genannten Beschlüsse können vorsehen,
-
-22
-
 a)
 
 dass sie für einen oder mehrere Teilnehmerstaaten nicht bindend sind;
@@ -1027,15 +1015,25 @@ b)
 
 dass sie nur unter bestimmten Bedingungen bindend sind.
 
-0.730.1
-
-Internationales Energieprogramm
-
 Art. 623
 1. Die Einstimmigkeit erfordert alle Stimmen der anwesenden und abstimmenden
 Teilnehmerstaaten. Staaten, die sich der Stimme enthalten, gelten nicht als abstimmende Staaten.
 2. Ist Stimmenmehrheit oder eine qualifizierte Mehrheit erforderlich, so haben die
 Stimmen der Teilnehmerstaaten folgendes Gewicht:
+
+3
+
+22
+
+Am 5. Febr. 1975 hat der Verwaltungsrat beschlossen, Neuseeland einzuladen,
+dem Übereink. beizutreten und, infolgedessen, die Abs. 2, 4a und 4b von Art. 62
+des Übereink. zu ändern. Neuseeland ist dem Übereink. nach Art. 71 Abs. 3 am
+21. März 1975 vorläufig beigetreten.
+
+0.730.1
+
+Internationales Energieprogramm. Übereink.
+
 Allgemeine
 Stimmengewichte
 
@@ -1129,39 +1127,29 @@ Insgesamt
 4. Die qualifizierte Mehrheit erfordert
 a)
 
-3
-
 60 Prozent der gesamten kombinierten Stimmengewichte und 39 allgemeine
 Stimmengewichte bei
 – dem Beschluss nach Artikel 2 über die Erhöhung der Pflicht-Notstandsreserven;
 – Beschlüssen nach Artikel 19 Absatz 3, die in den Artikeln 13 und 14
 genannten Notstandsmassnahmen nicht in Kraft zu setzen;
 – Beschlüssen nach Artikel 20 Absatz 3 über Massnahmen, die notwendig sind, um den Erfordernissen der Lage gerecht zu werden;
-
-Am 5. Febr. 1975 hat der Verwaltungsrat beschlossen, Neuseeland einzuladen,
-dem Übereink. beizutreten und, infolgedessen, die Abs. 2, 4a und 4b von Art. 62
-des Übereink. zu ändern. Neuseeland ist dem Übereink. nach Art. 71 Abs. 3 am
-21. März 1975 vorläufig beigetreten.
-
-23
-
-0.730.1
-
-Energie
-
-–
-–
-b)
-
-Beschlüssen nach Artikel 23 Absatz 3, die in den Artikeln 13 und 14
+– Beschlüssen nach Artikel 23 Absatz 3, die in den Artikeln 13 und 14
 genannten Notstandsmassnahmen aufrechtzuerhalten;
-Beschlüssen nach Artikel 24, die in den Artikeln 13 und 14 genannten
+– Beschlüssen nach Artikel 24, die in den Artikeln 13 und 14 genannten
 Notstandsmassnahmen ausser Kraft zu setzen;
+
+b)
 
 45 allgemeine Stimmengewichte bei
 – Beschlüssen nach Artikel 19 Absatz 3, die in Artikel 17 genannten Notstandsmassnahmen nicht in Kraft zu setzen;
 – Beschlüssen nach Artikel 23 Absatz 3, die in Artikel 17 genannten Notstandsmassnahmen aufrechtzuerhalten;
 – Beschlüssen nach Artikel 24, die in Artikel 17 genannten Notstandsmassnahmen ausser Kraft zu setzen.
+
+23
+
+0.730.1
+
+Energie im Allgemeinen
 
 5. Der Verwaltungsrat beschliesst einstimmig über die notwendige Erhöhung,
 Herabsetzung und Neuverteilung der in Absatz 2 bezeichneten Stimmengewichte
@@ -1192,13 +1180,6 @@ Art. 64
 1. Die Kosten des Sekretariats und alle sonstigen allgemeinen Kosten werden auf
 alle Teilnehmerstaaten nach einem Beitragsschlüssel umgelegt, der nach den in der
 Anlage zu der «Entschliessung des OECD-Rates über die Festsetzung des Schlüssels
-
-24
-
-Internationales Energieprogramm
-
-0.730.1
-
 für die Beiträge der Mitgliedstaaten zum Haushalt der Organisation» vom
 10. Dezember 1963 dargelegten Grundsätzen und Vorschriften ausgearbeitet wird.
 Nach dem ersten Jahr der Anwendung dieses Übereinkommens überprüft der Verwaltungsrat diesen Beitragsschlüssel und beschliesst einstimmig über etwaige angemessene Änderungen nach Artikel 73.
@@ -1209,6 +1190,12 @@ vereinbart wird.
 3. Der Exekutivdirektor legt dem Verwaltungsrat nach Massgabe der von diesem
 angenommenen Finanzordnung bis zum 1. Oktober eines jeden Jahres einen Haushaltsplanentwurf vor, der den Personalbedarf umfasst. Der Verwaltungsrat nimmt
 den Haushaltsplan mit Stimmenmehrheit an.
+24
+
+Internationales Energieprogramm. Übereink.
+
+0.730.1
+
 4. Der Verwaltungsrat fasst mit Stimmenmehrheit alle sonstigen notwendigen
 Beschlüsse über die Finanzverwaltung der Agentur.
 5. Das Rechnungsjahr beginnt am 1. Januar und endet am 31. Dezember eines jeden
@@ -1228,12 +1215,6 @@ Art. 66
 Jeder Teilnehmerstaat trifft die erforderlichen Massnahmen – einschliesslich der
 erforderlichen gesetzgeberischen Massnahmen – zur Durchführung dieses Übereinkommens und der vom Verwaltungsrat gefassten Beschlüsse.
 
-25
-
-0.730.1
-
-Energie
-
 Kapitel X
 Schlussbestimmungen
 Art. 67
@@ -1243,6 +1224,13 @@ entsprochen hat, zustimmt, durch dieses Übereinkommen gebunden zu sein.
 2. Am zehnten Tag nach dem Tag, an dem mindestens sechs Staaten, die mindestens 60 Prozent der in Artikel 62 genannten kombinierten Stimmengewichte innehaben, eine Notifikation der Zustimmung, durch dieses Übereinkommen gebunden
 zu sein, oder ihre Beitrittsurkunde hinterlegt haben, tritt dieses Übereinkommen für
 diese Staaten in Kraft.
+
+25
+
+0.730.1
+
+Energie im Allgemeinen
+
 3. Für jeden Unterzeichnerstaat, der seine Notifikation danach hinterlegt, tritt dieses
 Übereinkommen am zehnten Tag nach dem Tag der Hinterlegung in Kraft.
 4. Der Verwaltungsrat kann auf Ersuchen eines Unterzeichnerstaats mit Stimmenmehrheit beschliessen, die Frist für die Notifikation für diesen Staat über den 1. Mai
@@ -1273,13 +1261,6 @@ danach weiterhin in Kraft, sofern und solange der Verwaltungsrat nicht mit Stimm
 drei Jahre nach dem ersten Tag der vorläufigen Anwendung des Übereinkommens
 für sich beenden, indem er der Regierung des Königsreichs Belgien unter Einhaltung
 einer Frist von zwölf Monaten eine schriftliche Kündigung übermittelt.
-
-26
-
-Internationales Energieprogramm
-
-0.730.1
-
 Art. 70
 1. Jeder Staat kann im Zeitpunkt der Unterzeichnung, der in Artikel 67 vorgesehenen Notifikation der Zustimmung, gebunden zu sein, des Beitritts oder jederzeit
 danach durch eine an die Regierung des Königreichs Belgien gerichtete Notifikation
@@ -1289,6 +1270,13 @@ innerhalb seiner Grenzen Anwendung findet, für deren Ölversorgung er rechtlich
 verantwortlich ist.
 2. Jede nach Absatz 1 abgegebene Erklärung kann in bezug auf jedes darin genannte
 Hoheitsgebiet nach Artikel 69 Absatz 2 zurückgenommen werden.
+
+26
+
+Internationales Energieprogramm. Übereink.
+
+0.730.1
+
 Art. 71
 1. Dieses Übereinkommen steht für jedes Mitglied der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung zum Beitritt offen, das in der Lage und
 bereit ist, den Erfordernissen des Programms gerecht zu werden. Der Verwaltungsrat
@@ -1308,13 +1296,6 @@ wobei er dafür Sorge trägt, dass die Teilnehmerstaaten ihren verfassungsrechtl
 Verfahren entsprechen können.
 Art. 74
 Dieses Übereinkommen unterliegt nach dem 1. Mai 1980 einer allgemeinen Überprüfung.
-
-27
-
-0.730.1
-
-Energie
-
 Art. 75
 Die Regierung des Königreichs Belgien notifiziert allen Teilnehmerstaaten die
 Hinterlegung jeder in Artikel 67 vorgesehenen Notifikation der Zustimmung, gebunden zu sein, und jeder Beitrittsurkunde, das Inkrafttreten dieses Übereinkommens oder jede Änderung desselben, jede Kündigung des Übereinkommens und den
@@ -1322,13 +1303,20 @@ Eingang jeder sonstigen Erklärung oder Notifikation.
 Art. 76
 Die Urschrift dieses Übereinkommens, dessen deutscher, englischer und französischer Wortlaut gleichermassen verbindlich ist, wird bei der Regierung des Königreichs Belgien hinterlegt, diese übermittelt jedem anderen Teilnehmerstaat eine
 beglaubigte Abschrift.
+
+27
+
+0.730.1
+
+Energie im Allgemeinen
+
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 Geschehen zu Paris am 18. November 1974.
 (Es folgen die Unterschriften)
 
 28
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 Anlage
@@ -1372,7 +1360,6 @@ Gruppe für Notstandsfragen prüft dieses Konzept und berichtet über Kriterien 
 Messung absolut nicht verfügbarer Vorräte.
 3. Bis zur Beschlussfassung in dieser Angelegenheit zieht jeder Teilnehmerstaat bei
 der Messung seiner Notstandsreserven 10 Prozent von seinen Gesamtvorräten ab.
-
 4
 
 Europäische Wirtschaftsgemeinschaft
@@ -1381,7 +1368,7 @@ Europäische Wirtschaftsgemeinschaft
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 4. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über
 a)
@@ -1409,8 +1396,9 @@ die Möglichkeit, durch Einsparungen im Verteilungssystem die in einem
 Notstand verfügbaren Vorräte zu vergrössern.
 
 Art. 2
-1. Als Kapazität der Umstellung auf andere Energieträger wird der normale Ölverbrauch bezeichnet, der im Notstand durch andere Energieträger ersetzt werden
-kann, unter der Voraussetzung, dass diese Kapazität im Notstand staatlicher Kontrolle unterliegt, innerhalb eines Monats in Betrieb genommen werden kann und dass
+1. Als Kapazität der Umstellung auf andere Energieträger wird der normale Ölverbrauch bezeichnet, der im Notstand durch andere Energieträger ersetzt werden kann,
+unter der Voraussetzung, dass diese Kapazität im Notstand staatlicher Kontrolle
+unterliegt, innerhalb eines Monats in Betrieb genommen werden kann und dass
 sichere Vorräte an alternativen Energieträgern verwendungsfähig zur Verfügung
 stehen.
 2. Der Vorrat an alternativen Energieträgern wird in Öleinheiten ausgedrückt.
@@ -1432,7 +1420,7 @@ b)
 
 die Berechnungsbasis für die Kapazität der Umstellung auf andere Energieträger auf der Grundlage der Vorräte an alternativen Energieträgern vorbehaltlich des Absatzes 3.
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
 0.730.1
 
@@ -1482,7 +1470,7 @@ führen, auf die in Artikel 2 Absatz 2 des Übereinkommens vorgesehenen PflichtN
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 Art. 7
 1. Die Ständige Gruppe für Notstandsfragen prüft und berichtet dem Geschäftsführenden Ausschuss über den in Artikel 2 Absatz 1 des Übereinkommens vorgesehenen Bezugszeitraum, wobei sie insbesondere Faktoren wie Wachstum, jahreszeitliche Verbrauchsschwankungen und konjunkturelle Änderungen berücksichtigt.
@@ -1502,9 +1490,9 @@ bestimmt.
 
 0.730.1
 
-Internationales Energieprogramm
+Internationales Energieprogramm. Übereink.
 
-Geltungsbereich am 30. Juni 20115
+Geltungsbereich am 11. August 20175
 Vertragsstaaten
 
 Ratifikation
@@ -1516,6 +1504,7 @@ Australien
 Belgien
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich
 Griechenland
@@ -1526,7 +1515,7 @@ Kanada
 Korea (Süd-)
 Luxemburg
 Neuseeland
-Niederlandea
+Niederlande a
 Österreich*
 Polen
 Portugal
@@ -1546,6 +1535,7 @@ Insel Man
 29. Juli
 19. Juni
 20. Oktober
+29. April
 22. Dezember
 28. Juli
 15. Juli
@@ -1578,6 +1568,7 @@ Inkrafttreten
 1976
 1975
 1975
+2014 B
 1991 B
 1992 B
 1977 B
@@ -1608,6 +1599,7 @@ Inkrafttreten
 8. August
 19. Januar
 19. Januar
+9. Mai
 1. Januar
 7. August
 25. Juli
@@ -1638,6 +1630,7 @@ Inkrafttreten
 1976
 1976
 1976
+2014
 1992
 1992
 1977
@@ -1664,38 +1657,25 @@ Inkrafttreten
 1980
 1980
 
-*
-
-Vorbehalte und Erklärungen siehe hiernach.
-Für das Königreich in Europa.
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der
+Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können
+auf der Internetseite der Belgischen Regierung (https://diplomatie.belgium.be/fr/traites)
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern eingesehen werden.
+a Für das Königreich in Europa.
 
 5
 
-AS 1976 655, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667 und 2011 3613.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
-
-a
+AS 1976 623, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667, 2011 3613,
+2017 4077. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 33
 
 0.730.1
 
-Energie
+Energie im Allgemeinen
 
 Erklärungen
-Österreich
-Bei der Vertragsunterzeichnung gab der Vertreter Österreichs folgende Erklärung
-ab:
-Die Österreichische Regierung geht davon aus, dass die Teilnahme am Übereinkommen über ein Internationales Energieprogramm Österreich nicht hindern wird,
-so zu handeln, wie es ihm angezeigt erscheint, um mit seinem allgemein anerkannten
-Statuts der immerwährenden Neutralität in Übereinstimmung zu sein.
-Schweden
-Bei der Unterzeichnung hat der Vertreter Schwedens erklärt, dass die schwedische
-Regierung dem Beitritt zum Übereinkommen über ein internationales Energieprogramm zustimmt und dass sie davon ausgeht, dass der Beitritt zum Übereinkommen
-über ein internationales Energieprogramm Schweden nicht daran hindern wird, so zu
-handeln, wie es ihm angezeigt erscheint, um seine traditionelle Neutralitätspolitik zu
-wahren.
 Schweiz
 Bei der Vertragsunterzeichnung gab der schweizerische Vertreter die folgende
 Erklärung ab:

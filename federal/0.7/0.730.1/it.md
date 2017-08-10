@@ -4,23 +4,23 @@ sr: "0.730.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/623_622_622"
 title: "Accordo del 18 novembre 1974 istitutivo di un programma internazionale dell'energia (con All.)"
 lang: "it"
-version: "2011-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20110630/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20110630-it-pdf-a.pdf"
+version: "2017-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/623_622_622/20170811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-623_622_622-20170811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.730.1
 
 Accordo istitutivo
 di un programma internazionale dell’energia
 Conchiuso a Parigi il 18 novembre 1974
-Approvato dall’Assemblea federale il 12 marzo 19752
+Approvato dall’Assemblea federale il 12 marzo 19751
 Istrumenti di ratificazione depositati dalla Svizzera l’8 dicembre 1975
 Entrato in vigore per la Svizzera il 19 gennaio 1976
 
-(Stato 30 giugno 2011)
+(Stato 11 agosto 2017)
 
 I Governi della Repubblica d’Austria, del Regno del Belgio, del Canada,
 del Regno di Danimarca, della Repubblica federale di Germania, del Giappone,
@@ -44,26 +44,24 @@ in quello dell’arricchimento dell’uranio,
 Convinti che questi obiettivi possono essere raggiunti soltanto con sforzi comuni e
 continui nell’ambito di organismi efficienti,
 Manifestando l’intenzione che tali organismi siano creati nel quadro dell’Organizzazione per la Cooperazione e lo Sviluppo Economici,
+Riconoscendo che altri Paesi Membri dell’Organizzazione per la Cooperazione e lo
+Sviluppo Economici possono manifestare l’intenzione di collaborare a tali sforzi,
 
-RU 1976 622; FF 1975 I 741
+RU 1976 622
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 RU 1975 621
 
 1
 
 0.730.1
 
-Energia
+Energia in generale
 
-Riconoscendo che altri Paesi Membri dell’Organizzazione per la Cooperazione e lo
-Sviluppo Economici possono manifestare l’intenzione di collaborare a tali sforzi,
 Considerando la particolare responsabilità dei Governi per i rifornimenti energetici,
 Concludono che è necessario stabilire un Programma Internazionale per l’Energia,
 da realizzarsi attraverso un’Agenzia Internazionale dell’Energia, ed a questo fine,
-Hanno concordato quanto segue:
+hanno concordato quanto segue:
+
 Art. 1
 1. I Partecipanti realizzano il Programma Internazionale per l’Energia, qual è definito nel presente Accordo, attraverso l’Agenzia Internazionale dell’Energia, qui di
 seguito «Agenzia», descritta nel capitolo IX.
@@ -88,9 +86,10 @@ livello di riserve di emergenza, adoperandosi di farlo per la data così decisa.
 oppure a 90 giorni, a contare dalla data decisa secondo il capoverso 2.
 Art. 3
 1. L’impegno per le riserve di emergenza, di cui all’articolo 2, può essere soddisfatto da:
-–
 
 2
+
+–
 
 scorte petrolifere,
 
@@ -102,7 +101,7 @@ capacità di sostituzione di combustibile,
 
 capacità produttiva petrolifera di riserva,
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -146,7 +145,7 @@ disponibilità petrolifere venga realizzata secondo il presente Capitolo e il Ca
 
 0.730.1
 
-Energia
+Energia in generale
 
 2. Il Gruppo Permanente per i problemi di emergenza riscontra e valuta continuativamente:
 –
@@ -186,17 +185,15 @@ l’impegno globale del gruppo, relativo alle riserve di emergenza, e moltiplica
 disavanzo nei rifornimenti del gruppo.
 6. L’espressione «disavanzo nei rifornimenti del gruppo» designa il deficit del
 gruppo, quale risulta dalla differenza tra il consumo globale autorizzato, per il gruppo, e la quota giornaliera dei rifornimenti petroliferi di cui dispone durante un periodo di emergenza.
-
-4
-
-Programma internazionale dell'energia
-
-0.730.1
-
 7. L’espressione «rifornimenti petroliferi di cui il gruppo dispone» designa:
 –
+4
 
 tutto il petrolio greggio disponibile per il gruppo,
+
+Programma internazionale dell’energia. Acc. istitutivo
+
+0.730.1
 
 –
 
@@ -255,11 +252,12 @@ di greggio e di prodotti.
 che il petrolio greggio e i prodotti disponibili, nel limite del possibile siano ben
 suddivisi tra i settori della raffinazione e della distribuzione, nonché tra le rispettive
 compagnie, in accordo con le tradizionali strutture dei rifornimenti.
+
 5
 
 0.730.1
 
-Energia
+Energia in generale
 
 Art. 10
 1. Le finalità del Programma consistono, segnatamente, nell’assicurazione di un
@@ -293,9 +291,10 @@ Art. 14
 Ove il gruppo subisca, o stia presumibilmente per subire, una riduzione della quota
 giornaliera dei rifornimenti, equivalente almeno al 12 per cento della quota media
 giornaliera del suo consumo finale durante il periodo di riferimento, ogni Partecipante renderà esecutive misure di compressione della domanda sufficienti a ridurre i
+
 6
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -338,7 +337,7 @@ medesime entro il 1° luglio 1975.
 
 0.730.1
 
-Energia
+Energia in generale
 
 Art. 19
 1. Ove intervenga, o stia presumibilmente per intervenire, una riduzione dei rifornimenti, come menzionato agli Articoli 13, 14 o 17, la Segreteria procede al relativo
@@ -378,7 +377,7 @@ dell’accertamento, per valutare i dati e le informazioni. Sulla base delle not
 
 8
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -413,14 +412,13 @@ Art. 23
 cadere, sotto al livello menzionato nel pertinente Articolo. La Segreteria tiene informato il Comitato di Gestione delle proprie deliberazioni, presenta immediatamente il proprio accertamento ai membri del Comitato e ne informa i Partecipanti.
 2. Il Comitato di Gestione si riunisce, entro 72 ore dalla succitata presentazione
 dell’accertamento, per riscontrare l’esattezza dei dati e delle informazioni. Entro le
-
+successive 48 ore, il Comitato farà rapporto al Consiglio direttivo. Il rapporto riferirà
 9
 
 0.730.1
 
-Energia
+Energia in generale
 
-successive 48 ore, il Comitato farà rapporto al Consiglio direttivo. Il rapporto riferirà
 le opinioni espresse dai membri del Comitato di Gestione, inclusa ogni opinione
 riguardante il modo di affrontare l’emergenza.
 3. Il Consiglio direttivo si riunisce, entro 48 ore dalla ricezione del succitato rapporto, per esaminare l’accertamento della Segreteria alla luce del rapporto stesso. La
@@ -459,9 +457,10 @@ periodo di emergenza, e in modo che sia assicurata la riservatezza delle informa
 disposizione dei Partecipanti le informazioni ottenute.
 Art. 26
 Il termine «compagnie petrolifere» designa le compagnie internazionali, le compagnie nazionali, le compagnie non integrate e altri enti che hanno un ruolo significativo nell’industria petrolifera internazionale.
+
 10
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -531,7 +530,7 @@ clienti, dati geologici e geofisici, incluse le mappe.
 
 0.730.1
 
-Energia
+Energia in generale
 
 Art. 29
 1. Entro 60 giorni dal primo giorno dell’entrata in vigore provvisoria del presente
@@ -581,7 +580,7 @@ un efficiente funzionamento delle misure di emergenza.
 
 12
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -647,7 +646,7 @@ elabora procedure per assicurare la riservatezza delle informazioni.
 
 0.730.1
 
-Energia
+Energia in generale
 
 Art. 36
 Il Gruppo Permanente per i problemi di emergenza riscontra continuativamente il
@@ -682,7 +681,7 @@ proposte per opportune azioni di cooperazione; il Consiglio deciderà in merito.
 
 14
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -704,8 +703,8 @@ esame i seguenti campi:
 a)
 
 Conservazione di energia, con inclusi programmi di cooperazione su:
-– scambio di esperienze nazionali e di informazioni sulla conservazione di
-energia:
+– scambio di esperienze nazionali e di informazioni sulla conservazione
+di energia;
 – modi e mezzi per contenere la crescita del consumo mediante misure di
 conservazione di energia.
 
@@ -715,8 +714,7 @@ Sviluppo di fondi energetiche sostitutive, come petrolio nazionale, carbone,
 gas naturale, energia nucleare, energia idroelettrica, inclusi segnatamente i
 programmi di collaborazione su:
 – scambi di informazioni su argomenti quali risorse, disponibilità e domanda, prezzi e tasse;
-– modi e mezzi per contenere la crescita del consumo di petrolio importato
-mediante lo sviluppo di fonti energetiche sostitutive;
+– modi e mezzi per contenere la crescita del consumo di petrolio importato mediante lo sviluppo di fonti energetiche sostitutive;
 – progetti concreti, inclusi progetti finanziati in comune;
 – criteri, obiettivi qualitativi e norme per la protezione dell’ambiente.
 
@@ -728,25 +726,31 @@ Ricerca e sviluppo nel campo energetico, inclusi, prioritariamente, i programmi 
 – trattamento dei residui radioattivi;
 – fusione termonucleare controllata;
 – produzione di idrogeno dall’acqua;
-– sicurezza nucleare;
-– utilizzazione del calore disperso;
 
 15
 
 0.730.1
 
-Energia
+Energia in generale
 
-– conservazione di energia;
-– utilizzazione dei rifiuti cittadini e industriali per conservazione di energia;
-– analisi del sistema energetico globale e studi generali.
+–
+–
+–
+–
+–
 d)
+
+sicurezza nucleare;
+utilizzazione del calore disperso;
+conservazione di energia;
+utilizzazione dei rifiuti cittadini e industriali per conservazione di energia;
+analisi del sistema energetico globale e studi generali.
 
 Arricchimento dell’uranio e, segnatamente, programmi in collaborazione per
 – seguire gli sviluppi nella disponibilità di uranio naturale e arricchito;
 – facilitare lo sviluppo di risorse di uranio naturale e dei servizi di arricchimento;
-– incoraggiare le consultazioni necessarie per affrontare i problemi internazionali emergenti in connessione con l’espansione delle disponibilità di
-uranio arricchito;
+– incoraggiare le consultazioni necessarie per affrontare i problemi internazionali emergenti in connessione con l’espansione delle disponibilità
+di uranio arricchito;
 – predisporre la raccolta, l’analisi e la diffusione dei dati relativi alla pianificazione dei servizi di arricchimento.
 
 2. Nell’esaminare i campi di azione in collaborazione, il Gruppo Permanente terrà
@@ -773,7 +777,7 @@ di quelli in via di sviluppo.
 
 16
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -834,7 +838,7 @@ problemi di emergenza
 
 0.730.1
 
-Energia
+Energia in generale
 
 –
 
@@ -878,7 +882,7 @@ questo delegato, sono vincolanti per i Partecipanti.
 
 18
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -915,11 +919,12 @@ Capitoli V e VI, nonché ogni altra funzione delegatagli dal Consiglio direttivo
 d’applicazione dei Capitoli V e VI e farne rapporto al Comitato di Gestione.
 3. Il Gruppo Permanente può consultare le compagnie petrolifere su ogni materia di
 propria competenza.
+
 19
 
 0.730.1
 
-Energia
+Energia in generale
 
 Art. 57
 1. Il Gruppo Permanente per la cooperazione a lungo termine assolve le funzioni
@@ -952,23 +957,25 @@ altra funzione attribuitale dal Consiglio direttivo.
 Votazioni
 Art. 61
 1. Il Consiglio direttivo adotta nel modi sotto elencati quelle decisioni e raccomandazioni per le quali, nel presente Accordo, non sia esplicitamente previsto un particolare sistema di voto:
+a)
 
 20
 
+a maggioranza:
+
 0.730.1
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
-a)
-
-a maggioranza:
-– decisioni sulla gestione del Programma, segnatamente decisioni che
-attuano le disposizioni del presente Accordo comportanti già specifici
-impegni a carico dei Partecipanti;
-– decisioni su questioni procedurali;
-– raccomandazioni;
-
+–
+–
+–
 b)
+
+decisioni sulla gestione del Programma, segnatamente decisioni che attuano le disposizioni del presente Accordo comportanti già specifici
+impegni a carico dei Partecipanti;
+decisioni su questioni procedurali;
+raccomandazioni;
 
 all’unanimità:
 – tutte le altre decisioni, incluse, in particolare, quelle comportanti nuovi
@@ -983,16 +990,14 @@ b)
 
 esse saranno vincolanti solo a certe condizioni.
 
-Art. 623
+Art. 622
 1. L’unanimità richiede tutti i voti dei Partecipanti presenti e votanti; agli astenuti
 sono considerati come non votanti.
 2. Quando è richiesta la maggioranza o la maggioranza speciale, i voti dei Partecipanti vengono ponderati come segue:
-Voti
-generali
+Voti generali
 
 Voti connessi con i
-consumi
-petroliferi
+consumi petroliferi
 
 Voti
 combinati
@@ -1073,18 +1078,18 @@ Totale
 
 148
 
-3
+2
 
 Il 5 feb. 1975, il Consiglio direttivo ha deciso di invitare la Nuova Zelanda ad aderire
-all’Accordo e di modificare, di conseguenza i cpv. 2, 4a e 4b dell’art. 62 dell’Accordo.
-La Nuova Zelanda ha aderito all’Accordo a titolo provvisorio ai sensi dell’art. 71, cpv. 3,
-il 21 mar. 1975.
+all’Acc. e di modificare, di conseguenza i cpv. 2, 4a e 4b dell’art. 62 dell’Acc.
+La Nuova Zelanda ha aderito all’Acc. a titolo provvisorio ai sensi dell’art. 71, cpv. 3, il 21
+mar. 1975.
 
 21
 
 0.730.1
 
-Energia
+Energia in generale
 
 3. La maggioranza richiede il 60 per cento del totale dei voti combinati e il 50 per
 cento dei voti generali espressi.
@@ -1097,8 +1102,8 @@ dell’impegno per le riserve d’emergenza;
 – le decisioni di cui all’Articolo 19 capoverso 3 per non mettere in atto le
 misure di emergenza indicate negli Articoli 13 e 14;
 – le decisioni di cui all’Articolo 20 capoverso 3 relative alle misure richieste per far fronte alla situazione;
-– le decisioni di cui all’Articolo 23 capoverso 3 per mantenere le misure di
-emergenza, indicate negli Articoli 13 e 14;
+– le decisioni di cui all’Articolo 23 capoverso 3 per mantenere le misure
+di emergenza, indicate negli Articoli 13 e 14;
 – le decisioni di cui all’Articolo 24, per l’abrogazione delle misure di
 emergenza, indicate negli Articoli 13 e 14.
 
@@ -1107,9 +1112,10 @@ b)
 42 voti generali per:
 – le decisioni di cui all’Articolo 19 capoverso 3 per non mettere in atto le
 misure di emergenza indicate all’Articolo 17;
-– le decisioni di cui all’Articolo 23 capoverso 3 per mantenere le misure di
-emergenza indicate all’Articolo 17;
-– le decisioni di cui all’Articolo 24 per l’abrogazione delle misure di emergenza indicate all’Articolo 17.
+– le decisioni di cui all’Articolo 23 capoverso 3 per mantenere le misure
+di emergenza indicate all’Articolo 17;
+– le decisioni di cui all’Articolo 24 per l’abrogazione delle misure di
+emergenza indicate all’Articolo 17.
 
 5. Il Consiglio direttivo decide all’unanimità sull’aumento, la diminuzione e la
 ridistribuzione dei voti, indicati nel capoverso 2, come pure sugli emendamenti delle
@@ -1136,10 +1142,9 @@ Art. 63
 Per poter conseguire gli obiettivi del Programma, l’Agenzia può stabilire idonee
 relazioni con Paesi non partecipanti, organizzazioni internazionali, governative e
 non governative, altri enti e persone fisiche.
-
 22
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -1180,7 +1185,7 @@ rendere operante il presente Accordo e le decisioni prese dal Consiglio direttiv
 
 0.730.1
 
-Energia
+Energia in generale
 
 Capitolo X
 Disposizioni finali
@@ -1224,7 +1229,7 @@ d’applicazione provvisoria.
 
 24
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
@@ -1263,7 +1268,7 @@ strumento di notificazione del consenso all’obbligatorietà, a norma dell’Ar
 
 0.730.1
 
-Energia
+Energia in generale
 
 di ogni strumento di adesione, dell’entrata in vigore del presente Accordo, di ogni
 emendamento apportato, di ogni denuncia di esso e di ogni altra dichiarazione o
@@ -1277,7 +1282,7 @@ Fatto a Parigi il 18 novembre 1974
 
 26
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 Allegato
@@ -1322,16 +1327,18 @@ nell’emergenza più grave. Il Gruppo Permanente per i problemi di emergenza es
 indisponibili.
 3. Fino al momento in cui non sia stata presa una decisione in proposito, ogni Partecipante sottrarrà il 10% delle proprie scorte totali nella misurazione delle proprie
 riserve di emergenza.
+
+27
+
+0.730.1
+
+Energia in generale
+
 4. Il Gruppo Permanente per i problemi di emergenza esaminerà e riferirà al Comitato di Gestione circa:
 a)
 
 le modalità per includere la nafta, per usi diversi da benzina per autotrazione
 ed aviazione, nei consumi a fronte dei quali sono misurate le scorte,
-27
-
-0.730.1
-
-Energia
 
 b)
 
@@ -1379,15 +1386,15 @@ Art. 3
 Un Partecipante può accreditare, a fronte del proprio impegno per le riserve di
 emergenza, le scorte petrolifere tenute in un altro Paese, a condizione che il Governo
 di tale Paese abbia un accordo con il Governo del Partecipante, in base al quale non
-porrà alcun impedimento al trasferimento di tali scorte verso il Partecipante in una
-situazione di emergenza.
 
 28
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
 0.730.1
 
+porrà alcun impedimento al trasferimento di tali scorte verso il Partecipante in una
+situazione di emergenza.
 Art. 4
 1. La capacità produttiva petrolifera di riserva è definita come la potenziale produzione petrolifera di un Partecipante, in eccesso sulla normale produzione petrolifera
 nell’ambito della propria giurisdizione,
@@ -1433,16 +1440,17 @@ investimenti a lungo termine che abbiano l’effetto di ridurre la dipendenza de
 Partecipante dalle importazioni petrolifere.
 Art. 7
 1. Il Gruppo Permanente per i problemi di emergenza esaminerà e riferirà al Comitato di Gestione circa il periodo di riferimento definito all’Articolo 2 paragrafo 1
-dell’Accordo, tenendo particolarmente in conto elementi quali il tasso di crescita, le
-variazioni stagionali dei consumi e i cambiamenti ciclici.
-2. Le decisioni del Consiglio direttivo volte a modificare la definizione del periodo
-di riferimento, citato al paragrafo 1, vanno adottate all’unanimità.
+
 29
 
 0.730.1
 
-Energia
+Energia in generale
 
+dell’Accordo, tenendo particolarmente in conto elementi quali il tasso di crescita, le
+variazioni stagionali dei consumi e i cambiamenti ciclici.
+2. Le decisioni del Consiglio direttivo volte a modificare la definizione del periodo
+di riferimento, citato al paragrafo 1, vanno adottate all’unanimità.
 Art. 8
 Il Gruppo Permanente per i problemi di emergenza vaglierà gli elementi dei Capitoli
 dal I al IV dell’Accordo per eliminare possibili anomalie matematiche e statistiche,
@@ -1457,9 +1465,9 @@ fatto salvo quanto previsto nell’Articolo 7 paragrafo 2 del presente Allegato.
 
 0.730.1
 
-Programma internazionale dell'energia
+Programma internazionale dell’energia. Acc. istitutivo
 
-Campo d'applicazione il 30 giugno 20114
+Campo d’applicazione l’11 agosto 20173
 Stati partecipanti
 
 Ratifica
@@ -1474,6 +1482,7 @@ Canada
 Ceca, Repubblica
 Corea (Sud)
 Danimarca
+Estonia
 Finlandia
 Francia
 Germania
@@ -1483,7 +1492,7 @@ Irlanda
 Italia
 Lussemburgo
 Nuova Zelanda
-Paesi Bassia
+Paesi Bassi a
 Polonia
 Portogallo
 Regno Unito
@@ -1504,6 +1513,7 @@ Ungheria
 26 gennaio
 18 marzo
 19 giugno
+29 aprile
 22 dicembre
 28 luglio
 20 ottobre
@@ -1527,11 +1537,6 @@ Ungheria
 24 aprile
 23 maggio
 
-*
-a
-
-4
-
 Entrata in vigore
 
 1979 A
@@ -1541,6 +1546,7 @@ Entrata in vigore
 2001 A
 2002 A
 1975
+2014 A
 1991 A
 1992 A
 1975
@@ -1571,6 +1577,7 @@ Entrata in vigore
 5 febbraio
 28 marzo
 19 gennaio
+9 maggio
 1° gennaio
 7 agosto
 19 gennaio
@@ -1601,6 +1608,7 @@ Entrata in vigore
 2001
 2002
 1976
+2014
 1992
 1992
 1976
@@ -1624,30 +1632,26 @@ Entrata in vigore
 1981
 1997
 
-Riserve e dichiarazioni, vedi qui appresso.
-L’accordo s’applica unicamente al Regno in Europa.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad ececzione di quelle della
+Svizzera. I testi, in francese ed inglese, possono essere consultati sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a L’Acc. s’applica unicamente al Regno in Europa.
 
-RU 1976 655, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667 e 2011 3613.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+3
+
+RU 1976 621, 1977 2153, 1980 378, 1983 152, 2002 4104, 2008 667, 2011 3613 e 2017
+4077.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 31
 
 0.730.1
 
-Energia
+Energia in generale
 
 Dichiarazioni
-Austria
-Firmando l’accordo, il rappresentante austriaco ha dichiarato:
-Il Governo austriaco afferma che la partecipazione all’accordo sul programma
-internazionale dell’energia non impedisce l’Austria d’agire come riterrà necessario
-all’osservanza del proprio statuto di neutralità permanente, universalmente riconosciuto.
-Svezia
-Firmando l’accordo, il rappresentante ha dichiarato che il Governo svedese approva
-la partecipazione della Svezia all’accordo, tenendo fermo che tale partecipazione
-non impedirà alla Svezia di agire in modo da rispondere alla propria tradizionale
-politica di neutralità.
 Svizzera
 Firmando l’accordo, il rappresentante elvetico ha fatto la dichiarazione seguente:
 L’attività della Svizzera in seno all’Agenzia internazionale dell’energia si inserisce
@@ -1655,11 +1659,11 @@ nella linea tradizionale della sua politica. Il Governo svizzero dichiara che ad
 all’Accordo istitutivo di un programma internazionale dell’energia, la Svizzera non
 assume alcun obbligo incompatibile con la neutralità permanente e che la sua partecipazione non le impedirà d’agire in modo di conformarsi a tale neutralità.
 Il Principato del Liechtenstein costituisce un’unione doganale con la Confederazione
-Svizzera, conformemente al trattato del 29 marzo 19235. In base a detto trattato
+Svizzera, conformemente al trattato del 29 marzo 19234. In base a detto trattato
 nonché ad accordi particolari tra la Svizzera ed il Liechtenstein, i disposti dei capitoli 1 a VI dell’Accordo istitutivo di un programma internazionale dell’energia sono
 validi per il Principato, fintanto che questo rimarrà vincolato alla Svizzera dal trattato d’unione doganale.
 
-5
+4
 
 32
 
