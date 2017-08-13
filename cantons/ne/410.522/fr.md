@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.522"
 title: "Arrêté concernant l'évaluation des apprentissages de l'élève dans le cycle 1"
 lang: "fr"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/64549/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/64550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12387"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'évaluation des apprentissages de l'élève
 dans le cycle 1
 
 Etat en
-août 2016
+août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -87,25 +87,27 @@ Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’ann
 L'autorité scolaire compétente, d'entente avec le service de l’enseignement
 obligatoire (ci-après: le service), détermine les disciplines non évaluées dans
 certaines situations particulières.
-Art. 55) 1L'enseignant-e consigne ses observations au sens de l’article 3 dans
-un "Recueil de traces des progressions" et un "Document des acquis de
-connaissances et de compétences".
+Art. 55) 1Tout au long de l’année scolaire, l’enseignant-e consigne ses
+observations au sens de l’article 3 en recueillant des traces significatives de
+progressions des apprentissages de l’élève et en relevant les compétences
+observées.
 
 Modalités
 d'évaluation
 
 2
 
-Le document "Recueil de traces des progressions" permet à l’enseignant-e de
-regrouper des travaux représentatifs des progressions de l’élève.
+A cet effet, dans le cadre des consignes du service, un document des acquis
+de connaissances et de compétences ainsi qu’un ou des supports permettant
+de recueillir les traces sont élaborés par l’enseignant-e selon sa sensibilité.
 3
 
-Le "Document des acquis de connaissances et de compétences", permet à
-l’enseignant-e de noter des compétences observées chez l’élève.
+Abrogé.
+
 4
 
-Ces documents sont élaborés par l’enseignant-e, selon ses besoins et ses
-sensibilités, en suivant les consignes du service.
+Abrogé.
+
 Art. 66) 1En fin d’année scolaire, le Département de l’éducation et de la famille
 organise des épreuves de référence pour les élèves de 3e et 4e années; ces
 épreuves contribuent, entre autres moyens, à mesurer l’acquisition de
@@ -155,7 +157,6 @@ certificative
 Ils signifient que les apprentissages de l’élève:
 
 A: dépassent les attentes de fin de cycle;
-B: répondent aux attentes de fin de cycle;
 5)
 
 6)
@@ -163,11 +164,13 @@ B: répondent aux attentes de fin de cycle;
 2
 
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
 2016-2017
 
 410.522
+B: répondent aux attentes de fin de cycle;
 C: répondent dans leur majeure partie aux attentes de fin de cycle;
 D: ne répondent pas aux attentes de fin de cycle.
 Élève ayant des
@@ -238,11 +241,7 @@ non-promotion
 Art. 158) 1Au terme du cycle 1, l’autorité scolaire compétente décide, sur
 proposition de l'enseignant-e, de la promotion ou de la non-promotion des
 élèves.
-2
 
-Avant toute décision de non-promotion, l’enseignant-e prend contact avec les
-représentants légaux et les avise de la situation au cours d’un entretien
-personnel.
 7)
 
 8)
@@ -255,6 +254,11 @@ Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’ann
 3
 
 410.522
+2
+
+Avant toute décision de non-promotion, l’enseignant-e prend contact avec les
+représentants légaux et les avise de la situation au cours d’un entretien
+personnel.
 Décision de
 promotion par
 dérogation
@@ -297,8 +301,9 @@ d'automne.
 2
 
 Au cours de celle-ci, les modalités de l'évaluation des apprentissages sont
-présentées aux parents; ceux-ci sont informés qu'ils peuvent consulter, sur
-demande auprès de l’enseignant-e, le "Recueil de traces des progressions".
+présentées aux parents; ceux-ci sont informés qu’ils peuvent consulter, sur
+demande à l’enseignant-e, les supports contenant les traces significatives des
+progressions des apprentissages de leur enfant.
 Entretien
 d'évaluation:
 principe et
@@ -306,32 +311,32 @@ organisation
 
 Art. 1911) 1L’enseignant-e rencontre les parents de l’élève au moins une fois
 par année, en principe entre les mois de janvier et de mai, afin de les informer
-de l’état de la progression des apprentissages.
+de l’état de la progression des apprentissages de leur enfant.
 2
 
-Pour rendre visible et expliquer la progression de l’élève, l’enseignant-e se
-base sur:
-a) en 1ère année : le "Recueil de traces des progressions", le "Document des
-acquis de connaissances et de compétences" et le document "Activités et
-apprentissages";
-b) en 2e, 3e et 4e années : le "Recueil de traces des progressions", le
-"Document des acquis de connaissances et de compétences" et le
-document "Evaluation-bilan".
+Pour expliquer la progression des apprentissages, l’enseignant-e se base:
 
+a) en 1ère année, sur les traces significatives des progressions des
+apprentissages récoltées et le document officiel « Activités et
+apprentissages »;
 9)
 
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
 2016-2017
 10)
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire 20172018
 11)
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 
 4
 
 410.522
+b) de la 2e à la 4e année, sur les traces significatives des progressions des
+apprentissages récoltées et sur les documents officiels « Activités et
+apprentissages » et « Evaluation-bilan ».
 Documents
 officiels
 
