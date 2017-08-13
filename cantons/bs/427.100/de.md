@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "427.100"
 title: "Verordnung über das Bildungszentrum Gesundheit Basel-Stadt (BZG)"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/427.100/versions/2816/show_as_json"
+version: "2017-08-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/427.100/versions/4150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2856"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Bildungszentrum Gesundheit Basel-Stadt
 
 (BZG)
 
-Vom 15. Juni 2010 (Stand 12. August 2013)
+Vom 15. Juni 2010 (Stand 14. August 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -96,7 +96,7 @@ beschliesst:
 <sup>2</sup> Insbesondere kommen ihr folgende Befugnisse zu:
 
 - a) Sie berät die Schulleitung in Fragen der Aus- und Weiterbildung.
-- b) Sie kontrolliert durch regelmässige Schulbesuche die Amtsführung der Lehrpersonen.
+- b) \* Sie führt regelmässig Schulbesuche durch.
 - c) Sie beaufsichtigt die Amtsführung der Schulleitung.
 - d) Sie behandelt Aufsichtsbeschwerden von Eltern, Schülerinnen und Schülern und Lehrpersonen.
 - e) Sie verfügt Schulausschlüsse gemäss § 24.
@@ -298,12 +298,14 @@ KB 19.06.2010
 | 15.06.2010 | 09.08.2010 | Erlass | Erstfassung | KB 19.06.2010 |
 | 28.05.2013 | 12.08.2013 | § 17 Abs. 2 | geändert | - |
 | 28.05.2013 | 12.08.2013 | § 18 Abs. 4 | geändert | - |
+| 09.05.2017 | 14.08.2017 | § 9 Abs. 2, lit. b) | geändert | KB 13.05.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.06.2010 | 09.08.2010 | Erstfassung | KB 19.06.2010 |
+| § 9 Abs. 2, lit. b) | 09.05.2017 | 14.08.2017 | geändert | KB 13.05.2017 |
 | § 17 Abs. 2 | 28.05.2013 | 12.08.2013 | geändert | - |
 | § 18 Abs. 4 | 28.05.2013 | 12.08.2013 | geändert | - |
 
