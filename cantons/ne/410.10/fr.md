@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/56578/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/56580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ mars
 Loi
 sur l'organisation scolaire (LOS)
 
-Etat au
-er
-1 janvier 2016
+Etat en
+août 2017
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -296,14 +295,7 @@ toute modification ultérieure.
 Art. 1624)
 Admission
 
-Art. 1725) 1L’évaluation annuelle de l'élève dans les disciplines concernées,
-détermine, à l'issue du cycle 2, son admission dans les niveaux à l'entrée du
-cycle 3.
-2
-
-L'avis du personnel enseignant réuni en Conseil de classe, le résultat des
-épreuves cantonales et l’avis des parents sont pris en compte selon des
-modalités définies par le Conseil d'Etat.
+Art. 1725)
 
 CHAPITRE 3
 Année scolaire
@@ -347,28 +339,6 @@ en principe, placés dans l'année scolaire correspondant à leur âge.
 
 Au besoin, ils bénéficient de mesures d'appui.
 
-24)
-
-Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-25)
-L'entrée en vigueur a été fixée au début de l'année scolaire 1987-1988, selon A du 3
-septembre 1986 (RLN XII 43). Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet
-au début de l'année scolaire 2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet
-er
-au 1 août 2014
-26)
-Teneur selon L du 26 mars 1991 (RLN XV 454)
-27)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-28)
-er
-Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
-
-4
-
-410.10
 Avancement en
 cours de scolarité
 
@@ -381,7 +351,25 @@ scolarité
 Art. 2429) Pour compléter leur formation, les élèves peuvent être autorisés à
 effectuer une douzième, voire exceptionnellement une treizième année, dans
 le cadre de la scolarité obligatoire.
+24)
 
+Abrogé par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+25)
+Abrogé par L du 26 septembre 2017 (FO 2017 N° 42) avec effet rétroactif au début de
+l'année scolaire 2017-2018
+26)
+Teneur selon L du 26 mars 1991 (RLN XV 454)
+27)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+28)
+er
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+
+4
+
+410.10
 Fréquentation de
 l’école obligatoire
 1. Principe
@@ -440,6 +428,16 @@ pédagogique
 
 Art. 30 1Les élèves en difficulté peuvent recevoir des leçons de soutien
 pédagogique.
+2
+
+Les titulaires de classe sont responsables du soutien pédagogique et
+l'assument, le cas échéant, avec la collaboration de personnel auxiliaire.
+Services
+parascolaires
+
+Art. 31 Les élèves présentant des difficultés sur le plan physique et
+psychologique peuvent bénéficier, avec l'accord de leurs parents, de l'appui
+des services parascolaires reconnus par le Conseil d'Etat.
 
 29)
 
@@ -459,17 +457,6 @@ Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 5
 
 410.10
-2
-
-Les titulaires de classe sont responsables du soutien pédagogique et
-l'assument, le cas échéant, avec la collaboration de personnel auxiliaire.
-Services
-parascolaires
-
-Art. 31 Les élèves présentant des difficultés sur le plan physique et
-psychologique peuvent bénéficier, avec l'accord de leurs parents, de l'appui
-des services parascolaires reconnus par le Conseil d'Etat.
-
 Enseignement et
 établissements
 spécialisés
@@ -524,16 +511,6 @@ Art. 3633) Le département détermine les titres requis pour la nomination à un
 poste de directeur ou de membre du personnel enseignant.
 Art. 3734)
 
-33)
-
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49) et L du 25 janvier 2011 (FO 2011 N° 5)
-avec effet au début de l'année scolaire 2011-2012
-34)
-Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
-
-6
-
-410.10
 Exigences et
 équivalence
 
@@ -547,7 +524,20 @@ d'enseigner
 
 Art. 3936) Le département peut exceptionnellement accorder l'autorisation
 d'enseigner à des personnes dont la compétence est reconnue.
+33)
 
+Teneur selon L du 21 juin 2000 (FO 2000 N° 49) et L du 25 janvier 2011 (FO 2011 N° 5)
+avec effet au début de l'année scolaire 2011-2012
+34)
+Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+35)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+er
+2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+
+6
+
+410.10
 C. Devoirs du personnel enseignant
 Programme
 d'enseignement
@@ -607,12 +597,17 @@ Principe
 
 Art. 4541) 1L'Etat contribue aux dépenses des communes en accordant une
 subvention à leurs écoles des cycles 1, 2 et 3.
-35)
+2
 
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+L'Etat assume seul les dépenses relatives:
+
+a) aux relations intercantonales en matière de coordination scolaire;
+b) aux formations initiales, complémentaires et continues du personnel
+enseignant;
+c) à la prise en charge d'enseignements particuliers dispensés à des élèves
+étrangers;
 36)
+
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 37)
@@ -625,19 +620,15 @@ Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
 40)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
+41)
+Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
+er
+N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
+début de l'année scolaire 2011-2012
 
 7
 
 410.10
-2
-
-L'Etat assume seul les dépenses relatives:
-
-a) aux relations intercantonales en matière de coordination scolaire;
-b) aux formations initiales, complémentaires et continues du personnel
-enseignant;
-c) à la prise en charge d'enseignements particuliers dispensés à des élèves
-étrangers;
 d) aux moyens d'enseignement;
 e) à la fourniture du matériel destiné aux élèves;
 f) aux ouvrages de "lectures suivies";
@@ -687,13 +678,14 @@ Le présent article ne s'applique pas aux cotisations et autres contributions
 dues par l'employeur à la Caisse cantonale de remplacement du personnel des
 établissements d'enseignement public qui font l'objet d'autres lois.
 Art. 4944)
-41)
+c) Réserve
 
-Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
-er
-N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
-début de l'année scolaire 2011-2012
+Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
+l'introduction de branches d'enseignement ne sera subventionnée si elle n'a
+pas été préalablement approuvée par le département.
+
 42)
+
 Introduit par L du 3 novembre 2009 (FO 2009 N° 45) et modifié par L du 18 février 2014 (FO
 er
 2014 N° 11) avec effet au 1 août 2014
@@ -701,16 +693,12 @@ er
 Teneur selon L du 17 août 1999 (FO 1999 N° 66) et L du 3 décembre 2015 (FO 2015 N° 50)
 er
 avec effet au 1 janvier 2016
+44)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 
 8
 
 410.10
-c) Réserve
-
-Art. 50 Aucune dépense nouvelle résultant de l'ouverture de classes ou de
-l'introduction de branches d'enseignement ne sera subventionnée si elle n'a
-pas été préalablement approuvée par le département.
-
 d) Service
 Art. 5145) Les directeurs et les membres du corps enseignant accomplissant
 militaire,
@@ -772,13 +760,17 @@ administrative des
 Art. 58b52) 1Sur l'ensemble du canton, la gestion administrative et la
 planification scolaire des écoles sont réalisées à partir du système
 d'information mis à disposition par l'Etat.
+2
 
-44)
+Les développements et les processus d'utilisation du système d'information
+sont gérés par l'entité en charge de l'informatique scolaire, au sein du
+département.
 
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+45)
+
 er
+
 Teneur selon L du 1 février 1999 (FO 1999 N° 12)
-46)
 er
 Abrogé par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
 47)
@@ -795,16 +787,15 @@ Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann
 2011-2012
 51)
 RSN 150.30
-45)
+52)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+er
+2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+46)
 
 9
 
 410.10
-2
-
-Les développements et les processus d'utilisation du système d'information
-sont gérés par l'entité en charge de l'informatique scolaire, au sein du
-département.
 3
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
@@ -875,13 +866,13 @@ l'objet d'une demande de
 Les projets répondant à des besoins reconnus avant le 31 décembre 2016
 peuvent faire l'objet d'une demande de subvention provisoire jusqu'au 30 juin
 2017.
+3
 
-52)
-
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-er
-2011-2012 et modifié par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 août 2014
+Le Conseil d'Etat arrête par voie réglementaire les modalités de l'abandon du
+subventionnement des constructions.
+Art. 6356)
 53)
+
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 54)
@@ -890,15 +881,12 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 55)
 er
 Introduit par L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+56)
+Abrogé par L du 26 mars 1991 (RLN XV 454)
 
 10
 
 410.10
-3
-
-Le Conseil d'Etat arrête par voie réglementaire les modalités de l'abandon du
-subventionnement des constructions.
-Art. 6356)
 Art. 6457)
 Art. 6558)
 Art. 6659) Les maîtres porteurs de brevets d'enseignement ou du certificat
@@ -935,11 +923,13 @@ Loi promulguée par le Conseil d'Etat le 21 mai 1991. L'entrée en vigueur est
 fixée avec effet au début de l'année scolaire 1991–1992, à l'exception de
 l'article 48 qui entrera en vigueur le 1er janvier 1992.
 
-56)
+Disposition finale à la modification du 21 juin 200065)
+L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
+des lois fédérales du concordat intercantonal créant une Haute école
+pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
+57)
 
 Abrogé par L du 26 mars 1991 (RLN XV 454)
-Abrogé par L du 26 mars 1991 (RLN XV 454)
-58)
 Abrogé par L du 26 mars 1991 (RLN XV 454)
 59)
 Teneur selon L du 26 mars 1991 (RLN XV 454)
@@ -953,15 +943,13 @@ RLN I 825
 RLN X 174
 64)
 RLN XV 454
-57)
+65)
+FO 2000 N° 49
+58)
 
 11
 
 410.10
-Disposition finale à la modification du 21 juin 200065)
-L'entrée en vigueur est fixée au jour de la publication dans le Recueil officiel
-des lois fédérales du concordat intercantonal créant une Haute école
-pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
 Disposition finale à la modification liée à la rénovation du cycle 3, années
 9, 10 et 11 de la scolarité obligatoire (dès la rentrée scolaire 2015-2016)66)
@@ -970,12 +958,10 @@ classes ayant débuté leur neuvième année avant la rentrée scolaire 20152016
 niveaux des élèves qui prolongent leur scolarité notamment pour cause de
 redoublement ou de congé de longue durée.
 
-65)
 66)
 
 12
 
-FO 2000 N° 49
 FO 2014 N° 11
 
 410.10
@@ -1006,7 +992,7 @@ Normes d'effectifs .............................................................
 Ecoles primaires ............................................................................
 Statut des écoles ...........................................................................
 Abrogé ...........................................................................................
-Admission ......................................................................................
+Abrogé ............................................................................................
 
 9
 10
