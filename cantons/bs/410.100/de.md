@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/9883/de"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/9885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Schulgesetz
 410.100
 
 Schulgesetz
-Vom 4. April 1929 (Stand 15. August 2016)
+Vom 4. April 1929 (Stand 14. August 2017)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst in Ausführung der §§ 12 und 13 der Kantonsverfassung vom
 2. Dezember 1889 1) was folgt:
@@ -1421,11 +1421,11 @@ einzelnen Schulen können einen öffentlichen Schlussakt abhalten.
 1
 
 § 71. 144)
+1
 
 Ferien
 
-Die jährlichen Ferien betragen für alle Schulen zwölf bis dreizehn Wochen.
-1
+Die jährlichen Ferien betragen für alle Schulen vierzehn Wochen.
 
 § 72. 145)
 
@@ -1451,7 +1451,8 @@ Die Betreuungsleistung in den Tagesstrukturen kann von privaten Institutionen er
 § 70 samt Titel geändert durch Abschn. II. des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag
 Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
 144)
-§ 71 in der Fassung des G vom 27. 6. 1957.
+§ 71 in der Fassung des GRB vom 14. 12.2016 (wirksam seit xx. xx. 2017;
+Geschäftsnr. 16.1205).
 145)
 § 72 aufgehoben durch GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
 Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
@@ -3019,7 +3020,7 @@ Nachgenuss
 
 § 101 Abs. 3 (vormals Abs. 2) in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 15. 8. 2011; Geschäftsnr. 09.2064/10.0413).
 297)
-§ 101 Abs. 4 (vormals Abs. 3) in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 101 Abs. 4 (vormals Absatz 3) in der Fassung des GRB vom 13. 4. 2016 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 298)
 § 101 Abs. 5 in der Fassung des GRB vom 13. 4. 2016 (wirksam seit 1. 1. 2016;
 Geschäftsnr. 15.1315).
@@ -3171,7 +3172,7 @@ Leitung der Konferenzen
 Schulkonferenzen 320)
 
 Mitglieder der Schulkonferenz sind alle an der betreffenden Schule mit
-Lehr- und Fachpersonen sowie die Schulleitung. 321)
+pädagogischem Auftrag angestellten Personen sowie die Schulleitung. 321)
 1
 
 315)
@@ -3567,8 +3568,8 @@ k)
 
 l)
 
-Die Privatschule gewährleistet, dass die Schülerinnen und Schüler
-Zugang zu schulinternen oder schulexternen privaten Förderangeboten haben.
+Die Privatschule gewährleistet, dass alle Schülerinnen und
+Schüler mit besonderem Bildungsbedarf Zugang zu Förderangeboten haben.345)
 Die Privatschule gewährleistet, dass die Lehr- und Fachpersonen
 geeignete Lehrmittel verwenden.
 Die Privatschule beschäftigt zur Merheit Lehrpersonen, die ein
@@ -3579,7 +3580,7 @@ oder ausländische staatliche Schulen, in internationale Bildungsangebote oder i
 Die Räumlichkeiten entsprechen den Mindestvorschriften des
 Kinder- und Jugendgesundheitsdiensts.
 
-§ 131a. 345)
+§ 131a. 346)
 
 Bewilligungsverfahren
 
@@ -3588,7 +3589,7 @@ Das zuständige Departement erteilt die Bewilligung auf Gesuch der Trägerschaft
 Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
 1
 
-§ 131b. 346)
+§ 131b. 347)
 
 Überprüfung und Entzug von Bewilligungen
 
@@ -3606,7 +3607,7 @@ Wird die Bewilligung nicht weitergeführt, ist die Bewilligung in der Regel
 noch ein Jahr gültig.
 1
 
-§ 132. 347)
+§ 132. 348)
 
 Aufsichts- und Kontaktperson
 
@@ -3618,10 +3619,13 @@ Die Aufsichts- und Kontaktperson kann die Privatschule jederzeit besuchen und vo
 
 345)
 
+§ 131 Abs. 1 lit. h in der Fassung des GRB vom 15. 3. 2017 (in Kraft seit 14. 8.
+2017, publiziert am 18. 3. 2017, Geschäftsnr. 16.1507).
 § 131a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+347)
 § 131b eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 )
-347
+348
 § 132 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 346)
@@ -3629,7 +3633,7 @@ publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 53
 
 410.100
-§ 133. 348)
+§ 133. 349)
 1
 
 Schulen
@@ -3658,7 +3662,21 @@ schriftliche Bestätigung des Schulbesuchs und ihres Ausbildungsstandes zu geben
 einer geeigneten Anschlusslösung und die nächste Schule bei der
 Aufnahme der Schülerinnen und Schüler zu unterstützen.
 
-§ 134. 349)
+§ 133a. 350)
+
+Sonderpädagogisches Angebot für Schülerinnen und Schüler
+von Privatschulen
+1
+Für schulpflichtige Kinder und Jugendliche mit besonderem Bildungsbedarf, die eine Privatschule besuchen und Aufenthalt im Kanton haben, stellt
+die Volksschulleitung die Förderangebote Logopädie und Psychomotorik
+bereit, einschliesslich der dafür notwendigen Feststellung des Förderbedarfs
+und Beratung.
+2
+Art und Umfang der Förderangebote, einschliesslich der dafür notwendigen Feststellung des Förderbedarfs und Beratung, entsprechen den Leistungen an den staatlichen Schulen.
+3
+Über Art und Umfang der Förderangebote entscheidet die zuständige
+Stelle der Volksschulleitung.
+§ 134. 351)
 
 Zutritt zu staatlichen Museen, Sportstätten und Theatern
 
@@ -3666,7 +3684,25 @@ Die bewilligten Privatschulen haben zu denselben Bedingungen wie die
 staatlichen Schulen Anspruch auf Zutritt zu staatlichen Museen, Sportstätten und Theatern.
 1
 
-§ 134a. 350)
+349)
+
+§ 133 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 133a eingefügt durch GRB vom 15. 3. 2017 (in Kraft seit 14. 8. 2017, publiziert
+am 18. 3. 2017, Geschäftsnr. 16.1507).
+)
+351
+§ 134 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+350)
+
+54
+
+410.100
+
+Schulgesetz
+
+§ 134a. 352)
 
 Anerkennung von Privatschulen
 
@@ -3674,32 +3710,11 @@ Privatschulen dürfen staatliche Bildungs- und Ausbildungsabschlüsse
 ausstellen, wenn sie anerkannt sind. Der Regierungsrat regelt die Voraussetzungen für die Anerkennung, die Zuständigkeiten und die Aufsicht.
 1
 
-VIIbis. Unterricht in heimatlicher Sprache und Kultur (HSK) 351)
+VIIbis. Unterricht in heimatlicher Sprache und Kultur (HSK) 353)
 § 134b.
 In Ergänzung zum staatlichen Unterricht können fremdsprachige Schülerinnen und Schüler Unterricht in heimatlicher Sprache und Kultur (HSK)
 besuchen.
-1
-
-348)
-
-§ 133 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 134 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-350)
-§ 134a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-351
-Titel VIIbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-349)
-
-54
-
-Schulgesetz
-
-410.100
-
+2
 Private Trägerschaften, die schulische Einrichtungen nutzen und die von
 den Schulen vermittelt werden möchten, bedürfen einer Bewilligung des
 zuständigen Departements.
@@ -3724,10 +3739,10 @@ oder die Auflagen und Bedingungen nicht erfüllt werden.
 Die Volksschulleitung bestimmt eine Aufsichts- und Kontaktperson für
 alle bewilligten Trägerschaften für HSK-Unterricht. Die Trägerschaft
 bezeichnet eine Koordinatorin oder einen Koordinator.
-2
+1
 
 VIIter. Privatunterricht
-§ 135. 352)
+§ 135. 354)
 Privatunterricht für Schülerinnen und Schüler zur Erfüllung der Schulpflicht bedarf einer Bewilligung der Volksschulleitung.
 2
 Voraussetzungen für die Bewilligung sind:
@@ -3738,7 +3753,26 @@ b)
 der Privatunterricht ist mit dem Kindeswohl vereinbar;
 c)
 ein qualitativ ausreichender Unterricht wird gewährleistet;
+1
+
+352)
+
+§ 134a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+Titel VIIbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+354)
+§ 135 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+353)
+
+55
+
+410.100
+
+Schulen
+
 d)
+
 der Unterricht muss so gestaltet sein, dass der Anschluss an das
 nächste Bildungsangebot gesichert ist;
 e)
@@ -3758,21 +3792,9 @@ Die Volksschulleitung bezeichnet eine Aufsichts- und Kontaktperson. Die
 Aufsichts- und Kontaktperson kann für den Privatunterricht Weisungen
 erteilen und die Sachkompetenz der Schülerinnen und Schüler überprüfen
 lassen.
-1
-
-352)
-
-§ 135 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-
-55
-
-410.100
-
-Schulen
 
 VIII. Verwaltung
-§ 136. 353)
+§ 136. 355)
 
 Verwaltung
 
@@ -3781,17 +3803,39 @@ Erziehungsdepartement direkt unterstellte zentrale Schulmaterialverwaltung. Die 
 und die Lehrmittel für die von ihnen betriebenen Schulen.
 1
 
-§ 137. 354)
+§ 137. 356)
 
 Schulhauswartinnen und Schulhauswarte
 
 Zur Besorgung der einzelnen Schulhäuser werden für die vom Kanton
-geführten Schulen vom Erziehungsdepartement auf Vorschlag der zuständigen Schulleitungen Schulhauswartinnen und Schulhauswarte angestellt. 355)
+geführten Schulen vom Erziehungsdepartement auf Vorschlag der zuständigen Schulleitungen Schulhauswartinnen und Schulhauswarte angestellt. 357)
 2
 Die Dienstpflichten der Schulhauswartinnen und Schulhauswarte werden
 vom Erziehungsdepartement durch eine Dienstordnung geregelt, die der
 Genehmigung des Erziehungsrates unterliegt.
 1
+
+355)
+
+§ 136 bestand ursprünglich aus 5 Absätzen. Durch G vom 16. 10. 1980 wurden
+Abs. 2–5 gestrichen; 2. Satz eingefügt durch GRB vom 6. 6. 2007, angenommen in
+der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr.
+06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält
+eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1.
+356)
+§ 137 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11.
+1999 (wirksam seit 1. 7. 2000, SG 162.100).
+357)
+§ 137 Abs. 1 geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
+Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1. Erneut geändert durch
+Abschn. II. des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom
+1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+
+56
+
+410.100
+
+Schulgesetz
 
 § 138.
 
@@ -3801,7 +3845,7 @@ Bewilligungen zur Benützung von Schulräumlichkeiten und Schulplätzen
 durch Private, Vereine und Gesellschaften erteilt das Erziehungsdepartement aufgrund besonderer Vorschriften.
 1
 
-IX. Gesundheit der Schülerinnen und Schüler 356)
+IX. Gesundheit der Schülerinnen und Schüler 358)
 § 139.
 
 Körperübung, Schulausflüge
@@ -3811,35 +3855,10 @@ Der Übung und Erziehung des Körpers sind im Rahmen des Unterrichtsplanes wöch
 Mit jeder Klasse sind jährlich öfters ganz- oder halbtägige Ausflüge auszuführen. Sie sollen in erster Linie der Gesundheitspflege dienen, sind aber
 soweit möglich auch dem Unterricht dienstbar zu machen.
 3
-… 357)
+… 359)
 1
 
-353)
-
-§ 136 bestand ursprünglich aus 5 Absätzen. Durch G vom 16. 10. 1980 wurden
-Abs. 2–5 gestrichen; 2. Satz eingefügt durch GRB vom 6. 6. 2007, angenommen in
-der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr.
-06.1448.01, Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält
-eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1.
-354)
-§ 137 samt Titel in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-355)
-§ 137 Abs. 1 geändert durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
-Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1. Erneut geändert durch
-Abschn. II. des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom
-1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr. 05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-356)
-Titel IX. geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-
-56
-
-410.100
-
-Schulgesetz
-
-§ 139a. 358)
+§ 139a. 360)
 
 Gesundheitspflege
 
@@ -3855,9 +3874,25 @@ des Hauptschularztes besondere Bestimmungen über die Gesundheitspflege
 an den Schulen.
 1
 
+358)
+
+Titel IX. geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 139 Abs. 3 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+360
+§ 139a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+359)
+
+57
+
+410.100
 § 140.
 
-Kinder- und Jugendgesundheitsdienst 359)
+Schulen
+
+Kinder- und Jugendgesundheitsdienst 361)
 
 Zur Bekämpfung der gesundheitlichen Schäden, denen die Schuljugend
 ausgesetzt ist, und zur Überwachung der allgemeinen gesundheitlichen
@@ -3868,32 +3903,35 @@ Vertretung und Unterstützung können ihr bzw. ihm Ärztinnen und Ärzte als
 Schulärztinnen und Schulärzte beigegeben werden. Die Tätigkeit der
 Hauptschulärztin oder des Hauptschularztes und der Schulärztinnen und
 Schulärzte soll in enger Verbindung mit den Lehr- und Fachpersonen
-ausgeübt werden. 360)
+ausgeübt werden. 362)
 2
 Die Hauptschulärztin oder der Hauptschularzt sowie die Schulärztinnen
 und Schulärzte werden vom zuständigen Departement angestellt. Die
 Hauptschulärztin oder der Hauptschularzt müssen im Besitz des eidgenössischen oder eines gleichwertigen Ärztediploms sein. Die Ausübung der
-Privatpraxis ist ihnen untersagt. 361)
+Privatpraxis ist ihnen untersagt. 363)
 3
-… 362)
+… 364)
 4
 Der Kinder- und Jugendgesundheitsdienst umfasst insbesondere folgende
-Aufgaben: 363)
+Aufgaben: 365)
 a)
 die Vornahme der Eintrittsuntersuchung der Schülerinnen und
 Schüler im ersten Schuljahr;
+b)
+die Untersuchung und Beratung von Kindern, die in ihrer Gesundheit gefährdet sind;
+c)
+medizinische Abklärung und Untersuchung von Kindern und Jugendlichen mit besonderem Bildungsbedarf;
+d) 366) die Überprüfung der Dispensationsgesuche;
+e) 367) die Begutachtung von besondern Fällen (z.B. Aufnahme in Behandlungseinrichtungen, Überweisung an die Kindes- und Erwachsenenschutzbehörde);
+f)
+die Mitwirkung bei der Bekämpfung der ansteckenden Krankheiten unter den Kindern.
 1
 
-357)
+361)
 
-§ 139 Abs. 3 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-358)
-§ 139a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-359)
 § 140 Titel geändert durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-360)
+362)
 § 140 Abs. 1 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag
 Nr.
@@ -3902,13 +3940,13 @@ Kommissionsbericht
 Nr.
 09.2064.02/10.0413.02); geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8.
 2013; Geschäftsnr. 13.0334).
-361)
+363)
 § 140 Abs. 2 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
 (wirksam seit 1. 7. 2000, SG 162.100).
-362)
+364)
 § 140 Abs. 3 augehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-363)
+365)
 § 140 Abs. 4 in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010;
 Ratschlag
 Nr.
@@ -3916,28 +3954,27 @@ Nr.
 Kommissionsbericht
 Nr.
 09.2064.02/10.0413.02).
+366)
+§ 140 Abs. 4 lit. d geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8.
+2013; Geschäftsnr. 13.0334).
+)
+367
+§ 140 Abs. 4 lit. e geändert GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
+Geschäftsnr. 13.0334).
 
-57
+58
 
 410.100
 
-Schulen
+Schulgesetz
 
-b)
-
-die Untersuchung und Beratung von Kindern, die in ihrer Gesundheit gefährdet sind;
-c)
-medizinische Abklärung und Untersuchung von Kindern und Jugendlichen mit besonderem Bildungsbedarf;
-d) 364) die Überprüfung der Dispensationsgesuche;
-e) 365) die Begutachtung von besondern Fällen (z.B. Aufnahme in Behandlungseinrichtungen, Überweisung an die Kindes- und Erwachsenenschutzbehörde);
-f)
-die Mitwirkung bei der Bekämpfung der ansteckenden Krankheiten unter den Kindern.
-5
-Die Befugnisse und Pflichten der Hauptschulärztin oder des Hauptschularztes und der Schulärztinnen und der Schulärzte werden durch Verordnungen des Regierungsrates geregelt. 366)
+Die Befugnisse und Pflichten der Hauptschulärztin oder des Hauptschularztes und der Schulärztinnen und der Schulärzte werden durch Verordnungen des Regierungsrates geregelt. 368)
 6
 Der Hauptschulärztin oder dem Hauptschularzt wird das erforderliche
-Personal beigegeben. 367)
-§ 140a. 368)
+Personal beigegeben. 369)
+5
+
+§ 140a. 370)
 
 Schulzahnpflege
 
@@ -3945,8 +3982,8 @@ Der Staat sorgt dafür, dass die Schülerinnen und Schüler in der Zahnpflege un
 1
 
 IXbis. Unterstützung der Schülerinnen und Schüler und ihrer
-Erziehungsberechtigten 369)
-§ 141. 370)
+Erziehungsberechtigten 371)
+§ 141. 372)
 1
 
 Schulpsychologie
@@ -3959,41 +3996,10 @@ Psychologische Abklärung und Feststellung des besonderen Bildungsbedarfs von Sc
 c)
 Interventionen in Klassen sowie Tagesstrukturen bei Konflikten
 und Krisen;
-
-364)
-
-§ 140 Abs. 4 lit. d geändert durch GRB vom 26. 6. 2013 (wirksam seit 12. 8.
-2013; Geschäftsnr. 13.0334).
-§ 140 Abs. 4 lit. e geändert GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013;
-Geschäftsnr. 13.0334).
-366)
-§ 140 Abs. 5 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100); geändert durch GRB vom 19. 5. 2010
-(wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
-367)
-§ 140 Abs. 6 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
-368)
-§ 140a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-369)
-Titel IXbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-370)
-§ 141 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-365)
-
-58
-
-410.100
-
-Schulgesetz
-
 d)
-
 Beratung und Begleitung von Lehr- und Fachpersonen, Schulleitungen sowie Tagesstrukturleitungen und Empfehlung von Massnahmen zur Verbesserung der Schulsituation.
 
-§ 142. 371)
+§ 142. 373)
 
 Krisensituationen in den Volksschulen
 
@@ -4001,7 +4007,33 @@ Der Kanton sorgt dafür, dass in den Volksschulen Schülerinnen und Schüler in 
 die Schülerinnen und Schüler auch in ein pädagogisches Angebot ausserhalb ihrer Schule aufgenommen werden.
 1
 
-§ 143. 372)
+368)
+
+§ 140 Abs. 5 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100); geändert durch GRB vom 19. 5. 2010
+(wirksam seit 8. 8. 2010; Ratschlag Nr. 09.2064.01/10.0413.01, Kommissionsbericht Nr. 09.2064.02/10.0413.02).
+369)
+§ 140 Abs. 6 in der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999
+(wirksam seit 1. 7. 2000, SG 162.100).
+370)
+§ 140a eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+371)
+Titel IXbis eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+372)
+§ 141 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+373
+§ 142 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+
+59
+
+410.100
+§ 143. 374)
+
+Schulen
 
 Abschlussgefährdete Jugendliche
 
@@ -4009,7 +4041,7 @@ Der Kanton sorgt dafür, dass Jugendliche, deren Ausbildungserfolg gefährdet is
 ihrem Weg zu einem beruflichen Abschluss unterstützt werden.
 1
 
-§ 144. 373)
+§ 144. 375)
 1
 
 Schulsozialarbeit
@@ -4029,7 +4061,7 @@ e)
 Sie arbeitet mit den psychologischen und sozialen Diensten sowie
 mit den Behörden des Kindes- und Jugendschutzes zusammen.
 
-§ 145. 374)
+§ 145. 376)
 
 Weitere Unterstützungsangebote
 
@@ -4037,27 +4069,7 @@ Der Kanton sorgt an den Schulen der Volksschule und der Sekundarstufe
 II für weitere Unterstützungsangebote, welche die Schülerinnen und Schüler in ihrer Entwicklung unterstützen.
 1
 
-371)
-
-§ 142 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 143 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-373)
-§ 144 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-)
-374
-§ 145 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-372)
-
-59
-
-410.100
-§ 145a. 375)
-
-Schulen
+§ 145a. 377)
 
 Anmeldung zu Abklärungen, Beratungen und Behandlungen
 
@@ -4073,7 +4085,28 @@ Angeboten für Krisensituationen in den Volksschulen (§ 142) und für
 abschlussgefährdete Jugendliche (§ 143) anordnen.
 1
 
-§ 146. 376)
+374)
+
+§ 143 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+§ 144 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+376)
+§ 145 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+)
+377
+§ 145a in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+375)
+
+60
+
+410.100
+
+Schulgesetz
+
+§ 146. 378)
 
 Anzeigepflicht
 
@@ -4083,8 +4116,8 @@ Kindesschutzes oder der Jugendfürsorge erfordern.
 1
 
 IXter. Unterstützungsangebote für die Lehr- und Fachpersonen sowie die
-Schulleitungen 377)
-§ 147. 378)
+Schulleitungen 379)
+§ 147. 380)
 Der Kanton sorgt dafür, dass Lehr- und Fachpersonen sowie die Schulleitungen die zur Erfüllung ihres Auftrags notwendige Unterstützung erhalten,
 insbesondere
 a)
@@ -4095,8 +4128,8 @@ c)
 Beratungen.
 1
 
-IXquater. Versicherungen 379)
-§ 147a. 380)
+IXquater. Versicherungen 381)
+§ 147a. 382)
 
 Haftpflichtversicherung
 
@@ -4104,36 +4137,7 @@ Das Personal der staatlichen Schulen und Einrichtungen wird zu Lasten
 des Staates gegen Haftpflicht versichert.
 1
 
-375)
-
-§ 145a in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-§ 146 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
-377)
-Titel IXter eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-378)
-§ 147 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
-publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-379)
-Titel IXquater eingefügt durch GRB vom GRB vom 22. 10. 2014 (wirksam seit 18.
-8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-380)
-§ 147a in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
-Nr.
-09.2064.01/10.0413.01,
-Kommissionsbericht
-Nr.
-09.2064.02/10.0413.02).
-376)
-
-60
-
-410.100
-
-Schulgesetz
-
-§ 147b. 381)
+§ 147b. 383)
 
 Schulunfallversicherung
 
@@ -4145,43 +4149,36 @@ oder auf dem Schulweg.
 Es wird eine Kapitalleistung versichert.
 1
 
-§ 148. 382)
+§ 148. 384)
 
 Wohlfahrt der bedürftigen Jugend
 
-X. Ausbildungsbeiträge und Schulstipendienfonds
-§ 149.
-Die Gewährung von Beiträgen für Schülerinnen und Schüler, Lernende
-und für Ausbildungen wird durch das Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 geregelt. 383)
-2
-Für die Verwaltung der bestehenden und eventuell künftigen Stipendienfonds der staatlichen Schulen und die Verwendung ihres Ertrages ist die im
-Gesetz betreffend Ausbildungsbeiträge genannte Kommission für Ausbildungsbeiträge zuständig. Der Regierungsrat erlässt die notwendigen Reglemente. 384)
-3
-… 385)
-1
+378)
 
-§ 150. 386)
-
+§ 146 in der Fassung des GRB vom 26. 6. 2013 (wirksam seit 12. 8. 2013; Geschäftsnr. 13.0334).
+Titel IXter eingefügt durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+380)
+§ 147 in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
+publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
 381)
-
+Titel IXquater eingefügt durch GRB vom GRB vom 22. 10. 2014 (wirksam seit 18.
+8. 2014; publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
+382)
+§ 147a in der Fassung des GRB vom 19. 5. 2010 (wirksam seit 8. 8. 2010; Ratschlag
+Nr.
+09.2064.01/10.0413.01,
+Kommissionsbericht
+Nr.
+09.2064.02/10.0413.02).
+383)
 § 147b (eingefügt durch Gesetz vom 28. 3. 1957) in der Fassung des GRB vom
 19. 5. 2010 (wirksam seit 1. 1. 2011; Geschäftsnr. 10.0413).
+)
+384
 § 148 aufgehoben durch GRB vom 22. 10. 2014 (wirksam seit 18. 8. 2014;
 publiziert am 29. 10. 2014; Geschäftsnr. 14.0386).
-383)
-§ 149 Abs. 1 geändert durch Abschn. II. des GRB vom 20. 2. 2008, angenommen
-in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr.
-05.2062.01, Kommissionsbericht Nr. 05.2062.02).
-384)
-§ 149 Abs. 2 in der Fassung von § 23 des G betreffend Ausbildungsbeiträge vom
-12. 10. 1967.
-385)
-§ 149 Abs. 3 aufgehoben durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
-Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1.
-386)
-§ 150 aufgehoben; durch § 23 des G betreffend Ausbildungsbeiträge vom 12. 10.
-1967.
-382)
+379)
 
 61
 
@@ -4189,9 +4186,22 @@ Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergan
 
 Schulen
 
-XI. Einführungs- und Übergangsbestimmungen 387)
+X. Ausbildungsbeiträge und Schulstipendienfonds
+§ 149.
+Die Gewährung von Beiträgen für Schülerinnen und Schüler, Lernende
+und für Ausbildungen wird durch das Gesetz betreffend Ausbildungsbeiträge vom 12. Oktober 1967 geregelt. 385)
+2
+Für die Verwaltung der bestehenden und eventuell künftigen Stipendienfonds der staatlichen Schulen und die Verwendung ihres Ertrages ist die im
+Gesetz betreffend Ausbildungsbeiträge genannte Kommission für Ausbildungsbeiträge zuständig. Der Regierungsrat erlässt die notwendigen Reglemente. 386)
+3
+… 387)
+1
+
+§ 150. 388)
+
+XI. Einführungs- und Übergangsbestimmungen 389)
 § 151.
-Die Bestimmungen der Abschnitte II–VI gelten sinngemäss für die Allgemeine Gewerbeschule und für die Berufs- und Frauenfachschule 388)
+Die Bestimmungen der Abschnitte II–VI gelten sinngemäss für die Allgemeine Gewerbeschule und für die Berufs- und Frauenfachschule 390)
 sowie für die an diesen Schulanstalten tätigen Lehrer und Lehrerinnen.
 2
 Abweichungen von den in den oben erwähnten Abschnitten aufgestellten
@@ -4200,11 +4210,40 @@ nur durch besondere gesetzliche Erlasse getroffen werden.
 1
 
 § 152.
-Der Regierungsrat wird den Zeitpunkt festsetzen, auf welchen die Bestimmungen dieses Gesetzes in Wirksamkeit treten 389), und ist mit seiner
+Der Regierungsrat wird den Zeitpunkt festsetzen, auf welchen die Bestimmungen dieses Gesetzes in Wirksamkeit treten 391), und ist mit seiner
 Ausführung beauftragt. Er kann auch vorschreiben, dass die durch § 19
 bestimmte Erhöhung des Eintrittsalters in einer Übergangszeit von vier
 aufeinanderfolgenden Jahren durchgeführt wird.
 1
+
+385)
+
+§ 149 Abs. 1 geändert durch Abschn. II. des GRB vom 20. 2. 2008, angenommen
+in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 11. 8. 2008; Ratschlag Nr.
+05.2062.01, Kommissionsbericht Nr. 05.2062.02).
+386)
+§ 149 Abs. 2 in der Fassung von § 23 des G betreffend Ausbildungsbeiträge vom
+12. 10. 1967.
+)
+387
+§ 149 Abs. 3 aufgehoben durch GRB vom 6. 6. 2007, angenommen in der Volksabstimmung vom 23. 9. 2007 (wirksam seit 1. 8. 2009; Ratschlag Nr. 06.1448.01,
+Kommissionsbericht Nr. 06.1448.02); Abschn. II dieses GRB enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang, Ziff. 1.
+388)
+§ 150 aufgehoben; durch § 23 des G betreffend Ausbildungsbeiträge vom 12. 10.
+1967.
+389)
+Die Änderung des Schulgesetzes vom 19. Mai 2010 enthält in Abschn. II folgende Übergangsbestimmungen: Siehe Anhang, Ziff. 10.
+)
+390
+§ 151 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
+391)
+Wirksam seit 1. 10. 1929 bzw. 15. 4. 1930.
+
+62
+
+Schulgesetz
+
+410.100
 
 § 153.
 Mit der Durchführung dieses Gesetzes treten das Schulgesetz vom 21. Juni
@@ -4229,27 +4268,11 @@ Die bisher vom Regierungsrat erteilten Privatschulbewilligungen behalten
 ihre Gültigkeit bis zum Ende des Schuljahrs 2014/15. Ab Schuljahr
 2015/16 müssen die Privatschulen über eine Bewilligung nach den neuen
 Bestimmungen von § 130 ff. verfügen.
-1
-
-387)
-
-Die Änderung des Schulgesetzes vom 19. Mai 2010 enthält in Abschn. II folgende Übergangsbestimmungen: Siehe Anhang, Ziff. 10.
-)
-388
-§ 151 Abs. 1: Seit 12. 10. 2005: Berufsfachschule Basel (BFS Basel).
-389)
-Wirksam seit 1. 10. 1929 bzw. 15. 4. 1930.
-
-62
-
-Schulgesetz
-
-410.100
-
+2
 Für die Sonderschulen mit kantonalem Auftrag bleiben die erteilten Privatschulbewilligungen und Anerkennungen als Sonderschule bis zum
 Ablauf der in der Leistungsvereinbarung festgelegten Dauer der Vereinbarung gültig. Danach werden für die Sonderschulen mit kantonalem Auftrag
 nur noch Leistungsvereinbarungen nach § 2bis abgeschlossen.
-2
+1
 
 63
 
@@ -4277,6 +4300,13 @@ per 31. Juli 2009.
 3.
 Übergangsbestimmung aus Abschn. II. des GRB vom 19. 5. 2010 (wirksam
 seit 8. 8. 2010; Ratschlag Nr. 09.2064.01 / 10.0413.01, Kommissionsbericht Nr. 09.2064.02 / 10.0413.02), betr. § 74a samt Titel, § 100 samt Titel
+
+64
+
+Schulgesetz
+
+410.100
+
 Ordnungen des Erziehungsrats
 Die vom Erziehungsrat erlassenen Ordnungen bleiben wirksam bis zum
 Wirksamwerden der vom Regierungsrat erlassenen Verordnungen.
@@ -4290,12 +4320,6 @@ Antrag der zuständigen Schulkommission oder der zuständigen kommunalen Behörd
 anerkannter oder unvollständiger Ausbildung, aber Bewährung in der
 Praxis, die Anstellungsfähigkeit analog den Inhaberinnen und Inhabern
 von Fähigkeitsausweisen zuerkennen.
-
-64
-
-Schulgesetz
-
-410.100
 
 5.
 Zu beachten bezüglich § 93 Abs. 3:
@@ -4323,6 +4347,13 @@ durch die Schulkommission.
 7.
 Übergangsbestimmung aus Abschn. II. des GRB vom 24. 6. 1999 betr. §
 102
+
+65
+
+410.100
+
+Schulen
+
 Die Pflichtstundenzahl für Lehrkräfte an den Kindergärten Basel-Stadt (§
 98a Ziff. 1) wird für die Zeit ab 1. August 1999 befristet auf drei Jahre um
 eine Stunde und ein Drittel erhöht, entsprechend dem Grossratsbeschluss
@@ -4334,12 +4365,6 @@ Bisher von der zuständigen Abteilung des Erziehungsdepartements erteilte
 Bewilligungen zur Schulung und Förderung von Kindern mit Behinderungen und an behinderungsbedingte Transportkosten behalten ihre Gültigkeit.
 2
 Bisher vom Bundesamt für Sozialversicherungen anerkannte Sonderschulen werden als Privatschule und als Schulen für Kinder und Jugendliche mit Behinderungen (Sonderschulen) gemäss § 130 Abs. 3 anerkannt.
-
-65
-
-410.100
-
-Schulen
 
 9.
 Übergangsbestimmung aus Abschn. I. des GRB vom 20. 2. 2008, angenommen in der Volksabstimmung vom 1. 6. 2008 (wirksam seit 2. 6. 2008;
