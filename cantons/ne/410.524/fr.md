@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "410.524"
-title: "Arrêté concernant le cycle 2 et l'évaluation des apprentissages de l'élève en 5e et en 6e année s de la scolarité obligatoire"
+title: "Arrêté concernant le cycle 2 et l’évaluation des apprentissages de l’élève dans les années 5 à 7 de la scolarité obligatoire"
 lang: "fr"
-version: "2016-08-15"
-source: "https://www.lexfind.ch/tolv/64718/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/64719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12454"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ juillet
 2015
 
 Arrêté
-concernant le cycle 2 et l'évaluation des apprentissages
-de l'élève en 5e et en 6e années de la scolarité obligatoire1)
+concernant le cycle 2 et l’évaluation des apprentissages
+de l’élève dans les années 5 à 7 de la scolarité obligatoire1)
 
 Etat en
-août 2016
+août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
@@ -33,7 +33,7 @@ Dispositions générales
 But
 
 Article premier4) Le présent arrêté définit les principes régissant le cycle 2 et
-l'évaluation des apprentissages de l'élève en 5e et 6e années de la scolarité
+l’évaluation des apprentissages de l’élève dans les années 5 à 7 de la scolarité
 obligatoire.
 
 Durée
@@ -55,7 +55,7 @@ La décision de prolonger le cycle 2 d'une année se prend au terme des quatre
 ans sauf cas particulier et d'entente avec les représentants légaux.
 
 CHAPITRE 2
-Evaluation des apprentissages de l’élève en 5e et en 6e années5)
+Evaluation des apprentissages de l’élève dans les années 5 à 75)
 Fonctions de
 l'évaluation
 
@@ -63,17 +63,11 @@ Art. 3 L'évaluation a deux fonctions que sont:
 a) l'aide à l'apprentissage;
 b) la reconnaissance des connaissances et des compétences.
 
-Rôle de
-l'enseignant-e
-
-Art. 46) 1L'enseignant-e analyse et interprète les données recueillies sur les
-apprentissages de l'élève lors d'activités accomplies à l'école notamment par le
-biais d’observations, de traces écrites ou orales.
-
 1)
 
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 o
 FO 2015 N 27
 2)
@@ -82,14 +76,22 @@ RSN 410.23
 RSN 410.10
 4)
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 5)
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 
 1
 
 410.524
+Rôle de
+l'enseignant-e
+
+Art. 46) 1L'enseignant-e analyse et interprète les données recueillies sur les
+apprentissages de l'élève lors d'activités accomplies à l'école notamment par le
+biais d’observations, de traces écrites ou orales.
 2
 
 Sur la base des informations recueillies, l'enseignant-e prend des décisions
@@ -119,21 +121,23 @@ Disciplines
 évaluées
 
 Art. 78) 1Les disciplines et domaines disciplinaires figurant dans le Plan
-d'études romand sont évalués tout au long des 5e et 6e années.
+d’études romand sont évalués tout au long des années 5 à 7 selon les
+modalités définies dans le présent arrêté.
 2
 
 Les disciplines suivantes font l’objet d’un code de fin d’année inscrit dans le
 bulletin annuel:
-a) français;
-b) allemand;
-c) mathématiques;
-d) sciences de la nature;
-e) histoire;
-f) géographie;
-g) arts visuels;
-h) musique;
-i) activités créatrices et manuelles;
-j) éducation physique.
+a) français (FRA);
+b) allemand (ALL);
+c) anglais (ANG) dès la 7e année;
+d) mathématiques (MAT);
+e) sciences de la nature (SCN);
+f) histoire (HIS);
+g) géographie (GEO);
+h) arts visuels (AVI);
+i) musique (MUS);
+j) activités créatrices et manuelles (ACM);
+k) éducation physique (EPH).
 3
 
 L'autorité scolaire communale ou intercommunale, d'entente avec le service,
@@ -148,20 +152,11 @@ mesurer l'acquisition de connaissances et de compétences.
 
 Les résultats de l'élève aux épreuves de référence sont introduits dans le
 classeur.
-Elève ayant des
-besoins éducatifs
-particuliers
-
-Art. 99) Pour l'élève ayant des besoins éducatifs particuliers, les membres du
-corps enseignant-e et de direction concernés doivent tenir compte, dans
-
 6)
 
 7)
 
 8)
-
-9)
 
 2
 
@@ -170,11 +165,16 @@ Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’ann
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
 2016-2017
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 
 410.524
+Elève ayant des
+besoins éducatifs
+particuliers
+
+Art. 99) Pour l'élève ayant des besoins éducatifs particuliers, les membres du
+corps enseignant-e et de direction concernés doivent tenir compte, dans
 l'évaluation de ses apprentissages, des éventuelles mesures d'adaptation dont
 il bénéficie selon les dispositions cantonales en vigueur.
 
@@ -210,8 +210,8 @@ Il est signé par les représentants légaux et l'enseignant-e.
 Bulletin scolaire
 
 Art. 1312) 1En fin d’année, un feuillet attestant en principe de la poursuite de la
-scolarité de l'élève de la 5e à la 6e année ou de la 6e à la 7e année est inséré
-dans le bulletin scolaire.
+scolarité de l’élève dans l’année scolaire qui suit est inséré dans le bulletin
+scolaire.
 2
 
 Ce feuillet atteste des codes A, B, C ou D de chaque discipline concernée.
@@ -228,17 +228,11 @@ moins une fois par année, entre les mois de février et de mai, afin de les
 informer, en s'appuyant sur le classeur et le bilan, de l'état de la progression
 des apprentissages de l’élève.
 
-CHAPITRE 4
-Dispositions transitoires et finales
-Réforme du cycle
-2
+9)
 
-Art. 1514) Les dispositions spécifiques régissant l'organisation des années 7
-et 8 ainsi que les modalités d'appréciation du travail des élèves et les critères
-de promotion de 7e et de 8e sont réservées.
-
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017
 10)
-
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
 2016-2017
 11)
@@ -246,17 +240,24 @@ Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’ann
 2016-2017
 12)
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
 13)
-Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
-2016-2017
-14)
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
 2016-2017
 
 3
 
 410.524
+CHAPITRE 4
+Dispositions transitoires et finales
+Réforme du cycle
+2
+
+Art. 1514) Les dispositions spécifiques régissant l'organisation, les modalités
+d'appréciation du travail des élèves et les critères de promotion de la 8e année
+sont réservées.
+
 Entrée en vigueur
 et publication
 
@@ -267,9 +268,13 @@ Art. 1615) 1Le présent arrêté entre en vigueur au début de l'année scolaire
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-15)
-
-4
+14)
 
 Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
+2016-2017 et A du 26 juin 2017 (FO 2017 N° 26) avec effet au début de l’année scolaire
+2017-2018
+15)
+Teneur selon A du 12 août 2016 (FO 2016 N° 33) avec effet au début de l’année scolaire
 2016-2017
+
+4
