@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.292"
 title: "Règlement concernant la filière ES de droguiste"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/64140/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/64142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12268"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ décembre
 Règlement
 concernant la filière ES de droguiste
 
-Etat au
-er
-1 mars 2014
+Etat en
+août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -60,7 +59,10 @@ Il contient également les dispositions particulières concernant l'organisation
 l'administration de l'école dans la mesure où elles diffèrent de la
 réglementation cantonale régissant le Centre professionnel du Littoral
 neuchâtelois (ci-après: CPLN) auquel l'école est rattachée.
+Autorité de
+surveillance
 
+Art. 35) Les compétences du Département de l'éducation et de la famille (ciaprès: le département) en tant qu'autorité de surveillance sont réservées.
 o
 
 FO 2010 N 51
@@ -76,11 +78,6 @@ RSN 414.211.5
 1
 
 414.292
-Autorité de
-surveillance
-
-Art. 35) Les compétences du Département de l'éducation et de la famille (ciaprès: le département) en tant qu'autorité de surveillance sont réservées.
-
 Commission
 d'école
 
@@ -147,6 +144,10 @@ prépondérante.
 5
 
 Les décisions de la commission d'école sont consignées dans un procèsverbal.
+6
+
+Le président ou la présidente et un membre ayant droit de vote ont signature
+collective à deux.
 5)
 
 2
@@ -157,10 +158,6 @@ er
 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 414.292
-6
-
-Le président ou la présidente et un membre ayant droit de vote ont signature
-collective à deux.
 Commission
 d'examen
 
@@ -228,6 +225,7 @@ circulation. Les membres communiquent leur vote au secrétariat par écrit. Les
 décisions sont prises à la majorité simple des voix, à condition que la moitié
 des membres au moins vote. En cas d'égalité, la voix de la présidente ou du
 président est prépondérante.
+
 6)
 7)
 
@@ -425,7 +423,7 @@ Admission
 Admission sans
 examen
 
-Art. 19 Sont admis sans examen les candidats possédant:
+Art. 1911) Sont admis-e-s sans examen les candidat-e-s possédant:
 a) un certificat fédéral de capacité de droguiste et un certificat de maturité
 professionnelle et pouvant justifier d'une expérience professionnelle d'une
 année effectuée dans une droguerie suisse (à plein temps);
@@ -435,7 +433,12 @@ expérience professionnelle de deux années effectuées dans une droguerie
 suisse (à plein temps);
 c) un certificat de maturité gymnasiale et qui peuvent justifier d'une expérience
 professionnelle d'une année effectuée dans une droguerie suisse (à plein
-temps).
+temps);
+d) un certificat de maturité spécialisée et qui peuvent justifier d’une expérience
+professionnelle de deux ans dans une droguerie suisse (à plein temps);
+e) un certificat de culture générale et qui peuvent justifier d’une expérience
+professionnelle de trois ans, dont au moins deux années effectuées dans
+une droguerie suisse (à plein temps).
 
 But de l'examen
 
@@ -452,44 +455,42 @@ CFC de droguiste.
 La préparation à l'examen se fait de manière autonome. L'école peut proposer
 et organiser des séminaires de préparation et mettre à disposition des
 questions d'examen.
-Accès à l'examen
-
-Art. 22 Sont autorisés à se présenter à l'examen d'admission les candidats
-qui s'inscrivent pour le prochain cycle de formation, qui ont payé la taxe
-d'examen et qui possèdent:
-a) un certificat fédéral de capacité de droguiste et qui peuvent justifier d'une
-expérience professionnelle de deux ans, dont au moins une année
-effectuée dans une droguerie suisse (à plein temps);
 
 10)
+11)
 
 6
 
 er
 
 Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+Teneur selon A du 23 août 2017 (FO 2017 N° 34) avec effet à la rentrée scolaire 2017-2018
 
 414.292
+Accès à l'examen
+
+Art. 2212) Sont autorisé-e-s à se présenter à l’examen d’admission les
+candidat-e-s qui s’inscrivent pour le prochain cycle de formation, qui ont payé
+la taxe d’examen et qui possèdent:
+a) un certificat fédéral de capacité de droguiste et qui peuvent justifier d'une
+expérience professionnelle de deux ans, dont au moins une année
+effectuée dans une droguerie suisse (à plein temps);
 b) un certificat fédéral de capacité d'assistante ou d'assistant en pharmacie et
 qui peuvent justifier d'une expérience professionnelle de trois ans, dont au
 moins deux années effectuées dans une droguerie suisse (à plein temps);
-c) un certificat d'école de culture générale et qui peuvent justifier d'une
-expérience professionnelle de trois ans, dont au moins deux années
-effectuées dans une droguerie suisse (à plein temps);
-d) un certificat d'école de culture générale avec maturité spécialisée et qui
-peuvent justifier d'une expérience professionnelle de deux ans dans une
-droguerie suisse (à plein temps);
-e) un certificat équivalent et qui
-professionnelle correspondante.
+c) un certificat équivalent et qui
+professionnelle correspondante;
 
 peuvent
 
 justifier
 
-d'une
+d’une
 
 expérience
 
+d) abrogée;
+e) abrogée.
 Cas particulier
 
 Art. 23 La direction peut proposer à la commission d'examen d'admettre sans
@@ -536,20 +537,24 @@ b) prononcer l'échec à l'examen d'admission.
 
 La candidate ou le candidat ne peut pas se représenter à l'examen avant la
 prochaine date d'examen ordinaire.
+
+12)
+
+Teneur selon A du 23 août 2017 (FO 2017 N° 34) avec effet à la rentrée scolaire 2017-2018
+
+7
+
+414.292
 4
 
 Si le non-respect des directives est constaté ultérieurement, l'échec à
 l'examen d'admission peut être prononcé. Les candidats doivent être
 préalablement entendus.
-
-7
-
-414.292
 Réussite de
 l'examen
 d'admission
 
-Art. 2711) L'examen est réussi si:
+Art. 2713) L'examen est réussi si:
 a) la moyenne des notes obtenues dans les différentes branches est
 supérieure ou égale à 4.0;
 b) il n'y a pas plus de deux notes de branches inférieures à 4.0;
@@ -576,7 +581,7 @@ La taxe d'examen est fixée en fonction du nombre de branches à répéter.
 
 Capacité d'accueil
 
-Art. 2912) 1Si le nombre de candidats satisfaisant aux conditions d'admission
+Art. 2914) 1Si le nombre de candidats satisfaisant aux conditions d'admission
 est supérieur au nombre de places disponibles, la direction admettra
 prioritairement:
 a) les étudiants qui redoublent la première année;
@@ -610,14 +615,9 @@ conformément au calendrier applicable dans le canton de Neuchâtel.
 En fonction des contraintes liées aux exigences légales, des travaux
 personnels et certains séminaires particuliers peuvent être fixés durant une
 période de vacances ou congé.
-3
 
-La direction de l'école peut également proposer des cours et séminaires
-supplémentaires au minimum autofinancés, dans la mesure où cela n'entrave
-pas le déroulement des cours habituels.
-
-11)
-12)
+13)
+14)
 
 8
 
@@ -628,6 +628,11 @@ er
 Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
 
 414.292
+3
+
+La direction de l'école peut également proposer des cours et séminaires
+supplémentaires au minimum autofinancés, dans la mesure où cela n'entrave
+pas le déroulement des cours habituels.
 Langue de
 formation
 
@@ -704,15 +709,15 @@ l'année
 épreuves et/ou travaux de la première ou de la deuxième année d'études,
 
 arrondie à la première décimale.
+9
+
+414.292
 2
 
 Un minimum de deux notes par branche est requis. Un examen de rattrapage
 est organisé pour les étudiants qui peuvent justifier leur absence. La matière,
 la forme et la durée de l'examen ne doivent pas être identiques à celles de
 l'examen manqué.
-9
-
-414.292
 3
 
 Les étudiants qui ne rendent pas une épreuve et/ou un travail qui compte pour
@@ -786,14 +791,15 @@ Art. 46
 Sont admis à l'examen de diplôme, les étudiants qui:
 
 a) ont réussi l'examen préliminaire;
+
+10
+
+414.292
 b) ont suivi les cours dans leur intégralité en respectant les directives
 concernant les absences;
 c) ont passé toutes les épreuves et travaux qui comptent pour le calcul de la
 moyenne des notes obtenues pendant l'année;
 d) ont rendu leur travail de diplôme dans les délais;
-10
-
-414.292
 e) se sont acquittés des taxes d'examen dans les délais.
 2
 
@@ -827,7 +833,7 @@ d) nom des enseignants et experts.
 Non-respect des
 directives
 
-Art. 5013) 1Le non-respect des directives concernant le comportement exigé
+Art. 5015) 1Le non-respect des directives concernant le comportement exigé
 durant les examens et des directives concernant l'exécution du travail de
 diplôme doit être consigné dans un procès-verbal par l'enseignante ou
 enseignant ou l'experte ou expert responsable et communiqué à la direction.
@@ -845,38 +851,35 @@ L'examen peut être repassé lors de la prochaine session.
 Réussite de
 l'examen
 
-Art. 5114) L'examen est réputé réussi si:
+Art. 5116) L'examen est réputé réussi si:
 a) la moyenne des notes de promotion est supérieure ou égale à 4.0;
 b) il n'y a pas plus de deux notes de promotion inférieures à 4.0 et aucune
 note de promotion inférieure à 3.0;
 c) la différence entre la note 4.0 et les notes insuffisantes est doublement
 compensée.
 
+15)
+16)
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+er
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+
+11
+
+414.292
 Répétition de
 l'examen
 
-Art. 5215) 1En cas d'échec, l'examen préliminaire ou de diplôme peut être
+Art. 5217) 1En cas d'échec, l'examen préliminaire ou de diplôme peut être
 repassé une seconde fois, au plus tôt un an et au plus tard deux ans après le
 premier échec.
 2
 
 L'examen préliminaire et l'examen de diplôme ne peuvent être repassés
 qu'une fois chacun.
-13)
-
-er
-
-Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
-er
-Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
-15)
-er
-Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
-14)
-
-11
-
-414.292
 3
 
 En cas d'échec, seules les branches présentant une note de promotion
@@ -941,14 +944,20 @@ Frais et écolages
 
 Art. 57 Les frais suivants sont à la charge des étudiants durant leurs études:
 a) taxe d'inscription;
+17)
+
+12
+
+er
+
+Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
+
+414.292
 b) taxe d'études;
 c) taxe d'examen;
 d) contribution intercantonale (cas échéant);
 e) matériel d'enseignement et polycopiés.
 
-12
-
-414.292
 TITRE VIII
 Dispositions finales
 Modification
@@ -961,7 +970,7 @@ consultation des
 épreuves
 d'examen
 
-Art. 5916) 1Les épreuves d'examen sont conservées au moins un an. En cas
+Art. 5918) 1Les épreuves d'examen sont conservées au moins un an. En cas
 de recours, les épreuves d'examen sont conservées jusqu'au règlement final.
 2
 
@@ -990,7 +999,7 @@ commission d'école.
 
 Les décisions prises par la commission d'école peuvent faire l'objet d'un
 recours, en deux exemplaires, dans les 30 jours au département, puis auprès
-du Tribunal administratif17).
+du Tribunal administratif19).
 3
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -998,7 +1007,7 @@ conclusions et les moyens de preuve éventuels.
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197918), s'applique pour le surplus.
+197920), s'applique pour le surplus.
 Abrogation
 
 Art. 61 Le présent règlement abroge:
@@ -1019,15 +1028,14 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2010-
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
-
-16)
+18)
 
 er
 
 Teneur selon A du 17 février 2014 (FO 2014 N° 8) avec effet au 1 mars 2014
 Actuellement: Tribunal cantonal
-18)
+20)
 RSN 152.130
-17)
+19)
 
 13
