@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.11"
 title: "Règlement général des lycées cantonaux"
 lang: "fr"
-version: "2014-05-16"
-source: "https://www.lexfind.ch/tolv/56340/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/56342/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10602"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ mai
 Règlement
 général des lycées cantonaux
 
-Etat au
-16 mai 2014
+Etat en
+août 2017
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -288,7 +288,7 @@ f) il représente l'école ou le lycée vis-à-vis de l'extérieur.
 Compétences
 particulières
 
-Art. 17 Le directeur a également les attributions suivantes:
+Art. 1712) Le directeur a également les attributions suivantes:
 a) il réunit en conseil du lycée ou en conférence de maîtres tout ou partie du
 corps enseignant du lycée ou de l'école pour discuter de l'enseignement
 ainsi que de la formation et de la promotion des élèves;
@@ -296,18 +296,22 @@ b) il organise les sessions d'examens pour l'obtention des certificats de
 maturité;
 c) il veille au contrôle de la fréquentation des cours et au maintien de l'ordre et
 de la discipline;
-d) il dirige les services et assure la gestion des ressources humaines mises à
-disposition;
 10)
 
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 11)
 Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
+12)
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017er
+2018 pour le personnel enseignant des lycées et dès le 1 janvier 2018 pour le personnel
+enseignant des établissements de formation professionnelle
 
 4
 
 411.11
+d) il dirige les services et assure la gestion des ressources humaines mises à
+disposition sous réserve des compétences attribuées au SRHE;
 e) il est responsable de la conservation des locaux et du matériel;
 f) il présente chaque année un projet de budget et un rapport de gestion.
 Désignation de
@@ -316,7 +320,7 @@ générale ou de
 l'administrateur
 général
 
-Art. 17a12) Les directeurs des lycées, ainsi qu'une représentante ou un
+Art. 17a13) Les directeurs des lycées, ainsi qu'une représentante ou un
 représentant de la direction du SFPO, désignent l'administratrice générale ou
 l'administrateur général des lycées.
 
@@ -326,7 +330,7 @@ générale ou de
 l'administrateur
 général
 
-Art. 17b13) 1L'administratrice générale ou
+Art. 17b14) 1L'administratrice générale ou
 notamment les tâches et fonctions suivantes:
 
 l'administrateur
@@ -356,7 +360,7 @@ coordination
 administrative des
 lycées
 
-Art. 17c14) 1Les directeurs ainsi que l'administratrice générale ou
+Art. 17c15) 1Les directeurs ainsi que l'administratrice générale ou
 l'administrateur général des lycées se réunissent au sein du comité de
 coordination administrative des lycées.
 2
@@ -377,20 +381,19 @@ Bureau du conseil
 Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer
 les séances du conseil. Il est composé des membres de la direction et de
 représentants du corps enseignant des écoles concernées; le règlement
-interne précise le nombre des membres, le mode de désignation et le
-fonctionnement de cet organe.
-
-12)
-
-Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
 13)
+
 Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
 14)
+Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
+15)
 Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
 
 5
 
 411.11
+interne précise le nombre des membres, le mode de désignation et le
+fonctionnement de cet organe.
 Organisation
 
 Art. 20 1Le conseil se réunit sur convocation de son président ou à la
@@ -443,7 +446,7 @@ CHAPITRE 5
 Corps enseignant
 Corps enseignant
 
-Art. 2515) 1Le corps enseignant de chaque école se compose de maîtres
+Art. 2516) 1Le corps enseignant de chaque école se compose de maîtres
 nommés dans un lycée pour un poste complet ou partiel ainsi que de maîtres
 engagés selon les procédures de la loi sur le statut de la fonction publique et
 de ses règlements d'application.
@@ -460,13 +463,8 @@ Devoirs généraux
 Art. 26 1L'enseignement doit être donné aussi objectivement que possible et
 dans le respect des institutions et de la personnalité de l'élève. Les élèves sont
 traités avec équité.
-2
 
-Les maîtres assurent un enseignement de qualité et exercent sur leurs élèves
-une influence favorable à leurs études en développant leur sens de la
-responsabilité et de la solidarité.
-
-15)
+16)
 
 6
 
@@ -476,6 +474,11 @@ Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvi
 du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 
 411.11
+2
+
+Les maîtres assurent un enseignement de qualité et exercent sur leurs élèves
+une influence favorable à leurs études en développant leur sens de la
+responsabilité et de la solidarité.
 3
 
 En accord avec le directeur, ils sont responsables du maintien de la discipline.
@@ -545,14 +548,14 @@ Ecolages
 Art. 35 1Les élèves et auditeurs domiciliés dans le canton ne paient pas
 d'écolage. Il en va de même pour les élèves d'un autre canton ou d'un autre
 pays qui participent à un échange patronné par un organisme reconnu.
+7
+
+411.11
 2
 
 Les élèves et auditeurs domiciliés dans un autre canton ou à l'étranger paient
 un écolage annuel dont le montant et les catégories sont fixés par le Conseil
 d'Etat.
-7
-
-411.11
 3
 
 Le domicile des élèves et auditeurs est le lieu de résidence de leurs parents
