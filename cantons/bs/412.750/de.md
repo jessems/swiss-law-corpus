@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "412.750"
 title: "Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf"
 lang: "de"
-version: "2014-07-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/3937/show_as_json"
+version: "2017-08-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/412.750/versions/4326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4671"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Verordnung über die Schulung und Förderung von Schülerinnen und Schülern mit besonderem Bildungsbedarf
 
-(Sonderpädagogikverordnung; SPV)
+(Sonderpädagogikverordnung, SPV)
 
-Vom 21. Dezember 2010 (Stand 13. Juli 2014)
+Vom 21. Dezember 2010 (Stand 14. August 2017)
 
 Der Regierungsrat,
 
@@ -107,11 +107,31 @@ beschliesst:
 
 <sup>3</sup> Für alle anderen Aufgaben, insbesondere für die Anstellung der Fachpersonen, ist die Schulleitung zuständig, an deren Standort das Förderangebot bereitgestellt wird.
 
-###### § 8a \* Förderangebote für Schülerinnen und Schüler einer Privatschule
+###### § 8a \* Zugang der Schülerinnen und Schüler von Privatschulen zu den Förderangeboten Logopädie und Psychomotorik \*
 
-<sup>1</sup> Schülerinnen und Schüler einer Privatschule erhalten über die Privatschule Zugang zu schulinternen oder zu schulexternen privaten Förderangeboten.
+<sup>1</sup> Die Schulleitung der Privatschule meldet der zuständigen Stelle der Volksschulleitung Schülerinnen und Schüler, die möglicherweise einen Förderbedarf in Logopädie oder Psychomotorik haben. \*
 
-<sup>2</sup> Der Staat übernimmt keine Kosten, die für Förderangebote von Privatschulen anfallen.
+<sup>2</sup> Die zuständige Stelle der Volksschulleitung stellt den Förderbedarf der Schülerinnen und Schüler in Logopädie oder Psychomotorik fest. \*
+
+<sup>3</sup> Die zuständige Stelle der Volksschulleitung entscheidet, ob die Schülerinnen und Schüler der Privatschulen Logopädie oder Psychomotorik erhalten und verteilt die zur Verfügung stehenden Förderressourcen wenn immer möglich auf die einzelnen Klassen, Gruppen und wo nötig einzelne Schülerinnen und Schüler. \*
+
+<sup>4</sup> Beim Entscheid über die Förderangebote und bei der Verteilung der Förderressourcen werden vorrangig die Schülerinnen und Schüler berücksichtigt, die den dringendsten Förderbedarf haben. \*
+
+<sup>5</sup> Wenn sich während der Förderung der Förderbedarf, die sachliche oder die zeitliche Dringlichkeit verändert, so verlagert die zuständige Stelle der Volksschulleitung die Förderressourcen. \*
+
+###### § 8b \* Förderung der Schülerinnen und Schüler von Privatschulen in Logopädie und Psychomotorik
+
+<sup>1</sup> Fachpersonen der zuständigen Stelle der Volksschulleitung fördern die Schülerinnen und Schüler der Privatschulen durch Förderung der gesamten Klasse, innerhalb einer Gruppe oder wo nötig auch einzeln.
+
+<sup>2</sup> Die Privatschulen haben mit den Fachpersonen der zuständigen Stelle der Volksschulleitung zusammenzuarbeiten. Sie haben die nötigen Voraussetzungen dafür zu schaffen, dass die Förderungen bedarfsgerecht durchgeführt werden können.
+
+<sup>3</sup> Die Förderung der Schülerinnen und Schüler, die ausserkantonale Privatschulen besuchen, wird in Räumlichkeiten der zuständigen Stelle der Volksschulleitung angeboten.
+
+###### § 8c \* Zugang der Schülerinnen und Schüler von Privatschulen zu den Förderangeboten Heilpädagogik, Unterricht in Deutsch als Zweitsprache und Förderangebote für besonders leistungsfähige Schülerinnen und Schüler einer Privatschule
+
+<sup>1</sup> Schülerinnen und Schüler einer Privatschule erhalten über die Privatschule Zugang zu den schulinternen oder schulexternen Förderangeboten Heilpädagogik, Unterricht in Deutsch als Zweitsprache und Förderangebote für besonders leistungsfähige Schülerinnen und Schüler.
+
+<sup>2</sup> Der Staat übernimmt keine Kosten, die für diese Förderangebote von Privatschulen anfallen.
 
 # III. Verstärkte Massnahmen während der obligatorischen Schulzeit
 
@@ -150,11 +170,13 @@ beschliesst:
 
 ###### § 10a \* Zuteilung von verstärkten Massnahmen für Schülerinnen und Schüler einer Privatschule
 
-<sup>1</sup> Stehen für Schülerinnen und Schüler einer Privatschule keine wirksamen Massnahmen im Rahmen des Grund- und Förderangebots zur Verfügung oder soll eine bestehende verstärkte Massnahme in einer Privatschule verlängert werden, können Schulleitungen einer Privatschule einen Antrag auf verstärkte Massnahmen stellen.
+<sup>1</sup> Stehen für Schülerinnen und Schüler einer Privatschule keine wirksamen Massnahmen im Rahmen des Grund- und Förderangebots zur Verfügung oder soll eine bestehende verstärkte Massnahme in einer Privatschule verlängert werden, können Schulleitungen einer Privatschule bei der Leiterin oder dem Leiter Volksschulen bzw. der zuständigen Stelle der Gemeinden einen Antrag auf verstärkte Massnahmen stellen. \*
 
-<sup>2</sup> Für das Verfahren auf Zuteilung einer verstärkten Massnahme gelten die Bestimmungen von § 10 Abs. 2–7.
+<sup>1<sup>bis</sup></sup> Der Antrag auf verstärkte Massnahmen ist zu begründen. In der Begründung ist die bisherige Unterstützung der betroffenen Schülerinnen und Schüler mit dem Grund- und Förderangebot ode der verstärkten Massnahme aufzuzeigen. \*
 
-<sup>3</sup> Schülerinnen und Schüler, die keine verstärkte Massnahmen erhalten, müssen im Rahmen des Grund- und Förderangebots der Privatschule gefördert werden.
+<sup>2</sup> Im Übrigen gelten für das Verfahren auf Zuteilung einer verstärkten Massnahme sinngemäss die Bestimmungen von § 10 Abs. 3 – 7. \*
+
+<sup>3</sup> Schülerinnen und Schüler, die keine verstärkte Massnahmen erhalten, müssen im Rahmen des Grund- und Förderangebots gefördert werden. \*
 
 ###### § 11 \* Schulungsform
 
@@ -170,20 +192,20 @@ beschliesst:
 
 <sup>3</sup> Die unterstützende Fach- oder Lehrperson und die für die Klasse zuständige Regellehrperson sprechen sich über die gemeinsam erteilten Lektionen, über die Lernziele und die Beurteilung ab.
 
-###### § 12a \* Integrative Schulung von Schülerinnen und Schülern einer Privatschule
+###### § 12a \* Integrative Schulung von Schülerinnen und Schülern einer Privatschule mit verstärkten Massnahmen \*
 
-<sup>1</sup> Schülerinnen und Schüler einer Privatschule können integrativ in der Privatschule geschult werden, wenn:
+<sup>1</sup> Schülerinnen und Schüler einer Privatschule können integrativ mit verstärkten Massnahmen in der Privatschule geschult werden, wenn ihnen im Rahmen des Grund- und des ihrem Bedarf entsprechenden Förderangebots keine wirksamen Massnahmen zur Verfügung stehen. \*
 
-- a) sie in einer Regelklasse mit regulären Lernzielen, regulären Lehrpersonen und einer adäquaten Klassengrösse unterrichtet werden;
-- b) das Angebot und der Umfang des Grund- und Förderangebots der Privatschule denjenigen der staatlichen Schulen entsprechen;
-- c) die Kooperation zwischen den Lehr- und Fachpersonen derjenigen der staatlichen Schulen entspricht;
-- d) die Differenzierung im Unterricht derjenigen der staatlichen Schulen entspricht.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
 
-<sup>2</sup> Die Erfüllung der Voraussetzungen nach Abs. 1 lit. a–d hat die Privatschule mit Konzepten, die die gesamte Privatschule umfassen, und einem Bericht über die Umsetzung der Konzepte nachzuweisen.
+<sup>2</sup> Das Förderangebot und die verstärkte Massnahme an der Privatschule müssen in Art und Umfang dem Angebot der Volksschulen entsprechen. Sie sind durch Lehr- und Fachpersonen durchzuführen, die über eine entsprechende von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK anerkannte Qualifikation verfügen. \*
 
-<sup>3</sup> Der Staat übernimmt nur die Kosten, die zusätzlich zum Grund- und Förderangebot der Privatschule für die verstärkte Massnahme anfallen. Es werden höchstens die Kosten übernommen, die bei einer integrativen Schulung in einer staatlichen Schule anfallen würden.
+<sup>3</sup> Der Staat übernimmt als verstärkte Massnahme nur die Kosten, die zusätzlich zum Grund- und Förderangebot anfallen. Es werden höchstens die Kosten übernommen, die bei einer integrativen Schulung in einer staatlichen Schule anfallen würden. \*
 
-<sup>4</sup> Kosten für Fahrten werden übernommen, wenn ein gleichaltriges Kind ohne Behinderung den Weg selbstständig zu Fuss oder mit den öffentlichen Verkehrsmitteln bewältigen könnte.
+<sup>4</sup> Kosten für Fahrten werden übernommen, wenn die Schülerinnen und Schüler den Weg aufgrund ihres besonderen Bildungsbedarfs nicht selbständig zu Fuss oder mit den öffentlichen Verkehrsmitteln bewältigen können. \*
 
 ###### § 13 Separative Schulung
 
@@ -338,7 +360,7 @@ beschliesst:
 
 <sup>1</sup> Entscheide der Schulleitungen können in den vom Kanton geführten Schulen nach den Bestimmungen des Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, in den von den Gemeinden geführten Schulen bei der zuständigen Stelle der Gemeinden.
 
-<sup>2</sup> Entscheide der Leiterin oder des Leiters Volksschule und der Stabsstelle Zusätzliche Unterstützung können nach den Bestimmungen des Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, Entscheide der zuständigen Stelle der Gemeinden bei der zuständigen Stelle der Gemeinden. \*
+<sup>2</sup> Entscheide der Leiterin oder des Leiters Volksschule, der zuständigen Stelle der Volksschulleitung und der Stabsstelle Zusätzliche Unterstützung können nach den Bestimmungen des Organisationsgesetzes bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden, Entscheide der zuständigen Stelle der Gemeinden bei der zuständigen Stelle der Gemeinden. \*
 
 # XI. Übergangs- und Schlussbestimmungen
 
@@ -397,6 +419,28 @@ KB 29.12.2010
 | 18.06.2013 | 23.06.2013 | § 27 Abs. 1 | geändert | - |
 | 18.06.2013 | 23.06.2013 | § 29 Abs. 2 | geändert | - |
 | 08.07.2014 | 13.07.2014 | § 21a | aufgehoben | - |
+| 12.12.2017 | 14.08.2017 | § 8a | Titel geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8a Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8a Abs. 2 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8a Abs. 3 | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8a Abs. 4 | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8a Abs. 5 | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8b | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 8c | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 10a Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 10a Abs. 1<sup>bis</sup> | eingefügt | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 10a Abs. 2 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 10a Abs. 3 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a | Titel geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 1 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 1, lit. a) | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 1, lit. b) | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 1, lit. c) | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 1, lit. d) | aufgehoben | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 2 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 3 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 12a Abs. 4 | geändert | KB 16.12.2017 |
+| 12.12.2017 | 14.08.2017 | § 29 Abs. 2 | geändert | KB 16.12.2017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -411,6 +455,14 @@ KB 29.12.2010
 | § 7 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 8 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 8a | 18.06.2013 | 23.06.2013 | eingefügt | - |
+| § 8a | 12.12.2017 | 14.08.2017 | Titel geändert | KB 16.12.2017 |
+| § 8a Abs. 1 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 8a Abs. 2 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 8a Abs. 3 | 12.12.2017 | 14.08.2017 | eingefügt | KB 16.12.2017 |
+| § 8a Abs. 4 | 12.12.2017 | 14.08.2017 | eingefügt | KB 16.12.2017 |
+| § 8a Abs. 5 | 12.12.2017 | 14.08.2017 | eingefügt | KB 16.12.2017 |
+| § 8b | 12.12.2017 | 14.08.2017 | eingefügt | KB 16.12.2017 |
+| § 8c | 12.12.2017 | 14.08.2017 | eingefügt | KB 16.12.2017 |
 | § 9 Abs. 1, lit. c) | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 9 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 10 Abs. 4 | 18.06.2013 | 23.06.2013 | geändert | - |
@@ -418,9 +470,22 @@ KB 29.12.2010
 | § 10 Abs. 6 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 10 Abs. 8 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 10a | 18.06.2013 | 23.06.2013 | eingefügt | - |
+| § 10a Abs. 1 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 10a Abs. 1<sup>bis</sup> | 12.12.2017 | 14.08.2017 | eingefügt | KB 16.12.2017 |
+| § 10a Abs. 2 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 10a Abs. 3 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
 | § 11 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 12 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 12a | 18.06.2013 | 23.06.2013 | eingefügt | - |
+| § 12a | 12.12.2017 | 14.08.2017 | Titel geändert | KB 16.12.2017 |
+| § 12a Abs. 1 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 12a Abs. 1, lit. a) | 12.12.2017 | 14.08.2017 | aufgehoben | KB 16.12.2017 |
+| § 12a Abs. 1, lit. b) | 12.12.2017 | 14.08.2017 | aufgehoben | KB 16.12.2017 |
+| § 12a Abs. 1, lit. c) | 12.12.2017 | 14.08.2017 | aufgehoben | KB 16.12.2017 |
+| § 12a Abs. 1, lit. d) | 12.12.2017 | 14.08.2017 | aufgehoben | KB 16.12.2017 |
+| § 12a Abs. 2 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 12a Abs. 3 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
+| § 12a Abs. 4 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
 | § 13 Abs. 1, lit. d) | 18.06.2013 | 23.06.2013 | aufgehoben | - |
 | § 15 | 18.06.2013 | 23.06.2013 | totalrevidiert | - |
 | § 16 Abs. 3 | 18.06.2013 | 23.06.2013 | geändert | - |
@@ -437,6 +502,7 @@ KB 29.12.2010
 | § 27 | 18.06.2013 | 23.06.2013 | Titel geändert | - |
 | § 27 Abs. 1 | 18.06.2013 | 23.06.2013 | geändert | - |
 | § 29 Abs. 2 | 18.06.2013 | 23.06.2013 | geändert | - |
+| § 29 Abs. 2 | 12.12.2017 | 14.08.2017 | geändert | KB 16.12.2017 |
 
 [^1]: SG 410.100.
 [^2]: SG 419.630.
