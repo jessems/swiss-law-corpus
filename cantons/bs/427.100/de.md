@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "427.100"
 title: "Verordnung über das Bildungszentrum Gesundheit Basel-Stadt (BZG)"
 lang: "de"
-version: "2013-08-12"
-source: "https://www.lexfind.ch/tolv/10642/de"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/10646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2856"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bildungszentrum Gesundheit: Verordnung
 427.100
 
 Verordnung über das Bildungszentrum Gesundheit BaselStadt (BZG)
-Vom 15. Juni 2010 (Stand 12. August 2013)
+Vom 15. Juni 2010 (Stand 14. August 2017)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 52 Abs. 2 und § 74 Abs. 1 des Schulgesetzes vom 4.
 April 1929 1), auf §§ 2 lit. a und 3 Abs. 1 lit. m des Kantonalen Gesetzes
@@ -26,7 +26,7 @@ beschliesst:
 
 I. Allgemeine Bestimmungen
 1. Grundsatz 4)
-§ 1.
+§ 1
 Der Kanton Basel-Stadt führt die Höhere Fachschule Bildungszentrum Basel-Stadt (BZG). Diese bietet, im Bereich der nichtakademischen Berufe im Gesundheitswesen, eidgenössisch anerkannte Bildungsgänge auf dem Niveau Höhere Fachschule, eidgenössisch anerkannte Nachdiplomstudien und Weiterbildungen an.
 2
 Das BZG bietet im Bereich der nichtakademischen Gesundheitsberufe, in Kooperation mit Fachhochschulen, Studiengänge auf dem Niveau Fachhochschule an. Die Kooperation wird in einer Vereinbarung
@@ -54,18 +54,18 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 
 Ausbildung in einzelnen Berufen
 
-§ 2.
+§ 2
 1
 
 Das BZG ist dem Erziehungsdepartement unterstellt.
 
-§ 3.
+§ 3
 Die Ausgaben der Schule werden vom Kanton bestritten, soweit sie
 nicht durch Beiträge des Bundes sowie durch Studiengebühren, Kursgelder und weitere Gebühren gedeckt werden.
 1
 
 II. Studiengänge
-§ 4.
+§ 4
 Das Erziehungsdepartement, auf Antrag der Direktion, ordnet das
 Bildungsangebot an.
 2
@@ -73,13 +73,13 @@ Das Erziehungsdepartement ist befugt, bei einer ungenügenden Zahl
 von Studierenden, einzelne Bildungsangebote vorübergehend ausfallen zu lassen.
 1
 
-§ 5.
+§ 5
 Die Lehrpläne werden, gestützt auf die jeweiligen Rahmenlehrpläne,
 vom Erziehungsrat erlassen.
 1
 
 2. Praktika
-§ 6.
+§ 6
 Die Gesamtverantwortung für die Praktikumseinsätze liegt beim
 BZG.
 2
@@ -88,7 +88,7 @@ die Ferien regeln.
 1
 
 3. Qualikationsverfahren
-§ 7.
+§ 7
 Die Qualifikationsverfahren für Bildungsgänge, Nachdiplomstudien
 und Weiterbildungen sind im Rahmen der jeweiligen Lehrpläne in
 Promotionsverordnungen geregelt, welche der Regierungsrat auf Antrag des Erziehungsrats erlässt.
@@ -102,7 +102,7 @@ Bildungszentrum Gesundheit: Verordnung
 
 III. Organe und Angestellte
 4. Schulkommission
-§ 8.
+§ 8
 Zur Beaufsichtigung der Schule wird eine Schulkommission bestellt,
 die aus einer Präsidentin oder einem Präsidenten, einer Vertreterin
 oder einem Vertreter des Kantons Basel-Landschaft und fünf weiteren Mitgliedern besteht. Sie wird vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
@@ -125,22 +125,25 @@ Die Präsidentin bzw. der Präsident und die Mitglieder der Schulkommissionen er
 deren Höhe vom Regierungsrat festgesetzt wird.
 1
 
-§ 9.
+§ 9
 1
 2
+
+5)
 
 Die Schulkommission ist die Aufsichtsbehörde des BZG.
 Insbesondere kommen ihr folgende Befugnisse zu:
 a)
 Sie berät die Schulleitung in Fragen der Aus- und Weiterbildung.
-b)
-Sie kontrolliert durch regelmässige Schulbesuche die Amtsführung der Lehrpersonen.
+b) 5) Sie führt regelmässig Schulbesuche durch.
 c)
 Sie beaufsichtigt die Amtsführung der Schulleitung.
 d)
 Sie behandelt Aufsichtsbeschwerden von Eltern, Schülerinnen und Schülern und Lehrpersonen.
 e)
 Sie verfügt Schulausschlüsse gemäss § 24.
+
+Fassung vom 9. Mai 2017, in Kraft seit 14. August 2017 (KB 13.05.2017)
 
 3
 
@@ -149,7 +152,7 @@ Sie verfügt Schulausschlüsse gemäss § 24.
 Ausbildung in einzelnen Berufen
 
 5. Schulleitung
-§ 10.
+§ 10
 Die Schulleitung setzt sich aus den folgenden Mitgliedern zusammen: der Direktorin bzw. dem Direktor, gegebenenfalls einer stellvertretenden Direktorin oder einem stellvertretenden Direktor sowie
 Abteilungsleiterinnen und Abteilungsleitern.
 2
@@ -160,18 +163,18 @@ Direktorin oder der Direktor zuständig.
 1
 
 6. Direktorin bzw. Direktor
-§ 11.
+§ 11
 Die Leitung des BZG obliegt der Direktorin oder dem Direktor.
 Ihre oder seine Pflichten und Befugnisse werden durch die Ordnung
 für die Schulleitungen der weiterführenden Schulen geregelt.
 2
-Die Leiterin oder der Leiter der weiterführenden Schulen 5) ist die
+Die Leiterin oder der Leiter der weiterführenden Schulen 6) ist die
 vorgesetzte Stelle der Schulleitung.
 3
 Die Direktorin oder der Direktor ist Mitglied der Konferenz der Direktorinnen und Direktoren der berufsbildenden Schulen (KDBS).
 1
 
-§ 12.
+§ 12
 Anstellungsbehörde für die Direktorin bzw. den Direktor ist die vorgesetzte Stelle.
 2
 Der Vorstand der Schulkonferenz und die Präsidentin bzw. der Präsident der Schulkommission sind vor der Anstellung anzuhören.
@@ -183,12 +186,12 @@ bzw. der Präsident der Schulkommission unterstehen – als an der Anstellung Be
 1
 
 7. Stellvertretung
-§ 13.
+§ 13
 Anstellungsbehörde für die Stellvertretung der Direktorin bzw. des
 Direktors ist die Direktorin bzw. der Direktor. Ihre Anstellung unterliegt der Genehmigung durch die Schulkommission.
 1
 
-5)
+6)
 
 4
 
@@ -200,13 +203,13 @@ Bildungszentrum Gesundheit: Verordnung
 427.100
 
 8. Abteilungsleiterinnen und Abteilungsleiter
-§ 14.
+§ 14
 Die Direktorin oder der Direktor kann zur Unterstützung Abteilungsleiterinnen und Abteilungsleiter ernennen. Die Anstellung unterliegt der Genehmigung durch die Schulkommission. Deren Pflichten und Befugnisse werden durch die Ordnung für die Schulleitungen
 der weiterführenden Schulen geregelt.
 1
 
 9. Lehrpersonen und Lehrbeauftragte
-§ 15.
+§ 15
 Anstellungsbehörde für die Lehrpersonen ist die Direktorin bzw. der
 Direktor. Jede Anstellung ist der Schulkommission zur Genehmigung
 vorzulegen.
@@ -219,7 +222,7 @@ Eidgenössischen Volkswirtschaftsdepartements (EVD) über Mindestvorschriften f�
 1
 
 10. Schulkonferenz
-§ 16.
+§ 16
 Alle an der Schule mit pädagogischem Auftrag angestellten Personenbilden unter der Leitung eines Vorstandes aus einer oder mehreren Personen die Schulkonferenz. Die Schulkonferenz wird vom Vorstand einberufen, wenn die Geschäfte es erfordern oder wenn ein
 Fünftel der Konferenzmitglieder es verlangt.
 2
@@ -228,7 +231,7 @@ zu stellen. Für die Schulkonferenz gilt eine vom Erziehungsrat zu erlassende Ge
 1
 
 11. Aufnahmekommission
-§ 17.
+§ 17
 Die Direktorin oder der Direktor wählt eine Aufnahmekommission,
 der fünf bis sieben Mitglieder angehören. Diese entscheidet in allen
 Studiengängen über die Aufnahme der Kandidatinnen und Kandidaten.
@@ -241,7 +244,7 @@ Studiengängen über die Aufnahme der Kandidatinnen und Kandidaten.
 Ausbildung in einzelnen Berufen
 
 Der Aufnahmekommission gehören mindestens je eine Person des
-BZG sowie der Organisation der Arbeitswelt Gesundheit beider Basel an. 6)
+BZG sowie der Organisation der Arbeitswelt Gesundheit beider Basel an. 7)
 3
 Die Leitung der Aufnahmekommission obliegt jener Mitarbeiterin
 oder jenem Mitarbeiter des BZG, welche oder welcher mit dem Aufnahmeverfahren betraut ist.
@@ -249,7 +252,7 @@ oder jenem Mitarbeiter des BZG, welche oder welcher mit dem Aufnahmeverfahren be
 
 IV. Studierende
 12. Zulassung
-§ 18.
+§ 18
 In die Bildungsgänge auf Niveau Höhere Fachschule werden Kandidatinnen und Kandidaten aufgenommen, die über eine mit dem eidgenössischen Fähigkeitszeugnis abgeschlossene Grundausbildung
 oder über ein gymnasiales Maturitätszeugnis oder über einen Fachmittelschulabschluss oder über einen Fachmaturitätsabschluss oder
 über gleichwertige Qualifikationen auf der Sekundarstufe II verfügen.
@@ -261,7 +264,7 @@ physischen und psychischen Gesundheit beibringen und eine Eignungsabklärung abs
 4
 Die Schulleitung regelt nach Anhörung der Schulkommission und in
 Absprache mit der Organisation der Arbeitswelt Gesundheit beider
-Basel den Inhalt und Umfang der Eignungsabklärung. 7)
+Basel den Inhalt und Umfang der Eignungsabklärung. 8)
 5
 Die Zulassungsvoraussetzungen für die Studiengänge auf Niveau
 Fachhochschule richten sich nach der Fachhochschulgesetzgebung.
@@ -274,15 +277,15 @@ Das Erziehungsdepartement kann Zulassungsbeschränkungen erlassen.
 1
 
 13. Aufnahme
-§ 19.
+§ 19
 Über die Aufnahme der Kandidatinnen und Kandidaten entscheidet
 die Aufnahmekommission.
 2
 Der Aufnahmeentscheid ist drei Jahre lang gültig.
 1
 
-6)
 7)
+8)
 
 6
 
@@ -295,19 +298,19 @@ Bildungszentrum Gesundheit: Verordnung
 427.100
 
 14. Aus- oder Weiterbildungsvertrag
-§ 20.
+§ 20
 Die Schulleitung legt die Rechte und Pflichten der Studierenden in
 einem Aus- oder Weiterbildungsvertrag fest.
 1
 
 15. Auflösung des Aus- oder Weiterbildungsverhältnisses
-§ 21.
+§ 21
 Die Auflösung des Aus- oder Weiterbildungsvertrags aufgrund von
 Entscheiden, die im Rahmen von Qualifikationsverfahren getroffen
 werden, ist in den entsprechenden Promotionsverordnungen geregelt.
 2
-Verfügt eine Studierende oder ein Studierender über keinen Praktikumsvertrag mehr und kann nicht innert angemessener Frist eine andere Praktikumsstelle gefunden werden, wird der Ausbildungsvertrag
-aufgelöst.
+Verfügt eine Studierende oder ein Studierender über keinen Praktikumsvertrag mehr und kann nicht innert angemessener Frist eine
+andere Praktikumsstelle gefunden werden, wird der Ausbildungsvertrag aufgelöst.
 3
 Der oder die Studierende kann den Aus- oder Weiterbildungsvertrag
 unter Einhaltung einer Kündigungsfrist von einem Monat auf das
@@ -320,12 +323,12 @@ Die Kündigung ist schriftlich zu erklären.
 1
 
 16. Pflichten der Studierenden
-§ 22.
+§ 22
 Die Studierenden haben die Haus- und Betriebsordnungen einzuhalten und die Weisungen der Schulleitung und der Lehrpersonen zu befolgen.
 1
 
 17. Disziplinarmassnahmen
-§ 23.
+§ 23
 Gegen Studierende, die Pflichten verletzen, kann die Leitung des jeweiligen Bildungsgangs Disziplinarmassnahmen in Form einer schriftlichen Verwarnung oder eines zeitlich befristeten Ausschlusses aus
 dem Unterricht ergreifen.
 1
@@ -336,7 +339,7 @@ dem Unterricht ergreifen.
 
 Ausbildung in einzelnen Berufen
 
-§ 24.
+§ 24
 Wegen grober Vergehen oder fortgesetzter Pflichtverletzung oder
 wiederholten unregelmässigen Schulbesuchs kann durch Verfügung
 der Schulkommission eine Studierende oder ein Studierender zeitweise oder nach vorheriger schriftlicher Androhung dauernd vom BZG
@@ -349,7 +352,7 @@ die Schulkommission, vorläufig vom Schulbesuch auszuschliessen.
 
 V. Gebühren
 18. Studiengebühren
-§ 25.
+§ 25
 In den Studiengängen auf Niveau Höhere Fachschule betragen die
 Studiengebühren CHF 600 pro Semester.
 2
@@ -359,13 +362,13 @@ richten sich nach der Fachhochschulgesetzgebung.
 
 19. Entgeltliche Ausbildungsgänge, Nachdiplomstudien und
 Weiterbildungskurse
-§ 26.
+§ 26
 Für alle in § 25 nicht erwähnten Ausbildungsgänge sowie für Nachdiplomstudien und Weiterbildungskurse wird von den Studierenden ein
 Kursgeld erhoben. Die Höhe, der Erlass und die Rückerstattung richten sich nach der Kursgeldverordnung für kantonale Berufsfachschulen vom 5. August 2008.
 1
 
 20. Unterrichtsmaterial
-§ 27.
+§ 27
 Die Schulleitung setzt fest, was die Studierenden an Unterrichtsmaterial anzuschaffen haben. Die Anschaffung geht zu Lasten der Studierenden.
 1
 
@@ -377,7 +380,7 @@ Bildungszentrum Gesundheit: Verordnung
 
 21. Rückerstattung von Studiengebühren und
 Unterrichtsmaterialbeiträgen
-§ 28.
+§ 28
 Die Studiengebühren und die Unterrichtsmaterialbeiträge werden
 zurückerstattet, wenn die Abmeldung vor Studienbeginn erfolgt.
 2
@@ -387,7 +390,7 @@ beendet werden kann.
 1
 
 22. Bearbeitungsgebühren
-§ 29.
+§ 29
 Die Schulleitung kann für entstandene Umtriebe bei kurzfristigen
 Abmeldungen von Studiengängen, Weiterbildungskursen und Prüfungen, bei unentschuldigtem Fernbleiben von Prüfungen und für das
 Herstellen von Duplikaten oder Ausbildungsnachweisen eine Bearbeitungsgebühr erheben, die sich maximal am Bearbeitungsaufwand
@@ -396,7 +399,7 @@ bemisst.
 
 VI. Rechtsmittel
 23. Rekurs
-§ 30.
+§ 30
 Gegen die im Rahmen dieser Verordnung erlassenen Verfügungen
 kann nach den Bestimmungen des Organisationsgesetzes vom 22.
 April 1976 bei der Vorsteherin beziehungsweise dem Vorsteher des
@@ -414,7 +417,7 @@ vom 22. April 1976 bei der Vorsteherin beziehungsweise dem Vorsteher des Erziehu
 Ausbildung in einzelnen Berufen
 
 VII. Schlussbestimmungen
-§ 31.
+§ 31
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2010/2011 am 9. August 2010 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Berufsschulen im Gesundheitswesen vom 9. Januar 1996 aufgehoben.
 1
 
