@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.512.3"
 title: "Arrêté relatif aux mesures d'adaptation et de compensation destinées aux élèves de la scolarité obligatoire ayant des besoins éducatifs particuliers"
 lang: "fr"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/56714/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/56715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10739"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 relatif aux mesures d'adaptation et de compensation
 destinées aux élèves de la scolarité obligatoire ayant des
 besoins éducatifs particuliers
+
+Etat en
+août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 20 de la loi fédérale du 13 décembre 2002 sur l’élimination des
@@ -54,8 +57,7 @@ Art. 2 Au sens du présent arrêté, on entend par:
 a) élèves ayant des besoins éducatifs particuliers: les élèves qui rencontrent
 de grandes difficultés en matière de facultés d'apprentissage ou de
 réalisation, de compétences sociales ou de comportement et qui ne peuvent
-pas, plus, ou seulement partiellement suivre le programme de l'école
-ordinaire;
+
 o
 
 FO 2014 N 27
@@ -73,6 +75,8 @@ RSN 410.10
 1
 
 410.512.3
+pas, plus, ou seulement partiellement suivre le programme de l'école
+ordinaire;
 b) mesures d'adaptation: les mesures d'aménagement, les mesures de soutien
 et les mesures techniques;
 c) mesures d'aménagement: les mesures qui consistent en l'adaptation du
@@ -137,14 +141,13 @@ dans le respect du cadre financier défini.
 
 La direction d'école s'assure de la mise en œuvre et du suivi du projet.
 
-Livret de suivi
-
 2
+
+410.512.3
+Livret de suivi
 
 Art. 8 1L'école consigne le projet dans un livret de suivi pour chaque élève
 ayant des besoins éducatifs particuliers.
-
-410.512.3
 2
 
 Les partenaires concernés fournissent à l'école les informations utiles à sa
@@ -171,19 +174,13 @@ personnel enseignant spécifiquement formé.
 Le département veille à la mise en place de formations à l’intention des
 professionnel-le-s de l'école afin qu’ils-elles puissent mettre en œuvre les
 mesures d'adaptation dans leur pratique.
-Remboursement
-des frais de
-déplacement
-
-Art. 11 Les frais de déplacement du personnel enseignant de soutien qui
-occupe une fonction itinérante sont remboursés dans les limites fixées par le
-département.
+Art. 116)
 
 CHAPITRE 4
 Dispositions finales
 Abrogation du droit Art. 12 L’arrêté relatif à l’aide aux élèves
 en vigueur
-obligatoire, du 7 mai 19976), est abrogé.
+obligatoire, du 7 mai 19977), est abrogé.
 Entrée en vigueur
 
 en difficulté dans la scolarité
@@ -194,6 +191,9 @@ neuchâteloise.
 
 6)
 
+7)
+
+Abrogé par A du 21 juin 2017 (FO 2017 N° 25) avec effet au début de l’année scolaire 20172018
 FO 1997 N° 35
 
 3
