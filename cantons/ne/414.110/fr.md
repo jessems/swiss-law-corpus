@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/53633/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/53636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -17,9 +17,8 @@ août
 Règlement
 d’application de la loi sur la formation professionnelle
 
-Etat au
-er
-1 janvier 2017
+Etat en
+août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -1670,7 +1669,7 @@ Il exerce les compétences en matière de formation professionnelle et de
 formation continue qui ne sont pas dévolues à un autre organe.
 4. La direction
 
-Art. 82 Dans le cadre de ses attributions, la direction de l'établissement est
+Art. 8222) Dans le cadre de ses attributions, la direction de l'établissement est
 notamment compétente pour (art. 61 LFP):
 a) assurer l'organisation et le bon fonctionnement de l'établissement, en
 prenant les mesures et émettant les directives nécessaires;
@@ -1687,10 +1686,11 @@ g) préparer les dossiers et donner son préavis sur les décisions à prendre p
 les organes concernés;
 h) se prononcer sur l'engagement et la nomination des membres de la
 direction hormis la directrice ou le directeur d'établissement;
-i) engager le personnel enseignant et se prononcer sur sa nomination;
+i) se prononcer sur l’engagement et la nomination du personnel enseignant;
 j) se prononcer sur l'engagement et la nomination du personnel technique et
 administratif de l'établissement;
-k) procéder aux engagements de droit privé;
+k) procéder aux engagements de droit privé sous réserve des compétences
+attribuées au SRHE;
 l) encourager le perfectionnement et la formation continue;
 m) conseiller les organes pour toutes les questions liées à l'établissement;
 n) représenter l'établissement vis-à-vis de l'extérieur.
@@ -1706,7 +1706,7 @@ autant de fois que nécessaire mais au moins trois fois l'an (art. 62 LFP).
 
 2. Composition
 
-Art. 8422)
+Art. 8423)
 
 1
 
@@ -1721,18 +1721,20 @@ professionnelle du canton en charge de l'éducation;
 b) trois représentants des organisations faîtières de l'économie;
 c) un-e représentant-e des institutions du domaine de la santé et du social;
 d) un-e représentant-e de l'office des hautes écoles et de la recherche;
-e) un-e représentant-e de l'office de l'orientation scolaire et professionnelle;
-f) un-e représentant-e du personnel technique et administratif.
-
 22)
 
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 2017er
+2018 pour le personnel enseignant des lycées et dès le 1 janvier 2018 pour le personnel
+enseignant des établissements de formation professionnelle
+23)
 er
-
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 21
 
 414.110
+e) un-e représentant-e de l'office de l'orientation scolaire et professionnelle;
+f) un-e représentant-e du personnel technique et administratif.
 3
 
 Participent au Conseil avec voix consultative:
@@ -1780,11 +1782,14 @@ L'organisation du Conseil et de son bureau est régie par un règlement interne.
 
 5. Retrait
 
+22
+
 Art. 87 Les représentants des enseignants, du personnel technique et
 administratif ainsi que des élèves doivent se retirer lorsque la discussion porte
 sur la direction d'un établissement ou sur des problèmes touchant directement
 le corps enseignant ou un-e élève.
 
+414.110
 Commissions par
 domaine
 1. Domaines
@@ -1792,14 +1797,9 @@ concernés
 
 Art. 88 1Des commissions sont créées notamment pour les domaines
 suivants (art. 62 LFP):
-
-22
-
 a) artistique et arts appliqués;
 b) arts et métiers;
 c) bâtiment et construction;
-
-414.110
 d) commerce et gestion;
 e) formation continue;
 f) santé et social;
@@ -1872,6 +1872,9 @@ formation dans le domaine concerné.
 
 Chaque commission peut instituer un bureau.
 
+23
+
+414.110
 TITRE VII
 Financement
 Principe
@@ -1879,10 +1882,6 @@ Principe
 Art. 93 1Le canton redistribue aux établissements scolaires et aux autres
 prestataires les subventions fédérales perçues, conformément aux articles 53
 et 54 LFPr.
-
-23
-
-414.110
 2
 
 Le montant redistribué est fixé après déduction des charges courantes
@@ -1960,15 +1959,15 @@ intercantonaux.
 
 Le montant du financement est précisé dans le mandat de prestation.
 
+24
+
+414.110
 3
 
 En principe de tels cours sont financés par les organisations du monde du
 travail et/ou des participants. Un subventionnement fédéral sera redistribué par
 le canton.
 
-24
-
-414.110
 Enveloppe
 financière
 
@@ -2035,100 +2034,97 @@ TITRE VIII
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 10423) 1Les décisions prises en application du présent règlement peuvent
+Art. 10424) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au département, puis auprès du Tribunal cantonal.
+
+24)
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°45) avec effet au 1 janvier 2011
+
+25
+
+414.110
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197924), s'applique pour le surplus.
+197925), s'applique pour le surplus.
 Dispositions
 transitoires
 
 Art. 105 Le droit en vigueur au 31 décembre 2004 dans les établissements
 communaux et intercommunaux de formation professionnelle et
-23)
-
-Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
-er
-N°45) avec effet au 1 janvier 2011
-24)
-RSN 152.130
-
-25
-
-414.110
 d'enseignement secondaire supérieur est prorogé jusqu'à l'échéance de
 l'année scolaire 2006-2007.
+
 Abrogation
 
 Art. 106 Sont abrogés:
 – le règlement d'application de la loi sur la formation professionnelle, du 14
-juin 198225);
+juin 198226);
 – le règlement organique temporaire d'application de la loi sur la formation
-professionnelle, du 21 septembre 200526).
+professionnelle, du 21 septembre 200527).
 
 Modifications
 
 Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
 avant l'entrée en apprentissage dans les professions de boulanger et de
-boulanger–pâtissier, du 11 avril 198427), est modifié comme suit:
-Art. 3, al. 228)
-Art. 429)
+boulanger–pâtissier, du 11 avril 198428), est modifié comme suit:
+Art. 3, al. 229)
+Art. 430)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans les professions de cuisinier, cuisinière ou de
-sommelier, sommelière, du 11 avril 198430), est modifié comme suit:
-Art. 3, al. 231)
-Art. 432)
+sommelier, sommelière, du 11 avril 198431), est modifié comme suit:
+Art. 3, al. 232)
+Art. 433)
 3
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en automobiles, du 28 août
-198433), est modifié comme suit:
-Art. 3, al. 234)
-Art. 435)
+198434), est modifié comme suit:
+Art. 3, al. 235)
+Art. 436)
 4
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en bâtiment, du 28 août
-198436), est modifié comme suit:
-Art. 3, al. 237)
-Art. 438)
-
+198437), est modifié comme suit:
 25)
 
+RSN 152.130
 RLN VIII 299
-FO 2005 N° 74
 27)
-RSN 414.301.1
+FO 2005 N° 74
 28)
-Texte inséré dans ledit A
+RSN 414.301.1
 29)
 Texte inséré dans ledit A
 30)
-RSN 414.301.2
-31)
 Texte inséré dans ledit A
+31)
+RSN 414.301.2
 32)
 Texte inséré dans ledit A
 33)
-RSN 414.301.3
-34)
 Texte inséré dans ledit A
+34)
+RSN 414.301.3
 35)
 Texte inséré dans ledit A
 36)
-RSN 414.310.4
+Texte inséré dans ledit A
 37)
-Texte inséré dans ledit A
-38)
-Texte inséré dans ledit A
+RSN 414.310.4
 26)
 
 26
 
 414.110
+Art. 3, al. 238)
+Art. 439)
 Entrée en vigueur
 
 Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
@@ -2136,5 +2132,11 @@ Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
+
+38)
+39)
+
+Texte inséré dans ledit A
+Texte inséré dans ledit A
 
 27
