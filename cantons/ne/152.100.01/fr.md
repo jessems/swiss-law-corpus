@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d'organisation du Département de la justice, de la sécurité et de la culture"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/56317/fr"
+version: "2017-08-14"
+source: "https://www.lexfind.ch/tolv/56319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -186,22 +186,19 @@ d’hébergement de
 l’adulte
 
 Art. 97) 1Le service d’accompagnement et d’hébergement de l’adulte (SAHA)
-est l’organe du département chargé de la planification, de la surveillance et du
-financement des institutions sociales et des centres ambulatoires du domaine
-des addictions.
+est l’organe du département qui est garant de l'équipement étatique ou
+paraétatique satisfaisant au besoin de prise en charge des adultes handicapés
+ou souffrant d'addiction, domiciliés dans le canton.
 2
 
-Abrogé.
-
+Il favorise une inclusion adéquate des personnes en situation de handicap
+dans la société.
 3
 
-Il garantit la prise en charge des personnes domiciliées dans le canton dans
-une institution, un atelier ou un centre de jour répondant à leurs besoins, cas
-échéant hors canton.
-4
-
-Il coordonne et subventionne les associations d'aide aux invalides au sens de
-la loi fédérale sur l'assurance-invalidité.
+Il est chargé de la planification, de la surveillance et du financement des
+institutions sociales pour adultes, ainsi que l'octroi de subventions aux
+organismes de soutien lorsqu'ils offrent des prestations complémentaires à
+l'équipement.
 Service des
 poursuites et
 faillites
@@ -230,10 +227,10 @@ département.
 
 Elle est régie par la loi sur la police neuchâteloise (LPol), du 20 février 20079),
 et ses dispositions d'application.
-
 5)
 6)
 7)
+
 8)
 
 er
@@ -242,7 +239,9 @@ Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
 er
 Abrogé par A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
 er
-Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017
+Teneur selon A du 30 mai 2017 (FO 2017 N° 22) avec effet au 1 juin 2017 et A du 22
+er
+novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
 RSN 261.10
 
 3
