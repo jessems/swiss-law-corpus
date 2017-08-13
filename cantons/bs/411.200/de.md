@@ -1,196 +1,137 @@
 ---
 jurisdiction: "BS"
 number: "411.200"
-title: "Ordnung für die Tätigkeit der Schulinspektionen"
+title: "Verordnung über die Schulkommissionen der weiterführenden Schulen"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/14688/de"
+version: "2017-08-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.200/versions/4149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3502"
-format: "pdf"
+format: "lexwork"
 ---
 
-Schulinspektionen: Ordnung
-
 411.200
 
-Ordnung für die Tätigkeit der Schulinspektionen 1)
-Vom 27. Juni 1930 (Stand 1. Juli 2001)
+Verordnung über die Schulkommissionen der weiterführenden Schulen
+
+Vom 9. Mai 2017 (Stand 14. August 2017)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-in Ausführung des § 86 des Schulgesetzes vom 4. April 1929 2),
-erlässt folgende Ordnung:
 
-§ 1.
-Die Inspektionen versammeln sich, so oft es die Geschäfte erfordern,
-auf Anordnung des Präsidenten. Sie treten ferner zusammen auf Anordnung des Erziehungsrates oder wenn es ein Drittel ihrer Mitglieder durch schriftliches Gesuch an den Präsidenten verlangt. Die Einladungen zu den Sitzungen sind den Mitgliedern mindestens eine Woche vor dem Sitzungstag schriftlich zuzustellen. In dringenden Fällen
-kann die Einberufung auch mündlich und mit kürzerer Fristansetzung
-erfolgen.
-1
+gestützt auf § 74 Abs. 2 lit. m und § 80 Abs. 3 des Schulgesetzes vom 4. April 1929[^1], auf Antrag des Erziehungsrats, unter Verweis auf seine Erläuterungen Nr. P170706,
 
-§ 2.
-Die Inspektionen sind beschlussfähig, wenn die absolute Mehrheit
-ihrer Mitglieder anwesend ist.
-2
-Der Präsident führt den Vorsitz. Er stimmt mit; bei Stimmengleichheit hat er den Stichentscheid. Zur Fassung eines Beschlusses ist die
-Mehrheit der Stimmenden erforderlich. Die Inspektion kann beschliessen, dass geheime Abstimmung erfolgen soll.
-3
-Alle Wahlen (Wahlvorschläge zuhanden der obern Behörden) sind
-offen vorzunehmen. Die Wahlen sind jedoch geheim durchzuführen,
-wenn ein Mitglied dies verlangt. Erreicht bei einer Wahl keine der
-vorgeschlagenen Personen das absolute Mehr der abgegebenen Stimmen, so hat ein zweiter Wahlgang stattzufinden. In diesem entscheidet
-das relative Mehr, bei Stimmengleichheit das Los. Ein Stichentscheid
-des Präsidenten ist bei Wahlen nicht zulässig. 3)
-4
-Im Übrigen gelten die Bestimmungen des Gesetzes betreffend den
-Austritt in Behörden, die Beschränkung der Stimmgebung bei Wahlen
-und die Ausschliessung der Wählbarkeit von Verwandten zu Mitgliedern von Behörden vom 4. März 1872.
-1
+beschliesst:
 
-§ 3.
-Die Sitzungen der Inspektionen finden in Schulhäusern oder andern
-öffentlichen Gebäuden statt. Die Sitzungszeit ist so festzulegen, dass
-die Teilnahme allen Mitgliedern ohne Schwierigkeiten möglich ist.
-1
+###### § 1 Gegenstand und Geltungsbereich
 
-Mit der Änderung des Schulgesetztes von 14. 1. 2009 ist der Begriff «Inspektion» resp. «Schulinspektion» geändert worden in «Schulkommission».
-SG 410.100.
-3)
-§ 2 Abs. 3 in der Fassung des RRB vom 19. 8. 1957.
-1)
+<sup>1</sup> Diese Verordnung regelt die Aufgaben, die Rechte und Pflichten der Präsidentin oder des Präsidenten und der Mitglieder sowie die Organisation der Schulkommissionen der weiterführenden staatlichen Schulen, soweit für diese nicht besondere Bestimmungen bestehen.
 
-2)
+###### § 2 Aufgaben und Befugnisse
 
-1
+<sup>1</sup> Die Schulkommissionen sind Aufsichtsbehörden der ihnen zugeordneten Schulstandorte.
 
-411.200
+<sup>2</sup> Sie nehmen die Aufgaben und Befugnisse gemäss § 86 Schulgesetz wahr. Sie beraten und unterstützen die Schulleitung in Schulfragen.
 
-Schulen: Behörden / Personal
+<sup>3</sup> Sie pflegen den regelmässigen Austausch mit den ihnen zugeordneten Schulen im Rahmen ihrer Sitzungen, durch Unterrichtsbesuche, durch Teilnahme an Schulanlässen und an Sitzungen anderer schulischer Gremien.
 
-§ 4.
-Die Inspektionen sind befugt, aus ihrer Mitte einen Vizepräsidenten
-zu bezeichnen. Das Protokoll wird durch den Rektor geführt; durch
-Beschluss der Inspektion kann die Protokollführung jedoch einem
-Mitglied der Inspektion, dem Konrektor oder dem Schulsekretär
-übertragen werden. 4)
-2
-Das Protokoll soll die Gegenstände der Beratungen, die gestellten
-Anträge und die gefassten Beschlüsse sowie die Zahl der abgegebenen Stimmen enthalten. Die Inspektionen können beschliessen, dass
-das Protokoll auch den Inhalt der Diskussion wiedergeben soll. 5)
-3
-Das Protokoll ist jeweilen in der folgenden Sitzung zur Genehmigung vorzulegen. Dem Erziehungsdepartement oder dem Erziehungsrat ist auf deren Wunsch das Protokoll zur Einsichtnahme vorzulegen. 6)
-4
-Die Inspektionen sind berechtigt, für einzelne Geschäfte Geheimhaltung zu beschliessen.
-1
+###### § 3 Präsidium
 
-§ 5.
-Der Vertreter der Lehrerschaft oder, wenn dieser verhindert ist, sein
-Ersatzmann sind zu allen Sitzungen der Inspektion in gleicher Weise
-wie die Mitglieder einzuladen. Die Inspektionen sind befugt, zu ihren
-Sitzungen weitere Vertreter der Lehrerschaft zur Auskunftserteilung
-zuzuziehen.
-1
+<sup>1</sup> Die Schulkommission kann aus ihrem Kreise eine Vizepräsidentin oder einen Vizepräsidenten wählen. Diese beziehungsweise dieser nimmt im Verhinderungsfalle die Aufgaben der Präsidentin oder des Präsidenten wahr.
 
-§ 6.
-Die Einladung zur Sitzung soll die zu behandelnden Geschäfte enthalten. Nicht aufgeführte Angelegenheiten können behandelt werden,
-wenn alle anwesenden Mitglieder sich damit einverstanden erklären.
-Zur Fassung eines Wiedererwägungsbeschlusses ist die absolute
-Mehrheit der Mitglieder erforderlich.
-2
-Die Protokolle der Sitzungen sollen spätestens acht Tage nach der
-Sitzung zur Einsichtnahme vorliegen.
-1
+<sup>2</sup> Die Präsidentin oder der Präsident hat insbesondere folgende Aufgaben und Befugnisse:
 
-§ 4 Abs. 1 in der Fassung des RRB vom 19. 8. 1957; dadurch wurde der ursprüngliche Abs. 2 zu Abs. 4.
-§ 4 Abs. 2 in der Fassung des RRB vom 19. 8. 1957; dadurch wurde der ursprüngliche Abs. 2 zu Abs. 4.
-6)
-§ 4 Abs. 3 in der Fassung des RRB vom 19. 8. 1957; dadurch wurde der ursprüngliche Abs. 2 zu Abs. 4.
-4)
+- a) sie oder er beruft die ordentlichen und ausserordentlichen Sitzungen ein, bereitet diese vor und leitet sie;
+- b) sie oder er leitet Aufsichtsbeschwerdeverfahren gegen Schulleitungen und Schulausschlussverfahren;
+- c) sie oder er ordnet in dringlichen Fällen die notwendigen Massnahmen an. Diese sind von der Schulkommission zu genehmigen;
+- d) sie oder er pflegt den regelmässigen Austausch mit der Leitung Mittelschulen- und Berufsbildung. Jährlich berichtet sie oder er über die Aufsichtstätigkeit, insbesondere über die von den Kommissionsmitgliedern durchgeführten Schulbesuche;
+- e) sie oder er entscheidet über die Ausrichtung der Entschädigung für die Kommissionsmitglieder;
+- f) sie oder er entscheidet über weniger wichtige Geschäfte.
 
-5)
+###### § 4 Auskunftsrecht
 
-2
+<sup>1</sup> Die Präsidentin oder der Präsident und die Kommissionsmitglieder können von der Schulleitung sowie von den Lehr- und Fachpersonen Auskünfte über alle ihre Aufgaben betreffenden Schul- und Personalfragen verlangen.
 
-Schulinspektionen: Ordnung
+<sup>2</sup> Die Vertretung der Schulleitung informiert im Rahmen der Sitzungen der Schulkommission rechtzeitig über Schul- und Personalfragen, welche für die Schulkommission von Bedeutung sind.
 
-411.200
+###### § 5 Schweigepflicht
 
-§ 7. 7)
-Die Inspektionen organisieren zur Durchführung der ihnen übertragenen Schulaufsicht die vorgeschriebenen Schulbesuche so, dass ihre
-Mitglieder einen gründlichen Einblick in den Schulbetrieb erhalten.
-Von allen wichtigen Begebenheiten haben die Inspektionen dem Erziehungsdepartement Kenntnis zu geben. Die Mitglieder sind verpflichtet, die ihnen aufgetragenen Schulbesuche auszuführen. Jedes
-Inspektionsmitglied legt nach Ablauf jedes Schuljahres dem Präsidenten zur Weiterleitung an das Erziehungsdepartement eine Liste seiner
-Schulbesuche vor.
-1
+<sup>1</sup> Die Kommissionsmitglieder sind verpflichtet, über alle vertraulichen Informationen, von denen sie bei der Ausübung ihrer Funktion Kenntnis erhalten, Verschwiegenheit zu bewahren.
 
-§ 8.
-Die Inspektionsmitglieder sind berechtigt, von den Lehrern Auskunft über den Unterricht und den Schulbetrieb zu verlangen. Sie
-melden dem Präsidenten regelmässig die Ausführung der ihnen übertragenen Schulbesuche; sie berichten mündlich oder schriftlich dem
-Präsidenten oder in den Inspektionssitzungen über ihre Beobachtungen, insbesondere über Umstände, die ein Einschreiten der Behörden
-als notwendig erscheinen lassen. Wird ein solches beschlossen, so erteilen der Präsident oder die Inspektion dem Rektor die erforderlichen Weisungen. 8)
-2
-Die Jahresberichte der Lehrer sind von den Inspektionen einer eingehenden Beratung zu unterziehen.
-3
-Die Inspektionsmitglieder überwachen auch die Arbeit der an der
-Schule angestellten Stellvertreter und Aushilfen. Sie achten auf die
-Sauberhaltung der Schulhäuser. 9)
-1
+<sup>2</sup> Die Schweigepflicht gilt auch für weitere an den Sitzungen der Schulkommission teilnehmende Personen.
 
-§ 9.
-Wünsche und Beschwerden, die den Schulbetrieb oder einzelne Lehrer betreffen, werden von den Inspektionsmitgliedern im Allgemeinen
-in den Inspektionssitzungen vorgebracht. In dringenden Fällen ist dem
-Präsidenten Mitteilung zu machen; dieser ist befugt, im Einverständnis mit dem Rektor die notwendig scheinenden Massnahmen anzuordnen. Sein Entscheid unterliegt der Genehmigung der Inspektion.
-1
+###### § 6 Sitzungen
 
-§ 10.
-Die Inspektionen erledigen nach den Vorschriften des Schulgesetzes
-die Beschwerde- und die Disziplinarfälle, die ihnen vom Präsidenten
-oder vom Rektor vorgelegt oder vom Erziehungsdepartement oder
-vom Erziehungsrat zur Behandlung überwiesen werden.
-1
+<sup>1</sup> Die Schulkommission hält pro Schuljahr mindestens vier ordentliche Sitzungen ab.
 
-§ 7 in der Fassung des RRB vom 19. 8. 1957.
-§ 8 Abs. 1 geändert durch RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-9)
-§ 8 Abs. 3 geändert durch RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-7)
-8)
+<sup>2</sup> Ein Drittel der Kommissionsmitglieder kann bei der Präsidentin oder beim Präsidenten die Einberufung einer ausserordentlichen Sitzung beantragen.
 
-3
+<sup>3</sup> Gemeinsame Sitzungen gemäss § 81 Schulgesetz werden von der Leitung Mittelschulen und Berufsbildung einberufen.
 
-411.200
+<sup>4</sup> Über die Sitzungen wird ein Protokoll geführt, welches mindestens die gefassten Beschlüsse enthält.
 
-Schulen: Behörden / Personal
+<sup>5</sup> Die Schulkommission kann die Einzelheiten für die Durchführung der von ihr einberufenen Sitzungen in einem Geschäftsreglement regeln.
 
-§ 11. 10)
-Der Unterricht der Bewerber, die die Schulleitung anzustellen gedenkt, ist wenn möglich von allen Mitgliedern zu besuchen. Die Bewerber können auch angehalten werden, in Anwesenheit der Inspektionsmitglieder Probelektionen zu erteilen. Auswärtig tätige Bewerber
-sind, wenn tunlich, durch den Rektor oder eine Delegation der Inspektion in ihrem Wirkungskreis zu besuchen; es sind über sie die zur
-Beurteilung notwendigen Auskünfte einzuholen. Zu Schulbesuchen
-und Probelektionen können auch an der Schule tätige Lehrer zugezogen werden.
-1
+###### § 7 Beschlüsse
 
-§ 12. 11)
-Die Mitglieder der Inspektionen erhalten ein Sitzungsgeld von
-CHF 100, die Präsidenten ein solches von CHF 150 pro Sitzung. 12)
-2
-Überdies erhalten die Mitglieder der Inspektionen eine jährliche
-Pauschale von CHF 500, die Präsidenten eine solche von
-CHF 1'000. 13)
-3
-Mitgliedern, die ohne eine vom Inspektionspräsidenten anerkannte
-Begründung weniger als zehn Schulbesuche ausgeführt haben, wird
-die Pauschale nicht ausbezahlt.
-1
+<sup>1</sup> Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-§ 11 in der Fassung des RRB vom 19. 8. 1957 und erneut geändert durch
-RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
-§ 12 in der Fassung des RRB vom 26. 5. 1981.
-12)
-§ 12 Abs. 1: Ansätze erhöht durch RRB vom 17. 10. 2000 (wirksam seit 1. 7.
-2001).
-13)
-§ 12 Abs. 2: Ansätze erhöht durch RRB vom 17. 10. 2000 (wirksam seit 1. 7.
-2001).
-10)
+<sup>2</sup> Die Kommissionsmitglieder haben Antrags- und Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
-11)
+<sup>3</sup> Die Schulkommission fasst Beschlüsse durch die Mehrheit der Stimmen der anwesenden Mitglieder. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid. Wiedererwägungsbeschlüsse bedürfen der Mehrheit der Stimmen der Mitglieder.
 
-4
+<sup>4</sup> Auf Antrag eines Kommissionsmitglieds kann die Schulkommission beschliessen, dass eine Abstimmung geheim erfolgt.
+
+<sup>5</sup> Die Präsidentin oder der Präsident kann über weniger wichtige oder dringliche Geschäfte beschliessen oder die Beschlussfassung auf dem Zirkularweg anordnen. Für einen Zirkularbeschluss ist die Zustimmung der Mehrheit der Mitglieder der Schulkommission erforderlich.
+
+<sup>6</sup> Die Vertretungen der Schulleitung, der Lehr- und Fachpersonen sowie der Schülerinnen und Schüler haben an den Sitzungen beratende Stimme. Vertretungen der Schülerinnen und Schüler nehmen an den Beratungen von Personalangelegenheiten nicht teil.
+
+<sup>7</sup> Kommissionsmitglieder und Vertretungen der Schulleitung sowie der Lehr- und Fachpersonen treten in den Ausstand, wenn sie ein persönliches Interesse an dem zu behandelnden Geschäft haben oder aus anderen Gründen befangen sein könnten. Ist der Ausstand streitig, beschliesst darüber die Schulkommission unter Ausschluss der betroffenen Person.
+
+###### § 8 Sekretariat
+
+<sup>1</sup> Das Sekretariat wird durch die der Schulkommission zugeordneten Schule geführt.
+
+<sup>2</sup> Das Sekretariat trifft die administrativen und organisatorischen Massnahmen für die Vorbereitung und Durchführung der Sitzungen sowie für die Vorbereitung und Erledigung der Geschäfte der Schulkommission.
+
+###### § 9 Schulbesuche
+
+<sup>1</sup> Die Kommissionsmitglieder führen in Absprache mit der Präsidentin oder dem Präsidenten verteilt auf das ganze Schuljahr regelmässig Schulbesuche durch. Die Schulbesuche umfassen den Besuch des Unterrichts, von Elternabenden, Schulkonferenzen und Schulanlässen sowie die Mitarbeit in schulischen Gremien.
+
+<sup>2</sup> Die Kommissionsmitglieder besuchen in Absprache mit der Schulleitung den Unterricht von Lehr- und Fachpersonen, deren Anstellung die Schulleitung plant.
+
+<sup>3</sup> Die Kommissionsmitglieder haben im Rahmen der Schulbesuche ein Auskunftsrecht nach § 4 und können Schülerinnen und Schüler zu Gesprächen einladen.
+
+<sup>4</sup> Die Kommissionsmitglieder der Schulkommission berichten der Präsidentin oder dem Präsidenten oder in den Sitzungen der Schulkommission laufend über die durchgeführten Schulbesuche. Sie erstatten der Präsidentin oder dem Präsidenten nach Ablauf des Schuljahres einen Bericht über die durchgeführten Schulbesuche.
+
+<sup>5</sup> Die Kommissionsmitglieder teilen den Lehr- und Fachpersonen sowie der Schulleitung ihre Beobachtungen mit.
+
+<sup>6</sup> Die Schulkommission ordnet gegenüber der Schulleitung die notwendigen Massnahmen an.
+
+###### § 10 Entschädigung
+
+<sup>1</sup> Die Kommissionsmitglieder erhalten pro Sitzung ein Sitzungsgeld von Fr. 100, die Präsidentin oder der Präsident ein solches von Fr. 150. Selbständigerwerbende mit Verdienstausfall erhalten einen Zuschlag von Fr. 150 pro Sitzung, die Präsidentin oder der Präsident erhält in ihrer beziehungsweise seiner verfahrensleitenden Funktion (§ 3 Abs. 2 lit. b) für über das Aktenstudium hinausgehende zusätzliche Vorbereitungsaufgaben einen Zuschlag von Fr. 50 pro Sitzung.
+
+<sup>2</sup> Zusätzlich erhalten die Kommissionsmitglieder eine pauschale Jahresentschädigung von Fr. 600, die Präsidentin oder der Präsident eine solche von Fr. 1'200.
+
+<sup>3</sup> Die pauschale Jahresentschädigung wird nur an Kommissionsmitglieder ausgerichtet, die mindestens acht Schulbesuche durchgeführt haben. Wird dieser Nachweis nicht erbracht und liegen besondere Gründe vor, die von der Präsidentin oder dem Präsidenten anerkannt werden, kann die Jahresentschädigung anteilsmässig ausgerichtet werden.
+
+<sup>4</sup> Die Vertretungen der Lehr- und Fachpersonen, der Schulleitung und der Schülerinnen und Schüler erhalten keine Entschädigung.
+
+Schlussbestimmung
+
+Diese Verordnung ist zu publizieren. Sie wird auf Beginn des Schuljahres 2017/2018 am 14. August 2017 wirksam. Auf den gleichen Zeitpunkt wird die Ordnung für die Tätigkeit der Schulinspektionen vom 27. Juni 1930 (Stand 1. Juli 2001) aufgehoben.
+
+KB 13.05.2017
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.05.2017 | 14.08.2017 | Erlass | Erstfassung | KB 13.05.2017 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.05.2017 | 14.08.2017 | Erstfassung | KB 13.05.2017 |
+
+[^1]: SG 410.100.
