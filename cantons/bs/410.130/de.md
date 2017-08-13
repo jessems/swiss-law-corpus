@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.130"
 title: "Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarmassnahmen"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.130/versions/2950/show_as_json"
+version: "2017-08-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.130/versions/4209/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5197"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über den Schulbesuch, die Absenzen, Dispensationen und Disziplinarma
 
 (Absenzen- und Disziplinarverordnung)
 
-Vom 20. Mai 2014 (Stand 18. August 2014)
+Vom 20. Mai 2014 (Stand 14. August 2017)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 74 Abs. 2 lit. c und d des Schulgesetzes vom 4. April 1921[^1], auf Antrag des Erziehungsrats,
+gestützt auf § 74 Abs. 2 lit. c und d des Schulgesetzes vom 4. April 1921[^1] und auf § 29 Abs. 3 des Kantonalen Gesetzes über die Berufsbildung vom 12. September 2007[^2], auf Antrag des Erziehungsrats, \*
 
 beschliesst:
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>2</sup> Sie gilt für die Schülerinnen und Schüler der Volksschulen, der Sonderschulen mit kantonalem Auftrag, der Mittelschulen (Gymnasien, Fachmaturitätsschule, Maturitätskurse für Berufstätige, Passerelle-Lehrgang) sowie für Lernende der Wirtschaftsmittelschule sowie der übrigen Schulen der beruflichen Vor- und Grundbildung (Allgemeine Gewerbeschule Basel, Berufsfachschule Basel, Schule für Gestaltung Basel, Zentrum für Brückenangebote).
 
-<sup>3</sup> Die Absenzen- und Disziplinarregelungen für die Lehrwerkstätten der Schulen der beruflichen Grundbildung und für die höhere Berufsbildung werden von der betreffenden Schulleitung erlassen.
+<sup>3</sup> Die Absenzen- und Disziplinarregelungen für die Lehrwerkstätten der Schulen der beruflichen Grundbildung und für die höhere Berufsbildung sowie für den Berufsmaturitätslehrgang nach der beruflichen Grundbildung (BM2) werden von der betreffenden Schulleitung erlassen. \*
 
 ###### § 2 Volljährige Schülerinnen, Schüler und Lernende
 
@@ -50,9 +50,9 @@ beschliesst:
 <sup>1</sup> Die Dauer der Ferien beträgt:
 
 - a) im Herbst: zwei Wochen;
-- b) zwischen Weihnachten und Neujahr: zehn bis vierzehn Tage;
+- b) \* zur Weihnachtszeit: zwei Wochen;
 - c) zur Fasnachtszeit: zwei Wochen;
-- d) im Frühling: drei Tage während des Dreitageblocks und zehn Tage ab Gründonnerstag;
+- d) \* im Frühling: zwei Wochen;
 - e) im Sommer: sechs Wochen.
 
 <sup>2</sup> Die Ferientermine für die einzelnen Jahre werden vom Erziehungsrat festgelegt.
@@ -61,15 +61,11 @@ beschliesst:
 
 <sup>1</sup> Schulfrei sind der Freitag nach Auffahrt und die in die Schulzeit fallenden öffentlichen Ruhetage.
 
-<sup>2</sup> In den Volksschulen, den Mittelschulen, der Wirtschaftsmittelschule und den übrigen Schulen der beruflichen Vor- und Grundbildung sind ausserdem schulfrei, sofern sie nicht in der schulfreien Zeit durchgeführt werden können, die für die Schulentwicklung bezeichneten Tage. Bezeichnet werden können diese Tage:
+<sup>2</sup> … \*
 
-- a) für den gesamten Kanton: von der Vorsteherin oder dem Vorsteher des Erziehungsdepartements;
-- b) für einzelne Schulen der Volksschule: von der Leitung Volksschulen;
-- c) für einzelne Mittelschulen, die Wirtschaftsmittelschule sowie die übrigen Schulen der beruflichen Vor- und Grundbildung: von der Leitung Mittelschulen und Berufsbildung.
+<sup>3</sup> … \*
 
-<sup>3</sup> In den Volksschulen muss bei Schulausfall für die Schulentwicklung am Vormittag eine Betreuung für die Schülerinnen und Schüler angeboten werden.
-
-###### § 6 Unterrichtszeiten
+###### § 6 Unterrichts- und Betreuungszeiten \*
 
 <sup>1</sup> Der Erziehungsrat legt für die Volksschulen den Unterrichtsbeginn und den Unterrichtsschluss am Vor- und Nachmittag sowie die Betreuungszeiten fest.
 
@@ -99,7 +95,7 @@ beschliesst:
 
 ###### § 10 Bewilligungs- und Begründungspflicht für Absenzen
 
-<sup>1</sup> Absenzen müssen entweder im Voraus bewilligt (Urlaub) oder nachträglich hinreichend begründet werden. Die nachträgliche Begründung muss in den Volksschulen, den Sonderschulen mit kantonalem Auftrag, den Mittelschulen, der Wirtschaftsmittelschule und dem Zentrum für Brückenangebote spätestens innert acht, in den übrigen Schulen der beruflichen Vor- und Grundbildung innert vierzehn Tagen eingereicht werden.
+<sup>1</sup> Absenzen müssen entweder im Voraus bewilligt (Urlaub) oder nachträglich hinreichend begründet werden. \*
 
 ###### § 11 Gründe
 
@@ -136,7 +132,11 @@ beschliesst:
 - b) in den Mittelschulen, der Wirtschaftsmittelschule und dem Zentrum für Brückenangebote: von den Schülerinnen und Schülern und den Erziehungsberechtigten;
 - c) in den Schulen der beruflichen Vor- und Grundbildung: von den Lernenden, den Erziehungsberechtigten und den Berufsbildnerinnen und -bildner.
 
+<sup>1<sup>bis</sup></sup> Von Schülerinnen, Schülern und Lernenden, die aus gesundheitlichen Gründen eine Aufnahme- oder Abschlussprüfung versäumt haben, einem mehrtägigen obligatorischen Schulanlass oder länger als eine Woche dem Unterricht fernbleiben, kann ein ärztliches Zeugnis verlangt werden. \*
+
 <sup>2</sup> Die Urlaubsgesuche sind, soweit möglich, drei Wochen vor dem betreffenden Termin schriftlich der Schule einzureichen.
+
+<sup>3</sup> Die nachträgliche Begründung von Absenzen muss in den Volksschulen, den Sonderschulen mit kantonalem Auftrag, den Mittelschulen, der Wirtschaftsmittelschule und dem Zentrum für Brückenangebote spätestens innert acht, in den übrigen Schulen der beruflichen Vor- und Grundbildung innert vierzehn Tagen nach erfolgter Absenz eingereicht werden. \*
 
 ###### § 14 Zuständigkeiten
 
@@ -171,7 +171,9 @@ beschliesst:
 - b) in den Mittelschulen, der Wirtschaftsmittelschule und den Brückenangeboten: die Schülerinnen und Schüler zu mahnen und die Erziehungsberechtigten zu informieren;
 - c) in den übrigen Schulen der beruflichen Grundbildung: die Lernenden zu mahnen und die Berufsbildnerinnen und -bildner zu informieren.
 
-<sup>3</sup> Die Schulleitung kann gegenüber den Schülerinnen, Schülern und Lernenden bei wiederholten unbegründeten Absenzen Disziplinarmassnahmen ergreifen (§§ 30 und 31) und gegenüber den Erziehungsberechtigten bei einer wiederholten Verletzung der elterlichen Pflichten einen Antrag auf Erlass einer Ordnungsbusse stellen (§ 91 Abs. 9 Schulgesetz).
+<sup>3</sup> Die Lehr- und Fachpersonen und die Schulleitung können gegenüber den Schülerinnen, Schülern und Lernenden bei wiederholten unbegründeten Absenzen Disziplinarmassnahmen ergreifen (§§ 29, 30 und 31). \*
+
+<sup>4</sup> Die Schulleitung oder die Leitung Volksschulen bzw. die zuständige Stelle der Gemeinden können gegenüber Erziehungsberechtigten bei einer wiederholten Verletzung der elterlichen Pflichten einen Antrag auf Erlass einer Ordnungsbusse stellen (§ 91 Abs. 9 Schulgesetz). \*
 
 ###### § 18 Absenzenvermerk im Zeugnis
 
@@ -185,7 +187,7 @@ beschliesst:
 
 ###### § 19 Begriff
 
-<sup>1</sup> Eine Dispensation liegt vor, wenn es Schülerinnen, Schülern und Lernenden erlaubt ist, den staatlichen Unterricht sowie obligatorische Schulanlässe während einer bestimmten Zeit ganz oder in einzelnen Fachbereichen oder Fächern nicht zu besuchen.
+<sup>1</sup> Eine Dispensation liegt vor, wenn es Schülerinnen, Schülern und Lernenden erlaubt ist, den Pflichtunterricht sowie obligatorische Schulanlässe während einer bestimmten Zeit ganz oder in einzelnen Fachbereichen oder Fächern nicht zu besuchen. \*
 
 <sup>2</sup> Die Dispensationsgründe sind in den §§ 20-23 abschliessend genannt.
 
@@ -197,11 +199,15 @@ beschliesst:
 
 ###### § 21 Dispensation aufgrund von ausserordentlichen Leistungen oder Begabungen
 
-<sup>1</sup> Schülerinnen, Schüler und Lernende mit ausserordentlichen Leistungen oder Begabungen können von der Schulleitung in einzelnen Fachbereichen oder Fächern dispensiert werden, sofern sie die Lernziele erfüllen und an den Leistungserhebungen teilnehmen.
+<sup>1</sup> Schülerinnen, Schüler und Lernende mit ausserordentlichen Leistungen oder Begabungen können in einzelnen Fachbereichen oder Fächern dispensiert werden, sofern sie die Lernziele erfüllen und an den Leistungserhebungen teilnehmen. \*
+
+###### § 21a \* Dispensation aufgrund des Besuchs von Förderangeboten für besonders leistungsfähige Schülerinnen, Schüler und Lernende
+
+<sup>1</sup> Schülerinnen, Schüler und Lernende können von einzelnen Unterrichtsstunden dispensiert werden, damit sie ein Förderangebot für besonders leistungsfähige Schülerinnen, Schüler und Lernende besuchen können. Die Erreichung der Lernziele und die Teilnahme an den Leistungserhebungen müssen gewährleistet sein.
 
 ###### § 22 Dispensation aufgrund von besonderem Bildungsbedarf in den Volksschulen
 
-<sup>1</sup> Schülerinnen und Schüler mit besonderem Bildungsbedarf in den Volksschulen, die die Lernziele markant und über eine längere Zeit nicht erreichen, können ausnahmsweise dispensiert werden, wenn:
+<sup>1</sup> Schülerinnen und Schüler mit besonderem Bildungsbedarf in den Volksschulen, die die Lernziele markant und über eine längere Zeit nicht erreichen, können ausnahmsweise von einzelnen Fachbereichen oder Fächern dispensiert werden, wenn: \*
 
 - a) schulorganisatorische Massnahmen oder die Festlegung von individuellen Lernzielen nicht ausreichen;
 - b) eine umfassende Förderplanung vorliegt;
@@ -222,11 +228,13 @@ beschliesst:
 
 <sup>3</sup> Sollen Schülerinnen, Schüler und Lernende länger als drei Wochen aus gesundheitlichen Gründen dispensiert werden, haben die behandelnden Ärztinnen und Ärzte auf dem vom Kinder- und Jugendgesundheitsdienst vorgegebenen Formular das Dispensationsgesuch bei diesem einzureichen. Das Gesuch hat eine genaue Begründung für die Dispensation und Angaben über deren Umfang und Dauer zu enthalten. Die Schulärztinnen und -ärzte überprüfen das Gesuch und leiten ihren Bericht an die zuständige Schulleitung weiter. Bei Bedarf können die Schulärztinnen und -ärzte eine Untersuchung der Schülerinnen, Schüler und Lernenden durch den Kinder- und Jugendgesundheitsdienst anordnen.
 
+<sup>3<sup>bis</sup></sup> Dispensationen aufgrund des Besuchs von Förderangeboten für besonders leistungsfähige Schülerinnen, Schüler und Lernende (§ 21a) und aufgrund von besonderem Bildungsbedarf in den Volksschulen (§ 22) werden auf Antrag des zuständigen pädagogischen Teams, oder in den Mittelschulen, der Wirtschaftsmittelschule und den Brückenangeboten auf Gesuch der Erziehungsberechtigten, erteilt. In den übrigen Schulen der beruflichen Vor- und Grundbildung werden die Dispensationen auf Gesuch des Lehrbetriebs erteilt. \*
+
 <sup>4</sup> Für Dispensationen bei anderweitiger Erfüllung der Schulpflicht (§ 23) haben die Erziehungsberechtigten bei der Volksschulleitung den erforderlichen Nachweis zu erbringen.
 
 ###### § 25 Zuständigkeit
 
-<sup>1</sup> Über Dispensationen in den Fällen von §§ 20-22 entscheiden die Schulleitungen, über Dispensationen in den Fällen von § 23 die zuständige Stelle der Volksschulleitung oder der Gemeinden.
+<sup>1</sup> Über Dispensationen in den Fällen von §§ 20-22 entscheiden die Schulleitungen, über Dispensationen in den Fällen von § 23 die zuständige Stelle der Volksschulleitung oder der Gemeinden. Sofern sich die Dispensation in den Schulen der beruflichen Grundbildung auch auf die Qualifikationsverfahren auswirkt, entscheidet die Lehraufsicht nach Anhören der Schulleitung. \*
 
 <sup>2</sup> Die Schulleitungen können in den Fällen von § 20 die Schulbesuchsfähigkeit vom Kinder- und Jugendgesundheitsdienst abklären lassen.
 
@@ -321,11 +329,48 @@ KB 24.05.2014
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.05.2014 | 18.08.2014 | Erlass | Erstfassung | KB 24.05.2014 |
+| 04.07.2017 | 14.08.2017 | Ingress | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 1 Abs. 3 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 4 Abs. 1, lit. b) | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 4 Abs. 1, lit. d) | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 5 Abs. 2 | aufgehoben | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 5 Abs. 3 | aufgehoben | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 6 | Titel geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 10 Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 13 Abs. 1<sup>bis</sup> | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 13 Abs. 3 | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 17 Abs. 3 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 17 Abs. 4 | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 19 Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 21 Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 21a | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 22 Abs. 1 | geändert | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 24 Abs. 3<sup>bis</sup> | eingefügt | KB 08.07.2017 |
+| 04.07.2017 | 14.08.2017 | § 25 Abs. 1 | geändert | KB 08.07.2017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.05.2014 | 18.08.2014 | Erstfassung | KB 24.05.2014 |
+| Ingress | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 1 Abs. 3 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 4 Abs. 1, lit. b) | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 4 Abs. 1, lit. d) | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 5 Abs. 2 | 04.07.2017 | 14.08.2017 | aufgehoben | KB 08.07.2017 |
+| § 5 Abs. 3 | 04.07.2017 | 14.08.2017 | aufgehoben | KB 08.07.2017 |
+| § 6 | 04.07.2017 | 14.08.2017 | Titel geändert | KB 08.07.2017 |
+| § 10 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 13 Abs. 1<sup>bis</sup> | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
+| § 13 Abs. 3 | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
+| § 17 Abs. 3 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 17 Abs. 4 | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
+| § 19 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 21 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 21a | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
+| § 22 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
+| § 24 Abs. 3<sup>bis</sup> | 04.07.2017 | 14.08.2017 | eingefügt | KB 08.07.2017 |
+| § 25 Abs. 1 | 04.07.2017 | 14.08.2017 | geändert | KB 08.07.2017 |
 
 [^1]: SG 410.100.
+[^2]: SG 420.200.
