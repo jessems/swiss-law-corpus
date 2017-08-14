@@ -5,324 +5,632 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM)"
 short: "OBVM"
 lang: "fr"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170801-fr-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-sur les bourses et le commerce des valeurs mobilières
+sur les établissements financiers
 
 954.11
 
-(Ordonnance sur les bourses, OBVM)
-du 2 décembre 1996 (Etat le 1er août 2017)
+(OEFin)
+du 6 novembre 2019 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs
-mobilières (LBVM, loi)1,
+vu la loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)1,
 arrête:
 
 Chapitre 1
+Section 1
 
 Dispositions générales
+Objet et champ d’application
 
 Art. 1
 
 Objet
+(art. 1 et 72 LEFin)
 
-La présente ordonnance contient:
-a.2 des définitions (art. 2 et 3);
-b. à e.3 …
-f.4
+La présente ordonnance règle notamment:
+a.
 
-les conditions d’octroi de l’autorisation aux négociants suisses en valeurs
-mobilières, comprenant des dispositions sur la direction, les fonds propres, la
-répartition des risques et l’établissement des comptes, ainsi que les obligations de tenir un journal et de déclarer (art. 17 à 31);
+les conditions d’autorisation des établissements financiers;
 
-g.5 des dispositions applicables aux négociants étrangers en valeurs mobilières
-(art. 38 à 52);
-h.6 …
-i.7
+b.
 
-des dispositions sur les négociants en valeurs mobilières sous domination
-étrangère (art. 56);
+les obligations des établissements financiers;
 
-k.
+c.
 
-des dispositions finales et transitoires (art. 57 et 58).
+la surveillance des établissements financiers.
 
-RO 1997 85
-1
-RS 954.1
-2
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-3
-Abrogées par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-4
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-5
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-6
-Abrogée par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-7
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-
-1
-
-954.11
 Art. 2
 
-Bourses et commerce des valeurs mobilières
+Champ d’application
+(art. 2 LEFin)
 
-Négociants en valeurs mobilières
-(art. 2, let. d, LBVM)
-
-1 Les négociants opérant pour leur compte, les maisons d’émission et les fournis-
-
-seurs de dérivés sont réputés négociants en valeurs mobilières (négociants) au sens
-de la loi lorsqu’ils exercent une activité principalement dans le domaine financier.
-2 Les teneurs de marché et les négociants agissant pour le compte de clients sont
-
-réputés négociants au sens de la loi même s’ils n’exercent pas d’activités principalement dans le domaine financier.
-3 Ne sont pas considérées comme négociants:
-
-a.
-
-la Banque nationale suisse;
-
-b.
-
-les directions des fonds au sens de la loi fédérale du 18 mars 1994 sur les
-fonds de placement8;
-
-c.
-
-les institutions d’assurance au sens de la loi fédérale du 23 juin 1978 sur la
-surveillance des institutions d’assurance privées9;
-
-d.
-
-les institutions de prévoyance professionnelle soumises à une surveillance et
-auxquelles s’applique l’art. 71 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité10.
-
+La présente ordonnance s’applique aux établissements financiers qui exercent leur
+activité en Suisse ou depuis la Suisse.
 Art. 3
 
-Catégories de négociants
-(art. 2, let. d, LBVM)
+Liens économiques
+(art. 2, al. 2, let. a, LEFin)
 
-1 Est réputé opérer pour son compte tout négociant qui fait le commerce de valeurs
+Sont réputées avoir des liens économiques les sociétés ou entités d’un groupe
+d’entreprises, pour autant qu’elles fournissent des services financiers ou des services
+de trustee à d’autres sociétés ou entités du même groupe.
+Art. 4
 
-mobilières à court terme, à titre professionnel.
-2 Sont réputés maisons d’émission les négociants qui, à titre professionnel, prennent
+Liens familiaux
+(art. 2, al. 2, let. a, LEFin)
 
-ferme ou à la commission des valeurs mobilières émises par des tiers et les offrent
-au public sur le marché primaire.
-3 Sont réputés fournisseurs de dérivés les négociants qui, à titre professionnel, créent
-
-eux-mêmes des dérivés et les offrent au public sur le marché primaire, pour leur
-compte ou pour le compte de tiers.
-4 Sont réputés teneurs de marché les négociants qui, à titre professionnel, font le
-
-commerce de valeurs mobilières à court terme pour leur compte et proposent au
-public, en permanence ou sur demande, un cours pour certaines valeurs mobilières.
-5 Sont réputés agir pour le compte de clients les négociants qui, à titre professionnel,
-
-font le commerce de valeurs mobilières en leur nom propre mais pour le compte de
-clients et qui:
-
-8
-
-9
-
-10
-
-2
-
-[RO 1994 2523, 2000 2355 annexe ch. 27, 2004 1985 annexe ch. II 4, 2006 2197 annexe
-ch. 135. RO 2006 5379 annexe ch. I]. Voir actuellement la loi du 23 juin 2006 sur les placements collectifs (RS 951.31).
-[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3, 2363 annexe
-ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679 2000 2355 annexe ch. 28,
-2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-Voir actuellement la loi du 17 déc. 2004 sur la surveillance des assurances (RS 961.01).
-RS 831.40
-
-954.11
-
-O sur les bourses
+1 Sont réputées avoir des liens familiaux les personnes suivantes:
 
 a.
 
-tiennent eux-mêmes ou par l’intermédiaire de tiers, pour ces clients, des
-comptes servant à exécuter des transactions de valeurs mobilières, ou
+les parents et alliés en ligne directe;
 
 b.
 
-conservent chez eux ou auprès de tiers, en leur nom propre, des valeurs mobilières de ces clients.
-
-6 Ne sont pas considérés comme clients au sens de l’al. 5:
-
-a.
-
-les banques et les négociants suisses et étrangers ou les autres entreprises
-faisant l’objet d’une surveillance étatique;
-
-b.
-
-les actionnaires ou les sociétaires qui détiennent une participation prépondérante dans le capital du débiteur et les personnes qui ont des liens économiques ou familiaux avec eux;
+les parents et alliés en ligne collatérale jusqu’au quatrième degré;
 
 c.
 
-les investisseurs institutionnels dont la trésorerie est gérée à titre professionnel.
+les conjoints et les partenaires enregistrés;
 
-7 Les offres à des personnes mentionnées à l’al. 6 ne sont pas considérées comme
+RO 2019 4633
+1
+RS 954.1
 
-publiques au sens des al. 2 à 4.
-Art. 4 et 511
-
-Chapitre 2
-
-…
-
-Art. 6 à 912
-Art. 1013
-Art. 11 à 1314
-Art. 13a15
-Art. 14 à 1616
-
-11
-12
-13
-14
-15
-
-16
-
-Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Introduit par le ch. 4 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés financiers (RO 2014 4295). Abrogé par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur
-l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-
-3
+1
 
 954.11
 
-Bourses et commerce des valeurs mobilières
+Établissements financiers
 
-Chapitre 3
-Section 1
-
-Négociants suisses
-Conditions d’octroi de l’autorisation
-
-Art. 17
-
-Demande d’autorisation
-(art. 10, al. 2 et 5, 12 à 14, et 17, al. 1, LBVM)
-
-1 Le négociant dépose auprès de la FINMA une demande d’autorisation. Celle-ci
-
-contient toutes les informations nécessaires au traitement de la demande et concernant notamment: 17
-a.
-
-le champ d’activité (art. 18);
-
-b.
-
-l’organisation (art. 19);
-
-c.18 le système de contrôle interne (art. 20);
 d.
 
-le lieu de la direction effective (art. 21);
+les cohéritiers et les légataires, de l’ouverture de la succession à la clôture du
+partage successoral ou à la délivrance du legs;
 
 e.
 
-le capital minimum ou la garantie (art. 22);
+les appelés et les substituts du légataire au sens de l’art. 488 du code civil
+(CC)2;
 
 f.
 
-les collaborateurs responsables et les personnes détenant une participation
-prépondérante (art. 23);
+les personnes qui vivent avec un gestionnaire de fortune ou un trustee dans
+une communauté de vie établie sur le long terme.
 
-g.
+2 Il existe aussi des liens familiaux lorsque des gestionnaires de fortune ou des
 
-les fonds propres et la répartition des risques (art. 29);
-
-h.
-
-la société d’audit19 (art. 30).
-
-2 Le négociant joint à sa demande d’autorisation les documents nécessaires, notam-
-
-ment ses statuts ou ses contrats de société et ses règlements.
-Art. 18
-
-Définition du champ d’activité
-(art. 10, al. 2, let a et al. 3, LBVM)
-
-1 Le négociant doit définir de façon précise le champ et le rayon géographique de ses
-activités dans ses statuts, ses contrats de société ou ses règlements.
-2 Il indique notamment:
-
+trustees gérant respectivement des avoirs et des portefeuilles collectifs pour le
+compte de personnes ayant entre eux des liens familiaux sont contrôlés directement
+ou indirectement par:
 a.
 
-les genres de valeurs mobilières dont il fait le commerce et les autres affaires
-qu’il traite;
+des tiers ayant des liens familiaux avec les personnes en question;
 
 b.
 
-les marchés sur lesquels il opère;
+un trust, une fondation ou une structure juridique similaire créée par une personne ayant des liens familiaux avec les personnes en question.
+
+3 L’al. 2 s’applique également si les bénéficiaires sont non seulement des personnes
+
+ayant des liens familiaux, mais aussi des institutions poursuivant un but de service
+public ou d’utilité publique.
+Art. 5
+
+Plans de participation des collaborateurs
+(art. 2, al. 2, let. b, LEFin)
+
+Par plans de participation des collaborateurs, on entend les plans:
+a.
+
+qui constituent un investissement direct ou indirect dans l’entreprise de
+l’employeur ou dans une société associée à celle-ci par une participation majoritaire ou d’une autre manière sous une direction commune (groupe), et
+
+b.
+
+qui s’adressent aux collaborateurs qui bénéficient d’un contrat de travail non
+résilié au moment de l’offre.
+
+Art. 6
+
+Mandat réglementé par la loi
+(art. 2, al. 2, let. d, LEFin)
+
+Par mandat réglementé par la loi, on entend en particulier:
+
+2
+3
+
+2
+
+a.
+
+le mandat pour cause d’inaptitude au sens des art. 360 à 369 CC3;
+
+b.
+
+la curatelle de représentation ayant pour objet la gestion du patrimoine au
+sens de l’art. 395 CC;
 
 c.
 
-le genre de clientèle pour laquelle il traite.
+la curatelle de portée générale au sens de l’art. 398 CC;
 
-3 Le champ et le rayon géographique des activités doivent correspondre aux ressour-
+d.
 
-ces financières et à l’organisation administrative du négociant.
-4 Le négociant indique à la FINMA les bourses suisses et étrangères auxquelles il
+l’exécution testamentaire au sens des art. 517 et 518 CC;
 
-entend s’affilier.
+e.
 
-17
-18
-19
+l’administration d’office de la succession au sens des art. 554 et 555 CC;
 
-4
+f.
 
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+la liquidation officielle de la succession au sens des art. 593 à 596 CC;
+
+RS 210
+RS 210
+
+Établissements financiers. O
 
 954.11
 
-O sur les bourses
+g.
 
-5 Le négociant qui envisage d’exploiter à l’étranger une filiale, une succursale ou
+la représentation de la communauté héréditaire au sens de l’art. 602, al. 3,
+CC;
 
-une représentation communique à la FINMA toutes les informations nécessaires à
-l’appréciation de cette activité à l’étranger et concernant notamment:
+h.
+
+l’administration de la faillite au sens des art. 237, al. 2, et 240 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)4;
+
+i.
+
+le mandat de commissaire au sens de l’art. 295 LP;
+
+j.
+
+les tâches d’exécution du concordat au sens de l’art. 314, al. 2, LP;
+
+k.
+
+l’activité de liquidateur en cas de concordat par abandon d’actifs au sens de
+l’art. 317 LP;
+
+l.
+
+le mandat d’enquête au sens de l’art. 36 de la loi du 22 juin 2007 sur la surveillance des marchés financiers (LFINMA)5;
+
+m. le mandat d’assainissement au sens des art. 28, al. 3, de la loi du 8 novembre
+1934 sur les banques (LB)6, 67, al. 1, LEFin et 88, al. 1, de la loi du 19 juin
+2015 sur l’infrastructure des marchés financiers (LIMF)7;
+n.
+
+la faillite au sens des art. 33, al. 2, LB, 67, al. 1, LEFin, 137, al. 3, de la loi
+du 23 juin 2006 sur les placements collectifs (LPCC)8, 88, al. 1, LIMF et 53,
+al. 3, de la loi du 17 décembre 2004 sur la surveillance des assurances
+(LSA)9;
+
+o.
+
+la liquidation au sens des art. 23quinquies, al. 1, LB, 66, al. 2, LEFin,
+134 LPCC, 87, al. 2, LIMF et 52 LSA.
+
+Art. 7
+
+Exemption
+(art. 2 LEFin)
+
+L’Autorité fédérale de surveillance des marchés financiers (FINMA) peut, si les
+circonstances le justifient, exempter entièrement ou partiellement les gestionnaires
+de fortune collective de respecter certaines dispositions de la LEFin et de la présente
+ordonnance, pour autant que les conditions suivantes soient remplies:
+
+4
+5
+6
+7
+8
+9
+10
+
 a.
 
-le programme d’activités contenant en particulier le type d’opérations envisagées et la structure de l’organisation;
+le but de protection de la LEFin n’est pas compromis;
 
 b.
 
-l’adresse de l’établissement à l’étranger;
+la gestion de fortune collective a été déléguée aux gestionnaires uniquement
+par:
+1. le titulaire d’une autorisation au sens de l’art. 2, al. 1, let. c et d, et 2,
+let. f à i, LEFin,
+2. le titulaire d’une autorisation au sens de l’art. 13, al. 2, let. b à d,
+LPCC10, ou
+
+RS 281.1
+RS 956.1
+RS 952.0
+RS 958.1
+RS 951.31
+RS 961.01
+RS 951.31
+
+3
+
+954.11
+
+Établissements financiers
+
+3.
+
+Art. 8
+
+une société étrangère soumise à une réglementation équivalente aux
+dispositions de la LEFin et de la LPCC au regard de l’organisation et
+des droits des investisseurs.
+Sociétés du groupe significatives
+(art. 4, al. 2, LEFin)
+
+Les fonctions d’une société du groupe sont significatives pour les activités soumises
+à autorisation lorsqu’elles sont nécessaires à la poursuite de processus opérationnels
+importants, notamment dans les domaines suivants:
+a.
+
+la gestion des liquidités;
+
+b.
+
+la trésorerie;
+
+c.
+
+la gestion des risques;
+
+d.
+
+l’administration des données de base et la comptabilité;
+
+e.
+
+les ressources humaines;
+
+f.
+
+les technologies de l’information;
+
+g.
+
+la négociation et le règlement;
+
+h.
+
+le droit et la compliance.
+
+Section 2
+
+Dispositions communes
+
+Art. 9
+
+Demande d’autorisation et obligation d’obtenir une autorisation
+(art. 5 et 7 LEFin)
+
+1 L’établissement financier dépose auprès de la FINMA une demande d’autorisation.
+
+Celle-ci contient toutes les informations et tous les documents nécessaires à son
+traitement, notamment en ce qui concerne:
+
+4
+
+a.
+
+l’organisation, en particulier la gestion et le contrôle de l’entreprise ainsi que
+la gestion des risques (art. 9, 20, 21 et 33 LEFin);
+
+b.
+
+le lieu de la direction effective (art. 10 LEFin);
+
+c.
+
+la garantie d’une activité irréprochable (art. 11 LEFin);
+
+d.
+
+les tâches et leur éventuelle délégation (art. 14, 19, 26, 27, 34, 35 et
+44 LEFin);
+
+e.
+
+le capital minimal et les garanties (art. 22, 28, 36 et 45 LEFin);
+
+f.
+
+les fonds propres (art. 23, 29, 37 et 46 LEFin);
+
+g.
+
+l’organe de médiation (art. 16 LEFin);
+
+h.
+
+l’organisme de surveillance et la société d’audit (art. 61 à 63 LEFin).
+
+Établissements financiers. O
+
+954.11
+
+2 Les entreprises d’assurance au sens de la LSA11 sont dispensées de l’obligation
+d’obtenir une autorisation en tant que gestionnaire de fortune collective.
+3 La FINMA peut dispenser de l’obligation d’obtenir une autorisation en tant que
+
+trustee les trustees exerçant exclusivement une activité de trustee en faveur de trusts
+qui ont été constitués par la même personne ou au bénéfice de la même famille et
+qui sont détenus et surveillés par un établissement financier titulaire d’une autorisation au sens de l’art. 5, al. 1, ou 52, al. 1, LEFin.
+Art. 10
+
+Modification des faits
+(art. 8, al. 2, LEFin)
+
+Par modifications significatives au sens de l’art. 8, al. 2, LEFin concernant les établissements financiers, on entend en particulier:
+a.
+
+les modifications de documents relatifs à l’organisation et aux associés;
+
+b.
+
+les modifications concernant les personnes chargées de l’administration et de
+la gestion;
+
+c.
+
+les modifications concernant le capital minimal et les fonds propres, en particulier le non-respect des exigences minimales;
+
+d.
+
+les faits de nature à remettre en question la bonne réputation de l’établissement financier ou des personnes chargées de tâches de gestion ou des détenteurs d’une participation qualifiée ou à compromettre la garantie d’une activité irréprochable, en particulier l’ouverture d’une procédure pénale;
+
+e.
+
+les faits qui remettent en question une gestion saine et prudente de
+l’établissement financier en raison de l’influence exercée par des détenteurs
+d’une participation qualifiée.
+
+Art. 11
+
+Forme des documents à remettre
+(art. 5, 7 et 8 LEFin)
+
+1 La FINMA peut, notamment pour les documents suivants, déterminer sous quelle
+
+forme ils doivent lui être remis:
+a.
+
+les demandes d’autorisation d’établissements financiers et les documents
+correspondants;
+
+b.
+
+les annonces de modifications visées à l’art. 8 LEFin et les documents correspondants.
+
+2 Elle peut désigner un tiers en tant que destinataire des documents.
+
+Art. 12
+
+Organisation
+(art. 9 LEFin)
+
+1 Les établissements financiers doivent définir leur organisation dans leurs principes
+
+organisationnels.
+
+11
+
+RS 961.01
+
+5
+
+954.11
+
+Établissements financiers
+
+2 Ils doivent définir de façon précise leur champ d’activité et son rayon géogra-
+
+phique dans les documents faisant foi en la matière. Le champ d’activité et son
+rayon géographique doivent correspondre aux ressources financières et à l’organisation de l’établissement financier.
+3 Les établissements financiers doivent disposer de personnel qualifié, jouissant des
+
+compétences requises dans son domaine d’activité.
+4 La gestion des risques doit couvrir l’ensemble des activités et être organisée de
+
+façon à ce que les risques principaux puissent être détectés, évalués, gérés et surveillés.
+Art. 13
+
+Garantie d’une activité irréprochable
+(art. 11 LEFin)
+
+1 La demande d’autorisation pour un nouvel établissement financier doit contenir
+
+notamment les indications et les documents suivants sur les personnes chargées
+d’administrer et de gérer l’établissement au sens de l’art. 11, al. 1 et 2, LEFin et sur
+les détenteurs de participations qualifiées au sens de l’art. 11, al. 3, LEFin:
+a.
+
+pour les personnes physiques:
+1. des indications sur la nationalité, le domicile, les participations qualifiées détenues dans l’établissement financier ou dans d’autres sociétés
+et les procédures judiciaires ou administratives en cours,
+2. un curriculum vitae signé par la personne concernée,
+3. des références,
+4. un extrait du casier judiciaire et du registre des poursuites ou une attestation correspondante;
+
+b.
+
+pour les sociétés:
+1. les statuts,
+2. un extrait du registre du commerce ou une attestation analogue,
+3. une description des activités, de la situation financière et, le cas
+échéant, de la structure du groupe,
+4. des indications sur d’éventuelles procédures judiciaires ou administratives, en cours ou terminées.
+
+2 Lors de l’évaluation de la bonne réputation, de la garantie d’une activité irrépro-
+
+chable et des qualifications professionnelles nécessaires des personnes chargées de
+l’administration et de la gestion, il y a lieu de tenir compte, entre autres, de l’activité
+prévue auprès de l’établissement financier et du type de placements envisagés.
+3 Les détenteurs d’une participation qualifiée doivent déclarer à la FINMA s’ils
+
+détiennent la participation pour leur propre compte ou à titre fiduciaire pour le
+compte de tiers et s’ils ont accordé sur celle-ci des options ou autres droits de même
+nature.
+4 Les maisons de titres remettent à la FINMA dans les 60 jours qui suivent la date de
+
+clôture des comptes annuels la liste des personnes détenant une participation qualifiée dans leur établissement. La liste contient des indications sur l’identité et les
+6
+
+Établissements financiers. O
+
+954.11
+
+quotes-parts de tous les détenteurs d’une participation qualifiée à la date de clôture
+ainsi que les éventuelles modifications par rapport à l’année précédente. Les indications et les documents prévus à l’al. 1 doivent en outre être fournis pour les détenteurs de participations qui n’avaient pas été annoncés auparavant.
+5 Les personnes liées entre elles économiquement ou d’une autre manière qui dé-
+
+tiennent ensemble au moins 10 % du capital ou des droits de vote de l’établissement
+financier ou celles qui, d’une autre manière, exercent ensemble une influence notable sur l’activité de l’établissement financier sont considérées comme détenant une
+participation qualifiée au sens de l’art. 11, al. 4, LEFin.
+Art. 14
+
+Offre au public de valeurs mobilières sur le marché primaire
+(art. 12 LEFin)
+
+1 L’art. 3, let. g et h, de la loi fédérale du 15 juin 2018 sur les services financiers
+
+(LSFin)12 est déterminant pour établir s’il y a une offre au public ou non.
+2 Les offres qui s’adressent à des institutions ou des personnes visées à l’art 65, al. 2
+
+et 3, ne sont pas considérées comme des offres au public.
+Art. 15
+
+Délégation de tâches
+(art. 14, al. 1, LEFin)
+
+1 Il y a délégation de tâches au sens de l’art. 14, al. 1, LEFin lorsque les établisse-
+
+ments financiers chargent un prestataire de services d’accomplir de façon autonome
+et durable tout ou partie d’une tâche essentielle, ce qui a pour effet de modifier les
+faits déterminants pour l’octroi de l’autorisation.
+2 Sont considérées comme des tâches essentielles:
+
+a.
+
+pour les gestionnaires de fortune et les trustees: les tâches visées à l’art. 19
+LEFin;
+
+b.
+
+pour les gestionnaires de fortune collective: les tâches visées à l’art. 26
+LEFin;
+
+c.
+
+pour les directions de fonds: les tâches visées aux art. 32, 33, al. 4, et 34
+LEFin;
+
+d.
+
+pour les maisons de titres: les tâches visées aux art. 41 et 44 LEFin.
+
+Art. 16
+
+Tâches susceptibles d’être déléguées
+(art. 14, al. 1, LEFin)
+
+1 Les établissements financiers ne peuvent déléguer à des tiers, selon l’art. 14, al. 1,
+
+LEFin, que l’exécution de tâches qui n’incombent pas à l’organe responsable de la
+gestion ou à l’organe responsable de la haute direction, de la surveillance et du
+contrôle.
+2 La délégation de tâches ne doit pas porter atteinte à l’adéquation de l’organisation.
+3 L’organisation est réputée ne plus être adéquate si l’établissement financier:
+12
+
+RS 950.1
+
+7
+
+954.11
+
+Établissements financiers
+
+a.
+
+ne dispose pas des ressources humaines et des connaissances techniques nécessaires pour assurer le choix, l’instruction, la surveillance et la gestion des
+risques du tiers, ou
+
+b.
+
+ne dispose pas du droit de donner des instructions au tiers et de le contrôler.
+
+Art. 17
+
+Délégation de tâches: responsabilité et procédé
+(art. 14, al. 1, LEFin)
+
+1 Les établissements financiers demeurent responsables du respect des obligations
+
+prudentielles et veillent à préserver les intérêts des clients en cas de délégation de
+tâches.
+2 Ils conviennent avec le tiers en la forme écrite ou sous toute autre forme permettant
+
+d’en établir la preuve par un texte quelles tâches sont déléguées. L’accord doit
+notamment régler:
+a.
+
+les compétences et les responsabilités;
+
+b.
+
+les éventuelles compétences en matière de sous-délégation;
+
+c.
+
+l’obligation de rendre compte du tiers;
+
+d.
+
+les droits de contrôle de l’établissement financier.
+
+3 Les établissements financiers fixent les tâches déléguées ainsi que les possibilités
+
+de sous-délégation dans leurs principes organisationnels.
+4 La délégation doit être conçue de manière à ce que l’établissement financier, son
+
+organe de révision interne, la société d’audit, l’organisme de surveillance et la
+FINMA puissent suivre et contrôler l’exécution de la tâche déléguée.
+Art. 18
+
+Activité à l’étranger
+(art. 15 LEFin)
+
+1 La communication que l’établissement financier doit adresser à la FINMA avant de
+
+commencer son activité à l’étranger doit contenir toutes les indications et tous les
+documents nécessaires à l’appréciation de cette activité, notamment:
+a.
+
+un plan d’activité décrivant en particulier le type d’opérations envisagées et
+la structure de l’organisation;
+
+b.
+
+le nom et l’adresse de l’établissement à l’étranger;
 
 c.
 
@@ -334,454 +642,1702 @@ la société d’audit;
 
 e.
 
-l’autorité de surveillance du pays d’accueil.
+le nom et l’adresse de l’autorité de surveillance de l’État du siège ou du domicile.
 
-Art. 19
-
-Organisation
-(art. 10, al. 2, let. a, et al. 3, LBVM)
-
-1 Le négociant veille sur le plan interne à une séparation efficace des fonctions entre
-
-le négoce, la gestion de fortunes et l’exécution des transactions. La FINMA peut, si
-les circonstances le justifient, accorder des dérogations ou ordonner une séparation
-d’autres fonctions.
-2 Chez les teneurs de marché et les négociants agissant pour le compte de clients, au
-
-sens de l’art. 2, al. 2, qui n’exercent pas leur activité principalement dans le domaine
-financier, le commerce des valeurs mobilières doit être juridiquement autonome.
-3 Afin de déterminer, limiter et contrôler les risques énumérés à l’art. 26, al. 1,20 le
-
-négociant fixe dans un règlement ou des directives internes:
-a.
-
-les principes de gestion des risques;
-
-b.
-
-les compétences et la procédure en matière d’octroi de l’autorisation
-d’effectuer des opérations à risques.
-
-Art. 2021
-
-Système de contrôle interne
-(art. 10, al. 2, let. a, et 3 LBVM)
-
-1 Le négociant veille à ce qu’il y ait un système de contrôle interne efficace.
-2 Il confie notamment la révision interne à un organe indépendant de la direction
-
-(organe interne de révision ou inspectorat). Celui-ci vérifie également le respect des
-devoirs d’information, de diligence et de loyauté au sens de l’art. 11 de la loi.
-3 La
-
-FINMA peut, si les circonstances le justifient, exempter un négociant de
-l’obligation d’instituer un organe interne de révision.
-
-20
-21
-
-Cet art. a actuellement une nouvelle teneur.
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-
-5
-
-954.11
-Art. 21
-
-Bourses et commerce des valeurs mobilières
-
-Lieu de la direction effective
-(art. 10, al. 2, let. a, al. 3 et 5, LBVM)
-
-1 La direction effective du négociant doit se situer en Suisse. Sont réservées les
-
-directives générales et les décisions relatives à la surveillance d’un groupe, lorsque
-le groupe dont le négociant fait partie exerce une activité dans le domaine financier
-et est soumis à une surveillance des autorités étrangères sur une base consolidée
-appropriée.
-2 Les membres de la direction du négociant doivent avoir leur domicile en un lieu
-
-qui leur permet d’exercer la gestion effective des affaires et d’en assumer la responsabilité.
-Art. 22
-
-Capital minimum et garantie
-(art. 10, al. 2, let. b, et al. 3, LBVM)
-
-1 Le négociant doit disposer d’un capital minimum s’élevant à 1,5 million de francs.
-
-Ce capital doit être entièrement libéré. Lorsque la fondation a lieu par apports en
-nature, la valeur des actifs apportés et le montant des passifs repris doivent être
-vérifiés par une société d’audit agréée. Il en est de même en cas de transformation
-d’une entreprise en négociant.22
-2 Pour les personnes physiques et les sociétés de personnes, le capital comprend:
-
-a.
-
-les comptes de capital; et
-
-b.23
-
-les avoirs des associés ayant une responsabilité illimitée, dans la mesure où
-il ressort d’une déclaration écrite qu’ils prennent irrévocablement rang après
-les créances de tous les autres créanciers en cas de liquidation, de faillite ou
-de procédure d’assainissement et ne peuvent être ni compensés avec des
-créances du négociant ni garantis par des actifs du négociant.
-
-3 Les avoirs cités à l’al. 2 ne peuvent être pris en compte que si le négociant a pris
-
-l’engagement, par une déclaration écrite déposée auprès de la société d’audit, de ne
-réduire, sans l’accord préalable de la société d’audit, aucun des deux éléments du
-capital d’une manière telle que celui-ci tombe au-dessous du montant minimum.
-4 La FINMA peut autoriser les personnes physiques et les sociétés de personnes à
-
-fournir, au lieu du capital minimum au sens des al. 2 et 3, une garantie s’élevant à
-1,5 million de francs au moins, par exemple sous la forme d’une garantie bancaire
-ou d’un versement en espèces sur un compte bancaire bloqué.
-5 Si les circonstances le justifient, la FINMA peut fixer un autre seuil de garantie.
-6 Les banques sont soumises aux prescriptions de l’ordonnance du 1er juin 2012 sur
-
-les fonds propres (OFR)24.25
-22
-23
-24
-25
-
-6
-
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
-financiers, en vigueur depuis 1er janv. 2015 (RO 2014 4295).
-Nouvelle teneur selon le ch. I à l’O du 31 mars 2004, en vigueur depuis le 1er juil. 2004
-(RO 2004 2781).
-RS 952.03
-Nouvelle teneur selon le ch. 3 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
-en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
-
-954.11
-
-O sur les bourses
-
-Art. 23
-
-Informations sur les collaborateurs responsables et les personnes
-détenant une participation prépondérante
-(art. 10, al. 2, let. d, al. 3, et 35, al. 2, LBVM)
-
-1 Dans la demande d’autorisation, le négociant doit fournir des informations sur les
-
-collaborateurs responsables et sur les personnes détenant une participation prépondérante. La demande doit notamment contenir:
-a.
-
-pour les personnes physiques: des informations sur la nationalité, sur le domicile, sur les participations prépondérantes détenues dans le capital d’autres
-sociétés et sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi qu’un curriculum vitae signé, des références et un extrait du casier judiciaire;
-
-b.
-
-pour les sociétés: les statuts ou les contrats de société, un extrait du registre
-du commerce ou une attestation analogue, une description des activités, de la
-situation financière et, le cas échéant, de la structure du groupe ainsi que des
-informations sur d’éventuelles procédures judiciaires et administratives,
-pendantes ou terminées.
-
-2 La demande d’autorisation doit en outre contenir, en ce qui concerne les personnes
-
-détenant une participation prépondérante:
-a.
-
-l’indication des quotes-parts des participations;
-
-b.
-
-la déclaration prévue à l’art. 28, al. 2.
-
-3 Les collaborateurs responsables du négociant cités à l’art. 10, al. 2, let. d, de la loi
-
-sont:
-a.
-
-les membres de l’organe chargé de la haute direction, de la surveillance et du
-contrôle et ceux de la direction;
-
-b.
-
-le chef de l’organe interne de révision.
-
-4 Sont
-
-réputés détenir une participation prépondérante (qualifiée), au sens de
-l’art. 10, al. 2, let. d, de la loi, les personnes physiques et morales qui détiennent,
-directement ou indirectement, au moins 10 pour cent du capital ou des droits de vote
-d’un négociant ou qui, de toute autre manière, peuvent exercer une influence notable
-sur sa gestion.
-Art. 24
-
-Inscription au registre du commerce
-(art. 10, al. 2, let. a, et al. 3, LBVM)
-
-Un nouveau négociant ne peut demander son inscription au registre du commerce
-avant d’avoir reçu de la FINMA l’autorisation d’exercer son activité.
-
-7
-
-954.11
-
-Bourses et commerce des valeurs mobilières
-
-Section 2
-
-Direction
-
-Art. 25
-
-Modification des conditions d’autorisation
-(art. 10, al. 6, et 35, al. 2, LBVM)
-
-1 Le
-
-négociant communique à la FINMA toute modification des conditions
-d’autorisation, notamment:
-a.
-
-toute modification des statuts ou des contrats de société et des règlements;
-
-b.
-
-son intention de créer à l’étranger une filiale, une succursale ou une représentation, en y joignant les informations mentionnées à l’art. 18, al. 5;
-
-c.
-
-la cessation ou toute modification notable de l’activité de la filiale, de la succursale ou de la représentation à l’étranger;
-
-d.
-
-le changement de société d’audit ou d’autorité de surveillance étrangère
-compétente concernant la filiale, la succursale ou la représentation à
-l’étranger.
-
-2 Un changement des collaborateurs responsables doit être communiqué uniquement
-
-à la société d’audit.
-3 Le négociant ne peut demander l’inscription des modifications de statuts au regis-
-
-tre du commerce ou mettre des modifications de règlement en vigueur avant que
-lesdites modifications n’aient été approuvées par la FINMA.
-Art. 2626
-
-Contrats de nantissement
-(art. 11a LBVM)
-
-L’art. 3327 de l’ordonnance du 17 mai 1972 sur les banques28, relatif aux contrats de
-nantissement, est applicable.
-Art. 27
-
-Affiliation à une bourse
-(art. 10, al. 2, let. a, et al. 6, et 35, al. 2, LBVM)
-
-Le négociant communique à la FINMA dans les 60 jours qui suivent la date de
-clôture des comptes annuels les noms des bourses suisses et étrangères auxquelles il
-est affilié.
-Art. 28
-
-Acquisition et aliénation de participations prépondérantes
-(art. 10, al. 2, let. d, et al. 6, et 35, al. 2, LBVM)
-
-1 Toute personne physique ou morale qui envisage d’acquérir ou d’aliéner, directe-
-
-ment ou indirectement, une participation prépondérante dans le capital d’un négo26
-27
-28
+2 En outre, l’établissement financier doit communiquer à la FINMA:
 
 8
 
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Art. abrogé. Voir actuellement la LF du 3 oct. 2008 sur les titres intermédiés (RS 957.1).
-[1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 art. 57 ch. 1, 1998 16,
-2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 annexe 7 ch. 1, 2008 1199 5363 annexe ch. 7, 2009 5279, 2011 3931, 2012 5435 5441 annexe 6 ch. 2 7251 art. 32.
-RO 2014 1269 art. 67]. Voir actuellement l’O du 30 avr. 2014 sur les banques
-(RS 952.02).
-
-954.11
-
-O sur les bourses
-
-ciant organisé selon le droit suisse est tenue d’en informer préalablement la FINMA.
-Ce devoir d’information vaut également lorsqu’elle envisage d’augmenter ou de
-diminuer une telle participation et que ladite participation atteint ou dépasse les
-seuils de 20, 33 ou 50 % du capital ou des droits de vote, ou descend en dessous de
-ces seuils.
-2 Les
-
-personnes détenant une participation prépondérante doivent déclarer à la
-FINMA si elles acquièrent la participation pour leur propre compte ou à titre fiduciaire pour le compte de tiers et si elles ont accordé sur celle-ci des options ou
-d’autres droits de même nature.
-
-3 Le négociant annonce à la FINMA le nom des personnes qui remplissent les condi-
-
-tions énumérées à l’al. 1 dès qu’il en a connaissance.
-4 Le négociant annonce l’état des participations prépondérantes à la FINMA dans les
-
-60 jours qui suivent la date de clôture des comptes annuels. L’annonce contient des
-informations sur l’identité et les quotes-parts de toutes les personnes détenant des
-participations prépondérantes à la date de clôture ainsi que les éventuelles modifications par rapport à l’année précédente.
-5 Les annonces au sens des al. 3 et 4 contiennent en outre les informations et les
-
-documents cités à l’al. 2 et à l’art. 23, al. 1, si celles-ci n’ont pas encore été communiquées à la FINMA.
-
-Section 3
-Prescriptions applicables aux fonds propres, à la répartition des risques
-et à l’établissement des comptes
-Art. 2929
-
-Fonds propres, répartition des risques et établissement des comptes
-
-1 Les dispositions de l’ordonnance du 29 septembre 2006 sur les fonds propres30
-
-ainsi que les dispositions de l’ordonnance du 30 avril 2014 sur les banques (OB)31
-concernant les comptes annuels (art. 25 à 42) s’appliquent également aux négociants
-en valeurs mobilières.32
-2 Dans certains cas dûment motivés, la FINMA peut exceptionnellement:
-
-29
-30
-31
-32
-
 a.
 
-octroyer des allégements;
+l’abandon des activités à l’étranger;
 
 b.
 
-ordonner des renforcements concernant les prescriptions sur les fonds
-propres et la répartition des risques, et exiger en particulier que le négociant
-en valeurs mobilières remette les états de fonds propres selon l’art. 13 de
-l’ordonnance du 29 septembre 2006 sur les fonds propres dans des délais
-plus courts.
+toute modification significative des activités à l’étranger;
 
-Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
-[RO 2006 4307, 2008 5363 annexe ch. 8, 2009 6101, 2010 5429. RO 2012 5441 art. 149].
-Voir actuellement l’O du 6 juin 2012 sur les fonds propres (RS 952.03).
-RS 952.02
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
+c.
+
+un changement de société d’audit;
+
+Établissements financiers. O
+
+d.
+
+954.11
+
+un changement d’autorité de surveillance dans l’État du siège ou du domicile.
+
+Chapitre 2
+Section 1
+
+Établissements financiers
+Gestionnaires de fortune et trustees
+
+Art. 19
+
+Exercice d’une activité à titre professionnel
+(art. 3 et 17 LEFin)
+
+1 Les gestionnaires de fortune et les trustees exercent leur activité à titre profession-
+
+nel et au sens du droit sur le blanchiment d’argent lorsque:
+a.
+
+ils en tirent un produit brut de plus de 50 000 francs par année civile;
+
+b.
+
+ils établissent des relations d’affaires ne se limitant pas à une activité unique
+avec plus de 20 cocontractants par année civile ou entretiennent au moins
+20 relations de ce type par année civile, ou
+
+c.
+
+ils ont un pouvoir de disposition de durée indéterminée sur des valeurs patrimoniales de tiers dont le montant dépasse 5 millions de francs à un moment donné.
+
+2 L’activité exercée pour des institutions ou des personnes visées à l’art. 2, al. 2,
+
+let. a, b, d et e, LEFin n’est pas prise en considération lors de l’évaluation visant à
+déterminer s’il y a exercice à titre professionnel.
+3 Les al. 1 et 2 ne s’appliquent pas aux gestionnaires de fortune visés à l’art. 24,
+
+al. 2, LEFin.
+Art. 20
+
+Autorisation complémentaire
+(art. 6 LEFin)
+
+1 Les gestionnaires de fortune qui veulent également exercer l’activité de trustee
+
+doivent obtenir une autorisation complémentaire.
+2 Les trustees qui veulent également exercer l’activité de gestionnaire de fortune
+
+doivent obtenir une autorisation complémentaire.
+Art. 21
+
+Droit d’être assujetti à un organisme de surveillance
+(art. 7, al. 2, LEFin)
+
+1 Les gestionnaires de fortune et les trustees ont le droit d’être assujettis à un orga-
+
+nisme de surveillance si leurs prescriptions internes et leur organisation garantissent
+le respect des prescriptions du droit de la surveillance.
+2 Un organisme de surveillance peut poser comme condition d’assujettissement le
+
+fait que les gestionnaires de fortune et les trustees soient soumis à un secret professionnel légal particulier.
 
 9
 
 954.11
 
-Bourses et commerce des valeurs mobilières
+Établissements financiers
 
-3 Les négociants en valeurs mobilières qui ne sont pas soumis à la loi du 8 novembre
+Art. 22
 
-1934 sur les banques33 doivent disposer de fonds propres s’élevant à un quart au
-moins des coûts complets annuels, lorsque:
+Modification des faits
+(art. 8 LEFin)
+
+1 Les gestionnaires de fortune et les trustees signalent à l’organisme de surveillance
+
+les modifications des faits déterminants pour l’octroi de l’autorisation. Celui-ci
+transmet les modifications régulièrement à la FINMA.
+2 Si une autorisation est nécessaire en vertu de l’art. 8, al. 2, LEFin, la FINMA
+
+consulte l’organisme de surveillance dans le cadre de son évaluation.
+Art. 23
+
+Organisation
+(art. 9 LEFin)
+
+1 Les personnes autorisées à signer doivent signer à deux. L’art. 20, al. 2, LEFin est
+
+réservé.
+2 Les gestionnaires de fortune et les trustees doivent pouvoir être représentés par une
+
+personne domiciliée en Suisse. Cette personne doit être membre de l’organe responsable de la gestion ou de l’organe responsable de la haute direction, de la surveillance et du contrôle au sens de l’al. 3. L’art. 20, al. 2, LEFin est réservé.
+3 Sous réserve de l’art. 20, al. 2, LEFin, la FINMA peut demander au gestionnaire de
+
+fortune ou au trustee de mettre en place un organe responsable de la haute direction,
+de la surveillance et du contrôle, dont la majorité des membres ne font pas partie de
+l’organe responsable de la gestion:
 a.
 
-les exigences selon les art. 42 et 43 de l’OFR34 sont inférieures; et
+s’il compte au moins dix postes à plein temps ou réalise un produit brut annuel de plus de 5 millions de francs, et
 
 b.
 
-les fonds propres de base durs selon l’art. 21 OFR sont inférieurs à 10 millions de francs.35
+si le genre et l’étendue de l’activité le requièrent.
 
-4 Les coûts complets correspondent aux charges du compte de résultat du dernier
+Art. 24
 
-exercice enregistrées sous les positions suivantes selon l’annexe 1 de l’OB:
-a.
+Tâches
+(art. 19 LEFin)
 
-charges de personnel;
+1 Le gestionnaire de fortune veille à ce que les valeurs patrimoniales qui lui sont
+confiées soient conservées séparément pour chaque client auprès d’une banque au
+sens de la LB13, d’une maison de titres au sens de la LEFin ou d’une autre institution
+soumise à une surveillance équivalente à celle exercée en Suisse.
+2 Il gère les valeurs patrimoniales en vertu d’une procuration donnée en la forme
 
-b.
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte. La
+procuration est limitée aux opérations de gestion. Si le gestionnaire de fortune est
+chargé de fournir d’autres services qui requièrent des procurations plus étendues, il
+documente les bases et l’exercice de ces activités.
+3 Les gestionnaires de fortune prennent des mesures pour éviter l’interruption des
 
-charges de biens et services;
+contacts avec leurs clients et lutter ainsi contre l’apparition de relations clientèle en
+déshérence. En cas de déshérence dans une relation d’affaires, le gestionnaire de
+fortune entreprend les démarches appropriées pour faire parvenir les avoirs concernés à leurs bénéficiaires.
 
-c.
-
-réévaluations sur les participations et amortissements sur les immobilisations
-corporelles et incorporelles;
-
-d.
-
-variations de provisions et autres réévaluations ainsi que pertes, pour autant
-que des charges nettes soient enregistrées.36
-
-Art. 29a37
-
-Garantie des dépôts
-(art. 17, 19 et 36a LBVM)
-
-1 Les négociants en valeurs mobilières qui possèdent des dépôts privilégiés au sens
-
-de l’art. 37a de la loi du 8 novembre 1934 sur les banques38 sont tenus de détenir des
-actifs liquides dans la mesure correspondant à leur obligation de garantie conforme à
-l’art. 37h, al. 3, de la loi sur les banques. Ces actifs liquides doivent se composer
-d’actifs des catégories 1 ou 2 au sens des art. 15a et 15b de l’ordonnance du
-30 novembre 2012 sur les liquidités39. Les exigences définies à l’art. 18, al. 1, 2 et 4
-de l’ordonnance sur les liquidités s’appliquent en conséquence.40
-2 La société d’audit examine, dans le cadre de son activité d’audit, si les liquidités
-
-complémentaires nécessaires sont disponibles et elle expose le résultat de cet examen dans son rapport d’audit. 41
-
-33
-34
-35
-36
-37
-38
-39
-40
-41
+13
 
 10
 
 RS 952.0
-RS 952.03
-Nouvelle teneur selon le ch. 3 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
-en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
-Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
-vigueur depuis le 1er janv. 2015 (RO 2014 1269).
-Introduit par le ch. III à l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-RS 952.0
-RS 952.06
-Nouvelle teneur selon le ch. 2 de l’annexe 4 à l’O du 25 juin 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 2321).
-Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+
+Établissements financiers. O
 
 954.11
 
-O sur les bourses
+4 L’al. 2 s’applique par analogie aux trustees. De plus, ceux-ci doivent, dans le cadre
+du droit applicable aux trusts:
+
+a.
+
+servir au mieux les intérêts des bénéficiaires et agir avec les connaissances
+techniques, la diligence et la conscience professionnelle requises;
+
+b.
+
+prendre les mesures organisationnelles qui s’imposent pour éviter les conflits
+d’intérêts ou les désavantages qui pourraient résulter de ces conflits pour les
+bénéficiaires.
+
+5 Si
+
+la fourniture de prestations de services supplémentaires accroît les risques
+auxquels les gestionnaires de fortune et les trustees sont exposés, ces risques doivent
+être pris en considération dans le cadre de la surveillance (art. 61 et 62 LEFin).
+Art. 25
+
+Dirigeants qualifiés
+(art. 20 LEFin)
+
+1 Un dirigeant qualifié remplit les exigences en matière de formation et d’expérience
+
+professionnelle au moment de la reprise de la direction s’il peut justifier:
+a.
+
+d’une expérience professionnelle de cinq ans:
+1. pour les gestionnaires de fortune, dans la gestion de fortune pour des
+tiers,
+2. pour les trustees, dans le cadre de trusts, et
+
+b.
+
+d’une formation d’au moins 40 heures:
+1. pour les gestionnaires de fortune, dans la gestion de fortune pour des
+tiers,
+2. pour les trustees, dans le cadre de trusts.
+
+2 La FINMA peut accorder des dérogations à ces exigences si les circonstances le
+
+justifient.
+3 Les gestionnaires de fortune et les trustees maintiennent les compétences acquises
+
+en suivant régulièrement des formations continues.
+4 Ils doivent définir les mesures à mettre en œuvre pour la poursuite de l’activité en
+
+cas d’empêchement ou de décès du dirigeant qualifié. Si ces mesures prévoient de
+faire appel à des tiers hors de l’entreprise, les clients doivent en être informés. Pour
+le reste, l’art. 14 LEFin s’applique.
+Art. 26
+
+Gestion des risques et contrôle interne
+(art. 9 et 21 LEFin)
+
+1 Les gestionnaires de fortune et les trustees fixent les principes de leur gestion des
+
+risques et déterminent leur tolérance aux risques.
+2 La gestion des risques et le contrôle interne ne doivent pas obligatoirement être
+
+indépendants des activités génératrices de revenus si le gestionnaire de fortune ou le
+trustee:
+a.
+
+est une entreprise comptant au plus cinq postes à plein temps ou réalisant un
+produit brut annuel inférieur à 2 millions de francs, et s’il
+11
+
+954.11
+b.
+
+Établissements financiers
+
+dispose d’un modèle d’affaires ne présentant pas de risques élevés.
+
+3 Les seuils indiqués à l’al. 2, let. a doivent avoir été atteints au cours de deux des
+
+trois derniers exercices ou être prévus dans le plan d’affaires.
+4 Si le gestionnaire de fortune ou le trustee est doté d’un organe responsable de la
+
+haute direction, de la surveillance et du contrôle au sens de l’art. 23, al. 3, et si son
+produit brut annuel est supérieur à 10 millions de francs, la FINMA peut exiger,
+selon le genre et l’étendue de l’activité de celui-ci, la mise en place d’une révision
+interne indépendante de la direction.
+Art. 27
+
+Capital minimal
+(art. 22, al. 1, LEFin)
+
+1 Le capital minimal doit être apporté, pour les sociétés anonymes et les sociétés en
+commandite par actions, par le capital-actions et le capital-participation et, pour les
+sociétés à responsabilité limitée et les sociétés coopératives, par le capital social.
+2 Pour les sociétés de personnes et les entreprises individuelles, le capital minimal
+
+doit être apporté par:
+a.
+
+les comptes de capital;
+
+b.
+
+la commandite;
+
+c.
+
+les avoirs des associés indéfiniment responsables.
+
+3 Les comptes de capital et les avoirs des associés indéfiniment responsables ne
+
+peuvent être imputés sur le capital minimal que s’il ressort d’une déclaration:
+a.
+
+qu’en cas de liquidation, de faillite ou de procédure concordataire, ils prendront rang après les créances de tous les autres créanciers, et
+
+b.
+
+que le gestionnaire de fortune ou le trustee s’est engagé:
+1. à ne pas les compenser par ses propres créances, ni à les garantir par ses
+propres valeurs patrimoniales,
+2. à ne pas réduire les éléments de capital visés à l’al. 2, let. a et c, audessous du capital minimal sans l’accord préalable de l’organisme de
+surveillance.
+
+4 La déclaration mentionnée à l’al. 3 est irrévocable. Elle doit être émise en la forme
+
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte et être
+déposée auprès de l’organisme de surveillance.
+5 La FINMA peut autoriser les sociétés de personnes et les entreprises individuelles
+à fournir, au lieu du capital minimal, une garantie sous la forme d’une garantie
+bancaire ou d’un versement en espèces sur un compte bancaire bloqué, correspondant au capital minimal fixé à l’art. 22, al. 1, LEFin.
+
+Art. 28
+
+Montant des fonds propres
+(art. 23 LEFin)
+
+1 Les fonds propres prescrits à l’art. 23 LEFin doivent être maintenus en perma-
+
+nence.
+12
+
+Établissements financiers. O
+
+954.11
+
+2 Sont considérés comme des frais fixes au sens de l’art. 23, al. 2, LEFin:
+
+a.
+
+les charges de personnel;
+
+b.
+
+les charges d’exploitation;
+
+c.
+
+les amortissements de l’actif immobilisé;
+
+d.
+
+les charges dues aux correctifs de valeur, aux provisions et aux pertes.
+
+3 La
+
+part des charges de personnel qui dépend exclusivement du résultat de
+l’exploitation ou qui ne peut faire l’objet d’aucune prétention est déduite des charges
+de personnel.
+
+4 La FINMA peut accorder des assouplissements si les circonstances le justifient.
+
+Art. 29
+
+Fonds propres pris en compte
+(art. 23 LEFin)
+
+1 Les personnes morales peuvent imputer sur leurs fonds propres:
+
+a.
+
+le capital-actions et le capital-participation libérés pour les sociétés anonymes et les sociétés en commandite par actions, et le capital social pour les
+sociétés à responsabilité limitée et les sociétés coopératives;
+
+b.
+
+les réserves légales et autres réserves;
+
+c.
+
+le bénéfice reporté;
+
+d.
+
+le bénéfice de l’exercice en cours après déduction de la part prévisible des
+bénéfices distribués, dans la mesure où une revue succincte ou un contrôle
+conforme au CO14 des comptes intermédiaires ou annuels a fourni les garanties prévues;
+
+e.
+
+les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres et que l’audit prévu à l’art. 62
+LEFin ait confirmé qu’elles peuvent être prises en compte.
+
+2 Les sociétés de personnes et les entreprises individuelles peuvent imputer sur leurs
+fonds propres:
+
+a.
+
+les comptes de capital et les avoirs des associés indéfiniment responsables,
+pour autant que les conditions prévues à l’art. 27, al. 3, soient remplies;
+
+b.
+
+la commandite.
+
+3 En outre, les gestionnaires de fortune et les trustees peuvent imputer sur leurs
+
+fonds propres les prêts qui leur sont accordés, y compris les emprunts obligataires
+d’une durée minimale de cinq ans, s’il ressort d’une déclaration:
+
+14
+
+a.
+
+qu’en cas de liquidation, de faillite ou de procédure concordataire, ces prêts
+prendront rang après les créances de tous les autres créanciers, et
+
+b.
+
+que le gestionnaire de fortune ou le trustee s’est engagé à ne pas compenser
+les prêts par ses propres créances, ni à les garantir par ses propres valeurs patrimoniales.
+
+RS 220
+
+13
+
+954.11
+
+Établissements financiers
+
+4 La déclaration mentionnée à l’al. 3 est irrévocable. Elle doit être émise en la forme
+
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte et être
+déposée auprès de l’organisme de surveillance.
+Art. 30
+
+Déductions lors du calcul des fonds propres
+(art. 23 LEFin)
+
+Doivent être déduits lors du calcul des fonds propres:
+a.
+
+la perte reportée et la perte de l’exercice en cours;
+
+b.
+
+les correctifs de valeur et provisions nécessaires non couverts de l’exercice
+en cours;
+
+c.
+
+pour les prêts visés à l’art. 29, al. 3: 20 % de la valeur nominale initiale par
+an, pendant les cinq années précédant le remboursement;
+
+d.
+
+les valeurs immatérielles (y compris les frais de fondation et d’organisation,
+ainsi que le goodwill), à l’exception des logiciels;
+
+e.
+
+pour les sociétés anonymes et les sociétés en commandite par actions: les
+actions détenues par la société à ses risques et périls;
+
+f.
+
+pour les sociétés à responsabilité limitée: les parts sociales détenues par la
+société à ses risques et périls;
+
+g.
+
+la valeur comptable des participations.
+
+Art. 31
+
+Garanties
+(art. 22, al. 2, et 23 LEFin)
+
+1 Les garanties sont appropriées dès lors que les dispositions déterminantes relatives
+
+aux fonds propres sont respectées.
+2 Les assurances responsabilité civile professionnelle peuvent être imputées sur la
+
+moitié des fonds propres, pour autant qu’elles couvrent les risques du modèle
+d’affaires.
+3 La FINMA règle les modalités de l’assurance responsabilité civile professionnelle,
+
+en particulier la durée, le délai de résiliation, le montant de la couverture, les risques
+de responsabilité civile professionnelle à couvrir et les obligations de communication.
+Art. 32
+
+Établissement des comptes
+(art. 9, 22 et 23 LEFin)
+
+1 Les gestionnaires de fortune et les trustees sont soumis aux dispositions du CO15
+
+régissant l’établissement des comptes. L’art. 957, al. 2 et 3, CO ne s’applique pas.
+2 Si les gestionnaires de fortune et les trustees sont soumis à des prescriptions en
+
+matière d’établissement des comptes plus strictes prévues par une législation spéciale, celles-ci priment.
+15
+
+14
+
+RS 220
+
+Établissements financiers. O
+
+Art. 33
+
+954.11
+
+Documentation interne
+(art. 9 LEFin)
+
+La documentation interne des gestionnaires de fortune et des trustees doit permettre
+à la société d’audit, à l’organisme de surveillance et à la FINMA de se faire une
+image fiable de leur activité.
+
+Section 2
+
+Gestionnaires de fortune collective
+
+Art. 34
+
+Calcul des seuils
+(art. 24, al. 1 et 2, LEFin)
+
+1 Les seuils des placements collectifs de capitaux administrés par un gestionnaire de
+
+fortune collective au sens de l’art. 24, al. 2, let. a, LEFin se calculent selon les principes suivants:
+a.
+
+les valeurs patrimoniales administrées englobent l’ensemble des placements
+collectifs suisses et étrangers administrés par le même gestionnaire, que ce
+soit directement, par délégation ou par l’intermédiaire d’une société avec laquelle celui-ci est lié:
+1. dans le cadre d’une communauté de gestion,
+2. dans le cadre d’une communauté de contrôle, ou
+3. par une importante participation directe ou indirecte;
+
+b.
+
+la valeur des valeurs patrimoniales est calculée au moins sur une base trimestrielle et compte tenu d’un éventuel effet de levier;
+
+c.
+
+pour les placements collectifs constitués depuis plus de douze mois, le seuil
+peut être calculé sur la base de la valeur moyenne des valeurs patrimoniales
+des quatre derniers trimestres;
+
+d.
+
+la valeur des placements collectifs au sens de l’art. 20, al. 2, let. a, ch. 2,
+LEFin se calcule d’après les engagements de capital ou d’après la valeur
+nominale des placements collectifs concernés lorsqu’aucune négociation sur
+un marché réglementé ne vient valoriser les placements sous-jacents.
+
+2 Les seuils des valeurs patrimoniales administrées par un gestionnaire de fortune
+
+collective d’institutions de prévoyance au sens de l’art. 24, al. 2, let. b, LEFin se
+calculent selon les principes suivants:
+a.
+
+doivent être prises en compte les valeurs patrimoniales des institutions de
+prévoyance suivantes:
+1. institutions de prévoyance enregistrées et non enregistrées,
+2. fonds de bienfaisance patronaux,
+3. fondations de placement,
+4. fondations du pilier 3a,
+5. fondations de libre passage;
+
+b.
+
+si le seuil de 100 millions de francs est atteint, le gestionnaire calcule la valeur sur une base trimestrielle;
+15
+
+954.11
+c.
+
+Établissements financiers
+
+si le seuil de 20 % est atteint dans le domaine obligatoire, l’institution de
+prévoyance calcule la valeur annuellement; elle communique au gestionnaire
+la valeur calculée.
+
+3 Les seuils fixés à l’art. 24, al. 2, let. a et b, LEFin ne s’additionnent pas.
+4 La FINMA règle les modalités du calcul des seuils et de l’effet de levier visés aux
+
+al. 1 et 2.
+Art. 35
+
+Procédure en cas de dépassement des seuils
+(art. 24, al. 1 et 2, LEFin)
+
+1 S’il
+
+dépasse un des seuils fixés à l’art. 24, al. 2, LEFin, le gestionnaire doit
+l’annoncer à la FINMA dans les 10 jours.
+
+2 Il doit lui présenter une demande d’autorisation dans les 90 jours, conformément à
+
+l’art. 24, al. 1, LEFin, s’il ne procède pas dans ce délai à des modifications de son
+modèle d’affaires laissant supposer qu’un nouveau dépassement des seuils est improbable.
+3 Si des modifications au sens de l’al. 2 sont apportées au modèle d’affaires au cours
+
+de la procédure d’autorisation, celle-ci devient sans objet.
+Art. 36
+
+Autorisation en qualité de gestionnaire de fortune collective
+(art. 24, al. 3, LEFin)
+
+La FINMA délivre l’autorisation visée à l’art. 24, al. 3, LEFin au gestionnaire de
+fortune au sens de l’art. 24, al. 2, LEFin:
+a.
+
+si le gestionnaire de fortune a son siège en Suisse;
+
+b.
+
+s’il remplit les conditions d’autorisation ressortant de l’art. 24, al. 1, LEFin,
+et
+
+c.
+
+si le droit suisse ou le droit étranger applicable prévoit que la gestion de fortune collective ne peut être déléguée qu’à un gestionnaire de fortune collective soumis à surveillance.
+
+Art. 37
+
+Organisation
+(art. 9 LEFin)
+
+1 Les personnes autorisées à signer doivent signer à deux.
+2 Les gestionnaires de fortune collective doivent pouvoir être représentés par une
+
+personne domiciliée en Suisse. Cette personne doit être membre de l’organe responsable de la gestion ou de l’organe responsable de la haute direction, de la surveillance et du contrôle.
+3 L’organe responsable de la gestion doit se composer d’au moins deux personnes.
+4 Les gestionnaires de fortune collective doivent désigner un organe responsable de
+
+la haute direction, de la surveillance et du contrôle.
+5 La FINMA peut déroger à ces exigences si les circonstances le justifient; elle peut
+
+notamment accorder des dérogations à l’obligation visée à l’al. 4, si le genre et
+16
+
+Établissements financiers. O
+
+954.11
+
+l’étendue de l’activité l’exigent, notamment lorsque l’entreprise compte au plus dix
+postes à plein temps ou réalise un produit brut annuel inférieur à 5 millions de
+francs.
+Art. 38
+
+Organe responsable de la haute direction, de la surveillance et
+du contrôle
+(art. 9 LEFin)
+
+1 La majorité des membres de l’organe responsable de la haute direction, de la
+
+surveillance et du contrôle ne doivent pas faire partie de l’organe responsable de la
+gestion.
+2 Le président ne peut pas être simultanément président de l’organe responsable de
+
+la gestion.
+3 Au moins un tiers des membres doivent être indépendants des détenteurs d’une
+
+participation qualifiée dans un gestionnaire de fortune collective et dans les sociétés
+du même groupe. Sont exceptés les gestionnaires de fortune collective qui font partie
+d’un groupe financier soumis à la surveillance de la FINMA sur une base consolidée.
+4 La FINMA peut prévoir des dérogations à ces exigences si les circonstances le
+
+justifient.
+Art. 39
+
+Tâches
+(art. 26 LEFin)
+
+1 Par activités administratives au sens de l’art. 26, al. 3, LEFin qu’un gestionnaire de
+
+fortune collective peut exercer dans le cadre de ses tâches selon l’art. 26 LEFin, on
+entend notamment l’acceptation et la transmission d’ordres portant sur des instruments financiers au nom et pour le compte de clients. L’art. 35 LEFin est réservé.
+2 Un gestionnaire de fortune collective qui propose également la gestion de fortune
+
+individuelle conformément à l’art. 6, al. 4, en relation avec l’art. 17, al. 1, LEFin
+n’est pas autorisé à investir la fortune d’un client, même partiellement, dans des
+parts de placements collectifs gérés par lui, à moins que celui-ci lui ait donné son
+consentement général préalable.
+3 Si
+
+la fourniture de prestations de services supplémentaires accroît les risques
+auxquels les gestionnaires de fortune collective sont exposés, ces risques doivent
+être pris en considération dans le cadre de la surveillance (art. 61 et 63 LEFin).
+Art. 40
+
+Délégation de tâches
+(art. 14 et 27 LEFin)
+
+1 L’art. 24 LEFin est déterminant pour établir si l’autorisation requise par l’art. 14,
+
+al. 1, LEFin pour la délégation de décisions de placement a été accordée. Les gestionnaires de fortune collective étrangers doivent disposer d’une autorisation et être
+soumis à une surveillance au moins équivalentes.
+2 Lorsque le droit étranger prévoit une convention de coopération et d’échange de
+
+renseignements avec les autorités de surveillance étrangères, les décisions de place17
+
+954.11
+
+Établissements financiers
+
+ment ne peuvent être déléguées à des gestionnaires de fortune collective à l’étranger
+que si une telle convention a été conclue entre la FINMA et les autorités de surveillance étrangères concernées par ces décisions.
+Art. 41
+
+Gestion des risques et contrôle interne
+(art. 9 LEFin)
+
+1 Les gestionnaires de fortune collective doivent disposer d’une gestion des risques
+
+organisée de manière adéquate et d’un contrôle interne efficace, qui garantit notamment le respect des prescriptions légales et internes à l’entreprise (compliance).
+2 Ils fixent les principes de leur gestion des risques et déterminent leur tolérance aux
+
+risques.
+3 Ils opèrent une séparation à la fois fonctionnelle et hiérarchique entre leurs activi-
+
+tés de gestion des risques et de compliance et leurs activités opérationnelles, en
+particulier les activités liées aux décisions de placement (gestion de portefeuille).
+4 La responsabilité de définir, garantir et surveiller le système de contrôle interne
+
+(SCI) incombe à l’organe responsable de la haute direction, de la surveillance et du
+contrôle du gestionnaire de fortune collective. Cet organe détermine également la
+tolérance aux risques.
+5 L’organe responsable de la gestion applique les directives correspondantes de
+l’organe responsable de la haute direction, de la surveillance et du contrôle, élabore
+des instructions, des procédures et des processus appropriés et établit des comptes
+rendus périodiques pertinents à l’intention de l’organe responsable de la haute direction, de la surveillance et du contrôle.
+6 Les al. 4 et 5 ne sont pas applicables aux gestionnaires de fortune collective qui
+
+bénéficient d’une dérogation fondée sur l’art. 37, al. 5.
+7 S’il existe un organe responsable de la haute direction, de la surveillance et du
+
+contrôle au sens de l’art. 37, al. 4, la FINMA peut exiger en outre, si le genre et
+l’étendue de l’activité l’exigent, la mise en place d’une révision interne indépendante de la direction.
+8 La FINMA peut déroger à ces exigences si les circonstances le justifient.
+9 Elle règle les modalités.
+
+Art. 42
+
+Capital minimal
+(art. 28, al. 1 et 3, LEFin)
+
+1 Le
+
+capital minimal des gestionnaires de fortune collective doit s’élever à
+200 000 francs au moins et être entièrement libéré. Il doit être maintenu en permanence.
+
+2 Le capital minimal doit être apporté, pour les sociétés anonymes et les sociétés en
+commandite par actions, par le capital-actions et le capital-participation et, pour les
+sociétés à responsabilité limitée, par le capital social.
+3 Pour les sociétés de personnes, le capital minimal doit être apporté par:
+
+a.
+18
+
+les comptes de capital;
+
+Établissements financiers. O
+
+b.
+
+la commandite;
+
+c.
+
+les avoirs des associés indéfiniment responsables.
+
+954.11
+
+4 Les comptes de capital et les avoirs des associés indéfiniment responsables ne
+
+peuvent être imputés sur le capital minimal que s’il ressort d’une déclaration:
+a.
+
+qu’en cas de liquidation, de faillite ou de procédure concordataire, ils prendront rang après les créances de tous les autres créanciers, et
+
+b.
+
+que le gestionnaire de fortune collective s’est engagé:
+1. à ne pas les compenser par ses propres créances, ni à les garantir par ses
+propres valeurs patrimoniales,
+2. à ne pas réduire les éléments de capital visés à l’al. 3, let. a et c, audessous du capital minimal sans l’accord préalable de la société d’audit.
+
+5 La déclaration mentionnée à l’al. 4 est irrévocable. Elle doit être émise en la forme
+
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte et être
+déposée auprès de la société d’audit.
+6 Si un gestionnaire de fortune collective assure la gestion de fonds au sens de
+
+l’art. 26, al. 2, LEFin pour des placements collectifs étrangers, la FINMA peut
+exiger un capital minimal plus élevé.
+Art. 43
+
+Garanties
+(art. 28, al. 2 et 3, LEFin)
+
+1 La FINMA peut autoriser les sociétés de personnes à fournir, au lieu du capital
+
+minimal, une garantie sous la forme d’une garantie bancaire ou d’un versement en
+espèces sur un compte bancaire bloqué, correspondant au capital minimal fixé à
+l’art. 42.
+2 Elle peut fixer un autre montant minimal si les circonstances le justifient.
+
+Art. 44
+
+Montant des fonds propres
+(art. 29 LEFin)
+
+1 Les fonds propres prescrits à l’art. 29 LEFin doivent être maintenus en permanence
+
+et s’élever constamment à au moins un quart des frais fixes des derniers comptes
+annuels, mais à 20 millions de francs au plus, y compris les fonds propres au sens de
+l’al. 2.
+2 Les gestionnaires de fortune collective doivent:
+
+a.
+
+détenir des fonds propres s’élevant à 0,01 % de la fortune collective totale
+qu’ils gèrent, ou
+
+b.
+
+souscrire une assurance responsabilité civile professionnelle.
+
+3 La FINMA règle les modalités de l’assurance responsabilité civile professionnelle,
+
+en particulier la durée, le délai de résiliation, le montant de la couverture, les risques
+de responsabilité civile professionnelle à couvrir et les obligations de communication.
+4 Sont considérés comme des frais fixes au sens de l’al. 1:
+
+19
+
+954.11
+
+Établissements financiers
+
+a.
+
+les charges de personnel;
+
+b.
+
+les charges d’exploitation;
+
+c.
+
+les amortissements de l’actif immobilisé;
+
+d.
+
+les charges dues aux correctifs de valeur, aux provisions et aux pertes.
+
+5 La
+
+part des charges de personnel qui dépend exclusivement du résultat de
+l’exploitation ou qui ne peut faire l’objet d’aucune prétention est déduite des charges
+de personnel.
+
+6 La FINMA peut accorder des assouplissements si les circonstances le justifient.
+
+Art. 45
+
+Fonds propres pris en compte
+(art. 29 LEFin)
+
+1 Les personnes morales peuvent imputer sur leurs fonds propres:
+
+a.
+
+le capital-actions et le capital-participation libérés pour les sociétés anonymes et les sociétés en commandite par actions et le capital social pour les
+sociétés à responsabilité limitée;
+
+b.
+
+les réserves légales et autres réserves;
+
+c.
+
+le bénéfice reporté;
+
+d.
+
+le bénéfice de l’exercice en cours après déduction de la part prévisible des
+bénéfices distribués, dans la mesure où une revue succincte ou un contrôle
+conforme au CO16 des comptes intermédiaires ou annuels a fourni les garanties prévues;
+
+e.
+
+les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres et que l’audit prévu à
+l’art. 63 LEFin ait confirmé qu’elles peuvent être prises en compte.
+
+2 Les sociétés de personnes peuvent imputer sur leurs fonds propres:
+
+a.
+
+les comptes de capital et les avoirs des associés indéfiniment responsables,
+pour autant que les conditions prévues à l’art. 42, al. 4, soient remplies;
+
+b.
+
+la commandite.
+
+3 En outre, les gestionnaires de fortune collective peuvent imputer sur leurs fonds
+
+propres les prêts qui leur sont accordés, y compris les emprunts obligataires d’une
+durée minimale de cinq ans, s’il ressort d’une déclaration:
+a.
+
+qu’en cas de liquidation, de faillite ou de procédure concordataire, ces prêts
+prendront rang après les créances de tous les autres créanciers, et
+
+b.
+
+qu’ils se sont engagés à ne pas compenser les prêts par leurs propres
+créances, ni à les garantir par leurs propres valeurs patrimoniales.
+
+4 La déclaration mentionnée à l’al. 3 est irrévocable. Elle doit être émise en la forme
+
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte et être
+déposée auprès de la société d’audit.
+16
+
+20
+
+RS 220
+
+Établissements financiers. O
+
+954.11
+
+5 Les fonds propres visés aux al. 1 et 2 doivent constituer au moins 50 % de la
+
+totalité des fonds propres exigibles.
+Art. 46
+
+Déductions lors du calcul des fonds propres
+(art. 29 LEFin)
+
+Doivent être déduits lors du calcul des fonds propres:
+a.
+
+la perte reportée et la perte de l’exercice en cours;
+
+b.
+
+les correctifs de valeur et provisions nécessaires non couverts de l’exercice
+en cours;
+
+c.
+
+pour les prêts visés à l’art. 45, al. 3: 20 % de la valeur nominale initiale par
+an, pendant les cinq années précédant le remboursement;
+
+d.
+
+les valeurs immatérielles (y compris les frais de fondation et d’organisation,
+ainsi que le goodwill), à l’exception des logiciels;
+
+e.
+
+pour les sociétés anonymes et les sociétés en commandite par actions: les
+actions détenues par la société à ses risques et périls;
+
+f.
+
+pour les sociétés à responsabilité limitée: les parts sociales détenues par la
+société à ses risques et périls;
+
+g.
+
+la valeur comptable des participations.
+
+Art. 47
+
+Établissement des comptes et rapport de gestion
+(art. 9, 28 et 29 LEFin)
+
+1 Les
+
+gestionnaires de fortune collective sont soumis aux dispositions du CO17
+régissant l’établissement des comptes. S’ils sont également soumis à des prescriptions en matière d’établissement des comptes plus strictes prévues par une législation spéciale, celles-ci priment.
+
+2 Le gestionnaire de fortune collective remet son rapport de gestion et le rapport
+
+détaillé destiné à l’organe responsable de la haute direction, de la surveillance et du
+contrôle à la FINMA dans les 30 jours qui suivent leur approbation par l’organe
+responsable de la gestion. Il joint au rapport de gestion un état des fonds propres
+nécessaires et de ceux disponibles à la date de clôture du bilan.
+3 L’al. 2 n’est pas applicable aux gestionnaires de fortune collective qui bénéficient
+
+d’une dérogation fondée sur l’art. 37, al. 5.
+Art. 48
+
+Documentation interne
+(art. 9 LEFin)
+
+La documentation interne des gestionnaires de fortune collective doit permettre à la
+société d’audit et à la FINMA de se faire une image fiable de leur activité.
+
+17
+
+RS 220
+
+21
+
+954.11
+
+Établissements financiers
+
+Section 3
+
+Directions de fonds
+
+Art. 49
+
+Gestion indépendante de fonds de placement
+(art. 32 LEFin)
+
+1 Gérer des fonds de placement de façon indépendante et en son propre nom pour le
+
+compte d’investisseurs consiste en particulier:
+a.
+
+à décider de l’émission de parts, des placements et de leur évaluation;
+
+b.
+
+à calculer la valeur nette d’inventaire;
+
+c.
+
+à fixer les prix d’émission et de rachat des parts ainsi que la distribution des
+bénéfices;
+
+d.
+
+à exercer tous les droits relevant du fonds de placement.
+
+2 Les établissements financiers qui s’occupent exclusivement de l’administration
+
+d’une société d’investissement à capital variable (SICAV) à gestion externe au sens
+de la LPCC18 exercent une activité de gestion de fonds de placement et sont soumis
+à autorisation en tant que direction de fonds, conformément à l’art. 5, al. 1, en relation avec l’art. 32 LEFin.
+Art. 50
+
+Administration principale en Suisse
+(art. 33, al. 1, LEFin)
+
+L’administration principale de la direction de fonds est établie en Suisse lorsque les
+conditions suivantes sont remplies:
+
+18
+19
+
+22
+
+a.
+
+les tâches intransmissibles et inaliénables du conseil d’administration visées
+à l’art. 716a CO19 sont exécutées en Suisse;
+
+b.
+
+au moins les tâches suivantes, accomplies pour chaque fonds de placement
+qu’elle gère, sont exécutées en Suisse:
+1. décision de l’émission de parts,
+2. décision de la politique de placement et de l’évaluation des placements,
+3. évaluation des placements,
+4. fixation des prix d’émission et de rachat,
+5. fixation de la distribution des bénéfices,
+6. détermination du contenu du prospectus, de la feuille d’information de
+base, des rapports annuels et semestriels et de toutes les autres publications destinées aux investisseurs,
+7. établissement de la comptabilité.
+
+RS 951.31
+RS 220
+
+Établissements financiers. O
+
+Art. 51
+
+954.11
+
+Organisation
+(art. 9 et 33 LEFin)
+
+1 Les directions de fonds disposent en règle générale d’au moins trois postes à plein
+
+temps avec droit de signature.
+2 Les personnes autorisées à signer doivent signer à deux.
+3 L’organe responsable de la gestion se compose d’au moins deux personnes.
+4 Les directions de fonds doivent se doter d’un organe particulier chargé de la haute
+
+direction, de la surveillance et du contrôle.
+5 La FINMA peut décider d’assouplir ou de renforcer ces exigences si les circons-
+
+tances le justifient.
+Art. 52
+
+Organe responsable de la haute direction, de la surveillance et
+du contrôle
+(art. 9 et 33 LEFin)
+
+1 L’organe responsable de la haute direction, de la surveillance et du contrôle se
+
+compose d’au moins trois membres.
+2 La majorité des membres de cet organe ne doivent pas faire partie de l’organe
+
+responsable de la gestion.
+3 Le président ne doit pas être simultanément président de l’organe responsable de la
+
+gestion.
+4 Au moins un tiers des membres doivent être indépendants des détenteurs d’une
+
+participation qualifiée dans une direction de fonds et dans les sociétés du même
+groupe. Sont exceptées les directions de fonds qui font partie d’un groupe financier
+soumis à la surveillance de la FINMA sur une base consolidée.
+5 La FINMA peut décider d’assouplir ou de renforcer ces exigences si les circons-
+
+tances le justifient.
+Art. 53
+
+Indépendance
+(art. 33, al. 3, LEFin)
+
+1 Un membre de l’organe responsable de la haute direction, de la surveillance et du
+
+contrôle de la direction de fonds peut faire simultanément partie de celui de la
+banque dépositaire.
+2 Un membre de l’organe responsable de la gestion de la direction de fonds ne peut
+
+pas faire simultanément partie de celui de la banque dépositaire.
+3 La majorité des membres de l’organe responsable de la haute direction, de la
+
+surveillance et du contrôle de la direction de fonds doivent être indépendants des
+personnes assumant les tâches visées à l’art. 73 LPCC20 au sein de la banque dépositaire. Les personnes assumant les tâches visées à l’art. 73 LPCC au niveau de la
+direction de la banque dépositaire ne sont pas considérées comme indépendantes.
+
+20
+
+RS 951.31
+
+23
+
+954.11
+
+Établissements financiers
+
+4 Les personnes autorisées à signer pour la direction de fonds ne doivent pas être
+
+simultanément responsables des tâches visées à l’art. 73 LPCC auprès de la banque
+dépositaire.
+Art. 54
+
+Gestion de fonds de placement
+(art. 33, al. 4, LEFin)
+
+1 Outre les tâches prescrites aux art. 32 et 33, al. 4, LEFin et à l’art. 49, les activités
+
+relevant de la gestion de fonds de placement incluent notamment:
+a.
+
+la représentation de placements collectifs étrangers;
+
+b.
+
+l’acquisition de participations dans des sociétés dont le but principal est
+d’exercer des activités relevant de la gestion de placements collectifs;
+
+c.
+
+la gestion des comptes de parts.
+
+2 La direction de fonds n’est autorisée à exercer ces activités et à fournir les presta-
+
+tions visées à l’art. 34 LEFin que si ses statuts le prévoient.
+3 L’art. 26, al. 2, LEFin s’applique par analogie à la gestion de placements collectifs
+
+étrangers.
+Art. 55
+
+Tâches
+(art. 34 LEFin)
+
+1 Les directions de fonds maintiennent une séparation permanente entre leur propre
+
+patrimoine et le patrimoine géré.
+2 Elles s’assurent que l’évaluation des placements, la gestion de portefeuille, la
+
+négociation et le règlement sont séparés sur les plans à la fois de la fonction et du
+personnel.
+3 Une direction de fonds qui propose également la gestion de fortune individuelle
+
+conformément à l’art. 6, al. 3, en relation avec l’art. 17, al. 1, LEFin n’est pas autorisée à investir la fortune d’un client, même partiellement, dans des parts de placements collectifs gérés par elle, à moins que celui-ci lui ait donné son consentement
+général préalable.
+4 La FINMA peut accorder des dérogations ou ordonner la séparation d’autres fonc-
+
+tions si les circonstances le justifient.
+Art. 56
+
+Délégation de tâches
+(art. 14 et 35 LEFin)
+
+1 L’art. 24 LEFin est déterminant pour établir si l’autorisation requise par l’art. 14,
+
+al. 1, LEFin pour la délégation de décisions de placement a été accordée. Les gestionnaires de fortune collective étrangers doivent disposer d’une autorisation et être
+soumis à une surveillance au moins équivalentes.
+2 Lorsque le droit étranger prévoit une convention de coopération et d’échange de
+
+renseignements avec les autorités de surveillance étrangères, les décisions de placement ne peuvent être déléguées à des gestionnaires de fortune collective à l’étranger
+
+24
+
+Établissements financiers. O
+
+954.11
+
+que si une telle convention a été conclue entre la FINMA et les autorités de surveillance étrangères concernées par ces décisions.
+Art. 57
+
+Gestion des risques et contrôle interne
+(art. 9 LEFin)
+
+1 Les directions de fonds doivent disposer d’une gestion des risques organisée de
+
+manière adéquate et d’un contrôle interne efficace, qui garantit notamment la compliance.
+2 Elles fixent les principes de leur gestion des risques et déterminent leur tolérance
+
+aux risques.
+3 Elles opèrent une séparation à la fois fonctionnelle et hiérarchique entre leurs
+
+activités de gestion des risques et de compliance et leurs activités opérationnelles, en
+particulier les activités liées à la gestion de portefeuille.
+4 La définition, la mise en place et la surveillance du SCI incombent à l’organe
+
+responsable de la haute direction, de la surveillance et du contrôle de la direction de
+fonds. Cet organe détermine également la tolérance aux risques.
+5 L’organe responsable de la gestion applique les directives correspondantes de
+l’organe responsable de la haute direction, de la surveillance et du contrôle, élabore
+des instructions, des procédures et des processus appropriés et établit des comptes
+rendus périodiques pertinents à l’intention de l’organe responsable de la haute direction, de la surveillance et du contrôle.
+6 Selon le genre et l’étendue de l’activité, la FINMA peut exiger la mise en place
+
+d’une révision interne indépendante de la direction.
+7 Elle peut prévoir des dérogations à ces exigences si les circonstances le justifient.
+8 Elle règle les modalités.
+
+Art. 58
+
+Capital minimal
+(art. 36 LEFin)
+
+Le capital minimal des directions de fonds doit s’élever à 1 million de francs au
+moins et être entièrement libéré. Il doit être maintenu en permanence.
+Art. 59
+
+Montant des fonds propres
+(art. 37 LEFin)
+
+1 Les fonds propres prescrits à l’art. 37 LEFin doivent être maintenus en perma-
+
+nence. Ils s’élèvent à 20 millions de francs au plus, y compris les fonds propres visés
+à l’al. 5.
+2 Ils sont calculés en pourcentage de la fortune totale des placements collectifs gérés
+
+par la direction de fonds, comme suit:
+a.
+
+1 % des premiers 50 millions de francs;
+
+b.
+
+¾ % de la partie dépassant 50, mais n’excédant pas 100 millions de francs;
+
+c.
+
+½ % de la partie dépassant 100, mais n’excédant pas 150 millions de francs;
+25
+
+954.11
+
+Établissements financiers
+
+d.
+
+¼ % de la partie dépassant 150, mais n’excédant pas 250 millions de francs;
+
+e.
+
+⅛ % de la partie excédant 250 millions de francs.
+
+3 Si la direction de fonds fournit d’autres prestations au sens de l’art. 34 LEFin, les
+
+risques opérationnels liés à ces activités doivent être pris en compte selon l’approche
+de l’indicateur de base, conformément à l’art. 92 de l’ordonnance du 1er juin 2012
+sur les fonds propres (OFR)21.
+4 Si la direction de fonds est chargée d’administrer la fortune et de gérer le porte-
+
+feuille d’une SICAV, le calcul des fonds propres au sens de l’al. 2 doit tenir compte
+de la fortune totale de la SICAV.
+5 Si la direction de fonds est chargée uniquement d’administrer une SICAV, elle doit
+
+détenir des fonds propres supplémentaires s’élevant à 0,01 % de la fortune totale de
+la SICAV.
+Art. 60
+
+Fonds propres pris en compte
+(art. 37 LEFin)
+
+1 Les directions de fonds peuvent imputer sur leurs fonds propres:
+
+a.
+
+le capital-actions et le capital-participation libérés;
+
+b.
+
+les réserves légales et autres réserves;
+
+c.
+
+le bénéfice reporté;
+
+d.
+
+le bénéfice de l’exercice en cours après déduction de la part prévisible des
+bénéfices distribués, dans la mesure où une revue succincte des comptes intermédiaires comprenant un compte de résultat complet a été réalisée;
+
+e.
+
+les réserves latentes, à condition qu’elles soient attribuées à un compte spécial et reconnaissables comme fonds propres et que l’audit prévu à l’art. 63
+LEFin ait confirmé qu’elles peuvent être prises en compte.
+
+2 Les directions de fonds peuvent également imputer sur leurs fonds propres les prêts
+
+qui leur sont accordés, y compris les emprunts obligataires d’une durée minimale de
+cinq ans, s’il ressort d’une déclaration:
+a.
+
+qu’en cas de liquidation, de faillite ou de procédure concordataire, ces prêts
+prendront rang après les créances de tous les autres créanciers, et
+
+b.
+
+que la direction de fonds s’est engagée à ne pas compenser les prêts par ses
+propres créances, ni à les garantir par ses propres valeurs patrimoniales.
+
+3 La déclaration mentionnée à l’al. 2 est irrévocable. Elle doit être émise en la forme
+
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte et être
+déposée auprès de la société d’audit.
+4 Les fonds propres visés à l’al. 1 doivent constituer au moins 50 % de la totalité des
+
+fonds propres exigibles.
+
+21
+
+26
+
+RS 952.03
+
+Établissements financiers. O
+
+Art. 61
+
+954.11
+
+Déductions lors du calcul des fonds propres
+(art. 37 LEFin)
+
+Doivent être déduits lors du calcul des fonds propres:
+a.
+
+la perte reportée et la perte de l’exercice en cours;
+
+b.
+
+les correctifs de valeur et provisions nécessaires non couverts de l’exercice
+en cours;
+
+c.
+
+pour les prêts visés à l’art. 60, al. 2: 20 % de la valeur nominale initiale par
+an, pendant les cinq années précédant le remboursement;
+
+d.
+
+les valeurs immatérielles, y compris les frais de fondation et d’organisation,
+ainsi que le goodwill, à l’exception des logiciels;
+
+e.
+
+les propres actions de la direction de fonds, qu’elle détient à ses risques et
+périls;
+
+f.
+
+la valeur comptable des participations.
+
+Art. 62
+
+Établissement des comptes et rapport de gestion
+(art. 9, 33, 36 et 37 LEFin)
+
+1 Les
+
+directions de fonds sont soumises aux dispositions du CO22 régissant
+l’établissement des comptes. Si elles sont également soumises à des prescriptions en
+matière d’établissement des comptes plus strictes prévues par une législation spéciale, celles-ci priment.
+
+2 La direction de fonds remet son rapport de gestion et le rapport détaillé destiné à
+
+l’organe responsable de la haute direction, de la surveillance et du contrôle à la
+FINMA dans les 30 jours qui suivent leur approbation par l’organe responsable de la
+gestion. Elle joint au rapport de gestion un état des fonds propres nécessaires et de
+ceux disponibles à la date de clôture du bilan.
+Art. 63
+
+Documentation interne
+(art. 9 et 33 LEFin)
+
+La documentation interne des directions de fonds doit permettre à la société d’audit
+et à la FINMA de se faire une image fiable de leur activité.
+Art. 64
+
+Changement de direction de fonds
+(art. 39 LEFin)
+
+Les art. 27 LPCC23 et 41 de l’ordonnance du 22 novembre 2006 sur les placements
+collectifs24 s’appliquent par analogie au changement de direction de fonds.
+
+22
+23
+24
+
+RS 220
+RS 951.31
+RS 951.311
+
+27
+
+954.11
+
+Établissements financiers
 
 Section 4
 
-Obligations de tenir un journal et de déclarer42
+Maisons de titres
 
-Art. 3043
+Art. 65
 
-Obligation de tenir un journal
-(art. 15, al. 1, LBVM)
+Exercice d’une activité à titre professionnel
+(art. 3 et 41 LEFin)
 
-1 Le négociant en valeurs mobilières enregistre tous les ordres placé auprès de lui et
+1 Les maisons de titres au sens de l’art. 41, let. a, LEFin exercent leur activité à titre
 
-les opérations effectuées sur valeurs mobilières.
+professionnel lorsqu’elles gèrent des comptes ou conservent des valeurs mobilières
+directement ou indirectement pour plus de 20 clients.
+2 Ne sont pas considérés comme des clients au sens de l’art. 41, let. a, LEFin:
+
+a.
+
+les banques et les maisons de titres suisses et étrangères ou les autres entreprises faisant l’objet d’une surveillance étatique;
+
+b.
+
+les actionnaires ou les associés qui détiennent une participation qualifiée et
+les personnes qui ont des liens économiques ou familiaux avec eux;
+
+c.
+
+les investisseurs institutionnels dont la trésorerie est gérée à titre professionnel.
+
+3 L’activité exercée pour des institutions ou des personnes visées à l’art. 2, al. 2,
+
+let. a, b, d et e, LEFin n’est pas prise en considération lors de l’évaluation visant à
+déterminer s’il y a exercice à titre professionnel.
+4 Il peut y avoir mise en péril du bon fonctionnement du marché financier selon
+
+l’art. 41, let. b, ch. 1, LEFin lorsque la négociation de valeurs mobilières porte sur
+un volume total excédant 5 milliards de francs par année civile en Suisse.
+5 Quiconque est admis comme participant direct à une plate-forme de négociation
+opère en tant que membre d’une plate-forme de négociation au sens de l’art. 41,
+let. b, ch. 2, LEFin.
+6 Une maison de titres propose au public un cours au sens de l’art. 41, let. c, LEFin
+
+lorsque celui-ci fait partie, selon l’art. 3, let. g et h, LSFin25, d’une offre qui
+s’adresse au public. Les offres qui s’adressent à des institutions ou des personnes
+visées aux al. 2 et 3 ne sont pas considérées comme des offres au public.
+7 Les directions de fonds ne sont pas considérées comme des maisons de titres.
+
+Art. 66
+
+Organisation
+(art. 9 LEFin)
+
+1 Les maisons de titres doivent pouvoir être représentées par une personne domici-
+
+liée en Suisse. Cette personne doit être membre de l’organe responsable de la gestion ou de l’organe responsable de la haute direction, de la surveillance et du contrôle.
+2 L’organe responsable de la gestion se compose d’au moins deux personnes.
+3 Les négociants agissant pour le compte de clients et les teneurs de marché au sens
+
+de l’art. 41, let. a et c, LEFin doivent se doter d’un organe particulier chargé de la
+haute direction, de la surveillance et du contrôle. Les membres de celui-ci ne peuvent pas faire partie de l’organe responsable de la gestion.
+25
+
+28
+
+RS 950.1
+
+Établissements financiers. O
+
+954.11
+
+4 La FINMA peut décider d’assouplir ou de renforcer ces exigences si les circons-
+
+tances le justifient.
+Art. 67
+
+Tâches
+(art. 44 LEFin)
+
+1 Dans le cadre de leurs tâches selon l’art. 44 LEFin, les maisons de titres veillent
+
+sur le plan interne à une séparation efficace entre les fonctions de négociation, de
+gestion de fortune et de règlement. La FINMA peut accorder des dérogations ou
+ordonner la séparation d’autres fonctions si les circonstances le justifient.
+2 Chez les négociants agissant pour le compte de clients et les teneurs de marché au
+
+sens de l’art. 41, let. a et c, LEFin qui n’exercent pas leur activité principalement
+dans le domaine financier, la négociation de valeurs mobilières doit être juridiquement autonome.
+3 Pour le reste, l’art. 14 s’applique.
+
+Art. 68
+
+Gestion des risques et contrôle interne
+(art. 9 LEFin)
+
+1 Les maisons de titres doivent disposer d’une gestion des risques organisée de
+
+manière adéquate et d’un contrôle interne efficace, qui garantit notamment la compliance.
+2 Elles fixent les principes de leur gestion des risques et déterminent leur tolérance
+
+aux risques.
+3 Elles opèrent une séparation à la fois fonctionnelle et hiérarchique entre leurs
+
+activités de gestion des risques et de compliance et leurs activités opérationnelles, en
+particulier les activités de négociation.
+4 Les négociants agissant pour le compte de clients et les teneurs de marché au sens
+
+de l’art. 41, let. a et c, LEFin mettent en place une révision interne indépendante de
+la direction. La révision interne doit disposer de ressources suffisantes et de droits
+d’examen illimités.
+5 La FINMA peut décider d’assouplir ou de renforcer ces exigences si les circons-
+
+tances le justifient.
+Art. 69
+
+Capital minimal et garanties
+(art. 45 LEFin)
+
+1 Le capital minimal des maisons de titres doit s’élever à 1,5 million de francs au
+
+moins et être entièrement libéré. Il doit être maintenu en permanence.
+2 En cas de fondation par apports en nature, la valeur des actifs apportés et le mon-
+
+tant des passifs repris doivent être vérifiés par une société d’audit agréée. Il en va de
+même en cas de transformation d’une entreprise existante en maison de titres.
+3 Pour les maisons de titres ayant la forme d’une société de personnes, le capital
+
+comprend:
+a.
+
+les comptes de capital, et
+29
+
+954.11
+b.
+
+Établissements financiers
+
+les avoirs des associés indéfiniment responsables.
+
+4 Les avoirs visés à l’al. 3 ne peuvent être imputés sur le capital minimal que s’il
+
+ressort d’une déclaration:
+a.
+
+qu’en cas de liquidation, de faillite ou de procédure concordataire, ils prendront rang après les créances de tous les autres créanciers, et
+
+b.
+
+que la maison de titres s’est engagée:
+1. à ne pas les compenser par ses propres créances, ni à les garantir par ses
+propres valeurs patrimoniales,
+2. à ne pas réduire les éléments de capital au-dessous du capital minimal
+sans l’accord préalable de la société d’audit.
+
+5 La déclaration mentionnée à l’al. 4 est irrévocable. Elle doit être émise en la forme
+
+écrite ou sous toute autre forme permettant d’en établir la preuve par un texte et être
+déposée auprès de la société d’audit.
+6 La FINMA peut autoriser les maisons de titres ayant la forme d’une société de
+
+personnes à fournir, au lieu du capital minimal au sens des al. 3 et 4, une garantie
+s’élevant à 1,5 million de francs au moins, par exemple sous la forme d’une garantie
+bancaire ou d’un versement en espèces sur un compte bancaire bloqué.
+7 La FINMA peut fixer un capital minimal plus élevé si les circonstances le justi-
+
+fient.
+Art. 70
+
+Fonds propres et répartition des risques
+(art. 46 LEFin)
+
+1 Les
+
+maisons de titres qui ne gèrent pas elles-mêmes de comptes au sens de
+l’art. 44, al. 1, let. a, LEFin doivent détenir en permanence des fonds propres
+s’élevant à au moins un quart des frais fixes des derniers comptes annuels, mais à
+20 millions de francs au plus.
+
+2 Sont considérés comme des frais fixes:
+
+a.
+
+les charges de personnel;
+
+b.
+
+les charges d’exploitation;
+
+c.
+
+les amortissements de l’actif immobilisé;
+
+d.
+
+les charges dues aux correctifs de valeur, aux provisions et aux pertes.
+
+3 La
+
+part des charges de personnel qui dépend exclusivement du résultat de
+l’exploitation ou qui ne peut faire l’objet d’aucune prétention doit être déduite des
+charges de personnel.
+
+4 Les maisons de titres qui gèrent elles-mêmes des comptes au sens de l’art. 44, al. 1,
+
+let. a, LEFin doivent respecter les dispositions de l’OFR26.
+
+26
+
+30
+
+RS 952.03
+
+Établissements financiers. O
+
+Art. 71
+
+954.11
+
+Liquidités
+(art. 46 LEFin)
+
+1 Les
+
+maisons de titres qui ne gèrent pas elles-mêmes de comptes au sens de
+l’art. 44, al. 1, let. a, LEFin doivent placer leurs fonds de manière à ce que leur
+niveau de liquidités soit à tout moment suffisant.
+
+2 Les maisons de titres qui gèrent elles-mêmes des comptes au sens de l’art. 44, al. 1,
+
+let. a, LEFin doivent respecter les dispositions de l’ordonnance du 30 novembre
+2012 sur les liquidités27.
+Art. 72
+
+Établissement des comptes
+(art. 45 à 48 LEFin)
+
+Les dispositions relatives à l’établissement des comptes de l’ordonnance du 30 avril
+2014 sur les banques28 s’appliquent par analogie.
+Art. 73
+
+Documentation interne
+(art. 9 LEFin)
+
+La documentation interne des maisons de titres doit permettre à la société d’audit et
+à la FINMA de se faire une image fiable de leur activité.
+Art. 74
+
+Obligation d’enregistrer
+(art. 50 LEFin)
+
+1 La maison de titres enregistre tous les ordres placés auprès d’elle et toutes les
+
+opérations sur valeurs mobilières qu’elle effectue.
 2 L’obligation d’enregistrer s’applique également aux ordres et aux opérations sur
 
 dérivés découlant de valeurs mobilières admises à la négociation sur une plate-forme
 de négociation.
-3 L’obligation d’enregistrer s’applique tant aux opérations effectuées pour compte
+3 Elle s’applique tant aux opérations effectuées pour compte propre qu’à celles
 
-propre qu’à celles effectuées pour le compte de clients.
+effectuées pour le compte de clients.
 4 La FINMA détermine quelles sont les informations nécessaires et sous quelle
 
 forme elles doivent être enregistrées.
-Art. 3144
+Art. 75
 
 Obligation de déclarer
-(art. 15, al. 2 à 4, LBVM)
+(art. 51 LEFin)
 
-1 Le négociant en valeurs mobilières déclare toutes les opérations effectuées sur des
+1 La maison de titres déclare toutes les opérations qu’elle effectue sur des valeurs
 
-valeurs mobilières admises à la négociation sur une plate-forme de négociation.
-Doivent notamment être déclarés:
+mobilières admises à la négociation sur une plate-forme de négociation. Doivent
+notamment être déclarés:
+
+27
+28
+
 a.
 
 la désignation et le nombre de valeurs mobilières achetées ou vendues;
@@ -792,526 +2348,596 @@ le volume, la date et l’heure de la conclusion de l’opération;
 
 c.
 
-le cours, et
+le cours;
+RS 952.06
+RS 952.02
 
+31
+
+954.11
 d.
+
+Établissements financiers
 
 les informations permettant d’identifier l’ayant droit économique.
 
 2 L’obligation de déclarer s’applique également aux opérations sur dérivés découlant
 
 de valeurs mobilières admises à la négociation sur une plate-forme de négociation.
-3 L’obligation de déclarer s’applique tant aux opérations effectuées pour compte
+3 Elle s’applique tant aux opérations effectuées pour compte propre qu’à celles
 
-propre qu’à celles effectuées pour le compte de clients.
+effectuées pour le compte de clients.
 4 Ne doivent pas être déclarées les opérations effectuées à l’étranger énumérées
 
 ci-après:
 a.
 
-42
-43
-44
-
-les opérations sur valeurs mobilières admises à la négociation sur une plateforme de négociation en Suisse de même que les dérivés qui en découlent,
-pour autant que les faits soumis à déclaration soient communiqués régulièrement à la plate-forme de négociation en vertu d’un accord selon l’art. 32,
-al. 3, LIMF ou dans le cadre d’un échange d’informations entre la FINMA et
-l’autorité de surveillance étrangère compétente, dès lors:
-
-Introduit par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-
-11
-
-954.11
-
-Bourses et commerce des valeurs mobilières
-
-1.
-2.
-
-b.
-
-qu’elles sont conclues par la succursale d’un négociant en valeurs
-mobilières suisses ou par un participant étranger admis, et
-que la succursale ou le participant étranger sont autorisés par l’autorité
+les opérations sur valeurs mobilières admises à la négociation sur une plateforme de négociation en Suisse ainsi que les dérivés qui en découlent, pour
+autant que les faits soumis à déclaration soient communiqués régulièrement
+à la plate-forme de négociation en vertu d’un accord conforme à l’art. 32,
+al. 3, LIMF29 ou dans le cadre d’un échange de renseignements entre la
+FINMA et l’autorité de surveillance étrangère compétente, dès lors:
+1. qu’elles sont conclues par la succursale d’une maison de titres suisse ou
+par un participant étranger agréé, et
+2. que la succursale ou le participant étranger sont autorisés par l’autorité
 de surveillance étrangère compétente à pratiquer la négociation ou sont
 soumis à l’obligation de déclarer dans le pays concerné ou dans leur
 propre pays;
 
+b.
+
 les opérations sur valeurs mobilières étrangères admises à la négociation sur
-une plate-forme de négociation en Suisse de même que les dérivés qui en
+une plate-forme de négociation en Suisse de même que sur les dérivés qui en
 découlent, qui sont effectuées sur une plate-forme de négociation étrangère
 reconnue.
 
 5 La déclaration des informations peut être déléguée à des tiers.
 
-Art. 32 à 3745
-
-Chapitre 4
-Section 1
-
-Négociants étrangers
-Dispositions générales
-
-Art. 38
-
-Négociants étrangers
-(art. 10, al. 3 et 4, LBVM)
-
-1 On entend par négociant étranger toute entreprise organisée selon le droit étranger,
-
-qui:
-a.
-
-dispose, à l’étranger, de l’autorisation d’exercer l’activité de négociant;
-
-b.
-
-fait figurer le terme de «négociant en valeurs mobilières» ou un terme ayant
-une signification semblable dans sa raison sociale, dans la désignation de
-son but social ou dans ses documents commerciaux, ou
-
-c.
-
-exerce une activité de négociant au sens de l’art. 2, let. d, de la loi.
-
-2 Si la direction effective du négociant étranger se situe en Suisse ou si ce dernier
-
-exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis
-la Suisse, il doit être organisé selon le droit suisse et il est soumis aux dispositions
-légales applicables aux négociants suisses.
-Art. 39
-
-Activités soumises à une autorisation
-(art. 10, al. 3 et 4, et 38, LBVM)
-
-1 Un négociant étranger doit requérir l’autorisation de la FINMA:
-
-a.
-
-45
-
-12
-
-lorsqu’il occupe en Suisse des personnes qui, à titre professionnel et permanent, en Suisse ou depuis la Suisse:
-1. négocient pour lui des valeurs mobilières, tiennent des comptes pour
-ses clients ou l’engagent juridiquement (succursale),
-Abrogés par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-
-954.11
-
-O sur les bourses
-
-2.
-
-agissent pour lui d’une autre manière qu’au sens du ch. 1, notamment
-en lui transmettant des mandats de clients ou en le représentant à des
-fins publicitaires ou dans d’autres buts (représentation);
-
-b.46 …
-2 Lorsque la FINMA a connaissance d’autres activités transfrontalières, elle peut en
-
-informer, aux conditions de l’art. 38 de la loi, les autorités de surveillance étrangères
-compétentes.
-Art. 40
-
-Droit applicable
-(art. 10, al. 3 et 4, LBVM)
-
-1 Sauf dispositions particulières de la présente ordonnance, les prescriptions de la loi
-
-et de la présente ordonnance relatives aux négociants suisses sont applicables aux
-activités exercées en Suisse par les négociants étrangers.
-2 La FINMA peut soumettre entièrement les négociants étrangers aux dispositions
-
-applicables aux négociants suisses lorsque le droit en vigueur au lieu du siège du
-négociant étranger ne prévoit pas d’assouplissements équivalents pour les négociants
-suisses et qu’aucun traité international ne s’y oppose.
-
-Section 2
+Section 5
 
 Succursales
 
-Art. 41
+Art. 76
 
-Conditions d’octroi de l’autorisation
-(art. 10, al. 3 et 4, et 37, LBVM)
+Établissements financiers étrangers
+(art. 52, al. 1, LEFin)
 
-1 La FINMA autorise le négociant étranger à ouvrir une succursale lorsque:
+1 Est considéré comme un établissement financier étranger toute entreprise organisée
 
-46
-
+selon le droit étranger qui:
 a.
 
-le négociant étranger dispose d’une organisation adéquate, de ressources financières suffisantes et du personnel qualifié nécessaire pour exploiter une
-succursale en Suisse;
+est titulaire à l’étranger d’une autorisation d’exercer en qualité d’établissement financier;
 
 b.
 
-le négociant étranger est soumis à une surveillance appropriée qui englobe la
-succursale;
+fait figurer dans la raison sociale, dans la description de son but social ou
+dans des documents professionnels les termes mentionnés à l’art. 13, al. 2,
+LEFin ou un terme ayant la même signification, ou qui
 
 c.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’ouverture d’une succursale;
+exerce en qualité d’établissement financier au sens de l’art. 2, al. 1, LEFin.
 
-d.
+2 Si la direction effective de l’établissement financier étranger se situe en Suisse ou
 
-les autorités de surveillance étrangères compétentes s’engagent à informer
-immédiatement la FINMA s’il survient des événements de nature à mettre
-sérieusement en danger les avoirs des clients auprès de la succursale;
+si ce dernier exerce son activité exclusivement ou de manière prépondérante en
+29
 
-e.
+32
 
-les autorités de surveillance étrangères compétentes sont en mesure de fournir à la FINMA l’assistance administrative requise;
+RS 958.1
 
-f.
-
-la succursale est organisée en fonction de son activité et dispose d’un règlement définissant exactement son champ d’activité et prévoyant une organisation administrative correspondant à cette activité;
-Abrogée par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-
-13
+Établissements financiers. O
 
 954.11
 
-Bourses et commerce des valeurs mobilières
+Suisse ou depuis la Suisse, l'établissement financier doit être organisé selon le droit
+suisse et il est soumis aux dispositions légales applicables aux établissements financiers étrangers.
+Art. 77
 
-g.
+Obligation d’obtenir une autorisation et conditions d’autorisation
+(art. 52, al. 1, et 53 LEFin)
 
-les collaborateurs responsables de la direction de la succursale (art. 23, al. 3)
-présentent toutes garanties d’une activité irréprochable;
-
-h.
-
-le négociant étranger apporte la preuve que la raison sociale de la succursale
-peut être inscrite au registre du commerce.
-
-2 En vertu de l’art. 37 de la loi, la FINMA peut refuser l’autorisation.
-3 Lorsque le négociant étranger fait partie d’un groupe exerçant une activité dans le
-
-domaine financier, la FINMA peut subordonner l’octroi de l’autorisation à la condition que le négociant soit soumis à une surveillance des autorités étrangères sur une
-base consolidée appropriée.
-4 Les art. 12 à 14 de la loi ne sont pas applicables aux succursales de négociants
-
-étrangers.
-Art. 42
-
-Inscription au registre du commerce
-(art. 10, al. 3 et 4, LBVM)
-
-Le négociant étranger ne peut pas requérir l’inscription de la succursale au registre
-du commerce avant que la FINMA ne l’ait autorisé à ouvrir ladite succursale.
-Art. 43
-
-Succursales multiples
-(art. 10, al. 3 et 4, LBVM)
-
-1 Lorsqu’un négociant étranger ouvre plusieurs succursales en Suisse, il doit:
+1 L’établissement financier étranger doit:
 
 a.
 
-requérir une autorisation pour chacune d’entre elles;
+disposer d’une autorisation et être soumis à une surveillance au moins équivalentes à celles de la succursale en Suisse;
 
 b.
 
-désigner la succursale responsable des contacts avec la FINMA.
+présenter des garanties comparables:
+1. aux art. 22 et 23 LEFin dans les cas d’établissements financiers étrangers qui gèrent des valeurs patrimoniales ou exercent une activité de
+trustee (art. 52, al. 1, let. a, LEFin),
+2. aux art. 28, 29, 36 et 37 LEFin dans les cas d’établissements financiers
+étrangers qui pratiquent la gestion de fonds de placement, la gestion de
+fortune pour des placements collectifs de capitaux ou la gestion de fortune pour des institutions de prévoyance (art. 52, al. 1, let. b, LEFin),
+3. aux art. 45 à 47 LEFin dans les cas d’établissements financiers étrangers qui négocient des valeurs mobilières, concluent des affaires ou
+tiennent des comptes pour des clients (art. 52, al. 1, let. c à e, LEFin).
 
-2 Les succursales doivent respecter collectivement les prescriptions de la loi et de la
-
-présente ordonnance. Un seul rapport d’audit47 suffit.
-Art. 44
-
-Sûretés
-(art. 10, al. 3 et 4, LBVM)
-
-La FINMA peut exiger d’une succursale qu’elle fournisse des sûretés lorsque la
-protection des investisseurs l’exige.
-Art. 45
-
-Etablissement des comptes annuels de la succursale et clôtures
-intermédiaires
-(art. 10, al. 3 et 4, LBVM)
-
-1 La succursale peut établir ses comptes annuels et procéder à ses clôtures inter-
-
-médiaires selon les prescriptions du droit applicable au négociant étranger, pour
-autant que ces prescriptions soient conformes aux normes internationales en matière
-d’établissement des comptes.
-
-47
-
-14
-
-Nouvelle expression selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-
-954.11
-
-O sur les bourses
-
-2 Le négociant doit faire figurer séparément ses créances et ses engagements:
+2 La succursale doit:
 
 a.
 
-envers le négociant étranger;
+respecter les dispositions de la LSFin30 si elle fournit les services financiers
+visés à l’art. 3, let. c, LSFin;
+
+b.
+
+remplir les conditions fixées à l’art. 20 LEFin dans les cas d’établissements
+financiers étrangers qui gèrent des valeurs patrimoniales ou exercent une activité de trustee (art. 52, al. 1, let. a, LEFin);
+
+c.
+
+être soumise à une surveillance:
+1. conformément aux art. 61 et 62 LEFin dans les cas d’établissements financiers étrangers qui gèrent des valeurs patrimoniales ou exercent une
+activité de trustee,
+2. conformément aux art. 61 et 63 LEFin dans les cas d’établissements financiers étrangers visés à l’art. 52, al. 1, let. b à e, LEFin.
+
+3 L’établissement financier étranger ne peut requérir l’inscription de la succursale au
+
+registre du commerce qu’après avoir obtenu l’autorisation de la FINMA pour ouvrir
+ladite succursale.
+Art. 78
+
+Plusieurs succursales
+(art. 52, al. 1, et 53 LEFin)
+
+1 Lorsqu’un établissement financier étranger ouvre plusieurs succursales en Suisse,
+
+il doit:
+30
+
+RS 950.1
+
+33
+
+954.11
+
+Établissements financiers
+
+a.
+
+requérir une autorisation pour chaque succursale;
+
+b.
+
+désigner la succursale responsable des contacts:
+1. avec la FINMA et l’organisme de surveillance dans le cas visé à
+l’art. 52, al. 1, let. a, LEFin,
+2. avec la FINMA dans les cas visés à l’art. 52, al. 1, let. b à e, LEFin.
+
+2 Les succursales doivent respecter collectivement les prescriptions de la LEFin et de
+
+la présente ordonnance. Un seul rapport d’audit suffit.
+Art. 79
+
+Comptes annuels et comptes intermédiaires des succursales
+(art. 52, al. 1, et 53 LEFin)
+
+1 Les succursales peuvent établir leurs comptes annuels et leurs comptes intermé-
+
+diaires selon les prescriptions applicables à l’établissement financier étranger, pour
+autant que ces prescriptions soient conformes aux normes internationales en matière
+d’établissement des comptes.
+2 Elles doivent présenter séparément leurs créances et leurs engagements:
+
+a.
+
+envers l’établissement financier étranger;
 
 b.
 
 envers les entreprises actives dans le domaine financier ou les sociétés immobilières:
-1. lorsque le négociant étranger forme avec elles une unité économique,
-ou
-2. lorsqu’il y a lieu de supposer qu’il est de droit ou de fait tenu d’apporter
-son soutien à une telle entreprise.
+1. lorsque l’établissement financier étranger forme avec elles une unité
+économique, ou
+2. lorsqu’il y a lieu de supposer que l’établissement financier étranger est
+tenu, de droit ou de fait, de leur apporter son soutien.
 
-3 L’al. 2 est aussi applicable aux opérations hors bilan.
-4 La succursale remet trois exemplaires de ses comptes annuels et de ses clôtures
+3 L’al. 2 s’applique aussi aux opérations hors bilan.
+4 Chaque succursale remet ses comptes annuels et ses comptes intermédiaires:
 
-intermédiaires à la FINMA. Elle n’est pas tenue de les publier.
-Art. 46
+a.
 
-Publication du rapport de gestion du négociant étranger
-(art. 10, al. 3 et 4, LBVM)
+à l’organisme de surveillance, à l’intention de la FINMA, dans le cas visé à
+l’art. 52, al. 1, let. a, LEFin;
 
-1 Dans un délai de quatre mois à compter de la date de clôture des comptes annuels,
+b.
 
-la succursale met à la disposition de la presse et de quiconque le demande le rapport
-de gestion du négociant étranger et en remet un exemplaire à la FINMA.
-2 Le rapport de gestion du négociant étranger doit être rédigé dans une langue offi-
+à la FINMA dans les cas visés à l’art. 52, al. 1, let. b à e, LEFin.
 
-cielle suisse ou en anglais.
-Art. 4748
-Art. 48
+5 Elle n’est pas tenue de les publier.
+
+Art. 80
+
+Rapport d’audit
+(art. 52, al. 1, et 53 LEFin)
+
+1 La société d’audit remet son rapport:
+
+a.
+
+à l’organisme de surveillance, à l’intention de la FINMA, dans le cas visé à
+l’art. 52, al. 1, let. a, LEFin;
+
+b.
+
+à la FINMA dans les cas visés à l’art. 52, al. 1, let. b à e, LEFin.
+
+2 Elle adresse une copie au gérant responsable de la succursale.
+3 La succursale transmet une copie du rapport d’audit à l’entité de l’établissement
+
+financier étranger responsable de l’activité de la succursale.
+
+34
+
+Établissements financiers. O
+
+Art. 81
+
+954.11
 
 Dissolution d’une succursale
-(art. 10, al. 3 et 4, LBVM)
+(art. 52, al. 1, et 53 LEFin)
 
-Le négociant étranger qui souhaite dissoudre une succursale demande préalablement
-l’autorisation de la FINMA.
+L’établissement financier étranger qui souhaite dissoudre une succursale en demande préalablement l’autorisation à la FINMA.
 
-Section 3
+Section 6
 
 Représentations
 
-Art. 49
+(art. 58, al. 1, et 59 LEFin)
 
-Conditions d’octroi de l’autorisation
-(art. 10, al. 4, et 37, LBVM)
-
-1 La FINMA autorise le négociant étranger à ouvrir une représentation lorsque:
-
-48
-
+Art. 82
+La représentation d’un établissement financier étranger doit:
 a.
 
-le négociant étranger est soumis dans son pays à une surveillance appropriée;
+respecter les dispositions de la LSFin31 si elle fournit les services financiers
+visés à l’art. 3, let. c, LSFin;
 
 b.
 
-les autorités de surveillance étrangères compétentes ne formulent aucune objection à l’ouverture d’une représentation, et que
+être soumise à une surveillance:
+1. conformément aux art. 61 et 62 LEFin dans le cas visé à l’art. 58, al. 1,
+en relation avec l’art. 52, al. 1, let. a, LEFin,
+2. conformément aux art. 61 et 63 LEFin dans le cas visé à l’art. 58, al. 1,
+en relation avec l’art. 52, al. 1, let. b à e, LEFin; l’art. 63, al. 1, let. b,
+LEFin ne s’applique pas.
 
-Abrogé par selon le ch. 9 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+Chapitre 3
+Section 1
 
-15
+Surveillance
+Gestionnaires de fortune et trustees
+
+Art. 83
+
+Sociétés de groupe suisses
+(art. 61, al. 1 et 2, LEFin)
+
+1 Pour les gestionnaires de fortune et les trustees suisses qui font partie d’un groupe
+
+financier, la FINMA peut prévoir que la surveillance courante soit exercée exclusivement dans le cadre de la surveillance du groupe. Il faut pour cela que la société de
+groupe soit étroitement associée à la gestion des risques, au contrôle interne et à la
+révision interne du groupe financier.
+2 La FINMA publie une liste des sociétés de groupe dont elle assure la surveillance
+
+en vertu de l’al. 1.
+Art. 84
+
+Surveillance courante
+(art. 61, al. 2, et 62 LEFin)
+
+1 L’organisme de surveillance contrôle de manière continue si les assujettis, en
+
+particulier:
+a.
+
+31
+
+satisfont aux exigences de la LEFin;
+
+RS 950.1
+
+35
 
 954.11
+
+Établissements financiers
+
+b.
+
+respectent les obligations inscrites dans la loi du 10 octobre 1997 sur le
+blanchiment d’argent (LBA)32;
+
 c.
 
-Bourses et commerce des valeurs mobilières
+respectent les obligations inscrites dans la LSFin33 s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
 
-les personnes chargées de la direction de la représentation présentent toutes
-garanties d’une activité irréprochable de représentant.
+d
 
-2 En vertu de l’art. 37 de la loi, la FINMA peut refuser l’autorisation.
-3 Les art. 12 à 14, 16 et 17 de la loi ne sont pas applicables aux représentations de
+respectent les obligations inscrites dans la LPCC34 s’ils exercent des activités soumises à la LPCC.
 
-négociants étrangers.
-Art. 50
+2 La FINMA fixe des prescriptions en matière d’audit et de surveillance à l’intention
 
-Représentations multiples
-(art. 10, al. 4, LBVM)
+des organismes de surveillance. Elle leur prescrit en particulier un système
+d’évaluation des risques ainsi que des exigences minimales relatives au modèle de
+surveillance. Elle consulte au préalable les organismes de surveillance.
+3 Les travaux d’audit et leurs résultats doivent être consignés dans les rapports
 
-Lorsqu’un négociant étranger ouvre plusieurs représentations en Suisse, il doit:
-a.
+d’audit. Ces rapports doivent être rédigés dans une langue officielle. Les exceptions
+liées aux sociétés d’audit au sens de l’art. 43k LFINMA35 requièrent l’accord de
+l’organisme de surveillance.
+4 S’il surveille un établissement financier dont l’activité requiert une autorisation
 
-requérir une autorisation pour chacune d’entre elles;
+d’un niveau plus élevé dès lors qu’elle dépasse les seuils, l’organisme de surveillance contrôle le respect de ce seuil et, en cas de dépassement, en informe la FINMA
+et l’établissement financier.
+5 Seule la FINMA est habilitée à rendre des décisions. Elle intervient dans la surveil-
 
-b.
+lance courante exercée par l’organisme de surveillance lorsque c’est nécessaire pour
+assurer l’application des lois sur les marchés financiers énumérées à l’art. 1, al. 1,
+LFINMA.
+Art. 85
 
-désigner la représentation responsable des contacts avec la FINMA.
+Coordination des activités de surveillance
+(art. 5 et 62 LEFin)
 
-Art. 51
+La FINMA et les organismes de surveillance coordonnent leurs activités de surveillance concernant les gestionnaires de fortune et les trustees afin d’éviter les redondances.
+Art. 86
 
-Rapport de gestion
-(art. 10, al. 4, LBVM)
+Recours à des sociétés d’audit
+(art. 62, al. 1, LEFin)
 
-Dans un délai de quatre mois à compter de la date de clôture des comptes annuels, la
-représentation remet à la FINMA le rapport de gestion du négociant étranger qu’elle
-représente.
-Art. 52
+S’il n’effectue pas lui-même les audits des assujettis, l’organisme de surveillance
+doit s’assurer:
 
-Dissolution d’une représentation
-(art. 10, al. 4, LBVM)
+32
+33
+34
+35
+36
 
-Le négociant étranger qui dissout une représentation le notifie à la FINMA.
-Art. 5349
-Art. 53a50
-
-Chapitre 4a …
-Art. 53b51
-
-49
-50
-
-51
-
-16
-
-Abrogé par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Introduit par le ch. I à l’O du 29 juin 2011 (RO 2011 3461). Abrogé par le ch. 12 de
-l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, avec effet au
-1er janv. 2016 (RO 2015 5413).
-Introduit par le ch. I à l’O du 10 avr. 2013, en vigueur depuis le 1er mai 2013
-(RO 2013 1111). Abrogé par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur
-l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-
-954.11
-
-O sur les bourses
-
-Chapitre 5
-
-…
-
-Art. 54 et 5552
-
-Chapitre 5a …
-Art. 55a à 55g53
-
-Chapitre 6
-
-Relations internationales
-
-Art. 5654
-
-Domination étrangère
-(art. 37, 10, al. 6 et art. 35, al. 2 LBVM)
-
-1 Sont réputés être sous domination étrangère les négociants organisés selon le droit
-
-suisse lorsque des personnes étrangères détenant une participation prépondérante
-disposent directement ou indirectement de plus de la moitié des voix ou exercent
-d’une autre manière une influence dominante.
-2 Sont réputées personnes étrangères:
+36
 
 a.
 
-les personnes physiques qui ne sont ni de nationalité suisse ni titulaires d’un
-permis d’établissement;
+que la société d’audit à laquelle il a recours est mandatée correctement et
+agréée conformément à l’art. 43k LFINMA36;
 
 b.
 
-les personnes morales et les sociétés de personnes qui ont leur siège à
-l’étranger ou qui, si elles ont leur siège en Suisse, sont dans les mains de ressortissants étrangers au sens de la let. a.
+que la société d’audit à laquelle il a recours respecte les prescriptions de la
+FINMA;
 
-3 Les négociants qui passent ultérieurement en mains étrangères doivent solliciter
-l’autorisation de la FINMA. Il en va de même en cas de changement des personnes
-étrangères détenant une participation prépondérante dans le capital d’un négociant
-sous domination étrangère.
-4 Les membres de l’administration et de la direction du négociant communiquent à
+RS 955.0
+RS 950.1
+RS 951.31
+RS 956.1
+RS 956.1
 
-la FINMA tout fait permettant de conclure que le négociant est sous domination
-étrangère ou qu’un changement des personnes étrangères détenant une participation
-prépondérante s’est produit.
-
-52
-53
-
-54
-
-Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Introduits par le ch. I à l’O du 10 avr. 2013, en vigueur depuis le 1er mai 2013
-(RO 2013 1111). Abrogés par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur
-l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5413).
-Nouvelle teneur selon le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure
-des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-
-17
+Établissements financiers. O
 
 954.11
 
-Bourses et commerce des valeurs mobilières
+c.
 
-Chapitre 7
+que les domaines d’audit ainsi que l’étendue des audits de l’évaluation des
+risques sont conformes à son propre modèle de surveillance, et
+
+d.
+
+que la société d’audit à laquelle il a recours l’informe immédiatement de
+toute irrégularité.
+
+Art. 87
+
+Fréquence des audits
+(art. 62, al. 2 et 3, LEFin)
+
+1 Pour fixer la fréquence et l’intensité des audits, l’organisme de surveillance se
+
+fonde sur les risques liés à l’activité et à l’organisation de l’assujetti.
+2 Les années durant lesquelles aucun audit périodique n’est réalisé, l’organisme de
+
+surveillance collecte des données sur les risques courus par l’assujetti sous une
+forme standardisée.
+3 L’organisme de surveillance évalue les données collectées dans les autodéclara-
+
+tions et prend, au besoin, d’autres mesures.
+4 La FINMA fixe des exigences à l’organisme de surveillance, après l’avoir con-
+
+sulté, pour l’évaluation selon les al. 1 à 3.
+
+Section 2
+Gestionnaires de fortune collective, directions de fonds, maisons
+de titres, groupes et conglomérats financiers
+Art. 88
+
+Audit
+(art. 61, al. 3, et 63 LEFin)
+
+1 La société d’audit contrôle si les assujettis, en particulier:
+
+a.
+
+satisfont aux exigences de la LEFin;
+
+b.
+
+respectent les obligations inscrites dans la LBA37;
+
+c.
+
+respectent les obligations inscrites dans la LSFin38 s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
+
+d.
+
+respectent les obligations inscrites dans la LPCC39 s’ils exercent des activités soumises à la LPCC.
+
+2 Les assujettis pour lesquels la société d’audit dépose une analyse des risques
+
+annuelle sont exemptés de l’obligation d’établir un rapport sur la conformité de leurs
+activités selon l’art. 63, al. 3, LEFin.
+
+37
+38
+39
+
+RS 955.0
+RS 950.1
+RS 951.31
+
+37
+
+954.11
+
+Établissements financiers
+
+Art. 89
+
+Coopération des sociétés d’audit
+(art. 63 LEFin)
+
+Les sociétés d’audit des assujettis qui coopèrent en vertu des art. 14, 27 ou 35 LEFin
+doivent aussi collaborer étroitement entre elles.
+
+Section 3
+
+Mesures relevant du droit de l’insolvabilité
+
+(art. 67 LEFin)
+
+Art. 90
+L’art. 24 LB40 s’applique par analogie aux directions de fonds et aux maisons de
+titres.
+
+Chapitre 4
 
 Dispositions finales
 
-Art. 57
+Art. 91
 
-Modification du droit en vigueur
+Abrogation et modification d’autres actes
+(art. 73 LEFin)
 
-…55
-Art. 5856
+L’abrogation et la modification d’autres actes sont réglées en annexe.
+Art. 92
 
-Disposition transitoire de la modification du 10 avril 2013
+Dispositions transitoires pour les gestionnaires de fortune et
+les trustees
+(art. 74 LEFin)
 
-1 Sous réserve de l’art. 55c, le rachat de titres propres au prix du marché dans le
+1 Les gestionnaires de fortune et les trustees qui, jusqu’à l’entrée en vigueur de la
 
-cadre d’un programme de rachat en cours lors de l’entrée en vigueur de la modification du 10 avril 2013 est autorisé si les conditions énoncées à l’art. 55b, al. 1, let. c à
-h, sont respectées dès l’entrée en vigueur. L’art. 55b, al. 3 et 4, est applicable.
-2 Sous réserve de l’art. 55c, le rachat de titres propres à un prix fixe ou par émission
-d’options de vente dans le cadre d’un programme de rachat en cours lors de l’entrée
-en vigueur de la modification du 10 avril 2013 est autorisé si les conditions énoncées
-à l’art. 55b, al. 2, let. c et d, sont respectées dès l’entrée en vigueur. L’art. 55b, al. 3
-et 4, est applicable.
+LEFin, étaient directement soumis à la surveillance de la FINMA en tant
+qu’intermédiaires financiers au sens de la LBA41 ne sont plus tenus de s’affilier à un
+organisme d’autorégulation au sens de l’art. 24 LBA si, dans l’année suivant l’entrée
+en vigueur de la LEFin, ils:
+a.
 
-Art. 58a57
+reçoivent l’approbation d’un organisme de surveillance qu’ils peuvent lui
+être assujettis conformément à l’art. 7, al. 2, LEFin, et qu’ils
 
-Disposition transitoire de la modification du 5 juillet 2017
+b.
 
-1 Les obligations énoncées aux art. 30, al. 2, et 31, al. 1, let. d, et 2, doivent être
+déposent une demande d’autorisation auprès de la FINMA.
 
-remplies au plus tard à compter du 1er octobre 2018. Les faits survenus entre le
-1er janvier et le 30 septembre 2018 et entraînant ces obligations doivent faire l’objet
-d’un enregistrement et d’une déclaration rétroactifs au plus tard le 31 décembre
-2018.
-2 Les succursales étrangères de négociants suisses en valeurs mobilières doivent
+2 Ils présentent un rapport sur la conformité de leurs activités avec les prescriptions
 
-remplir les obligations énoncées aux art. 30, al. 2, et 31, al. 1, let. d, et 2, au plus tard
-à compter du 1er janvier 2019.
-3 Jusqu’au 31 décembre 2017, la dérogation à l’obligation de déclarer prévue à
+de la LBA:
 
-l’art. 31, al. 4, peut être obtenue sans convention selon l’art. 32, al. 3, LIMF ni
-échange d’informations entre la FINMA et l’autorité de surveillance étrangère
-compétente.
-Art. 59
+40
+41
+
+38
+
+a.
+
+à l’organisme de surveillance avant leur assujettissement selon l’art. 7, al. 2,
+LEFin, ou
+
+b.
+
+à l’organisme d’autorégulation avant leur affiliation selon l’art. 14 LBA.
+
+RS 952.0
+RS 955.0
+
+Établissements financiers. O
+
+Art. 93
+
+954.11
+
+Autres dispositions transitoires
+(art. 74 LEFin)
+
+1 L’art. 5, al. 2, LEFin ne s’applique pas aux établissements financiers déjà inscrits
+
+au registre du commerce au moment de l’entrée en vigueur de la LEFin.
+2 Les établissements financiers qui fournissent des services financiers au sens de la
+
+LSFin42 sont tenus de s’affilier à l’organe de médiation compétent pour eux dans les
+six mois à compter du moment où le Département fédéral des finances a reconnu ou
+institué cet organe conformément à l’art. 84 LSFin. Le délai est respecté avec le
+dépôt de la demande.
+3 Les établissements financiers ayant leur siège à l’étranger et qui, du fait qu’ils ont
+
+une succursale ou une représentation en Suisse, disposent déjà d’une autorisation ne
+doivent pas demander de nouvelle autorisation. Ils doivent satisfaire aux exigences
+légales dans le délai d’un an à compter de leur entrée en vigueur.
+4 Les établissements financiers ayant leur siège à l’étranger et qui, du fait qu’ils ont
+
+une succursale ou une représentation en Suisse, ont désormais l’obligation légale
+d’obtenir une autorisation doivent s’annoncer à la FINMA dans les six mois à compter de l’entrée en vigueur de la LEFin. Ils doivent en outre satisfaire aux exigences
+légales et demander une autorisation dans les trois ans à compter de l’entrée en
+vigueur. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur
+l’autorisation.
+5 L’art. 77, al. 3, ne s’applique pas aux succursales déjà inscrites au registre du
+
+commerce au moment de l’entrée en vigueur de la LEFin.
+6 Les dispenses que la FINMA a accordées aux gestionnaires de placements collec-
+
+tifs sur la base de l’art. 18, al. 3, LPCC43 dans sa version du 28 septembre 201244
+sont toujours valables dans le cadre de l’art. 7 de la présente ordonnance.
+Art. 94
 
 Entrée en vigueur
 
-1 La présente ordonnance entre en vigueur le 1er février 1997, sous réserve de l’al. 2.
-2 La date de l’entrée en vigueur des art. 54, 55 et 58, al. 8 à 11, sera fixée ultérieure-
+La présente ordonnance entre en vigueur le 1er janvier 2020.
 
-ment.58
+42
+43
+44
 
-55
-56
-57
+RS 950.1
+SR 951.31
+RO 2013 585
 
-58
+39
 
-18
+954.11
 
-Les mod. peuvent être consultées au RO 1997 85.
-Nouvelle teneur selon le ch. I à l’O du 10 avr, 2013, en vigueur depuis le 1er mai 2013
-(RO 2013 1111).
-Introduit par le ch. 12 de l’annexe 1 à l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Nouvelle teneur selon le ch. III de l’O du 5 juil. 2017, en
-vigueur depuis le 1er août 2017 (RO 2017 3715).
-L’entrée en vigueur a été fixée au 1er janv. 1998 par l’art. 2 de l’O du 13 août 1997
-(RO 1997 2044).
+Établissements financiers
+
+Annexe 1
+(art. 91)
+
+Abrogation et modification d’autres actes
+I
+L’ordonnance du 2 décembre 1996 sur les bourses45 est abrogée.
+II
+Les actes mentionnés ci-après sont modifiés comme suit:
+...46
+
+45
+
+46
+
+40
+
+RO 1997 85 2044 art. 2, 2004 2781, 2005 4849 ch. III, 2006 4307 annexe 7 ch. 2, 2008
+5363 annexe ch. 9, 2012 5441 annexe 6 ch. 3, 2013 1111, 2014 1269 annexe 2 ch. 6 2321
+annexe 4 ch. 2 4295 annexe ch. 4, 2015 5413 annexe 1 ch. 12, 2017 3715 ch. III
+Les mod. peuvent être consultées au RO 2019 4633.
