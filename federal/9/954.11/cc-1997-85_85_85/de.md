@@ -5,206 +5,252 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170801-de-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20170815/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20170815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Börsen und den Effektenhandel
+über die Finanzinstitute
 
 954.11
 
-(Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. August 2017)
+(Finanzinstitutsverordnung, FINIV)
+vom 6. November 2019 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
-und den Effektenhandel (BEHG, im folgenden Gesetz genannt),
+gestützt auf das Finanzinstitutsgesetz vom 15. Juni 20181 (FINIG),
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
+1. Abschnitt: Gegenstand und Geltungsbereich
 Art. 1
 
 Gegenstand
+(Art. 1 und 72 FINIG)
 
-Diese Verordnung enthält:
-a.2 Begriffsumschreibungen (Art. 2–3);
-b.–e.3 …
-f.4
+Diese Verordnung regelt namentlich:
+a.
 
-Bewilligungsvoraussetzungen für inländische Effektenhändler, einschliesslich Bestimmungen über die Geschäftsführung, die Eigenmittel, die Risikoverteilung und die Rechnungslegung sowie die Journalführungs- und
-Meldepflichten (Art. 17–31);
+die Bewilligungsvoraussetzungen für Finanzinstitute;
 
-g.5 Bestimmungen für ausländische Effektenhändler (Art. 38–52);
-h.6 …
-i.7
+b.
 
-Bestimmungen über die ausländische Beherrschung von Effektenhändlern
-(Art. 56);
+die Pflichten der Finanzinstitute;
 
-k.
+c.
 
-Schluss- und Übergangsbestimmungen (Art. 57 und 58).
-
-AS 1997 85
-1
-SR 954.1
-2
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-3
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-4
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-5
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-6
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-7
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-
-1
-
-954.11
-
-Börsen und Effektenhandel
+die Aufsicht über Finanzinstitute.
 
 Art. 2
 
-Effektenhändler
-(Art. 2 Bst. d BEHG)
+Geltungsbereich
+(Art. 2 FINIG)
 
-1 Effektenhändler im Sinne des Gesetzes sind Eigenhändler, Emissionshäuser und
+Diese Verordnung gilt für Finanzinstitute, die in der Schweiz oder von der Schweiz
+aus tätig sind.
+Art. 3
 
-Derivathäuser, sofern sie hauptsächlich im Finanzbereich tätig sind.
-2 Market Maker und Kundenhändler sind Effektenhändler im Sinne des Gesetzes,
+Wirtschaftliche Verbundenheit
+(Art. 2 Abs. 2 Bst. a FINIG)
 
-auch wenn sie nicht hauptsächlich im Finanzbereich tätig sind.
-3 Nicht als Effektenhändler gelten:
+Als wirtschaftlich verbunden gelten Gesellschaften oder Einheiten eines Konzerns,
+soweit sie für andere Gesellschaften oder Einheiten desselben Konzerns Finanzdienstleistungen oder Dienstleistungen als Trustee erbringen.
+Art. 4
+
+Familiäre Verbundenheit
+(Art. 2 Abs. 2 Bst. a FINIG)
+
+1 Als familiär verbundene Personen gelten:
 
 a.
 
-die Schweizerische Nationalbank;
+Verwandte und Verschwägerte in gerader Linie;
 
 b.
 
-Fondsleitungen im Sinne des Anlagefondsgesetzes vom 18. März 19948;
+Verwandte und Verschwägerte bis zum vierten Grad der Seitenlinie;
 
 c.
 
-Versicherungseinrichtungen im Sinne des Versicherungsaufsichtsgesetzes
-vom 23. Juni 19789;
+Ehegatten und eingetragene Partnerinnen und Partner;
+
+AS 2019 4633
+1
+SR 954.1
+
+1
+
+954.11
+
+Börsen und Effektenhandel
 
 d.
 
-die Einrichtungen der beruflichen Vorsorge, auf welche Artikel 71 des Bundesgesetzes vom 25. Juni 198210 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge anwendbar ist und die einer Aufsicht unterstehen.
+Miterbinnen und -erben und Vermächtnisnehmerinnen und -nehmer vom
+Erbgang bis zum Abschluss der Erbteilung oder der Ausrichtung des Vermächtnisses;
 
-Art. 3
+e.
 
-Händlerkategorien
-(Art. 2 Bst. d BEHG)
+Nacherbinnen und -erben und Nachvermächtnisnehmerinnen und -nehmer
+nach Artikel 488 des Zivilgesetzbuches2 (ZGB);
 
-1 Eigenhändler sind Effektenhändler, die gewerbsmässig für eigene Rechnung kurz-
+f.
 
-fristig mit Effekten handeln.
-2 Emissionshäuser sind Effektenhändler, die gewerbsmässig Effekten, die von Dritt-
+Personen, die mit einem Vermögensverwalter oder Trustee in einer auf Dauer angelegten Lebensgemeinschaft leben.
 
-personen ausgegeben worden sind, fest oder in Kommission übernehmen und öffentlich auf dem Primärmarkt anbieten.
-3 Derivathäuser sind Effektenhändler, die gewerbsmässig selbst Derivate schaffen,
+2 Familiäre
 
-die sie für eigene oder fremde Rechnung öffentlich auf dem Primärmarkt anbieten.
-4 Market
+Verbundenheit liegt weiter vor, soweit Vermögensverwalter Vermögenswerte oder Trustees Sondervermögen zugunsten von Personen verwalten, die
+untereinander familiär verbunden sind, wenn die Vermögensverwalter oder Trustees
+direkt oder indirekt kontrolliert werden durch:
+a.
 
-Maker sind Effektenhändler, die gewerbsmässig für eigene Rechnung
-kurzfristig mit Effekten handeln und öffentlich dauernd oder auf Anfrage Kurse für
-einzelne Effekten stellen.
+Dritte, die mit den Personen familiär verbunden sind;
 
-5 Kundenhändler sind Effektenhändler, die gewerbsmässig in eigenem Namen für
+b.
 
-Rechnung von Kunden mit Effekten handeln und:
+einen Trust, eine Stiftung oder ein ähnliches Rechtsgebilde, das durch eine
+familiär verbundene Person errichtet wurde.
 
-8
+3 Absatz 2
 
-9
+gilt auch, soweit nebst den familiär verbundenen Personen zugleich
+Institutionen mit öffentlichem oder gemeinnützigem Zweck begünstigt sind.
+Art. 5
 
-10
+Arbeitnehmerbeteiligungspläne
+(Art. 2 Abs. 2 Bst. b FINIG)
+
+Als Arbeitnehmerbeteiligungspläne gelten Pläne, die:
+a.
+
+eine direkte oder indirekte Investition in das Unternehmen des Arbeitgebers
+oder in ein anderes Unternehmen darstellen, das durch Stimmenmehrheit
+oder auf andere Weise unter einheitlicher Leitung mit dem Unternehmen des
+Arbeitgebers zusammengefasst ist (Konzern); und
+
+b.
+
+sich an Mitarbeiterinnen und Mitarbeiter richten, die im Zeitpunkt des Angebots in ungekündigter Stellung arbeiten.
+
+Art. 6
+
+Gesetzlich geregelte Mandate
+(Art. 2 Abs. 2 Bst. d FINIG)
+
+Als gesetzlich geregelte Mandate gelten insbesondere:
+
+2
+3
 
 2
 
 a.
 
-selber oder bei Dritten für diese Kunden Konten zur Abwicklung des Effektenhandels führen; oder
+der Vorsorgeauftrag nach den Artikeln 360–369 ZGB3;
 
 b.
 
-Effekten dieser Kunden bei sich oder in eigenem Namen bei Dritten aufbewahren.
-
-[AS 1994 2523, 2000 2355 Anhang Ziff. 27, 2004 1985 Anhang Ziff. II 4, 2006 2197
-Anhang Ziff. 135. AS 2006 5379 Anhang Ziff. I]. Siehe heute: das Kollektivanlagengesetz vom 23. Juni 2006 (SR 951.31).
-[AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
-Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
-Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12.
-AS 2005 5269 Anhang Ziff. I 3]. Siehe heute: das BG vom vom 17. Dez. 2004
-(SR 961.01).
-SR 831.40
-
-Börsenverordnung
-
-954.11
-
-6 Nicht als Kunden im Sinne von Absatz 5 gelten:
-
-a.
-
-in- und ausländische Banken und Effektenhändler oder andere staatlich beaufsichtigte Unternehmen;
-
-b.
-
-Aktionäre oder Gesellschafter mit einer massgebenden Beteiligung am
-Schuldner und mit ihnen wirtschaftlich oder familiär verbundene Personen;
+die Vertretungsbeistandschaft für die Vermögensverwaltung nach Artikel 395 ZGB;
 
 c.
 
-institutionelle Anleger mit professioneller Tresorerie.
+die umfassende Beistandschaft nach Artikel 398 ZGB;
 
-7 Angebote an Personen nach Absatz 6 gelten nicht als öffentlich im Sinne der
+d.
 
-Absätze 2, 3 und 4.
-Art. 4 und 511
+die Willensvollstreckung nach den Artikeln 517 und 518 ZGB;
 
-2. Kapitel: …
-Art. 6–912
-Art. 1013
-Art. 11–1314
-Art. 13a15
-Art. 14–1616
+e.
 
-11
-12
-13
-14
-15
+die Erbschaftsverwaltung nach den Artikeln 554 und 555 ZGB;
 
-16
+f.
 
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Eingefügt durch Anhang Ziff. 4 der Finanzmarktprüfverordnung vom 5. Nov. 2014
-(AS 2014 4295). Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+die amtliche Liquidation nach den Artikeln 593–596 ZGB;
+
+SR 210
+SR 210
+
+Finanzinstitutsverordnung
+
+954.11
+
+g.
+
+die Erbenvertretung nach Artikel 602 Absatz 3 ZGB;
+
+h.
+
+die Konkursverwaltung nach den Artikeln 237 Absatz 2 und 240 des Bundesgesetzes vom 11. April 18894 über Schuldbetreibung und Konkurs
+(SchKG);
+
+i.
+
+die Sachwalterschaft nach Artikel 295 SchKG;
+
+j.
+
+Vollzugsaufgaben beim ordentlichen Nachlassvertrag nach Artikel 314 Absatz 2 SchKG;
+
+k
+
+die Tätigkeit als Liquidator bei einem Nachlassvertrag mit Vermögensabtretung nach Artikel 317 SchKG;
+
+l.
+
+der Untersuchungsauftrag nach Artikel 36 des Finanzmarktaufsichtsgesetzes
+vom 22. Juni 20075 (FINMAG);
+
+m. der Sanierungsauftrag nach Artikel 28 Absatz 3 des Bankengesetzes vom
+8. November 19346 (BankG), Artikel 67 Absatz 1 FINIG und Artikel 88 Absatz 1 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 20157 (FinfraG);
+n.
+
+die Konkursliquidation nach Artikel 33 Absatz 2 BankG, Artikel 67 Absatz 1 FINIG, Artikel 137 Absatz 3 des Kollektivanlagengesetzes vom
+23. Juni 20068 (KAG), Artikel 88 Absatz 1 FinfraG und Artikel 53 Absatz 3
+des Versicherungsaufsichtsgesetzes vom 17. Dezember 20049 (VAG);
+
+o.
+
+die Liquidation nach Artikel 23quinquies Absatz 1 BankG, Artikel 66 Absatz 2
+FINIG, Artikel 134 KAG, Artikel 87 Absatz 2 FinfraG und Artikel 52 VAG.
+
+Art. 7
+
+Befreiung
+(Art. 2 FINIG)
+
+Die Eidgenössische Finanzmarktaufsicht (FINMA) kann Verwalter von Kollektivvermögen in begründeten Fällen von Vorschriften des FINIG und dieser Verordnung
+ganz oder teilweise befreien, sofern:
+
+4
+5
+6
+7
+8
+9
+10
+
+a.
+
+der Schutzzweck des FINIG nicht beeinträchtigt wird; und
+
+b.
+
+ihnen die Verwaltung von Kollektivvermögen einzig von folgenden Personen übertragen worden ist:
+1. Bewilligungsträgern nach Artikel 2 Absatz 1 Buchstaben c und d sowie
+Absatz 2 Buchstaben f–i FINIG,
+2. Bewilligungsträgern nach Artikel 13 Absatz 2 Buchstaben b–d KAG10,
+oder
+
+SR 281.1
+SR 956.1
+SR 952.0
+SR 958.1
+SR 951.31
+SR 961.01
+SR 951.31
 
 3
 
@@ -212,102 +258,378 @@ Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
 
 Börsen und Effektenhandel
 
-3. Kapitel: Inländische Effektenhändler
-1. Abschnitt: Bewilligungsvoraussetzungen
-Art. 17
+3.
 
-Bewilligungsgesuch
-(Art. 10 Abs. 2 und Abs. 5, Art. 12–14, Art. 17 Abs. 1 BEHG)
+Art. 8
 
-1 Der Effektenhändler reicht der FINMA ein Bewilligungsgesuch ein. Dieses enthält
+ausländischen Gesellschaften, die hinsichtlich Organisation und Anlegerrechte einer Regelung unterstehen, die mit den Bestimmungen des
+FINIG und des KAG gleichwertig ist.
+Wesentliche Gruppengesellschaften
+(Art. 4 Abs. 2 FINIG)
 
-alle Angaben, die zur Beurteilung erforderlich sind, namentlich Angaben über:
+Die Funktionen einer Gruppengesellschaft sind für die bewilligungspflichtigen
+Tätigkeiten wesentlich, wenn sie notwendig sind für die Weiterführung wichtiger
+Geschäftsprozesse, namentlich in den Bereichen:
 a.
 
-den Geschäftsbereich (Art. 18);
+Liquiditätsmanagement;
 
 b.
 
-die Organisation (Art. 19);
-
-c.17 das interne Kontrollsystem (Art. 20);
-d.
-
-den Ort der Leitung (Art. 21);
-
-e.
-
-das Mindestkapital oder die Sicherheitsleistung (Art. 22);
-
-f.
-
-die verantwortlichen Mitarbeiterinnen und Mitarbeiter und die massgebend
-Beteiligten (Art. 23);
-
-g.
-
-die Eigenmittel und die Risikoverteilung (Art. 29);
-
-h.
-
-die Prüfgesellschaft (Art. 30).
-
-2 Der Effektenhändler legt dem Bewilligungsgesuch die erforderlichen Unterlagen
-
-bei, namentlich seine Statuten oder Gesellschaftsverträge und die Reglemente.
-Art. 18
-
-Umschreibung des Geschäftsbereichs
-(Art. 10 Abs. 2 Bst. a und Abs. 3 BEHG)
-
-1 Der Effektenhändler muss seinen Geschäftsbereich in den Statuten, den Gesell-
-
-schaftsverträgen oder Reglementen sachlich und geografisch genau umschreiben.
-2 Er gibt insbesondere an:
-
-a.
-
-mit welcher Art von Effekten er handelt und welche anderen Geschäfte er
-betreibt;
-
-b.
-
-an welchen Märkten er handelt;
+Tresorerie;
 
 c.
 
-für welche Art von Kunden er handelt.
+Risikomanagement;
 
-3 Der sachliche und geografische Geschäftsbereich muss den finanziellen Mitteln
+d.
 
-und der Betriebsorganisation entsprechen.
-4 Er gibt der FINMA an, bei welchen schweizerischen oder ausländischen Börsen er
+Stammdatenverwaltung und Rechnungswesen;
 
-Mitglied werden will.
-5 Will der Effektenhändler im Ausland eine Tochtergesellschaft, eine Zweignieder-
+e.
 
-lassung oder eine Vertretung betreiben, so liefert er der FINMA alle Angaben, die
-sie zur Beurteilung der Tätigkeit im Ausland benötigt, namentlich:
+Personal;
 
-17
+f.
+
+Informationstechnologie;
+
+g.
+
+Handel und Abwicklung;
+
+h.
+
+Recht und Compliance.
+
+2. Abschnitt: Gemeinsame Bestimmungen
+Art. 9
+
+Bewilligungsgesuch und Bewilligungspflicht
+(Art. 5 und 7 FINIG)
+
+1 Das Finanzinstitut reicht der FINMA ein Bewilligungsgesuch ein. Dieses enthält
+
+alle Angaben und Unterlagen, die zu seiner Beurteilung erforderlich sind, namentlich Angaben und Unterlagen zu:
 
 4
 
-Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-
-Börsenverordnung
-
-954.11
-
 a.
 
-einen Geschäftsplan, welcher insbesondere die Art der geplanten Geschäfte
-und die Organisationsstruktur beschreibt;
+der Organisation, insbesondere zu der Unternehmensführung und -kontrolle
+sowie zum Risikomanagement (Art. 9, 20, 21 und 33 FINIG);
 
 b.
 
-die Adresse der Geschäftsstelle im Ausland;
+dem Ort der Leitung (Art. 10 FINIG);
+
+c.
+
+der Gewähr (Art. 11 FINIG);
+
+d.
+
+den Aufgaben und deren allfälliger Übertragung (Art. 14, 19, 26, 27, 34, 35
+und 44 FINIG);
+
+e.
+
+dem Mindestkapital und den Sicherheiten (Art. 22, 28, 36 und 45 FINIG);
+
+f.
+
+den Eigenmitteln (Art. 23, 29, 37 und 46 FINIG);
+
+g.
+
+der Ombudsstelle (Art. 16 FINIG);
+
+h.
+
+der Aufsichtsorganisation und der Prüfgesellschaft (Art. 61–63 FINIG).
+
+Finanzinstitutsverordnung
+
+954.11
+
+2 Von der Pflicht zur Einholung einer Bewilligung als Verwalter von Kollektivver-
+
+mögen befreit sind Versicherungsunternehmen im Sinne des VAG11.
+3 Von der Pflicht zur Einholung einer Bewilligung als Trustee von der FINMA
+
+befreit werden können Trustees, die ausschliesslich als Trustees für Trusts tätig sind,
+die durch dieselbe Person oder zur Begünstigung derselben Familie errichtet wurden
+und die durch ein Finanzinstitut gehalten und überwacht werden, das über eine
+Bewilligung nach Artikel 5 Absatz 1 oder 52 Absatz 1 FINIG verfügt.
+Art. 10
+
+Änderung der Tatsachen
+(Art. 8 Abs. 2 FINIG)
+
+Als Änderungen von wesentlicher Bedeutung bei Finanzinstituten nach Artikel 8
+Absatz 2 FINIG gelten insbesondere:
+a.
+
+Änderungen der Organisations- und Gesellschafterdokumente;
+
+b.
+
+Änderungen bei den für die Verwaltung und Geschäftsführung betrauten
+Personen;
+
+c.
+
+Änderungen von Mindestkapital und Eigenmitteln, insbesondere das Unterschreiten der Mindestanforderungen;
+
+d.
+
+Tatsachen, die geeignet sind, den guten Ruf oder die Gewähr für eine einwandfreie Geschäftstätigkeit des Finanzinstituts oder der mit Geschäftsführungsaufgaben betrauten Personen sowie von Inhaberinnen und Inhabern einer qualifizierten Beteiligung in Frage zu stellen, namentlich die Einleitung
+von Strafverfahren;
+
+e.
+
+Tatsachen, die eine umsichtige und solide Geschäftstätigkeit des Finanzinstituts aufgrund von Einflussnahmen durch Inhaberinnen und Inhabern einer
+qualifizierten Beteiligung in Frage stellen.
+
+Art. 11
+
+Form der Zustellung
+(Art. 5, 7 und 8 FINIG)
+
+1 Die FINMA kann insbesondere für die folgenden Dokumente regeln, in welcher
+
+Form sie ihr zuzustellen sind:
+a.
+
+Bewilligungsgesuche von Finanzinstituten und dazugehörige Dokumente;
+
+b.
+
+Meldungen von Änderungen nach Artikel 8 FINIG und dazugehörige Dokumente.
+
+2 Sie kann einen Dritten als Zustellungsempfänger bezeichnen.
+
+Art. 12
+
+Organisation
+(Art. 9 FINIG)
+
+1 Finanzinstitute müssen ihre Organisation in ihren Organisationsgrundlagen festlegen.
+
+11
+
+SR 961.01
+
+5
+
+954.11
+
+Börsen und Effektenhandel
+
+2 Sie müssen ihren Geschäftsbereich in den massgeblichen Dokumenten sachlich
+
+und geografisch genau umschreiben. Der Geschäftsbereich und dessen geografische
+Ausdehnung müssen den finanziellen Möglichkeiten sowie der Betriebsorganisation
+entsprechen.
+3 Finanzinstitute müssen über das Personal verfügen, das ihrer Geschäftstätigkeit
+
+angemessen und entsprechend qualifiziert ist.
+4 Das
+
+Risikomanagement muss die gesamte Geschäftstätigkeit erfassen und so
+organisiert sein, dass sich alle wesentlichen Risiken feststellen, bewerten, steuern
+und überwachen lassen.
+Art. 13
+
+Gewähr
+(Art. 11 FINIG)
+
+1 Das Gesuch um Bewilligung für ein neues Finanzinstitut muss zu den mit der
+Verwaltung und Geschäftsführung betrauten Personen nach Artikel 11 Absätze 1
+und 2 FINIG sowie zu den Inhaberinnen und Inhabern einer qualifizierten Beteiligung nach Artikel 11 Absatz 3 FINIG insbesondere folgende Angaben und Unterlagen enthalten:
+
+a.
+
+zu natürlichen Personen:
+1. Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen am
+Finanzinstitut oder an anderen Gesellschaften und hängige Gerichtsund Verwaltungsverfahren,
+2. einen von der betreffenden Person unterzeichneten Lebenslauf,
+3. Referenzen,
+4. einen Auszug aus dem Strafregister und dem Betreibungsregister oder
+eine entsprechende Bestätigung;
+
+b.
+
+zu Gesellschaften:
+1. die Statuten,
+2. einen Auszug aus dem Handelsregister oder eine entsprechende Bestätigung,
+3. einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation
+und, gegebenenfalls, der Gruppenstruktur,
+4. Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
+
+2 Bei der Beurteilung des guten Rufes, der Gewähr für eine einwandfreie Geschäfts-
+
+tätigkeit sowie der erforderlichen fachlichen Qualifikationen der mit der Verwaltung
+und Geschäftsführung betrauten Personen sind unter anderem die vorgesehene
+Tätigkeit beim Finanzinstitut sowie die Art der beabsichtigten Anlagen zu berücksichtigen.
+3 Inhaberinnen
+
+und Inhaber einer qualifizierten Beteiligung müssen der FINMA
+gegenüber in einer Erklärung darlegen, ob sie die Beteiligung für eigene Rechnung
+oder treuhänderisch für Dritte halten und ob sie für diese Beteiligung Optionen oder
+ähnliche Rechte eingeräumt haben.
+
+6
+
+Finanzinstitutsverordnung
+
+954.11
+
+4 Wertpapierhäuser haben der FINMA innert 60 Tagen nach Abschluss des Ge-
+
+schäftsjahres eine Aufstellung der Personen einzureichen, die eine qualifizierte
+Beteiligung an ihnen haben. Die Aufstellung enthält Angaben über die Identität und
+die Beteiligungsquote aller am Abschlusstag qualifiziert Beteiligten sowie allfällige
+Veränderungen gegenüber dem Vorjahr. Über vorher nicht gemeldete Beteiligte sind
+zusätzlich die Angaben und Unterlagen nach Absatz 1 beizufügen.
+5 Halten
+
+wirtschaftlich oder in anderer Weise verbundene Personen gemeinsam
+mindestens 10 Prozent des Kapitals oder der Stimmen des Finanzinstituts oder
+beeinflussen Personen gemeinsam auf andere Weise die Geschäftstätigkeit des
+Finanzinstituts massgebend, so gelten diese als ein qualifizierter Beteiligter nach
+Artikel 11 Absatz 4 FINIG.
+Art. 14
+
+Öffentliches Angebot von Effekten auf dem Primärmarkt
+(Art. 12 FINIG)
+
+1 Ob ein öffentliches Angebot vorliegt, richtet sich nach Artikel 3 Buchstaben g und
+
+h des Finanzdienstleistungsgesetzes vom 15. Juni 201812 (FIDLEG).
+2 Angebote an Einrichtungen und Personen nach Artikel 65 Absätze 2 und 3 gelten
+
+nicht als öffentlich.
+Art. 15
+
+Übertragung von Aufgaben
+(Art. 14 Abs. 1 FINIG)
+
+1 Eine Übertragung von Aufgaben nach Artikel 14 Absatz 1 FINIG liegt vor, wenn
+
+Finanzinstitute einen Dienstleistungserbringer beauftragen, selbstständig und dauernd eine wesentliche Aufgabe ganz oder teilweise wahrzunehmen, und sich dadurch
+die der Bewilligung zugrunde liegenden Umstände ändern.
+2 Als wesentliche Aufgaben gelten:
+
+a.
+
+bei Vermögensverwaltern und Trustees: die Aufgaben nach Artikel 19
+FINIG;
+
+b.
+
+bei Verwaltern von Kollektivvermögen: die Aufgaben nach Artikel 26
+FINIG;
+
+c.
+
+bei Fondsleitungen: die Aufgaben nach den Artikeln 32, 33 Absatz 4 und 34
+FINIG;
+
+d.
+
+bei Wertpapierhäusern: die Aufgaben nach den Artikeln 41 und 44 FINIG.
+
+Art. 16
+
+Übertragbare Aufgaben
+(Art. 14 Abs. 1 FINIG)
+
+1 Finanzinstitute
+
+dürfen Dritten nur Aufgaben nach Artikel 14 Absatz 1 FINIG
+übertragen, die nicht in der Entscheidungskompetenz des Organs für die Geschäftsführung oder für die Oberleitung, Aufsicht und Kontrolle liegen müssen.
+
+12
+
+SR 950.1
+
+7
+
+954.11
+
+Börsen und Effektenhandel
+
+2 Durch die Übertragung darf die Angemessenheit der Betriebsorganisation nicht
+
+beeinträchtigt werden.
+3 Die Betriebsorganisation gilt insbesondere nicht mehr als angemessen, wenn ein
+
+Finanzinstitut:
+a.
+
+nicht über die notwendigen personellen Ressourcen und Fachkenntnisse zur
+Auswahl, Instruktion, Überwachung und Risikosteuerung des Dritten verfügt; oder
+
+b.
+
+nicht über die notwendigen Weisungs- und Kontrollrechte gegenüber dem
+Dritten verfügt.
+
+Art. 17
+
+Übertragung von Aufgaben: Verantwortlichkeit und Vorgehen
+(Art. 14 Abs. 1 FINIG)
+
+1 Die Finanzinstitute bleiben für die Erfüllung der aufsichtsrechtlichen Pflichten
+
+verantwortlich und wahren bei der Übertragung von Aufgaben die Interessen der
+Kundinnen und Kunden.
+2 Sie vereinbaren mit dem Dritten schriftlich oder in anderer Form, die den Nach-
+
+weis durch Text ermöglicht, welche Aufgaben übertragen werden. In der Vereinbarung ist insbesondere Folgendes zu regeln:
+a.
+
+die Kompetenzen und Verantwortlichkeiten;
+
+b.
+
+allfällige Befugnisse zur Weiterübertragung;
+
+c.
+
+die Rechenschaftspflicht des Dritten;
+
+d.
+
+die Kontrollrechte der Finanzinstitute.
+
+3 Finanzinstitute halten in ihren Organisationsgrundlagen die übertragenen Aufgaben
+
+sowie Angaben zur Möglichkeit der Weiterübertragung fest.
+4 Die Übertragung ist so auszugestalten, dass das Finanzinstitut, seine interne Revi-
+
+sion, die Prüfgesellschaft, die Aufsichtsorganisation und die FINMA die übertragene
+Aufgabe einsehen und prüfen können.
+Art. 18
+
+Auslandgeschäft
+(Art. 15 FINIG)
+
+1 Die Meldung, die ein Finanzinstitut der FINMA machen muss, bevor es im Aus-
+
+land tätig wird, muss alle zur Beurteilung der Tätigkeit nötigen Angaben und Unterlagen enthalten, namentlich:
+
+8
+
+a.
+
+einen Geschäftsplan, der insbesondere die Art der geplanten Geschäfte und
+die Organisationsstruktur beschreibt;
+
+b.
+
+den Namen und die Adresse der Geschäftsstelle im Ausland;
 
 c.
 
@@ -317,323 +639,75 @@ d.
 
 die Prüfgesellschaft;
 
+Finanzinstitutsverordnung
+
 e.
 
-die Aufsichtsbehörde im Gastland.
-
-Art. 19
-
-Organisation
-(Art. 10 Abs. 2 Bst. a und Abs. 3 BEHG)
-
-1 Der Effektenhändler sorgt für eine wirksame betriebsinterne Funktionentrennung
-
-zwischen Handel, Vermögensverwaltung und Abwicklung. Die FINMA kann in
-begründeten Einzelfällen Ausnahmen gestatten oder die Trennung weiterer Funktionen anordnen.
-2 Market Maker und Kundenhändler im Sinne von Artikel 2 Absatz 2, die nicht
-
-hauptsächlich im Finanzbereich tätig sind, müssen das Effektenhandelsgeschäft
-rechtlich verselbständigen.
-3 Der Effektenhändler legt zur Erfassung, Begrenzung und Überwachung der Risi-
-
-ken nach Artikel 26 Absatz 118 in einem Reglement oder in internen Richtlinien fest:
-a.
-
-die Grundzüge des Risikomanagements;
-
-b.
-
-die Zuständigkeit und das Verfahren für die Bewilligung von risikobehafteten Geschäften.
-
-Art. 2019
-
-Internes Kontrollsystem
-(Art. 10 Abs. 2 Bst. a und Abs. 3 BEHG)
-
-1 Der Effektenhändler sorgt für ein wirksames internes Kontrollsystem.
-2 Er betraut insbesondere eine von der Geschäftsführung unabhängige Stelle mit der
-
-internen Revision (interne Revisionsstelle beziehungsweise Inspektorat). Diese
-überprüft auch die Einhaltung der Informations-, der Sorgfalts- und der Treuepflichten nach Artikel 11 des Gesetzes.
-3 Die
-
-FINMA kann in begründeten Einzelfällen einen Effektenhändler von der
-Pflicht, eine interne Revisionsstelle zu bestellen, befreien.
-Art. 21
-
-Ort der Leitung
-(Art. 10 Abs. 2 Bst. a, Abs. 3 und Abs. 5 BEHG)
-
-1 Der Effektenhändler muss tatsächlich von der Schweiz aus geleitet werden. Vor-
-
-behalten bleiben allgemeine Weisungen und Entscheide im Rahmen der Konzernüberwachung, sofern der Effektenhändler Teil einer im Finanzbereich tätigen Grup18
-19
-
-Dieser Artikel hat heute eine neue Fassung.
-Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-
-5
-
 954.11
 
-Börsen und Effektenhandel
+den Namen und die Adresse der Aufsichtsbehörde im ausländischen Sitzoder Domizilstaat.
 
-pe bildet, welche einer angemessenen konsolidierten Aufsicht durch ausländische
-Aufsichtsbehörden untersteht.
-2 Die mit der Geschäftsführung des Effektenhändlers betrauten Personen müssen an
-
-einem Ort Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantwortlich ausüben können.
-Art. 22
-
-Mindestkapital und Sicherheitsleistung
-(Art. 10 Abs. 2 Bst. b und Abs. 3 BEHG)
-
-1 Der Effektenhändler muss über ein Mindestkapital von 1,5 Millionen Franken
-
-verfügen. Es muss voll eingezahlt sein. Bei Sacheinlagegründungen sind der Wert
-der eingebrachten Aktiven und der Umfang der Passiven durch eine zugelassene
-Prüfgesellschaft zu überprüfen. Dies gilt auch bei der Umwandlung eines bestehenden Unternehmens in einen Effektenhändler.20
-2 Bei natürlichen Personen und Personengesellschaften gelten als Kapital:
+2 Das Finanzinstitut muss der FINMA zudem melden:
 
 a.
 
-die Kapitalkonten; und
-
-b.21
-
-die Guthaben der unbeschränkt haftenden Gesellschafter, sofern aus einer
-schriftlichen Erklärung hervorgeht, dass sie unwiderruflich im Falle der Liquidation, des Konkurses oder Sanierungsverfahrens den Forderungen aller
-übrigen Gläubiger im Rang nachgehen und dass sie weder mit Forderungen
-des Effektenhändlers verrechnet noch aus Vermögenswerten des Effektenhändlers sichergestellt werden.
-
-3 Die Guthaben nach Absatz 2 können nur angerechnet werden, wenn aus einer bei
-
-der Prüfgesellschaft hinterlegten schriftlichen Erklärung die Verpflichtung des
-Effektenhändlers hervorgeht, keinen der zwei Kapitalbestandteile ohne vorgängige
-Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass der Mindestkapitalbetrag unterschritten wird.
-4 Die
-
-FINMA kann natürlichen Personen und Personengesellschaften gestatten,
-anstelle eines Mindestkapitals nach den Absätzen 2 und 3 eine Sicherheit von mindestens 1,5 Millionen Franken zu hinterlegen, zum Beispiel in Form einer Bankgarantie oder einer Bareinlage auf einem Sperrkonto bei einer Bank.
-
-5 In begründeten Einzelfällen kann die FINMA einen anderen Mindestansatz fest-
-
-legen.
-6 Für Banken gelten die Bestimmungen der Eigenmittelverordnung vom vom 1. Juni
-
-201222 (ERV).23
-
-20
-21
-22
-23
-
-6
-
-Fassung gemäss Anhang Ziff. 4 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in
-Kraft seit 1. Jan. 2015 (AS 2014 4295).
-Fassung gemäss Ziff. I der V vom 31. März 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2781).
-SR 952.03
-Fassung gemäss Anhang 6 Ziff. 3 der Eigenmittelverordnung vom 1. Juni 2012, in Kraft
-seit 1. Jan. 2013 (AS 2012 5441).
-
-Börsenverordnung
-
-Art. 23
-
-954.11
-
-Angaben über die verantwortlichen Mitarbeiterinnen und Mitarbeiter
-und die massgebend Beteiligten
-(Art. 10 Abs. 2 Bst. d, Abs. 3 und Art. 35 Abs. 2 BEHG)
-
-1 Der Effektenhändler muss in seinem Bewilligungsgesuch Angaben über die ver-
-
-antwortlichen Mitarbeiterinnen und Mitarbeiter und über die massgebend Beteiligten
-machen. Das Gesuch enthält insbesondere:
-a.
-
-bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, massgebende Beteiligungen an anderen Gesellschaften und hängige Gerichts- und
-Verwaltungsverfahren sowie einen unterzeichneten Lebenslauf, Referenzen
-und einen Strafregisterauszug;
+die Aufgabe der Geschäftstätigkeit im Ausland;
 
 b.
 
-bei Gesellschaften: die Statuten oder Gesellschaftsverträge, einen Auszug
-aus dem Handelsregister oder eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und, gegebenenfalls, der Gruppenstruktur sowie Angaben über abgeschlossene oder hängige
-Gerichts- und Verwaltungsverfahren.
-
-2 Das Bewilligungsgesuch enthält für die massgebend Beteiligten zusätzlich:
-
-a.
-
-die Beteiligungsquoten;
-
-b.
-
-die Erklärung nach Artikel 28 Absatz 2.
-
-3 Verantwortliche Mitarbeiterinnen und Mitarbeiter des Effektenhändlers nach Arti-
-
-kel 10 Absatz 2 Buchstabe d des Gesetzes sind:
-a.
-
-die Mitglieder des Organs für Oberleitung, Aufsicht und Kontrolle sowie der
-Geschäftsführung;
-
-b.24 die Leiterin oder der Leiter der internen Revisionsstelle.
-4 Massgebend
-
-(qualifiziert) beteiligt nach Artikel 10 Absatz 2 Buchstabe d des
-Gesetzes sind natürliche und juristische Personen, die direkt oder indirekt mindestens 10 Prozent des Kapitals oder der Stimmrechte eines Effektenhändlers halten
-oder dessen Geschäftstätigkeit auf andere Weise massgebend beeinflussen können.
-Art. 24
-
-Eintragung ins Handelsregister
-(Art. 10 Abs. 2 Bst. a und Abs. 3 BEHG)
-
-Ein neu gegründeter Effektenhändler darf sich erst zur Eintragung ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zur Aufnahme der Geschäftstätigkeit erteilt hat.
-
-24
-
-Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-
-7
-
-954.11
-
-Börsen und Effektenhandel
-
-2. Abschnitt: Geschäftsführung
-Art. 25
-
-Änderung der Bewilligungsvoraussetzungen
-(Art. 10 Abs. 6 und Art. 35 Abs. 2 BEHG)
-
-1 Der Effektenhändler meldet der FINMA jede Änderung der Bewilligungsvoraus-
-
-setzungen, insbesondere:
-a.
-
-jede Änderung der Statuten oder Gesellschaftsverträge und Reglemente;
-
-b.
-
-die Absicht, im Ausland eine Tochtergesellschaft, eine Zweigniederlassung
-oder eine Vertretung zu errichten, mit den Angaben nach Artikel 18 Absatz 5;
+jede wesentliche Änderung der Geschäftstätigkeit im Ausland;
 
 c.
 
-die Aufgabe oder jede wesentliche Änderung der Geschäftstätigkeit der
-Tochtergesellschaft, der Zweigniederlassung oder der Vertretung im Ausland;
+einen Wechsel der Prüfgesellschaft;
 
 d.
 
-für die Tochtergesellschaft, die Zweigniederlassung oder die Vertretung im
-Ausland den Wechsel der Prüfgesellschaft oder der zuständigen ausländischen Aufsichtsbehörde.
+einen Wechsel der Aufsichtsbehörde im ausländischen Sitz- oder Domizilstaat.
 
-2 Ein Wechsel der verantwortlichen Mitarbeiterinnen und Mitarbeiter muss nur der
+2. Kapitel: Finanzinstitute
+1. Abschnitt: Vermögensverwalter und Trustees
+Art. 19
 
-Prüfgesellschaft gemeldet werden.
-3 Der Effektenhändler darf erst Statutenänderungen zur Eintragung ins Handelsregis-
+Gewerbsmässigkeit
+(Art. 3 und 17 FINIG)
 
-ter anmelden und Reglementsänderungen in Kraft setzen, wenn die FINMA die
-entsprechenden Änderungen genehmigt hat.
-Art. 2625
+1 Vermögensverwalter und Trustees üben ihre Tätigkeit gewerbs- und im Sinne des
 
-Verpfändungsverträge
-(Art. 11a BEHG)
-
-Für Verpfändungsverträge ist Artikel 3326 der Bankenverordnung vom 17. Mai 197227
-anwendbar.
-Art. 27
-
-Börsenmitgliedschaft
-(Art. 10 Abs. 2 Bst. a und Abs. 6, Art. 35 Abs. 2 BEHG)
-
-Der Effektenhändler meldet der FINMA jedes Jahr innert 60 Tagen nach Abschluss
-des Geschäftsjahres, bei welchen schweizerischen und ausländischen Börsen er
-Mitglied ist.
-
-25
-26
-27
-
-8
-
-Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-Dieser Artikel ist aufgehoben. Siehe heute: das Bucheffektengesetz vom 3. Okt. 2008
-(SR 957.1).
-[1972 821, 1989 1772, 1995 253, 1996 45 3094, 1997 85 Art. 57 Ziff. 1, 1998 16,
-2003 4077, 2004 2777 2875, 2005 4849, 2006 4307 Anhang 7 Ziff. 1, 2008 1199 5363
-Anhang Ziff. 7, 2009 5279, 2011 3931, 2012 5435 5441 Anhang 6 Ziff. 2 7251 Art. 32.
-AS 2014 1269 Art. 67]. Siehe heute: die Bankenverordnung vom 30. April 2014
-(SR 952.02).
-
-Börsenverordnung
-
-Art. 28
-
-954.11
-
-Erwerb und Veräusserung massgebender Beteiligungen
-(Art. 10 Abs. 2 Bst. d, Abs. 6, und Art. 35 Abs. 2 BEHG)
-
-1 Jede natürliche oder juristische Person hat der FINMA Meldung zu erstatten, bevor
-
-sie direkt oder indirekt eine massgebende Beteiligung an einem nach schweizerischem Recht organisierten Effektenhändler erwirbt oder veräussert. Diese Meldepflicht besteht auch, wenn eine massgebende Beteiligung in solcher Weise vergrössert oder verkleinert wird, dass die Schwellen von 20, 33 oder 50 Prozent des Kapitals oder der Stimmen erreicht oder über- beziehungsweise unterschritten werden.
-2 Personen, die eine massgebende Beteiligung besitzen, müssen der FINMA eine
-
-Erklärung abgeben, ob sie die Beteiligung für eigene Rechnung oder treuhänderisch
-für Dritte erwerben und ob sie für diese Beteiligung Optionen oder ähnliche Rechte
-eingeräumt haben.
-3 Der Effektenhändler meldet der FINMA die Personen, welche die Voraussetzun-
-
-gen nach Absatz 1 erfüllen, sobald er davon Kenntnis erhält.
-4 Der Effektenhändler reicht der FINMA innert 60 Tagen nach Abschluss des Ge-
-
-schäftsjahres eine Aufstellung der an ihm massgebend Beteiligten ein. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote aller am Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen gegenüber dem
-Vorjahr.
-5 Die Meldungen nach den Absätzen 3 und 4 enthalten zusätzlich die Angaben und
-Unterlagen nach Absatz 2 und Artikel 23 Absatz 1, soweit die FINMA darüber nicht
-bereits aufgrund einer früheren Meldung verfügt.
-
-3. Abschnitt:
-Eigenmittel-, Risikoverteilungs- und Rechnungslegungsvorschriften
-Art. 2928
-
-Eigenmittel, Risikoverteilung und Rechnungslegung
-
-1 Die Bestimmungen der Eigenmittelverordnung vom 29. September 200629 sowie
-
-die Bestimmungen der Bankenverordnung vom 30. April 201430 (BankV) über die
-Jahresrechnung (Art. 25–42) gelten auch für Effektenhändler.31
-2 In begründeten Einzelfällen kann die FINMA ausnahmsweise:
-
-28
-29
-30
-31
-
+Geldwäschereirechts berufsmässig aus, wenn sie:
 a.
 
-Erleichterungen gewähren;
+damit pro Kalenderjahr einen Bruttoertrag von mehr als 50 000 Franken erzielen;
 
 b.
 
-Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effekten-
+pro Kalenderjahr mit mehr als 20 Vertragsparteien Geschäftsbeziehungen
+aufnehmen, die sich nicht auf eine einmalige Tätigkeit beschränken, oder
+pro Kalenderjahr mindestens 20 solche Beziehungen unterhalten; oder
 
-Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
-in Kraft seit 1. Jan. 2007 (AS 2006 4307).
-[AS 2006 4307, 2008 5363 Anhang Ziff. 8, 2009 6101, 2010 5429 und 2012 3539. AS
-2012 5441 Art. 149]. Siehe heute die V vom 1. Juni 2012 (SR 952.03).
-SR 952.02
-Fassung gemäss Anhang 2 Ziff. 6 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
+c.
+
+unbefristete Verfügungsmacht über fremde Vermögenswerte haben, die zu
+einem beliebigen Zeitpunkt 5 Millionen Franken überschreiten.
+
+2 Die Tätigkeit für Einrichtungen und Personen nach Artikel 2 Absatz 2 Buchsta-
+
+ben a, b, d und e FINIG wird für die Beurteilung der Gewerbsmässigkeit nicht
+berücksichtigt.
+3 Die Absätze 1 und 2 gelten nicht für Vermögensverwalter nach Artikel 24 Absatz 2
+
+FINIG.
+Art. 20
+
+Zusatzbewilligung
+(Art. 6 FINIG)
+
+1 Vermögensverwalter, die auch als Trustees tätig werden wollen, brauchen dafür
+
+eine Zusatzbewilligung.
+2 Trustees, die auch als Vermögensverwalter tätig werden wollen, brauchen dafür
+
+eine Zusatzbewilligung.
 
 9
 
@@ -641,111 +715,1614 @@ seit 1. Jan. 2015 (AS 2014 1269).
 
 Börsen und Effektenhandel
 
-händler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung
-vom 29. September 2006 in kürzeren zeitlichen Abständen erstellt.
-3 Bei
+Art. 21
 
-nicht dem Bankengesetz vom 8. November 1934 (BankG)32 unterstellten
-Effektenhändlern müssen die Eigenmittel mindestens einen Viertel der jährlichen
-Vollkosten betragen, wenn:
+Anspruch auf Unterstellung unter eine Aufsichtsorganisation
+(Art. 7 Abs. 2 FINIG)
+
+1 Vermögensverwalter und Trustees haben Anspruch auf Unterstellung unter eine
+
+Aufsichtsorganisation, wenn ihre internen Vorschriften und ihre Betriebsorganisation sicherstellen, dass die aufsichtsrechtlichen Vorgaben erfüllt werden.
+2 Eine Aufsichtsorganisation kann die Unterstellung davon abhängig machen, dass
+
+die Vermögensverwalter und Trustees einem besonderen gesetzlichen Berufsgeheimnis unterstehen.
+Art. 22
+
+Änderung der Tatsachen
+(Art. 8 FINIG)
+
+1 Vermögensverwalter und Trustees melden der Aufsichtsorganisation Änderungen
+
+von Tatsachen, die der Bewilligung zugrunde liegen. Diese leitet die Änderungen
+periodisch der FINMA weiter.
+2 Ist
+
+nach Artikel 8 Absatz 2 FINIG eine Bewilligung erforderlich, so hört die
+FINMA die Aufsichtsorganisation im Rahmen ihrer Beurteilung an.
+Art. 23
+
+Organisation
+(Art. 9 FINIG)
+
+1 Die unterschriftsberechtigten Personen müssen zu zweien zeichnen. Vorbehalten
+
+bleibt Artikel 20 Absatz 2 FINIG.
+2 Vermögensverwalter und Trustees müssen durch eine Person vertreten werden
+
+können, die Wohnsitz in der Schweiz hat. Diese Person muss Mitglied des Organs
+für die Geschäftsführung oder des Organs für die Oberleitung, Aufsicht und Kontrolle nach Absatz 3 sein. Vorbehalten bleibt Artikel 20 Absatz 2 FINIG.
+3 Vorbehältlich Artikel 20 Absatz 2 FINIG kann die FINMA vom Vermögensver-
+
+walter oder vom Trustee verlangen, dass er ein Organ für die Oberleitung, Aufsicht
+und Kontrolle bestimmt, dessen Mitglieder mehrheitlich nicht dem Organ für die
+Geschäftsführung angehören, sofern:
 a.
 
-die Anforderungen nach Artikel 42 und 43 ERV33 geringer sind; und
+er zehn oder mehr Vollzeitstellen oder einen jährlichen Bruttoertrag von
+mehr als 5 Millionen Franken aufweist; und
 
 b.
 
-das harte Kernkapital nach Artikel 21 ERV 10 Millionen Franken nicht erreicht.34
+Art und Umfang seiner Tätigkeit es erfordern.
 
-4 Als Vollkosten gelten die Aufwendungen, die in der Erfolgsrechnung des letzten
+Art. 24
 
-Jahresabschlusses unter folgenden Positionen nach Anhang 1 der BankV ausgewiesen sind:
+Aufgaben
+(Art. 19 FINIG)
+
+1 Der Vermögensverwalter sorgt dafür, dass die ihm zur Verwaltung anvertrauten
+
+Vermögenswerte gesondert für jede Kundin und jeden Kunden bei einer Bank nach
+dem BankG13, einem Wertpapierhaus nach dem FINIG oder einem sonstigen Institut, das einer Aufsicht untersteht, die derjenigen in der Schweiz gleichwertig ist,
+aufbewahrt werden.
+
+13
+
+10
+
+SR 952.0
+
+Finanzinstitutsverordnung
+
+954.11
+
+2 Er verwaltet die Vermögenswerte gestützt auf eine schriftliche oder eine in anderer
+
+Form, die den Nachweis durch Text ermöglicht, erteilte Vollmacht. Die Vollmacht
+muss sich auf Verwaltungshandlungen beschränken. Ist der Vermögensverwalter mit
+der Erbringung weiterer Dienstleistungen beauftragt, welche weiterreichende Vollmachten erfordern, so dokumentiert er die Grundlagen und die Ausübung dieser
+Tätigkeiten.
+3 Vermögensverwalter treffen Massnahmen, um den Abbruch des Kontakts zu den
+
+Kundinnen und Kunden zu vermeiden und dem Entstehen nachrichtenloser Kundenbeziehungen entgegenzuwirken. Tritt Nachrichtenlosigkeit bei einer Geschäftsbeziehung ein, so unternimmt der Vermögensverwalter geeignete Schritte, nachrichtenlose Vermögenswerte den Berechtigten zukommen zu lassen.
+4 Absatz 2 gilt für Trustees sinngemäss. Darüber hinaus müssen Trustees im Rah-
+
+men des auf den Trust anwendbaren Rechts:
+a.
+
+im bestmöglichen Interesse der Begünstigten und mit der erforderlichen
+Fachkenntnis, Sorgfalt und Gewissenhaftigkeit handeln;
+
+b.
+
+angemessene organisatorische Vorkehrungen treffen, um Interessenkonflikte
+zu vermeiden oder die Benachteiligung der Begünstigten durch Interessenkonflikte auszuschliessen.
+
+5 Erhöht die Ausübung zusätzlicher Dienstleistungen die Risiken bei Vermögens-
+
+verwaltern und Trustees, so ist diesen im Rahmen der Aufsicht (Art. 61 und 62
+FINIG) Rechnung zu tragen.
+Art. 25
+
+Qualifizierte Geschäftsführerinnen und Geschäftsführer
+(Art. 20 FINIG)
+
+1 Eine qualifizierte Geschäftsführerin oder ein qualifizierter Geschäftsführer erfüllt
+
+die Anforderungen an Ausbildung und Berufserfahrung im Zeitpunkt der Übernahme der Geschäftsführung, wenn sie oder er Folgendes nachweist:
+a.
+
+eine Berufserfahrung von fünf Jahren:
+1. bei Vermögensverwaltern in der Vermögensverwaltung für Dritte,
+2. bei Trustees im Rahmen von Trusts; und
+
+b.
+
+eine Ausbildung von mindestens 40 Stunden:
+1. bei Vermögensverwaltern in der Vermögensverwaltung für Dritte,
+2. bei Trustees im Rahmen von Trusts.
+
+2 In begründeten Fällen kann die FINMA Ausnahmen von diesen Anforderungen
+
+gewähren.
+3 Vermögensverwalter
+
+und Trustees halten die erworbenen Kompetenzen durch
+regelmässige Fortbildung aufrecht.
+
+4 Sie haben die erforderlichen Vorkehrungen zur Fortführung des Geschäftsbetriebs
+
+zu treffen für den Fall, dass die qualifizierte Geschäftsführerin oder der qualifizierte
+Geschäftsführer verhindert ist oder stirbt. Werden dabei Dritte ausserhalb des Unternehmens beigezogen, so sind die Kundinnen und Kunden darüber zu informieren.
+Im Übrigen gilt Artikel 14 FINIG.
+11
+
+954.11
+Art. 26
+
+Börsen und Effektenhandel
+
+Risikomanagement und interne Kontrolle
+(Art. 9 und 21 FINIG)
+
+1 Vermögensverwalter und Trustees regeln die Grundzüge des Risikomanagements
+
+und bestimmen ihre Risikotoleranz.
+2 Die
+
+Unabhängigkeit des Risikomanagements und der internen Kontrolle von
+ertragsorientierten Tätigkeiten ist nicht erforderlich, wenn der Vermögensverwalter
+oder Trustee:
+a.
+
+eine Unternehmensgrösse von fünf oder weniger Vollzeitstellen oder einen
+jährlichen Bruttoertrag von weniger als 2 Millionen Franken aufweist; und
+
+b.
+
+ein Geschäftsmodell ohne erhöhte Risiken verfolgt.
+
+3 Die Schwellenwerte nach Absatz 2 Buchstabe a müssen in zwei von drei vergan-
+
+genen Geschäftsjahren erreicht oder in der Geschäftsplanung vorgesehen sein.
+4 Hat
+
+der Vermögensverwalter oder der Trustee ein Organ für die Oberleitung,
+Aufsicht und Kontrolle nach Artikel 23 Absatz 3 und ist sein jährlicher Bruttoertrag
+höher als 10 Millionen Franken, so kann die FINMA, sofern Art und Umfang von
+dessen Tätigkeit es erfordern, die Bestimmung einer von der Geschäftsführung
+unabhängigen internen Revision verlangen.
+Art. 27
+
+Mindestkapital
+(Art. 22 Abs. 1 FINIG)
+
+1 Das Mindestkapital muss bei der Aktiengesellschaft und der Kommanditaktienge-
+
+sellschaft durch das Aktien- und Partizipationskapital, bei der Gesellschaft mit
+beschränkter Haftung durch das Stammkapital und bei der Genossenschaft durch das
+Genossenschaftskapital aufgebracht sein.
+2 Bei
+
+Personengesellschaften und Einzelunternehmen muss das Mindestkapital
+aufgebracht sein durch:
+a.
+
+die Kapitalkonten;
+
+b.
+
+die Kommandite;
+
+c.
+
+die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter.
+
+3 Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterin-
+
+nen und Gesellschafter können nur an das Mindestkapital angerechnet werden,
+sofern aus einer Erklärung hervorgeht, dass:
+
+12
+
+a.
+
+sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang
+nachgehen; und
+
+b.
+
+sich der Vermögensverwalter oder der Trustee verpflichtet hat:
+1. sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen
+Vermögenswerten sicherzustellen,
+
+Finanzinstitutsverordnung
+
+2.
+
+954.11
+
+keinen der Kapitalbestandteile nach Absatz 2 Buchstaben a und c ohne
+vorgängige Zustimmung der Aufsichtsorganisation so weit herabzusetzen, dass das Mindestkapital unterschritten wird.
+
+4 Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer
+
+anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der
+Aufsichtsorganisation zu hinterlegen.
+5 Die FINMA kann Personengesellschaften und Einzelunternehmen gestatten, an-
+
+stelle des Mindestkapitals eine Sicherheit, namentlich eine Bankgarantie oder eine
+Bareinlage, auf einem Sperrkonto bei einer Bank zu hinterlegen, die dem Mindestkapital nach Artikel 22 Absatz 1 FINIG entspricht.
+Art. 28
+
+Höhe der Eigenmittel
+(Art. 23 FINIG)
+
+1 Die nach Artikel 23 FINIG vorgeschriebenen Eigenmittel sind dauernd einzuhal-
+
+ten.
+2 Als Fixkosten nach Artikel 23 Absatz 2 FINIG gelten:
+
 a.
 
 Personalaufwand;
 
 b.
 
-Sachaufwand;
+betrieblicher Geschäftsaufwand;
 
 c.
 
-Wertberichtigungen auf Beteiligungen sowie Abschreibungen auf Sachanlagen und immateriellen Werten;
+Abschreibungen auf dem Anlagevermögen;
 
 d.
 
-Veränderungen von Rückstellungen und übrigen Wertberichtigungen sowie
-Verlusten, sofern ein Nettoaufwand ausgewiesen wird.35
+Aufwand für Wertberichtigungen, Rückstellungen und Verluste.
 
-Art. 29a36
+3 Der Teil des Personalaufwandes, der ausschliesslich vom Geschäftsergebnis ab-
 
-Einlagensicherung
-(Art. 17, Art. 19 und 36a BEHG)
+hängig ist oder auf den kein Rechtsanspruch besteht, ist vom Personalaufwand
+abzuziehen.
+4 Die FINMA kann in begründeten Fällen Erleichterungen gewähren.
 
-1 Effektenhändler, die privilegierte Einlagen nach Artikel 37a des BankG37 besitzen,
+Art. 29
 
-müssen im Umfang ihrer Sicherungspflicht nach Artikel 37h Absatz 3 des Bankengesetzes liquide Aktiva halten. Die zu haltenden liquiden Aktiva setzen sich aus
-Aktiva der Kategorie 1 oder 2 nach Artikel 15a beziehungsweise 15b der Liquiditätsverordnung vom 30. November 201238 zusammen. Die Anforderungen nach
-Artikel 18 Absätze 1, 2 und 4 der Liquiditätsverordnung sind entsprechend anwendbar.39
-2 Die Prüfgesellschaft prüft im Rahmen ihrer Prüftätigkeit, ob die notwendige Zu-
+Anrechenbare Eigenmittel
+(Art. 23 FINIG)
 
-satzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Prüfbericht fest.40
+1 Juristische Personen können an die Eigenmittel anrechnen:
 
-32
-33
-34
-35
-36
-37
-38
-39
-40
+14
 
-10
+a.
 
-SR 952.0
-SR 952.03
-Fassung gemäss Anhang 6 Ziff. 3 der Eigenmittelverordnung vom 1. Juni 2012, in Kraft
-seit 1. Jan. 2013 (AS 2012 5441).
-Fassung gemäss Anhang 2 Ziff. 6 der Bankenverordnung vom 30. April 2014, in Kraft
-seit 1. Jan. 2015 (AS 2014 1269).
-Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 4849).
-SR 952.0
-SR 952.06
-Fassung gemäss Anhang 4 Ziff. 2 der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 2321).
-Fassung gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+das liberierte Aktien- und Partizipationskapital bei der Aktien- und der
+Kommanditaktiengesellschaft, das Stammkapital bei der Gesellschaft mit
+beschränkter Haftung und das Genossenschaftskapital bei der Genossenschaft;
 
-Börsenverordnung
+b.
+
+die gesetzlichen und anderen Reserven;
+
+c.
+
+den Gewinnvortrag;
+
+d.
+
+den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten
+Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR14 des Zwischenabschlusses oder der Jahresrechnung die
+vorgesehenen Zusicherungen ergeben;
+
+SR 220
+
+13
+
+954.11
+e.
+
+Börsen und Effektenhandel
+
+stille Reserven, sofern sie auf einem besonderen Konto ausgeschieden und
+als Eigenmittel gekennzeichnet werden und ihre Anrechenbarkeit im Rahmen der Prüfung nach Artikel 62 FINIG bestätigt wird.
+
+2 Personengesellschaften und Einzelunternehmen können an die Eigenmittel anrech-
+
+nen:
+a.
+
+die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter, wenn die Voraussetzungen nach Artikel 27
+Absatz 3 erfüllt sind;
+
+b.
+
+die Kommandite.
+
+3 Zudem dürfen Vermögensverwalter und Trustees ihnen gewährte Darlehen, ein-
+
+schliesslich Obligationenanleihen mit einer Laufzeit von mindestens fünf Jahren, an
+die Eigenmittel anrechnen, sofern aus einer Erklärung hervorgeht, dass:
+a.
+
+die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger
+im Rang nachgehen; und
+
+b.
+
+sich der Vermögensverwalter oder der Trustee verpflichtet hat, sie weder mit
+eigenen Forderungen zu verrechnen noch mit eigenen Vermögenswerten sicherzustellen.
+
+4 Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer
+
+anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der
+Aufsichtsorganisation zu hinterlegen.
+Art. 30
+
+Abzüge bei der Berechnung der Eigenmittel
+(Art. 23 FINIG)
+
+Bei der Berechnung der Eigenmittel sind abzuziehen:
+
+14
+
+a.
+
+der Verlustvortrag und der Verlust des laufenden Geschäftsjahres;
+
+b.
+
+ein ungedeckter Wertberichtigungs- und Rückstellungsbedarf des laufenden
+Geschäftsjahres;
+
+c.
+
+bei Darlehen nach Artikel 29 Absatz 3: pro Jahr 20 Prozent des ursprünglichen Nominalbetrags für die letzten fünf Jahre vor der Rückzahlung;
+
+d.
+
+immaterielle Werte, einschliesslich der Gründungs- und Organisationskosten
+und des Goodwills, mit Ausnahme von Software;
+
+e.
+
+bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die
+von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft;
+
+f.
+
+bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft;
+
+g.
+
+der Buchwert der Beteiligungen.
+
+Finanzinstitutsverordnung
+
+Art. 31
 
 954.11
 
-4. Abschnitt: Journalführungs- und Meldepflichten41
-Art. 3042
+Sicherheiten
+(Art. 22 Abs. 2 und 23 FINIG)
 
-Journalführungspflicht
-(Art. 15 Abs. 1 BEHG)
+1 Angemessene Sicherheiten liegen vor, wenn die massgeblichen Bestimmungen
 
-1 Der Effektenhändler zeichnet sämtliche bei ihm eingegangenen Aufträge und von
+betreffend Eigenmittel eingehalten werden.
+2 An die Hälfte der Eigenmittel angerechnet werden können Berufshaftpflichtversi-
+
+cherungen, soweit sie die Risiken des Geschäftsmodells decken.
+3 Die FINMA regelt die Einzelheiten zur Berufshaftpflichtversicherung, insbesonde-
+
+re betreffend Laufzeit, Kündigungsfrist, die Höhe des Versicherungsschutzes, die zu
+deckenden Berufshaftungsrisiken und die Meldepflichten.
+Art. 32
+
+Rechnungslegung
+(Art. 9, 22 und 23 FINIG)
+
+1 Auf Vermögensverwalter und Trustees kommen die Rechnungslegungsvorschrif-
+
+ten des OR15 zur Anwendung. Artikel 957 Absätze 2 und 3 OR sind nicht anwendbar.
+2 Unterliegen die Vermögensverwalter und Trustees strengeren spezialgesetzlichen
+
+Rechnungslegungsvorschriften, so gehen diese vor.
+Art. 33
+
+Interne Dokumentation
+(Art. 9 FINIG)
+
+Die interne Dokumentation der Vermögensverwalter und Trustees muss es der
+Prüfgesellschaft, der Aufsichtsorganisation und der FINMA ermöglichen, sich ein
+zuverlässiges Bild über die Geschäftstätigkeit zu bilden.
+
+2. Abschnitt: Verwalter von Kollektivvermögen
+Art. 34
+
+Berechnung der Schwellenwerte
+(Art. 24 Abs. 1 und 2 FINIG)
+
+1 Für die Berechnung der Schwellenwerte der vom Verwalter von Kollektivvermö-
+
+gen verwalteten kollektiven Kapitalanlagen im Sinne von Artikel 24 Absatz 2 Buchstabe a FINIG gilt Folgendes:
+a.
+
+15
+
+Den verwalteten Vermögenswerten zuzurechnen sind sämtliche schweizerischen und ausländischen kollektiven Kapitalanlagen, die vom selben Verwalter verwaltet werden, unabhängig davon, ob er diese direkt oder über eine Übertragung verwaltet oder über eine Gesellschaft, mit der er verbunden
+ist durch:
+1. eine einheitliche Geschäftsführung;
+2. ein gemeinsames Kontrollverhältnis; oder
+3. eine wesentliche direkte oder indirekte Beteiligung.
+
+SR 220
+
+15
+
+954.11
+
+Börsen und Effektenhandel
+
+b.
+
+Der Wert der Vermögenswerte wird unter Berücksichtigung einer allfälligen
+Hebelwirkung mindestens auf Quartalsbasis errechnet.
+
+c.
+
+Für kollektive Kapitalanlagen, die vor mehr als zwölf Monaten aufgesetzt
+wurden, kann der Schwellenwert auf der Basis des Durchschnittswerts der
+Vermögenswerte der letzten vier Quartale errechnet werden.
+
+d.
+
+Der Wert der kollektiven Kapitalanlagen nach Artikel 24 Absatz 2 Buchstabe a Ziffer 2 FINIG berechnet sich aufgrund der Kapitalzusagen oder des
+Nominalwertes der betreffenden kollektiven Kapitalanlagen, sofern die diesen zugrunde liegenden Anlagen keinen Preis haben, der sich aus dem Handel an einem geregelten Markt ergibt.
+
+2 Für die Berechnung der Schwellenwerte der vom Verwalter von Kollektivvermö-
+
+gen verwalteten Vermögenswerte von Vorsorgeeinrichtungen im Sinne von Artikel 24 Absatz 2 Buchstabe b FINIG gilt Folgendes:
+a.
+
+Einzubeziehen sind Vermögenswerte folgender Vorsorgeeinrichtungen:
+1. registrierter und nicht registrierter Vorsorgeeinrichtungen;
+2. patronaler Wohlfahrtsfonds;
+3. Anlagestiftungen;
+4. Säule-3a-Stiftungen;
+5. Freizügigkeitsstiftungen.
+
+b.
+
+Ob der Schwellenwert der 100 Millionen Franken erreicht wird, errechnet
+der Verwalter auf Quartalsbasis.
+
+c.
+
+Ob der Schwellenwert der 20 Prozent im obligatorischen Bereich erreicht
+wird, errechnet die Vorsorgeeinrichtung jährlich. Sie teilt den errechneten
+Wert dem Verwalter mit.
+
+3 Schwellenwerte nach Artikel 24 Absatz 2 Buchstaben a und b FINIG werden nicht
+
+addiert.
+4 Die FINMA regelt die Einzelheiten zur Berechnung der Schwellenwerte und der
+
+Hebelwirkung nach den Absätzen 1 und 2.
+Art. 35
+
+Verfahren bei Überschreitung der Schwellenwerte
+(Art. 24 Abs. 1 und 2 FINIG)
+
+1 Überschreitet ein Verwalter einen Schwellenwert nach Artikel 24 Absatz 2 FINIG,
+
+so muss er dies innerhalb von 10 Tagen der FINMA melden.
+2 Er
+
+muss ihr innerhalb von 90 Tagen ein Bewilligungsgesuch nach Artikel 24
+Absatz 1 FINIG einreichen, wenn er nicht innert dieser Frist Änderungen an seinem
+Geschäftsmodell vornimmt, welche ein erneutes Überschreiten der Schwellenwerte
+als unwahrscheinlich erscheinen lassen.
+
+3 Werden Anpassungen am Geschäftsmodell im Sinne von Absatz 2 während eines
+
+laufenden Bewilligungsverfahrens vorgenommen, so wird das Bewilligungsverfahren gegenstandslos.
+
+16
+
+Finanzinstitutsverordnung
+
+Art. 36
+
+954.11
+
+Bewilligung als Verwalter von Kollektivvermögen
+(Art. 24 Abs. 3 FINIG)
+
+Die FINMA erteilt einem Vermögensverwalter nach Artikel 24 Absatz 2 FINIG eine
+Bewilligung nach Artikel 24 Absatz 3 FINIG, wenn:
+a.
+
+dieser seinen Sitz in der Schweiz hat;
+
+b.
+
+die Bewilligungsvoraussetzungen nach Artikel 24 Absatz 1 FINIG erfüllt
+sind; und
+
+c.
+
+das schweizerische oder das anwendbare ausländische Recht vorsieht, dass
+die Verwaltung von Kollektivvermögen nur einem beaufsichtigten Verwalter
+von Kollektivvermögen übertragen werden kann.
+
+Art. 37
+
+Organisation
+(Art. 9 FINIG)
+
+1 Die unterschriftsberechtigten Personen müssen zu zweien zeichnen.
+2 Verwalter von Kollektivvermögen müssen durch eine Person vertreten werden
+
+können, die Wohnsitz in der Schweiz hat. Diese Person muss Mitglied des Organs
+für die Geschäftsführung oder des Organs für die Oberleitung, Aufsicht und Kontrolle sein.
+3 Das Organ für die Geschäftsführung muss aus mindestens zwei Personen bestehen.
+4 Verwalter von Kollektivvermögen müssen ein besonderes Organ für die Oberlei-
+
+tung, Aufsicht und Kontrolle bestimmen.
+5 Die FINMA kann in begründeten Fällen von diesen Anforderungen abweichen; sie
+
+kann insbesondere Ausnahmen von der Pflicht nach Absatz 4 gewähren, sofern Art
+und Umfang der Tätigkeit es erfordern, insbesondere wenn das Unternehmen zehn
+oder weniger Vollzeitstellen oder einen jährlichen Bruttoertrag von weniger als 5
+Millionen Franken aufweist.
+Art. 38
+
+Organ für die Oberleitung, Aufsicht und Kontrolle
+(Art. 9 FINIG)
+
+1 Die Mehrheit der Mitglieder des Organs für die Oberleitung, Aufsicht und Kontrol-
+
+le darf nicht dem Organ für die Geschäftsführung angehören.
+2 Die oder der Vorsitzende darf nicht gleichzeitig den Vorsitz des Organs für die
+
+Geschäftsführung innehaben.
+3 Mindestens ein Drittel der Mitglieder muss unabhängig sein von den Personen, die
+
+eine qualifizierte Beteiligung am Verwalter von Kollektivvermögen und den Gesellschaften desselben Konzerns oder derselben Gruppe innehaben. Ausgenommen sind
+Verwalter von Kollektivvermögen, die Teil einer von der FINMA konsolidiert
+beaufsichtigten Finanzgruppe sind.
+4 Die FINMA kann in begründeten Fällen von diesen Anforderungen Abweichungen
+
+gewähren.
+
+17
+
+954.11
+Art. 39
+
+Börsen und Effektenhandel
+
+Aufgaben
+(Art. 26 FINIG)
+
+1 Als administrative Tätigkeit nach Artikel 26 Absatz 3 FINIG, die ein Verwalter
+
+von Kollektivvermögen im Rahmen seiner Aufgaben nach Artikel 26 FINIG ausführen kann, gilt namentlich die Annahme und Übermittlung von Aufträgen im Namen
+und für Rechnung von Kundinnen und Kunden, die Finanzinstrumente zum Gegenstand haben. Vorbehalten bleibt Artikel 35 FINIG.
+2 Ein Verwalter von Kollektivvermögen, der auch die individuelle Vermögensver-
+
+waltung nach Artikel 6 Absatz 4 in Verbindung mit Artikel 17 Absatz 1 FINIG
+anbietet, darf das Vermögen der Anlegerin oder des Anlegers weder ganz noch
+teilweise in Anteilen der von ihm verwalteten kollektiven Kapitalanlagen anlegen, es
+sei denn, die Kundin oder der Kunde hat zuvor eine allgemeine Zustimmung gegeben.
+3 Erhöht die Ausübung zusätzlicher Dienstleistungen die Risiken bei Verwaltern von
+
+Kollektivvermögen, so ist diesen im Rahmen der Aufsicht (Art. 61 und 63 FINIG)
+Rechnung zu tragen.
+Art. 40
+
+Übertragung von Aufgaben
+(Art. 14 und 27 FINIG)
+
+1 Ob bei einer Übertragung von Anlageentscheiden die erforderliche Bewilligung
+
+nach Artikel 14 Absatz 1 FINIG vorliegt, bemisst sich nach Artikel 24 FINIG.
+Ausländische Verwalter von Kollektivvermögen müssen über eine mindestens
+gleichwertige Bewilligung und Aufsicht verfügen.
+2 Verlangt das ausländische Recht eine Vereinbarung über Zusammenarbeit und
+
+Informationsaustausch mit den ausländischen Aufsichtsbehörden, so dürfen Anlageentscheide nur auf Verwalter von Kollektivvermögen im Ausland übertragen werden, wenn eine solche Vereinbarung zwischen der FINMA und den für die betreffenden Anlageentscheide relevanten ausländischen Aufsichtsbehörden besteht.
+Art. 41
+
+Risikomanagement und interne Kontrolle
+(Art. 9 FINIG)
+
+1 Verwalter
+
+von Kollektivvermögen müssen über ein angemessen ausgestattetes
+Risikomanagement und eine wirksame interne Kontrolle verfügen, die insbesondere
+die Einhaltung der rechtlichen und unternehmensinternen Vorschriften gewährleistet
+(Compliance).
+
+2 Sie regeln die Grundzüge des Risikomanagements und bestimmen ihre Risikotole-
+
+ranz.
+3 Sie trennen die Funktionen des Risikomanagements und der Compliance funktio-
+
+nal und hierarchisch von den operativen Geschäftseinheiten, insbesondere von der
+Funktion der Anlageentscheide (Portfoliomanagement).
+4 Die Festlegung, Sicherstellung und Überwachung des internen Kontrollsystems
+
+(IKS) obliegen dem Organ für die Oberleitung, Aufsicht und Kontrolle des Verwalters von Kollektivvermögen. Dieses bestimmt auch die Risikotoleranz.
+
+18
+
+Finanzinstitutsverordnung
+
+954.11
+
+5 Das Organ für die Geschäftsführung setzt die entsprechenden Vorgaben des Or-
+
+gans für die Oberleitung, Aufsicht und Kontrolle um, entwickelt geeignete Richtlinien, Verfahren sowie Prozesse und stellt eine angemessene periodische Berichterstattung an das Organ für die Oberleitung, Aufsicht und Kontrolle sicher.
+6 Die Absätze 4 und 5 gelten nicht für Verwalter von Kollektivvermögen, denen
+
+gestützt auf Artikel 37 Absatz 5 eine Ausnahme gewährt wird.
+7 Besteht nach Artikel 37 Absatz 4 ein Organ für die Oberleitung, Aufsicht und
+
+Kontrolle, so kann die FINMA zudem die Bestimmung einer von der Geschäftsführung unabhängigen internen Revision verlangen, sofern Art und Umfang der Tätigkeit es erfordern.
+8 Die FINMA kann in begründeten Fällen von diesen Anforderungen abweichen.
+9 Sie regelt die Einzelheiten.
+
+Art. 42
+
+Mindestkapital
+(Art. 28 Abs. 1 und 3 FINIG)
+
+1 Das
+
+Mindestkapital von Verwaltern von Kollektivvermögen muss mindestens
+200 000 Franken betragen und voll einbezahlt sein. Es ist dauernd einzuhalten.
+
+2 Das Mindestkapital muss bei der Aktiengesellschaft und der Kommanditaktienge-
+
+sellschaft durch das Aktien- und Partizipationskapital und bei der Gesellschaft mit
+beschränkter Haftung durch das Stammkapital aufgebracht sein.
+3 Bei Personengesellschaften muss das Mindestkapital aufgebracht sein durch:
+
+a.
+
+die Kapitalkonten;
+
+b.
+
+die Kommandite;
+
+c.
+
+die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter.
+
+4 Die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterin-
+
+nen und Gesellschafter können nur an das Mindestkapital angerechnet werden,
+sofern aus einer Erklärung hervorgeht, dass:
+a.
+
+sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang
+nachgehen; und
+
+b.
+
+sich der Verwalter von Kollektivvermögen verpflichtet hat:
+1. sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen
+Vermögenswerten sicherzustellen,
+2. keinen der Kapitalbestandteile nach Absatz 3 Buchstaben a und c ohne
+vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen,
+dass das Mindestkapital unterschritten wird.
+
+5 Die Erklärung nach Absatz 4 ist unwiderruflich. Sie ist schriftlich oder in einer
+
+anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der
+Prüfgesellschaft zu hinterlegen.
+
+19
+
+954.11
+
+Börsen und Effektenhandel
+
+6 Übt ein Verwalter von Kollektivvermögen für ausländische kollektive Kapitalanla-
+
+gen das Fondsgeschäft im Sinne von Artikel 26 Absatz 2 FINIG aus, so kann die
+FINMA ein höheres Mindestkapital verlangen.
+Art. 43
+
+Sicherheiten
+(Art. 28 Abs. 2 und 3 FINIG)
+
+1 Die FINMA kann Personengesellschaften gestatten, anstelle des Mindestkapitals
+
+eine Sicherheit, namentlich eine Bankgarantie oder eine Bareinlage, auf einem
+Sperrkonto bei einer Bank zu hinterlegen, die dem Mindestkapital nach Artikel 42
+entspricht.
+2 Sie kann in begründeten Fällen einen anderen Mindestbetrag festlegen.
+
+Art. 44
+
+Höhe der Eigenmittel
+(Art. 29 FINIG)
+
+1 Die nach Artikel 29 FINIG vorgeschriebenen Eigenmittel sind dauernd einzuhalten
+und müssen stets mindestens einen Viertel der Fixkosten der letzten Jahresrechnung
+betragen, höchstens aber 20 Millionen Franken, einschliesslich der Eigenmittel nach
+Absatz 2.
+2 Verwalter von Kollektivvermögen müssen:
+
+a.
+
+Eigenmittel von 0,01 Prozent des Gesamtvermögens der vom Verwalter von
+Kollektivvermögen verwalteten Kollektivvermögen halten; oder
+
+b.
+
+eine Berufshaftpflichtversicherung abschliessen.
+
+3 Die FINMA regelt die Einzelheiten zur Berufshaftpflichtversicherung, insbesonde-
+
+re betreffend Laufzeit, Kündigungsfrist, die Höhe des Versicherungsschutzes, die zu
+deckenden Berufshaftungsrisiken und die Meldepflichten.
+4 Als Fixkosten nach Absatz 1 gelten:
+
+a.
+
+Personalaufwand;
+
+b.
+
+betrieblicher Geschäftsaufwand;
+
+c.
+
+Abschreibungen auf dem Anlagevermögen;
+
+d.
+
+Aufwand für Wertberichtigungen, Rückstellungen und Verluste.
+
+5 Der Teil des Personalaufwandes, der ausschliesslich vom Geschäftsergebnis ab-
+
+hängig ist oder auf den kein Rechtsanspruch besteht, ist vom Personalaufwand
+abzuziehen.
+6 Die FINMA kann in begründeten Fällen Erleichterungen gewähren.
+
+Art. 45
+
+Anrechenbare Eigenmittel
+(Art. 29 FINIG)
+
+1 Juristische Personen können an die Eigenmittel anrechnen:
+
+20
+
+Finanzinstitutsverordnung
+
+954.11
+
+a.
+
+das liberierte Aktien- und Partizipationskapital bei der Aktien- und der
+Kommanditaktiengesellschaft und das Stammkapital bei der Gesellschaft mit
+beschränkter Haftung;
+
+b.
+
+die gesetzlichen und anderen Reserven;
+
+c.
+
+den Gewinnvortrag;
+
+d.
+
+den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten
+Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht oder Revision nach dem OR16 des Zwischenabschlusses oder der Jahresrechnung die
+vorgesehenen Zusicherungen ergeben;
+
+e.
+
+stille Reserven, sofern sie auf einem besonderen Konto ausgeschieden und
+als Eigenmittel gekennzeichnet werden und ihre Anrechenbarkeit im Rahmen der Prüfung nach Artikel 63 FINIG bestätigt wird.
+
+2 Personengesellschaften können an die Eigenmittel anrechnen:
+
+a.
+
+die Kapitalkonten und die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter, wenn die Voraussetzungen nach Artikel 42
+Absatz 4 erfüllt sind;
+
+b.
+
+die Kommandite.
+
+3 Verwalter von Kollektivvermögen dürfen zudem ihnen gewährte Darlehen, ein-
+
+schliesslich Obligationenanleihen mit einer Laufzeit von mindestens fünf Jahren, an
+die Eigenmittel anrechnen, sofern aus einer Erklärung hervorgeht, dass:
+a.
+
+die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger
+im Rang nachgehen; und
+
+b.
+
+sie sich verpflichtet haben, sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen Vermögenswerten sicherzustellen.
+
+4 Die Erklärung nach Absatz 3 ist unwiderruflich. Sie ist schriftlich oder in einer
+
+anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der
+Prüfgesellschaft zu hinterlegen.
+5 Die Eigenmittel nach den Absätzen 1 und 2 müssen mindestens 50 Prozent der
+
+insgesamt erforderlichen Eigenmittel ausmachen.
+Art. 46
+
+Abzüge bei der Berechnung der Eigenmittel
+(Art. 29 FINIG)
+
+Bei der Berechnung der Eigenmittel sind abzuziehen:
+
+16
+
+a.
+
+der Verlustvortrag und der Verlust des laufenden Geschäftsjahres;
+
+b.
+
+ein ungedeckter Wertberichtigungs- und Rückstellungsbedarf des laufenden
+Geschäftsjahres;
+
+c.
+
+bei Darlehen nach Artikel 45 Absatz 3: pro Jahr 20 Prozent des ursprünglichen Nominalbetrags für die letzten fünf Jahre vor der Rückzahlung;
+SR 220
+
+21
+
+954.11
+
+Börsen und Effektenhandel
+
+d.
+
+immaterielle Werte, einschliesslich der Gründungs- und Organisationskosten
+und des Goodwills, mit Ausnahme von Software;
+
+e.
+
+bei der Aktiengesellschaft und bei der Kommanditaktiengesellschaft: die
+von ihnen auf eigenes Risiko gehaltenen Aktien der Gesellschaft;
+
+f.
+
+bei der Gesellschaft mit beschränkter Haftung: die von ihr auf eigenes Risiko gehaltenen Stammanteile der Gesellschaft;
+
+g.
+
+der Buchwert der Beteiligungen.
+
+Art. 47
+
+Rechnungslegung und Geschäftsbericht
+(Art. 9, 28 und 29 FINIG)
+
+1 Auf Verwalter von Kollektivvermögen kommen die Rechnungslegungsvorschrif-
+
+ten des OR17 zur Anwendung. Unterliegen die Verwalter von Kollektivvermögen
+strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
+2 Der Verwalter von Kollektivvermögen reicht den Geschäftsbericht und den umfas-
+
+senden Bericht an das Organ für die Oberleitung, Aufsicht und Kontrolle innerhalb
+von 30 Tagen nach der Genehmigung durch das Organ für die Geschäftsführung der
+FINMA ein. Er legt dem Geschäftsbericht eine Aufstellung über die am Bilanzstichtag vorgeschriebenen und die vorhandenen Eigenmittel bei.
+3 Absatz 2 gilt nicht für Verwalter von Kollektivvermögen, denen gestützt auf Arti-
+
+kel 37 Absatz 5 eine Ausnahme gewährt wird.
+Art. 48
+
+Interne Dokumentation
+(Art. 9 FINIG)
+
+Die interne Dokumentation der Verwalter von Kollektivvermögen muss es der
+Prüfgesellschaft und der FINMA ermöglichen, sich ein zuverlässiges Bild über die
+Geschäftstätigkeit zu bilden.
+
+3. Abschnitt: Fondsleitungen
+Art. 49
+
+Selbstständige Verwaltung von Anlagefonds
+(Art. 32 FINIG)
+
+1 Die selbstständige Verwaltung von Anlagefonds in eigenem Namen und für Rech-
+
+nung der Anlegerinnen und Anleger durch die Fondsleitung umfasst insbesondere:
+
+17
+
+22
+
+a.
+
+den Entscheid über die Ausgabe von Anteilen, die Anlagen und deren Bewertung;
+
+b.
+
+die Berechnung des Nettoinventarwerts;
+
+c.
+
+die Festsetzung der Ausgabe- und Rücknahmepreise sowie der Gewinnausschüttungen;
+
+d.
+
+die Geltendmachung aller zum Anlagefonds gehörenden Rechte.
+
+SR 220
+
+Finanzinstitutsverordnung
+
+954.11
+
+2 Institute, die ausschliesslich die Administration für eine fremdverwaltete Invest-
+
+mentgesellschaft mit variablem Kapital (SICAV) nach KAG18 praktizieren, nehmen
+die selbstständige Verwaltung von Anlagefonds wahr und sind als Fondsleitungen
+nach Artikel 5 Absatz 1 in Verbindung mit Artikel 32 FINIG bewilligungspflichtig.
+Art. 50
+
+Hauptverwaltung in der Schweiz
+(Art. 33 Abs. 1 FINIG)
+
+Die Hauptverwaltung der Fondsleitung liegt in der Schweiz, wenn folgende Voraussetzungen erfüllt sind:
+a.
+
+Die unübertragbaren und unentziehbaren Aufgaben des Verwaltungsrates
+nach Artikel 716a OR19 werden in der Schweiz wahrgenommen.
+
+b.
+
+Für jeden von der Fondsleitung verwalteten Anlagefonds werden mindestens
+folgende Aufgaben in der Schweiz wahrgenommen:
+1. Entscheid über die Ausgabe von Anteilen;
+2. Entscheid über die Anlagepolitik und die Bewertung der Anlagen;
+3. Bewertung der Anlagen;
+4. Festlegung der Ausgabe- und Rücknahmepreise;
+5. Festsetzung der Gewinnausschüttungen;
+6. Festlegung des Inhalts des Prospekts und des Basisinformationsblatts,
+des Jahres- beziehungsweise Halbjahresberichts sowie weiterer für Anlegerinnen und Anleger bestimmter Publikationen;
+7. Führung der Buchhaltung.
+
+Art. 51
+
+Organisation
+(Art. 9 und 33 FINIG)
+
+1 Fondsleitungen verfügen in der Regel über mindestens drei Vollzeitstellen mit
+
+Zeichnungsberechtigung.
+2 Die unterschriftsberechtigten Personen müssen zu zweien zeichnen.
+3 Das Organ für die Geschäftsführung muss aus mindestens zwei Personen bestehen.
+4 Fondsleitungen müssen ein besonderes Organ für die Oberleitung, Aufsicht und
+
+Kontrolle bestimmen.
+5 Die FINMA kann in begründeten Fällen von diesen Anforderungen Erleichterun-
+
+gen gewähren oder Verschärfungen anordnen.
+Art. 52
+
+Organ für die Oberleitung, Aufsicht und Kontrolle
+(Art. 9 und 33 FINIG)
+
+1 Das Organ für die Oberleitung, Aufsicht und Kontrolle besteht aus mindestens drei
+Mitgliedern.
+
+18
+19
+
+SR 951.31
+SR 220
+
+23
+
+954.11
+
+Börsen und Effektenhandel
+
+2 Die Mehrheit der Mitglieder dieses Organs darf nicht dem Organ für die Ge-
+
+schäftsführung angehören.
+3 Die oder der Vorsitzende darf nicht gleichzeitig den Vorsitz des Organs für die
+
+Geschäftsführung innehaben.
+4 Mindestens ein Drittel der Mitglieder muss unabhängig sein von den Personen, die
+
+eine qualifizierte Beteiligung an der Fondsleitung und den Gesellschaften desselben
+Konzerns oder derselben Gruppe innehaben. Ausgenommen sind Fondsleitungen,
+die Teil einer von der FINMA konsolidiert beaufsichtigten Finanzgruppe sind.
+5 Die FINMA kann in begründeten Fällen von diesen Anforderungen Erleichterun-
+
+gen gewähren oder Verschärfungen anordnen.
+Art. 53
+
+Unabhängigkeit
+(Art. 33 Abs. 3 FINIG)
+
+1 Die gleichzeitige Mitgliedschaft im Organ für die Oberleitung, Aufsicht und Kon-
+
+trolle von Fondsleitung und Depotbank ist zulässig.
+2 Nicht zulässig ist die gleichzeitige Mitgliedschaft im Organ für die Geschäftsfüh-
+
+rung von Fondsleitung und Depotbank.
+3 Die Mehrheit der Mitglieder des Organs für die Oberleitung, Aufsicht und Kontrol-
+
+le der Fondsleitung muss von den bei der Depotbank mit Aufgaben nach Artikel 73
+KAG20 betrauten Personen unabhängig sein. Nicht als unabhängig gelten die mit
+Aufgaben nach Artikel 73 KAG betrauten Personen der Depotbank auf Geschäftsleitungsebene.
+4 Keine der für die Fondsleitung unterschriftsberechtigten Personen darf gleichzeitig
+
+bei der Depotbank für Aufgaben nach Artikel 73 KAG verantwortlich sein.
+Art. 54
+
+Ausübung des Fondsgeschäfts
+(Art. 33 Abs. 4 FINIG)
+
+1 Zum Fondsgeschäft gehören neben den Aufgaben nach den Artikeln 32 und 33
+
+Absatz 4 FINIG sowie nach Artikel 49 namentlich:
+a.
+
+die Vertretung ausländischer kollektiver Kapitalanlagen;
+
+b.
+
+der Erwerb von Beteiligungen an Gesellschaften, deren Hauptzweck das kollektive Kapitalanlagengeschäft ist;
+
+c.
+
+die Führung von Anteilskonten.
+
+2 Diese Tätigkeiten sowie die weiteren Dienstleistungen nach Artikel 34 FINIG darf
+
+die Fondsleitung nur ausüben, sofern die Statuten dies vorsehen.
+3 Für die Ausübung des Fondsgeschäfts für ausländische kollektive Kapitalanlagen
+
+gilt Artikel 26 Absatz 2 FINIG sinngemäss.
+
+20
+
+24
+
+SR 951.31
+
+Finanzinstitutsverordnung
+
+Art. 55
+
+954.11
+
+Aufgaben
+(Art. 34 FINIG)
+
+1 Fondsleitungen stellen eine dauernde Trennung zwischen eigenen und verwalteten
+
+Vermögen sicher.
+2 Sie stellen sicher, dass die Bewertung der Anlagen, das Portfoliomanagement und
+
+Handel und Abwicklung funktional und personell voneinander getrennt sind.
+3 Eine Fondsleitung, die auch die individuelle Vermögensverwaltung nach Artikel 6
+
+Absatz 3 in Verbindung mit Artikel 17 Absatz 1 FINIG anbietet, darf das Vermögen
+der Anlegerin oder des Anlegers weder ganz noch teilweise in Anteilen der von ihr
+verwalteten kollektiven Kapitalanlagen anlegen, es sei denn, die Kundin oder der
+Kunde hat zuvor eine allgemeine Zustimmung gegeben.
+4 Die FINMA kann in begründeten Fällen Ausnahmen gestatten oder die Trennung
+
+weiterer Funktionen anordnen.
+Art. 56
+
+Übertragung von Aufgaben
+(Art. 14 und 35 FINIG)
+
+1 Ob bei einer Übertragung von Anlageentscheiden die erforderliche Bewilligung
+
+nach Artikel 14 Absatz 1 FINIG vorliegt, bemisst sich nach Artikel 24 FINIG.
+Ausländische Verwalter von Kollektivvermögen müssen über eine mindestens
+gleichwertige Bewilligung und Aufsicht verfügen.
+2 Verlangt das ausländische Recht eine Vereinbarung über Zusammenarbeit und
+
+Informationsaustausch mit den ausländischen Aufsichtsbehörden, so dürfen Anlageentscheide nur auf Verwalter von Kollektivvermögen im Ausland übertragen werden, wenn eine solche Vereinbarung zwischen der FINMA und den für die betreffenden Anlageentscheide relevanten ausländischen Aufsichtsbehörden besteht.
+Art. 57
+
+Risikomanagement und interne Kontrolle
+(Art. 9 FINIG)
+
+1 Fondsleitungen
+
+müssen über ein angemessen ausgestattetes Risikomanagement
+und eine wirksame interne Kontrolle verfügen, die insbesondere die Compliance
+gewährleistet.
+
+2 Sie regeln die Grundzüge des Risikomanagements und bestimmen ihre Risiko-
+
+toleranz.
+3 Sie trennen die Funktionen des Risikomanagements und der Compliance funktio-
+
+nal und hierarchisch von den operativen Geschäftseinheiten, insbesondere vom
+Portfolio-management.
+4 Die Festlegung, Sicherstellung und Überwachung des IKS obliegen dem Organ für
+
+die Oberleitung, Aufsicht und Kontrolle der Fondsleitung. Dieses bestimmt auch die
+Risikotoleranz.
+5 Das Organ für die Geschäftsführung setzt die entsprechenden Vorgaben des Or-
+
+gans für die Oberleitung, Aufsicht und Kontrolle um, entwickelt geeignete Richtlinien, Verfahren und Prozesse und stellt eine angemessene periodische Berichterstattung an das Organ für die Oberleitung, Aufsicht und Kontrolle sicher.
+25
+
+954.11
+
+Börsen und Effektenhandel
+
+6 Die FINMA kann, sofern Art und Umfang der Tätigkeit es erfordern, die Bestim-
+
+mung einer von der Geschäftsführung unabhängigen internen Revision verlangen.
+7 Sie kann in begründeten Fällen von diesen Anforderungen abweichen.
+8 Sie regelt die Einzelheiten.
+
+Art. 58
+
+Mindestkapital
+(Art. 36 FINIG)
+
+Das Mindestkapital von Fondsleitungen muss mindestens 1 Million Franken betragen und voll einbezahlt sein. Es ist dauernd einzuhalten.
+Art. 59
+
+Höhe der Eigenmittel
+(Art. 37 FINIG)
+
+1 Die nach Artikel 37 FINIG vorgeschriebenen Eigenmittel sind dauernd einzuhal-
+
+ten. Sie müssen, einschliesslich der Eigenmittel nach Absatz 5, höchstens 20 Millionen Franken betragen.
+2 Sie werden in Prozenten des Gesamtvermögens der von der Fondsleitung verwalte-
+
+ten kollektiven Kapitalanlagen wie folgt berechnet:
+a.
+
+1 Prozent für den Teil des Gesamtvermögens, der 50 Millionen Franken
+nicht übersteigt;
+
+b.
+
+¾ Prozent für den Teil, der 50, nicht aber 100 Millionen Franken übersteigt;
+
+c.
+
+½ Prozent für den Teil, der 100, nicht aber 150 Millionen Franken übersteigt;
+
+d.
+
+¼ Prozent für den Teil, der 150, nicht aber 250 Millionen Franken übersteigt;
+
+e.
+
+⅛ Prozent für den Teil, der 250 Millionen Franken übersteigt.
+
+3 Erbringt
+
+die Fondsleitung weitere Dienstleistungen nach Artikel 34 FINIG, so
+werden die operationellen Risiken aus diesen Geschäften nach dem Basisindikatoransatz nach Artikel 92 der Eigenmittelverordnung vom 1. Juni 201221 (ERV)
+berechnet.
+4 Wird die Fondsleitung mit der Administration und der Portfolioverwaltung des
+
+Vermögens einer SICAV beauftragt, so ist deren Gesamtvermögen für die Berechnung der Eigenmittel nach Absatz 2 einzubeziehen.
+5 Wird die Fondsleitung ausschliesslich mit der Administration einer SICAV beauf-
+
+tragt, so muss sie zusätzliche Eigenmittel von 0,01 Prozent des Gesamtvermögens
+der SICAV halten.
+
+21
+
+26
+
+SR 952.03
+
+Finanzinstitutsverordnung
+
+Art. 60
+
+954.11
+
+Anrechenbare Eigenmittel
+(Art. 37 FINIG)
+
+1 Fondsleitungen können an die Eigenmittel anrechnen:
+
+a.
+
+das liberierte Aktien- und Partizipationskapital;
+
+b.
+
+die gesetzlichen und anderen Reserven;
+
+c.
+
+den Gewinnvortrag;
+
+d.
+
+den Gewinn des laufenden Geschäftsjahres nach Abzug des geschätzten
+Gewinnausschüttungsanteils, sofern eine prüferische Durchsicht des Zwischenabschlusses mit einer vollständigen Erfolgsrechnung vorliegt;
+
+e.
+
+stille Reserven, sofern sie auf einem besonderen Konto ausgeschieden und
+als Eigenmittel gekennzeichnet werden und ihre Anrechenbarkeit im Rahmen der Prüfung nach Artikel 63 FINIG bestätigt wird.
+
+2 Fondsleitungen dürfen zudem ihnen gewährte Darlehen, einschliesslich Obligatio-
+
+nenanleihen mit einer Laufzeit von mindestens fünf Jahren, an die Eigenmittel
+anrechnen, sofern aus einer Erklärung hervorgeht, dass:
+a.
+
+die Darlehen im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger
+im Rang nachgehen; und
+
+b.
+
+sich die Fondsleitung verpflichtet hat, sie weder mit eigenen Forderungen zu
+verrechnen noch mit eigenen Vermögenswerten sicherzustellen.
+
+3 Die Erklärung nach Absatz 2 ist unwiderruflich. Sie ist schriftlich oder in einer
+
+anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der
+Prüfgesellschaft zu hinterlegen.
+4 Die Eigenmittel nach Absatz 1 müssen mindestens 50 Prozent der insgesamt erfor-
+
+derlichen Eigenmittel ausmachen.
+Art. 61
+
+Abzüge bei der Berechnung der Eigenmittel
+(Art. 37 FINIG)
+
+Bei der Berechnung der Eigenmittel sind abzuziehen:
+a.
+
+der Verlustvortrag und der Verlust des laufenden Geschäftsjahres;
+
+b.
+
+der ungedeckte Wertberichtigungs- und Rückstellungsbedarf des laufenden
+Geschäftsjahres;
+
+c.
+
+bei Darlehen nach Artikel 60 Absatz 2: pro Jahr 20 Prozent des ursprünglichen Nominalbetrags für die letzten fünf Jahre vor der Rückzahlung;
+
+d.
+
+immaterielle Werte, einschliesslich der Gründungs- und Organisationskosten
+und des Goodwills, mit Ausnahme von Software;
+
+e.
+
+die von der Fondsleitung auf eigenes Risiko gehaltenen eigenen Aktien;
+
+f.
+
+der Buchwert der Beteiligungen.
+
+27
+
+954.11
+
+Börsen und Effektenhandel
+
+Art. 62
+
+Rechnungslegung und Geschäftsbericht
+(Art. 9, 33, 36 und 37 FINIG)
+
+1 Auf
+
+Fondsleitungen kommen die Rechnungslegungsvorschriften des OR22 zur
+Anwendung. Unterliegen die Fondsleitungen strengeren spezialgesetzlichen Rechnungslegungsvorschriften, so gehen diese vor.
+
+2 Die Fondsleitung reicht den Geschäftsbericht und den umfassenden Bericht an das
+
+Organ für die Oberleitung, Aufsicht und Kontrolle innerhalb von 30 Tagen nach der
+Genehmigung durch das Organ für die Geschäftsführung der FINMA ein. Sie legt
+dem Geschäftsbericht eine Aufstellung über die am Bilanzstichtag vorgeschriebenen
+und die vorhandenen Eigenmittel bei.
+Art. 63
+
+Interne Dokumentation
+(Art. 9 und 33 FINIG)
+
+Die interne Dokumentation der Fondsleitungen muss es der Prüfgesellschaft und der
+FINMA ermöglichen, sich ein zuverlässiges Bild über die Geschäftstätigkeit zu
+bilden.
+Art. 64
+
+Wechsel der Fondsleitung
+(Art. 39 FINIG)
+
+Auf den Wechsel der Fondsleitung sind Artikel 27 KAG23 und Artikel 41 der Kollektivanlagenverordnung vom 22. November 200624 (KKV) sinngemäss anwendbar.
+
+4. Abschnitt: Wertpapierhäuser
+Art. 65
+
+Gewerbsmässigkeit
+(Art. 3 und 41 FINIG)
+
+1 Wertpapierhäuser im Sinne von Artikel 41 Buchstabe a FINIG üben ihre Tätigkeit
+
+gewerbsmässig aus, wenn sie direkt oder indirekt für mehr als 20 Kundinnen und
+Kunden Konten führen oder Effekten aufbewahren.
+2 Nicht als Kundinnen oder Kunden im Sinne von Artikel 41 Buchstabe a FINIG
+
+gelten:
+
+22
+23
+24
+
+28
+
+a.
+
+in- und ausländische Banken und Wertpapierhäuser oder andere staatlich beaufsichtigte Unternehmen;
+
+b.
+
+Aktionärinnen und Aktionäre oder Gesellschafterinnen und Gesellschafter
+mit einer qualifizierten Beteiligung und mit ihnen wirtschaftlich oder familiär verbundene Personen;
+
+c.
+
+institutionelle Anleger mit professioneller Tresorerie.
+
+SR 220
+SR 951.31
+SR 951.311
+
+Finanzinstitutsverordnung
+
+954.11
+
+3 Die Tätigkeit für Einrichtungen und Personen nach Artikel 2 Absatz 2 Buchsta-
+
+ben a, b, d und e FINIG wird für die Beurteilung der Gewerbsmässigkeit nicht
+berücksichtigt.
+4 Eine mögliche Gefährdung der Funktionsfähigkeit des Finanzmarkts im Sinne von
+
+Artikel 41 Buchstabe b Ziffer 1 FINIG liegt vor, wenn Effektenhandelsgeschäfte
+durchgeführt werden, deren Gesamtvolumen 5 Milliarden Franken pro Kalenderjahr
+in der Schweiz überschreiten.
+5 Als Mitglied eines Handelsplatzes im Sinne von Artikel 41 Buchstabe b Ziffer 2
+
+FINIG ist tätig, wer als direkter Teilnehmer eines Handelsplatzes zugelassen ist.
+6 Ein
+
+Wertpapierhaus stellt Kurse im Sinne von Artikel 41 Buchstabe c FINIG
+öffentlich, wenn sie nach Artikel 3 Buchstaben g und h FIDLEG25 Teil eines Angebots sind, das sich an das Publikum richtet. Angebote an Einrichtungen und Personen nach den Absätzen 2 und 3 gelten nicht als öffentlich.
+
+7 Nicht als Wertpapierhäuser gelten Fondsleitungen.
+
+Art. 66
+
+Organisation
+(Art. 9 FINIG)
+
+1 Wertpapierhäuser müssen durch eine Person vertreten werden können, die Wohn-
+
+sitz in der Schweiz hat. Diese Person muss Mitglied des Organs für die Geschäftsführung oder des Organs für die Oberleitung, Aufsicht und Kontrolle sein.
+2 Das Organ für die Geschäftsführung muss aus mindestens zwei Personen bestehen.
+3 Kundenhändler und Market-Maker im Sinne von Artikel 41 Buchstaben a und c
+
+FINIG müssen ein besonderes Organ für die Oberleitung, Aufsicht und Kontrolle
+bestimmen. Dessen Mitglieder dürfen nicht dem Organ für die Geschäftsführung
+angehören.
+4 Die FINMA kann in begründeten Fällen von diesen Anforderungen Erleichterun-
+
+gen gewähren oder Verschärfungen anordnen.
+Art. 67
+
+Aufgaben
+(Art. 44 FINIG)
+
+1 Wertpapierhäuser sorgen im Rahmen ihrer Aufgaben nach Artikel 44 FINIG für
+
+eine wirksame betriebsinterne Trennung zwischen den Funktionen Handel, Vermögensverwaltung und Abwicklung. Die FINMA kann in begründeten Fällen Ausnahmen gestatten oder die Trennung weiterer Funktionen anordnen.
+2 Kundenhändler und Market-Maker im Sinne von Artikel 41 Buchstaben a und c
+
+FINIG, die nicht hauptsächlich im Finanzbereich tätig sind, müssen das Effektenhandelsgeschäft rechtlich verselbstständigen.
+3 Im Übrigen gilt Artikel 14.
+
+25
+
+SR 950.1
+
+29
+
+954.11
+
+Börsen und Effektenhandel
+
+Art. 68
+
+Risikomanagement und interne Kontrolle
+(Art. 9 FINIG)
+
+1 Wertpapierhäuser müssen über ein angemessen ausgestattetes Risikomanagement
+
+und eine wirksame interne Kontrolle verfügen, die insbesondere die Compliance
+gewährleisten.
+2 Sie regeln die Grundzüge des Risikomanagements und bestimmen ihre Risiko-
+
+toleranz.
+3 Sie trennen die Funktionen des Risikomanagements und der Compliance funktio-
+
+nal und hierarchisch von den operativen Geschäftseinheiten, insbesondere von der
+Funktion des Handels.
+4 Kundenhändler und Market-Maker im Sinne von Artikel 41 Buchstaben a und c
+
+FINIG bestimmen eine von der Geschäftsführung unabhängige interne Revision.
+Diese muss über ausreichend Ressourcen sowie unbeschränkte Prüfrechte verfügen.
+5 Die FINMA kann in begründeten Fällen von diesen Anforderungen Erleichterun-
+
+gen gewähren oder Verschärfungen anordnen.
+Art. 69
+
+Mindestkapital und Sicherheiten
+(Art. 45 FINIG)
+
+1 Das Mindestkapital von Wertpapierhäusern muss mindestens 1,5 Millionen Fran-
+
+ken betragen und voll einbezahlt sein. Es ist dauernd einzuhalten.
+2 Bei
+
+Sacheinlagegründungen sind der Wert der eingebrachten Aktiven und der
+Umfang der Passiven durch eine zugelassene Prüfgesellschaft zu überprüfen. Dies
+gilt auch bei der Umwandlung eines bestehenden Unternehmens in ein Wertpapierhaus.
+
+3 Für Wertpapierhäuser in Form einer Personengesellschaft gelten als Kapital:
+
+a.
+
+die Kapitalkonten; und
+
+b.
+
+die Guthaben der unbeschränkt haftenden Gesellschafterinnen und Gesellschafter.
+
+4 Die Guthaben nach Absatz 3 können nur an das Mindestkapital angerechnet wer-
+
+den, sofern aus einer Erklärung hervorgeht, dass:
+
+30
+
+a.
+
+sie im Falle einer Liquidation, eines Konkurses oder eines Nachlassverfahrens den Forderungen aller übrigen Gläubigerinnen und Gläubiger im Rang
+nachgehen; und
+
+b.
+
+sich das Wertpapierhaus verpflichtet hat:
+1. sie weder mit eigenen Forderungen zu verrechnen noch mit eigenen
+Vermögenswerten sicherzustellen,
+2. keinen der Kapitalbestandteile ohne vorgängige Zustimmung der Prüfgesellschaft so weit herabzusetzen, dass das Mindestkapital unterschritten wird.
+
+Finanzinstitutsverordnung
+
+954.11
+
+5 Die Erklärung nach Absatz 4 ist unwiderruflich. Sie ist schriftlich oder in einer
+
+anderen Form, die den Nachweis durch Text ermöglicht, abzugeben und bei der
+Prüfgesellschaft zu hinterlegen.
+6 Die FINMA kann Wertpapierhäusern in Form einer Personengesellschaft gestatten,
+
+anstelle eines Mindestkapitals nach den Absätzen 3 und 4 eine Sicherheit von mindestens 1,5 Millionen Franken zu hinterlegen, zum Beispiel in Form einer Bankgarantie oder einer Bareinlage auf einem Sperrkonto bei einer Bank.
+7 In begründeten Fällen kann die FINMA ein höheres Mindestkapital verlangen.
+
+Art. 70
+
+Eigenmittel und Risikoverteilung
+(Art. 46 FINIG)
+
+1 Wertpapierhäuser, die selbst keine Konten nach Artikel 44 Absatz 1 Buchstabe a
+
+FINIG führen, haben dauernd Eigenmittel von mindestens einem Viertel der Fixkosten der letzten Jahresrechnung, höchstens aber 20 Millionen Franken zu halten.
+2 Als Fixkosten gelten:
+
+a.
+
+Personalaufwand;
+
+b.
+
+betrieblicher Geschäftsaufwand;
+
+c.
+
+Abschreibungen auf dem Anlagevermögen;
+
+d.
+
+Aufwand für Wertberichtigungen, Rückstellungen und Verluste.
+
+3 Der Teil des Personalaufwandes, der ausschliesslich vom Geschäftsergebnis ab-
+
+hängig ist oder auf den kein Rechtsanspruch besteht, ist vom Personalaufwand
+abzuziehen.
+4 Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG
+
+führen, haben die Bestimmungen der ERV26 einzuhalten.
+Art. 71
+
+Liquidität
+(Art. 46 FINIG)
+
+1 Wertpapierhäuser, die selbst keine Konten nach Artikel 44 Absatz 1 Buchstabe a
+
+FINIG führen, müssen ihre Mittel so anlegen, dass jederzeit eine ausreichende
+Liquidität gewährleistet ist.
+2 Wertpapierhäuser, die selbst Konten nach Artikel 44 Absatz 1 Buchstabe a FINIG
+
+führen, haben die Bestimmungen der Liquiditätsverordnung vom 30. November
+201227 einzuhalten.
+Art. 72
+
+Rechnungslegung
+(Art. 45–48 FINIG)
+
+Die Vorschriften über die Rechnungslegung der Bankenverordnung vom 30. April
+201428 gelten sinngemäss.
+26
+27
+28
+
+SR 952.03
+SR 952.06
+SR 952.02
+
+31
+
+954.11
+
+Börsen und Effektenhandel
+
+Art. 73
+
+Interne Dokumentation
+(Art. 9 FINIG)
+
+Die interne Dokumentation der Wertpapierhäuser muss es der Prüfgesellschaft und
+der FINMA ermöglichen, sich ein zuverlässiges Bild über die Geschäftstätigkeit zu
+bilden.
+Art. 74
+
+Aufzeichnungspflicht
+(Art. 50 FINIG)
+
+1 Das Wertpapierhaus zeichnet sämtliche bei ihm eingegangenen Aufträge und von
 
 ihm getätigten Geschäfte in Effekten auf.
 2 Die Aufzeichnungspflicht gilt auch für Aufträge und Geschäfte in Derivaten, die
 
 aus Effekten abgeleitet werden, die an einem Handelsplatz zum Handel zugelassen
 sind.
-3 Die Aufzeichnungspflicht gilt sowohl für Geschäfte, die auf eigene Rechnung, als
+3 Sie gilt sowohl für die Geschäfte, die auf eigene Rechnung, als auch für Geschäfte,
 
-auch für Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden.
-4 Die FINMA regelt, welche Angaben erforderlich und in welcher Form aufzuzeich-
+die auf Rechnung der Kundinnen und Kunden getätigt werden.
+4 Die FINMA regelt, welche Angaben erforderlich sind und in welcher Form sie
 
-nen sind.
-Art. 3143
+aufzuzeichnen sind.
+Art. 75
 
 Meldepflicht
-(Art. 15 Abs. 2–4 BEHG)
+(Art. 51 FINIG)
 
-1 Der Effektenhändler meldet sämtliche von ihm getätigten Geschäfte in Effekten,
+1 Das Wertpapierhaus meldet sämtliche von ihm getätigten Geschäfte in Effekten,
 
 die an einem Handelsplatz zum Handel zugelassen sind. Zu melden sind insbesondere:
 a.
@@ -758,7 +2335,7 @@ Volumen, Datum und Zeitpunkt des Abschlusses;
 
 c.
 
-der Kurs; und
+der Kurs;
 
 d.
 
@@ -767,40 +2344,33 @@ Angaben zur Identifizierung des wirtschaftlich Berechtigten.
 2 Die Meldepflicht gilt auch für Geschäfte in Derivaten, die aus Effekten abgeleitet
 
 werden, die an einem Handelsplatz zum Handel zugelassen sind.
-3 Die Meldepflicht gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch für
+3 Sie gilt sowohl für Geschäfte, die auf eigene Rechnung, als auch auf Rechnung der
 
-Geschäfte, die auf Rechnung der Kundinnen und Kunden getätigt werden.
+Kundinnen und Kunden getätigt werden.
 4 Nicht zu melden sind folgende im Ausland getätigte Geschäfte:
 
 a.
 
-41
-42
-43
+29
 
-Geschäfte in Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz die meldepflichtigen Tatsachen gestützt auf eine Vereinbarung
-nach Artikel 32 Absatz 3 FinfraG oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde auf fortlaufender Basis mitgeteilt werden, wenn:
+32
 
-Eingefügt durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+Geschäfte in Effekten, die an einem Handelsplatz in der Schweiz zum Handel zugelassen sind, und in daraus abgeleiteten Derivaten, sofern dem Handelsplatz die zu meldenden Tatsachen gestützt auf eine Vereinbarung nach
+Artikel 32 Absatz 3 FinfraG29 oder im Rahmen eines Informationsaustausches zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde regelmässig mitgeteilt werden, wenn:
 
-11
+SR 958.1
 
-954.11
-
-Börsen und Effektenhandel
+Finanzinstitutsverordnung
 
 1.
 2.
 
 b.
 
-sie von der Zweigniederlassung eines schweizerischen Effektenhändlers
-oder von einem ausländischen zugelassenen Teilnehmer getätigt werden, und
+954.11
+
+sie von der Zweigniederlassung eines schweizerischen Wertpapierhauses oder von einem ausländischen zugelassenen Teilnehmer getätigt
+werden, und
 die Zweigniederlassung oder der ausländische Teilnehmer von der betreffenden ausländischen Aufsichtsbehörde zum Handel ermächtigt und
 im betreffenden Staat oder im Heimatstaat meldepflichtig ist;
 
@@ -810,471 +2380,532 @@ die an einem anerkannten ausländischen Handelsplatz getätigt werden.
 
 5 Für die Erstattung der Meldung können Dritte beigezogen werden.
 
-Art. 32–3744
+5. Abschnitt: Zweigniederlassungen
+Art. 76
 
-4. Kapitel: Ausländische Effektenhändler
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 38
+Ausländische Finanzinstitute
+(Art. 52 Abs. 1 FINIG)
 
-Ausländische Effektenhändler
-(Art. 10 Abs. 3 und 4 BEHG)
+1 Als ausländisches Finanzinstitut gilt jedes nach ausländischem Recht organisierte
 
-1 Als ausländischer Effektenhändler gilt jedes nach ausländischem Recht organi-
-
-sierte Unternehmen, das:
+Unternehmen, das:
 a.
 
-im Ausland eine Bewilligung als Effektenhändler besitzt;
+im Ausland eine Bewilligung als Finanzinstitut besitzt;
 
 b.
 
-in der Firma, in der Bezeichnung des Geschäftszweckes oder in Geschäftsunterlagen den Ausdruck «Effektenhändler» oder einen Ausdruck mit ähnlicher Bedeutung verwendet; oder
+in der Firma, in der Bezeichnung des Geschäftszwecks oder in Geschäftsunterlagen Ausdrücke nach Artikel 13 Absatz 2 FINIG oder einen Ausdruck
+mit ähnlicher Bedeutung verwendet; oder
 
 c.
 
-den Effektenhandel im Sinne von Artikel 2 Buchstabe d des Gesetzes betreibt.
+als Finanzinstitut im Sinne von Artikel 2 Absatz 1 FINIG tätig ist.
 
-2 Wird der ausländische Effektenhändler tatsächlich in der Schweiz geleitet oder
+2 Wird
 
-wickelt er seine Geschäfte ausschliesslich oder überwiegend in oder von der
-Schweiz aus ab, so muss er sich nach schweizerischem Recht organisieren und
-untersteht den Bestimmungen über die inländischen Effektenhändler.
-Art. 39
+das ausländische Finanzinstitut tatsächlich in der Schweiz geleitet oder
+wickelt es seine Geschäfte ausschliesslich oder überwiegend in oder von der
+Schweiz aus ab, so muss es sich nach schweizerischem Recht organisieren und
+untersteht den Bestimmungen über die inländischen Finanzinstitute.
+Art. 77
 
-Bewilligungspflicht
-(Art. 10 Abs. 3 und 4, und Art. 38 BEHG)
+Bewilligungspflicht und Bewilligungsvoraussetzungen
+(Art. 52 Abs. 1 und 53 FINIG)
 
-1 Ein ausländischer Effektenhändler bedarf einer Bewilligung der FINMA, wenn er:
-
-a.
-
-44
-
-12
-
-in der Schweiz Personen beschäftigt, die für ihn dauernd und gewerbsmässig
-in der Schweiz oder von der Schweiz aus:
-1. Effekten handeln, Kundenkonten führen oder ihn rechtlich verpflichten
-(Zweigniederlassung);
-Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-
-Börsenverordnung
-
-2.
-
-954.11
-
-in anderer Weise als nach Ziffer 1 tätig sind, namentlich indem sie Kundenaufträge an ihn weiterleiten oder ihn zu Werbe- oder anderen Zwecken vertreten (Vertretung);
-
-b.45 …
-2 Erhält die FINMA Kenntnis von anderen grenzüberschreitenden Tätigkeiten, so
-
-kann sie die zuständigen ausländischen Aufsichtsbehörden unter den Voraussetzungen von Artikel 38 des Gesetzes informieren.
-Art. 40
-
-Anwendbares Recht
-(Art. 10 Abs. 3 und 4 BEHG)
-
-1 Für die Tätigkeit ausländischer Effektenhändler in der Schweiz gelten die Vor-
-
-schriften des Gesetzes und dieser Verordnung über die inländischen Effektenhändler, soweit diese Verordnung keine besonderen Bestimmungen vorsieht.
-2 Die FINMA kann ausländische Effektenhändler vollständig den Bestimmungen für
-
-inländische Effektenhändler unterstellen, sofern das Recht am Ort des Hauptsitzes
-des ausländischen Effektenhändlers den schweizerischen Effektenhändlern keine
-gleichwertigen Erleichterungen gewährt und kein Staatsvertrag entgegensteht.
-
-2. Abschnitt: Zweigniederlassungen
-Art. 41
-
-Bewilligungsvoraussetzungen
-(Art. 10 Abs. 3 und 4, und Art. 37 BEHG)
-
-1 Die FINMA erteilt dem ausländischen Effektenhändler die Bewilligung zur Er-
-
-richtung einer Zweigniederlassung, wenn:
-
-45
+1 Das ausländische Finanzinstitut muss verfügen über:
 
 a.
 
-der ausländische Effektenhändler hinreichend organisiert ist und über genügend finanzielle Mittel und qualifiziertes Personal verfügt, um in der
-Schweiz eine Zweigniederlassung zu betreiben;
+eine mindestens gleichwertige Bewilligung und Aufsicht wie die für die
+Zweigniederlassung in der Schweiz beantragte Bewilligung und Aufsicht;
 
 b.
 
-der ausländische Effektenhändler einer angemessenen Aufsicht untersteht,
-welche die Zweigniederlassung mit einschliesst;
+Sicherheiten, die vergleichbar sind mit denjenigen nach:
+1. den Artikeln 22 und 23 FINIG im Falle von ausländischen Finanzinstituten, die Vermögenswerte verwalten oder eine Tätigkeit als Trustee
+ausüben (Art. 52 Abs. 1 Bst. a FINIG),
+2. den Artikeln 28, 29, 36 und 37 FINIG im Falle von ausländischen Finanzinstituten, die das Fondsgeschäft, die Vermögensverwaltung für
+kollektive Kapitalanlagen oder die Vermögensverwaltung für Vorsorgeeinrichtungen ausüben (Art. 52 Abs. 1 Bst. b FINIG),
 
-c.
-
-die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die
-Errichtung der Zweigniederlassung erheben;
-
-d.
-
-die zuständigen ausländischen Aufsichtsbehörden sich verpflichten, die
-FINMA unverzüglich zu benachrichtigen, wenn Umstände eintreten, welche
-die Kundenvermögen bei der Zweigniederlassung ernsthaft gefährden könnten;
-
-e.
-
-die zuständigen ausländischen Aufsichtsbehörden in der Lage sind, der
-FINMA Amtshilfe zu leisten;
-
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-
-13
+33
 
 954.11
 
 Börsen und Effektenhandel
 
-f.
+3.
 
-die Zweigniederlassung ihrer Geschäftstätigkeit entsprechend organisiert ist
-und über ein Reglement verfügt, das den Geschäftskreis genau umschreibt
-und eine ihrer Geschäftstätigkeit entsprechende Verwaltungsorganisation
-vorsieht;
+den Artikeln 45–47 FINIG im Falle von ausländischen Finanzinstituten,
+die mit Effekten handeln, Geschäfte abschliessen oder Kundenkonten
+führen (Art. 52 Abs. 1 Bst. c–e FINIG).
 
-g.
+2 Die Zweigniederlassung muss:
 
-die für die Geschäftsführung der Zweigniederlassung verantwortlichen Mitarbeiterinnen und Mitarbeiter (Art. 23 Abs. 3) Gewähr für eine einwandfreie
-Geschäftstätigkeit bieten;
+a.
 
-h.
+die Bestimmungen des FIDLEG30 einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt;
 
-der ausländische Effektenhändler nachweist, dass die Firma der Zweigniederlassung im Handelsregister eingetragen werden kann.
+b.
 
-2 Die FINMA kann nach Artikel 37 des Gesetzes die Bewilligung verweigern.
-3 Bildet der ausländische Effektenhändler Teil einer im Finanzbereich tätigen Gruppe, so kann die FINMA die Bewilligung von der Voraussetzung abhängig machen,
-dass er einer angemessenen konsolidierten Aufsicht durch ausländische Aufsichtsbehörden untersteht.
-4 Die
+die Voraussetzungen nach Artikel 20 FINIG einhalten im Falle von ausländischen Finanzinstituten, die Vermögenswerte verwalten oder eine Tätigkeit
+als Trustee ausüben (Art. 52 Abs. 1 Bst. a FINIG);
 
-Artikel 12–14 des Gesetzes sind auf Zweigniederlassungen ausländischer
-Effektenhändler nicht anwendbar.
-Art. 42
+c.
 
-Eintragung ins Handelsregister
-(Art. 10 Abs. 3 und 4 BEHG)
+einer Aufsicht unterstehen:
+1. nach den Artikeln 61 und 62 FINIG im Falle von ausländischen Finanzinstituten, die Vermögenswerte verwalten oder eine Tätigkeit als Trustee ausüben,
+2. nach den Artikeln 61 und 63 FINIG im Falle von ausländischen Finanzinstituten nach Artikel 52 Absatz 1 Buchstaben b–e FINIG.
 
-Der ausländische Effektenhändler darf die Zweigniederlassung erst zur Eintragung
-ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zu ihrer Errichtung erteilt hat.
-Art. 43
+3 Das ausländische Finanzinstitut darf die Zweigniederlassung erst zur Eintragung
+
+ins Handelsregister anmelden, wenn ihm die FINMA die Bewilligung zu ihrer
+Errichtung erteilt hat.
+Art. 78
 
 Mehrere Zweigniederlassungen
-(Art. 10 Abs. 3 und Abs. 4 BEHG)
+(Art. 52 Abs. 1 und 53 FINIG)
 
-1 Errichtet ein ausländischer Effektenhändler mehrere Zweigniederlassungen in der
+1 Errichtet ein ausländisches Finanzinstitut mehrere Zweigniederlassungen in der
 
-Schweiz, so muss er:
+Schweiz, so muss es:
 a.
 
 für jede eine Bewilligung einholen;
 
 b.
 
-unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich ist.
+unter ihnen eine bezeichnen, die für die Beziehungen verantwortlich ist:
+1. zur FINMA und zur Aufsichtsorganisation im Falle von Artikel 52 Absatz 1 Buchstabe a FINIG,
+2. zur FINMA im Falle von Artikel 52 Absatz 1 Buchstaben b–e FINIG.
 
-2 Diese Zweigniederlassungen müssen die Voraussetzungen des Gesetzes und dieser
+2 Diese Zweigniederlassungen müssen die Voraussetzungen des FINIG und dieser
 
-Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht46.
-Art. 44
+Verordnung gemeinsam erfüllen. Es genügt ein Prüfbericht.
+Art. 79
 
-Sicherheiten
-(Art. 10 Abs. 3 und 4 BEHG)
+Jahresrechnung und Zwischenabschlüsse von Zweigniederlassungen
+(Art. 52 Abs. 1 und 53 FINIG)
 
-Die FINMA kann die Zweigniederlassung zur Leistung einer Sicherheit verpflichten,
-wenn der Schutz der Anleger es erfordert.
+1 Zweigniederlassungen
 
-46
+können ihre Jahresrechnungen und Zwischenabschlüsse
+nach den Vorschriften erstellen, die auf das ausländische Finanzinstitut Anwendung
+finden, soweit sie den internationalen Standards zur Rechnungslegung genügen.
 
-14
-
-Ausdruck gemäss Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363). Die Anpassung wurde im ganzen Text
-vorgenommen.
-
-Börsenverordnung
-
-Art. 45
-
-954.11
-
-Erstellen der Jahresrechnung und der Zwischenabschlüsse der
-Zweigniederlassung
-(Art. 10 Abs. 3 und 4 BEHG)
-
-1 Die
-
-Zweigniederlassung kann ihre Jahresrechnungen und Zwischenabschlüsse
-nach den Vorschriften erstellen, die auf den ausländischen Effektenhändler Anwendung finden, soweit sie den internationalen Standards zur Rechnungslegung genügen.
-
-2 Separat auszuweisen sind die Forderungen und Verpflichtungen:
+2 Gesondert auszuweisen sind Forderungen und Verpflichtungen:
 
 a.
 
-gegenüber dem ausländischen Effektenhändler;
+30
+
+34
+
+gegenüber dem ausländischen Finanzinstitut;
+
+SR 950.1
+
+Finanzinstitutsverordnung
 
 b.
 
-gegenüber den im Finanzbereich tätigen Unternehmungen oder Immobiliengesellschaften, wenn:
-1. der ausländische Effektenhändler mit ihnen eine wirtschaftliche Einheit
+954.11
+
+gegenüber im Finanzbereich tätigen Unternehmungen oder Immobiliengesellschaften, wenn:
+1. das ausländische Finanzinstitut mit ihnen eine wirtschaftliche Einheit
 bildet, oder
-2. anzunehmen ist, dass der ausländische Effektenhändler rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen.
+2. anzunehmen ist, dass das ausländische Finanzinstitut rechtlich verpflichtet oder faktisch gezwungen ist, einem solchen Unternehmen beizustehen.
 
 3 Absatz 2 gilt auch für die Ausserbilanzgeschäfte.
-4 Die Zweigniederlassung übergibt ihre Jahresrechnungen und Zwischenabschlüsse
+4 Eine
 
-der FINMA in drei Exemplaren. Eine Veröffentlichung ist nicht erforderlich.
-Art. 46
-
-Publikation des Geschäftsberichtes des ausländischen
-Effektenhändlers
-(Art. 10 Abs. 3 und 4 BEHG)
-
-1 Die Zweigniederlassung stellt innert vier Monaten nach Abschluss des Geschäfts-
-
-jahres den Geschäftsbericht des ausländischen Effektenhändlers der Presse und
-allen, die es verlangen, zur Verfügung und sendet der FINMA ein Exemplar.
-2 Der Geschäftsbericht des ausländischen Effektenhändlers muss in einer schweizeri-
-
-schen Amtssprache oder in Englisch verfasst sein.
-Art. 4747
-Art. 48
-
-Aufhebung einer Zweigniederlassung
-(Art. 10 Abs. 3 und 4 BEHG)
-
-Der ausländische Effektenhändler holt vor der Aufhebung einer Zweigniederlassung
-die Genehmigung der FINMA ein.
-
-47
-
-Aufgehoben durch Anhang Ziff. 9 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-
-15
-
-954.11
-
-Börsen und Effektenhandel
-
-3. Abschnitt: Vertretungen
-Art. 49
-
-Bewilligungsvoraussetzungen
-(Art. 10 Abs. 4 und Art. 37 BEHG)
-
-1 Die FINMA erteilt dem ausländischen Effektenhändler die Bewilligung zur Er-
-
-richtung einer Vertretung, wenn:
+Zweigniederlassung übermittelt ihre Jahresrechnungen und Zwischenabschlüsse:
 a.
 
-der ausländische Effektenhändler einer angemessenen Aufsicht untersteht;
+der Aufsichtsorganisation zuhanden der FINMA im Falle von Artikel 52
+Absatz 1 Buchstabe a FINIG,
 
 b.
 
-die zuständigen ausländischen Aufsichtsbehörden keine Einwände gegen die
-Errichtung der Vertretung erheben; und
+der FINMA im Falle von Artikel 52 Absatz 1 Buchstaben b–e FINIG.
 
-c.
+5 Eine Veröffentlichung ist nicht erforderlich.
 
-die mit ihrer Leitung betrauten Personen Gewähr für eine einwandfreie Vertretungstätigkeit bieten.
+Art. 80
 
-2 Die FINMA kann nach Artikel 37 des Gesetzes die Bewilligung verweigern.
-3 Die Artikel 12–14, 16 und 17 des Gesetzes sind auf Vertretungen ausländischer
+Prüfbericht
+(Art. 52 Abs. 1 und 53 FINIG)
 
-Effektenhändler nicht anwendbar.
-Art. 50
-
-Mehrere Vertretungen
-(Art. 10 Abs. 4 BEHG)
-
-Errichtet ein ausländischer Effektenhändler mehrere Vertretungen in der Schweiz, so
-muss er:
-a.
-
-für jede eine Bewilligung einholen;
-
-b.
-
-unter ihnen eine bezeichnen, die für die Beziehungen zur FINMA verantwortlich ist.
-
-Art. 51
-
-Geschäftsbericht
-(Art. 10 Abs. 4 BEHG)
-
-Die Vertretung stellt der FINMA den Geschäftsbericht des vertretenen ausländischen Effektenhändlers innert vier Monaten nach Abschluss des Geschäftsjahres zu.
-Art. 52
-
-Aufhebung einer Vertretung
-(Art. 10 Abs. 4 BEHG)
-
-Der ausländische Effektenhändler teilt der FINMA die Aufhebung einer Vertretung
-mit.
-Art. 5348
-
-48
-
-16
-
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-
-Börsenverordnung
-
-954.11
-
-Art. 53a49
-
-4a. Kapitel: …
-Art. 53b50
-
-5. Kapitel: …
-Art. 54 und 5551
-
-5a. Kapitel: …
-Art. 55a–55g52
-
-6. Kapitel: Verhältnis zum Ausland
-Art. 5653
-
-Ausländische Beherrschung
-(Art. 37, Art. 10 Abs. 6 und Art. 35 Abs. 2 BEHG)
-
-1 Nach schweizerischem Recht organisierte Effektenhändler gelten als ausländisch
-
-beherrscht, wenn ausländische Personen mit massgebenden Beteiligungen direkt
-oder indirekt mit mehr als der Hälfte der Stimmen an ihnen beteiligt sind oder auf
-sie in anderer Weise einen beherrschenden Einfluss ausüben.
-2 Als ausländische Personen gelten:
-
-49
-
-50
-
-51
-52
-
-53
+1 Die Prüfgesellschaft übermittelt ihren Bericht:
 
 a.
 
-natürliche Personen, die weder das Schweizer Bürgerrecht noch eine Niederlassungsbewilligung in der Schweiz besitzen;
+der Aufsichtsorganisation zuhanden der FINMA im Falle von Artikel 52
+Absatz 1 Buchstabe a FINIG;
 
 b.
 
-juristische Personen und Personengesellschaften, die ihren Sitz im Ausland
-haben oder, wenn sie ihren Sitz im Inland haben, von Personen gemäss
-Buchstabe a beherrscht sind.
+der FINMA im Falle von Artikel 52 Absatz 1 Buchstaben b–e FINIG.
 
-Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3461). Aufgehoben durch
-Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit
-Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Eingefügt durch Ziff. I der V vom 10. April 2013 (AS 2013 1111). Aufgehoben durch
-Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit
-Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Aufgehoben durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Eingefügt durch Ziff. I der V vom 10. April 2013 (AS 2013 1111). Aufgehoben durch
-Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit
-Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-Fassung gemäss Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+2 Sie
 
-17
-
-954.11
-
-Börsen und Effektenhandel
-
-3 Effektenhändler,
-
-die nachträglich ausländisch beherrscht werden, müssen die
-Genehmigung der FINMA einholen. Das Gleiche gilt, wenn bei ausländisch beherrschten Effektenhändlern ausländische Personen mit massgebenden Beteiligungen wechseln.
-
-4 Die Mitglieder der Verwaltung und der Geschäftsführung des Effektenhändlers
-
-melden der FINMA alle Tatsachen, die auf eine ausländische Beherrschung des
-Effektenhändlers oder auf einen Wechsel von ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
-
-7. Kapitel: Schlussbestimmungen
-Art. 57
-
-Änderung bisherigen Rechts
-
-…54
-Art. 5855
-
-Übergangsbestimmung zur Änderung vom 10. April 2013
-
-1 Der Rückkauf eigener Beteiligungspapiere zum Marktpreis im Rahmen eines bei
-
-Inkrafttreten der Änderung vom 10. April 2013 laufenden Rückkaufprogramms ist
-unter Vorbehalt von Artikel 55c zulässig, wenn ab Inkrafttreten die Voraussetzungen
-gemäss Artikel 55b Absatz 1 Buchstaben c–h eingehalten werden. Artikel 55b
-Absätze 3 und 4 sind anwendbar.
-2 Der Rückkauf eigener Beteiligungspapiere zum Festpreis oder durch die Ausgabe
-
-von Put-Optionen im Rahmen eines bei Inkrafttreten der Änderung vom 10. April
-2013 laufenden Rückkaufprogramms ist unter Vorbehalt von Artikel 55c zulässig,
-wenn ab Inkrafttreten die Voraussetzungen gemäss Artikel 55b Absatz 2 Buchstaben c und d eingehalten werden. Artikel 55b Absätze 3 und 4 sind anwendbar.
-Art. 58a56
-
-Übergangsbestimmung zur Änderung vom 5. Juli 2017
-
-1 Die Pflichten nach den Artikeln 30 Absatz 2 und 31 Absätze 1 Buchstabe d und 2
-
-sind spätestens ab dem 1. Oktober 2018 zu erfüllen. Zwischen dem 1. Januar 2018
-und dem 30. September 2018 eingetretene Sachverhalte, welche unter diese Pflichten fallen, sind bis spätestens 31. Dezember 2018 nachführend aufzuzeichnen und
-nachzumelden.
-2 Ausländische Zweigniederlassungen von schweizerischen Effektenhändlern haben
-
-ihre Pflichten nach den Artikeln 30 Absatz 2 und 31 Absätze 1 Buchstabe d und 2
-spätestens ab dem 1. Januar 2019 zu erfüllen.
-
-54
-55
-56
-
-18
-
-Die Änderungen können unter AS 1997 85 konsultiert werden.
-Fassung gemäss Ziff. I der V vom 10. April 2013, in Kraft seit 1. Mai 2013
-(AS 2013 1111).
-Eingefügt durch Anhang 1 Ziff. 12 der Finanzmarktinfrastrukturverordnung vom
-25. Nov. 2015 (AS 2015 5413). Fassung gemäss Ziff. III der V vom 5. Juli 2017, in Kraft
-seit 1. Aug. 2017 (AS 2017 3715).
-
-Börsenverordnung
-
-954.11
+stellt der verantwortlichen Leiterin oder dem verantwortlichen Leiter der
+Zweigniederlassung eine Kopie zu.
 
 3 Die
 
-Ausnahme von der Meldepflicht nach Artikel 31 Absatz 4 kann bis zum
-31. Dezember 2017 ohne eine Vereinbarung nach Artikel 32 Absatz 3 FinfraG oder
-ohne einen Informationsaustausch zwischen der FINMA und der zuständigen ausländischen Aufsichtsbehörde in Anspruch genommen werden.
-Art. 59
+Zweigniederlassung übermittelt die Kopie des Prüfberichts der Stelle des
+ausländischen Finanzinstituts, die für die Geschäftstätigkeit der Zweigniederlassung
+zuständig ist.
+Art. 81
 
-Inkrafttreten
+Aufhebung einer Zweigniederlassung
+(Art. 52 Abs. 1 und 53 FINIG)
 
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Februar 1997 in Kraft.
-2 Das Inkrafttreten der Artikel 54, 55 und 58 Absätze 8–11 wird später festgelegt.57
+Das ausländische Finanzinstitut holt vor der Aufhebung einer Zweigniederlassung
+die Genehmigung der FINMA ein.
 
-57
+6. Abschnitt: Vertretungen
+(Art. 58 Abs. 1 und 59 FINIG)
 
-Diese Bestimmungen wurden durch Art. 2 der V vom 13. Aug. 1997 (AS 1997 2044) auf
-den 1. Jan. 1998 in Kraft gesetzt.
+Art. 82
+Die Vertretung eines ausländischen Finanzinstituts muss:
 
-19
+35
 
 954.11
 
-20
+Börsen und Effektenhandel
+
+a.
+
+die Bestimmungen des FIDLEG31 einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringt;
+
+b.
+
+einer Aufsicht unterstehen:
+1. nach den Artikeln 61 und 62 FINIG im Falle von Artikel 58 Absatz 1 in
+Verbindung mit Artikel 52 Absatz 1 Buchstabe a FINIG,
+2. nach den Artikeln 61 und 63 FINIG im Falle von Artikel 58 Absatz 1 in
+Verbindung mit Artikel 52 Absatz 1 Buchstaben b–e FINIG. Artikel 63
+Absatz 1 Buchstabe b FINIG ist nicht anwendbar.
+
+3. Kapitel: Aufsicht
+1. Abschnitt: Vermögensverwalter und Trustees
+Art. 83
+
+Inländische Gruppengesellschaften
+(Art. 61 Abs. 1 und 2 FINIG)
+
+1 Für inländische Vermögensverwalter und Trustees, die Teil einer Finanzgruppe
+
+bilden, kann die FINMA vorsehen, dass die laufende Aufsicht ausschliesslich im
+Rahmen der Gruppenaufsicht ausgeübt wird. Voraussetzung ist, dass die Gruppengesellschaft eng in das Risikomanagement, die interne Kontrolle und die interne
+Revision der Finanzgruppe eingebunden ist.
+2 Die
+
+FINMA veröffentlicht eine Liste der von ihr nach Absatz 1 überwachten
+Gruppengesellschaften.
+Art. 84
+
+Laufende Aufsicht
+(Art. 61 Abs. 2 und 62 FINIG)
+
+1 Die Aufsichtsorganisation prüft laufend, ob die ihr unterstellten Beaufsichtigten
+
+insbesondere:
+a.
+
+den Anforderungen des FINIG genügen;
+
+b.
+
+die Pflichten nach dem Geldwäschereigesetz vom 10. Oktober 199732
+(GwG) einhalten;
+
+c.
+
+die Pflichten nach dem FIDLEG33 einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringen;
+
+d.
+
+die Pflichten nach dem KAG34 einhalten, wenn sie dem KAG unterstellte
+Tätigkeiten ausüben.
+
+2 Die FINMA macht den Aufsichtsorganisationen Vorgaben für die Prüfung und
+
+Aufsicht. Insbesondere gibt sie den Aufsichtsorganisationen ein System zur Risikobeurteilung sowie Mindestanforderungen an das Aufsichtskonzept vor. Sie hört die
+Aufsichtsorganisationen vorgängig an.
+31
+32
+33
+34
+
+36
+
+SR 950.1
+SR 955.0
+SR 950.1
+SR 951.31
+
+Finanzinstitutsverordnung
+
+954.11
+
+3 Prüfhandlungen und deren Ergebnisse sind in Prüfberichten festzuhalten. Prüfbe-
+
+richte sind in einer Amtssprache zu verfassen. Ausnahmen durch Prüfgesellschaften
+nach Artikel 43k FINMAG35 bedürfen der Zustimmung der Aufsichtsorganisation.
+4 Beaufsichtigt
+
+die Aufsichtsorganisation ein Finanzinstitut, dessen Tätigkeit bei
+Überschreiten von Schwellenwerten eine höhere Bewilligung erfordert, so überwacht sie die Einhaltung dieser Schwellenwerte und meldet deren Überschreiten der
+FINMA und dem Finanzinstitut.
+
+5 Der Erlass von Verfügungen ist der FINMA vorbehalten. Die FINMA tritt in die
+
+laufende Aufsicht der Aufsichtsorganisation ein, wenn dies zur Durchsetzung der
+Finanzmarktgesetze nach Artikel 1 Absatz 1 FINMAG nötig ist.
+Art. 85
+
+Koordination der Aufsichtstätigkeiten
+(Art. 5 und 62 FINIG)
+
+Bei Vermögensverwaltern und Trustees koordinieren die FINMA und die Aufsichtsorganisationen ihre Aufsichtstätigkeiten, um Doppelspurigkeiten zu vermeiden.
+Art. 86
+
+Beizug von Prüfgesellschaften
+(Art. 62 Abs. 1 FINIG)
+
+Sofern die Aufsichtsorganisation die Prüfung der Beaufsichtigten nicht selber ausführt, stellt sie sicher, dass:
+a.
+
+die beigezogene Prüfgesellschaft korrekt mandatiert und nach Artikel 43k
+FINMAG36 zugelassen ist;
+
+b.
+
+die beigezogene Prüfgesellschaft die Vorgaben der FINMA umsetzt;
+
+c.
+
+die Prüfgebiete und die entsprechenden Prüftiefen der Risikoeinschätzung
+ihrem Aufsichtskonzept entspricht; und
+
+d.
+
+sie umgehend über Missstände informiert wird.
+
+Art. 87
+
+Prüfperiodizität
+(Art. 62 Abs. 2 und 3 FINIG)
+
+1 Bei der Festlegung der Prüfperiodizität und der Aufsichtsintensität richtet sich die
+
+Aufsichtsorganisation nach den Risiken der Tätigkeit und den Risiken der Organisation der Beaufsichtigten.
+2 In den Jahren, in denen keine periodische Prüfung stattfindet, erhebt sie in standardisierter Form Daten zu den Risiken der Beaufsichtigten.
+3 Sie
+
+beurteilt die mittels Selbstdeklaration erhobenen Daten und veranlasst bei
+Bedarf weitere Massnahmen.
+
+4 Die FINMA macht der Aufsichtsorganisation unter Anhörung Vorgaben für die
+
+Beurteilung nach den Absätzen 1–3.
+
+35
+36
+
+SR 956.1
+SR 956.1
+
+37
+
+954.11
+
+Börsen und Effektenhandel
+
+2. Abschnitt:
+Verwalter von Kollektivvermögen, Fondsleitungen, Wertpapierhäuser,
+Finanzgruppen und Finanzkonglomerate
+Art. 88
+
+Prüfung
+(Art. 61 Abs. 3 und 63 FINIG)
+
+1 Die Prüfgesellschaft prüft, ob die Beaufsichtigten insbesondere:
+
+a.
+
+den Anforderungen des FINIG genügen;
+
+b.
+
+die Pflichten nach dem GwG37 einhalten;
+
+c.
+
+die Pflichten nach dem FIDLEG38 einhalten, wenn sie Finanzdienstleistungen nach Artikel 3 Buchstabe c FIDLEG erbringen;
+
+d.
+
+die Pflichten nach dem KAG39 einhalten, wenn sie dem KAG unterstellte
+Tätigkeiten ausüben.
+
+2 Beaufsichtigte, für welche die Prüfgesellschaft eine jährliche Risikoanalyse ein-
+
+reicht, sind von der Pflicht zur Berichterstattung über die Konformität der Geschäftstätigkeit nach Artikel 63 Absatz 3 FINIG befreit.
+Art. 89
+
+Zusammenarbeit von Prüfgesellschaften
+(Art. 63 FINIG)
+
+Prüfgesellschaften von Beaufsichtigten, die nach Artikel 14, 27 oder 35 FINIG
+zusammenarbeiten, müssen ihrerseits eng zusammenarbeiten.
+
+3. Abschnitt: Insolvenzrechtliche Massnahmen
+(Art. 67 FINIG)
+
+Art. 90
+Artikel 24 BankG40 gilt für Fondsleitungen und Wertpapierhäuser sinngemäss.
+
+4. Kapitel: Schlussbestimmungen
+Art. 91
+
+Aufhebung und Änderung anderer Erlasse
+(Art. 73 FINIG)
+
+Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
+
+37
+38
+39
+40
+
+38
+
+SR 955.0
+SR 950.1
+SR 951.31
+SR 952.0
+
+Finanzinstitutsverordnung
+
+Art. 92
+
+954.11
+
+Übergangsbestimmungen für Vermögensverwalter und Trustees
+(Art. 74 FINIG)
+
+1 Vermögensverwalter und Trustees, die bis zum Inkrafttreten des FINIG von der
+
+FINMA als direkt unterstellte Finanzintermediäre nach GwG41 beaufsichtigt wurden, müssen sich keiner Selbstregulierungsorganisation nach Artikel 24 GwG mehr
+anschliessen, wenn sie innerhalb eines Jahres nach Inkrafttreten des FINIG:
+a.
+
+von einer Aufsichtsorganisation die Zusage einer Unterstellung nach Artikel 7 Absatz 2 FINIG erhalten; und
+
+b.
+
+bei der FINMA ein Bewilligungsgesuch stellen.
+
+2 Sie erstatten einen Bericht über die Konformität ihrer Geschäftstätigkeit mit den
+
+Vorschriften des GwG:
+a.
+
+der Aufsichtsorganisation vor der Unterstellung nach Artikel 7 Absatz 2
+FINIG; oder
+
+b.
+
+der Selbstregulierungsorganisation vor dem Anschluss nach Artikel 14
+GwG.
+
+Art. 93
+
+Weitere Übergangsbestimmungen
+(Art. 74 FINIG)
+
+1 Artikel 5 Absatz 2 FINIG ist nicht anwendbar auf Finanzinstitute, die bei Inkraft-
+
+treten des FINIG bereits im Handelsregister eingetragen sind.
+2 Finanzinstitute, die Finanzdienstleistungen nach FIDLEG42 erbringen, haben sich
+
+spätestens sechs Monate, nachdem das Eidgenössische Finanzdepartement für sie
+eine Ombudsstelle nach Artikel 84 FIDLEG anerkannt oder errichtet hat, der Ombudsstelle anzuschliessen. Die Frist ist gewahrt mit Einreichen des Gesuchs.
+3 Finanzinstitute mit Sitz im Ausland, die aufgrund einer Zweigniederlassung oder
+Vertretung in der Schweiz bereits über eine Bewilligung verfügen, müssen kein
+neues Bewilligungsgesuch stellen. Sie müssen die gesetzlichen Anforderungen
+innert eines Jahres ab Inkrafttreten erfüllen.
+4 Finanzinstitute mit Sitz im Ausland, die aufgrund einer Zweigniederlassung oder
+Vertretung in der Schweiz neu einer Bewilligungspflicht nach FINIG unterstehen,
+melden sich innert sechs Monaten ab Inkrafttreten bei der FINMA. Sie müssen
+innert dreier Jahre ab Inkrafttreten den gesetzlichen Anforderungen genügen und ein
+Bewilligungsgesuch stellen. Bis zum Entscheid über die Bewilligung können sie ihre
+Tätigkeit fortführen.
+5 Artikel 77 Absatz 3 ist nicht anwendbar auf Zweigniederlassungen, die bei Inkraft-
+
+treten des FINIG bereits im Handelsregister eingetragen sind.
+
+41
+42
+
+SR 955.0
+SR 950.1
+
+39
+
+954.11
+
+Börsen und Effektenhandel
+
+6 Befreiungen, welche die FINMA gestützt auf Artikel 18 Absatz 3 KAG43 in der
+Fassung vom 28. September 201244 Vermögensverwaltern kollektiver Kapitalanlagen gewährt hat, gelten im Rahmen von Artikel 7 dieser Verordnung weiter.
+
+Art. 94
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2020 in Kraft.
+
+43
+44
+
+40
+
+SR 951.31
+AS 2013 585
+
+Finanzinstitutsverordnung
+
+954.11
+Anhang 1
+(Art. 91)
+
+Aufhebung und Änderung anderer Erlasse
+I
+Die Börsenverordnung vom 2. Dezember 199645 wird aufgehoben.
+II
+Die folgenden Erlasse werden wie folgt geändert:
+…46
+
+45
+
+46
+
+[AS 1997 85 2044 Art. 2, 2004 2781, 2005 4849 Ziff. III, 2006 4307 Anhang 7 Ziff. 2,
+2008 5363 Anhang Ziff. 9, 2012 5441 Anhang 6 Ziff. 3, 2013 1111, 2014 1269 Anhang 2
+Ziff. 6 2321 Anhang 4 Ziff. 2 4295 Anhang Ziff. 4, 2015 5413 Anhang 1 Ziff. 12,
+2017 3715 Ziff. III]
+Die Änderungen können unter AS 2019 4633 konsultiert werden.
+
+41
+
+954.11
+
+42
 
 Börsen und Effektenhandel
