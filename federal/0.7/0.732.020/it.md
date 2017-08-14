@@ -4,23 +4,23 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2015-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20150416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20150416-it-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20170815/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20170815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.732.020
 
 Convenzione
 sulla sicurezza nucleare
 Conclusa a Vienna il 17 giugno 1994
-Approvata dall’Assemblea federale il 20 giugno 19962
+Approvata dall’Assemblea federale il 20 giugno 19961
 Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 16 aprile 2015)
+(Stato 15 agosto 2017)
 
 Preambolo
 Le Parti contraenti,
@@ -41,9 +41,9 @@ v)
 
 consapevoli che gli incidenti che sopravvengono negli impianti nucleari possono avere incidenze transfrontaliere;
 
-vi) tenendo a mente la Convenzione sulla protezione fisica delle materie nucleari (19803), la Convenzione sulla rapida notifica di un incidente nucleare
-(19864 ) e la Convenzione sull’assistenza in caso d’incidente nucleare o di
-emergenza radiologica (19865 );
+vi) tenendo a mente la Convenzione sulla protezione fisica delle materie nucleari (19802), la Convenzione sulla rapida notifica di un incidente nucleare
+(19863 ) e la Convenzione sull’assistenza in caso d’incidente nucleare o di
+emergenza radiologica (19864 );
 vii) ribadendo l’importanza della cooperazione internazionale per migliorare la
 sicurezza nucleare mediante meccanismi bilaterali e multilaterali esistenti e
 l’elaborazione della presente Convenzione a titolo d’incitamento;
@@ -55,14 +55,12 @@ un elevato livello di sicurezza;
 
 RU 1997 2380; FF 1995 IV 1224
 1
-Dal testo originale francese.
-2
 RU 1997 2379
-3
+2
 RS 0.732.031
-4
+3
 RS 0.732.321.1
-5
+4
 RS 0.732.321.2
 
 1
@@ -677,7 +675,7 @@ Fatto a Vienna, il 17 giugno 1994.
 
 Energia nucleare
 
-Campo d’applicazione il 16 aprile 20156
+Campo d’applicazione il 15 agosto 20175
 Stati partecipanti
 
 Ratifica
@@ -706,6 +704,7 @@ Comunità Europea dell’Energia
 Atomica (EURATOM)
 Corea (Sud)
 Croazia
+Cuba
 Danimarca*
 Emirati Arabi Uniti
 Estonia
@@ -721,7 +720,6 @@ Indonesia
 Irlanda
 Islanda
 Italia
-Kazakistan
 
 29 giugno
 18 marzo
@@ -806,6 +804,7 @@ Kazakistan
 31 gennaio
 19 settembre
 18 aprile
+3 luglio
 13 novembre
 31 luglio
 3 febbraio
@@ -821,11 +820,11 @@ Kazakistan
 11 luglio
 4 giugno
 15 aprile
-10 marzo
 
 2000 A
 1995
 1996
+2017
 1998
 2009 A
 2006 A
@@ -841,11 +840,11 @@ Kazakistan
 1996
 2008
 1998
-2010
 
 30 aprile
 24 ottobre
 24 ottobre
+1° ottobre
 11 febbraio
 29 ottobre
 4 maggio
@@ -861,11 +860,11 @@ Kazakistan
 24 ottobre
 2 settembre
 14 luglio
-8 giugno
 
 2000
 1996
 1996
+2017
 1999
 2009
 2006
@@ -881,17 +880,16 @@ Kazakistan
 1996
 2008
 1998
-2010
 
-6
+5
 
 14
 
 Entrata in vigore
 
-RU 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381 e 2015 1229.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
+RU 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229 e 2017 4079.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.732.020
 
@@ -902,6 +900,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kazakistan
 Kuwait
 Lettonia
 Libano
@@ -909,10 +908,14 @@ Libia
 Lituania
 Lussemburgo
 Macedonia
+Madagascar
 Mali
 Malta
 Messico
 Moldova
+Montenegro
+Myanmar
+Niger
 Nigeria
 Norvegia
 Oman
@@ -943,6 +946,7 @@ Turchia
 Ucraina*
 Ungheria
 
+10 marzo
 11 maggio
 25 ottobre
 5 giugno
@@ -950,10 +954,14 @@ Ungheria
 12 giugno
 7 aprile
 15 marzo
+3 marzo
 13 maggio
 15 novembre
 26 luglio
 7 maggio
+23 aprile
+6 dicembre
+5 dicembre
 4 aprile
 29 settembre
 28 maggio
@@ -986,6 +994,7 @@ Ungheria
 
 Entrata in vigore
 
+2010
 2006 A
 1996 A
 1996
@@ -993,10 +1002,14 @@ Entrata in vigore
 1996
 1997
 2006 A
+2017 A
 1996
 2007 A
 1996
 1998 A
+2015 A
+2016 A
+2016 A
 2007
 1994
 2013 A
@@ -1027,6 +1040,7 @@ Entrata in vigore
 1998
 1996
 
+8 giugno
 9 agosto
 23 gennaio
 24 ottobre
@@ -1034,10 +1048,14 @@ Entrata in vigore
 24 ottobre
 6 luglio
 13 giugno
+1° giugno
 24 ottobre
 13 febbraio
 24 ottobre
 5 agosto
+22 luglio
+6 marzo
+5 marzo
 3 luglio
 24 ottobre
 26 agosto
@@ -1068,6 +1086,7 @@ Entrata in vigore
 7 luglio
 24 ottobre
 
+2010
 2006
 1997
 1996
@@ -1075,10 +1094,14 @@ Entrata in vigore
 1996
 1997
 2006
+2017
 1996
 2008
 1996
 1998
+2015
+2016
+2017
 2007
 1996
 2013
@@ -1108,7 +1131,6 @@ Entrata in vigore
 1996
 1998
 1996
-
 15
 
 0.732.020
@@ -1145,5 +1167,5 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
+possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE, Sezione
+trattati internazionali, 3003 Berna.

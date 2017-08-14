@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2015-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20150416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20150416-fr-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20170815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20170815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 20 juin 19961
 Instrument de ratification déposé par la Suisse le 12 septembre 1996
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(Etat le 16
+(Etat le 15
 
-avril 2015)
+août 2017)
 
 Préambule
 Les Parties contractantes,
@@ -82,8 +82,10 @@ d’autres parties du cycle du combustible nucléaire et que ces travaux pourrai
 actuels ou futurs;
 sont convenus de ce qui suit:
 
-Chapitre premier
+Chapitre 1
+
 Objectifs, définitions et champ d’application
+
 Art. 1
 
 Objectifs
@@ -123,13 +125,13 @@ sûre conformément aux procédures approuvées, et qu’un programme de déclas
 ii)
 
 par «organisme de réglementation», il faut entendre, pour chaque Partie contractante, un ou plusieurs organismes investis par celle-ci du pouvoir juridique de délivrer des autorisations et d’élaborer la réglementation en matière
+de choix de site, de conception, de construction, de mise en service,
+d’exploitation ou de déclassement des installations nucléaires;
 
 Sûreté nucléaire. Conv.
 
 0.732.020
 
-de choix de site, de conception, de construction, de mise en service,
-d’exploitation ou de déclassement des installations nucléaires;
 iii) par «autorisation», il faut entendre toute autorisation que l’organisme de
 réglementation délivre au requérant et qui lui confère la responsabilité du
 choix de site, de la conception, de la construction, de la mise en service, de
@@ -140,8 +142,7 @@ Champ d’application
 
 La présente Convention s’applique à la sûreté des installations nucléaires.
 
-Chapitre 2
-Obligations
+Chapitre 2 Obligations
 a) Dispositions générales
 Art. 4
 
@@ -170,12 +171,6 @@ cela est possible en pratique. Pour l’échéancier de mise à l’arrêt, il p
 compte de l’ensemble du contexte énergétique et des solutions de remplacement
 possibles, ainsi que des conséquences sociales, environnementales et économiques.
 
-3
-
-0.732.020
-
-Energie nucléaire
-
 b) Législation et réglementation
 Art. 7
 
@@ -184,6 +179,13 @@ Cadre législatif et réglementaire
 1. Chaque Partie contractante établit et maintient en vigueur un cadre législatif et
 réglementaire pour régir la sûreté des installations nucléaires.
 2. Le cadre législatif et réglementaire prévoit:
+
+3
+
+0.732.020
+
+Energie nucléaire
+
 i)
 
 l’établissement de prescriptions et de règlements de sûreté nationaux pertinents;
@@ -221,20 +223,20 @@ Priorité à la sûreté
 
 Chaque Partie contractante prend les mesures appropriées pour que toutes les organisations qui mènent des activités concernant directement les installations nucléaires
 établissent des stratégies accordant la priorité requise à la sûreté nucléaire.
-
-4
-
-Sûreté nucléaire. Conv.
-
 Art. 11
-
-0.732.020
 
 Ressources financières et humaines
 
 1. Chaque Partie contractante prend les mesures appropriées pour que des ressources financières adéquates soient disponibles pour les besoins de la sûreté de chaque
 installation nucléaire pendant toute la durée de sa vie.
 2. Chaque Partie contractante prend les mesures appropriées afin qu’un nombre suffisant d’agents qualifiés ayant été formés, entraînés et recyclés comme il convient
+
+4
+
+Sûreté nucléaire. Conv.
+
+0.732.020
+
 soient disponibles pour toutes les activités liées à la sûreté qui sont menées dans ou
 pour chaque installation nucléaire pendant toute la durée de sa vie.
 Art. 12
@@ -280,13 +282,7 @@ travailleurs et du public due à une installation nucléaire soit maintenue au n
 plus bas qu’il soit raisonnablement possible d’atteindre et qu’aucun individu ne soit
 exposé à des doses de rayonnement qui dépassent les limites de dose prescrites au
 niveau national.
-
-5
-
-0.732.020
 Art. 16
-
-Energie nucléaire
 
 Organisation pour les cas d’urgence
 
@@ -295,6 +291,12 @@ les installations nucléaires, des plans d’urgences internes et externes qui s
 périodiquement et qui couvrent les actions à mener en cas de situation d’urgence.
 Pour toute installation nucléaire nouvelle, de tels plans sont élaborés et testés avant
 qu’elle ne commence à fonctionner au-dessus d’un bas niveau de puissance approuvé par l’organisme de réglementation.
+5
+
+0.732.020
+
+Energie nucléaire
+
 2. Chaque Partie contractante prend les mesures appropriées pour que, dans la
 mesure où elles sont susceptibles d’être affectées par une situation d’urgence radiologique, sa propre population et les autorités compétentes des Etats avoisinant
 l’installation nucléaire reçoivent des informations appropriées aux fins des plans et
@@ -329,18 +331,14 @@ iv) de consulter les Parties contractantes voisines d’une installation nucléa
 projet dans la mesure où cette installation est susceptible d’avoir des conséquences pour elles, et, à leur demande, de leur communiquer les informations nécessaires afin qu’elles puissent évaluer et apprécier elles-mêmes
 l’impact possible sur leur propre territoire de l’installation nucléaire du point
 de vue de la sûreté.
-
-6
-
-Sûreté nucléaire. Conv.
-
 Art. 18
-
-0.732.020
 
 Conception et construction
 
 Chaque Partie contractante prend les mesures appropriées pour que:
+
+6
+
 i)
 
 lors de la conception et de la construction d’une installation nucléaire, plusieurs niveaux et méthodes de protection fiables (défense en profondeur)
@@ -352,6 +350,10 @@ ii)
 
 les technologies utilisées dans la conception et la construction d’une installation nucléaire soient éprouvées par l’expérience ou qualifiées par des essais
 ou des analyses;
+
+Sûreté nucléaire. Conv.
+
+0.732.020
 
 iii) la conception d’une installation nucléaire permette un fonctionnement fiable,
 stable et facilement maîtrisable, les facteurs humains et l’interface hommemachine étant pris tout particulièrement en considération.
@@ -387,17 +389,19 @@ pour mettre les données d’expérience importantes en commun avec des
 organismes internationaux et avec d’autres organismes exploitants et organismes de réglementation;
 viii) la production de déchets radioactifs résultant de l’exploitation d’une installation nucléaire soit aussi réduite que possible compte tenu du procédé considéré, du point de vue à la fois de l’activité et du volume, et que, pour toute
 opération nécessaire de traitement et de stockage provisoire de combustible
+irradié et de déchets directement liés à l’exploitation et se trouvant sur le
+même site que celui de l’installation nucléaire, il soit tenu compte du conditionnement et du stockage définitif.
+
 7
 
 0.732.020
 
 Energie nucléaire
 
-irradié et de déchets directement liés à l’exploitation et se trouvant sur le
-même site que celui de l’installation nucléaire, il soit tenu compte du conditionnement et du stockage définitif.
-
 Chapitre 3
+
 Réunions des Parties contractantes
+
 Art. 20
 
 Réunions d’examen
@@ -436,13 +440,6 @@ ii)
 une date pour la présentation des rapports en question;
 
 iii) la procédure d’examen de ces rapports.
-
-8
-
-Sûreté nucléaire. Conv.
-
-0.732.020
-
 2. Aux réunions d’examen, les Parties contractantes peuvent, au besoin, réexaminer
 les arrangements pris en vertu des al. i) à iii) ci-dessus et adopter des révisions par
 consensus, sauf disposition contraire des Règles de procédure. Elles peuvent aussi
@@ -452,6 +449,13 @@ Art. 23
 Réunions extraordinaires
 
 Une réunion extraordinaire des Parties contractantes se tient:
+
+8
+
+Sûreté nucléaire. Conv.
+
+0.732.020
+
 i)
 
 s’il en est ainsi décidé par la majorité des Parties contractantes présentes et
@@ -492,18 +496,20 @@ langue nationale autre que la langue désignée, une traduction du rapport dans 
 3. Nonobstant les dispositions du par. 2, s’il est dédommagé, le secrétariat se charge
 de la traduction dans la langue désignée des rapports soumis dans toute autre langue
 de la réunion.
-9
-
-0.732.020
 Art. 27
-
-Energie nucléaire
 
 Confidentialité
 
 1. Les dispositions de la présente Convention n’affectent pas les droits et obligations qu’ont les Parties contractantes, conformément à leur législation, de protéger
 des informations contre leur divulgation. Aux fins du présent article, le terme
 «informations» englobe notamment i) les données à caractère personnel; ii) les informations protégées par des droits de propriété intellectuelle ou par le secret industriel
+
+9
+
+0.732.020
+
+Energie nucléaire
+
 ou commercial; et iii) les informations relatives à la sécurité nationale ou à la protection physique des matières ou des installations nucléaires.
 2. Lorsque, dans le cadre de la présente Convention, une Partie contractante fournit
 des informations en précisant qu’elles sont protégées comme indiqué au par. 1, ces
@@ -536,21 +542,16 @@ budget ordinaire. Au cas où cela ne serait pas possible, l’Agence peut fourni
 services s’ils sont financés volontairement par une autre source.
 
 Chapitre 4
+
 Clauses finales et dispositions diverses
+
 Art. 29
 
 Règlement des désaccords
 
 En cas de désaccord entre deux ou plusieurs Parties contractantes concernant l’interprétation ou l’application de la présente Convention, les Parties contractantes tiennent des consultations dans le cadre d’une réunion des Parties contractantes en vue
 de régler ce désaccord.
-
-10
-
-Sûreté nucléaire. Conv.
-
 Art. 30
-
-0.732.020
 
 Signature, ratification, acceptation, approbation, adhésion
 
@@ -560,6 +561,12 @@ l’Agence, à Vienne, à partir du 20 septembre 1994 et jusqu’à son entrée 
 les Etats signataires.
 3. Après son entrée en vigueur, la présente Convention est ouverte à l’adhésion de
 tous les Etats.
+10
+
+Sûreté nucléaire. Conv.
+
+0.732.020
+
 4. i)
 
 La présente Convention est ouverte à la signature ou à l’adhésion d’organisations régionales ayant un caractère d’intégration ou un autre caractère, à
@@ -600,18 +607,18 @@ Amendements à la Convention
 1. Toute Partie contractante peut proposer un amendement à la présente Convention.
 Les amendements proposés sont examinés lors d’une réunion d’examen ou d’une
 réunion extraordinaire.
-11
-
-0.732.020
-
-Energie nucléaire
-
 2. Le texte de tout amendement proposé et les motifs de cet amendement sont communiqués au dépositaire qui transmet la proposition aux Parties contractantes dans
 les meilleurs délais, mais au moins quatre-vingt-dix jours avant la réunion à laquelle
 l’amendement est soumis pour être examiné. Toutes les observations reçues au sujet
 de ladite proposition sont communiquées aux Parties contractantes par le dépositaire.
 3. Les Parties contractantes décident, après avoir examiné l’amendement proposé,
-s’il y a lieu de l’adopter par consensus ou, en l’absence de consensus, de le soumettre à une conférence diplomatique. Toute décision de soumettre un amendement proposé à une conférence diplomatique doit être prise à la majorité des deux tiers des
+s’il y a lieu de l’adopter par consensus ou, en l’absence de consensus, de le soumettre à une conférence diplomatique. Toute décision de soumettre un amendement pro11
+
+0.732.020
+
+Energie nucléaire
+
+posé à une conférence diplomatique doit être prise à la majorité des deux tiers des
 Parties contractantes présentes et votantes à la réunion, sous réserve qu’au moins la
 moitié des Parties contractantes soient présentes au moment du vote. Les abstentions
 sont considérées comme des votes.
@@ -640,9 +647,6 @@ Dépositaire
 
 1. Le Directeur général de l’Agence est le dépositaire de la présente Convention.
 2. Le dépositaire informe les Parties contractantes:
-
-12
-
 i)
 
 de la signature de la présente Convention et du dépôt d’instruments de ratification, d’acceptation, d’approbation ou d’adhésion, conformément à
@@ -653,16 +657,19 @@ ii)
 de la date à laquelle la Convention entre en vigueur, conformément à
 l’art. 31;
 
-Sûreté nucléaire. Conv.
-
-0.732.020
-
 iii) des notifications de dénonciation de la Convention faites conformément à
 l’art. 33 et de la date de ces notifications;
 iv) des projets d’amendements à la présente Convention soumis par des Parties
 contractantes, des amendements adoptés par la conférence diplomatique correspondante ou la réunion des Parties contractantes et de la date d’entrée en
 vigueur desdits amendements, conformément à l’art. 32.
+
+12
+
+Sûreté nucléaire. Conv.
+
 Art. 35
+
+0.732.020
 
 Textes authentiques
 
@@ -680,7 +687,7 @@ Fait à Vienne, le 17 juin 1994.
 
 Energie nucléaire
 
-Champ d’application le 16 avril 20155
+Champ d’application le 15 août 20175
 Etats parties
 
 Ratification
@@ -706,11 +713,12 @@ Canada
 Chili
 Chine
 Chypre
-Communauté européenne
-de l’énergie atomique
+Communauté européenne de
+l’énergie atomique
 (CEEA/EURATOM)
 Corée (Sud)
 Croatie
+Cuba
 Danemark*
 Emirats arabes unis
 Espagne
@@ -724,8 +732,6 @@ Hongrie
 Inde
 Indonésie
 Irlande
-Islande
-Italie
 
 24 décembre
 29 juin
@@ -814,6 +820,7 @@ Italie
 31 janvier
 19 septembre
 18 avril
+3 juillet
 13 novembre
 31 juillet
 4 juillet
@@ -827,12 +834,11 @@ Italie
 31 mars
 12 avril
 11 juillet
-4 juin
-15 avril
 
 2000 A
 1995
 1996
+2017
 1998
 2009 A
 1995
@@ -846,12 +852,11 @@ Italie
 2005
 2002
 1996
-2008
-1998
 
 30 avril
 24 octobre
 24 octobre
+1er octobre
 11 février
 29 octobre
 24 octobre
@@ -865,12 +870,11 @@ Italie
 29 juin
 11 juillet
 24 octobre
-2 septembre
-14 juillet
 
 2000
 1996
 1996
+2017
 1999
 2009
 1996
@@ -884,8 +888,6 @@ Italie
 2005
 2002
 1996
-2008
-1998
 
 5
 
@@ -893,7 +895,7 @@ Italie
 
 Entrée en vigueur
 
-RO 1997 2392, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229.
+RO 1997 2380, 2003 3314, 2007 2053, 2010 2189, 2012 381, 2015 1229, 2017 4079.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -906,6 +908,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
+Italie
 Japon
 Jordanie
 Kazakhstan
@@ -916,10 +920,14 @@ Libye
 Lituanie
 Luxembourg
 Macédoine
+Madagascar
 Mali
 Malte
 Mexique
 Moldova
+Monténégro
+Myanmar
+Niger
 Nigéria
 Norvège
 Oman
@@ -945,10 +953,9 @@ Suède
 Suisse
 Tunisie
 Turquie
-Ukraine*
-Uruguay
-Vietnam
 
+4 juin
+15 avril
 12 mai
 12 juin
 10 mars
@@ -959,10 +966,14 @@ Vietnam
 12 juin
 7 avril
 15 mars
+3 mars
 13 mai
 15 novembre
 26 juillet
 7 mai
+23 avril
+6 décembre
+5 décembre
 4 avril
 29 septembre
 28 mai
@@ -988,12 +999,11 @@ Vietnam
 12 septembre
 21 avril
 8 mars
-8 avril
-3 septembre
-16 avril
 
 Entrée en vigueur
 
+2008
+1998
 1995
 2009
 2010
@@ -1004,10 +1014,14 @@ Entrée en vigueur
 1996
 1997
 2006 A
+2017 A
 1996
 2007 A
 1996
 1998 A
+2015 A
+2016 A
+2016 A
 2007
 1994
 2013 A
@@ -1033,10 +1047,9 @@ Entrée en vigueur
 1996
 2010
 1995
-1998
-2003
-2010 A
 
+2 septembre
+14 juillet
 24 octobre
 10 septembre
 8 juin
@@ -1047,10 +1060,14 @@ Entrée en vigueur
 24 octobre
 6 juillet
 13 juin
+1er juin
 24 octobre
 13 février
 24 octobre
 5 août
+22 juillet
+6 mars
+5 mars
 3 juillet
 24 octobre
 26 août
@@ -1076,10 +1093,9 @@ Entrée en vigueur
 11 décembre
 20 juillet
 24 octobre
-7 juillet
-2 décembre
-15 juillet
 
+2008
+1998
 1996
 2009
 2010
@@ -1090,10 +1106,14 @@ Entrée en vigueur
 1996
 1997
 2006
+2017
 1996
 2008
 1996
 1998
+2015
+2016
+2017
 2007
 1996
 2013
@@ -1119,30 +1139,43 @@ Entrée en vigueur
 1996
 2010
 1996
-1998
-2003
-2010
-
 15
 
 0.732.020
 
-Etats parties
-*
-**
-
-16
-
 Energie nucléaire
+
+Etats parties
 
 Ratification
 Adhésion (A)
 
 Entrée en vigueur
 
+Ukraine*
+Uruguay
+Vietnam
+
+8 avril
+1998
+3 septembre 2003
+16 avril
+2010 A
+
+7 juillet
+2 décembre
+15 juillet
+
+*
+**
+
+16
+
+1998
+2003
+2010
+
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la
+Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
