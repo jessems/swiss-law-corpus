@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20160701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20160701-it-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20170815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20170815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DEFR
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 21 aprile 2011 (Stato 1° luglio 2016)
+del 21 aprile 2011 (Stato 15 agosto 2017)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20072 sulla protezione
@@ -90,8 +90,10 @@ j.4
 Tutela dei lavoratori
 
 impiegata di gastronomia standardizzata AFC/impiegato di gastronomia
-standardizzata AFC.
+standardizzata AFC;
 
+k.5 impiegata in comunicazione alberghiera AFC/impiegato in comunicazione
+alberghiera AFC.
 2 Per l’occupazione notturna di persone in formazione a partire dai 16 anni compiuti
 
 si applicano le seguenti disposizioni:
@@ -152,29 +154,27 @@ a partire dai 17 anni compiuti: al massimo cinque notti alla settimana a partire
 3 Le persone in formazione sono autorizzate a lavorare di domenica entro i seguenti
 
 limiti:
-
+a.
 4
+5
 
 2
 
-a.
-
 a partire dai 16 anni compiuti: al massimo una domenica al mese;
-
-b.
-
-a partire dai 17 anni compiuti: al massimo due domeniche al mese.
-
 Introdotta dal n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
 (RU 2013 1057).
+Introdotta dal n. I dell’O del DEFR del 19 lug. 2017, in vigore dal 15 ago. 2017
+(RU 2017 3821).
 
 Deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base. O del DEFR
 
+b.
 Art. 4
 
 822.115.4
 
+a partire dai 17 anni compiuti: al massimo due domeniche al mese.
 Commercio al dettaglio di panetteria, pasticceria e confetteria
 
 1 Le disposizioni si applicano alle seguenti formazioni professionali di base:
@@ -237,17 +237,16 @@ Tecnologia alimentare
 
 1 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
-a.5 tecnica alimentarista AFC/tecnico alimentarista AFC;
+a.6 tecnica alimentarista AFC/tecnico alimentarista AFC;
 b.
 
 addetta alimentarista CFP/addetto alimentarista CFP.
 
 2 Per l’occupazione notturna di persone in formazione nell’orientamento prodotti da
 
-forno si applicano le seguenti disposizioni:6
-
-5
+forno si applicano le seguenti disposizioni:7
 6
+7
 
 Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013
 (RU 2013 1057).
@@ -285,7 +284,7 @@ diurno di durata almeno equivalente.
 
 3 Per l’occupazione notturna di persone in formazione negli altri orientamenti si
 
-applicano le seguenti disposizioni:7
+applicano le seguenti disposizioni:8
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -317,7 +316,7 @@ Per l’occupazione di persone che seguono la formazione professionale di base d
 operatrice di linee di produzione AFC/operatore di linee di produzione AFC si
 applicano le seguenti disposizioni:
 
-7
+8
 
 4
 
@@ -398,7 +397,7 @@ b.
 
 operatrice socioassistenziale AFC/operatore socioassistenziale AFC;
 
-c.8 …
+c.9 …
 d.
 
 assistente di studio medico AFC;
@@ -407,7 +406,7 @@ e.
 
 assistente di studio veterinario AFC;
 
-f.9
+f.10
 
 addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
 
@@ -419,8 +418,8 @@ al massimo due notti alla settimana e al massimo 10 notti all’anno.
 al massimo una domenica al mese o un giorno festivo equiparato alla domenica al
 mese, ma al massimo due giorni festivi all’anno che non cadono di domenica.
 
-8
 9
+10
 
 Abrogata dal n. I dell’O del DEFR del 26 mar. 2013, con effetto dal 1° mag. 2013
 (RU 2013 1057).
@@ -430,7 +429,7 @@ Introdotta dal n. I dell’O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 20
 5
 
 822.115.4
-Art. 1110
+Art. 1111
 
 Tutela dei lavoratori
 
@@ -467,7 +466,7 @@ c.
 
 una settimana con lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
-Art. 11a11
+Art. 11a12
 
 Elettricità di rete
 
@@ -496,8 +495,8 @@ elettricista per reti di distribuzione AFC nell’orientamento catenarie si appl
 seguenti disposizioni:
 a.
 
-10
 11
+12
 
 6
 
@@ -525,7 +524,7 @@ c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
-Art. 11b12
+Art. 11b13
 
 Trasporti pubblici
 
@@ -568,7 +567,7 @@ a partire dai 17 anni compiuti: al massimo due domeniche o giorni festivi al
 mese e al massimo 12 domeniche o giorni festivi all’anno, ma al massimo
 due giorni festivi all’anno che non cadono di domenica.
 
-Art. 11c13
+Art. 11c14
 
 Logistica
 
@@ -588,8 +587,8 @@ addetta alla logistica CFP / addetto alla logistica CFP.
 2 Le persone che svolgono la formazione professionale di base quale impiegata in
 
 logistica AFC / impiegato in logistica AFC con indirizzo professionale «Trasporto»
-12
 13
+14
 
 Introdotto dal n. I dell’O del DEFR del 20 mar. 2015, in vigore dal 1° mag. 2015
 (RU 2015 1087).
@@ -645,7 +644,7 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DEFR del 29 maggio 200814 sulle deroghe al divieto del lavoro
+L’ordinanza del DEFR del 29 maggio 200815 sulle deroghe al divieto del lavoro
 notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 14
 
@@ -653,7 +652,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-14
+15
 
 8
 
