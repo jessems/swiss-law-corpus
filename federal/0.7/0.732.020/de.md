@@ -4,23 +4,23 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit"
 lang: "de"
-version: "2015-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20150416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20150416-de-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20170815/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20170815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.732.020
 
 Übereinkommen
 über nukleare Sicherheit
 Abgeschlossen in Wien am 17. Juni 1994
-Von der Bundesversammlung genehmigt am 20. Juni 19962
+Von der Bundesversammlung genehmigt am 20. Juni 19961
 Schweizerische Ratifikationsurkunde hinterlegt am 12. September 1996
 In Kraft getreten für die Schweiz am 11. Dezember 1996
 
-(Stand am 16. April 2015)
+(Stand am 15. August 2017)
 
 Präambel
 Die Vertragsparteien
@@ -42,21 +42,22 @@ v)
 
 in dem Bewusstsein, dass Unfälle in Kernanlagen grenzüberschreitende Auswirkungen haben können;
 
-vi) eingedenk des Übereinkommens von 19803 über den physischen Schutz von
-Kernmaterial, des Übereinkommens von 19864 über die frühzeitige Benachrichtigung bei nuklearen Unfällen und des Übereinkommens von 19865 über
+vi) eingedenk des Übereinkommens von 19802 über den physischen Schutz von
+Kernmaterial, des Übereinkommens von 19863 über die frühzeitige Benachrichtigung bei nuklearen Unfällen und des Übereinkommens von 19864 über
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen;
 vii) in Bekräftigung der Bedeutung internationaler Zusammenarbeit zur Verbesserung der nuklearen Sicherheit durch bestehende zweiseitige und mehrseitige Mechanismen und die Schaffung dieses wegbereitenden Übereinkommens;
+viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
+von Sicherheitsanforderungen im einzelnen schafft und dass es international
+ausgearbeitete Sicherheitsrichtlinien gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und somit richtungweisend sein können, wie mit
 
 AS 1997 2380; BBl 1995 IV 1343
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 1997 2379
-3
+2
 SR 0.732.031
-4
+3
 SR 0.732.321.1
-5
+4
 SR 0.732.321.2
 
 1
@@ -65,9 +66,6 @@ SR 0.732.321.2
 
 Kernenergie
 
-viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
-von Sicherheitsanforderungen im einzelnen schafft und dass es international
-ausgearbeitete Sicherheitsrichtlinien gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und somit richtungweisend sein können, wie mit
 gegenwärtigen Möglichkeiten ein hoher Sicherheitsstand erreicht werden
 kann;
 ix) in Bekräftigung der Notwendigkeit, sofort mit der Ausarbeitung eines internationalen Übereinkommens über die Sicherheit im Umgang mit radioaktiven Abfällen zu beginnen, sobald der laufende Prozess der Entwicklung von
@@ -102,26 +100,28 @@ Art. 2
 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens bedeutet
-i)
 
 2
 
+i)
+
 «Kernanlage» für jede Vertragspartei jedes ortsgebundene zivile Kernkraftwerk unter ihrer Hoheitsgewalt einschliesslich solcher Lagerungs-, Handhabungs- und Bearbeitungseinrichtungen für radioaktives Material, die sich
 auf demselben Gelände befinden und mit dem Betrieb des Kernkraftwerks
+unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernanlage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
+entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
+worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
+
+ii)
+
+«staatliche Stelle» für jede Vertragspartei eine oder mehrere Stellen, die von
+dieser Vertragspartei mit der rechtlichen Befugnis ausgestattet sind, Geneh-
 
 Nukleare Sicherheit. Übereink.
 
 0.732.020
 
-unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernanlage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
-entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
-worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
-ii)
-
-«staatliche Stelle» für jede Vertragspartei eine oder mehrere Stellen, die von
-dieser Vertragspartei mit der rechtlichen Befugnis ausgestattet sind, Genehmigungen zu erteilen und Standortwahl, Auslegung, Bau, Inbetriebnahme,
+migungen zu erteilen und Standortwahl, Auslegung, Bau, Inbetriebnahme,
 Betrieb oder Stilllegung von Kernanlagen zu regeln;
-
 iii) «Genehmigung» jede dem Antragsteller von der staatlichen Stelle erteilte
 Ermächtigung, die diesem die Verantwortung für Standortwahl, Auslegung,
 Bau, Inbetriebnahme, Betrieb und Stilllegung einer Kernanlage überträgt.
@@ -159,6 +159,7 @@ Verbesserungen dringend vorgenommen werden, um die Sicherheit der Kernanlage
 zu erhöhen. Kann eine solche Verbesserung nicht erreicht werden, sollen Pläne
 durchgeführt werden, die Kernanlage so bald wie praktisch möglich abzuschalten.
 Bei der zeitlichen Festlegung der Abschaltung können der ganze energiewirtschaftliche Zusammenhang und mögliche Alternativen sowie die sozialen, umweltbezogenen und wirtschaftlichen Auswirkungen berücksichtigt werden.
+
 3
 
 0.732.020
@@ -367,16 +368,15 @@ der Kernanlage zur Verfügung steht;
 vi) dass für die Sicherheit bedeutsame Ereignisse vom Inhaber der entsprechenden Genehmigung der staatlichen Stelle rechtzeitig gemeldet werden;
 vii) dass Programme zur Sammlung und Analyse von Betriebserfahrungen aufgestellt werden, die erzielten Ergebnisse und Schlussfolgerungen als Grundlage des Handelns dienen und dass vorhandene Mechanismen dazu genutzt
 werden, um wichtige Erfahrungen mit internationalen Gremien, anderen Betreiberorganisationen und staatlichen Stellen auszutauschen;
-
+viii) dass die Erzeugung radioaktiven Abfalls durch den Betrieb einer Kernanlage
+sowohl hinsichtlich der Aktivität als auch des Volumens auf das für das jeweilige Verfahren mögliche Mindestmass beschränkt wird und dass bei jeder
+notwendigen Behandlung und Lagerung von abgebranntem Brennstoff und
 7
 
 0.732.020
 
 Kernenergie
 
-viii) dass die Erzeugung radioaktiven Abfalls durch den Betrieb einer Kernanlage
-sowohl hinsichtlich der Aktivität als auch des Volumens auf das für das jeweilige Verfahren mögliche Mindestmass beschränkt wird und dass bei jeder
-notwendigen Behandlung und Lagerung von abgebranntem Brennstoff und
 Abfall, die mit dem Betrieb in unmittelbarem Zusammenhang stehen und auf
 demselben Gelände der Kernanlage stattfinden, Konditionierung und Beseitigung Berücksichtigung finden.
 
@@ -411,21 +411,21 @@ Konsens an. Die Vertragsparteien legen insbesondere und in Übereinstimmung mit
 der Geschäftsordnung folgendes fest:
 i)
 
-8
-
 Richtlinien hinsichtlich Form und Gliederung der nach Artikel 5 vorzulegenden Berichte;
 
-Nukleare Sicherheit. Übereink.
-
 ii)
-
-0.732.020
 
 den Zeitpunkt für die Vorlage der Berichte;
 
 iii) das Verfahren zur Überprüfung der Berichte.
 (2) Auf den Überprüfungstagungen können die Vertragsparteien erforderlichenfalls
-die unter den Ziffern i) bis iii) des Absatzes 1 getroffenen Vereinbarungen überprüfen und Änderungen durch Konsens annehmen, sofern in der Geschäftsordnung
+die unter den Ziffern i) bis iii) des Absatzes 1 getroffenen Vereinbarungen überprü8
+
+Nukleare Sicherheit. Übereink.
+
+0.732.020
+
+fen und Änderungen durch Konsens annehmen, sofern in der Geschäftsordnung
 nichts anderes vorgesehen ist. Sie können auch die Geschäftsordnung und die Finanzregeln durch Konsens ändern.
 Art. 23
 
@@ -471,17 +471,15 @@ Sprachen
 Englisch, Französisch, Russisch und Spanisch, sofern in der Geschäftsordnung
 nichts anderes vorgesehen ist.
 (2) Die nach Artikel 5 vorgelegten Berichte werden in der Landessprache der Vertragspartei abgefasst, die den Bericht vorlegt, oder in einer einzigen in der Geschäftsordnung zu vereinbarenden bezeichneten Sprache. Sollte der Bericht in einer
-
-9
-
-0.732.020
-
-Kernenergie
-
 anderen als der bezeichneten Landessprache vorgelegt werden, stellt die Vertragspartei eine Übersetzung des Berichts in die bezeichnete Sprache zur Verfügung.
 (3) Ungeachtet des Absatzes 2 wird das Sekretariat gegen Kostenerstattung die
 Übersetzung der in einer anderen Tagungssprache vorgelegten Berichte in die bezeichnete Sprache übernehmen.
+9
+
+0.732.020
 Art. 27
+
+Kernenergie
 
 Vertraulichkeit
 
@@ -517,12 +515,6 @@ Dienstleistungen zur Unterstützung der Tagungen der Vertragsparteien zu erbring
 Die Organisation kann solche Dienste leisten, falls diese im Rahmen ihres Programms und ihres ordentlichen Haushalts erbracht werden können. Sollte dies nicht
 möglich sein, kann die Organisation solche Dienstleistungen erbringen, falls freiwillige Finanzmittel aus anderen Quellen zur Verfügung gestellt werden.
 
-10
-
-Nukleare Sicherheit. Übereink.
-
-0.732.020
-
 Kapitel 4
 Schlussklauseln und sonstige Bestimmungen
 Art. 29
@@ -531,6 +523,13 @@ Beilegung von Meinungsverschiedenheiten
 
 Im Fall einer Meinungsverschiedenheit zwischen zwei oder mehr Vertragsparteien
 über die Auslegung oder Anwendung dieses Übereinkommens konsultieren die
+
+10
+
+Nukleare Sicherheit. Übereink.
+
+0.732.020
+
 Vertragsparteien einander im Rahmen einer Tagung der Vertragsparteien zur Beilegung dieser Meinungsverschiedenheit.
 Art. 30
 
@@ -569,16 +568,16 @@ Inkrafttreten
 Zustand erreicht hat.
 (2) Für jeden Staat oder jede regionale Organisation mit Integrations- oder anderem
 Charakter, die dieses Übereinkommen nach Hinterlegung der letzten, zur Erfüllung
-11
-
-0.732.020
-
-Kernenergie
-
 der in Absatz 1 genannten Bedingungen notwendigen Urkunde ratifizieren, annehmen, genehmigen oder ihm beitreten, tritt das Übereinkommen am neunzigsten Tag
 nach Hinterlegung der entsprechenden Urkunde beim Depositar durch diesen Staat
 oder diese Organisation in Kraft.
+
+11
+
+0.732.020
 Art. 32
+
+Kernenergie
 
 Änderungen des Übereinkommens
 
@@ -613,19 +612,19 @@ Kündigung
 gerichtete schriftliche Notifikation kündigen.
 (2) Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Depositar
 oder zu einem späteren in der Notifikation festgelegten Zeitpunkt wirksam.
-
-12
-
-Nukleare Sicherheit. Übereink.
-
 Art. 34
-
-0.732.020
 
 Depositar
 
 (1) Der Generaldirektor der Organisation ist Depositar dieses Übereinkommens.
 (2) Der Depositar unterrichtet die Vertragsparteien
+
+12
+
+Nukleare Sicherheit. Übereink.
+
+0.732.020
+
 i)
 
 von der Unterzeichnung dieses Übereinkommens und der Hinterlegung der
@@ -659,7 +658,7 @@ Geschehen zu Wien am 17. Juni 1994.
 
 Kernenergie
 
-Geltungsbereich am 16. April 20156
+Geltungsbereich am 15. August 20175
 Vertragsstaaten
 
 Ratifikation
@@ -701,12 +700,11 @@ Kanada
 Kasachstan
 Korea (Süd-)
 Kroatien
+Kuba
 Kuwait
 Lettland
 Libanon
 Libyen
-Litauen
-Luxemburg
 
 29. Juni
 2011 B
@@ -796,6 +794,8 @@ Luxemburg
 19. September 1995
 18. April
 1996
+3. Juli
+2017
 11. Mai
 2006 B
 25. Oktober
@@ -804,10 +804,6 @@ Luxemburg
 1996
 13. August
 2009 B
-12. Juni
-1996
-7. April
-1997
 
 30. April
 2000
@@ -840,6 +836,8 @@ Luxemburg
 1996
 24. Oktober
 1996
+1. Oktober
+2017
 9. August
 2006
 23. Januar
@@ -847,18 +845,13 @@ Luxemburg
 24. Oktober
 1996
 11. November 2009
-24. Oktober
-1996
-6. Juli
-1997
 
-6
+5
 
 14
 
 Diese Veröffentlichung ergänzt die früheren in AS 1997 2380, 2003 3314, 2007 2053,
-2010 2189, 2012 381 und 2015 1229. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2010 2189, 2012 381, 2015 1229, 2017 4079. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.020
 
@@ -871,12 +864,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Madagaskar
 Mali
 Malta
 Mazedonien
 Mexiko
 Moldau
+Montenegro
+Myanmar
 Niederlande*
+Niger
 Nigeria
 Norwegen
 Oman
@@ -910,8 +909,13 @@ Vereinigtes Königreich*
 Guernsey
 Insel Man
 Jersey
-Vietnam
 
+12. Juni
+1996
+7. April
+1997
+3. März
+2017 B
 13. Mai
 1996
 15. November 2007 B
@@ -921,8 +925,12 @@ Vietnam
 1996
 7. Mai
 1998 B
+23. April
+2015 B
+6. Dezember 2016 B
 15. Oktober
 1996
+5. Dezember 2016 B
 4. April
 2007
 29. September 1994
@@ -979,9 +987,13 @@ Vietnam
 1996
 17. Januar
 1996
-16. April
-2010 B
 
+24. Oktober
+1996
+6. Juli
+1997
+1. Juni
+2017
 24. Oktober
 1996
 13. Februar
@@ -992,8 +1004,14 @@ Vietnam
 1996
 5. August
 1998
+22. Juli
+2015
+6. März
+2016
 13. Januar
 1997
+5. März
+2017
 3. Juli
 2007
 24. Oktober
@@ -1054,9 +1072,6 @@ Vietnam
 1996
 24. Oktober
 1996
-15. Juli
-2010
-
 15
 
 0.732.020
@@ -1068,27 +1083,30 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vietnam
 Zypern
 
+16. April
 17. März
+
+*
+**
+
+16
 
 Inkrafttreten
 
+2010 B
 1999 B
 
+15. Juli
 15. Juni
 
+2010
 1999
 
-*
-
 Vorbehalte und Erklärungen
-
-**
-
 Einwendung.
-Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und
-englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-16
+Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion
+für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
