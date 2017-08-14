@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2017-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170324/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170324-it-pdf-a.pdf"
+version: "2017-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20170815/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20170815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti per impedire
 l’aggiramento delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 24 marzo 2017)
+del 27 agosto 2014 (Stato 15 agosto 2017)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1;
@@ -420,7 +420,7 @@ Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 20
 Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059).
 [RU 2014 877 1003 1213 2479]
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+Nuovo testo giusta il n. II dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059).
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
@@ -1550,9 +1550,11 @@ finanziarie
 22
 
 L’all. non é pubblicato nella RU (RU 2014 4059 4701, 2015 809 1015 3821, 2016 995
-3435 3881 e 2017 1681). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni
-economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della
-Svizzera.
+3435 3881, 2017 1681 e 4037). È possibile ordinare il contenuto dell’all. presso il settore
+Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
+indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica >
+Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi >
+Sanzioni della Svizzera.
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
