@@ -3,15 +3,17 @@ jurisdiction: "TI"
 number: "701.100"
 title: "Legge sullo sviluppo territoriale"
 lang: "it"
-version: "2015-02-10"
-source: "https://www.lexfind.ch/tolv/120280/it"
+version: "2017-08-16"
+source: "https://www.lexfind.ch/tolv/120289/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21769"
 format: "pdf"
 ---
 
-7.1.1.1
+701.100
+
 Legge
-sullo sviluppo territoriale (LST)1
+sullo sviluppo territoriale
+(LST)1
 (del 21 giugno 2011)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -66,26 +68,27 @@ concerne aspetti settoriali, può essere circoscritta agli interessati.
 per trenta giorni presso i Comuni interessati; durante questo periodo ognuno può presentare
 osservazioni o proposte pianificatorie.
 3La procedura può essere delegata ad altri enti.
-Tecnici qualificati
 1
 
 Titolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+1
 
+701.100
+
+Tecnici qualificati
 Art. 6
 I piani previsti da questa legge sono elaborati da tecnici che dispongono delle
 qualifiche stabilite dal Consiglio di Stato.
 Art. 7
 
-2
-
-…
-
+…2
 TITOLO II
 Strumenti della pianificazione territoriale
 Capitolo primo
 Piani
 Sezione 1
 Piano direttore cantonale
+
 Definizione
 1Il piano direttore cantonale stabilisce le grandi linee dell’organizzazione del territorio
 Art. 8
@@ -130,15 +133,18 @@ b) risultati intermedi e informazioni preliminari
 Art. 14
 i piani.
 2Il Consiglio di Stato li adotta.
-Entrata in vigore
-1Gli obiettivi pianificatori entrano in vigore con l’adozione del Gran Consiglio.
-Art. 15
+2
+
 2
 
 Art. abrogato dalla L 28.1.2013; in vigore dal 1.1.2014 - BU 2013, 547.
 
-2Le schede di dato acquisito ed i piani entrano in vigore con la loro crescita in giudicato; quelle di
+701.100
 
+Entrata in vigore
+1Gli obiettivi pianificatori entrano in vigore con l’adozione del Gran Consiglio.
+Art. 15
+2Le schede di dato acquisito ed i piani entrano in vigore con la loro crescita in giudicato; quelle di
 risultato intermedio ed informazione preliminare con l’adozione del Consiglio di Stato.
 3Gli obiettivi, le schede ed i piani sono in seguito trasmessi al Consiglio federale per approvazione.
 Effetti
@@ -205,10 +211,14 @@ zona di riserva,
 –
 zona senza destinazione specifica.
 3Il Consiglio di Stato stabilisce la definizione delle zone.
+
+3
+
+701.100
 4Sono ammesse le zone miste e le sovrapposizioni di zona, se conformi agli scopi e ai principi
+
 della pianificazione del territorio.
 Piano dell’urbanizzazione
-
 Art. 21
 Il piano dell’urbanizzazione stabilisce l’urbanizzazione generale e particolare,
 segnatamente:
@@ -266,11 +276,13 @@ Ricorso al Consiglio di Stato
 Art. 28
 dalla scadenza del termine di pubblicazione.
 2Sono legittimati a ricorrere:
+4
+
+701.100
 a) ogni cittadino attivo nel Comune,
 b) ogni altra persona o ente che dimostri un interesse degno di protezione.
 3Il ricorso è presentato per mezzo del Municipio, il quale, entro sei mesi dalla scadenza del
 termine di pubblicazione, trasmette al Consiglio di Stato tutti i ricorsi con le sue osservazioni.
-
 Approvazione
 1Il Consiglio di Stato esamina gli atti, decide i ricorsi e approva in tutto o in parte il
 Art. 29
@@ -290,8 +302,7 @@ b) i già ricorrenti, per gli stessi motivi,
 c) ogni altra persona o ente che dimostri un interesse degno di protezione a dipendenza delle
 modifiche decise dal Consiglio di Stato.
 3Per i motivi di ricorso e la procedura si applica la legge sulla procedura amministrativa del 24
-3
-settembre 2013.
+settembre 2013.3
 Entrata in vigore
 1Il piano regolatore entra in vigore con l’approvazione del Consiglio di Stato.
 Art. 31
@@ -325,24 +336,24 @@ l’approvvigionamento idrico e di energie stabilite dal piano dell’urbanizzaz
 limita ad una verifica sommaria.
 3La modifica di poco conto entra in vigore con la crescita in giudicato o, in caso di ricorso, con la
 decisione del Consiglio di Stato.
-Urbanizzazione
-Procedura del programma d’urbanizzazione
 
 3
 
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
+5
 
+701.100
+Urbanizzazione
+Procedura del programma d’urbanizzazione
 1Il Municipio elabora il programma d’urbanizzazione, coordinandolo con il piano
 Art. 36
 finanziario, e lo pubblica per un periodo di trenta giorni presso la cancelleria comunale; durante
 questo periodo ogni interessato può presentare osservazioni.
 2Il Municipio adotta il programma d’urbanizzazione.
 3Il programma d’urbanizzazione è modificato in caso di mutate circostanze.
-
 Realizzazione dell’urbanizzazione
-1Il Comune realizza
+1Il Comune realizza l’urbanizzazione nei termini stabiliti
 Art. 37
-l’urbanizzazione nei termini stabiliti
 d’urbanizzazione.
 2I proprietari contribuiscono al finanziamento secondo le leggi speciali.
 
@@ -396,17 +407,19 @@ interessati alle nuove costruzioni, alle riattazioni ed ai cambiamenti di destin
 eccezione le costruzioni destinate all’abitazione.
 3Esso stabilisce il fabbisogno massimo di riferimento, il numero dei posteggi privati necessari e il
 numero dei posteggi privati da realizzare, in base alle norme dell’Unione dei professionisti svizzeri
+
+6
+
+701.100
 della strada (VSS), tenuto conto delle circostanze locali e in particolare della qualità del trasporto
 pubblico e del livello dell’inquinamento ambientale.
 b) verifica periodica
-
 1Il Consiglio di Stato ne verifica periodicamente i parametri del Regolamento e l’elenco
 Art. 43
 dei Comuni interessati; li adatta, se del caso, sentita la commissione consultiva.
 2Il Regolamento abroga tutte le norme comunali che definiscono il fabbisogno di posteggi privati;
 restano riservate disposizioni più restrittive a tutela dei nuclei o per motivi di mobilità e protezione
 dell’ambiente.
-
 Sezione 3
 Piano d’utilizzazione cantonale
 Definizione e componenti
@@ -457,6 +470,9 @@ Art. 49
 si trova in contrasto con il piano d’utilizzazione, oppure se il piano d’utilizzazione disciplina l’uso
 del suolo in modo esclusivo.
 Verifica e modifiche
+7
+
+701.100
 1Il piano d’utilizzazione è sottoposto a verifica, di regola ogni dieci anni.
 Art. 50
 2Esso può essere modificato in caso di notevole cambiamento delle circostanze con la procedura
@@ -518,10 +534,13 @@ dipende resta in vigore.
 3Per l’attuazione del piano di quartiere i detentori dei due terzi della superficie possono chiedere al
 Consiglio di Stato il conferimento del diritto d’espropriazione giusta l’art. 3 cpv. 1 della legge di
 espropriazione dell’8 marzo 1971.
+8
+
+701.100
+
 Capitolo secondo
 Salvaguardia della pianificazione
 Misure
-
 Art. 56
 Sono misure di salvaguardia della pianificazione:
 a) la zona di pianificazione,
@@ -579,12 +598,15 @@ Ricorsi
 Art. 64
 amministrativo entro quindici giorni dalla scadenza del termine di pubblicazione; il ricorso non ha
 effetto sospensivo.
+9
+
+701.100
 2Sono legittimati a ricorrere:
+
 a) ogni persona o ente che dimostri un interesse degno di protezione,
 b) il Comune, contro la zona di pianificazione stabilita dal Consiglio di Stato.
 3Contro le decisioni di sospensione o di blocco edilizio è dato ricorso ai sensi della legge edilizia
 cantonale del 13 marzo 1991 (LE).
-
 Capitolo terzo
 Edificabilità dei fondi
 Sezione 1
@@ -640,10 +662,13 @@ la cui conservazione a lungo termine non può essere assicurata in altro modo, s
 stata istituita una apposita protezione in via pianificatoria secondo l’art. 20 della legge sulla
 protezione dei beni culturali del 13 maggio 1997 (art. 24d cpv. 2 LPT).
 3In tutti i casi devono essere adempiute le condizioni dell’art. 24d cpv. 3 LPT.
+10
+
+701.100
+
 b) edifici in comprensori con insediamenti
 sparsi ed edifici tipici del paesaggio
 (art. 39 OPT)
-
 1Il piano direttore designa i comprensori con abitati tradizionalmente sparsi nei quali
 Art. 70
 l’insediamento duraturo dev’essere rafforzato in vista dello sviluppo auspicabile del territorio ai
@@ -655,7 +680,6 @@ degli edifici tipici ai sensi di tale norma. Devono essere adempiute le condizio
 OPT.
 3All’interno dei paesaggi ai sensi dell’art. 39 cpv. 2 OPT il piano regolatore designa in particolare i
 rustici meritevoli di conservazione.
-
 Menzione a registro fondiario
 Art. 71
 L’ufficio domande di costruzione fa menzionare sul fondo interessato a registro
@@ -703,27 +727,30 @@ pubblico,
 f) la regolamentazione dei posteggi.
 3Nei centri dei poli urbani la pianificazione delle utilizzazioni:
 a) stabilisce dove sono ammessi i grandi generatori di traffico,
-b) ne favorisce la collocazione nel contesto di concentrazioni d’attività commerciali,
+
+11
+
+701.100
+b)
+c)
+
+ne favorisce la collocazione nel contesto di concentrazioni d’attività commerciali,
 amministrative e produttive ben servite dal trasporto pubblico,
-c) si orienta agli indirizzi del cpv. 2.
+si orienta agli indirizzi del cpv. 2.
+
 Regime d’autorizzazione
 1La costruzione o trasformazione di grandi generatori di traffico è ammessa
 Art. 74
 unicamente nei comparti per grandi generatori di traffico e nei centri dei poli urbani che la
 pianificazione dell’utilizzazione ha delimitato conformemente alle indicazioni del piano direttore.
-
 2L’autorizzazione alla costruzione o trasformazione di grandi generatori di traffico è rilasciata:
-
-se il progetto è conforme ad una zona ai sensi dell’art. 73 cpv. 2 o cpv. 3 e
-se il proprietario assume proporzionalmente le spese di costruzione ed esercizio delle
+a) se il progetto è conforme ad una zona ai sensi dell’art. 73 cpv. 2 o cpv. 3 e
+b) se il proprietario assume proporzionalmente le spese di costruzione ed esercizio delle
 infrastrutture di mobilità e quelle di sistemazione urbanistica; gli oneri sono stabiliti
 dall’autorizzazione edilizia o da un contratto di diritto pubblico.
 3L’autorizzazione alla costruzione o trasformazione di grandi generatori di traffico stabilisce che
 l’allacciamento alla rete viaria e l’integrazione nella rete dei trasporti pubblici siano realizzati al più
 tardi con l’entrata in esercizio dell’impianto.
-a)
-b)
-
 Eccezioni per grandi generatori di traffico
 1Al di fuori dei comparti per grandi generatori di traffico e dei centri dei poli urbani che
 Art. 75
@@ -765,6 +792,10 @@ perimetro.
 approvazione del piano regolatore.
 Sezione 2
 Acquisizione di terreni e zona edificabile d’interesse comunale
+12
+
+701.100
+
 Acquisizione di terreni
 Art. 79
 Cantone e Comuni possono acquistare terreni da destinare ad uso pubblico o a scopi
@@ -774,7 +805,6 @@ a) definizione e scopo
 Art. 80
 Il Comune può delimitare zone edificabili d’interesse comunale (ZEIC), nelle quali mette
 a disposizione delle persone fisiche o giuridiche che adempiono i requisiti legali terreni destinati
-
 alla residenza primaria o all’attività di produzione non intensiva di beni, al fine di realizzare gli
 obiettivi di sviluppo socio-economico del piano regolatore.
 b) acquisizione
@@ -826,7 +856,12 @@ condizioni d’assegnazione.
 2Il Comune ha anche un diritto di prelazione sui terreni assegnati.
 3L'esercizio del diritto di recupera e prelazione avviene al prezzo di assegnazione del terreno,
 aumentato, se del caso, del plusvalore del capitale investito nell’immobile.
+
+13
+
+701.100
 4I diritti di recupera e di prelazione, di regola della durata di almeno 10 anni, sono menzionati a
+
 registro fondiario.
 h) regolamento della zona edificabile
 d’interesse comunale
@@ -836,15 +871,10 @@ a) l’acquisizione dei terreni,
 b) l’eventuale riordino fondiario,
 c) le condizioni di assegnazione dei fondi,
 d) la forma, il prezzo d’assegnazione e le condizioni di pagamento,
-
-le condizioni dell’esercizio del diritto di recupera e prelazione e il calcolo del plusvalore.
-
-e)
-
+e) le condizioni dell’esercizio del diritto di recupera e prelazione e il calcolo del plusvalore.
 TITOLO IV
 Finanziamento della pianificazione
-4
-Capitolo primo
+Capitolo primo4
 Norme generali
 Principio
 Art. 88
@@ -858,7 +888,7 @@ Comuni aggregati,
 b) sino ad un massimo del 50% per una pianificazione che dipende da progetti di valenza
 regionale o cantonale.
 Condizioni del contributo
-1Il contributo cantonale è stabilito in base alla capacità finanziaria dei Comuni. 5
+1Il contributo cantonale è stabilito in base alla capacità finanziaria dei Comuni.5
 Art. 90
 2Per il calcolo del contributo sono computati tutti i costi effettivi necessari alla revisione della
 pianificazione locale.
@@ -873,72 +903,44 @@ b) di elaborazione ed attuazione di piani di utilizzazione cantonali, sino ad un
 dal Consiglio di Stato per i piani di utilizzazione cantonali, in base al loro interesse e alla loro
 capacità finanziaria.
 3Contro le decisioni sul contributo è dato ricorso al Tribunale cantonale amministrativo.
-6
-
-Capitolo secondo
+Capitolo secondo6
 Compensazione di vantaggi e svantaggi derivanti dalla pianificazione
-7
-
-Principio
-8
-Art. 92
-I vantaggi e gli svantaggi rilevanti derivanti dalla pianificazione sono oggetto di
+Principio7
+Art. 928 I vantaggi e gli svantaggi rilevanti derivanti dalla pianificazione sono oggetto di
 compensazione.
-9
-
-Compensazione di vantaggi rilevanti
-10
-1È considerato vantaggio rilevante soggetto a contributo l’aumento di valore di un
-Art. 93
-terreno superiore a fr. 100’000.– che deriva
-a) dalla sua assegnazione alla zona edificabile,
-b) da una modifica di un piano d’utilizzazione che comporta un aumento di almeno 0,2 punti
-dell’indice di sfruttamento o di almeno 1,5 punti dell’indice di edificabilità,
-c) da un cambiamento di destinazione che ingenera un plusvalore importante.
-2L’aumento di valore di un terreno sino a fr. 100’000.– è esente da contributo.
-11
-
-Contributo di plusvalore
-12
-1Il contributo è dovuto dal proprietario del terreno e ammonta:
-Art. 94
-4
+Compensazione di vantaggi rilevanti9
 
 Capitolo introdotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
 Cpv. modificato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 14.
-6
-Capitolo introdotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-7
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-8
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-9
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-10
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-11
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-12
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+6 Capitolo introdotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+7 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+8 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+9 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+4
 5
 
-a)
-b)
-–
+14
 
-al 30% del plusvalore nei casi di assegnazione del terreno alla zona edificabile,
-al 20% del plusvalore:
+701.100
+Art. 9310 1È considerato vantaggio rilevante soggetto a contributo l’aumento di valore di un
+terreno che deriva:
+a) dalla sua assegnazione alla zona edificabile,
+b) da una modifica di un piano d’utilizzazione che comporta un aumento di almeno 0,2 punti
+dell’indice di sfruttamento o di almeno 1,5 punti dell’indice di edificabilità,
+c) da un cambiamento di destinazione che ingenera un plusvalore importante.11
+2…12
+Contributo di plusvalore13
+Art. 9414 1Il contributo è dovuto dal proprietario del terreno e ammonta:
+a) al 30% del plusvalore nei casi di assegnazione del terreno alla zona edificabile,
+b) al 20% del plusvalore:
+–
 nei casi modifica di un piano d’utilizzazione che comporta un aumento di almeno 0,2 punti
 dell’indice di sfruttamento o di almeno 1,5 punti dell’indice di edificabilità, oppure
 –
 nei casi di cambiamento di destinazione che ingenera un plusvalore importante.
 2Il plusvalore corrisponde alla differenza di valore del terreno prima e dopo la misura pianificatoria.
-13
-
-Procedura
-14
-1Il contributo di plusvalore è stabilito mediante estimo peritale a cura del Comune di
-Art. 95
+Procedura15
+Art. 9516 1Il contributo di plusvalore è stabilito mediante estimo peritale a cura del Comune di
 situazione del terreno; il regolamento disciplina i dettagli.
 2Il Municipio incarica un perito di stabilire, per ogni terreno, il plusvalore ed il contributo; esso
 notifica ai proprietari dei terreni interessati la decisione sul contributo, con l’indicazione dei rimedi
@@ -948,84 +950,55 @@ dalla notificazione; contro la decisione del Tribunale di espropriazione è dato
 giorni al Tribunale cantonale amministrativo.
 4Per la procedura si applicano gli articoli 37 ss. della legge sulla stima ufficiale della sostanza
 immobiliare del 13 novembre 1996.
-15
-
-Esenzione
-16
-Art. 96
-La Confederazione, il Cantone, i Comuni, le loro istituzioni autonome e gli altri enti
+Esenzione17
+Art. 9618 La Confederazione, il Cantone, i Comuni, le loro istituzioni autonome e gli altri enti
 pubblici non soggiacciono al contributo, relativamente ai loro beni amministrativi.
-17
-
-Esigibilità e prelievo
-18
-1Il contributo di plusvalore è esigibile al momento della costruzione o della vendita del
-Art. 97
+Esigibilità e prelievo19
+Art. 9720 1Il contributo di plusvalore è esigibile al momento della costruzione o della vendita del
 terreno.
 2Esso è prelevato dal Comune di situazione del terreno ed indicizzato secondo l’indice nazionale
 dei prezzi al consumo; il regolamento disciplina i dettagli.
 3Il diritto di riscossione del contributo si prescrive in dieci anni dalla sua esigibilità.
-19
-
-Titolarità e impiego
-20
-1I proventi del contributo di plusvalore sono ripartiti fra Comune di situazione del
-Art. 98
+Titolarità e impiego21
+Art. 9822 1I proventi del contributo di plusvalore sono ripartiti fra Comune di situazione del
 terreno per i 2/3 e Cantone per 1/3.
 2Essi sono destinati a misure di sviluppo territoriale qualificate, in particolare interventi di
 valorizzazione territoriale e del paesaggio o ad indennità d’espropriazione materiale.
-3Il Comune di situazione del terreno ed il Cantone allestiscono periodicamente un rapporto.
-21
+Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+Cpv. modificato dalla sentenza del 16 agosto 2017 del Tribunale federale; in vigore dal 16.8.2017 BU 2017, 308.
+12 Cpv. annullato dalla sentenza del 16 agosto 2017 del Tribunale federale; in vigore dal 16.8.2017 - BU
+2017, 308.
+13 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+14 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+15 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+16 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+17 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+18 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+19 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+20 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+21 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+22 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+10
+11
 
-Rapporti con altri tributi
-22
-1Nel calcolo dell’imposta sugli utili immobiliari il contributo di plusvalore è detratto
-Art. 99
+15
+
+701.100
+3Il Comune di situazione del terreno ed il Cantone allestiscono periodicamente un rapporto.
+
+Rapporti con altri tributi23
+Art. 9924 1Nel calcolo dell’imposta sugli utili immobiliari il contributo di plusvalore è detratto
 dall’utile immobiliare come costo d’investimento.
 2Restano riservati i contributi di miglioria e di costruzione.
 3Il contributo pagato dal proprietario in base all’articolo 11 della legge sulla conservazione del
 territorio agricolo del 19 dicembre 1989 è detratto dal plusvalore.
-23
-
-Garanzia
-24
-Art. 100 1A garanzia del contributo sussiste, a carico del terreno che beneficia dell’aumento di
+Garanzia25
+Art. 10026 1A garanzia del contributo sussiste, a carico del terreno che beneficia dell’aumento di
 valore, un’ipoteca legale ai sensi dell’art. 836 del Codice civile svizzero.
-
-13
-
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-15
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-16
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-17
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-18
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-19
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-20
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-21
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-22
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-23
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-24
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-14
-
 2Si applicano gli articoli 183 - 183e della legge di applicazione e complemento del Codice civile
-
 svizzero del 18 aprile 1911.
-25
-
-Indennizzo di svantaggi rilevanti
-26
-Art. 101 1È considerato svantaggio rilevante soggetto a piena indennità ogni restrizione della
+Indennizzo di svantaggi rilevanti27
+Art. 10128 1È considerato svantaggio rilevante soggetto a piena indennità ogni restrizione della
 proprietà equivalente a espropriazione.
 2Si applica la Legge di espropriazione dell’8 marzo 1971.
 TITOLO V
@@ -1033,16 +1006,13 @@ Paesaggio
 Capitolo primo
 Obiettivi e principi
 Obiettivi
-27
-Art. 102 Il paesaggio cantonale va rispettato, tutelato e valorizzato, garantendone in particolare
+Art. 10229 Il paesaggio cantonale va rispettato, tutelato e valorizzato, garantendone in particolare
 la varietà, la qualità e il carattere.
 Indirizzi
-28
-Art. 103 Le schede di piano direttore esprimono gli indirizzi generali e particolari di tutela e
+Art. 10330 Le schede di piano direttore esprimono gli indirizzi generali e particolari di tutela e
 valorizzazione del paesaggio.
 Principi operativi
-29
-Art. 104 1Le attività d’incidenza territoriale vanno armonizzate con gli obiettivi di tutela e
+Art. 10431 1Le attività d’incidenza territoriale vanno armonizzate con gli obiettivi di tutela e
 valorizzazione del paesaggio.
 2Le costruzioni devono inserirsi nel paesaggio in maniera ordinata e armoniosa.
 Capitolo secondo
@@ -1051,54 +1021,50 @@ Sezione 1
 Misure di tutela
 Paesaggi con contenuti e valori importanti
 a) classificazione e inventari
-30
-Art. 105 1I paesaggi con contenuti e valori importanti sono oggetto di tutela; essi sono
+Art. 10532 1I paesaggi con contenuti e valori importanti sono oggetto di tutela; essi sono
 classificati in oggetti d’importanza nazionale, cantonale o locale.
 2Il Cantone elabora l’inventario dei paesaggi d’importanza cantonale, i quali vanno per quanto
 possibile conservati nelle loro caratteristiche.
-3I Comuni rilevano i paesaggi d’importanza locale nella procedura di pianificazione
+
+Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+25 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+26 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+27 Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+28 Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+29 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+30 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+31 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+32 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+23
+24
+
+16
+
+701.100
+3I
+
+Comuni rilevano i paesaggi d’importanza locale nella procedura di pianificazione
 dell’utilizzazione.
 b) istituzione della tutela
-31
-Art. 106 Gli strumenti della pianificazione territoriale stabiliscono contenuti e modalità della
+Art. 10633 Gli strumenti della pianificazione territoriale stabiliscono contenuti e modalità della
 tutela.
 Sezione 2
 Misure di valorizzazione
 Progetto di paesaggio
 a) contenuti
-32
-Art. 107 1Il progetto di paesaggio programma interventi mirati di valorizzazione del paesaggio.
+Art. 10734 1Il progetto di paesaggio programma interventi mirati di valorizzazione del paesaggio.
 2Esso è di tipo comprensoriale o locale.
 3Il Consiglio di Stato definisce le modalità di elaborazione ed attuazione del progetto.
-25
-
-Nota marginale modificata dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-Art. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-27
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-28
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-29
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-30
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-31
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-32
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-26
-
 b) ripartizione dei compiti
-33
-Art. 108 1I Comuni, che possono costituirsi in associazione aperta ad altri enti pubblici, persone
+Art. 10835 1I Comuni, che possono costituirsi in associazione aperta ad altri enti pubblici, persone
 giuridiche o privati, o i Patriziati per il progetto di paesaggio locale, fungono di regola da promotori.
 2Essi coinvolgono la popolazione locale nell’elaborazione del progetto.
 3Il Cantone fornisce consulenza ai promotori, coordina i progetti di paesaggio comprensoriali e
 verifica la conformità dei progetti di paesaggio locali; eccezionalmente può fungere da promotore.
 Applicazione del principio dell’inserimento
 ordinato ed armonioso
-34
-Art. 109 1Il Cantone applica il principio dell’inserimento ordinato ed armonioso nell’esame delle
+Art. 10936 1Il Cantone applica il principio dell’inserimento ordinato ed armonioso nell’esame delle
 autorizzazioni a costruire che riguardano:
 a) i progetti edilizi fuori dalle zone edificabili (art. 24 e 25 LPT),
 b) i nuclei, le rive dei laghi ed i paesaggi d’importanza federale e cantonale,
@@ -1109,55 +1075,45 @@ del Cantone.
 Sezione 3
 Commissione del paesaggio
 Commissione del paesaggio
-35
-Art. 110 1Il Consiglio di Stato istituisce una Commissione del paesaggio quale organo
+Art. 11037 1Il Consiglio di Stato istituisce una Commissione del paesaggio quale organo
 consultivo.
 2Essa è composta da sette a nove membri nominati dal Consiglio di Stato.
 3Nella Commissione sono rappresentati i settori interessati alla tutela ed alla valorizzazione del
 paesaggio.
 Compiti
-36
-Art. 111 La Commissione del paesaggio esprime un giudizio di qualità paesaggistica sugli
+Art. 11138 La Commissione del paesaggio esprime un giudizio di qualità paesaggistica sugli
 strumenti della pianificazione territoriale, sui progetti di paesaggio e su progetti di grande rilevanza
 territoriale.
 Capitolo terzo
 Finanziamento
 Principio
-37
-Art. 112 Il Cantone e i Comuni finanziano, nell’ambito delle rispettive competenze, misure di
+
+Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+35 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+36 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+37 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+38 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+33
+34
+
+17
+
+701.100
+Art. 11239 Il Cantone e i Comuni finanziano, nell’ambito delle rispettive competenze, misure di
 tutela e di valorizzazione del paesaggio, beneficiando dei sussidi in base alla legge federale sulla
 protezione della natura e del paesaggio.
 Misure di tutela
 a) oggetti d’importanza nazionale e cantonale
-38
-Art. 113 1Il Cantone finanzia misure di tutela di oggetti d’importanza nazionale e cantonale.
+Art. 11340 1Il Cantone finanzia misure di tutela di oggetti d’importanza nazionale e cantonale.
 2Per gli oggetti d’importanza cantonale i Comuni, dopo essere stati sentiti, possono essere
 chiamati a partecipare alla spesa in base alla loro capacità finanziaria, sino ad un massimo del
 25%; il contributo è stabilito dal Consiglio di Stato.
 b) oggetti d’importanza locale
-39
-Art. 114 I Comuni finanziano misure di tutela di oggetti d’importanza locale, cui il Cantone può
+Art. 11441 I Comuni finanziano misure di tutela di oggetti d’importanza locale, cui il Cantone può
 partecipare accordando contributi sino ad un massimo del 50% della spesa.
 Misure di valorizzazione
-33
-
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-35
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-36
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-37
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-38
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-39
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-34
-
-40
-
-Art. 115 1I Comuni finanziano l’elaborazione del progetto di paesaggio comprensoriale, cui il
+Art. 11542 1I Comuni finanziano l’elaborazione del progetto di paesaggio comprensoriale, cui il
 Cantone può contribuire nella misura del 50% della spesa.
 2L’attuazione delle misure decise nel quadro del progetto di paesaggio è finanziata in base alle
 leggi settoriali.
@@ -1165,76 +1121,68 @@ leggi settoriali.
 contributo massimo del 50% della spesa.
 Condizioni del contributo cantonale
 Art. 116 1Sino ad un importo di fr. 500.000.–, il contributo cantonale è stabilito dal Consiglio di
-41
-Stato.
+Stato.43
 2Esso è stabilito in base al tipo di intervento, alla capacità finanziaria del beneficiario ed alla
 copertura proveniente da altre fonti, alla partecipazione della Confederazione ed alla disponibilità
 dei relativi crediti.
 TITOLO VI
-42
-Norme transitorie e finali
+Norme transitorie e finali44
 Procedure in corso
-43
-Art. 117 Le procedure in corso prima dell’entrata in vigore di questa legge sono concluse
+Art. 11745 Le procedure in corso prima dell’entrata in vigore di questa legge sono concluse
 secondo il diritto anteriore.
 Tecnici qualificati
-44
-Art. 118 Per il riconoscimento della qualifica di tecnici restano riservati i diritti acquisiti.
+Art. 11846 Per il riconoscimento della qualifica di tecnici restano riservati i diritti acquisiti.
 Geodati
-45
-Art. 119 Per un periodo di cinque anni dall’entrata in vigore di questa legge, il Consiglio di Stato
+Art. 11947 Per un periodo di cinque anni dall’entrata in vigore di questa legge, il Consiglio di Stato
 può rinunciare all’obbligo di elaborare i piani in forma di geodati digitali.
 Urbanizzazione
-46
-Art. 120 1Il piano e il programma dell’urbanizzazione di cui agli articoli 21 e 22 devono essere
+Art. 12048 1Il piano e il programma dell’urbanizzazione di cui agli articoli 21 e 22 devono essere
 adottati al più tardi entro cinque anni dall’entrata in vigore di questa legge.
+
+Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+41 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+42 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+43 Cpv. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40; precedente modifica: BU
+2014, 14.
+44 Titolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+45 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+46 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+47 Art. reintrodotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40; precedente modifica: BU
+2013, 547.
+48 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+39
+40
+
+18
+
+701.100
 2Il piano dell’urbanizzazione non è impugnabile se riporta la rete delle opere d’urbanizzazione
+
 esistenti.
 Piano di quartiere facoltativo
-47
-Art. 121 1Le norme d’attuazione di piano regolatore in vigore o già adottate e pubblicate dal
+Art. 12149 1Le norme d’attuazione di piano regolatore in vigore o già adottate e pubblicate dal
 legislativo, che contemplano un piano di quartiere facoltativo ed enunciano chiari requisiti di
 qualità paesaggistica, architettonica ed urbanistica vanno uniformate al nuovo diritto entro il
 termine stabilito dal Consiglio di Stato.
 2Le domande di piano di quartiere facoltativo pubblicate prima dell’entrata in vigore della modifica
 legislativa del 19 ottobre 2009 sono decise in base al diritto previgente.
 Contributo di plusvalore
-48
-Art. 122 La compensazione di vantaggi rilevanti si applica alle misure pianificatorie dell’art. 93
+Art. 12250 La compensazione di vantaggi rilevanti si applica alle misure pianificatorie dell’art. 93
 adottate dal Legislativo comunale dopo l’entrata in vigore degli articoli 92 - 101 LST.
 Entrata in vigore
-49
-Art. 123 1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge ed il suo
+Art. 12351 1Trascorsi i termini per l’esercizio del diritto di referendum, questa legge ed il suo
 allegato di abrogazione e modifica di leggi sono pubblicati nel Bollettino ufficiale delle leggi e degli
 atti esecutivi.
-40
-
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-Cpv. modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40; precedente modifica: BU
-2014, 14.
-42
-Titolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-43
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-44
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-45
-Art. reintrodotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40; precedente modifica: BU
-2013, 547.
-46
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-47
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-48
-Art. introdotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-41
-
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 50
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.52
 
 Pubblicata nel BU 2011, 525.
 
+Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+Art. introdotto dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+51 Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
+52 Entrata in vigore: 1° gennaio 2012 - BU 2011, 525.
 49
 50
 
-Numero dell’articolo modificato dalla L 18.12.2014; in vigore dal 10.2.2015 - BU 2015, 40.
-Entrata in vigore: 1° gennaio 2012 - BU 2011, 525.
+19
