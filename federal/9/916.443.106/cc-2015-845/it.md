@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2017-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170810-it-pdf-a.pdf"
+version: "2017-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170818/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170818-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 10 agosto 2017)
+del 18 novembre 2015 (Stato 18 agosto 2017)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -258,8 +258,8 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 nov. 2016 (RU 2016 3701), del 31 ott. 2016 (RU 2016 3697), del 4 gen. 2017 (RU 2017
 107), del 30 gen. 2017 (RU 2017 471), del 9 mar. 2017 (RU 2017 703), del 24 mar. 2017
 (RU 2017 1679), del 29 mag. 2017 (RU 2017 3265), del 30 mag. 2017 (RU 2017 3269),
-del 27 giu. 2017 (RU 2017 3635) e dell’8 ago. 2017, in vigore dal 10 ago. 2017 (RU 2017
-3969).
+del 27 giu. 2017 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969) e del 16 ago. 2017, in
+vigore dal 18 ago. 2017 (RU 2017 4039).
 
 4
 
@@ -637,9 +637,11 @@ GU L 260 del 5.10.2007, pag. 21.
 
 Decisione 2007/777/CE della Commissione, del 29 novembre 2007,
 che definisce le condizioni sanitarie e di polizia sanitaria nonché i
-modelli dei certificati per le importazioni da paesi terzi di prodotti a
-base di carne e stomaci, vesciche e intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del
-30.11.2007, pag. 49; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11.
+modelli dei certificati per le importazioni da paesi terzi di prodotti
+a base di carne e stomaci, vesciche e intestini trattati destinati
+al consumo umano e abroga la decisione 2005/432/CE, GU L 312
+del 30.11.2007, pag. 49; modificata da ultimo dalla decisione
+di esecuzione (UE) 2017/1461, GU L 208 dellʼ11.8.2017, pag. 46.
 
 46. Decisione
 2008/636/CE

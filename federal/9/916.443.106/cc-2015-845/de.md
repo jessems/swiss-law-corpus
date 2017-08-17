@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2017-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170810-de-pdf-a.pdf"
+version: "2017-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170818/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170818-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 10. August 2017)
+vom 18. November 2015 (Stand am 18. August 2017)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -258,8 +258,8 @@ Bereinigt gemäss Ziff. I der V des BLV vom 21. Dez. 2015 (AS 2015 5939), vom
 vom 3. Nov. 2016 (AS 2016 3701), vom 31. Okt. 2016 (AS 2016 3697), vom 4. Jan. 2017
 (AS 2017 107), vom 30. Jan. 2017 (AS 2017 471), vom 9. März 2017 (AS 2017 703),
 vom 24. März 2017 (AS 2017 1679), vom 29. Mai 2017 (AS 2017 3265), vom
-30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635) und vom
-8. Aug. 2017, in Kraft seit 10. Aug. 2017 (AS 2017 3969).
+30. Mai 2017 (AS 2017 3269), vom 27. Juni 2017 (AS 2017 3635), vom 8. Aug. 2017
+(AS 2017 3969) und vom 16. Aug. 2017, in Kraft seit 18. Aug. 2017 (AS 2017 4039).
 
 4
 
@@ -663,12 +663,13 @@ Fischereierzeugnissen aus Albanien, Fassung gemäss ABl. L 260 vom
 2007/777/EG
 
 Entscheidung 2007/777/EG der Kommission vom 29. November 2007
-zur Festlegung der Tiergesundheits- und Hygienebedingungen und der
-Musterveterinärbescheinigungen für die Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den
-menschlichen Verzehr aus Drittländern sowie zur Aufhebung der
-Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2017/622,
-ABl. L 89 vom 1.4.2017, S. 11.
+zur Festlegung der Tiergesundheits- und Hygienebedingungen und
+der Musterveterinärbescheinigungen für die Einfuhr bestimmter
+Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für
+den menschlichen Verzehr aus Drittländern sowie zur Aufhebung
+der Entscheidung 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2017/1461,
+ABl. L 208 vom 11.8.2017, S. 46.
 
 46. Entscheidung
 2008/636/EG
