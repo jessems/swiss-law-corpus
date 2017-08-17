@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2017-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170810/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170810-fr-pdf-a.pdf"
+version: "2017-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20170818/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20170818-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 10 août 2017)
+du 18 novembre 2015 (Etat le 18 août 2017)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -266,8 +266,8 @@ du 14 janv. 2016 (RO 2016 55), du 30 mars 2016 (RO 2016 1045), du 27 mai 2016
 du 3 nov. 2016 (RO 2016 3701), du 31 oct. 2016 (RO 2016 3697), du 4 janv. 2017
 (RO 2017 107), du 30 janv. 2017 (RO 2017 471), du 9 mars 2017 (RO 2017 703),
 du 24 mars 2017 (RO 2017 1679), du 29 mai 2017 (RO 2017 3265), du 30 mai 2017
-(RO 2017 3269), du 27 juin 2017 (RO 2017 3635) et du 8 août 2017, en vigueur depuis le
-10 août 2017 (RO 2017 3969).
+(RO 2017 3269), du 27 juin 2017 (RO 2017 3635), du 8 août 2017 (RO 2017 3969) et du
+16 août 2017, en vigueur depuis le 18 août 2017 (RO 2017 4039).
 
 4
 
@@ -665,12 +665,13 @@ d’Albanie, version du JO L 260 du 5.10.2007, p. 21
 2007/777/CE
 
 Décision 2007/777/CE de la Commission du 29 novembre 2007
-établissant les conditions sanitaires et de police sanitaire ainsi que les
-modèles de certificats pour l’importation de certains produits à base de
-viande et d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers, et abrogeant la
-décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée en
-dernier lieu par la décision d’exécution (UE) 2017/622, JO L 89 du
-1.4.2017, p. 11.
+établissant les conditions sanitaires et de police sanitaire ainsi que
+les modèles de certificats pour l’importation de certains produits à
+base de viande et d’estomacs, vessies et boyaux traités destinés à
+la consommation humaine en provenance de pays tiers, et abrogeant la
+décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49; modifiée
+en dernier lieu par la décision d’exécution (UE) 2017/1461, JO L 208
+du 11.8.2017, p. 46.
 
 46. Décision
 2008/636/CE
@@ -1265,8 +1266,8 @@ oléo-margarine et huile de suif
 Autres graisses et huiles animales et
 Tous
 leurs fractions
-Saucisses, saucissons et produits similaires,
 Tous
+Saucisses, saucissons et produits similaires,
 de viande, d’abats ou de sang; préparations
 alimentaires à base de ces produits
 Tous
