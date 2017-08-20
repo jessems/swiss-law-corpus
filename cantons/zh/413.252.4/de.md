@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.4"
 title: "Prüfungsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/131886/de"
+version: "2017-08-21"
+source: "https://www.lexfind.ch/tolv/131888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23473"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ d. drei Fächer aus den Lernbereichen Sprachen, Naturwissenschaften, Gesellschaf
 2 Mindestens eines und höchstens zwei Fächer gemäss lit. d sind
 berufsfeldbezogene Fächer.
 
-1. 10. 14 - 86
+1. 10. 17 - 98
 
 1
 
@@ -154,7 +154,7 @@ diese ebenfalls als nicht bestanden.
 Abs. 1 genannten Gründen nicht bewertet werden, haben in der Regel
 alle Fächer zu wiederholen und können erst zur folgenden ordentlichen Prüfung wieder zugelassen werden. Über Ausnahmen entscheidet die Schulleitung.
 
-1. 10. 14 - 86
+1. 10. 17 - 98
 
 3
 
@@ -185,20 +185,29 @@ h. den Ort und das Datum der Ausstellung.
 
 B. Fachmaturität
 I. Allgemein5
-Voraussetzungen zur Erlangung der Fachmaturität
+Voraussetzung
+zur Erlangung
+der Fachmaturität8
 
 § 18.6 1 Die Fachmaturität ist bestanden, wenn die Voraussetzungen
 für die Erteilung des Fachmittelschulausweises gemäss Reglement über
 die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni
 2003 der EDK erfüllt sind und die praktischen Leistungen sowie die
 Fachmaturitätsarbeit mindestens mit der Note 4 bewertet werden.
-2 Im Berufsfeld Pädagogik ist die Fachmaturität bestanden, wenn
-die Voraussetzungen für die Erteilung des Fachmittelschulausweises
-gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK sowie die in den Richtlinien
-über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld
-Pädagogik vom 11. Mai 2012 der EDK festgelegten Voraussetzungen
-erfüllt sind und die Fachmaturitätsarbeit mindestens mit der Note 4
-bewertet wird.
+2 Für die Fachmaturität im Berufsfeld Pädagogik gelten zusätzlich
+die §§ 27 ff.8
+
+Praktische
+Leistungen und
+Fachmaturitätsarbeit
+
+§ 19. 1 Die praktischen Leistungen und die Fachmaturitätsarbeit
+werden von der Fachmittelschule unter Beizug einer Expertin oder eines
+Experten gemäss Reglement über die Anerkennung der Abschlüsse
+von Fachmittelschulen vom 12. Juni 2003 der EDK bewertet. Expertin oder Experte und die Lehrperson, welche die Fachmaturitätsarbeit
+betreut, setzen die Note für die Fachmaturitätsarbeit gemeinsam fest.
+Falls keine Einigung erzielt werden kann, entscheidet die Rektorin
+oder der Rektor.
 
 4
 
@@ -206,20 +215,16 @@ Fachmittelschulen des Kantons Zürich – Prüfungsreglement
 
 413.252.4
 
-§ 19. 1 Die praktischen Leistungen und die Fachmaturitätsarbeit Praktische
-werden von der Fachmittelschule unter Beizug einer Expertin oder eines Leistungen und
-Experten gemäss Reglement über die Anerkennung der Abschlüsse Fachmaturitätsarbeit
-von Fachmittelschulen vom 12. Juni 2003 der EDK bewertet. Expertin oder Experte und die Lehrperson, welche die Fachmaturitätsarbeit
-betreut, setzen die Note für die Fachmaturitätsarbeit gemeinsam fest.
-Falls keine Einigung erzielt werden kann, entscheidet die Rektorin
-oder der Rektor.
 2 Einzelheiten zur Einreichung, Präsentation und Beurteilung der
 Fachmaturitätsarbeit sind in Richtlinien der Fachmittelschulen geregelt.
+
 § 20. Der Entscheid über die Erteilung des Fachmaturitätszeug- Entscheid
 nisses wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission gefällt.
-§ 21. Die Fachmaturität kann einmal wiederholt werden. Dabei Wiederholung
+§ 21. 1 Die Fachmaturität kann einmal wiederholt werden. Dabei Wiederholung
 sind nur diejenigen Teile im Sinne von § 18 zu wiederholen, in denen
 eine ungenügende Leistung erzielt worden ist.
+2 Die Wiederholung der Fachmaturität Pädagogik richtet sich nach
+§ 27 n.7
 § 22. Die nicht rechtzeitige Abgabe der Fachmaturitätsarbeit, das UnregelmässigNichtbeenden der praktischen Leistungen oder die Benützung uner- keiten
 laubter Hilfsmittel kann die Nichtabnahme der Fachmaturitätsarbeit,
 die Nichtbenotung der praktischen Leistungen oder die Ungültigkeitserklärung der Fachmaturität zur Folge haben. Über die Nichtabnahme
@@ -238,8 +243,12 @@ Fächer,
 f. das Thema und die Bewertung der selbstständigen Arbeit,
 g. die Beurteilung der praktischen Leistungen beziehungsweise der
 zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen,
+h. das Thema und die Beurteilung der Fachmaturitätsarbeit,
+i. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
+j. den Ort und das Datum der Ausstellung.
+§§ 24–27.4
 
-1. 10. 14 - 86
+1. 10. 17 - 98
 
 5
 
@@ -247,12 +256,17 @@ zusätzlichen Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen
 
 Fachmittelschulen des Kantons Zürich – Prüfungsreglement
 
-h. das Thema und die Beurteilung der Fachmaturitätsarbeit,
-i. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
-j. den Ort und das Datum der Ausstellung.
-§§ 24–27.4
-
 II. Berufsfeld Pädagogik5
+Voraussetzung
+zur Erlangung
+der Fachmaturität im Berufsfeld Pädagogik
+
+§ 27.7 Zur Erlangung der Fachmaturität im Berufsfeld Pädagogik
+müssen zusätzlich zu den Voraussetzungen gemäss § 18 Abs. 1 die
+Voraussetzungen in den Richtlinien über die zusätzlichen Leistungen
+für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der
+EDK9 unter Vorbehalt der nachfolgenden Bestimmungen erfüllt sein.
+
 Dauer des
 Lehrgangs
 
@@ -308,6 +322,7 @@ und Aufgaben
 erlassenen Prüfungsplan statt.
 2 Die Aufgaben werden im Einvernehmen mit der Schulleitung von
 den Fachlehrpersonen gestellt.
+
 6
 
 Die Prüfungen werden in der Regel im April abgenom-
@@ -319,67 +334,120 @@ Fachmittelschulen des Kantons Zürich – Prüfungsreglement
 § 27 h.5 Die Fachlehrpersonen legen im Einvernehmen mit der Hilfsmittel
 Schulleitung die Hilfsmittel fest und orientieren die Schülerinnen und
 Schüler im Voraus.
-§ 27 i.5
-Deutsch:
+§ 27 i.8
+Prüfungsfach
 
-Prüfungsdauer
+Unterrichtsfach
 
-180 Minuten schriftlich und 15 Minuten mündlich
+Prüfungsteile und Dauer
 
-Fremdsprachen:
-Französisch: 120 Minuten schriftlich und 15 Minuten mündlich
-Englisch:
-120 Minuten schriftlich und 15 Minuten mündlich
-Mathematik: 120 Minuten schriftlich und 15 Minuten mündlich
-Naturwissenschaften:
-Biologie:
-15 Minuten mündlich oder 60 Minuten schriftlich
-Chemie:
-15 Minuten mündlich oder 60 Minuten schriftlich
-Physik:
-15 Minuten mündlich oder 60 Minuten schriftlich
-Geistes- und Sozialwissenschaften:
-Geschichte: 15 Minuten mündlich oder 60 Minuten schriftlich
-Geografie:
-15 Minuten mündlich oder 60 Minuten schriftlich
-§ 27 j.5 Die Noten der fünf Prüfungsfächer setzen sich aus den Bewertung
-Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze
-oder halbe Noten gerundet. Die Teilnoten der einzelnen Prüfungen
-werden ebenfalls in ganzen oder halben Noten ausgedrückt. Die Prüfungsnote ist das Mittel aus den Teilnoten der einzelnen Prüfungen.
-§ 27 k.5 Die Beurteilung erfolgt gemäss § 11 dieses Reglements. Beurteilung
-Die Expertin oder der Experte soll vorzugsweise von der Pädagogischen Hochschule Zürich stammen.
-a.
-b.
-c.
-d.
+Deutsch
 
-§ 27 l.5 Das Fachmaturitätszeugnis wird erteilt, wenn gleichzeitig Bedingungen
-die Erteilung
-der Durchschnitt aller fünf Noten der Prüfungsfächer und der für
-des FachmaturiFachmaturitätsarbeit mindestens 4,0 beträgt,
-tätszeugnisses
-höchstens zwei Noten der Prüfungsfächer ungenügend sind,
-in jedem Prüfungsfach mindestens eine Teilnote mindestens 4,0
-beträgt und
-die Summe der Notenabweichungen der fünf Prüfungsfächer von
-4,0 nach unten nicht mehr als 1,0 Punkte beträgt.
+Deutsch
 
-§ 27 m.5 Der Entscheid über das Bestehen der Prüfung wird auf Entscheid über
-Antrag der Rektorin oder des Rektors durch die Schulkommission das Bestehen
-der Prüfung
-gefällt.
+1. 180 Minuten schriftlich
+2. 15 Minuten mündlich
 
-1. 10. 14 - 86
+Fremdsprachen
+
+Französisch
+
+1. 120 Minuten schriftlich
+2. 15 Minuten mündlich
+
+Englisch
+
+1. 120 Minuten schriftlich
+2. 15 Minuten mündlich
+
+Mathematik
+
+1. 120 Minuten schriftlich
+2. 15 Minuten mündlich
+
+Mathematik
+
+Naturwissenschaften Biologie
+
+15 Minuten mündlich oder
+60 Minuten schriftlich
+
+Chemie
+
+15 Minuten mündlich oder
+60 Minuten schriftlich
+
+Physik
+
+15 Minuten mündlich oder
+60 Minuten schriftlich
+
+Geistes- und
+Geschichte
+Sozialwissenschaften
+
+15 Minuten mündlich oder
+60 Minuten schriftlich
+
+Geografie
+
+15 Minuten mündlich oder
+60 Minuten schriftlich
+
+Prüfungsfächer,
+-teile und -dauer
+
+§ 27 j.8 1 In den 13 Prüfungsteilen werden jeweils ganze oder halbe Bewertung
+Noten gesetzt.
+2 Die Noten der neun Unterrichtsfächer werden nicht gerundet. Sie
+setzen sich aus dem Durchschnitt der Noten der jeweiligen Prüfungsteile zusammen.
+3 Die Noten der fünf Prüfungsfächer werden auf ganze oder halbe
+Noten gerundet. Sie setzen sich aus dem Durchschnitt der Noten der
+jeweiligen Unterrichtsfächer zusammen.
+
+1. 10. 17 - 98
 
 7
 
 413.252.4
-Wiederholung
 
 Fachmittelschulen des Kantons Zürich – Prüfungsreglement
 
-§ 27 n.5 Wer die Fachmaturität nicht bestanden hat, kann die Prüfungen einmal an der nächsten Prüfungssession wiederholen. Die Wiederholung umfasst sämtliche Fächer, in welchen keine genügenden
-Noten erreicht wurden.
+4 Wer in einer zweiten Landessprache oder in Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER
+erworben hat, wird auf Antrag in diesem Fach vom Unterricht und von
+der Prüfung befreit. Die Umrechnung der im Sprachzertifikat nachgewiesenen Leistungen in die Prüfungsnote erfolgt nach Ziff. 4.2 der
+Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im
+Berufsfeld Pädagogik vom 11. Mai 2012 der EDK9.
+
+Beurteilung
+
+§ 27 k.5 Die Beurteilung erfolgt gemäss § 11 dieses Reglements.
+Die Expertin oder der Experte soll vorzugsweise von der Pädagogischen Hochschule Zürich stammen.
+
+Bedingungen
+für die Erteilung
+des Fachmaturitätszeugnisses
+
+§ 27 l.8 Das Fachmaturitätszeugnis wird erteilt, wenn
+a. der Durchschnitt aller fünf Noten der Prüfungsfächer und der Fachmaturitätsarbeit mindestens 4,0 beträgt,
+b. höchstens zwei Noten der Prüfungsfächer ungenügend sind und
+c. die Summe der Notenabweichungen der fünf Prüfungsfächer von
+4,0 nach unten nicht mehr als 1,0 Punkte beträgt.
+
+Entscheid über
+das Bestehen
+der Prüfung
+
+§ 27 m.5 Der Entscheid über das Bestehen der Prüfung wird auf
+Antrag der Rektorin oder des Rektors durch die Schulkommission
+gefällt.
+
+Wiederholung
+
+§ 27 n.8 1 Wer die Fachmaturität nicht bestanden hat, kann die
+Prüfungen einmal an der nächsten Prüfungssession wiederholen.
+2 Es müssen sämtliche Prüfungsteile der Unterrichtsfächer, in denen
+eine ungenügende Leistung erzielt worden ist, wiederholt werden. Fakultativ kann der Unterricht dieser Fächer erneut besucht werden.
 
 C. Rechtsmittel3
 Rekurs
@@ -389,10 +457,14 @@ Rekurs
 D. Schlussbestimmung3
 § 29. Dieses Reglement tritt auf Schuljahresbeginn 2007/2008
 (20. August 2007) in Kraft.
-Übergangsbestimmung
 
-§ 30.5 In Abweichung von § 27 b dieses Reglements werden auch
-Schülerinnen und Schüler zum Lehrgang der Fachmaturität Pädagogik
+8
+
+Fachmittelschulen des Kantons Zürich – Prüfungsreglement
+
+413.252.4
+
+§ 30.5 In Abweichung von § 27 b dieses Reglements werden auch ÜbergangsSchülerinnen und Schüler zum Lehrgang der Fachmaturität Pädagogik bestimmung
 zugelassen, die Ende Schuljahr 2013/14 sowie Ende Schuljahr 2014/15
 den Fachmittelschulausweis in den Berufsfeldern Kommunikation und
 Information, Gesundheit und Naturwissenschaften sowie Musik und
@@ -410,6 +482,13 @@ seit 22. August 2011.
 Kraft seit 18. August 2014.
 6 Fassung gemäss B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In
 Kraft seit 18. August 2014.
+7 Eingefügt durch B vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft
+seit 21. August 2017.
+8 Fassung gemäss B vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft
+seit 21. August 2017.
+9 Erlasssammlung EDK, Ziff. 4.2.1.2.2.
 2
 
-8
+1. 10. 17 - 98
+
+9
