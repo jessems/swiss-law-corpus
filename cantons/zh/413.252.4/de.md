@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.4"
 title: "Prüfungsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2014-08-18"
-source: "https://zh.odat.ch/cc/413.252.4-086.html"
+version: "2017-08-21"
+source: "https://zh.odat.ch/cc/413.252.4-098.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23473"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -140,11 +140,11 @@ Der Fachmittelschulausweis enthält:
 
 ## I. Allgemein[^3]
 
-###### § 18[^4] Voraussetzungen zur Erlangung der Fachmaturität
+###### § 18[^4] Voraussetzung zur Erlangung der Fachmaturität
 
 <sup>1</sup> Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK erfüllt sind und die praktischen Leistungen sowie die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet werden.
 
-<sup>2</sup> Im Berufsfeld Pädagogik ist die Fachmaturität bestanden, wenn die Voraussetzungen für die Erteilung des Fachmittelschulausweises gemäss Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK sowie die in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der EDK festgelegten Voraussetzungen erfüllt sind und die Fachmaturitätsarbeit mindestens mit der Note 4 bewertet wird.
+<sup>2</sup> Für die Fachmaturität im Berufsfeld Pädagogik gelten zusätzlich die §§ 27 ff.[^5]
 
 ###### § 19 Praktische Leistungen und Fachmaturitätsarbeit
 
@@ -158,7 +158,9 @@ Der Entscheid über die Erteilung des Fachmaturitätszeugnisses wird auf Antrag 
 
 ###### § 21 Wiederholung
 
-Die Fachmaturität kann einmal wiederholt werden. Dabei sind nur diejenigen Teile im Sinne von § 18 zu wiederholen, in denen eine ungenügende Leistung erzielt worden ist.
+<sup>1</sup> Die Fachmaturität kann einmal wiederholt werden. Dabei sind nur diejenigen Teile im Sinne von § 18 zu wiederholen, in denen eine ungenügende Leistung erzielt worden ist.
+
+<sup>2</sup> Die Wiederholung der Fachmaturität Pädagogik richtet sich nach § 27 n.[^6]
 
 ###### § 22 Unregelmässigkeiten
 
@@ -179,9 +181,15 @@ Das Fachmaturitätszeugnis umfasst:
 - i. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
 - j. den Ort und das Datum der Ausstellung.
 
-§§ 24–27.[^5]
+§§ 24–27.[^7]
 
 ## II. Berufsfeld Pädagogik[^3]
+
+###### § 27[^6] Voraussetzung zur Erlangung der Fachmaturität im Berufsfeld Pädagogik
+
+Zur Erlangung der Fachmaturität im Berufsfeld Pädagogik müssen zusätzlich zu den Voraussetzungen gemäss
+
+§ 18 Abs. 1 die Voraussetzungen in den Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der EDK[^8] unter Vorbehalt der nachfolgenden Bestimmungen erfüllt sein.
 
 ###### § 27a[^3] Dauer des Lehrgangs
 
@@ -227,49 +235,57 @@ Für eine Zulassung zu den Prüfungen muss die Fachmaturitätsarbeit mindestens 
 
 Die Fachlehrpersonen legen im Einvernehmen mit der Schulleitung die Hilfsmittel fest und orientieren die Schülerinnen und Schüler im Voraus.
 
-*Prüfungsdauer*
+*Prüfungsfächer,-teile und -dauer*
 
-| § 27 i.<sup>[^3]</sup> Deutsch: Fremdsprachen: Französisch: | 180 Minuten schriftlich und 15 Minuten mündlich 120 Minuten schriftlich und 15 Minuten mündlich |
-|---|---|
-| Englisch: | 120 Minuten schriftlich und 15 Minuten mündlich |
-| Mathematik: 120 Minuten schriftlich und 15 Minuten mündlich Naturwissenschaften: |  |
-| Biologie: | 15 Minuten mündlich oder 60 Minuten schriftlich |
-| Chemie: | 15 Minuten mündlich oder 60 Minuten schriftlich |
-| Physik: | 15 Minuten mündlich oder 60 Minuten schriftlich |
-| Geistes- und | Sozialwissenschaften: |
-| Geschichte: | 15 Minuten mündlich oder 60 Minuten schriftlich |
-| Geografie: | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| § 27 i.<sup>[^5]</sup> Prüfungsfach | Unterrichtsfach | Prüfungsteile und Dauer |
+|---|---|---|
+| Deutsch | Deutsch | 1. 180 Minuten schriftlich 2. 15 Minuten mündlich |
+| Fremdsprachen | Französisch | 1. 120 Minuten schriftlich 2. 15 Minuten mündlich |
+| Englisch | 1. 120 Minuten schriftlich 2. 15 Minuten mündlich |  |
+| Mathematik | Mathematik | 1. 120 Minuten schriftlich 2. 15 Minuten mündlich |
+| Naturwissenschaften | Biologie | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| Chemie | 15 Minuten mündlich oder 60 Minuten schriftlich |  |
+| Physik | 15 Minuten mündlich oder 60 Minuten schriftlich |  |
+| Geistes- und Sozialwissenschaften | Geschichte | 15 Minuten mündlich oder 60 Minuten schriftlich |
+| Geografie | 15 Minuten mündlich oder 60 Minuten schriftlich |  |
 
-###### § 27j[^3] Bewertung
+###### § 27j[^5] Bewertung
 
-Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet. Die Teilnoten der einzelnen Prüfungen werden ebenfalls in ganzen oder halben Noten ausgedrückt. Die Prüfungsnote ist das Mittel aus den Teilnoten der einzelnen Prüfungen.
+<sup>1</sup> In den 13 Prüfungsteilen werden jeweils ganze oder halbe Noten gesetzt.
+
+<sup>2</sup> Die Noten der neun Unterrichtsfächer werden nicht gerundet. Sie setzen sich aus dem Durchschnitt der Noten der jeweiligen Prüfungsteile zusammen.
+
+<sup>3</sup> Die Noten der fünf Prüfungsfächer werden auf ganze oder halbe Noten gerundet. Sie setzen sich aus dem Durchschnitt der Noten der jeweiligen Unterrichtsfächer zusammen.
+
+<sup>4</sup> Wer in einer zweiten Landessprache oder in Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER erworben hat, wird auf Antrag in diesem Fach vom Unterricht und von der Prüfung befreit. Die Umrechnung der im Sprachzertifikat nachgewiesenen Leistungen in die Prüfungsnote erfolgt nach Ziff. 4.2 der Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik vom 11. Mai 2012 der EDK[^8].
 
 ###### § 27k[^3] Beurteilung
 
 Die Beurteilung erfolgt gemäss § 11 dieses Reglements. Die Expertin oder der Experte soll vorzugsweise von der Pädagogischen Hochschule Zürich stammen.
 
-###### § 27l[^3] Bedingungen für die Erteilung des Fachmaturitätszeugnisses
+###### § 27l[^5] Bedingungen für die Erteilung des Fachmaturitätszeugnisses
 
-Das Fachmaturitätszeugnis wird erteilt, wenn gleichzeitig
+Das Fachmaturitätszeugnis wird erteilt, wenn
 
 - a. der Durchschnitt aller fünf Noten der Prüfungsfächer und der Fachmaturitätsarbeit mindestens 4,0 beträgt,
-- b. höchstens zwei Noten der Prüfungsfächer ungenügend sind,
-- c. in jedem Prüfungsfach mindestens eine Teilnote mindestens 4,0 beträgt und
-- d. die Summe der Notenabweichungen der fünf Prüfungsfächer von 4,0 nach unten nicht mehr als 1,0 Punkte beträgt.
+- b. höchstens zwei Noten der Prüfungsfächer ungenügend sind und
+- c. die Summe der Notenabweichungen der fünf Prüfungsfächer von 4,0 nach unten nicht mehr als 1,0 Punkte beträgt.
 
 ###### § 27m[^3] Entscheid über das Bestehen der Prüfung
 
 Der Entscheid über das Bestehen der Prüfung wird auf Antrag der Rektorin oder des Rektors durch die Schulkommission gefällt.
 
-###### § 27n[^3] Wiederholung
+###### § 27n[^5] Wiederholung
 
-Wer die Fachmaturität nicht bestanden hat, kann die Prüfungen einmal an der nächsten Prüfungssession wiederholen. Die Wiederholung umfasst sämtliche Fächer, in welchen keine genügenden Noten erreicht wurden.
+<sup>1</sup> Wer die Fachmaturität nicht bestanden hat, kann die Prüfungen einmal an der nächsten Prüfungssession wiederholen.
+
+<sup>2</sup> Es müssen sämtliche Prüfungsteile der Unterrichtsfächer, in denen eine ungenügende Leistung erzielt worden ist, wiederholt werden. Fakultativ kann der Unterricht dieser Fächer erneut besucht werden.
 
 # C. Rechtsmittel[^2]
 
 ###### § 28 Rekurs
 
-Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^6].
+Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^9].
 
 # D. Schlussbestimmung[^2]
 
@@ -285,5 +301,8 @@ In Abweichung von § 27 b dieses Reglements werden auch Schülerinnen und Schül
 [^2]: Fassung gemäss B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
 [^3]: Eingefügt durch B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
 [^4]: Fassung gemäss B vom 9. Dezember 2013 (OS 69, 246; ABl 2013-12-20). In Kraft seit 18. August 2014.
-[^5]: Aufgehoben durch B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
-[^6]: LS 413.21.
+[^5]: Fassung gemäss B vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
+[^6]: Eingefügt durch B vom 26. Juni 2017 (OS 72, 424; ABl 2017-07-07). In Kraft seit 21. August 2017.
+[^7]: Aufgehoben durch B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
+[^8]: Erlasssammlung EDK, Ziff. 4.2.1.2.2.
+[^9]: LS 413.21.
