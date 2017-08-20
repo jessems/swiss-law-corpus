@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.3"
 title: "Règlement définissant les écolages et les émoluments du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2015-10-01"
-source: "https://www.lexfind.ch/tolv/63407/fr"
+version: "2017-08-21"
+source: "https://www.lexfind.ch/tolv/63409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12081"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ définissant les écolages et les émoluments du
 Conservatoire de musique neuchâtelois
 
 Etat au
-er
-1 octobre 2015
+21 août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 4 de la loi sur le Conservatoire de musique neuchâtelois (LCMN), du
@@ -262,7 +261,8 @@ Annexe au règlement définissant les écolages et les émoluments du
 Conservatoire de musique neuchâtelois
 
 CHAPITRE PREMIER
-Ecolages de base (en francs et par semestre)
+Ecolages de base (en francs et par semestre)6)
+Cursus « Ecole de musique »
 Forfait Jeunes années
 
 de 3 à 6* ans
@@ -271,7 +271,7 @@ Initiation P/E (Initiation parents-enfants 45')
 
 150.-
 
-Initiation musicale 45 (IM 45’ + ForCom)
+Initiation musicale 45 (IM 45' + ForCom)
 
 105.-
 
@@ -279,7 +279,7 @@ Préparatoire 30 (EI 30' + ForCom)
 
 415.-
 
-Préparatoire tutti (EI 30’ + IM 45' + ForCom)
+Préparatoire tutti (EI 30' + IM 45' + ForCom)
 ème
 
 505.e
@@ -288,11 +288,13 @@ Préparatoire tutti (EI 30’ + IM 45' + ForCom)
 année de la scolarité obligatoire ayant leur 7 anniversaire après le 31 juillet
 peuvent également suivre l'initiation musicale.
 
-Forfait Classique/Jazz
+Cursus « Ecole de musique »
+Forfait Classique / Jazz /
+spécialisée
 
 Selon l’âge
 défini dans le
-règlement
+Pédagogie règlement
 des études
 du CMNE
 
@@ -349,6 +351,79 @@ CSup 90 (EI 90' + ForCom)
 
 2'405.-
 
+Cursus « Ecole de musique »
+Forfait Langage musical
+
+jusqu'à
+17 ans
+
+de 18 à
+29 ans
+
+Elémentaire 1 (LM 45' + ForCom)
+
+180.-
+
+215.-
+
+6)
+
+à partir
+de 30
+ans et
+plus
+
+Teneur selon A du 27 mars 2017 (FO 2017 N° 13) avec effet au 21 août 2017
+
+4
+
+451.200.3
+
+Elémentaire 2 (LM 45' + ForCom)
+
+180.-
+
+Moyen 1 (LM 45' + ForCom)
+
+180.-
+
+215.-
+
+Moyen 2 (LM 45' + ForCom)
+
+180.-
+
+215.-
+
+Secondaire 1 (LM 60' + ForCom)
+
+215.-
+
+260.-
+
+Secondaire 2 (LM 60' + ForCom)
+
+215.-
+
+260.-
+
+Terminal 1 (LM 60' + ForCom)
+
+215.-
+
+260.-
+
+385.-
+
+Terminal 2 (LM 60' + ForCom)
+
+215.-
+
+260.-
+
+385.-
+
+Cursus « Adulte »
 Forfait Langage musical à la carte
 
 jusqu'à
@@ -362,7 +437,7 @@ de 30
 ans et
 plus
 
-LM 50 (LM 50' + ForCom)
+LM 45 (LM 45' + ForCom)
 
 180.-
 
@@ -378,15 +453,17 @@ LM 60 (LM 60' + ForCom)
 
 385.-
 
-4
+Cursus « Adulte »
+Forfait « individuel » ou « complet » (avec
+LM)
 
-451.200.3
+215.-
 
-Forfait Formation aux adultes
-
-de 18 à 29 à partir 30 ans
+de 18 à 29
 ans
-et plus
+
+à partir de 30
+ans et plus
 
 Libre 30 (EI 30' + ForCom)
 
@@ -424,6 +501,7 @@ Libre 60 (EI 60' + LM 60' + ForCom)
 
 1'830.-
 
+Cursus « Ecole de musique »
 Musique de chambre duo/octuor
 
 jusqu'à
@@ -446,6 +524,7 @@ MuCh 15
 
 360.-
 
+Cursus « Ecole de musique »
 Formation vocale initiale (7 à 17 ans)
 Formation vocale initiale 30' (2 pers.) ou 45' (3 pers.)
 
@@ -456,21 +535,26 @@ ForCom
 
 200.-
 
-Forfait Cursus préprofessionnel
+5
+
+Forfait « Cursus préprofessionnel »
 PP (Formation complète)
 PP (Formation théorique seule)
 
 2'000.500.-
 
-Forfait Fanfare (selon les modalités définies par voie de concordat avec les
-fanfares)
+Forfait « Fanfare »
+(selon les modalités définies par voie de concordat avec les fanfares)
 
 Fanfare (EI 30' + IM 45'/LM 50' + ForCom)
 
-350.-
+400.-
 
 CHAPITRE 2
 Emoluments (en francs)
+
+6
+
 Immatriculation
 
 50.-
@@ -487,5 +571,3 @@ Désinscription tardive aux examens
 Délivrance d’un titre
 
 50.-
-
-5
