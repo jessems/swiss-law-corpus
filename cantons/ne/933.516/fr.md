@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.516"
 title: "Arrêté concernant la répartition de la part des bénéfices de la Loterie Romande en faveur du sport"
 lang: "fr"
-version: "2016-11-23"
-source: "https://www.lexfind.ch/tolv/64358/fr"
+version: "2017-08-23"
+source: "https://www.lexfind.ch/tolv/64359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12332"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la répartition de la part des bénéfices de la
 Loterie Romande en faveur du sport (ARLoS)
 
 Etat au
-23 novembre 2016
+23 août 2017
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 19231);
@@ -56,13 +56,11 @@ Soutiens financiers
 Section 1: principes généraux
 Principe
 
-Art. 2 1Les bénéfices ont pour but de soutenir les associations, clubs et
+Art. 24) 1Les bénéfices ont pour but de soutenir les associations, clubs et
 sociétés sportives qui favorisent le développement sportif de la jeunesse et du
 sport populaire dans toute sa diversité, ainsi que les communes dans le cadre
 de leurs installations sportives.
-2
 
-Ils peuvent également être utilisés pour:
 o
 
 FO 2012 N 34
@@ -72,13 +70,25 @@ RS 935.51
 RSN 417.10; teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
 3)
 RSN 941.010; teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
+4)
+Teneur selon A du 23 août 2017 (FO 2017 N° 34) avec effet immédiat
 
 1
 
 933.516
+2
+
+Ils peuvent également être utilisés pour:
+
 a) le financement des installations et du matériel sportifs;
 b) l'octroi de soutiens financiers ponctuels en faveur du soutien individuel pour
-sportive et sportif.
+sportive et sportif;
+c) une participation au financement des camps organisés par les écoles
+neuchâteloises;
+d) l’octroi d’un soutien financier ponctuel en faveur d’évènements ou de
+manifestations sportives d’envergure organisés dans le canton;
+e) l’attribution d’un prix dans le cadre du « Prix du mérite sportif
+neuchâtelois ».
 3
 
 Il n'existe aucun droit à l'obtention d'un soutien financier.
@@ -101,12 +111,14 @@ Critères
 d'attribution
 1. Principes
 
-Art. 5 1Les soutiens financiers sont en particulier octroyés selon les critères
+Art. 55) 1Les soutiens financiers sont en particulier octroyés selon les critères
 d'attribution suivants:
 a) l'effort fait par la société ou par l'association pour le développement sportif
 de la jeunesse et du sport populaire dans toute sa diversité;
 b) l'activité déployée;
-c) le nombre de membres actifs.
+c) le nombre de membres actifs;
+d) le respect des principes d’éthique du sport tels que formulés par Swiss
+Olympic.
 2
 
 Pour les associations intercantonales, il est tenu compte, pour l'octroi d'un
@@ -134,6 +146,13 @@ au secrétariat de la commission (ci-après le secrétariat).
 
 Elles sont accompagnées d'un dossier comprenant les documents requis.
 
+5)
+
+2
+
+Teneur selon A du 23 août 2017 (FO 2017 N° 34) avec effet immédiat
+
+933.516
 Allocation des
 Art. 8
 soutiens financiers
@@ -148,10 +167,6 @@ sportives et l'achat de matériel sportif;
 c) les soutiens financiers pour l'organisation de manifestations sportives;
 d) les garanties de déficit limitées pour l'organisation de compétitions sportives
 d'envergure qui se déroulent dans le canton;
-
-2
-
-933.516
 e) les soutiens financiers ponctuels en faveur d'un soutien individuel pour
 sportive ou sportif;
 f) les indemnités aux commissaires et les frais de gestion de la commission.
@@ -195,6 +210,10 @@ Un soutien financier peut exceptionnellement intervenir en faveur des
 communes pour des projets d'installations sportives. Si l'utilisation scolaire
 moyenne de celles-ci est supérieure à 10%, le subventionnement relève de la
 loi sur l'éducation physique et les sports.
+
+3
+
+933.516
 2. Exceptions
 
 Art. 12
@@ -213,9 +232,6 @@ Art. 13 En règle générale, le taux de soutien financier pour les installation
 les aménagements et la rénovation qui en découlent est de 10% pour les
 communes et de 20% pour les associations, clubs et sociétés sportives.
 
-3
-
-933.516
 Section 4: matériel sportif
 Définition
 
@@ -252,9 +268,13 @@ Art. 18 Toute inobservation non justifiée du présent arrêté peut entraîner 
 restitution de tout ou partie des montants alloués pour les finalités prévues à
 l'article 8, lettres a), c), d) et e).
 
-2. Cas particulier Art. 19 1Le bénéficiaire d'un soutien financier est tenu de restituer tout ou
-des installations partie des montants reçus en application de l'article 8, lettre b), si, dans un
+2. Cas particulier Art. 19
+des installations
 
+1
+
+Le bénéficiaire d'un soutien financier est tenu de restituer tout ou
+partie des montants reçus en application de l'article 8, lettre b), si, dans un
 délai de 10 ans à compter de la date du versement, les installations sportives,
 ainsi que le matériel sportif ayant fait l'objet du soutien ne sont plus affectés
 aux buts initiaux.
@@ -264,13 +284,16 @@ Le montant de la restitution est, durant la première année à compter de la
 date du versement, égal à celui de l'aide reçue. Dès la deuxième année, il est
 dégressif de 10% par an.
 
+4
+
+933.516
 CHAPITRE 4
 Commission de répartition de la part des bénéfices de la Loterie
 Romande en faveur du sport
 Nomination et
 organisation
 
-Art. 204) 1La commission et sa présidente ou son président sont nommés par
+Art. 206) 1La commission et sa présidente ou son président sont nommés par
 le Conseil d'Etat, sur proposition de la cheffe ou du chef du Département de la
 justice, de la sécurité et de la culture (ci-après: le département).
 2
@@ -281,16 +304,6 @@ de douze ans au sein de la commission.
 
 Le service cantonal des sports (ci-après: le service) peut assumer le
 secrétariat de la commission et sa comptabilité.
-4)
-
-4
-
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-
-933.516
 4
 
 La commission et son secrétariat règlent les modalités de leur collaboration et
@@ -322,7 +335,7 @@ exécutive cantonale ou communale.
 
 Compétences
 
-Art. 235) En tant qu'instance de répartition au sens de l'article 25 de la
+Art. 237) En tant qu'instance de répartition au sens de l'article 25 de la
 convention intercantonale, la commission a notamment les compétences
 suivantes:
 a) elle prépare les règlements et directives régissant les modalités d'octroi des
@@ -336,13 +349,26 @@ d) elle fixe leur taux, dans les limites du présent arrêté, proportionnelleme
 aux disponibilités financières, échelonnant les paiements en cas de besoin;
 e) elle mandate, si le Conseil d’Etat n’en a pas désigné, un organe de révision
 auquel elle soumet chaque année sa comptabilité;
+
+6)
+
+7)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
+
+5
+
+933.516
 f) elle publie annuellement un rapport au sens de l'article 28 de la convention
 intercantonale, contenant notamment les noms des bénéficiaires, les
 montants et la nature des réalisations soutenues;
 g) elle prend toute décision utile à une gestion rationnelle et efficace des
 bénéfices, dans le respect de la convention intercantonale et du présent
 arrêté.
-
 Indemnités
 
 Art. 24 Les membres de la commission sont mis au bénéfice des indemnités
@@ -351,13 +377,6 @@ concernant les indemnités de présence et de déplacement des membres des
 commissions administratives, consultatives, d'examens ou d'experts, du 26
 décembre 1972.
 
-5)
-
-Teneur selon A du 23 novembre 2016 (FO 2016 N° 49) avec effet immédiat
-
-5
-
-933.516
 CHAPITRE 5
 Alimentation et gestion
 Sortie des
@@ -405,6 +424,9 @@ Les soutiens financiers octroyés sont publiés, avec leur montant et l'identit�
 des bénéficiaires, dans le cadre du rapport annuel des organes romands de
 répartition.
 
+6
+
+933.516
 CHAPITRE 7
 Dispositions transitoire et finales
 Fortune du fonds
@@ -415,19 +437,12 @@ Un fonds de roulement correspondant à une année de don peut être admis.
 
 Abrogation
 
-Art. 31 Le règlement du fonds des sports, du 19 avril 20066), est abrogé.
+Art. 31 Le règlement du fonds des sports, du 19 avril 20068), est abrogé.
 
 Application
 
 Art. 32 Le département est chargé de l'application du présent arrêté.
 
-6)
-
-6
-
-FO 2006 N° 30
-
-933.516
 Entrée en vigueur
 
 Art. 33
@@ -440,5 +455,9 @@ Le présent arrêté entre en vigueur le 31 août 2012.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+8)
+
+FO 2006 N° 30
 
 7
