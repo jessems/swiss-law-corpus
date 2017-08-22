@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/660"
 title: "Verordnung des BLV vom 21. November 2016 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2017-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170810-de-pdf-a.pdf"
+version: "2017-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/660/20170823/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-660-20170823-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 21. November 2016 (Stand am 10. August 2017)
+vom 21. November 2016 (Stand am 23. August 2017)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -230,7 +230,6 @@ Anhang15
 (Art. 2–4)
 
 Betroffene Mitgliedstaaten und Gebiete
-Betroffene Mitgliedstaaten und Gebiete
 1
 
 Mitgliedstaaten der EU, in denen Schutz- und
@@ -252,16 +251,14 @@ mit Publikationsdaten
 
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2017/247 der Kommission vom
 (EU) 2017/247
-9. Februar 2017 betreffend Massnahmen zum Schutz vor
-Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten
-Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2017/1415, ABl. L 203 vom
-4.8.2017, S. 9.
+9. Februar 2017 betreffend Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 36 vom 11.2.2017, S. 62; zuletzt geändert durch
+Durchführungsbeschluss (EU) 2017/1484, ABl. L 214 vom
+18.8.2017, S. 28.
 
 15
 
-Fassung gemäss Ziff. I der V des BLV vom 8. Aug. 2017, in Kraft seit 10. Aug. 2017
-(AS 2017 3967).
+Fassung gemäss Ziff. I der V des BLV vom 21. Aug. 2017, in Kraft seit 23. Aug. 2017
+(AS 2017 4089).
 
 5
 
