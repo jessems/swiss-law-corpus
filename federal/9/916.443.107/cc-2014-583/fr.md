@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Ordonnance de lOSAV du 21 octobre 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine africaine présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2017-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170719-fr-pdf-a.pdf"
+version: "2017-08-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20170823/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20170823-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de la peste porcine africaine présente dans certains Etats
 membres de l’Union européenne1
-du 21 octobre 2014 (Etat le 19 juillet 2017)
+du 21 octobre 2014 (Etat le 23 août 2017)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties2,
@@ -207,8 +207,8 @@ Décision d’exécution 2014/709/UE de la Commission du
 9 octobre 2014 concernant des mesures zoosanitaires de lutte contre la
 peste porcine africaine dans certains États membres et abrogeant la
 décision d’exécution 2014/178/UE, JO L 295 du 11.10.2014, p. 63;
-modifiée en dernier lieu par la décision d’exécution (UE) 2017/1265,
-JO L 182 du 13.7.2017, p. 42.
+modifiée en dernier lieu par la décision d’exécution (UE) 2017/1481,
+JO L 211 du 17.8.2017, p. 46.
 
 1
 
@@ -240,8 +240,8 @@ Pologne
 
 4
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 17 juil. 2017, en vigueur depuis le
-19 juil. 2017 (RO 2017 3739).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 21 août 2017, en vigueur depuis le
+23 août 2017 (RO 2017 4091).
 
 Mesures destinées à prévenir l’introduction de la peste porcine africaine
 présente dans certains Etats membres de l’UE. O de l’OSAV
