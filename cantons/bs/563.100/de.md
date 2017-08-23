@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.100/versions/2056/show_as_json"
+version: "2017-08-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/563.100/versions/4218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe
 
 (Gastgewerbegesetz)
 
-Vom 15. September 2004 (Stand 1. Februar 2012)
+Vom 15. September 2004 (Stand 24. August 2017)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -222,7 +222,7 @@ beschliesst:
 
 ###### § 30 Verbot des Alkoholausschanks
 
-<sup>1</sup> In Schulen sowie in Restaurationsbetrieben von Jugendzentren und von Schwimmbädern sowie in Automaten dürfen keine alkoholischen Getränke angeboten oder abgegeben werden.
+<sup>1</sup> In Schulen sowie in Restaurationsbetrieben von Schwimmbädern sowie in Automaten dürfen keine alkoholischen Getränke angeboten oder abgegeben werden. \*
 
 <sup>2</sup> Ausnahmen werden durch Verordnung geregelt.
 
@@ -349,6 +349,7 @@ KB 18.09.2004
 | 28.09.2008 | 01.04.2010 | § 34 | totalrevidiert | - |
 | 17.03.2010 | 02.05.2010 | § 22 Abs. 2<sup>bis</sup> | eingefügt | - |
 | 06.04.2011 | 01.02.2012 | § 13 | aufgehoben | - |
+| 07.12.2016 | 24.08.2017 | § 30 Abs. 1 | geändert | KB 10.12.2016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -357,6 +358,7 @@ KB 18.09.2004
 | Erlass | 15.09.2004 | 01.06.2005 | Erstfassung | KB 18.09.2004 |
 | § 13 | 06.04.2011 | 01.02.2012 | aufgehoben | - |
 | § 22 Abs. 2<sup>bis</sup> | 17.03.2010 | 02.05.2010 | eingefügt | - |
+| § 30 Abs. 1 | 07.12.2016 | 24.08.2017 | geändert | KB 10.12.2016 |
 | § 34 | 28.09.2008 | 01.04.2010 | totalrevidiert | - |
 
 [^1]: SG 253.100.
