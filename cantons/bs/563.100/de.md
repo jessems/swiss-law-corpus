@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/16100/de"
+version: "2017-08-24"
+source: "https://www.lexfind.ch/tolv/16103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "pdf"
 ---
@@ -14,14 +14,14 @@ Gastgewerbegesetz
 563.100
 
 Gesetz über das Gastgewerbe (Gastgewerbegesetz)
-Vom 15. September 2004 (Stand 1. Februar 2012)
+Vom 15. September 2004 (Stand 24. August 2017)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 9222
 vom 11. Februar 2003 sowie in den Bericht der Justiz-, Sicherheitsund Sportkommission Nr. 9360 vom 28. Juli 2004,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 
 Zweck
 
@@ -29,7 +29,7 @@ Dieses Gesetz regelt das Gastgewerbe und dient in diesem Zusammenhang der Aufrec
 Sicherheit sowie dem Schutz der Jugend.
 1
 
-§ 2.
+§ 2
 
 Geltungsbereich
 
@@ -43,7 +43,7 @@ Konsum an Ort und Stelle.
 Entgeltlichkeit umfasst jede Art von Gegenleistung.
 1
 
-§ 3.
+§ 3
 
 Ausnahmen
 
@@ -53,7 +53,7 @@ Internate von Lehranstalten sowie ähnliche Einrichtungen, die auf
 Grund anderer Normen einer staatlichen Kontrolle unterliegen.
 1
 
-§ 4.
+§ 4
 
 Bewilligungspflicht
 
@@ -67,7 +67,7 @@ Grösse und seiner Öffnungszeiten erfordert eine neue Bewilligung.
 1
 
 563.100
-§ 5.
+§ 5
 
 Dienstleistungsgewerbe
 
@@ -81,7 +81,7 @@ Das Nähere, insbesondere die maximale Grösse des Bereiches zum
 Konsum der erhältlichen Waren, wird durch Verordnung geregelt.
 1
 
-§ 6.
+§ 6
 
 Erteilung der Betriebsbewilligung
 
@@ -90,7 +90,7 @@ Betriebs wird erteilt, wenn die baulichen und betrieblichen sowie die
 persönlichen Voraussetzungen erfüllt sind.
 1
 
-§ 7.
+§ 7
 
 Inhalt der Betriebsbewilligung
 
@@ -107,7 +107,7 @@ Die Erteilung einer Bewilligung kann an Bedingungen geknüpft und
 mit Auflagen versehen werden.
 1
 
-§ 8.
+§ 8
 
 Persönliche Geltung
 
@@ -117,7 +117,7 @@ grundsätzlich nicht auf Dritte übertragbar.
 Ausnahmen werden durch Verordnung geregelt.
 1
 
-§ 9.
+§ 9
 
 Zeitliche Geltung
 
@@ -127,7 +127,7 @@ oder einen bestimmten Anlass zu beschränken.
 1
 
 II. Betriebsarten
-§ 10.
+§ 10
 
 Beherbergungsbetrieb
 
@@ -146,7 +146,7 @@ Als Beherbergungsbetriebe gelten insbesondere Hotels jeder Art
 und Pensionen mit jeweils mehr als sechs Betten.
 2
 
-§ 11.
+§ 11
 
 Restaurationsbetrieb
 
@@ -157,7 +157,7 @@ Als Restaurationsbetriebe gelten alle der Öffentlichkeit zugänglichen Räumlic
 Speisen und Getränke jeder Art an Ort und Stelle zu konsumieren.
 1
 
-§ 12.
+§ 12
 
 Vereins- und Klubwirtschaft
 
@@ -175,11 +175,11 @@ Abs. 1 hinaus allgemein erweiterten Öffnungszeiten unterstehen § 11.
 Das Nähere wird durch Verordnung geregelt.
 1
 
-§ 13. 1)
+§ 13 1)
 
 Quartiertreffpunkt
 
-§ 14.
+§ 14
 
 Gelegenheits- und Festwirtschaft
 
@@ -201,7 +201,7 @@ Dienstleistungsgewerbe
 
 III. Voraussetzungen für die Erteilung der Bewilligung
 1. Bauliche und betriebliche Voraussetzungen
-§ 15.
+§ 15
 
 Allgemeine Anforderungen
 
@@ -211,7 +211,7 @@ den bau- und umweltschutzrechtlichen sowie den feuer-, gesundheits-,
 wirtschafts- und lebensmittelpolizeilichen Vorschriften zu genügen.
 1
 
-§ 16.
+§ 16
 
 Standort
 
@@ -223,7 +223,7 @@ Das Nähere wird durch Verordnung geregelt.
 1
 
 2. Persönliche Voraussetzungen
-§ 17.
+§ 17
 
 Generelle Erfordernisse
 
@@ -235,7 +235,7 @@ Die Bewilligung zur Führung eines Beherbergungs- und Restaurationsbetriebs darf
 eines gastgewerblichen Fähigkeitsausweises sind.
 1
 
-§ 18.
+§ 18
 
 Fähigkeitsausweis
 
@@ -245,7 +245,7 @@ Fachprüfung erteilt.
 Die Prüfungsanforderungen und die Durchführung der Prüfung werden vom Regierungsrat in einem Prüfungsreglement geregelt.
 1
 
-§ 19.
+§ 19
 
 Anerkennung anderer Fähigkeitsausweise
 
@@ -259,7 +259,7 @@ anderen Kantonen oder im Ausland erworbenen Fähigkeitsnachweise. Sie kann ergä
 
 Gastgewerbegesetz
 
-§ 20.
+§ 20
 
 563.100
 
@@ -269,7 +269,7 @@ Die Inhaberinnen und Inhaber einer Betriebsbewilligung haben ihren Wohnsitz so z
 Betriebsführung nachkommen können.
 1
 
-§ 21.
+§ 21
 
 Verweigerung der Betriebsbewilligung
 
@@ -282,20 +282,21 @@ Personen, die in den letzten fünf Jahren wiederholt wegen
 sind;
 c)
 Personen, deren Konkursverfahren in den letzten fünf Jahren
-mangels Aktiven eingestellt werden musste, oder gegen die im
-gleichen Zeitraum infolge Konkurses oder fruchtloser Pfändung Verlustscheine ausgestellt wurden, und die verurkundeten Forderungen nicht untergegangen sind;
+mangels Aktiven eingestellt werden musste, oder gegen die
+im gleichen Zeitraum infolge Konkurses oder fruchtloser
+Pfändung Verlustscheine ausgestellt wurden, und die verurkundeten Forderungen nicht untergegangen sind;
 d)
 Personen, gegen die Betreibungen in bedeutendem Umfang
 bestehen;
 e)
-Personen, die in einem Weisungs- oder Abhängigkeitsverhältnis zu einer natürlichen oder juristischen Person stehen, auf
-welche lit. a, lit. b, lit. c oder lit. d zutrifft.
+Personen, die in einem Weisungs- oder Abhängigkeitsverhältnis zu einer natürlichen oder juristischen Person stehen,
+auf welche lit. a, lit. b, lit. c oder lit. d zutrifft.
 2
 In begründeten Fällen sind Ausnahmen möglich.
 1
 
 3. Bewilligungsverfahren
-§ 22.
+§ 22
 
 Bewilligungsgesuch
 
@@ -312,7 +313,7 @@ das Gesuch. 2)
 Zu Bewilligungsgesuchen in den Landgemeinden sind die zuständigen Gemeindebehörden anzuhören.
 1
 
-§ 23.
+§ 23
 
 Überweisung an die zuständigen Behörden
 
@@ -329,7 +330,7 @@ Ratschlag Nr. 10.0104.01).
 5
 
 563.100
-§ 24.
+§ 24
 
 Dienstleistungsgewerbe
 
@@ -341,7 +342,7 @@ Charakters und seiner Grösse, oder eine generelle Verlängerung der
 entscheidet die dafür zuständige Behörde.
 1
 
-§ 25.
+§ 25
 
 Betriebsbewilligung
 
@@ -350,7 +351,7 @@ erforderlichen Baubewilligung über die persönlichen Voraussetzungen der Gesuch
 Verfügung.
 1
 
-§ 26.
+§ 26
 
 Publikation
 
@@ -361,7 +362,7 @@ und der Liegenschaft, welche ihm dient, im Kantonsblatt publiziert.
 1
 
 IV. Schliessung des Betriebs und Entzug der Betriebsbewilligung
-§ 27.
+§ 27
 
 Schliessung des Betriebs
 
@@ -374,7 +375,7 @@ Wird ein Betrieb ohne verantwortliche Person geführt, so kann die
 Bewilligungsbehörde seine sofortige Schliessung verfügen.
 1
 
-§ 28.
+§ 28
 
 Entzug der Betriebsbewilligung
 
@@ -383,7 +384,8 @@ a)
 Tatsachen bekannt werden, auf Grund deren die Bewilligung
 hätte verweigert werden müssen;
 b)
-die gesetzlichen Voraussetzungen, unter denen sie erteilt wurde, nicht mehr gegeben sind;
+die gesetzlichen Voraussetzungen, unter denen sie erteilt
+wurde, nicht mehr gegeben sind;
 c)
 die Öffnungszeiten des Betriebs wiederholt zu erheblichen
 Störungen der öffentlichen Ruhe, Ordnung und Sicherheit
@@ -410,7 +412,7 @@ der Betrieb zu anderen berechtigten Beanstandungen oder
 Klagen Anlass gibt.
 
 V. Wirtschaftspolizei
-§ 29.
+§ 29
 
 Ruhe, Ordnung und Vermeidung von Immissionen
 
@@ -423,20 +425,19 @@ Gäste die Nachbarschaft nicht erheblich gestört oder belästigt wird.
 Begründete Lärmrequisitionen sind der Fachstelle für Umweltschutzfragen zur Beurteilung zu überweisen.
 1
 
-§ 30.
+§ 30
 
 Verbot des Alkoholausschanks
 
-In Schulen sowie in Restaurationsbetrieben von Jugendzentren und
-von Schwimmbädern sowie in Automaten dürfen keine alkoholischen
-Getränke angeboten oder abgegeben werden.
+In Schulen sowie in Restaurationsbetrieben von Schwimmbädern sowie in Automaten dürfen keine alkoholischen Getränke angeboten
+oder abgegeben werden. 3)
 2
 Ausnahmen werden durch Verordnung geregelt.
 3
 Die Abgabe alkoholhaltiger Getränke an Betrunkene ist verboten.
 1
 
-§ 31.
+§ 31
 
 Schutz Jugendlicher
 
@@ -452,7 +453,7 @@ Betrieben, in denen Striptease, Sex-Shows, Sex-Videos und ähnliche
 Vorführungen dargeboten werden, untersagt.
 1
 
-§ 32.
+§ 32
 
 Animierverbot
 
@@ -469,10 +470,15 @@ verschiedenartige, gängige, alkoholfreie Kaltgetränke, darunter mindestens ein
 das billigste alkoholhaltige Getränk in gleicher Menge.
 1
 
+3)
+
+Fassung vom 7. Dezember 2016, in Kraft seit 24. August 2017 (KB
+10.12.2016)
+
 7
 
 563.100
-§ 34. 3)
+§ 34 4)
 
 Dienstleistungsgewerbe
 
@@ -483,7 +489,7 @@ Zweck des Rauchens eigens abgetrennte, unbediente und mit eigener
 Lüftung versehene Räume (sog. Fumoirs) sind vom Rauchverbot ausgenommen. Auf Rauchverbote ist deutlich hinzuweisen.
 1
 
-§ 35.
+§ 35
 
 Gästekontrolle
 
@@ -493,7 +499,7 @@ diesen ausfüllen zu lassen. Die Meldescheine sind täglich der Polizei
 zur Verfügung zu halten.
 1
 
-§ 36.
+§ 36
 
 Allgemeine Öffnungszeiten
 
@@ -506,7 +512,7 @@ zu schliessen.
 Das Nähere wird durch Verordnung geregelt.
 1
 
-§ 37.
+§ 37
 
 Verlängerte Öffnungszeiten
 
@@ -515,7 +521,7 @@ Werden für einen Betrieb generell verlängerte Öffnungszeiten beantragt, so en
 Für das Bewilligungsverfahren gelten §§ 22–26 sinngemäss.
 1
 
-§ 38.
+§ 38
 
 Aufsicht und Kontrolle
 
@@ -527,7 +533,7 @@ angeordnet werden.
 1
 
 VI. Gebühren
-§ 39.
+§ 39
 
 Grundsatz und Gebührenrahmen
 
@@ -535,7 +541,7 @@ Für die Gebührenerhebung der Bewilligungs- und Kontrollbehörden
 ist das Verwaltungsgebührengesetz massgebend.
 1
 
-3)
+4)
 
 8
 
@@ -552,7 +558,7 @@ Das Nähere wird durch Verordnung geregelt.
 2
 
 VII. Rechtspflege
-§ 40.
+§ 40
 
 Rechtsmittel
 
@@ -561,7 +567,7 @@ Regierungsrates und der Verwaltung des Kantons Basel-Stadt.
 1
 
 VIII. Strafen und Massnahmen
-§ 41.
+§ 41
 
 Strafen
 
@@ -571,7 +577,7 @@ und/oder Busse bestraft.
 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht finden auf Zuwiderhandlungen nach diesem Gesetz sinngemäss Anwendung.
 1
 
-§ 42.
+§ 42
 
 Massnahmen
 
@@ -585,7 +591,7 @@ sowie bei Missachtung der Jugendschutzbestimmungen.
 1
 
 Vollzugs-, Übergangs- und Schlussbestimmungen
-§ 43.
+§ 43
 
 Vollzug des Bundesgesetzes über die gebrannten Wasser
 
@@ -593,7 +599,7 @@ Der Regierungsrat erlässt eine Verordnung über den Kleinhandel
 mit gebrannten Wassern, regelt die Zuständigkeiten und legt die Bewilligungsgebühren dafür fest.
 1
 
-§ 44.
+§ 44
 
 Ausführungsbestimmungen
 
@@ -603,7 +609,7 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestim
 9
 
 563.100
-§ 45.
+§ 45
 
 Dienstleistungsgewerbe
 
@@ -613,7 +619,7 @@ Mit Wirksamkeit dieses Gesetzes werden alle hängigen Verfahren
 nach neuem Recht beurteilt.
 1
 
-§ 46.
+§ 46
 
 Anpassung der bestehenden Rechtsverhältnisse
 
@@ -627,7 +633,7 @@ Altrechtliche Bewilligungen, welche innert einem Jahr nach Wirksamkeit dieses Ge
 In begründeten Fällen können die Fristen gemäss Absatz 1 und Absatz 2 angemessen verlängert werden.
 1
 
-§ 47.
+§ 47
 Mit Wirksamkeit dieses Gesetzes sind folgende Vorschriften aufgehoben:
 a)
 das Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 7. Januar 1988 (Wirtschaftsgesetz);
@@ -635,24 +641,24 @@ b)
 die Verordnung zum Wirtschaftsgesetz vom 8. November
 1988.
 2
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 4) wird auf
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 1978 5) wird auf
 den gleichen Zeitpunkt wie folgt geändert: Die §§ 34 und 72 werden
 aufgehoben.
 1
 
-§ 48.
+§ 48
 
 Wirksamkeit
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum 5).
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 6)
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum 6).
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 7)
 1
 
 SG 253.100.
 Angenommen in der Volksabstimmung vom 27. 2. 2005.
-6)
+7)
 Wirksam seit. 1. 6. 2005.
-4)
 5)
+6)
 
 10
