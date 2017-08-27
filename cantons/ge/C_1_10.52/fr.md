@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.52"
 title: "Règlement du centre de formation professionnelle technique"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/180423/fr"
+version: "2017-08-28"
+source: "https://www.lexfind.ch/tolv/180424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32012"
 format: "pdf"
 ---
@@ -69,9 +69,9 @@ formation ou d'un certificat fédéral de capacité.
 des cours préparatoires à un examen professionnel conduisant à un brevet ou une maîtrise.
 3 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les associations professionnelles à l'organisation de cours de formation
 professionnelle pour adultes.
-Art. 7 Formation complémentaire à un titre de l'enseignement secondaire II
+Art. 7 Formation complémentaire à un titre du degré secondaire II (1)
 1 Conformément à l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant l'admission aux études dans les hautes écoles spécialisées, du 2
-septembre 2005, le centre organise des formations complémentaires à un titre de l'enseignement secondaire II.
+septembre 2005, le centre organise des formations complémentaires à un titre du degré secondaire II (1).
 2 Ces formations offrent une année de pratique professionnelle en école pour les personnes portant un titre de formation générale du secondaire II qui souhaitent être admises dans
 une des filières techniques de la Haute école spécialisée de Suisse occidentale.
 Art. 8 Ecole supérieure
@@ -83,7 +83,7 @@ b) certificat fédéral de capacité;
 c) attestation cantonale de formation professionnelle au sens de l'article 10 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008;
 d) certificat de maturité professionnelle;
 e) diplôme d'école supérieure technique;
-f) attestation cantonale de formation complémentaire à un titre de l'enseignement secondaire II.
+f) attestation cantonale de formation complémentaire à un titre du degré secondaire II (1).
 
 Chapitre III Organisation
 Art. 10 Organisation
@@ -97,8 +97,8 @@ e) informatique.
 Chapitre IV Coordination interne et liens avec l'extérieur
 Art. 11 Coordination interne
 La coordination interne du centre est assumée par la direction en collaboration avec :
-a) les directeurs d'école et le doyen de l’enseignement général;
 
+a) les directeurs d'école et le doyen de l’enseignement général;
 b) les maîtres principaux;
 c) les maîtres de classe;
 d) les conseils de classe qui arrêtent notamment les résultats relatifs à la promotion et à l'obtention du diplôme ou du certificat;
@@ -127,7 +127,7 @@ Art. 14 Commission tripartite
 Le centre organise des commissions tripartites réunissant des membres de la direction, des membres du corps enseignant et des élèves.
 
 Titre II Préparatoire, formation professionnelle initiale, maturité professionnelle et formation
-complémentaire à un titre de l'enseignement secondaire II
+complémentaire à un titre du degré secondaire II(1)
 Chapitre I Admission
 Art. 15 Préparatoire
 1 Sont admissibles en classe préparatoire les élèves issus de 11 e année du cycle d’orientation qui, malgré un projet professionnel, n'ont pas trouvé une place d'apprentissage.
@@ -140,7 +140,8 @@ Art. 17 Formation professionnelle initiale en voie plein temps
 1 Sont en principe admis en 1 re année de la formation en école à plein temps les élèves promus de 11 e année du cycle d'orientation.
 2 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les dispositions internes publiées chaque année par la direction générale de
 l’enseignement secondaire II.
-3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par l’article 22 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin
+2016.(1)
 4 Un test d'entrée est organisé. Dans le cas où le nombre de candidatures dépasse celui des places disponibles, le test se déroule sous la forme d'un concours.
 5 La procédure d'admission comporte un test d'entrée, un test d'aptitude et un entretien de motivation. Il est également tenu compte des résultats scolaires.
 6 La décision d'admission est rendue par la direction de l'école.
@@ -160,8 +161,8 @@ direction qui décide de l’admission.
 2 Un contrat d'auditeur est signé par la direction de l'école et le candidat. Il précise la durée et les cours hebdomadaires suivis par le candidat.
 Art. 20 Maturité professionnelle
 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 29 juin 2016.
-Art. 21 Formation complémentaire à un titre de l'enseignement secondaire II
-1 Sont admissibles en formation complémentaire à un titre de l'enseignement secondaire II les élèves en possession d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
+Art. 21 Formation complémentaire à un titre du degré secondaire II (1)
+1 Sont admissibles en formation complémentaire à un titre du degré secondaire II (1) les élèves en possession d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
 2 Un test d'entrée est organisé dans le cas où le nombre de candidatures dépasse celui des places disponibles, la priorité étant donnée aux porteurs d'une maturité gymnasiale.
 
 Chapitre II Stages, évaluation du travail et promotion
@@ -180,10 +181,10 @@ Art. 25 Condition de promotion en formation professionnelle initiale
 Voie duale
 
 1 Un élève de la voie duale est promu lorsqu'il remplit les conditions suivantes :
+
 a) une moyenne générale égale ou supérieure à 4,0;
 b) une moyenne de théorie égale ou supérieure à 4,0;
 c) aucun regroupement des branches inférieur à 4,0;
-
 d) au maximum une note inférieure à 3,0.
 Voie plein temps
 
@@ -229,8 +230,8 @@ L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a
 limite des places disponibles et pour autant qu'il ait adopté un comportement adéquat durant sa formation.
 Art. 32 Maturité professionnelle
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité professionnelle, du 29 juin 2016.
-Art. 33 Attestation de formation complémentaire à un titre de l'enseignement secondaire II
-L'attestation de formation complémentaire à un titre de l'enseignement secondaire II est délivrée aux conditions suivantes :
+Art. 33 Attestation de formation complémentaire à un titre du degré secondaire II (1)
+L'attestation de formation complémentaire à un titre du degré secondaire II (1) est délivrée aux conditions suivantes :
 a) la moyenne générale est de 4,0 au minimum;
 b) aucune note ne doit être inférieure à 2,5;
 c) le stage en entreprise doit être réussi.
@@ -268,9 +269,9 @@ Art. 40 Evaluation et calcul des moyennes
 Art. 41 Note de comportement
 La note de comportement est remise semestriellement et prend en compte les arrivées tardives et les sanctions.
 Art. 42 Examens récapitulatifs
+
 1 Les examens récapitulatifs ont lieu à la fin de chaque année de formation et portent sur des branches déterminées selon les filières.
 2 Ils comptent pour un tiers de la moyenne annuelle de la branche évaluée.
-
 Art. 43 Conditions de promotion en 2 e année
 1 Est promu en 2 e année l’élève qui obtient une moyenne annuelle de 4,0 au minimum pour chaque groupe.
 2 Les élèves terminant leur CFC durant la 1 re année doivent obtenir leur certification pour être promus en 2 e année.
@@ -351,24 +352,31 @@ Art. 58 Mention
 3 Seules ces mentions peuvent être décernées. Elles sont portées systématiquement sur le diplôme.
 
 Titre IV Disposition finales et transitoires
-
 Art. 59 Règlement de l'enseignement secondaire II et tertiaire B
 Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire pour toute problématique non traitée par le présent règlement.
 Art. 60 Entrée en vigueur
 Le présent règlement entre en vigueur le 29 août 2016.
 
 RSG
-
-Intitulé
-
 C 1 10.52
 
+Intitulé
 R du centre de formation professionnelle technique
 
-Modification : néant
-
-Date d'adoption
-29.06.2016
+Date
+d'adoption
 
 Entrée en vigueur
+
+29.06.2016
+
 29.08.2016
+
+28.06.2017
+
+28.08.2017
+
+Modifications :
+1. n.t. : Remplacement de « titre de l'enseignement secondaire II » par « titre du degré secondaire II » : 7 (note), 7/1, 9/f, titre II, 21 (note), 21/1, 33 (note), 33
+phr. 1;
+n.t. : 17/3
