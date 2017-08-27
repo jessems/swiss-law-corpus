@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.51"
 title: "Règlement du centre de formation professionnelle construction"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/180420/fr"
+version: "2017-08-28"
+source: "https://www.lexfind.ch/tolv/180421/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32011"
 format: "pdf"
 ---
@@ -69,9 +69,9 @@ certificat fédéral de capacité.
 des cours préparatoires à un examen professionnel conduisant à un brevet ou une maîtrise.
 3 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les associations professionnelles à l'organisation de cours de formation continue
 à des fins professionnelles.
-Art. 7 Formation complémentaire à un titre de l'enseignement secondaire II
+Art. 7 Formation complémentaire à un titre du degré secondaire II (1)
 1 Conformément à l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant l'admission aux études dans les hautes écoles spécialisées, du 2
-septembre 2005, le centre organise des formations complémentaires à un titre de l'enseignement secondaire II.
+septembre 2005, le centre organise des formations complémentaires à un titre du degré secondaire II (1).
 2 Ces formations offrent une année de pratique professionnelle en école pour les personnes au bénéfice d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent qui
 souhaitent être admises dans une des filières techniques de la Haute école spécialisée de Suisse occidentale.
 Art. 8 Ecole supérieure
@@ -82,7 +82,7 @@ a) attestation fédérale de formation professionnelle;
 b) certificat fédéral de capacité;
 c) certificat de maturité professionnelle;
 d) diplôme d'école supérieure technique dans l’orientation technique du bois;
-e) attestation cantonale de formation complémentaire à un titre de l'enseignement secondaire II.
+e) attestation cantonale de formation complémentaire à un titre du degré secondaire II (1).
 
 Chapitre III Organisation
 Art. 10 Organisation
@@ -97,8 +97,8 @@ f) planification et conception.
 Chapitre IV Coordination interne et liens avec l'extérieur
 Art. 11 Coordination interne
 La direction accomplit son mandat en liaison avec les différents organes de participation du corps enseignant. Il s'agit notamment :
-a) de la conférence générale des maîtres;
 
+a) de la conférence générale des maîtres;
 b) des conseils de classe ou de groupe;
 c) des groupes d'études de disciplines;
 d) des conférences partielles par filières de formation;
@@ -123,7 +123,7 @@ Art. 13 Commission de formation professionnelle
 centre et de membres du corps enseignant.
 
 Titre II Formation professionnelle initiale, maturité professionnelle et formation complémentaire à un titre
-de l'enseignement secondaire II
+du degré secondaire II(1)
 Chapitre I Admission
 Art. 14 Formation professionnelle initiale en voie duale
 Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation professionnelle et continue, d'une profession apparentée au pôle
@@ -132,7 +132,8 @@ Art. 15 Formation professionnelle initiale en voie plein temps
 1 Sont admissibles en 1 re année de la formation, en école à plein temps, les élèves issus de 11 e année du cycle d’orientation.
 2 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les dispositions internes publiées chaque année par la direction générale de
 l’enseignement secondaire II.
-3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par l’article 22 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin
+2016.(1)
 4 Un test d'aptitude, voire un test d'entrée, est organisé. Dans le cas où le nombre de candidatures dépasse celui des places disponibles, le test se déroule sous la forme d'un
 concours.
 5 La décision d'admission est rendue par la direction de l'école.
@@ -150,8 +151,8 @@ Dans la mesure des places disponibles dans ses ateliers, l'école peut accepter,
 continue, souhaitant recevoir une information en prévision de leur orientation professionnelle.
 Art. 18 Maturité professionnelle
 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 29 juin 2016.
-Art. 19 Formation complémentaire à un titre de l'enseignement secondaire II
-1 Est admise en formation complémentaire à un titre de l'enseignement secondaire II toute personne en possession d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
+Art. 19 Formation complémentaire à un titre du degré secondaire II (1)
+1 Est admise en formation complémentaire à un titre du degré secondaire II (1) toute personne en possession d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
 2 Les admissions se font sur dossier.
 
 Chapitre II Stages, évaluation du travail et promotion
@@ -184,9 +185,9 @@ Un certificat annuel est décerné aux conditions suivantes :
 a) moyenne des branches théoriques : 5,0 au minimum;
 b) moyenne de pratique : 5,0 au minimum pour la filière plein temps;
 c) pas de moyenne de branches inférieure à 4,0;
+
 d) note annuelle de comportement de 4,5 au minimum.
 Art. 25 Résiliation du contrat d'apprentissage
-
 1 Lorsque la personne en formation ne fait pas preuve des aptitudes physiques et intellectuelles indispensables à l'exercice de la profession, la direction du centre peut résilier le contrat
 en avertissant immédiatement l'office pour l'orientation, la formation professionnelle et continue.
 2 Toute résiliation pour inaptitude doit reposer sur une évaluation régulière des notes et/ou des rapports circonstanciés du centre. Cette résiliation entraîne l'exclusion de la formation
@@ -217,8 +218,8 @@ L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a
 limite des places disponibles et pour autant qu'il ait adopté un comportement adéquat durant sa formation.
 Art. 30 Maturité professionnelle
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité professionnelle, du 29 juin 2016.
-Art. 31 Attestation de formation complémentaire à un titre de l'enseignement secondaire II
-L'attestation de formation complémentaire à un titre de l'enseignement secondaire II est délivrée aux conditions suivantes :
+Art. 31 Attestation de formation complémentaire à un titre du degré secondaire II (1)
+L'attestation de formation complémentaire à un titre du degré secondaire II (1) est délivrée aux conditions suivantes :
 a) la moyenne générale est de 4,0 au minimum;
 b) aucune note ne doit être inférieure à 2,5;
 c) le stage en entreprise doit être réussi.
@@ -268,9 +269,9 @@ Est promu en 2 e année l’étudiant qui obtient :
 a) une moyenne générale annuelle de 4,0 au minimum;
 b) aucune moyenne annuelle de branche inférieure à 3,0;
 c) aucune moyenne annuelle de branches professionnelles principales inférieure à 4,0.
+
 Art. 43 Mention
 Au passage en 2 e année, l’étudiant obtient une mention du centre aux conditions suivantes :
-
 a) la moyenne générale annuelle est au minimum de 5,0;
 b) la moyenne annuelle de comportement est au minimum de 5,0.
 
@@ -352,10 +353,21 @@ C 1 10.51
 
 R du centre de formation professionnelle construction
 
-Modification : néant
+Date
+d'adoption
 
-Date d'adoption
+Entrée en
+vigueur
+
 29.06.2016
 
-Entrée en vigueur
 29.08.2016
+
+28.06.2017
+
+28.08.2017
+
+Modifications :
+1. n.t. : Remplacement de « titre de l'enseignement secondaire II » par « titre du degré secondaire II » : 7 (note), 7/1, 9/e, titre II, 19 (note), 19/1, 31 (note), 31
+phr. 1;
+n.t. : 15/3
