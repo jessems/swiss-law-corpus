@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à l’école de culture générale"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/175255/fr"
+version: "2017-08-28"
+source: "https://www.lexfind.ch/tolv/175257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
@@ -32,7 +32,8 @@ d’obtention des certificats.
 2 La formation à l’école de culture générale prépare aux filières d'études du degré tertiaire B.
 3 L’école de culture générale est une école du degré secondaire II qui :
 a) dispense une formation générale approfondie;
-b) offre des disciplines en relation avec les domaines professionnels suivants : arts et design, communication et information, musique, pédagogie, santé et travail social;
+b) offre des disciplines en relation avec les domaines professionnels suivants : arts et design, communication et information, musique, pédagogie, santé, théâtre et travail
+social;(1)
 c) accompagne l'élève dans l'élaboration d'un projet professionnel.
 4 Les écoles de culture générale délivrent un certificat d'école de culture générale donnant accès à certaines filières d’études du degré tertiaire B ainsi qu’un certificat de maturité
 spécialisée donnant accès à certains domaines et filières des hautes écoles spécialisées et des hautes écoles pédagogiques.
@@ -65,10 +66,11 @@ professionnels des élèves, de leurs aptitudes et de leurs goûts.
 3 Les formations proposées à l’école de culture générale se rapportent aux domaines professionnels ou aux filières d’études suivants :
 a) arts et design;
 b) communication et information;
-c) musique;
+c) arts-musique; (1)
 d) pédagogie;
 e) santé;
-f) travail social.
+f) arts-théâtre; (1)
+g) travail social.(1)
 Art. 6 Stage pratique intra-certificat
 Un stage pratique extrascolaire de 2 semaines au minimum, placé sous la responsabilité d'un professionnel qualifié et validé par l'école, est obligatoire pendant la formation menant au
 certificat de l'école de culture générale.
@@ -89,38 +91,40 @@ a) non promus de section littéraire et scientifique;
 b) non promus de section langues vivantes et communication et qui obtiennent une moyenne des disciplines principales égale ou supérieure à 3,5;
 c) promus de section communication et technologie.
 2 Les élèves non francophones n'ont pas accès à l'année préparatoire.
-Art. 10 Admission en 1 re année des élèves provenant de 11 e année du cycle d'orientation
-Sont admis en 1 re année les élèves issus de 11 e année du cycle d'orientation :
+Art. 10 Admission en 12 e année des élèves provenant de 11 e année du cycle d'orientation (1)
+Sont admis en 12 e année les élèves issus de 11 e année du cycle d'orientation : (1)
 a) promus de section littéraire et scientifique;
 b) non promus de section littéraire et scientifique avec un total en français, mathématiques et allemand ou anglais supérieur ou égal à 9,0;
 c) promus de section langues vivantes et communication;
-d) promus de section communication et technologie avec une moyenne des disciplines principales égale ou supérieure à 4,5.
-Art. 11 Admission dans les classes de 1 re année pour les élèves qui ne sont pas issus d’une école publique suisse
 
-1 Les élèves qui ne sont pas issus d'une école publique suisse sont soumis à des examens d'admission de français, d’allemand, d’anglais et de mathématiques.
-2 Les élèves issus des écoles privées genevoises membres de l'Association genevoise des écoles privées sont dispensés des examens d'admission, s'ils sont promus dans l'école
-privée.
-3 Demeurent réservées les dispositions concernant les élèves non francophones.
-Art. 12 Admission dans les classes de 2 e et 3 e années
-1 Pour être admis dans les classes des 2 e et 3 e années d'un établissement de l'école de culture générale, les élèves qui n'y ont pas accompli l'année précédente doivent :
+d) promus de section communication et technologie avec une moyenne générale de 5,0, une moyenne des disciplines principales égale ou supérieure à 4,5, une moyenne
+insuffisante hormis les mathématiques et le français.(1)
+Art. 11(1) Autres cas d’admission dans les classes de 12 e année
+1 Les élèves qui ne sont pas issus d'une école publique suisse ou d'une école privée membre de l'Association genevoise des écoles privées appliquant l'accord HarmoS sont admis en
+12e année pour autant qu'ils réussissent au moins 3 examens parmi les disciplines suivantes : français, anglais, allemand et mathématiques.
+2 Demeurent réservées les dispositions concernant les élèves non francophones.
+Art. 12(1) Admission dans les classes de 13 e et 14 e années
+1 Pour être admis dans les classes de 13 e et 14e années d'un établissement de l'école de culture générale, les élèves qui n'y ont pas accompli l'année précédente doivent :
 a) satisfaire aux conditions de transfert prévues à l'article 33 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016;
 b) être promus d'une école de même type, reconnue par la Conférence suisse des directeurs cantonaux de l'instruction publique.
-2 Peuvent être admis en 2 e année les élèves issus de 11 e année au cycle d'orientation promus de section littéraire et scientifique avec une moyenne générale et une moyenne de
+2 Peuvent être admis en 13 e année les élèves issus de 11 e année du cycle d'orientation promus de section littéraire et scientifique avec une moyenne générale et une moyenne de
 français et de mathématiques égale ou supérieure à 5,0, et :
-a) une moyenne en arts visuels égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle arts;
-b) une moyenne en allemand et en anglais égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle communication et information;
-c) une moyenne en physique égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle santé;
-d) une moyenne en géographie et en histoire égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle socio-éducative.
-3 Peuvent également être admis en 2 e année les élèves qui réussissent des examens d'admission en français, mathématiques et dans 2 des langues suivantes : allemand, italien ou
-anglais.
-4 Un élève ne peut pas entrer en classe terminale par le biais d'un examen d'admission.
+a) une moyenne en arts visuels égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle arts et design;
+b) une moyenne en musique égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle arts-musique;
+c) une pratique de théâtre d'au moins 1 an pour l'option spécifique préprofessionnelle arts-théâtre;
+d) une moyenne en allemand et en anglais égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle communication et information;
+e) une moyenne en physique égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle santé;
+f) une moyenne en géographie et en histoire égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle socio-éducative.
+3 Peuvent également être admis en 13 e année les élèves d'une autre provenance, qui réussissent 3 des 4 examens suivants : français, mathématiques et 2 des langues suivantes :
+allemand, italien ou anglais.
+4 Un élève ne peut pas entrer en classe terminale par le biais d’un examen d’admission.
 Art. 13 Admission d’élèves suisses de retour de l’étranger
 La direction générale de l'enseignement secondaire II, sur préavis de la conférence des directeurs de l’école de culture générale, peut accorder des dispenses pour les examens
 d’admission aux élèves suisses rentrés de l'étranger s'ils possèdent les connaissances suffisantes pour suivre l'enseignement.
 
 Chapitre III Essai
 Art. 14 Essai
-1 Un élève est soumis à un essai d'une durée d'un semestre lors d’une admission en 1 re et en 2 e années, lors d’une promotion par dérogation ou lors d’un redoublement.
+1 Un élève peut être soumis à un essai d'une durée d'un semestre lors d’une admission en 1 re et en 2 e années, lors d’une promotion par dérogation ou lors d’un redoublement. (1)
 2 La situation de l’élève au bénéfice d’un essai est examinée par la direction de l’établissement et les maîtres qui enseignent à cet élève à la fin de la période.
 3 En cas de non-promotion, la direction peut imposer une réorientation de l’élève.
 4 La période d'essai peut exceptionnellement être prolongée d'un semestre. En cas de non-promotion au terme de cette seconde période d'essai, l'élève ne peut pas prétendre à l'octroi
@@ -179,22 +183,22 @@ b) au maximum 2 notes inférieures à 4,0 parmi les disciplines décrites à l'a
 c) la somme des écarts à 4,0 des notes insuffisantes, parmi les notes de disciplines décrites à l'article 18 ne doit pas dépasser 1,5.
 3 Restent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 21 Disciplines communes d’enseignement en 2 e année
+
 1 Les disciplines fondamentales communes à toutes les options spécifiques préprofessionnelles en 2 e année sont les suivantes :
 a) français;
 b) mathématiques;
 c) langue seconde 1 : allemand ou italien ou anglais;
 d) langue seconde 2 : allemand, italien ou anglais;
-
 e) sport.
 2 L'élève choisit, de plus, une discipline à option en lien avec son domaine d'étude.
-Art. 22 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle arts
+Art. 22 Disciplines d’enseignement relatives aux options spécifiques préprofessionnelles arts et design, arts-musique et arts-théâtre (1)
 1 Les disciplines fondamentales supplémentaires sont les suivantes :
 a) sciences expérimentales 1 : chimie, physique, biologie ou science et environnement;
 b) sciences expérimentales 2 : chimie, physique, biologie ou science et environnement;
 c) histoire ou géographie;
 d) civisme et économie.
 2 Les disciplines spécifiques préprofessionnelles sont les suivantes :
-a) histoire de l'art;
+a) histoire de l'art, histoire de la musique ou histoire du théâtre; (1)
 b) atelier 1;
 c) atelier 2.
 Art. 23 Disciplines d’enseignement relatives à l’option spécifique préprofessionnelle communication et information
@@ -254,7 +258,8 @@ d) philosophie;
 e) sport;
 f) travail personnel;
 g) discipline à option en lien avec un domaine d'étude.
-Art. 30 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle arts comptant pour le certificat de l’école de culture générale
+Art. 30 Disciplines d'enseignement relatives aux options spécifiques préprofessionnelles arts et design, arts-musique et arts- théâtre comptant pour le certificat de l’école
+de culture générale (1)
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
 a) langue seconde 2 : allemand, italien ou anglais (note de 2 e );
 b) sciences humaines (note moyenne de 2 e );
@@ -262,19 +267,19 @@ c) sciences expérimentales (note moyenne de 2 e ).
 2 Les disciplines spécifiques dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
 a) atelier 1;
 b) atelier 2;
-c) histoire de l'art;
+c) histoire de l'art, histoire de la musique ou histoire du théâtre; (1)
 d) atelier interdisciplinaire;
 e) approfondissement artistique.
 Art. 31 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle communication et information comptant pour le certificat de l'école de culture générale
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les suivantes :
 a) sciences humaines (note moyenne de 2 e );
+
 b) sciences expérimentales (note moyenne de 2 e );
 c) arts (note de 2 e ).
 2 Les disciplines spécifiques dont les notes comptent pour le certificat de l'école de culture générale sont les suivantes :
 a) économie II (gestion et comptabilité);
 b) langue seconde 2 : allemand, italien ou anglais;
 c) atelier langue seconde 2 : allemand, italien ou anglais;
-
 d) système d'information II (multimédia);
 e) sociologie des médias.
 Art. 32 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle santé comptant pour le certificat de l’école de culture générale
@@ -299,18 +304,19 @@ c) économie politique;
 d) sociologie;
 e) psychologie.
 Art. 34 Disciplines faisant l’objet d’un examen final
-1 Le certificat de l'école de culture générale est obtenu dans l'une des options spécifiques préprofessionnelles suivantes : arts, communication et information, santé ou socio-éducative.
+1 Le certificat de l'école de culture générale est obtenu dans l'une des options spécifiques préprofessionnelles suivantes : arts et design, arts-musique, arts-théâtre, communication et
+information, santé ou socio-éducative.(1)
 2 Pour l’obtention du certificat de l’école de culture générale, des examens ont lieu dans les disciplines suivantes :
 a) français (écrit et oral);
 b) langue seconde 1 : allemand, italien ou anglais (écrit et oral);
 c) mathématiques (écrit);
 d) philosophie (oral).
 3 Des examens ont également lieu dans les disciplines suivantes :
-Option spécifique préprofessionnelle arts
+Options spécifiques préprofessionnelles arts et design, arts-musique et arts-théâtre (1)
 
 a) atelier 1 (pratique);
 b) atelier 2 (écrit ou oral);
-c) histoire de l’art (écrit).
+c) histoire de l’art, histoire de la musique ou histoire du théâtre (écrit). (1)
 Option spécifique préprofessionnelle communication et information
 
 a) langue seconde 2 (oral);
@@ -328,6 +334,10 @@ b) géographie ou histoire (écrit);
 c) psychologie (écrit).
 4 Les directives internes précisent les modalités des examens, en particulier en définissant leur date, leur nature, leur forme, leur durée et leur objet, ainsi que le rôle des jurés
 d’examens.
+Art. 34A(1) Fraude ou plagiat dans le cadre du travail personnel
+1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat entraîne l'annulation du travail personnel.
+2 La direction de l'établissement impose un nouveau travail personnel, qui doit être effectué selon le calendrier de la volée suivante. Après avoir rendu et soutenu le nouveau travail et
+en cas de réussite de la session d'examens, l'élève obtient le certificat au plus tôt au mois de juin de l'année suivante.
 Art. 35 Session d’examens
 1 La session d’examens finaux se déroule en fin d'année terminale.
 2 Certains examens peuvent être anticipés.
@@ -354,6 +364,7 @@ b) au maximum 3 notes insuffisantes;
 c) la somme des écarts à 4,0 des notes insuffisantes ne doit pas dépasser 2,0.
 2 L'obtention du certificat de l'école de culture générale est conditionnée à la réussite du certificat et à la validation formelle du stage pratique intra-certificat.
 3 Le certificat de l'école de culture générale est délivré avec mention si la moyenne générale est égale ou supérieure à 5,0.
+
 Art. 41 Attribution du certificat de l'école de culture générale
 1 Le directeur, sur proposition de la conférence des maîtres siégeant à huis clos, décide de l'attribution des certificats de l’école de culture générale.
 2 Participent à la conférence les maîtres qui ont attribué une note prise en compte pour l'obtention du certificat de l’école de culture générale.
@@ -364,12 +375,12 @@ Chapitre I Dispositions générales
 Art. 42 Principes
 Le département de l’instruction publique, de la culture et du sport délivre un certificat de maturité spécialisée dans les orientations suivantes :
 a) arts et design;
-
 b) communication et information;
 c) musique;
 d) pédagogie;
 e) santé;
-f) travail social.
+f) théâtre; (1)
+g) travail social.(1)
 Art. 43 But
 La maturité spécialisée atteste les connaissances, les savoir-faire et l’aptitude générale du titulaire à accéder à une formation professionnelle de degré tertiaire A dispensée dans une
 haute école spécialisée de son orientation ou une haute école pédagogique.
@@ -396,7 +407,8 @@ Maturité spécialisée communication et information
 (CECR) :
 a) en anglais pour l'informatique de gestion;
 b) en allemand, anglais ou italien pour l'information documentaire;
-c) en allemand et en anglais pour l'orientation tourisme.
+c) en allemand et en anglais pour l'orientation tourisme. La seconde certification peut être remplacée, pour l'une des langues, par l'obtention de la note de 4,0 à l'examen écrit et à
+l'examen oral de certificat. (1)
 Maturité spécialisée musique
 
 4 Pour être admis en maturité spécialisée musique, l’élève doit préalablement :
@@ -410,7 +422,7 @@ a) avoir atteint une moyenne annuelle égale ou supérieure à 4,0 dans chacune 
 – français,
 – mathématiques,
 – travail personnel,
-– en allemand et en anglais (lecture et expression) ou avoir attesté un niveau B1 certifié selon le cadre européen commun de référence (CECR);
+– allemand et anglais, ou avoir attesté un niveau B1 certifié selon le cadre européen commun de référence (CECR); (1)
 b) avoir validé un séjour linguistique dans un pays germanophone d'une durée d'au moins 6 semaines consécutives.
 Maturité spécialisée santé
 
@@ -418,13 +430,18 @@ Maturité spécialisée santé
 a) avoir accompli 6 semaines de stage dans le domaine de la santé ou du social, dont au moins 4 semaines dans le domaine des soins, réalisées après l'obtention du certificat de
 l'école de culture générale et validées par les écoles de culture générale;
 b) rédiger un rapport de stage évalué suffisant par la commission ad hoc des écoles de culture générale.
+Maturité spécialisée théâtre
+
+7 Pour être admis en maturité spécialisée théâtre, l’élève doit préalablement réussir l'épreuve d'admission composée de l'interprétation d'une scène théâtrale ou d'un monologue et d'un
+entretien portant sur l'expérience du théâtre et le projet de formation. Cette épreuve d'admission est organisée en collaboration avec la filière préprofessionnelle du Conservatoire de
+musique de Genève.(1)
 Maturité spécialisée travail social
 
-7 Pour être admis en maturité spécialisée travail social, l’élève doit préalablement :
+8 Pour être admis en maturité spécialisée travail social, l’élève doit préalablement :
 a) avoir accompli 8 semaines de stage dans le domaine du social au sens large réalisées après l'obtention du certificat de l'école de culture générale et validées par les écoles de
 culture générale;
 b) rédiger un rapport de stage évalué suffisant par la commission ad hoc des écoles de culture générale;
-c) avoir conclu un contrat de stage de 20 semaines au minimum avec une institution du domaine social.
+c) avoir conclu un contrat de stage de 20 semaines au minimum avec une institution du domaine social. (1)
 
 Chapitre III Organisation
 Art. 46 Stages et prestations complémentaires
@@ -469,14 +486,19 @@ consacrées à la réalisation du travail de maturité spécialisée santé, inc
 a) 14 semaines de bases théoriques et de préparation aux stages, dont 10 semaines de cours pratiques;
 b) 8 semaines de stage spécifique encadré de pratique professionnelle et d'approche du monde du travail dans des organisations et institutions socio-sanitaires;
 c) 6 semaines d'activité professionnelle dans le monde du travail.
+Maturité spécialisée théâtre
+
+6 Les prestations complémentaires comprennent :
+a) des cours théoriques et ateliers de pratique professionnelle, spécifiques à la pratique théâtrale, notamment les différents aspects de l’interprétation, dispensés par la filière
+préprofessionnelle du Conservatoire de musique de Genève, d’une durée de 15 heures au minimum;
+b) un stage intensif de 6 semaines dans le cadre de la filière préprofessionnelle. (1)
 Maturité spécialisée travail social
 
-6 Les prestations complémentaires comprennent des stages d'une durée totale de 32 semaines dont :
+7 Les prestations complémentaires comprennent des stages d'une durée totale de 32 semaines dont :
 a) 20 semaines de stage spécifique accompli dans le domaine social, placé sous la responsabilité de l'école de culture générale, encadré par l'école de culture générale et la
 Haute école de travail social;
-b) 12 semaines d'activité professionnelle dans le monde du travail.
+b) 12 semaines d'activité professionnelle dans le monde du travail. (1)
 Art. 47 Participation aux prestations complémentaires
-
 1 La participation aux prestations complémentaires est obligatoire.
 2 La direction de l'école de culture générale peut décider de ne pas valider les prestations complémentaires en cas d'absentéisme avéré.
 Art. 48 Travail de maturité spécialisée
@@ -484,12 +506,14 @@ Art. 48 Travail de maturité spécialisée
 2 Il est préparé de façon personnelle, dans le domaine des prestations complémentaires, et il comprend un document écrit et/ou une démonstration pratique et est défendu oralement.
 3 Les modalités de réalisation du travail de maturité spécialisée sont spécifiques à chaque orientation de maturité spécialisée et précisées dans les plaquettes annuelles de présentation
 de chacune des orientations de maturité spécialisée : arts et design, communication et information (information documentaire, informatique de gestion ou tourisme), musique,
-pédagogie, santé et travail social.
+pédagogie, santé, théâtre et travail social. (1)
 Art. 49 Fraude ou plagiat dans le cadre du travail de maturité spécialisée
 1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat est passible d'une sanction qui va de l'annulation du travail à l'exclusion de la filière de maturité spécialisée.
 2 En cas d'annulation de la première version du travail de maturité spécialisée, l'élève est tenu d'effectuer un nouveau travail qui doit être présenté selon le calendrier de la volée
 suivante.
 3 Une seconde fraude ou tentative de fraude, un second plagiat ou tentative de plagiat au travail de maturité entraîne l'échec définitif au titre de maturité spécialisée.
+Art. 49A(1) Non-reddition du travail de maturité spécialisée
+Un travail de maturité spécialisée non rendu dans les délais, quelle que soit l'orientation choisie, entraîne une pénalité qui oblige l'élève à utiliser son droit unique de remédiation.
 
 Chapitre IV Obtention du certificat de maturité spécialisée
 Art. 50 Validation des prestations complémentaires
@@ -511,45 +535,77 @@ Maturité spécialisée pédagogie
 Maturité spécialisée santé
 
 – la Haute école de santé de Genève;
+Maturité spécialisée théâtre
+
+– la filière préprofessionnelle du Conservatoire de musique de Genève;
 Maturité spécialisée travail social
 
-– l'institution de stage, en collaboration avec la Haute école de travail social.
-2 Les prestations complémentaires sont réussies, si l'élève remplit les conditions suivantes :
+– l'institution de stage, en collaboration avec la Haute école de travail social. (1)
+2 Les prestations complémentaires sont réussies si l'élève remplit les conditions suivantes :
+Maturité spécialisée arts et design
+
+– l’obtention des résultats suivants dans la passerelle arts et design :
+– moyenne générale égale ou supérieure à 4,0,
+– au maximum 2 disciplines insuffisantes,
+– somme des écarts à la moyenne des notes insuffisantes ne dépassant pas 2,0;
+Maturité spécialisée communication et information
+
+a) stage de 40 semaines et des cours de la Haute école de gestion pour la filière information documentaire validé;
+b) obtention des résultats suivants dans la passerelle de l'Ecole supérieure d'informatique de gestion pour la filière informatique de gestion :
+– moyenne générale égale ou supérieure à 4,0,
+– somme des écarts à la moyenne des notes insuffisantes ne dépassant pas 2,0,
+– aucune moyenne inférieure à 2,5,
+– note du projet final supérieure ou égale à 4,0;
+c) pour la filière tourisme :
+– stage de 24 semaines et cours de la Haute école de gestion et tourisme validés;
+– obtention de la certification B2 en allemand ou anglais.
 Maturité spécialisée musique
 
-a) la note du premier instrument doit être égale ou supérieure à 4,0;
-b) la moyenne du second instrument et des 2 cours théoriques doit être égale ou supérieure à 4,0;
+a) note du premier instrument égale ou supérieure à 4,0;
+b) moyenne du second instrument et des 2 cours théoriques égale ou supérieure à 4,0;
 Maturité spécialisée pédagogie
 
-a) la moyenne des notes des 5 disciplines d'examen visées à l'article 46, alinéa 4, et du travail de maturité spécialisée doit être égale ou supérieure à 4,0;
+a) moyenne des notes des 5 disciplines d'examen visées à l'article 46, alinéa 4, et du travail de maturité spécialisée égale ou supérieure à 4,0;
 b) au maximum 2 disciplines insuffisantes;
-c) et la somme des écarts à la moyenne ne dépasse pas 1,0;
+c) somme des écarts à la moyenne ne dépassant pas 1,0;
 Maturité spécialisée santé
 
-a) la moyenne finale des 4 unités de cours suivi durant les 14 semaines de bases théoriques et de préparation aux stages doit être égale ou supérieure à 4,0;
-b) l'évaluation du stage spécifique santé dans une institution socio-sanitaire doit être égale ou supérieure à 4,0;
-c) les 6 semaines de pratique professionnelle dans le monde du travail au sens large doivent être validées par la Haute école de santé.
+a) moyenne finale des 4 unités de cours suivi durant les 14 semaines de bases théoriques et de préparation aux stages égale ou supérieure à 4,0;
+b) évaluation du stage spécifique santé dans une institution socio-sanitaire égale ou supérieure à 4,0;
+c) validation des 6 semaines de pratique professionnelle dans le monde du travail au sens large par la Haute école de santé;
+Maturité spécialisée théâtre
+
+a) réussite de l'examen final de maturité dans la filière préprofessionnelle du Conservatoire de musique de Genève;
+b) validation du stage;
+Maturité spécialisée travail social
+
+a) validation du stage de 40 semaines;
+b) validation des cours de méthodologie. (1)
 Art. 51 Le travail de maturité spécialisée
 1 Le travail de maturité spécialisée est évalué par l'école de culture générale, en collaboration avec la haute école correspondante.
+
 2 Un référent de la haute école du domaine d'orientation de la maturité spécialisée est membre du jury d'évaluation du travail de maturité spécialisée.
 3 Pour l'évaluation du travail de maturité spécialisée arts et design, le jury comprend en plus un représentant de la passerelle du centre de formation professionnelle arts.
 4 Pour l'évaluation du travail de maturité spécialisée communication et information, orientation informatique de gestion, le jury comprend de plus un représentant de l’école supérieure
 d’informatique de gestion;
 5 Pour l'évaluation du travail de maturité spécialisée pédagogie, le jury comprend en principe un juré d'une haute école pédagogique, cas échéant, un enseignant d'une autre filière de
 l'enseignement secondaire II.
-6 Un travail de maturité spécialisée non rendu dans les délais, quelle que soit l'orientation choisie, entraîne une pénalité qui oblige l'élève à utiliser son droit unique de remédiation.
+6 Pour l'évaluation du travail de maturité spécialisée théâtre, le jury comprend en plus un représentant de la filière préprofessionnelle du Conservatoire de musique de Genève. (1)
 Art. 52 Obtention du titre
 La maturité spécialisée est réussie si les prestations complémentaires définies à l'article 46 ont été validées et si le travail de maturité spécialisée, exécuté et rendu dans les délais, a
 obtenu au moins la mention « suffisant » ou la note de 4,0.
-Art. 53 Non-validation des prestations complémentaires et échec au travail de maturité spécialisée
+Art. 53(2) Non-validation des prestations complémentaires et échec au travail de maturité spécialisée
 L’élève qui n’obtient pas la validation des prestations complémentaires définies à l'article 46 peut se présenter à une remédiation selon les conditions et les modalités définies dans les
-directives internes.
+règlements ad hoc propres à chaque filière ou dans les directives internes.
 Art. 54 Interruption de l'année
 Sauf justes motifs validés par la direction de l'école, l'élève est exclu de la formation en cas d'interruption de l'année de maturité spécialisée.
 Art. 55 Echec au travail de maturité spécialisée
-1 L’élève qui n’obtient pas au moins la mention « suffisant » ou la note de 4,0 à son travail de maturité spécialisée a la possibilité dans un délai de 2 semaines à compter de la
-notification de le compléter avant de le soutenir à nouveau par oral. Dans ce cas, la meilleure mention possible est « suffisant ».
-2 En maturité spécialisée pédagogie, l'élève qui n'obtient pas au moins la mention « suffisant » ne peut pas se présenter à l'examen de maturité.
+1 L’élève qui n’obtient pas au moins la mention « suffisant » ou la note de 4,0 à la partie écrite de son travail de maturité spécialisée a la possibilité dans un délai de 2 semaines à
+compter de la notification de le compléter avant de le soutenir oralement. Dans ce cas, la meilleure mention possible pour la partie écrite est « suffisant ».(1)
+2 Dans les maturités spécialisées communication et information, pédagogie, santé, théâtre et travail social, la remédiation ne peut porter que sur la partie écrite du travail de maturité
+spécialisée. Dans les maturités spécialisées arts et design et musique, la remédiation peut porter sur la partie écrite et/ou la partie orale. En cas de remédiation, la meilleure mention
+possible pour la ou les parties remédiées est « suffisant ».(1)
+3 En maturité spécialisée pédagogie, l'élève qui n'obtient pas au moins la mention « suffisant » ne peut pas se présenter à l'examen de maturité. (1)
 Art. 56 Echec au titre
 En cas d’échec aux prestations complémentaires et/ou au travail de maturité spécialisée, l’élève est exclu de la filière maturité spécialisée et ne peut pas se réinscrire une deuxième
 fois.
@@ -582,10 +638,22 @@ C 1 10.70
 
 R relatif à l'école de culture générale
 
-Modification : néant
+Date
+d'adoption
 
-Date d'adoption
+Entrée en
+vigueur
+
 29.06.2016
 
-Entrée en vigueur
 29.08.2016
+
+1. n. : (d. : 5/3f >> 5/3g) 5/3f, 34A, ( d. : 42/f >> 42/g) 42/f, ( d. : 45/7 >> 45/8) 45/7, ( d. : 46/6 >> 46/7) 46/6, 49A, ( d. : 55/2 >> 55/3) 55/2;
+28.06.2017
+n.t. : 1/3b, 5/3c, 10 (note), 10 phr. 1, 10/d, 11, 12, 14/1, 22 (note), 22/2a, 30 (note), 30/2c, 34/1, 34/3 (1 re sous-note), 34/3c de la 1 re sous-note, 45/3c, 45/5a, 48/3,
+
+28.08.2017
+
+Modifications :
+
+50/1, 50/2, 51/6, 55/1
