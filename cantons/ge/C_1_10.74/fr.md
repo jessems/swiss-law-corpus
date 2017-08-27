@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.74"
 title: "Règlement relatif à la maturité professionnelle"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/176905/fr"
+version: "2017-08-28"
+source: "https://www.lexfind.ch/tolv/176906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31551"
 format: "pdf"
 ---
@@ -93,12 +93,13 @@ Art. 10 Admission en maturité professionnelle pendant la formation professionne
 a) promus de section littéraire et scientifique;
 b) promus de section langues vivantes et communication avec une moyenne des branches principales égale ou supérieure à 4,5, une moyenne générale égale ou supérieure à
 5,0 et une seule moyenne insuffisante à l'exception des mathématiques et du français.
-2 Les conditions et modalités d'admission en filière maturité professionnelle sont régies pour les élèves provenant des écoles privées genevoises par l'article 22 du règlement de
-l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
-3 Les conditions et modalités d'admission en filière maturité professionnelle pour les élèves provenant d'un autre canton sont régies selon les règles d'admission prévalant dans le
-canton de provenance de l'élève et selon les accords intercantonaux.
-4 L’élève d’une autre provenance est soumis à des examens en français, en allemand ou en italien, en anglais et en mathématiques.
+2 Les conditions et modalités d'admission en filière maturité professionnelle pour les élèves provenant d'un autre canton sont régies selon les règles d'admission prévalant dans le
+canton de provenance de l'élève et selon les accords intercantonaux.(1)
+3 Les élèves qui ne sont pas issus d'une école publique suisse ou d'une école privée membre de l'Association genevoise des écoles privées appliquant l'accord HarmoS peuvent être
+admis sous réserve de la réussite de 3 des 4 examens suivants : français, allemand, anglais et mathématiques.(1)
 
+4 L'inscription aux examens d'admission en maturité professionnelle pendant la formation professionnelle initiale, hors apprentissage d'employé de commerce, est conditionnée par la
+réussite préalable d'un concours d'admission organisé par le centre de formation professionnelle concerné. (1)
 Art. 11 Admission en filière maturité professionnelle après la formation professionnelle initiale en école
 1 L’admission en maturité professionnelle après la formation professionnelle initiale en école est subordonnée à l’obtention du certificat fédéral de capacité et aux niveaux de
 compétences exigés en fin de 11e année du cycle d'orientation, niveau littéraire et scientifique, en français, en allemand ou en italien, en anglais, en mathématiques et, pour la filière
@@ -107,8 +108,8 @@ certificat fédéral de capacité de gestionnaire de commerce de détail avec 4,
 2 Le cas échéant, la réussite d’examens d'admission dans les différentes disciplines citées à l'alinéa 1 tient lieu d'équivalence au niveau de compétences exigées à l'admission.
 3 Certains acquis peuvent être reconnus selon les normes établies par le département en vue d'une dispense de tout ou partie des examens d'admission.
 Art. 12 Admission en cours de formation en filière maturité professionnelle pendant la formation professionnelle initiale
-1 L'admission en cours de formation en filière maturité professionnelle pendant la formation professionnelle initiale est possible sur la base d’examens d’admission ou par prise en
-compte des acquis aux conditions définies dans les dispositions internes relatives aux transferts publiées chaque année par la direction générale de l’enseignement secondaire II.
+1 L'admission en cours de formation en filière maturité professionnelle pendant la formation professionnelle initiale est possible par prise en compte des acquis aux conditions définies
+dans les dispositions internes relatives aux transferts publiées chaque année par la direction générale de l’enseignement secondaire II. (1)
 2 Lorsque les connaissances dans une branche donnée sont attestées par un certificat ou par la direction générale de l'enseignement secondaire II, une dispense d'enseignement de la
 branche concernée peut être accordée sur demande.
 
@@ -189,10 +190,10 @@ d) la forme des examens finaux de la filière.
 a) le domaine, les modalités de réalisation et d'évaluation du travail interdisciplinaire centré sur un projet;
 b) les exigences de la maturité professionnelle multilingue;
 c) les prescriptions relatives aux examens finaux de maturité professionnelle.
+
 Art. 18 Appréciation du travail
 1 L'élève reçoit à la fin de chaque semestre un bulletin de notes où les prestations dans chacune des branches enseignées font l'objet d'une appréciation chiffrée en notes entières ou
 en demi-notes.
-
 2 La meilleure note est 6,0 la plus mauvaise est 1,0. Les notes inférieures à 4,0 sanctionnent des prestations insuffisantes. Les notes semestrielles, d'examens et de branches sont
 indiquées en notes entières ou en demi-notes. Seule la note globale est indiquée à la décimale.
 3 L'appréciation du travail interdisciplinaire constitue une note distincte de maturité professionnelle qui se compose à parts égales de la note du travail interdisciplinaire centré sur un
@@ -279,10 +280,10 @@ selon l’article 24.
 
 Section 2 Examen de maturité professionnelle
 Art. 26 Objet de l'examen final
+
 1 Font l'objet de l'examen final :
 a) les 4 branches du domaine fondamental;
 b) les 2 branches du domaine spécifique.
-
 2 Le département peut dispenser un candidat, justifiant d'un certain niveau, de se présenter aux examens finaux dans une branche. La mention « acquis » est inscrite sur le certificat de
 maturité professionnelle.
 Art. 27 Examens écrits de maturité professionnelle
@@ -373,10 +374,17 @@ C 1 10.74
 
 R relatif à la maturité professionnelle
 
-Modification : néant
-
 Date d'adoption
-29.06.2016
 
 Entrée en vigueur
+
+29.06.2016
+
 29.08.2016
+
+26.07.2017
+
+28.08.2017
+
+Modifications :
+1. n.t. : 10/2, 10/3, 10/4, 12/1
