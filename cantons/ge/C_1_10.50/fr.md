@@ -1,547 +1,994 @@
 ---
 jurisdiction: "GE"
 number: "C 1 10.50"
-title: "Règlement du centre de formation professionnelle santé-social"
+title: "Règlement du centre de formation professionnelle santé et social"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/171466/fr"
+version: "2017-08-28"
+source: "https://www.lexfind.ch/tolv/201175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
 
-Règlement du centre de formation
-professionnelle santé-social(16)
-(RCEFOPS)
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+
+Texte en vigueur
+Refonte
+
+Règlement du centre de
+formation professionnelle santé
+et social
+(RCFPS)
 
 C 1 10.50
 
-Tableau historique
-du 9 août 1989
-(Entrée en vigueur : 28 août 1989)
+du 28 juin 2017
+(Entrée en vigueur : 28 août 2017)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale) et son ordonnance du 19 novembre 2003; (16)
-vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février 1993; (12)
-vu l’accord intercantonal sur les écoles supérieures spécialisées (AESS), du 27 août 1998; (16)
-vu l’ordonnance de la Croix-Rouge suisse concernant la reconnaissance des diplômes cantonaux sanctionnant des formations de la santé publique en Suisse, du 20 mai 1999; (12)
-vu le règlement de la Croix-Rouge suisse concernant la reconnaissance des titres cantonaux, du 9 décembre 1998; (12)
-vu les prescriptions de la Croix-Rouge suisse pour les formations de hygiénistes dentaires, laborantines et laborantins médicaux, ambulancières et ambulanciers, aides-soignantes et
-aides-soignants; (16)
-vu la loi sur l’instruction publique, du 17 septembre 2015; (24)
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi cantonale sur la formation professionnelle); (18)
-vu la loi sur la santé, du 7 avril 2006; (17)
-vu la loi sur la formation continue des adultes, du 18 mai 2000; (16)
-vu l’ordonnance du 6 juin 2002 de la Conférence suisse des directrices et directeurs cantonaux des affaires sanitaires (CDS) sur les assistantes et assistants en soins et santé
-communautaire, (16)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance, du 19 novembre
+2003;
+vu l'ordonnance sur la maturité professionnelle fédérale, du 24 juin 2009;
+vu l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant les
+conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
+supérieures, du 11 mars 2005;
+vu l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant
+l’admission aux études dans les hautes écoles spécialisées, du 2 septembre 2005;
+vu l'ordonnance du Secrétariat d’Etat à la formation, à la recherche et à l’innovation concernant les conditions
+minimales relatives à la culture générale dans la formation professionnelle initiale, du 27 avril 2006;
+vu la loi sur l'instruction publique, du 17 septembre 2015;
+vu la loi sur la formation professionnelle, du 15 juin 2007;
+vu la loi sur la formation continue des adultes, du 18 mai 2000;
+vu le règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008;
+vu le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016;
+vu le règlement relatif à la maturité professionnelle, du 29 juin 2016,
 arrête :
 
-Titre I Dispositions générales
-Chapitre I Tâches et structure du centre
-Art. 1 (12) Tâches
-Formations professionnelles supérieures – niveau tertiaire
+Titre I
 
-1 Le centre de formation professionnelle santé-social (ci-après : centre) dispense en école supérieure au sens de la loi fédérale, la formation scientifique, clinique, technique et pratique
-nécessaire à l’exercice de certaines professions de la santé, ainsi que la formation scientifique psychopédagogique et pratique requise pour l’exercice de la profession d’éducatrice ou
-d’éducateur du jeune enfant. Ces formations comprennent des stages extérieurs à l'école. Elles peuvent, le cas échéant, être accomplies en cours d'emploi.(16)
-Formations professionnelles initiales – niveau secondaire II
+Dispositions générales
 
-2 En outre, le centre dispense dans le domaine santé-social :
-a) en école professionnelle au sens de la loi fédérale, la formation scolaire obligatoire en alternance avec la formation à la pratique professionnelle qui s’acquiert au sein d’une
-entreprise formatrice;
-b) en école de métiers au sens de la loi fédérale, la formation professionnelle initiale en école en alternance avec des stages en complément à la formation à la pratique
-professionnelle qui s’accomplissent au sein d’une entreprise ou d’une institution.(16)
-Formation continue
+Chapitre I
 
-3 Il organise des cours, stages et séminaires de formation continue, ou il en facilite l’organisation, notamment en collaboration avec les associations professionnelles concernées et
-l’office pour l’orientation, la formation professionnelle et continue(20).(16)
-4 Le centre peut dispenser des formations postdiplômes, notamment de spécialisation, sanctionnées par un certificat ou un diplôme. Dans ce cas, l’article 50 du présent règlement
-s’applique par analogie aux conditions générales du contrat de formation qui comprend notamment les conditions d’admission, d’évaluation et d’obtention du diplôme.
-Art. 2 (16) Structure du centre
+Tâches du centre
+
+Art. 1
+Définition
+1 Le centre de formation professionnelle santé et social (ci-après : centre) est un établissement de
+l'enseignement secondaire II au sens de l'article 84 de la loi sur l'instruction publique, du 17 septembre 2015.
+2 Il comprend :
+a) une école professionnelle au sens de l'article 21 de la loi fédérale sur la formation professionnelle, du 13
+décembre 2002, qui dispense aux personnes en formation en entreprise, dans le cadre de l'enseignement
+obligatoire, un enseignement professionnel et un enseignement de culture générale;
+b) une école de métiers au sens de l'article 16, alinéa 2, lettre a, de la loi fédérale sur la formation
+professionnelle, du 13 décembre 2002, qui dispense aux personnes en formation en école à plein temps,
+une formation à la pratique professionnelle et une formation scolaire permettant l'exercice de leur
+profession;
+c) une école supérieure au sens de l'article 29 de la loi fédérale sur la formation professionnelle, du 13
+décembre 2002, qui transmet à ses étudiants les qualifications indispensables à l’exercice d’une activité
+professionnelle complexe ou impliquant des responsabilités élevées.
+3 Le centre est rattaché au pôle de formation santé et social.
+Art. 2
+Terminologie
+1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
+indifféremment aux femmes et aux hommes.
+
+silgeneve, 1
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
+
+légal.
+Art. 3
+Assistance pédagogique et cours facultatifs
+1 Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui.
+2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
+
+Chapitre II
+
+Offre de formation et titres délivrés
+
+Art. 4
+Préparatoire
+Le centre peut ouvrir des classes préparatoires pour les élèves n'ayant pas atteint le niveau suffisant pour entrer
+en formation professionnelle initiale.
+Art. 5
+Formation professionnelle initiale
+Le centre dispense, en voie duale ou plein temps, l'enseignement professionnel obligatoire relatif aux
+professions apparentées au pôle santé et social dans le respect des ordonnances fédérales de formation.
+Art. 6
+Formation pour adultes
+1 Le centre organise, à la demande de l'office pour l'orientation, la formation professionnelle et continue, des
+cours pour adultes se préparant à l'obtention d'une attestation fédérale de formation ou d'un certificat fédéral
+de capacité.
+2 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
+associations professionnelles à l'organisation des cours professionnels ou des cours préparatoires à un examen
+professionnel conduisant à un brevet ou une maîtrise.
+3 En accord avec la direction générale de l'enseignement secondaire II, le centre peut collaborer avec les
+associations professionnelles à l'organisation de cours de formation professionnelle pour adultes.
+Art. 7
+Ecole supérieure
+Le centre propose des formations de niveau tertiaire B pour les métiers apparentés au pôle santé et social.
+Art. 8
+Titres délivrés
+Les formations dispensées au centre peuvent conduire à l'obtention des titres suivants :
+a) attestation fédérale de formation professionnelle;
+b) certificat fédéral de capacité;
+c) certificat de maturité professionnelle;
+d) diplôme ES;
+e) diplôme postgrade en cytologie.
+
+Chapitre III
+
+Organisation
+
+Art. 9
+Structure du centre
 Le centre est composé de :
-a) l’école d’aides familiales et familiaux;
-b) l'école en soins ambulanciers;
-c) l'école d'assistantes et assistants de médecin;
-d) l'école d'assistantes et assistants en soins et santé communautaire;
-e) l'école d'éducateurs et éducatrices du jeune enfant;
-f) l'école de gestionnaires en économie familiale;
-g) l'école d'hygiénistes dentaires;
-h) l'école de laborantines et laborantins médicaux;
-i) l'école de pédicures podologues;
-j) l'école professionnelle romande de cuisiniers en diététique.
-Art. 3 (16) Tâches propres aux écoles
-Ecole d'aides familiales et familiaux
+a) l'école d'assistants de médecin;
+b) l'école d'assistants socio-éducatifs;
+c) l'école d'assistants en soins et santé communautaire;
+d) les écoles du domaine dentaire;
+e) l'école des métiers du laboratoire;
+f) l'école supérieure d'éducateurs de l'enfance;
+g) l'école supérieure de podologues;
+h) l'école supérieure de soins ambulanciers;
+i) la filière romande de cuisiniers en diététique.
+Art. 10
+Responsable scientifique
+La formation peut être placée sous la surveillance d’un responsable scientifique, qui a pour mission de veiller à
+la qualité de la formation dispensée.
 
-1 L’école d’aides familiales et familiaux dispense la formation nécessaire à l’obtention du certificat fédéral de capacité d’aide familiale et d'aide familial, selon le règlement
-d’apprentissage :
-a) en 3 ans à plein temps;
-b) en 2 ans en emploi.
-Ecole de soins ambulanciers
+Chapitre IV
 
-2 L’école de soins ambulanciers dispense :
-a) en 3 ans, la formation nécessaire à l’obtention du diplôme d’ambulancière et d’ambulancier reconnu par la Croix-Rouge suisse sur mandat de la Conférence suisse des
-directrices et directeurs cantonaux des affaires sanitaires;
-b) une partie de la formation continue obligatoire nécessaire au maintien du droit de pratique d’ambulancière et d’ambulancier exerçant dans le canton de Genève.
-Ecole d’assistantes et assistants de médecin
+Coordination interne et liens avec l'extérieur
 
-3 L’école d’assistantes et assistants de médecin dispense en 2 ans et demi, la formation nécessaire à l’obtention du diplôme cantonal d’assistante et assistant de médecin et du
-certificat fédéral de capacité d’assistante médicale et assistant médical, conformément au règlement d’apprentissage et d’examen de fin d’apprentissage d’assistante et assistant
-médical, du 12 septembre 1994.
-Ecole d'assistantes et assistants en soins et santé communautaire
+Art. 11
+Coordination interne
+La coordination interne du centre est assumée par la direction du centre (ci-après : la direction) en collaboration,
+notamment, avec :
+silgeneve, 2
 
-4 L'école d'assistantes et assistants en soins et santé communautaire dispense :
-a) en 3 ans la formation nécessaire à l'obtention du certificat fédéral de capacité d'assistante ou d'assistant en soins et santé communautaire selon l’ordonnance de la Conférence
-suisse des directrices et directeurs cantonaux des affaires sanitaires;
-b) la formation d'aide soignante et d'aide soignant reconnue par la Croix-Rouge Suisse sur mandat de la Conférence suisse des directrices et directeurs cantonaux des affaires
-sanitaires.
-Ecole d'éducateurs et éducatrices du jeune enfant
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+a) les directeurs d'école;
+b) les doyens;
+c) les maîtres principaux;
+d) les maîtres de classe;
+e) les conseils de classe qui arrêtent notamment les résultats relatifs à la promotion et à l'obtention du diplôme
+ou du certificat;
+f) les conférences partielles, par domaine(s), par profession(s) ou par discipline(s);
+g) les commissions d'études mandatées par la direction;
+h) des groupes d'études de disciplines.
+Art. 12
+Liens avec l'extérieur
+Le centre assure la coordination externe en collaboration avec :
+a) la conférence des directeurs des centres de formation professionnelle;
+b) la direction générale de l'enseignement secondaire II;
+c) l'office pour l'orientation, la formation professionnelle et continue;
+d) les hautes écoles spécialisées;
+e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
+f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
+g) la Conférence suisse des directeurs d'écoles professionnelles;
+h) la Conférence romande des écoles supérieures;
+i) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
+j) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
+k) l'Institut universitaire de formation des enseignants;
+l) l'Institut fédéral des hautes études en formation professionnelle.
+Art. 13
+Commission de formation professionnelle
+1 Le centre participe à la commission de formation professionnelle santé et social, régie par le règlement
+d'application de la loi sur la formation professionnelle, du 17 mars 2008.
+2 Cette commission est composée, en plus du représentant de l'office pour l'orientation, la formation
+professionnelle et continue, d'un nombre égal de représentants de la direction et de membres du corps
+enseignant.
 
-5 L’école d’éducatrices et d’éducateurs du jeune enfant dispense la formation nécessaire à l’obtention du diplôme cantonal d’éducatrice et d’éducateur du jeune enfant :
-a) en 3 ans à plein temps;
-b) en 3 ans en emploi. Cette formation est destinée à des personnes âgées d'au moins 24 ans révolus et disposant d’un emploi fixe d’auxiliaire en principe d’au minimum 18 à 20
-heures par semaine dans une institution de la petite enfance.
-Ecole de gestionnaires en économie familiale
+Chapitre V
 
-6 L’école de gestionnaires en économie familiale dispense, sous forme modulaire, la formation complémentaire nécessaire à l’obtention du certificat fédéral de capacité selon les
-modalités prévues aux articles 17, alinéa 5, 33 et 34 de la loi fédérale ainsi que des articles 30 et 31 de son ordonnance.
-Ecole d'hygiénistes dentaires
+Dispositions générales relatives aux élèves
 
-7 L’école d’hygiénistes dentaires dispense :
-a) en 3 ans, la formation nécessaire à l’obtention du diplôme intercantonal d’hygiéniste dentaire reconnu par la Croix-Rouge suisse sur mandat de la Conférence suisse des
-directrices et directeurs cantonaux des affaires sanitaires;
-b) l’enseignement professionnel aux apprenties et apprentis assistante et assistant dentaire, conformément au règlement fédéral d’apprentissage et d’examen de fin
-d’apprentissage, du 27 novembre 1997.
-Ecole de laborantines et laborantins médicaux
-
-8 L’école de laborantines et laborantins médicaux dispense :
-
-a) en 3 ans, la formation nécessaire à l’obtention du diplôme intercantonal de laborantine médicale et laborantin médical. Le diplôme est reconnu par la Croix-Rouge suisse sur
-mandat de la Conférence suisse des directrices et directeurs cantonaux des affaires sanitaires;
-b) dans le cadre de l’école suisse de cytologie qui lui est rattachée, en 12 mois, la formation postdiplôme nécessaire à l’obtention du diplôme cantonal de cytotechnicienne et
-cytotechnicien. Le diplôme est reconnu par la société suisse de cytologie.
-Ecole de pédicures-podologues
-
-9 L’école de pédicures-podologues dispense, en 3 ans, la formation nécessaire à l’obtention du diplôme cantonal de pédicure-podologue.
-Ecole professionnelle romande de cuisiniers en diététique
-
-10 L'école professionnelle romande de cuisiniers en diététique dispense en 1 an l’enseignement professionnel aux apprenties et apprentis cuisinière et cuisinier en diététique,
-conformément au règlement fédéral d’apprentissage et d’examen de fin d’apprentissage de cuisinière et cuisinier en diététique, du 5 décembre 1986. Cette école est rattachée
-directement à la direction du centre.
-
-Chapitre II Organes du centre
-Art. 4 Direction du centre
-1 La direction du centre est assumée par la directrice ou le directeur du centre (ci-après : le directeur du centre) avec la collaboration du conseil de direction qui regroupe l’ensemble
-des directrices ou directeurs d’écoles (ci-après : les directeurs d’écoles) et, le cas échéant, les responsables de filières.(13)
-2 Le conseil de direction, présidé par le directeur du centre, se réunit au moins 2 fois par mois.
-Art. 5 Tâches et attributions de la directrice ou du directeur du centre
-1 La directrice ou le directeur du centre assure la liaison entre le département et les écoles. (12)
-2 Il coordonne l'administration, la gestion et les activités des écoles, sous réserve des dispositions de l'article 7 du présent règlement. Il peut être chargé de la direction d'une ou de
-plusieurs écoles.(16)
-3 Il favorise, en collaboration avec les directions d’écoles, l’adéquation des prestations aux besoins avérés ainsi qu’aux exigences des pratiques professionnelles.
-4 Il engage les maîtresses et maîtres de formation professionnelle sur proposition des directions d’écoles. (12)
-5 Il établit les prévisions budgétaires du centre et il est responsable de la gestion des crédits communs alloués.
-6 Il est responsable de l’organisation des services communs du centre.
-7 Il représente le centre auprès des diverses instances publiques et privées.
-Art. 6 Conseil de direction
-Tâches et attributions
-
-1 Le conseil de direction examine les questions présentant un intérêt commun à l’ensemble des écoles ou à certaines d’entre elles et émet des propositions à ce sujet.
-2 Il préavise sur toutes les questions qui lui sont soumises par le directeur du centre.
-3 Il se prononce obligatoirement sur :
-a) le projet de budget annuel du centre;
-b) les contingents de candidats pouvant être admis en première année d’études;
-c) les programmes de développement pluriannuels;
-d) les règlements d’études des écoles. (13)
-Art. 7 (12) Direction des écoles
-Chaque école, à l'exception de l'école professionnelle romande de cuisiniers et cuisinières en diététique et sous réserve de l’article 5, alinéa 2, du présent règlement, est placée sous la
-responsabilité d’une directrice ou d’un directeur.(16)
-Art. 8 Tâches et attributions de la directrice ou du directeur d’école
-1 La directrice ou le directeur d’école est responsable de la gestion pédagogique et administrative de l’école qui lui est confiée : (12)
-a) il applique, le cas échéant, les règlements fédéraux et cantonaux, les règlements d’études ainsi que les directives des organismes reconnaissant les programmes
-d’enseignement dont il assume la responsabilité; il examine tous les cas particuliers;
-b) il propose à la directrice ou au directeur du centre l’engagement des maîtresses et maîtres de formation professionnelle; (12)
-c) il propose à la directrice ou au directeur du centre l’engagement des remplaçantes et remplaçants; (12)
-d) il engage les vacataires; (12)
-e) il est responsable, dans les écoles à plein temps, des épreuves d’admission, de l’élaboration des programmes d’enseignement, de l’organisation des stages, de
-l’enseignement prodigué dans les établissements de stages ainsi que des examens à la fin de chaque période d’études;
-f) il organise ou favorise l’organisation de la formation continue au sens de l’article 1, alinéas 3 et 4 dans les limites fixées par la loi sur la formation professionnelle; (12)
-g) il établit les prévisions budgétaires de l’école et il est responsable de la gestion des crédits alloués;
-h) il est responsable du secrétariat de son école;
-i) il représente son école auprès des diverses instances publiques et privées, sous réserve de l’article 5, alinéa 7.
-2 Dans le cas cité à l’article 5, alinéa 2, la directrice ou le directeur du centre peut déléguer tout ou partie des attributions énumérées à l’alinéa 1 du présent article à la responsable ou
-au responsable de filière.(12)
-Art. 9 (13) Responsable scientifique
-Dans chaque école à plein temps, la formation peut être placée sous la surveillance d’un responsable scientifique, membre du corps enseignant de la faculté de médecine pour les
-écoles de la santé, ou membre du corps enseignant de la faculté de psychologie et des sciences de l’éducation pour l’école d’éducatrices et d’éducateurs du jeune enfant. Il est désigné
-par la faculté dont il relève et choisi par celle-ci dans le secteur scientifique concerné.
-Art. 10 Tâches et attributions du responsable scientifique
-1 Le responsable scientifique veille à la qualité de la formation dispensée aux étudiants. (7)
-2 A cet effet, il participe :
-a) à l’élaboration du règlement d’études;
-b) à la définition du contenu des enseignements;
-c) au choix des lieux de stages;
-d) au contrôle des études;
-e) à l’application des règles de déontologie et des principes d’éthique professionnelle. (7)
-Art. 11(12) Commissions consultatives
-1 Les commissions consultatives des écoles sont composées de 7 à 15 membres selon les particularités de chaque école. Pour les écoles de métiers au sens de la loi fédérale, un
-représentant de l’office pour l’orientation, la formation professionnelle et continue (20) en fait obligatoirement partie. Pour les écoles de métiers, une commission d’apprentissage est
-composée conformément à l’article 143 de la loi cantonale sur la formation professionnelle. (16)
-2 La ou le responsable scientifique en fait partie.
-3 Les commissions peuvent comprendre 1 à 2 membres représentant le corps enseignant et 1 à 3 membres représentant les étudiantes et étudiants. Toutefois, le nombre des membres
-extérieurs à l’école doit être supérieur à la moitié du nombre total des membres.
-4 Les étudiantes et étudiants sont désignés pour la durée de leurs études.
-Art. 12 Organisation des commissions consultatives
-1 Chaque commission élit son président.
-2 Elle est convoquée par son président ou par le directeur de l’école au moins une fois par an.
-3 Elle peut également être réunie à la demande de 3 de ses membres.
-4 Son secrétariat est assuré par l’école.
-5 Le directeur d’école participe de droit aux séances, avec voix consultative.
-6 Le directeur du centre peut assister aux séances, avec voix consultative.
-Art. 13 Compétences des commissions consultatives
-1 Chaque commission consultative donne son avis sur les questions générales relatives notamment aux épreuves et à la procédure d’admission, au programme, au contenu et à
-l’organisation de l’enseignement théorique, clinique et pratique, ainsi qu’aux stages. Elle peut être consultée lors de l’engagement d’un maître enseignant une discipline professionnelle.
-2 Elle préavise le règlement d’études.
-
-3 Elle exerce le rôle de responsable scientifique dans les écoles où il n’en est point désigné.
-4 Elle exerce, le cas échéant, le rôle d’organe de surveillance imposé par l’organisme qui reconnaît le programme d’enseignement concerné. Ses attributions spécifiques sont alors
-précisées dans le règlement d’études de l’école.
-Art. 14(13)
-
-Chapitre III Corps enseignant
-Art. 15(19) Personnel enseignant
-1 Le personnel enseignant du centre est soumis au règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B, du 12 juin 2002. (26)
-2 Lorsque les membres du personnel enseignant exercent une activité clinique, ils sont en outre soumis au secret professionnel des médecins au sens de l'article 321 du code pénal
-suisse.
-Art. 16(12) Mission de la maîtresse ou du maître de formation professionnelle
-1 La maîtresse ou le maître de formation professionnelle est responsable de l’enseignement qui lui est confié.
-2 Il participe à l’établissement des programmes d’études dans son domaine d’enseignement.
-3 Ses cours doivent être conformes au programme d’études et aux règlements en vigueur; en outre, la maîtresse ou le maître de formation professionnelle est tenu d’observer les
-directives administratives et pédagogiques qu’il reçoit de la direction d’école ainsi que celles contenues dans son cahier des charges.
-Art. 17(12) Participation des maîtresses et maîtres de formation professionnelle
-1 Dans chaque école, les maîtresses et maîtres de formation professionnelle sont réunis régulièrement par la directrice ou le directeur. Ils sont renseignés sur la vie générale de l’école
-et donnent des avis sur les questions intéressant l’école dans son ensemble.
-2 Les autres enseignantes et enseignants sont associés à la vie de l’école de manière adéquate.
-Art. 17A(19) Conseil paritaire
-1 Un conseil paritaire est institué au niveau du centre. Il réunit, sous la présidence de la directrice ou du directeur, en nombre égal, les représentantes et représentants du conseil de
-direction et les représentantes et représentants des maîtresses et maîtres de formation professionnelle.
-2 Le conseil paritaire veille à l'échange d'une information de qualité entre les écoles. Il constitue l'organe permanent d'étude de toutes les questions que la direction et le corps
-enseignant du centre souhaitent aborder en commun.
-3 Il est en outre compétent pour :
-a) négocier les modifications du cahier des charges des membres du corps enseignant du centre, conformément à l'article 7 du règlement fixant le statut des membres du corps
-enseignant primaire, secondaire et tertiaire B, du 12 juin 2002;(26)
-b) examiner les questions relatives aux objectifs et aux modalités de la formation professionnelle initiale et continue du corps enseignant, dans la mesure où elles sont spécifiques
-au centre;
-c) élaborer l'accord définissant les modalités financières et d'organisation du perfectionnement professionnel, ainsi que la gestion de celui-ci, selon l'article 83 du règlement fixant
-le statut des membres du corps enseignant primaire, secondaire et tertiaire B, du 12 juin 2002.(26)
-
-Chapitre IV(12) Dispositions générales relatives aux étudiantes et étudiants
-Art. 18(12) Définition
-1 Par étudiante et étudiant, au sens du présent chapitre, on entend également apprentie et apprenti ou candidate et candidat.
-Participation
-
-2 Les étudiantes et étudiants sont régulièrement informés sur la vie de l’école. La possibilité leur est accordée d’exprimer leur avis. (16)
-3 Les étudiantes et étudiants des écoles à plein temps peuvent élire, par degré d’études, une représentante ou un représentant à la commission consultative de leur école, dans les
-limites de l’article 11 du présent règlement. (16)
-Droit d’être entendu
-
-4 Avant chaque décision affectant sensiblement sa situation, l’étudiante ou l’étudiant doit être entendu de façon appropriée. (16)
-Art. 19(13) Déontologie professionnelle
-1 Les étudiantes et les étudiants doivent adapter leur comportement aux principes déontologiques de la profession, notamment en ce qui concerne le respect de la personne du patient
-pour les écoles de la santé, et le respect de l’enfant pour l’école d’éducatrices et d’éducateurs du jeune enfant.
+Art. 14
+Déontologie professionnelle
+1 Les élèves doivent adapter leur comportement aux principes déontologiques de la profession, notamment en
+ce qui concerne le respect du patient, de la personne accompagnée, de l'enfant et de leur famille.
 Obligation de garder le secret
+2 Ils ne doivent ni révéler, ni utiliser des faits destinés à rester confidentiels. Ils sont tenus au secret professionnel
+et, le cas échéant, de fonction, conformément aux articles 320 et 321 du code pénal suisse, du 21 décembre
+1937.
+Art. 15
+Examens médicaux des élèves
+Les élèves doivent se conformer aux prescriptions relatives aux vaccinations et aux examens médicaux
+requises par la nature de leur formation ou aux exigences de leur employeur.
 
-2 Ils ne doivent ni révéler, ni utiliser des faits destinés à rester confidentiels. Ils sont tenus au secret professionnel, conformément aux articles 320 et 321 du code pénal suisse, du 21
-décembre 1937.
-Art. 20 Contrôle médical des étudiants
-1 Les étudiants doivent se soumettre aux contrôles médicaux organisés périodiquement à leur intention. (7)
-2 En outre, ils doivent se conformer aux prescriptions relatives aux vaccinations et aux examens médicaux requises par la nature de leur formation.
-Art. 21 Absence
-1 La présence régulière aux enseignements théoriques et pratiques ainsi qu’aux stages est obligatoire.
-2 Toute absence doit être annoncée immédiatement à la direction de l’école, et justifiée.
-3 Des absences non justifiées peuvent entraîner des sanctions disciplinaires.
-Art. 22(21) Comportement des élèves
-1 La direction et le corps enseignant des écoles du centre et la direction du centre attendent des élèves l'observation des lois, des règlements cantonaux, du règlement interne des
-écoles, la ponctualité et le respect d'autrui. Ils doivent pouvoir compter sur la collaboration des parents ou des représentants légaux des élèves mineurs.
-2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
-3 Les élèves qui enfreignent ces règles, soit intentionnellement, soit par négligence, commettent une faute disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d’une
-sanction disciplinaire proportionnées à la gravité de l'infraction, selon les articles 47 à 51 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.(25)
-4 Une agression contre un membre de la communauté scolaire ou une atteinte à ses biens, commise hors du périmètre de l'établissement scolaire et en dehors d'une activité organisée
-par ou placée sous la responsabilité de l'école ou du centre, peut également fonder une sanction disciplinaire.
-5 Les parents ou les représentants légaux des élèves mineurs sont informés des sanctions prises.
-Art. 23(25) Voies de recours
-1 Les voies de recours sont régies par les articles 39 et 40 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
-2 En matière de sanctions, les voies de recours sont régies par l'article 52 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
-Art. 24(21)
-Art. 24A(7) Fournitures et matériel scolaires
-Un émolument est perçu en contrepartie de la valeur des fournitures et du matériel scolaires mis à disposition des étudiants. Un dépôt de garantie peut être demandé pour les
-fournitures et le matériel scolaires appartenant à l’école, mis à disposition des étudiants.
+Titre II
 
-Titre II(16) Ecoles professionnelles supérieures
-Chapitre I Conditions d’admission
-Art. 25 Ouverture des inscriptions
-1 La direction du centre ouvre chaque année une inscription et fait connaître, pour chaque école de niveau tertiaire, le délai d'inscription et le contingent de candidates et candidats qui
-peut être admis en première année d’étude. Les contingents sont déterminés par les directions d’école en fonction des places d’études disponibles et, en particulier, de celles sur les
+Formation professionnelle initiale
 
-lieux de stages.(16)
-2 L’ouverture de l’inscription et l’effectif des contingents sont annoncés dans la Feuille d’avis officielle, en principe au mois de février pour des études commençant au début de l’année
-scolaire suivante.(13)
-Art. 26(12) Conditions
-1 Sous réserve des conditions énoncées aux alinéas 2 et 3, peut s’inscrire dans une école de la santé ou dans l’école d’éducatrices et d’éducateurs du jeune enfant : l’étudiante ou
-l’étudiant promu d’un établissement public genevois, après 12 degrés de scolarité réussis au minimum.
-2 Toutefois, l’inscription d’une étudiante ou d’un étudiant de 3 e année du collège ou de la dernière année de l’école de culture générale est enregistrée. Dans ce cas, le dernier bulletin
-scolaire est exigé. L’admission n’est cependant possible que si la candidate ou le candidat remplit les conditions fixées à l’alinéa 1 au terme de l’année scolaire en cours.
-3 Pour les écoles de professions de la santé, le certificat « option santé » est exigé des candidates et candidats provenant de l'école de culture générale. (16)
-4 Peut également s’inscrire une personne au bénéfice d’une autre formation jugée équivalente, le cas échéant après examens.
-5 Les candidates et candidats doivent, de plus, remplir les conditions suivantes :
+Chapitre I
+
+Admission
+
+Art. 16
+Préparatoire
+Dans la limite des places disponibles et sur dossier, sont admissibles en classe préparatoire les élèves issus
+de 11e année du cycle d'orientation mentionnés aux articles 81 et 82 de la loi sur l'instruction publique, du
+17 septembre 2015, ou d’une 12e année non validée qui, malgré un projet professionnel, n'ont pas trouvé de
+place d'apprentissage et n'ont pas été retenus en formation professionnelle initiale à plein temps.
+Art. 17
+Formation initiale en voie duale
+Toute personne en possession d’un contrat d’apprentissage, approuvé par l'office pour l'orientation, la formation
+professionnelle et continue, d'une profession apparentée au pôle santé et social et dont l'enseignement est
+dispensé au centre est admise à suivre l’enseignement professionnel conformément à la législation fédérale
+sur la formation professionnelle.
+silgeneve, 3
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+
+Art. 18
+Formation initiale en voie plein temps
+1 Sont admissibles en 1re année de la formation, en école à plein temps, les élèves issus de 11 e du cycle
+d’orientation.
+2 Selon les filières, l'entrée en formation peut être conditionnée à un âge minimal d'entrée en stage fixé par les
+milieux professionnels.
+3 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les
+dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
+4 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H
+du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
+5 Un test d'entrée est organisé. Dans le cas où le nombre de candidatures dépasse celui des places disponibles,
+le test se déroule sous la forme d'un concours.
+6 La procédure d'admission comporte notamment la rédaction d'une lettre de motivation, un test d'aptitude, un
+entretien, la remise d'un dossier médical attestant d'une condition physique et de santé compatible avec la
+formation envisagée et la remise d'un extrait de casier judiciaire datant de moins de 3 mois et du certificat de
+bonne vie et mœurs, voire d'un extrait du casier judiciaire spécial.
+7 La décision d'admission est rendue par la direction de l'école.
+Art. 19
+Stages d’observation
+Dans la limite des places disponibles, l'école peut accepter, pour une brève période, des stagiaires souhaitant
+recevoir une information en prévision de leur orientation professionnelle.
+Art. 20
+Maturité professionnelle
+Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
+maturité professionnelle, du 29 juin 2016.
+
+Chapitre II
+
+Stages en institution
+
+Art. 21
+Définition et but
+1 Les élèves en voie plein temps sont tenus d'effectuer durant la formation un ou plusieurs stages en institution
+organisés par l’école.
+2 Les stages font partie intégrante de la formation professionnelle initiale, au même titre que les cours théoriques
+dont ils sont le complément pratique ou clinique.
+3 Les stages doivent répondre aux exigences fixées par les ordonnances fédérales de formation propres à
+chaque métier.
+Art. 22
+Responsabilités
+1 La direction de l’école fixe les objectifs du stage et veille à la qualité de celui-ci.
+2 A cet effet, elle choisit les lieux de stage appropriés et veille à ce que l’encadrement des stagiaires soit assuré
+par les enseignants de l’école et/ou par le personnel qualifié de l'institution de stage.
+3 En cas de problèmes, la situation est évaluée en concertation entre la direction de l'école et l’institution de
+stage. Seule la direction de l'école est habilitée à prendre des décisions affectant la situation du stagiaire.
+Art. 23
+Cadre général du contrat de stage
+1 La direction fixe le cadre général de l’organisation des stages et détermine l’ensemble des points sur lesquels
+un accord doit intervenir entre l’école et l'institution de stage.
+Convention et contrat de stage
+2 Un contrat est conclu entre l’école et l'institution de stage. Celui-ci tient compte des particularités liées à la
+profession.
+Information
+3 Une information détaillée est donnée au stagiaire ainsi qu’à toute personne associée à sa formation. Cette
+information porte, en particulier, sur les objectifs, l’organisation et l’évaluation du stage, ainsi que sur sa prise
+en compte pour le passage d’une année à l’autre, et finalement pour l’obtention du diplôme.
+
+Chapitre III
+Art. 24
+
+Promotion
+
+Coefficients et notes éliminatoires
+
+silgeneve, 4
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+1 Pour le calcul de la moyenne générale, des coefficients peuvent être attribués aux moyennes des diverses
+
+branches et matières. Ces coefficients sont définis dans les dispositions internes validées et publiées par la
+direction.
+2 Les dispositions internes précisent, pour chaque formation, les notes éliminatoires.
+Art. 25
+Conditions de réussite de l'année préparatoire
+1 Pour être admis en 1re année de formation initiale, les élèves ayant suivi les classes préparatoires doivent
+avoir obtenu des résultats suffisants au terme de l'année scolaire. Ils doivent en outre réussir le concours
+d'entrée.
+2 La classe préparatoire est réussie si l'élève obtient les résultats suivants :
+a) une moyenne générale égale ou supérieure à 4,0;
+b) une somme des écarts négatifs n'excédant pas 2.
+Art. 26
+
+Conditions de promotion en formation professionnelle initiale (attestation fédérale de
+formation professionnelle)
+Voie duale
+1 Est promu dans l'année supérieure l'élève qui obtient les résultats suivants :
+a) une moyenne annuelle des branches de culture générale égale ou supérieure à 4,0;
+b) une moyenne annuelle des branches théoriques, égale ou supérieure à 4,0;
+c) 1 note égale ou supérieure à 4,0 dans les branches théoriques précisées dans les dispositions internes;
+d) au maximum 2 branches théoriques inférieures à 4,0;
+e) la somme des écarts à 4,0 des notes insuffisantes n'excède pas 1,0.
+Voie plein temps
+2 Est promu dans l'année supérieure l'élève qui obtient les résultats suivants :
+a) une moyenne des branches de culture générale égale ou supérieure à 4,0;
+b) une moyenne des branches théoriques égale ou supérieure à 4,0;
+c) une moyenne des branches pratiques égale ou supérieure à 4,0.
+d) 1 note égale ou supérieure à 4,0 dans les branches théoriques ou pratiques précisées dans les dispositions
+internes.
+e) au maximum 2 branches pratiques ou théoriques inférieures à 4,0;
+f) la somme des écarts à 4,0 des notes insuffisantes égale ou inférieure à 1,0.
+Art. 27
+
+Conditions de promotion en formation professionnelle initiale (certificat fédéral de
+capacité)
+Voie duale
+1 Est promu dans l'année supérieure l'élève qui obtient les résultats suivants :
+a) une moyenne des branches de culture générale égale ou supérieure à 4,0;
+b) une moyenne des branches théoriques égale ou supérieure à 4,0;
+c) 1 note égale ou supérieure à 4,0 dans les branches théoriques précisées dans les dispositions internes;
+d) au maximum 2 branches théoriques inférieures à 4,0;
+e) la somme des écarts à 4,0 des notes insuffisantes n'excède pas 1,0.
+Voie plein temps
+2 Est promu dans l'année supérieure l'élève qui obtient les résultats suivants :
+a) une moyenne des branches de culture générale égale ou supérieure à 4,0;
+b) une moyenne des branches théoriques égale ou supérieure à 4,0;
+c) une moyenne des branches pratiques égale ou supérieure à 4,0.
+d) 1 note égale ou supérieure à 4,0 dans les branches théoriques ou pratiques précisées dans les dispositions
+internes;
+e) au maximum 2 branches pratiques ou théoriques inférieures à 4,0;
+f) la somme des écarts à 4,0 des notes insuffisantes égale ou inférieure à 1,0.
+Art. 28
+Bulletin
+Au minimum deux fois par année, un bulletin renseigne l’élève et/ou ses parents et, pour la voie duale,
+l’employeur, sur la qualité de son travail.
+Art. 29
+Résiliation du contrat d'apprentissage
+1 Lorsque la personne en formation plein temps ne fait pas preuve des aptitudes indispensables à l'exercice de
+la profession, la direction de l’école peut résilier le contrat avec l’accord de la direction en avertissant
+immédiatement l'office pour l'orientation, la formation professionnelle et continue.
+2 Toute résiliation pour inaptitude doit reposer sur une évaluation régulière des notes et/ou des rapports
+circonstanciés. Cette résiliation entraîne l'exclusion de la formation considérée.
+silgeneve, 5
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+
+Art. 30
+Condition de promotion en maturité professionnelle
+Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
+maturité professionnelle, du 29 juin 2016.
+
+Chapitre IV
+
+Procédure de qualification, conditions de réussite, échec au titre
+
+Art. 31
+Certificat fédéral de capacité et attestation fédérale de formation professionnelle
+La procédure de qualification et les conditions de réussite sont régies conformément à la loi fédérale sur la
+formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de formation propres à chaque
+métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
+Art. 32
+
+Echec au certificat fédéral de capacité ou à l'attestation fédérale de formation
+professionnelle
+L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
+être admis à suivre les cours en qualité d'auditeur l'année suivante pour autant qu'il ait adopté un comportement
+adéquat pendant sa formation et qu'il respecte le statut d'auditeur.
+Art. 33
+Maturité professionnelle
+L'examen de maturité professionnelle et les conditions de réussites sont fixés par le règlement relatif à la
+maturité professionnelle, du 29 juin 2016.
+
+Titre III
+
+Ecoles supérieures
+
+Chapitre I
+
+Admission
+
+Art. 34
+Ouverture des inscriptions
+1 Les contingents sont déterminés chaque année par le conseil de direction et par les directions d'école en
+fonction des places disponibles, et en particulier celles sur les lieux de stage.
+2 L’ouverture de l’inscription et l’effectif des contingents sont annoncés pour chaque école du centre dans la
+Feuille d’avis officielle, en principe au mois de février pour des études commençant au début de l’année scolaire
+suivante.
+Art. 35
+Conditions
+1 Sous réserve des conditions énoncées aux alinéas 2 et 3, peut s’inscrire dans une école de la santé ou du
+social le candidat titulaire d’un titre du degré secondaire II ou d'un titre jugé équivalent.
+2 Toutefois, l’inscription d’un étudiant de 4 e année du collège ou de la dernière année de l’école de culture
+générale peut être enregistrée. Dans ce cas, le dernier bulletin scolaire est exigé. L’admission n’est cependant
+possible que si le candidat remplit les conditions fixées à l’alinéa 1 au terme de l’année scolaire en cours.
+3 Pour les écoles de la santé, le certificat de l'école de culture générale « option santé » est exigé des candidats
+provenant de l'école de culture générale.
+4 Peut également s’inscrire une personne au bénéfice d’une autre formation jugée équivalente, le cas échéant
+après examens.
+5 Les candidats doivent, de plus, remplir les conditions suivantes :
 a) avoir 18 ans révolus au moins au cours de l’année civile;
-b) être en bonne santé;
+b) avoir une condition physique et de santé compatible avec la formation envisagée;
 c) avoir une bonne connaissance de la langue française;
-d) être exempt de condamnation pour fait incompatible avec l’exercice de la profession envisagée;
-e) remplir l’une des conditions suivantes :
-1° être domicilié dans le canton de Genève ou dans un canton demandeur au sens de l’accord intercantonal sur les écoles supérieures spécialisées (AESS), ou
-2° être à la charge de son répondant qui jouit du statut de frontalier assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente
-dans le canton, ou
-3° jouir personnellement du statut de frontalier assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée exercée de manière permanente dans le canton, depuis deux
-ans au moins sans interruption, ou
-4° dans les limites des places disponibles, être domicilié dans un autre canton suisse ou à l’étranger; (16)
-f) à l’école d’éducatrice et d’éducateur du jeune enfant, après avoir accompli le stage exigé.
-Art. 27 Inscriptions
+d) être exempts de condamnation pour fait incompatible avec l’exercice de la profession envisagée;
+Formation d'ambulancier
+e) être en possession du permis de conduire de catégorie B;
+Formation d'éducateur de l'enfance
+f) avoir suivi la formation de premiers secours de base, sous réserve des directives internes.
+6 Les candidats à l'admission à l’école supérieure d’éducateur de l’enfance doivent faire preuve d’au moins 1
+année de pratique professionnelle, dont au moins 800 heures dans le domaine social.
+Art. 36
+
+Inscriptions
 Pièces à déposer
+1 Les demandes d'inscription doivent être adressées à l'école concernée dans les délais fixés par le centre et
+publiés dans la Feuille d'avis officielle.
+silgeneve, 6
 
-1 Les demandes d'inscription, sur formulaire de l'école concernée, doivent être adressées dans le délai fixé par l'école, pour l'entrée en automne de la même année. (16)
-2 Le conseil de direction peut fixer à plus tard la date limite d’inscription. Cette décision fait alors l’objet d’un communiqué dans la presse locale.
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+2 Le conseil de direction peut prolonger le délai d'inscription. Cette décision fait alors l’objet d’un communiqué
+
+officiel.
 3 Les demandes d’inscription doivent être accompagnées :
-a) d’une pièce attestant l’âge du candidat et son domicile légal au moment de l’inscription;
-b) d’un certificat médical établi selon formulaire fourni par l’école;
-c) des titres et certificats attestant la formation préalable exigée;
-d) lorsque l’école l’exige, d’un extrait du casier judiciaire central datant de moins de 6 mois ou d’un certificat de bonne vie et moeurs. (12)
-Art. 28 Equivalences
-1 Le directeur d’école décide de l’équivalence des certificats et diplômes présentés par le candidat qui ne remplit pas toutes les conditions fixées à l’article 26, alinéa 1, 3 ou 5, lettre c.
-2 Lorsque l’équivalence est refusée ou lorsqu’elle n’est accordée que partiellement, le candidat peut se présenter aux examens d’équivalence portant sur les branches dans lesquelles il
-n’a pas atteint le niveau requis.
-3 Les examens peuvent porter sur les branches suivantes : français, mathématique, physique, chimie, biologie.
-Art. 29(12) Informations relatives aux épreuves et aux autres conditions d’admission
-1 Au moment de l’inscription, les candidates et candidats doivent être renseignés, par écrit, sur les points suivants :
+a) de la copie d’une pièce d'identité;
+b) d'une attestation officielle de domicile;
+c) d’un certificat médical établi selon le formulaire fourni par l’école;
+e) de la copie des titres et certificats attestant la formation préalable exigée;
+f) lorsque l’école l’exige, d’un extrait du casier judiciaire datant de moins de 3 mois et/ou d’un certificat de
+bonne vie et mœurs, voire d'un extrait du casier judiciaire spécial.
+g) de toute autre pièce officielle précisée dans les plans d’études cadre des formations ou dans les
+dispositions internes.
+Art. 37
+Equivalences
+1 Sur la base des critères fixés dans les dispositions internes, la direction de l'école statue sur l’équivalence des
+certificats et diplômes présentés par le candidat qui ne remplit pas toutes les conditions fixées à l’article 35.
+2 Dans certaines filières, lorsque l’équivalence est refusée ou lorsqu’elle n’est accordée que partiellement, le
+candidat peut se présenter aux examens d’équivalence portant sur les branches dans lesquelles il n’a pas
+atteint le niveau requis.
+3 Les examens peuvent porter sur les branches suivantes : français, mathématiques, physique, chimie, biologie.
+Art. 38
+Informations relatives aux épreuves et aux autres conditions d’admission
+Au moment de l’inscription, les candidats doivent être renseignés, par écrit, sur les points suivants :
 a) le nombre des épreuves d’admission, leur nature et la procédure d’évaluation des résultats;
-b) le fait que, à qualification égale, la priorité est accordée aux candidates et candidats domiciliés dans le canton de Genève ou dans un canton demandeur au sens de la
-convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement, du 4 mars 1996.
-2 Après la clôture de la procédure d’inscription, la candidate ou le candidat peut se renseigner sur le nombre de candidates et candidats inscrits à l’école.
-3 °Le présent règlement et les règlements d’études peuvent être consultés en tout temps.
+b) le fait que la priorité est donnée aux candidats remplissant les conditions de l'article 19 du règlement de
+l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
 
-Chapitre II(1) Concours d’admission
-Art. 30 Organisation
-1 Les directions d’école organisent des concours d’admission dans la mesure où le nombre des candidats inscrits dépasse celui du contingent fixé. Ce concours porte sur les aptitudes
-présumées du candidat à exercer la profession envisagée. Les droits de la personnalité, en particulier le droit à la sphère privée, doivent être respectés.(1)
-2 Les épreuves d’admission consistent en :
-a) des entretiens individuels;
-b) des tests d’aptitudes en relation avec la profession envisagée.
-3 Les résultats des épreuves sont appréciés par 2 personnes au moins.
-Art. 31 Commission d’admission
+Chapitre II
+
+Tests d'aptitude
+
+Art. 39
+Organisation
+1 Les directions d’école organisent des tests portant sur les aptitudes du candidat à exercer la profession
+envisagée. Dans le cas où le nombre de candidatures dépasse celui des places disponibles, les tests se
+déroulent sous la forme d'un concours.
+2 L’étendue et le contenu des tests d’admission sont réglés par les dispositions internes.
+Art. 40
+Commission d’admission
 1 Pour chaque école, une commission d’admission est constituée.
 Composition
-
-2 Elle est composée de 5 membres au plus.
+2 La commission d’admission est composée de membres de l’école et éventuellement de représentant
+des milieux professionnels.
 3 En font obligatoirement partie :
-a) le directeur d’école qui la préside;
-b) le responsable scientifique ou, à défaut, un délégué de la commission consultative, extérieur au centre;
+a) en fonction des formations, le directeur ou le doyen responsable de l'école, qui la préside;
+b) le responsable scientifique et/ou un délégué extérieur;
 c) un maître de formation professionnelle.
-4 Les autres membres sont choisis par le directeur d’école, d’entente avec la direction du centre.
-Art. 32(12) Tâches et attributions
-1 La commission d’admission récapitule, en séance plénière, les résultats des épreuves et classe les candidates et candidats.
-2 Elle examine les dossiers des candidates et candidats et les apprécie de façon à pouvoir :
+4 Les autres membres de l'école sont choisis par la direction de l’école.
+Art. 41
+Tâches et attributions
+1 La commission d’admission récapitule, en séance plénière, les résultats des épreuves et classe les candidats.
+2 Elle examine les dossiers des candidats et les apprécie de façon à pouvoir :
 a) déceler les inaptitudes évidentes en relation avec la profession envisagée;
-b) établir un classement des candidates et candidats qui présentent les qualifications requises.
-3 La commission décide l’admission des candidates et candidats dans l’ordre du classement établi jusqu’à concurrence du contingent fixé. (13)
-Art. 32A(12) Participation aux frais
-Une participation aux frais d’élaboration des dossiers est demandée aux candidates et candidats conformément à la convention intercantonale concernant la formation aux professions
-de la santé (professions médicales exceptées) et son financement du 4 mars 1996.
-Art. 33 Refus d’admission
-1 Le candidat refusé peut consulter ses travaux écrits dans le mois qui suit la décision de non-admission. Il peut se renseigner auprès de la direction sur ses résultats ainsi que sur sa
-position dans le classement final.(7)
-2 Les 3 membres de la commission d’admission énumérés à l’article 27, alinéa 3, doivent, le cas échéant, reconsidérer une décision de non-admission en cas d’un fait nouveau, d’une
-erreur manifeste de lecture d’un document fourni par le candidat ou en cas d’erreur dans l’application d’une disposition réglementaire expresse.
-Art. 34 Réinscription
-1 Les candidats qui n’ont pas été admis ne peuvent se représenter qu’à la suite d’une nouvelle procédure d’inscription. Ils doivent, le cas échéant, subir à nouveau l’ensemble des
-épreuves.
+b) établir un classement des candidats qui présentent les qualifications requises.
+3 La commission décide l’admission des candidats dans l’ordre du classement établi jusqu’à concurrence du
+contingent fixé.
+Art. 42
+Participation aux frais
+Une participation aux frais d’élaboration et de traitement des dossiers d'un montant de 200 francs est
+demandée.
+Art. 43
+Refus d’admission
+1 Le candidat refusé peut consulter ses résultats dans le mois qui suit la décision de non-admission. Il peut se
+renseigner auprès de la direction sur ses résultats ainsi que sur sa position dans le classement final.
+silgeneve, 7
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+2 Dans la limite des places disponibles, les membres de la commission d’admission énumérés à l’article 40,
+
+alinéa 3, peuvent, le cas échéant, reconsidérer une décision de non-admission en cas de fait nouveau présenté
+avant le début de la formation.
+Art. 44
+Réinscription
+1 Les candidats qui n’ont pas été admis ne peuvent se représenter qu’à la suite d’une nouvelle procédure
+d’inscription. Ils doivent, le cas échéant, subir à nouveau l’ensemble des épreuves.
+2 Le nombre maximum de tentatives est fixé à trois.
+3 Aucune équivalence n’est accordée pour une procédure d’admission réussie dans une autre école du centre.
+4 Aucune équivalence n’est accordée pour une procédure d’admission réussie dans une autre école du même
+domaine.
 Admission différée
+5 Le candidat admis qui, pour cause de force majeure, n’a pu commencer ses études à la date prévue, peut
+l’être, sur décision de l’école, l’année suivante exclusivement.
 
-2 Le candidat admis qui, pour cause de force majeure, n’a pu commencer ses études à la date prévue, peut l’être, sur décision de l’école, l’année suivante exclusivement.
+Chapitre III
 
-Chapitre III Assurances, horaire et vacances
+Stages en institution
 
-Art. 35(7) Assurance-accidents
-1 Les étudiantes et étudiants sont au bénéfice d’une assurance-accidents complémentaire à la loi fédérale sur l'assurance-maladie, du 18 mars 1994, couvrant les accidents survenant
-pendant les activités scolaires, à l’école et sur les lieux de stage, ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir. La prime
-annuelle est à la charge de l’étudiante et de l'étudiant.(16)
-2 L’office des assurances de l’Etat est seul habilité à dispenser du paiement de la prime l’étudiant au bénéfice d’une assurance-accidents privée.
-Art. 36(13) Assurance-maladie
-Les étudiantes et les étudiants doivent être assurés contre les risques de maladie pour les frais médicaux et pharmaceutiques conformément à l’article 3, alinéa 1, de la loi fédérale sur
-l’assurance-maladie, du 18 mars 1994.
-Art. 37 Horaire et vacances
-1 L’horaire des cours et travaux pratiques ne doit pas dépasser en moyenne 40 heures par semaine. (16)
-2 L’horaire des stages correspond aux normes prévues dans la profession. (16)
-3 Les congés hebdomadaires sont de 2 jours.
-4 Les vacances annuelles sont de 9 semaines au moins. (8)
+Art. 45
+Stage en institution
+Les articles 21, 22 et 23, alinéas 2 et 3, régissant les stages effectués dans le cadre de la formation
+professionnelle initiale, s'appliquent par analogie aux stages effectués en formation du degré tertiaire B.
+Art. 46
+Admission en stage
+1 En fonction de la formation, un extrait du casier judiciaire et/ou du casier judiciaire spécial peuvent être exigés
+à l'admission en stage.
+2 Certains lieux de stage peuvent également exiger de l'étudiant qu'il mette à jour ses vaccins.
+Art. 47
+Absence
+Un élève absent de son lieu de stage doit en informer sans délai l'école et le lieu de stage.
 
-Chapitre IV Stages
-Art. 38 Définition et but
-1 Les stages font partie intégrante de la formation de base, au même titre que les cours théoriques dont ils sont le complément pratique ou clinique.
-2 Les stages doivent répondre aux exigences pédagogiques et didactiques fixées par la direction d’école.
-Art. 39 Responsabilités
-1 La direction de l’école est responsable de la réalisation des objectifs que visent les stages.
-2 A cet effet, elle choisit les lieux de stage appropriés et veille à ce que l’encadrement des stagiaires soit assuré par les enseignants de l’école ou par le personnel qualifié de
-l’établissement de stage.
-3 Seule l’autorité scolaire est habilitée à prendre des décisions affectant la situation du stagiaire.
-Art. 40(1) Cadre général du contrat de stage
-1 La direction du centre fixe le cadre général de l’organisation des stages et détermine l’ensemble des points sur lesquels un accord doit intervenir entre l’école et l’établissement de
-stages.
-Contrat de stage
+Chapitre IV
 
-2 Un contrat est conclu entre l’école et l’établissement de stages. Celui-ci tient compte des particularités liées à la profession.
-Information
+Evaluation du travail
 
-3 Une information détaillée est donnée au stagiaire ainsi qu’à toute personne associée à sa formation. Cette information porte, en particulier, sur les objectifs, l’organisation et
-l’évaluation du stage, ainsi que sur sa prise en compte pour le passage d’un degré à l’autre, et finalement pour l’obtention du diplôme.
+Art. 48
+Contrôle périodique des connaissances
+1 Des épreuves périodiques portant sur les enseignements théoriques, pratiques ou cliniques peuvent être
+organisées au cours de toute l’année scolaire.
+2 En principe, les stages font l’objet d’une évaluation et d’un rapport du responsable du stage. Lorsque les
+objectifs du stage ne sont pas atteints, le responsable du stage en précise les insuffisances constatées.
+Art. 49
+Examens à la fin d’une période d’études et examens de diplôme
+Les examens organisés à la fin d’une période d’études, les coefficients intervenant dans le calcul des moyennes
+ainsi que les examens de diplôme sont décrits dans les dispositions internes.
+Art. 50
+Examinateurs
+1 Les examens oraux et les examens pratiques, ainsi que les examens de diplôme, sont évalués par un
+enseignant ayant dispensé tout ou partie de l’enseignement et un juré.
+2 La note d’examen est la moyenne arrondie au demi-point des notes attribuées par les examinateurs.
+3 Tout examen écrit est évalué par un enseignant ayant dispensé tout ou partie de l’enseignement et
+éventuellement un juré.
 
-Chapitre V Evaluation du travail, conditions de promotion et d’obtention du diplôme professionnel
-Art. 41 Contrôle périodique des connaissances
-1 Des épreuves périodiques portant sur les enseignements théoriques, pratiques, cliniques ou psychopédagogiques peuvent être organisées au cours de toute l’année scolaire.
-2 Tout contrôle périodique est évalué par le maître responsable de l’enseignement.
-3 Chaque stage fait l’objet d’une évaluation et d’un rapport du responsable du stage. Lorsque les objectifs du stage ne sont pas atteints, le responsable du stage en précise les
-insuffisances constatées.
-Art. 42 Examens à la fin d’une période d’études et examens de diplôme
-1 Les examens organisés à la fin d’une période d’études ainsi que les examens de diplôme sont décrits dans le règlement d’études de chaque école. (13)
-2 Celui-ci précise, notamment, le nombre, la matière et la nature des examens ainsi que les conditions de promotion et d’obtention du diplôme, en particulier les coefficients affectant
-les notes des diverses branches prises en compte.
-3 Le règlement d’études fixe, en outre, les conditions d’exclusion de l’école en cas de non-promotion ou d’échec définitif aux examens de diplôme.
-Art. 43 Echelle des notes, attribution des notes
-1 La valeur des travaux est indiquée par des notes échelonnées de 1 à 6. Des notes égales ou supérieures à 4 expriment des résultats suffisants; celles qui sont inférieures à 4
-traduisent des résultats insuffisants. Hormis les demi-notes, les notes intermédiaires ne sont pas admises.
-2 Les moyennes de notes prises en considération pour la promotion ou l’obtention du diplôme sont arrondies au demi-point.
-3 Les dispositions édictées par les organismes qui reconnaissent la formation considérée demeurent réservées.
-Art. 44 Durée des examens
-1 Les examens écrits portant sur une branche ont une durée de 1 à 4 heures. (7)
-2 Les examens oraux ont une durée de 15 à 30 minutes.
-3 La durée des examens pratiques, cliniques ou psychopédagogiques est déterminée par la nature des travaux imposés; le temps consacré à l’examen proprement dit est au total de 3
-à 12 heures.
-Art. 45(12) Examinatrices ou examinateurs
-1 Les examens oraux et les examens pratiques ainsi que les examens de diplôme sont évalués par la maîtresse ou le maître responsable de l’enseignement ainsi que par un juré
-désigné par la direction d’école.
-2 La note d’examen est la moyenne arrondie au demi-point des notes attribuées par l’enseignantes ou l’enseignant et le juré.
-3 Tout examen écrit est évalué par la maîtresse ou le maître responsable de l’enseignement.
-Art. 46 Absence au contrôle périodique et aux examens
-1 L’absence à un contrôle périodique ou à un examen est sanctionnée par la note 0, à l’exception de cas de force majeure dûment attesté.
-2 Lorsque le motif d’absence est reconnu valable, l’étudiant est autorisé à rattraper l’épreuve manquée ou à se représenter à l’examen lors de la prochaine session d’examens. (7)
-Art. 47 Fraude
-Toute fraude ou tentative de fraude lors d’un contrôle périodique ou lors d’un examen est sanctionnée par la note 0.
+Chapitre V
 
-Chapitre VI Dispositions diverses
-Art. 48(7) Mesures en cours d’année
-Lorsque les absences d’un étudiant dépassent 20 jours ouvrables par an et que ces absences sont de nature à compromettre sa promotion en fin d’année ou l’obtention du diplôme, la
-direction de l’école lui impose le complément de formation adéquat.
-Art. 49(23) Taxes
-1 Les étudiantes et étudiants paient une taxe semestrielle de 500 F.
-2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016. (25)
-Art. 50 Règlement d’études
-1 Chaque école possède un règlement d’études soumis au préavis de la commission consultative et à celui du conseil de direction. Il doit être approuvé, en outre, par la conseillère ou
-le conseiller d’Etat chargé du département. (13)
-2 Le cas échéant, les dispositions du règlement d’études doivent être conformes aux directives des organismes qui reconnaissent la formation considérée.
-3 Le règlement d’études doit être remis aux étudiants au début de leur formation au plus tard. (7)
+Conditions de promotion et d’obtention du diplôme
 
-Titre III(16) Ecoles professionnelles
-Chapitre I(16) Admissions
-Art. 51(16) Conditions de domicile
-1 Peuvent être admis dans les formations professionnelles initiales du niveau secondaire II :
-a) les élèves mineurs dont les parents ou le répondant sont domiciliés dans le canton;
-b) les élèves genevois, quel que soit leur domicile ou celui de leurs parents ou de leur répondant;
-c) les élèves majeurs domiciliés dans le canton et dont les parents ou le répondant, domiciliés dans le canton, pourvoient à leur entretien selon la loi;
-d) les élèves majeurs domiciliés dans le canton sans leurs parents ou leur répondant et qui sont économiquement indépendants. Sont considérés comme économiquement
-indépendants les élèves qui, grâce à une activité rémunérée exercée au moins à mi-temps sans interruption, ont subvenu seuls à leur entretien pendant au moins 2 ans avant le
-dépôt de la demande d’admission dans l'enseignement secondaire II et qui ne sont pas reconnus comme charge dans la déclaration fiscale d’un tiers.(23)
-Réserves
+Section 1
 
-2 Demeurent réservées les dispositions concernant :
-a) les personnes en formation au bénéfice d’un contrat d’apprentissage dans une entreprise qui ont l’obligation de fréquenter l’enseignement professionnel obligatoire;
-b) les élèves dont l’un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente
-dans le canton;
-c) les personnes qui remplissent les conditions particulières d’admission dans une filière professionnelle ou spécifique pour adultes.
-Exception
+Principes
 
-3 A titre exceptionnel, un élève non domicilié dans le canton peut être admis dans une école pour des motifs impérieux et avec l’accord préalable de la direction du centre, d'entente
-avec le secrétariat général.
-Art. 52(16) Formations duales : école professionnelle
-Toute personne en possession d’un contrat d’apprentissage ou d’un contrat de formation raccourcie est admise à suivre l’enseignement professionnel conformément à la législation
-fédérale sur la formation professionnelle.
-Art. 53(16) Formation en école de métiers – lieu de pratique en institution
-Première année d’assistante et assistant en soins et santé communautaire et d’aides familiales et d'aides familiaux
+Art. 51
+Accès à la procédure de qualification
+Sont admis à la procédure de qualification :
+a) les étudiants qui ont suivi régulièrement les cours de la dernière année;
+b) les personnes ayant obtenu les qualifications requises dans le cadre d'une validation des acquis de
+l'expérience;
+c) les personnes justifiant d'au moins 5 ans d'expérience dans le domaine d'activité évalué.
 
-1 Peuvent s'inscrire en 1 re année de la formation, en école à plein temps, les élèves promus de 9 e du cycle d’orientation âgés d'au moins 16 ans révolus au 1 er septembre de leur
-première année de formation.
-2 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par l’article 22 du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (25)
-3 Le nombre de places disponibles est fixé chaque année par le conseil de direction en fonction du nombre de places de stages mis à disposition par les employeurs.
-4 Les candidates et candidats doivent assister à l'une des séances d'information organisée par l'école.
-5 Ils doivent envoyer, pour la date annoncée lors de la séance d’information, un dossier de candidature contenant :
-a) une lettre de motivation manuscrite,
-b) le formulaire d'inscription,
-c) les résultats scolaires,
-d) les éventuels certificats de travail.
-6 Ils doivent se soumettre à une visite médicale et disposer d'un préavis médical favorable.
-7 Ils sont soumis à la procédure d’admission décrite dans le règlement d'études et expliquée au cours de la séance d’information. Cette procédure comprend un entretien séléctif
-conduit par deux enseignantes ou enseignants.
-8 La commission d'admission, après avoir pris connaissance de l’ensemble du dossier et des résultats de la procédure, décide de l'admission, de l'admission différée ou de la nonadmission des candidates et candidats.
-Art. 54(16) Commission d'admission
-La composition et le fonctionnement de la commission d’admission des apprenties et apprentis, assistantes et assistants en soins et santé communautaire et aides familiales et aides
-familiaux du tronc commun font l’objet d’un règlement interne proposé par la direction de chacune des deux écoles et approuvé par le conseil de direction du centre.
-Art. 55(16) Formation raccourcie d'aides familiales et aides familiaux et d'assistantes et assistants en soins et santé communautaire
-Les règlements internes des écoles concernées fixent les conditions et la procédure permettant une entrée en formation raccourcie. Ils fixent aussi la composition des commissions
-d'admissions. Il est tenu compte des prescriptions contenues dans la législation fédérale sur la formation professionnelle.
-Art. 56(16) Reconnaissance et validation des acquis
-Toute personne ayant passé les étapes de reconnaissance et validation des acquis selon l’article 86, lettre k, de la loi cantonale sur la formation professionnelle, et les articles 11 et
-suivants du règlement d’application de la loi sur la formation continue, du 13 décembre 2000, reçoit l'enseignement complémentaire prescrit pour obtenir le certificat fédéral de capacité.
+Section 2
 
-Chapitre II(16) Dispositions diverses
-Art. 57(16) Assurances, horaires et vacances, stages
-Sauf dispositions expresses contraires de la législation fédérale et cantonale sur la formation professionnelle et du contrat d’apprentissage, les dispositions des articles 35 à 40 du
-présent règlement s'appliquent par analogie aux personnes en formation qui fréquentent les écoles professionnelles du centre.
-Art. 58(16) Evaluation, promotion
-1 La procédure d'évaluation et les conditions de promotion et d'obtention du certificat fédéral de capacité, sous réserve des dispositions fédérales en la matière, sont décrites dans un
-règlement d'études propre à chaque école selon l'article 50 du présent règlement.
-2 Sauf dispositions expresses contraires de la législation fédérale et cantonale sur la formation professionnelle, les dispositions des articles 41, 43, 46, 47 du présent règlement
-s’appliquent par analogie aux personnes en formation qui fréquentent des écoles professionnelles du centre.
-Art. 59(16) Gratuité de l’enseignement professionnel, taxes
-Sauf dispositions expresses de la loi fédérale sur la formation professionnelle, les dispositions de l’article 49 du présent règlement s’appliquent par analogie aux apprenties et apprentis
-des écoles professionnelles du centre.
-Art. 60 Absence aux contrôles périodiques
-1 L’absence à un contrôle périodique est sanctionnée par la note 1, hormis les cas de force majeure dûment attestés.
-2 Lorsque le motif d’absence est reconnu valable, l’apprenti est autorisé à rattraper l’épreuve manquée.
-Art. 61(15) Mesures en cours d’année
-1 Lorsqu’un apprenti obtient des résultats insuffisants ou de nature à compromettre sa promotion en fin d’année, la direction d’école transmet les résultats à l’office pour l’orientation, la
-formation professionnelle et continue et en informe le maître d’apprentissage, le commissaire d’apprentissage et, le cas échéant, le représentant légal.
-2 Elle consulte l’apprenti de manière adéquate et prend toutes les mesures nécessaires pour l’aider à améliorer ses résultats. Elle peut, notamment, lui imposer des travaux à domicile,
-des travaux pratiques ou lui proposer des cours d’appui.
-3 Si malgré ces mesures les résultats de l’apprenti restent insuffisants, l’école en informe l’office pour l’orientation, la formation professionnelle et continue.
-Art. 62(1) Certificat de fin d’études professionnelles théoriques
-1 Un certificat de fin d’études professionnelles théoriques au sens de l’article 84, alinéa 2, de la loi sur l’instruction publique, du 17 septembre 2015, est décerné aux apprentis qui
-obtiennent une moyenne suffisante de toutes les notes annuelles figurant dans le bulletin scolaire de l’école professionnelle. Ce certificat est signé par le directeur de l’école. (24)
-2 Cette moyenne est de 4.
-[Art. 63, 64, 65, 66, 67, 68, 69, 70, 71] (12)
-Art. 72(7)
+Formation d'ambulancier
+silgeneve, 8
 
-Titre IV Dispositions finales et transitoires
-Art. 73 Clause abrogatoire
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 
-Sont abrogés :
-a) le règlement sur les écoles des professions de la santé, du 25 avril 1979;
-b) le règlement concernant la formation de nurse, du 16 janvier 1974.
-Art. 74 Entrée en vigueur
-Le présent règlement entre en vigueur le 28 août 1989.
-Art. 75(12) Dispositions transitoires
-Les étudiantes et étudiants ayant commencé leurs études d’ambulancières ou d’ambulanciers avant le début de l’année scolaire 1999-2000 les terminent, conformément aux
-dispositions du chapitre III, articles 65 à 71 du présent règlement dans sa teneur du 18 août 1997 et aux dispositions du règlement d’exécution de la loi sur la formation des
-ambulanciers et l’équipement des ambulances, du 5 novembre 1986.
+Art. 52
+Evaluation
+Seuls les stages d'une durée supérieure à 1 semaine sont évalués.
+Art. 53
+Conditions de promotion
+Est promu dans l'année supérieure l’étudiant qui obtient les résultats suivants :
+Examen théorique
+a) une moyenne d'examen théorique, arrondie au demi-point, égale ou supérieure à 4,0;
+b) au maximum 1 note inférieure à 4,0 et égale ou supérieure à 3,0;
+Examen pratique
+c) 1 note d'examen pratique égale ou supérieure à 4,0;
+Stages
+d) des notes de stages égales ou supérieures à 4,0.
+Art. 54
+Admission à la procédure de qualification
+Est admis à la procédure de qualification l'étudiant qui remplit les conditions suivantes :
+a) obtenir 1 note égale ou supérieure à 4,0 à l'examen théorique;
+b) obtenir des notes égales ou supérieures à 4,0 aux rapports de stages notés;
+c) être titulaire du permis de conduire de catégorie C1.
+Art. 55
+Non-promotion ou non-admission à l'examen final
+1 L'étudiant non promu au terme d'une année ou non admissible à la procédure de qualification doit suivre une
+deuxième fois les cours et les stages.
+2 Les stages spécifiques réussis n’ont pas besoin d’être refaits.
+3 En 1re année, chaque épreuve pratique insuffisante peut être refaite une fois; dans ce cas, la seconde note
+est retenue.
+4 En 2e et 3e années, une commission scolaire réunissant la direction et les responsables d'unités de formation
+peut décider si un étudiant refait un des deux stages préhospitaliers notés insuffisants ou refait l'année. La
+décision se prend sur la base des résultats obtenus durant l'année scolaire.
+5 Un deuxième échec est éliminatoire.
+Art. 56
+Procédure de qualification
+La procédure de qualification comprend :
+a) un travail écrit portant sur un thème professionnel et sa défense orale (travail de diplôme);
+b) une épreuve pratique de soins préhospitaliers comportant la prise en charge d'une ou de plusieurs
+personnes en situation fictive, dans le rôle de leader et d'équipier avec un entretien d'examen.
+Art. 57
+Obtention du diplôme
+Le diplôme est réussi si l'étudiant obtient une note égale ou supérieure à 4,0 pour chacune des parties de la
+procédure de qualification.
+
+Section 3
+
+Formation d'éducateur de l'enfance
+
+Art. 58
+Conditions de promotion
+1 Est promu dans l'année supérieure l'étudiant qui obtient à l'issue de toutes les parties de l'évaluation une note
+égale ou supérieure à 4,0 à chacun des modules.
+2 Une promotion par dérogation est possible pour autant que l'étudiant n'ait pas échoué à plus d'un module
+incluant la pratique professionnelle accompagnée et que cet échec ne soit pas sanctionné par une appréciation
+égale ou inférieure à 3,0.
+Art. 59
+Admission à la procédure de qualification
+Est admis à la procédure de qualification l'étudiant qui obtient des notes égales ou supérieures à 4,0 aux
+modules incluant la pratique professionnelle.
+Art. 60
+Procédure de qualification
+1 La procédure de qualification comprend :
+a) un travail de diplôme;
+b) un examen professionnel pratique comprenant une évaluation de la pratique professionnelle;
+c) un entretien professionnel.
+silgeneve, 9
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+2 L'évaluation finale de la pratique professionnelle (examen professionnel pratique) se déroule sous le contrôle
+
+d'un jury, sur le lieu où l'étudiant effectue sa pratique d'année terminale.
+3 Le jury est composé :
+a) d'un expert qui n'est pas employé par l'institution dans laquelle se déroule l'examen;
+b) d'un maître de formation professionnelle qui, en principe, n'a pas suivi l'étudiant durant sa pratique
+professionnelle, ni son travail de diplôme, durant l'année terminale.
+Art. 61
+Travail de diplôme
+1 Le travail de diplôme est axé sur la pratique et est en lien avec la profession.
+2 Il peut être réalisé seul ou à plusieurs.
+3 La thématique doit être validée par la commission de qualification.
+4 Les exigences relatives à l'élaboration et à l'évaluation du travail de diplôme sont fixées dans les dispositions
+internes.
+Art. 62
+Obtention du diplôme
+Le diplôme est réussi si l'étudiant obtient une note égale ou supérieure à 4,0 au travail de diplôme et à l'examen
+professionnel pratique.
+
+Section 4
+
+Formation d'hygiéniste dentaire
+
+Art. 63
+Conditions de promotion d'une période à une autre durant l'année scolaire
+L'étudiant est promu à la période suivante durant l'année scolaire pour autant qu'il ait validé au minimum ⅔ des
+modules.
+Art. 64
+Conditions de promotion en 2e année
+Est promu en 2e année l'étudiant qui obtient une note égale ou supérieure à 4,0 à tous les modules de l'année
+en cours.
+Art. 65
+Condition de promotion en 3e année
+Est promu en 3e année l'étudiant qui obtient une note égale ou supérieure à 4,0 à tous les modules évalués en
+2e année.
+Art. 66
+
+Non-promotion
+Examens de rattrapage
+1 Un module dont la note est inférieure à 4,0 peut faire l'objet d'un examen de rattrapage à une date fixée par
+la direction de l'école.
+2 Un module éliminatoire ne peut faire l'objet d'un examen de rattrapage durant l'année scolaire en cours.
+L'étudiant peut alors répéter l'année pour autant qu'il remplisse les conditions de l'article 31 du règlement de
+l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
+3 La commission de validation définit les modalités de rattrapage.
+Redoublement
+4 En cas de redoublement de l'année, la commission de validation définit les périodes et les modules que l'élève
+doit répéter.
+Art. 67
+Admission à la procédure de qualification
+Est admis à la procédure de qualification l'étudiant qui valide tous les modules des périodes 1 et 2 de l'année
+terminale.
+Art. 68
+Procédure de qualification
+1 La procédure de qualification comprend :
+a) un travail de diplôme orienté sur la pratique ou un projet. Ce travail a trait au champ d’activité
+professionnelle et à son contexte, il constitue une réflexion et s’oriente sur les compétences;
+b) une évaluation clinique permettant à l'étudiant de démontrer les compétences acquises dans des situations
+professionnelles données. L'évaluation est composée du traitement « hygiène dentaire » et de son suivi
+sur plusieurs mois, de l'auto-évaluation et des conclusions correspondantes effectuées par l'étudiant;
+c) une qualification de stage qui a lieu en fin de formation;
+d) un entretien professionnel qui sert à une auto-évaluation d’une situation professionnelle concrète.
+2 L'évaluation des parties de l'examen décrites à l'alinéa 1, lettres a, b et d, est effectuée par un enseignant de
+l'école supérieure et un expert désigné par l'organisation du monde du travail.
+silgeneve, 10
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+3 L’évaluation de la partie décrite à l'alinéa 1, lettre c, est effectuée par le responsable de stage de fin de
+
+formation.
+Art. 69
+Obtention du diplôme
+Le diplôme est réussi si l'étudiant obtient une note égale ou supérieure à 4,0 pour chacune des parties de la
+procédure de qualification.
+
+Section 5
+
+Formation de podologue
+
+Art. 70
+Promotion en 2e année
+Est promu en 2e année l'étudiant qui obtient les résultats suivants :
+a) une note égale ou supérieure à 4,0 à toutes les branches ou moyennes de branches;
+b) au maximum une note inférieure à 4,0 mais égale ou supérieure à 3,5 dans le processus 1 défini dans le
+plan d’études cadre.
+Art. 71
+Promotion en 3e année
+Est promu en 3e année l'étudiant qui obtient une note égale ou supérieure à 4,0 à toutes les branches ou
+moyennes de branches.
+Art. 72
+Admission à la procédure de qualification
+Est admis à la procédure de qualification l'étudiant qui obtient une note égale ou supérieure à 4,0 à toutes les
+branches ou moyennes de branches.
+Art. 73
+
+Non-promotion à l'issue d'une année ou non-admission à la procédure de qualification
+Stages
+1 L'étudiant n’ayant pas acquis un stage doit le prolonger ou être évalué sur un travail en lien avec les critères
+non acquis du stage ou de la profession.
+Examens de rattrapage
+2 L'étudiant qui a des notes inférieures à 4,0 est autorisé à passer un examen de rattrapage dans les branches
+insuffisantes.
+3 La nouvelle note remplace la note ou la moyenne insuffisante.
+Redoublement
+4 L’étudiant qui n’est pas promu peut suivre une deuxième fois son année aux conditions définies à l'article 31
+du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
+Art. 74
+Procédure de qualification
+La procédure de qualification comprend :
+a) un travail de diplôme en lien avec la profession;
+b) un examen pratique;
+c) un examen théorique oral.
+Art. 75
+Obtention du diplôme
+Le diplôme est réussi si l'étudiant obtient une note égale ou supérieure à 4,0 pour chacune des parties de la
+procédure de qualification.
+
+Section 6
+
+Formation de technicien en analyses biomédicales
+
+Art. 76
+Modules et moyennes
+1 La formation est divisée en modules professionnels ou non professionnels.
+2 Chaque module est composé d'une ou plusieurs branches pratiques ou théoriques qui sont définies dans le
+plan de formation
+3 Les moyennes de chaque branche sont arrondies au demi-point et constituent les notes de promotion.
+4 Les notes des modules sont obtenues en calculant la moyenne arithmétique des notes de promotion de
+chacune des branches.
+Art. 77
+Conditions de promotion
+1 Est promu dans l’année suivante l’étudiant qui obtient les résultats suivants :
+Modules non professionnels
+a) une moyenne égale ou supérieure à 4,0 pour chaque module;
+b) au maximum une note de branche par module inférieure à 4,0 et égale ou supérieure à 3,5;
+silgeneve, 11
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+Modules professionnels
+c) une moyenne égale ou supérieure à 4,0 pour chaque module;
+d) aucune note de branche pratique inférieure à 4,0;
+e) au maximum une note de branche théorique par module inférieure à 4,0 et égale ou supérieure à 3,5.
+2 Est également promu l’étudiant qui obtient ces résultats après avoir passé les examens de rattrapage.
+Art. 78
+
+Non-promotion
+1re année
+1 L’étudiant qui n’est pas promu est autorisé à passer un examen de rattrapage dans les branches insuffisantes,
+à condition de ne pas avoir plus de 2 modules non validés pour l’année en cours, dont un seul module
+professionnel.
+2e année
+2 L’étudiant qui n’est pas promu est autorisé à passer un examen de rattrapage dans les branches insuffisantes,
+à condition de ne pas avoir plus de 2 modules non validés pour l’année en cours.
+Principes
+3 Les notes obtenues lors de la session de rattrapage remplacent les notes insuffisantes.
+4 Un maximum de 2 branches à refaire est autorisé.
+5 Les notes de branches pratiques ne peuvent pas faire l’objet d’un rattrapage. Une insuffisance entraîne donc
+un échec.
+Redoublement
+6 L’étudiant qui n’est pas promu peut suivre une deuxième fois son année aux conditions définies à l'article 31
+du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
+Art. 79
+Année terminale et procédure de qualification
+1 L'année terminale est composée de :
+a) 2 stages, appelés stages d'autonomie, organisés par l’école en fonction des disponibilités des lieux de
+stages;
+b) cours, organisés pendant la durée des stages, afin d’approfondir et de vérifier les connaissances des
+étudiants.
+2 La procédure de qualification comprend :
+a) les qualifications de stage;
+b) les examens finaux dans chacun des domaines professionnels;
+c) le travail de diplôme ou de projet orienté sur la pratique, réalisé pendant l'un des 2 stages;
+c) l'entretien d'examen.
+3 Les qualifications de stage sont vérifiées au moyen d'épreuves théoriques et/ou pratiques, sous forme écrite
+et/ou orale. Elles peuvent également être validées par un rapport.
+4 Les détails et modalités d’examens, d’évaluation de stages et de travail de diplôme sont précisés dans les
+dispositions internes.
+Art. 80
+Qualifications de stage
+1 Chaque stage est évalué par une note d'évaluation globale et une note d'examen pratique.
+2 Le stage est validé si la moyenne des notes de l'évaluation de stage et de l'examen pratique est égale ou
+supérieure à 4,0.
+3 En cas d’insuffisance à un stage, l’étudiant est autorisé à répéter la période de stage selon les modalités
+prévues dans les dispositions internes.
+Art. 81
+Examens finaux dans les domaines professionnels
+1 Les candidats à la qualification finale doivent passer un examen dans chacun des 5 domaines professionnels
+suivants :
+a) chimie clinique et immunologie clinique;
+b) hématologie et hémostase;
+c) histologie et/ou cytologie;
+d) immunohématologie et médecine transfusionnelle;
+e) microbiologie (bactériologie, mycologie, parasitologie, virologie).
+2 Les notes d’examen final des domaines professionnels sont arrondies à la demi-note.
+Art. 82
+Travail de diplôme
+1 Le travail de diplôme consiste en l'étude approfondie et orientée compétences d'un thème important pour le
+champ professionnel des analyses biomédicales. Le sujet doit se référer particulièrement aux processus de
+silgeneve, 12
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+développement et d’innovation, de gestion des connaissances et du développement de la profession ou à des
+aspects méthodologiques; il présente un caractère de recherche.
+2 Le travail de diplôme est suivi et évalué par un expert du lieu de stage, ou externe, ainsi que par un enseignant
+accompagnant de l’école.
+3 La note finale est constituée de la moyenne entre l’évaluation du travail écrit et la soutenance orale.
+4 Les grilles d’évaluation ainsi que le guide méthodologique sont fournis aux étudiantes et aux étudiants en
+cours de deuxième année.
+Art. 83
+Entretien d’examen
+1 Un entretien de 30 minutes se déroule en présence d’un expert pluridisciplinaire et d’un enseignant de l’école.
+2 L’entretien d’examen atteste de la capacité des étudiants à mettre en relation leurs connaissances théoriques
+et pratiques de chaque domaine professionnel lors d’une discussion autour d’un cas concret.
+Art. 84
+Obtention du diplôme
+Le diplôme est réussi si :
+a) les qualifications de stage sont réussies;
+b) la moyenne des notes des examens finaux des domaines professionnels est égale ou supérieure à 4,0;
+c) au maximum une note des examens des domaines professionnels est inférieure à 4,0 et égale ou
+supérieure à 3,5.
+d) la note finale du travail de diplôme est égale ou supérieure à 4,0;
+e) la note de l'entretien d'examen est égale ou supérieure à 4,0.
+
+Chapitre VI
+
+Echec au titre
+
+Art. 85
+Principes
+1 L'étudiant qui échoue à la procédure de qualification peut se présenter une seconde fois, à condition qu'il
+refasse l'année terminale avec toutes ses exigences.
+2 Le cas échéant, la direction de l'école peut sur préavis du conseil de classe, dispenser l'étudiant de repasser
+les modules ou les disciplines pour lesquels il a obtenu des notes égales ou supérieures à 4,0.
+3 Sauf exception justifiée par la forme des enseignements en vigueur dans l'école concernée et sous réserve
+de ce qui figure dans les dispositions internes, l'étudiant ne peut être dispensé des modules ou disciplines
+pratiques.
+4 Sur la base des conditions fixées dans les articles 86 à 89, l'étudiant peut être tenu de ne refaire que les
+parties de la procédure de qualification dans lesquelles il a échoué.
+5 Les directives internes des écoles peuvent également préciser que l'étudiant a la possibilité de suivre les cours
+des années inférieures pour se préparer aux examens finaux auxquels il a obtenu une moyenne insuffisante.
+6 Une seconde insuffisance à l'une des parties de la procédure de qualification entraîne un échec définitif au
+titre.
+Art. 86
+Formation d'ambulancier
+1 En cas d'insuffisance au travail de diplôme, l'étudiant complète ou refait le travail dans un délai fixé par l'école.
+2 En cas d'insuffisance de la partie pratique ou orale, l'examen peut être répété une fois. Doivent alors être
+répétés tant la partie pratique que l'entretien, les deux faisant l'objet d'une seule note. Un stage complémentaire
+dans un service d'ambulances peut être demandé à l'étudiant.
+Art. 87
+Formation d'éducateur de l'enfance
+1 En cas d'insuffisance au travail de diplôme, la direction de l'école, sur préavis du conseil de classe, peut
+demander à l'étudiant d'approfondir le travail présenté à l'issue de sa première année terminale ou de choisir
+un nouveau sujet d'études. La direction de l'école fixe le délai dans lequel le dépôt du travail de diplôme et la
+soutenance doivent être réalisés.
+2 En cas d'insuffisance à l'examen professionnel pratique, la direction de l'école, sur préavis de la commission
+de qualification, décide si l'étudiant est apte à repasser un nouvel examen professionnel pratique et fixe le délai
+dans lequel celui-ci doit être organisé.
+Art. 88
+Formation d'hygiéniste dentaire
+La commission de validation de l'examen de diplôme définit les modalités de répétition et une éventuelle
+prolongation de la durée de formation.
+Art. 89
+
+Formation de podologue
+silgeneve, 13
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+1 L'étudiant qui a obtenu une note insuffisante au travail de diplôme doit le compléter ou le refaire dans le délai
+
+fixé par la direction.
+2 L'étudiant qui a obtenu une note insuffisante à un ou plusieurs examens doit compléter sa formation et se
+présenter à un examen de rattrapage.
+3 Si l'étudiant échoue aux examens de rattrapage, il peut répéter la 3 e année.
+
+Titre IV
+
+Diplôme postgrade en cytologie
+
+Art. 90
+Admission
+1 Pour pouvoir s’inscrire, les candidats doivent être titulaires d’un diplôme de laborantin médical reconnu par la
+Croix-Rouge suisse ou de technicien en analyses biomédicales ES ou d’un titre jugé équivalent par la
+commission d’admission de l’école.
+2 Les candidats doivent être domiciliés en Suisse et, s'ils sont étrangers, être au bénéfice d’un permis
+d’établissement leur laissant la possibilité d’accomplir les 6 mois de stage.
+3 Les demandes d’inscription doivent être accompagnées :
+a) d’une pièce d'identité;
+b) d'une attestation officielle de domicile;
+c) d’un certificat médical établi selon le formulaire fourni par l’école;
+d) d'une copie des titres et certificats attestant la formation préalable exigée;
+e) lorsque l’école l’exige, d’un extrait du casier judiciaire datant de moins de 3 mois et/ou d’un certificat de
+bonne vie et mœurs, voire d'un extrait du casier judiciaire spécial;
+f) toute autre pièce officielle précisée dans les plans d’études cadre des formations ou dans les dispositions
+internes.
+Art. 91
+Procédure de qualification
+1 Au milieu et à la fin de la formation théorique et pratique à l’école, des examens sont organisés selon les
+dispositions internes.
+2 La procédure de qualification se compose :
+a) d'un examen écrit dans les domaines gynécologiques et non gynécologiques;
+b) d'un examen oral (reconnaissance de diapositives);
+c) d'une évaluation pratique de stage.
+3 La note de diplôme est la moyenne pondérée des notes obtenues aux examens durant la formation et en fin
+de formation selon les modalités indiquées dans les dispositions internes.
+Art. 92
+Obtention du diplôme
+L'élève dont la moyenne générale est supérieure ou égale à 4,0 obtient le diplôme.
+Art. 93
+Echec au diplôme
+1 En cas d'échec à la qualification finale, il est possible de répéter une fois chacun des 4 éléments de la
+procédure de qualification finale.
+2 L'étudiant qui a échoué aux examens finaux des domaines professionnels peut repasser une ou plusieurs
+branches lors d'une session de rattrapage ou l'année suivante.
+3 Si l'étudiant choisit de repasser une branche l'année suivante, il devra suivre les cours théoriques et pratiques
+liés à la branche à repasser. Dans ce cas, tous les autres éléments de la procédure de qualification finale seront
+acquis durant une année et seront pris en compte lors de la qualification finale de l'année suivante.
+4 Si la répétition d'un élément de la qualification finale est une deuxième fois insuffisante, l’étudiant échoue
+définitivement au diplôme.
+5 Les modalités de passation des examens sont précisées dans les dispositions internes de l'école.
+
+Titre V
+
+Dispositions finales et transitoires
+
+Art. 94
+Règlement de l'enseignement secondaire et tertiaire B
+Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
+pour toute problématique non traitée par le présent règlement.
+Art. 95
+Clause abrogatoire
+Le règlement du centre de formation professionnelle santé-social, du 9 août 1989, est abrogé.
+Art. 96
+
+Entrée en vigueur
+silgeneve, 14
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+Le présent règlement entre en vigueur le 28 août 2017.
+Art. 97
+Dispositions transitoires
+Les étudiants ayant commencé leur formation avant la rentrée scolaire 2017 restent soumis aux normes de
+promotion en vigueur lors de leur entrée en formation.
 
 RSG
 
 Intitulé
+
+C 1 10.50 R du centre de formation
+professionnelle santé et social
+Modification : néant
 
 Date
 d'adoption
@@ -549,113 +996,8 @@ d'adoption
 Entrée en
 vigueur
 
-C 1 10.50
+28.06.2017
 
-R du centre de formation professionnelle santé-social
+28.08.2017
 
-09.08.1989
-
-28.08.1989
-
-25.03.1992
-01.04.1992
-24.08.1992
-11.01.1993
-15.03.1993
-22.12.1993
-29.08.1995
-
-02.04.1992
-09.04.1992
-01.09.1992
-21.01.1993
-01.09.1993
-01.01.1994
-07.09.1995
-
-18.03.1996
-23.09.1996
-30.10.1996
-28.09.1998
-08.12.1999
-
-28.03.1996
-04.11.1996
-07.11.1996
-06.10.1998
-16.12.1999
-
-15.11.2000
-
-23.11.2000
-
-06.02.2002
-23.03.2005
-18.05.2005
-
-14.02.2002
-02.04.2005
-26.05.2005
-
-22.08.2006
-17.03.2008
-25.06.2008
-
-01.09.2006
-01.04.2008
-03.07.2008
-
-11.11.2008
-30.06.2010
-02.11.2011
-27.05.2015
-20.01.2016
-29.06.2016
-27.07.2016
-
-11.11.2008
-30.08.2010
-10.11.2011
-03.06.2015
-27.01.2016
-29.08.2016
-29.08.2016
-
-Modifications :
-1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
-2. n.t. : 49
-3. n.t. : 7/2, 15
-4. n. : 32A
-5. n. : 24A; a. : 55, 65
-6. n.t. : dénomination du département (64/1)
-7. n. : 10/2e, 65;
-n.t. : 2/2a 1.2°, 2/2b, 3/2-3, 3/7-8, 9, 10/1, 11/3-4, 14, chap. IV du titre I, 18, 19/1, 20/1, 22/1, 22/5-6, 23/1-2, 24, 24A, 26/1-3, 26/5e, 32A, 33/1, 35-36, 37/2, 37/4, 44/1,
-46/2, 48-49, 50/3, 51, 59/1 phr. 1;
-a. : 52/c, 72
-8. n. : 49/3; n.t. : 49/1
-9. n. : 1/5, n.t. : 1/4, 3/6
-10. n.t. : 62/1, 62/3; a. : 62/4
-11. n.t. : 3
-12. n. : 6°-9°cons., 8/2, 75;
-n.t. : 1°-5°cons., 1-3, 5/1-2, 5/4, 7, 8/1b-d, 8/1f, 11, 14, 16-17, chap. IV du titre I, 18, 22-24, 26, 27/3d, 29, 32, 32A, 45, 51;
-a. : 63-71
-13. n. : 3/10, 52/c;
-n.t. : 1/3, 2/1, 2/2a 4°, 2/3, 3/7, 4/1, 6/3d, 9, 11/1, 19, 25/2, 27/1, 32/3, 36, 42/1, 50/1;
-a. : 11/1 (sous-note), 14, 52/d
-14. n. : 26/5g; n.t. : 27/1
-15. n.t. : 1/3, 52/a, 53, 56/1, 61
-16. n. : 10°-11°cons.;
-n.t. : intitulé du règlement, 1°, 3°, 6°, 8°, 9°cons., 1/1-3, 2, 3, 5/2, 7/1, 11/1, titre II, 25/1, 26/3, 26/5e, 27/1, 35/1, 37/1-2, 49/1, titre III, chap. I, 51-56, chap. II, 57-59;
-a. : 18/2 (d. : 18/3-5 >> 18/2-4), 20/3, 26/5g, 49/3
-17. n.t. : 9°cons., 62/3
-18. n.t. : 8°cons.
-19. n. : 17A;
-n.t. : 15;
-a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
-20. n.t. : rectification selon 7C/1, B 2 05 (1/3, 11/1)
-21. n.t. : 22, 23; a. : 24
-22. a. : 62/3
-23. n.t. : 49, 51/1d
-24. n.t. : 7°cons., 62/1
-25. n.t. : 22/3, 23, 49/2, 53/2
-26. n.t. : 15/1, 17A/3a, 17A/3c
+silgeneve, 15
