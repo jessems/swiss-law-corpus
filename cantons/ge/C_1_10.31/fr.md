@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/180409/fr"
+version: "2017-08-29"
+source: "https://www.lexfind.ch/tolv/180410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ c) en formation gymnasiale, y compris la formation pour adultes;
 d) en formation de l'école de culture générale, y compris la formation pour adultes;
 e) en formation professionnelle initiale en voie plein temps et en voie duale;
 f) en formation professionnelle supérieure;
-g) en formation complémentaire à un titre de l'enseignement secondaire II.
+g) en formation complémentaire à un titre du degré secondaire II. (2)
 Art. 2 Terminologie
 1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant légal.
@@ -233,17 +233,69 @@ b) dans les règlements ad hoc propres à chaque filière.
 2 Durant la période qui s'étend des pré-inscriptions aux confirmations d'inscription, les élèves sont invités à réajuster leur projet pour la 12 e année en fonction de l'évolution de leurs
 résultats scolaires, en concertation avec les écoles concernées.
 3 Lors des confirmations des inscriptions en fin d'année scolaire, ces élèves s'inscrivent dans les filières pour lesquelles ils ont atteint les normes d'admission.
-Art. 22 Admission en 12 e année des élèves qui ne sont pas issus de l’école publique
-1 Les élèves qui ne sont pas issus d’une école publique suisse, ou ceux qui proviennent d’autres filières que celles mentionnées dans les conditions d’admission de l’école ou de la
-formation, sont astreints à des examens d’admission.
-2 Les élèves issus des écoles privées genevoises membres de l'Association genevoise des écoles privées sont dispensés des examens d'admission, s'ils sont promus dans l'école
-privée.
-3 L’admission des élèves dans une des filières de l’enseignement secondaire II sera fonction des prérequis spécifiques, constatés par l’école publique à la suite des examens
-d’admission ou attestés par l’école privée genevoise.
-4 Sous réserve des conditions d'admission propres à chaque filière, les directions des écoles de l’enseignement secondaire II peuvent accepter l’inscription d’adultes afin de contribuer
+Art. 22(2) Admission des élèves qui ne sont pas issus d’une école publique suisse
+1 En principe, les élèves qui ne sont pas issus d’une école publique suisse sont astreints à des examens d’admission ou à un concours d'entrée.
+Collège de Genève, école de culture générale, apprentissage d'employé de commerce, voie plein temps, et maturité professionnelle
+
+2 Sous réserve des principes énoncés aux articles 22A à 22H, l'admission au collège de Genève, à l'école de culture générale, en apprentissage d'employé de commerce, voie plein
+temps, et en maturité professionnelle des élèves non issus d'une école publique suisse est régie par les règlements ad hoc propres à chaque filière.
+3 Les élèves issus de 11 e année du cycle d'orientation, mais n'ayant pas effectué la dernière année de scolarité dans une école publique suisse, ne peuvent en principe prétendre à
+une intégration sur examens d'admission que dans une filière à laquelle ils avaient accès au terme de leur scolarité obligatoire.
+4 Un élève exclu d'une filière, suite à un refus de redoublement ou de dérogation, ne peut prétendre à une réadmission dans cette même filière par le biais d'un examen d'admission.
+5 La direction générale de l'enseignement secondaire II, sur préavis de la conférence des directeurs concernés, peut accorder des dispenses pour les examens d’admission aux élèves
+issus du système public suisse rentrés de l'étranger s'ils possèdent les connaissances suffisantes pour suivre l'enseignement.
+Formation professionnelle initiale hors apprentissage d'employé de commerce, voie plein temps
+
+6 L'admission en formation professionnelle initiale hors apprentissage d'employé de commerce, voie plein temps, est régie par les règlements ad hoc propres à chaque filière.
+Admission des adultes
+
+7 Sous réserve des conditions d'admission propres à chaque filière, les directions des écoles de l’enseignement secondaire II peuvent accepter l’inscription d’adultes afin de contribuer
 à la formation continue.
-Art. 23 Admission en 13 e , 14 e et 15 e années
-Les conditions d'admission en 13 e , 14 e et 15e années d’un établissement sont fixées dans les règlements ad hoc propres à chaque filière.
+Art. 22A(2) Inscriptions
+1 Les élèves non issus d'une école publique suissedoivent se présenter à la session d'inscription organisée chaque année par la direction générale de l'enseignement secondaire II et
+dont les modalités font l'objet d'une publication.
+2 Les élèves dont l'admission est conditionnée par des examens doivent construire un second projet de formation en cas d'échec aux examens de la filière visée.
+Art. 22B(2) Inscription hors délai
+1 Les élèves ne s'étant pas présentés à la séance d'inscription visée à l'article 22A peuvent envoyer leur dossier à la conférence des directeurs de la filière visée jusqu'au 7 juillet.
+2 Les élèves arrivant dans le canton au-delà du 7 juillet ne peuvent prétendre à la mise en place d'une session de rattrapage.
+3 Dans des cas exceptionnels et pour autant qu'ils ne puissent pas réintégrer leur scolarité de provenance, leur niveau scolaire est évalué par :
+a) le service de l'accueil de l'enseignement secondaire II pour une intégration en 12 e année;
+b) la direction générale de l'enseignement secondaire II pour une intégration en 13 e et 14e années.
+4 Le service de l'accueil de l’enseignement secondaire II et la direction générale de l'enseignement secondaire II déterminent l'année de scolarité et la filière de formation la plus
+adaptée aux capacités de l'élève.
+Art. 22C(2) Admission des élèves issus d'une école privée membre de l'Association genevoise des écoles privées appliquant l'accord HarmoS
+1 Les élèves issus de 11 e année HarmoS d'une école privée membre de l'Association genevoise des écoles privées sont admissibles en 12 e année s'ils remplissent les normes
+d'entrée mises à jour chaque année par l'école de provenance et la direction générale de l'enseignement secondaire II. Ils ne peuvent pas prétendre à une admission sur examens.
+2 Ces élèves sont admissibles en 13 e et 14e années pour autant qu'ils réussissent les examens d'admission et qu'ils aient pu prétendre à une admission dans l'enseignement
+secondaire II au terme de la 11 e année HarmoS.
+Art. 22D(2) Examens à seuil
+Les élèves non issus d'une école privée membre de l'Association genevoise des écoles privées appliquant l'accord HarmoS visant une admission en 12 e année sont soumis à des
+examens à seuil permettant de différencier leur admissibilité dans les filières suivantes, classées par ordre décroissant d'exigences :
+a) en filière gymnasiale ou en filière maturité professionnelle pendant la formation professionnelle initiale;
+b) en apprentissage d'employé de commerce, voie plein temps, profil E;
+c) à l'école de culture générale ou en apprentissage d'employé de commerce, voie plein temps, profil B.
+Art. 22E (2) Absence aux examens
+1 Les élèves ne se présentant pas ou ne se présentant que partiellement aux examens ne peuvent prétendre à la mise en place d'une session de rattrapage.
+2 Le niveau scolaire des élèves au bénéfice d'un certificat médical est évalué par le service de l'accueil de l'enseignement secondaire II pour la 12 e année et par la direction générale de
+l'enseignement secondaire II pour les 13e et 14e années, qui déterminent l'année de scolarité et la filière de formation la plus adaptée aux capacités de l'élève.
+3 Si un certificat médical intervient en cours de session, l'évaluation par le service de l'accueil de l'enseignement secondaire II ou la direction générale de l'enseignement secondaire II
+est conditionnée par les résultats obtenus aux examens déjà effectués.
+4 Les élèves absents sans juste motif ne peuvent pas prétendre à l'évaluation.
+Art. 22F(2) Echec aux examens de 12 e année
+
+1 Les élèves en échec pour une entrée en 12 e année peuvent prétendre à l'admission dans la même année de scolarité et dans une filière pour laquelle ils ont atteints le seuil requis au
+sens de l'article 22D.
+2 L'intégration d'un élève échouant aux examens d'admission en maturité professionnelle dans un apprentissage, voie plein temps, hors apprentissage d'employé de commerce, est
+conditionnée par la réussite préalable du concours d'admission organisé par le centre de formation professionnelle concerné.
+Art. 22G(2) Echec aux examens d’admission en 13 e ou 14e année
+1 L'élève échouant aux examens d'admission en 13 e ou 14 e année ne peut pas prétendre à une intégration dans l'année de scolarité inférieure de la filière visée.
+2 Font exception les élèves issus d'une école membre de l'Association genevoise des écoles privées appliquant l'accord HarmoS échouant aux examens d'admission en 13 e année.
+Ceux-ci peuvent être admis en 12e année, pour autant qu'ils aient été admissibles au terme de la 11 e année HarmoS.
+3 La situation des élèves ne pouvant pas réintégrer leur scolarité de provenance et échouant aux examens d'admission en 13 e ou 14 e année est soumise à l'évaluation de la direction
+générale de l'enseignement secondaire II.
+Art. 22H(2) Tentative supplémentaire
+Les élèves échouant aux examens d'admission peuvent se représenter une seconde et dernière fois l'année suivante.
+Art. 23(2)
 Art. 24 Admission en formation professionnelle
 1 Pour l'intégration en formation professionnelle plein temps, la priorité est donnée aux élèves mineurs.
 2 Pour la formation professionnelle duale, l'admission est conditionnée à la conclusion d'un contrat d'apprentissage.
@@ -278,10 +330,10 @@ Art. 28 Fraude et plagiat
 pédagogique et/ou une sanction disciplinaire.
 2 Sont notamment considérées comme de la fraude la violation des consignes ou encore la détention d'un matériel ou d'un objet non autorisé.
 3 Est considéré comme un plagiat le fait d'utiliser en son nom tout travail élaboré par un tiers, tel qu'un texte ou une œuvre visuelle ou sonore, sans en signaler la source.
-4 Toute fraude ou tentative de fraude, tout plagiat ou toute tentative de plagiat dans le cadre de la procédure de qualification peut entraîner l'échec au titre.
+4 Toute fraude ou tentative de fraude, tout plagiat ou toute tentative de plagiat dans le cadre de la procédure de qualification ou de la session d'examens finaux peut entraîner l'échec
+au titre.(2)
 
 Chapitre III Conditions de promotion
-
 Art. 29 Principes
 1 Sous réserve des principes énoncés ci-après, les conditions de promotion sont déterminées par les règlements ad hoc propres à chaque filière.
 2 L'orientation des élèves constitue une part importante de la mission de l'école; dans cette optique, lors de l'analyse de l'octroi d'une promotion par dérogation ou d'un redoublement ou
@@ -314,6 +366,7 @@ Aux conditions fixées dans les règlements ad hoc propres à chaque filière, u
 par dérogation à l’année supérieure ou lors d'un redoublement.
 Art. 33 Transfert
 1 Sous réserve des places disponibles, un transfert d’une filière à l’autre est possible.
+
 2 Les conditions de transfert, basées sur la prise en compte des acquis de formation, sont réglées par des dispositions internes publiées chaque année par la direction générale de
 l’enseignement secondaire II.
 3 Un transfert peut entraîner des examens et/ou un rattrapage spécifique à la charge de l'élève.
@@ -372,7 +425,6 @@ a) non-promotion;
 b) attribution d'une note ou appréciation insuffisante, annuelle ou de promotion, reprise ultérieurement comme note ou appréciation de diplôme ou de certificat final. Le délai de
 recours court dès la communication de la note ou de l'appréciation.
 4 Lorsque le recours porte sur le résultat de travaux écrits, les requérants peuvent consulter les travaux qui font l'objet du recours.
-
 5 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 40 Recours à la chambre administrative de la Cour de justice
 Le recours à la chambre administrative de la Cour de justice est ouvert contre les décisions de la direction générale de l’enseignement secondaire II et celles de l'office pour
@@ -404,6 +456,7 @@ c) à partir de la troisième absence à une évaluation annoncée.
 7 L’élève est tenu de faire tout ce qui est en son pouvoir pour récupérer le retard scolaire lié à une absence.
 Art. 43 Absences non excusées
 1 Toute absence pour laquelle aucune demande d'excuse n'a été remise dans le délai prescrit par la direction de l'établissement ou dont le motif n'a pas été reconnu valable est
+
 considérée comme une absence non excusée.
 2 Sont également considérées comme non excusées les absences d'un élève coïncidant avec la période pour laquelle une demande de congé a été refusée par la direction de
 l'établissement.
@@ -459,7 +512,6 @@ b) l'exclusion, pour 1 année au plus, de toute filière à plein temps d'une é
 c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
 5 L'exclusion d'un élève peut être au besoin assortie d'une mesure d'accompagnement éducatif ou de soutien psychologique, après consultation des parents ou des représentants
 légaux des élèves mineurs. Les services de l’office de l'enfance et de la jeunesse, l'office médico-pédagogique, ou d'autres institutions peuvent être sollicités à cet effet.
-
 6 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
 Art. 50 Conseil de discipline
 1 Le conseil de discipline est saisi par le secrétaire général du département ou par son représentant, au plus tard 10 jours scolaires après la commission des faits ou la prise de
@@ -493,6 +545,7 @@ Titre IV Taxes, assurance-accidents, fournitures scolaires, fonds spéciaux, pri
 Art. 53 Taxe de formation
 1 Une taxe de formation de 500 F par semestre est perçue par le département.
 2 Sont exonérés du paiement de la taxe de formation les élèves remplissant les conditions posées aux articles 54 à 56.
+
 Art. 54 Elèves de l’enseignement secondaire II – Formation générale
 Sont exonérés du paiement de la taxe de formation les élèves suivants de l’enseignement secondaire II poursuivant une formation générale :
 a) l'élève genevois, quel que soit le lieu de son domicile ou celui de ses parents;
@@ -554,7 +607,6 @@ L’autorisation de créer un prix de concours pour les élèves est soumise aux
 a) le département exige le dépôt, au département des finances, d’une somme dont l’intérêt doit suffire à assurer la distribution périodique du prix. Toutefois, s’il s’agit d’une
 association régulièrement constituée, le département peut autoriser la distribution du prix si l’association s’engage, par écrit, à verser le montant du prix pendant une période d’au
 moins 10 ans;
-
 b) le département établit, en accord avec les donateurs, le règlement du prix.
 Art. 63 Regroupement de plusieurs prix
 1 Lorsque le montant disponible ne permet plus l’attribution d’un prix par année, le conseiller d’Etat chargé du département peut autoriser le regroupement du prix avec un ou plusieurs
@@ -582,9 +634,10 @@ c) la filière de l'école de culture générale;
 d) les formations professionnelles menant à l'obtention d'une attestation fédérale de formation, d'un certificat fédéral de capacité, d'une attestation cantonale ou d'un diplôme
 cantonal;
 e) les écoles supérieures;
-f) les formations complémentaires à un titre de l'enseignement secondaire II.
+f) les formations complémentaires à un titre du degré secondaire II. (2)
 2 Le service de l'accueil du degré secondaire II et le centre de la transition professionnelle font également l'objet d'un règlement ad hoc du Conseil d'Etat.
 Art. 67 Dispositions communes aux établissements d’une même filière
+
 1 Des dispositions communes aux établissements dispensant l’enseignement d’une même filière, approuvées par la direction générale de l’enseignement secondaire II, complètent le
 règlement de formation ou d’études.
 2 Les dispositions communes sont publiées.
@@ -622,8 +675,13 @@ Entrée en vigueur
 29.08.2016
 
 24.08.2016
+28.06.2017
 
 29.08.2016
+28.08.2017
 
 Modification :
 1. n.t. : 34/2
+2. n. : 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H;
+n.t. : 1/g, 22, 28/4, 66/1f;
+a. : 23
