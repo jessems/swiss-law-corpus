@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.13"
 title: "Règlement sur le télétravail"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/179799/fr"
+version: "2017-08-30"
+source: "https://www.lexfind.ch/tolv/179800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31859"
 format: "pdf"
 ---
@@ -111,9 +111,9 @@ réparation de la panne ou lors de la cessation du télétravail.(1)
 2 L'utilisation des outils de travail de l'Etat par des tiers, y compris des membres de la famille, est interdite.
 
 Chapitre V Secret de fonction et confidentialité absolue
-Art. 18(1) Restrictions au télétravail
-Aucune autorisation de télétravail ne peut être accordée pour le traitement de données sensibles telles que les données fiscales, les données relatives à des élèves ou à des mineurs,
-ainsi que les données relatives au personnel.
+Art. 18(3) Restrictions au télétravail
+1 Aucune autorisation de télétravail ne peut être accordée pour le traitement de données personnelles sensibles.
+2 Aucune autorisation de télétravail à l'étranger ne peut être accordée pour le traitement de données fiscales.
 Art. 18A(1) Secret de fonction et confidentialité absolue
 1 Le télétravailleur s'engage à accorder une attention toute particulière au respect du secret de fonction et à la confidentialité absolue.
 2 Il est responsable de la sécurité des données à sa place de télétravail.
@@ -169,13 +169,16 @@ Entrée en vigueur
 n.t. : 2/1, 4/3, 8/2, 8/3, 9, 12/2, 17/1, 18;
 a. : 12/3
 2. n.t. : 7, 14/1, 15/1, 15/2
+3. n.t. : 18
 
 05.12.2012
 
 12.12.2012
 
 26.06.2013
+23.08.2017
 
 03.07.2013
+30.08.2017
 
 Modifications :
